@@ -83,6 +83,16 @@ h1{margin:0;font:800 clamp(24px,5vw,32px)/1.05 Grandstander,sans-serif;color:var
 .go.alt{background:#fff;color:#7a3b12;border:2px solid #c8642a}
 small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .hutTop{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.erzBtn{display:flex;gap:10px;align-items:center;width:100%;text-align:left;margin:0 0 10px;padding:8px 12px;border:2px solid #b5751a;border-radius:14px;background:#fff6e2;font:inherit;color:inherit;cursor:pointer}.erzBtn b{display:block}.erzBtn span{font-size:14px}.erzBtn i{font-style:normal;font-size:30px}
+#erzP{z-index:1300}#erzC{width:min(100%,900px);max-height:100%;display:flex;flex-direction:column;padding:12px 16px}
+.erzHd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.erzHd small{opacity:.75}.erzHd h2{margin:0;font-size:22px}
+.erzBody{overflow:auto;flex:1;min-height:0;margin:8px 0;padding-right:4px}
+.erzImg{float:right;width:min(42%,340px);margin:0 0 8px 14px;border-radius:12px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.erzBody h3{margin:0 0 6px;color:#7a4a10}.erzBody p{margin:0 0 10px;line-height:1.55;font-size:17px;text-align:left}.erzBody .wq{clear:both}
+.erzBar{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.erzDots{display:flex;gap:5px;align-items:center}.erzDots i{width:9px;height:9px;border-radius:50%;background:#ccb98f}.erzDots i.on{background:#7a4a10}
+#bookGrid>.erzList{grid-column:1/-1;text-align:left;display:block}#bookGrid>.erzList *{text-align:left}.erzList>div{margin:6px 0}.erzHint{font-size:13px;opacity:.75;align-self:center;flex:1;min-width:140px}.erzList .go{margin:3px 6px 3px 0;min-height:36px;font-size:15px}
+@media (orientation:landscape) and (max-height:600px){#erzC{padding:8px 12px}.erzHd h2{font-size:17px}.erzBody{margin:4px 0}.erzBody h3{font-size:17px}.erzBar .go{min-height:38px;padding:4px 16px}.erzBody p{font-size:16px}.erzImg{width:min(38%,300px)}.erzBtn{padding:5px 10px;margin-bottom:6px}}
 .hutTop svg{width:84px;height:100px;flex:none}
 .bubble{background:#fff;border-radius:16px;padding:10px 14px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
@@ -189,6 +199,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <button class="instSw" id="instSw" type="button">Anderes Handy? Alle Schritte zeigen</button><p class="instEnd"><img src="icon-192.png" alt=""><span>Danach den Pilzkorb immer über das <b>Pilz-Symbol</b> auf deinem Startbildschirm starten.</span></p>
 <div class="acts" id="instActs"><button class="go" id="instClose" type="button">Verstanden</button></div>
 </div></div>
+<div class="panel" id="erzP"><div class="card" id="erzC" role="dialog" aria-label="Geschichte"></div></div>
 <div class="panel" id="celeP"><div class="card" id="celeC"></div></div>
 <div class="panel" id="pickP"><div class="card" id="pickC"></div></div>
 <div class="panel" id="hutP"><div class="card" id="hutC"></div></div>
@@ -929,7 +940,7 @@ const renderHut=talk=>{
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
     :'Hallo! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.');
   const body={korb:()=>korbHtml(res),wissen:wissenHtml,kueche:cookHtml,markt:marktHtml,tiere:tiereHtml}[htab]();
-  $('hutC').innerHTML=`<div class="hhead"><h2>Pilzberatung</h2><div class="tabs htabs">${HT.map(([k,n])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}">${n}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}`
+  $('hutC').innerHTML=`<div class="hhead"><h2>Pilzberatung</h2><div class="tabs htabs">${HT.map(([k,n])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}">${n}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?erzBtnHtml():''}`
    +body
    +`<div class="acts"><button class="go alt" id="hutClose" type="button">Zurück zur Karte</button><button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button></div>${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}<small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>`;
   $('hutC').scrollTop=0};
@@ -1286,7 +1297,7 @@ Object.assign(REC,{
 Object.assign(VERB,{trpilz:['einweichen','abtropfen'],pulver:['abmessen','einrühren'],holu:VERB.holu||['waschen','abzupfen']});
 CSTAGES.forEach((g,i)=>{if(i<3)g.t='Neue Rezepte: '+Object.values(REC).filter(r=>(r.lv||0)===i+1).map(r=>r.n).join(', ')+'.'+(i===0?' In der Vorratskammer: Pilzpulver mahlen.':i===1?' In der Vorratskammer: Pilze einwecken.':'')});
 // ===== Knoblauchschwindling (eingeschaltet, sobald das Bild da ist) =====
-const K4=false;
+const K4=true;
 if(K4){
  SP.knobl={n:'Knoblauchschwindling',p:2,s:[3,0],need:3,f:'Der Knoblauchschwindling ist klein, hat einen dunklen, zähen Stiel und riecht stark nach Knoblauch. Getrocknet ist er ein tolles Würzmittel.'};
  HAB.knobl={p:['fichten','altebuche','kiefer'],t:'in der Nadel- und Laubstreu'};
@@ -1389,6 +1400,286 @@ const closeQuiz=()=>{$('quizP').style.display='none';if(bAudio){bAudio.pause();b
 $('quizC').addEventListener('click',e=>{const a=e.target.closest('[data-ans]');if(a&&!qz.res){answer(a.dataset.ans);return}
   const c=e.target.closest('[data-q]');if(!c)return;const w=c.dataset.q;
   if(w==='play')playBird(qz.k);else if(w==='look'){qz.seen=true;renderQuiz()}else if(w==='close')closeQuiz()});
+// ===== Erzählungen der Beraterin: lange Geschichten zum Lesen =====
+const ERZ=[
+{k:'oetzi',n:'Der Mann aus dem Eis',sub:'Eine wahre Geschichte über 5300 Jahre altes Waldwissen',kap:[
+{t:'Ein Fund im Schmelzwasser',a:'Zwei Wanderer entdecken im Gletschereis einen Körper',x:`Es ist der 19. September 1991, ein warmer Herbsttag in den Ötztaler Alpen. Erika und Helmut Simon aus Nürnberg sind auf dem Rückweg von einem Gipfel. Sie nehmen eine Abkürzung über ein Joch, mehr als 3200 Meter hoch, genau an der Grenze zwischen Österreich und Italien. Der Gletscher ist in diesem Sommer stark geschmolzen. Überall gluckert Wasser zwischen Steinen und Eis.
+
+Da bleibt Erika stehen. In einer Rinne voller Schmelzwasser liegt etwas Braunes. Zuerst denkt sie an Müll, an eine alte Puppe vielleicht. Dann sehen die beiden einen Kopf, Schultern und einen Rücken. Ein Mensch steckt im Eis.
+
+Die Simons erschrecken. Sie glauben, ein Bergsteiger sei hier vor ein paar Jahren verunglückt. Helmut macht ein Foto, dann steigen sie zur nächsten Hütte ab und melden den Fund. So etwas passiert in den Bergen immer wieder. Niemand ahnt, was hier wirklich liegt.
+
+In den nächsten Tagen kommen Polizisten, Bergretter und Neugierige. Sie versuchen, den Körper aus dem Eis zu befreien. Sie haben kein Werkzeug für Forscher dabei. Sie nehmen einen Presslufthammer, Skistöcke und einen Eispickel. Dabei geht leider einiges kaputt: Ein Stück Fell reißt, ein Holzstab bricht. Neben dem Toten finden sie seltsame Dinge: ein Beil mit einer Klinge aus Metall, Lederreste, Schnüre aus Gras und einen langen Stock. Ein Bergsteiger meint, so ein Beil habe er noch nie gesehen.
+
+Schließlich bringt man den Körper in einem Sarg nach Innsbruck in die Gerichtsmedizin. Dort schaut sich am nächsten Tag der Archäologe Konrad Spindler das Beil an. Er wird ganz still. Dann sagt er einen Satz, der um die Welt geht: Dieser Mann ist mindestens 4000 Jahre alt.
+
+Später messen Forscher das Alter ganz genau. Dafür untersuchen sie winzige Mengen Kohlenstoff in Knochen und Gras. Das Ergebnis ist eine Sensation: Der Mann starb vor etwa 5300 Jahren. Er lebte also in der Jungsteinzeit, lange bevor es in Europa Schrift gab. Die Pyramiden in Ägypten waren noch nicht gebaut.
+
+Weil er in den Ötztaler Alpen gefunden wurde, bekommt er einen Spitznamen: Ötzi. Er ist die älteste so gut erhaltene Mumie eines Menschen aus Europa. Und nicht nur er ist erhalten. Seine ganze Ausrüstung liegt da, wie in einem Rucksack aus der Steinzeit.
+
+Die Forscher stehen vor einem riesigen Rätsel. Wer war dieser Mann? Was wollte er so hoch oben im Gebirge? Und warum ist er hier gestorben? Um das herauszufinden, schauen sie sich alles an, was er bei sich trug. Und dabei entdecken sie etwas, das uns Pilzsammler ganz besonders interessiert.`},
+{t:'Ein Rucksack aus der Steinzeit',a:'Ötzis Ausrüstung: Beil, Bogen, Köcher und Gürteltasche',x:`Stell dir vor, du müsstest tagelang durch Wälder und über Berge wandern. Ohne Laden, ohne Feuerzeug, ohne Handy. Was würdest du mitnehmen? Ötzi hat diese Frage für uns beantwortet. Seine Ausrüstung zeigt, wie klug die Menschen damals waren.
+
+Das wertvollste Stück ist sein Beil. Der Stiel ist aus Eibenholz, die Klinge aus fast reinem Kupfer. Kupfer war damals kostbar wie heute Gold. Wer so ein Beil besaß, war ein wichtiger Mann.
+
+Dann ist da sein Bogen. Er ist 1,82 Meter lang, aus Eibe geschnitzt, aber noch nicht fertig. Es fehlen die Kerben für die Sehne. In seinem Köcher aus Fell stecken 14 Pfeile. Nur zwei davon haben eine Spitze und Federn. Ötzi war also gerade dabei, sich neue Waffen zu bauen. Warum? Hatte er seine alten Waffen verloren? Musste er fliehen?
+
+Am Gürtel trug er einen Dolch mit einer Klinge aus Feuerstein. Dazu kamen ein Werkzeug zum Nachschärfen von Steinklingen, Schnüre, Knochennadeln und ein Netz. Er trug eine Mütze aus Bärenfell, Hosen und einen Mantel aus Fellen von Schaf und Ziege. In seinen Schuhen steckte weiches Heu. Das hielt warm wie eine Socke.
+
+Sehr spannend sind zwei kleine Behälter aus Birkenrinde. In einem davon lagen Ahornblätter und Holzkohle. Die Forscher glauben: Das war ein Glutbehälter. Ötzi trug darin glühende Kohle mit sich, eingewickelt in frische Blätter. So konnte er am Abend schnell ein neues Feuer machen.
+
+Und dann ist da noch die Gürteltasche. Sie ist voller kleiner Dinge, wie eine Hosentasche von heute. Darin liegen ein Bohrer und ein Kratzer aus Feuerstein, ein spitzer Knochen und ein Klumpen aus einem dunklen, faserigen Stoff. Die Forscher schauen ihn sich unter dem Mikroskop an. Es ist Zunder, gemacht aus dem Zunderschwamm.
+
+Ja, genau der Zunderschwamm, den du im Spiel an alten Buchen findest. Ötzi trug einen Pilz bei sich, um Feuer zu machen. An dem Zunder fanden Forscher außerdem winzige Spuren von Schwefelkies. Wenn man Feuerstein auf Schwefelkies schlägt, springen heiße Funken. Fallen sie auf guten Zunder, beginnt er zu glimmen.
+
+Doch das ist noch nicht alles. An einem Lederriemen hängen zwei weitere Stücke von einem Pilz. Sie sind nicht in der Tasche versteckt. Ötzi hatte sie aufgefädelt wie Perlen an einer Kette. Dieser Pilz ist kein Zunderschwamm. Er wächst nur an Birken. Es ist der Birkenporling.
+
+Warum trug ein Mann aus der Steinzeit gleich zwei verschiedene Pilze mit sich? Diese Frage hat Forscher auf der ganzen Welt beschäftigt. Die Antwort führt uns tief in das alte Wissen über den Wald.`},
+{t:'Die Pilze am Lederriemen',a:'Zunderschwamm und Birkenporling, die beiden Pilze von Ötzi',x:`Fangen wir mit dem Zunderschwamm an. Er wächst an alten oder kranken Buchen und Birken. Seine Fruchtkörper sehen aus wie graue Pferdehufe, die am Stamm kleben. Innen ist er weich und faserig, fast wie Filz. Wenn man diese Schicht herausschneidet, kocht, klopft und trocknet, wird daraus Zunder. Ein Funke genügt, und er glimmt lange und ruhig.
+
+Ohne Feuer konnte damals niemand überleben. Feuer bedeutete Wärme in der Nacht, gekochtes Essen und Schutz vor wilden Tieren. Wer gut Feuer machen konnte, hatte im Winter eine Chance. Der Zunderschwamm war darum über Jahrtausende einer der wichtigsten Pilze für Menschen. Er hat dem Pilz auch seinen Namen gegeben. Noch vor 150 Jahren gab es Dörfer, in denen ganze Familien vom Zundermachen lebten. Sie machten daraus sogar Mützen und Taschen, weil sich der Zunder anfühlt wie weiches Leder. Ärzte und Bader legten ihn auf Wunden, weil er viel Blut aufsaugen kann. Darum hieß er auch Wundschwamm.
+
+Und der Birkenporling? Er ist weiß bis hellbraun und sieht aus wie ein dicker Pfannkuchen, der seitlich an toten Birken wächst. Für Feuer taugt er nicht gut. Essen kann man ihn auch nicht, er ist zäh und bitter. Warum also trug Ötzi ihn an einer Schnur?
+
+Die Forscher hatten eine Idee, als sie Ötzis Darm untersuchten. Dort fanden sie Eier eines Wurms, des Peitschenwurms. Dieser Parasit kann Bauchschmerzen und Durchfall machen. Und nun kommt das Erstaunliche: Im Birkenporling stecken Stoffe, die gegen Würmer und Bakterien wirken. Sie können Würmer schwächen und leicht abführen. Viele Forscher glauben darum, dass Ötzi den Birkenporling als Medizin dabei hatte. Eine Reiseapotheke aus dem Wald.
+
+Ganz sicher weiß das niemand. Andere Forscher denken an ganz andere Zwecke, etwa als Schwimmer beim Angeln oder als Glücksbringer. Aber eins ist klar: Ötzi kannte die Pilze in seinem Wald sehr genau. Er wusste, welcher Pilz auf welchem Baum wächst und wofür man ihn braucht.
+
+Denk einmal darüber nach: Dieser Mann hatte keine Bücher und keine Schule. Und doch wusste er Dinge, die viele Menschen heute vergessen haben. Dieses Wissen hat er von seinen Eltern und Großeltern gelernt. Und die hatten es von ihren Eltern. Über Hunderte Generationen wurde es weitergegeben, von Mund zu Mund.
+
+Wenn du im Spiel einen Zunderschwamm an einer Buche findest, dann denk an Ötzi. Vor 5300 Jahren hat ein Mensch genau so vor so einem Baum gestanden. Und er hat gewusst: Dieser Pilz kann mein Leben retten.
+
+Doch Ötzis Leben konnte er nicht retten. Was ist dort oben am Berg passiert? Erst zehn Jahre nach dem Fund kam die Wahrheit ans Licht.`},
+{t:'Das Rätsel um seinen Tod',a:'Ein Röntgenbild zeigt eine Pfeilspitze in Ötzis Schulter',x:`Zehn Jahre lang glaubten viele Forscher, Ötzi sei in einem Schneesturm erfroren. Vielleicht war er erschöpft, legte sich hin und schlief ein. Eine traurige, aber ruhige Geschichte.
+
+Dann, im Jahr 2001, schaut sich der Radiologe Paul Gostner noch einmal die Röntgenbilder an. Er entdeckt in Ötzis linker Schulter einen kleinen hellen Schatten. Er vergrößert das Bild. Es ist eine Pfeilspitze aus Feuerstein. Sie steckt tief im Körper, genau neben einer großen Ader.
+
+Plötzlich ist alles anders. Ötzi ist nicht einfach erfroren. Jemand hat von hinten auf ihn geschossen. Der Pfeil hat die Ader verletzt, und er hat viel Blut verloren. Vermutlich ist er schon nach kurzer Zeit gestorben. Ötzi war das Opfer eines Verbrechens, des ältesten Kriminalfalls der Welt.
+
+Die Forscher arbeiten jetzt wie Detektive. Sie untersuchen seinen Magen. Darin finden sie seine letzte Mahlzeit: Fleisch vom Steinbock, Körner einer alten Getreideart namens Einkorn und viel Fett. Er hat also nur wenige Stunden vor seinem Tod in Ruhe gegessen. Er fühlte sich offenbar sicher.
+
+In seinem Darm finden sie Blütenstaub der Hopfenbuche, eines Baumes aus den Tälern im Süden. Diese Bäume blühen im Frühling. Ötzi starb also wahrscheinlich im Frühjahr oder Frühsommer, nicht im Herbst. Der Blütenstaub verrät auch seinen Weg: Er kam vor kurzem aus dem Tal herauf.
+
+Eine Sache macht die Detektive besonders stutzig. Ötzis kostbares Kupferbeil lag noch neben ihm. Ein Räuber hätte es mitgenommen. Wer immer auf ihn geschossen hat, wollte ihn also nicht ausrauben. War es Rache? Ein Streit um Land oder Tiere? Das werden wir wohl nie erfahren.
+
+Heute liegt Ötzi im Archäologiemuseum in Bozen in Südtirol. Er ruht in einer Kühlkammer bei minus sechs Grad und sehr feuchter Luft, fast wie im Gletscher. Durch ein kleines Fenster kann man ihn ansehen. Jedes Jahr kommen sehr viele Besucher.
+
+Am Ende dieser Geschichte bleibt etwas Wichtiges. Ötzi zeigt uns, wie eng Menschen früher mit dem Wald verbunden waren. Sein Bogen war aus Eibe, sein Beilstiel auch. Sein Glutbehälter war aus Birkenrinde, das Feuer machte er mit einem Pilz, und vielleicht heilte er sich mit einem anderen. Alles, was er zum Leben brauchte, kam aus der Natur.
+
+Dieses Wissen hat ihm geholfen, in den Bergen zu überleben. Und ein Teil davon steckt jetzt auch in deinem Kopf. Wenn du das nächste Mal an einer alten Buche vorbeigehst, schau genau hin. Vielleicht wartet dort ein grauer Pferdehuf auf dich, ein Zunderschwamm. Er hat schon Ötzi geholfen.`}],
+q:[{q:'Wofür benutzte Ötzi den Zunderschwamm?',o:['Zum Feuermachen','Als Essen','Als Mütze'],a:0},
+{q:'An welchem Baum wächst der Birkenporling?',o:['An der Eiche','An der Birke','An der Fichte'],a:1},
+{q:'Was entdeckte ein Arzt im Jahr 2001 auf dem Röntgenbild?',o:['Einen Knochenbruch','Eine Pfeilspitze in der Schulter','Einen Pilz im Magen'],a:1}]},
+
+{k:'kaffee',n:'Die Kaffeeriecher des Königs',sub:'Wie ein Verbot die Menschen zu Waldkaffee brachte',kap:[
+{t:'Ein Duft in der Gasse',a:'Ein Kaffeeriecher schnüffelt in einer Gasse in Berlin',x:`Berlin im Herbst 1781. Die Gassen sind eng und schmutzig, und es riecht nach Pferden, Rauch und Kohl. Die zwölfjährige Marie trägt einen Korb mit Brot nach Hause. Da hört sie Schritte hinter sich. Ein Mann in einem alten Soldatenmantel kommt die Gasse entlang. Er hinkt ein wenig. Vor jedem Haus bleibt er stehen, hebt die Nase und schnüffelt. Lange und gründlich, wie ein Hund.
+
+Marie weiß, wer das ist. Alle in der Stadt wissen es. Es ist ein Kaffeeriecher.
+
+Die Personen in dieser Geschichte sind erfunden. Aber die Kaffeeriecher gab es wirklich. Und das kam so: Preußen wurde von König Friedrich dem Zweiten regiert, den viele den Großen nennen. Kaffee war damals sehr beliebt geworden. Doch die Bohnen wuchsen weit weg, in heißen Ländern. Sie mussten für viel Geld gekauft werden, und das Geld ging aus dem Land. Das ärgerte den König sehr.
+
+Schon ein paar Jahre vorher hatte er einen Aufruf verkünden lassen. Darin stand sinngemäß: Die Leute trinken viel zu viel Kaffee. Ich selbst bin mit Biersuppe groß geworden, und unsere Soldaten auch. Bier ist gut für die Gesundheit. Kaffee brauchen wir nicht.
+
+Doch die Menschen tranken weiter Kaffee. Also griff der König im Jahr 1781 hart durch. Von nun an durfte nur noch der Staat Kaffee rösten, in königlichen Röstereien. Wer Kaffee trinken wollte, musste fertig gerösteten Kaffee beim Staat kaufen. Der war teuer, so teuer, dass einfache Leute ihn kaum bezahlen konnten. Selbst Bohnen rösten wurde verboten. Nur Adelige, Offiziere und Pfarrer bekamen eine Erlaubnis, für ihren eigenen Bedarf zu rösten.
+
+Und weil rohe Bohnen heimlich ins Land geschmuggelt wurden, brauchte der König Aufpasser. Dafür nahm er ehemalige Soldaten, oft Männer, die im Krieg verwundet worden waren. Etwa 400 von ihnen zogen durch die Städte. Sie hatten nur eine Aufgabe: Sie mussten riechen, wo heimlich Kaffee geröstet wurde. Denn frisch gerösteter Kaffee riecht stark und weit, durch Türen und Fenster bis auf die Straße.
+
+Wer erwischt wurde, musste eine hohe Strafe zahlen. Ein Viertel davon bekam der Riecher als Belohnung. Kein Wunder, dass sie sehr genau schnüffelten. Die Leute hassten sie und machten Spottlieder über sie.
+
+Marie läuft schneller. Ihr Herz klopft. Denn heute Abend will ihre Großmutter etwas rösten. Und Marie weiß nicht, ob das verboten ist oder nicht.`},
+{t:'Großmutters Geheimnis',a:'Die Großmutter röstet Wurzeln und Eicheln in einer Pfanne',x:`Zu Hause in der kleinen Küche brennt schon das Feuer. Großmutter Grete sitzt am Tisch und schält etwas, das aussieht wie dünne, braune Möhren. Daneben steht eine Schüssel mit Wasser. Darin schwimmen geschälte Eicheln.
+
+Was machst du da, fragt Marie leise. Großmutter lacht. Ich mache Kaffee, mein Kind. Kaffee aus dem Wald und von der Wiese. Dafür braucht uns kein König Bohnen zu verkaufen.
+
+Die braunen Wurzeln gehören zur Wegwarte. Diese Pflanze kennt Marie, auch wenn sie den Namen nicht wusste. Sie wächst überall am Wegrand und hat wunderschöne himmelblaue Blüten. Die Blüten öffnen sich am Morgen und schließen sich schon am Mittag wieder. Darum sagen manche Leute, die Wegwarte warte am Weg auf ihren Liebsten.
+
+Im Herbst gräbt man die Wurzeln aus, sagt Großmutter. Dann wäscht man sie, schneidet sie klein und lässt sie trocknen. Danach röstet man sie in der Pfanne, bis sie dunkelbraun sind und gut riechen. Zuletzt mahlt man sie. Mit heißem Wasser aufgegossen schmeckt das fast wie Kaffee, ein bisschen bitter und ein bisschen süß.
+
+Eine besonders gezüchtete Form der Wegwarte heißt Zichorie. In Braunschweig gab es schon vor dem Verbot Leute, die damit Kaffee-Ersatz herstellten. Nach dem Verbot wurde er im ganzen Land beliebt. Bald gab es viele Fabriken dafür. Weil die Wegwarte blau blüht, nannten die Leute das Getränk auch Blümchenkaffee.
+
+Und die Eicheln, fragt Marie. Die kann man doch nicht essen! Großmutter nickt ernst. Roh nicht. Sie sind voller bitterer Gerbstoffe, davon bekommt man Bauchweh. Darum schält man sie und legt sie viele Tage in Wasser. Jeden Tag kommt frisches Wasser dazu, bis es nicht mehr braun wird. Dann sind die Gerbstoffe ausgewaschen. Erst danach werden sie getrocknet und geröstet. Daraus wird Eichelkaffee. Er schmeckt nussig und ist gut für den Bauch.
+
+Großmutter erzählt weiter. Manche Leute rösten auch Gerste, Roggen oder Bucheckern. Andere nehmen Löwenzahnwurzeln. Jede Familie hat ihr eigenes Rezept. Das Wissen geht von den Großeltern an die Enkel.
+
+Dann stellt Großmutter die schwere Eisenpfanne auf das Feuer. Die ersten Wurzelstücke fangen an zu zischen. Ein warmer, brauner Duft zieht durch die Küche. Er riecht wirklich ein bisschen wie Kaffee.
+
+Marie wird plötzlich ganz blass. Großmutter, flüstert sie. Der Riecher ist in unserer Gasse. Ich habe ihn gesehen. Wenn er das riecht, denkt er, wir rösten Bohnen!
+
+Großmutter rührt ruhig weiter. Und dann klopft es laut an der Tür.`},
+{t:'Die Nacht der Kontrolle',a:'Der Kaffeeriecher steht in der Küchentür',x:`Dreimal klopft es, hart und ungeduldig. Im Namen des Königs, aufmachen! Marie erstarrt. Großmutter wischt sich die Hände an der Schürze ab, nimmt die Pfanne vom Feuer und öffnet die Tür.
+
+Draußen steht der Mann im alten Soldatenmantel. Hinter ihm wartet ein zweiter Mann mit einer Laterne. Der Riecher hebt die Nase und atmet tief ein. Ein triumphierendes Lächeln zieht über sein Gesicht. Hier wird geröstet, sagt er. Das rieche ich bis auf die Straße. Zeig her, Weib, wo hast du die Bohnen?
+
+Er schiebt sich an Großmutter vorbei in die Küche. Er öffnet den Schrank und schaut in die Töpfe. Er hebt sogar den Deckel vom Wasserfass. Der andere Mann leuchtet unter das Bett. Marie drückt sich an die Wand und wagt kaum zu atmen.
+
+Schließlich bleibt der Riecher vor der Pfanne stehen. Er nimmt ein Stück heraus, dreht es zwischen den Fingern und riecht daran. Er beißt sogar darauf. Dann verzieht er das Gesicht. Was ist das? Das ist keine Bohne!
+
+Das sind Wurzeln von der Wegwarte, sagt Großmutter ruhig. Die wachsen bei uns vor der Stadt am Weg. Und in der Schüssel da liegen Eicheln aus dem Stadtwald. Seit wann ist es verboten, Wurzeln zu rösten?
+
+Der Riecher sucht noch lange weiter. Doch er findet keine einzige Kaffeebohne. Er hat einen Fehler gemacht. Wurzeln und Eicheln zu rösten war nicht verboten. Der König wollte ja gerade, dass die Leute Dinge aus dem eigenen Land benutzen. Ohne Bohnen gibt es keine Strafe, und ohne Strafe gibt es keine Belohnung für den Riecher.
+
+Der Riecher stapft wütend hinaus. An der Tür dreht er sich noch einmal um. Ich komme wieder, alte Frau. Dann knallt die Tür zu.
+
+Marie lässt sich auf einen Stuhl fallen. Ihre Knie zittern. Großmutter aber lacht leise und stellt die Pfanne zurück aufs Feuer. Siehst du, sagt sie. Wer den Wald kennt, ist nie ganz arm. Der König kann den Kaffee verbieten. Aber er kann uns nicht verbieten, klug zu sein.
+
+Später sitzen die beiden am Tisch. Vor ihnen dampfen zwei Becher mit dunklem, warmem Wurzelkaffee. Marie nimmt einen Schluck. Er ist bitter, ein bisschen süß und schmeckt nach Herbst. Sie findet, dass er wunderbar ist.
+
+Diese Nacht vergisst Marie nie. Und sie nimmt sich vor, alles von ihrer Großmutter zu lernen. Welche Wurzeln man ausgraben kann. Wann die Eicheln reif sind. Und wie man sie richtig wässert, damit sie nicht krank machen.
+
+Marie wusste noch nicht, wie wertvoll dieses Wissen einmal werden würde. Nicht nur für sie, sondern für viele Menschen in schweren Zeiten.`},
+{t:'Was vom Waldkaffee blieb',a:'Kinder sammeln nach dem Krieg Bucheckern im Schnee',x:`Im Jahr 1786 stirbt König Friedrich. Schon ein Jahr später wird das Kaffeeverbot wieder aufgehoben. Die Kaffeeriecher verlieren ihre Arbeit, und die Menschen können wieder Bohnen rösten, wenn sie das Geld dafür haben. Doch das Wissen über den Waldkaffee geht nicht verloren. Es wird gebraucht, immer wieder.
+
+Zwanzig Jahre später sperrt Kaiser Napoleon die Häfen in Europa für englische Schiffe. Wieder kommen kaum Bohnen ins Land, wieder wird Kaffee knapp und teuer. Und wieder holen die Leute Wurzeln und Eicheln aus dem Wald. Die Fabriken für Zichorienkaffee bekommen viel Arbeit.
+
+Am schlimmsten wird es nach dem Zweiten Weltkrieg, im Hungerwinter 1946 und 1947. Die Städte sind zerstört, es gibt kaum etwas zu essen. Vor allem Fett fehlt. Butter und Öl gibt es nur in winzigen Mengen auf Lebensmittelkarten.
+
+Da erinnern sich die Menschen an das alte Wissen. Ganze Familien ziehen in die Wälder. Sie sammeln Bucheckern, die kleinen dreikantigen Nüsse der Buche. Die Ämter rufen sogar dazu auf: Wer Bucheckern sammelt, kann seine Fettration aufbessern. In den Dörfern gibt es noch viele Ölmühlen. Dort werden die Bucheckern zu Öl gepresst. Für einen Liter Öl braucht man viele Kilo Bucheckern. Das ist mühsame Arbeit, Nuss für Nuss. Alte Berichte erzählen, wie die Leute bis tief in den Winter hinein mit klammen Fingern Bucheckern aus dem Laub und sogar aus dem Schnee klaubten.
+
+Und weil es keinen echten Kaffee gibt, rösten sie wieder Eicheln, Gerste und Zichorie. Man nennt das Getränk jetzt Muckefuck. Woher dieses lustige Wort kommt, weiß niemand ganz genau. Manche denken an das französische mocca faux, falscher Mokka. Andere glauben, es kommt aus einem alten Dialekt.
+
+Heute können wir echten Kaffee in jedem Laden kaufen. Doch Getreidekaffee und Zichorienkaffee gibt es immer noch. Viele Menschen trinken ihn gern, weil er mild ist und kein Koffein hat. Auch Kaffee aus Lupinen ist wieder beliebt.
+
+Was lernen wir aus dieser Geschichte? Wissen über die Natur ist wie ein Vorrat, der nie schlecht wird. In guten Zeiten scheint es unwichtig. In schweren Zeiten kann es Menschen satt und warm halten.
+
+Wenn du selbst einmal Eichelkaffee probieren willst, denk an Großmutter Grete. Eicheln nie roh essen. Immer schälen und viele Tage wässern, bis das Wasser klar bleibt. Erst dann rösten. Bucheckern nur in kleinen Mengen essen und am besten vorher rösten, denn roh können auch sie Bauchweh machen. Und die Wurzel der Wegwarte gräbt man im Herbst aus, wenn die Pflanze ihre Kraft in die Wurzel gesteckt hat.
+
+Und wenn du einen Bach entlang gehst und eine himmelblaue Blüte am Weg siehst, dann weißt du jetzt: Das ist die Wegwarte. Sie hat einmal einem König die Stirn geboten.`}],
+q:[{q:'Was machten die Kaffeeriecher?',o:['Sie rochen, wo heimlich Kaffee geröstet wurde','Sie kochten Kaffee für den König','Sie pflanzten Kaffee an'],a:0},
+{q:'Aus der Wurzel welcher Pflanze macht man Zichorienkaffee?',o:['Aus dem Löwenzahn','Aus der Wegwarte','Aus der Brennnessel'],a:1},
+{q:'Was muss man mit Eicheln machen, bevor man sie röstet?',o:['Roh essen','Schälen und viele Tage wässern','Nur kurz waschen'],a:1}]},
+
+{k:'knolli',n:'Die trügerische Ruhe',sub:'Eine Geschichte über den gefährlichsten Pilz Europas',kap:[
+{t:'Schöne weiße Pilze',a:'Lena und ihr Onkel finden weiße Pilze unter Eichen',x:`Lena ist vierzehn und verbringt die Herbstferien bei ihrem Onkel Tomas auf dem Land. Die Personen in dieser Geschichte sind erfunden. Aber so etwas passiert in Deutschland jedes Jahr, oft mehrmals.
+
+Onkel Tomas liebt Pilze. Schon als Kind ist er mit seinem Vater in den Wald gegangen. Er sagt gern: Ich erkenne einen Champignon im Schlaf.
+
+An einem warmen Septembermorgen nach viel Regen gehen die beiden los. Am Rand eines Waldes mit alten Eichen bleibt Tomas plötzlich stehen. Unter den Bäumen stehen sechs, sieben schöne Pilze. Der Hut ist blass grünlich bis weiß, glatt und seidig. Darunter sitzen weiße Lamellen. Am Stiel hängt ein zarter Ring wie ein kleiner Rock.
+
+Champignons, ruft Tomas begeistert. Und was für schöne! Er schneidet die Pilze mit dem Messer knapp über dem Boden ab und legt sie in den Korb.
+
+Lena kniet sich hin. Sie hat vor kurzem bei einer Pilzberaterin gelernt, worauf man achten muss. Sie zieht einen Pilz, den Tomas übersehen hat, vorsichtig ganz aus der Erde. Unten am Stiel sitzt eine dicke Knolle. Um diese Knolle liegt eine Hülle, wie ein kleiner Sack oder eine Eierschale.
+
+Onkel, sagt Lena. Champignons haben doch rosa oder braune Lamellen. Diese hier sind ganz weiß. Und unten ist so eine Knolle mit einer Hülle.
+
+Tomas winkt ab. Die Lamellen sind weiß, weil die Pilze noch jung sind. Champignons werden erst später braun. Und eine Knolle haben viele Pilze. Ich sammle seit dreißig Jahren. Glaub mir, ich kenne mich aus.
+
+Lena ist unsicher. Die Beraterin hat etwas ganz Bestimmtes gesagt, aber sie bekommt es nicht mehr richtig zusammen. Etwas über weiße Lamellen und eine Knolle in einer Hülle. Sie sagt nichts mehr. Tomas ist ja der Erwachsene.
+
+Zu Hause putzt Tomas die Pilze und brät sie mit Zwiebeln in Butter. Es riecht köstlich. Er probiert ein Stück aus der Pfanne. Hm, sagt er. Mild und nussig. Wunderbar.
+
+Lena hat keinen Hunger. Irgendetwas lässt sie nicht los. Sie nimmt den einen Pilz mit der Knolle, den sie selbst ausgegraben hat, und legt ihn in eine Papiertüte. Dann isst sie ein Brot mit Käse.
+
+Tomas isst die ganze Pfanne allein. Danach geht es ihm prächtig. Am Nachmittag hackt er Holz und pfeift dabei. Abends schauen sie zusammen einen Film.
+
+Siehst du, sagt Tomas und lacht. Mir geht es bestens. Du hast etwas verpasst.
+
+Lena lacht mit. Sie ist erleichtert. Vielleicht hat sie sich wirklich geirrt.
+
+Doch in diesem Moment beginnt im Körper von Onkel Tomas etwas Unsichtbares. Ein Gift, das man nicht schmeckt und nicht riecht, hat seinen Weg in seine Leber gefunden. Und es arbeitet leise.`},
+{t:'Mitten in der Nacht',a:'Lena ruft in der Nacht den Notruf',x:`Um drei Uhr in der Nacht wird Lena von einem Geräusch wach. Aus dem Bad hört sie würgen. Sie steht auf und klopft an die Tür. Onkel Tomas sitzt auf dem Boden, ganz blass und verschwitzt. Er muss sich immer wieder übergeben und hat starken Durchfall. Er hat Bauchkrämpfe, so schlimm, dass er sich zusammenkrümmt.
+
+Das war bestimmt das Essen vom Imbiss gestern, stöhnt er. Geh wieder ins Bett, das geht vorbei.
+
+Aber Lena erinnert sich jetzt plötzlich an die Worte der Pilzberaterin. Sie hatte es so erklärt: Bei vielen giftigen Pilzen wird einem schon nach einer halben Stunde bis zwei Stunden schlecht. Das ist unangenehm, aber meistens nicht lebensgefährlich. Doch beim Knollenblätterpilz ist es anders. Da passiert erst einmal lange gar nichts. Sechs Stunden, zwölf Stunden, manchmal noch länger. Dann kommen Übelkeit und schwerer Durchfall. Wer so spät Beschwerden bekommt, muss sofort ins Krankenhaus.
+
+Lena schaut auf die Uhr. Tomas hat die Pilze um zwölf Uhr mittags gegessen. Jetzt ist es drei Uhr nachts. Das sind fünfzehn Stunden.
+
+Ihr wird kalt. Mit zitternden Fingern nimmt sie ihr Handy und wählt die 112. Eine ruhige Stimme meldet sich. Lena erzählt alles: die weißen Pilze, die Knolle, die lange Zeit ohne Beschwerden und jetzt das Erbrechen. Die Frau am Telefon sagt: Du machst das genau richtig. Ein Rettungswagen ist unterwegs. Hast du noch Reste von den Pilzen?
+
+Lena rennt in die Küche. Die Pfanne ist leer. Aber im Mülleimer liegen die Putzreste, Stielenden und Hautstücke. Und da ist noch die Papiertüte mit dem ganzen Pilz, den sie selbst ausgegraben hat. Sie packt alles zusammen.
+
+Zehn Minuten später sind die Sanitäter da. Sie legen Tomas auf eine Trage. Lena gibt ihnen die Tüte. Das ist sehr wichtig, sagt der Notarzt. Damit kann man herausfinden, welcher Pilz es war.
+
+Im Krankenhaus bekommt Tomas sofort Infusionen mit Flüssigkeit, weil er so viel Wasser verloren hat. Die Ärzte rufen beim Giftnotruf an. Das ist eine Stelle mit Fachleuten, die Tag und Nacht erreichbar sind. Sie wissen genau, was bei welcher Vergiftung zu tun ist. Außerdem bitten die Ärzte einen Pilzsachverständigen, sofort ins Krankenhaus zu kommen.
+
+Lena sitzt im Flur auf einem harten Plastikstuhl. Die Neonlampen summen. Sie macht sich Vorwürfe. Warum hat sie am Morgen nicht lauter widersprochen? Sie hatte doch so ein komisches Gefühl gehabt.
+
+Gegen Morgen kommt eine Ärztin zu ihr. Du hast deinem Onkel vielleicht das Leben gerettet, sagt sie. Viele Menschen warten viel zu lange, weil sie denken, es ist nur ein verdorbener Magen.
+
+Lena nickt stumm. Aber sie spürt: Die Gefahr ist noch nicht vorbei.`},
+{t:'Die trügerische Ruhe',a:'Ein Pilzsachverständiger untersucht die Reste unter dem Mikroskop',x:`Am Morgen kommt der Pilzsachverständige ins Krankenhaus. Er ist ein älterer Herr mit Brille und hat einen kleinen Koffer dabei. Darin sind ein Mikroskop, Lupen und Bestimmungsbücher. Er schaut sich den ganzen Pilz aus Lenas Tüte an. Dann die Putzreste unter dem Mikroskop.
+
+Es dauert nicht lange. Er seufzt. Das ist der Grüne Knollenblätterpilz. Ohne Zweifel. Der grünliche Hut, die weißen Lamellen, der Ring am Stiel und vor allem die Knolle mit der häutigen Scheide. Gut, dass du den ganzen Pilz mitgebracht hast. Viele schneiden die Knolle ab, und dann fehlt das wichtigste Merkmal.
+
+Am Mittag passiert etwas Seltsames. Tomas geht es plötzlich besser. Der Durchfall hört auf, er hat keine Krämpfe mehr. Er setzt sich im Bett auf und sagt: Seht ihr, alles halb so wild. Ich will nach Hause.
+
+Doch die Ärztin schüttelt den Kopf. Genau das ist das Gefährliche am Knollenblätterpilz, erklärt sie. Nach dem schlimmen Durchfall kommt oft eine Phase, in der es dem Kranken besser geht. Man nennt das die trügerische Ruhe. In Wahrheit zerstört das Gift in dieser Zeit still die Leber. Wir sehen es an den Blutwerten. Die steigen jeden Tag.
+
+Das Gift im Knollenblätterpilz heißt Amanitin. Es ist eines der stärksten Gifte in der Natur. Ein einziger Pilz kann für einen Erwachsenen tödlich sein. Und das Gemeine ist: Das Gift verschwindet nicht beim Kochen, Braten oder Trocknen. Auch nicht beim Einfrieren. Und der Pilz schmeckt dabei sogar gut. Es gibt keinen Warngeschmack.
+
+Das Gift kommt über das Blut in die Leber und macht dort die Zellen kaputt. Die Leber ist aber unser wichtigstes Organ zum Entgiften. Ohne sie kann man nicht leben. Fast alle tödlichen Pilzvergiftungen in Mitteleuropa gehen auf Knollenblätterpilze zurück.
+
+Die Ärzte kämpfen jetzt um Tomas' Leber. Er bekommt viel Flüssigkeit und mehrmals Aktivkohle zu trinken, die Reste des Giftes im Darm bindet. Und er bekommt eine besondere Medizin über die Vene: Silibinin. Dieser Stoff wird aus den Samen der Mariendistel gewonnen, einer stacheligen Pflanze mit lila Blüten. Er schützt die Leberzellen, damit sie weniger Gift aufnehmen. Ausgerechnet eine Pflanze hilft also gegen einen Pilz.
+
+Drei Tage lang sind die Blutwerte schlecht. Tomas ist sehr müde und gelb im Gesicht, weil seine Leber nicht richtig arbeitet. Die Ärzte reden sogar darüber, ob er eine neue Leber braucht. Eine Lebertransplantation ist manchmal die letzte Rettung bei einer Knollenblätterpilzvergiftung.
+
+Lena besucht ihn jeden Tag. Sie redet kaum. Sie hält nur seine Hand.
+
+Am vierten Tag kommt die Ärztin mit einem Blatt Papier ins Zimmer. Sie lächelt zum ersten Mal.`},
+{t:'Was Lena gelernt hat',a:'Lena und Onkel Tomas bei einer Pilzberatung',x:`Die Leberwerte sinken, sagt die Ärztin. Langsam, aber sie sinken. Die Leber hat es geschafft. Sie kann sich wieder erholen.
+
+Onkel Tomas weint. Lena auch. Es dauert noch fast zwei Wochen, bis Tomas nach Hause darf. Und noch viele Wochen, bis er wieder ganz gesund ist. Aber er hat überlebt. Weil Lena schnell gehandelt hat. Weil sie den ganzen Pilz aufgehoben hat. Und weil die Ärzte früh wussten, womit sie es zu tun hatten.
+
+Ein paar Wochen später gehen Lena und Tomas zusammen zu einer Pilzberatung. Sie bringen keinen Korb mit. Sie wollen nur lernen. Die Beraterin erklärt ihnen alles in Ruhe. Diese Regeln möchte auch ich dir mitgeben, so wie ich sie Lena erzählt hätte.
+
+Erstens: Sammle nur Pilze, die du ganz sicher kennst. Nicht ziemlich sicher. Ganz sicher. Wenn du auch nur ein kleines bisschen zweifelst, bleibt der Pilz stehen.
+
+Zweitens: Weiße Pilze mit weißen Lamellen sind für Anfänger tabu. Dazu gehören Knollenblätterpilze, und es gibt auch einen ganz weißen Knollenblätterpilz. Champignons haben nie rein weiße Lamellen, wenn sie richtig ausgewachsen sind. Ihre Lamellen sind rosa, braun oder schokoladenbraun.
+
+Drittens: Nimm einen unbekannten Pilz immer ganz aus dem Boden. Dreh ihn vorsichtig heraus. Nur dann siehst du die Knolle und die Scheide am Grund. Wer abschneidet, schneidet das wichtigste Merkmal weg.
+
+Viertens: Vertraue keinen alten Faustregeln. Silberlöffel, die schwarz werden, Zwiebeln, die sich verfärben, Schnecken, die an einem Pilz fressen: All das sagt nichts darüber, ob ein Pilz giftig ist. Auch guter Geschmack beweist nichts.
+
+Fünftens: Lass deine Funde von einer Pilzberatung prüfen. Das kostet oft gar nichts oder nur sehr wenig. Und es kann Leben retten.
+
+Sechstens: Wenn einem nach einem Pilzessen schlecht wird, sofort den Giftnotruf oder die 112 anrufen. Ganz besonders, wenn die Beschwerden erst nach vielen Stunden kommen. Reste vom Pilz und vom Essen aufheben, auch Putzabfälle aus dem Müll.
+
+Onkel Tomas hört genau zu. Dann sagt er leise: Dreißig Jahre habe ich gesammelt und gedacht, ich kenne alles. Und am Ende musste mir ein vierzehnjähriges Mädchen das Leben retten. Hätte ich nur einmal zugehört.
+
+Zum Schluss erzählt die Beraterin noch etwas, das Lena überrascht. Der Knollenblätterpilz ist kein böser Pilz, sagt sie. Er lebt in Freundschaft mit Eichen und Buchen. Er hilft ihnen mit seinen feinen Pilzfäden, Wasser und Nährstoffe aus dem Boden zu holen. Und die Bäume geben ihm Zucker. Im Wald ist er ein wichtiger Partner. Er ist nur nichts für unsere Pfanne.
+
+Lena sammelt heute immer noch Pilze. Steinpilze, Maronen, Pfifferlinge. Und jeden Pilz, den sie nicht kennt, lässt sie stehen. Oder sie bringt ihn zur Beratung. So wie du es in diesem Spiel tust.`}],
+q:[{q:'Wann bekommt man bei einer Knollenblätterpilz-Vergiftung meist die ersten Beschwerden?',o:['Nach wenigen Minuten','Erst nach vielen Stunden','Nie'],a:1},
+{q:'Welche Farbe haben die Lamellen des Knollenblätterpilzes?',o:['Weiß','Rosa','Schokoladenbraun'],a:0},
+{q:'Was hilft, den Pilz sicher zu bestimmen?',o:['Den Pilz knapp über dem Boden abschneiden','Den ganzen Pilz mit Knolle aufheben','Einen Silberlöffel hineinlegen'],a:1}]}
+];
+
+const erzAll=()=>ERZ.flatMap((g,gi)=>g.kap.map((c,ci)=>({gi,ci})));
+const erzSt=()=>{if(!st.erz)st.erz={n:0,l:-1,q:{}};return st.erz};
+// Bei jedem Besuch in einem neuen Waldstück wird ein neues Kapitel frei
+const erzNew=()=>{const e=erzSt();return e.l!==st.lvl&&e.n<erzAll().length};
+let er=null;
+const erzBtnHtml=()=>{const e=erzSt(),A=erzAll();
+  if(erzNew()){const x=A[e.n],g=ERZ[x.gi];return `<button class="erzBtn" type="button" data-erz="new"><i>📖</i><span><b>Die Beraterin hat eine Geschichte für dich</b>${g.n} · Kapitel ${x.ci+1} von ${g.kap.length}: ${g.kap[x.ci].t}</span></button>`}
+  if(e.n>=A.length)return `<button class="erzBtn" type="button" data-erz="last"><i>📖</i><span><b>Alle Geschichten gelesen</b>Im Fundbuch unter Geschichten kannst du sie jederzeit noch einmal lesen.</span></button>`;
+  const x=A[e.n-1];return x?`<button class="erzBtn" type="button" data-erz="last"><i>📖</i><span><b>Weiterlesen?</b>Das nächste Kapitel erzählt dir die Beraterin im nächsten Waldstück. Hier kannst du das letzte noch einmal lesen.</span></button>`:''};
+const erzPara=t=>t.split(/\n\n+/).map(p=>`<p>${p}</p>`).join('');
+const renderErz=()=>{const g=ERZ[er.gi],c=g.kap[er.ci],e=erzSt(),A=erzAll(),idx=A.findIndex(x=>x.gi===er.gi&&x.ci===er.ci);
+  const canNext=er.ci<g.kap.length-1&&idx+1<e.n,last=er.ci===g.kap.length-1,qd=e.q[g.k];
+  let body=`<h3>Kapitel ${er.ci+1}: ${c.t}</h3>`+(er.ci===0?`<p><i>${g.sub}</i></p>`:'')+erzPara(c.x);
+  if(last&&!er.quiz)body+=`<p><b>Ende.</b> ${qd==null?'Hast du gut aufgepasst? Beantworte drei Fragen, für jede richtige Antwort gibt es <b>2 Wissen</b>.':`Du hast im Rätsel ${qd} von ${g.q.length} Fragen richtig beantwortet.`}</p>`;
+  if(er.quiz){const q=g.q[er.qi];
+    body=`<h3>Rätsel zur Geschichte · Frage ${er.qi+1} von ${g.q.length}</h3><div class="wq"><p>${q.q}</p><div class="wqo">${q.o.map((t,i)=>`<button class="go ${er.pick!=null?(i===q.a?'ok':i===er.pick?'bad':'alt'):'alt'}" type="button" data-eq="${i}" ${er.pick!=null?'disabled':''}>${t}</button>`).join('')}</div>${er.pick!=null?`<p class="wqr">${er.pick===q.a?'Richtig! +2 Wissen':'Leider nicht. Richtig ist: <b>'+q.o[q.a]+'</b>'}</p>`:''}</div>`}
+  const img=er.quiz?'':`<img class="erzImg" src="img/geschichten/${g.k}_${er.ci+1}.webp" alt="${c.a}" onerror="this.remove()">`;
+  let nav;
+  if(er.quiz)nav=er.pick==null?'':er.qi<g.q.length-1?`<button class="go" type="button" data-en="qnext">Nächste Frage</button>`:`<button class="go" type="button" data-en="qend">Fertig</button>`;
+  else nav=`${er.ci>0?`<button class="go alt" type="button" data-en="prev">Zurück</button>`:''}${canNext?`<button class="go" type="button" data-en="next">Weiterlesen</button>`:''}${last&&qd==null?`<button class="go" type="button" data-en="quiz">Zum Rätsel</button>`:''}`;
+  $('erzC').innerHTML=`<div class="erzHd"><h2>${g.n}</h2><div class="erzDots">${g.kap.map((_,i)=>`<i class="${i<=er.ci?'on':''}"></i>`).join('')}</div></div><div class="erzBody">${img}${body}</div><div class="erzBar"><button class="go alt" type="button" data-en="close">Schließen</button>${!last&&!er.quiz&&!canNext?'<span class="erzHint">Wie geht es weiter? Das nächste Kapitel erzählt dir die Beraterin bei deinem nächsten Besuch.</span>':''}<div style="display:flex;gap:10px;flex-wrap:wrap">${nav}</div></div>`;
+  $('erzC').querySelector('.erzBody').scrollTop=0};
+const openErz=(gi,ci)=>{er={gi,ci,quiz:false};renderErz();$('erzP').style.display='grid';tune([392,523,659])};
+const closeErz=()=>{$('erzP').style.display='none';er=null;if($('hutP').style.display==='grid')renderHut();else if($('book').style.display&&$('book').style.display!=='none'&&tab==='G')renderBook()};
+$('erzC').addEventListener('click',ev=>{if(!er)return;const g=ERZ[er.gi],e=erzSt();
+  const q=ev.target.closest('[data-eq]');if(q&&er.pick==null){er.pick=+q.dataset.eq;if(er.pick===g.q[er.qi].a){er.ok++;st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);save();hud();renderErz();return}
+  const b=ev.target.closest('[data-en]');if(!b)return;const w=b.dataset.en;
+  if(w==='close'){closeErz();return}
+  if(w==='prev'){er.ci--;renderErz();return}
+  if(w==='next'){er.ci++;renderErz();return}
+  if(w==='quiz'){Object.assign(er,{quiz:true,qi:0,pick:null,ok:0});renderErz();return}
+  if(w==='qnext'){er.qi++;er.pick=null;renderErz();return}
+  if(w==='qend'){e.q[g.k]=er.ok;save();const ok=er.ok;closeErz();cele(S.lady,g.n,'Geschichte zu Ende gelesen',`Du hast ${ok} von ${g.q.length} Fragen richtig beantwortet und dafür <b>${ok*2} Wissen</b> bekommen. Im Fundbuch unter <b>Geschichten</b> kannst du sie jederzeit noch einmal lesen.`)}});
+const erzTake=()=>{const e=erzSt(),x=erzAll()[e.n];e.n++;e.l=st.lvl;st.know+=1;save();hud();openErz(x.gi,x.ci)};
+const erzBookHtml=()=>{const e=erzSt(),A=erzAll();
+  return `<div class="erzList"><b>Erzählungen der Beraterin</b> · ${e.n} von ${A.length} Kapiteln gelesen<br>${ERZ.map((g,gi)=>{const r=A.filter((x,i)=>x.gi===gi&&i<e.n).length;return `<div>${g.n}: ${r?g.kap.slice(0,r).map((c,ci)=>`<button class="go alt" type="button" data-erzb="${gi}.${ci}">${ci+1}. ${c.t}</button>`).join(''):'<small>noch nicht erzählt</small>'}</div>`}).join('')}<small>Jedes Mal, wenn du in einem neuen Waldstück zur Beraterin gehst, erzählt sie dir ein neues Kapitel.</small></div>`};
 const openHut=()=>{lastRes=check();htab='korb';wqQ=null;if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
 const newDem=()=>{st.dem={};[...Object.keys(REC),...Object.keys(SP)].forEach(k=>{st.dem[k]=+(0.8+R()*.55).toFixed(2)})};
 const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune([523,659,784]);
@@ -1401,6 +1692,7 @@ $('hutC').addEventListener('click',e=>{
   if(e.target.id==='hutClose'){$('hutP').style.display='none';drawMap();return}
   if(e.target.id==='nextBtn'){$('hutP').style.display='none';nextArea();return}
   const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;renderHut();return}
+  const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
   const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Finde erst ein paar Arten im Wald, dann kann ich dich abfragen.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
   const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
     wqQ.res=(ok?'<b>Richtig! +2 Wissen.</b> ':'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
@@ -1499,8 +1791,8 @@ $('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
 const renderBook=()=>{['P','K','B','V','T','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
-  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Titel erzählt dir die Beraterin ein Stück altes Waldwissen. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> Geschichten.`;
-    $('bookGrid').innerHTML=GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir die Beraterin ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
+  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Titel erzählt dir die Beraterin ein Stück altes Waldwissen. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> kurzen Geschichten. Dazu kommen die langen Erzählungen der Beraterin.`;
+    $('bookGrid').innerHTML=erzBookHtml()+GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir die Beraterin ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
   if(tab==='W'){const ks=Object.keys(FISCH),F=st.fische||{},f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
     $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
@@ -1547,6 +1839,7 @@ $('tabB').addEventListener('click',()=>{tab='B';renderBook()});
 $('tabV').addEventListener('click',()=>{tab='V';renderBook()});
 $('tabW').addEventListener('click',()=>{tab='W';renderBook()});
 $('tabG').addEventListener('click',()=>{tab='G';renderBook()});
+$('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-erzb]');if(!b)return;const [gi,ci]=b.dataset.erzb.split('.').map(Number);openErz(gi,ci)});
 if(ANGEL)$('tabW').hidden=false;
 $('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)playBird(b.dataset.play)});
 $('bookClose').addEventListener('click',()=>{$('book').style.display='none'});
@@ -1585,6 +1878,7 @@ $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
 $('reset').addEventListener('click',()=>{st=fresh();genMap();$('book').style.display='none';$('scene').style.display='none';cur=-1;drawMap();say(`Ein neuer Tag im Wald. ${where()} Viel Glück beim Suchen!`)});
 $('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent=sound?'Ton aus':'Ton an';if(sound)beep(660,.15)});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;
+  if($('erzP').style.display==='grid'){closeErz();return}
   if($('quizP').style.display==='grid'){closeQuiz();return}
   if($('angelP').style.display==='grid'){closeAngel();return}
   if($('book').style.display==='grid')$('book').style.display='none';else if($('hutP').style.display==='grid'){$('hutP').style.display='none';drawMap()}else if(cur>=0)closeScene()});
