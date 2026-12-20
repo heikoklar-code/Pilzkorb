@@ -89,6 +89,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .row svg{width:46px;height:46px;flex:none}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
+.wx{display:block;font-style:normal;text-align:left;font-size:13px;line-height:1.35;margin-top:6px;background:#f3ead2;border-radius:8px;padding:5px 8px}.wx.lock{color:#8a7a60}#bookGrid>.story{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;text-align:left}#bookGrid>.story>svg{width:60px;height:70px;flex:none}#bookGrid>.story p{margin:4px 0 0;font-size:15px;line-height:1.45}#bookGrid>.story.no{opacity:.6}#bookGrid>.story *{text-align:left}#bookGrid>.story b{font-size:17px}.go:disabled{opacity:.45;cursor:default}
 .hhead{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:6px}.hhead h2{margin:0}.htabs{margin:0}.hint{color:#5a4a3a;margin:4px 0 6px}.htabs .tab{min-height:38px;font-size:15px;padding:0 12px}.ruf{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #e6d6b8;border-radius:14px;padding:8px 12px;margin:8px 0}.ruf span{display:block;font-size:14px;color:#5a4a3a}.bar{height:8px;background:#efe3cc;border-radius:4px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:#c8642a}.money{text-align:center;flex:none}.money b{display:block;font:800 26px Grandstander,sans-serif;color:#a8741a}.money span{font-size:13px}.dem,.stage span.dem{display:inline;font-weight:800;font-size:12px;border-radius:8px;padding:0 6px;color:#fff}.dem.up{background:#3f7a2a}.dem.dn{background:#9a8a70}.stage.locked{opacity:.6}
 .row.bad{background:#fde6e0}.row.prot{background:#e8eefb}
 .row span{display:block;font-size:15px;color:#5a4a3a}
@@ -161,7 +162,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div id="msg"><div id="mi"></div><div id="mt"></div></div>
 <div class="panel" id="book"><div class="card">
 <h2>Fundbuch</h2>
-<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
+<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabG" type="button" aria-pressed="false">Geschichten</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
@@ -628,7 +629,7 @@ const beep=(f,d,type='sine',f2)=>{if(!sound)return;try{ac=ac||new AudioContext()
 const tune=ns=>ns.forEach((f,i)=>setTimeout(()=>beep(f,.18,'triangle'),i*120));
 const area=()=>AREAS[st.lvl%AREAS.length];
 const sea=()=>Math.floor(st.lvl/4)%4;
-const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi;
+const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi&&!SP[k].pr;
 const isH=k=>SP[k]&&SP[k].h;
 const growingH=se=>Object.keys(SP).filter(k=>{const v=SP[k];return v.h&&!v.twin&&v.s.includes(se)&&(st.hstage||0)>=(v.hneed||0)});
 const growing=se=>Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&st.stage>=(v.need||0)});
@@ -792,7 +793,7 @@ $('sceneSpots').addEventListener('click',e=>{const b=e.target.closest('.spot');i
 
 const allSpots=()=>st.map.places.flatMap(p=>p.spots);
 const leftHere=()=>allSpots().filter(s=>isM(s.it)&&!s.open).length;
-const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;
+const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Im Fundbuch gibt es jetzt Wissen „Für Kenner“.':ti===3?' Im Fundbuch gibt es jetzt Wissen „Für Experten“.':''}${GESCH[ti]?` Die Beraterin erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie im Fundbuch unter „Geschichten“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
 const say=(html,icon)=>{$('mi').innerHTML=icon?S[icon]:'';$('mt').innerHTML=html;const m=$('msg');m.classList.remove('hide');clearTimeout(msgT);
   msgT=setTimeout(()=>m.classList.add('hide'),Math.min(8000,2500+m.textContent.length*40))};
@@ -877,7 +878,8 @@ const wqMake=()=>{const K=knownK();if(!K.length)return null;
   for(let t=0;t<30;t++){const k=rnd(K),a=artOf(k),typ=rnd(['fakt','fakt','sicher','ort','doppel']);
     const same=Object.keys(a==='t'?SURP:a==='v'?BV:SP).filter(x=>x!==k&&artOf(x)===a&&(a!=='t'||WIS[x]));
     const pick2=arr=>shuffle(arr).slice(0,2);
-    if(typ==='fakt'&&wOf(k)&&same.length>=2){const w=rnd(wOf(k)),o=shuffle([k,...pick2(same)]);
+    const ti=tIdx();if(ti>=3&&WX[k]&&R()<.3){const ot=same.filter(x=>WX[x]),o=shuffle([k,...pick2(ot)]);if(ot.length>=2)return{q:`<b>Expertenfrage:</b> Wie heißt <b>${nmOf(k)}</b> in der Wissenschaft?`,o:o.map(x=>`<em>${WX[x][1]}</em>`),a:o.indexOf(k),x:`${nmOf(k)} heißt <em>${WX[k][1]}</em>. ${WX[k][2]}`}}
+    if(typ==='fakt'&&wOf(k)&&same.length>=2){const deep=ti>=2&&WX[k]&&!WX[k][0].includes(nmOf(k))&&R()<.5,w=deep?WX[k][0]:rnd(wOf(k)),o=shuffle([k,...pick2(same)]);
       return{q:`<b>Wusstest du?</b> ${w}<br>Zu wem passt das?`,o:o.map(nmOf),a:o.indexOf(k),x:`Das passt zu: <b>${nmOf(k)}</b>.`}}
     if(a==='f'&&typ!=='fakt'){const r=regel(k),others=[...new Set(Object.keys(FISCH).map(regel).filter(x=>x!==r))],o=shuffle([r,...pick2(others)]);
       return{q:`Welche Regel gilt im Spiel für ${FISCH[k].a==='der'?'den':FISCH[k].a} <b>${nmOf(k)}</b>?`,o,a:o.indexOf(r),x:`${nmOf(k)}: ${r}.`}}
@@ -895,7 +897,7 @@ let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
 const stageRows=(L,cur,attr,img)=>L.map((g,i)=>`<div class="stage"><div><b>${i+1}. ${g.n}</b><span>${g.t}</span></div>${cur>i?'<span class="done">Gelernt</span>':cur===i?`<button class="go" type="button" ${attr}="${i}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button>`:`<span class="lock">${g.c} Wissen</span>`}</div>`).join('');
-const priceOf=(k,dish)=>{let b=dish?REC[k].p*(.7+.15*Math.max(...st.dishes[k])):Math.max(1,SP[k].p*.6)*(SP[k].fi?((st.gstage||0)>=4?1.25:1):(!isM(k)&&(st.hstage||0)>=5)?1.25:1);
+const priceOf=(k,dish)=>{let b=dish?REC[k].p*(.7+.15*Math.max(...st.dishes[k])):Math.max(1,SP[k].p*.6)*(SP[k].fi?((st.gstage||0)>=4?1.25:1):SP[k].pr?1:(!isM(k)&&(st.hstage||0)>=5)?1.25:1);
   b*=(!dish&&fl('siebens')?1.2:1)*TITLES[tIdx()].m*((st.dem||{})[k]||1)*(st.stage>=8?1.2:1)*(own('stand')?1.2:1);return Math.max(1,Math.round(b))};
 const demTag=k=>{const d=(st.dem||{})[k]||1;return d>=1.15?' <span class="dem up">gefragt</span>':d<=.88?' <span class="dem dn">wenig gefragt</span>':''};
 const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
@@ -904,7 +906,8 @@ const korbHtml=res=>res.map(r=>`<div class="row ${r.cls}">${S[r.k]}<div><b>${SP[
   +rufHtml()+`<p>Wissen: <b>${st.know}</b> · Lernen kannst du unter <b>Wissen</b>, kochen in der <b>Küche</b>, verkaufen am <b>Markt</b>.</p>`;
 const wissenHtml=()=>wqHtml()+`<p>Du hast <b>${st.know} Wissen</b>. Damit bezahlst du neue Stufen.</p><h3>Pilzkunde</h3>`+stageRows(STAGES,st.stage,'data-learn')
   +`<h3>Kräuterwissen</h3>`+stageRows(HSTAGES,st.hstage||0,'data-hlearn')+`<h3>Kochkunst</h3>`+stageRows(CSTAGES,st.cstage||0,'data-clearn')+(ANGEL?`<h3>Gewässerkunde</h3>`+stageRows(GSTAGES,st.gstage||0,'data-glearn'):'');
-const cookHtml=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r),lk=(x.lv||0)>(st.cstage||0);
+const cookHtml=()=>cookHtml0()+vkHtml();
+const cookHtml0=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r),lk=(x.lv||0)>(st.cstage||0);
   return `<div class="stage ${lk?'locked':''}"><div><b>${x.n}</b>${st.cooked[r]?` <span class="stars">${'★'.repeat((st.ckStars||{})[r]||1)}</span>`:''}<span>${needTxt(r)} · +${x.p} Punkte</span></div>${lk?`<span class="lock">Ab ${CSTAGES[x.lv-1].n}</span>`:`<button class="go" type="button" data-cook="${r}" ${ok?'':'disabled'}>Kochen</button>`}</div>`}).join('')
   +'<small>Wie man die Gerichte in echt kocht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.</small>';
 const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].length),rk=Object.keys(st.vorrat).filter(k=>st.vorrat[k]>0&&SP[k]&&!SP[k].twin);
@@ -1127,6 +1130,171 @@ if(ANGEL){
  S.eisvogel=`<svg viewBox="0 0 80 80">${MOTIV('eisvogel')}</svg>`;
  Object.keys(KOEDER).forEach(k=>S['kd_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/koeder_${k}.webp" width="80" height="80"/></svg>`);
 }
+// ===== Mehr Wissen: „Für Kenner“ (ab Waldkenner) und „Für Experten“ (ab Pilzexperte) =====
+// Form: key:['Kenner-Text','Lateinischer Name','Experten-Text']
+const WX={
+ stein:['Getrocknet wird sein Aroma noch kräftiger. Darum ist er der beliebteste Trockenpilz.','Boletus edulis','„edulis“ heißt essbar. Sein Pilzgeflecht lebt mit den Wurzeln von Bäumen zusammen: Der Pilz liefert Wasser und Mineralstoffe, der Baum gibt ihm Zucker.'],
+ pfiff:['Er wird beim Trocknen zäh. Besser kurz braten oder gebraten einfrieren.','Cantharellus cibarius','„cantharos“ ist ein griechischer Becher, „cibarius“ heißt „zum Essen“. Er lässt sich bis heute kaum züchten, darum stammen alle Pfifferlinge im Handel aus der Natur.'],
+ maron:['Er ist ein guter Trockenpilz und taucht oft in großen Mengen auf, wenn der Herbst feucht ist.','Imleria badia','„badius“ heißt kastanienbraun. Früher stand er bei den Steinpilzen in der Gattung Boletus.'],
+ morchel:['Getrocknete Morcheln sind teuer und sehr aromatisch. Auch getrocknet müssen sie gut gegart werden.','Morchella esculenta','„esculenta“ heißt essbar. Morcheln erscheinen oft dort, wo der Boden gestört wurde, zum Beispiel nach Waldbränden oder an Wegrändern.'],
+ samt:['Er hält Frost aus und wächst weiter, wenn es wieder taut. Darum ist er einer der wenigen Winterpilze.','Flammulina velutipes','„velutipes“ heißt samtfüßig. Die Zuchtform Enoki wächst im Dunkeln, darum ist sie weiß und hat lange, dünne Stiele.'],
+ auster:['Er wird auf Stroh, Holz und sogar auf Kaffeesatz gezüchtet.','Pleurotus ostreatus','„ostreatus“ heißt austernförmig. Sein Pilzgeflecht kann winzige Fadenwürmer lähmen und verdauen. So holt er sich Stickstoff, der im Holz fehlt.'],
+ rotkappe:['Rotkappen färben sich beim Garen fast schwarz. Das sieht seltsam aus, ist aber harmlos.','Leccinum aurantiacum','„aurantiacum“ heißt orange. Es gibt mehrere Rotkappen-Arten, jede lebt mit einem anderen Baum: Espe, Birke oder Kiefer.'],
+ glucke:['Sie wächst oft viele Jahre an derselben Stelle. Gute Sammler merken sich solche Plätze.','Sparassis crispa','„crispa“ heißt kraus. Sie ist ein Parasit, der die Wurzeln von Kiefern befällt und ihr Holz zersetzt.'],
+ parasol:['Man isst nur den Hut. Paniert wie ein Schnitzel ist er ein Klassiker.','Macrolepiota procera','„procera“ heißt hoch gewachsen. Der verschiebbare Ring ist ein wichtiges Merkmal, denn kleine, giftige Schirmlinge haben einen festen Ring.'],
+ tintling:['Man muss ihn noch am Sammeltag verarbeiten, sonst zerfließt er schon im Korb.','Coprinus comatus','„comatus“ heißt behaart, wegen der zotteligen Schuppen. Das Zerfließen ist kein Verfaulen: Der Pilz löst sich von unten nach oben auf und gibt so seine Sporen frei.'],
+ galle:['Sein bitterer Geschmack geht beim Kochen nicht weg, er wird eher stärker.','Tylopilus felleus','„felleus“ heißt gallig. Das Netz an seinem Stiel ist dunkel. Beim Steinpilz ist es hell, das ist der sicherste Unterschied.'],
+ falschpf:['Er macht manchen Menschen Bauchweh. Darum lässt man ihn besser stehen.','Hygrophoropsis aurantiaca','„aurantiaca“ heißt orange. Trotz des Namens ist er mit dem echten Pfifferling nicht näher verwandt.'],
+ lorchel:['Ihr Gift kann sogar beim Kochen aus dem Dampf eingeatmet werden.','Gyromitra esculenta','„esculenta“ heißt ausgerechnet „essbar“, denn früher galt sie als Speisepilz. Ihr Gift Gyromitrin schädigt Leber und Nerven.'],
+ gifth:['Er wächst manchmal direkt neben Stockschwämmchen. Darum sammeln Kenner Pilze an Holz nur, wenn sie ganz sicher sind.','Galerina marginata','„marginata“ heißt gerandet. Wie der Knollenblätterpilz enthält er Amatoxine, die erst nach vielen Stunden die Leber angreifen.'],
+ birken:['Er wird beim Braten schnell weich. Junge, feste Pilze schmecken am besten.','Leccinum scabrum','„scabrum“ heißt rau, wegen der Schüppchen am Stiel. Er lebt nur mit Birken zusammen, auch mit Birken mitten in der Stadt.'],
+ semmel:['Ältere Pilze schmecken etwas bitter. Man kocht sie kurz ab und gießt das Wasser weg.','Hydnum repandum','„repandum“ heißt geschweift, wegen des welligen Hutrands. Statt Lamellen hat er Stacheln, an denen die Sporen reifen.'],
+ mai:['Er wächst oft an denselben Stellen in Ringen, die jedes Jahr ein Stück größer werden.','Calocybe gambosa','Solche Ringe heißen Hexenringe. Das Pilzgeflecht wächst unter der Erde nach außen, und die Fruchtkörper erscheinen am Rand.'],
+ judas:['Getrocknet hält er sich sehr lange. In Wasser quillt er wieder auf wie frisch.','Auricularia auricula-judae','Der Name heißt „Ohr des Judas“. Nach einer alten Legende hat sich Judas an einem Holunder erhängt, an dem dieser Pilz besonders oft wächst.'],
+ schwefel:['Man isst nur junge, weiche Ränder, immer gut gegart. Manche Menschen vertragen ihn trotzdem nicht.','Laetiporus sulphureus','„sulphureus“ heißt schwefelgelb. Er macht das Holz im Inneren eines Baums braun und brüchig, oft lange bevor man es außen sieht.'],
+ champ:['Er braucht Wiesen, auf denen Tiere weiden und düngen. Solche Weiden werden seltener, darum auch er.','Agaricus campestris','„campestris“ heißt „auf dem Feld“. Der Zuchtchampignon ist ein naher Verwandter, Agaricus bisporus.'],
+ bovist:['In Scheiben geschnitten und paniert schmeckt er ähnlich wie ein Schnitzel.','Calvatia gigantea','„gigantea“ heißt riesig. Ein großer Pilz kann Billionen Sporen enthalten, die der Wind verteilt.'],
+ taeub:['Täublinge ohne scharfen Geschmack sind essbar. Prüfen sollten das aber nur Fachleute.','Russula cyanoxantha','„cyanoxantha“ heißt blau-gelb. Sein Fleisch bricht wie Kreide, weil es aus runden Zellen gebaut ist statt aus langen Fäden.'],
+ hexen:['Er schmeckt gegart sehr gut und hat kaum Maden. Roh oder zu kurz gegart ist er giftig.','Neoboletus erythropus','„erythropus“ heißt rotfüßig. Das Blauen kommt von Stoffen im Fleisch, die mit dem Sauerstoff der Luft reagieren.'],
+ knolle:['Fast alle tödlichen Pilzvergiftungen in Europa gehen auf ihn zurück.','Amanita phalloides','Sein Gift heißt Amanitin. Es wird beim Kochen und Trocknen nicht zerstört. Zuerst ist einem nur übel, dann geht es scheinbar besser, während die Leber schon Schaden nimmt.'],
+ satans:['Er ist so selten, dass er auf der Roten Liste steht.','Rubroboletus satanas','„rubro“ heißt rot. Er braucht warme Kalkböden. Bei uns findet man ihn darum vor allem in warmen Gegenden.'],
+ trueffel:['In Deutschland sind alle Trüffel besonders geschützt. Man darf sie in der Natur nicht sammeln.','Tuber aestivum','Die Burgunder- oder Sommertrüffel wächst auch bei uns. Ihr Duft lockt Tiere an, die sie ausgraben und so die Sporen verbreiten.'],
+ flieg:['Getrocknet oder gekocht bleibt er giftig. Er ist kein harmloser Glückspilz.','Amanita muscaria','„musca“ heißt Fliege. Früher legte man ihn in gezuckerte Milch, um Fliegen anzulocken und zu betäuben. Seine Gifte heißen Ibotensäure und Muscimol.'],
+ hallim:['Man kocht ihn vorher ab und gießt das Wasser weg. Erst dann wird er gebraten.','Armillaria mellea','„mellea“ heißt honiggelb. Der Name Hallimasch soll von „Heil im Arsch“ kommen, weil roh oder zu kurz gegart stark abführend wirkt.'],
+ schwefk:['Er ist das ganze Jahr zu finden, auch im Winter. Darum ist er so oft der falsche Hallimasch im Korb.','Hypholoma fasciculare','„fasciculare“ heißt büschelig. Er zersetzt totes Holz und hilft so dem Wald, Nährstoffe zurückzugewinnen.'],
+ perl:['Man muss ihn gründlich garen. Roh ist er giftig.','Amanita rubescens','„rubescens“ heißt errötend. Er ist eng mit dem Pantherpilz verwandt. Darum ist das Röten das wichtigste Merkmal.'],
+ panther:['Seine Gifte wirken wie die des Fliegenpilzes, aber stärker.','Amanita pantherina','Seinen Namen hat er von den weißen Flocken auf dem braunen Hut, die an ein Pantherfell erinnern.'],
+ edelr:['Er ist ein beliebter Speisepilz, aber oft voller Maden. Junge Pilze sind am besten.','Lactarius deliciosus','„deliciosus“ heißt köstlich. Milchlinge haben Milchröhren im Fleisch, darum tritt beim Anschneiden Milch aus.'],
+ birkr:['In Osteuropa wird er eingelegt und lange gewässert. Das ist aber riskant und nichts für Anfänger.','Lactarius torminosus','„torminosus“ heißt „Bauchgrimmen machend“. Seine scharfe Milch reizt Magen und Darm.'],
+ risspilz:['Risspilze sind schwer zu bestimmen. Viele Arten sind giftig.','Inosperma erubescens','„erubescens“ heißt errötend. Sein Gift Muskarin löst Schweiß, Tränenfluss und Speichel aus.'],
+ schirml:['Für Sammler gilt: Schirmlinge unter 10 Zentimetern Hutbreite lässt man stehen.','Lepiota brunneoincarnata','Er enthält Amatoxine wie der Knollenblätterpilz, obwohl er zu einer ganz anderen Pilzgruppe gehört.'],
+ butter:['Man zieht die schleimige Huthaut ab. Getrocknet ist er ein guter Würzpilz.','Suillus luteus','„luteus“ heißt gelb. Schmierröhrlinge wie er leben meist mit Kiefern oder Lärchen zusammen.'],
+ toten:['Getrocknet und gemahlen ist sie ein sehr kräftiges Pilzpulver.','Craterellus cornucopioides','„cornucopia“ ist das Füllhorn. Den unheimlichen deutschen Namen hat sie, weil sie um Allerseelen wächst und schwarz ist.'],
+ ochsen:['Man schneidet sie in dünne Scheiben und brät sie. Säure und Gerbstoffe machen den Geschmack herb.','Fistulina hepatica','„hepatica“ heißt leberartig. Unter dem Hut stehen die Röhren einzeln, nicht zusammengewachsen. Das ist bei Pilzen selten.'],
+ krempl:['Die Gefahr ist eine Allergie. Sie kann auch dann auftreten, wenn man ihn früher gut vertragen hat.','Paxillus involutus','„involutus“ heißt eingerollt. Das Paxillus-Syndrom ist eine Reaktion des Immunsystems, die rote Blutkörperchen zerstört.'],
+ baer:['Pflücke immer nur einzelne Blätter, nie die ganze Pflanze. So wächst er im nächsten Jahr wieder.','Allium ursinum','„ursinum“ heißt Bären-. Man erzählte sich, dass Bären ihn nach dem Winterschlaf fressen. Sein Duft kommt von Schwefelstoffen wie beim Knoblauch.'],
+ nessel:['Junge Blätter enthalten viel Eisen und Eiweiß. Getrocknet ergeben sie einen milden Tee.','Urtica dioica','„dioica“ heißt zweihäusig: Es gibt männliche und weibliche Pflanzen. Aus ihren Fasern hat man früher Stoff gewebt, den Nesselstoff.'],
+ heidel:['Wilde Heidelbeeren färben Mund und Zunge blau, Zuchtheidelbeeren sind innen hell.','Vaccinium myrtillus','Der blaue Farbstoff heißt Anthocyan. Früher hat man mit Heidelbeeren Stoffe und Wolle gefärbt.'],
+ brom:['Die jungen Blätter ergeben einen milden Tee, der früher als Ersatz für schwarzen Tee diente.','Rubus fruticosus','Fachleute zählen in Europa Hunderte Brombeer-Kleinarten. Brombeeren sind keine echten Beeren, sondern Sammelsteinfrüchte.'],
+ hasel:['Die Kätzchen blühen schon im Februar. Sie sind eine wichtige erste Nahrung für Bienen.','Corylus avellana','„avellana“ kommt von der Stadt Avella in Italien. Haselruten sind biegsam und wurden für Zäune und Körbe verwendet.'],
+ hage:['Hagebutten enthalten viel Vitamin C. Getrocknet halten sie den ganzen Winter.','Rosa canina','„canina“ heißt Hunds-. Sie heißt Hundsrose. Die Hagebutte ist eine Sammelnussfrucht: Die Kerne darin sind die eigentlichen Früchte.'],
+ waldm:['Er duftet erst richtig, wenn er welkt. Darum lässt man ihn vor dem Verwenden anwelken.','Galium odoratum','„odoratum“ heißt duftend. Der Duft kommt vom Stoff Cumarin. In großen Mengen verursacht er Kopfschmerzen, darum nimmt man nur wenig.'],
+ himb:['Waldhimbeeren sind kleiner als Gartenhimbeeren, aber oft aromatischer.','Rubus idaeus','„idaeus“ bezieht sich auf den Berg Ida. Die Pflanze treibt jedes Jahr neue Ruten, die erst im zweiten Jahr Früchte tragen.'],
+ holu:['Aus den Blüten im Frühsommer macht man Sirup, aus den Beeren im Herbst Saft und Gelee. Beides immer erhitzen.','Sambucus nigra','„nigra“ heißt schwarz. Rohe Beeren, Blätter und Stiele enthalten Stoffe, die Übelkeit machen. Beim Erhitzen werden sie zerstört.'],
+ schlehe:['Nach dem ersten Frost schmecken Schlehen milder. Heute legt man sie dafür auch in den Gefrierschrank.','Prunus spinosa','„spinosa“ heißt dornig. Schlehenhecken sind wichtige Brutplätze für Vögel, weil die Dornen Feinde fernhalten.'],
+ sauer:['Ein paar Blätter schmecken frisch und säuerlich. Große Mengen sollte man nicht essen.','Oxalis acetosella','Der Geschmack kommt von Oxalsäure. Bei starker Sonne oder in der Nacht klappen die Blätter zusammen wie ein Schirm.'],
+ erdb:['Walderdbeeren sind winzig, schmecken aber viel intensiver als Gartenerdbeeren.','Fragaria vesca','„vesca“ heißt essbar. Die kleinen gelben Punkte auf der Frucht sind die eigentlichen Früchte, kleine Nüsschen.'],
+ kast:['Esskastanien kann man rösten, kochen oder zu Mehl mahlen. In Bergregionen war Kastanienmehl früher ein Grundnahrungsmittel.','Castanea sativa','„sativa“ heißt angebaut. Die Römer brachten den Baum nach Mitteleuropa. Ihr Holz ist sehr haltbar.'],
+ wach:['Wacholderbeeren würzen Sauerkraut, Wild und Pilzgerichte. Nur wenige Beeren nehmen.','Juniperus communis','Die „Beeren“ sind in Wirklichkeit kleine Zapfen. Sie brauchen zwei bis drei Jahre, bis sie blau und reif sind.'],
+ maigl:['Auch das Wasser aus einer Vase mit Maiglöckchen ist giftig.','Convallaria majalis','„majalis“ heißt „zum Mai gehörend“. Ihre Giftstoffe wirken auf das Herz. In der Medizin wurden ähnliche Stoffe genau dafür genutzt.'],
+ herbstz:['Im Frühling sieht man nur Blätter und Samenkapseln, die Blüte kommt erst im Herbst.','Colchicum autumnale','„autumnale“ heißt herbstlich. Ihr Gift Colchicin hemmt die Zellteilung. Schon wenige Gramm Blätter können tödlich sein.'],
+ toll:['Schon wenige Beeren können für Kinder lebensgefährlich sein.','Atropa belladonna','„bella donna“ heißt schöne Frau. Früher tropften sich Frauen den Saft in die Augen, weil große Pupillen als schön galten. Der Stoff Atropin wird bis heute beim Augenarzt verwendet.'],
+ zwerg:['Er wächst nicht als Strauch, sondern als Staude, die im Winter abstirbt.','Sambucus ebulus','Er ist ein naher Verwandter des Schwarzen Holunders, aber alle Teile sind giftig, auch gekocht.'],
+ ross:['Rosskastanien sind gutes Winterfutter für Wild. Darum sammeln manche Förster sie.','Aesculus hippocastanum','„hippo“ heißt Pferd. Ihre Saponine schäumen in Wasser. Früher hat man damit Wäsche gewaschen.'],
+ efeu:['Efeu blüht erst im Herbst und ist dann eine der letzten Nahrungsquellen für Bienen.','Hedera helix','Efeu ist kein Schmarotzer: Er hält sich mit Haftwurzeln fest, holt sein Wasser aber aus dem eigenen Boden.'],
+ giersch:['Gärtner mögen ihn nicht, weil er sich stark ausbreitet. Köche schätzen ihn als Wildgemüse.','Aegopodium podagraria','„podagra“ heißt Gicht. Früher legte man die Blätter gegen Gichtschmerzen auf.'],
+ schierl:['Schon kleine Mengen können tödlich sein. Er riecht unangenehm nach Mäusen.','Conium maculatum','„maculatum“ heißt gefleckt. Mit einem Schierlingsbecher wurde im alten Athen der Philosoph Sokrates hingerichtet.'],
+ taubn:['Ihre Blüten kann man aussaugen, sie schmecken süß nach Nektar.','Lamium album','„album“ heißt weiß. Ihre Blüten sind so gebaut, dass vor allem Hummeln an den Nektar kommen.'],
+ aron:['Alle Teile sind giftig und brennen im Mund.','Arum maculatum','Seine Blüte ist eine Kesselfalle: Sie lockt mit Aasgeruch kleine Mücken an, hält sie über Nacht fest und lässt sie mit Blütenstaub beladen wieder frei.'],
+ einbeere:['Sie wächst in feuchten Laubwäldern, oft in großen Gruppen.','Paris quadrifolia','„quadrifolia“ heißt vierblättrig. Ihr Gift reizt Magen und Darm.'],
+ preisel:['Sie halten sich lange, weil sie von Natur aus Benzoesäure enthalten. Die schützt vor Schimmel.','Vaccinium vitis-idaea','Früher hat man Preiselbeeren roh mit Zucker gerührt und monatelang ohne Kühlschrank aufbewahrt.'],
+ hecken:['Die Beeren hängen immer zu zweit an einem Stiel.','Lonicera xylosteum','Sie gehört zu den Geißblattgewächsen. Ihr Holz ist sehr hart und wurde früher für Pfeifenrohre genutzt.'],
+ vogelb:['Vogelbeeren werden durch Kochen genießbar. Nach dem Frost sind sie milder.','Sorbus aucuparia','„aucuparia“ kommt von „aves capere“, Vögel fangen. Vogelfänger lockten mit den Beeren Vögel in ihre Netze.'],
+ schneeb:['Seine Blüten sehen aus wie Schneebälle, daher der Name.','Viburnum opulus','Nur die äußeren, großen Blüten sind auffällig, aber unfruchtbar. Sie locken Insekten zu den kleinen, fruchtbaren Blüten in der Mitte.'],
+ johb:['Schwarze Johannisbeeren haben mehr Vitamin C als Zitronen.','Ribes nigrum','Die Blätter duften stark. Man hat sie früher für Tee genutzt.'],
+ ligu:['Liguster ist eine beliebte Heckenpflanze in Gärten.','Ligustrum vulgare','Er ist mit dem Olivenbaum verwandt. Seine Beeren sind für Menschen giftig, Vögel fressen sie aber.'],
+ vkirsch:['Vogelkirschen sind kleiner und herber als Süßkirschen. Die Kerne nie zerbeißen.','Prunus avium','„avium“ heißt „der Vögel“. Sie ist die Wildform unserer Süßkirsche. Ihr Holz ist ein wertvolles Möbelholz.'],
+ korn:['Sie blüht schon im März, lange vor den Blättern. Die Früchte reifen erst im Spätsommer.','Cornus mas','Ihr Holz ist so hart und schwer, dass es im Wasser untergeht. Früher machte man daraus Werkzeugstiele und Speere.'],
+ seidel:['Schon das Kauen weniger Beeren kann gefährlich sein. Er ist außerdem besonders geschützt.','Daphne mezereum','Er blüht im Vorfrühling, bevor die Blätter kommen, und duftet stark. Sein Gift Mezerein reizt Haut und Schleimhäute.'],
+ rholu:['Er blüht und fruchtet früher als der Schwarze Holunder.','Sambucus racemosa','„racemosa“ heißt traubig. Die Samen sind giftig. Ohne Kerne gekocht wurden die Beeren früher trotzdem verwendet, aber das ist riskant.'],
+ schein:['Sie ist nicht giftig, schmeckt aber nach nichts.','Potentilla indica','Sie stammt aus Asien und kam als Zierpflanze zu uns. Von dort ist sie in die Natur ausgewandert.'],
+ eibe:['Alles an ihr ist giftig, außer dem roten Fruchtfleisch. Der Samen darin ist sehr giftig, darum: Finger weg.','Taxus baccata','Eiben können über 1000 Jahre alt werden. Ihr Holz ist zäh und elastisch. Der Bogen der Gletschermumie Ötzi war aus Eibenholz.'],
+ bueckr:['Buchen tragen nur alle paar Jahre sehr viele Bucheckern. Das nennt man ein Mastjahr.','Fagus sylvatica','In Mastjahren gibt es so viele Bucheckern, dass Tiere nicht alle fressen können. So bleiben genug für neue Bäume übrig.'],
+ eichl:['Früher trieb man Schweine in den Wald, damit sie sich an Eicheln satt fressen. Das hieß Eichelmast.','Quercus robur','Eicheln enthalten viele Gerbstoffe. Die werden durch langes Wässern und Rösten entfernt.'],
+ schluess:['Sie ist geschützt und darf nicht gepflückt werden.','Primula veris','„veris“ heißt „des Frühlings“. Die Blüten werden von Hummeln und Schmetterlingen bestäubt.'],
+ igel:['Igel brauchen Laubhaufen und Hecken als Versteck. Ein aufgeräumter Garten hilft ihnen nicht.','Erinaceus europaeus','Im Winterschlaf sinkt seine Körpertemperatur von etwa 35 auf 5 Grad, und sein Herz schlägt nur noch wenige Male pro Minute.'],
+ hoernchen:['Seine Farbe reicht von fuchsrot bis fast schwarz. Beide sind dieselbe Art.','Sciurus vulgaris','„Sciurus“ kommt aus dem Griechischen und heißt „Schattenschwanz“, weil es sich mit dem buschigen Schwanz Schatten spenden kann.'],
+ frosch:['Der Grasfrosch ist einer der ersten Lurche, die im Frühling zu den Laichgewässern wandern.','Rana temporaria','Viele Grasfrösche überwintern am Grund von Teichen und atmen dabei nur über die Haut.'],
+ eule:['Er ist die häufigste Eule in unseren Wäldern und Parks.','Strix aluco','Seine Augen sind so groß, dass sie sich nicht drehen können. Darum dreht er den ganzen Kopf.'],
+ kaefer:['Eine Larve frisst in ihrem Leben mehrere Hundert Blattläuse.','Coccinella septempunctata','„septempunctata“ heißt siebenpunktig. Der Name Marienkäfer kommt von der Jungfrau Maria. Er galt als Glücksbringer.'],
+ schnecke:['Sie kann viele Jahre alt werden. Im Winter zieht sie sich in ihr Haus zurück.','Helix pomatia','Jede Weinbergschnecke ist zugleich männlich und weiblich. Früher war sie eine Fastenspeise, weil sie nicht als Fleisch galt.'],
+ reh:['Rehe sind keine kleinen Hirsche, sondern eine eigene Art.','Capreolus capreolus','Rehe paaren sich im Sommer, aber der Keim wächst erst ab Dezember. Diese Keimruhe sorgt dafür, dass die Kitze im Frühling zur Welt kommen.'],
+ fuchs:['Füchse leben auch mitten in Städten. Sie sind Kulturfolger.','Vulpes vulpes','Füchse jagen vor allem Mäuse. Ein Fuchs fängt im Jahr Tausende davon und hilft so Bauern und Förstern.'],
+ specht:['Seine Höhlen werden später von Meisen, Kleibern und Fledermäusen bewohnt.','Dendrocopos major','Sein Gehirn liegt eng im Schädel und ist gut gepolstert. Darum bekommt er beim Klopfen keine Gehirnerschütterung.'],
+ dachs:['Ein Dachsbau wird oft über viele Generationen genutzt.','Meles meles','Manche Dachsbaue sind über hundert Jahre alt und haben Dutzende Eingänge.'],
+ frischling:['Die Mutter heißt Bache, der Vater Keiler.','Sus scrofa','Wildschweine riechen sehr gut. Darum wurden ihre Verwandten, die Hausschweine, früher für die Trüffelsuche eingesetzt.'],
+ salamander:['Er braucht saubere, kühle Bäche für seine Larven.','Salamandra salamandra','Das Weibchen legt keine Eier, sondern setzt fertige Larven ins Wasser ab. Ein eingeschleppter Hautpilz bedroht ihn heute.'],
+ hirschk:['Er braucht alte Eichen und totes Holz. Ohne alte Bäume gibt es ihn nicht.','Lucanus cervus','Die Männchen kämpfen mit ihren großen Oberkiefern um die Weibchen. Als fertiger Käfer lebt er nur wenige Wochen.'],
+ hase:['Feldhasen leben auf Feldern und Lichtungen, nicht in Bauen. Kaninchen graben Baue.','Lepus europaeus','Hasen fressen einen Teil ihres eigenen Kots noch einmal. So holen sie mehr Nährstoffe aus der Pflanzennahrung.'],
+ hirsch:['Das Geweih wächst unter einer behaarten Haut, dem Bast. Später fegt er ihn an Bäumen ab.','Cervus elaphus','Ein Hirschgeweih gehört zu dem Gewebe, das bei Säugetieren am schnellsten wächst.'],
+ marder:['Er braucht alte Wälder mit Baumhöhlen.','Martes martes','Er jagt sogar Eichhörnchen in den Baumkronen. Sein Steinmarder-Verwandter lebt eher in Dörfern und beißt manchmal Autokabel an.'],
+ siebens:['Vor dem Winterschlaf frisst er sich ein dickes Fettpolster an.','Glis glis','Die alten Römer mästeten Siebenschläfer in Tontöpfen und aßen sie als Leckerbissen.'],
+ blindschl:['Sie ist eine Freundin der Gärtner, weil sie Nacktschnecken frisst.','Anguis fragilis','„fragilis“ heißt zerbrechlich. Bei Gefahr wirft sie ihren Schwanz ab. Er wächst aber nur als kurzer Stummel nach.'],
+ kroete:['Im Frühling helfen Menschen an Krötenzäunen, damit die Tiere sicher über die Straße kommen.','Bufo bufo','Erdkröten können viele Jahre alt werden und finden immer wieder zu ihrem Heimatgewässer zurück.'],
+ ameise:['Ameisen tragen Samen von Veilchen und anderen Pflanzen in ihr Nest und verbreiten sie so.','Formica rufa','Ein Waldameisenhaufen wird gewärmt: Im Frühling sonnen sich Arbeiterinnen und tragen die Wärme ins Nest.'],
+ langohr:['Es sammelt Insekten auch direkt von Blättern ab.','Plecotus auritus','Es hört so gut, dass es Beute oft nur an ihren Geräuschen findet, ganz ohne laute Rufe.'],
+ kaiserm:['Die Weibchen legen ihre Eier an Baumrinde, ganz in der Nähe von Veilchen.','Argynnis paphia','Die Raupen schlüpfen im Herbst, überwintern ohne zu fressen und wandern im Frühling zu den Veilchen.'],
+ wildkatze:['Sie lebt in großen, ruhigen Wäldern. Neue grüne Verbindungen helfen ihr, sich auszubreiten.','Felis silvestris','Forscher zählen Wildkatzen mit Holzpfählen, die nach Baldrian riechen. Die Katzen reiben sich daran, und man untersucht die Haare.'],
+ eisvogel:['Er braucht klares Wasser, damit er seine Beute sehen kann.','Alcedo atthis','Er heißt auch „fliegender Edelstein“. Im Sturzflug schließt er die Augen mit einer durchsichtigen Haut.'],
+ kuckuck:['Er legt seine Eier in fremde Nester, zum Beispiel bei Teichrohrsängern.','Cuculus canorus','„canorus“ heißt klangvoll. Junge Kuckucke werfen die anderen Eier aus dem Nest und lassen sich allein füttern.'],
+ buchfink:['Im Winter sieht man oft Gruppen, in denen nur Männchen sind.','Fringilla coelebs','„coelebs“ heißt Junggeselle, weil im Winter oft nur die Männchen bei uns bleiben.'],
+ kohlmeise:['Sie lernt schnell und kann sogar Nüsse und Kerne aus Futterhäusern holen.','Parus major','Kohlmeisen haben Dutzende verschiedene Rufe. Mit manchen warnen sie vor Greifvögeln, mit anderen vor Katzen.'],
+ zilpzalp:['Er wiegt nur etwa 8 Gramm und zieht trotzdem bis ans Mittelmeer.','Phylloscopus collybita','„Phylloscopus“ heißt „Blattspäher“. Er sucht seine Nahrung zwischen Blättern.'],
+ amsel:['Früher war die Amsel ein scheuer Waldvogel. Erst seit etwa 200 Jahren lebt sie auch in Städten.','Turdus merula','Stadtamseln singen oft früher am Morgen und lauter als Waldamseln, weil es in der Stadt lauter ist.'],
+ rotkehlchen:['Es singt auch im Winter, um sein Revier zu verteidigen.','Erithacus rubecula','Männchen und Weibchen sehen fast gleich aus, und beide singen.'],
+ zaunkoenig:['Das Männchen baut mehrere Nester. Das Weibchen sucht sich eins aus.','Troglodytes troglodytes','„Troglodytes“ heißt Höhlenbewohner. Nach einer Fabel wurde er König der Vögel, weil er sich im Gefieder des Adlers versteckte und noch höher flog.'],
+ ringeltaube:['Sie füttert ihre Jungen mit Kropfmilch, einem Brei aus dem eigenen Kropf.','Columba palumbus','Ringeltauben sind sehr anpassungsfähig. Heute leben sie auch in Städten.'],
+ eichelhaeher:['Er versteckt im Herbst Tausende Eicheln, und viele davon findet er nicht wieder.','Garrulus glandarius','„glandarius“ heißt „zu den Eicheln gehörig“. Der Eichelhäher pflanzt so ganze Eichenwälder. Er kann sogar die Rufe anderer Vögel nachmachen.'],
+ schwarzspecht:['Er ist der größte Specht in Europa.','Dryocopus martius','Seine großen Höhlen nutzen später Hohltauben, Käuze und Fledermäuse. Darum gilt er als „Baumeister des Waldes“.'],
+ waldkauz:['Er ist die häufigste Eule in unseren Wäldern.','Strix aluco','Waldkäuze bleiben oft ein Leben lang im selben Revier und mit demselben Partner zusammen.'],
+ buntspecht:['Er klemmt Zapfen in Spalten, um die Samen herauszuholen. Solche Stellen heißen Spechtschmieden.','Dendrocopos major','Im Frühling trommelt er so laut, dass man ihn hunderte Meter weit hört.'],
+ forelle:['Sie lebt nur in sauberem, kühlem Wasser und zeigt so an, dass ein Bach gesund ist.','Salmo trutta fario','Bach-, See- und Meerforelle gehören zur selben Art. Die Meerforelle wandert ins Meer und kommt zum Laichen zurück.'],
+ aesche:['Nach ihr ist ein ganzer Flussabschnitt benannt, die Äschenregion.','Thymallus thymallus','Das Männchen bedeckt das Weibchen beim Laichen mit seiner großen Rückenflosse.'],
+ groppe:['Sie ist nachts aktiv und versteckt sich tagsüber unter Steinen.','Cottus gobio','Sie ist in der Europäischen Union besonders geschützt. Sie braucht lockeres, sauberes Kiesbett.'],
+ rotauge:['Es ist einer der häufigsten Fische in unseren Seen und langsamen Flüssen.','Rutilus rutilus','„rutilus“ heißt rötlich. Rotaugen sind wichtige Beute für Hechte, Kormorane und Eisvögel.'],
+ barsch:['Junge Barsche jagen in Schwärmen kleine Fische.','Perca fluviatilis','„fluviatilis“ heißt „im Fluss lebend“. Seine Färbung passt sich der Umgebung an: In klarem Wasser ist er heller.'],
+ hecht:['Er wartet reglos und schießt dann in Bruchteilen einer Sekunde vor.','Esox lucius','Weibliche Hechte werden viel größer als männliche. Große Hechte fressen sogar Frösche und junge Enten.'],
+ aal:['Aale sind stark gefährdet. Hindernisse wie Wasserkraftwerke versperren ihnen den Weg.','Anguilla anguilla','Junge Aale treiben als durchsichtige Glasaale von der Sargassosee bis zu uns. Wo genau sie geboren werden, hat noch niemand beobachtet.'],
+ krebs:['Er braucht sauberes Wasser mit vielen Verstecken.','Astacus astacus','Eingeschleppte amerikanische Krebse tragen die Krebspest in sich. Sie selbst sterben nicht daran, unsere Edelkrebse schon.']
+};
+
+WX.knobl=['Getrocknet behält er seinen Duft. Gemahlen ist er ein tolles Würzpulver.','Mycetinis scorodonius','„scorodon“ ist das griechische Wort für Knoblauch. Schwindlinge können austrocknen und nach Regen wieder frisch aussehen.'];
+// ===== Geschichten der Beraterin (eine pro Titel) =====
+const GESCH=[
+ {n:'Der Pilz ist nur die Frucht',t:'Der eigentliche Pilz lebt unsichtbar im Boden: ein Geflecht aus feinen Fäden, das Myzel. Was wir sammeln, ist nur seine Frucht, so wie der Apfel am Baum. Ob du den Pilz abschneidest oder vorsichtig herausdrehst, macht dem Geflecht kaum etwas aus. Wichtig ist: Deck die Stelle wieder mit Laub zu, lass kleine und alte Pilze stehen und nimm nie alles mit. Das größte bekannte Pilzgeflecht ist ein Hallimasch in den USA. Es ist mehrere Quadratkilometer groß und Tausende Jahre alt.'},
+ {n:'Feuer aus dem Baumpilz',t:'Als die Gletschermumie Ötzi vor über 5000 Jahren über die Alpen ging, trug er Stücke vom Zunderschwamm bei sich, und dazu Birkenporling an einem Lederband. Aus dem weichen Inneren des Zunderschwamms machte man Zunder: kochen, trocknen und weich klopfen. Schlug man mit Feuerstein und Eisenerz Funken darauf, begann er zu glimmen. Daher sagen wir bis heute: „Das brennt wie Zunder.“ Aus dem gleichen Material wurden sogar Mützen und Taschen gemacht.'},
+ {n:'Bucheckern in schweren Zeiten',t:'Nach dem Zweiten Weltkrieg waren Fett und Öl knapp. Im Herbst zogen Familien und ganze Schulklassen in den Buchenwald und sammelten Bucheckern. In Ölmühlen wurden sie gepresst, oder man tauschte sie gegen Öl und Margarine. Für einen Liter Öl brauchte man viele Kilo Bucheckern und viele Stunden auf den Knien im Laub. Besonders in einem Mastjahr ging fast das ganze Dorf in den Wald.'},
+ {n:'Kaffee aus dem Wald',t:'Echter Bohnenkaffee war lange teuer. Darum röstete man Ersatz: Zichorienwurzeln, Gerste, Malz, Löwenzahnwurzeln und Eicheln. Die Eicheln wurden geschält, tagelang gewässert, bis die bitteren Gerbstoffe heraus waren, dann geröstet und gemahlen. Diesen Ersatzkaffee nannte man oft „Muckefuck“. Koffein enthält er nicht, aber er wärmt und schmeckt kräftig. Ein Sammler verrät: Wer es einmal selbst gemacht hat, schmeckt den Wald darin.'},
+ {n:'Farben aus Pilzen und Pflanzen',t:'Bevor es künstliche Farben gab, färbte man Wolle mit dem, was der Wald hergab: Birkenblätter färben gelb, Walnussschalen braun, Heidelbeeren und Holunderbeeren blau bis violett. Auch Pilze färben: Manche Hautköpfe geben ein leuchtendes Rot und Orange, der Kiefern-Braunporling ein warmes Gelb bis Braun. Damit die Farbe hält, kochte man die Wolle vorher mit einer Beize, zum Beispiel mit Alaun.'},
+ {n:'Vorräte für den Winter',t:'Früher gab es keinen Kühlschrank. Pilze fädelte man auf Schnüre und trocknete sie über dem Ofen. In Osteuropa legte man Milchlinge in Salz ein. Um 1900 kam das Einkochen in Gläsern in jede Küche: Rudolf Rempel hatte es erfunden, und Johann Weck verkaufte die Gläser so erfolgreich, dass wir bis heute „einwecken“ sagen. Pilze und Gemüse erhitzte man zweimal, weil manche Bakteriensporen das erste Erhitzen überleben. Ein Sammler verrät noch einen Trick: Getrocknete Pilze, fein gemahlen, ergeben ein Würzpulver, das jede Soße kräftiger macht. Besonders gut eignet sich der Knoblauchschwindling.'}
+];
+// ===== Vorratskammer =====
+const TROCK={stein:'In dünne Scheiben schneiden. Getrocknet wird das Aroma noch kräftiger.',maron:'In Scheiben schneiden. Ein guter Trockenpilz.',morchel:'Im Ganzen trocknen. Später trotzdem gut garen.',judas:'Trocknet schnell und quillt im Wasser wieder auf.',birken:'Nur junge, feste Pilze in Scheiben trocknen.',rotkappe:'In Scheiben trocknen. Sie werden dabei dunkel.',parasol:'Nur die Hüte in Streifen trocknen.',toten:'Trocknet leicht und ergibt ein kräftiges Pulver.',butter:'Huthaut abziehen, dann in Scheiben trocknen.',knobl:'Im Ganzen trocknen. Er ist der beste Würzpilz.',samt:'Nur die Hüte trocknen.',semmel:'In Stücke schneiden und trocknen.'};
+const NOTROCK={pfiff:'Pfifferlinge werden beim Trocknen zäh. Besser braten und einfrieren oder einwecken.',hallim:'Hallimasch muss erst abgekocht werden. Zum Trocknen eignet er sich schlecht.',tintling:'Schopftintlinge zerfließen. Sie müssen sofort gegessen werden.',bovist:'Der Bovist ist zu weich und wasserreich zum Trocknen.'};
+Object.assign(SP,{
+ trpilz:{pr:1,n:'Getrocknete Pilze',p:5,s:[],f:'Getrocknete Pilze halten viele Monate.'},
+ pulver:{pr:1,n:'Pilzpulver',p:9,s:[],f:'Fein gemahlene Trockenpilze zum Würzen.'},
+ glas:{pr:1,n:'Eingeweckte Pilze',p:8,s:[],f:'Pilze im Glas, zweimal erhitzt.'}});
+S.trpilz='<svg viewBox="0 0 80 80"><ellipse cx="40" cy="70" rx="30" ry="5" fill="#000" opacity=".2"/><g fill="#b98a4e" stroke="#6b4521" stroke-width="2"><path d="M12 52 q8 -24 24 -6 q-4 10 -24 6z"/><path d="M36 44 q12 -26 30 -4 q-6 12 -30 4z"/><path d="M24 66 q10 -22 28 -4 q-6 10 -28 4z"/></g></svg>';
+S.pulver='<svg viewBox="0 0 80 80"><ellipse cx="40" cy="72" rx="24" ry="4" fill="#000" opacity=".2"/><rect x="22" y="22" width="36" height="48" rx="7" fill="#f3ead2" stroke="#7a3b12" stroke-width="3"/><rect x="25" y="40" width="30" height="27" rx="4" fill="#8a5a2b"/><rect x="19" y="13" width="42" height="11" rx="3" fill="#c8642a"/></svg>';
+S.glas='<svg viewBox="0 0 80 80"><ellipse cx="40" cy="73" rx="24" ry="4" fill="#000" opacity=".2"/><rect x="20" y="20" width="40" height="52" rx="8" fill="#e4f0ea" stroke="#5f7f70" stroke-width="3"/><g fill="#b07a3c"><ellipse cx="32" cy="54" rx="7" ry="5"/><ellipse cx="47" cy="60" rx="8" ry="5"/><ellipse cx="41" cy="44" rx="7" ry="5"/></g><rect x="17" y="11" width="46" height="11" rx="3" fill="#c8642a"/></svg>';
+Object.assign(REC,{
+ baerpesto:{lv:1,n:'Bärlauch-Pesto',need:{baer:2},p:7,t:'Bärlauch mit gerösteten Nüssen, Käse und Öl fein zerkleinern.',k:'schale'},
+ holgelee:{lv:1,n:'Holundergelee',need:{holu:3},p:8,t:'Holunderbeeren kochen, den Saft abseihen und mit Gelierzucker einkochen.',k:'topf'},
+ pilzbutter:{lv:1,n:'Pilzbutter',need:{pulver:1},p:6,t:'Weiche Butter mit Pilzpulver, Salz und Petersilie verrühren.',k:'schale'},
+ trsuppe:{lv:2,n:'Suppe aus Trockenpilzen',need:{trpilz:2},p:10,t:'Getrocknete Pilze einweichen. Das Einweichwasser kommt mit in die Suppe.',k:'topf'}});
+Object.assign(VERB,{trpilz:['einweichen','abtropfen'],pulver:['abmessen','einrühren'],holu:VERB.holu||['waschen','abzupfen']});
+CSTAGES.forEach((g,i)=>{if(i<3)g.t='Neue Rezepte: '+Object.values(REC).filter(r=>(r.lv||0)===i+1).map(r=>r.n).join(', ')+'.'+(i===0?' In der Vorratskammer: Pilzpulver mahlen.':i===1?' In der Vorratskammer: Pilze einwecken.':'')});
+// ===== Knoblauchschwindling (eingeschaltet, sobald das Bild da ist) =====
+const K4=false;
+if(K4){
+ SP.knobl={n:'Knoblauchschwindling',p:2,s:[3,0],need:3,f:'Der Knoblauchschwindling ist klein, hat einen dunklen, zähen Stiel und riecht stark nach Knoblauch. Getrocknet ist er ein tolles Würzmittel.'};
+ HAB.knobl={p:['fichten','altebuche','kiefer'],t:'in der Nadel- und Laubstreu'};
+ WIS.knobl=['Man riecht ihn oft, bevor man ihn sieht.','Sein Stiel ist dunkel, zäh und dünn wie ein Draht.','Er wächst oft in großen Gruppen auf Nadeln und Laub.'];
+ S.knobl=`<svg viewBox="0 0 80 80">${MOTIV('knobl')}</svg>`;
+}
+const wxHtml=k=>{const x=WX[k];if(!x)return'';const ti=tIdx();
+  return (ti>=2?`<span class="wx"><b>Für Kenner:</b> ${x[0]}</span>`:`<span class="wx lock">🔒 Mehr Wissen ab Titel ${TITLES[2].n}</span>`)+(ti>=3?`<span class="wx"><b>Für Experten:</b> <em>${x[1]}</em>. ${x[2]}</span>`:ti>=2?`<span class="wx lock">🔒 Expertenwissen ab Titel ${TITLES[3].n}</span>`:'')};
 const GAR={pfanne:{b:'Wenden!',t:'Die Pfanne brutzelt. Tippe auf <b>Wenden!</b>, wenn der Zeiger im grünen Feld ist.'},topf:{b:'Umrühren!',t:'Der Topf blubbert. Tippe auf <b>Umrühren!</b>, wenn der Zeiger im grünen Feld ist.'},ofen:{b:'Nachsehen!',t:'Der Ofen ist heiß. Tippe auf <b>Nachsehen!</b>, wenn der Zeiger im grünen Feld ist.'},schale:{b:'Mischen!',t:'Alles kommt in die Schale. Tippe auf <b>Mischen!</b>, wenn der Zeiger im grünen Feld ist.'}};
 const VES={pfanne:'<svg viewBox="0 0 160 110"><path d="M118 64 L156 50" stroke="#5a3a1e" stroke-width="10" stroke-linecap="round"/><ellipse cx="70" cy="70" rx="64" ry="26" fill="#2b2b2b"/><ellipse cx="70" cy="64" rx="56" ry="20" fill="#4a4a4a"/></svg>',
  topf:'<svg viewBox="0 0 160 110"><rect x="10" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="132" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="26" y="42" width="108" height="62" rx="12" fill="#8a3b22"/><ellipse cx="80" cy="42" rx="56" ry="12" fill="#5a2414"/><ellipse cx="80" cy="42" rx="48" ry="8" fill="#c98b4a"/></svg>',
@@ -1245,6 +1413,7 @@ $('hutC').addEventListener('click',e=>{
     const x=SHOP[k];if(own(k)||(st.taler||0)<x.c)return;st.taler-=x.c;st.own=st.own||{};st.own[k]=1;save();hud();tune([660,880,1100,1320]);renderHut(`Gekauft: <b>${x.n}</b>. ${x.t}`);cele(S.lady,x.n,'Neue Ausrüstung',x.t);return}
   const cl=e.target.closest('[data-clearn]');if(cl){const i=+cl.dataset.clearn,g=CSTAGES[i];if((st.cstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.cstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.topf,g.n,`Kochkunst ${i+1} von ${CSTAGES.length} gelernt`,g.t);return}
+  const vk=e.target.closest('[data-vk]');if(vk&&!vk.disabled){vkDo(vk.dataset.vk);return}
   const gl=e.target.closest('[data-glearn]');if(gl){const i=+gl.dataset.glearn,g=GSTAGES[i];if((st.gstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.gstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.forelle,g.n,`Gewässerkunde ${i+1} von ${GSTAGES.length} gelernt`,g.t);return}
   const lu=e.target.closest('[data-lure]');if(lu){const a=lu.dataset.lure,f=LURE[a];if((st.vorrat[f]||0)<1)return;st.vorrat[f]--;st.lure=[...(st.lure||[]),a];save();tune([660,880]);
@@ -1255,6 +1424,30 @@ $('hutC').addEventListener('click',e=>{
   if(st.stage!==i||st.know<g.c)return;st.know-=g.c;st.stage=i+1;save();hud();tune([660,880,1100,1320]);
   renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${[0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.lady,g.n,`Wissensstufe ${i+1} von ${STAGES.length} gelernt`,g.t+([0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''))});
 
+
+
+// ---------- Vorratskammer ----------
+const vkHtml=()=>{const cs=st.cstage||0,ks=pilzKeys().filter(k=>!SP[k].pr),tr=st.vorrat.trpilz||0,w=st.weck;
+  let h=`<h3>Vorratskammer: Haltbar machen</h3><p class="hint">So hat man früher Pilze für den Winter aufbewahrt. Haltbares bringt am Markt mehr und lässt sich auch im Winter kochen.</p>`;
+  h+=`<div class="stage"><div><b>Pilze trocknen</b><span>Im Backofen bei 40 bis 50 Grad, die Tür einen Spalt offen, bis die Scheiben rascheln. Nicht jeder Pilz eignet sich.</span></div></div>`;
+  h+=ks.length?ks.map(k=>TROCK[k]?`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat · ${TROCK[k]}</span></div><button class="go alt" type="button" data-vk="tr:${k}">Trocknen</button></div>`:`<div class="stage locked"><div><b>${SP[k].n}</b><span>${NOTROCK[k]||'Diesen Pilz isst man besser frisch.'}</span></div></div>`).join(''):'<p class="hint">Bring essbare Pilze aus dem Wald mit, dann kannst du sie hier trocknen.</p>';
+  h+=`<div class="stage${cs<1?' locked':''}"><div><b>Pilzpulver mahlen</b><span>${cs<1?'Ab Kochkunst I. ':''}Ganz trockene Pilze fein mahlen und luftdicht aufbewahren. Ein Löffel würzt Suppen und Soßen. Braucht 2× Getrocknete Pilze (du hast ${tr}).</span></div>${cs>=1?`<button class="go alt" type="button" data-vk="pulver" ${tr<2?'disabled':''}>Mahlen</button>`:''}</div>`;
+  const weckTxt='Pilze werden zweimal erhitzt, an zwei Tagen: Manche Bakterien bilden Sporen, die das erste Erhitzen überleben. Bis zum nächsten Tag keimen sie aus und werden beim zweiten Erhitzen abgetötet.';
+  if(cs<2)h+=`<div class="stage locked"><div><b>Pilze einwecken</b><span>Ab Kochkunst II. ${weckTxt}</span></div></div>`;
+  else if(!w)h+=`<div class="stage"><div><b>Pilze einwecken</b><span>${weckTxt} Braucht 2 essbare Pilze.</span></div><button class="go alt" type="button" data-vk="weck1" ${pilzN()<2?'disabled':''}>1. Erhitzen</button></div>`;
+  else if(st.lvl<=w.lvl)h+=`<div class="stage"><div><b>Das Glas steht und kühlt ab</b><span>Im nächsten Waldstück (am nächsten Tag) erhitzt du es ein zweites Mal. Erst dann ist es sicher haltbar.</span></div></div>`;
+  else h+=`<div class="stage"><div><b>Ein Tag ist vergangen</b><span>Jetzt das Glas ein zweites Mal erhitzen.</span></div><button class="go" type="button" data-vk="weck2">2. Erhitzen</button></div>`;
+  return h};
+const vkFirst=(id,msg)=>{st.vk=st.vk||{};if(st.vk[id])return'';st.vk[id]=1;st.know+=2;return ` <b>Das erste Mal: +2 Wissen.</b> ${msg}`};
+const vkDo=a=>{let m='';
+  if(a.startsWith('tr:')){const k=a.slice(3);if(!TROCK[k]||!(st.vorrat[k]>0))return;st.vorrat[k]--;st.vorrat.trpilz=(st.vorrat.trpilz||0)+1;
+    m=`Du trocknest ${SP[k].n}. ${TROCK[k]}`+vkFirst('tr','Aus etwa einem Kilo frischen Pilzen werden nur rund 100 Gramm getrocknete. Vor dem Kochen weicht man sie 20 bis 30 Minuten ein und nimmt das Einweichwasser mit.')}
+  else if(a==='pulver'){if((st.cstage||0)<1||(st.vorrat.trpilz||0)<2)return;st.vorrat.trpilz-=2;st.vorrat.pulver=(st.vorrat.pulver||0)+1;
+    m='Du mahlst die getrockneten Pilze zu feinem Pilzpulver.'+vkFirst('pulver','Das Pulver muss ganz trocken bleiben, sonst wird es klumpig und schimmelt. Am besten in einem dunklen, gut verschlossenen Glas aufbewahren.')}
+  else if(a==='weck1'){if((st.cstage||0)<2||st.weck||pilzN()<2)return;for(let n=0;n<2;n++){const k=pilzKeys().filter(q=>!SP[q].pr).sort((x,y)=>st.vorrat[y]-st.vorrat[x])[0];st.vorrat[k]--}st.weck={lvl:st.lvl};
+    m='Du füllst die Pilze in ein Glas und erhitzt es zum ersten Mal. Jetzt muss es einen Tag stehen.'+vkFirst('weck','So hat man es früher gemacht: bei 100 Grad etwa 90 Minuten einkochen, nach ein bis zwei Tagen noch einmal. Ein Glas mit gewölbtem Deckel oder trüber, blubbernder Flüssigkeit wirft man weg.')}
+  else if(a==='weck2'){if(!st.weck||st.lvl<=st.weck.lvl)return;st.weck=null;st.vorrat.glas=(st.vorrat.glas||0)+1;m='Zweites Erhitzen geschafft! Ein Glas <b>Eingeweckte Pilze</b> steht jetzt in deinem Vorrat.'}
+  tune([660,880,1100]);save();hud();renderHut(m)};
 
 // ---------- Angeln ----------
 let an=null;
@@ -1305,10 +1498,12 @@ $('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest
 
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
-const renderBook=()=>{['P','K','B','V','T','R','F','W'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
+const renderBook=()=>{['P','K','B','V','T','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
+  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Titel erzählt dir die Beraterin ein Stück altes Waldwissen. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> Geschichten.`;
+    $('bookGrid').innerHTML=GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir die Beraterin ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
   if(tab==='W'){const ks=Object.keys(FISCH),F=st.fische||{},f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
+    $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
   if(tab==='B'){const ks=Object.keys(BAUM),f=ks.filter(k=>st.trees[k]).length;
     $('bookTxt').textContent=`Dein Herbarium: ${f} von ${ks.length} Bäumen erkannt. Blätter und Zweige findest du in leeren Verstecken.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BAUM[k],ok=st.trees[k],pz=Object.keys(TP).filter(m=>TP[m].includes(k)).map(m=>SP[m].n);
@@ -1316,7 +1511,7 @@ const renderBook=()=>{['P','K','B','V','T','R','F','W'].forEach(x=>$('tab'+x).se
   if(tab==='V'){const ks=Object.keys(BV),f=ks.filter(k=>st.birds[k]).length;
     $('bookTxt').textContent=`Dein Vogelbuch: ${f} von ${ks.length} Vögeln erkannt. Tipp auf der Karte auf die Noten, wenn ein Vogel singt.${f>=FERN?' Du hast ein Fernglas!':` Ab ${FERN} Vögeln bekommst du ein Fernglas.`}`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BV[k],ok=st.birds[k];
-      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter einer Creative-Commons-Lizenz. Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
+      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w)+wxHtml(k):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter einer Creative-Commons-Lizenz. Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
   if(tab==='F'){const L=[],star=n=>'★'.repeat(n);
     STAGES.forEach((g,i)=>{if(st.stage>i)L.push({img:S.lady,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     HSTAGES.forEach((g,i)=>{if((st.hstage||0)>i)L.push({img:S.waldm,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
@@ -1334,14 +1529,14 @@ const renderBook=()=>{['P','K','B','V','T','R','F','W'].forEach(x=>$('tab'+x).se
   if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
     $('bookTxt').innerHTML=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung unter „Küche“. Wie es in echt geht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.`;
     $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${(x.lv||0)>(st.cstage||0)?`Ab ${CSTAGES[x.lv-1].n} · `:''}${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
-  if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h&&!SP[k].fi),f=ks.filter(k=>st.species[k]).length;
+  if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h&&!SP[k].fi&&!SP[k].pr),f=ks.filter(k=>st.species[k]).length;
     $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt die Beraterin ein, wenn sie deinen Korb prüft.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
-      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}${ok?wList(WIS[k]):''}</i></div>`}).join('')}
+      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}${ok?wList(WIS[k])+wxHtml(k):''}</i></div>`}).join('')}
   else{const ks=Object.keys(SURP),f=ks.filter(k=>st.book[k]).length;
     $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
     $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
-      return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c&&WIS[k]?`<i>${wList(WIS[k])}</i>`:''}${c?`<i>${c}× getroffen${SK[k]?` · Freundschaft ${(st.fp||{})[k]||0} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]} Freundschaftspunkten: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
+      return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c&&WIS[k]?`<i>${wList(WIS[k])}${wxHtml(k)}</i>`:''}${c?`<i>${c}× getroffen${SK[k]?` · Freundschaft ${(st.fp||{})[k]||0} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]} Freundschaftspunkten: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
 $('bookBtn').addEventListener('click',()=>{renderBook();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})});
 $('tabP').addEventListener('click',()=>{tab='P';renderBook()});
 $('tabT').addEventListener('click',()=>{tab='T';renderBook()});
@@ -1351,6 +1546,7 @@ $('tabF').addEventListener('click',()=>{tab='F';renderBook()});
 $('tabB').addEventListener('click',()=>{tab='B';renderBook()});
 $('tabV').addEventListener('click',()=>{tab='V';renderBook()});
 $('tabW').addEventListener('click',()=>{tab='W';renderBook()});
+$('tabG').addEventListener('click',()=>{tab='G';renderBook()});
 if(ANGEL)$('tabW').hidden=false;
 $('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)playBird(b.dataset.play)});
 $('bookClose').addEventListener('click',()=>{$('book').style.display='none'});
