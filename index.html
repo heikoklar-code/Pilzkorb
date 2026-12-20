@@ -98,7 +98,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .lock{color:#9a8a78;flex:none;font-size:15px}
 .qimg{width:150px;height:150px;margin:6px auto 10px;display:block}.qimg svg{width:100%;height:100%}.qimg.dark svg{filter:brightness(0);opacity:.25}.qwrap{display:flex;flex-direction:column}.qside{flex:1;min-width:0}
 @media (orientation:landscape) and (max-height:600px){#quizC{width:min(100%,780px);padding:12px 16px}.qwrap{flex-direction:row;align-items:center;gap:16px}.qwrap .qimg{width:min(42vh,160px);height:min(42vh,160px);margin:0;flex:none}#quizC h2{font-size:22px;margin:0 0 6px}#quizC .bubble{margin:0 0 8px;padding:8px 12px}#quizC .acts{margin-top:6px}#quizC .qans{margin:0 0 6px;gap:6px}#quizC .qans .go{min-height:40px;font-size:16px}#quizC small{display:block;margin-top:4px}}
-#cookC,#celeC{width:min(100%,760px)}#celeP{z-index:1500}#cookP{z-index:1200}
+#cookC,#celeC{width:min(100%,760px)}#celeP{z-index:1500}#pickP{z-index:1400}#pickC{width:min(100%,600px)}#pickC .acts{display:flex;gap:10px;flex-wrap:wrap}.cat{display:inline-block;font-style:normal;font-weight:800;font-size:12px;color:#fff;border-radius:10px;padding:1px 8px;margin:2px 0 4px}.tags{display:block}#pickC .tags{display:inline}.c-roh{background:#3f7a2a}.c-koch{background:#b5751a}.c-unge{background:#7a6a55}.c-gift{background:#b0301c}.c-schutz{background:#2a4f9a}#cookP{z-index:1200}
 .ckSteps{display:flex;gap:6px;flex-wrap:wrap;margin:-4px 0 8px}.ckSteps span{font:800 13px Grandstander,sans-serif;padding:3px 10px;border-radius:12px;background:#efe3c8;color:#9a7a5a}.ckSteps .on{background:#c8642a;color:#fff}.ckSteps .ok{background:#6aa84f;color:#fff}
 .ckTip{margin:0 0 8px}.ckIngs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .ing{position:relative;width:88px;height:104px;border:2px solid #c8642a;border-radius:16px;background:#fff;padding:6px 6px 22px;cursor:pointer;font:800 13px Grandstander,sans-serif;color:#7a3b12;transition:transform .15s}
@@ -117,7 +117,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .celeImg{width:150px;height:150px;flex:none}.celeImg svg{width:100%;height:100%}.celeSub{font-weight:800;color:#3f7a2a}.celeStars{font-size:30px;color:#e2a72e;line-height:1}.celeStars span{color:#e5d8bc}
 #celeC h2{margin:2px 0 8px}
 .grid .fa .from{display:block;margin-top:4px;font-weight:800;color:#3f7a2a;font-style:normal}.grid .soon{opacity:.75}.grid .soon svg{filter:grayscale(.8);opacity:.6}
-@media (orientation:landscape) and (max-height:600px){#cookC h2,#celeC h2{font-size:22px;margin:0 0 6px}#cookC,#celeC{padding:12px 16px}.ing{width:72px;height:86px}.ves{width:140px;height:100px}.celeImg{width:min(40vh,140px);height:min(40vh,140px)}#cookC .acts,#celeC .acts{margin-top:8px}}
+@media (orientation:landscape) and (max-height:600px){#pickC h2,#cookC h2,#celeC h2{font-size:22px;margin:0 0 6px}#cookC,#celeC{padding:12px 16px}.ing{width:72px;height:86px}.ves{width:140px;height:100px}.celeImg{width:min(40vh,140px);height:min(40vh,140px)}#cookC .acts,#celeC .acts,#pickC .acts{margin-top:8px}#pickC{padding:12px 16px}}
 @media (orientation:portrait){.ckRow{flex-direction:column}}
 .wiss{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.35;text-align:left}.wiss li{margin:2px 0}
 .qans{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}
@@ -185,6 +185,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div class="acts" id="instActs"><button class="go" id="instClose" type="button">Verstanden</button></div>
 </div></div>
 <div class="panel" id="celeP"><div class="card" id="celeC"></div></div>
+<div class="panel" id="pickP"><div class="card" id="pickC"></div></div>
 <div class="panel" id="hutP"><div class="card" id="hutC"></div></div>
 </div>
 
@@ -335,27 +336,27 @@ const SP={
  hexen:{n:'Flockenstieliger Hexenröhrling',p:3,s:[3,0],need:3,f:'Sein gelbes Fleisch läuft beim Anschneiden sofort dunkelblau an. Roh ist er giftig, nur gut gegart essbar.'},
  knolle:{n:'Grüner Knollenblätterpilz',twin:'champ',s:[3,0],d:'Weiße Lamellen und eine Knolle am Stielgrund',f:'Der gefährlichste Giftpilz überhaupt. Er hat immer weiße Lamellen und eine Knolle in einer Hülle am Stielgrund. Schon ein Stück kann tödlich sein.'},
  satans:{n:'Satansröhrling',twin:'hexen',s:[3],d:'Kreideweißer Hut und ein rot genetzter Stiel',f:'Der Satansröhrling hat einen kreideweißen Hut und einen dicken, rot genetzten Stiel. Er ist giftig.'},
- baer:{n:'Bärlauch',h:1,vis:1,p:2,s:[2],f:'Bärlauch riecht beim Zerreiben deutlich nach Knoblauch. Jedes Blatt wächst einzeln auf einem eigenen Stiel.'},
- nessel:{n:'Brennnessel',h:1,vis:1,p:1,s:[2,3],f:'Junge Brennnesselspitzen sind gekocht ein feines Gemüse. Die Brennhaare verlieren beim Kochen ihre Wirkung.'},
- heidel:{n:'Heidelbeere',h:1,vis:1,p:2,s:[3],f:'Wilde Heidelbeeren sind innen blau und färben die Zunge. Sie wachsen auf niedrigen Sträuchern im Nadelwald.'},
- brom:{n:'Brombeere',h:1,vis:1,p:2,s:[3,0],f:'Brombeeren wachsen an stacheligen Ranken. Reif sind sie tiefschwarz und glänzend.'},
- hasel:{n:'Haselnuss',h:1,p:2,s:[0],f:'Haselnüsse reifen im Herbst in einer grünen, fransigen Hülle. Eichhörnchen verstecken sie als Vorrat.'},
- hage:{n:'Hagebutte',h:1,vis:1,p:1,s:[0,1],f:'Hagebutten sind die Früchte der Wildrose und stecken voller Vitamin C. Innen sitzen haarige Kerne.'},
- waldm:{n:'Waldmeister',h:1,vis:1,p:2,s:[2],hneed:1,f:'Waldmeister hat sternförmig angeordnete Blätter. Angewelkt duftet er nach Heu und Vanille. Nur in kleinen Mengen verwenden.'},
- himb:{n:'Himbeere',h:1,vis:1,p:2,s:[3],hneed:1,f:'Himbeeren lösen sich beim Pflücken vom Zapfen und sind dann innen hohl.'},
- holu:{n:'Schwarzer Holunder',h:1,vis:1,p:2,s:[0],hneed:1,f:'Die Beeren des Schwarzen Holunders hängen nach unten. Roh sind sie giftig, gekocht ergeben sie leckeren Saft.'},
- schlehe:{n:'Schlehe',h:1,vis:1,p:2,s:[1],hneed:1,f:'Schlehen sind sehr sauer. Erst nach dem ersten Frost werden sie milder. Der Strauch hat spitze Dornen.'},
- sauer:{n:'Sauerklee',h:1,vis:1,p:1,s:[2,3],hneed:2,f:'Sauerklee schmeckt frisch und sauer. Seine drei Blättchen sind herzförmig und klappen nachts zusammen.'},
- erdb:{n:'Walderdbeere',h:1,vis:1,p:3,s:[3],hneed:2,f:'Walderdbeeren sind klein, aber viel aromatischer als Gartenerdbeeren.'},
- kast:{n:'Esskastanie',h:1,p:3,s:[0],hneed:2,f:'Die Esskastanie steckt in einer sehr stacheligen Hülle und hat eine kleine Spitze. Geröstet heißt sie Marone.'},
- wach:{n:'Wacholderbeere',h:1,vis:1,p:2,s:[1,0],hneed:2,f:'Wacholderbeeren brauchen drei Jahre zum Reifen. Man würzt damit Sauerkraut und Wildgerichte.'},
- maigl:{n:'Maiglöckchen',h:1,vis:1,twin:'baer',s:[2],d:'Die Blätter riechen nicht nach Knoblauch und wachsen zu zweit an einem Stiel',f:'Das Maiglöckchen ist stark giftig und wird oft mit Bärlauch verwechselt. Es riecht nicht nach Knoblauch.'},
- herbstz:{n:'Herbstzeitlose',h:1,vis:1,twin:'baer',s:[2],d:'Die Blätter wachsen ohne Stiel direkt aus dem Boden, büschelweise',f:'Die Herbstzeitlose ist tödlich giftig. Im Frühling hat sie nur Blätter, die dem Bärlauch ähneln.'},
- toll:{n:'Tollkirsche',h:1,vis:1,twin:'heidel',s:[3],d:'Die Beeren sitzen einzeln in einem grünen Stern und glänzen schwarz',f:'Die Tollkirsche ist sehr giftig. Ihre Beeren sind größer als Heidelbeeren und wachsen an einer hohen Staude.'},
- zwerg:{n:'Zwergholunder',h:1,vis:1,twin:'holu',s:[0],d:'Die Beerendolden stehen aufrecht, und die Pflanze ist kein Strauch, sondern eine Staude',f:'Der Zwergholunder (Attich) ist giftig. Seine Beerendolden zeigen nach oben, nicht nach unten.'},
- ross:{n:'Rosskastanie',h:1,twin:'kast',s:[0],d:'Glatte Frucht ohne Spitze in einer Hülle mit wenigen weichen Stacheln',f:'Rosskastanien sind für Menschen ungenießbar. Ihre Hülle hat nur wenige, kurze Stacheln.'},
- efeu:{n:'Efeubeeren',h:1,vis:1,twin:'schlehe',s:[1],d:'Viele kleine schwarze Beeren in Kugeln an einer Kletterpflanze, ohne Dornen',f:'Efeubeeren reifen im Winter und sind giftig. Efeu klettert an Bäumen und hat keine Dornen.'},
- trueffel:{n:'Trüffel',s:[0,1,2,3],need:5,prot:1,f:'Trüffel wachsen unter der Erde. In Deutschland sind sie geschützt und dürfen nicht gesammelt werden.'},
+ baer:{cat:'roh',n:'Bärlauch',h:1,vis:1,p:2,s:[2],f:'Bärlauch riecht beim Zerreiben deutlich nach Knoblauch. Jedes Blatt wächst einzeln auf einem eigenen Stiel.'},
+ nessel:{cat:'koch',n:'Brennnessel',h:1,vis:1,p:1,s:[2,3],f:'Junge Brennnesselspitzen sind gekocht ein feines Gemüse. Die Brennhaare verlieren beim Kochen ihre Wirkung.'},
+ heidel:{cat:'roh',n:'Heidelbeere',h:1,vis:1,p:2,s:[3],f:'Wilde Heidelbeeren sind innen blau und färben die Zunge. Sie wachsen auf niedrigen Sträuchern im Nadelwald.'},
+ brom:{cat:'roh',n:'Brombeere',h:1,vis:1,p:2,s:[3,0],f:'Brombeeren wachsen an stacheligen Ranken. Reif sind sie tiefschwarz und glänzend.'},
+ hasel:{cat:'roh',n:'Haselnuss',h:1,p:2,s:[0],f:'Haselnüsse reifen im Herbst in einer grünen, fransigen Hülle. Eichhörnchen verstecken sie als Vorrat.'},
+ hage:{cat:'koch',n:'Hagebutte',h:1,vis:1,p:1,s:[0,1],f:'Hagebutten sind die Früchte der Wildrose und stecken voller Vitamin C. Innen sitzen haarige Kerne.'},
+ waldm:{cat:'koch',n:'Waldmeister',h:1,vis:1,p:2,s:[2],hneed:1,f:'Waldmeister hat sternförmig angeordnete Blätter. Angewelkt duftet er nach Heu und Vanille. Nur in kleinen Mengen verwenden.'},
+ himb:{cat:'roh',n:'Himbeere',h:1,vis:1,p:2,s:[3],hneed:1,f:'Himbeeren lösen sich beim Pflücken vom Zapfen und sind dann innen hohl.'},
+ holu:{cat:'koch',n:'Schwarzer Holunder',h:1,vis:1,p:2,s:[3,0],hneed:1,f:'Die Beeren des Schwarzen Holunders hängen nach unten. Roh sind sie giftig, gekocht ergeben sie leckeren Saft.'},
+ schlehe:{cat:'koch',n:'Schlehe',h:1,vis:1,p:2,s:[1],hneed:1,f:'Schlehen sind sehr sauer. Erst nach dem ersten Frost werden sie milder. Der Strauch hat spitze Dornen.'},
+ sauer:{cat:'roh',n:'Sauerklee',h:1,vis:1,p:1,s:[2,3],hneed:2,f:'Sauerklee schmeckt frisch und sauer. Seine drei Blättchen sind herzförmig und klappen nachts zusammen.'},
+ erdb:{cat:'roh',n:'Walderdbeere',h:1,vis:1,p:3,s:[3],hneed:2,f:'Walderdbeeren sind klein, aber viel aromatischer als Gartenerdbeeren.'},
+ kast:{cat:'koch',n:'Esskastanie',h:1,p:3,s:[0],hneed:2,f:'Die Esskastanie steckt in einer sehr stacheligen Hülle und hat eine kleine Spitze. Geröstet heißt sie Marone.'},
+ wach:{cat:'koch',n:'Wacholderbeere',h:1,vis:1,p:2,s:[1,0],hneed:2,f:'Wacholderbeeren brauchen drei Jahre zum Reifen. Man würzt damit Sauerkraut und Wildgerichte.'},
+ maigl:{cat:'gift',n:'Maiglöckchen',h:1,vis:1,twin:'baer',s:[2],d:'Die Blätter riechen nicht nach Knoblauch und wachsen zu zweit an einem Stiel',f:'Das Maiglöckchen ist stark giftig und wird oft mit Bärlauch verwechselt. Es riecht nicht nach Knoblauch.'},
+ herbstz:{cat:'gift',n:'Herbstzeitlose',h:1,vis:1,twin:'baer',s:[2],d:'Die Blätter wachsen ohne Stiel direkt aus dem Boden, büschelweise',f:'Die Herbstzeitlose ist tödlich giftig. Im Frühling hat sie nur Blätter, die dem Bärlauch ähneln.'},
+ toll:{cat:'gift',n:'Tollkirsche',h:1,vis:1,twin:'heidel',s:[3],d:'Die Beeren sitzen einzeln in einem grünen Stern und glänzen schwarz',f:'Die Tollkirsche ist sehr giftig. Ihre Beeren sind größer als Heidelbeeren und wachsen an einer hohen Staude.'},
+ zwerg:{cat:'gift',n:'Zwergholunder',h:1,vis:1,twin:'holu',s:[0],d:'Die Beerendolden stehen aufrecht, und die Pflanze ist kein Strauch, sondern eine Staude',f:'Der Zwergholunder (Attich) ist giftig. Seine Beerendolden zeigen nach oben, nicht nach unten.'},
+ ross:{cat:'unge',n:'Rosskastanie',h:1,twin:'kast',s:[0],d:'Glatte Frucht ohne Spitze in einer Hülle mit wenigen weichen Stacheln',f:'Rosskastanien sind für Menschen ungenießbar. Ihre Hülle hat nur wenige, kurze Stacheln.'},
+ efeu:{cat:'gift',n:'Efeubeeren',h:1,vis:1,twin:'schlehe',s:[1],d:'Viele kleine schwarze Beeren in Kugeln an einer Kletterpflanze, ohne Dornen',f:'Efeubeeren reifen im Winter und sind giftig. Efeu klettert an Bäumen und hat keine Dornen.'},
+ trueffel:{cat:'schutz',n:'Trüffel',s:[0,1,2,3],need:5,prot:1,f:'Trüffel wachsen unter der Erde. In Deutschland sind sie geschützt und dürfen nicht gesammelt werden.'},
  flieg:{n:'Fliegenpilz',s:[3,0],poison:1,f:'Der Fliegenpilz ist giftig. Roter Hut mit weißen Flocken, die der Regen aber abwaschen kann.'}
 };
 const SURP={
@@ -725,15 +726,15 @@ const where=()=>`<b>${SE[sea()].n}, ${area().n}.</b>`;
 
 const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.querySelector(`#sceneSpots .spot[data-s="${j}"]`);if(!b||s.open)return;
   s.open=1;b.classList.add('open');b.classList.remove('slime');b.querySelector('.sf')?.remove();const it=s.it,v=SP[it];
-  if(it==='trueffel'){s.stay=1;st.basket.push('trueffel');tune([660,880,1100,1320]);
+  if(it==='trueffel'){s.stay=1;st.basket.push('trueffel');natUp();tune([660,880,1100,1320]);
     say('Ein <b>Trüffel</b>! Trüffel sind geschützt, er bleibt in der Erde. Erzähl der Beraterin davon.','trueffel')}
   else if(v&&v.twin&&(v.h?(st.hstage||0)>=3:st.stage>=2)){s.stay=1;const w=1+(fl('schnecke')?1:0);st.know+=w;st.species[it]=1;beep(300,.25,'square',200);
-    say(`${v.d}: Das ist ein <b>${v.n}</b>, kein ${SP[v.twin].n}. Der bleibt stehen! +${w} Wissen.`,it)}
+    if(v.prot)st.nat=(st.nat||0)+1;
+    say(`${v.d}: ${isNot(it)} ${DER[gx(it)]} bleibt stehen! +${w} Wissen.`,it)}
   else if(isM(it)){st.basket.push(it);beep(520,.14,'triangle',880);setTimeout(()=>b.classList.add('taken'),800);
     const shown=v.twin?SP[v.twin].n:v.n,l=leftHere();
     say(`Sieht aus wie: <b>${shown}</b>. Ab in den Korb! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das waren alle Pilze hier!'}`,v.twin||it)}
-  else if(isH(it)){st.basket.push(it);beep(620,.12,'triangle',990);setTimeout(()=>b.classList.add('taken'),800);
-    const shown=v.twin?SP[v.twin].n:v.n;say(`Gepflückt: <b>${shown}</b>. Ab in den Korb!`,v.twin||it)}
+  else if(isH(it)){askPick(pi,j);return}
   else if(it==='flieg'){s.stay=1;st.species.flieg=1;beep(200,.3,'sawtooth',120);say('Ein <b>Fliegenpilz</b>! Giftig, den lassen wir stehen.','flieg')}
   else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0;st.book[it]=(st.book[it]||0)+1;st.score+=SURP[it].p||0;setTimeout(()=>b.classList.add('taken'),1200);
     const f1=SK[it]?fl(it):0,up=f1>f0?SK[it][f1-1]:null;
@@ -751,14 +752,42 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     say(t)}
   hud();save()};
 
+// ---------- Pflücken oder stehen lassen ----------
+const GSX={lorchel:'f',morchel:'f',maigl:'n',herbstz:'f',toll:'f',ross:'f',efeu:'p',heidel:'f',kast:'f',schlehe:'f',einbeere:'f',eibe:'f',schein:'f',hecken:'f',wach:'f',erdb:'f',preisel:'f',vogelb:'f',johb:'f',korn:'f'};
+const gx=k=>GSX[k]||'m',EIN={m:'ein',f:'eine',n:'ein',p:''},KEIN={m:'kein',f:'keine',n:'kein',p:'keine'},DER={m:'Der',f:'Die',n:'Das',p:'Die'},ER={m:'er',f:'sie',n:'es',p:'sie'};
+const isNot=k=>{const v=SP[k],g=gx(k),t=v.twin;return `${g==='p'?'Das sind':'Das ist'} ${EIN[g]} <b>${v.n}</b>, ${KEIN[gx(t)]} ${SP[t].n}.${v.prot?` Außerdem ist ${ER[g]} geschützt.`:''}`};
+const CAT={roh:'Roh essbar',koch:'Nur zubereitet essbar',unge:'Ungenießbar',gift:'Giftig',schutz:'Geschützt'};
+const catTag=v=>v.cat?`<span class="tags"><span class="cat c-${v.cat}">${CAT[v.cat]}</span>${v.prot&&v.cat!=='schutz'?' <span class="cat c-schutz">Geschützt</span>':''}</span>`:'';
+const NATN=3,natOn=()=>(st.nat||0)>=NATN;
+const natUp=()=>{const b=natOn();st.nat=(st.nat||0)+1;if(!b&&natOn())setTimeout(()=>cele(S.schluess||S.trueffel,'Naturschützer','Du lässt geschützte Pflanzen stehen!','Neue Fähigkeit: Für jede geschützte Pflanze, die du stehen lässt, bekommst du ab jetzt doppelt so viel Wissen.'),1400)};
+let pk=null;
+const askPick=(pi,j)=>{const it=st.map.places[pi].spots[j].it,v=SP[it];pk={pi,j};
+  const known=st.species[it]&&!v.twin,txt=v.twin?`Sieht aus wie: <b>${SP[v.twin].n}</b>.`:`Du findest: <b>${v.n}</b>.`;
+  $('pickC').innerHTML=`<div class="ckRow"><div class="celeImg">${S[it]}</div><div class="ckSide"><h2>Pflücken oder stehen lassen?</h2><div class="bubble">${txt} ${known&&v.cat?catTag(v):''} Schau genau hin: Ist die Pflanze essbar, giftig oder geschützt?</div><div class="acts"><button class="go" type="button" data-pick="1">🧺 Pflücken</button><button class="go alt" type="button" data-pick="0">🌱 Stehen lassen</button></div></div></div>`;
+  $('pickP').style.display='grid';beep(620,.08,'triangle')};
+const doPick=take=>{if(!pk)return;const {pi,j}=pk;pk=null;$('pickP').style.display='none';
+  const p=st.map.places[pi],s=p.spots[j],it=s.it,v=SP[it],b=document.querySelector(`#sceneSpots .spot[data-s="${j}"]`);
+  if(take){
+    if(v.prot&&!v.twin){s.stay=1;st.species[it]=1;beep(300,.25,'square',200);say(`Halt! Diese Pflanze ist geschützt: <b>${v.n}</b>. Sie darf nicht gepflückt werden und bleibt stehen.`,it)}
+    else{st.basket.push(it);beep(620,.12,'triangle',990);if(b)setTimeout(()=>b.classList.add('taken'),500);
+      const shown=v.twin?SP[v.twin].n:v.n;say(`Gepflückt: <b>${shown}</b>. Ab in den Korb!`,v.twin||it)}}
+  else{s.stay=1;
+    if(v.twin){const w=3+(fl('schnecke')?1:0)+(v.prot?(natOn()?4:2):0);st.know+=w;st.species[it]=1;if(v.prot)natUp();tune([660,880,990]);
+      say(`Gut erkannt! ${v.d}: ${isNot(it)} +${w} Wissen.`,it)}
+    else if(v.prot){const w=natOn()?6:3;st.know+=w;st.score+=2;st.species[it]=1;natUp();tune([660,880,1100]);
+      say(`Schön! Die <b>${v.n}</b> ist geschützt. Du lässt sie stehen: +2 Punkte, +${w} Wissen.`,it)}
+    else say(`Du lässt den Fund stehen: <b>${v.n}</b>. Dann bleibt etwas für die Tiere übrig.`,it)}
+  hud();save()};
+$('pickC').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b)doPick(b.dataset.pick==='1')});
+
 // ---------- Pilzberatung ----------
 const check=()=>{if(!st.basket.length)return [];
   const cnt={};for(const k of st.basket)cnt[k]=(cnt[k]||0)+1;
   const res=Object.entries(cnt).map(([k,c])=>{const v=SP[k],x=c>1?` ×${c}`:'';st.species[k]=1;
-    if(v.prot){const w=6*c*(fl('frischling')>=2?2:1);st.know+=w;return{k,c,cls:'prot',verdict:`Geschützt${x}, +${w} Wissen`,f:v.f}}
-    if(v.twin){const w=(2+(fl('schnecke')?1:0))*c;st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! Kein ${SP[v.twin].n}. +${w} Wissen`,f:v.f}}
+    if(v.prot&&!v.twin){const w=6*c*(fl('frischling')>=2?2:1)*(natOn()?2:1);st.know+=w;return{k,c,cls:'prot',verdict:`Geschützt${x}, +${w} Wissen`,f:v.f}}
+    if(v.twin){const w=(2+(fl('schnecke')?1:0))*c;st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${v.cat?CAT[v.cat]+', '+KEIN[gx(v.twin)]:KEIN[gx(v.twin)].replace(/^k/,'K')} ${SP[v.twin].n}.${v.prot?' Außerdem geschützt!':''} +${w} Wissen`,f:v.f}}
     let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k].p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=st.prov&&st.lvl<=st.prov.u?st.prov.b*c:0,pts=v.p*(c+dbl)+wood+ptn+pv;
-    st.score+=pts;st.know+=c;st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`Essbar${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}, +${c} Wissen`,f:v.f}});
+    st.score+=pts;st.know+=c;st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}, +${c} Wissen`,f:v.f}});
   st.basket=[];save();hud();return res};
 const renderHut=talk=>{
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
@@ -784,6 +813,61 @@ const lureHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f
    +'<small>Nur im Spiel: Im echten Wald Wildtiere bitte nicht füttern.</small>'};
 // ===== Waldküche: Kochen in drei Schritten =====
 const VERB={pilz:['putzen','schneiden'],baer:['waschen','hacken'],nessel:['waschen','hacken'],sauer:['waschen','zupfen'],waldm:['waschen','zupfen'],heidel:['waschen','verlesen'],himb:['waschen','verlesen'],brom:['waschen','verlesen'],erdb:['waschen','verlesen'],holu:['waschen','abzupfen'],hage:['waschen','halbieren'],schlehe:['waschen','entsteinen'],kast:['waschen','einritzen'],hasel:['knacken','hacken'],wach:['verlesen','zerdrücken']};
+// ===== Runde 2: 20 weitere Pflanzen (eingeschaltet, sobald die Bilder da sind) =====
+const K2=false;
+if(K2){
+ Object.assign(SP,{
+ giersch:{cat:'roh',n:'Giersch',h:1,vis:1,p:1,s:[2,3],f:'Giersch hat einen dreikantigen Stiel und Blätter, die dreimal in drei Teile geteilt sind. Junge Blätter schmecken nach Petersilie.'},
+ schierl:{cat:'gift',n:'Gefleckter Schierling',h:1,vis:1,twin:'giersch',s:[2,3],d:'Der Stängel ist rund, kahl und rot gefleckt, und die Pflanze riecht nach Mäusen',f:'Der Gefleckte Schierling ist tödlich giftig. Achte auf die roten Flecken am Stängel und den Geruch nach Mäusen.'},
+ taubn:{cat:'roh',n:'Weiße Taubnessel',h:1,vis:1,p:1,s:[2,3],f:'Die Taubnessel sieht aus wie eine Brennnessel, brennt aber nicht. Ihre weißen Blüten schmecken süß nach Honig.'},
+ aron:{cat:'gift',n:'Aronstab',h:1,vis:1,twin:'baer',s:[2,3],d:'Die Blätter sind pfeilförmig, haben netzartige Adern und riechen nicht nach Knoblauch',f:'Der Aronstab ist giftig. Junge Blätter ähneln dem Bärlauch. Im Sommer trägt er leuchtend rote Beeren an einem Kolben.'},
+ einbeere:{cat:'gift',n:'Einbeere',h:1,vis:1,twin:'heidel',s:[3],d:'Nur eine einzige schwarzblaue Beere sitzt über einem Kreuz aus vier Blättern',f:'Die Einbeere ist giftig. Sie hat genau eine Beere auf einem Stängel mit meist vier Blättern.'},
+ preisel:{cat:'roh',n:'Preiselbeere',h:1,vis:1,p:2,s:[3,0],f:'Preiselbeeren sind roh sehr herb. Gekocht passen sie gut zu Pilzen. Ihre kleinen Blätter sind ledrig und immergrün.'},
+ hecken:{cat:'gift',n:'Rote Heckenkirsche',h:1,vis:1,twin:'preisel',s:[3],d:'Die glasigen roten Beeren hängen immer zu zweit zusammen, und der Strauch ist mannshoch',f:'Die Rote Heckenkirsche ist giftig. Ihre roten Beeren wachsen paarweise an einem hohen Strauch.'},
+ vogelb:{cat:'koch',n:'Vogelbeere',h:1,vis:1,p:2,s:[0],f:'Die Früchte der Eberesche sind roh bitter und machen Bauchweh. Gekocht ergeben sie ein feines Gelee.'},
+ schneeb:{cat:'gift',n:'Gemeiner Schneeball',h:1,vis:1,twin:'vogelb',s:[0],d:'Die Blätter sind gelappt wie beim Ahorn, und die roten Beeren glänzen glasig',f:'Der Gemeine Schneeball ist roh giftig. Seine Blätter sind gelappt, die der Eberesche gefiedert.'},
+ johb:{cat:'roh',n:'Schwarze Johannisbeere',h:1,vis:1,p:2,s:[3],f:'Reibt man die Blätter der Schwarzen Johannisbeere, riechen sie kräftig. Die Beeren hängen in Trauben.'},
+ ligu:{cat:'gift',n:'Liguster',h:1,vis:1,twin:'johb',s:[3,0],d:'Die schwarzen Beeren stehen aufrecht in dichten Rispen, und die Blätter sind schmal und glatt',f:'Der Liguster ist giftig. Seine Beeren stehen nach oben, Johannisbeeren hängen in Trauben nach unten.'},
+ vkirsch:{cat:'roh',n:'Vogelkirsche',h:1,vis:1,p:2,s:[3],f:'Vogelkirschen sind die wilden Vorfahren der Süßkirsche. Das Fruchtfleisch ist essbar, den Kern nicht zerbeißen.'},
+ korn:{cat:'roh',n:'Kornelkirsche',h:1,vis:1,p:2,s:[3,0],f:'Kornelkirschen sind länglich und erst ganz reif und weich richtig lecker. Der Strauch blüht schon im Februar gelb.'},
+ seidel:{cat:'gift',n:'Seidelbast',h:1,vis:1,twin:'korn',prot:1,s:[3],d:'Die roten Beeren sitzen ohne Stiel dicht am Zweig',f:'Der Seidelbast ist sehr giftig und außerdem geschützt. Seine Beeren sitzen direkt am Zweig.'},
+ rholu:{cat:'gift',n:'Roter Holunder',h:1,vis:1,twin:'holu',s:[3],d:'Die Beeren sind leuchtend rot und stehen in kugeligen Ständen nach oben',f:'Der Rote Holunder reift schon im Sommer. Seine Kerne sind giftig, roh darf man ihn nicht essen.'},
+ schein:{cat:'unge',n:'Indische Scheinerdbeere',h:1,vis:1,twin:'erdb',s:[3],d:'Die Blüte ist gelb statt weiß, und die Frucht schmeckt fad nach nichts',f:'Die Scheinerdbeere ist nicht giftig, aber ungenießbar. Ihre Blüten sind gelb, die der Walderdbeere weiß.'},
+ eibe:{cat:'gift',n:'Eibe',h:1,vis:1,twin:'wach',s:[0,1],d:'Flache, weiche Nadeln und rote, becherförmige Früchte statt blauer Beeren',f:'Die Eibe ist fast überall giftig, besonders die Nadeln und der Samen in der roten Frucht.'},
+ bueckr:{cat:'koch',n:'Buchecker',h:1,p:1,s:[0],f:'Bucheckern sind die Nüsse der Rotbuche. Roh nur wenige essen, geröstet schmecken sie nussig.'},
+ eichl:{cat:'koch',n:'Eichel',h:1,p:1,s:[0],f:'Eicheln sind roh sehr bitter. Erst nach langem Wässern und Rösten kann man daraus Mehl oder Kaffee machen.'},
+ schluess:{cat:'schutz',n:'Schlüsselblume',h:1,vis:1,prot:1,s:[2],f:'Die Schlüsselblume blüht im Frühling gelb. Sie ist geschützt und darf nicht gepflückt werden.'}});
+ Object.assign(HAB,{
+ giersch:{p:['altebuche','bach','lichtung'],t:'an Waldrändern, Bächen und in schattigen Gärten'},
+ schierl:{p:['lichtung','bach'],t:'an Wegrändern und Bächen'},
+ taubn:{p:['lichtung','bach','totholz'],t:'an Wegrändern und Waldsäumen'},
+ aron:{p:['altebuche','bach','farn'],t:'in feuchten Laubwäldern'},
+ einbeere:{p:['altebuche','farn','moosfels'],t:'in feuchten, schattigen Laubwäldern'},
+ preisel:{p:['kiefer','fichten','moosfels'],t:'im Nadelwald auf saurem Boden'},
+ hecken:{p:['altebuche','lichtung','birken'],t:'in Laubwäldern und Hecken'},
+ vogelb:{p:['birken','lichtung','fichten'],t:'an Waldrändern und in lichten Wäldern'},
+ schneeb:{p:['bach','lichtung','altebuche'],t:'in feuchten Wäldern und an Bächen'},
+ johb:{p:['bach','altebuche','lichtung'],t:'in feuchten Auwäldern und an Bächen'},
+ ligu:{p:['lichtung','stumpf','birken'],t:'in Hecken am Waldrand'},
+ vkirsch:{p:['altebuche','lichtung','birken'],t:'in Laubwäldern und am Waldrand'},
+ korn:{p:['lichtung','stumpf','moosfels'],t:'an warmen Waldrändern'},
+ seidel:{p:['altebuche','moosfels'],t:'in Buchenwäldern auf Kalk'},
+ rholu:{p:['lichtung','fichten','totholz'],t:'auf Lichtungen und Kahlschlägen'},
+ schein:{p:['lichtung','bach'],t:'auf Wiesen und an Wegrändern'},
+ eibe:{p:['moosfels','fichten','altebuche'],t:'im Schatten alter Wälder, oft auf Kalk'},
+ bueckr:{p:['altebuche'],t:'unter Rotbuchen'},
+ eichl:{p:['altebuche','birken','lichtung'],t:'unter Eichen'},
+ schluess:{p:['lichtung','altebuche'],t:'auf Wiesen und in lichten Wäldern'}});
+ Object.assign(REC,{
+ pesto:{n:'Giersch-Pesto',need:{giersch:2},p:6,t:'Junge Gierschblätter mit Nüssen und Öl fein zerkleinern.',k:'schale'},
+ preiselpf:{n:'Pilzpfanne mit Preiselbeeren',need:{pilz:2,preisel:1},p:10,t:'Ein Löffel Preiselbeeren passt herrlich zu gebratenen Pilzen.',k:'pfanne',end:'preisel'},
+ gelee:{n:'Vogelbeergelee',need:{vogelb:2},p:7,t:'Vogelbeeren nach dem ersten Frost ernten und immer kochen.',k:'topf'},
+ gruetze:{n:'Rote Waldgrütze',need:{vkirsch:1,johb:1,korn:1},p:12,t:'Kirschen entsteinen und mit den Beeren kurz aufkochen.',k:'topf'},
+ bucheck:{n:'Geröstete Bucheckern',need:{bueckr:3},p:6,t:'Bucheckern schälen und in der Pfanne ohne Fett rösten.',k:'pfanne'},
+ eichkaffee:{n:'Eichelkaffee',need:{eichl:3},p:7,t:'Eicheln wässern, bis sie nicht mehr bitter sind, dann rösten und mahlen.',k:'ofen'}});
+ Object.assign(VERB,{giersch:['waschen','hacken'],taubn:['waschen','zupfen'],preisel:['waschen','verlesen'],vogelb:['abzupfen','waschen'],johb:['waschen','abzupfen'],vkirsch:['waschen','entsteinen'],korn:['waschen','entsteinen'],bueckr:['knacken','schälen'],eichl:['schälen','wässern']});
+ 'giersch schierl taubn aron einbeere preisel hecken vogelb schneeb johb ligu vkirsch korn seidel rholu schein eibe bueckr eichl schluess'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+}
 const GAR={pfanne:{b:'Wenden!',t:'Die Pfanne brutzelt. Tippe auf <b>Wenden!</b>, wenn der Zeiger im grünen Feld ist.'},topf:{b:'Umrühren!',t:'Der Topf blubbert. Tippe auf <b>Umrühren!</b>, wenn der Zeiger im grünen Feld ist.'},ofen:{b:'Nachsehen!',t:'Der Ofen ist heiß. Tippe auf <b>Nachsehen!</b>, wenn der Zeiger im grünen Feld ist.'},schale:{b:'Mischen!',t:'Alles kommt in die Schale. Tippe auf <b>Mischen!</b>, wenn der Zeiger im grünen Feld ist.'}};
 const VES={pfanne:'<svg viewBox="0 0 160 110"><path d="M118 64 L156 50" stroke="#5a3a1e" stroke-width="10" stroke-linecap="round"/><ellipse cx="70" cy="70" rx="64" ry="26" fill="#2b2b2b"/><ellipse cx="70" cy="64" rx="56" ry="20" fill="#4a4a4a"/></svg>',
  topf:'<svg viewBox="0 0 160 110"><rect x="10" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="132" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="26" y="42" width="108" height="62" rx="12" fill="#8a3b22"/><ellipse cx="80" cy="42" rx="56" ry="12" fill="#5a2414"/><ellipse cx="80" cy="42" rx="48" ry="8" fill="#c98b4a"/></svg>',
@@ -910,17 +994,19 @@ const renderBook=()=>{['P','K','B','V','T','R','F'].forEach(x=>$('tab'+x).setAtt
     HSTAGES.forEach((g,i)=>{if((st.hstage||0)>i)L.push({img:S.waldm,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     Object.keys(SK).forEach(k=>{const f=fl(k);for(let j=0;j<f;j++)L.push({img:S[k],n:SK[k][j].n,t:SK[k][j].t,from:`Von ${SURP[k].n} · ${j?'beste Freunde':'Freunde'} <span class="stars">${star(j+1)}</span>`})});
     if(Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length>=FERN)L.push({img:S.eule,n:'Fernglas',t:'Auf der Karte siehst du Pfoten, wo sich Tiere verstecken.',from:`Für ${FERN} erkannte Vögel`});
+    if(natOn())L.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`${st.nat} geschützte Funde stehen gelassen`});
     if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
     const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-st.book[k];return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`Noch ${need}× ${SURP[k].n} treffen`,soon:1}});
+    if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
     $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei der Pilzberatung dazu und freunde dich mit den Tieren im Wald an.';
     $('bookGrid').innerHTML=L.map(o=>`<div class="fa">${o.img}<b>${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')+soon.map(o=>`<div class="fa soon">${o.img}<b>Bald: ${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('');return}
   if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
     $('bookTxt').textContent=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung.`;
     $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
   if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h),f=ks.filter(k=>st.species[k]).length;
-    $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Beraterin trägt sie ein, wenn sie deinen Korb prüft.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt die Beraterin ein, wenn sie deinen Korb prüft.`;
+    $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt die Beraterin ein, wenn sie deinen Korb prüft.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
-      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}</i></div>`}).join('')}
+      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}</i></div>`}).join('')}
   else{const ks=Object.keys(SURP),f=ks.filter(k=>st.book[k]).length;
     $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Triffst du ein Tier öfter, wird es dein Freund und hilft dir beim Sammeln.`;
     $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
