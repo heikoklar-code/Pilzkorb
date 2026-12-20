@@ -127,7 +127,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #start.off{display:none}#start h2{margin:0 0 6px;color:var(--gold);font:800 clamp(28px,7vw,44px)/1 Grandstander,sans-serif}#start p{margin:0 0 14px;max-width:460px}
 #start .go{font-size:22px;min-height:54px;padding:0 34px}#start a{color:var(--gold);display:inline-block;margin-top:12px}
 #start:not(.off)~#turn{display:none!important}#start .go.alt{font-size:18px;min-height:46px;margin-top:12px}
-#book .sm{background:#fff!important}.docLink{display:block!important;margin-top:12px;font-weight:800}.docBtn{display:inline-flex;align-items:center;color:#7a3b12!important;border-color:#c8642a!important;margin-left:8px;text-decoration:none}
+#book .sm{background:#fff!important}#bookGrid .credit{grid-column:1/-1}#bookGrid .credit a{color:#7a3b12}.docLink{display:block!important;margin-top:12px;font-weight:800}.docBtn{display:inline-flex;align-items:center;color:#7a3b12!important;border-color:#c8642a!important;margin-left:8px;text-decoration:none}
 #instP{z-index:6500}#instC{width:min(100%,780px)}#instC h2{margin:0 0 4px}.instLead{margin:0 0 8px}
 .instCols{display:grid;grid-template-columns:1fr 1fr;gap:10px}.instCol{background:#fff;border-radius:14px;padding:8px 12px;border:2px solid #efe3c8}.instCol.me{border-color:#6aa84f;box-shadow:0 0 0 3px #d8ecc8}
 .instCol h3{margin:0 0 4px;font:800 17px Grandstander,sans-serif;color:#3f7a2a}.instCol ol{margin:0;padding-left:20px}.instCol li{margin:3px 0}
@@ -846,6 +846,7 @@ const SONG={
  buntspecht:()=>{for(let i=0;i<16;i++)nz(i*.05,.03,900,.6)}
 };
 let bAudio=null;
+const AUFN={kuckuck:'Christian Bøggild',buchfink:'JJSUN',kohlmeise:'Gobi',zilpzalp:'Goosehill',amsel:'Teet Sirotkin',rotkehlchen:'Walter Wallner',zaunkoenig:'Sunny Tseng',ringeltaube:'David Darrell-Lambert',eichelhaeher:'Walter Wallner',schwarzspecht:'Lars Edenius',waldkauz:'E Adler',buntspecht:'Petter Westberg'};
 const playBird=k=>{try{ac=ac||new AudioContext();ac.resume&&ac.resume()}catch(e){}
   if(bAudio){bAudio.pause();bAudio=null}
   const a=new Audio(`snd/vogel_${k}.mp3`);let fb=false;const syn=()=>{if(fb)return;fb=true;try{SONG[k]()}catch(e){}};
@@ -903,7 +904,7 @@ const renderBook=()=>{['P','K','B','V','T','R','F'].forEach(x=>$('tab'+x).setAtt
   if(tab==='V'){const ks=Object.keys(BV),f=ks.filter(k=>st.birds[k]).length;
     $('bookTxt').textContent=`Dein Vogelbuch: ${f} von ${ks.length} Vögeln erkannt. Tipp auf der Karte auf die Noten, wenn ein Vogel singt.${f>=FERN?' Du hast ein Fernglas!':` Ab ${FERN} Vögeln bekommst du ein Fernglas.`}`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BV[k],ok=st.birds[k];
-      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button>`:''}</i></div>`}).join('');return}
+      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter einer Creative-Commons-Lizenz. Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
   if(tab==='F'){const L=[],star=n=>'★'.repeat(n);
     STAGES.forEach((g,i)=>{if(st.stage>i)L.push({img:S.lady,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     HSTAGES.forEach((g,i)=>{if((st.hstage||0)>i)L.push({img:S.waldm,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});

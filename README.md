@@ -5,3 +5,11 @@ Ein ruhiges Sammelspiel im Wald: Pilze, Kräuter, Bäume und Vögel entdecken.
 Spielen: https://heikoklar-code.github.io/Pilzkorb/
 
 Auf dem Handy im Browser öffnen und „Zum Startbildschirm hinzufügen“ – dann läuft das Spiel als eigene App im Vollbild und Querformat.
+
+## Danke
+
+Die Vogelstimmen stammen von [xeno-canto.org](https://xeno-canto.org) und stehen unter einer Creative-Commons-Lizenz.
+Aufgenommen von: Christian Bøggild (Kuckuck), JJSUN (Buchfink), Gobi (Kohlmeise), Goosehill (Zilpzalp),
+Teet Sirotkin (Amsel), Walter Wallner (Rotkehlchen, Eichelhäher), Sunny Tseng (Zaunkönig),
+David Darrell-Lambert (Ringeltaube), Lars Edenius (Schwarzspecht), E Adler (Waldkauz), Petter Westberg (Buntspecht).
+Für das Spiel wurden kurze Abschnitte ausgeschnitten und in der Lautstärke angeglichen.
