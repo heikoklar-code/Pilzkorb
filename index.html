@@ -310,7 +310,7 @@ S.gold=`<svg viewBox="0 0 80 80"><image href="img/motive/stein.webp" width="80" 
 S.me='<svg viewBox="-5 0 76 100"><image href="img/motive/me.webp" x="-17" y="0" width="100" height="100"/></svg>';
 'laub moos farn busch stumpf schnee'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80"><image href="img/motive/v_${k}.webp" width="80" height="80"/></svg>`);
 'buche eiche ahorn birke linde hainbuche esche eberesche fichte kiefer laerche tanne'.split(' ').forEach(k=>S['b_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/b_${k}.webp" width="80" height="80"/></svg>`);
-'kuckuck buchfink kohlmeise zilpzalp amsel rotkehlchen zaunkoenig ringeltaube eichelhaeher schwarzspecht'.split(' ').forEach(k=>S['v_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/vogel_${k}.webp" width="80" height="80"/></svg>`);
+'kuckuck buchfink kohlmeise zilpzalp amsel rotkehlchen zaunkoenig ringeltaube eichelhaeher schwarzspecht waldkauz buntspecht'.split(' ').forEach(k=>S['v_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/vogel_${k}.webp" width="80" height="80"/></svg>`);
 S.lady='<svg viewBox="0 0 100 100"><image href="img/motive/lady.webp" width="100" height="100"/></svg>';
 const SP={
  stein:{n:'Steinpilz',p:3,s:[3,0],f:'Steinpilze haben unter dem Hut weiße bis gelbliche Röhren, wie ein feiner Schwamm, und ein helles Netz am Stiel.'},
@@ -465,8 +465,8 @@ const BV={
  ringeltaube:{n:'Ringeltaube',s:[2,3,0],f:'Die Ringeltaube gurrt dunkel „gruu-gru gru“. Sie hat einen weißen Fleck am Hals.',w:['Etwa 40 cm groß, unsere größte Taube.', 'Frisst Samen, Knospen, Eicheln und Bucheckern.', 'Im Flug sieht man einen weißen Streifen auf jedem Flügel.']},
  eichelhaeher:{n:'Eichelhäher',s:[0,1,2,3],f:'Der Eichelhäher rätscht laut und warnt so den ganzen Wald. Er versteckt Eicheln als Vorrat.',w:['Etwa 34 cm groß, mit leuchtend blau gestreiften Flügelfedern.', 'Frisst Eicheln, Bucheckern, Nüsse und Insekten.', 'Er versteckt im Herbst Tausende Eicheln. Die vergessenen wachsen zu neuen Eichen heran.']},
  schwarzspecht:{n:'Schwarzspecht',s:[0,1,2,3],f:'Der Schwarzspecht ist unser größter Specht. Er ruft „krrü krrü“ und trägt eine rote Kappe.',w:['Etwa 45 cm groß, ganz schwarz mit roter Kappe.', 'Frisst vor allem Ameisen und Käferlarven aus dem Holz.', 'Seine großen Baumhöhlen ziehen später Eulen, Tauben und Fledermäuse ein.']},
- waldkauz:{n:'Waldkauz',s:[0,1,2,3],img:'eule',f:'Der Waldkauz ruft nachts „huu … hu-huhuu“.',w:['Etwa 40 cm groß, mit großem rundem Kopf und dunklen Augen.', 'Frisst vor allem Mäuse, die er nachts fängt.', 'Dank weicher Federn fliegt er fast lautlos. Den Kopf kann er weit nach hinten drehen.']},
- buntspecht:{n:'Buntspecht',s:[0,1,2,3],img:'specht',f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.',w:['Etwa 23 cm groß, schwarz-weiß mit roten Federn unter dem Schwanz.', 'Frisst Insekten aus dem Holz, im Winter Samen aus Zapfen.', 'Er klemmt Zapfen in Spalten und hackt sie dort auf. So eine Stelle heißt Spechtschmiede.']}
+ waldkauz:{n:'Waldkauz',s:[0,1,2,3],f:'Der Waldkauz ruft nachts „huu … hu-huhuu“.',w:['Etwa 40 cm groß, mit großem rundem Kopf und dunklen Augen.', 'Frisst vor allem Mäuse, die er nachts fängt.', 'Dank weicher Federn fliegt er fast lautlos. Den Kopf kann er weit nach hinten drehen.']},
+ buntspecht:{n:'Buntspecht',s:[0,1,2,3],f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.',w:['Etwa 23 cm groß, schwarz-weiß mit roten Federn unter dem Schwanz.', 'Frisst Insekten aus dem Holz, im Winter Samen aus Zapfen.', 'Er klemmt Zapfen in Spalten und hackt sie dort auf. So eine Stelle heißt Spechtschmiede.']}
 };
 const bImg=k=>S[BV[k].img||'v_'+k];
 const FERN=5;
@@ -987,7 +987,7 @@ if(K2){
  'giersch schierl taubn aron einbeere preisel hecken vogelb schneeb johb ligu vkirsch korn seidel rholu schein eibe bueckr eichl schluess'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
 }
 // ===== Runde 3: 12 Pilze und 10 Tiere (eingeschaltet, sobald die Bilder da sind) =====
-const K3=false;
+const K3=true;
 const PREF2={};
 if(K3){
  Object.assign(SP,{
