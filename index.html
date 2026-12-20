@@ -631,7 +631,7 @@ let MK=1;
 const POS={5:[[11,84],[31,72],[51,85],[71,73],[90,84]],3:[[22,80],[52,72],[80,84]],4:[[15,82],[39,72],[63,84],[86,73]]};
 
 let st,sound=false,ac=null,VW=1000,VH=1000,walkT=null,cur=-1,tab='P',lastRes=null,msgT=0;
-const fresh=()=>({v:3,lvl:0,score:0,book:{},species:{},know:0,stage:0,basket:[],pos:{...START},map:null,hstage:0,vorrat:{},cooked:{},lure:[],trees:{},birds:{}});
+const fresh=()=>({v:3,lvl:0,score:0,book:{},species:{},know:0,stage:0,basket:[],pos:{...START},map:null,hstage:0,vorrat:{},cooked:{},lure:[],trees:{},birds:{},wurm:3});
 const save=()=>{try{localStorage.setItem('pilzkorb-wald',JSON.stringify(st))}catch(e){}};
 const R=Math.random,rnd=a=>a[Math.floor(R()*a.length)];
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -725,7 +725,7 @@ const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
   s+=(M.birds||[]).map((b,i)=>b.done?'':`<g class="pl" data-bird="${i}" tabindex="0" role="button" aria-label="Ein Vogel singt"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="26" fill="#fbf1dc" stroke="#3a6a8a" stroke-width="5"/><path d="M-5 10 V-12 L10 -15 V6" stroke="#3a6a8a" stroke-width="4" fill="none"/><circle cx="-9" cy="10" r="5.5" fill="#3a6a8a"/><circle cx="6" cy="6" r="5.5" fill="#3a6a8a"/></g></g></g>`).join('');
   s+=(M.kt||[]).map((b,i)=>b.done?'':`<g class="pl" data-kt="${i}" tabindex="0" role="button" aria-label="Ein kleines Tier"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${b.k}.webp" x="-22" y="-22" width="44" height="44"/></g></g></g>`).join('');
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
-  if(ANGEL&&M.angel&&M.angel.used<castsMax())s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
+  if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${M.angel.used<castsMax()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
   $('map').innerHTML=s;hud()};
@@ -835,6 +835,9 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?` Es frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it)}
   else if(s.leaf){beep(700,.1,'triangle');say(`Ein ${/fichte|kiefer|laerche|tanne/.test(s.leaf)?'Zweig':'Blatt'}! Von welchem Baum ist es?`);setTimeout(()=>openLeaf(s.leaf),700)}
   else{beep(330,.08);b.classList.add('wig');let t=s.e;
+    if(/Eichel/.test(t)){st.vorrat.eichl=(st.vorrat.eichl||0)+1;t='Eine Eichel! Sie kommt in deinen Vorrat. Roh ist sie giftig, aber gewässert und geröstet wird daraus Eichelkaffee.'}
+    if(/Bucheckern/.test(t)){st.vorrat.bueckr=(st.vorrat.bueckr||0)+2;t='Ein paar Bucheckern! Zwei kommen in deinen Vorrat. Roh nur wenige essen, geröstet schmecken sie nussig.'}
+    if(/Regenwurm/.test(t)){st.wurm=(st.wurm||0)+1;t='Ein Regenwurm! Du nimmst ihn vorsichtig als Köder für die Angel mit: <b>+1 Wurm</b>.'}
     if(fl('frischling')&&R()<.35){st.score+=1;if(sea()===0){st.vorrat.bueckr=(st.vorrat.bueckr||0)+1;t+=' Der Frischling wühlt Bucheckern hervor: +1, und eine kommt in deinen Vorrat.'}else t+=' Der Frischling wühlt nach Wurzeln und Würmern: +1.'}
     if(fl('igel')){const c=st.map.places.map((q,i)=>[q,i]).filter(([q,i])=>i!==pi&&q.spots.some(x=>isM(x.it)&&!x.open)).sort((x,y)=>dist(x[0],p)-dist(y[0],p))[0];
       const here=p.spots.some(x=>isM(x.it)&&!x.open);
@@ -1300,6 +1303,22 @@ Object.assign(REC,{
  pilzbutter:{lv:1,n:'Pilzbutter',need:{pulver:1},p:6,t:'Weiche Butter mit Pilzpulver, Salz und Petersilie verrühren.',k:'schale'},
  trsuppe:{lv:2,n:'Suppe aus Trockenpilzen',need:{trpilz:2},p:10,t:'Getrocknete Pilze einweichen. Das Einweichwasser kommt mit in die Suppe.',k:'topf'}});
 Object.assign(VERB,{trpilz:['einweichen','abtropfen'],pulver:['abmessen','einrühren'],holu:VERB.holu||['waschen','abzupfen']});
+// ===== Runde 6: Frühlingsgrün vom Baum =====
+Object.assign(SP,{
+ fspitz:{cat:'roh',n:'Fichtenspitzen',h:1,vis:1,p:1,s:[2],f:'Die jungen, hellgrünen Triebe der Fichte sind im Frühling weich und schmecken frisch und harzig. Nimm nur wenige von jedem Baum.'},
+ buchbl:{cat:'roh',n:'Junge Buchenblätter',h:1,vis:1,p:1,s:[2],f:'Ganz junge Buchenblätter sind hellgrün, weich und schmecken mild und leicht säuerlich. Im Salat sind sie eine Frühlingsfreude.'}});
+Object.assign(HAB,{fspitz:{p:['fichten'],t:'an jungen Fichten'},buchbl:{p:['altebuche'],t:'an jungen Rotbuchen'}});
+S.fspitz=S.b_fichte;S.buchbl=S.b_buche;
+Object.assign(VERB,{fspitz:['waschen','zupfen'],buchbl:['waschen','zupfen']});
+Object.assign(REC,{
+ buchsalat:{lv:0,n:'Frühlingssalat mit Buchenblättern',need:{buchbl:3},p:5,t:'Ganz junge Buchenblätter mit etwas Öl, Essig und Salz anmachen.',k:'schale'},
+ fsirup:{lv:1,n:'Fichtenspitzen-Sirup',need:{fspitz:3},p:7,t:'Junge Fichtenspitzen mit Wasser und Zucker kochen, ziehen lassen und abseihen.',k:'topf'}});
+Object.assign(WIS,{
+ fspitz:['Fichtenspitzen enthalten viel Vitamin C.','Man pflückt sie im Mai, solange sie hellgrün und weich sind. In Bayern und Österreich heißen sie Maiwipferl.','Aus ihnen kocht man einen Sirup, den man früher bei Husten nahm.'],
+ buchbl:['Nur ganz junge Blätter im Frühling sind zart genug für den Salat.','Sie schmecken mild und ein wenig säuerlich.','Ältere Blätter werden schnell zäh und hart.'],});
+Object.assign(WX,{
+ fspitz:['Pflücke nur wenige Spitzen pro Baum und nie den obersten Trieb. Sonst wächst der Baum schief.','Picea abies','Vorsicht vor der Eibe: Sie hat weiche, flache Nadeln und rote Früchte und ist sehr giftig. Fichtennadeln sind spitz und sitzen rundum am Zweig.'],
+ buchbl:['Die jungen Blätter haben am Rand feine, seidige Härchen. Daran erkennst du, dass sie noch ganz jung sind.','Fagus sylvatica','In England setzte man aus jungen Buchenblättern früher sogar einen Likör an.']});
 CSTAGES.forEach((g,i)=>{if(i<3)g.t='Neue Rezepte: '+Object.values(REC).filter(r=>(r.lv||0)===i+1).map(r=>r.n).join(', ')+'.'+(i===0?' In der Vorratskammer: Pilzpulver mahlen.':i===1?' In der Vorratskammer: Pilze einwecken.':'')});
 // ===== Knoblauchschwindling (eingeschaltet, sobald das Bild da ist) =====
 const K4=true;
@@ -1435,7 +1454,7 @@ $('quizC').addEventListener('click',e=>{if(!kq)return;const a=e.target.closest('
   if(w==='close'){closeKQ();return}
   if(w==='lift'){st.map.stein.used=1;save();kq.ph='q';kqAsk(kq.list[0]);beep(330,.15,'sine',220);renderKQ();return}
   if(w==='next'){if(kq.t==='stein'&&kq.i<kq.list.length-1){kq.i++;kqAsk(kq.list[kq.i]);renderKQ()}else if(kq.t==='stein'){kq.ph='end';renderKQ()}else closeKQ();return}
-  if(w==='back'){st.score+=1;st.know+=1;st.ast=(st.ast||0)+1;save();hud();closeKQ();tune([660,880,1100]);say('Danke! Du hast den Ast vorsichtig zurückgelegt: <b>+1 Punkt, +1 Wissen</b>. Darunter bleibt das Zuhause der Tiere dunkel und feucht.')}});
+  if(w==='back'){st.score+=1;st.know+=1;st.ast=(st.ast||0)+1;save();hud();closeKQ();tune([660,880,1100]);const wn=1+Math.floor(R()*2);st.wurm=(st.wurm||0)+wn;save();say(`Danke! Du hast den Ast vorsichtig zurückgelegt: <b>+1 Punkt, +1 Wissen</b>. Darunter bleibt das Zuhause der Tiere dunkel und feucht. Am Rand hast du noch <b>${wn} ${wn===1?'Regenwurm':'Regenwürmer'}</b> als Köder für die Angel gefunden.`)}});
 // Beobachtungen an der Angelstelle
 const angelObs=()=>{const se=sea(),ks=['biber','fischotter','graureiher',...(se===3?['prachtlibelle']:[])],k=rnd(ks);
   let neu;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1}
@@ -1889,7 +1908,7 @@ const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="tru
 const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
   const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&(st.gstage||0)>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
 const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
-  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g;return `<button class="kd" type="button" data-kd="${k}" ${lk?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}</b><small>${lk?'Ab Gewässerkunde I':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken und unter dem morschen Ast.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
   else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${SE[sea()].n}</b>.${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
@@ -1897,7 +1916,7 @@ const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="
   $('angelC').innerHTML=X_+h};
 const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:[]};renderAngel();$('angelP').style.display='grid'};
 const closeAngel=()=>{anClear();an=null;$('angelP').style.display='none';drawMap()};
-const startCast=kd=>{st.map.angel.used++;save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
+const startCast=kd=>{st.map.angel.used++;if(kd==='wurm')st.wurm=Math.max(0,(st.wurm||0)-1);save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
   if(R()<.4)anT(700,()=>{const m=$('amsg');if(m&&an&&an.ph==='wait')m.innerHTML=angelObs()});
   const sp=(fl('eisvogel')?.6:1)*((st.gstage||0)>=3?.75:1),n=1+Math.floor(R()*3);let t=0;
   for(let i=0;i<n;i++){t+=(1200+R()*1800)*sp;anT(t,()=>{const f=$('afloat');if(!f)return;f.classList.remove('wig');void f.getBoundingClientRect();f.classList.add('wig')})}
@@ -2036,6 +2055,7 @@ const boot=d=>{st=d&&d.v===3&&d.map?d:null;
   if(!st.dem)newDem();st.vorrat=st.vorrat||{};st.cooked=st.cooked||{};st.lure=st.lure||[];
   if(!st.map||st.map.fix!==2)genMap();
   st.fische=st.fische||{};if(ANGEL&&!st.map.angel)st.map.angel=mkAngel(st.map.places);
+  if(st.wurm==null)st.wurm=3;if(!st.map.stein)st.map.stein=mkStein(st.map.places);if(!st.map.kt)st.map.kt=mkKT(st.map.places);
   drawMap();ro.observe($('stage'));
   say(`${where()} Das ist deine Waldkarte. Du kannst sie mit dem Finger verschieben. Tipp eine Fundstelle an, um dort zu suchen. Deine Funde bringst du zur <b>Pilzberatung</b> oben links.`)};
 window.claude?.hot?.snapshot?.(()=>st);
