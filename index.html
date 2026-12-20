@@ -127,6 +127,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #start.off{display:none}#start h2{margin:0 0 6px;color:var(--gold);font:800 clamp(28px,7vw,44px)/1 Grandstander,sans-serif}#start p{margin:0 0 14px;max-width:460px}
 #start .go{font-size:22px;min-height:54px;padding:0 34px}#start a{color:var(--gold);display:inline-block;margin-top:12px}
 #start:not(.off)~#turn{display:none!important}#start .go.alt{font-size:18px;min-height:46px;margin-top:12px}
+#book .sm{background:#fff!important}.docLink{display:block!important;margin-top:12px;font-weight:800}.docBtn{display:inline-flex;align-items:center;color:#7a3b12!important;border-color:#c8642a!important;margin-left:8px;text-decoration:none}
 .stImg{display:flex;justify-content:center;align-items:flex-end;margin-bottom:6px}.stImg img{height:min(26vh,150px);width:auto}.stImg img+img{height:min(20vh,115px);margin-left:-10px}
 #turn{position:fixed;inset:0;z-index:5000;display:none;place-items:center;background:#1f3316;color:var(--cream);text-align:center;padding:24px}
 #turn svg{width:110px;height:110px;margin:0 auto 12px;display:block;animation:tilt 2.4s ease-in-out infinite}
@@ -141,7 +142,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div class="hud"><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
 <div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">Fundbuch</button><button class="sm" id="snd" type="button">Ton an</button></div>
 </header>
-<div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Pilzkorb</h2><p id="startTxt">Ein ruhiges Sammelspiel im Wald.</p><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div></div></div>
+<div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Pilzkorb</h2><p id="startTxt">Ein ruhiges Sammelspiel im Wald.</p><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><a class="docLink" href="anleitung.pdf" target="_blank" rel="noopener">📖 Spielanleitung lesen</a></div></div>
 <div id="turn"><div><svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="none" stroke="#f2b632" stroke-width="6"/><circle cx="50" cy="80" r="4" fill="#f2b632"/></svg><h2 style="margin:0 0 8px;color:var(--gold);font:800 26px Grandstander,sans-serif">Bitte Handy drehen</h2><p style="margin:0 0 16px">Der Pilzkorb wird im Querformat gespielt.<br>Dreh dein Handy einfach zur Seite.</p><button class="sm" id="turnOk" type="button">Trotzdem hochkant spielen</button></div></div>
 <div id="stage">
 <div id="mapBg"></div><svg id="map" role="img" aria-label="Waldkarte"></svg>
@@ -153,7 +154,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
-<button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
+<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
