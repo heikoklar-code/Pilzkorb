@@ -88,6 +88,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
 .row svg{width:46px;height:46px;flex:none}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
+#angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:22%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
 .hhead{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:6px}.hhead h2{margin:0}.htabs{margin:0}.hint{color:#5a4a3a;margin:4px 0 6px}.htabs .tab{min-height:38px;font-size:15px;padding:0 12px}.ruf{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #e6d6b8;border-radius:14px;padding:8px 12px;margin:8px 0}.ruf span{display:block;font-size:14px;color:#5a4a3a}.bar{height:8px;background:#efe3cc;border-radius:4px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:#c8642a}.money{text-align:center;flex:none}.money b{display:block;font:800 26px Grandstander,sans-serif;color:#a8741a}.money span{font-size:13px}.dem,.stage span.dem{display:inline;font-weight:800;font-size:12px;border-radius:8px;padding:0 6px;color:#fff}.dem.up{background:#3f7a2a}.dem.dn{background:#9a8a70}.stage.locked{opacity:.6}
 .row.bad{background:#fde6e0}.row.prot{background:#e8eefb}
 .row span{display:block;font-size:15px;color:#5a4a3a}
@@ -160,7 +161,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div id="msg"><div id="mi"></div><div id="mt"></div></div>
 <div class="panel" id="book"><div class="card">
 <h2>Fundbuch</h2>
-<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
+<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
@@ -168,6 +169,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
+<div class="panel" id="angelP"><div class="card" id="angelC"></div></div>
 <div class="panel" id="cookP"><div class="card" id="cookC"></div></div>
 <div class="panel" id="instP"><div class="card" id="instC"><h2>📲 So wird der Pilzkorb zur App</h2>
 <p class="instLead">Einmal einrichten, dann startet das Spiel immer <b>im Vollbild und im Querformat</b>, ohne Browserleiste.</p>
@@ -626,7 +628,7 @@ const beep=(f,d,type='sine',f2)=>{if(!sound)return;try{ac=ac||new AudioContext()
 const tune=ns=>ns.forEach((f,i)=>setTimeout(()=>beep(f,.18,'triangle'),i*120));
 const area=()=>AREAS[st.lvl%AREAS.length];
 const sea=()=>Math.floor(st.lvl/4)%4;
-const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h;
+const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi;
 const isH=k=>SP[k]&&SP[k].h;
 const growingH=se=>Object.keys(SP).filter(k=>{const v=SP[k];return v.h&&!v.twin&&v.s.includes(se)&&(st.hstage||0)>=(v.hneed||0)});
 const growing=se=>Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&st.stage>=(v.need||0)});
@@ -674,7 +676,7 @@ const genMap=()=>{
   const pick=hid.filter(h=>h[2]).length?hid.filter(h=>h[2]):hid;
   st.mark=fl('eule')>=2&&pick.length?rnd(pick).slice(0,2):null;
   st.gift=null;if(fl('hoernchen')>=2&&avail.length){st.gift=rnd(avail);st.basket.push(st.gift)}
-  st.map={places,trees,order,birds,fix:2};st.pos={...START};save()};
+  st.map={places,trees,order,birds,fix:2,angel:mkAngel(places)};st.pos={...START};save()};
 
 // ---------- Karte zeichnen ----------
 const LEAF={0:['#c8642a','#e0a030','#9a8a2a','#b5521d','#d98a2b'],1:['#9a8a7a','#a89888','#8a7a6a'],2:['#7fb446','#8cc152','#a5d06a','#6aa03a'],3:['#4f7d2a','#5f8f36','#3f6b22','#6a9a3a']};
@@ -708,6 +710,7 @@ const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
   const fern=Object.keys(st.birds).filter(k=>st.birds[k]>0).length>=FERN;
   if(fern)s+=M.places.map(p=>p.spots.some(q=>SURP[q.it]&&!q.open)?`<g transform="translate(${X(p)-34*MK} ${Y(p)-104*MK}) scale(${MK})" pointer-events="none"><circle r="16" fill="#3f7a2a" stroke="#fff" stroke-width="3"/><g fill="#fff"><ellipse cy="4" rx="6" ry="5"/><circle cx="-7" cy="-4" r="3"/><circle cx="7" cy="-4" r="3"/><circle cx="-3" cy="-9" r="2.6"/><circle cx="3" cy="-9" r="2.6"/></g></g>`:'').join('');
   s+=(M.birds||[]).map((b,i)=>b.done?'':`<g class="pl" data-bird="${i}" tabindex="0" role="button" aria-label="Ein Vogel singt"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="26" fill="#fbf1dc" stroke="#3a6a8a" stroke-width="5"/><path d="M-5 10 V-12 L10 -15 V6" stroke="#3a6a8a" stroke-width="4" fill="none"/><circle cx="-9" cy="10" r="5.5" fill="#3a6a8a"/><circle cx="6" cy="6" r="5.5" fill="#3a6a8a"/></g></g></g>`).join('');
+  if(ANGEL&&M.angel&&M.angel.used<castsMax())s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
   $('map').innerHTML=s;hud()};
@@ -734,11 +737,12 @@ addEventListener('pointerup',()=>{drag=null});
 $('map').addEventListener('wheel',e=>{if(FOLLOW){e.preventDefault();setCam(CAM+(e.deltaY||e.deltaX)*.8)}},{passive:false});
 $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)return;const g=target(e);
   if(g.dataset&&g.dataset.bird!=null){openBird(+g.dataset.bird);return}
+  if(g.dataset&&g.dataset.angel){walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);return}
   if(g.dataset&&g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
+  if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
@@ -865,16 +869,18 @@ const check=()=>{if(!st.basket.length)return [];
 let wqQ=null;
 const WQN=3;
 const wqLeft=()=>{if(!st.wq||st.wq.lvl!==st.lvl)st.wq={lvl:st.lvl,n:0};return WQN-st.wq.n};
-const artOf=k=>SP[k]?(SP[k].h?'h':'m'):SURP[k]?'t':BV[k]?'v':'';
+const artOf=k=>SP[k]?(SP[k].fi?'f':SP[k].h?'h':'m'):SURP[k]?'t':BV[k]?'v':'';
 const nmOf=k=>(SP[k]||SURP[k]||BV[k]).n;
 const safeOf=k=>{const v=SP[k];if(v.h)return CAT[v.cat]||'Essbar';return v.prot?'Geschützt':(v.twin||v.poison)?'Giftig':'Essbar'};
-const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys(st.book||{}).filter(k=>SURP[k]&&WIS[k]),...Object.keys(st.birds||{}).filter(k=>BV[k]&&st.birds[k])];
+const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys(st.book||{}).filter(k=>SURP[k]&&WIS[k]),...Object.keys(st.birds||{}).filter(k=>BV[k]&&st.birds[k]),...Object.keys(st.fische||{}).filter(k=>SP[k]&&st.fische[k])];
 const wqMake=()=>{const K=knownK();if(!K.length)return null;
   for(let t=0;t<30;t++){const k=rnd(K),a=artOf(k),typ=rnd(['fakt','fakt','sicher','ort','doppel']);
     const same=Object.keys(a==='t'?SURP:a==='v'?BV:SP).filter(x=>x!==k&&artOf(x)===a&&(a!=='t'||WIS[x]));
     const pick2=arr=>shuffle(arr).slice(0,2);
     if(typ==='fakt'&&wOf(k)&&same.length>=2){const w=rnd(wOf(k)),o=shuffle([k,...pick2(same)]);
       return{q:`<b>Wusstest du?</b> ${w}<br>Zu wem passt das?`,o:o.map(nmOf),a:o.indexOf(k),x:`Das passt zu: <b>${nmOf(k)}</b>.`}}
+    if(a==='f'&&typ!=='fakt'){const r=regel(k),others=[...new Set(Object.keys(FISCH).map(regel).filter(x=>x!==r))],o=shuffle([r,...pick2(others)]);
+      return{q:`Welche Regel gilt im Spiel für ${FISCH[k].a==='der'?'den':FISCH[k].a} <b>${nmOf(k)}</b>?`,o,a:o.indexOf(r),x:`${nmOf(k)}: ${r}.`}}
     if(typ==='sicher'&&SP[k]&&k!=='gold'){const r=safeOf(k),pool=SP[k].h?Object.values(CAT):['Essbar','Giftig','Geschützt'],o=shuffle([r,...pick2(pool.filter(x=>x!==r))]);
       return{q:`Was stimmt für <b>${nmOf(k)}</b>?`,o,a:o.indexOf(r),x:`${nmOf(k)}: <b>${r}</b>. ${SP[k].f}`}}
     if(typ==='ort'&&SP[k]&&HAB[k]){const r=HAB[k].t,others=[...new Set(Object.keys(HAB).filter(x=>HAB[x].t!==r).map(x=>HAB[x].t))],o=shuffle([r,...pick2(others)]);
@@ -889,7 +895,7 @@ let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
 const stageRows=(L,cur,attr,img)=>L.map((g,i)=>`<div class="stage"><div><b>${i+1}. ${g.n}</b><span>${g.t}</span></div>${cur>i?'<span class="done">Gelernt</span>':cur===i?`<button class="go" type="button" ${attr}="${i}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button>`:`<span class="lock">${g.c} Wissen</span>`}</div>`).join('');
-const priceOf=(k,dish)=>{let b=dish?REC[k].p*(.7+.15*Math.max(...st.dishes[k])):Math.max(1,SP[k].p*.6)*((!isM(k)&&(st.hstage||0)>=5)?1.25:1);
+const priceOf=(k,dish)=>{let b=dish?REC[k].p*(.7+.15*Math.max(...st.dishes[k])):Math.max(1,SP[k].p*.6)*(SP[k].fi?((st.gstage||0)>=4?1.25:1):(!isM(k)&&(st.hstage||0)>=5)?1.25:1);
   b*=(!dish&&fl('siebens')?1.2:1)*TITLES[tIdx()].m*((st.dem||{})[k]||1)*(st.stage>=8?1.2:1)*(own('stand')?1.2:1);return Math.max(1,Math.round(b))};
 const demTag=k=>{const d=(st.dem||{})[k]||1;return d>=1.15?' <span class="dem up">gefragt</span>':d<=.88?' <span class="dem dn">wenig gefragt</span>':''};
 const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
@@ -897,7 +903,7 @@ const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
 const korbHtml=res=>res.map(r=>`<div class="row ${r.cls}">${S[r.k]}<div><b>${SP[r.k].n}</b><span class="verdict">${r.verdict}</span><span>${r.f}${WIS[r.k]?` <i class="wdu">Wusstest du? ${rnd(WIS[r.k])}</i>`:''}</span></div></div>`).join('')
   +rufHtml()+`<p>Wissen: <b>${st.know}</b> · Lernen kannst du unter <b>Wissen</b>, kochen in der <b>Küche</b>, verkaufen am <b>Markt</b>.</p>`;
 const wissenHtml=()=>wqHtml()+`<p>Du hast <b>${st.know} Wissen</b>. Damit bezahlst du neue Stufen.</p><h3>Pilzkunde</h3>`+stageRows(STAGES,st.stage,'data-learn')
-  +`<h3>Kräuterwissen</h3>`+stageRows(HSTAGES,st.hstage||0,'data-hlearn')+`<h3>Kochkunst</h3>`+stageRows(CSTAGES,st.cstage||0,'data-clearn');
+  +`<h3>Kräuterwissen</h3>`+stageRows(HSTAGES,st.hstage||0,'data-hlearn')+`<h3>Kochkunst</h3>`+stageRows(CSTAGES,st.cstage||0,'data-clearn')+(ANGEL?`<h3>Gewässerkunde</h3>`+stageRows(GSTAGES,st.gstage||0,'data-glearn'):'');
 const cookHtml=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r),lk=(x.lv||0)>(st.cstage||0);
   return `<div class="stage ${lk?'locked':''}"><div><b>${x.n}</b>${st.cooked[r]?` <span class="stars">${'★'.repeat((st.ckStars||{})[r]||1)}</span>`:''}<span>${needTxt(r)} · +${x.p} Punkte</span></div>${lk?`<span class="lock">Ab ${CSTAGES[x.lv-1].n}</span>`:`<button class="go" type="button" data-cook="${r}" ${ok?'':'disabled'}>Kochen</button>`}</div>`}).join('')
   +'<small>Wie man die Gerichte in echt kocht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.</small>';
@@ -1066,6 +1072,61 @@ if(K3){
  Object.assign(GSX,{});
  'hallim schwefk perl panther edelr birkr risspilz schirml butter toten ochsen krempl hase hirsch marder siebens blindschl kroete ameise langohr kaiserm wildkatze'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
 }
+
+// ===== Angeln (eingeschaltet, sobald die Bilder da sind) =====
+const ANGEL=false;
+const KOEDER={wurm:{n:'Wurm',t:'Darauf beißen viele Fische.'},teig:{n:'Brotteig',t:'Gut für Friedfische wie das Rotauge.'},fliege:{n:'Fliege',t:'Für Forelle und Äsche.',g:1}};
+const FISCH={
+ forelle:{a:'die',cm:[18,40],mm:25,sch:[0,1],kd:['wurm','fliege'],w:3},
+ aesche:{a:'die',cm:[20,45],mm:30,sch:[2],kd:['fliege'],w:2,r:1},
+ groppe:{a:'die',cm:[8,14],prot:1,kd:['wurm'],w:2},
+ rotauge:{a:'das',cm:[12,30],kd:['teig','wurm'],w:5},
+ barsch:{a:'der',cm:[12,35],kd:['wurm'],w:4},
+ hecht:{a:'der',cm:[35,90],mm:50,sch:[2],kd:['wurm'],w:1,r:1},
+ aal:{a:'der',cm:[40,80],prot:1,kd:['wurm'],w:1,r:1,se:[3,0]},
+ krebs:{a:'der',cm:[8,15],prot:1,kd:['wurm','teig'],w:1,r:1}
+};
+const GSTAGES=[
+ {n:'Gewässerkunde I',c:10,t:'Du kannst mit der Fliege angeln. Darauf beißen Forelle und Äsche.'},
+ {n:'Fischregeln',c:22,t:'Bei jedem Fang siehst du Mindestmaß und Schonzeit des Fisches.'},
+ {n:'Geduldiger Angler',c:40,t:'In jedem Waldstück hast du einen Wurf mehr, und Fische beißen schneller.'},
+ {n:'Fischkenner',c:65,t:'Seltene Fische beißen öfter, und Fisch bringt am Markt ein Viertel mehr.'}
+];
+const mkAngel=pl=>{if(!ANGEL)return null;const b=pl.find(p=>p.t==='bach');return b?{x:Math.min(.95,b.x+.07),y:Math.min(.95,b.y+.03),used:0}:null};
+if(ANGEL){
+ Object.assign(SP,{
+ forelle:{fi:1,n:'Bachforelle',p:4,s:[],f:'Die Bachforelle lebt in kühlen, klaren Bächen. Sie hat rote Punkte mit hellem Rand.'},
+ aesche:{fi:1,n:'Äsche',p:5,s:[],f:'Die Äsche hat eine große, fahnenartige Rückenflosse. Sie beißt am liebsten auf Fliegen.'},
+ groppe:{fi:1,n:'Groppe',p:0,s:[],f:'Die Groppe ist ein kleiner Bodenfisch mit breitem Kopf. Sie ist geschützt.'},
+ rotauge:{fi:1,n:'Rotauge',p:2,s:[],f:'Das Rotauge ist ein silbriger Schwarmfisch mit roten Augen. Es beißt gern auf Brotteig.'},
+ barsch:{fi:1,n:'Flussbarsch',p:3,s:[],f:'Der Flussbarsch hat dunkle Querstreifen und eine stachelige Rückenflosse.'},
+ hecht:{fi:1,n:'Hecht',p:6,s:[],f:'Der Hecht ist ein großer Raubfisch mit einem Maul wie ein Entenschnabel.'},
+ aal:{fi:1,n:'Aal',p:0,s:[],f:'Der Aal sieht aus wie eine Schlange. Er ist stark gefährdet.'},
+ krebs:{fi:1,n:'Edelkrebs',p:0,s:[],f:'Der Edelkrebs ist unser heimischer Flusskrebs. Er ist selten und geschützt.'}});
+ Object.assign(WIS,{
+ forelle:['Sie braucht kühles, sauberes und sauerstoffreiches Wasser.','Sie legt ihre Eier im Winter in Kiesgruben am Bachgrund.','Ihre roten Punkte sind hell umrandet.'],
+ aesche:['Ihre große Rückenflosse sieht aus wie eine Fahne.','Sie riecht leicht nach Thymian, darum heißt sie auf Latein Thymallus.','Sie lebt in schnell fließenden, klaren Flüssen.'],
+ groppe:['Sie hat keine Schwimmblase und bleibt darum am Grund.','Das Männchen bewacht die Eier unter einem Stein.','Wo sie lebt, ist das Wasser sehr sauber.'],
+ rotauge:['Man erkennt es an seinen roten Augen.','Es lebt in großen Schwärmen.','Es frisst Pflanzen, Schnecken und kleine Tiere.'],
+ barsch:['Seine stachelige Rückenflosse kann ordentlich piksen.','Die Jungtiere jagen gemeinsam in Schwärmen.','Seine dunklen Streifen tarnen ihn zwischen Wasserpflanzen.'],
+ hecht:['Er lauert reglos im Schilf und schießt dann blitzschnell vor.','Er hat Hunderte nach hinten gerichtete Zähne.','Er kann über einen Meter lang werden.'],
+ aal:['Zum Laichen schwimmt er Tausende Kilometer bis in die Sargassosee im Atlantik.','Er kann kurze Strecken über feuchte Wiesen kriechen.','Er ist stark gefährdet.'],
+ krebs:['Er läuft vorwärts, flüchtet aber blitzschnell rückwärts.','Er ist nachts aktiv und versteckt sich tagsüber unter Steinen.','Eine eingeschleppte Krankheit, die Krebspest, hat ihn bei uns fast ausgerottet.'],
+ eisvogel:['Er stürzt sich kopfüber ins Wasser, um kleine Fische zu fangen.','Sein Blau entsteht durch Licht, das sich in den Federn bricht.','Er brütet in einer selbst gegrabenen Röhre in steilen Uferwänden.']});
+ Object.assign(SURP,{eisvogel:{n:'Eisvogel',t:'Ein <b>Eisvogel</b> schießt wie ein blauer Blitz über den Bach.'}});
+ Object.assign(SK,{eisvogel:[{n:'Fischblick',t:'Beim Angeln beißen die Fische schneller.'},{n:'Angelglück',t:'In jedem Waldstück hast du einen Wurf mehr.'}]});
+ Object.assign(PREF2,{eisvogel:['bach']});
+ Object.assign(LURE,{eisvogel:'rotauge'});
+ Object.assign(REC,{
+ rotaug:{lv:0,n:'Gebratene Rotaugen',need:{rotauge:2},p:7,t:'Die Fische ausnehmen, in Mehl wenden und knusprig braten.',k:'pfanne'},
+ forellek:{lv:1,n:'Forelle mit Bärlauchbutter',need:{forelle:1,baer:1},p:12,t:'Die Forelle im Ganzen braten. Die Bärlauchbutter kommt erst zum Schluss darauf.',k:'pfanne',end:'baer'},
+ barschpf:{lv:2,n:'Barsch mit Pfifferlingen',need:{barsch:1,pfiff:1},p:14,t:'Die Barschfilets kurz braten, dann die Pfifferlinge in derselben Pfanne schwenken.',k:'pfanne'},
+ hechtkl:{lv:3,n:'Hechtklößchen in Brennnesselsoße',need:{hecht:1,nessel:1},p:16,t:'Das Hechtfleisch fein hacken, zu Klößchen formen und in Brühe garen.',k:'topf'}});
+ Object.assign(VERB,{forelle:['schuppen','ausnehmen'],rotauge:['schuppen','ausnehmen'],barsch:['schuppen','filetieren'],hecht:['filetieren','hacken']});
+ Object.keys(FISCH).forEach(k=>S[k]=`<svg viewBox="0 0 80 80"><image href="img/motive/fisch_${k}.webp" width="80" height="80"/></svg>`);
+ S.eisvogel=`<svg viewBox="0 0 80 80">${MOTIV('eisvogel')}</svg>`;
+ Object.keys(KOEDER).forEach(k=>S['kd_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/koeder_${k}.webp" width="80" height="80"/></svg>`);
+}
 const GAR={pfanne:{b:'Wenden!',t:'Die Pfanne brutzelt. Tippe auf <b>Wenden!</b>, wenn der Zeiger im grünen Feld ist.'},topf:{b:'Umrühren!',t:'Der Topf blubbert. Tippe auf <b>Umrühren!</b>, wenn der Zeiger im grünen Feld ist.'},ofen:{b:'Nachsehen!',t:'Der Ofen ist heiß. Tippe auf <b>Nachsehen!</b>, wenn der Zeiger im grünen Feld ist.'},schale:{b:'Mischen!',t:'Alles kommt in die Schale. Tippe auf <b>Mischen!</b>, wenn der Zeiger im grünen Feld ist.'}};
 const VES={pfanne:'<svg viewBox="0 0 160 110"><path d="M118 64 L156 50" stroke="#5a3a1e" stroke-width="10" stroke-linecap="round"/><ellipse cx="70" cy="70" rx="64" ry="26" fill="#2b2b2b"/><ellipse cx="70" cy="64" rx="56" ry="20" fill="#4a4a4a"/></svg>',
  topf:'<svg viewBox="0 0 160 110"><rect x="10" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="132" y="50" width="18" height="8" rx="4" fill="#5a2414"/><rect x="26" y="42" width="108" height="62" rx="12" fill="#8a3b22"/><ellipse cx="80" cy="42" rx="56" ry="12" fill="#5a2414"/><ellipse cx="80" cy="42" rx="48" ry="8" fill="#c98b4a"/></svg>',
@@ -1184,6 +1245,8 @@ $('hutC').addEventListener('click',e=>{
     const x=SHOP[k];if(own(k)||(st.taler||0)<x.c)return;st.taler-=x.c;st.own=st.own||{};st.own[k]=1;save();hud();tune([660,880,1100,1320]);renderHut(`Gekauft: <b>${x.n}</b>. ${x.t}`);cele(S.lady,x.n,'Neue Ausrüstung',x.t);return}
   const cl=e.target.closest('[data-clearn]');if(cl){const i=+cl.dataset.clearn,g=CSTAGES[i];if((st.cstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.cstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.topf,g.n,`Kochkunst ${i+1} von ${CSTAGES.length} gelernt`,g.t);return}
+  const gl=e.target.closest('[data-glearn]');if(gl){const i=+gl.dataset.glearn,g=GSTAGES[i];if((st.gstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.gstage=i+1;save();hud();tune([660,880,1100,1320]);
+    renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.forelle,g.n,`Gewässerkunde ${i+1} von ${GSTAGES.length} gelernt`,g.t);return}
   const lu=e.target.closest('[data-lure]');if(lu){const a=lu.dataset.lure,f=LURE[a];if((st.vorrat[f]||0)<1)return;st.vorrat[f]--;st.lure=[...(st.lure||[]),a];save();tune([660,880]);
     renderHut(`Du legst ${SP[f].n} aus. Im nächsten Waldstück wartet bestimmt ein <b>${SURP[a].n}</b> auf dich!`);return}
   const hl=e.target.closest('[data-hlearn]');if(hl){const i=+hl.dataset.hlearn,g=HSTAGES[i];if((st.hstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.hstage=i+1;save();hud();tune([660,880,1100,1320]);
@@ -1192,9 +1255,60 @@ $('hutC').addEventListener('click',e=>{
   if(st.stage!==i||st.know<g.c)return;st.know-=g.c;st.stage=i+1;save();hud();tune([660,880,1100,1320]);
   renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${[0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.lady,g.n,`Wissensstufe ${i+1} von ${STAGES.length} gelernt`,g.t+([0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''))});
 
+
+// ---------- Angeln ----------
+let an=null;
+const regel=k=>{const x=FISCH[k];if(x.prot)return k==='aal'?'Stark gefährdet: immer zurücksetzen':'Geschützt: immer zurücksetzen';
+  const a=[];if(x.mm)a.push(`Mindestmaß ${x.mm} cm`);if(x.sch&&x.sch.length)a.push(`Schonzeit im ${x.sch.map(i=>SE[i].n).join(' und ')}`);return a.length?a.join(' · '):'Kein Mindestmaß, keine Schonzeit'};
+const castsMax=()=>3+((st.gstage||0)>=3?1:0)+(fl('eisvogel')>=2?1:0);
+const angelLeft=()=>castsMax()-(st.map.angel?st.map.angel.used:0);
+const anClear=()=>{if(an&&an.tm)an.tm.forEach(clearTimeout);if(an)an.tm=[]};
+const anT=(ms,f)=>an.tm.push(setTimeout(f,ms));
+const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="true"><ellipse cx="20" cy="62" rx="18" ry="4" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/><rect x="19" y="8" width="2" height="16" fill="#222"/><ellipse cx="20" cy="40" rx="8" ry="17" fill="#d6332a"/><path d="M12 42 a8 17 0 0 0 16 0z" fill="#fff"/></svg>';
+const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
+  const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&(st.gstage||0)>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
+const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
+  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g;return `<button class="kd" type="button" data-kd="${k}" ${lk?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}</b><small>${lk?'Ab Gewässerkunde I':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
+  else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
+  else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${SE[sea()].n}</b>.${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
+  else h=`<div class="abox"><div class="afish">${a.k?S[a.k]:''}<div><p>${a.msg}</p>${a.k&&WIS[a.k]?`<p class="wdu">Wusstest du? ${rnd(WIS[a.k])}</p>`:''}<div class="wqo">${left>0?'<button class="go" type="button" data-a="again">Nochmal auswerfen</button>':''}<button class="go alt" type="button" data-a="close">Zurück in den Wald</button></div></div></div></div>`;
+  $('angelC').innerHTML=X_+h};
+const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:[]};renderAngel();$('angelP').style.display='grid'};
+const closeAngel=()=>{anClear();an=null;$('angelP').style.display='none';drawMap()};
+const startCast=kd=>{st.map.angel.used++;save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
+  const sp=(fl('eisvogel')?.6:1)*((st.gstage||0)>=3?.75:1),n=1+Math.floor(R()*3);let t=0;
+  for(let i=0;i<n;i++){t+=(1200+R()*1800)*sp;anT(t,()=>{const f=$('afloat');if(!f)return;f.classList.remove('wig');void f.getBoundingClientRect();f.classList.add('wig')})}
+  t+=(1500+R()*2000)*sp;anT(t,()=>{an.bite=true;const f=$('afloat');if(f){f.classList.remove('wig');f.classList.add('bite')}beep(180,.22,'sine',90);
+    anT(3000,()=>{anClear();an={ph:'res',k:null,tm:[],msg:'Zu spät! Der Fisch hat den Köder abgeknabbert und ist weg. Beim nächsten Mal schneller anschlagen.'};renderAngel()})})};
+const hook=()=>{if(!an||an.ph!=='wait')return;
+  if(!an.bite){const m=$('amsg');if(m)m.innerHTML='<b>Zu früh!</b> Das war nur der Wind. Warte, bis der Schwimmer richtig abtaucht.';beep(300,.1,'sine');return}
+  anClear();const k=pickFish(an.kd),x=FISCH[k],cm=x.cm[0]+Math.floor(R()*(x.cm[1]-x.cm[0]+1));
+  tune([523,659,784]);an={ph:'quiz',k,cm,tm:[],o:opts(k,Object.keys(FISCH))};renderAngel()};
+const anQuiz=g=>{const k=an.k,ok=g===k,neu=!(st.fische||{})[k];st.fische=st.fische||{};st.fische[k]=(st.fische[k]||0)+1;
+  if(ok){st.know+=2;st.score+=1;tune([880,1100,1320])}else beep(260,.25,'square',200);
+  an.msg=(ok?`Richtig, ${FISCH[k].a==='der'?'ein':FISCH[k].a==='das'?'ein':'eine'} <b>${SP[k].n}</b>! +1 Punkt, +2 Wissen.`:`Leider nicht. Das ist ${FISCH[k].a==='die'?'eine':'ein'} <b>${SP[k].n}</b>.`)+(neu?' <b>Neu im Fischbuch!</b>':'');
+  an.ph='decide';save();hud();renderAngel()};
+const anDecide=take=>{const k=an.k,x=FISCH[k],se=sea(),nm=SP[k].n,akk=x.a==='der'?'den':x.a;
+  const why=x.prot?(k==='aal'?'Der Aal ist stark gefährdet.':`${x.a[0].toUpperCase()+x.a.slice(1)} ${nm} ist geschützt.`):(x.sch||[]).includes(se)?`Im ${SE[se].n} ist für ${akk} ${nm} Schonzeit.`:x.mm&&an.cm<x.mm?`Mit ${an.cm} cm ist der Fisch kleiner als das Mindestmaß von ${x.mm} cm.`:'';
+  let m;
+  if(take&&!why){st.vorrat[k]=(st.vorrat[k]||0)+1;st.score+=SP[k].p;tune([660,880,1100]);m=`Du nimmst ${akk} ${nm} mit: +${SP[k].p} Punkte. Dein Fang liegt jetzt im Vorrat für die Küche oder den Markt.`}
+  else if(take){beep(220,.3,'square',150);m=`<b>Halt!</b> ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück ins Wasser.`}
+  else if(why){st.score+=2;st.know+=1;st.fair=(st.fair||0)+1;tune([660,880,1100]);m=`Richtig so! ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück. +2 Punkte, +1 Wissen.`}
+  else m=`Du lässt den Fisch wieder schwimmen. Das ist erlaubt, aber diesen hättest du mitnehmen dürfen (${regel(k)}).`;
+  an.ph='res';an.msg=m;save();hud();renderAngel()};
+$('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest('[data-kd]');if(kd&&!kd.disabled&&an.ph==='bait'&&angelLeft()>0){startCast(kd.dataset.kd);return}
+  const f=e.target.closest('[data-af]');if(f&&an.ph==='quiz'){anQuiz(f.dataset.af);return}
+  const d=e.target.closest('[data-ad]');if(d&&an.ph==='decide'){anDecide(d.dataset.ad==='take');return}
+  const c=e.target.closest('[data-a]');if(!c)return;const w=c.dataset.a;
+  if(w==='hook')hook();else if(w==='close')closeAngel();else if(w==='again'){anClear();an={ph:'bait',tm:[]};renderAngel()}});
+
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
-const renderBook=()=>{['P','K','B','V','T','R','F'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
+const renderBook=()=>{['P','K','B','V','T','R','F','W'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
+  if(tab==='W'){const ks=Object.keys(FISCH),F=st.fische||{},f=ks.filter(k=>F[k]).length;
+    $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
+    $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
   if(tab==='B'){const ks=Object.keys(BAUM),f=ks.filter(k=>st.trees[k]).length;
     $('bookTxt').textContent=`Dein Herbarium: ${f} von ${ks.length} Bäumen erkannt. Blätter und Zweige findest du in leeren Verstecken.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BAUM[k],ok=st.trees[k],pz=Object.keys(TP).filter(m=>TP[m].includes(k)).map(m=>SP[m].n);
@@ -1220,7 +1334,7 @@ const renderBook=()=>{['P','K','B','V','T','R','F'].forEach(x=>$('tab'+x).setAtt
   if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
     $('bookTxt').innerHTML=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung unter „Küche“. Wie es in echt geht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.`;
     $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${(x.lv||0)>(st.cstage||0)?`Ab ${CSTAGES[x.lv-1].n} · `:''}${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
-  if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h),f=ks.filter(k=>st.species[k]).length;
+  if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h&&!SP[k].fi),f=ks.filter(k=>st.species[k]).length;
     $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt die Beraterin ein, wenn sie deinen Korb prüft.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
       return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}${ok?wList(WIS[k]):''}</i></div>`}).join('')}
@@ -1236,6 +1350,8 @@ $('tabR').addEventListener('click',()=>{tab='R';renderBook()});
 $('tabF').addEventListener('click',()=>{tab='F';renderBook()});
 $('tabB').addEventListener('click',()=>{tab='B';renderBook()});
 $('tabV').addEventListener('click',()=>{tab='V';renderBook()});
+$('tabW').addEventListener('click',()=>{tab='W';renderBook()});
+if(ANGEL)$('tabW').hidden=false;
 $('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)playBird(b.dataset.play)});
 $('bookClose').addEventListener('click',()=>{$('book').style.display='none'});
 const fsEl=document.documentElement;
@@ -1274,6 +1390,7 @@ $('reset').addEventListener('click',()=>{st=fresh();genMap();$('book').style.dis
 $('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent=sound?'Ton aus':'Ton an';if(sound)beep(660,.15)});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;
   if($('quizP').style.display==='grid'){closeQuiz();return}
+  if($('angelP').style.display==='grid'){closeAngel();return}
   if($('book').style.display==='grid')$('book').style.display='none';else if($('hutP').style.display==='grid'){$('hutP').style.display='none';drawMap()}else if(cur>=0)closeScene()});
 
 let rsT=0;const ro=new ResizeObserver(()=>{clearTimeout(rsT);rsT=setTimeout(()=>{if(!st)return;drawMap();if(cur>=0)drawSpots()},60)});
@@ -1287,6 +1404,7 @@ const boot=d=>{st=d&&d.v===3&&d.map?d:null;
   if(st.cstage==null){st.cstage=0;Object.keys(st.cooked||{}).forEach(r=>{if(REC[r])st.cstage=Math.max(st.cstage,REC[r].lv||0)})}
   if(!st.dem)newDem();st.vorrat=st.vorrat||{};st.cooked=st.cooked||{};st.lure=st.lure||[];
   if(!st.map||st.map.fix!==2)genMap();
+  st.fische=st.fische||{};if(ANGEL&&!st.map.angel)st.map.angel=mkAngel(st.map.places);
   drawMap();ro.observe($('stage'));
   say(`${where()} Das ist deine Waldkarte. Du kannst sie mit dem Finger verschieben. Tipp eine Fundstelle an, um dort zu suchen. Deine Funde bringst du zur <b>Pilzberatung</b> oben links.`)};
 window.claude?.hot?.snapshot?.(()=>st);
