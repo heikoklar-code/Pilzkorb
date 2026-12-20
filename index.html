@@ -827,7 +827,7 @@ const fsUpd=()=>{$('fsBtn').textContent=document.fullscreenElement||document.web
 document.addEventListener('fullscreenchange',fsUpd);document.addEventListener('webkitfullscreenchange',fsUpd);
 const fsOk=!!((document.fullscreenEnabled||document.webkitFullscreenEnabled)&&(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen));
 if(!fsOk)$('fsBtn').style.display='none';
-const LINK='https://heikoklar-code.github.io/pilzkorb/';
+const LINK='https://heikoklar-code.github.io/Pilzkorb/';
 const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches;
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
