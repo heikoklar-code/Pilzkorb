@@ -96,7 +96,9 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .stage span{display:block;font-size:15px;color:#5a4a3a}
 .done{color:#3f7a2a;font-weight:800;flex:none}
 .lock{color:#9a8a78;flex:none;font-size:15px}
-.qimg{width:150px;height:150px;margin:6px auto 10px;display:block}.qimg svg{width:100%;height:100%}.qimg.dark svg{filter:brightness(0);opacity:.25}.qans{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}
+.qimg{width:150px;height:150px;margin:6px auto 10px;display:block}.qimg svg{width:100%;height:100%}.qimg.dark svg{filter:brightness(0);opacity:.25}.qwrap{display:flex;flex-direction:column}.qside{flex:1;min-width:0}
+@media (orientation:landscape) and (max-height:600px){#quizC{width:min(100%,780px);padding:12px 16px}.qwrap{flex-direction:row;align-items:center;gap:16px}.qwrap .qimg{width:min(42vh,160px);height:min(42vh,160px);margin:0;flex:none}#quizC h2{font-size:22px;margin:0 0 6px}#quizC .bubble{margin:0 0 8px;padding:8px 12px}#quizC .acts{margin-top:6px}#quizC .qans{margin:0 0 6px;gap:6px}#quizC .qans .go{min-height:40px;font-size:16px}#quizC small{display:block;margin-top:4px}}
+.qans{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 @media(max-height:600px) and (orientation:landscape){header{position:fixed;top:0;left:0;right:0;z-index:950;background:none;padding:6px 8px;flex-wrap:nowrap;pointer-events:none}h1{display:none}.hud{font-size:13px;gap:2px 10px;flex-wrap:nowrap;white-space:nowrap;background:rgba(31,51,22,.78);border-radius:14px;padding:3px 10px;pointer-events:auto}.btns{gap:6px}.sm{min-height:30px;font-size:13px;padding:0 10px;background:rgba(31,51,22,.78);pointer-events:auto}#sceneTitle{top:44px}#msg{font-size:13px;padding:4px 10px;top:auto;bottom:8px;left:auto;right:8px;transform:none;width:min(60%,480px)}#sceneTitle{font-size:13px}#back{top:44px;bottom:auto;left:auto;right:8px;transform:none;min-height:34px;font-size:14px}.card{padding:12px}}
 #start{position:fixed;inset:0;z-index:6000;display:grid;place-items:center;background:rgba(20,32,12,.82);color:var(--cream);text-align:center;padding:16px}
@@ -339,7 +341,7 @@ const FR=[2,5];
 const BAUM={
  buche:{n:'Rotbuche',p:['altebuche','totholz','moosfels'],f:'Buchenblätter haben einen glatten, leicht welligen Rand und am Rand feine Härchen.'},
  eiche:{n:'Stieleiche',p:['altebuche','lichtung'],f:'Eichenblätter haben runde Buchten. Ihre Früchte sind die Eicheln.'},
- ahorn:{n:'Bergahorn',p:['bach','altebuche','farn'],f:'Ahornblätter haben fünf Lappen. Die Früchte drehen sich wie kleine Propeller.'},
+ ahorn:{n:'Bergahorn',g:1,p:['bach','altebuche','farn'],f:'Ahornblätter haben fünf Lappen. Die Früchte drehen sich wie kleine Propeller.'},
  birke:{n:'Hängebirke',p:['birken','lichtung'],f:'Birkenblätter sind dreieckig mit doppelt gesägtem Rand.'},
  linde:{n:'Winterlinde',p:['lichtung','altebuche'],f:'Lindenblätter sind herzförmig und etwas schief. Ihre Blüten duften im Sommer süß.'},
  hainbuche:{n:'Hainbuche',p:['altebuche','totholz','stumpf'],f:'Die Hainbuche ist keine Buche: Ihre Blätter sind gefaltet wie eine Ziehharmonika und scharf gesägt.'},
@@ -757,11 +759,11 @@ const opts=(k,all)=>shuffle([k,...shuffle(all.filter(x=>x!==k)).slice(0,2)]);
 const openBird=i=>{const b=st.map.birds[i];if(!b||b.done)return;qz={t:'bird',i,k:b.k,seen:false,res:null,o:opts(b.k,Object.keys(BV))};renderQuiz();$('quizP').style.display='grid';playBird(b.k)};
 const openLeaf=k=>{qz={t:'leaf',k,res:null,o:opts(k,Object.keys(BAUM))};renderQuiz();$('quizP').style.display='grid'};
 const renderQuiz=()=>{const q=qz,bird=q.t==='bird',nm=bird?BV:BAUM,img=bird?bImg(q.k):S['b_'+q.k],show=!bird||q.seen||q.res;
-  let h=`<h2>${bird?'Wer singt da?':`Von welchem Baum ist ${/fichte|kiefer|laerche|tanne/.test(q.k)?'dieser Zweig':'dieses Blatt'}?`}</h2><div class="qimg">${show?img:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#e8dcc0"/><text x="40" y="55" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="44" fill="#7a3b12">?</text></svg>'}</div>`;
+  let h=`<h2>${bird?'Wer singt da?':`Von welchem Baum ist ${/fichte|kiefer|laerche|tanne/.test(q.k)?'dieser Zweig':'dieses Blatt'}?`}</h2><div class="qimg">${show?img:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#e8dcc0"/><text x="40" y="55" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="44" fill="#7a3b12">?</text></svg>'}</div><div class="qside">`;
   if(q.res)h+=`<div class="bubble">${q.res}</div><div class="acts"><button class="go" type="button" data-q="close">Weiter</button></div>`;
   else{h+=`<div class="qans">${q.o.map(k=>`<button class="go alt" type="button" data-ans="${k}">${nm[k].n}</button>`).join('')}</div>`;
     if(bird)h+=`<div class="acts"><button class="go" type="button" data-q="play">Nochmal hören</button>${q.seen?'':'<button class="go alt" type="button" data-q="look">Vogel ansehen (weniger Punkte)</button>'}</div><small>Hör genau hin: Jeder Vogel hat seine eigene Melodie.</small>`}
-  $('quizC').innerHTML=h};
+  $('quizC').innerHTML=h.replace('<div class="qimg">','<div class="qwrap"><div class="qimg">')+'</div></div>'};
 const answer=k=>{const q=qz,bird=q.t==='bird',ok=k===q.k;
   if(bird){const b=st.map.birds[q.i];b.done=1;const v=BV[q.k];
     if(ok){const pts=q.seen?1:3,neu=!st.birds[q.k];st.birds[q.k]=(st.birds[q.k]||0)+1;st.score+=pts;st.know+=1;tune([880,1100,1320]);
@@ -771,8 +773,8 @@ const answer=k=>{const q=qz,bird=q.t==='bird',ok=k===q.k;
   else{const v=BAUM[q.k];
     if(ok){const neu=!st.trees[q.k];st.trees[q.k]=(st.trees[q.k]||0)+1;st.score+=1;st.know+=1;tune([660,880,1100]);
       const pz=Object.keys(TP).filter(m=>TP[m].includes(q.k)).map(m=>SP[m].n);
-      q.res=`Richtig, das ist die <b>${v.n}</b>! ${v.f} +1 Punkt, +1 Wissen.${neu?` <b>Neu im Herbarium!</b>${pz.length?` Pilze, die mit ihr zusammenleben, bringen dir jetzt mehr Punkte: ${pz.join(', ')}.`:''}`:''}`}
-    else{beep(260,.25,'square',200);q.res=`Leider nicht. Das war die <b>${v.n}</b>. ${v.f}`}}
+      q.res=`Richtig, das ist ${v.g?'der':'die'} <b>${v.n}</b>! ${v.f} +1 Punkt, +1 Wissen.${neu?` <b>Neu im Herbarium!</b>${pz.length?` Pilze, die mit ${v.g?'ihm':'ihr'} zusammenleben, bringen dir jetzt mehr Punkte: ${pz.join(', ')}.`:''}`:''}`}
+    else{beep(260,.25,'square',200);q.res=`Leider nicht. Das war ${v.g?'der':'die'} <b>${v.n}</b>. ${v.f}`}}
   save();hud();renderQuiz()};
 const closeQuiz=()=>{$('quizP').style.display='none';if(bAudio){bAudio.pause();bAudio=null}if(qz&&qz.t==='bird')drawMap();qz=null};
 $('quizC').addEventListener('click',e=>{const a=e.target.closest('[data-ans]');if(a&&!qz.res){answer(a.dataset.ans);return}
