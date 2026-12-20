@@ -421,7 +421,7 @@ const SURP={
  salamander:{n:'Feuersalamander',t:'Ein <b>Feuersalamander</b>, schwarz mit gelben Flecken. Er mag es feucht.'},
  hirschk:{n:'Hirschkäfer',t:'Ein <b>Hirschkäfer</b>! Selten und geschützt, nur anschauen. +3.',p:3},
  gold:{n:'Goldener Pilz',t:'Unglaublich, ein <b>goldener Pilz</b>! Ganz selten. +10!',p:10},
- kiste:{n:'Kleine Schatzkiste',t:'Eine versteckte <b>Schatzkiste</b> voller Bucheckern! +5.',p:5}
+ kiste:{n:'Kleine Schatzkiste',t:'Eine versteckte <b>Schatzkiste</b> voller Waldschätze! +5.',p:5}
 };
 const SK={
  eule:[{n:'Eulenblick',t:'Hüte schauen öfter unter Laub und Schnee hervor.'},{n:'Nachtwache',t:'In jedem Waldstück markiert der Kauz einen versteckten Pilz mit einer Feder.'}],
@@ -435,7 +435,7 @@ const SK={
  fuchs:[{n:'Schlauer Fuchs',t:'Es tauchen mehr Tiere auf.'},{n:'Fährtenleser',t:'Tiere, die du noch nicht kennst, tauchen öfter auf.'}],
  specht:[{n:'Klopfzeichen',t:'An Baumstümpfen und umgestürzten Stämmen schauen alle Pilze hervor.'},{n:'Baumdoktor',t:'Pilze von totem Holz bringen bei der Beratung 1 Punkt mehr.'}],
  dachs:[{n:'Grabkünstler',t:'Trüffel findest du schon ab Wissensstufe 3.'},{n:'Erdspürer',t:'In jedem Waldstück liegt ein Trüffel.'}],
- frischling:[{n:'Bodenwühler',t:'Unter leeren Verstecken findest du manchmal Bucheckern, +1 Punkt.'},{n:'Trüffelnase',t:'Gemeldete Trüffel bringen doppeltes Wissen.'}],
+ frischling:[{n:'Bodenwühler',t:'Unter leeren Verstecken wühlt er manchmal etwas hervor, +1 Punkt. Im Herbst bringt er dir Bucheckern für den Vorrat.'},{n:'Trüffelnase',t:'Gemeldete Trüffel bringen doppeltes Wissen.'}],
  salamander:[{n:'Feuchte Ecken',t:'Am Bachufer und im Farnfeld gibt es ein Versteck mehr.'},{n:'Glücksbringer',t:'Seltene Pilzarten wachsen öfter.'}]
 };
 const FR=[6,20];
@@ -665,7 +665,7 @@ const genMap=()=>{
   places.forEach((p,i)=>{const items=shuffle([...fill[i],...Array(cap[i]-fill[i].length).fill('')]);
     p.spots=items.map((it,j)=>{const v=SP[it];let cv=p.cov[j];if(se===1&&(cv==='laub'||cv==='farn'))cv='schnee';
       const bare=it==='trueffel'?false:v&&v.h?!!v.vis:v&&v.tree?R()<.5:isM(it)?R()<(STATT.includes(it)?.35:.2):it==='flieg'?R()<.6:false;
-      return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:rnd(EMPTY),leaf:!it&&R()<.2?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t))||['buche']):null}})});
+      return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:rnd(se===0?EMPTY:EMPTY.filter(x=>!/Eichel|Buchecker/.test(x))),leaf:!it&&R()<.2?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t))||['buche']):null}})});
   const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se))).slice(0,3),birds=[];
   for(const k of bk){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&places.some(o=>dist(o,q)<.11));birds.push({k,x:q.x,y:q.y,done:0})}
   const trees=[];
@@ -818,7 +818,7 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?` Es frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it)}
   else if(s.leaf){beep(700,.1,'triangle');say(`Ein ${/fichte|kiefer|laerche|tanne/.test(s.leaf)?'Zweig':'Blatt'}! Von welchem Baum ist es?`);setTimeout(()=>openLeaf(s.leaf),700)}
   else{beep(330,.08);b.classList.add('wig');let t=s.e;
-    if(fl('frischling')&&R()<.35){st.score+=1;t+=' Der Frischling wühlt Bucheckern hervor: +1.'}
+    if(fl('frischling')&&R()<.35){st.score+=1;if(sea()===0){st.vorrat.bueckr=(st.vorrat.bueckr||0)+1;t+=' Der Frischling wühlt Bucheckern hervor: +1, und eine kommt in deinen Vorrat.'}else t+=' Der Frischling wühlt nach Wurzeln und Würmern: +1.'}
     if(fl('igel')){const c=st.map.places.map((q,i)=>[q,i]).filter(([q,i])=>i!==pi&&q.spots.some(x=>isM(x.it)&&!x.open)).sort((x,y)=>dist(x[0],p)-dist(y[0],p))[0];
       const here=p.spots.some(x=>isM(x.it)&&!x.open);
       if(here)t+=' Der Igel schnüffelt: Hier ganz in der Nähe riecht es nach Pilz!';else if(c)t+=` Der Igel schnüffelt: Bei <b>${T[c[0].t].n}</b> riecht es nach Pilzen.`}
