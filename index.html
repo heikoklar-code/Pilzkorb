@@ -83,6 +83,7 @@ h1{margin:0;font:800 clamp(24px,5vw,32px)/1.05 Grandstander,sans-serif;color:var
 .go.alt{background:#fff;color:#7a3b12;border:2px solid #c8642a}
 small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .hutTop{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.bkh{grid-column:1/-1;margin:6px 0 0;text-align:left;color:#7a4a10}.aobs{display:flex;gap:8px;align-items:center;text-align:left}.aobs svg{width:56px;height:56px;flex:none}
 .erzBtn{display:flex;gap:10px;align-items:center;width:100%;text-align:left;margin:0 0 10px;padding:8px 12px;border:2px solid #b5751a;border-radius:14px;background:#fff6e2;font:inherit;color:inherit;cursor:pointer}.erzBtn b{display:block}.erzBtn span{font-size:14px}.erzBtn i{font-style:normal;font-size:30px}
 #erzP{z-index:1300}#erzC{width:min(100%,900px);max-height:100%;display:flex;flex-direction:column;padding:12px 16px}
 .erzHd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.erzHd small{opacity:.75}.erzHd h2{margin:0;font-size:22px}
@@ -172,7 +173,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div id="msg"><div id="mi"></div><div id="mt"></div></div>
 <div class="panel" id="book"><div class="card">
 <h2>Fundbuch</h2>
-<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabG" type="button" aria-pressed="false">Geschichten</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
+<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabI" type="button" aria-pressed="false">Kleintiere</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabG" type="button" aria-pressed="false">Geschichten</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
@@ -665,7 +666,7 @@ const genMap=()=>{
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>k!=='wildkatze'||R()<.3;const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&!(k==='haselmaus'&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
@@ -688,7 +689,7 @@ const genMap=()=>{
   const pick=hid.filter(h=>h[2]).length?hid.filter(h=>h[2]):hid;
   st.mark=fl('eule')>=2&&pick.length?rnd(pick).slice(0,2):null;
   st.gift=null;if(fl('hoernchen')>=2&&avail.length){st.gift=rnd(avail);st.basket.push(st.gift)}
-  st.map={places,trees,order,birds,fix:2,angel:mkAngel(places)};st.pos={...START};save()};
+  st.map={places,trees,order,birds,fix:2,angel:mkAngel(places),kt:mkKT(places),stein:mkStein(places)};st.pos={...START};save()};
 
 // ---------- Karte zeichnen ----------
 const LEAF={0:['#c8642a','#e0a030','#9a8a2a','#b5521d','#d98a2b'],1:['#9a8a7a','#a89888','#8a7a6a'],2:['#7fb446','#8cc152','#a5d06a','#6aa03a'],3:['#4f7d2a','#5f8f36','#3f6b22','#6a9a3a']};
@@ -722,6 +723,8 @@ const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
   const fern=Object.keys(st.birds).filter(k=>st.birds[k]>0).length>=FERN;
   if(fern)s+=M.places.map(p=>p.spots.some(q=>SURP[q.it]&&!q.open)?`<g transform="translate(${X(p)-34*MK} ${Y(p)-104*MK}) scale(${MK})" pointer-events="none"><circle r="16" fill="#3f7a2a" stroke="#fff" stroke-width="3"/><g fill="#fff"><ellipse cy="4" rx="6" ry="5"/><circle cx="-7" cy="-4" r="3"/><circle cx="7" cy="-4" r="3"/><circle cx="-3" cy="-9" r="2.6"/><circle cx="3" cy="-9" r="2.6"/></g></g>`:'').join('');
   s+=(M.birds||[]).map((b,i)=>b.done?'':`<g class="pl" data-bird="${i}" tabindex="0" role="button" aria-label="Ein Vogel singt"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="26" fill="#fbf1dc" stroke="#3a6a8a" stroke-width="5"/><path d="M-5 10 V-12 L10 -15 V6" stroke="#3a6a8a" stroke-width="4" fill="none"/><circle cx="-9" cy="10" r="5.5" fill="#3a6a8a"/><circle cx="6" cy="6" r="5.5" fill="#3a6a8a"/></g></g></g>`).join('');
+  s+=(M.kt||[]).map((b,i)=>b.done?'':`<g class="pl" data-kt="${i}" tabindex="0" role="button" aria-label="Ein kleines Tier"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${b.k}.webp" x="-22" y="-22" width="44" height="44"/></g></g></g>`).join('');
+  if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
   if(ANGEL&&M.angel&&M.angel.used<castsMax())s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
@@ -750,11 +753,13 @@ $('map').addEventListener('wheel',e=>{if(FOLLOW){e.preventDefault();setCam(CAM+(
 $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)return;const g=target(e);
   if(g.dataset&&g.dataset.bird!=null){openBird(+g.dataset.bird);return}
   if(g.dataset&&g.dataset.angel){walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);return}
+  if(g.dataset&&g.dataset.kt!=null){openKT(+g.dataset.kt);return}
+  if(g.dataset&&g.dataset.stein){walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);return}
   if(g.dataset&&g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
+  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
@@ -881,13 +886,13 @@ const check=()=>{if(!st.basket.length)return [];
 let wqQ=null;
 const WQN=3;
 const wqLeft=()=>{if(!st.wq||st.wq.lvl!==st.lvl)st.wq={lvl:st.lvl,n:0};return WQN-st.wq.n};
-const artOf=k=>SP[k]?(SP[k].fi?'f':SP[k].h?'h':'m'):SURP[k]?'t':BV[k]?'v':'';
-const nmOf=k=>(SP[k]||SURP[k]||BV[k]).n;
+const artOf=k=>SP[k]?(SP[k].fi?'f':SP[k].h?'h':'m'):SURP[k]?'t':BV[k]?'v':KT[k]?'k':'';
+const nmOf=k=>(SP[k]||SURP[k]||BV[k]||KT[k]).n;
 const safeOf=k=>{const v=SP[k];if(v.h)return CAT[v.cat]||'Essbar';return v.prot?'Geschützt':(v.twin||v.poison)?'Giftig':'Essbar'};
-const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys(st.book||{}).filter(k=>SURP[k]&&WIS[k]),...Object.keys(st.birds||{}).filter(k=>BV[k]&&st.birds[k]),...Object.keys(st.fische||{}).filter(k=>SP[k]&&st.fische[k])];
+const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys(st.book||{}).filter(k=>SURP[k]&&WIS[k]),...Object.keys(st.birds||{}).filter(k=>BV[k]&&st.birds[k]),...Object.keys(st.fische||{}).filter(k=>SP[k]&&st.fische[k]),...Object.keys(st.kt||{}).filter(k=>KT[k])];
 const wqMake=()=>{const K=knownK();if(!K.length)return null;
   for(let t=0;t<30;t++){const k=rnd(K),a=artOf(k),typ=rnd(['fakt','fakt','sicher','ort','doppel']);
-    const same=Object.keys(a==='t'?SURP:a==='v'?BV:SP).filter(x=>x!==k&&artOf(x)===a&&(a!=='t'||WIS[x]));
+    const same=Object.keys(a==='t'?SURP:a==='v'?BV:a==='k'?KT:SP).filter(x=>x!==k&&artOf(x)===a&&(a!=='t'||WIS[x]));
     const pick2=arr=>shuffle(arr).slice(0,2);
     const ti=tIdx();if(ti>=3&&WX[k]&&R()<.3){const ot=same.filter(x=>WX[x]),o=shuffle([k,...pick2(ot)]);if(ot.length>=2)return{q:`<b>Expertenfrage:</b> Wie heißt <b>${nmOf(k)}</b> in der Wissenschaft?`,o:o.map(x=>`<em>${WX[x][1]}</em>`),a:o.indexOf(k),x:`${nmOf(k)} heißt <em>${WX[k][1]}</em>. ${WX[k][2]}`}}
     if(typ==='fakt'&&wOf(k)&&same.length>=2){const deep=ti>=2&&WX[k]&&!WX[k][0].includes(nmOf(k))&&R()<.5,w=deep?WX[k][0]:rnd(wOf(k)),o=shuffle([k,...pick2(same)]);
@@ -1304,6 +1309,137 @@ if(K4){
  WIS.knobl=['Man riecht ihn oft, bevor man ihn sieht.','Sein Stiel ist dunkel, zäh und dünn wie ein Draht.','Er wächst oft in großen Gruppen auf Nadeln und Laub.'];
  S.knobl=`<svg viewBox="0 0 80 80">${MOTIV('knobl')}</svg>`;
 }
+// ===== Runde 5: 30 neue Tiere (Waldtiere, Insekten, Kleintiere am Waldboden) =====
+Object.assign(SURP,{
+ wildschwein:{n:'Wildschwein',t:'Es grunzt im Unterholz: Ein <b>Wildschwein</b> wühlt mit dem Rüssel im Boden. Halte Abstand!'},
+ luchs:{n:'Luchs',t:'Ganz selten: Ein <b>Luchs</b> mit Pinselohren schaut dich still an. +3.',p:3},
+ hermelin:{n:'Hermelin',t:'Ein <b>Hermelin</b> macht Männchen und flitzt blitzschnell davon.'},
+ haselmaus:{n:'Haselmaus',t:'Im Gebüsch hält eine <b>Haselmaus</b> eine Haselnuss mit beiden Pfoten.'},
+ waldmaus:{n:'Waldmaus',t:'Eine <b>Waldmaus</b> mit großen Ohren huscht unter einen Baumstumpf.'},
+ biber:{n:'Biber',t:'Am Bach liegt ein angenagter Baum: Ein <b>Biber</b> war hier! +2.',p:2},
+ fischotter:{n:'Fischotter',t:'Am Ufer taucht ein <b>Fischotter</b> auf und gleitet lautlos ins Wasser. +2.',p:2},
+ kleiber:{n:'Kleiber',t:'Ein <b>Kleiber</b> klettert kopfüber den Stamm hinab.'},
+ uhu:{n:'Uhu',t:'Auf einem Felsen sitzt ein <b>Uhu</b> und starrt dich mit orangen Augen an. +2.',p:2},
+ graureiher:{n:'Graureiher',t:'Ein <b>Graureiher</b> steht reglos am Bach und lauert auf Fische.'}});
+Object.assign(PREF2,{wildschwein:['altebuche','lichtung'],luchs:['moosfels','fichten'],hermelin:['lichtung','moosfels','stumpf'],haselmaus:['farn','lichtung','birken'],waldmaus:['altebuche','stumpf','totholz'],biber:['bach'],fischotter:['bach'],kleiber:['altebuche','birken'],uhu:['moosfels','fichten'],graureiher:['bach','lichtung']});
+// Kleintiere: g:'i' Insekten (auf der Karte), g:'b' Waldboden (unter dem morschen Ast)
+const KT={
+ erdhummel:{n:'Dunkle Erdhummel',g:'i',s:[2,3],t:'Eine dicke <b>Erdhummel</b> brummt von Blüte zu Blüte.'},
+ schwebfliege:{n:'Schwebfliege',g:'i',s:[2,3,0],t:'Eine <b>Schwebfliege</b> steht still in der Luft. Sie sieht aus wie eine Wespe, ist aber harmlos.'},
+ wespe:{n:'Deutsche Wespe',g:'i',s:[3,0],t:'Eine <b>Wespe</b> mit schwarz-gelben Ringen sucht nach Süßem.'},
+ maikaefer:{n:'Maikäfer',g:'i',s:[2],t:'Ein <b>Maikäfer</b> brummt laut an dir vorbei.'},
+ nashornkaefer:{n:'Nashornkäfer',g:'i',s:[3],prot:1,t:'Ein glänzender <b>Nashornkäfer</b> krabbelt über das Holz. Nur anschauen!'},
+ rosenkaefer:{n:'Goldglänzender Rosenkäfer',g:'i',s:[2,3],prot:1,t:'Ein metallisch grüner <b>Rosenkäfer</b> sitzt in einer Blüte.'},
+ leuchtkaefer:{n:'Großer Leuchtkäfer',g:'i',s:[3],t:'Im Gras leuchtet ein <b>Großer Leuchtkäfer</b>. Bei Nacht siehst du sein grünes Licht.'},
+ tagpfauenauge:{n:'Tagpfauenauge',g:'i',s:[2,3,0],t:'Ein <b>Tagpfauenauge</b> öffnet seine Flügel. Was für Augen!'},
+ zitronenfalter:{n:'Zitronenfalter',g:'i',s:[2,3],t:'Ein gelber <b>Zitronenfalter</b> gaukelt über die Lichtung.'},
+ prachtlibelle:{n:'Blauflügel-Prachtlibelle',g:'i',s:[3],t:'Am Bach flattert eine <b>Blauflügel-Prachtlibelle</b>. Ihre Flügel schimmern blau.'},
+ wolfsspinne:{n:'Wolfsspinne',g:'b',t:'Eine <b>Wolfsspinne</b> rennt flink über den Boden.'},
+ weberknecht:{n:'Weberknecht',g:'b',t:'Ein <b>Weberknecht</b> stakst auf ganz langen Beinen davon.'},
+ tigerschnegel:{n:'Tigerschnegel',g:'b',t:'Ein großer <b>Tigerschnegel</b> mit Leopardenmuster gleitet über das Holz.'},
+ wegschnecke:{n:'Rote Wegschnecke',g:'b',t:'Eine leuchtend rote <b>Wegschnecke</b> kriecht über das Moos.'},
+ baenderschnecke:{n:'Hain-Bänderschnecke',g:'b',t:'Eine <b>Hain-Bänderschnecke</b> mit gestreiftem Haus klebt am Holz.'},
+ kellerassel:{n:'Kellerassel',g:'b',t:'Eine <b>Kellerassel</b> krabbelt schnell ins Dunkle.'},
+ rollassel:{n:'Rollassel',g:'b',t:'Eine <b>Rollassel</b> rollt sich zu einer kleinen Kugel ein.'},
+ tausendfuesser:{n:'Tausendfüßer',g:'b',t:'Ein schwarzer <b>Tausendfüßer</b> ringelt sich zu einer Spirale.'},
+ steinlaeufer:{n:'Steinläufer',g:'b',t:'Ein flinker <b>Steinläufer</b> rennt davon. Er ist ein Hundertfüßer.'},
+ regenwurm:{n:'Regenwurm',g:'b',t:'Ein <b>Regenwurm</b> gräbt sich in die feuchte Erde.'}};
+Object.assign(WIS,{
+ wildschwein:['Mit seinem Rüssel wühlt es nach Wurzeln, Würmern, Eicheln und Pilzen.','Das Weibchen heißt Bache, ihre gestreiften Jungen heißen Frischlinge.','Es suhlt sich gern im Schlamm. Das kühlt und hilft gegen lästige Parasiten.'],
+ luchs:['Er ist die größte Wildkatze Europas.','Die schwarzen Haarpinsel an seinen Ohren sind sein Erkennungszeichen.','Er jagt vor allem Rehe und schleicht sich lautlos an.'],
+ hermelin:['Seine Schwanzspitze ist immer schwarz, im Sommer und im Winter.','In kalten Gegenden wird sein Fell im Winter weiß.','Er ist ein flinker Mäusejäger und passt sogar durch Mauselöcher.'],
+ haselmaus:['Sie ist keine echte Maus, sondern ein Bilch, wie der Siebenschläfer.','Von Oktober bis April hält sie Winterschlaf in einem Nest am Boden.','Sie klettert geschickt im Gebüsch und kommt selten auf den Boden.'],
+ waldmaus:['Sie hat große Augen, große Ohren und einen langen Schwanz.','Sie kann weit springen, fast wie ein kleines Känguru.','Sie legt Vorräte aus Samen, Nüssen und Bucheckern an.'],
+ biber:['Er ist das größte Nagetier Europas.','Seine Zähne sind orange, weil sie Eisen enthalten. Damit fällt er Bäume.','Sein flacher, schuppiger Schwanz heißt Kelle.'],
+ fischotter:['Er schwimmt und taucht ausgezeichnet und frisst vor allem Fische.','Er ist sehr scheu und meist in der Dämmerung und nachts unterwegs.','Mit seinen Schnurrhaaren spürt er Fische auch in trübem Wasser.'],
+ kleiber:['Er ist der einzige Vogel bei uns, der kopfüber am Stamm hinunterklettert.','Er hat einen schwarzen Streifen durchs Auge, wie eine Maske.','Er klemmt Nüsse in Rindenritzen und hämmert sie auf.'],
+ uhu:['Er ist die größte Eule Europas.','Seine Federohren sind keine Ohren, sondern Federbüschel.','Sein Ruf ist ein tiefes „Buho“. Daher kommt sein Name.'],
+ graureiher:['Er steht oft lange ganz still im flachen Wasser.','Mit seinem spitzen Schnabel stößt er blitzschnell zu.','Im Flug legt er den Hals zu einem S zusammen.'],
+ erdhummel:['Ihr Hinterleib endet weiß, davor liegt ein gelbes Band.','Sie fliegt schon bei kühlem Wetter, weil sie sich mit ihren Flugmuskeln aufwärmt.','Ihr Nest baut sie gern in alten Mäusenestern im Boden.'],
+ schwebfliege:['Sie sieht aus wie eine Wespe, kann aber nicht stechen.','Sie kann in der Luft stehen bleiben wie ein Hubschrauber.','Als Fliege hat sie nur zwei Flügel. Eine Wespe hat vier.'],
+ wespe:['Schwarz und Gelb sind Warnfarben. Sie bedeuten: Vorsicht, ich kann stechen!','Wespen fangen viele andere Insekten als Futter für ihre Larven.','Ihr Nest bauen sie aus zerkautem Holz, das wie Papier aussieht.'],
+ maikaefer:['Er hat fächerförmige Fühler. Beim Männchen sind die Fächer größer.','Er fliegt im Frühling, vor allem im Mai.','Er frisst Blätter von Eichen und Buchen.'],
+ nashornkaefer:['Das Männchen trägt ein Horn auf dem Kopf.','Er ist einer der größten Käfer bei uns.','Er ist geschützt. Nur anschauen, nicht mitnehmen.'],
+ rosenkaefer:['Er glänzt metallisch grün wie ein Edelstein.','Er frisst Blütenteile und Pollen.','Er fliegt, ohne seine harten Deckflügel ganz aufzuklappen.'],
+ leuchtkaefer:['Das Weibchen kann nicht fliegen und sieht aus wie eine Larve.','Es leuchtet am Hinterleib, um Männchen anzulocken.','Man nennt ihn Glühwürmchen, obwohl er ein Käfer ist.'],
+ tagpfauenauge:['Die großen Augenflecken erschrecken Vögel.','Seine Raupen fressen Brennnesseln.','Er überwintert als Falter in Höhlen, Kellern oder auf Dachböden.'],
+ zitronenfalter:['Er ist oft der erste Falter im Jahr, manchmal schon im Februar.','Zusammengeklappt sehen seine Flügel aus wie ein Blatt.','Nur das Männchen ist zitronengelb, das Weibchen ist blass grünlich-weiß.'],
+ prachtlibelle:['Beim Männchen schimmern die Flügel dunkelblau.','Sie lebt an sauberen, schattigen Bächen.','Im Sitzen klappt sie die Flügel über dem Rücken zusammen.'],
+ wolfsspinne:['Sie baut kein Netz, sondern jagt ihre Beute im Laufen.','Das Weibchen trägt seinen Eikokon mit sich herum.','Die Jungen reiten danach auf dem Rücken der Mutter.'],
+ weberknecht:['Er ist keine Spinne, nur ein Verwandter.','Er hat keine Spinndrüsen und baut kein Netz.','Sein Körper ist ein einziges rundes Stück, ohne Taille.'],
+ tigerschnegel:['Er ist eine Nacktschnecke mit Flecken wie ein Leopard.','Er frisst gern Pilze, welke Pflanzen und Aas.','Er kann bis zu 20 Zentimeter lang werden.'],
+ wegschnecke:['Sie ist eine Nacktschnecke und kann rot, orange oder fast schwarz sein.','Bei Gefahr zieht sie sich zu einer Halbkugel zusammen.','Sie frisst Pflanzen, Pilze und Aas.'],
+ baenderschnecke:['Ihr Haus ist gelb, rosa oder braun und hat oft dunkle Bänder.','Der Rand an der Öffnung ihres Hauses ist dunkelbraun.','Im Winter verschließt sie ihr Haus mit einem Deckel aus getrocknetem Schleim.'],
+ kellerassel:['Asseln sind keine Insekten, sondern Krebstiere, die an Land leben.','Ihre Atemorgane sind umgebaute Kiemen. Darum brauchen sie Feuchtigkeit.','Sie fressen totes Laub und morsches Holz.'],
+ rollassel:['Bei Gefahr rollt sie sich zu einer perfekten Kugel zusammen.','Sie ist wie alle Asseln ein Krebstier.','Sie mag eher trockene Stellen mit Kalk im Boden.'],
+ tausendfuesser:['Er hat zwei Beinpaare an fast jedem Körperring.','Trotz seines Namens haben die Arten bei uns weit weniger als tausend Beine.','Er frisst totes Laub und morsches Holz und ist eher langsam.'],
+ steinlaeufer:['Er ist ein Hundertfüßer: ein Beinpaar an jedem Körperring.','Er ist schnell und jagt kleine Tiere.','Erwachsen hat er 15 Beinpaare.'],
+ regenwurm:['Er frisst Erde und totes Laub und lockert dabei den Boden.','Er hat keine Augen, spürt Licht aber mit seiner Haut.','Er atmet durch die Haut. Darum muss sie feucht bleiben.']});
+Object.assign(WX,{
+ wildschwein:['Eine Bache mit Frischlingen verteidigt ihre Jungen. Geh langsam zurück und lass ihr viel Platz.','Sus scrofa','Wildschweine graben sogar Hirschtrüffel aus. Beim Wühlen mischen sie den Boden und verbreiten Pilzsporen und Samen.'],
+ luchs:['Er war in Deutschland ausgerottet. Heute lebt er wieder zum Beispiel im Bayerischen Wald, im Harz und im Pfälzerwald.','Lynx lynx','Jeder Luchs hat ein eigenes Fleckenmuster. Forscher erkennen einzelne Tiere auf Fotos von Wildkameras.'],
+ hermelin:['Das Mauswiesel ist kleiner und hat keine schwarze Schwanzspitze. So unterscheidest du die beiden.','Mustela erminea','Früher schmückten Könige ihre Mäntel mit weißem Hermelinfell. Die schwarzen Tupfen darauf sind die Schwanzspitzen.'],
+ haselmaus:['An angenagten Haselnüssen erkennt man sie: Sie nagt ein rundes Loch mit glattem Innenrand.','Muscardinus avellanarius','Sie ist streng geschützt. Sie braucht Hecken und Waldränder mit vielen verschiedenen Sträuchern.'],
+ waldmaus:['Vergessene Vorräte keimen im Frühjahr. So pflanzt die Waldmaus ganz nebenbei neue Bäume.','Apodemus sylvaticus','Sie ist wichtige Beute für Waldkauz, Fuchs und Hermelin. Ohne Mäuse hätten viele Jäger im Wald Hunger.'],
+ biber:['Mit Dämmen staut er Bäche auf. So entstehen Teiche, in denen viele andere Tiere leben.','Castor fiber','Er war in Deutschland fast ausgerottet. Heute leben wieder viele Biber hier. Der Eingang seiner Burg liegt unter Wasser.'],
+ fischotter:['Sein Fell ist so dicht, dass das Wasser nicht bis auf die Haut kommt. Luft zwischen den Haaren hält ihn warm.','Lutra lutra','Er war bei uns fast verschwunden. Saubere Bäche mit Verstecken am Ufer helfen ihm zurückzukehren.'],
+ kleiber:['Ist das Loch seiner Bruthöhle zu groß, klebt er es mit Lehm kleiner. Daher kommt sein Name.','Sitta europaea','So kommen größere Räuber nicht an seine Jungen. Er bleibt das ganze Jahr im Wald und versteckt Vorräte für den Winter.'],
+ uhu:['Er brütet gern in Felswänden und alten Steinbrüchen. Dort sollte man im Frühjahr leise sein.','Bubo bubo','Er jagt sogar Igel und Krähen. Weil seine Federn weiche Ränder haben, fliegt er fast lautlos.'],
+ graureiher:['Er frisst nicht nur Fische, sondern auch Frösche und auf Wiesen sogar Mäuse.','Ardea cinerea','Reiher brüten gemeinsam in Kolonien hoch in Bäumen. Eine Kolonie wird oft viele Jahre genutzt.'],
+ erdhummel:['Hummeln sind friedlich und stechen nur in großer Not.','Bombus terrestris','Nur die junge Königin überlebt den Winter. Im Frühjahr gründet sie ganz allein ein neues Volk.'],
+ schwebfliege:['Ihre Larven fressen sehr viele Blattläuse. Gärtner freuen sich über sie.','Episyrphus balteatus','Die Wespenfarben sind eine Verkleidung. So lassen Vögel sie in Ruhe, obwohl sie ganz harmlos ist.'],
+ wespe:['Ruhig bleiben und nicht schlagen. Hektische Bewegungen machen Wespen erst angriffslustig.','Vespula germanica','Im Herbst stirbt das Volk. Nur die jungen Königinnen überwintern. Ein altes Nest wird nicht wieder benutzt.'],
+ maikaefer:['Seine Larve heißt Engerling und lebt drei bis vier Jahre im Boden.','Melolontha melolontha','Früher gab es manche Jahre so viele Maikäfer, dass man sie als Plage einsammelte.'],
+ nashornkaefer:['Seine dicken Larven leben in Komposthaufen, Sägespänen und morschem Holz.','Oryctes nasicornis','Als Käfer lebt er nur wenige Wochen. Den größten Teil seines Lebens verbringt er als Larve, mehrere Jahre lang.'],
+ rosenkaefer:['Seine Larven leben im Kompost und helfen beim Zersetzen.','Cetonia aurata','Seine Larven verwechselt man leicht mit Engerlingen. Sie kriechen aber auf dem Rücken.'],
+ leuchtkaefer:['Sein Licht ist kalt. Fast die ganze Energie wird zu Licht und kaum zu Wärme.','Lampyris noctiluca','Seine Larven fressen Schnecken. Helle Lampen in der Nacht stören die Leuchtkäfer bei der Partnersuche.'],
+ tagpfauenauge:['Lass im Garten eine Ecke mit Brennnesseln stehen. Dann finden die Raupen Futter.','Aglais io','Wird er gestört, reibt er die Flügel aneinander. Das zischt leise und vertreibt Mäuse.'],
+ zitronenfalter:['Er überwintert ungeschützt im Freien, an Zweigen oder im Laub. Ein Frostschutz im Körper bewahrt ihn vor dem Erfrieren.','Gonepteryx rhamni','Ein Falter kann fast ein Jahr alt werden. Das ist für Schmetterlinge sehr lang.'],
+ prachtlibelle:['Wo sie lebt, ist der Bach meist sauber. Sie zeigt gute Wasserqualität an.','Calopteryx virgo','Ihre Larven leben bis zu zwei Jahre im Bach und atmen mit Kiemenblättchen am Hinterende.'],
+ wolfsspinne:['Sie hat acht Augen. Zwei große Augen vorne helfen ihr beim Jagen.','Pardosa','Spinnen sind keine Insekten. Sie haben acht Beine und nur zwei Körperteile.'],
+ weberknecht:['Wird er gepackt, wirft er ein Bein ab. Das zuckt noch eine Weile und lenkt den Angreifer ab.','Phalangium opilio','Er frisst kleine Tiere, Pflanzenreste und sogar Pilze. Er hat nur zwei Augen auf einem kleinen Hügel.'],
+ tigerschnegel:['Er frisst auch andere Nacktschnecken und ihre Eier. Darum mögen ihn Gärtner.','Limax maximus','Unter dem Mantel auf seinem Rücken trägt er noch einen winzigen Rest einer Schale.'],
+ wegschnecke:['Die meisten roten Schnecken im Garten sind die eingeschleppte Spanische Wegschnecke. Von außen kann man die beiden kaum unterscheiden.','Arion rufus','Ihr Schleim schützt sie vor dem Austrocknen. Sie gleitet auf ihm wie auf einem Teppich.'],
+ baenderschnecke:['Die Singdrossel schlägt Schneckenhäuser auf einem Stein auf. So einen Stein nennt man Drosselschmiede.','Cepaea nemoralis','Die vielen Farben haben einen Sinn: Je nach Untergrund ist ein anderes Muster besser vor Vögeln getarnt.'],
+ kellerassel:['Die Kellerassel kann sich nicht ganz einrollen, die Rollassel schon. So unterscheidest du sie.','Porcellio scaber','Das Weibchen trägt die Eier in einem Brutbeutel am Bauch, wie ein Känguru.'],
+ rollassel:['Als Kugel ist ihr weicher Bauch geschützt, und sie trocknet nicht so schnell aus.','Armadillidium vulgare','Asseln zerkleinern Laub zu Krümeln. Daraus wird fruchtbare Erde.'],
+ tausendfuesser:['Bei Gefahr rollt er sich ein und gibt einen übel riechenden Saft ab.','Julidae (Schnurfüßer)','Erst im Jahr 2021 fand man in Australien einen Tausendfüßer mit über 1300 Beinen. Er ist der erste mit wirklich mehr als tausend.'],
+ steinlaeufer:['Am Kopf hat er Giftklauen zum Jagen. Für Menschen ist er harmlos.','Lithobius forficatus','Merke: Hundertfüßer sind flach, schnell und Jäger. Tausendfüßer sind rund, langsam und fressen Laub.'],
+ regenwurm:['Seine Gänge lassen Regen und Luft in den Boden. Seine Krümel sind bester Dünger.','Lumbricus terrestris','Teilt man einen Regenwurm, entstehen keine zwei neuen Würmer. Höchstens das vordere Stück kann überleben.']});
+[...Object.keys(KT),'wildschwein','luchs','hermelin','haselmaus','waldmaus','biber','fischotter','kleiber','uhu','graureiher'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+EMPTY.push('Die Erde ist aufgewühlt. Hier hat ein Wildschwein nach Futter gesucht.','Ein angeknabberter Pilzstiel. Die feinen Zahnspuren stammen von einer Maus.','Unter einem alten Pilz krabbeln winzige Maden. Das sind Larven der Pilzmücke. Madige Pilze lässt man stehen.');
+// Insekten auf der Karte und der morsche Ast
+const mkKT=pl=>{const se=sea();if(se===1)return[];const ks=shuffle(Object.keys(KT).filter(k=>KT[k].g==='i'&&KT[k].s.includes(se))).slice(0,2),out=[];
+  for(const k of ks){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&pl.some(o=>dist(o,q)<.11));out.push({k,x:q.x,y:q.y,done:0})}return out};
+const mkStein=pl=>{const c=pl.filter(p=>['totholz','stumpf','moosfels','altebuche'].includes(p.t)),b=c.length?rnd(c):rnd(pl);return{x:Math.max(.05,b.x-.07),y:Math.min(.95,b.y+.03),used:0}};
+let kq=null;
+const ktAdd=k=>{st.kt=st.kt||{};const neu=!st.kt[k];st.kt[k]=(st.kt[k]||0)+1;return neu};
+const renderKQ=()=>{const q=kq;let h;
+  if(q.t==='stein'&&q.ph==='intro')h=`<h2>Unter dem morschen Ast</h2><div class="qwrap"><div class="qimg">${S.b_buche||''}</div><div class="qside"><div class="bubble">Unter morschem Holz ist es dunkel und feucht. Hier wohnen viele kleine Tiere, die aus totem Holz und Laub neue Erde machen. Willst du den Ast <b>vorsichtig</b> anheben?</div><div class="acts"><button class="go" type="button" data-kq="lift">Vorsichtig anheben</button><button class="go alt" type="button" data-kq="close">Lieber nicht</button></div></div></div>`;
+  else if(q.t==='stein'&&q.ph==='end')h=`<h2>Fertig beobachtet</h2><div class="qwrap"><div class="qimg">${S[q.list[q.list.length-1]]}</div><div class="qside"><div class="bubble">Du hast ${q.ok} von ${q.list.length} Tieren erkannt. Jetzt legst du den Ast wieder genau so hin, wie er lag. So bleibt es darunter dunkel und feucht, und die Tiere trocknen nicht aus.</div><div class="acts"><button class="go" type="button" data-kq="back">Ast vorsichtig zurücklegen</button></div></div></div>`;
+  else{const k=q.k,ins=KT[k].g==='i';
+    h=`<h2>${q.res?KT[k].n:q.t==='stein'?`Tier ${q.i+1} von ${q.list.length}: Wer ist das?`:ins?'Wer krabbelt oder fliegt da?':'Wer ist das?'}</h2><div class="qwrap"><div class="qimg">${S[k]}</div><div class="qside">`+(q.res?`<div class="bubble">${q.res}</div><div class="acts"><button class="go" type="button" data-kq="next">${q.t==='stein'&&q.i<q.list.length-1?'Nächstes Tier':'Weiter'}</button></div>`
+      :`<div class="qans">${q.o.map(x=>`<button class="go alt" type="button" data-kqa="${x}">${KT[x].n}</button>`).join('')}</div><small>Schau genau hin: Beine, Fühler, Farben und Form verraten es dir.</small>`)+`</div></div>`}
+  $('quizC').innerHTML=h};
+const kqAsk=k=>{const pool=Object.keys(KT).filter(x=>x!==k&&KT[x].g===KT[k].g);kq.k=k;kq.res=null;kq.o=shuffle([k,...shuffle(pool).slice(0,2)])};
+const openKT=i=>{const b=st.map.kt&&st.map.kt[i];if(!b||b.done)return;kq={t:'ins',i};kqAsk(b.k);renderKQ();$('quizP').style.display='grid';beep(700,.06,'triangle')};
+const openStein=()=>{const s=st.map.stein;if(!s||s.used)return;const W=Object.keys(KT).filter(k=>KT[k].g==='b');
+  kq={t:'stein',ph:'intro',list:shuffle(W).slice(0,3),i:0,ok:0};renderKQ();$('quizP').style.display='grid'};
+const kqAnswer=g=>{const q=kq,k=q.k,ok=g===k,v=KT[k];if(q.t==='ins')st.map.kt[q.i].done=1;
+  if(ok){const neu=ktAdd(k);q.ok=(q.ok||0)+1;st.score+=1;st.know+=1;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +1 Wissen.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
+  else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. <p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
+  save();hud();renderKQ()};
+const closeKQ=()=>{$('quizP').style.display='none';kq=null;drawMap()};
+$('quizC').addEventListener('click',e=>{if(!kq)return;const a=e.target.closest('[data-kqa]');if(a&&!kq.res){kqAnswer(a.dataset.kqa);return}
+  const c=e.target.closest('[data-kq]');if(!c)return;const w=c.dataset.kq;
+  if(w==='close'){closeKQ();return}
+  if(w==='lift'){st.map.stein.used=1;save();kq.ph='q';kqAsk(kq.list[0]);beep(330,.15,'sine',220);renderKQ();return}
+  if(w==='next'){if(kq.t==='stein'&&kq.i<kq.list.length-1){kq.i++;kqAsk(kq.list[kq.i]);renderKQ()}else if(kq.t==='stein'){kq.ph='end';renderKQ()}else closeKQ();return}
+  if(w==='back'){st.score+=1;st.know+=1;st.ast=(st.ast||0)+1;save();hud();closeKQ();tune([660,880,1100]);say('Danke! Du hast den Ast vorsichtig zurückgelegt: <b>+1 Punkt, +1 Wissen</b>. Darunter bleibt das Zuhause der Tiere dunkel und feucht.')}});
+// Beobachtungen an der Angelstelle
+const angelObs=()=>{const se=sea(),ks=['biber','fischotter','graureiher',...(se===3?['prachtlibelle']:[])],k=rnd(ks);
+  let neu;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1}
+  if(neu)st.know+=1;save();hud();return `<span class="aobs">${S[k]}<span>Während du wartest: ${(KT[k]||SURP[k]).t.replace(/ \+\d\.$/,'')}${neu?' <b>Neu im Fundbuch! +1 Wissen</b>':''}</span></span>`};
 const wxHtml=k=>{const x=WX[k];if(!x)return'';const ti=tIdx();
   return (ti>=2?`<span class="wx"><b>Für Kenner:</b> ${x[0]}</span>`:`<span class="wx lock">🔒 Mehr Wissen ab Titel ${TITLES[2].n}</span>`)+(ti>=3?`<span class="wx"><b>Für Experten:</b> <em>${x[1]}</em>. ${x[2]}</span>`:ti>=2?`<span class="wx lock">🔒 Expertenwissen ab Titel ${TITLES[3].n}</span>`:'')};
 const GAR={pfanne:{b:'Wenden!',t:'Die Pfanne brutzelt. Tippe auf <b>Wenden!</b>, wenn der Zeiger im grünen Feld ist.'},topf:{b:'Umrühren!',t:'Der Topf blubbert. Tippe auf <b>Umrühren!</b>, wenn der Zeiger im grünen Feld ist.'},ofen:{b:'Nachsehen!',t:'Der Ofen ist heiß. Tippe auf <b>Nachsehen!</b>, wenn der Zeiger im grünen Feld ist.'},schale:{b:'Mischen!',t:'Alles kommt in die Schale. Tippe auf <b>Mischen!</b>, wenn der Zeiger im grünen Feld ist.'}};
@@ -1762,6 +1898,7 @@ const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="
 const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:[]};renderAngel();$('angelP').style.display='grid'};
 const closeAngel=()=>{anClear();an=null;$('angelP').style.display='none';drawMap()};
 const startCast=kd=>{st.map.angel.used++;save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
+  if(R()<.4)anT(700,()=>{const m=$('amsg');if(m&&an&&an.ph==='wait')m.innerHTML=angelObs()});
   const sp=(fl('eisvogel')?.6:1)*((st.gstage||0)>=3?.75:1),n=1+Math.floor(R()*3);let t=0;
   for(let i=0;i<n;i++){t+=(1200+R()*1800)*sp;anT(t,()=>{const f=$('afloat');if(!f)return;f.classList.remove('wig');void f.getBoundingClientRect();f.classList.add('wig')})}
   t+=(1500+R()*2000)*sp;anT(t,()=>{an.bite=true;const f=$('afloat');if(f){f.classList.remove('wig');f.classList.add('bite')}beep(180,.22,'sine',90);
@@ -1790,9 +1927,12 @@ $('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest
 
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
-const renderBook=()=>{['P','K','B','V','T','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
+const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
   if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Titel erzählt dir die Beraterin ein Stück altes Waldwissen. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> kurzen Geschichten. Dazu kommen die langen Erzählungen der Beraterin.`;
     $('bookGrid').innerHTML=erzBookHtml()+GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir die Beraterin ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
+  if(tab==='I'){const ks=Object.keys(KT),K=st.kt||{},f=ks.filter(k=>K[k]).length;
+    $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist. Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.`;
+    $('bookGrid').innerHTML=[['i','Insekten'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k])+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt unter morschem Holz'}</i></div>`}).join('')).join('');return}
   if(tab==='W'){const ks=Object.keys(FISCH),F=st.fische||{},f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
     $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
@@ -1832,6 +1972,7 @@ const renderBook=()=>{['P','K','B','V','T','R','F','W','G'].forEach(x=>$('tab'+x
 $('bookBtn').addEventListener('click',()=>{renderBook();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})});
 $('tabP').addEventListener('click',()=>{tab='P';renderBook()});
 $('tabT').addEventListener('click',()=>{tab='T';renderBook()});
+$('tabI').addEventListener('click',()=>{tab='I';renderBook()});
 $('tabK').addEventListener('click',()=>{tab='K';renderBook()});
 $('tabR').addEventListener('click',()=>{tab='R';renderBook()});
 $('tabF').addEventListener('click',()=>{tab='F';renderBook()});
@@ -1879,7 +2020,7 @@ $('reset').addEventListener('click',()=>{st=fresh();genMap();$('book').style.dis
 $('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent=sound?'Ton aus':'Ton an';if(sound)beep(660,.15)});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;
   if($('erzP').style.display==='grid'){closeErz();return}
-  if($('quizP').style.display==='grid'){closeQuiz();return}
+  if($('quizP').style.display==='grid'){if(kq)closeKQ();else closeQuiz();return}
   if($('angelP').style.display==='grid'){closeAngel();return}
   if($('book').style.display==='grid')$('book').style.display='none';else if($('hutP').style.display==='grid'){$('hutP').style.display='none';drawMap()}else if(cur>=0)closeScene()});
 
