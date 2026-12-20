@@ -87,6 +87,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .bubble{background:#fff;border-radius:16px;padding:10px 14px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
 .row svg{width:46px;height:46px;flex:none}
+.hhead{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:6px}.hhead h2{margin:0}.htabs{margin:0}.hint{color:#5a4a3a;margin:4px 0 6px}.htabs .tab{min-height:38px;font-size:15px;padding:0 12px}.ruf{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #e6d6b8;border-radius:14px;padding:8px 12px;margin:8px 0}.ruf span{display:block;font-size:14px;color:#5a4a3a}.bar{height:8px;background:#efe3cc;border-radius:4px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:#c8642a}.money{text-align:center;flex:none}.money b{display:block;font:800 26px Grandstander,sans-serif;color:#a8741a}.money span{font-size:13px}.dem,.stage span.dem{display:inline;font-weight:800;font-size:12px;border-radius:8px;padding:0 6px;color:#fff}.dem.up{background:#3f7a2a}.dem.dn{background:#9a8a70}.stage.locked{opacity:.6}
 .row.bad{background:#fde6e0}.row.prot{background:#e8eefb}
 .row span{display:block;font-size:15px;color:#5a4a3a}
 .verdict{font-weight:800;color:#3f7a2a}.row.bad .verdict{color:#b0301c}.row.prot .verdict{color:#2a4f9a}
@@ -391,7 +392,7 @@ const SK={
  frischling:[{n:'Bodenwühler',t:'Unter leeren Verstecken findest du manchmal Bucheckern, +1 Punkt.'},{n:'Trüffelnase',t:'Gemeldete Trüffel bringen doppeltes Wissen.'}],
  salamander:[{n:'Feuchte Ecken',t:'Am Bachufer und im Farnfeld gibt es ein Versteck mehr.'},{n:'Glücksbringer',t:'Seltene Pilzarten wachsen öfter.'}]
 };
-const FR=[2,5];
+const FR=[6,20];
 // Bäume (Laub erkennen) und Partnerpilze
 const BAUM={
  buche:{n:'Rotbuche',p:['altebuche','totholz','moosfels'],f:'Buchenblätter haben einen glatten, leicht welligen Rand und am Rand feine Härchen.'},
@@ -426,34 +427,59 @@ const BV={
 const bImg=k=>S[BV[k].img||'v_'+k];
 const FERN=5;
 const HSTAGES=[
- {n:'Kräuterkunde I',c:6,t:'Waldmeister, Himbeere, Holunder und Schlehe wachsen jetzt im Wald.'},
- {n:'Kräuterkunde II',c:14,t:'Sauerklee, Walderdbeere, Esskastanie und Wacholder wachsen jetzt im Wald.'},
- {n:'Kräuterblick',c:22,t:'Giftige Doppelgänger von Kräutern und Früchten erkennst du schon im Wald.'}
+ {n:'Kräuterkunde I',c:8,t:'Waldmeister, Himbeere, Holunder und Schlehe wachsen jetzt im Wald.'},
+ {n:'Kräuterkunde II',c:18,t:'Sauerklee, Walderdbeere, Esskastanie und Wacholder wachsen jetzt im Wald.'},
+ {n:'Kräuterblick',c:30,t:'Giftige Doppelgänger von Kräutern und Früchten erkennst du schon im Wald.'},
+ {n:'Wildfrucht-Kenner',c:48,t:'Jedes essbare Kraut und jede Frucht bringt bei der Beratung 1 Punkt mehr.'},
+ {n:'Heilkräuterwissen',c:70,t:'Kräuter und Früchte bringen am Markt ein Viertel mehr Taler.'},
+ {n:'Kräutermeister',c:100,t:'In jedem Waldstück wächst ein Kraut mehr.'}
 ];
 const REC={
- pfanne:{n:'Pilzpfanne mit Bärlauch',need:{pilz:2,baer:1},p:10,t:'Pilze in Butter braten, den Bärlauch erst ganz am Ende dazugeben.',k:'pfanne',end:'baer'},
- suppe:{n:'Brennnesselsuppe',need:{nessel:2},p:5,t:'Junge Brennnesselspitzen mit Handschuhen pflücken und kochen.',k:'topf'},
- pilzsuppe:{n:'Waldpilzsuppe mit Sauerklee',need:{pilz:3,sauer:1},p:12,t:'Ein paar Blättchen Sauerklee machen die Suppe frisch.',k:'topf',end:'sauer'},
- kompott:{n:'Waldbeeren-Kompott',need:{heidel:1,himb:1,brom:1},p:12,t:'Drei Beerensorten kurz mit etwas Zucker aufkochen.',k:'topf'},
- erdbeer:{n:'Walderdbeeren mit Waldmeister',need:{erdb:2,waldm:1},p:10,t:'Ein Hauch Waldmeister, und schon duftet es nach Mai.',k:'schale',end:'waldm'},
- sirup:{n:'Waldmeistersirup',need:{waldm:2},p:6,t:'Waldmeister antrocknen lassen, dann entfaltet er seinen Duft.',k:'topf'},
- risotto:{n:'Steinpilzrisotto',need:{stein:2},p:12,t:'Der König der Speisepilze im cremigen Reis.',k:'topf'},
- saft:{n:'Holundersaft',need:{holu:2},p:7,t:'Holunderbeeren immer kochen, roh sind sie giftig.',k:'topf'},
- maronen:{n:'Heiße Maronen',need:{kast:2},p:7,t:'Die Schale einritzen und im Ofen rösten.',k:'ofen'},
- kuchen:{n:'Haselnusskuchen',need:{hasel:3},p:9,t:'Die Nüsse vorher kurz anrösten.',k:'ofen'},
- tee:{n:'Hagebuttentee',need:{hage:2},p:5,t:'Getrocknete Hagebutten mit heißem Wasser aufgießen.',k:'topf'},
- marmelade:{n:'Schlehenmarmelade',need:{schlehe:2},p:8,t:'Schlehen erst nach dem Frost ernten, dann sind sie milder.',k:'topf'},
- ragout:{n:'Pilzragout mit Wacholder',need:{pilz:2,wach:1},p:10,t:'Zwei zerdrückte Wacholderbeeren geben ein feines Aroma.',k:'pfanne',end:'wach'}
+ pfanne:{lv:2,n:'Pilzpfanne mit Bärlauch',need:{pilz:2,baer:1},p:10,t:'Pilze in Butter braten, den Bärlauch erst ganz am Ende dazugeben.',k:'pfanne',end:'baer'},
+ suppe:{lv:0,n:'Brennnesselsuppe',need:{nessel:2},p:5,t:'Junge Brennnesselspitzen mit Handschuhen pflücken und kochen.',k:'topf'},
+ pilzsuppe:{lv:2,n:'Waldpilzsuppe mit Sauerklee',need:{pilz:3,sauer:1},p:12,t:'Ein paar Blättchen Sauerklee machen die Suppe frisch.',k:'topf',end:'sauer'},
+ kompott:{lv:1,n:'Waldbeeren-Kompott',need:{heidel:1,himb:1,brom:1},p:12,t:'Drei Beerensorten kurz mit etwas Zucker aufkochen.',k:'topf'},
+ erdbeer:{lv:2,n:'Walderdbeeren mit Waldmeister',need:{erdb:2,waldm:1},p:10,t:'Ein Hauch Waldmeister, und schon duftet es nach Mai.',k:'schale',end:'waldm'},
+ sirup:{lv:2,n:'Waldmeistersirup',need:{waldm:2},p:6,t:'Waldmeister antrocknen lassen, dann entfaltet er seinen Duft.',k:'topf'},
+ risotto:{lv:3,n:'Steinpilzrisotto',need:{stein:2},p:12,t:'Der König der Speisepilze im cremigen Reis.',k:'topf'},
+ saft:{lv:1,n:'Holundersaft',need:{holu:2},p:7,t:'Holunderbeeren immer kochen, roh sind sie giftig.',k:'topf'},
+ maronen:{lv:0,n:'Heiße Maronen',need:{kast:2},p:7,t:'Die Schale einritzen und im Ofen rösten.',k:'ofen'},
+ kuchen:{lv:1,n:'Haselnusskuchen',need:{hasel:3},p:9,t:'Die Nüsse vorher kurz anrösten.',k:'ofen'},
+ tee:{lv:0,n:'Hagebuttentee',need:{hage:2},p:5,t:'Getrocknete Hagebutten mit heißem Wasser aufgießen.',k:'topf'},
+ marmelade:{lv:1,n:'Schlehenmarmelade',need:{schlehe:2},p:8,t:'Schlehen erst nach dem Frost ernten, dann sind sie milder.',k:'topf'},
+ ragout:{lv:3,n:'Pilzragout mit Wacholder',need:{pilz:2,wach:1},p:10,t:'Zwei zerdrückte Wacholderbeeren geben ein feines Aroma.',k:'pfanne',end:'wach'}
 };
 const LURE={hoernchen:'hasel',specht:'hasel',dachs:'brom',fuchs:'heidel',reh:'kast',frischling:'kast',igel:'erdb',schnecke:'sauer',hirschk:'holu',eule:'hasel'};
-const fl=k=>{const c=st.book[k]||0;return c>=FR[1]?2:c>=FR[0]?1:0};
+const fl=k=>{const c=(st.fp||{})[k]||0;return c>=FR[1]?2:c>=FR[0]?1:0};
 const STAGES=[
  {n:'Pilzkunde I',c:5,t:'Rotkappe, Krause Glucke, Schwefelporling und Wiesenchampignon wachsen jetzt im Wald.'},
- {n:'Scharfer Blick',c:10,t:'Hüte schauen öfter hervor, und du erkennst Doppelgänger schon im Wald.'},
- {n:'Pilzkunde II',c:16,t:'Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen jetzt im Wald.'},
- {n:'Spürnase',c:24,t:'Unten zeigt ein Hinweis, ob Pilze in deiner Nähe sind.'},
- {n:'Meisterwissen',c:34,t:'Du kannst seltene Trüffel unter der Erde entdecken.'}
+ {n:'Scharfer Blick',c:12,t:'Hüte schauen öfter hervor, und du erkennst Doppelgänger schon im Wald.'},
+ {n:'Pilzkunde II',c:22,t:'Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen jetzt im Wald.'},
+ {n:'Spürnase',c:35,t:'Unten zeigt ein Hinweis, ob Pilze in deiner Nähe sind.'},
+ {n:'Meisterwissen',c:50,t:'Du kannst seltene Trüffel unter der Erde entdecken.'},
+ {n:'Pilzkenner',c:70,t:'Jeder essbare Pilz bringt bei der Beratung 1 Punkt mehr.'},
+ {n:'Waldläufer',c:95,t:'In jedem Waldstück gibt es eine Fundstelle mehr.'},
+ {n:'Marktkunde',c:125,t:'Alles, was du am Markt verkaufst, bringt ein Fünftel mehr Taler.'},
+ {n:'Pilzsachverständiger',c:160,t:'Seltene Pilzarten wachsen öfter.'},
+ {n:'Großmeister der Pilze',c:200,t:'Bei der Beratung bekommst du ein Viertel mehr Punkte.'}
 ];
+const CSTAGES=[
+ {n:'Kochkunst I',c:12,t:'Neue Rezepte: Waldbeeren-Kompott, Holundersaft, Haselnusskuchen, Schlehenmarmelade.'},
+ {n:'Kochkunst II',c:28,t:'Neue Rezepte: Pilzpfanne mit Bärlauch, Waldpilzsuppe, Walderdbeeren mit Waldmeister, Waldmeistersirup.'},
+ {n:'Kochkunst III',c:48,t:'Neue Rezepte: Steinpilzrisotto und Pilzragout mit Wacholder.'},
+ {n:'Meisterkoch',c:75,t:'Beim Garen ist das grüne Feld größer. So gelingen dir leichter drei Sterne.'}
+];
+const TITLES=[{n:'Waldneuling',p:0,m:1},{n:'Sammelprofi',p:80,m:1.15},{n:'Waldkenner',p:200,m:1.3},{n:'Pilzexperte',p:400,m:1.5},{n:'Meister des Waldes',p:700,m:1.75},{n:'Waldlegende',p:1100,m:2}];
+const SHOP={
+ schuhe:{n:'Wanderschuhe',c:40,t:'In jedem Waldstück gibt es eine Fundstelle mehr.'},
+ topf:{n:'Kupfertopf',c:70,t:'Beim Garen ist das grüne Feld etwas größer.'},
+ messer:{n:'Pilzmesser mit Pinsel',c:90,t:'Jeder essbare Pilz bringt bei der Beratung 1 Punkt mehr.'},
+ stand:{n:'Eigener Marktstand',c:120,t:'Alle Preise am Markt steigen um ein Fünftel.'},
+ buch:{n:'Großes Bestimmungsbuch',c:150,t:'Jeder geprüfte Fund bringt 1 Wissen mehr.'},
+ laterne:{n:'Laterne',c:200,t:'Im Herbst und Winter wächst in jedem Waldstück ein Pilz mehr.'},
+ garten:{n:'Kräutergarten an der Hütte',c:260,t:'Zu Beginn jedes Waldstücks wächst ein Kraut oder eine Frucht für deinen Vorrat.'}
+};
+const SPENDE={c:100,p:25};
 const BARK=['Nur Rinde und etwas Moos.','Ein Specht hat hier geklopft, aber kein Pilz.','Am Stamm wächst gerade nichts.','Eine Ameisenstraße läuft den Stamm hinauf.'];
 // Wo die Pilze in echt wachsen
 const HAB={
@@ -567,23 +593,23 @@ const streamX=y=>.5+.17*Math.sin(y*6.3+.8);
 const genMap=()=>{
   const a=area(),se=sea(),places=[],gen=shuffle([...a.gen]);
   FIX.forEach(f=>places.push({t:f.t,x:f.x/MW,y:f.y/MH,spots:[]}));
-  GEN.slice(0,2+fl('reh')).forEach((f,i)=>places.push({t:gen[i%gen.length],x:f.x/MW,y:f.y/MH,spots:[]}));
+  GEN.slice(0,2+fl('reh')+(st.stage>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:gen[i%gen.length],x:f.x/MW,y:f.y/MH,spots:[]}));
   places.forEach(p=>{p.cov=T[p.t].cov.concat(fl('salamander')&&(p.t==='bach'||p.t==='farn')?['moos']:[])});
   const cap=places.map(p=>p.cov.length);
   const slots=[];places.forEach((p,i)=>{for(let j=0;j<cap[i];j++)slots.push(null)});
   const fill=places.map(()=>[]);
   const put=(it,pref)=>{let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);if(c.length)fill[rnd(c)].push(it)};
-  const avail=growing(se),goods=6+Math.min(4,st.lvl)+fl('frosch');
+  const avail=growing(se),goods=6+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0);
   const rare=avail.filter(k=>SP[k].need);
-  for(let i=0;i<goods;i++){let k=fl('salamander')>=2&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tw=Object.keys(SP).find(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
+  for(let i=0;i<goods;i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tw=Object.keys(SP).find(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
   if(se===0||se===3){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p)}
-  const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2):0;
+  const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
   const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
-  (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lure=[];
+  (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   const PREF={frosch:['bach','farn'],salamander:['bach','farn','moosfels'],hoernchen:['altebuche','kiefer','fichten'],specht:['totholz','altebuche','birken'],dachs:['altebuche','kiefer'],frischling:['altebuche','lichtung'],reh:['lichtung','birken'],eule:['fichten','altebuche'],igel:['altebuche','lichtung','farn']};
   surp.forEach(k=>put(k,PREF[k]||null));
@@ -717,7 +743,7 @@ $('sceneSpots').addEventListener('click',e=>{const b=e.target.closest('.spot');i
 
 const allSpots=()=>st.map.places.flatMap(p=>p.spots);
 const leftHere=()=>allSpots().filter(s=>isM(s.it)&&!s.open).length;
-const hud=()=>{$('sc').textContent=st.score;$('kb').textContent=st.basket.length;$('wp').textContent=st.know;
+const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
 const say=(html,icon)=>{$('mi').innerHTML=icon?S[icon]:'';$('mt').innerHTML=html;const m=$('msg');m.classList.remove('hide');clearTimeout(msgT);
   msgT=setTimeout(()=>m.classList.add('hide'),Math.min(8000,2500+m.textContent.length*40))};
@@ -736,11 +762,11 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     say(`Sieht aus wie: <b>${shown}</b>. Ab in den Korb! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das waren alle Pilze hier!'}`,v.twin||it)}
   else if(isH(it)){askPick(pi,j);return}
   else if(it==='flieg'){s.stay=1;st.species.flieg=1;beep(200,.3,'sawtooth',120);say('Ein <b>Fliegenpilz</b>! Giftig, den lassen wir stehen.','flieg')}
-  else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0;st.book[it]=(st.book[it]||0)+1;st.score+=SURP[it].p||0;setTimeout(()=>b.classList.add('taken'),1200);
+  else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0,fed=(st.lured||[]).includes(it);st.book[it]=(st.book[it]||0)+1;st.fp=st.fp||{};st.fp[it]=(st.fp[it]||0)+(fed?3:1);if(fed)st.lured=st.lured.filter(x=>x!==it);st.score+=SURP[it].p||0;setTimeout(()=>b.classList.add('taken'),1200);
     const f1=SK[it]?fl(it):0,up=f1>f0?SK[it][f1-1]:null;
     tune(up||it==='gold'||it==='kiste'?[660,880,1100,1320]:[660,880,990]);
     if(up)setTimeout(()=>cele(S[it],up.n,`${SURP[it].n}: ${f1===1?'Ihr seid jetzt Freunde!':'Ihr seid jetzt beste Freunde!'} ${'★'.repeat(f1)}`,`Neue Fähigkeit: ${up.t}`),1400);
-    say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':SK[it]&&f1<2?` Schon ${st.book[it]}× getroffen.`:''),it)}
+    say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?' Es frisst dein Futter: <b>+3 Freundschaft</b>.':'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it)}
   else if(s.leaf){beep(700,.1,'triangle');say(`Ein ${/fichte|kiefer|laerche|tanne/.test(s.leaf)?'Zweig':'Blatt'}! Von welchem Baum ist es?`);setTimeout(()=>openLeaf(s.leaf),700)}
   else{beep(330,.08);b.classList.add('wig');let t=s.e;
     if(fl('frischling')&&R()<.35){st.score+=1;t+=' Der Frischling wühlt Bucheckern hervor: +1.'}
@@ -786,31 +812,53 @@ const check=()=>{if(!st.basket.length)return [];
   const res=Object.entries(cnt).map(([k,c])=>{const v=SP[k],x=c>1?` ×${c}`:'';st.species[k]=1;
     if(v.prot&&!v.twin){const w=6*c*(fl('frischling')>=2?2:1)*(natOn()?2:1);st.know+=w;return{k,c,cls:'prot',verdict:`Geschützt${x}, +${w} Wissen`,f:v.f}}
     if(v.twin){const w=(2+(fl('schnecke')?1:0))*c;st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${v.cat?CAT[v.cat]+', '+KEIN[gx(v.twin)]:KEIN[gx(v.twin)].replace(/^k/,'K')} ${SP[v.twin].n}.${v.prot?' Außerdem geschützt!':''} +${w} Wissen`,f:v.f}}
-    let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k].p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=st.prov&&st.lvl<=st.prov.u?st.prov.b*c:0,pts=v.p*(c+dbl)+wood+ptn+pv;
-    st.score+=pts;st.know+=c;st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}, +${c} Wissen`,f:v.f}});
+    let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k].p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=st.prov&&st.lvl<=st.prov.u?st.prov.b*c:0,kn=isM(k)?((st.stage>=6?1:0)+(own('messer')?1:0))*c:((st.hstage||0)>=4?c:0),pts=Math.round((v.p*(c+dbl)+wood+ptn+pv+kn)*(st.stage>=10?1.25:1));
+    st.score+=pts;st.know+=c*(own('buch')?2:1);st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}${kn?' (Kennerwissen)':''}, +${c*(own('buch')?2:1)} Wissen`,f:v.f}});
   st.basket=[];save();hud();return res};
+let htab='korb';
+const own=k=>!!(st&&st.own&&st.own[k]);
+const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
+const stageRows=(L,cur,attr,img)=>L.map((g,i)=>`<div class="stage"><div><b>${i+1}. ${g.n}</b><span>${g.t}</span></div>${cur>i?'<span class="done">Gelernt</span>':cur===i?`<button class="go" type="button" ${attr}="${i}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button>`:`<span class="lock">${g.c} Wissen</span>`}</div>`).join('');
+const priceOf=(k,dish)=>{let b=dish?REC[k].p*(.7+.15*Math.max(...st.dishes[k])):Math.max(1,SP[k].p*.6)*((!isM(k)&&(st.hstage||0)>=5)?1.25:1);
+  b*=TITLES[tIdx()].m*((st.dem||{})[k]||1)*(st.stage>=8?1.2:1)*(own('stand')?1.2:1);return Math.max(1,Math.round(b))};
+const demTag=k=>{const d=(st.dem||{})[k]||1;return d>=1.15?' <span class="dem up">gefragt</span>':d<=.88?' <span class="dem dn">wenig gefragt</span>':''};
+const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
+  return `<div class="ruf"><div><b>Dein Ruf: ${T1.n}</b><span>${st.score} Punkte${T2?` · nächster Titel <b>${T2.n}</b> ab ${T2.p}`:' · höchster Titel erreicht!'}</span>${T2?`<div class="bar"><i style="width:${Math.min(100,(st.score-T1.p)/(T2.p-T1.p)*100)}%"></i></div>`:''}</div><div class="money"><b>${st.taler||0}</b><span>Taler</span></div></div>`};
+const korbHtml=res=>res.map(r=>`<div class="row ${r.cls}">${S[r.k]}<div><b>${SP[r.k].n}</b><span class="verdict">${r.verdict}</span><span>${r.f}</span></div></div>`).join('')
+  +rufHtml()+`<p>Wissen: <b>${st.know}</b> · Lernen kannst du unter <b>Wissen</b>, kochen in der <b>Küche</b>, verkaufen am <b>Markt</b>.</p>`;
+const wissenHtml=()=>`<p>Du hast <b>${st.know} Wissen</b>. Damit bezahlst du neue Stufen.</p><h3>Pilzkunde</h3>`+stageRows(STAGES,st.stage,'data-learn')
+  +`<h3>Kräuterwissen</h3>`+stageRows(HSTAGES,st.hstage||0,'data-hlearn')+`<h3>Kochkunst</h3>`+stageRows(CSTAGES,st.cstage||0,'data-clearn');
+const cookHtml=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r),lk=(x.lv||0)>(st.cstage||0);
+  return `<div class="stage ${lk?'locked':''}"><div><b>${x.n}</b>${st.cooked[r]?` <span class="stars">${'★'.repeat((st.ckStars||{})[r]||1)}</span>`:''}<span>${needTxt(r)} · +${x.p} Punkte</span></div>${lk?`<span class="lock">Ab ${CSTAGES[x.lv-1].n}</span>`:`<button class="go" type="button" data-cook="${r}" ${ok?'':'disabled'}>Kochen</button>`}</div>`}).join('')
+  +'<small>Wie man die Gerichte in echt kocht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.</small>';
+const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].length),rk=Object.keys(st.vorrat).filter(k=>st.vorrat[k]>0&&SP[k]&&!SP[k].twin);
+  return rufHtml()+`<p>Verkaufe, was du gekocht und gesammelt hast. Mit den Talern kaufst du Ausrüstung. Je besser dein Ruf, desto mehr zahlen die Leute. Was gerade <span class="dem up">gefragt</span> ist, bringt mehr. Die Nachfrage ändert sich in jedem Waldstück.</p><h3>Selbst gekocht</h3>`
+   +(dk.length?dk.map(k=>`<div class="stage"><div><b>${REC[k].n}</b><span>${D[k].length}× im Lager · ${'★'.repeat(Math.max(...D[k]))}${demTag(k)}</span></div><button class="go" type="button" data-sell="d:${k}">Verkaufen: ${priceOf(k,1)} Taler</button></div>`).join(''):'<p>Noch nichts im Lager. Was du in der Küche kochst, kannst du hier verkaufen.</p>')
+   +`<h3>Aus dem Vorrat</h3>`+(rk.length?rk.map(k=>`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat${demTag(k)}</span></div><button class="go alt" type="button" data-sell="r:${k}">Verkaufen: ${priceOf(k,0)} Taler</button></div>`).join(''):'<p>Dein Vorrat ist leer.</p>')
+   +`<h3>Einkaufen</h3>`+Object.entries(SHOP).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
+   +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Das spricht sich herum: +${SPENDE.p} Punkte für deinen Ruf. Geht immer wieder.</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
+const tiereHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
+  return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier ins nächste Waldstück und frisst: <b>+3 Punkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
+   +(opts.length?opts.map(([a,f])=>`<div class="stage"><div><b>${SURP[a].n}</b><span>mag ${SP[f].n}${(st.lure||[]).includes(a)?' · kommt ins nächste Waldstück':''}</span></div><button class="go" type="button" data-lure="${a}" ${(st.lure||[]).includes(a)?'disabled':''}>${SP[f].n} auslegen</button></div>`).join(''):'<p>Sammle Nüsse, Beeren und Kastanien. Damit kannst du Tiere ins nächste Waldstück locken.</p>')
+   +`<h3>Deine Freundschaften</h3>`+Object.keys(SK).filter(k=>st.book[k]).map(k=>{const f=fl(k),pt=(st.fp||{})[k]||0,nx=FR[Math.min(f,1)];
+     return `<div class="stage"><div><b>${SURP[k].n} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span></b><span>${f>=2?'Beste Freunde!':`${pt} von ${nx} Punkten bis ${f?'beste Freunde':'Freunde'}`}</span>${f<2?`<div class="bar"><i style="width:${Math.min(100,pt/nx*100)}%"></i></div>`:''}</div></div>`}).join('')
+   +'<small>Nur im Spiel: Im echten Wald Wildtiere bitte nicht füttern.</small>'};
+const HT=[['korb','Korb'],['wissen','Wissen'],['kueche','Küche'],['markt','Markt'],['tiere','Tiere']];
 const renderHut=talk=>{
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
-  const txt=talk||(res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
-    :'Hallo! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an. Dein Wissen kannst du hier jederzeit erweitern.');
-  $('hutC').innerHTML=`<h2>Pilzberatung</h2><div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`
-   +res.map(r=>`<div class="row ${r.cls}">${S[r.k]}<div><b>${SP[r.k].n}</b><span class="verdict">${r.verdict}</span><span>${r.f}</span></div></div>`).join('')
-   +`<h3>Dein Wissen: <span class="wp">${st.know}</span></h3>`
-   +STAGES.map((g,i)=>`<div class="stage"><div><b>${i+1}. ${g.n}</b><span>${g.t}</span></div>${st.stage>i?'<span class="done">Gelernt</span>':st.stage===i?`<button class="go" type="button" data-learn="${i}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button>`:'<span class="lock">Erst Stufe '+i+'</span>'}</div>`).join('')
-   +`<h3>Kräuterwissen</h3>`+HSTAGES.map((g,i)=>{const hs=st.hstage||0;return `<div class="stage"><div><b>${i+1}. ${g.n}</b><span>${g.t}</span></div>${hs>i?'<span class="done">Gelernt</span>':hs===i?`<button class="go" type="button" data-hlearn="${i}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button>`:'<span class="lock">Erst Stufe '+i+'</span>'}</div>`}).join('')
-   +cookHtml()+lureHtml()
+  const txt=talk||(htab!=='korb'?{wissen:'Mit deinem Wissen lernst du neue Stufen. Jede Stufe macht dich besser im Wald, in der Küche oder am Markt.',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',markt:'',tiere:''}[htab]
+    :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
+    :'Hallo! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.');
+  const body={korb:()=>korbHtml(res),wissen:wissenHtml,kueche:cookHtml,markt:marktHtml,tiere:tiereHtml}[htab]();
+  $('hutC').innerHTML=`<div class="hhead"><h2>Pilzberatung</h2><div class="tabs htabs">${HT.map(([k,n])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}">${n}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}`
+   +body
    +`<div class="acts"><button class="go alt" id="hutClose" type="button">Zurück zur Karte</button><button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button></div>${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}<small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>`;
   $('hutC').scrollTop=0};
 const pilzKeys=()=>Object.keys(st.vorrat).filter(k=>isM(k)&&!SP[k].twin&&st.vorrat[k]>0);
 const pilzN=()=>pilzKeys().reduce((a,k)=>a+st.vorrat[k],0);
-const canCook=r=>Object.entries(REC[r].need).every(([k,c])=>k==='pilz'?pilzN()>=c:(st.vorrat[k]||0)>=c);
+const canCook=r=>(REC[r].lv||0)<=(st.cstage||0)&&Object.entries(REC[r].need).every(([k,c])=>k==='pilz'?pilzN()>=c:(st.vorrat[k]||0)>=c);
 const needTxt=r=>Object.entries(REC[r].need).map(([k,c])=>`${c}× ${k==='pilz'?'Pilze (beliebig)':SP[k].n}`).join(', ');
 const vorratTxt=()=>{const ks=Object.keys(st.vorrat).filter(k=>st.vorrat[k]>0);return ks.length?ks.map(k=>`${SP[k].n} ${st.vorrat[k]}`).join(' · '):'noch leer'};
-const cookHtml=()=>`<h3>Kochen</h3><p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r);
-  return `<div class="stage"><div><b>${x.n}</b>${st.cooked[r]?` <span class="stars">${'★'.repeat((st.ckStars||{})[r]||1)}</span>`:''}<span>${needTxt(r)} · +${x.p} Punkte</span></div><button class="go" type="button" data-cook="${r}" ${ok?'':'disabled'}>Kochen</button></div>`}).join('');
-const lureHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
-  return `<h3>Tiere anlocken</h3>`+(opts.length?opts.map(([a,f])=>`<div class="stage"><div><b>${SURP[a].n}</b><span>mag ${SP[f].n}${(st.lure||[]).includes(a)?' · kommt ins nächste Waldstück':''}</span></div><button class="go" type="button" data-lure="${a}" ${(st.lure||[]).includes(a)?'disabled':''}>${SP[f].n} auslegen</button></div>`).join(''):'<p>Sammle Nüsse, Beeren und Kastanien. Damit kannst du Tiere ins nächste Waldstück locken.</p>')
-   +'<small>Nur im Spiel: Im echten Wald Wildtiere bitte nicht füttern.</small>'};
 // ===== Waldküche: Kochen in drei Schritten =====
 const VERB={pilz:['putzen','schneiden'],baer:['waschen','hacken'],nessel:['waschen','hacken'],sauer:['waschen','zupfen'],waldm:['waschen','zupfen'],heidel:['waschen','verlesen'],himb:['waschen','verlesen'],brom:['waschen','verlesen'],erdb:['waschen','verlesen'],holu:['waschen','abzupfen'],hage:['waschen','halbieren'],schlehe:['waschen','entsteinen'],kast:['waschen','einritzen'],hasel:['knacken','hacken'],wach:['verlesen','zerdrücken']};
 // ===== Runde 2: 20 weitere Pflanzen (eingeschaltet, sobald die Bilder da sind) =====
@@ -859,12 +907,12 @@ if(K2){
  eichl:{p:['altebuche','birken','lichtung'],t:'unter Eichen'},
  schluess:{p:['lichtung','altebuche'],t:'auf Wiesen und in lichten Wäldern'}});
  Object.assign(REC,{
- pesto:{n:'Giersch-Pesto',need:{giersch:2},p:6,t:'Junge Gierschblätter mit Nüssen und Öl fein zerkleinern.',k:'schale'},
- preiselpf:{n:'Pilzpfanne mit Preiselbeeren',need:{pilz:2,preisel:1},p:10,t:'Ein Löffel Preiselbeeren passt herrlich zu gebratenen Pilzen.',k:'pfanne',end:'preisel'},
- gelee:{n:'Vogelbeergelee',need:{vogelb:2},p:7,t:'Vogelbeeren nach dem ersten Frost ernten und immer kochen.',k:'topf'},
- gruetze:{n:'Rote Waldgrütze',need:{vkirsch:1,johb:1,korn:1},p:12,t:'Kirschen entsteinen und mit den Beeren kurz aufkochen.',k:'topf'},
- bucheck:{n:'Geröstete Bucheckern',need:{bueckr:3},p:6,t:'Bucheckern schälen und in der Pfanne ohne Fett rösten.',k:'pfanne'},
- eichkaffee:{n:'Eichelkaffee',need:{eichl:3},p:7,t:'Eicheln wässern, bis sie nicht mehr bitter sind, dann rösten und mahlen.',k:'ofen'}});
+ pesto:{lv:1,n:'Giersch-Pesto',need:{giersch:2},p:6,t:'Junge Gierschblätter mit Nüssen und Öl fein zerkleinern.',k:'schale'},
+ preiselpf:{lv:2,n:'Pilzpfanne mit Preiselbeeren',need:{pilz:2,preisel:1},p:10,t:'Ein Löffel Preiselbeeren passt herrlich zu gebratenen Pilzen.',k:'pfanne',end:'preisel'},
+ gelee:{lv:1,n:'Vogelbeergelee',need:{vogelb:2},p:7,t:'Vogelbeeren nach dem ersten Frost ernten und immer kochen.',k:'topf'},
+ gruetze:{lv:2,n:'Rote Waldgrütze',need:{vkirsch:1,johb:1,korn:1},p:12,t:'Kirschen entsteinen und mit den Beeren kurz aufkochen.',k:'topf'},
+ bucheck:{lv:0,n:'Geröstete Bucheckern',need:{bueckr:3},p:6,t:'Bucheckern schälen und in der Pfanne ohne Fett rösten.',k:'pfanne'},
+ eichkaffee:{lv:3,n:'Eichelkaffee',need:{eichl:3},p:7,t:'Eicheln wässern, bis sie nicht mehr bitter sind, dann rösten und mahlen.',k:'ofen'}});
  Object.assign(VERB,{giersch:['waschen','hacken'],taubn:['waschen','zupfen'],preisel:['waschen','verlesen'],vogelb:['abzupfen','waschen'],johb:['waschen','abzupfen'],vkirsch:['waschen','entsteinen'],korn:['waschen','entsteinen'],bueckr:['knacken','schälen'],eichl:['schälen','wässern']});
  'giersch schierl taubn aron einbeere preisel hecken vogelb schneeb johb ligu vkirsch korn seidel rholu schein eibe bueckr eichl schluess'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
 }
@@ -878,7 +926,7 @@ let ck=null,ckRaf=0;
 const ckUse=r=>{const out=[],tmp=Object.assign({},st.vorrat);Object.entries(REC[r].need).forEach(([k,c])=>{for(let n=0;n<c;n++){if(k==='pilz'){const ks=pilzKeys().filter(q=>tmp[q]>0).sort((a,b)=>tmp[b]-tmp[a]);tmp[ks[0]]--;out.push({k:ks[0],g:'pilz',s:0})}else{tmp[k]--;out.push({k,g:k,s:0})}}});return out};
 const openCook=r=>{if(!canCook(r))return;ck={r,step:1,ings:ckUse(r),round:0,hits:0};$('cookP').style.display='grid';renderCook()};
 const vesIn=(kind,list,cls)=>`<div class="ves k-${kind} ${cls||''}">${VES[kind]}${list.slice(0,4).map((k,i)=>`<span class="vi" style="left:${(list.length<2?36:14+i*(44/Math.max(1,Math.min(4,list.length)-1)))}%;animation-delay:${i*.25}s">${S[k]}</span>`).join('')}${kind==='topf'?'<span class="steam"></span>':''}</div>`;
-const ckNew=()=>{ck.zw=Math.max(12,26-ck.round*6);ck.z=8+Math.floor(Math.random()*(84-ck.zw));ck.t0=performance.now();ck.sp=.55+ck.round*.25};
+const ckNew=()=>{ck.zw=Math.max(12,26-ck.round*6)+(st.cstage>=4?6:0)+(own('topf')?4:0);ck.z=8+Math.floor(Math.random()*(84-ck.zw));ck.t0=performance.now();ck.sp=.55+ck.round*.25};
 const ckPos=()=>{const t=(performance.now()-ck.t0)/1000*ck.sp,f=t%2;return (f<1?f:2-f)*100};
 const ckRun=()=>{const n=$('ndl');if(!n||!ck||ck.step!==2)return;n.style.left=ckPos()+'%';ckRaf=requestAnimationFrame(ckRun)};
 const renderCook=()=>{cancelAnimationFrame(ckRaf);const c=ck,x=REC[c.r],g=GAR[x.k],uniq=[...new Set(c.ings.map(o=>o.k))];
@@ -891,8 +939,8 @@ const renderCook=()=>{cancelAnimationFrame(ckRaf);const c=ck,x=REC[c.r],g=GAR[x.
   $('cookC').innerHTML=h;if(c.step===2)ckRun()};
 const cookDone=()=>{const r=ck.r,x=REC[r],n=ck.stars;ck.ings.forEach(o=>{st.vorrat[o.k]=Math.max(0,(st.vorrat[o.k]||0)-1)});
   const neu=!st.cooked[r];st.cooked[r]=(st.cooked[r]||0)+1;st.ckStars=st.ckStars||{};st.ckStars[r]=Math.max(st.ckStars[r]||0,n);
-  const pts=x.p+(n-1)*Math.ceil(x.p/3),bon=n>=3?2:1;st.score+=pts;if(neu)st.know+=2;st.prov={n:x.n,b:bon,u:st.lvl+1};save();hud();tune([523,659,784,1046,1318]);
-  ck.res=`${['','Gut gemacht.','Sehr lecker!','Meisterhaft gekocht!'][n]} +${pts} Punkte${neu?', neu im Rezeptbuch: +2 Wissen':''}.<br><b>Gestärkt:</b> Bis zum Ende des nächsten Waldstücks bringt jeder essbare Fund +${bon} ${bon>1?'Punkte':'Punkt'} mehr.`;
+  const pts=x.p+(n-1)*Math.ceil(x.p/3),bon=n>=3?2:1;st.score+=pts;st.dishes=st.dishes||{};(st.dishes[r]=st.dishes[r]||[]).push(n);if(neu)st.know+=2;st.prov={n:x.n,b:bon,u:st.lvl+1};save();hud();tune([523,659,784,1046,1318]);
+  ck.res=`${['','Gut gemacht.','Sehr lecker!','Meisterhaft gekocht!'][n]} +${pts} Punkte${neu?', neu im Rezeptbuch: +2 Wissen':''}. Ein Glas davon kommt in dein Lager, du kannst es am <b>Markt</b> verkaufen.<br><b>Gestärkt:</b> Bis zum Ende des nächsten Waldstücks bringt jeder essbare Fund +${bon} ${bon>1?'Punkte':'Punkt'} mehr.`;
   ck.hut=`Mmh, <b>${x.n}</b>, ${['','gut','sehr lecker','meisterhaft'][n]} gekocht! Damit bist du gestärkt für den Wald.`};
 const closeCook=()=>{cancelAnimationFrame(ckRaf);const m=ck&&ck.hut;$('cookP').style.display='none';ck=null;renderHut(m)};
 $('cookC').addEventListener('click',e=>{if(!ck)return;const ig=e.target.closest('[data-ing]');
@@ -961,22 +1009,33 @@ const closeQuiz=()=>{$('quizP').style.display='none';if(bAudio){bAudio.pause();b
 $('quizC').addEventListener('click',e=>{const a=e.target.closest('[data-ans]');if(a&&!qz.res){answer(a.dataset.ans);return}
   const c=e.target.closest('[data-q]');if(!c)return;const w=c.dataset.q;
   if(w==='play')playBird(qz.k);else if(w==='look'){qz.seen=true;renderQuiz()}else if(w==='close')closeQuiz()});
-const openHut=()=>{lastRes=check();if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
-const nextArea=()=>{const before=sea();st.lvl++;genMap();drawMap();tune([523,659,784]);
+const openHut=()=>{lastRes=check();htab='korb';if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
+const newDem=()=>{st.dem={};[...Object.keys(REC),...Object.keys(SP)].forEach(k=>{st.dem[k]=+(0.8+R()*.55).toFixed(2)})};
+const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune([523,659,784]);
+  let gard='';if(own('garten')){const g=growingH(sea()).filter(k=>!SP[k].prot);if(g.length){const k=rnd(g);st.vorrat[k]=(st.vorrat[k]||0)+1;gard=` Im Kräutergarten ist <b>${SP[k].n}</b> gewachsen.`}}
   const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');
   const gift=st.gift?` Das Eichhörnchen bringt dir einen <b>${SP[st.gift].n}</b> für den Korb.`:'';hud();
-  say((before!==se?`Die Jahreszeit wechselt: Es ist jetzt <b>${SE[se].n}</b>. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
+  say(gard+(before!==se?`Die Jahreszeit wechselt: Es ist jetzt <b>${SE[se].n}</b>. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
 $('hutC').addEventListener('click',e=>{
   if(e.target.id==='hutClose'){$('hutP').style.display='none';drawMap();return}
   if(e.target.id==='nextBtn'){$('hutP').style.display='none';nextArea();return}
+  const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;renderHut();return}
   const ck=e.target.closest('[data-cook]');if(ck){openCook(ck.dataset.cook);return}
+  const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let pr;
+    if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;pr=priceOf(k,1);D.sort((a,b)=>a-b).pop()}else{if(!(st.vorrat[k]>0))return;pr=priceOf(k,0);st.vorrat[k]--}
+    st.taler=(st.taler||0)+pr;save();tune([880,1100]);renderHut(`Verkauft: <b>${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
+  const by=e.target.closest('[data-buy]');if(by){const k=by.dataset.buy;
+    if(k==='spende'){if((st.taler||0)<SPENDE.c)return;st.taler-=SPENDE.c;st.score+=SPENDE.p;save();hud();tune([660,880,1100]);renderHut(`Danke für deine Spende! Dein Ruf wächst: <b>+${SPENDE.p} Punkte</b>.`);return}
+    const x=SHOP[k];if(own(k)||(st.taler||0)<x.c)return;st.taler-=x.c;st.own=st.own||{};st.own[k]=1;save();hud();tune([660,880,1100,1320]);renderHut(`Gekauft: <b>${x.n}</b>. ${x.t}`);cele(S.lady,x.n,'Neue Ausrüstung',x.t);return}
+  const cl=e.target.closest('[data-clearn]');if(cl){const i=+cl.dataset.clearn,g=CSTAGES[i];if((st.cstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.cstage=i+1;save();hud();tune([660,880,1100,1320]);
+    renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.topf,g.n,`Kochkunst ${i+1} von ${CSTAGES.length} gelernt`,g.t);return}
   const lu=e.target.closest('[data-lure]');if(lu){const a=lu.dataset.lure,f=LURE[a];if((st.vorrat[f]||0)<1)return;st.vorrat[f]--;st.lure=[...(st.lure||[]),a];save();tune([660,880]);
     renderHut(`Du legst ${SP[f].n} aus. Im nächsten Waldstück wartet bestimmt ein <b>${SURP[a].n}</b> auf dich!`);return}
   const hl=e.target.closest('[data-hlearn]');if(hl){const i=+hl.dataset.hlearn,g=HSTAGES[i];if((st.hstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.hstage=i+1;save();hud();tune([660,880,1100,1320]);
-    renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${i<2?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.waldm,g.n,`Kräuterkunde ${i+1} von ${HSTAGES.length} gelernt`,g.t+(i<2?' Das gilt ab dem nächsten Waldstück.':''));return}
+    renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${i<2||i===5?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.waldm,g.n,`Kräuterwissen ${i+1} von ${HSTAGES.length} gelernt`,g.t+(i<2||i===5?' Das gilt ab dem nächsten Waldstück.':''));return}
   const b=e.target.closest('[data-learn]');if(!b)return;const i=+b.dataset.learn,g=STAGES[i];
   if(st.stage!==i||st.know<g.c)return;st.know-=g.c;st.stage=i+1;save();hud();tune([660,880,1100,1320]);
-  renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${i===0||i===2||i===4?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.lady,g.n,`Wissensstufe ${i+1} von ${STAGES.length} gelernt`,g.t+(i===0||i===2||i===4?' Das gilt ab dem nächsten Waldstück.':''))});
+  renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${[0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.lady,g.n,`Wissensstufe ${i+1} von ${STAGES.length} gelernt`,g.t+([0,2,4,6,8].includes(i)?' Das gilt ab dem nächsten Waldstück.':''))});
 
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
@@ -994,23 +1053,26 @@ const renderBook=()=>{['P','K','B','V','T','R','F'].forEach(x=>$('tab'+x).setAtt
     HSTAGES.forEach((g,i)=>{if((st.hstage||0)>i)L.push({img:S.waldm,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     Object.keys(SK).forEach(k=>{const f=fl(k);for(let j=0;j<f;j++)L.push({img:S[k],n:SK[k][j].n,t:SK[k][j].t,from:`Von ${SURP[k].n} · ${j?'beste Freunde':'Freunde'} <span class="stars">${star(j+1)}</span>`})});
     if(Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length>=FERN)L.push({img:S.eule,n:'Fernglas',t:'Auf der Karte siehst du Pfoten, wo sich Tiere verstecken.',from:`Für ${FERN} erkannte Vögel`});
+    CSTAGES.forEach((g,i)=>{if((st.cstage||0)>i)L.push({img:S.topf,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
+    Object.entries(SHOP).forEach(([k,x])=>{if(own(k))L.push({img:S.lady,n:x.n,t:x.t,from:'Gekauft am Markt'})});
+    L.unshift({img:S.me,n:'Titel: '+TITLES[tIdx()].n,t:`Am Markt sind deine Waren ${Math.round((TITLES[tIdx()].m-1)*100)} % mehr wert.`,from:`Dein Ruf: ${st.score} Punkte`});
     if(natOn())L.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`${st.nat} geschützte Funde stehen gelassen`});
     if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
-    const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-st.book[k];return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`Noch ${need}× ${SURP[k].n} treffen`,soon:1}});
+    const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-((st.fp||{})[k]||0);return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`${SURP[k].n}: noch ${need} Freundschaftspunkte`,soon:1}});
     if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
     $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei der Pilzberatung dazu und freunde dich mit den Tieren im Wald an.';
     $('bookGrid').innerHTML=L.map(o=>`<div class="fa">${o.img}<b>${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')+soon.map(o=>`<div class="fa soon">${o.img}<b>Bald: ${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('');return}
   if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
-    $('bookTxt').textContent=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
+    $('bookTxt').innerHTML=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung unter „Küche“. Wie es in echt geht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.`;
+    $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${(x.lv||0)>(st.cstage||0)?`Ab ${CSTAGES[x.lv-1].n} · `:''}${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
   if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>tab==='K'?SP[k].h:!SP[k].h),f=ks.filter(k=>st.species[k]).length;
     $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt die Beraterin ein, wenn sie deinen Korb prüft.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
       return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}</i></div>`}).join('')}
   else{const ks=Object.keys(SURP),f=ks.filter(k=>st.book[k]).length;
-    $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Triffst du ein Tier öfter, wird es dein Freund und hilft dir beim Sammeln.`;
+    $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
     $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
-      return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c?`<i>${c}× gefunden${SK[k]?` <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]}× gefunden: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
+      return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c?`<i>${c}× getroffen${SK[k]?` · Freundschaft ${(st.fp||{})[k]||0} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]} Freundschaftspunkten: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
 $('bookBtn').addEventListener('click',()=>{renderBook();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})});
 $('tabP').addEventListener('click',()=>{tab='P';renderBook()});
 $('tabT').addEventListener('click',()=>{tab='T';renderBook()});
@@ -1065,7 +1127,10 @@ const boot=d=>{st=d&&d.v===3&&d.map?d:null;
   if(!st){try{const o=JSON.parse(localStorage.getItem('pilzkorb-wald'));
     if(o&&o.v===3&&o.map)st=o;else if(o){st=Object.assign(fresh(),{lvl:o.lvl||0,score:o.score||0,book:o.book||{},species:o.species||{},know:o.know||0,stage:o.stage||0,basket:o.basket||[]});genMap()}}catch(e){}}
   if(!st){st=fresh();genMap()}
-  st.trees=st.trees||{};st.birds=st.birds||{};st.hstage=st.hstage||0;st.vorrat=st.vorrat||{};st.cooked=st.cooked||{};st.lure=st.lure||[];
+  st.trees=st.trees||{};st.birds=st.birds||{};st.hstage=st.hstage||0;st.taler=st.taler||0;st.own=st.own||{};st.dishes=st.dishes||{};
+  if(!st.fp){st.fp={};Object.keys(st.book||{}).forEach(k=>{const c=st.book[k];st.fp[k]=c>=5?FR[1]:c>=2?FR[0]:c})}
+  if(st.cstage==null){st.cstage=0;Object.keys(st.cooked||{}).forEach(r=>{if(REC[r])st.cstage=Math.max(st.cstage,REC[r].lv||0)})}
+  if(!st.dem)newDem();st.vorrat=st.vorrat||{};st.cooked=st.cooked||{};st.lure=st.lure||[];
   if(!st.map||st.map.fix!==2)genMap();
   drawMap();ro.observe($('stage'));
   say(`${where()} Das ist deine Waldkarte. Du kannst sie mit dem Finger verschieben. Tipp eine Fundstelle an, um dort zu suchen. Deine Funde bringst du zur <b>Pilzberatung</b> oben links.`)};
