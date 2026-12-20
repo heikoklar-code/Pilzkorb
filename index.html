@@ -102,6 +102,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #start{position:fixed;inset:0;z-index:6000;display:grid;place-items:center;background:rgba(20,32,12,.82);color:var(--cream);text-align:center;padding:16px}
 #start.off{display:none}#start h2{margin:0 0 6px;color:var(--gold);font:800 clamp(28px,7vw,44px)/1 Grandstander,sans-serif}#start p{margin:0 0 14px;max-width:460px}
 #start .go{font-size:22px;min-height:54px;padding:0 34px}#start a{color:var(--gold);display:inline-block;margin-top:12px}
+#start:not(.off)~#turn{display:none!important}#start .go.alt{font-size:18px;min-height:46px;margin-top:12px}
 .stImg{display:flex;justify-content:center;align-items:flex-end;margin-bottom:6px}.stImg img{height:min(26vh,150px);width:auto}.stImg img+img{height:min(20vh,115px);margin-left:-10px}
 #turn{position:fixed;inset:0;z-index:5000;display:none;place-items:center;background:#1f3316;color:var(--cream);text-align:center;padding:24px}
 #turn svg{width:110px;height:110px;margin:0 auto 12px;display:block;animation:tilt 2.4s ease-in-out infinite}
@@ -839,9 +840,14 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(APP)$('startTxt').textContent='Willkommen zurück im Wald!';
-else if(fsOk)$('startTxt').innerHTML='Tipp auf Spielen. Das Spiel startet im Vollbild und im Querformat.'+(OWN?'<br><small>Tipp: Über das Browser-Menü <b>„Zum Startbildschirm hinzufügen“</b> wird der Pilzkorb zur App und startet immer im Vollbild.</small>':'');
+else if(fsOk)$('startTxt').innerHTML='Tipp auf Spielen. Das Spiel startet im Vollbild und im Querformat.'+(OWN&&/iPhone|iPad/.test(navigator.userAgent)?'<br><small>Tipp: Tippe auf <b>Teilen</b> und dann auf <b>„Zum Home-Bildschirm“</b>. Dann wird der Pilzkorb zur App.</small>':'');
 else{$('startTxt').innerHTML='Hier ist Vollbild leider gesperrt. Du kannst trotzdem spielen, oder den Pilzkorb im Handy-Browser öffnen.';
   $('startAlt').innerHTML=`<a href="${LINK}" target="_blank" rel="noopener">Im Handy-Browser öffnen</a>`}
+// Knopf "Als App installieren" (Chrome/Android)
+let instEv=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;if(APP)return;$('startAlt').innerHTML='<button class="go alt" id="instBtn" type="button">Als App installieren</button><small style="display:block;margin-top:6px">Dann startet der Pilzkorb immer im Vollbild und im Querformat.</small>'});
+addEventListener('appinstalled',()=>{instEv=null;$('startAlt').innerHTML='<small>Installiert! Starte den Pilzkorb ab jetzt über das Pilz-Symbol auf deinem Startbildschirm.</small>'});
+$('startAlt').addEventListener('click',async e=>{if(e.target.id!=='instBtn'||!instEv)return;instEv.prompt();const r=await instEv.userChoice;instEv=null;if(r.outcome!=='accepted')$('startAlt').innerHTML=''});
 $('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');
   if(fsOk){try{await (fsEl.requestFullscreen?fsEl.requestFullscreen({navigationUI:'hide'}):fsEl.webkitRequestFullscreen());try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){}}});
 $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
