@@ -612,7 +612,7 @@ $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;c
   if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
-const SCN={2:'fruehling'};
+const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
 const PPOS={bach:{3:[[9,86],[24,76],[36,92]],4:[[8,88],[22,76],[36,92],[12,66]],5:[[7,90],[20,76],[34,92],[11,64],[44,82]]}};
 const photo=(t,se)=>SCN[se]?`img/${SCN[se]}/${t}.jpg`:t==='lichtung'&&se!==1?'img/lichtung.jpg':null;
 const sceneSvg=t=>{const a=area(),se=sea(),win=se===1;let g=SE[se].g||a.g;const sky=SE[se].sky&&!a.eve?SE[se].sky:a.sky;
