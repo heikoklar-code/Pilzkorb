@@ -128,6 +128,14 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #start .go{font-size:22px;min-height:54px;padding:0 34px}#start a{color:var(--gold);display:inline-block;margin-top:12px}
 #start:not(.off)~#turn{display:none!important}#start .go.alt{font-size:18px;min-height:46px;margin-top:12px}
 #book .sm{background:#fff!important}.docLink{display:block!important;margin-top:12px;font-weight:800}.docBtn{display:inline-flex;align-items:center;color:#7a3b12!important;border-color:#c8642a!important;margin-left:8px;text-decoration:none}
+#instP{z-index:6500}#instC{width:min(100%,780px)}#instC h2{margin:0 0 4px}.instLead{margin:0 0 8px}
+.instCols{display:grid;grid-template-columns:1fr 1fr;gap:10px}.instCol{background:#fff;border-radius:14px;padding:8px 12px;border:2px solid #efe3c8}.instCol.me{border-color:#6aa84f;box-shadow:0 0 0 3px #d8ecc8}
+.instCol h3{margin:0 0 4px;font:800 17px Grandstander,sans-serif;color:#3f7a2a}.instCol ol{margin:0;padding-left:20px}.instCol li{margin:3px 0}
+.instEnd{display:flex;align-items:center;gap:10px;margin:10px 0 0;font-weight:600}.instEnd img{width:40px;height:40px;border-radius:10px;flex:none}
+.stRow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}#start .stRow .go{font-size:17px;min-height:44px;padding:0 18px;text-decoration:none;display:inline-flex;align-items:center;color:#7a3b12}
+@media (orientation:landscape) and (max-height:600px){#instC{padding:12px 16px}#instC h2{font-size:21px}.instLead{font-size:14px;margin-bottom:6px}.instCol{font-size:14px;padding:6px 10px}.instCol li{margin:1px 0}.instEnd{margin-top:6px;font-size:14px}.instEnd img{width:30px;height:30px}#instC .acts{margin-top:8px}.stImg img{height:min(19vh,100px)}.stImg img+img{height:min(15vh,78px)}#start h2{font-size:30px;margin:0 0 4px}#start p{margin:0 0 8px;font-size:15px}#start #startBtn{min-height:44px;font-size:20px}.stRow{margin-top:8px}#start .stRow .go{min-height:38px;font-size:15px}}
+@media (orientation:portrait){.instCols{grid-template-columns:1fr}.instCols:not(.both) .instCol:not(.me){display:none}#instC{padding:14px}.instLead{font-size:15px}}
+.instSw{display:none;background:none;border:0;color:#c8642a;font:800 14px Grandstander,sans-serif;text-decoration:underline;padding:4px 0;cursor:pointer}@media (orientation:portrait){.instSw{display:inline}}
 .stImg{display:flex;justify-content:center;align-items:flex-end;margin-bottom:6px}.stImg img{height:min(26vh,150px);width:auto}.stImg img+img{height:min(20vh,115px);margin-left:-10px}
 #turn{position:fixed;inset:0;z-index:5000;display:none;place-items:center;background:#1f3316;color:var(--cream);text-align:center;padding:24px}
 #turn svg{width:110px;height:110px;margin:0 auto 12px;display:block;animation:tilt 2.4s ease-in-out infinite}
@@ -142,7 +150,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div class="hud"><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
 <div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">Fundbuch</button><button class="sm" id="snd" type="button">Ton an</button></div>
 </header>
-<div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Pilzkorb</h2><p id="startTxt">Ein ruhiges Sammelspiel im Wald.</p><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><a class="docLink" href="anleitung.pdf" target="_blank" rel="noopener">📖 Spielanleitung lesen</a></div></div>
+<div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Pilzkorb</h2><p id="startTxt">Ein ruhiges Sammelspiel im Wald.</p><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><div class="stRow"><button class="go alt" id="howBtn" type="button">📲 Als App installieren</button><a class="go alt" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a></div></div></div>
 <div id="turn"><div><svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="none" stroke="#f2b632" stroke-width="6"/><circle cx="50" cy="80" r="4" fill="#f2b632"/></svg><h2 style="margin:0 0 8px;color:var(--gold);font:800 26px Grandstander,sans-serif">Bitte Handy drehen</h2><p style="margin:0 0 16px">Der Pilzkorb wird im Querformat gespielt.<br>Dreh dein Handy einfach zur Seite.</p><button class="sm" id="turnOk" type="button">Trotzdem hochkant spielen</button></div></div>
 <div id="stage">
 <div id="mapBg"></div><svg id="map" role="img" aria-label="Waldkarte"></svg>
@@ -159,6 +167,23 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
 <div class="panel" id="cookP"><div class="card" id="cookC"></div></div>
+<div class="panel" id="instP"><div class="card" id="instC"><h2>📲 So wird der Pilzkorb zur App</h2>
+<p class="instLead">Einmal einrichten, dann startet das Spiel immer <b>im Vollbild und im Querformat</b>, ohne Browserleiste.</p>
+<div class="instCols">
+<div class="instCol" id="instA"><h3>Android-Handy (Chrome)</h3><ol>
+<li>Den Pilzkorb in <b>Chrome</b> öffnen</li>
+<li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen</li>
+<li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen</li>
+<li>Mit <b>„Installieren“</b> bestätigen</li></ol></div>
+<div class="instCol" id="instI"><h3>iPhone / iPad (Safari)</h3><ol>
+<li>Den Pilzkorb in <b>Safari</b> öffnen</li>
+<li>Unten auf <b>Teilen</b> tippen (Viereck mit Pfeil ⬆)</li>
+<li><b>„Zum Home-Bildschirm“</b> wählen</li>
+<li>Oben rechts auf <b>„Hinzufügen“</b> tippen</li></ol></div>
+</div>
+<button class="instSw" id="instSw" type="button">Anderes Handy? Alle Schritte zeigen</button><p class="instEnd"><img src="icon-192.png" alt=""><span>Danach den Pilzkorb immer über das <b>Pilz-Symbol</b> auf deinem Startbildschirm starten.</span></p>
+<div class="acts" id="instActs"><button class="go" id="instClose" type="button">Verstanden</button></div>
+</div></div>
 <div class="panel" id="celeP"><div class="card" id="celeC"></div></div>
 <div class="panel" id="hutP"><div class="card" id="hutC"></div></div>
 </div>
@@ -917,19 +942,26 @@ const fsUpd=()=>{$('fsBtn').textContent=document.fullscreenElement||document.web
 document.addEventListener('fullscreenchange',fsUpd);document.addEventListener('webkitfullscreenchange',fsUpd);
 const fsOk=!!((document.fullscreenEnabled||document.webkitFullscreenEnabled)&&(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen));
 if(!fsOk)$('fsBtn').style.display='none';
-const LINK='https://heikoklar-code.github.io/Pilzkorb/';
+const LINK='https://heikoklar-code.github.io/Pilzkorb/',PAGE=LINK;
 const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches;
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(APP)$('startTxt').textContent='Willkommen zurück im Wald!';
-else if(fsOk)$('startTxt').innerHTML='Tipp auf Spielen. Das Spiel startet im Vollbild und im Querformat.'+(OWN&&/iPhone|iPad/.test(navigator.userAgent)?'<br><small>Tipp: Tippe auf <b>Teilen</b> und dann auf <b>„Zum Home-Bildschirm“</b>. Dann wird der Pilzkorb zur App.</small>':'');
+else if(fsOk)$('startTxt').innerHTML='Tipp auf Spielen. Das Spiel startet im Vollbild und im Querformat.';
 else{$('startTxt').innerHTML='Hier ist Vollbild leider gesperrt. Du kannst trotzdem spielen, oder den Pilzkorb im Handy-Browser öffnen.';
   $('startAlt').innerHTML=`<a href="${LINK}" target="_blank" rel="noopener">Im Handy-Browser öffnen</a>`}
 // Knopf "Als App installieren" (Chrome/Android)
 let instEv=null;
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;if(APP)return;$('startAlt').innerHTML='<button class="go alt" id="instBtn" type="button">Als App installieren</button><small style="display:block;margin-top:6px">Dann startet der Pilzkorb immer im Vollbild und im Querformat.</small>'});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e});
+if(APP)$('howBtn').style.display='none';
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+$((IOS?'instI':'instA')).classList.add('me');
+if(!OWN)$('instActs').insertAdjacentHTML('afterbegin',`<a class="go alt" href="${PAGE}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Im Handy-Browser öffnen</a>`);
+$('howBtn').addEventListener('click',async()=>{if(instEv){instEv.prompt();const r=await instEv.userChoice;instEv=null;if(r.outcome==='accepted')return}$('instP').style.display='grid'});
+$('instClose').addEventListener('click',()=>{$('instP').style.display='none'});
+$('instSw').addEventListener('click',()=>{document.querySelector('.instCols').classList.add('both');$('instSw').style.display='none'});
 addEventListener('appinstalled',()=>{instEv=null;$('startAlt').innerHTML='<small>Installiert! Starte den Pilzkorb ab jetzt über das Pilz-Symbol auf deinem Startbildschirm.</small>'});
-$('startAlt').addEventListener('click',async e=>{if(e.target.id!=='instBtn'||!instEv)return;instEv.prompt();const r=await instEv.userChoice;instEv=null;if(r.outcome!=='accepted')$('startAlt').innerHTML=''});
+
 $('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');
   if(fsOk){try{await (fsEl.requestFullscreen?fsEl.requestFullscreen({navigationUI:'hide'}):fsEl.webkitRequestFullscreen());try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){}}});
 $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
