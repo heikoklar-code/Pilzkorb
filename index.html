@@ -98,6 +98,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .lock{color:#9a8a78;flex:none;font-size:15px}
 .qimg{width:150px;height:150px;margin:6px auto 10px;display:block}.qimg svg{width:100%;height:100%}.qimg.dark svg{filter:brightness(0);opacity:.25}.qwrap{display:flex;flex-direction:column}.qside{flex:1;min-width:0}
 @media (orientation:landscape) and (max-height:600px){#quizC{width:min(100%,780px);padding:12px 16px}.qwrap{flex-direction:row;align-items:center;gap:16px}.qwrap .qimg{width:min(42vh,160px);height:min(42vh,160px);margin:0;flex:none}#quizC h2{font-size:22px;margin:0 0 6px}#quizC .bubble{margin:0 0 8px;padding:8px 12px}#quizC .acts{margin-top:6px}#quizC .qans{margin:0 0 6px;gap:6px}#quizC .qans .go{min-height:40px;font-size:16px}#quizC small{display:block;margin-top:4px}}
+.wiss{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.35;text-align:left}.wiss li{margin:2px 0}
 .qans{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 @media(max-height:600px) and (orientation:landscape){header{position:fixed;top:0;left:0;right:0;z-index:950;background:none;padding:6px 8px;flex-wrap:nowrap;pointer-events:none}h1{display:none}.hud{font-size:13px;gap:2px 10px;flex-wrap:nowrap;white-space:nowrap;background:rgba(31,51,22,.78);border-radius:14px;padding:3px 10px;pointer-events:auto}.btns{gap:6px}.sm{min-height:30px;font-size:13px;padding:0 10px;background:rgba(31,51,22,.78);pointer-events:auto}#sceneTitle{top:44px}#msg{font-size:13px;padding:4px 10px;top:auto;bottom:8px;left:auto;right:8px;transform:none;width:min(60%,480px)}#sceneTitle{font-size:13px}#back{top:44px;bottom:auto;left:auto;right:8px;transform:none;min-height:34px;font-size:14px}.card{padding:12px}}
@@ -356,18 +357,18 @@ const BAUM={
 const TP={stein:['buche','fichte','eiche','kiefer'],pfiff:['fichte','buche','eiche'],maron:['fichte','kiefer'],rotkappe:['birke'],birken:['birke'],semmel:['fichte','buche'],taeub:['buche','fichte','birke'],hexen:['fichte','buche'],trueffel:['buche','eiche','hainbuche','linde'],glucke:['kiefer'],parasol:['eiche'],samt:['buche','esche'],auster:['buche']};
 // Vögel: s=Jahreszeiten, f=Wissen
 const BV={
- kuckuck:{n:'Kuckuck',s:[2,3],f:'Der Kuckuck ruft seinen eigenen Namen. Er legt seine Eier in die Nester anderer Vögel.'},
- buchfink:{n:'Buchfink',s:[2,3,0],f:'Der Buchfinkenschlag ist eine abfallende Strophe mit einem Schnörkel am Ende.'},
- kohlmeise:{n:'Kohlmeise',s:[0,1,2,3],f:'Die Kohlmeise ruft „zi-zi-bä“. Auf ihrer gelben Brust trägt sie einen schwarzen Streifen.'},
- zilpzalp:{n:'Zilpzalp',s:[2,3,0],f:'Der Zilpzalp singt seinen Namen: „zilp zalp zilp zalp“.'},
- amsel:{n:'Amsel',s:[2,3],f:'Die Amsel singt flötend und melodisch, am liebsten in der Dämmerung.'},
- rotkehlchen:{n:'Rotkehlchen',s:[0,1,2,3],f:'Das Rotkehlchen singt perlend und etwas wehmütig, sogar im Winter.'},
- zaunkoenig:{n:'Zaunkönig',s:[0,1,2,3],f:'Der Zaunkönig ist winzig, aber einer der lautesten Sänger mit einem schmetternden Triller.'},
- ringeltaube:{n:'Ringeltaube',s:[2,3,0],f:'Die Ringeltaube gurrt dunkel „gruu-gru gru“. Sie hat einen weißen Fleck am Hals.'},
- eichelhaeher:{n:'Eichelhäher',s:[0,1,2,3],f:'Der Eichelhäher rätscht laut und warnt so den ganzen Wald. Er versteckt Eicheln als Vorrat.'},
- schwarzspecht:{n:'Schwarzspecht',s:[0,1,2,3],f:'Der Schwarzspecht ist unser größter Specht. Er ruft „krrü krrü“ und trägt eine rote Kappe.'},
- waldkauz:{n:'Waldkauz',s:[0,1,2,3],img:'eule',f:'Der Waldkauz ruft nachts „huu … hu-huhuu“.'},
- buntspecht:{n:'Buntspecht',s:[0,1,2,3],img:'specht',f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.'}
+ kuckuck:{n:'Kuckuck',s:[2,3],f:'Der Kuckuck ruft seinen eigenen Namen. Er legt seine Eier in die Nester anderer Vögel.',w:['Etwa 33 cm groß, so groß wie eine Taube.', 'Frisst haarige Raupen, die andere Vögel verschmähen.', 'Zugvogel: Den Winter verbringt er in Afrika.']},
+ buchfink:{n:'Buchfink',s:[2,3,0],f:'Der Buchfinkenschlag ist eine abfallende Strophe mit einem Schnörkel am Ende.',w:['Etwa 15 cm groß. Das Männchen hat eine rosa-rote Brust und einen blaugrauen Kopf.', 'Frisst Samen und Bucheckern, im Sommer auch Insekten.', 'Einer der häufigsten Vögel in Deutschland. Seinen Namen hat er von den Bucheckern.']},
+ kohlmeise:{n:'Kohlmeise',s:[0,1,2,3],f:'Die Kohlmeise ruft „zi-zi-bä“. Auf ihrer gelben Brust trägt sie einen schwarzen Streifen.',w:['Etwa 14 cm groß, unsere größte Meise.', 'Frisst Raupen und Insekten, im Winter gern Samen und Meisenknödel.', 'Brütet in Baumhöhlen und zieht gern in Nistkästen ein.']},
+ zilpzalp:{n:'Zilpzalp',s:[2,3,0],f:'Der Zilpzalp singt seinen Namen: „zilp zalp zilp zalp“.',w:['Nur etwa 11 cm groß und so leicht wie zwei Stück Würfelzucker.', 'Frisst winzige Insekten und Spinnen.', 'Er baut ein kugeliges Nest mit Seiteneingang, dicht am Boden.']},
+ amsel:{n:'Amsel',s:[2,3],f:'Die Amsel singt flötend und melodisch, am liebsten in der Dämmerung.',w:['Etwa 25 cm groß. Das Männchen ist schwarz mit gelbem Schnabel, das Weibchen braun.', 'Frisst Regenwürmer, Schnecken und Beeren.', 'Früher lebte sie nur im Wald, heute singt sie auch mitten in der Stadt.']},
+ rotkehlchen:{n:'Rotkehlchen',s:[0,1,2,3],f:'Das Rotkehlchen singt perlend und etwas wehmütig, sogar im Winter.',w:['Etwa 14 cm groß, mit orangeroter Kehle und Brust.', 'Frisst Insekten, Würmer und im Winter Beeren.', 'Es folgt gern Menschen beim Umgraben, um Würmer zu erwischen.']},
+ zaunkoenig:{n:'Zaunkönig',s:[0,1,2,3],f:'Der Zaunkönig ist winzig, aber einer der lautesten Sänger mit einem schmetternden Triller.',w:['Nur etwa 10 cm groß, mit steil nach oben gestelltem Schwanz.', 'Frisst winzige Insekten und Spinnen.', 'Das Männchen baut mehrere Kugelnester, und das Weibchen sucht sich eins aus.']},
+ ringeltaube:{n:'Ringeltaube',s:[2,3,0],f:'Die Ringeltaube gurrt dunkel „gruu-gru gru“. Sie hat einen weißen Fleck am Hals.',w:['Etwa 40 cm groß, unsere größte Taube.', 'Frisst Samen, Knospen, Eicheln und Bucheckern.', 'Im Flug sieht man einen weißen Streifen auf jedem Flügel.']},
+ eichelhaeher:{n:'Eichelhäher',s:[0,1,2,3],f:'Der Eichelhäher rätscht laut und warnt so den ganzen Wald. Er versteckt Eicheln als Vorrat.',w:['Etwa 34 cm groß, mit leuchtend blau gestreiften Flügelfedern.', 'Frisst Eicheln, Bucheckern, Nüsse und Insekten.', 'Er versteckt im Herbst Tausende Eicheln. Die vergessenen wachsen zu neuen Eichen heran.']},
+ schwarzspecht:{n:'Schwarzspecht',s:[0,1,2,3],f:'Der Schwarzspecht ist unser größter Specht. Er ruft „krrü krrü“ und trägt eine rote Kappe.',w:['Etwa 45 cm groß, ganz schwarz mit roter Kappe.', 'Frisst vor allem Ameisen und Käferlarven aus dem Holz.', 'Seine großen Baumhöhlen ziehen später Eulen, Tauben und Fledermäuse ein.']},
+ waldkauz:{n:'Waldkauz',s:[0,1,2,3],img:'eule',f:'Der Waldkauz ruft nachts „huu … hu-huhuu“.',w:['Etwa 40 cm groß, mit großem rundem Kopf und dunklen Augen.', 'Frisst vor allem Mäuse, die er nachts fängt.', 'Dank weicher Federn fliegt er fast lautlos. Den Kopf kann er weit nach hinten drehen.']},
+ buntspecht:{n:'Buntspecht',s:[0,1,2,3],img:'specht',f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.',w:['Etwa 23 cm groß, schwarz-weiß mit roten Federn unter dem Schwanz.', 'Frisst Insekten aus dem Holz, im Winter Samen aus Zapfen.', 'Er klemmt Zapfen in Spalten und hackt sie dort auf. So eine Stelle heißt Spechtschmiede.']}
 };
 const bImg=k=>S[BV[k].img||'v_'+k];
 const FERN=5;
@@ -760,9 +761,10 @@ const playBird=k=>{try{ac=ac||new AudioContext();ac.resume&&ac.resume()}catch(e)
 const opts=(k,all)=>shuffle([k,...shuffle(all.filter(x=>x!==k)).slice(0,2)]);
 const openBird=i=>{const b=st.map.birds[i];if(!b||b.done)return;qz={t:'bird',i,k:b.k,seen:false,res:null,o:opts(b.k,Object.keys(BV))};renderQuiz();$('quizP').style.display='grid';playBird(b.k)};
 const openLeaf=k=>{qz={t:'leaf',k,res:null,o:opts(k,Object.keys(BAUM))};renderQuiz();$('quizP').style.display='grid'};
+const wList=w=>w?`<ul class="wiss">${w.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
 const renderQuiz=()=>{const q=qz,bird=q.t==='bird',nm=bird?BV:BAUM,img=bird?bImg(q.k):S['b_'+q.k],show=!bird||q.seen||q.res;
-  let h=`<h2>${bird?'Wer singt da?':`Von welchem Baum ist ${/fichte|kiefer|laerche|tanne/.test(q.k)?'dieser Zweig':'dieses Blatt'}?`}</h2><div class="qimg">${show?img:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#e8dcc0"/><text x="40" y="55" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="44" fill="#7a3b12">?</text></svg>'}</div><div class="qside">`;
-  if(q.res)h+=`<div class="bubble">${q.res}</div><div class="acts"><button class="go" type="button" data-q="close">Weiter</button></div>`;
+  let h=`<h2>${bird?(q.res?BV[q.k].n:'Wer singt da?'):`Von welchem Baum ist ${/fichte|kiefer|laerche|tanne/.test(q.k)?'dieser Zweig':'dieses Blatt'}?`}</h2><div class="qimg">${show?img:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#e8dcc0"/><text x="40" y="55" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="44" fill="#7a3b12">?</text></svg>'}</div><div class="qside">`;
+  if(q.res)h+=`<div class="bubble">${q.res}${bird?wList(BV[q.k].w):''}</div><div class="acts"><button class="go" type="button" data-q="close">Weiter</button></div>`;
   else{h+=`<div class="qans">${q.o.map(k=>`<button class="go alt" type="button" data-ans="${k}">${nm[k].n}</button>`).join('')}</div>`;
     if(bird)h+=`<div class="acts"><button class="go" type="button" data-q="play">Nochmal hören</button>${q.seen?'':'<button class="go alt" type="button" data-q="look">Vogel ansehen (weniger Punkte)</button>'}</div><small>Hör genau hin: Jeder Vogel hat seine eigene Melodie.</small>`}
   $('quizC').innerHTML=h.replace('<div class="qimg">','<div class="qwrap"><div class="qimg">')+'</div></div>'};
@@ -809,7 +811,7 @@ const renderBook=()=>{['P','K','B','V','T','R'].forEach(x=>$('tab'+x).setAttribu
   if(tab==='V'){const ks=Object.keys(BV),f=ks.filter(k=>st.birds[k]).length;
     $('bookTxt').textContent=`Dein Vogelbuch: ${f} von ${ks.length} Vögeln erkannt. Tipp auf der Karte auf die Noten, wenn ein Vogel singt.${f>=FERN?' Du hast ein Fernglas!':` Ab ${FERN} Vögeln bekommst du ein Fernglas.`}`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BV[k],ok=st.birds[k];
-      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+'<br>':''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button>`:''}</i></div>`}).join('');return}
+      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button>`:''}</i></div>`}).join('');return}
   if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
     $('bookTxt').textContent=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird in der Pilzberatung.`;
     $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht`:''}</i></div>`}).join('');return}
