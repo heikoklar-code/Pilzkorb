@@ -45,11 +45,11 @@ h1{margin:0;font:800 clamp(24px,5vw,32px)/1.05 Grandstander,sans-serif;color:var
 .spot svg{width:100%;height:100%;display:block}
 .spot .cv{position:absolute;inset:0;z-index:2;transition:transform .4s,opacity .4s;filter:drop-shadow(0 4px 3px rgba(0,0,0,.3))}
 .spot .it{position:absolute;inset:6%;opacity:0;transform:scale(.4);transform-origin:50% 100%;transition:transform .35s .1s,opacity .3s .1s;filter:drop-shadow(0 4px 3px rgba(0,0,0,.3))}
-.spot.peek .it{opacity:1;transform:translate(34%,10%) scale(.5)}
-.spot.bare .it{opacity:1;transform:scale(.6)}
+.spot.peek .it{opacity:1;transform:translate(12%,-30%) scale(.72)}
+.spot.bare .it{opacity:1;transform:scale(.8)}.spot.big .it{transform:translateY(4%) scale(1.15)}
 .spot.open .cv{transform:translate(60%,20%) rotate(30deg) scale(.55);opacity:0}
 .spot.open .it{opacity:1;transform:scale(1)}
-.spot.bare.open .it{transform:scale(.8)}
+.spot.bare.open .it{transform:scale(.9)}
 .spot.nil.open .it{transform:scale(.55)}
 .spot.taken .it{opacity:0;transform:translateY(-50px) scale(.3)}
 .spot.open{cursor:default;pointer-events:none}
@@ -532,10 +532,11 @@ const genMap=()=>{
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   const PREF={frosch:['bach','farn'],salamander:['bach','farn','moosfels'],hoernchen:['altebuche','kiefer','fichten'],specht:['totholz','altebuche','birken'],dachs:['altebuche','kiefer'],frischling:['altebuche','lichtung'],reh:['lichtung','birken'],eule:['fichten','altebuche'],igel:['altebuche','lichtung','farn']};
   surp.forEach(k=>put(k,PREF[k]||null));
+  const STATT=['stein','parasol','bovist','hexen','rotkappe','birken','maron','champ','taeub','flieg'];
   const peekP=(st.stage>=2?.6:.35)+(fl('eule')?.15:0);
   places.forEach((p,i)=>{const items=shuffle([...fill[i],...Array(cap[i]-fill[i].length).fill('')]);
     p.spots=items.map((it,j)=>{const v=SP[it];let cv=p.cov[j];if(se===1&&(cv==='laub'||cv==='farn'))cv='schnee';
-      const bare=it==='trueffel'?false:v&&v.h?!!v.vis:v&&v.tree?R()<.5:isM(it)?R()<.2:it==='flieg'?R()<.6:false;
+      const bare=it==='trueffel'?false:v&&v.h?!!v.vis:v&&v.tree?R()<.5:isM(it)?R()<(STATT.includes(it)?.35:.2):it==='flieg'?R()<.6:false;
       return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf'))?1:0,open:0,e:rnd(EMPTY),leaf:!it&&R()<.2?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t))||['buche']):null}})});
   const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se))).slice(0,3),birds=[];
   for(const k of bk){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&places.some(o=>dist(o,q)<.11));birds.push({k,x:q.x,y:q.y,done:0})}
@@ -651,7 +652,7 @@ const openScene=i=>{cur=i;const p=st.map.places[i];$('sceneBg').innerHTML=sceneS
   say(left?`<b>${T[p.t].n}.</b> Tipp Laub, Moos und Farn an, um darunter nachzusehen.`:`<b>${T[p.t].n}.</b> Hier hast du schon alles durchsucht.`)};
 const drawSpots=()=>{const p=st.map.places[cur],sc=$('scene'),W=sc.clientWidth,H=sc.clientHeight,z=Math.min(H*.27,W*.27,190),pos=(photo(p.t,sea())&&PPOS[p.t]||POS)[p.spots.length];
   $('sceneSpots').innerHTML=p.spots.map((s,j)=>{const [px,py]=pos[j],zz=z*(.8+(py-70)/60);
-    const cls=['spot',!s.open&&fl('schnecke')>=2&&SP[s.it]&&SP[s.it].twin?'slime':'',s.cv?'':'bare',s.it?'':'nil',s.peek?'peek':'',s.open?'open':'',s.open&&s.it&&!s.stay?'taken':''].join(' ');
+    const cls=['spot',!s.open&&fl('schnecke')>=2&&SP[s.it]&&SP[s.it].twin?'slime':'',s.cv?'':'bare',!s.cv&&!s.open&&['stein','parasol','bovist','hexen','rotkappe','birken','maron','champ','taeub','flieg'].includes(s.it)?'big':'',s.it?'':'nil',s.peek?'peek':'',s.open?'open':'',s.open&&s.it&&!s.stay?'taken':''].join(' ');
     const mk=st.mark&&st.mark[0]===cur&&st.mark[1]===j&&!s.open?`<span class="sf">${S.feather}</span>`:'';
     return `<button class="${cls}" type="button" data-s="${j}" style="left:${px/100*W-zz/2}px;top:${py/100*H-zz*.92}px;width:${zz}px;height:${zz}px;z-index:${py}" aria-label="${s.open?'schon nachgesehen':'Hier nachsehen'}">${mk}${s.cv?`<span class="cv">${S[s.cv]}</span>`:''}<span class="it">${s.it?S[s.it]:(s.leaf?`<span style="display:block;width:100%;height:100%;${sea()===0?'filter:sepia(.7) saturate(2.4) hue-rotate(-25deg)':''}">${S['b_'+s.leaf]}</span>`:S[EIC[s.e]]||'')}</span></button>`}).join('')};
 const closeScene=()=>{$('scene').style.display='none';cur=-1;drawMap();
