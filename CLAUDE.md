@@ -36,7 +36,7 @@
 - Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
 - Opa ist eingebaut (Serie 16, zeigt sich im Haus bei Vorrat und Erzählen). Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
 - Opa hat auch Bienen (so wie der Vater des Nutzers, ein Imker).
-- Nächster Schwerpunkt: zu erforschten Dingen mehr Wissen vermitteln, auf verschiedene Arten und mit allen Sinnen. Entwurf: `quellen/konzept/Wissen_vertiefen.md`. Erst besprechen, dann umsetzen.
+- Nächster Schwerpunkt: Balancing grundlegend umbauen, langsamer und tiefer lernen. Basis-Set 35 POIs (7 Kategorien × 5), 7 Wissensstufen × 3 Fakten, Stufen-Quiz schaltet Erweiterungen frei. Planung: `quellen/konzept/Plan_Wissensstufen.md` (dazu `Wissen_vertiefen.md`). Erst besprechen, dann umsetzen.
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
 - „Dein Wissen teilen“ ist eingebaut (Reiter Erzählen): Text, Diktieren, Sprachaufnahme, Senden über das Teilen-Menü. Alle Spieler dürfen einsenden; jede Einsendung wird vor dem Einbau geprüft. Die Projekt-E-Mail-Adresse steht in der Konstante `TEIL_AN` in `index.html`: deinwissen@smart.ms. Dieselbe Adresse nutzt der Knopf „✉️ Kontakt“ unten im Fundbuch.
 - Vorlesen (🔊) und Schriftgröße (im Fundbuch) sind eingebaut.
