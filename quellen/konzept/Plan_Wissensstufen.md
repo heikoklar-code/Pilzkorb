@@ -2,6 +2,16 @@
 
 Stand: 21.12.2026. Entwurf zum Besprechen. Noch nichts davon ist umgesetzt.
 
+## 0. Entscheidungen des Nutzers (21.12.2026)
+- **Nichts Bestehendes wird ersetzt.** Die Wissensstufen mit Quiz kommen als **Ergänzung** dazu. Bleiben und werden kreativ ausgebaut: Pilzkunde, Kräuterwissen, Gewässerkunde, Kochkunst, Titel, Tierfreundschaften, Markt usw. Sie sollen den Spieler bei seinen Zielen unterstützen.
+- **Die bisherigen Stufen werden deutlich schwerer** (teurer) zu erreichen.
+- **Erweiterungen bleiben dauerhaft im Spiel**, sobald sie freigeschaltet sind.
+- **Recherche macht Claude**, mit Quellen. Der Nutzer liest alles gegen.
+- **Quiz:** Bestanden ab 80 % richtig. Falsch beantwortete Fragen müssen in einer Nachprüfung noch einmal richtig beantwortet werden.
+- **Neue Fakten der nächsten Stufe** gibt es erst, wenn man im Quiz nachgewiesen hat, dass man die Fakten der vorigen Stufe kann.
+- **Relaunch:** Erst alles umbauen, dann starten alle Spielstände neu (einmalig).
+- Noch offen: Basis-Set und die Themen der 7 Stufen (Nutzer wünscht weitere Vorschläge).
+
 ## 1. Das Problem heute
 - In zwei Tagen Spielzeit: Titel „Waldlegende“, Pilzkunde 6, Kräuterwissen 4, Kochkunst 4, Gewässerkunde 4, und noch kein Spieljahr vorbei.
 - Über 300 Arten werden zu schnell freigeschaltet. Pro Art gibt es nur 3 bis 6 Fakten.
