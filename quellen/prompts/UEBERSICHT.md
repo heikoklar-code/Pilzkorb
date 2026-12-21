@@ -24,6 +24,7 @@
 | 13 | Prompt fertig | Kuhröhrling, Schwefelritterling, Rettichfälbling, Eichhase, Reifpilz, Weißdorn, Pfaffenhütchen, Roter Fingerhut, Knoblauchsrauke, Vogelmiere, Wiesen-Schaumkraut, Löwenzahn |
 | 14 | Prompt fertig | Singdrossel, Misteldrossel, Mönchsgrasmücke, Waldlaubsänger, Wespenbussard, Wasserfledermaus, Marderhund, Springfrosch, Holzbiene, Grünes Heupferd, Rückenschwimmer, Äskulapnatter |
 | 15 | Prompt fertig | Goldröhrling, Karbolchampignon, Riesenrötling, Tigerritterling, Schafgarbe, Wilde Möhre, Mädesüß, Sumpfdotterblume, Wintergoldhähnchen, Haubenmeise, Kleinspecht, Wasserspitzmaus |
+| 16 | Prompt fertig | Opa (passend zur Oma, Vorlage_Oma.png mit hochladen), Sandröhrling, Rauchblättriger Schwefelkopf, Weinroter Blutreizker, Ockertäubling, Echter Beinwell, Waldziest, Gewöhnlicher Wurmfarn, Erlenzeisig, Sumpfmeise, Zwergmaus, Wiesenschnake |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

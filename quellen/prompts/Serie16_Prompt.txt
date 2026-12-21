@@ -1,0 +1,18 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+Wichtig für Bild 1: Ich lade dir ein Bild der Oma aus meinem Spiel mit hoch (Vorlage_Oma.png). Der Opa soll genau dazu passen: gleicher Malstil, gleiche Größe und Blickrichtung, ganze Figur von der Seite, als würden die beiden nebeneinander stehen.
+
+1. opa.png: Opa, freundlicher älterer Mann, ganze Figur in Seitenansicht wie die Oma auf der Vorlage, weißes Haar und kurzer weißer Bart, runde Brille, helles Leinenhemd mit hochgekrempelten Ärmeln, grüne Weste, braune Cordhose, feste Wanderstiefel, in der einen Hand ein Weidenkorb, in der anderen ein Wanderstock
+2. sandroehrling.png: Sandröhrling, ganzer Pilz, ockergelber, fein filziger Hut, olivbraune Röhren, kräftiger gelblicher Stiel ohne Ring
+3. rauchschwefelkopf.png: Rauchblättriger Schwefelkopf, Büschel aus mehreren Pilzen an einem Fichtenstumpf, gelbe bis orangegelbe Hüte, rauchgraue Lamellen
+4. blutreizker.png: Weinroter Blutreizker, ganzer Pilz, orange-rötlicher Hut mit Ringen, ein Stück abgebrochen, aus dem weinrote Milch tritt
+5. ockertaeubling.png: Ockertäubling, ganzer Pilz, ockergelber Hut, weiße Lamellen und weißer Stiel
+6. beinwell.png: Echter Beinwell, Pflanze mit großen, rauen, länglichen Blättern und hängenden, violetten Glockenblüten
+7. waldziest.png: Waldziest, Pflanze mit herzförmigen, gezähnten Blättern und purpurroten Lippenblüten mit weißer Zeichnung
+8. wurmfarn.png: Gewöhnlicher Wurmfarn, Farnbusch mit großen, gefiederten Wedeln, ein junger Wedel noch eingerollt wie eine Schnecke
+9. erlenzeisig.png: Erlenzeisig-Männchen an einem Erlenzapfen, gelbgrün mit schwarzer Kappe und schwarzem Kinnfleck
+10. sumpfmeise.png: Sumpfmeise auf einem Zweig, graubraun mit glänzend schwarzer Kappe und kleinem schwarzem Kinnfleck
+11. zwergmaus.png: Zwergmaus, winzige rotbraune Maus mit weißem Bauch, klettert an einem Grashalm, der Schwanz um den Halm gewickelt
+12. schnake.png: Wiesenschnake (Kohlschnake) von oben, schlanker graubrauner Körper, zwei schmale Flügel, sehr lange, dünne Beine
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie16_Pilzkorb.zip
