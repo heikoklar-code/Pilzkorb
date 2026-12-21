@@ -93,7 +93,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .erzBar{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
 .erzDots{display:flex;gap:5px;align-items:center}.erzDots i{width:9px;height:9px;border-radius:50%;background:#ccb98f}.erzDots i.on{background:#7a4a10}
 #bookGrid>.erzList{grid-column:1/-1;text-align:left;display:block}#bookGrid>.erzList *{text-align:left}.erzList>div{margin:6px 0}.erzHint{font-size:13px;opacity:.75;align-self:center;flex:1;min-width:140px}.erzList .go{margin:3px 6px 3px 0;min-height:36px;font-size:15px}
-@media (orientation:landscape) and (max-height:600px){#erzC{padding:8px 12px}.erzHd h2{font-size:17px}.erzBody{margin:4px 0}.erzBody h3{font-size:17px}.erzBar .go{min-height:38px;padding:4px 16px}.erzBody p{font-size:16px}.erzImg{width:min(38%,300px)}.erzBtn{padding:5px 10px;margin-bottom:6px}}
+@media (orientation:landscape) and (max-height:600px){#erzC{padding:8px 12px}.erzHd h2{font-size:17px}.erzBody{margin:4px 0}.erzBody h3{font-size:17px}.erzBar .go{min-height:38px;padding:4px 16px}.erzBody p{font-size:16px}.erzImg{width:min(38%,300px)}.erzImg.mot{object-fit:contain;box-shadow:none;background:radial-gradient(#fff8e6,#efdcb4)}.erzBtn{padding:5px 10px;margin-bottom:6px}}
 .hutTop svg{width:84px;height:100px;flex:none}
 .bubble{background:#fff;border-radius:16px;padding:10px 14px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
@@ -101,6 +101,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #nachtC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:#0b1020;touch-action:none;user-select:none}
 .nbg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.6) saturate(.55)}
 .ndark{position:absolute;inset:0;z-index:2;pointer-events:none}.nlamp{position:absolute;z-index:2;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:radial-gradient(#fff3c4,rgba(255,200,90,0) 70%);pointer-events:none}
+.nlh{position:absolute;z-index:3;width:min(70px,20vh);height:min(70px,20vh);transform:translate(-50%,-50%);cursor:pointer;animation:nglow 3s ease-in-out infinite}.nlh img{width:100%;height:100%;pointer-events:none;filter:brightness(.35) sepia(1) hue-rotate(50deg) saturate(3) drop-shadow(0 0 8px #7dff9a)}.nlh.done{opacity:.4;animation:none}@keyframes nglow{50%{opacity:.55}}
 .ntier{position:absolute;z-index:1;width:min(84px,24vh);height:min(84px,24vh);transform:translate(-50%,-50%);cursor:pointer}.ntier img{width:100%;height:100%;pointer-events:none}.ntier.done{opacity:.35;pointer-events:none}
 .ntier.fly{animation:nfly 5s ease-in-out infinite alternate}@keyframes nfly{from{transform:translate(calc(-50% - 30px),calc(-50% - 8px))}to{transform:translate(calc(-50% + 30px),calc(-50% + 8px))}}
 .neyes{position:absolute;z-index:3;width:14px;height:6px;margin:-3px 0 0 -7px;pointer-events:none;background:radial-gradient(circle at 3px 3px,#ffe27a 0 2px,transparent 3px),radial-gradient(circle at 11px 3px,#ffe27a 0 2px,transparent 3px);animation:nblink 4s infinite}@keyframes nblink{0%,92%,100%{opacity:.9}95%{opacity:0}}
@@ -740,8 +741,7 @@ const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
   if(fern)s+=M.places.map(p=>p.spots.some(q=>SURP[q.it]&&!q.open)?`<g transform="translate(${X(p)-34*MK} ${Y(p)-104*MK}) scale(${MK})" pointer-events="none"><circle r="16" fill="#3f7a2a" stroke="#fff" stroke-width="3"/><g fill="#fff"><ellipse cy="4" rx="6" ry="5"/><circle cx="-7" cy="-4" r="3"/><circle cx="7" cy="-4" r="3"/><circle cx="-3" cy="-9" r="2.6"/><circle cx="3" cy="-9" r="2.6"/></g></g>`:'').join('');
   s+=(M.birds||[]).map((b,i)=>b.done?'':`<g class="pl" data-bird="${i}" tabindex="0" role="button" aria-label="Ein Vogel singt"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="26" fill="#fbf1dc" stroke="#3a6a8a" stroke-width="5"/><path d="M-5 10 V-12 L10 -15 V6" stroke="#3a6a8a" stroke-width="4" fill="none"/><circle cx="-9" cy="10" r="5.5" fill="#3a6a8a"/><circle cx="6" cy="6" r="5.5" fill="#3a6a8a"/></g></g></g>`).join('');
   s+=(M.kt||[]).map((b,i)=>b.done?'':`<g class="pl" data-kt="${i}" tabindex="0" role="button" aria-label="Ein kleines Tier"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${b.k}.webp" x="-22" y="-22" width="44" height="44"/></g></g></g>`).join('');
-  if(!M.rp)M.rp=mkRp(M.places);
-  if(rpShow())s+=`<g class="pl" data-rp="1" tabindex="0" role="button" aria-label="Brennnesseln"><g transform="translate(${X(M.rp)} ${Y(M.rp)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-62" y="-15" width="124" height="30" rx="15" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="18" fill="#3f6a1e">Brennnessel</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${['nessel','tpa_ei','tpa_raupe','tpa_puppe','tpa_schluepfen'][tpaSt().ph]||'nessel'}.webp" x="-23" y="-23" width="46" height="46"/></g></g></g>`;
+  s+=cyMap(M);
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
   if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${M.angel.used<castsMax()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
@@ -773,12 +773,12 @@ $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)
   if(g.dataset&&g.dataset.angel){walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);return}
   if(g.dataset&&g.dataset.kt!=null){openKT(+g.dataset.kt);return}
   if(g.dataset&&g.dataset.stein){walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);return}
-  if(g.dataset&&g.dataset.rp){walk({x:st.map.rp.x,y:st.map.rp.y+.012},openRp);return}
+  if(g.dataset&&g.dataset.cy){cyGo(g.dataset.cy);return}
   if(g.dataset&&g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.rp)walk({x:st.map.rp.x,y:st.map.rp.y+.012},openRp);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
+  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.cy)cyGo(g.dataset.cy);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
@@ -1931,7 +1931,7 @@ const renderErz=()=>{const g=ERZ[er.gi],c=g.kap[er.ci],e=erzSt(),A=erzAll(),idx=
   if(last&&!er.quiz)body+=`<p><b>Ende.</b> ${qd==null?'Hast du gut aufgepasst? Beantworte drei Fragen, für jede richtige Antwort gibt es <b>2 Wissen</b>.':`Du hast im Rätsel ${qd} von ${g.q.length} Fragen richtig beantwortet.`}</p>`;
   if(er.quiz){const q=g.q[er.qi];
     body=`<h3>Rätsel zur Geschichte · Frage ${er.qi+1} von ${g.q.length}</h3><div class="wq"><p>${q.q}</p><div class="wqo">${q.o.map((t,i)=>`<button class="go ${er.pick!=null?(i===q.a?'ok':i===er.pick?'bad':'alt'):'alt'}" type="button" data-eq="${i}" ${er.pick!=null?'disabled':''}>${t}</button>`).join('')}</div>${er.pick!=null?`<p class="wqr">${er.pick===q.a?'Richtig! +2 Wissen':'Leider nicht. Richtig ist: <b>'+q.o[q.a]+'</b>'}</p>`:''}</div>`}
-  const img=er.quiz?'':`<img class="erzImg" src="img/geschichten/${g.k}_${er.ci+1}.webp" alt="${c.a}" onerror="this.remove()">`;
+  const img=er.quiz?'':`<img class="erzImg${g.mot?' mot':''}" src="img/geschichten/${g.k}_${er.ci+1}.webp" alt="${c.a}" onerror="this.remove()">`;
   let nav;
   if(er.quiz)nav=er.pick==null?'':er.qi<g.q.length-1?`<button class="go" type="button" data-en="qnext">Nächste Frage</button>`:`<button class="go" type="button" data-en="qend">Fertig</button>`;
   else nav=`${er.ci>0?`<button class="go alt" type="button" data-en="prev">Zurück</button>`:''}${canNext?`<button class="go" type="button" data-en="next">Weiterlesen</button>`:''}${last&&qd==null?`<button class="go" type="button" data-en="quiz">Zum Rätsel</button>`:''}`;
@@ -2137,7 +2137,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21e';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21f';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2204,7 +2204,8 @@ const nachtBtnHtml=()=>{if(!own('laterne'))return `<p class="hint">🏮 Mit eine
    :`<button class="erzBtn" type="button" data-nacht="1"><i>🏮</i><span><b>Nachtwanderung mit der Laterne</b>Wenn es dunkel wird, wachen andere Tiere auf. Komm mit in den nächtlichen Wald!</span></button>`};
 const openNacht=()=>{const se=sea(),ks=shuffle(Object.keys(NACHT).filter(k=>NACHT[k].includes(se))).slice(0,4),p=rnd(st.map.places),pos=[];
   ks.forEach(k=>{let q,tr=0;do{q={x:12+R()*76,y:30+R()*50};tr++}while(tr<200&&pos.some(o=>Math.hypot(o.x-q.x,(o.y-q.y)*.6)<18));pos.push(q)});
-  nw={ph:'intro',ks,pos,done:[],ok:0,bg:photo(p.t,se)||'img/lichtung.jpg',pn:T[p.t].n,lx:50,ly:60,q:null};st.nw=st.lvl;save();
+  const lh=R()<.6?(()=>{let q,tr=0;do{q={x:10+R()*80,y:35+R()*45};tr++}while(tr<200&&pos.some(o=>Math.hypot(o.x-q.x,(o.y-q.y)*.6)<16));return q})():null;
+  nw={ph:'intro',ks,pos,lh,lhf:0,msg:null,done:[],ok:0,bg:photo(p.t,se)||'img/lichtung.jpg',pn:T[p.t].n,lx:50,ly:60,q:null};st.nw=st.lvl;save();
   $('hutP').style.display='none';renderNacht();$('nachtP').style.display='grid'};
 const nLit=()=>{const c=$('nachtC'),W=c.clientWidth,H=c.clientHeight;return nw.ks.map((k,i)=>{const el=c.querySelector(`[data-nt="${i}"]`);if(!el)return false;const r=el.getBoundingClientRect(),b=c.getBoundingClientRect();
   return Math.hypot(r.left+r.width/2-b.left-nw.lx/100*W,r.top+r.height/2-b.top-nw.ly/100*H)<95})};
@@ -2212,14 +2213,15 @@ const nLight=()=>{const d=$('nachtC').querySelector('.ndark');if(d)d.style.backg
   const l=$('nachtC').querySelector('.nlamp');if(l){l.style.left=nw.lx+'%';l.style.top=nw.ly+'%'}};
 const renderNacht=()=>{const n=nw,c=$('nachtC');let box='';
   if(n.ph==='intro')box=`<div class="nbox"><div><h2>Nachtwanderung · ${n.pn}</h2><div class="nrow">${S.laterne}<div><p>Es wird dunkel im Wald. Jetzt wachen Fledermäuse, Eulen und Nachtfalter auf. Schieb das Licht deiner Laterne mit dem Finger über das Bild. Tippst du ein Tier im Licht an, kannst du es bestimmen.</p><p class="small">Im echten Wald gilt nachts: auf den Wegen bleiben, leise sein und Tiere nicht direkt anleuchten.</p></div></div><div class="acts"><button class="go" type="button" data-na="go">Los geht's</button></div></div></div>`;
+  else if(n.msg)box=`<div class="nbox"><div><h2>Leuchtendes Holz</h2><div class="nrow">${S.leuchtholz}<div><p>${n.msg}</p><div class="acts"><button class="go" type="button" data-na="msgok">Weiter</button></div></div></div></div></div>`;
   else if(n.q){const k=n.q.k,r=n.q.res;box=`<div class="nbox"><div><h2>${r?nmOf(k):'Wer ist das?'}</h2><div class="nrow">${S[k==='siebens'?'siebens_nacht':k]}<div>${r?`<p>${r}</p><div class="acts"><button class="go" type="button" data-na="weiter">Weiter</button></div>`:`<div class="wqo">${n.q.o.map(x=>`<button class="go alt" type="button" data-nq="${x}">${nmOf(x)}</button>`).join('')}</div>`}</div></div></div></div>`}
   else if(n.ph==='end')box=`<div class="nbox"><div><h2>Zurück an der Hütte</h2><div class="nrow">${S.laterne}<div><p>Du hast <b>${n.done.length} von ${n.ks.length}</b> Tieren der Nacht entdeckt und <b>${n.ok}</b> richtig bestimmt.${n.done.length===n.ks.length?' Alle gefunden: <b>+2 Wissen</b> extra!':''}</p><p class="small">Welche Tiere du nachts triffst, hängt von der Jahreszeit ab. Im Winter schlafen Fledermäuse und Igel.</p></div></div><div class="acts"><button class="go" type="button" data-na="close">Zur Karte</button></div></div></div>`;
   c.innerHTML=`<div class="nbg" style="background-image:url(${n.bg})"></div>`+n.ks.map((k,i)=>`<div class="ntier ${NFLY.includes(k)?'fly':''} ${n.done.includes(i)?'done':''}" data-nt="${i}" style="left:${n.pos[i].x}%;top:${n.pos[i].y}%"><img src="${nImg(k)}" alt=""></div>`).join('')
-   +`<div class="ndark"></div><div class="nlamp"></div>`+n.ks.map((k,i)=>NFLY.includes(k)||n.done.includes(i)?'':`<i class="neyes" style="left:${n.pos[i].x}%;top:${n.pos[i].y-4}%"></i>`).join('')
+   +(n.lh?`<div class="nlh ${n.lhf?'done':''}" data-nlh="1" style="left:${n.lh.x}%;top:${n.lh.y}%"><img src="img/motive/leuchtholz.webp" alt=""></div>`:'')+`<div class="ndark"></div><div class="nlamp"></div>`+n.ks.map((k,i)=>NFLY.includes(k)||n.done.includes(i)?'':`<i class="neyes" style="left:${n.pos[i].x}%;top:${n.pos[i].y-4}%"></i>`).join('')
    +`<div class="nhud"><span>🏮 Nachtwanderung · ${n.done.length} von ${n.ks.length} entdeckt</span><button class="go alt" type="button" data-na="home">Nach Hause</button></div>`
    +`<div class="ntip">${S.laterne}<span>Schieb das Licht über das Bild. Funkelnde Augen verraten manche Tiere.</span></div>`+box;
   nLight()};
-const nachtMove=e=>{if(!nw||nw.ph!=='walk'||nw.q)return;const b=$('nachtC').getBoundingClientRect();nw.lx=Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));nw.ly=Math.max(0,Math.min(100,(e.clientY-b.top)/b.height*100));nLight()};
+const nachtMove=e=>{if(!nw||nw.ph!=='walk'||nw.q||nw.msg)return;const b=$('nachtC').getBoundingClientRect();nw.lx=Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));nw.ly=Math.max(0,Math.min(100,(e.clientY-b.top)/b.height*100));nLight()};
 const nachtAsk=i=>{const k=nw.ks[i],pool=Object.keys(NACHT).filter(x=>x!==k);nw.q={i,k,o:shuffle([k,...shuffle(pool).slice(0,2)]),res:null};beep(700,.06,'triangle');renderNacht()};
 const nachtAnswer=g=>{const q=nw.q,k=q.k,ok=g===k;nw.done.push(q.i);let neu=false;
   if(ok){nw.ok++;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1;st.score+=SURP[k].p||0}
@@ -2228,12 +2230,14 @@ const nachtAnswer=g=>{const q=nw.q,k=q.k,ok=g===k;nw.done.push(q.i);let neu=fals
   q.res=(ok?`<b>Richtig! +1 Punkt, +1 Wissen.</b>${neu?' <b>Neu im Fundbuch!</b>':''} `:`<b>Leider nicht.</b> Das ist: <b>${nmOf(k)}</b>. `)+t+`<br><i class="wdu">Wusstest du? ${rnd(WIS[k])}</i>`;save();hud();renderNacht()};
 const nachtEnd=()=>{if(nw.ph==='end')return;nw.ph='end';nw.q=null;if(nw.done.length===nw.ks.length)st.know+=2;save();hud();tune([523,659,784]);renderNacht()};
 const closeNacht=()=>{$('nachtP').style.display='none';const n=nw;nw=null;drawMap();if(n)say(`Die Nachtwanderung ist vorbei. Du hast ${n.ok} ${n.ok===1?'Tier':'Tiere'} der Nacht richtig bestimmt. Gute Nacht, Wald!`)};
-$('nachtC').addEventListener('pointerdown',e=>{if(!nw||nw.ph!=='walk'||nw.q||e.target.closest('button'))return;const t=e.target.closest('[data-nt]');
-  if(t){const i=+t.dataset.nt;if(nLit()[i]&&!nw.done.includes(i)){nachtAsk(i);return}}nachtMove(e)});
+$('nachtC').addEventListener('pointerdown',e=>{if(!nw||nw.ph!=='walk'||nw.q||nw.msg||e.target.closest('button'))return;const t=e.target.closest('[data-nt]');
+  if(t){const i=+t.dataset.nt;if(nLit()[i]&&!nw.done.includes(i)){nachtAsk(i);return}}
+  if(e.target.closest('[data-nlh]')&&!nw.lhf){nw.lhf=1;st.know+=1;st.lh=(st.lh||0)+1;save();hud();tune([660,990,1320]);nw.msg='Ein Stück morsches Holz leuchtet grünlich im Dunkeln! Das ist das Pilzgeflecht des <b>Hallimasch</b>. Es macht selbst Licht, wie ein Glühwürmchen. Früher nannte man das Fuchsfeuer. <b>+1 Wissen.</b>';renderNacht();return}
+  nachtMove(e)});
 $('nachtC').addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse')nachtMove(e)});
 $('nachtC').addEventListener('click',e=>{if(!nw)return;const a=e.target.closest('[data-na]'),q=e.target.closest('[data-nq]');
   if(q&&nw.q&&!nw.q.res){nachtAnswer(q.dataset.nq);return}if(!a)return;const w=a.dataset.na;
-  if(w==='go'){nw.ph='walk';renderNacht()}else if(w==='weiter'){nw.q=null;if(nw.done.length===nw.ks.length)nachtEnd();else renderNacht()}else if(w==='home')nachtEnd();else if(w==='close')closeNacht()});
+  if(w==='go'){nw.ph='walk';renderNacht()}else if(w==='msgok'){nw.msg=null;renderNacht()}else if(w==='weiter'){nw.q=null;if(nw.done.length===nw.ks.length)nachtEnd();else renderNacht()}else if(w==='home')nachtEnd();else if(w==='close')closeNacht()});
 $('hutC').addEventListener('click',e=>{if(e.target.closest('[data-nacht]')&&own('laterne')&&st.nw!==st.lvl)openNacht()});
 // --- Verwandlung des Tagpfauenauges an den Brennnesseln ---
 const TPA=[
@@ -2246,29 +2250,176 @@ const TPA=[
  {k:'tpa_schluepfen',n:'Das Schlüpfen',t:'Die Puppenhülle ist aufgeplatzt! Ein Tagpfauenauge krabbelt heraus. Seine Flügel sind noch weich und zerknittert. Es pumpt Blut hinein, bis sie glatt und fest sind.',
   q:'Warum fliegt der Falter nicht sofort los?',o:['Seine Flügel müssen sich erst entfalten und fest werden.','Er hat noch keinen Hunger.','Er wartet auf seine Mutter.']},
  {k:'tagpfauenauge',n:'Der Falter',t:'Das Tagpfauenauge breitet seine bunten Flügel aus und fliegt davon. Du hast die ganze Verwandlung beobachtet: Ei, Raupe, Puppe und Falter!'}];
+const FRS=[
+ {k:'froschlaich',n:'Der Laich',t:'Im flachen Wasser am Ufer schwimmen große Klumpen aus Glibber. Darin liegen viele schwarze Punkte: Froscheier! Ein Grasfrosch-Weibchen legt über tausend Stück auf einmal.',
+  q:'Wozu ist die dicke Glibberhülle um die Eier gut?',o:['Sie schützt die Eier und hält sie feucht.','Damit Fische sie leichter finden.','Sie hat gar keinen Zweck.']},
+ {k:'kaulquappe',n:'Die Kaulquappen',t:'Aus den Eiern sind Kaulquappen geschlüpft. Sie rudern mit ihrem Schwanz und knabbern Algen. Nach einigen Wochen wachsen zuerst die Hinterbeine, dann die Vorderbeine.',
+  q:'Wie atmet eine junge Kaulquappe?',o:['Mit Kiemen, wie ein Fisch.','Sie atmet gar nicht.','Sie kommt zum Atmen an Land.']},
+ {k:'frosch',n:'Der kleine Frosch',t:'Der Schwanz ist verschwunden, die Beine sind gewachsen. Ein winziger Frosch hüpft an Land! Jetzt atmet er mit Lungen und durch seine feuchte Haut.'}];
+// Verwandlungen: Tagpfauenauge an den Brennnesseln, Grasfrosch am Tümpel
+const CY={
+ tpa:{steps:TPA,names:['Ei','Raupe','Puppe','Schlüpfen','Falter'],title:'An den Brennnesseln',label:'Brennnessel',col:'#5a8a2a',tcol:'#3f6a1e',icons:['nessel','tpa_ei','tpa_raupe','tpa_puppe','tpa_schluepfen'],
+  start:[2,3],near:['lichtung','bach','totholz','farn'],pts:10,kn:5,fin:'tagpfauenauge',sk:'Schmetterlingsfreund',hint:'Neue Eier findest du nur im Frühling und Sommer.'},
+ frs:{steps:FRS,names:['Laich','Kaulquappe','Frosch'],title:'Am Tümpel',label:'Tümpel',col:'#2f6d8a',tcol:'#2f6d8a',icons:['froschlaich','froschlaich','kaulquappe'],
+  start:[2],near:['bach'],pts:8,kn:4,fin:'frosch',hint:'Froschlaich findest du nur im Frühling.'}};
 const TPAP=10;
-const tpaSt=()=>{st.tpa=st.tpa||{ph:0,n:0,lvl:-1};return st.tpa};
+const cySt=id=>{st[id]=st[id]||{ph:0,n:0,lvl:-1};return st[id]};
+const tpaSt=()=>cySt('tpa');
 const tpaDone=()=>!!(st.tpa&&st.tpa.n>0);
-const rpShow=()=>{const t=tpaSt(),se=sea();return t.lvl!==st.lvl&&(se===2||se===3||t.ph>0)};
-const mkRp=pl=>{const c=pl.filter(p=>['lichtung','bach','totholz','farn'].includes(p.t)),b=c.length?rnd(c):rnd(pl);return{x:Math.min(.95,b.x+.06),y:Math.max(.06,b.y-.05)}};
+const cyShow=id=>{const t=cySt(id),se=sea();return t.lvl!==st.lvl&&(CY[id].start.includes(se)||t.ph>0)};
+const mkCy=(pl,id)=>{const c=pl.filter(p=>CY[id].near.includes(p.t)),b=c.length?rnd(c):rnd(pl);return id==='frs'?{x:Math.max(.05,b.x-.07),y:Math.max(.06,b.y-.05)}:{x:Math.min(.95,b.x+.06),y:Math.max(.06,b.y-.05)}};
+const cyMap=M=>Object.keys(CY).map(id=>{const C=CY[id],key='cy_'+id;if(!M[key])M[key]=id==='tpa'&&M.rp?M.rp:mkCy(M.places,id);if(!cyShow(id))return'';const p=M[key],w=C.label.length*10+24;
+  return `<g class="pl" data-cy="${id}" tabindex="0" role="button" aria-label="${C.label}"><g transform="translate(${X(p)} ${Y(p)}) scale(${MK})"><g transform="translate(0 44)"><rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="#fbf1dc" stroke="${C.col}" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="18" fill="${C.tcol}">${C.label}</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="${C.col}" stroke-width="5"/><image href="img/motive/${C.icons[cySt(id).ph]||C.icons[0]}.webp" x="-23" y="-23" width="46" height="46"/></g></g></g>`}).join('');
+const cyGo=id=>{const p=st.map['cy_'+id];walk({x:p.x,y:p.y+.012},()=>openRp(id))};
 let rp=null;
-const openRp=()=>{const t=tpaSt();if(t.lvl===st.lvl)return;const i=t.ph,s=TPA[i];rp={i,o:s.o?shuffle([0,1,2]):null,res:null};renderRp();$('rpP').style.display='grid';beep(700,.06,'triangle')};
-const renderRp=()=>{const s=TPA[rp.i],t=tpaSt();
-  const line=`<div class="tpal">${TPA.map((x,j)=>`<figure class="${j<rp.i||(j===rp.i&&(rp.res||!x.o))?'on':j===rp.i?'cur':''}">${S[x.k]}<figcaption>${['Ei','Raupe','Puppe','Schlüpfen','Falter'][j]}</figcaption></figure>`).join('<b>›</b>')}</div>`;
-  $('rpC').innerHTML=`<h2>An den Brennnesseln · ${s.n}</h2><div class="nrow">${S[s.k]}<div><p>${s.t}</p>`
+const openRp=id=>{const t=cySt(id);if(t.lvl===st.lvl)return;const i=t.ph,s=CY[id].steps[i];rp={id,i,o:s.o?shuffle([0,1,2]):null,res:null};renderRp();$('rpP').style.display='grid';beep(700,.06,'triangle')};
+const renderRp=()=>{const C=CY[rp.id],s=C.steps[rp.i],t=cySt(rp.id);
+  const line=`<div class="tpal">${C.steps.map((x,j)=>`<figure class="${j<rp.i||(j===rp.i&&(rp.res||!x.o))?'on':j===rp.i?'cur':''}">${S[x.k]}<figcaption>${C.names[j]}</figcaption></figure>`).join('<b>›</b>')}</div>`;
+  $('rpC').innerHTML=`<h2>${C.title} · ${s.n}</h2><div class="nrow">${S[s.k]}<div><p>${s.t}</p>`
    +(s.o?(rp.res?`<p class="wqr">${rp.res}</p><div class="acts"><button class="go" type="button" data-rp="close">Weiter</button></div>`
       :`<p><b>${s.q}</b></p><div class="wqo">${rp.o.map(j=>`<button class="go alt" type="button" data-rpa="${j}">${s.o[j]}</button>`).join('')}</div>`)
-     :`<p class="wqr"><b>Geschafft! +${TPAP} Punkte, +5 Wissen.</b>${t.n?'':' Neue Fähigkeit: <b>Schmetterlingsfreund</b>. Insekten auf der Karte bringen jetzt +1 Wissen mehr.'}</p><div class="acts"><button class="go" type="button" data-rp="fertig">Dem Falter nachschauen</button></div>`)
-   +`</div></div>${line}<small>In jedem neuen Waldstück geht es einen Schritt weiter. Neue Eier findest du nur im Frühling und Sommer.</small>`};
+     :`<p class="wqr"><b>Geschafft! +${C.pts} Punkte, +${C.kn} Wissen.</b>${C.sk&&!t.n?` Neue Fähigkeit: <b>${C.sk}</b>. Insekten auf der Karte bringen jetzt +1 Wissen mehr.`:''}</p><div class="acts"><button class="go" type="button" data-rp="fertig">${rp.id==='tpa'?'Dem Falter nachschauen':'Dem Frosch nachschauen'}</button></div>`)
+   +`</div></div>${line}<small>In jedem neuen Waldstück geht es einen Schritt weiter. ${C.hint}</small>`};
 const closeRp=()=>{$('rpP').style.display='none';rp=null;drawMap()};
-$('rpC').addEventListener('click',e=>{if(!rp)return;const a=e.target.closest('[data-rpa]'),t=tpaSt(),s=TPA[rp.i];
+$('rpC').addEventListener('click',e=>{if(!rp)return;const C=CY[rp.id],a=e.target.closest('[data-rpa]'),t=cySt(rp.id),s=C.steps[rp.i];
   if(a&&!rp.res){const ok=+a.dataset.rpa===0;t.lvl=st.lvl;t.ph=rp.i+1;if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
-    rp.res=ok?'<b>Richtig! +2 Wissen.</b> '+s.o[0]:`<b>Nicht ganz.</b> Richtig ist: ${s.o[0]}`;rp.res+=' Schau im nächsten Waldstück wieder vorbei!';save();hud();renderRp();return}
+    rp.res=(ok?'<b>Richtig! +2 Wissen.</b> '+s.o[0]:`<b>Nicht ganz.</b> Richtig ist: ${s.o[0]}`)+' Schau im nächsten Waldstück wieder vorbei!';save();hud();renderRp();return}
   const c=e.target.closest('[data-rp]');if(!c)return;
-  if(c.dataset.rp==='fertig'){const first=!t.n;t.n++;t.ph=0;t.lvl=st.lvl;st.score+=TPAP;st.know+=5;ktAdd('tagpfauenauge');save();hud();closeRp();tune([660,880,1100,1320]);
-    if(first)cele(S.tagpfauenauge,'Schmetterlingsfreund','Verwandlung vom Ei zum Falter beobachtet','Du weißt jetzt, wie aus einem winzigen Ei ein Schmetterling wird. Insekten, die du auf der Karte bestimmst, bringen ab jetzt <b>+1 Wissen</b> mehr.');
-    else say(`Das Tagpfauenauge fliegt davon. Du hast die Verwandlung schon ${t.n}-mal beobachtet: <b>+${TPAP} Punkte, +5 Wissen</b>.`);return}
+  if(c.dataset.rp==='fertig'){const first=!t.n,id=rp.id;t.n++;t.ph=0;t.lvl=st.lvl;st.score+=C.pts;st.know+=C.kn;
+    if(KT[C.fin])ktAdd(C.fin);else{st.book[C.fin]=(st.book[C.fin]||0)+1;st.fp=st.fp||{};st.fp[C.fin]=(st.fp[C.fin]||0)+1}
+    save();hud();closeRp();tune([660,880,1100,1320]);
+    if(first&&C.sk)cele(S.tagpfauenauge,C.sk,'Verwandlung vom Ei zum Falter beobachtet','Du weißt jetzt, wie aus einem winzigen Ei ein Schmetterling wird. Insekten, die du auf der Karte bestimmst, bringen ab jetzt <b>+1 Wissen</b> mehr.');
+    else if(first)cele(S.frosch,'Vom Laich zum Frosch',`+${C.pts} Punkte, +${C.kn} Wissen`,'Du hast gesehen, wie aus einem Ei im Wasser ein Frosch wird, der an Land lebt. Frösche und Kröten wandern jedes Frühjahr zu dem Gewässer zurück, in dem sie selbst geschlüpft sind.');
+    else say(`${id==='tpa'?'Das Tagpfauenauge fliegt':'Der kleine Frosch hüpft'} davon. Du hast diese Verwandlung schon ${t.n}-mal beobachtet: <b>+${C.pts} Punkte, +${C.kn} Wissen</b>.`);return}
   if(c.dataset.rp==='close')closeRp()});
+// ===== Runde 8: Bildserie 4 – Waldtiere, Quiz-Paare, Froschlaich, Geschichte vom Pilznetz =====
+['steinmarder','wildkaninchen','hauskatze','kolkrabe','rabenkraehe','mittelspecht','damhirsch','froschlaich','kaulquappe','leuchtholz','myzel','hallim_schnuere'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SURP,{
+ steinmarder:{n:'Steinmarder',t:'Ein <b>Steinmarder</b> mit weißem Latz huscht über einen Holzstapel.'},
+ wildkaninchen:{n:'Wildkaninchen',t:'Am Waldrand hoppelt ein <b>Wildkaninchen</b> und verschwindet blitzschnell in seinem Bau.'},
+ hauskatze:{n:'Hauskatze',t:'Eine getigerte <b>Hauskatze</b> schleicht durchs Gras. Sie ist weit weg von zu Hause auf Mäusejagd.'},
+ kolkrabe:{n:'Kolkrabe',t:'Ein tiefes „korrk“ hallt durch den Wald: Ein <b>Kolkrabe</b> segelt über die Baumwipfel. +2.',p:2},
+ rabenkraehe:{n:'Rabenkrähe',t:'Eine <b>Rabenkrähe</b> stolziert über die Lichtung und ruft heiser „krah“.'},
+ mittelspecht:{n:'Mittelspecht',t:'An einer alten Eiche klettert ein <b>Mittelspecht</b> mit leuchtend roter Kappe. +2.',p:2},
+ damhirsch:{n:'Damhirsch',t:'Zwischen den Bäumen steht ein <b>Damhirsch</b> mit breitem Schaufelgeweih und weißen Flecken.'}});
+Object.assign(PREF2,{steinmarder:['stumpf','totholz','moosfels'],wildkaninchen:['lichtung','birken'],hauskatze:['lichtung','stumpf'],kolkrabe:['moosfels','fichten','lichtung'],rabenkraehe:['lichtung','birken'],mittelspecht:['altebuche','totholz'],damhirsch:['lichtung','altebuche']});
+Object.assign(WIS,{
+ steinmarder:['Er hat einen weißen, nach unten gegabelten Kehlfleck und eine helle Nase.','Er wohnt gern in Scheunen und auf Dachböden, nah bei den Menschen.','Manchmal knabbert er Kabel in Autos an.'],
+ wildkaninchen:['Es ist kleiner als der Feldhase und hat kürzere Ohren.','Es lebt in Gruppen und gräbt unterirdische Baue.','Bei Gefahr klopft es mit den Hinterbeinen auf den Boden.'],
+ hauskatze:['Sie stammt von der Falbkatze aus Afrika ab, nicht von unserer Wildkatze.','Ihr Schwanz ist dünn und endet spitz.','Freilaufende Katzen fangen viele Vögel, Mäuse und Eidechsen.'],
+ kolkrabe:['Er ist unser größter Rabenvogel, so groß wie ein Bussard.','Sein Ruf ist ein tiefes „korrk“.','Er ist sehr schlau und kann sogar Stimmen nachahmen.'],
+ rabenkraehe:['Sie ist ganz schwarz und kleiner als der Kolkrabe.','Ihr Ruf ist ein heiseres „krah“.','Sie frisst fast alles: Würmer, Samen, Abfall und Aas.'],
+ mittelspecht:['Er hat eine ganz rote Kappe ohne schwarzen Rand.','Er lebt vor allem in alten Eichenwäldern.','Er hämmert wenig und sucht Insekten lieber in rauer Rinde.'],
+ damhirsch:['Sein Geweih ist breit wie eine Schaufel.','Sein Fell hat im Sommer weiße Flecken.','Er ist kleiner als der Rothirsch und größer als das Reh.']});
+Object.assign(WX,{
+ steinmarder:['Im Frühling verteidigen Männchen ihr Revier. Riechen sie im Auto einen fremden Marder, beißen sie wütend in die Kabel.','Martes foina','Er frisst Mäuse, Vögel und Eier, aber auch viel Obst und Beeren.'],
+ wildkaninchen:['Seine Jungen kommen nackt und blind in einem Nest aus Haaren zur Welt.','Oryctolagus cuniculus','Alle Hauskaninchen stammen vom Wildkaninchen ab. Es kam ursprünglich aus Spanien.'],
+ hauskatze:['Hauskatzen können sich mit Wildkatzen paaren. Das ist eine Gefahr für die echte Wildkatze.','Felis catus','Im Frühling, wenn junge Vögel das Nest verlassen, bleiben Katzen morgens am besten im Haus.'],
+ kolkrabe:['Kolkrabenpaare bleiben ihr ganzes Leben zusammen.','Corvus corax','Er war in Deutschland fast ausgerottet. Heute ist er in viele Wälder zurückgekehrt.'],
+ rabenkraehe:['Krähen erkennen einzelne Menschen am Gesicht und merken sich, wer sie geärgert hat.','Corvus corone','Sie knackt Nüsse, indem sie sie aus der Luft auf Steine fallen lässt.'],
+ mittelspecht:['Statt laut zu trommeln, quäkt er im Frühling.','Dendrocoptes medius','Er braucht alte Bäume mit grober Rinde. Junge Wälder mit glatten Stämmen sind nichts für ihn.'],
+ damhirsch:['Früher brachten Fürsten ihn für die Jagd in ihre Wälder. Ursprünglich stammt er aus dem Süden.','Dama dama','Er lebt gern in Gruppen in lichten Wäldern mit Wiesen.']});
+NACHT.steinmarder=[0,1,2,3];
+VQ.push(
+ {id:'marder',a:'steinmarder',b:'marder',q:'Woran unterscheidest du Steinmarder und Baummarder?',
+  o:['Der Steinmarder hat einen weißen, gegabelten Kehlfleck. Der Baummarder hat einen gelblichen, runden Kehlfleck.','Der Baummarder hat eine schwarze Schwanzspitze.','Der Steinmarder hat Pinsel an den Ohren.'],
+  x:'Weiß und gegabelt: <b>Steinmarder</b>. Gelb und rund: <b>Baummarder</b>. Der Steinmarder lebt gern in Dörfern, der Baummarder tief im Wald.'},
+ {id:'hase',a:'wildkaninchen',b:'hase',q:'Woran unterscheidest du Wildkaninchen und Feldhase?',
+  o:['Der Feldhase ist größer und hat lange Ohren mit schwarzen Spitzen. Das Kaninchen hat kürzere Ohren.','Das Kaninchen ist größer als der Hase.','Der Hase gräbt tiefe Baue, das Kaninchen nie.'],
+  x:'Das <b>Kaninchen</b> gräbt Baue und lebt in Gruppen. Der <b>Feldhase</b> lebt allein und ruht in einer flachen Mulde. Junge Hasen kommen mit Fell und offenen Augen zur Welt, junge Kaninchen nackt und blind.'},
+ {id:'katze',a:'hauskatze',b:'wildkatze',q:'Woran unterscheidest du Hauskatze und Wildkatze?',
+  o:['Die Wildkatze hat einen dicken, buschigen Schwanz mit stumpfem schwarzem Ende.','Die Wildkatze ist schwarz-weiß gefleckt.','Die Hauskatze hat Pinsel an den Ohren.'],
+  x:'Der Schwanz verrät es: dick, buschig, mit stumpfem schwarzem Ende ist die <b>Wildkatze</b>. Dünn und spitz ist die <b>Hauskatze</b>. Pinselohren hat übrigens nur der Luchs.'},
+ {id:'raben',a:'kolkrabe',b:'rabenkraehe',q:'Woran unterscheidest du Kolkrabe und Rabenkrähe?',
+  o:['Der Kolkrabe ist viel größer, hat einen riesigen Schnabel und zottige Kehlfedern.','Die Rabenkrähe hat einen roten Schnabel.','Der Kolkrabe ist grau mit schwarzem Kopf.'],
+  x:'Der <b>Kolkrabe</b> ist so groß wie ein Bussard und ruft tief „korrk“. Die <b>Rabenkrähe</b> ist kleiner und ruft „krah“. Grau mit schwarzem Kopf ist übrigens die Nebelkrähe.'},
+ {id:'specht',a:'mittelspecht',b:'specht',q:'Woran unterscheidest du Mittelspecht und Buntspecht?',
+  o:['Der Mittelspecht hat eine ganz rote Kappe. Beim Buntspecht ist der Scheitel schwarz, rot ist nur ein Fleck im Nacken.','Der Mittelspecht ist grün.','Der Buntspecht hat gar kein Rot.'],
+  x:'Achtung: Junge Buntspechte haben auch eine rote Kappe. Dann hilft ein schwarzer Streifen, der beim <b>Buntspecht</b> bis zum Schnabel reicht. Der <b>Mittelspecht</b> lebt vor allem in alten Eichenwäldern.'},
+ {id:'hirsch',a:'damhirsch',b:'hirsch',q:'Woran unterscheidest du Damhirsch und Rothirsch?',
+  o:['Der Damhirsch hat ein breites Schaufelgeweih und oft weiße Flecken im Fell.','Der Rothirsch hat weiße Flecken, der Damhirsch nie.','Der Damhirsch trägt kein Geweih.'],
+  x:'Schaufeln und Flecken: <b>Damhirsch</b>. Ein Geweih mit vielen runden Stangen und Enden: <b>Rothirsch</b>. Der Rothirsch ist außerdem viel größer.'},
+ {id:'schleiche',a:'blindschl',b:'ringelnatter',q:'Woran unterscheidest du Blindschleiche und Ringelnatter?',
+  o:['Die Blindschleiche ist eine Echse ohne Beine. Sie hat Augenlider und kann blinzeln, Schlangen nicht.','Die Blindschleiche ist blind.','Die Blindschleiche ist giftig.'],
+  x:'Die <b>Blindschleiche</b> ist weder blind noch eine Schlange. Sie ist eine Echse ohne Beine. Sie kann blinzeln und, wie eine Eidechse, ihren Schwanz abwerfen. Schlangen haben keine Augenlider.'},
+ {id:'reh',a:'reh',b:'hirsch',q:'Ist das Reh die Frau vom Hirsch?',
+  o:['Nein. Reh und Rothirsch sind zwei verschiedene Arten. Das Reh ist viel kleiner.','Ja, das Reh ist das Weibchen vom Rothirsch.','Nein, das Reh ist das Junge vom Rothirsch.'],
+  x:'Viele denken das, aber es stimmt nicht! Das Weibchen vom Rothirsch heißt <b>Hirschkuh</b>. Beim Reh heißt das Weibchen <b>Ricke</b> und das Männchen <b>Rehbock</b>. Der Rehbock trägt ein kleines Geweih.'});
+// --- Neue Erzählung: Das Netz unter dem Wald ---
+ERZ.push({k:'pilznetz',mot:1,n:'Das Netz unter dem Wald',sub:'Eine Geschichte über das größte Lebewesen der Welt und das Licht im toten Holz',kap:[
+{t:'Die weißen Fäden',a:'Pilzgeflecht an den Wurzeln eines jungen Baumes',x:`Jonas ist elf und hat schlechte Laune. Seine Oma hat ihn mit in den Wald genommen, zum Pilzesammeln. Seit einer Stunde laufen sie herum, und der Korb ist fast leer. „Hier gibt es gar keine Pilze“, mault Jonas und tritt gegen einen Haufen Laub.
+
+Oma bleibt stehen. „Doch“, sagt sie. „Du stehst gerade auf einem.“
+
+Jonas schaut nach unten. Da ist nichts. Nur Laub und Erde. Oma kniet sich hin und hebt vorsichtig eine Handvoll altes Laub an. Darunter ist der Boden voller feiner weißer Fäden. Sie sind dünner als ein Haar und verzweigen sich in alle Richtungen, wie ein Spinnennetz aus Watte.
+
+„Das ist der Pilz“, sagt Oma. „Das echte Lebewesen. Man nennt es Myzel, das Pilzgeflecht. Es lebt das ganze Jahr unter der Erde und im Holz. Was wir sammeln, ist nur seine Frucht.“
+
+„Wie ein Apfel am Baum?“, fragt Jonas.
+
+„Genau so. Der Apfel ist nicht der Baum. Und der Steinpilz ist nicht der ganze Pilz. Wenn es warm und feucht genug ist, schiebt das Geflecht Fruchtkörper nach oben. Die verstreuen Sporen, winzig wie Staub, und daraus wächst neues Geflecht.“
+
+Jonas kniet sich neben sie. Jetzt sieht er die Fäden überall: an Zweigen, unter Blättern, an den Wurzeln eines kleinen Buchenbäumchens. „Wie lang ist das alles zusammen?“
+
+Oma lächelt. „In einer einzigen Handvoll Waldboden stecken oft viele Kilometer Pilzfäden. Wenn du sie aneinanderlegen könntest, reichten sie vielleicht bis ins nächste Dorf.“
+
+Jonas pfeift leise. Dann fällt ihm etwas auf. „Warum wickeln sich die Fäden um die Wurzeln von dem Bäumchen? Frisst der Pilz den Baum auf?“
+
+„Gute Frage“, sagt Oma und steht auf. „Manche Pilze tun das tatsächlich. Aber dieser hier nicht. Dieser hier ist ein Freund. Und das ist eine lange Geschichte.“`},
+{t:'Handel unter der Erde',a:'Pilze und Bäume tauschen Zucker gegen Wasser',x:`Auf dem Heimweg erklärt Oma, was unter ihren Füßen passiert. „Stell dir einen Markt vor. Der Baum hat etwas, das der Pilz braucht. Und der Pilz hat etwas, das der Baum braucht.“
+
+Der Baum hat Blätter. Mit ihnen fängt er Sonnenlicht ein und macht daraus Zucker. Ein Pilz kann das nicht. Er hat keine Blätter und nichts Grünes. Er braucht Zucker, um zu leben.
+
+Der Pilz dagegen hat seine unendlich vielen, feinen Fäden. Sie kommen in die kleinsten Ritzen des Bodens, viel weiter als die Wurzeln des Baumes. Dort holen sie Wasser und wichtige Stoffe wie Phosphor und Stickstoff.
+
+„Also tauschen sie“, sagt Oma. „Der Pilz legt sich wie ein Strumpf um die feinen Wurzelspitzen. Er gibt dem Baum Wasser und Nährstoffe. Der Baum gibt ihm Zucker. Diese Partnerschaft heißt Mykorrhiza. Das Wort klingt schwierig, bedeutet aber einfach: Pilz-Wurzel.“
+
+„Deshalb wächst der Steinpilz immer bei Buchen oder Fichten!“, ruft Jonas.
+
+„Richtig. Und der Birkenpilz bei Birken. Fast alle Bäume im Wald haben solche Pilzpartner. Ohne sie würden viele kümmern.“
+
+Dann erzählt Oma noch etwas Erstaunliches. Eine Forscherin in Kanada, Suzanne Simard, hat untersucht, ob die Pilzfäden auch verschiedene Bäume miteinander verbinden. Sie fand Hinweise darauf, dass Zucker über das Pilznetz von einem Baum zum anderen wandern kann. Manche Leute nennen das Netz deshalb das „Internet des Waldes“.
+
+„Reden die Bäume also miteinander?“, fragt Jonas.
+
+„Das ist das Spannende“, sagt Oma. „Die Forscher streiten sich noch, wie viel wirklich weitergegeben wird und ob es den Bäumen hilft. Sicher ist nur: Das Netz ist da, und die Partnerschaft zwischen Pilz und Wurzel ist für den Wald lebenswichtig. Gute Wissenschaft heißt auch zu sagen: Das wissen wir noch nicht genau.“`},
+{t:'Der Riese in Oregon',a:'Schwarze Hallimasch-Schnüre unter der Rinde',x:`Ein paar Wochen später gehen Jonas und Oma wieder in den Wald. An einem toten Fichtenstumpf wachsen dichte Büschel honigbrauner Pilze. „Hallimasch“, sagt Oma. „Und der ist kein so netter Partner.“
+
+Sie zieht ein Stück lose Rinde vom Stumpf. Darunter laufen schwarze Schnüre, dick wie Schnürsenkel, kreuz und quer über das Holz. „Damit wandert der Hallimasch durch den Boden, von Baum zu Baum. Ist ein Baum schwach, dringt er ein und lässt ihn absterben. Danach zersetzt er das Holz.“
+
+„Ist das schlimm?“
+
+„Für den einzelnen Baum schon. Für den Wald nicht immer. Der Hallimasch räumt auf und macht aus totem Holz wieder Erde. Aber jetzt kommt das Beste.“
+
+Im Jahr 1998 wunderten sich Forscher in den Blue Mountains im US-Bundesstaat Oregon. Auf großen Flächen starben Nadelbäume ab, immer an den gleichen Stellen. Unter der Rinde fanden sie überall Hallimasch-Schnüre. Sie nahmen viele Proben und untersuchten das Erbgut der Pilze.
+
+Das Ergebnis war unglaublich. Fast alle Proben stammten von ein und demselben Pilz. Ein einziges Lebewesen hatte sich unter der Erde ausgebreitet, auf fast zehn Quadratkilometern. Das ist so groß wie über tausend Fußballfelder.
+
+„Das ist ein Pilz?“, fragt Jonas ungläubig.
+
+„Ein einziger. Er gilt als eines der größten Lebewesen der Welt. Forscher schätzen, dass er mehrere tausend Jahre alt ist. Er wuchs schon dort, als bei uns noch die Römer lebten, vielleicht sogar viel länger.“
+
+Auch in Europa gibt es solche Riesen. Im Schweizerischen Nationalpark fanden Forscher einen Hallimasch, der etwa 800 Meter lang und 500 Meter breit ist.
+
+Jonas schaut lange auf die schwarzen Schnüre. „Und keiner sieht ihn“, sagt er leise. „Nur im Herbst, wenn er seine Pilze rausschiebt.“`},
+{t:'Das Licht im toten Holz',a:'Morsches Holz leuchtet grünlich in der Nacht',x:`Am Abend sitzen Jonas und Oma auf der Terrasse. Oma hat ein Stück morsches Holz vom Hallimasch-Stumpf mitgebracht. „Jetzt zeige ich dir ein Geheimnis“, sagt sie. „Aber wir brauchen Geduld.“
+
+Sie schalten alle Lichter aus und setzen sich ins Dunkle. Zuerst sieht Jonas gar nichts. Nach ein paar Minuten gewöhnen sich seine Augen an die Nacht. Dann sieht er es: Das Holz leuchtet. Ganz schwach, grünlich, wie ein Geist.
+
+„Das ist das Pilzgeflecht vom Hallimasch“, flüstert Oma. „Es kann selbst Licht machen, wie ein Glühwürmchen. Die Leute nannten das früher Leuchtholz oder Fuchsfeuer.“
+
+Warum der Pilz leuchtet, ist bis heute nicht ganz geklärt. Vielleicht lockt das Licht Insekten an, die seine Sporen verbreiten. Vielleicht ist es auch nur ein Nebeneffekt.
+
+Oma kennt zwei Geschichten dazu. Im Jahr 1775 baute ein Erfinder in Amerika eines der ersten U-Boote der Welt. Es hieß „Turtle“, die Schildkröte. Unter Wasser durfte darin keine Kerze brennen, denn die hätte die Luft verbraucht. Deshalb machte man die Anzeigen mit Leuchtholz sichtbar. Und im Ersten Weltkrieg sollen Soldaten kleine Stücke Leuchtholz an ihre Helme gesteckt haben, um sich in den dunklen Gräben nicht anzurempeln.
+
+Jonas starrt auf das grüne Leuchten. „Heute Morgen hatte ich schlechte Laune, weil keine Pilze da waren“, sagt er. „Dabei war der ganze Wald voller Pilz.“
+
+Oma lacht leise. „So ist es. Die Pilze, die wir sammeln, sind nur das, was wir sehen. Der größte Teil ist unsichtbar. Er verbindet die Bäume, räumt den Wald auf und leuchtet manchmal sogar in der Nacht.“
+
+Bevor Jonas ins Bett geht, legt er das Holz auf seine Fensterbank. Im Dunkeln leuchtet es noch lange weiter.`}],
+q:[{q:'Was ist das Myzel?',o:['Das Pilzgeflecht unter der Erde, der eigentliche Pilz','Ein giftiger Pilz','Die Rinde eines Baumes'],a:0},
+{q:'Was gibt der Baum dem Pilz bei der Mykorrhiza?',o:['Wasser','Zucker','Sporen'],a:1},
+{q:'Was ist das Besondere am Hallimasch in Oregon?',o:['Er ist der giftigste Pilz der Welt','Er ist eines der größten Lebewesen der Welt','Er wächst nur unter Wasser'],a:1}]});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
