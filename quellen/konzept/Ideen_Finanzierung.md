@@ -18,4 +18,11 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 - Gewerbe anmelden und Steuern (Kleinunternehmer-Regel): kurz beim Finanzamt oder einer Steuerberatung nachfragen.
 - Vogelstimmen von xeno-canto: Lizenzen prüfen, ob „nicht kommerziell“ dabei ist (betrifft z. B. eine Unterstützer-Version).
 
+## Rahmen beim Nutzer
+- Der Nutzer hat bereits einen kleinen landwirtschaftlichen Betrieb. Einnahmen aus dem Spiel sollen später dort eingegliedert werden (mit Steuerberatung klären, ob das steuerlich zur Landwirtschaft passt oder getrennt läuft).
+- Wunsch: einen gemeinnützigen Verein gründen. Passende Zwecke wären Volksbildung, Natur- und Umweltschutz sowie Heimatpflege und Heimatkunde (altes Wissen bewahren). Für ein eingetragener Verein (e.V.) braucht man 7 Gründungsmitglieder, eine Satzung und die Anerkennung der Gemeinnützigkeit durch das Finanzamt. Dann sind Spendenquittungen und viele Fördergelder möglich.
+- Vorher klären: Wem gehört das Spiel? Möglich ist, dass der Nutzer die Rechte behält und der Verein das Spiel nutzen und verbreiten darf.
+
 ## Weitere Ideen (werden hier ergänzt)
+- Kurse auf dem Hof oder über den Verein: Imkern mit Opa-Wissen, Holz machen, Pilz- und Kräuterwanderungen. Das Spiel macht neugierig, der Kurs zeigt es echt.
+- Großeltern-Nachmittage im Verein, bei denen Wissen erzählt und für das Spiel aufgenommen wird.
