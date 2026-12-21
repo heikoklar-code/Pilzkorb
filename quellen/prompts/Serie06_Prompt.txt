@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+1. wolf.png: Europäischer Wolf (grau-beige, helle Wangen, dunkler Sattel), stehend, Seitenansicht
+2. waschbaer.png: Waschbär mit schwarzer Gesichtsmaske und geringeltem Schwanz, sitzend
+3. maeusebussard.png: Mäusebussard sitzend, braun mit hellem Brustband
+4. rotmilan.png: Rotmilan im Flug von unten, rostroter tief gegabelter Schwanz, weiße Flügelfelder
+5. wasseramsel.png: Wasseramsel auf einem nassen Stein, dunkelbraun mit weißem Latz
+6. waldschnepfe.png: Waldschnepfe am Boden, laubbraun gemustert, langer gerader Schnabel
+7. schwarzstorch.png: Schwarzstorch stehend, schwarz glänzend, weißer Bauch, roter Schnabel und rote Beine
+8. kreuzspinne.png: Gartenkreuzspinne von oben mit deutlichem weißen Kreuz auf dem Hinterleib, ohne Netz
+9. waldeidechse.png: Waldeidechse auf einem Stück Rinde, braun mit dunklem Seitenband
+10. gelbbauchunke.png: Gelbbauchunke, leicht gedreht, damit man den grauen Rücken und den gelb-schwarz gefleckten Bauch sieht
+11. admiral.png: Admiral (Schmetterling) mit geöffneten Flügeln von oben, schwarz mit roter Binde und weißen Flecken
+12. schillerfalter.png: Großer Schillerfalter mit geöffneten Flügeln von oben, blau-violett schillernd mit weißer Binde
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie06_Pilzkorb.zip

@@ -1,0 +1,20 @@
+# Pilzkorb – Arbeitsweise (dauerhafte Wünsche des Nutzers)
+
+- Immer auf Deutsch antworten, einfach und ohne Fachwörter erklären (Nutzer ist Anfänger). Eigene Vorschläge sind erwünscht.
+- Das ganze Spiel steckt in `index.html`. Bilder liegen in `img/motive/` (WebP, 360x360, durchsichtig). Anleitung und Kochbuch werden aus `quellen/` erzeugt (siehe `quellen/LIESMICH.md`).
+
+## Nach jeder Änderung
+1. Im Browser im Querformat testen (760x340 und 844x390).
+2. Auf `main` speichern.
+3. Das Claude-Artefakt „Pilzkorb“ neu veröffentlichen (https://claude.ai/artifact/VhFdXYQQgdVHo8FmnWfUKK, öffentlich geteilt, nur geänderte Dateien schicken).
+4. Anleitung und Kochbuch mit anpassen.
+5. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
+
+## Bilder von ChatGPT
+- Immer schon den Prompt für die NÄCHSTE Bildserie mitliefern, bevor der Nutzer das Ergebnis der letzten Serie schickt.
+- Jeder Prompt endet mit „Nenne die ZIP-Datei genau: SerieNN_Pilzkorb.zip“ (die ersten 8 Buchstaben müssen die Serie eindeutig zeigen).
+- Prompts IMMER als Datei liefern (Fenster mit Download-Symbol): als `quellen/prompts/SerieNN_Prompt.txt` speichern und mit SendUserFile (display: attach) schicken, nicht nur als Text im Chat.
+
+## Inhaltliche Festlegungen
+- Abendsegler und andere Nachttiere gehören zur Nachtwanderung (Laterne).
+- Das Verwechslungsquiz findet bei der Beraterin (Reiter Wissen) statt.
