@@ -682,6 +682,7 @@ const genMap=()=>{
   const rare=avail.filter(k=>SP[k].need);
   for(let i=0;i<goods;i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
   if(se===0||se===3){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&R()<.5)put('krempl',HAB.krempl.p)}
+  {const pz=Object.keys(SP).filter(k=>SP[k].poison&&!SP[k].h&&k!=='flieg'&&k!=='krempl'&&SP[k].s.includes(se)&&HAB[k]);if(pz.length&&R()<.45){const k=rnd(pz);put(k,HAB[k].p)}}
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
@@ -2139,7 +2140,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21j';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21k';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2708,6 +2709,164 @@ VQ.push(
  {id:'aurora',a:'aurorafalter',b:'zitronenfalter',q:'Woran erkennst du den Aurorafalter im Frühling?',
   o:['Er ist weiß mit leuchtend orangen Flügelspitzen. Der Zitronenfalter ist ganz gelb.','Er ist ganz gelb wie eine Zitrone.','Er hat große Augenflecken.'],
   x:'Im Frühling fliegen beide gleichzeitig. Nur das Männchen des <b>Aurorafalters</b> hat die orangen Spitzen. Das Männchen des <b>Zitronenfalters</b> ist zitronengelb, das Weibchen blass grünlich.'});
+// ===== Runde 13: Bildserien 9, 10 und 11 – echte Bilder für Markt und Schätze, neue Pilze, Kräuter und Tiere =====
+['gold','kiste','schuhe','topf','messer','stand','buch','garten',
+ 'mehlraesling','kernbeisser','baumlaeufer','trauermantel',
+ 'nebelkappe','gruenling','rotfussroehrling','riesenporling','iltis','mufflon','mausohr','sperlingskauz','gimpel','hohltaube','heldbock','ameisenloewe',
+ 'ziegenlippe','trompetenpfifferling','knolle_gelb','spitzmorchel','spitzwegerich','gundermann','auerhuhn','schlingnatter','zauneidechse','wendehals','bergfink','totengraeber'
+].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ mehlraesling:{n:'Mehlräsling',p:3,s:[3,0],need:4,f:'Der Mehlräsling riecht kräftig nach frischem Mehl. Seine Lamellen laufen am Stiel herab und werden rosa. Nur für Kenner, denn es gibt giftige weiße Doppelgänger.'},
+ rotfussroehrling:{n:'Rotfußröhrling',p:2,s:[3,0],need:2,f:'Der Rotfußröhrling hat gelbe Röhren und einen Stiel, der unten rot ist. In den Rissen seines Huts schimmert es rötlich.'},
+ ziegenlippe:{n:'Ziegenlippe',p:2,s:[3,0],need:2,f:'Die Ziegenlippe hat einen samtigen, olivbraunen Hut und weite, leuchtend gelbe Röhren.'},
+ trompetenpfifferling:{n:'Trompetenpfifferling',p:3,s:[0,1],need:4,f:'Der Trompetenpfifferling hat einen grau-braunen Trichter und einen hohlen, gelben Stiel. Er wächst spät im Jahr, oft in großen Gruppen.'},
+ spitzmorchel:{n:'Spitzmorchel',p:4,s:[2],need:4,f:'Die Spitzmorchel hat einen spitzen, dunklen Hut mit Rippen von oben nach unten. Sie ist innen hohl und nur gut gegart essbar.'},
+ nebelkappe:{n:'Nebelkappe',poison:1,s:[0],f:'Die Nebelkappe wurde früher gegessen. Heute weiß man, dass sie oft Bauchweh macht und schädliche Stoffe enthält.'},
+ gruenling:{n:'Grünling',poison:1,s:[0],f:'Der Grünling galt lange als guter Speisepilz. Dann wurden Menschen schwer krank, die viel davon gegessen hatten. Heute gilt er als giftig.'},
+ knolle_gelb:{n:'Gelber Knollenblätterpilz',poison:1,s:[3,0],f:'Der Gelbe Knollenblätterpilz riecht nach rohen Kartoffeln. Er ist nicht so gefährlich wie der grüne, aber trotzdem kein Speisepilz.'},
+ spitzwegerich:{cat:'roh',n:'Spitzwegerich',h:1,vis:1,p:1,s:[2,3],f:'Spitzwegerich hat lange, schmale Blätter mit Längsrippen. Ein zerdrücktes Blatt kühlt einen Mückenstich.'},
+ gundermann:{cat:'roh',n:'Gundermann',h:1,vis:1,p:1,s:[2,3],f:'Gundermann kriecht über den Boden und hat rundliche, gekerbte Blätter und kleine lila Blüten. Er schmeckt kräftig würzig, man nimmt nur wenig davon.'}});
+Object.assign(HAB,{
+ mehlraesling:{p:['altebuche','fichten','lichtung'],t:'in Wäldern, oft in der Nähe von Steinpilzen'},
+ rotfussroehrling:{p:['altebuche','fichten','birken'],t:'in Laub- und Nadelwäldern'},
+ ziegenlippe:{p:['altebuche','fichten','farn'],t:'in Laub- und Nadelwäldern'},
+ trompetenpfifferling:{p:['fichten','moosfels'],t:'in feuchten Nadelwäldern auf Moos'},
+ spitzmorchel:{p:['fichten','lichtung'],t:'in Nadelwäldern und auf Rindenmulch'},
+ nebelkappe:{p:['altebuche','fichten'],t:'in Hexenringen im Laub'},
+ gruenling:{p:['kiefer'],t:'auf sandigem Boden unter Kiefern'},
+ knolle_gelb:{p:['altebuche','kiefer','fichten'],t:'unter Buchen, Eichen und Kiefern'},
+ spitzwegerich:{p:['lichtung','birken'],t:'auf Wiesen und an Wegrändern'},
+ gundermann:{p:['altebuche','bach','lichtung'],t:'an feuchten, schattigen Waldrändern'}});
+Object.assign(VERB,{spitzwegerich:['waschen','hacken'],gundermann:['waschen','zupfen']});
+Object.assign(REC,{
+ wegsirup:{lv:1,n:'Spitzwegerich-Honig',need:{spitzwegerich:3},p:6,t:'Junge Blätter klein schneiden und in Honig ziehen lassen. Ein altes Hausmittel gegen Husten.',k:'schale'},
+ kraeuterquark:{lv:2,n:'Wildkräuter-Quark',need:{gundermann:1,spitzwegerich:1,sauer:1},p:9,t:'Wildkräuter fein hacken und unter Quark rühren. Vom Gundermann nur wenig nehmen.',k:'schale'}});
+Object.assign(SURP,{
+ riesenporling:{n:'Riesenporling',t:'Am Fuß einer alten Buche wächst ein riesiger <b>Riesenporling</b>, so groß wie ein Autoreifen.'},
+ kernbeisser:{n:'Kernbeißer',t:'Knack! Ein <b>Kernbeißer</b> knackt mit seinem dicken Schnabel einen Kirschkern.'},
+ baumlaeufer:{n:'Waldbaumläufer',t:'Ein kleiner <b>Waldbaumläufer</b> klettert in Spiralen einen Baumstamm hinauf.'},
+ iltis:{n:'Iltis',t:'Ein <b>Iltis</b> mit heller Gesichtsmaske schnuppert am Bachufer nach Fröschen.'},
+ mufflon:{n:'Mufflon',rar:.5,t:'Auf einem felsigen Hang steht ein <b>Mufflon</b>-Widder mit gewaltigen, gebogenen Hörnern. +2.',p:2},
+ mausohr:{n:'Großes Mausohr',nacht:1,t:'Eine große Fledermaus fliegt dicht über den Boden: ein <b>Großes Mausohr</b> auf Käferjagd.'},
+ sperlingskauz:{n:'Sperlingskauz',t:'Auf einer Fichtenspitze sitzt eine Eule, kaum größer als ein Spatz: ein <b>Sperlingskauz</b>! +2.',p:2},
+ gimpel:{n:'Gimpel',t:'Ein <b>Gimpel</b> mit leuchtend roter Brust knabbert an Knospen.'},
+ hohltaube:{n:'Hohltaube',t:'Aus einer alten Spechthöhle schaut eine <b>Hohltaube</b> und ruft dumpf „huhu-u“.'},
+ heldbock:{n:'Großer Eichenbock',ws:1,rar:.5,t:'An einer uralten Eiche krabbelt ein riesiger <b>Großer Eichenbock</b> mit langen Fühlern. Streng geschützt! +3.',p:3},
+ auerhuhn:{n:'Auerhuhn',rar:.2,t:'Mit lautem Flügelschlag fliegt ein großer <b>Auerhahn</b> auf. Er ist sehr selten geworden. +3.',p:3},
+ schlingnatter:{n:'Schlingnatter',ws:1,t:'Auf einem sonnigen Stein liegt eine <b>Schlingnatter</b>. Sie ist ungiftig, aber sie beißt, wenn man sie greift. Nur anschauen! +2.',p:2},
+ zauneidechse:{n:'Zauneidechse',ws:1,t:'Eine grüne <b>Zauneidechse</b> sonnt sich am Waldrand.'},
+ wendehals:{n:'Wendehals',ws:1,t:'Ein <b>Wendehals</b> dreht seinen Kopf wie eine Schlange hin und her. +2.',p:2},
+ bergfink:{n:'Bergfink',t:'Ein Schwarm <b>Bergfinken</b> sucht unter den Buchen nach Bucheckern.'}});
+Object.assign(PREF2,{riesenporling:['altebuche','stumpf'],kernbeisser:['altebuche','birken'],baumlaeufer:['altebuche','fichten','totholz'],iltis:['bach','totholz'],mufflon:['moosfels','kiefer'],sperlingskauz:['fichten'],gimpel:['birken','fichten'],hohltaube:['altebuche','totholz'],heldbock:['altebuche','totholz'],auerhuhn:['fichten','kiefer'],schlingnatter:['moosfels','lichtung'],zauneidechse:['lichtung','moosfels'],wendehals:['lichtung','birken'],bergfink:['altebuche']});
+NACHT.iltis=[0,1,2,3];NACHT.mausohr=[2,3,0];NFLY.push('mausohr');
+Object.assign(KT,{
+ trauermantel:{n:'Trauermantel',g:'i',s:[2,3],t:'Ein dunkler <b>Trauermantel</b> mit hellem Flügelrand sonnt sich an einem Birkenstamm.'},
+ ameisenloewe:{n:'Ameisenlöwe',g:'b',t:'Im trockenen Sand ist ein kleiner Trichter. Ganz unten wartet ein <b>Ameisenlöwe</b> mit seinen Zangen.'},
+ totengraeber:{n:'Totengräber',g:'b',t:'Ein schwarz-orange gestreifter <b>Totengräber</b>-Käfer krabbelt unter dem Holz hervor.'}});
+Object.assign(WIS,{
+ mehlraesling:['Er riecht stark nach frischem Mehl.','Seine Lamellen laufen am Stiel herab und werden rosa.','Er wächst oft dort, wo auch Steinpilze stehen.'],
+ rotfussroehrling:['Sein Stiel ist unten rot.','Sein Hut reißt oft auf, dann sieht man rotes Fleisch.','Er wird schnell weich und ist darum oft von Schimmel befallen.'],
+ ziegenlippe:['Ihr Hut fühlt sich samtig an wie eine Ziegenlippe.','Ihre Röhren sind leuchtend gelb und weit.','Sie ist ein Röhrling wie der Steinpilz.'],
+ trompetenpfifferling:['Sein Stiel ist hohl und gelb.','Er wächst oft im Moos unter Fichten.','Er ist ein Verwandter von Pfifferling und Totentrompete.'],
+ spitzmorchel:['Ihr Hut ist spitz und hat Rippen von oben nach unten.','Sie wächst im Frühling.','Sie ist innen ganz hohl.'],
+ nebelkappe:['Ihr Hut ist grau wie Nebel.','Sie wächst oft in großen Kreisen, den Hexenringen.','Sie riecht süßlich-unangenehm.'],
+ gruenling:['Er ist gelbgrün mit schwefelgelben Lamellen.','Er wächst spät im Jahr unter Kiefern.','Er gilt heute als giftig.'],
+ knolle_gelb:['Sein Hut ist blass zitronengelb.','Er riecht nach rohen Kartoffeln.','Am Stiel hat er eine runde Knolle mit Rand.'],
+ spitzwegerich:['Seine Blätter sind lang und schmal mit Längsrippen.','Ein zerdrücktes Blatt hilft bei Mückenstichen.','Aus ihm macht man Hustensaft.'],
+ gundermann:['Er kriecht wie eine Ranke über den Boden.','Er blüht im Frühling mit kleinen lila Blüten.','Er riecht beim Zerreiben stark würzig.'],
+ riesenporling:['Er kann über einen Meter breit werden.','Er wächst am Fuß alter Buchen.','Er macht das Holz der Wurzeln morsch.'],
+ kernbeisser:['Er hat einen riesigen, kegelförmigen Schnabel.','Er knackt sogar Kirschkerne.','Er ist unser größter Fink.'],
+ baumlaeufer:['Er klettert immer nur aufwärts, in Spiralen um den Stamm.','Sein Schnabel ist dünn und gebogen.','Er stützt sich beim Klettern auf seinen steifen Schwanz.'],
+ iltis:['Er hat eine helle Gesichtsmaske.','Er jagt gern Frösche und Kröten.','Bei Gefahr verbreitet er einen sehr starken Geruch.'],
+ mufflon:['Der Widder hat große, schneckenförmig gebogene Hörner.','Er ist ein Wildschaf.','Er stammt ursprünglich von Inseln im Mittelmeer.'],
+ mausohr:['Es ist eine unserer größten Fledermäuse.','Es fängt Laufkäfer direkt vom Boden.','Im Sommer lebt es oft in großen Gruppen auf Kirchendachböden.'],
+ sperlingskauz:['Er ist unsere kleinste Eule, kaum größer als ein Spatz.','Er jagt auch am Tag.','Er hat keine Federohren.'],
+ gimpel:['Das Männchen hat eine leuchtend rote Brust und eine schwarze Kappe.','Er heißt auch Dompfaff.','Er frisst Knospen und Samen.'],
+ hohltaube:['Sie brütet in alten Spechthöhlen.','Sie hat keinen weißen Fleck am Hals.','Sie ist kleiner als die Ringeltaube.'],
+ heldbock:['Er ist einer unserer größten Käfer.','Seine Fühler sind länger als sein Körper.','Seine Larven leben jahrelang im Holz alter Eichen.'],
+ auerhuhn:['Es ist unser größter Hühnervogel.','Der Hahn hat eine rote Augenbraue.','Im Frühling balzt der Hahn mit gefächertem Schwanz.'],
+ schlingnatter:['Sie ist ungiftig.','Sie hat runde Pupillen.','Sie umschlingt ihre Beute, daher ihr Name.'],
+ zauneidechse:['Das Männchen hat im Frühling grüne Seiten.','Sie legt Eier in warmen Sand.','Sie liebt sonnige Waldränder.'],
+ wendehals:['Er dreht seinen Hals wie eine Schlange.','Er gehört zu den Spechten, kann aber keine Höhlen hacken.','Er frisst vor allem Ameisen.'],
+ bergfink:['Er kommt im Winter aus dem Norden zu uns.','Er hat eine orange Brust und einen weißen Bauch.','Er frisst gern Bucheckern.'],
+ trauermantel:['Seine Flügel sind dunkel mit einem hellen Rand.','Vor dem hellen Rand hat er blaue Punkte.','Er überwintert als Falter.'],
+ ameisenloewe:['Er baut einen Trichter im Sand.','Ameisen rutschen hinein und werden gepackt.','Aus ihm wird später die Ameisenjungfer.'],
+ totengraeber:['Er ist schwarz mit orangen Streifen.','Er vergräbt tote Mäuse und Vögel.','Er riecht ein totes Tier schon von weitem.']});
+Object.assign(WX,{
+ mehlraesling:['Weiße Trichterlinge sehen ähnlich aus und sind giftig. Darum sammeln ihn nur Kenner.','Clitopilus prunulus','Er wächst oft in der Nähe von Steinpilzen. Pilzsammler sehen ihn darum gern.'],
+ rotfussroehrling:['Er gehört zu den Filzröhrlingen. Alte Pilze sammelt man nicht, denn sie verderben schnell.','Xerocomellus chrysenteron','Drückt man auf die Röhren, laufen sie blau an. Das ist harmlos.'],
+ ziegenlippe:['Mit dem Rotfußröhrling ist sie nah verwandt. Ihr Stiel ist aber nicht rot.','Xerocomus subtomentosus','Ihre Röhren sind so weit, dass man sie mit bloßem Auge gut sieht.'],
+ trompetenpfifferling:['Er lässt sich gut trocknen und schmeckt dann besonders würzig.','Craterellus tubaeformis','„tubaeformis“ heißt trompetenförmig.'],
+ spitzmorchel:['Roh ist sie giftig. Morcheln müssen immer gut durchgegart werden.','Morchella elata','Nach Waldbränden wachsen Spitzmorcheln manchmal in riesigen Mengen.'],
+ nebelkappe:['Sie enthält Stoffe, die das Erbgut schädigen können.','Clitocybe nebularis','„nebularis“ heißt neblig, wegen ihrer grauen Farbe.'],
+ gruenling:['Wer viel davon isst, kann Muskelschwäche bekommen. Erst nach Jahren hat man das herausgefunden.','Tricholoma equestre','Er heißt auch Grüner Ritterling. Er gehört zu den Ritterlingen.'],
+ knolle_gelb:['Seine Knolle hat einen scharfen Rand wie ein Sockel.','Amanita citrina','Er enthält kaum Gift, wird aber leicht mit dem tödlich giftigen Grünen Knollenblätterpilz verwechselt.'],
+ spitzwegerich:['Seine Blätter enthalten Schleimstoffe, die den Hals beruhigen.','Plantago lanceolata','Zieht man an einem Blatt, kommen lange Fäden heraus. Daran erkennt man ihn sicher.'],
+ gundermann:['Früher gab man ihn ins Bier, bevor man Hopfen nahm.','Glechoma hederacea','Für Pferde ist er giftig. Menschen essen nur kleine Mengen als Gewürz.'],
+ riesenporling:['Junge, weiche Stücke kann man essen. Ältere sind zäh wie Leder.','Meripilus giganteus','An Druckstellen wird er schwarz.'],
+ kernbeisser:['Sein Schnabel drückt so stark zu wie eine Zange. Er knackt Kerne, die ein Mensch nur mit dem Hammer aufbekommt.','Coccothraustes coccothraustes','Er ist scheu und sitzt meist hoch oben in den Baumkronen.'],
+ baumlaeufer:['Oben angekommen fliegt er zum Fuß des nächsten Baumes und klettert wieder hoch.','Certhia familiaris','Der Kleiber kann kopfüber nach unten laufen. Der Baumläufer kann das nicht.'],
+ iltis:['Aus gezähmten Iltissen wurde das Frettchen.','Mustela putorius','Er legt Vorräte an: Frösche, die er durch einen Biss gelähmt hat.'],
+ mufflon:['Mufflons wurden vor etwa 100 Jahren für die Jagd in Deutschland ausgesetzt.','Ovis gmelini musimon','Wo Wölfe leben, verschwinden Mufflons oft wieder. Sie können auf flachem Land schlecht flüchten.'],
+ mausohr:['Es hört das Rascheln der Käfer im Laub und landet zum Fangen auf dem Boden.','Myotis myotis','Es ist streng geschützt. Viele Kirchengemeinden lassen ihre Dachböden für Mausohren offen.'],
+ sperlingskauz:['Im Herbst legt er Vorratskammern mit Mäusen in Baumhöhlen an.','Glaucidium passerinum','Kleine Vögel erkennen ihn und rufen alle laut, um ihn zu verjagen.'],
+ gimpel:['Er singt leise und flötend. Früher brachten Menschen Gimpeln sogar Lieder bei.','Pyrrhula pyrrhula','Im Winter kommt er gern an Futterhäuser.'],
+ hohltaube:['Sie braucht alte Wälder mit Schwarzspechthöhlen.','Columba oenas','Die Ringeltaube hat einen weißen Halsfleck und weiße Streifen auf den Flügeln. Die Hohltaube nicht.'],
+ heldbock:['Er braucht sehr alte, sonnige Eichen. Davon gibt es nur noch wenige.','Cerambyx cerdo','Seine Larven fressen drei bis fünf Jahre lang daumendicke Gänge ins Holz.'],
+ auerhuhn:['Es frisst im Winter fast nur Kiefernnadeln.','Tetrao urogallus','In Deutschland lebt es nur noch in wenigen Gebirgen. Es braucht große, ruhige Wälder mit Heidelbeeren.'],
+ schlingnatter:['Sie wird oft für eine Kreuzotter gehalten und darum leider erschlagen.','Coronella austriaca','Sie bringt lebende Junge zur Welt, so wie die Kreuzotter.'],
+ zauneidechse:['Bei Gefahr kann sie ihren Schwanz abwerfen.','Lacerta agilis','Die Eier werden nur von der Sonne ausgebrütet.'],
+ wendehals:['Bei Gefahr zischt er und windet den Hals wie eine Schlange. So erschreckt er Feinde.','Jynx torquilla','Er überwintert in Afrika.'],
+ bergfink:['In manchen Wintern kommen Millionen Bergfinken, wenn es viele Bucheckern gibt.','Fringilla montifringilla','Er ist ein naher Verwandter des Buchfinken.'],
+ trauermantel:['In England heißt er „Camberwell Beauty“, nach einem Ort, wo er einmal gefunden wurde.','Nymphalis antiopa','Er trinkt gern den süßen Saft, der aus verletzten Bäumen läuft.'],
+ ameisenloewe:['Er hat keinen After. Erst als erwachsenes Tier gibt er seinen Abfall ab.','Myrmeleontidae (Larve)','Er kann nur rückwärts laufen.'],
+ totengraeber:['Die Eltern füttern ihre Larven sogar mit vorverdautem Futter.','Nicrophorus vespillo','Er hilft mit, den Wald sauber zu halten.']});
+VQ.push(
+ {id:'mehl',a:'mehlraesling',b:'mai',q:'Mehlräsling und Mairitterling riechen beide nach Mehl. Wie unterscheidest du sie?',
+  o:['Der Mairitterling wächst im Frühling. Der Mehlräsling wächst im Sommer und Herbst und hat herablaufende, rosa Lamellen.','Der Mehlräsling wächst nur im Mai.','Beide wachsen nur im Winter.'],
+  x:'Der <b>Mairitterling</b> heißt so, weil er im Frühling wächst. Der <b>Mehlräsling</b> kommt später. Seine rosa Lamellen laufen weit am Stiel herab.'},
+ {id:'fink',a:'kernbeisser',b:'gimpel',q:'Kernbeißer und Gimpel haben beide einen dicken Schnabel. Woran unterscheidest du sie?',
+  o:['Der Kernbeißer ist braun-orange mit riesigem Schnabel. Der Gimpel hat eine leuchtend rote Brust und eine schwarze Kappe.','Der Kernbeißer hat eine rote Brust.','Der Gimpel ist braun und hat einen riesigen Schnabel.'],
+  x:'Der <b>Kernbeißer</b> knackt mit seinem riesigen Schnabel sogar Kirschkerne. Der <b>Gimpel</b> frisst lieber Knospen.'},
+ {id:'kletterer',a:'baumlaeufer',b:'kleiber',q:'Woran unterscheidest du Waldbaumläufer und Kleiber?',
+  o:['Der Baumläufer klettert nur aufwärts und hat einen dünnen, gebogenen Schnabel. Der Kleiber läuft auch kopfüber nach unten.','Der Baumläufer läuft immer kopfüber.','Der Kleiber hat einen gebogenen Schnabel.'],
+  x:'<b>Kopfüber nach unten</b> kann nur der Kleiber. Der <b>Baumläufer</b> klettert in Spiralen nach oben und stützt sich dabei auf seinen Schwanz wie ein Specht.'},
+ {id:'trauer',a:'trauermantel',b:'admiral',q:'Woran unterscheidest du Trauermantel und Admiral?',
+  o:['Der Trauermantel hat einen hellen, cremegelben Flügelrand. Der Admiral hat eine rote Binde und weiße Flecken.','Der Admiral hat einen gelben Rand.','Der Trauermantel ist rot-weiß gestreift.'],
+  x:'Beide sind dunkel. Der helle <b>Saum</b> wie ein Mantelrand verrät den <b>Trauermantel</b>. Der <b>Admiral</b> trägt eine rote Binde.'},
+ {id:'iltis',a:'iltis',b:'steinmarder',q:'Woran unterscheidest du Iltis und Steinmarder?',
+  o:['Der Iltis hat eine helle Gesichtsmaske. Der Steinmarder hat einen weißen Fleck an der Kehle.','Der Iltis hat einen weißen Kehlfleck.','Der Steinmarder hat eine Gesichtsmaske.'],
+  x:'<b>Maske im Gesicht</b>: Iltis. <b>Weißer Latz</b>: Steinmarder. Der Iltis lebt gern am Wasser und jagt Frösche.'},
+ {id:'fledermaus',a:'mausohr',b:'langohr',q:'Woran unterscheidest du Großes Mausohr und Braunes Langohr?',
+  o:['Das Langohr hat riesige Ohren, fast so lang wie sein Körper. Das Mausohr ist größer und hat kürzere Ohren.','Das Mausohr hat die längeren Ohren.','Beide haben gar keine Ohren.'],
+  x:'Die Ohren des <b>Langohrs</b> sind fast so lang wie sein ganzer Körper. Das <b>Mausohr</b> ist eine der größten Fledermäuse bei uns.'},
+ {id:'kauz',a:'sperlingskauz',b:'eule',q:'Woran unterscheidest du Sperlingskauz und Waldkauz?',
+  o:['Der Sperlingskauz ist winzig, kaum größer als ein Spatz, und hat gelbe Augen. Der Waldkauz ist viel größer und hat dunkle Augen.','Der Waldkauz ist kleiner.','Der Sperlingskauz hat lange Federohren.'],
+  x:'Der <b>Sperlingskauz</b> ist unsere kleinste Eule. Der <b>Waldkauz</b> ist etwa so groß wie eine Krähe.'},
+ {id:'taube',a:'hohltaube',b:'ringeltaube',q:'Woran unterscheidest du Hohltaube und Ringeltaube?',
+  o:['Die Ringeltaube hat einen weißen Fleck am Hals und weiße Streifen auf den Flügeln. Die Hohltaube hat beides nicht.','Die Hohltaube hat einen weißen Halsring.','Die Ringeltaube ist grün.'],
+  x:'Der weiße <b>Halsring</b> gab der Ringeltaube ihren Namen. Die <b>Hohltaube</b> brütet in Baumhöhlen, daher ihr Name.'},
+ {id:'filz',a:'ziegenlippe',b:'rotfussroehrling',q:'Woran unterscheidest du Ziegenlippe und Rotfußröhrling?',
+  o:['Der Rotfußröhrling hat einen Stiel, der unten rot ist. Bei der Ziegenlippe ist der Stiel hell.','Die Ziegenlippe hat einen roten Fuß.','Der Rotfußröhrling hat Lamellen.'],
+  x:'Der Name sagt es: Der <b>Rotfußröhrling</b> hat einen roten Fuß. Beide haben gelbe Röhren und sind essbar.'},
+ {id:'trompete',a:'trompetenpfifferling',b:'pfiff',q:'Woran unterscheidest du Trompetenpfifferling und Pfifferling?',
+  o:['Der Pfifferling ist ganz dottergelb. Der Trompetenpfifferling hat einen grau-braunen Hut und einen hohlen gelben Stiel.','Der Trompetenpfifferling ist ganz gelb.','Der Pfifferling ist schwarz.'],
+  x:'Beide sind Speisepilze mit Leisten statt Lamellen. Der <b>Trompetenpfifferling</b> wächst später im Jahr, oft noch im Winter.'},
+ {id:'knollegelb',a:'knolle_gelb',b:'knolle',q:'Woran unterscheidest du Gelben und Grünen Knollenblätterpilz?',
+  o:['Der Gelbe ist blass zitronengelb und riecht nach rohen Kartoffeln. Der Grüne ist olivgrün und tödlich giftig.','Der Gelbe ist tödlicher.','Der Grüne riecht nach Kartoffeln.'],
+  x:'Merke: <b>Kein Knollenblätterpilz kommt in den Korb</b>. Der Gelbe ist zwar nicht so gefährlich, aber eine kleine Verwechslung mit dem Grünen kann tödlich sein.'},
+ {id:'morcheln',a:'spitzmorchel',b:'morchel',q:'Woran unterscheidest du Spitzmorchel und Speisemorchel?',
+  o:['Die Spitzmorchel ist spitz und dunkel mit Längsrippen. Die Speisemorchel ist rundlich und hell mit Waben.','Die Speisemorchel ist spitz.','Die Spitzmorchel hat Lamellen.'],
+  x:'Beide sind hohl und nur gut gegart essbar. Achtung vor der <b>Frühjahrslorchel</b>: Ihr Hut ist hirnartig gewunden.'},
+ {id:'natter',a:'schlingnatter',b:'kreuzotter',q:'Woran unterscheidest du Schlingnatter und Kreuzotter?',
+  o:['Die Schlingnatter hat runde Pupillen und Flecken auf dem Rücken. Die Kreuzotter hat ein Zickzackband und schlitzförmige Pupillen.','Die Schlingnatter hat ein Zickzackband.','Die Kreuzotter hat runde Pupillen.'],
+  x:'<b>Zickzack und Schlitzpupille</b>: Kreuzotter. <b>Flecken und runde Pupille</b>: Schlingnatter. Am besten: Abstand halten und nur anschauen. Beide sind geschützt.'},
+ {id:'eidechsen',a:'zauneidechse',b:'waldeidechse',q:'Woran unterscheidest du Zauneidechse und Waldeidechse?',
+  o:['Die Zauneidechse ist kräftiger, das Männchen hat grüne Seiten. Die Waldeidechse ist schlank und braun.','Die Waldeidechse ist grün.','Die Zauneidechse hat keine Beine.'],
+  x:'Die <b>Zauneidechse</b> legt Eier in warmen Sand. Die <b>Waldeidechse</b> bringt lebende Junge zur Welt und kommt darum auch mit Kälte zurecht.'},
+ {id:'finken',a:'bergfink',b:'buchfink',q:'Woran unterscheidest du Bergfink und Buchfink?',
+  o:['Der Bergfink hat eine orange Brust und einen weißen Bauch. Der Buchfink hat eine rötliche Brust und einen blaugrauen Kopf.','Der Buchfink ist orange-weiß.','Der Bergfink hat einen blauen Kopf.'],
+  x:'Den <b>Bergfinken</b> siehst du nur im Winter, er kommt aus dem Norden. Der <b>Buchfink</b> lebt das ganze Jahr bei uns.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';

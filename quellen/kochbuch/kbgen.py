@@ -45,6 +45,10 @@ r(key='gelee',grp=1,n='Vogelbeergelee',img=['vogelb'],por='ca. 3 Gläser',zeit='
  zut=['1 kg Vogelbeeren (Eberesche)','750 ml Wasser','Gelierzucker 2:1 (250 g je 500 ml Saft)','Saft von 1 Zitrone','1 säuerlicher Apfel (nach Wunsch, mildert die Herbe)'],
  sch=['Beeren nach dem ersten Frost ernten oder eine Nacht einfrieren. Von den Dolden zupfen und waschen.','Mit dem Wasser (und dem Apfel in Stücken) aufkochen und 15 Minuten köcheln lassen.','In ein Sieb mit Küchentuch geben und den Saft abtropfen lassen.','Saft abmessen, mit Gelierzucker und Zitronensaft aufkochen und 4 Minuten sprudelnd kochen.','Heiß in saubere Gläser füllen und verschließen.'],
  warn='Rohe Vogelbeeren sind bitter und machen Bauchweh. Beim Kochen wird der Bitterstoff abgebaut. Darum Vogelbeeren nur gekocht essen.')
+r(key='wegsirup',grp=1,n='Spitzwegerich-Honig',img=['spitzwegerich'],por='1 kleines Glas',zeit='15 Minuten (plus 4 Wochen Ziehen)',
+ zut=['2 Handvoll junge Spitzwegerichblätter','ca. 250 g flüssiger Honig','1 sauberes Schraubglas'],
+ sch=['Nur junge, saubere Blätter abseits von Wegen und Hundewiesen pflücken. Kurz waschen und gut trocken tupfen.','Die Blätter in feine Streifen schneiden.','Abwechselnd eine Schicht Blätter und eine Schicht Honig ins Glas füllen, bis es voll ist. Zum Schluss alles mit Honig bedecken.','Das Glas verschließen und an einem kühlen, dunklen Ort etwa 4 Wochen ziehen lassen.','Durch ein Sieb abgießen. Bei Halskratzen einen Teelöffel pur nehmen oder in warmen (nicht heißen) Tee rühren.'],
+ warn='Honig nie an Babys unter einem Jahr geben. Spitzwegerich sicher erkennen: lange, schmale Blätter mit Längsrippen, aus denen beim Abreißen Fäden kommen.')
 # ---------------- Kochkunst II ----------------
 r(key='pfanne',grp=2,n='Pilzpfanne mit Bärlauch',img=['stein','pfiff','baer'],por='4 Portionen',zeit='30 Minuten',
  zut=['500 g gemischte Waldpilze (z. B. Steinpilze, Maronenröhrlinge, Pfifferlinge)','1 Zwiebel oder 2 Schalotten','1 EL Öl und 2 EL Butter','1 Handvoll Bärlauch (ca. 30 g)','Salz, Pfeffer','dazu Brot, Knödel oder Nudeln'],
@@ -70,6 +74,10 @@ r(key='gruetze',grp=2,n='Rote Waldgrütze',img=['vkirsch','johb','korn'],por='4 
  zut=['200 g Vogelkirschen (oder Süßkirschen)','150 g Schwarze Johannisbeeren','150 g Kornelkirschen','300 ml Kirsch- oder Johannisbeersaft','50 bis 80 g Zucker','30 g Speisestärke'],
  sch=['Kornelkirschen mit wenig Wasser 10 Minuten weich kochen und durch ein Sieb streichen. Die Kerne bleiben zurück.','Vogelkirschen entsteinen, Johannisbeeren von den Rispen zupfen.','Saft und Zucker aufkochen. Kirschen und Johannisbeeren 3 Minuten darin köcheln lassen, das Kornelkirschen-Mark einrühren.','Stärke in etwas kaltem Saft glatt rühren, einrühren und 1 Minute kochen lassen.','In Schälchen füllen, kalt werden lassen. Dazu Vanillesoße.'],
  warn='Kirschkerne nicht zerbeißen. Nicht verwechseln: Liguster (Beeren stehen aufrecht) und Seidelbast (Beeren direkt am Zweig) sind giftig.')
+r(key='kraeuterquark',grp=2,n='Wildkräuter-Quark',img=['gundermann','spitzwegerich','sauer'],por='4 Portionen',zeit='15 Minuten',
+ zut=['250 g Quark','3 EL Naturjoghurt oder Milch','1 kleine Handvoll junge Spitzwegerichblätter','einige Blättchen Sauerklee','5 bis 6 Blättchen Gundermann','1 kleine Zwiebel oder etwas Schnittlauch','Salz, Pfeffer'],
+ sch=['Kräuter waschen und trocken tupfen.','Spitzwegerich und Gundermann sehr fein hacken, Sauerklee grob zupfen. Zwiebel fein würfeln.','Quark mit Joghurt glatt rühren. Kräuter und Zwiebel unterheben.','Mit Salz und Pfeffer abschmecken und 15 Minuten ziehen lassen.','Dazu passen Pellkartoffeln oder frisches Brot.'],
+ warn='Gundermann schmeckt sehr kräftig, darum nur wenige Blätter nehmen. Sauerklee enthält Oxalsäure und wird nur in kleinen Mengen gegessen.')
 # ---------------- Kochkunst III ----------------
 r(key='risotto',grp=3,n='Steinpilzrisotto',img=['stein'],por='4 Portionen',zeit='45 Minuten',
  zut=['300 g frische Steinpilze (oder 30 g getrocknete)','300 g Risottoreis (Arborio oder Carnaroli)','1 Zwiebel, 1 Knoblauchzehe','3 EL Butter, 1 EL Olivenöl','100 ml Weißwein oder mehr Brühe','ca. 1,2 l heiße Gemüsebrühe','60 g Parmesan','Salz, Pfeffer, Petersilie'],
