@@ -98,6 +98,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .bubble{background:#fff;border-radius:16px;padding:10px 14px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
 .row svg{width:46px;height:46px;flex:none}
+.vqrow{display:flex;gap:12px;align-items:flex-start}.vqq{flex:1;min-width:0}.vqq p{margin:2px 0 8px}.vq .wqo .go{width:100%;line-height:1.25;padding:6px 12px}.vqp{flex:0 0 auto;display:flex;align-items:center;gap:4px;margin:4px 0}.vqp figure{margin:0;text-align:center;width:104px}.vqp svg{width:96px;height:96px;display:block;margin:0 auto}.vqp figcaption{font-weight:800;font-size:14px;line-height:1.15;color:#3d2a12}.vqvs{font:800 16px Grandstander,sans-serif;color:#c8642a}.vqst{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 4px}.vqst span{margin-right:4px;font-size:14px}.vqst i{width:36px;height:36px;border-radius:50%;border:2px dashed #c8642a;display:grid;place-items:center;font:800 16px sans-serif;color:#c8642a;background:#fffaf0;overflow:hidden}.vqst i.on{border-style:solid;background:#fff1cc}.vqst i svg{width:32px;height:32px}.vq small{display:block;font-size:13px;color:#6b5a40}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
 .wx{display:block;font-style:normal;text-align:left;font-size:13px;line-height:1.35;margin-top:6px;background:#f3ead2;border-radius:8px;padding:5px 8px}.wx.lock{color:#8a7a60}#bookGrid>.story{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;text-align:left}#bookGrid>.story>svg{width:60px;height:70px;flex:none}#bookGrid>.story p{margin:4px 0 0;font-size:15px;line-height:1.45}#bookGrid>.story.no{opacity:.6}#bookGrid>.story *{text-align:left}#bookGrid>.story b{font-size:17px}.go:disabled{opacity:.45;cursor:default}
@@ -666,7 +667,7 @@ const genMap=()=>{
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&!(k==='haselmaus'&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
@@ -911,7 +912,7 @@ const wqMake=()=>{const K=knownK();if(!K.length)return null;
   return null};
 const wqHtml=()=>{const l=wqLeft();
   if(wqQ)return `<div class="wq"><b class="wqh">Wald-Quiz · Frage ${st.wq.n+(wqQ.res?0:1)} von ${WQN}</b><p>${wqQ.q}</p><div class="wqo">${wqQ.o.map((t,i)=>`<button class="go ${wqQ.res?(i===wqQ.a?'ok':i===wqQ.pick?'bad':'alt'):'alt'}" type="button" data-wq="${i}" ${wqQ.res?'disabled':''}>${t}</button>`).join('')}</div>${wqQ.res?`<p class="wqr">${wqQ.res}</p>${l?'<button class="go" type="button" data-wqnext="1">Nächste Frage</button>':'<p>Das waren alle Fragen für dieses Waldstück.</p>'}`:''}</div>`;
-  return `<div class="wq"><b class="wqh">Wald-Quiz der Beraterin</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, zu Arten, die du schon kennst. Jede richtige Antwort bringt <b>+2 Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
+  return `<div class="wq"><b class="wqh">Wald-Quiz der Beraterin</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, zu Arten, die du schon kennst. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
 let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
@@ -923,7 +924,7 @@ const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
   return `<div class="ruf"><div><b>Dein Ruf: ${T1.n}</b><span>${st.score} Punkte${T2?` · nächster Titel <b>${T2.n}</b> ab ${T2.p}`:' · höchster Titel erreicht!'}</span>${T2?`<div class="bar"><i style="width:${Math.min(100,(st.score-T1.p)/(T2.p-T1.p)*100)}%"></i></div>`:''}</div><div class="money"><b>${st.taler||0}</b><span>Taler</span></div></div>`};
 const korbHtml=res=>res.map(r=>`<div class="row ${r.cls}">${S[r.k]}<div><b>${SP[r.k].n}</b><span class="verdict">${r.verdict}</span><span>${r.f}${WIS[r.k]?` <i class="wdu">Wusstest du? ${rnd(WIS[r.k])}</i>`:''}</span></div></div>`).join('')
   +rufHtml()+`<p>Wissen: <b>${st.know}</b> · Lernen kannst du unter <b>Wissen</b>, kochen in der <b>Küche</b>, verkaufen am <b>Markt</b>.</p>`;
-const wissenHtml=()=>wqHtml()+`<p>Du hast <b>${st.know} Wissen</b>. Damit bezahlst du neue Stufen.</p><h3>Pilzkunde</h3>`+stageRows(STAGES,st.stage,'data-learn')
+const wissenHtml=()=>wqHtml()+vqHtml()+`<p>Du hast <b>${st.know} Wissen</b>. Damit bezahlst du neue Stufen.</p><h3>Pilzkunde</h3>`+stageRows(STAGES,st.stage,'data-learn')
   +`<h3>Kräuterwissen</h3>`+stageRows(HSTAGES,st.hstage||0,'data-hlearn')+`<h3>Kochkunst</h3>`+stageRows(CSTAGES,st.cstage||0,'data-clearn')+(ANGEL?`<h3>Gewässerkunde</h3>`+stageRows(GSTAGES,st.gstage||0,'data-glearn'):'');
 const cookHtml=()=>cookHtml0()+vkHtml();
 const cookHtml0=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?`<br><b>Gestärkt</b> durch ${st.prov.n}: +${st.prov.b} pro essbarem Fund.`:''}</p>`+Object.keys(REC).map(r=>{const x=REC[r],ok=canCook(r),lk=(x.lv||0)>(st.cstage||0);
@@ -1427,6 +1428,103 @@ Object.assign(WX,{
  regenwurm:['Seine Gänge lassen Regen und Luft in den Boden. Seine Krümel sind bester Dünger.','Lumbricus terrestris','Teilt man einen Regenwurm, entstehen keine zwei neuen Würmer. Höchstens das vordere Stück kann überleben.']});
 [...Object.keys(KT),'wildschwein','luchs','hermelin','haselmaus','waldmaus','biber','fischotter','kleiber','uhu','graureiher'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
 EMPTY.push('Die Erde ist aufgewühlt. Hier hat ein Wildschwein nach Futter gesucht.','Ein angeknabberter Pilzstiel. Die feinen Zahnspuren stammen von einer Maus.','Unter einem alten Pilz krabbeln winzige Maden. Das sind Larven der Pilzmücke. Madige Pilze lässt man stehen.');
+// ===== Runde 6: Bildserie 2 – 11 neue Tiere und das Verwechslungsquiz der Beraterin =====
+Object.assign(SURP,{
+ mauswiesel:{n:'Mauswiesel',t:'Ein winziges <b>Mauswiesel</b> schaut aus einem Mauseloch und ist schon wieder verschwunden.'},
+ roetelmaus:{n:'Rötelmaus',t:'Eine <b>Rötelmaus</b> mit rotbraunem Rücken knabbert an einer Buchecker.'},
+ ringelnatter:{n:'Ringelnatter',t:'Eine <b>Ringelnatter</b> schlängelt sich ins Wasser. Sie ist ungiftig und ganz harmlos. +2.',p:2},
+ kreuzotter:{n:'Kreuzotter',t:'Auf einem warmen Stein sonnt sich eine <b>Kreuzotter</b>. Sie ist giftig: Bleib stehen und lass ihr Platz, dann zieht sie sich zurück. +3.',p:3},
+ habicht:{n:'Habicht',t:'Ein <b>Habicht</b> jagt in schnellem Flug zwischen den Bäumen hindurch. +2.',p:2},
+ sperber:{n:'Sperber',t:'Ein kleiner <b>Sperber</b> flitzt dicht an der Hecke entlang. Die Meisen warnen laut.'}});
+Object.assign(PREF2,{mauswiesel:['lichtung','stumpf','moosfels'],roetelmaus:['altebuche','totholz','farn'],ringelnatter:['bach','farn'],kreuzotter:['moosfels','lichtung','kiefer'],habicht:['fichten','altebuche'],sperber:['lichtung','birken']});
+Object.assign(KT,{
+ junikaefer:{n:'Junikäfer',g:'i',s:[3],t:'Ein hellbrauner <b>Junikäfer</b> schwirrt am Abend um die Büsche.'},
+ honigbiene:{n:'Honigbiene',g:'i',s:[2,3],t:'Eine <b>Honigbiene</b> sammelt Nektar. An ihren Beinen kleben dicke gelbe Pollenklumpen.'},
+ hornisse:{n:'Hornisse',g:'i',s:[3,0],prot:1,t:'Eine große <b>Hornisse</b> brummt tief an dir vorbei. Bleib ruhig, sie hat anderes zu tun.'},
+ goldlaufkaefer:{n:'Goldlaufkäfer',g:'b',prot:1,t:'Ein grün-golden glänzender <b>Goldlaufkäfer</b> rennt auf roten Beinen davon. Nur anschauen!'},
+ spanwegschnecke:{n:'Spanische Wegschnecke',g:'b',t:'Eine orange <b>Spanische Wegschnecke</b> frisst an einem welken Blatt.'}});
+Object.assign(WIS,{
+ mauswiesel:['Es ist das kleinste Raubtier der Welt, kaum größer als eine Maus.','Es ist so schlank, dass es Mäuse bis in ihre Gänge verfolgt.','Seine Schwanzspitze ist braun, nie schwarz.'],
+ roetelmaus:['Ihr Rücken ist rotbraun. Daher hat sie ihren Namen.','Sie hat kleine Ohren, kleine Augen und einen kurzen Schwanz.','Sie frisst Samen, Knospen, Pilze und sogar Rinde.'],
+ ringelnatter:['Hinter dem Kopf hat sie zwei gelbe, halbmondförmige Flecken.','Sie schwimmt sehr gut und frisst vor allem Frösche und Kröten.','Für Menschen ist sie völlig harmlos.'],
+ kreuzotter:['Auf ihrem Rücken läuft ein dunkles Zickzackband.','Ihre Pupillen sind senkrechte Schlitze, wie bei einer Katze.','Sie ist eine von nur zwei Giftschlangen in Deutschland.'],
+ habicht:['Er ist etwa so groß wie ein Bussard und hat orange-gelbe Augen.','Über dem Auge hat er einen hellen Streifen wie eine Augenbraue.','Er jagt Tauben, Krähen und Eichhörnchen, im schnellen Flug zwischen den Bäumen.'],
+ sperber:['Er ist nur so groß wie eine Taube und hat lange, dünne Beine.','Das Männchen hat eine rostrot gestreifte Brust.','Er jagt kleine Vögel wie Meisen und Finken.'],
+ junikaefer:['Er ist kleiner als der Maikäfer, hellbraun und stark behaart.','Er schwärmt an warmen Juniabenden, oft in großen Gruppen.','Seine Larven sind Engerlinge und leben im Boden.'],
+ honigbiene:['In einem Volk leben im Sommer bis zu 50.000 Bienen.','Mit einem Tanz zeigt sie den anderen, wo es Blüten gibt.','Sie sticht nur, wenn sie sich wehren muss, und stirbt danach meist.'],
+ hornisse:['Sie ist unsere größte Wespe.','Sie ist friedlicher als ihr Ruf und sticht fast nur, wenn man ihr Nest stört.','Sie fliegt sogar am Abend und in der Nacht.'],
+ goldlaufkaefer:['Er kann nicht fliegen, rennt aber sehr schnell.','Er glänzt grün-golden und hat rote Beine und Fühler.','Er frisst Schnecken, Raupen und Würmer.'],
+ spanwegschnecke:['Sie wurde vor etwa 50 Jahren nach Deutschland eingeschleppt.','Sie ist meist orange bis rotbraun.','Sie schmeckt bitter, darum fressen sie nur wenige Tiere.']});
+Object.assign(WX,{
+ mauswiesel:['Es muss jeden Tag etwa ein Drittel seines Gewichts fressen, sonst verhungert es.','Mustela nivalis','In sehr kalten Gegenden wird auch das Mauswiesel im Winter weiß. Die schwarze Schwanzspitze bekommt es aber nie.'],
+ roetelmaus:['Sie ist eine Wühlmaus. Wühlmäuse haben eine stumpfe Schnauze und einen kürzeren Schwanz als echte Mäuse.','Myodes glareolus','Nach einem Jahr mit sehr vielen Bucheckern gibt es oft besonders viele Rötelmäuse.'],
+ ringelnatter:['Bei Gefahr stellt sie sich tot und gibt einen stinkenden Saft ab.','Natrix natrix','Sie legt ihre Eier gern in Komposthaufen. Dort ist es warm, bis die Jungen schlüpfen.'],
+ kreuzotter:['Ihr Biss ist schmerzhaft, für gesunde Erwachsene aber selten gefährlich. Trotzdem sofort zum Arzt.','Vipera berus','Sie ist streng geschützt. Sie lebt an sonnigen Waldrändern, in Mooren und Heiden und wird immer seltener.'],
+ habicht:['Bei Habicht und Sperber ist das Weibchen viel größer als das Männchen.','Accipiter gentilis','Früher jagten Falkner mit dem Habicht. Heute brütet er sogar in Parks mitten in der Stadt.'],
+ sperber:['Achte auf den Schwanz: Beim Sperber ist er hinten gerade, beim Habicht eher abgerundet.','Accipiter nisus','Er jagt aus dem Versteck. Er fliegt tief an Hecken entlang und überrascht seine Beute.'],
+ junikaefer:['Er heißt auch Gerippter Brachkäfer. Auf seinen Flügeldecken sieht man feine Rippen.','Amphimallon solstitiale','Er fliegt oft um Lampen. Licht in der Nacht verwirrt viele Insekten.'],
+ honigbiene:['Für ein Glas Honig fliegen Bienen zusammen eine Strecke, die mehrmals um die Erde reicht.','Apis mellifera','Die Honigbiene wird vom Imker gehalten. Wildbienen wie die Hummeln leben dagegen frei.'],
+ hornisse:['Sie fängt viele Fliegen und Wespen. Sie ist nützlich und geschützt.','Vespa crabro','„Sieben Stiche töten ein Pferd“ stimmt nicht. Ihr Gift ist nicht stärker als das einer Biene.'],
+ goldlaufkaefer:['Alle großen Laufkäfer sind bei uns geschützt.','Carabus auratus','Bei Gefahr spritzt er einen scharf riechenden Saft. Darum besser nicht anfassen.'],
+ spanwegschnecke:['Von außen kann man sie kaum von der Roten Wegschnecke unterscheiden. Sicher geht das nur im Labor.','Arion vulgaris','Der Tigerschnegel frisst ihre Eier und Jungen. Darum sollte man Tigerschnegel im Garten leben lassen.']});
+['mauswiesel','roetelmaus','ringelnatter','kreuzotter','habicht','sperber','junikaefer','honigbiene','hornisse','goldlaufkaefer','spanwegschnecke','abendsegler'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+// Verwechslungsquiz: zwei Bilder vergleichen, das richtige Merkmal wählen. Die erste Antwort ist immer die richtige.
+const VQ=[
+ {id:'wiesel',a:'mauswiesel',b:'hermelin',q:'Woran unterscheidest du Mauswiesel und Hermelin?',
+  o:['Das Hermelin hat immer eine schwarze Schwanzspitze, das Mauswiesel nicht.','Das Mauswiesel hat Pinsel an den Ohren.','Das Hermelin hat einen gestreiften Rücken.'],
+  x:'Die <b>schwarze Schwanzspitze</b> hat nur das Hermelin, im Sommer und im Winter. Das Mauswiesel ist außerdem kleiner.'},
+ {id:'maus',a:'roetelmaus',b:'waldmaus',q:'Woran unterscheidest du Rötelmaus und Waldmaus?',
+  o:['Die Rötelmaus hat kleine Ohren und einen kurzen Schwanz. Die Waldmaus hat große Ohren und einen langen Schwanz.','Die Rötelmaus hat einen buschigen Schwanz wie ein Eichhörnchen.','Die Waldmaus ist rot, die Rötelmaus grau.'],
+  x:'Die <b>Rötelmaus</b> ist eine Wühlmaus: rundlich, kleine Ohren, kurzer Schwanz. Die <b>Waldmaus</b> hat große Ohren, große Augen und einen langen Schwanz.'},
+ {id:'kaefer',a:'junikaefer',b:'maikaefer',q:'Woran unterscheidest du Junikäfer und Maikäfer?',
+  o:['Der Junikäfer ist kleiner und behaart. Der Maikäfer hat weiße Zacken an der Seite.','Der Junikäfer hat ein Horn auf dem Kopf.','Der Maikäfer glänzt grün wie ein Edelstein.'],
+  x:'Der <b>Maikäfer</b> hat an der Seite seines Hinterleibs weiße Zacken. Der <b>Junikäfer</b> ist kleiner, heller und stark behaart.'},
+ {id:'gruen',a:'goldlaufkaefer',b:'rosenkaefer',q:'Woran unterscheidest du Goldlaufkäfer und Rosenkäfer?',
+  o:['Der Goldlaufkäfer hat lange rote Beine und rennt am Boden. Der Rosenkäfer ist rundlich und fliegt zu Blüten.','Der Goldlaufkäfer hat rote Punkte auf dem Rücken.','Der Rosenkäfer hat Fühler, die länger als sein Körper sind.'],
+  x:'Beide glänzen grün. Der <b>Goldlaufkäfer</b> hat lange rote Beine und rennt, fliegen kann er nicht. Der <b>Rosenkäfer</b> ist breit und rundlich und fliegt von Blüte zu Blüte.'},
+ {id:'biene',a:'honigbiene',b:'wespe',q:'Woran unterscheidest du Honigbiene und Wespe?',
+  o:['Die Biene ist braun und behaart. Die Wespe ist leuchtend gelb-schwarz, glatt und hat eine schmale Taille.','Die Biene hat zwei Flügel, die Wespe vier.','Die Wespe ist behaart wie eine Hummel.'],
+  x:'Die <b>Honigbiene</b> ist bräunlich und pelzig. Die <b>Wespe</b> trägt leuchtende Warnfarben, ist glatt und hat eine ganz schmale Taille.'},
+ {id:'hornisse',a:'hornisse',b:'wespe',q:'Woran unterscheidest du Hornisse und Wespe?',
+  o:['Die Hornisse ist viel größer und vorne rotbraun statt schwarz.','Die Hornisse ist ganz schwarz.','Die Hornisse hat keinen Stachel.'],
+  x:'Die <b>Hornisse</b> ist fast doppelt so groß wie eine Wespe. Kopf und Brust sind rotbraun. Sie ist friedlich und geschützt.'},
+ {id:'schlange',a:'ringelnatter',b:'kreuzotter',q:'Woran unterscheidest du Ringelnatter und Kreuzotter?',
+  o:['Die Ringelnatter hat zwei gelbe Flecken hinter dem Kopf. Die Kreuzotter hat ein Zickzackband auf dem Rücken.','Die Kreuzotter hat gelbe Flecken hinter dem Kopf. Die Ringelnatter hat ein Zickzackband.','Die Ringelnatter ist grün wie ein Blatt.'],
+  x:'<b>Gelbe Flecken</b> am Kopf: Ringelnatter, harmlos. <b>Zickzackband</b>: Kreuzotter, giftig. Aber Achtung: Manche Kreuzottern sind ganz schwarz. Halte bei jeder Schlange Abstand.'},
+ {id:'greif',a:'habicht',b:'sperber',q:'Woran unterscheidest du Habicht und Sperber?',
+  o:['Der Habicht ist so groß wie ein Bussard, der Sperber nur so groß wie eine Taube und hat dünne Beine.','Der Habicht hat Federohren wie eine Eule.','Der Sperber hat einen roten Schwanz.'],
+  x:'Die beiden sehen sich sehr ähnlich. Der <b>Habicht</b> ist groß und kräftig. Der <b>Sperber</b> ist klein und hat lange, dünne Beine. Sein Schwanz ist hinten gerade.'},
+ {id:'schnecke',a:'spanwegschnecke',b:'wegschnecke',q:'Woran unterscheidest du die Spanische und die Rote Wegschnecke?',
+  o:['Von außen gar nicht sicher. Das geht nur mit einer genauen Untersuchung im Labor.','Die Spanische ist immer orange, die Rote immer rot.','Die Spanische hat ein kleines Haus auf dem Rücken.'],
+  x:'Eine Fangfrage! Beide können rot, orange oder braun sein. Selbst Fachleute müssen sie im Labor untersuchen. Auch das gehört zum Waldwissen: zugeben, wenn man etwas <b>nicht sicher</b> erkennen kann.'}];
+const VQN=2,VQP=15;
+const vqSt=()=>{st.vq=st.vq||{ok:{},lvl:-1,n:0};if(st.vq.lvl!==st.lvl){st.vq.lvl=st.lvl;st.vq.n=0}return st.vq};
+const vqSeen=k=>!!((st.book||{})[k]||(st.kt||{})[k]);
+const vqOpen=p=>vqSeen(p.a)||vqSeen(p.b);
+const vqDone=()=>VQ.filter(p=>(st.vq||{ok:{}}).ok[p.id]).length;
+const vqAll=()=>vqDone()===VQ.length;
+const wqW=()=>vqAll()?3:2;
+let vqQ=null;
+const vqMake=()=>{const v=vqSt(),c=VQ.filter(p=>vqOpen(p)&&!v.ok[p.id]),pool=c.length?c:VQ.filter(vqOpen);if(!pool.length)return null;
+  const p=rnd(pool),o=shuffle([0,1,2]);return{p,o,a:o.indexOf(0)}};
+const vqStamps=()=>{const v=vqSt(),lock=VQ.filter(p=>!vqOpen(p));
+  return `<div class="vqst"><span>Deine Stempel: <b>${vqDone()} von ${VQ.length}</b></span>${VQ.map(p=>`<i class="${v.ok[p.id]?'on':''}" title="${nmOf(p.a)} oder ${nmOf(p.b)}">${v.ok[p.id]?S[p.a]:'?'}</i>`).join('')}</div>`
+   +(lock.length?`<small>Noch verschlossen: ${lock.map(p=>`${nmOf(p.a)} / ${nmOf(p.b)}`).join(', ')}. Begegne erst einem der beiden Tiere im Wald.</small>`:'')};
+const vqHtml=()=>{const v=vqSt(),l=VQN-v.n,any=VQ.some(vqOpen);
+  if(vqQ){const p=vqQ.p,r=vqQ.res;
+    return `<div class="wq vq"><b class="wqh">Verwechslungsquiz</b><div class="vqrow"><div class="vqp"><figure>${S[p.a]}<figcaption>${nmOf(p.a)}</figcaption></figure><span class="vqvs">oder</span><figure>${S[p.b]}<figcaption>${nmOf(p.b)}</figcaption></figure></div>`
+     +`<div class="vqq"><p>${p.q}</p><div class="wqo">${vqQ.o.map((j,i)=>`<button class="go ${r?(i===vqQ.a?'ok':i===vqQ.pick?'bad':'alt'):'alt'}" type="button" data-vq="${i}" ${r?'disabled':''}>${p.o[j]}</button>`).join('')}</div></div></div>`
+     +(r?`<p class="wqr">${r}</p>${l>0&&any?'<button class="go" type="button" data-vqnext="1">Nächstes Paar</button>':'<p>Das war es für dieses Waldstück. Im nächsten Waldstück zeige ich dir neue Paare.</p>'}`:'')+vqStamps()+'</div>'}
+  return `<div class="wq vq"><b class="wqh">Verwechslungsquiz der Beraterin</b><p>Manche Tiere sehen sich zum Verwechseln ähnlich. Ich zeige dir zwei Bilder, und du wählst das Merkmal, an dem man sie unterscheidet. Richtig: <b>+3 Wissen</b> und ein Stempel. ${vqAll()?'Du hast alle Stempel! Üben kannst du trotzdem weiter.':`Mit allen ${VQ.length} Stempeln wirst du <b>Kenner der Verwechslungen</b>.`}</p>`
+   +(!any?'<p>Begegne erst ein paar Tieren im Wald, dann kann ich dir Paare zeigen.</p>':l>0?`<button class="go" type="button" data-vqnext="1">Bilder vergleichen (${l} ${l===1?'Paar':'Paare'} in diesem Waldstück)</button>`:'<p>Für dieses Waldstück hast du alle Paare verglichen. Im nächsten Waldstück gibt es neue.</p>')+vqStamps()+'</div>'};
+$('hutC').addEventListener('click',e=>{
+  const n=e.target.closest('[data-vqnext]');if(n){const v=vqSt();if(v.n>=VQN){vqQ=null;renderHut();return}vqQ=vqMake();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});return}
+  const b=e.target.closest('[data-vq]');if(!b||!vqQ||vqQ.res)return;const v=vqSt(),i=+b.dataset.vq,ok=i===vqQ.a,p=vqQ.p,first=ok&&!v.ok[p.id];
+  v.n++;vqQ.pick=i;let fin=false;
+  if(ok){st.know+=3;v.ok[p.id]=1;tune([880,1100,1320]);if(first&&vqAll()){st.score+=VQP;fin=true}}else beep(260,.25,'square',200);
+  vqQ.res=(ok?`<b>Richtig! +3 Wissen${first?', neuer Stempel':''}.</b> `:'<b>Leider nicht.</b> Dieses Paar zeige ich dir bald noch einmal. ')+p.x;
+  save();hud();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});
+  if(fin)cele(S.lady,'Kenner der Verwechslungen',`Alle ${VQ.length} Stempel gesammelt`,`Du unterscheidest jetzt auch Tiere, die sich zum Verwechseln ähnlich sehen. Im Wald-Quiz bringt jede richtige Antwort ab jetzt <b>+3 Wissen</b>. Dein Ruf wächst: <b>+${VQP} Punkte</b>.`)});
 // Insekten auf der Karte und der morsche Ast
 const mkKT=pl=>{const se=sea();if(se===1)return[];const ks=shuffle(Object.keys(KT).filter(k=>KT[k].g==='i'&&KT[k].s.includes(se))).slice(0,2),out=[];
   for(const k of ks){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&pl.some(o=>dist(o,q)<.11));out.push({k,x:q.x,y:q.y,done:0})}return out};
@@ -1835,7 +1933,7 @@ $('erzC').addEventListener('click',ev=>{if(!er)return;const g=ERZ[er.gi],e=erzSt
 const erzTake=()=>{const e=erzSt(),x=erzAll()[e.n];e.n++;e.l=st.lvl;st.know+=1;save();hud();openErz(x.gi,x.ci)};
 const erzBookHtml=()=>{const e=erzSt(),A=erzAll();
   return `<div class="erzList"><b>Erzählungen der Beraterin</b> · ${e.n} von ${A.length} Kapiteln gelesen<br>${ERZ.map((g,gi)=>{const r=A.filter((x,i)=>x.gi===gi&&i<e.n).length;return `<div>${g.n}: ${r?g.kap.slice(0,r).map((c,ci)=>`<button class="go alt" type="button" data-erzb="${gi}.${ci}">${ci+1}. ${c.t}</button>`).join(''):'<small>noch nicht erzählt</small>'}</div>`}).join('')}<small>Jedes Mal, wenn du in einem neuen Waldstück zur Beraterin gehst, erzählt sie dir ein neues Kapitel.</small></div>`};
-const openHut=()=>{lastRes=check();htab='korb';wqQ=null;if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
+const openHut=()=>{lastRes=check();htab='korb';wqQ=null;vqQ=null;if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
 const newDem=()=>{st.dem={};[...Object.keys(REC),...Object.keys(SP)].forEach(k=>{st.dem[k]=+(0.8+R()*.55).toFixed(2)})};
 const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune([523,659,784]);
   if(fl('hirsch')>=2)st.score+=3;
@@ -1849,8 +1947,8 @@ $('hutC').addEventListener('click',e=>{
   const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;renderHut();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
   const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Finde erst ein paar Arten im Wald, dann kann ich dich abfragen.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
-  const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
-    wqQ.res=(ok?'<b>Richtig! +2 Wissen.</b> ':'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
+  const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=wqW();tune([880,1100,1320])}else beep(260,.25,'square',200);
+    wqQ.res=(ok?`<b>Richtig! +${wqW()} Wissen.</b> `:'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
   const ck=e.target.closest('[data-cook]');if(ck){openCook(ck.dataset.cook);return}
   const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let pr;
     if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;pr=priceOf(k,1);D.sort((a,b)=>a-b).pop()}else{if(!(st.vorrat[k]>0))return;pr=priceOf(k,0);st.vorrat[k]--}
@@ -1971,9 +2069,11 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     CSTAGES.forEach((g,i)=>{if((st.cstage||0)>i)L.push({img:S.topf,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     Object.entries(SHOP).forEach(([k,x])=>{if(own(k))L.push({img:S.lady,n:x.n,t:x.t,from:'Gekauft am Markt'})});
     L.unshift({img:S.me,n:'Titel: '+TITLES[tIdx()].n,t:`Am Markt sind deine Waren ${Math.round((TITLES[tIdx()].m-1)*100)} % mehr wert.`,from:`Dein Ruf: ${st.score} Punkte`});
+    if(st.vq&&vqAll())L.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Alle ${VQ.length} Stempel im Verwechslungsquiz`});
     if(natOn())L.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`${st.nat} geschützte Funde stehen gelassen`});
     if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
     const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-((st.fp||{})[k]||0);return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`${SURP[k].n}: noch ${need} Freundschaftspunkte`,soon:1}});
+    if(!(st.vq&&vqAll()))soon.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Verwechslungsquiz bei der Beraterin: ${st.vq?vqDone():0} von ${VQ.length} Stempeln`,soon:1});
     if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
     $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei der Pilzberatung dazu und freunde dich mit den Tieren im Wald an.';
     $('bookGrid').innerHTML=L.map(o=>`<div class="fa">${o.img}<b>${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')+soon.map(o=>`<div class="fa soon">${o.img}<b>Bald: ${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('');return}
