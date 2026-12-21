@@ -26,6 +26,7 @@
 | 15 | eingebaut | Goldröhrling, Karbolchampignon, Riesenrötling, Tigerritterling, Schafgarbe, Wilde Möhre, Mädesüß, Sumpfdotterblume, Wintergoldhähnchen, Haubenmeise, Kleinspecht, Wasserspitzmaus |
 | 16 | eingebaut | Opa (passend zur Oma, Vorlage_Oma.png mit hochladen), Sandröhrling, Rauchblättriger Schwefelkopf, Weinroter Blutreizker, Ockertäubling, Echter Beinwell, Waldziest, Gewöhnlicher Wurmfarn, Erlenzeisig, Sumpfmeise, Zwergmaus, Wiesenschnake |
 | 17 | Prompt fertig | Opas Imkerei und Holz: Bienenbeute, Honigwabe, Smoker, Stockmeißel, Imkerhut, Honigglas, Wachskerze, Spaltaxt, Hackklotz, Holzstapel, Bügelsäge, Kiepe |
+| 18 | Prompt fertig | Rund um die Bienen: Salweide, Besenheide, Wiesen-Salbei, Natternkopf, Rotklee, Feld-Thymian (Quendel), Faulbaum, Gehörnte Mauerbiene, Fuchsrote Sandbiene, Bienenwolf, Totenkopfschwärmer (Nacht), Bienenfresser |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 
