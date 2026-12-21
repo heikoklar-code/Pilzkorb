@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Pilzkorb – Spielanleitung</title>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:13mm 14mm 14mm 14mm}
+:root{--ink:#2b2014;--brown:#7a3b12;--orange:#c8642a;--green:#3f7a2a;--cream:#fbf3e2;--gold:#e2a72e}
+*{box-sizing:border-box}
+body{margin:0;font:10.8pt/1.45 Nunito,system-ui,sans-serif;color:var(--ink)}
+h1,h2,h3{font-family:Grandstander,sans-serif;color:var(--brown);line-height:1.15}
+h2{font-size:20pt;margin:0 0 3mm;padding-bottom:2mm;border-bottom:3px solid var(--orange);break-after:avoid}
+h3{font-size:14pt;margin:6mm 0 2mm;color:var(--green);break-after:avoid}
+p{margin:0 0 3mm}
+section{break-before:page}
+.cover{height:252mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#fbf3e2,#efe0bd);border-radius:8mm;break-before:auto}
+.cover h1{font-size:54pt;margin:6mm 0 0;color:var(--brown)}
+.cover .sub{font:800 18pt Grandstander,sans-serif;color:var(--orange);margin:2mm 0 10mm}
+.cover .pics{display:flex;align-items:flex-end;gap:2mm}
+.cover .pics img{height:62mm}.cover .pics img+img{height:48mm}
+.cover .line{max-width:120mm;font-size:12.5pt}
+.shot{width:100%;border-radius:4mm;box-shadow:0 1.5mm 4mm rgba(0,0,0,.25);margin:1mm 0 2mm}
+.cap{font-size:9.5pt;color:#6b5a44;text-align:center;margin:0 0 4mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;align-items:start}
+.box{background:var(--cream);border-radius:4mm;padding:3.5mm 5mm;margin:3mm 0;break-inside:avoid}
+.box.warn{background:#fde9df;border-left:2mm solid #c0392b}
+.box.tip{background:#e9f3df;border-left:2mm solid var(--green)}
+.box b.t{font-family:Grandstander,sans-serif;color:var(--brown)}
+ol,ul{margin:0 0 3mm;padding-left:6mm}li{margin:1mm 0}
+table{width:100%;border-collapse:collapse;margin:2mm 0 3mm;font-size:9.8pt;break-inside:auto}
+th{background:var(--orange);color:#fff;font-family:Grandstander,sans-serif;text-align:left;padding:2mm 3mm}
+td{padding:1.3mm 2.6mm;border-bottom:1px solid #e6d8bb;vertical-align:top}
+tr{break-inside:avoid}tr:nth-child(even) td{background:#fdf8ee}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:2mm;margin:1.5mm 0}
+.tw{display:flex;align-items:center;gap:3mm;background:#fff;border:1px solid #e6d8bb;border-radius:3mm;padding:1.2mm 3mm;break-inside:avoid}
+.tw img{width:12.5mm;height:12.5mm;object-fit:contain;flex:none}
+.cat{display:inline-block;font-weight:800;font-size:8.5pt;color:#fff;border-radius:3mm;padding:.3mm 2.2mm;margin:.6mm .4mm}.c-roh{background:#3f7a2a}.c-koch{background:#b5751a}.c-unge{background:#7a6a55}.c-gift{background:#b0301c}.c-schutz{background:#2a4f9a}
+.tw .ok{color:var(--green);font-weight:800}.tw .no{color:#b03a2e;font-weight:800}
+.tw small{display:block;font-size:9pt;color:#6b5a44;line-height:1.3}
+.hud{display:grid;grid-template-columns:auto 1fr;gap:1.5mm 4mm;margin:2mm 0 4mm}
+.hud b{font-family:Grandstander,sans-serif;color:var(--brown)}
+.icons{display:flex;gap:3mm;align-items:flex-end;justify-content:center;margin:2mm 0}
+.icons img{height:20mm}
+.toc{columns:2;column-gap:10mm;font-size:12pt}.toc div{break-inside:avoid;margin:1.5mm 0}
+.toc b{font-family:Grandstander,sans-serif;color:var(--orange);display:inline-block;width:8mm}
+.stars{color:var(--gold)}
+.banner{margin-top:8mm;background:var(--orange);color:#fff;font:800 15pt Grandstander,sans-serif;padding:3mm 8mm;border-radius:10mm;box-shadow:0 1.5mm 3mm rgba(0,0,0,.2)}
+.inst h2{font-size:21pt}.inst .big{font-size:12.5pt;margin-bottom:4mm}
+.icols{display:grid;grid-template-columns:1fr 1fr;gap:5mm}.icol h3{margin:3mm 0 2mm;font-size:14pt}
+.ibox{display:flex;gap:3.5mm;align-items:center;background:var(--cream);border-radius:4mm;padding:3mm 4mm;margin:0 0 2.5mm;font-size:11.5pt;break-inside:avoid}
+.ibox .num{flex:none;width:10mm;height:10mm;border-radius:50%;background:var(--orange);color:#fff;font:800 15pt/10mm Grandstander,sans-serif;text-align:center}
+.ibox.start{background:#fdeedd;border:2px solid var(--orange);font-size:12.5pt}.url{font:800 15pt Grandstander,sans-serif;color:var(--brown)}
+.ibox.done{background:#e9f3df;border:2px solid var(--green);margin-top:2mm;font-size:12pt}.ibox.done img{width:13mm;height:13mm;border-radius:3mm;flex:none}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="pics"><img src="m/huette.webp" alt=""><img src="m/me.webp" alt=""></div>
+  <h1>Pilzkorb</h1>
+  <div class="sub">Spielanleitung</div>
+  <p class="line">Ein ruhiges Sammelspiel im Wald. Du suchst Pilze, Kräuter und Früchte, lernst Bäume und Vögel kennen, freundest dich mit Tieren an und kochst in der Waldküche.</p>
+  <div class="icons" style="margin-top:8mm"><img src="m/stein.webp" alt=""><img src="m/igel.webp" alt=""><img src="m/b_eiche.webp" alt=""><img src="m/vogel_eichelhaeher.webp" alt=""><img src="m/pfiff.webp" alt=""></div>
+  <div class="banner">Zuerst als App installieren → Seite 2</div>
+  <p class="line" style="margin-top:5mm;font-size:10.5pt;color:#6b5a44">Spielen: heikoklar-code.github.io/Pilzkorb</p>
+</div>
+
+<section class="inst">
+<h2>Bevor es losgeht: Pilzkorb als App installieren</h2>
+<p class="big">Richte den Pilzkorb <b>einmal</b> als App ein. Dann startet er immer <b>im Vollbild und im Querformat</b>, ohne Browserleiste und ohne Rahmen, wie ein richtiges Spiel.</p>
+<div class="ibox start"><span class="num">1</span><div>Öffne im Handy-Browser die Adresse<br><span class="url">heikoklar-code.github.io/Pilzkorb</span></div></div>
+<div class="icols">
+<div class="icol"><h3>Android-Handy · Chrome</h3>
+<div class="ibox"><span class="num">2</span><div>Tippe auf dem Startbildschirm auf <b>„📲 Als App installieren“</b>. Oder oben rechts auf die <b>drei Punkte ⋮</b>.</div></div>
+<div class="ibox"><span class="num">3</span><div>Wähle <b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b>.</div></div>
+<div class="ibox"><span class="num">4</span><div>Bestätige mit <b>„Installieren“</b>.</div></div>
+</div>
+<div class="icol"><h3>iPhone / iPad · Safari</h3>
+<div class="ibox"><span class="num">2</span><div>Tippe unten auf <b>Teilen</b>: das Viereck mit dem Pfeil nach oben ⬆.</div></div>
+<div class="ibox"><span class="num">3</span><div>Scrolle etwas nach unten und wähle <b>„Zum Home-Bildschirm“</b>.</div></div>
+<div class="ibox"><span class="num">4</span><div>Tippe oben rechts auf <b>„Hinzufügen“</b>.</div></div>
+</div>
+</div>
+<div class="ibox done"><img src="m/icon-192.png" alt=""><div><b>Fertig!</b> Auf deinem Startbildschirm ist jetzt das <b>Pilz-Symbol</b>. Starte den Pilzkorb ab jetzt immer darüber.</div></div>
+<img class="shot" src="s0.jpg" alt="Hilfe im Spiel" style="width:74%;display:block;margin:3mm auto 1mm">
+<p class="cap">Dieselbe Hilfe findest du im Spiel: Startbildschirm, Knopf „📲 Als App installieren“</p>
+<div class="box tip"><b class="t">Wichtig:</b> Öffne den Link im <b>echten Handy-Browser</b>, nicht in der Claude-App oder in WhatsApp. Dort lässt sich das Spiel nicht installieren. In der Claude-App hilft der Knopf <b>„Im Handy-Browser öffnen“</b>.</div>
+</section>
+
+<section>
+<h2>Inhalt</h2>
+<div class="toc">
+<div><b>★</b>Als App installieren (Seite 2)</div>
+<div><b>1</b>So startest du</div>
+<div><b>2</b>Der Bildschirm</div>
+<div><b>3</b>Die Waldkarte</div>
+<div><b>4</b>Suchen an einer Fundstelle</div>
+<div><b>5</b>Die Pilzberatung</div>
+<div><b>6</b>Wissen lernen</div>
+<div><b>7</b>Giftige Doppelgänger</div>
+<div><b>8</b>Die Waldküche</div>
+<div><b>9</b>Ruf, Titel und Markt</div>
+<div><b>10</b>Tierfreunde und Futter</div>
+<div><b>11</b>Bäume und Blätter</div>
+<div><b>12</b>Vogelstimmen</div>
+<div><b>13</b>Angeln am Bach</div>
+<div><b>14</b>Das Fundbuch</div>
+<div><b>15</b>Tipps und Hinweise</div>
+</div>
+
+<h3>1 · So startest du</h3>
+<ol>
+<li>Starte den Pilzkorb über das <b>Pilz-Symbol</b> auf deinem Handy. Noch nicht installiert? Siehe Seite 2.</li>
+<li>Tippe auf <b>„Spielen“</b> und halte das Handy quer.</li>
+<li>Mit <b>„📖 Anleitung“</b> öffnest du diese Anleitung jederzeit im Spiel.</li>
+</ol>
+<img class="shot" src="s1.jpg" alt="Startbildschirm" style="width:82%;display:block;margin:1mm auto 2mm">
+<p class="cap">Der Startbildschirm</p>
+<div class="box tip"><b class="t">Gut zu wissen:</b> Dein Spielstand wird automatisch auf deinem Handy gespeichert. Du kannst jederzeit aufhören und später weiterspielen. Neue Versionen des Spiels holt sich die App beim Öffnen von selbst.</div>
+</section>
+
+<section>
+<h2>2 · Der Bildschirm</h2>
+<p>Oben links siehst du deine Werte, oben rechts die Knöpfe.</p>
+<div class="hud">
+<b>Punkte</b><span>Deine Gesamtpunkte für Funde, Quizfragen und gekochte Gerichte. Sie sind dein <b>Ruf</b> und bringen dir Titel (Kapitel 9).</span>
+<b>Korb</b><span>So viele Funde trägst du gerade im Korb. Sie werden erst bei der Pilzberatung geprüft.</span>
+<b>Pilze hier</b><span>Wie viele Pilze du in diesem Waldstück schon gefunden hast, und wie viele es insgesamt gibt.</span>
+<b>Wissen</b><span>Damit lernst du bei der Pilzberatung neue Wissensstufen.</span>
+<b>Vollbild</b><span>Schaltet das Vollbild ein oder aus.</span>
+<b>Fundbuch</b><span>Dein Nachschlagebuch mit allem, was du entdeckt hast.</span>
+<b>Ton an</b><span>Schaltet Klänge und Vogelstimmen ein oder aus.</span>
+</div>
+
+<h2 style="margin-top:5mm">3 · Die Waldkarte</h2>
+<img class="shot" src="s2.jpg" alt="Waldkarte" style="width:78%;display:block;margin:1mm auto 2mm">
+<p class="cap">Die Waldkarte im Herbst: Fundstellen am Weg, Noten für singende Vögel</p>
+<ul>
+<li><b>Verschieben:</b> Wische mit dem Finger über die Karte, um sie zu bewegen.</li>
+<li><b>Fundstellen:</b> Die runden Schilder am Weg sind Orte zum Suchen, zum Beispiel Alte Buche, Bachufer oder Farnfeld. Tippe eine an, dann läuft deine Figur hin.</li>
+<li><b>Noten ♪:</b> Hier singt ein Vogel. Tippe darauf für das Vogel-Quiz.</li>
+<li><b>Pilzberatung:</b> Die Hütte mit dem Schild. Hier bringst du deine Funde hin.</li>
+<li><b>Pfoten</b> (mit Fernglas): Hier versteckt sich ein Tier.</li>
+</ul>
+<div class="box"><b class="t">Waldstücke und Jahreszeiten:</b> Der Wald hat vier Waldstücke: <b>Buchenwald, Am Bach, Tannenwald</b> und <b>Abendlichtung</b>. Danach beginnt die nächste Jahreszeit: <b>Herbst → Winter → Frühling → Sommer</b>. In jeder Jahreszeit wachsen andere Pilze, Kräuter und Früchte, und auch die Bilder im Wald ändern sich.</div>
+</section>
+
+<section>
+<h2>4 · Suchen an einer Fundstelle</h2>
+<img class="shot" src="s3.jpg" alt="Fundstelle Farnfeld" style="width:64%;display:block;margin:1mm auto 2mm">
+<p class="cap">Hinter dem Farn schaut ein Steinpilzhut hervor, im Laub ein Pfifferling, auf der Wiese steht ein Parasol</p>
+<ul>
+<li>Tippe auf <b>Laub, Moos, Farn, Busch, Baumstumpf</b> oder <b>Schnee</b>, um darunter nachzusehen.</li>
+<li><b>Schau genau hin:</b> Manchmal schaut ein Stück Pilzhut hinter dem Versteck hervor.</li>
+<li><b>Stattliche Pilze</b> wie Steinpilz oder Parasol stehen manchmal ganz offen da.</li>
+<li>Was du findest, kommt in den <b>Korb</b>. Mit <b>„Zurück zur Karte“</b> gehst du weiter.</li>
+</ul>
+<h3>Was du finden kannst</h3>
+<table>
+<tr><th>Fund</th><th>Was passiert</th></tr>
+<tr><td>Pilze</td><td>Kommen in den Korb. Ob sie essbar sind, prüft die Pilzberatung.</td></tr>
+<tr><td>Kräuter und Früchte</td><td>Du entscheidest: <b>Pflücken</b> oder <b>stehen lassen</b> (siehe unten). Gepflückte werden zu Vorräten für die Waldküche.</td></tr>
+<tr><td>Fliegenpilz</td><td>Giftig! Er bleibt stehen und wird nur ins Fundbuch eingetragen.</td></tr>
+<tr><td>Trüffel</td><td>Geschützt. Du meldest ihn bei der Pilzberatung und bekommst viel Wissen.</td></tr>
+<tr><td>Tiere</td><td>Kommen ins Fundbuch. Triffst du ein Tier öfter, wird es dein Freund (Kapitel 10).</td></tr>
+<tr><td>Blatt oder Zweig</td><td>Startet das Blatt-Quiz (Kapitel 11).</td></tr>
+<tr><td>Goldener Pilz</td><td>Ganz selten: +10 Punkte.</td></tr>
+<tr><td>Schatzkiste</td><td>Voller Bucheckern: +5 Punkte.</td></tr>
+</table>
+<div class="box"><b class="t">Pflücken oder stehen lassen?</b> Findest du ein Kraut oder eine Frucht, fragt das Spiel dich. Schau dir das Bild genau an:
+<ul style="margin:1.5mm 0 1mm">
+<li><b>Essbar:</b> Pflücken. Es kommt in den Korb.</li>
+<li><b>Giftiger Doppelgänger erkannt:</b> Stehen lassen bringt <b>+3 Wissen</b>. Pflückst du ihn doch, sortiert die Beraterin ihn aus.</li>
+<li><b>Geschützt:</b> Immer stehen lassen! Das bringt Punkte und Wissen. Nach 3 geschützten Funden wirst du <b>Naturschützer</b> und bekommst dafür ab dann doppelt so viel Wissen.</li>
+</ul>
+Im Fundbuch zeigt ein Schild, wozu die Pflanze gehört:
+<span class="cat c-roh">Roh essbar</span> <span class="cat c-koch">Nur zubereitet essbar</span> <span class="cat c-unge">Ungenießbar</span> <span class="cat c-gift">Giftig</span> <span class="cat c-schutz">Geschützt</span></div>
+</section>
+
+<section>
+<h2>5 · Die Pilzberatung</h2>
+<div class="two">
+<div><img class="shot" src="s4.jpg" alt="Pilzberatung"><p class="cap">Die Pilzberatung mit ihren fünf Reitern</p></div>
+<div><p>Geh mit deinem Korb zur <b>Hütte mit dem Schild „Pilzberatung“</b>. Die Beraterin prüft jeden Fund mit der Lupe:</p>
+<ul>
+<li><b>Essbar:</b> Punkte und Wissen. Der Pilz kommt in deinen Vorrat für die Küche.</li>
+<li><b>Aussortiert:</b> Ein giftiger Doppelgänger. Du bekommst trotzdem Wissen, weil du ihn gezeigt hast.</li>
+<li><b>Geschützt:</b> Zum Beispiel Trüffel. Dafür gibt es viel Wissen.</li>
+</ul></div>
+</div>
+<p>Oben in der Pilzberatung gibt es <b>fünf Reiter</b>. So findest du schnell, was du suchst:</p>
+<table>
+<tr><th>Reiter</th><th>Was du dort machst</th></tr>
+<tr><td><b>Korb</b></td><td>Das Ergebnis der Prüfung, dein Ruf und deine Taler</td></tr>
+<tr><td><b>Wissen</b></td><td><b>Wald-Quiz:</b> 3 Fragen pro Waldstück zu Arten, die du kennst, jede richtige Antwort bringt +2 Wissen. Dazu neue Stufen lernen: Pilzkunde, Kräuterwissen und Kochkunst (Kapitel 6)</td></tr>
+<tr><td><b>Küche</b></td><td>Dein Vorrat und alle Rezepte zum Kochen (Kapitel 8)</td></tr>
+<tr><td><b>Markt</b></td><td>Gekochtes und Gesammeltes verkaufen, Ausrüstung kaufen (Kapitel 9)</td></tr>
+<tr><td><b>Tiere</b></td><td>Futter auslegen und Freundschaften ansehen (Kapitel 10)</td></tr>
+</table>
+<p>Ganz unten geht es mit <b>„Weiter“</b> zum nächsten Waldstück. Das geht auch, wenn noch Pilze im Wald stecken.</p>
+<div class="box tip"><b class="t">Baumpartner:</b> Viele Pilze leben mit bestimmten Bäumen zusammen. Kennst du den Partnerbaum schon aus dem Blatt-Quiz, bringt der Pilz bei der Beratung einen Punkt mehr.</div>
+
+<h2 style="margin-top:6mm">6 · Wissen lernen</h2>
+<p>Mit deinen Wissenspunkten lernst du im Reiter <b>Wissen</b> neue Stufen. Es gibt drei Bereiche. Die Stufen werden immer teurer, aber auch immer stärker. Jede Stufe wird mit einem Fest-Fenster gefeiert.</p>
+<table style="font-size:9.4pt">
+<tr><th>Stufe</th><th>Wissen</th><th>Das kannst du dann</th></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Pilzkunde</td></tr><tr><td>1. Pilzkunde I</td><td>5</td><td>Rotkappe, Krause Glucke, Schwefelporling und Wiesenchampignon wachsen im Wald.</td></tr><tr><td>2. Scharfer Blick</td><td>12</td><td>Hüte schauen öfter hervor, und du erkennst Doppelgänger schon im Wald.</td></tr><tr><td>3. Pilzkunde II</td><td>22</td><td>Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen im Wald.</td></tr><tr><td>4. Spürnase</td><td>35</td><td>Ein Hinweis zeigt, ob Pilze in deiner Nähe sind.</td></tr><tr><td>5. Meisterwissen</td><td>50</td><td>Du kannst seltene Trüffel unter der Erde entdecken.</td></tr><tr><td>6. Pilzkenner</td><td>70</td><td>Jeder essbare Pilz bringt 1 Punkt mehr.</td></tr><tr><td>7. Waldläufer</td><td>95</td><td>Eine Fundstelle mehr in jedem Waldstück.</td></tr><tr><td>8. Marktkunde</td><td>125</td><td>Am Markt bekommst du ein Fünftel mehr Taler.</td></tr><tr><td>9. Pilzsachverständiger</td><td>160</td><td>Seltene Pilzarten wachsen öfter.</td></tr><tr><td>10. Großmeister der Pilze</td><td>200</td><td>Ein Viertel mehr Punkte bei der Beratung.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kräuterwissen</td></tr><tr><td>1. Kräuterkunde I</td><td>8</td><td>Waldmeister, Himbeere, Holunder und Schlehe wachsen im Wald.</td></tr><tr><td>2. Kräuterkunde II</td><td>18</td><td>Sauerklee, Walderdbeere, Esskastanie und Wacholder wachsen im Wald.</td></tr><tr><td>3. Kräuterblick</td><td>30</td><td>Giftige Doppelgänger von Kräutern und Früchten erkennst du schon im Wald.</td></tr><tr><td>4. Wildfrucht-Kenner</td><td>48</td><td>Jedes essbare Kraut und jede Frucht bringt 1 Punkt mehr.</td></tr><tr><td>5. Heilkräuterwissen</td><td>70</td><td>Kräuter und Früchte bringen am Markt ein Viertel mehr.</td></tr><tr><td>6. Kräutermeister</td><td>100</td><td>Ein Kraut mehr in jedem Waldstück.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kochkunst</td></tr><tr><td>1. Kochkunst I</td><td>12</td><td>Neue Rezepte: Waldbeeren-Kompott, Holundersaft, Haselnusskuchen, Schlehenmarmelade.</td></tr><tr><td>2. Kochkunst II</td><td>28</td><td>Neue Rezepte: Pilzpfanne mit Bärlauch, Waldpilzsuppe, Walderdbeeren mit Waldmeister, Waldmeistersirup.</td></tr><tr><td>3. Kochkunst III</td><td>48</td><td>Neue Rezepte: Steinpilzrisotto und Pilzragout mit Wacholder.</td></tr><tr><td>4. Meisterkoch</td><td>75</td><td>Beim Garen ist das grüne Feld größer.</td></tr></table>
+</section>
+
+<section>
+<h2>7 · Giftige Doppelgänger</h2>
+<p>Viele essbare Pilze und Kräuter haben einen <b>giftigen Doppelgänger</b>, der ganz ähnlich aussieht. Im Spiel lernst du die Unterschiede, so wie im echten Wald.</p>
+<div class="twin">
+<div class="tw"><img src="m/stein.webp" alt=""><div><span class="ok">Steinpilz</span><small>Weiße bis gelbliche Röhren, helles Netz am Stiel</small></div></div>
+<div class="tw"><img src="m/galle.webp" alt=""><div><span class="no">Gallenröhrling</span><small>Rosa Röhren, dunkles Netz am Stiel, sehr bitter</small></div></div>
+<div class="tw"><img src="m/pfiff.webp" alt=""><div><span class="ok">Pfifferling</span><small>Dicke, gegabelte Leisten statt Lamellen</small></div></div>
+<div class="tw"><img src="m/falschpf.webp" alt=""><div><span class="no">Falscher Pfifferling</span><small>Dünne, echte Lamellen, kräftig orange</small></div></div>
+<div class="tw"><img src="m/morchel.webp" alt=""><div><span class="ok">Speisemorchel</span><small>Wabenartiger Hut, innen hohl</small></div></div>
+<div class="tw"><img src="m/lorchel.webp" alt=""><div><span class="no">Frühjahrslorchel</span><small>Hirnartig gewunden statt wabig</small></div></div>
+<div class="tw"><img src="m/samt.webp" alt=""><div><span class="ok">Samtfußrübling</span><small>Samtiger, dunkelbrauner Stiel, kein Ring</small></div></div>
+<div class="tw"><img src="m/gifth.webp" alt=""><div><span class="no">Gift-Häubling</span><small>Ein Ring am Stiel</small></div></div>
+<div class="tw"><img src="m/champ.webp" alt=""><div><span class="ok">Wiesenchampignon</span><small>Lamellen erst rosa, dann schokoladenbraun</small></div></div>
+<div class="tw"><img src="m/knolle.webp" alt=""><div><span class="no">Grüner Knollenblätterpilz</span><small>Weiße Lamellen, Knolle am Stielgrund. Tödlich!</small></div></div>
+<div class="tw"><img src="m/hexen.webp" alt=""><div><span class="ok">Flockenstieliger Hexenröhrling</span><small>Läuft beim Anschneiden blau an</small></div></div>
+<div class="tw"><img src="m/satans.webp" alt=""><div><span class="no">Satansröhrling</span><small>Kreideweißer Hut, rot genetzter Stiel</small></div></div>
+</div>
+<h3>Kräuter und Früchte</h3>
+<div class="twin">
+<div class="tw"><img src="m/baer.webp" alt=""><div><span class="ok">Bärlauch</span><small>Riecht nach Knoblauch, jedes Blatt hat einen eigenen Stiel</small></div></div>
+<div class="tw"><img src="m/maigl.webp" alt=""><div><span class="no">Maiglöckchen</span><small>Riecht nicht nach Knoblauch, zwei Blätter an einem Stiel</small></div></div>
+<div class="tw"><img src="m/baer.webp" alt=""><div><span class="ok">Bärlauch</span><small>Einzelne Blätter mit Stiel</small></div></div>
+<div class="tw"><img src="m/herbstz.webp" alt=""><div><span class="no">Herbstzeitlose</span><small>Blätter wachsen ohne Stiel direkt aus dem Boden</small></div></div>
+<div class="tw"><img src="m/heidel.webp" alt=""><div><span class="ok">Heidelbeere</span><small>Blaue Beeren an einem niedrigen Strauch</small></div></div>
+<div class="tw"><img src="m/toll.webp" alt=""><div><span class="no">Tollkirsche</span><small>Glänzend schwarze Beeren einzeln in einem grünen Stern</small></div></div>
+<div class="tw"><img src="m/holu.webp" alt=""><div><span class="ok">Schwarzer Holunder</span><small>Beerendolden hängen nach unten, ein Strauch</small></div></div>
+<div class="tw"><img src="m/zwerg.webp" alt=""><div><span class="no">Zwergholunder</span><small>Beerendolden stehen aufrecht, kein Strauch</small></div></div>
+<div class="tw"><img src="m/kast.webp" alt=""><div><span class="ok">Esskastanie</span><small>Frucht mit Spitze, Hülle mit vielen feinen Stacheln</small></div></div>
+<div class="tw"><img src="m/ross.webp" alt=""><div><span class="no">Rosskastanie</span><small>Glatte Frucht ohne Spitze, wenige weiche Stacheln</small></div></div>
+<div class="tw"><img src="m/schlehe.webp" alt=""><div><span class="ok">Schlehe</span><small>Blaue Beeren an einem dornigen Strauch</small></div></div>
+<div class="tw"><img src="m/efeu.webp" alt=""><div><span class="no">Efeubeeren</span><small>Schwarze Beeren in Kugeln an einer Kletterpflanze</small></div></div>
+</div>
+
+<h3>Neue Pilze</h3>
+<div class="twin">
+<div class="tw"><img src="m/hallim.webp" alt=""><div><span class="ok">Hallimasch</span><small>Büschel an Holz, Ring am Stiel. Nur gut gegart!</small></div></div>
+<div class="tw"><img src="m/schwefk.webp" alt=""><div><span class="no">Grünblättriger Schwefelkopf</span><small>Grünlich-gelbe Lamellen, kein richtiger Ring, sehr bitter</small></div></div>
+<div class="tw"><img src="m/perl.webp" alt=""><div><span class="ok">Perlpilz</span><small>Wird an Fraßstellen weinrot. Nur gut gegart!</small></div></div>
+<div class="tw"><img src="m/panther.webp" alt=""><div><span class="no">Pantherpilz</span><small>Reinweiße Flocken, Knolle mit Rand, wird nie rot</small></div></div>
+<div class="tw"><img src="m/edelr.webp" alt=""><div><span class="ok">Edelreizker</span><small>Orange Milch, wächst unter Kiefern</small></div></div>
+<div class="tw"><img src="m/birkr.webp" alt=""><div><span class="no">Birkenreizker</span><small>Weiße, scharfe Milch, zottiger Hutrand</small></div></div>
+<div class="tw"><img src="m/mai.webp" alt=""><div><span class="ok">Mairitterling</span><small>Riecht nach frischem Mehl</small></div></div>
+<div class="tw"><img src="m/risspilz.webp" alt=""><div><span class="no">Ziegelroter Risspilz</span><small>Eingerissener Hutrand, wird ziegelrot</small></div></div>
+<div class="tw"><img src="m/parasol.webp" alt=""><div><span class="ok">Parasol</span><small>Tellergroß, verschiebbarer Ring</small></div></div>
+<div class="tw"><img src="m/schirml.webp" alt=""><div><span class="no">Fleischbräunlicher Schirmling</span><small>Klein, rosabraune Schuppen. Tödlich!</small></div></div>
+<div class="tw"><img src="m/krempl.webp" alt=""><div><span class="no">Kahler Krempling</span><small>Eingerollter Rand. Giftig, immer stehen lassen!</small></div></div>
+</div>
+<h3>Neue Pflanzen in Runde 2</h3>
+<div class="twin">
+<div class="tw"><img src="m/giersch.webp" alt=""><div><span class="ok">Giersch</span><small>Dreikantiger Stiel, Blätter dreimal dreigeteilt</small></div></div>
+<div class="tw"><img src="m/schierl.webp" alt=""><div><span class="no">Gefleckter Schierling</span><small>Runder, rot gefleckter Stängel, riecht nach Mäusen. Tödlich!</small></div></div>
+<div class="tw"><img src="m/preisel.webp" alt=""><div><span class="ok">Preiselbeere</span><small>Ledrige Blätter, roter Zwergstrauch</small></div></div>
+<div class="tw"><img src="m/hecken.webp" alt=""><div><span class="no">Rote Heckenkirsche</span><small>Glasige Beeren immer zu zweit, hoher Strauch</small></div></div>
+<div class="tw"><img src="m/vogelb.webp" alt=""><div><span class="ok">Vogelbeere</span><small>Gefiederte Blätter, nur gekocht essbar</small></div></div>
+<div class="tw"><img src="m/schneeb.webp" alt=""><div><span class="no">Gemeiner Schneeball</span><small>Gelappte Blätter wie beim Ahorn, glasige Beeren</small></div></div>
+<div class="tw"><img src="m/johb.webp" alt=""><div><span class="ok">Schwarze Johannisbeere</span><small>Beeren hängen an Trauben</small></div></div>
+<div class="tw"><img src="m/ligu.webp" alt=""><div><span class="no">Liguster</span><small>Beeren stehen aufrecht in dichten Rispen</small></div></div>
+<div class="tw"><img src="m/korn.webp" alt=""><div><span class="ok">Kornelkirsche</span><small>Längliche Früchte an kurzen Stielen</small></div></div>
+<div class="tw"><img src="m/seidel.webp" alt=""><div><span class="no">Seidelbast</span><small>Beeren sitzen ohne Stiel am Zweig. Sehr giftig!</small></div></div>
+<div class="tw"><img src="m/holu.webp" alt=""><div><span class="ok">Schwarzer Holunder</span><small>Schwarze Beeren, Dolden hängen</small></div></div>
+<div class="tw"><img src="m/rholu.webp" alt=""><div><span class="no">Roter Holunder</span><small>Rote Beeren in kugeligen Ständen nach oben</small></div></div>
+<div class="tw"><img src="m/erdb.webp" alt=""><div><span class="ok">Walderdbeere</span><small>Weiße Blüte, süße Frucht</small></div></div>
+<div class="tw"><img src="m/schein.webp" alt=""><div><span class="no">Indische Scheinerdbeere</span><small>Gelbe Blüte, Frucht schmeckt nach nichts</small></div></div>
+<div class="tw"><img src="m/wach.webp" alt=""><div><span class="ok">Wacholder</span><small>Spitze Nadeln, blaue Beeren</small></div></div>
+<div class="tw"><img src="m/eibe.webp" alt=""><div><span class="no">Eibe</span><small>Weiche, flache Nadeln, rote Becherfrüchte. Sehr giftig!</small></div></div>
+<div class="tw"><img src="m/baer.webp" alt=""><div><span class="ok">Bärlauch</span><small>Riecht nach Knoblauch</small></div></div>
+<div class="tw"><img src="m/aron.webp" alt=""><div><span class="no">Aronstab</span><small>Pfeilförmige Blätter mit Netzadern</small></div></div>
+<div class="tw"><img src="m/heidel.webp" alt=""><div><span class="ok">Heidelbeere</span><small>Viele Beeren an einem Strauch</small></div></div>
+<div class="tw"><img src="m/einbeere.webp" alt=""><div><span class="no">Einbeere</span><small>Nur eine Beere über vier Blättern</small></div></div>
+</div>
+</section>
+
+<section>
+<h2>8 · Die Waldküche</h2>
+<p>Aus deinem Vorrat kochst du in der Pilzberatung im Reiter <b>Küche</b>. Am Anfang kannst du drei einfache Rezepte kochen. Weitere schaltest du mit <b>Kochkunst</b> frei (Kapitel 6). Tippe neben einem Rezept auf <b>„Kochen“</b>. Dann geht es in drei Schritten:</p>
+<div class="two">
+<div><img class="shot" src="s7a.jpg" alt="Vorbereiten"><p class="cap">1. Vorbereiten: jede Zutat zweimal antippen</p></div>
+<div><img class="shot" src="s7b.jpg" alt="Garen"><p class="cap">2. Garen: im richtigen Moment wenden oder rühren</p></div>
+</div>
+<ol>
+<li><b>Vorbereiten:</b> Tippe jede Zutat zweimal an. Was zu tun ist, steht darunter, zum Beispiel <i>putzen</i> und <i>schneiden</i>.</li>
+<li><b>Garen:</b> Ein Zeiger wandert hin und her. Tippe auf <b>„Wenden!“</b> oder <b>„Umrühren!“</b>, wenn er im <b>grünen Feld</b> ist. Das geht drei Runden lang, und es wird jedes Mal schneller.</li>
+<li><b>Abschmecken:</b> Jetzt kommt die besondere Zutat dazu, zum Beispiel der Bärlauch ganz am Ende. Dann tippst du auf <b>„Anrichten“</b>.</li>
+</ol>
+<div class="two">
+<div><img class="shot" src="s7c.png" alt="Ergebnis"><p class="cap">Das fertige Gericht mit Sternen</p></div>
+<div class="box" style="margin-top:1mm"><b class="t">Was du bekommst:</b>
+<ul style="margin-top:2mm">
+<li><span class="stars">★ bis ★★★</span>, je nachdem, wie oft du das grüne Feld getroffen hast</li>
+<li>Mehr Sterne bringen mehr Punkte</li>
+<li>Ein neues Rezept bringt +2 Wissen</li>
+<li><b>Ein Glas fürs Lager:</b> Das Gericht kannst du am Markt verkaufen (Kapitel 9)</li>
+<li><b>Gestärkt:</b> Bis zum Ende des nächsten Waldstücks bringt jeder essbare Fund +1 Punkt, bei drei Sternen +2</li>
+</ul></div>
+</div>
+</section>
+
+<section>
+<div class="box tip"><b class="t">Vorratskammer: Haltbar machen wie früher</b> Unten im Reiter <b>Küche</b>:
+<ul style="margin-top:1mm"><li><b>Pilze trocknen:</b> nur geeignete Pilze, zum Beispiel Steinpilz oder Marone. Pfifferlinge werden zäh.</li>
+<li><b>Pilzpulver mahlen</b> (ab Kochkunst I): aus 2 getrockneten Pilzen, zum Würzen.</li>
+<li><b>Pilze einwecken</b> (ab Kochkunst II): Das Glas wird an zwei Tagen erhitzt, also in zwei Waldstücken nacheinander, weil manche Bakteriensporen das erste Erhitzen überleben.</li></ul>
+Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt oder kochst daraus, zum Beispiel <b>Pilzbutter</b> oder <b>Suppe aus Trockenpilzen</b>.</div>
+<h2>Die Rezepte</h2>
+<table>
+<tr><th>Gericht</th><th>Zutaten</th><th>Kochkunst</th><th>Punkte</th></tr>
+<tr><td>Pilzpfanne mit Bärlauch</td><td>2 Pilze (beliebig), 1 Bärlauch</td><td>II</td><td>10</td></tr>
+<tr><td>Brennnesselsuppe</td><td>2 Brennnesseln</td><td>–</td><td>5</td></tr>
+<tr><td>Waldpilzsuppe mit Sauerklee</td><td>3 Pilze (beliebig), 1 Sauerklee</td><td>II</td><td>12</td></tr>
+<tr><td>Waldbeeren-Kompott</td><td>1 Heidelbeere, 1 Himbeere, 1 Brombeere</td><td>I</td><td>12</td></tr>
+<tr><td>Walderdbeeren mit Waldmeister</td><td>2 Walderdbeeren, 1 Waldmeister</td><td>II</td><td>10</td></tr>
+<tr><td>Waldmeistersirup</td><td>2 Waldmeister</td><td>II</td><td>6</td></tr>
+<tr><td>Steinpilzrisotto</td><td>2 Steinpilze</td><td>III</td><td>12</td></tr>
+<tr><td>Holundersaft</td><td>2 Holunder</td><td>I</td><td>7</td></tr>
+<tr><td>Heiße Maronen</td><td>2 Esskastanien</td><td>–</td><td>7</td></tr>
+<tr><td>Haselnusskuchen</td><td>3 Haselnüsse</td><td>I</td><td>9</td></tr>
+<tr><td>Hagebuttentee</td><td>2 Hagebutten</td><td>–</td><td>5</td></tr>
+<tr><td>Schlehenmarmelade</td><td>2 Schlehen</td><td>I</td><td>8</td></tr>
+<tr><td>Pilzragout mit Wacholder</td><td>2 Pilze (beliebig), 1 Wacholderbeere</td><td>III</td><td>10</td></tr><tr><td>Geröstete Bucheckern</td><td>3 Bucheckern</td><td>–</td><td>6</td></tr><tr><td>Giersch-Pesto</td><td>2 Giersch</td><td>I</td><td>6</td></tr><tr><td>Vogelbeergelee</td><td>2 Vogelbeeren</td><td>I</td><td>7</td></tr><tr><td>Pilzpfanne mit Preiselbeeren</td><td>2 Pilze (beliebig), 1 Preiselbeere</td><td>II</td><td>10</td></tr><tr><td>Rote Waldgrütze</td><td>1 Vogelkirsche, 1 Schwarze Johannisbeere, 1 Kornelkirsche</td><td>II</td><td>12</td></tr><tr><td>Eichelkaffee</td><td>3 Eicheln</td><td>III</td><td>7</td></tr>
+</table>
+<p style="font-size:10pt;color:#6b5a44">Die Punkte gelten für einen Stern. Mit zwei oder drei Sternen gibt es mehr. „–“ heißt: ohne Kochstufe. Wie du alle Gerichte <b>in echt</b> nachkochst, steht im <b>Waldkochbuch</b> (im Spiel unter Küche verlinkt).</p>
+
+</section>
+<section>
+<h2>9 · Ruf, Titel und Markt</h2>
+<div class="two">
+<div><p>Deine <b>Punkte</b> sind dein <b>Ruf</b>. Je mehr Punkte du sammelst, desto höher wird dein <b>Titel</b>. Für jeden neuen Titel gibt es ein Fest-Fenster. Mit einem besseren Ruf zahlen die Leute am Markt mehr für deine Waren.</p>
+<table style="font-size:9.6pt"><tr><th>Titel</th><th>ab Punkten</th><th>Preise</th></tr>
+<tr><td>Waldneuling</td><td>0</td><td>normal</td></tr><tr><td>Sammelprofi</td><td>80</td><td>+15 %</td></tr><tr><td>Waldkenner</td><td>200</td><td>+30 %</td></tr><tr><td>Pilzexperte</td><td>400</td><td>+50 %</td></tr><tr><td>Meister des Waldes</td><td>700</td><td>+75 %</td></tr><tr><td>Waldlegende</td><td>1100</td><td>doppelt</td></tr></table></div>
+<div><img class="shot" src="s10m.jpg" alt="Markt"><p class="cap">Der Markt: Ruf, Taler und was du verkaufen kannst</p>
+<ul><li><b>Verkaufen:</b> Selbst Gekochtes bringt viel, rohe Funde aus dem Vorrat wenig. Mehr Sterne bringen mehr Taler.</li>
+<li><b>Gefragt:</b> In jedem Waldstück wollen die Leute andere Dinge. Grün markierte Waren bringen mehr.</li></ul></div>
+</div>
+<h3>Einkaufen mit Talern</h3>
+<table style="font-size:9.6pt"><tr><th>Ausrüstung</th><th>Taler</th><th>Das bringt sie</th></tr>
+<tr><td>Wanderschuhe</td><td>40</td><td>Eine Fundstelle mehr in jedem Waldstück</td></tr>
+<tr><td>Kupfertopf</td><td>70</td><td>Beim Garen ist das grüne Feld etwas größer</td></tr>
+<tr><td>Pilzmesser mit Pinsel</td><td>90</td><td>Jeder essbare Pilz bringt 1 Punkt mehr</td></tr>
+<tr><td>Eigener Marktstand</td><td>120</td><td>Alle Preise am Markt steigen um ein Fünftel</td></tr>
+<tr><td>Großes Bestimmungsbuch</td><td>150</td><td>Jeder geprüfte Fund bringt 1 Wissen mehr</td></tr>
+<tr><td>Laterne</td><td>200</td><td>Im Herbst und Winter ein Pilz mehr pro Waldstück</td></tr>
+<tr><td>Kräutergarten an der Hütte</td><td>260</td><td>In jedem Waldstück wächst ein Kraut für deinen Vorrat</td></tr>
+<tr><td>Spende für den Naturschutz</td><td>100</td><td>+25 Punkte für deinen Ruf, so oft du willst</td></tr></table>
+<div class="box tip"><b class="t">Mehr Wissen mit jedem Titel</b>
+<ul style="margin-top:1mm"><li><b>Waldkenner:</b> Im Fundbuch erscheint bei jeder Art Wissen „Für Kenner“: Verwendung, Lebensraum, Zusammenhänge.</li>
+<li><b>Pilzexperte:</b> Dazu kommt Wissen „Für Experten“: wissenschaftlicher Name, Herkunft und Geschichte. Auch das Wald-Quiz stellt dann Expertenfragen.</li>
+<li>Mit jedem neuen Titel erzählt dir die Beraterin eine <b>Geschichte</b> über altes Waldwissen, zum Beispiel über Zunder, Bucheckern-Öl, Eichelkaffee, Färben mit Pilzen und Vorräte für den Winter. Du findest sie im Fundbuch unter „Geschichten“.</li>
+<li><b>Lange Erzählungen:</b> In jedem neuen Waldstück liest dir die Beraterin ein neues Kapitel vor (+1 Wissen). Drei Geschichten mit je vier Kapiteln, am Ende ein Rätsel (+2 Wissen pro richtiger Antwort).</li></ul></div>
+</section>
+
+<section>
+<h2>10 · Tierfreunde und Futter</h2>
+<div class="two">
+<div><p>Jedes Tier, das du im Wald entdeckst, kommt ins Fundbuch. Freundschaft braucht Zeit: Für jede Begegnung gibt es <b>Freundschaftspunkte</b>.</p>
+<ul>
+<li><b>Begegnung im Wald:</b> +1 Punkt</li>
+<li><b>Mit Futter angelockt:</b> +3 Punkte, wenn das Tier dein Futter frisst</li>
+<li><b>Ab 6 Punkten:</b> Freunde <span class="stars">★</span>, erste Fähigkeit</li>
+<li><b>Ab 20 Punkten:</b> beste Freunde <span class="stars">★★</span>, zweite Fähigkeit</li>
+</ul>
+<p>Futter legst du in der Pilzberatung im Reiter <b>Tiere</b> aus. Das Tier kommt dann im nächsten Waldstück sicher vorbei. Dort siehst du auch, wie weit jede Freundschaft ist.</p></div>
+<div><img class="shot" src="s8.jpg" alt="Fest-Fenster"><p class="cap">Freundschaft mit dem Igel</p>
+<table style="font-size:9.2pt">
+<tr><th>Tier</th><th>mag</th><th>Tier</th><th>mag</th></tr>
+<tr><td>Eichhörnchen</td><td>Haselnuss</td><td>Reh</td><td>Esskastanie</td></tr>
+<tr><td>Buntspecht</td><td>Haselnuss</td><td>Frischling</td><td>Esskastanie</td></tr>
+<tr><td>Waldkauz</td><td>Haselnuss</td><td>Igel</td><td>Walderdbeere</td></tr>
+<tr><td>Dachs</td><td>Brombeere</td><td>Weinbergschnecke</td><td>Sauerklee</td></tr>
+<tr><td>Fuchs</td><td>Heidelbeere</td><td>Hirschkäfer</td><td>Holunder</td></tr>
+<tr><td>Feldhase</td><td>Sauerklee</td><td>Rothirsch</td><td>Esskastanie</td></tr>
+<tr><td>Baummarder</td><td>Himbeere</td><td>Siebenschläfer</td><td>Haselnuss</td></tr>
+<tr><td>Kaisermantel</td><td>Brombeere</td><td></td><td></td></tr>
+</table><p style="font-size:9pt;color:#6b5a44">Nur im Spiel: Im echten Wald Wildtiere bitte nicht füttern.</p></div>
+</div>
+<table>
+<tr><th>Tier</th><th>Freunde <span style="color:#fff">★</span></th><th>Beste Freunde ★★</th></tr>
+<tr><td>Waldkauz</td><td><b>Eulenblick:</b> Hüte schauen öfter unter Laub und Schnee hervor.</td><td><b>Nachtwache:</b> Eine Feder markiert in jedem Waldstück einen versteckten Pilz.</td></tr>
+<tr><td>Eichhörnchen</td><td><b>Kletterhilfe:</b> Pilze an Baumstämmen sind immer gut zu sehen.</td><td><b>Sammelhelfer:</b> Zu Beginn jedes Waldstücks bringt es dir einen Pilz.</td></tr>
+<tr><td>Igel</td><td><b>Schnüffelnase:</b> Ist ein Versteck leer, zeigt er, ob der nächste Pilz links oder rechts liegt.</td><td><b>Wühlhilfe:</b> Ist ein Versteck leer, durchwühlt er gleich das nächste mit.</td></tr>
+<tr><td>Frosch</td><td><b>Regenbote:</b> Ein Pilz mehr pro Waldstück.</td><td><b>Dauerregen:</b> Noch ein Pilz mehr pro Waldstück.</td></tr>
+<tr><td>Marienkäfer</td><td><b>Glückskäfer:</b> Goldene Pilze tauchen öfter auf.</td><td><b>Glückspilz:</b> Etwa jeder vierte essbare Pilz bringt doppelte Punkte.</td></tr>
+<tr><td>Weinbergschnecke</td><td><b>Gründlich:</b> Jeder erkannte Doppelgänger bringt 1 Wissen mehr.</td><td><b>Schleimspur:</b> Doppelgänger glänzen im Wald ein wenig.</td></tr>
+<tr><td>Reh</td><td><b>Wildwechsel:</b> Eine Fundstelle mehr pro Waldstück.</td><td><b>Rehpfad:</b> Noch eine Fundstelle mehr.</td></tr>
+<tr><td>Fuchs</td><td><b>Schlauer Fuchs:</b> Es tauchen mehr Tiere auf.</td><td><b>Fährtenleser:</b> Unbekannte Tiere tauchen öfter auf.</td></tr>
+<tr><td>Buntspecht</td><td><b>Klopfzeichen:</b> An Baumstümpfen und Stämmen schauen alle Pilze hervor.</td><td><b>Baumdoktor:</b> Pilze von totem Holz bringen 1 Punkt mehr.</td></tr>
+<tr><td>Dachs</td><td><b>Grabkünstler:</b> Trüffel schon ab Wissensstufe 3.</td><td><b>Erdspürer:</b> In jedem Waldstück liegt ein Trüffel.</td></tr>
+<tr><td>Frischling</td><td><b>Bodenwühler:</b> Unter leeren Verstecken manchmal Bucheckern, +1 Punkt.</td><td><b>Trüffelnase:</b> Gemeldete Trüffel bringen doppeltes Wissen.</td></tr>
+<tr><td>Feuersalamander</td><td><b>Feuchte Ecken:</b> Am Bachufer und im Farnfeld ein Versteck mehr.</td><td><b>Glücksbringer:</b> Seltene Pilzarten wachsen öfter.</td></tr>
+</table>
+<p style="font-size:10pt;color:#6b5a44">Der Hirschkäfer ist selten und geschützt: Er bringt +3 Punkte, aber keine Fähigkeit. Die Wildkatze ist sehr selten: Sie zeigt sich nur in etwa jedem dritten Waldstück.</p>
+<h3>Neue Tierfreunde</h3>
+<table>
+<tr><th>Tier</th><th>Freunde <span style="color:#fff">★</span></th><th>Beste Freunde ★★</th></tr>
+<tr><td>Feldhase</td><td><b>Weitsicht:</b> Auf der Lichtung schauen Pilze immer hervor.</td><td><b>Langstrecke:</b> In jedem Waldstück wächst ein Kraut mehr.</td></tr>
+<tr><td>Rothirsch</td><td><b>Revierkenner:</b> In jedem Waldstück taucht ein Tier mehr auf.</td><td><b>König des Waldes:</b> Jedes neue Waldstück bringt 3 Punkte Ruf.</td></tr>
+<tr><td>Baummarder</td><td><b>Flinker Kletterer:</b> Schatzkisten tauchen öfter auf.</td><td><b>Schatzfinder:</b> In jedem Waldstück liegt eine Schatzkiste.</td></tr>
+<tr><td>Siebenschläfer</td><td><b>Vorratskammer:</b> Rohe Funde bringen am Markt ein Fünftel mehr.</td><td><b>Winterruhe:</b> Im Winter ein Pilz mehr pro Waldstück.</td></tr>
+<tr><td>Blindschleiche</td><td><b>Moosversteck:</b> Unter Moos schauen Pilze öfter hervor.</td><td><b>Bodenkunde:</b> Jeder essbare Fund bringt 1 Wissen mehr.</td></tr>
+<tr><td>Erdkröte</td><td><b>Feuchte Nase:</b> Am Bach und im Farnfeld schauen Pilze öfter hervor.</td><td><b>Laichzeit:</b> Im Frühling ein Pilz mehr pro Waldstück.</td></tr>
+<tr><td>Rote Waldameise</td><td><b>Ameisenstraße:</b> Unter Fichten und Kiefern schauen Pilze öfter hervor.</td><td><b>Waldpolizei:</b> Giftige Pilz-Doppelgänger erkennst du schon im Wald.</td></tr>
+<tr><td>Braunes Langohr</td><td><b>Gutes Gehör:</b> Im Vogel-Quiz fällt eine falsche Antwort weg.</td><td><b>Echoortung:</b> Jeder erkannte Vogel bringt 1 Wissen mehr.</td></tr>
+<tr><td>Kaisermantel</td><td><b>Blütenbesuch:</b> Essbare Kräuter und Früchte bringen 1 Punkt mehr.</td><td><b>Sommerglück:</b> Im Sommer ein Kraut mehr pro Waldstück.</td></tr>
+<tr><td>Wildkatze</td><td><b>Leise Pfoten:</b> Jede Tierbegegnung bringt 1 Freundschaftspunkt mehr.</td><td><b>Scheue Freundin:</b> Angelockte Tiere bringen 5 statt 3 Freundschaftspunkte.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>11 · Bäume und Blätter</h2>
+<div class="two">
+<div><img class="shot" src="s5.jpg" alt="Blatt-Quiz"><p class="cap">Blatt-Quiz: richtig erkannt</p></div>
+<div><p>Manchmal liegt unter einem Versteck ein <b>Blatt</b> oder ein <b>Nadelzweig</b>. Dann fragt das Spiel: <i>Von welchem Baum ist es?</i></p>
+<ul>
+<li>Richtig: +1 Punkt, +1 Wissen</li>
+<li>Der Baum kommt ins <b>Herbarium</b> im Fundbuch</li>
+<li>Seine <b>Partnerpilze</b> bringen dir ab jetzt mehr Punkte</li>
+</ul></div>
+</div>
+<p>Es gibt 12 Bäume: Rotbuche, Stieleiche, Bergahorn, Hängebirke, Winterlinde, Hainbuche, Esche, Eberesche, Fichte, Waldkiefer, Lärche und Weißtanne.</p>
+
+<h2 style="margin-top:6mm">12 · Vogelstimmen</h2>
+<div class="two">
+<div><p>Wo auf der Karte <b>Noten ♪</b> sind, singt ein Vogel. Tippe darauf und hör genau hin. Du hörst <b>echte Aufnahmen</b> aus der Natur.</p>
+<ul>
+<li><b>Nochmal hören:</b> Der Gesang wird wiederholt.</li>
+<li>Erkennst du den Vogel <b>nur am Gesang</b>: +3 Punkte</li>
+<li>Mit <b>„Vogel ansehen“</b> wird es leichter, bringt aber nur 1 Punkt.</li>
+<li>Danach siehst du den Vogel mit <b>drei Wissens-Punkten</b>: Größe, Futter und eine Besonderheit.</li>
+</ul>
+<div class="box tip"><b class="t">Fernglas:</b> Hast du 5 Vögel erkannt, bekommst du ein Fernglas. Dann zeigen Pfoten auf der Karte, wo sich Tiere verstecken.</div>
+<p style="font-size:8.5pt;color:#6b5a44;margin-top:2mm">Die Vogelstimmen stammen von xeno-canto.org (Creative-Commons-Lizenz). Danke an Christian Bøggild, JJSUN, Gobi, Goosehill, Teet Sirotkin, Walter Wallner, Sunny Tseng, David Darrell-Lambert, Lars Edenius, E Adler und Petter Westberg.</p></div>
+<div><img class="shot" src="s6.jpg" alt="Vogel-Quiz"><p class="cap">Der Eichelhäher mit Wissens-Punkten</p></div>
+</div>
+</section>
+
+<section>
+<h2>13 · Angeln am Bach</h2>
+<p>Am Bach steht auf der Karte ein <b>blaues Fisch-Zeichen</b>: die Angelstelle. In jedem Waldstück hast du dort <b>3 Würfe</b>. So geht es:</p>
+<div class="g2" style="display:grid;grid-template-columns:1fr 1fr;gap:2mm;align-items:start;margin-bottom:-2mm">
+<div><img class="shot" src="s13a.jpg" alt="Köder wählen" style="width:62%;display:block;margin:0 auto"><p class="cap">1. Köder wählen</p></div>
+<div><img class="shot" src="s13b.jpg" alt="Mitnehmen oder zurücksetzen" style="width:62%;display:block;margin:0 auto"><p class="cap">3. Bestimmen und entscheiden</p></div>
+</div>
+<ol>
+<li><b>Köder wählen:</b> Auf den <b>Wurm</b> beißen viele Fische. Du startest mit 3 Würmern, neue findest du in leeren Verstecken und unter dem morschen Ast. Auf <b>Brotteig</b> (immer da) beißt vor allem das Rotauge. Die <b>Fliege</b> (für Forelle und Äsche) lernst du bei Gewässerkunde I.</li>
+<li><b>Warten und anschlagen:</b> Der Schwimmer wackelt ein paar Mal, das ist nur der Wind. Taucht er <b>ganz ab</b>, tippst du auf <b>„Anschlagen!“</b>. Du hast etwa 3 Sekunden Zeit. Zu früh tippen schadet nicht.</li>
+<li><b>Bestimmen:</b> „Was hast du am Haken?“ Richtig geraten: +1 Punkt, +2 Wissen.</li>
+<li><b>Entscheiden:</b> Du siehst die Länge und die Jahreszeit. Dann wählst du <b>Mitnehmen</b> oder <b>Zurücksetzen</b>.</li>
+</ol>
+<table style="font-size:9.5pt">
+<tr><th>Fisch</th><th>Köder</th><th>Regel im Spiel</th><th>Punkte</th></tr>
+<tr><td>Rotauge</td><td>Brotteig, Wurm</td><td>Kein Mindestmaß, keine Schonzeit</td><td>2</td></tr>
+<tr><td>Flussbarsch</td><td>Wurm</td><td>Kein Mindestmaß, keine Schonzeit</td><td>3</td></tr>
+<tr><td>Bachforelle</td><td>Wurm, Fliege</td><td>Mindestmaß 25 cm · Schonzeit im Herbst und Winter</td><td>4</td></tr>
+<tr><td>Äsche</td><td>Fliege</td><td>Mindestmaß 30 cm · Schonzeit im Frühling</td><td>5</td></tr>
+<tr><td>Hecht</td><td>Wurm</td><td>Mindestmaß 50 cm · Schonzeit im Frühling</td><td>6</td></tr>
+<tr><td>Groppe, Edelkrebs</td><td>Wurm</td><td>Geschützt: immer zurücksetzen</td><td>–</td></tr>
+<tr><td>Aal</td><td>Wurm (Sommer, Herbst)</td><td>Stark gefährdet: immer zurücksetzen</td><td>–</td></tr>
+</table>
+<p><b>Richtig zurückgesetzt</b> (geschützt, zu klein oder Schonzeit): +2 Punkte, +1 Wissen. Erlaubte Fische, die du mitnimmst, kommen in deinen <b>Vorrat</b>. Daraus kochst du 4 Fischrezepte oder verkaufst sie am Markt.</p>
+<table style="font-size:9.5pt">
+<tr><th>Gewässerkunde</th><th>Wissen</th><th>Das kannst du dann</th></tr>
+<tr><td>1. Gewässerkunde I</td><td>10</td><td>Angeln mit der Fliege</td></tr>
+<tr><td>2. Fischregeln</td><td>22</td><td>Beim Fang siehst du Mindestmaß und Schonzeit</td></tr>
+<tr><td>3. Geduldiger Angler</td><td>40</td><td>Ein Wurf mehr, Fische beißen schneller</td></tr>
+<tr><td>4. Fischkenner</td><td>65</td><td>Seltene Fische öfter, Fisch am Markt ein Viertel mehr wert</td></tr>
+</table>
+<div class="box warn"><b class="t">Tierfreund Eisvogel</b> (lebt am Bach, mag Rotaugen): Als Freund beißen die Fische schneller, als bester Freund hast du einen Wurf mehr.<br><b class="t">Im echten Leben:</b> Die Regeln im Spiel sind vereinfacht. In Deutschland brauchst du zum Angeln einen <b>Fischereischein</b> und eine Erlaubnis für das Gewässer. Schonzeiten und Mindestmaße sind in jedem Bundesland anders.</div>
+</section>
+<section>
+<h2>14 · Das Fundbuch</h2>
+<img class="shot" src="s9.jpg" alt="Fundbuch Fähigkeiten" style="width:66%;display:block;margin:0 auto 2mm">
+<p class="cap">Die Seite „Fähigkeiten“ im Fundbuch</p>
+<table>
+<tr><th>Seite</th><th>Was du dort findest</th></tr>
+<tr><td>Pilze</td><td>Alle 39 Pilzarten mit Merkmalen, Standort, Jahreszeit und Partnerbäumen</td></tr>
+<tr><td>Kräuter und Früchte</td><td>Alle Kräuter, Beeren und Nüsse und ihre giftigen Doppelgänger, jeweils mit farbigem Schild (essbar, giftig, geschützt …), jetzt 40 Pflanzen</td></tr>
+<tr><td>„Wusstest du?“</td><td>Zu jedem Pilz und jedem Tier stehen 3 spannende Fakten im Fundbuch, sobald du die Art gefunden hast</td></tr>
+<tr><td>Bäume</td><td>Dein Herbarium mit Blättern und Partnerpilzen</td></tr>
+<tr><td>Vögel</td><td>Erkannte Vögel mit Wissens-Punkten und Knopf „Anhören“</td></tr>
+<tr><td>Tiere und Schätze</td><td>Alle Tiere mit Freundschafts-Sternen und ihren Fähigkeiten</td></tr>
+<tr><td>Kleintiere</td><td>20 Insekten und Bodentiere: Insekten tippst du auf der Karte an (nicht im Winter), die anderen findest du unter dem <b>morschen Ast</b>. Jedes erkannte Tier bringt 1 Punkt und 1 Wissen. Leg den Ast danach vorsichtig zurück: noch 1 Punkt und 1 Wissen.</td></tr>
+<tr><td>Fische</td><td>Alle Fische und der Edelkrebs mit Köder, Regeln (Mindestmaß, Schonzeit, geschützt) und Fakten</td></tr>
+<tr><td>Geschichten</td><td>Altes Waldwissen der Beraterin, eine neue Geschichte mit jedem Titel, dazu die langen Erzählungen zum Nachlesen</td></tr>
+<tr><td>Rezepte</td><td>Alle Gerichte mit Zutaten und deinem besten Ergebnis in Sternen</td></tr>
+<tr><td>Fähigkeiten</td><td>Alles, was du schon kannst, und von wem du es hast, zum Beispiel <b>Naturschützer</b>. Unten steht, was du bald erreichst.</td></tr>
+</table>
+<p>Was du noch nicht entdeckt hast, steht als <b>„Noch unbekannt“</b> im Buch. So siehst du, was es noch zu finden gibt.</p>
+
+</section>
+<section>
+<h2>15 · Tipps und Hinweise</h2>
+<div class="box tip"><b class="t">Tipps für mehr Punkte</b>
+<ul style="margin-top:2mm">
+<li>Achte auf kleine Hutstücke, die hinter den Verstecken hervorschauen.</li>
+<li>Lerne früh <b>Scharfer Blick</b>, dann erkennst du Doppelgänger schon im Wald.</li>
+<li>Koche vor dem nächsten Waldstück, dann bist du <b>gestärkt</b>.</li>
+<li>Lock Tiere an, mit denen du fast befreundet bist.</li>
+<li>Löse das Blatt-Quiz, damit deine Partnerpilze mehr Punkte bringen.</li>
+<li>Neu im Wald: Wildschwein, Luchs, Hermelin, Haselmaus, Waldmaus, Biber, Fischotter, Kleiber, Uhu und Graureiher. Biber, Otter und Reiher siehst du manchmal auch beim Angeln.</li>
+</ul></div>
+<div class="box warn"><b class="t">Wichtig für den echten Wald</b>
+<ul style="margin-top:2mm">
+<li>Das ist nur ein Spiel. Die Merkmale sind stark vereinfacht.</li>
+<li><b>Echte Pilze und Wildkräuter nie nur nach diesem Spiel essen.</b> Lass sie immer von einer Pilzberatungsstelle prüfen.</li>
+<li>Geschützte Arten wie Trüffel und Hirschkäfer bitte nur anschauen.</li>
+<li>Wildtiere bitte nicht füttern. Einer Bache mit Frischlingen immer viel Platz lassen.</li>
+<li>Steine und Holz nach dem Anschauen immer so zurücklegen, wie sie lagen.</li>
+</ul></div>
+<p style="font-size:10pt;color:#6b5a44">Neu anfangen: Ganz unten im Fundbuch gibt es den Knopf „Neu anfangen“. Er löscht deinen Spielstand.</p>
+</section>
+
+</body>
+</html>
