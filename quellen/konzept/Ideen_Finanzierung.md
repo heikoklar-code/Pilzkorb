@@ -23,6 +23,12 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 - Wunsch: einen gemeinnützigen Verein gründen. Passende Zwecke wären Volksbildung, Natur- und Umweltschutz sowie Heimatpflege und Heimatkunde (altes Wissen bewahren). Für ein eingetragener Verein (e.V.) braucht man 7 Gründungsmitglieder, eine Satzung und die Anerkennung der Gemeinnützigkeit durch das Finanzamt. Dann sind Spendenquittungen und viele Fördergelder möglich.
 - Vorher klären: Wem gehört das Spiel? Möglich ist, dass der Nutzer die Rechte behält und der Verein das Spiel nutzen und verbreiten darf.
 
+## Name und Marke (Stand 21.12.2026)
+- Namensideen mit freier .de-Adresse (geprüft 21.12.2026): Wissenshof (Favorit), Wissensernte, Großelternhof, Hofwissen, Landerbe, Wissen von früher, Omas Hof, Altwissen. Pilzkorb könnte als „Teil 1: Der Pilzkorb“ bleiben.
+- Reihenfolge: 1. Namen festlegen und Internet-Adresse sichern (bei all-inkl im Paket). 2. Vorher im Markenregister (register.dpma.de) nach gleichen oder ähnlichen Marken suchen. 3. Marke später anmelden, sobald das Spiel bekannter wird, spätestens bevor das Buch erscheint oder der Verein gegründet wird.
+- Marke beim DPMA: online etwa 290 € für 3 Klassen (9 Apps/Software, 41 Bildung/Unterhaltung/Kurse, 16 Bücher), jede weitere Klasse etwa 100 €, Schutz 10 Jahre. Rein beschreibende Namen werden manchmal abgelehnt. Vorher kostenlose Erstberatung nutzen, z. B. bei der IHK.
+- Der Nutzer wird monatlich an die Markenanmeldung erinnert (geplante Aufgabe im Chat).
+
 ## Weitere Ideen (werden hier ergänzt)
 - Kurse auf dem Hof oder über den Verein: Imkern mit Opa-Wissen, Holz machen, Pilz- und Kräuterwanderungen. Das Spiel macht neugierig, der Kurs zeigt es echt.
 - Großeltern-Nachmittage im Verein, bei denen Wissen erzählt und für das Spiel aufgenommen wird.
