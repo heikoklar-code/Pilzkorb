@@ -679,7 +679,7 @@ const genMap=()=>{
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);if(c.length)fill[rnd(c)].push(it)};
   const avail=growing(se),goods=6+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
   const rare=avail.filter(k=>SP[k].need);
-  for(let i=0;i<goods;i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tw=Object.keys(SP).find(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
+  for(let i=0;i<goods;i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
   if(se===0||se===3){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&R()<.5)put('krempl',HAB.krempl.p)}
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
@@ -1518,7 +1518,7 @@ const VQ=[
   x:'Eine Fangfrage! Beide können rot, orange oder braun sein. Selbst Fachleute müssen sie im Labor untersuchen. Auch das gehört zum Waldwissen: zugeben, wenn man etwas <b>nicht sicher</b> erkennen kann.'}];
 const VQN=2,VQP=15;
 const vqSt=()=>{st.vq=st.vq||{ok:{},lvl:-1,n:0};if(st.vq.lvl!==st.lvl){st.vq.lvl=st.lvl;st.vq.n=0}return st.vq};
-const vqSeen=k=>!!((st.book||{})[k]||(st.kt||{})[k]);
+const vqSeen=k=>!!((st.book||{})[k]||(st.kt||{})[k]||(st.species||{})[k]);
 const vqOpen=p=>vqSeen(p.a)||vqSeen(p.b);
 const vqDone=()=>VQ.filter(p=>(st.vq||{ok:{}}).ok[p.id]).length;
 const vqAll=()=>vqDone()===VQ.length;
@@ -2138,7 +2138,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21h';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21i';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2567,6 +2567,72 @@ VQ.push(
  {id:'spinne',a:'kreuzspinne',b:'wolfsspinne',q:'Wie fangen Kreuzspinne und Wolfsspinne ihre Beute?',
   o:['Die Kreuzspinne baut ein Netz und wartet. Die Wolfsspinne baut kein Netz, sie rennt hinterher und jagt.','Beide bauen große Radnetze.','Die Wolfsspinne fängt Fische.'],
   x:'Die <b>Kreuzspinne</b> ist eine Fallenstellerin mit Radnetz. Die <b>Wolfsspinne</b> jagt am Boden wie ein Wolf. Das Weibchen trägt seinen Eikokon am Hinterleib mit sich herum.'});
+// ===== Runde 11: Bildserie 7 – Pilze an Holz, Pilz-Doppelgänger im Verwechslungsquiz, Spechte, Meisen, Molche =====
+['stockschwamm','zunderschwamm','birkenporling','roetelritterling','safranschirmling','gruenspecht','tannenmeise','kammmolch','cfalter','ohrwurm'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ stockschwamm:{n:'Stockschwamm',p:3,s:[2,3,0],need:4,tree:1,f:'Der Stockschwamm wächst in Büscheln an Baumstümpfen. Sein Hut ist zweifarbig, unter dem Ring hat der Stiel feine Schüppchen. Nur für Kenner!'},
+ roetelritterling:{n:'Violetter Rötelritterling',p:3,s:[0,1],need:4,f:'Der Violette Rötelritterling ist ganz lila und wächst spät im Jahr in der Laubstreu. Nur gut gegart essbar.'},
+ safranschirmling:{n:'Safranschirmling',twin:'parasol',s:[3,0],d:'Ein glatter Stiel ohne Muster, und das Fleisch läuft beim Anschneiden safranrot an',f:'Der Safranschirmling ist kein Parasol. Viele Menschen vertragen ihn nicht und bekommen Bauchweh. Darum bleibt er stehen.'}});
+SP.gifth.tw2='stockschwamm';SP.gifth.d='Ein glatter Stiel ohne Schüppchen unter dem Ring. Sicher erkennt ihn nur ein Fachmann';
+Object.assign(HAB,{
+ stockschwamm:{p:['stumpf','totholz'],t:'in Büscheln an Laubholz-Stümpfen'},
+ roetelritterling:{p:['altebuche','fichten','farn'],t:'in der Laub- und Nadelstreu, oft in Hexenringen'},
+ safranschirmling:{p:['fichten','lichtung'],t:'in Nadelwäldern und an Waldrändern'}});
+Object.assign(TROCK,{stockschwamm:'Nur die Hüte trocknen, die Stiele sind zäh. Ein feines Würzpulver.'});
+Object.assign(SURP,{
+ zunderschwamm:{n:'Zunderschwamm',t:'An einer toten Buche wächst ein grauer <b>Zunderschwamm</b>, hart wie Holz und geformt wie ein Pferdehuf.'},
+ birkenporling:{n:'Birkenporling',t:'An einer toten Birke klebt ein heller <b>Birkenporling</b> wie ein dicker Pfannkuchen.'},
+ gruenspecht:{n:'Grünspecht',t:'Ein <b>Grünspecht</b> hüpft über die Lichtung und lacht laut „klü-klü-klü“. Er sucht Ameisen.'},
+ tannenmeise:{n:'Tannenmeise',t:'Hoch in einer Fichte ruft eine winzige <b>Tannenmeise</b> „sitüh sitüh“.'},
+ kammmolch:{n:'Kammmolch',ws:1,t:'In einem Tümpel schwimmt ein <b>Kammmolch</b> mit hohem, gezacktem Rückenkamm. Er ist streng geschützt. +3.',p:3}});
+Object.assign(PREF2,{zunderschwamm:['totholz','altebuche','stumpf'],birkenporling:['birken','totholz'],gruenspecht:['lichtung','altebuche'],tannenmeise:['fichten','kiefer'],kammmolch:['bach']});
+Object.assign(KT,{
+ cfalter:{n:'C-Falter',g:'i',s:[2,3,0],t:'Ein orangefarbener <b>C-Falter</b> mit tief gezackten Flügeln sonnt sich auf einem Blatt.'},
+ ohrwurm:{n:'Ohrwurm',g:'b',t:'Ein brauner <b>Ohrwurm</b> mit einer Zange am Hinterleib flitzt in einen Spalt.'}});
+Object.assign(WIS,{
+ stockschwamm:['Sein Hut ist in der Mitte hell und am Rand dunkel und feucht.','Unter dem Ring hat sein Stiel kleine, abstehende Schüppchen.','Er wächst in dichten Büscheln an Baumstümpfen von Laubbäumen.'],
+ roetelritterling:['Hut, Lamellen und Stiel sind lila.','Er wächst oft noch im November und Dezember.','Er riecht angenehm süßlich, ein wenig nach Blumen.'],
+ safranschirmling:['Er sieht dem Parasol sehr ähnlich, ist aber kleiner.','Sein Stiel ist glatt, ohne das Schlangenmuster des Parasols.','Schneidet man ihn an, wird das Fleisch rot-orange.'],
+ zunderschwamm:['Er ist hart wie Holz und sieht aus wie ein Pferdehuf.','Er wächst viele Jahre und bekommt jedes Jahr eine neue Schicht.','Früher machte man aus ihm Zunder zum Feuermachen.'],
+ birkenporling:['Er wächst nur an Birken.','Er ist weiß bis hellbraun und sieht aus wie ein dicker Pfannkuchen.','Er ist zäh und bitter, man kann ihn nicht essen.'],
+ gruenspecht:['Er ist grün mit roter Kappe und schwarzer Maske um die Augen.','Sein Ruf klingt wie ein lautes Lachen.','Er sucht seine Nahrung meist am Boden.'],
+ tannenmeise:['Sie ist unsere kleinste Meise.','Sie hat einen schwarzen Kopf mit einem weißen Fleck im Nacken.','Sie lebt am liebsten in Nadelwäldern.'],
+ kammmolch:['Er ist unser größter Molch, fast so lang wie ein Bleistift.','Das Männchen hat im Frühling einen hohen, gezackten Kamm auf dem Rücken.','Sein Bauch ist gelb-orange mit schwarzen Flecken.'],
+ cfalter:['Seine Flügel haben tief gezackte Ränder.','Auf der Unterseite hat er ein kleines weißes C.','Mit zugeklappten Flügeln sieht er aus wie ein welkes Blatt.'],
+ ohrwurm:['Am Hinterleib trägt er eine Zange.','Er kriecht Menschen nicht ins Ohr, das ist ein Märchen.','Er frisst Blattläuse und ist darum ein Helfer im Garten.']});
+Object.assign(WX,{
+ stockschwamm:['Der tödlich giftige Gift-Häubling wächst oft am selben Stumpf. Er hat keine Schüppchen am Stiel. Die Verwechslung ist sehr gefährlich.','Kuehneromyces mutabilis','„mutabilis“ heißt veränderlich: Beim Trocknen wird der Hut von innen nach außen heller.'],
+ roetelritterling:['Roh ist er giftig. Er muss immer gut durchgegart werden.','Lepista nuda','Manche verwechseln ihn mit lila Schleierlingen. Die haben aber einen spinnwebartigen Schleier unter dem Hut.'],
+ safranschirmling:['Er wächst gern auf Komposthaufen und unter Fichten, wo viel Nadelstreu liegt.','Chlorophyllum rhacodes','Ein sicheres Merkmal des Parasols ist der genatterte Stiel mit dem verschiebbaren Ring.'],
+ zunderschwamm:['Seine Fasern wurden geklopft und weich gemacht. Damit fing man Funken vom Feuerstein auf.','Fomes fomentarius','Auch Ötzi trug vor über 5000 Jahren Zunderschwamm bei sich.'],
+ birkenporling:['Ötzi trug zwei Stücke Birkenporling an einer Schnur. Vielleicht als Medizin.','Fomitopsis betulina','Früher schärfte man Rasiermesser an getrockneten Birkenporlingen.'],
+ gruenspecht:['Seine Zunge ist etwa 10 Zentimeter lang und klebrig. Damit holt er Ameisen aus ihren Gängen.','Picus viridis','Er trommelt nur selten. Lieber ruft er laut, um sein Revier zu zeigen.'],
+ tannenmeise:['Im Herbst versteckt sie Tausende Samen in Ritzen und findet viele davon im Winter wieder.','Periparus ater','Sie wiegt nur so viel wie ein Teelöffel Zucker, etwa 9 Gramm.'],
+ kammmolch:['Er braucht große, sonnige Tümpel ohne Fische.','Triturus cristatus','Er ist in ganz Europa streng geschützt. Für ihn werden sogar neue Tümpel angelegt.'],
+ cfalter:['Er überwintert als Falter und versteckt sich dann wie ein trockenes Blatt im Gebüsch.','Polygonia c-album','Seine Raupe sieht aus wie ein Vogelklecks. So wird sie nicht gefressen.'],
+ ohrwurm:['Die Mutter bewacht ihre Eier und putzt sie, damit sie nicht schimmeln.','Forficula auricularia','Mit Stroh gefüllte Blumentöpfe sind gute Ohrwurm-Häuser im Garten.']});
+VQ.push(
+ {id:'stock',a:'stockschwamm',b:'gifth',q:'Woran unterscheidest du Stockschwamm und Gift-Häubling?',
+  o:['Der Stockschwamm hat unter dem Ring feine, abstehende Schüppchen am Stiel. Der Gift-Häubling hat dort nur feine Fasern.','Der Gift-Häubling ist leuchtend rot.','Der Stockschwamm wächst nie an Holz.'],
+  x:'Vorsicht: Beide wachsen an Holz, oft am selben Stumpf. Der <b>Gift-Häubling</b> ist tödlich giftig. Diese Verwechslung ist so gefährlich, dass Anfänger den Stockschwamm nie sammeln sollten.'},
+ {id:'safran',a:'safranschirmling',b:'parasol',q:'Woran unterscheidest du Safranschirmling und Parasol?',
+  o:['Der Parasol hat einen Stiel mit braunem Schlangenmuster. Der Safranschirmling hat einen glatten Stiel und läuft beim Anschneiden rot an.','Der Safranschirmling ist viel größer.','Der Parasol hat gar keinen Ring.'],
+  x:'Das <b>Schlangenmuster</b> (die Natterung) am Stiel ist das wichtigste Merkmal des Parasols. Der <b>Safranschirmling</b> ist kleiner, hat einen glatten Stiel und wird an Schnittstellen safranrot.'},
+ {id:'konsole',a:'zunderschwamm',b:'birkenporling',q:'Woran unterscheidest du Zunderschwamm und Birkenporling?',
+  o:['Der Zunderschwamm ist grau und hart wie ein Pferdehuf. Der Birkenporling ist hell, weich und wächst nur an Birken.','Der Birkenporling wächst nur an Buchen.','Beide sind essbar.'],
+  x:'Der <b>Zunderschwamm</b> wächst viele Jahre und wird immer dicker. Der <b>Birkenporling</b> lebt nur ein Jahr. Beide trug schon Ötzi bei sich.'},
+ {id:'gruenspecht',a:'gruenspecht',b:'specht',q:'Woran unterscheidest du Grünspecht und Buntspecht?',
+  o:['Der Grünspecht ist grün und sucht Ameisen am Boden. Der Buntspecht ist schwarz-weiß-rot und hämmert an Bäumen.','Der Buntspecht ist grün.','Der Grünspecht hat keine rote Farbe.'],
+  x:'Den <b>Grünspecht</b> hörst du oft zuerst: Er ruft wie ein lautes Lachen. Der <b>Buntspecht</b> trommelt dagegen schnell mit dem Schnabel auf Holz.'},
+ {id:'tannenmeise',a:'tannenmeise',b:'kohlmeise',q:'Woran unterscheidest du Tannenmeise und Kohlmeise?',
+  o:['Die Tannenmeise hat einen weißen Fleck im Nacken und keinen gelben Bauch. Die Kohlmeise hat einen gelben Bauch.','Die Tannenmeise ist größer.','Die Kohlmeise hat einen weißen Nackenfleck.'],
+  x:'Beide haben einen schwarzen Kopf mit weißen Wangen. Die <b>Tannenmeise</b> ist kleiner, grau-beige und hat den <b>weißen Nackenfleck</b>. Die <b>Kohlmeise</b> hat eine gelbe Brust mit schwarzem Streifen.'},
+ {id:'kammmolch',a:'kammmolch',b:'bergmolch',q:'Woran unterscheidest du Kammmolch und Bergmolch?',
+  o:['Der Kammmolch ist größer, hat einen schwarz gefleckten Bauch und im Frühling einen hohen, gezackten Kamm. Der Bergmolch hat einen orangen Bauch ohne Flecken.','Der Bergmolch hat einen hohen Kamm.','Der Kammmolch hat keine Beine.'],
+  x:'Schau auf den Bauch: <b>gelb mit schwarzen Flecken</b> ist der Kammmolch, <b>orange ohne Flecken</b> der Bergmolch.'},
+ {id:'cfalter',a:'cfalter',b:'kleinerfuchs',q:'Woran unterscheidest du C-Falter und Kleinen Fuchs?',
+  o:['Der C-Falter hat tief gezackte Flügelränder und unten ein weißes C. Der Kleine Fuchs hat glatte Ränder mit blauen Punkten.','Der Kleine Fuchs hat ein C auf dem Flügel.','Der C-Falter ist blau.'],
+  x:'Von oben sehen beide orange mit schwarzen Flecken aus. Die <b>gezackten Ränder</b> verraten den C-Falter, die <b>blauen Randflecken</b> den Kleinen Fuchs.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
