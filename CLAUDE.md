@@ -23,3 +23,8 @@
 - Reiter im Haus: Korb, Lernen, Quiz, Küche, Vorrat, Markt, Tiere, Erzählen. Ein roter Punkt zeigt, wo gerade etwas zu tun ist.
 - Das Verwechslungsquiz findet bei Oma im Reiter Quiz statt.
 - Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
+
+## Großes Ziel (Stand 21.12.2026)
+- Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
+- Opa kommt dazu (Bild in Serie 16): Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
+- Ein neuer Name für das Spiel wird noch gesucht. Beim Umbenennen den Speicher-Schlüssel `pilzkorb-wald` NICHT ändern, sonst ist der Spielstand weg.
