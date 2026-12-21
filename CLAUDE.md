@@ -30,5 +30,6 @@
 - Opa hat auch Bienen (so wie der Vater des Nutzers, ein Imker).
 - Nächster Schwerpunkt: zu erforschten Dingen mehr Wissen vermitteln, auf verschiedene Arten und mit allen Sinnen. Entwurf: `quellen/konzept/Wissen_vertiefen.md`. Erst besprechen, dann umsetzen.
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
-- Idee: Spieler (z. B. der Vater des Nutzers) können im Spiel eigenes Wissen und Erlebnisse eingeben (Text oder Sprache). Das wird dann per Update eingebaut. Noch in Besprechung.
+- „Dein Wissen teilen“ ist eingebaut (Reiter Erzählen): Text, Diktieren, Sprachaufnahme, Senden über das Teilen-Menü. Alle Spieler dürfen einsenden; jede Einsendung wird vor dem Einbau geprüft. Die Projekt-E-Mail-Adresse kommt in die Konstante `TEIL_AN` in `index.html` (noch leer, Nutzer legt sie an).
+- Vorlesen (🔊) und Schriftgröße (im Fundbuch) sind eingebaut.
 - Ein neuer Name für das Spiel wird noch gesucht. Beim Umbenennen den Speicher-Schlüssel `pilzkorb-wald` NICHT ändern, sonst ist der Spielstand weg.
