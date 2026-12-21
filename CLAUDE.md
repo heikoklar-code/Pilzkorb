@@ -26,7 +26,7 @@
 
 ## Großes Ziel (Stand 21.12.2026)
 - Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
-- Opa kommt dazu (Bild in Serie 16): Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
+- Opa ist eingebaut (Serie 16, zeigt sich im Haus bei Vorrat und Erzählen). Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
 - Opa hat auch Bienen (so wie der Vater des Nutzers, ein Imker).
 - Nächster Schwerpunkt: zu erforschten Dingen mehr Wissen vermitteln, auf verschiedene Arten und mit allen Sinnen. Entwurf: `quellen/konzept/Wissen_vertiefen.md`. Erst besprechen, dann umsetzen.
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.

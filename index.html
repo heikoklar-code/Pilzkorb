@@ -903,6 +903,7 @@ const check=()=>{if(!st.basket.length)return [];
   const cnt={};for(const k of st.basket)cnt[k]=(cnt[k]||0)+1;
   const res=Object.entries(cnt).map(([k,c])=>{const v=SP[k],x=c>1?` ×${c}`:'';st.species[k]=1;
     if(v.prot&&!v.twin){const w=6*c*(fl('frischling')>=2?2:1)*(natOn()?2:1);st.know+=w;return{k,c,cls:'prot',verdict:`Geschützt${x}, +${w} Wissen`,f:v.f}}
+    if(v.h&&!v.twin&&(v.cat==='gift'||v.cat==='unge')){const w=(2+(fl('schnecke')?1:0))*c;st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${CAT[v.cat]}. +${w} Wissen`,f:v.f}}
     if(v.twin){const w=(2+(fl('schnecke')?1:0))*c;st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${v.cat?CAT[v.cat]+', '+KEIN[gx(v.twin)]:KEIN[gx(v.twin)].replace(/^k/,'K')} ${SP[v.twin].n}.${v.prot?' Außerdem geschützt!':''} +${w} Wissen`,f:v.f}}
     let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k].p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=st.prov&&st.lvl<=st.prov.u?st.prov.b*c:0,kn=isM(k)?((st.stage>=6?1:0)+(own('messer')?1:0))*c:((st.hstage||0)>=4?c:0)+(fl('kaiserm')?c:0),pts=Math.round((v.p*(c+dbl)+wood+ptn+pv+kn)*(st.stage>=10?1.25:1));
     st.score+=pts;st.know+=c*(own('buch')?2:1)+(fl('blindschl')>=2?c:0);st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}${kn?' (Kennerwissen)':''}, +${c*(own('buch')?2:1)+(fl('blindschl')>=2?c:0)} Wissen`,f:v.f}});
@@ -992,11 +993,12 @@ const geschHtml=()=>{const ti=tIdx(),n=Math.min(ti+1,GESCH.length);
    +erzBookHtml()};
 const renderHut=talk=>{spkStop();
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
-  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'',markt:'',tiere:'',gesch:''}[htab]
+  const opaT=htab==='vorrat'||htab==='gesch';
+  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'Ich bin Opa. Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht.',markt:'',tiere:'',gesch:'Setz dich zu uns. Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[htab]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
     :'Schön, dass du da bist! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.');
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:cookHtml,vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
-  $('hutC').innerHTML=`<div class="hhead"><h2>Haus im Wald</h2><div class="tabs htabs">${HT.map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
+  $('hutC').innerHTML=`<div class="hhead"><h2>Haus im Wald</h2><div class="tabs htabs">${HT.map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
    +body
    +`<div class="acts"><button class="go alt" id="hutClose" type="button">Zurück zur Karte</button><button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button></div>${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}<small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>`;
   $('hutC').scrollTop=0};
@@ -2170,7 +2172,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21o';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21p';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3052,6 +3054,141 @@ VQ.push(
   o:['Die Ringelnatter hat zwei gelbe Flecken hinter dem Kopf. Die Äskulapnatter ist einfarbig olivbraun und klettert auf Bäume.','Die Äskulapnatter hat gelbe Halbmonde.','Die Ringelnatter klettert auf Bäume.'],
   x:'Beide sind ungiftig. Die <b>Äskulapnatter</b> ist die Schlange aus dem Zeichen der Apotheken.'});
 
+// ===== Runde 16: Bildserien 15 und 16 – Opa, neue Pilze, Pflanzen und Tiere =====
+S.opa='<svg viewBox="0 0 100 100"><image href="img/motive/opa.webp" width="100" height="100"/></svg>';
+['goldroehrling','karbolchampignon','riesenroetling','tigerritterling','schafgarbe','wilde_moehre','maedesuess','sumpfdotterblume','goldhaehnchen','haubenmeise','kleinspecht','wasserspitzmaus',
+ 'sandroehrling','rauchschwefelkopf','blutreizker','ockertaeubling','beinwell','waldziest','wurmfarn','erlenzeisig','sumpfmeise','zwergmaus','schnake'
+].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ goldroehrling:{n:'Goldröhrling',p:2,s:[3,0],need:2,f:'Der Goldröhrling hat einen leuchtend goldgelben, schmierigen Hut und einen Ring am Stiel. Er wächst nur unter Lärchen. Die schleimige Huthaut zieht man ab.'},
+ sandroehrling:{n:'Sandröhrling',p:2,s:[3,0],need:2,f:'Der Sandröhrling hat einen ockergelben, filzigen Hut und olivbraune Röhren. Er wächst unter Kiefern auf sandigem Boden und schmeckt nur mittelmäßig.'},
+ rauchschwefelkopf:{n:'Rauchblättriger Schwefelkopf',p:2,s:[0,1],tree:1,need:4,f:'Der Rauchblättrige Schwefelkopf wächst in Büscheln an Nadelholz-Stümpfen. Seine Lamellen sind rauchgrau. Nur für Kenner, denn sein giftiger Bruder hat grünlich-gelbe Lamellen.'},
+ blutreizker:{n:'Weinroter Blutreizker',p:3,s:[3,0],need:4,f:'Der Blutreizker hat einen orange-rötlichen Hut mit Ringen. Bricht man ihn, tritt weinrote Milch aus. Er wächst unter Kiefern auf Kalkboden.'},
+ ockertaeubling:{n:'Ockertäubling',p:1,s:[3,0],need:2,f:'Der Ockertäubling ist einer der häufigsten Pilze im Nadelwald. Sein Hut ist ockergelb, Lamellen und Stiel sind weiß. Er schmeckt mild, aber nicht besonders.'},
+ karbolchampignon:{n:'Karbolchampignon',twin:'champ',s:[3,0],d:'Der Stielfuß verfärbt sich beim Anschneiden leuchtend chromgelb, und er riecht unangenehm nach Tinte oder Krankenhaus',f:'Der Karbolchampignon macht heftiges Bauchweh. Der Wiesenchampignon wird beim Anschneiden nie gelb am Stielfuß.'},
+ riesenroetling:{n:'Riesenrötling',twin:'mehlraesling',s:[3,0],d:'Er ist viel größer, und seine Lamellen laufen nicht am Stiel herab',f:'Der Riesenrötling ist giftig und macht schweres Erbrechen. Er riecht nach Mehl wie der Mehlräsling, hat aber keine herablaufenden Lamellen und ist viel größer.'},
+ tigerritterling:{n:'Tigerritterling',poison:1,s:[0],f:'Der Tigerritterling hat einen grauen Hut mit dunklen Schuppen wie ein Tigerfell. Er ist giftig und macht heftiges Bauchweh.'},
+ schafgarbe:{cat:'roh',n:'Gemeine Schafgarbe',h:1,vis:1,p:1,s:[3,0],hneed:1,f:'Die Schafgarbe hat flache weiße Blütenschirme und fein gefiederte Blätter. Junge Blätter schmecken würzig im Salat, aus den Blüten macht man Tee.'},
+ wilde_moehre:{cat:'roh',n:'Wilde Möhre',h:1,vis:1,p:2,s:[3,0],hneed:3,f:'Die Wilde Möhre hat eine weiße Dolde mit einer einzelnen dunkelroten Blüte in der Mitte. Ihre Wurzel riecht nach Möhre. Vorsicht: Der giftige Schierling sieht ähnlich aus!'},
+ maedesuess:{cat:'koch',n:'Echtes Mädesüß',h:1,vis:1,p:2,s:[3],hneed:2,f:'Das Mädesüß wächst an Bächen und duftet süß nach Mandel und Honig. Früher süßte man damit Met und Bier. Aus den Blüten macht man Sirup und Tee.'},
+ sumpfdotterblume:{cat:'gift',n:'Sumpfdotterblume',h:1,vis:1,hneed:1,s:[2],f:'Die Sumpfdotterblume leuchtet im Frühling dottergelb an Bächen. Sie ist giftig und steht unter Schutz. Nur anschauen!'},
+ beinwell:{cat:'unge',n:'Echter Beinwell',h:1,vis:1,hneed:2,s:[2,3],f:'Beinwell hat große, raue Blätter und hängende violette Glocken. Früher legte man ihn auf Prellungen und Knochenbrüche, daher sein Name. Essen sollte man ihn nicht, er schadet der Leber.'},
+ waldziest:{cat:'unge',n:'Waldziest',h:1,vis:1,hneed:3,s:[3],f:'Der Waldziest hat purpurrote Lippenblüten und riecht beim Zerreiben unangenehm. Er ist nicht zum Essen.'},
+ wurmfarn:{cat:'gift',n:'Gewöhnlicher Wurmfarn',h:1,vis:1,hneed:3,s:[2,3,0],f:'Der Wurmfarn wächst in großen Büschen im schattigen Wald. Früher nahm man ihn gegen Bandwürmer. Er ist aber giftig.'}});
+Object.assign(HAB,{
+ goldroehrling:{p:['fichten','lichtung'],t:'nur unter Lärchen'},
+ sandroehrling:{p:['kiefer'],t:'unter Kiefern auf sandigem Boden'},
+ rauchschwefelkopf:{p:['stumpf','fichten'],t:'büschelig an Nadelholz-Stümpfen'},
+ blutreizker:{p:['kiefer'],t:'unter Kiefern auf Kalkboden'},
+ ockertaeubling:{p:['fichten','kiefer','birken'],t:'in Nadel- und Laubwäldern'},
+ karbolchampignon:{p:['lichtung','birken'],t:'in Gärten, Parks und an Waldrändern'},
+ riesenroetling:{p:['altebuche','lichtung'],t:'in Laubwäldern unter Eichen und Buchen'},
+ tigerritterling:{p:['altebuche','fichten'],t:'auf Kalkboden in Buchen- und Nadelwäldern'},
+ schafgarbe:{p:['lichtung','birken'],t:'auf Wiesen und an Wegrändern'},
+ wilde_moehre:{p:['lichtung'],t:'auf sonnigen Wiesen und an Wegrändern'},
+ maedesuess:{p:['bach'],t:'an Bachufern und auf nassen Wiesen'},
+ sumpfdotterblume:{p:['bach'],t:'an Bächen und in nassen Wiesen'},
+ beinwell:{p:['bach','lichtung'],t:'auf feuchten Wiesen und an Gräben'},
+ waldziest:{p:['altebuche','farn'],t:'in feuchten, schattigen Laubwäldern'},
+ wurmfarn:{p:['farn','altebuche','fichten'],t:'im schattigen Wald'}});
+Object.assign(VERB,{schafgarbe:['waschen','zupfen'],wilde_moehre:['waschen','schälen'],maedesuess:['ausschütteln','zupfen']});
+GSX.schafgarbe='f';GSX.wilde_moehre='f';GSX.sumpfdotterblume='f';
+SP.schwefk.tw2='rauchschwefelkopf';
+Object.assign(REC,{
+ maedesirup:{lv:2,n:'Mädesüß-Sirup',need:{maedesuess:2},p:8,t:'Blüten über Nacht in Zuckerwasser mit Zitrone ziehen lassen, dann aufkochen.',k:'topf'}});
+Object.assign(SURP,{
+ goldhaehnchen:{n:'Wintergoldhähnchen',t:'In einer Fichte turnt ein winziger Vogel mit gelbem Scheitel: ein <b>Wintergoldhähnchen</b>, unser kleinster Vogel!'},
+ haubenmeise:{n:'Haubenmeise',t:'Eine <b>Haubenmeise</b> mit spitzer, gesprenkelter Federhaube sucht an einem Kiefernzweig nach Futter.'},
+ kleinspecht:{n:'Kleinspecht',t:'Ganz oben an einem dünnen Ast klopft ein spatzengroßer Specht: ein <b>Kleinspecht</b>. +2.',p:2},
+ wasserspitzmaus:{n:'Wasserspitzmaus',t:'Eine schwarze <b>Wasserspitzmaus</b> taucht in den Bach. Unter Wasser glitzert ihr Fell silbern.'},
+ erlenzeisig:{n:'Erlenzeisig',t:'Ein Schwarm gelbgrüner <b>Erlenzeisige</b> hängt kopfüber an den Erlenzapfen.'},
+ sumpfmeise:{n:'Sumpfmeise',t:'Eine <b>Sumpfmeise</b> mit glänzend schwarzer Kappe versteckt einen Samen in der Rinde.'},
+ zwergmaus:{n:'Zwergmaus',ws:1,t:'An einem Grashalm klettert eine winzige <b>Zwergmaus</b>. Ihren Schwanz wickelt sie um den Halm wie ein Seil. +2.',p:2}});
+Object.assign(PREF2,{goldhaehnchen:['fichten'],haubenmeise:['kiefer','fichten'],kleinspecht:['altebuche','birken','bach'],wasserspitzmaus:['bach'],erlenzeisig:['bach','birken'],sumpfmeise:['altebuche','bach'],zwergmaus:['lichtung','bach']});
+Object.assign(KT,{
+ schnake:{n:'Wiesenschnake',g:'i',s:[2,3,0],t:'Eine <b>Schnake</b> mit sehr langen, dünnen Beinen stakst durchs Gras. Keine Angst: Schnaken stechen nicht!'}});
+Object.assign(WIS,{
+ goldroehrling:['Er wächst nur unter Lärchen.','Sein Hut ist leuchtend goldgelb und schmierig.','Er hat einen Ring am Stiel.'],
+ sandroehrling:['Er wächst auf sandigem Boden unter Kiefern.','Sein Hut ist fein filzig.','Er ist essbar, schmeckt aber nur mittelmäßig.'],
+ rauchschwefelkopf:['Seine Lamellen sind rauchgrau.','Er wächst in Büscheln an Nadelholz-Stümpfen.','Er ist sogar noch im Winter zu finden.'],
+ blutreizker:['Seine Milch ist weinrot.','Er wächst unter Kiefern auf Kalkboden.','Er gilt als bester Reizker.'],
+ ockertaeubling:['Er ist einer der häufigsten Pilze im Nadelwald.','Sein Hut ist ockergelb.','Täublinge brechen wie Kreide.'],
+ karbolchampignon:['Er riecht nach Tinte oder Krankenhaus.','Sein Stielfuß wird beim Anschneiden chromgelb.','Er macht heftiges Bauchweh.'],
+ riesenroetling:['Er ist groß und hat einen glatten Hut.','Seine Lamellen werden später rosa.','Er macht schweres Erbrechen.'],
+ tigerritterling:['Sein Hut sieht aus wie ein Tigerfell.','Er wächst auf Kalkboden.','Er ist giftig.'],
+ schafgarbe:['Ihre Blätter sind fein gefiedert wie eine Feder.','Ihre Blüten stehen in flachen weißen Schirmen.','Früher legte man sie auf Wunden.'],
+ wilde_moehre:['In der Mitte ihrer Dolde sitzt eine dunkelrote Blüte.','Ihre Wurzel riecht nach Möhre.','Aus ihr wurde unsere Gartenmöhre gezüchtet.'],
+ maedesuess:['Es duftet süß nach Mandel und Honig.','Es wächst an Bächen.','Früher süßte man damit Met.'],
+ sumpfdotterblume:['Ihre Blüten sind dottergelb und glänzen.','Sie blüht im Frühling an Bächen.','Sie ist giftig.'],
+ beinwell:['Seine Blätter sind rau wie Schmirgelpapier.','Er hat hängende violette Glockenblüten.','Früher legte man ihn auf Prellungen.'],
+ waldziest:['Er hat purpurrote Lippenblüten.','Er riecht beim Zerreiben unangenehm.','Hummeln besuchen ihn gern.'],
+ wurmfarn:['Junge Wedel sind eingerollt wie eine Schnecke.','Er wächst im schattigen Wald.','Er ist giftig.'],
+ goldhaehnchen:['Es ist unser kleinster Vogel.','Es wiegt nur so viel wie ein Stück Würfelzucker.','Es hat einen gelben Streifen auf dem Kopf.'],
+ haubenmeise:['Sie hat eine spitze Federhaube.','Sie lebt in Nadelwäldern.','Sie hackt ihre Bruthöhle selbst in morsches Holz.'],
+ kleinspecht:['Er ist kaum größer als ein Spatz.','Er sucht an dünnen Ästen nach Futter.','Das Männchen hat einen roten Scheitel.'],
+ wasserspitzmaus:['Sie kann tauchen.','Ihr Speichel ist leicht giftig, so lähmt sie kleine Beute.','Sie ist oben schwarz und unten weiß.'],
+ erlenzeisig:['Er frisst gern Samen aus Erlenzapfen.','Er hängt oft kopfüber an den Zweigen.','Das Männchen hat eine schwarze Kappe.'],
+ sumpfmeise:['Sie versteckt Samen als Wintervorrat.','Sie hat eine glänzend schwarze Kappe.','Trotz ihres Namens lebt sie in Laubwäldern.'],
+ zwergmaus:['Sie ist unsere kleinste Maus.','Sie kann mit dem Schwanz greifen.','Sie baut ein kugelrundes Nest aus Gras.'],
+ schnake:['Sie hat sehr lange, dünne Beine.','Sie sticht nicht.','Ihre Larven leben im Boden.']});
+Object.assign(WX,{
+ goldroehrling:['Er lebt mit der Lärche zusammen, und mit keinem anderen Baum.','Suillus grevillei','Wo man ihn findet, steht immer eine Lärche in der Nähe, auch wenn man sie nicht gleich sieht.'],
+ sandroehrling:['Beim Kochen färbt er sich oft violett. Das ist harmlos.','Suillus variegatus','Er ist ein Verwandter des Butterpilzes.'],
+ rauchschwefelkopf:['Schwefelköpfe erkennt man sicher an der Farbe der Lamellen: rauchgrau ist essbar, grünlich-gelb ist giftig.','Hypholoma capnoides','„capnoides“ heißt rauchartig.'],
+ blutreizker:['Die rote Milch färbt den Urin rötlich. Das ist harmlos, erschreckt aber viele.','Lactarius sanguifluus','„sanguifluus“ heißt blutfließend.'],
+ ockertaeubling:['Täublinge mit mildem Geschmack sind essbar. Scharfe lässt man stehen.','Russula ochroleuca','Er ist von Spätsommer bis zum ersten Frost zu finden.'],
+ karbolchampignon:['Der Geruch nach Tinte wird beim Kochen noch stärker.','Agaricus xanthodermus','„xanthodermus“ heißt gelbhäutig.'],
+ riesenroetling:['Er ist für viele Pilzvergiftungen verantwortlich, weil er so groß und schön aussieht.','Entoloma sinuatum','Junge Riesenrötlinge haben gelbliche Lamellen, die später rosa werden.'],
+ tigerritterling:['Er ist einer der giftigsten Ritterlinge.','Tricholoma pardinum','„pardinum“ heißt wie ein Leopard.'],
+ schafgarbe:['Sie heißt so, weil Schafe sie gern fressen. Früher nannte man sie auch Soldatenkraut.','Achillea millefolium','„millefolium“ heißt tausend Blätter. Achilles soll damit seine Wunden versorgt haben.'],
+ wilde_moehre:['Der Schierling hat einen glatten, rot gefleckten Stängel und riecht nach Mäusen. Die Wilde Möhre hat einen behaarten Stängel und riecht nach Möhre.','Daucus carota','Die rote Blüte in der Mitte soll Insekten anlocken.'],
+ maedesuess:['Aus seinen Blüten gewann man früher einen Stoff, aus dem später Aspirin entwickelt wurde.','Filipendula ulmaria','Der Name kommt von „Met-Süße“. Mit ihm würzte man den Honigwein.'],
+ sumpfdotterblume:['Ihre Knospen hat man früher wie Kapern eingelegt. Das ist gefährlich und heute verboten.','Caltha palustris','„palustris“ heißt im Sumpf wachsend.'],
+ beinwell:['Er enthält Stoffe, die die Leber schädigen. Darum benutzt man ihn heute nur noch als Salbe auf der Haut.','Symphytum officinale','„symphytum“ heißt zusammenwachsen, weil er beim Heilen von Knochen helfen sollte.'],
+ waldziest:['Er wurde früher bei Entzündungen genutzt.','Stachys sylvatica','„sylvatica“ heißt im Wald wachsend.'],
+ wurmfarn:['Farne haben keine Blüten. Sie vermehren sich mit Sporen unter den Blättern.','Dryopteris filix-mas','„filix-mas“ heißt männlicher Farn.'],
+ goldhaehnchen:['Es muss im Winter fast den ganzen Tag fressen, um nicht zu erfrieren.','Regulus regulus','„regulus“ heißt kleiner König, wegen der goldenen Krone.'],
+ haubenmeise:['Sie ist die einzige Meise bei uns mit einer Haube.','Lophophanes cristatus','„cristatus“ heißt mit einem Kamm.'],
+ kleinspecht:['Er braucht Wälder mit viel totem Holz und ist selten geworden.','Dryobates minor','„minor“ heißt der Kleinere.'],
+ wasserspitzmaus:['Ihr Fell hält Luft fest, darum glitzert sie unter Wasser silbern.','Neomys fodiens','Sie gehört zu den wenigen giftigen Säugetieren.'],
+ erlenzeisig:['Im Winter kommen viele Erlenzeisige aus dem Norden zu uns.','Spinus spinus','Er kommt gern an Futterhäuser mit Sonnenblumenkernen.'],
+ sumpfmeise:['Sie merkt sich Hunderte Verstecke für ihre Samen.','Poecile palustris','Sie sieht der Weidenmeise zum Verwechseln ähnlich. Sicher erkennt man sie nur an der Stimme.'],
+ zwergmaus:['Sie wiegt nur so viel wie ein Stück Zucker.','Micromys minutus','Ihr Nest hängt zwischen Grashalmen, so hoch wie ein Knie.'],
+ schnake:['Viele Menschen halten sie für eine riesige Mücke. Sie hat aber gar keinen Stechrüssel.','Tipula paludosa','Erwachsene Schnaken leben nur wenige Tage.']});
+VQ.push(
+ {id:'karbol',a:'karbolchampignon',b:'champ',q:'Woran erkennst du den giftigen Karbolchampignon?',
+  o:['Sein Stielfuß wird beim Anschneiden leuchtend chromgelb, und er riecht nach Tinte.','Er hat rosa Lamellen.','Er riecht nach Anis.'],
+  x:'Immer den <b>Stielfuß anschneiden</b>: Wird er gelb, ist es der Karbolchampignon. Der Wiesenchampignon bleibt weiß.'},
+ {id:'roetling',a:'riesenroetling',b:'mai',q:'Riesenrötling und Mairitterling riechen beide nach Mehl. Wie unterscheidest du sie?',
+  o:['Der Mairitterling wächst im Frühling. Der Riesenrötling erst im Sommer und Herbst, seine Lamellen werden rosa.','Der Riesenrötling wächst im Mai.','Beide wachsen nur im Winter.'],
+  x:'Der <b>Riesenrötling</b> sieht schön und kräftig aus und verführt darum viele Sammler. Er ist giftig.'},
+ {id:'laerche',a:'goldroehrling',b:'butter',q:'Woran unterscheidest du Goldröhrling und Butterpilz?',
+  o:['Der Goldröhrling ist leuchtend goldgelb und wächst unter Lärchen. Der Butterpilz hat einen braunen Hut und wächst unter Kiefern.','Der Butterpilz wächst unter Lärchen.','Der Goldröhrling hat keinen Ring.'],
+  x:'Beide sind schmierige Röhrlinge mit Ring und essbar. Der <b>Partnerbaum</b> hilft beim Erkennen.'},
+ {id:'schwefelkopf',a:'rauchschwefelkopf',b:'schwefk',q:'Woran unterscheidest du die beiden Schwefelköpfe?',
+  o:['Der Rauchblättrige hat rauchgraue Lamellen und ist essbar. Der Grünblättrige hat grünlich-gelbe Lamellen und ist giftig.','Der Grünblättrige hat graue Lamellen.','Beide sind giftig und sehen gleich aus.'],
+  x:'Dreh den Pilz um und schau auf die <b>Lamellen</b>. Im Zweifel stehen lassen, denn die Farbe ist nicht immer ganz eindeutig.'},
+ {id:'reizker',a:'blutreizker',b:'edelr',q:'Woran unterscheidest du Blutreizker und Edelreizker?',
+  o:['Der Blutreizker hat weinrote Milch. Der Edelreizker hat orange Milch.','Der Edelreizker hat weiße Milch.','Der Blutreizker hat gar keine Milch.'],
+  x:'Brich ein kleines Stück vom Rand ab und schau auf die <b>Milch</b>. Beide sind gute Speisepilze.'},
+ {id:'taeubling',a:'ockertaeubling',b:'speitaeubling',q:'Woran unterscheidest du Ockertäubling und Speitäubling?',
+  o:['Der Ockertäubling hat einen ockergelben Hut und schmeckt mild. Der Speitäubling ist kirschrot und brennend scharf.','Der Ockertäubling ist rot.','Der Speitäubling ist gelb.'],
+  x:'Täublinge mit <b>mildem</b> Geschmack sind essbar, <b>scharfe</b> nicht. Probieren darf aber nur, wer die Täublinge sicher kennt.'},
+ {id:'moehre',a:'wilde_moehre',b:'schierl',q:'Woran unterscheidest du Wilde Möhre und Gefleckten Schierling?',
+  o:['Die Wilde Möhre hat eine rote Blüte in der Dolde und einen behaarten Stängel. Der Schierling hat einen glatten, rot gefleckten Stängel und riecht nach Mäusen.','Der Schierling hat eine rote Blüte in der Mitte.','Die Wilde Möhre riecht nach Mäusen.'],
+  x:'Der <b>Schierling</b> ist tödlich giftig. Doldenblütler sammeln nur echte Kenner.'},
+ {id:'meisen',a:'sumpfmeise',b:'tannenmeise',q:'Woran unterscheidest du Sumpfmeise und Tannenmeise?',
+  o:['Die Tannenmeise hat einen weißen Fleck im Nacken und weiße Flügelbinden. Die Sumpfmeise hat beides nicht.','Die Sumpfmeise hat einen weißen Nackenfleck.','Die Tannenmeise ist gelb.'],
+  x:'Schau in den <b>Nacken</b>: Weißer Fleck heißt Tannenmeise.'},
+ {id:'kleinspecht',a:'kleinspecht',b:'specht',q:'Woran unterscheidest du Kleinspecht und Buntspecht?',
+  o:['Der Kleinspecht ist so klein wie ein Spatz und hat einen quer gestreiften Rücken. Der Buntspecht ist größer und hat rote Federn unter dem Schwanz.','Der Kleinspecht ist größer.','Der Buntspecht ist so klein wie ein Spatz.'],
+  x:'Rote Federn am <b>Po</b> hat nur der Buntspecht. Der Kleinspecht hat dort keine.'},
+ {id:'spitzmaeuse',a:'wasserspitzmaus',b:'waldspitzmaus',q:'Woran unterscheidest du Wasserspitzmaus und Waldspitzmaus?',
+  o:['Die Wasserspitzmaus ist oben schwarz und unten weiß und lebt am Wasser. Die Waldspitzmaus ist braun.','Die Waldspitzmaus kann tauchen.','Die Wasserspitzmaus ist braun.'],
+  x:'Beide sind keine Mäuse, sondern mit dem <b>Igel</b> verwandt.'},
+ {id:'maeuse',a:'zwergmaus',b:'waldmaus',q:'Woran unterscheidest du Zwergmaus und Waldmaus?',
+  o:['Die Zwergmaus ist winzig, rotbraun und klettert mit dem Greifschwanz an Halmen. Die Waldmaus ist größer mit großen Ohren und Augen.','Die Waldmaus hat einen Greifschwanz.','Die Zwergmaus hat riesige Ohren.'],
+  x:'Die <b>Zwergmaus</b> ist unsere kleinste Maus und kann mit dem Schwanz greifen wie ein Affe.'});
 // ===== Vorlesen, Schriftgröße und „Dein Wissen teilen“ =====
 // Vorlesen: das Handy liest Texte mit seiner eingebauten Stimme vor
 const canSpeak='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;

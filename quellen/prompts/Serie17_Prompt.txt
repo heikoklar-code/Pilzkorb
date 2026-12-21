@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Diesmal sind es Dinge aus der Imkerei und vom Holzmachen, alt und gut gebraucht, aus Holz, Metall und Naturstoffen, kein Plastik.
+
+1. bienenbeute.png: Bienenkasten (Holzbeute) aus hellem, verwittertem Holz, zwei Zargen übereinander, flaches Blechdach, unten ein schmales Flugloch, an dem ein paar Honigbienen sitzen
+2. honigwabe.png: Holzrähmchen mit einer vollen Honigwabe, goldene, mit Wachs verdeckelte Zellen, an einer Ecke offene Zellen mit glänzendem Honig
+3. smoker.png: Imker-Smoker aus Blech mit Blasebalg aus Leder, aus der Tülle steigt ein wenig weißer Rauch
+4. stockmeissel.png: Stockmeißel des Imkers, flaches Metallwerkzeug mit einem gebogenen Ende, etwas Wachs und Propolis daran
+5. imkerhut.png: Imkerhut mit breiter Krempe und hellem Netzschleier, daneben ein Paar lange Lederhandschuhe
+6. honigglas.png: Rundes Schraubglas voll goldgelbem Honig mit einfachem Metalldeckel, davor ein hölzerner Honiglöffel, an dem Honig herunterläuft
+7. wachskerze.png: Selbstgemachte Kerze aus gelbem Bienenwachs, gerollt aus einer Wachsplatte mit Wabenmuster, Docht nicht angezündet
+8. spaltaxt.png: Spaltaxt mit langem Holzstiel und schwerem, keilförmigem Kopf
+9. hackklotz.png: Hackklotz, ein dicker Baumstammabschnitt mit vielen Kerben, darauf ein halb gespaltenes Holzscheit
+10. holzstapel.png: Ordentlich aufgeschichteter Stapel Brennholz-Scheite, Schnittflächen mit Jahresringen nach vorn, oben ein kleines Brett als Regenschutz
+11. buegelsaege.png: Alte Bügelsäge mit Holzgriff und rotem Metallbügel, Sägeblatt mit groben Zähnen
+12. kiepe.png: Kiepe (geflochtener Rückentragekorb aus Weide mit Schulterriemen aus Leder), gefüllt mit Reisig und kleinen Ästen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie17_Pilzkorb.zip
