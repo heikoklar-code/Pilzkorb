@@ -1,6 +1,6 @@
-# Pilzkorb
+# Wissenshof – Teil 1: Der Pilzkorb
 
-Ein ruhiges Sammelspiel im Wald: Pilze, Kräuter, Bäume und Vögel entdecken.
+Altes Wissen spielerisch entdecken. Ein ruhiges Sammelspiel im Wald: Pilze, Kräuter, Bäume und Vögel entdecken, mit Oma und Opa.
 
 Spielen: https://heikoklar-code.github.io/Pilzkorb/
 

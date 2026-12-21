@@ -1,7 +1,7 @@
 {
-  "name": "Pilzkorb",
-  "short_name": "Pilzkorb",
-  "description": "Ein ruhiges Sammelspiel im Wald: Pilze, Kräuter, Tiere, Bäume und Vögel entdecken.",
+  "name": "Wissenshof – Der Pilzkorb",
+  "short_name": "Wissenshof",
+  "description": "Altes Wissen spielerisch entdecken. Teil 1, Der Pilzkorb: Pilze, Kräuter, Tiere, Bäume und Vögel entdecken.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

@@ -1,4 +1,8 @@
-# Umzugs-Seite
+# Umzug zu all-inkl (wissenshof.de)
+
+Das Paket für den Webhoster packt `bash quellen/umzug/paket.sh ZIEL.zip` (ohne Bauteile und Notizen).
+
+## Umzugs-Seite
 
 Diese Seite kommt an die ALTE Adresse (heikoklar-code.github.io/Pilzkorb), sobald das Spiel beim neuen Anbieter läuft.
 
