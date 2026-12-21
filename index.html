@@ -2168,7 +2168,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21m';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21n';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2979,6 +2979,76 @@ VQ.push(
  {id:'blaufrosch',a:'moorfrosch',b:'frosch',q:'Woran erkennst du den Moorfrosch?',
   o:['Die Männchen sind im Frühling himmelblau, und die Schnauze ist spitzer als beim Grasfrosch.','Er ist immer leuchtend grün.','Er hat rote Punkte.'],
   x:'Außerhalb der Paarungszeit ist der <b>Moorfrosch</b> braun wie ein Grasfrosch. Nur für wenige Tage wird er <b>blau</b>.'});
+// ===== Runde 15: Bildserie 14 – Drosseln, Sänger, Wespenbussard, Wasserfledermaus, Marderhund und mehr =====
+['singdrossel','misteldrossel','moenchsgrasmuecke','waldlaubsaenger','wespenbussard','wasserfledermaus','marderhund','springfrosch','holzbiene','heupferd','rueckenschwimmer','aeskulapnatter'
+].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SURP,{
+ singdrossel:{n:'Singdrossel',ws:1,t:'Klack, klack! Eine <b>Singdrossel</b> schlägt ein Schneckenhaus auf einem Stein auf.'},
+ misteldrossel:{n:'Misteldrossel',t:'Auf einem hohen Ast sitzt eine große, graue <b>Misteldrossel</b> mit runden Flecken auf der Brust.'},
+ moenchsgrasmuecke:{n:'Mönchsgrasmücke',ws:1,t:'Aus dem Gebüsch singt es laut und flötend: eine <b>Mönchsgrasmücke</b> mit schwarzer Kappe.'},
+ waldlaubsaenger:{n:'Waldlaubsänger',ws:1,t:'Im Buchenwald schwirrt ein Lied wie eine rollende Münze: ein gelbgrüner <b>Waldlaubsänger</b>.'},
+ wespenbussard:{n:'Wespenbussard',ws:1,t:'Ein <b>Wespenbussard</b> gräbt mit seinen Füßen ein Wespennest aus dem Boden. +2.',p:2},
+ wasserfledermaus:{n:'Wasserfledermaus',nacht:1,t:'Dicht über dem Bach flattert eine <b>Wasserfledermaus</b> und fischt mit ihren großen Füßen Mücken vom Wasser.'},
+ marderhund:{n:'Marderhund',t:'Ein <b>Marderhund</b> mit dunkler Gesichtsmaske trottet am Waldrand entlang.'},
+ springfrosch:{n:'Springfrosch',ws:1,t:'Ein schlanker, hellbrauner Frosch macht einen riesigen Satz: ein <b>Springfrosch</b>!'},
+ aeskulapnatter:{n:'Äskulapnatter',ws:1,rar:.5,t:'Eine lange <b>Äskulapnatter</b> klettert an einem Baumstamm hoch. Sie ist sehr selten und ungiftig. +3.',p:3}});
+Object.assign(PREF2,{singdrossel:['altebuche','fichten','farn'],misteldrossel:['fichten','kiefer'],moenchsgrasmuecke:['farn','lichtung','birken'],waldlaubsaenger:['altebuche'],wespenbussard:['lichtung','altebuche'],wasserfledermaus:['bach'],marderhund:['bach','farn','lichtung'],springfrosch:['bach','lichtung'],aeskulapnatter:['moosfels','totholz','lichtung']});
+NACHT.wasserfledermaus=[2,3,0];NFLY.push('wasserfledermaus');NACHT.marderhund=[2,3,0];
+Object.assign(KT,{
+ holzbiene:{n:'Blauschwarze Holzbiene',g:'i',s:[2,3],t:'Eine riesige, schwarze Biene mit blau schimmernden Flügeln brummt vorbei: eine <b>Holzbiene</b>. Sie ist friedlich.'},
+ heupferd:{n:'Grünes Heupferd',g:'i',s:[3,0],t:'Im Gras sitzt ein großes, grünes <b>Heupferd</b> mit Fühlern, die länger sind als sein Körper.'},
+ rueckenschwimmer:{n:'Rückenschwimmer',g:'i',s:[2,3,0],t:'Im Tümpel rudert ein Insekt auf dem Rücken: ein <b>Rückenschwimmer</b>. Nicht anfassen, er kann stechen!'}});
+Object.assign(WIS,{
+ singdrossel:['Sie schlägt Schneckenhäuser auf einem Stein auf, ihrer „Drosselschmiede“.','Sie singt jede Strophe zwei- bis dreimal.','Ihre Brust hat kleine, pfeilförmige Flecken.'],
+ misteldrossel:['Sie ist unsere größte Drossel.','Sie frisst gern Mistelbeeren.','Ihre Brust hat große, runde Flecken.'],
+ moenchsgrasmuecke:['Das Männchen hat eine schwarze Kappe, das Weibchen eine braune.','Sie singt laut und flötend.','Viele überwintern heute in England statt in Afrika.'],
+ waldlaubsaenger:['Er hat eine leuchtend gelbe Kehle.','Er baut sein Nest am Boden, mit einem Dach darüber.','Er lebt in Buchenwäldern mit wenig Unterholz.'],
+ wespenbussard:['Er frisst vor allem Wespenlarven.','Feste Federn im Gesicht schützen ihn vor Stichen.','Er überwintert in Afrika.'],
+ wasserfledermaus:['Sie jagt dicht über dem Wasser.','Mit ihren großen Füßen fängt sie Insekten von der Wasseroberfläche.','Sie wohnt in Baumhöhlen nahe am Wasser.'],
+ marderhund:['Er sieht aus wie ein Waschbär, ist aber ein Hund.','Sein Schwanz hat keine Ringe.','Er hält als einziger Hund eine Winterruhe.'],
+ springfrosch:['Er kann bis zu zwei Meter weit springen.','Seine Hinterbeine sind sehr lang.','Er laicht schon sehr früh im Jahr.'],
+ aeskulapnatter:['Sie ist unsere längste Schlange, bis fast 2 Meter.','Sie kann sehr gut an Bäumen klettern.','Sie ist ungiftig.'],
+ holzbiene:['Sie ist unsere größte Wildbiene.','Sie nagt Gänge in totes Holz.','Sie ist sehr friedlich.'],
+ heupferd:['Seine Fühler sind länger als sein Körper.','Es singt mit den Flügeln.','Es frisst auch andere Insekten.'],
+ rueckenschwimmer:['Er schwimmt immer auf dem Rücken.','Seine Hinterbeine sind wie Ruder.','Sein Stich ist so schmerzhaft wie ein Bienenstich.']});
+Object.assign(WX,{
+ singdrossel:['Rund um einen flachen Stein liegen manchmal viele kaputte Schneckenhäuser. Das ist eine Drosselschmiede.','Turdus philomelos','Sie findet Regenwürmer, indem sie mit schief gelegtem Kopf hinhört.'],
+ misteldrossel:['Mit ihrem Kot verbreitet sie die Samen der Mistel von Baum zu Baum.','Turdus viscivorus','„viscivorus“ heißt Mistelfresser.'],
+ moenchsgrasmuecke:['Ihr Name kommt von der Kappe, die wie die Kapuze eines Mönchs aussieht.','Sylvia atricapilla','Im Herbst frisst sie viele Holunderbeeren, um Kraft für die Reise zu sammeln.'],
+ waldlaubsaenger:['Sein Lied klingt wie eine Münze, die auf einem Teller kreiselt.','Phylloscopus sibilatrix','Er wiegt nur so viel wie zwei Stück Würfelzucker.'],
+ wespenbussard:['Er gräbt Wespennester mit den Füßen aus und frisst die Waben samt Larven.','Pernis apivorus','Sein Kopf ist schmal und erinnert an eine Taube.'],
+ wasserfledermaus:['Sie findet ihre Beute im Dunkeln mit Ultraschall, also mit Rufen, die wir nicht hören.','Myotis daubentonii','Eine einzige Wasserfledermaus frisst in einer Nacht Tausende Mücken.'],
+ marderhund:['Er stammt aus Asien und wurde früher wegen seines Fells nach Europa gebracht.','Nyctereutes procyonoides','„procyonoides“ heißt waschbärähnlich.'],
+ springfrosch:['Er ist dem Grasfrosch sehr ähnlich. Sein Trommelfell ist aber fast so groß wie sein Auge.','Rana dalmatina','Er ist bei uns streng geschützt.'],
+ aeskulapnatter:['Sie ist nach Äskulap benannt, dem Gott der Heilkunst. Die Schlange am Stab im Zeichen der Apotheken ist eine Äskulapnatter.','Zamenis longissimus','„longissimus“ heißt die Längste.'],
+ holzbiene:['Sie ist eine Einsiedlerbiene ohne Volk. Jedes Weibchen baut sein eigenes Nest.','Xylocopa violacea','Wegen der warmen Sommer kommt sie heute viel öfter bei uns vor als früher.'],
+ heupferd:['Es reibt seine Flügel aneinander, das klingt wie ein schnelles Zirpen.','Tettigonia viridissima','Es hört mit Ohren, die an seinen Vorderbeinen sitzen.'],
+ rueckenschwimmer:['Unter dem Bauch trägt er eine Luftblase zum Atmen mit sich.','Notonecta glauca','Er kann auch fliegen und so neue Teiche finden.']});
+VQ.push(
+ {id:'drossel',a:'singdrossel',b:'misteldrossel',q:'Woran unterscheidest du Singdrossel und Misteldrossel?',
+  o:['Die Misteldrossel ist größer und grauer und hat große, runde Flecken. Die Singdrossel ist kleiner und brauner mit kleinen, pfeilförmigen Flecken.','Die Singdrossel ist größer.','Die Misteldrossel hat keine Flecken.'],
+  x:'Schau auf die <b>Flecken</b>: rund und groß bei der Misteldrossel, klein wie Pfeilspitzen bei der Singdrossel.'},
+ {id:'laubsaenger',a:'waldlaubsaenger',b:'zilpzalp',q:'Woran unterscheidest du Waldlaubsänger und Zilpzalp?',
+  o:['Der Waldlaubsänger hat eine leuchtend gelbe Kehle und einen weißen Bauch. Der Zilpzalp ist blasser und singt seinen Namen.','Der Zilpzalp hat die gelbe Kehle.','Der Waldlaubsänger singt „zilp zalp“.'],
+  x:'Beide sind kleine grüne Laubsänger. Am leichtesten erkennst du sie am <b>Gesang</b>: „zilp zalp“ oder ein schwirrendes Trillern.'},
+ {id:'wespenb',a:'wespenbussard',b:'maeusebussard',q:'Woran unterscheidest du Wespenbussard und Mäusebussard?',
+  o:['Der Wespenbussard hat einen schmalen, grauen Kopf wie eine Taube und einen langen, gebänderten Schwanz. Der Mäusebussard hat einen runden Kopf.','Der Mäusebussard frisst Wespen.','Der Wespenbussard hat einen runden, dicken Kopf.'],
+  x:'Der <b>Wespenbussard</b> kommt nur im Sommer und frisst Wespenlarven. Der <b>Mäusebussard</b> bleibt das ganze Jahr und frisst Mäuse.'},
+ {id:'wasserfl',a:'wasserfledermaus',b:'zwergfledermaus',q:'Woran erkennst du die Wasserfledermaus?',
+  o:['Sie jagt dicht über dem Wasser und hat große Füße. Die Zwergfledermaus ist winzig und jagt überall.','Sie ist kleiner als die Zwergfledermaus.','Sie jagt nur am Tag.'],
+  x:'Wenn eine Fledermaus abends ganz flach über einen Teich gleitet, ist es oft eine <b>Wasserfledermaus</b>.'},
+ {id:'marderhund',a:'marderhund',b:'waschbaer',q:'Woran unterscheidest du Marderhund und Waschbär?',
+  o:['Der Waschbär hat einen geringelten Schwanz und helle Ohrränder. Der Marderhund hat einen kurzen Schwanz ohne Ringe.','Der Marderhund hat einen geringelten Schwanz.','Der Waschbär hat keine Gesichtsmaske.'],
+  x:'Beide tragen eine dunkle <b>Gesichtsmaske</b>. Den Unterschied zeigt der <b>Schwanz</b>: Ringe hat nur der Waschbär.'},
+ {id:'springfrosch',a:'springfrosch',b:'frosch',q:'Woran unterscheidest du Springfrosch und Grasfrosch?',
+  o:['Der Springfrosch ist schlanker, heller und hat sehr lange Hinterbeine. Sein Trommelfell ist fast so groß wie das Auge.','Der Springfrosch ist dicker und hat kurze Beine.','Der Grasfrosch ist blau.'],
+  x:'Leg die Hinterbeine in Gedanken nach vorn: Reicht das Fersengelenk weit über die Schnauze, ist es ein <b>Springfrosch</b>.'},
+ {id:'holzbiene',a:'holzbiene',b:'erdhummel',q:'Woran unterscheidest du Holzbiene und Erdhummel?',
+  o:['Die Holzbiene ist ganz schwarz mit blau schimmernden Flügeln. Die Erdhummel hat gelbe Streifen und ein weißes Hinterteil.','Die Holzbiene hat gelbe Streifen.','Die Erdhummel hat blaue Flügel.'],
+  x:'Beide brummen laut und sind friedlich. Die <b>blauen Flügel</b> verraten die Holzbiene.'},
+ {id:'aeskulap',a:'aeskulapnatter',b:'ringelnatter',q:'Woran unterscheidest du Äskulapnatter und Ringelnatter?',
+  o:['Die Ringelnatter hat zwei gelbe Flecken hinter dem Kopf. Die Äskulapnatter ist einfarbig olivbraun und klettert auf Bäume.','Die Äskulapnatter hat gelbe Halbmonde.','Die Ringelnatter klettert auf Bäume.'],
+  x:'Beide sind ungiftig. Die <b>Äskulapnatter</b> ist die Schlange aus dem Zeichen der Apotheken.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
