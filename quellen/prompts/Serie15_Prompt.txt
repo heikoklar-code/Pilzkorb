@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+1. goldroehrling.png: Goldröhrling (Goldgelber Lärchenröhrling), ganzer Pilz, leuchtend goldgelber, schmieriger Hut, gelbe Röhren, gelber Stiel mit hellem Ring
+2. karbolchampignon.png: Karbolchampignon, ganzer Pilz, weißer Hut, rosa bis braune Lamellen, Stielfuß aufgeschnitten und innen leuchtend chromgelb verfärbt
+3. riesenroetling.png: Riesenrötling, ganzer Pilz, großer, glatter, cremegrauer Hut, blassgelbliche bis rosa Lamellen, kräftiger weißer Stiel
+4. tigerritterling.png: Tigerritterling, ganzer Pilz, grauweißer Hut mit vielen dunkelgrauen, dachziegelartigen Schüppchen, weiße Lamellen
+5. schafgarbe.png: Gemeine Schafgarbe, Pflanze mit flachen weißen Blütenschirmen und fein gefiederten Blättern
+6. wilde_moehre.png: Wilde Möhre, Pflanze mit weißer Doldenblüte, in deren Mitte eine einzelne dunkelrote Blüte sitzt, behaarter Stängel, fein gefiederte Blätter
+7. maedesuess.png: Echtes Mädesüß, hohe Pflanze mit cremeweißen, flauschigen Blütenrispen und gefiederten Blättern, am Bachufer
+8. sumpfdotterblume.png: Sumpfdotterblume, Pflanze mit leuchtend dottergelben, glänzenden Blüten und runden, glänzend grünen, herzförmigen Blättern
+9. goldhaehnchen.png: Wintergoldhähnchen auf einem Fichtenzweig, winziger olivgrüner Vogel mit gelbem, schwarz gesäumtem Scheitelstreif
+10. haubenmeise.png: Haubenmeise auf einem Kiefernzweig, mit spitzer, schwarz-weiß gesprenkelter Federhaube
+11. kleinspecht.png: Kleinspecht-Männchen an einem dünnen Ast, spatzengroß, schwarz-weiß quergebänderter Rücken, roter Scheitel
+12. wasserspitzmaus.png: Wasserspitzmaus am Bachufer, oben samtschwarz, unten weißlich, mit spitzer Schnauze und langem Schwanz
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie15_Pilzkorb.zip

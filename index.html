@@ -2140,7 +2140,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21k';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21l';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2867,6 +2867,90 @@ VQ.push(
  {id:'finken',a:'bergfink',b:'buchfink',q:'Woran unterscheidest du Bergfink und Buchfink?',
   o:['Der Bergfink hat eine orange Brust und einen weißen Bauch. Der Buchfink hat eine rötliche Brust und einen blaugrauen Kopf.','Der Buchfink ist orange-weiß.','Der Bergfink hat einen blauen Kopf.'],
   x:'Den <b>Bergfinken</b> siehst du nur im Winter, er kommt aus dem Norden. Der <b>Buchfink</b> lebt das ganze Jahr bei uns.'});
+// ===== Runde 14: Bildserie 12 – Raukopf, Speitäubling, Mönchskopf, Riesen-Bärenklau, Johanniskraut und neue Tiere =====
+['raukopf','speitaeubling','moenchskopf','schmetterlingstramete','riesenbaerenklau','johanniskraut','rehkitz','raufusskauz','ameisenjungfer','kreuzschnabel','gartenschlaefer','moorfrosch'
+].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ moenchskopf:{n:'Mönchskopf',p:3,s:[3,0],need:4,f:'Der Mönchskopf ist ein großer, cremefarbener Trichterpilz mit einem kleinen Buckel in der Mitte. Er wächst oft in großen Kreisen. Nur die Hüte junger Pilze sind gut.'},
+ raukopf:{n:'Orangefuchsiger Raukopf',twin:'pfiff',s:[3,0],d:'Rostbraune Lamellen statt Leisten, und der Hut ist trocken und fein filzig',f:'Der Orangefuchsige Raukopf ist tödlich giftig. Sein Gift zerstört die Nieren, aber erst Tage nach dem Essen merkt man etwas.'},
+ speitaeubling:{n:'Kirschroter Speitäubling',poison:1,s:[3,0],f:'Der Speitäubling hat einen kirschroten Hut und ganz weiße Lamellen. Er schmeckt brennend scharf und macht Erbrechen, daher sein Name.'},
+ riesenbaerenklau:{cat:'gift',n:'Riesen-Bärenklau',h:1,vis:1,twin:'giersch',s:[3],d:'Er wird viel größer als ein Mensch, hat riesige Dolden und dicke, rot gefleckte Stängel',f:'Der Riesen-Bärenklau ist gefährlich. Sein Saft macht die Haut im Sonnenlicht so empfindlich, dass schlimme Blasen wie Verbrennungen entstehen. Nicht anfassen!'},
+ johanniskraut:{cat:'koch',n:'Johanniskraut',h:1,vis:1,p:2,s:[3],hneed:2,f:'Johanniskraut blüht um den Johannistag im Juni leuchtend gelb. Hält man ein Blatt gegen das Licht, sieht man viele winzige helle Punkte. Man macht Tee daraus.'}});
+Object.assign(HAB,{
+ moenchskopf:{p:['altebuche','lichtung','fichten'],t:'in lichten Wäldern und an Waldrändern, oft in Kreisen'},
+ raukopf:{p:['fichten','kiefer'],t:'in sauren Nadelwäldern'},
+ speitaeubling:{p:['fichten','moosfels'],t:'in feuchten Nadelwäldern, oft im Moos'},
+ riesenbaerenklau:{p:['bach','lichtung'],t:'an Bachufern und Wegrändern'},
+ johanniskraut:{p:['lichtung','birken'],t:'an sonnigen Waldrändern und auf Lichtungen'}});
+Object.assign(VERB,{johanniskraut:['zupfen','trocknen']});GSX.johanniskraut='n';
+Object.assign(REC,{
+ johtee:{lv:1,n:'Johanniskraut-Tee',need:{johanniskraut:2},p:6,t:'Blühende Triebspitzen trocknen und mit heißem Wasser aufgießen. Ein Tee für trübe Tage.',k:'topf'}});
+Object.assign(SURP,{
+ schmetterlingstramete:{n:'Schmetterlingstramete',t:'An einem morschen Ast sitzen viele bunte, gestreifte Fächer: eine <b>Schmetterlingstramete</b>.'},
+ rehkitz:{n:'Rehkitz',ws:1,t:'Im hohen Gras liegt ganz still ein <b>Rehkitz</b> mit weißen Tupfen. Nicht anfassen! Die Mutter kommt bald zurück. +2.',p:2},
+ raufusskauz:{n:'Raufußkauz',nacht:1,t:'Aus einer alten Spechthöhle ruft es „po-po-po-po“: ein <b>Raufußkauz</b>! +2.',p:2},
+ kreuzschnabel:{n:'Fichtenkreuzschnabel',t:'Ein roter <b>Fichtenkreuzschnabel</b> holt mit seinem gekreuzten Schnabel Samen aus einem Fichtenzapfen.'},
+ gartenschlaefer:{n:'Gartenschläfer',nacht:1,t:'Ein <b>Gartenschläfer</b> mit schwarzer Augenmaske huscht über einen Felsen.'},
+ moorfrosch:{n:'Moorfrosch',ws:1,t:'Im Tümpel sitzt ein leuchtend <b>himmelblauer Frosch</b>! Moorfrosch-Männchen färben sich zur Paarungszeit blau. +2.',p:2}});
+Object.assign(PREF2,{schmetterlingstramete:['totholz','stumpf'],rehkitz:['lichtung','farn'],raufusskauz:['fichten'],kreuzschnabel:['fichten','kiefer'],gartenschlaefer:['moosfels','totholz'],moorfrosch:['bach']});
+NACHT.raufusskauz=[0,1,2,3];NACHT.gartenschlaefer=[2,3,0];
+Object.assign(KT,{
+ ameisenjungfer:{n:'Ameisenjungfer',g:'i',s:[3],t:'An einem Halm hängt ein zartes Insekt mit vier langen, durchsichtigen Flügeln: eine <b>Ameisenjungfer</b>. Aus dem Ameisenlöwen ist sie geworden.'}});
+Object.assign(WIS,{
+ moenchskopf:['Sein Hut ist ein Trichter mit einem kleinen Buckel in der Mitte.','Er wächst oft in großen Hexenringen.','Er kann über 20 Zentimeter breit werden.'],
+ raukopf:['Sein Hut ist orange-fuchsrot und fühlt sich trocken an.','Seine Lamellen sind rostbraun.','Sein Gift wirkt erst nach Tagen und zerstört die Nieren.'],
+ speitaeubling:['Sein Hut ist kirschrot, Lamellen und Stiel sind weiß.','Er schmeckt brennend scharf.','Täublinge haben sprödes Fleisch, das wie Kreide bricht.'],
+ riesenbaerenklau:['Er kann drei Meter hoch werden.','Sein Saft verbrennt die Haut im Sonnenlicht.','Er stammt aus dem Kaukasus und breitet sich bei uns stark aus.'],
+ johanniskraut:['Es blüht um den 24. Juni, den Johannistag.','Seine Blätter haben winzige, durchscheinende Punkte.','Zerreibt man die Blüten, färben sie die Finger rot.'],
+ schmetterlingstramete:['Ihre Hüte sind bunt gestreift wie Schmetterlingsflügel.','Sie wächst auf totem Laubholz.','Man findet sie das ganze Jahr.'],
+ rehkitz:['Es hat weiße Tupfen auf dem Rücken.','Es riecht fast nach nichts, so finden Feinde es schwer.','Die Mutter lässt es allein und kommt nur zum Säugen.'],
+ raufusskauz:['Seine Füße sind dicht weiß befiedert.','Er hat einen großen, eckigen Kopf und gelbe Augen.','Er brütet in alten Schwarzspechthöhlen.'],
+ ameisenjungfer:['Sie sieht aus wie eine Libelle, ist aber keine.','Ihre Fühler sind kurz und keulenförmig.','Ihre Larve ist der Ameisenlöwe.'],
+ kreuzschnabel:['Die Spitzen seines Schnabels sind über Kreuz gebogen.','Das Männchen ist rot, das Weibchen grünlich.','Er brütet sogar mitten im Winter.'],
+ gartenschlaefer:['Er hat eine schwarze Augenmaske wie ein kleiner Räuber.','Sein Schwanz endet in einer schwarz-weißen Quaste.','Er hält einen langen Winterschlaf.'],
+ moorfrosch:['Die Männchen werden im Frühling himmelblau.','Er hat eine spitzere Schnauze als der Grasfrosch.','Er lebt in Mooren und nassen Wiesen.'],
+});
+Object.assign(WX,{
+ moenchskopf:['Verwechseln kann man ihn mit der giftigen Nebelkappe. Die hat aber keinen Trichter und ist grau.','Infundibulicybe geotropa','Ein Hexenring aus Mönchsköpfen kann über hundert Jahre alt sein.'],
+ raukopf:['Es gibt kein Gegenmittel. Wer ihn isst, braucht danach oft eine neue Niere.','Cortinarius orellanus','Pfifferlinge haben Leisten, die am Stiel herablaufen. Der Raukopf hat echte, rostbraune Lamellen.'],
+ speitaeubling:['Es gibt viele rote Täublinge. Ein Kenner probiert ein winziges Stückchen und spuckt es aus: Brennt es scharf, ist er ungenießbar.','Russula emetica','„emetica“ heißt „zum Erbrechen bringend“.'],
+ riesenbaerenklau:['Wer ihn berührt hat, sollte die Haut sofort waschen und zwei Tage vor Sonne schützen.','Heracleum mantegazzianum','Er wurde früher als schöne Gartenpflanze aus dem Kaukasus geholt.'],
+ johanniskraut:['Wer viel Johanniskraut-Tee trinkt, verträgt Sonne schlechter. Und es kann die Wirkung von Medikamenten verändern.','Hypericum perforatum','„perforatum“ heißt durchlöchert, wegen der hellen Punkte im Blatt.'],
+ schmetterlingstramete:['Sie ist nicht giftig, aber zäh wie Leder. Man kann nur Tee daraus kochen.','Trametes versicolor','„versicolor“ heißt vielfarbig.'],
+ rehkitz:['Hat ein Mensch das Kitz angefasst, nimmt die Mutter es wegen des Geruchs oft nicht mehr an.','Capreolus capreolus (Jungtier)','Vor dem Mähen suchen Helfer die Wiesen heute oft mit Wärmebild-Drohnen nach Kitzen ab.'],
+ raufusskauz:['Er lebt in Bergwäldern mit alten Fichten und Buchen.','Aegolius funereus','Im Frühling ruft das Männchen nachts minutenlang ohne Pause.'],
+ ameisenjungfer:['Sie fliegt in der Dämmerung und lebt als erwachsenes Tier nur wenige Wochen.','Myrmeleon formicarius','Als Larve im Sandtrichter lebt sie dagegen zwei bis drei Jahre.'],
+ kreuzschnabel:['Mit dem gekreuzten Schnabel hebelt er die Schuppen der Zapfen auseinander.','Loxia curvirostra','Wenn es viele Zapfen gibt, brütet er auch im Januar im Schnee.'],
+ gartenschlaefer:['Er ist mit dem Siebenschläfer verwandt und sehr selten geworden.','Eliomys quercinus','Er frisst nicht nur Früchte, sondern auch Insekten, Schnecken und sogar Vogeleier.'],
+ moorfrosch:['Das Blau hält nur wenige Tage zur Paarungszeit.','Rana arvalis','Er ist bei uns streng geschützt.']});
+VQ.push(
+ {id:'raukopf',a:'raukopf',b:'pfiff',q:'Orangefuchsiger Raukopf und Pfifferling sind beide orange. Wie unterscheidest du sie?',
+  o:['Der Pfifferling hat Leisten, die am Stiel herablaufen. Der Raukopf hat echte, rostbraune Lamellen.','Der Raukopf hat Leisten.','Der Pfifferling hat rostbraune Lamellen.'],
+  x:'Der <b>Raukopf</b> ist tödlich giftig. Sein Gift wirkt erst nach Tagen. Darum: Nur Pilze sammeln, die man ganz sicher kennt.'},
+ {id:'rotpilz',a:'speitaeubling',b:'flieg',q:'Kirschroter Speitäubling und Fliegenpilz haben beide einen roten Hut. Woran erkennst du sie?',
+  o:['Der Fliegenpilz hat meist weiße Flocken, einen Ring und eine Knolle. Der Speitäubling hat einen glatten Hut und keinen Ring.','Der Speitäubling hat weiße Punkte.','Der Fliegenpilz hat keinen Ring.'],
+  x:'Regen kann die Flocken vom <b>Fliegenpilz</b> waschen. Dann helfen <b>Ring und Knolle</b>. Beide Pilze kommen nicht in den Korb.'},
+ {id:'trichter',a:'moenchskopf',b:'nebelkappe',q:'Woran unterscheidest du Mönchskopf und Nebelkappe?',
+  o:['Der Mönchskopf ist cremebeige mit Trichter und Buckel und einem hohen Stiel. Die Nebelkappe ist grau und hat keinen Trichter.','Die Nebelkappe ist ein Trichter mit Buckel.','Der Mönchskopf ist grau wie Nebel.'],
+  x:'Beide wachsen gern in <b>Hexenringen</b>. Die graue <b>Nebelkappe</b> ist giftig, der <b>Mönchskopf</b> ist nur für Kenner.'},
+ {id:'baerenklau',a:'riesenbaerenklau',b:'giersch',q:'Woran erkennst du den gefährlichen Riesen-Bärenklau?',
+  o:['Er wird viel größer als ein Mensch, hat riesige weiße Dolden und dicke, rot gefleckte Stängel.','Er ist so klein wie Giersch.','Er hat gelbe Blüten.'],
+  x:'Giersch bleibt kniehoch. Der <b>Riesen-Bärenklau</b> wird bis 3 Meter hoch. Sein Saft macht in der Sonne <b>schlimme Blasen</b>. Nie anfassen!'},
+ {id:'rauhfuss',a:'raufusskauz',b:'sperlingskauz',q:'Woran unterscheidest du Raufußkauz und Sperlingskauz?',
+  o:['Der Raufußkauz hat einen großen, eckigen Kopf mit hellem Gesicht und dunklem Rand. Der Sperlingskauz ist kleiner mit kleinem Kopf.','Der Sperlingskauz ist größer.','Der Raufußkauz hat Federohren.'],
+  x:'Der <b>Raufußkauz</b> sieht immer ein bisschen erstaunt aus. Der <b>Sperlingskauz</b> ist unsere kleinste Eule und jagt auch am Tag.'},
+ {id:'jungfer',a:'ameisenjungfer',b:'prachtlibelle',q:'Woran unterscheidest du Ameisenjungfer und Libelle?',
+  o:['Die Ameisenjungfer hat kurze, keulenförmige Fühler und fliegt eher in der Dämmerung. Libellen haben winzige Fühler und große Augen.','Die Libelle hat lange Keulenfühler.','Die Ameisenjungfer hat blaue Flügel.'],
+  x:'Schau auf die <b>Fühler</b>: Keulen am Ende heißt Ameisenjungfer. Ihre Larve ist der <b>Ameisenlöwe</b>.'},
+ {id:'rotfink',a:'kreuzschnabel',b:'gimpel',q:'Kreuzschnabel und Gimpel sind beide rot. Woran unterscheidest du sie?',
+  o:['Der Kreuzschnabel ist ganz ziegelrot und hat einen über Kreuz gebogenen Schnabel. Der Gimpel hat eine schwarze Kappe und einen kurzen, dicken Schnabel.','Der Gimpel hat einen gekreuzten Schnabel.','Der Kreuzschnabel hat eine schwarze Kappe.'],
+  x:'Der gekreuzte <b>Schnabel</b> ist ein Werkzeug zum Öffnen von Fichtenzapfen.'},
+ {id:'schlaefer',a:'gartenschlaefer',b:'siebens',q:'Woran unterscheidest du Gartenschläfer und Siebenschläfer?',
+  o:['Der Gartenschläfer hat eine schwarze Augenmaske und eine schwarz-weiße Quaste am Schwanz. Der Siebenschläfer ist grau mit buschigem Schwanz.','Der Siebenschläfer hat eine schwarze Maske.','Der Gartenschläfer ist ganz grau.'],
+  x:'Beide halten einen langen <b>Winterschlaf</b> und sind nachts unterwegs. Die <b>Maske</b> verrät den Gartenschläfer.'},
+ {id:'blaufrosch',a:'moorfrosch',b:'frosch',q:'Woran erkennst du den Moorfrosch?',
+  o:['Die Männchen sind im Frühling himmelblau, und die Schnauze ist spitzer als beim Grasfrosch.','Er ist immer leuchtend grün.','Er hat rote Punkte.'],
+  x:'Außerhalb der Paarungszeit ist der <b>Moorfrosch</b> braun wie ein Grasfrosch. Nur für wenige Tage wird er <b>blau</b>.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
