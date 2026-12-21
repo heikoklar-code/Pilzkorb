@@ -25,7 +25,7 @@
 - Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
 
 ## Datenschutz, Impressum und Umzug (Stand 21.12.2026)
-- Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift fehlen noch, Nutzer liefert sie).
+- Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift sind eingetragen).
 - Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine Zählprogramme, keine Werbung, keine externen Dienste.
 - Einsendungen: Pflicht-Häkchen „Wissen dauerhaft im Spiel und in Büchern zum Spiel verwenden“; freiwillig „Name nennen“ und „Aufnahme im Original abspielen“. Jede Einsendung bekommt eine Nummer (W0001 …). Die Liste mit Nummer, Name und E-Mail führt nur der Nutzer privat, nie auf GitHub. Bei Widerruf werden Name und Original-Aufnahme entfernt, das Wissen bleibt.
 - Original-Aufnahmen kommen NIE ins GitHub-Lager und nicht ins Claude-Artefakt, erst nach dem Umzug in einen Ordner `wissen/` beim Webhoster.

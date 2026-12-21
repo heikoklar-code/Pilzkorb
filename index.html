@@ -2175,7 +2175,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21t';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21u';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3346,11 +3346,11 @@ $('teilC').addEventListener('click',e=>{const b=e.target.closest('[data-tl]');if
 // ===== Impressum und Datenschutz =====
 // Hier die Angaben eintragen. Leere Angaben erscheinen als „wird noch ergänzt“.
 const IMP={
- name:'',            // Vor- und Nachname
- adr:'',             // Straße, Hausnummer, PLZ und Ort (mit <br> trennen)
+ name:'Heiko Klar',  // Vor- und Nachname
+ adr:'Landstraße 3<br>18519 Engelswacht', // Straße, Hausnummer, PLZ und Ort (mit <br> trennen)
  mail:TEIL_AN,       // E-Mail-Adresse
  host:'GitHub Pages (GitHub Inc., USA). Ein Umzug zu einem Anbieter in Deutschland ist geplant.', // Wo das Spiel liegt
- mailhost:'',        // E-Mail-Anbieter, z. B. „Posteo (Berlin)“
+ mailhost:'WEB.DE (1&1 Mail & Media GmbH, Deutschland)', // E-Mail-Anbieter
  stand:'Dezember 2026'};
 const impV=(v,t)=>v||`<i style="opacity:.7">[${t||'wird noch ergänzt'}]</i>`;
 const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
