@@ -111,6 +111,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .nrow{display:flex;align-items:center;gap:14px}.nrow>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.nrow p{margin:4px 0}.nrow .small{font-size:13px;opacity:.8}.nrow .wqo{display:flex;flex-direction:column;gap:6px}.nrow .wqo .go{min-height:38px;font-size:15px;text-align:left;line-height:1.2;padding:6px 12px}
 #rpC{width:min(100%,780px);padding:12px 16px}#rpC h2{margin:0 0 6px;font-size:22px}#rpC small{display:block;font-size:12px;opacity:.75;margin-top:4px}
 .tpal{display:flex;align-items:center;justify-content:center;gap:4px;margin:8px 0 2px}.tpal figure{margin:0;text-align:center;opacity:.3;filter:grayscale(1)}.tpal figure.on{opacity:1;filter:none}.tpal figure.cur{opacity:.75;filter:none}.tpal svg{width:46px;height:46px;display:block;margin:auto}.tpal figcaption{font-size:11px;font-weight:700}.tpal b{color:#c8642a}
+.kwarn{background:#fff0d6;border-left:4px solid #d9822b;border-radius:6px;padding:4px 8px;margin:6px 0;font-size:.92em}
 .vqrow{display:flex;gap:12px;align-items:flex-start}.vqq{flex:1;min-width:0}.vqq p{margin:2px 0 8px}.vq .wqo .go{width:100%;line-height:1.25;padding:6px 12px}.vqp{flex:0 0 auto;display:flex;align-items:center;gap:4px;margin:4px 0}.vqp figure{margin:0;text-align:center;width:104px}.vqp svg{width:96px;height:96px;display:block;margin:0 auto}.vqp figcaption{font-weight:800;font-size:14px;line-height:1.15;color:#3d2a12}.vqvs{font:800 16px Grandstander,sans-serif;color:#c8642a}.vqst{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 4px}.vqst span{margin-right:4px;font-size:14px}.vqst i{width:36px;height:36px;border-radius:50%;border:2px dashed #c8642a;display:grid;place-items:center;font:800 16px sans-serif;color:#c8642a;background:#fffaf0;overflow:hidden}.vqst i.on{border-style:solid;background:#fff1cc}.vqst i svg{width:32px;height:32px}.vq small{display:block;font-size:13px;color:#6b5a40}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
@@ -683,7 +684,7 @@ const genMap=()=>{
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht;const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht&&!(SURP[k].ws&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
@@ -1527,10 +1528,10 @@ const vqMake=()=>{const v=vqSt(),c=VQ.filter(p=>vqOpen(p)&&!v.ok[p.id]),pool=c.l
   const p=rnd(pool),o=shuffle([0,1,2]);return{p,o,a:o.indexOf(0)}};
 const vqStamps=()=>{const v=vqSt(),lock=VQ.filter(p=>!vqOpen(p));
   return `<div class="vqst"><span>Deine Stempel: <b>${vqDone()} von ${VQ.length}</b></span>${VQ.map(p=>`<i class="${v.ok[p.id]?'on':''}" title="${nmOf(p.a)} oder ${nmOf(p.b)}">${v.ok[p.id]?S[p.a]:'?'}</i>`).join('')}</div>`
-   +(lock.length?`<small>Noch verschlossen: ${lock.map(p=>`${nmOf(p.a)} / ${nmOf(p.b)}`).join(', ')}. Begegne erst einem der beiden Tiere im Wald.</small>`:'')};
+   +(lock.length?`<small>Noch verschlossen: ${lock.length===1?'1 Paar':lock.length+' Paare'}, zum Beispiel ${lock.slice(0,3).map(p=>`${nmOf(p.a)} / ${nmOf(p.b)}`).join(', ')}. Begegne erst einem der beiden Tiere im Wald.</small>`:'')};
 const vqHtml=()=>{const v=vqSt(),l=VQN-v.n,any=VQ.some(vqOpen);
   if(vqQ){const p=vqQ.p,r=vqQ.res;
-    return `<div class="wq vq"><b class="wqh">Verwechslungsquiz</b><div class="vqrow"><div class="vqp"><figure>${S[p.a]}<figcaption>${nmOf(p.a)}</figcaption></figure><span class="vqvs">oder</span><figure>${S[p.b]}<figcaption>${nmOf(p.b)}</figcaption></figure></div>`
+    return `<div class="wq vq"><b class="wqh">Verwechslungsquiz</b><div class="vqrow"><div class="vqp"><figure>${S[p.a]}<figcaption>${nmOf(p.a)}</figcaption></figure><span class="vqvs">oder</span><figure>${S[p.b]||S['v_'+p.b]}<figcaption>${nmOf(p.b)}</figcaption></figure></div>`
      +`<div class="vqq"><p>${p.q}</p><div class="wqo">${vqQ.o.map((j,i)=>`<button class="go ${r?(i===vqQ.a?'ok':i===vqQ.pick?'bad':'alt'):'alt'}" type="button" data-vq="${i}" ${r?'disabled':''}>${p.o[j]}</button>`).join('')}</div></div></div>`
      +(r?`<p class="wqr">${r}</p>${l>0&&any?'<button class="go" type="button" data-vqnext="1">Nächstes Paar</button>':'<p>Das war es für dieses Waldstück. Im nächsten Waldstück zeige ich dir neue Paare.</p>'}`:'')+vqStamps()+'</div>'}
   return `<div class="wq vq"><b class="wqh">Verwechslungsquiz der Beraterin</b><p>Manche Tiere sehen sich zum Verwechseln ähnlich. Ich zeige dir zwei Bilder, und du wählst das Merkmal, an dem man sie unterscheidet. Richtig: <b>+3 Wissen</b> und ein Stempel. ${vqAll()?'Du hast alle Stempel! Üben kannst du trotzdem weiter.':`Mit allen ${VQ.length} Stempeln wirst du <b>Kenner der Verwechslungen</b>.`}</p>`
@@ -1561,8 +1562,8 @@ const openKT=i=>{const b=st.map.kt&&st.map.kt[i];if(!b||b.done)return;kq={t:'ins
 const openStein=()=>{const s=st.map.stein;if(!s||s.used)return;const W=Object.keys(KT).filter(k=>KT[k].g==='b');
   kq={t:'stein',ph:'intro',list:shuffle(W).slice(0,3),i:0,ok:0};renderKQ();$('quizP').style.display='grid'};
 const kqAnswer=g=>{const q=kq,k=q.k,ok=g===k,v=KT[k];if(q.t==='ins')st.map.kt[q.i].done=1;
-  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
-  else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. <p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
+  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
+  else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. ${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
   save();hud();renderKQ()};
 const closeKQ=()=>{$('quizP').style.display='none';kq=null;drawMap()};
 $('quizC').addEventListener('click',e=>{if(!kq)return;const a=e.target.closest('[data-kqa]');if(a&&!kq.res){kqAnswer(a.dataset.kqa);return}
@@ -2137,7 +2138,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21f';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21g';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2420,6 +2421,77 @@ Bevor Jonas ins Bett geht, legt er das Holz auf seine Fensterbank. Im Dunkeln le
 q:[{q:'Was ist das Myzel?',o:['Das Pilzgeflecht unter der Erde, der eigentliche Pilz','Ein giftiger Pilz','Die Rinde eines Baumes'],a:0},
 {q:'Was gibt der Baum dem Pilz bei der Mykorrhiza?',o:['Wasser','Zucker','Sporen'],a:1},
 {q:'Was ist das Besondere am Hallimasch in Oregon?',o:['Er ist der giftigste Pilz der Welt','Er ist eines der größten Lebewesen der Welt','Er wächst nur unter Wasser'],a:1}]});
+// ===== Runde 9: Bildserie 5 – Mäuse, Meisen, Molch und zwei Tiere, bei denen man vorsichtig sein muss =====
+['gelbhalsmaus','maulwurf','blaumeise','gartenrotschwanz','kleinerfuchs','hirschkaefer_weibchen','asiatmarienkaefer','zecke','prozessionsraupe','bergmolch','mondvogel','feuerwanze'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SURP,{
+ gelbhalsmaus:{n:'Gelbhalsmaus',t:'Eine <b>Gelbhalsmaus</b> mit gelbem Halsband springt mit einer Buchecker im Maul davon.'},
+ maulwurf:{n:'Maulwurf',t:'Ein frischer Erdhaufen bewegt sich. Kurz schaut ein <b>Maulwurf</b> mit seinen rosa Grabhänden heraus.'},
+ blaumeise:{n:'Blaumeise',t:'Eine <b>Blaumeise</b> turnt kopfüber an einem dünnen Zweig und pickt nach Blattläusen.'},
+ gartenrotschwanz:{n:'Gartenrotschwanz',ws:1,t:'Auf einem Ast sitzt ein <b>Gartenrotschwanz</b> und zittert mit seinem rostroten Schwanz. +2.',p:2},
+ bergmolch:{n:'Bergmolch',ws:1,t:'Unter einem feuchten Stück Holz liegt ein <b>Bergmolch</b> mit leuchtend orangem Bauch. Er ist geschützt, nur anschauen. +2.',p:2},
+ hirschkaefer_weibchen:{n:'Hirschkäfer-Weibchen',ws:1,t:'An einem alten Eichenstumpf krabbelt ein <b>Hirschkäfer-Weibchen</b>. Es sucht einen Platz für seine Eier. Geschützt, nur anschauen. +2.',p:2}});
+Object.assign(PREF2,{gelbhalsmaus:['altebuche','totholz','stumpf'],maulwurf:['lichtung','birken'],blaumeise:['birken','altebuche','lichtung'],gartenrotschwanz:['lichtung','birken','kiefer'],bergmolch:['bach','moosfels','farn'],hirschkaefer_weibchen:['altebuche','totholz','stumpf']});
+Object.assign(KT,{
+ kleinerfuchs:{n:'Kleiner Fuchs',g:'i',s:[2,3,0],t:'Ein orange-roter <b>Kleiner Fuchs</b> sonnt sich mit offenen Flügeln auf einem Stein.'},
+ asiatmarienkaefer:{n:'Asiatischer Marienkäfer',g:'i',s:[2,3,0],t:'Ein orangefarbener <b>Asiatischer Marienkäfer</b> mit vielen Punkten krabbelt über ein Blatt.'},
+ feuerwanze:{n:'Feuerwanze',g:'i',s:[2,3],t:'Am Fuß einer Linde sitzt eine ganze Gruppe rot-schwarzer <b>Feuerwanzen</b> in der Sonne.'},
+ mondvogel:{n:'Mondvogel',g:'i',s:[2,3],t:'Was du für ein abgebrochenes Stück Birkenzweig gehalten hast, ist ein Nachtfalter: der <b>Mondvogel</b>!'},
+ prozessionsraupe:{n:'Eichenprozessionsspinner',g:'i',s:[2,3],warn:'Nicht anfassen und Abstand halten! Die feinen Härchen der Raupen machen juckenden Ausschlag und können in die Augen und die Atemwege kommen. Auch alte Nester an Eichen sind noch lange giftig.',t:'An einem Eichenstamm kriechen behaarte Raupen in einer langen Reihe hintereinander: <b>Eichenprozessionsspinner</b>.'},
+ zecke:{n:'Zecke (Holzbock)',g:'b',warn:'Nach jedem Waldbesuch den Körper nach Zecken absuchen, besonders Kniekehlen, Achseln und Haaransatz. Eine Zecke langsam und gerade mit einer Zeckenkarte oder Pinzette herausziehen, ohne Öl oder Kleber.',t:'Im feuchten Laub wartet eine winzige <b>Zecke</b>. Gut, dass du lange Hosen anhast!'}});
+Object.assign(WIS,{
+ gelbhalsmaus:['Quer über ihre Brust läuft ein gelbes Band von einem Vorderbein zum anderen.','Sie ist größer als die Waldmaus und kann über einen halben Meter weit springen.','Für den Winter legt sie Vorräte aus Bucheckern und Eicheln an.'],
+ maulwurf:['Seine Vorderpfoten sind breite Schaufeln zum Graben.','Er sieht fast nichts. Er riecht und tastet dafür sehr gut.','Er frisst vor allem Regenwürmer und Insektenlarven.'],
+ blaumeise:['Sie hat eine blaue Kappe und ist kleiner als die Kohlmeise.','Sie turnt gern kopfüber an dünnen Zweigen.','Sie brütet in Baumhöhlen und gern in Nistkästen.'],
+ gartenrotschwanz:['Das Männchen hat eine schwarze Kehle, eine weiße Stirn und eine orangerote Brust.','Er zittert ständig mit seinem rostroten Schwanz.','Im Winter ist er nicht hier, sondern in Afrika.'],
+ bergmolch:['Sein Bauch ist leuchtend orange und hat keine Flecken.','Im Frühling ist das Männchen am Rücken blau und hat einen niedrigen Kamm.','Nur zur Paarung lebt er im Wasser, sonst versteckt er sich an Land.'],
+ hirschkaefer_weibchen:['Das Weibchen hat nur kleine Zangen, kein großes Geweih wie das Männchen.','Es legt seine Eier an morsche Wurzeln alter Eichen.','Die Larven leben fünf bis acht Jahre im Holz, der Käfer nur ein paar Wochen.'],
+ kleinerfuchs:['Am Rand seiner Flügel hat er eine Reihe kleiner blauer Flecken.','Seine Raupen fressen Brennnesseln, genau wie die des Tagpfauenauges.','Er gehört zu den ersten Schmetterlingen im Frühling.'],
+ asiatmarienkaefer:['Er kann ganz unterschiedlich aussehen: orange, rot oder schwarz, mit keinem oder bis zu 19 Punkten.','Hinter dem Kopf hat er oft ein schwarzes Zeichen wie ein M oder W.','Er wurde aus Asien hergebracht, um Blattläuse zu fressen.'],
+ feuerwanze:['Sie ist kein Käfer, sondern eine Wanze. Sie saugt mit einem Rüssel.','Sie lebt in großen Gruppen, oft am Fuß von Linden.','Die meisten Feuerwanzen können nicht fliegen.'],
+ mondvogel:['Mit zusammengelegten Flügeln sieht er aus wie ein abgebrochener Birkenzweig.','Der gelbe Fleck an der Flügelspitze sieht aus wie ein kleiner Mond.','Er fliegt nachts und ruht am Tag gut getarnt.'],
+ prozessionsraupe:['Die Raupen wandern nachts in langen Reihen hintereinander zum Fressen in die Baumkronen.','Sie haben Tausende winzige Brennhaare, die giftig sind.','Tagsüber ruhen sie in Gespinstnestern am Eichenstamm.'],
+ zecke:['Die Zecke ist kein Insekt, sondern ein Spinnentier mit acht Beinen.','Sie fällt nicht von Bäumen. Sie wartet im Gras und an Büschen und klammert sich an, wenn jemand vorbeistreift.','Sie kann Krankheiten übertragen. Darum nach dem Wald immer absuchen.']});
+Object.assign(WX,{
+ gelbhalsmaus:['Wird sie am Schwanz gepackt, kann die Haut abreißen. So entkommt sie, aber der Schwanz wächst nicht nach.','Apodemus flavicollis','Im Herbst und Winter zieht sie gern in Gartenhäuser und Hütten am Waldrand.'],
+ maulwurf:['Sein Fell lässt sich in jede Richtung streichen. So kann er im Gang vorwärts und rückwärts laufen.','Talpa europaea','Er hält keinen Winterschlaf. Für den Winter legt er Kammern mit Regenwürmern an, die er durch einen Biss gelähmt hat.'],
+ blaumeise:['Ein Paar braucht für seine Jungen jeden Tag Hunderte Raupen. Darum sind Meisen gute Helfer im Wald.','Cyanistes caeruleus','Ein Nistkasten für Blaumeisen braucht ein kleines Loch von 26 bis 28 Millimetern. Durch das passt die größere Kohlmeise nicht.'],
+ gartenrotschwanz:['Er braucht lichte Wälder und alte Obstwiesen mit Baumhöhlen.','Phoenicurus phoenicurus','Er fliegt jedes Jahr Tausende Kilometer bis in die Savanne südlich der Sahara und zurück.'],
+ bergmolch:['Das Weibchen wickelt jedes Ei einzeln in ein Blatt einer Wasserpflanze.','Ichthyosaura alpestris','Molche können verlorene Beine und sogar Teile der Augen wieder nachwachsen lassen.'],
+ hirschkaefer_weibchen:['Ein Käfer wächst nicht mehr. Das kleine Weibchen ist also kein junges Männchen.','Lucanus cervus','Mit seinen kurzen Zangen kann das Weibchen kräftiger zubeißen als das Männchen mit seinem Geweih.'],
+ kleinerfuchs:['Er überwintert als Falter in Schuppen, Kellern und Höhlen.','Aglais urticae','Ein warmer Wintertag kann ihn aufwecken. Dann flattert er manchmal schon im Februar.'],
+ asiatmarienkaefer:['Er frisst auch die Larven anderer Marienkäfer. Darum wird unser Siebenpunkt in manchen Gegenden seltener.','Harmonia axyridis','Im Herbst sammeln sich oft Hunderte an hellen Hauswänden, um zusammen zu überwintern.'],
+ feuerwanze:['Die Jungen sehen aus wie kleine Erwachsene ohne Flügel. Wanzen haben keine Puppe.','Pyrrhocoris apterus','Sie saugt am liebsten an den Samen von Linden, die auf dem Boden liegen.'],
+ mondvogel:['Seine Raupen fressen in Gruppen an Eichen, Birken und Weiden.','Phalera bucephala','Fühlt er sich bedroht, rollt er sich ein und lässt sich wie ein totes Zweigstück zu Boden fallen.'],
+ prozessionsraupe:['Der Kuckuck ist einer der wenigen Vögel, die die haarigen Raupen fressen.','Thaumetopoea processionea','Die Brennhaare brechen leicht ab und fliegen mit dem Wind. Sie bleiben jahrelang giftig.'],
+ zecke:['Sie wird erst ab etwa 7 Grad aktiv. In milden Wintern kann sie aber schon im Februar unterwegs sein.','Ixodes ricinus','Ihre Larven haben nur sechs Beine. Erst später, als Nymphe, bekommen sie acht.']});
+VQ.push(
+ {id:'gelbhals',a:'gelbhalsmaus',b:'waldmaus',q:'Woran unterscheidest du Gelbhalsmaus und Waldmaus?',
+  o:['Die Gelbhalsmaus hat ein gelbes Band quer über die Brust. Die Waldmaus hat höchstens einen kleinen gelben Fleck.','Die Gelbhalsmaus hat einen ganz kurzen Schwanz.','Die Waldmaus hat einen gelben Kopf.'],
+  x:'Das <b>gelbe Halsband</b> von einem Vorderbein zum anderen hat nur die Gelbhalsmaus. Sie ist außerdem etwas größer. Beide haben große Ohren und einen langen Schwanz.'},
+ {id:'meise',a:'blaumeise',b:'kohlmeise',q:'Woran unterscheidest du Blaumeise und Kohlmeise?',
+  o:['Die Blaumeise hat eine blaue Kappe. Die Kohlmeise hat einen schwarzen Kopf und einen schwarzen Streifen auf der Brust.','Die Kohlmeise ist ganz blau.','Die Blaumeise hat einen roten Bauch.'],
+  x:'Blaue Kappe: <b>Blaumeise</b>. Schwarzer Kopf mit weißen Wangen und schwarzer Krawatte auf der gelben Brust: <b>Kohlmeise</b>. Die Kohlmeise ist auch etwas größer.'},
+ {id:'rotschwanz',a:'gartenrotschwanz',b:'rotkehlchen',q:'Woran unterscheidest du Gartenrotschwanz und Rotkehlchen?',
+  o:['Der Gartenrotschwanz hat einen rostroten Schwanz und eine schwarze Kehle. Beim Rotkehlchen ist das Gesicht orange und der Schwanz braun.','Das Rotkehlchen hat einen roten Schwanz.','Der Gartenrotschwanz ist ganz grau.'],
+  x:'Der Name hilft: Der <b>Rotschwanz</b> hat einen roten Schwanz, mit dem er zittert. Das <b>Rotkehlchen</b> hat eine orange Kehle und Brust. Im Winter ist nur das Rotkehlchen bei uns.'},
+ {id:'fuchsfalter',a:'kleinerfuchs',b:'tagpfauenauge',q:'Woran unterscheidest du Kleinen Fuchs und Tagpfauenauge?',
+  o:['Das Tagpfauenauge hat vier große bunte Augenflecken. Der Kleine Fuchs ist orange mit schwarzen Flecken und kleinen blauen Punkten am Rand.','Der Kleine Fuchs hat einen buschigen Schwanz.','Das Tagpfauenauge ist gelb.'],
+  x:'Die großen <b>Augen</b> gibt es nur beim Tagpfauenauge. Beide Falter legen ihre Eier an Brennnesseln. Lass darum im Garten eine Ecke mit Brennnesseln stehen!'},
+ {id:'marien',a:'asiatmarienkaefer',b:'kaefer',q:'Woran unterscheidest du den Asiatischen Marienkäfer vom heimischen Siebenpunkt?',
+  o:['Der Siebenpunkt ist rot mit genau sieben Punkten. Der Asiatische ist oft orange, hat viele Punkte und ein schwarzes M hinter dem Kopf.','Der Siebenpunkt hat gar keine Punkte.','Der Asiatische Marienkäfer ist immer grün.'],
+  x:'Der heimische <b>Siebenpunkt</b> hat immer sieben schwarze Punkte auf Rot. Der <b>Asiatische Marienkäfer</b> sieht sehr verschieden aus, hat aber oft das M- oder W-Zeichen auf dem hellen Halsschild.'},
+ {id:'wanze',a:'feuerwanze',b:'kaefer',q:'Feuerwanze und Marienkäfer sind beide rot-schwarz. Was ist der große Unterschied?',
+  o:['Die Feuerwanze ist eine Wanze. Sie saugt mit einem Rüssel. Der Marienkäfer ist ein Käfer und hat Kiefer zum Beißen.','Die Feuerwanze ist ein junger Marienkäfer.','Der Marienkäfer hat keine Beine.'],
+  x:'Wanzen haben einen <b>Saugrüssel</b> und keine Puppe. Ihre Jungen sehen aus wie kleine Erwachsene. Käfer haben <b>Kiefer</b>, und aus ihren Larven wird über eine Puppe der Käfer.'},
+ {id:'hirschkw',a:'hirschkaefer_weibchen',b:'hirschk',q:'Ist das kleine Hirschkäfer-Weibchen ein junger Hirschkäfer?',
+  o:['Nein. Käfer wachsen nicht mehr. Das Weibchen hat einfach nur kleine Zangen, das Männchen ein großes Geweih.','Ja, das Geweih wächst erst später.','Ja, im Winter wird es größer.'],
+  x:'Wenn ein Käfer aus der Puppe schlüpft, ist er fertig und <b>wächst nicht mehr</b>. Gewachsen ist er vorher als Larve, beim Hirschkäfer ganze fünf bis acht Jahre lang im morschen Holz.'},
+ {id:'molch',a:'bergmolch',b:'salamander',q:'Woran unterscheidest du Bergmolch und Feuersalamander?',
+  o:['Der Bergmolch hat einen leuchtend orangen Bauch. Der Feuersalamander ist schwarz mit gelben Flecken.','Der Feuersalamander ist blau.','Der Bergmolch hat gelbe Flecken auf dem Rücken.'],
+  x:'Schwarz-gelb: <b>Feuersalamander</b>. Er bringt fertige Larven im Bach zur Welt. Orange Bauch: <b>Bergmolch</b>. Er legt Eier und klebt jedes einzeln in ein Blatt.'},
+ {id:'graber',a:'maulwurf',b:'waldspitzmaus',q:'Maulwurf und Spitzmaus fressen beide Insekten und Würmer. Woran erkennst du den Maulwurf?',
+  o:['Der Maulwurf hat große Schaufelhände zum Graben und lebt fast nur unter der Erde.','Der Maulwurf hat einen langen buschigen Schwanz.','Der Maulwurf klettert auf Bäume.'],
+  x:'Die breiten <b>Grabhände</b> verraten den Maulwurf. Die <b>Waldspitzmaus</b> ist winzig und flitzt durch das Laub. Beide sind keine Mäuse, sondern mit dem Igel verwandt.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
