@@ -36,3 +36,15 @@ Im Fundbuch sieht man pro Art 5 Punkte. So wird sichtbar, wie tief man eine Art 
 ## Vorgehen
 - Erst eine kleine Auswahl (etwa 12 wichtige Arten) ganz tief ausarbeiten und testen
 - Danach Schritt für Schritt alle anderen Arten
+
+## Zielgruppe (vom Nutzer festgelegt)
+- Jugendliche ab 14 und junge Erwachsene
+- Erwachsene von 35 bis 55, die merken, dass das Wissen der Großeltern nicht weitergegeben wurde
+- Großeltern, die angeregt werden sollen, ihr Wissen weiterzugeben
+
+## Idee: Wissen im Spiel einsenden
+- Knopf „Dein Wissen teilen“ im Reiter Erzählen
+- Ausfüllen: Thema, was man weiß oder erlebt hat, von wem man es gelernt hat, Gegend, Name (freiwillig), Einverständnis
+- Text tippen oder mit dem Mikrofon der Handy-Tastatur diktieren; zusätzlich eine Sprachaufnahme möglich
+- Senden über das Teilen-Menü des Handys (E-Mail, WhatsApp) an eine eigene Projekt-Adresse
+- Eingesandtes wird geprüft und per Update eingebaut, mit Namen als „Wissen von …“
