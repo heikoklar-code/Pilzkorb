@@ -24,6 +24,14 @@
 - Das Verwechslungsquiz findet bei Oma im Reiter Quiz statt.
 - Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
 
+## Datenschutz, Impressum und Umzug (Stand 21.12.2026)
+- Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift fehlen noch, Nutzer liefert sie).
+- Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine Zählprogramme, keine Werbung, keine externen Dienste.
+- Einsendungen: Pflicht-Häkchen „Wissen dauerhaft im Spiel und in Büchern zum Spiel verwenden“; freiwillig „Name nennen“ und „Aufnahme im Original abspielen“. Jede Einsendung bekommt eine Nummer (W0001 …). Die Liste mit Nummer, Name und E-Mail führt nur der Nutzer privat, nie auf GitHub. Bei Widerruf werden Name und Original-Aufnahme entfernt, das Wissen bleibt.
+- Original-Aufnahmen kommen NIE ins GitHub-Lager und nicht ins Claude-Artefakt, erst nach dem Umzug in einen Ordner `wissen/` beim Webhoster.
+- Geplanter Umzug: deutscher Webhoster mit eigener Adresse (Nutzer sucht aus), danach GitHub-Lager auf privat. An der alten Adresse bleibt die Umzugs-Seite aus `quellen/umzug/` (nimmt den Spielstand mit).
+- Künftig nur mit der anonymen GitHub-Adresse speichern (nicht mit der privaten E-Mail).
+
 ## Großes Ziel (Stand 21.12.2026)
 - Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
 - Opa ist eingebaut (Serie 16, zeigt sich im Haus bei Vorrat und Erzählen). Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.

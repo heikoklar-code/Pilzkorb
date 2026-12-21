@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Das Spiel ist umgezogen</title>
+<style>body{font:17px/1.5 system-ui,sans-serif;background:#2f4a22;color:#fdf6e3;display:grid;place-items:center;min-height:100vh;margin:0;padding:16px;box-sizing:border-box;text-align:center}a{color:#ffd27a}</style>
+</head><body><div>
+<h1>Das Spiel ist umgezogen 🏡</h1>
+<p>Du wirst gleich weitergeleitet. Dein Spielstand kommt mit.</p>
+<p><a id="go" href="#">Hier geht es weiter</a></p>
+</div>
+<script>
+// Neue Adresse des Spiels hier eintragen (mit / am Ende):
+const NEU='https://NEUE-ADRESSE.de/';
+const KEYS={wald:'pilzkorb-wald',schrift:'pilzkorb-schrift',teilen:'pilzkorb-teilen'};
+let ziel=NEU;
+try{
+  // Nur beim ersten Besuch den Spielstand mitschicken, danach nicht mehr (sonst würde ein alter Stand einen neueren überschreiben).
+  if(!localStorage.getItem('pilzkorb-umgezogen')&&localStorage.getItem(KEYS.wald)){
+    const d={};for(const k in KEYS){const v=localStorage.getItem(KEYS[k]);if(v!=null)d[k]=v}
+    ziel=NEU+'#umzug='+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(d)))));
+    localStorage.setItem('pilzkorb-umgezogen',String(Date.now()));
+  }
+}catch(e){}
+document.getElementById('go').href=ziel;
+setTimeout(()=>location.replace(ziel),1200);
+</script>
+</body></html>

@@ -11,7 +11,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="claude:search" content="Ein ruhiges Such-Spiel ohne Zeitdruck: Man sieht einen Wald wie eine Landkarte von oben, mit Wegen, Bach, Lichtungen und Baumgruppen, und tippt Fundstellen wie alte Buchen, Baumstümpfe oder Moosfelsen an. Dann wechselt das Bild in eine Nahansicht, in der man unter Laub, Moos und Farn nach Pilzen sucht. Eine Pilzberaterin prüft die Funde, Doppelgänger werden aussortiert, Tiere werden zu Helfern, und die Jahreszeiten wechseln. Ähnlich einem Wimmelbild- und Entdeckerspiel.">
-<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&display=swap" rel="stylesheet">
+<style>@font-face{font-family:'Grandstander';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/grandstander-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Grandstander';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/grandstander-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
 *{box-sizing:border-box;min-width:0}
@@ -117,7 +118,8 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
 .wx{display:block;font-style:normal;text-align:left;font-size:13px;line-height:1.35;margin-top:6px;background:#f3ead2;border-radius:8px;padding:5px 8px}.wx.lock{color:#8a7a60}#bookGrid>.story{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;text-align:left}#bookGrid>.story>svg{width:60px;height:70px;flex:none}#bookGrid>.story p{margin:4px 0 0;font-size:15px;line-height:1.45}#bookGrid>.story.no{opacity:.6}#bookGrid>.story *{text-align:left}#bookGrid>.story b{font-size:17px}.go:disabled{opacity:.45;cursor:default}
-.hhead{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:6px}.hhead h2{margin:0}.htabs{margin:0}.hint{color:#5a4a3a;margin:4px 0 6px}.htabs{flex-wrap:nowrap;gap:4px;flex:1 1 100%;min-width:0}@media (orientation:landscape) and (max-height:600px){.hhead h2{display:none}}.htabs .tab{position:relative;flex:1 1 0;min-width:0;min-height:44px;padding:2px 2px;font-size:12px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:12px}.htabs .tab i{font-style:normal;font-size:18px;line-height:1.1}.htabs .tab span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tdot{position:absolute;top:3px;right:5px;width:10px;height:10px;border-radius:50%;background:#d6332a;border:2px solid #fff}.spk{float:right;margin:0 0 4px 8px;border:2px solid #c8642a;background:#fff;border-radius:50%;width:36px;height:36px;font-size:17px;line-height:1;cursor:pointer;padding:0}.spk.go{float:none;width:auto;height:auto;border-radius:22px;padding:0 14px;margin:0}.spk.on{background:#c8642a;animation:spkP 1s infinite alternate}@keyframes spkP{to{opacity:.6}}body.fs1 .card>*,body.fs1 #msg{zoom:1.15}body.fs2 .card>*,body.fs2 #msg{zoom:1.32}.tl{display:block;margin:10px 0;font-weight:700}.tl select,.tl textarea,.tl input{display:block;width:100%;box-sizing:border-box;margin-top:4px;font:16px/1.4 inherit;font-family:inherit;padding:8px 10px;border:2px solid #c8a77a;border-radius:10px;background:#fff;color:inherit}.tlRec{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:4px;font-weight:400}.tlRec audio{max-width:100%;height:40px}.tlChk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:15px}.tlChk input{width:22px;height:22px;flex:none;margin-top:2px}.teilBtn{border-color:#5a8a3a;background:#eef6e4}.erzBtn.teilBtn i{flex:none;width:40px;text-align:center}.erzBtn.teilBtn span{flex:1;min-width:0}.stage .btns{display:flex;flex:none;gap:6px;flex-wrap:nowrap}.stage .btns .go{white-space:nowrap;padding:0 12px}h3 .hn{font-size:14px;font-weight:600;color:#7a6a55;margin-left:8px}details{margin:4px 0 8px}details>summary{cursor:pointer;font-weight:700;color:#7a3b12;padding:6px 2px}details.gesch{background:#fff;border-radius:12px;padding:2px 12px;margin:6px 0}details.gesch p{margin:4px 0 10px}.ruf{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #e6d6b8;border-radius:14px;padding:8px 12px;margin:8px 0}.ruf span{display:block;font-size:14px;color:#5a4a3a}.bar{height:8px;background:#efe3cc;border-radius:4px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:#c8642a}.money{text-align:center;flex:none}.money b{display:block;font:800 26px Grandstander,sans-serif;color:#a8741a}.money span{font-size:13px}.dem,.stage span.dem{display:inline;font-weight:800;font-size:12px;border-radius:8px;padding:0 6px;color:#fff}.dem.up{background:#3f7a2a}.dem.dn{background:#9a8a70}.stage.locked{opacity:.6}
+.hhead{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:6px}.hhead h2{margin:0}.htabs{margin:0}.hint{color:#5a4a3a;margin:4px 0 6px}.htabs{flex-wrap:nowrap;gap:4px;flex:1 1 100%;min-width:0}@media (orientation:landscape) and (max-height:600px){.hhead h2{display:none}}.htabs .tab{position:relative;flex:1 1 0;min-width:0;min-height:44px;padding:2px 2px;font-size:12px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:12px}.htabs .tab i{font-style:normal;font-size:18px;line-height:1.1}.htabs .tab span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tdot{position:absolute;top:3px;right:5px;width:10px;height:10px;border-radius:50%;background:#d6332a;border:2px solid #fff}.spk{float:right;margin:0 0 4px 8px;border:2px solid #c8642a;background:#fff;border-radius:50%;width:36px;height:36px;font-size:17px;line-height:1;cursor:pointer;padding:0}.spk.go{float:none;width:auto;height:auto;border-radius:22px;padding:0 14px;margin:0}.spk.on{background:#c8642a;animation:spkP 1s infinite alternate}@keyframes spkP{to{opacity:.6}}body.fs1 .card>*,body.fs1 #msg{zoom:1.15}body.fs2 .card>*,body.fs2 #msg{zoom:1.32}.tl{display:block;margin:10px 0;font-weight:700}.tl select,.tl textarea,.tl input{display:block;width:100%;box-sizing:border-box;margin-top:4px;font:16px/1.4 inherit;font-family:inherit;padding:8px 10px;border:2px solid #c8a77a;border-radius:10px;background:#fff;color:inherit}.tlRec{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:4px;font-weight:400}.tlRec audio{max-width:100%;height:40px}.tlChk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:15px}.tlChk input{width:22px;height:22px;flex:none;margin-top:2px}
+#rechtP{z-index:1010}#rechtC h2{margin:4px 0 8px}#rechtC h3{font-size:16px;margin:14px 0 4px}#rechtC p,#rechtC li{font-size:15px;line-height:1.45}#rechtC ul{padding-left:20px;margin:6px 0}.lnk{background:none;border:0;padding:0;font:inherit;color:#7a3b12;text-decoration:underline;cursor:pointer}.teilBtn{border-color:#5a8a3a;background:#eef6e4}.erzBtn.teilBtn i{flex:none;width:40px;text-align:center}.erzBtn.teilBtn span{flex:1;min-width:0}.stage .btns{display:flex;flex:none;gap:6px;flex-wrap:nowrap}.stage .btns .go{white-space:nowrap;padding:0 12px}h3 .hn{font-size:14px;font-weight:600;color:#7a6a55;margin-left:8px}details{margin:4px 0 8px}details>summary{cursor:pointer;font-weight:700;color:#7a3b12;padding:6px 2px}details.gesch{background:#fff;border-radius:12px;padding:2px 12px;margin:6px 0}details.gesch p{margin:4px 0 10px}.ruf{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #e6d6b8;border-radius:14px;padding:8px 12px;margin:8px 0}.ruf span{display:block;font-size:14px;color:#5a4a3a}.bar{height:8px;background:#efe3cc;border-radius:4px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:#c8642a}.money{text-align:center;flex:none}.money b{display:block;font:800 26px Grandstander,sans-serif;color:#a8741a}.money span{font-size:13px}.dem,.stage span.dem{display:inline;font-weight:800;font-size:12px;border-radius:8px;padding:0 6px;color:#fff}.dem.up{background:#3f7a2a}.dem.dn{background:#9a8a70}.stage.locked{opacity:.6}
 .row.bad{background:#fde6e0}.row.prot{background:#e8eefb}
 .row span{display:block;font-size:15px;color:#5a4a3a}
 .verdict{font-weight:800;color:#3f7a2a}.row.bad .verdict{color:#b0301c}.row.prot .verdict{color:#2a4f9a}
@@ -194,7 +196,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
-<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Pilzkorb%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
+<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Pilzkorb%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm docBtn" type="button" data-recht="imp" style="margin-left:8px">§ Impressum und Datenschutz</button><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
@@ -223,6 +225,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div class="panel" id="celeP"><div class="card" id="celeC"></div></div>
 <div class="panel" id="pickP"><div class="card" id="pickC"></div></div>
 <div class="panel" id="hutP"><div class="card" id="hutC"></div></div>
+<div class="panel" id="rechtP"><div class="card" id="rechtC" role="dialog" aria-label="Impressum und Datenschutz"></div></div>
 <div class="panel" id="teilP"><div class="card" id="teilC" role="dialog" aria-label="Dein Wissen teilen"></div></div>
 </div>
 
@@ -2172,7 +2175,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21r';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21s';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3286,21 +3289,24 @@ const TEIL_TH=['Bienen und Honig','Holz und Handwerk','Pilze','Kräuter und Frü
 const TK='pilzkorb-teilen';
 let tl={rec:null,blob:null,chunks:[],t0:0,tm:null,stream:null};
 const tlDraft=()=>{try{return JSON.parse(localStorage.getItem(TK)||'{}')}catch(e){return{}}};
-const tlSave=()=>{const d={};['T','X','V','G','N'].forEach(k=>{const el=$('tl'+k);if(el)d[k]=el.value});try{localStorage.setItem(TK,JSON.stringify(d))}catch(e){}};
+const tlSave=()=>{const d={};['T','X','V','G','N'].forEach(k=>{const el=$('tl'+k);if(el)d[k]=el.value});['Nm','Or'].forEach(k=>{const el=$('tl'+k);if(el)d[k]=el.checked});try{localStorage.setItem(TK,JSON.stringify(d))}catch(e){}};
 const tlEsc=t=>String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const tlRecHtml=()=>{if(tl.rec)return `<button class="go bad" type="button" data-tl="stop">⏹ Aufnahme beenden</button> <span id="tlTime">0:00</span>`;
   if(tl.blob)return `<audio controls src="${URL.createObjectURL(tl.blob)}"></audio><button class="go alt" type="button" data-tl="del">Aufnahme löschen</button>`;
   return `<button class="go alt" type="button" data-tl="rec">🎙️ Aufnahme starten</button>`};
 const teilOpen=()=>{const d=tlDraft();spkStop();
   $('teilC').innerHTML=`<h2>✍️ Dein Wissen teilen</h2>
-<p>Viel altes Wissen geht verloren, weil es niemand aufschreibt. Hast du etwas von deinen Eltern oder Großeltern gelernt? Kennst du dich mit Bienen, Holz, Pilzen, Kräutern, Vorräten oder einem alten Handwerk aus? Erzähl es uns! Gutes Wissen bauen wir mit deinem Namen in ein neues Update ein.</p>
+<p>Viel altes Wissen geht verloren, weil es niemand aufschreibt. Hast du etwas von deinen Eltern oder Großeltern gelernt? Kennst du dich mit Bienen, Holz, Pilzen, Kräutern, Vorräten oder einem alten Handwerk aus? Erzähl es uns! Gutes Wissen bauen wir in ein neues Update ein. Oma oder Opa erzählen es dann im Spiel weiter.</p>
 <label class="tl">Thema<select id="tlT">${TEIL_TH.map(t=>`<option${d.T===t?' selected':''}>${t}</option>`).join('')}</select></label>
 <label class="tl">Was weißt du oder was hast du erlebt?<textarea id="tlX" rows="5" placeholder="Tipp: Mit dem Mikrofon auf der Handy-Tastatur kannst du auch einfach sprechen, das Handy schreibt mit.">${tlEsc(d.X)}</textarea></label>
 <div class="tl"><b>Oder erzähl es als Sprachaufnahme</b><div id="tlRec" class="tlRec">${tlRecHtml()}</div></div>
 <label class="tl">Von wem hast du das gelernt?<input id="tlV" value="${tlEsc(d.V)}" placeholder="zum Beispiel: von meinem Vater, um 1965"></label>
 <label class="tl">Gegend<input id="tlG" value="${tlEsc(d.G)}" placeholder="zum Beispiel: Erzgebirge"></label>
-<label class="tl">Dein Name (freiwillig)<input id="tlN" value="${tlEsc(d.N)}" placeholder="So erscheint es im Spiel"></label>
-<label class="tlChk"><input type="checkbox" id="tlOk"> Ich bin einverstanden, dass mein Text, meine Aufnahme und mein Name (falls angegeben) im Spiel verwendet werden.</label>
+<label class="tl">Dein Name (freiwillig)<input id="tlN" value="${tlEsc(d.N)}" placeholder="zum Beispiel: Heinz, Imker"></label>
+<label class="tlChk"><input type="checkbox" id="tlOk"> <span><b>Ja, das ist nötig:</b> Mein Wissen darf geprüft, in eigenen Worten bearbeitet und <b>dauerhaft</b> und kostenlos im Spiel und in Büchern zum Spiel verwendet werden.</span></label>
+<label class="tlChk"><input type="checkbox" id="tlNm"${d.Nm?' checked':''}> <span><b>Freiwillig:</b> Mein Name darf dabei genannt werden.</span></label>
+<label class="tlChk"><input type="checkbox" id="tlOr"${d.Or?' checked':''}> <span><b>Freiwillig:</b> Meine Sprachaufnahme darf im Original im Spiel abgespielt werden.</span></label>
+<p class="hint">Jede Einsendung bekommt eine Nummer. Mit ihr kannst du deinen Namen und deine Original-Aufnahme jederzeit wieder entfernen lassen. Das Wissen selbst bleibt im Spiel. <b>Bist du unter 16?</b> Dann frag bitte vorher deine Eltern. <button class="lnk" type="button" data-recht="ds">Mehr dazu im Datenschutz</button></p>
 ${TEIL_AN?`<p class="hint">Beim Senden öffnet sich das Teilen-Menü deines Handys. Bitte schicke es an: <b>${TEIL_AN}</b></p>`:'<p class="hint">Beim Senden öffnet sich das Teilen-Menü deines Handys, zum Beispiel E-Mail oder WhatsApp.</p>'}
 <p id="tlMsg" class="wqr" hidden></p>
 <div class="acts"><button class="go alt" type="button" data-tl="close">Schließen</button><button class="go" type="button" data-tl="send">Senden</button></div>`;
@@ -3315,10 +3321,10 @@ const tlRecStart=async()=>{
   tl.rec.start();tl.t0=Date.now();tlRecUpd();
   tl.tm=setInterval(()=>{const s=Math.floor((Date.now()-tl.t0)/1000),el=$('tlTime');if(el)el.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} von 10:00`;if(s>=600&&tl.rec)tl.rec.stop()},500)};
 const tlText=()=>{const v=k=>($('tl'+k).value||'').trim();
-  return `Wissen für das Waldspiel\n\nThema: ${v('T')}\nGelernt von: ${v('V')||'-'}\nGegend: ${v('G')||'-'}\nName: ${v('N')||'(ohne Namen)'}\nEinverstanden mit der Verwendung im Spiel: ja\n${tl.blob?'Sprachaufnahme: liegt bei\n':''}\n${v('X')}`};
+  return `Wissen für das Waldspiel\n\nThema: ${v('T')}\nGelernt von: ${v('V')||'-'}\nGegend: ${v('G')||'-'}\nName: ${v('N')||'(ohne Namen)'}\nWissen dauerhaft im Spiel und in Büchern zum Spiel verwenden: ja\nName im Spiel nennen: ${$('tlNm').checked&&v('N')?'ja':'nein'}\n${tl.blob?`Aufnahme im Original abspielen: ${$('tlOr').checked?'ja':'nein (bitte nach dem Prüfen löschen)'}\n`:''}${tl.blob?'Sprachaufnahme: liegt bei\n':''}\n${v('X')}`};
 const tlSend=async()=>{tlSave();
   if(!$('tlX').value.trim()&&!tl.blob){tlMsg('Schreib bitte etwas auf oder mach eine Sprachaufnahme.');return}
-  if(!$('tlOk').checked){tlMsg('Bitte setz noch das Häkchen beim Einverständnis.');return}
+  if(!$('tlOk').checked){tlMsg('Bitte setz noch das erste Häkchen. Ohne es dürfen wir dein Wissen nicht verwenden.');return}
   const text=tlText(),title='Wissen für das Waldspiel: '+$('tlT').value;
   const ext=tl.blob?(/mp4|aac|m4a/.test(tl.blob.type)?'m4a':/ogg/.test(tl.blob.type)?'ogg':'webm'):'',file=tl.blob?new File([tl.blob],'wissen-aufnahme.'+ext,{type:tl.blob.type}):null;
   const done=()=>{tlMsg('<b>Danke!</b> Dein Wissen ist unterwegs. Gute Einsendungen kommen mit einem der nächsten Updates ins Spiel.');try{localStorage.removeItem(TK)}catch(e){}tl.blob=null;st.know+=3;save();hud()};
@@ -3337,6 +3343,41 @@ $('teilC').addEventListener('click',e=>{const b=e.target.closest('[data-tl]');if
   if(a==='stop'){if(tl.rec)tl.rec.stop();return}
   if(a==='del'){tl.blob=null;tlRecUpd();return}
   if(a==='send')tlSend()});
+// ===== Impressum und Datenschutz =====
+// Hier die Angaben eintragen. Leere Angaben erscheinen als „wird noch ergänzt“.
+const IMP={
+ name:'',            // Vor- und Nachname
+ adr:'',             // Straße, Hausnummer, PLZ und Ort (mit <br> trennen)
+ mail:TEIL_AN,       // E-Mail-Adresse
+ host:'GitHub Pages (GitHub Inc., USA). Ein Umzug zu einem Anbieter in Deutschland ist geplant.', // Wo das Spiel liegt
+ mailhost:'',        // E-Mail-Anbieter, z. B. „Posteo (Berlin)“
+ stand:'Dezember 2026'};
+const impV=(v,t)=>v||`<i style="opacity:.7">[${t||'wird noch ergänzt'}]</i>`;
+const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
+<p>${impV(IMP.name,'Name wird noch ergänzt')}<br>${impV(IMP.adr,'Anschrift wird noch ergänzt')}<br>E-Mail: ${impV(IMP.mail)}</p>
+<p>Verantwortlich für den Inhalt ist die oben genannte Person.</p>
+<p><b>Wichtiger Hinweis:</b> Dies ist ein Spiel. Die Merkmale der Pilze und Pflanzen sind vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen. Für Schäden durch Verzehr übernehmen wir keine Haftung.</p>
+<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org (Creative-Commons-Lizenzen, die Namen der Aufnehmenden stehen im Fundbuch bei den Vögeln).</p>`;
+const ds=`<h2 id="rDs">Datenschutz</h2>
+<p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung, keine Werbung, keine Zählprogramme und keine Cookies.</p>
+<h3>Wer ist verantwortlich?</h3><p>Die Person, die im Impressum genannt ist. Fragen zum Datenschutz an: ${impV(IMP.mail)}</p>
+<h3>Was auf deinem Gerät bleibt</h3><p>Dein Spielstand, deine Schriftgröße und der Entwurf einer Einsendung werden nur im Speicher deines Browsers auf deinem Gerät abgelegt. Wir sehen davon nichts. Du kannst alles löschen, indem du die Website-Daten im Browser löschst. Vorher kannst du deinen Spielstand im Fundbuch sichern.</p>
+<h3>Wenn du das Spiel aufrufst</h3><p>Das Spiel liegt bei: ${impV(IMP.host)} Wie bei jeder Website erhält der Anbieter dabei technisch nötige Angaben, zum Beispiel deine IP-Adresse, die Uhrzeit und die abgerufene Datei. Das ist nötig, damit das Spiel zu dir kommt und sicher läuft (Art. 6 Abs. 1 lit. f DSGVO). Schrift, Bilder und Töne kommen vom selben Ort, es gibt keine Verbindung zu anderen Anbietern. Nur wenn du selbst einen Link antippst, zum Beispiel zu xeno-canto.org, verlässt du das Spiel.</p>
+<h3>Mikrofon</h3><p>Das Mikrofon wird nur benutzt, wenn du bei „Dein Wissen teilen“ auf „Aufnahme starten“ tippst. Die Aufnahme bleibt auf deinem Gerät, bis du sie selbst verschickst.</p>
+<h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO).</p>
+<ul><li><b>Das Wissen selbst</b> übernehmen wir in eigenen Worten dauerhaft ins Spiel. Es enthält dann keine Angaben mehr über dich.</li>
+<li><b>Deinen Namen</b> nennen wir nur, wenn du das angekreuzt hast.</li>
+<li><b>Deine Sprachaufnahme</b> spielen wir nur im Original ab, wenn du das angekreuzt hast. Sonst löschen wir sie nach dem Prüfen, spätestens nach 6 Monaten.</li>
+<li><b>Jede Einsendung bekommt eine Nummer</b>, zum Beispiel W0012. Dazu führen wir eine Liste mit Nummer, Name, E-Mail-Adresse und Datum. Sie liegt nicht im Internet und dient nur dazu, dass du deine Einsendung später wiederfindest.</li></ul>
+<p><b>Widerruf:</b> Du kannst deine Einwilligung für Namen und Original-Aufnahme jederzeit zurücknehmen. Schreib uns dazu mit deiner Nummer. Mit dem nächsten Update sind Name und Aufnahme aus dem Spiel entfernt. Das Wissen in eigenen Worten bleibt im Spiel.</p>
+<p><b>Unter 16 Jahren</b> brauchst du für eine Einsendung die Erlaubnis deiner Eltern.</p>
+<h3>Deine Rechte</h3><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung deiner Daten, auf Widerspruch und auf Übertragung deiner Daten. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel in deinem Bundesland.</p>
+<p style="opacity:.7">Stand: ${IMP.stand}</p>`;
+ return `${w==='ds'?ds+imp:imp+ds}<div class="acts"><button class="go" type="button" data-recht="zu">Schließen</button></div>`};
+const rechtOpen=w=>{spkStop&&spkStop();$('rechtC').innerHTML=rechtHtml(w);$('rechtP').style.display='grid';$('rechtC').scrollTop=0};
+const rechtClose=()=>{$('rechtP').style.display='none'};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-recht]');if(!b)return;const w=b.dataset.recht;if(w==='zu')rechtClose();else rechtOpen(w)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('rechtP').style.display==='grid'){e.stopImmediatePropagation();rechtClose()}},true);
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
@@ -3366,6 +3407,13 @@ addEventListener('keydown',e=>{if(e.key!=='Escape')return;
 
 let rsT=0;const ro=new ResizeObserver(()=>{clearTimeout(rsT);rsT=setTimeout(()=>{if(!st)return;drawMap();if(cur>=0)drawSpots()},60)});
 
+// ===== Umzug: Spielstand von der alten Adresse übernehmen =====
+// Die Umzugs-Seite an der alten Adresse schickt den Spielstand als #umzug=… mit.
+try{const m=location.hash.match(/^#umzug=(.+)$/);if(m){
+  const d=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));history.replaceState(null,'',location.pathname+location.search);
+  const alt=localStorage.getItem('pilzkorb-wald');let ok=!alt;
+  if(!ok&&d.wald){try{ok=(JSON.parse(d.wald).score||0)>(JSON.parse(alt).score||0)&&confirm('Du hast hier schon einen Spielstand. Soll der Spielstand von der alten Adresse übernommen werden? Er hat mehr Punkte.')}catch(e){}}
+  if(ok&&d.wald){localStorage.setItem('pilzkorb-wald',d.wald);if(d.schrift)localStorage.setItem('pilzkorb-schrift',d.schrift);if(d.teilen)localStorage.setItem('pilzkorb-teilen',d.teilen)}}}catch(e){}
 const boot=d=>{st=d&&d.v===3&&d.map?d:null;
   if(!st){try{const o=JSON.parse(localStorage.getItem('pilzkorb-wald'));
     if(o&&o.v===3&&o.map)st=o;else if(o){st=Object.assign(fresh(),{lvl:o.lvl||0,score:o.score||0,book:o.book||{},species:o.species||{},know:o.know||0,stage:o.stage||0,basket:o.basket||[]});genMap()}}catch(e){}}
