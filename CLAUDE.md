@@ -13,6 +13,8 @@
 ## Bilder von ChatGPT
 - Immer schon den Prompt für die NÄCHSTE Bildserie mitliefern, bevor der Nutzer das Ergebnis der letzten Serie schickt.
 - Jeder Prompt endet mit „Nenne die ZIP-Datei genau: SerieNN_Pilzkorb.zip“ (die ersten 8 Buchstaben müssen die Serie eindeutig zeigen).
+- Ein Prompt wird NIE nachträglich geändert, sobald er beim Nutzer ist (er ist dann schon bei ChatGPT in Arbeit).
+- Vor jedem neuen Prompt `quellen/prompts/UEBERSICHT.md` lesen: keine Art doppelt (auch andere Namen derselben Art prüfen). Danach die Übersicht aktualisieren.
 - Prompts IMMER als Datei liefern (Fenster mit Download-Symbol): als `quellen/prompts/SerieNN_Prompt.txt` speichern und mit SendUserFile (display: attach) schicken, nicht nur als Text im Chat.
 
 ## Inhaltliche Festlegungen
