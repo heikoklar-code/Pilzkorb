@@ -2118,11 +2118,11 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21c';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21d';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});setTimeout(verCheck,1500);setTimeout(()=>saveInfo(),0);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});setTimeout(verCheck,1500);setTimeout(()=>saveInfo(),0);if(!OWN&&window.top!==window){$('expBtn').hidden=true;$('impBtn').hidden=true}
 if(APP)$('startTxt').textContent='Willkommen zurück im Wald!';
 else if(fsOk)$('startTxt').innerHTML='Tipp auf Spielen. Das Spiel startet im Vollbild und im Querformat.';
 else{$('startTxt').innerHTML='Hier ist Vollbild leider gesperrt. Du kannst trotzdem spielen, oder den Pilzkorb im Handy-Browser öffnen.';
@@ -2146,7 +2146,7 @@ $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
 const saveInfo=()=>{let t=0;try{t=+localStorage.getItem(LEX)||0}catch(e){}const d=t?Math.floor((Date.now()-t)/864e5):-1;
-  $('saveInfo').textContent=st&&st.score>0?(d<0?'Tipp: Sichere deinen Spielstand ab und zu im Fundbuch.':d===0?'Spielstand heute gesichert.':`Spielstand zuletzt vor ${d} ${d===1?'Tag':'Tagen'} gesichert.`+(d>=7?' Zeit für eine neue Sicherung im Fundbuch!':'')):''};
+  $('saveInfo').textContent=st&&st.score>0&&!$('expBtn').hidden?(d<0?'Tipp: Sichere deinen Spielstand ab und zu im Fundbuch.':d===0?'Spielstand heute gesichert.':`Spielstand zuletzt vor ${d} ${d===1?'Tag':'Tagen'} gesichert.`+(d>=7?' Zeit für eine neue Sicherung im Fundbuch!':'')):''};
 $('expBtn').addEventListener('click',()=>{save();const d=new Date(),n=`pilzkorb-spielstand-${d.toISOString().slice(0,10)}.json`,
   blob=new Blob([JSON.stringify({spiel:'Pilzkorb',datum:d.toISOString(),st})],{type:'application/json'}),a=document.createElement('a');
   a.href=URL.createObjectURL(blob);a.download=n;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
