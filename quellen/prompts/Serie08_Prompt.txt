@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+1. knolle_weiss.png: Weißer Knollenblätterpilz, ganzer Pilz, rein weiß, mit Ring am Stiel und deutlicher Knolle in einer häutigen Scheide am Stielende, weiße Lamellen gut sichtbar
+2. kartoffelbovist.png: Dickschaliger Kartoffelbovist, zwei Stück, ockergelb mit rissig-schuppiger Haut, einer aufgeschnitten mit schwarz-violettem Inneren
+3. lacktrichterling.png: Violetter Lacktrichterling, kleine Gruppe, ganz amethyst-violett
+4. grauwulst.png: Grauer Wulstling, ganzer Pilz, graubrauner Hut mit grauen Hautfetzen, Ring am Stiel mit feinen Rillen
+5. koralle.png: Goldgelbe Koralle (Ziegenbart), dicht verzweigt wie eine Koralle, gelb-orange
+6. mehlraesling.png: Mehlräsling, ganzer Pilz, grauweiß, mit herablaufenden, leicht rosa Lamellen
+7. pirol.png: Pirol-Männchen auf einem Ast, leuchtend gelb mit schwarzen Flügeln
+8. kernbeisser.png: Kernbeißer auf einem Ast, kräftiger, sehr dicker Kegelschnabel, braun-orange
+9. ziegenmelker.png: Ziegenmelker auf einem liegenden Ast, rindenartig grau-braun getarnt, große dunkle Augen
+10. aurorafalter.png: Aurorafalter-Männchen mit geöffneten Flügeln von oben, weiß mit leuchtend orangen Flügelspitzen
+11. engerling.png: Engerling (Larve des Maikäfers), weiß und C-förmig gekrümmt, mit braunem Kopf und sechs Beinchen, auf etwas Erde
+12. stinkwanze.png: Grüne Stinkwanze von oben, hellgrün und schildförmig
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie08_Pilzkorb.zip

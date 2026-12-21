@@ -684,7 +684,7 @@ const genMap=()=>{
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht&&!(SURP[k].ws&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht&&!(SURP[k].ws&&se===1)&&(!SURP[k].rar||R()<SURP[k].rar);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
@@ -2068,7 +2068,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     $('bookGrid').innerHTML=erzBookHtml()+GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir die Beraterin ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
   if(tab==='I'){const ks=Object.keys(KT),K=st.kt||{},f=ks.filter(k=>K[k]).length;
     $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist. Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.`;
-    $('bookGrid').innerHTML=[['i','Insekten'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k])+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt unter morschem Holz'}</i></div>`}).join('')).join('');return}
+    $('bookGrid').innerHTML=[['i','Insekten und Spinnen'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k])+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt unter morschem Holz'}</i></div>`}).join('')).join('');return}
   if(tab==='W'){const ks=Object.keys(FISCH),F=st.fische||{},f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
     $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+wList(WIS[k])+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
@@ -2138,7 +2138,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21g';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21h';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2492,6 +2492,81 @@ VQ.push(
  {id:'graber',a:'maulwurf',b:'waldspitzmaus',q:'Maulwurf und Spitzmaus fressen beide Insekten und Würmer. Woran erkennst du den Maulwurf?',
   o:['Der Maulwurf hat große Schaufelhände zum Graben und lebt fast nur unter der Erde.','Der Maulwurf hat einen langen buschigen Schwanz.','Der Maulwurf klettert auf Bäume.'],
   x:'Die breiten <b>Grabhände</b> verraten den Maulwurf. Die <b>Waldspitzmaus</b> ist winzig und flitzt durch das Laub. Beide sind keine Mäuse, sondern mit dem Igel verwandt.'});
+// ===== Runde 10: Bildserie 6 – Wolf, Greifvögel, Bachvögel, Unke, Eidechse, Falter und Kreuzspinne =====
+['wolf','waschbaer','maeusebussard','rotmilan','wasseramsel','waldschnepfe','schwarzstorch','kreuzspinne','waldeidechse','gelbbauchunke','admiral','schillerfalter'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SURP,{
+ wolf:{n:'Wolf',rar:.25,t:'In der Ferne trabt ein <b>Wolf</b> über den Waldweg. Er hat dich längst bemerkt und verschwindet ruhig zwischen den Bäumen. +3.',p:3},
+ waschbaer:{n:'Waschbär',t:'Ein <b>Waschbär</b> mit schwarzer Gesichtsmaske tastet mit seinen Händen am Bachufer nach Futter.'},
+ maeusebussard:{n:'Mäusebussard',t:'Ein <b>Mäusebussard</b> kreist über der Lichtung und ruft laut „hiääh“.'},
+ rotmilan:{n:'Rotmilan',t:'Ein <b>Rotmilan</b> segelt mit seinem tief gegabelten, rostroten Schwanz über den Waldrand. +2.',p:2},
+ wasseramsel:{n:'Wasseramsel',t:'Eine <b>Wasseramsel</b> mit weißem Latz knickst auf einem Stein im Bach und taucht plötzlich unter. +2.',p:2},
+ waldschnepfe:{n:'Waldschnepfe',t:'Fast unter deinen Füßen fliegt eine <b>Waldschnepfe</b> auf. Im Laub war sie unsichtbar. +2.',p:2},
+ schwarzstorch:{n:'Schwarzstorch',ws:1,rar:.4,t:'Am Bach steht ein <b>Schwarzstorch</b>. Er ist sehr scheu und selten. Ganz leise sein! +3.',p:3},
+ waldeidechse:{n:'Waldeidechse',ws:1,t:'Eine <b>Waldeidechse</b> wärmt sich auf einem Baumstumpf in der Sonne.'},
+ gelbbauchunke:{n:'Gelbbauchunke',ws:1,t:'In einer Pfütze auf dem Waldweg sitzt eine kleine <b>Gelbbauchunke</b>. Sie ist streng geschützt. +2.',p:2}});
+Object.assign(PREF2,{wolf:['lichtung','fichten','kiefer'],waschbaer:['bach','totholz','altebuche'],maeusebussard:['lichtung','birken'],rotmilan:['lichtung','birken'],wasseramsel:['bach'],waldschnepfe:['farn','birken','fichten'],schwarzstorch:['bach'],waldeidechse:['stumpf','moosfels','kiefer'],gelbbauchunke:['bach','lichtung']});
+Object.assign(KT,{
+ admiral:{n:'Admiral',g:'i',s:[2,3,0],t:'Ein schwarzer <b>Admiral</b> mit roter Binde saugt an einer überreifen Brombeere.'},
+ schillerfalter:{n:'Großer Schillerfalter',g:'i',s:[3],prot:1,t:'Auf dem feuchten Waldweg sitzt ein <b>Großer Schillerfalter</b>. Dreht er sich, leuchten seine Flügel plötzlich blau-violett.'},
+ kreuzspinne:{n:'Kreuzspinne',g:'i',s:[3,0],t:'Zwischen zwei Zweigen hängt ein großes Radnetz voller Tautropfen. In der Mitte wartet eine <b>Kreuzspinne</b>.'}});
+NACHT.waschbaer=[0,2,3];NACHT.waldschnepfe=[0,2,3];
+Object.assign(WIS,{
+ wolf:['Er sieht aus wie ein großer, grauer Schäferhund mit hellen Wangen.','Wölfe leben in Familien: Eltern und ihre Jungen der letzten zwei Jahre.','Seit dem Jahr 2000 lebt er wieder in Deutschland.'],
+ waschbaer:['Er hat eine schwarze Gesichtsmaske und einen geringelten Schwanz.','Mit seinen geschickten Händen tastet er im Wasser nach Futter. Darum heißt er Waschbär.','Er stammt aus Nordamerika und wurde bei uns ausgesetzt.'],
+ maeusebussard:['Er ist unser häufigster Greifvogel.','Oft sitzt er still auf einem Pfahl am Waldrand und wartet auf Mäuse.','Er ruft laut „hiääh“, fast wie eine Katze.'],
+ rotmilan:['Sein Schwanz ist rostrot und tief gegabelt.','Er segelt lange, fast ohne mit den Flügeln zu schlagen.','Mehr als die Hälfte aller Rotmilane der Welt brütet in Deutschland.'],
+ wasseramsel:['Sie hat einen weißen Latz und einen braunen Bauch.','Sie läuft unter Wasser am Grund des Baches entlang.','Sie frisst Larven von Insekten, die im Bach leben.'],
+ waldschnepfe:['Ihr braunes Gefieder sieht aus wie trockenes Laub.','Mit ihrem langen Schnabel stochert sie nach Regenwürmern.','Ihre Augen sitzen so weit hinten, dass sie fast rundum sehen kann.'],
+ schwarzstorch:['Er ist schwarz glänzend, mit weißem Bauch, rotem Schnabel und roten Beinen.','Anders als der Weißstorch lebt er versteckt im Wald.','Im Winter fliegt er nach Afrika.'],
+ waldeidechse:['Sie ist unsere häufigste Eidechse und braun mit dunklem Seitenband.','Bei Gefahr kann sie ihren Schwanz abwerfen. Er wächst wieder nach, aber kürzer.','Sie legt keine Eier, sondern bringt lebende Junge zur Welt.'],
+ gelbbauchunke:['Oben ist sie grau und warzig, unten leuchtend gelb mit schwarzen Flecken.','Ihre Pupillen sind herzförmig.','Sie lebt in kleinen Pfützen, zum Beispiel in Fahrspuren auf Waldwegen.'],
+ admiral:['Er ist schwarz mit einer roten Binde und weißen Flecken.','Er fliegt im Frühling aus Südeuropa über die Alpen zu uns.','Im Herbst trinkt er gern an Fallobst und überreifen Beeren.'],
+ schillerfalter:['Nur die Männchen schillern blau, und nur, wenn das Licht von der Seite kommt.','Er sitzt gern auf feuchten Wegen und saugt dort Salze.','Seine Raupen fressen an Weiden.'],
+ kreuzspinne:['Auf ihrem Hinterleib hat sie ein weißes Kreuz.','Sie baut ein rundes Radnetz und wartet in der Mitte oder in einem Versteck.','Spinnen haben acht Beine und sind keine Insekten.']});
+Object.assign(WX,{
+ wolf:['Ein Wolf läuft in einer Nacht oft 30 Kilometer und mehr.','Canis lupus','Begegnest du einem Wolf: stehen bleiben, ruhig zurückgehen, nicht wegrennen. Wölfe meiden Menschen.'],
+ waschbaer:['Er frisst Vogeleier, Frösche und Muscheln und schadet darum seltenen Tieren.','Procyon lotor','Er hält eine Winterruhe. Er schläft viel, wacht aber an warmen Tagen auf.'],
+ maeusebussard:['Jeder Mäusebussard ist etwas anders gefärbt, von fast weiß bis dunkelbraun.','Buteo buteo','Er frisst im Jahr Tausende Mäuse und ist darum ein guter Freund der Bauern.'],
+ rotmilan:['Er baut sein Nest gern mit Lumpen, Plastik und Papier aus.','Milvus milvus','Deutschland trägt eine besondere Verantwortung für ihn, weil so viele hier brüten.'],
+ wasseramsel:['Sie ist mit der Amsel gar nicht verwandt. Sie ist unser einziger Singvogel, der tauchen kann.','Cinclus cinclus','Sie braucht sauberes, schnell fließendes Wasser. Wo sie lebt, ist der Bach gesund.'],
+ waldschnepfe:['Im Frühling fliegt das Männchen in der Dämmerung über die Baumwipfel und ruft dabei „quorr quorr pssiwitt“. Das heißt Schnepfenstrich.','Scolopax rusticola','Ihre Schnabelspitze ist biegsam. Damit kann sie im Boden einen Wurm packen, ohne den Schnabel ganz zu öffnen.'],
+ schwarzstorch:['Er braucht alte, ruhige Wälder mit Bächen. Dort fängt er Fische und Frösche.','Ciconia nigra','Er war fast verschwunden. Heute brüten wieder etwa 800 Paare in Deutschland.'],
+ waldeidechse:['Weil ihre Jungen im Bauch der Mutter reifen, lebt sie sogar im hohen Norden und in den Bergen.','Zootoca vivipara','Ihr wissenschaftlicher Name bedeutet „lebend gebärend“.'],
+ gelbbauchunke:['Bei Gefahr biegt sie sich nach hinten und zeigt ihren gelben Bauch. Das heißt: Achtung, giftig!','Bombina variegata','Sie braucht frische Pfützen ohne Fische. Durch geteerte Waldwege ist sie selten geworden.'],
+ admiral:['Früher flogen alle Admirale im Herbst zurück in den Süden. Heute überwintern manche schon bei uns.','Vanessa atalanta','Seine Raupen leben an Brennnesseln, in einem zusammengesponnenen Blatt.'],
+ schillerfalter:['Das Blau ist keine Farbe. Winzige Schuppen werfen das Licht so zurück, dass es blau leuchtet.','Apatura iris','Er mag stinkende Dinge: Kot und Aas lockt ihn stärker an als Blüten.'],
+ kreuzspinne:['Ihr Netz baut sie oft jeden Tag neu und frisst das alte auf.','Araneus diadematus','Spinnenseide ist reißfester als ein gleich dicker Stahlfaden.']});
+VQ.push(
+ {id:'wolf',a:'wolf',b:'fuchs',q:'Woran unterscheidest du Wolf und Fuchs?',
+  o:['Der Wolf ist viel größer, grau und hat lange Beine. Der Fuchs ist rot und hat einen langen, buschigen Schwanz mit weißer Spitze.','Der Fuchs ist größer als der Wolf.','Der Wolf hat eine weiße Schwanzspitze.'],
+  x:'Ein <b>Wolf</b> ist so groß wie ein Schäferhund. Ein <b>Fuchs</b> ist nur so groß wie eine Katze mit langen Beinen.'},
+ {id:'maske',a:'waschbaer',b:'dachs',q:'Waschbär und Dachs haben beide ein Gesicht mit Streifen. Woran erkennst du den Waschbären?',
+  o:['Der Waschbär hat eine schwarze Maske um die Augen und einen geringelten Schwanz. Der Dachs hat schwarz-weiße Streifen der Länge nach.','Der Waschbär ist schwarz-weiß gestreift wie ein Zebra.','Der Dachs hat einen geringelten Schwanz.'],
+  x:'<b>Maske und Ringelschwanz</b>: Waschbär. <b>Längsstreifen am Kopf</b> und kurzer Schwanz: Dachs. Der Dachs lebt hier schon immer, der Waschbär kam aus Amerika.'},
+ {id:'bussard',a:'maeusebussard',b:'habicht',q:'Woran unterscheidest du Mäusebussard und Habicht?',
+  o:['Der Bussard hat einen kurzen, breiten Schwanz und dunkle Augen. Der Habicht hat einen langen Schwanz und orange-gelbe Augen.','Der Habicht ist rot.','Der Bussard hat einen gegabelten Schwanz.'],
+  x:'Der <b>Bussard</b> kreist gern hoch über offenem Land und wartet auf Mäuse. Der <b>Habicht</b> jagt im schnellen Flug zwischen den Bäumen.'},
+ {id:'milan',a:'rotmilan',b:'maeusebussard',q:'Woran erkennst du den Rotmilan am Himmel?',
+  o:['An seinem tief gegabelten, rostroten Schwanz.','An seinem ganz runden Schwanz.','Er hat gar keinen Schwanz.'],
+  x:'Der <b>Gabelschwanz</b> verrät den Rotmilan sofort. Der <b>Mäusebussard</b> hat einen kurzen, runden Schwanz wie einen Fächer.'},
+ {id:'wasseramsel',a:'wasseramsel',b:'amsel',q:'Ist die Wasseramsel eine Amsel, die schwimmt?',
+  o:['Nein. Sie ist gar nicht mit der Amsel verwandt. Sie hat einen weißen Latz und taucht im Bach.','Ja, sie ist eine Amsel, die gern badet.','Ja, das ist das Amselweibchen.'],
+  x:'Die <b>Wasseramsel</b> ist kugelig, hat einen weißen Latz und einen kurzen Schwanz. Die <b>Amsel</b> ist schwarz mit gelbem Schnabel. Das Amselweibchen ist braun, aber ohne weißen Latz.'},
+ {id:'storch',a:'schwarzstorch',b:'graureiher',q:'Woran unterscheidest du Schwarzstorch und Graureiher im Flug?',
+  o:['Der Storch fliegt mit ausgestrecktem Hals. Der Reiher zieht den Hals im Flug zu einem S ein.','Der Reiher fliegt mit ausgestrecktem Hals, der Storch mit eingezogenem.','Beide können nicht fliegen.'],
+  x:'Das ist ein guter Trick für alle Störche und Reiher: <b>Hals lang</b> im Flug ist ein Storch, <b>Hals eingezogen</b> ist ein Reiher.'},
+ {id:'echse',a:'waldeidechse',b:'bergmolch',q:'Waldeidechse und Bergmolch sehen ähnlich aus. Was ist der große Unterschied?',
+  o:['Die Eidechse hat trockene Schuppen und liebt die Sonne. Der Molch hat feuchte, glatte Haut und braucht es nass.','Der Molch hat Schuppen.','Die Eidechse legt ihre Eier ins Wasser.'],
+  x:'Die <b>Eidechse</b> ist ein Reptil wie die Schlangen. Der <b>Molch</b> ist ein Amphibium wie die Frösche. Er beginnt sein Leben als Larve im Wasser.'},
+ {id:'unke',a:'gelbbauchunke',b:'kroete',q:'Woran unterscheidest du Gelbbauchunke und Erdkröte?',
+  o:['Die Unke ist klein und hat einen leuchtend gelben Bauch mit schwarzen Flecken und herzförmige Pupillen. Die Kröte ist größer und hat einen hellen Bauch.','Die Erdkröte hat einen gelben Bauch.','Die Unke ist größer als die Kröte.'],
+  x:'Die <b>Gelbbauchunke</b> ist nur etwa 5 Zentimeter lang. Die <b>Erdkröte</b> wird doppelt so groß und hat waagerechte Pupillen mit kupferroten Augen.'},
+ {id:'admiral',a:'admiral',b:'tagpfauenauge',q:'Woran unterscheidest du Admiral und Tagpfauenauge?',
+  o:['Der Admiral ist schwarz mit roter Binde und weißen Flecken. Das Tagpfauenauge ist rotbraun mit vier großen Augen.','Der Admiral hat vier große Augen.','Das Tagpfauenauge ist schwarz-weiß gestreift.'],
+  x:'Beide Raupen fressen Brennnesseln. Der <b>Admiral</b> kommt aber jedes Frühjahr aus dem Süden zu uns geflogen. Das <b>Tagpfauenauge</b> überwintert hier.'},
+ {id:'spinne',a:'kreuzspinne',b:'wolfsspinne',q:'Wie fangen Kreuzspinne und Wolfsspinne ihre Beute?',
+  o:['Die Kreuzspinne baut ein Netz und wartet. Die Wolfsspinne baut kein Netz, sie rennt hinterher und jagt.','Beide bauen große Radnetze.','Die Wolfsspinne fängt Fische.'],
+  x:'Die <b>Kreuzspinne</b> ist eine Fallenstellerin mit Radnetz. Die <b>Wolfsspinne</b> jagt am Boden wie ein Wolf. Das Weibchen trägt seinen Eikokon am Hinterleib mit sich herum.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
