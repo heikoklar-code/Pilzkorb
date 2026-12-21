@@ -31,7 +31,7 @@ ol,ul{margin:0 0 3mm;padding-left:6mm}li{margin:1mm 0}
 table{width:100%;border-collapse:collapse;margin:2mm 0 3mm;font-size:9.8pt;break-inside:auto}
 th{background:var(--orange);color:#fff;font-family:Grandstander,sans-serif;text-align:left;padding:2mm 3mm}
 td{padding:1.3mm 2.6mm;border-bottom:1px solid #e6d8bb;vertical-align:top}
-tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background:#fdf8ee}
+tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}.st td{padding:.55mm 2.4mm}tr:nth-child(even) td{background:#fdf8ee}
 .twin{display:grid;grid-template-columns:1fr 1fr;gap:2mm;margin:1.5mm 0}
 .tw{display:flex;align-items:center;gap:3mm;background:#fff;border:1px solid #e6d8bb;border-radius:3mm;padding:1.2mm 3mm;break-inside:avoid}
 .tw img{width:12.5mm;height:12.5mm;object-fit:contain;flex:none}
@@ -96,7 +96,7 @@ tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background
 <div><b>2</b>Der Bildschirm</div>
 <div><b>3</b>Die Waldkarte</div>
 <div><b>4</b>Suchen an einer Fundstelle</div>
-<div><b>5</b>Die Pilzberatung</div>
+<div><b>5</b>Das Haus im Wald</div>
 <div><b>6</b>Wissen lernen</div>
 <div><b>7</b>Giftige Doppelgänger</div>
 <div><b>8</b>Die Waldküche</div>
@@ -127,9 +127,9 @@ tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background
 <p>Oben links siehst du deine Werte, oben rechts die Knöpfe.</p>
 <div class="hud">
 <b>Punkte</b><span>Deine Gesamtpunkte für Funde, Quizfragen und gekochte Gerichte. Sie sind dein <b>Ruf</b> und bringen dir Titel (Kapitel 9).</span>
-<b>Korb</b><span>So viele Funde trägst du gerade im Korb. Sie werden erst bei der Pilzberatung geprüft.</span>
+<b>Korb</b><span>So viele Funde trägst du gerade im Korb. Sie werden erst zu Hause bei Oma geprüft.</span>
 <b>Pilze hier</b><span>Wie viele Pilze du in diesem Waldstück schon gefunden hast, und wie viele es insgesamt gibt.</span>
-<b>Wissen</b><span>Damit lernst du bei der Pilzberatung neue Wissensstufen.</span>
+<b>Wissen</b><span>Damit lernst du bei Oma neue Wissensstufen.</span>
 <b>Vollbild</b><span>Schaltet das Vollbild ein oder aus.</span>
 <b>Fundbuch</b><span>Dein Nachschlagebuch mit allem, was du entdeckt hast.</span>
 <b>Ton an</b><span>Schaltet Klänge und Vogelstimmen ein oder aus.</span>
@@ -142,7 +142,7 @@ tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background
 <li><b>Verschieben:</b> Wische mit dem Finger über die Karte, um sie zu bewegen.</li>
 <li><b>Fundstellen:</b> Die runden Schilder am Weg sind Orte zum Suchen, zum Beispiel Alte Buche, Bachufer oder Farnfeld. Tippe eine an, dann läuft deine Figur hin.</li>
 <li><b>Noten ♪:</b> Hier singt ein Vogel. Tippe darauf für das Vogel-Quiz.</li>
-<li><b>Pilzberatung:</b> Die Hütte mit dem Schild. Hier bringst du deine Funde hin.</li>
+<li><b>Haus im Wald:</b> Das Häuschen mit dem Schild oben links. Hier wohnt Oma, hier bringst du deine Funde hin.</li>
 <li><b>Pfoten</b> (mit Fernglas): Hier versteckt sich ein Tier.</li>
 </ul>
 <div class="box"><b class="t">Waldstücke und Jahreszeiten:</b> Der Wald hat vier Waldstücke: <b>Buchenwald, Am Bach, Tannenwald</b> und <b>Abendlichtung</b>. Danach beginnt die nächste Jahreszeit: <b>Herbst → Winter → Frühling → Sommer</b>. In jeder Jahreszeit wachsen andere Pilze, Kräuter und Früchte, und auch die Bilder im Wald ändern sich.</div>
@@ -161,10 +161,10 @@ tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background
 <h3>Was du finden kannst</h3>
 <table>
 <tr><th>Fund</th><th>Was passiert</th></tr>
-<tr><td>Pilze</td><td>Kommen in den Korb. Ob sie essbar sind, prüft die Pilzberatung.</td></tr>
+<tr><td>Pilze</td><td>Kommen in den Korb. Ob sie essbar sind, prüft Oma zu Hause.</td></tr>
 <tr><td>Kräuter und Früchte</td><td>Du entscheidest: <b>Pflücken</b> oder <b>stehen lassen</b> (siehe unten). Gepflückte werden zu Vorräten für die Waldküche.</td></tr>
 <tr><td>Fliegenpilz</td><td>Giftig! Er bleibt stehen und wird nur ins Fundbuch eingetragen.</td></tr>
-<tr><td>Trüffel</td><td>Geschützt. Du meldest ihn bei der Pilzberatung und bekommst viel Wissen.</td></tr>
+<tr><td>Trüffel</td><td>Geschützt. Du erzählst Oma davon und bekommst viel Wissen.</td></tr>
 <tr><td>Tiere</td><td>Kommen ins Fundbuch. Triffst du ein Tier öfter, wird es dein Freund (Kapitel 10).</td></tr>
 <tr><td>Blatt oder Zweig</td><td>Startet das Blatt-Quiz (Kapitel 11).</td></tr>
 <tr><td>Goldener Pilz</td><td>Ganz selten: +10 Punkte.</td></tr>
@@ -173,7 +173,7 @@ tr{break-inside:avoid}.rez td{padding:1mm 2.6mm}tr:nth-child(even) td{background
 <div class="box"><b class="t">Pflücken oder stehen lassen?</b> Findest du ein Kraut oder eine Frucht, fragt das Spiel dich. Schau dir das Bild genau an:
 <ul style="margin:1.5mm 0 1mm">
 <li><b>Essbar:</b> Pflücken. Es kommt in den Korb.</li>
-<li><b>Giftiger Doppelgänger erkannt:</b> Stehen lassen bringt <b>+3 Wissen</b>. Pflückst du ihn doch, sortiert die Beraterin ihn aus.</li>
+<li><b>Giftiger Doppelgänger erkannt:</b> Stehen lassen bringt <b>+3 Wissen</b>. Pflückst du ihn doch, sortiert Oma ihn aus.</li>
 <li><b>Geschützt:</b> Immer stehen lassen! Das bringt Punkte und Wissen. Nach 3 geschützten Funden wirst du <b>Naturschützer</b> und bekommst dafür ab dann doppelt so viel Wissen.</li>
 </ul>
 Im Fundbuch zeigt ein Schild, wozu die Pflanze gehört:
@@ -181,40 +181,41 @@ Im Fundbuch zeigt ein Schild, wozu die Pflanze gehört:
 </section>
 
 <section>
-<h2>5 · Die Pilzberatung</h2>
+<h2>5 · Das Haus im Wald</h2>
 <div class="two">
-<div><img class="shot" src="s4.jpg" alt="Pilzberatung"><p class="cap">Die Pilzberatung mit ihren fünf Reitern</p></div>
-<div><p>Geh mit deinem Korb zur <b>Hütte mit dem Schild „Pilzberatung“</b>. Die Beraterin prüft jeden Fund mit der Lupe:</p>
+<div><img class="shot" src="s4.jpg" alt="Haus im Wald"><p class="cap">Das Haus im Wald mit seinen acht Reitern</p></div>
+<div><p>Geh mit deinem Korb nach Hause, ins <b>Haus im Wald</b>. Dort wohnt <b>Oma</b>. Sie kennt sich mit Pilzen aus und prüft jeden Fund mit der Lupe:</p>
 <ul>
 <li><b>Essbar:</b> Punkte und Wissen. Der Pilz kommt in deinen Vorrat für die Küche.</li>
 <li><b>Aussortiert:</b> Ein giftiger Doppelgänger. Du bekommst trotzdem Wissen, weil du ihn gezeigt hast.</li>
 <li><b>Geschützt:</b> Zum Beispiel Trüffel. Dafür gibt es viel Wissen.</li>
 </ul></div>
 </div>
-<p>Oben in der Pilzberatung gibt es <b>fünf Reiter</b>. So findest du schnell, was du suchst:</p>
+<p>Oben im Haus gibt es <b>acht Reiter</b> mit Bildern. Ein <b>roter Punkt</b> am Reiter zeigt: Dort kannst du gerade etwas tun, zum Beispiel eine Stufe lernen, ein Rezept kochen oder eine neue Geschichte hören.</p>
 <table>
 <tr><th>Reiter</th><th>Was du dort machst</th></tr>
-<tr><td><b>Korb</b></td><td>Das Ergebnis der Prüfung, dein Ruf und deine Taler</td></tr>
-<tr><td><b>Wissen</b></td><td><b>Wald-Quiz:</b> 3 Fragen pro Waldstück zu Arten, die du kennst, jede richtige Antwort bringt +2 Wissen. <b>Verwechslungsquiz:</b> zwei ähnliche Tiere vergleichen (siehe unten). Dazu neue Stufen lernen: Pilzkunde, Kräuterwissen und Kochkunst (Kapitel 6)</td></tr>
-<tr><td><b>Küche</b></td><td>Dein Vorrat und alle Rezepte zum Kochen (Kapitel 8)</td></tr>
-<tr><td><b>Markt</b></td><td>Gekochtes und Gesammeltes verkaufen, Ausrüstung kaufen (Kapitel 9)</td></tr>
-<tr><td><b>Tiere</b></td><td>Futter auslegen und Freundschaften ansehen (Kapitel 10)</td></tr>
+<tr><td><b>🧺 Korb</b></td><td>Das Ergebnis der Prüfung, dein Ruf und deine Taler</td></tr>
+<tr><td><b>🎓 Lernen</b></td><td>Neue Stufen lernen, die nächste Stufe steht immer oben (Kapitel 6)</td></tr>
+<tr><td><b>❓ Quiz</b></td><td>Wald-Quiz (3 Fragen, je +2 Wissen) und Verwechslungsquiz (siehe unten)</td></tr>
+<tr><td><b>🍳 Küche</b></td><td>Oben steht, was du gerade kochen kannst (Kapitel 8)</td></tr>
+<tr><td><b>🫙 Vorrat</b></td><td>Trocknen, mahlen, einwecken, auch viele auf einmal (Kapitel 8)</td></tr>
+<tr><td><b>🪙 Markt</b></td><td>Gekochtes und Gesammeltes verkaufen, Ausrüstung kaufen (Kapitel 9)</td></tr>
+<tr><td><b>🦔 Tiere</b></td><td>Futter auslegen und Freundschaften ansehen (Kapitel 10)</td></tr>
+<tr><td><b>📖 Erzählen</b></td><td>Omas Geschichten und Waldwissen von früher (Kapitel 9)</td></tr>
 </table>
 <p>Ganz unten geht es mit <b>„Weiter“</b> zum nächsten Waldstück. Das geht auch, wenn noch Pilze im Wald stecken.</p>
-<div class="box tip"><b class="t">Verwechslungsquiz:</b> Manche Tiere sehen sich zum Verwechseln ähnlich, zum Beispiel Ringelnatter und Kreuzotter oder Habicht und Sperber. Im Reiter <b>Wissen</b> zeigt dir die Beraterin zwei Bilder nebeneinander. Du wählst das Merkmal, an dem man die beiden unterscheidet. Es gibt 2 Paare pro Waldstück. Ein Paar wird frei, sobald du einem der beiden Tiere im Wald begegnet bist.
+<div class="box tip"><b class="t">Verwechslungsquiz:</b> Manche Tiere sehen sich zum Verwechseln ähnlich, zum Beispiel Ringelnatter und Kreuzotter oder Habicht und Sperber. Im Reiter <b>Quiz</b> zeigt dir Oma zwei Bilder nebeneinander. Du wählst das Merkmal, an dem man die beiden unterscheidet. 2 Paare pro Waldstück. Ein Paar wird frei, sobald du einem der beiden im Wald begegnet bist.
 <ul style="margin-top:2mm">
 <li><b>Richtig:</b> +3 Wissen und ein <b>Stempel</b>. Falsch beantwortete Paare kommen später noch einmal.</li>
 <li><b>Alle 77 Stempel:</b> Du wirst <b>Kenner der Verwechslungen</b> und bekommst +15 Punkte. Danach bringt jede richtige Antwort im Wald-Quiz +3 statt +2 Wissen.</li>
-<li><b>77 Paare:</b> Tiere, die man leicht verwechselt, zum Beispiel Ringelnatter und Kreuzotter, Habicht und Sperber oder Blaumeise und Kohlmeise. Dazu 17 <b>Pilz-Paare</b>, zum Beispiel Weißer Knollenblätterpilz und Champignon. Ein Paar öffnet sich, sobald du eines der beiden Tiere oder einen der Pilze gefunden hast. Welche Paare noch fehlen, siehst du bei den Stempeln.</li>
+<li><b>77 Paare</b>, davon 17 Pilz-Paare wie Weißer Knollenblätterpilz und Champignon.</li>
 </ul></div>
-<img class="shot" src="s14.jpg" alt="Verwechslungsquiz" style="width:74%;display:block;margin:1mm auto 1mm">
-<p class="cap">Das Verwechslungsquiz der Beraterin</p>
-<div class="box tip"><b class="t">Baumpartner:</b> Viele Pilze leben mit bestimmten Bäumen zusammen. Kennst du den Partnerbaum schon aus dem Blatt-Quiz, bringt der Pilz bei der Beratung einen Punkt mehr.</div>
+<div class="two"><div><img class="shot" src="s14.jpg" alt="Verwechslungsquiz"><p class="cap">Omas Verwechslungsquiz</p></div><div class="box tip" style="margin-top:0"><b class="t">Baumpartner:</b> Viele Pilze leben mit bestimmten Bäumen zusammen. Kennst du den Partnerbaum schon aus dem Blatt-Quiz, bringt der Pilz bei Omas Prüfung einen Punkt mehr.</div></div>
 
 <h2 style="margin-top:6mm">6 · Wissen lernen</h2>
-<p>Mit deinen Wissenspunkten lernst du im Reiter <b>Wissen</b> neue Stufen. Es gibt drei Bereiche. Die Stufen werden immer teurer, aber auch immer stärker. Jede Stufe wird mit einem Fest-Fenster gefeiert.</p>
-<table style="font-size:9.4pt">
-<tr><th>Stufe</th><th>Wissen</th><th>Das kannst du dann</th></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Pilzkunde</td></tr><tr><td>1. Pilzkunde I</td><td>5</td><td>Rotkappe, Krause Glucke, Schwefelporling und Wiesenchampignon wachsen im Wald.</td></tr><tr><td>2. Scharfer Blick</td><td>12</td><td>Hüte schauen öfter hervor, und du erkennst Doppelgänger schon im Wald.</td></tr><tr><td>3. Pilzkunde II</td><td>22</td><td>Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen im Wald.</td></tr><tr><td>4. Spürnase</td><td>35</td><td>Ein Hinweis zeigt, ob Pilze in deiner Nähe sind.</td></tr><tr><td>5. Meisterwissen</td><td>50</td><td>Du kannst seltene Trüffel unter der Erde entdecken.</td></tr><tr><td>6. Pilzkenner</td><td>70</td><td>Jeder essbare Pilz bringt 1 Punkt mehr.</td></tr><tr><td>7. Waldläufer</td><td>95</td><td>Eine Fundstelle mehr in jedem Waldstück.</td></tr><tr><td>8. Marktkunde</td><td>125</td><td>Am Markt bekommst du ein Fünftel mehr Taler.</td></tr><tr><td>9. Pilzsachverständiger</td><td>160</td><td>Seltene Pilzarten wachsen öfter.</td></tr><tr><td>10. Großmeister der Pilze</td><td>200</td><td>Ein Viertel mehr Punkte bei der Beratung.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kräuterwissen</td></tr><tr><td>1. Kräuterkunde I</td><td>8</td><td>Waldmeister, Himbeere, Holunder und Schlehe wachsen im Wald.</td></tr><tr><td>2. Kräuterkunde II</td><td>18</td><td>Sauerklee, Walderdbeere, Esskastanie und Wacholder wachsen im Wald.</td></tr><tr><td>3. Kräuterblick</td><td>30</td><td>Giftige Doppelgänger von Kräutern und Früchten erkennst du schon im Wald.</td></tr><tr><td>4. Wildfrucht-Kenner</td><td>48</td><td>Jedes essbare Kraut und jede Frucht bringt 1 Punkt mehr.</td></tr><tr><td>5. Heilkräuterwissen</td><td>70</td><td>Kräuter und Früchte bringen am Markt ein Viertel mehr.</td></tr><tr><td>6. Kräutermeister</td><td>100</td><td>Ein Kraut mehr in jedem Waldstück.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kochkunst</td></tr><tr><td>1. Kochkunst I</td><td>12</td><td>Neue Rezepte: Waldbeeren-Kompott, Holundersaft, Haselnusskuchen, Schlehenmarmelade.</td></tr><tr><td>2. Kochkunst II</td><td>28</td><td>Neue Rezepte: Pilzpfanne mit Bärlauch, Waldpilzsuppe, Walderdbeeren mit Waldmeister, Waldmeistersirup.</td></tr><tr><td>3. Kochkunst III</td><td>48</td><td>Neue Rezepte: Steinpilzrisotto und Pilzragout mit Wacholder.</td></tr><tr><td>4. Meisterkoch</td><td>75</td><td>Beim Garen ist das grüne Feld größer.</td></tr></table>
+<p>Mit deinen Wissenspunkten lernst du im Reiter <b>Lernen</b> neue Stufen. Für jeden Bereich siehst du gleich die nächste Stufe, alle Stufen klappst du mit „Alle Stufen ansehen“ auf. Die Stufen werden immer teurer, aber auch immer stärker. Jede Stufe wird mit einem Fest-Fenster gefeiert.</p>
+<table class="rez st" style="font-size:9pt">
+<tr><th>Stufe</th><th>Wissen</th><th>Das kannst du dann</th></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Pilzkunde</td></tr><tr><td>1. Pilzkunde I</td><td>5</td><td>Rotkappe, Krause Glucke, Schwefelporling und Wiesenchampignon wachsen im Wald.</td></tr><tr><td>2. Scharfer Blick</td><td>12</td><td>Hüte schauen öfter hervor, und du erkennst Doppelgänger schon im Wald.</td></tr><tr><td>3. Pilzkunde II</td><td>22</td><td>Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen im Wald.</td></tr><tr><td>4. Spürnase</td><td>35</td><td>Ein Hinweis zeigt, ob Pilze in deiner Nähe sind.</td></tr><tr><td>5. Meisterwissen</td><td>50</td><td>Du kannst seltene Trüffel unter der Erde entdecken.</td></tr><tr><td>6. Pilzkenner</td><td>70</td><td>Jeder essbare Pilz bringt 1 Punkt mehr.</td></tr><tr><td>7. Waldläufer</td><td>95</td><td>Eine Fundstelle mehr in jedem Waldstück.</td></tr><tr><td>8. Marktkunde</td><td>125</td><td>Am Markt bekommst du ein Fünftel mehr Taler.</td></tr><tr><td>9. Pilzsachverständiger</td><td>160</td><td>Seltene Pilzarten wachsen öfter.</td></tr><tr><td>10. Großmeister der Pilze</td><td>200</td><td>Ein Viertel mehr Punkte bei Omas Prüfung.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kräuterwissen</td></tr><tr><td>1. Kräuterkunde I</td><td>8</td><td>Waldmeister, Himbeere, Holunder und Schlehe wachsen im Wald.</td></tr><tr><td>2. Kräuterkunde II</td><td>18</td><td>Sauerklee, Walderdbeere, Esskastanie und Wacholder wachsen im Wald.</td></tr><tr><td>3. Kräuterblick</td><td>30</td><td>Giftige Doppelgänger von Kräutern und Früchten erkennst du schon im Wald.</td></tr><tr><td>4. Wildfrucht-Kenner</td><td>48</td><td>Jedes essbare Kraut und jede Frucht bringt 1 Punkt mehr.</td></tr><tr><td>5. Heilkräuterwissen</td><td>70</td><td>Kräuter und Früchte bringen am Markt ein Viertel mehr.</td></tr><tr><td>6. Kräutermeister</td><td>100</td><td>Ein Kraut mehr in jedem Waldstück.</td></tr><tr><td colspan="3" style="background:#efe0bd;font-family:Grandstander,sans-serif;color:#7a3b12">Kochkunst</td></tr><tr><td>1. Kochkunst I</td><td>12</td><td>Neue Rezepte: Waldbeeren-Kompott, Holundersaft, Haselnusskuchen, Schlehenmarmelade.</td></tr><tr><td>2. Kochkunst II</td><td>28</td><td>Neue Rezepte: Pilzpfanne mit Bärlauch, Waldpilzsuppe, Walderdbeeren mit Waldmeister, Waldmeistersirup.</td></tr><tr><td>3. Kochkunst III</td><td>48</td><td>Neue Rezepte: Steinpilzrisotto und Pilzragout mit Wacholder.</td></tr><tr><td>4. Meisterkoch</td><td>75</td><td>Beim Garen ist das grüne Feld größer.</td></tr></table>
 </section>
 
 <section>
@@ -307,7 +308,7 @@ Im Fundbuch zeigt ein Schild, wozu die Pflanze gehört:
 
 <section>
 <h2>8 · Die Waldküche</h2>
-<p>Aus deinem Vorrat kochst du in der Pilzberatung im Reiter <b>Küche</b>. Am Anfang kannst du drei einfache Rezepte kochen. Weitere schaltest du mit <b>Kochkunst</b> frei (Kapitel 6). Tippe neben einem Rezept auf <b>„Kochen“</b>. Dann geht es in drei Schritten:</p>
+<p>Aus deinem Vorrat kochst du im Haus im Wald im Reiter <b>Küche</b>. Am Anfang kannst du drei einfache Rezepte kochen. Weitere schaltest du mit <b>Kochkunst</b> frei (Kapitel 6). Tippe neben einem Rezept auf <b>„Kochen“</b>. Dann geht es in drei Schritten:</p>
 <div class="two">
 <div><img class="shot" src="s7a.jpg" alt="Vorbereiten"><p class="cap">1. Vorbereiten: jede Zutat zweimal antippen</p></div>
 <div><img class="shot" src="s7b.jpg" alt="Garen"><p class="cap">2. Garen: im richtigen Moment wenden oder rühren</p></div>
@@ -331,9 +332,9 @@ Im Fundbuch zeigt ein Schild, wozu die Pflanze gehört:
 </section>
 
 <section>
-<div class="box tip"><b class="t">Vorratskammer: Haltbar machen wie früher</b> Unten im Reiter <b>Küche</b>:
-<ul style="margin-top:1mm"><li><b>Pilze trocknen:</b> nur geeignete Pilze, zum Beispiel Steinpilz oder Marone. Pfifferlinge werden zäh.</li>
-<li><b>Pilzpulver mahlen</b> (ab Kochkunst I): aus 2 getrockneten Pilzen, zum Würzen.</li>
+<div class="box tip"><b class="t">Vorratskammer: Haltbar machen wie früher</b> Im Reiter <b>Vorrat</b>:
+<ul style="margin-top:1mm"><li><b>Pilze trocknen:</b> nur geeignete Pilze, zum Beispiel Steinpilz oder Marone. Pfifferlinge werden zäh. Mit <b>„Alle“</b> trocknest du alle Pilze einer Art, mit <b>„Alle trocknen“</b> alles Geeignete auf einmal.</li>
+<li><b>Pilzpulver mahlen</b> (ab Kochkunst I): aus 2 getrockneten Pilzen, zum Würzen. Auch mehrere Gläser auf einmal.</li>
 <li><b>Pilze einwecken</b> (ab Kochkunst II): Das Glas wird an zwei Tagen erhitzt, also in zwei Waldstücken nacheinander, weil manche Bakteriensporen das erste Erhitzen überleben.</li></ul>
 Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt oder kochst daraus, zum Beispiel <b>Pilzbutter</b> oder <b>Suppe aus Trockenpilzen</b>.</div>
 <h2>Die Rezepte</h2>
@@ -379,8 +380,8 @@ Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt 
 <div class="box tip"><b class="t">Mehr Wissen mit jedem Titel</b>
 <ul style="margin-top:1mm"><li><b>Waldkenner:</b> Im Fundbuch erscheint bei jeder Art Wissen „Für Kenner“: Verwendung, Lebensraum, Zusammenhänge.</li>
 <li><b>Pilzexperte:</b> Dazu kommt Wissen „Für Experten“: wissenschaftlicher Name, Herkunft und Geschichte. Auch das Wald-Quiz stellt dann Expertenfragen.</li>
-<li>Mit jedem neuen Titel erzählt dir die Beraterin eine <b>Geschichte</b> über altes Waldwissen, zum Beispiel über Zunder, Bucheckern-Öl, Eichelkaffee, Färben mit Pilzen und Vorräte für den Winter. Du findest sie im Fundbuch unter „Geschichten“.</li>
-<li><b>Lange Erzählungen:</b> In jedem neuen Waldstück liest dir die Beraterin ein neues Kapitel vor (+1 Wissen). Vier Geschichten mit je vier Kapiteln (die neueste: „Das Netz unter dem Wald“ über das Pilzgeflecht im Boden), am Ende ein Rätsel (+2 Wissen pro richtiger Antwort).</li></ul></div>
+<li>Mit jedem neuen Titel erzählt dir Oma eine <b>Geschichte</b> über Waldwissen von früher, zum Beispiel über Zunder, Bucheckern-Öl, Eichelkaffee, Färben mit Pilzen und Vorräte für den Winter. Du findest sie im Reiter <b>Erzählen</b> und im Fundbuch unter „Geschichten“.</li>
+<li><b>Lange Erzählungen:</b> In jedem neuen Waldstück liest dir Oma ein neues Kapitel vor (+1 Wissen). Vier Geschichten mit je vier Kapiteln (die neueste: „Das Netz unter dem Wald“ über das Pilzgeflecht im Boden), am Ende ein Rätsel (+2 Wissen pro richtiger Antwort).</li></ul></div>
 </section>
 
 <section>
@@ -393,7 +394,7 @@ Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt 
 <li><b>Ab 6 Punkten:</b> Freunde <span class="stars">★</span>, erste Fähigkeit</li>
 <li><b>Ab 20 Punkten:</b> beste Freunde <span class="stars">★★</span>, zweite Fähigkeit</li>
 </ul>
-<p>Futter legst du in der Pilzberatung im Reiter <b>Tiere</b> aus. Das Tier kommt dann im nächsten Waldstück sicher vorbei. Dort siehst du auch, wie weit jede Freundschaft ist.</p></div>
+<p>Futter legst du im Haus im Wald im Reiter <b>Tiere</b> aus. Das Tier kommt dann im nächsten Waldstück sicher vorbei. Dort siehst du auch, wie weit jede Freundschaft ist.</p></div>
 <div><img class="shot" src="s8.jpg" alt="Fest-Fenster"><p class="cap">Freundschaft mit dem Igel</p>
 <table style="font-size:9.2pt">
 <tr><th>Tier</th><th>mag</th><th>Tier</th><th>mag</th></tr>
@@ -503,7 +504,7 @@ Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt 
 <section>
 <h2>14 · Nachtwanderung und Verwandlung</h2>
 <h3>Nachtwanderung mit der Laterne</h3>
-<p>Hast du am Markt die <b>Laterne</b> gekauft, erscheint in der Pilzberatung im Reiter <b>Korb</b> der Knopf <b>„🏮 Nachtwanderung mit der Laterne“</b>. Einmal pro Waldstück kannst du nachts losgehen.</p>
+<p>Hast du am Markt die <b>Laterne</b> gekauft, erscheint im Haus im Wald im Reiter <b>Korb</b> der Knopf <b>„🏮 Nachtwanderung mit der Laterne“</b>. Einmal pro Waldstück kannst du nachts losgehen.</p>
 <img class="shot" src="s15.jpg" alt="Nachtwanderung" style="width:78%;display:block;margin:1mm auto 1mm">
 <p class="cap">Im Licht der Laterne: ein Braunes Langohr</p>
 <ul>
@@ -545,7 +546,7 @@ Jeder Vorgang bringt beim ersten Mal +2 Wissen. Haltbares verkaufst du am Markt 
 <tr><td>Tiere und Schätze</td><td>Alle Tiere mit Freundschafts-Sternen und ihren Fähigkeiten</td></tr>
 <tr><td>Kleintiere</td><td>44 Insekten, Spinnen und Bodentiere: Insekten tippst du auf der Karte an (nicht im Winter), die anderen findest du unter dem <b>morschen Ast</b>. Jedes erkannte Tier bringt 1 Punkt und 1 Wissen. Leg den Ast danach vorsichtig zurück: noch 1 Punkt und 1 Wissen.</td></tr>
 <tr><td>Fische</td><td>Alle Fische und der Edelkrebs mit Köder, Regeln (Mindestmaß, Schonzeit, geschützt) und Fakten</td></tr>
-<tr><td>Geschichten</td><td>Altes Waldwissen der Beraterin, eine neue Geschichte mit jedem Titel, dazu die langen Erzählungen zum Nachlesen</td></tr>
+<tr><td>Geschichten</td><td>Omas Waldwissen von früher, eine neue Geschichte mit jedem Titel, dazu die langen Erzählungen zum Nachlesen</td></tr>
 <tr><td>Rezepte</td><td>Alle Gerichte mit Zutaten und deinem besten Ergebnis in Sternen</td></tr>
 <tr><td>Fähigkeiten</td><td>Alles, was du schon kannst, und von wem du es hast, zum Beispiel <b>Naturschützer</b>, <b>Kenner der Verwechslungen</b> oder <b>Schmetterlingsfreund</b>. Unten steht, was du bald erreichst.</td></tr>
 </table>

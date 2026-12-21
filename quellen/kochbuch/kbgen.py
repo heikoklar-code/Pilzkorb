@@ -220,7 +220,7 @@ ul,ol{{margin:1mm 0 0;padding-left:5mm}}li{{margin:.7mm 0}}
 </ul>
 <div class="box"><b class="t">Wenn doch etwas passiert:</b> Bei Übelkeit, Erbrechen oder Durchfall nach einem Pilz- oder Pflanzengericht sofort den <b>Giftnotruf</b> anrufen (z. B. Berlin 030 19240) oder im Notfall die <b>112</b>. Reste und Putzabfälle aufheben, sie helfen beim Bestimmen.</div>
 <h2 style="margin-top:7mm">Inhalt</h2>
-<p>Die Rezepte sind so sortiert wie im Spiel: Neue Rezepte schaltest du bei der Pilzberatung unter <b>Wissen → Kochkunst</b> frei.</p>
+<p>Die Rezepte sind so sortiert wie im Spiel: Neue Rezepte schaltest du im Haus im Wald unter <b>Lernen → Kochkunst</b> frei.</p>
 <div class="toc">{toc}</div>
 </section>
 {body}
