@@ -27,4 +27,6 @@
 ## Großes Ziel (Stand 21.12.2026)
 - Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
 - Opa kommt dazu (Bild in Serie 16): Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
+- Opa hat auch Bienen (so wie der Vater des Nutzers, ein Imker).
+- Nächster Schwerpunkt: zu erforschten Dingen mehr Wissen vermitteln, auf verschiedene Arten und mit allen Sinnen. Entwurf: `quellen/konzept/Wissen_vertiefen.md`. Erst besprechen, dann umsetzen.
 - Ein neuer Name für das Spiel wird noch gesucht. Beim Umbenennen den Speicher-Schlüssel `pilzkorb-wald` NICHT ändern, sonst ist der Spielstand weg.
