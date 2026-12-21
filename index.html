@@ -2172,7 +2172,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21q';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21r';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3189,6 +3189,79 @@ VQ.push(
  {id:'maeuse',a:'zwergmaus',b:'waldmaus',q:'Woran unterscheidest du Zwergmaus und Waldmaus?',
   o:['Die Zwergmaus ist winzig, rotbraun und klettert mit dem Greifschwanz an Halmen. Die Waldmaus ist größer mit großen Ohren und Augen.','Die Waldmaus hat einen Greifschwanz.','Die Zwergmaus hat riesige Ohren.'],
   x:'Die <b>Zwergmaus</b> ist unsere kleinste Maus und kann mit dem Schwanz greifen wie ein Affe.'});
+// ===== Runde 17: Bildserie 13 – Frühlingskräuter, Hecken und Herbstpilze =====
+['kuhroehrling','schwefelritterling','rettichfaelbling','eichhase','reifpilz','weissdorn','pfaffenhuetchen','fingerhut','knoblauchsrauke','vogelmiere','wiesenschaumkraut','loewenzahn'
+].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ kuhroehrling:{n:'Kuhröhrling',p:1,s:[3,0],need:2,f:'Der Kuhröhrling hat einen ockerbraunen, schmierigen Hut und weite, eckige Röhren. Er wächst unter Kiefern, oft neben dem rosa Kuhmaul. Er ist essbar, aber zäh.'},
+ eichhase:{n:'Eichhase',p:4,s:[3],tree:1,need:4,f:'Der Eichhase ist ein großer Büschel aus vielen kleinen grauen Hütchen an weißen, verzweigten Stielen. Er wächst am Fuß alter Eichen und Buchen. Er ist selten und sollte stehen bleiben.'},
+ reifpilz:{n:'Reifpilz',p:2,s:[3,0],need:3,f:'Der Reifpilz hat einen ockergelben Hut mit weißem Reif in der Mitte und einen runzeligen Rand. Am Stiel sitzt ein Ring, unten ist keine Knolle. Ein guter Speisepilz für Kenner.'},
+ schwefelritterling:{n:'Schwefelritterling',poison:1,s:[3,0],f:'Der Schwefelritterling ist ganz schwefelgelb und riecht stark nach Leuchtgas. Er ist giftig und macht Bauchweh.'},
+ rettichfaelbling:{n:'Tonblasser Fälbling',poison:1,s:[3,0],f:'Der Tonblasse Fälbling, auch Rettichfälbling genannt, riecht nach Rettich. Er ist giftig und macht starkes Erbrechen.'},
+ weissdorn:{cat:'koch',n:'Weißdorn',h:1,vis:1,p:1,s:[3,0],hneed:2,f:'Der Weißdorn ist ein dorniger Strauch mit roten, mehligen Früchten. Früher machte man aus Blüten und Blättern einen Tee für das Herz, aus den Früchten Mus.'},
+ knoblauchsrauke:{cat:'roh',n:'Knoblauchsrauke',h:1,vis:1,p:1,s:[2],hneed:1,f:'Die Knoblauchsrauke hat herzförmige, gezähnte Blätter und kleine weiße Blüten. Zerreibt man ein Blatt, riecht es nach Knoblauch. Die jungen Blätter würzen Salat und Quark.'},
+ vogelmiere:{cat:'roh',n:'Vogelmiere',h:1,vis:1,p:1,s:[2,3,0,1],hneed:1,f:'Die Vogelmiere wächst fast das ganze Jahr, sogar im Winter. Sie hat kleine ovale Blätter und winzige weiße Sternblüten. Sie schmeckt mild wie junger Mais.'},
+ wiesenschaumkraut:{cat:'roh',n:'Wiesen-Schaumkraut',h:1,vis:1,p:1,s:[2],hneed:2,f:'Das Wiesen-Schaumkraut blüht im Frühling zartlila auf feuchten Wiesen. Blätter und Blüten schmecken scharf wie Kresse.'},
+ loewenzahn:{cat:'roh',n:'Löwenzahn',h:1,vis:1,p:1,s:[2,3],hneed:1,f:'Den Löwenzahn kennt jeder. Seine jungen Blätter schmecken leicht bitter im Salat, aus den Blüten kocht man Löwenzahn-Honig.'},
+ pfaffenhuetchen:{cat:'gift',n:'Pfaffenhütchen',h:1,vis:1,hneed:2,s:[3,0],f:'Das Pfaffenhütchen hat leuchtend pinke Früchte mit orangen Samen. Sie sehen aus wie die Mütze eines Pfarrers. Sie sind stark giftig!'},
+ fingerhut:{cat:'gift',n:'Roter Fingerhut',h:1,vis:1,hneed:2,s:[3],f:'Der Rote Fingerhut hat hohe Stängel mit purpurroten Glockenblüten. Er ist sehr giftig. Schon wenige Blätter können das Herz gefährlich stören.'}});
+Object.assign(HAB,{
+ kuhroehrling:{p:['kiefer'],t:'unter Kiefern auf saurem, sandigem Boden'},
+ eichhase:{p:['altebuche'],t:'am Fuß alter Eichen und Buchen'},
+ reifpilz:{p:['fichten','kiefer'],t:'in Nadelwäldern auf saurem Boden'},
+ schwefelritterling:{p:['altebuche','fichten'],t:'in Laub- und Nadelwäldern'},
+ rettichfaelbling:{p:['birken','lichtung'],t:'unter Birken und an Waldrändern'},
+ weissdorn:{p:['lichtung'],t:'in Hecken und an Waldrändern'},
+ knoblauchsrauke:{p:['lichtung','altebuche'],t:'an halbschattigen Waldrändern'},
+ vogelmiere:{p:['lichtung'],t:'auf Wegen, Äckern und im Garten'},
+ wiesenschaumkraut:{p:['bach','lichtung'],t:'auf feuchten Wiesen'},
+ loewenzahn:{p:['lichtung'],t:'auf Wiesen und an Wegrändern'},
+ pfaffenhuetchen:{p:['lichtung','altebuche'],t:'in Hecken und an Waldrändern'},
+ fingerhut:{p:['lichtung','fichten'],t:'auf Lichtungen und Kahlschlägen'}});
+Object.assign(VERB,{weissdorn:['abzupfen','entkernen'],knoblauchsrauke:['waschen','zupfen'],vogelmiere:['waschen','zupfen'],wiesenschaumkraut:['waschen','zupfen'],loewenzahn:['waschen','zupfen']});
+GSX.knoblauchsrauke='f';GSX.vogelmiere='f';GSX.wiesenschaumkraut='n';GSX.pfaffenhuetchen='n';
+Object.assign(REC,{
+ wildsalat:{lv:1,n:'Wildkräuter-Salat',need:{vogelmiere:1,loewenzahn:1,knoblauchsrauke:1},p:8,t:'Junge Blätter waschen, zupfen und mit Öl, Essig, Salz und etwas Honig anmachen.',k:'schale'},
+ loewenhonig:{lv:1,n:'Löwenzahn-Honig',need:{loewenzahn:3},p:6,t:'Die gelben Blüten in Wasser auskochen, über Nacht ziehen lassen und mit Zucker dick einkochen.',k:'topf'}});
+Object.assign(WIS,{
+ kuhroehrling:['Seine Röhren sind weit und eckig.','Er wächst unter Kiefern.','Er wird beim Kochen weinrot.'],
+ eichhase:['Er besteht aus Hunderten kleinen Hütchen.','Er wächst am Fuß alter Eichen.','Er ist selten und geschützt.'],
+ reifpilz:['Auf seinem Hut liegt ein weißer Reif.','Sein Hutrand ist runzelig.','Er hat einen Ring, aber keine Knolle.'],
+ schwefelritterling:['Er ist ganz schwefelgelb.','Er riecht nach Leuchtgas.','Er ist giftig.'],
+ rettichfaelbling:['Er riecht nach Rettich.','Sein Stiel ist oben weiß bepudert.','Er ist giftig.'],
+ weissdorn:['Er hat spitze Dornen.','Seine roten Früchte sind mehlig.','Sein Tee galt früher als Mittel für das Herz.'],
+ knoblauchsrauke:['Zerriebene Blätter riechen nach Knoblauch.','Sie blüht weiß im Frühling.','Ihre Blätter sind herzförmig.'],
+ vogelmiere:['Sie wächst sogar im Winter.','Ihre Blüten sind winzige weiße Sterne.','Hühner und Vögel fressen sie gern.'],
+ wiesenschaumkraut:['Es blüht zartlila.','Es schmeckt scharf wie Kresse.','Es wächst auf feuchten Wiesen.'],
+ loewenzahn:['Seine Blätter sind tief gezahnt wie Löwenzähne.','Aus der Blüte wird eine Pusteblume.','Im Stängel ist weißer Milchsaft.'],
+ pfaffenhuetchen:['Seine Früchte sind pink mit orangen Samen.','Sie sehen aus wie eine Pfarrersmütze.','Es ist stark giftig.'],
+ fingerhut:['Seine Blüten sind innen gefleckt.','Hummeln kriechen ganz in die Blüten hinein.','Er ist sehr giftig.']});
+Object.assign(WX,{
+ kuhroehrling:['Er lebt oft in Gemeinschaft mit dem Kuhmaul, einem rosa Pilz, der ihn sogar anzapft.','Suillus bovinus','„bovinus“ heißt zur Kuh gehörig.'],
+ eichhase:['Ein einziger Eichhase kann mehrere Kilo wiegen.','Polyporus umbellatus','Er kommt oft viele Jahre an derselben Stelle wieder.'],
+ reifpilz:['Er heißt auch Zigeunerpilz oder Runzelschüppling.','Cortinarius caperatus','Er ist ein Verwandter der giftigen Schleierlinge, aber selbst essbar.'],
+ schwefelritterling:['Mit dem Grünling ist er leicht zu verwechseln. Der Grünling riecht aber mehlig und nicht nach Gas.','Tricholoma sulphureum','„sulphureum“ heißt schwefelgelb.'],
+ rettichfaelbling:['Fälblinge haben meist tonbraune Lamellen und riechen nach Rettich oder Kakao.','Hebeloma crustuliniforme','An feuchten Tagen hängen an seinen Lamellen kleine Tropfen.'],
+ weissdorn:['Früher pflanzte man Weißdorn als dichte Hecke um Weiden, damit das Vieh nicht ausbüxt.','Crataegus monogyna','„monogyna“ heißt mit einem Griffel, darum hat jede Frucht nur einen Kern.'],
+ knoblauchsrauke:['Sie war eines der ersten Gewürze in Europa. Man fand sie in 6000 Jahre alten Kochtöpfen.','Alliaria petiolata','Sie ist kein Lauch, sondern ein Kreuzblütler wie Senf.'],
+ vogelmiere:['Sie hat viel mehr Vitamin C als Kopfsalat.','Stellaria media','„stellaria“ heißt Sternchen, wegen der Blüten.'],
+ wiesenschaumkraut:['Der weiße Schaum an seinen Stängeln stammt von der Larve der Schaumzikade.','Cardamine pratensis','Der Aurorafalter legt seine Eier gern darauf.'],
+ loewenzahn:['Früher röstete man seine Wurzeln als Kaffee-Ersatz.','Taraxacum officinale','Eine Pusteblume hat bis zu 200 Samen mit kleinen Fallschirmen.'],
+ pfaffenhuetchen:['Früher machte man aus seinem Holz Spindeln zum Spinnen. Darum heißt es auch Spindelstrauch.','Euonymus europaeus','Rotkehlchen fressen die Samen ohne Schaden.'],
+ fingerhut:['Aus ihm wird bis heute ein wichtiges Herzmedikament gewonnen. Die richtige Menge kann nur ein Arzt bestimmen.','Digitalis purpurea','„digitus“ heißt Finger, weil die Blüte über eine Fingerkuppe passt.']});
+VQ.push(
+ {id:'reifpilz',a:'reifpilz',b:'knolle_gelb',q:'Woran unterscheidest du Reifpilz und Gelben Knollenblätterpilz?',
+  o:['Der Reifpilz hat einen weißen Reif auf dem Hut, braune Lamellen und keine Knolle. Der Knollenblätterpilz hat weiße Lamellen und eine dicke Knolle.','Der Reifpilz hat eine dicke Knolle.','Beide haben weiße Lamellen.'],
+  x:'Grabe den Stiel immer ganz aus und schau nach einer <b>Knolle</b>. Weiße Lamellen und Knolle heißt: Finger weg!'},
+ {id:'gelbritter',a:'schwefelritterling',b:'gruenling',q:'Schwefelritterling und Grünling sind beide gelb. Woran erkennst du den Schwefelritterling?',
+  o:['Er riecht stark nach Leuchtgas, und sein Fleisch ist gelb. Der Grünling riecht mehlig.','Er riecht nach Anis.','Er hat rosa Lamellen.'],
+  x:'Immer <b>riechen</b>! Beide gelten heute als giftig und werden nicht gegessen.'},
+ {id:'fingerhut',a:'fingerhut',b:'beinwell',q:'Woran unterscheidest du Roten Fingerhut und Beinwell, bevor sie blühen?',
+  o:['Beinwell-Blätter sind rau wie Schmirgelpapier und laufen am Stängel herab. Fingerhut-Blätter sind weich und filzig.','Fingerhut-Blätter sind rau wie Schmirgelpapier.','Man kann sie nicht unterscheiden.'],
+  x:'Der <b>Fingerhut</b> ist sehr giftig. Blätter ohne Blüte sammelt nur, wer sie ganz sicher kennt.'},
+ {id:'kuh',a:'kuhroehrling',b:'sandroehrling',q:'Woran unterscheidest du Kuhröhrling und Sandröhrling?',
+  o:['Der Kuhröhrling hat einen glatten, schmierigen Hut und weite, eckige Röhren. Der Sandröhrling hat einen filzigen Hut und feine Röhren.','Der Sandröhrling hat weite, eckige Röhren.','Der Kuhröhrling hat einen filzigen Hut.'],
+  x:'Beide wachsen unter <b>Kiefern</b> und sind essbar. Schau auf den Hut und die Größe der Röhren.'});
 // ===== Vorlesen, Schriftgröße und „Dein Wissen teilen“ =====
 // Vorlesen: das Handy liest Texte mit seiner eingebauten Stimme vor
 const canSpeak='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
