@@ -1673,7 +1673,7 @@ const SONG={
  buntspecht:()=>{for(let i=0;i<16;i++)nz(i*.05,.03,900,.6)}
 };
 let bAudio=null;
-const AUFN={kuckuck:'Christian Bøggild',buchfink:'JJSUN',kohlmeise:'Gobi',zilpzalp:'Goosehill',amsel:'Teet Sirotkin',rotkehlchen:'Walter Wallner',zaunkoenig:'Sunny Tseng',ringeltaube:'David Darrell-Lambert',eichelhaeher:'Walter Wallner',schwarzspecht:'Lars Edenius',waldkauz:'E Adler',buntspecht:'Petter Westberg'};
+const AUFN={kuckuck:'Christian Bøggild',buchfink:'JJSUN',kohlmeise:'Gobi',zilpzalp:'Goosehill',amsel:'Christian Bøggild',rotkehlchen:'Walter Wallner',zaunkoenig:'Sunny Tseng',ringeltaube:'David Darrell-Lambert',eichelhaeher:'Walter Wallner',schwarzspecht:'Lars Edenius',waldkauz:'E Adler',buntspecht:'Petter Westberg'};
 const playBird=k=>{try{ac=ac||new AudioContext();ac.resume&&ac.resume()}catch(e){}
   if(bAudio){bAudio.pause();bAudio=null}
   const a=new Audio(`snd/vogel_${k}.mp3`);let fb=false;const syn=()=>{if(fb)return;fb=true;try{SONG[k]()}catch(e){}};
@@ -2116,7 +2116,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
   if(tab==='V'){const ks=Object.keys(BV),f=ks.filter(k=>st.birds[k]).length;
     $('bookTxt').textContent=`Dein Vogelbuch: ${f} von ${ks.length} Vögeln erkannt. Tipp auf der Karte auf die Noten, wenn ein Vogel singt.${f>=FERN?' Du hast ein Fernglas!':` Ab ${FERN} Vögeln bekommst du ein Fernglas.`}`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=BV[k],ok=st.birds[k];
-      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w)+wxHtml(k):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter einer Creative-Commons-Lizenz. Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
+      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+wList(v.w)+wxHtml(k):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung (BY-NC-SA, BY-NC, BY-NC-ND). Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
   if(tab==='F'){const L=[],star=n=>'★'.repeat(n);
     STAGES.forEach((g,i)=>{if(st.stage>i)L.push({img:S.lady,n:g.n,t:g.t,from:'Gelernt bei Oma'})});
     HSTAGES.forEach((g,i)=>{if((st.hstage||0)>i)L.push({img:S.waldm,n:g.n,t:g.t,from:'Gelernt bei Oma'})});
@@ -2175,7 +2175,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21s';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21t';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3357,7 +3357,7 @@ const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
 <p>${impV(IMP.name,'Name wird noch ergänzt')}<br>${impV(IMP.adr,'Anschrift wird noch ergänzt')}<br>E-Mail: ${impV(IMP.mail)}</p>
 <p>Verantwortlich für den Inhalt ist die oben genannte Person.</p>
 <p><b>Wichtiger Hinweis:</b> Dies ist ein Spiel. Die Merkmale der Pilze und Pflanzen sind vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen. Für Schäden durch Verzehr übernehmen wir keine Haftung.</p>
-<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org (Creative-Commons-Lizenzen, die Namen der Aufnehmenden stehen im Fundbuch bei den Vögeln).</p>`;
+<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung. Die Namen der Aufnehmenden stehen im Fundbuch bei den Vögeln.</p>`;
 const ds=`<h2 id="rDs">Datenschutz</h2>
 <p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung, keine Werbung, keine Zählprogramme und keine Cookies.</p>
 <h3>Wer ist verantwortlich?</h3><p>Die Person, die im Impressum genannt ist. Fragen zum Datenschutz an: ${impV(IMP.mail)}</p>

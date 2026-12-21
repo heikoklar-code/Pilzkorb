@@ -8,7 +8,7 @@ Auf dem Handy im Browser öffnen und „Zum Startbildschirm hinzufügen“ – d
 
 ## Danke
 
-Die Vogelstimmen stammen von [xeno-canto.org](https://xeno-canto.org) und stehen unter einer Creative-Commons-Lizenz.
+Die Vogelstimmen stammen von [xeno-canto.org](https://xeno-canto.org) und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung (BY-NC-SA, BY-NC, BY-NC-ND).
 Aufgenommen von: Christian Bøggild (Kuckuck), JJSUN (Buchfink), Gobi (Kohlmeise), Goosehill (Zilpzalp),
 Teet Sirotkin (Amsel), Walter Wallner (Rotkehlchen, Eichelhäher), Sunny Tseng (Zaunkönig),
 David Darrell-Lambert (Ringeltaube), Lars Edenius (Schwarzspecht), E Adler (Waldkauz), Petter Westberg (Buntspecht).

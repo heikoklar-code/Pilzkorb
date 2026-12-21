@@ -16,7 +16,7 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 
 ## Vorher klären, sobald Geld fließt
 - Gewerbe anmelden und Steuern (Kleinunternehmer-Regel): kurz beim Finanzamt oder einer Steuerberatung nachfragen.
-- Vogelstimmen von xeno-canto: Lizenzen prüfen, ob „nicht kommerziell“ dabei ist (betrifft z. B. eine Unterstützer-Version).
+- Vogelstimmen von xeno-canto (geprüft am 21.12.2026): alle stehen unter „nicht kommerziell“ (BY-NC-SA, Ringeltaube BY-NC oder BY-NC-SA, Waldkauz BY-NC-ND). Für das kostenlose Spiel in Ordnung. Für eine Unterstützer-Version oder eine Bezahl-App müssten sie ersetzt werden, z. B. durch eigene Aufnahmen oder Aufnahmen mit freier Lizenz (CC BY, CC0). Fast alle Aufnahmen auf xeno-canto sind „nicht kommerziell“.
 
 ## Rahmen beim Nutzer
 - Der Nutzer hat bereits einen kleinen landwirtschaftlichen Betrieb. Einnahmen aus dem Spiel sollen später dort eingegliedert werden (mit Steuerberatung klären, ob das steuerlich zur Landwirtschaft passt oder getrennt läuft).
