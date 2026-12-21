@@ -32,4 +32,5 @@
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
 - „Dein Wissen teilen“ ist eingebaut (Reiter Erzählen): Text, Diktieren, Sprachaufnahme, Senden über das Teilen-Menü. Alle Spieler dürfen einsenden; jede Einsendung wird vor dem Einbau geprüft. Die Projekt-E-Mail-Adresse steht in der Konstante `TEIL_AN` in `index.html`: deinwissen@smart.ms. Dieselbe Adresse nutzt der Knopf „✉️ Kontakt“ unten im Fundbuch.
 - Vorlesen (🔊) und Schriftgröße (im Fundbuch) sind eingebaut.
+- Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
 - Ein neuer Name für das Spiel wird noch gesucht. Beim Umbenennen den Speicher-Schlüssel `pilzkorb-wald` NICHT ändern, sonst ist der Spielstand weg.
