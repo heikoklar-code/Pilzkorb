@@ -20,6 +20,7 @@
 | 9 | **in Arbeit bei ChatGPT** | Goldener Pilz, Schatzkiste, Wanderschuhe, Kupfertopf, Pilzmesser, Marktstand, Bestimmungsbuch, Kräutergarten (bisher gezeichnete Ersatzbilder), Mehlräsling, Kernbeißer, Waldbaumläufer, Trauermantel |
 | 10 | Prompt fertig | Nebelkappe, Grünling, Rotfußröhrling, Riesenporling, Iltis, Mufflon, Großes Mausohr, Sperlingskauz, Gimpel, Hohltaube, Großer Eichenbock (Heldbock), Ameisenlöwe |
 | 11 | Prompt fertig | Ziegenlippe, Trompetenpfifferling, Gelber Knollenblätterpilz, Spitzmorchel, Spitzwegerich, Gundermann, Auerhuhn, Schlingnatter, Zauneidechse, Wendehals, Bergfink, Totengräber |
+| 12 | Prompt fertig | Orangefuchsiger Raukopf, Kirschroter Speitäubling, Mönchskopf, Schmetterlingstramete, Riesen-Bärenklau, Johanniskraut, Rehkitz, Raufußkauz, Ameisenjungfer, Fichtenkreuzschnabel, Gartenschläfer, Moorfrosch |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

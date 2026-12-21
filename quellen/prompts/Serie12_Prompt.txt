@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+1. raukopf.png: Orangefuchsiger Raukopf, ganzer Pilz, orange-fuchsroter, trocken-feinfilziger Hut, rostbraune Lamellen, gelblicher Stiel mit feinen rostfarbenen Fasern
+2. speitaeubling.png: Kirschroter Speitäubling, ganzer Pilz, leuchtend kirschroter Hut, rein weiße Lamellen und weißer Stiel
+3. moenchskopf.png: Mönchskopf (Riesentrichterling), ganzer Pilz, großer cremebeiger Trichterhut mit kleinem Buckel in der Mitte, hoher kräftiger Stiel
+4. schmetterlingstramete.png: Schmetterlingstramete, mehrere dünne, fächerförmige Hüte dachziegelartig an einem Stück Totholz, bunt gezont in Grau, Braun, Blau und Weiß
+5. riesenbaerenklau.png: Riesen-Bärenklau, riesige Pflanze mit großen weißen Doldenblüten, tief eingeschnittenen Blättern und rot gefleckten, dicken Stängeln
+6. johanniskraut.png: Echtes Johanniskraut, Pflanze mit leuchtend gelben fünfzähligen Blüten und kleinen Blättern
+7. rehkitz.png: Rehkitz liegend und zusammengerollt im Gras, rotbraun mit weißen Tupfen auf dem Rücken
+8. raufusskauz.png: Raufußkauz auf einem Ast, kleine Eule mit großem, eckigem Kopf, hellem Gesichtsschleier mit dunklem Rand, gelben Augen und weiß befiederten Füßen
+9. ameisenjungfer.png: Ameisenjungfer (erwachsenes Insekt) von oben, schlanker dunkler Körper, vier lange, durchsichtige, fein geäderte Flügel, kurze keulenförmige Fühler
+10. kreuzschnabel.png: Fichtenkreuzschnabel-Männchen auf einem Fichtenzapfen, ziegelrot, mit über Kreuz gebogenem Schnabel
+11. gartenschlaefer.png: Gartenschläfer, sitzend, mit schwarzer Augenmaske bis hinter die Ohren und langem Schwanz mit schwarz-weißer Quaste
+12. moorfrosch.png: Moorfrosch-Männchen in der Paarungszeit, leuchtend himmelblau gefärbt, in Seitenansicht
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie12_Pilzkorb.zip
