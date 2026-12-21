@@ -194,7 +194,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
-<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
+<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Pilzkorb%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
@@ -3208,7 +3208,7 @@ const fsSet=i=>{document.body.classList.remove('fs1','fs2');if(i)document.body.c
 fsSet(+(localStorage.getItem('pilzkorb-schrift')||0)%3);
 $('fsizeBtn').addEventListener('click',()=>fsSet((+(localStorage.getItem('pilzkorb-schrift')||0)+1)%3));
 // Wissen teilen: Text oder Sprachaufnahme, verschickt über das Teilen-Menü des Handys
-const TEIL_AN='';// Hier kommt die E-Mail-Adresse für Einsendungen hin
+const TEIL_AN='deinwissen@smart.ms';// Hier kommt die E-Mail-Adresse für Einsendungen hin
 const TEIL_TH=['Bienen und Honig','Holz und Handwerk','Pilze','Kräuter und Früchte','Vorräte und Kochen','Tiere im Wald','Garten','Etwas anderes'];
 const TK='pilzkorb-teilen';
 let tl={rec:null,blob:null,chunks:[],t0:0,tm:null,stream:null};
