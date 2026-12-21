@@ -2,7 +2,7 @@
 
 **Regeln**
 - Ein Prompt wird **nie mehr geändert**, sobald er an den Nutzer gegangen ist. Er ist dann bei ChatGPT in Arbeit.
-- Bevor ein neuer Prompt entsteht: jedes Motiv mit dieser Übersicht vergleichen (Arten im Spiel, vorhandene Bilddateien, alle Serien unten). Auch auf andere Namen derselben Art achten (Beispiel: Herbsttrompete = Totentrompete).
+- Bevor ein neuer Prompt entsteht: jedes Motiv mit dieser Übersicht vergleichen (Arten im Spiel, vorhandene Bilddateien, alle Serien unten). Ohne Unterschied von Groß- und Kleinschreibung suchen (sonst fehlt z. B. „Speisemorchel“ bei der Suche nach „Morchel“). Auch auf andere Namen derselben Art achten (Beispiel: Herbsttrompete = Totentrompete).
 - Ein Motiv, das doppelt geliefert wird, wird nicht weggeworfen. Es ersetzt dann das ältere Bild derselben Art.
 
 ## Stand der Serien
@@ -19,6 +19,7 @@
 | 8 | eingebaut | Weißer Knollenblätterpilz, Kartoffelbovist, Violetter Lacktrichterling, Grauer Wulstling, Goldgelbe Koralle, Stinkmorchel, Pirol, Ziegenmelker, Aurorafalter, Engerling, Grüne Stinkwanze, Waldmistkäfer |
 | 9 | **in Arbeit bei ChatGPT** | Goldener Pilz, Schatzkiste, Wanderschuhe, Kupfertopf, Pilzmesser, Marktstand, Bestimmungsbuch, Kräutergarten (bisher gezeichnete Ersatzbilder), Mehlräsling, Kernbeißer, Waldbaumläufer, Trauermantel |
 | 10 | Prompt fertig | Nebelkappe, Grünling, Rotfußröhrling, Riesenporling, Iltis, Mufflon, Großes Mausohr, Sperlingskauz, Gimpel, Hohltaube, Großer Eichenbock (Heldbock), Ameisenlöwe |
+| 11 | Prompt fertig | Ziegenlippe, Trompetenpfifferling, Gelber Knollenblätterpilz, Spitzmorchel, Spitzwegerich, Gundermann, Auerhuhn, Schlingnatter, Zauneidechse, Wendehals, Bergfink, Totengräber |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 
