@@ -28,6 +28,7 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 - Reihenfolge: 1. Namen festlegen und Internet-Adresse sichern (bei all-inkl im Paket). 2. Vorher im Markenregister (register.dpma.de) nach gleichen oder ähnlichen Marken suchen. 3. Marke später anmelden, sobald das Spiel bekannter wird, spätestens bevor das Buch erscheint oder der Verein gegründet wird.
 - Marke beim DPMA: online etwa 290 € für 3 Klassen (9 Apps/Software, 41 Bildung/Unterhaltung/Kurse, 16 Bücher), jede weitere Klasse etwa 100 €, Schutz 10 Jahre. Rein beschreibende Namen werden manchmal abgelehnt. Vorher kostenlose Erstberatung nutzen, z. B. bei der IHK.
 - Der Nutzer wird monatlich an die Markenanmeldung erinnert (geplante Aufgabe im Chat).
+- Markenregister DPMA geprüft am 21.12.2026 (national, Unionsmarken, international): keine Treffer für „*Wissenshof*“ und „*Wissens*hof*“.
 
 ## Weitere Ideen (werden hier ergänzt)
 - Kurse auf dem Hof oder über den Verein: Imkern mit Opa-Wissen, Holz machen, Pilz- und Kräuterwanderungen. Das Spiel macht neugierig, der Kurs zeigt es echt.
