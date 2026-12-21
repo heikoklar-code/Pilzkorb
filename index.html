@@ -112,6 +112,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #rpC{width:min(100%,780px);padding:12px 16px}#rpC h2{margin:0 0 6px;font-size:22px}#rpC small{display:block;font-size:12px;opacity:.75;margin-top:4px}
 .tpal{display:flex;align-items:center;justify-content:center;gap:4px;margin:8px 0 2px}.tpal figure{margin:0;text-align:center;opacity:.3;filter:grayscale(1)}.tpal figure.on{opacity:1;filter:none}.tpal figure.cur{opacity:.75;filter:none}.tpal svg{width:46px;height:46px;display:block;margin:auto}.tpal figcaption{font-size:11px;font-weight:700}.tpal b{color:#c8642a}
 .kwarn{background:#fff0d6;border-left:4px solid #d9822b;border-radius:6px;padding:4px 8px;margin:6px 0;font-size:.92em}
+.vqp figcaption{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
 .vqrow{display:flex;gap:12px;align-items:flex-start}.vqq{flex:1;min-width:0}.vqq p{margin:2px 0 8px}.vq .wqo .go{width:100%;line-height:1.25;padding:6px 12px}.vqp{flex:0 0 auto;display:flex;align-items:center;gap:4px;margin:4px 0}.vqp figure{margin:0;text-align:center;width:104px}.vqp svg{width:96px;height:96px;display:block;margin:0 auto}.vqp figcaption{font-weight:800;font-size:14px;line-height:1.15;color:#3d2a12}.vqvs{font:800 16px Grandstander,sans-serif;color:#c8642a}.vqst{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 4px}.vqst span{margin-right:4px;font-size:14px}.vqst i{width:36px;height:36px;border-radius:50%;border:2px dashed #c8642a;display:grid;place-items:center;font:800 16px sans-serif;color:#c8642a;background:#fffaf0;overflow:hidden}.vqst i.on{border-style:solid;background:#fff1cc}.vqst i svg{width:32px;height:32px}.vq small{display:block;font-size:13px;color:#6b5a40}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
@@ -2138,7 +2139,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21i';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21j';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2633,6 +2634,80 @@ VQ.push(
  {id:'cfalter',a:'cfalter',b:'kleinerfuchs',q:'Woran unterscheidest du C-Falter und Kleinen Fuchs?',
   o:['Der C-Falter hat tief gezackte Flügelränder und unten ein weißes C. Der Kleine Fuchs hat glatte Ränder mit blauen Punkten.','Der Kleine Fuchs hat ein C auf dem Flügel.','Der C-Falter ist blau.'],
   x:'Von oben sehen beide orange mit schwarzen Flecken aus. Die <b>gezackten Ränder</b> verraten den C-Falter, die <b>blauen Randflecken</b> den Kleinen Fuchs.'});
+// ===== Runde 12: Bildserie 8 – gefährliche Pilz-Doppelgänger, Stinkmorchel, Pirol, Ziegenmelker, Kleintiere =====
+['knolle_weiss','kartoffelbovist','lacktrichterling','grauwulst','koralle','stinkmorchel','pirol','ziegenmelker','aurorafalter','engerling','stinkwanze','mistkaefer'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+Object.assign(SP,{
+ knolle_weiss:{n:'Weißer Knollenblätterpilz',twin:'champ',s:[3,0],d:'Die Lamellen bleiben immer rein weiß, und am Stielende sitzt eine Knolle in einer häutigen Scheide',f:'Der Weiße Knollenblätterpilz ist tödlich giftig. Er ist ganz weiß und wird darum mit Champignons verwechselt.'},
+ kartoffelbovist:{n:'Kartoffelbovist',twin:'bovist',s:[3,0],d:'Er ist klein, hat eine harte, rissige gelbe Schale und ist innen schon früh schwarz-violett',f:'Der Kartoffelbovist ist giftig. Ein essbarer Bovist ist innen rein weiß und weich wie Marshmallow.'},
+ lacktrichterling:{n:'Violetter Lacktrichterling',p:2,s:[3,0],need:4,f:'Der Violette Lacktrichterling ist klein und ganz amethystlila, sogar die Lamellen. Ein hübscher Speisepilz für die Pilzpfanne.'},
+ grauwulst:{n:'Grauer Wulstling',twin:'perl',s:[3,0],d:'Er wird an Fraßstellen nie weinrot und sieht dem giftigen Pantherpilz sehr ähnlich',f:'Der Graue Wulstling ist zwar essbar, wird aber leicht mit dem giftigen Pantherpilz verwechselt. Darum bleibt er stehen.'},
+ koralle:{n:'Goldgelbe Koralle',twin:'glucke',s:[3,0],d:'Aufrechte, gelbe Äste wie eine Koralle. Die Krause Glucke hat dagegen gewellte Lappen wie ein Badeschwamm',f:'Gelbe Korallen sind schwer zu bestimmen. Viele ähnliche Arten machen Bauchweh. Darum bleiben sie stehen.'}});
+Object.assign(HAB,{
+ knolle_weiss:{p:['fichten','birken','kiefer'],t:'in Nadelwäldern auf saurem Boden'},
+ kartoffelbovist:{p:['birken','kiefer','lichtung'],t:'auf sandigem Boden an Waldwegen'},
+ lacktrichterling:{p:['altebuche','farn','fichten'],t:'in feuchten Laub- und Nadelwäldern'},
+ grauwulst:{p:['altebuche','fichten','kiefer'],t:'in Laub- und Nadelwäldern'},
+ koralle:{p:['altebuche','fichten'],t:'unter Buchen und Fichten'}});
+Object.assign(GSX,{koralle:'f'});
+Object.assign(SURP,{
+ stinkmorchel:{n:'Stinkmorchel',t:'Es riecht nach Aas! Der Geruch kommt von einer <b>Stinkmorchel</b>. Auf ihrem grünen Kopf sitzen schon viele Fliegen.'},
+ pirol:{n:'Pirol',ws:1,t:'Aus einer hohen Baumkrone flötet es „düdelüo“. Ganz kurz blitzt ein leuchtend gelber <b>Pirol</b> auf. +2.',p:2},
+ ziegenmelker:{n:'Ziegenmelker',nacht:1,t:'Auf einem Ast liegt etwas wie ein Stück Rinde. Plötzlich öffnet es die Augen: ein <b>Ziegenmelker</b>!'}});
+Object.assign(PREF2,{stinkmorchel:['altebuche','farn','fichten'],pirol:['altebuche','birken','bach'],ziegenmelker:['kiefer','lichtung']});
+NACHT.ziegenmelker=[2,3];
+Object.assign(KT,{
+ aurorafalter:{n:'Aurorafalter',g:'i',s:[2],t:'Ein weißer <b>Aurorafalter</b> mit leuchtend orangen Flügelspitzen flattert am Waldrand.'},
+ stinkwanze:{n:'Grüne Stinkwanze',g:'i',s:[2,3,0],t:'Auf einem Blatt sitzt eine grüne <b>Stinkwanze</b>, flach wie ein Wappenschild.'},
+ engerling:{n:'Engerling',g:'b',t:'In der Erde liegt ein dicker, weißer <b>Engerling</b>, gekrümmt wie ein C. Daraus wird einmal ein Maikäfer.'},
+ mistkaefer:{n:'Waldmistkäfer',g:'b',t:'Ein blau glänzender <b>Waldmistkäfer</b> krabbelt über den Boden.'}});
+Object.assign(WIS,{
+ knolle_weiss:['Er ist ganz weiß: Hut, Lamellen, Stiel und Knolle.','Er hat dasselbe Gift wie der Grüne Knollenblätterpilz.','Die Vergiftung merkt man erst nach vielen Stunden. Dann ist die Leber schon in Gefahr.'],
+ kartoffelbovist:['Seine Schale ist dick, hart und rissig wie eine Kartoffel.','Innen wird er schnell schwarz-violett.','Er wächst oft an sandigen Waldwegen.'],
+ lacktrichterling:['Er ist ganz lila, sogar die Lamellen.','Wenn er austrocknet, wird er blass.','Seine Lamellen stehen weit auseinander und sind dick.'],
+ grauwulst:['Sein Hut ist graubraun mit grauen Hautfetzen.','Sein Ring hat feine Rillen.','Er gehört zur selben Familie wie der Fliegenpilz.'],
+ koralle:['Sie verzweigt sich wie eine Koralle im Meer.','Ältere Pilze schmecken bitter.','Es gibt viele ähnliche Korallen, die schwer zu unterscheiden sind.'],
+ stinkmorchel:['Sie riecht nach Aas, damit Fliegen ihre Sporen verbreiten.','Sie wächst aus einem weißen „Hexenei“ heraus.','In wenigen Stunden schiebt sie ihren Stiel aus dem Ei.'],
+ pirol:['Das Männchen ist leuchtend gelb mit schwarzen Flügeln.','Er singt flötend „düdelüo“.','Er lebt hoch oben in den Baumkronen und ist schwer zu sehen.'],
+ ziegenmelker:['Er sieht aus wie ein Stück Rinde und ist perfekt getarnt.','Er jagt nachts Nachtfalter und Käfer im Flug.','Sein Ruf ist ein langes Schnurren wie ein kleiner Motor.'],
+ aurorafalter:['Nur das Männchen hat die orangen Flügelspitzen.','Er fliegt nur im Frühling.','Seine Raupen fressen am Wiesenschaumkraut.'],
+ stinkwanze:['Sie ist grün und flach wie ein Wappenschild.','Bei Gefahr verbreitet sie einen unangenehmen Geruch.','Im Herbst wird sie braun.'],
+ engerling:['Das ist die Larve des Maikäfers.','Er lebt drei bis vier Jahre in der Erde.','Er frisst Wurzeln.'],
+ mistkaefer:['Er glänzt blau oder grün wie Metall.','Er vergräbt Tierkot und Pilze als Futter für seine Larven.','Er hilft mit, den Waldboden sauber und fruchtbar zu halten.']});
+Object.assign(WX,{
+ knolle_weiss:['Champignons haben nie eine Knolle in einer Scheide, und ihre Lamellen werden rosa und später braun.','Amanita virosa','„virosa“ heißt giftig. Schon ein einziger Pilz kann für einen Menschen tödlich sein.'],
+ kartoffelbovist:['Er ist ein Partner von Bäumen, er lebt an ihren Wurzeln wie ein Steinpilz.','Scleroderma citrinum','Manchmal wächst auf ihm ein seltener Pilz, der Schmarotzer-Röhrling.'],
+ lacktrichterling:['Er kann Arsen aus dem Boden sammeln. Darum isst man ihn nur selten und nicht in großen Mengen.','Laccaria amethystina','„amethystina“ kommt vom lila Edelstein Amethyst.'],
+ grauwulst:['Beim Pantherpilz ist die Knolle mit einem scharfen Rand versehen, und der Ring ist glatt.','Amanita excelsa','„excelsa“ heißt hoch. Er kann über 15 Zentimeter hoch werden.'],
+ koralle:['Die Bauchweh-Koralle sieht ähnlich aus und macht Durchfall. Nur Fachleute können sie unterscheiden.','Ramaria aurea','Korallen sind mit den Pfifferlingen verwandt, nicht mit Korallen im Meer.'],
+ stinkmorchel:['Das junge Hexenei ist innen geleeartig. In manchen Ländern isst man es sogar.','Phallus impudicus','Ihr Geruch ist bis zu 30 Meter weit zu riechen.'],
+ pirol:['Er überwintert in Afrika und kommt erst im Mai zu uns zurück.','Oriolus oriolus','Sein Nest hängt wie eine Hängematte in einer Astgabel.'],
+ ziegenmelker:['Früher glaubte man, er melke nachts die Ziegen. Daher kommt sein Name. Er fängt aber nur Insekten um die Tiere herum.','Caprimulgus europaeus','Er baut kein Nest. Er legt seine zwei Eier einfach auf den Boden.'],
+ aurorafalter:['Das Weibchen hat keine orangen Spitzen und sieht aus wie ein Weißling.','Anthocharis cardamines','Auf der Unterseite seiner Hinterflügel hat er ein grünes Moosmuster. Damit ist er in Blüten gut getarnt.'],
+ stinkwanze:['Sie saugt an Pflanzensäften und lebt gern auf Brombeeren und Haselsträuchern.','Palomena prasina','Wer eine Beere mit ihrem Geruch erwischt, schmeckt das lange.'],
+ engerling:['Er häutet sich mehrmals, verpuppt sich dann im Boden und schlüpft im Frühling als Maikäfer.','Melolontha (Larve)','Früher gab es so viele Engerlinge, dass sie ganze Felder kahl fraßen.'],
+ mistkaefer:['Er gräbt Gänge bis zu einem halben Meter tief und füllt sie mit Kot als Futter für seine Larven.','Anoplotrupes stercorosus','Er riecht Kot und Pilze schon von weitem und fliegt gezielt hin.']});
+VQ.push(
+ {id:'weiss',a:'knolle_weiss',b:'champ',q:'Woran unterscheidest du Weißen Knollenblätterpilz und Champignon?',
+  o:['Der Knollenblätterpilz hat immer weiße Lamellen und eine Knolle in einer Scheide. Beim Champignon werden die Lamellen rosa und dann braun.','Der Champignon hat eine Knolle am Stiel.','Der Knollenblätterpilz ist immer grün.'],
+  x:'Das ist die <b>gefährlichste Verwechslung</b> überhaupt. Merke: Weiße Pilze mit <b>weißen Lamellen</b> und einer <b>Knolle</b> nie sammeln! Immer den ganzen Stiel mit herausdrehen, damit man die Knolle sieht.'},
+ {id:'kartoffel',a:'kartoffelbovist',b:'bovist',q:'Woran unterscheidest du Kartoffelbovist und essbaren Bovist?',
+  o:['Der Kartoffelbovist hat eine harte, rissige Schale und ist innen schwarz-violett. Ein essbarer Bovist ist innen rein weiß.','Der Kartoffelbovist ist innen weiß und weich.','Beide sind giftig.'],
+  x:'Jeden Bovist <b>aufschneiden</b>! Nur wenn er innen ganz weiß ist, kann man ihn essen. So erkennt man auch einen jungen Knollenblätterpilz im Ei, der innen schon die Form eines Pilzes zeigt.'},
+ {id:'lila',a:'lacktrichterling',b:'roetelritterling',q:'Woran unterscheidest du Lacktrichterling und Violetten Rötelritterling?',
+  o:['Der Lacktrichterling ist klein und dünn mit dicken, weit stehenden Lamellen. Der Rötelritterling ist groß und fleischig.','Der Rötelritterling ist winzig.','Der Lacktrichterling ist gelb.'],
+  x:'Beide sind lila. Der <b>Lacktrichterling</b> ist ein Zwerg mit dünnem Stiel. Der <b>Rötelritterling</b> wird so groß wie eine Hand und wächst spät im Jahr.'},
+ {id:'wulst',a:'grauwulst',b:'panther',q:'Woran unterscheidest du Grauen Wulstling und Pantherpilz?',
+  o:['Der Graue Wulstling hat einen Ring mit feinen Rillen. Der Pantherpilz hat einen glatten Ring und eine Knolle mit scharfem Rand.','Der Pantherpilz hat einen roten Hut.','Der Graue Wulstling hat keinen Ring.'],
+  x:'Die Unterschiede sind klein, und der <b>Pantherpilz</b> ist stark giftig. Darum lassen Anfänger den <b>Grauen Wulstling</b> immer stehen.'},
+ {id:'koralle',a:'koralle',b:'glucke',q:'Woran unterscheidest du Goldgelbe Koralle und Krause Glucke?',
+  o:['Die Koralle hat aufrechte, gelbe Äste. Die Glucke sieht aus wie ein heller Badeschwamm mit gewellten Lappen.','Die Glucke ist leuchtend gelb.','Die Koralle wächst nur im Meer.'],
+  x:'Die <b>Krause Glucke</b> wächst am Fuß von Kiefern und ist ein guter Speisepilz. Gelbe <b>Korallen</b> lässt man stehen, weil viele ähnliche Arten Bauchweh machen.'},
+ {id:'stinkmorchel',a:'stinkmorchel',b:'morchel',q:'Ist die Stinkmorchel eine Morchel?',
+  o:['Nein. Sie hat einen schleimigen, grünen Kopf und stinkt nach Aas. Die Speisemorchel hat einen hohlen Hut mit Waben und wächst im Frühling.','Ja, sie ist eine alte Speisemorchel.','Ja, sie riecht nur im Regen.'],
+  x:'Die <b>Stinkmorchel</b> wächst im Sommer und Herbst aus einem „Hexenei“. Die <b>Speisemorchel</b> gibt es nur im Frühling. Beide haben einen Hut mit Mustern, sonst aber nichts gemeinsam.'},
+ {id:'aurora',a:'aurorafalter',b:'zitronenfalter',q:'Woran erkennst du den Aurorafalter im Frühling?',
+  o:['Er ist weiß mit leuchtend orangen Flügelspitzen. Der Zitronenfalter ist ganz gelb.','Er ist ganz gelb wie eine Zitrone.','Er hat große Augenflecken.'],
+  x:'Im Frühling fliegen beide gleichzeitig. Nur das Männchen des <b>Aurorafalters</b> hat die orangen Spitzen. Das Männchen des <b>Zitronenfalters</b> ist zitronengelb, das Weibchen blass grünlich.'});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';

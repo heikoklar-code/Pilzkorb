@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein.
+
+1. nebelkappe.png: Nebelkappe, ganzer Pilz, großer grauer Hut mit weißlichem Reif, dicker heller Stiel, cremeweiße Lamellen
+2. gruenling.png: Grünling, ganzer Pilz, gelbgrüner Hut mit braunerer Mitte, schwefelgelbe Lamellen und gelber Stiel
+3. rotfussroehrling.png: Rotfußröhrling, ganzer Pilz, olivbrauner Hut mit feinen Rissen, durch die es rötlich schimmert, gelbe Röhren, Stiel unten rot
+4. riesenporling.png: Riesenporling, großer Büschel aus fächerförmigen, braun gezonten Hüten am Fuß eines Buchenstamms
+5. iltis.png: Iltis in Seitenansicht, dunkelbraun mit hellem Unterfell und weiß-schwarzer Gesichtsmaske
+6. mufflon.png: Mufflon-Widder in Seitenansicht, rotbraun mit hellem Sattelfleck und großen, schneckenförmig gebogenen Hörnern
+7. mausohr.png: Großes Mausohr (Fledermaus) im Flug von vorne, braun-grau mit großen Ohren und weißlichem Bauch
+8. sperlingskauz.png: Sperlingskauz auf einem Fichtenast, winzige Eule, braun mit weißen Punkten, gelbe Augen, ohne Federohren
+9. gimpel.png: Gimpel-Männchen (Dompfaff) auf einem verschneiten Zweig, rosa-rote Brust, schwarze Kappe, grauer Rücken
+10. hohltaube.png: Hohltaube auf einem Ast, blaugrau ohne weißen Halsfleck, dunkle Augen, grün schillernder Hals
+11. heldbock.png: Großer Eichenbock (Heldbock) von oben, schwarzbraun, mit sehr langen, gegliederten Fühlern
+12. ameisenloewe.png: Ameisenlöwe (Larve der Ameisenjungfer) von oben, graubraun und behaart, mit großen sichelförmigen Zangen, auf etwas Sand
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie10_Pilzkorb.zip
