@@ -98,6 +98,18 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .bubble{background:#fff;border-radius:16px;padding:10px 14px}
 .row{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
 .row svg{width:46px;height:46px;flex:none}
+#nachtC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:#0b1020;touch-action:none;user-select:none}
+.nbg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.6) saturate(.55)}
+.ndark{position:absolute;inset:0;z-index:2;pointer-events:none}.nlamp{position:absolute;z-index:2;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:radial-gradient(#fff3c4,rgba(255,200,90,0) 70%);pointer-events:none}
+.ntier{position:absolute;z-index:1;width:min(84px,24vh);height:min(84px,24vh);transform:translate(-50%,-50%);cursor:pointer}.ntier img{width:100%;height:100%;pointer-events:none}.ntier.done{opacity:.35;pointer-events:none}
+.ntier.fly{animation:nfly 5s ease-in-out infinite alternate}@keyframes nfly{from{transform:translate(calc(-50% - 30px),calc(-50% - 8px))}to{transform:translate(calc(-50% + 30px),calc(-50% + 8px))}}
+.neyes{position:absolute;z-index:3;width:14px;height:6px;margin:-3px 0 0 -7px;pointer-events:none;background:radial-gradient(circle at 3px 3px,#ffe27a 0 2px,transparent 3px),radial-gradient(circle at 11px 3px,#ffe27a 0 2px,transparent 3px);animation:nblink 4s infinite}@keyframes nblink{0%,92%,100%{opacity:.9}95%{opacity:0}}
+.nhud{position:absolute;left:10px;right:10px;top:8px;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#fbefd5;font:800 16px Grandstander,sans-serif;pointer-events:none;text-shadow:0 1px 3px #000}.nhud .go{pointer-events:auto;min-height:38px;font-size:15px;padding:0 14px}
+.ntip{position:absolute;left:10px;bottom:6px;z-index:4;display:flex;align-items:center;gap:6px;color:#fbefd5;font-size:13px;max-width:62%;pointer-events:none;text-shadow:0 1px 3px #000}.ntip svg{width:40px;height:40px;flex:none}
+.nbox{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(4,8,20,.55)}.nbox>div{background:#fbf1dc;border-radius:16px;padding:10px 16px;width:min(94%,680px);max-height:94%;overflow:auto;color:#3d2a12}.nbox h2{margin:0 0 6px;font-size:22px}
+.nrow{display:flex;align-items:center;gap:14px}.nrow>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.nrow p{margin:4px 0}.nrow .small{font-size:13px;opacity:.8}.nrow .wqo{display:flex;flex-direction:column;gap:6px}.nrow .wqo .go{min-height:38px;font-size:15px;text-align:left;line-height:1.2;padding:6px 12px}
+#rpC{width:min(100%,780px);padding:12px 16px}#rpC h2{margin:0 0 6px;font-size:22px}#rpC small{display:block;font-size:12px;opacity:.75;margin-top:4px}
+.tpal{display:flex;align-items:center;justify-content:center;gap:4px;margin:8px 0 2px}.tpal figure{margin:0;text-align:center;opacity:.3;filter:grayscale(1)}.tpal figure.on{opacity:1;filter:none}.tpal figure.cur{opacity:.75;filter:none}.tpal svg{width:46px;height:46px;display:block;margin:auto}.tpal figcaption{font-size:11px;font-weight:700}.tpal b{color:#c8642a}
 .vqrow{display:flex;gap:12px;align-items:flex-start}.vqq{flex:1;min-width:0}.vqq p{margin:2px 0 8px}.vq .wqo .go{width:100%;line-height:1.25;padding:6px 12px}.vqp{flex:0 0 auto;display:flex;align-items:center;gap:4px;margin:4px 0}.vqp figure{margin:0;text-align:center;width:104px}.vqp svg{width:96px;height:96px;display:block;margin:0 auto}.vqp figcaption{font-weight:800;font-size:14px;line-height:1.15;color:#3d2a12}.vqvs{font:800 16px Grandstander,sans-serif;color:#c8642a}.vqst{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 4px}.vqst span{margin-right:4px;font-size:14px}.vqst i{width:36px;height:36px;border-radius:50%;border:2px dashed #c8642a;display:grid;place-items:center;font:800 16px sans-serif;color:#c8642a;background:#fffaf0;overflow:hidden}.vqst i.on{border-style:solid;background:#fff1cc}.vqst i svg{width:32px;height:32px}.vq small{display:block;font-size:13px;color:#6b5a40}
 .wq{background:#fff;border:2px solid #c8642a;border-radius:14px;padding:10px 14px;margin:6px 0 10px}.wqh{font:800 17px Grandstander,sans-serif;color:#7a3b12}.wq p{margin:6px 0}.wqo{display:flex;flex-wrap:wrap;gap:8px}.wqo .go{min-height:40px;font-size:15px;padding:4px 14px;text-align:left}.wqo .go.ok{background:#3f7a2a;color:#fff}.wqo .go.bad{background:#b0301c;color:#fff}.wqr{font-size:15px}.wdu{display:block;color:#3f7a2a;font-style:normal;margin-top:3px}
 #angelC{position:relative;width:min(100%,860px);height:min(100%,420px);padding:0;overflow:hidden;background:linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e) center/cover;background-image:url(img/angelstelle.jpg),linear-gradient(#5d7d4a,#2f5d6e 45%,#24505e)}.awater{position:absolute;inset:0;cursor:pointer}.float{position:absolute;left:56%;top:40%;width:40px;height:80px;margin-left:-20px;animation:bob 2.4s ease-in-out infinite}.float.wig{animation:wig .5s ease-in-out}.float.bite{animation:dip .45s ease-in forwards}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@keyframes wig{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(6px) rotate(-9deg)}75%{transform:translateY(2px) rotate(9deg)}}@keyframes dip{to{transform:translateY(30px);opacity:.2}}.abox{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(251,241,220,.96);border-radius:16px;padding:10px 14px;max-height:calc(100% - 20px);overflow:auto}.abox h2{font-size:24px}.abox p{margin:4px 0 8px}.abox.small{display:flex;gap:12px;align-items:center}.abox.small p{flex:1;margin:0}.kdrow{display:flex;gap:10px;flex-wrap:wrap}.kd{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c8642a;border-radius:14px;padding:4px 12px 4px 6px;font:inherit;color:#4a3520;cursor:pointer;text-align:left;min-height:56px}.kd svg{width:48px;height:48px;flex:none}.kd b{display:block;font:800 16px Grandstander,sans-serif;color:#7a3b12}.kd small{display:block;font-size:12px;color:#6b5a44}.kd:disabled{opacity:.45;cursor:default}.afish{display:flex;gap:14px;align-items:center}.afish>svg{width:min(120px,30vh);height:min(120px,30vh);flex:none}.aX{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:2px solid #c8642a;background:#fbf1dc;color:#7a3b12;font:800 18px sans-serif;cursor:pointer;z-index:2}
@@ -184,6 +196,8 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
 <div class="panel" id="angelP"><div class="card" id="angelC"></div></div>
+<div class="panel" id="nachtP"><div class="card" id="nachtC"></div></div>
+<div class="panel" id="rpP"><div class="card" id="rpC"></div></div>
 <div class="panel" id="cookP"><div class="card" id="cookC"></div></div>
 <div class="panel" id="instP"><div class="card" id="instC"><h2>📲 So wird der Pilzkorb zur App</h2>
 <p class="instLead">Einmal einrichten, dann startet das Spiel immer <b>im Vollbild und im Querformat</b>, ohne Browserleiste.</p>
@@ -668,7 +682,7 @@ const genMap=()=>{
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se));if(tw.length&&R()<.3)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1);const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht;const unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
@@ -726,6 +740,8 @@ const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
   if(fern)s+=M.places.map(p=>p.spots.some(q=>SURP[q.it]&&!q.open)?`<g transform="translate(${X(p)-34*MK} ${Y(p)-104*MK}) scale(${MK})" pointer-events="none"><circle r="16" fill="#3f7a2a" stroke="#fff" stroke-width="3"/><g fill="#fff"><ellipse cy="4" rx="6" ry="5"/><circle cx="-7" cy="-4" r="3"/><circle cx="7" cy="-4" r="3"/><circle cx="-3" cy="-9" r="2.6"/><circle cx="3" cy="-9" r="2.6"/></g></g>`:'').join('');
   s+=(M.birds||[]).map((b,i)=>b.done?'':`<g class="pl" data-bird="${i}" tabindex="0" role="button" aria-label="Ein Vogel singt"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="26" fill="#fbf1dc" stroke="#3a6a8a" stroke-width="5"/><path d="M-5 10 V-12 L10 -15 V6" stroke="#3a6a8a" stroke-width="4" fill="none"/><circle cx="-9" cy="10" r="5.5" fill="#3a6a8a"/><circle cx="6" cy="6" r="5.5" fill="#3a6a8a"/></g></g></g>`).join('');
   s+=(M.kt||[]).map((b,i)=>b.done?'':`<g class="pl" data-kt="${i}" tabindex="0" role="button" aria-label="Ein kleines Tier"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${b.k}.webp" x="-22" y="-22" width="44" height="44"/></g></g></g>`).join('');
+  if(!M.rp)M.rp=mkRp(M.places);
+  if(rpShow())s+=`<g class="pl" data-rp="1" tabindex="0" role="button" aria-label="Brennnesseln"><g transform="translate(${X(M.rp)} ${Y(M.rp)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-62" y="-15" width="124" height="30" rx="15" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="18" fill="#3f6a1e">Brennnessel</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${['nessel','tpa_ei','tpa_raupe','tpa_puppe','tpa_schluepfen'][tpaSt().ph]||'nessel'}.webp" x="-23" y="-23" width="46" height="46"/></g></g></g>`;
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
   if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${M.angel.used<castsMax()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
@@ -757,11 +773,12 @@ $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)
   if(g.dataset&&g.dataset.angel){walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);return}
   if(g.dataset&&g.dataset.kt!=null){openKT(+g.dataset.kt);return}
   if(g.dataset&&g.dataset.stein){walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);return}
+  if(g.dataset&&g.dataset.rp){walk({x:st.map.rp.x,y:st.map.rp.y+.012},openRp);return}
   if(g.dataset&&g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
+  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.rp)walk({x:st.map.rp.x,y:st.map.rp.y+.012},openRp);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
@@ -950,7 +967,7 @@ const renderHut=talk=>{
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
     :'Hallo! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.');
   const body={korb:()=>korbHtml(res),wissen:wissenHtml,kueche:cookHtml,markt:marktHtml,tiere:tiereHtml}[htab]();
-  $('hutC').innerHTML=`<div class="hhead"><h2>Pilzberatung</h2><div class="tabs htabs">${HT.map(([k,n])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}">${n}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?erzBtnHtml():''}`
+  $('hutC').innerHTML=`<div class="hhead"><h2>Pilzberatung</h2><div class="tabs htabs">${HT.map(([k,n])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}">${n}</button>`).join('')}</div></div>${talk||htab==='korb'?`<div class="hutTop">${S.lady}<div class="bubble">${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?erzBtnHtml()+nachtBtnHtml():''}`
    +body
    +`<div class="acts"><button class="go alt" id="hutClose" type="button">Zurück zur Karte</button><button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button></div>${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}<small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>`;
   $('hutC').scrollTop=0};
@@ -1544,7 +1561,7 @@ const openKT=i=>{const b=st.map.kt&&st.map.kt[i];if(!b||b.done)return;kq={t:'ins
 const openStein=()=>{const s=st.map.stein;if(!s||s.used)return;const W=Object.keys(KT).filter(k=>KT[k].g==='b');
   kq={t:'stein',ph:'intro',list:shuffle(W).slice(0,3),i:0,ok:0};renderKQ();$('quizP').style.display='grid'};
 const kqAnswer=g=>{const q=kq,k=q.k,ok=g===k,v=KT[k];if(q.t==='ins')st.map.kt[q.i].done=1;
-  if(ok){const neu=ktAdd(k);q.ok=(q.ok||0)+1;st.score+=1;st.know+=1;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +1 Wissen.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
+  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}<p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
   else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. <p class="wdu">Wusstest du? ${rnd(WIS[k])}</p>`}
   save();hud();renderKQ()};
 const closeKQ=()=>{$('quizP').style.display='none';kq=null;drawMap()};
@@ -2070,10 +2087,12 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     CSTAGES.forEach((g,i)=>{if((st.cstage||0)>i)L.push({img:S.topf,n:g.n,t:g.t,from:'Gelernt bei der Pilzberatung'})});
     Object.entries(SHOP).forEach(([k,x])=>{if(own(k))L.push({img:S.lady,n:x.n,t:x.t,from:'Gekauft am Markt'})});
     L.unshift({img:S.me,n:'Titel: '+TITLES[tIdx()].n,t:`Am Markt sind deine Waren ${Math.round((TITLES[tIdx()].m-1)*100)} % mehr wert.`,from:`Dein Ruf: ${st.score} Punkte`});
+    if(tpaDone())L.push({img:S.tagpfauenauge,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Verwandlung des Tagpfauenauges ${st.tpa.n}-mal beobachtet`});
     if(st.vq&&vqAll())L.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Alle ${VQ.length} Stempel im Verwechslungsquiz`});
     if(natOn())L.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`${st.nat} geschützte Funde stehen gelassen`});
     if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
     const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-((st.fp||{})[k]||0);return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`${SURP[k].n}: noch ${need} Freundschaftspunkte`,soon:1}});
+    if(!tpaDone())soon.push({img:S.tpa_raupe,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Beobachte an den Brennnesseln die Verwandlung vom Ei zum Falter: ${tpaSt().ph} von 5 Schritten`,soon:1});
     if(!(st.vq&&vqAll()))soon.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Verwechslungsquiz bei der Beraterin: ${st.vq?vqDone():0} von ${VQ.length} Stempeln`,soon:1});
     if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
     $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei der Pilzberatung dazu und freunde dich mit den Tieren im Wald an.';
@@ -2086,7 +2105,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
       return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}${ok?wList(WIS[k])+wxHtml(k):''}</i></div>`}).join('')}
   else{const ks=Object.keys(SURP),f=ks.filter(k=>st.book[k]).length;
-    $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
+    $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. Manche Tiere triffst du nur bei der Nachtwanderung. Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
     $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
       return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c&&WIS[k]?`<i>${wList(WIS[k])}${wxHtml(k)}</i>`:''}${c?`<i>${c}× getroffen${SK[k]?` · Freundschaft ${(st.fp||{})[k]||0} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]} Freundschaftspunkten: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
 $('bookBtn').addEventListener('click',()=>{renderBook();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})});
@@ -2118,7 +2137,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21d';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-21e';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2142,6 +2161,114 @@ addEventListener('appinstalled',()=>{instEv=null;$('startAlt').innerHTML='<small
 $('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');
   if(fsOk){try{await (fsEl.requestFullscreen?fsEl.requestFullscreen({navigationUI:'hide'}):fsEl.webkitRequestFullscreen());try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){}}});
 $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
+// ===== Runde 7: Bildserie 3 – Nachtwanderung, Verwandlung des Tagpfauenauges, neue Quiz-Paare =====
+S.fspitz=`<svg viewBox="0 0 80 80">${MOTIV('fspitz')}</svg>`;S.buchbl=`<svg viewBox="0 0 80 80">${MOTIV('buchbl')}</svg>`;
+['laterne','zwergfledermaus','waldohreule','waldspitzmaus','ordensband','siebens_nacht','tpa_ei','tpa_raupe','tpa_puppe','tpa_schluepfen'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
+SHOP.laterne.t='Im Herbst und Winter wächst in jedem Waldstück ein Pilz mehr. Und du kannst auf Nachtwanderung gehen: Die Beraterin zeigt dir den Weg.';
+Object.assign(SURP,{
+ abendsegler:{n:'Großer Abendsegler',nacht:1,t:'Hoch über den Baumwipfeln jagt ein <b>Großer Abendsegler</b> im schnellen Flug nach Käfern.'},
+ zwergfledermaus:{n:'Zwergfledermaus',nacht:1,t:'Eine winzige <b>Zwergfledermaus</b> flattert im Zickzack um deine Laterne und fängt Mücken.'},
+ waldohreule:{n:'Waldohreule',nacht:1,p:2,t:'Auf einem Ast sitzt eine <b>Waldohreule</b> und stellt ihre langen Federohren auf. +2.'},
+ waldspitzmaus:{n:'Waldspitzmaus',nacht:1,t:'Im Laub raschelt eine <b>Waldspitzmaus</b> und schnuppert mit ihrer langen Nase.'},
+ ordensband:{n:'Rotes Ordensband',nacht:1,t:'Ein großer Nachtfalter landet an einem Stamm. Er öffnet die Flügel, und rote Bänder leuchten auf: ein <b>Rotes Ordensband</b>!'}});
+Object.assign(WIS,{
+ abendsegler:['Er ist eine unserer größten Fledermäuse und fliegt schon in der Abenddämmerung los.','Er jagt hoch über den Bäumen, schnell wie eine Schwalbe.','Den Tag verschläft er in alten Spechthöhlen.'],
+ zwergfledermaus:['Sie ist so klein, dass sie in eine Streichholzschachtel passt.','In einer Nacht fängt sie hunderte Mücken.','Sie findet ihre Beute im Dunkeln: Sie ruft und horcht auf das Echo.'],
+ waldohreule:['Ihre langen Federohren sind keine Ohren, sondern Federbüschel.','Sie hat leuchtend orange Augen.','Sie jagt vor allem Mäuse auf Wiesen und Lichtungen.'],
+ waldspitzmaus:['Sie ist keine Maus, sondern mit dem Igel und dem Maulwurf verwandt.','Sie hat eine lange, spitze und sehr bewegliche Nase.','Sie muss fast ständig fressen: Würmer, Käfer und Asseln.'],
+ ordensband:['In Ruhe sind die grauen Vorderflügel wie Baumrinde getarnt.','Wird er gestört, zeigt er blitzschnell die roten Hinterflügel. Das erschreckt Vögel.','Er fliegt im Spätsommer und Herbst in der Nacht.']});
+Object.assign(WX,{
+ abendsegler:['Im Herbst ziehen viele Abendsegler weit nach Südwesten, manchmal über 1000 Kilometer.','Nyctalus noctula','Er braucht alte Bäume mit Höhlen. Darum ist es wichtig, alte Höhlenbäume im Wald stehen zu lassen.'],
+ zwergfledermaus:['Ihre Rufe sind so hoch, dass Menschen sie nicht hören. Ein Fledermaus-Detektor macht sie hörbar.','Pipistrellus pipistrellus','Alle Fledermäuse sind bei uns streng geschützt. Ihre Schlafplätze darf man nicht stören.'],
+ waldohreule:['Im Winter schlafen oft viele Waldohreulen zusammen in einem Baum, manchmal sogar mitten im Dorf.','Asio otus','Sie baut kein eigenes Nest, sondern brütet in alten Nestern von Krähen oder Elstern.'],
+ waldspitzmaus:['Ihre Zahnspitzen sind rotbraun. Eisen darin macht sie härter.','Sorex araneus','Katzen fangen Spitzmäuse, fressen sie aber meist nicht, weil sie streng riechen.'],
+ ordensband:['Seine Raupen fressen Blätter von Weiden und Pappeln.','Catocala nupta','Nachtfalter bestäuben in der Nacht Blüten, und sie sind Futter für Fledermäuse.']});
+// --- Neue Paare im Verwechslungsquiz ---
+VQ.push(
+ {id:'fleder',a:'abendsegler',b:'zwergfledermaus',q:'Woran unterscheidest du Großen Abendsegler und Zwergfledermaus?',
+  o:['Der Abendsegler ist viel größer und jagt hoch über den Bäumen. Die Zwergfledermaus ist winzig und flattert tief im Zickzack.','Die Zwergfledermaus hat riesige Ohren, so lang wie ihr Körper.','Der Abendsegler fliegt nur am Tag.'],
+  x:'Der <b>Abendsegler</b> hat fast 40 Zentimeter Flügelspannweite. Die <b>Zwergfledermaus</b> wiegt nur etwa 5 Gramm, so viel wie zwei Stück Würfelzucker. Riesige Ohren hat übrigens das Braune Langohr.'},
+ {id:'eulen',a:'waldohreule',b:'uhu',q:'Woran unterscheidest du Waldohreule und Uhu?',
+  o:['Der Uhu ist etwa doppelt so groß. Federohren und orange Augen haben beide.','Nur die Waldohreule hat Federohren.','Der Uhu hat schwarze Augen.'],
+  x:'Beide haben <b>Federohren</b> und <b>orange Augen</b>. Der Uhu ist aber ein Riese: Er ist fast doppelt so groß wie die Waldohreule. Der Waldkauz dagegen hat gar keine Federohren und schwarze Augen.'},
+ {id:'spitz',a:'waldspitzmaus',b:'waldmaus',q:'Woran unterscheidest du Waldspitzmaus und Waldmaus?',
+  o:['Die Spitzmaus hat eine lange, spitze Nase und winzige Augen und Ohren. Die Waldmaus hat große Augen und Ohren.','Die Spitzmaus hat einen buschigen Schwanz.','Die Waldmaus ist viel kleiner als die Spitzmaus.'],
+  x:'Die <b>Spitzmaus</b> ist gar keine Maus, sondern ein Verwandter des Igels. Sie frisst Insekten und Würmer. Die <b>Waldmaus</b> ist ein Nagetier und frisst Samen und Nüsse.'});
+// --- Nachtwanderung mit der Laterne ---
+const NACHT={abendsegler:[2,3,0],zwergfledermaus:[2,3,0],langohr:[2,3,0],ordensband:[3,0],leuchtkaefer:[3],waldohreule:[0,1,2,3],waldspitzmaus:[0,1,2,3],eule:[0,1,2,3],uhu:[0,1,2,3],siebens:[3],igel:[2,3,0],dachs:[0,1,2,3],fuchs:[0,1,2,3]};
+const NFLY=['abendsegler','zwergfledermaus','langohr','ordensband','leuchtkaefer'];
+const nImg=k=>`img/motive/${k==='siebens'?'siebens_nacht':k}.webp`;
+let nw=null;
+const nachtBtnHtml=()=>{if(!own('laterne'))return `<p class="hint">🏮 Mit einer <b>Laterne</b> vom Markt kannst du auf <b>Nachtwanderung</b> gehen und Tiere der Nacht entdecken.</p>`;
+  return st.nw===st.lvl?`<button class="erzBtn" type="button" disabled><i>🏮</i><span><b>Nachtwanderung</b>In diesem Waldstück warst du schon nachts unterwegs. Im nächsten Waldstück geht es wieder los.</span></button>`
+   :`<button class="erzBtn" type="button" data-nacht="1"><i>🏮</i><span><b>Nachtwanderung mit der Laterne</b>Wenn es dunkel wird, wachen andere Tiere auf. Komm mit in den nächtlichen Wald!</span></button>`};
+const openNacht=()=>{const se=sea(),ks=shuffle(Object.keys(NACHT).filter(k=>NACHT[k].includes(se))).slice(0,4),p=rnd(st.map.places),pos=[];
+  ks.forEach(k=>{let q,tr=0;do{q={x:12+R()*76,y:30+R()*50};tr++}while(tr<200&&pos.some(o=>Math.hypot(o.x-q.x,(o.y-q.y)*.6)<18));pos.push(q)});
+  nw={ph:'intro',ks,pos,done:[],ok:0,bg:photo(p.t,se)||'img/lichtung.jpg',pn:T[p.t].n,lx:50,ly:60,q:null};st.nw=st.lvl;save();
+  $('hutP').style.display='none';renderNacht();$('nachtP').style.display='grid'};
+const nLit=()=>{const c=$('nachtC'),W=c.clientWidth,H=c.clientHeight;return nw.ks.map((k,i)=>{const el=c.querySelector(`[data-nt="${i}"]`);if(!el)return false;const r=el.getBoundingClientRect(),b=c.getBoundingClientRect();
+  return Math.hypot(r.left+r.width/2-b.left-nw.lx/100*W,r.top+r.height/2-b.top-nw.ly/100*H)<95})};
+const nLight=()=>{const d=$('nachtC').querySelector('.ndark');if(d)d.style.background=`radial-gradient(circle 95px at ${nw.lx}% ${nw.ly}%,rgba(255,214,140,.10) 0,rgba(255,214,140,.05) 60%,rgba(4,8,20,.96) 100%)`;
+  const l=$('nachtC').querySelector('.nlamp');if(l){l.style.left=nw.lx+'%';l.style.top=nw.ly+'%'}};
+const renderNacht=()=>{const n=nw,c=$('nachtC');let box='';
+  if(n.ph==='intro')box=`<div class="nbox"><div><h2>Nachtwanderung · ${n.pn}</h2><div class="nrow">${S.laterne}<div><p>Es wird dunkel im Wald. Jetzt wachen Fledermäuse, Eulen und Nachtfalter auf. Schieb das Licht deiner Laterne mit dem Finger über das Bild. Tippst du ein Tier im Licht an, kannst du es bestimmen.</p><p class="small">Im echten Wald gilt nachts: auf den Wegen bleiben, leise sein und Tiere nicht direkt anleuchten.</p></div></div><div class="acts"><button class="go" type="button" data-na="go">Los geht's</button></div></div></div>`;
+  else if(n.q){const k=n.q.k,r=n.q.res;box=`<div class="nbox"><div><h2>${r?nmOf(k):'Wer ist das?'}</h2><div class="nrow">${S[k==='siebens'?'siebens_nacht':k]}<div>${r?`<p>${r}</p><div class="acts"><button class="go" type="button" data-na="weiter">Weiter</button></div>`:`<div class="wqo">${n.q.o.map(x=>`<button class="go alt" type="button" data-nq="${x}">${nmOf(x)}</button>`).join('')}</div>`}</div></div></div></div>`}
+  else if(n.ph==='end')box=`<div class="nbox"><div><h2>Zurück an der Hütte</h2><div class="nrow">${S.laterne}<div><p>Du hast <b>${n.done.length} von ${n.ks.length}</b> Tieren der Nacht entdeckt und <b>${n.ok}</b> richtig bestimmt.${n.done.length===n.ks.length?' Alle gefunden: <b>+2 Wissen</b> extra!':''}</p><p class="small">Welche Tiere du nachts triffst, hängt von der Jahreszeit ab. Im Winter schlafen Fledermäuse und Igel.</p></div></div><div class="acts"><button class="go" type="button" data-na="close">Zur Karte</button></div></div></div>`;
+  c.innerHTML=`<div class="nbg" style="background-image:url(${n.bg})"></div>`+n.ks.map((k,i)=>`<div class="ntier ${NFLY.includes(k)?'fly':''} ${n.done.includes(i)?'done':''}" data-nt="${i}" style="left:${n.pos[i].x}%;top:${n.pos[i].y}%"><img src="${nImg(k)}" alt=""></div>`).join('')
+   +`<div class="ndark"></div><div class="nlamp"></div>`+n.ks.map((k,i)=>NFLY.includes(k)||n.done.includes(i)?'':`<i class="neyes" style="left:${n.pos[i].x}%;top:${n.pos[i].y-4}%"></i>`).join('')
+   +`<div class="nhud"><span>🏮 Nachtwanderung · ${n.done.length} von ${n.ks.length} entdeckt</span><button class="go alt" type="button" data-na="home">Nach Hause</button></div>`
+   +`<div class="ntip">${S.laterne}<span>Schieb das Licht über das Bild. Funkelnde Augen verraten manche Tiere.</span></div>`+box;
+  nLight()};
+const nachtMove=e=>{if(!nw||nw.ph!=='walk'||nw.q)return;const b=$('nachtC').getBoundingClientRect();nw.lx=Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));nw.ly=Math.max(0,Math.min(100,(e.clientY-b.top)/b.height*100));nLight()};
+const nachtAsk=i=>{const k=nw.ks[i],pool=Object.keys(NACHT).filter(x=>x!==k);nw.q={i,k,o:shuffle([k,...shuffle(pool).slice(0,2)]),res:null};beep(700,.06,'triangle');renderNacht()};
+const nachtAnswer=g=>{const q=nw.q,k=q.k,ok=g===k;nw.done.push(q.i);let neu=false;
+  if(ok){nw.ok++;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1;st.score+=SURP[k].p||0}
+    st.score+=1;st.know+=1;tune([880,1100,1320])}else beep(260,.25,'square',200);
+  const t=(KT[k]||SURP[k]).t.replace(/ \+\d\.$/,'');
+  q.res=(ok?`<b>Richtig! +1 Punkt, +1 Wissen.</b>${neu?' <b>Neu im Fundbuch!</b>':''} `:`<b>Leider nicht.</b> Das ist: <b>${nmOf(k)}</b>. `)+t+`<br><i class="wdu">Wusstest du? ${rnd(WIS[k])}</i>`;save();hud();renderNacht()};
+const nachtEnd=()=>{if(nw.ph==='end')return;nw.ph='end';nw.q=null;if(nw.done.length===nw.ks.length)st.know+=2;save();hud();tune([523,659,784]);renderNacht()};
+const closeNacht=()=>{$('nachtP').style.display='none';const n=nw;nw=null;drawMap();if(n)say(`Die Nachtwanderung ist vorbei. Du hast ${n.ok} ${n.ok===1?'Tier':'Tiere'} der Nacht richtig bestimmt. Gute Nacht, Wald!`)};
+$('nachtC').addEventListener('pointerdown',e=>{if(!nw||nw.ph!=='walk'||nw.q||e.target.closest('button'))return;const t=e.target.closest('[data-nt]');
+  if(t){const i=+t.dataset.nt;if(nLit()[i]&&!nw.done.includes(i)){nachtAsk(i);return}}nachtMove(e)});
+$('nachtC').addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse')nachtMove(e)});
+$('nachtC').addEventListener('click',e=>{if(!nw)return;const a=e.target.closest('[data-na]'),q=e.target.closest('[data-nq]');
+  if(q&&nw.q&&!nw.q.res){nachtAnswer(q.dataset.nq);return}if(!a)return;const w=a.dataset.na;
+  if(w==='go'){nw.ph='walk';renderNacht()}else if(w==='weiter'){nw.q=null;if(nw.done.length===nw.ks.length)nachtEnd();else renderNacht()}else if(w==='home')nachtEnd();else if(w==='close')closeNacht()});
+$('hutC').addEventListener('click',e=>{if(e.target.closest('[data-nacht]')&&own('laterne')&&st.nw!==st.lvl)openNacht()});
+// --- Verwandlung des Tagpfauenauges an den Brennnesseln ---
+const TPA=[
+ {k:'tpa_ei',n:'Die Eier',t:'Unter einem Brennnesselblatt kleben viele winzige grüne Eier. Ein Tagpfauenauge hat sie hier abgelegt, oft über 100 Stück auf einmal!',
+  q:'Warum legt das Tagpfauenauge seine Eier auf Brennnesseln?',o:['Die Raupen fressen fast nur Brennnesselblätter.','Die Brennnessel wärmt die Eier.','Dort finden die Vögel sie leichter.']},
+ {k:'tpa_raupe',n:'Die Raupen',t:'Aus den Eiern sind schwarze, dornige Raupen geschlüpft. Sie fressen gemeinsam und wachsen schnell. Mehrmals streifen sie ihre zu eng gewordene Haut ab.',
+  q:'Was macht die Raupe, wenn ihre Haut zu eng wird?',o:['Sie häutet sich und streift die alte Haut ab.','Sie hört auf zu fressen und bleibt klein.','Sie wartet, bis die Haut von selbst wächst.']},
+ {k:'tpa_puppe',n:'Die Puppe',t:'Eine Raupe hat sich kopfüber an einen Stängel gehängt und in eine Puppe verwandelt. Von außen sieht man fast nichts. Aber drinnen baut sich der ganze Körper um.',
+  q:'Was passiert in der Puppe?',o:['Aus der Raupe wird ein Schmetterling mit Flügeln.','Die Raupe hält einen langen Winterschlaf.','Die Raupe legt darin ihre Eier.']},
+ {k:'tpa_schluepfen',n:'Das Schlüpfen',t:'Die Puppenhülle ist aufgeplatzt! Ein Tagpfauenauge krabbelt heraus. Seine Flügel sind noch weich und zerknittert. Es pumpt Blut hinein, bis sie glatt und fest sind.',
+  q:'Warum fliegt der Falter nicht sofort los?',o:['Seine Flügel müssen sich erst entfalten und fest werden.','Er hat noch keinen Hunger.','Er wartet auf seine Mutter.']},
+ {k:'tagpfauenauge',n:'Der Falter',t:'Das Tagpfauenauge breitet seine bunten Flügel aus und fliegt davon. Du hast die ganze Verwandlung beobachtet: Ei, Raupe, Puppe und Falter!'}];
+const TPAP=10;
+const tpaSt=()=>{st.tpa=st.tpa||{ph:0,n:0,lvl:-1};return st.tpa};
+const tpaDone=()=>!!(st.tpa&&st.tpa.n>0);
+const rpShow=()=>{const t=tpaSt(),se=sea();return t.lvl!==st.lvl&&(se===2||se===3||t.ph>0)};
+const mkRp=pl=>{const c=pl.filter(p=>['lichtung','bach','totholz','farn'].includes(p.t)),b=c.length?rnd(c):rnd(pl);return{x:Math.min(.95,b.x+.06),y:Math.max(.06,b.y-.05)}};
+let rp=null;
+const openRp=()=>{const t=tpaSt();if(t.lvl===st.lvl)return;const i=t.ph,s=TPA[i];rp={i,o:s.o?shuffle([0,1,2]):null,res:null};renderRp();$('rpP').style.display='grid';beep(700,.06,'triangle')};
+const renderRp=()=>{const s=TPA[rp.i],t=tpaSt();
+  const line=`<div class="tpal">${TPA.map((x,j)=>`<figure class="${j<rp.i||(j===rp.i&&(rp.res||!x.o))?'on':j===rp.i?'cur':''}">${S[x.k]}<figcaption>${['Ei','Raupe','Puppe','Schlüpfen','Falter'][j]}</figcaption></figure>`).join('<b>›</b>')}</div>`;
+  $('rpC').innerHTML=`<h2>An den Brennnesseln · ${s.n}</h2><div class="nrow">${S[s.k]}<div><p>${s.t}</p>`
+   +(s.o?(rp.res?`<p class="wqr">${rp.res}</p><div class="acts"><button class="go" type="button" data-rp="close">Weiter</button></div>`
+      :`<p><b>${s.q}</b></p><div class="wqo">${rp.o.map(j=>`<button class="go alt" type="button" data-rpa="${j}">${s.o[j]}</button>`).join('')}</div>`)
+     :`<p class="wqr"><b>Geschafft! +${TPAP} Punkte, +5 Wissen.</b>${t.n?'':' Neue Fähigkeit: <b>Schmetterlingsfreund</b>. Insekten auf der Karte bringen jetzt +1 Wissen mehr.'}</p><div class="acts"><button class="go" type="button" data-rp="fertig">Dem Falter nachschauen</button></div>`)
+   +`</div></div>${line}<small>In jedem neuen Waldstück geht es einen Schritt weiter. Neue Eier findest du nur im Frühling und Sommer.</small>`};
+const closeRp=()=>{$('rpP').style.display='none';rp=null;drawMap()};
+$('rpC').addEventListener('click',e=>{if(!rp)return;const a=e.target.closest('[data-rpa]'),t=tpaSt(),s=TPA[rp.i];
+  if(a&&!rp.res){const ok=+a.dataset.rpa===0;t.lvl=st.lvl;t.ph=rp.i+1;if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
+    rp.res=ok?'<b>Richtig! +2 Wissen.</b> '+s.o[0]:`<b>Nicht ganz.</b> Richtig ist: ${s.o[0]}`;rp.res+=' Schau im nächsten Waldstück wieder vorbei!';save();hud();renderRp();return}
+  const c=e.target.closest('[data-rp]');if(!c)return;
+  if(c.dataset.rp==='fertig'){const first=!t.n;t.n++;t.ph=0;t.lvl=st.lvl;st.score+=TPAP;st.know+=5;ktAdd('tagpfauenauge');save();hud();closeRp();tune([660,880,1100,1320]);
+    if(first)cele(S.tagpfauenauge,'Schmetterlingsfreund','Verwandlung vom Ei zum Falter beobachtet','Du weißt jetzt, wie aus einem winzigen Ei ein Schmetterling wird. Insekten, die du auf der Karte bestimmst, bringen ab jetzt <b>+1 Wissen</b> mehr.');
+    else say(`Das Tagpfauenauge fliegt davon. Du hast die Verwandlung schon ${t.n}-mal beobachtet: <b>+${TPAP} Punkte, +5 Wissen</b>.`);return}
+  if(c.dataset.rp==='close')closeRp()});
 // ===== Spielstand sichern und laden =====
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
@@ -2163,6 +2290,8 @@ $('reset').addEventListener('click',()=>{if(!rsQ){rsQ=1;$('reset').textContent='
 $('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent=sound?'Ton aus':'Ton an';if(sound)beep(660,.15)});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;
   if($('erzP').style.display==='grid'){closeErz();return}
+  if($('nachtP').style.display==='grid'){if(nw&&nw.ph!=='end'&&!nw.q)nachtEnd();else closeNacht();return}
+  if($('rpP').style.display==='grid'){closeRp();return}
   if($('quizP').style.display==='grid'){if(kq)closeKQ();else closeQuiz();return}
   if($('angelP').style.display==='grid'){closeAngel();return}
   if($('book').style.display==='grid')$('book').style.display='none';else if($('hutP').style.display==='grid'){$('hutP').style.display='none';drawMap()}else if(cur>=0)closeScene()});
