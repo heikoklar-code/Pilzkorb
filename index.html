@@ -184,7 +184,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <body>
 <header>
 <h1>Wissenshof</h1>
-<div class="hud"><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
+<div class="hud"><span><b id="mo"></b></span><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
 <div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">Fundbuch</button><button class="sm" id="snd" type="button">Ton an</button></div>
 </header>
 <button id="updBar" type="button" hidden>Neue Version da! Hier tippen zum Laden. Dein Spielstand bleibt erhalten.</button><div id="wbT" role="status" aria-live="polite"></div><div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Wissenshof</h2><p class="stSub">Teil 1: Der Pilzkorb</p><p id="startTxt">Ein ruhiges Sammelspiel im Wald, mit altem Wissen von Oma und Opa.</p><small id="verTxt"></small><small id="saveInfo"></small><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><div class="stRow"><button class="go alt" id="howBtn" type="button">📲 Als App installieren</button><a class="go alt" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a></div></div></div>
@@ -668,7 +668,14 @@ const beep=(f,d,type='sine',f2)=>{if(!sound)return;try{ac=ac||new AudioContext()
   o.connect(g).connect(ac.destination);o.start(n);o.stop(n+d)}catch(e){}};
 const tune=ns=>ns.forEach((f,i)=>setTimeout(()=>beep(f,.18,'triangle'),i*120));
 const area=()=>AREAS[st.lvl%AREAS.length];
-const sea=()=>Math.floor(st.lvl/4)%4;
+// Ein Waldstück ist ein Monat. Das Spiel beginnt im September. mon(): 0 = Januar … 11 = Dezember
+const MON=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const mon=()=>(8+st.lvl)%12;
+// Jahreszeit aus dem Monat: 0 Herbst (Sep–Nov), 1 Winter (Dez–Feb), 2 Frühling (Mär–Mai), 3 Sommer (Jun–Aug)
+const sea=()=>[1,1,2,2,2,3,3,3,0,0,0,1][mon()];
+// Karte je Monat. Eigene Monatskarten (Serie 29/30) kommen hier hinein, solange gilt die Karte der Jahreszeit.
+const MONIMG=[null,null,null,null,null,null,null,null,null,null,null,null];
+const mapImg=()=>MONIMG[mon()]||MAPIMG[sea()];
 const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi&&!SP[k].pr;
 const isH=k=>SP[k]&&SP[k].h;
 const growingH=se=>Object.keys(SP).filter(k=>{const v=SP[k];return v.h&&!v.twin&&v.s.includes(se)&&(st.hstage||0)>=(v.hneed||0)});
@@ -736,8 +743,8 @@ const size=()=>{const m=$('map'),w=m.clientWidth||MW,h=m.clientHeight||MH;FOLLOW
   const sc=AX==='y'?w/MW:h/VH;MK=Math.min(2.4,Math.max(1,22/(40*sc)));camTo(st.pos)};
 const X=p=>p.x*MW,Y=p=>p.y*MH;
 const drawMap=()=>{size();const a=area(),se=sea(),M=st.map;
-  $('mapBg').style.backgroundImage=`url(${MAPIMG[se]})`;
-  let s=`<image href="${MAPIMG[se]}" width="${MW}" height="${MH}"/>`;
+  $('mapBg').style.backgroundImage=`url(${mapImg()})`;
+  let s=`<image href="${mapImg()}" width="${MW}" height="${MH}"/>`;
   if(a.eve)s+=`<rect width="${MW}" height="${MH}" fill="#e0805a" opacity=".2" style="mix-blend-mode:multiply"/>`;
   // Hütte
   const hx=X(HUT),hy=Y(HUT);
@@ -842,12 +849,12 @@ $('sceneSpots').addEventListener('click',e=>{const b=e.target.closest('.spot');i
 
 const allSpots=()=>st.map.places.flatMap(p=>p.spots);
 const leftHere=()=>allSpots().filter(s=>isM(s.it)&&!s.open).length;
-const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Im Fundbuch gibt es jetzt Wissen „Für Kenner“.':ti===3?' Im Fundbuch gibt es jetzt Wissen „Für Experten“.':''}${GESCH[ti]?` Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie im Fundbuch unter „Geschichten“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;wbNeu();
+const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Im Fundbuch gibt es jetzt Wissen „Für Kenner“.':ti===3?' Im Fundbuch gibt es jetzt Wissen „Für Experten“.':''}${GESCH[ti]?` Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie im Fundbuch unter „Geschichten“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
 const say=(html,icon)=>{$('mi').innerHTML=icon?S[icon]:'';$('mt').innerHTML=html;const m=$('msg');m.classList.remove('hide');clearTimeout(msgT);
   msgT=setTimeout(()=>m.classList.add('hide'),Math.min(8000,2500+m.textContent.length*40))};
 $('msg').addEventListener('click',()=>{clearTimeout(msgT);$('msg').classList.add('hide')});
-const where=()=>`<b>${SE[sea()].n}, ${area().n}.</b>`;
+const where=()=>`<b>${MON[mon()]}, ${area().n}.</b>`;
 
 const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.querySelector(`#sceneSpots .spot[data-s="${j}"]`);if(!b||s.open)return;
   s.open=1;b.classList.add('open');b.classList.remove('slime');b.querySelector('.sf')?.remove();const it=s.it,v=SP[it];
@@ -2087,7 +2094,7 @@ const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune
   let gard='';if(own('garten')){const g=growingH(sea()).filter(k=>!SP[k].prot);if(g.length){const k=rnd(g);st.vorrat[k]=(st.vorrat[k]||0)+1;gard=` Im Kräutergarten ist <b>${SP[k].n}</b> gewachsen.`}}
   const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');
   const gift=st.gift?` Das Eichhörnchen bringt dir einen <b>${SP[st.gift].n}</b> für den Korb.`:'';hud();
-  say(gard+(before!==se?`Die Jahreszeit wechselt: Es ist jetzt <b>${SE[se].n}</b>. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
+  say(gard+(before!==se?`Es ist jetzt <b>${MON[mon()]}</b>, der <b>${SE[se].n}</b> beginnt. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
 $('hutC').addEventListener('click',e=>{
   if(e.target.id==='hutClose'){$('hutP').style.display='none';drawMap();return}
   if(e.target.id==='nextBtn'){$('hutP').style.display='none';nextArea();return}
@@ -2161,7 +2168,7 @@ const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="
   if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken und unter dem morschen Ast.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
-  else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${SE[sea()].n}</b>.${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
+  else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${MON[mon()]}</b> (${SE[sea()].n}).${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
   else h=`<div class="abox"><div class="afish">${a.k?S[a.k]:''}<div><p>${a.msg}</p>${a.k&&WIS[a.k]?`<p class="wdu">Wusstest du? ${wdu(a.k)}</p>`:''}<div class="wqo">${left>0?'<button class="go" type="button" data-a="again">Nochmal auswerfen</button>':''}<button class="go alt" type="button" data-a="close">Zurück in den Wald</button></div></div></div></div>`;
   $('angelC').innerHTML=X_+h};
 const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:[]};renderAngel();$('angelP').style.display='grid'};
@@ -2273,7 +2280,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22r3';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-22r4';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
