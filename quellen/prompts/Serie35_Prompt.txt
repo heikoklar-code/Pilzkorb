@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Bachbewohner, Vögel und Bäume der Stufe 2 im Detail, damit man sie sicher erkennt.
+
+1. signalkrebs.png: Signalkrebs (amerikanischer Flusskrebs) von oben, Scheren groß im Bild: glatte, an der Unterseite rote Scheren. GANZ WICHTIG und deutlich zu sehen: an jedem Scherengelenk ein auffälliger WEISSER bis türkisfarbener Fleck, wie ein Signal
+2. edelkrebs_schere.png: Edelkrebs (heimischer Flusskrebs) von oben: dunkelbraune, raue, gekörnte Scheren, an der Unterseite rot, OHNE weißen Fleck am Gelenk
+3. aesche_flosse.png: Äsche von der Seite: silbrig-grauer Fisch mit kleinem Maul und einer auffällig großen, fahnenartigen Rückenflosse mit violett-roten Punkten
+4. groppe_stein.png: Groppe (Mühlkoppe) am Bachgrund zwischen Kieselsteinen: kleiner, bräunlich gefleckter Fisch mit breitem, flachem Kopf und großen Brustflossen, gut getarnt
+5. barsch_flosse.png: Flussbarsch von der Seite: grünliche Querstreifen, rote Bauch- und Afterflossen, die vordere Rückenflosse stachelig aufgestellt mit einem schwarzen Fleck am Ende
+6. buchfink_paar.png: Buchfink-Männchen und -Weibchen nebeneinander auf einem Ast: Männchen mit blaugrauem Kopf und rötlicher Brust, Weibchen schlicht graubraun, beide mit zwei weißen Flügelbinden
+7. zaunkoenig_nest.png: Kugelnest des Zaunkönigs aus Moos und Laub in einem Wurzelteller, mit seitlichem Eingangsloch, ein kleiner Zaunkönig mit gestelztem Schwanz davor
+8. ringeltaube_hals.png: Kopf und Hals einer Ringeltaube in Nahaufnahme: weißer Fleck seitlich am Hals, darüber grün-violett schimmernde Federn
+9. tanne_unten.png: Zweig der Weißtanne umgedreht, Blick auf die Unterseite: flache Nadeln mit ZWEI deutlich sichtbaren WEISSEN Streifen auf jeder Nadel, Nadelspitzen leicht eingekerbt
+10. hainbuche_frucht.png: Hainbuchenzweig mit hängenden Fruchtständen: kleine Nüsschen an dreilappigen, grünen Flügelblättern, dazu doppelt gesägte, gefaltete Blätter
+11. eberesche_beeren.png: Ebereschenzweig mit großen Dolden orange-roter Beeren und gefiederten Blättern
+12. hainbuche_rinde.png: Stamm einer Hainbuche in Nahaufnahme: glatte, graue Rinde mit typischen senkrechten Wülsten wie Muskelstränge
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie35_Pilzkorb.zip
