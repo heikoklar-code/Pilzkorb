@@ -67,17 +67,17 @@ Quellen: Wikipedia „Reh“, „Keimruhe“, „Wildverbiss“; Deutsche Wildti
 Quellen: Bundesjagdgesetz § 1 (Aneignungsrecht); Deutsche Wildtier Stiftung „Kitzrettung“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Bauern-Trick: Am **Abend vor dem Mähen** stellt man Stangen mit Tüten oder Flatterband in die Wiese. Die Unruhe bringt die Ricke dazu, ihr Kitz in der Nacht hinauszuführen.
-   - Frage: Was tun Landwirte am Abend vor dem Mähen, um Kitze zu schützen?
-   - ✔ Stangen mit Tüten oder Flatterband in die Wiese stellen · ✘ die Wiese bewässern · ✘ laute Musik die ganze Nacht laufen lassen
-2. Man mäht eine Wiese **von innen nach außen**. So können Rehe, Hasen und Vögel zum Rand hin fliehen und werden nicht in der Mitte eingeschlossen.
+1. Am **Vorabend des Mähens**, höchstens ein bis zwei Tage vorher, stellt man Scheuchen in die Wiese, zum Beispiel Stangen mit Knistertüten oder Flatterband. Die Unruhe soll die Ricke dazu bringen, die Wiese mit ihrem Kitz zu verlassen. Stehen die Scheuchen länger, **gewöhnen sich die Rehe daran**. Allein reicht das oft nicht. Am sichersten ist es, die Wiese zusätzlich direkt vor dem Mähen abzusuchen.
+   - Frage: Warum stellt man Scheuchen erst kurz vor dem Mähen auf?
+   - ✔ Sonst gewöhnen sich die Rehe daran. · ✘ Sonst weht der Wind sie weg. · ✘ Weil sie tagsüber verboten sind.
+2. Man mäht eine Wiese **von innen nach außen** und fährt langsam. Liegt eine Straße daneben, beginnt man an der Straße und mäht in Richtung Wald. So können Rehe, Hasen und Fasane fliehen und werden nicht in der Mitte eingeschlossen. ⚠ In Bayern ist das Mähen von außen nach innen bei Wiesen über 1 Hektar verboten.
    - Frage: In welcher Richtung mäht man eine Wiese tierfreundlich?
    - ✔ von innen nach außen · ✘ von außen nach innen · ✘ das ist egal
 3. Nach einem **Wildunfall**: Warnblinker an, Unfallstelle sichern, das Tier nicht anfassen und **nicht mitnehmen**, das wäre Wilderei. Dann die Polizei rufen. Ihre Bescheinigung braucht man für die Versicherung.
    - Frage: Was tust du nach einem Unfall mit einem Reh?
    - ✔ Stelle sichern, Tier liegen lassen, Polizei rufen · ✘ das Reh mitnehmen und essen · ✘ einfach weiterfahren
 
-Quellen: Deutsche Wildtier Stiftung „Kitzrettung“; Deutscher Jagdverband „Wildunfall“; Bundesjagdgesetz; Landwirtschaftskammern.
+Quellen: Hessisches Umweltministerium, Merkblatt „Wildtierschutz bei der Mahd“ (2023); LfL Bayern „Mäh-Knigge“; Sachsen LfULG „Praxisempfehlung tierschonende Mahd“; waldwissen.net „Strategien für die Rehkitzrettung“; Deutscher Jagdverband „Wildunfall“. (Mäh-Fakten geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im Frühling und Frühsommer gehören **Hunde an die Leine**, damit sie keine Kitze aufscheuchen. ⚠ Die genauen Zeiten und Regeln sind je nach Bundesland verschieden.
