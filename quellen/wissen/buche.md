@@ -1,0 +1,93 @@
+# Rotbuche (Fagus sylvatica)
+Kategorie: Bäume · Bild im Spiel: `b_buche`
+
+## Stufe 1 · Neuling · Erkennen und Sicherheit
+1. Ihre **Rinde ist glatt und silbergrau**, selbst bei sehr alten Bäumen.
+   - Frage: Wie sieht die Rinde einer Buche aus?
+   - ✔ glatt und silbergrau · ✘ tief zerfurcht und dunkel · ✘ weiß mit schwarzen Strichen
+2. Die Blätter sind eiförmig, haben einen **leicht gewellten Rand** und im Frühling feine Härchen am Rand.
+   - Frage: Woran erkennt man ein Buchenblatt?
+   - ✔ eiförmig mit leicht gewelltem Rand · ✘ gelappt wie eine Hand · ✘ lang und schmal wie eine Nadel
+3. Die Früchte heißen **Bucheckern**. Roh sollte man nur **wenige** essen, sonst gibt es Bauchweh. Geröstet sind sie gut bekömmlich.
+   - Frage: Was gilt für rohe Bucheckern?
+   - ✔ nur wenige essen, geröstet sind sie bekömmlich · ✘ man kann beliebig viele roh essen · ✘ sie sind tödlich giftig
+
+Quellen: Wikipedia „Rotbuche“; Schutzgemeinschaft Deutscher Wald (sdw.de) „Rotbuche“.
+
+## Stufe 2 · Lehrling · Wo und wann
+1. Ohne den Menschen wäre die Buche der **häufigste Baum in Deutschland**. Man nennt sie auch „Mutter des Waldes“.
+   - Frage: Welcher Baum wäre ohne den Menschen der häufigste in Deutschland?
+   - ✔ die Buche · ✘ die Fichte · ✘ die Palme
+2. Die dreikantigen Bucheckern reifen **im Herbst** in einer stacheligen Hülle.
+   - Frage: Wann fallen die Bucheckern?
+   - ✔ im Herbst · ✘ im Frühling · ✘ im Hochsommer
+3. Junge Buchen **vertragen viel Schatten**. Sie wachsen langsam unter den alten Bäumen und warten auf eine Lücke.
+   - Frage: Was können junge Buchen besonders gut?
+   - ✔ im Schatten der alten Bäume wachsen · ✘ nur in praller Sonne wachsen · ✘ im Wasser stehen
+
+Quellen: Bundesamt für Naturschutz „Buchenwälder“; Wikipedia „Rotbuche“; SDW.
+
+## Stufe 3 · Geselle · Sicher unterscheiden
+1. Die **Hainbuche** ist gar keine echte Buche, sie gehört zu den Birkengewächsen. Ihre Rinde hat Längswülste, und ihre Blätter sind doppelt gesägt.
+   - Frage: Ist die Hainbuche eine echte Buche?
+   - ✔ Nein, sie gehört zu den Birkengewächsen. · ✘ Ja, sie ist die Mutter der Rotbuche. · ✘ Ja, sie ist eine Buche mit Nadeln.
+2. Die **Blutbuche** mit ihren dunkelroten Blättern ist eine Form der Rotbuche. Man pflanzt sie gern in Parks.
+   - Frage: Was ist eine Blutbuche?
+   - ✔ eine Rotbuche mit dunkelroten Blättern · ✘ eine giftige Buche · ✘ eine Buche, die blutet, wenn man sie schneidet
+3. Sie heißt **Rotbuche**, weil ihr frisch geschnittenes **Holz rötlich** ist, nicht wegen der Blätter.
+   - Frage: Warum heißt sie Rotbuche?
+   - ✔ weil ihr Holz rötlich ist · ✘ weil ihre Blätter immer rot sind · ✘ weil ihre Rinde rot ist
+
+Quellen: Wikipedia „Hainbuche“, „Blutbuche“, „Rotbuche“.
+
+## Stufe 4 · Wandergeselle · Zusammenhänge
+1. Im Sommer ist der Buchenwald dunkel, und am Boden wächst wenig. Darum blühen dort im Frühling die **Frühblüher**, zum Beispiel **Bärlauch** und Buschwindröschen.
+   - Frage: Warum blüht Bärlauch im Buchenwald schon im Frühling?
+   - ✔ Im Sommer ist es unter den Buchen zu dunkel. · ✘ Buchen mögen keinen Bärlauch. · ✘ Im Sommer ist es dort zu nass.
+2. Alle paar Jahre tragen Buchen **besonders viele Bucheckern**. Das heißt **Mastjahr**. Dann gibt es danach mehr Wildschweine, Mäuse und Eichhörnchen.
+   - Frage: Was passiert nach einem Mastjahr der Buche?
+   - ✔ Es gibt mehr Wildschweine, Mäuse und Eichhörnchen. · ✘ Die Buchen sterben. · ✘ Es gibt keine Pilze mehr.
+3. Buchen haben **flache Wurzeln** und leiden in trockenen Sommern. Ihre dünne Rinde bekommt sogar **Sonnenbrand**, wenn plötzlich Licht darauf fällt.
+   - Frage: Was kann der dünnen Buchenrinde passieren?
+   - ✔ Sie bekommt Sonnenbrand. · ✘ Sie wird zu Stein. · ✘ Sie färbt sich blau.
+
+Quellen: Wikipedia „Mast (Botanik)“, „Rotbuche“; Thünen-Institut (thuenen.de) „Buche im Klimawandel“.
+
+## Stufe 5 · Meister · Nutzen und Verarbeiten
+1. Aus Bucheckern wurde in **Notzeiten Öl** gepresst, zum Beispiel nach den Weltkriegen. Ganze Familien sammelten dafür im Herbst.
+   - Frage: Was machte man früher in Notzeiten aus Bucheckern?
+   - ✔ Speiseöl · ✘ Mehl für Kuchen · ✘ Farbe für Stoffe
+2. Buchenholz ist hart und **brennt lange und gleichmäßig**. Es ist ein sehr gutes Brennholz und wird zum **Räuchern** genutzt.
+   - Frage: Wofür ist Buchenholz besonders beliebt?
+   - ✔ als Brennholz und zum Räuchern · ✘ für Boote, weil es nie fault · ✘ für Papierflieger
+3. Aus Buche macht man **Kochlöffel, Möbel und Werkzeugstiele**, weil das Holz fest ist und nicht splittert.
+   - Frage: Was macht man oft aus Buchenholz?
+   - ✔ Kochlöffel, Möbel und Werkzeugstiele · ✘ Fensterscheiben · ✘ Seile
+
+Quellen: Wikipedia „Buchenholz“, „Bucheckernöl“; Holzabsatzfonds / informationsdienst-holz.de.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Das Wort **„Buchstabe“** kommt von der Buche. Die Germanen ritzten Zeichen in Stäbe aus Buchenholz. Auch das Wort **„Buch“** ist damit verwandt.
+   - Frage: Welches Wort kommt von der Buche?
+   - ✔ Buchstabe · ✘ Bach · ✘ Bauch
+2. Weil die Rinde glatt bleibt, sieht man **eingeritzte Herzen und Namen** noch nach Jahrzehnten. Für den Baum ist das aber eine Wunde.
+   - Frage: Warum sieht man eingeritzte Zeichen in Buchen so lange?
+   - ✔ weil die glatte Rinde sie nicht überwächst · ✘ weil die Buche sie jedes Jahr nachmalt · ✘ weil sie nachts leuchten
+3. Eine alte Bauernregel sagt: **„Viele Bucheckern, strenger Winter.“** Das ist Volksglaube. Heute weiß man, dass eher das Wetter im Vorjahr die Mast bestimmt.
+   - Frage: Was sagt eine alte Bauernregel über viele Bucheckern?
+   - ✔ Es kommt ein strenger Winter. · ✘ Es kommt ein heißer Sommer. · ✘ Es gibt viele Steinpilze.
+
+Quellen: Duden Herkunftswörterbuch „Buchstabe“; Wikipedia „Rotbuche“ (Kultur); ⚠ Bauernregel aus Sammlungen, Herkunft unsicher.
+
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Alte Buchenwälder in Deutschland sind **UNESCO-Welterbe**, zum Beispiel Jasmund auf Rügen, Serrahn, der Hainich, der Kellerwald und Grumsin.
+   - Frage: Welche Auszeichnung haben alte Buchenwälder in Deutschland?
+   - ✔ Sie sind UNESCO-Welterbe. · ✘ Sie sind Freizeitparks. · ✘ Sie sind Baustellen.
+2. Die **trockenen Sommer** seit 2018 haben vielen Buchen geschadet. Förster pflanzen darum gemischte Wälder, die mehr aushalten.
+   - Frage: Was hat vielen Buchen seit 2018 geschadet?
+   - ✔ trockene, heiße Sommer · ✘ zu viel Schnee · ✘ zu viele Vögel
+3. Alte Buchen mit Höhlen sind **Wohnungen** für Schwarzspecht, Hohltaube und Fledermäuse. Solche **Habitatbäume** lässt man stehen.
+   - Frage: Warum lässt man alte Buchen mit Höhlen im Wald stehen?
+   - ✔ Spechte, Hohltauben und Fledermäuse wohnen darin. · ✘ weil man sie nicht fällen kann · ✘ weil sie bald wieder jung werden
+
+Quellen: UNESCO-Welterbe „Alte Buchenwälder und Buchenurwälder der Karpaten und anderer Regionen Europas“; Bundesamt für Naturschutz; Thünen-Institut.

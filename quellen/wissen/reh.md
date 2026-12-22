@@ -1,0 +1,93 @@
+# Reh (Capreolus capreolus)
+Kategorie: Tiere · Bild im Spiel: `reh`
+
+## Stufe 1 · Neuling · Erkennen und Sicherheit
+1. Das Reh ist die **kleinste Hirschart** bei uns. Im Sommer ist sein Fell rotbraun, im Winter graubraun.
+   - Frage: Welche Farbe hat das Fell des Rehs im Sommer?
+   - ✔ rotbraun · ✘ graubraun · ✘ schwarz mit weißen Flecken
+2. Am Hinterteil hat es einen **weißen Fleck**. Er heißt **Spiegel**. Auf der Flucht wird er groß und zeigt den anderen Rehen den Weg.
+   - Frage: Wie heißt der weiße Fleck am Hinterteil des Rehs?
+   - ✔ Spiegel · ✘ Fenster · ✘ Laterne
+3. Ein **Rehkitz**, das allein im Gras liegt, ist **nicht verlassen**. Die Mutter kommt zum Säugen zurück. Niemals anfassen, sonst nimmt sie es wegen des fremden Geruchs vielleicht nicht mehr an.
+   - Frage: Was tust du, wenn du ein Rehkitz allein im Gras findest?
+   - ✔ nicht anfassen und leise weggehen · ✘ es mit nach Hause nehmen · ✘ es streicheln, damit es keine Angst hat
+
+Quellen: Deutsche Wildtier Stiftung (deutschewildtierstiftung.de) „Reh“; Wikipedia „Reh“.
+
+## Stufe 2 · Lehrling · Wo und wann
+1. Rehe leben am liebsten dort, wo **Wald, Hecken und Felder** aneinandergrenzen. Dort finden sie Futter und Verstecke.
+   - Frage: Wo leben Rehe am liebsten?
+   - ✔ wo Wald, Hecken und Felder aneinandergrenzen · ✘ mitten im dunkelsten Wald · ✘ im Hochgebirge über den Wolken
+2. Man sieht sie vor allem **in der Morgen- und Abenddämmerung**.
+   - Frage: Wann sieht man Rehe am häufigsten?
+   - ✔ in der Morgen- und Abenddämmerung · ✘ mittags in der Sonne · ✘ nur um Mitternacht
+3. Die Kitze kommen **im Mai und Juni** zur Welt, oft als Zwillinge. Sie haben weiße Flecken als Tarnung.
+   - Frage: Wann kommen die Rehkitze zur Welt?
+   - ✔ im Mai und Juni · ✘ im Dezember · ✘ im September
+
+Quellen: Deutsche Wildtier Stiftung; Wikipedia „Reh“.
+
+## Stufe 3 · Geselle · Sicher unterscheiden
+1. Das Reh ist **nicht die Frau vom Hirsch**. Es ist eine eigene Art. Das Weibchen heißt **Ricke**, das Männchen **Bock**.
+   - Frage: Wie heißt das Weibchen beim Reh?
+   - ✔ Ricke · ✘ Hirschkuh · ✘ Bache
+2. Der **Rothirsch** ist viel größer, fast so hoch wie ein Pferd. Der **Damhirsch** hat ein geflecktes Fell und ein Geweih mit breiten Schaufeln.
+   - Frage: Woran erkennt man den Damhirsch?
+   - ✔ geflecktes Fell und Geweih mit Schaufeln · ✘ er ist kleiner als ein Reh · ✘ er hat gar kein Geweih
+3. Die **Spur** des Rehs ist schmal, etwa 4 bis 5 cm lang, mit zwei spitzen Hälften. Beim Wildschwein drücken sich dahinter noch zwei kleine Zehen ab.
+   - Frage: Woran unterscheidet man die Spur des Wildschweins von der des Rehs?
+   - ✔ Beim Wildschwein drücken sich hinten zwei kleine Zehen mit ab. · ✘ Die Rehspur ist rund wie ein Teller. · ✘ Das Reh hinterlässt keine Spuren.
+
+Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström: Tierspuren.
+
+## Stufe 4 · Wandergeselle · Zusammenhänge
+1. Nur der Bock trägt ein Geweih. Er **wirft es jeden Herbst ab** (Oktober bis Dezember), und im Winter wächst ein neues unter einer pelzigen Haut, dem Bast.
+   - Frage: Was passiert jedes Jahr mit dem Geweih des Rehbocks?
+   - ✔ Es fällt ab, und ein neues wächst nach. · ✘ Es wächst ein Leben lang weiter. · ✘ Es wird im Winter weich und lila.
+2. Rehe paaren sich im Hochsommer. Das Junge **ruht dann monatelang** und wächst erst ab Dezember weiter. So kommt es im Mai zur Welt, wenn es genug Futter gibt. Das nennt man **Keimruhe**.
+   - Frage: Warum kommen Rehkitze im Mai zur Welt, obwohl die Paarung im Sommer ist?
+   - ✔ Das Junge ruht monatelang und wächst erst ab Dezember weiter. · ✘ Rehe sind über zwei Jahre schwanger. · ✘ Die Kitze schlafen bis Mai im Ei.
+3. Rehe fressen gern **Knospen und junge Triebe**. Darum schützt man junge Bäume mit Zäunen oder Hüllen vor dem **Verbiss**.
+   - Frage: Warum stehen um junge Bäume oft Zäune?
+   - ✔ damit Rehe die Knospen nicht abfressen · ✘ damit die Bäume nicht umfallen · ✘ damit Kinder nicht hinaufklettern
+
+Quellen: Wikipedia „Reh“, „Keimruhe“, „Wildverbiss“; Deutsche Wildtier Stiftung.
+
+## Stufe 5 · Meister · Nutzen und Helfen
+1. Rehfleisch heißt **Wildbret**. Es ist sehr mager und kommt aus der Gegend. Der Jäger bringt es zum Beispiel zum Fleischer oder verkauft es selbst.
+   - Frage: Wie nennt man das Fleisch von Wildtieren?
+   - ✔ Wildbret · ✘ Waldschinken · ✘ Grünfleisch
+2. Ein abgeworfenes Geweih im Wald **gehört dem Jäger** des Gebiets. Wer es einfach mitnimmt, macht sich strafbar.
+   - Frage: Darfst du ein abgeworfenes Rehgeweih aus dem Wald mitnehmen?
+   - ✔ Nein, es gehört dem Jäger des Gebiets. · ✘ Ja, es gehört dem Finder. · ✘ Ja, aber nur im Winter.
+3. Vor dem Mähen suchen Landwirte und Helfer die Wiesen **nach Kitzen ab**, heute oft mit einer Drohne mit Wärmebild. So werden jedes Jahr viele Kitze gerettet.
+   - Frage: Wie retten Landwirte Kitze vor dem Mähen?
+   - ✔ Sie suchen die Wiese vorher ab, zum Beispiel mit einer Drohne. · ✘ Sie mähen besonders schnell. · ✘ Sie mähen nur nachts.
+
+Quellen: Bundesjagdgesetz § 1 (Aneignungsrecht); Deutsche Wildtier Stiftung „Kitzrettung“.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Erschrickt ein Reh, **bellt** es laut. Jäger sagen dazu „das Reh schreckt“.
+   - Frage: Welches Geräusch macht ein erschrockenes Reh?
+   - ✔ Es bellt. · ✘ Es miaut. · ✘ Es pfeift wie ein Vogel.
+2. In der **Jägersprache** heißen die Augen **Lichter**, die Ohren **Lauscher** und das Maul **Äser**.
+   - Frage: Was sind in der Jägersprache die „Lichter“ des Rehs?
+   - ✔ die Augen · ✘ die Ohren · ✘ die Hufe
+3. Bei der Paarung treibt der Bock die Ricke oft im Kreis. Im Gras bleiben dann runde Pfade. Früher nannte man sie **Hexenringe**.
+   - Frage: Was sind die „Hexenringe“ der Rehe?
+   - ✔ runde Pfade im Gras von der Paarungszeit · ✘ Ringe, die Rehe am Bein tragen · ✘ ein Schmuck aus Rehgeweih
+
+Quellen: Wikipedia „Jägersprache“, „Reh“; Deutscher Jagdverband (jagdverband.de).
+
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Im Frühling und Frühsommer gehören **Hunde an die Leine**, damit sie keine Kitze aufscheuchen. ⚠ Die genauen Zeiten und Regeln sind je nach Bundesland verschieden.
+   - Frage: Warum gehören Hunde im Frühling an die Leine?
+   - ✔ damit sie keine Rehkitze und Jungtiere aufscheuchen · ✘ weil sie sonst Bärlauch fressen · ✘ weil es im Frühling zu nass ist
+2. Steht ein Reh auf der Straße: **abblenden, hupen, bremsen**. Wo eines ist, kommen oft noch mehr.
+   - Frage: Was tust du, wenn nachts ein Reh auf der Straße steht?
+   - ✔ abblenden, hupen und bremsen · ✘ Fernlicht an und schnell vorbei · ✘ aussteigen und es streicheln
+3. Gibt es **zu viele Rehe**, kommen kaum junge Bäume hoch. Jäger und Förster sorgen gemeinsam dafür, dass Wald und Wild im Gleichgewicht bleiben.
+   - Frage: Was passiert, wenn es in einem Wald zu viele Rehe gibt?
+   - ✔ Es wachsen kaum junge Bäume nach. · ✘ Der Wald wird schneller groß. · ✘ Es gibt mehr Pilze.
+
+Quellen: Landesjagd- und Landeswaldgesetze; Deutscher Jagdverband „Wildunfall“; Bundesamt für Naturschutz.

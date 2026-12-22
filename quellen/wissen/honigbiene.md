@@ -1,0 +1,93 @@
+# Honigbiene (Apis mellifera)
+Kategorie: Insekten · Bild im Spiel: `honigbiene` · Opa ist Imker und hilft bei dieser Seite.
+
+## Stufe 1 · Neuling · Erkennen und Sicherheit
+1. Die Honigbiene ist etwa so lang wie ein Fingernagel breit ist (12 bis 15 mm). Sie ist **braun mit helleren Ringen** und dicht behaart.
+   - Frage: Wie sieht eine Honigbiene aus?
+   - ✔ braun mit helleren Ringen und behaart · ✘ leuchtend gelb-schwarz und ganz glatt · ✘ rot mit schwarzen Punkten
+2. Ihr Stachel hat **Widerhaken**. Sticht sie einen Menschen, bleibt er in der Haut stecken, und die Biene stirbt.
+   - Frage: Was passiert mit der Biene, wenn sie einen Menschen sticht?
+   - ✔ Der Stachel bleibt stecken, und sie stirbt. · ✘ Sie fliegt fröhlich weiter. · ✘ Ihr wächst sofort ein neuer Stachel.
+3. Nach einem Stich den **Stachel schnell herauskratzen**, zum Beispiel mit dem Fingernagel, und kühlen. Bei Atemnot oder starker Schwellung sofort **112** anrufen.
+   - Frage: Was tust du bei Atemnot nach einem Bienenstich?
+   - ✔ sofort die 112 anrufen · ✘ abwarten und Honig essen · ✘ die Stelle warm einpacken
+
+Quellen: Deutscher Imkerbund (deutscherimkerbund.de); Wikipedia „Westliche Honigbiene“; Deutsches Rotes Kreuz „Insektenstich“.
+
+## Stufe 2 · Lehrling · Wo und wann
+1. Honigbienen leben in einem **Volk im Bienenstock** beim Imker. Früher wohnten sie auch wild in hohlen Bäumen.
+   - Frage: Wo leben Honigbienen heute meist?
+   - ✔ im Bienenstock beim Imker · ✘ in Erdlöchern wie Hummeln · ✘ allein unter Steinen
+2. Im Winter sitzen sie dicht als **Wintertraube** zusammen und wärmen sich, indem sie ihre Flugmuskeln zittern lassen.
+   - Frage: Wie überstehen Honigbienen den Winter?
+   - ✔ Sie wärmen sich dicht beieinander als Wintertraube. · ✘ Sie fliegen in den Süden. · ✘ Sie frieren ein und tauen im Frühling auf.
+3. Sie sammeln meist im Umkreis von **etwa 3 km** um den Stock. Wichtig im Frühling sind die Salweide und Obstblüten, im Sommer zum Beispiel die Linde.
+   - Frage: Wie weit fliegen Honigbienen meist zum Sammeln?
+   - ✔ bis etwa 3 km · ✘ nur bis zum nächsten Baum · ✘ über 100 km
+
+Quellen: Deutscher Imkerbund; Länderinstitut für Bienenkunde Hohen Neuendorf (honigbiene.de).
+
+## Stufe 3 · Geselle · Sicher unterscheiden
+1. **Wespen** sind leuchtend gelb-schwarz, fast nackt und haben eine schmale Taille. Sie mögen Kuchen und Wurst. Bienen sind bräunlich und behaart.
+   - Frage: Wer kommt im Sommer gern an den Kuchen und die Wurst?
+   - ✔ die Wespe · ✘ die Honigbiene · ✘ die Hummel
+2. **Hummeln** sind dicker und pelziger als Honigbienen. Sie fliegen auch, wenn es kühl ist.
+   - Frage: Woran erkennst du eine Hummel?
+   - ✔ dick und pelzig, fliegt auch bei Kühle · ✘ schlank und glatt · ✘ sie hat nur zwei Beine
+3. **Schwebfliegen** sehen aus wie kleine Wespen, stechen aber nicht. Sie können in der Luft stehen bleiben und haben nur zwei Flügel.
+   - Frage: Welches gelb-schwarze Insekt sticht nicht und kann in der Luft stehen bleiben?
+   - ✔ die Schwebfliege · ✘ die Wespe · ✘ die Hornisse
+
+Quellen: Wikipedia „Schwebfliegen“, „Hummeln“, „Wespen“; NABU „Biene, Wespe oder Schwebfliege?“.
+
+## Stufe 4 · Wandergeselle · Zusammenhänge
+1. Ein Volk hat **eine Königin**, im Sommer viele tausend **Arbeiterinnen** und einige hundert **Drohnen**. Drohnen sind die Männchen.
+   - Frage: Wie heißen die männlichen Bienen?
+   - ✔ Drohnen · ✘ Arbeiterinnen · ✘ Königinnen
+2. Eine Sommerbiene lebt nur **etwa sechs Wochen**. Erst putzt sie, dann füttert sie die Brut, baut Waben, bewacht den Eingang und sammelt zuletzt draußen.
+   - Frage: Wie lange lebt eine Arbeiterin im Sommer?
+   - ✔ etwa sechs Wochen · ✘ etwa sechs Jahre · ✘ nur einen Tag
+3. Mit dem **Schwänzeltanz** zeigt eine Biene den anderen, in welcher Richtung und wie weit gutes Futter ist. Karl von Frisch bekam dafür 1973 den Nobelpreis.
+   - Frage: Wie zeigt eine Biene den anderen den Weg zum Futter?
+   - ✔ mit dem Schwänzeltanz · ✘ mit einem Pfiff · ✘ mit einer Duftspur auf dem Boden
+
+Quellen: Wikipedia „Westliche Honigbiene“, „Schwänzeltanz“, „Karl von Frisch“; Länderinstitut für Bienenkunde.
+
+## Stufe 5 · Meister · Nutzen und Verarbeiten
+1. Echter Honig wird mit der Zeit **fest**. Das ist ein gutes Zeichen. In einem warmen Wasserbad bis 40 °C wird er wieder flüssig.
+   - Frage: Was bedeutet es, wenn Honig fest wird?
+   - ✔ Das ist natürlich und ein Zeichen für echten Honig. · ✘ Er ist verdorben. · ✘ Er wurde gefälscht.
+2. Bienen machen **Wachs** aus Drüsen an ihrem Hinterleib. Daraus entstehen Kerzen, Wachstücher und Pflegemittel für Holz und Leder.
+   - Frage: Woraus machen Bienen ihr Wachs?
+   - ✔ aus Drüsen an ihrem Hinterleib · ✘ aus Baumharz · ✘ aus Blütenblättern
+3. **Babys unter einem Jahr** dürfen keinen Honig bekommen. Er kann Keime enthalten, die für sie gefährlich sind.
+   - Frage: Wer darf keinen Honig essen?
+   - ✔ Babys unter einem Jahr · ✘ Kinder über zehn · ✘ Großeltern
+
+Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsbotulismus“; Honigverordnung.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Früher gab es **Zeidler**. Sie holten Honig von wilden Bienen in hohlen Bäumen im Wald.
+   - Frage: Wie hieß früher der Waldimker, der Honig aus hohlen Bäumen holte?
+   - ✔ Zeidler · ✘ Köhler · ✘ Flößer
+2. Bienen wohnten lange in **Körben aus Stroh**. In der Lüneburger Heide nennt man sie Stülper.
+   - Frage: Woraus waren die alten Bienenkörbe?
+   - ✔ aus Stroh · ✘ aus Blech · ✘ aus Glas
+3. Ein alter Brauch: Starb der Imker, sagte man es den Bienen. Man nannte das **„den Bienen den Tod ansagen“**. Sonst würden sie fortziehen, glaubte man.
+   - Frage: Was taten Imker-Familien früher, wenn der Imker starb?
+   - ✔ Sie sagten es den Bienen. · ✘ Sie verkauften sofort alle Bienen. · ✘ Sie malten den Bienenstock schwarz an.
+
+Quellen: Wikipedia „Zeidlerei“, „Bienenkorb“; Handwörterbuch des deutschen Aberglaubens („Biene“).
+
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Die größte Gefahr ist die **Varroamilbe**. Sie wurde aus Asien eingeschleppt und ist seit 1977 in Deutschland. Imker müssen ihre Völker jedes Jahr dagegen behandeln.
+   - Frage: Was ist die größte Gefahr für Honigbienen?
+   - ✔ die Varroamilbe · ✘ der Specht · ✘ der Regenwurm
+2. Neben der Honigbiene gibt es in Deutschland **über 550 Wildbienenarten**. Viele sind gefährdet. Blühende Wiesen und Gärten ohne Gift helfen allen.
+   - Frage: Wie viele Wildbienenarten gibt es in Deutschland?
+   - ✔ über 550 · ✘ genau eine · ✘ etwa zehn
+3. Wer **Imker werden** will, findet Hilfe im Imkerverein. Jedes Bienenvolk muss beim **Veterinäramt** angemeldet werden.
+   - Frage: Wo muss man seine Bienenvölker anmelden?
+   - ✔ beim Veterinäramt · ✘ beim Fundbüro · ✘ nirgends
+
+Quellen: Länderinstitut für Bienenkunde „Varroa“; Bundesamt für Naturschutz „Wildbienen“; Bienenseuchen-Verordnung § 1a.

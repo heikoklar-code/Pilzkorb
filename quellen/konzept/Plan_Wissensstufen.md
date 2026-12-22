@@ -1,6 +1,6 @@
 # Planung: Langsamer, aber tiefer lernen – Wissensstufen und Erweiterungen
 
-Stand: 21.12.2026. Entwurf zum Besprechen. Noch nichts davon ist umgesetzt.
+Stand: 22.12.2026. Grundsätzlich abgestimmt (Details können sich noch ändern). Im Spiel ist noch nichts davon umgesetzt.
 
 ## 0. Entscheidungen des Nutzers (21.12.2026)
 - **Nichts Bestehendes wird ersetzt.** Die Wissensstufen mit Quiz kommen als **Ergänzung** dazu. Bleiben und werden kreativ ausgebaut: Pilzkunde, Kräuterwissen, Gewässerkunde, Kochkunst, Titel, Tierfreundschaften, Markt usw. Sie sollen den Spieler bei seinen Zielen unterstützen.
@@ -10,7 +10,11 @@ Stand: 21.12.2026. Entwurf zum Besprechen. Noch nichts davon ist umgesetzt.
 - **Quiz:** Bestanden ab 80 % richtig. Falsch beantwortete Fragen müssen in einer Nachprüfung noch einmal richtig beantwortet werden.
 - **Neue Fakten der nächsten Stufe** gibt es erst, wenn man im Quiz nachgewiesen hat, dass man die Fakten der vorigen Stufe kann.
 - **Relaunch:** Erst alles umbauen, dann starten alle Spielstände neu (einmalig).
-- Noch offen: Basis-Set und die Themen der 7 Stufen (Nutzer wünscht weitere Vorschläge).
+- **Basis-Set** (Abschnitt 3) ist angenommen.
+- **Themen der 7 Stufen:** Vorschlag A ist angenommen (Abschnitt 4).
+- **Namen der Stufen:** „Der alte Handwerksweg“ (Abschnitt 4), jede Stufe mit eigenem Namen.
+- **Die über 300 Arten** bleiben und kommen nach und nach über die Erweiterungen dazu.
+- **Pilot zuerst:** 7 POIs (einer pro Kategorie) mit allen 7 Stufen. Der Nutzer liest gegen.
 
 ## 1. Das Problem heute
 - In zwei Tagen Spielzeit: Titel „Waldlegende“, Pilzkunde 6, Kräuterwissen 4, Kochkunst 4, Gewässerkunde 4, und noch kein Spieljahr vorbei.
@@ -43,20 +47,24 @@ Für alle sind schon Bilder da, und fast alle haben schon 3 bis 6 Fakten. Das is
 
 Absichtlich dabei sind zwei Giftpilze (Fliegenpilz, Grüner Knollenblätterpilz). Sicherheit gehört von Anfang an dazu.
 
-## 4. Vorschlag: Ein Thema pro Wissensstufe
-Damit die Fakten aufeinander aufbauen und die Recherche eine klare Ordnung hat:
+## 4. Die 7 Wissensstufen: Namen und Themen (festgelegt 22.12.2026)
+Jede Stufe hat einen eigenen Namen nach dem alten Handwerksweg und ein festes Thema. So bauen die Fakten aufeinander auf, und die Recherche hat eine klare Ordnung.
 
-| Stufe | Thema | Beispiel Steinpilz |
-|---|---|---|
-| 1 | Erkennen: Aussehen, die wichtigsten Merkmale | Weißes Netz am oberen Stiel |
-| 2 | Wo und wann: Lebensraum, Jahreszeit, Partner | Wächst mit Fichte und Buche zusammen |
-| 3 | Verwechslung und Sicherheit | Gallenröhrling: Netz dunkel, bitter |
-| 4 | Lebensweise: wie es lebt, wächst, sich vermehrt | Das Myzel lebt viele Jahre im Boden |
-| 5 | Nutzen früher und heute: Küche, Vorrat, Heilkunde, Handwerk | Trocknen, Pulver, Haltbarkeit |
-| 6 | Geschichten, Brauchtum, Namen, Omas und Opas Wissen | Herkunft des Namens, Volksglauben |
-| 7 | Für Experten: Wissenschaft, Naturschutz, Besonderheiten | Lateinischer Name, Gefährdung, Forschung |
+| Stufe | Name (weibliche Form) | Thema | Beispiel Steinpilz |
+|---|---|---|---|
+| 1 | Neuling | Erkennen und Sicherheit | Weißes Netz am oberen Stiel, Röhren statt Lamellen |
+| 2 | Lehrling | Wo und wann | Wächst mit Fichte und Buche, Hauptzeit Spätsommer |
+| 3 | Geselle (Gesellin) | Sicher unterscheiden | Gallenröhrling: dunkles Netz, bitter |
+| 4 | Wandergeselle (Wandergesellin) | Zusammenhänge | Pilz und Baum tauschen Zucker gegen Wasser |
+| 5 | Meister (Meisterin) | Nutzen und Verarbeiten | Trocknen, Pulver, Haltbarkeit |
+| 6 | Altmeister (Altmeisterin) | Überliefertes, Omas und Opas Wissen | Herkunft des Namens, alte Bräuche |
+| 7 | Hüter des Wissens (Hüterin des Wissens) | Bewahren und Weitergeben | Gefährdung, Schutz, Sammelregeln |
 
-Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6.
+- Wo es passt, kommt ein Fakt „mit allen Sinnen“ dazu (Geruch, Geräusch, Gefühl).
+- Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6.
+- Wandergeselle: Opa kann die „Walz“ erklären. Das passt zu Holz, Werkstatt und Hof.
+- Die Form (Meister oder Meisterin) kann der Spieler am Anfang wählen.
+- Die Namen doppeln sich nicht mit den bisherigen Titeln und Stufen (Waldneuling, Pilzkenner, Meister des Waldes usw.).
 
 ## 5. Wie man Wissen „nachweist“ (Lernerfolg)
 1. **Fakten freischalten:**
@@ -68,10 +76,10 @@ Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6
      - kochen oder verarbeiten.
 2. **Das Stufen-Quiz:**
    - Jeder Fakt wird zu genau einer Frage mit 3 Antworten. Bei manchen POIs geht auch ein Bild-Rätsel („Tipp auf das Netz am Stiel“).
-   - Die 105 Fragen werden in **Etappen** aufgeteilt, eine pro Kategorie mit 15 Fragen. Man kann jederzeit aufhören, der Fortschritt bleibt erhalten.
-   - Eine Etappe gilt als bestanden bei mindestens 13 von 15 richtigen Antworten.
-   - Falsch beantwortete Fragen kommen später wieder (Wiederholung, damit es hängen bleibt).
-   - Die Stufe ist geschafft, wenn alle 7 Etappen bestanden sind.
+   - Die Fragen werden in **Etappen** aufgeteilt, eine pro Kategorie. Man kann jederzeit aufhören, der Fortschritt bleibt erhalten.
+   - **Bestanden ab 80 % richtig.**
+   - **Nachprüfung:** Jede falsch beantwortete Frage muss danach noch einmal richtig beantwortet werden (mit gemischten Antworten). Erst dann ist die Stufe geschafft.
+   - **Erst nach bestandener Stufe** werden die Fakten der nächsten Stufe sichtbar.
 3. **Wer schon viel weiß** (zum Beispiel Großeltern), kann das Quiz sofort machen und kommt schneller voran. Wer neu ist, lernt zuerst im Wald.
 
 ## 6. Erweiterungen (Vorschlag für die Reihenfolge)
@@ -89,11 +97,13 @@ Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6
 - Die meisten davon sind schon im Spiel, mit Bild und ersten Fakten. Es gibt heute über 300 Arten. Sie werden nicht gelöscht, sondern **nach und nach** über die Erweiterungen freigegeben.
 
 ## 7. Was mit den bisherigen Fortschritts-Systemen passiert
-- **Titel** (Waldneuling bis Waldlegende): Sie hängen künftig an den Wissensstufen, nicht mehr an Punkten.
-- **Pilzkunde, Kräuterwissen, Gewässerkunde:** Diese Stufen fallen weg. Sie werden durch die Wissensstufen ersetzt.
-- **Kochkunst:** Rezepte werden frei, wenn ihre Zutaten-POIs eine bestimmte Stufe erreicht haben, zum Beispiel Stufe 5 („Nutzen“).
-- **Punkte und Taler** bleiben für Markt und Ausrüstung, steuern aber nicht mehr das Lernen.
-- **Wo welche POIs wachsen:** Im Wald wachsen nur die POIs, die freigeschaltet sind. Dadurch ist der Wald am Anfang übersichtlich und wird mit jeder Erweiterung reicher.
+Nichts wird ersetzt. Alles bleibt und wird ergänzt:
+- **Pilzkunde, Kräuterwissen, Gewässerkunde, Kochkunst:** bleiben, werden aber **deutlich teurer**, also langsamer zu erreichen.
+- **Titel** (Waldneuling bis Waldlegende): bleiben, brauchen künftig auch bestimmte Wissensstufen.
+- **Tierfreundschaften:** bleiben und werden kreativ ausgebaut. Tierfreunde helfen beim Lernen, zum Beispiel zeigt das Eichhörnchen ein Versteck oder der Fuchs eine Spur.
+- **Punkte, Taler, Markt, Ausrüstung:** bleiben.
+- **Wo welche POIs wachsen:** Im Wald wachsen nur freigeschaltete POIs. Der Wald ist am Anfang übersichtlich und wird mit jeder Erweiterung reicher.
+- **Relaunch:** Nach dem Umbau starten alle Spielstände einmal neu.
 
 ## 8. Bilder und Darstellungen
 - **Stufe 1:** Das Hauptbild ist schon da.
@@ -139,11 +149,7 @@ Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6
 | 5 | Erweiterung 1 (Am Bach, Fische) | Erstes neues Gebiet |
 | 6 | Stufen 4 bis 7 des Basis-Sets, dann E2 usw. | Wächst mit den Spielern mit |
 
-## 12. Offene Fragen an den Nutzer
-1. Passt das Basis-Set (Abschnitt 3), oder sollen andere Arten hinein?
-2. Passen die Stufen-Themen (Abschnitt 4)?
-3. Quiz: Ist die Aufteilung in 7 Etappen mit „13 von 15 richtig“ gut, oder sollen alle 105 Fragen richtig sein müssen?
-4. Wie viel Beschäftigung soll nötig sein, bevor neue Fakten freigeschaltet werden? Zum Beispiel: POI in 2 verschiedenen Jahreszeiten gefunden?
-5. Bisherige Spielstände: neu anfangen (einfacher und sauberer) oder bisherige Funde als „entdeckt“ übernehmen?
-6. Passt die Reihenfolge der Erweiterungen (Abschnitt 6)?
-7. Der Spielname „Wissenshof“ passt gut dazu: Wald zuerst, später Hof, Garten und Werkstatt.
+## 12. Noch offene Fragen
+1. Wie viel Beschäftigung ist nötig, bevor man das Quiz einer Stufe machen darf? Zum Beispiel: POI in 2 Jahreszeiten gefunden?
+2. Passt die Reihenfolge der Erweiterungen (Abschnitt 6)?
+3. Diese Fragen klären wir am besten, wenn der Pilot fertig ist.
