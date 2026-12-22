@@ -50,5 +50,6 @@
 - Am 24.12. um 15:30 erinnert eine geplante Aufgabe: `relaunch` auf `main` bringen, öffentliches Artefakt neu veröffentlichen, VER hochzählen, Anleitung anpassen.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
 - Monate (22.12.2026): Ein Waldstück = ein Monat, Start im September. 12 eigene Monatskarten (Serie 29/30, Oktober = bisherige Herbstkarte) kommen in `MONIMG` in `index.html`; Fundstellen pro Karte von Hand setzen. Neue POIs/Erweiterungen bekommen später eigene Karten oder Varianten.
+- Wissensbücher (22.12.2026): Das erste heißt **Naturkunde** (früher „Wissensbuch“; intern bleibt `WB`/`st.wb`). Geplant: Kochbuch, Heilkunde, Handwerk, weitere. Pilzkunde, Kräuterwissen und Gewässerkunde gehören zur Naturkunde, Kochkunst zum Kochbuch. Konzept: `quellen/konzept/Wissensbuecher.md`.
 - Wissensbuch-Daten: nach jeder Änderung in `quellen/wissen/*.md` `python3 quellen/wissen/bauen.py` laufen lassen.
 - Umfang: so viele geprüfte POIs wie möglich, keine feste Zahl. Rest folgt in wöchentlichen Updates.

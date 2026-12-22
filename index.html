@@ -938,7 +938,7 @@ const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys
 const wbQ=()=>{const P=Object.keys(WB.poi).filter(wbFound);if(!P.length)return null;const o=wbOpenSt(),u=st.wq.u=st.wq.u||[];
   for(let t=0;t<20;t++){const p=rnd(P),sn=R()<.5?o:1+Math.floor(R()*o),i=Math.floor(R()*3),id=p+sn+i;if(u.includes(id))continue;u.push(id);
     const x=WB.poi[p].s[sn-1][i],pm=shuffle([0,1,2]);
-    return{q:`<b>${WB.poi[p].n}</b> <span class="hn">(Wissensbuch, Stufe ${sn})</span><br>${x.f}`,o:pm.map(k=>x.o[k]),a:pm.indexOf(0),x:x.t+zgB('wb:'+p,`s${sn}f${i+1}`)}}
+    return{q:`<b>${WB.poi[p].n}</b> <span class="hn">(Naturkunde, Stufe ${sn})</span><br>${x.f}`,o:pm.map(k=>x.o[k]),a:pm.indexOf(0),x:x.t+zgB('wb:'+p,`s${sn}f${i+1}`)}}
   return null};
 const wqMake=()=>{if(R()<.8){const q=wbQ();if(q)return q}const K=knownK();if(!K.length)return null;
   for(let t=0;t<30;t++){const k=rnd(K),a=artOf(k),typ=rnd(['fakt','fakt','sicher','ort','doppel']);
@@ -958,7 +958,7 @@ const wqMake=()=>{if(R()<.8){const q=wbQ();if(q)return q}const K=knownK();if(!K.
   return null};
 const wqHtml=()=>{const l=wqLeft();
   if(wqQ)return `<div class="wq"><b class="wqh">Wald-Quiz · Frage ${st.wq.n+(wqQ.res?0:1)} von ${WQN}</b><p>${wqQ.q}</p><div class="wqo">${wqQ.o.map((t,i)=>`<button class="go ${wqQ.res?(i===wqQ.a?'ok':i===wqQ.pick?'bad':'alt'):'alt'}" type="button" data-wq="${i}" ${wqQ.res?'disabled':''}>${t}</button>`).join('')}</div>${wqQ.res?`<p class="wqr">${wqQ.res}</p>${l?'<button class="go" type="button" data-wqnext="1">Nächste Frage</button>':'<p>Das waren alle Fragen für dieses Waldstück.</p>'}`:''}</div>`;
-  return `<div class="wq"><b class="wqh">Omas Wald-Quiz</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, meist aus deinem Wissensbuch. So übst du für das Stufen-Quiz. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
+  return `<div class="wq"><b class="wqh">Omas Wald-Quiz</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, meist aus deiner Naturkunde. So übst du für das Stufen-Quiz. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
 let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
@@ -1006,7 +1006,7 @@ const wbImg=p=>`<img class="wbi" src="img/motive/${WB.poi[p].img}.webp" alt="" l
 let wbTT=0;
 const wbNeu=()=>{try{const w=wbSt();if(!w.fd){w.fd={};Object.keys(WB.poi).forEach(p=>{if(wbFound(p))w.fd[p]=1});return}
   const n=Object.keys(WB.poi).filter(p=>!w.fd[p]&&wbFound(p));if(!n.length)return;n.forEach(p=>w.fd[p]=1);save();
-  const t=$('wbT');t.innerHTML=`${wbImg(n[0])}<span><b>Neu im Wissensbuch:</b> ${n.map(p=>WB.poi[p].n).join(', ')}<br><small>Oma hat dir Stufe ${wbOpenSt()} aufgeschrieben. Du findest sie im Haus unter Lernen.</small></span>`;
+  const t=$('wbT');t.innerHTML=`${wbImg(n[0])}<span><b>Neu in der Naturkunde:</b> ${n.map(p=>WB.poi[p].n).join(', ')}<br><small>Oma hat dir Stufe ${wbOpenSt()} aufgeschrieben. Du findest sie im Haus unter Lernen.</small></span>`;
   t.classList.add('on');clearTimeout(wbTT);wbTT=setTimeout(()=>t.classList.remove('on'),6000)}catch(e){}};
 const wbOpenSt=()=>Math.min(wbSt().lv+1,7);
 const wbNew=p=>wbFound(p)&&(wbSt().rd[p]||0)<wbOpenSt();
@@ -1016,7 +1016,7 @@ const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.
 const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf"><div><b>Dein Handwerksweg: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
 const wbBookHtml=()=>{const w=wbSt();
   if(wbV&&WB.poi[wbV]){const p=WB.poi[wbV],f=wbFound(wbV),o=wbOpenSt();if(f)w.rd[wbV]=Math.max(w.rd[wbV]||0,o);
-    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zum Wissensbuch</button><div class="wbh">${wbImg(wbV)}<div><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}</div></div>`
+    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh">${wbImg(wbV)}<div><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}</div></div>`
      +(f?'':`<p class="hint">Du hast ${p.n} noch nicht im Wald gefunden. Sobald du es findest, schreibt Oma dir das Wissen hier auf.</p>`)
      +p.s.map((L,i)=>{const s=i+1,on=f&&s<=o;
        return `<div class="wbs ${on?'':'locked'}"><b>Stufe ${s} · ${wbN(i)}</b> <span class="hn">· ${WEG[i][2]}</span>`
@@ -1024,7 +1024,7 @@ const wbBookHtml=()=>{const w=wbSt();
            :`<p class="hint">${f?`Wird frei, wenn du bei Oma das Stufen-Quiz ${s-1} bestanden hast und die Stufe für ${WBC[s]} Wissen aufschlägst.`:'Noch verschlossen.'}</p>`)+'</div>'}).join('')
      +`<p class="hint">${sprueche(SPR_OMA,1)}</p></div>`}
   const all=Object.keys(WB.poi),nf=all.filter(wbFound).length;
-  return `<div class="lgrp wbl"><h3>📖 Das Wissensbuch <span class="hn">${nf} von ${all.length} Arten gefunden</span></h3>`+wbWegHtml()
+  return `<div class="lgrp wbl"><h3>📖 Naturkunde <span class="hn">${nf} von ${all.length} Arten gefunden</span></h3>`+wbWegHtml()
    +`<p class="hint">Für jede Art gibt es <b>7 Stufen</b> mit je 3 Wissen. Findest du eine Art im Wald, schreibt Oma dir Stufe 1 auf. Die nächste Stufe wird frei, wenn du bei Oma unter <b>Quiz</b> das Stufen-Quiz bestanden hast und sie mit deinem Wissen aufschlägst. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst. Anrede: <button class="lnk" type="button" data-wbw="0" aria-pressed="${!w.w}">${WEG[4][0]}</button> · <button class="lnk" type="button" data-wbw="1" aria-pressed="${!!w.w}">${WEG[4][1]}</button></p>`
    +WB.kat.map(([id,n,ps])=>{const fn=ps.filter(wbFound).length,neu=ps.some(wbNew);
      return `<details class="wbk"${neu?' open':''}><summary><b>${n}</b> <span class="hn">${fn} von ${ps.length} gefunden${w.et[id]?' · Etappe bestanden ✓':''}</span>${neu?'<b class="tdot rel" aria-label="neu"></b>':''}</summary><div class="wbg">`
@@ -1053,11 +1053,11 @@ const wbQuizHtml=()=>{const w=wbSt(),c=w.cur,head=`<b class="wqh">Omas Stufen-Qu
      +`<div class="wbh">${wbImg(it.p)}<p><b>${p.n}:</b> ${x.f}</p></div><div class="wqo">${it.o.map((a,j)=>`<button class="go ${done?(a===0?'ok':j===c.pick?'bad':'alt'):'alt'}" type="button" data-wba="${j}" ${done?'disabled':''}>${x.o[a]}</button>`).join('')}</div>`
      +(done?`<p class="wqr"><b>${c.r?'Richtig!':'Leider nicht.'}</b> ${x.t}${zgB('wb:'+it.p,`s${c.s}f${it.i+1}`)}</p><button class="go" type="button" data-wbn="1">Weiter</button>`:'')+`</div>`}
   let msg='';if(c){const kn=(WB.kat.find(k=>k[0]===c.kat)||[,''])[1];
-    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Zum Bestehen brauchst du ${Math.ceil(c.L.length*WBP)}. Lies im Wissensbuch unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
+    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Zum Bestehen brauchst du ${Math.ceil(c.L.length*WBP)}. Lies in der Naturkunde unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
     if(c.ph==='done'||c.ph==='bereit')msg=`<p class="wqr"><b>Etappe ${kn} bestanden! +2 Punkte.</b></p>`;
-    if(c.ph==='stufe')msg=`<p class="wqr"><b>Geschafft! Du bist jetzt ${wbN(w.lv-1)}. +${WBS} Punkte.</b> ${w.lv<7?`Im Wissensbuch steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
+    if(c.ph==='stufe')msg=`<p class="wqr"><b>Geschafft! Du bist jetzt ${wbN(w.lv-1)}. +${WBS} Punkte.</b> ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
   if(w.lv<7&&wbReady()){const k=wbCost(),ok=st.know>=k;
-    return `<div class="wq">${head}${msg}<p><b>Alle 7 Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) im Wissensbuch aufschlagen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du den Handwerksweg abschließen.'}</p>`
+    return `<div class="wq">${head}${msg}<p><b>Alle 7 Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) in der Naturkunde aufschlagen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du den Handwerksweg abschließen.'}</p>`
      +`<button class="go" type="button" data-wbup="1" ${ok?'':'disabled'}>${k?`Stufe aufschlagen (${k} Wissen)`:'Abschließen'}</button>${ok?'':`<p class="hint">Dir fehlen noch ${k-st.know} Wissen. Wissen sammelst du im Wald: Arten erkennen, Doppelgänger aussortieren, Omas Fragen beantworten.</p>`}</div>`}
   if(w.lv>=7)return `<div class="wq">${head}${msg}<p>Du hast alle 7 Stufen bestanden. Du bist <b>${wbN(6)}</b>! Gib dein Wissen weiter, zum Beispiel unter <b>Erzählen</b>.</p></div>`;
   return `<div class="wq">${head}${msg}<p>Hier zeigst du, was du kannst. Das Quiz hat 7 Etappen, eine für jede Gruppe. Jede Etappe fragt das Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}) ab. Bestanden ist sie ab 80 % richtig. Was du falsch hattest, fragt Oma danach noch einmal ab. Sind alle 7 Etappen bestanden, schlägst du mit deinem Wissen die nächste Stufe auf${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
@@ -2233,7 +2233,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     if(Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length>=FERN)L.push({img:S.eule,n:'Fernglas',t:'Auf der Karte siehst du Pfoten, wo sich Tiere verstecken.',from:`Für ${FERN} erkannte Vögel`});
     CSTAGES.forEach((g,i)=>{if((st.cstage||0)>i)L.push({img:S.topf,n:g.n,t:g.t,from:'Gelernt bei Oma'})});
     Object.entries(SHOP).forEach(([k,x])=>{if(own(k))L.push({img:S.lady,n:x.n,t:x.t,from:'Gekauft am Markt'})});
-    L.unshift({img:S.me,n:'Handwerksweg: '+wbTitel(),t:'Dein Titel im Wissensbuch. Jedes bestandene Stufen-Quiz bei Oma bringt dich eine Stufe weiter.',from:`${wbSt().lv} von 7 Stufen bestanden`});
+    L.unshift({img:S.me,n:'Handwerksweg: '+wbTitel(),t:'Dein Titel in der Naturkunde. Jedes bestandene Stufen-Quiz bei Oma bringt dich eine Stufe weiter.',from:`${wbSt().lv} von 7 Stufen bestanden`});
     if(grIst())L.unshift({img:S.lady,n:'Gründungsmitglied',t:'Du warst schon vor der Bescherung am 24. Dezember 2026 dabei. Danke, dass du den Wissenshof von Anfang an begleitest!',from:'Abzeichen für die ersten Spieler'});
     L.unshift({img:S.me,n:'Titel: '+TITLES[tIdx()].n,t:`Am Markt sind deine Waren ${Math.round((TITLES[tIdx()].m-1)*100)} % mehr wert.`,from:`Dein Ruf: ${st.score} Punkte`});
     if(tpaDone())L.push({img:S.tagpfauenauge,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Verwandlung des Tagpfauenauges ${st.tpa.n}-mal beobachtet`});
@@ -2286,7 +2286,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22r6';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-22r7';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3460,7 +3460,7 @@ const zgB=(k,s)=>`<button class="zg" type="button" data-zg="${k}|${s}" title="St
 const ZG_LB={w1:'Grundwissen 1',w2:'Grundwissen 2',w3:'Grundwissen 3',w4:'Grundwissen 4',w5:'Grundwissen 5',w6:'Grundwissen 6',kenner:'Für Kenner',experte:'Für Experten',info:'Beschreibung'};
 const zgOrt=()=>{const L=[];document.querySelectorAll('.panel').forEach(x=>{if(x.id!=='zgP'&&getComputedStyle(x).display!=='none'){const c=x.querySelector('.card,[role=dialog]'),h=x.querySelector('h2');L.push((x.id==='hutP'?'Haus im Wald · '+htab:x.id)+(h?' · '+h.textContent.trim().slice(0,50):''))}});return L.length?L.join(' / '):'Karte (Wald)'};
 const zgInfo=(k,s)=>{if(k==='ort'){const o=zgOrt();return {n:'Allgemein',t:'',lb:o,id:'ort · '+o}}
-  if(k.startsWith('wb:')){const p=WB.poi[k.slice(3)],m=s.match(/^s(\d)f(\d)$/),x=p&&m&&p.s[m[1]-1][m[2]-1];return {n:p?p.n:k,t:x?x.t.replace(/<[^>]+>/g,''):'',lb:m?`Wissensbuch · Stufe ${m[1]} · Wissen ${m[2]}`:s,id:`${k} · ${s}`}}
+  if(k.startsWith('wb:')){const p=WB.poi[k.slice(3)],m=s.match(/^s(\d)f(\d)$/),x=p&&m&&p.s[m[1]-1][m[2]-1];return {n:p?p.n:k,t:x?x.t.replace(/<[^>]+>/g,''):'',lb:m?`Naturkunde · Stufe ${m[1]} · Wissen ${m[2]}`:s,id:`${k} · ${s}`}}
 const bm=k.startsWith('baum:'),kk=bm?k.slice(5):k,o=bm?BAUM[kk]:(SP[kk]||BV[kk]||SURP[kk]||KT[kk]);let t='';
   if(s==='info')t=o&&o.f;else if(s==='kenner')t=WX[kk]&&WX[kk][0];else if(s==='experte')t=WX[kk]&&(WX[kk][1]+'. '+WX[kk][2]);
   else{const w=WIS[kk]||(BV[kk]&&BV[kk].w);t=w&&w[+s.slice(1)-1]}
@@ -3491,10 +3491,10 @@ const rlReset=()=>{try{if(!RELAUNCH||localStorage.getItem(RLK))return;const alt=
   localStorage.setItem(RLK,new Date().toISOString())}catch(e){}};
 const rlInfo=()=>{try{if(!RELAUNCH||localStorage.getItem(RLI))return false;localStorage.setItem(RLI,'1')}catch(e){return false}
   $('zgC').innerHTML=`<h2>🎁 Willkommen im neuen Wissenshof</h2>
-<p>Der Wissenshof hat ein großes Geschenk bekommen: <b>das Wissensbuch</b>. Für 35 Arten gibt es jetzt je <b>7 Stufen</b> mit sorgfältig geprüftem Wissen, vom <b>Neuling</b> bis zum <b>Hüter des Wissens</b>.</p>
+<p>Der Wissenshof hat ein großes Geschenk bekommen: das erste Wissensbuch, die <b>Naturkunde</b>. Für 35 Arten gibt es jetzt je <b>7 Stufen</b> mit sorgfältig geprüftem Wissen, vom <b>Neuling</b> bis zum <b>Hüter des Wissens</b>.</p>
 <p>So geht es: Findest du eine Art im Wald, schreibt Oma dir das Wissen der Stufe 1 auf. Du findest es im Haus unter <b>Lernen</b>. Unter <b>Quiz</b> zeigst du Oma im Stufen-Quiz, was du kannst. Mit deinem Wissen schlägst du dann die nächste Stufe auf. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst.</p>
 ${rlNeu?'<p>Mit dieser Version beginnt das Spiel für alle neu.</p>':''}${grIst()?'<p><b>Danke, dass du schon vorher dabei warst!</b> Du bekommst das Abzeichen <b>„Gründungsmitglied“</b>. Du findest es im Fundbuch unter Fähigkeiten.</p>':''}
-<p><b>Wie soll Oma dich auf deinem Handwerksweg nennen?</b></p><div class="acts"><button class="go" type="button" data-rlw="0" aria-pressed="true">Meister</button><button class="go alt" type="button" data-rlw="1" aria-pressed="false">Meisterin</button></div><p class="hint">Das kannst du später im Wissensbuch jederzeit ändern.</p>
+<p><b>Wie soll Oma dich auf deinem Handwerksweg nennen?</b></p><div class="acts"><button class="go" type="button" data-rlw="0" aria-pressed="true">Meister</button><button class="go alt" type="button" data-rlw="1" aria-pressed="false">Meisterin</button></div><p class="hint">Das kannst du später in der Naturkunde jederzeit ändern.</p>
 <div class="acts"><button class="go" type="button" data-zgx="close">Los geht’s!</button></div>`;
   $('zgC').querySelectorAll('[data-rlw]').forEach(b=>b.onclick=()=>{wbSt().w=+b.dataset.rlw;save();$('zgC').querySelectorAll('[data-rlw]').forEach(x=>{const on=x===b;x.setAttribute('aria-pressed',on);x.classList.toggle('alt',!on)})});
   $('zgP').style.display='grid';$('zgC').scrollTop=0;return true};
@@ -3504,7 +3504,7 @@ const beschInfo=()=>{if(RELAUNCH||Date.now()>=BESCH.getTime())return false;grMer
   try{if(localStorage.getItem(k)===d)return false;localStorage.setItem(k,d)}catch(e){return false}
   const gr=(()=>{try{return !!localStorage.getItem(GRK)}catch(e){return false}})();
   $('zgC').innerHTML=`<h2>🎁 Bescherung im Wissenshof</h2>
-<p><b>Am 24. Dezember um 16 Uhr</b> bekommt der Wissenshof ein großes Geschenk: <b>das neue Wissensbuch</b>.</p>
+<p><b>Am 24. Dezember um 16 Uhr</b> bekommt der Wissenshof ein großes Geschenk: <b>die neue Naturkunde</b>.</p>
 <p>Du lernst jede Art in <b>7 Stufen</b> kennen, vom Neuling bis zum Hüter des Wissens. Mit jedem bestandenen Stufen-Quiz schaltest du neues Wissen frei.</p>
 <p><b>Wichtig:</b> Mit der neuen Version beginnt das Spiel für alle neu. Deine bisherigen Funde bleiben bis dahin erhalten.${gr?' Weil du schon jetzt dabei bist, bekommst du im neuen Spiel das Abzeichen <b>„Gründungsmitglied“</b>.':''}</p>
 <div class="acts"><button class="go" type="button" data-zgx="close">Ich freu mich!</button></div>`;
