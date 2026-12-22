@@ -2182,7 +2182,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22b';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-22c';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2203,7 +2203,7 @@ $('instClose').addEventListener('click',()=>{$('instP').style.display='none'});
 $('instSw').addEventListener('click',()=>{document.querySelector('.instCols').classList.add('both');$('instSw').style.display='none'});
 addEventListener('appinstalled',()=>{instEv=null;$('startAlt').innerHTML='<small>Installiert! Starte den Wissenshof ab jetzt über das Pilz-Symbol auf deinem Startbildschirm.</small>'});
 
-$('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');setTimeout(()=>{if(st&&st.score>0)zgIntro()},600);
+$('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');setTimeout(()=>{if(!beschInfo()&&st&&st.score>0)zgIntro()},600);
   if(fsOk){try{await (fsEl.requestFullscreen?fsEl.requestFullscreen({navigationUI:'hide'}):fsEl.webkitRequestFullscreen());try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){}}});
 $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
 // ===== Runde 7: Bildserie 3 – Nachtwanderung, Verwandlung des Tagpfauenauges, neue Quiz-Paare =====
@@ -3377,6 +3377,18 @@ const zgMsg=t=>{const m=$('zgMsg');m.hidden=false;m.innerHTML=t;m.scrollIntoView
 const zgClose=()=>{$('zgP').style.display='none'};
 $('zgFab').innerHTML=ZG_SVG;$('zgFab').addEventListener('click',()=>zgOpen('ort','allgemein'));
 const ZGI='pilzkorb-zange-info';
+// Bescherung am 24.12.2026 um 16 Uhr: Ankündigung und Gründungsmitglieder vormerken
+const BESCH=new Date('2026-12-24T16:00:00+01:00'),GRK='pilzkorb-gruender';
+const grMerk=()=>{try{if(st&&st.score>0&&!localStorage.getItem(GRK))localStorage.setItem(GRK,new Date().toISOString().slice(0,10))}catch(e){}};
+const beschInfo=()=>{if(Date.now()>=BESCH.getTime())return false;grMerk();const k='pilzkorb-besch',d=new Date().toISOString().slice(0,10);
+  try{if(localStorage.getItem(k)===d)return false;localStorage.setItem(k,d)}catch(e){return false}
+  const gr=(()=>{try{return !!localStorage.getItem(GRK)}catch(e){return false}})();
+  $('zgC').innerHTML=`<h2>🎁 Bescherung im Wissenshof</h2>
+<p><b>Am 24. Dezember um 16 Uhr</b> bekommt der Wissenshof ein großes Geschenk: <b>das neue Wissensbuch</b>.</p>
+<p>Du lernst jede Art in <b>7 Stufen</b> kennen, vom Neuling bis zum Hüter des Wissens. Mit jedem bestandenen Stufen-Quiz schaltest du neues Wissen frei.</p>
+<p><b>Wichtig:</b> Mit der neuen Version beginnt das Spiel für alle neu. Deine bisherigen Funde bleiben bis dahin erhalten.${gr?' Weil du schon jetzt dabei bist, bekommst du im neuen Spiel das Abzeichen <b>„Gründungsmitglied“</b>.':''}</p>
+<div class="acts"><button class="go" type="button" data-zgx="close">Ich freu mich!</button></div>`;
+  $('zgP').style.display='grid';$('zgC').scrollTop=0;return true};
 const zgIntro=()=>{try{if(localStorage.getItem(ZGI))return;localStorage.setItem(ZGI,'1')}catch(e){return}
   $('zgC').innerHTML=`<h2>Neu: Die Zange</h2><div class="zgIntro"><div class="zgBig">${ZG_SVG}</div><div>
 <p><b>Mach das Spiel mit uns besser!</b> Alles Wissen im Spiel ist sorgfältig nachgeprüft. Trotzdem kann sich ein Fehler einschleichen, oder du weißt etwas, das noch fehlt.</p>

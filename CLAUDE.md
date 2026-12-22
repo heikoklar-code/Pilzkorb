@@ -44,3 +44,9 @@
 - Vorlesen (🔊) und Schriftgröße (im Fundbuch) sind eingebaut.
 - Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
 - Neuer Name (festgelegt 21.12.2026): **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Adresse wissenshof.de bei all-inkl bestellt (Tarif Privat, SSL-Zusatz nötig). Markenregister geprüft: frei. Intern bleiben alle Speicher-Schlüssel `pilzkorb-…` (NICHT ändern, sonst ist der Spielstand weg). Das Claude-Artefakt heißt weiter „Pilzkorb“.
+
+## Relaunch „Bescherung“ am 24.12.2026 um 16:00
+- Bis dahin wird das neue Wissensbuch-Spiel auf dem Zweig `relaunch` gebaut und nur im privaten Test-Artefakt „Pilzkorb Test“ gezeigt. `main` und das öffentliche Artefakt bekommen bis dahin nur kleine Korrekturen.
+- Am 24.12. um 15:30 erinnert eine geplante Aufgabe: `relaunch` auf `main` bringen, öffentliches Artefakt neu veröffentlichen, VER hochzählen, Anleitung anpassen.
+- Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
+- Umfang: so viele geprüfte POIs wie möglich, keine feste Zahl. Rest folgt in wöchentlichen Updates.
