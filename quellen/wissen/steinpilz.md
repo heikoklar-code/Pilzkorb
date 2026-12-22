@@ -73,21 +73,21 @@ Quellen: DGfM „Pilze richtig sammeln und zubereiten“; Bundeszentrum für Ern
 2. „Was Schnecken und Tiere fressen, ist für uns essbar“ ist ein **gefährlicher Irrtum**. Schnecken fressen auch am tödlichen Grünen Knollenblätterpilz.
    - Frage: Ein Pilz ist von Schnecken angefressen. Was bedeutet das?
    - ✔ Gar nichts. Schnecken fressen auch tödliche Giftpilze. · ✘ Er ist sicher essbar. · ✘ Er ist sicher giftig.
-3. Früher hieß es: **Pilzgerichte nie aufwärmen.** Der Grund war, dass es keinen Kühlschrank gab. Heute darf man Reste aufwärmen, wenn sie schnell abgekühlt, im Kühlschrank aufbewahrt und einmal gut durcherhitzt werden.
+3. Früher hieß es: **Pilzgerichte nie aufwärmen.** Der Grund war, dass es keinen Kühlschrank gab. Heute darf man Reste aufwärmen, wenn sie schnell abgekühlt, höchstens einen Tag im Kühlschrank aufbewahrt und dann auf mindestens 70 °C durcherhitzt werden.
    - Frage: Darf man ein Pilzgericht heute aufwärmen?
    - ✔ Ja, wenn es schnell gekühlt und dann gut durcherhitzt wird. · ✘ Nein, aufgewärmte Pilze sind immer giftig. · ✘ Ja, auch nach zwei Tagen in der warmen Küche.
 
 Quellen: DGfM „Pilzmythen“; Bundesinstitut für Risikobewertung „Pilze sammeln und zubereiten“; Bundeszentrum für Ernährung.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Steinpilz ist nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf nur kleine Mengen für den eigenen Bedarf sammeln. ⚠ Die Menge ist je nach Bundesland verschieden, oft etwa 1 kg pro Person und Tag.
+1. Der Steinpilz ist nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf nur kleine Mengen für den eigenen Bedarf sammeln. ⚠ Eine feste Menge steht nicht im Bundesgesetz. Als vorsichtiger Richtwert gilt etwa 1 kg pro Person und Tag, manche Kreise erlauben bis 2 kg. Verkaufen ist verboten.
    - Frage: Wie viele Steinpilze darf man sammeln?
    - ✔ kleine Mengen für den eigenen Bedarf · ✘ so viele man tragen kann · ✘ gar keine
-2. **Zu viel Stickstoff** aus Dünger und Abgasen schadet den Partnerpilzen der Bäume. Saubere Luft und alte Wälder helfen dem Steinpilz.
-   - Frage: Was schadet Steinpilzen?
-   - ✔ zu viel Stickstoff aus Dünger und Abgasen · ✘ Regen · ✘ Moos
+2. Bevor du selbst gesammelte Pilze isst, kannst du sie von einem **Pilzsachverständigen** prüfen lassen. Eine Liste geprüfter Fachleute gibt es bei der Deutschen Gesellschaft für Mykologie (DGfM). Bücher und Handy-Apps reichen nicht, denn auf Fotos lassen sich viele Arten kaum sicher unterscheiden.
+   - Frage: Wer kann deine Pilzfunde sicher prüfen?
+   - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App mit Foto · ✘ der Nachbar, der schon lange sammelt
 3. Alte, weiche Pilze lässt man **stehen**, damit sie ihre Sporen verbreiten. Das Loch deckt man wieder mit Moos oder Laub zu.
    - Frage: Warum lässt man alte Pilze im Wald stehen?
    - ✔ damit sie ihre Sporen verbreiten · ✘ weil sie im Winter weiterwachsen · ✘ weil der Förster sie zählt
 
-Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 39; DGfM.
+Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 39; DGfM (Liste der Pilzsachverständigen); Kreis Düren „Infos zum Pilzsammeln“ (2021); test.de „Wildpilze sammeln“. (Geprüft am 22.12.2026.)

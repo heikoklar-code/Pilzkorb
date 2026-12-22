@@ -77,7 +77,7 @@ Quellen: Bundeszentrum für Ernährung (bzfe.de) „Bärlauch“; Bundesnatursch
    - Frage: Kann mitten in einem Bärlauch-Teppich ein Maiglöckchen wachsen?
    - ✔ Ja, darum jedes Blatt einzeln ansehen. · ✘ Nein, Bärlauch verdrängt alles andere. · ✘ Nur am Rand des Teppichs.
 
-Quellen: Bundesinstitut für Risikobewertung „Verwechslungsgefahr bei Bärlauch“; Bundeszentrum für Ernährung „Bärlauch“; Wikipedia „Bärlauch“.
+Quellen: Bundesinstitut für Risikobewertung „Verwechslungsgefahr bei Bärlauch“; NABU „Bärlauch“; Ökotest „Bärlauch ernten“; Bergwelten „Bärlauchknospen als falsche Kapern“. (Geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Für den eigenen Bedarf darf man eine **kleine Menge** sammeln, so viel wie ein Handstrauß. ⚠ In Naturschutzgebieten ist Sammeln meist ganz verboten.

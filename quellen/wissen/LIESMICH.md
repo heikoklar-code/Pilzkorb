@@ -13,6 +13,10 @@ Hier liegt für jeden POI eine Datei mit allen 7 Wissensstufen, zum Beispiel `st
 
 **Grundsatz beim Sammeln:** Immer wieder daran erinnern, aber nicht bei jeder Pflanze als eigenen Fakt: Nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
 
+**Leitfrage für jeden Fakt:** *Welche Relevanz und welchen Nutzen hat diese Information für den Spieler?* Ein Fakt soll helfen, etwas zu tun, Gefahr zu vermeiden, Fehler zu erkennen oder die Natur zu schützen. Was nur „nett zu wissen“ ist, fliegt raus oder wird höchstens Beigabe im Text.
+
+**Prüfen:** Jeder Fakt wird vor dem Einbau im Internet nachgeprüft (Behörden, Fachverbände, Gesetze). Unter jeder geprüften Stufe steht „Geprüft am …“. Der Pilot wurde am 22.12.2026 geprüft.
+
 **Was in Stufe 6 (Überliefertes) gehört:** Nur Wissen, das heute noch jemandem nützt. Prüffrage: *Wem nutzt es, das zu wissen?* Gut sind:
 - alte Handgriffe, die man selbst anwenden kann (einkochen, Holz trocknen, Kitze retten),
 - alte Regeln und Hausmittel, die man **prüft**: Was stimmt, was ist ein gefährlicher Irrtum?

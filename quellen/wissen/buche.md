@@ -67,9 +67,9 @@ Quellen: Wikipedia „Mast (Botanik)“, „Rotbuche“; Thünen-Institut (thuen
 Quellen: Wikipedia „Buchenholz“, „Bucheckernöl“; Holzabsatzfonds / informationsdienst-holz.de.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Brennholz muss gut trocknen: Buche spaltet man, stapelt sie **luftig und vor Regen geschützt** und lässt sie etwa **zwei Jahre** liegen. Feuchtes Holz qualmt, gibt wenig Wärme und verrußt den Ofen. ⚠ Erlaubt sind höchstens 25 % Restfeuchte.
+1. Brennholz muss gut trocknen: Buche spaltet man, stapelt sie **luftig und vor Regen geschützt** und lässt sie **zwei Jahre oder länger** liegen. Feuchtes Holz qualmt, gibt wenig Wärme und verrußt den Ofen. Erlaubt sind höchstens 25 % Holzfeuchte. Ein kleines Messgerät zeigt, ob das Holz so weit ist.
    - Frage: Wie lange sollte gespaltenes Buchenholz trocknen?
-   - ✔ etwa zwei Jahre, luftig und vor Regen geschützt · ✘ eine Woche in der Sonne · ✘ gar nicht, frisch brennt es am besten
+   - ✔ zwei Jahre oder länger, luftig und vor Regen geschützt · ✘ eine Woche in der Sonne · ✘ gar nicht, frisch brennt es am besten
 2. Aus **Buchenasche** und Wasser machte man früher **Aschenlauge** zum Waschen und Putzen. Sie ist ätzend: nur mit Handschuhen und Schutzbrille arbeiten.
    - Frage: Wofür nutzte man Buchenasche früher im Haushalt?
    - ✔ als Lauge zum Waschen und Putzen · ✘ als Zucker-Ersatz · ✘ als Farbe für Ostereier
@@ -77,17 +77,17 @@ Quellen: Wikipedia „Buchenholz“, „Bucheckernöl“; Holzabsatzfonds / info
    - Frage: Was macht rohe Bucheckern bekömmlich?
    - ✔ in der Pfanne rösten · ✘ in kaltes Wasser legen · ✘ einfrieren
 
-Quellen: Fachagentur Nachwachsende Rohstoffe (fnr.de) „Brennholz richtig lagern“; 1. Bundes-Immissionsschutzverordnung § 3; Wikipedia „Aschenlauge“, „Buchecker“.
+Quellen: LWF Bayern, Merkblatt 20 „Scheitholz“ (2025); 1. Bundes-Immissionsschutzverordnung § 3; Wikipedia „Pottasche“ (Beuchen mit Buchenasche); NABU „Bucheckern“; ZDF „Bucheckern und Eicheln“. (Geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Alte Buchenwälder in Deutschland sind **UNESCO-Welterbe**, zum Beispiel Jasmund auf Rügen, Serrahn, der Hainich, der Kellerwald und Grumsin.
-   - Frage: Welche Auszeichnung haben alte Buchenwälder in Deutschland?
-   - ✔ Sie sind UNESCO-Welterbe. · ✘ Sie sind Freizeitparks. · ✘ Sie sind Baustellen.
-2. Die **trockenen Sommer** seit 2018 haben vielen Buchen geschadet. Förster pflanzen darum gemischte Wälder, die mehr aushalten.
-   - Frage: Was hat vielen Buchen seit 2018 geschadet?
-   - ✔ trockene, heiße Sommer · ✘ zu viel Schnee · ✘ zu viele Vögel
-3. Alte Buchen mit Höhlen sind **Wohnungen** für Schwarzspecht, Hohltaube und Fledermäuse. Solche **Habitatbäume** lässt man stehen.
-   - Frage: Warum lässt man alte Buchen mit Höhlen im Wald stehen?
-   - ✔ Spechte, Hohltauben und Fledermäuse wohnen darin. · ✘ weil man sie nicht fällen kann · ✘ weil sie bald wieder jung werden
+1. Auch Holz, das im Wald herumliegt, **gehört dem Waldbesitzer**. Wer es sammeln will, braucht einen **Sammelschein** (Leseholzschein) vom Forstamt oder Waldbesitzer. Damit darf man meist nur liegendes, dünnes Holz mitnehmen, ohne Säge.
+   - Frage: Was brauchst du, um Holz aus dem Wald mitzunehmen?
+   - ✔ einen Sammelschein vom Forstamt oder Waldbesitzer · ✘ nichts, Holz im Wald gehört allen · ✘ nur eine Schubkarre
+2. Wer selbst mit der **Motorsäge** Brennholz im Wald macht, heißt **Selbstwerber**. Dafür verlangen die Forstämter fast immer den Nachweis über einen **Motorsägen-Lehrgang**, oft ab 18 Jahren. Der Kurs dauert meist zwei Tage.
+   - Frage: Was verlangen Forstämter meist von Selbstwerbern mit Motorsäge?
+   - ✔ einen Motorsägen-Lehrgang · ✘ einen Führerschein für Lastwagen · ✘ gar nichts
+3. Beim Holzmachen bleiben **Höhlenbäume** und etwas **Totholz** stehen. Darin wohnen Schwarzspecht, Hohltaube, Fledermäuse und viele Käfer. Solche Bäume heißen **Habitatbäume**.
+   - Frage: Warum bleiben alte Buchen mit Höhlen beim Holzmachen stehen?
+   - ✔ Spechte, Hohltauben und Fledermäuse wohnen darin. · ✘ Weil ihr Holz nicht brennt. · ✘ Weil sie bald wieder jung werden.
 
-Quellen: UNESCO-Welterbe „Alte Buchenwälder und Buchenurwälder der Karpaten und anderer Regionen Europas“; Bundesamt für Naturschutz; Thünen-Institut.
+Quellen: fachanwalt.de „Holz sammeln im Wald“; Staatsbetrieb Sachsenforst „Leitfaden Brennholzwerbung“ (2022); Niedersächsische Landesforsten „Hinweise zu Motorsägen“; Bundesamt für Naturschutz „Habitatbäume“. (Geprüft am 22.12.2026.)

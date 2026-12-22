@@ -54,7 +54,7 @@ Quellen: Wikipedia „Schwebfliegen“, „Hummeln“, „Wespen“; NABU „Bie
 Quellen: Wikipedia „Westliche Honigbiene“, „Schwänzeltanz“, „Karl von Frisch“; Länderinstitut für Bienenkunde.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Echter Honig wird mit der Zeit **fest**. Das ist ein gutes Zeichen. In einem warmen Wasserbad bis 40 °C wird er wieder flüssig.
+1. Echter Honig wird mit der Zeit **fest**. Das ist ein gutes Zeichen. In einem warmen Wasserbad, höchstens 40 °C, wird er unter Rühren wieder flüssig.
    - Frage: Was bedeutet es, wenn Honig fest wird?
    - ✔ Das ist natürlich und ein Zeichen für echten Honig. · ✘ Er ist verdorben. · ✘ Er wurde gefälscht.
 2. Bienen machen **Wachs** aus Drüsen an ihrem Hinterleib. Daraus entstehen Kerzen, Wachstücher und Pflegemittel für Holz und Leder.
@@ -77,17 +77,17 @@ Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsb
    - Frage: Welchen Honig nimmt man heute für Wunden?
    - ✔ medizinischen Honig aus der Apotheke · ✘ jeden Honig aus dem Glas · ✘ gar keinen, Honig schadet Wunden immer
 
-Quellen: Deutscher Imkerbund „Bienenschwarm“; Länderinstitut für Bienenkunde; Wikipedia „Medizinischer Honig“.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; Apotheken Umschau „Honig bei Wunden“; Merkblätter der Feuerwehren zu Bienenschwärmen. (Geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die größte Gefahr ist die **Varroamilbe**. Sie wurde aus Asien eingeschleppt und ist seit 1977 in Deutschland. Imker müssen ihre Völker jedes Jahr dagegen behandeln.
+1. Die größte Gefahr ist die **Varroamilbe**. Sie stammt aus Asien und wurde 1977 zum ersten Mal in Deutschland gefunden. Heute sitzt sie in jedem Bienenvolk. Imker müssen ihre Völker jedes Jahr dagegen behandeln, sonst sterben sie.
    - Frage: Was ist die größte Gefahr für Honigbienen?
    - ✔ die Varroamilbe · ✘ der Specht · ✘ der Regenwurm
-2. Neben der Honigbiene gibt es in Deutschland **über 550 Wildbienenarten**. Viele sind gefährdet. Blühende Wiesen und Gärten ohne Gift helfen allen.
+2. Neben der Honigbiene gibt es in Deutschland **rund 600 Wildbienenarten**. Etwa die Hälfte davon ist gefährdet. Blühende Wiesen und Gärten ohne Gift helfen allen.
    - Frage: Wie viele Wildbienenarten gibt es in Deutschland?
-   - ✔ über 550 · ✘ genau eine · ✘ etwa zehn
-3. Wer **Imker werden** will, findet Hilfe im Imkerverein. Jedes Bienenvolk muss beim **Veterinäramt** angemeldet werden.
+   - ✔ rund 600 · ✘ genau eine · ✘ etwa zehn
+3. Wer **Imker werden** will, findet Hilfe im Imkerverein. Wer Bienen hält, muss das spätestens zu Beginn beim **Veterinäramt** melden, mit der Zahl und dem Standort der Völker.
    - Frage: Wo muss man seine Bienenvölker anmelden?
    - ✔ beim Veterinäramt · ✘ beim Fundbüro · ✘ nirgends
 
-Quellen: Länderinstitut für Bienenkunde „Varroa“; Bundesamt für Naturschutz „Wildbienen“; Bienenseuchen-Verordnung § 1a.
+Quellen: LAVES Institut für Bienenkunde Celle „Die Varroa-Milbe“; Rote Liste der Bienen Deutschlands (Stand 2023); Bienenseuchen-Verordnung § 1a; Merkblätter der Veterinärämter. (Geprüft am 22.12.2026.)

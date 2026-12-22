@@ -73,14 +73,14 @@ Quellen: NABU „Vögel füttern“; Landesbund für Vogel- und Naturschutz (lbv
 2. Gegen Amseln an Kirschen und Beeren spannte man früher **Netze**. Sie müssen **engmaschig und straff** sein. In losen, weiten Netzen verfangen sich Vögel und sterben.
    - Frage: Wie muss ein Netz über Beeren sein, damit sich keine Vögel verfangen?
    - ✔ engmaschig und straff gespannt · ✘ weitmaschig und locker · ✘ möglichst lang und lose am Boden
-3. Ist eine Amsel gegen eine Scheibe geflogen und liegt benommen da: in eine **Schachtel mit Luftlöchern** setzen, dunkel und ruhig hinstellen und nach ein bis zwei Stunden draußen öffnen. Kein Futter und kein Wasser einflößen.
+3. Ist eine Amsel gegen eine Scheibe geflogen und liegt benommen da: in eine **Schachtel mit Luftlöchern** und einem Handtuch setzen, dunkel und ruhig hinstellen und nach ein bis zwei Stunden draußen öffnen. Kein Futter geben und kein Wasser in den Schnabel träufeln, er könnte ersticken. Erholt er sich nicht, bringt man ihn zu einer Wildvogelstation.
    - Frage: Was hilft einem Vogel, der gegen eine Scheibe geflogen ist?
    - ✔ Ruhe in einer dunklen Schachtel mit Luftlöchern · ✘ Wasser in den Schnabel träufeln · ✘ ihn kräftig schütteln, damit er aufwacht
 
-Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Vogel gegen Scheibe geflogen“; LBV „Netze im Garten“.
+Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Wildvogel in Not – was tun?“ und Flyer „Vogelfalle Glas“; LBV „Netze im Garten“. (Geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das **Usutu-Virus** kam mit Mücken aus Afrika. Es hat in manchen Sommern viele Amseln getötet. Kranke oder tote Amseln kann man beim NABU melden.
+1. Das **Usutu-Virus** stammt aus Afrika und breitet sich seit 2011 in Deutschland aus. Heimische Stechmücken übertragen es. In manchen Sommern sind daran Zehntausende Amseln gestorben. Kranke oder tote Amseln kann man beim NABU melden. Tote Vögel nur mit Handschuhen anfassen.
    - Frage: Welche Krankheit tötet in manchen Sommern viele Amseln?
    - ✔ das Usutu-Virus · ✘ Schnupfen · ✘ Heuschnupfen
 2. Katzen fangen viele junge Vögel. In der Brutzeit hilft es, Katzen **morgens im Haus** zu lassen, wenn die Jungvögel unterwegs sind.
@@ -90,4 +90,4 @@ Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Vogel gegen Scheibe gef
    - Frage: Was macht man bei der „Stunde der Gartenvögel“?
    - ✔ eine Stunde Vögel zählen und melden · ✘ eine Stunde Vögel füttern · ✘ Vogelhäuser bemalen
 
-Quellen: NABU „Usutu“, „Stunde der Gartenvögel“; Bernhard-Nocht-Institut für Tropenmedizin.
+Quellen: NABU „Usutu-Virus bedroht Amseln“ und Meldeaktion; NABU „Stunde der Gartenvögel“; Bernhard-Nocht-Institut für Tropenmedizin. (Geprüft am 22.12.2026.)

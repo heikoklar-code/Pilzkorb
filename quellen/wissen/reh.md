@@ -41,7 +41,7 @@ Quellen: Deutsche Wildtier Stiftung; Wikipedia „Reh“.
 Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström: Tierspuren.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nur der Bock trägt ein Geweih. Er **wirft es jeden Herbst ab** (Oktober bis Dezember), und im Winter wächst ein neues unter einer pelzigen Haut, dem Bast.
+1. Nur der Bock trägt ein Geweih. Er **wirft es jeden Herbst ab** (Oktober und November), und im Winter wächst ein neues unter einer pelzigen Haut, dem Bast.
    - Frage: Was passiert jedes Jahr mit dem Geweih des Rehbocks?
    - ✔ Es fällt ab, und ein neues wächst nach. · ✘ Es wächst ein Leben lang weiter. · ✘ Es wird im Winter weich und lila.
 2. Rehe paaren sich im Hochsommer. Das Junge **ruht dann monatelang** und wächst erst ab Dezember weiter. So kommt es im Mai zur Welt, wenn es genug Futter gibt. Das nennt man **Keimruhe**.
@@ -51,15 +51,15 @@ Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström:
    - Frage: Warum stehen um junge Bäume oft Zäune?
    - ✔ damit Rehe die Knospen nicht abfressen · ✘ damit die Bäume nicht umfallen · ✘ damit Kinder nicht hinaufklettern
 
-Quellen: Wikipedia „Reh“, „Keimruhe“, „Wildverbiss“; Deutsche Wildtier Stiftung.
+Quellen: NABU „Das Reh im Porträt“; Schutzgemeinschaft Deutscher Wald, Tierfaltblatt „Reh“; Deutscher Jagdverband, Unterrichtsbaustein „Rehwild“. (Geprüft am 22.12.2026.)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Rehfleisch heißt **Wildbret**. Es ist sehr mager und kommt aus der Gegend. Der Jäger bringt es zum Beispiel zum Fleischer oder verkauft es selbst.
    - Frage: Wie nennt man das Fleisch von Wildtieren?
    - ✔ Wildbret · ✘ Waldschinken · ✘ Grünfleisch
-2. Ein abgeworfenes Geweih im Wald **gehört dem Jäger** des Gebiets. Wer es einfach mitnimmt, macht sich strafbar.
+2. Ein abgeworfenes Geweih im Wald darf sich in vielen Bundesländern nur der **Jäger** des Gebiets nehmen. Wer es ohne Erlaubnis mitnimmt, kann sich wegen Jagdwilderei strafbar machen. ⚠ Die Regeln stehen in den Landesjagdgesetzen.
    - Frage: Darfst du ein abgeworfenes Rehgeweih aus dem Wald mitnehmen?
-   - ✔ Nein, es gehört dem Jäger des Gebiets. · ✘ Ja, es gehört dem Finder. · ✘ Ja, aber nur im Winter.
+   - ✔ Nein, nicht ohne Erlaubnis des Jägers. · ✘ Ja, es gehört immer dem Finder. · ✘ Ja, aber nur im Winter.
 3. Vor dem Mähen suchen Landwirte und Helfer die Wiesen **nach Kitzen ab**, heute oft mit einer Drohne mit Wärmebild. So werden jedes Jahr viele Kitze gerettet.
    - Frage: Wie retten Landwirte Kitze vor dem Mähen?
    - ✔ Sie suchen die Wiese vorher ab, zum Beispiel mit einer Drohne. · ✘ Sie mähen besonders schnell. · ✘ Sie mähen nur nachts.

@@ -51,20 +51,20 @@ Quellen: Wikipedia „Rauschbeere“, „Preiselbeere“, „Amerikanische Heide
    - Frage: Für welchen seltenen Waldvogel ist die Heidelbeere besonders wichtig?
    - ✔ das Auerhuhn · ✘ den Haussperling · ✘ die Möwe
 
-Quellen: Wikipedia „Heidelbeere“, „Auerhuhn“; LWF Bayern „Auerhuhn“.
+Quellen: Bundesamt für Umwelt (Schweiz) „Auerhuhn und Waldbewirtschaftung“; Bayerisches Landesamt für Umwelt „Raufußhühner“; Wikipedia „Heidelbeere“. (Geprüft am 22.12.2026.)
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Wildbeeren vor dem Essen **gründlich waschen**. ⚠ Das Risiko durch den Fuchsbandwurm ist sehr klein. Ganz sicher tötet nur **Erhitzen** (über 60 °C) die Eier, Einfrieren in der Tiefkühltruhe nicht.
+1. Wildbeeren vor dem Essen **gründlich waschen**. Das senkt das Risiko durch den Fuchsbandwurm, der ohnehin sehr selten ist. Ganz sicher tötet nur **Erhitzen** auf mindestens 60 °C für einige Minuten die Eier. Einfrieren in der Tiefkühltruhe reicht nicht.
    - Frage: Was tötet Fuchsbandwurm-Eier sicher?
    - ✔ Erhitzen, zum Beispiel beim Kochen · ✘ Einfrieren in der Tiefkühltruhe · ✘ ein Tag im Kühlschrank
 2. Haltbar macht man sie als **Marmelade, eingekocht, getrocknet oder eingefroren**.
    - Frage: Wie kann man Heidelbeeren haltbar machen?
    - ✔ einkochen, trocknen oder einfrieren · ✘ in der Sonne liegen lassen · ✘ in einer Plastiktüte im Schrank lagern
-3. Mit dem **Beerenkamm** geht das Pflücken schnell. ⚠ Er kann aber die Pflanzen beschädigen und ist darum in manchen Gegenden verboten.
-   - Frage: Warum ist der Beerenkamm in manchen Gegenden verboten?
-   - ✔ Er kann die Pflanzen beschädigen. · ✘ Er ist zu teuer. · ✘ Er macht die Beeren giftig.
+3. Mit dem **Beerenkamm** geht das Pflücken schnell. Man reißt aber leicht Blätter, Zweige und unreife Beeren mit ab. Darum vorsichtig kämmen, damit die Sträucher nicht leiden, und die Beeren danach gut **verlesen**.
+   - Frage: Was muss man nach dem Pflücken mit dem Beerenkamm tun?
+   - ✔ die Beeren gut verlesen, also Blätter und unreife Beeren aussortieren · ✘ die Beeren sofort einfrieren, ohne hinzusehen · ✘ nichts, der Kamm pflückt nur reife Beeren
 
-Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bundeszentrum für Ernährung; Landeswaldgesetze.
+Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bayerisches Landesamt für Gesundheit (LGL); Ökotest „Beeren im Wald: Wie gefährlich ist der Fuchsbandwurm?“. (Geprüft am 22.12.2026.)
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher machte man Heidelbeeren **ohne viel Zucker haltbar**: Man füllte sie in Gläser oder Flaschen und kochte sie **im eigenen Saft** im Wasserbad ein. So gab es auch im Winter Früchte.
@@ -73,21 +73,21 @@ Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bundeszentrum für 
 2. Früher trank man **Tee aus Heidelbeer-Blättern**, zum Beispiel gegen hohen Blutzucker. Heute rät man davon ab: Eine Wirkung ist nicht belegt, und auf Dauer kann er schaden. ⚠ Altes Wissen muss man also auch prüfen.
    - Frage: Was gilt heute für Tee aus Heidelbeer-Blättern?
    - ✔ Man rät davon ab, weil er auf Dauer schaden kann. · ✘ Er heilt sicher die Zuckerkrankheit. · ✘ Man soll ihn jeden Tag trinken.
-3. Ein altes Hausmittel: **Getrocknete** Heidelbeeren helfen bei Durchfall, weil sie Gerbstoffe enthalten. **Frische** Beeren in großen Mengen wirken eher umgekehrt. Wer krank ist, fragt besser einen Arzt.
+3. Ein altes Hausmittel: **Getrocknete** Heidelbeeren helfen bei leichtem Durchfall, weil sie Gerbstoffe enthalten. **Frische** Beeren wirken eher leicht abführend. Dauert der Durchfall länger als drei Tage, zum Arzt gehen.
    - Frage: Welche Heidelbeeren nahm man früher bei Durchfall?
    - ✔ getrocknete · ✘ frische, möglichst viele · ✘ unreife grüne
 
-Quellen: Bundeszentrum für Ernährung „Einkochen“; Kommission E, Monographie „Heidelbeerblätter“ (Negativ-Bewertung) und „Heidelbeeren“; Wikipedia „Heidelbeere“.
+Quellen: Europäische Arzneimittel-Agentur (EMA), „Getrocknete Heidelbeeren“; Apotheken Umschau „Heidelbeere – mildes Mittel gegen Durchfall“; Bundeszentrum für Ernährung „Einkochen“. ⚠ Die Bewertung der Blätter durch die Kommission E konnte ich nicht im Original lesen. (Geprüft am 22.12.2026.)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Man darf Heidelbeeren für den **eigenen Bedarf** sammeln, aber nicht in großen Mengen zum Verkauf ohne Erlaubnis.
-   - Frage: Wie viele Heidelbeeren darf man im Wald sammeln?
-   - ✔ eine kleine Menge für den eigenen Bedarf · ✘ so viele man will, auch zum Verkaufen · ✘ gar keine
-2. Wo Auerhühner leben, gibt es **Ruhezonen**. Dort bleibt man auf den Wegen, damit die scheuen Vögel nicht gestört werden.
-   - Frage: Was gilt in Ruhezonen für das Auerhuhn?
-   - ✔ auf den Wegen bleiben · ✘ laut rufen, damit man sie sieht · ✘ mit dem Hund durch das Gebüsch laufen
-3. Heidelbeeren brauchen **lichte Wälder**. Wird der Wald zu dunkel, tragen sie kaum noch Beeren.
-   - Frage: Was brauchen Heidelbeeren, um viele Beeren zu tragen?
-   - ✔ einen lichten Wald mit etwas Sonne · ✘ ganz dunklen Wald · ✘ viel Dünger
+1. **Heidelbeeren im eigenen Garten** wachsen nur in **saurem Boden** (pH-Wert etwa 4 bis 5). Normale Gartenerde ist zu kalkhaltig. Man nimmt **torffreie** Rhododendron- oder Moorbeet-Erde, mulcht mit Rindenstücken und gießt mit **Regenwasser**, denn Leitungswasser enthält oft Kalk. Torffrei ist wichtig, weil für Torf Moore zerstört werden.
+   - Frage: Womit gießt man Heidelbeeren im Garten am besten?
+   - ✔ mit Regenwasser · ✘ mit kalkhaltigem Leitungswasser · ✘ mit Salzwasser
+2. **Wilde Heidelbeeren** aus dem Wald auszugraben ist ohne guten Grund **verboten** und klappt auch selten. Für den Garten kauft man Pflanzen in der Gärtnerei. Garten-Heidelbeeren tragen außerdem viel größere Beeren.
+   - Frage: Woher holt man Heidelbeer-Pflanzen für den Garten?
+   - ✔ aus der Gärtnerei · ✘ man gräbt sie im Wald aus · ✘ man pflückt Zweige im Wald und steckt sie in die Erde
+3. Wer Wildbeeren **verkaufen** will, sammelt **gewerbsmäßig**. Dafür braucht man eine **Genehmigung der unteren Naturschutzbehörde** und die Erlaubnis des Waldbesitzers. Ohne Genehmigung darf man nur kleine Mengen für sich selbst sammeln.
+   - Frage: Was braucht man, um gesammelte Wald-Heidelbeeren zu verkaufen?
+   - ✔ eine Genehmigung der Naturschutzbehörde und die Erlaubnis des Waldbesitzers · ✘ nichts, Beeren im Wald gehören allen · ✘ nur einen Korb und einen Marktstand
 
-Quellen: Bundesnaturschutzgesetz § 39; LWF Bayern „Auerhuhn“.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; Ökotest „Heidelbeeren pflanzen“; Bundesnaturschutzgesetz § 39 Absatz 1, 3 und 4. (Geprüft am 22.12.2026.)
