@@ -91,7 +91,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .erzBody{overflow:auto;flex:1;min-height:0;margin:8px 0;padding-right:4px}
 .erzImg{float:right;width:min(42%,340px);margin:0 0 8px 14px;border-radius:12px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .erzBody h3{margin:0 0 6px;color:#7a4a10}.erzBody p{margin:0 0 10px;line-height:1.55;font-size:17px;text-align:left}.erzBody .wq{clear:both}
-#wbT{position:fixed;right:10px;top:50px;z-index:1550;display:flex;gap:8px;align-items:center;max-width:min(360px,70vw);padding:6px 12px 6px 6px;background:#fff8e6;border:2px solid #c8642a;border-radius:14px;box-shadow:0 4px 14px #0004;font-size:14px;line-height:1.3;opacity:0;transform:translateY(-20px);pointer-events:none;transition:.35s}#wbT.on{opacity:1;transform:none}#wbT .wbi{width:44px;height:44px}#wbT small{color:#5a4a3a}@media(prefers-reduced-motion:reduce){#wbT{transition:none}}
+#wbT{position:fixed;right:10px;top:50px;z-index:990;display:flex;gap:8px;align-items:center;max-width:min(360px,70vw);padding:6px 12px 6px 6px;background:#fff8e6;border:2px solid #c8642a;border-radius:14px;box-shadow:0 4px 14px #0004;font-size:14px;line-height:1.3;opacity:0;transform:translateY(-20px);pointer-events:none;transition:.35s}#wbT.on{opacity:1;transform:none}#wbT .wbi{width:44px;height:44px}#wbT small{color:#5a4a3a}@media(prefers-reduced-motion:reduce){#wbT{transition:none}}
 .wbi{width:56px;height:56px;object-fit:contain;flex:none}.wbh{display:flex;gap:10px;align-items:center;margin:6px 0}.wbh h3{margin:0}.wbh p{margin:0}.wbk{border-top:1px solid #e6d6b8;padding:6px 0}.wbk summary{cursor:pointer;padding:6px 0;position:relative}.tdot.rel{position:relative;display:inline-block;top:-6px;right:auto;margin-left:4px}.wbg{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.wbp{position:relative;display:flex;flex-direction:column;align-items:center;width:108px;padding:6px 4px;border:2px solid #c8a77a;border-radius:12px;background:#fff;cursor:pointer;font:inherit;color:inherit}.wbp span{font-weight:700;font-size:14px;line-height:1.15;text-align:center}.wbp small{font-size:12px;color:#5a4a3a}.wbp.no .wbi{filter:grayscale(1) opacity(.45)}.wbs{border-top:1px solid #e6d6b8;padding:8px 0}.wbs.locked{opacity:.6}.wbq small{display:block;font-size:12px;color:#5a4a3a}.wbqz .wbh .wbi{width:48px;height:48px}.lnk[aria-pressed=true]{font-weight:800;text-decoration:underline}
 .erzBar{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
 .erzDots{display:flex;gap:5px;align-items:center}.erzDots i{width:9px;height:9px;border-radius:50%;background:#ccb98f}.erzDots i.on{background:#7a4a10}
@@ -862,7 +862,7 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     say('Ein <b>Trüffel</b>! Trüffel sind geschützt, er bleibt in der Erde. Erzähl Oma davon.','trueffel')}
   else if(v&&v.twin&&(v.h?(st.hstage||0)>=3:st.stage>=2||fl('ameise')>=2)){s.stay=1;const w=(1+(fl('schnecke')?1:0))*capN(it,1);st.know+=w;st.species[it]=1;beep(300,.25,'square',200);
     if(v.prot)st.nat=(st.nat||0)+1;
-    say(`${v.d}: ${isNot(it)} ${DER[gx(it)]} bleibt stehen! +${w} Wissen.`,it)}
+    say(`${v.d}: ${isNot(it)} ${DER[gx(it)]} bleibt stehen!${w?` +${w} Wissen.`:''}`,it)}
   else if(isM(it)){st.basket.push(it);beep(520,.14,'triangle',880);setTimeout(()=>b.classList.add('taken'),800);
     const shown=v.twin?SP[v.twin].n:v.n,l=leftHere();
     say(`Sieht aus wie: <b>${shown}</b>. Ab in den Korb! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das waren alle Pilze hier!'}`,v.twin||it)}
@@ -934,7 +934,13 @@ const artOf=k=>SP[k]?(SP[k].fi?'f':SP[k].h?'h':'m'):SURP[k]?'t':BV[k]?'v':KT[k]?
 const nmOf=k=>(SP[k]||SURP[k]||BV[k]||KT[k]).n;
 const safeOf=k=>{const v=SP[k];if(v.h)return CAT[v.cat]||'Essbar';return v.prot?'Geschützt':(v.twin||v.poison)?'Giftig':'Essbar'};
 const knownK=()=>[...Object.keys(st.species||{}).filter(k=>SP[k]),...Object.keys(st.book||{}).filter(k=>SURP[k]&&WIS[k]),...Object.keys(st.birds||{}).filter(k=>BV[k]&&st.birds[k]),...Object.keys(st.fische||{}).filter(k=>SP[k]&&st.fische[k]),...Object.keys(st.kt||{}).filter(k=>KT[k])];
-const wqMake=()=>{const K=knownK();if(!K.length)return null;
+// Omas Wald-Quiz übt meist das Wissensbuch: Fragen aus den Stufen, die du schon offen hast (gern die neueste)
+const wbQ=()=>{const P=Object.keys(WB.poi).filter(wbFound);if(!P.length)return null;const o=wbOpenSt(),u=st.wq.u=st.wq.u||[];
+  for(let t=0;t<20;t++){const p=rnd(P),sn=R()<.5?o:1+Math.floor(R()*o),i=Math.floor(R()*3),id=p+sn+i;if(u.includes(id))continue;u.push(id);
+    const x=WB.poi[p].s[sn-1][i],pm=shuffle([0,1,2]);
+    return{q:`<b>${WB.poi[p].n}</b> <span class="hn">(Wissensbuch, Stufe ${sn})</span><br>${x.f}`,o:pm.map(k=>x.o[k]),a:pm.indexOf(0),x:x.t+zgB('wb:'+p,`s${sn}f${i+1}`)}}
+  return null};
+const wqMake=()=>{if(R()<.8){const q=wbQ();if(q)return q}const K=knownK();if(!K.length)return null;
   for(let t=0;t<30;t++){const k=rnd(K),a=artOf(k),typ=rnd(['fakt','fakt','sicher','ort','doppel']);
     const same=Object.keys(a==='t'?SURP:a==='v'?BV:a==='k'?KT:SP).filter(x=>x!==k&&artOf(x)===a&&(a!=='t'||WIS[x]));
     const pick2=arr=>shuffle(arr).slice(0,2);
@@ -952,7 +958,7 @@ const wqMake=()=>{const K=knownK();if(!K.length)return null;
   return null};
 const wqHtml=()=>{const l=wqLeft();
   if(wqQ)return `<div class="wq"><b class="wqh">Wald-Quiz · Frage ${st.wq.n+(wqQ.res?0:1)} von ${WQN}</b><p>${wqQ.q}</p><div class="wqo">${wqQ.o.map((t,i)=>`<button class="go ${wqQ.res?(i===wqQ.a?'ok':i===wqQ.pick?'bad':'alt'):'alt'}" type="button" data-wq="${i}" ${wqQ.res?'disabled':''}>${t}</button>`).join('')}</div>${wqQ.res?`<p class="wqr">${wqQ.res}</p>${l?'<button class="go" type="button" data-wqnext="1">Nächste Frage</button>':'<p>Das waren alle Fragen für dieses Waldstück.</p>'}`:''}</div>`;
-  return `<div class="wq"><b class="wqh">Omas Wald-Quiz</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, zu Arten, die du schon kennst. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
+  return `<div class="wq"><b class="wqh">Omas Wald-Quiz</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, meist aus deinem Wissensbuch. So übst du für das Stufen-Quiz. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
 let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
@@ -2280,7 +2286,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22r4';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-22r6';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});

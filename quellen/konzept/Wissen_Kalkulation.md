@@ -64,3 +64,21 @@ Alle vier Vorschläge angenommen und eingebaut (Zweig relaunch).
 2. Fallen die +10 Wissen pro Etappe weg (b)?
 3. Alte Stufen ×1,5 oder ×2 (c)?
 4. Wissen pro Art und Waldstück begrenzen (d)?
+
+## 5. Nachgezählt (22.12.2026, Testspieler im Spiel)
+
+Ein Testspieler hat je 3 Spiele mit 24 Waldstücken (2 Jahre) gespielt: jede Fundstelle abgesucht, Essbares mitgenommen,
+Giftiges und Geschütztes stehen lassen, alles zu Oma gebracht. Die kleinen Quiz (Wald-Quiz, Verwechslungsquiz,
+Vögel, Blätter, Insekten, morscher Ast, Erzählen) sind als **alles richtig** gezählt. Das ist also eher die obere Grenze.
+
+| | Wald | Omas Prüfung | Quiz und anderes | **Summe pro Waldstück** |
+|---|---|---|---|---|
+| Anfänger (keine Stufen gelernt) | 2 | 12 | 22 | **36** |
+| Fortgeschritten (alle alten Stufen) | 1 | 19 | 23 | **43** |
+
+- Im Winter (Dezember bis Februar) bringt ein Waldstück beim Anfänger nur etwa 29, im Frühling und Sommer etwa 40.
+- Über die Hälfte des Wissens kommt aus den Quiz, also vom Erkennen. Das ist gewollt.
+- Wer nicht alles richtig hat (etwa 80 %), bekommt eher **30 bis 38** pro Waldstück.
+
+Folgerung: Die Schätzung von 40 stimmt ungefähr. Alles zu lernen (alte Stufen 2022 + Wissensbuch 1040 = 3062 Wissen)
+dauert etwa **80 bis 90 Waldstücke**, also knapp 7 Spieljahre. Das Wissensbuch allein (1040) braucht etwa 28 Waldstücke.
