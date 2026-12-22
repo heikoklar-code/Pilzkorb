@@ -12,16 +12,26 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 SPIEL = os.path.join(HIER, '..', '..', 'index.html')
 
-# Reihenfolge der Kategorien und der Arten darin. Ein viertes Feld ist die Stufe, ab der die Gruppe
-# im Wald erscheint (fehlt es, ist sie ab Stufe 1 da, also gleich zum Start).
+# Reihenfolge der Kategorien und der Arten darin. Steht hinter einem Dateinamen „@2“, erscheint die Art
+# erst ab Naturkunde-Stufe 2 im Wald (ohne Zusatz: gleich zum Start). Neue Arten einer Stufe werden nur
+# eingebaut, wenn ALLE Dateien dieser Gruppe und Stufe fertig sind (sonst nur ein Hinweis).
+S2 = lambda *n: [x + '@2' for x in n]
 KAT = [
-    ('pilze', 'Pilze', ['steinpilz', 'pfifferling', 'maronenroehrling', 'fliegenpilz', 'knollenblaetterpilz']),
-    ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']),
-    ('fruechte', 'Früchte des Waldes', ['heidelbeere', 'himbeere', 'brombeere', 'walderdbeere', 'haselnuss']),
-    ('tiere', 'Tiere', ['reh', 'wildschwein', 'fuchs', 'eichhoernchen', 'igel']),
-    ('insekten', 'Insekten', ['waldameise', 'honigbiene', 'hirschkaefer', 'tagpfauenauge', 'erdhummel']),
-    ('voegel', 'Vögel', ['amsel', 'kohlmeise', 'buntspecht', 'rotkehlchen', 'kuckuck']),
-    ('baeume', 'Bäume', ['buche', 'eiche', 'fichte', 'birke', 'kiefer']),
+    ('pilze', 'Pilze', ['steinpilz', 'pfifferling', 'maronenroehrling', 'fliegenpilz', 'knollenblaetterpilz']
+        + S2('gallenroehrling', 'raukopf', 'semmelstoppelpilz', 'krause_glucke', 'parasol')),
+    ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']
+        + S2('maigloeckchen', 'herbstzeitlose', 'giersch', 'spitzwegerich', 'weisse_taubnessel')),
+    ('fruechte', 'Früchte des Waldes', ['heidelbeere', 'himbeere', 'brombeere', 'walderdbeere', 'haselnuss']
+        + S2('tollkirsche', 'scheinerdbeere', 'holunder', 'hagebutte', 'schlehe')),
+    ('tiere', 'Tiere', ['reh', 'wildschwein', 'fuchs', 'eichhoernchen', 'igel']
+        + S2('rothirsch', 'dachs', 'feldhase', 'kreuzotter', 'feuersalamander')),
+    ('insekten', 'Insekten und Kleintiere', ['waldameise', 'honigbiene', 'hirschkaefer', 'tagpfauenauge', 'erdhummel']
+        + S2('zecke', 'eichenprozessionsspinner', 'wespe', 'hornisse', 'marienkaefer')),
+    ('voegel', 'Vögel', ['amsel', 'kohlmeise', 'buntspecht', 'rotkehlchen', 'kuckuck']
+        + S2('buchfink', 'eichelhaeher', 'zaunkoenig', 'ringeltaube', 'schwarzspecht')),
+    ('baeume', 'Bäume', ['buche', 'eiche', 'fichte', 'birke', 'kiefer']
+        + S2('weisstanne', 'hainbuche', 'bergahorn', 'winterlinde', 'eberesche')),
+    ('bach', 'Am Bach', S2('bachforelle', 'aesche', 'groppe', 'flussbarsch', 'edelkrebs')),
 ]
 # Unter welchen Schlüsseln das Spiel einen Fund dieser Art speichert
 FUND = {'wildschwein': ['wildschwein', 'frischling'], 'buntspecht': ['buntspecht', 'specht']}
@@ -60,17 +70,26 @@ def lies(datei):
 
 def schluessel(poi, datei):
     b = poi['img']
-    k = b[2:] if b.startswith('b_') else b[6:] if b.startswith('vogel_') else b
+    k = re.sub(r'^(b_|vogel_|fisch_)', '', b)
     return FUND.get(datei, [k])
 
 
 def main():
     wb, kat = {}, []
-    for eintrag in KAT:
-        kid, kname, dateien = eintrag[:3]
-        ab = eintrag[3] if len(eintrag) > 3 else 1
-        kat.append([kid, kname, dateien])
-        for d in dateien:
+    for kid, kname, eintraege in KAT:
+        liste = [(e.split('@')[0], int(e.split('@')[1]) if '@' in e else 1) for e in eintraege]
+        fertig = []
+        for ab in sorted(set(a for _, a in liste)):
+            teil = [d for d, a in liste if a == ab]
+            fehlt = [d for d in teil if not os.path.exists(os.path.join(HIER, d + '.md'))]
+            if fehlt:
+                print(f'Hinweis: {kname}, Stufe {ab} noch nicht eingebaut, es fehlen: {", ".join(fehlt)}')
+                continue
+            fertig += [(d, ab) for d in teil]
+        if not fertig:
+            continue
+        kat.append([kid, kname, [d for d, _ in fertig]])
+        for d, ab in fertig:
             p = lies(d)
             p['k'] = schluessel(p, d)
             p['kat'] = kid
