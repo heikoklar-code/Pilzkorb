@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Pilze und Kräuter im Detail, vor allem giftige Doppelgänger, damit man sie sicher erkennt. Die Erkennungsmerkmale sollen sehr deutlich und nah zu sehen sein.
+
+1. raukopf_unten.png: Orangefuchsiger Raukopf von unten gesehen: rostorange bis zimtbraune, entfernt stehende echte Lamellen, schlanker Stiel ohne Ring, trockener, feinfilziger orangebrauner Hut
+2. raukopf_gruppe.png: Kleine Gruppe Orangefuchsiger Rauköpfe im Moos unter Fichten, Hüte orangebraun, leicht gebuckelt
+3. semmel_stacheln.png: Semmelstoppelpilz von unten: viele kleine, weißlich-cremefarbene Stacheln unter dem semmelgelben Hut statt Lamellen oder Röhren
+4. glucke_kiefer.png: Krause Glucke am Fuß einer Kiefer: großer, gelblich-cremefarbener Pilz aus vielen gewellten, krausen Lappen, wie ein Badeschwamm
+5. parasol_stiel.png: Stiel eines Parasols in Nahaufnahme: braune, natterartige Zickzack-Zeichnung und ein dicker, doppelter Ring, der sich verschieben lässt
+6. parasol_jung.png: Junger Parasol, noch geschlossen wie ein Trommelschlegel, mit braunem Hut-Buckel und hohem, schlankem Stiel
+7. maigl_bluete.png: Maiglöckchen in Blüte: weiße, nickende Glöckchen an einem einseitigen Stiel, dazu zwei breite Blätter, die am Grund gemeinsam aus einer Scheide kommen
+8. maigl_beeren.png: Maiglöckchen im Spätsommer mit leuchtend roten, runden Beeren
+9. herbstz_bluete.png: Herbstzeitlose im Herbst auf einer feuchten Wiese: blassviolette, krokusartige Blüten ganz ohne Blätter
+10. herbstz_kapsel.png: Herbstzeitlose im Frühling: breite, glänzende Blätter ohne Stiel und in der Mitte eine grüne, eiförmige Samenkapsel
+11. giersch_blatt.png: Junge Gierschblätter in Nahaufnahme: jedes Blatt aus dreimal drei gezähnten Teilblättchen, der Stiel im Querschnitt dreikantig
+12. schierl_stiel.png: Stängel des Gefleckten Schierlings in Nahaufnahme: glatt, hohl, bläulich bereift, mit vielen rotbraunen Flecken im unteren Teil
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie31_Pilzkorb.zip

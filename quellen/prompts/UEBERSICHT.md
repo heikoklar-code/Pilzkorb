@@ -39,6 +39,8 @@
 | 28 | **nicht verwenden** (ersetzt durch 29 und 30, der Nutzer möchte verschiedene Karten) | Waldkarten für die Monate (Vorlage_Karte.jpg mit hochladen): Februar, März, April, Juni, August, September, November, Dezember. Januar, Mai, Juli und Oktober sind die bisherigen Karten Winter, Frühling, Sommer und Herbst |
 | 29 | Prompt fertig | 12 eigene Monatskarten, Teil 1 (Vorlage_Karte.jpg nur als Stil-Vorbild mit hochladen): Januar Fichtenwald im Schnee, Februar Hangwald mit Schneeresten, März Bachtal mit Bärlauch, April Buchenwald mit Buschwindröschen, Mai Mischwald mit Teich, Juni Waldrand mit Wiese |
 | 30 | Prompt fertig | Monatskarten, Teil 2: Juli Kiefernwald mit Heidelbeeren, August Lichtung mit Beeren, September Moos-Mischwald, November Eichenwald mit Laub, Dezember Moorwald mit Raureif. Oktober bleibt die bisherige Herbstkarte |
+| 31 | Prompt fertig | Stufe 2, Pilze und Kräuter im Detail: Raukopf unten und Gruppe, Semmelstoppelpilz Stacheln, Krause Glucke an Kiefer, Parasol Stiel und jung, Maiglöckchen Blüte und Beeren, Herbstzeitlose Blüte und Kapsel, Giersch Blatt, Schierling Stängel |
+| 32 | Prompt fertig | Stufe 2, Früchte und Tiere im Detail: Tollkirsche Frucht, Holunderblüte, Hagebutte innen, Schlehenblüte, Scheinerdbeere Frucht, Taubnessel Blüte, Spitzwegerich auf Stich, Hirsch-Abwurfstange, Dachsbau, Junghase in Sasse, Kreuzotter Kopf, Feuersalamander-Larve |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

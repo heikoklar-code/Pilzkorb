@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Früchte und Tiere im Detail, damit man sie sicher erkennt und ihre Spuren deuten kann.
+
+1. toll_frucht.png: Tollkirsche: einzelne glänzend schwarze Beere, die in einem grünen, fünfzipfligen Kelch-Stern sitzt, daneben eine glockenförmige braunviolette Blüte am selben Zweig
+2. holu_bluete.png: Blütendolde des Schwarzen Holunders: flache, tellergroße Dolde aus vielen kleinen cremeweißen Blüten
+3. hage_innen.png: Aufgeschnittene Hagebutte: rotes Fruchtfleisch und innen viele kleine Kerne mit feinen, weißen Härchen
+4. schlehe_bluete.png: Schlehenzweig im zeitigen Frühling: viele kleine weiße Blüten an dunklen, dornigen Zweigen, noch ohne Blätter
+5. schein_frucht.png: Indische Scheinerdbeere: gelbe fünfzählige Blüte und daneben eine runde, aufrecht stehende rote Frucht mit kleinen Nüsschen auf der Oberfläche
+6. taubn_bluete.png: Weiße Taubnessel in Nahaufnahme: weiße Lippenblüten im Quirl rund um den vierkantigen Stängel, Blätter wie Brennnesselblätter
+7. spitzwegerich_stich.png: Eine Hand drückt ein zerriebenes, saftiges Spitzwegerichblatt auf einen Mückenstich am Unterarm
+8. hirsch_stange.png: Abgeworfene Geweihstange eines Rothirsches mit mehreren Enden, im Laub am Waldboden
+9. dachs_bau.png: Eingang eines Dachsbaus an einem Waldhang: großes Loch mit einem breiten Wall aus ausgegrabener Erde und altem Nestmaterial davor
+10. hase_sasse.png: Junger Feldhase, ganz allein in einer flachen Mulde im Gras, die Ohren angelegt, er duckt sich und bleibt still liegen
+11. kreuzotter_kopf.png: Kopf einer Kreuzotter in Nahaufnahme: senkrechte, schlitzförmige Pupille, kupferrotes Auge, dunkles Zickzackband auf dem Rücken
+12. salamander_larve.png: Larve eines Feuersalamanders im klaren Bachwasser: kleine Kiemenbüschel am Kopf und je ein heller gelber Fleck oben an den Beinansätzen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie32_Pilzkorb.zip
