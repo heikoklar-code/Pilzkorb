@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Tiere, Insekten, Vögel und Bäume der Stufe 3 im Detail.
+
+1. kroetenzaun.png: Amphibienschutzzaun an einer Waldstraße im Frühling: niedriger grüner Zaun, davor ein eingegrabener Eimer, darin zwei Erdkröten
+2. ringelnatter_kopf.png: Kopf einer Ringelnatter in Nahaufnahme: zwei gelbe, halbmondförmige Flecken am Hinterkopf, runde Pupille
+3. blindschleiche_kopf.png: Kopf einer Blindschleiche in Nahaufnahme: glänzend braun, mit sichtbaren Augenlidern (sie ist eine Echse ohne Beine, keine Schlange)
+4. waschbaer_spur.png: Trittsiegel vom Waschbären im Schlamm am Bachufer: fünf lange Finger wie eine kleine Menschenhand
+5. weinbergschnecke_deckel.png: Weinbergschnecke im Winter: großes, hellbraunes Gehäuse, die Öffnung mit einem weißen Kalkdeckel verschlossen, im Laub
+6. maikaefer_fuehler.png: Maikäfer-Männchen von vorn: aufgefächerte Fühler wie kleine Fächer
+7. marienkaefer_vergleich.png: Zwei Käfer nebeneinander auf einem Blatt: links ein Siebenpunkt-Marienkäfer, rechts ein Asiatischer Marienkäfer, orange mit vielen Punkten und weißem Halsschild mit einem schwarzen M-förmigen Fleck
+8. kleiber_kopfueber.png: Kleiber, der kopfüber einen Baumstamm hinunterklettert: blaugrauer Rücken, schwarzer Augenstreif, orange Unterseite
+9. drosselschmiede.png: Drosselschmiede: ein flacher Stein im Wald, um ihn herum zerschlagene Schneckenhäuser, daneben eine Singdrossel
+10. bussard_flug.png: Mäusebussard im Segelflug von unten: breite Flügel, gefächerter Schwanz, helles Brustband
+11. laerche_herbst.png: Lärchenzweig im Herbst mit goldgelben Nadelbüscheln und kleinen, aufrechten Zapfen
+12. salweide_bienen.png: Salweidenzweig im März mit gelben Kätzchen, an denen zwei Honigbienen Pollen sammeln
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie37_Pilzkorb.zip

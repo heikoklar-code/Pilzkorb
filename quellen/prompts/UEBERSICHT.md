@@ -44,6 +44,8 @@
 | 33 | eingebaut, außer signalkrebs (weißer Scherenfleck fehlt, neu in Serie 35) | Stufe 2, Kleintiere, Vögel, Bäume, Bach im Detail: Zecke mit Zeckenkarte, Prozessionsspinner-Nest, Wespe Nahaufnahme, Hornissennest, Marienkäfer-Larve, Eichelhäher-Feder, Schwarzspecht-Höhle, Tannennadeln unten, Lindenblüte, Ahornsamen, Forellen-Laichgrube, **Signalkrebs (neue Art)** |
 | 34 | Prompt fertig | Nacharbeit: kiefer_nadeln (Nadeln zu zweit, groß) und reh_fege (Fegestelle am Stamm, groß). Ersetzen die Bilder aus Serie 26 und 23 |
 | 35 | Prompt fertig | Stufe 2 im Detail: Signalkrebs neu (weißer Scherenfleck), Edelkrebs Schere, Äsche Flosse, Groppe am Stein, Flussbarsch Flosse, Buchfink Paar, Zaunkönig Nest, Ringeltaube Hals, Tanne Unterseite, Hainbuche Frucht und Rinde, Eberesche Beeren |
+| 36 | Prompt fertig | Stufe 3: **Gefleckter Schierling, Schwarzerle (b_schwarzerle), Köcherfliegenlarve (neue Arten)**; Lorchel und Morchel aufgeschnitten, Riesenbovist innen, Schopftintling alt, Aronstab Beeren, Johanniskraut Punkte, Eibe Samen, Pfaffenhütchen Frucht, Einbeere |
+| 37 | Prompt fertig | Stufe 3 im Detail: Krötenzaun, Ringelnatter Kopf, Blindschleiche Kopf, Waschbär Spur, Weinbergschnecke Deckel, Maikäfer Fühler, Marienkäfer-Vergleich, Kleiber kopfüber, Drosselschmiede, Bussard im Flug, Lärche Herbst, Salweide mit Bienen |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: neue Arten für Stufe 3 und gefährliche Verwechslungen im Detail.
+
+1. schierling.png: Gefleckter Schierling als ganze Pflanze: hoch, mit weißen Doppeldolden, fein gefiederten, petersilienartigen Blättern und einem bläulich bereiften Stängel mit rotbraunen Flecken
+2. b_schwarzerle.png: Schwarzerle als ganzer, freigestellter Baum am Bachufer, im gleichen Stil wie die anderen ganzen Bäume: dunkle Rinde, rundliche Blätter, kleine schwarze Zapfen
+3. koecherfliege.png: Köcherfliegenlarve auf einem Bachkiesel: die Larve schaut vorn aus einem selbst gebauten Köcher aus kleinen Steinchen und Pflanzenteilen
+4. lorchel_schnitt.png: Frühjahrslorchel längs aufgeschnitten: Hut hirnartig gewunden und rotbraun, innen gekammert, nicht hohl
+5. morchel_schnitt.png: Speisemorchel längs aufgeschnitten: Hut mit wabenartigen Gruben, Hut und Stiel innen ganz hohl wie eine Röhre
+6. bovist_schnitt.png: Zwei aufgeschnittene Riesenboviste: links jung, innen ganz weiß und fest, rechts älter, innen gelblich-olivbraun
+7. tintling_alt.png: Schopftintling-Gruppe: ein junger, weißer, schuppiger Pilz wie eine Walze und daneben ein alter, dessen Hutrand schwarz zerfließt wie Tinte
+8. aron_beeren.png: Gefleckter Aronstab im Sommer: ein Kolben voller leuchtend roter Beeren auf einem Stiel, ohne Blätter
+9. johannis_punkte.png: Blatt vom Johanniskraut gegen das Licht gehalten: viele kleine, durchscheinende Punkte wie Nadelstiche
+10. eibe_samen.png: Eibenzweig mit flachen, dunkelgrünen Nadeln und roten, becherförmigen Samenmänteln, in denen ein dunkler Samen sitzt
+11. pfaffen_frucht.png: Pfaffenhütchen-Zweig im Herbst: pinkrote, vierkantige Früchte, aufgesprungen, mit orangefarbenen Samen
+12. einbeere_blatt.png: Einbeere von oben: vier Blätter im Kreuz und in der Mitte eine einzelne blauschwarze Beere
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie36_Pilzkorb.zip
