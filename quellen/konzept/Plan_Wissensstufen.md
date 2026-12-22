@@ -130,6 +130,7 @@ Nichts wird ersetzt. Alles bleibt und wird ergänzt:
 - **Senden jetzt (GitHub):** über das eigene Mail-Programm oder das Teilen-Menü, an `TEIL_AN`. Absender ist dann die eigene Adresse.
 - **Senden ohne eigene Adresse (nach dem Umzug zu all-inkl):** ein kleines Sende-Programm auf dem eigenen Webspace (wissenshof.de) verschickt die Nachricht. Das ist kein fremder Dienst. Datenschutz-Text muss dann ergänzt werden.
 - Jede Einsendung wird vor dem Einbau geprüft, wie beim „Dein Wissen teilen“.
+- **Eingebaut am 22.12.2026 (VER 2026-12-22b):** Zange neben jedem Wissen im Fundbuch und bei „Wusstest du?“, fester Zangen-Knopf unten links auf jedem Bildschirm (schickt mit, welche Ansicht offen ist), Vorstellung beim nächsten Start. Betreff: `Wissenshof Hinweis [Art · Stelle · Version]`. Muss später auch an jeden Fakt im neuen Wissensbuch.
 
 ## 9. Wie die Fakten entstehen (Recherche und Prüfung)
 - Pro POI gibt es eine Datei in `quellen/wissen/`, zum Beispiel `steinpilz.md`. Darin stehen je Stufe:
