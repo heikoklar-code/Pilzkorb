@@ -3,6 +3,9 @@
 ## Entscheidungen des Nutzers (22.12.2026)
 - „Pilzkunde, Kräuter und Gewässerkunde kommen in die Naturkunde“ ist **inhaltlich** gemeint: Pilze, Kräuter und Fische sind Gruppen von Arten in der Naturkunde.
 - **Die Titel und die Fertigkeiten fallen weg.** Die alten, mit Wissen gekauften Stufen (Pilzkunde, Kräuterwissen, Kochkunst, Gewässerkunde) gibt es nicht mehr.
+- Korrektur: **Die Ruf-Titel bleiben** (Waldneuling … Waldlegende). Wegfallen nur die gekauften Fertigkeiten.
+- **Jedes Buch (Fachgebiet) hat eigene Wissenspunkte**, zum Beispiel Naturkunde-Wissen, Küchen-Wissen.
+- **Das Stufensystem gibt neue POIs frei.** Der Wald zeigt nur freigeschaltete POIs (Basis-Set zum Start, Erweiterungen über die Stufen).
 - Jedes weitere Buch bekommt **eine eigene Umgebung**, so wie der Wald für die Naturkunde: zum Beispiel Küche (Kochbuch), Werkstatt (Handwerk), Garten, Stall.
 
 
