@@ -1,5 +1,11 @@
 # Die Wissensbücher (Stand 22.12.2026, zum Besprechen)
 
+## Entscheidungen des Nutzers (22.12.2026)
+- „Pilzkunde, Kräuter und Gewässerkunde kommen in die Naturkunde“ ist **inhaltlich** gemeint: Pilze, Kräuter und Fische sind Gruppen von Arten in der Naturkunde.
+- **Die Titel und die Fertigkeiten fallen weg.** Die alten, mit Wissen gekauften Stufen (Pilzkunde, Kräuterwissen, Kochkunst, Gewässerkunde) gibt es nicht mehr.
+- Jedes weitere Buch bekommt **eine eigene Umgebung**, so wie der Wald für die Naturkunde: zum Beispiel Küche (Kochbuch), Werkstatt (Handwerk), Garten, Stall.
+
+
 Festgelegt vom Nutzer: Aus dem Wissensbuch werden **mehrere Wissensbücher**. Jedes hat denselben Aufbau
 (Arten oder Themen mit 7 Stufen × 3 Wissen, Stufen-Quiz bei Oma in Etappen, Stufe mit Wissen aufschlagen).
 
