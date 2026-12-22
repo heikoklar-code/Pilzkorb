@@ -1,0 +1,17 @@
+Ich lade dir ein Bild hoch: Vorlage_Karte.jpg. Es ist die Waldkarte aus meinem Naturspiel „Pilzkorb“, von oben gesehen, im Herbst.
+
+Erstelle daraus 8 neue Waldkarten, eine für jeden der unten genannten Monate. Wichtig für alle 8 Bilder:
+- Genau derselbe Bildaufbau wie in der Vorlage: Der Weg, der Bach, die Holzbrücke, die Hütte oben links, die Felsen, die Baumstümpfe, der umgestürzte Baum, der Farn und die helle Lichtung unten rechts bleiben genau an derselben Stelle und in derselben Form. Im Spiel liegen Fundstellen genau auf diesen Orten.
+- Nur die Pflanzen, das Laub, der Boden und das Wetter ändern sich je nach Monat. Ein Mischwald in Mitteleuropa mit Buchen, Eichen, Birken, Fichten und Kiefern. Die Nadelbäume bleiben das ganze Jahr grün.
+- Gleicher Stil wie die Vorlage: fotorealistisch, natürliche Farben, weiches Tageslicht, gerade von oben, Querformat 1536 × 1024 Pixel, ohne Schrift, ohne Rahmen, ohne Nebel. Weg und Bach sollen immer gut zu erkennen sein.
+
+1. karte-02-februar.png: Spätwinter. Schnee taut, überall Schneereste und braune, nasse Stellen. Laubbäume kahl und grau-braun. Der Bach führt viel Wasser, an den Rändern etwas Eis.
+2. karte-03-maerz.png: Vorfrühling. Kein Schnee mehr. Laubbäume noch kahl, am Boden braunes Laub vom Vorjahr. Am Bach erste sattgrüne Flecken (Bärlauch), Haselsträucher mit gelben Kätzchen.
+3. karte-04-april.png: Frühling beginnt. Zartes, helles erstes Grün an den Laubbäumen, viele noch fast kahl. Weiß blühende Schlehen und Wildkirschen am Waldrand. Weiße Blütenteppiche (Buschwindröschen) am Boden unter den Buchen.
+4. karte-06-juni.png: Frühsommer. Alle Laubbäume in vollem, frischem, sattem Grün. Die Lichtung voller bunter Wiesenblumen.
+5. karte-08-august.png: Hochsommer. Dunkles, kräftiges Sommergrün. Die Lichtung trocken, gelblich-grün. Der Bach führt wenig Wasser, mehr Steine sind zu sehen.
+6. karte-09-september.png: Frühherbst. Der Wald ist noch überwiegend grün, nur einzelne Bäume werden gelb und orange (zuerst Birken und Ahorn).
+7. karte-11-november.png: Spätherbst. Die meisten Laubbäume sind schon kahl, nur Eichen und junge Buchen tragen noch braunes Laub. Der Boden ist mit braunem und orangem Laub bedeckt. Grau-feuchtes Licht, aber hell genug.
+8. karte-12-dezember.png: Frühwinter. Erster dünner Schnee und Raureif, die Bäume weiß überpudert. Der Boden schimmert noch an manchen Stellen braun durch. Laubbäume kahl.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 8 Bilder in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie28_Pilzkorb.zip

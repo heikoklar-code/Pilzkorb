@@ -36,6 +36,7 @@
 | 25 | Prompt fertig | Vögel, Nester, Spuren: Amsel-Weibchen, Amselnest, Ästling, Nistkasten, Meisenknödel ohne Netz, Spechtschmiede, Spechthöhle, junges Rotkehlchen, Kuckucksei, junger Kuckuck mit Teichrohrsänger, Streifen gegen Vogelschlag, Rupfung |
 | 26 | Prompt fertig | Bäume im Detail: Buche Knospe, Rinde, Winterlaub; Eiche Rinde und Galläpfel; Fichte Zapfen und Rinde; Birke Rinde und Kätzchen; Kiefer Nadeln und Zapfen; Habitatbaum |
 | 27 | Prompt fertig | Vorrat und Verarbeitung: Bärlauch-Eiswürfel, Brennnesseltee, Löwenzahnsirup, geröstete Bucheckern, Haselnüsse knacken, Dörrbeeren, Marmelade, aufgefädelte Pilze, Waldmeister-Sträußchen, fester Honig, Vorratsregal, Einkochtopf |
+| 28 | Prompt fertig | Waldkarten für die Monate (Vorlage_Karte.jpg mit hochladen): Februar, März, April, Juni, August, September, November, Dezember. Januar, Mai, Juli und Oktober sind die bisherigen Karten Winter, Frühling, Sommer und Herbst |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 
