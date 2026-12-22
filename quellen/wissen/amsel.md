@@ -15,30 +15,30 @@ Kategorie: Vögel · Bild im Spiel: `vogel_amsel` · mit echter Stimme
 Quellen: NABU „Amsel“; NABU „Jungvogel gefunden – was tun?“; Wikipedia „Amsel“.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Früher war die Amsel ein **scheuer Waldvogel**. Seit etwa 200 Jahren lebt sie auch in Gärten, Parks und Städten.
-   - Frage: Wo lebte die Amsel ursprünglich?
-   - ✔ im Wald, als scheuer Vogel · ✘ nur in der Stadt · ✘ am Meer
-2. Sie **singt ab Februar**, oft schon vor Sonnenaufgang und am Abend von einem Dach oder einer Baumspitze. Ihr Lied klingt weich und flötend.
-   - Frage: Wann hört man den Gesang der Amsel besonders oft?
-   - ✔ früh am Morgen und am Abend, ab Februar · ✘ nur mittags im Hochsommer · ✘ nur im Herbst
-3. Sie brütet **zwei- bis dreimal im Jahr**. Das Nest ist ein Napf in einer Hecke oder einem Baum, mit 4 bis 5 blaugrünen, braun gesprenkelten Eiern.
-   - Frage: Welche Farbe haben Amsel-Eier?
-   - ✔ blaugrün mit braunen Sprenkeln · ✘ reinweiß · ✘ knallrot
+1. Die Amsel **singt ab Februar**, oft schon vor Sonnenaufgang und am Abend, von einem Dach oder einer Baumspitze. Mit dem Lied zeigt das Männchen: Das ist mein Revier. Bald beginnt die Brutzeit.
+   - Frage: Was bedeutet es, wenn die Amsel im Februar laut singt?
+   - ✔ Das Männchen zeigt sein Revier, bald beginnt die Brutzeit. · ✘ Es kommt Regen. · ✘ Sie hat Hunger.
+2. Sie brütet **zwei- bis dreimal im Jahr**, von März bis in den Sommer. In dieser ganzen Zeit können in Hecken und Büschen Nester mit Eiern oder Jungen sein.
+   - Frage: Wie oft im Jahr brütet eine Amsel?
+   - ✔ zwei- bis dreimal · ✘ nur einmal im Winter · ✘ nie, sie legt ihre Eier in fremde Nester
+3. Das Nest ist ein Napf aus Halmen und Erde, oft in **dichten Hecken, Sträuchern oder Efeu**, meist nicht hoch über dem Boden. Darin liegen 4 bis 5 blaugrüne, braun gesprenkelte Eier. Dichte, heimische Hecken sind darum wertvolle Brutplätze.
+   - Frage: Wo baut die Amsel ihr Nest am liebsten?
+   - ✔ in dichten Hecken, Sträuchern oder Efeu · ✘ in Erdlöchern · ✘ auf dem offenen Rasen
 
-Quellen: NABU; Wikipedia „Amsel“; Vogelwarte Sempach (vogelwarte.ch) „Amsel“.
+Quellen: NABU „Amsel“; Austria-Forum „Amsel“; Vogelwarte Sempach (vogelwarte.ch) „Amsel“; Zobodat, Ökologie der Vögel „Hecken als Brutplatz“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Star** ist auch schwarz, glänzt aber bunt und hat im Winter helle Punkte. Sein Schwanz ist kurz, und er **läuft**, während die Amsel hüpft.
    - Frage: Wie bewegt sich ein Star am Boden?
    - ✔ Er läuft. · ✘ Er hüpft wie die Amsel. · ✘ Er rollt.
-2. Die **Ringdrossel** sieht ähnlich aus, hat aber ein **weißes Band auf der Brust**. Sie lebt vor allem im Gebirge.
-   - Frage: Woran erkennt man die Ringdrossel?
-   - ✔ an einem weißen Band auf der Brust · ✘ an einem roten Schnabel · ✘ an gelben Füßen
+2. Das braune **Amsel-Weibchen** verwechselt man leicht mit der **Singdrossel**. Die Singdrossel ist kleiner und hat eine helle Brust mit vielen **dunklen, pfeilspitzenförmigen Flecken**. Das Amsel-Weibchen ist dunkler und nur schwach gefleckt.
+   - Frage: Woran erkennt man die Singdrossel?
+   - ✔ helle Brust mit vielen dunklen, pfeilspitzenförmigen Flecken · ✘ ganz schwarz mit gelbem Schnabel · ✘ blauer Rücken
 3. Die **Wasseramsel** ist gar keine Amsel. Sie ist braun mit einem weißen Latz, lebt am Bach und taucht unter Wasser nach Futter.
    - Frage: Was macht die Wasseramsel besonders?
    - ✔ Sie taucht im Bach unter Wasser nach Futter. · ✘ Sie ist die größte Amsel. · ✘ Sie lebt nur in Wüsten.
 
-Quellen: Wikipedia „Star (Vogel)“, „Ringdrossel“, „Wasseramsel“; NABU Vogelporträts.
+Quellen: NABU „Drosseln im Vergleich“ und „Gartenvögel im Vergleich“; Wikipedia „Star (Vogel)“, „Wasseramsel“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Auf dem Rasen hüpft sie, bleibt stehen und hält den **Kopf schief**. So sucht sie mit Augen und Ohren nach **Regenwürmern**.
@@ -77,7 +77,7 @@ Quellen: NABU „Vögel füttern“; Landesbund für Vogel- und Naturschutz (lbv
    - Frage: Was hilft einem Vogel, der gegen eine Scheibe geflogen ist?
    - ✔ Ruhe in einer dunklen Schachtel mit Luftlöchern · ✘ Wasser in den Schnabel träufeln · ✘ ihn kräftig schütteln, damit er aufwacht
 
-Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Wildvogel in Not – was tun?“ und Flyer „Vogelfalle Glas“; LBV „Netze im Garten“. (Geprüft am 22.12.2026.)
+Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Wildvogel in Not – was tun?“ und Flyer „Vogelfalle Glas“; LBV „Netze im Garten“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das **Usutu-Virus** stammt aus Afrika und breitet sich seit 2011 in Deutschland aus. Heimische Stechmücken übertragen es. In manchen Sommern sind daran Zehntausende Amseln gestorben. Kranke oder tote Amseln kann man beim NABU melden. Tote Vögel nur mit Handschuhen anfassen.
@@ -86,8 +86,10 @@ Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Wildvogel in Not – wa
 2. Katzen fangen viele junge Vögel. In der Brutzeit hilft es, Katzen **morgens im Haus** zu lassen, wenn die Jungvögel unterwegs sind.
    - Frage: Wie können Katzenbesitzer junge Amseln schützen?
    - ✔ die Katze in der Brutzeit morgens im Haus lassen · ✘ die Katze besonders früh hinauslassen · ✘ gar nicht, das ist egal
-3. Bei der **„Stunde der Gartenvögel“** im Mai zählen viele Menschen eine Stunde lang die Vögel im Garten und melden sie. So weiß man, wie es den Vögeln geht.
-   - Frage: Was macht man bei der „Stunde der Gartenvögel“?
-   - ✔ eine Stunde Vögel zählen und melden · ✘ eine Stunde Vögel füttern · ✘ Vogelhäuser bemalen
+3. An Glasscheiben sterben in Deutschland jedes Jahr schätzungsweise **100 Millionen Vögel**. **Greifvogel-Aufkleber helfen nicht**, die Vögel fliegen einfach daneben gegen das Glas. Was hilft: dichte Muster oder Streifen **außen** auf der Scheibe, zum Beispiel senkrechte Streifen mit höchstens 10 cm Abstand.
+   - Frage: Was schützt Vögel wirklich vor Glasscheiben?
+   - ✔ dichte Muster oder Streifen außen auf der Scheibe · ✘ ein einzelner Greifvogel-Aufkleber · ✘ die Scheibe besonders gut putzen
 
-Quellen: NABU „Usutu-Virus bedroht Amseln“ und Meldeaktion; NABU „Stunde der Gartenvögel“; Bernhard-Nocht-Institut für Tropenmedizin. (Geprüft am 22.12.2026.)
+Quellen: NABU „Usutu-Virus bedroht Amseln“ und Meldeaktion; NABU „Tipps gegen Vogelschlag an Glas“; Bayerisches Landesamt für Umwelt „Vogelschlag an Glasflächen vermeiden“; Bernhard-Nocht-Institut für Tropenmedizin.
+
+(Alle Stufen geprüft am 22.12.2026.)

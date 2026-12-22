@@ -18,14 +18,14 @@ Quellen: Deutscher Imkerbund (deutscherimkerbund.de); Wikipedia „Westliche Hon
 1. Honigbienen leben in einem **Volk im Bienenstock** beim Imker. Früher wohnten sie auch wild in hohlen Bäumen.
    - Frage: Wo leben Honigbienen heute meist?
    - ✔ im Bienenstock beim Imker · ✘ in Erdlöchern wie Hummeln · ✘ allein unter Steinen
-2. Im Winter sitzen sie dicht als **Wintertraube** zusammen und wärmen sich, indem sie ihre Flugmuskeln zittern lassen.
-   - Frage: Wie überstehen Honigbienen den Winter?
-   - ✔ Sie wärmen sich dicht beieinander als Wintertraube. · ✘ Sie fliegen in den Süden. · ✘ Sie frieren ein und tauen im Frühling auf.
+2. Bienen brauchen **Wasser**: zum Trinken, für die Brut und an heißen Tagen zum Kühlen des Stocks. Eine **Bienentränke** im Garten hilft: eine flache Schale mit Steinen, Zweigen oder Moos als Landeplatz, denn Bienen können nicht schwimmen. Das Wasser oft wechseln.
+   - Frage: Warum gehören Steine oder Moos in eine Bienentränke?
+   - ✔ als Landeplatz, denn Bienen können nicht schwimmen · ✘ als Futter · ✘ damit das Wasser schneller verdunstet
 3. Sie sammeln meist im Umkreis von **etwa 3 km** um den Stock. Wichtig im Frühling sind die Salweide und Obstblüten, im Sommer zum Beispiel die Linde.
    - Frage: Wie weit fliegen Honigbienen meist zum Sammeln?
    - ✔ bis etwa 3 km · ✘ nur bis zum nächsten Baum · ✘ über 100 km
 
-Quellen: Deutscher Imkerbund; Länderinstitut für Bienenkunde Hohen Neuendorf (honigbiene.de).
+Quellen: Deutscher Imkerbund; Ökotest „Bienentränke selber machen“; NABU / LBV (über web.de) „Insektentränke“; Länderinstitut für Bienenkunde Hohen Neuendorf.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. **Wespen** sind leuchtend gelb-schwarz, fast nackt und haben eine schmale Taille. Sie mögen Kuchen und Wurst. Bienen sind bräunlich und behaart.
@@ -44,17 +44,17 @@ Quellen: Wikipedia „Schwebfliegen“, „Hummeln“, „Wespen“; NABU „Bie
 1. Ein Volk hat **eine Königin**, im Sommer viele tausend **Arbeiterinnen** und einige hundert **Drohnen**. Drohnen sind die Männchen.
    - Frage: Wie heißen die männlichen Bienen?
    - ✔ Drohnen · ✘ Arbeiterinnen · ✘ Königinnen
-2. Eine Sommerbiene lebt nur **etwa sechs Wochen**. Erst putzt sie, dann füttert sie die Brut, baut Waben, bewacht den Eingang und sammelt zuletzt draußen.
-   - Frage: Wie lange lebt eine Arbeiterin im Sommer?
-   - ✔ etwa sechs Wochen · ✘ etwa sechs Jahre · ✘ nur einen Tag
+2. Fast **80 % unserer Nutz- und Wildpflanzen** brauchen Insekten zur Bestäubung, zum Beispiel Äpfel, Kirschen, Erdbeeren und Raps. Ohne Bestäuber gäbe es viel weniger Obst. Die Honigbiene schafft das nicht allein: **Wildbienen und Hummeln** sind für viele Pflanzen sogar die besseren Bestäuber.
+   - Frage: Wie viele unserer Nutz- und Wildpflanzen brauchen Insekten zur Bestäubung?
+   - ✔ fast 80 Prozent · ✘ etwa 5 Prozent · ✘ keine, das macht der Wind
 3. Mit dem **Schwänzeltanz** zeigt eine Biene den anderen, in welcher Richtung und wie weit gutes Futter ist. Karl von Frisch bekam dafür 1973 den Nobelpreis.
    - Frage: Wie zeigt eine Biene den anderen den Weg zum Futter?
    - ✔ mit dem Schwänzeltanz · ✘ mit einem Pfiff · ✘ mit einer Duftspur auf dem Boden
 
-Quellen: Wikipedia „Westliche Honigbiene“, „Schwänzeltanz“, „Karl von Frisch“; Länderinstitut für Bienenkunde.
+Quellen: Helmholtz-Zentrum für Umweltforschung (UFZ), Fallstudie Bienen; NABU „Warum Insektenbestäubung lebenswichtig ist“; Wikipedia „Schwänzeltanz“, „Karl von Frisch“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Echter Honig wird mit der Zeit **fest**. Das ist ein gutes Zeichen. In einem warmen Wasserbad, höchstens 40 °C, wird er unter Rühren wieder flüssig.
+1. Echter Honig wird mit der Zeit **fest**. Das ist natürlich. Kühl, trocken, dunkel und gut verschlossen hält er sich jahrelang. In einem warmen Wasserbad, höchstens 40 °C, wird er unter Rühren wieder flüssig.
    - Frage: Was bedeutet es, wenn Honig fest wird?
    - ✔ Das ist natürlich und ein Zeichen für echten Honig. · ✘ Er ist verdorben. · ✘ Er wurde gefälscht.
 2. Bienen machen **Wachs** aus Drüsen an ihrem Hinterleib. Daraus entstehen Kerzen, Wachstücher und Pflegemittel für Holz und Leder.
@@ -77,17 +77,19 @@ Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsb
    - Frage: Welchen Honig nimmt man heute für Wunden?
    - ✔ medizinischen Honig aus der Apotheke · ✘ jeden Honig aus dem Glas · ✘ gar keinen, Honig schadet Wunden immer
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; Apotheken Umschau „Honig bei Wunden“; Merkblätter der Feuerwehren zu Bienenschwärmen. (Geprüft am 22.12.2026.)
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; Apotheken Umschau „Honig bei Wunden“; Merkblätter der Feuerwehren zu Bienenschwärmen.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die größte Gefahr ist die **Varroamilbe**. Sie stammt aus Asien und wurde 1977 zum ersten Mal in Deutschland gefunden. Heute sitzt sie in jedem Bienenvolk. Imker müssen ihre Völker jedes Jahr dagegen behandeln, sonst sterben sie.
    - Frage: Was ist die größte Gefahr für Honigbienen?
    - ✔ die Varroamilbe · ✘ der Specht · ✘ der Regenwurm
-2. Neben der Honigbiene gibt es in Deutschland **rund 600 Wildbienenarten**. Etwa die Hälfte davon ist gefährdet. Blühende Wiesen und Gärten ohne Gift helfen allen.
-   - Frage: Wie viele Wildbienenarten gibt es in Deutschland?
-   - ✔ rund 600 · ✘ genau eine · ✘ etwa zehn
+2. Pflanzenschutzmittel mit der Kennzeichnung **B1 (bienengefährlich)** dürfen **nie auf blühende Pflanzen** gespritzt werden, auch nicht auf blühende Unkräuter am Feldrand oder Pflanzen, die Bienen besuchen. Das schreibt die **Bienenschutzverordnung** vor. Das schützt auch die rund 600 Wildbienenarten, von denen etwa die Hälfte gefährdet ist.
+   - Frage: Wohin darf ein bienengefährliches Spritzmittel (B1) nie?
+   - ✔ auf blühende Pflanzen und Pflanzen, die Bienen besuchen · ✘ auf den Acker im Winter · ✘ es darf überall hin, wenn es nicht regnet
 3. Wer **Imker werden** will, findet Hilfe im Imkerverein. Wer Bienen hält, muss das spätestens zu Beginn beim **Veterinäramt** melden, mit der Zahl und dem Standort der Völker.
    - Frage: Wo muss man seine Bienenvölker anmelden?
    - ✔ beim Veterinäramt · ✘ beim Fundbüro · ✘ nirgends
 
-Quellen: LAVES Institut für Bienenkunde Celle „Die Varroa-Milbe“; Rote Liste der Bienen Deutschlands (Stand 2023); Bienenseuchen-Verordnung § 1a; Merkblätter der Veterinärämter. (Geprüft am 22.12.2026.)
+Quellen: LAVES Institut für Bienenkunde Celle „Die Varroa-Milbe“; Bienenschutzverordnung § 2; ISIP „Hinweise zum Bienenschutz“ (2026); Rote Liste der Bienen Deutschlands (Stand 2023); Bienenseuchen-Verordnung § 1a; Merkblätter der Veterinärämter.
+
+(Alle Stufen geprüft am 22.12.2026.)

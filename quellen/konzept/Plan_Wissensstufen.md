@@ -124,6 +124,13 @@ Nichts wird ersetzt. Alles bleibt und wird ergänzt:
   - Verwechslungs-Vergleich nebeneinander.
 - **Mit allen Sinnen:** Tierstimmen, Riech- und Fühl-Rätsel, Vorlesen. Siehe `Wissen_vertiefen.md`.
 
+## 8a. Spieler prüfen mit: die Korrektur-Zange (Idee des Nutzers, 22.12.2026)
+- Neben jedem Fakt steht ein kleines **Zangen-Symbol**. Ein Tipp darauf öffnet ein kleines Formular: „Was stimmt nicht oder fehlt?“, freiwillig Quelle und Name.
+- Das Spiel schreibt automatisch dazu, **welche Stelle** gemeint ist, zum Beispiel `[baerlauch · Stufe 5 · Fakt 3 · Version 2026-12-22a]`, und den Text des Fakts. So erkennt der Nutzer in der Mail sofort die Stelle.
+- **Senden jetzt (GitHub):** über das eigene Mail-Programm oder das Teilen-Menü, an `TEIL_AN`. Absender ist dann die eigene Adresse.
+- **Senden ohne eigene Adresse (nach dem Umzug zu all-inkl):** ein kleines Sende-Programm auf dem eigenen Webspace (wissenshof.de) verschickt die Nachricht. Das ist kein fremder Dienst. Datenschutz-Text muss dann ergänzt werden.
+- Jede Einsendung wird vor dem Einbau geprüft, wie beim „Dein Wissen teilen“.
+
 ## 9. Wie die Fakten entstehen (Recherche und Prüfung)
 - Pro POI gibt es eine Datei in `quellen/wissen/`, zum Beispiel `steinpilz.md`. Darin stehen je Stufe:
   - 3 Fakten in einfacher Sprache,

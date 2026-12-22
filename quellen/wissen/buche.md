@@ -15,9 +15,9 @@ Kategorie: Bäume · Bild im Spiel: `b_buche`
 Quellen: Wikipedia „Rotbuche“; Schutzgemeinschaft Deutscher Wald (sdw.de) „Rotbuche“.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Ohne den Menschen wäre die Buche der **häufigste Baum in Deutschland**. Man nennt sie auch „Mutter des Waldes“.
-   - Frage: Welcher Baum wäre ohne den Menschen der häufigste in Deutschland?
-   - ✔ die Buche · ✘ die Fichte · ✘ die Palme
+1. Auch **im Winter** erkennt man die Buche: an ihren **langen, spitzen, spindelförmigen Knospen** (bis 2 cm, rotbraun) und daran, dass junge Buchen und Buchenhecken ihr **trockenes braunes Laub** oft bis zum Frühling behalten.
+   - Frage: Woran erkennt man eine Buche im Winter?
+   - ✔ an langen, spitzen, rotbraunen Knospen · ✘ an weißen Blüten · ✘ an grünen Nadeln
 2. Die dreikantigen Bucheckern reifen **im Herbst** in einer stacheligen Hülle.
    - Frage: Wann fallen die Bucheckern?
    - ✔ im Herbst · ✘ im Frühling · ✘ im Hochsommer
@@ -25,20 +25,20 @@ Quellen: Wikipedia „Rotbuche“; Schutzgemeinschaft Deutscher Wald (sdw.de) �
    - Frage: Was können junge Buchen besonders gut?
    - ✔ im Schatten der alten Bäume wachsen · ✘ nur in praller Sonne wachsen · ✘ im Wasser stehen
 
-Quellen: Bundesamt für Naturschutz „Buchenwälder“; Wikipedia „Rotbuche“; SDW.
+Quellen: NABU „Im Winter Knospen von Gehölzen erkennen“; waldwissen.net „Laubbäume im Winter erkennen“; LWF Wissen 86 „Die Rotbuche“; Wikipedia „Rotbuche“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Hainbuche** ist gar keine echte Buche, sie gehört zu den Birkengewächsen. Ihre Rinde hat Längswülste, und ihre Blätter sind doppelt gesägt.
    - Frage: Ist die Hainbuche eine echte Buche?
    - ✔ Nein, sie gehört zu den Birkengewächsen. · ✘ Ja, sie ist die Mutter der Rotbuche. · ✘ Ja, sie ist eine Buche mit Nadeln.
-2. Die **Blutbuche** mit ihren dunkelroten Blättern ist eine Form der Rotbuche. Man pflanzt sie gern in Parks.
-   - Frage: Was ist eine Blutbuche?
-   - ✔ eine Rotbuche mit dunkelroten Blättern · ✘ eine giftige Buche · ✘ eine Buche, die blutet, wenn man sie schneidet
-3. Sie heißt **Rotbuche**, weil ihr frisch geschnittenes **Holz rötlich** ist, nicht wegen der Blätter.
-   - Frage: Warum heißt sie Rotbuche?
-   - ✔ weil ihr Holz rötlich ist · ✘ weil ihre Blätter immer rot sind · ✘ weil ihre Rinde rot ist
+2. **Bucheckern** sind klein und dreikantig. Meist zwei stecken in einer holzigen Hülle mit **weichen** Stacheln. Die **Esskastanie** hat große, glänzende Früchte mit Spitze in einer Hülle mit **sehr spitzen, dichten** Stacheln. Beide kann man geröstet essen.
+   - Frage: Woran erkennst du Bucheckern?
+   - ✔ klein und dreikantig, in einer Hülle mit weichen Stacheln · ✘ groß und rund in einer grünen Hülle mit wenigen dicken Stacheln · ✘ rot wie Kirschen
+3. Die **Rosskastanie** ist kein Buchengewächs. Ihre Früchte sind rund, ohne Spitze, in einer grünen Hülle mit wenigen dicken Stacheln. Sie sind für Menschen **nicht essbar** und machen Bauchweh. Für Rehe und Wildschweine sind sie Winterfutter.
+   - Frage: Kann man die Früchte der Rosskastanie essen?
+   - ✔ Nein, sie sind für Menschen nicht essbar. · ✘ Ja, geröstet wie Maronen. · ✘ Ja, roh sind sie am besten.
 
-Quellen: Wikipedia „Hainbuche“, „Blutbuche“, „Rotbuche“.
+Quellen: NABU „Bucheckern“; ZDF „Bucheckern, Eicheln, Kastanien sammeln“; Wikipedia „Hainbuche“, „Edelkastanie“, „Gewöhnliche Rosskastanie“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Im Sommer ist der Buchenwald dunkel, und am Boden wächst wenig. Darum blühen dort im Frühling die **Frühblüher**, zum Beispiel **Bärlauch** und Buschwindröschen.
@@ -77,7 +77,7 @@ Quellen: Wikipedia „Buchenholz“, „Bucheckernöl“; Holzabsatzfonds / info
    - Frage: Was macht rohe Bucheckern bekömmlich?
    - ✔ in der Pfanne rösten · ✘ in kaltes Wasser legen · ✘ einfrieren
 
-Quellen: LWF Bayern, Merkblatt 20 „Scheitholz“ (2025); 1. Bundes-Immissionsschutzverordnung § 3; Wikipedia „Pottasche“ (Beuchen mit Buchenasche); NABU „Bucheckern“; ZDF „Bucheckern und Eicheln“. (Geprüft am 22.12.2026.)
+Quellen: LWF Bayern, Merkblatt 20 „Scheitholz“ (2025); 1. Bundes-Immissionsschutzverordnung § 3; Wikipedia „Pottasche“ (Beuchen mit Buchenasche); NABU „Bucheckern“; ZDF „Bucheckern und Eicheln“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Auch Holz, das im Wald herumliegt, **gehört dem Waldbesitzer**. Wer es sammeln will, braucht einen **Sammelschein** (Leseholzschein) vom Forstamt oder Waldbesitzer. Damit darf man meist nur liegendes, dünnes Holz mitnehmen, ohne Säge.
@@ -90,4 +90,6 @@ Quellen: LWF Bayern, Merkblatt 20 „Scheitholz“ (2025); 1. Bundes-Immissionss
    - Frage: Warum bleiben alte Buchen mit Höhlen beim Holzmachen stehen?
    - ✔ Spechte, Hohltauben und Fledermäuse wohnen darin. · ✘ Weil ihr Holz nicht brennt. · ✘ Weil sie bald wieder jung werden.
 
-Quellen: fachanwalt.de „Holz sammeln im Wald“; Staatsbetrieb Sachsenforst „Leitfaden Brennholzwerbung“ (2022); Niedersächsische Landesforsten „Hinweise zu Motorsägen“; Bundesamt für Naturschutz „Habitatbäume“. (Geprüft am 22.12.2026.)
+Quellen: fachanwalt.de „Holz sammeln im Wald“; Staatsbetrieb Sachsenforst „Leitfaden Brennholzwerbung“ (2022); Niedersächsische Landesforsten „Hinweise zu Motorsägen“; Bundesamt für Naturschutz „Habitatbäume“.
+
+(Alle Stufen geprüft am 22.12.2026.)

@@ -1,5 +1,5 @@
 # Reh (Capreolus capreolus)
-Kategorie: Tiere · Bild im Spiel: `reh`
+Kategorie: Tiere · Bild im Spiel: `reh` · Beim Rehbock heißt der Kopfschmuck **Gehörn**, nicht Geweih.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Das Reh ist die **kleinste Hirschart** bei uns. Im Sommer ist sein Fell rotbraun, im Winter graubraun.
@@ -18,12 +18,12 @@ Quellen: Deutsche Wildtier Stiftung (deutschewildtierstiftung.de) „Reh“; Wik
 1. Rehe leben am liebsten dort, wo **Wald, Hecken und Felder** aneinandergrenzen. Dort finden sie Futter und Verstecke.
    - Frage: Wo leben Rehe am liebsten?
    - ✔ wo Wald, Hecken und Felder aneinandergrenzen · ✘ mitten im dunkelsten Wald · ✘ im Hochgebirge über den Wolken
-2. Man sieht sie vor allem **in der Morgen- und Abenddämmerung**.
-   - Frage: Wann sieht man Rehe am häufigsten?
+2. Rehe sind vor allem **in der Morgen- und Abenddämmerung** unterwegs. Genau dann passieren die meisten Wildunfälle. Wer in der Dämmerung an Wald und Feldern entlangfährt, fährt langsamer und bremsbereit.
+   - Frage: Wann sind Rehe am häufigsten unterwegs?
    - ✔ in der Morgen- und Abenddämmerung · ✘ mittags in der Sonne · ✘ nur um Mitternacht
-3. Die Kitze kommen **im Mai und Juni** zur Welt, oft als Zwillinge. Sie haben weiße Flecken als Tarnung.
+3. Die Kitze kommen **im Mai und Juni** zur Welt, oft als Zwillinge. Die Ricke legt sie gern ins hohe Gras von Wiesen. Das ist genau die Zeit der ersten Mahd. Bei Gefahr fliehen junge Kitze nicht, sondern **ducken sich**.
    - Frage: Wann kommen die Rehkitze zur Welt?
-   - ✔ im Mai und Juni · ✘ im Dezember · ✘ im September
+   - ✔ im Mai und Juni, genau zur ersten Mahd · ✘ im Dezember · ✘ im September
 
 Quellen: Deutsche Wildtier Stiftung; Wikipedia „Reh“.
 
@@ -41,8 +41,8 @@ Quellen: Deutsche Wildtier Stiftung; Wikipedia „Reh“.
 Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström: Tierspuren.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nur der Bock trägt ein Geweih. Er **wirft es jeden Herbst ab** (Oktober und November), und im Winter wächst ein neues unter einer pelzigen Haut, dem Bast.
-   - Frage: Was passiert jedes Jahr mit dem Geweih des Rehbocks?
+1. Nur der Bock trägt ein **Gehörn**, so heißt es beim Reh. Er **wirft es jeden Herbst ab** (Oktober und November), und im Winter wächst ein neues unter einer pelzigen Haut, dem **Bast**. Im Frühjahr reibt er den Bast an jungen Bäumen ab. Das heißt **Fegen** und schadet den Bäumchen, weil die Rinde verletzt wird.
+   - Frage: Was passiert jedes Jahr mit dem Gehörn des Rehbocks?
    - ✔ Es fällt ab, und ein neues wächst nach. · ✘ Es wächst ein Leben lang weiter. · ✘ Es wird im Winter weich und lila.
 2. Rehe paaren sich im Hochsommer. Das Junge **ruht dann monatelang** und wächst erst ab Dezember weiter. So kommt es im Mai zur Welt, wenn es genug Futter gibt. Das nennt man **Keimruhe**.
    - Frage: Warum kommen Rehkitze im Mai zur Welt, obwohl die Paarung im Sommer ist?
@@ -51,16 +51,16 @@ Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström:
    - Frage: Warum stehen um junge Bäume oft Zäune?
    - ✔ damit Rehe die Knospen nicht abfressen · ✘ damit die Bäume nicht umfallen · ✘ damit Kinder nicht hinaufklettern
 
-Quellen: NABU „Das Reh im Porträt“; Schutzgemeinschaft Deutscher Wald, Tierfaltblatt „Reh“; Deutscher Jagdverband, Unterrichtsbaustein „Rehwild“. (Geprüft am 22.12.2026.)
+Quellen: NABU „Das Reh im Porträt“; Schutzgemeinschaft Deutscher Wald, Tierfaltblatt „Reh“; Deutscher Jagdverband, Unterrichtsbaustein „Rehwild“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Rehfleisch heißt **Wildbret**. Es ist sehr mager und kommt aus der Gegend. Der Jäger bringt es zum Beispiel zum Fleischer oder verkauft es selbst.
    - Frage: Wie nennt man das Fleisch von Wildtieren?
    - ✔ Wildbret · ✘ Waldschinken · ✘ Grünfleisch
-2. Ein abgeworfenes Geweih im Wald darf sich in vielen Bundesländern nur der **Jäger** des Gebiets nehmen. Wer es ohne Erlaubnis mitnimmt, kann sich wegen Jagdwilderei strafbar machen. ⚠ Die Regeln stehen in den Landesjagdgesetzen.
-   - Frage: Darfst du ein abgeworfenes Rehgeweih aus dem Wald mitnehmen?
+2. Ein abgeworfenes Gehörn im Wald darf sich in vielen Bundesländern nur der **Jäger** des Gebiets nehmen. Wer es ohne Erlaubnis mitnimmt, kann sich wegen Jagdwilderei strafbar machen. ⚠ Die Regeln stehen in den Landesjagdgesetzen.
+   - Frage: Darfst du ein abgeworfenes Gehörn aus dem Wald mitnehmen?
    - ✔ Nein, nicht ohne Erlaubnis des Jägers. · ✘ Ja, es gehört immer dem Finder. · ✘ Ja, aber nur im Winter.
-3. Vor dem Mähen suchen Landwirte und Helfer die Wiesen **nach Kitzen ab**, heute oft mit einer Drohne mit Wärmebild. So werden jedes Jahr viele Kitze gerettet.
+3. Vor dem Mähen suchen Landwirte und Helfer die Wiesen **nach Kitzen ab**, heute oft mit einer Drohne mit Wärmebild. So werden jedes Jahr viele Kitze gerettet. Gefundene Kitze tragen die Helfer nur mit Handschuhen und einem dicken Büschel Gras aus der Wiese, damit kein Menschengeruch an ihnen bleibt.
    - Frage: Wie retten Landwirte Kitze vor dem Mähen?
    - ✔ Sie suchen die Wiese vorher ab, zum Beispiel mit einer Drohne. · ✘ Sie mähen besonders schnell. · ✘ Sie mähen nur nachts.
 
@@ -91,3 +91,5 @@ Quellen: Hessisches Umweltministerium, Merkblatt „Wildtierschutz bei der Mahd�
    - ✔ Es wachsen kaum junge Bäume nach. · ✘ Der Wald wird schneller groß. · ✘ Es gibt mehr Pilze.
 
 Quellen: Landesjagd- und Landeswaldgesetze; Deutscher Jagdverband „Wildunfall“; Bundesamt für Naturschutz.
+
+(Alle Stufen geprüft am 22.12.2026.)
