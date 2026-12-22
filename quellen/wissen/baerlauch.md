@@ -60,9 +60,9 @@ Quellen: Wikipedia „Bärlauch“, „Allicin“; LWF Bayern.
 2. Haltbar macht man ihn als **Pesto mit Öl oder durch Einfrieren**. Getrocknet verliert er fast sein ganzes Aroma.
    - Frage: Wie macht man Bärlauch am besten haltbar?
    - ✔ als Pesto oder eingefroren · ✘ getrocknet, das ist am besten · ✘ in der Sonne liegen lassen
-3. Man schneidet **nur ein Blatt pro Pflanze** knapp über dem Boden ab und gräbt die Zwiebel nicht aus. So wächst er nächstes Jahr wieder.
-   - Frage: Wie erntet man Bärlauch schonend?
-   - ✔ ein Blatt pro Pflanze abschneiden · ✘ die ganze Pflanze mit Zwiebel ausgraben · ✘ alle Blätter abreißen
+3. Man nimmt **nur 1 bis 2 Blätter pro Pflanze** und schneidet sie knapp über dem Boden ab. Die übrigen Blätter braucht der Bärlauch, um Kraft für seine Zwiebel zu sammeln. Nimmt man zu viel, wird die Pflanze zu stark geschwächt. Die Zwiebel gräbt man nie aus.
+   - Frage: Wie viele Blätter nimmt man pro Bärlauch-Pflanze?
+   - ✔ nur 1 bis 2 Blätter, damit die Pflanze nicht zu schwach wird · ✘ alle Blätter, sie wachsen sofort nach · ✘ die ganze Pflanze mit Zwiebel
 
 Quellen: Bundeszentrum für Ernährung (bzfe.de) „Bärlauch“; Bundesnaturschutzgesetz § 39.
 
