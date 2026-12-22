@@ -995,11 +995,14 @@ const geschHtml=()=>{const ti=tIdx(),n=Math.min(ti+1,GESCH.length);
    +GESCH.map((g,i)=>i<=ti?`<details class="gesch"><summary>${g.n}</summary><p>${spkBtn('details')}${g.t}</p></details>`:'').join('')
    +(n<GESCH.length?`<p class="hint">Die nächste Geschichte gibt es ab dem Titel <b>${TITLES[n].n}</b>.</p>`:'')
    +erzBookHtml()};
+const SPR_OMA=['Nimm nur, was du heute auch verarbeitest. Der Wald ist kein Laden.','Ein voller Korb ist schön. Aber nur, wenn wir auch alles verarbeiten können.','Tritt leise auf. Was du heute schonst, findest du nächstes Jahr wieder.','Meine Mutter hat immer gesagt: Der Wald gibt gern, wenn man nicht gierig ist.','Nimm nie die ganze Stelle mit. Ein paar bleiben stehen, damit es weitergeht.'],
+SPR_OPA=['Lass immer etwas stehen, für die Tiere und für das nächste Jahr.','Wir nehmen nur, was in den Vorrat passt. Was verdirbt, hat der Wald umsonst hergegeben.','Beim Holz ist es genauso: Nur so viel schlagen, wie nachwächst. Die Förster nennen das schon seit über 300 Jahren Nachhaltigkeit.','Bei meinen Bienen lasse ich immer genug Honig im Stock. Sie brauchen ihn selbst für den Winter.','Erst schauen, dann ernten. Und immer so, dass die Natur nicht darunter leidet.'],
+sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
 const renderHut=talk=>{spkStop();
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
   const opaT=htab==='vorrat'||htab==='gesch';
-  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'Ich bin Opa. Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht.',markt:'',tiere:'',gesch:'Setz dich zu uns. Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[htab]
-    :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}`
+  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'Ich bin Opa. Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[htab]
+    :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast!`:'. Sehr schön gesammelt!'}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :'Schön, dass du da bist! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.');
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:cookHtml,vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=`<div class="hhead"><h2>Haus im Wald</h2><div class="tabs htabs">${HT.map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
@@ -2176,7 +2179,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-21v';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-22a';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
