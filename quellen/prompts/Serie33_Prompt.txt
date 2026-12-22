@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kleintiere, Vögel, Bäume und Bachbewohner im Detail, damit man sie sicher erkennt und richtig handelt.
+
+1. zecke_karte.png: Eine Zeckenkarte aus Plastik schiebt eine kleine Zecke flach über der Haut aus der Einstichstelle am Unterarm, nah und deutlich
+2. prozession_nest.png: Gespinstnest des Eichenprozessionsspinners an einem Eichenstamm: graues, seidiges Gespinst voller Raupenhaut und Härchen, daneben eine Reihe behaarter Raupen im Gänsemarsch
+3. wespe_kopf.png: Deutsche Wespe in Nahaufnahme von der Seite: leuchtend schwarz-gelbe Ringe, schlanke „Wespentaille“, kaum Haare
+4. hornisse_nest.png: Hornissennest in einer alten Baumhöhle: hellbraune, papierartige Hülle mit Muster aus Bögen, davor eine große Hornisse
+5. marienkaefer_larve.png: Larve des Siebenpunkt-Marienkäfers auf einem Blatt zwischen Blattläusen: länglich, grauschwarz mit orangen Flecken
+6. eichelhaeher_feder.png: Einzelne blaue Feder des Eichelhähers mit feinen schwarz-weißen Querbändern, auf Laub liegend
+7. schwarzspecht_hoehle.png: Hohe, ovale Bruthöhle des Schwarzspechts in einem glatten Buchenstamm, darunter frische Hackspäne
+8. tanne_nadeln.png: Zweig der Weißtanne von unten: flache Nadeln mit zwei weißen Streifen auf der Unterseite, am Ende leicht eingekerbt
+9. linde_bluete.png: Blühender Zweig der Winterlinde: gelblich-weiße Blütenbüschel hängen an einem länglichen, hellgrünen Flügelblatt, dazu herzförmige Blätter
+10. ahorn_samen.png: Paarige Flügelsamen des Bergahorns, die im spitzen Winkel zueinander stehen, mit einem fünflappigen Ahornblatt
+11. forelle_laich.png: Laichgrube einer Bachforelle im flachen, klaren Bachwasser: hell freigeschlagener Kies, darüber eine Bachforelle mit roten Punkten
+12. signalkrebs.png: Signalkrebs (amerikanischer Flusskrebs) von oben: glatte Scheren mit einem deutlichen weißen bis türkisen Fleck am Scherengelenk
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie33_Pilzkorb.zip
