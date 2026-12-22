@@ -11,6 +11,8 @@ Hier liegt für jeden POI eine Datei mit allen 7 Wissensstufen, zum Beispiel `st
 - Stimmt etwas nicht, klingt es zu schwer oder fehlt dir etwas, schreib es einfach dazu oder sag es mir.
 - Mit ⚠ markierte Stellen sind unsicher oder je nach Gegend verschieden. Bitte besonders prüfen.
 
+**Grundsatz beim Sammeln:** Immer wieder daran erinnern, aber nicht bei jeder Pflanze als eigenen Fakt: Nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
+
 **Die Stufen** (Der alte Handwerksweg):
 
 | Stufe | Name | Thema |

@@ -22,6 +22,7 @@
 - Das Häuschen heißt „Haus im Wald“ (früher Pilzberatung). Dort wohnt Oma: Sie prüft die Funde, stellt die Quizfragen und erzählt Geschichten.
 - Reiter im Haus: Korb, Lernen, Quiz, Küche, Vorrat, Markt, Tiere, Erzählen. Ein roter Punkt zeigt, wo gerade etwas zu tun ist.
 - Das Verwechslungsquiz findet bei Oma im Reiter Quiz statt.
+- Sammel-Grundsatz immer wieder erwähnen (nicht bei jeder Art als Fakt): nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
 - Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
 
 ## Datenschutz, Impressum und Umzug (Stand 21.12.2026)

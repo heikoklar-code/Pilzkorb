@@ -14,6 +14,7 @@ Stand: 22.12.2026. Grundsätzlich abgestimmt (Details können sich noch ändern)
 - **Themen der 7 Stufen:** Vorschlag A ist angenommen (Abschnitt 4).
 - **Namen der Stufen:** „Der alte Handwerksweg“ (Abschnitt 4), jede Stufe mit eigenem Namen.
 - **Die über 300 Arten** bleiben und kommen nach und nach über die Erweiterungen dazu.
+- **Grundsatz beim Sammeln (22.12.2026):** Immer wieder erwähnen, aber nicht bei jeder Pflanze als eigenen Fakt: Nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet. Passt zum Beispiel in Omas und Opas Sätze, in Tipps beim Sammeln und ab und zu als Fakt.
 - **Pilot zuerst:** 7 POIs (einer pro Kategorie) mit allen 7 Stufen. Der Nutzer liest gegen.
 
 ## 1. Das Problem heute
