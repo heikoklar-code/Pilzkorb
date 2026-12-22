@@ -54,7 +54,11 @@ zusammen etwa (2022 + 1040) / 40 ≈ **77 Waldstücke**. Mit ×2 wären es etwa 
 jeden Pilz +1. Vorschlag: pro Art und Waldstück höchstens +2. Das passt zum Sammel-Grundsatz:
 Wissen kommt vom Erkennen, nicht vom Vollmachen des Korbs.
 
-## 4. Offene Fragen an den Nutzer
+## 4. Entscheidung (22.12.2026)
+
+Alle vier Vorschläge angenommen und eingebaut (Zweig relaunch).
+
+## Frühere offene Fragen
 
 1. Sollen die Wissensbuch-Stufen Wissen kosten (a), und passt die Höhe?
 2. Fallen die +10 Wissen pro Etappe weg (b)?
