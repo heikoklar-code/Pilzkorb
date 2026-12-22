@@ -58,3 +58,14 @@ neu gerechnet werden (die Fertigkeiten kosteten zusammen 2022 Wissen).
 1. Sollen die alten Fertigkeiten mit den Buch-Stufen frei werden (Vorschlag oben) oder weiter einzeln gekauft werden, nur unter dem Buch angezeigt?
 2. Wie heißt der Titel-Weg, wenn es mehrere Bücher gibt? Ein Titel pro Buch (zum Beispiel „Geselle der Naturkunde“) oder ein gemeinsamer?
 3. Was kommt zur Bescherung am 24.12.? Vorschlag: nur die Naturkunde, die anderen Bücher als „kommt bald“ (verschlossen) im Reiter Lernen.
+
+## Entscheidungen vom 22.12.2026 (zweiter Teil), umgesetzt
+- Im Wald gibt es nur die 35 POIs des Basis-Sets, dazu die giftigen Doppelgänger, vor denen ihre Fakten warnen. Weitere POIs kommen mit der nächsten Naturkunde-Stufe (Feld `ab` in `quellen/wissen/bauen.py`).
+- Vögel auf der Karte: nur die 5 POI-Vögel. Blätter im Versteck: nur die 5 POI-Bäume. Insekten auf der Karte: nur die POI-Insekten.
+- Angeln: erst mit der zweiten Stufe, sobald die Fische als POIs recherchiert sind (Gruppe `fische` mit `ab` 2).
+- Küche (Reiter, Rezepte, Kochkunst) erscheint erst mit dem Kochbuch. Der Nutzer entscheidet, wann.
+- Nichts wird als „kommt bald“ angekündigt. Neues erscheint erst, wenn es eingeführt ist (Schalter `KUECHE`, `NACHT_ON`, `AST` in `index.html`).
+- Die alten Fertigkeiten sind ausgeblendet. „Scharfer Blick“ (Doppelgänger im Wald erkennen) gibt es ab Naturkunde-Stufe 2.
+- Pilzpulver und Einwecken im Vorrat gehen ohne Kochkunst.
+- Das Verwechslungsquiz fragt nur Paare zu freigeschalteten Arten.
+- Die Preise werden vorerst nicht neu gerechnet.

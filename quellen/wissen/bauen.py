@@ -12,7 +12,8 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 SPIEL = os.path.join(HIER, '..', '..', 'index.html')
 
-# Reihenfolge der Kategorien und der Arten darin (Basis-Set)
+# Reihenfolge der Kategorien und der Arten darin. Ein viertes Feld ist die Stufe, ab der die Gruppe
+# im Wald erscheint (fehlt es, ist sie ab Stufe 1 da, also gleich zum Start).
 KAT = [
     ('pilze', 'Pilze', ['steinpilz', 'pfifferling', 'maronenroehrling', 'fliegenpilz', 'knollenblaetterpilz']),
     ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']),
@@ -65,12 +66,16 @@ def schluessel(poi, datei):
 
 def main():
     wb, kat = {}, []
-    for kid, kname, dateien in KAT:
+    for eintrag in KAT:
+        kid, kname, dateien = eintrag[:3]
+        ab = eintrag[3] if len(eintrag) > 3 else 1
         kat.append([kid, kname, dateien])
         for d in dateien:
             p = lies(d)
             p['k'] = schluessel(p, d)
             p['kat'] = kid
+            if ab > 1:
+                p['ab'] = ab
             wb[d] = p
     daten = json.dumps({'kat': kat, 'poi': wb}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     html = open(SPIEL, encoding='utf-8').read()
