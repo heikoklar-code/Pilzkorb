@@ -46,7 +46,8 @@
 - Neuer Name (festgelegt 21.12.2026): **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Adresse wissenshof.de bei all-inkl bestellt (Tarif Privat, SSL-Zusatz nötig). Markenregister geprüft: frei. Intern bleiben alle Speicher-Schlüssel `pilzkorb-…` (NICHT ändern, sonst ist der Spielstand weg). Das Claude-Artefakt heißt weiter „Pilzkorb“.
 
 ## Relaunch „Bescherung“ am 24.12.2026 um 16:00
-- Bis dahin wird das neue Wissensbuch-Spiel auf dem Zweig `relaunch` gebaut und nur im privaten Test-Artefakt „Pilzkorb Test“ gezeigt. `main` und das öffentliche Artefakt bekommen bis dahin nur kleine Korrekturen.
+- Bis dahin wird das neue Wissensbuch-Spiel auf dem Zweig `relaunch` gebaut und nur im privaten Test-Artefakt „Pilzkorb Test“ gezeigt (https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X, Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken). `main` und das öffentliche Artefakt bekommen bis dahin nur kleine Korrekturen.
 - Am 24.12. um 15:30 erinnert eine geplante Aufgabe: `relaunch` auf `main` bringen, öffentliches Artefakt neu veröffentlichen, VER hochzählen, Anleitung anpassen.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
+- Wissensbuch-Daten: nach jeder Änderung in `quellen/wissen/*.md` `python3 quellen/wissen/bauen.py` laufen lassen.
 - Umfang: so viele geprüfte POIs wie möglich, keine feste Zahl. Rest folgt in wöchentlichen Updates.
