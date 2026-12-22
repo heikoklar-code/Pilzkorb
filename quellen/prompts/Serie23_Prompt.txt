@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Spuren und Zeichen der Waldtiere. Die Spuren sollen aussehen wie echte Fundstücke im Wald.
+
+1. reh_bock.png: Rehbock im Sommer mit rotbraunem Fell und kleinem Gehörn mit wenigen Enden, steht am Waldrand
+2. reh_spur.png: Trittsiegel vom Reh in weicher Erde: zwei schmale, spitze Hufhälften, herzförmig, etwa so groß wie ein Daumen
+3. reh_fege.png: Junges Bäumchen am Waldrand, an dem ein Rehbock gefegt hat: Rinde in Kniehöhe abgeschabt, helle Fasern hängen herab
+4. wildschwein_spur.png: Trittsiegel vom Wildschwein im Matsch: zwei breite, runde Hufhälften und dahinter zwei kleine Abdrücke der Afterklauen
+5. wildschwein_wuehle.png: Von Wildschweinen umgewühlter Waldboden: aufgerissene Grasnarbe, dunkle Erde, umgedrehte Laubschichten
+6. bache.png: Wildschwein-Bache mit mehreren gestreiften Frischlingen auf einer Lichtung, die Bache schaut aufmerksam
+7. fuchs_spur.png: Fuchsspur im Schnee: ovale Pfotenabdrücke wie an einer Schnur aufgereiht, eine Spur genau hinter der anderen
+8. fuchs_bau.png: Eingang eines Fuchsbaus an einem Hang unter Baumwurzeln, mit ausgegrabener Erde davor
+9. zapfen_hoernchen.png: Vom Eichhörnchen abgenagter Fichtenzapfen: die Spindel mit ausgefransten Schuppenresten, daneben abgenagte Schuppen
+10. kobel.png: Kobel eines Eichhörnchens: kugeliges Nest aus Zweigen und Moos in einer Astgabel hoch im Baum
+11. igel_quartier.png: Igel-Winterquartier: ein großer, lockerer Haufen aus Laub und Reisig unter einer Hecke, aus dem ein Igel herausschaut
+12. igel_jung.png: Junger Igel im Herbst, klein und rundlich, auf Laub, die Stacheln noch etwas heller
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie23_Pilzkorb.zip

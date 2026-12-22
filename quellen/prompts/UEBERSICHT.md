@@ -27,8 +27,19 @@
 | 16 | eingebaut | Opa (passend zur Oma, Vorlage_Oma.png mit hochladen), Sandröhrling, Rauchblättriger Schwefelkopf, Weinroter Blutreizker, Ockertäubling, Echter Beinwell, Waldziest, Gewöhnlicher Wurmfarn, Erlenzeisig, Sumpfmeise, Zwergmaus, Wiesenschnake |
 | 17 | Prompt fertig | Opas Imkerei und Holz: Bienenbeute, Honigwabe, Smoker, Stockmeißel, Imkerhut, Honigglas, Wachskerze, Spaltaxt, Hackklotz, Holzstapel, Bügelsäge, Kiepe |
 | 18 | Prompt fertig | Rund um die Bienen: Salweide, Besenheide, Wiesen-Salbei, Natternkopf, Rotklee, Feld-Thymian (Quendel), Faulbaum, Gehörnte Mauerbiene, Fuchsrote Sandbiene, Bienenwolf, Totenkopfschwärmer (Nacht), Bienenfresser |
+| 19 | Prompt fertig | Wissensweg: 7 Stufen-Abzeichen (Neuling bis Hüter), Gründungsmitglied, Wissensbuch, Urkunde, Walz-Ausrüstung, Zange |
+| 20 | Prompt fertig | Pilze im Detail: Steinpilz Schnitt und getrocknet, Pfifferling Leisten und jung, Marone blau und Schnitt, Fliegenpilz Knolle und jung, Grüner Knollenblätterpilz Scheide und Ei, Gallenröhrling Netz, luftiger Pilzkorb |
+| 21 | Prompt fertig | Kräuter im Detail: Bärlauch Blatt, Blüte, Knospen; Frühlingsblätter von Maiglöckchen, Herbstzeitlose, Aronstab; Brennnessel Spitzen und Brennhaare; Sauerklee Blatt; Waldmeister Quirl; Löwenzahn Rosette und Pusteblume |
+| 22 | Prompt fertig | Früchte im Detail: Heidelbeere innen (wild/Garten), Blüte, im Glas; **Rauschbeere (neue Art)**; Himbeere hohl und Rute; Brombeere Reifestufen; Walderdbeere Blüte und Ausläufer; Hasel Blüte, Fraßspuren, reife Nüsse |
+| 23 | Prompt fertig | Spuren der Waldtiere: Rehbock mit Gehörn, Reh-Trittsiegel, Fegestelle, Wildschwein-Trittsiegel, Wühlstelle, Bache mit Frischlingen, Fuchsspur, Fuchsbau, Zapfen vom Eichhörnchen, Kobel, Igel-Winterquartier, junger Igel |
+| 24 | Prompt fertig | Insekten im Detail: Ameisenhaufen, Ameisen mit Blattläusen, Ameisenpuppen, Biene mit Pollen, Bienenschwarm, Bienentränke, Bienenstachel, Hirschkäfer-Larve und Eichenstumpf, Tagpfauenauge Unterseite, Hummelkönigin, Hummelnest |
+| 25 | Prompt fertig | Vögel, Nester, Spuren: Amsel-Weibchen, Amselnest, Ästling, Nistkasten, Meisenknödel ohne Netz, Spechtschmiede, Spechthöhle, junges Rotkehlchen, Kuckucksei, junger Kuckuck mit Teichrohrsänger, Streifen gegen Vogelschlag, Rupfung |
+| 26 | Prompt fertig | Bäume im Detail: Buche Knospe, Rinde, Winterlaub; Eiche Rinde und Galläpfel; Fichte Zapfen und Rinde; Birke Rinde und Kätzchen; Kiefer Nadeln und Zapfen; Habitatbaum |
+| 27 | Prompt fertig | Vorrat und Verarbeitung: Bärlauch-Eiswürfel, Brennnesseltee, Löwenzahnsirup, geröstete Bucheckern, Haselnüsse knacken, Dörrbeeren, Marmelade, aufgefädelte Pilze, Waldmeister-Sträußchen, fester Honig, Vorratsregal, Einkochtopf |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
+
+**Ab Serie 19:** Vorrat für den Relaunch (Wissensbuch, 22.12.2026). Meist **Detailbilder** von Arten, die schon im Spiel sind (Schnitt, Unterseite, Spur, Nest, Rinde …). Das ist kein Doppel, denn jedes Detailbild zeigt etwas Neues. Dateinamen: Art-Kürzel plus Detail, zum Beispiel `stein_schnitt`.
 
 ## Ideen für spätere Serien (noch nicht vergeben)
 (alle Ideen sind in Serie 9 vergeben)

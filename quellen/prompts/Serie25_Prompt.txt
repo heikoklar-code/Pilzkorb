@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Vögel, Nester und Spuren. Die Tiere sollen natürlich und gut erkennbar sein.
+
+1. amsel_weibchen.png: Amsel-Weibchen: dunkelbraunes Gefieder, Brust etwas heller und leicht gefleckt, Schnabel bräunlich-gelb
+2. amsel_nest.png: Amselnest in einer dichten Hecke, ein Napf aus Halmen und Erde, darin vier blaugrüne, braun gesprenkelte Eier
+3. amsel_aestling.png: Junge Amsel als Ästling: fast fertig befiedert, kurzer Schwanz, sitzt auf dem Boden unter einem Busch
+4. nistkasten.png: Holz-Nistkasten an einem Baumstamm mit rundem Einflugloch, eine Kohlmeise mit Futter im Schnabel davor
+5. meisenknoedel.png: Meisenknödel ohne Plastiknetz in einem Futterspender aus Metall, eine Blaumeise pickt daran
+6. spechtschmiede.png: Spechtschmiede: ein Fichtenzapfen, in eine Rindenspalte geklemmt, darunter viele zerpflückte Zapfen am Boden
+7. spechthoehle.png: Frische Spechthöhle in einem Baumstamm, rundes Loch mit hellen Holzspänen am Rand
+8. rotkehlchen_jung.png: Junges Rotkehlchen ohne rote Brust: braun mit hellen, schuppigen Tupfen am ganzen Körper
+9. kuckuck_ei.png: Nest eines kleinen Singvogels mit mehreren kleinen Eiern und einem etwas größeren Kuckucksei dazwischen
+10. kuckuck_jung.png: Großer junger Kuckuck sitzt auf einem Ast und wird von einem viel kleineren Teichrohrsänger gefüttert
+11. glas_streifen.png: Fensterscheibe am Haus mit dichten senkrechten Streifen von außen, ein Vogel fliegt sicher daran vorbei
+12. rupfung.png: Rupfung im Wald: viele ausgerupfte graue Taubenfedern im Kreis auf dem Waldboden
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie25_Pilzkorb.zip

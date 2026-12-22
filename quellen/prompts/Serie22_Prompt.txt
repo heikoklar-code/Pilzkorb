@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Beeren und Nüsse des Waldes im Detail. Die Erkennungsmerkmale sollen deutlich zu sehen sein.
+
+1. heidel_innen.png: Zwei aufgeschnittene Heidelbeeren nebeneinander: links eine kleine wilde Waldheidelbeere, innen dunkelviolett, rechts eine große Garten-Heidelbeere, innen hell grünlich
+2. heidel_bluete.png: Heidelbeerzweig im Frühling mit kleinen, krugförmigen, rosa-grünlichen Blüten, die nach unten hängen
+3. rauschbeere.png: Zweig der Rauschbeere mit blaugrünen, ganzrandigen Blättern und blau bereiften Beeren, eine Beere aufgeschnitten mit hellem Fruchtfleisch
+4. heidel_glas.png: Zwei Einkochgläser mit Heidelbeeren im eigenen Saft, Bügelverschluss, daneben eine Schale frischer Heidelbeeren
+5. himb_hohl.png: Gepflückte Himbeeren, eine davon umgedreht: man sieht, dass sie innen hohl ist, daneben der weiße Zapfen, der am Strauch bleibt
+6. himb_rute.png: Himbeerrute mit feinen Stacheln und gefiederten Blättern, eines umgedreht mit weißfilziger Unterseite
+7. brom_reife.png: Brombeerzweig mit Früchten in allen Reifestufen: grün, rot und glänzend schwarz, dazu eine weiße Blüte
+8. erdb_bluete.png: Walderdbeerpflanze mit weißen Blüten mit gelber Mitte, dreiteiligen gezähnten Blättern und einer kleinen roten Frucht
+9. erdb_auslaeufer.png: Walderdbeere mit langen Ausläufern, an deren Ende kleine neue Pflänzchen wurzeln
+10. hasel_bluete.png: Haselzweig im Februar: lange, gelbe männliche Kätzchen und eine winzige weibliche Blüte mit leuchtend roten Narben
+11. hasel_frass.png: Angefressene Haselnüsse nebeneinander: eine glatt in zwei Hälften gespalten (Eichhörnchen), eine mit rundem Loch und Zahnspuren am Rand (Maus), eine mit glattem, rundem Loch (Haselmaus)
+12. hasel_reif.png: Reife Haselnüsse in ihren grünen, zerschlitzten Fruchthüllen an einem Zweig, einige braune Nüsse lösen sich heraus
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie22_Pilzkorb.zip

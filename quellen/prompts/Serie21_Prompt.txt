@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kräuter im Detail und ihre giftigen Doppelgänger im Frühling. Die Blätter sollen so genau zu sehen sein, dass man sie unterscheiden kann.
+
+1. baer_blatt.png: Einzelnes Bärlauchblatt, flach liegend: breit lanzettlich, hellgrün, matte Unterseite, mit langem, dünnem Stiel
+2. baer_bluete.png: Bärlauch in Blüte: kugelige Dolde aus weißen, sternförmigen Blüten auf einem Stängel, dahinter zwei Blätter
+3. baer_knospen.png: Geschlossene, grüne Blütenknospen vom Bärlauch in einem kleinen Glas mit Essig, daneben ein paar frische Knospen
+4. maigl_blaetter.png: Maiglöckchen im Frühling, noch ohne Blüte: zwei glänzende Blätter, die eng umeinander gewickelt aus einem Stängel wachsen
+5. herbstz_blaetter.png: Herbstzeitlose im Frühling: dickes Büschel aus mehreren festen, glänzenden, länglichen Blättern direkt aus dem Boden, ohne Stiele, in der Mitte eine grüne Samenkapsel
+6. aron_blatt.png: Gefleckter Aronstab im Frühling: zwei pfeilförmige Blätter mit langen Stielen und netzartigen Adern, teils dunkel gefleckt
+7. nessel_spitzen.png: Junge Brennnesselspitzen mit den obersten vier Blättern, frisch und zart, auf einem hellen Tuch, daneben Lederhandschuhe
+8. nessel_haare.png: Nahaufnahme eines Brennnesselblattes und Stängels mit vielen feinen, glasig glänzenden Brennhaaren
+9. sauer_blatt.png: Waldsauerklee: dreiteilige, herzförmige Kleeblätter, eines davon zusammengeklappt, dazu eine weiße Blüte mit feinen violetten Adern
+10. waldm_quirl.png: Waldmeister: Stängel mit Blättern, die wie ein Stern im Kreis (Quirl) stehen, oben kleine weiße Blüten
+11. loewenzahn_rosette.png: Junge Löwenzahn-Rosette im Frühling, tief gezähnte Blätter flach am Boden, noch ohne Blüte
+12. pusteblume.png: Löwenzahn-Pusteblume, eine runde, weiße Samenkugel auf einem hohlen Stängel, einige Schirmchen fliegen weg
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie21_Pilzkorb.zip

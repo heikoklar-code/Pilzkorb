@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Abzeichen und Gegenstände für den neuen Wissensweg. Die sieben Stufen-Abzeichen sollen zusammenpassen: runde, handgemachte Plaketten im gleichen Format und von vorne gesehen, jede Stufe wertvoller als die vorige. Auf den Abzeichen keine Buchstaben und keine Zahlen.
+
+1. stufe1_neuling.png: Abzeichen Stufe 1: schlichte runde Holzscheibe aus hellem Holz mit sichtbaren Jahresringen, in der Mitte eine eingebrannte kleine Eichel, an einer einfachen Hanfschnur
+2. stufe2_lehrling.png: Abzeichen Stufe 2: runde Holzscheibe aus dunklerem Nussbaumholz, in der Mitte ein geschnitztes Buchenblatt, an einem Lederband
+3. stufe3_geselle.png: Abzeichen Stufe 3: runde Plakette aus Kupfer mit leichter Patina, in der Mitte eine geprägte Lupe über einem Pilz
+4. stufe4_wandergeselle.png: Abzeichen Stufe 4: runde Plakette aus Messing, in der Mitte geprägt ein Wanderstab mit einem kleinen Bündel daran und ein schmaler Weg
+5. stufe5_meister.png: Abzeichen Stufe 5: runde Plakette aus Silber, in der Mitte geprägt ein Korb voller Pilze und Beeren, Rand mit feinem Eichenlaub
+6. stufe6_altmeister.png: Abzeichen Stufe 6: runde Plakette aus Gold, in der Mitte geprägt ein alter Baum mit breiter Krone und Wurzeln, Rand mit Eichenlaub und Eicheln
+7. stufe7_hueter.png: Abzeichen Stufe 7: prächtige runde Plakette aus Gold mit einem grünen Edelstein oben, in der Mitte geprägt ein aufgeschlagenes Buch, aus dem ein junger Baum wächst, Rand mit Eichenlaub
+8. gruender.png: Besonderes Abzeichen „Gründungsmitglied“: alte, runde Wachssiegel-Plakette in Dunkelrot mit eingeprägtem Steinpilz und kleinem Tannenzweig, an einem grün-goldenen Band
+9. wissensbuch.png: Dickes, altes Buch mit braunem Ledereinband, Ecken aus Messing, auf dem Deckel eingeprägt ein Eichenblatt, ein Pilz und eine Biene, ein Lesebändchen hängt heraus, leicht schräg von vorne
+10. urkunde.png: Aufgerollte, halb geöffnete Urkunde aus altem, gelblichem Papier mit rotem Wachssiegel und grüner Kordel, ohne lesbare Schrift
+11. walz.png: Ausrüstung eines Wandergesellen auf der Walz: ein gedrehter Wanderstab aus Holz, daran ein zusammengeschnürtes Bündel aus Tuch, daneben ein schwarzer breitkrempiger Hut
+12. zange.png: Alte, handgeschmiedete Beißzange aus Eisen mit Holzgriffen, leicht geöffnet, schräg von oben
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie19_Pilzkorb.zip

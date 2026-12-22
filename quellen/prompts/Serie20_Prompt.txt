@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Pilze im Detail, damit man sie sicher erkennt. Die Erkennungsmerkmale sollen sehr deutlich und nah zu sehen sein.
+
+1. stein_schnitt.png: Steinpilz, der Länge nach in zwei Hälften geschnitten: weißes Fleisch, das weiß bleibt, Röhren unter dem Hut, dicker bauchiger Stiel mit feinem hellen Netz oben
+2. stein_trocken.png: Getrocknete Steinpilzscheiben in einem kleinen Leinensäckchen und daneben ein paar lose Scheiben
+3. pfiff_leisten.png: Pfifferling von unten gesehen: dottergelbe, gegabelte Leisten, die weit am Stiel herablaufen, keine echten Lamellen
+4. pfiff_jung.png: Gruppe junger Pfifferlinge im grünen Moos zwischen Fichtennadeln
+5. maron_blau.png: Maronenröhrling von unten mit gelblichen Röhren, die sich an einer Druckstelle deutlich blau verfärbt haben, daneben der braune Hut
+6. maron_schnitt.png: Maronenröhrling längs halbiert: weißlich-gelbes Fleisch, das sich an der Schnittfläche leicht bläulich verfärbt
+7. fliegen_knolle.png: Fliegenpilz vorsichtig ausgegraben, Blick auf den Stiel: weißer hängender Ring und dicke Knolle unten mit warzigen Gürteln
+8. fliegen_jung.png: Ganz junger Fliegenpilz, rundlich wie ein Ei, rote Haut schimmert durch eine dichte weiße Warzenhülle
+9. knolle_scheide.png: Grüner Knollenblätterpilz vorsichtig ausgegraben: olivgrüner Hut, weiße Lamellen, Ring am Stiel und unten eine dicke Knolle in einer häutigen, sackartigen Scheide
+10. knolle_ei.png: Junger Grüner Knollenblätterpilz im Ei-Stadium, noch fast ganz in einer weißen Hülle, der Länge nach aufgeschnitten, man sieht den kleinen Pilz darin
+11. galle_netz.png: Gallenröhrling von der Seite und unten: rosafarbene Röhren und ein dunkles, braunes Netz am Stiel
+12. pilzkorb_luftig.png: Ein luftiger Weidenkorb mit frisch gesammelten, sauberen Steinpilzen und Pfifferlingen, dazu ein Pilzmesser
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie20_Pilzkorb.zip

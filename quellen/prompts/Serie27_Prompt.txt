@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Vorrat und Verarbeitung, also was man aus Wald und Garten haltbar macht. Alles soll handgemacht und gemütlich aussehen, wie in einer alten Vorratskammer.
+
+1. baerlauch_eis.png: Eiswürfelform mit gehacktem, grün gefrorenem Bärlauch, daneben ein paar frische Bärlauchblätter
+2. nessel_tee.png: Getrocknete Brennnesselblätter in einem Glas und eine Tasse Tee daneben
+3. loewenzahn_sirup.png: Kleines Glas goldgelber Löwenzahnsirup, daneben ein Körbchen mit gelben Löwenzahnblüten
+4. bucheckern_pfanne.png: Geröstete, geschälte Bucheckern in einer alten Eisenpfanne
+5. haselnuss_knacken.png: Haselnüsse auf einem Holzbrett, ein Nussknacker aus Holz, einige Nüsse geknackt
+6. beeren_dorren.png: Getrocknete Heidelbeeren und Walderdbeeren auf einem Holzsieb mit Leinentuch
+7. marmelade.png: Drei Gläser selbst gemachte Marmelade (Brombeere, Himbeere, Walderdbeere) mit Stoffdeckeln und Schnur
+8. pilze_auffaedeln.png: Pilzscheiben auf eine Schnur gefädelt, zum Trocknen über einem Holzofen aufgehängt
+9. waldmeister_strauss.png: Kleiner Strauß angewelkter Waldmeister, mit Bindfaden zusammengebunden
+10. honig_fest.png: Glas mit fest gewordenem, cremig hellem Honig, daneben ein Holzlöffel
+11. vorratsregal.png: Altes Holzregal in einer Vorratskammer mit Einkochgläsern, Honig, Trockenpilzen und Säckchen
+12. einkochtopf.png: Großer Einkochtopf aus Emaille auf einem Holzherd, darin Gläser im Wasserbad
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie27_Pilzkorb.zip
