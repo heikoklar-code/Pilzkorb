@@ -67,17 +67,17 @@ Quellen: Wikipedia „Mykorrhiza“; LWF Bayern; DGfM.
 Quellen: DGfM „Pilze richtig sammeln und zubereiten“; Bundeszentrum für Ernährung (bzfe.de) „Wildpilze“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der Name kommt von seinem **festen Fleisch**: Junge Steinpilze sind hart wie ein Stein.
-   - Frage: Woher hat der Steinpilz seinen Namen?
-   - ✔ von seinem festen Fleisch · ✘ weil er auf Steinen wächst · ✘ weil er so schwer ist wie ein Stein
-2. Ein alter Name ist **Herrenpilz**. Man erzählt, er war so gut, dass er den Herren vorbehalten war.
-   - Frage: Welchen alten Namen hat der Steinpilz?
-   - ✔ Herrenpilz · ✘ Bauernpilz · ✘ Knechtpilz
-3. Gute Steinpilz-Plätze hält man **geheim**. Früher wurden sie nur in der Familie weitergegeben, von den Großeltern an die Enkel.
-   - Frage: Was macht man traditionell mit einem guten Steinpilz-Platz?
-   - ✔ geheim halten und nur in der Familie weitergeben · ✘ ein Schild aufstellen · ✘ ihn in die Zeitung setzen
+1. Alte „Giftproben“ **stimmen nicht**: Ein Silberlöffel wird bei Gift nicht schwarz, und eine mitgekochte Zwiebel färbt sich nicht. Sicher ist nur, die Art genau zu kennen.
+   - Frage: Was gilt für die alte Probe mit dem Silberlöffel?
+   - ✔ Sie stimmt nicht. Sicher ist nur, die Pilzart genau zu kennen. · ✘ Wird der Löffel schwarz, ist der Pilz giftig. · ✘ Sie stimmt nur bei Röhrlingen.
+2. „Was Schnecken und Tiere fressen, ist für uns essbar“ ist ein **gefährlicher Irrtum**. Schnecken fressen auch am tödlichen Grünen Knollenblätterpilz.
+   - Frage: Ein Pilz ist von Schnecken angefressen. Was bedeutet das?
+   - ✔ Gar nichts. Schnecken fressen auch tödliche Giftpilze. · ✘ Er ist sicher essbar. · ✘ Er ist sicher giftig.
+3. Früher hieß es: **Pilzgerichte nie aufwärmen.** Der Grund war, dass es keinen Kühlschrank gab. Heute darf man Reste aufwärmen, wenn sie schnell abgekühlt, im Kühlschrank aufbewahrt und einmal gut durcherhitzt werden.
+   - Frage: Darf man ein Pilzgericht heute aufwärmen?
+   - ✔ Ja, wenn es schnell gekühlt und dann gut durcherhitzt wird. · ✘ Nein, aufgewärmte Pilze sind immer giftig. · ✘ Ja, auch nach zwei Tagen in der warmen Küche.
 
-Quellen: Wikipedia „Gemeiner Steinpilz“ (Namen); Grimm: Deutsches Wörterbuch; mündliche Überlieferung.
+Quellen: DGfM „Pilzmythen“; Bundesinstitut für Risikobewertung „Pilze sammeln und zubereiten“; Bundeszentrum für Ernährung.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Steinpilz ist nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf nur kleine Mengen für den eigenen Bedarf sammeln. ⚠ Die Menge ist je nach Bundesland verschieden, oft etwa 1 kg pro Person und Tag.

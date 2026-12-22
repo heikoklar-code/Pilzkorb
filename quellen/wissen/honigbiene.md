@@ -67,17 +67,17 @@ Quellen: Wikipedia „Westliche Honigbiene“, „Schwänzeltanz“, „Karl von
 Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsbotulismus“; Honigverordnung.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher gab es **Zeidler**. Sie holten Honig von wilden Bienen in hohlen Bäumen im Wald.
-   - Frage: Wie hieß früher der Waldimker, der Honig aus hohlen Bäumen holte?
-   - ✔ Zeidler · ✘ Köhler · ✘ Flößer
-2. Bienen wohnten lange in **Körben aus Stroh**. In der Lüneburger Heide nennt man sie Stülper.
-   - Frage: Woraus waren die alten Bienenkörbe?
-   - ✔ aus Stroh · ✘ aus Blech · ✘ aus Glas
-3. Ein alter Brauch: Starb der Imker, sagte man es den Bienen. Man nannte das **„den Bienen den Tod ansagen“**. Sonst würden sie fortziehen, glaubte man.
-   - Frage: Was taten Imker-Familien früher, wenn der Imker starb?
-   - ✔ Sie sagten es den Bienen. · ✘ Sie verkauften sofort alle Bienen. · ✘ Sie malten den Bienenstock schwarz an.
+1. Im Mai und Juni kann ein Volk **schwärmen**: Tausende Bienen hängen als Traube an einem Ast. Ein Schwarm ist meist friedlich. Nicht anfassen, Abstand halten und einen **Imker** oder den Imkerverein rufen. Ein alter Spruch sagt: „Ein Schwarm im Mai ist wert ein Fuder Heu.“
+   - Frage: Was tust du, wenn ein Bienenschwarm an einem Ast hängt?
+   - ✔ Abstand halten und einen Imker rufen · ✘ mit einem Stock hineinstochern · ✘ mit Wasser bespritzen
+2. Alte Imker-Weisheit: **Ruhig bleiben**, nicht schlagen und nicht pusten. Atem, hektische Bewegungen und starker Duft reizen Bienen. Der Imker nutzt **Rauch**: Dann füllen sich die Bienen mit Honig und werden ruhiger.
+   - Frage: Was tust du, wenn eine Biene um dich herumfliegt?
+   - ✔ ruhig bleiben und langsam weggehen · ✘ nach ihr schlagen · ✘ sie wegpusten
+3. Honig wurde seit alter Zeit **auf Wunden** gelegt. Heute gibt es dafür **medizinischen Honig** aus der Apotheke. Honig aus dem Glas gehört nicht auf offene Wunden, denn er kann Keime enthalten.
+   - Frage: Welchen Honig nimmt man heute für Wunden?
+   - ✔ medizinischen Honig aus der Apotheke · ✘ jeden Honig aus dem Glas · ✘ gar keinen, Honig schadet Wunden immer
 
-Quellen: Wikipedia „Zeidlerei“, „Bienenkorb“; Handwörterbuch des deutschen Aberglaubens („Biene“).
+Quellen: Deutscher Imkerbund „Bienenschwarm“; Länderinstitut für Bienenkunde; Wikipedia „Medizinischer Honig“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die größte Gefahr ist die **Varroamilbe**. Sie wurde aus Asien eingeschleppt und ist seit 1977 in Deutschland. Imker müssen ihre Völker jedes Jahr dagegen behandeln.

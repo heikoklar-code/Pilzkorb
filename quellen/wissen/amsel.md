@@ -67,17 +67,17 @@ Quellen: Wikipedia „Amsel“; NABU; Vogelwarte Sempach.
 Quellen: NABU „Vögel füttern“; Landesbund für Vogel- und Naturschutz (lbv.de).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Im Kinderlied **„Alle Vögel sind schon da“** heißt es: „Amsel, Drossel, Fink und Star und die ganze Vogelschar“.
-   - Frage: In welchem alten Lied kommt die Amsel vor?
-   - ✔ Alle Vögel sind schon da · ✘ O Tannenbaum · ✘ Hänschen klein
-2. Ein alter Name für die Amsel ist **Schwarzdrossel**, denn sie gehört zur Familie der Drosseln.
-   - Frage: Zu welcher Vogelfamilie gehört die Amsel?
-   - ✔ zu den Drosseln · ✘ zu den Spechten · ✘ zu den Eulen
-3. Früher fing man Singvögel und hielt sie zum Singen **im Käfig**. Heute ist das bei uns **verboten**, und alle wilden Vögel sind geschützt.
-   - Frage: Darf man heute eine wilde Amsel fangen und im Käfig halten?
-   - ✔ Nein, das ist verboten. · ✘ Ja, wenn sie schön singt. · ✘ Ja, im Winter.
+1. Alte Gärtnerregel: **Hecken schneidet man im Winter.** Heute ist das sogar Gesetz: Vom 1. März bis 30. September ist starker Rückschnitt verboten, damit Amseln und andere Vögel in Ruhe brüten können. Ein leichter Formschnitt ist erlaubt.
+   - Frage: Wann darf man Hecken stark zurückschneiden?
+   - ✔ von Oktober bis Februar · ✘ im Mai, wenn alles grün ist · ✘ jederzeit
+2. Gegen Amseln an Kirschen und Beeren spannte man früher **Netze**. Sie müssen **engmaschig und straff** sein. In losen, weiten Netzen verfangen sich Vögel und sterben.
+   - Frage: Wie muss ein Netz über Beeren sein, damit sich keine Vögel verfangen?
+   - ✔ engmaschig und straff gespannt · ✘ weitmaschig und locker · ✘ möglichst lang und lose am Boden
+3. Ist eine Amsel gegen eine Scheibe geflogen und liegt benommen da: in eine **Schachtel mit Luftlöchern** setzen, dunkel und ruhig hinstellen und nach ein bis zwei Stunden draußen öffnen. Kein Futter und kein Wasser einflößen.
+   - Frage: Was hilft einem Vogel, der gegen eine Scheibe geflogen ist?
+   - ✔ Ruhe in einer dunklen Schachtel mit Luftlöchern · ✘ Wasser in den Schnabel träufeln · ✘ ihn kräftig schütteln, damit er aufwacht
 
-Quellen: Text von Hoffmann von Fallersleben (1835); Wikipedia „Amsel“; Bundesnaturschutzgesetz § 44.
+Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Vogel gegen Scheibe geflogen“; LBV „Netze im Garten“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das **Usutu-Virus** kam mit Mücken aus Afrika. Es hat in manchen Sommern viele Amseln getötet. Kranke oder tote Amseln kann man beim NABU melden.

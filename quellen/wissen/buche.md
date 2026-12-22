@@ -67,17 +67,17 @@ Quellen: Wikipedia „Mast (Botanik)“, „Rotbuche“; Thünen-Institut (thuen
 Quellen: Wikipedia „Buchenholz“, „Bucheckernöl“; Holzabsatzfonds / informationsdienst-holz.de.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Das Wort **„Buchstabe“** kommt von der Buche. Die Germanen ritzten Zeichen in Stäbe aus Buchenholz. Auch das Wort **„Buch“** ist damit verwandt.
-   - Frage: Welches Wort kommt von der Buche?
-   - ✔ Buchstabe · ✘ Bach · ✘ Bauch
-2. Weil die Rinde glatt bleibt, sieht man **eingeritzte Herzen und Namen** noch nach Jahrzehnten. Für den Baum ist das aber eine Wunde.
-   - Frage: Warum sieht man eingeritzte Zeichen in Buchen so lange?
-   - ✔ weil die glatte Rinde sie nicht überwächst · ✘ weil die Buche sie jedes Jahr nachmalt · ✘ weil sie nachts leuchten
-3. Eine alte Bauernregel sagt: **„Viele Bucheckern, strenger Winter.“** Das ist Volksglaube. Heute weiß man, dass eher das Wetter im Vorjahr die Mast bestimmt.
-   - Frage: Was sagt eine alte Bauernregel über viele Bucheckern?
-   - ✔ Es kommt ein strenger Winter. · ✘ Es kommt ein heißer Sommer. · ✘ Es gibt viele Steinpilze.
+1. Brennholz muss gut trocknen: Buche spaltet man, stapelt sie **luftig und vor Regen geschützt** und lässt sie etwa **zwei Jahre** liegen. Feuchtes Holz qualmt, gibt wenig Wärme und verrußt den Ofen. ⚠ Erlaubt sind höchstens 25 % Restfeuchte.
+   - Frage: Wie lange sollte gespaltenes Buchenholz trocknen?
+   - ✔ etwa zwei Jahre, luftig und vor Regen geschützt · ✘ eine Woche in der Sonne · ✘ gar nicht, frisch brennt es am besten
+2. Aus **Buchenasche** und Wasser machte man früher **Aschenlauge** zum Waschen und Putzen. Sie ist ätzend: nur mit Handschuhen und Schutzbrille arbeiten.
+   - Frage: Wofür nutzte man Buchenasche früher im Haushalt?
+   - ✔ als Lauge zum Waschen und Putzen · ✘ als Zucker-Ersatz · ✘ als Farbe für Ostereier
+3. In Notzeiten **röstete** man Bucheckern in der Pfanne. Danach lässt sich die braune Haut abreiben, und die Kerne sind gut bekömmlich. Man aß sie wie Nüsse oder nutzte sie sogar als **Kaffee-Ersatz**.
+   - Frage: Was macht rohe Bucheckern bekömmlich?
+   - ✔ in der Pfanne rösten · ✘ in kaltes Wasser legen · ✘ einfrieren
 
-Quellen: Duden Herkunftswörterbuch „Buchstabe“; Wikipedia „Rotbuche“ (Kultur); ⚠ Bauernregel aus Sammlungen, Herkunft unsicher.
+Quellen: Fachagentur Nachwachsende Rohstoffe (fnr.de) „Brennholz richtig lagern“; 1. Bundes-Immissionsschutzverordnung § 3; Wikipedia „Aschenlauge“, „Buchecker“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Alte Buchenwälder in Deutschland sind **UNESCO-Welterbe**, zum Beispiel Jasmund auf Rügen, Serrahn, der Hainich, der Kellerwald und Grumsin.

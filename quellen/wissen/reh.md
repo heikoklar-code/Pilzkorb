@@ -67,17 +67,17 @@ Quellen: Wikipedia „Reh“, „Keimruhe“, „Wildverbiss“; Deutsche Wildti
 Quellen: Bundesjagdgesetz § 1 (Aneignungsrecht); Deutsche Wildtier Stiftung „Kitzrettung“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Erschrickt ein Reh, **bellt** es laut. Jäger sagen dazu „das Reh schreckt“.
-   - Frage: Welches Geräusch macht ein erschrockenes Reh?
-   - ✔ Es bellt. · ✘ Es miaut. · ✘ Es pfeift wie ein Vogel.
-2. In der **Jägersprache** heißen die Augen **Lichter**, die Ohren **Lauscher** und das Maul **Äser**.
-   - Frage: Was sind in der Jägersprache die „Lichter“ des Rehs?
-   - ✔ die Augen · ✘ die Ohren · ✘ die Hufe
-3. Bei der Paarung treibt der Bock die Ricke oft im Kreis. Im Gras bleiben dann runde Pfade. Früher nannte man sie **Hexenringe**.
-   - Frage: Was sind die „Hexenringe“ der Rehe?
-   - ✔ runde Pfade im Gras von der Paarungszeit · ✘ Ringe, die Rehe am Bein tragen · ✘ ein Schmuck aus Rehgeweih
+1. Ein alter Bauern-Trick: Am **Abend vor dem Mähen** stellt man Stangen mit Tüten oder Flatterband in die Wiese. Die Unruhe bringt die Ricke dazu, ihr Kitz in der Nacht hinauszuführen.
+   - Frage: Was tun Landwirte am Abend vor dem Mähen, um Kitze zu schützen?
+   - ✔ Stangen mit Tüten oder Flatterband in die Wiese stellen · ✘ die Wiese bewässern · ✘ laute Musik die ganze Nacht laufen lassen
+2. Man mäht eine Wiese **von innen nach außen**. So können Rehe, Hasen und Vögel zum Rand hin fliehen und werden nicht in der Mitte eingeschlossen.
+   - Frage: In welcher Richtung mäht man eine Wiese tierfreundlich?
+   - ✔ von innen nach außen · ✘ von außen nach innen · ✘ das ist egal
+3. Nach einem **Wildunfall**: Warnblinker an, Unfallstelle sichern, das Tier nicht anfassen und **nicht mitnehmen**, das wäre Wilderei. Dann die Polizei rufen. Ihre Bescheinigung braucht man für die Versicherung.
+   - Frage: Was tust du nach einem Unfall mit einem Reh?
+   - ✔ Stelle sichern, Tier liegen lassen, Polizei rufen · ✘ das Reh mitnehmen und essen · ✘ einfach weiterfahren
 
-Quellen: Wikipedia „Jägersprache“, „Reh“; Deutscher Jagdverband (jagdverband.de).
+Quellen: Deutsche Wildtier Stiftung „Kitzrettung“; Deutscher Jagdverband „Wildunfall“; Bundesjagdgesetz; Landwirtschaftskammern.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im Frühling und Frühsommer gehören **Hunde an die Leine**, damit sie keine Kitze aufscheuchen. ⚠ Die genauen Zeiten und Regeln sind je nach Bundesland verschieden.

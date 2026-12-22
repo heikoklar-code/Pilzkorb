@@ -13,6 +13,11 @@ Hier liegt für jeden POI eine Datei mit allen 7 Wissensstufen, zum Beispiel `st
 
 **Grundsatz beim Sammeln:** Immer wieder daran erinnern, aber nicht bei jeder Pflanze als eigenen Fakt: Nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
 
+**Was in Stufe 6 (Überliefertes) gehört:** Nur Wissen, das heute noch jemandem nützt. Prüffrage: *Wem nutzt es, das zu wissen?* Gut sind:
+- alte Handgriffe, die man selbst anwenden kann (einkochen, Holz trocknen, Kitze retten),
+- alte Regeln und Hausmittel, die man **prüft**: Was stimmt, was ist ein gefährlicher Irrtum?
+Namen, Sagen und Lieder sind schön, aber höchstens eine kleine Beigabe im Text, keine eigene Quizfrage.
+
 **Die Stufen** (Der alte Handwerksweg):
 
 | Stufe | Name | Thema |

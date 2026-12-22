@@ -67,17 +67,17 @@ Quellen: Wikipedia „Heidelbeere“, „Auerhuhn“; LWF Bayern „Auerhuhn“.
 Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bundeszentrum für Ernährung; Landeswaldgesetze.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Sie hat viele alte Namen: **Blaubeere, Bickbeere, Schwarzbeere** und Waldbeere.
-   - Frage: Welcher alte Name gehört zur Heidelbeere?
-   - ✔ Bickbeere · ✘ Ramsen · ✘ Hagebutte
-2. Früher sammelten **Kinder in den Sommerferien** Heidelbeeren und verkauften sie. So verdienten sie etwas für die Familie dazu.
-   - Frage: Wer sammelte früher oft Heidelbeeren zum Verkaufen?
-   - ✔ Kinder in den Sommerferien · ✘ nur der König · ✘ niemand, sie waren verboten
-3. **Getrocknete** Heidelbeeren waren ein altes Hausmittel bei Durchfall. Wer krank ist, fragt heute aber besser einen Arzt.
-   - Frage: Wofür nutzte man getrocknete Heidelbeeren als altes Hausmittel?
-   - ✔ bei Durchfall · ✘ gegen Zahnschmerzen · ✘ zum Haarefärben
+1. Früher machte man Heidelbeeren **ohne viel Zucker haltbar**: Man füllte sie in Gläser oder Flaschen und kochte sie **im eigenen Saft** im Wasserbad ein. So gab es auch im Winter Früchte.
+   - Frage: Wie machte man Heidelbeeren früher ohne viel Zucker haltbar?
+   - ✔ in Gläsern im eigenen Saft einkochen · ✘ in Salz einlegen · ✘ offen im Keller lagern
+2. Früher trank man **Tee aus Heidelbeer-Blättern**, zum Beispiel gegen hohen Blutzucker. Heute rät man davon ab: Eine Wirkung ist nicht belegt, und auf Dauer kann er schaden. ⚠ Altes Wissen muss man also auch prüfen.
+   - Frage: Was gilt heute für Tee aus Heidelbeer-Blättern?
+   - ✔ Man rät davon ab, weil er auf Dauer schaden kann. · ✘ Er heilt sicher die Zuckerkrankheit. · ✘ Man soll ihn jeden Tag trinken.
+3. Ein altes Hausmittel: **Getrocknete** Heidelbeeren helfen bei Durchfall, weil sie Gerbstoffe enthalten. **Frische** Beeren in großen Mengen wirken eher umgekehrt. Wer krank ist, fragt besser einen Arzt.
+   - Frage: Welche Heidelbeeren nahm man früher bei Durchfall?
+   - ✔ getrocknete · ✘ frische, möglichst viele · ✘ unreife grüne
 
-Quellen: Wikipedia „Heidelbeere“ (Namen, Nutzung); Marzell: Wörterbuch der deutschen Pflanzennamen.
+Quellen: Bundeszentrum für Ernährung „Einkochen“; Kommission E, Monographie „Heidelbeerblätter“ (Negativ-Bewertung) und „Heidelbeeren“; Wikipedia „Heidelbeere“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Man darf Heidelbeeren für den **eigenen Bedarf** sammeln, aber nicht in großen Mengen zum Verkauf ohne Erlaubnis.

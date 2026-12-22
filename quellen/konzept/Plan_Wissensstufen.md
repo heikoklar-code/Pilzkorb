@@ -62,6 +62,7 @@ Jede Stufe hat einen eigenen Namen nach dem alten Handwerksweg und ein festes Th
 | 7 | Hüter des Wissens (Hüterin des Wissens) | Bewahren und Weitergeben | Gefährdung, Schutz, Sammelregeln |
 
 - Wo es passt, kommt ein Fakt „mit allen Sinnen“ dazu (Geruch, Geräusch, Gefühl).
+- **Stufe 6 (festgelegt 22.12.2026):** Nur Überliefertes, das heute noch nützt. Prüffrage: *Wem nutzt es, das zu wissen?* Also alte Handgriffe zum Selbermachen und alte Regeln, die geprüft werden (was stimmt, was ist ein gefährlicher Irrtum). Namen und Sagen nur als Beigabe, nicht als Quizfrage.
 - Die echten Einsendungen aus „Dein Wissen teilen“ passen gut in Stufe 5 und 6.
 - Wandergeselle: Opa kann die „Walz“ erklären. Das passt zu Holz, Werkstatt und Hof.
 - Die Form (Meister oder Meisterin) kann der Spieler am Anfang wählen.

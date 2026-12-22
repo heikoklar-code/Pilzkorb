@@ -67,17 +67,17 @@ Quellen: Wikipedia „Bärlauch“, „Allicin“; LWF Bayern.
 Quellen: Bundeszentrum für Ernährung (bzfe.de) „Bärlauch“; Bundesnaturschutzgesetz § 39.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Man erzählt, dass **Bären** ihn nach dem Winterschlaf fressen, um wieder zu Kräften zu kommen. Daher kommt der Name Bärlauch.
-   - Frage: Woher hat der Bärlauch der Sage nach seinen Namen?
-   - ✔ Bären sollen ihn nach dem Winterschlaf fressen. · ✘ Er ist so groß wie ein Bär. · ✘ Er wächst nur in Bärenhöhlen.
-2. Alte Namen sind **Ramsen**, Waldknoblauch und Hexenzwiebel.
-   - Frage: Welcher alte Name gehört zum Bärlauch?
-   - ✔ Ramsen · ✘ Bickbeere · ✘ Herrenpilz
-3. Früher war er eines der **ersten frischen Grüns nach dem Winter**. Nach Monaten mit Kraut, Rüben und Vorrat war das sehr willkommen.
-   - Frage: Warum war Bärlauch früher im Frühling so beliebt?
-   - ✔ Er war eines der ersten frischen Grüns nach dem Winter. · ✘ Er war das ganze Jahr zu haben. · ✘ Man brauchte ihn zum Färben.
+1. Man hört oft, Bärlauch sei **nach der Blüte giftig**. Das stimmt nicht. Die Blätter werden nur zäher und schärfer. Dann kann man Knospen und Blüten nutzen.
+   - Frage: Ist Bärlauch nach der Blüte giftig?
+   - ✔ Nein, die Blätter werden nur zäher und schärfer. · ✘ Ja, dann ist er tödlich giftig. · ✘ Ja, aber nur die Blüten.
+2. Die geschlossenen **Blütenknospen** kann man wie Kapern in Salz oder Essig einlegen. So hat man Bärlauch-Geschmack bis in den Winter.
+   - Frage: Wie kann man Bärlauch-Knospen haltbar machen?
+   - ✔ wie Kapern in Salz oder Essig einlegen · ✘ in der Sonne trocknen, bis sie zerfallen · ✘ gar nicht, Knospen sind giftig
+3. „Mitten im großen Bärlauch-Teppich ist alles Bärlauch“ ist ein **gefährlicher Irrtum**. Maiglöckchen wachsen oft mitten zwischen dem Bärlauch. Darum jedes Blatt einzeln ansehen.
+   - Frage: Kann mitten in einem Bärlauch-Teppich ein Maiglöckchen wachsen?
+   - ✔ Ja, darum jedes Blatt einzeln ansehen. · ✘ Nein, Bärlauch verdrängt alles andere. · ✘ Nur am Rand des Teppichs.
 
-Quellen: Wikipedia „Bärlauch“ (Namen und Geschichte); Marzell: Wörterbuch der deutschen Pflanzennamen.
+Quellen: Bundesinstitut für Risikobewertung „Verwechslungsgefahr bei Bärlauch“; Bundeszentrum für Ernährung „Bärlauch“; Wikipedia „Bärlauch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Für den eigenen Bedarf darf man eine **kleine Menge** sammeln, so viel wie ein Handstrauß. ⚠ In Naturschutzgebieten ist Sammeln meist ganz verboten.
