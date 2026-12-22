@@ -36,7 +36,9 @@
 | 25 | Prompt fertig | Vögel, Nester, Spuren: Amsel-Weibchen, Amselnest, Ästling, Nistkasten, Meisenknödel ohne Netz, Spechtschmiede, Spechthöhle, junges Rotkehlchen, Kuckucksei, junger Kuckuck mit Teichrohrsänger, Streifen gegen Vogelschlag, Rupfung |
 | 26 | Prompt fertig | Bäume im Detail: Buche Knospe, Rinde, Winterlaub; Eiche Rinde und Galläpfel; Fichte Zapfen und Rinde; Birke Rinde und Kätzchen; Kiefer Nadeln und Zapfen; Habitatbaum |
 | 27 | Prompt fertig | Vorrat und Verarbeitung: Bärlauch-Eiswürfel, Brennnesseltee, Löwenzahnsirup, geröstete Bucheckern, Haselnüsse knacken, Dörrbeeren, Marmelade, aufgefädelte Pilze, Waldmeister-Sträußchen, fester Honig, Vorratsregal, Einkochtopf |
-| 28 | Prompt fertig | Waldkarten für die Monate (Vorlage_Karte.jpg mit hochladen): Februar, März, April, Juni, August, September, November, Dezember. Januar, Mai, Juli und Oktober sind die bisherigen Karten Winter, Frühling, Sommer und Herbst |
+| 28 | **nicht verwenden** (ersetzt durch 29 und 30, der Nutzer möchte verschiedene Karten) | Waldkarten für die Monate (Vorlage_Karte.jpg mit hochladen): Februar, März, April, Juni, August, September, November, Dezember. Januar, Mai, Juli und Oktober sind die bisherigen Karten Winter, Frühling, Sommer und Herbst |
+| 29 | Prompt fertig | 12 eigene Monatskarten, Teil 1 (Vorlage_Karte.jpg nur als Stil-Vorbild mit hochladen): Januar Fichtenwald im Schnee, Februar Hangwald mit Schneeresten, März Bachtal mit Bärlauch, April Buchenwald mit Buschwindröschen, Mai Mischwald mit Teich, Juni Waldrand mit Wiese |
+| 30 | Prompt fertig | Monatskarten, Teil 2: Juli Kiefernwald mit Heidelbeeren, August Lichtung mit Beeren, September Moos-Mischwald, November Eichenwald mit Laub, Dezember Moorwald mit Raureif. Oktober bleibt die bisherige Herbstkarte |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

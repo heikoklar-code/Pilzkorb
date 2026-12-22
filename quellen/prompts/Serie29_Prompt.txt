@@ -1,0 +1,17 @@
+Ich lade dir ein Bild hoch: Vorlage_Karte.jpg. Es ist eine Waldkarte aus meinem Naturspiel „Pilzkorb“, von oben gesehen. Nimm sie nur als Vorbild für den Stil und den Aufbau, NICHT für die Landschaft.
+
+Erstelle 6 neue, ganz verschiedene Waldkarten, eine für jeden der unten genannten Monate. Jede Karte zeigt einen anderen Wald mit eigenem Wegverlauf, passend zum Monat. Für alle Bilder gilt:
+- Gleicher Stil wie die Vorlage: fotorealistisch, natürliche Farben, weiches Tageslicht, gerade von oben (Vogelperspektive), Querformat 1536 × 1024 Pixel, ohne Schrift, ohne Rahmen, ohne Nebel, ohne Menschen und ohne Tiere.
+- Oben links steht immer eine kleine Holzhütte mit Schindeldach, ungefähr an derselben Stelle wie in der Vorlage. Von dort führt ein gut sichtbarer, heller Pfad in Schlangenlinien durch das ganze Bild bis zum rechten unteren Bildrand.
+- Jede Karte hat ein Gewässer (Bach oder kleiner Teich), das der Pfad einmal berührt oder über eine kleine Holzbrücke quert.
+- Entlang des Pfades liegen 8 bis 10 gut erkennbare, voneinander getrennte Orte, zum Beispiel: eine alte, große Buche, eine Gruppe Birken, eine Gruppe Fichten, eine Gruppe Kiefern, ein moosiger Felsen, ein Baumstumpf, ein umgestürzter toter Baum, ein Farnfeld, eine helle Lichtung. Sie sollen klar zu sehen sein, damit ich im Spiel Fundstellen darauf setzen kann.
+- Mitteleuropäischer Wald. Die Nadelbäume sind das ganze Jahr grün.
+
+1. karte-01-januar.png: Verschneiter Fichtenwald im Hochwinter. Tiefer Schnee, die Fichten weiß beladen, der Bach teilweise zugefroren mit dunklen offenen Stellen. Wenige kahle Buchen und Birken. Ein großer umgestürzter Baum unter Schnee.
+2. karte-02-februar.png: Buchen-Eichen-Hangwald im Spätwinter. Schnee taut, Schneereste und braune, nasse Stellen. Mehrere moosige Felsen, ein großer toter Baum, ein Bach mit viel Schmelzwasser.
+3. karte-03-maerz.png: Feuchtes Bachtal im Vorfrühling. Laubbäume noch kahl, braunes Vorjahreslaub am Boden. Am Bach große, sattgrüne Teppiche aus Bärlauch. Haselsträucher mit gelben Kätzchen, einige Erlen am Ufer.
+4. karte-04-april.png: Lichter Buchenwald im April. Zartes, helles erstes Grün, viele Bäume noch fast kahl. Weiße Blütenteppiche (Buschwindröschen) am Boden. Am Waldrand weiß blühende Schlehen und Wildkirschen. Ein kleiner Teich.
+5. karte-05-mai.png: Frischer Mischwald im Mai. Leuchtend hellgrünes Laub. Ein großer Teich mit Schilf am Rand. Eine Lichtung voller gelber Löwenzahnblüten, unter den Buchen grüne Teppiche aus Waldmeister.
+6. karte-06-juni.png: Waldrand mit Birkenhain im Juni. Sattes Grün, eine große Waldwiese mit bunten Wiesenblumen, Hecken aus Holunder und Weißdorn am Rand, ein schmaler Bach.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 6 Bilder in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie29_Pilzkorb.zip

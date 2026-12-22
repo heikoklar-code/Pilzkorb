@@ -1,0 +1,16 @@
+Ich lade dir ein Bild hoch: Vorlage_Karte.jpg. Es ist eine Waldkarte aus meinem Naturspiel „Pilzkorb“, von oben gesehen. Nimm sie nur als Vorbild für den Stil und den Aufbau, NICHT für die Landschaft.
+
+Erstelle 5 neue, ganz verschiedene Waldkarten, eine für jeden der unten genannten Monate. Jede Karte zeigt einen anderen Wald mit eigenem Wegverlauf, passend zum Monat. Für alle Bilder gilt:
+- Gleicher Stil wie die Vorlage: fotorealistisch, natürliche Farben, weiches Tageslicht, gerade von oben (Vogelperspektive), Querformat 1536 × 1024 Pixel, ohne Schrift, ohne Rahmen, ohne Nebel, ohne Menschen und ohne Tiere.
+- Oben links steht immer eine kleine Holzhütte mit Schindeldach, ungefähr an derselben Stelle wie in der Vorlage. Von dort führt ein gut sichtbarer, heller Pfad in Schlangenlinien durch das ganze Bild bis zum rechten unteren Bildrand.
+- Jede Karte hat ein Gewässer (Bach oder kleiner Teich), das der Pfad einmal berührt oder über eine kleine Holzbrücke quert.
+- Entlang des Pfades liegen 8 bis 10 gut erkennbare, voneinander getrennte Orte, zum Beispiel: eine alte, große Buche, eine Gruppe Birken, eine Gruppe Fichten, eine Gruppe Kiefern, ein moosiger Felsen, ein Baumstumpf, ein umgestürzter toter Baum, ein Farnfeld, eine helle Lichtung. Sie sollen klar zu sehen sein, damit ich im Spiel Fundstellen darauf setzen kann.
+- Mitteleuropäischer Wald. Die Nadelbäume sind das ganze Jahr grün.
+
+1. karte-07-juli.png: Sonniger Kiefernwald im Juli. Sandiger, hellgelber Pfad, der Boden dicht mit Heidelbeersträuchern bedeckt, einige große Ameisenhaufen aus Nadeln. Ein kleiner Weiher.
+2. karte-08-august.png: Große Waldlichtung im August, wo früher Bäume gefällt wurden. Dichtes Himbeer- und Brombeergestrüpp, Baumstümpfe, junge Birken, rundherum dunkler Sommerwald. Der Bach führt wenig Wasser, viele Steine sind zu sehen.
+3. karte-09-september.png: Feuchter Fichten-Buchen-Mischwald im September. Noch überwiegend grün, einzelne Bäume werden gelb. Viel Moos am Boden und auf Felsen, alte Baumstümpfe, ein Bach mit kleinen Wasserfällen.
+4. karte-11-november.png: Eichen-Hainbuchen-Wald im November. Die meisten Laubbäume kahl, nur Eichen tragen noch braunes Laub. Der Boden dick mit braunem und orangem Laub bedeckt. Eine schlammige Suhle am Bach, viel Totholz.
+5. karte-12-dezember.png: Moorwald im Dezember. Kiefern und Birken auf feuchtem Moorboden, dunkle Wasserlöcher, Raureif und erster dünner Schnee, die Bäume weiß überpudert.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 5 Bilder in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie30_Pilzkorb.zip
