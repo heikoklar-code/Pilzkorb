@@ -42,6 +42,7 @@
 | 31 | Prompt fertig | Stufe 2, Pilze und Kräuter im Detail: Raukopf unten und Gruppe, Semmelstoppelpilz Stacheln, Krause Glucke an Kiefer, Parasol Stiel und jung, Maiglöckchen Blüte und Beeren, Herbstzeitlose Blüte und Kapsel, Giersch Blatt, Schierling Stängel |
 | 32 | Prompt fertig | Stufe 2, Früchte und Tiere im Detail: Tollkirsche Frucht, Holunderblüte, Hagebutte innen, Schlehenblüte, Scheinerdbeere Frucht, Taubnessel Blüte, Spitzwegerich auf Stich, Hirsch-Abwurfstange, Dachsbau, Junghase in Sasse, Kreuzotter Kopf, Feuersalamander-Larve |
 | 33 | Prompt fertig | Stufe 2, Kleintiere, Vögel, Bäume, Bach im Detail: Zecke mit Zeckenkarte, Prozessionsspinner-Nest, Wespe Nahaufnahme, Hornissennest, Marienkäfer-Larve, Eichelhäher-Feder, Schwarzspecht-Höhle, Tannennadeln unten, Lindenblüte, Ahornsamen, Forellen-Laichgrube, **Signalkrebs (neue Art)** |
+| 34 | Prompt fertig | Nacharbeit: kiefer_nadeln (Nadeln zu zweit, groß) und reh_fege (Fegestelle am Stamm, groß). Ersetzen die Bilder aus Serie 26 und 23 |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

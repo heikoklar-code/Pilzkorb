@@ -1,0 +1,6 @@
+Erstelle 2 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Es sind Verbesserungen von zwei früheren Bildern: Die Merkmale waren dort zu klein. Zeige sie diesmal groß und deutlich.
+
+1. kiefer_nadeln.png: Nahaufnahme eines dicht benadelten Zweiges der Waldkiefer: viele lange, leicht gedrehte, blaugrüne Nadeln. Ganz deutlich zu sehen: Die Nadeln wachsen immer zu zweit aus einer kleinen, braunen Scheide am Zweig. Der Zweig füllt das Bild, am Ende eine Knospe.
+2. reh_fege.png: Nahaufnahme des Stammes eines jungen Baumes (etwa so dick wie ein Handgelenk), an dem ein Rehbock sein Gehörn gefegt hat: Die Rinde ist in Kniehöhe auf etwa 30 cm Länge abgeschabt, das helle, feuchte Holz liegt frei, oben und unten hängen Rindenfetzen und Fasern herab. Der Stammabschnitt füllt das Bild, Boden und Krone sind nicht zu sehen.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack beide PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie34_Pilzkorb.zip
