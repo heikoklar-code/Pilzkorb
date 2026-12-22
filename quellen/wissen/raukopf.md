@@ -1,0 +1,95 @@
+# Orangefuchsiger Raukopf (Cortinarius orellanus)
+Kategorie: Pilze · Bild im Spiel: `raukopf` · Giftpilz: Jedes Wissen hier dient dem Schutz.
+
+## Stufe 1 · Neuling · Erkennen und Sicherheit
+1. Der Orangefuchsige Raukopf ist **tödlich giftig**. Sein Gift zerstört die **Nieren**. Er gehört zu den gefährlichsten Giftpilzen Europas.
+   - Frage: Welches Organ zerstört das Gift des Orangefuchsigen Raukopfs?
+   - ✔ die Nieren · ✘ die Haare · ✘ die Zähne
+2. Sein Hut ist **orange bis rostbraun** und eher klein, etwa 3 bis 6 cm breit. Unter dem Hut hat er **echte Lamellen**, die orange bis zimtbraun sind. Am Stiel hat er **keinen Ring**.
+   - Frage: Was hat der Orangefuchsige Raukopf unter dem Hut?
+   - ✔ echte, orangebraune Lamellen · ✘ dicke Leisten wie der Pfifferling · ✘ einen Schwamm aus Röhren
+3. Man soll ihn **nicht kosten**, auch nicht ein kleines Stück. Er riecht leicht nach **Rettich**, aber der Geruch ist kein sicheres Merkmal.
+   - Frage: Darf man einen Raukopf zur Probe kurz auf die Zunge nehmen?
+   - ✔ Nein, nie kosten. · ✘ Ja, er schmeckt bitter und warnt so. · ✘ Ja, wenn man danach Wasser trinkt.
+
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Orangefuchsiger Raukopf“ (Merkmale, Rettichgeruch, „nicht kosten“); DocCheck Flexikon „Cortinarius orellanus“ und „Cortinarius rubellus“ (Orellanin, gefährlichste Giftpilze Europas); selbst.de „Orangefuchsiger Raukopf: giftiger Pilz“ (Hutbreite 3 bis 6 cm).
+
+## Stufe 2 · Lehrling · Wo und wann
+1. Er wächst vom **Sommer bis in den Spätherbst**, meist im **Laubwald**, gern unter **Eichen und Buchen**. Das ist auch die Zeit der Pfifferlinge.
+   - Frage: Wann wächst der Orangefuchsige Raukopf?
+   - ✔ vom Sommer bis in den Spätherbst · ✘ nur im Winter bei Schnee · ✘ nur im März
+2. Er steht manchmal **zwischen Pfifferlingen**. Darum prüft man beim Pfifferlingsammeln **jeden einzelnen Pilz** und rafft nicht alles Orange auf einmal in den Korb.
+   - Frage: Warum prüft man beim Pfifferlingsammeln jeden Pilz einzeln?
+   - ✔ weil der Raukopf manchmal zwischen Pfifferlingen wächst · ✘ weil Pfifferlinge sonst traurig sind · ✘ weil es das Gesetz verlangt
+3. Sein naher Verwandter, der ebenso giftige **Spitzgebuckelte Raukopf**, wächst dagegen im **Nadelwald**, oft unter Fichten und zwischen **Heidelbeeren**. Er hat einen spitzen Buckel auf dem Hut. Beide Arten sind gleich gefährlich.
+   - Frage: Wo wächst der ebenso giftige Spitzgebuckelte Raukopf?
+   - ✔ im Nadelwald, oft zwischen Heidelbeeren · ✘ nur auf Dächern · ✘ nur im Wasser
+
+Quellen: Stadt Wien, Marktamt (Sommer bis Spätherbst, überwiegend Laubwald); selbst.de (wächst oft zwischen Pfifferlingen, Buchen und Eichen); DocCheck Flexikon „Cortinarius rubellus“ (Nadelwald, Fichte, Heidelbeere, spitzer Buckel); Wikipedia „Cortinarius rubellus“.
+
+## Stufe 3 · Geselle · Sicher unterscheiden
+1. Der **Pfifferling** hat keine Lamellen, sondern dicke, gegabelte **Leisten**, die am Stiel herablaufen. Er ist heller, eher dottergelb, und hat keinen spitzen Buckel. Darum gilt beim Pfifferling: **Leisten prüfen, immer.**
+   - Frage: Welches Merkmal schützt dich vor der Verwechslung von Pfifferling und Raukopf?
+   - ✔ Der Pfifferling hat Leisten, der Raukopf echte Lamellen. · ✘ Der Raukopf ist immer größer als ein Teller. · ✘ Der Pfifferling hat einen Ring am Stiel.
+2. Besonders **kleine, junge Rauköpfe** werden mit Pfifferlingen verwechselt. Auch mit dem **Hallimasch** wird er verwechselt. Wer orangebraune Lamellenpilze nicht ganz sicher kennt, lässt sie stehen.
+   - Frage: Welche Rauköpfe werden besonders oft für Pfifferlinge gehalten?
+   - ✔ kleine, junge Pilze · ✘ nur ganz alte, verfaulte Pilze · ✘ nur Pilze mit Ring und Knolle
+3. Der Raukopf gehört zu den **Schleierlingen**, einer riesigen Gruppe mit sehr vielen ähnlichen Arten. Viele sind giftig, einige tödlich. Schon Fachleute tun sich schwer. Für Anfänger gilt: **Schleierlinge nie zum Essen sammeln.**
+   - Frage: Was gilt für Anfänger bei den Schleierlingen?
+   - ✔ nie zum Essen sammeln · ✘ alle mit orangem Hut sind essbar · ✘ sie sind nur roh giftig
+
+Quellen: Planet Wissen „Giftig oder ungiftig?“; Techniker Krankenkasse „Fünf beliebte Speisepilze und ihre Doppelgänger“; selbst.de (Verwechslung mit Hallimasch und Pfifferlingen); onmeda „Pilzvergiftung“ (kleine Exemplare ähneln Pfifferlingen); Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“ (fast alle ungenießbar, viele giftig, einige tödlich); Stadt Wien, Marktamt (Unterscheidung für Laien sehr schwierig).
+
+## Stufe 4 · Wandergeselle · Zusammenhänge
+1. Das Gift heißt **Orellanin**. Es wirkt **sehr spät**: Die ersten Beschwerden kommen erst **nach 2 Tagen bis zu 3 Wochen**. Bis dahin denkt meist niemand mehr an die Pilzmahlzeit.
+   - Frage: Wann zeigen sich die ersten Beschwerden nach einer Raukopf-Mahlzeit?
+   - ✔ erst nach Tagen, manchmal erst nach Wochen · ✘ sofort beim Essen · ✘ nach genau zehn Minuten
+2. Typisch sind **starker Durst**, trockener Mund, Kopfschmerzen, **Schmerzen in der Nierengegend** und immer weniger Urin. Übelkeit und Durchfall fehlen oft. Darum erkennt man die Vergiftung so schwer.
+   - Frage: Welche Beschwerden passen zu einer Raukopf-Vergiftung?
+   - ✔ starker Durst, Schmerzen in der Nierengegend, wenig Urin · ✘ sofort Juckreiz an den Händen · ✘ nur ein Schnupfen
+3. Das Gift ist **hitzefest**. Kochen, Braten und Trocknen machen den Pilz nicht harmlos. Ein **Gegengift gibt es nicht**.
+   - Frage: Wird der Raukopf durch Kochen oder Trocknen ungefährlich?
+   - ✔ Nein, das Gift bleibt erhalten. · ✘ Ja, nach langem Kochen. · ✘ Ja, getrocknet ist er harmlos.
+
+Quellen: Tox Info Suisse, Merkblatt „Orellanus“ (2 bis 17 Tage); Stadt Wien, Marktamt (Tage bis 3 Wochen, Durst, Kopfschmerzen, Nierenschmerzen, Magen-Darm-Beschwerden fehlen meist); DocCheck Flexikon „Orellanus-Syndrom“ (meist 3 bis 14 Tage, hitzestabil, kein Gegengift). ⚠ Die Quellen nennen leicht verschiedene Zeiten. Sicher ist: Es dauert Tage, manchmal Wochen.
+
+## Stufe 5 · Meister · Schutz und Erste Hilfe
+1. Hat jemand in den **letzten drei Wochen** Wildpilze gegessen und bekommt dann starken Durst oder Nierenschmerzen, sagt er dem Arzt **sofort, dass er Pilze gegessen hat**. Nur so denkt der Arzt an eine Pilzvergiftung.
+   - Frage: Was sagst du dem Arzt, wenn du Tage nach einer Pilzmahlzeit Nierenschmerzen bekommst?
+   - ✔ dass ich vor einigen Tagen Wildpilze gegessen habe · ✘ nichts, das ist zu lange her · ✘ nur, dass ich Durst habe
+2. Bei Verdacht ruft man **sofort den Giftnotruf oder die 112** an, auch wenn es einem noch gut geht. Je früher die Nieren überwacht werden, desto besser. Pilzreste und Putzabfälle hebt man auf, damit Fachleute den Pilz bestimmen können.
+   - Frage: Was hebst du nach einer verdächtigen Pilzmahlzeit auf?
+   - ✔ Pilzreste und Putzabfälle für die Bestimmung · ✘ gar nichts, alles sofort wegwerfen · ✘ nur das Rezept
+3. Die Vergiftung ist sehr ernst: Etwa **die Hälfte** derer, deren Nieren ganz versagen, erholt sich nicht und braucht **dauerhaft Blutwäsche** (Dialyse) oder eine neue Niere. Darum gilt für alle orangebraunen Lamellenpilze: **im Zweifel stehen lassen.**
+   - Frage: Was kann nach einer schweren Raukopf-Vergiftung bleiben?
+   - ✔ ein dauerhafter Nierenschaden mit Blutwäsche · ✘ nichts, es heilt immer von allein · ✘ nur ein leichter Husten
+
+Quellen: Stadt Wien, Marktamt; Giftinformationszentren der Länder; BfR „Pilze: Verwechslungen können tödlich enden“ (Pilzreste aufheben); Deutsche Medizinische Wochenschrift 2007; 132(37): 1880–1882 (Fallbericht, Hälfte der dialysepflichtigen Patienten erholt sich nicht); Tox Info Suisse (Prognose, Nierentransplantation). ⚠ Die Angabe „etwa die Hälfte“ stammt aus kleinen Fallzahlen und ist nur ein ungefährer Wert.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Eine alte Annahme sagt: **„Wenn nach ein paar Stunden nichts passiert ist, war der Pilz harmlos.“** Beim Raukopf ist das ein **gefährlicher Irrtum**. Er wirkt erst nach Tagen.
+   - Frage: Nach einer Pilzmahlzeit geht es dir am Abend noch gut. Ist der Pilz damit sicher harmlos gewesen?
+   - ✔ Nein, manche Gifte wirken erst nach Tagen. · ✘ Ja, Gift wirkt immer sofort. · ✘ Ja, wenn man gut geschlafen hat.
+2. Auch **Milch trinken** oder **Erbrechen auslösen** hilft hier nicht und kann schaden. Wenn die Beschwerden kommen, ist das Gift längst in den Nieren. Richtig ist nur ärztliche Hilfe.
+   - Frage: Hilft Milch bei einer Raukopf-Vergiftung?
+   - ✔ Nein, nur ärztliche Hilfe hilft. · ✘ Ja, Milch schützt die Nieren. · ✘ Ja, zusammen mit Salzwasser.
+3. Man glaubt oft, **getrocknete Pilze** seien entgiftet. Das stimmt nicht: Das Raukopf-Gift bleibt auch im getrockneten Pilz. Getrocknete Pilzmischungen unbekannter Herkunft sind darum riskant.
+   - Frage: Ist ein getrockneter Raukopf ungefährlich?
+   - ✔ Nein, das Gift bleibt beim Trocknen erhalten. · ✘ Ja, Trocknen zerstört das Gift. · ✘ Ja, wenn er ein Jahr gelagert wurde.
+
+Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; DocCheck Flexikon „Orellanus-Syndrom“ (hitzestabil, späte Beschwerden).
+
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Auch der Raukopf ist ein **Partner der Waldbäume**. Giftpilze lässt man stehen und zertritt sie nicht. Sie gehören zum gesunden Wald.
+   - Frage: Was machst du mit einem Raukopf im Wald?
+   - ✔ stehen lassen, er gehört zum Wald · ✘ zertreten, damit niemand ihn isst · ✘ mitnehmen und in den Kompost werfen
+2. Wer Pfifferlinge sammelt, gibt eine Regel weiter: **„Leisten ja, Lamellen nein.“** Diese eine Regel schützt vor dem Raukopf, dem Falschen Pfifferling und dem Ölbaumpilz.
+   - Frage: Welche Regel gibst du Pfifferling-Neulingen weiter?
+   - ✔ Leisten ja, Lamellen nein · ✘ Orange ist immer essbar · ✘ Je kleiner, desto sicherer
+3. Unsichere Funde zeigt man einem **Pilzsachverständigen**, bevor man sie isst. Handy-Apps und Fotos reichen nicht, denn viele Schleierlinge sehen sich zum Verwechseln ähnlich.
+   - Frage: Wer prüft deine Pilze sicher, bevor du sie isst?
+   - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App · ✘ jemand im Internet-Forum
+
+Quellen: Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“ (Mykorrhiza-Partner); NABU „Tipps fürs Sammeln“; gartenjournal.net „Pfifferlinge giftig“ (Ölbaumpilz); DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“.
+
+(Alle Stufen geprüft am 22.12.2026.)
