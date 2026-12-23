@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Spiel: Orte und Gebäude. Alles soll freundlich und lebensnah aussehen, wie auf einem alten Bauernhof, keine Markennamen.
+
+1. ort_kueche.png: Kleine gemütliche Bauernküche als rundes Modell
+2. ort_kraeuterstube.png: Kleine Kräuterstube mit hängenden Sträußen als rundes Modell
+3. ort_werkstatt.png: Kleine Holzwerkstatt als rundes Modell
+4. ort_garten.png: Kleiner Bauerngarten mit Zaun als rundes Modell
+5. ort_stall.png: Kleiner Stall als rundes Modell
+6. ort_scheune.png: Holzscheune als Modell
+7. ort_backhaus.png: Gemauertes Backhäuschen
+8. ort_bienenhaus.png: Offenes Bienenhaus
+9. ort_muehle.png: Kleine Wassermühle
+10. ort_markt.png: Marktstand mit Stoffdach und Körben
+11. ort_schuppen.png: Holzschuppen mit Werkzeug
+12. ort_angelsteg.png: Kleiner Holzsteg am Wasser
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie138_Pilzkorb.zip

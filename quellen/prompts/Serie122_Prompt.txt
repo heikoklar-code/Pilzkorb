@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Garten: Obstbaum und Beerensträucher. Alles soll wie in einem alten Bauerngarten aussehen, keine Markennamen, keine Personen, keine Hände.
+
+1. apfelbluete.png: Apfelzweig mit Blüten
+2. birne_zweig.png: Zweig mit zwei Birnen
+3. kirsche_zweig.png: Zweig mit Süßkirschen
+4. pflaume_zweig.png: Zweig mit Pflaumen
+5. quitte_zweig.png: Zweig mit gelber Quitte
+6. stachelbeere_garten.png: Zweig mit Gartenstachelbeeren
+7. johannisbeere_rot.png: Rote Johannisbeerrispen am Zweig
+8. rhabarber.png: Rhabarberstauden mit roten Stielen
+9. erdbeere_beet.png: Gartenerdbeerpflanze mit Stroh
+10. veredelung.png: Zweig mit frischer Veredelungsstelle und Bast
+11. baumsaege_schnitt.png: Ast mit sauberem Schnitt neben Baumsäge
+12. leimring.png: Baumstamm mit Leimring
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie122_Pilzkorb.zip

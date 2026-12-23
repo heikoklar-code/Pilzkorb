@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Zutaten vom Markt, Teil 2. Alles soll handgemacht und appetitlich aussehen, wie in alten Bauernhäusern, keine Markennamen, keine Etiketten, keine Personen, keine Hände.
+
+1. z_eier.png: Drei braune Eier in Schälchen
+2. z_brot.png: Laib Bauernbrot mit zwei Scheiben
+3. z_broetchen.png: Zwei Brötchen
+4. z_reis.png: Schale mit Reis
+5. z_haferflocken.png: Schale mit Haferflocken
+6. z_rosinen.png: Schale mit Rosinen
+7. z_zimt.png: Zimtstangen und Zimtpulver
+8. z_essig.png: Flasche mit Essig
+9. z_senf.png: Tontopf mit Senf
+10. z_pfeffer.png: Pfefferkörner und Mühle
+11. z_muskat.png: Muskatnüsse und kleine Reibe
+12. z_vanille.png: Vanilleschoten
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie145_Pilzkorb.zip

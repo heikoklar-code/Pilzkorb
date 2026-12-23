@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Haus und Vorrat: Feuer im Haus. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. kachelofen.png: Grüner Kachelofen mit Ofenbank
+2. kuechenherd_feuer.png: Holzherd mit offener Feuertür
+3. ofenrohr_klappe.png: Ofenrohr mit Drehklappe
+4. schuereisen.png: Schürhaken, Kohlenschaufel und Besen
+5. aschekasten.png: Blechkasten mit grauer Asche
+6. aschelauge.png: Holzbottich mit Ascheauszug und Tuch
+7. zuendhoelzer.png: Schachtel Zündhölzer ohne Aufdruck
+8. zunderschwamm_funke.png: Stück Zunder mit glimmendem Funken
+9. feuerbohrer.png: Feuerbohrer mit Bogen und Brett
+10. petroleumlampe.png: Alte Petroleumlampe
+11. bienenwachskerze_ziehen.png: Dochte mit gezogenen Kerzen am Stab
+12. loeschdecke_alt.png: Grobe Wolldecke und Wassereimer
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie128_Pilzkorb.zip

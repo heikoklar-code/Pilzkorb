@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Garten: Gartengeräte. Alles soll wie in einem alten Bauerngarten aussehen, keine Markennamen, keine Personen, keine Hände.
+
+1. spaten.png: Spaten mit Holzstiel
+2. grabegabel.png: Grabegabel mit vier Zinken
+3. hacke_garten.png: Gartenhacke
+4. pflanzholz.png: Spitzes hölzernes Pflanzholz
+5. pflanzschnur.png: Zwei Holzpflöcke mit aufgewickelter Schnur
+6. schubkarre_holz.png: Alte Holzschubkarre
+7. sieb_erde.png: Großes Erdsieb mit Holzrahmen
+8. gartenschere_alt.png: Alte Gartenschere
+9. sense.png: Sense mit hölzernem Stiel
+10. sichel.png: Handsichel
+11. regentonne.png: Regentonne aus Holz mit Wasser
+12. tontoepfe.png: Gestapelte Tontöpfe
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie119_Pilzkorb.zip

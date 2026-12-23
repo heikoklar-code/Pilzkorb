@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Spiel: Figuren und Begleiter. Alles soll freundlich und lebensnah aussehen, wie auf einem alten Bauernhof, keine Markennamen. Die Personen sind frei erfunden und ähneln keinem echten Menschen.
+
+1. oma_sitzend.png: Freundliche alte Frau mit Kopftuch und Schürze sitzt mit Buch, erfundene Figur
+2. oma_kocht.png: Freundliche alte Frau mit Kopftuch rührt im Topf, erfundene Figur
+3. oma_kraeuter.png: Freundliche alte Frau mit Kopftuch hält Kräuterstrauß, erfundene Figur
+4. opa_holz.png: Freundlicher alter Mann mit Mütze und Weste trägt Holzscheite, erfundene Figur
+5. opa_imker.png: Freundlicher alter Mann mit Imkerhut und Pfeife, erfundene Figur
+6. opa_schnitzt.png: Freundlicher alter Mann mit Mütze schnitzt, erfundene Figur
+7. mueller.png: Freundlicher Müller mit mehliger Schürze, erfundene Figur
+8. haendlerin.png: Freundliche Marktfrau mit Korb, erfundene Figur
+9. schmied.png: Freundlicher Schmied mit Lederschürze, erfundene Figur
+10. fischer.png: Freundlicher alter Angler mit Hut, erfundene Figur
+11. schaeferin.png: Freundliche Schäferin mit Stab, erfundene Figur
+12. hofkatze_schlaf.png: Schlafende Katze auf Kissen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie149_Pilzkorb.zip

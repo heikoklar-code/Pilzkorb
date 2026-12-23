@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Garten: Gemüse, Teil 2. Alles soll wie in einem alten Bauerngarten aussehen, keine Markennamen, keine Personen, keine Hände.
+
+1. zwiebel_beet.png: Zwiebelpflanzen mit Knollen halb in der Erde
+2. lauch.png: Zwei Lauchstangen mit Wurzeln
+3. weisskohl.png: Fester Weißkohlkopf mit Außenblättern
+4. rotkohl.png: Rotkohlkopf
+5. wirsing.png: Krauser Wirsingkopf
+6. kohlrabi.png: Kohlrabi mit Blättern
+7. radieschen.png: Bund Radieschen
+8. gurke_ranke.png: Gurkenranke mit Frucht und Blüte
+9. tomate_strauch.png: Tomatenrispe mit roten und grünen Früchten
+10. salatkopf.png: Kopfsalat mit Wurzel
+11. feldsalat.png: Feldsalat-Rosetten
+12. topinambur.png: Topinamburknollen mit Stängel
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie120_Pilzkorb.zip

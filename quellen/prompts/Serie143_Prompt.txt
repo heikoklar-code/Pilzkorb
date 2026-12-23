@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Handgriffe im Garten. Alles soll wie in einem alten Bauerngarten aussehen, keine Markennamen, keine Personen, keine Hände.
+
+1. g_umgraben.png: Spaten in halb umgegrabener Erde
+2. g_saen_rille.png: Saatrille mit Samen in Erde
+3. g_pikieren.png: Sämling mit Pikierholz und kleinem Topf
+4. g_anhaeufeln.png: Kartoffelpflanze mit angehäufelter Erde
+5. g_mulchen.png: Beetstück mit Strohmulch um eine Pflanze
+6. g_giessen.png: Gießkanne gießt an den Fuß einer Pflanze
+7. g_ausgeizen.png: Tomatentrieb mit Seitentrieb in der Blattachsel
+8. g_binden.png: Pflanze mit Bast an Stab gebunden
+9. g_kompost_schichten.png: Holzkompost mit sichtbaren Schichten
+10. g_samen_ernten.png: Trockene Schoten und Samen auf Tuch
+11. g_baumschnitt.png: Junger Baum mit frisch gesetzten Schnitten
+12. g_einschlagen.png: Gemüse in Sandkiste eingeschlagen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie143_Pilzkorb.zip

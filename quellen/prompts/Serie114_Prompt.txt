@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Handwerk: Körbe und Flechten. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. weidenruten.png: Bündel geschälter Weidenruten
+2. weidenruten_braun.png: Bündel ungeschälter Weidenruten
+3. korbboden.png: Begonnener geflochtener Korbboden mit abstehenden Stäben
+4. korb_halb.png: Halb fertiger Weidenkorb
+5. henkelkorb.png: Fertiger Henkelkorb aus Weide
+6. rueckenkorb.png: Hoher geflochtener Rückenkorb mit Gurten
+7. brotkorb.png: Flacher Brotkorb aus Stroh
+8. bienenkorb_stroh.png: Alter Bienenkorb aus Strohwülsten
+9. flechtmatte.png: Matte aus Binsen
+10. binsenbuendel.png: Bündel grüne Binsen
+11. bastknaeuel.png: Knäuel Naturbast
+12. flechtzaun.png: Kurzes Stück geflochtener Weidenzaun
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie114_Pilzkorb.zip

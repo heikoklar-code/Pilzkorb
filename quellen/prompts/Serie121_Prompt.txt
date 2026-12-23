@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Garten: Kräuter und Würzpflanzen. Alles soll wie in einem alten Bauerngarten aussehen, keine Markennamen, keine Personen, keine Hände.
+
+1. petersilie.png: Petersilienbusch
+2. schnittlauch.png: Schnittlauch mit lila Blüten
+3. dill.png: Dill mit Doldenblüte
+4. majoran.png: Majoranzweige
+5. bohnenkraut.png: Bohnenkrautzweig
+6. kerbel.png: Kerbelblätter
+7. estragon.png: Estragonzweig
+8. koriander.png: Koriander mit Blüten und Samen
+9. kuemmel_pflanze.png: Kümmelpflanze mit Dolde
+10. anis_pflanze.png: Anispflanze mit Dolde
+11. fenchel_pflanze.png: Fenchel mit gelber Dolde
+12. senf_pflanze.png: Senfpflanze mit gelben Blüten und Schoten
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie121_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Erzählungen der Oma: alte Sachen. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. fotoalbum.png: Altes Fotoalbum mit leeren vergilbten Seiten
+2. brief_alt.png: Bündel alte Briefe mit Schnur, ohne Schrift
+3. tintenfass.png: Tintenfass mit Feder
+4. taschenuhr.png: Alte Taschenuhr
+5. brille_alt.png: Runde alte Brille auf Buch
+6. holzspielzeug.png: Holzpferd auf Rädern
+7. stoffpuppe.png: Alte Stoffpuppe
+8. murmeln.png: Säckchen mit Murmeln
+9. kreisel.png: Holzkreisel mit Peitsche
+10. schaukelstuhl.png: Alter Schaukelstuhl mit Decke
+11. koffer_alt.png: Alter Pappkoffer mit Riemen
+12. radio_alt.png: Altes Holzradio
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie140_Pilzkorb.zip

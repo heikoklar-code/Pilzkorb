@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Spiel: Schilder und Zeichen. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. sym_haltbar.png: Verschlossenes Glas mit Tuchdeckel als rundes Holzschild
+2. sym_feuer.png: Flamme als rundes Holzschild
+3. sym_wasser.png: Wassertropfen als rundes Holzschild
+4. sym_garten.png: Keimling als rundes Holzschild
+5. sym_hof.png: Hahnenkopf als rundes Holzschild
+6. sym_holz.png: Baumscheibe als rundes Holzschild
+7. sym_wolle.png: Wollknäuel als rundes Holzschild
+8. sym_biene.png: Biene als rundes Holzschild
+9. sym_warnung.png: Rotes Ausrufezeichen als rundes Holzschild
+10. sym_richtig.png: Grüner Haken als rundes Holzschild
+11. sym_gesperrt.png: Altes Vorhängeschloss aus Eisen
+12. sym_neu.png: Goldener Stern als rundes Holzschild
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie150_Pilzkorb.zip

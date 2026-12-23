@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Wetter, Himmel und Bauernregeln. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. wolke_haufen.png: Weiße Haufenwolke
+2. wolke_feder.png: Federwolken
+3. wolke_regen.png: Dunkle Regenwolke mit Regen
+4. blitz.png: Blitz aus dunkler Wolke
+5. regenbogen.png: Regenbogen mit kleinen Wolken
+6. nebelschwade.png: Nebelschwade
+7. eiszapfen.png: Eiszapfen an einem Ast
+8. hagelkoerner.png: Häufchen Hagelkörner
+9. mond_phasen.png: Vier Mondphasen nebeneinander
+10. sonnenuhr.png: Sonnenuhr aus Stein
+11. wetterhahn.png: Wetterhahn aus Metall
+12. regenmesser_alt.png: Glas als Regenmesser an einem Pfahl
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie142_Pilzkorb.zip

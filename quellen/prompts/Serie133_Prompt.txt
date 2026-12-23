@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Regionale Gerichte. Alles soll handgemacht und appetitlich aussehen, wie in alten Bauernhäusern, keine Markennamen, keine Etiketten, keine Personen, keine Hände.
+
+1. kaesespaetzle.png: Pfanne mit Käsespätzle und Röstzwiebeln
+2. maultaschen_bruehe.png: Teller Maultaschen in Brühe
+3. gruene_sosse.png: Schale grüne Kräutersoße mit Eiern und Kartoffeln
+4. labskaus.png: Teller Labskaus mit Spiegelei
+5. pichelsteiner.png: Topf Gemüseeintopf mit Fleisch
+6. himmel_erde.png: Kartoffelbrei mit Apfelstücken und Röstzwiebeln
+7. reiberdatschi_apfel.png: Kartoffelpuffer mit Apfelmus
+8. schupfnudeln.png: Pfanne mit Schupfnudeln und Sauerkraut
+9. flammkuchen.png: Flammkuchen mit Zwiebeln und Speck
+10. zwiebelkuchen.png: Stück Zwiebelkuchen
+11. leberknoedel.png: Suppe mit Leberknödel
+12. rote_bete_salat.png: Schale Rote-Bete-Salat
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie133_Pilzkorb.zip

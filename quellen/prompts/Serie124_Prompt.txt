@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Hof: Hühner, Enten und Gänse. Alles soll freundlich und lebensnah aussehen, wie auf einem alten Bauernhof, keine Markennamen.
+
+1. huhn_braun.png: Braunes Huhn
+2. hahn.png: Bunter Hahn
+3. kueken.png: Drei gelbe Küken
+4. glucke_henne.png: Henne mit Küken unter den Flügeln
+5. ente_haus.png: Weiße Hausente
+6. gans_haus.png: Graue Hausgans
+7. legenest.png: Strohnest mit braunen Eiern
+8. huehnerstall.png: Kleiner hölzerner Hühnerstall mit Leiter
+9. koernerfutter.png: Schale mit Getreidekörnern
+10. traenke_huhn.png: Tontränke mit Wasser
+11. eierkorb.png: Korb mit Eiern und Stroh
+12. feder_huhn.png: Drei Hühnerfedern
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie124_Pilzkorb.zip

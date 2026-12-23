@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Erste Hilfe unterwegs. Alles soll handgemacht und appetitlich aussehen, wie in alten Bauernhäusern, keine Markennamen, keine Etiketten, keine Personen, keine Hände.
+
+1. leinenverband.png: Gerollte Leinenbinden
+2. dreiecktuch.png: Gefaltetes Dreiecktuch
+3. pflaster_dose.png: Alte Blechdose mit Pflasterstreifen
+4. pinzette_splitter.png: Pinzette und Nadel auf Tuch
+5. zeckenkarte_zange.png: Zeckenzange und Zeckenkarte
+6. kaltes_tuch.png: Nasses gefaltetes Tuch in Schale mit Wasser
+7. breitwegerich_blatt.png: Breites Wegerichblatt, leicht gequetscht
+8. spitzwegerich_saft.png: Gequetschte Wegerichblätter mit Saft im Mörser
+9. rettungsdecke.png: Gefaltete Rettungsdecke
+10. trinkflasche_wasser.png: Wasserflasche und Becher
+11. notfallzettel.png: Leerer Notizzettel mit Bleistift in Blechdose
+12. taschenlampe_alt.png: Alte Taschenlampe
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie137_Pilzkorb.zip

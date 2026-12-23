@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Handwerk: Holz machen und trocknen. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. keil_spalten.png: Holzstamm mit eingeschlagenen Spaltkeilen
+2. saegebock.png: Sägebock mit aufgelegtem Ast
+3. rueckezange.png: Eiserne Packzange an einem kurzen Stamm
+4. holzkorb.png: Geflochtener Korb voll Brennholz
+5. anzuendholz.png: Bündel dünnes Anzündholz mit Schnur
+6. reisigbuendel.png: Gebundenes Reisigbündel
+7. scheitholz_trocken.png: Trockene Holzscheite mit Rissen an der Stirnseite
+8. scheitholz_nass.png: Frisch gespaltene helle feuchte Holzscheite
+9. holzmiete_rund.png: Runde kunstvoll gestapelte Holzmiete
+10. rindenstueck.png: Große Stücke abgelöster Baumrinde
+11. saegespaene.png: Häufchen Sägespäne und Hobelspäne
+12. holzfeuchte_klopf.png: Zwei Holzscheite über Kreuz
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie112_Pilzkorb.zip

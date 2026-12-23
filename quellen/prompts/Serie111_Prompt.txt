@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Handwerk: Werkzeug für Holz. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. axt_faellen.png: Langstielige Fällaxt, an einen Holzblock gelehnt
+2. beil.png: Kleines Handbeil mit Holzstiel
+3. zugsaege.png: Lange Zweimann-Zugsäge mit zwei Griffen
+4. ziehmesser.png: Ziehmesser mit zwei Holzgriffen
+5. hobel.png: Alter Holzhobel mit Späne
+6. stechbeitel.png: Drei Stechbeitel nebeneinander
+7. holzhammer.png: Runder Holzklüpfel
+8. handbohrer.png: Alter Handbohrer mit Kurbel
+9. raspel.png: Holzraspel und Feile
+10. winkel_holz.png: Hölzerner Anschlagwinkel mit Zollstock
+11. schraubzwinge.png: Alte Schraubzwinge aus Holz und Eisen
+12. schleifstein.png: Runder Schleifstein im Wassertrog mit Kurbel
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie111_Pilzkorb.zip

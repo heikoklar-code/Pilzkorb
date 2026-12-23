@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Tierspuren auf dem Hof und ungebetene Gäste. Alles soll freundlich und lebensnah aussehen, wie auf einem alten Bauernhof, keine Markennamen.
+
+1. hausmaus.png: Hausmaus
+2. wanderratte.png: Wanderratte
+3. siebenschlaefer_haus.png: Siebenschläfer auf einem Holzbalken
+4. kornkaefer.png: Getreidekörner mit Kornkäfern, groß
+5. mehlmotte.png: Mehlmotte auf Mehl, groß
+6. kleidermotte.png: Kleidermotte auf Wollstoff, groß
+7. stubenfliege.png: Stubenfliege, groß
+8. mausefalle_lebend.png: Lebendfalle aus Draht für Mäuse
+9. marder_kratzer.png: Holzbalken mit Kratzspuren
+10. mehlsieb_kaefer.png: Sieb mit Mehl
+11. holzwurm_loecher.png: Altes Holz mit Bohrlöchern und Mehl
+12. schwalbe_stall.png: Rauchschwalbe am Lehmnest unter Balken
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie148_Pilzkorb.zip

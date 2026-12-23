@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Vorspeisen und Salate. Alles soll handgemacht und appetitlich aussehen, wie in alten Bauernhäusern, keine Markennamen, keine Etiketten, keine Personen, keine Hände.
+
+1. gurkensalat.png: Schale Gurkensalat mit Dill
+2. krautsalat.png: Schale Krautsalat mit Kümmel
+3. kartoffelsalat.png: Schale Kartoffelsalat mit Schnittlauch
+4. eier_gefuellt.png: Gefüllte Eier mit Kräutern
+5. brotzeitbrett.png: Holzbrett mit Brot, Käse und Radieschen
+6. pilzsalat.png: Schale Salat mit gebratenen Pilzen
+7. linsensalat.png: Schale Linsensalat
+8. bohnensalat.png: Schale Bohnensalat
+9. obatzda.png: Schale Käseaufstrich mit Zwiebelringen
+10. schmalzbrot.png: Schmalzbrot mit Schnittlauch
+11. kraeutersuppe_klar.png: Klare Brühe mit Kräutern in Tasse
+12. forellenaufstrich.png: Schale Fischaufstrich mit Brot
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie134_Pilzkorb.zip

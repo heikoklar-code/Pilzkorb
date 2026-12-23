@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Handwerk: Imkerei mit Opa. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. beute_offen.png: Geöffneter Bienenkasten mit Rähmchen
+2. raehmchen_brut.png: Wabenrähmchen mit verdeckelter Brut
+3. raehmchen_honig.png: Wabenrähmchen mit verdeckeltem Honig
+4. mittelwand.png: Wachsplatte mit Sechseckmuster im Holzrahmen
+5. entdeckelungsgabel.png: Entdeckelungsgabel mit Wachs
+6. abkehrbesen.png: Weicher Imkerbesen
+7. schwarmkiste.png: Holzkiste zum Schwarmfangen
+8. bienenkoenigin.png: Bienenkönigin zwischen Arbeiterinnen auf Wabe, groß dargestellt
+9. drohne.png: Einzelne Drohne von oben
+10. weiselzelle.png: Wabe mit hängender Weiselzelle
+11. flugloch.png: Flugloch eines Bienenkastens mit Bienen
+12. imkerhandschuhe.png: Lange Imkerhandschuhe aus Leder
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie118_Pilzkorb.zip

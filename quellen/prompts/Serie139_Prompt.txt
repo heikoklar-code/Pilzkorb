@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Spiel: Abzeichen und Bücher. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. buch_handwerk.png: Altes Buch mit Ledereinband und eingeprägtem Hammer, ohne Schrift
+2. buch_garten.png: Altes Buch mit eingeprägtem Blatt, ohne Schrift
+3. buch_hof.png: Altes Buch mit eingeprägtem Hahn, ohne Schrift
+4. abz_handwerk_1.png: Rundes Holzabzeichen mit geschnitztem Beil
+5. abz_handwerk_2.png: Rundes Holzabzeichen mit geschnitzter Säge
+6. abz_handwerk_3.png: Rundes Holzabzeichen mit Korb
+7. abz_handwerk_4.png: Rundes Abzeichen aus Eisen mit Hufeisen
+8. abz_handwerk_5.png: Rundes Bronzeabzeichen mit Spinnrad
+9. abz_handwerk_6.png: Rundes Silberabzeichen mit Biene
+10. abz_handwerk_7.png: Rundes Goldabzeichen mit Hammer und Baum
+11. abz_gruender.png: Rundes festliches Abzeichen mit Tannenzweig und Stern
+12. truhe_wissen.png: Offene alte Holztruhe mit Büchern und Kräutern
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie139_Pilzkorb.zip

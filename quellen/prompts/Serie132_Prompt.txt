@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Angeln und Fischen wie früher. Alles soll alt, handgemacht und benutzt aussehen, wie auf einem Bauernhof vor hundert Jahren, keine Markennamen, keine Personen, keine Hände.
+
+1. angelrute_hasel.png: Angelrute aus Haselholz mit Schnur
+2. haken_alt.png: Verschiedene Angelhaken auf Holzbrettchen
+3. schwimmer_kork.png: Schwimmer aus Kork und Federkiel
+4. blei_senker.png: Kleine Senkbleie
+5. kescher.png: Kescher mit Holzstiel
+6. reuse.png: Geflochtene Fischreuse
+7. netz_flicken.png: Fischernetz mit Netznadel
+8. fischmesser.png: Schuppmesser auf Holzbrett
+9. maassband_fisch.png: Holzmaßleiste neben Fischumriss aus Holz
+10. eimer_fisch.png: Eimer mit Wasser für den Fang
+11. rutenhalter.png: Astgabel als Rutenhalter
+12. angelkasten.png: Offener Holzkasten mit Angelzeug
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie132_Pilzkorb.zip
