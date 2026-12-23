@@ -2,12 +2,13 @@
 """Spieldatei fürs Claude-Artefakt: Dort sind höchstens 512 Dateien erlaubt.
 Die Bilder der genannten Serien werden deshalb direkt in die Seite gepackt.
 Aufruf (im Hauptordner): python3 quellen/artefakt_test.py ZIEL.html 36 37 39 40"""
-import base64, json, re, sys
+import base64, json, os, re, sys
 ziel, serien = sys.argv[1], sys.argv[2:]
 inl = {}
 for n in serien:
     txt = open(f'quellen/prompts/Serie{n}_Prompt.txt', encoding='utf-8').read()
     for name in dict.fromkeys(re.findall(r'([a-z0-9_]+)\.png', txt)):
+        if not os.path.exists(f'img/motive/{name}.webp'): continue
         daten = open(f'img/motive/{name}.webp', 'rb').read()
         inl[name] = 'data:image/webp;base64,' + base64.b64encode(daten).decode()
 s = open('index.html', encoding='utf-8').read()
