@@ -21,7 +21,7 @@
 - Abendsegler und andere Nachttiere gehören zur Nachtwanderung (Laterne).
 - Das Häuschen heißt „Haus im Wald“ (früher Pilzberatung). Dort wohnt Oma: Im Spiel immer „deine Oma“ (und „dein Opa“) sagen, nie nur „Oma“ (Ausnahme: Geschichte von Jonas und seiner Oma). Sie prüft die Funde, stellt die Quizfragen und erzählt Geschichten.
 - Reiter im Haus: Korb, Lernen, Quiz, Küche, Vorrat, Markt, Tiere, Erzählen. Ein roter Punkt zeigt, wo gerade etwas zu tun ist.
-- Deine Oma spricht dich nur mit der gewählten Anrede an (mein Junge, mein Mädel oder Name), nie mit einem Titel. Titel wie Geselle oder Meisterin sind nur Abzeichen im Fundbuch.
+- Deine Oma spricht dich nur mit der gewählten Anrede an (mein Junge, mein Mädel oder Name), nie mit einem Titel. Nach einer bestandenen Stufe sagt sie: „Herzlichen Glückwunsch, Lena! Du hast die Stufe 5 bestanden. Du erhältst den Titel: Meister der Naturkunde. Hier ist dein Abzeichen.“
 - Das Verwechslungsquiz findet bei Oma im Reiter Quiz statt.
 - Wissens-Fakten (`quellen/wissen/`): Bei jedem Fakt fragen „Welche Relevanz und welchen Nutzen hat das für den Spieler?“. Nur Nützliches (tun können, Gefahr vermeiden, Irrtümer erkennen, Natur schützen). Jeden Fakt vor dem Einbau im Internet nachprüfen und Quellen nennen.
 - Sammel-Grundsatz immer wieder erwähnen (nicht bei jeder Art als Fakt): nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
