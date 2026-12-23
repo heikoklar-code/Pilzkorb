@@ -73,11 +73,11 @@ Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Reste entfernen, k
 2. Kinder bauten früher gern **Blasrohre und Pfeifen** aus hohlen Stängeln. Bei Doldenblütlern ist das **gefährlich**: Ein hohler Stängel kann vom Schierling stammen. Darum keine hohlen Stängel von weiß blühenden Doldenblütlern an den Mund nehmen.
    - Frage: Darf man aus jedem hohlen Stängel ein Blasrohr machen?
    - ✔ Nein, er könnte vom Schierling stammen. · ✘ Ja, alle hohlen Stängel sind ungefährlich. · ✘ Ja, wenn man nur kurz pustet.
-3. Früher wurde Schierling als **Heilmittel** benutzt, bis ins 19. Jahrhundert. Heute nutzt man ihn nicht mehr, denn er ist viel zu giftig. Schierling ist **nie** ein Hausmittel.
-   - Frage: Darf man Schierling als Hausmittel verwenden?
-   - ✔ Nein, nie, er ist zu gefährlich. · ✘ Ja, in kleinen Mengen gegen Husten. · ✘ Ja, getrocknet ist er harmlos.
+3. Ein alter Brauch ist, **Kümmel** oder **Anis** selbst auf der Wiese zu sammeln. Prüfen: Das ist nur sicher, wenn man die Pflanze an **allen Merkmalen** kennt. Der Schierling ist auch ein Doldenblütler mit kleinen Früchten, und gerade die **unreifen Früchte** sind besonders giftig. Samen von Doldenblütlern holt man darum aus dem **eigenen Garten** oder aus dem **Handel**. Wofür man ihn früher als Arznei nutzte und warum das heute niemand mehr tut, erfährst du in der Heilkunde.
+   - Frage: Woher nimmst du Kümmel- oder Anissamen am sichersten?
+   - ✔ aus dem eigenen Garten oder aus dem Handel · ✘ von irgendeiner weißen Dolde am Wegrand · ✘ von Pflanzen, die nach Mäusen riechen
 
-Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates, Verwendung in der Medizin bis ins 19. Jahrhundert); echo24 „Tödliche Verwechslungsgefahr beim Kräuter-Sammeln“ (hohle Stängel als Blasrohr).
+Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates); echo24 „Tödliche Verwechslungsgefahr beim Kräuter-Sammeln“ (hohle Stängel als Blasrohr); AGES (Österreichische Agentur für Gesundheit und Ernährungssicherheit) „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel, Kümmel und Anis); vorhandene Stufe 2 (unreife Früchte besonders giftig).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wer Wildkräuter sammelt, lernt die **giftigen Doldenblütler zuerst**. Ein Bestimmungsbuch und eine **Kräuterwanderung mit Fachleuten** sind sicherer als jede Handy-App.

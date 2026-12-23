@@ -70,14 +70,14 @@ Quellen: BfR „Giftpflanzen im Garten: Europäische Eibe“ (Pflanzenreste aus 
 1. Alte Meinung: **„Was das Reh frisst, ist auch für mein Vieh gut.“** Prüfen: Bei der Eibe ist das ein **tödlicher Irrtum**. Rehe und Hirsche vertragen das Gift, **Pferde, Rinder und Schafe** aber nicht.
    - Frage: Rehe fressen Eiben ohne Schaden. Was folgt daraus für Pferde?
    - ✔ Nichts, für Pferde bleibt die Eibe tödlich giftig. · ✘ Dann dürfen Pferde sie auch fressen. · ✘ Pferde vertragen sie sogar besser als Rehe.
-2. Aus Stoffen der Eibe wird heute ein wichtiges **Krebsmedikament** hergestellt. Prüfen: Das macht Eibe **nicht** zum Hausmittel. Ein selbst gemachter **Tee aus Eibennadeln** ist **lebensgefährlich**. Das Medikament wird in Fabriken gereinigt und nur vom Arzt gegeben.
-   - Frage: Ist Tee aus Eibennadeln ein Hausmittel gegen Krankheiten?
-   - ✔ Nein, er ist lebensgefährlich. · ✘ Ja, er heilt Krebs. · ✘ Ja, in kleinen Mengen gegen Husten.
+2. Eibenholz ist hart, zäh und lässt sich schön schnitzen und drechseln. Aber auch das **Holz ist giftig**: Beim Sägen, Schleifen und Drechseln trägt man eine **Staubmaske** und saugt den Staub ab. ⚠ Aus Eibe macht man darum keine **Kochlöffel, Brettchen oder Becher**. Wofür man die Eibe früher und heute als Arznei nutzt, erfährst du in der Heilkunde.
+   - Frage: Was beachtest du, wenn du Eibenholz bearbeitest?
+   - ✔ Staubmaske tragen und keine Küchengeräte daraus machen · ✘ nichts, nur die Nadeln sind giftig · ✘ das Holz in Milch einlegen, dann ist es harmlos
 3. Ein alter Gärtner-Handgriff: Die Eibe verträgt **sehr starken Rückschnitt** und treibt sogar aus **altem Holz** und aus dem Stumpf wieder aus. Darum eignet sie sich so gut für **Hecken**. Beim Schneiden trägt man **Handschuhe** und räumt jeden Zweig weg.
    - Frage: Was kann die Eibe nach starkem Rückschnitt?
    - ✔ aus altem Holz wieder austreiben · ✘ gar nichts, sie stirbt sofort · ✘ nur noch Zapfen bilden
 
-Quellen: LWF Bayern „Ursachen des Rückganges der Eibenvorkommen“ (Rehwild verbeißt ungefährdet, Pferde tödlich gefährdet); Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich; Paclitaxel aus Baccatin III der Nadeln halbsynthetisch, in der Chemotherapie; Ausschlagfähigkeit aus Stöcken und Wurzeln); BfR „Giftpflanzen im Garten: Europäische Eibe“.
+Quellen: LWF Bayern „Ursachen des Rückganges der Eibenvorkommen“ (Rehwild verbeißt ungefährdet, Pferde tödlich gefährdet); Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich; Ausschlagfähigkeit aus Stöcken und Wurzeln); BfR „Giftpflanzen im Garten: Europäische Eibe“; hausjournal.net „Eigenschaften von Eibenholz“ (Holz giftig, keine Gegenstände mit Lebensmittelkontakt, Schutzkleidung und Maske; gut zu sägen, schnitzen und drechseln); bau.de Forum Bio „Ungesundes Holz“ (Staub giftiger Hölzer wie Eibe nicht einatmen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Wild wachsende Eiben** sind nach der **Bundesartenschutzverordnung besonders geschützt**. Man darf sie nicht ausgraben, beschädigen oder Zweige abschneiden. ⚠ In der Roten Liste Deutschlands von 2018 steht die Eibe auf der **Vorwarnliste**, in einigen Bundesländern gilt sie noch als **gefährdet**.

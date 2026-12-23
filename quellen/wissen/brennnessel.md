@@ -57,7 +57,7 @@ Quellen: NABU „Die Brennnessel im Porträt“; NABU Tagfalter-Porträts; Land 
 1. Die Brennhaare macht man unschädlich, indem man die Blätter **kurz blanchiert**, mit dem **Nudelholz** walzt oder **fein mixt**. Dann kann man sie wie Spinat, in Suppe oder Smoothie essen.
    - Frage: Wie macht man die Brennhaare unschädlich?
    - ✔ kurz blanchieren, mit dem Nudelholz walzen oder mixen · ✘ in den Kühlschrank legen · ✘ in kaltes Wasser tauchen
-2. Für den Vorrat **trocknet** man die Blätter luftig im Schatten für Tee, oder man friert sie **blanchiert** portionsweise ein.
+2. Für den Vorrat **trocknet** man die Blätter luftig im Schatten für Tee, oder man friert sie **blanchiert** portionsweise ein. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wie macht man Brennnesseln für den Winter haltbar?
    - ✔ im Schatten trocknen oder blanchiert einfrieren · ✘ in der prallen Sonne liegen lassen, bis sie braun sind · ✘ in einer Plastiktüte im Keller lagern
 3. **Brennnesseljauche** ist ein kostenloser Dünger: etwa 1 kg Brennnesseln ohne Blüten und Samen auf 10 Liter Wasser, 1 bis 2 Wochen gären lassen, bis sie nicht mehr schäumt. Zum Gießen **1 zu 10** mit Wasser verdünnen, für Jungpflanzen 1 zu 20. Unverdünnt schadet sie den Pflanzen.
@@ -73,11 +73,11 @@ Quellen: Gesundheitsportal Österreich; Ökotest „Brennnesseln essen“; NABU 
 2. Die **Samen** der weiblichen Pflanzen sind ein altes Nahrungsmittel. Man erntet sie von **September bis Oktober** mit Handschuhen und isst sie frisch oder in der Pfanne geröstet, zum Beispiel über Salat.
    - Frage: Wann erntet man Brennnesselsamen?
    - ✔ im September und Oktober · ✘ im Februar · ✘ im April
-3. Früher trank man Brennnesseltee zum **Entwässern**. Heute gilt er nur als mildes Mittel zum **Durchspülen der Harnwege**. Bei Wassereinlagerungen durch Herz- oder Nierenschwäche darf man ihn **nicht** nehmen, sondern geht zum Arzt.
-   - Frage: Hilft Brennnesseltee bei Wassereinlagerungen durch eine schwache Herzfunktion?
-   - ✔ Nein, dann muss man zum Arzt. · ✘ Ja, das ist die beste Behandlung. · ✘ Ja, je mehr, desto besser.
+3. Ein alter Gärtnerrat gegen **Blattläuse** ist der **Kaltwasserauszug**: frische Brennnesseln in kaltes Wasser legen, etwa **24 Stunden** ziehen lassen, ohne dass es gärt, absieben und **unverdünnt** sprühen. Prüfen: ⚠ Er wirkt vor allem **vorbeugend** und bei leichtem Befall. Gegen eine starke Plage ist er kein Wundermittel.
+   - Frage: Wie lange lässt man einen Brennnessel-Kaltwasserauszug ziehen?
+   - ✔ etwa 24 Stunden, ohne dass er gärt · ✘ drei Wochen, bis er stark schäumt · ✘ nur eine Minute in kochendem Wasser
 
-Quellen: Universität Augsburg, J. Soentgen „Die Brennnessel“ (Fasern); Pfadfinder-Materialsammlung „Nur die Brennnessel“; Utopia „Brennnesselsamen“; Apotheken Umschau „Brennnesseltee: Was kann das Getränk?“ (nach Europäischer Arzneimittel-Agentur).
+Quellen: Universität Augsburg, J. Soentgen „Die Brennnessel“ (Fasern); Pfadfinder-Materialsammlung „Nur die Brennnessel“; Utopia „Brennnesselsamen“; NABU „Auszüge, Jauchen und Aufgüsse: Pflanzenstärkungsmittel selbst herstellen“ (Kaltwasserauszug 24 Stunden bis 3 Tage, gesiebt, unverdünnt oder 1:1 zur Schädlingsabwehr; Tees und Brühen wirken vorbeugend); NABU „Saft- und Krafträuber: Fünf Tipps gegen Blattläuse“ (Brennnessel als Jauche oder Sud).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Vor dem Ernten die Blätter **ansehen**: Raupen-Gespinste und Pflanzen mit Raupen bleiben stehen. Man erntet nur einen Teil der Triebspitzen eines Bestandes.

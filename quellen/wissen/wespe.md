@@ -67,9 +67,9 @@ Quellen: NABU „Wespen und Hornissen“ (Jagd auf Fliegen, Mücken, Blattläuse
 Quellen: ADAC „Insektengift-Allergie“ (Anzeichen, Notfallset, 112); Apotheken Umschau „Allergischer Schock: Was tun?“; Umweltbundesamt „Wespen und Hornissen“ (Speisen abdecken, Reste wegräumen); NABU über Ökotest (Teller mit überreifen Weintrauben, keine Wespenfallen); NABU (Fliegengitter).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein altes Hausmittel ist eine aufgeschnittene **Zwiebel** auf dem Stich. Sie kühlt etwas, eine sichere Wirkung ist aber **nicht belegt**. Besser ist schlichtes **Kühlen**. Bei Atemnot oder starker Schwellung hilft keine Zwiebel: dann **112**.
-   - Frage: Was hilft bei einem normalen Wespenstich sicher?
-   - ✔ die Stelle kühlen · ✘ Butter auftragen · ✘ den Stich aussaugen
+1. Ein alter Spruch lautet: **„Sieben Hornissenstiche töten ein Pferd, drei einen Menschen.“** Prüfen: Das ist ein **Irrtum**. Das Gift der Hornisse ist **nicht gefährlicher** als das von Biene oder Wespe, der Stich tut nur mehr weh. Gefährlich sind eine **Allergie** und Stiche in Mund oder Hals. Hornissen sind **besonders geschützt** und dürfen nicht getötet werden. Welche alten Hausmittel man nach einem Stich nutzte, erfährst du in der Heilkunde.
+   - Frage: Stimmt der Spruch von den sieben Hornissenstichen?
+   - ✔ Nein, Hornissengift ist nicht gefährlicher als Wespengift. · ✘ Ja, schon drei Stiche töten jeden Menschen. · ✘ Ja, aber nur im Spätsommer.
 2. Früher stellte man **Wespenfallen** mit Zuckerwasser oder Bier auf. Der NABU rät davon ab: Darin sterben die Tiere **qualvoll**, auch **harmlose Insekten** werden gefangen, und gegen das Volk im Nest nützt es kaum.
    - Frage: Warum soll man keine Wespenfallen mit Zuckerwasser aufstellen?
    - ✔ Tiere sterben qualvoll, und es nützt kaum. · ✘ Weil Wespen Zuckerwasser nicht mögen. · ✘ Weil die Fallen zu viele Wespen anlocken, die man dann zählen muss.
@@ -77,7 +77,7 @@ Quellen: ADAC „Insektengift-Allergie“ (Anzeichen, Notfallset, 112); Apotheke
    - Frage: Eine Wespe krabbelt auf deinem Arm. Was ist am klügsten?
    - ✔ ruhig bleiben und sie weiterkrabbeln lassen · ✘ sie schnell mit der Hand zerdrücken · ✘ wild mit dem Arm schütteln
 
-Quellen: dm „Wespen vertreiben“ und Ökotest „Wespenstich: Wann hilft Wärme und wann Kälte“ (Zwiebel als Hausmittel, Kühlen); NABU über Ökotest „Wespen vertreiben: Hausmittel, die wirklich helfen“ (keine tödlichen Wespenfallen, qualvoller Tod); Volksstimme „Wie Sie Wespen abhalten: Anpusten und Schlagen bringt nichts“.
+Quellen: NABU „Europäische Hornissen im menschlichen Siedlungsbereich“ (Stich für gesunde Menschen keine besondere Gefahr); Freistaat Sachsen, Broschüre „Die Hornisse“ (Horrorgeschichten widerlegt, führen zur Verfolgung der geschützten Art); Landratsamt Esslingen, Merkblatt „Die Hornisse“ (Gift nicht gefährlicher als Bienen- oder Wespengift); Bundesartenschutzverordnung, Anlage 1 (Hornisse besonders geschützt); NABU über Ökotest „Wespen vertreiben: Hausmittel, die wirklich helfen“ (keine tödlichen Wespenfallen, qualvoller Tod); Volksstimme „Wie Sie Wespen abhalten: Anpusten und Schlagen bringt nichts“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wespen sind nach dem **Bundesnaturschutzgesetz** geschützt. Man darf sie **nicht ohne vernünftigen Grund** töten oder ihr Nest zerstören. Liegt ein Nest gefährlich, etwa bei Allergikern oder Kindern, hilft die **Naturschutzbehörde** oder ein Fachmann. ⚠ Die Bußgelder sind je nach Bundesland verschieden.
@@ -92,4 +92,4 @@ Quellen: dm „Wespen vertreiben“ und Ökotest „Wespenstich: Wann hilft Wär
 
 Quellen: Bundesnaturschutzgesetz § 39 (kein Töten ohne vernünftigen Grund); NABU über Stuttgarter Zeitung und ADAC „Wespennest entfernen“ (leere Nester ab Oktober, Bußgelder je nach Land); Ärzte Zeitung „Hohe Erfolgsquote bei Hyposensibilisierung“ (bei Wespengift Risiko einer Allgemeinreaktion auf 0 bis 5 Prozent gesenkt, mindestens drei Jahre).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)

@@ -67,17 +67,17 @@ Quellen: Loki Schmidt Stiftung, Pressemitteilung „Blume des Jahres 2022“ (Sc
 Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durchfall, Kopfschmerz, Schwindel, starke Miosis); BfR-Giftgarten „Schwarze Tollkirsche“ (weite Pupillen); Stadt Graz „Pflanzenfolder 2025“ (Reste aus dem Mund, Pflanzenmaterial aufbewahren, Menge feststellen); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); gesund.bund.de „Erste Hilfe bei Vergiftungen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In alten Kräuterbüchern steht die Einbeere als Teil eines **„Pestpulvers“**. Prüfen wir das: Gegen die Pest half es nicht. Die Pest ist eine Krankheit durch **Bakterien**, die man heute mit Antibiotika behandelt. Altes Wissen muss man also prüfen: Eine **Giftpflanze** wird nicht durch ein altes Rezept zur Medizin.
-   - Frage: Was gilt für das alte Pestpulver mit Einbeer-Samen?
-   - ✔ Es half nicht, eine Giftpflanze wird durch ein altes Rezept nicht zur Medizin. · ✘ Es schützt heute noch sicher vor jeder Krankheit. · ✘ Man soll es Kindern vorbeugend geben.
-2. Früher legte man Blätter auf **Wunden** und Geschwüre und nutzte die Pflanze gegen **Läuse**. Schon die alten Kräuterbücher warnten aber davor, sie **einzunehmen**. Heute nutzt man sie gar nicht mehr. Eine Wunde reinigt man mit sauberem Wasser und deckt sie mit einem **Pflaster oder Verband** ab.
-   - Frage: Womit versorgst du heute eine kleine Wunde im Wald?
-   - ✔ mit sauberem Wasser und einem Pflaster · ✘ mit zerdrückten Einbeer-Blättern · ✘ mit Erde, damit sie schneller zuheilt
-3. Alte Namen wie **„Teufelsbeere“, „Wolfsbeere“** oder „Fuchsauge“ zeigen, dass die Menschen früher genau wussten: Diese Beere ist **gefährlich**. Solche Namen in alten Büchern sind ein **Warnzeichen**. Wer eine Pflanze unter so einem Namen findet, isst sie nicht.
+1. Ein alter Glaube sagt: **„Was giftig ist, schmeckt bitter.“** Dann würde man es sofort merken und ausspucken. Prüfen: Das ist ein **gefährlicher Irrtum**. Die giftige Tollkirsche schmeckt sogar **süßlich**. Ob eine Beere giftig ist, erkennt man nicht am Geschmack, sondern nur am **sicheren Bestimmen**.
+   - Frage: Kann man am Geschmack erkennen, ob eine Beere giftig ist?
+   - ✔ Nein, manche Giftbeeren schmecken sogar süßlich. · ✘ Ja, giftige Beeren schmecken immer bitter. · ✘ Ja, giftige Beeren schmecken immer sauer.
+2. Früher ernteten viele Sammler Heidelbeeren schnell mit einem **Beerenkamm**. Prüfen: Dabei reißt man **Blätter und unreife Beeren** mit ab und beschädigt die Sträucher. Wer **mit der Hand** pflückt, sieht jede Beere einzeln und lässt eine Einbeere, die zwischen den Heidelbeeren wächst, sicher stehen.
+   - Frage: Warum pflückt man Heidelbeeren lieber mit der Hand als mit dem Beerenkamm?
+   - ✔ Man sieht jede Beere, und der Strauch bleibt heil. · ✘ Mit der Hand bekommt man mehr unreife Beeren. · ✘ Der Kamm ist nur für Einbeeren erlaubt.
+3. Alte Namen wie **„Teufelsbeere“, „Wolfsbeere“** oder „Fuchsauge“ zeigen, dass die Menschen früher genau wussten: Diese Beere ist **gefährlich**. Solche Namen in alten Büchern sind ein **Warnzeichen**. Wer eine Pflanze unter so einem Namen findet, isst sie nicht. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Was zeigt ein alter Name wie „Teufelsbeere“?
    - ✔ eine Warnung, dass die Beere gefährlich ist · ✘ dass die Beere besonders süß ist · ✘ dass die Beere nur nachts wächst
 
-Quellen: Wikipedia „Vierblättrige Einbeere“ (Antidotum Saxonica bzw. Pulvis Saxonicus mit 26 Einbeer-Samen gegen Pest; äußerlich als Wundmittel und gegen Läuse und Nissen; Bock und Fuchs warnten vor innerlicher Anwendung; Trivialnamen Teufelsbeere, Wolfsbeere, Fuchsauge); Robert Koch-Institut „Pest“ (bakterielle Erkrankung, Antibiotika); Deutsches Rotes Kreuz „Erste Hilfe bei Wunden“.
+Quellen: Wikipedia „Vierblättrige Einbeere“ (Trivialnamen Teufelsbeere, Wolfsbeere, Fuchsauge); BfR-Giftgarten „Schwarze Tollkirsche“ (süßliche Beeren, die Kirschen ähneln); BfR „Giftpflanzen: Wie kann man sich schützen“ (nur sammeln, wenn die eigene Pflanzenkenntnis sicher reicht); Utopia „Heidelbeeren pflücken: Diese Tipps solltest du beachten“ (Beerenkamm beschädigt Sträucher, unreife Beeren müssen aussortiert werden); gartenjournal.net „Heidelbeeren sammeln“ (Kamm reißt unreife Beeren und Blätter ab, besser mit der Hand).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im Wald lässt man die Einbeere **stehen** und gräbt sie **nicht aus**. Sie wächst langsam und braucht alte Wälder. Wildpflanzen darf man ohne vernünftigen Grund ohnehin **nicht ausgraben**. Wichtiger als Ausreißen ist, dass **jeder sie erkennt**.

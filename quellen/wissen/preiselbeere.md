@@ -70,14 +70,14 @@ Quellen: Wikipedia „Preiselbeere“ (Name Riffelbeere von der Ernte mit Kämme
 1. Schon im alten **isländischen Gesetzbuch** aus dem 12. Jahrhundert stand: Auf fremdem Grund darf man nur so viele Preiselbeeren ernten, **wie man an Ort und Stelle essen kann**. Die Idee lebt bis heute weiter: Bei uns sind **kleine Mengen für den eigenen Bedarf** erlaubt, für mehr braucht man eine Genehmigung.
    - Frage: Wie viele Wildbeeren darf man bei uns ohne Genehmigung sammeln?
    - ✔ kleine Mengen für den eigenen Bedarf · ✘ so viele, wie in einen Lastwagen passen · ✘ gar keine, jedes Pflücken ist verboten
-2. Früher trank man **Tee aus Preiselbeer-Blättern** bei Blasenleiden, als Ersatz für Bärentrauben-Blätter. Prüfen wir das: Eine Wirkung ist **nicht belegt**, und solche Blätter enthalten **Arbutin**, das man nicht lange einnehmen soll. Eine **Blasenentzündung**, vor allem mit Fieber, Blut im Urin oder Rückenschmerz, gehört **zum Arzt**.
-   - Frage: Was gilt für Preiselbeer-Blättertee bei Blasenentzündung?
-   - ✔ Die Wirkung ist nicht belegt, bei Beschwerden geht man zum Arzt. · ✘ Er heilt jede Entzündung sicher. · ✘ Man soll ihn monatelang jeden Tag trinken.
-3. Preiselbeeren waren früher wichtige **Wintervorräte**, weil sie dank ihrer eigenen Säure gut halten. Man kochte sie ein oder lagerte sie kühl. So hatte man im Winter **Vitamin C** auf dem Tisch. Den Namen „Kronsbeere“ hört man im Nordwesten bis heute.
+2. Ein alter Handgriff ganz **ohne Zucker**: Preiselbeeren lassen sich **trocknen** und halten so **bis ins nächste Jahr**. Sie müssen dafür **ganz trocken** sein und kommen in ein dicht schließendes Gefäß. Feuchte Beeren schimmeln.
+   - Frage: Wie machte man Preiselbeeren auch ohne Zucker lange haltbar?
+   - ✔ Man trocknete sie. · ✘ Man legte sie in Salzwasser in die Sonne. · ✘ Man ließ sie im Korb in der warmen Stube liegen.
+3. Preiselbeeren waren früher wichtige **Wintervorräte**, weil sie dank ihrer eigenen Säure gut halten. Man kochte sie ein oder lagerte sie kühl. So hatte man im Winter **Vitamin C** auf dem Tisch. Den Namen „Kronsbeere“ hört man im Nordwesten bis heute. Wofür man ihre Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Warum waren Preiselbeeren früher ein guter Wintervorrat?
    - ✔ Sie halten dank eigener Säure lange und liefern Vitamin C. · ✘ Sie wachsen nur im Winter. · ✘ Sie werden durch Lagern süß wie Zucker.
 
-Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; Blätter als Ersatzdroge für Bärentraubenblätter, Volksmedizin; Vitamin C, konservierende Säuren; Kronsbeere); Bundesnaturschutzgesetz § 39 Absatz 3 und 4; Wikipedia „Echte Bärentraube“ (Arbutin; Fertigarzneimittel nur nach ärztlichem Ausschluss ernster Ursachen, nach EMA-Monographie); Wikipedia „Arbutin“; Apotheken Umschau „Blasenentzündung“ (wann zum Arzt).
+Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohne Zuckerzusatz bis ins Folgejahr haltbar; Vitamin C, konservierende Säuren; Kronsbeere); Bundesnaturschutzgesetz § 39 Absatz 3 und 4.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. In **Naturschutzgebieten und Nationalparks** ist das Pflücken oft **verboten** und man bleibt auf den Wegen. ⚠ Die Regeln stehen in der Verordnung jedes Gebiets und sind verschieden. Vor allem **Moore** betritt man nicht, weil sie sehr empfindlich sind und Jahrhunderte zum Wachsen brauchen.

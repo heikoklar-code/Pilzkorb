@@ -67,17 +67,17 @@ Quellen: wissen.de (Stickstoffzeiger, Kahlschläge); NABU „Himbeeren sind bei 
 Quellen: Utopia „Himbeeren lagern“; Ökotest „Himbeeren lagern“; AOK „Himbeeren“; gartenjournal.net „Himbeeren einfrieren“; BfR „Tiefkühlbeeren vor dem Verzehr besser gut durchkochen“; apotheken.de „Warnung vor Tiefkühlbeeren“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Himbeerblättertee** gilt seit Langem als Mittel zur Geburtsvorbereitung. Gute Studien zeigen aber **keine sichere Wirkung**, und es ist nicht belegt, dass er in der Schwangerschaft sicher ist. Schwangere fragen vorher ihre Hebamme oder Ärztin.
-   - Frage: Was gilt heute für Himbeerblättertee in der Schwangerschaft?
-   - ✔ Die Wirkung ist nicht belegt, vorher Hebamme oder Ärztin fragen. · ✘ Er macht jede Geburt sicher leicht. · ✘ Man soll ihn ab der ersten Woche literweise trinken.
-2. Ein alter Handgriff beim Marmeladekochen ist die **Gelierprobe**: Einen Klecks heiße Marmelade auf einen kalten Teller geben. Wird er nach kurzer Zeit fest, ist die Marmelade fertig.
+1. Ein alter Küchen-Handgriff gegen **Kerne**: Die Beeren kurz weich kochen und dann portionsweise mit einem Löffel durch ein **feines Sieb streichen**. Das heißt **passieren**. Die Kerne bleiben im Sieb, das **Himbeermark** läuft durch. Daraus macht man Gelee, Soße oder kernlose Marmelade.
+   - Frage: Wie bekommst du die Kerne aus Himbeeren für ein Gelee?
+   - ✔ weich kochen und durch ein feines Sieb streichen · ✘ jede Beere einzeln mit dem Messer aufschneiden · ✘ die Beeren roh einfrieren, dann fallen die Kerne ab
+2. Ein alter Handgriff beim Marmeladekochen ist die **Gelierprobe**: Einen Klecks heiße Marmelade auf einen kalten Teller geben. Wird er nach kurzer Zeit fest, ist die Marmelade fertig. Wofür man Himbeerblätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Wie prüft man, ob Marmelade fest wird?
    - ✔ einen Klecks auf einen kalten Teller geben · ✘ den Topf schütteln · ✘ sie eine Woche stehen lassen
 3. Viele haben Angst vor dem **Fuchsbandwurm** an Waldbeeren. Das Risiko ist **sehr gering**, und je höher die Beeren wachsen, desto kleiner. Gründlich waschen hilft. Wer ganz sicher sein will, kocht die Beeren.
    - Frage: Wie groß ist das Fuchsbandwurm-Risiko bei Himbeeren?
    - ✔ sehr gering, gründlich waschen hilft · ✘ sehr hoch, man darf nie Waldbeeren essen · ✘ es gibt ihn nur an Himbeeren
 
-Quellen: AOK „Himbeerblättertee vor der Geburt“; Apotheken Umschau „Kann Himbeerblättertee die Entbindung erleichtern?“; Utopia „Gelierprobe: So funktioniert sie“; Ökotest „Wie gefährlich ist der Fuchsbandwurm wirklich?“; Stuttgarter Zeitung „Ist Naschen vom Strauch so schlimm?“.
+Quellen: gartenjournal.net „Himbeeren passieren“ (weich kochen, feines Sieb, Kerne bleiben zurück); REWE Küchenlexikon „Passieren“; Utopia „Gelierprobe: So funktioniert sie“; Ökotest „Wie gefährlich ist der Fuchsbandwurm wirklich?“; Stuttgarter Zeitung „Ist Naschen vom Strauch so schlimm?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bei **Sommerhimbeeren im Garten** schneidet man nach der Ernte die abgetragenen Ruten **direkt am Boden** ab. Die jungen, einjährigen Ruten bleiben stehen, denn sie tragen im nächsten Jahr.

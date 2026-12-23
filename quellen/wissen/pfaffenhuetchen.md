@@ -67,17 +67,17 @@ Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (Drosseln und Rotkehlchen 
 Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (Bauchschmerzen, Übelkeit, Erbrechen, Durchfall, Herz, Kreislaufkollaps, Benommenheit, Leber, Niere); NABU „Das Pfaffenhütchen im Porträt“ (Kreislaufstörungen, Fieber, Koliken); gesund.bund.de „Erste Hilfe bei Vergiftungen“ (Rettungsdienst bei Bewusstlosigkeit, Atemnot, Kreislaufproblemen; sonst Giftnotruf); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (keine Milch, kein Salzwasser); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pflanzenreste aufbewahren).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher machte man aus den Samen ein **Pulver gegen Läuse** und Ungeziefer, und man kochte die Pflanze gegen Krätzmilben ab. Das ist **heute gefährlich und überholt**: Das Gift ist auch für Menschen gefährlich, und gegen Läuse gibt es geprüfte Mittel aus der Apotheke.
-   - Frage: Was gilt heute für das alte Läusepulver aus Pfaffenhütchen-Samen?
-   - ✔ gefährlich und überholt, es gibt geprüfte Mittel aus der Apotheke · ✘ das beste Mittel für Kinder · ✘ Man soll es in Tee trinken.
-2. Das Holz ist **hart, zäh und fein**. Früher drechselte man daraus **Spindeln** zum Spinnen, daher der Name **Spindelstrauch**, dazu Stricknadeln und Orgelpfeifen. Aus den Zweigen brannte man feine **Zeichenkohle**. Wer mit dem Holz arbeitet, wäscht sich danach die Hände und lässt Kinder nicht daran lutschen.
+1. Schon vor über 100 Jahren wussten Bauern: Am Pfaffenhütchen **überwintern die Eier der Schwarzen Bohnenlaus**. Im Frühling fliegen die Läuse auf **Bohnen**, Rüben und Kartoffeln. Ausreißen muss man den Strauch deshalb nicht: **Marienkäfer** und andere Nützlinge fressen die Läuse.
+   - Frage: Welche Laus überwintert als Ei am Pfaffenhütchen?
+   - ✔ die Schwarze Bohnenlaus · ✘ die Kopflaus · ✘ die Reblaus
+2. Das Holz ist **hart, zäh und fein**. Früher drechselte man daraus **Spindeln** zum Spinnen, daher der Name **Spindelstrauch**, dazu Stricknadeln und Orgelpfeifen. Aus den Zweigen brannte man feine **Zeichenkohle**. Wer mit dem Holz arbeitet, wäscht sich danach die Hände und lässt Kinder nicht daran lutschen. Wofür man es früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Wofür nutzte man das harte Holz des Pfaffenhütchens früher?
    - ✔ für Spindeln, Stricknadeln und Zeichenkohle · ✘ als Brennholz für Brot · ✘ als Viehfutter
-3. In alten Kräuterbüchern steht das Pfaffenhütchen als Mittel gegen **Wassersucht** und Blasenleiden. Heute nimmt man es **wegen seiner Giftigkeit nicht mehr**. Altes Wissen muss man also prüfen: Nicht jedes alte Hausmittel ist harmlos. Der Name kommt übrigens vom Birett, einer Kappe katholischer Priester, der die Kapsel ähnelt.
-   - Frage: Warum nutzt man das Pfaffenhütchen heute nicht mehr als Hausmittel?
-   - ✔ weil es zu giftig ist · ✘ weil es zu teuer ist · ✘ weil es zu gut schmeckt
+3. Manche glauben: **„Was Vögel fressen, kann auch der Mensch essen.“** Das ist ein **gefährlicher Irrtum**. Vögel fressen viele Früchte, die für uns **giftig** sind, zum Beispiel Pfaffenhütchen, Schneeball oder Wilder Wein. Ob etwas essbar ist, zeigt nur die **sichere Bestimmung**. Der Name kommt übrigens vom Birett, einer Kappe katholischer Priester, der die Kapsel ähnelt.
+   - Frage: Vögel fressen die Früchte eines Strauchs. Was sagt dir das?
+   - ✔ nichts darüber, ob sie für Menschen essbar sind · ✘ dass die Früchte sicher essbar sind · ✘ dass man sie nur kurz kochen muss
 
-Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (Abkochungen und Samenöl gegen Ungeziefer und Krätzemilben, heute kaum mehr eingesetzt; Holz für Handspindeln, Drechslerei, Zeichenkohle; Hildegard von Bingen und Destillierbücher: Wassersucht, Niere und Blase; Name nach dem Birett); NABU „Das Pfaffenhütchen im Porträt“ (Holz für Orgelpfeifen, Stricknadeln, Spindeln, Zeichenkohle; Samen als Insektenpulver); Robert Koch-Institut, Ratgeber „Kopflausbefall“ (geprüfte Mittel aus der Apotheke).
+Quellen: NABU „Aus dem Leben unserer Blattläuse“ (Bohnenlaus überwintert an Pfaffenhütchen und Schneeball, befällt im Frühjahr Bohnen, Kartoffeln und Rüben); Entomologie heute 28 (2016) (Pfaffenhütchen wichtigster Winterwirt, Nachweise schon 1911); Wikipedia „Gewöhnlicher Spindelstrauch“ (Holz für Handspindeln, Drechslerei, Zeichenkohle; Name nach dem Birett); NABU „Das Pfaffenhütchen im Porträt“ (Holz für Orgelpfeifen, Stricknadeln, Spindeln, Zeichenkohle); gartenjournal.net „Schneeball Früchte“ und „Wilder Wein Früchte“ (für Menschen giftig, Vögel fressen sie).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im Wald und in Hecken lässt man das Pfaffenhütchen **stehen**. Es gehört zur heimischen Natur, Insekten besuchen die Blüten, und Vögel leben im Winter von den Samen. Wichtiger als Ausreißen ist, dass **jeder es erkennt**.

@@ -67,17 +67,17 @@ Quellen: BfR-Giftgarten „Maiglöckchen“ (Übelkeit, Erbrechen, Herzrhythmuss
 Quellen: BfR-Giftgarten „Maiglöckchen“ (Erste Hilfe); Informationszentrale gegen Vergiftungen (kein Erbrechen auslösen, über gartenjournal.net); Apotheken Umschau „Vorsicht: Giftige Pflanzen aus dem Garten“ (Fragen beim Giftnotruf, Foto).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher war das Maiglöckchen ein **Herzmittel**. Doch schon wenig zu viel vergiftet, weil die richtige und die giftige Menge **dicht beieinander** liegen. Fachleute raten dringend davon ab, sich selbst damit zu behandeln.
-   - Frage: Darf man Maiglöckchen als Hausmittel fürs Herz nehmen?
-   - ✔ Nein, schon wenig zu viel vergiftet. · ✘ Ja, ein Tee am Abend ist gesund. · ✘ Ja, die Beeren stärken das Herz.
+1. Wer Maiglöckchen im Garten hat, merkt bald: Sie **wandern**. Sie breiten sich mit **Wurzeln unter der Erde** aus, und Vögel tragen die Samen weiter. Zum Eindämmen sticht man die Wurzeln mit dem Spaten ab und schneidet **verblühte Stängel ab, bevor die roten Beeren reifen**. Das schützt auch Kinder.
+   - Frage: Wie verhinderst du, dass im Garten rote Maiglöckchen-Beeren reifen?
+   - ✔ die verblühten Stängel abschneiden, bevor die Beeren reifen · ✘ die Blüten mit Zuckerwasser gießen · ✘ gar nicht, die Beeren reifen nur im Wald
 2. „Was gut duftet, ist harmlos“ ist ein **Irrtum**. Das Maiglöckchen duftet herrlich und ist trotzdem stark giftig. Ein Duft sagt nichts darüber, ob man etwas essen kann.
    - Frage: Sagt ein guter Duft, dass eine Pflanze essbar ist?
    - ✔ Nein, auch das duftende Maiglöckchen ist giftig. · ✘ Ja, Giftpflanzen stinken immer. · ✘ Ja, wenn sie süß riecht.
-3. Der Pflanzensaft kann die **Haut und die Augen reizen**. Wer Maiglöckchen pflückt oder im Garten teilt, wäscht danach die **Hände** und reibt sich nicht die Augen.
+3. Der Pflanzensaft kann die **Haut und die Augen reizen**. Wer Maiglöckchen pflückt oder im Garten teilt, wäscht danach die **Hände** und reibt sich nicht die Augen. Wofür man das Maiglöckchen früher als Arznei nutzte, erfährst du in der Heilkunde.
    - Frage: Was tust du, nachdem du Maiglöckchen angefasst hast?
    - ✔ die Hände waschen · ✘ die Finger ablecken · ✘ nichts, der Saft ist harmlos
 
-Quellen: aponet.de und apotheken.de „Maiglöckchen“ (früheres Herzmittel, geringe therapeutische Breite, keine Selbstbehandlung); DocCheck Flexikon „Convallaria majalis“ (Hautreizungen); Utopia „Sind Maiglöckchen giftig?“.
+Quellen: gartenjournal.net „Maiglöckchen beseitigen“ (Ausbreitung über Rhizome, Vögel verbreiten Samen, Blütenstände vor der Beerenreife abschneiden); naturadb.de „Convallaria majalis“; DocCheck Flexikon „Convallaria majalis“ (Hautreizungen); Utopia „Sind Maiglöckchen giftig?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ein kleiner **Handstrauß** für den eigenen Bedarf ist erlaubt. Die Pflanzen **ausgraben** ist im Wald verboten. ⚠ In Deutschland ist das Maiglöckchen nicht besonders geschützt, in manchen Gegenden anderer Länder aber schon. In Naturschutzgebieten ist Pflücken meist ganz verboten.

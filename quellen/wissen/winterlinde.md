@@ -54,17 +54,17 @@ Quellen: Universität Göttingen „Winterlinde: Morphologie der Knospen, Blätt
 Quellen: Wald und Holz NRW, Vortrag Dr. Leder „Winterlinde“ („Gewinnerin“ im Klimawandel); topagrar „Ist die Winterlinde eine Alternative zur Esche?“ (lange Trockenheit, bis zu zwei Monate Überschwemmung); Staatsbetrieb Sachsenforst „Die Winterlinde“ (Hoffnungsträger); waldwissen.net „Baumartenwahl bei zunehmender Sommertrockenheit“ (Grenzen auf trockenen Standorten); LWF Wissen 78 „Linden als Bienenweide“ (wichtige Trachtpflanzen für Honigbienen und viele weitere Arten); Universität Göttingen „Winterlinde: Defizite und neue Ziele“; LWF Bayern (Linden treiben sehr gut aus dem Stock aus); waldwissen.net „Historische Waldnutzungsformen“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Lindenblüten** pflückt man an einem **trockenen Tag**, wenn der Tau weg ist, **mitsamt dem Hochblatt**. Man trocknet sie **im Schatten** an der Luft und bewahrt sie **dunkel und dicht verschlossen** auf.
+1. **Lindenblüten** pflückt man an einem **trockenen Tag**, wenn der Tau weg ist, **mitsamt dem Hochblatt**. Man trocknet sie **im Schatten** an der Luft und bewahrt sie **dunkel und dicht verschlossen** auf. Wofür man die Blüten früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Wie trocknest du Lindenblüten richtig?
    - ✔ im Schatten an der Luft · ✘ in der prallen Mittagssonne · ✘ nass in einer Plastiktüte
-2. Die Europäische Arzneimittel-Agentur führt Lindenblüten als **traditionelles pflanzliches Arzneimittel** bei **Erkältung**. Das beruht nur auf **langer Erfahrung**, nicht auf sicheren Studien. Für **Kinder unter 12 Jahren** wird es als Arzneimittel nicht empfohlen. Bei hohem oder langem Fieber geht man zum **Arzt**.
-   - Frage: Worauf beruht die Wirkung von Lindenblütentee bei Erkältung?
-   - ✔ auf langer Erfahrung, nicht auf sicheren Studien · ✘ auf vielen großen Studien, die eine Heilung zeigen · ✘ auf gar nichts, er ist giftig
+2. Aus **frischen Lindenblüten** macht man **Sirup**: Die Blüten mit Zitronenscheiben in Zuckerwasser einlegen und nach einigen Tagen abseihen. Vorher die Blüten **kräftig ausschütteln**, damit kleine Tiere herausfallen. Kühl und dunkel hält er einige Monate. Man trinkt ihn **mit Wasser verdünnt**.
+   - Frage: Was tust du mit frischen Lindenblüten, bevor du Sirup ansetzt?
+   - ✔ sie kräftig ausschütteln, damit kleine Tiere herausfallen · ✘ sie in der Sonne braun werden lassen · ✘ sie mit Spülmittel waschen
 3. Lindenholz ist **weich, hell und gleichmäßig**. Es ist das klassische **Schnitzholz**, aus dem schon im Mittelalter Heiligenfiguren entstanden. Als **Brennholz** gibt es **wenig Wärme**, taugt aber zum Anfeuern.
    - Frage: Wofür ist Lindenholz besonders beliebt?
    - ✔ zum Schnitzen · ✘ als Brennholz für lange Glut · ✘ für Zaunpfähle im Freien
    
-Quellen: Utopia „Lindenblütentee: Wirkung, Anwendung und Zubereitung“ (Trocknen im Schatten, dunkel lagern); gartenjournal.net „Lindenblüten trocknen“ (später Vormittag, mit Hochblatt); EMA/HMPC „Tiliae flos: European Union herbal monograph“ (traditionelles pflanzliches Arzneimittel bei Erkältung, nicht unter 12 Jahren); LWF Wissen 78 „Die Linde: ein bewährter Heilmittellieferant“; LWF Wissen 78 „Das Holz der Winterlinde“; Universität Göttingen „Winterlinde: Nutzung in der Vergangenheit“ (lignum sacrum); gartenjournal.net „Linde als Brennholz“.
+Quellen: Utopia „Lindenblütentee: Wirkung, Anwendung und Zubereitung“ (Trocknen im Schatten, dunkel lagern); gartenjournal.net „Lindenblüten trocknen“ (später Vormittag, mit Hochblatt); Für Sie „Das können Sie alles aus Lindenblüten herstellen“ (Sirup; Blüten vorher kräftig ausschütteln); Betty Bossi, Rezept „Lindenblütensirup“ (kühl und dunkel etwa 6 Monate haltbar, mit Wasser verdünnen); LWF Wissen 78 „Das Holz der Winterlinde“; Universität Göttingen „Winterlinde: Nutzung in der Vergangenheit“ (lignum sacrum); gartenjournal.net „Linde als Brennholz“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Aus **Lindenbast**, der Faserschicht unter der Rinde, machte man schon in der Steinzeit **Schnüre, Seile und Matten**. Dazu legt man **Rindenstreifen** viele Wochen bis Monate **ins Wasser**, bis sich die Baststreifen lösen. Dann wäscht und dreht man sie.
@@ -73,11 +73,11 @@ Quellen: Utopia „Lindenblütentee: Wirkung, Anwendung und Zubereitung“ (Troc
 2. **Junge Lindenblätter** im Frühling sind mild und **essbar**. Man isst sie als Salat oder kocht sie wie Spinat. Früher waren sie ein **Notgemüse**.
    - Frage: Welche Teile der Linde isst man im Frühling als Salat?
    - ✔ die jungen, zarten Blätter · ✘ die harte Rinde · ✘ die alten Herbstblätter
-3. Alte Regel: **„Bei Fieber Lindenblütentee trinken und schwitzen.“** Prüfen: Dass er das Schwitzen fördert, ist **nicht sicher belegt**. Ein warmer Tee tut gut und bringt Flüssigkeit. Bei hohem Fieber, bei Kindern oder wenn es nicht besser wird: **zum Arzt**.
-   - Frage: Was stimmt an der alten Schwitzkur mit Lindenblütentee?
-   - ✔ Die schweißtreibende Wirkung ist nicht sicher belegt. · ✘ Sie heilt jedes Fieber sicher. · ✘ Sie ist gefährlich giftig.
+3. Früher schnitt man im **Spätsommer** belaubte Zweige von Linden, Eschen und anderen Bäumen, trocknete sie und hatte **Laubheu** als **Winterfutter** für Ziegen und Schafe. Das nennt man **Schneiteln**. Wer heute Ziegen hält, gibt ihnen Zweige nur von **eigenen Bäumen** und nur von Arten, die sicher **ungiftig** sind.
+   - Frage: Was ist Laubheu?
+   - ✔ getrocknete belaubte Zweige als Winterfutter für Tiere · ✘ Gras, das man im Laubwald mäht · ✘ Herbstlaub zum Abdecken der Beete
    
-Quellen: Universität Heidelberg (Propylaeum) „Textilien aus Lindenbast“ (Rindenbahnen mehrere Monate in Wasser einlegen); Universität Göttingen „Winterlinde: Nutzung in der Vergangenheit“ (Schnüre, Seile, Matten, Bienenkörbe); Pfahlbauten.at „Arbeitsblatt Schnüre drehen“; NABU „Baumknospen und Blätter essen“ (Lindenblätter spinatähnlich); Utopia „Blätter vom Baum essen“; LWF Wissen 78 „Die Linde: ein bewährter Heilmittellieferant“ (schweißtreibende Wirkung nicht überzeugend belegt); EMA/HMPC „Tiliae flos“.
+Quellen: Universität Heidelberg (Propylaeum) „Textilien aus Lindenbast“ (Rindenbahnen mehrere Monate in Wasser einlegen); Universität Göttingen „Winterlinde: Nutzung in der Vergangenheit“ (Schnüre, Seile, Matten, Bienenkörbe); Pfahlbauten.at „Arbeitsblatt Schnüre drehen“; NABU „Baumknospen und Blätter essen“ (Lindenblätter spinatähnlich); Utopia „Blätter vom Baum essen“; waldwissen.net „Waldweide, Waldheu und Laubfutter“ (Schneitelung, Laubheu als Winterfutter; beliebte Futterlaubbäume Esche, Feldahorn, Ulme, Schwarzpappel, Linde, Eiche, Bergahorn; im Spätsommer geschneitelt und getrocknet); Almwirtschaft Österreich „Futterlaub- und Futterreisigbewirtschaftung“ (Laubheu vor allem für Ziegen und Schafe).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bast nimmt man nur von **gefällten Bäumen, abgeschnittenen Ästen** oder Stockausschlägen, mit **Erlaubnis** des Besitzers. **Nie** die Rinde eines lebenden Baumes abschälen, das ist eine offene Wunde.
@@ -92,4 +92,4 @@ Quellen: Universität Heidelberg (Propylaeum) „Textilien aus Lindenbast“ (Ri
    
 Quellen: gartenjournal.net „Birke und Naturschutz“ (keine Rinde von lebenden Bäumen schälen); Bundeswaldgesetz (Eigentum des Waldbesitzers); NABU „Wo kommen all die toten Hummeln her?“; Bundesnaturschutzgesetz § 28 (Naturdenkmäler); Universität Göttingen „Winterlinde: Park- und Alleebaum“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)

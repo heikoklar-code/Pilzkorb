@@ -57,7 +57,7 @@ Quellen: naturadb.de „Prunus spinosa“ (51 Wildbienenarten, Raupenarten, Wurz
 1. Die **Kerne** enthalten **Amygdalin**. Daraus entsteht im Körper giftige **Blausäure**, wenn man Kerne **zerbeißt oder zerkleinert**. Darum: Kerne **nie mitmixen**, sondern die Früchte mit etwas Wasser weich kochen und **durch ein Sieb** streichen. Kinder sind besonders empfindlich.
    - Frage: Was tust du mit den Kernen der Schlehe?
    - ✔ ganz lassen und durch ein Sieb aussortieren · ✘ im Mixer fein mahlen und mitessen · ✘ zerbeißen, weil sie nach Mandel schmecken
-2. Aus Schlehen macht man **Saft, Gelee, Sirup, Mus oder Likör**. Wegen der vielen **Gerbstoffe** schmecken sie herb und kräftig. Man nimmt nur reife, **blauschwarze** Früchte.
+2. Aus Schlehen macht man **Saft, Gelee, Sirup, Mus oder Likör**. Wegen der vielen **Gerbstoffe** schmecken sie herb und kräftig. Man nimmt nur reife, **blauschwarze** Früchte. Wofür man Schlehen früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Welche Schlehen nimmst du zum Verarbeiten?
    - ✔ nur reife, blauschwarze Früchte · ✘ grüne, harte Früchte · ✘ Früchte mit den Blättern zusammen
 3. Das **Holz** der Schlehe ist **sehr hart**, aber biegsam. Früher und heute macht man daraus **Wanderstöcke** und Spazierstöcke.
@@ -70,14 +70,14 @@ Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Am
 1. Die alte Regel **„Schlehen erst nach dem Frost pflücken“** stimmt im Kern: Kälte macht die Früchte **milder und weicher**. Heute geht es auch mit dem **Gefrierfach**. Aber Achtung: Der Frost macht die **Kerne nicht ungiftig**. Sie bleiben auch danach draußen.
    - Frage: Macht Frost die Kerne der Schlehe ungiftig?
    - ✔ Nein, nur das Fruchtfleisch wird milder. · ✘ Ja, nach Frost kann man die Kerne essen. · ✘ Ja, aber nur nach drei Frostnächten.
-2. Früher nahm man getrocknete Schlehen oder ihren Saft bei **Magenbeschwerden** und zum **Spülen des Mundes**, weil die Gerbstoffe zusammenziehend wirken. Prüfen wir das: Diese Wirkung ist **nicht durch Studien belegt**. Bei anhaltenden Beschwerden geht man zum Arzt.
-   - Frage: Ist die Heilwirkung von Schlehen bei Magenbeschwerden bewiesen?
-   - ✔ Nein, es ist ein altes Hausmittel ohne sicheren Beweis. · ✘ Ja, sie heilt jedes Magengeschwür. · ✘ Ja, man braucht dann keinen Arzt mehr.
+2. Ein Kniff aus der Vorratsküche: Schlehen wie **Oliven** einlegen. Man gibt sie mit Kräutern wie Thymian und Lorbeer in **kräftiges Salzwasser** und lässt sie **mindestens zwei Monate** ziehen. ⚠ Das Rezept stammt aus einem Magazin, nicht von einer Behörde. Auch hier gilt: Die **Kerne** isst man nicht mit und zerbeißt sie nicht.
+   - Frage: Wie lange brauchen Schlehen, die man wie Oliven in Salzwasser einlegt?
+   - ✔ mindestens zwei Monate · ✘ nur eine Stunde · ✘ zehn Jahre
 3. In Norddeutschland pflanzte man **Schlehe und Weißdorn** auf Erdwälle, die **Knicks**. Diese dornigen Hecken waren **lebende Zäune** für das Vieh, Windschutz und Holzlieferant. Alle paar Jahre setzt man sie **„auf den Stock“**: Man schneidet sie kurz über dem Boden ab, und sie treiben dicht wieder aus. Die Knickpflege gehört seit 2023 zum **immateriellen Kulturerbe**.
    - Frage: Wozu dienten Schlehenhecken auf den Knicks früher?
    - ✔ als lebender Zaun für das Vieh und als Windschutz · ✘ als Spielplatz für Kinder · ✘ als Dach für Häuser
 
-Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht Wildobst genießbar); Utopia „Gefrierfach-Trick“; gartenjournal.net „Schlehe giftig“ (Kerne bleiben giftig); PTAheute „Schlehe: gerbstoffhaltige Früchte“ (früher bei Magenbeschwerden); DAK „Schlehdorn“; Landwirtschaftskammer Schleswig-Holstein „Knickpflege“; Landesportal Schleswig-Holstein „Knick“ (immaterielles Kulturerbe); Marius-Böger-Stiftung „Knicks“ über agroforst-info.de (Zaun, Windschutz, Holz, Dornensträucher).
+Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht Wildobst genießbar); Utopia „Gefrierfach-Trick“; gartenjournal.net „Schlehe giftig“ (Kerne bleiben giftig); Bergwelten „Schlehen: die Oliven des Nordens, einfach selbstgemacht“ (mit Thymian, Lorbeer und Meersalz in Wasser einlegen, mindestens 2 Monate ziehen lassen); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“; Landesportal Schleswig-Holstein „Knick“ (immaterielles Kulturerbe); Marius-Böger-Stiftung „Knicks“ über agroforst-info.de (Zaun, Windschutz, Holz, Dornensträucher).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine **Schlehenhecke** im Garten bringt Früchte, Blüten für Bienen und Schutz für Vögel. Wegen der **Wurzelausläufer** braucht sie aber Platz oder eine **Wurzelsperre**, sonst wächst sie in Beete und Rasen.
@@ -92,4 +92,4 @@ Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht
 
 Quellen: naturadb.de „Prunus spinosa“ (Wurzelausläufer, Wurzelsperre); Bundesnaturschutzgesetz § 39 Absatz 5 (Schnittverbot 1. März bis 30. September, schonende Form- und Pflegeschnitte erlaubt); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“ (Knicken nur Oktober bis Ende Februar); gartenjournal.net „Schlehe giftig“ (Kinder empfindlicher).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)

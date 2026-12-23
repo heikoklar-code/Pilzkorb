@@ -57,27 +57,27 @@ Quellen: Apotheken Umschau „Gemeine Schafgarbe“ und Packungsbeilagen Schafga
 1. **Junge Blätter und Blüten** sind ein **Würzkraut**: fein gehackt in Kräuterbutter, Quark, Salat, Suppe oder Brot. Sie schmecken **herb-würzig**, darum nimmt man nur wenig.
    - Frage: Wie nutzt man die Schafgarbe in der Küche?
    - ✔ junge Blätter und Blüten sparsam als Würzkraut · ✘ kiloweise als Gemüse wie Kartoffeln · ✘ gar nicht, sie ist giftig
-2. Als **Tee** aus dem getrockneten Kraut ist die Schafgarbe ein altes, **überliefertes Mittel** bei Appetitlosigkeit und leichten Verdauungsbeschwerden. Die Europäische Arzneimittel-Agentur nennt das eine **traditionelle Anwendung**: Sie ist plausibel, aber nicht durch gute Studien bewiesen.
-   - Frage: Ist die Wirkung von Schafgarben-Tee durch Studien bewiesen?
-   - ✔ Nein, sie gilt als traditionell überliefert, nicht als bewiesen. · ✘ Ja, sie heilt sicher jede Krankheit. · ✘ Ja, sie ersetzt jeden Arztbesuch.
-3. **Schwangere, Stillende und Kinder unter 12 Jahren** sollen Schafgarben-Tee und andere Zubereitungen **nicht anwenden**, weil es dazu zu wenig Untersuchungen gibt. Bei Beschwerden, die nicht weggehen, zum Arzt.
-   - Frage: Wer soll keinen Schafgarben-Tee trinken?
-   - ✔ Schwangere, Stillende und Kinder unter 12 Jahren · ✘ alle Erwachsenen über 30 · ✘ nur Menschen mit blauen Augen
+2. Für **Kräutersalz** zerreibt man junge Blätter und Blüten mit grobem Salz im **Mörser** und lässt die Mischung auf einem Teller **trocknen**. Die herb-würzige Schafgarbe passt gut dazu. So hat man im Winter Würze von der Sommerwiese.
+   - Frage: Wie machst du Kräutersalz mit Schafgarbe?
+   - ✔ junge Blätter und Blüten mit Salz zerreiben und trocknen lassen · ✘ die Wurzeln lange in Wasser kochen · ✘ die Blüten wochenlang in Milch einlegen
+3. Als **Würze** kann man Schafgarbe trocknen: kleine Sträuße binden und **kopfüber** an einen luftigen, schattigen Ort hängen. Fertig ist sie, wenn Blätter und Stängel beim Anfassen **zerbröseln**. Dann **luftdicht und dunkel** aufbewahren, sonst verliert sie ihr Aroma.
+   - Frage: Woran merkst du, dass getrocknete Schafgarbe fertig ist?
+   - ✔ Blätter und Stängel zerbröseln beim Anfassen. · ✘ Sie ist noch weich und biegsam. · ✘ Sie riecht leicht nach Schimmel.
 
-Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Würzkraut für Butter, Quark, Salat, Suppen, Brot); EMA „Millefolii herba“ (traditionelle Anwendung bei Verdauungsbeschwerden und Appetitlosigkeit, nicht unter 12 Jahren, nicht ausreichend durch Studien belegt); Packungsbeilagen Schafgarbenkraut-Tee (Schwangerschaft, Stillzeit, Kinder unter 12).
+Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Würzkraut für Butter, Quark, Salat, Suppen, Brot); Verbraucherinitiative Rheinland-Pfalz „Kochbus: Wildkräuter-Blütensalz“ (umdenken.rlp.de: Kräuter und Blüten mit Salz im Mörser zerreiben, auf einem Teller trocknen); Utopia „Kräuter trocknen: Das solltest du wissen“ (Sträuße kopfüber aufhängen, luftdicht und dunkel lagern); gartenjournal.net „Schafgarbe trocknen“ (fertig, wenn Stängel und Blätter zerbröseln).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Namen wie **Wundkraut** und **Beilhiebkraut** zeigen: Man legte Schafgarbe auf **kleine Wunden**. Die EMA nennt das eine überlieferte Anwendung **nur für kleine, oberflächliche Wunden**. Tiefe, stark blutende oder schmutzige Wunden gehören zum **Arzt**.
-   - Frage: Für welche Wunden ist Schafgarbe überliefert?
-   - ✔ nur für kleine, oberflächliche Wunden · ✘ auch für tiefe, stark blutende Wunden · ✘ für Bisse von Kreuzottern
-2. Früher hieß sie „**Heil aller Welt**“ und galt als Mittel gegen Fieber, Leber- und Nierenleiden und vieles mehr. Das ist ein **Irrtum**: Sie heilt nicht alles. Wer ernsthaft krank ist, geht zum Arzt.
-   - Frage: Hilft die Schafgarbe gegen alle Krankheiten?
-   - ✔ Nein, bei ernsten Beschwerden geht man zum Arzt. · ✘ Ja, sie ist ein echtes Allheilmittel. · ✘ Ja, wenn man sie täglich isst.
-3. Ein alter Handgriff: Mit Schafgarbe kann man **Wolle gelb färben**. So hatte man früher Farbe aus der eigenen Wiese, ganz ohne gekaufte Farbstoffe.
+1. Bevor sich der **Hopfen** durchsetzte, würzte man Bier mit einer Kräutermischung, der **Grut**. Darin waren oft **Gagel, Beifuß und Schafgarbe**. Der Hopfen gewann, weil Bier damit **länger haltbar** ist. Wer heute mit Kräutern braut, nimmt nur Pflanzen, die er **sicher kennt**.
+   - Frage: Warum setzte sich der Hopfen gegen die alte Kräuterwürze im Bier durch?
+   - ✔ Bier mit Hopfen hält länger. · ✘ Hopfen wächst nur im Winter. · ✘ Kräuterbier färbte sich immer blau.
+2. Der Name sagt es schon: **Schafe** und **Ziegen** fressen die Schafgarbe gern. Prüfen: Das stimmt. **Rinder** lassen sie auf der Weide dagegen oft **stehen**. Darum sieht man sie auf kurz abgefressenen Rinderweiden manchmal ganz allein im Gras.
+   - Frage: Welche Tiere fressen die Schafgarbe gern?
+   - ✔ Schafe und Ziegen · ✘ vor allem Rinder · ✘ nur Fische im Teich
+3. Ein alter Handgriff: Mit Schafgarbe kann man **Wolle gelb färben**. So hatte man früher Farbe aus der eigenen Wiese, ganz ohne gekaufte Farbstoffe. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wofür nutzte man die Schafgarbe früher außer als Kraut?
    - ✔ zum Gelbfärben von Wolle · ✘ als Brennholz für den Winter · ✘ als Futter für Fische
 
-Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Namen Wundkraut und Beilhiebkraut, „Heil aller Welt“, Achilles); EMA „Millefolii herba“ (kleine oberflächliche Wunden, traditionelle Anwendung); Wikipedia „Gemeine Schafgarbe“ (Gelbfärben von Wolle, Name nach Achilles).
+Quellen: Wikipedia „Grut (Bier)“ (Kräutermischung vor dem Hopfen mit Gagel, Porst, Beifuß, Schafgarbe; Hopfenbier haltbarer und billiger); naturadb.de „Achillea millefolium“ (wird auf Weiden von Rindern gemieden, Schafe und Ziegen fressen sie gern); Wikipedia „Gemeine Schafgarbe“ (Gelbfärben von Wolle).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wer Schafgarbe sammelt, nimmt **nur einzelne Stängel** und lässt die meisten Blüten stehen. Für den eigenen Bedarf gilt die **Handstrauß-Regel**. ⚠ In Naturschutzgebieten ist Pflücken meist verboten.

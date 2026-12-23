@@ -73,11 +73,11 @@ Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes ein
 2. Alte Regel: **„Lärche braucht keinen Anstrich.“** Prüfen: Für das **Kernholz** stimmt das, es hält auch unbehandelt lange. Es wird mit der Zeit aber **silbergrau**. Das ist **kein Fäulnis-Zeichen**, sondern normal bei jedem Holz draußen.
    - Frage: Was bedeutet es, wenn unbehandeltes Lärchenholz draußen silbergrau wird?
    - ✔ Das ist normal und kein Zeichen von Fäulnis. · ✘ Das Holz ist verfault und muss weg. · ✘ Das Holz wurde vergiftet.
-3. Aus Lärchenharz gewann man früher **Lärchenterpentin** für Salben, Lacke und Kleber. ⚠ Als Heilmittel ist die Wirkung **nicht sicher belegt**, und Harzsalben können bei empfindlicher Haut **Ausschlag** machen. Bei Beschwerden zum Arzt.
-   - Frage: Was gilt für alte Salben aus Lärchenharz?
-   - ✔ Die Wirkung ist nicht sicher belegt, sie können die Haut reizen. · ✘ Sie heilen jede Wunde sicher. · ✘ Man soll sie essen.
+3. Früher **bohrte man Lärchen an**, um ihr Harz zu gewinnen, zum Beispiel für **Lacke und Kleber**. Heute gilt: Lebende Bäume nicht anbohren oder anritzen und Harz nicht tief abkratzen. Das Harz **verschließt die Wunden** des Baumes und schützt ihn vor Pilzen und Bakterien. Wofür man Lärchenharz früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Warum kratzt man Harz nicht tief von einer lebenden Lärche ab?
+   - ✔ Das Harz verschließt die Wunde und schützt den Baum vor Pilzen. · ✘ Weil das Harz an der Luft giftig wird. · ✘ Weil der Baum sonst im Winter grün bleibt.
    
-Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln, Lärche unter den bevorzugten Holzarten; Kernholz witterungsfest); proHolz Austria „Holz im Garten“ (unbehandeltes Holz vergraut draußen, unabhängig von der Holzart); Wikipedia „Europäische Lärche“ (Lärchenterpentin in der Volksheilkunde, Lacke, Klebstoffe). ⚠ Hautreizung durch Harz: allgemeine Angabe zu Terpentin, nicht in einer Fachquelle zur Lärchensalbe nachgeprüft.
+Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln, Lärche unter den bevorzugten Holzarten; Kernholz witterungsfest); proHolz Austria „Holz im Garten“ (unbehandeltes Holz vergraut draußen, unabhängig von der Holzart); Wikipedia „Europäische Lärche“ (Harz durch Anbohren der Stämme gewonnen, technische Nutzung für Lacke und Klebmittel); Utopia „Baumharz: Verwendung und wie du es sammeln kannst“ (Harz verschließt Wunden, schützt vor Bakterien und Pilzen, nicht tief abkratzen); Max-Planck-Gesellschaft „Nadelbäume schützen sich mit Wirkstoffen aus zwei Epochen gegen Borkenkäfer“ (Harz wehrt Käfer und Pilze ab).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wer im **Garten** baut, kann statt mit Holzschutzmitteln mit **heimischem Lärchen-Kernholz** arbeiten. So kommt **kein Gift** in Boden und Grundwasser, und das Holz hat kurze Wege.

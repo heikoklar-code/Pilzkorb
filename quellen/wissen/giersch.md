@@ -57,7 +57,7 @@ Quellen: AGES „Gefleckter Schierling“ (Coniin, 0,5 bis 1 g tödlich, Hautkon
 1. Giersch ist eines unserer **ältesten Wildgemüse**. Junge Blätter schmecken roh in **Salat, Quark und Pesto**, gedünstet wie **Spinat** oder in Suppe.
    - Frage: Wie kann man junge Giersch-Blätter essen?
    - ✔ roh im Salat oder gedünstet wie Spinat · ✘ nur getrocknet als Rauchkraut · ✘ gar nicht, er ist giftig
-2. Junge Blätter enthalten viel **Vitamin C** und **Kalium**, deutlich mehr als viele Salate aus dem Laden. Darum war Giersch früher ein wertvolles Frühlingsgemüse nach dem langen Winter.
+2. Junge Blätter enthalten viel **Vitamin C** und **Kalium**, deutlich mehr als viele Salate aus dem Laden. Darum war Giersch früher ein wertvolles Frühlingsgemüse nach dem langen Winter. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Was steckt reichlich in jungen Giersch-Blättern?
    - ✔ Vitamin C und Kalium · ✘ Alkohol · ✘ gar nichts, er ist nur Füllung
 3. Ernten ist **kein Bekämpfen**: Wer die Blätter erntet, regt die Pflanze sogar zum Nachwachsen an. Wer ihn loswerden will, gräbt die Wurzeln gründlich aus. Diese gehören **nicht auf den Kompost**, sonst treiben sie dort wieder aus.
@@ -67,9 +67,9 @@ Quellen: AGES „Gefleckter Schierling“ (Coniin, 0,5 bis 1 g tödlich, Hautkon
 Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, Verwendung); NABU „Giersch im Porträt“; Ernährungs Umschau 5/2013; Gelbe Seiten Ratgeber und Hornbach „Giersch bekämpfen“ (Wurzeln nicht kompostieren); Ökotest „Giersch bekämpfen“ (Ernten regt Wachstum an).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Sein alter Name ist **Zipperleinskraut**, „Zipperlein“ hieß früher die **Gicht**. Man legte Blätter auf schmerzende Gelenke. Eine Heilwirkung gegen Gicht ist **nicht belegt**: Bei Gelenkschmerzen geht man zum Arzt.
-   - Frage: Ist belegt, dass Giersch Gicht heilt?
-   - ✔ Nein, bei Gelenkschmerzen geht man zum Arzt. · ✘ Ja, er heilt Gicht sicher. · ✘ Ja, aber nur getrocknet.
+1. Ein bekannter Gärtnerrat: Auf einer Fläche voller Giersch ein Jahr lang **Kartoffeln** anbauen. Ihr dichtes Laub nimmt ihm **Licht und Nährstoffe**. Prüfen: Das **schwächt** den Giersch, ganz weg ist er aber nur, wenn man beim Ernten auch die **Wurzelstücke** ausliest.
+   - Frage: Warum helfen Kartoffeln gegen Giersch?
+   - ✔ Ihr dichtes Laub nimmt ihm Licht und Nährstoffe. · ✘ Sie geben ein Gift in den Boden ab. · ✘ Giersch mag den Geruch von Kartoffeln nicht.
 2. Gegen Giersch helfen **Essig, Salz oder kochendes Wasser** kaum. Sie töten nur die Blätter, die Wurzeln bleiben, und Salz und Essig schaden dem Boden.
    - Frage: Hilft Salz gegen Giersch im Garten?
    - ✔ Nein, es tötet die Wurzeln nicht und schadet dem Boden. · ✘ Ja, eine Handvoll und er ist für immer weg. · ✘ Ja, Salz düngt den Garten zusätzlich.
@@ -77,7 +77,7 @@ Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, V
    - Frage: Wie kann man Giersch ohne Gift zurückdrängen?
    - ✔ mit dichten Bodendeckern oder lange mit Pappe und Mulch abdecken · ✘ mit viel Dünger · ✘ jeden Tag gießen
 
-Quellen: NABU „Giersch im Porträt“ (Name, Gicht); Hornbach „Giersch bekämpfen“ (Essig, Salz, kochendes Wasser); Utopia „Giersch bekämpfen: Wie du das Unkraut loswirst“ (Mulch, Bodendecker); Ökotest „Giersch bekämpfen oder für Rezepte nutzen“.
+Quellen: Hornbach „Giersch bekämpfen“ (Essig, Salz, kochendes Wasser); Utopia „Giersch bekämpfen: Wie du das Unkraut loswirst“ (Mulch, Bodendecker); Ökotest „Giersch bekämpfen oder für Rezepte nutzen“; Ökotest „Giersch bekämpfen: Tipps, wie man das Kraut im Garten loswird“ (Kartoffeln beschatten den Giersch und entziehen ihm Nährstoffe); gartenjournal.net „Giersch und Kartoffeln“; Hornbach „Giersch bekämpfen“ (kleinste Wurzelreste entfernen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die **weißen Dolden** des Giersch sind ein Treffpunkt für viele **Insekten**: An ihm hat man über **30 Wildbienen-Arten** und über **80 Schwebfliegen-Arten** gezählt. Eine blühende Giersch-Ecke darf darum auch mal stehen bleiben.

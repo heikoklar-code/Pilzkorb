@@ -67,9 +67,9 @@ Quellen: LWF Bayern „Zur tierökologischen Bedeutung der Salweide“ (fast 60 
 Quellen: LWF Wissen „Keine Bienen ohne Weiden, keine Weiden ohne Bienen“ (Bienen besuchen weibliche und männliche Kätzchen); Wikipedia „Sal-Weide“ (Imker pflanzen sie als frühe Pollenquelle; männliche Kätzchen gelb und honigduftend; caprea von Ziege, Ziegen fressen die Blätter gern); Utopia „Weidenkätzchen“ (Schnitt nach der Blüte im April); Bundesnaturschutzgesetz § 39 Abs. 5 und § 44 (Lebensstätten und Nester geschützt).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Weidenrinde ist ein altes Mittel gegen **Schmerzen und Fieber**. Sie enthält **Salicin**, das im Körper ähnlich wirkt wie der Wirkstoff von **Aspirin**. Prüfen: Die Wirkung kommt erst nach **längerer Einnahme**. Wer **Aspirin nicht verträgt**, Kinder unter 12, Schwangere und Stillende dürfen sie **nicht nehmen**. Lieber ein geprüftes Mittel aus der **Apotheke** und bei Beschwerden zum Arzt.
-   - Frage: Wer darf kein Mittel aus Weidenrinde nehmen?
-   - ✔ wer Aspirin nicht verträgt, Kinder unter 12 und Schwangere · ✘ alle Menschen über 12 Jahre · ✘ nur Menschen mit blonden Haaren
+1. Ein alter Weg, das Jahr zu lesen, ist der **Naturkalender** (phänologischer Kalender). Darin zeigt die erste Blüte der Salweide, zusammen mit Hasel und Schneeglöckchen, den **Vorfrühling** an. Erst wenn die **Forsythie** blüht, beginnt der Erstfrühling. So sieht man, wie weit das Jahr in der eigenen Gegend ist, auch wenn es sich von Jahr zu Jahr verschiebt. Wofür man ihre Rinde früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Welche Jahreszeit zeigt die erste Blüte der Salweide im Naturkalender an?
+   - ✔ den Vorfrühling · ✘ den Hochsommer · ✘ den Spätherbst
 2. Alter Brauch: Zum **Palmsonntag** und zu Ostern schnitt man **Palmkätzchen** für den Strauß. Prüfen: Für die Bienen ist das ein Verlust. Besser nimmt man Zweige, die **noch nicht blühen**, oder Kätzchen aus der **Gärtnerei** oder dem eigenen Garten.
    - Frage: Woher nimmst du Kätzchen für den Osterstrauß am besten?
    - ✔ aus der Gärtnerei oder dem eigenen Garten · ✘ möglichst viele vom wilden Baum am Waldrand · ✘ von Bäumen im Naturschutzgebiet
@@ -77,7 +77,7 @@ Quellen: LWF Wissen „Keine Bienen ohne Weiden, keine Weiden ohne Bienen“ (Bi
    - Frage: Wächst die Salweide gut aus einem gesteckten Zweig?
    - ✔ Nein, ihre Stecklinge bewurzeln sich schlecht. · ✘ Ja, besser als jede andere Weide. · ✘ Ja, aber nur im Winter auf Schnee.
    
-Quellen: Apotheken Umschau „Weide, Weidenrinde“ (Salicin, Wirkung ähnlich Acetylsalicylsäure, Effekte erst nach längerer Einnahme; nicht bei Salicylat-Allergie, nicht für Kinder unter 12 Jahren, Schwangere und Stillende; bei Gerinnungshemmern vorher zum Arzt); BUND Naturschutz in Bayern „Osterstrauß: Weidenkätzchen in der Natur lassen“ (Triebe noch nicht blühender Sträucher verwenden); Wikipedia „Sal-Weide“ (Palmbuschen; im Gegensatz zu den meisten Weiden schlecht durch Steckhölzer zu vermehren).
+Quellen: NABU „Der Phänologische Kalender: Die zehn Jahreszeiten in der Natur“ (Vorfrühling mit erster Blüte von Hasel, Schneeglöckchen und Salweide; Erstfrühling mit der Forsythienblüte); Dienstleistungszentrum Ländlicher Raum, Gartenakademie Rheinland-Pfalz „Phänologischer Kalender“; BUND Naturschutz in Bayern „Osterstrauß: Weidenkätzchen in der Natur lassen“ (Triebe noch nicht blühender Sträucher verwenden); Wikipedia „Sal-Weide“ (Palmbuschen; im Gegensatz zu den meisten Weiden schlecht durch Steckhölzer zu vermehren).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Nach dem **Bundesnaturschutzgesetz** ist es vom **1. März bis 30. September** verboten, Bäume außerhalb von Wald und Gärten, **Hecken und Gebüsche** abzuschneiden, **auf den Stock zu setzen** oder zu beseitigen. Erlaubt sind nur **schonende Pflegeschnitte**. Das gilt auch für Salweiden am Feldrand oder Weg. Verstöße können ein hohes **Bußgeld** kosten.

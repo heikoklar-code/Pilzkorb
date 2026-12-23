@@ -54,23 +54,23 @@ Quellen: topagrar „Achtung Verwechslungsgefahr: So erkennen Sie Jakobskreuzkra
 Quellen: Wikipedia „Echtes Johanniskraut“ (Phototoxizität, Weidetiere, CYP3A4, Pille, Ciclosporin, HIV-Mittel, Blutverdünner, Serotonin-Syndrom); BfArM, Stufenplanverfahren Johanniskraut (Anhörung 2015, Bescheid: Wechselwirkungen, hormonelle Verhütung); MSD Manual „Johanniskraut“; LfL Bayern „Artenreiches Grünland“ (in größeren Mengen giftig für Vieh).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Geprüfte Mittel aus der Apotheke** helfen nachweislich bei **leichten bis mittelschweren Depressionen**, oft erst nach einigen Wochen. Bei **schweren Depressionen** helfen sie nicht ausreichend. Wer lange niedergeschlagen ist, spricht mit einem **Arzt**, bevor er etwas einnimmt.
-   - Frage: Was tust du, wenn du dich lange niedergeschlagen fühlst?
-   - ✔ mit einem Arzt sprechen, bevor man etwas einnimmt · ✘ selbst gesammeltes Kraut in großen Mengen essen · ✘ nichts sagen und abwarten
+1. Zum **Trocknen** bindet man die blühenden Spitzen zu **kleinen, lockeren Bündeln** und hängt sie **kopfüber** an einen luftigen, schattigen Ort. **Keine pralle Sonne** und nicht über 40 °C. Ganz trocken kommt das Kraut in ein **dunkles, dicht schließendes** Gefäß.
+   - Frage: Wie trocknest du Johanniskraut richtig?
+   - ✔ in lockeren Bündeln kopfüber an einem luftigen, schattigen Ort · ✘ in einer Plastiktüte in der prallen Sonne · ✘ frisch und feucht in einem verschlossenen Glas
 2. Wer die **Pille** oder andere Hormone zur Verhütung nimmt, nimmt **keine Johanniskraut-Mittel**, ohne vorher Arzt oder Apotheke zu fragen. Die Pille kann sonst **unsicher** werden. Auch bei **Tee** ist das nicht sicher ausgeschlossen, und der Schutz kann noch einige Wochen danach geschwächt sein.
    - Frage: Was gilt für Johanniskraut, wenn man die Pille nimmt?
    - ✔ vorher Arzt oder Apotheke fragen, die Pille kann unsicher werden · ✘ Tee ist immer harmlos, egal wie viel · ✘ Johanniskraut macht die Pille sicherer
-3. **Rotöl:** Frische Blüten in Pflanzenöl einlegen und einige Wochen an einem hellen Platz ziehen lassen, bis das Öl **rot** wird. Es ist **nur für die Haut** gedacht. Nach dem Einreiben die Stelle **nicht in die pralle Sonne** halten.
-   - Frage: Worauf achtest du nach dem Einreiben mit Rotöl?
-   - ✔ die Stelle nicht in die pralle Sonne halten · ✘ das Öl als Sonnenschutz zum Bräunen nutzen · ✘ das Öl trinken, damit es besser wirkt
+3. Johanniskraut lässt sich leicht im **eigenen Garten** ziehen. Es braucht nur einen **sonnigen, mageren** Platz und kaum Pflege. Dann muss man es nicht wild sammeln, und **Wildbienen und Schwebfliegen** finden an den Blüten Pollen.
+   - Frage: Was spricht dafür, Johanniskraut im eigenen Garten zu ziehen?
+   - ✔ Man muss es nicht wild sammeln, und Wildbienen finden Pollen. · ✘ Es braucht viel Dünger und tägliches Gießen. · ✘ Es wächst nur im tiefen Schatten unter Fichten.
 
-Quellen: Wikipedia „Echtes Johanniskraut“ (Cochrane-Übersicht, leichte bis mittelschwere Depression, Wirkung nach etwa vier Wochen, keine Überlegenheit bei schwerer Depression; Rotöl aus Blüten in Öl in der Sonne); Apotheken Umschau „Faktencheck: Johanniskraut und Verhütungspille“ (Hyperforin in Arzneimitteln, Tees und Nahrungsergänzung; zusätzlich verhüten bis einige Wochen nach dem Absetzen); BfArM Bescheid Johanniskraut (hormonelle Verhütung); Verbraucherzentrale „Was Nahrungsergänzung verschweigt“; utopia.de „Johanniskraut: Vorsicht, wenn die Sonne scheint“.
+Quellen: gartenjournal.net „Johanniskraut ernten“ (kleine Bündel kopfüber, luftig, keine Sonne, unter 40 °C); Landwirtschaftskammer Salzburg „Speisekammer aus dem Garten: Kräuter ernten und trocknen“ (luftdicht und lichtundurchlässig aufbewahren); naturadb.de „Hypericum perforatum“ (Pollenquelle für Wildbienen, anspruchslos im Garten); Apotheken Umschau „Faktencheck: Johanniskraut und Verhütungspille“ (Hyperforin in Arzneimitteln, Tees und Nahrungsergänzung; zusätzlich verhüten bis einige Wochen nach dem Absetzen); BfArM Bescheid Johanniskraut (hormonelle Verhütung); Verbraucherzentrale „Was Nahrungsergänzung verschweigt“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Pflanzlich ist immer harmlos**“ ist ein **gefährlicher Irrtum**. Gerade Johanniskraut zeigt das: Es schwächt die Pille und viele Medikamente. Darum sagt man Arzt und Apotheke **immer**, welche Kräutermittel man nimmt.
+1. „**Pflanzlich ist immer harmlos**“ ist ein **gefährlicher Irrtum**. Gerade Johanniskraut zeigt das: Es schwächt die Pille und viele Medikamente. Darum sagt man Arzt und Apotheke **immer**, welche Kräutermittel man nimmt. Wofür man es früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Ist ein pflanzliches Mittel immer harmlos?
    - ✔ Nein, Johanniskraut kann Medikamente schwächen. · ✘ Ja, Pflanzen haben nie Nebenwirkungen. · ✘ Ja, solange man es selbst sammelt.
-2. Manche reiben sich **Rotöl vor dem Sonnenbad** ein, weil es so schön rot ist. Das ist **falsch**: Das Öl macht die Haut lichtempfindlicher. Vor starker Sonne gehört es **nicht** auf die Haut.
+2. Manche reiben sich **Rotöl**, ein Öl mit Johanniskraut-Blüten, **vor dem Sonnenbad** ein, weil es so schön rot ist. Das ist **falsch**: Das Öl macht die Haut lichtempfindlicher. Vor starker Sonne gehört es **nicht** auf die Haut.
    - Frage: Ist Rotöl ein gutes Öl für das Sonnenbad?
    - ✔ Nein, es macht die Haut lichtempfindlicher. · ✘ Ja, es schützt vor Sonnenbrand. · ✘ Ja, es bräunt doppelt so schnell.
 3. Eine alte Regel sagt: **Johanniskraut sammelt man um Johanni**, also zur Blütezeit. Das stimmt: Zur **Vollblüte** steckt am meisten Wirkstoff in der Pflanze. Darum erntet man die blühenden Spitzen an einem **trockenen, sonnigen Tag**.

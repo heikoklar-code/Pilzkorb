@@ -70,14 +70,14 @@ Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und V
 1. An Bächen wurden Erlen seit alters **„auf den Stock gesetzt“**: Man sägte sie knapp über dem Boden ab und nutzte das Holz als **Brennholz**. Die Erle **schlägt aus dem Stumpf wieder aus** und wächst rasch nach. Außerhalb des Waldes ist das nur **vom 1. Oktober bis Ende Februar** erlaubt.
    - Frage: Was passiert, wenn man eine Erle auf den Stock setzt?
    - ✔ Sie treibt aus dem Stumpf wieder aus. · ✘ Sie stirbt für immer ab. · ✘ Sie wird zu einer Weide.
-2. In der alten Volksheilkunde nutzte man **Erlenrinde** und Erlenblätter, zum Beispiel zum **Gurgeln**. Prüfen: Die Rinde enthält **Gerbstoffe**. Eine sichere Heilwirkung ist aber **nicht belegt**. Bei anhaltenden Halsschmerzen geht man zum **Arzt**.
-   - Frage: Was gilt für alte Hausmittel aus Erlenrinde?
-   - ✔ Eine sichere Heilwirkung ist nicht belegt. · ✘ Sie heilen jede Krankheit. · ✘ Sie sind tödlich giftig.
+2. Mit der dunklen **Rinde** der Erle hat man früher **Leder gefärbt**. Zusammen mit **Eisen**, etwa Eisenspänen, ergab Erlenrinde eine **schwarze Farbe** für Wolle und Stoffe. Rinde nimmt man dafür nur von **gefällten Bäumen oder abgeschnittenen Ästen**, nie vom Stamm eines lebenden Baumes. Wofür man Rinde und Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Was ergab Erlenrinde zusammen mit Eisen?
+   - ✔ eine schwarze Farbe zum Färben · ✘ einen süßen Sirup · ✘ einen festen Kleber für Holz
 3. Weil sich frisch geschnittenes Erlenholz **rot wie Blut** färbt, galt die Erle früher als **Hexen- und Teufelsbaum**, der Unglück bringt. Prüfen: Die Farbe kommt nur von Stoffen im Holz, die an der **Luft** reagieren. Das Holz ist **ganz normal** zu gebrauchen.
    - Frage: Warum färbt sich frisches Erlenholz rot?
    - ✔ Stoffe im Holz reagieren mit der Luft. · ✘ Der Baum blutet wie ein Tier. · ✘ Das Holz ist verhext.
    
-Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald, Auf-den-Stock-Setzen, gutes Stockausschlagvermögen) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (an Gewässern noch heute zur Brennholzgewinnung auf den Stock gesetzt) sowie Beitrag zur Heilkunde (Erlenrinde und -blätter in der Erfahrungsheilkunde); Bundesnaturschutzgesetz § 39 Abs. 5 Satz 1 Nr. 2 (Verbot vom 1. März bis 30. September); Wikipedia „Schwarz-Erle“ (Rinde zum Gerben und Gurgeln; frisch geschnittenes Holz verfärbt sich durch Oxidation rot; Volksglaube Hexen und Teufel).
+Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald, Auf-den-Stock-Setzen, gutes Stockausschlagvermögen) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (an Gewässern noch heute zur Brennholzgewinnung auf den Stock gesetzt); Bundesnaturschutzgesetz § 39 Abs. 5 Satz 1 Nr. 2 (Verbot vom 1. März bis 30. September); Schutzgemeinschaft Deutscher Wald, Steckbrief „Schwarzerle“ (Regierungspräsidium Freiburg: dunkle Rinde früher zum Färben von Leder); ARTECHNE (Universität Utrecht) „Das Farbbüechlin“, Codex 431, 1550 bis 1600 (schwarze Farbe aus Erlenrinde mit Hammerschlag und Eisenfeilspänen); Wikipedia „Schwarz-Erle“ (Rinde zum Gerben; frisch geschnittenes Holz verfärbt sich durch Oxidation rot; Volksglaube Hexen und Teufel).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Siehst du an Erlen am Bach **schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine absterbende Krone, kann das die **Wurzelhalsfäule** sein. Melde es dem **Forstamt** oder dem Gewässer-Unterhalter. Der Erreger kam vermutlich mit **kranken Pflanzen aus Baumschulen**. Darum nur **geprüfte** Erlen an Bäche pflanzen.

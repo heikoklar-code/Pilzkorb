@@ -57,7 +57,7 @@ Quellen: NABU „Hagebuttenreiche Rosen im Naturgarten“ (Vögel nutzen Hagebut
 1. **Entkernen:** Stiel und Kelchrest abschneiden, die Frucht **halbieren** und Kerne und Härchen mit einem kleinen Löffel **herauskratzen**. Danach die Hälften **gut abspülen**. Handschuhe schützen vor den juckenden Härchen.
    - Frage: Was tust du nach dem Auskratzen der Hagebutten?
    - ✔ die Hälften gut abspülen, damit keine Härchen bleiben · ✘ die Kerne wieder hineinlegen · ✘ sie ungewaschen mit Härchen essen
-2. **Trocknen** für Tee: an der Luft etwa **drei Wochen** oder im Backofen bei **höchstens 50 °C**. Für Tee kann man die Kerne auch drinlassen, muss ihn dann aber durch ein **feines Sieb** gießen.
+2. **Trocknen** für Tee: an der Luft etwa **drei Wochen** oder im Backofen bei **höchstens 50 °C**. Für Tee kann man die Kerne auch drinlassen, muss ihn dann aber durch ein **feines Sieb** gießen. Wofür man Hagebutten früher als Hausmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Was musst du tun, wenn du Hagebuttentee mit Kernen machst?
    - ✔ ihn durch ein feines Sieb gießen · ✘ nichts, die Härchen lösen sich auf · ✘ den Tee kochen, bis er schwarz ist
 3. Frische Hagebutten enthalten sehr viel **Vitamin C**: etwa **1.250 mg in 100 g**, eine Zitrone nur etwa 50 mg. Vitamin C ist aber **empfindlich gegen Hitze**. Wer viel davon behalten will, verarbeitet schonend und trocknet nicht zu heiß.
@@ -73,11 +73,11 @@ Quellen: Utopia „Hagebutten entkernen: So geht es am einfachsten“ (halbieren
 2. Eine alte Regel sagt: **„Hagebutten erst nach dem ersten Frost ernten.“** Prüfen wir das: Nach Frost werden sie **weicher und süßer**, gut für Mark. **Vitamin C** haben sie aber **vor dem Frost** am meisten. Den Frost kann man auch im **Gefrierfach** nachmachen.
    - Frage: Wann haben Hagebutten am meisten Vitamin C?
    - ✔ vor dem ersten Frost · ✘ erst nach vielen Frostnächten · ✘ wenn sie braun und matschig sind
-3. **Hagebuttenpulver** gilt als Hausmittel gegen **Gelenkschmerzen**. Einige Studien deuten auf eine leichte Schmerzlinderung bei Arthrose hin. Die Belege sind aber schwach, und mehrere Studien bezahlte der Hersteller. Ein Heilmittel ist es nicht. Bei Gelenkschmerzen geht man zum Arzt.
-   - Frage: Was weiß man über Hagebuttenpulver bei Gelenkschmerzen?
-   - ✔ Es gibt nur schwache Hinweise, kein sicherer Beweis. · ✘ Es heilt Arthrose sicher. · ✘ Es ist erwiesen völlig wirkungslos und giftig.
+3. Aus den Kernen, die beim Entkernen übrig bleiben, macht man seit alter Zeit **Kernlestee**: die Kerne **trocknen**, im Mörser **zerstoßen** und etwa **zehn Minuten kochen**. Wegen der Härchen gießt man ihn durch ein **sehr feines Sieb** oder ein Tuch. So wird von der Hagebutte fast nichts weggeworfen.
+   - Frage: Was kann man aus übrig gebliebenen Hagebuttenkernen machen?
+   - ✔ Kernlestee, gut abgeseiht durch ein feines Sieb · ✘ Mehl für Brot, mit allen Härchen · ✘ nichts, die Kerne sind tödlich giftig
 
-Quellen: Wikipedia „Hagebuttenmark“ (Hägenmark, Hiffenmark, weich werden lassen, durch ein Sieb streichen); DPMA, Beschluss zu „Hiffenmark“ (fränkischer Mundartbegriff); Ökotest „Hagebutten ernten und verarbeiten: Warum der erste Frost von Vorteil ist“ (vor dem Frost mehr Vitamin C, danach süßer); DocCheck „Arthrose: heilsame Hagebutte?“; Universitätsklinikum Freiburg „Hagebutte Update“ (Beweiskraft mäßig); Deutsche Gesellschaft für Rheumatologie „Rosa canina“ (Studien vom Hersteller gesponsert).
+Quellen: Wikipedia „Hagebuttenmark“ (Hägenmark, Hiffenmark, weich werden lassen, durch ein Sieb streichen); DPMA, Beschluss zu „Hiffenmark“ (fränkischer Mundartbegriff); Ökotest „Hagebutten ernten und verarbeiten: Warum der erste Frost von Vorteil ist“ (vor dem Frost mehr Vitamin C, danach süßer); Utopia „Hagebutten entkernen: So geht es am einfachsten“ (Kernlestee: getrocknete Kerne im Mörser zerstoßen, zehn Minuten kochen); Ökotest „Hagebutten ernten und verarbeiten“ (Tee mit Kernen durch ein möglichst feines Sieb).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wer Platz hat, pflanzt eine **heimische Wildrose** wie die Hundsrose in die Hecke. Sie bringt Blüten für Insekten, Hagebutten für Mensch und Vogel und dornigen Schutz für Nester. Eine Hundsrose braucht aber **viel Platz**, etwa 10 m².

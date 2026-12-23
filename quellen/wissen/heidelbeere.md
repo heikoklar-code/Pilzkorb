@@ -67,17 +67,17 @@ Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kultu
 Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bayerisches Landesamt für Gesundheit (LGL); Ökotest „Beeren im Wald: Wie gefährlich ist der Fuchsbandwurm?“; Bundeszentrum für Ernährung.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher machte man Heidelbeeren **ohne viel Zucker haltbar**: Man füllte sie in Gläser oder Flaschen und kochte sie **im eigenen Saft** im Wasserbad ein. So gab es auch im Winter Früchte.
+1. Früher machte man Heidelbeeren **ohne viel Zucker haltbar**: Man füllte sie in Gläser oder Flaschen und kochte sie **im eigenen Saft** im Wasserbad ein. So gab es auch im Winter Früchte. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wie machte man Heidelbeeren früher ohne viel Zucker haltbar?
    - ✔ in Gläsern im eigenen Saft einkochen · ✘ in Salz einlegen · ✘ offen im Keller lagern
-2. Früher trank man **Tee aus Heidelbeer-Blättern**, zum Beispiel gegen hohen Blutzucker. Heute raten Fachleute davon ab: Eine Wirkung ist nicht belegt, und die Blätter enthalten Stoffe, die auf Dauer schaden können. Altes Wissen muss man also auch prüfen.
-   - Frage: Was gilt heute für Tee aus Heidelbeer-Blättern?
-   - ✔ Fachleute raten davon ab, weil er auf Dauer schaden kann. · ✘ Er heilt sicher die Zuckerkrankheit. · ✘ Man soll ihn jeden Tag trinken.
-3. Ein altes Hausmittel: **Getrocknete** Heidelbeeren helfen bei leichtem Durchfall, weil sie Gerbstoffe enthalten. **Frische** Beeren wirken eher leicht abführend. Dauert der Durchfall länger als drei Tage, zum Arzt gehen.
-   - Frage: Welche Heidelbeeren nahm man früher bei Durchfall?
-   - ✔ getrocknete · ✘ frische, möglichst viele · ✘ unreife grüne
+2. In alten Rezepten hat die Heidelbeere viele Namen: **Blaubeere**, **Bickbeere**, **Schwarzbeere** (vor allem in Bayern und Österreich) oder **Heubeere** (in Süddeutschland und der Schweiz). Gemeint ist meist dieselbe Waldbeere. Vorsicht: „Schwarzbeere“ kann auch Brombeeren oder Schwarze Johannisbeeren meinen.
+   - Frage: Was ist mit „Bickbeeren“ in einem alten Rezept gemeint?
+   - ✔ Heidelbeeren · ✘ Preiselbeeren · ✘ Holunderbeeren
+3. Ein alter Handgriff für den Vorrat ist das **Dörren**: Heidelbeeren bei etwa **40 bis 50 °C** viele Stunden trocknen, bis sie fest und schrumpelig sind. Im Backofen klemmt man einen **Holzlöffel in die Tür**, damit die Feuchtigkeit entweichen kann. Erst **ganz trocken** in ein dichtes Glas füllen, sonst schimmeln sie.
+   - Frage: Warum klemmt man beim Dörren im Backofen einen Holzlöffel in die Tür?
+   - ✔ damit die Feuchtigkeit entweichen kann · ✘ damit die Beeren blauer werden · ✘ damit der Ofen schneller heiß wird
 
-Quellen: Europäische Arzneimittel-Agentur (EMA), „Getrocknete Heidelbeeren“; Apotheken Umschau „Heidelbeere – mildes Mittel gegen Durchfall“; onmeda „Heidelbeere“; Bundeszentrum für Ernährung „Einkochen“.
+Quellen: Bundeszentrum für Ernährung „Einkochen“; Utopia „Gibt es einen Unterschied zwischen Heidelbeeren und Blaubeeren?“ und infranken.de „Blaubeere, Heidelbeere, Schwarzbeere: Wo liegt der Unterschied?“ (regionale Namen, Schwarzbeere auch für andere dunkle Beeren); gartenjournal.net „Heidelbeeren trocknen“ (40 bis 50 °C, 8 bis 12 Stunden); Stiftung Warentest „Dörrautomaten im Test“ (Holzlöffel in der Backofentür).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Heidelbeeren im eigenen Garten** wachsen nur in **saurem Boden** (pH-Wert etwa 4 bis 5). Normale Gartenerde ist zu kalkhaltig. Man nimmt **torffreie** Rhododendron- oder Moorbeet-Erde, mulcht mit Rindenstücken und gießt mit **Regenwasser**, denn Leitungswasser enthält oft Kalk. Torffrei ist wichtig, weil für Torf Moore zerstört werden.

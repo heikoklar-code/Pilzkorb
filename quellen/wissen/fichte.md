@@ -54,9 +54,9 @@ Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; obi.at „Tanne
 Quellen: Thünen-Institut „Bundeswaldinventur 2022“ (20,9 % der Waldfläche, 460.000 ha Verlust); Sachsen „BWI4 Ergebnisse“ (Sturm ab 2017, Dürre 2018–2022); cleanthinking.de „Deutschland hat seit 2012 ein Sechstel seiner Fichtenfläche verloren“ (Buchdrucker, Ausharzen); SDW-Steckbrief „Fichte“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Aus **Maiwipfeln** kocht man **Maiwipfelsirup**. In Franken gilt er als altes Hausmittel bei **Husten**.
-   - Frage: Wofür nutzte man Maiwipfelsirup früher?
-   - ✔ als Hausmittel bei Husten · ✘ als Klebstoff · ✘ als Farbe
+1. Für **Maiwipfelsirup** nach fränkischer Art schichtet man die jungen Triebe abwechselnd mit der **doppelten Menge Zucker** in ein Glas. Es steht zwei bis drei Wochen am sonnigen Fenster, dann seiht man die Flüssigkeit durch ein sauberes Tuch ab. Wofür man ihn früher als Hausmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Wie macht man Maiwipfelsirup nach fränkischer Art?
+   - ✔ Triebe mit Zucker schichten, ziehen lassen und abseihen · ✘ Triebe in Öl einlegen und sofort essen · ✘ ganze Äste kochen, bis sie weich sind
 2. Maiwipfel sammelt man **sparsam**: nur so viele wie nötig, verteilt auf **mehrere Bäume** und **nie von kleinen, jungen Bäumen**. Im Wald fragt man den Förster oder Waldbesitzer.
    - Frage: Wie sammelst du Maiwipfel richtig?
    - ✔ wenige, von mehreren großen Bäumen, mit Erlaubnis · ✘ alle Spitzen eines kleinen Bäumchens · ✘ ganze Äste abbrechen
@@ -64,7 +64,7 @@ Quellen: Thünen-Institut „Bundeswaldinventur 2022“ (20,9 % der Waldfläche,
    - Frage: Wofür wird Fichtenholz viel genutzt?
    - ✔ als Bauholz, zum Beispiel für Dachstühle · ✘ für Fensterglas · ✘ als Viehfutter
    
-Quellen: inFranken „Klassischer fränkischer Maiwipfelsirup“ (Hustenmittel); gartenjournal.net „Fichte essen“ (sparsam, mehrere Bäume, nicht von jungen Bäumen); Schmeck den Süden „Tannen-Fichtennadel-Sirup“ (nur mit Erlaubnis des Försters); SDW-Steckbrief „Fichte“ (Bauholz).
+Quellen: inFranken „Klassischer fränkischer Maiwipfelsirup“ (Triebe mit doppelter Menge Zucker schichten, zwei bis drei Wochen am sonnigen Fenster, durch ein Tuch filtern); gartenjournal.net „Fichte essen“ (sparsam, mehrere Bäume, nicht von jungen Bäumen); Schmeck den Süden „Tannen-Fichtennadel-Sirup“ (nur mit Erlaubnis des Försters); SDW-Steckbrief „Fichte“ (Bauholz).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Förster nannten die Fichte lange den **„Brotbaum“** der Forstwirtschaft, weil sie schnell wächst und viel Holz liefert. Heute weiß man, dass **reine Fichtenwälder** im Flachland sehr anfällig sind.

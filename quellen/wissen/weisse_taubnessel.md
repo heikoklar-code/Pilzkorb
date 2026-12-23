@@ -57,27 +57,27 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Nektar für Hummeln und Bien
 1. **Junge Triebe und Blätter** isst man roh im Salat oder gedünstet **wie Spinat**, in Suppe und Auflauf. Anders als die Brennnessel muss man sie dafür nicht erst blanchieren.
    - Frage: Wie kann man junge Taubnessel-Blätter essen?
    - ✔ roh im Salat oder gedünstet wie Spinat · ✘ nur nach stundenlangem Kochen · ✘ gar nicht, sie sind giftig
-2. Die **Blüten** schmecken süß nach Honig. Man zupft sie einzeln ab und streut sie über **Salat und Süßspeisen** oder gibt sie in Getränke.
+2. Die **Blüten** schmecken süß nach Honig. Man zupft sie einzeln ab und streut sie über **Salat und Süßspeisen** oder gibt sie in Getränke. Wofür man die Blüten früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Wie schmecken die Blüten der Weißen Taubnessel?
    - ✔ süß nach Honig · ✘ scharf wie Pfeffer · ✘ bitter wie Galle
-3. Für **Tee** trocknet man die Blüten luftig im **Schatten**. Als Tee werden sie traditionell bei leichten Reizungen in **Mund und Rachen** und bei leichten Hautentzündungen genutzt. Gute Studien zur Wirkung gibt es kaum. In **Schwangerschaft und Stillzeit** besser verzichten.
-   - Frage: Wann verzichtet man besser auf Taubnesseltee als Heilmittel?
-   - ✔ in Schwangerschaft und Stillzeit · ✘ wenn es draußen regnet · ✘ wenn man Durst hat
+3. Die Blätter schmecken **mild**, manche finden sogar leicht **pilzartig**. Darum passen sie gut in herzhafte Gerichte, zum Beispiel mit Kartoffelscheiben und Käse überbacken als **Gratin** oder statt Spinat in einer **Füllung**.
+   - Frage: In welches Gericht passen Taubnessel-Blätter gut?
+   - ✔ in ein Kartoffelgratin oder eine Füllung statt Spinat · ✘ in Vanilleeis mit Schokolade · ✘ nur roh in Limonade
 
-Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Triebe, Blätter, Blüten in Salat, Getränke, Süßspeisen); gartenjournal.net „Taubnessel“ (wie Spinat) und „Taubnesselblüten“; PTA heute „Weiße Taubnessel“ (Kommission E: nur die Blüten); Altmeyers Enzyklopädie „Lamii albi flos“; Southern Cross University, Medicinal Plant Monograph „Lamium album“ (wenig Belege); vital.ly (Schwangerschaft und Stillzeit).
+Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Triebe, Blätter, Blüten in Salat, Getränke, Süßspeisen); gartenjournal.net „Taubnessel“ (wie Spinat) und „Taubnesselblüten“; EGK Gesundheitskasse, Newsletter April 2018 „Echte Taubnessel“ (Blätter mit Kartoffelscheiben und Reibkäse überbacken); Utopia „Taubnessel: Anwendung in der Küche“ (Geschmack mild, leicht pilzartig).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Viele Großeltern kennen es aus der Kindheit: Man zupft eine Blüte ab und **saugt den süßen Nektar** aus dem Ende. Das ist harmlos. Nur Blüten nehmen, die **sicher von der Weißen Taubnessel** stammen, und nur dort, wo nicht gespritzt wird.
    - Frage: Darf man den Nektar aus Taubnessel-Blüten saugen?
    - ✔ Ja, wenn man die Pflanze sicher kennt und dort nicht gespritzt wird. · ✘ Nein, der Nektar ist giftig. · ✘ Ja, bei jeder weißen Blüte am Wegrand.
-2. Früher nannte man den Tee ein Mittel gegen „**Weißfluss**“ (Ausfluss bei Frauen). Ausfluss kann eine **Infektion** sein, die behandelt werden muss. Dann geht man zur **Frauenärztin oder zum Frauenarzt**, statt nur Tee zu trinken.
-   - Frage: Was tust du bei ungewöhnlichem Ausfluss?
-   - ✔ zur Frauenärztin oder zum Frauenarzt gehen · ✘ nur Taubnesseltee trinken und abwarten · ✘ gar nichts, das vergeht immer
-3. Ein altes Hausmittel sind **Umschläge und Sitzbäder** mit Taubnessel-Tee bei leichten Hautreizungen. Das ist überliefert, aber kaum untersucht. Nässt oder eitert eine Stelle, wird sie rot und heiß oder kommt Fieber dazu, geht man **zum Arzt**.
-   - Frage: Wann reicht ein Taubnessel-Umschlag nicht mehr aus?
-   - ✔ wenn die Stelle eitert, heiß wird oder Fieber dazukommt · ✘ bei einem kleinen trockenen Kratzer · ✘ nie, er hilft immer
+2. Eine alte Regel sagt: **„Wer die Brennnessel fest anpackt, wird nicht gebrannt.“** Prüfen: Das stimmt nur zum Teil. Die Brennhaare zeigen nach oben. Streift man **fest von unten nach oben**, legen sie sich an, ohne abzubrechen. Sicher ist das nicht, darum lieber **Handschuhe**. Bei der Taubnessel braucht man das alles nicht.
+   - Frage: Wie fasst man eine Brennnessel am ehesten an, ohne gebrannt zu werden?
+   - ✔ fest und von unten nach oben streifen · ✘ ganz sanft von oben nach unten streicheln · ✘ mit nassen Händen kurz antippen
+3. Eine alte Angst lautet: **„Wegen des Fuchsbandwurms darf man nichts aus Bodennähe roh essen.“** Prüfen: Der Weg über Kräuter und Beeren gilt als **selten** und ist kaum belegt. Wichtiger ist **Händewaschen** nach Garten- und Erdarbeit. Bodennahe Kräuter **gründlich waschen** senkt das Risiko weiter, **Kochen** tötet die Eier sicher ab. **Einfrieren** tut das nicht.
+   - Frage: Was tötet Fuchsbandwurm-Eier an Kräutern sicher ab?
+   - ✔ Kochen · ✘ Einfrieren · ✘ kurz in kaltes Wasser legen
 
-Quellen: gartenjournal.net „Taubnesselblüten“ (Nektar aussaugen); LfL Bayern „Wildkräuter: Taubnessel“ (Nektar bei Kindern beliebt); PTA heute „Weiße Taubnessel bei Weißfluss und Atemwegskatarrhen“; Altmeyers Enzyklopädie „Lamii albi flos“ (äußerlich als Umschlag und Sitzbad); Southern Cross University „Lamium album“ (wenig Belege).
+Quellen: gartenjournal.net „Taubnesselblüten“ (Nektar aussaugen); LfL Bayern „Wildkräuter: Taubnessel“ (Nektar bei Kindern beliebt); Roche, EXPERIO@home Ausgabe 58 (Brennhaare zeigen nach oben, Stängel fest von unten nach oben anfassen); gartenjournal.net „Brennnessel: Brennhaare“ (von unten nach oben abstreifen); Stuttgarter Zeitung „Was hilft gegen Brennnessel?“ (braucht Übung); Pharmazeutische Zeitung „Was zum Fuchsbandwurm bekannt ist“ (nach RKI-Ratgeber vor allem über die Hände; Waschen sinnvoll; Erhitzen auf mindestens 60 °C tötet die Eier, Einfrieren nicht); Stiftung Warentest „Fuchsbandwurm: Keine Bange vor wilden Beeren“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Für die Küche **zupft man nur einzelne Blüten** und Triebspitzen und lässt die Pflanzen stehen. So bleibt Nektar für die Hummeln übrig.
@@ -92,4 +92,4 @@ Quellen: gartenjournal.net „Taubnesselblüten“ (Nektar aussaugen); LfL Bayer
 
 Quellen: LfL Bayern „Wildkräuter: Taubnessel“; NABU „Die Brennnessel im Porträt“ (wilde Ecke); Bundesnaturschutzgesetz § 39 Absatz 3 (Handstrauß-Regel).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)

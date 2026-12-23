@@ -57,14 +57,14 @@ Quellen: naturadb.de „Rubus fruticosus“ (Nektar 3/4, Pollen 3/4, 53 Wildbien
 1. Brombeeren sind **sehr empfindlich**. Man pflückt sie in **flache Gefäße** und isst oder verarbeitet sie am besten **am selben oder nächsten Tag**.
    - Frage: Wie lange halten frische Brombeeren?
    - ✔ nur kurz, am besten gleich verarbeiten · ✘ einen Monat bei Zimmerwärme · ✘ ein Jahr im Korb
-2. Die Blätter für Tee sammelt man **zur Blütezeit** und trocknet sie. Getrocknete, **nicht fermentierte** Blätter enthalten mehr Gerbstoffe als fermentierte.
+2. Die Blätter für Tee sammelt man **zur Blütezeit** und trocknet sie. Getrocknete, **nicht fermentierte** Blätter enthalten mehr Gerbstoffe als fermentierte. Wofür man die Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Wann sammelt man Brombeerblätter für Tee?
    - ✔ zur Blütezeit · ✘ im Winter, wenn sie braun sind · ✘ nie, sie sind giftig
-3. Aus jungen **Brombeerblättern** macht man Tee. Ihre **Gerbstoffe** helfen nachweislich bei leichtem **Durchfall**. Für andere Heilversprechen gibt es keinen Beleg.
-   - Frage: Wobei hilft Brombeerblättertee nachweislich?
-   - ✔ bei leichtem Durchfall · ✘ gegen Knochenbrüche · ✘ gegen alle Krankheiten
+3. Zum **Einfrieren** legt man die Brombeeren **einzeln nebeneinander** auf ein Blech und friert sie etwa zwei bis drei Stunden vor. Erst dann kommen sie in Beutel oder Dosen. So kleben sie nicht zu einem Klumpen zusammen und halten **bis zu einem Jahr**.
+   - Frage: Wie friert man Brombeeren ein, damit sie nicht zusammenkleben?
+   - ✔ erst einzeln auf einem Blech vorfrieren, dann in Beutel füllen · ✘ nass in eine Tüte drücken und einfrieren · ✘ mit viel Wasser in eine Dose geben
    
-Quellen: Ökotest „Wie lange kann man Brombeeren gut lagern?“; REWE Lexikon „Brombeeren“; Altmeyers (Ernte zur Blütezeit); PTAheute „Heimische Heilpflanzen: Brombeere – Blätter gegen Durchfall“; Altmeyers „Rubi fruticosi folium“.
+Quellen: Ökotest „Wie lange kann man Brombeeren gut lagern?“; REWE Lexikon „Brombeeren“; Altmeyers (Ernte zur Blütezeit); Altmeyers „Rubi fruticosi folium“; Utopia „Brombeeren einfrieren: Diesen Trick solltest du kennen“ (einzeln auf dem Blech vorfrieren); gartenjournal.net „Brombeeren einfrieren“ (etwa drei Stunden vorfrieren, bis zu 12 Monate haltbar).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher machte man aus **fermentierten Brombeerblättern** einen **Ersatz für schwarzen Tee**, ganz ohne Koffein. Schon 1920 wurde dafür ein Verfahren angemeldet.
@@ -73,11 +73,11 @@ Quellen: Ökotest „Wie lange kann man Brombeeren gut lagern?“; REWE Lexikon 
 2. Beim „Fermentieren“ werden die Blätter **zerkleinert**, leicht feucht in ein Tuch gewickelt und **zwei bis drei Tage warm** gelagert, dann getrocknet. Täglich nachsehen, damit nichts schimmelt.
    - Frage: Was tut man beim Fermentieren von Brombeerblättern zuerst?
    - ✔ die Blätter zerkleinern · ✘ sie kochen, bis sie zerfallen · ✘ sie salzen
-3. Aus der Volksmedizin stammt das **Gurgeln** mit lauwarmem Brombeerblättertee bei **Entzündungen im Mund**. Gut belegt ist die Wirkung nicht. Bei starken oder anhaltenden Beschwerden geht man zum Arzt.
-   - Frage: Wofür gurgelte man früher mit Brombeerblättertee?
-   - ✔ bei Entzündungen im Mund · ✘ gegen Sonnenbrand am Rücken · ✘ gegen Heimweh
+3. Eine alte Regel sagt: **„Beeren unter Kniehöhe nicht essen, wegen dem Fuchsbandwurm.“** Prüfen: ⚠ Ob man sich über Waldbeeren ansteckt, ist **nicht geklärt**, und die Krankheit ist selten. Wer sicher sein will, **wäscht** die Beeren gründlich oder **erhitzt** sie über 60 °C, zum Beispiel als Marmelade. **Einfrieren** tötet die Eier **nicht**.
+   - Frage: Was macht Wurmeier an Waldbeeren sicher unschädlich?
+   - ✔ Erhitzen über 60 °C, zum Beispiel als Marmelade · ✘ Einfrieren in der Gefriertruhe · ✘ Kurz in die Sonne legen
    
-Quellen: Altmeyers „Rubi fruticosi folium“ (fermentierte Blätter, koffeinfreier Schwarztee-Ersatz); Patent AT87136B (1920, Tee-Ersatz aus Brombeerblättern); Gelbe Seiten „Tee fermentieren – gar nicht so schwer“; Utopia „Brombeerblättertee: Anwendung und Wirkung“ (Gurgeln); fitbook „Brombeerblättertee Wirkung“ (Studienlage dünn).
+Quellen: Altmeyers „Rubi fruticosi folium“ (fermentierte Blätter, koffeinfreier Schwarztee-Ersatz); Patent AT87136B (1920, Tee-Ersatz aus Brombeerblättern); Gelbe Seiten „Tee fermentieren – gar nicht so schwer“; Robert Koch-Institut, Ratgeber „Echinokokkose“ (Übertragung über Waldbeeren und Pilze nicht geklärt, vor allem über die Hände); Ökotest „Beeren und Pilze im Wald: Wie gefährlich ist der Fuchsbandwurm wirklich?“ (Waldbeeren bisher nicht als Risikofaktor erkannt, Waschen senkt das Risiko, Erhitzen ab 60 °C, Einfrieren tötet die Eier nicht); AOK „Fuchsbandwurm: Übertragung und Symptome“ (über 60 °C erhitzen); Ärzte Zeitung „Fuchsbandwurm durch Waldbeeren: Gesicherte Daten gibt es nicht“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Brombeergebüsche und Hecken darf man **vom 1. März bis 30. September nicht radikal zurückschneiden**, wegen der Brutzeit. Erlaubt sind nur schonende Pflegeschnitte.

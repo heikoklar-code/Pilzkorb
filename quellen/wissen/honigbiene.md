@@ -73,11 +73,11 @@ Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsb
 2. Alte Imker-Weisheit: **Ruhig bleiben**, nicht schlagen und nicht pusten. Atem, hektische Bewegungen und starker Duft reizen Bienen. Der Imker nutzt **Rauch**: Dann füllen sich die Bienen mit Honig und werden ruhiger.
    - Frage: Was tust du, wenn eine Biene um dich herumfliegt?
    - ✔ ruhig bleiben und langsam weggehen · ✘ nach ihr schlagen · ✘ sie wegpusten
-3. Honig wurde seit alter Zeit **auf Wunden** gelegt. Heute gibt es dafür **medizinischen Honig** aus der Apotheke. Honig aus dem Glas gehört nicht auf offene Wunden, denn er kann Keime enthalten.
-   - Frage: Welchen Honig nimmt man heute für Wunden?
-   - ✔ medizinischen Honig aus der Apotheke · ✘ jeden Honig aus dem Glas · ✘ gar keinen, Honig schadet Wunden immer
+3. Ein alter Spruch sagt: **„Honig verdirbt nie.“** Prüfen: Fast richtig. Gut verschlossen hält er jahrelang. Steht das Glas aber offen, zieht Honig **Wasser aus der Luft**. Wird er zu feucht, kann er **gären** und sauer schmecken. Darum das Glas immer gut schließen. Wofür man Honig früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Was kann passieren, wenn ein Honigglas lange offen steht?
+   - ✔ Er zieht Wasser an und kann gären. · ✘ Er wird mit der Zeit immer süßer. · ✘ Nichts, Honig verdirbt nie.
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; Apotheken Umschau „Honig bei Wunden“; Merkblätter der Feuerwehren zu Bienenschwärmen.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; LAVES Bieneninstitut Celle „Wassergehalt im Honig“ (über 18 % Wasser gärungsgefährdet, schlecht verschlossener Honig zieht Wasser); CORRECTIV Faktencheck „Honig kann verderben, aber er ist sehr lange haltbar“ (2020); Merkblätter der Feuerwehren zu Bienenschwärmen.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die größte Gefahr ist die **Varroamilbe**. Sie stammt aus Asien und wurde 1977 zum ersten Mal in Deutschland gefunden. Heute sitzt sie in jedem Bienenvolk. Imker müssen ihre Völker jedes Jahr dagegen behandeln, sonst sterben sie.

@@ -67,17 +67,17 @@ Quellen: Wikipedia „Gundermann“ (keine Vergiftungen beim Menschen bekannt, g
 Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Würzkraut für pikante und süße Speisen und Getränke, Blätter und Blüten in geringen Mengen); NABU „Gundermann“ (wie Spinat, Pfannengemüse, Blüten im Salat); Wikipedia „Gundermann“ (Ausläufer).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Bevor es **Hopfen** gab, nahm man Gundermann zum **Würzen und Haltbarmachen von Bier**.
+1. Bevor es **Hopfen** gab, nahm man Gundermann zum **Würzen und Haltbarmachen von Bier**. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wofür nutzte man Gundermann, bevor es Hopfen gab?
    - ✔ zum Würzen und Haltbarmachen von Bier · ✘ zum Färben von Leder · ✘ als Kleber für Holz
 2. Junge Gundermann-Blätter gehörten zu den Kräutern, die man im Frühling, etwa am **Gründonnerstag**, als **Gemüse** kochte. Nach dem langen Winter war das frisches Grün aus dem eigenen Garten.
    - Frage: Wann kochte man Gundermann früher traditionell als Gemüse?
    - ✔ im Frühling, etwa am Gründonnerstag · ✘ nur zu Weihnachten · ✘ nur im Hochsommer
-3. „Gund“ ist ein altes Wort für **Eiter**. Man legte das Kraut früher auf **eitrige Wunden**. Das ist heute **kein guter Rat**: Eitrige, schlecht heilende Wunden gehören zum **Arzt**.
-   - Frage: Was tust du heute bei einer eitrigen Wunde?
-   - ✔ zum Arzt gehen · ✘ Gundermann darauf binden und abwarten · ✘ die Wunde mit Erde abdecken
+3. Früher pflückte man Gundermann einfach im Rasen und am Weg. Heute schaut man vorher genau hin: nicht an **stark befahrenen Straßen**, nicht auf **Hundewiesen** und nicht dort, wo **Spritzmittel** oder Unkrautvernichter ausgebracht wurden. Zu Hause wäscht man die Kräuter gründlich.
+   - Frage: Wo sammelst du Gundermann lieber nicht?
+   - ✔ auf Hundewiesen und an stark befahrenen Straßen · ✘ unter Hecken im eigenen, ungespritzten Garten · ✘ am ruhigen Waldrand abseits der Wege
 
-Quellen: Wikipedia „Gundermann“ (Bierwürze vor dem Hopfen, Gemüse am Gründonnerstag, Name vielleicht von „Eiter“); LfL Bayern „Gundermann“ (Kotzi, 2022: früher äußerlich bei eitrigen Wunden, „Gund“ alter Begriff für Eiter); NABU „Gundermann“ (Heilkunde nur überliefert).
+Quellen: Wikipedia „Gundermann“ (Bierwürze vor dem Hopfen, Gemüse am Gründonnerstag); Deutscher Alpenverein „Tipps zum Sammeln von Wildpflanzen“ (nicht nahe bewirtschafteter Flächen mit Chemie, abseits der Hunde-Gassirunden); Utopia „Wildkräuter sammeln, bestimmen, essen: 11 Tipps“ (nicht an stark befahrenen Straßen, nicht auf Hundewiesen, gründlich waschen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im Rasen ist der Gundermann **kein Feind**. Er ist eine frühe Futterquelle für Hummeln und Bienen. Wer ihn blühen lässt, hilft den Insekten im Frühling.

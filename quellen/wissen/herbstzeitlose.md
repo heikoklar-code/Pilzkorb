@@ -67,17 +67,17 @@ Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger
 Quellen: SRF / Tox Info Suisse (sofort anrufen, Nachweis im Blut oder Urin); BfR „Verwechslungsgefahr bei Bärlauch“; AGES Infoblatt „Herbstzeitlose“ (Ausstechen, Weidekontrolle, Futteruntersuchung); Bayerische Akademie für Naturschutz (ANL) „ANLiegen Natur“ 44 (2022) und 45 (2023) zur Herbstzeitlose.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus der Herbstzeitlose stammt ein **echtes Arzneimittel**: Colchicin hilft bei Gichtanfällen. Aber nur als genau abgemessene Tablette vom Arzt. Wer die Pflanze selbst als Mittel nimmt, **vergiftet sich**.
-   - Frage: Darf man die Herbstzeitlose als Hausmittel gegen Gicht nehmen?
-   - ✔ Nein, nur der Arzt verordnet Colchicin genau abgemessen. · ✘ Ja, ein Tee aus den Blüten ist harmlos. · ✘ Ja, ein paar Blätter am Tag.
-2. Manche glauben, im **Herbst ohne Blätter** sei sie harmlos. Das ist ein **gefährlicher Irrtum**: Gerade Blüten und Samen enthalten besonders viel Gift. Kinder pflücken die hübschen lila Blüten gern.
+1. **Schafe und Ziegen** gelten als **weniger empfindlich** und fressen manchmal Herbstzeitlose, ohne sichtbar krank zu werden. Harmlos ist das trotzdem nicht: Das Gift kann in ihre **Milch** übergehen. Wer eigene Milchtiere hält, hält Weide und Heu darum frei von Herbstzeitlosen.
+   - Frage: Eine Ziege hat Herbstzeitlose gefressen und wirkt gesund. Was musst du wissen?
+   - ✔ Das Gift kann trotzdem in ihre Milch übergehen. · ✘ Dann ist auch ihre Milch sicher harmlos. · ✘ Ihre Milch wird davon besonders gesund.
+2. Manche glauben, im **Herbst ohne Blätter** sei sie harmlos. Das ist ein **gefährlicher Irrtum**: Gerade Blüten und Samen enthalten besonders viel Gift. Kinder pflücken die hübschen lila Blüten gern. Wofür man ihr Gift heute als Arznei nutzt, erfährst du in der Heilkunde.
    - Frage: Sind die lila Blüten der Herbstzeitlose im Herbst harmlos?
    - ✔ Nein, Blüten und Samen sind besonders giftig. · ✘ Ja, ohne Blätter ist sie ungiftig. · ✘ Ja, nur die Frühlingsblätter sind giftig.
 3. Eine alte Bauernregel sagt: „Das Vieh rührt sie nicht an.“ Das stimmt nur **auf der Weide**. Im Heu und in der Silage fressen die Tiere sie mit. Das Gift bleibt beim Trocknen, Silieren und Lagern erhalten.
    - Frage: Stimmt der Satz „Das Vieh rührt die Herbstzeitlose nicht an“?
    - ✔ Nur auf der Weide, im Heu fressen Tiere sie mit. · ✘ Ja, immer und überall. · ✘ Ja, weil sie im Heu ungiftig wird.
 
-Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Hamburg, Botanischer Sondergarten „Herbstzeitlose“ (etwa 5 g Samen tödlich); Universität Frankfurt, Publikation „Colchicum autumnale“ (Gehalt in Blüten und Samen am höchsten); Veterinärmedizinische Universität Wien (Gift bleibt nach Trocknung, Silierung und Lagerung).
+Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Hamburg, Botanischer Sondergarten „Herbstzeitlose“ (etwa 5 g Samen tödlich); Universität Frankfurt, Publikation „Colchicum autumnale“ (Gehalt in Blüten und Samen am höchsten); Veterinärmedizinische Universität Wien (Gift bleibt nach Trocknung, Silierung und Lagerung) und Newsletter Tierernährung 2/2023 „Herbstzeitlose“ (Gift kann in die Milch der Tiere übergehen); ⚠ Schafe und Ziegen weniger empfindlich, ihre Milch enthält dann das Gift: Angabe eines Landwirtschafts-Faltblatts (ISIP „Herbstzeitlose im Grünland“), nur über Suchergebnisse gelesen.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Herbstzeitlose gehört zu **artenreichen, wenig gedüngten Wiesen**. Man rottet sie dort nicht aus, sondern **kennt sie**. Wer Bescheid weiß, kann neben ihr leben.

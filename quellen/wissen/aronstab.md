@@ -67,9 +67,9 @@ Quellen: Tox Info Suisse „Aronstab“ (rasches Brennen, Schwellung, Speichelfl
 Quellen: Tox Info Suisse „Aronstab“ (Reste entfernen, Mund spülen, kein Erbrechen; Haut und Augen 10 bis 15 Minuten spülen; größere Mengen melden); BfR „Giftpflanzen: Wie kann man sich schützen“ (kein Erbrechen, keine Milch, kein Salzwasser, Pflanzenteile mitnehmen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die getrocknete Knolle, die **Aronwurzel**, war früher ein Heilmittel. Heute wird sie in der Medizin **nicht mehr verwendet**, sie gilt nur noch als Giftpflanze. Alte Rezepte damit nicht nachmachen.
-   - Frage: Ist die Aronwurzel heute noch ein empfohlenes Hausmittel?
-   - ✔ Nein, sie gilt heute nur noch als Giftpflanze. · ✘ Ja, roh gegessen hilft sie bei Husten. · ✘ Ja, aber nur für Kinder.
+1. In alten Büchern liest man, die Knolle sei **Notnahrung**. In England machte man früher daraus durch vielfaches **Waschen, Kochen und Trocknen** Stärke, den „Portland-Sago“, und die Hände der Arbeiterinnen wurden dabei wund. Prüfen: **Nicht nachmachen**, die Knolle ist roh stark giftig. Wofür man den Aronstab früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
+   - Frage: Kann man die Knolle des Aronstabs als Notnahrung nutzen?
+   - ✔ Nein, sie ist giftig, alte Rezepte damit nicht nachmachen. · ✘ Ja, roh geschält ist sie ein gutes Wildgemüse. · ✘ Ja, einmal kurz abspülen reicht.
 2. „**Was die Vögel fressen, kann ich auch essen**“ ist ein **gefährlicher Irrtum**. Vögel vertragen manche Beeren, die für Menschen giftig sind. Rote Beeren am Waldboden nur essen, wenn man sie sicher kennt.
    - Frage: Ist eine Beere ungiftig, weil Vögel sie fressen?
    - ✔ Nein, Vögel vertragen manches, was für uns giftig ist. · ✘ Ja, Vögel fressen nie etwas Giftiges. · ✘ Ja, aber nur bei roten Beeren.
@@ -77,7 +77,7 @@ Quellen: Tox Info Suisse „Aronstab“ (Reste entfernen, Mund spülen, kein Erb
    - Frage: Ist Milch ein gutes Mittel bei Vergiftungen?
    - ✔ Nein, sie kann manche Gifte sogar schneller aufnehmen lassen. · ✘ Ja, Milch löscht jedes Gift. · ✘ Ja, je mehr Milch, desto besser.
 
-Quellen: Wikipedia „Gefleckter Aronstab“ (Aronwurzel früher Heilmittel, heute nicht mehr in Gebrauch); NABU „Stechpalme“ (für Menschen giftige Früchte, bei Drosseln beliebt); gartenjournal.net „Wilder Wein“ (für Menschen giftig, für Vögel Nahrung); BfR „Giftpflanzen: Wie kann man sich schützen“ (keine Milch).
+Quellen: NABU „Stechpalme“ (für Menschen giftige Früchte, bei Drosseln beliebt); gartenjournal.net „Wilder Wein“ (für Menschen giftig, für Vögel Nahrung); BfR „Giftpflanzen: Wie kann man sich schützen“ (keine Milch); Wikipedia (englisch) „Arum maculatum“ und plant-lore.com „Lords-and-ladies“ (Stärke aus den Knollen, Portland-Sago bis ins 19. Jahrhundert, Gerard: wunde, aufgesprungene Hände; nur durch wiederholtes Waschen und Trocknen, roh giftig); M. Grieve „A Modern Herbal: Cuckoo-pint“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Aronstab gehört in unsere **Laubwälder** und ist für die Mücken, die ihn bestäuben, wichtig. Man reißt ihn im Wald nicht aus, sondern **kennt ihn** und lässt ihn stehen.

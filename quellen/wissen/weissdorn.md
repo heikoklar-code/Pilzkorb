@@ -57,27 +57,27 @@ Quellen: NABU „Hecken aus heimischen Sträuchern“ (163 Insektenarten, 63 Vog
 1. Für **Mus** kocht man die Früchte mit etwas Wasser etwa **10 Minuten weich** und streicht sie dann **durch ein Sieb**. So bleiben die harten Kerne und die Schalen zurück. Weil das Mus mild und etwas mehlig ist, mischt man es gern mit säuerlichen Früchten wie Äpfeln.
    - Frage: Wie trennst du beim Weißdorn-Mus die Kerne ab?
    - ✔ Früchte weich kochen und durch ein Sieb streichen · ✘ jeden Kern einzeln mit der Pinzette ziehen · ✘ gar nicht, die Kerne werden beim Kochen weich
-2. **Blüten mit Blättern** sammelt man im **Mai**, wenn die ersten Blüten offen sind, an einem trockenen Tag. Man trocknet sie **luftig im Schatten** und bewahrt sie trocken und dunkel auf. Daraus macht man Tee.
-   - Frage: Wie trocknest du Weißdornblüten mit Blättern?
-   - ✔ luftig im Schatten · ✘ nass in einer Plastiktüte · ✘ in der prallen Sonne auf dem Asphalt
+2. Was beim **Heckenschnitt** anfällt, muss nicht in die Tonne. Locker am Gartenrand aufgeschichtet, wird daraus eine **Totholzhecke** (Benjeshecke). Darin finden **Igel, Erdkröten und Käfer** Unterschlupf. Stark zurückschneiden darf man eine Hecke nur **von Oktober bis Februar**.
+   - Frage: Was machst du mit dem Schnittgut einer Weißdornhecke?
+   - ✔ es locker als Totholzhecke am Gartenrand aufschichten · ✘ es mitten im Sommer im Garten verbrennen · ✘ es in den nächsten Bach werfen
 3. Weißdorn wächst oft an **Feldrändern und Straßen**. Dort können Spritzmittel und Abgase auf den Früchten sein. Man sammelt darum lieber **an ruhigen Waldrändern und Hecken**, abseits von Straßen und gespritzten Feldern.
    - Frage: Wo sammelst du Weißdornfrüchte besser nicht?
    - ✔ direkt an stark befahrenen Straßen und gespritzten Feldern · ✘ an einem ruhigen Waldrand · ✘ an einer Hecke weit weg von der Straße
 
-Quellen: gartenjournal.net „Weißdorn“ (Früchte 8 bis 10 Minuten in Wasser weich kochen, abseihen); ORF „Natur im Garten: Uschis Rezept Weißdorn“ (weich kochen, durch ein Sieb passieren); Apotheken Umschau „Weißdorn“ (Blätter mit Blüten, Tee); Wikipedia „Eingriffeliger Weißdorn“ (Crataegi folium cum flore); NABU „Aromatische Genüsse aus der Natur“ (nicht an viel befahrenen Straßen oder chemisch behandelten Feldern sammeln).
+Quellen: gartenjournal.net „Weißdorn“ (Früchte 8 bis 10 Minuten in Wasser weich kochen, abseihen); ORF „Natur im Garten: Uschis Rezept Weißdorn“ (weich kochen, durch ein Sieb passieren); NABU „Aromatische Genüsse aus der Natur“ (nicht an viel befahrenen Straßen oder chemisch behandelten Feldern sammeln); NABU „Es lebe das Totholz“ (Gehölzschnitt in einer Gartenecke aufschichten); Biosphärenreservat-Steckbrief „Benjeshecke“ (Sachsen-Anhalt, blsa.sachsen-anhalt.de); Bundesnaturschutzgesetz § 39 Abs. 5 (starker Rückschnitt nur vom 1. Oktober bis Ende Februar).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Weißdorn gilt seit langem als **Mittel für das Herz**. Prüfen wir das: Die Europäische Arzneimittel-Agentur erkennt Tee aus Blättern und Blüten nur als **traditionelles Mittel** bei vorübergehenden **nervösen Herzbeschwerden** an, und erst, **nachdem ein Arzt** ernste Ursachen ausgeschlossen hat. Eine Herzschwäche behandelt man damit nicht selbst. Atemnot, Brustschmerz oder Herzstolpern gehören **sofort zum Arzt**.
-   - Frage: Was gilt für Weißdorntee bei Herzbeschwerden?
-   - ✔ Er ist nur ein traditionelles Mittel, Herzbeschwerden lässt man immer vom Arzt prüfen. · ✘ Er ersetzt jedes Herzmedikament. · ✘ Bei Brustschmerz trinkt man Tee und wartet ab.
+1. Früher nahm man den Weißdorn auch als **Unterlage** zum Veredeln von Obst. Heute wird er dafür **kaum noch** verwendet. Fachleute nennen Probleme mit der **Verträglichkeit** zur Sorte, und Weißdorn ist anfällig für den **Feuerbrand**. Wer veredeln will, kauft eine **geprüfte Unterlage** in der Baumschule. ⚠ Wie stark Weißdorn als Unterlage wächst, beschreiben die Quellen verschieden.
+   - Frage: Warum veredelt man Obst heute kaum noch auf Weißdorn?
+   - ✔ wegen Problemen mit der Verträglichkeit und der Feuerbrand-Gefahr · ✘ weil Weißdorn gar keine Wurzeln bildet · ✘ weil Weißdornholz zu weich ist
 2. In **Notzeiten** trocknete man das Fruchtfleisch, mahlte es zu einer Art **Mehl** und streckte damit Brot, oder man kochte **Mus** daraus. Die gerösteten, gemahlenen Kerne dienten als Kaffee-Ersatz. Es ist also eine alte Vorratsfrucht, die bis in den Winter am Strauch hängt.
    - Frage: Was machte man in Notzeiten aus getrockneten Weißdornfrüchten?
    - ✔ eine Art Mehl, um Brot zu strecken · ✘ Lampenöl · ✘ Seife
-3. Wer **alte Rezepte** liest, stößt oft auf den Namen **„Mehlbeere“** oder **„Hagedorn“** für den Weißdorn. Die eigentliche **Echte Mehlbeere** ist aber ein anderer Baum mit ungelappten, unten weißfilzigen Blättern. So weiß man, welche Pflanze gemeint ist.
+3. Wer **alte Rezepte** liest, stößt oft auf den Namen **„Mehlbeere“** oder **„Hagedorn“** für den Weißdorn. Die eigentliche **Echte Mehlbeere** ist aber ein anderer Baum mit ungelappten, unten weißfilzigen Blättern. So weiß man, welche Pflanze gemeint ist. Wofür man Blätter und Blüten früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Was meint ein altes Rezept oft mit „Hagedorn“?
    - ✔ den Weißdorn · ✘ die Tollkirsche · ✘ die Brennnessel
 
-Quellen: Europäische Arzneimittel-Agentur (EMA), Zusammenfassung „Weißdornblätter mit Blüten“ (traditionelles pflanzliches Arzneimittel bei vorübergehenden nervösen Herzbeschwerden nach ärztlichem Ausschluss ernster Ursachen); Pharmazeutische Zeitung „Weißdorn nicht mehr empfohlen“ (Indikation Herzschwäche gestrichen); Apotheken Umschau „Weißdorn: Ein pflanzliches Mittel gegen Herzschwäche?“ (Symptome am Herzen immer ärztlich abklären); Wikipedia „Eingriffeliger Weißdorn“ (Notzeiten: Mehl oder Mus, gemahlene Samen als Kaffee-Ersatz, Namen Hagedorn und Mehlbeerbusch); Wikipedia „Echte Mehlbeere“.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt 3101 „Veredlungsunterlagen von Obstgehölzen“ (Weißdorn wird heute kaum mehr als Unterlage verwendet; geringe Bodenansprüche, starker Wuchs); ARCHE NOAH „Kurzinfo Veredelung“ (Weißdorn: schwach, Verträglichkeitsprobleme); vorhandene Stufe 4 (Feuerbrand); Wikipedia „Eingriffeliger Weißdorn“ (Notzeiten: Mehl oder Mus, gemahlene Samen als Kaffee-Ersatz, Namen Hagedorn und Mehlbeerbusch); Wikipedia „Echte Mehlbeere“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Weißdorn ist eine der besten Pflanzen für eine **heimische Vogelhecke**. Er verträgt **Schnitt** sehr gut und wird mit der Zeit dicht und undurchdringlich. Am besten mischt man ihn mit Schlehe, Hundsrose und Holunder.

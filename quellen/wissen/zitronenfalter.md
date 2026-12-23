@@ -67,9 +67,9 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Glycerin, Wasser
 Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (ein Faulbaumstrauch genügt; Kreuzdorn mit Ausläufern weniger geeignet; Disteln, Blutweiderich, Schmetterlingsflieder; Überwinterungsorte); apotheke adhoc „Giftpflanzen: Achtung giftig“ (Faulbaum: Beeren, Blätter, frische Rinde giftig); t-online „Faulbaum: Gift in allen Pflanzenteilen“ (Übelkeit, Erbrechen, Durchfall).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die getrocknete **Rinde des Faulbaums** war ein altes **Abführmittel**. Frisch ist sie **giftig**. Heute gibt es geprüfte Mittel daraus nur aus der **Apotheke**. Selbst Rinde schälen und verwenden ist **gefährlich**.
-   - Frage: Darf man Faulbaumrinde selbst sammeln und als Tee trinken?
-   - ✔ Nein, frische Rinde ist giftig, geprüfte Mittel gibt es in der Apotheke. · ✘ Ja, frisch geschält wirkt sie am besten. · ✘ Ja, sie ist ein harmloser Frühstückstee.
+1. Der **Faulbaum**, die Futterpflanze der Raupen, heißt so, weil seine **frische Rinde faulig riecht**. Ein alter Name ist **Pulverholz**: Aus seiner Holzkohle machte man früher **Schwarzpulver**. Wer in alten Büchern über Hecken liest, erkennt den Strauch an diesen Namen. Wofür man seine Rinde früher als Arznei nutzte, erfährst du in der Heilkunde.
+   - Frage: Woher hat der Faulbaum seinen Namen?
+   - ✔ vom fauligen Geruch seiner frischen Rinde · ✘ weil seine Früchte sofort faulen · ✘ weil er nur auf faulem Holz wächst
 2. Der **erste Zitronenfalter** gilt seit alter Zeit als **Frühlingsbote**. Das stimmt nur halb: Er wacht an jedem **warmen, sonnigen Tag** auf, auch mitten im Winter, und fällt danach wieder in die Winterruhe. Er zeigt also **warmes Wetter**, nicht sicher den Frühling.
    - Frage: Was zeigt ein Zitronenfalter, der im Februar fliegt?
    - ✔ einen warmen Sonnentag, nicht unbedingt das Ende des Winters · ✘ dass kein Frost mehr kommt · ✘ dass er krank ist
@@ -77,7 +77,7 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (ein Faulbaumstra
    - Frage: Du findest im Januar einen starren Zitronenfalter im Efeu. Was tust du?
    - ✔ ihn in Ruhe draußen lassen · ✘ ihn ins warme Wohnzimmer bringen · ✘ ihn mit Zuckerwasser wecken
 
-Quellen: Wikipedia „Faulbaum“ und apotheke adhoc (Faulbaumrinde als Abführmittel, frisch giftig); Wikipedia „Zitronenfalter“ (an warmen Wintertagen kurz aktiv); NABU „Frühlingsbote mit eingebautem Frostschutz“ (Überwinterung fast ungeschützt draußen, Frostschutz).
+Quellen: naturadb.de „Rhamnus frangula“ (Name vom fauligen Geruch der frischen Rinde); Universität Bayreuth, Zertifizierung Artenkenntnis „Frangula alnus“ (Name Pulverholz, Holzkohle für Schwarzpulver); bionity Lexikon „Faulbaum“ (Holzkohle für Schwarzpulver); Wikipedia „Zitronenfalter“ (an warmen Wintertagen kurz aktiv); NABU „Frühlingsbote mit eingebautem Frostschutz“ (Überwinterung fast ungeschützt draußen, Frostschutz).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Zitronenfalter ist bei uns noch **nicht gefährdet**. Viele andere Tagfalter sind es aber. Was ihm hilft (heimische Sträucher, Blüten, kein Gift, nicht zu ordentlich), hilft **vielen Faltern** zugleich.
