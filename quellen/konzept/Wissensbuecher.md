@@ -48,11 +48,20 @@ Achtung: Bisher kann man „Pilzkunde I“ schon für 8 Wissen lernen. Mit dem V
 Naturkunde Stufe 1, also nach dem ersten Stufen-Quiz und 40 Wissen. Dann müssten die Preise der Stufen
 neu gerechnet werden (die Fertigkeiten kosteten zusammen 2022 Wissen).
 
-## Heilkunde: besondere Vorsicht
-- Das Spiel gibt **keine Heilanweisungen**. Es erzählt, was früher überliefert wurde, und sagt dazu, was die Wissenschaft heute weiß.
-- Jede Seite hat den Hinweis: Bei Beschwerden zum Arzt oder in die Apotheke.
-- Quellen: amtliche Bewertungen (zum Beispiel HMPC der Europäischen Arzneimittel-Agentur, Kommission E), keine Ratgeber-Seiten.
-- Giftige Verwechslungen und Gegenanzeigen kommen zuerst.
+## Heilkunde: altes Wissen weitergeben (Grundsatz vom 23.12.2026)
+Der Heilkunde ist dem Nutzer sehr wichtig. Ziel: das Wissen der Generationen vor uns klar und ehrlich weitergeben, ohne Heilversprechen. Auch ein Arzt, Anwalt oder Steuerberater gibt kein Versprechen, aber er gibt sein Wissen weiter.
+
+- **Überlieferte Anwendungen dürfen erzählt werden**, auch Zubereitungen wie Tee, Salbe, Öl, Umschlag oder Tinktur, auch bei Pflanzen, die man nicht essen kann oder die giftig sind (zum Beispiel Arnika-Tinktur nur äußerlich, Beinwell-Salbe, Schöllkraut-Saft auf Warzen).
+- **Klare Sprache in drei Teilen:**
+  1. *So hat man es früher gemacht* (wer, wofür, wie zubereitet).
+  2. *Das weiß man heute* (anerkannt, zum Beispiel von der Europäischen Arzneimittel-Agentur oder der Kommission E, oder: nicht belegt, oder: gefährlich).
+  3. *Darauf musst du achten* (innerlich oder nur äußerlich, Gegenanzeigen, Wechselwirkungen, Verwechslungen, wann zum Arzt).
+- **Keine Heilversprechen**: nie „heilt“, sondern „wurde genutzt gegen“, „soll helfen bei“, „ist anerkannt bei“.
+- **Stark giftige Pflanzen** (Fingerhut, Eisenhut, Herbstzeitlose, Tollkirsche, Eibe, Schierling): Es wird erzählt, wofür man sie früher oder heute als Arznei nutzt (zum Beispiel Fingerhut für Herzmittel), aber ohne Anleitung zum Selbermachen. Klar dazu: nur als geprüftes Arzneimittel, nie selbst herstellen, weil schon kleine Mengen tödlich sein können.
+- **Mengenangaben** nur bei harmlosen Hausmitteln, wenn amtliche Quellen sie nennen (zum Beispiel „1 Teelöffel auf eine Tasse“). Bei giftigen Pflanzen keine Mengen.
+- Jede Heilkunde-Seite trägt den Hinweis: Bei Beschwerden zum Arzt oder in die Apotheke, bei Vergiftungsverdacht den Giftnotruf.
+- Quellen: amtliche Bewertungen (HMPC der Europäischen Arzneimittel-Agentur, Kommission E, BfArM), Giftinformationszentren, Fachbücher; Ratgeber-Seiten nur ergänzend. Jeder Fakt wird nachgeprüft.
+- In der Naturkunde darf Stufe 6 „Überliefertes“ diese alten Anwendungen schon erwähnen, nach denselben Regeln.
 
 ## Offene Fragen an den Nutzer
 1. Sollen die alten Fertigkeiten mit den Buch-Stufen frei werden (Vorschlag oben) oder weiter einzeln gekauft werden, nur unter dem Buch angezeigt?

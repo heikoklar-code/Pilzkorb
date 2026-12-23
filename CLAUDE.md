@@ -26,6 +26,7 @@
 - Wissens-Fakten (`quellen/wissen/`): Bei jedem Fakt fragen „Welche Relevanz und welchen Nutzen hat das für den Spieler?“. Nur Nützliches (tun können, Gefahr vermeiden, Irrtümer erkennen, Natur schützen). Jeden Fakt vor dem Einbau im Internet nachprüfen und Quellen nennen.
 - Sammel-Grundsatz immer wieder erwähnen (nicht bei jeder Art als Fakt): nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
 - Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
+- Heilkunde ist dem Nutzer sehr wichtig (23.12.2026): Altes Wissen über Heilkräuter weitergeben, auch Tinkturen, Salben und Umschläge und auch bei ungenießbaren oder giftigen Pflanzen. Klar trennen: früher so gemacht · heute bekannt · darauf achten. Keine Heilversprechen (auch ein Arzt gibt keine). Bei stark giftigen Pflanzen keine Anleitung zum Selbermachen. Regeln: `quellen/konzept/Wissensbuecher.md`, Abschnitt Heilkunde.
 
 ## Datenschutz, Impressum und Umzug (Stand 21.12.2026)
 - Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift sind eingetragen).
