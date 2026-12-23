@@ -46,3 +46,16 @@ Der Nutzer hat die Variante am 22.12.2026 mit seinem Steuerberater besprochen. N
 - Vogelstimmen (xeno-canto, nicht kommerziell) nicht in Verkaufsprodukte.
 - Vorschlag: Rechte an Spiel, Texten, Bildern und Name nicht übertragen, dem Verein nur die Nutzung schriftlich erlauben.
 - Fragen an den Steuerberater: Bezahlung des Gründers? Eigene Produkte daneben? Nutzungsrechte ohne Gefahr für die Gemeinnützigkeit?
+
+### Gespräch mit dem Steuerberater und Gründerkreis (nachgetragen am 23.12.2026)
+- Der Steuerberater hat die Idee angehört, nach der Finanzierung gefragt (Antwort: Spenden, Fördergelder, Beiträge) und auf die 7 Gründungsmitglieder hingewiesen.
+- Gründerkreis-Idee: der Nutzer und die Familie (10 Erwachsene), eventuell zusätzlich ein minderjähriges Familienmitglied (Zustimmung der Eltern nötig).
+- Entschieden: Das Spiel wird dem Verein nur zur Nutzung überlassen.
+- Veranstaltungen auf dem Hof gegen Spenden. Neue Mitglieder sollen nicht unbedingt geworben werden (einfach halten).
+
+### Darauf achten (recherchiert am 23.12.2026, noch mit Steuerberater und Finanzamt klären)
+- Gemeinnützig nur, wenn der Verein der Allgemeinheit dient. Ein fest abgeschlossener Kreis, z. B. eine Familie, reicht nicht (§ 52 Abs. 1 AO). Vorschlag: Satzung offen für alle, die mitmachen wollen; Angebote für jedermann; möglichst einige Gründer von außerhalb der Familie.
+- Spende nur, wenn freiwillig, Betrag frei und Teilnahme auch ohne Geld möglich. Fester Betrag oder Pflichtspende ist ein Entgelt, ohne Spendenbescheinigung.
+- Nutzung des Hofs durch den Verein schriftlich regeln; der Hof darf nicht unangemessen begünstigt werden. Haftpflichtversicherung für Veranstaltungen klären.
+- Quellen: https://ao.bundesfinanzministerium.de/ao/2026/Abgabenordnung/Zweiter-Teil/Dritter-Abschnitt/Paragraf-52/inhalt.html , https://www.iww.de/vb/steuergestaltung/spenden-eintrittsspenden-bei-veranstaltungen-neues-urteil-zeigt-gestaltungs-und-handlungsbedarf-f91540 , https://www.justiz.bayern.de/media/images/behoerden-und-gerichte/2012_rund_um_den_verein.pdf
+
