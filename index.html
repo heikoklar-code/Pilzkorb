@@ -900,9 +900,7 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
   else if(v&&v.twin&&(blick()||!v.h&&fl('ameise')>=2)){s.stay=1;const w=(1+(fl('schnecke')?1:0))*capN(it,1);st.know+=w;st.species[it]=1;beep(300,.25,'square',200);
     if(v.prot)st.nat=(st.nat||0)+1;
     say(`${v.d}: ${isNot(it)} ${DER[gx(it)]} bleibt stehen!${w?` +${w} Wissen.`:''}`,it)}
-  else if(isM(it)){st.basket.push(it);beep(520,.14,'triangle',880);
-    const shown=v.twin?SP[v.twin].n:v.n,l=leftHere();
-    say(`Sieht aus wie: <b>${shown}</b>. Schau genau hin, ob er es wirklich ist! Deine Oma prüft ihn zu Hause. ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das waren alle Pilze hier!'}`,it,{btn:'🧺 In den Korb',zu:()=>b.classList.add('taken')})}
+  else if(isM(it)){beep(520,.14,'triangle',880);askPick(pi,j);return}
   else if(isH(it)){askPick(pi,j);return}
   else if(v&&v.poison){s.stay=1;st.species[it]=1;beep(200,.3,'sawtooth',120);say(it==='flieg'?'Ein <b>Fliegenpilz</b>! Giftig, den lassen wir stehen.':`Vorsicht: <b>${v.n}</b>! ${v.f} Der bleibt stehen.`,it)}
   else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0,fed=(st.lured||[]).includes(it);st.book[it]=(st.book[it]||0)+1;st.fp=st.fp||{};st.fp[it]=(st.fp[it]||0)+(fed?(fl('wildkatze')>=2?5:3):1)+(fl('wildkatze')&&it!=='wildkatze'?1:0);if(fed)st.lured=st.lured.filter(x=>x!==it);st.score+=SURP[it].p||0;
@@ -933,18 +931,18 @@ const NATN=3,natOn=()=>(st.nat||0)>=NATN;
 const natUp=()=>{const b=natOn();st.nat=(st.nat||0)+1;if(!b&&natOn())setTimeout(()=>cele(S.schluess||S.trueffel,'Naturschützer','Du lässt geschützte Pflanzen stehen!','Neue Fähigkeit: Für jede geschützte Pflanze, die du stehen lässt, bekommst du ab jetzt doppelt so viel Wissen.'),1400)};
 let pk=null;
 const askPick=(pi,j)=>{const it=st.map.places[pi].spots[j].it,v=SP[it];pk={pi,j};
-  const known=st.species[it]&&!v.twin,txt=v.twin?`Sieht aus wie: <b>${SP[v.twin].n}</b>.`:`Du findest: <b>${v.n}</b>.`;
-  $('pickC').innerHTML=`<div class="ckRow"><div class="celeImg">${S[it]}</div><div class="ckSide"><h2>Pflücken oder stehen lassen?</h2><div class="bubble">${txt} ${known&&v.cat?catTag(v):''} Schau genau hin: Ist die Pflanze essbar, giftig oder geschützt?</div><div class="acts"><button class="go" type="button" data-pick="1">🧺 Pflücken</button><button class="go alt" type="button" data-pick="0">🌱 Stehen lassen</button></div></div></div>`;
+  const pilz=isM(it),l=leftHere(),known=!pilz&&st.species[it]&&!v.twin,txt=pilz||v.twin?`Sieht aus wie: <b>${SP[v.twin||it].n}</b>.`:`Du findest: <b>${v.n}</b>.`;
+  $('pickC').innerHTML=`<div class="ckRow"><div class="celeImg">${S[it]}</div><div class="ckSide"><h2>${pilz?'Mitnehmen':'Pflücken'} oder stehen lassen?</h2><div class="bubble">${txt} ${known&&v.cat?catTag(v):''} ${pilz?`Schau genau hin, ob er es wirklich ist! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das ist der letzte Pilz hier.'}`:'Schau genau hin: Ist die Pflanze essbar, giftig oder geschützt?'}</div><div class="acts"><button class="go" type="button" data-pick="1">🧺 ${pilz?'In den Korb':'Pflücken'}</button><button class="go alt" type="button" data-pick="0">🌱 Stehen lassen</button></div></div></div>`;
   $('pickP').style.display='grid';beep(620,.08,'triangle')};
 const doPick=take=>{if(!pk)return;const {pi,j}=pk;pk=null;$('pickP').style.display='none';
   const p=st.map.places[pi],s=p.spots[j],it=s.it,v=SP[it],b=document.querySelector(`#sceneSpots .spot[data-s="${j}"]`);
   if(take){
-    if(v.prot&&!v.twin){s.stay=1;st.species[it]=1;beep(300,.25,'square',200);say(`Halt! Diese Pflanze ist geschützt: <b>${v.n}</b>. Sie darf nicht gepflückt werden und bleibt stehen.`,it)}
+    if(v.prot&&!v.twin){s.stay=1;st.species[it]=1;beep(300,.25,'square',200);zeig(`Halt! <b>${v.n}</b> ist geschützt. Geschütztes bleibt stehen.`,S[it])}
     else{st.basket.push(it);beep(620,.12,'triangle',990);if(b)setTimeout(()=>b.classList.add('taken'),500);
-      const shown=v.twin?SP[v.twin].n:v.n;say(`Gepflückt: <b>${shown}</b>. Ab in den Korb!`,it)}}
+      const shown=v.twin?SP[v.twin].n:v.n;say(`${isM(it)?'Mitgenommen':'Gepflückt'}: <b>${shown}</b>. Ab in den Korb!`,it)}}
   else{s.stay=1;
     if(v.twin){const w=(3+(fl('schnecke')?1:0)+(v.prot?(natOn()?4:2):0))*capN(it,1);st.know+=w;st.species[it]=1;if(v.prot)natUp();tune([660,880,990]);
-      say(`Gut erkannt! ${v.d}: ${isNot(it)} ${w?`+${w} Wissen`:'Diese Art kennst du in diesem Waldstück schon.'}`,it)}
+      zeig(`Gut erkannt! ${v.d}: ${isNot(it)} ${w?`+${w} Wissen`:'Diese Art kennst du in diesem Waldstück schon.'}`,S[it])}
     else if(v.prot){const w=(natOn()?6:3)*capN(it,1);st.know+=w;st.score+=2;st.species[it]=1;natUp();tune([660,880,1100]);
       say(`Schön! Die <b>${v.n}</b> ist geschützt. Du lässt sie stehen: +2 Punkte${w?`, +${w} Wissen`:''}.`,it)}
     else say(`Du lässt den Fund stehen: <b>${v.n}</b>. Dann bleibt etwas für die Tiere übrig.`,it)}
@@ -2426,7 +2424,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-23r33';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23r34';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
