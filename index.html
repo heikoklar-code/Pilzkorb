@@ -1022,7 +1022,7 @@ const anrI=()=>{const w=wbSt();return w.an===2?2:(w.an===1||(w.an==null&&w.w))?1
 const ANR=()=>{const w=wbSt(),a=anrI();return a===2&&w.nm?escH(w.nm):a===1?'mein Mädel':'mein Junge'};
 const anrHtml=pre=>{const w=wbSt(),a=anrI();
   return `<div class="acts anr">${['Mein Junge','Mein Mädel','Name eingeben'].map((t,i)=>`<button class="go${a===i?'':' alt'}" type="button" data-anr="${i}" aria-pressed="${a===i}">${t}</button>`).join('')}</div>`
-   +(a===2?`<p class="anrN"><input id="${pre}Nm" maxlength="20" placeholder="Dein Name" value="${escH(w.nm||'')}" autocomplete="off"> <span class="hn">Titel:</span> <button class="lnk" type="button" data-wbw="0" aria-pressed="${!w.w}">${WEG[4][0]}</button> · <button class="lnk" type="button" data-wbw="1" aria-pressed="${!!w.w}">${WEG[4][1]}</button></p>`:'')};
+   +(a===2?`<p class="anrN"><input id="${pre}Nm" maxlength="20" placeholder="Dein Name" value="${escH(w.nm||'')}" autocomplete="off"></p>`:'')};
 const anrSet=i=>{const w=wbSt();w.an=i;if(i<2)w.w=i;save()};
 const wbTitel=()=>{const l=wbSt().lv;return l?wbN(l-1):'Noch ohne Titel'};
 const wbFound=p=>WB.poi[p].k.some(k=>(st.species||{})[k]||(st.fische||{})[k]||(st.book||{})[k]||(st.kt||{})[k]||(st.birds||{})[k]||(st.trees||{})[k]);
@@ -2326,7 +2326,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22r22';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23r1';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
