@@ -1,5 +1,7 @@
 # Übergabe: Stufe 4 fertigstellen (Stand 23.12.2026)
 
+**Erledigt am 23.12.2026:** Stufe 4 ist komplett eingebaut (40 Arten, 5 neue Bäume, VER r10). Offen nur: Bilder Serie 39.
+
 Auftrag und Artenliste: `quellen/wissen/AUFTRAG_Stufe4.md` und `quellen/konzept/Stufe4_Vorschlag.md`.
 Regeln wie bei Stufe 3 (Vorbild: z. B. `quellen/wissen/salweide.md`), Heilkunde-Regel beachten: in der Naturkunde keine Heilanwendungen, nur ein Satz mit Verweis auf die Heilkunde.
 

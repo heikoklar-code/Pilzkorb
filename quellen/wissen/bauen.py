@@ -17,30 +17,39 @@ SPIEL = os.path.join(HIER, '..', '..', 'index.html')
 # eingebaut, wenn ALLE Dateien dieser Gruppe und Stufe fertig sind (sonst nur ein Hinweis).
 S2 = lambda *n: [x + '@2' for x in n]
 S3 = lambda *n: [x + '@3' for x in n]
+S4 = lambda *n: [x + '@4' for x in n]
 KAT = [
     ('pilze', 'Pilze', ['steinpilz', 'pfifferling', 'maronenroehrling', 'fliegenpilz', 'knollenblaetterpilz']
         + S2('gallenroehrling', 'raukopf', 'semmelstoppelpilz', 'krause_glucke', 'parasol')
-        + S3('speisemorchel', 'fruehjahrslorchel', 'schopftintling', 'riesenbovist', 'satansroehrling')),
+        + S3('speisemorchel', 'fruehjahrslorchel', 'schopftintling', 'riesenbovist', 'satansroehrling')
+        + S4('hallimasch', 'schwefelkopf', 'perlpilz', 'pantherpilz', 'birkenpilz')),
     ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']
         + S2('maigloeckchen', 'herbstzeitlose', 'giersch', 'spitzwegerich', 'weisse_taubnessel')
-        + S3('aronstab', 'schierling', 'schafgarbe', 'gundermann', 'johanniskraut')),
+        + S3('aronstab', 'schierling', 'schafgarbe', 'gundermann', 'johanniskraut')
+        + S4('knoblauchsrauke', 'vogelmiere', 'wilde_moehre', 'maedesuess', 'fingerhut')),
     ('fruechte', 'Früchte des Waldes', ['heidelbeere', 'himbeere', 'brombeere', 'walderdbeere', 'haselnuss']
         + S2('tollkirsche', 'scheinerdbeere', 'holunder', 'hagebutte', 'schlehe')
-        + S3('weissdorn', 'pfaffenhuetchen', 'vogelkirsche', 'preiselbeere', 'einbeere')),
+        + S3('weissdorn', 'pfaffenhuetchen', 'vogelkirsche', 'preiselbeere', 'einbeere')
+        + S4('kornelkirsche', 'johannisbeere', 'esskastanie', 'heckenkirsche', 'seidelbast')),
     ('tiere', 'Tiere', ['reh', 'wildschwein', 'fuchs', 'eichhoernchen', 'igel']
         + S2('rothirsch', 'dachs', 'feldhase', 'kreuzotter', 'feuersalamander')
-        + S3('erdkroete', 'ringelnatter', 'blindschleiche', 'mauswiesel', 'waschbaer')),
+        + S3('erdkroete', 'ringelnatter', 'blindschleiche', 'mauswiesel', 'waschbaer')
+        + S4('hermelin', 'damhirsch', 'wildkaninchen', 'waldeidechse', 'schlingnatter')),
     ('insekten', 'Insekten und Kleintiere', ['waldameise', 'honigbiene', 'hirschkaefer', 'tagpfauenauge', 'erdhummel']
         + S2('zecke', 'eichenprozessionsspinner', 'wespe', 'hornisse', 'marienkaefer')
-        + S3('maikaefer', 'zitronenfalter', 'weinbergschnecke', 'asiatischer_marienkaefer', 'schwebfliege')),
+        + S3('maikaefer', 'zitronenfalter', 'weinbergschnecke', 'asiatischer_marienkaefer', 'schwebfliege')
+        + S4('regenwurm', 'kreuzspinne', 'ohrwurm', 'totengraeber', 'admiral')),
     ('voegel', 'Vögel', ['amsel', 'kohlmeise', 'buntspecht', 'rotkehlchen', 'kuckuck']
         + S2('buchfink', 'eichelhaeher', 'zaunkoenig', 'ringeltaube', 'schwarzspecht')
-        + S3('maeusebussard', 'kleiber', 'zilpzalp', 'singdrossel', 'kolkrabe')),
+        + S3('maeusebussard', 'kleiber', 'zilpzalp', 'singdrossel', 'kolkrabe')
+        + S4('blaumeise', 'gruenspecht', 'gimpel', 'rotmilan', 'sperber')),
     ('baeume', 'Bäume', ['buche', 'eiche', 'fichte', 'birke', 'kiefer']
         + S2('weisstanne', 'hainbuche', 'bergahorn', 'winterlinde', 'eberesche')
-        + S3('esche', 'laerche', 'eibe', 'salweide', 'schwarzerle')),
+        + S3('esche', 'laerche', 'eibe', 'salweide', 'schwarzerle')
+        + S4('feldahorn', 'wildapfel', 'douglasie', 'robinie', 'stechpalme')),
     ('bach', 'Am Bach', S2('bachforelle', 'aesche', 'groppe', 'flussbarsch', 'edelkrebs')
-        + S3('signalkrebs', 'wasseramsel', 'eisvogel', 'prachtlibelle', 'koecherfliege')),
+        + S3('signalkrebs', 'wasseramsel', 'eisvogel', 'prachtlibelle', 'koecherfliege')
+        + S4('biber', 'graureiher', 'bergmolch', 'rueckenschwimmer', 'sumpfdotterblume')),
 ]
 # Unter welchen Schlüsseln das Spiel einen Fund dieser Art speichert
 FUND = {'wildschwein': ['wildschwein', 'frischling'], 'buntspecht': ['buntspecht', 'specht']}
