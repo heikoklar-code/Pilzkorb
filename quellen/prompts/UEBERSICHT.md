@@ -47,6 +47,8 @@
 | 36 | Prompt fertig | Stufe 3: **Gefleckter Schierling, Schwarzerle (b_schwarzerle), Köcherfliegenlarve (neue Arten)**; Lorchel und Morchel aufgeschnitten, Riesenbovist innen, Schopftintling alt, Aronstab Beeren, Johanniskraut Punkte, Eibe Samen, Pfaffenhütchen Frucht, Einbeere |
 | 37 | Prompt fertig | Stufe 3 im Detail: Krötenzaun, Ringelnatter Kopf, Blindschleiche Kopf, Waschbär Spur, Weinbergschnecke Deckel, Maikäfer Fühler, Marienkäfer-Vergleich, Kleiber kopfüber, Drosselschmiede, Bussard im Flug, Lärche Herbst, Salweide mit Bienen |
 | 38 | Prompt fertig | Heilkunde: **Arnika, Kamille, Ringelblume, Schöllkraut, Baldrian, Huflattich, Eisenhut (neue Arten)**; Tinkturflasche, Salbentiegel, Kräuter trocknen, Mörser, Kräutertee |
+| 39 | Prompt fertig | Stufe 4: **Bäume b_feldahorn, b_wildapfel, b_douglasie, b_robinie, b_stechpalme (neu)**; Douglasien-Zapfen, Hallimasch Ring, Schwefelkopf grün, Perlpilz rot, Pantherpilz Ring, Wilde Möhre Dolde, Ess- und Rosskastanie Vergleich |
+| 40 | Prompt fertig | Stufe 4 im Detail: Hermelin Winter, Damhirsch Schaufel, Kaninchenbau, Schlingnatter Kopf, Regenwurm Erde, Kreuzspinne Netz, Ohrwurm-Topf, Grünspecht Boden, Gimpel Paar, Rotmilan Flug, Biber Spuren, Graureiher Bach |
 
 \* Herbsttrompete und Weinbergschnecke gibt es im Spiel schon (Totentrompete, Weinbergschnecke). Ihre neuen Bilder ersetzen die alten.
 

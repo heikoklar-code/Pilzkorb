@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Tiere, Insekten, Vögel und Bach der Stufe 4 im Detail.
+
+1. hermelin_winter.png: Hermelin im weißen Winterfell im Schnee, die Schwanzspitze deutlich schwarz
+2. damhirsch_schaufel.png: Kopf eines Damhirschs mit breitem Schaufelgeweih, daneben im Hintergrund nichts, gefleckter Hals
+3. kaninchen_bau.png: Eingang zu einem Kaninchenbau an einer sandigen Böschung, davor kleine runde Kotkügelchen und ein Wildkaninchen
+4. schlingnatter_kopf.png: Kopf einer Schlingnatter in Nahaufnahme: runde Pupille, dunkler Streifen vom Nasenloch über das Auge, glatte Schuppen
+5. regenwurm_erde.png: Regenwürmer in einem Querschnitt durch Gartenerde mit Gängen und Wurmkothäufchen an der Oberfläche
+6. kreuzspinne_netz.png: Gartenkreuzspinne mit weißem Kreuz auf dem Hinterleib in der Mitte ihres Radnetzes mit Tautropfen
+7. ohrwurm_topf.png: Umgedrehter Tontopf voll Holzwolle an einem Stab in einem Obstbaum, ein paar Ohrwürmer krabbeln hinein
+8. gruenspecht_boden.png: Grünspecht am Boden auf einer Wiese, der mit dem Schnabel in einem Ameisenhaufen stochert, roter Scheitel
+9. gimpel_paar.png: Gimpel-Paar auf einem verschneiten Zweig: Männchen mit leuchtend rosaroter Brust, Weibchen graubraun, beide mit schwarzer Kappe
+10. rotmilan_flug.png: Rotmilan im Flug von unten: tief gegabelter, rostroter Schwanz und helle Flecken unter den Flügeln
+11. biber_spuren.png: Von einem Biber angenagter Baumstamm am Bachufer, sanduhrförmig zugespitzt, mit frischen Holzspänen darunter
+12. graureiher_bach.png: Graureiher, der regungslos im flachen Bach steht und lauert, langer Hals, grauer Rücken
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie40_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: neue Bäume der Stufe 4 und gefährliche Pilz-Doppelgänger.
+
+1. b_feldahorn.png: Feldahorn als ganzer, freigestellter Baum, im gleichen Stil wie die anderen ganzen Bäume: eher klein, runde Krone, kleine fünflappige Blätter
+2. b_wildapfel.png: Wildapfel (Holzapfel) als ganzer, freigestellter Baum mit knorrigem Stamm, kleinen gelbgrünen Äpfelchen und einzelnen Dornen an den Zweigen
+3. b_douglasie.png: Douglasie als ganzer, freigestellter, hoher Nadelbaum mit kegelförmiger Krone und dicker, rissiger Rinde
+4. b_robinie.png: Robinie als ganzer, freigestellter Baum mit lockerer Krone, gefiederten Blättern und hängenden weißen Blütentrauben
+5. b_stechpalme.png: Stechpalme als großer, freigestellter Strauch mit glänzenden, dunkelgrünen, stachelig gezähnten Blättern und leuchtend roten Beeren
+6. douglasie_zapfen.png: Douglasien-Zapfen in Nahaufnahme: zwischen den Schuppen ragen dreizipfelige Deckschuppen heraus, die wie Hinterbeine und Schwänzchen von Mäusen aussehen
+7. hallim_ring.png: Büschel Hallimasch an einem Baumstumpf: honiggelbe Hüte mit feinen dunklen Schüppchen, weißlicher Ring am Stiel
+8. schwefk_gruen.png: Büschel Grünblättriger Schwefelkopf an einem Baumstumpf, umgedreht ein Pilz: schwefelgelber Hut und deutlich gelbgrüne Lamellen, kein Ring
+9. perl_rot.png: Perlpilz längs aufgeschnitten: das weiße Fleisch färbt sich an Schnittstellen und Fraßstellen rötlich, Ring mit feinen Rillen
+10. panther_ring.png: Pantherpilz: brauner Hut mit reinweißen Flocken, glatter Ring ohne Rillen und eine Knolle mit deutlichem, abgesetztem Rand wie ein Söckchen
+11. moehre_dolde.png: Blütendolde der Wilden Möhre von oben: weiße Dolde mit einer einzelnen dunkelroten Blüte in der Mitte
+12. kastanie_vergleich.png: Zwei Früchte nebeneinander: links eine Esskastanie mit dichter, sehr stacheliger Hülle und spitzen Nüssen, rechts eine Rosskastanie mit wenigen dicken Stacheln und runder, glänzender Frucht
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie39_Pilzkorb.zip
