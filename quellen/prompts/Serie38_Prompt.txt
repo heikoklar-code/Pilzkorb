@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkräuter und alte Hausapotheke für das geplante Buch „Heilkunde“.
+
+1. arnika.png: Echte Arnika als ganze Pflanze: leuchtend gelb-orange Korbblüte mit etwas zerzausten Zungenblüten, behaarter Stängel, Blattrosette am Boden
+2. kamille.png: Echte Kamille: mehrere kleine Blüten mit weißen, nach unten geklappten Zungenblüten und gewölbtem, gelbem Köpfchen, fein gefiederte Blätter
+3. ringelblume.png: Ringelblume mit kräftig orangefarbener Blüte und hellgrünen, länglichen Blättern
+4. schoellkraut.png: Schöllkraut: gelbe, vierblättrige Blüten, gelappte Blätter, ein abgebrochener Stängel, aus dem orangegelber Milchsaft tritt
+5. baldrian.png: Echter Baldrian: hohe Pflanze mit doldenartigen, zartrosa bis weißen Blütenständen und gefiederten Blättern
+6. huflattich.png: Huflattich im zeitigen Frühjahr: gelbe Blüten auf schuppigen Stängeln, noch ganz ohne Blätter
+7. eisenhut.png: Blauer Eisenhut: dunkelblaue, helmförmige Blüten an einer aufrechten Traube, tief geteilte Blätter
+8. tinktur_flasche.png: Kleine braune Glasflasche mit Pipette neben einem Glas, in dem Blüten in klarer Flüssigkeit ziehen, mit leerem Papieretikett
+9. salbe_tiegel.png: Offener kleiner Salbentiegel aus Glas mit gelblicher Salbe, daneben ein paar getrocknete Ringelblumenblüten
+10. kraeuter_trocknen.png: Kopfüber aufgehängte Kräuterbündel an einer Schnur, mit Bast gebunden, auf einem hellen Holzbalken
+11. moerser.png: Steinmörser mit Stößel, darin zerstoßene getrocknete Kräuter
+12. teekanne_kraeuter.png: Tasse Kräutertee mit Teesieb, daneben ein Schälchen mit getrockneten Kamillenblüten
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie38_Pilzkorb.zip

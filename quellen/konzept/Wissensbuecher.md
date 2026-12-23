@@ -61,7 +61,7 @@ Der Heilkunde ist dem Nutzer sehr wichtig. Ziel: das Wissen der Generationen vor
 - **Mengenangaben** nur bei harmlosen Hausmitteln, wenn amtliche Quellen sie nennen (zum Beispiel „1 Teelöffel auf eine Tasse“). Bei giftigen Pflanzen keine Mengen.
 - Jede Heilkunde-Seite trägt den Hinweis: Bei Beschwerden zum Arzt oder in die Apotheke, bei Vergiftungsverdacht den Giftnotruf.
 - Quellen: amtliche Bewertungen (HMPC der Europäischen Arzneimittel-Agentur, Kommission E, BfArM), Giftinformationszentren, Fachbücher; Ratgeber-Seiten nur ergänzend. Jeder Fakt wird nachgeprüft.
-- In der Naturkunde darf Stufe 6 „Überliefertes“ diese alten Anwendungen schon erwähnen, nach denselben Regeln.
+- **Naturkunde:** keine konkreten Heilanwendungen. Dort steht höchstens ein Verweis wie „Wofür man sie früher als Heilkraut nutzte, erfährst du in der Heilkunde.“ Alle Einzelheiten kommen nur ins Buch Heilkunde.
 
 ## Offene Fragen an den Nutzer
 1. Sollen die alten Fertigkeiten mit den Buch-Stufen frei werden (Vorschlag oben) oder weiter einzeln gekauft werden, nur unter dem Buch angezeigt?
