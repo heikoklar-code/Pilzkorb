@@ -29,3 +29,13 @@ Noch nichts davon umbauen, bevor der Nutzer es will. Zuerst besprechen.
 ## Sonstiges
 - Impressum hat den Satz „Die Bilder wurden mit KI erstellt und sind keine Bestimmungshilfe.“ (VER r13).
 - Verein und Bildnutzung: siehe `Ideen_Finanzierung.md`.
+
+## Kochbuch: 7 Stufen (vom Nutzer am 23.12. als „passt erstmal“ bestätigt)
+Je Stufe 12 Rezepte, 10 bestandene = nächste Stufe. Haltbarmachen gehört in die Vorratskammer.
+1. Erste Handgriffe: Kräuterquark, Kräuterbutterbrot, Frühlingssalat mit Buchenblättern, Wildkräuter-Salat, Walderdbeerquark, Waldbeeren-Kompott, Bucheckern, Maronen, Hagebuttentee, Brennnesselsuppe, Pilz-Rührei, Stockbrot
+2. Kochen und Dünsten: Kartoffelsuppe, Neunkräutersuppe, Waldpilzsuppe, Trockenpilzsuppe, Linsensuppe, Maronensuppe, Holunderbeerensuppe, rote Waldgrütze, Grießbrei, Walderdbeeren mit Waldmeister, Apfelmus, Bratapfel
+3. Braten: Pilzpfanne mit Bärlauch, Pilz-Bratkartoffeln, Kartoffelpuffer, Heidelbeer-Pfannkuchen, Rotaugen, Forelle mit Bärlauchbutter, Barsch mit Pfifferlingen, Parasol-Schnitzel, Löwenzahnsalat mit Speck, Hollerküchle, Pfifferling-Nudeln, Kräuter-Frikadellen
+4. Teig und Backen: Haselnusskuchen, Nussplätzchen, Kräuterfladenbrot, Sauerteigbrot, Kräuterbrot, Zwetschgenkuchen, Honigkuchen, Pilzquiche, Pilzstrudel, Apfelstrudel, Dampfnudeln, Eichelbrot
+5. Fisch und Fleisch: Forelle blau, Barsch im Backteig, Forelle Salzkruste, Fisch im Blatt, Fischsuppe, Hechtklößchen, Hähnchen in Pilzrahm, Rindergulasch mit Pilzen, Hackbraten, Schweinebraten, Rehgulasch, Sauerbraten
+6. Klöße, Nudeln, Soßen: Semmelknödel mit Pilzrahm, Kartoffelklöße, Spätzle, Brennnesselnudeln, Bärlauch-Gnocchi, Wildkräuter-Maultaschen, Steinpilzrisotto, Krause Glucke, Bratensoße, Rouladen, Germknödel, Butter und Frischkäse
+7. Festessen: Wildbrühe, Pilzpastete, geräucherte Forelle, Rehrücken, Wildschweinbraten, Gänsebraten, Schnitzel in Morchelrahm, Christstollen, Lebkuchen, Haselnusstorte, Hagebutten-Parfait, großes Waldmenü
