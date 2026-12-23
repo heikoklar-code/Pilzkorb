@@ -33,3 +33,8 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 ## Weitere Ideen (werden hier ergänzt)
 - Kurse auf dem Hof oder über den Verein: Imkern mit Opa-Wissen, Holz machen, Pilz- und Kräuterwanderungen. Das Spiel macht neugierig, der Kurs zeigt es echt.
 - Großeltern-Nachmittage im Verein, bei denen Wissen erzählt und für das Spiel aufgenommen wird.
+
+## Die KI-Bilder zusätzlich nutzen (Idee vom 23.12.2026)
+- Eigene Drucksachen: Kalender (12 Monate), Postkarten, Poster, Lernkarten und Memory, Aufkleber. Am besten zusammen mit dem Spielnamen Wissenshof.
+- Bildersammlungen auf Stockplattformen (z. B. Adobe Stock nimmt KI-Bilder an, wenn man sie als KI kennzeichnet). Ertrag je Bild sehr klein, viel Konkurrenz.
+- Vorher prüfen: Regeln der jeweiligen Plattform, jedes Artenbild auf falsche Merkmale, Gewerbeanmeldung und Steuern. Kein Urheberschutz, andere dürfen die Bilder wohl kopieren.
