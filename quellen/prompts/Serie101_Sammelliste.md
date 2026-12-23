@@ -30,4 +30,7 @@ Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
 | 3 | hase_spur.png | 80 | Vorderläufe nebeneinander, keine Zehen | Hasenspur im Schnee: vorn zwei große Hinterlauf-Abdrücke nebeneinander, dahinter zwei kleine Vorderlauf-Abdrücke HINTEREINANDER |
 | 4 | pestwurz.png | 88 | Blüten und große Blätter gleichzeitig | Pestwurz im Sommer: nur die riesigen rundlichen Blätter am Bachufer, KEINE Blüten |
 
-Stand: 4 von 12.
+| 5 | abendpfauenauge.png | 95 | zeigt das Nachtpfauenauge (Augenflecken auf allen vier Flügeln) | Abendpfauenauge: lange, rindenfarbene Vorderflügel OHNE Augen, blaue Augenflecken NUR auf den rötlichen Hinterflügeln |
+| 6 | zapfen_wetter.png | 98 | rechts liegt kein Kiefernzapfen | zweimal derselbe Waldkiefern-Zapfen: einer offen, einer geschlossen |
+
+Stand: 6 von 12.
