@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Handgriffe in der Kräuterstube. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Etiketten, keine Markennamen, keine Personen, keine Hände.
+
+1. g_aufgiessen.png: Alter Wasserkessel neben einer Kanne mit Kräutern, aus der Dampf steigt
+2. g_zudecken.png: Teetasse mit aufgelegtem Untersetzer als Deckel
+3. g_kaltansatz.png: Glas mit Wurzelstücken in kaltem Wasser und Holzlöffel
+4. g_abkochen.png: Kleiner Emailletopf mit leise köchelnden Rindenstücken
+5. g_moersern.png: Mörser mit angedrückten Samen
+6. g_tuch_seihen.png: Leinentuch mit Kräutern über einem Glas, goldene Flüssigkeit darunter
+7. g_wasserbad.png: Schüssel mit Öl und Blüten in einem Topf mit Wasser
+8. g_wickel_falten.png: Ausgebreitetes Leinentuch mit Quark darauf, eine Seite eingeschlagen
+9. g_gurgeln.png: Glas mit hellbraunem Tee und kleiner Schüssel daneben
+10. g_fusswanne.png: Emaille-Fußwanne mit dampfendem Wasser, Handtuch und Wollsocken
+11. g_abfuellen.png: Kleine Flaschen mit Trichter, eine halb gefüllt
+12. g_beschriften.png: Vorratsgläser mit leeren Papierschildchen an Schnur und ein Bleistift
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie110_Pilzkorb.zip

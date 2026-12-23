@@ -113,6 +113,11 @@
 | 103 | Prompt fertig | **Kochbuch:** Klöße, Nudeln, Soßen und Festessen. Dateien: kartoffelkloesse, spaetzle, brennnesselnudeln, baerlauch_gnocchi, wildkraeuter_maultaschen, bratensosse, rouladen, germknoedel, pilzpastete, haselnusstorte, hagebutten_parfait, waldmenue |
 | 104 | Prompt fertig | **Heilkunde:** Öle, Essige und Salben. Dateien: lavendeloel, kamillenoel, gaensebluemchenoel, arnikaoel, thymianoel, spitzwegerichoel, salbeiessig, sauerhonig, nessel_haarwasser, spitzwegerichsalbe, gaensebluemchensalbe, johanniskrautsalbe |
 | 105 | Prompt fertig | **Heilkunde:** Balsame, Tinkturen und Tees. Dateien: thymianbalsam, lavendelbalsam, propolissalbe, hirschtalg, arnikatinktur, ringelblumentinktur, baldriantinktur, propolistinktur, melissengeist, schwedenbitter, bauchtee, schafgarbentee |
+| 106 | Prompt fertig | **Kochbuch:** Zutaten aus der Speisekammer. Dateien: z_mehl, z_zucker, z_salz, z_butter, z_milch, z_sahne, z_quark, z_hefe, z_oel, z_griess, z_linsen, z_semmelbroesel |
+| 107 | Prompt fertig | **Kochbuch:** Zutaten vom Markt. Dateien: z_zwiebel, z_kartoffeln, z_moehren, z_sellerie, z_aepfel, z_zitrone, z_speck, z_hackfleisch, z_rindfleisch, z_haehnchen, z_kaese, z_nudeln |
+| 108 | Prompt fertig | **Kochbuch:** Handgriffe in der Küche. Dateien: g_kraeuter_hacken, g_zwiebel_wuerfeln, g_anduensten, g_anbraten, g_puerieren, g_abseihen, g_teig_kneten, g_teig_gehen, g_ausrollen, g_panieren, g_eier_verquirlen, g_backprobe |
+| 109 | Prompt fertig | **Heilkunde:** Getrocknete Kräuter für die Stube. Dateien: t_kamille, t_pfefferminze, t_melisse, t_salbei, t_thymian, t_ringelblume, t_lavendel, t_fenchel, t_brennnessel, t_schafgarbe, t_eibischwurzel, t_blutwurz |
+| 110 | Prompt fertig | **Heilkunde:** Handgriffe in der Kräuterstube. Dateien: g_aufgiessen, g_zudecken, g_kaltansatz, g_abkochen, g_moersern, g_tuch_seihen, g_wasserbad, g_wickel_falten, g_gurgeln, g_fusswanne, g_abfuellen, g_beschriften |
 
 **Ab Serie 41 (23.12.2026):** Die Serien wechseln sich ab: Naturkunde (41, 44, 47 … 98), Kochbuch (42, 45 … 99), Heilkunde (43, 46 … 100). Neue Arten für spätere Stufen sind nur Vorschläge (Bildvorrat); welche ins Spiel kommen, wird später entschieden.
 
