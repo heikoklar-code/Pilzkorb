@@ -21,7 +21,7 @@ Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Mo
 
 Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
 
-## Nächste Ersatzserie (Nummer wird bei 12 festgelegt)
+## Nächste Ersatzserie: Nr. 151 (bei 12 Motiven `Serie151_Prompt.txt` erstellen)
 
 | Nr. | Datei | Aus Serie | Was falsch war | So muss es aussehen |
 |---|---|---|---|---|
