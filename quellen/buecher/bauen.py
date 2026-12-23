@@ -10,6 +10,7 @@ daten = {b: {'n': n, 'st': [{'n': s, 'r': rs} for s, rs in st]} for b, (n, st) i
 for b in daten.values():
     for s in b['st']:
         for x in s['r']:
+            assert len(set(x['s'])) == len(x['s']) and not set(x['f']) & set(x['z']), x['k']
             assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', x['img'] + '.webp')), x['img']
 s = open(pfad, encoding='utf-8').read()
 a, e = s.index('/*BUCH-START*/') + 14, s.index('/*BUCH-END*/')
