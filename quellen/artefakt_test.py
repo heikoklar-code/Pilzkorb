@@ -30,5 +30,17 @@ s = re.sub(r'img/motive/\$\{([^{}]+)\}\.webp', ersetze, s)
 s = s.replace("img/motive/b_${k}.webp", "${INL['b_'+k]||'img/motive/b_'+k+'.webp'}")
 i = s.index('<script>') + len('<script>')
 s = s[:i] + '\nconst INL=' + json.dumps(inl) + ';\n' + s[i:]
+# Nur im Test-Spiel: Knopf, der Küche und Kräuterstube sofort öffnet (nie im echten Spiel)
+KNOPF = """
+{const tb=document.createElement('button');tb.type='button';tb.id='testBtn';tb.textContent='🧪 Test: Bücher öffnen';
+tb.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:4px;z-index:9999;padding:6px 10px;font-size:12px;border:0;border-radius:14px;background:#6b3fa0;color:#fff';
+tb.onclick=()=>{const w=wbSt();w.lv=Math.max(w.lv,2);st.buch=st.buch||{};
+for(const b in BUCH){const m=bSt(b);BUCH[b].st.forEach((s,i)=>{if(i<BUCH[b].st.length-1)s.r.slice(0,BN).forEach(x=>m[x.k]=1);s.r.forEach(x=>Object.keys(x.w).forEach(k=>{const v=k==='pilz'?'stein':k;st.vorrat[v]=Math.max(st.vorrat[v]||0,20)}))})}
+st.taler=Math.max(st.taler||0,500);save();tb.textContent='✓ offen: geh ins Haus im Wald';setTimeout(()=>tb.remove(),4000)};
+document.body.appendChild(tb)}
+"""
+j = s.index('</script>', i)
+k = s.rindex('}', i, j)
+s = s[:k] + KNOPF + s[k:]
 open(ziel, 'w', encoding='utf-8').write(s)
 print(len(inl), 'Bilder,', anzahl, 'Stellen,', len(s) // 1024, 'KB')
