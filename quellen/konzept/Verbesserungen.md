@@ -1,6 +1,6 @@
 # Verbesserungen (Sammelliste)
 
-## Liste 1 (23.12.2026) – wird bearbeitet
+## Liste 1 (23.12.2026) – erledigt (r31); offen: Mädchenfigur und 2 Fundbilder (Serie152), bessere Stimme
 1. Alle Symbolbildchen (Emojis) durch Bilder von ChatGPT ersetzen, z. B. Bucheckern. Ausgenommen echte Bedien-Symbole wie der Bleistift.
 2. Funde im Wald groß zeigen; sie verschwinden erst beim Antippen (einsammeln), wie bei der Brombeere.
 3. Hinweis „nichts gefunden“ gleich groß, verschwindet erst mit „Okay“.

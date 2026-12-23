@@ -1,0 +1,7 @@
+Erstelle 3 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Spielerin und Waldfunde.
+
+1. me_maedchen.png: Ein etwa zehnjähriges Mädchen beim Wandern, ganze Figur von der Seite, geht nach RECHTS: brauner Wanderhut mit kleinem Eichenblatt, geflochtener Zopf, dunkelgrüne Wanderjacke, braune lange Hose, Wanderstiefel, kleiner Rucksack, in der Hand ein geflochtener Weidenkorb
+2. pilzstiel_angeknabbert.png: Ein Pilz im Moos, dessen Stiel angeknabbert ist, mit feinen kleinen Zahnspuren von einer Maus
+3. pilz_madig.png: Ein alter, der Länge nach aufgeschnittener Pilz mit Fraßgängen und einigen winzigen weißen Maden
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 3 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie152_Pilzkorb.zip
