@@ -57,3 +57,10 @@
 - Umfang: so viele geprüfte POIs wie möglich, keine feste Zahl. Rest folgt in wöchentlichen Updates.
 - Stufenweise Einführung (22.12.2026): Im Wald nur freigeschaltete POIs der Naturkunde (Start: 35 Basis-POIs; giftige Doppelgänger nur, wenn sie selbst als POI freigeschaltet sind). Neue Gruppen bekommen in `quellen/wissen/bauen.py` die Stufe `ab`. Fische kommen mit Stufe 2. Ruf-Titel bleiben, alte Fertigkeiten sind weg, jedes Buch bekommt eigene Wissenspunkte.
 - Nichts als „kommt bald“ ankündigen: Küche (`KUECHE`), Nachtwanderung (`NACHT_ON`) und morscher Ast (`AST`) erscheinen erst, wenn der Nutzer sie einführt. Küche kommt mit dem Kochbuch.
+
+## Sparsam arbeiten (Nutzungsvolumen, 23.12.2026)
+- Standard-Modell ist **Sonnet**. Opus nur für schwierige Aufgaben und dann in einer eigenen Sitzung.
+- Helfer (Agenten) nur nach Zustimmung des Nutzers. Vorher eine grobe Schätzung nennen (Anzahl Helfer, ungefähre Tokens, ungefährer Anteil an der 5-Stunden-Grenze).
+- Helfer laufen mit Sonnet, höchstens 2 gleichzeitig.
+- Für jedes große Thema eine neue Sitzung (z. B. „Stufe 4 einbauen“, „Bilder einbauen“). Lange Sitzungen machen jede Antwort teurer.
+- Nach einer größeren Aufgabe kurz sagen, wie aufwendig sie war; der Nutzer prüft den Verbrauch unter claude.ai → Einstellungen → Nutzung.
