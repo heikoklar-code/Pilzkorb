@@ -158,7 +158,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 @media(max-height:600px) and (orientation:landscape){header{position:fixed;top:0;left:0;right:0;z-index:950;background:none;padding:6px 8px;flex-wrap:nowrap;pointer-events:none}h1{display:none}.hud{font-size:13px;gap:2px 10px;flex-wrap:nowrap;white-space:nowrap;background:rgba(31,51,22,.78);border-radius:14px;padding:3px 10px;pointer-events:auto}.btns{gap:6px}.sm{min-height:30px;font-size:13px;padding:0 10px;background:rgba(31,51,22,.78);pointer-events:auto}#sceneTitle{top:44px}#msg{font-size:13px;padding:4px 10px;top:auto;bottom:8px;left:auto;right:8px;transform:none;width:min(60%,480px)}#sceneTitle{font-size:13px}#back{top:44px;bottom:auto;left:auto;right:8px;transform:none;min-height:34px;font-size:14px}.card{padding:12px}}
 #start{position:fixed;inset:0;z-index:6000;display:grid;place-items:center;background:rgba(20,32,12,.82);color:var(--cream);text-align:center;padding:16px}
-#start.off{display:none}#start h2{margin:0 0 6px;color:var(--gold);font:800 clamp(28px,7vw,44px)/1 Grandstander,sans-serif}#start p{margin:0 0 14px;max-width:460px}
+#start.off{display:none}#umzBox{max-width:460px;margin:0 auto 10px;padding:10px 14px;border:3px solid var(--gold);border-radius:14px;background:#3f6b2a;font-size:15px}#umzBox[hidden]{display:none}#start.umz{overflow:auto;place-items:safe center}#start.umz .stImg,#start.umz #startTxt,#start.umz #saveInfo,#start.umz #startBtn,#start.umz #startAlt,#start.umz .stRow{display:none}#start.umz #umzBox p{margin:0}@media (max-height:420px){#start.umz{padding:8px}#start.umz h2{font-size:26px}#start.umz .stSub{display:none}#start.umz #umzBox{font-size:13px;padding:6px 12px;margin-bottom:4px}#start.umz .go{min-height:40px;font-size:17px}#start.umz .stRow{margin-top:4px}#start.umz .stRow .go{margin-top:0;min-height:36px;font-size:14px}}#start #umzBox a.go{display:inline-flex;align-items:center;margin:8px 0 6px;color:#fff;text-decoration:none;font-size:19px;min-height:46px}#umzBar{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:9999;background:#c8642a;color:#fff;border:3px solid #fff3d6;border-radius:999px;padding:10px 20px;font:800 16px Grandstander,sans-serif;text-decoration:none;white-space:nowrap}#start h2{margin:0 0 6px;color:var(--gold);font:800 clamp(28px,7vw,44px)/1 Grandstander,sans-serif}#start p{margin:0 0 14px;max-width:460px}
 #start .go{font-size:22px;min-height:54px;padding:0 34px}#start a{color:var(--gold);display:inline-block;margin-top:12px}
 #start:not(.off)~#turn{display:none!important}#start .go.alt{font-size:18px;min-height:46px;margin-top:12px}
 #book .sm{background:#fff!important}.saveBtn{color:#2f5a1e!important;border-color:#5a8a3a!important;margin-left:8px;margin-top:6px}#saveInfo{display:block;font-size:12px;opacity:.75;margin:2px 0 0}#bookGrid .credit{grid-column:1/-1}#bookGrid .credit a{color:#7a3b12}.docLink{display:block!important;margin-top:12px;font-weight:800}.docBtn{display:inline-flex;align-items:center;color:#7a3b12!important;border-color:#c8642a!important;margin-left:8px;text-decoration:none}
@@ -185,7 +185,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <div class="hud"><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
 <div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">Fundbuch</button><button class="sm" id="snd" type="button">Ton an</button></div>
 </header>
-<button id="updBar" type="button" hidden>Neue Version da! Hier tippen zum Laden. Dein Spielstand bleibt erhalten.</button><div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Wissenshof</h2><p class="stSub">Teil 1: Der Pilzkorb</p><p id="startTxt">Ein ruhiges Sammelspiel im Wald, mit altem Wissen von Oma und Opa.</p><small id="verTxt"></small><small id="saveInfo"></small><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><div class="stRow"><button class="go alt" id="howBtn" type="button">📲 Als App installieren</button><a class="go alt" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a></div></div></div>
+<button id="updBar" type="button" hidden>Neue Version da! Hier tippen zum Laden. Dein Spielstand bleibt erhalten.</button><div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Wissenshof</h2><p class="stSub">Teil 1: Der Pilzkorb</p><p id="startTxt">Ein ruhiges Sammelspiel im Wald, mit altem Wissen von Oma und Opa.</p><div id="umzBox" hidden><b>🎁 Die Bescherung ist da!</b><br>Der neue Wissenshof wohnt jetzt auf wissenshof.de.<br>Du wirst gleich hingebracht.<br><a id="umzGo" class="go" href="https://wissenshof.de/">Gleich dorthin</a><br><small>Dort beginnt das Spiel neu, und du bist „Gründungsmitglied“.</small></div><small id="verTxt"></small><small id="saveInfo"></small><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><div class="stRow"><button class="go alt" id="howBtn" type="button">📲 Als App installieren</button><a class="go alt" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a></div></div></div>
 <div id="turn"><div><svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="none" stroke="#f2b632" stroke-width="6"/><circle cx="50" cy="80" r="4" fill="#f2b632"/></svg><h2 style="margin:0 0 8px;color:var(--gold);font:800 26px Grandstander,sans-serif">Bitte Handy drehen</h2><p style="margin:0 0 16px">Der Wissenshof wird im Querformat gespielt.<br>Dreh dein Handy einfach zur Seite.</p><button class="sm" id="turnOk" type="button">Trotzdem hochkant spielen</button></div></div>
 <div id="stage">
 <div id="mapBg"></div><svg id="map" role="img" aria-label="Waldkarte"></svg>
@@ -2182,7 +2182,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-22c';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23a';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2203,6 +2203,18 @@ $('instClose').addEventListener('click',()=>{$('instP').style.display='none'});
 $('instSw').addEventListener('click',()=>{document.querySelector('.instCols').classList.add('both');$('instSw').style.display='none'});
 addEventListener('appinstalled',()=>{instEv=null;$('startAlt').innerHTML='<small>Installiert! Starte den Wissenshof ab jetzt über das Pilz-Symbol auf deinem Startbildschirm.</small>'});
 
+// ===== Bescherung: ab 24.12. 16 Uhr zum neuen Wissenshof einladen. Ansehen vorab: ?vorschau an die Adresse hängen =====
+{const NEU='https://wissenshof.de/',schau=/[?&]vorschau/.test(location.search);
+const ziel=()=>{let z=NEU;try{const d={};
+  for(const [k,n] of [['wald','pilzkorb-wald'],['schrift','pilzkorb-schrift'],['teilen','pilzkorb-teilen']]){const v=localStorage.getItem(n);if(v!=null)d[k]=v}
+  if(schau)d.vorschau=1;if(Object.keys(d).length)z=NEU+'#umzug='+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(d)))))}catch(e){}return z};
+const geh=e=>{if(e)e.preventDefault();try{save()}catch(x){}location.href=ziel()};let auto=0;
+const zeig=()=>{if(!schau&&!(/github\.io$/.test(location.hostname)&&Date.now()>=BESCH.getTime()))return false;
+  $('umzBox').hidden=false;$('start').classList.add('umz');
+  if($('start').classList.contains('off')&&!$('umzBar')){const a=document.createElement('a');a.id='umzBar';a.href=NEU;a.textContent='🎁 Die Bescherung ist da! Hier tippen';a.addEventListener('click',geh);document.body.appendChild(a)}
+  if(!auto&&!$('start').classList.contains('off'))auto=setTimeout(()=>geh(),5000);return true};
+$('umzGo').addEventListener('click',geh);
+setTimeout(zeig,0);const t=setInterval(zeig,20000)}
 $('startBtn').addEventListener('click',async()=>{$('start').classList.add('off');setTimeout(()=>{if(!beschInfo()&&st&&st.score>0)zgIntro()},600);
   if(fsOk){try{await (fsEl.requestFullscreen?fsEl.requestFullscreen({navigationUI:'hide'}):fsEl.webkitRequestFullscreen());try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){}}});
 $('turnOk').addEventListener('click',()=>$('turn').classList.add('off'));
