@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Gerichte aus dem Spiel, Teil 2. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. pilzragout_wacholder.png: Schmortopf mit dunklem Pilzragout, obenauf ein paar Wacholderbeeren
+2. giersch_pesto.png: Schraubglas mit hellgrünem Giersch-Pesto, davor ein paar junge Gierschblätter
+3. pilzpfanne_preisel.png: Teller mit gebratenen Pilzen und einem Klecks Preiselbeeren
+4. vogelbeergelee.png: Glas orangerotes, klares Vogelbeergelee, davor eine Dolde Vogelbeeren
+5. rote_gruetze.png: Glasschale mit roter Grütze und heller Vanillesoße
+6. eichelkaffee.png: Henkeltasse mit dunklem Eichelkaffee, daneben geröstete Eichelstückchen
+7. rotaugen_gebraten.png: Zwei knusprig gebratene kleine Fische (Rotaugen) auf einem Holzbrett mit einer Zitronenscheibe
+8. forelle_baerlauchbutter.png: Gebratene Forelle auf einem Teller mit einer Scheibe grüner Bärlauchbutter darauf
+9. barsch_pfifferling.png: Gebratenes Barschfilet mit goldgelben Pfifferlingen auf einem Teller
+10. hechtkloesschen.png: Helle Hechtklößchen in grüner Brennnesselsoße in einem tiefen Teller
+11. baerlauch_pesto.png: Mörser mit frisch zerstoßenem Bärlauch-Pesto, daneben Bärlauchblätter
+12. holundergelee.png: Glas dunkelviolettes Holundergelee mit Löffel, daneben eine Dolde Holunderbeeren
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie45_Pilzkorb.zip

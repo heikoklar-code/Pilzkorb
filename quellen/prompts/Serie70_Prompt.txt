@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Altes Wissen und Geschichte. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. klostergarten.png: Alter Klostergarten mit Beeten aus Buchsbaumhecken und Kräutern, im Hintergrund eine Mauer
+2. kraeuterbuch_alt.png: Aufgeschlagenes, sehr altes Kräuterbuch mit gemalten Pflanzen, ohne lesbare Schrift
+3. botanisiertrommel.png: Grüne Botanisiertrommel aus Blech mit Tragegurt
+4. herbarium.png: Herbarbogen mit einer gepressten Pflanze, ohne Schrift
+5. kraeuterbuschen.png: Gebundener Kräuterbuschen mit Johanniskraut, Rainfarn, Schafgarbe und Getreideähren
+6. apotheke_alt.png: Alte Apotheke mit Holzregalen und weißen Porzellangefäßen, ohne lesbare Schrift
+7. kupferdestille.png: Kleine Destille aus Kupfer für Kräuterwasser
+8. heilquelle.png: Gefasste Quelle mit Steinbecken im Wald
+9. pillenbrett.png: Altes Pillenbrett aus Holz und Messing zum Formen von Pillen
+10. signatur_walnuss.png: Geöffnete Walnuss, deren Kern einem Gehirn ähnelt
+11. signatur_lungenkraut.png: Gefleckte Blätter vom Lungenkraut, die früher an eine Lunge erinnerten
+12. apothekergefaess.png: Einzelnes Apothekergefäß aus Porzellan mit Deckel, ohne Schrift
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie70_Pilzkorb.zip

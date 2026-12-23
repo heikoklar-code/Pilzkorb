@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Pflanzen aus dem Kräutergarten. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. pfefferminze.png: Pfefferminze: Stängel mit gesägten, leicht rötlich überlaufenen Blättern und blasslila Blütenähre
+2. melisse.png: Zitronenmelisse: buschige Pflanze mit hellgrünen, runzligen, herzförmigen Blättern
+3. lavendel.png: Echter Lavendel: Busch mit schmalen, graugrünen Blättern und blauvioletten Blütenähren
+4. salbei.png: Echter Salbei: Busch mit samtig graugrünen Blättern und blauvioletten Lippenblüten
+5. thymian.png: Echter Thymian: kleiner Halbstrauch mit winzigen Blättern und blassrosa Blüten
+6. rosmarin.png: Rosmarin: Zweige mit nadelartigen, glänzenden Blättern und hellblauen Blüten
+7. liebstoeckel.png: Liebstöckel: große Staude mit glänzenden, gefiederten Blättern und gelblichen Dolden
+8. borretsch.png: Borretsch: behaarte Pflanze mit himmelblauen, sternförmigen Blüten
+9. ysop.png: Ysop: kleiner Busch mit schmalen Blättern und dunkelblauen Blütenähren
+10. eibisch.png: Echter Eibisch: hohe, samtig behaarte Pflanze mit blassrosa Blüten
+11. mariendistel.png: Mariendistel: große, weiß marmorierte, stachelige Blätter und purpurne Distelblüte
+12. kapuzinerkresse.png: Kapuzinerkresse: runde Blätter wie kleine Schilde und orange und gelbe Blüten
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie46_Pilzkorb.zip

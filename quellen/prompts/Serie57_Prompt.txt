@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Beeren und Früchte. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. heidelbeer_pfannkuchen.png: Pfannkuchen mit Heidelbeeren darin, blaue Flecken, Puderzucker darauf
+2. himbeer_essig.png: Flasche mit rosarotem Himbeeressig und ein paar Himbeeren
+3. brombeer_saft.png: Krug mit dunklem Brombeersaft und ein Glas davor
+4. walderdbeer_quark.png: Glasschale mit Quark und Walderdbeeren
+5. preiselbeer_kompott.png: Schälchen Preiselbeerkompott neben Kartoffelpuffern
+6. johannisbeer_gelee.png: Glas tiefschwarzes Gelee aus Schwarzen Johannisbeeren
+7. kornelkirsch_marmelade.png: Glas rote Kornelkirschen-Marmelade, davor ein paar längliche rote Kornelkirschen
+8. beeren_vorfrieren.png: Backblech mit einzeln liegenden, gefrorenen Brombeeren mit Raureif
+9. hagebutten_mus.png: Schale mit orangerotem Hagebuttenmus, daneben halbierte, entkernte Hagebutten
+10. fliederbeersuppe.png: Teller mit dunkler Holunderbeersuppe und hellen Grießklößchen
+11. schlehensaft.png: Flasche mit dunklem Schlehensaft und ein Zweig mit bereiften Schlehen
+12. dampfentsafter.png: Alter Dampfentsafter aus Aluminium mit Beeren im oberen Korb und einem Schlauch
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie57_Pilzkorb.zip

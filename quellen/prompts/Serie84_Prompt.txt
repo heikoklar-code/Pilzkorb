@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Milch, Butter und Käse. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. butterform.png: Hölzerne Butterform mit Muster und ein Stück frisch geformter Butter
+2. quark_tuch.png: Quark, der in einem Tuch über einer Schüssel abtropft
+3. frischkaese_kraeuter.png: Runder Frischkäse in Wildkräutern gewälzt
+4. buttermilch.png: Krug Buttermilch mit einem Glas
+5. ziegenkaese.png: Kleine runde Ziegenkäse auf einem Strohbrett
+6. kaeselaib.png: Käselaib, der in einem Kellerregal reift
+7. milchkanne.png: Alte Milchkanne aus Blech
+8. sahne_schuessel.png: Schüssel mit Schlagsahne und ein Schneebesen
+9. dickmilch.png: Schale Dickmilch mit Zucker und Zimt
+10. molke_krug.png: Krug mit gelblicher Molke
+11. milchziege.png: Milchziege auf einer Weide
+12. kuh_weide.png: Braune Kuh auf einer Weide am Waldrand
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie84_Pilzkorb.zip

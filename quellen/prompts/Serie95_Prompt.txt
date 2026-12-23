@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Nachtwanderung: Tiere und Zeichen der Nacht.
+
+1. schleiereule.png: Schleiereule mit herzförmigem weißem Gesicht
+2. bechsteinfledermaus.png: Bechsteinfledermaus mit sehr langen Ohren
+3. mopsfledermaus.png: Mopsfledermaus mit dunklem Gesicht und breiten Ohren
+4. nachtigall.png: Nachtigall auf einem Zweig singend
+5. abendpfauenauge.png: Abendpfauenauge (Nachtfalter) mit blauen Augenflecken
+6. ligusterschwaermer.png: Ligusterschwärmer mit rosa-schwarz gestreiftem Hinterleib
+7. nachtkerze.png: Nachtkerze mit gelben, abends geöffneten Blüten
+8. vollmond_wald.png: Vollmond über dunklen Baumwipfeln
+9. augen_nacht.png: Leuchtende Tieraugen im Dunkeln im Licht einer Lampe
+10. fuchs_nacht.png: Fuchs bei Nacht auf einem Waldweg
+11. igel_nacht.png: Igel bei Nacht im Gras
+12. dachs_nacht.png: Dachs bei Nacht am Waldrand
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie95_Pilzkorb.zip

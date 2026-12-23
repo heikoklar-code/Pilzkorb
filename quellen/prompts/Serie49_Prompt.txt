@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Heilpflanzen aus Wald, Moor und Bergen. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. mistel.png: Mistel als Kugel auf einem Ast: gabelig verzweigte Zweige, ledrige Blätter, weiße Beeren
+2. tausendgueldenkraut.png: Echtes Tausendgüldenkraut: zierliche Pflanze mit rosa Sternblüten
+3. gelber_enzian.png: Gelber Enzian auf einer Bergwiese: hoher Stängel mit gelben Blütenquirlen und breiten, gerippten Blättern
+4. fieberklee.png: Fieberklee im Moor: dreiteilige Blätter und weiße, innen gefranste Blüten
+5. kalmus.png: Kalmus am Ufer: schwertförmige Blätter und ein seitlich abstehender, grüner Blütenkolben
+6. engelwurz.png: Echte Engelwurz: mannshohe Staude mit großen, kugeligen grünlich-weißen Dolden
+7. baerentraube.png: Echte Bärentraube: niedriger Zwergstrauch mit ledrigen Blättern und roten Beeren
+8. augentrost.png: Augentrost: kleine weiße Blüten mit gelbem Fleck und violetten Streifen
+9. weidenroeschen.png: Schmalblättriges Weidenröschen auf einer Waldlichtung: hohe, rosa Blütentrauben
+10. ehrenpreis.png: Echter Ehrenpreis: kriechende Pflanze mit kleinen, hellblauen Blüten in Ähren
+11. eisenkraut.png: Echtes Eisenkraut: dünne, verzweigte Stängel mit winzigen blasslila Blüten
+12. seifenkraut.png: Echtes Seifenkraut: blassrosa Blüten mit fünf Blütenblättern an einem Wegrand
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie49_Pilzkorb.zip

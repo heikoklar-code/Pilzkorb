@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kräuter für spätere Stufen (neue Arten).
+
+1. wegwarte.png: Gemeine Wegwarte am Wegrand: sparrige Stängel mit himmelblauen Blüten
+2. frauenmantel.png: Frauenmantel: rundliches, gefaltetes Blatt mit glitzernden Wassertropfen am Rand
+3. gaensebluemchen.png: Gruppe Gänseblümchen im kurzen Gras
+4. hirtentaeschel.png: Hirtentäschel: dünner Stängel mit herzförmigen Schötchen und winzigen weißen Blüten
+5. wiesenkerbel.png: Wiesenkerbel: weiße Dolden über fein gefiederten, glänzenden Blättern
+6. sauerampfer.png: Wiesen-Sauerampfer: pfeilförmige Blätter und rötliche Blütenrispen
+7. brunnenkresse.png: Brunnenkresse in klarem Quellwasser: gefiederte, glänzende Blätter und kleine weiße Blüten
+8. scharbockskraut.png: Scharbockskraut: glänzende, herzförmige Blätter und gelbe, sternförmige Blüten
+9. buschwindroeschen.png: Teppich aus Buschwindröschen im lichten Buchenwald, weiße Blüten
+10. lungenkraut.png: Lungenkraut: rosa und blaue Blüten an einer Pflanze und weiß gefleckte Blätter
+11. wiesenbaerenklau.png: Wiesen-Bärenklau: weiße Dolden und große, rauhaarige, gelappte Blätter
+12. hopfen.png: Wilder Hopfen rankt an einem Zaun, mit hellgrünen Hopfendolden
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie50_Pilzkorb.zip

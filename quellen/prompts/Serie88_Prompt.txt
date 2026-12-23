@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Heilpflanzen am Wasser und im Moor. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. wasserminze.png: Wasserminze am Bachufer mit lila Blütenköpfchen
+2. blutweiderich.png: Blutweiderich am Ufer mit langen, purpurnen Blütenähren
+3. bachbunge.png: Bachbunge im flachen Wasser mit kleinen blauen Blüten
+4. pestwurz.png: Pestwurz am Bach: riesige, rhabarberartige Blätter
+5. gilbweiderich.png: Gewöhnlicher Gilbweiderich mit gelben Blütenrispen am Ufer
+6. islaendisch_moos.png: Isländisches Moos (eine Flechte): braungrüne, krause Lappen am Boden
+7. sumpfporst.png: Sumpfporst im Moor mit weißen Blütendolden
+8. kalmus_wurzel.png: Kalmuswurzel, ausgegraben, mit Ringen
+9. erlenzapfen.png: Schwarzerle mit kleinen, holzigen Zapfen und Kätzchen
+10. weidenkaetzchen.png: Weidenkätzchen mit silbrigen Pelzchen
+11. moorerde.png: Schwarze Moorerde in einem Holzzuber
+12. kneippbecken.png: Kneippbecken aus Stein mit klarem Wasser und Handlauf
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie88_Pilzkorb.zip

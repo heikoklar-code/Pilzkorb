@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Früchte und Sträucher für spätere Stufen (neue Arten).
+
+1. wildbirne.png: Holzbirne (Wildbirne): kleine, harte, rundliche Birnen an einem dornigen Zweig
+2. mispel.png: Echte Mispel: braune, oben offene Früchte mit fünf Kelchzipfeln am Zweig
+3. speierling.png: Speierling: kleine, birnenförmige, gelb-rote Früchte und gefiederte Blätter
+4. elsbeere.png: Elsbeere: braune, gepunktete kleine Früchte und gelappte Blätter in Herbstfarbe
+5. berberitze.png: Gewöhnliche Berberitze: hängende Trauben länglicher roter Beeren und dreiteilige Dornen
+6. sanddorn.png: Sanddorn: dicht an den Zweigen sitzende orange Beeren und schmale silbrige Blätter
+7. kratzbeere.png: Kratzbeere: wenige große, blau bereifte Teilfrüchte an einer niedrigen Ranke
+8. moosbeere.png: Gewöhnliche Moosbeere im Torfmoos: rote Beere an einem fadendünnen Stängel
+9. kraehenbeere.png: Schwarze Krähenbeere: niedriger Zwergstrauch mit nadelartigen Blättern und glänzend schwarzen Beeren
+10. wildstachelbeere.png: Wilde Stachelbeere: kleine, behaarte grüne Beeren und Stacheln am Zweig
+11. wolliger_schneeball.png: Wolliger Schneeball im Spätsommer: rote und schwarze Beeren gleichzeitig in einer Dolde
+12. kreuzdorn.png: Purgier-Kreuzdorn: schwarze Beeren in Büscheln und ein Dorn am Zweigende
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie53_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Stufe 4, Pilze, Kräuter und Früchte im Detail.
+
+1. hallim_bueschel.png: Dichtes Hallimasch-Büschel an einem Baumstumpf, honiggelbe Hüte mit feinen dunklen Schüppchen in der Mitte
+2. birkenpilz_stiel.png: Birkenpilz mit hellem Stiel voller schwarzer Schüppchen, daneben ein Stück weiße Birkenrinde
+3. knoblauchsrauke_schote.png: Knoblauchsrauke im Sommer mit langen, dünnen, aufrechten Schoten und ein paar herzförmigen Blättern
+4. vogelmiere_nah.png: Vogelmiere in Nahaufnahme: kleine weiße Sternblüten mit tief geteilten Blütenblättern, am Stängel eine feine Haarlinie
+5. maedesuess_bluete.png: Blütenstand vom Echten Mädesüß: cremeweiße, schaumige Rispe auf rötlichem Stängel
+6. fingerhut_rosette.png: Roter Fingerhut im ersten Jahr: nur eine Rosette aus filzigen, runzligen Blättern am Boden, noch ohne Blüte
+7. korn_bluete.png: Kornelkirsche im März: kleine gelbe Blütenbüschel am noch kahlen Zweig
+8. johb_rispe.png: Schwarze Johannisbeere: hängende Rispe mit glänzend schwarzen Beeren und ein dreilappiges Blatt
+9. kast_becher.png: Aufgeplatzter, stacheliger Fruchtbecher der Esskastanie mit drei glänzend braunen Maronen darin
+10. hecken_paar.png: Rote Heckenkirsche: zwei rote, glasige Beeren, die als Paar an einem gemeinsamen Stiel hängen
+11. seidel_bluete.png: Seidelbast im Februar: rosa Blüten direkt am kahlen Stämmchen, noch ohne Blätter
+12. seidel_beeren.png: Seidelbast im Sommer: leuchtend rote Beeren dicht am Stämmchen unter einem Blattschopf
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie41_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Was man heute weiß. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. verbandkasten.png: Offener Verbandkasten mit Pflastern und Binden
+2. kuehlpack.png: Kühlpack und Tuch für eine Prellung
+3. lupe_blatt.png: Lupe über einem Blatt mit Drüsen und Härchen
+4. mikroskop.png: Mikroskop mit einer Pflanzenprobe
+5. reagenzglaeser.png: Reagenzgläser mit grünen und gelben Pflanzenauszügen in einem Ständer
+6. arzneigarten.png: Arzneipflanzengarten mit Beeten und Schildchen ohne Schrift
+7. pflanzenpresse.png: Pflanzenpresse aus Holz mit Riemen
+8. pipette.png: Pipette über einer kleinen Glasschale
+9. rinde_tablette.png: Weidenrinde und weiße Tabletten nebeneinander
+10. arztkoffer.png: Alter Arztkoffer aus Leder
+11. apotheke_regal.png: Modernes Apothekenregal ohne Markennamen und ohne Schrift
+12. sanduhr_tee.png: Sanduhr neben einer Teetasse für die richtige Ziehzeit
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie94_Pilzkorb.zip

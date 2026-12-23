@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Fisch aus dem Bach. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. forelle_blau.png: Blau gekochte Forelle auf einem Teller mit Salzkartoffeln und Petersilie
+2. forelle_geraeuchert.png: Goldbraun geräucherte Forellen auf einem Holzbrett
+3. raeucherofen.png: Kleiner Räucherofen aus Blech mit aufsteigendem Rauch
+4. fisch_salzkruste.png: Fisch in einer aufgebrochenen Salzkruste auf einem Blech
+5. forelle_filet.png: Rosafarbene Forellenfilets auf einem Brett neben einer Grätenzange
+6. fisch_im_blatt.png: In Bärlauchblätter gewickelter Fisch auf einem Rost
+7. hecht_gebraten.png: Gebratene Hechtstücke mit Kräutern in einer Pfanne
+8. fischsuppe.png: Klare Fischsuppe mit Gemüse in einer Terrine
+9. fisch_frisch.png: Frischer Fisch in Nahaufnahme: klare Augen und rote Kiemen
+10. steckerlfisch.png: Fisch auf einem Holzstock, über Glut gegart
+11. barsch_backteig.png: Barschstücke in goldenem Backteig mit Kartoffelsalat
+12. graetenzange.png: Grätenzange und ein schmales Filetiermesser auf einem Tuch
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie63_Pilzkorb.zip

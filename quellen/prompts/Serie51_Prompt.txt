@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Pilze richtig verarbeiten. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. pilze_putzen.png: Frische Waldpilze auf einem Holzbrett, daneben ein Pinsel und ein Pilzmesser, Erdreste weggebürstet
+2. pilze_schneiden.png: Steinpilze in gleichmäßige Scheiben geschnitten auf einem Schneidbrett
+3. pilze_anbraten.png: Pilzscheiben goldbraun in einer heißen Pfanne mit etwas Butter
+4. pilze_blanchieren.png: Topf mit kochendem Wasser, darin Pilze, daneben eine Schaumkelle
+5. pilze_doerren.png: Holzrahmen mit Gitter, darauf dünne Pilzscheiben zum Trocknen
+6. pilzpulver.png: Kleiner Mörser mit fein gemahlenem Pilzpulver und ein paar getrockneten Pilzscheiben
+7. pilze_einfrieren.png: Angebratene Pilze in einer Gefrierdose mit Eiskristallen
+8. pilze_sauer.png: Glas mit sauer eingelegten kleinen Pilzen, Lorbeerblatt und Senfkörnern
+9. pilzpaste.png: Schale mit fein gehackter, gedünsteter Pilzpaste und einem Holzlöffel
+10. pilze_sortieren.png: Leinentuch mit frisch gesammelten Pilzen, nach Arten in kleine Häufchen sortiert
+11. pilzreste_kalt.png: Abgedeckte Schüssel mit Pilzgericht, gut gekühlt, mit beschlagenem Deckel
+12. salzpilze.png: Steinguttopf mit eingesalzenen Pilzen in Lagen, beschwert mit einem Brettchen und einem Stein
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie51_Pilzkorb.zip

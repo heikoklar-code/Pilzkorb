@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Farne, Moose und Flechten (neue Arten).
+
+1. adlerfarn.png: Adlerfarn: großer, einzeln stehender Wedel, der Stiel schräg geschnitten zeigt ein Muster wie ein Adler
+2. rippenfarn.png: Rippenfarn mit leiterartigen Blattwedeln
+3. hirschzunge.png: Hirschzungenfarn: ungeteilte, glänzende, zungenförmige Blätter an einem Felsen
+4. widertonmoos.png: Widertonmoos: dichtes Polster mit kleinen Sporenkapseln auf Stielen
+5. weissmoos.png: Weißmoos: hellgrünes, kissenförmiges Polster
+6. etagenmoos.png: Etagenmoos mit stufenförmigen Trieben
+7. rentierflechte.png: Rentierflechte: silbergraue, verzweigte Büschel auf sandigem Boden
+8. bartflechte.png: Bartflechte hängt von einem Fichtenast
+9. landkartenflechte.png: Landkartenflechte auf einem Stein: gelbgrüne Flecken mit schwarzen Rändern
+10. waldschachtelhalm.png: Waldschachtelhalm mit zarten, quirlig verzweigten Ästen
+11. keulenbaerlapp.png: Keulen-Bärlapp: kriechende Triebe mit aufrechten Sporenständen
+12. tuepfelfarn.png: Gewöhnlicher Tüpfelfarn auf einem bemoosten Stein, mit orangen Sporenpunkten auf der Unterseite
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie74_Pilzkorb.zip

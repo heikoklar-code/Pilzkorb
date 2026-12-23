@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Tinkturen und Auszüge wie früher. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. tinktur_ansetzen.png: Schraubglas mit Ringelblumenblüten in klarer Flüssigkeit auf einer Fensterbank
+2. tinktur_filtern.png: Glastrichter mit Leinentuch über einer Flasche, Kräuter werden abgeseiht
+3. tropfflasche.png: Kleine braune Tropfflasche mit Pipette, daneben ein paar Kräuterblüten
+4. oelauszug.png: Glas mit Kräutern in Öl am sonnigen Fenster
+5. rotoel.png: Glas mit Johanniskraut-Blüten in tiefrot gefärbtem Öl
+6. ringelblumenoel.png: Glas mit orangen Ringelblumenblüten in goldgelbem Öl
+7. essigauszug.png: Glas mit Kräutern in Essig, daneben eine Essigflasche
+8. zwiebelsirup.png: Glas mit geschnittenen Zwiebeln in Zucker, darin hat sich klarer Saft gebildet
+9. thymiansirup.png: Kleine Flasche Thymiansirup mit Thymianzweigen daneben
+10. kaltauszug.png: Glaskrug mit Malvenblüten in kaltem Wasser, das Wasser färbt sich blau
+11. lichtschutz_glaeser.png: Reihe brauner und blauer Glasflaschen und Gläser auf einem Holzregal
+12. messzylinder.png: Alter Messzylinder aus Glas und ein kleiner Glastrichter
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie55_Pilzkorb.zip

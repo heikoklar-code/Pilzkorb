@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Kräuter sammeln und trocknen. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. kraeuterbuendel.png: Kräuterbündel kopfüber an einer Schnur zum Trocknen aufgehängt
+2. trockenboden.png: Dachboden mit Holzbalken und vielen hängenden Kräuterbündeln
+3. trockenrahmen.png: Holzrahmen mit Gaze, darauf ausgebreitete Blüten
+4. blueten_papier.png: Blüten auf Papier im Schatten ausgebreitet zum Trocknen
+5. kraeutermesser.png: Kleines gebogenes Kräutermesser auf einem Korb mit frischen Kräutern
+6. sammelbeutel.png: Luftiger Leinenbeutel mit frisch gesammelten Kräutern
+7. kraeuter_rebeln.png: Getrocknete Blätter, von den Stängeln abgestreift, in einer Schale
+8. kraeuter_rascheln.png: Getrocknete Kräuter, die beim Zerbrechen rascheln, auf einem Tisch
+9. wurzeln_waschen.png: Frisch gegrabene Wurzeln in einer Schüssel mit Wasser und eine Bürste
+10. rinde_ast.png: Rindenstreifen von einem abgeschnittenen Weidenast, nicht vom stehenden Baum
+11. samen_sammeln.png: Papiertüte mit Samenständen, die Samen fallen hinein
+12. kraeuter_glas.png: Volle Schraubgläser mit getrockneten Kräutern in einem dunklen Schrank
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie67_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Küche mit Wildkräutern. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. kraeutersalz.png: Glas mit grünem Kräutersalz, daneben getrocknete Wildkräuter
+2. kraeuterbutter.png: Rolle Kräuterbutter, in Scheiben geschnitten, mit grünen Kräutern darin
+3. kraeuteressig.png: Flasche Kräuteressig mit Kräuterzweigen darin
+4. kraeuteroel.png: Flasche goldgelbes Öl mit Thymian- und Bärlauchblättern darin
+5. baerlauch_kapern.png: Kleines Glas mit eingelegten Bärlauch-Knospen (Bärlauchkapern)
+6. giersch_spinat.png: Schale mit gedünstetem Giersch wie Spinat, mit einem Spiegelei
+7. brennnessel_chips.png: Knusprig gebackene Brennnesselblätter auf einem Backblech mit Backpapier
+8. brennnessel_samen.png: Schälchen mit gerösteten Brennnesselsamen über einem Butterbrot
+9. loewenzahn_salat.png: Salat aus jungen Löwenzahnblättern mit gerösteten Brotwürfeln
+10. vogelmiere_brot.png: Butterbrot mit Quark, dicht belegt mit frischer Vogelmiere
+11. neunkraeutersuppe.png: Grüne Kräutersuppe in einer Terrine, mit einem halben gekochten Ei
+12. kraeuter_waschen.png: Sieb mit frisch gewaschenen Wildkräutern, Wassertropfen darauf
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie54_Pilzkorb.zip

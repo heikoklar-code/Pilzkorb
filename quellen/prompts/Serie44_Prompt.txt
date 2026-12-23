@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Stufe 4, Tiere, Insekten, Vögel und Bach im Detail.
+
+1. hermelin_sommer.png: Hermelin im braunen Sommerfell mit weißem Bauch und schwarzer Schwanzspitze, aufgerichtet
+2. damhirsch_spiegel.png: Damhirsch von hinten: weißer Spiegel mit schwarzem Rand und der lange, schwarz-weiße Schwanz
+3. waldeidechse_jung.png: Junge Waldeidechse, fast schwarz, auf einem Stück Rinde in der Sonne
+4. totengraeber_arbeit.png: Zwei Totengräber-Käfer mit orange-schwarzen Flügeldecken an einer kleinen toten Maus, halb in der Erde
+5. admiral_unten.png: Admiral mit zugeklappten Flügeln: marmorierte Unterseite der Hinterflügel, an einem reifen Apfel
+6. ohrwurm_zange.png: Gemeiner Ohrwurm in Nahaufnahme: die gebogenen Zangen am Hinterleib deutlich zu sehen
+7. blaumeise_kasten.png: Blaumeise am kleinen Flugloch eines Holz-Nistkastens, mit einer Raupe im Schnabel
+8. sperber_kopf.png: Kopf eines Sperber-Männchens: leuchtend gelbes Auge, kurzer Hakenschnabel, rostrot gebänderte Brust
+9. rotmilan_horst.png: Horst eines Rotmilans in einer Astgabel, mit Stoff- und Plastikresten verbaut
+10. bergmolch_wasser.png: Bergmolch-Männchen im Wasser im Prachtkleid: blauer Rücken, orangeroter Bauch
+11. rueckenschwimmer_oben.png: Rückenschwimmer kopfüber an der Wasseroberfläche, die langen Ruderbeine ausgestreckt
+12. sumpfdotter_nah.png: Sumpfdotterblume in Nahaufnahme: glänzend goldgelbe Blüten und herzförmige, glänzende Blätter
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie44_Pilzkorb.zip

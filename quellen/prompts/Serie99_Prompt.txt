@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Das Buch und die Abzeichen. Die sieben Abzeichen sollen zusammenpassen: runde, handgemachte Plaketten im gleichen Format, von vorne gesehen, jede wertvoller als die vorige, ohne Buchstaben und Zahlen. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. buch_kochbuch.png: Dickes, altes Kochbuch mit Leineneinband, auf dem Deckel ein geprägter Kochlöffel und ein Pilz, ohne Schrift
+2. abz_koch_1.png: Kochbuch-Abzeichen 1: Holzscheibe mit eingebranntem Holzlöffel
+3. abz_koch_2.png: Kochbuch-Abzeichen 2: dunkle Holzscheibe mit geschnitztem Kochtopf
+4. abz_koch_3.png: Kochbuch-Abzeichen 3: Kupferplakette mit geprägter Pfanne und Pilzen
+5. abz_koch_4.png: Kochbuch-Abzeichen 4: Messingplakette mit geprägtem Einmachglas
+6. abz_koch_5.png: Kochbuch-Abzeichen 5: Silberplakette mit geprägtem Brotlaib und Ähren
+7. abz_koch_6.png: Kochbuch-Abzeichen 6: Goldplakette mit geprägtem Holzofen
+8. abz_koch_7.png: Kochbuch-Abzeichen 7: Goldplakette mit Edelsteinen und geprägtem, gedecktem Tisch
+9. schuerze.png: Alte Küchenschürze aus blauem Leinen an einem Haken
+10. holzherd.png: Alter Holzherd mit Kochplatten und Töpfen
+11. kueche_haus.png: Gemütliche Küche im Haus im Wald mit Holztisch und Kräutern
+12. rezeptkasten.png: Holzkasten mit Rezeptkarten, ohne lesbare Schrift
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie99_Pilzkorb.zip

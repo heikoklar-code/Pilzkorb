@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kinderstube im Wald: Junge Tiere, Nester und Eier.
+
+1. eichhoernchen_jung.png: Junges Eichhörnchen am Eingang zum Kobel
+2. fuchs_welpen.png: Zwei Fuchswelpen vor dem Bau
+3. dachs_jung.png: Junger Dachs schnuppert vor dem Bau
+4. wolf_welpen.png: Wolfswelpen im Gras
+5. specht_jung.png: Junger Buntspecht mit rotem Scheitel schaut aus der Bruthöhle
+6. waldkauz_aestling.png: Junger Waldkauz (Ästling) mit flauschigem Gefieder auf einem Ast
+7. meise_nest.png: Meisennest aus Moos mit weißen, rot gepunkteten Eiern
+8. kroete_laich.png: Laichschnüre der Erdkröte um Wasserpflanzen gewickelt
+9. schnecke_eier.png: Weiße Schneckeneier unter einem Stein
+10. listspinne_kokon.png: Listspinne mit einem großen Eikokon
+11. ameisen_koenigin.png: Geflügelte Ameisen-Königin auf einem Grashalm
+12. schwalben_nest.png: Schwalbennest aus Lehm mit jungen Schwalben, die die Schnäbel aufsperren
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie92_Pilzkorb.zip

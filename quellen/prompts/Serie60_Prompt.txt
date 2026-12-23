@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Nüsse, Bucheckern, Eicheln und Kastanien. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. haselnuss_roesten.png: Pfanne mit gerösteten Haselnüssen, die Häutchen lösen sich, daneben ein Küchentuch
+2. haselnussmus.png: Glas mit braunem Haselnussmus und ein Löffel
+3. bucheckern_schaelen.png: Geschälte Bucheckern in einer Schale, daneben die dreikantigen Schalen
+4. bucheckernoel.png: Kleine Flasche goldgelbes Bucheckernöl neben einem Häufchen Bucheckern
+5. maronen_einritzen.png: Maronen mit eingeritztem Kreuz auf einem Brett, daneben ein kleines Messer
+6. maronensuppe.png: Tasse cremige Maronensuppe mit ein paar gerösteten Maronenstücken darauf
+7. kastanienmehl.png: Schale mit hellbraunem Kastanienmehl und getrockneten Kastanien
+8. eicheln_waessern.png: Glasschüssel mit geschälten Eicheln in braun gefärbtem Wasser
+9. eichelmehl.png: Schale mit Eichelmehl neben einer Handmühle
+10. eichelbrot.png: Laib dunkles Brot aus Eichelmehl, angeschnitten
+11. nuss_lager.png: Leinensäckchen voller Haselnüsse an einem Haken in der Vorratskammer
+12. walnuss_knacken.png: Nussknacker aus Holz mit geknackten Walnüssen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie60_Pilzkorb.zip

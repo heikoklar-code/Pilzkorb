@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Heilpflanzen im Jahreslauf. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. huflattich_blatt.png: Huflattich-Blätter, die erst nach den Blüten erscheinen, hufförmig, unten weißfilzig
+2. brennnessel_jung.png: Junge Brennnesselspitzen im Frühling
+3. kamille_hohl.png: Längs aufgeschnittene Echte Kamille, der Blütenboden ist innen hohl
+4. hundskamille.png: Hundskamille, die man mit Kamille verwechseln kann: Blütenboden innen voll, kein Kamillenduft
+5. johanniskraut_rot.png: Zerriebene Johanniskrautblüte, die die Finger rot färbt, als einzelne Blüte auf einem Tuch mit rotem Fleck
+6. ringelblume_samen.png: Gekrümmte, stachelige Samen der Ringelblume
+7. arnika_nah.png: Arnika-Blüte in Nahaufnahme mit zerzausten, gelb-orangen Zungenblüten
+8. baldrian_wurzel.png: Ausgegrabene Baldrianwurzel mit vielen feinen Wurzeln
+9. eibisch_wurzel.png: Weiße, geschälte Eibischwurzel in Stücken
+10. beinwell_wurzel.png: Beinwellwurzel, außen schwarz, innen weiß, aufgeschnitten
+11. mistel_winter.png: Mistelzweig mit weißen, klebrigen Beeren im Winter
+12. hagebutte_frost.png: Hagebutten mit Raureif am Strauch
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie79_Pilzkorb.zip

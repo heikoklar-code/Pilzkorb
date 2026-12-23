@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Insekten und Spinnen für spätere Stufen (neue Arten).
+
+1. buchdrucker.png: Buchdrucker (Borkenkäfer) mit seinem Fraßbild unter der Fichtenrinde
+2. wespenspinne.png: Wespenspinne gelb-schwarz gestreift im Netz mit Zickzackband
+3. krabbenspinne.png: Veränderliche Krabbenspinne, weiß auf einer weißen Blüte, wartet auf Beute
+4. gottesanbeterin.png: Gottesanbeterin, grün, mit erhobenen Fangbeinen im trockenen Gras
+5. feldgrille.png: Feldgrille schwarz mit großem Kopf vor ihrem Erdloch
+6. maulwurfsgrille.png: Maulwurfsgrille mit kräftigen Grabschaufeln an den Vorderbeinen
+7. wollschweber.png: Großer Wollschweber: pelziger Körper und langer Rüssel vor einer Frühlingsblüte
+8. florfliege.png: Gemeine Florfliege mit zarten, grünen Netzflügeln und goldenen Augen
+9. schaumzikade.png: Schaumnest der Wiesenschaumzikade („Kuckucksspeichel“) an einem Stängel
+10. blutzikade.png: Blutzikade schwarz mit roten Flecken auf einem Blatt
+11. puppenraeuber.png: Großer Puppenräuber: metallisch grün-goldener Laufkäfer an einem Baumstamm
+12. schwalbenschwanz.png: Schwalbenschwanz mit offenen Flügeln: gelb-schwarz mit blauen Flecken und Schwänzchen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie62_Pilzkorb.zip

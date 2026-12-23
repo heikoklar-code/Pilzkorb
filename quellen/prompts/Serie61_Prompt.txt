@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Wickel und Umschläge wie früher. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. quarkwickel.png: Quark dick auf ein Leinentuch gestrichen, daneben eine Schüssel Quark
+2. kohlwickel.png: Weißkohlblätter, mit einem Nudelholz weich gerollt, auf einem Tuch
+3. zwiebelsaeckchen.png: Kleines Stoffsäckchen mit gehackten Zwiebeln
+4. kartoffelwickel.png: Gekochte, zerdrückte Kartoffeln in einem Tuch eingeschlagen
+5. heublumensack.png: Leinensack mit Heublumen, dampfend
+6. wadenwickel.png: Schüssel mit Wasser und zwei gefaltete Leinentücher daneben
+7. essigsocken.png: Ein Paar Baumwollsocken neben einer Schüssel Essigwasser
+8. kirschkernkissen.png: Kissen aus Stoff gefüllt mit Kirschkernen, ein paar Kerne daneben
+9. leinsamensack.png: Kleiner Sack mit Leinsamen, daneben ein Häufchen Leinsamen
+10. heisse_rolle.png: Zu einem Trichter gerolltes Handtuch, aus dem Dampf aufsteigt
+11. wickeltuecher.png: Stapel aus Leinentuch, Baumwolltuch und Wolltuch, wie für einen Wickel
+12. waermflasche.png: Alte Wärmflasche aus Kupfer mit Schraubverschluss
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie61_Pilzkorb.zip

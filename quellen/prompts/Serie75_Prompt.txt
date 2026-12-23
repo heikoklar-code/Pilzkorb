@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Kochen am Feuer. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. feuerstelle.png: Feuerstelle mit einem Kreis aus Steinen und brennendem Holz
+2. dreibein_kessel.png: Kessel an einem Dreibein über dem Feuer
+3. gusspfanne_feuer.png: Gusseiserne Pfanne mit Bratkartoffeln auf einem Rost über der Glut
+4. dutch_oven.png: Gusseiserner Topf mit Deckel, auf dem Glut liegt
+5. kartoffel_glut.png: Kartoffeln in der Glut gegart, eine aufgebrochen mit etwas Butter
+6. kessel_suppe.png: Kessel mit Suppe über dem Feuer und eine Kelle
+7. pfannkuchen_feuer.png: Pfannkuchen in einer Pfanne über dem Feuer
+8. teekessel_feuer.png: Rußiger Teekessel, der über dem Feuer pfeift
+9. emaille_geschirr.png: Emaille-Becher und -Teller, weiß mit blauem Rand
+10. feuerstahl_zunder.png: Feuerstahl, Feuerstein und ein Stück Zunderschwamm
+11. glut.png: Rote, glimmende Glut, perfekt zum Garen
+12. feuer_loeschen.png: Eimer mit Wasser und eine Schaufel Sand neben einer gelöschten Feuerstelle
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie75_Pilzkorb.zip

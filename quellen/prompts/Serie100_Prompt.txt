@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Das Buch und die Abzeichen. Die sieben Abzeichen sollen zusammenpassen: runde, handgemachte Plaketten im gleichen Format, von vorne gesehen, jede wertvoller als die vorige, ohne Buchstaben und Zahlen. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. buch_heilkunde.png: Dickes, altes Buch mit grünem Leineneinband, auf dem Deckel ein geprägtes Kräuterblatt, ohne Schrift
+2. abz_heil_1.png: Heilkunde-Abzeichen 1: Holzscheibe mit eingebrannter Kamillenblüte
+3. abz_heil_2.png: Heilkunde-Abzeichen 2: dunkle Holzscheibe mit geschnitztem Spitzwegerich
+4. abz_heil_3.png: Heilkunde-Abzeichen 3: Kupferplakette mit geprägtem Mörser
+5. abz_heil_4.png: Heilkunde-Abzeichen 4: Messingplakette mit geprägtem Kräuterbündel
+6. abz_heil_5.png: Heilkunde-Abzeichen 5: Silberplakette mit geprägter Tropfflasche und Blüten
+7. abz_heil_6.png: Heilkunde-Abzeichen 6: Goldplakette mit geprägtem Lindenbaum
+8. abz_heil_7.png: Heilkunde-Abzeichen 7: Goldplakette mit Edelsteinen und geprägtem Klostergarten
+9. kraeuterschrank.png: Alter Kräuterschrank mit vielen kleinen Schubladen, ohne Schrift
+10. kraeuterkorb.png: Weidenkorb mit frischen Heilkräutern
+11. heilkunde_lesezeichen.png: Lesezeichen aus Leder mit geprägtem Blatt
+12. kraeuterbeet_haus.png: Kräuterbeet vor dem Haus im Wald
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie100_Pilzkorb.zip

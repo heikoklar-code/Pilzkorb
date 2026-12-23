@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Wetter und Orientierung im Wald.
+
+1. schaefchenwolken.png: Schäfchenwolken am blauen Himmel über Baumwipfeln
+2. gewitterwolke.png: Hoch aufgetürmte Gewitterwolke mit Amboss
+3. abendrot_wald.png: Abendrot über einem Wald
+4. nebel_tal.png: Nebel in einem Waldtal am Morgen
+5. tau_gras.png: Tautropfen an Grashalmen
+6. zapfen_wetter.png: Zwei Kiefernzapfen nebeneinander: einer offen bei trockenem Wetter, einer geschlossen bei feuchtem Wetter
+7. schwalben_tief.png: Schwalben im Tiefflug über einer Wiese
+8. jahresringe.png: Baumscheibe mit deutlich sichtbaren Jahresringen
+9. moos_stamm.png: Baumstamm mit Moos auf einer Seite
+10. kompass_alt.png: Alter Marschkompass mit Deckel
+11. windwurf.png: Umgestürzte Fichten nach einem Sturm, mit hochgeklappten Wurzeltellern
+12. blitzbaum.png: Baum mit einer Blitzspur, die die Rinde aufgerissen hat
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie98_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Lebensräume schaffen und schützen.
+
+1. totholz_haufen.png: Haufen aus Ästen und Totholz im Garten, ein Zaunkönig sitzt darauf
+2. lesesteinhaufen.png: Haufen aus Feldsteinen in der Sonne, eine Zauneidechse darauf
+3. benjeshecke.png: Totholzhecke aus aufgeschichteten Ästen zwischen Pfählen
+4. insektenhotel.png: Insektenhotel aus Holz mit Bambusröhren und gebohrten Löchern
+5. waldrand_stufig.png: Stufiger Waldrand mit Kräutern, Sträuchern und Bäumen
+6. tuempel.png: Kleiner Tümpel am Waldrand mit Schilf
+7. fledermauskasten.png: Fledermauskasten aus Holz an einem Baum
+8. trockenmauer.png: Trockenmauer aus Natursteinen mit Pflanzen in den Ritzen
+9. sandarium.png: Sandhaufen für Wildbienen mit kleinen Löchern
+10. blumenwiese.png: Bunte Blumenwiese mit Margeriten und Glockenblumen
+11. streuobstwiese.png: Streuobstwiese mit alten Apfelbäumen
+12. muell_wald.png: Achtlos weggeworfene Flasche und Dose im Waldmoos, die da nicht hingehören
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie86_Pilzkorb.zip

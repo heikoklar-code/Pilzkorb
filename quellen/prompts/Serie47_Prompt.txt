@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Pilze für spätere Stufen (neue Arten).
+
+1. nelkenschwindling.png: Nelkenschwindlinge im kurzen Gras, im Halbkreis als Hexenring, hellbraune Hüte und dünne, zähe Stiele
+2. braetling.png: Brätling (Milchbrätling): orangebrauner Pilz, an einer verletzten Lamelle tritt weiße Milch aus
+3. hohlfussroehrling.png: Hohlfußröhrling unter einer Lärche: filzig-schuppiger Hut, längs aufgeschnittener Stiel, innen hohl
+4. raukopf_spitz.png: Spitzgebuckelter Raukopf im Moos unter Fichten: orangebrauner Hut mit spitzem Buckel
+5. semmelporling.png: Semmelporling (Schafporling): cremeweißer, dicker Pilz am Boden unter Fichten
+6. fichtenporling.png: Rotrandiger Baumschwamm an einem Fichtenstumpf: hufförmig mit leuchtend rot-orangem Rand
+7. malerpilz.png: Flacher Lackporling an einem Buchenstamm, die weiße Unterseite zeigt eine eingeritzte Zeichnung eines Blattes
+8. eichenwirrling.png: Eichenwirrling an einem Eichenstumpf, Unterseite wie ein Irrgarten aus Gängen
+9. gruenspantraeuschling.png: Grünspan-Träuschling: blaugrüner, schleimiger Hut mit weißen Flöckchen und Ring am Stiel
+10. zapfenruebling.png: Winzige Fichtenzapfen-Rüblinge, die aus einem halb vergrabenen Fichtenzapfen wachsen
+11. erdstern.png: Gewimperter Erdstern: aufgeplatzt wie ein Stern, in der Mitte eine runde Kugel
+12. lohbluete.png: Gelbe Lohblüte (Schleimpilz, „Hexenbutter“): leuchtend gelber, schaumiger Fleck auf morschem Holz
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie47_Pilzkorb.zip

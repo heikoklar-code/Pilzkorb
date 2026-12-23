@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Heilpflanzen im eigenen Garten. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. kraeuterspirale.png: Kräuterspirale aus Steinen mit Kräutern
+2. kamillenbeet.png: Beet mit blühender Kamille
+3. ringelblumenbeet.png: Beet mit Ringelblumen
+4. aussaat_schale.png: Anzuchtschale mit Keimlingen
+5. minze_stecklinge.png: Minze-Stecklinge in einem Wasserglas mit Wurzeln
+6. hochbeet_kraeuter.png: Hochbeet aus Holz mit Kräutern
+7. giesskanne_alt.png: Alte Gießkanne aus Zink
+8. mulch_beet.png: Kräuterbeet mit Mulch aus Rasenschnitt
+9. lavendel_schnitt.png: Frisch geschnittener Lavendelbusch mit einer Gartenschere
+10. minze_topf.png: Minze in einem Topf, der im Beet eingegraben ist, damit sie nicht wuchert
+11. samentuetchen.png: Papiertütchen mit Samen, ohne Schrift
+12. baldrian_garten.png: Baldrian im Garten, hoch und blühend
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie97_Pilzkorb.zip

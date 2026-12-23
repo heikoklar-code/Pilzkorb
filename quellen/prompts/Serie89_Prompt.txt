@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Verwechslungen im Vergleich.
+
+1. steinpilz_gallen_vgl.png: Steinpilz und Gallenröhrling nebeneinander: Steinpilz mit weißem Netz am Stiel, Gallenröhrling mit dunklem Netz und rosa Röhren
+2. parasol_safran_vgl.png: Parasol und Safranschirmling nebeneinander: Parasol mit Natterung am Stiel, Safranschirmling mit glattem Stiel, rötlich anlaufend
+3. champ_knolle_vgl.png: Wiesenchampignon und Knollenblätterpilz von unten: rosa Lamellen gegen weiße Lamellen und Knolle
+4. holu_zwerg_vgl.png: Schwarzer Holunder mit hängenden Dolden und Zwergholunder mit aufrechten Dolden
+5. heidel_rausch_vgl.png: Heidelbeere und Rauschbeere: Heidelbeere mit kantigen Zweigen, Rauschbeere mit runden, blaugrünen Blättern
+6. baerl_herbstz_vgl.png: Bärlauch, Maiglöckchen und Herbstzeitlose nebeneinander als Blätter
+7. moehre_schierl_vgl.png: Wilde Möhre mit behaartem Stängel und Gefleckter Schierling mit glattem, rot geflecktem Stängel
+8. hallim_schwefk_vgl.png: Hallimasch und Grünblättriger Schwefelkopf nebeneinander von unten
+9. natter_otter_vgl.png: Ringelnatter und Kreuzotter nebeneinander: gelbe Halbmonde gegen Zickzackband
+10. hornisse_wespe_vgl.png: Hornisse und Wespe nebeneinander, die Hornisse deutlich größer und braunrot
+11. kroete_frosch_vgl.png: Erdkröte und Grasfrosch nebeneinander: warzige Haut gegen glatte Haut
+12. eibe_tanne_vgl.png: Eibenzweig und Tannenzweig: Eibe ohne weiße Streifen unten und mit roten Samenmänteln
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie89_Pilzkorb.zip

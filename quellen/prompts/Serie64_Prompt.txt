@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Tee und Aufguss. Es geht um altes Wissen über Heilpflanzen, so wie es früher genutzt wurde. Alles soll natürlich und handgemacht aussehen, keine Markennamen, keine Personen, keine Spritzen.
+
+1. teemischung.png: Selbstgemischter Kräutertee aus getrockneten Blüten und Blättern in einer Schale
+2. teesieb.png: Teesieb aus Metall mit Kräutern über einer Tasse
+3. teedose.png: Alte Teedose aus Blech, offen, mit getrockneten Kräutern
+4. tee_deckel.png: Teetasse mit Deckel, damit der Duft der Kräuter nicht verfliegt
+5. abkochung.png: Kleiner Topf, in dem Rindenstücke in Wasser köcheln
+6. lindenbluetentee.png: Tasse Lindenblütentee, daneben getrocknete Lindenblüten mit Hochblatt
+7. kamillentee.png: Tasse Kamillentee, daneben getrocknete Kamillenblüten
+8. pfefferminztee.png: Glas Pfefferminztee mit frischem Pfefferminzzweig
+9. salbeitee.png: Tasse Salbeitee mit ein paar Salbeiblättern
+10. melissentee.png: Tasse Melissentee mit Zitronenmelisse-Blättern
+11. fencheltee.png: Tasse Fencheltee, daneben zerstoßene Fenchelsamen
+12. teetasse_honig.png: Dampfende Tasse Kräutertee mit einem Löffel Honig
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie64_Pilzkorb.zip

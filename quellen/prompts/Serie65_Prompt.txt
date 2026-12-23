@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Vögel für spätere Stufen (neue Arten).
+
+1. vogel_goldammer.png: Goldammer-Männchen mit leuchtend gelbem Kopf auf einem Heckenzweig
+2. vogel_neuntoeter.png: Neuntöter-Männchen mit schwarzer Augenbinde auf einem Dornenstrauch
+3. vogel_schwanzmeise.png: Schwanzmeise: kleine runde Kugel mit sehr langem Schwanz an einem Zweig
+4. vogel_trauerschnaepper.png: Trauerschnäpper-Männchen schwarz-weiß an einem Nistkasten
+5. vogel_grauschnaepper.png: Grauschnäpper auf einem Ast, aufrecht sitzend, auf Insekten lauernd
+6. vogel_elster.png: Elster: schwarz-weiß mit langem, grün schimmerndem Schwanz
+7. vogel_star.png: Star im Prachtkleid: schwarz mit grün-violettem Schimmer und hellen Punkten
+8. vogel_heckenbraunelle.png: Heckenbraunelle: unscheinbar, grauer Kopf, braun gestreifter Rücken
+9. vogel_seidenschwanz.png: Seidenschwanz mit Federhaube an Vogelbeeren
+10. vogel_wacholderdrossel.png: Wacholderdrossel: grauer Kopf, rostbrauner Rücken, gefleckte Brust
+11. vogel_baumpieper.png: Baumpieper auf einer Baumspitze singend
+12. vogel_turmfalke.png: Turmfalke im Rüttelflug, fächerförmiger Schwanz, rostbrauner Rücken
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie65_Pilzkorb.zip
