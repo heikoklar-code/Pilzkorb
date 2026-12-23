@@ -11,5 +11,9 @@ Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Mo
 | 4 | wasserdost.png | 43 | Blätter nicht geteilt | Gewöhnlicher Wasserdost: hohe Pflanze, Blätter gegenständig und deutlich in DREI bis FÜNF lanzettliche, gesägte Abschnitte geteilt (wie bei Hanf), rötlicher Stängel, rosa Doldenrispen, darauf ein Schmetterling |
 | 5 | b_mehlbeere.png | 56 | Blüten und reife Beeren gleichzeitig | Echte Mehlbeere als ganzer, freigestellter Baum: kleiner Baum mit silbrig schimmernder Krone, im Spätsommer mit roten Früchten, KEINE Blüten |
 | 6 | puppenraeuber.png | 62 | Halsschild grün, er muss dunkelblau sein | Großer Puppenräuber: großer Laufkäfer an einem Baumstamm, Flügeldecken metallisch grün-golden, Kopf und Halsschild deutlich DUNKELBLAU bis blauschwarz, ohne hellen Schein um das Bild |
+| 7 | huflattich_blatt.png | 79 | Blätter und Blüten gleichzeitig | NUR die Blätter vom Huflattich im Sommer: groß, hufförmig, oben grün, ein Blatt umgedreht mit weißfilziger Unterseite, KEINE Blüten |
+| 8 | b_esskastanie.png | 77 | Blüten und reife Kastanien gleichzeitig | Esskastanie als ganzer, freigestellter Baum im gleichen Stil wie die anderen Bäume, gedrehte Rinde, im Herbst mit stacheligen Fruchtbechern, KEINE Blütenkätzchen |
+| 9 | adlerfarn.png | 74 | im Stielschnitt ist ein gemalter Wappenadler | Adlerfarn: großer, mehrfach gefiederter Wedel; am schräg geschnittenen Stiel nur natürliche dunkelbraune Leitbündel als unregelmäßige Flecken, die grob an einen Doppeladler erinnern, KEINE Vogelfigur, kein Wappen |
+| 10 | teuerling.png | 71 | Streifen außen statt innen | Gestreifter Teuerling: kleine Becher, AUSSEN braun und zottig behaart ohne Streifen, INNEN glänzend grau mit feinen Längsrillen, darin kleine linsenförmige „Eier“ |
 
-Stand: 6 von 12.
+Stand: 10 von 12.
