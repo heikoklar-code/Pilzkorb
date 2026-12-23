@@ -1091,11 +1091,11 @@ const wbQuizHtml=()=>{const w=wbSt(),c=w.cur,head=`<b class="wqh">Stufen-Quiz be
   let msg='';if(c){const kn=(WB.kat.find(k=>k[0]===c.kat)||[,''])[1];
     if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Zum Bestehen brauchst du ${Math.ceil(c.L.length*WBP)}. Lies in der Naturkunde unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
     if(c.ph==='done'||c.ph==='bereit')msg=`<p class="wqr"><b>Etappe ${kn} bestanden! +2 Punkte.</b></p>`;
-    if(c.ph==='stufe')msg=`<img class="urk" src="img/motive/${w.lv===4?'walz':'urkunde'}.webp" alt=""><p class="wqr"><img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt=""><b>Geschafft, ${ANR()}! Du bist jetzt ${wbN(w.lv-1)}. +${WBS} Punkte.</b> ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
+    if(c.ph==='stufe')msg=`<img class="urk" src="img/motive/${w.lv===4?'walz':'urkunde'}.webp" alt=""><p class="wqr"><img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt=""><b>Geschafft, ${ANR()}! Du hast Stufe ${w.lv} bestanden und bekommst das Abzeichen „${wbN(w.lv-1)}“. +${WBS} Punkte.</b> ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
   if(w.lv<7&&wbReady()){const k=wbCost(),ok=st.know>=k;
     return `<div class="wq">${head}${msg}<p><b>Alle Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) in der Naturkunde aufschlagen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du den Handwerksweg abschließen.'}</p>`
      +`<button class="go" type="button" data-wbup="1" ${ok?'':'disabled'}>${k?`Stufe aufschlagen (${k} Wissen)`:'Abschließen'}</button>${ok?'':`<p class="hint">Dir fehlen noch ${k-st.know} Wissen. Wissen sammelst du im Wald: Arten erkennen, Doppelgänger aussortieren, die Fragen deiner Oma beantworten.</p>`}</div>`}
-  if(w.lv>=7)return `<div class="wq">${head}${msg}<p>Du hast alle 7 Stufen bestanden. Du bist <b>${wbN(6)}</b>! Gib dein Wissen weiter, zum Beispiel unter <b>Erzählen</b>.</p></div>`;
+  if(w.lv>=7)return `<div class="wq">${head}${msg}<p>Du hast alle 7 Stufen bestanden, ${ANR()}, und bekommst das Abzeichen <b>„${wbN(6)}“</b>! Gib dein Wissen weiter, zum Beispiel unter <b>Erzählen</b>.</p></div>`;
   return `<div class="wq">${head}${msg}<p>Hier zeigst du, was du kannst. Das Quiz hat ${WB.kat.filter(([id])=>katOn(id)).length} Etappen, eine für jede Gruppe. Jede Etappe fragt das Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}) ab. Bestanden ist sie ab 80 % richtig. Was du falsch hattest, fragt dich deine Oma danach noch einmal ab. Sind alle Etappen bestanden, schlägst du mit deinem Wissen die nächste Stufe auf${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
    +WB.kat.filter(([id])=>katOn(id)).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length;return `<div class="stage"><div><b>${n}</b><span>${fn} von ${ps.length} Arten gefunden · ${Math.min(15,ps.length*3)} Fragen</span></div>${w.et[id]?'<span class="done">Bestanden</span>':`<button class="go" type="button" data-wbet="${id}">Etappe starten</button>`}</div>`}).join('')
    +`<p class="hint">Arten, die du noch nicht gefunden hast, kommen auch dran. Wer viel weiß, kommt so schneller voran.</p></div>`};
@@ -2326,7 +2326,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-23r1';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23r2';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
