@@ -9,7 +9,7 @@ def r(k, n, img, wald, dazu, schritte, falsch, oma):
 KOCH = [('Erste Handgriffe', [
  r('quark', 'Kräuterquark', 'kraeuterquark', {'baer': 1}, ['Quark', 'ein Schuss Milch', 'Salz und Pfeffer'],
    ['Die Kräuter waschen und trocken tupfen', 'Die Kräuter fein schneiden', 'Quark mit Milch glatt rühren', 'Kräuter, Salz und Pfeffer unterrühren'],
-   ['Zucker', 'Mehl', 'Essiggurken'], 'Bärlauch nur nehmen, wenn er beim Reiben nach Knoblauch riecht. Und dann wasch dir die Finger, sonst riecht alles danach.'),
+   ['Zucker', 'Mehl', 'Essiggurken'], 'Bärlauch pflückst du Blatt für Blatt und schaust jedes an. Maiglöckchen und Herbstzeitlose sehen ihm ähnlich und sind sehr giftig. Auf den Knoblauchduft allein verlass dich nicht, der klebt bald an den Fingern.'),
  r('kbrot', 'Kräuterbutterbrot', 'kraeuterbutter', {'loewenzahn': 1}, ['weiche Butter', 'Brot', 'eine Prise Salz'],
    ['Die Butter eine Weile warm stehen lassen', 'Junge Blätter waschen und fein hacken', 'Blätter und Salz in die Butter kneten', 'Dick aufs Brot streichen'],
    ['Honig', 'Backpulver', 'Essig'], 'Die ganz jungen Blätter sind die feinsten. Die großen schmecken bitter wie eine schlechte Laune.'),
@@ -69,7 +69,7 @@ HEIL = [('Sammeln und Tee', [
    ['Sahne', 'Pfeffer', 'Hefe'], 'Im Frühjahr hat deine Uroma davon eine Kur gemacht. Sie sagte, der Winter müsse aus den Knochen.'),
  r('holubluete', 'Holunderblütentee', 'holu_bluete', {}, ['getrocknete Holunderblüten', 'Wasser'],
    ['Dolden an einem sonnigen Tag schneiden', 'Kurz ausschütteln, nicht waschen', 'Luftig trocknen und die Blüten abstreifen', 'Mit heißem Wasser übergießen', 'Zugedeckt ziehen lassen und abseihen'],
-   ['unreife grüne Beeren', 'Salz', 'Essig'], 'Vor dem Holunder zog man früher den Hut. Die Blüten für den Winterschnupfen, die Beeren nur gekocht.'),
+   ['unreife grüne Beeren', 'Salz', 'Essig'], 'Vor dem Holunder zog man früher den Hut. Die Blüten für den Winterschnupfen, die Beeren nur gekocht. Und schau genau: Holunder ist ein Strauch aus Holz. Hat es einen weichen, hohlen Stängel mit roten Flecken, ist es der giftige Schierling.'),
  r('thymian', 'Thymiantee', 'thymian', {}, ['Thymianzweige aus dem Garten', 'Wasser', 'Honig'],
    ['Zweige abspülen', 'In die Kanne legen', 'Mit heißem Wasser übergießen', 'Zugedeckt ziehen lassen', 'Abseihen und mit Honig trinken'],
    ['Mehl', 'Senf', 'Öl'], 'Der kam auf den Tisch, sobald einer hustete. Honig bekommen die ganz Kleinen unter einem Jahr aber nie.'),
