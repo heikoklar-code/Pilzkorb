@@ -80,7 +80,7 @@ Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“ (Ast- und Ste
 Quellen: Wikipedia „Hermelin“ (Nackenbiss, Annahme des Blutsaugens ist falsch; Hermelinmäntel als Herrschaftszeichen); Deutsche Wildtier Stiftung „Hermelin“ (Fellwechsel durch Tageslänge ausgelöst; Nahrung auch Eier und Küken); waldwissen.net „Das Hermelin im Kanton Luzern“ (Beute wird ins Versteck geschleift). ⚠ Die Stall-Sicherung ist eine allgemeine Regel gegen kleine Raubtiere und wurde nicht in einer eigenen Quelle zum Hermelin geprüft.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das Hermelin **unterliegt dem Jagdrecht**. In den meisten Bundesländern gibt es eine **Jagdzeit**, oft etwa vom **1. August bis 28. Februar**. ⚠ Die Regeln sind je nach Bundesland verschieden. Für alle, die keine Jäger sind, gilt: **nicht fangen und nicht töten.**
+1. Das Hermelin **unterliegt dem Jagdrecht**. Je nach Bundesland gibt es eine **Jagdzeit**, oder es ist **ganz geschont**. Für alle, die keine Jäger sind, gilt: **nicht fangen und nicht töten.**
    - Frage: Darfst du ein Hermelin im Garten fangen?
    - ✔ Nein, das dürfen nur Jäger und nur nach den Regeln ihres Landes. · ✘ Ja, jeder darf Hermeline fangen. · ✘ Ja, wenn es weiß ist.
 2. Weil man so wenig über den Bestand weiß, hilft **jede Beobachtung**. Notiere **Ort, Datum** und mach wenn möglich ein **Foto**. Solche Meldungen nehmen Naturschutzverbände und Meldeportale gern an.

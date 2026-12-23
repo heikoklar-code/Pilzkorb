@@ -28,14 +28,14 @@ Quellen: Wikipedia „Robinie“ (gefiederte Blätter; Nebenblattdornen bis 3 cm
 Quellen: waldwissen.net „Management der invasiven Robinie“ (Heimat Südosten der USA, Einführung Anfang 17. Jahrhundert als Zierbaum, später als Nutzholz; Ausbreitung auf Trümmerflächen und Brachen; Fruchtbildung ab etwa 6 Jahren); Wikipedia „Robinie“ (trockene Standorte, Hülsenfrüchte, Samen mit Lektinen); LWF Bayern, LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“ (Trocken- und Sandstandorte).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der **Goldregen** hat ebenfalls hängende Blütentrauben und Hülsen. Seine Blüten sind aber **leuchtend gelb**, und er ist **giftig**, auch die Blüten. Die Robinie blüht **weiß**. Darum: **nur weiße** Blüten von einem **sicher bestimmten** Baum, nie gelbe.
+1. Der **Goldregen** hat ebenfalls hängende Blütentrauben und Hülsen. Seine Blüten sind aber **leuchtend gelb**, und er ist **giftig**, auch die Blüten. Die Robinie blüht **weiß**. An der **Blütenfarbe** kannst du die beiden gut unterscheiden.
    - Frage: Ein Baum hat hängende, gelbe Blütentrauben. Was ist er sicher nicht?
-   - ✔ eine Robinie, deren Blüten man nutzen könnte · ✘ ein Goldregen mit giftigen Blüten · ✘ ein Baum, den man stehen lassen sollte
+   - ✔ eine Robinie, denn die blüht weiß · ✘ ein Goldregen mit giftigen Blüten · ✘ ein Baum, den man stehen lassen sollte
 2. Die Robinie wird oft **„Akazie“** genannt. Echte **Akazien** wachsen aber in **warmen Ländern** wie Afrika und Australien, nicht bei uns im Wald. Der **„Akazienhonig“** aus unseren Läden stammt fast immer von der **Robinie**.
    - Frage: Von welchem Baum stammt unser „Akazienhonig“?
    - ✔ von der Robinie · ✘ von echten Akazien aus unserem Wald · ✘ vom Goldregen
-3. Auch der **Blauregen** (Glyzine) hat hängende Trauben, aber **blauviolett**, und rankt als **Kletterpflanze** an Häusern. Er ist ebenfalls **giftig**, vor allem die Samen. Bestimme immer **Baum, Blatt und Blütenfarbe** zusammen, bevor du etwas nutzt.
-   - Frage: Was prüfst du, bevor du hängende Blütentrauben nutzt?
+3. Auch der **Blauregen** (Glyzine) hat hängende Trauben, aber **blauviolett**, und rankt als **Kletterpflanze** an Häusern. Er ist ebenfalls **giftig**, vor allem die Samen. Bestimme immer **Baum, Blatt und Blütenfarbe** zusammen.
+   - Frage: Wie bestimmst du einen Baum mit hängenden Blütentrauben?
    - ✔ Baum, Blatt und Blütenfarbe zusammen · ✘ nur den Duft · ✘ nur, ob Bienen daran fliegen
 
 Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Goldregen gehört zu den „gefährlichen Vier“); BfR „Risiko Pflanze: Einschätzung und Hinweise“ (2017: Goldregen ++, gelbe Blüten in hängenden Trauben, giftige Teile Blüten, grüne Früchte und Samen); Wikipedia „Chinesischer Blauregen“ (hellblau bis blauviolett, Wurzel, Zweige, Rinde, Früchte und besonders Samen giftig); vorhandene Datei `pfaffenhuetchen.md`; Wikipedia „Robinie“ (Name Scheinakazie; Akazienhonig stammt von der Robinie).
@@ -60,11 +60,11 @@ Quellen: Wikipedia „Robinie“ (Leguminose, bindet Luftstickstoff, Trocken- un
 2. Das Holz ist **sehr hart** und hält im Freien **ohne Holzschutzmittel** sehr lange, länger als Eichenholz. Man nimmt es für **Pfähle, Zäune, Spielgeräte** und Gartenmöbel. Es ist aber **schwer zu bearbeiten**. Für **Pferdeställe** nimmt man es **nicht**, weil Pferde daran knabbern könnten.
    - Frage: Wofür nimmt man Robinienholz NICHT?
    - ✔ für Pferdeboxen · ✘ für Zaunpfähle im Garten · ✘ für Spielgeräte im Freien
-3. ⚠ Die **weißen Blüten** gelten als **ungiftig** und werden in manchen Gegenden gegessen. Nur die **Blüten** nehmen, **keine** Stiele, Blätter oder Samen, und nur von einem **sicher bestimmten** Baum. Wie man sie verarbeitet, erfährst du im **Kochbuch**.
-   - Frage: Welcher Teil der Robinie gilt als ungiftig?
-   - ✔ die weißen Blüten · ✘ die Rinde · ✘ die Samen in den Hülsen
+3. Schneidest du eine Robinie zurück, gib **Äste, Laub, Rinde und Hülsen** nie **Tieren als Futter**, vor allem nicht **Pferden**. Sie sind **giftig**.
+   - Frage: Was machst du mit dem Schnittgut einer Robinie?
+   - ✔ von Tieren fernhalten · ✘ den Pferden zum Knabbern geben · ✘ als Futter in den Stall legen
 
-Quellen: Wikipedia „Robinie“ (Blüten sehr nektarreich, wichtige Bienenweide; Akazienhonig hell, mild, kristallisiert wegen hohem Fructosegehalt nur sehr langsam; Holz dauerhafter als Eiche, ohne chemische Behandlung im Außenbereich für Spielgeräte und Gartenmöbel, schwer zu bearbeiten; nicht für Pferdeboxen; Blüten ungiftig, zu Sirup und Marmelade verarbeitet oder in Teig ausgebacken); waldwissen.net „Management der invasiven Robinie“ (Blüten wertvoll für Insekten und Honig). ⚠ Dass die Blüten ungiftig sind, steht vor allem in Wikipedia und Ratgebern; eine Bewertung durch ein Giftinformationszentrum habe ich nicht gefunden. Wer unsicher ist, isst sie nicht.
+Quellen: Wikipedia „Robinie“ (Blüten sehr nektarreich, wichtige Bienenweide; Akazienhonig hell, mild, kristallisiert wegen hohem Fructosegehalt nur sehr langsam; Holz dauerhafter als Eiche, ohne chemische Behandlung im Außenbereich für Spielgeräte und Gartenmöbel, schwer zu bearbeiten; nicht für Pferdeboxen; Rinde, Samen und Blätter giftig, für Pferde gefährlich); waldwissen.net „Management der invasiven Robinie“ (Blüten wertvoll für Insekten und Honig). Ein Hinweis zum Essen der Blüten wurde am 23.12.2026 gestrichen, weil er nur durch Wikipedia und Ratgeber belegt war.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Brauch: Robinien wurden gezielt auf **Sandflächen** und nach dem Krieg auf **Trümmerbergen** gepflanzt, weil sie den Boden **festhalten** und **düngen**. Prüfen: Das funktioniert, aber die Robinie bleibt nicht dort. Von solchen Pflanzungen aus hat sie sich auf **Trockenrasen** und **Dünen** ausgebreitet. Wer heute begrünt, nimmt lieber **heimische** Pflanzen.
