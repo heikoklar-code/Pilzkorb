@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Fleisch und Festtagsbraten. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. haehnchen_pilzrahm.png: Hähnchenstücke in Pilzrahmsoße in einer Pfanne
+2. rindergulasch_pilze.png: Schmortopf mit Rindergulasch und Pilzen
+3. hackbraten_pilze.png: Hackbraten mit Pilzfüllung, zwei Scheiben angeschnitten
+4. schweinebraten_kraeuter.png: Schweinebraten mit Kräuterkruste auf einem Holzbrett
+5. rehgulasch_preiselbeeren.png: Teller mit Rehgulasch und einem Löffel Preiselbeeren
+6. sauerbraten.png: Geschnittener Sauerbraten mit dunkler Soße auf einem Teller
+7. wildschweinbraten.png: Wildschweinbraten mit Wacholderbeeren im Bräter
+8. rehruecken.png: Gebratener Rehrücken auf einem Holzbrett, angeschnitten, innen zart rosa
+9. gaensebraten.png: Knuspriger Gänsebraten mit Maronen im Bräter
+10. schnitzel_morchelrahm.png: Zwei Schnitzel in Sahnesoße mit ganzen Speisemorcheln
+11. kraeuter_frikadellen.png: Kleine Pfanne mit goldbraunen Kräuter-Frikadellen
+12. wildbruehe.png: Tasse und Suppenschale mit klarer goldbrauner Wildbrühe mit kleinen Klößchen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie102_Pilzkorb.zip

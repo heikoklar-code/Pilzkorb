@@ -109,6 +109,10 @@
 | 98 | Prompt fertig | **Naturkunde:** Wetter und Orientierung im Wald. Dateien: schaefchenwolken, gewitterwolke, abendrot_wald, nebel_tal, tau_gras, zapfen_wetter, schwalben_tief, jahresringe, moos_stamm, kompass_alt, windwurf, blitzbaum |
 | 99 | Prompt fertig | **Kochbuch:** Das Buch und die Abzeichen. Dateien: buch_kochbuch, abz_koch_1, abz_koch_2, abz_koch_3, abz_koch_4, abz_koch_5, abz_koch_6, abz_koch_7, schuerze, holzherd, kueche_haus, rezeptkasten |
 | 100 | Prompt fertig | **Heilkunde:** Das Buch und die Abzeichen. Dateien: buch_heilkunde, abz_heil_1, abz_heil_2, abz_heil_3, abz_heil_4, abz_heil_5, abz_heil_6, abz_heil_7, kraeuterschrank, kraeuterkorb, heilkunde_lesezeichen, kraeuterbeet_haus |
+| 102 | Prompt fertig | **Kochbuch:** Fleisch und Festtagsbraten. Dateien: haehnchen_pilzrahm, rindergulasch_pilze, hackbraten_pilze, schweinebraten_kraeuter, rehgulasch_preiselbeeren, sauerbraten, wildschweinbraten, rehruecken, gaensebraten, schnitzel_morchelrahm, kraeuter_frikadellen, wildbruehe |
+| 103 | Prompt fertig | **Kochbuch:** Klöße, Nudeln, Soßen und Festessen. Dateien: kartoffelkloesse, spaetzle, brennnesselnudeln, baerlauch_gnocchi, wildkraeuter_maultaschen, bratensosse, rouladen, germknoedel, pilzpastete, haselnusstorte, hagebutten_parfait, waldmenue |
+| 104 | Prompt fertig | **Heilkunde:** Öle, Essige und Salben. Dateien: lavendeloel, kamillenoel, gaensebluemchenoel, arnikaoel, thymianoel, spitzwegerichoel, salbeiessig, sauerhonig, nessel_haarwasser, spitzwegerichsalbe, gaensebluemchensalbe, johanniskrautsalbe |
+| 105 | Prompt fertig | **Heilkunde:** Balsame, Tinkturen und Tees. Dateien: thymianbalsam, lavendelbalsam, propolissalbe, hirschtalg, arnikatinktur, ringelblumentinktur, baldriantinktur, propolistinktur, melissengeist, schwedenbitter, bauchtee, schafgarbentee |
 
 **Ab Serie 41 (23.12.2026):** Die Serien wechseln sich ab: Naturkunde (41, 44, 47 … 98), Kochbuch (42, 45 … 99), Heilkunde (43, 46 … 100). Neue Arten für spätere Stufen sind nur Vorschläge (Bildvorrat); welche ins Spiel kommen, wird später entschieden.
 

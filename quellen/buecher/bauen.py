@@ -7,6 +7,14 @@ sys.path.insert(0, HIER)
 from inhalt import BUECHER
 pfad = os.path.join(HIER, '..', '..', 'index.html')
 daten = {b: {'n': n, 'st': [{'n': s, 'r': rs} for s, rs in st]} for b, (n, st) in BUECHER.items()}
+# Wunschbilder: sobald img/motive/<Name>.webp da ist, ersetzt es das Ersatzbild
+WUNSCH = {'kbrot': 'kraeuterbutter', 'quark': 'kraeuterquark', 'pfannkuchen': 'heidelbeer_pfannkuchen', 'hagetee': 'hagebuttentee', 'stockbrot': 'stockbrot', 'kartsuppe': 'kartoffelsuppe', 'linsen': 'linsensuppe', 'maronisuppe': 'maronensuppe', 'apfelmus': 'apfelmus', 'bratapfel': 'bratapfel', 'griess': 'griessbrei', 'bratkart': 'pilz_bratkartoffeln', 'puffer': 'kartoffelpuffer', 'pfiffnudeln': 'pfifferling_nudeln', 'frikadellen': 'kraeuter_frikadellen', 'pstrudel': 'pilz_strudel', 'quiche': 'pilz_quiche', 'hkuchen': 'haselnusskuchen', 'plaetzchen': 'nussplaetzchen', 'fladen': 'fladenbrot', 'sauerteig': 'sauerteig', 'kbrotlaib': 'kraeuterbrot', 'zwetschge': 'zwetschgenkuchen', 'honigkuchen': 'honigkuchen', 'astrudel': 'apfelstrudel', 'dampfnudel': 'dampfnudeln', 'eichelbrot': 'eichelbrot', 'kamille': 'kamillentee', 'minze': 'pfefferminztee', 'melisse': 'melissentee', 'linde': 'lindenbluetentee', 'salbei': 'salbeitee', 'fenchel': 'fencheltee', 'thymian': 'thymian', 'haustee': 'teemischung', 'bauchtee': 'bauchtee', 'brombeerblatt': 'brombeerblatttee', 'leinsamen': 'leinsamen', 'schafgarbe': 'schafgarbentee', 'zwiebelsirup': 'zwiebelsirup', 'thymiansirup': 'thymiansirup', 'rettich': 'rettich_honig', 'zwiebelsack': 'zwiebelsaeckchen', 'kartwickel': 'kartoffelwickel', 'quarkwickel': 'quarkwickel', 'kohlwickel': 'kohlwickel', 'inhalieren': 'inhalieren', 'fussbad': 'fussbad', 'wadenwickel': 'wadenwickel', 'kirschkern': 'kirschkernkissen', 'haferbad': 'haferstroh', 'ringeloel': 'ringelblumenoel', 'rotoel': 'rotoel', 'lavendeloel': 'lavendeloel', 'kamilloel': 'kamillenoel', 'gaensoel': 'gaensebluemchenoel', 'arnikaoel': 'arnikaoel', 'kraeuteressig': 'kraeuteressig', 'salbeiessig': 'salbeiessig', 'oxymel': 'sauerhonig', 'nesselessig': 'nessel_haarwasser', 'thymianoel': 'thymianoel', 'spitzoel': 'spitzwegerichoel'}
+for b in daten.values():
+    for s in b['st']:
+        for x in s['r']:
+            w = WUNSCH.get(x['k'])
+            if w and os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', w + '.webp')):
+                x['img'] = w
 for b in daten.values():
     for s in b['st']:
         for x in s['r']:

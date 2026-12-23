@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Kochbuch: Klöße, Nudeln, Soßen und Festessen. Alles soll handgemacht und appetitlich aussehen, wie in einer alten Bauernküche, keine Markennamen, keine Personen.
+
+1. kartoffelkloesse.png: Schüssel mit runden Kartoffelklößen
+2. spaetzle.png: Schüssel mit selbstgemachten Spätzle
+3. brennnesselnudeln.png: Nest aus selbstgemachten grünen Bandnudeln auf einem bemehlten Brett
+4. baerlauch_gnocchi.png: Grüne Bärlauch-Gnocchi in einer Pfanne mit Butter
+5. wildkraeuter_maultaschen.png: Maultaschen mit Kräuterfüllung, eine aufgeschnitten
+6. bratensosse.png: Alte Sauciere mit dunkler Bratensoße
+7. rouladen.png: Zwei Rouladen mit Soße, eine aufgeschnitten
+8. germknoedel.png: Germknödel mit Mohn und zerlassener Butter, aufgeschnitten mit dunklem Fruchtmus
+9. pilzpastete.png: Pilzpastete in Kastenform, zwei Scheiben angeschnitten
+10. haselnusstorte.png: Haselnusstorte, ein Stück herausgeschnitten
+11. hagebutten_parfait.png: Zwei Scheiben rötliches Hagebutten-Halbeis auf einem Teller
+12. waldmenue.png: Festlich gedeckter kleiner Holztisch mit Suppe, Braten, Knödeln und Kuchen, ohne Personen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie103_Pilzkorb.zip
