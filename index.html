@@ -2389,7 +2389,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-23r29';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23r30';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3564,8 +3564,8 @@ $('teilC').addEventListener('click',e=>{const b=e.target.closest('[data-tl]');if
   if(a==='stop'){if(tl.rec)tl.rec.stop();return}
   if(a==='del'){tl.blob=null;tlRecUpd();return}
   if(a==='send')tlSend()});
-// ===== Korrektur-Zange: Spieler schlagen Verbesserungen vor =====
-const ZG_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 2.5 L11 10 L9.6 11.6 L5 4.5Z" fill="#8a6a45"/><path d="M15.5 2.5 L13 10 L14.4 11.6 L19 4.5Z" fill="#8a6a45"/><path d="M10.6 13.4 L6 21.5 M13.4 13.4 L18 21.5" stroke="#c8642a" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="12.4" r="2.1" fill="#7a3b12"/></svg>';
+// ===== Korrektur-Bleistift: Spieler schlagen Verbesserungen vor =====
+const ZG_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5 L20.5 8.5 L9 20 L4 15Z" fill="#e8a32a" stroke="#7a3b12" stroke-width="1.4" stroke-linejoin="round"/><path d="M4 15 L9 20 L2.5 21.5Z" fill="#f3d9ae" stroke="#7a3b12" stroke-width="1.4" stroke-linejoin="round"/><path d="M2.5 21.5 L3.2 18.7 L5.3 20.8Z" fill="#3a2410"/><path d="M15.5 3.5 L17 2 Q18 1 19 2 L22 5 Q23 6 22 7 L20.5 8.5Z" fill="#c8642a" stroke="#7a3b12" stroke-width="1.4" stroke-linejoin="round"/></svg>';
 const zgB=(k,s)=>`<button class="zg" type="button" data-zg="${k}|${s}" title="Stimmt etwas nicht? Verbesserung schicken" aria-label="Verbesserung vorschlagen">${ZG_SVG}</button>`;
 const ZG_LB={w1:'Grundwissen 1',w2:'Grundwissen 2',w3:'Grundwissen 3',w4:'Grundwissen 4',w5:'Grundwissen 5',w6:'Grundwissen 6',kenner:'Für Kenner',experte:'Für Experten',info:'Beschreibung'};
 const zgOrt=()=>{const L=[];document.querySelectorAll('.panel').forEach(x=>{if(x.id!=='zgP'&&getComputedStyle(x).display!=='none'){const c=x.querySelector('.card,[role=dialog]'),h=x.querySelector('h2');L.push((x.id==='hutP'?'Haus im Wald · '+htab:x.id)+(h?' · '+h.textContent.trim().slice(0,50):''))}});return L.length?L.join(' / '):'Karte (Wald)'};
@@ -3579,7 +3579,7 @@ let zgCur=null;
 const zgOpen=(k,s)=>{spkStop&&spkStop();const f=zgInfo(k,s);zgCur=f;
   $('zgC').innerHTML=`<h2>${ZG_SVG} Stimmt etwas nicht?</h2>
 <p>Hilf mit, das Wissen im Spiel zu verbessern. Schreib uns, was nicht stimmt, was fehlt oder was man besser erklären kann. Jeder Hinweis wird geprüft.</p>
-<div class="zgQ"><b>${f.n} · ${tlEsc(f.lb)}</b>${f.t?'<br>'+tlEsc(f.t):'<br>Beschreib bitte kurz, welchen Text oder welche Stelle du meinst. Für einzelnes Wissen gibt es die kleine Zange direkt daneben.'}</div>
+<div class="zgQ"><b>${f.n} · ${tlEsc(f.lb)}</b>${f.t?'<br>'+tlEsc(f.t):'<br>Beschreib bitte kurz, welchen Text oder welche Stelle du meinst. Für einzelnes Wissen gibt es den kleinen Bleistift direkt daneben.'}</div>
 <label class="tl">Was stimmt nicht, oder was fehlt?<textarea id="zgX" rows="4" placeholder="Tipp: Mit dem Mikrofon auf der Handy-Tastatur kannst du auch einfach sprechen."></textarea></label>
 <label class="tl">Woher weißt du das? (freiwillig)<input id="zgW" placeholder="zum Beispiel: Buch, Website, eigene Erfahrung als Imker"></label>
 <label class="tl">Dein Name (freiwillig)<input id="zgN" placeholder="zum Beispiel: Heinz"></label>
@@ -3621,9 +3621,9 @@ const beschInfo=()=>{if(RELAUNCH||Date.now()>=BESCH.getTime())return false;grMer
 <div class="acts"><button class="go" type="button" data-zgx="close">Ich freu mich!</button></div>`;
   $('zgP').style.display='grid';$('zgC').scrollTop=0;return true};
 const zgIntro=()=>{try{if(localStorage.getItem(ZGI))return;localStorage.setItem(ZGI,'1')}catch(e){return}
-  $('zgC').innerHTML=`<h2>Neu: Die Zange</h2><div class="zgIntro"><div class="zgBig"><img src="img/motive/zange.webp" alt="" style="width:100%;height:auto"></div><div>
+  $('zgC').innerHTML=`<h2>Neu: Der Bleistift</h2><div class="zgIntro"><div class="zgBig">${ZG_SVG}</div><div>
 <p><b>Mach das Spiel mit uns besser!</b> Alles Wissen im Spiel ist sorgfältig nachgeprüft. Trotzdem kann sich ein Fehler einschleichen, oder du weißt etwas, das noch fehlt.</p>
-<p>Dafür gibt es die <b>Zange</b>. Du findest sie <b>neben jedem Wissen</b> im Fundbuch und bei „Wusstest du?“, und <b>unten links auf jedem Bildschirm</b>.</p>
+<p>Dafür gibt es den <b>Bleistift</b>. Du findest ihn <b>neben jedem Wissen</b> im Fundbuch und bei „Wusstest du?“, und <b>unten links auf jedem Bildschirm</b>.</p>
 <p>Tipp darauf, schreib deinen Hinweis und schick ihn ab. Wir sehen dann gleich, welche Stelle du meinst. Jeder Hinweis wird geprüft, und gute Verbesserungen kommen mit einer der nächsten Versionen ins Spiel.</p></div></div>
 <div class="acts"><button class="go" type="button" data-zgx="close">Verstanden</button></div>`;
   $('zgP').style.display='grid';$('zgC').scrollTop=0};
@@ -3659,7 +3659,7 @@ const ds=`<h2 id="rDs">Datenschutz</h2>
 <h3>Was auf deinem Gerät bleibt</h3><p>Dein Spielstand, deine Schriftgröße und der Entwurf einer Einsendung werden nur im Speicher deines Browsers auf deinem Gerät abgelegt. Wir sehen davon nichts. Du kannst alles löschen, indem du die Website-Daten im Browser löschst. Vorher kannst du deinen Spielstand im Fundbuch sichern.</p>
 <h3>Wenn du das Spiel aufrufst</h3><p>Das Spiel liegt bei: ${impV(IMP.host)} Wie bei jeder Website erhält der Anbieter dabei technisch nötige Angaben, zum Beispiel deine IP-Adresse, die Uhrzeit und die abgerufene Datei. Das ist nötig, damit das Spiel zu dir kommt und sicher läuft (Art. 6 Abs. 1 lit. f DSGVO). Schrift, Bilder und Töne kommen vom selben Ort, es gibt keine Verbindung zu anderen Anbietern. Nur wenn du selbst einen Link antippst, zum Beispiel zu xeno-canto.org, verlässt du das Spiel.</p>
 <h3>Mikrofon</h3><p>Das Mikrofon wird nur benutzt, wenn du bei „Dein Wissen teilen“ auf „Aufnahme starten“ tippst. Die Aufnahme bleibt auf deinem Gerät, bis du sie selbst verschickst.</p>
-<h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Das gilt genauso für Verbesserungen, die du über die kleine Zange im Fundbuch schickst.</p>
+<h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Das gilt genauso für Verbesserungen, die du über den kleinen Bleistift im Fundbuch schickst.</p>
 <ul><li><b>Das Wissen selbst</b> übernehmen wir in eigenen Worten dauerhaft ins Spiel. Es enthält dann keine Angaben mehr über dich.</li>
 <li><b>Deinen Namen</b> nennen wir nur, wenn du das angekreuzt hast.</li>
 <li><b>Deine Sprachaufnahme</b> spielen wir nur im Original ab, wenn du das angekreuzt hast. Sonst löschen wir sie nach dem Prüfen, spätestens nach 6 Monaten.</li>
