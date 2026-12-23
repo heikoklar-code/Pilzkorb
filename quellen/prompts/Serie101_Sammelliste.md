@@ -46,5 +46,6 @@ Stand: 12 von 12. Die 12 oben stehen in `Serie151_Prompt.txt` (nicht mehr änder
 | Nr. | Datei | Aus Serie | Was falsch war | So muss es aussehen |
 |---|---|---|---|---|
 | 1 | zunderschwamm_funke.png | 128 | zeigt glimmenden Stoff, keinen Pilz | Stück Zunderschwamm (braune filzige Pilzschicht) mit kleiner Glut darauf |
+| 2 | holzwurm_loecher.png | 148 | ein Mehlsack statt Holzmehl | Altes Holzstück mit vielen kleinen runden Bohrlöchern, darunter feines braunes Bohrmehl, KEIN Sack, kein weißes Mehl |
 
-Stand: 1 von 12.
+Stand: 2 von 12.
