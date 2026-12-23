@@ -10,5 +10,6 @@ Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Mo
 | 3 | wiesenbaerenklau.png | 50 | Blätter spitz gezackt, sieht aus wie der gefährliche Riesen-Bärenklau | Wiesen-Bärenklau (NICHT Riesen-Bärenklau): etwa hüfthoch, gefiederte Blätter mit breiten, stumpf gerundeten Lappen und stumpfen Zähnen, behaarter gerillter grüner Stängel ohne rote Flecken, mäßig große flache weiße Dolde |
 | 4 | wasserdost.png | 43 | Blätter nicht geteilt | Gewöhnlicher Wasserdost: hohe Pflanze, Blätter gegenständig und deutlich in DREI bis FÜNF lanzettliche, gesägte Abschnitte geteilt (wie bei Hanf), rötlicher Stängel, rosa Doldenrispen, darauf ein Schmetterling |
 | 5 | b_mehlbeere.png | 56 | Blüten und reife Beeren gleichzeitig | Echte Mehlbeere als ganzer, freigestellter Baum: kleiner Baum mit silbrig schimmernder Krone, im Spätsommer mit roten Früchten, KEINE Blüten |
+| 6 | puppenraeuber.png | 62 | Halsschild grün, er muss dunkelblau sein | Großer Puppenräuber: großer Laufkäfer an einem Baumstamm, Flügeldecken metallisch grün-golden, Kopf und Halsschild deutlich DUNKELBLAU bis blauschwarz, ohne hellen Schein um das Bild |
 
-Stand: 5 von 12.
+Stand: 6 von 12.
