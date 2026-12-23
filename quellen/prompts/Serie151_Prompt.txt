@@ -1,0 +1,18 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Ersatzbilder. Bitte achte genau auf die beschriebenen Merkmale, sie waren beim ersten Mal falsch.
+
+1. vkirsch_bluete.png: Vogelkirsche: Baum in Blüte, weiße fünfzählige Blüten an langen Stielen in kleinen Büscheln, KEINE langen Trauben
+2. dachs_spur.png: Trittsiegel vom Dachs, flach im Schlamm: fünf Zehen nebeneinander, davor nur eingedrückte Krallenpunkte, breiter Ballen, KEINE körperlichen Krallen
+3. hase_spur.png: Hasenspur im Schnee: vorn zwei große Hinterlauf-Abdrücke nebeneinander, dahinter zwei kleine Vorderlauf-Abdrücke HINTEREINANDER
+4. pestwurz.png: Pestwurz im Sommer: nur die riesigen rundlichen Blätter am Bachufer, KEINE Blüten
+5. abendpfauenauge.png: Abendpfauenauge: lange, rindenfarbene Vorderflügel OHNE Augen, blaue Augenflecken NUR auf den rötlichen Hinterflügeln
+6. zapfen_wetter.png: zweimal derselbe Waldkiefern-Zapfen: einer offen, einer geschlossen
+7. lashing_kreuz.png: Zwei Holzstäbe, über Kreuz gelegt und mit Naturseil fest zusammengebunden, die Seilwicklungen deutlich sichtbar
+8. knoten_palstek.png: Palstek, von vorn und flach liegend: eine große feste Schlaufe, oben ein kleines Auge um beide Seile, das lose Ende liegt parallel zur Schlaufe und zeigt nach UNTEN
+9. knoten_kreuz.png: Kreuzknoten, locker gelegt und flach: zwei ineinandergreifende Buchten, genau spiegelgleich; auf jeder Seite kommen die beiden Enden gemeinsam heraus, beide ÜBER oder beide UNTER der anderen Bucht
+10. knoten_mastwurf.png: Mastwurf an einem waagrechten Rundholz, von vorn: zwei Windungen dicht NEBENEINANDER, EINE schräge Querlage verbindet sie, die beiden Enden treten zwischen den Windungen in entgegengesetzte Richtungen aus, KEIN X
+11. knoten_schot.png: Schotstek mit zwei verschiedenfarbigen Seilen, locker und flach: Das dickere Seil bildet eine Bucht, das dünnere läuft durch die Bucht, um beide Stränge herum und unter sich selbst durch; BEIDE kurzen Enden zeigen nach UNTEN
+12. knoten_prusik.png: Prusikknoten: dünne geschlossene Schnurschlinge um ein dickes senkrechtes Seil, SECHS eng liegende Windungen (drei über und drei unter der Mitte), die Schlinge kommt aus der MITTE heraus
+
+Bei den Knoten: keine Hände, das Seil einfarbig hell und gut zu verfolgen, jede Überkreuzung deutlich sichtbar.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie151_Pilzkorb.zip

@@ -21,7 +21,7 @@ Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Mo
 
 Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
 
-## Nächste Ersatzserie: Nr. 151 (bei 12 Motiven `Serie151_Prompt.txt` erstellen)
+## Nächste Ersatzserie: Nr. 151 (Prompt ist fertig und beim Nutzer)
 
 | Nr. | Datei | Aus Serie | Was falsch war | So muss es aussehen |
 |---|---|---|---|---|
@@ -33,5 +33,18 @@ Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
 | 5 | abendpfauenauge.png | 95 | zeigt das Nachtpfauenauge (Augenflecken auf allen vier Flügeln) | Abendpfauenauge: lange, rindenfarbene Vorderflügel OHNE Augen, blaue Augenflecken NUR auf den rötlichen Hinterflügeln |
 | 6 | zapfen_wetter.png | 98 | rechts liegt kein Kiefernzapfen | zweimal derselbe Waldkiefern-Zapfen: einer offen, einer geschlossen |
 | 7 | lashing_kreuz.png | 131 | vom Sicherheitsfilter abgelehnt (vermutlich das Wort „lashing“) | Zwei Holzstäbe, über Kreuz gelegt und mit Naturseil fest zusammengebunden, die Seilwicklungen deutlich sichtbar |
+| 8 | knoten_palstek.png | 131 | Palstek falsch: das lose Ende steht quer ab | Palstek, von vorn und flach liegend: eine große feste Schlaufe, oben ein kleines Auge um beide Seile, das lose Ende liegt parallel zur Schlaufe und zeigt nach UNTEN |
+| 9 | knoten_kreuz.png | 131 | Kreuzknoten nicht eindeutig | Kreuzknoten, locker gelegt und flach: zwei ineinandergreifende Buchten, genau spiegelgleich; auf jeder Seite kommen die beiden Enden gemeinsam heraus, beide ÜBER oder beide UNTER der anderen Bucht |
+| 10 | knoten_mastwurf.png | 131 | kein Mastwurf (Seil über Kreuz) | Mastwurf an einem waagrechten Rundholz, von vorn: zwei Windungen dicht NEBENEINANDER, EINE schräge Querlage verbindet sie, die beiden Enden treten zwischen den Windungen in entgegengesetzte Richtungen aus, KEIN X |
+| 11 | knoten_schot.png | 131 | Enden liegen auf verschiedenen Seiten | Schotstek mit zwei verschiedenfarbigen Seilen, locker und flach: Das dickere Seil bildet eine Bucht, das dünnere läuft durch die Bucht, um beide Stränge herum und unter sich selbst durch; BEIDE kurzen Enden zeigen nach UNTEN |
+| 12 | knoten_prusik.png | 131 | nur drei Windungen, kein Prusik | Prusikknoten: dünne geschlossene Schnurschlinge um ein dickes senkrechtes Seil, SECHS eng liegende Windungen (drei über und drei unter der Mitte), die Schlinge kommt aus der MITTE heraus |
 
-Stand: 7 von 12.
+Stand: 12 von 12. Die 12 oben stehen in `Serie151_Prompt.txt` (nicht mehr ändern).
+
+## Übernächste Ersatzserie (Nummer noch offen, nicht 151)
+
+| Nr. | Datei | Aus Serie | Was falsch war | So muss es aussehen |
+|---|---|---|---|---|
+| 1 | zunderschwamm_funke.png | 128 | zeigt glimmenden Stoff, keinen Pilz | Stück Zunderschwamm (braune filzige Pilzschicht) mit kleiner Glut darauf |
+
+Stand: 1 von 12.
