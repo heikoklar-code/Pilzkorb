@@ -38,3 +38,11 @@ Das Wissen im Spiel bleibt immer kostenlos. Geld darf es nur für Zusätzliches 
 - Eigene Drucksachen: Kalender (12 Monate), Postkarten, Poster, Lernkarten und Memory, Aufkleber. Am besten zusammen mit dem Spielnamen Wissenshof.
 - Bildersammlungen auf Stockplattformen (z. B. Adobe Stock nimmt KI-Bilder an, wenn man sie als KI kennzeichnet). Ertrag je Bild sehr klein, viel Konkurrenz.
 - Vorher prüfen: Regeln der jeweiligen Plattform, jedes Artenbild auf falsche Merkmale, Gewerbeanmeldung und Steuern. Kein Urheberschutz, andere dürfen die Bilder wohl kopieren.
+
+## Gemeinnütziger Verein (im Hinterkopf behalten, Stand 23.12.2026)
+Der Nutzer hat die Variante am 22.12.2026 mit seinem Steuerberater besprochen. Noch nichts entschieden, das Ergebnis des Gesprächs ist hier noch nicht festgehalten.
+- Dafür: Spenden mit Bescheinigung, Fördergeld, Mitstreiter. Verkäufe möglich (Freigrenze 50.000 € Einnahmen im Jahr, Umsatzsteuer gesondert).
+- Bedenken: Mitglieder bestimmen mit; kein Gewinn, Vergütung nur angemessen und laut Satzung; mindestens sieben Mitglieder zur Eintragung, Vorstand, Buchführung.
+- Vogelstimmen (xeno-canto, nicht kommerziell) nicht in Verkaufsprodukte.
+- Vorschlag: Rechte an Spiel, Texten, Bildern und Name nicht übertragen, dem Verein nur die Nutzung schriftlich erlauben.
+- Fragen an den Steuerberater: Bezahlung des Gründers? Eigene Produkte daneben? Nutzungsrechte ohne Gefahr für die Gemeinnützigkeit?
