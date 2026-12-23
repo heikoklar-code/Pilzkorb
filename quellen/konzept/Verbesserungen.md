@@ -12,3 +12,6 @@
 9. Spielerfigur im Wald passend zur Wahl Junge/Mädchen.
 10. Verwandtschaft: Rehe sind Trughirsche, Rothirsche Echte Hirsche; sie können sich nicht paaren.
 11. Etappe erst bestanden, wenn ALLE Fragen beantwortet sind (nicht nur 3 bei 1 von 5 Funden).
+
+## Zurückgestellt (noch nötig)
+- Vorlesestimme: Wir brauchen eine Lösung (z. B. Geschichten von einem Menschen einsprechen lassen). Stand 23.12.2026: nur Pausen und Stimmwahl eingebaut.
