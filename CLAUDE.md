@@ -49,6 +49,7 @@
 
 ## Relaunch „Bescherung“ am 24.12.2026 um 16:00
 - Bis dahin wird das neue Wissensbuch-Spiel auf dem Zweig `relaunch` gebaut und nur im privaten Test-Artefakt „Pilzkorb Test“ gezeigt (https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X, Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken). `main` und das öffentliche Artefakt bekommen bis dahin nur kleine Korrekturen.
+- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll (23.12.2026). Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen. Beim Relaunch gilt dasselbe für das öffentliche Artefakt; GitHub hat keine Grenze.
 - Am 24.12. um 15:30 erinnert eine geplante Aufgabe: `relaunch` auf `main` bringen, öffentliches Artefakt neu veröffentlichen, VER hochzählen, Anleitung anpassen.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
 - Monate (22.12.2026): Ein Waldstück = ein Monat, Start im September. 12 eigene Monatskarten (Serie 29/30, Oktober = bisherige Herbstkarte) kommen in `MONIMG` in `index.html`; Fundstellen pro Karte von Hand setzen. Neue POIs/Erweiterungen bekommen später eigene Karten oder Varianten.

@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Spieldatei fürs Claude-Artefakt: Dort sind höchstens 512 Dateien erlaubt.
+Die Bilder der genannten Serien werden deshalb direkt in die Seite gepackt.
+Aufruf (im Hauptordner): python3 quellen/artefakt_test.py ZIEL.html 36 37 39 40"""
+import base64, json, re, sys
+ziel, serien = sys.argv[1], sys.argv[2:]
+inl = {}
+for n in serien:
+    txt = open(f'quellen/prompts/Serie{n}_Prompt.txt', encoding='utf-8').read()
+    for name in dict.fromkeys(re.findall(r'([a-z0-9_]+)\.png', txt)):
+        daten = open(f'img/motive/{name}.webp', 'rb').read()
+        inl[name] = 'data:image/webp;base64,' + base64.b64encode(daten).decode()
+s = open('index.html', encoding='utf-8').read()
+def pfad(ausdruck):
+    return "${INL[%s]||'img/motive/'+%s+'.webp'}" % (ausdruck, ausdruck)
+anzahl = 0
+def ersetze(m):
+    global anzahl
+    anzahl += 1
+    return pfad(m.group(1))
+# nur Vorlagen der Form img/motive/${...}.webp
+s = re.sub(r'img/motive/\$\{([^{}]+)\}\.webp', ersetze, s)
+s = s.replace("img/motive/b_${k}.webp", "${INL['b_'+k]||'img/motive/b_'+k+'.webp'}")
+i = s.index('<script>') + len('<script>')
+s = s[:i] + '\nconst INL=' + json.dumps(inl) + ';\n' + s[i:]
+open(ziel, 'w', encoding='utf-8').write(s)
+print(len(inl), 'Bilder,', anzahl, 'Stellen,', len(s) // 1024, 'KB')
