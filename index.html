@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wissenshof – Der Pilzkorb</title>
+<title>Wissenshof: Der Pilzkorb</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="theme-color" content="#1f3316">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="claude:search" content="Ein ruhiges Such-Spiel ohne Zeitdruck: Man sieht einen Wald wie eine Landkarte von oben, mit Wegen, Bach, Lichtungen und Baumgruppen, und tippt Fundstellen wie alte Buchen, Baumstümpfe oder Moosfelsen an. Dann wechselt das Bild in eine Nahansicht, in der man unter Laub, Moos und Farn nach Pilzen sucht. Eine Pilzberaterin prüft die Funde, Doppelgänger werden aussortiert, Tiere werden zu Helfern, und die Jahreszeiten wechseln. Ähnlich einem Wimmelbild- und Entdeckerspiel.">
+<meta name="claude:search" content="Ein ruhiges Such-Spiel ohne Zeitdruck: Man sieht einen Wald wie eine Landkarte von oben, mit Wegen, Bach, Lichtungen und Baumgruppen, und tippt Fundstellen wie alte Buchen, Baumstümpfe oder Moosfelsen an. Dann wechselt das Bild in eine Nahansicht, in der man unter Laub, Moos und Farn nach Pilzen sucht. Deine Oma prüft die Funde, Doppelgänger werden aussortiert, Tiere werden zu Helfern, und die Jahreszeiten wechseln. Es ist ähnlich wie ein Wimmelbild- und Entdeckerspiel.">
 <style>@font-face{font-family:'Grandstander';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/grandstander-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Grandstander';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/grandstander-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.wbdet{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;margin:6px 0}.wbdet figure{flex:0 0 auto;width:118px;margin:0;background:#fff;border:2px solid #e6d6b8;border-radius:12px;padding:4px;text-align:center}.wbdet img{width:108px;height:108px;object-fit:contain}.wbdet figcaption{font-size:.78em;line-height:1.2}.ruf img.badge{width:56px;height:56px;flex:0 0 auto;margin-right:8px}.wqr img.badge{width:44px;height:44px;vertical-align:middle;margin-right:6px}img.bookic{width:28px;height:28px;vertical-align:middle}img.urk{display:block;width:120px;height:120px;margin:6px auto}
 .instHier{background:#fff3d6;border:2px solid #c8642a;border-radius:12px;padding:8px 10px}
@@ -470,15 +470,15 @@ const SURP={
 const SK={
  eule:[{n:'Eulenblick',t:'Hüte schauen öfter unter Laub und Schnee hervor.'},{n:'Nachtwache',t:'In jedem Waldstück markiert der Kauz einen versteckten Pilz mit einer Feder.'}],
  hoernchen:[{n:'Kletterhilfe',t:'Pilze an Baumstämmen sind immer gut zu sehen.'},{n:'Sammelhelfer',t:'Zu Beginn jedes Waldstücks bringt dir das Eichhörnchen einen Pilz in den Korb.'}],
- igel:[{n:'Schnüffelnase',t:'Ist ein Versteck leer, zeigt der Igel, ob der nächste Pilz links oder rechts liegt.'},{n:'Wühlhilfe',t:'Ist ein Versteck leer, durchwühlt der Igel gleich das nächste mit.'}],
+ igel:[{n:'Schnüffelnase',t:'Ist ein Versteck leer, zeigt der Igel, wo es in der Nähe nach Pilzen riecht.'},{n:'Wühlhilfe',t:'Ist ein Versteck leer, durchwühlt der Igel gleich das nächste mit.'}],
  frosch:[{n:'Regenbote',t:'In jedem Waldstück wächst ein Pilz mehr.'},{n:'Dauerregen',t:'In jedem Waldstück wächst noch ein Pilz mehr.'}],
- kaefer:[{n:'Glückskäfer',t:'Goldene Pilze tauchen öfter auf.'},{n:'Glückspilz',t:'Bei der Beratung bringt ungefähr jeder vierte essbare Pilz doppelte Punkte.'}],
+ kaefer:[{n:'Glückskäfer',t:'Goldene Pilze tauchen öfter auf.'},{n:'Glückspilz',t:'Bei deiner Oma bringt ungefähr jeder vierte essbare Pilz doppelte Punkte.'}],
  schnecke:[{n:'Gründlich',t:'Jeder erkannte Doppelgänger bringt 1 Wissen mehr.'},{n:'Schleimspur',t:'Doppelgänger glänzen im Wald ein wenig. So erkennst du sie leichter.'}]
 ,
  reh:[{n:'Wildwechsel',t:'In jedem Waldstück gibt es eine Fundstelle mehr.'},{n:'Rehpfad',t:'In jedem Waldstück gibt es noch eine Fundstelle mehr.'}],
  fuchs:[{n:'Schlauer Fuchs',t:'Es tauchen mehr Tiere auf.'},{n:'Fährtenleser',t:'Tiere, die du noch nicht kennst, tauchen öfter auf.'}],
- specht:[{n:'Klopfzeichen',t:'An Baumstümpfen und umgestürzten Stämmen schauen alle Pilze hervor.'},{n:'Baumdoktor',t:'Pilze von totem Holz bringen bei der Beratung 1 Punkt mehr.'}],
- dachs:[{n:'Grabkünstler',t:'Trüffel findest du schon ab Wissensstufe 3.'},{n:'Erdspürer',t:'In jedem Waldstück liegt ein Trüffel.'}],
+ specht:[{n:'Klopfzeichen',t:'An Baumstümpfen und umgestürzten Stämmen schauen alle Pilze hervor.'},{n:'Baumdoktor',t:'Pilze von totem Holz bringen bei deiner Oma 1 Punkt mehr.'}],
+ dachs:[{n:'Grabkünstler',t:'Trüffel findest du schon früher.'},{n:'Erdspürer',t:'In jedem Waldstück liegt ein Trüffel.'}],
  frischling:[{n:'Bodenwühler',t:'Unter leeren Verstecken wühlt er manchmal etwas hervor, +1 Punkt. Im Herbst bringt er dir Bucheckern für den Vorrat.'},{n:'Trüffelnase',t:'Gemeldete Trüffel bringen doppeltes Wissen.'}],
  salamander:[{n:'Feuchte Ecken',t:'Am Bachufer und im Farnfeld gibt es ein Versteck mehr.'},{n:'Glücksbringer',t:'Seltene Pilzarten wachsen öfter.'}]
 };
@@ -549,11 +549,11 @@ const STAGES=[
  {n:'Pilzkunde II',c:22,t:'Parasol, Schopftintling, Riesenbovist, Frauentäubling und Hexenröhrling wachsen jetzt im Wald.'},
  {n:'Spürnase',c:35,t:'Unten zeigt ein Hinweis, ob Pilze in deiner Nähe sind.'},
  {n:'Meisterwissen',c:50,t:'Du kannst seltene Trüffel unter der Erde entdecken.'},
- {n:'Pilzkenner',c:70,t:'Jeder essbare Pilz bringt bei der Beratung 1 Punkt mehr.'},
+ {n:'Pilzkenner',c:70,t:'Jeder essbare Pilz bringt bei deiner Oma 1 Punkt mehr.'},
  {n:'Waldläufer',c:95,t:'In jedem Waldstück gibt es eine Fundstelle mehr.'},
  {n:'Marktkunde',c:125,t:'Alles, was du am Markt verkaufst, bringt ein Fünftel mehr Taler.'},
  {n:'Pilzsachverständiger',c:160,t:'Seltene Pilzarten wachsen öfter.'},
- {n:'Großmeister der Pilze',c:200,t:'Bei der Beratung bekommst du ein Viertel mehr Punkte.'}
+ {n:'Großmeister der Pilze',c:200,t:'Bei deiner Oma bekommst du ein Viertel mehr Punkte.'}
 ];
 const CSTAGES=[
  {n:'Kochkunst I',c:12,t:'Neue Rezepte: Waldbeeren-Kompott, Holundersaft, Haselnusskuchen, Schlehenmarmelade.'},
@@ -565,11 +565,11 @@ const TITLES=[{n:'Waldneuling',p:0,m:1},{n:'Sammelprofi',p:80,m:1.15},{n:'Waldke
 const SHOP={
  schuhe:{n:'Wanderschuhe',c:40,t:'In jedem Waldstück gibt es eine Fundstelle mehr.'},
  topf:{n:'Kupfertopf',c:70,t:'Beim Garen ist das grüne Feld etwas größer.'},
- messer:{n:'Pilzmesser mit Pinsel',c:90,t:'Jeder essbare Pilz bringt bei der Beratung 1 Punkt mehr.'},
+ messer:{n:'Pilzmesser mit Pinsel',c:90,t:'Jeder essbare Pilz bringt bei deiner Oma 1 Punkt mehr.'},
  stand:{n:'Eigener Marktstand',c:120,t:'Alle Preise am Markt steigen um ein Fünftel.'},
  buch:{n:'Großes Bestimmungsbuch',c:150,t:'Jeder geprüfte Fund bringt 1 Wissen mehr.'},
  laterne:{n:'Laterne',c:200,t:'Im Herbst und Winter wächst in jedem Waldstück ein Pilz mehr.'},
- garten:{n:'Kräutergarten an der Hütte',c:260,t:'Zu Beginn jedes Waldstücks wächst ein Kraut oder eine Frucht für deinen Vorrat.'}
+ garten:{n:'Kräutergarten am Haus',c:260,t:'Zu Beginn jedes Waldstücks wächst ein Kraut oder eine Frucht für deinen Vorrat.'}
 };
 const SPENDE={c:100,p:25};
 const BARK=['Nur Rinde und etwas Moos.','Ein Specht hat hier geklopft, aber kein Pilz.','Am Stamm wächst gerade nichts.','Eine Ameisenstraße läuft den Stamm hinauf.'];
@@ -886,21 +886,21 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
     const shown=v.twin?SP[v.twin].n:v.n,l=leftHere();
     say(`Sieht aus wie: <b>${shown}</b>. Ab in den Korb! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das waren alle Pilze hier!'}`,v.twin||it)}
   else if(isH(it)){askPick(pi,j);return}
-  else if(v&&v.poison){s.stay=1;st.species[it]=1;beep(200,.3,'sawtooth',120);say(it==='flieg'?'Ein <b>Fliegenpilz</b>! Giftig, den lassen wir stehen.':`Ein <b>${v.n}</b>! ${v.f} Den lassen wir stehen.`,it)}
+  else if(v&&v.poison){s.stay=1;st.species[it]=1;beep(200,.3,'sawtooth',120);say(it==='flieg'?'Ein <b>Fliegenpilz</b>! Giftig, den lassen wir stehen.':`Vorsicht: <b>${v.n}</b>! ${v.f} Der bleibt stehen.`,it)}
   else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0,fed=(st.lured||[]).includes(it);st.book[it]=(st.book[it]||0)+1;st.fp=st.fp||{};st.fp[it]=(st.fp[it]||0)+(fed?(fl('wildkatze')>=2?5:3):1)+(fl('wildkatze')&&it!=='wildkatze'?1:0);if(fed)st.lured=st.lured.filter(x=>x!==it);st.score+=SURP[it].p||0;setTimeout(()=>b.classList.add('taken'),1200);
     const f1=SK[it]?fl(it):0,up=f1>f0?SK[it][f1-1]:null;
     tune(up||it==='gold'||it==='kiste'?[660,880,1100,1320]:[660,880,990]);
-    if(up)setTimeout(()=>cele(S[it],up.n,`${SURP[it].n}: ${f1===1?'Ihr seid jetzt Freunde!':'Ihr seid jetzt beste Freunde!'} ${'★'.repeat(f1)}`,`Neue Fähigkeit: ${up.t}`),1400);
-    say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?` Es frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it)}
+    if(up)setTimeout(()=>cele(S[it],up.n,`${SURP[it].n}: ${f1===1?'Ihr seid jetzt Freunde!':'Ihr seid jetzt beste Freunde!'} ${'★'.repeat(f1)}`,`Neue Hilfe: ${up.t}`),1400);
+    say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?` Das Tier frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it)}
   else if(s.leaf){beep(700,.1,'triangle');say(`Ein ${/fichte|kiefer|laerche|tanne/.test(s.leaf)?'Zweig':'Blatt'}! Von welchem Baum ist es?`);setTimeout(()=>openLeaf(s.leaf),700)}
   else{beep(330,.08);b.classList.add('wig');let t=s.e;
     if(/Eichel/.test(t)){st.vorrat.eichl=(st.vorrat.eichl||0)+1;t='Eine Eichel! Sie kommt in deinen Vorrat. Roh ist sie giftig, aber gewässert und geröstet wird daraus Eichelkaffee.'}
-    if(/Bucheckern/.test(t)){st.vorrat.bueckr=(st.vorrat.bueckr||0)+2;t='Ein paar Bucheckern! Zwei kommen in deinen Vorrat. Roh nur wenige essen, geröstet schmecken sie nussig.'}
+    if(/Bucheckern/.test(t)){st.vorrat.bueckr=(st.vorrat.bueckr||0)+2;t='Ein paar Bucheckern! Zwei kommen in deinen Vorrat. Roh sollte man nur wenige essen, geröstet schmecken sie nussig.'}
     if(/Regenwurm/.test(t)&&angelOn()){st.wurm=(st.wurm||0)+1;t='Ein Regenwurm! Du nimmst ihn vorsichtig als Köder für die Angel mit: <b>+1 Wurm</b>.'}
-    if(fl('frischling')&&R()<.35){st.score+=1;if(sea()===0){st.vorrat.bueckr=(st.vorrat.bueckr||0)+1;t+=' Der Frischling wühlt Bucheckern hervor: +1, und eine kommt in deinen Vorrat.'}else t+=' Der Frischling wühlt nach Wurzeln und Würmern: +1.'}
+    if(fl('frischling')&&R()<.35){st.score+=1;if(sea()===0){st.vorrat.bueckr=(st.vorrat.bueckr||0)+1;t+=' Der Frischling wühlt Bucheckern hervor: +1 Punkt, und eine kommt in deinen Vorrat.'}else t+=' Der Frischling wühlt nach Wurzeln und Würmern: +1 Punkt.'}
     if(fl('igel')){const c=st.map.places.map((q,i)=>[q,i]).filter(([q,i])=>i!==pi&&q.spots.some(x=>isM(x.it)&&!x.open)).sort((x,y)=>dist(x[0],p)-dist(y[0],p))[0];
       const here=p.spots.some(x=>isM(x.it)&&!x.open);
-      if(here)t+=' Der Igel schnüffelt: Hier ganz in der Nähe riecht es nach Pilz!';else if(c)t+=` Der Igel schnüffelt: Bei <b>${T[c[0].t].n}</b> riecht es nach Pilzen.`}
+      if(here)t+=' Der Igel schnüffelt: Hier ganz in der Nähe riecht es nach Pilz!';else if(c)t+=` Der Igel schnüffelt und zeigt dir, wo es nach Pilzen riecht: <b>${T[c[0].t].n}</b>.`}
     if(!chain&&fl('igel')>=2){const nb=p.spots.map((q,k)=>k).filter(k=>k!==j&&!p.spots[k].open);
       if(nb.length){t+=' Der Igel wühlt gleich nebenan weiter.';setTimeout(()=>reveal(pi,nb[0],1),900)}}
     say(t)}
@@ -977,7 +977,7 @@ const wqMake=()=>{if(R()<.8){const q=wbQ();if(q)return q}const K=knownK();if(!K.
   return null};
 const wqHtml=()=>{const l=wqLeft();
   if(wqQ)return `<div class="wq"><b class="wqh">Wald-Quiz · Frage ${st.wq.n+(wqQ.res?0:1)} von ${WQN}</b><p>${wqQ.q}</p><div class="wqo">${wqQ.o.map((t,i)=>`<button class="go ${wqQ.res?(i===wqQ.a?'ok':i===wqQ.pick?'bad':'alt'):'alt'}" type="button" data-wq="${i}" ${wqQ.res?'disabled':''}>${t}</button>`).join('')}</div>${wqQ.res?`<p class="wqr">${wqQ.res}</p>${l?'<button class="go" type="button" data-wqnext="1">Nächste Frage</button>':'<p>Das waren alle Fragen für dieses Waldstück.</p>'}`:''}</div>`;
-  return `<div class="wq"><b class="wqh">Wald-Quiz bei deiner Oma</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, meist aus deiner Naturkunde. So übst du für das Stufen-Quiz. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frage stellen</button>':''}</div>`};
+  return `<div class="wq"><b class="wqh">Wald-Quiz bei deiner Oma</b><p>${l?`Ich habe noch <b>${l} ${l===1?'Frage':'Fragen'}</b> für dich, meist aus deiner Naturkunde. So übst du für das Stufen-Quiz. Jede richtige Antwort bringt <b>+${wqW()} Wissen</b>.`:'Für dieses Waldstück hast du alle Fragen beantwortet. Im nächsten Waldstück gibt es neue.'}</p>${l?'<button class="go" type="button" data-wqnext="1">Frag mich!</button>':''}</div>`};
 let htab='korb';
 const own=k=>!!(st&&st.own&&st.own[k]);
 const tIdx=()=>{let i=0;TITLES.forEach((t,j)=>{if(st.score>=t.p)i=j});return i};
@@ -1003,9 +1003,9 @@ const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].leng
    +(!KUECHE&&!dk.length?'':'<h3>Selbst gekocht</h3>'+(dk.length?dk.map(k=>`<div class="stage"><div><b>${REC[k].n}</b><span>${D[k].length}× im Lager · ${'★'.repeat(Math.max(...D[k]))}${demTag(k)}</span></div><button class="go" type="button" data-sell="d:${k}">Verkaufen: ${priceOf(k,1)} Taler</button></div>`).join(''):'<p>Noch nichts im Lager. Was du in der Küche kochst, kannst du hier verkaufen.</p>'))
    +`<h3>Aus dem Vorrat</h3>`+(rk.length?rk.map(k=>`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat${demTag(k)}</span></div><button class="go alt" type="button" data-sell="r:${k}">Verkaufen: ${priceOf(k,0)} Taler</button></div>`).join(''):'<p>Dein Vorrat ist leer.</p>')
    +`<h3>Einkaufen</h3>`+Object.entries(SHOP).filter(([k])=>k!=='laterne'||NACHT_ON).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
-   +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Das spricht sich herum: +${SPENDE.p} Punkte für deinen Ruf. Geht immer wieder.</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
+   +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Danke! (+${SPENDE.p} Punkte)</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
 const tiereHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
-  return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier ins nächste Waldstück und frisst: <b>+3 Punkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
+  return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier ins nächste Waldstück und frisst: <b>+3 Freundschaftspunkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
    +(opts.length?opts.map(([a,f])=>`<div class="stage"><div><b>${SURP[a].n}</b><span>mag ${SP[f].n}${(st.lure||[]).includes(a)?' · kommt ins nächste Waldstück':''}</span></div><button class="go" type="button" data-lure="${a}" ${(st.lure||[]).includes(a)?'disabled':''}>${SP[f].n} auslegen</button></div>`).join(''):'<p>Sammle Nüsse, Beeren und Kastanien. Damit kannst du Tiere ins nächste Waldstück locken.</p>')
    +`<h3>Deine Freundschaften</h3>`+Object.keys(SK).filter(k=>st.book[k]).map(k=>{const f=fl(k),pt=(st.fp||{})[k]||0,nx=FR[Math.min(f,1)];
      return `<div class="stage"><div><b>${SURP[k].n} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span></b><span>${f>=2?'Beste Freunde!':`${pt} von ${nx} Punkten bis ${f?'beste Freunde':'Freunde'}`}</span>${f<2?`<div class="bar"><i style="width:${Math.min(100,pt/nx*100)}%"></i></div>`:''}</div></div>`}).join('')
@@ -1041,33 +1041,33 @@ const wbImg=p=>`<img class="wbi" src="img/motive/${WB.poi[p].img}.webp" alt="" l
 let wbTT=0;
 const wbNeu=()=>{try{const w=wbSt();if(!w.fd){w.fd={};Object.keys(WB.poi).forEach(p=>{if(wbFound(p))w.fd[p]=1});return}
   const n=Object.keys(WB.poi).filter(p=>!w.fd[p]&&wbFound(p));if(!n.length)return;n.forEach(p=>w.fd[p]=1);save();
-  const t=$('wbT');t.innerHTML=`${wbImg(n[0])}<span><b>Neu in der Naturkunde:</b> ${n.map(p=>WB.poi[p].n).join(', ')}<br><small>Deine Oma hat dir Stufe ${wbOpenSt()} aufgeschrieben. Du findest sie im Haus unter Lernen.</small></span>`;
+  const t=$('wbT');t.innerHTML=`${wbImg(n[0])}<span><b>Neu in der Naturkunde:</b> ${n.map(p=>WB.poi[p].n).join(', ')}<br><small>Deine Oma hat dir das Wissen bis Stufe ${wbOpenSt()} aufgeschrieben. Du findest sie im Haus unter Lernen.</small></span>`;
   t.classList.add('on');clearTimeout(wbTT);wbTT=setTimeout(()=>t.classList.remove('on'),6000)}catch(e){}};
 const wbOpenSt=()=>Math.min(wbSt().lv+1,7);
 const wbNew=p=>wbFound(p)&&(wbSt().rd[p]||0)<wbOpenSt();
 const wbDotL=()=>Object.keys(WB.poi).some(wbNew);
 const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.know>=wbCost();if(w.cur&&w.cur.ph!=='done'&&w.cur.ph!=='fail'&&w.cur.ph!=='stufe')return true;
   return WB.kat.some(([id,,ps])=>katOn(id)&&!w.et[id]&&ps.every(wbFound))};
-const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf">${w.lv?`<img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt="">`:''}<div><b>Dein Handwerksweg: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
+const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf">${w.lv?`<img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt="">`:''}<div><b>Dein Titel in der Naturkunde: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
 const wbBookHtml=()=>{const w=wbSt();
   if(wbV&&WB.poi[wbV]){const p=WB.poi[wbV],f=wbFound(wbV),o=wbOpenSt();if(f)w.rd[wbV]=Math.max(w.rd[wbV]||0,o);
     return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh">${wbImg(wbV)}<div><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}</div></div>`
-     +(f?detHtml(wbV):'')+(f?'':`<p class="hint">Du hast ${p.n} noch nicht im Wald gefunden. Sobald du es findest, schreibt dir deine Oma das Wissen hier auf.</p>`)
+     +(f?detHtml(wbV):'')+(f?'':`<p class="hint">Diese Art hast du noch nicht im Wald gefunden. Sobald du sie findest, schreibt dir deine Oma das Wissen hier auf.</p>`)
      +p.s.map((L,i)=>{const s=i+1,on=f&&s<=o;
        return `<div class="wbs ${on?'':'locked'}"><b>Stufe ${s} · ${wbN(i)}</b> <span class="hn">· ${WEG[i][2]}</span>`
         +(on?`<ul class="wiss">${L.map((x,j)=>`<li>${x.t}${zgB('wb:'+wbV,`s${s}f${j+1}`)}</li>`).join('')}</ul>${p.q[i]?`<details class="wbq"><summary>Quellen</summary><small>${p.q[i]}</small></details>`:''}`
-           :`<p class="hint">${f?`Wird frei, wenn du bei deiner Oma das Stufen-Quiz ${s-1} bestanden hast und die Stufe für ${WBC[s]} Wissen öffnest.`:'Noch verschlossen.'}</p>`)+'</div>'}).join('')
+           :`<p class="hint">${f?`Wird frei, wenn du bei deiner Oma das Quiz zu Stufe ${s-1} bestanden hast. Dann öffnest du die Stufe für ${WBC[s]} Wissen.`:'Noch verschlossen.'}</p>`)+'</div>'}).join('')
      +`<p class="hint">${sprueche(SPR_OMA,1)}</p></div>`}
   const all=Object.keys(WB.poi).filter(poiOn),nf=all.filter(wbFound).length;
   return `<div class="lgrp wbl"><h3><img class="bookic" src="img/motive/wissensbuch.webp" alt=""> Naturkunde <span class="hn">${nf} von ${all.length} Arten gefunden</span></h3>`+wbWegHtml()
-   +`<p class="hint">Für jede Art gibt es <b>7 Stufen</b> mit je 3 Wissen. Findest du eine Art im Wald, schreibt dir deine Oma Stufe 1 auf. Die nächste Stufe wird frei, wenn du bei deiner Oma unter <b>Quiz</b> das Stufen-Quiz bestanden hast und sie mit deinem Wissen öffnest. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst. </p><p class="hint"><b>So nennt dich deine Oma:</b></p>${anrHtml('wb')}`
+   +`<p class="hint">Für jede Art gibt es <b>7 Stufen</b> mit je 3 Fakten. Findest du eine Art im Wald, schreibt dir deine Oma Stufe 1 auf. Die nächste Stufe wird frei, wenn du bei deiner Oma unter <b>Quiz</b> das Stufen-Quiz bestanden hast und sie mit deinem Wissen öffnest. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst. </p><p class="hint"><b>So nennt dich deine Oma:</b></p>${anrHtml('wb')}`
    +WB.kat.filter(([id])=>katOn(id)).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length,neu=ps.some(wbNew);
      return `<details class="wbk"${neu?' open':''}><summary><b>${n}</b> <span class="hn">${fn} von ${ps.length} gefunden${w.et[id]?' · Etappe bestanden ✓':''}</span>${neu?'<b class="tdot rel" aria-label="neu"></b>':''}</summary><div class="wbg">`
       +ps.map(p=>{const f=wbFound(p);return `<button class="wbp ${f?'':'no'}" type="button" data-wbk="${p}">${wbImg(p)}<span>${WB.poi[p].n}</span><small>${f?`Stufe ${wbOpenSt()} offen`:'noch nicht gefunden'}</small>${wbNew(p)?'<b class="tdot" aria-label="neu"></b>':''}</button>`}).join('')+'</div></details>'}).join('')+'</div>'};
 // Stufen-Quiz in Etappen (eine pro Kategorie). Bestanden ab 80 %, danach Nachprüfung der falschen Antworten.
 const wbPerm=()=>shuffle([0,1,2]);
 const wbItem=c=>c.ph==='nach'?c.bad[0]:c.L[c.n];
-const wbStart=id=>{const w=wbSt(),s=w.lv+1,ps=WB.kat.find(x=>x[0]===id)[2].filter(poiOn),G=[];
+const wbStart=id=>{const w=wbSt(),s=w.lv+1,ps=WB.kat.find(x=>x[0]===id)[2].filter(poiOn).filter(wbFound),G=[];if(!ps.length)return;
   // Neue Arten dieser Stufe: Fragen aus Stufe 1 bis s, sonst aus Stufe s. Höchstens 15 Fragen, jede Art mindestens einmal.
   ps.forEach(p=>{const ab=WB.poi[p].ab||1,ss=ab===s&&s>1?[...Array(s).keys()].map(x=>x+1):[s],o=[];ss.forEach(t=>[0,1,2].forEach(i=>o.push({p,i,s:t,o:wbPerm()})));G.push(shuffle(o))});
   let L=G.map(g=>g.shift());const rest=shuffle(G.flat());while(L.length<15&&rest.length)L.push(rest.shift());
@@ -1095,12 +1095,12 @@ const wbQuizHtml=()=>{const w=wbSt(),c=w.cur,head=`<b class="wqh">Stufen-Quiz be
     if(c.ph==='done'||c.ph==='bereit')msg=`<p class="wqr"><b>Etappe ${kn} bestanden! +2 Punkte.</b></p>`;
     if(c.ph==='stufe')msg=`<img class="urk" src="img/motive/${w.lv===4?'walz':'urkunde'}.webp" alt=""><p class="wqr"><img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt=""><b>Herzlichen Glückwunsch, ${ANR()}! Du hast die Stufe ${w.lv} bestanden. Du erhältst den Titel: ${wbN(w.lv-1)}${w.lv===7?' in der':' der'} Naturkunde. Hier ist dein Abzeichen.</b> +${WBS} Punkte. ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
   if(w.lv<7&&wbReady()){const k=wbCost(),ok=st.know>=k;
-    return `<div class="wq">${head}${msg}<p><b>Alle Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) in der Naturkunde öffnen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du den Handwerksweg abschließen.'}</p>`
+    return `<div class="wq">${head}${msg}<p><b>Alle Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) in der Naturkunde öffnen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du die letzte Stufe abschließen.'}</p>`
      +`<button class="go" type="button" data-wbup="1" ${ok?'':'disabled'}>${k?`Stufe öffnen (${k} Wissen)`:'Abschließen'}</button>${ok?'':`<p class="hint">Dir fehlen noch ${k-st.know} Wissen. Wissen sammelst du im Wald: Arten erkennen, Doppelgänger aussortieren, die Fragen deiner Oma beantworten.</p>`}</div>`}
   if(w.lv>=7)return `<div class="wq">${head}${msg}<p>Du hast alle 7 Stufen bestanden, ${ANR()}. Dein Titel: <b>${wbN(6)} in der Naturkunde</b>. Gib dein Wissen weiter, zum Beispiel unter <b>Erzählen</b>.</p></div>`;
-  return `<div class="wq">${head}${msg}<p>Hier zeigst du, was du kannst. Das Quiz hat ${WB.kat.filter(([id])=>katOn(id)).length} Etappen, eine für jede Gruppe. Jede Etappe fragt das Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}) ab. Bestanden ist sie ab 80 % richtig. Was du falsch hattest, fragt dich deine Oma danach noch einmal ab. Sind alle Etappen bestanden, öffnest du mit deinem Wissen die nächste Stufe${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
-   +WB.kat.filter(([id])=>katOn(id)).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length;return `<div class="stage"><div><b>${n}</b><span>${fn} von ${ps.length} Arten gefunden · ${Math.min(15,ps.length*3)} Fragen</span></div>${w.et[id]?'<span class="done">Bestanden</span>':`<button class="go" type="button" data-wbet="${id}">Etappe starten</button>`}</div>`}).join('')
-   +`<p class="hint">Arten, die du noch nicht gefunden hast, kommen auch dran. Wer viel weiß, kommt so schneller voran.</p></div>`};
+  return `<div class="wq">${head}${msg}<p>Hier zeigst du mir, was du kannst. Das Quiz hat ${WB.kat.filter(([id])=>katOn(id)).length} Etappen, eine für jede Gruppe. In jeder Etappe frage ich dich nach dem Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}). Du bestehst sie, wenn du 8 von 10 Fragen richtig hast. Was du falsch hattest, frage ich dich danach noch einmal. Hast du alle Etappen bestanden, öffnest du mit deinem Wissen die nächste Stufe${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
+   +WB.kat.filter(([id])=>katOn(id)).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length;return `<div class="stage"><div><b>${n}</b><span>${fn} von ${ps.length} Arten gefunden${fn?` · ${Math.min(15,fn*3)} Fragen`:''}</span></div>${w.et[id]?'<span class="done">Bestanden</span>':fn?`<button class="go" type="button" data-wbet="${id}">Etappe starten</button>`:'<span class="hn">Finde erst eine Art dieser Gruppe</span>'}</div>`}).join('')
+   +`<p class="hint">Ich frage nur nach Arten, die du schon gefunden hast. Lies vorher ruhig in der Naturkunde nach.</p></div>`};
 const wbClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-wbk]'))){wbV=b.dataset.wbk;renderHut();$('hutC').querySelector('.wbb')?.scrollIntoView({block:'start'});save();return true}
   if(t.closest('[data-wbback]')){const k=wbV;wbV=null;renderHut();$('hutC').querySelector(`[data-wbk="${k}"]`)?.scrollIntoView({block:'center'});return true}
@@ -1133,9 +1133,9 @@ const lernenAlt=()=>wbBookHtml()+(wbV?'':`<h3>Deine Fertigkeiten</h3><p>Du hast 
 const quizHtml=()=>wbQuizHtml()+wqHtml()+vqHtml();
 const vorratHtml=()=>`<p>Dein Vorrat: ${vorratTxt()}</p>`+vkHtml();
 const geschHtml=()=>{const ti=tIdx(),n=Math.min(ti+1,GESCH.length);
-  return `<button class="erzBtn teilBtn" type="button" data-teilen="1"><i>✍️</i><span><b>Dein Wissen teilen</b>Hast du etwas von Eltern oder Großeltern gelernt? Schreib es auf oder sprich es ein. Wir bauen es mit deinem Namen ins Spiel ein.</span></button>`+erzBtnHtml(1)+`<h3>Waldwissen von früher <span class="hn">${n} von ${GESCH.length}</span></h3><p class="hint">Mit jedem neuen Titel erzählt dir deine Oma ein Stück Wissen aus alter Zeit.</p>`
+  return `<button class="erzBtn teilBtn" type="button" data-teilen="1"><i>✍️</i><span><b>Dein Wissen teilen</b>Hast du etwas von Eltern oder Großeltern gelernt? Schreib es auf oder sprich es ein. Wenn es stimmt, kommt es ins Spiel. Deinen Namen nennen wir nur, wenn du das möchtest.</span></button>`+erzBtnHtml(1)+`<h3>Waldwissen von früher <span class="hn">${n} von ${GESCH.length}</span></h3><p class="hint">Mit jedem neuen Ruf-Titel erzählt dir deine Oma ein Stück Waldwissen von früher.</p>`
    +GESCH.map((g,i)=>i<=ti?`<details class="gesch"><summary>${g.n}</summary><p>${spkBtn('details')}${g.t}</p></details>`:'').join('')
-   +(n<GESCH.length?`<p class="hint">Die nächste Geschichte gibt es ab dem Titel <b>${TITLES[n].n}</b>.</p>`:'')
+   +(n<GESCH.length?`<p class="hint">Die nächste Geschichte gibt es ab dem Ruf-Titel <b>${TITLES[n].n}</b>.</p>`:'')
    +erzBookHtml()};
 const SPR_OMA=['Nimm nur, was du heute auch verarbeitest. Der Wald ist kein Laden.','Ein voller Korb ist schön. Aber nur, wenn wir auch alles verarbeiten können.','Tritt leise auf. Was du heute schonst, findest du nächstes Jahr wieder.','Meine Mutter hat immer gesagt: Der Wald gibt gern, wenn man nicht gierig ist.','Nimm nie die ganze Stelle mit. Ein paar bleiben stehen, damit es weitergeht.'],
 SPR_OPA=['Lass immer etwas stehen, für die Tiere und für das nächste Jahr.','Wir nehmen nur, was in den Vorrat passt. Was verdirbt, hat der Wald umsonst hergegeben.','Beim Holz ist es genauso: Nur so viel schlagen, wie nachwächst. Die Förster nennen das schon seit über 300 Jahren Nachhaltigkeit.','Bei meinen Bienen lasse ich immer genug Honig im Stock. Sie brauchen ihn selbst für den Winter.','Erst schauen, dann ernten. Und immer so, dass die Natur nicht darunter leidet.'],
@@ -1143,8 +1143,8 @@ sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
 const renderHut=talk=>{spkStop();
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
   const opaT=htab==='vorrat'||htab==='gesch';
-  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'Ich bin Opa. Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[htab]
-    :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} essbar${bad?`, ${bad} aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
+  const txt=talk||(htab!=='korb'?{lernen:'',quiz:'',kueche:'Hier kochst du aus deinem Vorrat. Neue Rezepte lernst du mit Kochkunst.',vorrat:'Na, da bist du ja! Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[htab]
+    :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:cookHtml,vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=`<div class="hhead"><h2>Haus im Wald</h2><div class="tabs htabs">${HT.map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
@@ -1179,7 +1179,7 @@ if(K2){
  rholu:{cat:'gift',n:'Roter Holunder',h:1,vis:1,twin:'holu',s:[3],d:'Die Beeren sind leuchtend rot und stehen in kugeligen Ständen nach oben',f:'Der Rote Holunder reift schon im Sommer. Seine Kerne sind giftig, roh darf man ihn nicht essen.'},
  schein:{cat:'unge',n:'Indische Scheinerdbeere',h:1,vis:1,twin:'erdb',s:[3],d:'Die Blüte ist gelb statt weiß, und die Frucht schmeckt fad nach nichts',f:'Die Scheinerdbeere ist nicht giftig, aber ungenießbar. Ihre Blüten sind gelb, die der Walderdbeere weiß.'},
  eibe:{cat:'gift',n:'Eibe',h:1,vis:1,twin:'wach',s:[0,1],d:'Flache, weiche Nadeln und rote, becherförmige Früchte statt blauer Beeren',f:'Die Eibe ist fast überall giftig, besonders die Nadeln und der Samen in der roten Frucht.'},
- bueckr:{cat:'koch',n:'Buchecker',h:1,p:1,s:[0],f:'Bucheckern sind die Nüsse der Rotbuche. Roh nur wenige essen, geröstet schmecken sie nussig.'},
+ bueckr:{cat:'koch',n:'Buchecker',h:1,p:1,s:[0],f:'Bucheckern sind die Nüsse der Rotbuche. Roh sollte man nur wenige essen, geröstet schmecken sie nussig.'},
  eichl:{cat:'koch',n:'Eichel',h:1,p:1,s:[0],f:'Eicheln sind roh sehr bitter. Erst nach langem Wässern und Rösten kann man daraus Mehl oder Kaffee machen.'},
  schluess:{cat:'schutz',n:'Schlüsselblume',h:1,vis:1,prot:1,s:[2],f:'Die Schlüsselblume blüht im Frühling gelb. Sie ist geschützt und darf nicht gepflückt werden.'}});
  Object.assign(HAB,{
@@ -1282,7 +1282,7 @@ if(K3){
  hirsch:[{n:'Revierkenner',t:'In jedem Waldstück taucht ein Tier mehr auf.'},{n:'König des Waldes',t:'Jedes neue Waldstück bringt dir 3 Punkte Ruf.'}],
  marder:[{n:'Flinker Kletterer',t:'Schatzkisten tauchen öfter auf.'},{n:'Schatzfinder',t:'In jedem Waldstück liegt eine Schatzkiste.'}],
  siebens:[{n:'Vorratskammer',t:'Rohe Funde bringen am Markt ein Fünftel mehr.'},{n:'Winterruhe',t:'Im Winter wächst in jedem Waldstück ein Pilz mehr.'}],
- blindschl:[{n:'Moosversteck',t:'Unter Moos schauen Pilze öfter hervor.'},{n:'Bodenkunde',t:'Jeder essbare Fund bringt bei der Beratung 1 Wissen mehr.'}],
+ blindschl:[{n:'Moosversteck',t:'Unter Moos schauen Pilze öfter hervor.'},{n:'Bodenkunde',t:'Jeder essbare Fund bringt bei deiner Oma 1 Wissen mehr.'}],
  kroete:[{n:'Feuchte Nase',t:'Am Bachufer und im Farnfeld schauen Pilze öfter hervor.'},{n:'Laichzeit',t:'Im Frühling wächst in jedem Waldstück ein Pilz mehr.'}],
  ameise:[{n:'Ameisenstraße',t:'Unter Fichten und Kiefern schauen Pilze öfter hervor.'},{n:'Waldpolizei',t:'Giftige Doppelgänger von Pilzen erkennst du schon im Wald.'}],
  langohr:[{n:'Gutes Gehör',t:'Im Vogel-Quiz fällt eine falsche Antwort weg.'},{n:'Echoortung',t:'Jeder erkannte Vogel bringt 1 Wissen mehr.'}],
@@ -1380,7 +1380,7 @@ const WX={
  satans:['Er ist so selten, dass er auf der Roten Liste steht.','Rubroboletus satanas','„rubro“ heißt rot. Er braucht warme Kalkböden. Bei uns findet man ihn darum vor allem in warmen Gegenden.'],
  trueffel:['In Deutschland sind alle Trüffel besonders geschützt. Man darf sie in der Natur nicht sammeln.','Tuber aestivum','Die Burgunder- oder Sommertrüffel wächst auch bei uns. Ihr Duft lockt Tiere an, die sie ausgraben und so die Sporen verbreiten.'],
  flieg:['Getrocknet oder gekocht bleibt er giftig. Er ist kein harmloser Glückspilz.','Amanita muscaria','„musca“ heißt Fliege. Früher legte man ihn in gezuckerte Milch, um Fliegen anzulocken und zu betäuben. Seine Gifte heißen Ibotensäure und Muscimol.'],
- hallim:['Man kocht ihn vorher ab und gießt das Wasser weg. Erst dann wird er gebraten.','Armillaria mellea','„mellea“ heißt honiggelb. Der Name Hallimasch soll von „Heil im Arsch“ kommen, weil roh oder zu kurz gegart stark abführend wirkt.'],
+ hallim:['Man kocht ihn vorher ab und gießt das Wasser weg. Erst dann wird er gebraten.','Armillaria mellea','„mellea“ heißt honiggelb. Der Name Hallimasch soll von „Heil im Arsch“ kommen, weil er roh oder zu kurz gegart stark abführend wirkt.'],
  schwefk:['Er ist das ganze Jahr zu finden, auch im Winter. Darum ist er so oft der falsche Hallimasch im Korb.','Hypholoma fasciculare','„fasciculare“ heißt büschelig. Er zersetzt totes Holz und hilft so dem Wald, Nährstoffe zurückzugewinnen.'],
  perl:['Man muss ihn gründlich garen. Roh ist er giftig.','Amanita rubescens','„rubescens“ heißt errötend. Er ist eng mit dem Pantherpilz verwandt. Darum ist das Röten das wichtigste Merkmal.'],
  panther:['Seine Gifte wirken wie die des Fliegenpilzes, aber stärker.','Amanita pantherina','Seinen Namen hat er von den weißen Flocken auf dem braunen Hut, die an ein Pantherfell erinnern.'],
@@ -1397,7 +1397,7 @@ const WX={
  heidel:['Wilde Heidelbeeren färben Mund und Zunge blau, Zuchtheidelbeeren sind innen hell.','Vaccinium myrtillus','Der blaue Farbstoff heißt Anthocyan. Früher hat man mit Heidelbeeren Stoffe und Wolle gefärbt.'],
  brom:['Die jungen Blätter ergeben einen milden Tee, der früher als Ersatz für schwarzen Tee diente.','Rubus fruticosus','Fachleute zählen in Europa Hunderte Brombeer-Kleinarten. Brombeeren sind keine echten Beeren, sondern Sammelsteinfrüchte.'],
  hasel:['Die Kätzchen blühen schon im Februar. Sie sind eine wichtige erste Nahrung für Bienen.','Corylus avellana','„avellana“ kommt von der Stadt Avella in Italien. Haselruten sind biegsam und wurden für Zäune und Körbe verwendet.'],
- hage:['Hagebutten enthalten viel Vitamin C. Getrocknet halten sie den ganzen Winter.','Rosa canina','„canina“ heißt Hunds-. Sie heißt Hundsrose. Die Hagebutte ist eine Sammelnussfrucht: Die Kerne darin sind die eigentlichen Früchte.'],
+ hage:['Hagebutten enthalten viel Vitamin C. Getrocknet halten sie den ganzen Winter.','Rosa canina','„canina“ heißt Hunds-. Darum heißt sie Hundsrose. Die Hagebutte ist eine Sammelnussfrucht: Die Kerne darin sind die eigentlichen Früchte.'],
  waldm:['Er duftet erst richtig, wenn er welkt. Darum lässt man ihn vor dem Verwenden anwelken.','Galium odoratum','„odoratum“ heißt duftend. Der Duft kommt vom Stoff Cumarin. In großen Mengen verursacht er Kopfschmerzen, darum nimmt man nur wenig.'],
  himb:['Waldhimbeeren sind kleiner als Gartenhimbeeren, aber oft aromatischer.','Rubus idaeus','„idaeus“ bezieht sich auf den Berg Ida. Die Pflanze treibt jedes Jahr neue Ruten, die erst im zweiten Jahr Früchte tragen.'],
  holu:['Aus den Blüten im Frühsommer macht man Sirup, aus den Beeren im Herbst Saft und Gelee. Beides immer erhitzen.','Sambucus nigra','„nigra“ heißt schwarz. Rohe Beeren, Blätter und Stiele enthalten Stoffe, die Übelkeit machen. Beim Erhitzen werden sie zerstört.'],
@@ -1447,7 +1447,7 @@ const WX={
  hirschk:['Er braucht alte Eichen und totes Holz. Ohne alte Bäume gibt es ihn nicht.','Lucanus cervus','Die Männchen kämpfen mit ihren großen Oberkiefern um die Weibchen. Als fertiger Käfer lebt er nur wenige Wochen.'],
  hase:['Feldhasen leben auf Feldern und Lichtungen, nicht in Bauen. Kaninchen graben Baue.','Lepus europaeus','Hasen fressen einen Teil ihres eigenen Kots noch einmal. So holen sie mehr Nährstoffe aus der Pflanzennahrung.'],
  hirsch:['Das Geweih wächst unter einer behaarten Haut, dem Bast. Später fegt er ihn an Bäumen ab.','Cervus elaphus','Ein Hirschgeweih gehört zu dem Gewebe, das bei Säugetieren am schnellsten wächst.'],
- marder:['Er braucht alte Wälder mit Baumhöhlen.','Martes martes','Er jagt sogar Eichhörnchen in den Baumkronen. Sein Steinmarder-Verwandter lebt eher in Dörfern und beißt manchmal Autokabel an.'],
+ marder:['Er braucht alte Wälder mit Baumhöhlen.','Martes martes','Er jagt sogar Eichhörnchen in den Baumkronen. Sein Verwandter, der Steinmarder, lebt eher in Dörfern und beißt manchmal Autokabel an.'],
  siebens:['Vor dem Winterschlaf frisst er sich ein dickes Fettpolster an.','Glis glis','Die alten Römer mästeten Siebenschläfer in Tontöpfen und aßen sie als Leckerbissen.'],
  blindschl:['Sie ist eine Freundin der Gärtner, weil sie Nacktschnecken frisst.','Anguis fragilis','„fragilis“ heißt zerbrechlich. Bei Gefahr wirft sie ihren Schwanz ab. Er wächst aber nur als kurzer Stummel nach.'],
  kroete:['Im Frühling helfen Menschen an Krötenzäunen, damit die Tiere sicher über die Straße kommen.','Bufo bufo','Erdkröten können viele Jahre alt werden und finden immer wieder zu ihrem Heimatgewässer zurück.'],
@@ -1484,9 +1484,9 @@ const GESCH=[
  {n:'Der Pilz ist nur die Frucht',t:'Der eigentliche Pilz lebt unsichtbar im Boden: ein Geflecht aus feinen Fäden, das Myzel. Was wir sammeln, ist nur seine Frucht, so wie der Apfel am Baum. Ob du den Pilz abschneidest oder vorsichtig herausdrehst, macht dem Geflecht kaum etwas aus. Wichtig ist: Deck die Stelle wieder mit Laub zu, lass kleine und alte Pilze stehen und nimm nie alles mit. Das größte bekannte Pilzgeflecht ist ein Hallimasch in den USA. Es ist mehrere Quadratkilometer groß und Tausende Jahre alt.'},
  {n:'Feuer aus dem Baumpilz',t:'Als die Gletschermumie Ötzi vor über 5000 Jahren über die Alpen ging, trug er Stücke vom Zunderschwamm bei sich, und dazu Birkenporling an einem Lederband. Aus dem weichen Inneren des Zunderschwamms machte man Zunder: kochen, trocknen und weich klopfen. Schlug man mit Feuerstein und Eisenerz Funken darauf, begann er zu glimmen. Daher sagen wir bis heute: „Das brennt wie Zunder.“ Aus dem gleichen Material wurden sogar Mützen und Taschen gemacht.'},
  {n:'Bucheckern in schweren Zeiten',t:'Nach dem Zweiten Weltkrieg waren Fett und Öl knapp. Im Herbst zogen Familien und ganze Schulklassen in den Buchenwald und sammelten Bucheckern. In Ölmühlen wurden sie gepresst, oder man tauschte sie gegen Öl und Margarine. Für einen Liter Öl brauchte man viele Kilo Bucheckern und viele Stunden auf den Knien im Laub. Besonders in einem Mastjahr ging fast das ganze Dorf in den Wald.'},
- {n:'Kaffee aus dem Wald',t:'Echter Bohnenkaffee war lange teuer. Darum röstete man Ersatz: Zichorienwurzeln, Gerste, Malz, Löwenzahnwurzeln und Eicheln. Die Eicheln wurden geschält, tagelang gewässert, bis die bitteren Gerbstoffe heraus waren, dann geröstet und gemahlen. Diesen Ersatzkaffee nannte man oft „Muckefuck“. Koffein enthält er nicht, aber er wärmt und schmeckt kräftig. Ein Sammler verrät: Wer es einmal selbst gemacht hat, schmeckt den Wald darin.'},
+ {n:'Kaffee aus dem Wald',t:'Echter Bohnenkaffee war lange teuer. Darum röstete man Ersatz: Zichorienwurzeln, Gerste, Malz, Löwenzahnwurzeln und Eicheln. Die Eicheln wurden geschält, tagelang gewässert, bis die bitteren Gerbstoffe heraus waren, dann geröstet und gemahlen. Diesen Ersatzkaffee nannte man oft „Muckefuck“. Koffein enthält er nicht, aber er wärmt und schmeckt kräftig. Mein Vater hat immer gesagt: Wer es einmal selbst gemacht hat, schmeckt den Wald darin.'},
  {n:'Farben aus Pilzen und Pflanzen',t:'Bevor es künstliche Farben gab, färbte man Wolle mit dem, was der Wald hergab: Birkenblätter färben gelb, Walnussschalen braun, Heidelbeeren und Holunderbeeren blau bis violett. Auch Pilze färben: Manche Hautköpfe geben ein leuchtendes Rot und Orange, der Kiefern-Braunporling ein warmes Gelb bis Braun. Damit die Farbe hält, kochte man die Wolle vorher mit einer Beize, zum Beispiel mit Alaun.'},
- {n:'Vorräte für den Winter',t:'Früher gab es keinen Kühlschrank. Pilze fädelte man auf Schnüre und trocknete sie über dem Ofen. In Osteuropa legte man Milchlinge in Salz ein. Um 1900 kam das Einkochen in Gläsern in jede Küche: Rudolf Rempel hatte es erfunden, und Johann Weck verkaufte die Gläser so erfolgreich, dass wir bis heute „einwecken“ sagen. Pilze und Gemüse erhitzte man zweimal, weil manche Bakteriensporen das erste Erhitzen überleben. Ein Sammler verrät noch einen Trick: Getrocknete Pilze, fein gemahlen, ergeben ein Würzpulver, das jede Soße kräftiger macht. Besonders gut eignet sich der Knoblauchschwindling.'}
+ {n:'Vorräte für den Winter',t:'Früher gab es keinen Kühlschrank. Pilze fädelte man auf Schnüre und trocknete sie über dem Ofen. In Osteuropa legte man Milchlinge in Salz ein. Um 1900 kam das Einkochen in Gläsern in jede Küche: Rudolf Rempel hatte es erfunden, und Johann Weck verkaufte die Gläser so erfolgreich, dass wir bis heute „einwecken“ sagen. Pilze und Gemüse erhitzte man zweimal, weil manche Bakteriensporen das erste Erhitzen überleben. Und noch ein Trick von mir: Getrocknete Pilze, fein gemahlen, ergeben ein Würzpulver, das jede Soße kräftiger macht. Besonders gut eignet sich der Knoblauchschwindling.'}
 ];
 // ===== Vorratskammer =====
 const TROCK={stein:'In dünne Scheiben schneiden. Getrocknet wird das Aroma noch kräftiger.',maron:'In Scheiben schneiden. Ein guter Trockenpilz.',morchel:'Im Ganzen trocknen. Später trotzdem gut garen.',judas:'Trocknet schnell und quillt im Wasser wieder auf.',birken:'Nur junge, feste Pilze in Scheiben trocknen.',rotkappe:'In Scheiben trocknen. Sie werden dabei dunkel.',parasol:'Nur die Hüte in Streifen trocknen.',toten:'Trocknet leicht und ergibt ein kräftiges Pulver.',butter:'Huthaut abziehen, dann in Scheiben trocknen.',knobl:'Im Ganzen trocknen. Er ist der beste Würzpilz.',samt:'Nur die Hüte trocknen.',semmel:'In Stücke schneiden und trocknen.'};
@@ -1710,14 +1710,14 @@ const vqMake=()=>{const v=vqSt(),c=VQA().filter(p=>vqOpen(p)&&!v.ok[p.id]),pool=
   const p=rnd(pool),o=shuffle([0,1,2]);return{p,o,a:o.indexOf(0)}};
 const vqStamps=()=>{const v=vqSt(),lock=VQA().filter(p=>!vqOpen(p));
   return `<div class="vqst"><span>Deine Stempel: <b>${vqDone()} von ${VQA().length}</b></span>${VQA().map(p=>`<i class="${v.ok[p.id]?'on':''}" title="${nmOf(p.a)} oder ${nmOf(p.b)}">${v.ok[p.id]?S[p.a]:'?'}</i>`).join('')}</div>`
-   +(lock.length?`<small>Noch verschlossen: ${lock.length===1?'1 Paar':lock.length+' Paare'}, zum Beispiel ${lock.slice(0,3).map(p=>`${nmOf(p.a)} / ${nmOf(p.b)}`).join(', ')}. Begegne erst einem der beiden Tiere im Wald.</small>`:'')};
+   +(lock.length?`<small>Noch verschlossen: ${lock.length===1?'1 Paar':lock.length+' Paare'}, zum Beispiel ${lock.slice(0,3).map(p=>`${nmOf(p.a)} / ${nmOf(p.b)}`).join(', ')}. Sobald du eins der beiden Tiere im Wald gesehen hast, zeige ich dir das Paar.</small>`:'')};
 const vqHtml=()=>{const v=vqSt(),l=VQN-v.n,any=VQA().some(vqOpen);
   if(vqQ){const p=vqQ.p,r=vqQ.res;
     return `<div class="wq vq"><b class="wqh">Verwechslungsquiz</b><div class="vqrow"><div class="vqp"><figure>${S[p.a]}<figcaption>${nmOf(p.a)}</figcaption></figure><span class="vqvs">oder</span><figure>${S[p.b]||S['v_'+p.b]}<figcaption>${nmOf(p.b)}</figcaption></figure></div>`
      +`<div class="vqq"><p>${p.q}</p><div class="wqo">${vqQ.o.map((j,i)=>`<button class="go ${r?(i===vqQ.a?'ok':i===vqQ.pick?'bad':'alt'):'alt'}" type="button" data-vq="${i}" ${r?'disabled':''}>${p.o[j]}</button>`).join('')}</div></div></div>`
      +(r?`<p class="wqr">${r}</p>${l>0&&any?'<button class="go" type="button" data-vqnext="1">Nächstes Paar</button>':'<p>Das war es für dieses Waldstück. Im nächsten Waldstück zeige ich dir neue Paare.</p>'}`:'')+vqStamps()+'</div>'}
-  return `<div class="wq vq"><b class="wqh">Verwechslungsquiz bei deiner Oma</b><p>Manche Tiere sehen sich zum Verwechseln ähnlich. Ich zeige dir zwei Bilder, und du wählst das Merkmal, an dem man sie unterscheidet. Richtig: <b>+3 Wissen</b> und ein Stempel. ${vqAll()?'Du hast alle Stempel! Üben kannst du trotzdem weiter.':`Mit allen ${VQA().length} Stempeln wirst du <b>Kenner der Verwechslungen</b>.`}</p>`
-   +(!any?'<p>Begegne erst ein paar Tieren im Wald, dann kann ich dir Paare zeigen.</p>':l>0?`<button class="go" type="button" data-vqnext="1">Bilder vergleichen (${l} ${l===1?'Paar':'Paare'} in diesem Waldstück)</button>`:'<p>Für dieses Waldstück hast du alle Paare verglichen. Im nächsten Waldstück gibt es neue.</p>')+vqStamps()+'</div>'};
+  return `<div class="wq vq"><b class="wqh">Verwechslungsquiz bei deiner Oma</b><p>Manche Tiere sehen sich zum Verwechseln ähnlich. Ich zeige dir zwei Bilder, und du wählst das Merkmal, an dem man sie unterscheidet. Richtig: <b>+3 Wissen</b> und ein Stempel. ${vqAll()?'Du hast alle Stempel! Üben kannst du trotzdem weiter.':`Hast du alle ${VQA().length} Stempel, bekommst du das Abzeichen <b>„Kenner der Verwechslungen“</b>.`}</p>`
+   +(!any?'<p>Schau dich erst im Wald nach ein paar Tieren um, dann zeige ich dir Paare.</p>':l>0?`<button class="go" type="button" data-vqnext="1">Bilder vergleichen (${l} ${l===1?'Paar':'Paare'} in diesem Waldstück)</button>`:'<p>Für dieses Waldstück hast du alle Paare verglichen. Im nächsten Waldstück gibt es neue.</p>')+vqStamps()+'</div>'};
 $('hutC').addEventListener('click',e=>{
   const n=e.target.closest('[data-vqnext]');if(n){const v=vqSt();if(v.n>=VQN){vqQ=null;renderHut();return}vqQ=vqMake();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});return}
   const b=e.target.closest('[data-vq]');if(!b||!vqQ||vqQ.res)return;const v=vqSt(),i=+b.dataset.vq,ok=i===vqQ.a,p=vqQ.p,first=ok&&!v.ok[p.id];
@@ -1725,7 +1725,7 @@ $('hutC').addEventListener('click',e=>{
   if(ok){st.know+=3;v.ok[p.id]=1;tune([880,1100,1320]);if(first&&vqAll()){st.score+=VQP;fin=true}}else beep(260,.25,'square',200);
   vqQ.res=(ok?`<b>Richtig! +3 Wissen${first?', neuer Stempel':''}.</b> `:'<b>Leider nicht.</b> Dieses Paar zeige ich dir bald noch einmal. ')+p.x;
   save();hud();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});
-  if(fin)cele(S.lady,'Kenner der Verwechslungen',`Alle ${VQA().length} Stempel gesammelt`,`Du unterscheidest jetzt auch Tiere, die sich zum Verwechseln ähnlich sehen. Im Wald-Quiz bringt jede richtige Antwort ab jetzt <b>+3 Wissen</b>. Dein Ruf wächst: <b>+${VQP} Punkte</b>.`)});
+  if(fin)cele(S.lady,'Kenner der Verwechslungen',`Alle ${VQA().length} Stempel gesammelt`,`Du unterscheidest jetzt auch Tiere, die sich zum Verwechseln ähnlich sehen. Im Wald-Quiz bringt jede richtige Antwort ab jetzt <b>+3 Wissen</b>. <b>+${VQP} Punkte</b>.`)});
 // Insekten auf der Karte und der morsche Ast
 const mkKT=pl=>{const se=sea();if(se===1)return[];const ks=shuffle(Object.keys(KT).filter(k=>(KT[k].g==='i'||!AST)&&(KT[k].s||[0,2,3]).includes(se)&&poiK().has(k))).slice(0,2),out=[];
   for(const k of ks){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&pl.some(o=>dist(o,q)<.11));out.push({k,x:q.x,y:q.y,done:0})}return out};
@@ -1844,8 +1844,8 @@ const answer=k=>{const q=qz,bird=q.t==='bird',ok=k===q.k;
   if(bird){const b=st.map.birds[q.i];b.done=1;const v=BV[q.k];
     if(ok){const pts=q.seen?1:3,neu=!st.birds[q.k];st.birds[q.k]=(st.birds[q.k]||0)+1;st.score+=pts;st.know+=1+(fl('langohr')>=2?1:0);tune([880,1100,1320]);
       const nf=Object.keys(st.birds).filter(x=>st.birds[x]>0).length;
-      q.res=`Richtig, das ist ein <b>${v.n}</b>! ${v.f} +${pts} Punkte, +1 Wissen.${neu?' <b>Neu im Vogelbuch!</b>':''}${neu&&nf===FERN?' <b>Du kennst jetzt '+FERN+' Vögel und bekommst ein Fernglas!</b> Auf der Karte siehst du jetzt Pfoten, wo sich Tiere verstecken.':''}`}
-    else{beep(260,.25,'square',200);q.res=`Leider nicht. Das war ein <b>${v.n}</b>. ${v.f}`}}
+      q.res=`Richtig: <b>${v.n}</b>! ${v.f} +${pts} Punkte, +1 Wissen.${neu?' <b>Neu im Vogelbuch!</b>':''}${neu&&nf===FERN?' <b>Du kennst jetzt '+FERN+' Vögel und bekommst ein Fernglas!</b> Auf der Karte siehst du jetzt Pfoten, wo sich Tiere verstecken.':''}`}
+    else{beep(260,.25,'square',200);q.res=`Leider nicht. Das war: <b>${v.n}</b>. ${v.f}`}}
   else{const v=BAUM[q.k];
     if(ok){const neu=!st.trees[q.k];st.trees[q.k]=(st.trees[q.k]||0)+1;st.score+=1;st.know+=1;tune([660,880,1100]);
       const pz=Object.keys(TP).filter(m=>TP[m].includes(q.k)).map(m=>SP[m].n);
@@ -1886,7 +1886,7 @@ Sehr spannend sind zwei kleine Behälter aus Birkenrinde. In einem davon lagen A
 
 Und dann ist da noch die Gürteltasche. Sie ist voller kleiner Dinge, wie eine Hosentasche von heute. Darin liegen ein Bohrer und ein Kratzer aus Feuerstein, ein spitzer Knochen und ein Klumpen aus einem dunklen, faserigen Stoff. Die Forscher schauen ihn sich unter dem Mikroskop an. Es ist Zunder, gemacht aus dem Zunderschwamm.
 
-Ja, genau der Zunderschwamm, den du im Spiel an alten Buchen findest. Ötzi trug einen Pilz bei sich, um Feuer zu machen. An dem Zunder fanden Forscher außerdem winzige Spuren von Schwefelkies. Wenn man Feuerstein auf Schwefelkies schlägt, springen heiße Funken. Fallen sie auf guten Zunder, beginnt er zu glimmen.
+Ja, genau der Zunderschwamm, den du bei uns im Wald an alten Buchen findest. Ötzi trug einen Pilz bei sich, um Feuer zu machen. An dem Zunder fanden Forscher außerdem winzige Spuren von Schwefelkies. Wenn man Feuerstein auf Schwefelkies schlägt, springen heiße Funken. Fallen sie auf guten Zunder, beginnt er zu glimmen.
 
 Doch das ist noch nicht alles. An einem Lederriemen hängen zwei weitere Stücke von einem Pilz. Sie sind nicht in der Tasche versteckt. Ötzi hatte sie aufgefädelt wie Perlen an einer Kette. Dieser Pilz ist kein Zunderschwamm. Er wächst nur an Birken. Es ist der Birkenporling.
 
@@ -1903,7 +1903,7 @@ Ganz sicher weiß das niemand. Andere Forscher denken an ganz andere Zwecke, etw
 
 Denk einmal darüber nach: Dieser Mann hatte keine Bücher und keine Schule. Und doch wusste er Dinge, die viele Menschen heute vergessen haben. Dieses Wissen hat er von seinen Eltern und Großeltern gelernt. Und die hatten es von ihren Eltern. Über Hunderte Generationen wurde es weitergegeben, von Mund zu Mund.
 
-Wenn du im Spiel einen Zunderschwamm an einer Buche findest, dann denk an Ötzi. Vor 5300 Jahren hat ein Mensch genau so vor so einem Baum gestanden. Und er hat gewusst: Dieser Pilz kann mein Leben retten.
+Wenn du mal einen Zunderschwamm an einer Buche findest, dann denk an Ötzi. Vor 5300 Jahren hat ein Mensch genau so vor so einem Baum gestanden. Und er hat gewusst: Dieser Pilz kann mein Leben retten.
 
 Doch Ötzis Leben konnte er nicht retten. Was ist dort oben am Berg passiert? Erst zehn Jahre nach dem Fund kam die Wahrheit ans Licht.`},
 {t:'Das Rätsel um seinen Tod',a:'Ein Röntgenbild zeigt eine Pfeilspitze in Ötzis Schulter',x:`Zehn Jahre lang glaubten viele Forscher, Ötzi sei in einem Schneesturm erfroren. Vielleicht war er erschöpft, legte sich hin und schlief ein. Eine traurige, aber ruhige Geschichte.
@@ -2094,7 +2094,7 @@ Onkel Tomas hört genau zu. Dann sagt er leise: Dreißig Jahre habe ich gesammel
 
 Zum Schluss erzählt die Beraterin noch etwas, das Lena überrascht. Der Knollenblätterpilz ist kein böser Pilz, sagt sie. Er lebt in Freundschaft mit Eichen und Buchen. Er hilft ihnen mit seinen feinen Pilzfäden, Wasser und Nährstoffe aus dem Boden zu holen. Und die Bäume geben ihm Zucker. Im Wald ist er ein wichtiger Partner. Er ist nur nichts für unsere Pfanne.
 
-Lena sammelt heute immer noch Pilze. Steinpilze, Maronen, Pfifferlinge. Und jeden Pilz, den sie nicht kennt, lässt sie stehen. Oder sie bringt ihn zur Beratung. So wie du es in diesem Spiel tust.`}],
+Lena sammelt heute immer noch Pilze. Steinpilze, Maronen, Pfifferlinge. Und jeden Pilz, den sie nicht kennt, lässt sie stehen. Oder sie bringt ihn zur Pilzberatung, so wie du deine Funde zu mir bringst.`}],
 q:[{q:'Wann bekommt man bei einer Knollenblätterpilz-Vergiftung meist die ersten Beschwerden?',o:['Nach wenigen Minuten','Erst nach vielen Stunden','Nie'],a:1},
 {q:'Welche Farbe haben die Lamellen des Knollenblätterpilzes?',o:['Weiß','Rosa','Schokoladenbraun'],a:0},
 {q:'Was hilft, den Pilz sicher zu bestimmen?',o:['Den Pilz knapp über dem Boden abschneiden','Den ganzen Pilz mit Knolle aufheben','Einen Silberlöffel hineinlegen'],a:1}]}
@@ -2120,7 +2120,7 @@ const renderErz=()=>{spkStop();const g=ERZ[er.gi],c=g.kap[er.ci],e=erzSt(),A=erz
   let nav;
   if(er.quiz)nav=er.pick==null?'':er.qi<g.q.length-1?`<button class="go" type="button" data-en="qnext">Nächste Frage</button>`:`<button class="go" type="button" data-en="qend">Fertig</button>`;
   else nav=`${er.ci>0?`<button class="go alt" type="button" data-en="prev">Zurück</button>`:''}${canNext?`<button class="go" type="button" data-en="next">Weiterlesen</button>`:''}${last&&qd==null?`<button class="go" type="button" data-en="quiz">Zum Rätsel</button>`:''}`;
-  $('erzC').innerHTML=`<div class="erzHd"><h2>${g.n}</h2><div class="erzDots">${g.kap.map((_,i)=>`<i class="${i<=er.ci?'on':''}"></i>`).join('')}</div></div><div class="erzBody">${img}${body}</div><div class="erzBar"><button class="go alt" type="button" data-en="close">Schließen</button>${spkBtn('#erzC .erzBody',1)}${!last&&!er.quiz&&!canNext?'<span class="erzHint">Wie geht es weiter? Das nächste Kapitel erzählt dir deine Oma bei deinem nächsten Besuch.</span>':''}<div style="display:flex;gap:10px;flex-wrap:wrap">${nav}</div></div>`;
+  $('erzC').innerHTML=`<div class="erzHd"><h2>${g.n}</h2><div class="erzDots">${g.kap.map((_,i)=>`<i class="${i<=er.ci?'on':''}"></i>`).join('')}</div></div><div class="erzBody">${img}${body}</div><div class="erzBar"><button class="go alt" type="button" data-en="close">Schließen</button>${spkBtn('#erzC .erzBody',1)}${!last&&!er.quiz&&!canNext?'<span class="erzHint">Wie geht es weiter? Das nächste Kapitel erzählt dir deine Oma im nächsten Waldstück.</span>':''}<div style="display:flex;gap:10px;flex-wrap:wrap">${nav}</div></div>`;
   $('erzC').querySelector('.erzBody').scrollTop=0};
 const openErz=(gi,ci)=>{er={gi,ci,quiz:false};renderErz();$('erzP').style.display='grid';tune([392,523,659])};
 const closeErz=()=>{$('erzP').style.display='none';er=null;if($('hutP').style.display==='grid')renderHut();else if($('book').style.display&&$('book').style.display!=='none'&&tab==='G')renderBook()};
@@ -2142,7 +2142,7 @@ const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune
   if(fl('hirsch')>=2)st.score+=3;
   let gard='';if(own('garten')){const g=growingH(sea()).filter(k=>!SP[k].prot);if(g.length){const k=rnd(g);st.vorrat[k]=(st.vorrat[k]||0)+1;gard=` Im Kräutergarten ist <b>${SP[k].n}</b> gewachsen.`}}
   const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');
-  const gift=st.gift?` Das Eichhörnchen bringt dir einen <b>${SP[st.gift].n}</b> für den Korb.`:'';hud();
+  const gift=st.gift?` Das Eichhörnchen bringt dir etwas für den Korb: <b>${SP[st.gift].n}</b>.`:'';hud();
   say(gard+(before!==se?`Es ist jetzt <b>${MON[mon()]}</b>, der <b>${SE[se].n}</b> beginnt. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
 $('hutC').addEventListener('click',e=>{
   if(e.target.id==='hutClose'){$('hutP').style.display='none';drawMap();return}
@@ -2151,7 +2151,7 @@ $('hutC').addEventListener('click',e=>{
   if(wbClick(e))return;
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
-  const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Finde erst ein paar Arten im Wald, dann kann ich dich abfragen.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
+  const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Bring mir erst ein paar Funde aus dem Wald, dann frage ich dich.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
   const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=wqW();tune([880,1100,1320])}else beep(260,.25,'square',200);
     wqQ.res=(ok?`<b>Richtig! +${wqW()} Wissen.</b> `:'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
   const ck=e.target.closest('[data-cook]');if(ck){openCook(ck.dataset.cook);return}
@@ -2159,7 +2159,7 @@ $('hutC').addEventListener('click',e=>{
     if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;pr=priceOf(k,1);D.sort((a,b)=>a-b).pop()}else{if(!(st.vorrat[k]>0))return;pr=priceOf(k,0);st.vorrat[k]--}
     st.taler=(st.taler||0)+pr;save();tune([880,1100]);renderHut(`Verkauft: <b>${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
   const by=e.target.closest('[data-buy]');if(by){const k=by.dataset.buy;
-    if(k==='spende'){if((st.taler||0)<SPENDE.c)return;st.taler-=SPENDE.c;st.score+=SPENDE.p;save();hud();tune([660,880,1100]);renderHut(`Danke für deine Spende! Dein Ruf wächst: <b>+${SPENDE.p} Punkte</b>.`);return}
+    if(k==='spende'){if((st.taler||0)<SPENDE.c)return;st.taler-=SPENDE.c;st.score+=SPENDE.p;save();hud();tune([660,880,1100]);renderHut(`Danke für deine Spende! Der Wald dankt es dir: <b>+${SPENDE.p} Punkte</b>.`);return}
     const x=SHOP[k];if(own(k)||(st.taler||0)<x.c)return;st.taler-=x.c;st.own=st.own||{};st.own[k]=1;save();hud();tune([660,880,1100,1320]);renderHut(`Gekauft: <b>${x.n}</b>. ${x.t}`);cele(S.lady,x.n,'Neue Ausrüstung',x.t);return}
   const cl=e.target.closest('[data-clearn]');if(cl){const i=+cl.dataset.clearn,g=CSTAGES[i];if((st.cstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.cstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.topf,g.n,`Kochkunst ${i+1} von ${CSTAGES.length} gelernt`,g.t);return}
@@ -2167,7 +2167,7 @@ $('hutC').addEventListener('click',e=>{
   const gl=e.target.closest('[data-glearn]');if(gl){const i=+gl.dataset.glearn,g=GSTAGES[i];if((st.gstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.gstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}`);cele(S.forelle,g.n,`Gewässerkunde ${i+1} von ${GSTAGES.length} gelernt`,g.t);return}
   const lu=e.target.closest('[data-lure]');if(lu){const a=lu.dataset.lure,f=LURE[a];if((st.vorrat[f]||0)<1)return;st.vorrat[f]--;st.lure=[...(st.lure||[]),a];save();tune([660,880]);
-    renderHut(`Du legst ${SP[f].n} aus. Im nächsten Waldstück wartet bestimmt ein <b>${SURP[a].n}</b> auf dich!`);return}
+    renderHut(`Du legst etwas aus: ${SP[f].n}. Im nächsten Waldstück kommt bestimmt jemand vorbei: <b>${SURP[a].n}</b>!`);return}
   const hl=e.target.closest('[data-hlearn]');if(hl){const i=+hl.dataset.hlearn,g=HSTAGES[i];if((st.hstage||0)!==i||st.know<g.c)return;st.know-=g.c;st.hstage=i+1;save();hud();tune([660,880,1100,1320]);
     renderHut(`Wunderbar, du kannst jetzt <b>${g.n}</b>! ${g.t}${i<2||i===5?' Das gilt ab dem nächsten Waldstück.':''}`);cele(S.waldm,g.n,`Kräuterwissen ${i+1} von ${HSTAGES.length} gelernt`,g.t+(i<2||i===5?' Das gilt ab dem nächsten Waldstück.':''));return}
   const b=e.target.closest('[data-learn]');if(!b)return;const i=+b.dataset.learn,g=STAGES[i];
@@ -2178,7 +2178,7 @@ $('hutC').addEventListener('click',e=>{
 
 // ---------- Vorratskammer ----------
 const vkHtml=()=>{const cs=9,ks=pilzKeys().filter(k=>!SP[k].pr),tr=st.vorrat.trpilz||0,w=st.weck;
-  let h=`<h3>Vorratskammer: Haltbar machen</h3><p class="hint">So hat man früher Pilze für den Winter aufbewahrt. Haltbares bringt am Markt mehr und lässt sich auch im Winter kochen.</p>`;
+  let h=`<h3>Vorratskammer: Haltbar machen</h3><p class="hint">So hat man früher Pilze für den Winter aufbewahrt. Haltbares bringt am Markt mehr Taler.</p>`;
   const dryN=ks.filter(k=>TROCK[k]).reduce((a,k)=>a+st.vorrat[k],0);
   h+=`<div class="stage"><div><b>Pilze trocknen</b><span>Im Backofen bei 40 bis 50 Grad, die Tür einen Spalt offen, bis die Scheiben rascheln. Nicht jeder Pilz eignet sich.</span></div>${dryN>1?`<button class="go" type="button" data-vk="trall">Alle trocknen (${dryN})</button>`:''}</div>`;
   h+=ks.length?ks.map(k=>TROCK[k]?`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat · ${TROCK[k]}</span></div><span class="btns"><button class="go alt" type="button" data-vk="tr:${k}:1">1 trocknen</button>${st.vorrat[k]>1?`<button class="go alt" type="button" data-vk="tr:${k}:${st.vorrat[k]}">Alle ${st.vorrat[k]}</button>`:''}</span></div>`:`<div class="stage locked"><div><b>${SP[k].n}</b><span>${NOTROCK[k]||'Diesen Pilz isst man besser frisch.'}</span></div></div>`).join(''):'<p class="hint">Bring essbare Pilze aus dem Wald mit, dann kannst du sie hier trocknen.</p>';
@@ -2186,7 +2186,7 @@ const vkHtml=()=>{const cs=9,ks=pilzKeys().filter(k=>!SP[k].pr),tr=st.vorrat.trp
   const weckTxt='Pilze werden zweimal erhitzt, an zwei Tagen: Manche Bakterien bilden Sporen, die das erste Erhitzen überleben. Bis zum nächsten Tag keimen sie aus und werden beim zweiten Erhitzen abgetötet.';
   if(cs<2)h+=`<div class="stage locked"><div><b>Pilze einwecken</b><span>Ab Kochkunst II. ${weckTxt}</span></div></div>`;
   else if(!w)h+=`<div class="stage"><div><b>Pilze einwecken</b><span>${weckTxt} Braucht 2 essbare Pilze.</span></div><button class="go alt" type="button" data-vk="weck1" ${pilzN()<2?'disabled':''}>1. Erhitzen</button></div>`;
-  else if(st.lvl<=w.lvl)h+=`<div class="stage"><div><b>Das Glas steht und kühlt ab</b><span>Im nächsten Waldstück (am nächsten Tag) erhitzt du es ein zweites Mal. Erst dann ist es sicher haltbar.</span></div></div>`;
+  else if(st.lvl<=w.lvl)h+=`<div class="stage"><div><b>Das Glas steht und kühlt ab</b><span>Morgen, also im nächsten Waldstück, erhitzt du es ein zweites Mal. Erst dann ist es sicher haltbar.</span></div></div>`;
   else h+=`<div class="stage"><div><b>Ein Tag ist vergangen</b><span>Jetzt das Glas ein zweites Mal erhitzen.</span></div><button class="go" type="button" data-vk="weck2">2. Erhitzen</button></div>`;
   return h};
 const vkFirst=(id,msg)=>{st.vk=st.vk||{};if(st.vk[id])return'';st.vk[id]=1;st.know+=2;return ` <b>Das erste Mal: +2 Wissen.</b> ${msg}`};
@@ -2214,7 +2214,7 @@ const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="tru
 const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
   const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&(st.gstage||0)>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
 const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
-  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken und unter dem morschen Ast.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
   else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${MON[mon()]}</b> (${SE[sea()].n}).${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
@@ -2239,7 +2239,7 @@ const anQuiz=g=>{const k=an.k,ok=g===k,neu=!(st.fische||{})[k];st.fische=st.fisc
 const anDecide=take=>{const k=an.k,x=FISCH[k],se=sea(),nm=SP[k].n,akk=x.a==='der'?'den':x.a;
   const why=x.prot?(k==='aal'?'Der Aal ist stark gefährdet.':`${x.a[0].toUpperCase()+x.a.slice(1)} ${nm} ist geschützt.`):(x.sch||[]).includes(se)?`Im ${SE[se].n} ist für ${akk} ${nm} Schonzeit.`:x.mm&&an.cm<x.mm?`Mit ${an.cm} cm ist der Fisch kleiner als das Mindestmaß von ${x.mm} cm.`:'';
   let m;
-  if(take&&!why){st.vorrat[k]=(st.vorrat[k]||0)+1;st.score+=SP[k].p;tune([660,880,1100]);m=`Du nimmst ${akk} ${nm} mit: +${SP[k].p} Punkte. Dein Fang liegt jetzt im Vorrat für die Küche oder den Markt.`}
+  if(take&&!why){st.vorrat[k]=(st.vorrat[k]||0)+1;st.score+=SP[k].p;tune([660,880,1100]);m=`Du nimmst ${akk} ${nm} mit: +${SP[k].p} Punkte. Dein Fang liegt jetzt im Vorrat. Du kannst ihn am Markt verkaufen.`}
   else if(take){beep(220,.3,'square',150);m=`<b>Halt!</b> ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück ins Wasser.`}
   else if(why){st.score+=2;st.know+=1;st.fair=(st.fair||0)+1;tune([660,880,1100]);m=`Richtig so! ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück. +2 Punkte, +1 Wissen.`}
   else m=`Du lässt den Fisch wieder schwimmen. Das ist erlaubt, aber diesen hättest du mitnehmen dürfen (${regel(k)}).`;
@@ -2253,11 +2253,11 @@ $('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
 const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
-  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Titel erzählt dir deine Oma ein Stück Waldwissen von früher. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> kurzen Geschichten. Dazu kommen die langen Erzählungen der Beraterin.`;
+  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Ruf-Titel erzählt dir deine Oma ein Stück Waldwissen von früher. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> kurzen Geschichten. Dazu kommen die langen Erzählungen deiner Oma.`;
     $('bookGrid').innerHTML=erzBookHtml()+GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir deine Oma ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
   if(tab==='I'){const ks=Object.keys(KT).filter(poiOk),K=st.kt||{},f=ks.filter(k=>K[k]).length;
-    $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist. Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.`;
-    $('bookGrid').innerHTML=[['i','Insekten und Spinnen'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k],k)+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt unter morschem Holz'}</i></div>`}).join('')).join('');return}
+    $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist.${AST?' Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.':''}`;
+    $('bookGrid').innerHTML=[['i','Insekten und Spinnen'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k],k)+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt am Waldboden'}</i></div>`}).join('')).join('');return}
   if(tab==='W'){const ks=Object.keys(FISCH).filter(poiOk),F=st.fische||{},f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
     $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+zgB(k,'info')+wList(WIS[k],k)+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
@@ -2274,7 +2274,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     Object.keys(SK).forEach(k=>{const f=fl(k);for(let j=0;j<f;j++)L.push({img:S[k],n:SK[k][j].n,t:SK[k][j].t,from:`Von ${SURP[k].n} · ${j?'beste Freunde':'Freunde'} <span class="stars">${star(j+1)}</span>`})});
     if(Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length>=FERN)L.push({img:S.eule,n:'Fernglas',t:'Auf der Karte siehst du Pfoten, wo sich Tiere verstecken.',from:`Für ${FERN} erkannte Vögel`});
     Object.entries(SHOP).forEach(([k,x])=>{if(own(k))L.push({img:S.lady,n:x.n,t:x.t,from:'Gekauft am Markt'})});
-    L.unshift({img:wbSt().lv?MSV(BADGE[wbSt().lv-1]):S.me,n:'Handwerksweg: '+wbTitel(),t:'Dein Titel in der Naturkunde. Jedes bestandene Stufen-Quiz bei deiner Oma bringt dich eine Stufe weiter.',from:`${wbSt().lv} von 7 Stufen bestanden`});
+    L.unshift({img:wbSt().lv?MSV(BADGE[wbSt().lv-1]):S.me,n:'Naturkunde: '+wbTitel(),t:'Dein Titel in der Naturkunde. Jedes bestandene Stufen-Quiz bei deiner Oma bringt dich eine Stufe weiter.',from:`${wbSt().lv} von 7 Stufen bestanden`});
     if(grIst())L.unshift({img:MSV('gruender'),n:'Gründungsmitglied',t:'Du warst schon vor der Bescherung am 24. Dezember 2026 dabei. Danke, dass du den Wissenshof von Anfang an begleitest!',from:'Abzeichen für die ersten Spieler'});
     L.unshift({img:S.me,n:'Titel: '+TITLES[tIdx()].n,t:`Am Markt sind deine Waren ${Math.round((TITLES[tIdx()].m-1)*100)} % mehr wert.`,from:`Dein Ruf: ${st.score} Punkte`});
     if(tpaDone())L.push({img:S.tagpfauenauge,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Verwandlung des Tagpfauenauges ${st.tpa.n}-mal beobachtet`});
@@ -2283,7 +2283,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
     const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-((st.fp||{})[k]||0);return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`${SURP[k].n}: noch ${need} Freundschaftspunkte`,soon:1}});
     if(!tpaDone())soon.push({img:S.tpa_raupe,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Beobachte an den Brennnesseln die Verwandlung vom Ei zum Falter: ${tpaSt().ph} von 5 Schritten`,soon:1});
-    if(!blick())soon.push({img:S.lady,n:'Scharfer Blick',t:'Hüte schauen öfter hervor, und du erkennst giftige Doppelgänger schon im Wald.',from:'Schlag in der Naturkunde Stufe 2 auf',soon:1});
+    if(!blick())soon.push({img:S.lady,n:'Scharfer Blick',t:'Hüte schauen öfter hervor, und du erkennst giftige Doppelgänger schon im Wald.',from:'Öffne in der Naturkunde Stufe 2',soon:1});
     if(!(st.vq&&vqAll()))soon.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Verwechslungsquiz bei deiner Oma: ${st.vq?vqDone():0} von ${VQA().length} Stempeln`,soon:1});
     if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
     $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei deiner Oma dazu und freunde dich mit den Tieren im Wald an.';
@@ -2294,7 +2294,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
   if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>(tab==='K'?SP[k].h:!SP[k].h&&!SP[k].fi&&!SP[k].pr)&&poiOk(k)),f=ks.filter(k=>st.species[k]).length;
     $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt deine Oma ein, wenn sie deinen Korb prüft.`;
     $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
-      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+zgB(k,'info')+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${!ok&&v.need?` · ab Stufe ${v.need}`:''}${!ok&&v.hneed?` · ab Kräuterkunde ${v.hneed}`:''}${ok?wList(WIS[k],k)+wxHtml(k):''}</i></div>`}).join('')}
+      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+zgB(k,'info')+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${ok?wList(WIS[k],k)+wxHtml(k):''}</i></div>`}).join('')}
   else{const ks=Object.keys(SURP).filter(k=>poiOk(k)||k==='gold'||k==='kiste'&&st.book[k]),f=ks.filter(k=>st.book[k]).length;
     $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. ${NACHT_ON?'Manche Tiere triffst du nur bei der Nachtwanderung. ':''}Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
     $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
@@ -2328,7 +2328,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-23r7';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-23r8';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -2679,7 +2679,7 @@ VQ.push(
   x:'Wenn ein Käfer aus der Puppe schlüpft, ist er fertig und <b>wächst nicht mehr</b>. Gewachsen ist er vorher als Larve, beim Hirschkäfer ganze fünf bis acht Jahre lang im morschen Holz.'},
  {id:'molch',a:'bergmolch',b:'salamander',q:'Woran unterscheidest du Bergmolch und Feuersalamander?',
   o:['Der Bergmolch hat einen leuchtend orangen Bauch. Der Feuersalamander ist schwarz mit gelben Flecken.','Der Feuersalamander ist blau.','Der Bergmolch hat gelbe Flecken auf dem Rücken.'],
-  x:'Schwarz-gelb: <b>Feuersalamander</b>. Er bringt fertige Larven im Bach zur Welt. Orange Bauch: <b>Bergmolch</b>. Er legt Eier und klebt jedes einzeln in ein Blatt.'},
+  x:'Schwarz-gelb: <b>Feuersalamander</b>. Er bringt fertige Larven im Bach zur Welt. Oranger Bauch: <b>Bergmolch</b>. Er legt Eier und klebt jedes einzeln in ein Blatt.'},
  {id:'graber',a:'maulwurf',b:'waldspitzmaus',q:'Maulwurf und Spitzmaus fressen beide Insekten und Würmer. Woran erkennst du den Maulwurf?',
   o:['Der Maulwurf hat große Schaufelhände zum Graben und lebt fast nur unter der Erde.','Der Maulwurf hat einen langen buschigen Schwanz.','Der Maulwurf klettert auf Bäume.'],
   x:'Die breiten <b>Grabhände</b> verraten den Maulwurf. Die <b>Waldspitzmaus</b> ist winzig und flitzt durch das Laub. Beide sind keine Mäuse, sondern mit dem Igel verwandt.'});
@@ -3456,14 +3456,14 @@ const tlRecHtml=()=>{if(tl.rec)return `<button class="go bad" type="button" data
   return `<button class="go alt" type="button" data-tl="rec">🎙️ Aufnahme starten</button>`};
 const teilOpen=()=>{const d=tlDraft();spkStop();
   $('teilC').innerHTML=`<h2>✍️ Dein Wissen teilen</h2>
-<p>Viel altes Wissen geht verloren, weil es niemand aufschreibt. Hast du etwas von deinen Eltern oder Großeltern gelernt? Kennst du dich mit Bienen, Holz, Pilzen, Kräutern, Vorräten oder einem alten Handwerk aus? Erzähl es uns! Gutes Wissen bauen wir in ein neues Update ein. Deine Oma oder dein Opa erzählen es dann im Spiel weiter.</p>
+<p>Viel altes Wissen geht verloren, weil es niemand aufschreibt. Hast du etwas von deinen Eltern oder Großeltern gelernt? Kennst du dich mit Bienen, Holz, Pilzen, Kräutern, Vorräten oder einem alten Handwerk aus? Erzähl es uns! Gutes Wissen kommt mit einer der nächsten Versionen ins Spiel. Deine Oma oder dein Opa erzählen es dann im Spiel weiter.</p>
 <label class="tl">Thema<select id="tlT">${TEIL_TH.map(t=>`<option${d.T===t?' selected':''}>${t}</option>`).join('')}</select></label>
 <label class="tl">Was weißt du oder was hast du erlebt?<textarea id="tlX" rows="5" placeholder="Tipp: Mit dem Mikrofon auf der Handy-Tastatur kannst du auch einfach sprechen, das Handy schreibt mit.">${tlEsc(d.X)}</textarea></label>
 <div class="tl"><b>Oder erzähl es als Sprachaufnahme</b><div id="tlRec" class="tlRec">${tlRecHtml()}</div></div>
 <label class="tl">Von wem hast du das gelernt?<input id="tlV" value="${tlEsc(d.V)}" placeholder="zum Beispiel: von meinem Vater, um 1965"></label>
 <label class="tl">Gegend<input id="tlG" value="${tlEsc(d.G)}" placeholder="zum Beispiel: Erzgebirge"></label>
 <label class="tl">Dein Name (freiwillig)<input id="tlN" value="${tlEsc(d.N)}" placeholder="zum Beispiel: Heinz, Imker"></label>
-<label class="tlChk"><input type="checkbox" id="tlOk"> <span><b>Ja, das ist nötig:</b> Mein Wissen darf geprüft, in eigenen Worten bearbeitet und <b>dauerhaft</b> und kostenlos im Spiel und in Büchern zum Spiel verwendet werden.</span></label>
+<label class="tlChk"><input type="checkbox" id="tlOk"> <span><b>Pflicht:</b> Mein Wissen darf geprüft, in eigenen Worten bearbeitet und <b>dauerhaft</b> und kostenlos im Spiel und in Büchern zum Spiel verwendet werden.</span></label>
 <label class="tlChk"><input type="checkbox" id="tlNm"${d.Nm?' checked':''}> <span><b>Freiwillig:</b> Mein Name darf dabei genannt werden.</span></label>
 <label class="tlChk"><input type="checkbox" id="tlOr"${d.Or?' checked':''}> <span><b>Freiwillig:</b> Meine Sprachaufnahme darf im Original im Spiel abgespielt werden.</span></label>
 <p class="hint">Jede Einsendung bekommt eine Nummer. Mit ihr kannst du deinen Namen und deine Original-Aufnahme jederzeit wieder entfernen lassen. Das Wissen selbst bleibt im Spiel. <b>Bist du unter 16?</b> Dann frag bitte vorher deine Eltern. <button class="lnk" type="button" data-recht="ds">Mehr dazu im Datenschutz</button></p>
@@ -3522,7 +3522,7 @@ const zgOpen=(k,s)=>{spkStop&&spkStop();const f=zgInfo(k,s);zgCur=f;
 <label class="tl">Was stimmt nicht, oder was fehlt?<textarea id="zgX" rows="4" placeholder="Tipp: Mit dem Mikrofon auf der Handy-Tastatur kannst du auch einfach sprechen."></textarea></label>
 <label class="tl">Woher weißt du das? (freiwillig)<input id="zgW" placeholder="zum Beispiel: Buch, Website, eigene Erfahrung als Imker"></label>
 <label class="tl">Dein Name (freiwillig)<input id="zgN" placeholder="zum Beispiel: Heinz"></label>
-<label class="tlChk"><input type="checkbox" id="zgOk"> <span><b>Ja, das ist nötig:</b> Mein Hinweis darf geprüft, in eigenen Worten bearbeitet und <b>dauerhaft</b> und kostenlos im Spiel und in Büchern zum Spiel verwendet werden.</span></label>
+<label class="tlChk"><input type="checkbox" id="zgOk"> <span><b>Pflicht:</b> Mein Hinweis darf geprüft, in eigenen Worten bearbeitet und <b>dauerhaft</b> und kostenlos im Spiel und in Büchern zum Spiel verwendet werden.</span></label>
 <p class="hint">Beim Senden öffnet sich dein E-Mail-Programm. Die Stelle im Spiel wird automatisch mitgeschickt. Absender ist deine eigene E-Mail-Adresse. <button class="lnk" type="button" data-recht="ds">Mehr dazu im Datenschutz</button></p>
 <p id="zgMsg" class="wqr" hidden></p>
 <div class="acts"><button class="go alt" type="button" data-zgx="close">Schließen</button><button class="go" type="button" data-zgx="send">Senden</button></div>`;
@@ -3563,7 +3563,7 @@ const zgIntro=()=>{try{if(localStorage.getItem(ZGI))return;localStorage.setItem(
   $('zgC').innerHTML=`<h2>Neu: Die Zange</h2><div class="zgIntro"><div class="zgBig"><img src="img/motive/zange.webp" alt="" style="width:100%;height:auto"></div><div>
 <p><b>Mach das Spiel mit uns besser!</b> Alles Wissen im Spiel ist sorgfältig nachgeprüft. Trotzdem kann sich ein Fehler einschleichen, oder du weißt etwas, das noch fehlt.</p>
 <p>Dafür gibt es die <b>Zange</b>. Du findest sie <b>neben jedem Wissen</b> im Fundbuch und bei „Wusstest du?“, und <b>unten links auf jedem Bildschirm</b>.</p>
-<p>Tipp darauf, schreib deinen Hinweis und schick ihn ab. Wir sehen dann gleich, welche Stelle du meinst. Jeder Hinweis wird geprüft, und gute Verbesserungen kommen ins nächste Update.</p></div></div>
+<p>Tipp darauf, schreib deinen Hinweis und schick ihn ab. Wir sehen dann gleich, welche Stelle du meinst. Jeder Hinweis wird geprüft, und gute Verbesserungen kommen mit einer der nächsten Versionen ins Spiel.</p></div></div>
 <div class="acts"><button class="go" type="button" data-zgx="close">Verstanden</button></div>`;
   $('zgP').style.display='grid';$('zgC').scrollTop=0};
 const zgSend=async()=>{const f=zgCur,x=$('zgX').value.trim(),w=$('zgW').value.trim(),n=$('zgN').value.trim();
