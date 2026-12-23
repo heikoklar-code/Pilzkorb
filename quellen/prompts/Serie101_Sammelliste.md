@@ -1,4 +1,4 @@
-# Serie 101: Ersatzbilder (Sammelliste, noch KEIN Prompt)
+# Serie 101: Ersatzbilder (Prompt ist fertig und beim Nutzer)
 
 Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Motiven wird daraus
 `Serie101_Prompt.txt` und geht an den Nutzer (ZIP-Name: Serie101_Pilzkorb.zip).
@@ -16,4 +16,18 @@ Jedes aussortierte Bild kommt hier hinein, damit nichts verloren geht. Bei 12 Mo
 | 9 | adlerfarn.png | 74 | im Stielschnitt ist ein gemalter Wappenadler | Adlerfarn: großer, mehrfach gefiederter Wedel; am schräg geschnittenen Stiel nur natürliche dunkelbraune Leitbündel als unregelmäßige Flecken, die grob an einen Doppeladler erinnern, KEINE Vogelfigur, kein Wappen |
 | 10 | teuerling.png | 71 | Streifen außen statt innen | Gestreifter Teuerling: kleine Becher, AUSSEN braun und zottig behaart ohne Streifen, INNEN glänzend grau mit feinen Längsrillen, darin kleine linsenförmige „Eier“ |
 
-Stand: 10 von 12.
+| 11 | eibe_tanne_vgl.png | 89 | weiße Streifen der Tanne nicht zu sehen | beide Zweige von der Unterseite |
+| 12 | holu_zwerg_vgl.png | 89 | Blüten und reife Beeren gleichzeitig | Spätsommer, keine Blüten |
+
+Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
+
+## Nächste Ersatzserie (Nummer wird bei 12 festgelegt)
+
+| Nr. | Datei | Aus Serie | Was falsch war | So muss es aussehen |
+|---|---|---|---|---|
+| 1 | vkirsch_bluete.png | 83 | zeigt die Traubenkirsche (lange Blütentrauben) | Vogelkirsche: Baum in Blüte, weiße fünfzählige Blüten an langen Stielen in kleinen Büscheln, KEINE langen Trauben |
+| 2 | dachs_spur.png | 80 | echte Krallen stecken im Abdruck | Trittsiegel vom Dachs, flach im Schlamm: fünf Zehen nebeneinander, davor nur eingedrückte Krallenpunkte, breiter Ballen, KEINE körperlichen Krallen |
+| 3 | hase_spur.png | 80 | Vorderläufe nebeneinander, keine Zehen | Hasenspur im Schnee: vorn zwei große Hinterlauf-Abdrücke nebeneinander, dahinter zwei kleine Vorderlauf-Abdrücke HINTEREINANDER |
+| 4 | pestwurz.png | 88 | Blüten und große Blätter gleichzeitig | Pestwurz im Sommer: nur die riesigen rundlichen Blätter am Bachufer, KEINE Blüten |
+
+Stand: 4 von 12.
