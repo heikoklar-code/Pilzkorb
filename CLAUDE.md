@@ -10,6 +10,10 @@
 4. Anleitung und Kochbuch mit anpassen.
 5. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
 
+## Paket für wissenshof.de (23.12.2026)
+- Nur bauen und schicken, wenn der Nutzer darum bittet, nicht nach jeder Änderung.
+- Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND` (STAND = letzter Commit mit dieser VER, damit nichts fehlt).
+
 ## Bilder von ChatGPT
 - Immer schon den Prompt für die NÄCHSTE Bildserie mitliefern, bevor der Nutzer das Ergebnis der letzten Serie schickt.
 - Jeder Prompt endet mit „Nenne die ZIP-Datei genau: SerieNN_Pilzkorb.zip“ (die ersten 8 Buchstaben müssen die Serie eindeutig zeigen).
