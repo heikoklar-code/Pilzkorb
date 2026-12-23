@@ -36,7 +36,7 @@ Das Wissensbuch kostet bisher **nichts**.
 ## 3. Vorschlag
 
 **a) Stufen im Wissensbuch kosten Wissen.** Wer alle 7 Etappen bestanden hat, darf die nächste
-Stufe aufschlagen und bezahlt dafür:
+Stufe öffnen und bezahlt dafür:
 
 | Stufe | 1 | 2 | 3 | 4 | 5 | 6 | 7 | Summe |
 |---|---|---|---|---|---|---|---|---|

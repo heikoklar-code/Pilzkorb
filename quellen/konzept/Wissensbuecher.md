@@ -10,7 +10,7 @@
 
 
 Festgelegt vom Nutzer: Aus dem Wissensbuch werden **mehrere Wissensbücher**. Jedes hat denselben Aufbau
-(Arten oder Themen mit 7 Stufen × 3 Wissen, Stufen-Quiz bei Oma in Etappen, Stufe mit Wissen aufschlagen).
+(Arten oder Themen mit 7 Stufen × 3 Wissen, Stufen-Quiz bei Oma in Etappen, Stufe mit Wissen öffnen).
 
 | Nr. | Wissensbuch | Inhalt | Wer erklärt | Stand |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Festgelegt vom Nutzer: Aus dem Wissensbuch werden **mehrere Wissensbücher**. Je
 | Kochkunst (4 Stufen) | Kochbuch |
 
 **Vorschlag:** Die Fertigkeiten werden nicht mehr einzeln gekauft. Jede Stufe eines Buches schaltet
-die passenden Fertigkeiten mit frei. So gibt es nur noch **einen** Weg: lernen, Quiz bestehen, Stufe mit Wissen aufschlagen.
+die passenden Fertigkeiten mit frei. So gibt es nur noch **einen** Weg: lernen, Quiz bestehen, Stufe mit Wissen öffnen.
 
 Verteilung in der Naturkunde (20 Fertigkeiten auf 7 Stufen):
 
