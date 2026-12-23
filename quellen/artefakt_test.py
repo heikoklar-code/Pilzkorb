@@ -11,6 +11,13 @@ for n in serien:
         if not os.path.exists(f'img/motive/{name}.webp'): continue
         daten = open(f'img/motive/{name}.webp', 'rb').read()
         inl[name] = 'data:image/webp;base64,' + base64.b64encode(daten).decode()
+sys.path.insert(0, 'quellen/buecher')
+from inhalt import BUECHER
+for _, stufen in BUECHER.values():
+    for _, rezepte in stufen:
+        for x in rezepte:
+            daten = open(f"img/motive/{x['img']}.webp", 'rb').read()
+            inl[x['img']] = 'data:image/webp;base64,' + base64.b64encode(daten).decode()
 s = open('index.html', encoding='utf-8').read()
 def pfad(ausdruck):
     return "${INL[%s]||'img/motive/'+%s+'.webp'}" % (ausdruck, ausdruck)
