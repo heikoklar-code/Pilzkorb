@@ -41,9 +41,9 @@ Quellen: Umweltbundesamt „Marienkäfer“ (Überwinterung in Gruppen in Laub, 
 Quellen: NABU „Asiatischer Marienkäfer (Harmonia axyridis): Viele Punkte und ein Harlekin“ (Halsschild mit M oder W, variable Färbung, meist 19 Punkte); NABU „Marienkäferlarven“ (Aussehen, zwei orange Flecken beim Siebenpunkt); AGES Österreich „Asiatischer Marienkäfer“; Umweltbundesamt „Marienkäfer“ (Vierundzwanzigpunkt).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Asiatische Marienkäfer wurde **zur Schädlingsbekämpfung** nach Europa gebracht. Heute lebt er fast überall in Deutschland und **verdrängt heimische Arten** wie den Zweipunkt-Marienkäfer.
+1. Der Asiatische Marienkäfer wurde **zur Schädlingsbekämpfung** nach Europa gebracht. Heute lebt er fast überall in Deutschland und steht im Verdacht, **heimische Arten zu verdrängen**, zum Beispiel den Zweipunkt-Marienkäfer. ⚠ Wie stark, ist unter Fachleuten noch nicht geklärt.
    - Frage: Warum ist der Asiatische Marienkäfer ein Problem?
-   - ✔ Er verdrängt heimische Marienkäfer. · ✘ Er sticht Menschen. · ✘ Er frisst Bäume kahl.
+   - ✔ Er kann heimische Marienkäfer verdrängen. · ✘ Er sticht Menschen. · ✘ Er frisst Bäume kahl.
 2. **Ameisen** schützen Blattläuse, weil sie deren süßen **Honigtau** lieben. Sie vertreiben darum oft Marienkäfer. Mit seiner bitteren gelben Flüssigkeit wehrt sich der Käfer gegen die Ameisen.
    - Frage: Warum greifen Ameisen Marienkäfer an?
    - ✔ Sie schützen ihre Blattläuse, die Honigtau liefern. · ✘ Sie wollen den Käfer essen. · ✘ Sie verwechseln ihn mit einer Blüte.
@@ -51,7 +51,7 @@ Quellen: NABU „Asiatischer Marienkäfer (Harmonia axyridis): Viele Punkte und 
    - Frage: Warum lohnt es sich, bei Blattläusen ein paar Tage zu warten?
    - ✔ Marienkäfer und ihre Larven kommen oft kurz danach. · ✘ Blattläuse verschwinden immer von selbst über Nacht. · ✘ Weil Gift erst nach einer Woche wirkt.
 
-Quellen: NABU „Der asiatische Harlekin-Marienkäfer hat Europa erobert“; Sächsisches Landesamt, Publikation „Marienkäfer“ (Zweipunkt wird selten); Umweltbundesamt „Marienkäfer“ (Abwehrflüssigkeit gegen Ameisen); NABU „Waldameise“ und Spektrum „Süße Heimarbeit“ (Ameisen und Honigtau); Julius Kühn-Institut „Nützlinge im Garten“.
+Quellen: NABU „Der asiatische Harlekin-Marienkäfer hat Europa erobert“; Sächsisches Landesamt, Publikation „Marienkäfer“ (Zweipunkt wird selten); Umweltbundesamt „Marienkäfer“ (Abwehrflüssigkeit gegen Ameisen); NABU „Waldameise“ und Spektrum „Süße Heimarbeit“ (Ameisen und Honigtau); Julius Kühn-Institut „Nützlinge im Garten“.; Max-Planck-Gesellschaft „Asiatische Marienkäfer nutzen Bio-Waffen gegen ihre europäischen Verwandten“; NABU (Freilanduntersuchungen bis 2012 ohne klaren Beweis für Verdrängung)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Gegen Blattläuse zuerst **ohne Gift**: mit einem **kräftigen Wasserstrahl** abspritzen oder mit der Hand abstreifen. Viele Spritzmittel töten auch Marienkäfer und ihre Larven.

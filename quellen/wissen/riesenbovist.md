@@ -1,0 +1,95 @@
+# Riesenbovist (Calvatia gigantea)
+Kategorie: Pilze · Bild im Spiel: `bovist`
+
+## Stufe 1 · Neuling · Erkennen und Sicherheit
+1. Der Riesenbovist ist eine **große, weiße Kugel ohne Stiel**, meist **10 bis 50 cm** breit, mit glatter, lederartiger Haut. Er ist der größte Speisepilz bei uns.
+   - Frage: Wie sieht ein junger Riesenbovist aus?
+   - ✔ eine große, weiße Kugel ohne Stiel mit glatter Haut · ✘ ein brauner Hut mit Röhren und dickem Stiel · ✘ eine kleine gelbe Trompete mit Leisten
+2. Essbar ist er nur, solange er **innen reinweiß und gleichmäßig fest** ist. Wird das Innere **gelblich, olivgrün oder braun**, ist er zu alt und bleibt stehen.
+   - Frage: Wann ist ein Riesenbovist essbar?
+   - ✔ nur solange er innen reinweiß und fest ist · ✘ wenn er innen olivbraun und pulverig ist · ✘ immer, egal wie er innen aussieht
+3. **Jeden Bovist der Länge nach durchschneiden**, bevor er in den Korb kommt. Nur so sieht man, ob er innen gleichmäßig weiß ist und keine versteckte Pilzform enthält.
+   - Frage: Was tust du mit jedem runden, weißen Pilz, bevor er in den Korb kommt?
+   - ✔ der Länge nach durchschneiden und das Innere prüfen · ✘ schütteln, ob er rasselt · ✘ einfach mitnehmen, runde Pilze sind immer Boviste
+
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Riesenbovist“ (10 bis 50 cm, glatte, lederartige Haut, kein Stiel, im Anschnitt weiße Exemplare essbar); Wikipedia „Riesenbovist“ (größter Speisepilz, Fruchtmasse wird olivbraun und pulverig); DGfM „Positivliste der Speisepilze“ (Stand 01.05.2026).
+
+## Stufe 2 · Lehrling · Wo und wann
+1. Er wächst von **Juni bis Oktober** auf **Wiesen und Weiden**, in **Parks**, an **Waldrändern** und besonders gern auf **alten Streuobstwiesen**.
+   - Frage: Wo findet man Riesenboviste?
+   - ✔ auf Wiesen, Weiden, Streuobstwiesen und an Waldrändern · ✘ tief im dunklen Fichtenwald auf Nadeln · ✘ an Baumstämmen hoch über dem Boden
+2. Oft wachsen mehrere im **Kreis**, einem sogenannten **Hexenring**. Das Pilzgeflecht im Boden wächst jedes Jahr ein Stück nach außen. Darum lohnt es sich, gute Wiesen zu merken.
+   - Frage: Warum findet man Riesenboviste oft in einem Kreis?
+   - ✔ weil das Pilzgeflecht im Boden ringförmig nach außen wächst · ✘ weil Kinder sie dort im Kreis gepflanzt haben · ✘ weil Hexen sie dort hingestellt haben
+3. Wiesen und Weiden gehören fast immer **jemandem**. Man betritt sie nur auf Wegen oder mit Erlaubnis, besonders wenn das **Gras hoch steht** oder **Tiere darauf weiden**.
+   - Frage: Ein Riesenbovist steht mitten in einer hohen, ungemähten Wiese. Was gilt?
+   - ✔ nicht einfach durch das hohe Gras laufen, sondern den Besitzer fragen · ✘ Wiesen darf man immer überall betreten. · ✘ Man darf das Gras dafür abmähen.
+
+Quellen: Wikipedia „Riesenbovist“ (Juni bis Oktober, Wiesen, Weiden, lichte Wälder, alte Streuobstwiesen, Hexenringe über 10 m); Stadt Wien, Marktamt (Wiesen, Parks, Waldränder); Bundesnaturschutzgesetz § 59 Abs. 1 und § 60 (Betreten der freien Landschaft auf Wegen und ungenutzten Grundflächen, Rücksicht auf Eigentümer). ⚠ Was beim Betreten von Wiesen genau erlaubt ist, regeln die Bundesländer etwas verschieden. Während der Wachstumszeit gilt fast überall: nicht durch hohes Gras laufen.
+
+## Stufe 3 · Geselle · Sicher unterscheiden
+1. Junge **Knollenblätterpilze** stecken noch in einer weißen Hülle wie ein **Ei** und sehen dann aus wie ein kleiner Bovist. Schneidet man sie auf, sieht man innen schon **Hut, Lamellen und Stiel**. Ein Bovist ist innen **gleichmäßig weiß, ohne jede Form**.
+   - Frage: Du schneidest einen kleinen, weißen „Bovist“ auf und siehst innen die Form eines Pilzes. Was ist das?
+   - ✔ vielleicht ein junger Knollenblätterpilz, nicht essen · ✘ ein besonders reifer Riesenbovist · ✘ ein Bovist mit Wurm, den man herausschneidet
+2. Der giftige **Kartoffelbovist** sieht aus wie eine **Kartoffel**: gelb- bis rotbraun, **warzig oder rissig gefeldert**, mit dicker, harter Schale. Innen ist er **schon jung dunkel**, grau bis schwarzviolett. Er macht heftige Magen-Darm-Beschwerden, oft schon nach einer halben Stunde.
+   - Frage: Woran erkennst du den giftigen Kartoffelbovist beim Aufschneiden?
+   - ✔ Er ist innen schon jung dunkel, grau bis schwarzviolett. · ✘ Er ist innen reinweiß wie Mozzarella. · ✘ Er ist innen hohl und voller Wasser.
+3. Das **Hexenei der Stinkmorchel** ist ebenfalls rund und weiß. Es ist etwa so groß wie ein Hühnerei und hat unten einen Faden zum Boden. Innen hat es eine **glibberige Gallertschicht**, in der schon der Stiel steckt. Auch das ist kein Bovist.
+   - Frage: Ein runder, weißer Pilz hat innen eine glibberige Schicht. Was gilt?
+   - ✔ Es ist kein Bovist, sondern zum Beispiel ein Stinkmorchel-Ei. · ✘ Das ist ein besonders frischer Riesenbovist. · ✘ Die Schicht ist Wasser vom Regen.
+
+Quellen: Wikipedia „Riesenbovist“ (Verwechslung mit jungen Wulstlingen: im Schnitt Lamellen und Stiel erkennbar); `knollenblaetterpilz.md`, Stufe 3; Stadt Wien, Marktamt „Pilzberatung: Kartoffelbovist“ (gelb- bis rotbräunlich, warzig, wie eine Kartoffelknolle, heftige Magen-Darm-Vergiftungen); Wikipedia „Kartoffelboviste“ (Innenmasse bereits unreif dunkel, Beschwerden schon nach 30 bis 45 Minuten); DGfM „Liste der Giftpilze“ (alle Kartoffelboviste verdächtig); DGfM „Positivliste“ (Gemeine Stinkmorchel als Hexenei); Wikipedia „Gemeine Stinkmorchel“ (Hexenei 5 bis 6 cm, Myzelstrang, Gallertschicht, Stiel wächst heraus).
+
+## Stufe 4 · Wandergeselle · Zusammenhänge
+1. Ein reifer Riesenbovist enthält **Billionen von Sporen**. Alte, braune Boviste lässt man darum **stehen**: Sie zerfallen zu Sporenstaub und sorgen dafür, dass auch später wieder Boviste wachsen.
+   - Frage: Was machst du mit einem alten, innen braunen Riesenbovist?
+   - ✔ stehen lassen, er verbreitet seine Sporen · ✘ zertreten, damit kein Staub entsteht · ✘ mitnehmen und trocken essen
+2. Reife Boviste **riechen unangenehm nach Harn**. Riecht ein Riesenbovist schon so, ist er zu alt für die Küche, auch wenn er von außen noch hell aussieht.
+   - Frage: Ein Riesenbovist ist außen hell, riecht aber nach Harn. Was bedeutet das?
+   - ✔ Er ist schon zu alt zum Essen. · ✘ Er ist besonders würzig. · ✘ Er ist gerade richtig reif.
+3. Ein einzelner Riesenbovist kann **mehrere Kilo** wiegen. Einer reicht oft für eine ganze Familie. Hier passt der Sammel-Grundsatz gut: **Nur so viel nehmen, wie man braucht und gleich verarbeiten kann.**
+   - Frage: In einem Hexenring stehen zehn Riesenboviste. Wie viele nimmst du mit?
+   - ✔ nur so viele, wie ich gleich verarbeiten kann, oft reicht einer · ✘ alle, damit niemand anderes sie bekommt · ✘ so viele, wie ins Auto passen
+
+Quellen: Wikipedia „Riesenbovist“ (über sieben Billionen Sporen, reifere Pilze riechen unangenehm harnartig, Hexenring mit 27 Fruchtkörpern zu je 1,5 bis 5 kg); Stadt Wien, Marktamt (reifere Pilze riechen urinartig); NABU „Tipps fürs Sammeln“.
+
+## Stufe 5 · Meister · Nutzen und Verarbeiten
+1. Man schneidet ihn in **Scheiben** und brät sie, zum Beispiel paniert **wie ein Schnitzel**. Er hat wenig Eigengeschmack und nimmt Würze gut an.
+   - Frage: Wie bereitet man einen jungen Riesenbovist gern zu?
+   - ✔ in Scheiben geschnitten und gebraten, zum Beispiel paniert · ✘ im Ganzen roh wie einen Apfel · ✘ als Tee aus dem Sporenpulver
+2. **Roh isst man ihn nicht.** Wie alle Wildpilze wird er gut durchgegart.
+   - Frage: Darf man Riesenbovist roh essen?
+   - ✔ Nein, er wird gut durchgegart. · ✘ Ja, roh ist er am gesündesten. · ✘ Ja, wenn man ihn vorher wäscht.
+3. Pilzeiweiß verdirbt schnell. Der Riesenbovist kommt darum **am selben Tag** in die Pfanne. Liegt er herum, reift er weiter und wird innen gelblich.
+   - Frage: Wann verarbeitest du einen gesammelten Riesenbovist?
+   - ✔ am selben Tag · ✘ nach einer Woche in der warmen Küche · ✘ erst wenn er innen gelb ist
+
+Quellen: Wikipedia „Riesenbovist“ (in Scheiben wie Wiener Schnitzel, geringer Eigengeschmack, roh für Säugetiere giftig); Stadt Wien, Marktamt (wenig Eigengeschmack); BfR und Bundeszentrum für Ernährung „Wildpilze“ (Wildpilze schnell verarbeiten und gut durchgaren). ⚠ Wie giftig rohe Riesenboviste für Menschen sind, ist kaum untersucht. Sicher ist: gegart essen.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Früher stellten **Imker** schwelende Riesenboviste neben den Bienenstock, damit die **Bienen ruhig bleiben**. Auch als **Zunder** zum Feuermachen wurde er genutzt.
+   - Frage: Wofür nutzten Imker früher schwelende Riesenboviste?
+   - ✔ um die Bienen bei der Arbeit am Stock ruhig zu halten · ✘ um Honig süßer zu machen · ✘ um Bienen anzulocken
+2. Eine alte Annahme sagt: **„Alle runden, weißen Pilze auf der Wiese sind Boviste.“** Das ist ein **gefährlicher Irrtum**. Auch junge Knollenblätterpilze und Stinkmorchel-Eier sind rund und weiß. Nur der Schnitt zeigt es sicher.
+   - Frage: Sind alle runden, weißen Pilze auf der Wiese Boviste?
+   - ✔ Nein, nur der Schnitt durch die Mitte zeigt es sicher. · ✘ Ja, auf Wiesen wachsen nur Boviste. · ✘ Ja, wenn sie größer als ein Ei sind.
+3. Unerfahrene halten den giftigen **Kartoffelbovist** manchmal für eine **Trüffel**. Kartoffelboviste wurden früher sogar zum **Fälschen von Trüffeln** verwendet. Eine echte Trüffel ist innen **marmoriert**, der Kartoffelbovist gleichmäßig dunkel.
+   - Frage: Ein angeblicher „Trüffel“ ist innen gleichmäßig dunkel, ohne Marmor-Adern. Was kann das sein?
+   - ✔ ein giftiger Kartoffelbovist · ✘ eine besonders reife Trüffel · ✘ ein junger Riesenbovist
+
+Quellen: Wikipedia „Riesenbovist“ (schwelende Exemplare in der Imkerei, Zunder); Wikipedia „Kartoffelboviste“ (zur Fälschung von Echten Trüffeln eingesetzt); Stadt Wien, Marktamt „Pilzberatung: Kartoffelbovist“ (oft für Trüffel gehalten, im Schnitt nicht marmoriert, sondern gleichmäßige Masse); `knollenblaetterpilz.md`.
+
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Der Riesenbovist steht **nicht** in der Bundesartenschutzverordnung. Trotzdem gilt: nur **geringe Mengen für den eigenen Bedarf**, und in **Naturschutzgebieten** wird oft gar nicht gesammelt. ⚠ Die Regeln vor Ort können strenger sein.
+   - Frage: Was gilt für das Sammeln von Riesenbovisten?
+   - ✔ geringe Mengen für den eigenen Bedarf, Regeln im Schutzgebiet beachten · ✘ beliebig viele, auch für den Verkauf auf dem Markt · ✘ Er ist streng verboten.
+2. **Alte Streuobstwiesen** und wenig gedüngte Weiden sind wertvolle Lebensräume, auch für den Riesenbovist. Wer sie schont und nicht zertrampelt, sorgt dafür, dass dort weiter Boviste wachsen.
+   - Frage: Wie hilfst du, dass auf einer Streuobstwiese weiter Riesenboviste wachsen?
+   - ✔ die Wiese schonen und alte Boviste stehen lassen · ✘ alle Boviste ernten, auch die alten · ✘ die Wiese umgraben
+3. Gib die wichtigste Regel weiter: **„Jeden Bovist durchschneiden. Innen weiß und ohne Form: gut. Sonst: stehen lassen.“** Unsichere Funde zeigt man einem **Pilzsachverständigen**.
+   - Frage: Welche Regel gibst du beim Bovistsammeln weiter?
+   - ✔ jeden durchschneiden, nur innen gleichmäßig weiß ist gut · ✘ je größer, desto giftiger · ✘ runde Pilze sind immer sicher
+
+Quellen: Bundesartenschutzverordnung Anlage 1 (Riesenbovist nicht aufgeführt); DGfM „Positivliste der Speisepilze“ (Riesenbovist ohne Schutz- oder Rote-Liste-Zeichen); Bundesnaturschutzgesetz § 39 Abs. 3 (geringe Mengen für den persönlichen Bedarf); Wikipedia „Riesenbovist“ (Streuobstwiesen); DGfM (Liste der Pilzsachverständigen).
+
+(Alle Stufen geprüft am 23.12.2026.)
