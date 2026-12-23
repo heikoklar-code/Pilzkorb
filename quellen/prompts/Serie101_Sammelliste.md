@@ -32,5 +32,6 @@ Die 12 oben stehen in `Serie101_Prompt.txt` (nicht mehr ändern).
 
 | 5 | abendpfauenauge.png | 95 | zeigt das Nachtpfauenauge (Augenflecken auf allen vier Flügeln) | Abendpfauenauge: lange, rindenfarbene Vorderflügel OHNE Augen, blaue Augenflecken NUR auf den rötlichen Hinterflügeln |
 | 6 | zapfen_wetter.png | 98 | rechts liegt kein Kiefernzapfen | zweimal derselbe Waldkiefern-Zapfen: einer offen, einer geschlossen |
+| 7 | lashing_kreuz.png | 131 | vom Sicherheitsfilter abgelehnt (vermutlich das Wort „lashing“) | Zwei Holzstäbe, über Kreuz gelegt und mit Naturseil fest zusammengebunden, die Seilwicklungen deutlich sichtbar |
 
-Stand: 6 von 12.
+Stand: 7 von 12.
