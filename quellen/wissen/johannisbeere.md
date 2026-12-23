@@ -43,7 +43,7 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Wikipedia „Schwarze Hecken
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Ein Pilz, der **Säulenrost**, wechselt zwischen der Schwarzen Johannisbeere und **fünfnadeligen Kiefern** wie der **Weymouthskiefer**. Er schadet beiden. Darum pflanzt man Johannisbeeren **nicht direkt neben** solche Kiefern.
    - Frage: Neben welchen Bäumen pflanzt man Schwarze Johannisbeeren besser nicht?
-   - ✔ neben fünfnadeligen Kiefern wie der Weymouthskiefer · ✘ neben Apfelbäumen · ✘ neben Haselsträuchern
+   - ✔ neben fünfnadeligen Kiefern wie der Weymouthskiefer · ✘ neben alten Apfelbäumen und Birnbäumen im Obstgarten · ✘ neben Haselsträuchern und Holunder am Gartenzaun
 2. Sieht man im Winter **dick angeschwollene, runde Knospen**, wohnen darin oft Tausende **Gallmilben**. Sie übertragen auch eine Viruskrankheit. Diese **Rundknospen bricht man bis April aus** und entsorgt sie im Hausmüll, nicht auf dem Kompost.
    - Frage: Was tust du mit dicken, runden Knospen an deiner Johannisbeere im Winter?
    - ✔ ausbrechen und im Hausmüll entsorgen · ✘ stehen lassen, das sind besonders große Blüten · ✘ auf den Kompost werfen

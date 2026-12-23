@@ -29,8 +29,8 @@ Quellen: waldwissen.net „Management der invasiven Robinie“ (Heimat Südosten
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Goldregen** hat ebenfalls hängende Blütentrauben und Hülsen. Seine Blüten sind aber **leuchtend gelb**, und er ist **giftig**, auch die Blüten. Die Robinie blüht **weiß**. Darum: **nur weiße** Blüten von einem **sicher bestimmten** Baum, nie gelbe.
-   - Frage: Ein Baum hat hängende, gelbe Blütentrauben. Was ist das sicher NICHT?
-   - ✔ eine Robinie, deren Blüten man nutzen könnte · ✘ ein Goldregen · ✘ ein giftiger Baum
+   - Frage: Ein Baum hat hängende, gelbe Blütentrauben. Was ist er sicher nicht?
+   - ✔ eine Robinie, deren Blüten man nutzen könnte · ✘ ein Goldregen mit giftigen Blüten · ✘ ein Baum, den man stehen lassen sollte
 2. Die Robinie wird oft **„Akazie“** genannt. Echte **Akazien** wachsen aber in **warmen Ländern** wie Afrika und Australien, nicht bei uns im Wald. Der **„Akazienhonig“** aus unseren Läden stammt fast immer von der **Robinie**.
    - Frage: Von welchem Baum stammt unser „Akazienhonig“?
    - ✔ von der Robinie · ✘ von echten Akazien aus unserem Wald · ✘ vom Goldregen

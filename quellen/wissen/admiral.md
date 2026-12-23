@@ -33,7 +33,7 @@ Quellen: NABU „Wanderfalter beobachten und melden“ (im Herbst bis in den Nov
    - ✔ der Distelfalter · ✘ der Admiral · ✘ der Zitronenfalter
 2. Auch das **Tagpfauenauge** lebt an der Brennnessel. Seine **schwarzen Raupen** fressen **in Gruppen** in einem Gespinst. Die Admiral-Raupe lebt **allein** in ihrer Blatttüte. Siehe Tagpfauenauge.
    - Frage: Wie unterscheidest du die Raupen von Admiral und Tagpfauenauge?
-   - ✔ Admiral allein in einer Blatttüte, Tagpfauenauge in Gruppen im Gespinst · ✘ Admiral-Raupen sind immer blau · ✘ Es gibt keinen Unterschied
+   - ✔ Admiral allein in einer Blatttüte, Tagpfauenauge in Gruppen im Gespinst · ✘ Admiral in Gruppen im Gespinst, Tagpfauenauge allein in einer Tüte · ✘ Beide fressen in großen Gruppen in einem gemeinsamen Gespinst.
 3. Zugewanderte Admirale sehen nach dem langen Flug oft **abgeflogen** aus, mit blassen, ausgefransten Flügeln. Frisch hier geschlüpfte Falter sind **makellos und leuchtend**. Das ist wichtig, wenn man Beobachtungen meldet.
    - Frage: Woran erkennst du einen frisch bei uns geschlüpften Admiral?
    - ✔ an makellosen, leuchtenden Flügeln · ✘ an blassen, ausgefransten Flügeln · ✘ an einem grünen Kopf
@@ -75,7 +75,7 @@ Quellen: NABU „Der Admiral im Porträt“ (Brennnesseln und Disteln pflanzen; 
    - ✔ weil die Raupen des Admirals nur davon leben · ✘ weil Brennnesseln Mücken vertreiben · ✘ weil sie im Winter blühen
 3. Findest du im Winter einen **Falter in der warmen Wohnung**, bringst du ihn an einen **kühlen, frostfreien Ort** wie Garage, Schuppen oder Keller. In der Wärme wacht er zu früh auf und **verhungert**, weil draußen nichts blüht.
    - Frage: Wohin bringst du einen Schmetterling, der im Winter im warmen Zimmer flattert?
-   - ✔ an einen kühlen, frostfreien Ort wie Schuppen oder Garage · ✘ auf die warme Heizung · ✘ in den Kühlschrank
+   - ✔ an einen kühlen, frostfreien Ort wie Schuppen oder Garage · ✘ nah an die warme Heizung, damit er sich schnell erholt · ✘ in den Kühlschrank oder ins Gefrierfach bis zum Frühling
    
 Quellen: NABU „Der Admiral im Porträt“ (Überwinterung heute häufig, eigene mitteleuropäische Population); idw, Informationsdienst Wissenschaft (seit etwa 10 bis 20 Jahren Überwinterung in Mitteleuropa); Naturschutzbund Österreich „Wo Tagfalter den Winter verbringen“ (mildere Bedingungen); Zobodat, thema vorarlberg 2024 (Verhaltensänderungen nicht vorschnell allein dem Klima zuschreiben); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; web.de „Schmetterlinge in der Wohnung“ (Aufwachen über etwa 12 °C); quellen/wissen/tagpfauenauge.md.
 

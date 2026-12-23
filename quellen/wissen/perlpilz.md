@@ -17,7 +17,7 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Perlpil
 ## Stufe 2 · Lehrling · Wo und wann
 1. Der Perlpilz ist **häufig**. Er wächst in **Laub- und Nadelwäldern**, aber auch in **Parks und Gärten**.
    - Frage: Wo wächst der Perlpilz?
-   - ✔ in Laub- und Nadelwäldern, auch in Parks und Gärten · ✘ nur auf Kuhweiden · ✘ nur auf totem Holz
+   - ✔ in Laub- und Nadelwäldern, auch in Parks und Gärten · ✘ nur auf sonnigen Kuhweiden und feuchten Wiesen · ✘ nur auf totem Holz und alten Baumstümpfen
 2. Er erscheint von **Juni bis Oktober**, also schon früh im Sommer. Genau in dieser Zeit wächst auch der Pantherpilz.
    - Frage: Wann findet man Perlpilze?
    - ✔ von Juni bis Oktober · ✘ nur im Dezember · ✘ nur im März
@@ -75,7 +75,7 @@ Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart essbar, Huthaut und Mansc
    - ✔ Nein, auch tödliche Wulstlinge haben einen Ring. · ✘ Ja, Giftpilze haben nie einen Ring. · ✘ Ja, wenn der Ring weiß ist.
 3. Weil Perlpilze so **häufig** sind, halten viele sie für einen leichten Pilz für Anfänger. Das ist ein **Irrtum**. Fachleute raten: Perlpilze erst sammeln, wenn man sie **mit einem Pilzsachverständigen** vom Pantherpilz unterscheiden gelernt hat.
    - Frage: Wann darfst du Perlpilze selbst sammeln?
-   - ✔ erst wenn ich sie mit einem Fachmann vom Pantherpilz unterscheiden gelernt habe · ✘ sofort, sie sind ja häufig · ✘ wenn eine App sie erkennt
+   - ✔ erst wenn ich sie mit einem Fachmann vom Pantherpilz unterscheiden gelernt habe · ✘ sofort, denn er ist häufig und darum leicht zu erkennen · ✘ sobald eine Pilz-App auf dem Handy ihn auf einem Foto erkennt
 
 Quellen: BfR „Risiko Pilze“ (Rötender Wulstling, rosa bis weinrot färbendes Fleisch; Ring auch bei Pantherpilz, Fliegenpilz und Knollenblätterpilz); Wikipedia „Perlpilz“ (Fleisch rötet langsam, Madengänge weinrot); heidelberg24 „Pilzexperte warnt: Diese Giftpilze werden am häufigsten verwechselt“ (Perlpilz und Pantherpilz, Apps unsicher).
 

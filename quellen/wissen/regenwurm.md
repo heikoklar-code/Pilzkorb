@@ -82,7 +82,7 @@ Quellen: Bayerisches Landesamt für Umwelt / ANL, Arbeitsblatt „Regenwurm“ (
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Nach dem Umweltbundesamt gehen bei **37 Prozent der Regenwurmarten** in Deutschland die Bestände zurück. Als Hauptursache nennt die Rote Liste die **Landwirtschaft**, zum Beispiel intensive Bodenbearbeitung.
    - Frage: Was nennt die Rote Liste als Hauptursache für den Rückgang der Regenwürmer?
-   - ✔ die Landwirtschaft, etwa intensive Bodenbearbeitung · ✘ zu viele Amseln · ✘ zu viel Regen
+   - ✔ die Landwirtschaft, etwa intensive Bodenbearbeitung · ✘ die vielen Amseln, die immer mehr Würmer fressen · ✘ die nassen Sommer, in denen die Würmer ertrinken
 2. **Pflanzenschutzmittel** können Bodenlebewesen wie Regenwürmern schaden. Die langen Folgen für Boden und Fruchtbarkeit sind laut Umweltbundesamt noch nicht genug erforscht. Im Garten geht es meist **ohne Gift**.
    - Frage: Was hilft den Regenwürmern im eigenen Garten?
    - ✔ auf Gift verzichten · ✘ jedes Jahr mehr Spritzmittel · ✘ den Boden mit Salz bestreuen

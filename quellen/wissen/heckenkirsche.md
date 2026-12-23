@@ -69,7 +69,7 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwer
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Was bitter schmeckt, ist giftig, was süß schmeckt, ist essbar.“** Das ist ein **gefährlicher Irrtum**. Die Heckenkirsche schmeckt bitter, die sehr giftige **Tollkirsche** dagegen süßlich. Der Geschmack ist **kein Test**.
    - Frage: Was hältst du von der Regel „Süße Beeren sind essbar“?
-   - ✔ Ein Irrtum: Auch sehr giftige Beeren wie die Tollkirsche schmecken süßlich. · ✘ Sie stimmt immer. · ✘ Sie stimmt, aber nur im Sommer.
+   - ✔ Ein Irrtum: Auch sehr giftige Beeren wie die Tollkirsche schmecken süßlich. · ✘ Sie stimmt immer, darum darf man süße Beeren essen. · ✘ Sie stimmt, aber nur für reife Beeren im Hochsommer.
 2. Auch die **Farbe** verrät nichts: Es gibt **rote essbare** Beeren wie die Johannisbeere und **rote giftige** wie die Heckenkirsche, **dunkle essbare** wie die Heidelbeere und **dunkle giftige** wie die Tollkirsche. Man muss jede Art **an ihren Merkmalen** erkennen.
    - Frage: Kann man an der Farbe einer Beere erkennen, ob sie giftig ist?
    - ✔ Nein, es gibt rote und dunkle Beeren, die essbar oder giftig sind. · ✘ Ja, alle roten Beeren sind giftig. · ✘ Ja, alle dunklen Beeren sind essbar.

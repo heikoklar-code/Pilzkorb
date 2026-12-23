@@ -75,7 +75,7 @@ Quellen: BfR „Risiko Pilze“ (wasserlösliche Magen-Darm-Gifte, abbrühen und
    - ✔ Nein, auch der tödliche Nadelholzhäubling hat einen Ring. · ✘ Ja, nur Hallimasch hat einen Ring. · ✘ Ja, wenn der Ring weiß ist.
 3. Morsches Holz mit Hallimasch kann im Dunkeln **schwach leuchten**. Das Leuchten ist harmlos und kein Zeichen von Gift.
    - Frage: Was bedeutet es, wenn altes Holz im Dunkeln schwach leuchtet?
-   - ✔ Darin wächst oft ein Pilz wie der Hallimasch, das ist harmlos. · ✘ Das Holz ist radioaktiv. · ✘ Dort wurde Gift versteckt.
+   - ✔ Darin wächst oft ein Pilz wie der Hallimasch, das ist harmlos. · ✘ Das Holz strahlt radioaktiv und ist sehr gefährlich. · ✘ Jemand hat dort heimlich leuchtendes Gift versteckt.
 
 Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf und Nadelholzhäubling auf Holz; Nadelholzhäubling mit häutigem, vergänglichem Ring); Wikipedia „Honiggelber Hallimasch“ (roh oder ungenügend erhitzt giftig, befallenes Holz leuchtet im Dunkeln, Biolumineszenz).
 

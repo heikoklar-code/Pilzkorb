@@ -85,7 +85,7 @@ Quellen: Wikipedia „Gemeiner Birkenpilz“ (beim Kochen schwarz, essbar); quel
    - ✔ kleine Mengen für den eigenen Bedarf, nicht zum Verkauf · ✘ so viele man tragen kann, auch zum Verkauf · ✘ nur mit Jagdschein
 2. In **Naturschutzgebieten und Nationalparks** ist Pilzesammeln meist ganz verboten. ⚠ Was genau gilt, steht auf den Schildern und in der Schutzverordnung des Gebiets.
    - Frage: Wo ist das Pilzesammeln meist ganz verboten?
-   - ✔ in Naturschutzgebieten und Nationalparks · ✘ im eigenen Garten · ✘ in jedem Wald
+   - ✔ in Naturschutzgebieten und Nationalparks · ✘ in Gärten und Parks am Stadtrand · ✘ in allen Wäldern mit vielen Birken
 3. Birkenpilze gibt es nur, wo **Birken** wachsen. Wer alte Birken an Moor, Heide und Waldrand erhält, erhält auch die Pilze. Unsichere Funde zeigst du einem **Pilzsachverständigen**.
    - Frage: Was hilft dem Birkenpilz am meisten?
    - ✔ Birken an Moor, Heide und Waldrand zu erhalten · ✘ alle Birken zu fällen · ✘ den Boden umzugraben

@@ -43,7 +43,7 @@ Quellen: BfR „Risiko Pilze“ (Perlpilz: kein rosa verfärbendes Fleisch beim 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Gifte heißen **Ibotensäure** und **Muscimol**. Sie wirken zuerst auf die **Nerven**: Rausch, Unruhe, Verwirrtheit, Halluzinationen und Krämpfe, im schlimmsten Fall **Atemstillstand**.
    - Frage: Worauf wirkt das Gift des Pantherpilzes zuerst?
-   - ✔ auf die Nerven, mit Rausch, Verwirrtheit und Krämpfen · ✘ nur auf die Haut · ✘ nur auf die Zähne
+   - ✔ auf die Nerven, mit Rausch, Verwirrtheit und Krämpfen · ✘ nur auf die Haut, mit Ausschlag und starkem Jucken · ✘ nur auf die Zähne, mit Verfärbungen und Zahnschmerzen
 2. Die Beschwerden kommen **schnell**, meist nach **einer halben bis zwei Stunden**. Ein schwer Vergifteter kann **ins Koma** fallen, das bis zu einem Tag dauern kann.
    - Frage: Wann zeigen sich die Beschwerden nach dem Essen von Pantherpilzen?
    - ✔ meist nach einer halben bis zwei Stunden · ✘ erst nach zwei Wochen · ✘ nie, er ist harmlos
