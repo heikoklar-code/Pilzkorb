@@ -9,10 +9,10 @@ main{background:#fbf1dc;border-radius:18px;width:min(1100px,100%);height:calc(10
 header{display:flex;align-items:center;gap:10px}
 h1{font-size:21px;color:#8a3f14;margin-right:auto}
 .zahl{font-size:13px;color:#8a7358}
-button{font:inherit;color:#8a3f14;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;padding:6px 14px}
+button{font:inherit;color:#8a3f14;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:transparent;padding:6px 14px}
 button:disabled{opacity:.35;cursor:default}
 .reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:8px}
-.schritt{display:flex;flex-direction:column;gap:5px;min-height:0;background:#fff;border:2px solid #ead8b4;border-radius:14px;padding:7px;text-align:center;color:#3d2a17}
+.schritt{display:flex;flex-direction:column;gap:5px;min-height:0;background:none;border:0;border-radius:14px;padding:4px;text-align:center;color:#3d2a17}
 .kopf{display:flex;gap:6px;align-items:center;justify-content:center;color:#8a3f14;font-weight:800}
 .nr{background:#c8632a;color:#fff;border-radius:50%;width:1.6em;height:1.6em;flex:none;display:grid;place-items:center}
 .bild{flex:1;min-height:0;position:relative}
@@ -20,7 +20,7 @@ button:disabled{opacity:.35;cursor:default}
 .folgt{position:absolute;inset:0;overflow:hidden;border:2px dashed #c8a878;border-radius:10px;color:#8a7358;display:grid;place-items:center;padding:6px;font-size:11px}
 .satz{font-size:14.5px}
 .unten{display:flex;gap:8px}
-.kasten{flex:1;background:#fff;border-radius:12px;padding:6px 10px;font-size:14px}
+.kasten{flex:1;border-radius:12px;padding:6px 10px;font-size:14px}
 .achtung{background:#fde3d3}
 #liste{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;align-content:start}
 #liste button{border-radius:12px;text-align:left;font-size:14px}
