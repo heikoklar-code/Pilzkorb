@@ -15,7 +15,7 @@
 - Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND` (STAND = letzter Commit mit dieser VER, damit nichts fehlt).
 
 ## Bilder von ChatGPT
-- Bilder können auch direkt über die OpenAI-API erzeugt werden (24.12.2026): `python3 quellen/bilder_api.py ZIELORDNER PROMPTDATEI` (Schlüssel liegt in der Umgebung „Pilzkorb“). Kostet Geld des Nutzers: vorher Anzahl und ungefähre Kosten nennen und auf sein Ja warten. Ergebnisse ansehen, erst dann als WebP in `img/motive/` ablegen.
+- Bilder können auch direkt über die OpenAI-API erzeugt werden (24.12.2026): `python3 quellen/bilder_api.py ZIELORDNER PROMPTDATEI` (Wunsch des Nutzers: immer als Sammelauftrag in niedriger Qualität; Abholen mit `--holen`) (Schlüssel liegt in der Umgebung „Pilzkorb“). Kostet Geld des Nutzers: vorher Anzahl und ungefähre Kosten nennen und auf sein Ja warten. Ergebnisse ansehen, erst dann als WebP in `img/motive/` ablegen.
 - Immer schon den Prompt für die NÄCHSTE Bildserie mitliefern, bevor der Nutzer das Ergebnis der letzten Serie schickt.
 - Jeder Prompt endet mit „Nenne die ZIP-Datei genau: SerieNN_Pilzkorb.zip“ (die ersten 8 Buchstaben müssen die Serie eindeutig zeigen).
 - Ein Prompt wird NIE nachträglich geändert, sobald er beim Nutzer ist (er ist dann schon bei ChatGPT in Arbeit).
