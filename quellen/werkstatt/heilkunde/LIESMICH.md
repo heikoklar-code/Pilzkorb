@@ -19,3 +19,5 @@
 
 - Fichtenharzsalbe (finnische Studien) https://pubmed.ncbi.nlm.nih.gov/18284391/
 - Spitzwegerich https://www.altmeyers.org/de/naturheilkunde/plantaginis-lanceolatae-herba-21366
+
+**Bilder Serie 157** (vom Nutzer freigegeben, 24.12.): Sammelauftrag `batch_6b2cd8b9035c81909f24729378e781e8`. Abholen: `python3 -B quellen/bilder_api.py /tmp/s157 --holen <Nummer>`, ansehen, als WebP (360x360) nach `img/motive/`, dann in `stufe5.py` als letztes Tinktur-Bild eintragen (`propolis_filtern` als mittleres bei Propolis).
