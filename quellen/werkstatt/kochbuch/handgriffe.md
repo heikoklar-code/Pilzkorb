@@ -26,3 +26,11 @@
 - Brennnesseln blanchieren und Kräuter fein hacken
 - Sauerteig ansetzen und füttern; Hefe auflösen; Hefeteig kneten; Laib formen; Klopfprobe beim Brot
 - Zwetschgen entsteinen
+
+## Gruppe C3: Suppen (24.12.2026)
+- Gemüse und Zwiebel würfeln (Finger eingerollt); Zwiebel glasig dünsten
+- Mit Brühe oder Wasser sicher aufgießen; stampfen; heiße Suppe pürieren
+- Kräuter verlesen und waschen, Brennnessel anfassen; Pilze trocken putzen
+- Mit Mehl bestäuben und klümpchenfrei angießen
+- Trockenpilze einweichen und den Sud durch ein Tuch gießen; Linsen verlesen und abspülen
+- Maronen einritzen, rösten und heiß schälen
