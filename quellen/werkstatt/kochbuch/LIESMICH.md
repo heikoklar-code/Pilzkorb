@@ -104,3 +104,12 @@ Gemeldete Handgriffe: Gemüse und Zwiebel würfeln · Zwiebel glasig dünsten ·
 Stand: alle 42 Bilder abgeholt und in `motive/`, Seiten getestet. Schwach: `k4_sauerteig_gehen` (sieht schon gebacken aus), `k4_kbrotlaib_flach` (kaum als misslungen erkennbar), `k4_kbrotlaib_bereit` (Bärlauch nicht eindeutig). Ersatz als Serie228 erst nach Freigabe.
 Serie228 (3 Ersatzbilder) freigegeben und bestellt: batch_6b2d5225c14881909732bb46d7498295. Nicht noch einmal bestellen.
 Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f4819083875ef01459b2b0. Nicht noch einmal bestellen.
+
+## Auftrag: Handgriff-Karten Paket 1 (Stufe 1), Start von Heiko am 24.12.2026 freigegeben
+- 16 Karten, Nummern aus `handgriffe.md`: 1, 2, 3, 4, 5, 6, 11, 15, 16, 25, 27, 29, 37, 40, 45, 51.
+- Eine Karte: Name, 3 bis 4 Bilder, je ein kurzer Satz, "Woran du es merkst", Achtung nur wo nötig. Vorbild ist die Karte "Fisch ausnehmen" im Muster (`muster/vorlage.html`, `muster/gerichte/forelleblau.json`).
+- Ablage in `handgriffe/`, alle Karten im selben Format, dazu eine Probierseite zum Durchklicken (Querformat 760x340 und 844x390 testen).
+- Wo dieselbe Karte in mehreren Gerichten vorkommt, nur einmal bauen. Vorhandene Schrittbilder in `motive/` wiederverwenden, wenn sie passen.
+- Sachangaben vor dem Einbau prüfen (Messer, heißes Fett, Feuer, Pilze, Wildpflanzen).
+- Bilder: Sammelauftrag, niedrige Qualität, Bildserien 250 bis 259. Erst Anzahl und Kosten nennen, bestellen NUR nach Heikos ausdrücklicher Freigabe, dann alle 10 Minuten nachsehen.
+- Nichts in `index.html` einbauen, das macht der Einbau-Strang.
