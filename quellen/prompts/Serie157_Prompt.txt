@@ -1,0 +1,9 @@
+Erstelle 5 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Tinkturen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen. Etiketten sind aus altem Papier mit einer gemalten Zeichnung, ohne Buchstaben und ohne Zahlen.
+
+1. ringelblumentinktur_flasche.png: Braune Tropfflasche mit Pipette, Papieretikett mit gemalter orangefarbener Ringelblume, daneben zwei frische Ringelblumenblüten
+2. arnikatinktur_flasche.png: Braune Tropfflasche mit Pipette, Papieretikett mit gemalter gelber Arnikablüte, daneben getrocknete Arnikablüten
+3. baldriantinktur_flasche.png: Braune Tropfflasche mit Pipette, Papieretikett mit gemaltem blühendem Baldrian, daneben eine getrocknete Baldrianwurzel
+4. propolistinktur_flasche.png: Braune Tropfflasche mit Pipette, Papieretikett mit gemalter Honigbiene, daneben rohe braune Propolisbrocken
+5. propolis_filtern.png: Dunkelbraune Flüssigkeit wird aus einem Schraubglas mit braunen Propolisbröckchen durch Trichter und Filterpapier in eine braune Flasche gegossen, keine Blüten und keine Kräuter
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 5 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie157_Pilzkorb.zip

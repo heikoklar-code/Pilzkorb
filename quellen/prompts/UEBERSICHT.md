@@ -180,3 +180,6 @@ abendsegler admiral aeskulapnatter ameise ameisenjungfer ameisenloewe aron asiat
 
 ## Serie 154 bis 156 (24.12.2026)
 Kochschritte für Kochbuch Stufe 5 (36 Bilder `k5_*`, je 3 pro Gericht). Keine Artbilder.
+
+## Serie 157 (24.12.2026)
+Tinktur-Flaschen mit gemaltem Etikett und Propolis filtern für Heilkunde Stufe 5 (5 Bilder, wartet auf Freigabe). Keine Artbilder.

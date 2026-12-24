@@ -83,7 +83,7 @@ STUFE = [
    ['Nach jedem Sturz hieß es: Hol die Arnika. Ein Tuch mit verdünnter Tinktur auf die Beule, und man durfte wieder raus.',
     'Arnika ist geschützt, wir rupfen sie nicht auf der Wiese aus, sondern kaufen die getrockneten Blüten. Sie ziehen ein paar Wochen in starkem Alkohol, dann wird abgeseiht. Für den Umschlag kommt viel Wasser dazu.',
     'Bei blauen Flecken und Prellungen ist sie auch heute anerkannt, aber nur von außen. Geschluckt ist Arnika giftig. Nicht auf offene Haut, und weil Arnika mit der Kamille verwandt ist, lässt die Finger davon, wer Kamille nicht verträgt.']),
- r('proptinktur', 'Propolistinktur', ['propolis', 'tinktur_filtern', 'propolistinktur'], {},
+ r('proptinktur', 'Propolistinktur', ['propolis', 'propolistinktur'], {},
    ['Propolis von Opas Bienen', 'hochprozentiger Alkohol', 'ein Schraubglas', 'eine dunkle Flasche'],
    ['Propolis kalt stellen und zerkleinern', 'Mit Alkohol übergießen', 'Ein paar Wochen stehen lassen und schütteln', 'Durch ein feines Tuch oder Filterpapier gießen'],
    ['heißes Wasser allein', 'offene Flamme', 'Milch'],
