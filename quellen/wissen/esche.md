@@ -41,55 +41,55 @@ Quellen: Wikipedia „Gemeine Esche“ (Böden frisch bis feucht, tiefgründig; 
 Quellen: Wikipedia „Gemeine Esche“ (gegenständig, Knospen schwarz), „Vogelbeere“ (Blätter wechselständig, Fiedern gesägt), „Schwarzer Holunder“ (5 bis 7 Fiederblättchen), „Eschen-Ahorn“; LWF Wissen 17 „Vogelbeere“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Hypoglycin A in Bergahorn und Eschen-Ahorn, siehe auch `bergahorn.md`).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Eschentriebsterben kommt von einem **Pilz aus Ostasien**, der eingeschleppt wurde. Er wächst im Sommer auf den **vorjährigen Blattstielen im Laub** am Boden. Seine Sporen fliegen mit dem Wind auf die neuen Blätter. Weil das von **Juni bis Oktober** geschieht und der Pilz überall ist, kann man ihn **nicht bekämpfen**.
-   - Frage: Wo wächst der Pilz des Eschentriebsterbens im Sommer?
-   - ✔ auf den alten Blattstielen im Laub am Boden · ✘ nur in Baumschulen · ✘ in den Wurzeln der Buche
-2. Geschwächte Eschen werden oft vom **Hallimasch** befallen. Dieser Pilz zersetzt das Holz am **Stammfuß**. Dann verliert der Baum seinen **Halt**, auch wenn die Krone noch grün aussieht.
-   - Frage: Was macht der Hallimasch an kranken Eschen gefährlich?
-   - ✔ Er zersetzt den Stammfuß, der Baum verliert den Halt. · ✘ Er macht die Blätter giftig. · ✘ Er lässt die Esche schneller wachsen.
-3. **Einige wenige Eschen** bleiben fast gesund. Sie sind **teilweise widerstandsfähig**. Fachleute raten, solche Bäume **lange stehen zu lassen**, damit sie ihre Widerstandskraft an ihre Nachkommen weitergeben.
-   - Frage: Was soll mit fast gesunden Eschen geschehen?
-   - ✔ Sie sollen stehen bleiben und sich vermehren. · ✘ Man soll sie zuerst fällen. · ✘ Man soll ihre Äste abschneiden.
+1. Das Eschentriebsterben kommt von einem **Pilz aus Ostasien**. Seine winzigen weißen Becherchen wachsen im Sommer auf den **vorjährigen Blattstielen im Laub**. Die Sporen infizieren die **Blätter**, von dort wächst der Pilz in Trieb und Holz. Befallenes **Holz steckt nicht an**.
+   - Frage: Wie gelangt der Pilz in eine gesunde Esche?
+   - ✔ mit Sporen über die Blätter · ✘ mit Brennholz aus kranken Bäumen · ✘ mit der Säge beim Ausasten
+2. Geschwächte Eschen befällt oft der **Hallimasch** am **Stammfuß**. Er zersetzt das Holz an Stock und Wurzeln. Dann kann der Baum **umkippen**, auch wenn die Krone noch grün aussieht. Dunkle, eingesunkene Stellen unten am Stamm sind ein Warnzeichen.
+   - Frage: Wo prüfst du, ob eine kranke Esche umzukippen droht?
+   - ✔ unten am Stammfuß · ✘ nur oben in der Krone · ✘ an der Farbe der Früchte
+3. Manche Eschen bleiben **fast gesund**. Ihre Widerstandskraft ist vermutlich teilweise **vererbbar**. Darum lässt man solche Bäume stehen und **sich aussäen**: Aus ihrem Nachwuchs können die Eschen der Zukunft werden.
+   - Frage: Warum sind fast gesunde Eschen so wichtig?
+   - ✔ Sie können die Widerstandskraft vererben · ✘ Sie töten den Pilz im Boden ringsum ab · ✘ Sie sind für andere Bäume ansteckend
 
-Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Herkunft Japan, Fruchtkörper auf vorjährigen Blattspindeln, Infektionszeitraum Juni bis Oktober, keine direkte Bekämpfung möglich, Hallimasch an Stammfußnekrosen, partiell resistente Eschen im Bestand belassen); waldwissen.net „Eschentriebsterben: Was tun?“ und „Auch der Hallimasch setzt den Eschen stark zu“.
+Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Fruchtkörper auf vorjährigen Blattspindeln, Infektion über Blätter, Holz nicht ansteckend, Hallimasch am Stammfuß, vermutlich erbliche Teilresistenz).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Eschenholz ist **schwer, hart und sehr zäh**. Kaum ein heimisches Holz federt Schläge so gut ab. Darum macht man daraus **Stiele für Hammer, Axt, Schaufel, Sense und Rechen**.
-   - Frage: Wofür ist Eschenholz besonders gut geeignet?
-   - ✔ für Werkzeugstiele · ✘ für Zaunpfähle im Garten · ✘ für Fensterscheiben
-2. Aus Esche werden auch **Leitersprossen, Turngeräte und Schlitten** gebaut, weil das Holz Stöße und Biegen aushält.
-   - Frage: Welche Eigenschaft macht Esche gut für Leitern und Turngeräte?
-   - ✔ Sie hält Stöße und Biegen aus. · ✘ Sie ist besonders leicht und weich. · ✘ Sie schwimmt besser als Kork.
-3. **Draußen** hält Esche aber **nicht lange**. Im Regen und im Boden **fault** sie schnell. Werkzeug mit Eschenstiel lagert man darum **trocken** und nicht im Freien. Als Zaunpfahl taugt sie nicht.
+1. Eschenholz ist **schwer, hart und sehr zäh**. Beim Biegen und Ziehen ist es teils fester als Eiche. Darum macht man daraus **Stiele für Axt, Hammer und Sense**, Leitersprossen, Turngeräte und Schlitten.
+   - Frage: Wofür eignet sich Eschenholz besonders gut?
+   - ✔ für Stiele, die Schläge abfedern · ✘ für Pfosten, die im Boden stehen · ✘ für Kisten, die sehr leicht sein sollen
+2. Für einen guten Stiel zählen die **Jahresringe**. Bei der Esche ist **breitringiges** Holz (Ringe über etwa 1,5 mm) **fester und zäher** als eng gewachsenes. Das ist anders, als viele bei Holz vermuten.
+   - Frage: Welches Eschenholz nimmst du für einen Axtstiel?
+   - ✔ gerade gewachsen mit breiten Ringen · ✘ möglichst eng gewachsen und leicht · ✘ mit vielen Ästen und krummer Faser
+3. **Draußen** hält Esche **nicht lange**. Im Regen und im Boden **fault** sie schnell. Werkzeug mit Eschenstiel lagert man darum **trocken**. Als Zaunpfahl taugt sie nicht.
    - Frage: Wie lagerst du Werkzeug mit Eschenstiel?
-   - ✔ trocken, nicht draußen im Regen · ✘ in feuchter Erde, damit der Stiel nicht reißt · ✘ im Bach, damit er hart wird
+   - ✔ trocken, nicht draußen im Regen · ✘ mit dem Stiel in feuchter Erde · ✘ über Nacht in einer Wassertonne
 
-Quellen: LWF Bayern, LWF Wissen 34, Grosser „Das Holz der Esche: Eigenschaften und Verwendung“ (Zähigkeit, Werkzeugstiele, Sport- und Turngeräte, Leitersprossen, Schlitten; der Witterung ausgesetzt nur geringe Dauerhaftigkeit, bei Erdkontakt noch weniger, für den Außenbereich nicht geeignet); Wikipedia „Gemeine Esche“ (Verwendung).
+Quellen: LWF Wissen 34, „Das Holz der Esche: Eigenschaften und Verwendung“ (Festigkeit, breite Jahrringe, Verwendung, geringe Dauerhaftigkeit).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurden Eschen **geschneitelt**: Man schnitt im Sommer belaubte Zweige, trocknete sie und gab das **Laubheu** im Winter dem Vieh. ⚠ Wer das heute mit Ziegen oder Schafen versucht, braucht eigene Bäume oder die Erlaubnis des Besitzers. Kranke Eschen eignen sich dafür nicht.
+1. Früher wurden Eschen **geschneitelt**: Man schnitt im Sommer belaubte Zweige, trocknete sie und gab das **Laubheu** im Winter dem Vieh. ⚠ Wer das heute versucht, braucht eigene Bäume oder die Erlaubnis des Besitzers. Kranke Eschen eignen sich dafür nicht.
    - Frage: Wofür nutzte man Eschenlaub früher?
-   - ✔ als Winterfutter für das Vieh · ✘ als Tabak-Ersatz · ✘ als Dachdeckung
-2. Alte Gärtnerregel: **„Kranke Äste abschneiden, dann wird der Baum gesund.“** Prüfen: Beim Eschentriebsterben **hilft das nicht**. Die Esche wird **jedes Jahr neu** über die Blätter angesteckt. Gefällte kranke Eschen stecken andere Bäume auch nicht an.
+   - ✔ als Winterfutter für das Vieh · ✘ als Ersatz für Tabak in der Pfeife · ✘ als dichte Deckung für das Dach
+2. Alte Gärtnerregel: **„Kranke Äste abschneiden, dann wird der Baum gesund.“** Prüfen: Beim Eschentriebsterben **hilft das nicht**. Die Esche wird **jedes Jahr neu** über die Blätter angesteckt.
    - Frage: Hilft es, beim Eschentriebsterben kranke Äste abzuschneiden?
-   - ✔ Nein, die Esche wird jedes Jahr neu über die Blätter angesteckt. · ✘ Ja, dann ist der Baum für immer gesund. · ✘ Ja, aber nur bei Vollmond.
-3. Für einen guten Stiel suchten die Stellmacher **gerade gewachsenes** Eschenholz mit **breiten Jahresringen**. Prüfen: Das stimmt. Bei der Esche ist Holz mit breiten Ringen **fester und zäher** als eng gewachsenes.
-   - Frage: Welches Eschenholz ist für einen Stiel am besten?
-   - ✔ gerade gewachsen mit breiten Jahresringen · ✘ krumm gewachsen mit Ästen · ✘ morsch und leicht
-   
-Quellen: Wikipedia „Gemeine Esche“ (Laub früher Winterfutter, Schneitelung), „Schneiteln“; LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Rückschnitt macht keinen Sinn, jährliche Neuinfektion; gefällte kranke Eschen keine Infektionsquelle); LWF Wissen 34 „Das Holz der Esche“ (breitringiges Holz mit besten Festigkeitseigenschaften).
+   - ✔ Nein, sie wird jedes Jahr neu angesteckt · ✘ Ja, dann bleibt der Baum für immer gesund · ✘ Ja, wenn man im Sommer alle Blätter entfernt
+3. Eschenholz lässt sich **gedämpft** gut **biegen**, ähnlich wie Buche, am besten das breitringige. So entstehen Bögen und Krümmungen aus **einem Stück**. Der dunkle **Braunkern** mancher alter Stämme sieht anders aus, ist aber **genauso fest**.
+   - Frage: Ein Eschenbrett ist innen braun gestreift. Ist es schwächer?
+   - ✔ Nein, die Festigkeit ist dieselbe · ✘ Ja, es ist durch und durch morsch · ✘ Ja, es taugt nur noch zum Verbrennen
+
+Quellen: Wikipedia „Gemeine Esche“ und „Schneiteln“; LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Rückschnitt sinnlos, jährliche Neuinfektion); LWF Wissen 34 „Das Holz der Esche“ (Biegen nach dem Dämpfen, Braunkern ohne Einfluss auf die Festigkeit).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eine Esche, die **gesund** aussieht, während ringsum alle krank sind, ist wertvoll. Forstleute sagen: **Gesunde Eschen nicht fällen**, sie könnten widerstandsfähig sein. Wer selbst eine solche Esche besitzt, kann das dem **Forstamt** melden.
+1. Eine Esche, die **gesund** aussieht, während ringsum alle krank sind, ist wertvoll. Forstleute sagen: **nicht fällen**, sie könnte widerstandsfähig sein. Wer eine solche Esche besitzt, kann das dem **Forstamt** melden.
    - Frage: Was gilt für eine gesunde Esche zwischen vielen kranken?
-   - ✔ Sie soll stehen bleiben, sie könnte widerstandsfähig sein. · ✘ Sie soll als Erste gefällt werden. · ✘ Sie ist bestimmt bald auch tot, also egal.
-2. Kranke Eschen zu fällen ist **gefährlich**: Tote Äste fallen herunter, und ein fauler Stammfuß bricht unerwartet. Forstämter sollen **Brennholz-Selbstwerber** darüber aufklären. Im Zweifel fällen **geschulte Profis** mit Seilwinde.
-   - Frage: Wer soll im Zweifel eine kranke Esche fällen?
-   - ✔ geschulte Profis, oft mit Seilwinde · ✘ jeder mit einer Handsäge · ✘ Kinder, weil sie leicht sind
-3. Aus dem Osten breitet sich zusätzlich der **Asiatische Eschenprachtkäfer** in Europa aus. Er kann den Eschen noch mehr schaden. ⚠ Wer an Eschen ungewöhnliche Fraßgänge unter der Rinde oder einen unbekannten grün schimmernden Käfer sieht, meldet das dem **Pflanzenschutzdienst** oder Forstamt.
-   - Frage: Was tust du bei Verdacht auf einen fremden Schädling an Eschen?
-   - ✔ dem Pflanzenschutzdienst oder Forstamt melden · ✘ den Käfer in einen anderen Wald bringen · ✘ nichts, Käfer sind immer harmlos
+   - ✔ stehen lassen und dem Forstamt melden · ✘ zuerst fällen, bevor sie auch krank wird · ✘ alle ihre Äste vorsorglich kürzen
+2. Kranke Eschen zu fällen ist **gefährlich**: Tote Äste fallen schon bei Erschütterung herunter, und ein fauler Stammfuß bricht unerwartet. Wer Brennholz selbst macht, lässt sich vorher einweisen. Im Zweifel fällen **geschulte Profis** mit Seilwinde.
+   - Frage: Warum ist das Fällen kranker Eschen besonders riskant?
+   - ✔ Äste und Stammfuß können plötzlich brechen · ✘ Ihr Holzstaub entzündet sich an der Säge · ✘ Der Pilz springt auf den Menschen über
+3. Aus dem Osten breitet sich zusätzlich der **Asiatische Eschenprachtkäfer** in Europa aus. ⚠ Wer an Eschen ungewöhnliche Fraßgänge unter der Rinde oder einen unbekannten grün schimmernden Käfer sieht, meldet das dem **Pflanzenschutzdienst** oder Forstamt.
+   - Frage: Was tust du bei Verdacht auf einen fremden Eschen-Schädling?
+   - ✔ dem Pflanzenschutzdienst melden · ✘ das Holz schnell weit wegfahren · ✘ bis zum nächsten Jahr abwarten
 
-Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Entnahme gesunder Eschen unbedingt unterlassen; Brennholzwerber über Risiken informieren; seilwindenunterstützte Verfahren); waldwissen.net „Sicherheitsrisiko durch Stammfußnekrosen an Eschen“ (geschultes Personal im Zweifel); Wikipedia „Gemeine Esche“ und „Asiatischer Eschenprachtkäfer“ (breitet sich von Osten her aus).
+Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (gesunde Eschen nicht entnehmen, Arbeitsgefahren, seilwindenunterstützte Verfahren); waldwissen.net „Sicherheitsrisiko durch Stammfußnekrosen an Eschen“; Wikipedia „Asiatischer Eschenprachtkäfer“.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

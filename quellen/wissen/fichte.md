@@ -41,55 +41,55 @@ Quellen: Deutscher Alpenverein „Die Fichte“; LWF Bayern „Die Fichte: Verwa
 Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; obi.at „Tanne und Fichte unterscheiden“; Waldpädagogik Sachsen „Fichte und Tanne“; gartenjournal.net „Fichte essen“ (Eibe als Verwechslungsgefahr).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Fichte wächst auf rund **21 Prozent** der Waldfläche Deutschlands. Seit 2012 gingen etwa **460.000 Hektar** Fichtenwald verloren.
-   - Frage: Was ist mit vielen Fichtenwäldern in den letzten Jahren passiert?
-   - ✔ Viele sind abgestorben. · ✘ Sie haben sich verdoppelt. · ✘ Nichts.
-2. Ursachen sind **Dürrejahre ab 2018**, **Stürme** und der **Borkenkäfer**. Der **Buchdrucker**, nur 5 mm groß, befällt vor allem **geschwächte** Fichten.
-   - Frage: Welche Fichten befällt der Buchdrucker vor allem?
-   - ✔ geschwächte Fichten · ✘ nur ganz gesunde Fichten · ✘ nur Birken
-3. Gesunde Fichten wehren den Käfer mit **Harz** ab: Sie **„harzen“** ihn aus. Fehlt Wasser, bilden sie zu wenig Harz.
-   - Frage: Wie wehrt sich eine gesunde Fichte gegen Borkenkäfer?
-   - ✔ mit Harz · ✘ mit Dornen · ✘ mit Gift in den Zapfen
-   
-Quellen: Thünen-Institut „Bundeswaldinventur 2022“ (20,9 % der Waldfläche, 460.000 ha Verlust); Sachsen „BWI4 Ergebnisse“ (Sturm ab 2017, Dürre 2018–2022); cleanthinking.de „Deutschland hat seit 2012 ein Sechstel seiner Fichtenfläche verloren“ (Buchdrucker, Ausharzen); SDW-Steckbrief „Fichte“.
+1. Die Fichte wächst auf rund **21 Prozent** der deutschen Waldfläche. Seit 2012 gingen etwa **460.000 Hektar** Fichtenwald verloren, vor allem durch **Stürme, Dürrejahre ab 2018 und Borkenkäfer**. Gesunde Fichten ertränken den Käfer in **Harz**, durstige schaffen das nicht mehr.
+   - Frage: Warum hat der Borkenkäfer in trockenen Jahren leichtes Spiel?
+   - ✔ Die Fichte bildet zu wenig Harz · ✘ Die Rinde wird dann hart wie Stein · ✘ Die Nadeln duften dann nicht mehr
+2. Der **Buchdrucker** fliegt ab etwa April, wenn es trocken und mindestens **16,5 Grad** warm ist. In einem Jahr sind bis zu **drei Generationen** möglich, jede dauert nur **5 bis 10 Wochen**. Darum muss man in warmen Sommern **immer wieder** nachsehen.
+   - Frage: Wann beginnt der Buchdrucker zu schwärmen?
+   - ✔ bei trockenem Wetter ab etwa 16,5 Grad · ✘ beim ersten Schnee im Spätherbst · ✘ nur bei Regen in kalten Nächten
+3. Das erste Warnzeichen ist **braunes Bohrmehl** in Rindenschuppen, Spinnweben und am Stammfuß. Später fallen grüne Nadeln, die Krone wird rot oder die Rinde platzt ab. **Spechte**, die Rinde abschlagen, sind ebenfalls ein Hinweis.
+   - Frage: Was verrät frischen Borkenkäfer-Befall am frühesten?
+   - ✔ braunes Bohrmehl am Stamm · ✘ neue hellgrüne Triebe im Mai · ✘ viele Zapfen auf dem Boden
+
+Quellen: Thünen-Institut „Bundeswaldinventur 2022“; LWF/LfL Bayern, Merkblatt 14 „Borkenkäfer an Fichten“ (2024: Schwärmbedingungen, Generationen, Befallsmerkmale).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Für **Maiwipfelsirup** nach fränkischer Art schichtet man die jungen Triebe abwechselnd mit der **doppelten Menge Zucker** in ein Glas. Es steht zwei bis drei Wochen am sonnigen Fenster, dann seiht man die Flüssigkeit durch ein sauberes Tuch ab. Wofür man ihn früher als Hausmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Wie macht man Maiwipfelsirup nach fränkischer Art?
-   - ✔ Triebe mit Zucker schichten, ziehen lassen und abseihen · ✘ Triebe in Öl einlegen und sofort essen · ✘ ganze Äste kochen, bis sie weich sind
-2. Maiwipfel sammelt man **sparsam**: nur so viele wie nötig, verteilt auf **mehrere Bäume** und **nie von kleinen, jungen Bäumen**. Im Wald fragt man den Förster oder Waldbesitzer.
-   - Frage: Wie sammelst du Maiwipfel richtig?
-   - ✔ wenige, von mehreren großen Bäumen, mit Erlaubnis · ✘ alle Spitzen eines kleinen Bäumchens · ✘ ganze Äste abbrechen
-3. Fichtenholz ist **leicht** und gut zu bearbeiten. Es ist eines der wichtigsten **Bauhölzer** in Deutschland, etwa für Dachstühle.
-   - Frage: Wofür wird Fichtenholz viel genutzt?
-   - ✔ als Bauholz, zum Beispiel für Dachstühle · ✘ für Fensterglas · ✘ als Viehfutter
-   
-Quellen: inFranken „Klassischer fränkischer Maiwipfelsirup“ (Triebe mit doppelter Menge Zucker schichten, zwei bis drei Wochen am sonnigen Fenster, durch ein Tuch filtern); gartenjournal.net „Fichte essen“ (sparsam, mehrere Bäume, nicht von jungen Bäumen); Schmeck den Süden „Tannen-Fichtennadel-Sirup“ (nur mit Erlaubnis des Försters); SDW-Steckbrief „Fichte“ (Bauholz).
+1. Für **Maiwipfelsirup** schichtet man die jungen Triebe mit der **doppelten Menge Zucker** in ein Glas, lässt es zwei bis drei Wochen am sonnigen Fenster stehen und seiht durch ein Tuch ab. Man pflückt wenig, von **mehreren großen Bäumen** und mit **Erlaubnis** des Besitzers.
+   - Frage: Wo pflückst du Maiwipfel?
+   - ✔ wenig von mehreren großen Bäumen mit Erlaubnis · ✘ alle Spitzen von einem kleinen Bäumchen · ✘ ganze Äste in irgendeinem fremden Wald
+2. Fichte ist leicht, fest und das wichtigste **Bauholz**, etwa für Dachstühle. Draußen **verwittert** sie aber rasch und **fault im Boden** schnell. Sie nimmt zudem Holzschutzmittel **schlecht** auf. Darum schützt man sie durch die **Bauweise**: Dachüberstand, kein Erdkontakt.
+   - Frage: Wie hält ein Fichtenbrett draußen länger?
+   - ✔ vor Regen und Erdkontakt geschützt einbauen · ✘ mit dem unteren Ende in die Erde setzen · ✘ ohne Abstand direkt auf die Wiese legen
+3. Die **Rotfäule** frisst die Fichte von innen. Ihr Pilz, der **Wurzelschwamm**, besiedelt **frische Baumstümpfe** und wandert über verwachsene Wurzeln zum Nachbarn. Wer Fichten fällt, tut das am besten **bei Frost** oder behandelt den Stumpf gleich.
+   - Frage: Wann fällt man Fichten, um Rotfäule zu vermeiden?
+   - ✔ im Winter bei Frost · ✘ an schwülen Tagen im Spätsommer · ✘ bei mildem Regenwetter im Herbst
+
+Quellen: inFranken „Klassischer fränkischer Maiwipfelsirup“; gartenjournal.net „Fichte essen“; LWF Wissen 80 „Das Holz der Fichte“ (geringe Dauerhaftigkeit, schwer tränkbar); LWF aktuell 49 „Der frische Wurzelstock ist eine offene Tür“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Förster nannten die Fichte lange den **„Brotbaum“** der Forstwirtschaft, weil sie schnell wächst und viel Holz liefert. Heute weiß man, dass **reine Fichtenwälder** im Flachland sehr anfällig sind.
-   - Frage: Warum sind reine Fichtenwälder im Flachland anfällig?
-   - ✔ wegen Trockenheit, Sturm und Borkenkäfer · ✘ weil sie zu bunt sind · ✘ weil Rehe sie mögen
-2. Die **Fichte** steht oft als **Weihnachtsbaum** in der Stube. Sie nadelt aber schneller als die Tanne.
-   - Frage: Was passiert mit einem Fichten-Weihnachtsbaum in der warmen Stube?
-   - ✔ Er verliert schneller seine Nadeln. · ✘ Er wächst weiter. · ✘ Er blüht.
-3. Darum baut man heute **Mischwälder** mit Buche, Tanne, Eiche und anderen Arten auf. Fällt eine Art aus, stehen die anderen noch.
-   - Frage: Warum pflanzt man heute lieber Mischwälder?
-   - ✔ weil sie Sturm, Dürre und Schädlingen besser standhalten · ✘ weil sie billiger aussehen · ✘ weil Fichten verboten sind
-   
-Quellen: LWF Bayern „Wald im Wandel“; Thünen-Institut „Bundeswaldinventur 2022“; Utopia „Augen auf beim Weihnachtsbaumkauf“ (Fichte nadelt schneller); waldwissen.net „Ergebnisse der BWI 2022“.
+1. Förster nannten die Fichte den **„Brotbaum“**, weil sie schnell wächst und viel Holz liefert. Prüfen: Die reinen Pflanzungen im Flachland haben sich als **sehr anfällig** erwiesen. Heute setzt man auf **Mischwald** mit Buche, Tanne, Eiche und anderen.
+   - Frage: Warum pflanzt man heute lieber Mischwald als reine Fichten?
+   - ✔ Er übersteht Sturm, Dürre und Käfer besser · ✘ Fichtenholz darf nicht mehr verkauft werden · ✘ Fichten wachsen in Deutschland gar nicht mehr
+2. **Instrumentenbauer** wählen für die Decke von Geigen und Klavieren **feinringige, ganz gerade** gewachsene Fichte, das **Klangholz**. Enge Ringe machen Fichtenholz auch **schwerer und dichter** als breite.
+   - Frage: Welche Fichte sucht ein Geigenbauer?
+   - ✔ gerade gewachsen mit feinen, engen Ringen · ✘ schnell gewachsen mit sehr breiten Ringen · ✘ stark gedreht mit vielen großen Ästen
+3. **Drehwuchs** nennt man Stämme, deren Fasern wie eine Schraube verlaufen. Man sieht es an **schrägen Rissen** in trockenem Holz oder Rinde. Stark gedrehtes Holz **verzieht sich** beim Trocknen und taugt schlecht für gerade Balken.
+   - Frage: Was passiert mit stark drehwüchsigem Fichtenholz beim Trocknen?
+   - ✔ Es verzieht sich deutlich · ✘ Es wird weich wie ein Schwamm · ✘ Es bleibt völlig gerade und glatt
+
+Quellen: LWF Bayern „Wald im Wandel“; Thünen-Institut „Bundeswaldinventur 2022“; LWF Wissen 80 „Das Holz der Fichte“ (Klangholz, Jahrringbreite und Dichte, Drehwuchs).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Abgestorbene Fichtenflächen** sind kein Ende: Dort wachsen oft **Birken, Vogelbeeren** und junge Laubbäume von selbst nach.
-   - Frage: Was wächst oft auf abgestorbenen Fichtenflächen nach?
-   - ✔ Birken und andere junge Laubbäume · ✘ gar nichts · ✘ nur Beton
-2. **Kein Feuer** im Wald und kein Rauchen in trockenen Zeiten: Totes, trockenes Fichtenholz brennt leicht.
-   - Frage: Warum ist Feuer in trockenen Wäldern so gefährlich?
-   - ✔ weil totes, trockenes Holz leicht brennt · ✘ weil es die Vögel weckt · ✘ gar nicht
-3. Wer Kindern Zapfen zeigt, erklärt: Am Boden liegen fast immer **Fichtenzapfen**. Ganze Tannenzapfen findet man kaum.
-   - Frage: Was erklärst du Kindern über „Tannenzapfen“ am Boden?
-   - ✔ Es sind fast immer Fichtenzapfen. · ✘ Es sind immer Tannenzapfen. · ✘ Es sind Kiefernzapfen.
-   
-Quellen: LfL Bayern „Die Birke: Symbol des Neubeginns“ (Pionierbaum auf Freiflächen); NABU „Warum brennen unsere Wälder?“; web.de „Tannenzapfen“.
+1. Frische **Käferbäume** müssen **schnell** raus, bevor die neue Brut ausfliegt. Holz mit Rinde lagert man mindestens **500 Meter** vom nächsten Nadelwald oder man **entrindet** es. Befall meldet man dem **Waldbesitzer oder Förster**.
+   - Frage: Wohin mit befallenem Fichtenholz, das noch Rinde hat?
+   - ✔ mindestens 500 Meter vom Nadelwald weg · ✘ als Stapel an den nächsten Fichtenrand · ✘ locker verteilt zwischen gesunde Bäume
+2. **Alte tote Fichten**, aus denen der Käfer schon ausgeflogen ist, lässt man oft **stehen**. Dort leben seine Feinde wie **Schlupfwespen, Ameisenbuntkäfer** und Spechte. An Wegen geht die Sicherheit vor.
+   - Frage: Warum lässt man leere, tote Käferfichten oft stehen?
+   - ✔ Dort leben Feinde des Borkenkäfers · ✘ Sie werden nach ein paar Jahren wieder grün · ✘ Der Käfer meidet danach den ganzen Wald
+3. Auf abgestorbenen Fichtenflächen wachsen oft **Birken, Vogelbeeren** und andere Laubbäume von selbst nach. So beginnt der neue Wald. In trockenen Zeiten gilt dort erst recht: **kein Feuer und nicht rauchen**, denn totes Holz brennt leicht.
+   - Frage: Was passiert oft auf einer abgestorbenen Fichtenfläche?
+   - ✔ Laubbäume wie die Birke wachsen von selbst nach · ✘ Dort kann nie wieder ein Baum wachsen · ✘ Die toten Fichten treiben neu aus
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: LWF/LfL Bayern, Merkblatt 14 „Borkenkäfer an Fichten“ (Aufarbeiten, 500 m Abstand, Entrinden, Gegenspieler, ausgeflogene Bäume stehen lassen); LfL Bayern „Die Birke: Symbol des Neubeginns“; NABU „Warum brennen unsere Wälder?“.
+
+(Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

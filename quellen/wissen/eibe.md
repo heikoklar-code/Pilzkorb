@@ -41,55 +41,55 @@ Quellen: Wikipedia „Europäische Eibe“ (schattenverträglichste Baumart Euro
 Quellen: SDW „Faltblatt Weißtanne“ (zwei weiße Wachsstreifen, aufrechte Zapfen); BfR „Giftpflanzen im Garten: Europäische Eibe“; Wikipedia „Europäische Eibe“ (Gartensorten 'Fastigiata', 'Repandens', 'Fastigiata Aurea', 'Fructo-luteo' mit gelben Samenmänteln); vorhandene Dateien `weisstanne.md` und `fichte.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. **Vögel** wie Drosseln fressen die roten Samenmäntel. Den Samen scheiden sie **unverdaut** wieder aus. So pflanzen sie neue Eiben, oft weit weg vom Mutterbaum.
-   - Frage: Wie kommen Eibensamen an neue Orte?
-   - ✔ Vögel fressen die Früchte und scheiden die Samen aus. · ✘ Der Wind trägt die Zapfen fort. · ✘ Sie schwimmen auf Bächen.
-2. **Rehe und Hirsche** vertragen das Eibengift. Sie **fressen junge Eiben** sehr gern ab. Wo es viele Rehe gibt, wachsen darum kaum junge Eiben auf.
-   - Frage: Warum wachsen in manchen Wäldern kaum junge Eiben?
-   - ✔ Rehe fressen sie ab, denn das Gift schadet ihnen nicht. · ✘ Eibensamen keimen nie. · ✘ Junge Eiben vertragen keinen Schatten.
-3. Früher war die Eibe viel häufiger. Ihr **zähes, elastisches Holz** war begehrt für **Langbögen**. Im 16. Jahrhundert wurden aus Bayern und Österreich Hunderttausende Bogenrohlinge verkauft. Außerdem fällten Bauern Eiben, weil sie ihre **Pferde vergifteten**.
+1. Nicht jeder Vogel pflanzt Eiben. **Drosseln und Amseln** schlucken die roten Becher ganz und scheiden den Samen **heil** wieder aus. **Kernbeißer und Kohlmeise** knacken den Samen auf und zerstören ihn. Der **Kleiber** versteckt Samen in Ritzen, und aus vergessenen keimen junge Eiben.
+   - Frage: Welcher Vogel zerstört Eibensamen, statt ihn zu verbreiten?
+   - ✔ der Kernbeißer, der ihn aufknackt · ✘ die Amsel, die die Frucht ganz schluckt · ✘ der Kleiber, der ihn in Ritzen versteckt
+2. **Rehe und Hirsche** fressen junge Eiben gern ab, ohne Schaden zu nehmen. Wo es viel Wild gibt, kommt darum trotz vieler Früchte **kaum Nachwuchs** hoch. Wer junge Eiben pflanzt oder erhalten will, muss sie **einzäunen**.
+   - Frage: Unter einer alten Eibe steht kein einziges junges Bäumchen. Was ist ein häufiger Grund?
+   - ✔ Rehe fressen die jungen Eiben ab · ✘ Alte Eiben tragen nie keimfähige Samen · ✘ Junge Eiben vertragen gar keinen Schatten
+3. Die Eibe war früher viel häufiger. Ihr Holz war so begehrt für **Langbögen**, dass im 16. Jahrhundert aus Bayern und Österreich **Hunderttausende Rohlinge** verkauft wurden. Dazu fällten Bauern Eiben, weil sie **Pferde vergifteten**. Von diesem Raubbau haben sich die Bestände bis heute nicht erholt.
    - Frage: Warum gibt es heute so wenige wilde Eiben?
-   - ✔ Man fällte sie für Bögen und zum Schutz der Pferde. · ✘ Sie sind von selbst ausgestorben, weil es zu kalt wurde. · ✘ Eichhörnchen haben alle Samen gefressen.
+   - ✔ Man fällte sie für Bögen und zum Schutz der Pferde · ✘ Eine Pilzkrankheit hat sie fast vollständig vernichtet · ✘ Es wurde ihnen nach der Eiszeit dauerhaft zu kalt
 
-Quellen: Wikipedia „Europäische Eibe“ (Verbreitung durch Vögel, Samen passieren den Darm; Reh- und Rotwild unempfindlich; Eibenstäbe-Export aus Österreich und Bayern 1521 bis 1567); LWF Bayern „Ursachen des Rückganges der Eibenvorkommen und Möglichkeiten des Schutzes“ (Rehwild verbeißt Eibe stark ohne Schaden, zu hohe Rehwildbestände verhindern die Verjüngung; Langbogen; Aushieb zum Schutz der Pferde); waldwissen.net „Erhaltung der Eibe in Bayern“ (Rückgang durch Langbogennutzung und Giftigkeit für Pferde, Verbiss).
+Quellen: LWF Bayern, LWF Wissen 10 „Eibenfrüchte als Vogelnahrung“ (Drosseln, Kernbeißer, Kohlmeise, Kleiber) und „Ursachen des Rückganges der Eibenvorkommen“ (Verbiss, Zäunung, Langbogen, Aushieb wegen Pferden); Wikipedia „Europäische Eibe“ (Bogenholz-Handel 1521 bis 1567).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. **Erste Hilfe**, wenn jemand Teile der Eibe in den Mund genommen hat: Reste **vorsichtig aus dem Mund** holen, ein Glas **Wasser oder Tee** zu trinken geben und sofort den **Giftnotruf** anrufen. **Kein Erbrechen auslösen**. Hat ein Kind viel gegessen oder zeigt es Beschwerden und der Giftnotruf ist nicht gleich erreichbar: **112**.
    - Frage: Was tust du zuerst, wenn ein Kind auf Eibennadeln gekaut hat?
-   - ✔ Reste aus dem Mund holen, Wasser geben, Giftnotruf anrufen · ✘ das Kind zum Erbrechen bringen · ✘ Milch mit Salz trinken lassen
-2. **Pferde** sind besonders gefährdet: Schon **100 bis 200 Gramm** Nadeln können ein Pferd töten, manchmal **in wenigen Minuten**. Auch **Rinder und Schafe** können sich vergiften. Eiben gehören nicht an **Weidezäune** und Ausläufe.
-   - Frage: Warum gehört eine Eibe nicht an eine Pferdeweide?
-   - ✔ Schon wenige Zweige können ein Pferd töten. · ✘ Pferde mögen den Geruch nicht. · ✘ Eiben nehmen dem Gras das Licht.
-3. Viele Pferde starben, weil jemand **Eibenschnitt** aus dem Garten über den Zaun geworfen hat. Darum: Schnittgut **nie an Tiere verfüttern**, nicht auf **Weiden** oder an Wegränder kippen und außer Reichweite von Kindern lagern. ⚠ Wie man es entsorgt (Biotonne oder Grüngut-Sammelstelle), sagt der örtliche Entsorger.
-   - Frage: Wohin gehört Eibenschnitt aus dem Garten auf keinen Fall?
-   - ✔ auf eine Weide oder über den Zaun zu Tieren · ✘ in die Grüngut-Sammlung nach Absprache · ✘ in einen geschlossenen Sack außer Reichweite von Kindern
+   - ✔ Reste aus dem Mund holen, Wasser geben, Giftnotruf anrufen · ✘ das Kind sofort mit dem Finger zum Erbrechen bringen · ✘ Salzwasser trinken lassen und eine Stunde abwarten
+2. **Pferde** sind besonders gefährdet: Schon **100 bis 200 Gramm** Nadeln können ein Pferd töten, manchmal in **wenigen Minuten**. Auch **Rinder und Schafe** sterben daran. Bei Rindern zeigen sich die Zeichen manchmal erst **Tage später**. Eiben gehören nicht an **Weidezäune** und Ausläufe.
+   - Frage: Eine Kuh hat vor Stunden an einer Eibe gefressen und wirkt gesund. Was gilt?
+   - ✔ Trotzdem sofort den Tierarzt rufen · ✘ Jetzt kann nichts mehr passieren · ✘ Sie braucht nur viel frisches Heu
+3. **Trocknen oder Kochen** macht das Gift **nicht** unschädlich. Welker Heckenschnitt und braune Nadeln sind also genauso gefährlich wie frische. Schnittgut **nie verfüttern** und nie auf Weiden oder an Wegränder kippen. ⚠ Wie man es entsorgt, sagt der örtliche Entsorger.
+   - Frage: Der Eibenschnitt vom letzten Monat ist völlig vertrocknet. Ist er harmlos?
+   - ✔ Nein, das Gift bleibt auch getrocknet wirksam · ✘ Ja, beim Trocknen zerfällt das Gift · ✘ Ja, sobald die Nadeln braun geworden sind
 
-Quellen: BfR „Giftpflanzen im Garten: Europäische Eibe“ (Pflanzenreste aus dem Mund entfernen, Wasser oder Tee, Giftinformationszentrum, bei Kindern mit Beschwerden Notarzt); gesund.bund.de „Erste Hilfe bei Vergiftungen“ (kein Erbrechen auslösen); Wikipedia „Europäische Eibe“ (Pferde 100 bis 200 g Nadeln tödlich, Rinder ab etwa 500 g); LWF Bayern „Ursachen des Rückganges der Eibenvorkommen“ (Tod beim Pferd schon 5 Minuten nach Aufnahme möglich); Bezirksamt Hamburg-Wandsbek, Botanischer Sondergarten „Giftpflanze des Jahres: Eibe“ (Pferdetode durch entsorgtes Schnittgut).
+Quellen: BfR „Giftpflanzen im Garten: Europäische Eibe“; gesund.bund.de „Erste Hilfe bei Vergiftungen“; Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Trocknen und Kochen ändern den Gehalt nicht; verzögerte Zeichen beim Rind); Wikipedia „Europäische Eibe“ (Dosis beim Pferd); Bezirksamt Hamburg-Wandsbek „Giftpflanze des Jahres: Eibe“ (Pferdetode durch Schnittgut).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Meinung: **„Was das Reh frisst, ist auch für mein Vieh gut.“** Prüfen: Bei der Eibe ist das ein **tödlicher Irrtum**. Rehe und Hirsche vertragen das Gift, **Pferde, Rinder und Schafe** aber nicht.
    - Frage: Rehe fressen Eiben ohne Schaden. Was folgt daraus für Pferde?
-   - ✔ Nichts, für Pferde bleibt die Eibe tödlich giftig. · ✘ Dann dürfen Pferde sie auch fressen. · ✘ Pferde vertragen sie sogar besser als Rehe.
-2. Eibenholz ist hart, zäh und lässt sich schön schnitzen und drechseln. Aber auch das **Holz ist giftig**: Beim Sägen, Schleifen und Drechseln trägt man eine **Staubmaske** und saugt den Staub ab. ⚠ Aus Eibe macht man darum keine **Kochlöffel, Brettchen oder Becher**. Wofür man die Eibe früher und heute als Arznei nutzt, erfährst du in der Heilkunde.
+   - ✔ Nichts, für Pferde bleibt die Eibe tödlich · ✘ Dann dürfen Pferde sie auch fressen · ✘ Pferde vertragen sie sogar noch besser
+2. Die alten **Bogenbauer** nutzten zwei Holzschichten in einem Stab. Das gelbliche **Splintholz** außen lässt sich gut **dehnen** und kam auf die Vorderseite. Das rotbraune **Kernholz** hält **Druck** aus und zeigte zum Schützen. So hat die Eibe den verleimten Bogen schon von Natur aus eingebaut.
+   - Frage: Welche Holzschicht zeigt beim Eibenbogen vom Schützen weg?
+   - ✔ der helle, dehnbare Splint · ✘ der dunkle, druckfeste Kern · ✘ die abgeschälte äußere Rinde
+3. Eibenholz lässt sich schön schnitzen und drechseln, aber auch das **Holz ist giftig**. Beim Sägen und Schleifen trägt man eine **Staubmaske** und saugt den Staub ab. Aus Eibe macht man keine **Kochlöffel, Brettchen oder Becher**.
    - Frage: Was beachtest du, wenn du Eibenholz bearbeitest?
-   - ✔ Staubmaske tragen und keine Küchengeräte daraus machen · ✘ nichts, nur die Nadeln sind giftig · ✘ das Holz in Milch einlegen, dann ist es harmlos
-3. Ein alter Gärtner-Handgriff: Die Eibe verträgt **sehr starken Rückschnitt** und treibt sogar aus **altem Holz** und aus dem Stumpf wieder aus. Darum eignet sie sich so gut für **Hecken**. Beim Schneiden trägt man **Handschuhe** und räumt jeden Zweig weg.
-   - Frage: Was kann die Eibe nach starkem Rückschnitt?
-   - ✔ aus altem Holz wieder austreiben · ✘ gar nichts, sie stirbt sofort · ✘ nur noch Zapfen bilden
+   - ✔ Staubmaske tragen und kein Küchengerät daraus machen · ✘ Nichts, denn giftig sind nur Nadeln und Samen · ✘ Das Holz vorher einen Tag in Milch einlegen
 
-Quellen: LWF Bayern „Ursachen des Rückganges der Eibenvorkommen“ (Rehwild verbeißt ungefährdet, Pferde tödlich gefährdet); Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich; Ausschlagfähigkeit aus Stöcken und Wurzeln); BfR „Giftpflanzen im Garten: Europäische Eibe“; hausjournal.net „Eigenschaften von Eibenholz“ (Holz giftig, keine Gegenstände mit Lebensmittelkontakt, Schutzkleidung und Maske; gut zu sägen, schnitzen und drechseln); bau.de Forum Bio „Ungesundes Holz“ (Staub giftiger Hölzer wie Eibe nicht einatmen).
+Quellen: Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich); Universität Göttingen, „Wie es unter der Rinde aussieht: Eibe“ (Splint zugbelastbar, Kern druckbelastbar, Bogenbau); hausjournal.net „Eigenschaften von Eibenholz“ (Holz giftig, kein Lebensmittelkontakt, Maske); BfR „Giftpflanzen im Garten: Europäische Eibe“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Wild wachsende Eiben** sind nach der **Bundesartenschutzverordnung besonders geschützt**. Man darf sie nicht ausgraben, beschädigen oder Zweige abschneiden. ⚠ In der Roten Liste Deutschlands von 2018 steht die Eibe auf der **Vorwarnliste**, in einigen Bundesländern gilt sie noch als **gefährdet**.
-   - Frage: Darfst du eine wilde Eibe aus dem Wald für deinen Garten ausgraben?
-   - ✔ Nein, wild wachsende Eiben sind besonders geschützt. · ✘ Ja, wenn sie klein ist. · ✘ Ja, im Winter ist das erlaubt.
-2. Junge Eiben im Wald stehen oft in **Zäunen** oder Schutzhüllen, damit Rehe sie nicht abfressen. Diese Schutzmaßnahmen lässt man **in Ruhe**. Ohne sie kommen in vielen Wäldern keine jungen Eiben hoch.
-   - Frage: Warum stehen junge Eiben im Wald oft hinter einem Zaun?
-   - ✔ als Schutz vor Rehen, die sie abfressen · ✘ weil sie sonst weglaufen · ✘ damit niemand ihre Zapfen stiehlt
-3. Wer Kindern die Eibe zeigt, bringt ihnen eine einfache Regel bei: **„Weicher Nadelbaum ohne Zapfen, mit roten Bechern: nicht in den Mund.“** Dazu gehört, dass jedes Kind weiß, wie man **Hilfe ruft** (Giftnotruf oder 112).
-   - Frage: Welche Regel lernen Kinder bei der Eibe?
-   - ✔ Weicher Nadelbaum ohne Zapfen, mit roten Bechern: nicht in den Mund. · ✘ Rote Früchte an Nadelbäumen sind immer süß und gesund. · ✘ Nadeln kauen ist bei allen Bäumen ungefährlich.
+1. Die Gifte der Eibe, die **Taxine**, blockieren am **Herzmuskel** die Kanäle für **Natrium und Calcium**. Das sind die winzigen Schleusen, die den Herzschlag takten. Der Puls wird **unregelmäßig und langsam** und das Herz kann stehen bleiben. Ein **Gegengift gibt es nicht**, darum zählt jede Minute.
+   - Frage: Wie wirkt das Eibengift vor allem?
+   - ✔ Es stört den Takt des Herzens · ✘ Es löst die roten Blutkörperchen auf · ✘ Es verätzt nur die Haut und die Lippen
+2. Alte Eiben werden oft **falsch eingeschätzt**. Stirbt der Stamm innen ab, wachsen ringsum neue Triebe hoch und **verschmelzen** zu einem sogenannten **Scheinstamm**. Ein dicker oder hohler Stamm verrät darum das Alter nicht sicher. Selbst Fachleute geben bei sehr alten Eiben oft eine **weite Spanne** an.
+   - Frage: Warum ist das Alter einer sehr alten Eibe schwer zu bestimmen?
+   - ✔ Ihr Stamm kann aus verwachsenen Trieben bestehen · ✘ Eiben bilden überhaupt keine Jahrringe aus · ✘ Sie wirft jedes Jahr ihre ganze Rinde ab
+3. **Wild wachsende Eiben** sind nach der **Bundesartenschutzverordnung besonders geschützt**: nicht ausgraben, nicht beschädigen, keine Zweige schneiden. Auch die **Zäune** um junge Eiben lässt man in Ruhe. ⚠ Die Rote Liste von 2018 führt die Eibe auf der **Vorwarnliste**, manche Bundesländer noch als **gefährdet**.
+   - Frage: Darfst du eine kleine wilde Eibe für deinen Garten ausgraben?
+   - ✔ Nein, wild wachsende Eiben sind geschützt · ✘ Ja, solange sie kleiner als ein Meter ist · ✘ Ja, aber nur in den Wintermonaten
 
-Quellen: Wikipedia „Europäische Eibe“ (wild lebende Vorkommen seit 1987 nach der Bundesartenschutzverordnung besonders geschützt); waldwissen.net „Erhaltung der Eibe in Bayern“ (alle wild lebenden Eibenpopulationen besonders geschützt nach BArtSchV, in Deutschland und Bayern Rote-Liste-Art); Rote-Liste-Zentrum, Rote Liste der Farn- und Blütenpflanzen 2018 (Taxus baccata: Vorwarnliste, vorher gefährdet); LWF Bayern „Ursachen des Rückganges der Eibenvorkommen“ (zu hohe Rehwildbestände verhindern die Verjüngung, Schutz durch Zäunung); BfR „Giftpflanzen im Garten: Europäische Eibe“.
+Quellen: Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Taxine blockieren Natrium- und Calciumkanäle); waldwissen.net „Die Eibe (Taxus baccata)“ (Scheinstämme, hohes Alter); echo24.de zur Altersbestimmung einer Allgäuer Eibe per Bohrspan (Spanne 900 bis 1.300 Jahre); Rote Liste der Farn- und Blütenpflanzen 2018; Wikipedia „Europäische Eibe“ (BArtSchV).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen. Den Eintrag in der Anlage 1 der Bundesartenschutzverordnung konnte ich nicht direkt lesen, die Seite war nicht erreichbar.)
+(Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

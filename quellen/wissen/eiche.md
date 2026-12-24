@@ -43,53 +43,53 @@ Quellen: Universität Bayreuth, Artenkenntnis; LWF Bayern „Trauben- oder Stiel
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Eiche ist eines der **artenreichsten Zuhause** im Wald: An Eichen leben über 400 Insektenarten, darunter mehr als 40 Gallwespen-Arten, und in Mitteleuropa über **1.000 Käferarten**.
    - Frage: Warum ist eine alte Eiche so wertvoll für die Natur?
-   - ✔ Sehr viele Tierarten leben an ihr. · ✘ Weil sie nie Blätter verliert. · ✘ Weil kein Tier an ihr leben kann.
-2. Der **Eichelhäher** versteckt im Herbst Eicheln im Boden als Wintervorrat. Viele findet er nicht wieder, und daraus wachsen **neue Eichen**. So pflanzt der Vogel den Wald.
-   - Frage: Wie hilft der Eichelhäher der Eiche?
-   - ✔ Er versteckt Eicheln, aus vergessenen wachsen neue Eichen. · ✘ Er fällt alte Eichen. · ✘ Er frisst nur die Blätter.
-3. Eicheln sind im Winter eine **wichtige Nahrung für Wildschweine**, Rehe, Eichhörnchen und Mäuse. Nach einem Mastjahr kommen viele Tiere gut durch den Winter.
-   - Frage: Für welche Tiere sind Eicheln im Winter wichtig?
-   - ✔ für Wildschweine, Eichhörnchen und Mäuse · ✘ für Fische · ✘ für kein Tier
+   - ✔ Sehr viele Tierarten leben an ihr · ✘ Sie behält im Winter alle Blätter · ✘ Sie hält jedes Insekt von sich fern
+2. Der **Eichelhäher** versteckt im Herbst Eicheln im Boden. Die Vorräte, die er nicht wieder holt, keimen. So kommen junge Eichen an Stellen hoch, wo weit und breit **kein Elternbaum** steht, etwa in reinen Nadelwäldern. Förster nutzen diese kostenlose Saat.
+   - Frage: Im Fichtenwald steht plötzlich eine junge Eiche. Wer hat sie wohl gepflanzt?
+   - ✔ ein Eichelhäher mit seinem Vorrat · ✘ der Wind, der die Eicheln weit trägt · ✘ ein Borkenkäfer unter der Rinde
+3. Ein **Eichensterben** hat meist **mehrere Ursachen** nacheinander. Erst schwächen Dürre, Frost, **Raupenfraß** oder Mehltau den Baum. Dann geben ihm der **Eichenprachtkäfer** und der **Hallimasch** den Rest.
+   - Frage: Wie kommt es meist zum Absterben von Eichen?
+   - ✔ Mehrere Belastungen schwächen sie nacheinander · ✘ Ein einziger Schädling tötet gesunde Bäume sofort · ✘ Zu viele Eicheln kosten sie in einem Jahr das Leben
 
-Quellen: waldwissen.net „In und an der Eiche“; LWF Bayern „Eichenwälder in FFH-Gebieten“; Kanton Aargau „Nahrungsnetz Eiche“; Lehrpfad Luttertal Bielefeld „Eiche“.
+Quellen: waldwissen.net „In und an der Eiche“, „Eichenschäden“ (Ursachenkomplex); Kanton Aargau „Nahrungsnetz Eiche“; LWF Bayern „Eichenwälder in FFH-Gebieten“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Eicheln kann man **essbar machen**: schälen, zerkleinern und **ein bis zwei Tage in Wasser** legen. Das Wasser oft wechseln, bis es **klar bleibt**. Dann sind die Gerbstoffe ausgewaschen.
-   - Frage: Wie macht man Eicheln essbar?
-   - ✔ lange wässern, bis das Wasser klar bleibt · ✘ einfach roh essen · ✘ kurz in der Sonne trocknen
-2. Gewässerte Eicheln werden getrocknet und gemahlen. Das **Eichelmehl** mischt man etwa 1:1 mit Weizenmehl. Geröstet wird daraus **Eichelkaffee**, der kein Koffein enthält.
-   - Frage: Was kann man aus gewässerten Eicheln machen?
-   - ✔ Eichelmehl und Eichelkaffee · ✘ Butter · ✘ Zucker
-3. **Eichenholz** ist sehr hart und schwer. Als Brennholz muss es **mindestens zwei bis drei Jahre** trocknen, bis die Restfeuchte unter 20 % liegt. Sonst qualmt und glimmt es nur.
-   - Frage: Wie lange muss Eichenholz als Brennholz trocknen?
-   - ✔ mindestens zwei bis drei Jahre · ✘ zwei Tage · ✘ gar nicht
+1. Eicheln werden **essbar**, wenn die Gerbstoffe heraus sind: schälen, zerkleinern und **ein bis zwei Tage wässern**, das Wasser oft wechseln, bis es **klar bleibt** und nichts mehr bitter schmeckt. Danach trocknen und mahlen für **Mehl** oder rösten für **Eichelkaffee**.
+   - Frage: Woran merkst du, dass die Eicheln genug gewässert sind?
+   - ✔ Das Wasser bleibt klar und sie sind nicht mehr bitter · ✘ Die Eicheln sind außen schwarz geworden · ✘ Das Wasser ist dunkelbraun und riecht kräftig
+2. **Eichen-Brennholz** trocknet langsam. Gespalten braucht es **mindestens zwei bis drei Jahre**, bis die Restfeuchte unter **20 %** liegt. Vorher qualmt und glimmt es nur und verrußt den Kamin.
+   - Frage: Wann ist Eichenholz reif für den Ofen?
+   - ✔ nach zwei bis drei Jahren Trocknen · ✘ gleich nach dem Spalten im Herbst · ✘ nach ein paar Wochen in der Sonne
+3. Eichenholz neigt beim Trocknen zum **Reißen und Verziehen**. Bohlen trocknet man darum **sehr langsam** und schattig. Die **Stirnseiten**, also die Schnittflächen an den Enden, streicht man ein, weil dort das Wasser am schnellsten entweicht.
+   - Frage: Wie verhinderst du Risse an frischen Eichenbohlen?
+   - ✔ Enden einstreichen und langsam im Schatten trocknen · ✘ in die pralle Sonne legen und oft wenden · ✘ gleich neben dem heißen Ofen stapeln
 
-Quellen: Ökotest „Kann man Eicheln essen?“; Utopia „Eicheln zubereiten“; Gelbe Seiten Ratgeber „Eicheln essen“; LWF Bayern Merkblatt 20 „Scheitholz“ (2025); hausjournal.net „Eiche oder Buche als Brennholz“.
+Quellen: Ökotest „Kann man Eicheln essen?“; Utopia „Eicheln zubereiten“; LWF Bayern Merkblatt 20 „Scheitholz“; LWF Wissen 75 „Das Holz der Eiche: Eigenschaften und Verwendung“ (Rissneigung, schonende Trocknung, Stirnflächen-Schutz).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus **Galläpfeln** der Eiche machte man jahrhundertelang **Eisengallus-Tinte**. Gallwespen lassen diese Kugeln an Blättern wachsen. Gemahlen, gekocht und mit Eisen-Vitriol vermischt, wird daraus schwarze, sehr haltbare Tinte für Urkunden.
-   - Frage: Woraus machte man früher haltbare Tinte?
-   - ✔ aus Galläpfeln der Eiche · ✘ aus Eicheln und Milch · ✘ aus Eichenblättern und Salz
-2. Die Bauernregel „Viel Eicheln im September, viel Schnee im Dezember“ ist **nicht verlässlich**. Wie viele Früchte ein Baum trägt, hängt vom Wetter und Zustand des Baumes ab, nicht vom kommenden Winter.
-   - Frage: Kündigen viele Eicheln einen strengen Winter an?
-   - ✔ Nein, darauf ist kein Verlass. · ✘ Ja, immer. · ✘ Ja, aber nur bei Stieleichen.
-3. Bis ins Mittelalter trieb man **Schweine zur Eichelmast** in den Wald. Darum heißen Eicheln und Bucheckern im Forst bis heute „**Mast**“, und ein Jahr mit sehr vielen davon „Mastjahr“.
-   - Frage: Woher kommt das Wort „Mastjahr“?
-   - ✔ von der Schweinemast mit Eicheln im Wald · ✘ vom Schiffsmast · ✘ von einem Feiertag
+1. Aus **Galläpfeln** machte man jahrhundertelang **Eisengallus-Tinte**. Die Kugeln an den Blättern wachsen durch **Gallwespen** und sind voll **Gerbstoff**. Zerstoßen, ausgezogen und mit **Eisenvitriol** vermischt, entsteht daraus schwarze, sehr haltbare Tinte.
+   - Frage: Was braucht man neben Galläpfeln für die alte Urkundentinte?
+   - ✔ Eisenvitriol, ein Eisensalz · ✘ Kalk, der von der Hauswand stammt · ✘ Essig mit zerstoßenen Eicheln
+2. Alte Meinung: **„Eiche hält ewig.“** Prüfen: Nur das dunkle **Kernholz** ist sehr haltbar, und vor allem **unter Wasser**. In **feuchter Erde** fault auch Eiche, in Versuchen schneller als ihr guter Ruf erwarten lässt. Pfosten hält man darum möglichst **vom Boden weg**.
+   - Frage: Wo ist Eichenholz am ehesten gefährdet?
+   - ✔ im ständigen Kontakt mit feuchter Erde · ✘ völlig unter Wasser ohne Luft · ✘ trocken im Dachstuhl eines Hauses
+3. Bis ins Mittelalter und länger trieb man **Schweine zur Eichelmast** in den Wald. Daher stammt das Wort **Mastjahr** für ein Jahr mit sehr vielen Früchten. ⚠ Die Bauernregel, dass viele Eicheln einen **harten Winter** ankündigen, ist nicht verlässlich.
+   - Frage: Was zeigen besonders viele Eicheln wirklich an?
+   - ✔ ein Mastjahr, nicht den kommenden Winter · ✘ dass sicher viel Schnee fallen wird · ✘ dass die Eiche bald absterben wird
 
-Quellen: Planet Wissen „Alte Rezeptur für die Eisengallustinte“; Spektrum Lexikon „Gallen“; MEMO 13 (2026), Oltrogge zu mittelalterlichen Tintenrezepten; Bauernregel-Sammlung FH Münster; Stuttgarter Zeitung / DWD zu Bauernregeln; Spektrum Lexikon der Biologie „Mast“; waldwissen.net „Schweinemast unter Eichen“.
+Quellen: Planet Wissen „Alte Rezeptur für die Eisengallustinte“; Spektrum Lexikon „Gallen“ und „Mast“; LWF Wissen 75 „Das Holz der Eiche“ (Kernholz unter Wasser fast unbegrenzt haltbar; Haltbarkeit bei Erdkontakt umstritten, Prüfungen von Brischke u. a. 2009); waldwissen.net „Schweinemast unter Eichen“; DWD zu Bauernregeln.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Alte Eichen mit Höhlen und totem Holz sind **Habitatbäume**. Sie sollen stehen bleiben, auch wenn sie nicht mehr schön aussehen. Darin wohnen Spechte, Fledermäuse und seltene Käfer.
-   - Frage: Was macht man mit einer alten Eiche voller Höhlen?
-   - ✔ stehen lassen, sie ist ein wichtiges Zuhause · ✘ sofort fällen · ✘ die Höhlen zumauern
-2. Einen Befall mit **Eichenprozessionsspinnern** meldet man im Wald dem **Förster**, an Wegen, Schulen oder Spielplätzen dem **Ordnungs- oder Gesundheitsamt**. Nester entfernen nur Fachleute, nie selbst abbrennen oder abspritzen.
-   - Frage: Wer entfernt Nester des Eichenprozessionsspinners?
-   - ✔ nur Fachleute · ✘ jeder mit dem Gartenschlauch · ✘ man brennt sie selbst ab
-3. Die **Traubeneiche** kommt mit **Trockenheit** besser zurecht als viele andere Bäume. Darum pflanzen Förster sie heute oft, um Wälder fit für heißere Sommer zu machen.
-   - Frage: Warum pflanzt man heute gern Traubeneichen?
-   - ✔ weil sie Trockenheit besser verträgt · ✘ weil sie am schnellsten verbrennt · ✘ weil sie keine Blätter hat
+1. Alte Eichen mit **Höhlen und totem Holz** sind **Habitatbäume**, also Wohnbäume. Darin leben Spechte, Fledermäuse und seltene Käfer. Sie sollen stehen bleiben. An Wegen klärt der Eigentümer mit Fachleuten, ob man **tote Äste** entfernt, statt den Baum zu fällen.
+   - Frage: Was ist bei einer alten Höhlen-Eiche an einem Weg der beste Schritt?
+   - ✔ Fachleute prüfen lassen und eher Äste kürzen · ✘ sofort den ganzen Baum fällen lassen · ✘ alle Höhlen mit Bauschaum verschließen
+2. **D-förmige Löcher** in der Rinde, etwa 3 bis 4 mm groß, sind die Ausfluglöcher des **Zweipunkt-Eichenprachtkäfers**. Von **Spechten abgeschlagene Rinde** ist ein weiteres Zeichen. Dunkler **Schleimfluss allein** beweist nichts, er ist oft eine Abwehr kräftiger Bäume.
+   - Frage: Welche Lochform verrät den Eichenprachtkäfer?
+   - ✔ kleine D-förmige Löcher · ✘ große quadratische Löcher · ✘ sternförmige Risse ohne Loch
+3. Nester des **Eichenprozessionsspinners** entfernen nur **Fachleute**, nie selbst abbrennen oder abspritzen. Im Wald meldet man den Befall dem **Förster**, an Wegen, Schulen oder Spielplätzen dem **Ordnungs- oder Gesundheitsamt**.
+   - Frage: Am Spielplatz hängt ein Gespinstnest an der Eiche. Was tust du?
+   - ✔ Abstand halten und dem Amt melden · ✘ das Nest mit dem Gartenschlauch abspritzen · ✘ das Nest mit einer Flamme abbrennen
 
-Quellen: waldwissen.net „In und an der Eiche“ (Habitatbäume); NABU „Wie gefährlich sind Eichenprozessionsspinner?“ (Meldung bei Förster); Region Hannover und Stadt Berlin (Meldung an Ämter); Stiftung Warentest „Eichenprozessionsspinner“ (nicht abspritzen oder abbrennen); LWF Bayern „Traubeneiche und Stieleiche – zwei ungleiche Schwestern“ (Trockenheit).
+Quellen: waldwissen.net „In und an der Eiche“ (Habitatbäume), „Der Zweipunktige Eichenprachtkäfer“ (D-förmige Ausfluglöcher, Spechtabschläge, Schleimfluss als Abwehr); NABU „Wie gefährlich sind Eichenprozessionsspinner?“; Stiftung Warentest „Eichenprozessionsspinner“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

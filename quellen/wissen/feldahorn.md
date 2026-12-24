@@ -42,54 +42,54 @@ Quellen: vorhandene Datei `bergahorn.md` (Spitzahorn mit spitzen Zähnen und Mil
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Feldahorn verträgt **Hitze und Trockenheit** besser als viele andere Bäume. Er wächst sogar in heißen **Innenstädten**. Darum gilt er als Baum, der mit dem **Klimawandel** gut zurechtkommen kann.
-   - Frage: Warum pflanzt man den Feldahorn gern in Zeiten des Klimawandels?
-   - ✔ Er verträgt Hitze und Trockenheit gut. · ✘ Er braucht jeden Tag viel Regen. · ✘ Er wächst nur im Schatten unter Fichten.
-2. In der Blüte sitzt ein **Nektar-Polster** (eine kleine Scheibe am Blütenboden). Darum besuchen **Insekten** die Blüten und bestäuben sie. Die Raupen mehrerer **Schmetterlinge** fressen an seinen Blättern. Eine Hecke mit Feldahorn ist also **Futterplatz** für viele Tiere.
-   - Frage: Warum besuchen Insekten die Blüten des Feldahorns?
-   - ✔ Die Blüte bietet ihnen Nektar. · ✘ Die Blüte ist ein Nest aus Wachs. · ✘ Insekten meiden den Feldahorn völlig.
-3. Der Feldahorn **schlägt aus dem Stock wieder aus**: Schneidet man ihn ab, treibt er neu. Darum wächst er oft **mehrstämmig** und eignet sich gut für **Hecken**, die man immer wieder schneidet. Er bildet zusammen mit der **Hainbuche** viele Waldränder.
-   - Frage: Was passiert, wenn man einen Feldahorn in der Hecke auf den Stock setzt?
-   - ✔ Er treibt aus dem Stumpf wieder aus. · ✘ Er stirbt immer sofort ab. · ✘ Er wird zu einem Nadelbaum.
+   - Frage: Warum pflanzt man den Feldahorn gern an heißen Standorten?
+   - ✔ Er verträgt Hitze und Trockenheit gut · ✘ Er braucht jeden Tag viel Wasser · ✘ Er wächst nur im Schatten von Fichten
+2. Kleine **Hörnchen, Beutel oder Körnchen** auf den Blättern sind meist **Gallen von winzigen Milben**. Jede Milbenart baut ihre eigene Form. Das sieht krank aus, schadet dem Baum aber **kaum**. Spritzen ist nicht nötig.
+   - Frage: Du siehst kleine Hörnchen auf den Feldahorn-Blättern. Was tust du?
+   - ✔ nichts, die Gallen schaden kaum · ✘ den Baum gleich fällen und verbrennen · ✘ alle Blätter mit Gift einsprühen
+3. Der Feldahorn **schlägt aus dem Stock wieder aus**: Schneidet man ihn ab, treibt er neu und wird **mehrstämmig**. Darum hält er in Hecken und an Waldrändern auch wiederholten Schnitt aus.
+   - Frage: Was passiert, wenn man einen Feldahorn auf den Stock setzt?
+   - ✔ Er treibt aus dem Stumpf neu aus · ✘ Er stirbt in jedem Fall sofort ab · ✘ Er wächst als einzelner Stamm weiter
 
-Quellen: NW-FVA, Poster „Baum des Jahres 2015: Feldahorn“ (trockenheits- und hitzetolerant, eine der wenigen Gehölzarten für extreme Innenstadtstandorte); LWF Wissen 77, Aas (Diskus als scheibenförmiges Nektarium, Insektenbestäubung; starkes Stockausschlagvermögen, oft mehrstämmig); Wikipedia „Feld-Ahorn“ (Raupen-Futterpflanze mehrerer Schmetterlingsarten; Hecken- und Stadtbaum); Baum des Jahres, Material zum Feldahorn (wichtiger Teil des Waldrandes neben der Hainbuche).
+Quellen: NW-FVA, Poster „Baum des Jahres 2015: Feldahorn“; waldwissen.net „Schadorganismen am Feldahorn“ (Gallmilben, meist nur äußerlicher Schaden); LWF Wissen 77, Aas „Der Feldahorn“ (Stockausschlag).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Für eine **Hecke im eigenen Garten** ist der Feldahorn gut geeignet: Er ist heimisch, **schnittverträglich** und braucht wenig Wasser. Geschnitten wird **außerhalb der Brutzeit**. Vorher schaut man immer nach **Vogelnestern**.
-   - Frage: Was prüfst du, bevor du eine Feldahorn-Hecke schneidest?
-   - ✔ ob Vögel darin brüten · ✘ ob es gerade regnet, denn dann wächst sie schneller · ✘ ob die Blätter schon gelb sind
-2. Das Holz ist **hart, dicht und zäh**. Früher machte man daraus **Werkzeugstiele**, gedrechselte Teile und kleine Möbelstücke. Es brennt gut als **Brennholz**. Im Freien ist es aber **nicht dauerhaft** und fault schnell, also nicht für Zaunpfähle nehmen.
-   - Frage: Wofür eignet sich Feldahornholz NICHT gut?
-   - ✔ für Zaunpfähle draußen im feuchten Boden · ✘ für Werkzeugstiele · ✘ als Brennholz
-3. ⚠ Wer **in der freien Landschaft** (also nicht im Garten) Sträucher und Bäume pflanzt, braucht seit 2020 Pflanzen aus **gebietseigener Herkunft**, also aus der eigenen Gegend. Frag in einer **Baumschule** nach „gebietseigenen Gehölzen“. Ausnahmen und Regeln fragt man bei der **Naturschutzbehörde** nach.
-   - Frage: Welche Feldahorne pflanzt man in einer Hecke am Feldrand?
-   - ✔ Pflanzen aus gebietseigener Herkunft · ✘ irgendwelche Pflanzen aus einem fernen Land · ✘ am besten nur Ziersorten mit roten Blättern
+1. Sein Holz ist **schwerer und härter** als das von Berg- und Spitzahorn und **arbeitet wenig**, verzieht sich also kaum. Draußen ist es aber **nicht dauerhaft**. Es eignet sich für Stiele, Drechselarbeiten und als Brennholz, nicht für Zaunpfähle.
+   - Frage: Welches Werkstück passt gut zum Feldahornholz?
+   - ✔ ein gedrechselter Griff für drinnen · ✘ ein Zaunpfosten im nassen Boden · ✘ eine Bank, die immer im Regen steht
+2. Unten am Stamm bildet der Feldahorn oft **Maserholz** mit welliger Zeichnung. Es ist für **Furniere und Drechselstücke** sehr gefragt. Wer so einen Stamm fällt, verfeuert das untere Stück nicht gleich, sondern zeigt es einem **Drechsler**.
+   - Frage: Wo steckt beim Feldahorn oft das schön gemaserte Holz?
+   - ✔ im unteren Teil des Stamms · ✘ in den dünnen Spitzen der Krone · ✘ in den geflügelten Früchten
+3. ⚠ Wer **in der freien Landschaft** pflanzt, also nicht im Garten, braucht seit 2020 Pflanzen aus **gebietseigener Herkunft**. In der Baumschule fragt man nach „gebietseigenen Gehölzen“. Ausnahmen klärt die **Naturschutzbehörde**.
+   - Frage: Welche Feldahorne pflanzt man in eine Hecke am Feldrand?
+   - ✔ Pflanzen aus gebietseigener Herkunft · ✘ möglichst Pflanzen aus fernen Ländern · ✘ am besten rotblättrige Ziersorten
 
-Quellen: Wikipedia „Feld-Ahorn“ (Holz dicht und hart, für Möbel, Drechslerei, Axtstiele und Brennholz, im Außenbereich nicht dauerhaft; Hecken- und Stadtbaum); LWF Wissen 77, Beiträge „Das Holz des Feldahorns“ und „Der Feldahorn und seine Sorten in der Stadt“; Bundesnaturschutzgesetz § 39 Abs. 5 (Schnittverbot vom 1. März bis 30. September für Hecken außerhalb von Gärten) und § 44 (Nester geschützt); Bundesnaturschutzgesetz § 40 Abs. 1 (seit 1. März 2020 in der freien Natur nur Gehölze innerhalb ihrer Vorkommensgebiete). ⚠ Den Gesetzestext auf gesetze-im-internet.de konnte ich heute nicht öffnen (Seite nicht erreichbar); Ausnahmen (z. B. Forst) bitte bei der Behörde prüfen.
+Quellen: LWF Wissen 77, „Das Holz des Feldahorns: Eigenschaften und Verwendung“ (Rohdichte, geringes Arbeiten, Maserwuchs); Wikipedia „Feld-Ahorn“ (nicht dauerhaft im Außenbereich); Bundesnaturschutzgesetz § 40 Abs. 1.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Brauch: Feldahorn-Hecken wurden immer wieder **„auf den Stock gesetzt“**, also knapp über dem Boden abgeschnitten. So bekam man **Brennholz** und Stangen, und die Hecke wuchs **dicht** nach. Prüfen: Das funktioniert, weil der Feldahorn gut **wieder austreibt**. Erlaubt ist es außerhalb von Gärten nur vom **1. Oktober bis Ende Februar**, und nur abschnittsweise, damit die Tiere Deckung behalten.
+1. Alter Brauch: Feldhecken **„auf den Stock setzen“**, also knapp über dem Boden abschneiden. So gab es Brennholz, und die Hecke wuchs dicht nach. Außerhalb von Gärten ist das nur vom **1. Oktober bis Ende Februar** erlaubt, am besten **abschnittsweise**, damit Tiere Deckung behalten.
    - Frage: Wann darf man eine Feldhecke auf den Stock setzen?
-   - ✔ vom 1. Oktober bis Ende Februar · ✘ mitten in der Brutzeit im Mai · ✘ nur an Weihnachten
-2. Alte Meinung: **„Ahorn ist Ahorn.“** Prüfen: Das ist ein gefährlicher Irrtum. Wer früher Laub als **Viehfutter** schnitt oder heute Tiere auf eine Weide stellt, muss die Ahorne **auseinanderhalten**: Der **Bergahorn** ist für **Pferde** gefährlich, beim Feldahorn fand man das Gift nicht.
+   - ✔ vom 1. Oktober bis Ende Februar · ✘ vom 1. April bis Ende Juni · ✘ nur in den heißen Sommerwochen
+2. Alte Meinung: **„Ahorn ist Ahorn.“** Prüfen: Das ist ein gefährlicher Irrtum. Der **Bergahorn** enthält ein Gift, das für **Pferde** tödlich sein kann. Beim Feldahorn fand man es **nicht**. An der Weide muss man beide **auseinanderhalten**.
    - Frage: Warum ist die Meinung „Ahorn ist Ahorn“ gefährlich?
-   - ✔ Der Bergahorn ist für Pferde giftig, der Feldahorn nicht. · ✘ Weil alle Ahorne gleich giftig für Menschen sind. · ✘ Weil Ahorne nur im Winter wachsen.
-3. Alte Regel: **„Eine Hecke am Feld schützt den Acker.“** Prüfen: Das stimmt. Hecken **bremsen den Wind**, halten den Boden fest und bieten **Nützlingen** wie Vögeln und Insekten einen Platz. Der Feldahorn ist einer der typischen Heckenbäume dafür.
-   - Frage: Was bringt eine Hecke mit Feldahorn am Acker?
-   - ✔ Sie bremst den Wind und bietet Nützlingen einen Platz. · ✘ Sie zieht nur Schädlinge an und sonst nichts. · ✘ Sie macht den Boden immer trockener als ohne Hecke.
+   - ✔ Bergahorn kann Pferde vergiften, Feldahorn nicht · ✘ Alle Ahorne sind für Menschen gleich giftig · ✘ Der Feldahorn ist für Pferde der gefährlichste
+3. Alte Regel: **„Eine Hecke am Feld schützt den Acker.“** Prüfen: Das stimmt. Hecken **bremsen den Wind**, halten den Boden fest und bieten **Nützlingen** Platz. Am besten **mehrreihig** mit vielen heimischen Arten, etwa Feldahorn, Hainbuche, Schlehe und Weißdorn.
+   - Frage: Wie legt man eine gute neue Schutzhecke an?
+   - ✔ mehrreihig mit vielen heimischen Arten · ✘ als eine Reihe aus fremden Ziersträuchern · ✘ als Zaun mit nur einer einzigen Baumart
 
-Quellen: LWF Wissen 77, Aas (seit jeher in Hecken und Feldgehölzen gepflanzt, starkes Stockausschlagvermögen); Bundesnaturschutzgesetz § 39 Abs. 5 Satz 1 Nr. 2 (wie in `salweide.md`: Verbot vom 1. März bis 30. September, schonende Pflegeschnitte erlaubt); vorhandene Datei `bergahorn.md` (Hypoglycin A im Bergahorn, nicht im Feldahorn); LfL Bayern, Merkblatt „Hecken und Biodiversität“ (2019: Schutz vor Bodenerosion, Windschutz, weniger Stoffeinträge) und LfL-Information „Hecken, Feldgehölze und Säume“ (2020: Nahrungsbiotop, Brutplatz, Winterquartier). Als kleine Beigabe: Der alte Name **Maßholder** wird oft mit „Speise“ erklärt, weil man die Blätter früher eingesäuert haben soll. ⚠ Das ist nicht sicher belegt. Der Feldahorn war **Baum des Jahres 2015**.
+Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (wie in `salweide.md`); vorhandene Datei `bergahorn.md` (Hypoglycin A); LfL Bayern „Hecken und Biodiversität“ (2019) und „Hecken, Feldgehölze und Säume“ (2020).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Viele alte **Feldhecken** sind in den letzten Jahrzehnten verschwunden. Wer eine Hecke hat, **pflegt** sie abschnittsweise und reißt sie nicht ganz heraus. Hecken außerhalb von Gärten sind in manchen Bundesländern zusätzlich als **Biotop geschützt**. ⚠ Was genau gilt, sagt die Naturschutzbehörde.
-   - Frage: Wie pflegst du eine alte Feldhecke richtig?
-   - ✔ abschnittsweise und im Winterhalbjahr · ✘ alles auf einmal im Juni roden · ✘ gar nicht, sondern mit Gift spritzen
-2. Der Feldahorn ist ein **heimischer Baum** für **Gärten, Straßen und Höfe**, der auch in heißen Sommern durchhält. Wer einen Baum pflanzen will, kann ihn statt einer fremden Ziersorte wählen. So helfen wir **heimischen Insekten**.
-   - Frage: Warum ist ein Feldahorn eine gute Wahl für den Hofbaum?
-   - ✔ Er ist heimisch, verträgt Hitze und hilft Insekten. · ✘ Er wächst bis in den Himmel und braucht viel Platz. · ✘ Er ist giftig und hält Tiere fern.
-3. Wer eine **neue Hecke** anlegt, pflanzt sie **mehrreihig** und mit **vielen verschiedenen heimischen** Sträuchern und Bäumen, zum Beispiel Feldahorn, Hainbuche, Schlehe und Weißdorn. Eine bunte Hecke bietet Tieren das **ganze Jahr** Futter und Schutz. Gib diesen Rat an Nachbarn und Landwirte weiter.
-   - Frage: Wie sieht eine gute neue Feldhecke aus?
-   - ✔ mehrreihig, mit vielen verschiedenen heimischen Arten · ✘ eine einzige Reihe aus fremden Ziersträuchern · ✘ nur ein Zaun aus Draht ohne Pflanzen
+1. Welkt beim Feldahorn plötzlich im Sommer ein **ganzer Kronenteil**, kann die **Verticillium-Welke** dahinterstecken. Dieser Pilz lebt im **Boden** und dringt über die **Wurzeln** ein. ⚠ Sicher bestimmt das nur ein Labor. An dieselbe Stelle pflanzt man dann besser **keinen anfälligen Baum** nach.
+   - Frage: Woher kommt die Verticillium-Welke?
+   - ✔ aus dem Boden über die Wurzeln · ✘ von Milben, die auf den Blättern saugen · ✘ von zu starkem Schnitt im Winter
+2. Kleine **rosarote Pusteln** auf absterbenden Zweigen zeigen den **Rotpustelpilz**. Er nutzt **geschwächte** Bäume, oft an Straßen mit **Streusalz**. ⚠ Befallene Zweige schneidet man **bis ins gesunde Holz** zurück und räumt sie weg.
+   - Frage: Was bedeuten rosarote Pusteln auf den Zweigen?
+   - ✔ Ein Pilz befällt den geschwächten Baum · ✘ Der Baum treibt bald neue Blüten · ✘ Vögel haben dort Beeren zerquetscht
+3. Alte Hecken sind **Lebensraum** und vielerorts verschwunden. Man pflegt sie abschnittsweise und rodet sie nicht. Außerhalb von Gärten sind sie in manchen Bundesländern als **Biotop geschützt**. ⚠ Was genau gilt, sagt die Naturschutzbehörde.
+   - Frage: Du willst eine alte Feldhecke entfernen. Was tust du zuerst?
+   - ✔ bei der Naturschutzbehörde nachfragen · ✘ sie im Juni einfach herausreißen · ✘ sie nachts heimlich abschneiden
 
-Quellen: Bundesnaturschutzgesetz § 30 (gesetzlich geschützte Biotope; Länder können weitere Biotope wie Hecken einbeziehen, z. B. Schleswig-Holstein „Knicks“, Bayern Art. 16 BayNatSchG); NW-FVA Poster „Baum des Jahres 2015“ (Stadtbaum); LfL Bayern, Merkblatt „Hecken und Biodiversität“ (2019: mehrreihige, strukturreiche Pflanzungen mit naturraumtypischen Arten). ⚠ Der Schutz von Hecken ist je nach Bundesland verschieden geregelt.
+Quellen: waldwissen.net „Schadorganismen am Feldahorn“ (Verticillium über die Wurzeln, Dauerformen im Boden; Rotpustel, Streusalz); Bundesnaturschutzgesetz § 30 und Länderregeln (z. B. Knicks in Schleswig-Holstein, Art. 16 BayNatSchG).
 
-(Alle Stufen geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
