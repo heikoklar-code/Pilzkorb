@@ -210,3 +210,6 @@ Kochbuch Gruppe C7 (Stufe 4): 42 Bereitlege-, Schritt- und Falsch-Bilder `k4_*` 
 
 ## Serie 201 bis 203 (24.12.2026)
 Kochbuch Gruppe C1 (Stufe 1): 37 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` für Kräuterquark, Kräuterbutterbrot, Frühlingssalat mit Buchenblättern, Wildkräuter-Salat, Walderdbeerquark, Waldbeeren-Kompott. Keine Artbilder. Prompts geschrieben, noch nicht bestellt. Serie 204 bleibt frei.
+
+## Serie 205 (24.12.2026)
+Kochbuch Gruppe C2 (Stufe 1): 24 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` für Bucheckern, Maronen, Hagebuttentee, Brennnesselsuppe, Pilz-Rührei, Stockbrot. Keine Artbilder. Noch nicht bestellt. Serie 206 bis 208 bleiben frei.

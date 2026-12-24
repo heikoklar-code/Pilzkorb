@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k1_bucheckern_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Bucheckern in brauner Schale, stachelige Fruchtbecher, ein Schälchen Salz, eine leere gusseiserne Pfanne, ein Holzlöffel, ein Küchentuch. Keine Hände
+2. k1_bucheckern_schaelen.png: Zwei Hände schälen mit einem kleinen Messer eine dreikantige braune Buchecker, der helle Kern kommt zum Vorschein, daneben ein Schälchen geschälter Kerne
+3. k1_bucheckern_abreiben.png: Zwei Hände reiben geröstete Bucheckernkerne in einem Leinentuch, einige helle glatte Kerne und dünne braune Häutchen liegen daneben
+4. k1_bucheckern_schwarz.png: Schwarz verbrannte Bucheckernkerne in einer gusseisernen Pfanne, leichter Rauch. Keine Hände
+5. k1_maronen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ungeschnittene Esskastanien, ein kleines Messer, ein leeres Backblech, ein Schälchen Wasser, ein Küchentuch. Keine Hände
+6. k1_maronen_ofen.png: Ein dunkles Backblech mit kreuzweise eingeritzten rohen Esskastanien und einer kleinen ofenfesten Schale Wasser. Keine Hände
+7. k1_maronen_schaelen.png: Zwei Hände schälen über einem Küchentuch eine aufgesprungene geröstete Esskastanie, der goldgelbe Kern ist zu sehen
+8. k1_maronen_knall.png: Aufgeplatzte, zerborstene geröstete Esskastanien ohne Einschnitt, Krümel und Kernstücke auf einem dunklen Backblech verteilt. Keine Hände
+9. k1_hagetee_bereit.png: Auf einem Holzbrett und daneben liegen bereit: frische rote Hagebutten, ein kleines Messer, ein kleiner Löffel, ein Glas Honig ohne Etikett, ein Krug Wasser, eine Kanne mit Deckel, ein Sieb. Keine Hände
+10. k1_hagetee_kratzen.png: Eine Hand kratzt mit einem kleinen Löffel Kerne und helle Härchen aus einer halbierten Hagebutte, daneben fertig ausgekratzte glatte rote Hälften
+11. k1_hagetee_trocknen.png: Ausgekratzte Hagebuttenhälften ohne Kerne liegen einzeln ausgebreitet auf einem Leinentuch in einem flachen Holzrahmen, leicht geschrumpelt. Keine Hände
+12. k1_hagetee_giessen.png: Eine Hand gießt dampfendes Wasser aus einem Kessel in eine Kanne mit getrockneten Hagebuttenschalen, der Deckel liegt daneben
+13. k1_nsuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: junge Brennnesselspitzen, Arbeitshandschuhe, eine Zwiebel, drei Kartoffeln, ein Stück Butter, ein Krug Gemüsebrühe, ein Kännchen Sahne, ein leerer Kochtopf. Keine Hände
+14. k1_nsuppe_duensten.png: Glasige Zwiebelwürfel in schäumender Butter in einem Kochtopf, eine Hand rührt mit einem Holzlöffel
+15. k1_nsuppe_kochen.png: Ein Kochtopf mit Brühe und Kartoffelwürfeln, eine Hand in einem Arbeitshandschuh gibt frische Brennnesselblätter hinein, leichter Dampf
+16. k1_nsuppe_puerieren.png: Zwei Hände pürieren mit einem Pürierstab eine sattgrüne Suppe in einem Kochtopf
+17. k1_ruehrei_bereit.png: Auf einem Holzbrett und daneben liegen bereit: frische Pfifferlinge und Steinpilze, drei Eier, ein Stück Butter, eine Zwiebel, Schälchen mit Salz und Pfeffer, eine Schüssel, ein Schneebesen, eine leere gusseiserne Pfanne. Keine Hände
+18. k1_ruehrei_stocken.png: Eine Hand schiebt mit einem Holzlöffel stockendes, saftiges Rührei zwischen gebratenen Pfifferlingen in einer gusseisernen Pfanne
+19. k1_ruehrei_bad.png: Pfifferlinge und Steinpilze schwimmen in einer großen Schüssel voll trübem Wasser. Keine Hände
+20. k1_stockbrot_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Mehl, ein Krug Wasser, ein Würfel Hefe, ein Schälchen Salz, eine leere Schüssel, ein Küchentuch, zwei saubere lange Haselstöcke. Keine Hände
+21. k1_stockbrot_rollen.png: Zwei Hände rollen auf einem bemehlten Holzbrett ein Stück Hefeteig zu einer langen dünnen Schlange
+22. k1_stockbrot_wickeln.png: Zwei Hände wickeln eine rohe Teigschlange spiralförmig um das Ende eines Haselstocks
+23. k1_stockbrot_drehen.png: Zwei Hände halten einen Stock mit goldbraunem Stockbrot knapp über roter Glut ohne hohe Flammen, die Glut in einem Steinkreis
+24. k1_stockbrot_schwarz.png: Ein außen schwarz verbranntes Stockbrot am Stock, an einer Stelle aufgebrochen, innen noch roher heller Teig. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie205_Pilzkorb.zip

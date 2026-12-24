@@ -65,3 +65,8 @@ Gemeldete Handgriffe: Fleisch in Stücke schneiden / würfeln · in Portionen an
 ### Stand Gruppe C1 (24.12.2026)
 6 Gerichte liegen in `muster/gerichte/`. 37 Bilder fehlen: `quellen/prompts/Serie201` bis `203_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent).
 Kochangaben geprüft: Sauerklee nur wenig (Oxalsäure, utopia.de), Waschen senkt das Fuchsbandwurm-Risiko nur, sicher ist Erhitzen (AOK).
+
+### Stand Gruppe C2 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 24 Bilder `k1_*` fehlen: `quellen/prompts/Serie205_Prompt.txt` (erst nach Freigabe bestellen, etwa 10 US-Cent).
+Vorhandene Bilder werden mitgenutzt (z. B. `maronen_einritzen`, `pilze_putzen`, `stockbrot`). Beim Stockbrot nutzt das Spiel als fertiges Gericht noch `holzstapel`.
+Gemeldete Handgriffe: Bucheckern schälen · Maronen einritzen und warm schälen · Hagebutten halbieren und auskratzen · Kräuter trocknen · Brennnesseln mit Handschuhen pflücken · Zwiebel würfeln · Kartoffeln schälen und würfeln · Suppe pürieren · Pilze putzen und schneiden · Eier aufschlagen und verquirlen · Teig kneten und gehen lassen · Teig rollen und um den Stock wickeln · Feuer machen bis zur Glut und löschen.

@@ -1,0 +1,159 @@
+{
+ "name": "Pilz-Rührei",
+ "dauer": "Etwa 30 Minuten · für zwei",
+ "oma": "Pilze werden nicht gebadet, sie saugen sich sonst voll. Und gut durchbraten, roh bekommen die wenigsten.",
+ "lob": "Das ist ein Frühstück für Holzfäller.",
+ "bereit": {
+  "zutaten": "geprüfte Speisepilze, Eier, Butter, Zwiebel, Salz und Pfeffer",
+  "geraete": "Pinsel, Messer, Brett, Schüssel, Schneebesen, Pfanne, Holzlöffel"
+ },
+ "bilder": {
+  "fertig": "pilz_ruehrei",
+  "putzen": "pilze_putzen",
+  "schneiden": "pilze_schneiden",
+  "braten": "pilze_anbraten",
+  "ei": "g_eier_verquirlen",
+  "zwiebel": "g_zwiebel_wuerfeln",
+  "bereit": "k1_ruehrei_bereit",
+  "stocken": "k1_ruehrei_stocken",
+  "bad": "k1_ruehrei_bad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "putzen"
+   ],
+   "was": [
+    "Pilze mit Pinsel und Messer"
+   ],
+   "t": "Die Pilze trocken putzen.",
+   "m": "Erde und Nadeln sind ab, die Pilze sind fest.",
+   "w": "Nimm nur Pilze, die eine Pilzberatung geprüft hat.",
+   "a": "Weiche oder madige Stücke kommen weg."
+  },
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Pilzscheiben auf dem Brett"
+   ],
+   "t": "Die Pilze in gleich dicke Scheiben schneiden.",
+   "m": "Die Scheiben sind alle ungefähr gleich.",
+   "w": "So werden alle zur selben Zeit gar."
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Pilze bräunen in der Pfanne"
+   ],
+   "t": "Zwiebel in Butter andünsten, dann die Pilze gut durchbraten.",
+   "m": "Das Wasser ist verkocht, die Pilze sind leicht braun.",
+   "w": "Salz kommt zum Schluss, sonst werden sie zäh.",
+   "a": "Wildpilze nie roh oder halb gar essen."
+  },
+  {
+   "b": [
+    "ei"
+   ],
+   "was": [
+    "verquirlte Eier in der Schüssel"
+   ],
+   "t": "Die Eier verquirlen.",
+   "m": "Eigelb und Eiweiß sind eine Farbe.",
+   "w": "Nimm frische Eier.",
+   "a": "Nach dem Aufschlagen die Hände waschen."
+  },
+  {
+   "b": [
+    "stocken"
+   ],
+   "was": [
+    "Ei stockt zwischen den Pilzen"
+   ],
+   "t": "Über die Pilze gießen, sanft stocken lassen und salzen.",
+   "m": "Nichts ist mehr flüssig, das Ei ist trotzdem saftig.",
+   "w": "Kleine Hitze und langsam schieben.",
+   "a": "Die Eier ganz durchstocken lassen."
+  }
+ ],
+ "zutaten": [
+  "Pilze",
+  "Eier",
+  "Butter",
+  "Zwiebel",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Honig",
+  "Zimt",
+  "rohe Pilze obendrauf"
+ ],
+ "fragen": [
+  {
+   "f": "Die Pilze sind voller Erde. Was tust du?",
+   "o": [
+    {
+     "t": "trocken putzen",
+     "r": 1,
+     "b": "putzen"
+    },
+    {
+     "t": "lange ins Wasser legen",
+     "n": "Sie saugen sich voll und werden matschig.",
+     "b": "bad"
+    }
+   ]
+  },
+  {
+   "f": "Die Pilze sind geschnitten. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich mit Ei übergießen",
+     "n": "Dann bleiben die Pilze halb roh.",
+     "b": "stocken"
+    },
+    {
+     "t": "gut durchbraten",
+     "r": 1,
+     "b": "braten"
+    }
+   ]
+  },
+  {
+   "f": "Wann ist das Rührei fertig?",
+   "o": [
+    {
+     "t": "wenn nichts mehr flüssig ist",
+     "r": 1
+    },
+    {
+     "t": "wenn oben noch rohes Ei steht",
+     "n": "Rohes Ei kann Keime haben."
+    },
+    {
+     "t": "wenn es braun und hart ist",
+     "n": "Dann ist es trocken."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Pilze kommen in die Pfanne?",
+  "o": [
+   {
+    "t": "Nur geprüfte Speisepilze"
+   },
+   {
+    "t": "Alle, die gut riechen",
+    "n": "Auch giftige Pilze können gut riechen."
+   },
+   {
+    "t": "Alle, die Schnecken angefressen haben",
+    "n": "Schnecken vertragen, was uns krank macht."
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "name": "Hagebuttentee",
+ "dauer": "Etwa 15 Minuten · das Trocknen dauert einige Tage",
+ "oma": "Die Härchen innen jucken fürchterlich. Als Kinder haben wir sie uns gegenseitig in den Kragen gesteckt.",
+ "lob": "Der wärmt bis in die Zehen.",
+ "bereit": {
+  "zutaten": "Hagebutten, Wasser, Honig",
+  "geraete": "Messer, Brett, kleiner Löffel, Tuch oder Blech, Topf, Kanne mit Deckel, Sieb"
+ },
+ "bilder": {
+  "fertig": "hagebuttentee",
+  "halb": "hage_innen",
+  "bereit": "k1_hagetee_bereit",
+  "kratzen": "k1_hagetee_kratzen",
+  "trocknen": "k1_hagetee_trocknen",
+  "giessen": "k1_hagetee_giessen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "halb"
+   ],
+   "was": [
+    "aufgeschnittene Hagebutte mit Kernen und Härchen"
+   ],
+   "t": "Die Hagebutten halbieren.",
+   "m": "Innen sieht man die Kerne und viele helle Härchen.",
+   "w": "Nimm nur feste, rote Früchte. Lass den Vögeln genug am Strauch.",
+   "a": "Die Frucht ist glatt. Vorsicht mit dem Messer."
+  },
+  {
+   "b": [
+    "kratzen"
+   ],
+   "was": [
+    "Kerne werden mit einem Löffel herausgekratzt"
+   ],
+   "t": "Kerne und Härchen herauskratzen und die Schalen kurz abspülen.",
+   "m": "Die Hälften sind innen glatt und rot.",
+   "w": "Die Härchen kratzen auch im Hals.",
+   "a": "Die Härchen reizen die Haut. Nicht in die Augen reiben."
+  },
+  {
+   "b": [
+    "trocknen"
+   ],
+   "was": [
+    "Schalen liegen ausgebreitet zum Trocknen"
+   ],
+   "t": "Die Schalen trocknen, an der Luft oder im Ofen bei höchstens 50 Grad.",
+   "m": "Sie sind hart und brechen, statt sich zu biegen.",
+   "w": "Was noch feucht ins Glas kommt, schimmelt."
+  },
+  {
+   "b": [
+    "giessen"
+   ],
+   "was": [
+    "kochendes Wasser wird in die Kanne gegossen"
+   ],
+   "t": "Mit kochendem Wasser übergießen und zugedeckt etwa 10 Minuten ziehen lassen.",
+   "m": "Der Tee wird rötlich und duftet fruchtig.",
+   "w": "Deckel drauf, dann bleibt die Wärme drin.",
+   "a": "Kochendes Wasser verbrüht."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "roter Tee in der Tasse"
+   ],
+   "t": "Abseihen und Honig dazu.",
+   "m": "Im Sieb bleiben die Schalen, im Glas ist der Tee klar.",
+   "w": "Den Honig erst in den trinkwarmen Tee, so bleibt sein Gutes erhalten."
+  }
+ ],
+ "zutaten": [
+  "Hagebutten",
+  "Wasser",
+  "Honig"
+ ],
+ "falsch": [
+  "Milch",
+  "Salz",
+  "Mehl"
+ ],
+ "fragen": [
+  {
+   "f": "Die Hagebutten sind halbiert. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Kerne und Härchen herauskratzen",
+     "r": 1,
+     "b": "kratzen"
+    },
+    {
+     "t": "gleich aufgießen",
+     "n": "Dann schwimmen die Härchen im Tee.",
+     "b": "giessen"
+    }
+   ]
+  },
+  {
+   "f": "Welche Hälfte darf in den Tee?",
+   "o": [
+    {
+     "t": "diese",
+     "r": 1,
+     "b": "kratzen"
+    },
+    {
+     "t": "diese",
+     "n": "Da sind noch die Härchen drin.",
+     "b": "halb"
+    }
+   ]
+  },
+  {
+   "f": "Wann sind die Schalen trocken genug?",
+   "o": [
+    {
+     "t": "wenn sie sich noch biegen",
+     "n": "Dann ist noch Wasser drin."
+    },
+    {
+     "t": "nach einer Stunde an der Luft",
+     "n": "So schnell geht das nicht."
+    },
+    {
+     "t": "wenn sie hart sind und brechen",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum müssen die Härchen heraus?",
+  "o": [
+   {
+    "t": "Sie reizen Haut und Hals"
+   },
+   {
+    "t": "Sie machen den Tee sauer",
+    "n": "Sauer machen sie nicht."
+   },
+   {
+    "t": "Sie färben den Tee grün",
+    "n": "Die Farbe ändern sie nicht."
+   }
+  ]
+ }
+}
