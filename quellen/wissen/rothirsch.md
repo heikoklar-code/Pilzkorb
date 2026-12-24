@@ -41,55 +41,55 @@ Quellen: Deutsche Wildtier Stiftung (Brunft ab Anfang September, Röhren bis 2 k
 Quellen: NABU „Das Reh im Porträt“ (Größen von Reh und Rothirsch); Utopia „Reh vs. Hirsch: Der Unterschied zwischen Reh und Rotwild“; Nordkurier „Warum Rothirsche jedes Jahr Knochen verlieren“ (Abwurf im Februar); familie.de „Dieses Tier im Wald bellt“ (Schrecken); Deutsche Wildtier Stiftung (Röhren).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das neue Geweih wächst in etwa **120 bis 140 Tagen**. Es ist dabei von einer pelzigen, gut durchbluteten Haut umhüllt, dem **Bast**. Ist das Geweih fertig, reibt der Hirsch den Bast im **Juli und August** an Sträuchern und Bäumchen ab. Das heißt **Fegen** und verletzt die Rinde der jungen Bäume.
-   - Frage: Was ist der Bast?
-   - ✔ die pelzige Haut um das wachsende Geweih · ✘ ein Nest aus Gras für die Kälber · ✘ die Winterwolle des Hirsches
-2. Finden Rothirsche zu wenig Futter oder werden sie beim Fressen **gestört**, nagen sie die **Rinde** von Bäumen ab. Das heißt **Schälen**. Durch die Wunden dringen Pilze ein, und das Holz wird faul. Besonders im **Winter** kann Störung so große Schäden im Wald anrichten.
-   - Frage: Warum schälen Rothirsche Rinde von den Bäumen?
-   - ✔ weil sie zu wenig Futter finden oder beim Fressen gestört werden · ✘ weil sie damit ihr Geweih putzen · ✘ weil sie Rinde lieber mögen als Gras
-3. **Straßen, Bahnlinien und Siedlungen** zerschneiden die Lebensräume. Die Hirsche finden kaum noch zueinander. In Baden-Württemberg zeigt sich in allen fünf Rotwildgebieten **Inzucht**, die Vielfalt der Erbanlagen sank seit 2007 um fast elf Prozent. Eine sichtbare Folge sind zum Beispiel **verkürzte Unterkiefer** bei Kälbern.
-   - Frage: Was passiert, wenn Hirsche in kleinen, abgeschnittenen Gebieten leben?
-   - ✔ Es kommt zu Inzucht, und die Tiere werden krankheitsanfälliger. · ✘ Sie werden immer größer und stärker. · ✘ Nichts, Hirsche brauchen keinen Austausch.
+1. Rothirsche leben in **getrennten Gruppen**. Kühe mit Kälbern bilden das **Kahlwildrudel**, angeführt von einer erfahrenen Hirschkuh, dem **Leittier**. Die Männchen ziehen in eigenen Hirschrudeln, alte Hirsche oft allein.
+   - Frage: Wer führt ein Rudel aus Kühen und Kälbern?
+   - ✔ eine erfahrene Hirschkuh · ✘ der stärkste Hirsch · ✘ das jüngste Kalb
+2. In der Brunft versucht der **Platzhirsch**, ein Rudel Kühe zusammenzuhalten und gegen Rivalen zu verteidigen. Er kann dabei bis zu **30 Prozent** seines Gewichts verlieren. Jede zusätzliche Störung zehrt an ihm vor dem Winter.
+   - Frage: Wie viel Gewicht kann ein Hirsch in der Brunft verlieren?
+   - ✔ bis zu etwa einem Drittel · ✘ fast gar nichts · ✘ mehr als drei Viertel
+3. Der Hirsch ist ein **Wiederkäuer** und braucht täglich etwa **10 bis 15 Kilogramm** Pflanzen. Findet er sie nicht ungestört auf Wiesen und Lichtungen, holt er sie im Wald an **Trieben und Rinde**.
+   - Frage: Wohin weicht ein hungriger, gestörter Hirsch aus?
+   - ✔ auf Triebe und Rinde im Wald · ✘ auf Fische im Bach · ✘ er frisst einfach wochenlang nichts
 
-Quellen: Deutsche Wildtier Stiftung, Pressemitteilung „Geweih“; Rheinpfalz „Geweih der Rothirsche wächst jedes Jahr neu“; waldwissen.net (Ehrhart u. a. 2024) und Sachsenforst, Peters 2021 „Einflussfaktoren Verbiss und Schäle“ (Störung und Nahrungsmangel); Landesregierung Baden-Württemberg „Ergebnisse des Projekts Rotwild“ und Schwäbische Zeitung „Inzucht bedroht Baden-Württembergs Wappentier“; topagrar „Der Rothirsch braucht Hilfe: Insel-Vorkommen verschärfen Inzucht“.
+Quellen: Wikipedia „Rothirsch“ (Rudel, Leittier, Platzhirsch, Wiederkäuer); NABU „Der Rothirsch ist Wildtier des Jahres 2026“ (Gewichtsverlust, Nahrungsmenge); waldwissen.net, Ehrhart u. a. 2024 (Störung und Schälen).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Im Winter fährt der Rothirsch seinen Körper herunter: Er senkt **Herzschlag und Körpertemperatur** und spart so Energie. Jede Flucht vor Spaziergängern, Skifahrern oder Hunden kostet ihn wertvolle Reserven. Darum im Winter **auf den Wegen bleiben** und ausgeschilderte **Ruhezonen** achten.
-   - Frage: Warum bleibst du im Winter im Wald auf den Wegen?
-   - ✔ Jede Flucht kostet den Hirsch Kraft, die er zum Überleben braucht. · ✘ Weil im Winter die Bäume schlafen. · ✘ Weil Hirsche im Winter angreifen.
-2. **Abgeworfene Geweihstangen** darf sich in der Regel nur der **Jäger** des Gebiets aneignen. Wer sie ohne Erlaubnis mitnimmt, kann sich strafbar machen. Wer im späten Winter querfeldein nach Stangen sucht, scheucht außerdem das geschwächte Wild auf. ⚠ Die genauen Regeln stehen in den Landesjagdgesetzen.
-   - Frage: Du findest im März eine Geweihstange. Was gilt?
-   - ✔ Sie gehört dem Jäger des Gebiets, nur mit Erlaubnis mitnehmen. · ✘ Sie gehört immer dem Finder. · ✘ Man muss sie vergraben.
-3. Läuft ein Hirsch über die Straße: **bremsen, Lenkrad gut festhalten, nicht ausweichen**. Ausweichen endet oft am Baum oder im Gegenverkehr. Rotwild zieht meist im **Rudel**, also nach dem ersten Tier nicht sofort wieder Gas geben.
+1. In einem Feldversuch reichte schon **eine Person pro Woche**, damit Rotwild mindestens **300 bis 500 Meter** Abstand zu dieser Gegend hielt. Wer querfeldein geht, nimmt den Tieren also viel mehr Raum, als man sieht.
+   - Frage: Was bewirkt schon ein Mensch pro Woche abseits der Wege?
+   - ✔ die Hirsche meiden die Gegend in weitem Umkreis · ✘ die Hirsche werden rasch zahm · ✘ die Hirsche merken davon gar nichts
+2. Im Winter senkt der Rothirsch **Herzschlag und Körpertemperatur** und spart so Kraft. Jede Flucht vor Hunden oder Skifahrern kostet Reserven. Darum auf den **Wegen bleiben** und **Ruhezonen** achten.
+   - Frage: Warum bleibst du im Winter auf den Wegen?
+   - ✔ weil jede Flucht den Hirsch Kraft zum Überleben kostet · ✘ weil Hirsche im Winter angreifen · ✘ weil die Wege dann wärmer sind
+3. Läuft ein Hirsch über die Straße: **bremsen, Lenkrad festhalten, nicht ausweichen**. Rotwild zieht meist im **Rudel**, also nach dem ersten Tier nicht gleich wieder Gas geben.
    - Frage: Ein Hirsch steht plötzlich vor deinem Auto. Was ist richtig?
-   - ✔ bremsen, Lenkrad festhalten und nicht ausweichen · ✘ scharf nach links ausweichen · ✘ Gas geben, um schnell vorbei zu sein
+   - ✔ bremsen, Lenkrad festhalten, mit weiteren Tieren rechnen · ✘ scharf in den Gegenverkehr ausweichen · ✘ Gas geben, um schnell vorbei zu sein
 
-Quellen: Deutsche Wildtier Stiftung, Pressemitteilungen „Der Rothirsch ist ein echter Energiesparer“ (Forschung W. Arnold, Veterinärmedizinische Universität Wien) und „Rothirsche unter Druck“ (2025, 11. Rotwildsymposium); Bundesjagdgesetz § 1 (Aneignungsrecht); ADAC Nordrhein „Wildunfälle: Das sollten Autofahrer wissen“; Auto Bild „Wildunfall: Was ist zu tun?“ (weitere Tiere folgen).
+Quellen: NABU „Der Rothirsch ist Wildtier des Jahres 2026“ (Feldversuch Hoffmann zur Störung); Deutsche Wildtier Stiftung „Der Rothirsch ist ein echter Energiesparer“ (W. Arnold, Vetmeduni Wien); ADAC Nordrhein „Wildunfälle“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Hirschhornsalz** ist ein altes Backtriebmittel. Früher gewann man es wirklich aus **Hirschgeweih**, heute wird es aus Ammoniumsalzen hergestellt. Beim Backen entsteht **Ammoniak**. Es entweicht nur aus **flachem Gebäck** wie Lebkuchen, Printen oder Spekulatius. In hohen Kuchen bleibt es stecken und schmeckt und riecht unangenehm.
-   - Frage: Wofür nimmt man Hirschhornsalz?
-   - ✔ nur für flaches Gebäck wie Lebkuchen · ✘ für hohe Rührkuchen · ✘ zum Würzen von Wildbraten
-2. Ein alter Glaube sagt: **An der Zahl der Enden kann man das Alter ablesen.** Das stimmt nur grob. Wie viele Enden ein Geweih hat, hängt auch von **Gesundheit und Futter** ab. Sehr alte Hirsche bilden oft wieder **schwächere Geweihe** mit weniger Enden. Fachleute schätzen das Alter darum an mehreren Merkmalen.
-   - Frage: Kann man an der Zahl der Enden genau ablesen, wie alt ein Hirsch ist?
-   - ✔ Nein, die Zahl hängt auch von Gesundheit und Futter ab. · ✘ Ja, jedes Jahr kommt genau ein Ende dazu. · ✘ Ja, jedes Ende steht für zwei Jahre.
-3. Früher war es üblich, Hirschen und Rehen im Winter **Brot oder Küchenreste** zu bringen. Das ist ein **Irrtum**: Solches Futter ist für Wildtiere nicht artgerecht und schadet ihnen. Ob und wann gefüttert wird, regeln die Länder. **Privatleute dürfen Wild in der Regel nicht füttern**, in echten Notzeiten kümmern sich Jäger darum. ⚠ Regeln und Bußgelder sind je nach Bundesland verschieden.
-   - Frage: Darfst du Hirschen im Winter Brot in den Wald bringen?
-   - ✔ Nein, das schadet ihnen und ist meist verboten. · ✘ Ja, Brot ist das beste Winterfutter. · ✘ Ja, aber nur Weißbrot.
+1. Am Geweih liest man nur grob das Alter. Ein junger **Spießer** trägt zwei unverzweigte Stangen, später kommen Enden und **Kronen** dazu. Die **Zahl der Enden** ist aber kein sicheres Maß: Futter und Gesundheit zählen mit.
+   - Frage: Was ist ein Spießer?
+   - ✔ ein junger Hirsch mit unverzweigten Stangen · ✘ ein uralter Hirsch mit Krone · ✘ eine Hirschkuh mit Geweih
+2. Eine gefundene **Abwurfstange** darfst du nicht einfach mitnehmen: Sie steht in der Regel dem **Jagdberechtigten** des Gebiets zu. Wer im späten Winter querfeldein danach sucht, scheucht außerdem das geschwächte Wild auf.
+   - Frage: Du findest im März eine Geweihstange. Was gilt?
+   - ✔ nur mit Erlaubnis des Jagdberechtigten mitnehmen · ✘ sie gehört immer dem Finder · ✘ man muss sie im Wald vergraben
+3. **Brot und Küchenreste** im Wald schaden dem Wild. Ob gefüttert werden darf, regeln die Länder, und **Privatleute dürfen das in der Regel nicht**. Besser hilft, den Tieren im Winter **Ruhe** zu lassen. ⚠ Die Regeln sind je nach Bundesland verschieden.
+   - Frage: Wie hilfst du Hirschen im Winter am besten?
+   - ✔ sie in Ruhe lassen und nicht selbst füttern · ✘ ihnen Brot an den Waldrand legen · ✘ ihnen nachts Äpfel auf den Weg streuen
 
-Quellen: Pharmazeutische Zeitung „Hirschhornsalz nur in flaches Gebäck“; Stiftung Warentest „Hirschhornsalz und Pottasche für Lebkuchen und Printen“; Utopia „Hirschhornsalz: Zusammensetzung, Verwendung und Nachteile“; Beiträge zur Jagd- und Wildforschung (Endenzahl und Alter, Vorpommern); t-online „Wie ist der Aufbau eines Geweihs?“; Bundesjagdgesetz § 28 Abs. 5 (Länder regeln die Fütterung); ERGO Rechtsportal „Wildtiere füttern: Was ist erlaubt?“.
+Quellen: Wikipedia „Rothirsch“ (Spießer, Geweihentwicklung, Endenzahl); Bundesjagdgesetz § 1 (Aneignungsrecht) und § 28 Abs. 5 (Fütterung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Damit Hirsche wieder zueinanderfinden, braucht es **Grünbrücken** über Autobahnen und **Wanderwege** zwischen den Wäldern. Jagdverband und Naturschutz fordern seit Jahren mehr davon. Grünbrücken sind für Tiere da: Wer sie zu Fuß benutzt, schreckt das Wild ab.
-   - Frage: Was hilft Rothirschen, von einem Wald in den nächsten zu wandern?
-   - ✔ Grünbrücken über Autobahnen · ✘ höhere Zäune an allen Straßen · ✘ mehr Futterstellen im Wald
-2. Die Brunft erleben ist ein großes Naturschauspiel. Wer zuhören will, bleibt **auf den Wegen**, hält **großen Abstand**, ist leise und leuchtet die Tiere **nicht an**. Die Hirsche brauchen ihre Kraft in dieser Zeit für die Paarung.
-   - Frage: Wie hörst du der Hirschbrunft zu, ohne zu stören?
-   - ✔ leise von den Wegen aus und mit großem Abstand · ✘ mit Taschenlampe bis zum Brunftplatz gehen · ✘ selbst röhren, damit der Hirsch näher kommt
-3. Wo es **zu viele Hirsche** gibt, schälen und verbeißen sie so viele Bäume, dass der Wald leidet. Wo es zu wenige sind, droht Inzucht. Jäger, Förster und Naturschutz müssen darum **gemeinsam** für ein Gleichgewicht sorgen.
-   - Frage: Warum müssen Jäger, Förster und Naturschutz beim Rotwild zusammenarbeiten?
-   - ✔ damit Wald und Hirsche im Gleichgewicht bleiben · ✘ damit möglichst alle Hirsche verschwinden · ✘ damit es nur noch Hirsche im Gehege gibt
+1. Nur noch etwa **28 Prozent** seines ursprünglichen Lebensraums in Deutschland sind dem Rothirsch geblieben. Er war eigentlich ein Tier **offener Landschaften** und wurde durch Jagd, Siedlung und Straßen in die Wälder gedrängt.
+   - Frage: Wo lebte der Rothirsch ursprünglich gern?
+   - ✔ in offenen Landschaften mit Gras und Kräutern · ✘ nur in dichten Nadelwäldern · ✘ nur im Hochgebirge über den Bäumen
+2. Es gibt rund **140 amtliche Rotwildbezirke**. Ein Hirsch, der in ein **rotwildfreies Gebiet** wandert, muss damit rechnen, geschossen zu werden. Gerade junge Hirsche auf Wanderschaft bringen aber **neues Erbgut** in andere Bestände.
+   - Frage: Warum sind rotwildfreie Gebiete ein Problem?
+   - ✔ weil sie den Austausch zwischen den Beständen behindern · ✘ weil dort das Gras giftig ist · ✘ weil Hirsche dort nicht röhren dürfen
+3. Abgeschnittene Bestände verlieren **genetische Vielfalt**, dann drohen Inzucht und Missbildungen wie **verkürzte Unterkiefer**. Dagegen helfen **Grünbrücken** und durchgängige Wanderwege. Grünbrücken betritt man nicht.
+   - Frage: Was hilft gegen Inzucht beim Rotwild?
+   - ✔ Grünbrücken und offene Wanderwege zwischen den Beständen · ✘ mehr Zäune um jedes Waldstück · ✘ mehr Futterstellen am selben Ort
 
-Quellen: Deutscher Jagdverband, Position „Zur Zukunft vom Rotwild“ (2024, Querungshilfen); Deutsche Wildtier Stiftung, Pressemitteilung zum 12. Rotwildsymposium (2026, Trittstein-Vorkommen); Deutscher Bundestag, Drucksache 21/3836 (Wildtierquerungshilfen); FVA Baden-Württemberg „Chatfragen Grünbrücken“; Utopia „Grünbrücken: Lebensräume wieder verbinden“ (Hinweis des BUND, dass Menschen auf Grünbrücken Tiere abschrecken); Berliner Kurier „Hirschbrunft in Brandenburg“ (Abstand halten); Sachsenforst, Peters 2021 (Verbiss und Schäle).
+Quellen: NABU „Der Rothirsch ist Wildtier des Jahres 2026“ (Lebensraumanteil, Rotwildbezirke, Vielfalt); Landesregierung Baden-Württemberg „Ergebnisse des Projekts Rotwild“ (Inzucht, Unterkiefer); Utopia „Grünbrücken“ (nicht betreten, Hinweis des BUND).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 neu geschrieben und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

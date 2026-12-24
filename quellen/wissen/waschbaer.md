@@ -41,55 +41,55 @@ Quellen: Wikipedia „Waschbär“ (Edersee 12.04.1934, Wolfshagen bei Strausber
 Quellen: dachs.md im Spiel (Senatsverwaltung Berlin „Der Waschbär“, Umweltverwaltung Luxemburg; Quermaske und Ringelschwanz gegenüber Dachs); Wikipedia „Waschbär“ (fünf freie Finger); Universität Hamburg, „Verstehen und entdecken: Spuren“ (2023) und selbst.de „Waschbär im Garten?“ (Trittsiegel wie Kinderhand, fünf Zehen); gartenjournal.net „Waschbärkot“ (Aussehen, Nahrungsreste, erhöhte Stellen); Deutsches Ärzteblatt 2025 (Latrinen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seit dem **3. August 2016** steht der Waschbär auf der **EU-Liste der invasiven Arten**. Das sind eingeschleppte Arten, die der heimischen Natur schaden können. Darum ist es in der ganzen EU **verboten**, Waschbären zu **halten, zu züchten, zu transportieren oder freizulassen**.
-   - Frage: Darfst du einen Waschbären als Haustier halten?
-   - ✔ Nein, er steht auf der EU-Liste invasiver Arten. · ✘ Ja, wenn er noch jung ist. · ✘ Ja, im Garten ist das erlaubt.
-2. Wo es viele Waschbären gibt, können sie **Amphibien**, Reptilien, **Bodenbrüter** und Höhlenbrüter schwer treffen. Sie fressen Frösche und Kröten und ziehen Erdkröten sogar die **giftige Haut ab**. Wie groß der Schaden insgesamt ist, wird unter Fachleuten noch diskutiert. ⚠
-   - Frage: Warum sehen Naturschützer viele Waschbären an Teichen kritisch?
-   - ✔ weil sie dort Frösche, Kröten und Vogelbruten fressen · ✘ weil sie das Wasser austrinken · ✘ weil sie Fische ins Wasser setzen
-3. Die **Jagd** allein senkt die Zahl der Waschbären kaum, denn sie gleichen Verluste mit **mehr Nachwuchs** aus. Wichtiger ist es, ihnen **kein Futter und keine Schlafplätze** am Haus zu bieten und gefährdete Lebensräume zu schützen.
-   - Frage: Warum hilft es so viel, Waschbären kein Futter zu bieten?
-   - ✔ weil sie sich sonst an Häusern ansiedeln und vermehren · ✘ weil sie dann verhungern und aussterben · ✘ weil sie dann zahm werden und nichts mehr jagen
+1. Die Paarung ist meist im **Februar**, nach gut **zwei Monaten** kommen durchschnittlich **3 Junge** zur Welt. Verliert ein Weibchen den Wurf, kann es sich im **Mai oder Juni** noch einmal paaren. Junge Weibchen bekommen oft schon mit **einem Jahr** Nachwuchs.
+   - Frage: Warum wachsen Waschbärbestände nach Verlusten schnell nach?
+   - ✔ frühe Geschlechtsreife und manchmal ein zweiter Paarungsversuch · ✘ sie legen hunderte Eier · ✘ sie bekommen jeden Monat Junge
+2. Sein wichtigster Sinn ist das **Tasten**. Die Vorderpfoten sind sehr empfindlich, im **Wasser** sogar noch mehr. Darum findet er Frösche und Krebse auch im trüben Teich und öffnet **Deckel und Verschlüsse**.
+   - Frage: Warum reicht bei der Mülltonne oft ein loser Deckel nicht?
+   - ✔ weil er mit seinen feinen Pfoten geschickt Verschlüsse öffnet · ✘ weil er Plastik schmelzen kann · ✘ weil er mit dem Schwanz Schlösser knackt
+3. Er kann **kopfüber** von Bäumen klettern, weil er die **Hinterpfoten nach hinten drehen** kann. Ein glatter Stamm oder ein kurzer Zaun hält ihn kaum auf. Sicher sind **Blechmanschetten** und abgeschnittene Äste.
+   - Frage: Warum kommt ein Waschbär so leicht vom Dach herunter?
+   - ✔ er kann seine Hinterpfoten drehen und kopfüber klettern · ✘ er hat Flughäute an den Seiten · ✘ er springt mehrere Meter weit
 
-Quellen: Wikipedia „Waschbär“ (Unionsliste seit 3.8.2016 mit Verbot von Haltung, Transport, Zucht und Freisetzung; Gefahr für Amphibien, Reptilien, Boden- und Höhlenbrüter, Fachdebatte; Erdkröten-Haut); Wikipedia „Erdkröte“ (Waschbär zieht giftige Haut ab); Verordnung (EU) Nr. 1143/2014 und Durchführungsverordnung (EU) 2016/1141; NABU „Der Waschbär“ (Kiebitz, Amphibien, Rotmilan; Bejagung zur Bestandssenkung meist wirkungslos).
+Quellen: Wikipedia „Waschbär“ (Fortpflanzung, Tastsinn, Klettern); NABU „Der Waschbär“ (Blechmanschetten, Äste).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. So hält man Waschbären fern: **Mülltonnen** sicher verschließen (zum Beispiel mit starken Spanngummis) und mindestens **einen halben Meter** von Zäunen, Mauern und Zweigen entfernt aufstellen. **Gelbe Säcke** erst am Abholtag herausstellen. **Kein Fleisch, Fisch, Brot oder Obst** auf den Kompost, **kein Tierfutter** über Nacht draußen.
-   - Frage: Was gehört nicht auf den Kompost, wenn Waschbären in der Nähe sind?
-   - ✔ Fleisch, Fisch, Brot und Obst · ✘ Rasenschnitt und Laub · ✘ Gemüseschalen
-2. Waschbären klettern über **Äste, Fallrohre und Schornsteine** aufs Dach. Darum **Äste**, die übers Dach ragen, großzügig zurückschneiden, **Blechmanschetten** an Fallrohren anbringen, ein **Gitter auf den Schornstein** setzen und Löcher verschließen. Die **Katzenklappe** nachts schließen.
-   - Frage: Wie verhinderst du, dass ein Waschbär auf deinen Dachboden zieht?
-   - ✔ Äste zurückschneiden, Fallrohre sichern und Löcher verschließen · ✘ eine Leiter ans Dach stellen · ✘ ihm Futter auf den Dachboden legen
-3. **Kot sicher entfernen:** Handschuhe und eine **FFP2-Maske** tragen, den Kot **anfeuchten**, damit kein Staub aufwirbelt, in einer **dicht verschlossenen Tüte in den Restmüll** geben, nicht in Biotonne oder Kompost. Danach **Hände gründlich waschen**. Große Latrinen, etwa auf dem Dachboden, entfernt besser ein **Fachbetrieb**.
-   - Frage: Wohin kommt Waschbärkot, den du entfernt hast?
-   - ✔ in einer verschlossenen Tüte in den Restmüll · ✘ auf den Kompost als Dünger · ✘ in die Biotonne
+1. **Mülltonnen** fest verschließen und mindestens **einen halben Meter** von Zaun und Mauer abrücken. **Kein Tierfutter** über Nacht draußen, keine Essensreste auf den Kompost. Äste über dem Dach kürzen, **Schornstein** vergittern, Katzenklappe nachts schließen.
+   - Frage: Was hält Waschbären am besten vom Haus fern?
+   - ✔ Futter wegräumen und Zugänge zum Dach versperren · ✘ eine Schale Futter am Gartenrand · ✘ nachts das Licht im Keller anlassen
+2. **Kot entfernen:** Handschuhe und **FFP2-Maske** tragen, den Kot anfeuchten, damit nichts staubt, dicht verpackt in den **Restmüll**, nie in Kompost oder Biotonne. Danach Hände gründlich waschen. Große Latrinen entfernt ein **Fachbetrieb**.
+   - Frage: Wohin kommt entfernter Waschbärkot?
+   - ✔ dicht verpackt in den Restmüll · ✘ als Dünger auf den Kompost · ✘ in die Biotonne
+3. **Chlor** und gewöhnliche Desinfektionsmittel töten die Spulwurmeier **nicht**. Wirksam ist **Hitze**: über 62 °C, am einfachsten **kochendes Wasser** oder heißer Dampf auf Stellen und Geräten, die das vertragen.
+   - Frage: Womit machst du verschmutzte Stellen sicher?
+   - ✔ mit großer Hitze wie kochendem Wasser · ✘ mit kaltem Wasser und etwas Chlor · ✘ mit Essig und Sonnenlicht
 
-Quellen: NABU „Der Waschbär“ (Mülltonnen, Spanngummis, halber Meter Abstand, Gelbe Säcke, Kompost, Haustierfutter, Äste zurückschneiden, Schornsteingitter, Blechmanschetten, Katzenklappe); Senatsverwaltung Berlin „Der Waschbär“ (Tonnen unzugänglich, Schlupflöcher verschließen); Apotheken Umschau „Warum der Kot von Waschbären für Menschen gefährlich sein kann“ (Handschuhe, verschließbare Tüte in den Hausmüll); utopia.de „Waschbärkot im Garten entdeckt“ (FFP2-Maske, Hände waschen, nicht in Biotonne oder Kompost); MSD Manual „Baylisaskariose“ (Latrinen von Fachleuten entfernen lassen). ⚠ Apotheken Umschau war beim Prüfen nicht direkt erreichbar, nur über Suchergebnisse.
+Quellen: NABU „Der Waschbär“ (Haus und Garten); Apotheken Umschau und utopia.de (Handschuhe, FFP2, Restmüll); Wikipedia (englisch) „Baylisascaris procyonis“ (Desinfektionsmittel, Hitze); LAVE Nordrhein-Westfalen, Rheinisch-Westfälischer Jäger 1/2025 „Herausforderung Waschbär“ (über 62 °C, Latrinen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher dachte man: **Ein neues Tier im Wald bereichert die Natur.** Deshalb wurden 1934 Waschbären ausgesetzt. Aus wenigen Tieren wurden **Hunderttausende**. Heute weiß man: Gebietsfremde Tiere **nie aussetzen**, die Folgen sind kaum wieder gutzumachen.
-   - Frage: Was lernt man aus dem Aussetzen der Waschbären 1934?
-   - ✔ Fremde Tiere nie aussetzen, die Folgen sind kaum rückgängig zu machen. · ✘ Neue Tiere machen den Wald immer gesünder. · ✘ Nach einigen Jahren verschwinden sie von selbst.
-2. Wer ein **Wildtier füttert**, meint es gut. Beim Waschbären ist das ein **Irrtum**: Er verliert die Scheu, sucht Häuser auf, richtet Schäden an und verbreitet Spulwurmeier an Terrasse und Sandkasten. ⚠ In manchen Städten und Ländern ist das Füttern von Wildtieren sogar **verboten**, zum Beispiel in Berlin.
-   - Frage: Ist es gut, einem hungrigen Waschbären Futter zu geben?
-   - ✔ Nein, er verliert die Scheu und kommt mit Schäden und Krankheiten näher. · ✘ Ja, sonst stirbt er im Winter. · ✘ Ja, dann frisst er keine Vögel mehr.
-3. Findet man ein **junges Wildtier**, will man es oft aufziehen. Beim Waschbären ist das **nicht erlaubt**: Er darf weder gehalten noch später **freigelassen** werden. Ein Fund wird der **Unteren Naturschutzbehörde** oder dem **Jäger** gemeldet. ⚠ Was dann passiert, regelt jedes Bundesland selbst.
-   - Frage: Du findest ein Waschbärjunges allein im Garten. Was tust du?
-   - ✔ es nicht mitnehmen und die Naturschutzbehörde oder den Jäger fragen · ✘ es aufziehen und im Wald freilassen · ✘ es als Haustier behalten
+1. Die Eier im Kot sind **nicht sofort** ansteckend, sondern erst nach etwa **2 bis 4 Wochen** im Boden, und bleiben es dann **jahrelang**. Latrinen darum **regelmäßig und früh** entfernen, nicht liegen lassen.
+   - Frage: Warum entfernst du eine Latrine möglichst früh?
+   - ✔ weil die Eier erst nach Wochen ansteckend werden und dann sehr lange bleiben · ✘ weil der Kot nach einem Tag harmlos wird · ✘ weil sonst sofort ein Wurm herauskriecht
+2. Ein einziges Spulwurmweibchen kann am Tag weit über **100.000 Eier** abgeben. Schon eine kleine Kotstelle kann also sehr stark verseucht sein. Kleine Kinder, die **Erde in den Mund** nehmen, sind besonders gefährdet.
+   - Frage: Wer ist durch den Waschbärspulwurm besonders gefährdet?
+   - ✔ kleine Kinder, die Erde in den Mund nehmen · ✘ Erwachsene beim Fernsehen · ✘ Menschen, die Pilze kochen
+3. Früher setzte man Tiere aus, um die Natur oder die Jagd zu **bereichern**, 1934 auch Waschbären am **Edersee**. Heute ist klar: **Nie ein Tier aussetzen**, und ein gefundenes Waschbärjunges darf man weder **behalten noch freilassen**. Frag die Naturschutzbehörde oder den Jäger.
+   - Frage: Du findest ein verwaistes Waschbärjunges. Was tust du?
+   - ✔ nicht mitnehmen und Behörde oder Jäger fragen · ✘ aufziehen und später im Wald freilassen · ✘ als Haustier anmelden
 
-Quellen: Wikipedia „Waschbär“ (Aussetzung 1934, Bestand in Hunderttausenden, Unionsliste); NABU „Der Waschbär“ (kein Futter, Dachböden); Abgeordnetenhaus Berlin, Schriftliche Anfrage S19/20125 (Flyer zum Fütterungsverbot für Wildtiere in Berlin); Verordnung (EU) Nr. 1143/2014 Art. 7 und § 40a Bundesnaturschutzgesetz (Freisetzung verboten), zitiert nach Universität Gießen „Waschbärproblematik“; Land Hessen, Faltblatt „Wildtier gefunden… was tun?“.
+Quellen: Wikipedia (englisch) „Baylisascaris procyonis“ (2 bis 4 Wochen, Jahre, Eimenge, Kinder); Wikipedia „Waschbär“ (Edersee 1934); Verordnung (EU) Nr. 1143/2014 (Haltung und Freisetzung verboten).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Waschbär steht **nicht im Bundesjagdgesetz**. Die meisten **Bundesländer** haben ihn aber in ihr eigenes **Jagdrecht** aufgenommen. Dann darf ihn nur der **Jäger** fangen oder schießen. ⚠ Die Regeln, Jagdzeiten und Ausnahmen, etwa für Gärten in Sachsen, sind je nach Bundesland verschieden.
+1. Seit **2016** steht er auf der **EU-Liste invasiver Arten**: Halten, Züchten, Befördern und Freilassen sind verboten. In den meisten Bundesländern gilt **Jagdrecht**, dann darf nur der Jäger fangen oder schießen. ⚠ Regeln und Ausnahmen sind je nach Land verschieden.
    - Frage: Wer darf in den meisten Bundesländern einen Waschbären fangen?
-   - ✔ der Jäger, nach den Regeln des Landes · ✘ jeder, der eine Falle hat · ✘ niemand, er ist streng geschützt
-2. Gib weiter: **Kinder** spielen nicht an Stellen mit Waschbärkot, und nach dem Spielen im Garten werden die **Hände gewaschen**. **Sandkästen** deckt man nachts ab. So kommt der Spulwurm gar nicht erst in den Mund.
-   - Frage: Wie schützt du kleine Kinder vor dem Waschbärspulwurm?
-   - ✔ Sandkasten abdecken und nach dem Spielen Hände waschen · ✘ die Kinder Waschbärkot sammeln lassen · ✘ nichts, Kinder sind dagegen geschützt
-3. Gegen den Waschbären hilft am meisten, was ihm **Futter und Schlafplätze** nimmt, und was gefährdete Arten **stärkt**: dichte **Hecken**, alte Bäume, Teiche mit **Verstecken** für Frösche und Kröten. Dieses Wissen hilft Nachbarn mehr als Fallen.
-   - Frage: Was rätst du Nachbarn, die Ärger mit Waschbären haben?
-   - ✔ Futter wegnehmen, Dach sichern und Verstecke für bedrohte Tiere schaffen · ✘ ihn füttern, damit er satt und friedlich ist · ✘ selbst Fallen aufstellen ohne Jäger
+   - ✔ der Jäger nach den Regeln des Landes · ✘ jeder, der eine Falle besitzt · ✘ niemand, er ist streng geschützt
+2. **Jagd allein** senkt den Bestand meist kaum, weil Verluste durch Nachwuchs und Zuwanderung ausgeglichen werden. Ohnehin stirbt etwa die **Hälfte der Jungen** im ersten Jahr. Dauerhaft wirkt, ihm **Futter und Schlafplätze** zu nehmen.
+   - Frage: Was wirkt am Haus dauerhafter als einzelne Tiere zu fangen?
+   - ✔ ihm Futter und Schlafplätze nehmen · ✘ ihn mit Futter an eine Stelle locken · ✘ laute Musik am Tag spielen
+3. Wo er Amphibien, Reptilien und brütende Vögel trifft, helfen **gezielte Schutzmaßnahmen**: **Blechmanschetten** an Nistbäumen und Kästen, **Verstecke** im Teich und am Ufer, dichte Hecken. Er ist sogar in der Lage, **Erdkröten** die giftige Haut abzuziehen.
+   - Frage: Wie schützt du Vogelnester in einem Baum vor dem Waschbären?
+   - ✔ mit einer Blechmanschette um den Stamm · ✘ mit Futter am Fuß des Baumes · ✘ mit einer Leiter am Stamm
 
-Quellen: Wikipedia „Waschbär“ (nicht im Bundesjagdgesetz, Landesrecht, Sachsen: Grundeigentümer in befriedeten Bezirken); NABU „Der Waschbär“ (fast überall im Jagdrecht, strukturreiche Lebensräume statt Bejagung); Abgeordnetenhaus Berlin, Antwort 2022 (in Berlin jagdbar); Deutsches Ärzteblatt 2025 (Hand-Mund-Kontakt bei Kleinkindern). ⚠ „Sandkasten abdecken“ ist eine allgemeine Hygieneregel, keine eigene Behördenempfehlung für Waschbären.
+Quellen: Wikipedia „Waschbär“ (Unionsliste, Jagdrecht, Sterblichkeit, Erdkröten); Verordnung (EU) Nr. 1143/2014; NABU „Der Waschbär“ (Bejagung meist wirkungslos, Manschetten, Schutz bedrohter Arten).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 neu geschrieben und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

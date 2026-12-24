@@ -41,55 +41,55 @@ Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Leben
 Quellen: NABU „Scheue Froschjägerin“ (Halbmonde, runde Pupillen); kreuzotter.md im Spiel (Schlitzpupillen, Zickzackband, schwarze Kreuzottern; NABU, BUND Naturschutz); Wikipedia „Barren-Ringelnatter“ (Querbalken, Halbmonde schwach oder fehlend, dunkle Tiere fast ohne Halbmonde; Kindler u. a. 2017).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Ringelnatter frisst vor allem **Frösche und Kröten**, dazu Molche, Kaulquappen und kleine Fische. Wo es **keine Amphibien** mehr gibt, verschwindet auch sie.
-   - Frage: Was frisst die Ringelnatter am liebsten?
-   - ✔ Frösche und Kröten · ✘ Gras und Beeren · ✘ Vogeleier aus Nistkästen
-2. Sie braucht **viele verschiedene Plätze**: Jagdgewässer, sonnige Plätze, ein Winterquartier und einen warmen Eiablageplatz. Geht nur **ein Eiablageplatz oder Winterquartier** verloren, kann ein **ganzer Bestand** verschwinden. Viele Tiere sterben auf **Straßen** zwischen diesen Plätzen.
-   - Frage: Warum kann der Verlust eines einzigen Komposthaufens schlimm sein?
-   - ✔ weil er der Eiablageplatz für viele Ringelnattern sein kann · ✘ weil Ringelnattern Kompost fressen · ✘ weil sie dort ihr Gift herstellen
-3. Auf der **Roten Liste Deutschlands (2020)** gilt die Ringelnatter als **gefährdet**. ⚠ Barren-Ringelnatter und Ringelnatter im engen Sinn sind dort noch nicht getrennt bewertet. Wie alle europäischen Schlangen ist sie **besonders geschützt**: nicht fangen, verletzen oder töten.
-   - Frage: Darfst du eine Ringelnatter fangen und mitnehmen?
-   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, weil sie ungiftig ist. · ✘ Ja, aber nur im Sommer.
+1. Die Weibchen werden viel größer als die Männchen. In Deutschland messen Männchen im Schnitt etwa **75 cm**, Weibchen **85 cm bis weit über 1 m**. Eine sehr große Ringelnatter ist also fast sicher ein **Weibchen**.
+   - Frage: Du siehst eine auffallend große Ringelnatter. Was ist sie sehr wahrscheinlich?
+   - ✔ ein Weibchen · ✘ ein Männchen · ✘ ein sehr altes Jungtier
+2. Sie bemerkt Beute zuerst an der **Bewegung** und prüft sie dann mit dem **Geruch**: Die Zunge trägt Duftteilchen zu einem eigenen Riechorgan im Gaumen, dem **Jacobsonschen Organ**. Züngeln ist also Riechen, keine Drohung.
+   - Frage: Was tut eine Schlange, wenn sie züngelt?
+   - ✔ sie riecht ihre Umgebung · ✘ sie spritzt Gift aus · ✘ sie misst die Wassertiefe
+3. Zwischen Winterquartier, Sonnenplatz, Jagdgewässer und Eiablage liegen bei manchen Tieren **mehr als 1 Kilometer** im Jahr. Die Weibchen folgen auch den Fröschen und Kröten in ihre Landverstecke. Ein geschützter **Teich allein reicht deshalb nicht**.
+   - Frage: Warum reicht es nicht, nur den Teich zu schützen?
+   - ✔ weil sie im Jahr auch weit entfernte Plätze an Land braucht · ✘ weil sie nie ins Wasser geht · ✘ weil sie jedes Jahr in ein anderes Land zieht
 
-Quellen: NABU „Scheue Froschjägerin“ (Nahrung, Lebensraumansprüche, Straßentod, Verlust von Eiablageplatz oder Winterquartier); Rote-Liste-Zentrum, Steckbriefe „Ringelnatter“ und „Barren-Ringelnatter“ (Rote Liste Reptilien 2020, Naturschutz und Biologische Vielfalt 170 (3)); NLWKN Niedersachsen „Besonders geschützte Tier- und Pflanzenarten“ (alle europäischen Reptilien besonders geschützt).
+Quellen: Wikipedia „Ringelnatter“ (Größen der Geschlechter, Jacobsonsches Organ, Wege über 1 km); NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Weibchen folgen den Amphibien).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **Komposthaufen**, Laub- oder Schnitthaufen im Garten kann ein Eiablageplatz sein. Von **Juli bis Ende September** liegen dort vielleicht Eier. In dieser Zeit den Haufen **nicht umsetzen**, sondern lieber im Frühjahr.
-   - Frage: Wann setzt du einen Komposthaufen mit Ringelnatter-Eiern besser nicht um?
-   - ✔ von Juli bis Ende September · ✘ im zeitigen Frühjahr · ✘ das ist ganz egal
-2. Schwimmt eine Ringelnatter im **Badesee** oder Gartenteich: **ruhig bleiben** und ihr Platz lassen. Sie ist harmlos und will nur weg. Nicht nach ihr schlagen und sie nicht fangen.
-   - Frage: Beim Baden schwimmt eine Ringelnatter an dir vorbei. Was tust du?
-   - ✔ ruhig bleiben und ihr Platz lassen · ✘ sie mit dem Paddel schlagen · ✘ sie fangen und ans Ufer werfen
-3. Wer Ringelnattern helfen will, erhält **naturnahe Teiche und Gräben**, **Hecken, Altgras und Totholz** und **ungestörte Haufen** aus Laub, Schilf oder Kompost. Fachleute legen manchmal sogar **eigene Eiablagehaufen** an.
-   - Frage: Was hilft der Ringelnatter im Garten oder am Dorfrand?
-   - ✔ naturnahe Teiche, Hecken und ungestörte Kompost- und Laubhaufen · ✘ alle Haufen wegräumen und Gräben zuschütten · ✘ Fische in jeden Tümpel setzen
+1. Die Eier brauchen **Wärme**: Bei 28 bis 30 °C schlüpfen die Jungen nach gut **einem Monat**, bei kühlem Wetter kann es **über zehn Wochen** dauern. In gut verrottendem Material herrschen oft noch etwa 25 °C. Ein kalter, trockener Haufen nützt wenig.
+   - Frage: Wovon hängt ab, wie lange die Eier im Haufen brauchen?
+   - ✔ von der Wärme im Haufen · ✘ von der Zahl der Frösche im Teich · ✘ von der Mondphase
+2. Ein guter **Eiablagehaufen** hat mindestens etwa **1,5 × 1,5 Meter Grundfläche und 1 Meter Höhe**: Kompost, Laub, Schnittgut oder Mist, mit Ästen gelockert. Er steht **sonnig bis halbschattig**, nicht im Überschwemmungsbereich, und muss **bis Ende Mai** fertig sein.
+   - Frage: Wie legst du einen guten Eiablagehaufen an?
+   - ✔ mindestens etwa 1 Meter hoch, locker, sonnig und bis Ende Mai · ✘ flach wie ein Beet, im tiefen Schatten, im August · ✘ aus Kies und Sand direkt im Bachbett
+3. Den Haufen nur zwischen **April und Ende Mai oder im Oktober** umsetzen oder ergänzen. Von Ende Mai bis Mitte September können **Eier** darin liegen, ab Mitte Oktober **überwinternde Tiere**. Spätestens alle zwei Jahre braucht er **neues Material**.
+   - Frage: Wann darfst du an einem Eiablagehaufen arbeiten?
+   - ✔ von April bis Ende Mai oder im Oktober · ✘ mitten im Juli, wenn alles trocken ist · ✘ im Januar, wenn Schnee liegt
 
-Quellen: NABU „Scheue Froschjägerin“ (Eiablage Juli/August, Schlupf bis Ende September, Eiablageplätze gezielt anlegen, Kleinstrukturen); Wikipedia „Barren-Ringelnatter“ (Eiablage in Gartenabfall und Komposthaufen).
+Quellen: Wikipedia „Ringelnatter“ (Brutdauer); karch (Schweizer Fachstelle für Amphibien und Reptilien), Praxismerkblatt „Eiablagehaufen“ (Größe, Material, Standort, Zeiten, Erneuern).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurden Schlangen oft **aus Angst erschlagen**, ohne hinzusehen. Dabei traf es oft **harmlose Nattern** wie die Ringelnatter. Das alte „lieber erschlagen“ ist ein **gefährlicher Irrtum** für die Natur und dazu verboten. Richtig ist: Abstand halten und weitergehen.
-   - Frage: Was hältst du vom alten Satz „Eine Schlange erschlägt man lieber“?
-   - ✔ Das ist falsch: Meist trifft es harmlose Nattern, und Töten ist verboten. · ✘ Das stimmt, Schlangen sind immer gefährlich. · ✘ Das stimmt, aber nur im Garten.
-2. Bauern wussten: **Mist- und Komposthaufen** sind warme Brutplätze. Ringelnattern lebten deshalb oft ganz nah an Höfen. Wer heute einen Kompost hat, bietet dasselbe. Nach altem Volksglauben brachte eine Ringelnatter am Haus sogar **Glück**.
-   - Frage: Warum lebten Ringelnattern früher oft nah an Bauernhöfen?
-   - ✔ weil Mist- und Komposthaufen warme Plätze für ihre Eier boten · ✘ weil sie Milch aus den Eimern tranken · ✘ weil sie Hühner jagten
-3. Die alte Beobachtung, eine Schlange sei **„plötzlich tot“** und später doch verschwunden, stimmt: Das ist das **Totstellen** der Ringelnatter. Darum gilt: auch eine scheinbar tote Schlange **nicht anfassen**.
-   - Frage: Was steckt hinter Geschichten von „toten“ Schlangen, die später verschwunden waren?
-   - ✔ Die Ringelnatter kann sich tot stellen. · ✘ Schlangen können wieder lebendig werden. · ✘ Jemand hat sie heimlich weggetragen.
+1. Die **Natternhemden**, die man früher an Bächen und Misthaufen fand, sind abgestreifte Häute. Vor der Häutung werden die **Augen trüb und bläulich**. Das Hemd zeigt dir, dass hier eine Schlange lebt, ganz ohne sie zu suchen.
+   - Frage: Was bedeuten trübe, bläuliche Augen bei einer Schlange?
+   - ✔ sie häutet sich bald · ✘ sie ist blind und muss sterben · ✘ sie hat gerade Gift gesammelt
+2. Zischt eine Ringelnatter und stößt mit dem Kopf vor, ist das fast immer ein **Scheinangriff**: Echte Bisse sind sehr selten und für Mensch und Haustier **ungefährlich**. Wer das weiß, muss nicht zum Spaten greifen.
+   - Frage: Eine Ringelnatter zischt und stößt mit dem Kopf vor. Was steckt dahinter?
+   - ✔ meist nur ein Scheinangriff zur Abschreckung · ✘ ein sicherer Angriff mit Gift · ✘ sie will gefüttert werden
+3. Früher boten **Misthaufen am Hof** vielen Weibchen gemeinsam Wärme: An guten Plätzen wurden **über 1.000 Eier** gefunden. Verschwinden solche Haufen, fehlt oft der Brutplatz für die ganze Gegend. Ein neuer Haufen kann ihn **ersetzen**.
+   - Frage: Warum war ein einziger Misthaufen früher so wichtig?
+   - ✔ weil viele Weibchen gemeinsam ihre Eier darin ablegten · ✘ weil Ringelnattern Mist fraßen · ✘ weil er die Frösche vertrieb
 
-Quellen: DGHT, Faltblatt „Schlangen“ (Verfolgung harmloser Nattern); NLWKN Niedersachsen (besonders geschützt); NABU „Scheue Froschjägerin“ (Mist- und Komposthaufen, Volksglaube Glück und Segen); Wikipedia „Barren-Ringelnatter“ (Totstellen).
+Quellen: Wikipedia „Ringelnatter“ (Häutung, Abwehr, Gelegeplätze mit über 1.000 Eiern); NABU „Scheue Froschjägerin“ (Mist- und Komposthaufen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Gib weiter: **Schlangen nie töten.** Die meisten Schlangen, die man in Deutschland sieht, sind harmlose Nattern. Bei Unsicherheit einfach **Abstand halten**.
-   - Frage: Was rätst du jemandem, der vor einer Schlange Angst hat?
-   - ✔ Abstand halten und weitergehen, nie töten · ✘ einen Stein werfen · ✘ sie mit dem Spaten erschlagen
-2. Die Ringelnatter braucht **Frösche und Kröten** als Futter. Wer **Tümpel, Teiche und Feuchtwiesen** schützt, schützt sie mit. Ihr Schutz hängt also am Schutz der Amphibien.
-   - Frage: Warum schützt man mit Fröschen auch die Ringelnatter?
-   - ✔ weil Frösche und Kröten ihr wichtigstes Futter sind · ✘ weil Frösche ihre Eier ausbrüten · ✘ weil sie im selben Nest schlafen
-3. Funde von Schlangen kann man mit **Foto, Ort und Datum** an Naturschutzverbände oder Meldeportale schicken. So lernen Fachleute, wo welche Art lebt, auch wo die **Barren-Ringelnatter** vorkommt. ⚠ Die Meldestellen sind je nach Bundesland verschieden.
-   - Frage: Wie hilfst du Fachleuten mit einer Ringelnatter-Beobachtung?
-   - ✔ Foto, Ort und Datum an Naturschutzverband oder Meldeportal schicken · ✘ die Schlange fangen und hinbringen · ✘ gar nicht, das braucht niemand
+1. Die Ringelnatter ist **besonders geschützt**: nicht fangen, stören oder töten. In Deutschland führt die Rote Liste sie als **gefährdet**. Gründe sind vor allem entwässerte Feuchtgebiete, ausgebaute Gewässer, **Straßenverkehr** und Verfolgung.
+   - Frage: Was gefährdet die Ringelnatter am meisten?
+   - ✔ Verlust von Feuchtgebieten, Straßen und Verfolgung · ✘ zu viele Teiche in der Landschaft · ✘ dass sie zu wenig Eier legt
+2. Seit **2017** forschen Fachleute mit neuem Blick: Aus einer Art wurden zwei, die **Ringelnatter** und die **Barren-Ringelnatter**. Ein Foto von **Kopf und Körperseite** mit Ort und Datum hilft, die Grenze zwischen beiden zu klären.
+   - Frage: Was fotografierst du, damit Fachleute die Art erkennen können?
+   - ✔ Kopf und Körperseite · ✘ nur die Schwanzspitze · ✘ nur das Wasser, in dem sie schwamm
+3. In Großbritannien wurde **2017** ein **krankmachender Pilz** auf der Haut von Ringelnattern nachgewiesen, manche starben daran. Darum fasst man kranke oder tote Tiere **nicht an** und meldet den Fund mit Foto.
+   - Frage: Du findest eine Ringelnatter mit kranker, verkrusteter Haut. Was tust du?
+   - ✔ nicht anfassen, fotografieren und melden · ✘ sie mitnehmen und im Haus pflegen · ✘ sie in einen anderen Teich setzen
 
-Quellen: DGHT, Faltblatt „Schlangen“; NABU „Scheue Froschjägerin“ (Nahrung, Schutz der Lebensräume); Wikipedia „Barren-Ringelnatter“ (Forschung noch nicht abgeschlossen).
+Quellen: Wikipedia „Ringelnatter“ (Schutz, Rote Liste, Gefährdung, Hautpilz Ophidiomyces); Wikipedia „Barren-Ringelnatter“ (Aufteilung 2017).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 neu geschrieben und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

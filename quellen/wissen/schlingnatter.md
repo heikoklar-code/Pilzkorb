@@ -41,55 +41,55 @@ Quellen: Wikipedia „Schlingnatter“ (Lebensräume, Jahresaktivität, Winterst
 Quellen: Wikipedia „Schlingnatter“ (runde Pupille, kein Zickzackband); vorhandene Dateien `kreuzotter.md` und `ringelnatter.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie frisst vor allem **Eidechsen und Blindschleichen**, auch Mäuse. Größere Beute **umschlingt** sie, darum der Name.
-   - Frage: Wie überwältigt sie größere Beute?
-   - ✔ Sie umschlingt ihre Beute. · ✘ Sie verschlingt nur Steine. · ✘ Sie lebt in Schlingpflanzen.
-2. Sie legt **keine Eier**, sondern bringt **lebende Junge** zur Welt, meist im **August oder September**.
-   - Frage: Wie bekommt die Schlingnatter Junge?
-   - ✔ lebend, im Spätsommer · ✘ als Eier im Komposthaufen · ✘ als Larven im Teich
-3. Sie braucht **viele Eidechsen**. Wo Eidechsen fehlen, fehlt auch sie. Man schützt beide gemeinsam.
-   - Frage: Was braucht sie, um zu überleben?
-   - ✔ genug Eidechsen und Verstecke · ✘ viele Fische · ✘ möglichst kurz gemähte Wiesen
+1. Sie frisst vor allem **Eidechsen und Blindschleichen**, auch Mäuse und Spitzmäuse. Die **Jungtiere** leben offenbar nur von Reptilien. Ohne genug junge Eidechsen kann ihr Nachwuchs nicht groß werden.
+   - Frage: Wovon leben die jungen Schlingnattern?
+   - ✔ von kleinen Reptilien · ✘ von Gras und Samen · ✘ von Fischen aus dem Teich
+2. Sie vermehrt sich **langsam**: Geschlechtsreif wird sie erst mit **drei bis vier Jahren**, sie bringt meist im Spätsommer **lebende Junge** zur Welt, und viele Weibchen **setzen danach ein Jahr aus**. Jedes getötete Tier wiegt darum schwer.
+   - Frage: Warum erholen sich ihre Bestände nur langsam?
+   - ✔ späte Reife und oft Nachwuchs nur jedes zweite Jahr · ✘ sie legt nur ein einziges Mal Eier · ✘ die Jungen brauchen 50 Jahre zum Wachsen
+3. Wird sie bedrängt, rollt sie sich **tellerförmig** ein, hebt den Vorderkörper und **beißt** oft zu. Beim Menschen bleiben meist nur **Kratzer**, Gift hat sie keines. Gebissen wird fast nur, wer sie anfasst.
+   - Frage: Wann beißt eine Schlingnatter am ehesten?
+   - ✔ wenn man sie bedrängt oder anfasst · ✘ wenn man ruhig an ihr vorbeigeht · ✘ nachts aus dem Hinterhalt
 
-Quellen: Wikipedia „Schlingnatter“ (Beute, Lebendgeburt, Geburtszeit, Vergesellschaftung mit Eidechsen).
+Quellen: HLNUG Hessen, Artensteckbrief „Schlingnatter“ 2022 (Nahrung, Jungtiere, Geburt); Wikipedia „Schlingnatter“ (Geschlechtsreife, Wurfrhythmus, Abwehr).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Alte **Trockenmauern und Steinhaufen** sind ihre Wohnung. Wer sie erhält oder neu aufschichtet, hilft ihr und den Eidechsen.
-   - Frage: Wie hilfst du der Schlingnatter?
-   - ✔ Trockenmauern und Steinhaufen erhalten · ✘ alle Mauerfugen zuschmieren · ✘ Steinhaufen wegräumen
-2. Beim **Mähen** von Böschungen lässt man **Streifen stehen** und mäht nicht zu tief. So werden Tiere nicht zerschnitten.
-   - Frage: Wie mähst du schlangenfreundlich?
-   - ✔ hoch mähen und Streifen stehen lassen · ✘ ganz tief und alles auf einmal · ✘ im Sommer mittags mit Vollgas
-3. Findest du sie im Garten, **lass sie**. Sie zieht von allein weiter. **Hunde und Kinder** fernhalten, Fotos aus Abstand.
-   - Frage: Was tust du bei einer Schlange im Garten?
-   - ✔ in Ruhe lassen und Abstand halten · ✘ mit der Schaufel töten · ✘ in einen Eimer stecken und wegbringen
+1. **Trockenmauern, Steinhaufen und Bahndämme** geben ihr Sonnenplatz, Versteck und frostsicheres Winterquartier in einem. Im Siedlungsbereich sind **Hauskatzen** die größte Gefahr, darum braucht es dort viele Spalten zum Flüchten.
+   - Frage: Was bietet eine alte Trockenmauer der Schlingnatter?
+   - ✔ Sonnenplatz, Versteck und Winterquartier · ✘ nur Futter aus Moos · ✘ Wasser zum Eierlegen
+2. Offene, sonnige Flächen **wachsen zu**, wenn niemand sie pflegt, und dann verschwindet die Schlange. Büsche auslichten, Säume stehen lassen und **nicht düngen** hält ihren Lebensraum offen.
+   - Frage: Was passiert, wenn ein sonniger Hang ganz zuwächst?
+   - ✔ die Schlingnatter verliert ihre Sonnenplätze · ✘ sie bekommt mehr Junge · ✘ sie wird zu einem Waldtier und bleibt
+3. Schlangenfreundlich **mähen**: am besten im **Winter**. Muss es im Sommer sein, dann mit Balkenmäher oder Freischneider, **mindestens 15 cm hoch**, früh vor 7 Uhr, bei nasskaltem Wetter oder in der Mittagshitze über 30 °C, wenn die Tiere versteckt sind.
+   - Frage: Wie hoch mähst du im Sommer, um Schlangen zu schonen?
+   - ✔ mindestens 15 Zentimeter · ✘ so tief wie möglich, etwa 2 Zentimeter · ✘ die Höhe spielt keine Rolle
 
-Quellen: Wikipedia „Schlingnatter“; BfN-Hinweise zum Reptilienschutz allgemein. ⚠ Mähregeln sind allgemeine Naturschutzempfehlungen.
+Quellen: HLNUG Hessen, Artensteckbrief 2022 (Bahndämme, Trockenmauern, Katzen, Zuwachsen); Bundesamt für Naturschutz, Artensteckbrief „Coronella austriaca“ (Mahd, Säume, Düngung).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurden **alle Schlangen erschlagen**. Das war ein **Irrtum**: Die Schlingnatter ist ungiftig und frisst nur kleine Tiere.
-   - Frage: Ist eine fremde Schlange gleich gefährlich?
-   - ✔ Nein, viele sind ungiftig und geschützt. · ✘ Ja, jede Schlange ist tödlich. · ✘ Ja, wenn sie braun ist.
-2. Ein alter Glaube: **„Die Schlange sticht mit der Zunge.“** Falsch: Sie **riecht** mit der Zunge.
-   - Frage: Wozu braucht die Schlange ihre Zunge?
-   - ✔ zum Riechen · ✘ zum Stechen · ✘ zum Hören von Musik
-3. Die Haut einer Schlange findet man als **Häutungshemd**. Daran sieht man, dass sie da lebt, ohne sie zu stören.
-   - Frage: Was zeigt ein gefundenes Häutungshemd?
-   - ✔ dass dort eine Schlange lebt · ✘ dass dort eine Schlange gestorben ist · ✘ dass jemand eine Schlange getötet hat
+1. Viele für „Kreuzottern“ gehaltene Tiere wurden früher erschlagen, ohne genau hinzusehen. Die **Verwechslung** trifft die Schlingnatter noch heute. Sicherer als jedes Erschlagen ist: **Abstand halten**, die runde Pupille braucht man nicht aus der Nähe zu prüfen.
+   - Frage: Du bist unsicher, ob es eine Kreuzotter oder Schlingnatter ist. Was tust du?
+   - ✔ Abstand halten und sie ziehen lassen · ✘ sie erschlagen und dann nachsehen · ✘ sie hochheben, um die Augen zu prüfen
+2. Der alte Name **Glattnatter** hilft beim Erkennen eines Häutungshemds: Ihre Schuppen sind **glatt, ohne Mittelkiel**. Kreuzotter und Ringelnatter haben **gekielte**, rau wirkende Schuppen.
+   - Frage: Wie sind die Schuppen der Schlingnatter?
+   - ✔ glatt, ohne Mittelkiel · ✘ rau mit deutlichem Kiel · ✘ weich wie Fell
+3. Sie ist sehr **ortstreu**. Sie in eine andere Gegend zu **tragen** hilft ihr nicht und ist verboten. Taucht sie im Garten auf, gehört sie meist schon lange zur Nachbarschaft: einfach **in Ruhe lassen**.
+   - Frage: Eine Schlingnatter lebt an deiner Gartenmauer. Was ist richtig?
+   - ✔ sie dort lassen und die Mauer erhalten · ✘ sie einfangen und weit weg aussetzen · ✘ die Mauer abreißen, damit sie geht
 
-Quellen: Allgemeines Reptilienwissen; Häutung nach Wikipedia „Schlingnatter“.
+Quellen: Bundesamt für Naturschutz, Artensteckbrief (Verwechslung mit der Kreuzotter); Wikipedia „Schlingnatter“ (glatte Schuppen, Ortstreue, Fangverbot); Wikipedia „Kreuzotter“ und „Ringelnatter“ (⚠ gekielte Schuppen als allgemeines Bestimmungswissen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sie ist in Deutschland **gefährdet** (Rote Liste 3) und **streng geschützt**. Nicht fangen, nicht töten, Verstecke nicht zerstören.
-   - Frage: Wie steht die Schlingnatter auf der Roten Liste?
-   - ✔ als gefährdet · ✘ als ungefährdet · ✘ als ausgestorben
-2. **Melde** jede Sichtung mit Foto aus Abstand. Fachleute wissen oft nicht, wo sie noch lebt.
-   - Frage: Was hilft ihr, ohne sie zu stören?
-   - ✔ Sichtung mit Foto melden · ✘ sie einfangen und zeigen · ✘ ihr Versteck im Netz genau verraten
-3. Kindern sagt man: **Schlangen ansehen, nie anfassen.** Und erklärt, dass Angst oft aus Unwissen kommt.
-   - Frage: Welche Regel gibst du Kindern?
-   - ✔ ansehen ja, anfassen nein · ✘ anfassen ja, wenn man will · ✘ Schlangen mit Stöcken ärgern
+1. Sie ist **streng geschützt** nach Naturschutzgesetz und **Anhang IV** der europäischen FFH-Richtlinie, der höchsten Schutzliste. In Deutschland gilt sie als **gefährdet**. Auch ihre **Verstecke** darf man nicht zerstören.
+   - Frage: Was bedeutet der strenge Schutz?
+   - ✔ weder Tiere fangen oder töten noch ihre Verstecke zerstören · ✘ nur das Töten im Winter ist verboten · ✘ man darf sie mit Erlaubnis der Nachbarn halten
+2. Fachleute legen **künstliche Verstecke** aus, etwa Bretter oder Dachpappe, am besten schon **ein Jahr vorher**. Beste Zeiten zum Suchen sind April bis Juni und September, besonders an **schwülwarmen, bedeckten** Tagen.
+   - Frage: Wann findet man sie am ehesten?
+   - ✔ an schwülwarmen, bedeckten Tagen · ✘ bei Frost im Januar · ✘ nur um Mitternacht
+3. Sie ist so heimlich, dass in kleinen Beständen rund **34 Suchgänge** nötig sein können, bis man mit großer Sicherheit sagen darf: Hier lebt keine. Jedes **Foto von Kopf und Rücken** zählt, denn daran erkennt man sogar **einzelne Tiere** wieder.
+   - Frage: Du hast an einem Hang dreimal keine Schlingnatter gesehen. Was folgt daraus?
+   - ✔ sie kann trotzdem dort leben · ✘ dort lebt sicher keine · ✘ sie ist für immer ausgestorben
 
-Quellen: Wikipedia „Schlingnatter“ (Rote Liste 3, streng geschützt).
+Quellen: Wikipedia „Schlingnatter“ (Schutz, Rote Liste); HLNUG Hessen, Artensteckbrief 2022 (künstliche Verstecke, Erfassungszeiten, 34 Begehungen nach Kéry 2002, Fotoerkennung).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 4 bis 7 neu geschrieben und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
