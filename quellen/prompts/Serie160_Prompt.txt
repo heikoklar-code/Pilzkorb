@@ -1,0 +1,13 @@
+Erstelle 9 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_forelleblau_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine rohe Bachforelle, eine Flasche heller Essig, ein Schälchen Salz, ein Stück Butter, eine Zitrone, ein leerer länglicher dunkelblauer Fischtopf und eine Schaumkelle. Keine Hände
+2. k5_forelleblau_sud2.png: Aus einer Flasche wird heller Essig in einen länglichen dunkelblauen Fischtopf mit dampfendem Wasser gegossen. Im Topf ist KEIN Fisch und kein Gemüse
+3. k5_forelleblau_hineinlegen.png: Zwei Hände lassen eine rohe ausgenommene Bachforelle mit einer Schaumkelle langsam in einen länglichen dunkelblauen Fischtopf mit ruhigem, dampfendem Wasser gleiten
+4. k5_forelleblau_ziehenlassen.png: Blick schräg von oben in einen länglichen dunkelblauen Fischtopf: eine blaue Forelle liegt ganz unter ruhigem klarem Wasser, nur wenige winzige Bläschen am Rand, leichter Dampf. Keine Hände, kein Gemüse
+5. k5_forelleblau_sprudeln.png: Blick schräg von oben in einen länglichen dunkelblauen Fischtopf: das Wasser kocht wild sprudelnd mit großen Blasen, darin eine zerfallende Forelle mit aufgerissener Haut. Keine Hände, kein Gemüse
+6. k5_forelleblau_flosse.png: Zwei Finger ziehen die Rückenflosse einer gegarten blauen Forelle leicht heraus, die Forelle liegt auf einer Schaumkelle, ihr Auge ist weiß
+7. h_ausnehmen_schnitt.png: Eine rohe Bachforelle liegt auf dem Rücken auf einem Holzbrett. Eine Hand hält sie, die andere schneidet mit einem kleinen Messer den Bauch flach auf, von der Afteröffnung in Richtung Kopf. Die Klinge zeigt vom Körper der Person weg und dringt nur wenig ein. Kein Blut
+8. h_ausnehmen_innereien.png: Zwei Hände ziehen bei einer am Bauch geöffneten rohen Bachforelle die Innereien vom Kopf in Richtung Schwanz heraus, sachlich wie in einem Kochbuch, fast ohne Blut
+9. h_ausnehmen_niere.png: Eine geöffnete ausgenommene rohe Bachforelle auf einem Holzbrett. Eine Hand schabt mit einem kleinen Löffel den schmalen dunklen Streifen entlang der Wirbelsäule aus
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 9 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie160_Pilzkorb.zip

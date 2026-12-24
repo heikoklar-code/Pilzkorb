@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muster: Forelle blau</title>
+<style>
+@font-face{font-family:G;font-weight:600 800;src:url(/*SCHRIFT*/) format('woff2')}
+*{box-sizing:border-box;margin:0}
+body{font:600 16px/1.35 G,system-ui,sans-serif;background:#26361f;color:#3d2a17;height:100dvh;display:grid;place-items:center;padding:8px}
+main{background:#fbf1dc;border-radius:18px;width:min(940px,100%);height:100%;max-height:560px;display:flex;flex-direction:column;padding:10px 16px;gap:8px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h1{font-size:20px;color:#8a3f14;margin-right:auto}
+.punkte{font-size:13px;color:#8a7358}
+#inhalt{flex:1;min-height:0;overflow:auto}
+footer{display:flex;gap:10px;justify-content:space-between}
+button{font:inherit;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;color:#8a3f14;padding:7px 16px}
+button.voll{background:#c8632a;color:#fff}
+button:disabled{opacity:.35;cursor:default}
+.zwei{display:grid;grid-template-columns:minmax(0,46%) 1fr;grid-template-rows:minmax(0,1fr);gap:16px;height:100%}
+.bild{min-height:0;display:flex;gap:6px;align-items:center;justify-content:center}
+.bild{overflow:hidden}.bild img{flex:1;width:0;height:100%;min-width:0;min-height:0;object-fit:contain}
+.folgt{border:2px dashed #c8a878;border-radius:14px;color:#8a7358;display:grid;place-items:center;text-align:center;padding:10px;width:100%;height:100%;font-size:13px}
+.text{overflow:auto;display:flex;flex-direction:column;gap:8px}
+.satz{font-size:19px}
+.kasten{background:#fff;border-radius:12px;padding:6px 10px;font-size:14px}
+.achtung{background:#fde3d3}
+.oma{font-style:italic;color:#6b4a28}
+.chips,.wahl{display:flex;flex-wrap:wrap;gap:8px}
+.wahl button{border-radius:14px;width:150px;height:150px;padding:4px;display:grid;place-items:center}
+.wahl img{max-width:100%;max-height:100%}
+.wahl .folgt{border:0;font-size:12px}
+.meldung{font-weight:800;color:#8a3f14}
+#karte{position:fixed;inset:8px;background:#fbf1dc;border:3px solid #c8632a;border-radius:18px;padding:10px 16px;display:none;flex-direction:column;gap:8px;z-index:2}
+#karte.auf{display:flex}
+.reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:minmax(0,1fr);gap:8px}
+.reihe figure{display:flex;flex-direction:column;min-height:0;font-size:13px;text-align:center}
+.reihe .bild{flex:1}
+@media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:112px;height:112px}button{padding:5px 12px}main{gap:5px;padding:6px 12px}}
+</style></head><body>
+<main><header><h1>Forelle blau</h1><span class="punkte" id="ort"></span></header><div id="inhalt"></div><footer><button id="zurueck">← Zurück</button><button id="weiter" class="voll">Weiter →</button></footer></main>
+<div id="karte"></div>
+<script>
+const B=/*BILDER*/{};
+const img=(k,was)=>B[k]?`<img src="${B[k]}" alt="${was}">`:`<div class="folgt">Bild folgt:<br>${was}</div>`;
+const S=[
+ {b:['innen'],was:['Forelle innen waschen'],t:'Die Forelle ausnehmen und nur innen vorsichtig waschen.',m:'Innen ist alles sauber, außen ist die Haut noch glitschig.',w:'Reib die Haut nicht ab. Von ihr kommt das Blau.',a:'Die Gallenblase nicht verletzen, sonst schmeckt der Fisch bitter.',hg:1},
+ {b:['sud'],was:['Essig kommt ins heiße Salzwasser'],t:'Salzwasser mit Essig erhitzen.',m:'Es dampft, und am Topfrand steigen die ersten Bläschen auf.',w:'Nimm so viel Wasser, dass der Fisch ganz darin liegt.'},
+ {b:['rein'],was:['Forelle gleitet in den Topf'],t:'Die Hitze zurücknehmen und die Forelle hineinlegen.',m:'Das Wasser sprudelt nicht mehr.',w:'So bleibt der Fisch ganz und saftig.',a:'Langsam hineingleiten lassen, heißes Wasser spritzt.'},
+ {b:['ziehen'],was:['ruhiges Wasser, nur kleine Bläschen'],t:'Ziehen lassen, nicht kochen. Eine kleine Forelle braucht etwa eine Viertelstunde.',m:'Das Wasser bewegt sich kaum.',w:'Sprudelndes Wasser zerreißt den zarten Fisch.'},
+ {b:['flosse','raus'],was:['Rückenflosse wird gezupft','Forelle wird herausgehoben'],t:'Herausheben, wenn sich die Rückenflosse leicht zupfen lässt. Mit Butter und Zitrone anrichten.',m:'Die Flosse kommt ohne Kraft heraus, die Augen sind weiß.',w:'Geht die Flosse noch schwer, braucht der Fisch ein paar Minuten.'}];
+const GRIFF=[['aus1','Am After ansetzen und flach bis zum Kopf aufschneiden.'],['aus2','Innereien und Kiemen fassen und herausziehen.'],['aus3','Den dunklen Streifen an der Gräte mit einem Löffel ausschaben.'],['innen','Innen mit kaltem Wasser ausspülen.']];
+const ZUT=['Forelle','Wasser','Essig','Salz','Butter','Zitrone'],FALSCH=['Mehl','Backpulver','Honig'];
+const FRAGEN=[
+ {f:'Die Forelle ist vorbereitet. Was kommt jetzt?',o:[{b:'rein',t:'Forelle in den Topf',n:'Noch nicht. Erst muss das Wasser mit Essig und Salz heiß sein.'},{b:'sud',t:'Wasser mit Essig erhitzen',r:1}]},
+ {f:'In welchem Topf darf die Forelle liegen?',o:[{b:'sprudeln',t:'sprudelnd kochend',n:'Hier kocht es. Die Haut reißt, und der Fisch zerfällt.'},{b:'ziehen',t:'ruhig ziehend',r:1}]},
+ {f:'Woran merkst du, dass sie gar ist?',o:[{t:'Sie schwimmt oben',n:'Darauf kannst du dich nicht verlassen.'},{t:'Die Rückenflosse lässt sich leicht zupfen',r:1},{t:'Das Wasser ist trüb',n:'Trübes Wasser sagt nichts darüber.'}]}];
+const misch=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+let s,z;const $=id=>document.getElementById(id);
+const SEITEN=['ziel','bereit','s0','s1','s2','s3','s4','m0','m1','m2','zutaten','folge','merk','ende','echt'];
+const neu=()=>{z={fehler:0,sel:{},opts:misch([...ZUT,...FALSCH]),ordnung:misch([0,1,2,3,4]),n:0,ok:{},msg:''}};
+const bildtext=(b,t)=>`<div class="zwei"><div class="bild">${b}</div><div class="text">${t}</div></div>`;
+function zeige(){
+ const p=SEITEN[s];let h='',ort='',weiter=true,label='Weiter →';
+ if(p==='ziel'){ort='Das Ziel';label='Zuschauen →';h=bildtext(img('fertig','fertige Forelle blau'),`<p class="satz">Das kochst du heute.</p><p class="oma">Deine Oma: „Fass sie sanft an. Die glatte Haut macht sie beim Ziehen erst richtig blau.“</p><p class="kasten">Etwa 30 Minuten · für eine Person</p>`)}
+ else if(p==='bereit'){ort='Bereitlegen';h=bildtext(img('bereit','alle Zutaten und Geräte auf dem Tisch'),`<p class="satz">Leg erst alles bereit.</p><p class="kasten"><b>Zutaten:</b> 1 Forelle, Wasser, Essig, Salz, Butter, Zitrone</p><p class="kasten"><b>Geräte:</b> langer Topf, Schaumkelle, Messer, Brett, Löffel</p>`)}
+ else if(p[0]==='s'){const i=+p[1],x=S[i];ort=`Zuschauen · Schritt ${i+1} von 5`;h=bildtext(x.b.map((b,j)=>img(b,x.was[j])).join(''),`<p class="satz">${x.t}</p><p class="kasten">👀 <b>Woran du es merkst:</b> ${x.m}</p><p class="oma">Deine Oma: „${x.w}“</p>${x.a?`<p class="kasten achtung"><b>Achtung:</b> ${x.a}</p>`:''}${x.hg?'<div><button id="griff">✋ So geht das Ausnehmen</button></div>':''}`);if(i===4)label='Mitmachen →'}
+ else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von 3`;weiter=ok;h=`<p class="satz">${q.f}</p><br><div class="wahl">${q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${o.b?img(o.b,o.t):o.t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`;if(p==='m2')label='Aus dem Kopf →'}
+ else if(p==='zutaten'){ort='Aus dem Kopf · Zutaten';weiter=z.ok[p];h=`<p class="satz">Was gehört hinein? Tippe alles an.</p><br><div class="chips">${z.opts.map((t,i)=>`<button data-z="${i}" class="${z.sel[i]?'voll':''}">${t}</button>`).join('')}</div><br><div><button id="pruefen" class="voll">Fertig</button></div><p class="meldung">${z.msg}</p>`}
+ else if(p==='folge'){ort='Aus dem Kopf · Reihenfolge';weiter=z.n===5;h=`<p class="satz">Tippe die Bilder in der richtigen Reihenfolge an.</p><br><div class="wahl">${z.ordnung.map(i=>`<button data-o="${i}" ${i<z.n?'disabled':''} aria-label="${S[i].t}">${img(S[i].b.at(-1),S[i].was.at(-1))}</button>`).join('')}</div><p class="meldung">${z.n?`${z.n}. ${S[z.n-1].t}`:''}</p><p class="meldung">${z.msg}</p>`}
+ else if(p==='merk'){const ok=z.ok[p];ort='Aus dem Kopf · Merkzeichen';weiter=ok;h=`<p class="satz">Wann ist der Sud bereit für den Fisch?</p><br><div class="chips">${['Wenn er dampft und nicht mehr sprudelt','Wenn er kräftig kocht','Wenn er lauwarm ist'].map((t,i)=>`<button data-k="${i}" class="${ok&&!i?'voll':''}">${t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`}
+ else if(p==='ende'){const gut=z.fehler<=2;ort='Ergebnis';weiter=gut;label='Zu Hause kochen →';h=bildtext(img('fertig','fertige Forelle blau'),gut?`<p class="satz">Bestanden! ${z.fehler?`Mit ${z.fehler} Fehler${z.fehler>1?'n':''}.`:'Ohne einen Fehler.'}</p><p class="oma">Deine Oma: „Jetzt kannst du sie auch für uns kochen.“</p>`:`<p class="satz">Fast! Es waren ${z.fehler} Fehler.</p><p>Schau noch einmal zu und versuch es wieder.</p><div><button id="nochmal" class="voll">Noch einmal zuschauen</button></div>`)}
+ else{ort='In echt kochen';weiter=false;h=bildtext(img('fertig','fertige Forelle blau'),`<p class="satz">So steht es in deinem Kochbuch.</p><ol style="padding-left:20px">${S.map(x=>`<li>${x.t}</li>`).join('')}</ol><label class="kasten"><input type="checkbox"> Ich habe es zu Hause gekocht</label><div><button id="neu">Muster von vorne</button></div>`)}
+ $('inhalt').innerHTML=h;$('ort').textContent=ort;$('weiter').textContent=label;$('weiter').disabled=!weiter;$('zurueck').disabled=!s;
+}
+const gehe=i=>{s=i;z.msg='';zeige()};
+$('weiter').onclick=()=>gehe(s+1);$('zurueck').onclick=()=>gehe(s-1);
+$('inhalt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const p=SEITEN[s],d=b.dataset;
+ if(b.id==='griff'){$('karte').innerHTML=`<header><h1>Handgriff: Forelle ausnehmen</h1><button id="zu" class="voll">Zurück zum Rezept</button></header><div class="reihe">${GRIFF.map(([k,t],i)=>`<figure><div class="bild">${img(k,t)}</div><figcaption>${i+1}. ${t}</figcaption></figure>`).join('')}</div>`;$('karte').classList.add('auf');$('zu').onclick=()=>$('karte').classList.remove('auf');return}
+ if(b.id==='nochmal'){neu();return gehe(2)} if(b.id==='neu'){neu();return gehe(0)}
+ if(d.m!==undefined){const o=FRAGEN[+p[1]].o[+d.m];if(z.ok[p])return;if(o.r){z.ok[p]=1;z.msg='Richtig.'}else z.msg=o.n}
+ else if(d.z!==undefined){if(z.ok[p])return;z.sel[d.z]=!z.sel[d.z]}
+ else if(b.id==='pruefen'){if(z.ok[p])return;const zu=z.opts.filter((t,i)=>z.sel[i]&&!ZUT.includes(t)).length,fehlt=z.opts.filter((t,i)=>!z.sel[i]&&ZUT.includes(t)).length;if(zu||fehlt){z.fehler++;z.msg=`Noch nicht ganz: ${zu} zu viel, ${fehlt} fehlt noch.`}else{z.ok[p]=1;z.msg='Alles richtig.'}}
+ else if(d.o!==undefined){if(+d.o===z.n){z.n++;z.msg=''}else{z.fehler++;z.msg='Das kommt noch nicht dran.'}}
+ else if(d.k!==undefined){if(z.ok[p])return;if(d.k==='0'){z.ok[p]=1;z.msg='Richtig.'}else{z.fehler++;z.msg=d.k==='1'?'Dann platzt die Haut.':'Dann wird der Fisch nicht gar.'}}
+ zeige()};
+neu();s=0;zeige();
+</script></body></html>
