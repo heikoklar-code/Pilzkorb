@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_kugeln_1.png: Zwei Hände rollen Teig auf dem Brett zu einer dicken Rolle
+2. hg_kugeln_2.png: Ein Messer schneidet gleich große Stücke von einer Teigrolle ab
+3. hg_kugeln_3.png: Eine gewölbte Hand dreht ein Teigstück auf dem Brett zu einer Kugel
+4. hg_kugeln_4.png: Gleich große runde Teigkugeln mit Abstand auf dem bemehlten Brett, eine Hand setzt die letzte dazu
+5. hg_stockbrot_1.png: Eine Hand schabt mit einem Messer die Rinde vom Ende eines Haselstocks
+6. hg_stockbrot_2.png: Zwei Hände rollen Teig auf dem Brett zu einer langen dünnen Schlange
+7. hg_stockbrot_3.png: Zwei Hände wickeln eine Teigschlange spiralförmig um das Ende eines Haselstocks
+8. hg_stockbrot_4.png: Zwei Finger drücken das Ende der Teigspirale am Haselstock fest
+9. hg_staerke_1.png: Eine Hand rührt in einer weißen Tasse weiße Stärke mit rotem Saft glatt
+10. hg_staerke_2.png: Roter Saft kocht in einem Edelstahltopf, eine Hand hält den Stiel
+11. hg_staerke_3.png: Eine Hand gießt angerührte Stärke aus einer Tasse in kochenden roten Saft, die andere rührt mit dem Schneebesen
+12. hg_staerke_4.png: Ein Löffel hebt dickflüssige glänzende rote Grütze aus einem Topf
+13. hg_griess_1.png: Heiße Milch mit kleinen Bläschen am Rand in einem Edelstahltopf, eine Hand hält den Stiel
+14. hg_griess_2.png: Eine Hand lässt Grieß in heiße Milch rieseln, die andere rührt mit dem Schneebesen
+15. hg_griess_3.png: Eine Hand rührt mit einem Schneebesen dicklich werdenden Grießbrei
+16. hg_griess_4.png: Ein Topf mit Grießbrei auf einem Holzuntersetzer, eine Hand legt den Deckel auf
+17. hg_stampfen_1.png: Eine Gabel sticht in ein weich gekochtes Kartoffelstück in einem Topf
+18. hg_stampfen_2.png: Zwei Hände gießen mit fast geschlossenem Deckel Wasser aus einem Topf in eine Schüssel
+19. hg_stampfen_3.png: Eine Hand hält den Topfgriff, die andere drückt einen Kartoffelstampfer in weiche Kartoffeln
+20. hg_stampfen_4.png: Eine Hand gießt etwas Flüssigkeit aus einer Kelle in gestampfte Kartoffeln im Topf
+21. hg_puerieren_1.png: Zwei Hände stellen einen Suppentopf auf ein dickes Holzbrett
+22. hg_puerieren_2.png: Zwei Hände: eine hält den Topf, die andere taucht einen Pürierstab tief in grüne Suppe
+23. hg_puerieren_3.png: Ein Pürierstab wird langsam durch eine halb pürierte grüne Suppe in einem Topf geführt
+24. hg_puerieren_4.png: Ein ausgeschalteter Pürierstab wird aus einer glatten grünen Suppe gehoben
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie254_Pilzkorb.zip

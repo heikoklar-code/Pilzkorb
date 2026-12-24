@@ -1,0 +1,33 @@
+{
+ "nr": 3,
+ "schluessel": "kraeuter_hacken",
+ "name": "Kräuter schneiden und hacken",
+ "merk": "Die Stückchen sind gleich klein, und es duftet kräftig.",
+ "achtung": "Fingerkuppen einrollen, die Klinge läuft an den Knöcheln entlang.",
+ "bilder": [
+  {
+   "bild": "hg_kraeuter_hacken_1",
+   "titel": "Zupfen",
+   "satz": "Zupfe die zarten Blätter von den harten Stielen.",
+   "motiv": "Zwei Hände zupfen Petersilienblätter von den Stielen, ein Häufchen Blätter und ein Häufchen Stiele liegen getrennt"
+  },
+  {
+   "bild": "hg_kraeuter_hacken_2",
+   "titel": "Bündeln",
+   "satz": "Drücke die Blätter zu einem festen Häufchen zusammen.",
+   "motiv": "Eine Hand mit eingerollten Fingerkuppen drückt trockene Kräuterblätter zu einem festen Bündel auf dem Brett, die andere hält ein Küchenmesser bereit"
+  },
+  {
+   "bild": "hg_kraeuter_hacken_3",
+   "titel": "Schneiden",
+   "satz": "Schneide das Bündel in schmale Streifen.",
+   "motiv": "Ein Küchenmesser schneidet ein Kräuterbündel in schmale Streifen, die haltende Hand hat die Fingerkuppen eingerollt"
+  },
+  {
+   "bild": "hg_kraeuter_hacken_4",
+   "titel": "Wiegen",
+   "satz": "Halte die Messerspitze am Brett und wiege das Messer hin und her.",
+   "motiv": "Eine Hand hält die Spitze eines großen Messers flach auf dem Brett, die andere wiegt den Griff, darunter fein gehackte Kräuter"
+  }
+ ]
+}

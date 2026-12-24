@@ -1,0 +1,33 @@
+{
+ "nr": 11,
+ "schluessel": "wuerfeln",
+ "name": "Gemüse und Kartoffeln würfeln",
+ "merk": "Die Würfel sind gleich groß und werden zusammen gar.",
+ "achtung": "Runde Stücke zuerst halbieren, damit nichts wegrollt.",
+ "bilder": [
+  {
+   "bild": "hg_wuerfeln_1",
+   "titel": "Halbieren",
+   "satz": "Halbiere die Kartoffel und lege sie flach hin.",
+   "motiv": "Ein Messer halbiert eine geschälte Kartoffel, eine Hälfte liegt schon flach auf der Schnittfläche"
+  },
+  {
+   "bild": "hg_wuerfeln_2",
+   "titel": "Scheiben",
+   "satz": "Schneide Scheiben, so dick wie der Würfel werden soll.",
+   "motiv": "Ein Messer schneidet eine flach liegende Kartoffelhälfte in gleich dicke Scheiben"
+  },
+  {
+   "bild": "hg_wuerfeln_3",
+   "titel": "Stifte",
+   "satz": "Staple die Scheiben und schneide Stifte.",
+   "motiv": "Ein kleiner Stapel Kartoffelscheiben wird in gleichmäßige Stifte geschnitten"
+  },
+  {
+   "bild": "hg_wuerfeln_4",
+   "titel": "Würfel",
+   "satz": "Lege die Stifte zusammen und schneide quer.",
+   "motiv": "Nebeneinander liegende Kartoffelstifte werden quer zu gleichmäßigen Würfeln geschnitten"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 18,
+ "schluessel": "laib",
+ "name": "Brotlaib formen",
+ "merk": "Der Laib ist rund und straff, ohne offene Risse.",
+ "achtung": "Nicht mehr lange kneten, sonst wird der Laib fest.",
+ "bilder": [
+  {
+   "bild": "hg_laib_1",
+   "titel": "Flach drücken",
+   "satz": "Drücke den Teig sanft flach.",
+   "motiv": "Zwei Hände drücken eine Teigkugel auf dem bemehlten Brett sanft flach"
+  },
+  {
+   "bild": "hg_laib_2",
+   "titel": "Falten",
+   "satz": "Schlag die Ränder zur Mitte.",
+   "motiv": "Zwei Hände falten den Rand eines flachen Teigs zur Mitte"
+  },
+  {
+   "bild": "hg_laib_3",
+   "titel": "Straffen",
+   "satz": "Dreh ihn um und zieh ihn rund und straff.",
+   "motiv": "Zwei gewölbte Hände drehen und straffen einen runden Brotlaib auf dem Brett"
+  },
+  {
+   "bild": "hg_laib_4",
+   "titel": "Ruhen",
+   "satz": "Lass ihn noch einmal zugedeckt ruhen.",
+   "motiv": "Ein runder roher Brotlaib auf dem bemehlten Brett, eine Hand legt ein Küchentuch darüber"
+  }
+ ]
+}

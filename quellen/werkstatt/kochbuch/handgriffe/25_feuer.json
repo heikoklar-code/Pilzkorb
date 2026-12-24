@@ -1,0 +1,33 @@
+{
+ "nr": 25,
+ "schluessel": "feuer",
+ "name": "Feuer machen bis zur Glut",
+ "merk": "Die Holzstücke sind weiß überzogen und glühen rot, ohne hohe Flammen.",
+ "achtung": "Feuer nur an erlaubten Feuerstellen, nie im oder nah am Wald. Immer dabeibleiben.",
+ "bilder": [
+  {
+   "bild": "hg_feuer_1",
+   "titel": "Zunder",
+   "satz": "Lege trockenen Zunder in die Mitte des Steinkreises.",
+   "motiv": "Zwei Hände legen trockene Rinde und dürres Gras in die Mitte eines Steinkreises"
+  },
+  {
+   "bild": "hg_feuer_2",
+   "titel": "Reisig darüber",
+   "satz": "Stelle dünne Ästchen locker darüber.",
+   "motiv": "Zwei Hände stellen dünne trockene Ästchen wie ein kleines Zelt über Zunder in einem Steinkreis"
+  },
+  {
+   "bild": "hg_feuer_3",
+   "titel": "Anzünden",
+   "satz": "Zünde unten an und lege langsam dickeres Holz nach.",
+   "motiv": "Eine Hand hält ein brennendes langes Streichholz an den Zunder unter einem kleinen Ästchenzelt"
+  },
+  {
+   "bild": "hg_feuer_4",
+   "titel": "Glut",
+   "satz": "Lass es herunterbrennen.",
+   "motiv": "Rote Glut mit weißer Asche in einem Steinkreis, keine hohen Flammen"
+  }
+ ]
+}

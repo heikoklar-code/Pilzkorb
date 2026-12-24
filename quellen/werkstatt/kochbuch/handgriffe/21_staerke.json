@@ -1,0 +1,33 @@
+{
+ "nr": 21,
+ "schluessel": "staerke",
+ "name": "Mit Stärke binden",
+ "merk": "Die Flüssigkeit wird dicklich und glänzt, es gibt keine Klumpen.",
+ "achtung": "Stärke nie trocken in Heißes schütten.",
+ "bilder": [
+  {
+   "bild": "hg_staerke_1",
+   "titel": "Kalt anrühren",
+   "satz": "Rühre die Stärke mit etwas kaltem Saft glatt.",
+   "motiv": "Eine Hand rührt in einer weißen Tasse weiße Stärke mit rotem Saft glatt"
+  },
+  {
+   "bild": "hg_staerke_2",
+   "titel": "Aufkochen",
+   "satz": "Bring den Saft im Topf zum Kochen.",
+   "motiv": "Roter Saft kocht in einem Edelstahltopf, eine Hand hält den Stiel"
+  },
+  {
+   "bild": "hg_staerke_3",
+   "titel": "Eingießen",
+   "satz": "Gieß die Stärke unter Rühren hinein.",
+   "motiv": "Eine Hand gießt angerührte Stärke aus einer Tasse in kochenden roten Saft, die andere rührt mit dem Schneebesen"
+  },
+  {
+   "bild": "hg_staerke_4",
+   "titel": "Kurz kochen",
+   "satz": "Lass alles kurz aufkochen, bis es dick wird.",
+   "motiv": "Ein Löffel hebt dickflüssige glänzende rote Grütze aus einem Topf"
+  }
+ ]
+}

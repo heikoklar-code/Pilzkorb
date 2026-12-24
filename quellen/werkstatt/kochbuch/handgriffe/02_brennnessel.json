@@ -1,0 +1,33 @@
+{
+ "nr": 2,
+ "schluessel": "brennnessel",
+ "name": "Brennnesseln zähmen",
+ "merk": "Die Blätter brennen nicht mehr.",
+ "achtung": "Erst nach dem Walzen oder Blanchieren ohne Handschuhe anfassen.",
+ "bilder": [
+  {
+   "bild": "hg_brennnessel_1",
+   "titel": "Handschuhe an",
+   "satz": "Fasse Brennnesseln nur mit Handschuhen an.",
+   "motiv": "Zwei Hände ziehen feste Gartenhandschuhe an, daneben ein Büschel frischer Brennnesseln auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_brennnessel_2",
+   "titel": "Spitzen abzupfen",
+   "satz": "Zupfe die jungen Spitzen ab, die harten Stiele bleiben übrig.",
+   "motiv": "Zwei behandschuhte Hände zupfen die obersten jungen Blätter einer Brennnessel ab, daneben eine Schale mit Blattspitzen und kahle Stiele"
+  },
+  {
+   "bild": "hg_brennnessel_3",
+   "titel": "Im Tuch walzen",
+   "satz": "Wickle die Blätter in ein Tuch und rolle mit dem Nudelholz darüber.",
+   "motiv": "Zwei Hände rollen mit einem hölzernen Nudelholz über ein zusammengeschlagenes Küchentuch, aus dem Brennnesselblätter hervorschauen"
+  },
+  {
+   "bild": "hg_brennnessel_4",
+   "titel": "Oder kurz brühen",
+   "satz": "Oder gieße kochendes Wasser darüber.",
+   "motiv": "Eine Hand gießt dampfendes Wasser aus einem Kessel über Brennnesselblätter in einem Metallsieb"
+  }
+ ]
+}

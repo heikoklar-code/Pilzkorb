@@ -1,36 +1,43 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Handgriff-Karten Stufe 1</title>
+<title>Handgriff-Karten</title>
 <style>
 @font-face{font-family:G;font-weight:600 800;src:url(/*SCHRIFT*/) format('woff2')}
 *{box-sizing:border-box;margin:0}
 body{font:600 16px/1.3 G,system-ui,sans-serif;background:#26361f;color:#3d2a17;height:100dvh;display:grid;place-items:center;padding:8px}
-main{background:#fbf1dc;border-radius:18px;width:min(940px,100%);height:calc(100dvh - 16px);max-height:560px;display:flex;flex-direction:column;padding:10px 16px;gap:8px}
+main{background:#fbf1dc;border-radius:18px;width:min(1100px,100%);height:calc(100dvh - 16px);max-height:520px;display:flex;flex-direction:column;padding:10px 14px;gap:8px}
 header{display:flex;align-items:center;gap:10px}
-h1{font-size:20px;color:#8a3f14;margin-right:auto}
+h1{font-size:21px;color:#8a3f14;margin-right:auto}
 .zahl{font-size:13px;color:#8a7358}
-button{font:inherit;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;color:#8a3f14;padding:6px 14px}
+button{font:inherit;color:#8a3f14;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;padding:6px 14px}
 button:disabled{opacity:.35;cursor:default}
-.reihe{flex:1;min-height:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:10px}
-figure{display:flex;flex-direction:column;min-height:0;gap:4px;font-size:15px;text-align:center}
+.reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:8px}
+.schritt{display:flex;flex-direction:column;gap:5px;min-height:0;background:#fff;border:2px solid #ead8b4;border-radius:14px;padding:7px;text-align:center;color:#3d2a17}
+.kopf{display:flex;gap:6px;align-items:center;justify-content:center;color:#8a3f14;font-weight:800}
+.nr{background:#c8632a;color:#fff;border-radius:50%;width:1.6em;height:1.6em;flex:none;display:grid;place-items:center}
 .bild{flex:1;min-height:0;position:relative}
 .bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.folgt{position:absolute;inset:4px;border:2px dashed #c8a878;border-radius:14px;color:#8a7358;display:grid;place-items:center;font-size:13px}
+.folgt{position:absolute;inset:0;overflow:hidden;border:2px dashed #c8a878;border-radius:10px;color:#8a7358;display:grid;place-items:center;padding:6px;font-size:11px}
+.satz{font-size:14.5px}
 .unten{display:flex;gap:8px}
 .kasten{flex:1;background:#fff;border-radius:12px;padding:6px 10px;font-size:14px}
 .achtung{background:#fde3d3}
 #liste{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;align-content:start}
 #liste button{border-radius:12px;text-align:left;font-size:14px}
-@media (max-height:400px){body{padding:4px}main{height:calc(100dvh - 8px);padding:6px 12px;gap:5px}h1{font-size:16px}figure{font-size:12.5px;line-height:1.2}.kasten{font-size:12px;padding:4px 8px}button{padding:3px 11px}#liste button{font-size:12.5px;padding:6px 8px}}
+#gross{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:14px}
+#gross .text{display:flex;flex-direction:column;justify-content:center;gap:14px;font-size:21px}
+@media (max-height:400px){body{padding:4px}main{height:calc(100dvh - 8px);padding:5px 8px;gap:4px}h1{font-size:16px}button{padding:2px 11px}.schritt{padding:4px;gap:2px;font-size:12px}.satz{font-size:11.5px;line-height:1.15}.kasten{font-size:11.5px;padding:3px 8px;line-height:1.15}.nr{font-size:11px}#liste button{font-size:12.5px;padding:5px 8px}#gross .text{font-size:16px}}
 </style></head><body><main></main>
 <script>
-const K=/*KARTEN*/[],B=/*BILDER*/{},M=document.querySelector('main');let i=-1;
+const K=/*KARTEN*/[],B=/*BILDER*/{},M=document.querySelector('main');let i=-1,s=-1;
+const bild=b=>`<div class="bild">${B[b.bild]?`<img src="${B[b.bild]}" alt="${b.titel}">`:`<div class="folgt">Bild folgt: ${b.motiv}</div>`}</div>`;
 function zeige(){
- if(i<0){M.innerHTML=`<header><h1>Handgriff-Karten Stufe 1</h1><span class="zahl">${K.length} Karten</span></header><div id="liste">${K.map((k,n)=>`<button data-k="${n}">${k.name}</button>`).join('')}</div>`;return}
+ if(i<0){M.innerHTML=`<header><h1>Handgriff-Karten</h1><span class="zahl">${K.length} Karten</span></header><div id="liste">${K.map((k,n)=>`<button data-k="${n}">${k.name}</button>`).join('')}</div>`;return}
  const k=K[i];
+ if(s>=0){const b=k.bilder[s];M.innerHTML=`<header><h1>✋ ${k.name}</h1><span class="zahl">Schritt ${s+1} von ${k.bilder.length}</span><button data-s="${s-1}" ${s?'':'disabled'} aria-label="Schritt zurück">←</button><button data-s="-1">Zur Karte</button><button data-s="${s+1}" ${s<k.bilder.length-1?'':'disabled'} aria-label="nächster Schritt">→</button></header><div id="gross">${bild(b)}<div class="text"><div class="kopf"><span class="nr">${s+1}</span>${b.titel}</div><p>${b.satz}</p></div></div>`;return}
  M.innerHTML=`<header><h1>✋ ${k.name}</h1><span class="zahl">${i+1} von ${K.length}</span><button data-k="${i-1}" ${i?'':'disabled'} aria-label="vorige Karte">←</button><button data-k="-1">Alle</button><button data-k="${i+1}" ${i<K.length-1?'':'disabled'} aria-label="nächste Karte">→</button></header>
-<div class="reihe">${k.bilder.map((b,n)=>`<figure><div class="bild">${B[b.bild]?`<img src="${B[b.bild]}" alt="">`:'<div class="folgt">Bild folgt</div>'}</div><figcaption>${n+1}. ${b.satz}</figcaption></figure>`).join('')}</div>
-<div class="unten"><p class="kasten">👀 <b>Woran du es merkst:</b> ${k.merk}</p>${k.achtung?`<p class="kasten achtung"><b>Achtung:</b> ${k.achtung}</p>`:''}</div>`;
+<div class="reihe">${k.bilder.map((b,n)=>`<button class="schritt" data-s="${n}"><span class="kopf"><span class="nr">${n+1}</span>${b.titel}</span>${bild(b)}<span class="satz">${b.satz}</span></button>`).join('')}</div>
+<div class="unten"><p class="kasten">👀 <b>Woran du es merkst:</b> ${k.merk}</p><p class="kasten achtung"><b>Achtung:</b> ${k.achtung}</p></div>`;
 }
-M.onclick=e=>{const b=e.target.closest('button');if(!b)return;i=+b.dataset.k;zeige()};zeige();
+M.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k!==undefined){i=+b.dataset.k;s=-1}else s=+b.dataset.s;zeige()};zeige();
 </script></body></html>

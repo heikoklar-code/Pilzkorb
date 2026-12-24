@@ -1,0 +1,33 @@
+{
+ "nr": 12,
+ "schluessel": "hagebutten",
+ "name": "Hagebutten auskratzen",
+ "merk": "Die Schalen sind innen glatt, ohne Kerne und Härchen.",
+ "achtung": "Die Härchen jucken auf der Haut. Zieh dünne Handschuhe an.",
+ "bilder": [
+  {
+   "bild": "hg_hagebutten_1",
+   "titel": "Enden ab",
+   "satz": "Schneide Stiel und Blütenrest ab.",
+   "motiv": "Zwei Hände mit dünnen Handschuhen schneiden mit einem kleinen Messer den schwarzen Blütenrest von einer roten Hagebutte"
+  },
+  {
+   "bild": "hg_hagebutten_2",
+   "titel": "Halbieren",
+   "satz": "Schneide die Frucht längs durch.",
+   "motiv": "Ein kleines Messer halbiert eine Hagebutte längs, innen Kerne und helle Härchen"
+  },
+  {
+   "bild": "hg_hagebutten_3",
+   "titel": "Auskratzen",
+   "satz": "Hole Kerne und Härchen mit einem kleinen Löffel heraus.",
+   "motiv": "Zwei Hände mit dünnen Handschuhen kratzen mit einem kleinen Löffel Kerne aus einer halben Hagebutte"
+  },
+  {
+   "bild": "hg_hagebutten_4",
+   "titel": "Ausspülen",
+   "satz": "Spüle die Schalen im Sieb gründlich aus.",
+   "motiv": "Ausgekratzte Hagebuttenhälften in einem Sieb werden unter einem Wasserstrahl aus einem Krug ausgespült"
+  }
+ ]
+}

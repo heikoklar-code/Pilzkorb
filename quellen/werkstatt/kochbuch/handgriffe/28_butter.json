@@ -1,0 +1,33 @@
+{
+ "nr": 28,
+ "schluessel": "butter",
+ "name": "Kräuterbutter rühren",
+ "merk": "Die Kräuter sind überall gleich verteilt.",
+ "achtung": "Butter nicht in der Sonne oder am Herd schmelzen lassen, nur weich werden.",
+ "bilder": [
+  {
+   "bild": "hg_butter_1",
+   "titel": "Weich werden",
+   "satz": "Die Butter ist weich, wenn der Finger leicht eindrückt.",
+   "motiv": "Ein Finger drückt eine Delle in ein Stück weiche Butter in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_butter_2",
+   "titel": "Kräuter dazu",
+   "satz": "Gib die gehackten Kräuter dazu.",
+   "motiv": "Eine Hand streut fein gehackte Kräuter auf weiche Butter in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_butter_3",
+   "titel": "Kneten",
+   "satz": "Drücke sie mit der Gabel unter.",
+   "motiv": "Eine Gabel drückt gehackte Kräuter in weiche Butter"
+  },
+  {
+   "bild": "hg_butter_4",
+   "titel": "Kühlen",
+   "satz": "Streich sie in ein Schälchen und stell sie kalt.",
+   "motiv": "Eine Hand streicht Kräuterbutter mit einem Messer in einem kleinen Schälchen glatt"
+  }
+ ]
+}

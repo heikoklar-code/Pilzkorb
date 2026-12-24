@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_pilze_schneiden_1.png: Ein Küchenmesser halbiert einen Steinpilz längs durch Hut und Stiel
+2. hg_pilze_schneiden_2.png: Zwei Hände halten die zwei Hälften eines Steinpilzes mit der hellen Schnittfläche zum Betrachter
+3. hg_pilze_schneiden_3.png: Eine Hand legt eine Steinpilzhälfte mit der Schnittfläche nach unten auf das Brett
+4. hg_pilze_schneiden_4.png: Ein Messer schneidet eine flach liegende Steinpilzhälfte in gleichmäßige Scheiben, Fingerkuppen eingerollt
+5. hg_parasol_1.png: Eine Hand hält einen großen Parasolpilz mit der Lamellenseite nach oben
+6. hg_parasol_2.png: Zwei Hände: eine hält den Parasolhut, die andere dreht den Stiel nah am Ansatz
+7. hg_parasol_3.png: Der faserige Stiel ist aus dem Parasolhut gelöst und wird weggehoben, im Hut eine runde saubere Mulde
+8. hg_parasol_4.png: Eine Hand bürstet mit einer weichen Bürste sanft den Hut eines Parasolpilzes ohne Stiel
+9. hg_zwiebel_1.png: Eine gelbe Zwiebel ist längs durch die Wurzel halbiert, eine Hand zieht die braune Schale von einer Hälfte ab
+10. hg_zwiebel_2.png: Eine geschälte Zwiebelhälfte mit der flachen Seite auf dem Brett, ein Messer macht parallele Längsschnitte zur Wurzel hin, das Wurzelende bleibt ganz
+11. hg_zwiebel_3.png: Ein Messer schneidet eine längs eingeschnittene Zwiebelhälfte quer, kleine Würfel fallen ab
+12. hg_zwiebel_4.png: Häufchen gleichmäßiger Zwiebelwürfel auf dem Brett, eine Hand legt das Wurzelstück zur Seite
+13. hg_kartoffel_schaelen_1.png: Zwei Hände bürsten eine erdige Kartoffel in einer Schüssel mit Wasser
+14. hg_kartoffel_schaelen_2.png: Zwei Hände schälen eine Kartoffel mit einem Sparschäler vom Körper weg, darunter eine Schüssel mit Schalen
+15. hg_kartoffel_schaelen_3.png: Die Spitze eines Sparschälers sticht ein dunkles Auge aus einer geschälten Kartoffel
+16. hg_kartoffel_schaelen_4.png: Ein kleines Messer schneidet eine grüne Stelle und kurze Keime großzügig aus einer geschälten Kartoffel
+17. hg_wuerfeln_1.png: Ein Messer halbiert eine geschälte Kartoffel, eine Hälfte liegt schon flach auf der Schnittfläche
+18. hg_wuerfeln_2.png: Ein Messer schneidet eine flach liegende Kartoffelhälfte in gleich dicke Scheiben
+19. hg_wuerfeln_3.png: Ein kleiner Stapel Kartoffelscheiben wird in gleichmäßige Stifte geschnitten
+20. hg_wuerfeln_4.png: Nebeneinander liegende Kartoffelstifte werden quer zu gleichmäßigen Würfeln geschnitten
+21. hg_hagebutten_1.png: Zwei Hände mit dünnen Handschuhen schneiden mit einem kleinen Messer den schwarzen Blütenrest von einer roten Hagebutte
+22. hg_hagebutten_2.png: Ein kleines Messer halbiert eine Hagebutte längs, innen Kerne und helle Härchen
+23. hg_hagebutten_3.png: Zwei Hände mit dünnen Handschuhen kratzen mit einem kleinen Löffel Kerne aus einer halben Hagebutte
+24. hg_hagebutten_4.png: Ausgekratzte Hagebuttenhälften in einem Sieb werden unter einem Wasserstrahl aus einem Krug ausgespült
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie252_Pilzkorb.zip

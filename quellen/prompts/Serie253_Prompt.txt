@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_maronen_1.png: Zwei Hände ritzen mit einem kurzen Messer ein Kreuz in die gewölbte Seite einer Esskastanie mit spitzem Zipfel
+2. hg_maronen_2.png: Eingeritzte Esskastanien liegen in einer Schüssel Wasser, eine Hand legt eine dazu
+3. hg_maronen_3.png: Eine Hand mit Ofenhandschuh schiebt ein Blech mit eingeritzten Esskastanien und einer kleinen Schale Wasser in einen Holzofen
+4. hg_maronen_4.png: Zwei Hände schälen über einem Tuch eine aufgesprungene geröstete Esskastanie, der goldgelbe Kern ist sichtbar
+5. hg_bucheckern_1.png: Kleine dreikantige rotbraune Bucheckern in einer Schüssel Wasser, einige schwimmen oben, eine Hand fischt sie heraus
+6. hg_bucheckern_2.png: Eine Hand gießt heißes Wasser aus einem Kessel über kleine dreikantige Bucheckern in einer Schale
+7. hg_bucheckern_3.png: Zwei Hände ziehen mit einem kleinen Messer die Schale von einer winzigen dreikantigen Buchecker, der helle dreikantige Kern kommt heraus
+8. hg_bucheckern_4.png: Kleine helle dreikantige Bucheckernkerne rösten ohne Fett in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel
+9. hg_ei_aufschlagen_1.png: Eine Hand klopft ein braunes Ei mit der Längsseite auf das flache Holzbrett, daneben eine leere weiße Tasse
+10. hg_ei_aufschlagen_2.png: Nahaufnahme: zwei Hände halten ein angeknackstes braunes Ei über einer weißen Tasse, beide Daumen liegen am Sprung
+11. hg_ei_aufschlagen_3.png: Zwei Hände ziehen die Schalenhälften dicht über einer weißen Tasse auseinander, Eigelb und Eiweiß gleiten hinein
+12. hg_ei_aufschlagen_4.png: Eine Hand hält eine weiße Tasse mit einem heilen rohen Ei schräg zum Betrachter
+13. hg_ei_trennen_1.png: Zwei Hände öffnen ein angeknackstes braunes Ei aufrecht über einer weißen Tasse, das Eigelb bleibt in der unteren Schalenhälfte
+14. hg_ei_trennen_2.png: Zwei Hände lassen über einer weißen Tasse ein Eigelb von einer Schalenhälfte in die andere gleiten, klares Eiweiß fließt nach unten
+15. hg_ei_trennen_3.png: Eine Hand lässt ein Eigelb aus der Schalenhälfte in ein kleines braunes Holzschälchen gleiten, daneben eine weiße Tasse mit klarem Eiweiß
+16. hg_ei_trennen_4.png: Eine weiße Tasse mit klarem Eiweiß und ein kleines braunes Holzschälchen mit einem Eigelb nebeneinander, keine Hände
+17. hg_hefeteig_1.png: Eine Hand verrührt mit einem Holzlöffel zerbröckelte frische Hefe in einer kleinen Schüssel Wasser
+18. hg_hefeteig_2.png: Aufgelöste Hefe wird in eine Mulde im Mehl in einer großen Tonschüssel gegossen
+19. hg_hefeteig_3.png: Zwei Hände kneten Teig auf dem bemehlten Brett, ein Handballen drückt ihn nach vorn
+20. hg_hefeteig_4.png: Aufgegangener Hefeteig in einer Tonschüssel, eine Hand deckt ihn mit einem Küchentuch zu
+21. hg_laib_1.png: Zwei Hände drücken eine Teigkugel auf dem bemehlten Brett sanft flach
+22. hg_laib_2.png: Zwei Hände falten den Rand eines flachen Teigs zur Mitte
+23. hg_laib_3.png: Zwei gewölbte Hände drehen und straffen einen runden Brotlaib auf dem Brett
+24. hg_laib_4.png: Ein runder roher Brotlaib auf dem bemehlten Brett, eine Hand legt ein Küchentuch darüber
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie253_Pilzkorb.zip

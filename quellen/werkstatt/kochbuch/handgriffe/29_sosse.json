@@ -1,0 +1,33 @@
+{
+ "nr": 29,
+ "schluessel": "sosse",
+ "name": "Salatsoße rühren",
+ "merk": "Öl und Essig sind trüb vermischt und setzen sich nicht gleich ab.",
+ "achtung": "Die Soße erst kurz vor dem Essen über den Salat geben, sonst wird er welk.",
+ "bilder": [
+  {
+   "bild": "hg_sosse_1",
+   "titel": "Essig und Salz",
+   "satz": "Löse das Salz zuerst im Essig auf.",
+   "motiv": "Eine Hand verrührt mit einer Gabel Salz in etwas Essig in einem Schraubglas"
+  },
+  {
+   "bild": "hg_sosse_2",
+   "titel": "Honig dazu",
+   "satz": "Ein wenig Honig macht sie mild.",
+   "motiv": "Ein kleiner Löffel lässt Honig in ein Schraubglas mit Essig laufen"
+  },
+  {
+   "bild": "hg_sosse_3",
+   "titel": "Öl dazu",
+   "satz": "Gieß etwa dreimal so viel Öl dazu.",
+   "motiv": "Eine Hand gießt goldgelbes Öl aus einer Flasche in ein Schraubglas"
+  },
+  {
+   "bild": "hg_sosse_4",
+   "titel": "Schütteln",
+   "satz": "Deckel drauf und kräftig schütteln.",
+   "motiv": "Zwei Hände schütteln ein fest verschlossenes Schraubglas mit Salatsoße"
+  }
+ ]
+}

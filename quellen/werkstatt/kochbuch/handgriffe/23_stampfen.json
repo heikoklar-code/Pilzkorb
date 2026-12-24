@@ -1,0 +1,33 @@
+{
+ "nr": 23,
+ "schluessel": "stampfen",
+ "name": "Stampfen",
+ "merk": "Alles ist zerdrückt, so fein, wie du es magst.",
+ "achtung": "Topf vom Herd nehmen und auf eine feste Unterlage stellen.",
+ "bilder": [
+  {
+   "bild": "hg_stampfen_1",
+   "titel": "Weich kochen",
+   "satz": "Prüfe mit der Gabel, ob alles weich ist.",
+   "motiv": "Eine Gabel sticht in ein weich gekochtes Kartoffelstück in einem Topf"
+  },
+  {
+   "bild": "hg_stampfen_2",
+   "titel": "Abgießen",
+   "satz": "Gieß das meiste Wasser ab und heb etwas auf.",
+   "motiv": "Zwei Hände gießen mit fast geschlossenem Deckel Wasser aus einem Topf in eine Schüssel"
+  },
+  {
+   "bild": "hg_stampfen_3",
+   "titel": "Stampfen",
+   "satz": "Drücke gerade nach unten.",
+   "motiv": "Eine Hand hält den Topfgriff, die andere drückt einen Kartoffelstampfer in weiche Kartoffeln"
+  },
+  {
+   "bild": "hg_stampfen_4",
+   "titel": "Lockern",
+   "satz": "Gib etwas Sud dazu und rühre um.",
+   "motiv": "Eine Hand gießt etwas Flüssigkeit aus einer Kelle in gestampfte Kartoffeln im Topf"
+  }
+ ]
+}

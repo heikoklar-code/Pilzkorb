@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_kraeuter_waschen_1.png: Wildkräuter (Löwenzahn, Spitzwegerich) liegen locker auf einem hellen Küchentuch, eine Hand hält ein einzelnes Blatt prüfend hoch, daneben ein kleines Häufchen aussortierter welker Blätter und Grashalme
+2. hg_kraeuter_waschen_2.png: Zwei Hände legen Wildkräuter in eine große weiße Emailschüssel voll klarem Wasser
+3. hg_kraeuter_waschen_3.png: Zwei Hände heben tropfende Wildkräuter aus einer Schüssel mit Wasser, am Boden der Schüssel ist etwas Sand zu sehen
+4. hg_kraeuter_waschen_4.png: Zwei Hände tupfen gewaschene Wildkräuter zwischen den Lagen eines Küchentuchs trocken
+5. hg_brennnessel_1.png: Zwei Hände ziehen feste Gartenhandschuhe an, daneben ein Büschel frischer Brennnesseln auf dem Holzbrett
+6. hg_brennnessel_2.png: Zwei behandschuhte Hände zupfen die obersten jungen Blätter einer Brennnessel ab, daneben eine Schale mit Blattspitzen und kahle Stiele
+7. hg_brennnessel_3.png: Zwei Hände rollen mit einem hölzernen Nudelholz über ein zusammengeschlagenes Küchentuch, aus dem Brennnesselblätter hervorschauen
+8. hg_brennnessel_4.png: Eine Hand gießt dampfendes Wasser aus einem Kessel über Brennnesselblätter in einem Metallsieb
+9. hg_kraeuter_hacken_1.png: Zwei Hände zupfen Petersilienblätter von den Stielen, ein Häufchen Blätter und ein Häufchen Stiele liegen getrennt
+10. hg_kraeuter_hacken_2.png: Eine Hand mit eingerollten Fingerkuppen drückt trockene Kräuterblätter zu einem festen Bündel auf dem Brett, die andere hält ein Küchenmesser bereit
+11. hg_kraeuter_hacken_3.png: Ein Küchenmesser schneidet ein Kräuterbündel in schmale Streifen, die haltende Hand hat die Fingerkuppen eingerollt
+12. hg_kraeuter_hacken_4.png: Eine Hand hält die Spitze eines großen Messers flach auf dem Brett, die andere wiegt den Griff, darunter fein gehackte Kräuter
+13. hg_beeren_waschen_1.png: Waldhimbeeren und Heidelbeeren auf einem hellen Tuch, zwei Finger nehmen eine matschige Beere heraus, ein Schälchen mit Ausgelesenem daneben
+14. hg_beeren_waschen_2.png: Zwei Hände senken ein Sieb voller Walderdbeeren in eine Schüssel mit kaltem Wasser
+15. hg_beeren_waschen_3.png: Ein Sieb voller nasser Beeren wird über die Schüssel gehoben, Wasser tropft heraus
+16. hg_beeren_waschen_4.png: Zwei Hände zupfen den grünen Kelch von einer Walderdbeere, daneben eine Schale geputzter Beeren
+17. hg_holunder_1.png: Zwei Hände schwenken ganze Dolden schwarzer Holunderbeeren in einer Schüssel Wasser
+18. hg_holunder_2.png: Eine Hand hält eine Holunderdolde über eine Schüssel, die andere streift mit einer Gabel die schwarzen Beeren ab
+19. hg_holunder_3.png: Zwei Finger nehmen kleine grüne und rote Beeren aus einer Schüssel voll schwarzer Holunderbeeren
+20. hg_holunder_4.png: Schüssel mit sauberen schwarzen Holunderbeeren, daneben ein Häufchen kahler rötlicher Stiele, eine Hand legt einen Stiel dazu
+21. hg_pilze_putzen_1.png: Eine Hand hält einen Steinpilz, die andere bürstet mit einer weichen Pilzbürste Erde und Nadeln vom Stiel
+22. hg_pilze_putzen_2.png: Ein kleines Messer schneidet das erdige Stielende eines Steinpilzes ab
+23. hg_pilze_putzen_3.png: Ein kleines Messer schneidet eine angefressene weiche Stelle aus einem Pilzhut heraus
+24. hg_pilze_putzen_4.png: Zwei Hände wischen einen Pilzhut vorsichtig mit einem feuchten Tuch ab
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie251_Pilzkorb.zip

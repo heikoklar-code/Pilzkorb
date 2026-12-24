@@ -1,0 +1,33 @@
+{
+ "nr": 14,
+ "schluessel": "bucheckern",
+ "name": "Bucheckern schälen",
+ "merk": "Die Kerne sind hell, glatt und duften nussig.",
+ "achtung": "Roh sind Bucheckern leicht giftig. Erst nach dem Rösten essen.",
+ "bilder": [
+  {
+   "bild": "hg_bucheckern_1",
+   "titel": "Wasserprobe",
+   "satz": "Lege sie ins Wasser. Hohle schwimmen oben.",
+   "motiv": "Kleine dreikantige rotbraune Bucheckern in einer Schüssel Wasser, einige schwimmen oben, eine Hand fischt sie heraus"
+  },
+  {
+   "bild": "hg_bucheckern_2",
+   "titel": "Brühen",
+   "satz": "Übergieße die guten mit heißem Wasser.",
+   "motiv": "Eine Hand gießt heißes Wasser aus einem Kessel über kleine dreikantige Bucheckern in einer Schale"
+  },
+  {
+   "bild": "hg_bucheckern_3",
+   "titel": "Schälen",
+   "satz": "Zieh die braune Schale mit einem kleinen Messer ab.",
+   "motiv": "Zwei Hände ziehen mit einem kleinen Messer die Schale von einer winzigen dreikantigen Buchecker, der helle dreikantige Kern kommt heraus"
+  },
+  {
+   "bild": "hg_bucheckern_4",
+   "titel": "Rösten",
+   "satz": "Röste die Kerne ohne Fett und reibe dann die Haut im Tuch ab.",
+   "motiv": "Kleine helle dreikantige Bucheckernkerne rösten ohne Fett in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel"
+  }
+ ]
+}

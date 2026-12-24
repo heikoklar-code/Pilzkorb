@@ -1,0 +1,33 @@
+{
+ "nr": 16,
+ "schluessel": "ei_trennen",
+ "name": "Ei trennen",
+ "merk": "Im Eiweiß ist kein Tropfen Eigelb.",
+ "achtung": "Kalte Eier lassen sich leichter trennen. Danach Hände waschen.",
+ "bilder": [
+  {
+   "bild": "hg_ei_trennen_1",
+   "titel": "Teilen",
+   "satz": "Brich das angeklopfte Ei aufrecht in zwei Hälften.",
+   "motiv": "Zwei Hände öffnen ein angeknackstes braunes Ei aufrecht über einer weißen Tasse, das Eigelb bleibt in der unteren Schalenhälfte"
+  },
+  {
+   "bild": "hg_ei_trennen_2",
+   "titel": "Hin und her",
+   "satz": "Gib das Eigelb von Schale zu Schale.",
+   "motiv": "Zwei Hände lassen über einer weißen Tasse ein Eigelb von einer Schalenhälfte in die andere gleiten, klares Eiweiß fließt nach unten"
+  },
+  {
+   "bild": "hg_ei_trennen_3",
+   "titel": "Ablegen",
+   "satz": "Gib das Eigelb in ein zweites Gefäß.",
+   "motiv": "Eine Hand lässt ein Eigelb aus der Schalenhälfte in ein kleines braunes Holzschälchen gleiten, daneben eine weiße Tasse mit klarem Eiweiß"
+  },
+  {
+   "bild": "hg_ei_trennen_4",
+   "titel": "Fertig",
+   "satz": "Eiweiß und Eigelb stehen getrennt.",
+   "motiv": "Eine weiße Tasse mit klarem Eiweiß und ein kleines braunes Holzschälchen mit einem Eigelb nebeneinander, keine Hände"
+  }
+ ]
+}

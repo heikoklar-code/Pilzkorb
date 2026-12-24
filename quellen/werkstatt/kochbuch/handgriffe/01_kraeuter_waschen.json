@@ -2,24 +2,32 @@
  "nr": 1,
  "schluessel": "kraeuter_waschen",
  "name": "Kräuter verlesen und waschen",
+ "merk": "Im Wasser schwimmt nichts Fremdes mehr, am Boden liegt kein Sand.",
+ "achtung": "Nimm nur, was du sicher kennst. Waschen schützt nicht sicher vor dem Fuchsbandwurm, das tut nur Erhitzen.",
  "bilder": [
   {
-   "bild": "k1_wildsalat_verlesen",
-   "satz": "Auf einem Tuch ausbreiten und jedes Blatt einzeln ansehen."
+   "bild": "hg_kraeuter_waschen_1",
+   "titel": "Verlesen",
+   "satz": "Breite alles auf einem Tuch aus und sieh dir jedes Blatt an.",
+   "motiv": "Wildkräuter (Löwenzahn, Spitzwegerich) liegen locker auf einem hellen Küchentuch, eine Hand hält ein einzelnes Blatt prüfend hoch, daneben ein kleines Häufchen aussortierter welker Blätter und Grashalme"
   },
   {
-   "bild": "k2_neunsuppe_verlesen",
-   "satz": "Brennnesseln nur mit Handschuhen anfassen."
+   "bild": "hg_kraeuter_waschen_2",
+   "titel": "Ins Wasser",
+   "satz": "Lege die Blätter in eine große Schüssel mit kaltem Wasser.",
+   "motiv": "Zwei Hände legen Wildkräuter in eine große weiße Emailschüssel voll klarem Wasser"
   },
   {
-   "bild": "k1_buchsalat_waschen",
-   "satz": "In einer Schüssel mit kaltem Wasser sanft schwenken."
+   "bild": "hg_kraeuter_waschen_3",
+   "titel": "Herausheben",
+   "satz": "Hebe sie heraus, gieße sie nicht ab. So bleibt der Sand unten.",
+   "motiv": "Zwei Hände heben tropfende Wildkräuter aus einer Schüssel mit Wasser, am Boden der Schüssel ist etwas Sand zu sehen"
   },
   {
-   "bild": "k1_buchsalat_trocknen",
-   "satz": "Ins Tuch nehmen und vorsichtig trocken schleudern."
+   "bild": "hg_kraeuter_waschen_4",
+   "titel": "Trocknen",
+   "satz": "Tupfe sie im Tuch vorsichtig trocken.",
+   "motiv": "Zwei Hände tupfen gewaschene Wildkräuter zwischen den Lagen eines Küchentuchs trocken"
   }
- ],
- "merk": "Am Boden der Schüssel liegen kein Sand und keine Erde mehr.",
- "achtung": "Nimm nur, was du sicher kennst. Waschen schützt nicht sicher vor dem Fuchsbandwurm, das tut nur Erhitzen."
+ ]
 }

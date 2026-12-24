@@ -1,0 +1,33 @@
+{
+ "nr": 17,
+ "schluessel": "hefeteig",
+ "name": "Hefeteig kneten und gehen lassen",
+ "merk": "Der Teig ist glatt, klebt kaum noch und ist nach dem Gehen etwa doppelt so groß.",
+ "achtung": "Das Wasser darf nur lauwarm sein, sonst geht die Hefe kaputt.",
+ "bilder": [
+  {
+   "bild": "hg_hefeteig_1",
+   "titel": "Hefe auflösen",
+   "satz": "Rühre die Hefe in lauwarmes Wasser.",
+   "motiv": "Eine Hand verrührt mit einem Holzlöffel zerbröckelte frische Hefe in einer kleinen Schüssel Wasser"
+  },
+  {
+   "bild": "hg_hefeteig_2",
+   "titel": "Zum Mehl",
+   "satz": "Gieß sie in eine Mulde im Mehl und verrühre alles.",
+   "motiv": "Aufgelöste Hefe wird in eine Mulde im Mehl in einer großen Tonschüssel gegossen"
+  },
+  {
+   "bild": "hg_hefeteig_3",
+   "titel": "Kneten",
+   "satz": "Etwa 10 Minuten: wegdrücken, zurückfalten, drehen.",
+   "motiv": "Zwei Hände kneten Teig auf dem bemehlten Brett, ein Handballen drückt ihn nach vorn"
+  },
+  {
+   "bild": "hg_hefeteig_4",
+   "titel": "Gehen lassen",
+   "satz": "Zugedeckt und warm, etwa eine Stunde.",
+   "motiv": "Aufgegangener Hefeteig in einer Tonschüssel, eine Hand deckt ihn mit einem Küchentuch zu"
+  }
+ ]
+}

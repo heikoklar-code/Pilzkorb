@@ -1,0 +1,33 @@
+{
+ "nr": 7,
+ "schluessel": "pilze_schneiden",
+ "name": "Pilze schneiden",
+ "merk": "Die Scheiben sind gleich dick, innen ist alles fest.",
+ "achtung": "Siehst du Madengänge, schneide großzügig weg. Pilze immer gut durchgaren.",
+ "bilder": [
+  {
+   "bild": "hg_pilze_schneiden_1",
+   "titel": "Halbieren",
+   "satz": "Schneide den Pilz längs von oben nach unten durch.",
+   "motiv": "Ein Küchenmesser halbiert einen Steinpilz längs durch Hut und Stiel"
+  },
+  {
+   "bild": "hg_pilze_schneiden_2",
+   "titel": "Nachsehen",
+   "satz": "Sieh dir die Schnittfläche genau an.",
+   "motiv": "Zwei Hände halten die zwei Hälften eines Steinpilzes mit der hellen Schnittfläche zum Betrachter"
+  },
+  {
+   "bild": "hg_pilze_schneiden_3",
+   "titel": "Flach hinlegen",
+   "satz": "Lege jede Hälfte mit der flachen Seite aufs Brett.",
+   "motiv": "Eine Hand legt eine Steinpilzhälfte mit der Schnittfläche nach unten auf das Brett"
+  },
+  {
+   "bild": "hg_pilze_schneiden_4",
+   "titel": "Scheiben",
+   "satz": "Schneide etwa fingerdünne Scheiben.",
+   "motiv": "Ein Messer schneidet eine flach liegende Steinpilzhälfte in gleichmäßige Scheiben, Fingerkuppen eingerollt"
+  }
+ ]
+}

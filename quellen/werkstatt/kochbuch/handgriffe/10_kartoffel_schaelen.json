@@ -1,0 +1,33 @@
+{
+ "nr": 10,
+ "schluessel": "kartoffel_schaelen",
+ "name": "Kartoffeln schälen",
+ "merk": "Keine Schale, keine Augen, nichts Grünes mehr.",
+ "achtung": "Grüne Stellen und Keime großzügig wegschneiden, sie sind giftig.",
+ "bilder": [
+  {
+   "bild": "hg_kartoffel_schaelen_1",
+   "titel": "Waschen",
+   "satz": "Bürste die Erde unter Wasser ab.",
+   "motiv": "Zwei Hände bürsten eine erdige Kartoffel in einer Schüssel mit Wasser"
+  },
+  {
+   "bild": "hg_kartoffel_schaelen_2",
+   "titel": "Schälen",
+   "satz": "Zieh den Sparschäler vom Körper weg.",
+   "motiv": "Zwei Hände schälen eine Kartoffel mit einem Sparschäler vom Körper weg, darunter eine Schüssel mit Schalen"
+  },
+  {
+   "bild": "hg_kartoffel_schaelen_3",
+   "titel": "Augen ausstechen",
+   "satz": "Stich die Augen mit der Spitze heraus.",
+   "motiv": "Die Spitze eines Sparschälers sticht ein dunkles Auge aus einer geschälten Kartoffel"
+  },
+  {
+   "bild": "hg_kartoffel_schaelen_4",
+   "titel": "Grünes weg",
+   "satz": "Schneide Keime und Grünes großzügig weg.",
+   "motiv": "Ein kleines Messer schneidet eine grüne Stelle und kurze Keime großzügig aus einer geschälten Kartoffel"
+  }
+ ]
+}

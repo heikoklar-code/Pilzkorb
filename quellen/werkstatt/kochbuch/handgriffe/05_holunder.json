@@ -1,0 +1,33 @@
+{
+ "nr": 5,
+ "schluessel": "holunder",
+ "name": "Holunderbeeren abstreifen",
+ "merk": "In der Schüssel liegen nur schwarze Beeren, keine grünen und keine Stiele.",
+ "achtung": "Holunder nie roh essen, auch nicht naschen. Er muss gekocht werden.",
+ "bilder": [
+  {
+   "bild": "hg_holunder_1",
+   "titel": "Dolden waschen",
+   "satz": "Schwenke die ganzen Dolden in kaltem Wasser.",
+   "motiv": "Zwei Hände schwenken ganze Dolden schwarzer Holunderbeeren in einer Schüssel Wasser"
+  },
+  {
+   "bild": "hg_holunder_2",
+   "titel": "Abstreifen",
+   "satz": "Streife die Beeren mit einer Gabel nach unten ab.",
+   "motiv": "Eine Hand hält eine Holunderdolde über eine Schüssel, die andere streift mit einer Gabel die schwarzen Beeren ab"
+  },
+  {
+   "bild": "hg_holunder_3",
+   "titel": "Grünes raus",
+   "satz": "Nimm grüne und rote Beeren heraus.",
+   "motiv": "Zwei Finger nehmen kleine grüne und rote Beeren aus einer Schüssel voll schwarzer Holunderbeeren"
+  },
+  {
+   "bild": "hg_holunder_4",
+   "titel": "Stiele weg",
+   "satz": "Auch die kleinen Stiele kommen weg.",
+   "motiv": "Schüssel mit sauberen schwarzen Holunderbeeren, daneben ein Häufchen kahler rötlicher Stiele, eine Hand legt einen Stiel dazu"
+  }
+ ]
+}

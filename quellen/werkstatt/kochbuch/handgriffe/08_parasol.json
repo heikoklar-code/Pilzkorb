@@ -1,0 +1,33 @@
+{
+ "nr": 8,
+ "schluessel": "parasol",
+ "name": "Parasol-Stiel herausdrehen",
+ "merk": "Der Hut ist heil, der Stiel ist ganz draußen.",
+ "achtung": "Der Parasol hat gefährliche Doppelgänger. Nur geprüfte Pilze verwenden.",
+ "bilder": [
+  {
+   "bild": "hg_parasol_1",
+   "titel": "Festhalten",
+   "satz": "Halte den Hut in einer Hand, die Unterseite nach oben.",
+   "motiv": "Eine Hand hält einen großen Parasolpilz mit der Lamellenseite nach oben"
+  },
+  {
+   "bild": "hg_parasol_2",
+   "titel": "Drehen",
+   "satz": "Fasse den Stiel nah am Hut und drehe ihn.",
+   "motiv": "Zwei Hände: eine hält den Parasolhut, die andere dreht den Stiel nah am Ansatz"
+  },
+  {
+   "bild": "hg_parasol_3",
+   "titel": "Herausziehen",
+   "satz": "Zieh den Stiel vorsichtig heraus.",
+   "motiv": "Der faserige Stiel ist aus dem Parasolhut gelöst und wird weggehoben, im Hut eine runde saubere Mulde"
+  },
+  {
+   "bild": "hg_parasol_4",
+   "titel": "Hut ausbürsten",
+   "satz": "Bürste die Schuppen und Krümel sanft ab.",
+   "motiv": "Eine Hand bürstet mit einer weichen Bürste sanft den Hut eines Parasolpilzes ohne Stiel"
+  }
+ ]
+}

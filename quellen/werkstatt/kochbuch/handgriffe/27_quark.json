@@ -1,0 +1,33 @@
+{
+ "nr": 27,
+ "schluessel": "quark",
+ "name": "Quark glatt rühren",
+ "merk": "Der Quark ist cremig und fällt weich vom Löffel.",
+ "achtung": "Quark kühl halten und bald aufessen.",
+ "bilder": [
+  {
+   "bild": "hg_quark_1",
+   "titel": "In die Schüssel",
+   "satz": "Gib den Quark in eine Schüssel.",
+   "motiv": "Eine Hand löffelt festen weißen Quark in eine Tonschüssel"
+  },
+  {
+   "bild": "hg_quark_2",
+   "titel": "Milch dazu",
+   "satz": "Gib einen Schuss Milch dazu.",
+   "motiv": "Eine Hand gießt etwas Milch aus einem kleinen Krug auf Quark in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_quark_3",
+   "titel": "Rühren",
+   "satz": "Rühre kräftig in Kreisen.",
+   "motiv": "Eine Hand hält die Schüssel, die andere rührt Quark kräftig mit einem Holzlöffel"
+  },
+  {
+   "bild": "hg_quark_4",
+   "titel": "Würzen",
+   "satz": "Würze mit Salz und probiere.",
+   "motiv": "Zwei Finger streuen eine Prise Salz über cremig gerührten Quark"
+  }
+ ]
+}

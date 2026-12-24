@@ -1,0 +1,33 @@
+{
+ "nr": 9,
+ "schluessel": "zwiebel",
+ "name": "Zwiebel würfeln",
+ "merk": "Die Würfel sind ungefähr gleich groß.",
+ "achtung": "Die flache Seite liegt auf dem Brett, die Fingerkuppen sind eingerollt.",
+ "bilder": [
+  {
+   "bild": "hg_zwiebel_1",
+   "titel": "Halbieren und häuten",
+   "satz": "Halbiere durch die Wurzel und zieh die Haut ab.",
+   "motiv": "Eine gelbe Zwiebel ist längs durch die Wurzel halbiert, eine Hand zieht die braune Schale von einer Hälfte ab"
+  },
+  {
+   "bild": "hg_zwiebel_2",
+   "titel": "Längs einschneiden",
+   "satz": "Schneide mehrmals längs, die Wurzel bleibt ganz.",
+   "motiv": "Eine geschälte Zwiebelhälfte mit der flachen Seite auf dem Brett, ein Messer macht parallele Längsschnitte zur Wurzel hin, das Wurzelende bleibt ganz"
+  },
+  {
+   "bild": "hg_zwiebel_3",
+   "titel": "Quer schneiden",
+   "satz": "Schneide quer, die Würfel fallen von selbst ab.",
+   "motiv": "Ein Messer schneidet eine längs eingeschnittene Zwiebelhälfte quer, kleine Würfel fallen ab"
+  },
+  {
+   "bild": "hg_zwiebel_4",
+   "titel": "Fertig",
+   "satz": "Den Wurzelrest nimmst du weg.",
+   "motiv": "Häufchen gleichmäßiger Zwiebelwürfel auf dem Brett, eine Hand legt das Wurzelstück zur Seite"
+  }
+ ]
+}

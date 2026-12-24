@@ -1,0 +1,33 @@
+{
+ "nr": 15,
+ "schluessel": "ei_aufschlagen",
+ "name": "Ei aufschlagen",
+ "merk": "Das Eigelb liegt heil in der Tasse, ohne Schalenstücke.",
+ "achtung": "Nach dem Anfassen roher Eier und Schalen die Hände waschen.",
+ "bilder": [
+  {
+   "bild": "hg_ei_aufschlagen_1",
+   "titel": "Anklopfen",
+   "satz": "Klopfe das Ei einmal kräftig auf die flache Platte.",
+   "motiv": "Eine Hand klopft ein braunes Ei mit der Längsseite auf das flache Holzbrett, daneben eine leere weiße Tasse"
+  },
+  {
+   "bild": "hg_ei_aufschlagen_2",
+   "titel": "Daumen ansetzen",
+   "satz": "Setze beide Daumen in den Sprung.",
+   "motiv": "Nahaufnahme: zwei Hände halten ein angeknackstes braunes Ei über einer weißen Tasse, beide Daumen liegen am Sprung"
+  },
+  {
+   "bild": "hg_ei_aufschlagen_3",
+   "titel": "Auseinanderziehen",
+   "satz": "Zieh die Hälften auseinander, dicht über der Tasse.",
+   "motiv": "Zwei Hände ziehen die Schalenhälften dicht über einer weißen Tasse auseinander, Eigelb und Eiweiß gleiten hinein"
+  },
+  {
+   "bild": "hg_ei_aufschlagen_4",
+   "titel": "Ansehen",
+   "satz": "Sieh nach, ob das Ei gut ist und keine Schale drin liegt.",
+   "motiv": "Eine Hand hält eine weiße Tasse mit einem heilen rohen Ei schräg zum Betrachter"
+  }
+ ]
+}

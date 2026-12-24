@@ -1,0 +1,33 @@
+{
+ "nr": 4,
+ "schluessel": "beeren_waschen",
+ "name": "Beeren verlesen und waschen",
+ "merk": "Nur heile, reife Beeren ohne Stiele sind übrig.",
+ "achtung": "Iss nur Beeren, die du sicher kennst. Drücke sie nicht.",
+ "bilder": [
+  {
+   "bild": "hg_beeren_waschen_1",
+   "titel": "Verlesen",
+   "satz": "Such Blätter, kleine Tiere und matschige Beeren heraus.",
+   "motiv": "Waldhimbeeren und Heidelbeeren auf einem hellen Tuch, zwei Finger nehmen eine matschige Beere heraus, ein Schälchen mit Ausgelesenem daneben"
+  },
+  {
+   "bild": "hg_beeren_waschen_2",
+   "titel": "Waschen",
+   "satz": "Tauche sie im Sieb kurz in kaltes Wasser.",
+   "motiv": "Zwei Hände senken ein Sieb voller Walderdbeeren in eine Schüssel mit kaltem Wasser"
+  },
+  {
+   "bild": "hg_beeren_waschen_3",
+   "titel": "Abtropfen",
+   "satz": "Lass sie gut abtropfen.",
+   "motiv": "Ein Sieb voller nasser Beeren wird über die Schüssel gehoben, Wasser tropft heraus"
+  },
+  {
+   "bild": "hg_beeren_waschen_4",
+   "titel": "Stiele zupfen",
+   "satz": "Zupfe erst jetzt Stiele und Kelchblätter ab.",
+   "motiv": "Zwei Hände zupfen den grünen Kelch von einer Walderdbeere, daneben eine Schale geputzter Beeren"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 22,
+ "schluessel": "griess",
+ "name": "Grieß einrühren",
+ "merk": "Der Brei ist cremig und ohne Klumpen.",
+ "achtung": "Milch brennt schnell an: kleine Hitze und weiterrühren.",
+ "bilder": [
+  {
+   "bild": "hg_griess_1",
+   "titel": "Milch erhitzen",
+   "satz": "Erhitze die Milch, bis sie fast kocht.",
+   "motiv": "Heiße Milch mit kleinen Bläschen am Rand in einem Edelstahltopf, eine Hand hält den Stiel"
+  },
+  {
+   "bild": "hg_griess_2",
+   "titel": "Einrieseln",
+   "satz": "Lass den Grieß langsam einrieseln und rühre dabei.",
+   "motiv": "Eine Hand lässt Grieß in heiße Milch rieseln, die andere rührt mit dem Schneebesen"
+  },
+  {
+   "bild": "hg_griess_3",
+   "titel": "Rühren",
+   "satz": "Rühre weiter, bis es dicker wird.",
+   "motiv": "Eine Hand rührt mit einem Schneebesen dicklich werdenden Grießbrei"
+  },
+  {
+   "bild": "hg_griess_4",
+   "titel": "Quellen",
+   "satz": "Nimm den Topf vom Herd und lass ihn quellen.",
+   "motiv": "Ein Topf mit Grießbrei auf einem Holzuntersetzer, eine Hand legt den Deckel auf"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 24,
+ "schluessel": "puerieren",
+ "name": "Pürieren",
+ "merk": "Die Suppe ist glatt und ohne Stücke.",
+ "achtung": "Stab erst unter der Oberfläche einschalten. Stecker ziehen, bevor du das Messer säuberst.",
+ "bilder": [
+  {
+   "bild": "hg_puerieren_1",
+   "titel": "Vom Herd",
+   "satz": "Stell den Topf auf eine feste Unterlage.",
+   "motiv": "Zwei Hände stellen einen Suppentopf auf ein dickes Holzbrett"
+  },
+  {
+   "bild": "hg_puerieren_2",
+   "titel": "Eintauchen",
+   "satz": "Tauche den Stab ganz ein, dann erst einschalten.",
+   "motiv": "Zwei Hände: eine hält den Topf, die andere taucht einen Pürierstab tief in grüne Suppe"
+  },
+  {
+   "bild": "hg_puerieren_3",
+   "titel": "Bewegen",
+   "satz": "Führe ihn langsam durch den ganzen Topf.",
+   "motiv": "Ein Pürierstab wird langsam durch eine halb pürierte grüne Suppe in einem Topf geführt"
+  },
+  {
+   "bild": "hg_puerieren_4",
+   "titel": "Ausschalten",
+   "satz": "Erst ausschalten, dann herausheben.",
+   "motiv": "Ein ausgeschalteter Pürierstab wird aus einer glatten grünen Suppe gehoben"
+  }
+ ]
+}

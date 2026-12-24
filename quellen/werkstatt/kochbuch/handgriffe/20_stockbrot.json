@@ -1,0 +1,33 @@
+{
+ "nr": 20,
+ "schluessel": "stockbrot",
+ "name": "Stockbrot wickeln",
+ "merk": "Der Teig sitzt fest und überall gleich dünn.",
+ "achtung": "Nimm nur Stöcke von Bäumen, die du sicher kennst, zum Beispiel Hasel. Nie Eibe oder Holunder.",
+ "bilder": [
+  {
+   "bild": "hg_stockbrot_1",
+   "titel": "Stock vorbereiten",
+   "satz": "Schab am Ende die Rinde ab.",
+   "motiv": "Eine Hand schabt mit einem Messer die Rinde vom Ende eines Haselstocks"
+  },
+  {
+   "bild": "hg_stockbrot_2",
+   "titel": "Schlange rollen",
+   "satz": "Rolle den Teig lang und daumendünn.",
+   "motiv": "Zwei Hände rollen Teig auf dem Brett zu einer langen dünnen Schlange"
+  },
+  {
+   "bild": "hg_stockbrot_3",
+   "titel": "Wickeln",
+   "satz": "Wickle ihn spiralförmig um den Stock.",
+   "motiv": "Zwei Hände wickeln eine Teigschlange spiralförmig um das Ende eines Haselstocks"
+  },
+  {
+   "bild": "hg_stockbrot_4",
+   "titel": "Festdrücken",
+   "satz": "Drücke Anfang und Ende gut fest.",
+   "motiv": "Zwei Finger drücken das Ende der Teigspirale am Haselstock fest"
+  }
+ ]
+}

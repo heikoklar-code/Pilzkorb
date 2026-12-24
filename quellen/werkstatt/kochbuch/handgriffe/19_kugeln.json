@@ -1,0 +1,33 @@
+{
+ "nr": 19,
+ "schluessel": "kugeln",
+ "name": "Teigkugeln formen",
+ "merk": "Alle Kugeln sind gleich groß und oben glatt.",
+ "achtung": "Lass zwischen den Kugeln Platz, sie gehen noch auf.",
+ "bilder": [
+  {
+   "bild": "hg_kugeln_1",
+   "titel": "Rolle formen",
+   "satz": "Forme den Teig zu einer dicken Rolle.",
+   "motiv": "Zwei Hände rollen Teig auf dem Brett zu einer dicken Rolle"
+  },
+  {
+   "bild": "hg_kugeln_2",
+   "titel": "Abteilen",
+   "satz": "Schneide gleich große Stücke ab.",
+   "motiv": "Ein Messer schneidet gleich große Stücke von einer Teigrolle ab"
+  },
+  {
+   "bild": "hg_kugeln_3",
+   "titel": "Rund drehen",
+   "satz": "Dreh jedes Stück unter der hohlen Hand.",
+   "motiv": "Eine gewölbte Hand dreht ein Teigstück auf dem Brett zu einer Kugel"
+  },
+  {
+   "bild": "hg_kugeln_4",
+   "titel": "Absetzen",
+   "satz": "Setze die Kugeln mit Abstand hin.",
+   "motiv": "Gleich große runde Teigkugeln mit Abstand auf dem bemehlten Brett, eine Hand setzt die letzte dazu"
+  }
+ ]
+}

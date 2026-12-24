@@ -1,0 +1,33 @@
+{
+ "nr": 13,
+ "schluessel": "maronen",
+ "name": "Maronen rösten und schälen",
+ "merk": "Die Schale ist aufgesprungen, der Kern ist goldgelb und weich.",
+ "achtung": "Nicht mit der Rosskastanie verwechseln: Die hat eine runde, glänzende Frucht ohne Spitze und ist nicht essbar.",
+ "bilder": [
+  {
+   "bild": "hg_maronen_1",
+   "titel": "Einritzen",
+   "satz": "Ritze die runde Seite kreuzweise ein.",
+   "motiv": "Zwei Hände ritzen mit einem kurzen Messer ein Kreuz in die gewölbte Seite einer Esskastanie mit spitzem Zipfel"
+  },
+  {
+   "bild": "hg_maronen_2",
+   "titel": "Wässern",
+   "satz": "Lege sie kurz in warmes Wasser.",
+   "motiv": "Eingeritzte Esskastanien liegen in einer Schüssel Wasser, eine Hand legt eine dazu"
+  },
+  {
+   "bild": "hg_maronen_3",
+   "titel": "Rösten",
+   "satz": "Etwa 20 bis 30 Minuten bei 200 Grad, mit einer Schale Wasser.",
+   "motiv": "Eine Hand mit Ofenhandschuh schiebt ein Blech mit eingeritzten Esskastanien und einer kleinen Schale Wasser in einen Holzofen"
+  },
+  {
+   "bild": "hg_maronen_4",
+   "titel": "Warm schälen",
+   "satz": "Zieh Schale und braune Haut ab, solange sie warm sind.",
+   "motiv": "Zwei Hände schälen über einem Tuch eine aufgesprungene geröstete Esskastanie, der goldgelbe Kern ist sichtbar"
+  }
+ ]
+}

@@ -123,3 +123,7 @@ Serie228 abgeholt, angesehen und eingesetzt. Alle 42 Bilder von C7 sind fertig.
 
 ## Gruppe A (Fisch), Stand 24.12.2026
 Fertig: 5 Gerichte in `muster/gerichte/` mit allen Bildern (Serie 154, 155, 161, 242). Handgriffe an den Strang "Kochbuch weiterentwickeln" gemeldet. Noch nicht im Spiel.
+
+### Handgriff-Karten neu gestaltet (24.12.2026, Wunsch des Nutzers)
+Die ersten Karten waren ihm zu leicht gemacht (Handgriffe vermischt, Bilder aus Rezepten zusammengesucht). Jetzt: 29 Karten, je ein Handgriff, je 4 Schritte mit Titel, Satz und eigenem Bild (`hg_*`), Antippen zeigt den Schritt groß. Die Stände weiter oben zu den 16 bzw. 17 Karten sind damit überholt.
+116 Bilder fehlen: `quellen/prompts/Serie251` bis `255_Prompt.txt`, erst nach Freigabe bestellen.

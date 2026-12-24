@@ -1,0 +1,33 @@
+{
+ "nr": 6,
+ "schluessel": "pilze_putzen",
+ "name": "Pilze putzen",
+ "merk": "Keine Erde, keine Nadeln, keine Madengänge.",
+ "achtung": "Lass jeden Pilz vorher von einer Pilzberatung prüfen. Nicht im Wasser liegen lassen.",
+ "bilder": [
+  {
+   "bild": "hg_pilze_putzen_1",
+   "titel": "Abbürsten",
+   "satz": "Bürste Erde und Nadeln trocken ab.",
+   "motiv": "Eine Hand hält einen Steinpilz, die andere bürstet mit einer weichen Pilzbürste Erde und Nadeln vom Stiel"
+  },
+  {
+   "bild": "hg_pilze_putzen_2",
+   "titel": "Stielende kappen",
+   "satz": "Schneide das erdige Ende knapp ab.",
+   "motiv": "Ein kleines Messer schneidet das erdige Stielende eines Steinpilzes ab"
+  },
+  {
+   "bild": "hg_pilze_putzen_3",
+   "titel": "Schlechtes weg",
+   "satz": "Schneide weiche und angefressene Stellen heraus.",
+   "motiv": "Ein kleines Messer schneidet eine angefressene weiche Stelle aus einem Pilzhut heraus"
+  },
+  {
+   "bild": "hg_pilze_putzen_4",
+   "titel": "Feucht abwischen",
+   "satz": "Was noch klebt, wischst du mit einem feuchten Tuch ab.",
+   "motiv": "Zwei Hände wischen einen Pilzhut vorsichtig mit einem feuchten Tuch ab"
+  }
+ ]
+}

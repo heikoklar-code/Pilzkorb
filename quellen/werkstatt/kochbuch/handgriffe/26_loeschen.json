@@ -1,0 +1,33 @@
+{
+ "nr": 26,
+ "schluessel": "loeschen",
+ "name": "Feuer löschen",
+ "merk": "Nichts zischt, nichts raucht, die Asche ist kalt.",
+ "achtung": "Nie nur zudecken: Unter Erde kann die Glut stundenlang weiterbrennen.",
+ "bilder": [
+  {
+   "bild": "hg_loeschen_1",
+   "titel": "Glut verteilen",
+   "satz": "Zieh die Glut mit einem Stock auseinander.",
+   "motiv": "Ein langer Stock zieht Glutstücke in einem Steinkreis auseinander"
+  },
+  {
+   "bild": "hg_loeschen_2",
+   "titel": "Wasser darauf",
+   "satz": "Gieß langsam Wasser darüber.",
+   "motiv": "Zwei Hände gießen Wasser aus einem Holzeimer langsam auf Glut im Steinkreis, Dampf steigt auf"
+  },
+  {
+   "bild": "hg_loeschen_3",
+   "titel": "Umrühren",
+   "satz": "Rühre Asche und Wasser durch und gieß noch einmal.",
+   "motiv": "Ein Stock rührt nasse schwarze Asche in einem Steinkreis um"
+  },
+  {
+   "bild": "hg_loeschen_4",
+   "titel": "Prüfen",
+   "satz": "Halte die Hand dicht darüber: Spürst du Wärme, gieß weiter.",
+   "motiv": "Eine flache Hand wird dicht über nasser kalter Asche in einem Steinkreis gehalten, ohne sie zu berühren"
+  }
+ ]
+}
