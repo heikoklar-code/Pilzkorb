@@ -1,6 +1,6 @@
 {
  "name": "Johanniskrautsalbe",
- "dauer": "Etwa eine halbe Stunde, wenn das Rotöl fertig ist",
+ "dauer": "Etwa eine halbe Stunde, wenn das Rotöl fertig ist (das zieht vier bis sechs Wochen)",
  "oma": "Die rote Salbe für raue Haut und müde Muskeln.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
@@ -28,7 +28,7 @@
     "Johanniskraut",
     "Rotöl im Glas"
    ],
-   "t": "Fertiges Rotöl nehmen: Blüten und Knospen standen dafür ein paar Wochen hell in Öl.",
+   "t": "Fertiges Rotöl nehmen: Blüten und Knospen standen dafür vier bis sechs Wochen hell in Öl.",
    "m": "Das Öl ist dunkelrot wie Kirschsaft.",
    "w": "Ohne Rotöl keine rote Salbe."
   },
