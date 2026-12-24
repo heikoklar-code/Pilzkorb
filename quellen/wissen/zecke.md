@@ -41,30 +41,30 @@ Quellen: Umweltbundesamt „Schildzecken“ (ab 4 °C aktiv, Farne, Gräser, Bü
 Quellen: Umweltbundesamt „Schildzecken“ (Wanderröte als Warnzeichen); Amboss „Lyme-Borreliose“ (Wanderröte 3 bis 30 Tage nach dem Stich, Behandlung mit Antibiotika); ADAC „Borreliose“ (keine Impfung gegen Borreliose); wissen.de (Nymphen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die **Borreliose-Bakterien** sitzen im Darm der Zecke und brauchen meist **mehrere Stunden**, bis sie übertragen werden. Wer eine Zecke **schnell entfernt**, senkt das Risiko deutlich. **FSME-Viren** können dagegen schon **kurz nach dem Stich** übertragen werden.
-   - Frage: Warum soll man eine Zecke so schnell wie möglich entfernen?
-   - ✔ Borreliose wird meist erst nach Stunden übertragen. · ✘ Sonst legt sie Eier in die Haut. · ✘ Sonst wächst sie fest und bleibt für immer.
-2. Je nach Gegend trägt **bis zu jede dritte Zecke** Borreliose-Bakterien in sich. Doch nur bei wenigen Prozent der Gestochenen kommt es zu einer Ansteckung. Kein Grund zur Panik, aber ein Grund zum Aufpassen.
-   - Frage: Wird man nach jedem Zeckenstich krank?
-   - ✔ Nein, nur ein kleiner Teil der Stiche führt zu einer Ansteckung. · ✘ Ja, immer. · ✘ Ja, aber erst nach zehn Jahren.
-3. Das Robert Koch-Institut nennt **FSME-Risikogebiete**: 2026 sind es **185 Kreise**, im **Süden und Südosten**, vor allem in **Bayern und Baden-Württemberg**, dazu in Sachsen und Thüringen. ⚠ Die Liste wird jedes Jahr neu erstellt. Einzelne Fälle gibt es auch außerhalb.
-   - Frage: Wo liegen in Deutschland die meisten FSME-Risikogebiete?
-   - ✔ im Süden, vor allem in Bayern und Baden-Württemberg · ✘ an der Nordseeküste · ✘ nur in Großstädten
+1. Eine Zecke braucht **drei Blutmahlzeiten**: als **Larve**, als **Nymphe** und als erwachsenes Tier. Die Nymphe ist nur etwa **1 mm** groß und wird leicht übersehen. Borrelien tragen im Schnitt etwa **10 von 100** Nymphen und **20 von 100** erwachsenen Zecken.
+   - Frage: Warum ist gründliches Absuchen auch nach winzigen Punkten wichtig?
+   - ✔ Auch die nur 1 mm große Nymphe kann Borrelien übertragen. · ✘ Winzige Zecken sind immer gefährlicher als große. · ✘ Die kleinen Punkte sind Eier, die auf der Haut schlüpfen.
+2. Zecken **fallen nicht von Bäumen**. Sie warten in Gras und Gebüsch bis etwa **1,5 m Höhe** und werden abgestreift. Mit einem Sinnesorgan an den **Vorderbeinen** riechen sie **Atemluft und Schweiß**.
+   - Frage: Wie kommt eine Zecke meist an den Menschen?
+   - ✔ Sie wird im Gras oder Gebüsch abgestreift. · ✘ Sie lässt sich aus hohen Bäumen fallen. · ✘ Sie fliegt kurze Strecken auf ihr Ziel zu.
+3. **Borrelien** (Bakterien) werden meist erst **nach Stunden** übertragen, **FSME-Viren** dagegen schon **kurz nach dem Stich**. Schnelles Entfernen schützt also gut vor Borreliose, aber kaum vor FSME.
+   - Frage: Wovor schützt schnelles Entfernen nur wenig?
+   - ✔ vor FSME · ✘ vor Borreliose · ✘ vor beidem gleich gut
 
-Quellen: Apotheken Umschau und Bayerisches Landesamt für Gesundheit (LGL) „Zeckenstich“ (Übertragungszeit); dpa / RKI (bis zu 30 Prozent der Zecken mit Borrelien); Bundestag, Wissenschaftliche Dienste WD 5-026-17 (2,6 bis 5,6 Prozent Ansteckungen); RKI, Epidemiologisches Bulletin 9/2026, über Ärzteblatt „FSME: Deutschland hat nun 185 Risikogebiete“.
+Quellen: Robert Koch-Institut, Ratgeber Lyme-Borreliose (Anteil infizierter Nymphen und erwachsener Zecken); NABU „Wenn die Zecke zusticht“ (drei Stadien, Lauerhöhe, keine Baumzecken, Größen); NABU „Die zehn kuriosesten Fakten über Zecken“ (Haller-Organ); Bayerisches LGL „Zeckenstich“ (Übertragungszeit).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. So entfernst du eine Zecke: mit einer **spitzen Pinzette** oder **Zeckenkarte** ganz **dicht an der Haut** fassen und **gerade herausziehen**. Den vollgesogenen Körper dabei **nicht quetschen**.
+1. Mit **spitzer Pinzette** oder **Zeckenkarte** ganz **dicht an der Haut** fassen und **gerade herausziehen**, den Körper **nicht quetschen**. Danach die Stelle desinfizieren.
    - Frage: Wie entfernst du eine Zecke richtig?
-   - ✔ dicht an der Haut fassen und gerade herausziehen · ✘ mit den Fingern am dicken Körper quetschen · ✘ abwarten, bis sie von selbst abfällt
-2. Danach die Stelle **desinfizieren**. Am besten die Stelle mit einem Stift **markieren** und das **Datum notieren**. Die Stelle **vier bis sechs Wochen beobachten**. Bei Wanderröte, Fieber oder Gliederschmerzen zum Arzt.
-   - Frage: Warum notiert man das Datum eines Zeckenstichs?
-   - ✔ um bei späteren Beschwerden dem Arzt sagen zu können, wann es war · ✘ für ein Zecken-Sammelalbum · ✘ weil das Gesetz es verlangt
-3. Gute Kleidung schützt: **hell, lang und geschlossen**, die **Socken über die Hosenbeine** ziehen. Auf heller Kleidung sieht man Zecken leichter. Die Kleidung nach dem Ausflug nicht in Wohn- und Schlafräumen ablegen.
-   - Frage: Welche Kleidung schützt im Wald am besten vor Zecken?
-   - ✔ helle, lange Kleidung, Socken über den Hosenbeinen · ✘ kurze Hose und Sandalen · ✘ schwarze Kleidung, damit Zecken sie nicht sehen
+   - ✔ dicht an der Haut fassen und gerade herausziehen · ✘ mit den Fingern am dicken Körper drücken · ✘ warten, bis sie von selbst abfällt
+2. **Datum notieren** und die Stelle **vier bis sechs Wochen** ansehen. Die **Wanderröte** kommt Tage bis Wochen später: eine Rötung mit klarem Rand, die **sich ausbreitet**, oft innen heller, und **nicht weh tut**. Dann zum Arzt.
+   - Frage: Woran erkennst du die Wanderröte?
+   - ✔ an einer schmerzlosen Rötung, die sich langsam ausbreitet · ✘ an einem winzigen roten Punkt gleich nach dem Stich · ✘ an einer stark juckenden Blase, die bald aufplatzt
+3. **Helle, lange Kleidung** und Socken über den Hosenbeinen schützen. Zecken überstehen oft die **normale Wäsche**. Sicherer sind **sehr heißes Waschen** oder der **Wäschetrockner**.
+   - Frage: Was tust du mit der Kleidung nach dem Ausflug ins hohe Gras?
+   - ✔ heiß waschen oder in den Trockner geben · ✘ über Nacht ins Schlafzimmer hängen · ✘ kalt ausspülen und wieder anziehen
 
-Quellen: Bayerisches Landesamt für Gesundheit (LGL) „Wie wird eine Zecke richtig entfernt?“; Apotheken Umschau „Zecken richtig entfernen“; Umweltbundesamt „Schildzecken“ (helle, lange, geschlossene Kleidung, Socken über die Hosenbeine, Kleidung nicht in Aufenthaltsräumen ablegen, Wanderröte); DAK „Zecke entfernen“ (Datum notieren).
+Quellen: Bayerisches LGL „Wie wird eine Zecke richtig entfernt?“; RKI-Ratgeber Lyme-Borreliose (Wanderröte); Umweltbundesamt „Schildzecken“ (Kleidung); NABU „Die zehn kuriosesten Fakten über Zecken“ (Waschmaschine, Trockner).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Rat sagt: Zecken mit **Öl, Klebstoff, Nagellack oder Alkohol** betäuben. Das ist ein **gefährlicher Irrtum**. Die Zecke kann dabei mehr Erreger in die Wunde abgeben. Lieber sofort mit der Pinzette entfernen.
@@ -80,16 +80,16 @@ Quellen: Bayerisches Landesamt für Gesundheit (LGL) „Wie wird eine Zecke rich
 Quellen: Bayerisches Landesamt für Gesundheit (LGL) und AOK „Zecken entfernen“ (kein Öl, Klebstoff, Alkohol, Nagellack); DocCheck „Zecken sind kitzelig am Po“ (Drehen nicht nötig, aber nicht verboten); Ökotest „Zecken richtig entfernen“; t-online „Zecken rausdrehen oder ziehen“ (Reste übertragen keine Borreliose, nicht herumstochern).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer in einem **FSME-Risikogebiet** wohnt oder dort viel draußen ist, sollte sich **impfen lassen**. Das empfiehlt die Ständige Impfkommission. ⚠ Ob man im Risikogebiet lebt, zeigt die jährliche Karte des RKI. Am besten den Hausarzt fragen.
-   - Frage: Wem wird die FSME-Impfung besonders empfohlen?
-   - ✔ Menschen, die in FSME-Risikogebieten wohnen oder sich dort draußen aufhalten · ✘ nur Menschen über 90 Jahre · ✘ niemandem, es gibt keine Impfung
-2. FSME kann sehr selten auch über **rohe Milch** von **Ziegen und Schafen** übertragen werden, selten von Kühen. Wer Tiere hält oder ab Hof kauft: Milch **abkochen**. Von erhitzter Milch ist keine Ansteckung bekannt.
-   - Frage: Wie schützt du dich vor FSME aus roher Ziegenmilch?
-   - ✔ die Milch vor dem Trinken abkochen · ✘ die Milch kalt stellen · ✘ die Milch mit Zucker süßen
-3. Das **Absuchen am Abend** wird zur guten Gewohnheit, wenn man es Kindern früh beibringt. Wer viel draußen arbeitet, Holz macht oder im Garten ist, sucht sich jeden Abend ab und schaut auch beim Hund nach.
-   - Frage: Wie bringt man Kindern den Schutz vor Zecken am besten bei?
-   - ✔ jeden Abend nach dem Draußen-Spielen gemeinsam absuchen · ✘ ihnen verbieten, je in den Wald zu gehen · ✘ gar nicht, Kinder bekommen keine Zecken
+1. Bei **Wanderröte** stellt der Arzt die Borreliose **mit dem Auge** fest und gibt Antibiotika, meist etwa 2 Wochen. Ein **Bluttest** ist dann in etwa der **Hälfte** der Fälle noch negativ. Die **Zecke untersuchen** zu lassen, wird nicht empfohlen. Wochen später können brennende Nervenschmerzen oder eine **Gesichtslähmung** auftreten: sofort zum Arzt.
+   - Frage: Du hast eine Wanderröte, aber der Bluttest ist negativ. Was heißt das?
+   - ✔ Borreliose ist trotzdem möglich, der Test ist anfangs oft negativ. · ✘ Borreliose ist damit sicher ausgeschlossen. · ✘ Die Röte kommt sicher von einer Allergie gegen Zecken.
+2. **FSME** beginnt meist **7 bis 14 Tage** nach dem Stich wie eine Grippe. Nach einer **beschwerdefreien Pause** kann eine Hirn- oder Hirnhautentzündung folgen. Ein Mittel gegen das Virus gibt es **nicht**. Wer im Risikogebiet draußen ist, sollte sich **impfen lassen**. Die Impfung braucht drei Dosen und je nach Alter und Impfstoff alle **3 bis 5 Jahre** eine Auffrischung.
+   - Frage: Nach einem grippeartigen Infekt ging es dir ein paar Tage gut, jetzt kommen Fieber und starke Kopfschmerzen. Du hattest eine Zecke. Was ist richtig?
+   - ✔ sofort zum Arzt, das passt zum zweiphasigen Verlauf der FSME · ✘ abwarten, die Pause beweist, dass es harmlos ist · ✘ noch heute Reste der Zecke mit der Nadel suchen
+3. Das Robert Koch-Institut legt jedes Jahr **FSME-Risikogebiete** fest, 2026 sind es **185 Kreise**, vor allem im Süden. FSME kann selten auch durch **rohe Milch** von Ziegen, Schafen oder sehr selten Kühen übertragen werden: **abkochen**. ⚠ Die Karte vor Ausflügen neu ansehen.
+   - Frage: Wie kann man sich außer durch Zecken noch selten mit FSME anstecken?
+   - ✔ durch rohe Milch, vor allem von Ziegen und Schafen · ✘ durch die Berührung eines erkrankten Menschen · ✘ durch Wasser aus einem Waldbach
 
-Quellen: Robert Koch-Institut / STIKO, FSME-Impfempfehlung (über Ärzte Zeitung und Aponet); Bundesinstitut für Risikobewertung (BfR) „Fragen und Antworten zur Übertragung von FSME-Viren durch Rohmilch“; RKI-Ratgeber FSME (Rohmilch von Ziegen oder Schafen); Umweltbundesamt „Ohne Zecken durch den Sommer“.
+Quellen: RKI-Ratgeber Lyme-Borreliose (Serologie, Antibiotika, keine Zeckenuntersuchung, Neuroborreliose); RKI / STIKO, FSME-Impfempfehlung; RKI-Ratgeber FSME 2022 (Inkubation, zwei Phasen, keine ursächliche Therapie, Impfung, Rohmilch); RKI, Epidemiologisches Bulletin 9/2026 (185 Kreise).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

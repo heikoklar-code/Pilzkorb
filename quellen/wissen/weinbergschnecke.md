@@ -41,30 +41,30 @@ Quellen: Wikipedia „Weinbergschnecke“ (lichte Wälder, Gebüsche, kalkreiche
 Quellen: NABU „Naturverträgliche Schneckenbekämpfung“ (Weinbergschnecke harmlos, geschützt, frisst Eigelege von Nacktschnecken); Umweltbundesamt „Nacktschnecken“ (Weinbergschnecke als Nützling); NABU „Die Spanische Wegschnecke“; Wikipedia „Weinbergschnecke“ (welke Pflanzenteile, Geschlechtsreife nach 2 bis 3 Jahren, etwa jede zwanzigste Jungschnecke); Wikipedia „Hain-Bänderschnecke“ (Gehäusegröße und Bänder).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Weinbergschnecken sind **Zwitter**: Jede ist Männchen und Weibchen zugleich. Trotzdem braucht es **zwei** zur Paarung. Danach legt jede **40 bis 60 Eier** in eine Erdgrube.
-   - Frage: Wie viele Weinbergschnecken braucht es zur Paarung?
-   - ✔ zwei, obwohl jede Zwitter ist · ✘ eine, sie befruchtet sich selbst · ✘ zehn, die einen Kreis bilden
-2. In der Natur wird sie etwa **8 Jahre** alt, in Obhut noch viel älter. Weil sie **langsam wächst** und wenige Junge durchkommen, erholt sich ein Bestand nur **langsam**, wenn viele gesammelt werden.
-   - Frage: Warum schadet es, viele Weinbergschnecken zu sammeln?
-   - ✔ Sie wachsen langsam und nur wenige Junge werden erwachsen. · ✘ Sie wachsen nicht nach, weil sie keine Eier legen. · ✘ Es schadet nicht, sie vermehren sich in einer Woche neu.
-3. **Schneckenkorn** tötet nicht nur Nacktschnecken, sondern auch **Weinbergschnecken** und andere nützliche Schnecken. Wer es nutzt, dann höchstens als Ausnahme und mit dem milderen Wirkstoff **Eisen-III-Phosphat**.
-   - Frage: Warum ist Schneckenkorn im Garten ein Problem?
-   - ✔ Es tötet auch geschützte Weinbergschnecken. · ✘ Es lockt Weinbergschnecken an, ohne ihnen zu schaden. · ✘ Es wirkt nur gegen Ameisen.
+1. Weinbergschnecken sind **Zwitter**, brauchen aber **zwei** zur Paarung. Dabei stoßen sie einander einen etwa **11 mm** langen **Liebespfeil** aus Kalk in den Körper, der mit einem anregenden Schleim bedeckt ist. **Vier bis sechs Wochen** später legt die Schnecke 40 bis 60 Eier in eine Grube.
+   - Frage: Wozu dient der Liebespfeil der Weinbergschnecke?
+   - ✔ Er bringt einen Wirkstoff mit, der den Paarungserfolg erhöht. · ✘ Er ist eine Waffe, mit der sie Vögel abwehrt. · ✘ Er bohrt das Loch, in das sie ihre Eier legt.
+2. Sie atmet mit einer **Lunge** durch das **Atemloch** an der Seite, das sie öffnen und schließen kann. Gefressen wird mit einer **Raspelzunge** mit rund **40.000 Zähnchen**, die weiches und welkes Grün abschabt.
+   - Frage: Womit frisst die Weinbergschnecke?
+   - ✔ mit einer Raspelzunge voller winziger Zähne · ✘ mit zwei Zangen am Ende der Fühler · ✘ mit einem Saugrüssel wie ein Schmetterling
+3. Sie hat **vier Fühler**. Die zwei **langen oberen** tragen die **Augen** und riechen mit, die zwei kurzen unteren **tasten**. Zieht sie bei Berührung alles ein, ist das Schutz. Gib ihr Ruhe.
+   - Frage: Wo sitzen die Augen der Weinbergschnecke?
+   - ✔ an den Spitzen der beiden langen Fühler · ✘ an den Spitzen der beiden kurzen Fühler · ✘ vorn am Rand ihres Gehäuses
 
-Quellen: Wikipedia „Weinbergschnecke“ (Zwitter, keine Selbstbefruchtung, Liebespfeil, 40 bis 60 Eier, etwa acht Jahre in der Natur); Umweltbundesamt „Nacktschnecken“ (Schneckenkorn tötet auch Weinbergschnecken, nur im Ausnahmefall, Eisen-III-Phosphat als bessere Wahl).
+Quellen: Wikipedia „Weinbergschnecke“ (Liebespfeil, Eizahl, Atemloch, rund 40.000 Zähnchen); Bayerische Akademie für Naturschutz (ANL) „Tiere live: Schnecken“ (Atemloch, Raspelzunge, zwei Fühlerpaare, Augen, Riechsinn).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Gegen Nacktschnecken hilft ein Garten mit **Nützlingen**: **Kröten, Laufkäfer** und **Igel** fressen Schnecken oder ihre Eier. **Laubhaufen** und **Steinhaufen** geben ihnen ein Versteck. So bleiben auch die Weinbergschnecken verschont.
+1. Gegen Nacktschnecken helfen **Kröten, Laufkäfer und Igel**, die Schnecken oder ihre Eier fressen. **Laub- und Steinhaufen** geben ihnen Verstecke, und die Weinbergschnecke bleibt verschont.
    - Frage: Wie hältst du Nacktschnecken ohne Gift in Schach?
-   - ✔ mit Verstecken für Kröten, Laufkäfer und Igel · ✘ mit viel Schneckenkorn im ganzen Garten · ✘ mit Salz auf allen Beeten
-2. **Bierfallen** sind keine gute Idee: Sie locken Schnecken aus der ganzen Umgebung an, nur wenige ertrinken, dafür **ertrinken Nützlinge**. Besser: Schnecken am Abend **absammeln** (nur die Nacktschnecken) und die Beete morgens gießen statt abends.
-   - Frage: Warum rät das Umweltbundesamt von Bierfallen ab?
-   - ✔ Sie locken noch mehr Schnecken an, und Nützlinge ertrinken. · ✘ Bier ist zu teuer. · ✘ Schnecken werden davon nur stärker.
-3. Findest du eine Weinbergschnecke auf der **Straße** oder dem Weg, setze sie **vorsichtig in die Richtung**, in die sie kroch, ins **Gras** am Rand. Beim **Mähen** vorher auf große Schnecken achten.
+   - ✔ mit Verstecken für Kröten, Laufkäfer und Igel · ✘ mit viel Schneckenkorn im ganzen Garten · ✘ mit Salz rund um alle Beete
+2. **Schneckenkorn** tötet auch Weinbergschnecken. Wenn überhaupt, dann nur als Ausnahme mit **Eisen-III-Phosphat**. **Bierfallen** locken noch mehr Schnecken an und ertränken **Nützlinge**. Besser: abends Nacktschnecken absammeln und **morgens** gießen.
+   - Frage: Warum sind Bierfallen keine gute Idee?
+   - ✔ Sie locken Schnecken an, und Nützlinge ertrinken darin. · ✘ Sie fangen nur Weinbergschnecken und sonst nichts. · ✘ Sie machen die Erde für Pflanzen unbrauchbar.
+3. Eine Schnecke auf dem Weg setzt du **in ihrer Kriechrichtung** ins Gras. Vor dem **Mähen** nach ihr schauen. Jeder Verlust wiegt schwer: Von 100 Jungen werden nur **wenige** erwachsen, und das dauert **2 bis 3 Jahre**.
    - Frage: Eine Weinbergschnecke kriecht über den Weg. Was tust du?
-   - ✔ sie vorsichtig in ihrer Richtung ins Gras setzen · ✘ sie mit nach Hause nehmen · ✘ sie in den Bach werfen
+   - ✔ sie in ihrer Kriechrichtung ins Gras setzen · ✘ sie ein Stück zurück auf die andere Seite setzen · ✘ sie in einen Eimer setzen und im Wald aussetzen
 
-Quellen: Umweltbundesamt „Nacktschnecken“ (Kröten, Laufkäfer, Igel; Laubhaufen; Bierfallen: Nützlinge ertrinken, nur wenige Schnecken); NABU „Naturverträgliche Schneckenbekämpfung“ (absammeln, morgens gießen); Bayerische Akademie für Naturschutz (ANL) „Schnecken“.
+Quellen: Umweltbundesamt „Nacktschnecken“ (Nützlinge, Schneckenkorn, Bierfallen); NABU „Naturverträgliche Schneckenbekämpfung“ (absammeln, morgens gießen); Wikipedia „Weinbergschnecke“ (wenige Jungtiere werden erwachsen, 2 bis 3 Jahre).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Im Mittelalter galt die Schnecke **weder als Fleisch noch als Fisch** und war darum eine beliebte **Fastenspeise**. Viele **Klöster** legten **Schneckengärten** an. So kam die Art vielleicht in manche Gegend.
@@ -80,16 +80,16 @@ Quellen: Umweltbundesamt „Nacktschnecken“ (Kröten, Laufkäfer, Igel; Laubha
 Quellen: profil.at „Langsam, aber sicher: die Schnecke im Porträt“ und Austria-Forum „Schnecken“ (Fastenspeise, Schneckengärten der Klöster); Wikipedia „Weinbergschnecke“ (Zucht, Albschnecken); Bundesartenschutzverordnung § 2 Abs. 2 (Ausnahmen durch die zuständige Landesbehörde für Weinbergschnecken mit mindestens 30 mm Gehäusedurchmesser, nur im Rahmen der FFH-Richtlinie); NABU „Naturverträgliche Schneckenbekämpfung“ (Indische Laufenten als gute Schneckenvertilger, nur für große Gärten).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Weinbergschnecke steht im **Anhang V** der europäischen **FFH-Richtlinie**: Ihre Nutzung muss so geregelt sein, dass der Bestand **nicht leidet**. In Deutschland gilt sie heute als **ungefährdet**, gerade weil sie geschützt ist.
-   - Frage: Warum gibt es noch so viele Weinbergschnecken?
-   - ✔ weil sie geschützt ist und nicht mehr in Massen gesammelt wird · ✘ weil sie sich jede Woche vermehrt · ✘ weil niemand sie je gegessen hat
-2. Ein **naturnaher Garten** mit Hecken, Laub, Steinhaufen, ohne Gift und mit etwas **Kalk** im Boden hilft ihr. In leeren **Schneckenhäusern** nisten sogar manche **Wildbienen**: Leere Häuser darum liegen lassen.
-   - Frage: Was hilft Weinbergschnecken im Garten?
-   - ✔ Hecken, Laub, Steinhaufen und kein Gift · ✘ jeden Tag den Boden umgraben · ✘ viel Schneckenkorn
-3. Zeige Kindern den Unterschied zwischen der **Weinbergschnecke** und der **Nacktschnecke**. Wer ihn kennt, bekämpft nicht aus Versehen den Helfer, sondern nur den Salatfresser.
-   - Frage: Warum lernen Kinder den Unterschied zwischen Weinberg- und Nacktschnecke?
-   - ✔ damit sie den geschützten Helfer nicht aus Versehen töten · ✘ damit sie Weinbergschnecken verkaufen können · ✘ gar nicht, alle Schnecken sind gleich
+1. Fast alle Häuser sind **rechts** gewunden. Etwa **eine von 20.000** Weinbergschnecken ist **links** gewunden: der **„Schneckenkönig“**. Prüfen kannst du es so: Halte das Haus mit der Spitze nach oben, die Öffnung zu dir. Liegt sie **rechts**, ist es der Normalfall.
+   - Frage: Was ist ein „Schneckenkönig“?
+   - ✔ eine seltene Schnecke mit links gewundenem Haus · ✘ die größte und älteste Schnecke eines Gartens · ✘ eine Schnecke mit zwei Gehäusen übereinander
+2. Die Schnecke kann **leichte bis mittlere Schäden** an ihrem Haus selbst **flicken**. Dafür braucht sie **Kalk**. Eine Schnecke mit angeknackstem Haus ist also nicht verloren: ins schattige, feuchte Grün setzen und in Ruhe lassen.
+   - Frage: Du findest eine Weinbergschnecke mit leicht angeknackstem Haus. Was tust du?
+   - ✔ sie schattig und feucht ins Grün setzen, sie kann es flicken · ✘ das Haus abnehmen, damit ein neues nachwachsen kann · ✘ sie in die pralle Sonne legen, damit alles trocknet
+3. Rechtlich steht sie im **Anhang V** der europäischen FFH-Richtlinie und ist in Deutschland **besonders geschützt**. Nur die zuständige **Landesbehörde** kann das Sammeln ausnahmsweise erlauben, und nur für Häuser ab **30 mm**. In leeren Häusern nisten manche **Wildbienen**: liegen lassen.
+   - Frage: Wer darf das Sammeln von Weinbergschnecken ausnahmsweise erlauben?
+   - ✔ die zuständige Behörde des Bundeslandes · ✘ der Besitzer des jeweiligen Grundstücks · ✘ niemand, das Gesetz kennt keine Ausnahme
 
-Quellen: Wikipedia „Weinbergschnecke“ (FFH-Richtlinie); Rote-Liste-Zentrum „Helix pomatia“ (bundesweit ungefährdet); NABU „Naturverträgliche Schneckenbekämpfung“; Wikipedia „Schneckenhausbienen“ (Wildbienen nisten in leeren Schneckenhäusern).
+Quellen: Wikipedia „Weinbergschnecke“ (etwa 1 von 20.000 linksgewunden, Gehäusereparatur); ANL „Tiere live“ (Schneckenkönig); Bundesartenschutzverordnung § 2 Abs. 2 (Ausnahmen ab 30 mm); Rote-Liste-Zentrum „Helix pomatia“; Wikipedia „Schneckenhausbienen“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

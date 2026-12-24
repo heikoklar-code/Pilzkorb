@@ -41,30 +41,30 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Flugzeit ab Mär
 Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Verwechslung mit Großem Kohlweißling, der nicht im März fliegt und schwarze Flecken hat; Gelblinge deutlich kleiner; Tagpfauenauge und Kleiner Fuchs überwintern in Höhlen und Dachböden); Wikipedia „Zitronenfalter“ (Spannweite 50 bis 55 mm).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Gegen den Frost hat er einen eigenen **Frostschutz**: Er lagert **Glycerin** und andere Stoffe ein und gibt vor dem Winter viel **Wasser** ab. So gefriert sein Körper nicht.
+1. Aus den Eiern schlüpfen nach **ein bis zwei Wochen** die Raupen. Nach etwa **drei bis sieben Wochen** Fressen verpuppen sie sich am Strauch. Nach rund **zwei Wochen** Puppenruhe schlüpft der Falter, meist **Ende Juni bis Anfang August**.
+   - Frage: Wann schlüpft die neue Generation Zitronenfalter meist?
+   - ✔ Ende Juni bis Anfang August · ✘ im März aus der Winterpuppe · ✘ im November kurz vor dem Frost
+2. Gegen Frost lagert er **Glycerin** und besondere **Eiweiße** ein und gibt **Wasser** ab. So gefriert er nicht und übersteht etwa **minus 20 °C**.
    - Frage: Wie übersteht der Zitronenfalter Frost?
-   - ✔ mit körpereigenem Frostschutz und weniger Wasser im Körper · ✘ er gräbt sich einen Meter tief ein · ✘ er heizt sich mit Flügelschlagen die ganze Nacht
-2. Mit **10 bis 12 Monaten** lebt er länger als jeder andere **Schmetterling in Deutschland**. Das schafft er, weil er im Sommer und im Winter **ruht** und dabei kaum Kraft verbraucht.
-   - Frage: Warum lebt der Zitronenfalter fast ein Jahr?
-   - ✔ Er ruht im Sommer und im Winter und spart dabei Kraft. · ✘ Er frisst besonders viel Zucker. · ✘ Er häutet sich jedes Jahr neu.
-3. Im April legt das Weibchen die Eier einzeln an die **frischen Knospen** von **Faulbaum** oder **Kreuzdorn**. Ohne diese Sträucher gibt es **keine Raupen** und damit keine neuen Falter.
-   - Frage: Warum braucht der Zitronenfalter den Faulbaum?
-   - ✔ Nur dort und am Kreuzdorn können seine Raupen leben. · ✘ Er schläft nur in Faulbaum-Rinde. · ✘ Er trinkt den Saft der Beeren.
+   - ✔ mit eigenem Frostschutz und wenig Wasser im Körper · ✘ er gräbt sich tief in die Erde ein · ✘ er wärmt sich die ganze Nacht mit Flügelschlagen
+3. Mit **10 bis 12 Monaten** ist er der **langlebigste Tagfalter** Deutschlands. Er spart Kraft durch **Sommerruhe** und **Winterstarre**. Allein die Winterstarre dauert mehr als **zwei Drittel** seines Lebens.
+   - Frage: Warum wird der Zitronenfalter fast ein Jahr alt?
+   - ✔ Er ruht lange und verbraucht dabei kaum Kraft. · ✘ Er frisst den ganzen Winter über Baumsaft. · ✘ Er häutet sich im Frühling wieder jung.
 
-Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Glycerin, Wasser ausscheiden, 10 bis 11 Monate, langlebigster Falter Deutschlands, zwei Ruhephasen); Wikipedia „Zitronenfalter“ (bis 12 Monate; Glycerin, Sorbit und Eiweiße; Eiablage im April an Knospen von Faulbaum und Kreuzdorn).
+Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Zeiten, Glycerin, minus 20 °C, langlebigster Tagfalter); waldwissen.net „Der Zitronenfalter als Frühlingsbote“ (Frostschutz-Eiweiße); Bayerische LWF, LWF aktuell 146 (Winterstarre mehr als zwei Drittel des Lebens).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Die beste Hilfe ist ein **Faulbaum** im Garten oder in der Hecke. **Ein einzelner Strauch** genügt schon für die Eiablage. Der Kreuzdorn breitet sich stark über Wurzelausläufer aus und passt weniger gut in kleine Gärten.
+1. Am meisten hilft ein **Faulbaum** im Garten oder in der Hecke. Schon **ein Strauch** genügt für die Eiablage. Der **Kreuzdorn** bildet Ausläufer und passt schlechter in kleine Gärten.
    - Frage: Wie hilfst du dem Zitronenfalter im Garten am meisten?
    - ✔ einen Faulbaum pflanzen · ✘ einen Kirschlorbeer pflanzen · ✘ den Rasen öfter mähen
-2. ⚠ Aber Vorsicht: **Beeren, Blätter und frische Rinde** des Faulbaums sind **giftig**. Schon wenige Beeren können **Erbrechen und Durchfall** auslösen. Wo kleine Kinder spielen, Kinder aufklären. Bei Verdacht den **Giftnotruf** anrufen.
+2. ⚠ Beim Faulbaum sind **Beeren, Blätter und frische Rinde giftig**: Erbrechen und Durchfall drohen. Kinder aufklären, bei Verdacht den **Giftnotruf** anrufen.
    - Frage: Ein Kind hat Beeren vom Faulbaum gegessen. Was tust du?
-   - ✔ den Giftnotruf anrufen · ✘ abwarten, Beeren sind immer gesund · ✘ viel Milch trinken lassen und nichts weiter tun
-3. Im Frühling braucht er **früh blühende Pflanzen** als Futter, im Sommer gern **rote und violette Blüten** wie **Disteln** und **Blutweiderich**. Efeu, Brombeeren und Grasbüschel im Winter **stehen lassen**: Darin schläft er.
+   - ✔ den Giftnotruf anrufen · ✘ abwarten, Beeren sind immer gesund · ✘ zum Erbrechen Salzwasser geben
+3. Im Spätsommer braucht er Nektar für den Winter, etwa von **Disteln** und **Blutweiderich**. **Efeu, Brombeeren, Grasbüschel und Laub** bleiben im Winter stehen oder liegen: Darin überwintert er.
    - Frage: Warum lässt du im Winter Efeu und Brombeeren stehen?
-   - ✔ Darin überwintern Zitronenfalter. · ✘ Damit die Vögel keine Beeren bekommen. · ✘ Weil man im Winter nicht schneiden darf.
+   - ✔ Darin überwintern Zitronenfalter. · ✘ Damit die Raupen die Blätter fressen können. · ✘ Weil die Falter dort ihre Eier überwintern.
 
-Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (ein Faulbaumstrauch genügt; Kreuzdorn mit Ausläufern weniger geeignet; Disteln, Blutweiderich, Schmetterlingsflieder; Überwinterungsorte); apotheke adhoc „Giftpflanzen: Achtung giftig“ (Faulbaum: Beeren, Blätter, frische Rinde giftig); t-online „Faulbaum: Gift in allen Pflanzenteilen“ (Übelkeit, Erbrechen, Durchfall).
+Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der **Faulbaum**, die Futterpflanze der Raupen, heißt so, weil seine **frische Rinde faulig riecht**. Ein alter Name ist **Pulverholz**: Aus seiner Holzkohle machte man früher **Schwarzpulver**. Wer in alten Büchern über Hecken liest, erkennt den Strauch an diesen Namen. Wofür man seine Rinde früher als Arznei nutzte, erfährst du in der Heilkunde.
@@ -80,16 +80,16 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (ein Faulbaumstra
 Quellen: naturadb.de „Rhamnus frangula“ (Name vom fauligen Geruch der frischen Rinde); Universität Bayreuth, Zertifizierung Artenkenntnis „Frangula alnus“ (Name Pulverholz, Holzkohle für Schwarzpulver); bionity Lexikon „Faulbaum“ (Holzkohle für Schwarzpulver); Wikipedia „Zitronenfalter“ (an warmen Wintertagen kurz aktiv); NABU „Frühlingsbote mit eingebautem Frostschutz“ (Überwinterung fast ungeschützt draußen, Frostschutz).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Zitronenfalter ist bei uns noch **nicht gefährdet**. Viele andere Tagfalter sind es aber. Was ihm hilft (heimische Sträucher, Blüten, kein Gift, nicht zu ordentlich), hilft **vielen Faltern** zugleich.
-   - Frage: Was hilft dem Zitronenfalter und vielen anderen Faltern?
-   - ✔ heimische Sträucher, viele Blüten und kein Gift · ✘ Kiesgärten und kurzer Rasen · ✘ Insektenspray am Abend
-2. **Hecken mit Faulbaum** an Waldrändern und Feldern **erhalten**. Wer eine Hecke neu pflanzt, nimmt **heimische Sträucher** wie Faulbaum, Schlehe und Weißdorn statt fremder Ziersträucher.
-   - Frage: Welche Hecke ist für Schmetterlinge am besten?
-   - ✔ eine Hecke aus heimischen Sträuchern wie Faulbaum und Schlehe · ✘ eine Hecke aus Kirschlorbeer · ✘ eine Mauer aus Beton
-3. Zeige Kindern den Unterschied zwischen **Männchen und Weibchen**. Wer weiß, dass das blasse Tier auch ein Zitronenfalter ist, erkennt den Frühling genauer und verwechselt ihn nicht mit dem Kohlweißling.
-   - Frage: Warum ist es gut, Kindern das blasse Weibchen zu zeigen?
-   - ✔ Damit sie es nicht für einen Kohlweißling halten. · ✘ Damit sie es fangen und aufspießen. · ✘ Weil nur Weibchen giftig sind.
+1. Die **grüne Raupe** findest du am ehesten auf der **Oberseite** eines Faulbaumblattes, **längs auf der Mittelrippe**. Die Puppe sieht aus wie ein Blatt und hängt, von einem **Gespinstfaden** gehalten, am Zweig. Nur ansehen.
+   - Frage: Wo suchst du die Raupe des Zitronenfalters?
+   - ✔ längs auf der Mittelrippe oben auf einem Faulbaumblatt · ✘ in der Erde an den Wurzeln des Faulbaums · ✘ zusammengerollt in den reifen Beeren
+2. Der **Jahreslauf**: Schlupf im Frühsommer, ein bis zwei Wochen Flug, dann **Sommerstarre**. Im **September** tankt er an späten Blüten, dann folgt die Winterstarre. Erst **im nächsten Frühling** paart er sich, die Eier kommen **April bis Mai**.
+   - Frage: Wann paart sich ein im Juli geschlüpfter Zitronenfalter?
+   - ✔ erst im nächsten Frühling nach dem Überwintern · ✘ gleich nach dem Schlüpfen im Juli · ✘ während der Winterstarre im Efeu
+3. Seine Raupen leben nur an **Faulbaum und Kreuzdorn**. Wo Hecken und Waldränder **ausgeräumt** werden, verschwinden mit den Sträuchern auch die Raupen. Darum diese beiden beim Schneiden **erkennen und stehen lassen**.
+   - Frage: Wovon hängt es am stärksten ab, ob Zitronenfalter in einer Gegend leben können?
+   - ✔ ob dort Faulbaum oder Kreuzdorn wachsen · ✘ ob es dort viele Kohlfelder gibt · ✘ ob im Winter Vogelfutter aushängt
 
-Quellen: Wikipedia „Zitronenfalter“ (Bestand stabil, kein Kandidat der Roten Liste); Umweltministerium Rheinland-Pfalz „Garten- und Wildkräuter“ (in Rheinland-Pfalz nicht gefährdet); NABU „Ein Garten für Schmetterlinge“ (heimische Pflanzen, Nektarangebot, kein Gift); NABU „Frühlingsbote mit eingebautem Frostschutz“ (Verwechslung des Weibchens).
+Quellen: Bayerische LWF, LWF aktuell 146 „Zitronenfalter“ (Raupe an der Mittelrippe, Gürtelpuppe, Jahreslauf, Eiablage April bis Mai); waldwissen.net (Paarungsflüge, Raupenpflanzen); NABU (heimische Sträucher).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

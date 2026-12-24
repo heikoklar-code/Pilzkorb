@@ -41,30 +41,30 @@ Quellen: NABU „Wespen“ (Infoblatt, Kurzkopfwespen, Herbststerben, Jungkönig
 Quellen: NABU „Wespen und Hornissen“ (nur Deutsche und Gemeine Wespe gehen an Süßes und Fleisch); Umweltbundesamt „Wespen und Hornissen“ (nur zwei Arten lästig an der Kaffeetafel); LAVES Niedersachsen „Mit Hornissen leben“ (kein Interesse an Kuchen); NABU „Biene, Wespe oder Schwebfliege?“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wespen sind **nützliche Jäger**. Sie fangen **Fliegen, Mücken, Blattläuse und Raupen** als Futter für ihre Brut. Ein Garten mit Wespen hat weniger Schädlinge.
-   - Frage: Warum sind Wespen im Garten nützlich?
-   - ✔ Sie jagen Fliegen, Mücken, Blattläuse und Raupen. · ✘ Sie machen Honig für uns. · ✘ Sie fressen Unkraut.
-2. Wespen räumen auch auf: Sie verwerten **tote Insekten** und **Fallobst**. So helfen sie mit, dass Reste in der Natur schnell verschwinden.
-   - Frage: Welche Aufräumarbeit erledigen Wespen?
-   - ✔ Sie verwerten tote Insekten und Fallobst. · ✘ Sie fressen Plastikmüll. · ✘ Sie vergraben Laub.
-3. Das **Kohlendioxid in unserem Atem** ist für Wespen ein **Alarmzeichen**. Wer eine Wespe **anpustet**, macht sie unruhig und angriffslustig.
-   - Frage: Warum soll man eine Wespe nicht anpusten?
-   - ✔ Der Atem ist für sie ein Alarmzeichen. · ✘ Sie erkältet sich davon. · ✘ Dann fliegt sie sofort weg.
+1. Die **Larven** brauchen **Eiweiß**: Die Arbeiterinnen jagen dafür Fliegen, Raupen, Blattläuse und andere Insekten. Hungrige Larven **kratzen an den Zellwänden**. Die erwachsenen Wespen brauchen vor allem **Zucker** als Kraft für die Jagdflüge.
+   - Frage: Wofür fangen Wespen Fliegen und Raupen?
+   - ✔ als Eiweißfutter für ihre Larven · ✘ als Wintervorrat für die Arbeiterinnen · ✘ als Baustoff für die Nestwände
+2. Eine Königin beginnt im **April oder Mai allein**. Ab Juni wächst das Volk sprunghaft auf oft **2.000 bis 3.000 Arbeiterinnen**. Im Spätsommer ist kaum noch Brut zu versorgen. Dann suchen sie verstärkt **Süßes** und Wurst.
+   - Frage: Warum werden Wespen im Spätsommer so aufdringlich?
+   - ✔ Das Volk ist riesig und hat kaum noch Brut zu versorgen. · ✘ Sie legen Vorräte für den gemeinsamen Winter an. · ✘ Die neue Königin braucht Zucker für den Nestbau.
+3. Eine stechende Wespe kann einen **Alarmduft** abgeben, der andere herbeiruft, besonders **nahe am Nest**. Auch das **Kohlendioxid** im Atem ist im Nest ein Alarmzeichen. Darum nie schlagen und nie anpusten.
+   - Frage: Warum ist ein Kampf mit Wespen nahe am Nest besonders gefährlich?
+   - ✔ Ein Alarmduft ruft weitere Wespen herbei. · ✘ Die Wespen werden dort doppelt so groß. · ✘ Am Nest bleibt jeder Stachel in der Haut stecken.
 
-Quellen: NABU „Wespen und Hornissen“ (Jagd auf Fliegen, Mücken, Blattläuse, Raupen; tote Insekten und Fallobst); NABU „Tipps zum Umgang mit Wespen und Hornissen“ (nicht pusten, Kohlendioxid als Alarmsignal).
+Quellen: Spektrum „Hilfe, die Wespen kommen“ (Volk mit 2.000 bis 3.000 Arbeiterinnen, Eiweiß für Larven, Zucker für die Flüge); NABU „Tipps zum Umgang mit Wespen und Hornissen“ (Betteln der Larven, Alarmpheromon, Kohlendioxid, wenig Brut im Spätsommer).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Bei einer **Allergie** reagiert der ganze Körper: **Quaddeln** und Jucken am ganzen Körper, **Schwindel**, Übelkeit, **Atemnot**. Dann sofort **112**. Wer ein **Notfallset** vom Arzt hat, trägt es **immer bei sich** und nutzt es.
-   - Frage: Nach einem Wespenstich juckt der ganze Körper und das Atmen fällt schwer. Was tust du?
-   - ✔ sofort 112 anrufen und ein vorhandenes Notfallset nutzen · ✘ die Stichstelle mit Spucke einreiben · ✘ sich hinlegen und schlafen
-2. Draußen beim Essen: **Speisen abdecken**, Reste wegräumen und **in Gläser und Flaschen schauen**, bevor man trinkt. Vor allem Kinder trinken gern aus Dosen, in die eine Wespe gekrochen ist.
-   - Frage: Wie vermeidest du einen Wespenstich im Mund?
-   - ✔ vor dem Trinken ins Glas oder die Flasche schauen · ✘ schnell trinken, bevor die Wespe kommt · ✘ Getränke offen in die Sonne stellen
-3. **Ruhig bleiben** und nicht nach Wespen schlagen. Wer sie fernhalten will, stellt in einigen Metern Abstand einen Teller mit **überreifen Weintrauben** auf. Am Haus helfen **Fliegengitter**.
+1. **Allergie-Zeichen** sind Quaddeln am ganzen Körper, Schwindel, Übelkeit, Atemnot. Sofort **112** und „schwere allergische Reaktion“ sagen. Bei **Atemnot sitzen**, sonst **flach hinlegen**. Nicht herumlaufen.
+   - Frage: Jemand ist nach einem Stich schwindelig und hat Quaddeln, atmet aber gut. Wie soll er warten?
+   - ✔ flach liegen, ohne herumzulaufen · ✘ zügig umhergehen, um den Kreislauf zu stützen · ✘ aufrecht stehen und tief in eine Tüte atmen
+2. Ein **Adrenalin-Autoinjektor** wird fest gegen den **äußeren Oberschenkel** gedrückt, notfalls durch die Hose, und etwa **10 Sekunden** gehalten. Danach trotzdem ins **Krankenhaus**: Die Beschwerden können nach Stunden **wiederkommen**.
+   - Frage: Der Notfallstift hat gewirkt und es geht wieder gut. Und jetzt?
+   - ✔ trotzdem im Krankenhaus beobachten lassen · ✘ nach Hause gehen, die Gefahr ist vorbei · ✘ den Stift aufheben und später wieder benutzen
+3. **Speisen abdecken** und vor dem Trinken **ins Glas schauen**. Ein **Stich in Mund oder Rachen** ist ein Notfall. Ablenken kannst du Wespen mit **überreifen Trauben** einige Meter entfernt.
    - Frage: Was hält Wespen sanft vom Kaffeetisch fern?
-   - ✔ ein Teller mit überreifen Trauben einige Meter entfernt · ✘ nach ihnen schlagen · ✘ ein offenes Marmeladenglas direkt auf dem Tisch
+   - ✔ ein Teller mit überreifen Trauben einige Meter entfernt · ✘ ein offenes Marmeladenglas mitten auf dem Tisch · ✘ kräftiges Wedeln mit einer Zeitung
 
-Quellen: ADAC „Insektengift-Allergie“ (Anzeichen, Notfallset, 112); Apotheken Umschau „Allergischer Schock: Was tun?“; Umweltbundesamt „Wespen und Hornissen“ (Speisen abdecken, Reste wegräumen); NABU über Ökotest (Teller mit überreifen Weintrauben, keine Wespenfallen); NABU (Fliegengitter).
+Quellen: allergieinformationsdienst.de „Anaphylaxie: Behandlung“ (Lagerung, Autoinjektor am äußeren Oberschenkel, 10 Sekunden, Klinik); ADAC „Insektengift-Allergie“; Umweltbundesamt „Wespen und Hornissen“; NABU über Ökotest (Trauben).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Spruch lautet: **„Sieben Hornissenstiche töten ein Pferd, drei einen Menschen.“** Prüfen: Das ist ein **Irrtum**. Das Gift der Hornisse ist **nicht gefährlicher** als das von Biene oder Wespe, der Stich tut nur mehr weh. Gefährlich sind eine **Allergie** und Stiche in Mund oder Hals. Hornissen sind **besonders geschützt** und dürfen nicht getötet werden. Welche alten Hausmittel man nach einem Stich nutzte, erfährst du in der Heilkunde.
@@ -80,16 +80,16 @@ Quellen: ADAC „Insektengift-Allergie“ (Anzeichen, Notfallset, 112); Apotheke
 Quellen: NABU „Europäische Hornissen im menschlichen Siedlungsbereich“ (Stich für gesunde Menschen keine besondere Gefahr); Freistaat Sachsen, Broschüre „Die Hornisse“ (Horrorgeschichten widerlegt, führen zur Verfolgung der geschützten Art); Landratsamt Esslingen, Merkblatt „Die Hornisse“ (Gift nicht gefährlicher als Bienen- oder Wespengift); Bundesartenschutzverordnung, Anlage 1 (Hornisse besonders geschützt); NABU über Ökotest „Wespen vertreiben: Hausmittel, die wirklich helfen“ (keine tödlichen Wespenfallen, qualvoller Tod); Volksstimme „Wie Sie Wespen abhalten: Anpusten und Schlagen bringt nichts“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wespen sind nach dem **Bundesnaturschutzgesetz** geschützt. Man darf sie **nicht ohne vernünftigen Grund** töten oder ihr Nest zerstören. Liegt ein Nest gefährlich, etwa bei Allergikern oder Kindern, hilft die **Naturschutzbehörde** oder ein Fachmann. ⚠ Die Bußgelder sind je nach Bundesland verschieden.
-   - Frage: Darf man ein bewohntes Wespennest einfach zerstören?
-   - ✔ Nein, nur mit gutem Grund und fachkundiger Hilfe · ✘ Ja, jederzeit nach Lust und Laune · ✘ Ja, wenn man es nachts macht
-2. Ein **leeres Wespennest** darf man in der Regel ab **Oktober** entfernen. Dann ist das Volk gestorben, und das Nest wird nicht wieder bezogen.
-   - Frage: Ab wann darf man ein verlassenes Wespennest meist entfernen?
-   - ✔ ab Oktober, wenn das Volk gestorben ist · ✘ nur im Mai · ✘ nie, auch nicht leer
-3. Wer eine **Insektengift-Allergie** hat, kann sie beim Arzt behandeln lassen. Eine **Hyposensibilisierung** (der Körper wird langsam an das Gift gewöhnt) schützt bei Wespengift sehr gut. Sie dauert meist **mehrere Jahre**.
-   - Frage: Was kann Menschen mit Wespengift-Allergie dauerhaft helfen?
-   - ✔ eine Hyposensibilisierung beim Arzt · ✘ jeden Tag Honig essen · ✘ nur noch im Winter rausgehen
+1. Die zwei lästigen Arten unterscheidest du am **Gesichtsschild**: Die **Deutsche Wespe** hat dort meist **drei schwarze Punkte** (auch zwei oder einen), die **Gemeine Wespe** einen **breiten Strich**, der unten dicker wird. Ihre Nester sind **grau** bei der Deutschen und **bräunlich** bei der Gemeinen.
+   - Frage: Eine Wespe hat im Gesicht einen breiten schwarzen Strich, der unten dicker wird. Welche ist es?
+   - ✔ die Gemeine Wespe · ✘ die Deutsche Wespe · ✘ die Hornisse
+2. Wespen sind durch das **Bundesnaturschutzgesetz** geschützt. Stört ein Nest, ist die **Naturschutzbehörde** die erste Adresse: Manche Nester kann ein **Wespenberater umsiedeln**. Für **Hornissennester** braucht es immer eine Genehmigung. Ein leeres Nest darf meist ab **Oktober** weg.
+   - Frage: Ein Hornissennest stört am Haus. Was ist richtig?
+   - ✔ zuerst die Naturschutzbehörde fragen, ohne Genehmigung geht nichts · ✘ selbst ausräuchern, wenn es abends kühl ist · ✘ das Einflugloch mit Bauschaum verschließen
+3. Eine Schwellung von **mehr als 10 cm**, die über einen Tag anhält, ist eine **starke örtliche Reaktion**, noch kein Grund für eine Hyposensibilisierung. Wer dagegen mit dem **ganzen Körper** reagiert hatte, sollte sie beim Arzt machen. Sie dauert meist **3 bis 5 Jahre**.
+   - Frage: Für wen ist die Hyposensibilisierung gegen Wespengift vor allem gedacht?
+   - ✔ für Menschen, deren ganzer Körper auf einen Stich reagiert hat · ✘ für jeden, bei dem ein Stich einen Tag lang anschwillt · ✘ für Kinder, die noch nie gestochen wurden
 
-Quellen: Bundesnaturschutzgesetz § 39 (kein Töten ohne vernünftigen Grund); NABU über Stuttgarter Zeitung und ADAC „Wespennest entfernen“ (leere Nester ab Oktober, Bußgelder je nach Land); Ärzte Zeitung „Hohe Erfolgsquote bei Hyposensibilisierung“ (bei Wespengift Risiko einer Allgemeinreaktion auf 0 bis 5 Prozent gesenkt, mindestens drei Jahre).
+Quellen: Umweltbundesamt „Wespen und Hornissen“ (Gesichtszeichnung, Nestfarben, Behörde, Berater, Genehmigung); Bundesnaturschutzgesetz § 39; NABU „Wespen“ (leere Nester ab Oktober); AWMF-Leitlinie 061-020 „Bienen- und Wespengiftallergie“ 2024 (örtliche Reaktion über 10 cm, Dauer 3 bis 5 Jahre).
 
-(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -41,30 +41,30 @@ Quellen: Zobodat, Verhandlungen Westdeutscher Entomologentag 1989 (N. vespillo b
 Quellen: Wikipedia „Gemeiner Totengräber“ (rote Fühlerkeule; Schwarzhörniger Totengräber mit ganz schwarzer Keule); gartenjournal.net „Totengräber-Käfer“ (Schwarzer Totengräber ohne Binden; Schwarzhörniger Totengräber trägt Milben als Passagiere zum Aas); Springer, Studie zu Poecilochirus-Milben an Totengräbern; ⚠ Dass die Milben Fliegeneier fressen, steht in der Fachliteratur, hier nur über Übersichtsseiten geprüft.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ein **Totengräber-Paar** gräbt eine tote Maus oder einen kleinen Vogel gemeinsam **in die Erde ein** und formt daraus eine Kugel. Daneben legt das Weibchen seine Eier in kleine Seitengänge.
-   - Frage: Was machen Totengräber mit einer toten Maus?
-   - ✔ Sie graben sie gemeinsam in die Erde ein. · ✘ Sie tragen sie auf einen Baum. · ✘ Sie lassen sie einfach liegen.
-2. Die Käfer behandeln das Aas mit **Sekreten** aus dem Mund und dem Hinterleib und mit nützlichen **Darmbakterien**. So **verdirbt** es langsamer, und die Larven haben länger gutes Futter.
-   - Frage: Warum verdirbt das vergrabene Aas langsamer?
-   - ✔ Die Käfer behandeln es mit Sekreten und Darmbakterien. · ✘ Sie legen es in kaltes Wasser. · ✘ Sie bestreuen es mit Salz.
-3. Das Weibchen **füttert seine Larven** mit vorverdautem Futter, eine seltene **Brutpflege** bei Käfern. Zusammen mit Fliegen, Raben und Füchsen sind Totengräber die **Gesundheitspolizei der Natur**: Sie räumen tote Tiere weg und geben die Nährstoffe dem Boden zurück.
-   - Frage: Warum nennt man Aasfresser wie den Totengräber „Gesundheitspolizei“?
-   - ✔ weil sie tote Tiere wegräumen · ✘ weil sie kranke Tiere heilen · ✘ weil sie Menschen bewachen
+1. Kommen mehrere Totengräber zu einem toten Tier, **kämpfen** sie darum. Die Verlierer ziehen ab. Das Siegerpaar unterhöhlt den Körper, bis er **in die Erde sinkt**, befreit ihn von **Haaren oder Federn** und formt ihn zu einer **Kugel**.
+   - Frage: Was macht das Totengräber-Paar mit den Haaren oder Federn einer toten Maus?
+   - ✔ Es entfernt sie und formt aus dem Rest eine Kugel. · ✘ Es frisst nur die Haare und lässt alles andere liegen. · ✘ Es baut aus ihnen ein Nest oben auf der Erde.
+2. Die **Eier** liegen nicht am Aas, sondern daneben **in der Erde**. Die geschlüpften Larven müssen selbst zur Kugel kriechen. Je **größer** das tote Tier ist, desto **mehr Eier** legt das Weibchen ungefähr.
+   - Frage: Wo legt das Totengräber-Weibchen seine Eier ab?
+   - ✔ in die Erde neben der Aaskugel · ✘ mitten in die Aaskugel · ✘ auf Blätter über dem Boden
+3. Die Käfer bestreichen das Aas mit **Sekreten aus dem Hinterleib**, in denen ihre eigenen **Darmkeime** leben. Diese verdrängen **Fäulnisbakterien und Schimmel**. Larven auf unbehandeltem Aas bleiben **deutlich kleiner**, obwohl sie gleich viel fressen.
+   - Frage: Wozu dienen die Darmkeime, die der Käfer auf das Aas streicht?
+   - ✔ Sie verdrängen Fäulniskeime und lassen die Larven besser wachsen. · ✘ Sie lösen das Aas in wenigen Minuten vollständig auf. · ✘ Sie locken andere Totengräber zum gemeinsamen Fressen an.
 
-Quellen: Wikipedia „Totengräber (Käfer)“ (Paar vergräbt Kadaver, formt eine Kugel, Eier in Seitengängen, Weibchen füttert die Larven); Universität Mainz / Gießen, Pressemitteilungen zur Konservierung mit Mund- und Analsekreten; Max-Planck-Institut für chemische Ökologie „Symbiose der Totengräber“ (Impfung mit Darmmikroben); Spektrum „Der liebevolle Papa“ (Brutpflege); quellen/wissen/kolkrabe.md (Gesundheitspolizei).
+Quellen: Wikipedia „Totengräber (Käfer)“ (Kampf um Aas, Unterhöhlen, Aaskugel, Eiablage in Gängen); Fachaufsatz in PMC9012908 (Haare und Federn entfernt, Eier im Boden, Eizahl nach Aasgröße); Max-Planck-Gesellschaft „Symbiose der Totengräber“ (Darmmikroben, Hefen gegen Schimmel, kleinere Larven ohne Belag).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Liegt eine **tote Maus** oder ein kleiner Vogel im Garten, fasst du sie nur mit **Handschuhen oder einer Schaufel** an. Danach **Hände gründlich waschen**. Größere tote Wildtiere meldest du dem Jäger oder der Gemeinde.
-   - Frage: Womit fasst du eine tote Maus im Garten an?
-   - ✔ mit Handschuhen oder einer Schaufel · ✘ mit bloßen Händen · ✘ mit dem Mund, wie die Katze
-2. Den **Hund** hältst du von **Aas** fern. Er kann sich daran mit Krankheiten anstecken oder sie weitertragen. Bei einem **toten Wildschwein** gilt: nicht anfassen, Ort merken und dem **Veterinäramt** melden.
-   - Frage: Was tust du, wenn dein Hund an einem toten Tier schnüffelt?
-   - ✔ ihn zurückrufen und anleinen · ✘ ihn fressen lassen, das ist gesund · ✘ das Aas für ihn mitnehmen
-3. Wer **tote Kleintiere draußen** an einem ruhigen Ort im eigenen Garten liegen lässt, wo Kinder und Haustiere nicht hinkommen, gibt den Totengräbern Arbeit. ⚠ Das ist nur bei kleinen Tieren wie Mäusen sinnvoll und nie bei Tieren, die an einer Seuche gestorben sein könnten.
-   - Frage: Welche Tiere kann man im Garten den Totengräbern überlassen?
-   - ✔ eine einzelne tote Maus an einem ruhigen Ort · ✘ ein totes Wildschwein · ✘ mehrere tote Hasen auf einmal
-   
-Quellen: quellen/wissen/wildschwein.md (Hund fernhalten, Veterinäramt, Afrikanische Schweinepest); quellen/wissen/feldhase.md (mehrere tote Hasen melden); NABU „Meldeaktion Blaumeisensterben“ (tote Vögel mit Handschuhen oder umgestülpter Plastiktüte anfassen, Hände waschen); gartenjournal.net „Totengräber-Käfer“ (Kadaver bis Mausgröße werden vergraben). ⚠ Für das Liegenlassen kleiner Tiere im Garten gibt es keine amtliche Empfehlung; bitte gegenlesen.
+1. Ein totes Tier fasst du nur mit **Handschuhen oder Schaufel** an und wäschst danach die Hände. Ein totes **Wildschwein** nicht anfassen, Ort merken, **Veterinäramt** melden. Liegen **mehrere tote Tiere** beisammen oder neben einem Köder, kann **Seuche oder Gift** dahinterstecken: bei Köderverdacht die **Polizei** rufen.
+   - Frage: Du findest drei tote Vögel neben einem Fleischköder. Was tust du?
+   - ✔ nichts anfassen und die Polizei rufen · ✘ die Vögel mit Handschuhen in den Müll werfen · ✘ den Köder zur Sicherheit selbst vergraben
+2. Den **Hund** hältst du von **Aas** fern, denn er kann sich daran anstecken oder Krankheiten weitertragen. Totengräber und ihr Vergraben ersetzen nie das Wegräumen dort, wo **Kinder und Haustiere** hinkommen.
+   - Frage: Dein Hund schnüffelt an einem toten Tier. Was tust du?
+   - ✔ ihn zurückrufen und anleinen · ✘ ihn daran fressen lassen, das stärkt ihn · ✘ warten, bis die Käfer fertig sind
+3. Eine einzelne tote **Maus** an einem ruhigen Gartenplatz kannst du den Käfern lassen. Verschwindet sie, **grabe nicht nach**: Darunter versorgt vermutlich ein Paar gerade seine Brut. ⚠ Eine amtliche Empfehlung zum Liegenlassen gibt es nicht.
+   - Frage: Die tote Maus an einem ruhigen Gartenplatz ist plötzlich im Boden verschwunden. Was tust du?
+   - ✔ nicht nachgraben, darunter wächst vermutlich eine Käferbrut · ✘ sofort ausgraben und in die Biotonne werfen · ✘ den Boden festtreten, damit nichts herauskommt
+
+Quellen: quellen/wissen/wildschwein.md (Veterinäramt); quellen/wissen/maeusebussard.md und kolkrabe.md (tote Vögel neben Köder: Polizei); NABU „Meldeaktion Blaumeisensterben“ (Handschuhe); Wikipedia „Totengräber (Käfer)“ (Vergraben, Brut im Boden).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher hielt man Aasfresser oft für **eklig und schädlich**. Das ist ein **Irrtum**: Ohne Totengräber, Fliegen und Raben würden tote Tiere viel länger herumliegen. Sie gehören zum **Kreislauf der Natur**.
@@ -80,16 +80,16 @@ Quellen: quellen/wissen/wildschwein.md (Hund fernhalten, Veterinäramt, Afrikani
 Quellen: gartenjournal.net „Totengräber-Käfer“ (wertvolle Nützlinge); quellen/wissen/kolkrabe.md; Tierische Nebenprodukte-Beseitigungsgesetz (TierNebG) mit den Ausführungsgesetzen der Länder; Utopia „Haustier im Garten begraben: Ist das erlaubt?“ (eigenes Grundstück, Wasserschutzgebiet, meldepflichtige Krankheit, Bremen verboten, kein Plastik); Heidelberg24 „Haustier im Garten oder im Wald begraben?“ (Wald und Park verboten, Bußgelder).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Mehrere tote Tiere** an einer Stelle können auf eine **Seuche** oder auf **Gift** hinweisen. Dann nichts anfassen und dem **Veterinäramt** oder bei Verdacht auf einen Giftköder der **Polizei** Bescheid geben.
-   - Frage: Du findest drei tote Vögel neben einem Fleischköder. Was tust du?
-   - ✔ nichts anfassen und die Polizei rufen · ✘ die Vögel in den Müll werfen · ✘ den Köder mit nach Hause nehmen
-2. Totengräber brauchen **lockeren Boden**, in den sie graben können, und eine Landschaft mit **Feldrainen, Wiesen und Waldrändern**. Wo alles versiegelt oder gespritzt ist, fehlen sie.
-   - Frage: Was brauchen Totengräber zum Leben?
-   - ✔ lockeren Boden und naturnahe Wiesen und Ränder · ✘ Asphalt und Beton · ✘ möglichst viel Insektengift
-3. Zeig Kindern, was mit einer toten Maus geschieht, ohne sie anzufassen: Nach ein paar Tagen ist sie oft **verschwunden**, weil Totengräber sie vergraben haben. So versteht man den **Kreislauf von Leben und Tod** in der Natur.
-   - Frage: Warum verschwindet eine tote Maus oft nach wenigen Tagen?
-   - ✔ Totengräber haben sie vergraben. · ✘ Sie ist wieder aufgewacht. · ✘ Der Regen hat sie aufgelöst.
+1. Solange das Weibchen frisch geschlüpfte Larven füttert, gibt es einen **Duftstoff** ab (Methylgeranat). Er sagt dem Männchen: Ich bin **gerade unfruchtbar**. Das Männchen hört dann auf zu paaren, und beide kümmern sich um die Brut.
+   - Frage: Was bedeutet der Duftstoff, den das fütternde Weibchen abgibt?
+   - ✔ Ich bin gerade unfruchtbar, jetzt zählt die Brut. · ✘ Hier liegt ein neues totes Tier, kommt alle her. · ✘ Gefahr, grabt euch sofort tiefer in die Erde ein.
+2. Die Larven **betteln**: Sie richten sich auf und berühren die Mundwerkzeuge der Eltern, die ihnen vorverdautes Futter geben. Das dauert nur etwa **drei Tage**, dann fressen sie selbst. Sind es zu viele für das Aas, **fressen die Eltern** einen Teil, damit die übrigen groß genug werden.
+   - Frage: Was tun Totengräber-Eltern, wenn die Brut für das Aas zu groß ist?
+   - ✔ Sie fressen einen Teil der jungen Larven. · ✘ Sie tragen die Hälfte zu einem anderen Paar. · ✘ Sie lassen alle gleich lange hungern.
+3. Die **Milben** auf dem Käfer sind Helfer und Konkurrenten zugleich: Sind **Fliegen** am Aas, fressen die Milben deren **Eier** und nützen dem Käfer. Ohne Fliegen fressen viele Milben den Larven **Futter weg**.
+   - Frage: Wann nützen die Milben dem Totengräber?
+   - ✔ wenn Fliegen am Aas sind, deren Eier sie fressen · ✘ wenn keine Fliegen da sind und viel Futter übrig ist · ✘ nie, sie saugen den Käfer immer langsam aus
 
-Quellen: quellen/wissen/maeusebussard.md und kolkrabe.md (toter Vogel neben Köder: nichts anfassen, Polizei); quellen/wissen/feldhase.md (Veterinäramt); Zobodat, Verhandlungen Westdeutscher Entomologentag 1989 (Lebensraum offene Feld- und Wiesenflächen); Wikipedia „Totengräber (Käfer)“ (Kadaver werden vergraben).
+Quellen: Engel u. a. 2016, Nature Communications „A volatile anti-aphrodisiac …“ und PMC4804164 (Methylgeranat, Betteln, etwa 72 Stunden Fütterung); PMC9012908 (Eltern fressen überzählige Larven); PMC7431131 (Milben fressen Fliegeneier, ohne Fliegen Konkurrenz). Untersucht am nah verwandten Schwarzhörnigen Totengräber.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
