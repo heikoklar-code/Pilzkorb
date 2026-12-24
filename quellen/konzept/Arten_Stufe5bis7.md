@@ -32,7 +32,7 @@ Die Jahreszeiten und der Nutzen sind meine Einschätzung. Geprüft wird jede Ang
 
 | Art | Zu sehen | Wozu nützlich |
 |---|---|---|
-| Vogelbeere | Sommer, Herbst | überall, gekocht nutzbar |
+| Faulbaum | Sommer, Herbst | giftige Beeren, Futter für den Zitronenfalter |
 | Roter Holunder | Sommer | Verwechslung mit Schwarzem Holunder |
 | Zwergholunder | Herbst | giftiger Doppelgänger des Holunders |
 | Liguster | Herbst, Winter | giftige Beeren an Hecken |
