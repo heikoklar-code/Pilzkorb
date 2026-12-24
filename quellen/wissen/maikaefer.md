@@ -41,30 +41,30 @@ Quellen: waldwissen.net „Feldmaikäfer und Waldmaikäfer“ (Flugzeit ab Mitte
 Quellen: waldwissen.net „Feldmaikäfer und Waldmaikäfer“ (Junikäfer 14 bis 18 mm ohne weiße Zacken; Engerlinge von Maikäfer und Rosenkäfer, Rosenkäfer-Larven geschützt, im Kompost zurücklegen; Fortbewegungs-Regel falsch); t-online „Maikäferlarven bekämpfen: Verwechslung vermeiden“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Larve, der **Engerling**, lebt meist **3 bis 4 Jahre** im Boden, im Süden eher 3, im Norden eher 4. Darum gibt es in einer Gegend alle paar Jahre ein **„Maikäferjahr“** mit vielen Käfern.
-   - Frage: Warum gibt es nur alle paar Jahre sehr viele Maikäfer?
-   - ✔ Die Engerlinge brauchen 3 bis 4 Jahre im Boden. · ✘ Die Käfer schlafen drei Jahre in den Bäumen. · ✘ Sie wandern jedes Jahr in ein anderes Land.
-2. Der größte Schaden kommt **nicht** von den Käfern, sondern von den **Engerlingen**: Sie fressen **Wurzeln** von Gras, Jungbäumen und Gemüse. Kahl gefressene Bäume treiben dagegen im Juni meist wieder aus (**Johannistrieb**).
-   - Frage: Wer richtet beim Maikäfer den größten Schaden an?
-   - ✔ die Engerlinge, die Wurzeln fressen · ✘ die Käfer, die Bäume für immer töten · ✘ die Eier, die Blätter vergiften
-3. **Dachs, Wildschwein, Vögel** und **Fledermäuse** fressen Maikäfer und Engerlinge. Wühlt ein Wildschwein eine Wiese um, sucht es oft nach Engerlingen. Große Massenvermehrungen können die Feinde aber nicht aufhalten.
-   - Frage: Warum wühlen Wildschweine manchmal Wiesen um?
-   - ✔ Sie suchen Engerlinge und andere Tiere im Boden. · ✘ Sie bauen ein Nest für den Winter. · ✘ Sie suchen Wasser.
+1. Der Engerling durchläuft **drei Stadien** und häutet sich dazwischen. Ganz jung frisst er **Humus** und feine Wurzeln, später **immer dickere Wurzeln**. Am größten ist der Schaden meist im **Jahr nach dem Käferflug**.
+   - Frage: Wann richten die Engerlinge meist den größten Schaden an?
+   - ✔ im Jahr nach dem Käferflug · ✘ im Winter vor dem Käferflug, tief im Boden · ✘ schon am ersten Tag nach der Eiablage
+2. Die Verwandlung geschieht schon im **Spätsommer vor dem Flugjahr**: Der Engerling verpuppt sich in etwa **40 cm Tiefe**. Der fertige Käfer **wartet den ganzen Winter** im Boden und gräbt sich erst im Frühjahr heraus.
+   - Frage: Wo ist der Maikäfer im Winter vor seinem Flug?
+   - ✔ fertig als Käfer tief im Boden · ✘ als Ei an den Zweigen der Eiche · ✘ als Raupe unter der Baumrinde
+3. Ein Weibchen kann bis zu **dreimal Eier** ablegen, je etwa **10 bis 30**. Es sucht warme, leicht bewachsene Flächen: Auf **ganz kahlem Boden** oder in dichtem, hohem Bewuchs legt der Feldmaikäfer fast nie. Die Eier brauchen **Bodenfeuchte** und quellen darin auf.
+   - Frage: Wo legt ein Feldmaikäfer fast nie seine Eier ab?
+   - ✔ auf ganz kahlem Boden oder in dichtem, hohem Bewuchs · ✘ auf warmen, leicht bewachsenen Flächen · ✘ in Wiesenboden mit etwas Feuchte
 
-Quellen: Wikipedia „Feldmaikäfer“ (3 Jahre im Süden, 4 im Norden); NABU „Die Maikäfer sind wieder da“ (meist vier Jahre, Wurzelfraß gefährlicher als Blattfraß, Johannistrieb, Feinde Dachs, Wildschwein, Vögel, Fledermäuse); waldwissen.net (Engerlinge 3 bis 5 Jahre, Maikäferjahre).
+Quellen: AGES Österreich „Maikäfer (Engerlinge)“ (drei Larvenstadien, erst feine, dann stärkere Wurzeln, Schaden vor allem im Jahr nach dem Flug, Verpuppung im Spätsommer in rund 40 cm, Käfer überwintert); Stadt Münster, Gartentipp „Feldmaikäfer“ (Humus, bis zu 3 Gelege mit 10 bis 30 Eiern, Eiablageorte, Eier nehmen Wasser auf)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Maikäfer sind ein Teil der Natur und **Futter für viele Tiere**. In normaler Zahl sind sie **kein Grund zur Bekämpfung**. Nur bei Massenvermehrung entscheiden Forst und Landwirtschaft, ob etwas getan wird.
-   - Frage: Ein paar Maikäfer sitzen im Garten-Apfelbaum. Was tust du?
-   - ✔ sie lassen, sie sind Futter für Vögel und Fledermäuse · ✘ den Baum sofort mit Gift spritzen · ✘ den Baum fällen
-2. Hast du viele Engerlinge im **Rasen**, helfen **Nützlinge**: Bestimmte winzige Fadenwürmer (**Nematoden**) aus dem Gartenhandel werden mit Wasser ausgebracht. Sie wirken nur bei warmem Boden, etwa **ab 12 °C**. Vorher die Larve bestimmen: **Rosenkäfer-Larven** sind geschützt.
-   - Frage: Was musst du tun, bevor du Engerlinge im Garten bekämpfst?
-   - ✔ prüfen, ob es keine geschützten Rosenkäfer-Larven sind · ✘ den Rasen anzünden · ✘ gar nichts, alle Engerlinge sind gleich
-3. Engerlinge mögen **lockeren, feuchten Boden** und fressen gern die Wurzeln von **Löwenzahn**. Fallen sie beim **Umgraben** oder **Vertikutieren** auf, kann man sie aufsammeln und den Vögeln oder Hühnern geben.
-   - Frage: Was kannst du mit Engerlingen machen, die du beim Umgraben findest?
-   - ✔ aufsammeln und den Vögeln oder Hühnern geben · ✘ wieder tief eingraben, damit sie wachsen · ✘ in den Kompost legen, damit sie sich vermehren
+1. Weiß man, dass ein Flugjahr kommt, kann man empfindliche Beete **während der Flugzeit** mit einem **feinen Netz** abdecken. Dann können die Weibchen dort keine Eier ablegen.
+   - Frage: Wie schützt du im Flugjahr ein empfindliches Beet ohne Gift?
+   - ✔ mit einem feinen Netz während der Flugzeit · ✘ mit einer Lampe, die nachts brennt · ✘ mit Laub, das man im Januar aufstreut
+2. **Umgraben oder Fräsen** trifft Engerlinge nur, solange sie **oben** sind, also in der warmen Jahreszeit. Im Winter ziehen sie sich tief zurück, bis zu etwa **90 cm**.
+   - Frage: Wann hilft Bodenbearbeitung gegen Engerlinge?
+   - ✔ in der warmen Zeit, wenn sie weit oben fressen · ✘ mitten im Winter bei Frost · ✘ im Herbst, nachdem sie sich tief zurückgezogen haben
+3. Gegen Engerlinge gibt es einen **natürlichen Feind aus dem Boden**: den Pilz **Beauveria**, der sie befällt. Er wirkt vor allem in **feuchteren Gegenden**. Vor jeder Bekämpfung prüfen: Sind es geschützte **Rosenkäfer-Larven**, bleiben sie in Ruhe.
+   - Frage: Was ist Beauveria?
+   - ✔ ein Pilz, der Engerlinge befällt · ✘ ein Vogel, der nur Maikäfer frisst · ✘ ein Dünger, der Wurzeln bitter macht
 
-Quellen: Wikipedia „Feldmaikäfer“ (Engerlinge fressen am liebsten Löwenzahnwurzeln, lockerer feuchter Boden, Nematoden und Pilz Beauveria als biologische Mittel); t-online „Engerlinge bekämpfen“ und heidelberg24 „Engerlinge mit Nematoden bekämpfen“ (Bodentemperatur ab 12 °C, Juli bis September, geschützte Engerlinge nicht behandeln); waldwissen.net (Rosenkäfer-Larven geschützt); NABU „Die Maikäfer sind wieder da“.
+Quellen: AGES Österreich „Maikäfer (Engerlinge)“ (Netze, Bodenbearbeitung nur vor dem tiefen Überwintern, Pilz Beauveria brongniartii für feuchtere Gebiete); waldwissen.net „Feldmaikäfer und Waldmaikäfer“ (Winter bis 90 cm tief, Rosenkäfer-Larven)
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher wurden Maikäfer in Maikäferjahren **eingesammelt**, oft von Kindern, und es gab **Geld pro Kilo**: 1938 zahlte man in Schleswig-Holstein **5 Pfennig je Kilogramm**. Das Sammeln am Morgen, wenn die Käfer klamm in den Bäumen sitzen, war lange die **einzige Hilfe** ohne Gift.
@@ -77,19 +77,19 @@ Quellen: Wikipedia „Feldmaikäfer“ (Engerlinge fressen am liebsten Löwenzah
    - Frage: Was hat man aus der Maikäfer-Bekämpfung mit DDT gelernt?
    - ✔ Solches Gift trifft nicht nur Schädlinge, sondern alle Insekten. · ✘ DDT ist harmlos für die Natur. · ✘ Maikäfer kann man nur mit Gift loswerden.
 
-Quellen: Wikipedia „Feldmaikäfer“ (1938 Schleswig-Holstein 5 Pfennig je kg, 192.812 kg; DDT aus Flugzeugen; Rückgang ab den 1950ern, Erholung ab den 1980ern); NABU „Die Maikäfer sind wieder da“ (Einsammeln lange einzige Methode, Maikäfermehl, Maikäfersuppe, DDT in den 1950ern); Stuttgarter Zeitung „Maikäfer-Suppe isst zumindest hierzulande kaum noch jemand“ (bis in die 1970er fast ausgestorben).
+Quellen: Wikipedia „Feldmaikäfer“ (1938 Schleswig-Holstein 5 Pfennig je kg; DDT aus Flugzeugen; Rückgang ab den 1950ern, Erholung ab den 1980ern); NABU „Die Maikäfer sind wieder da“ (Einsammeln lange einzige Methode, Maikäfermehl, Maikäfersuppe, DDT)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Maikäfer ist **nicht geschützt**, aber er ist ein **wichtiges Futter** für Vögel, Fledermäuse und Igel. Wo eine Wiese **ohne Gift** bewirtschaftet wird, haben auch seine Feinde genug zu fressen.
-   - Frage: Warum ist es gut, wenn es Maikäfer gibt?
-   - ✔ Sie sind Futter für Vögel, Fledermäuse und Igel. · ✘ Sie fressen Zecken. · ✘ Sie machen Honig.
-2. Maikäfer finden Waldränder an den **Umrissen der Bäume** am Himmel, bis zu etwa **3 km** weit. **Gebäude** können sie verwirren. Helles **Außenlicht** in der Nacht lockt und erschöpft viele Insekten: Unnötige Lampen ausmachen hilft.
-   - Frage: Wie hilfst du Insekten wie dem Maikäfer in der Nacht?
-   - ✔ unnötiges Außenlicht ausschalten · ✘ alle Gartenlampen anlassen · ✘ helle Strahler auf die Bäume richten
-3. Der Feldmaikäfer braucht **beides**: **Wiesen** für die Engerlinge und **Bäume** für die Käfer. Eine **Streuobstwiese** mit alten Obstbäumen über einer Wiese ist so ein Ort, an dem auch Vögel, Fledermäuse und Igel leben. Solche Wiesen zu erhalten hilft vielen Arten auf einmal.
-   - Frage: Was braucht der Feldmaikäfer zum Leben?
-   - ✔ Wiesen für die Engerlinge und Bäume für die Käfer · ✘ nur einen dunklen Keller · ✘ nur einen Teich
+1. Forstleute machen im **Spätsommer vor einem Flugjahr Probegrabungen** und zählen die großen Engerlinge. Ab etwa **2 bis 3 pro Quadratmeter** wird es für den Wald kritisch, besonders für junge Bäume.
+   - Frage: Wie finden Forstleute heraus, ob ein starker Maikäferschaden droht?
+   - ✔ Sie graben vor dem Flugjahr Probelöcher und zählen Engerlinge. · ✘ Sie zählen im Winter die Vogelnester. · ✘ Sie messen, wie laut die Käfer im Juni summen.
+2. Frisch geschlüpfte Maikäfer fliegen in der Dämmerung auf den **höchsten dunklen Baum-Umriss** in der Umgebung zu. Darum sind frei stehende Bäume und **Waldränder** oft zuerst kahl gefressen.
+   - Frage: Wonach richten sich Maikäfer beim ersten Flug?
+   - ✔ nach dem höchsten dunklen Baum-Umriss · ✘ nach dem Geruch von Löwenzahnblüten · ✘ nach dem Klang von fließendem Wasser
+3. Wie viele Maikäfer es gibt, hängt auch vom **Wasser im Boden** ab: **Überschwemmungen** und hohes Grundwasser töten viele Engerlinge. **Sinkt das Grundwasser** oder wird der Wald lichter, nehmen sie zu.
+   - Frage: Was bremst Engerlinge auf natürliche Weise?
+   - ✔ Überschwemmungen und hohes Grundwasser · ✘ ein sinkender Grundwasserspiegel · ✘ lichte, sonnige Waldbestände
 
-Quellen: Stuttgarter Zeitung (Maikäfer als Art nicht geschützt); NABU „Die Maikäfer sind wieder da“ (Feinde); Wikipedia „Feldmaikäfer“ (Orientierung an Baumumrissen bis etwa 3 km, Fehlorientierung durch Gebäude); Umweltbundesamt „Mit Nützlingen gärtnern“ (Insekten umkreisen Lampen bis zur Erschöpfung); NABU „Nächtliches Kunstlicht verwirrt Vögel und Insekten“; Wikipedia „Feldmaikäfer“ (Eier im offenen Land, Käfer fressen an Bäumen, auch Obstbäumen).
+Quellen: LWF Bayern „Waldmaikäfer in Unterfranken“ (Probegrabungen im Spätsommer, mehr als 3 große Larven je m² kritisch); LWG Bayern, Waldschutz-Beitrag „Maikäfer“ (Neukulturen kritisch ab 2 je m²; Überflutung und Grundwasser, Auflichtung); Stadt Münster „Feldmaikäfer“ (Flug auf die höchste dunkle Baum-Silhouette)
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

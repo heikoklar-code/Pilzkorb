@@ -51,20 +51,20 @@ Quellen: NABU „Biene, Wespe oder Schwebfliege?“; Wikipedia „Mistbiene“ (
    - Frage: Warum sieht die Schwebfliege aus wie eine Wespe?
    - ✔ So halten Vögel sie für wehrhaft und lassen sie in Ruhe. · ✘ Damit sie mit Wespen zusammen wohnen kann. · ✘ Weil sie Wespen jagt.
 
-Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Larvenzeit 1 bis 2 Wochen, mehrere hundert Blattläuse; zweitwichtigste Bestäuber nach den Bienen; Erdbeeren, Raps; Mimikry zur Abschreckung); Julius Kühn-Institut, Nützlingsinfo „Episyrphus balteatus“ (400 bis 700 Blattläuse, über Suchergebnis); Wikipedia „Hainschwebfliege“ (Mimikry gegenüber Wespen).
+Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Larvenzeit, mehrere hundert Blattläuse, Bestäuber, Mimikry); Julius Kühn-Institut, Nützlingsinfo „Episyrphus balteatus“; Wikipedia „Hainschwebfliege“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Bei **Blattläusen** erst einmal **abwarten** und genau hinschauen: Oft sitzen schon **Schwebfliegen-Larven** dazwischen. Weibchen legen ihre Eier gezielt an Pflanzen mit vielen Läusen. Gift würde die Helfer mit töten.
-   - Frage: Deine Rosen haben Blattläuse. Was tust du zuerst?
-   - ✔ hinschauen, ob schon Schwebfliegen-Larven da sind, und nicht spritzen · ✘ sofort Insektengift spritzen · ✘ die Rosen abschneiden
+1. Bei Blattläusen zuerst **genau hinschauen**: Schwebfliegen kleben ihre **weißen, länglichen Eier**, nur etwa **1 mm** groß, gern dicht neben die Lauskolonie. Wer solche Eier sieht, wartet ab und **spritzt nicht**.
+   - Frage: Du siehst winzige, weiße, längliche Eier neben Blattläusen. Was tust du?
+   - ✔ abwarten und nicht spritzen, das sind oft Helfer · ✘ abkratzen, es sind Blattlaus-Eier · ✘ sofort Insektengift spritzen
 2. Säe **Doldenblüten** wie **Dill, Fenchel, Koriander** oder lass **Wilde Möhre** und **Schafgarbe** blühen. So finden die Fliegen Futter, und ihre Larven bleiben gleich in der Nähe deines Gemüses.
    - Frage: Wie lockst du Schwebfliegen in deinen Gemüsegarten?
    - ✔ mit blühendem Dill, Fenchel und anderen Doldenblüten · ✘ mit einer Schale Bier · ✘ mit einem gemähten Rasen ohne Blumen
-3. **Blüten vom Frühling bis zum Herbst**, zum Beispiel **Löwenzahn, Ringelblume** und blühende **Petersilie**, helfen Schwebfliegen. Die überwinternden Weibchen brauchen einen **Laubhaufen** oder eine Ritze. Auf **Gift** im Garten verzichten.
-   - Frage: Was hilft Schwebfliegen das ganze Jahr?
-   - ✔ Blüten vom Frühling bis Herbst und kein Gift · ✘ nur ein Blumentopf im Juli · ✘ jede Woche alles abmähen
+3. Schwebfliegen überwintern verschieden: die einen als **Weibchen** in **Mauerritzen, Hecken und Rinde**, andere als **Larve oder Puppe im Laub** am Boden. Wer im Herbst **nicht alles aufräumt**, hat im Frühjahr früher Helfer.
+   - Frage: Wo können Schwebfliegen als Larve oder Puppe den Winter verbringen?
+   - ✔ im Laub am Boden · ✘ nur in der Erde des Blumentopfs in der Küche · ✘ im Bienenstock
 
-Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Eiablage gezielt bei Blattlausbefall; Blüten über die ganze Saison; Begleitflora erhalten; Verzicht auf Pflanzenschutzmittel); Wikipedia „Hainschwebfliege“ (Doldenblüten); Umweltbundesamt „Blattläuse: Unbeliebte Gartenbesucher“; NABU „Die Hainschwebfliege“ (Ringelblume, Löwenzahn, Pfefferminze, blühende Petersilie; Laubhaufen als Winterquartier).
+Quellen: Sächsisches Landesamt „Nützlinge: Schwebfliegen“ (Eier 1 mm, weiß, nahe Blattlauskolonien; Überwinterung als Weibchen in Ritzen, Hecken, Rinde oder als Larve oder Puppe im Laub); LfL Merkblatt „Schwebfliegen“ (Blüten, Verzicht auf Pflanzenschutzmittel); Wikipedia „Hainschwebfliege“ (Doldenblüten)
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Regel: **„Was gelb-schwarz ist, sticht.“** Das ist **halb richtig**. Wespen und Bienen stechen, aber die vielen **Schwebfliegen** sind **harmlos**. Wer sie kennt, muss nicht nach jedem gelb-schwarzen Tier schlagen.
@@ -77,19 +77,19 @@ Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Eiablage gezi
    - Frage: Was lernt man aus dem alten Glauben, Bienen kämen aus toten Rindern?
    - ✔ Genau hinschauen: Es waren wohl Mistbienen, also Fliegen. · ✘ Dass Bienen wirklich aus Rindern kommen. · ✘ Dass Rinder Honig machen.
 
-Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Mimikry, harmlos); NABU „Biene, Wespe oder Schwebfliege?“; Sächsisches Landesamt (LfULG) „Wichtige Blattlausantagonisten“ und LfL (Blütenangebot fördert Schwebfliegen; kurze Rüssel, offene Blüten); Wikipedia „Hainschwebfliege“ (Doldenblüten); Wikipedia „Mistbiene“ (antiker Glaube an Bienen aus Ochsenkadavern, vermutlich Mistbienen).
+Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“; NABU „Biene, Wespe oder Schwebfliege?“; Sächsisches Landesamt „Wichtige Blattlausantagonisten“; Wikipedia „Hainschwebfliege“ und „Mistbiene“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Von den 467 Schwebfliegen-Arten in Deutschland werden **176 seltener**, nur 18 häufiger. Besonders gefährdet sind Arten, deren Larven in **Totholz** leben. **Alte, morsche Bäume** und **Totholz** stehen lassen hilft ihnen.
+1. Nicht jede Schwebfliegen-Larve frisst Läuse: Manche leben in **Blumenzwiebeln** (Narzissen-Schwebfliege), in **morschem Holz**, in Jauche oder sogar in **Ameisen- und Hummelnestern**. So verschieden wie die Larven sind, so verschiedene Lebensräume braucht die Familie.
+   - Frage: Wo lebt die Larve der Narzissen-Schwebfliege?
+   - ✔ in Blumenzwiebeln · ✘ nur in Blattlaus-Kolonien · ✘ im Gefieder von Vögeln
+2. Männchen und Weibchen erkennst du an den **Augen**: Beim **Männchen** stoßen die großen Augen oben an der Stirn **zusammen**, beim **Weibchen** bleibt ein **deutlicher Abstand**.
+   - Frage: Woran erkennst du ein Schwebfliegen-Männchen?
+   - ✔ Seine Augen stoßen oben auf der Stirn zusammen. · ✘ Es hat einen längeren Stachel. · ✘ Es hat vier statt zwei Flügel.
+3. Von den 467 Arten in Deutschland werden **176 seltener**, nur 18 häufiger. Besonders gefährdet sind Arten, deren Larven an **Totholz** leben. **Alte, morsche Bäume** stehen zu lassen hilft ihnen.
    - Frage: Wie hilfst du seltenen Schwebfliegen im Wald?
    - ✔ alte, morsche Bäume und Totholz stehen lassen · ✘ jeden toten Ast wegräumen · ✘ alle Doldenblüten abmähen
-2. Die Hainschwebfliege war **Insekt des Jahres 2004**. Erzähle Kindern, dass nicht jedes gelb-schwarze Tier gefährlich ist. Wer die Schwebfliege kennt, hat **weniger Angst** und schlägt nicht nach Nützlingen.
-   - Frage: Warum ist es gut, Kindern die Schwebfliege zu zeigen?
-   - ✔ Sie haben weniger Angst und lassen den Nützling leben. · ✘ Damit sie Schwebfliegen fangen und sammeln. · ✘ Gar nicht, alle gelb-schwarzen Tiere stechen.
-3. Wer **Gift** sparen will, setzt auf Helfer: Schwebfliegen, Marienkäfer und andere Nützlinge halten Blattläuse zusammen oft im Rahmen. Je **mehr Blüten** und **weniger Gift**, desto mehr Helfer kommen von selbst.
-   - Frage: Wie bekommst du viele Blattlausfresser in den Garten?
-   - ✔ mit vielen Blüten und ohne Gift · ✘ mit gekauften Asiatischen Marienkäfern · ✘ mit viel Spritzmittel
 
-Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (467 Arten, 176 mit langfristigem Rückgang, 18 nehmen zu, Totholz-Arten gefährdet; Verzicht auf Pflanzenschutzmittel); Wikipedia „Hainschwebfliege“ (Insekt des Jahres 2004); NABU „Tierische Helfer für gutes Gedeihen: Nützlinge im Garten“; Umweltbundesamt „Blattläuse: Unbeliebte Gartenbesucher“.
+Quellen: NABU „Aus dem Leben der Schwebfliegen“ (Larven in Zwiebeln, Holz, Jauche, Ameisen- und Hummelnestern; Augen bei Männchen und Weibchen); LfL Merkblatt „Schwebfliegen“ (467 Arten, 176 rückläufig, 18 zunehmend); ANL Bayern, Hoiss 2020 „Schwebfliegen“ (Totholz-Arten besonders gefährdet)
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

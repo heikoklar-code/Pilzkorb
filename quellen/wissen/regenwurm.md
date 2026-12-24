@@ -41,17 +41,17 @@ Quellen: NABU „Der Regenwurm“ (10 bis 15 °C, Frühling und Herbst, Rückzug
 Quellen: NABU „Der Regenwurm“ (Kompostwurm 4 bis 14 cm, rot mit gelblichen Ringen, fast nur im Kompost; Losung als besonders guter Dünger); quellen/wissen/blindschleiche.md; Bayerische Akademie für Naturschutz (ANL), Arbeitsblätter „Regenwürmer“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die senkrechten Gänge des Tauwurms lassen **Regenwasser schnell versickern** und speichern es im Boden. **Wurzeln** wachsen in den Gängen leichter in die Tiefe. Mehr Würmer bedeuten einen fruchtbareren Boden.
+1. Fachleute unterscheiden **drei Lebensweisen**: dunkle **Streubewohner** oben im Laub, blasse **Mineralbodenwürmer** mit waagrechten Gängen und **Tiefgräber** wie der Tauwurm. Sein dunkles Vorderende und seine fast **senkrechte Wohnröhre** verraten ihn.
+   - Frage: Welcher Wurm legt fast senkrechte Wohnröhren an?
+   - ✔ der Tauwurm, ein Tiefgräber · ✘ ein blasser Mineralbodenwurm · ✘ ein kleiner Streubewohner
+2. Die senkrechten Gänge des Tauwurms lassen **Regenwasser schnell versickern** und speichern es im Boden. **Wurzeln** wachsen in den Gängen leichter in die Tiefe. Mehr Würmer bedeuten einen fruchtbareren Boden.
    - Frage: Wie helfen die Gänge des Tauwurms dem Boden?
    - ✔ Regen versickert besser, und Wurzeln wachsen tiefer. · ✘ Der Boden trocknet schneller aus. · ✘ Gar nicht, die Gänge schaden den Wurzeln.
-2. Regenwürmer **fressen verrottende Blätter und Erde**, etwa die Hälfte ihres Körpergewichts am Tag. **Pilze und Bakterien** zersetzen die Blätter im Gang vor. So entsteht aus Laub neuer **Humus**.
-   - Frage: Was machen Regenwürmer aus herabgefallenem Laub?
-   - ✔ neuen, fruchtbaren Humus · ✘ Nester für ihre Jungen · ✘ gar nichts, sie fressen nur lebende Wurzeln
-3. Regenwürmer sind **Futter für viele Tiere**: Amsel, Igel, Dachs, Maulwurf und Kiebitz leben zu einem großen Teil von ihnen. Wo es keine Würmer gibt, fehlt diesen Tieren das Futter.
-   - Frage: Welches dieser Tiere lebt zu einem großen Teil von Regenwürmern?
-   - ✔ der Dachs · ✘ der Eichelhäher · ✘ die Honigbiene
+3. Jeder Regenwurm ist **Männchen und Weibchen zugleich**, braucht aber trotzdem einen Partner. Geschlechtsreife Würmer haben einen verdickten **Gürtel**. Daraus entsteht ein **zitronenförmiger Kokon**, etwa so groß wie ein Weizenkorn, in dem die Jungen heranwachsen.
+   - Frage: Woran erkennst du einen geschlechtsreifen Regenwurm?
+   - ✔ an der verdickten Stelle, dem Gürtel · ✘ an kleinen Augen am Kopf · ✘ an einer Zange am Hinterende
 
-Quellen: Kanton Solothurn, Amt für Umwelt „Regenwürmer“ (Gänge verbessern Versickerung und Wasserspeicher, Wurzeln in tiefere Schichten, mehr Würmer bedeuten bessere Bodenfruchtbarkeit); FiBL-Merkblatt „Regenwürmer“ (Vorverdauung durch Mikroorganismen); NABU „Der Regenwurm“ (halbes Körpergewicht pro Tag, Kiebitz als Fressfeind); NABU „Der Dachs: Schwarz maskierter Regenwurm-Jäger“; quellen/wissen/amsel.md.
+Quellen: LfL Bayern, Merkblatt „Regenwürmer in bayerischen Ackerböden“ (drei Lebensformen, Röhren des Tauwurms, Versickerung); NABU „Der Regenwurm“ (Zwitter, Gürtel, Kokon); Kanton Solothurn „Regenwürmer“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. **Laub und Pflanzenreste** im Herbst als **Mulch** auf den Beeten lassen. Sie sind Futter und Schutz für Regenwürmer und bewahren den Boden vor starkem Frost.
@@ -64,7 +64,7 @@ Quellen: Kanton Solothurn, Amt für Umwelt „Regenwürmer“ (Gänge verbessern
    - Frage: Wer hilft im Komposthaufen, aus Abfall gute Erde zu machen?
    - ✔ die Kompostwürmer · ✘ die Ohrwürmer · ✘ die Kreuzspinnen
 
-Quellen: NABU „Mulch, Gründüngung, Mischkulturen und Bodendecker“; SRF „Bodenpflege im Herbst: Füttere den Regenwurm“ (Laub als Mulch, Schutz vor Frost, Nahrung); Naturschutzbund Österreich „Da ist der Wurm drin“ (nicht unnötig umgraben, Laub liegen lassen); NABU „Der Regenwurm“ (Losung besserer Dünger als die gleiche Menge Kompost, Kompostwurm).
+Quellen: NABU „Mulch, Gründüngung, Mischkulturen und Bodendecker“; SRF „Bodenpflege im Herbst: Füttere den Regenwurm“; Naturschutzbund Österreich „Da ist der Wurm drin“; NABU „Der Regenwurm“ (Wurmhumus, Kompostwurm)
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Bauernkniff: die **Spatenprobe**. Man sticht einen Spaten Erde aus (etwa 25 × 25 cm) und zählt Würmer und Gänge. Viele Würmer, Gänge und Krümel zeigen einen **lebendigen, gesunden Boden**. So prüfen Fachleute den Boden noch heute.
@@ -77,19 +77,19 @@ Quellen: NABU „Mulch, Gründüngung, Mischkulturen und Bodendecker“; SRF „
    - Frage: Warum kommen Regenwürmer bei Regen an die Oberfläche?
    - ✔ Wahrscheinlich locken sie die Erschütterungen der Tropfen. · ✘ Sie ertrinken sonst sicher im Boden. · ✘ Sie wollen sich waschen.
 
-Quellen: Bayerisches Landesamt für Umwelt / ANL, Arbeitsblatt „Regenwurm“ (Spatenprobe 25 × 25 cm); FiBL / Bioaktuell 8/2017 „Regenwürmer zählen“; NABU „Der Regenwurm“ (nur das Vorderteil überlebt, selten wegen Infektionen; Erschütterungen der Regentropfen, nicht Ertrinken); Berliner Zeitung „Verbreitete Irrtümer: Regenwurm kommt von Regen und Wurm“ (Name von „reger Wurm“).
+Quellen: Bayerisches Landesamt für Umwelt / ANL, Arbeitsblatt „Regenwurm“ (Spatenprobe); FiBL / Bioaktuell 8/2017; NABU „Der Regenwurm“ (nur das Vorderteil überlebt; Erschütterungen der Tropfen); Berliner Zeitung „Regenwurm kommt von Regen und Wurm“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nach dem Umweltbundesamt gehen bei **37 Prozent der Regenwurmarten** in Deutschland die Bestände zurück. Als Hauptursache nennt die Rote Liste die **Landwirtschaft**, zum Beispiel intensive Bodenbearbeitung.
+1. So zählen Fachleute in Bayern: im **Frühling oder Herbst** bei **feuchtem Boden** mehrere Blöcke ausstechen, etwa **18 × 18 cm** und **30 cm** tief. Auf Äckern gelten, auf den Quadratmeter gerechnet, **unter 60** Würmer als wenig und **über 220** als sehr viel.
+   - Frage: Wann ist die beste Zeit, Regenwürmer zu zählen?
+   - ✔ im Frühling oder Herbst bei feuchtem Boden · ✘ im Hochsommer bei trockener Hitze · ✘ im Winter bei gefrorenem Boden
+2. Eingeschleppte **Plattwürmer** (etwa **Obama nungara**, ein flacher Wurm von etwa 4 bis 7 cm) **fressen Regenwürmer**. **Nie zerschneiden**, denn aus den Stücken können neue Tiere werden. Mit heißem Wasser oder Seifenlauge töten, Hände waschen und den Fund **melden**.
+   - Frage: Du findest einen flachen Plattwurm im Blumentopf. Was tust du auf keinen Fall?
+   - ✔ ihn zerschneiden · ✘ ihn mit heißem Wasser übergießen · ✘ den Fund bei der Naturschutzstelle melden
+3. Nach dem Umweltbundesamt gehen bei **37 Prozent** der Regenwurmarten in Deutschland die Bestände zurück, vor allem durch die **Landwirtschaft**. Zu Hause hilft: Boden **bedeckt** halten, wenig umgraben, auf **Gift** verzichten.
    - Frage: Was nennt die Rote Liste als Hauptursache für den Rückgang der Regenwürmer?
-   - ✔ die Landwirtschaft, etwa intensive Bodenbearbeitung · ✘ die vielen Amseln, die immer mehr Würmer fressen · ✘ die nassen Sommer, in denen die Würmer ertrinken
-2. **Pflanzenschutzmittel** können Bodenlebewesen wie Regenwürmern schaden. Die langen Folgen für Boden und Fruchtbarkeit sind laut Umweltbundesamt noch nicht genug erforscht. Im Garten geht es meist **ohne Gift**.
-   - Frage: Was hilft den Regenwürmern im eigenen Garten?
-   - ✔ auf Gift verzichten · ✘ jedes Jahr mehr Spritzmittel · ✘ den Boden mit Salz bestreuen
-3. **Nackter Boden** ist schlecht für Würmer. Wer im Herbst eine **Gründüngung** sät oder mulcht, hält den Boden bedeckt und füttert die Würmer. Zeig Kindern die Spatenprobe: Wer einmal Würmer gezählt hat, behandelt den Boden anders.
-   - Frage: Was ist besser für die Regenwürmer im Winter?
-   - ✔ bedeckter Boden mit Mulch oder Gründüngung · ✘ ganz nackter, glatt geharkter Boden · ✘ Boden mit Plastikfolie
-   
-Quellen: Umweltbundesamt „Regenwürmer“ (37 Prozent der Arten mit Rückgang, Landwirtschaft als Hauptursache laut Roter Liste); Umweltbundesamt „Bodenlebewesen werden durch Pflanzenschutzmittel …“ (Folgen noch nicht ausreichend erforscht); Senckenberg, Pressemitteilung „Rote Liste Regenwürmer“ (2016); NABU „Mulch, Gründüngung, Mischkulturen und Bodendecker“.
+   - ✔ die Landwirtschaft, etwa intensive Bodenbearbeitung · ✘ die Amseln, die immer mehr Würmer fressen · ✘ die nassen Sommer
 
-(Alle Stufen geprüft am 23.12.2026.)
+Quellen: LfL Bayern, Merkblatt „Regenwürmer in bayerischen Ackerböden“ (Spatenmethode, Zeitpunkt, Bewertung unter 60 und über 220 je m²); Kanton Aargau, Merkblatt „Plattwürmer“; Umweltbundesamt „Regenwürmer“ (37 Prozent, Ursache Landwirtschaft); Senckenberg „Rote Liste Regenwürmer“
+
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

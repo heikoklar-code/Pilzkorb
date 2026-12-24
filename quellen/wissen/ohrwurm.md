@@ -41,30 +41,30 @@ Quellen: Umweltbundesamt „Ohrwürmer (Ohrenkneifer)“ (nacht- und dämmerungs
 Quellen: Umweltbundesamt „Ohrwürmer (Ohrenkneifer)“ (Zangen der Männchen auffälliger; bei Blattlausmangel ausgefranste Löcher an Blättern, Blüten, Salat; können fliegen, tun es selten); Zobodat, Entomologisches Jahrbuch Krancher 1917 (Zangen der Weibchen gleichförmig, meist gerade); gartenjournal.net „Ohrenkneifer“ (Männchen breiter gebogen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ohrwürmer sind nächtliche **Blattlausjäger**. Ein erwachsener Ohrwurm frisst **bis zu 120 Blattläuse in einer Nacht**, eine Larve bis zu 50. Dazu fressen sie Milben und kleine Raupen.
-   - Frage: Wie viele Blattläuse frisst ein erwachsener Ohrwurm in einer Nacht?
-   - ✔ bis zu 120 · ✘ höchstens eine · ✘ gar keine, er frisst nur Obst
-2. Das Weibchen betreibt **Brutpflege**: Es bewacht die Eier im Boden, **dreht und putzt** sie, damit keine Pilze sie befallen, und sorgt anfangs für die Larven. Findest du im Frühling unter einem Stein ein Weibchen mit Eiern, legst du den Stein **vorsichtig zurück**.
-   - Frage: Du hebst im Frühling einen Stein und siehst ein Ohrwurm-Weibchen mit Eiern. Was tust du?
-   - ✔ den Stein vorsichtig zurücklegen · ✘ die Eier einsammeln · ✘ den Stein liegen lassen, wo er gerade ist
-3. Wo viele **Ohrwürmer, Marienkäfer und Schwebfliegen** leben, haben Blattläuse wenig Chancen. Diese Nützlinge arbeiten zusammen: Der Ohrwurm jagt nachts, die anderen am Tag.
-   - Frage: Wer jagt im Garten nachts Blattläuse?
-   - ✔ der Ohrwurm · ✘ der Marienkäfer · ✘ die Honigbiene
+1. Ein junger Ohrwurm macht **keine Puppe**. Er sieht von Anfang an ähnlich aus wie die Eltern, häutet sich **mehrmals** (vier Larvenstadien) und wird dabei immer größer.
+   - Frage: Wie wird aus einem jungen Ohrwurm ein erwachsener?
+   - ✔ Er häutet sich mehrmals, ohne sich zu verpuppen. · ✘ Er spinnt sich in einen Kokon ein. · ✘ Er lebt als Raupe und wird dann ein Falter.
+2. Das Weibchen betreibt echte **Brutpflege**: Es **dreht und putzt** die Eier gegen Schimmel, bewacht die Jungen und **füttert** sie, indem es Futter ins Nest trägt oder hochwürgt. Findest du unter einem Stein ein Weibchen mit Eiern, leg den Stein **vorsichtig zurück**.
+   - Frage: Was tut eine Ohrwurm-Mutter nach dem Schlüpfen der Jungen?
+   - ✔ Sie bewacht und füttert sie im Nest. · ✘ Sie fliegt fort und kommt nie wieder. · ✘ Sie vergräbt sie bis zum nächsten Jahr ohne Futter.
+3. Unter den **Männchen** gibt es **zwei Formen**: solche mit **kurzer, stark gebogener** Zange und solche mit fast **doppelt so langer**. Beide gehören zur selben Art.
+   - Frage: Ein Ohrwurm hat eine besonders lange Zange. Was ist er?
+   - ✔ ein Männchen der langzangigen Form, dieselbe Art · ✘ eine neue, gefährliche Art · ✘ ein sehr altes Weibchen
 
-Quellen: Stadt Münster, Gartentipp „Ohrwurm“ (Erwachsene bis 120 Läuse pro Nacht, Larven bis 50); Julius Kühn-Institut, FactSheet „Ohrwurm“ (bis 120 Läuse pro Nacht); LBV-Handreichung „Ohrwurmtopf“ (nachtaktiver Jäger von Blattläusen, Milben und Raupen); Naturschutzbund Österreich „Gemeiner Ohrwurm“ (Brutpflege, Eier drehen gegen Pilze); Umweltbundesamt „Ohrwürmer“ (Weibchen bewacht das Gelege); Julius Kühn-Institut, Flyer „Nützlinge im Garten“; quellen/wissen/marienkaefer.md und schwebfliege.md.
+Quellen: University of Florida (IFAS) „European earwig“ (vier Larvenstadien, Brutpflege mit Füttern, zwei Zangenformen der Männchen); Stadt Münster, Gartentipp „Ohrwurm“ (keine Puppe); Umweltbundesamt „Ohrwürmer“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **Ohrwurmtopf** ist leicht gebaut: einen **Tontopf** mit **Stroh, Holzwolle oder Heu** füllen und die Füllung mit einem Drahtgitter oder Netz festhalten. **Keinen Plastiktopf** nehmen, er wird zu heiß.
-   - Frage: Woraus baust du einen Ohrwurmtopf?
-   - ✔ aus einem Tontopf mit Stroh oder Holzwolle · ✘ aus einem Plastikbecher mit Wasser · ✘ aus einer Blechdose mit Zucker
-2. Den Topf zuerst **mit der Öffnung nach unten** auf den Boden oder ins Beet stellen, bis Ohrwürmer eingezogen sind. Dann an den Obstbaum hängen, so dass er **Stamm oder Ast berührt**. Sonst finden die Tiere den Weg nicht. Den Draht nicht in die Rinde schneiden lassen.
-   - Frage: Warum muss der Ohrwurmtopf am Baum einen Ast oder den Stamm berühren?
-   - ✔ damit die Ohrwürmer hinein und hinaus krabbeln können · ✘ damit er nicht im Wind klappert · ✘ damit der Baum nicht umfällt
-3. Am Tag schlafen die Ohrwürmer im Topf. So kannst du sie samt Topf **an eine andere Stelle** bringen, zum Beispiel zu einem Baum mit vielen Blattläusen. Hängen sie an Salat oder Blumen, bringst du sie so auch weg.
-   - Frage: Wie bringst du Ohrwürmer zu einem Baum mit vielen Blattläusen?
-   - ✔ den Topf am Tag samt Bewohnern umhängen · ✘ sie einzeln nachts mit der Taschenlampe jagen · ✘ gar nicht, sie bleiben für immer an einer Stelle
+1. Ein **Ohrwurmtopf** ist ein **Tontopf** mit Holzwolle, mit der Öffnung nach unten in den Baum gehängt. Er muss **Ast oder Stamm berühren**, sonst finden die Tiere nicht hinein. **Kein Plastik**, das wird zu heiß.
+   - Frage: Worauf kommt es beim Aufhängen eines Ohrwurmtopfs an?
+   - ✔ Er muss Ast oder Stamm berühren. · ✘ Er muss frei an einer langen Schnur baumeln. · ✘ Er muss mit der Öffnung nach oben hängen.
+2. Ohrwürmer fressen auch **Blutläuse**, die am Apfelbaum weiße Watte-Nester bilden. In einem Versuch halfen **30 Ohrwürmer pro Baum** besser als ein Spritzmittel.
+   - Frage: Gegen welchen Apfelschädling sind Ohrwürmer besonders gute Helfer?
+   - ✔ gegen die Blutlaus · ✘ gegen den Maulwurf · ✘ gegen die Wühlmaus
+3. Nicht überall fördern: An **weichen Früchten** wie Beeren und **Steinobst** (Kirsche, Pfirsich) kann der Ohrwurm fressen. Heile **Äpfel** bohrt er nicht an, er nutzt nur alte Verletzungen.
+   - Frage: Bei welchen Früchten lockst du Ohrwürmer besser nicht gezielt an?
+   - ✔ bei weichen Früchten wie Beeren und Steinobst · ✘ bei Äpfeln mit heiler Schale · ✘ bei Walnüssen
 
-Quellen: Umweltbundesamt „Ohrwürmer“ (Blumentopf mit Stroh, Holzwolle oder Heu, Öffnung nach unten, tagsüber im Topf und so umsiedeln); Arenenberg (Kanton Thurgau), Merkblatt „Nützlingsförderung“ (Plastiktöpfe zu warm); LBV-Handreichung „Ohrwurmtopf“ (zuerst auf den Boden, Kontakt zum Ast, Rinde nicht mit Draht verletzen); Utopia „Ohrwurmhaus bauen“ (direkter Kontakt zu Stamm oder Ast); t-online „Nützling im Garten“ (später umsetzen).
+Quellen: Umweltbundesamt „Ohrwürmer“ und LBV-Handreichung „Ohrwurmtopf“ (Tontopf, Kontakt zum Ast); Arenenberg, Merkblatt „Nützlingsförderung“ (Plastik zu warm); DLR Rheinland-Pfalz, Vortrag „Ohrwurm“ Mainz 2026 (Blutlaus, Versuch Scheer u. a. 2024, weiche Früchte, Äpfel nur bei Vorschäden)
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Glaube sagt: Ohrwürmer **kriechen Schlafenden ins Ohr** und verletzen das Trommelfell. Das ist eine **Legende**. Ohrwürmer sind für Menschen ungefährlich.
@@ -76,20 +76,20 @@ Quellen: Umweltbundesamt „Ohrwürmer“ (Blumentopf mit Stroh, Holzwolle oder 
 3. Der **umgedrehte Blumentopf mit Holzwolle** ist ein alter Gärtnerkniff. Er wirkt nur, wenn man ihn pflegt: Die Füllung alle **ein bis zwei Jahre erneuern**.
    - Frage: Wie oft erneuert man die Füllung im Ohrwurmtopf?
    - ✔ alle ein bis zwei Jahre · ✘ jeden Tag · ✘ nie, sie hält ewig
-   
-Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst sind sie meist anderen Schädlingen gefolgt); Arenenberg (Kanton Thurgau), Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen); Sächsisches Landesamt, Broschüre „Nützlinge“ (Blumentopf mit Holzwolle).
+
+Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Insektengift gegen Blattläuse** tötet auch Ohrwürmer und andere Nützlinge. Wer Nützlinge fördert, braucht oft **kein Gift**.
-   - Frage: Was passiert, wenn man Blattläuse mit Insektengift bekämpft?
-   - ✔ Auch Ohrwürmer und andere Nützlinge sterben. · ✘ Nur die Blattläuse sterben. · ✘ Die Ohrwürmer werden stärker.
-2. Ohrwürmer brauchen **Verstecke**: Laub, Steine, Rinde und Totholz im Garten. Ein zu **aufgeräumter Garten** bietet ihnen keinen Platz für den Tag.
-   - Frage: Was brauchen Ohrwürmer im Garten?
-   - ✔ Verstecke wie Laub, Steine und Rinde · ✘ einen ganz kahlen, aufgeräumten Boden · ✘ helle Lampen die ganze Nacht
-3. Einen **Ohrwurmtopf mit Kindern** zu bauen ist ein guter Anfang: Sie sehen, dass ein Tier mit Zange ein Freund des Gärtners ist. So wird aus Angst Wissen.
-   - Frage: Was lernen Kinder beim Bau eines Ohrwurmtopfs?
-   - ✔ dass der Ohrwurm ein nützlicher Helfer im Garten ist · ✘ dass alle Insekten gefährlich sind · ✘ dass man Ohrwürmer essen kann
+1. Ohrwürmer verraten sich gegenseitig ihre Verstecke: Ein **Duftstoff in ihrem Kot** lockt andere an, Männchen, Weibchen und Junge. Darum sitzen oft **viele zusammen** im selben Schlupfwinkel.
+   - Frage: Warum findet man oft viele Ohrwürmer im selben Versteck?
+   - ✔ Ein Duftstoff in ihrem Kot lockt andere an. · ✘ Sie sind alle am selben Zweig festgewachsen. · ✘ Eine Königin ruft sie mit Zirpen.
+2. Den Winter verbringen sie nur etwa **5 bis 15 cm tief** im Boden, dort liegen auch die Nester. Wer den Boden unter Obstbäumen dann **nicht umgräbt oder fräst**, schont den Nachwuchs. ⚠ Wie stark Bodenbearbeitung schadet, wird noch erforscht.
+   - Frage: Wie schonst du Ohrwurm-Nester unter dem Apfelbaum?
+   - ✔ den Boden dort im Winter und Frühjahr nicht umgraben · ✘ den Boden im Winter tief fräsen · ✘ im Frühjahr alle Erde abtragen
+3. Im **Weinberg** ist der Ohrwurm zweischneidig: Er jagt **Traubenwickler**, doch in Massen verschmutzt er dichte Trauben, und sein **Abwehrsaft** kann dem Wein einen **rauchigen Geschmack** geben. Winzer zählen ihn darum in Fallen aus **Bambusrohr**.
+   - Frage: Warum zählen manche Winzer Ohrwürmer in Fallen?
+   - ✔ In Massen können sie den Geschmack des Weins verderben. · ✘ Weil Ohrwürmer die Rebwurzeln fressen. · ✘ Weil Ohrwürmer unter Naturschutz stehen.
 
-Quellen: Julius Kühn-Institut, Flyer „Nützlinge im Garten“; Umweltbundesamt „Nützlinge: Marienkäfer, Ohrwurm und Co.“; Umweltbundesamt „Ohrwürmer“ (Verstecke unter Laub, Rinde, Steinen); LBV-Handreichung „Ohrwurmtopf“.
+Quellen: University of Florida (IFAS) „European earwig“ (Sammelduftstoff im Kot); Stadt Münster „Ohrwurm“ (Überwinterung 5 bis 15 cm tief); DLR Rheinland-Pfalz, Vortrag „Ohrwurm“ 2026 (Bodenbearbeitung offene Frage); Landwirtschaftskammer Burgenland „Gemeiner Ohrwurm“ (Traubenwickler, Verkotung, Fehlton, Bambusfallen)
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
