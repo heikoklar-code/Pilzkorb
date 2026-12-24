@@ -239,3 +239,6 @@ Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder 
 
 ## Serie 241 (24.12.2026)
 Drei Ersatzbilder Frühlingssalat mit zwei Beispielfotos des Nutzers als Vorlage, mittlere Qualität. Keine Artbilder. Rand wieder gezähnt, nicht eingebunden. Die Fotos liegen nicht im Lager.
+
+## Serie 216 (24.12.2026)
+Kochbuch C4: ein Ersatzbild `k2_gruetze_einruehren` (Stärke rot statt weiß). Keine Artbilder.
