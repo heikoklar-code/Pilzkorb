@@ -215,7 +215,7 @@ Kochbuch Gruppe C1 (Stufe 1): 37 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` 
 Drei Ersatzbilder Frühlingssalat (Buchenblätter hatten gezähnten Rand). Keine Artbilder. Bestellt, Rand noch fein gezähnt, noch nicht eingebunden.
 
 ## Serie 205 (24.12.2026)
-Kochbuch Gruppe C2 (Stufe 1): 24 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` für Bucheckern, Maronen, Hagebuttentee, Brennnesselsuppe, Pilz-Rührei, Stockbrot. Keine Artbilder. Noch nicht bestellt. Serie 206 bis 208 bleiben frei.
+Kochbuch Gruppe C2 (Stufe 1): 24 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` für Bucheckern, Maronen, Hagebuttentee, Brennnesselsuppe, Pilz-Rührei, Stockbrot. Keine Artbilder. Bestellt am 24.12. Serie 206 bis 208 bleiben frei.
 
 ## Serie 213 bis 215 (24.12.2026)
 Kochbuch Gruppe C4 (Stufe 2): 42 Bereitlege-, Schritt- und Falsch-Bilder `k2_*` für Holunderbeerensuppe, Rote Waldgrütze, Grießbrei, Walderdbeeren mit Waldmeister, Apfelmus, Bratapfel. Keine Artbilder. Prompts geschrieben, noch nicht bestellt. Serie 216 bleibt frei.
