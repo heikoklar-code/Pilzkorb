@@ -41,55 +41,55 @@ Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
 Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Champignons können **Schwermetalle** anreichern. Man sammelt sie nicht an Straßen, Bahnstrecken oder auf Feldern mit Klärschlamm.
-   - Frage: Wo sammelt man keine Champignons?
-   - ✔ an Straßen, Bahnstrecken und auf Klärschlammflächen · ✘ auf ungedüngten Weiden · ✘ im eigenen Garten ohne Spritzmittel
-2. Wild gewachsene Pilze enthalten oft mehr **Cadmium und Quecksilber** als andere Pflanzenkost. Zuchtchampignons sind davon nicht betroffen.
-   - Frage: Bei welchen Pilzen kommt mehr Cadmium und Quecksilber vor?
-   - ✔ bei wild gesammelten · ✘ bei Zuchtpilzen · ✘ bei keinem Pilz
-3. Wer regelmäßig Wildpilze isst, sollte **höchstens 200 bis 250 Gramm in der Woche** essen. Kinder entsprechend weniger.
-   - Frage: Wie viele Wildpilze pro Woche sind für Erwachsene bei regelmäßigem Essen die Grenze?
-   - ✔ höchstens 200 bis 250 Gramm · ✘ bis zu 3 Kilo · ✘ gar keine, niemals
+1. Der eigentliche Pilz ist ein **Geflecht im Boden**. Es wächst **kreisförmig nach außen**, darum stehen die Fruchtkörper oft als Hexenring da.
+   - Frage: Warum wachsen Champignons oft im Kreis?
+   - ✔ Das Geflecht im Boden breitet sich ringförmig aus. · ✘ Die Sporen fallen nur im Kreis zu Boden. · ✘ Die Wurzeln der Gräser wachsen ringförmig.
+2. Im Ring kann das **Gras welken**, weil das Geflecht dem Boden Wasser entzieht.
+   - Frage: Warum kann das Gras im Hexenring welken?
+   - ✔ Das Geflecht entzieht dem Boden Wasser. · ✘ Die Hüte nehmen dem Gras das Licht weg. · ✘ Der Pilz frisst die grünen Halme auf.
+3. Champignonarten, die beim Anfassen **gilben**, reichern eher **Schwermetalle** an als andere. Wild gesammelte Champignons können viel **Cadmium** enthalten.
+   - Frage: Welche Champignons reichern eher Schwermetalle an?
+   - ✔ die gilbenden Arten · ✘ die rötenden Arten · ✘ nur die Zuchtpilze
 
-Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026); Bundesinstitut für Risikobewertung (BfR), Verbrauchertipps zu unerwünschten Stoffen in Lebensmitteln
+Quellen: Utopia „Hexenringe“; pilze.ch „Agaricus“; 123pilzsuche.de „Dünnfleischiger Anisegerling“
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Am besten erntet man Champignons, solange die **Lamellen noch rosa** sind.
-   - Frage: Wann erntet man Champignons am besten?
-   - ✔ solange die Lamellen noch rosa sind · ✘ wenn die Lamellen ganz schwarz und weich sind · ✘ wenn der Hut zerfällt
-2. Sammle im **luftigen Korb** und verarbeite noch am selben Tag.
-   - Frage: Worin transportiert man gesammelte Champignons?
-   - ✔ in einem luftigen Korb · ✘ in einer verschlossenen Plastiktüte · ✘ in einem Eimer mit Wasser
-3. Wildpilze werden **gut durchgegart**. Roh gegessen machen viele Wildpilze Beschwerden.
-   - Frage: Wie isst man Wildpilze?
-   - ✔ gut durchgegart · ✘ roh im Salat · ✘ nur kurz angewärmt
+1. Champignons enthalten von Natur aus **Agaritin**. **Langes Kochen** baut viel davon ab: In einer Studie blieb nach 5 Minuten knapp die Hälfte, nach einer Stunde nur etwa ein Achtel.
+   - Frage: Wie wird man am meisten vom Agaritin los?
+   - ✔ durch langes Kochen · ✘ durch kurzes Abspülen · ✘ durch Salzen
+2. **Trocknen** baut nur wenig Agaritin ab, etwa ein Fünftel. Getrocknete Champignons sind also kein Ersatz fürs Garen.
+   - Frage: Wie viel Agaritin baut das Trocknen ab?
+   - ✔ nur etwa ein Fünftel · ✘ fast alles · ✘ mehr als das Kochen
+3. ⚠ Wie gefährlich Agaritin ist, war lange umstritten. **Neuere Untersuchungen** sehen ein Risiko als unwahrscheinlich. Gut durchgaren bleibt trotzdem richtig.
+   - Frage: Was sagt die neuere Forschung zum Agaritin?
+   - ✔ Ein Risiko ist unwahrscheinlich. · ✘ Es ist so giftig wie Knollenblätterpilz. · ✘ Es schützt vor jeder Krankheit.
 
-Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026); Deutsche Gesellschaft für Mykologie (DGfM)
+Quellen: Schulzová u. a. (2002), Food Additives and Contaminants, Agaritin bei Lagern und Zubereiten (untersucht an verwandten Zuchtarten); Wikipedia „Zucht-Champignon“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Ein Pilz, der gut riecht und nach Nuss schmeckt, ist essbar“ ist **falsch**. Der tödliche Knollenblätterpilz schmeckt mild.
-   - Frage: Sagt der milde Geschmack, dass ein Pilz essbar ist?
-   - ✔ Nein, auch tödliche Pilze schmecken mild. · ✘ Ja, immer. · ✘ Ja, wenn man ihn gleich isst.
-2. Ein „Champignon“ mit **reinweißen Lamellen** ist verdächtig. Schon junge Champignons haben rosa Lamellen.
-   - Frage: Was ist ein „Champignon“ mit reinweißen Lamellen?
-   - ✔ verdächtig, vielleicht ein Knollenblätterpilz · ✘ besonders jung und zart · ✘ ein Zuchtpilz
-3. Darum schaut man sich den **ganzen Pilz** an, auch das Stielende im Boden, und schneidet nicht nur den Hut ab.
-   - Frage: Was schaut man sich beim Bestimmen an?
-   - ✔ den ganzen Pilz bis zum Stielende · ✘ nur den Hut · ✘ nur den Geruch
+1. Der Champignon aus dem Laden ist **nicht** der gezähmte Wiesenchampignon. Er ist eine **eigene Art** (Agaricus bisporus). Den Wiesenchampignon kann man nicht züchten.
+   - Frage: Was ist der Zuchtchampignon?
+   - ✔ eine eigene Art · ✘ ein junger Wiesenchampignon · ✘ ein Wiesenchampignon aus dem Keller
+2. „Gelb heißt giftig“ stimmt **nur zum Teil**. **Anisegerlinge** gilben auch, riechen aber nach Anis. Der giftige **Karbolchampignon** wird unten **chromgelb** und riecht nach Karbol.
+   - Frage: Woran erkennt man unter den gilbenden den Karbolchampignon?
+   - ✔ Chromgelb an der Stielbasis und Karbolgeruch · ✘ Er riecht angenehm nach Anis. · ✘ Er wird an keiner Stelle gelb.
+3. Verwechslung ist auch bei **Anisegerlingen** tödlich möglich: Weiße Knollenblätterpilze sehen ihnen ähnlich. Ihre Lamellen bleiben **weiß**.
+   - Frage: Was verrät den Knollenblätterpilz neben ähnlichen Champignons?
+   - ✔ Seine Lamellen bleiben weiß. · ✘ Er riecht immer nach Anis. · ✘ Er wächst nur auf Holz.
 
-Quellen: BfR „Pilze: Verwechslungen können tödlich enden“; Verein der Pilzfreunde Stuttgart
+Quellen: pilze.ch „Agaricus“; Wikipedia „Zucht-Champignon“; 123pilzsuche.de „Dünnfleischiger Anisegerling“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wiesen ohne viel Dünger sind **wertvolle Pilzorte**. Wer düngt oder mäht, verändert, welche Pilze dort wachsen.
-   - Frage: Welche Wiesen sind für Pilze wertvoll?
-   - ✔ wenig gedüngte Wiesen · ✘ stark gedüngte Äcker · ✘ asphaltierte Plätze
-2. Man nimmt nur **kleine Mengen für den eigenen Bedarf** und lässt alte Exemplare stehen, damit sie sich vermehren.
-   - Frage: Wie viel nimmt man von der Wiese?
-   - ✔ kleine Mengen für den eigenen Bedarf · ✘ alles, was da ist · ✘ nur zum Verkaufen
-3. Vor dem ersten Essen lässt man die Pilze von einer **Pilzberatung** prüfen.
-   - Frage: Wer prüft deine Funde vor dem Essen?
-   - ✔ eine Pilzberatung · ✘ eine Handy-App allein · ✘ niemand
+1. Fachleute teilen Champignons nach der **Verfärbung** ein: **Rötende** und **gilbende** Arten. Der Wiesenchampignon verfärbt sich kaum, höchstens **schwach rötlich** in der Stielspitze.
+   - Frage: Wie verfärbt sich das Fleisch des Wiesenchampignons?
+   - ✔ kaum, höchstens schwach rötlich · ✘ sofort kräftig chromgelb · ✘ tiefblau wie manche Röhrlinge
+2. Zwei feine Merkmale: Sein **Sporenpulver ist purpurbraun**, und die **Stielbasis ist nie knollig**, sondern eher etwas schmaler.
+   - Frage: Welche zwei Merkmale passen zum Wiesenchampignon?
+   - ✔ purpurbraunes Sporenpulver, keine Knolle · ✘ weißes Sporenpulver, dicke Knolle · ✘ gelbes Sporenpulver, häutige Scheide
+3. Fachleute nutzen **Farbproben**. Bei der **Schäffer-Reaktion** (Anilin und Salpetersäure auf dem Hut) färben sich Anisegerlinge **orange bis rotorange**. Das hilft, ähnliche Champignons zu trennen.
+   - Frage: Was zeigt die Schäffer-Reaktion bei Anisegerlingen?
+   - ✔ eine orange bis rotorange Farbe · ✘ eine tiefblaue Farbe · ✘ gar keine Farbe
 
-Quellen: Krieglsteiner „Gefährdete Wiesenpilze“; Bundesnaturschutzgesetz § 39; DGfM (Pilzsachverständige)
+Quellen: pilzforum.eu „Agaricus campestris“; pilze.ch „Agaricus“; 123pilzsuche.de „Dünnfleischiger Anisegerling“
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

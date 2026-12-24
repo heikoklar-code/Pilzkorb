@@ -15,6 +15,8 @@ Hier liegt für jeden POI eine Datei mit allen 7 Wissensstufen, zum Beispiel `st
 
 **Leitfrage für jeden Fakt:** *Welche Relevanz und welchen Nutzen hat diese Information für den Spieler?* Ein Fakt soll helfen, etwas zu tun, Gefahr zu vermeiden, Fehler zu erkennen oder die Natur zu schützen. Was nur „nett zu wissen“ ist, fliegt raus oder wird höchstens Beigabe im Text.
 
+**Tiefe (24.12.2026):** Die Fakten werden mit jeder Stufe **hochwertiger**. Unten steht das Grundwissen, oben echtes Fachwissen, das auch Kenner noch etwas lehrt. Allgemeine Sätze, die bei jeder Art passen (Pilzberatung fragen, nur kleine Mengen, Korb), gehören nicht in die Stufen 5 bis 7.
+
 **Prüfen:** Jeder Fakt wird vor dem Einbau im Internet nachgeprüft (Behörden, Fachverbände, Gesetze). Unter jeder geprüften Stufe steht „Geprüft am …“. Der Pilot wurde am 22.12.2026 geprüft.
 
 **Was in Stufe 6 (Überliefertes) gehört:** Nur Wissen, das heute noch jemandem nützt. Prüffrage: *Wem nutzt es, das zu wissen?* Gut sind:
