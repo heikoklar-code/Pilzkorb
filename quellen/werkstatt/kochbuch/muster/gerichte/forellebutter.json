@@ -1,0 +1,158 @@
+{
+ "name": "Forelle mit Bärlauchbutter",
+ "dauer": "Etwa 40 Minuten · für eine Person",
+ "oma": "Zupf an der Rückenflosse. Geht sie leicht heraus, ist der Fisch gar.",
+ "lob": "So eine Forelle bekommst du in keinem Wirtshaus.",
+ "bereit": {
+  "zutaten": "1 Forelle, Bärlauch, Butter, Mehl, Zitrone, Salz",
+  "geraete": "Messer, Brett, Schüssel, Gabel, Tuch, Teller, Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "forelle_baerlauchbutter",
+  "innen": "k5_forelleblau_innen",
+  "bereit": "k3_forellebutter_bereit",
+  "kneten": "k3_forellebutter_kneten",
+  "tupfen": "k3_forellebutter_tupfen",
+  "mehl": "k3_forellebutter_mehl",
+  "braten": "k3_forellebutter_braten",
+  "flosse": "k3_forellebutter_flosse",
+  "drauf": "k3_forellebutter_drauf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Bärlauch kommt in die Butter"
+   ],
+   "t": "Bärlauch waschen, hacken, mit weicher Butter verkneten und kalt stellen.",
+   "m": "Die Butter ist gleichmäßig grün.",
+   "w": "Mach sie zuerst, dann ist sie fest, wenn der Fisch fertig ist.",
+   "a": "Jedes Blatt einzeln ansehen: Maiglöckchen und Herbstzeitlose sind sehr giftig."
+  },
+  {
+   "b": [
+    "innen",
+    "tupfen"
+   ],
+   "was": [
+    "Forelle innen waschen",
+    "Forelle wird trocken getupft"
+   ],
+   "t": "Die ausgenommene Forelle waschen und trocken tupfen.",
+   "m": "Innen ist alles sauber, die Haut ist nicht mehr nass.",
+   "w": "Trocken spritzt es weniger.",
+   "a": "Messer, Brett und Hände danach heiß abwaschen."
+  },
+  {
+   "b": [
+    "mehl"
+   ],
+   "was": [
+    "Forelle wird leicht bemehlt"
+   ],
+   "t": "Salzen und leicht in Mehl wenden.",
+   "m": "Nur ein feiner Hauch Mehl.",
+   "w": "Überschüssiges Mehl abklopfen."
+  },
+  {
+   "b": [
+    "braten",
+    "flosse"
+   ],
+   "was": [
+    "Forelle brät in der Pfanne",
+    "an der Rückenflosse zupfen"
+   ],
+   "t": "Auf beiden Seiten braten, bis sich die Rückenflosse leicht zupfen lässt.",
+   "m": "Die Flosse kommt ohne Kraft heraus, das Fleisch ist weiß.",
+   "w": "Mittlere Hitze, dann wird sie außen nicht zu dunkel.",
+   "a": "Ganz durchbraten. Geht die Flosse noch schwer, braucht sie noch."
+  },
+  {
+   "b": [
+    "drauf"
+   ],
+   "was": [
+    "Butter schmilzt auf dem Fisch"
+   ],
+   "t": "Die Bärlauchbutter obenauf schmelzen lassen und mit Zitrone essen.",
+   "m": "Die Butter läuft langsam über die Haut.",
+   "w": "Nicht in die Pfanne damit, sonst verliert der Bärlauch seinen Geschmack."
+  }
+ ],
+ "zutaten": [
+  "1 Forelle",
+  "Bärlauch",
+  "Butter",
+  "Mehl",
+  "Zitrone",
+  "Salz"
+ ],
+ "falsch": [
+  "Honig",
+  "Grieß",
+  "Essiggurken"
+ ],
+ "fragen": [
+  {
+   "f": "Was machst du zuerst?",
+   "o": [
+    {
+     "t": "den Fisch auf den Tisch stellen",
+     "n": "Er ist ja noch roh."
+    },
+    {
+     "t": "die Bärlauchbutter",
+     "r": 1,
+     "b": "kneten"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass die Forelle gar ist?",
+   "o": [
+    {
+     "t": "Die Rückenflosse lässt sich leicht zupfen",
+     "r": 1,
+     "b": "flosse"
+    },
+    {
+     "t": "Die Haut ist braun",
+     "n": "Außen braun sagt nichts über innen."
+    }
+   ]
+  },
+  {
+   "f": "Wohin kommt die Bärlauchbutter?",
+   "o": [
+    {
+     "t": "von Anfang an in die Pfanne",
+     "n": "Sie wird braun und verliert den Geschmack."
+    },
+    {
+     "t": "auf den fertigen heißen Fisch",
+     "r": 1,
+     "b": "drauf"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welches Zeichen sagt: Der Fisch ist gar?",
+  "o": [
+   {
+    "t": "Die Rückenflosse geht leicht heraus"
+   },
+   {
+    "t": "Er riecht nach Butter",
+    "n": "Das tut er von Anfang an."
+   },
+   {
+    "t": "Er liegt fünf Minuten in der Pfanne",
+    "n": "Jeder Fisch ist anders dick."
+   }
+  ]
+ }
+}

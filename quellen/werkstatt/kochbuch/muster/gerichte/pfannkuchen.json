@@ -1,0 +1,140 @@
+{
+ "name": "Heidelbeer-Pfannkuchen",
+ "dauer": "Etwa 40 Minuten · für zwei",
+ "oma": "Der erste wird nie was. Den darf der Koch essen.",
+ "lob": "Blaue Zunge, volle Bäuche. So muss das sein.",
+ "bereit": {
+  "zutaten": "Mehl, Eier, Milch, eine Prise Salz, Butter, Heidelbeeren",
+  "geraete": "Sieb, Schüssel, Schneebesen, Pfanne, Kelle, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "heidelbeer_pfannkuchen",
+  "bereit": "k3_pfannkuchen_bereit",
+  "teig": "k3_pfannkuchen_teig",
+  "butter": "k3_pfannkuchen_butter",
+  "beeren": "k3_pfannkuchen_beeren",
+  "wenden": "k3_pfannkuchen_wenden",
+  "riss": "k3_pfannkuchen_riss"
+ },
+ "schritte": [
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "Teig wird glatt gerührt"
+   ],
+   "t": "Mehl, Milch, Eier und Salz glatt rühren. Den Teig eine Viertelstunde ruhen lassen. Die Beeren waschen und abtropfen lassen.",
+   "m": "Keine Klümpchen mehr.",
+   "w": "Beim Ruhen quillt das Mehl, dann reißt er nicht."
+  },
+  {
+   "b": [
+    "butter"
+   ],
+   "was": [
+    "Butter zerläuft in der Pfanne"
+   ],
+   "t": "Butter in der Pfanne zerlassen.",
+   "m": "Sie schäumt, ist aber nicht braun.",
+   "w": "Mittlere Hitze, Butter verbrennt rasch."
+  },
+  {
+   "b": [
+    "beeren"
+   ],
+   "was": [
+    "Beeren kommen auf den Teig"
+   ],
+   "t": "Teig hineingeben und die Beeren darauf streuen.",
+   "m": "Der Boden der Pfanne ist dünn bedeckt.",
+   "w": "Nicht zu viele, sonst hält er nicht zusammen.",
+   "a": "Waldbeeren waschen. Sicher gegen den Fuchsbandwurm ist erst das Erhitzen."
+  },
+  {
+   "b": [
+    "wenden"
+   ],
+   "was": [
+    "der Pfannkuchen wird gewendet"
+   ],
+   "t": "Wenden, wenn die Unterseite goldig ist, und fertig backen.",
+   "m": "Die Oberfläche ist nicht mehr flüssig.",
+   "w": "Erst wenn er sich von selbst bewegt.",
+   "a": "Ganz durchbacken, wegen der rohen Eier."
+  }
+ ],
+ "zutaten": [
+  "Mehl",
+  "Eier",
+  "Milch",
+  "eine Prise Salz",
+  "Butter",
+  "Heidelbeeren"
+ ],
+ "falsch": [
+  "Essig",
+  "Senf",
+  "Zwiebel"
+ ],
+ "fragen": [
+  {
+   "f": "Was tust du mit dem Teig vor dem Backen?",
+   "o": [
+    {
+     "t": "sofort in die Pfanne",
+     "n": "Er reißt leichter."
+    },
+    {
+     "t": "kurz ruhen lassen",
+     "r": 1,
+     "b": "teig"
+    }
+   ]
+  },
+  {
+   "f": "Wann wendest du?",
+   "o": [
+    {
+     "t": "wenn die Unterseite goldig ist",
+     "r": 1,
+     "b": "wenden"
+    },
+    {
+     "t": "solange er oben noch ganz flüssig ist",
+     "n": "Dann zerreißt er.",
+     "b": "riss"
+    }
+   ]
+  },
+  {
+   "f": "Die Butter wird schwarz. Was war falsch?",
+   "o": [
+    {
+     "t": "zu wenig Salz",
+     "n": "Salz hat damit nichts zu tun."
+    },
+    {
+     "t": "die Pfanne war zu heiß",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommen die Heidelbeeren dazu?",
+  "o": [
+   {
+    "t": "Auf den Teig in der Pfanne"
+   },
+   {
+    "t": "Erst nach dem Essen",
+    "n": "Dann ist es zu spät."
+   },
+   {
+    "t": "In die heiße Butter vor dem Teig",
+    "n": "Sie verkochen und kleben an."
+   }
+  ]
+ }
+}

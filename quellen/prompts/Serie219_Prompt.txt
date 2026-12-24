@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_rotaugen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: zwei frische Rotaugen (silberne Fische mit roten Augen und rötlichen Flossen), ein Teller Mehl, ein Stück Butter, eine Zitrone, ein Schälchen Salz, ein Fischschupper, ein Messer, ein Küchentuch, eine leere gusseiserne Pfanne. Keine Hände
+2. k3_rotaugen_schuppen.png: Zwei Hände schuppen ein Rotauge (silberner Fisch mit großen Schuppen, rotem Auge und rötlichen Flossen) vom Schwanz zum Kopf
+3. k3_rotaugen_tupfen.png: Zwei Hände tupfen ein geschupptes, ausgenommenes Rotauge mit einem Küchentuch trocken
+4. k3_rotaugen_mehl.png: Eine Hand wendet ein Rotauge in Mehl auf einem Teller
+5. k3_rotaugen_braten.png: Zwei bemehlte Rotaugen braten goldbraun in schäumender Butter in einer gusseisernen Pfanne, eine Hand hält einen Pfannenwender
+6. k3_rotaugen_schwarz.png: Zwei außen schwarz verbrannte kleine Fische in einer gusseisernen Pfanne mit dunkler Butter. Keine Hände
+7. k3_forellebutter_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine frische ausgenommene Forelle, ein Bund Bärlauchblätter, ein Stück Butter, ein Teller Mehl, eine Zitrone, ein Schälchen Salz, ein Messer, eine Schüssel, ein Küchentuch, eine leere gusseiserne Pfanne. Keine Hände
+8. k3_forellebutter_kneten.png: Zwei Hände verkneten mit einer Gabel gehackten Bärlauch mit weicher Butter in einer kleinen Schüssel
+9. k3_forellebutter_tupfen.png: Zwei Hände tupfen eine ausgenommene Forelle mit einem Küchentuch trocken
+10. k3_forellebutter_mehl.png: Eine Hand wendet eine Forelle leicht in Mehl auf einem großen Teller
+11. k3_forellebutter_braten.png: Eine Forelle brät goldbraun in einer gusseisernen Pfanne, eine Hand hält einen Pfannenwender
+12. k3_forellebutter_flosse.png: Zwei Finger zupfen an der Rückenflosse einer gebratenen Forelle in einer gusseisernen Pfanne
+13. k3_forellebutter_drauf.png: Eine Hand legt eine runde Scheibe grüne Bärlauchbutter auf eine heiße gebratene Forelle auf einem Teller
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 13 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie219_Pilzkorb.zip

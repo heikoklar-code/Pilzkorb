@@ -82,3 +82,8 @@ Gemeldete Handgriffe: Beeren verlesen und waschen · Beeren mit der Gabel abstre
 Ein Falsch-Bild `k1_ruehrei_bad` kommt aus Serie 205 (Gruppe C2).
 Beim Einbau: als fertiges Gericht `pfifferling_nudeln` und `kraeuter_frikadellen` nehmen (das Spiel zeigt bei beiden noch `pilzpfanne_preisel`).
 Gemeldete Handgriffe: Barsch schuppen und filetieren · Pilze putzen und schneiden · Zwiebel würfeln · mehlieren und panieren · Stiel beim Parasol herausdrehen · Speck würfeln und auslassen · mit Essig ablöschen · Kräuter waschen und zupfen · dünnen Teig rühren · im heißen Fett ausbacken (mit Fettbrand-Regel) · Nudeln kochen · Kräuter blanchieren und hacken · Brötchen einweichen und Hackteig kneten · Frikadellen formen · Gargrad prüfen.
+
+### Stand Gruppe C5 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 36 Bilder `k3_*` fehlen: `quellen/prompts/Serie217` bis `219_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent). Serie 220 bleibt frei.
+Kochangaben geprüft: Bärlauch jedes Blatt einzeln prüfen, Geruchsprobe unsicher (BfR, NABU), brennendes Fett nur mit Deckel löschen (Feuerwehr Bayern), grüne Stellen und Keime an Kartoffeln entfernen (BfR), Waschen reicht gegen den Fuchsbandwurm nicht sicher (Öko-Test).
+Gemeldete Handgriffe: Pilze putzen und schneiden · Kräuter in Streifen schneiden und hacken · Butter mit Kräutern verkneten · kalte Kartoffeln pellen und in Scheiben schneiden · Zwiebel würfeln · Kartoffeln reiben und im Tuch ausdrücken · Pfannkuchenteig glatt rühren · Pfannkuchen wenden · brennendes Fett mit dem Deckel löschen · Fisch schuppen, ausnehmen, waschen und trocken tupfen · mehlieren · Gargrad beim Fisch prüfen (Rückenflosse, Gräte).

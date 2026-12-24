@@ -1,0 +1,154 @@
+{
+ "name": "Pilz-Bratkartoffeln",
+ "dauer": "Etwa 30 Minuten · für zwei",
+ "oma": "Kartoffeln vom Vortag, frische zerfallen dir in der Pfanne.",
+ "lob": "Knusprig wie bei mir. Dein Opa würde dir die Pfanne stehlen.",
+ "bereit": {
+  "zutaten": "gekochte Kartoffeln vom Vortag, geprüfte Speisepilze, Zwiebel, Schmalz, Salz",
+  "geraete": "Messer, Brett, große Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "pilz_bratkartoffeln",
+  "putzen": "pilze_putzen",
+  "pilze": "pilze_anbraten",
+  "bereit": "k3_bratkart_bereit",
+  "scheiben": "k3_bratkart_scheiben",
+  "braten": "k3_bratkart_braten",
+  "zwiebel": "k3_bratkart_zwiebel",
+  "mischen": "k3_bratkart_mischen",
+  "matsch": "k3_bratkart_matsch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "scheiben"
+   ],
+   "was": [
+    "kalte Kartoffeln werden geschnitten"
+   ],
+   "t": "Die kalten Kartoffeln pellen und in Scheiben schneiden.",
+   "m": "Die Scheiben bleiben ganz und kleben nicht.",
+   "w": "Koch sie am Tag vorher und stell sie kalt.",
+   "a": "Grüne Stellen und Keime großzügig wegschneiden."
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Scheiben bräunen im Schmalz"
+   ],
+   "t": "In heißem Schmalz goldbraun braten und selten wenden.",
+   "m": "Sie sind unten knusprig und lösen sich von selbst.",
+   "w": "Lass sie in Ruhe, dann bekommen sie eine Kruste."
+  },
+  {
+   "b": [
+    "putzen",
+    "pilze"
+   ],
+   "was": [
+    "Pilze trocken putzen",
+    "Pilze werden durchgebraten"
+   ],
+   "t": "Die Pilze putzen, schneiden und in einer zweiten Pfanne oder nach den Kartoffeln extra gut durchbraten.",
+   "m": "Sie sind braun, und der Saft ist verdampft.",
+   "w": "Getrennt werden beide besser.",
+   "a": "Mindestens eine Viertelstunde braten. Nur geprüfte Pilze nehmen."
+  },
+  {
+   "b": [
+    "zwiebel"
+   ],
+   "was": [
+    "Zwiebel bräunt kurz mit"
+   ],
+   "t": "Die Zwiebel dazugeben und kurz mitbräunen.",
+   "m": "Sie ist goldgelb.",
+   "w": "Zu früh hinein, und sie wird schwarz."
+  },
+  {
+   "b": [
+    "mischen"
+   ],
+   "was": [
+    "alles wird gemischt und gesalzen"
+   ],
+   "t": "Alles mischen und erst jetzt salzen.",
+   "m": "Die Kartoffeln sind noch knusprig.",
+   "w": "Salz zieht Wasser, darum ganz zuletzt."
+  }
+ ],
+ "zutaten": [
+  "gekochte Kartoffeln vom Vortag",
+  "geprüfte Speisepilze",
+  "Zwiebel",
+  "Schmalz",
+  "Salz"
+ ],
+ "falsch": [
+  "Milch",
+  "Vanille",
+  "grüne, keimende Kartoffeln"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Kartoffeln nimmst du?",
+   "o": [
+    {
+     "t": "frisch gekochte, noch heiße",
+     "n": "Sie zerfallen in der Pfanne.",
+     "b": "matsch"
+    },
+    {
+     "t": "gekochte vom Vortag",
+     "r": 1,
+     "b": "scheiben"
+    }
+   ]
+  },
+  {
+   "f": "Was tust du mit grünen Stellen?",
+   "o": [
+    {
+     "t": "großzügig wegschneiden",
+     "r": 1
+    },
+    {
+     "t": "mitbraten, die Hitze macht das gut",
+     "n": "Das Gift geht beim Braten nicht weg."
+    }
+   ]
+  },
+  {
+   "f": "Wann salzt du?",
+   "o": [
+    {
+     "t": "gleich am Anfang",
+     "n": "Dann ziehen sie Wasser und werden weich."
+    },
+    {
+     "t": "ganz am Ende",
+     "r": 1,
+     "b": "mischen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann werden Bratkartoffeln knusprig?",
+  "o": [
+   {
+    "t": "Heißes Fett, in Ruhe lassen, zuletzt salzen"
+   },
+   {
+    "t": "Ständig rühren",
+    "n": "Dann zerbrechen sie."
+   },
+   {
+    "t": "Deckel drauf",
+    "n": "Unter dem Deckel werden sie weich."
+   }
+  ]
+ }
+}

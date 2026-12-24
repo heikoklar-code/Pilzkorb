@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_puffer_bereit.png: Auf einem Holzbrett und daneben liegen bereit: rohe geschälte Kartoffeln, eine Zwiebel, ein Ei, ein Schälchen Mehl, ein Schälchen Salz, eine Flasche Öl ohne Etikett, eine Vierkantreibe, ein Leinentuch, eine Schüssel, eine leere gusseiserne Pfanne mit Deckel. Keine Hände
+2. k3_puffer_reiben.png: Zwei Hände reiben eine geschälte Kartoffel auf einer Reibe über einer Schüssel, daneben eine halbe Zwiebel
+3. k3_puffer_druecken.png: Zwei Hände drehen ein Leinentuch mit geriebenen Kartoffeln fest zusammen und pressen den Saft in eine Schüssel
+4. k3_puffer_ruehren.png: Eine Hand verrührt mit einem Holzlöffel geriebene Kartoffeln mit Ei und Mehl in einer Schüssel
+5. k3_puffer_setzen.png: Eine Hand setzt mit einem Löffel flache Häufchen Kartoffelmasse in eine gusseiserne Pfanne mit heißem Öl
+6. k3_puffer_abtropfen.png: Eine Hand legt mit einem Pfannenwender goldbraune Kartoffelpuffer auf einen Teller mit Küchentuch
+7. k3_puffer_schwarz.png: Dicke Kartoffelpuffer, außen schwarz verbrannt, einer aufgebrochen und innen noch roh, in einer Pfanne. Keine Hände
+8. k3_pfannkuchen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Sieb mit frischen Heidelbeeren, eine Schale Mehl, zwei Eier, ein Krug Milch, ein Schälchen Salz, ein Stück Butter, eine Schüssel, ein Schneebesen, eine Kelle, eine leere gusseiserne Pfanne. Keine Hände
+9. k3_pfannkuchen_teig.png: Zwei Hände rühren mit einem Schneebesen glatten Pfannkuchenteig in einer Schüssel
+10. k3_pfannkuchen_butter.png: Ein Stück Butter schmilzt schäumend in einer gusseisernen Pfanne, eine Hand schwenkt die Pfanne am Griff
+11. k3_pfannkuchen_beeren.png: Eine Hand streut Heidelbeeren auf den noch flüssigen Pfannkuchenteig in einer gusseisernen Pfanne
+12. k3_pfannkuchen_wenden.png: Eine Hand wendet mit einem Pfannenwender einen Pfannkuchen mit Heidelbeeren, die Unterseite ist goldbraun
+13. k3_pfannkuchen_riss.png: Ein beim Wenden zerrissener, blasser Pfannkuchen in Fetzen in einer gusseisernen Pfanne. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 13 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie218_Pilzkorb.zip

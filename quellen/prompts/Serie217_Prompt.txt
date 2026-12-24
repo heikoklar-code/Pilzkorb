@@ -1,0 +1,14 @@
+Erstelle 10 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_pfanne_bereit.png: Auf einem Holzbrett und daneben liegen bereit: gemischte frische Speisepilze (Steinpilze, Pfifferlinge), ein Bund Bärlauchblätter, eine Zwiebel, ein Stück Butter, Schälchen mit Salz und Pfeffer, ein Pinsel, ein Messer, eine leere gusseiserne Pfanne. Keine Hände
+2. k3_pfanne_zwiebel.png: Gebräunte Pilzscheiben in einer gusseisernen Pfanne, eine Hand gibt Zwiebelwürfel dazu, ein Stück Butter schmilzt in der Mitte
+3. k3_pfanne_baerlauch.png: Eine Hand hebt mit einem Holzlöffel frische grüne Bärlauchstreifen unter gebratene Pilze in einer gusseisernen Pfanne
+4. k3_pfanne_saft.png: Eine viel zu volle gusseiserne Pfanne mit blassen, weichen Pilzen, die in wässrigem Saft schwimmen. Keine Hände
+5. k3_bratkart_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schüssel gekochte Pellkartoffeln, frische Speisepilze, eine Zwiebel, ein Topf Schmalz, ein Schälchen Salz, ein Messer, eine leere gusseiserne Pfanne. Keine Hände
+6. k3_bratkart_scheiben.png: Zwei Hände schneiden kalte gekochte Kartoffeln auf einem Holzbrett in gleich dicke Scheiben
+7. k3_bratkart_braten.png: Goldbraun gebratene Kartoffelscheiben in einer gusseisernen Pfanne, eine Hand wendet sie mit einem hölzernen Pfannenwender
+8. k3_bratkart_zwiebel.png: Eine Hand streut Zwiebelwürfel zu gebratenen Pilzen in einer gusseisernen Pfanne
+9. k3_bratkart_mischen.png: Eine Hand streut Salz über gemischte Bratkartoffeln mit Pilzen und Zwiebeln in einer gusseisernen Pfanne
+10. k3_bratkart_matsch.png: Zerfallene, blasse, matschige Kartoffelstücke in einer gusseisernen Pfanne. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 10 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie217_Pilzkorb.zip
