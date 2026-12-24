@@ -8,3 +8,6 @@ Stand 24.12.2026: Rezepte vom Nutzer für gut befunden ("das hört sich alles gu
 3. Neu: `b` = 3 Bilder der Arbeitsschritte. Beim Rezeptlesen zeigen, am Ende das fertige Gericht (`img`, Bild ist da).
    Die Schrittbilder kommen aus `quellen/prompts/Serie154` bis `156` (noch nicht erzeugt); fehlende Bilder ausblenden.
 4. Beim Abfragen heißen die falschen Zutaten `f`. Dem Nutzer war das Wort "Fallen" unverständlich: im Spiel nicht verwenden.
+
+## Bildaufträge (24.12.2026, vom Nutzer freigegeben, niedrige Qualität, Sammelauftrag)
+Serie154 batch_6b2cd3598a008190a758a593e7ca148b, Serie155 batch_6b2cd35a63f4819083e343d983e37b33, Serie156 batch_6b2cd35b0cc88190ab384a8bac99f3e1. Nicht noch einmal bestellen.
