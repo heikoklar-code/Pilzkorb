@@ -125,7 +125,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .raum{position:absolute;left:50%;top:50%;width:844px;height:390px;transform-origin:center}.raum>*{position:absolute}.rbg{left:0;top:0;width:844px;height:390px;object-fit:cover}
 .ro{object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.5));pointer-events:none}
 .rs{z-index:7;min-height:40px;background:#fbf0da;border:2px solid #c8642a;border-radius:20px;padding:4px 14px;font:800 15px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45);cursor:pointer}
-.rhot{z-index:4;background:none;border:0;padding:0;margin:0;cursor:pointer}
+.rhot{z-index:6;background:none;border:0;padding:0;margin:0;cursor:pointer}
 .rs{color:transparent;background:transparent;border-color:transparent;box-shadow:none;transition:background-color .12s}.rhot:hover+.rs,.rs:hover,.rs:focus-visible{color:#3a2410;background:#fbf0da;border-color:#c8642a;box-shadow:0 3px 8px rgba(0,0,0,.45)}
 .rs .tdot,.rtab .tdot{position:absolute;right:-3px;top:-3px}
 .rtxt{z-index:6;left:310px;top:92px;width:330px;max-height:150px;overflow:auto;background:rgba(251,240,218,.95);border-radius:14px;padding:8px 12px;font-size:14px;line-height:1.35;color:#3a2410;text-align:left}
@@ -1274,12 +1274,12 @@ const RAUM_VON=k=>({kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'m
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
  stube:{n:'Gute Stube',bild:[['oma_sitzend',105,8,262,3],['opa',772,8,285,3],['henkelkorb',300,88,100,5],['wissensbuch',428,92,84,5],['teetasse_honig',540,94,60,5],['hauskatze',672,2,92,5]],
-  s:[['quiz','Quiz bei Oma',48,128,[10,122,165,258]],['korb','Korb zeigen',244,308,[244,200,115,150]],['lernen','Lernen',398,308,[390,215,80,135]],['gesch','Opa erzählt',690,70,[690,70,135,270]],['tiere','Tiere am Fenster',150,62,[176,50,130,145]]]},
- kueche:{n:'Küche',bild:[['oma_kocht',650,138,188],['buch_kochbuch',775,126,78,5],['kraeuterquark',574,128,56,5]],s:[['kueche','Am Herd kochen',52,190,[40,140,235,210]],['kueche','Kochbuch',724,272,[724,180,95,135]]]},
- vorrat:{n:'Vorratskammer',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230]],['vorrat','Haltbar machen',356,258,[250,170,270,160]]]},
- kraeuter:{n:'Kräuterapotheke',bild:[['oma_kraeuter',215,6,268,3],['buch_heilkunde',560,126,70,5]],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250]],['kraeuter','Tees und Salben',664,102,[670,60,170,285]],['kraeuter','Heilkunde-Buch',484,274,[480,190,130,125]]]},
+  s:[['quiz','Quiz bei Oma',48,128,[10,122,165,258],[118,128]],['korb','Korb zeigen',244,308,[244,200,115,150],[336,222]],['lernen','Lernen',398,308,[390,215,80,135],[450,222]],['gesch','Opa erzählt',690,70,[690,70,135,270],[790,116]],['tiere','Tiere am Fenster',150,62,[176,50,130,145],[276,70]]]},
+ kueche:{n:'Küche',bild:[['oma_kocht',650,138,188],['buch_kochbuch',775,126,78,5],['kraeuterquark',574,128,56,5]],s:[['kueche','Am Herd kochen',52,190,[40,140,235,210],[200,152]],['kueche','Kochbuch',724,272,[724,180,95,135],[800,192]]]},
+ vorrat:{n:'Vorratskammer',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['vorrat','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
+ kraeuter:{n:'Kräuterapotheke',bild:[['oma_kraeuter',215,6,268,3],['buch_heilkunde',560,126,70,5]],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',484,274,[480,190,130,125],[570,198]]]},
  markt:{n:'Marktstand',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
-  s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175]],['markt','Waren kaufen',30,236,[20,230,150,140]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90]]]}};
+  s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
 const RAUM_TABS={stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat'],kraeuter:['kraeuter'],markt:['markt']};
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
@@ -1297,7 +1297,7 @@ const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
   const weiter=`<button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button>`;
   $('hutC').style.backgroundImage=`url(img/raeume/${hr}.webp)`;
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
-    $('hutC').innerHTML=raumNav()+`<div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px"></button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}${htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<div class="rweiter">${weiter}</div><small class="rfuss">${fuss}</small></div>`;
+    $('hutC').innerHTML=raumNav()+`<div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<div class="rweiter">${weiter}</div><small class="rfuss">${fuss}</small></div>`;
     raumFit();return}
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead"><button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button><h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
@@ -2506,7 +2506,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-24r42';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-24r43';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
