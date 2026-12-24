@@ -67,7 +67,7 @@ Gemeldete Handgriffe: Fleisch in Stücke schneiden / würfeln · in Portionen an
 Kochangaben geprüft: Sauerklee nur wenig (Oxalsäure, utopia.de), Waschen senkt das Fuchsbandwurm-Risiko nur, sicher ist Erhitzen (AOK).
 
 ### Stand Gruppe C2 (24.12.2026)
-6 Gerichte liegen in `muster/gerichte/`. 20 der 24 Bilder aus Serie 205 liegen in `motive/`. Die 4 Bucheckern-Bilder zeigen die falsche Nuss und sind nicht übernommen: neu mit `quellen/prompts/Serie206_Prompt.txt` (freigegeben und bestellt: batch_6b2d525948ac8190baeb3e895f4d1132; nicht noch einmal bestellen).
+6 Gerichte liegen in `muster/gerichte/`, alle Bilder `k1_*` liegen in `motive/` (Serie 205 und 206, je am 24.12. freigegeben und bestellt; nicht noch einmal bestellen). Beim Bild `k1_bucheckern_abreiben` sind falsch gemalte Nüsse am unteren Rand weggeschnitten.
 Vorhandene Bilder werden mitgenutzt (z. B. `maronen_einritzen`, `pilze_putzen`, `stockbrot`). Beim Stockbrot nutzt das Spiel als fertiges Gericht noch `holzstapel`.
 Gemeldete Handgriffe: Bucheckern schälen · Maronen einritzen und warm schälen · Hagebutten halbieren und auskratzen · Kräuter trocknen · Brennnesseln mit Handschuhen pflücken · Zwiebel würfeln · Kartoffeln schälen und würfeln · Suppe pürieren · Pilze putzen und schneiden · Eier aufschlagen und verquirlen · Teig kneten und gehen lassen · Teig rollen und um den Stock wickeln · Feuer machen bis zur Glut und löschen.
 
