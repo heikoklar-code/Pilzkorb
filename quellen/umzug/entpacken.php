@@ -1,9 +1,11 @@
 <?php
 // Entpackt das Wissenshof-Paket in diesen Ordner und räumt danach auf.
 header('Content-Type: text/plain; charset=utf-8');
-$zip = __DIR__ . '/wissenshof_r41.zip';
+$alle = glob(__DIR__ . '/wissenshof_r*.zip');
+natsort($alle);
+$zip = $alle ? end($alle) : ''; // die höchste Nummer
 if (!class_exists('ZipArchive')) exit('FEHLER: Dieser Server kann keine ZIP-Dateien entpacken.');
-if (!is_file($zip)) exit('FEHLER: wissenshof_r41.zip liegt nicht in diesem Ordner.');
+if (!is_file($zip)) exit('FEHLER: Keine wissenshof_r….zip liegt in diesem Ordner.');
 $z = new ZipArchive();
 if ($z->open($zip) !== true) exit('FEHLER: Die ZIP-Datei ist beschädigt. Bitte noch einmal hochladen.');
 $n = $z->numFiles;
