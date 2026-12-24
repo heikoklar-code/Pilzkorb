@@ -20,14 +20,14 @@
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:#1f3316;color:var(--ink);font:17px/1.45 Grandstander,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+body{background:#1f3316;color:var(--ink);font:17px/1.45 Grandstander,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden;overflow:clip}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;padding:8px 16px;color:var(--cream)}
 h1{margin:0;font:800 clamp(24px,5vw,32px)/1.05 Grandstander,sans-serif;color:var(--gold)}
 .hud{display:flex;gap:4px 14px;font-weight:600;flex-wrap:wrap}
 .hud b{color:var(--gold)}
 .btns{display:flex;gap:8px}
 .sm{white-space:nowrap;font:600 15px Grandstander,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:2px solid var(--gold);background:none;color:var(--cream);cursor:pointer}
-#stage{position:relative;flex:1;overflow:hidden;user-select:none;-webkit-user-select:none}
+#stage{position:relative;flex:1;overflow:hidden;overflow:clip;user-select:none;-webkit-user-select:none}
 #mapBg{position:absolute;inset:-40px;background:#2f4a22 center/cover;filter:blur(18px) brightness(.55)}
 #map{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:pointer}
 .pl{cursor:pointer}
@@ -122,7 +122,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .vqrow{display:flex;gap:12px;align-items:flex-start}.vqq{flex:1;min-width:0}.vqq p{margin:2px 0 8px}.vq .wqo .go{width:100%;line-height:1.25;padding:6px 12px}.vqp{flex:0 0 auto;display:flex;align-items:center;gap:4px;margin:4px 0}.vqp figure{margin:0;text-align:center;width:104px}.vqp svg{width:96px;height:96px;display:block;margin:0 auto}.vqp figcaption{font-weight:800;font-size:14px;line-height:1.15;color:#3d2a12}.vqvs{font:800 16px Grandstander,sans-serif;color:#c8642a}.vqst{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 4px}.vqst span{margin-right:4px;font-size:14px}.vqst i{width:36px;height:36px;border-radius:50%;border:2px dashed #c8642a;display:grid;place-items:center;font:800 16px sans-serif;color:#c8642a;background:#fffaf0;overflow:hidden}.vqst i.on{border-style:solid;background:#fff1cc}.vqst i svg{width:32px;height:32px}.vq small{display:block;font-size:13px;color:#6b5a40}
 .bsteps{display:flex;gap:8px;margin:4px 0 8px}.bsteps img{width:22%;max-width:130px;height:auto;background:#fff;border:2px solid #e0c9a0;border-radius:12px}
 #hutP{padding:0;background:#1c130a}#hutC{position:relative;width:100%;height:100%;max-width:none;max-height:none;padding:0;margin:0;border:0;border-radius:0;overflow:clip;background:#1c130a center/cover no-repeat;box-shadow:none}
-.raum{position:absolute;left:50%;top:50%;width:844px;height:390px;transform-origin:center}.raum>*{position:absolute}.rbg{left:0;top:0;width:844px;height:390px;object-fit:cover}
+.rblur{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(22px) brightness(.4)}.raum{position:absolute;left:50%;top:50%;width:844px;height:390px;transform-origin:center}.raum>*{position:absolute}.rbg{left:0;top:0;width:844px;height:390px;object-fit:cover}
 .ro{object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.5));pointer-events:none}
 .rs{z-index:7;min-height:40px;background:#fbf0da;border:2px solid #c8642a;border-radius:20px;padding:4px 14px;font:800 15px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45);cursor:pointer}
 .rhot{z-index:6;background:none;border:0;padding:0;margin:0;cursor:pointer}
@@ -132,7 +132,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .rweiter{z-index:8;right:8px;bottom:6px}.rweiter .go{min-height:38px;font-size:15px}.rfuss{z-index:6;left:120px;bottom:8px;width:440px;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;text-align:center}
 .rnav{position:absolute;left:0;right:0;top:0;z-index:20;display:flex;gap:6px;padding:6px 8px;justify-content:flex-start}
 .rtab{position:relative;min-height:36px;background:#fbf0da;color:#3a2410;border:2px solid #8a5a32;border-radius:12px;padding:2px 11px;font:800 13px Grandstander,sans-serif;cursor:pointer}
-.rtab[aria-pressed="true"]{background:#c8642a;color:#fff;border-color:#fff3d6}.rtab.rmap{margin-left:auto}
+.rtab[aria-pressed="true"]{background:#c8642a;color:#fff;border-color:#fff3d6}.rtab.rmap{margin-left:0}.rtab.rweit{margin-left:auto;background:#c8642a;color:#fff;border-color:#fff3d6}.rtab:not(.rweit)+.rmap{margin-left:auto}@media (max-width:900px){.rnav{gap:4px;padding:6px 4px}.rtab{font-size:12px;padding:2px 7px}}
 .hcard{position:absolute;left:50%;transform:translateX(-50%);top:48px;bottom:8px;width:min(820px,calc(100% - 104px));overflow:auto;background:#fbf0da;border-radius:18px;padding:8px 16px 12px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
 .rback{min-height:40px;background:#fff;border:2px solid #c8642a;border-radius:12px;padding:2px 12px;font:800 14px Grandstander,sans-serif;color:#7a3b12;cursor:pointer}
 .hcard .htabs{flex:1 1 0}.hcard .hhead{flex-wrap:nowrap}
@@ -1043,7 +1043,7 @@ const sellSum=(k,dish,n)=>{if(!dish)return n*priceOf(k,0);return [...st.dishes[k
 const mg=(max,btn)=>`<span class="btns mg">${max>1?`<button class="go alt" type="button" data-mg="-1" aria-label="weniger">−</button><input class="mn" type="number" inputmode="numeric" min="1" max="${max}" value="1" aria-label="Menge"><button class="go alt" type="button" data-mg="1" aria-label="mehr">+</button><button class="go alt" type="button" data-mg="all">Alle</button>`:''}${btn}</span>`;
 const mgN=el=>{const i=el.closest('.mg')?.querySelector('.mn');return i?Math.max(1,Math.min(+i.max,Math.floor(+i.value)||1)):1};
 const mgLabel=box=>{const b=box.querySelector('[data-sum]');if(!b)return;const n=mgN(b),[t,k]=(b.dataset.sell||b.dataset.kauf).split(':');
-  const pr=b.dataset.sell?sellSum(k,t==='d',n):n*buyPrice(k,t==='d');b.textContent=`${b.dataset.sell?'Verkaufen':'Kaufen'}: ${pr} Taler`;if(b.dataset.kauf)b.disabled=pr>(st.taler||0)};
+  const pr=b.dataset.sell?sellSum(k,t==='d',n):n*kaufPreis(k,t==='d');b.textContent=`${b.dataset.sell?'Verkaufen':'Kaufen'}: ${pr} Taler`;if(b.dataset.kauf)b.disabled=pr>(st.taler||0)};
 let kaufAuf=false;
 const demTag=k=>{const d=(st.dem||{})[k]||1;return d>=1.15?' <span class="dem up">gefragt</span>':d<=.88?' <span class="dem dn">wenig gefragt</span>':''};
 const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
@@ -1063,9 +1063,9 @@ const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].leng
   return rufHtml()+`<p>Verkaufe, was du ${KUECHE?'gekocht und ':''}gesammelt hast. Mit den Talern kaufst du Ausrüstung. Je besser dein Ruf, desto mehr zahlen die Leute. Was gerade <span class="dem up">gefragt</span> ist, bringt mehr. Die Nachfrage ändert sich in jedem Waldstück.</p>`
    +(!KUECHE&&!dk.length?'':'<h3>Selbst gekocht</h3>'+(dk.length?dk.map(k=>`<div class="stage"><div><b>${REC[k].n}</b><span>${D[k].length}× im Lager · ${'★'.repeat(Math.max(...D[k]))}${demTag(k)}</span></div>${mg(D[k].length,`<button class="go" type="button" data-sell="d:${k}" data-sum="1">Verkaufen: ${priceOf(k,1)} Taler</button>`)}</div>`).join(''):'<p>Noch nichts im Lager. Was du in der Küche kochst, kannst du hier verkaufen.</p>'))
    +`<h3>Aus dem Vorrat verkaufen</h3>`+(rk.length?rk.map(k=>`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat${demTag(k)}</span></div>${mg(st.vorrat[k],`<button class="go" type="button" data-sell="r:${k}" data-sum="1">Verkaufen: ${priceOf(k,0)} Taler</button>`)}</div>`).join(''):'<p>Dein Vorrat ist leer.</p>')
-   +`<details class="kauf"${kaufAuf?' open':''}><summary>Waren kaufen</summary><p class="hint">Der Händler verlangt viel mehr, als er selbst zahlt. Selber sammeln lohnt sich immer.</p>`
-   +[...(KUECHE?Object.keys(REC).map(k=>['d',k,REC[k].n]):[]),...kaufbar().map(k=>['r',k,SP[k].n])].map(([t,k,n])=>`<div class="stage"><div><b>${n}</b><span>${t==='d'?((D[k]||[]).length+'× im Lager'):((st.vorrat[k]||0)+'× im Vorrat')}</span></div>${mg(99,`<button class="go" type="button" data-kauf="${t}:${k}" data-sum="1" ${(st.taler||0)<buyPrice(k,t==='d')?'disabled':''}>Kaufen: ${buyPrice(k,t==='d')} Taler</button>`)}</div>`).join('')+'</details>'
-   +`<h3>Einkaufen</h3>`+Object.entries(SHOP).filter(([k])=>k!=='laterne'||NACHT_ON).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
+   +`<details class="kauf"${kaufAuf?' open':''}><summary>Waren kaufen</summary><p class="hint">Der Händler verlangt viel mehr, als er selbst zahlt. Selber sammeln lohnt sich immer.${bZutaten().length?' Ganz oben stehen die Zutaten für deine Rezepte.':''}</p>`
+   +[...(KUECHE?Object.keys(REC).map(k=>['d',k,REC[k].n]):[]),...bZutaten().map(k=>['r',k,SP[k].n]),...kaufbar().filter(k=>!bZutaten().includes(k)).map(k=>['r',k,SP[k].n])].map(([t,k,n])=>`<div class="stage"><div><b>${n}</b><span>${t==='d'?((D[k]||[]).length+'× im Lager'):((st.vorrat[k]||0)+'× im Vorrat')}</span></div>${mg(99,`<button class="go" type="button" data-kauf="${t}:${k}" data-sum="1" ${(st.taler||0)<kaufPreis(k,t==='d')?'disabled':''}>Kaufen: ${kaufPreis(k,t==='d')} Taler</button>`)}</div>`).join('')+'</details>'
+   +`<h3 class="laden">Einkaufen</h3>`+Object.entries(SHOP).filter(([k])=>k!=='laterne'||NACHT_ON).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
    +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Danke! (+${SPENDE.p} Punkte)</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
 const tiereHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
   return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier ins nächste Waldstück und frisst: <b>+3 Freundschaftspunkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
@@ -1195,6 +1195,9 @@ const bHave=k=>k==='pilz'?pilzN():(st.vorrat[k]||0);
 const bMarkt=x=>Object.values(x.m||{}).reduce((a,b)=>a+b,0);// Taler für das, was vom Markt kommt
 const bCan=x=>Object.entries(x.w).every(([k,c])=>bHave(k)>=c)&&(st.taler||0)>=bMarkt(x);
 const bCost=k=>Math.max(3,priceOf(k==='pilz'?'maron':k)*2);
+// Waldzutaten aller offenen Rezepte: die gibt es auch am Markt
+const bZutaten=()=>[...new Set(['kb','hk'].filter(b=>b==='kb'?tabOk('kueche'):tabOk('kraeuter')).flatMap(b=>BUCH[b].st.slice(0,bOpen(b)+1).flatMap(S0=>S0.r.flatMap(x=>Object.keys(x.w)))).map(k=>k==='pilz'?'maron':k))];
+const kaufPreis=(k,dish)=>!dish&&bZutaten().includes(k)?bCost(k):buyPrice(k,dish);
 const bRec=(b,k)=>BUCH[b].st.flatMap(x=>x.r).find(x=>x.k===k);
 const bZut=x=>[...Object.keys(x.w).map(bName),...Object.keys(x.m||{}),...x.z];
 const bDot=b=>BUCH[b].st[bOpen(b)].r.some(x=>!bSt(b)[x.k]&&bCan(x));
@@ -1221,6 +1224,7 @@ const bTop=()=>$('hutC').querySelector('.wbb,.wbl')?.scrollIntoView({block:'star
 const buchClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-br]'))){const [bb,k]=b.dataset.br.split(':');bx={b:bb,k,ph:'read'};renderHut();bTop();return true}
   if(!bx)return false;const x=bRec(bx.b,bx.k);
+  if((b=t.closest('[data-bk]'))){const k=b.dataset.bk,pr=bCost(k),q=k==='pilz'?'maron':k;if((st.taler||0)<pr)return true;st.taler-=pr;st.vorrat[q]=(st.vorrat[q]||0)+1;save();hud();tune([660,880]);renderHut();return true}
   if((b=t.closest('[data-bl]'))){const [n,j]=b.dataset.bl.split(':').map(Number);if(bx.lk.p[n]==null){bx.lk.p[n]=j;if(j===0)tune([880,1100]);else beep(260,.25,'square',200);renderHut()}return true}
   if((b=t.closest('[data-bz]'))){const a=b.dataset.bz;
     if(a==='back'){bx=null;renderHut();bTop();return true}
@@ -1284,7 +1288,7 @@ const RAUM_TABS={stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
 const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
-const raumNav=()=>`<div class="rnav">${Object.keys(RAUM).filter(raumOk).map(k=>`<button class="rtab" type="button" data-raum="${k}" aria-pressed="${hr===k}">${RAUM[k].n}${hr!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}<button class="rtab rmap" id="hutClose" type="button">Zurück zur Karte</button></div>`;
+const raumNav=()=>`<div class="rnav">${Object.keys(RAUM).filter(raumOk).map(k=>`<button class="rtab" type="button" data-raum="${k}" aria-pressed="${hr===k}">${RAUM[k].n}${hr!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}${hr==='stube'?`<button class="rtab rweit" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button>`:''}<button class="rtab rmap" id="hutClose" type="button">Zurück zur Karte</button></div>`;
 const raumFit=()=>{const e=$('raumB');if(e)e.style.transform=`translate(-50%,-50%) scale(${Math.min($('hutC').clientWidth/844,$('hutC').clientHeight/390)})`};
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
 const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
@@ -1293,16 +1297,15 @@ const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
   const txt=talk||(tabT!=='korb'?{lernen:'',quiz:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Kräuterstube. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
-  const fuss=`${l?`In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. `:''}Nur ein Spiel: Echte Pilze immer von einer Pilzberatung prüfen lassen.`;
-  const weiter=`<button class="go" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button>`;
-  $('hutC').style.backgroundImage=`url(img/raeume/${hr}.webp)`;
+  const fuss=l?`In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
+  $('hutC').style.backgroundImage=htab?`url(img/raeume/${hr}.webp)`:'';
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
-    $('hutC').innerHTML=raumNav()+`<div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<div class="rweiter">${weiter}</div><small class="rfuss">${fuss}</small></div>`;
+    $('hutC').innerHTML=raumNav()+`<img class="rblur" src="img/raeume/${hr}.webp" alt=""><div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<small class="rfuss">${fuss}</small></div>`;
     raumFit();return}
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead"><button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button><h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
    +body
-   +`<div class="acts">${weiter}</div>${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}<small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small></div>`};
+   +`${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}</div>`};
 const pilzKeys=()=>Object.keys(st.vorrat).filter(k=>isM(k)&&!SP[k].twin&&st.vorrat[k]>0);
 const pilzN=()=>pilzKeys().reduce((a,k)=>a+st.vorrat[k],0);
 const canCook=r=>(REC[r].lv||0)<=(st.cstage||0)&&Object.entries(REC[r].need).every(([k,c])=>k==='pilz'?pilzN()>=c:(st.vorrat[k]||0)>=c);
@@ -2315,7 +2318,7 @@ $('hutC').addEventListener('click',e=>{
   if(e.target.id==='nextBtn'){$('hutP').style.display='none';nextArea();return}
   const rm=e.target.closest('[data-raum]');if(rm){hr=rm.dataset.raum;htab=null;wbV=null;bx=null;renderHut();return}
   if(e.target.closest('[data-rback]')){htab=null;wbV=null;bx=null;renderHut();return}
-  const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;wbV=null;renderHut();return}
+  const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;wbV=null;const nm=ht.getAttribute('aria-label')||ht.textContent,ziel={'Waren kaufen':'.kauf','Ausrüstung kaufen':'.laden'}[nm];if(ziel==='.kauf')kaufAuf=true;renderHut();if(ziel)$('hutC').querySelector(ziel)?.scrollIntoView({block:'start'});return}
   if(wbClick(e)||buchClick(e))return;
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
@@ -2327,7 +2330,7 @@ $('hutC').addEventListener('click',e=>{
   const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let n=mgN(sl),pr;
     if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;n=Math.min(n,D.length);pr=sellSum(k,1,n);D.sort((a,b)=>a-b).splice(D.length-n,n)}else{n=Math.min(n,st.vorrat[k]||0);if(!(n>0))return;pr=sellSum(k,0,n);st.vorrat[k]-=n}
     st.taler=(st.taler||0)+pr;save();tune([880,1100]);renderHut(`Verkauft: <b>${n}× ${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
-  const kf=e.target.closest('[data-kauf]');if(kf){const [t,k]=kf.dataset.kauf.split(':'),n=mgN(kf),pr=n*buyPrice(k,t==='d');if((st.taler||0)<pr)return;st.taler-=pr;
+  const kf=e.target.closest('[data-kauf]');if(kf){const [t,k]=kf.dataset.kauf.split(':'),n=mgN(kf),pr=n*kaufPreis(k,t==='d');if((st.taler||0)<pr)return;st.taler-=pr;
     if(t==='d'){st.dishes=st.dishes||{};for(let j=0;j<n;j++)(st.dishes[k]=st.dishes[k]||[]).push(1)}else st.vorrat[k]=(st.vorrat[k]||0)+n;
     save();tune([660,880]);renderHut(`Gekauft: <b>${n}× ${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
   const by=e.target.closest('[data-buy]');if(by){const k=by.dataset.buy;
@@ -2506,7 +2509,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-24r43';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-24r44';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});

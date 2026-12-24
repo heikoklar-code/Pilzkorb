@@ -36,7 +36,7 @@
 - Wissens-Fakten (`quellen/wissen/`): Bei jedem Fakt fragen „Welche Relevanz und welchen Nutzen hat das für den Spieler?“. Nur Nützliches (tun können, Gefahr vermeiden, Irrtümer erkennen, Natur schützen). Jeden Fakt vor dem Einbau im Internet nachprüfen und Quellen nennen.
 - Sammel-Grundsatz immer wieder erwähnen (nicht bei jeder Art als Fakt): nur so viel ernten, wie man braucht und verarbeiten kann, und so sammeln, dass die Natur nicht darunter leidet.
 - Wissens-Fakten werden mit jeder Stufe hochwertiger (24.12.2026): oben echtes Fachwissen, keine Allgemeinplätze (`quellen/wissen/LIESMICH.md`).
-- Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt (echte Beratungsstelle).
+- Der Hinweis „Echte Pilze immer von einer Pilzberatung prüfen lassen“ bleibt auf dem Startbildschirm und bei „Impressum und Datenschutz“; im Haus steht er nicht mehr (Wunsch 24.12.2026).
 - Ton der Texte (23.12.2026): nicht förmlich und nicht übergenau, sondern warm, wie deine Oma erzählt. Hinweise nur dort, wo wirklich etwas passieren kann, nicht bei jedem Eintrag; das Allgemeine (Arzt) einmal vorne im Buch.
 - Heilkunde ist dem Nutzer sehr wichtig (23.12.2026): Altes Wissen über Heilkräuter weitergeben, auch Tinkturen, Salben und Umschläge und auch bei ungenießbaren oder giftigen Pflanzen. Klar trennen: früher so gemacht · heute bekannt · darauf achten. Keine Heilversprechen (auch ein Arzt gibt keine). Bei stark giftigen Pflanzen keine Anleitung zum Selbermachen. Regeln: `quellen/konzept/Wissensbuecher.md`, Abschnitt Heilkunde. In der Naturkunde keine konkreten Heilanwendungen, nur ein Verweis auf das Buch Heilkunde.
 
