@@ -21,3 +21,5 @@
 - Spitzwegerich https://www.altmeyers.org/de/naturheilkunde/plantaginis-lanceolatae-herba-21366
 
 **Bilder Serie 157:** abgeholt und in `img/motive/` abgelegt (5 Stück), in `stufe5.py` eingetragen.
+
+**Wissen und Lernkontrolle (`lernen5.py`):** je Eintrag 3 Merksätze und 3 Fragen (erste Antwort ist richtig, im Spiel mischen). Der Nutzer hat sie noch nicht geprüft. Die bisherige Ansicht in `index.html` fragt nur Zutaten und Schritte ab; Merksätze und Fragen müssen dort neu eingebaut werden.
