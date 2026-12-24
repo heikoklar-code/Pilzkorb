@@ -14,6 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
+- Räume: Schilder erscheinen am PC erst beim Zeigen auf Figur/Gegenstand, am Handy bleiben sie sichtbar; Begrüßung verschwindet beim Klick daneben (24.12.). Noch nicht im Paket; beim nächsten Paket Anleitung prüfen.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. Noch nicht im Paket; beim nächsten Paket den Vorlese-Absatz in der Anleitung streichen.
 - Am 24.12. eingebaut, im Paket r41: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
 - Nicht eingebaut: Muster „Forelle blau“ und die Bebilderung der Kochgruppen (laufen noch). Elster und Star sind Beobachtungen, keine Vogelstimmen (keine Aufnahmen).
