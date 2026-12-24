@@ -87,3 +87,7 @@ Gemeldete Handgriffe: Barsch schuppen und filetieren · Pilze putzen und schneid
 6 Gerichte liegen in `muster/gerichte/`. 36 Bilder `k3_*` fehlen: `quellen/prompts/Serie217` bis `219_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent). Serie 220 bleibt frei.
 Kochangaben geprüft: Bärlauch jedes Blatt einzeln prüfen, Geruchsprobe unsicher (BfR, NABU), brennendes Fett nur mit Deckel löschen (Feuerwehr Bayern), grüne Stellen und Keime an Kartoffeln entfernen (BfR), Waschen reicht gegen den Fuchsbandwurm nicht sicher (Öko-Test).
 Gemeldete Handgriffe: Pilze putzen und schneiden · Kräuter in Streifen schneiden und hacken · Butter mit Kräutern verkneten · kalte Kartoffeln pellen und in Scheiben schneiden · Zwiebel würfeln · Kartoffeln reiben und im Tuch ausdrücken · Pfannkuchenteig glatt rühren · Pfannkuchen wenden · brennendes Fett mit dem Deckel löschen · Fisch schuppen, ausnehmen, waschen und trocken tupfen · mehlieren · Gargrad beim Fisch prüfen (Rückenflosse, Gräte).
+
+### Stand Gruppe C8 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 35 Bilder `k5_*` vom Nutzer freigegeben und bestellt (nicht noch einmal bestellen): Serie229 batch_6b2d4c81f7c481908beedf99d4b8ce79, Serie230 batch_6b2d4c832b1081909e96350187e1a619, Serie231 batch_6b2d4c8435408190b6241227070ac30e. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
+Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holundersoße.
