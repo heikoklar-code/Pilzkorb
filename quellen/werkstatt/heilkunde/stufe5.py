@@ -8,7 +8,7 @@ def r(k, n, bilder, wald, dazu, schritte, falsch, oma, text):
 NAME = 'Salben und Tinkturen'
 EINLEITUNG = ['Jetzt wird es ein bisschen wie in einer richtigen Kräuterstube. Zwei Dinge musst du vorher wissen.',
  'Für eine Salbe legen wir die Pflanze in Öl und wärmen beides sanft im Wasserbad. Das ist ein kleiner Topf, der in einem größeren mit heißem Wasser steht, so verbrennt nichts. Dann wird das Öl durch ein Tuch gegossen, etwas Bienenwachs darin geschmolzen, und beim Abkühlen wird alles fest. Die Gefäße müssen sauber und trocken sein, und eine selbst gemachte Salbe wird bald aufgebraucht. Riecht sie ranzig, kommt sie weg.',
- 'Eine Tinktur ist ein Auszug in starkem Alkohol. Die Pflanze liegt ein paar Wochen darin, dann wird abgeseiht und in eine dunkle Flasche gefüllt. Weil Alkohol drin ist, ist sie nichts für Kinder.']
+ 'Eine Tinktur ist ein Auszug in starkem Alkohol. Die Pflanze liegt ein paar Wochen darin, dann wird abgeseiht, also durch ein Tuch gegossen, damit die Pflanzenteile zurückbleiben. Was durchläuft, kommt in eine dunkle Flasche. Weil Alkohol drin ist, ist sie nichts für Kinder.']
 
 STUFE = [
  r('ringelsalbe', 'Ringelblumensalbe', ['ringelblume', 'salbe_abfuellen', 'ringelblumensalbe'], {},
@@ -82,7 +82,7 @@ STUFE = [
    'Der Schnaps, den keiner trinken darf.',
    ['Nach jedem Sturz hieß es: Hol die Arnika. Ein Tuch mit verdünnter Tinktur auf die Beule, und man durfte wieder raus.',
     'Arnika ist geschützt, wir rupfen sie nicht auf der Wiese aus, sondern kaufen die getrockneten Blüten. Sie ziehen ein paar Wochen in starkem Alkohol, dann wird abgeseiht. Für den Umschlag kommt viel Wasser dazu.',
-    'Bei blauen Flecken und Prellungen ist sie auch heute anerkannt, aber nur von außen. Geschluckt ist Arnika giftig. Nicht auf offene Haut, und weil Arnika mit der Kamille verwandt ist, lässt die Finger davon, wer Kamille nicht verträgt.']),
+    'Bei blauen Flecken und Prellungen ist sie auch heute anerkannt, aber nur von außen. Geschluckt ist Arnika giftig. Nicht auf offene Haut. Und Arnika ist mit der Kamille verwandt: Wer Kamille nicht verträgt, lässt die Finger davon.']),
  r('proptinktur', 'Propolistinktur', ['propolis', 'propolis_filtern', 'propolistinktur_flasche'], {},
    ['Propolis von Opas Bienen', 'hochprozentiger Alkohol', 'ein Schraubglas', 'eine dunkle Flasche'],
    ['Propolis kalt stellen und zerkleinern', 'Mit Alkohol übergießen', 'Ein paar Wochen stehen lassen und schütteln', 'Durch ein feines Tuch oder Filterpapier gießen'],
