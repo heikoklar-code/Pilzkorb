@@ -41,17 +41,17 @@ Quellen: Gesundheitsportal Österreich; Ökotest „Wie gesund sind Brennnesseln
 Quellen: LfL Bayern „Wildkräuter: Taubnessel“ und „Wildkräuter: Brennnessel“ (Jutta Kotzi); gartenjournal.net „Taubnessel und Brennnessel“, „Brennnessel männlich und weiblich“; NABU „Große Brennnessel“; Naturblick (Museum für Naturkunde Berlin) „Urtica urens“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Brennnessel ist **Raupenfutter für über 30 heimische Schmetterlingsarten**, zum Beispiel Tagpfauenauge, Kleiner Fuchs und Admiral. Ohne Brennnesseln gäbe es diese Falter kaum.
-   - Frage: Für welche Tiere ist die Brennnessel besonders wichtig?
-   - ✔ für die Raupen vieler Schmetterlinge wie Tagpfauenauge und Admiral · ✘ für Fische · ✘ für niemanden
-2. Das Tagpfauenauge legt seine Eier an **junge Brennnesseln**, die halbschattig und feucht stehen. Der Kleine Fuchs mag es sonnig und warm. Schon eine kleine Brennnessel-Ecke im Garten hilft.
-   - Frage: Wie kann man im Garten Schmetterlingen helfen?
-   - ✔ eine Brennnessel-Ecke stehen lassen · ✘ alle Brennnesseln ausreißen · ✘ den Rasen jede Woche mähen
+1. Ein Brennhaar arbeitet wie eine **Spritze**: Die harte, durch Kieselsäure **spröde Spitze** bricht ab, das offene Röhrchen sticht in die Haut, und der Druck auf den biegsamen Fuß presst den Saft hinein. Früher hieß es, das Brennen komme von **Ameisensäure**. Das gilt als widerlegt: Beteiligt sind Botenstoffe wie **Histamin** und Acetylcholin.
+   - Frage: Warum brennt die Brennnessel?
+   - ✔ Die Haarspitze bricht und spritzt Reizstoffe in die Haut. · ✘ Winzige Widerhaken bleiben trocken in der Haut hängen. · ✘ Der Blattsaft ätzt durch die heile Haut wie Essig.
+2. Sie ist **Raupenfutter für viele Schmetterlinge**, etwa Tagpfauenauge, Kleiner Fuchs und Admiral. Das Tagpfauenauge mag junge Nesseln halbschattig und feucht, der Kleine Fuchs sonnig. Eine Nesselecke an zwei solchen Stellen hilft beiden.
+   - Frage: Wie hilft man Tagpfauenauge und Kleinem Fuchs am besten?
+   - ✔ Nesseln im Halbschatten und in der Sonne stehen lassen · ✘ alle Nesseln an einer dunklen Mauer sammeln · ✘ die Nesseln vor jedem Frühjahr mit Kalk bestreuen
 3. Die Brennnessel ist eine **Zeigerpflanze**: Wo viele stehen, ist der Boden reich an Stickstoff, oft durch Mist, Kompost oder Dünger. Auf magerem Boden fehlt sie ganz.
    - Frage: Was zeigt ein großer Brennnessel-Bestand an?
    - ✔ Der Boden ist reich an Stickstoff. · ✘ Der Boden ist sehr mager. · ✘ Hier gibt es Gold.
 
-Quellen: NABU „Die Brennnessel im Porträt“; NABU Tagfalter-Porträts; Land Oberösterreich „Schmetterlingsparadies“; Lernhelfer „Zeigerpflanzen“; Raumberg-Gumpenstein „Zeigerpflanzen im Wirtschaftsgrünland“.
+Quellen: Spektrum, Lexikon der Biologie „Brennessel“ (Bau der Brennhaare); Fachartikel zu Brennhaaren (PMC7918447: Ameisensäure widerlegt); NABU „Die Brennnessel im Porträt“ und Tagfalter-Porträts; Raumberg-Gumpenstein „Zeigerpflanzen im Wirtschaftsgrünland“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die Brennhaare macht man unschädlich, indem man die Blätter **kurz blanchiert**, mit dem **Nudelholz** walzt oder **fein mixt**. Dann kann man sie wie Spinat, in Suppe oder Smoothie essen.
@@ -67,9 +67,9 @@ Quellen: NABU „Die Brennnessel im Porträt“; NABU Tagfalter-Porträts; Land 
 Quellen: Gesundheitsportal Österreich; Ökotest „Brennnesseln essen“; NABU „Pflanzenstärkungsmittel selbst herstellen“; Stadt Luxemburg „Düngen durch Jauchen“; Green City „Pflanzenjauchen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus den Fasern der Stängel machte man früher **Nesselstoff** und Schnüre, das „Leinen der armen Leute“. Auch heute kann man aus getrockneten Stängeln weiße Fasern lösen und daraus eine feste **Schnur drehen**: zwei Faserstränge gegeneinander verdrehen.
-   - Frage: Was machte man früher aus den Stängeln der Brennnessel?
-   - ✔ Fasern für Stoff und Schnüre · ✘ Papiergeld · ✘ Kerzendochte aus Wachs
+1. Aus den Stängeln macht man **Fasern** durch die **Röste**: entblätterte Stängel 2 bis 4 Wochen in eine Wanne mit Wasser und etwas Gartenerde legen, waschen, trocknen, Fasern abstreifen. **Zu lange** geröstet werden sie brüchig. Die Brühe stinkt und kann **Nitrit** enthalten: Handschuhe tragen, Kinder und Tiere fernhalten.
+   - Frage: Was passiert, wenn Nesselstängel zu lange rösten?
+   - ✔ Die Fasern werden brüchig. · ✘ Die Fasern werden immer fester. · ✘ Die Fasern lösen sich in Holz auf.
 2. Die **Samen** der weiblichen Pflanzen sind ein altes Nahrungsmittel. Man erntet sie von **September bis Oktober** mit Handschuhen und isst sie frisch oder in der Pfanne geröstet, zum Beispiel über Salat.
    - Frage: Wann erntet man Brennnesselsamen?
    - ✔ im September und Oktober · ✘ im Februar · ✘ im April
@@ -77,19 +77,19 @@ Quellen: Gesundheitsportal Österreich; Ökotest „Brennnesseln essen“; NABU 
    - Frage: Wie lange lässt man einen Brennnessel-Kaltwasserauszug ziehen?
    - ✔ etwa 24 Stunden, ohne dass er gärt · ✘ drei Wochen, bis er stark schäumt · ✘ nur eine Minute in kochendem Wasser
 
-Quellen: Universität Augsburg, J. Soentgen „Die Brennnessel“ (Fasern); Pfadfinder-Materialsammlung „Nur die Brennnessel“; Utopia „Brennnesselsamen“; NABU „Auszüge, Jauchen und Aufgüsse: Pflanzenstärkungsmittel selbst herstellen“ (Kaltwasserauszug 24 Stunden bis 3 Tage, gesiebt, unverdünnt oder 1:1 zur Schädlingsabwehr; Tees und Brühen wirken vorbeugend); NABU „Saft- und Krafträuber: Fünf Tipps gegen Blattläuse“ (Brennnessel als Jauche oder Sud).
+Quellen: J. Soentgen, Universität Augsburg „Die Brennnessel“ (Röste); Utopia „Brennnesselsamen“; NABU „Pflanzenstärkungsmittel selbst herstellen“ und „Fünf Tipps gegen Blattläuse“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Vor dem Ernten die Blätter **ansehen**: Raupen-Gespinste und Pflanzen mit Raupen bleiben stehen. Man erntet nur einen Teil der Triebspitzen eines Bestandes.
+1. Die männlichen Blüten haben **gespannte Staubfäden**. Sie schnellen nach außen und **schleudern den Pollen** fort, den Rest erledigt der Wind. Die Große Brennnessel hat meist getrennte männliche und weibliche Pflanzen, die Kleine trägt **beides auf einer Pflanze**.
+   - Frage: Wie kommt der Pollen der Brennnessel auf die Reise?
+   - ✔ Gespannte Staubfäden schleudern ihn in den Wind. · ✘ Hummeln tragen ihn von Blüte zu Blüte. · ✘ Er rieselt erst, wenn die Pflanze welkt.
+2. **Wilde Nesseln** enthalten nur etwa **4 bis 5 Prozent** Faser, gezüchtete **Fasernesseln 12 bis 15 Prozent**. Für eine Schnur reichen wilde Stängel, für Stoff braucht man sehr viele davon oder die Zuchtsorten.
+   - Frage: Wie viel Faser steckt ungefähr in wilden Brennnesseln?
+   - ✔ etwa 4 bis 5 Prozent · ✘ etwa 40 bis 50 Prozent · ✘ etwa 70 Prozent
+3. Vor dem Ernten die Blätter **ansehen**: Triebe mit **Raupen oder Gespinsten** bleiben stehen. Pflücken darf man für den eigenen Bedarf nur kleine Mengen, in **Naturschutzgebieten** meist gar nichts.
    - Frage: Was machst du mit Brennnesseln, an denen Raupen fressen?
-   - ✔ stehen lassen · ✘ zuerst ernten, da sind sie am frischesten · ✘ mit den Raupen in den Topf
-2. Im eigenen Garten ist eine **wilde Ecke** mit Brennnesseln ein Gewinn: Futter für Schmetterlinge, Gemüse für die Küche und Dünger als Jauche, alles aus einer Pflanze.
-   - Frage: Welchen Nutzen hat eine Brennnessel-Ecke im Garten?
-   - ✔ Futter für Raupen, Gemüse und Dünger · ✘ keinen, sie ist nur Unkraut · ✘ sie vertreibt alle Vögel
-3. Wildkräuter darf man für den **eigenen Bedarf in kleinen Mengen** pflücken, das sagt das Naturschutzgesetz (Handstrauß-Regel). In **Naturschutzgebieten** ist das meist verboten.
-   - Frage: Wie viele Wildkräuter darf man für sich pflücken?
-   - ✔ kleine Mengen für den eigenen Bedarf, nicht in Naturschutzgebieten · ✘ so viele man will, überall · ✘ gar keine
+   - ✔ stehen lassen · ✘ zuerst ernten · ✘ mit kaltem Wasser abspritzen und kochen
 
-Quellen: NABU „Die Brennnessel im Porträt“ und „Garten für Schmetterlinge“; Ökotest „Die Brennnessel ist im Garten nützlich“; Bundesnaturschutzgesetz § 39 Absatz 3.
+Quellen: Spektrum, Lexikon der Biologie „Brennessel“ (Pollenschleuder, Zweihäusigkeit, Faseranteil); NABU „Die Brennnessel im Porträt“; Bundesnaturschutzgesetz § 39 Absatz 3.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

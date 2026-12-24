@@ -41,17 +41,17 @@ Quellen: Ernährungs Umschau 5/2013 „Bekannte Wildkräuter“ (Standort, Ernte
 Quellen: AGES Österreich „Gefleckter Schierling“ (Stängel, Mäusegeruch, Höhe, Giftigkeit); DocCheck Flexikon „Gefleckter Schierling“; KIT Karlsruhe, Skript „Apiaceae“ (Hundspetersilie, rote Flecken); gartenjournal.net „Giersch verwechseln“ (Hecken-Kälberkropf); Techniker Krankenkasse „Fünf Wildpflanzen und ihre giftigen Doppelgänger“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Gift des Schierlings (**Coniin**) lähmt die Muskeln bis zur **Atemlähmung**, und das bei klarem Bewusstsein. Schon **ein halbes bis ein Gramm** kann einen Erwachsenen töten. Bei Verdacht sofort **Giftnotruf oder 112**.
-   - Frage: Was tust du, wenn jemand vielleicht Schierling gegessen hat?
-   - ✔ sofort Giftnotruf oder 112 anrufen · ✘ abwarten und Tee trinken · ✘ ein Glas Milch geben
-2. Schierling kann auch **über die Haut** wirken und sie reizen. Den Gefleckten Schierling darum **nie anfassen** und nicht mit bloßen Händen ausreißen.
-   - Frage: Warum fasst man den Gefleckten Schierling nicht an?
-   - ✔ weil sein Gift auch über die Haut wirken kann · ✘ weil er Stacheln hat · ✘ weil er sonst sofort welkt
+1. Das Gift des Gefleckten Schierlings (**Coniin**) lähmt die Muskeln bis zur **Atemlähmung**, bei klarem Bewusstsein. Schon **ein halbes bis ein Gramm** kann töten, auch über die Haut kann es wirken: **nicht anfassen**. Bei Verdacht sofort **Giftnotruf oder 112**.
+   - Frage: Was gilt beim Gefleckten Schierling?
+   - ✔ nicht anfassen, bei Verdacht sofort Giftnotruf oder 112 · ✘ kurz kosten ist erlaubt, dann gut nachspülen · ✘ erst bei Fieber am nächsten Tag Hilfe holen
+2. Der **Hecken-Kälberkropf** ist schwach giftig und kann an ähnlichen Stellen stehen. Sein Stängel ist **borstig behaart** und **dunkelrot gefleckt**, die Blätter sind rau behaart und riechen auch nach Möhre. Der Geruch allein beweist also nichts.
+   - Frage: Woran unterscheidest du den Hecken-Kälberkropf vom Giersch?
+   - ✔ borstig behaart mit dunkelroten Flecken · ✘ völlig kahl mit dreikantigem grünem Stiel · ✘ er riecht als Einziger nie nach Möhre
 3. Giersch breitet sich mit **weißen Wurzelausläufern** im Boden aus. Schon ein kleines Stück Wurzel, das im Boden bleibt, wird zu einer neuen Pflanze. Darum wird man ihn im Garten so schwer los.
    - Frage: Warum kommt Giersch im Garten immer wieder?
    - ✔ Schon kleine Wurzelstücke im Boden treiben neu aus. · ✘ Vögel säen ihn jede Nacht neu. · ✘ Er wächst nur aus Samen vom Nachbarn.
 
-Quellen: AGES „Gefleckter Schierling“ (Coniin, 0,5 bis 1 g tödlich, Hautkontakt); DocCheck Flexikon „Gefleckter Schierling“ (Atemlähmung bei Bewusstsein); Gelbe Seiten Ratgeber „Giersch bekämpfen“ und Gartenakademie Rheinland-Pfalz „Kontrolle von Wildkräutern im Garten“ (Wurzelstücke).
+Quellen: AGES „Gefleckter Schierling“; DocCheck Flexikon „Gefleckter Schierling“; naturadb „Chaerophyllum temulum“; KIT Karlsruhe, Skript „Apiaceae“; Gartenakademie Rheinland-Pfalz (Wurzelstücke).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Giersch ist eines unserer **ältesten Wildgemüse**. Junge Blätter schmecken roh in **Salat, Quark und Pesto**, gedünstet wie **Spinat** oder in Suppe.
@@ -80,16 +80,16 @@ Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, V
 Quellen: Hornbach „Giersch bekämpfen“ (Essig, Salz, kochendes Wasser); Utopia „Giersch bekämpfen: Wie du das Unkraut loswirst“ (Mulch, Bodendecker); Ökotest „Giersch bekämpfen oder für Rezepte nutzen“; Ökotest „Giersch bekämpfen: Tipps, wie man das Kraut im Garten loswird“ (Kartoffeln beschatten den Giersch und entziehen ihm Nährstoffe); gartenjournal.net „Giersch und Kartoffeln“; Hornbach „Giersch bekämpfen“ (kleinste Wurzelreste entfernen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die **weißen Dolden** des Giersch sind ein Treffpunkt für viele **Insekten**: An ihm hat man über **30 Wildbienen-Arten** und über **80 Schwebfliegen-Arten** gezählt. Eine blühende Giersch-Ecke darf darum auch mal stehen bleiben.
-   - Frage: Wem nützt ein blühender Giersch?
-   - ✔ vielen Insekten wie Schwebfliegen und Wildbienen · ✘ niemandem, er ist nur Unkraut · ✘ nur den Schnecken
-2. Wer Giersch im Wald oder am Waldrand sammelt, nimmt **nur die jungen Blätter** und lässt die Pflanzen stehen. Es gilt die **Handstrauß-Regel**: kleine Mengen für den eigenen Bedarf, in Naturschutzgebieten meist gar nicht.
-   - Frage: Wie viel Giersch darfst du in der freien Natur sammeln?
-   - ✔ kleine Mengen für den eigenen Bedarf · ✘ so viel ins Auto passt · ✘ gar keinen, auch nicht im Garten
-3. Wer anderen Giersch zeigt, zeigt immer **auch die giftigen Doldenblütler**. Ein Bestimmungsbuch oder eine **Kräuterwanderung** mit Fachleuten hilft, die Merkmale sicher zu lernen.
-   - Frage: Wie lernt man Doldenblütler am sichersten?
-   - ✔ mit Bestimmungsbuch und Kräuterwanderung mit Fachleuten · ✘ nur mit einer Handy-App · ✘ durch Probieren
+1. Der Kennerblick auf die Blüte: Giersch hat **weder Hülle noch Hüllchen**, also keine kleinen Blättchen unter der Dolde und den Döldchen. **Schierling, Hundspetersilie, Engelwurz und Kälberkropf** haben welche.
+   - Frage: Was fehlt beim Giersch unter Dolde und Döldchen?
+   - ✔ jede Art von Hüllblättchen · ✘ die Stiele der einzelnen Blüten · ✘ die grünen Fruchtansätze
+2. Wer Giersch weitergibt, lehrt die **ganze Prüfkette**: Blattstiel **dreikantig und nicht hohl**, Pflanze **kahl**, Blatt **drei mal drei**, Geruch nach Möhre. Fehlt **ein** Punkt, bleibt die Pflanze stehen.
+   - Frage: Ein Blattstiel ist rund und hohl. Was tust du?
+   - ✔ stehen lassen, das ist nicht sicher Giersch · ✘ mitnehmen, wenn es nach Möhre riecht · ✘ mitnehmen, wenn die Blätter gesägt sind
+3. Blühender Giersch ist ein **Insektenmagnet**: **31 Wildbienen-** und **85 Schwebfliegen-Arten** sind an ihm nachgewiesen. Eine Ecke darf stehen bleiben. In der freien Natur gilt nur **kleine Menge** für den Eigenbedarf.
+   - Frage: Wem nützt ein blühender Giersch besonders?
+   - ✔ vielen Schwebfliegen und Wildbienen · ✘ vor allem Fischen im Gartenteich · ✘ niemandem, seine Blüten sind leer
 
-Quellen: NABU „Giersch im Porträt“ (Wildbienen, Schwebfliegen, Falter); naturadb.de „Aegopodium podagraria“ (nach FloraWeb: 31 Wildbienen-, 85 Schwebfliegen-Arten); Bundesnaturschutzgesetz § 39 Absatz 3 (Handstrauß-Regel); Utopia „Giersch erkennen und sammeln“; überlebenskunst.at „Liste Doldenblütler“ (Listen ersetzen kein Bestimmen).
+Quellen: überlebenskunst.at „Liste Hülle und Hüllchen bei Doldenblütlern“; Universität Bayreuth, BayCEER „Aegopodium podagraria“ (ohne Hülle und Hüllchen, Blattstiel dreikantig und nicht hohl, kahl); LfL Bayern „Wildkräuter: Giersch“; naturadb (nach FloraWeb); Bundesnaturschutzgesetz § 39 Absatz 3.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

@@ -41,17 +41,17 @@ Quellen: Wikipedia „Gefleckter Aronstab“ (Standort, Blütezeit April bis Mai
 Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Aronstab als Doppelgänger des Sauerampfers); Apotheken Umschau „Bärlauch: Achtung, giftige Doppelgänger“ (parallele und verzweigte Blattadern); Wikipedia „Gefleckter Aronstab“ (Flecken nur bei manchen Pflanzen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wer Aronstab in den Mund nimmt, spürt **fast sofort** Brennen, Schmerzen und Schwellung an Lippen, Zunge und Mund, dazu viel Speichel. Darum essen Kinder meist **nur wenig** davon. Größere Mengen können Erbrechen und Durchfall auslösen.
-   - Frage: Wann merkt man, dass man Aronstab im Mund hat?
-   - ✔ fast sofort durch Brennen und Schwellung im Mund · ✘ erst nach einer Woche · ✘ gar nicht, er schmeckt süß
-2. Auch der **Pflanzensaft auf der Haut** kann rot werden, brennen und **Blasen** bilden, ähnlich wie eine leichte Verbrennung. Ins Auge darf er nicht kommen.
-   - Frage: Was kann der Saft des Aronstabs auf der Haut anrichten?
-   - ✔ Rötung, Brennen und Blasen wie bei einer Verbrennung · ✘ gar nichts, er ist nur innerlich giftig · ✘ er färbt die Haut nur gelb
-3. Die Blüte ist eine **Falle**: Der Kolben wird warm und riecht, kleine **Schmetterlingsmücken** rutschen in den Kessel und bestäuben dort die Blüten. Später kommen sie wieder frei. Die Pflanze gibt ihnen keine Nahrung, sie **täuscht** sie nur.
-   - Frage: Wie lockt der Aronstab kleine Mücken an?
-   - ✔ Sein Kolben wird warm und gibt Duft ab. · ✘ Er bietet viel süßen Nektar. · ✘ Er leuchtet nachts hell.
+1. Die Kristalle wirken **fast sofort**: Brennen und Schwellung an Lippen, Zunge und Mund, viel Speichel. Darum essen Kinder meist nur wenig, größere Mengen machen Erbrechen und Durchfall. Auch der **Saft auf der Haut** kann Blasen bilden wie eine leichte Verbrennung.
+   - Frage: Wie zeigt sich Aronstab im Mund und auf der Haut?
+   - ✔ sofortiges Brennen im Mund, auf der Haut Rötung und Blasen · ✘ Beschwerden erst nach Tagen, die Haut bleibt immer heil · ✘ süßer Geschmack, auf der Haut nur gelbe Flecken
+2. Die Blüte ist eine **Gleitfalle**: Unten bildet das Hüllblatt einen **Kessel**. Seine glatten Wände sind mit **Öltröpfchen** bedeckt, kleine Insekten rutschen daran ab und kommen nicht mehr hoch.
+   - Frage: Warum kommen die Mücken aus dem Kessel nicht gleich heraus?
+   - ✔ Die glatten, öligen Wände lassen sie abrutschen. · ✘ Die Blüte klappt oben wie eine Muschel zu. · ✘ Klebriger Nektar hält ihre Flügel fest.
+3. Der braune Kolben **heizt sich auf**, bis zu 15 Grad über die Luft. So verströmt er seinen üblen **Geruch nach Aas und Urin** stärker. Er lockt Schmetterlingsmücken an, die einen Platz für ihre **Eier** suchen. Die Blüte täuscht sie.
+   - Frage: Wozu erwärmt sich der Kolben des Aronstabs?
+   - ✔ um seinen Geruch stärker zu verströmen · ✘ um die roten Beeren schneller reifen zu lassen · ✘ um Schnecken von den Blättern fernzuhalten
 
-Quellen: Tox Info Suisse „Aronstab“ (rasches Brennen, Schwellung, Speichelfluss; Haut wie Verbrennung, Blasen; Magen-Darm bei größeren Mengen); familie.de „Ist der Aronstab giftig?“ (brennender Geschmack schreckt Kinder ab); Wikipedia „Gefleckter Aronstab“ (Kesselfalle, Erwärmung, Schmetterlingsmücken, Täuschblume).
+Quellen: Tox Info Suisse „Aronstab“; familie.de „Ist der Aronstab giftig?“; Universität Mainz, Wildwuchs „Arum maculatum“ (Kessel, Öltröpfchen, Erwärmung, Eiablageplätze); Bayerisches Landesamt für Umwelt „Gefleckter Aronstab“ (bis 15 Grad über der Außentemperatur, Aasgeruch).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Hat ein Kind Aronstab im Mund: **Reste herausholen**, den Mund ausspülen und einen Schluck **Wasser oder Tee** geben. **Kein Erbrechen** auslösen, **keine Milch** und **kein Salzwasser**. Dann den **Giftnotruf** anrufen.
@@ -67,29 +67,29 @@ Quellen: Tox Info Suisse „Aronstab“ (rasches Brennen, Schwellung, Speichelfl
 Quellen: Tox Info Suisse „Aronstab“ (Reste entfernen, Mund spülen, kein Erbrechen; Haut und Augen 10 bis 15 Minuten spülen; größere Mengen melden); BfR „Giftpflanzen: Wie kann man sich schützen“ (kein Erbrechen, keine Milch, kein Salzwasser, Pflanzenteile mitnehmen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In alten Büchern liest man, die Knolle sei **Notnahrung**. In England machte man früher daraus durch vielfaches **Waschen, Kochen und Trocknen** Stärke, den „Portland-Sago“, und die Hände der Arbeiterinnen wurden dabei wund. Prüfen: **Nicht nachmachen**, die Knolle ist roh stark giftig. Wofür man den Aronstab früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
-   - Frage: Kann man die Knolle des Aronstabs als Notnahrung nutzen?
-   - ✔ Nein, sie ist giftig, alte Rezepte damit nicht nachmachen. · ✘ Ja, roh geschält ist sie ein gutes Wildgemüse. · ✘ Ja, einmal kurz abspülen reicht.
-2. „**Was die Vögel fressen, kann ich auch essen**“ ist ein **gefährlicher Irrtum**. Vögel vertragen manche Beeren, die für Menschen giftig sind. Rote Beeren am Waldboden nur essen, wenn man sie sicher kennt.
-   - Frage: Ist eine Beere ungiftig, weil Vögel sie fressen?
-   - ✔ Nein, Vögel vertragen manches, was für uns giftig ist. · ✘ Ja, Vögel fressen nie etwas Giftiges. · ✘ Ja, aber nur bei roten Beeren.
-3. Ein alter Rat lautet, bei Vergiftungen **Milch** zu trinken. Das BfR rät davon ab: Milch kann bei manchen Giften die **Aufnahme in den Körper fördern**. Besser ist ein Schluck Wasser oder Tee und der Anruf beim Giftnotruf.
-   - Frage: Ist Milch ein gutes Mittel bei Vergiftungen?
-   - ✔ Nein, sie kann manche Gifte sogar schneller aufnehmen lassen. · ✘ Ja, Milch löscht jedes Gift. · ✘ Ja, je mehr Milch, desto besser.
+1. Die Knolle ist voller **Stärke**. Früher stärkte man damit Kleidung, und in England kochte man daraus nach vielfachem Waschen und Trocknen den „Portland-Sago“. Den Arbeiterinnen wurden dabei die **Hände wund**. Prüfen: **Nicht nachmachen**, roh ist die Knolle stark giftig. Die Heilanwendungen findest du in der Heilkunde.
+   - Frage: Was gilt für die alten Rezepte mit der Aronstabknolle?
+   - ✔ nicht nachmachen, roh ist die Knolle stark giftig · ✘ roh geschält ist die Knolle ein gutes Wildgemüse · ✘ einmal kalt abspülen macht die Knolle harmlos
+2. „**Was Vögel fressen, kann ich auch essen**“ ist beim Aronstab ganz falsch: Vögel fressen seine roten Beeren ohne Schaden und **verbreiten so die Samen**. Für Menschen sind sie stark giftig. Kindern sagt man darum: **Anschauen, nicht in den Mund.** Wo Kleinkinder spielen, gehört kein Aronstab in den Garten.
+   - Frage: Vögel fressen Aronstabbeeren. Was folgt daraus?
+   - ✔ nichts: Für Menschen bleiben sie stark giftig · ✘ reife Beeren sind dann auch für Kinder sicher · ✘ gekocht kann man sie wie Johannisbeeren essen
+3. Manche verlassen sich auf die **Geschmacksprobe**: „Was nicht brennt, ist gut.“ Aronstab brennt sofort, die **Herbstzeitlose** aber wirkt erst **nach Stunden**. Wer im Bärlauchwald auf die Zunge wartet, bemerkt das gefährlichere Gift zu spät.
+   - Frage: Warum ist Probieren kein Test im Bärlauchwald?
+   - ✔ Manche Gifte merkt man erst nach Stunden. · ✘ Alle giftigen Pflanzen brennen gleich stark. · ✘ Erst gekocht verraten Blätter ihren Geschmack.
 
-Quellen: NABU „Stechpalme“ (für Menschen giftige Früchte, bei Drosseln beliebt); gartenjournal.net „Wilder Wein“ (für Menschen giftig, für Vögel Nahrung); BfR „Giftpflanzen: Wie kann man sich schützen“ (keine Milch); Wikipedia (englisch) „Arum maculatum“ und plant-lore.com „Lords-and-ladies“ (Stärke aus den Knollen, Portland-Sago bis ins 19. Jahrhundert, Gerard: wunde, aufgesprungene Hände; nur durch wiederholtes Waschen und Trocknen, roh giftig); M. Grieve „A Modern Herbal: Cuckoo-pint“.
+Quellen: Wikipedia (englisch) „Arum maculatum“ (Stärke für Kleidung, Vögel verbreiten die Samen); plant-lore.com „Lords-and-ladies“ (Portland-Sago); Universität Mainz, Wildwuchs (Samen durch Tiere); Tox Info Suisse „Aronstab“ und „Die giftigen Doppelgänger des Bärlauchs“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Aronstab gehört in unsere **Laubwälder** und ist für die Mücken, die ihn bestäuben, wichtig. Man reißt ihn im Wald nicht aus, sondern **kennt ihn** und lässt ihn stehen.
-   - Frage: Was tust du mit einem Aronstab im Wald?
-   - ✔ ihn erkennen und stehen lassen · ✘ ihn ausreißen, damit niemand ihn isst · ✘ die Beeren für Vögel pflücken
-2. Kindern zeigt man früh die **roten Beeren** und sagt: **Anschauen, nicht in den Mund.** Wo kleine Kinder im Garten spielen, gehört kein Aronstab hin.
-   - Frage: Was bringst du kleinen Kindern beim Aronstab bei?
-   - ✔ Die roten Beeren nur anschauen, nie in den Mund nehmen. · ✘ Eine Beere zu probieren ist ungefährlich. · ✘ Nur die grünen Beeren sind giftig.
-3. Wer anderen das Bärlauch-Sammeln zeigt, zeigt **alle Doppelgänger** mit: Maiglöckchen, Herbstzeitlose und Aronstab. Beim Ernten **jedes Blatt einzeln** ansehen und nicht büschelweise rupfen.
-   - Frage: Wie erntet man Bärlauch, damit kein Aronstab in den Korb kommt?
-   - ✔ jedes Blatt einzeln ansehen und abschneiden · ✘ ganze Büschel auf einmal ausreißen · ✘ nur im Dunkeln ernten, dann riecht man besser
+1. Die Falle läuft über **zwei Tage**: Abends duftet der Kolben, die Mücken fallen hinein und bestäuben unten die **weiblichen Blüten**. Darüber sitzen die männlichen, und ein Kranz aus **Borsten** sperrt den Ausgang. Am nächsten Tag sind die Mücken mit Pollen beladen, das Hüllblatt erschlafft und sie kommen frei.
+   - Frage: In welcher Reihenfolge arbeitet die Aronstabblüte?
+   - ✔ erst bestäuben, dann Pollen aufladen, dann freilassen · ✘ erst Pollen abwerfen, dann verdauen, dann blühen · ✘ erst Beeren bilden, dann Mücken anlocken
+2. Der Aronstab ist ein **Zeiger** für frischen, nährstoffreichen, tiefgründigen Lehmboden, besonders in **Auwäldern** und feuchten Buchenwäldern. Seine Nachbarn sind Buschwindröschen und Lerchensporn. Wo du ihn siehst, prüfst du Bärlauch **Blatt für Blatt**, nie büschelweise.
+   - Frage: Was verrät ein Aronstab über den Standort?
+   - ✔ frischen, nährstoffreichen und tiefen Boden · ✘ trockenen, mageren und flachen Sandboden · ✘ sauren Torfboden mit stehendem Wasser
+3. Die Knolle überdauert im Boden, die Blätter **verschwinden im Sommer**. Dann verraten nur noch die **Beerenstängel** die Stelle. Wer im Frühjahr Bärlauch sammeln will, merkt sich solche Plätze und zeigt sie auch anderen.
+   - Frage: Wozu merkt man sich im Sommer die Beerenstängel?
+   - ✔ um im Frühling dort besonders genau zu prüfen · ✘ um dort im Herbst die Knollen zu ernten · ✘ um dort die Beeren zum Trocknen zu holen
 
-Quellen: Wikipedia „Gefleckter Aronstab“ (Bestäubung durch Mücken); NABU „Mit Giftpflanzen leben lernen“ (Kinder aufklären statt ausrotten); Tox Info Suisse „Die giftigen Doppelgänger des Bärlauchs“ (jedes Blatt einzeln prüfen); BfR „Verwechslungsgefahr bei Bärlauch“.
+Quellen: Universität Mainz, Wildwuchs „Arum maculatum“ (Ablauf, weibliche und männliche Blüten, Reusenhaare); Bayerisches Landesamt für Umwelt „Gefleckter Aronstab“ (Knolle, Standort, Begleitpflanzen); Wikipedia „Gefleckter Aronstab“ (Blätter welken, Beerenstand).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

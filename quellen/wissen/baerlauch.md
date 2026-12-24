@@ -41,30 +41,30 @@ Quellen: Wikipedia „Bärlauch“; AGES „Bärlauch“; gartenjournal.net „H
 Quellen: BfR; AGES; Giftinformationszentrum Nord; Wikipedia „Maiglöckchen“, „Herbstzeitlose“, „Gefleckter Aronstab“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die **Herbstzeitlose** ist so gefährlich, weil ihr Gift **erst nach zwei bis sechs Stunden** wirkt: Brennen im Mund, Erbrechen, schwerer Durchfall, später Organversagen. Es gibt kein Gegengift. Schon kleine Mengen können tödlich sein.
-   - Frage: Wann merkt man eine Vergiftung mit Herbstzeitlose?
-   - ✔ oft erst nach zwei bis sechs Stunden · ✘ sofort beim ersten Bissen · ✘ erst nach einer Woche
-2. Darum gilt: Wer nach einem Bärlauch-Essen Übelkeit, Erbrechen oder Durchfall bekommt, ruft **sofort den Giftnotruf oder die 112** und hebt Reste auf.
-   - Frage: Was tust du, wenn dir nach einem Bärlauch-Essen übel wird?
-   - ✔ sofort Giftnotruf oder 112 anrufen · ✘ abwarten bis morgen · ✘ noch mehr Bärlauch essen
-3. Im Juni werden die Blätter gelb, und der Bärlauch **zieht sich in seine Zwiebel** im Boden zurück. Aus ihr treibt er im nächsten Frühling wieder aus. Dafür braucht er seine Blätter: Mit ihnen sammelt er Kraft für die Zwiebel.
+1. Die **Herbstzeitlose** ist so tückisch, weil ihr Gift Colchicin **erst nach Stunden** wirkt, und schon **drei bis vier Blätter** können töten. Wer nach einem Bärlauch-Essen Übelkeit oder Durchfall bekommt, ruft **sofort Giftnotruf oder 112** und hebt Reste auf.
+   - Frage: Dir wird Stunden nach dem Bärlauch-Essen übel. Was tust du?
+   - ✔ sofort Giftnotruf oder 112 anrufen und Reste aufheben · ✘ bis morgen warten, weil Gift sofort wirken würde · ✘ Milch trinken und ein Glas Salzwasser nachlegen
+2. Das scharfe **Allicin** entsteht erst, wenn das Blatt **zerschnitten** wird. Hitze zerstört viel davon. Darum schmeckt Bärlauch **roh** oder erst **am Ende** ins warme Essen gegeben am kräftigsten.
+   - Frage: Wann gibt man Bärlauch ins warme Essen?
+   - ✔ erst ganz am Ende, damit das Aroma bleibt · ✘ gleich zu Beginn, damit er lange mitkocht · ✘ nach dem ersten Aufkochen für eine Stunde
+3. Im Frühsommer werden die Blätter gelb, und der Bärlauch **zieht sich in seine Zwiebel** zurück. Bis dahin sammelt er mit den Blättern **Kraft** für das nächste Jahr.
    - Frage: Wozu braucht der Bärlauch seine Blätter bis zum Sommer?
-   - ✔ um Kraft für seine Zwiebel zu sammeln · ✘ um Bienen anzulocken · ✘ gar nicht, sie sind nur Schmuck
+   - ✔ um Vorrat in seiner Zwiebel anzulegen · ✘ um im Herbst noch einmal zu blühen · ✘ um seine Samen vor Frost zu decken
 
-Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“; Hamburg, Botanischer Sondergarten „Giftpflanze des Jahres: Herbstzeitlose“; Wikipedia „Bärlauch“.
+Quellen: AGES „Bärlauch“ (Colchicin, drei bis vier Blätter); SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“; Apotheken Umschau „Bärlauch: Warum das Wildkraut gesund ist“ (Allicin, Hitze); Wikipedia „Bärlauch“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Bärlauch schmeckt am besten **roh oder nur kurz erhitzt**, zum Beispiel in Quark, Butter, Brot oder Suppe. Erst am Ende dazugeben, sonst verliert er sein Aroma.
-   - Frage: Wann gibt man Bärlauch ins warme Essen?
-   - ✔ erst ganz am Ende · ✘ ganz am Anfang, er muss lange kochen · ✘ gar nicht, er ist nur roh essbar
-2. Am besten hält er sich **eingefroren**, zum Beispiel gehackt in Eiswürfelformen. Selbst gemachtes **Pesto in Öl** ist kein Vorrat: In Öl können sich gefährliche Keime bilden (Botulismus). Pesto im Kühlschrank lagern und rasch aufbrauchen oder portionsweise einfrieren.
+1. Am besten hält er sich **eingefroren**, zum Beispiel gehackt in Eiswürfelformen. Selbst gemachtes **Pesto in Öl** ist kein Vorrat: In Öl können sich gefährliche Keime bilden (Botulismus). Pesto im Kühlschrank lagern und rasch aufbrauchen oder portionsweise einfrieren.
    - Frage: Wie macht man Bärlauch sicher haltbar?
    - ✔ einfrieren · ✘ als Pesto in Öl monatelang im Keller lagern · ✘ in der Sonne trocknen
-3. Man nimmt **nur ein Blatt pro Pflanze** und schneidet es knapp über dem Boden ab. Die meisten Pflanzen haben nur zwei Blätter, und mit dem übrigen Blatt sammelt der Bärlauch Kraft für das nächste Jahr. Die Zwiebel gräbt man nie aus.
-   - Frage: Wie viele Blätter nimmt man pro Bärlauch-Pflanze?
-   - ✔ nur ein Blatt, damit die Pflanze nicht zu schwach wird · ✘ alle Blätter, sie wachsen sofort nach · ✘ die ganze Pflanze mit Zwiebel
+2. Auf Wildblättern können Eier des **Fuchsbandwurms** sitzen. **Einfrieren** bei minus 18 Grad tötet sie **nicht**, Hitze ab etwa **60 Grad** schon. Blätter einzeln unter fließendem warmem Wasser waschen. Wer ganz sicher gehen will, gart sie durch.
+   - Frage: Was tötet Eier des Fuchsbandwurms sicher?
+   - ✔ Erhitzen auf etwa 60 Grad oder mehr · ✘ Einfrieren im Tiefkühlfach bei minus 18 Grad · ✘ kurzes Abspülen mit kaltem Wasser
+3. Man nimmt **nur ein Blatt pro Pflanze**, mit dem übrigen lebt sie weiter. Die Zwiebel gräbt man nie aus. Erlaubt ist eine **kleine Menge** für den eigenen Bedarf, in **Naturschutzgebieten** ist Sammeln meist verboten ⚠.
+   - Frage: Wie erntet man Bärlauch richtig?
+   - ✔ ein Blatt pro Pflanze, nur kleine Mengen · ✘ alle Blätter, weil sie sofort nachwachsen · ✘ die ganze Pflanze samt Zwiebel ausgraben
 
-Quellen: BfR „Selbst hergestellte Kräuteröle bergen gesundheitliche Risiken“; Bundeszentrum für Ernährung „Bärlauch“; SRF (zwei Blätter pro Pflanze); Bundesnaturschutzgesetz § 39.
+Quellen: BfR „Selbst hergestellte Kräuteröle bergen gesundheitliche Risiken“; AGES „Bärlauch“ (Fuchsbandwurm, Waschen); Bundesnaturschutzgesetz § 39.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Man hört oft, Bärlauch sei **nach der Blüte giftig**. Das stimmt nicht. Die Blätter werden nur zäher und bitterer. Dann kann man Knospen und Blüten nutzen.
@@ -80,16 +80,16 @@ Quellen: BfR „Selbst hergestellte Kräuteröle bergen gesundheitliche Risiken�
 Quellen: NABU „Bärlauch“; Ökotest „Bärlauch ernten“; Bergwelten „Bärlauchknospen als falsche Kapern“; BfR.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Für den eigenen Bedarf darf man eine **kleine Menge** sammeln, so viel wie ein Handstrauß. ⚠ In Naturschutzgebieten ist Sammeln meist ganz verboten.
-   - Frage: Wo ist Bärlauch-Sammeln meist verboten?
-   - ✔ in Naturschutzgebieten · ✘ im eigenen Garten · ✘ in jedem Wald
-2. Auf den Wegen bleiben, denn wer durch die Teppiche läuft, **zertritt die Pflanzen** und andere Frühblüher wie Buschwindröschen.
-   - Frage: Warum soll man beim Sammeln auf den Wegen bleiben?
-   - ✔ damit man die Pflanzen nicht zertritt · ✘ weil es dort mehr Bärlauch gibt · ✘ weil Bärlauch auf Wegen am besten schmeckt
-3. Man kann Bärlauch im **eigenen Garten** in einer schattigen, feuchten Ecke ansiedeln, mit Pflanzen aus der Gärtnerei. Dann muss man nicht im Wald sammeln, und man weiß sicher, was dort wächst. Auch das BfR rät im Zweifel zu Bärlauch aus kontrolliertem Anbau.
-   - Frage: Wie kann man den Bärlauch im Wald schonen und Verwechslungen vermeiden?
-   - ✔ ihn im eigenen Garten ansiedeln · ✘ möglichst viel auf einmal sammeln · ✘ die Zwiebeln im Wald ausgraben
+1. Bärlauch vermehrt sich vor allem durch **Samen**. Im ersten Jahr bildet der Keimling nur ein Blatt und eine winzige Zwiebel, bis zur **ersten Blüte vergehen Jahre**. Ein abgegrabener oder zertretener Bestand ist darum lange gestört: Bleib **auf den Wegen**.
+   - Frage: Wie schnell wächst ein junger Bärlauch zur blühenden Pflanze heran?
+   - ✔ Das dauert mehrere Jahre. · ✘ Er blüht schon nach wenigen Wochen. · ✘ Er blüht immer im ersten Sommer.
+2. Seine Samen fliegen nicht. Weiter kommt er vor allem mit **bewegter Erde**: an Hufen von Reh und Wildschwein, an **Schuhen** und Reifen oder mit abfließendem Wasser. Für den Garten nimmt man Pflanzen oder Samen **aus dem Handel**, statt im Wald auszugraben.
+   - Frage: Womit gelangt Bärlauch vor allem an neue Stellen?
+   - ✔ mit Erde an Hufen, Schuhen und Reifen · ✘ mit Flugschirmchen weit durch den Wind · ✘ mit Ranken, die meterweit kriechen
+3. Kenner prüfen noch zwei Doppelgänger: Die giftige **Weißwurz** hat Blätter, die **wechselweise an einem Stängel** sitzen, mit hängenden Glöckchen. Ein junges **Tulpenblatt** ist blaugrün, dick und wie mit **Wachs** überzogen.
+   - Frage: Woran erkennst du die Weißwurz neben Bärlauch?
+   - ✔ Ihre Blätter sitzen wechselweise an einem Stängel. · ✘ Jedes Blatt kommt einzeln mit Stiel aus dem Boden. · ✘ Ihre Blätter riechen beim Reiben stark nach Lauch.
 
-Quellen: Bundesnaturschutzgesetz § 39 (Handstrauß-Regel); NABU; BfR.
+Quellen: Tuexenia 10 (1990), Lebenszyklus von Allium ursinum (Samen, Keimung, Blüte nach Jahren, Ausbreitung durch Bodenbewegung); BfR „Bärlauch: Doppelgänger führen häufig zu Vergiftungen“ (Anbau); AGES „Bärlauch“ (Weißwurz, Tulpe).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)
