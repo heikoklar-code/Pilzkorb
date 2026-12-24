@@ -9,9 +9,8 @@
 ## Nach jeder Änderung
 1. Im Browser im Querformat testen (760x340 und 844x390).
 2. Auf `wissenshof` speichern.
-3. Das Claude-Artefakt „Pilzkorb“ neu veröffentlichen (https://claude.ai/artifact/VhFdXYQQgdVHo8FmnWfUKK, öffentlich geteilt, nur geänderte Dateien schicken).
-4. Anleitung und Kochbuch mit anpassen.
-5. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
+3. Anleitung und Kochbuch mit anpassen.
+4. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
 
 ## Paket für wissenshof.de (23.12.2026)
 - Nur bauen und schicken, wenn der Nutzer darum bittet, nicht nach jeder Änderung.
@@ -55,7 +54,7 @@
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
 - „Dein Wissen teilen“ (Reiter Erzählen): Alle Spieler dürfen einsenden, jede Einsendung wird vor dem Einbau geprüft. Projekt-E-Mail deinwissen@smart.ms (Konstante `TEIL_AN` in `index.html`, auch für „✉️ Kontakt“).
 - Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
-- Name: **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Alle Speicher-Schlüssel `pilzkorb-…` NICHT ändern, sonst ist der Spielstand weg. Das Claude-Artefakt heißt weiter „Pilzkorb“.
+- Name: **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Alle Speicher-Schlüssel `pilzkorb-…` NICHT ändern, sonst ist der Spielstand weg. Das öffentliche Claude-Artefakt „Pilzkorb“ wird nicht mehr gebraucht und nicht mehr veröffentlicht (24.12.2026).
 
 ## Wissenshof: ein Name, ein Arbeitsstand (24.12.2026)
 - Das Projekt läuft bei all-inkl (wissenshof.de). Änderungen immer so durchführen, dass es dort weiter funktioniert.
@@ -63,7 +62,7 @@
 - `main` ist nur die Umzugs-Seite an der alten Adresse: nicht mehr ändern und eingeschaltet lassen, bis die alten Spieler drüben sind (erst danach das Lager auf privat).
 - Test-Artefakt „Pilzkorb Test“: https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X (Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken).
 - Nicht bevormunden: Zeitplan und Umfang entscheidet der Nutzer.
-- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll. Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen (gilt auch für das öffentliche Artefakt).
+- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll. Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen.
 - wissenshof.de: Paket dem Nutzer schicken, er entpackt es bei all-inkl in den Hauptordner. Der Test-Knopf „Bücher öffnen“ steckt nur in `quellen/artefakt_test.py`, nie in `index.html`.
 - WICHTIGSTE VORGABE: höchstens 3 Klicks für den Spieler.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.

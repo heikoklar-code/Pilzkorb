@@ -17,7 +17,6 @@ Zuletzt geändert: 24.12.2026
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
 - Verein: Satzungs-Entwurf (eigene Sitzung).
-- Zu klären: Wird das öffentliche Claude-Artefakt „Pilzkorb“ nach der Umstellung noch gebraucht?
 - Alten Zweig `relaunch` auf GitHub löschen (macht der Nutzer).
 - Später: GitHub-Lager auf privat, wenn die alten Spieler drüben sind. Evtl. automatisches Hochladen zu all-inkl.
 
