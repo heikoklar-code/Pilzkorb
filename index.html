@@ -3646,7 +3646,8 @@ VQ.push(
   x:'Beide wachsen unter <b>Kiefern</b> und sind essbar. Schau auf den Hut und die Größe der Röhren.'});
 // ===== Vorlesen, Schriftgröße und „Dein Wissen teilen“ =====
 // Vorlesen: das Handy liest Texte mit seiner eingebauten Stimme vor
-const canSpeak='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+const VORLESEN=0;// Vorlesen ist aus, bis die Stimme besser klingt (Wunsch von Heiko, 24.12.2026)
+const canSpeak=!!VORLESEN&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 const spkBtn=(sel,big)=>canSpeak?`<button class="spk${big?' go alt':''}" type="button" data-speak="${sel}" aria-label="Vorlesen">🔊${big?' Vorlesen':''}</button>`:'';
 const spkStop=()=>{if(!canSpeak)return;try{speechSynthesis.cancel()}catch(e){}document.querySelectorAll('.spk.on').forEach(b=>b.classList.remove('on'))};
 // Deutsche Stimmen des Geräts, die natürlichsten zuerst
@@ -3663,6 +3664,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-speak]');i
   const sel=b.dataset.speak,el=sel.startsWith('#')?document.querySelector(sel):b.closest(sel);if(!el)return;
   b.classList.add('on');sprich(spkText(el),()=>b.classList.remove('on'))},true);
 if(canSpeak)try{speechSynthesis.getVoices()}catch(e){}
+$('stimmeBtn').hidden=!canSpeak;$('stimmeBtn').style.display=canSpeak?'':'none';
 $('stimmeBtn').addEventListener('click',()=>{if(!canSpeak)return;const L=stimmen(),b=$('stimmeBtn');if(!L.length){b.textContent='🗣 Keine deutsche Stimme gefunden';return}
   const i=(L.indexOf(stimme())+1)%L.length;try{localStorage.setItem('pilzkorb-stimme',L[i].voiceURI)}catch(e){}
   b.textContent=`🗣 Stimme ${i+1} von ${L.length}`;spkStop();sprich('Komm, setz dich zu mir. Ich erzähle dir vom Wald.')});
