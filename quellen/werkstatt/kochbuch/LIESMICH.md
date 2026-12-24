@@ -6,7 +6,7 @@ Stand 24.12.2026: Rezepte vom Nutzer für gut befunden ("das hört sich alles gu
 1. Die 12 Rezepte aus `stufe5.py` als 5. Stufe in `quellen/buecher/inhalt.py` übernehmen, dann `python3 quellen/buecher/bauen.py`.
 2. Neu: `m` = Fleisch vom Markt kostet Taler (Hack 8, Hähnchen 10, Schwein 12, Rind 15, Reh 20; geschätzt). Auch Speck und Hackfleisch in Stufe 3 umstellen.
 3. Neu: `b` = 3 Bilder der Arbeitsschritte. Beim Rezeptlesen zeigen, am Ende das fertige Gericht (`img`, Bild ist da).
-   Die Schrittbilder kommen aus `quellen/prompts/Serie154` bis `156` (noch nicht erzeugt); fehlende Bilder ausblenden.
+   Die Schrittbilder kommen aus `quellen/prompts/Serie154` bis `156`. Die 36 fertigen Bilder liegen in `motive/` (360x360 WebP) und kommen beim Einbau nach `img/motive/`.
 4. Beim Abfragen heißen die falschen Zutaten `f`. Dem Nutzer war das Wort "Fallen" unverständlich: im Spiel nicht verwenden.
 
 ## Bildaufträge (24.12.2026, vom Nutzer freigegeben, niedrige Qualität, Sammelauftrag)
