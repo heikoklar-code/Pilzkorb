@@ -41,55 +41,55 @@ Quellen: NABU „Blindschleiche“ (Lebensräume, versteckt, Jagd in der Dämmer
 Quellen: NABU „Blindschleiche“ (bewegliche Augenlider, langsamer und steifer, Maul öffnen beim Züngeln, fehlende Lücke in der Oberlippe); Wikipedia „Blindschleiche“ (Augenlider, Schwanzabwurf als Unterschied zu Schlangen); kreuzotter.md im Spiel (Zickzackband, Schlitzpupillen, schwarze Kreuzottern).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Blindschleiche frisst **Regenwürmer, Nacktschnecken** und haarlose Raupen. Sie spürt ihre Beute mit dem **Geruch** auf und schluckt sie ganz. Für Gärtner ist sie ein **Nützling**.
-   - Frage: Was frisst die Blindschleiche?
-   - ✔ Nacktschnecken, Regenwürmer und Raupen · ✘ Salat und Erdbeeren · ✘ Mäuse und kleine Vögel
-2. Ihre Feinde sind Vögel, Igel, Dachs, Fuchs und Marder. In Dörfern und Städten fangen auch **Katzen, Hunde und sogar Hühner** sie. Die größte Gefahr ist aber der Mensch: **Lebensraumverlust**, **Schneckenkorn** und Gift und das **Erschlagen aus Ekel**.
-   - Frage: Was schadet Blindschleichen im Garten besonders?
-   - ✔ Schneckenkorn, Gift und frei laufende Katzen · ✘ Laubhaufen und Steine · ✘ ein Komposthaufen
-3. Bundesweit gilt die Blindschleiche als **nicht gefährdet**, in mehreren Bundesländern steht sie aber auf der **Vorwarnliste** oder gilt als gefährdet. Deutschland trägt eine **besondere Verantwortung** für sie. Nach Bundesnaturschutzgesetz und Bundesartenschutzverordnung ist sie **besonders geschützt**.
-   - Frage: Darfst du eine Blindschleiche fangen und als Haustier halten?
-   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, weil sie nicht gefährdet ist. · ✘ Ja, wenn sie aus dem eigenen Garten ist.
+1. Unter ihren Schuppen liegen kleine **Knochenplättchen** (Fachleute sagen **Osteoderme**). Dieser Panzer macht sie fester, aber auch **steifer** als jede Schlange. Darum kommt sie auf ganz glattem Boden nur schlecht voran.
+   - Frage: Warum bewegt sich die Blindschleiche steifer als eine Schlange?
+   - ✔ weil unter ihren Schuppen Knochenplättchen liegen · ✘ weil sie noch kleine Beine unter der Haut trägt · ✘ weil sie nach der Winterruhe nie ganz auftaut
+2. Sie mag es **20 bis 25 °C** warm, sonnt sich aber **selten offen**. Meist wärmt sie sich **versteckt** unter Steinen, Rinde oder dichtem, halb schattigem Bewuchs. Wer nur sonnige Plätze absucht, übersieht sie.
+   - Frage: Wie wärmt sich die Blindschleiche meistens auf?
+   - ✔ versteckt unter Steinen, Rinde oder dichtem Bewuchs · ✘ stundenlang offen auf heißen Felsen in der Mittagssonne · ✘ indem sie in flachem, warmem Wasser schwimmt
+3. Sie ist sehr **ortstreu**: Ihr Wohngebiet ist oft nur etwa **400 bis 500 Quadratmeter** groß, also so groß wie ein kleiner Garten. **Verschwindet dort das Versteck, verschwindet meist auch das Tier.**
+   - Frage: Wie groß ist das Wohngebiet einer Blindschleiche oft?
+   - ✔ nur so groß wie ein kleiner Garten · ✘ so groß wie ein ganzer Landkreis · ✘ viele Kilometer entlang eines Flusses
 
-Quellen: NABU „Blindschleiche“ (Nahrung, Jagd mit Geruch, Feinde, Schneckenkorn und Pestizide, Erschlagen aus Ekel, Vorwarnliste in mehreren Ländern); Wikipedia „Blindschleiche“ (besonders geschützt nach BNatSchG und BArtSchV, bundesweit ungefährdet); Rote-Liste-Zentrum, Steckbrief „Blindschleiche“ (ungefährdet, Deutschland in hohem Maße verantwortlich).
+Quellen: DGHT, Broschüre „Die Blindschleiche, Reptil des Jahres 2017“ (Körpertemperatur, Verstecke, Ortstreue, Aktionsraum); Wikipedia „Blindschleiche“ (Knochenplättchen, steife Bewegung).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Wer Blindschleichen im Garten will, lässt **Laubhaufen, Steine, Totholz** und einen **Komposthaufen** liegen. Dort finden sie Verstecke und Futter. **Kein Schneckenkorn** streuen, sie erledigen einen Teil der Schneckenarbeit.
-   - Frage: Wie hilfst du Blindschleichen im Garten?
-   - ✔ Verstecke wie Laub, Steine und Kompost lassen und kein Schneckenkorn streuen · ✘ alles aufräumen und den Rasen ganz kurz halten · ✘ viel Schneckenkorn streuen
-2. **Vor dem Mähen** hohes Gras und Ränder kurz **ansehen** und lieber nicht zu tief mähen. Einen **Mähroboter** lässt man nur **am Tag** fahren, nicht in der Dämmerung oder nachts, und hält ihn von Laubhaufen und Hecken fern. Das schützt Blindschleichen, Igel und andere Kleintiere.
-   - Frage: Wann lässt du einen Mähroboter fahren, um Kleintiere zu schützen?
-   - ✔ nur tagsüber, nicht in der Dämmerung oder nachts · ✘ am liebsten nachts, dann stört er niemanden · ✘ immer, Kleintiere laufen von selbst weg
-3. Findest du eine Blindschleiche auf einem Weg oder in einem **Kellerschacht**, kannst du sie **vorsichtig mit beiden Händen unter dem Körper** in ein Versteck in der Nähe setzen. Nie am Schwanz greifen und nicht weit wegtragen.
-   - Frage: Eine Blindschleiche liegt in deinem Kellerschacht. Was tust du?
-   - ✔ sie vorsichtig unter dem Körper hochheben und in der Nähe ins Gebüsch setzen · ✘ sie am Schwanz herausziehen · ✘ sie in den Wald am anderen Ende der Stadt bringen
+1. **Kein Schneckenkorn** und kein Gift im Garten: Die Blindschleiche frisst vor allem **Nacktschnecken** und Würmer so verliert sie ihr Futter und kann selbst Schaden nehmen. Lieber ihr die Schnecken überlassen.
+   - Frage: Warum streust du in einem Garten mit Blindschleichen kein Schneckenkorn?
+   - ✔ weil es ihr schadet und ihr Futter vernichtet · ✘ weil sie davon zu schnell wachsen würde · ✘ weil es die Verstecke unter Steinen verklebt
+2. Auch **Kanten und Schächte** sind Fallen: **Bordsteine über etwa 15 cm** können Blindschleichen nicht überwinden. Deck **Kellerschächte** mit feinem Gitter ab und lege an steile Kanten ein Brett als Aufstieg.
+   - Frage: Was wird für Blindschleichen zur Falle?
+   - ✔ hohe Bordsteine und offene Kellerschächte · ✘ flache Trittsteine im Rasen · ✘ lockere Laubhaufen am Zaun
+3. **Vor dem Mähen** und vor dem Umsetzen von Kompost **hinsehen**, denn sie liegt tief im Gras und im warmen Kompost. **Mähroboter** nur **tagsüber** fahren lassen. Eine **Katze** im Haus braucht es, dass die Blindschleiche viele dichte Verstecke hat.
+   - Frage: Was tust du, bevor du den Komposthaufen umsetzt?
+   - ✔ nachsehen, weil Blindschleichen darin ruhen können · ✘ den Haufen kräftig mit der Gabel durchstechen · ✘ den Haufen mit kochendem Wasser übergießen
 
-Quellen: NABU „Blindschleiche“ (Gärten, Kompost, Pestizide und Schneckenkorn); Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026 (Holz- und Reisighaufen, Laub und Steine als Verstecke im Garten); Landeshauptstadt München „Mähroboter und Wildtiere“ und Region Hannover „Igelschutz und Mähroboter“ (nur tagsüber mähen, Rückzugsbereiche aussparen; gilt für Kleintiere allgemein); Wikipedia „Blindschleiche“ (Schwanzabwurf beim Festhalten).
+Quellen: DGHT, Broschüre „Die Blindschleiche“ (Gefahren: Schneckenkorn, Mähen, Katzen, Bordsteine); NABU „Blindschleiche“ (Nahrung, Kompost); Landeshauptstadt München „Mähroboter und Wildtiere“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher hielten viele die Blindschleiche für eine **giftige Schlange** und **erschlugen** sie. Das ist ein **doppelter Irrtum**: Sie ist **keine Schlange** und **nicht giftig**. Heute ist das Töten außerdem verboten.
-   - Frage: Was ist am alten Glauben dran, die Blindschleiche sei eine giftige Schlange?
-   - ✔ Nichts: Sie ist eine harmlose Echse ohne Gift. · ✘ Er stimmt: Sie ist die giftigste Schlange Europas. · ✘ Er stimmt halb: Nur ihr Schwanz ist giftig.
-2. Auch der Name führt in die Irre: Die Blindschleiche ist **nicht blind**, sie hat Augen mit Lidern. Der Name kommt wohl vom alten Wort „Plintslicho“, etwa „blendender Schleicher“, wegen ihres **glänzenden Körpers**. Wer das weiß, lässt sich vom Namen nicht täuschen und schaut auf die Augen.
-   - Frage: Kann die Blindschleiche sehen?
-   - ✔ Ja, sie hat Augen und kann sogar blinzeln. · ✘ Nein, sie ist völlig blind. · ✘ Nur nachts.
-3. Früher wie heute wird Kompost mit der Grabegabel umgesetzt. Dabei gilt: **Komposthaufen und Holzstapel nicht blind durchstechen**. Dort überwintern und ruhen Blindschleichen, Kröten und Igel. Lieber vorsichtig mit der Hand oder einer Schaufel Schicht für Schicht abtragen.
-   - Frage: Wie setzt du einen Komposthaufen um, in dem Blindschleichen leben könnten?
-   - ✔ vorsichtig Schicht für Schicht abtragen und hinsehen · ✘ kräftig mit der Grabegabel hineinstechen · ✘ ihn vorher mit kochendem Wasser übergießen
+1. Alter Glaube: „Die Blindschleiche ist **giftig** und gehört erschlagen.“ Beides ist **falsch**: Sie hat kein Gift und ist **besonders geschützt**. Wer sie erschlägt, verstößt gegen das Naturschutzgesetz.
+   - Frage: Was ist vom alten Rat zu halten, Blindschleichen zu erschlagen?
+   - ✔ falsch: sie ist ungiftig und gesetzlich geschützt · ✘ richtig: ihr Biss ist für Kinder lebensgefährlich · ✘ richtig, aber nur bei ganz großen Tieren im Haus
+2. Ihr Name täuscht: Er kommt vom althochdeutschen „**blintoslicho**“, etwa „**glänzender Schleicher**“. Blind ist sie nicht. Wer das weiß, achtet auf die **Augenlider**, mit denen sie blinzelt.
+   - Frage: Was bedeutet der alte Name der Blindschleiche wohl?
+   - ✔ glänzender Schleicher · ✘ blinder Wurm · ✘ giftige Schlange
+3. Ein alter Gärtnerrat: **Eine wilde Ecke liegen lassen.** Laub, Reisig, Steine und Totholz sind für sie Dach und Speisekammer zugleich. Den Winter verbringt sie in frostfreien Löchern, oft bis etwa **1 m tief**, gern gemeinsam mit anderen.
+   - Frage: Was bewirkt eine wilde Ecke im Garten?
+   - ✔ sie gibt Blindschleichen Versteck und Futter · ✘ sie lockt nur giftige Schlangen an · ✘ sie verhindert, dass Blindschleichen überwintern
 
-Quellen: NABU „Blindschleiche“ (Erschlagen aus Ekel, nicht blind, Name von „Plintslicho“, Kompost als Lebensraum, Überwinterung in frostfreien Löchern); Wikipedia „Blindschleiche“ (völlig harmlos, besonders geschützt).
+Quellen: DGHT, Broschüre „Die Blindschleiche“ (Name, Überwinterung, Verstecke, Verfolgung aus Angst vor Schlangen); NABU „Blindschleiche“; Wikipedia „Blindschleiche“ (besonders geschützt).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Gib weiter: Nicht jedes schlangenähnliche Tier ist eine Schlange. Die Blindschleiche ist **harmlos, nützlich und geschützt**. **Nie erschlagen**, sondern in Ruhe lassen.
-   - Frage: Was erklärst du jemandem, der eine Blindschleiche erschlagen will?
-   - ✔ Sie ist eine harmlose, geschützte Echse und frisst Schnecken. · ✘ Gute Idee, sie ist giftig. · ✘ Nur erschlagen, wenn sie größer als 30 cm ist.
-2. Blindschleichen brauchen **naturnahe Gärten, Hecken, Waldränder** und **ungespritzte Flächen**. Wer **auf Gift verzichtet** und **Unordnung** wie Laub- und Steinhaufen erlaubt, hilft ihnen am meisten.
-   - Frage: Was hilft Blindschleichen am meisten?
-   - ✔ naturnahe Gärten ohne Gift und mit Laub- und Steinhaufen · ✘ jeden Herbst alles Laub wegblasen · ✘ Hecken durch Mauern ersetzen
-3. Kindern erklärt man: Eine Blindschleiche darf man **anschauen**, aber **nicht am Schwanz fassen** und **nicht mitnehmen**. Wer eine **Katze** hat, lässt den Blindschleichen genug dichte Verstecke im Garten.
-   - Frage: Was sagst du einem Kind, das eine Blindschleiche gefunden hat?
-   - ✔ anschauen ja, aber nicht am Schwanz fassen und nicht mitnehmen · ✘ fang sie und nimm sie mit in dein Zimmer · ✘ zieh sie am Schwanz aus dem Laub
+1. Fachleute **weisen** Blindschleichen mit **ausgelegten Matten oder Dachpappe-Stücken** nach, unter denen sich die Tiere wärmen. In einer Schweizer Flussaue stammten **265 von 267 Nachweisen** von solchen Matten, nur zwei vom bloßen Sehen. ⚠ Zum Kartieren braucht man in der Regel eine **Erlaubnis**, weil die Art geschützt ist.
+   - Frage: Wie findet man Blindschleichen bei einer Zählung am besten?
+   - ✔ mit ausgelegten Matten, unter denen sie sich wärmen · ✘ mit lauten Rufen, auf die sie antworten · ✘ nur durch Spaziergänge in der Mittagshitze
+2. Sie ist **lebendgebärend im Ei**: Die Jungen wachsen in dünnen Eihüllen im Mutterleib. In Mitteleuropa bekommt ein Weibchen oft **nur jedes zweite Jahr** Nachwuchs. **Verluste holt ein Bestand darum nur langsam auf.**
+   - Frage: Warum erholt sich ein Bestand nach Verlusten nur langsam?
+   - ✔ weil Weibchen oft nur jedes zweite Jahr Junge bekommen · ✘ weil jedes Weibchen nur einmal im Leben Junge hat · ✘ weil die Jungen erst im Winter geboren werden
+3. Was man früher „die Blindschleiche“ nannte, sind heute **mehrere nahe verwandte Arten**. In Deutschland lebt die **Westliche Blindschleiche**, weiter im Osten Europas die **Östliche**, seit 2010 als eigene Art geführt. ⚠ Die Forschung dazu geht weiter.
+   - Frage: Was haben Forscher über „die“ Blindschleiche herausgefunden?
+   - ✔ Es sind mehrere nahe verwandte Arten. · ✘ Es ist in Wahrheit eine Schlange. · ✘ Sie ist dasselbe Tier wie die Ringelnatter.
 
-Quellen: NABU „Blindschleiche“ (Gefahren durch Mensch, Pestizide, Katzen, Lebensräume); Wikipedia „Blindschleiche“ (Schwanzabwurf, besonders geschützt).
+Quellen: DGHT, Broschüre „Die Blindschleiche“ (künstliche Verstecke, Fortpflanzung); Wikipedia „Blindschleiche“ (Artaufteilung); Rote-Liste-Zentrum, Steckbrief „Anguis fragilis“ (Trennung seit 2010). ⚠ Die Erlaubnispflicht beim Kartieren bitte je Bundesland prüfen.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

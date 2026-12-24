@@ -41,55 +41,55 @@ Quellen: NABU „Der Dachs“ (Baue bis 5 m tief, Junge im Februar oder März, m
 Quellen: Senatsverwaltung Berlin „Der Waschbär“; Umweltverwaltung Luxemburg, Erkennungsblatt „Waschbär“; NABU „Der Waschbär“; Methode Dachserfassung (wild-auf-wild.de) (Erdaushub, Rinnen, Polstermaterial, langkrallige Trittsiegel, Latrinen); Landesjagdverband Baden-Württemberg, „Aufgang Dachse“ (Jagd in Baden-Württemberg 08/2025); Lanius 28 (2019) „Fuchs oder Hund?“ (Fuchsspur).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. **Regenwürmer** sind die Lieblingsspeise des Dachses, manchmal machen sie **mehr als die Hälfte** seiner Nahrung aus. Er ist aber ein **Allesfresser** und frisst auch Käferlarven, Mäuse und sogar ganze **Wespennester**, die er ausgräbt.
-   - Frage: Was frisst der Dachs am liebsten?
-   - ✔ Regenwürmer · ✘ Tannenzapfen · ✘ Fische
-2. Der Dachs ist sehr **reinlich**: Er macht **nie in den Bau**, sondern in kleine, selbst gegrabene **Gruben** in der Nähe, die **Latrinen**. Sie zeigen anderen Dachsen auch die Grenze des Reviers. Wer frische Latrinen findet, weiß: Hier wohnt ein Dachs.
-   - Frage: Wohin macht der Dachs sein Geschäft?
-   - ✔ in kleine Gruben außerhalb des Baus · ✘ mitten in den Bau · ✘ immer ins Wasser
-3. Im Spätsommer frisst der Dachs gern **reife Früchte**: Fallobst, **Mais** und im Weinberg auch **süße Trauben**. Der Maisanbau hat die Zahl der Dachse vielerorts steigen lassen. Wer Garten oder Weinberg hat, rechnet im Spätsommer mit ihm.
-   - Frage: Was frisst der Dachs im Spätsommer gern?
-   - ✔ Fallobst, Mais und reife Trauben · ✘ nur Baumrinde · ✘ gar nichts, er schläft
-   
-Quellen: NABU „Der Dachs“; Nationalpark Berchtesgaden „Der Dachs“ (Regenwürmer teils über die Hälfte der Nahrung); Bonner Zoologische Beiträge 39 (Wespen als Dachsnahrung); derStandard „Der Dachs ist ein Heimscheißer“; Methode Dachserfassung (Latrinen); Landesjagdverband Baden-Württemberg 08/2025 (Mais); Beiträge zur Jagd- und Wildforschung 39 (Schäden im Weinberg ab etwa 60 bis 65 Grad Öchsle).
+1. Dachse haben eine **Keimruhe**: Gepaart wird vor allem im **Frühjahr**, doch die winzigen Keimlinge **warten monatelang** in der Mutter. Erst **im Dezember oder Januar** entwickeln sie sich weiter, die Jungen kommen **Februar oder März**.
+   - Frage: Was ist bei der Fortpflanzung des Dachses besonders?
+   - ✔ die Keimlinge ruhen monatelang, bevor sie weiterwachsen · ✘ die Jungen kommen schon zwei Wochen nach der Paarung · ✘ das Männchen brütet die Jungen in einem Nest aus
+2. Dachse leben oft in **Familiengruppen** (Clans) mit einem festen Revier. Mit einer **Duftdrüse unter dem Schwanz** „**stempeln**“ sie Grenzen, Gegenstände beim Bau und sich gegenseitig. So erkennen sie, wer dazugehört.
+   - Frage: Womit markiert der Dachs sein Revier?
+   - ✔ mit Duft aus einer Drüse unter dem Schwanz · ✘ mit lautem Rufen auf hohen Bäumen · ✘ mit Kratzspuren in frischem Schnee
+3. In der **Winterruhe** frisst er kaum oder nichts und lebt vom **Fett**, das er sich im Herbst angefressen hat. Störungen im Winter kosten diese Reserve. Darum im Winter **nicht am Bau graben oder lärmen**.
+   - Frage: Warum stört man einen Dachsbau im Winter nicht?
+   - ✔ Der Dachs zehrt von seinem Fett und braucht Ruhe. · ✘ Der Dachs schläft sonst nie wieder ein. · ✘ Der Dachs bekommt dann sofort Junge.
+
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Arbeitsblatt „Der Dachs“ (Keimruhe, Clans, Winterruhe); Wikipedia „Europäischer Dachs“ (Paarung, Keimruhe, Duftdrüsen, Markieren).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Gegen einen Dachs im Garten gibt es **kein Patentrezept**. Am ehesten hilft ein **lückenloser Zaun**, den er weder **untergraben** noch überklettern kann. **Kein Gift und keine Fallen**: Der Dachs unterliegt dem **Jagdrecht**, und Tierschutz gilt auch für ihn.
-   - Frage: Was hilft am ehesten, einen Dachs aus dem Garten fernzuhalten?
-   - ✔ ein lückenloser Zaun, den er nicht untergraben kann · ✘ Rattengift auslegen · ✘ eine Falle aufstellen
-2. Einen **Dachsbau** darf man **nie zuschütten** oder zustellen. Die Tiere liegen **tagsüber und im Winter** darin, im Frühjahr auch die Jungen. Hat sich ein Dachs am Haus eingerichtet, hilft die **Untere Jagdbehörde** oder der Jäger weiter.
-   - Frage: Ein Dachs hat unter deinem Gartenhaus einen Bau gegraben. Was tust du?
-   - ✔ den Bau nicht zuschütten und die Jagdbehörde fragen · ✘ alle Eingänge sofort zuschütten · ✘ Wasser hineinlaufen lassen
-3. Dachse kommen gern dorthin, wo es **leichtes Futter** gibt. Darum **Fallobst aufsammeln**, **Kompost abdecken** und kein Tierfutter draußen stehen lassen.
-   - Frage: Wie lockst du Dachse nicht in den Garten?
-   - ✔ Fallobst aufsammeln und Kompost abdecken · ✘ Katzenfutter auf die Terrasse stellen · ✘ Essensreste in den Rasen legen
+1. Gegen Dachsschäden gibt es **kein Patentrezept**. Am ehesten hilft ein **stabiler Zaun**, der **im Boden weiterläuft** oder unten nach außen umgeschlagen ist, denn er gräbt unter Zäunen durch. **Nie Gift oder Fallen**: Der Dachs unterliegt dem **Jagdrecht**.
+   - Frage: Wie hältst du einen Dachs am ehesten aus dem Garten?
+   - ✔ mit einem Zaun, unter dem er nicht durchgraben kann · ✘ mit Rattengift in kleinen Schälchen · ✘ mit einer selbst gebauten Falle am Loch
+2. Einen Bau darf man **nicht zuschütten** oder zustellen, weil die Tiere am Tag und im Winter darin liegen und im Frühjahr die Jungen. Auch ein **Fuchs** wohnt manchmal mit im selben Bau. Bei Problemen hilft die **Untere Jagdbehörde**.
+   - Frage: Ein Dachs hat unter deinem Schuppen gegraben. Was tust du?
+   - ✔ den Bau nicht zuschütten und die Jagdbehörde fragen · ✘ alle Eingänge sofort mit Erde verschließen · ✘ Wasser in die Röhren laufen lassen
+3. Halte das Futter fern: **Fallobst aufsammeln**, **Kompost abdecken**, kein Tierfutter draußen. Löcher im Rasen zeigen oft, dass dort **Engerlinge** leben. Der Dachs holt nur, was da ist.
+   - Frage: Was verraten dir viele Dachslöcher im Rasen oft?
+   - ✔ dass im Boden Käferlarven und Würmer leben · ✘ dass der Dachs dort seinen Winterschlaf beginnt · ✘ dass im Boden Nüsse vergraben liegen
 
-Quellen: SRF Kassensturz „Dachs macht meinen Rasen zum Acker: Was tun?“ (kein Patentrezept, lückenloser Zaun); Landkreis Esslingen, Faltblatt „Dachs“ (Tierschutz, Bejagung erst als letztes Mittel); Kanton Aargau, Merkblatt „Dachs“ (Bau nicht zuschütten); t-online „Dachs im Garten vertreiben: Tipps“; Nationalpark Eifel „Wildtier gefunden“ (Dachs ist jagdbares Wild).
+Quellen: SRF Kassensturz „Dachs macht meinen Rasen zum Acker“ (Zaun, kein Patentrezept); Kanton Aargau, Merkblatt „Dachs“ (Bau nicht zuschütten); Wikipedia „Europäischer Dachs“ (Fuchs im selben Bau).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Jägerrat für das Beobachten: **Gegen den Wind** ansitzen. Dachse **sehen schlecht**, aber sie **riechen ausgezeichnet**. Gut zu beobachten sind sie im **Sommer, von Juni bis August**, abends am Bau. Ruhig sitzen und nicht mit der Lampe leuchten.
-   - Frage: Wie beobachtest du einen Dachs am besten?
-   - ✔ ruhig und gegen den Wind sitzen · ✘ mit dem Wind im Rücken nah heranlaufen · ✘ mit der Taschenlampe in den Bau leuchten
-2. Eine alte **Bauernregel** zu **Lichtmess** (2. Februar) sagt: „Sonnt sich der Dachs in der Lichtmesswoch', bleibt er vier Wochen noch in sei'm Loch.“ Aus diesem Brauch wurde in Amerika der Murmeltiertag. **Prüfung:** Wetterfachleute sehen die Regel skeptisch, ein sicherer Zusammenhang ist **nicht nachgewiesen**. ⚠ Einzelne Wetterseiten sehen einen groben Zusammenhang.
-   - Frage: Kann man am Verhalten des Dachses an Lichtmess sicher das Wetter ablesen?
-   - ✔ Nein, ein sicherer Zusammenhang ist nicht nachgewiesen. · ✘ Ja, die Regel stimmt immer. · ✘ Ja, aber nur in Schaltjahren.
-3. Der alte Ruf „**schmutzig wie ein Dachs**“ ist ein **Irrtum**. Der Dachs ist sehr reinlich: Im Bau gibt es **keinen Kot**, und er trägt frisches **Gras und Laub** als Polster hinein.
-   - Frage: Stimmt es, dass der Dachs schmutzig ist?
-   - ✔ Nein, er ist sehr reinlich und hält seinen Bau sauber. · ✘ Ja, er schläft in seinem eigenen Kot. · ✘ Ja, er wäscht sich nie.
+1. Alter Spruch: „**Schmutzig wie ein Dachs**.“ **Falsch**: Er trägt **Gras, Moos und Laub** in den Kessel, legt es sogar zum **Lüften und Sonnen** hinaus und benutzt **Kotgruben außerhalb**. An diesen frischen Polstern erkennt man einen bewohnten Bau.
+   - Frage: Woran erkennst du, dass ein Dachsbau bewohnt ist?
+   - ✔ an frischem Polstergras und Kotgruben in der Nähe · ✘ an verschmutzten Essensresten im Eingang · ✘ an Federn, die an den Zweigen darüber hängen
+2. Eine **Lehre aus der Geschichte**: Um die Tollwut zu bekämpfen, wurden bis in die 1970er Jahre **Fuchsbaue begast**. Weil Dachse oft mit drin lebten, starben sehr viele. **Erst danach erholten sie sich.** Heute weiß man: In Erdbauen lebt oft mehr als eine Art.
+   - Frage: Warum gingen die Dachse bis in die 1970er stark zurück?
+   - ✔ weil Fuchsbaue begast wurden, in denen auch Dachse lebten · ✘ weil es plötzlich keine Regenwürmer mehr gab · ✘ weil alle Dachse in die Städte abgewandert waren
+3. Alte Jäger und Naturfreunde beobachten am Bau **gegen den Wind**, denn der Dachs **riecht sehr gut** und **sieht nur mäßig**. Am besten **im Sommer abends**, ruhig und ohne in den Bau zu leuchten.
+   - Frage: Wie beobachtest du einen Dachs, ohne ihn zu vertreiben?
+   - ✔ ruhig mit dem Wind im Gesicht und ohne Licht in den Bau · ✘ mit dem Wind im Rücken dicht am Eingang stehend · ✘ mit der Taschenlampe direkt in die Röhre leuchtend
 
-Quellen: Landesjagdverband Baden-Württemberg „Aufgang Dachse“ (Jagd in Baden-Württemberg 08/2025: gegen den Wind, Juni bis August); Kanton Aargau, Merkblatt „Dachs“; Schwäbische Zeitung „Tierische Wetterpropheten liegen oft richtig“; donnerwetter.de „Murmeltiertag: Die Erfolgsgeschichte einer deutschen Bauernregel“; joyn „Bauernregeln im Faktencheck“; derStandard „Der Dachs ist ein Heimscheißer“; Methode Dachserfassung (wild-auf-wild.de).
+Quellen: Bayerische LWG, „Der Dachs“ (Polster lüften, Begasung in den 1970ern); Wikipedia „Europäischer Dachs“ (Bestandsrückgang durch Begasung, Erholung); Rote-Liste-Zentrum, Steckbrief „Dachs“ (Begasung gegen Tollwut); Landesjagdverband Baden-Württemberg „Aufgang Dachse“ (gegen den Wind beobachten).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nach einem Unfall mit einem Dachs: Stelle sichern, Tier **nicht anfassen** und **nicht mitnehmen**, dann **Polizei (110) oder Jäger** rufen. Der Jäger sucht ein verletztes Tier mit seinem Hund, damit es nicht lange leidet. ⚠ In vielen Bundesländern besteht eine Meldepflicht.
-   - Frage: Du hast nachts einen Dachs angefahren. Was tust du?
-   - ✔ Stelle sichern und Polizei oder Jäger rufen · ✘ das Tier in den Kofferraum legen · ✘ einfach weiterfahren
-2. Wer einen **toten Dachs oder anderes totes Wild** am Straßenrand findet, kann ihn im **Tierfundkataster** des Deutschen Jagdverbands melden. So erfahren Fachleute, wo Tiere besonders oft überfahren werden und wo Schutz nötig ist.
-   - Frage: Wozu meldet man überfahrene Tiere im Tierfundkataster?
-   - ✔ damit man weiß, wo Tiere besonders oft überfahren werden · ✘ damit man eine Belohnung bekommt · ✘ damit man das Fell abholen darf
-3. Der Dachs hat **Jagd- und Schonzeiten**. In der Schonzeit werden die Jungen großgezogen. In Baden-Württemberg zum Beispiel darf er nur vom **1. August bis 31. Dezember** bejagt werden. ⚠ Die Zeiten sind je nach Bundesland verschieden. Gib weiter: Einen bewohnten Bau lässt man **vom Winter bis zum Sommer** besonders in Ruhe.
-   - Frage: Wann braucht ein bewohnter Dachsbau besonders viel Ruhe?
-   - ✔ vom Winter bis zum Sommer, wenn die Jungen da sind · ✘ nur an Silvester · ✘ nie, Dachse stört nichts
+1. Eine **Dachsburg** kann **Jahrzehnte bis Jahrhunderte** alt sein. In England wurde ein Bau mit **50 Kammern, 178 Eingängen und 879 Metern Gängen** beschrieben. Ein alter Bau ist darum **nicht ersetzbar**.
+   - Frage: Wie alt und groß kann ein Dachsbau werden?
+   - ✔ sehr alt, mit vielen Kammern und hunderten Metern Gängen · ✘ höchstens ein Jahr, dann wird er zugeschüttet · ✘ klein, mit nur einer Kammer direkt unter dem Laub
+2. ⚠ Die **Bundesjagdzeit** ist **1. August bis 31. Oktober**, die Länder weichen ab: Berlin und Bremen schonen ihn ganz, Mecklenburg-Vorpommern bejagt ihn länger. In den **Setz- und Aufzuchtzeiten** dürfen nötige **Elterntiere nicht** erlegt werden (§ 22 Absatz 4 Bundesjagdgesetz).
+   - Frage: Was gilt für Elterntiere in der Aufzuchtzeit?
+   - ✔ sie dürfen nicht erlegt werden, solange die Jungen sie brauchen · ✘ sie dürfen immer bejagt werden, wenn sie Schaden machen · ✘ sie sind nur an Sonn- und Feiertagen geschützt
+3. Nach einem **Unfall** mit Dachs: Stelle sichern, nicht anfassen, **Polizei oder Jäger** rufen. Tote Tiere am Straßenrand kannst du im **Tierfundkataster** melden. Fachleute sehen so, wo Querungen nötig sind.
+   - Frage: Wozu meldet man überfahrene Dachse im Tierfundkataster?
+   - ✔ um Gefahrenstellen an Straßen zu finden · ✘ um eine Prämie für den Fund zu bekommen · ✘ um das Fell abholen zu dürfen
 
-Quellen: ADAC „Wildunfall: So verhalten Sie sich richtig“; zdfheute „Jäger fordern: Nach jedem Wildunfall die Polizei rufen“; Deutscher Jagdverband, Broschüre „Tierfundkataster“ (2025); Landkreis Esslingen, Faltblatt „Dachs“ (Jagdzeit 1. August bis 31. Dezember, Jungdachse ab 1. Juni); Landesjagdgesetze der Länder.
+Quellen: Wikipedia „Europäischer Dachs“ (Baue, Beispiel aus England); gesetze-im-internet.de, JagdzeitV § 1 und BJagdG § 22 Abs. 4; Bayerische LWG „Der Dachs“ (Länderabweichungen); ADAC „Wildunfall“; Deutscher Jagdverband „Tierfundkataster“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

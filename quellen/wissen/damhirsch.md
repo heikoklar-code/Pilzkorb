@@ -41,55 +41,55 @@ Quellen: Wikipedia „Damhirsch“ (Lebensraum, Brunft Anfang Oktober bis Mitte 
 Quellen: Wikipedia „Damhirsch“ (Spiegel mit schwarzem Rand, langer Wedel, Unterschiede zum Rothirsch).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nach der Eiszeit lebte er wohl nur noch in **Vorderasien**. **Römer** und später Fürsten brachten ihn zurück nach Europa.
-   - Frage: Wer brachte den Damhirsch in viele Gegenden?
-   - ✔ die Römer und später Fürsten · ✘ Seefahrer aus Australien · ✘ er kam allein über den Atlantik
-2. In der **Brunft** fressen die Männchen kaum und verlieren viel Gewicht. Störungen in dieser Zeit kosten sie **Kraft**.
-   - Frage: Warum stört man Hirsche in der Brunft nicht?
-   - ✔ Sie fressen kaum und brauchen ihre Kraft. · ✘ Sie schlafen dann den ganzen Tag fest. · ✘ Sie verlieren dabei ihr Sommerfell.
-3. Werden es **zu viele**, leiden die Tiere und der junge Wald: Sie fressen **Triebe und Knospen**. Darum regelt die Jagd ihre Zahl.
-   - Frage: Was passiert bei zu viel Damwild im Wald?
-   - ✔ Junge Bäume werden stark verbissen. · ✘ Die Bäume wachsen dann schneller. · ✘ Die Hirsche bauen Nester in Kronen.
+1. Das **Geweih** erzählt grob das Alter: Im ersten Geweihjahr trägt der Hirsch nur **Spieße**, dann kommen Enden, ab etwa dem dritten Geweih beginnt eine **kleine Schaufel** („Löffler“), später sind es **Schaufler**. ⚠ Futter und Veranlagung verschieben das.
+   - Frage: Was trägt ein junger Damhirsch mit seinem ersten Geweih?
+   - ✔ zwei unverzweigte Spieße · ✘ zwei große, breite Schaufeln · ✘ ein Geweih mit zehn Enden
+2. **Alte Hirsche werfen zuerst ab**, meist zwischen **April und Mai**. Das neue Geweih wächst sofort nach, unter einer Haut aus Bast. Ab **August** reiben („**fegen**“) die Hirsche den Bast an Sträuchern und jungen Bäumen ab.
+   - Frage: Was passiert im August mit dem Geweih?
+   - ✔ der Bast wird an Sträuchern abgerieben · ✘ das ganze Geweih fällt herunter · ✘ das Geweih beginnt erst zu wachsen
+3. Die **Kälber** kommen nach etwa **33 Wochen** Tragzeit, meist **im Juni**, also etwa zwei Wochen später als beim Rothirsch. Die Weibchen bekommen meist **ein** Kalb, erstmals mit etwa zwei Jahren.
+   - Frage: Wann werden die meisten Damkälber geboren?
+   - ✔ im Juni · ✘ im Februar · ✘ im Oktober
 
-Quellen: Wikipedia „Damhirsch“ (Herkunft, Einführung, Gewichtsverlust in der Brunft, Wilddichte). ⚠ Verbissfolgen sind allgemeines forstliches Wissen.
+Quellen: Wikipedia „Damhirsch“ (Geweihentwicklung, Abwurf, Fegen, Tragzeit, Setzzeit).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Damwild ist Jagdrecht**: Nur Jagdberechtigte dürfen es erlegen, zu festgelegten Zeiten. Du schaust **nur zu**.
-   - Frage: Wer darf Damwild erlegen?
-   - ✔ nur Jagdberechtigte zur erlaubten Zeit · ✘ jeder, dem der Wald gehört · ✘ jeder, der ein Messer dabeihat
-2. Liegt ein **Kalb** allein im Gras, **nicht anfassen** und weggehen. Die Mutter kommt zum Säugen zurück.
+1. In der **Brunft** fressen die Hirsche kaum und können bis **27 %** ihres Gewichts verlieren. Sie **scharren Brunftkuhlen** in den Boden und markieren sie mit Harn. Wer eine solche Kuhle findet, weiß: Hier nicht hineinlaufen, besonders im **Oktober**.
+   - Frage: Was zeigen dir frisch gescharrte Kuhlen im Herbst?
+   - ✔ hier ist ein Brunftplatz, also Abstand halten · ✘ hier wurde ein Schatz vergraben · ✘ hier haben Dachse gerade Winterruhe
+2. Liegt ein **Kalb** allein im Gras, **nicht anfassen** und weggehen. Die Mutter kommt zum Säugen zurück. **Hunde** gehören in Damwildgebieten an die Leine.
    - Frage: Was tust du bei einem einsamen Damkalb?
-   - ✔ nicht anfassen und weggehen · ✘ mit nach Hause nehmen · ✘ mit Kuhmilch füttern
-3. Nach einem **Wildunfall** anhalten, Stelle sichern, **Polizei** rufen. Verletzte Tiere **nicht anfassen**, sie wehren sich.
-   - Frage: Was tust du nach einem Unfall mit Damwild?
-   - ✔ absichern und die Polizei rufen · ✘ weiterfahren, als wäre nichts · ✘ das Tier ins Auto laden
+   - ✔ nicht anfassen und leise weggehen · ✘ mit nach Hause nehmen und füttern · ✘ mit Kuhmilch aus der Flasche versorgen
+3. Die Augen stehen **seitlich**: Damwild sieht weit rundum, erkennt aber **ruhende Dinge schlecht** und reagiert stark auf **Bewegung**. Für Beobachtungen: **stillstehen** und den Wind nutzen, denn auch die Nase ist gut.
+   - Frage: Wie bleibst du beim Beobachten von Damwild am besten unbemerkt?
+   - ✔ stillstehen und auf den Wind achten · ✘ mit ruhigen Armbewegungen winken · ✘ schnell von einem Baum zum nächsten laufen
 
-Quellen: Bundesjagdgesetz (Damwild als jagdbare Art); NABU-Artenplakat Damwild und Deutscher-Jagdverband-Hinweise aus der Websuche (Kalb liegt im Gras); Polizei NRW „Wildlife accidents“ und Tierschutzbund (nicht anfassen). ⚠ Jagdzeiten je nach Bundesland verschieden.
+Quellen: Wikipedia „Damhirsch“ (Gewichtsverlust, Brunftkuhlen, Sehen, Riechen, Kälber).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Glaube: **„Ein Hirsch zählt seine Jahre am Geweih.“** Falsch: Er wirft es **jedes Jahr ab** und bildet ein neues. Ende und Schaufelgröße hängen auch vom **Futter** ab.
-   - Frage: Verrät das Geweih sicher das Alter?
-   - ✔ Nein, es wird jedes Jahr neu und hängt auch vom Futter ab. · ✘ Ja, jedes Ende steht für genau ein Jahr. · ✘ Ja, es wächst ein Leben lang ohne Abwurf.
-2. Gefundene **Abwurfstangen** darf man oft **nicht einfach behalten**: Sie gehören dem **Jagdberechtigten**. Frag nach.
-   - Frage: Wem gehört eine gefundene Abwurfstange?
-   - ✔ dem Jagdberechtigten des Reviers · ✘ immer dem, der sie zuerst sieht · ✘ immer der nächsten Schule
-3. Aus Leder und Horn machten Menschen früher Kleidung und Griffe. Heute gilt: **Verwerten, was bei der Jagd anfällt**, statt Teile wegzuwerfen.
-   - Frage: Was ist heute an der alten Verwertung sinnvoll?
-   - ✔ möglichst alles vom erlegten Tier nutzen · ✘ nur das Geweih nehmen und alles lassen · ✘ Tiere nur wegen des Geweihs erlegen
+1. Alter Glaube: „**Jedes Geweihende ist ein Lebensjahr.**“ **Falsch**: Jedes Jahr wächst ein neues Geweih, und seine Größe hängt auch von **Futter, Gesundheit und Veranlagung** ab. Alter sehr alter Hirsche verrät es schlecht.
+   - Frage: Verrät die Zahl der Geweihenden sicher das Alter?
+   - ✔ nein, das Geweih wird jedes Jahr neu und hängt am Futter · ✘ ja, jedes Ende steht für genau ein Jahr · ✘ ja, weil das Geweih nie abgeworfen wird
+2. Wenn Damwild mit **steifen Beinen** auf der Stelle **hochfedert** („Prellsprünge“), mit hörbarem Aufschlag, ist etwas los: Es kann **Alarm** sein, bei Kälbern auch Spiel. Siehst du das, hat man dich vielleicht **bemerkt**: Dann ruhig stehen bleiben oder zurückgehen.
+   - Frage: Was können hohe Sprünge auf der Stelle beim Damwild bedeuten?
+   - ✔ Alarm: etwas hat das Rudel aufmerksam gemacht · ✘ Das Rudel schläft gleich ein. · ✘ Die Tiere wollen Menschen angreifen.
+3. **Abwurfstangen** darfst du **nicht einfach mitnehmen**: Sie gehören nach **§ 1 Absatz 5 Bundesjagdgesetz** dem **Jagdausübungsberechtigten**. Auch Fallwild steht ihm zu. Frag nach.
+   - Frage: Du findest eine Geweihstange im Wald. Was gilt?
+   - ✔ sie gehört dem Jagdberechtigten, also nachfragen · ✘ sie gehört immer dem, der sie findet · ✘ sie gehört dem nächsten Grundschulkind
 
-Quellen: Bundesjagdgesetz § 1 Abs. 5 (Aneignungsrecht an Abwurfstangen liegt beim Jagdausübungsberechtigten). ⚠ Die Verwertung früher ist allgemeines Kulturwissen.
+Quellen: Wikipedia „Damhirsch“ (Geweih und Alter, Prellsprünge); gesetze-im-internet.de, BJagdG § 1 Abs. 5.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Abstand halten** und **Hunde anleinen**, besonders im Frühsommer (Kälber) und in der Brunft.
-   - Frage: Wann ist Abstand besonders wichtig?
-   - ✔ im Frühsommer und zur Brunft · ✘ nur an Sonntagen im Winter · ✘ nur wenn Schnee liegt
-2. Nachts nicht mit starken **Lampen** ins Wild leuchten und Wege nicht verlassen. So bleibt es ruhig.
-   - Frage: Wie schonst du das Damwild?
-   - ✔ auf den Wegen bleiben und nicht blenden · ✘ nachts mit Lampen nach ihm suchen · ✘ abseits der Wege hinterherlaufen
-3. Wer das Tier kennt, erklärt anderen den Unterschied zu **Reh und Rothirsch**, am besten am Spiegel und am Geweih.
-   - Frage: Womit erklärst du anderen den Damhirsch?
-   - ✔ mit Spiegel, Schwanz und Schaufelgeweih · ✘ mit der Augenfarbe allein · ✘ mit der Länge seiner Zunge
+1. Fachleute schätzen das Alter am **Unterkiefer**: Der **Zahnwechsel** läuft bei Dam-, Rot- und Muffelwild ähnlich, ältere Stücke am **Abschliff** der Backenzähne. Am genauesten sind **Jahresringe im Zahnzement**. ⚠ Die Zeiten sind vor allem beim Rotwild belegt.
+   - Frage: Womit lässt sich das Alter eines erlegten Tieres am genauesten bestimmen?
+   - ✔ mit den Jahresringen im Zahnzement · ✘ mit der Länge des Schwanzes · ✘ mit der Farbe des Sommerfells
+2. Die **Bundesjagdzeiten** sind gestaffelt: **Hirsche und Alttiere** vom **1. September bis 31. Januar**, **Kälber** bis Ende Februar, **Schmaltiere** (junge Weibchen) und **Schmalspießer** schon ab **1. Juli**. Die für die Aufzucht nötigen Mütter sind in der Setzzeit geschützt. ⚠ Länder können abweichen.
+   - Frage: Ab wann haben erwachsene Hirsche und Alttiere Jagdzeit?
+   - ✔ ab 1. September · ✘ ab 1. Mai · ✘ das ganze Jahr über
+3. Der Damhirsch ist **nicht ursprünglich** hier: Er wurde von Menschen **eingeführt**, in Hessen 1577 in ein Gehege, später vielerorts ausgesetzt. Fachleute achten darauf, dass seine Zahl zum Wald passt, denn bei **zu viel Damwild** werden junge Bäume stark **verbissen** (abgefressen).
+   - Frage: Warum ist der Damhirsch bei uns ein Sonderfall?
+   - ✔ Menschen haben ihn eingeführt. · ✘ Er lebt nur in den Alpen. · ✘ Er ist kürzlich aus dem Meer gekommen.
 
-Quellen: Allgemeine Naturschutz- und Jagdhinweise; Merkmale nach Wikipedia „Damhirsch“.
+Quellen: LANUV NRW, „Altersbestimmung“ (Zahnwechsel, Abschliff, Zementzonen); gesetze-im-internet.de, JagdzeitV § 1 und BJagdG § 22 Abs. 4; Wikipedia „Damhirsch“ (Einführung 1577, Verbreitung).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

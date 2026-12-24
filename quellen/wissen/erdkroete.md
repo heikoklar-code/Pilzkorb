@@ -41,55 +41,55 @@ Quellen: Wikipedia „Erdkröte“ (Lebensraum, Kulturfolger, Laichschnüre 2 bi
 Quellen: NABU „Grasfrosch“ (Laichballen mit 700 bis 3.000 Eiern, ein Ballen je Weibchen); Wikipedia „Kreuzkröte“ (gelbe Rückenlinie, Iris zitronengelb bis grünlich, läuft mausartig, stark gefährdet, FFH-Anhang IV, streng geschützt); Wikipedia „Erdkröte“ (schwarze Kaulquappen); ANL Bayern, „Tiere live: Amphibien“ (Laichschnur und Laichballen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Erdkröten wandern jedes Jahr zu ihrem **angestammten Laichgewässer**, also meist dorthin, wo sie selbst geboren wurden. Liegt eine **Straße** dazwischen, sterben dort jedes Jahr Tausende. Darum stehen an solchen Stellen **Krötenzäune** und Warnschilder.
-   - Frage: Warum überqueren Erdkröten jedes Jahr dieselbe Straße?
-   - ✔ weil sie immer zu ihrem angestammten Laichgewässer wandern · ✘ weil sie den warmen Asphalt suchen · ✘ weil sie vor Autos fliehen wollen
-2. Kröten sterben nicht nur unter den Reifen. Fährt ein Auto **schnell** vorbei, kann der **Luftdruck** ihre inneren Organe verletzen. **Tempo 30** schützt sie viel besser. Das gilt auch für Motorrad- und E-Bike-Fahrer.
-   - Frage: Warum soll man bei Krötenwanderung höchstens Tempo 30 fahren?
-   - ✔ weil schnelle Autos die Kröten schon durch den Luftdruck töten können · ✘ weil Kröten sonst auf das Auto springen · ✘ weil die Straße sonst rutschig wird
-3. Die Erdkröte ist ein **Nützling**. Nachts frisst sie **Käfer, Spinnen, Asseln** und auch **Nacktschnecken** und deren Eier. Ihre Bestände gehen aber zurück, weil **feuchte Lebensräume** verschwinden und viele Tiere auf Straßen sterben.
-   - Frage: Warum freuen sich Gärtner über eine Erdkröte?
-   - ✔ weil sie nachts Nacktschnecken und Insekten frisst · ✘ weil sie Unkraut ausreißt · ✘ weil sie die Erde umgräbt
+1. Erdkröten sind **standorttreu**: Viele wandern Jahr für Jahr zum **selben Laichgewässer**. Darum hilft es wenig, sie woanders auszusetzen. Liegt eine **Straße** dazwischen, sterben dort viele Tiere.
+   - Frage: Warum bringt es wenig, wandernde Kröten in einen fremden Teich zu setzen?
+   - ✔ sie hängen an ihrem angestammten Laichgewässer · ✘ sie können in fremdem Wasser nicht schwimmen · ✘ sie legen nur in Pfützen auf Straßen ab
+2. Ein vorbeirasendes Auto kann Kröten durch den **Luftsog** verletzen, auch ohne sie zu treffen. **Tempo 30** in Krötennächten rettet viele. Das gilt auch für E-Bikes und Motorräder.
+   - Frage: Warum fährst du in Krötennächten höchstens Tempo 30?
+   - ✔ schnelle Fahrzeuge können Kröten schon durch den Sog töten · ✘ Kröten springen sonst gern auf die Motorhaube · ✘ bei Tempo 30 halten die Kröten sofort an
+3. Erdkröten sind Nachtjäger: Sie fressen **Käfer, Spinnen, Asseln** und **Nacktschnecken**. Wo sie fehlen, fehlt ein Helfer im Garten. Sie werden erst mit **etwa 3 bis 5 Jahren** geschlechtsreif, also erholen sich Verluste **nur langsam**.
+   - Frage: Warum erholt sich ein Krötenbestand nach Verlusten nur langsam?
+   - ✔ Kröten werden erst nach mehreren Jahren geschlechtsreif · ✘ jede Kröte legt nur ein einziges Ei · ✘ Kröten paaren sich nur alle zehn Jahre
 
-Quellen: Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026 (angestammte Laichgewässer, Luftdruck, „Tempo 30 schützt sie“, Nahrung, Rückgang); NABU „Gefährliche Wanderschaft“ (Untersuchung Prof. Hummel, TU Braunschweig: Unterdruck, bei 30 km/h überleben viele); NABU „Die Erdkröte“ (Verluste durch den Straßenverkehr).
+Quellen: Wikipedia „Erdkröte“ (Laichtreue, Nahrung, Geschlechtsreife); Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026; NABU „Gefährliche Wanderschaft“ (Sog, Tempo 30).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. An einem **Amphibienzaun** fallen die Kröten in **eingegrabene Eimer**. Helfer leeren die Eimer **am frühen Morgen und am frühen Abend**, tragen die Tiere über die Straße und **zählen** sie. Vorwissen braucht man nicht. Der NABU vor Ort zeigt alles.
-   - Frage: Wie hilft ein Amphibienzaun den Kröten?
-   - ✔ Sie fallen in Eimer, und Helfer tragen sie über die Straße. · ✘ Der Zaun hält sie für immer vom Teich fern. · ✘ Die Kröten klettern über den Zaun auf die Straße.
-2. Siehst du eine Kröte auf der Straße, trägst du sie **in ihre Laufrichtung** auf die andere Seite. Nicht zurück, sonst läuft sie wieder los. Danach **Hände waschen**. Achte selbst auf den Verkehr, besonders im Dunkeln.
-   - Frage: In welche Richtung trägst du eine Kröte über die Straße?
-   - ✔ in die Richtung, in die sie gerade läuft · ✘ immer zurück, woher sie kam · ✘ in den nächsten Gully
-3. Im Garten hilft man der Erdkröte mit **Holz- und Reisighaufen, Laub und großen Steinen** als Tagesverstecke. Zum Laichen braucht sie größere, etwa **einen halben Meter tiefe** Gewässer. Ein naturnaher Teich mit flachem Ufer kann einer werden.
-   - Frage: Wie lockst du Erdkröten in deinen Garten?
-   - ✔ mit Holzhaufen, Laub und Steinen als Verstecke · ✘ mit einem kurz gemähten Rasen ohne Verstecke · ✘ mit Schneckenkorn
+1. An einem **Amphibienzaun** fallen die Kröten in **eingegrabene Eimer**. Helfer leeren sie **morgens und abends**, tragen die Tiere über die Straße **in ihre Laufrichtung** und **zählen** sie. Die Zahlen zeigen über Jahre, ob der Bestand schrumpft.
+   - Frage: Wozu zählen Helfer die Kröten an den Eimern?
+   - ✔ um zu sehen, ob der Bestand über die Jahre schrumpft · ✘ um zu wissen, wie viele sie mit nach Hause nehmen dürfen · ✘ damit die Kröten nicht zweimal fressen
+2. Ein **Ersatzteich** soll **sonnig**, ohne Folie und mit **schwankendem Wasserstand** sein. Er braucht **zwei bis drei Jahre**, bis er sich eingespielt hat. Kröten auf eigene Faust **umsiedeln** ist problematisch und oft ohne Erlaubnis.
+   - Frage: Was stimmt für einen neuen Ersatzteich für Kröten?
+   - ✔ er braucht einige Jahre, bis er gut funktioniert · ✘ er ist schon am ersten Tag voller Kröten · ✘ er muss ganz im Schatten und mit Folie sein
+3. Im Garten helfen **Holz- und Reisighaufen, Laub und Steine** als Tagesversteck. Auch **Hunde** vom Teich fernhalten: Krötengift wirkt ähnlich wie ein **Herzgift**. Beißt ein Hund hinein, Maul ausspülen und **zum Tierarzt**.
+   - Frage: Dein Hund hat in eine Kröte gebissen. Was tust du?
+   - ✔ Maul mit Wasser ausspülen und zum Tierarzt fahren · ✘ nichts, Krötenschleim ist völlig harmlos · ✘ ihm Milch geben und bis morgen warten
 
-Quellen: Wikipedia „Erdkröte“ (Laichgewässer mindestens etwa 50 cm tief); NABU „Aktion Krötenwanderung“ (Zäune, Eimer, Kontrolle morgens und abends, keine Vorkenntnisse nötig, Kurs „Krötenzaun & Co.“); NABU „Gefährliche Wanderschaft“; Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026 („auf die rettende andere Seite tragen und dort weiter wandern lassen“, Hände waschen, Verstecke im Garten).
+Quellen: NABU „Aktion Krötenwanderung“; NABU „Ersatz-Laichgewässer“; Wikipedia „Erdkröte“ (Bufadienolide, Wirkung wie Digitalis); ADAC „Vergiftung beim Hund“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Glaube sagt: **Wer eine Kröte anfasst, bekommt Warzen.** Das ist ein **Irrtum**. Warzen bei Menschen kommen von Viren, nicht von Kröten. Die Warzen der Kröte sind **Drüsen**. Händewaschen danach ist trotzdem richtig, wegen des Schutzsekrets.
-   - Frage: Bekommt man von Kröten Warzen?
-   - ✔ Nein, das ist ein alter Irrtum. · ✘ Ja, schon bei einer Berührung. · ✘ Ja, aber nur im Frühling.
-2. Ein alter Gärtnerrat lautet: **Kröten im Garten lassen, sie helfen bei der Arbeit.** Das stimmt: Sie frisst nachts Schnecken und Insekten. Darum ließ man ihr feuchte Ecken, Steine und Laub. Das gilt heute genauso.
-   - Frage: Was ist am alten Rat dran, Kröten im Garten zu lassen?
-   - ✔ Er stimmt: Kröten fressen Schnecken und Insekten. · ✘ Er ist falsch: Kröten fressen das Gemüse. · ✘ Er ist falsch: Kröten vergiften den Boden.
-3. **„Krötenwetter“** heißt: mild und regnerisch. Kommt noch einmal **Frost**, unterbrechen die Kröten die Wanderung und **graben sich ein**, bis es wieder milder wird. Wer helfen will, achtet im Frühjahr also auf die ersten **milden Regennächte**.
-   - Frage: Was machen Erdkröten, wenn es während der Wanderung wieder friert?
-   - ✔ Sie graben sich ein und warten auf milderes Wetter. · ✘ Sie wandern trotzdem weiter. · ✘ Sie legen ihren Laich auf der Straße ab.
+1. Alter Glaube: „**Kröten machen Warzen**.“ **Falsch**: Warzen beim Menschen kommen von **Viren**. Die Warzen der Kröte sind **Drüsen** mit Schutzsekret. Nach dem Anfassen Hände waschen und nicht die Augen reiben.
+   - Frage: Kann man sich an Kröten Warzen holen?
+   - ✔ nein, Warzen kommen von Viren · ✘ ja, bei jeder Berührung · ✘ ja, aber nur beim Weibchen
+2. Die alte Bezeichnung „**Krötenwetter**“ meint milde, regnerische Nächte. Dann wandern sie. Kommt Frost zurück, **graben sie sich ein**. Helfen darfst du ihnen nur **über die Straße**: Sie sind **besonders geschützt**, also nicht mitnehmen und nicht halten.
+   - Frage: Was tust du bei „Krötenwetter“ im Frühling?
+   - ✔ mit wandernden Kröten rechnen und sie nur über die Straße tragen · ✘ sie einsammeln und im Glas halten · ✘ sie in einen fremden Gartenteich setzen
+3. Ein alter Gärtnerrat: **Kröten im Garten lassen, sie jagen Schnecken.** Er stimmt. Eine Kröte, die man beim Umgraben findet, **einfach an einen feuchten, schattigen Platz** setzen.
+   - Frage: Was tust du, wenn du beim Umgraben eine Kröte findest?
+   - ✔ sie an einen feuchten, schattigen Platz setzen · ✘ sie weit weg in die Stadt bringen · ✘ sie in die pralle Sonne setzen
 
-Quellen: NABU „Die Erdkröte“ (Hautdrüsen); familie.de „Ist die Erdkröte giftig?“ (keine Warzen durch Kröten); Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026 („Krötenwetter“, späte Frosteinbrüche, Nützling im Garten).
+Quellen: NABU „Die Erdkröte“ (Drüsen, Schutz); Wikipedia „Erdkröte“ (geschützt); Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026 (Nützling); familie.de „Ist die Erdkröte giftig?“ (keine Warzen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Erdkröte ist **besonders geschützt**. Man darf sie **nicht fangen, verletzen oder töten** und auch nicht mit nach Hause nehmen. Erlaubt und erwünscht ist es, ihr kurz **über die Straße zu helfen**.
-   - Frage: Darfst du eine Erdkröte mitnehmen und in deinen Garten setzen?
-   - ✔ Nein, sie ist besonders geschützt und darf nicht gefangen werden. · ✘ Ja, im Garten ist sie sicherer. · ✘ Ja, wenn du sie gut fütterst.
-2. Am meisten hilft es, **Laichgewässer zu erhalten**: Tümpel und Teiche **nicht zuschütten** und **nicht mit Müll oder Dünger** verschmutzen. Wo jedes Jahr viele Kröten sterben, sind **feste Krötentunnel** mit Leitzäunen die beste Lösung.
-   - Frage: Was hilft der Erdkröte auf Dauer am meisten?
-   - ✔ Laichgewässer erhalten und an Straßen Krötentunnel bauen · ✘ Teiche zuschütten, damit sie nicht über die Straße muss · ✘ mehr Licht an den Straßen
-3. Gib weiter: Auf **Warnschilder** achten, im Frühling nachts an Teichen und Wäldern **langsam fahren**, und vielleicht selbst einmal an einem **Krötenzaun mithelfen**.
-   - Frage: Was kannst du im Frühling als Autofahrer für die Kröten tun?
-   - ✔ auf Schilder achten und nachts langsam fahren · ✘ schneller fahren, damit man weniger Kröten trifft · ✘ mit Fernlicht hupen
+1. Zur Paarung bekommen Männchen **dunkle Schwielen** an den inneren Fingern, um sich beim Festklammern zu halten. Klammert ein Männchen **ein anderes Männchen**, ruft dieses hell „**ük, ük, ük**“. So wird es wieder losgelassen.
+   - Frage: Was bedeutet ein schnelles „ük, ük, ük“ im Laichgewässer?
+   - ✔ ein Männchen wurde verwechselt und will losgelassen werden · ✘ das Weibchen legt gerade die letzten Eier · ✘ eine Kröte warnt vor einem Storch
+2. Die **Krötengoldfliege** legt Eier auf Erdkröten. Ihre Maden wandern durch die **Nasenlöcher** in den Kopf und die Kröte stirbt. Das sieht schlimm aus, ist aber **natürlich**. ⚠ Wie stark es Bestände trifft, ist unklar.
+   - Frage: Was zeigen Maden in den Nasenlöchern einer Kröte?
+   - ✔ den Befall durch eine auf Kröten spezialisierte Fliege · ✘ eine ansteckende Krankheit für Menschen · ✘ dass die Kröte bald ihre Haut wechselt
+3. Ihre Kaulquappen sind für viele Fressfeinde **ungenießbar**, darum gelingt die Fortpflanzung oft sogar in **Fischteichen**. Die Haut wird ab und zu **abgestreift und gefressen**. Alt wird eine Erdkröte draußen wohl **bis zu 10 oder 12 Jahre**.
+   - Frage: Warum schaffen Erdkröten den Nachwuchs oft auch in Fischteichen?
+   - ✔ weil ihre Larven vielen Fischen nicht schmecken · ✘ weil Kaulquappen an Land leben · ✘ weil sie erst im Winter schlüpfen
 
-Quellen: NABU „Die Erdkröte“ (besonders geschützt nach Bundesnaturschutzgesetz und Bundesartenschutzverordnung, Gefahr durch Zuschütten und Verschmutzung); Wikipedia „Erdkröte“ (alle europäischen Amphibien besonders geschützt); NABU „Gefährliche Wanderschaft“ (Tunnel und Leitzäune); NABU „Aktion Krötenwanderung“; Deutsche Wildtier Stiftung, Pressemitteilung 24.02.2026.
+Quellen: Wikipedia „Erdkröte“ (Brunstschwielen, Befreiungsruf, Krötengoldfliege, ungenießbare Larven, Häutung, Alter).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
