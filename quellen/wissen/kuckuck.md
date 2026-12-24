@@ -41,55 +41,55 @@ Quellen: NABU „Kuckuck“ (tropisches Afrika); Tagesspiegel „Die gefährlich
 Quellen: NABU „Vogel des Jahres 2008: Kuckuck“ (Wirtsvögel, über 100 Arten, ein Ei pro Nest, Sekunden); Naturhistorische Gesellschaft Hannover, Bericht 128 (Eifarbe an den Wirt angepasst); Universität Graz „Der Kuckuck“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der frisch geschlüpfte Jungkuckuck **schiebt die Eier und Geschwister** des Wirts über den Nestrand. Eine empfindliche **Mulde auf seinem Rücken** löst dieses Verhalten aus.
+1. Der frisch geschlüpfte Jungkuckuck **schiebt die Eier und Geschwister** des Wirts über den Nestrand. Eine empfindliche **Mulde auf seinem Rücken** löst das aus.
    - Frage: Was tut der junge Kuckuck mit den anderen Eiern im Nest?
    - ✔ Er schiebt sie aus dem Nest. · ✘ Er brütet sie aus. · ✘ Er versteckt sie.
-2. Der Kuckuck frisst **behaarte Raupen**, die andere Vögel meiden, zum Beispiel die des **Eichenprozessionsspinners**.
-   - Frage: Welche Raupen frisst der Kuckuck, die andere Vögel meiden?
-   - ✔ behaarte Raupen wie die des Eichenprozessionsspinners · ✘ nur glatte grüne Raupen · ✘ gar keine Raupen
-3. Durch den **Klimawandel** brüten viele Wirtsvögel **früher**. Der Kuckuck kommt aber aus Afrika zur gewohnten Zeit und findet weniger Nester **am Anfang der Brut**.
-   - Frage: Warum macht der Klimawandel dem Kuckuck zu schaffen?
-   - ✔ Seine Wirtsvögel brüten früher, er kommt zu spät. · ✘ Ihm ist es zu warm in Afrika. · ✘ Er verträgt keinen Regen.
-   
-Quellen: NABU „Vogel des Jahres 2008: Kuckuck“ (Rausschmiss, Rücken-Vertiefung); Umweltbundesamt „Eichenprozessionsspinner“ (Kuckuck als Fressfeind); Spektrum „Welche Gefahr droht durch Eichenprozessionsspinner?“; NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“.
+2. Er hat einen **Vorsprung**: Sein Ei wird schon **im Bauch der Mutter angebrütet**. So schlüpft er ungefähr einen Tag früher, als man bei einem solchen Ei erwarten würde.
+   - Frage: Warum schlüpft der junge Kuckuck so früh?
+   - ✔ Sein Ei ist schon im Bauch der Mutter angebrütet. · ✘ Die Mutter setzt sich jede Nacht darauf. · ✘ Die Schale ist besonders dünn und warm.
+3. Sein **Bettelruf** klingt nicht wie ein einzelnes Küken, sondern wie ein **ganzes Nest voller Junger**. Im Versuch fütterten Teichrohrsänger sogar ein fremdes Küken eifriger, wenn dieser Ruf vom Band lief.
+   - Frage: Warum bringen die kleinen Pflegeeltern so viel Futter?
+   - ✔ Sein Ruf klingt wie ein ganzes Nest voller Küken. · ✘ Er beißt sie, wenn das Futter ausbleibt. · ✘ Er ahmt den Gesang eines Männchens nach.
+
+Quellen: Naturschutzbund NABU „Vogel des Jahres 2008: Kuckuck“ (Rausschmiss, Mulde am Rücken); Birkhead u. a. 2011, „Internal incubation and early hatching in brood parasitic birds“, Proceedings of the Royal Society B (PMC3049026); Spektrum der Wissenschaft „Täuschender Bettelruf“ (Davies u. a. 1998).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Als Raupenfresser hilft der Kuckuck gegen den **Eichenprozessionsspinner**. Raupennester entfernt man aber **nie selbst**, sondern meldet sie Fachleuten.
-   - Frage: Du siehst ein Nest des Eichenprozessionsspinners. Was tust du?
-   - ✔ Abstand halten und Fachleuten melden · ✘ selbst abreißen · ✘ hineinfassen
-2. Der Kuckuck braucht **viele große Insekten** und **viele Wirtsvögel**. Wo **Gift** Raupen und Insekten tötet, fehlt ihm das Futter.
-   - Frage: Was hilft dem Kuckuck?
-   - ✔ eine Landschaft mit vielen Insekten, ohne Gift · ✘ mehr Insektengift · ✘ kurz gemähte Wiesen überall
-3. **Schilf, Hecken** und **Feuchtgebiete** zu erhalten, hilft seinen Wirtsvögeln wie dem Teichrohrsänger und damit auch dem Kuckuck.
-   - Frage: Warum hilft Schilf dem Kuckuck?
-   - ✔ weil dort seine Wirtsvögel brüten · ✘ weil er Schilf frisst · ✘ gar nicht
-   
-Quellen: quellen/wissen/eiche.md (Eichenprozessionsspinner melden, dort geprüft); Umweltbundesamt „Eichenprozessionsspinner“; NABU „Kuckuck: Artenschutz“; NABU „Vogel des Jahres 2008“.
+1. Der Kuckuck frisst **behaarte Raupen**, die viele Vögel meiden, auch die des **Eichenprozessionsspinners**. Deren Nester fasst du **nie selbst** an, denn die Härchen machen krank: Abstand halten und melden.
+   - Frage: Du entdeckst ein Nest des Eichenprozessionsspinners. Was tust du?
+   - ✔ Abstand halten und Fachleuten melden · ✘ selbst abreißen, der Kuckuck schafft es nicht · ✘ mit dem Stock öffnen, damit Vögel drankommen
+2. Der **Klimawandel** bringt seinen Zeitplan durcheinander: Wirte wie **Rotkehlchen** und **Hausrotschwanz** brüten immer früher. Der Kuckuck braucht aber Nester **am Anfang der Brut**, damit sein Junges zuerst schlüpft.
+   - Frage: Warum findet der Kuckuck schwerer passende Nester?
+   - ✔ Viele Wirte brüten schon, bevor er bereit ist. · ✘ Die Wirte bauen ihre Nester immer höher. · ✘ In Afrika wird er zu früh müde und bleibt dort.
+3. Helfen kannst du ihm nur **über andere**: **Schilf, Hecken und Feuchtwiesen** für seine Wirtsvögel und eine Gegend **ohne Insektengift** für sein Raupenfutter.
+   - Frage: Was hilft dem Kuckuck wirklich?
+   - ✔ Schilf und Hecken erhalten und auf Insektengift verzichten · ✘ im Winter ein Futterhaus für ihn aufstellen · ✘ einen großen Nistkasten in den Garten hängen
+
+Quellen: Umweltbundesamt „Eichenprozessionsspinner“; Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Hausrotschwanz, Rotkehlchen, frühere Brut); NABU „Kuckuck: Artenschutz“; quellen/wissen/eiche.md.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Sein Ruf galt seit jeher als **Frühlingsbote**: Wenn er im April ruft, kündigt er den nahen **Sommer** an.
-   - Frage: Was kündigte der erste Kuckucksruf früher an?
-   - ✔ den nahen Sommer · ✘ den Winter · ✘ ein Gewitter
-2. Die Redensart **„Kuckucksei“** meint etwas **Untergeschobenes**, das jemand anderem schadet. Sie stammt direkt vom Brutverhalten des Kuckucks.
-   - Frage: Was bedeutet „jemandem ein Kuckucksei ins Nest legen“?
-   - ✔ ihm etwas Unangenehmes unterschieben · ✘ ihm ein Geschenk machen · ✘ ihm beim Kochen helfen
-3. Ein Kuckucksweibchen legt in einem Sommer **neun bis zwölf Eier**, manchmal bis zu 25, jedes in ein anderes Nest.
-   - Frage: Wie viele Eier legt ein Kuckuck in einem Sommer?
-   - ✔ etwa neun bis zwölf, jedes in ein anderes Nest · ✘ nur eines · ✘ tausend
-   
-Quellen: Tagesspiegel „Die gefährliche Reise des Kuckucks“ (verkündet den nahen Sommer); NABU „Vogel des Jahres 2008“ (Eiablage Ende April bis Anfang Juli, 9–12, bis 25 Eier); Duden „Kuckucksei“.
+1. „Der Kuckuck ruft den Frühling ein“ stimmt nur **halb**: Er kommt meist erst in der **zweiten Aprilhälfte**, wenn der Frühling längst da ist. Schon **Anfang August** ist er wieder weg, viele Alte sogar im Juli.
+   - Frage: Wann kommt der Kuckuck meist bei uns an?
+   - ✔ erst in der zweiten Aprilhälfte · ✘ schon Ende Februar mit den ersten Staren · ✘ mitten im Juni, wenn alles verblüht ist
+2. „Der Kuckuck legt sein Ei in **irgendein** Nest“ ist ein **Irrtum**. Jedes Weibchen legt Eier in **einer bestimmten Färbung**, passend zu bestimmten Wirten, und die Töchter **erben die Grundfarbe von der Mutter**.
+   - Frage: Von wem erbt ein Kuckuckskind die Grundfarbe seiner späteren Eier?
+   - ✔ von der Mutter · ✘ vom Vater allein · ✘ von den Pflegeeltern
+3. Am Ohr erkennst du mehr als „Ku-kuck“: Ruft das Männchen **lauter und schneller**, ist oft ein **Weibchen in der Nähe**. Bei der Verfolgung hörst du auch ein **heiseres „hach hachhach“**.
+   - Frage: Der Kuckuck ruft plötzlich schneller und heiser. Was ist wohl los?
+   - ✔ Ein Weibchen ist in der Nähe. · ✘ Er kündigt Regen für morgen an. · ✘ Er ist verletzt und ruft um Hilfe.
+
+Quellen: Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Ankunft, Abzug) und Vogelporträt „Kuckuck“ (Rufe); Ludwig-Maximilians-Universität München, Pressemitteilung „Kuckuck: Mütterliche Gene sorgen für verschiedenfarbige Eier“ (Studie in Science 2025).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Kuckuck war **Vogel des Jahres 2008**. In Deutschland leben heute **weniger als 69.000 Paare**, mit sinkender Zahl.
-   - Frage: Wie viele Kuckuckspaare leben noch in Deutschland?
-   - ✔ weniger als 69.000 · ✘ über zehn Millionen · ✘ gar keine
-2. Wer den **ersten Kuckuck des Jahres** hört, notiert den Tag. Eigene Beobachtungen kann man auf Plattformen wie **NABU-naturgucker** eintragen. Viele solche Daten zeigen Fachleuten, wie sich seine Ankunft verändert.
-   - Frage: Warum lohnt es sich, den ersten Kuckucksruf zu notieren?
-   - ✔ weil Fachleute so sehen, wie sich der Kuckuck verändert · ✘ weil man dann reich wird · ✘ gar nicht
-3. Kindern erklärt man: Der Kuckuck ist **kein böser Vogel**. Sein Brutverhalten ist eine besondere Art zu überleben, und er braucht dafür eine **reiche Natur** mit vielen anderen Vögeln.
-   - Frage: Ist der Kuckuck ein „böser“ Vogel?
-   - ✔ Nein, es ist seine Art zu überleben. · ✘ Ja, man sollte ihn vertreiben. · ✘ Ja, er frisst Kinder.
-   
-Quellen: NABU „Vogel des Jahres 2008: Kuckuck“; NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Rote Liste 2021, unter 69.000 Paare); NABU „Ruft es schon? Kuckuck, Kuckuck aus dem Wald“; NABU-naturgucker (Meldeplattform).
+1. Weibliche Kuckucke gibt es in **zwei Farben**: **grau** wie ein Sperber oder **rostbraun**. Beides ahmt wohl Greifvögel nach. ⚠ Forscher vermuten: Die **seltenere** Farbe wird von den Wirten schlechter erkannt.
+   - Frage: Du siehst einen rostbraunen, quer gebänderten Kuckuck. Was ist er?
+   - ✔ ein Weibchen · ✘ ein altes Männchen · ✘ eine andere Vogelart
+2. Mit kleinen **Sendern** hat man Kuckucke aus Skandinavien verfolgt: etwa **7100 km** nach Afrika und **9100 km** zurück, mit langen Pausen. Die Jungen fliegen **ohne die Eltern**, wie sie den Weg finden, ist noch nicht geklärt.
+   - Frage: Wer zeigt dem jungen Kuckuck den Weg nach Afrika?
+   - ✔ niemand, die Alten sind schon fort · ✘ die Pflegeeltern fliegen voraus · ✘ der Vater wartet am Nest auf ihn
+3. Wenn du den **ersten Kuckuck des Jahres** hörst, schreib **Tag und Ort** auf und melde es, zum Beispiel bei **NABU-naturgucker**. Viele solche Meldungen zeigen, ob sich seine Ankunft verschiebt.
+   - Frage: Was machst du mit deinem ersten Kuckucksruf im Jahr?
+   - ✔ Tag und Ort notieren und melden · ✘ den Vogel mit Rufen vom Handy anlocken · ✘ sein Ei im Schilf suchen gehen
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Ludwig-Maximilians-Universität München „Farbvarianten beim Kuckuck: Die Vorteile der Seltenheit“ (Science Advances 2024); Naturschutzbund NABU Vogelporträt „Kuckuck“; Max-Planck-Gesellschaft „Kuckucke bleiben auf Kurs“ (2014); NABU-naturgucker (Meldeplattform).
+
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

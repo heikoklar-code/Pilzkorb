@@ -41,55 +41,55 @@ Quellen: NABU „Mäusebussard“ (Sitzwarte, Brutplätze, Nest in hohen Bäumen
 Quellen: Deutsche Wildtier Stiftung, Ratgeber Greifvögel (Rotmilan: Gabelschwanz, grauer Kopf, rostrot, wenig größer als Mäusebussard); NABU „Wespenbussard“ (Kopf erinnert an eine Taube, Wespenlarven, Zugvogel); waldwissen.net „Der Wespenbussard“ (Schwanz mit dunkler Endbinde und zwei weiteren Binden in großem Abstand); Deutscher Jagdverband, Bestimmungshilfe Greifvögel 2025 (Kopf klein, im Flug taubenartig); NABU „Mäusebussard“ (Schwanz mit dichten grauen Querbändern); NABU „Raufußbussard“; quellen/wissen/eichelhaeher.md.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine **Hauptbeute sind Wühlmäuse**, besonders **Feldmäuse**. Ein Bussard frisst an guten Tagen **mehr als zehn Mäuse**. Damit hilft er den Bauern, denn Feldmäuse fressen Gras, Getreide und Wurzeln.
-   - Frage: Warum ist der Mäusebussard für Bauern nützlich?
-   - ✔ Er frisst viele Feldmäuse, die sonst Ernte und Wiesen schädigen. · ✘ Er frisst Unkraut. · ✘ Er bestäubt das Getreide.
-2. Er jagt meist als **Ansitzjäger**: Er wartet still auf einer Warte und stößt dann hinunter. Dafür braucht er **offene Flächen mit erhöhten Sitzplätzen**. Wo Hecken, Einzelbäume und Pfähle fehlen, findet er schwerer Beute.
+1. Sein Bestand geht mit den **Feldmäusen** auf und ab. In schlechten Mäusejahren **brütet ein großer Teil gar nicht**, in guten werden viel mehr Junge groß.
+   - Frage: Was passiert beim Bussard in einem mäusearmen Jahr?
+   - ✔ Viele Paare brüten gar nicht. · ✘ Alle Bussarde ziehen nach Afrika. · ✘ Er legt doppelt so viele Eier.
+2. Er jagt meist als **Ansitzjäger**: still auf einem Pfahl warten, dann hinabstoßen. Dafür braucht er **offene Flächen mit Sitzplätzen** wie Zaunpfählen und Einzelbäumen.
    - Frage: Was braucht der Mäusebussard zum Jagen?
-   - ✔ offene Flächen mit erhöhten Sitzplätzen · ✘ dichten, dunklen Wald ohne Lücken · ✘ tiefe Seen
-3. Mäusebussarde sterben oft an **Straßen und Bahnstrecken**, an **Stromleitungen** und an **Windrädern**. Weil er Aas an der Straße frisst, wird er dort leicht selbst überfahren.
-   - Frage: Warum werden Mäusebussarde oft an Straßen getötet?
-   - ✔ weil sie dort Aas fressen und von Autos erfasst werden · ✘ weil sie Autos angreifen · ✘ weil sie auf dem Asphalt brüten
+   - ✔ offene Flächen mit erhöhten Sitzplätzen · ✘ dichten, dunklen Wald ohne Lücken · ✘ tiefe Seen mit steilen Ufern
+3. Weil er **Aas** vom Straßenrand holt, wird er oft selbst **überfahren**. Auch **Bahnstrecken, Stromleitungen und Windräder** kosten viele Bussarde das Leben.
+   - Frage: Warum werden Bussarde oft an Straßen getötet?
+   - ✔ Sie fressen dort Aas und werden erfasst. · ✘ Sie greifen fahrende Autos an. · ✘ Sie brüten auf dem warmen Asphalt.
 
-Quellen: NABU „Mäusebussard“ (Hauptnahrung Kleinsäuger, Sitzwarte, offene Flächen); Wikipedia „Mäusebussard“ (vor allem Feldmäuse; Todesursachen Straße, Bahn, Stromleitungen, Windkraft); top agrar „Mäuse rechtzeitig bekämpfen“ (Bussarde fressen mehr als 10 Mäuse am Tag); QS-Praxistipp „Sitzstangen und Julen“ (Mäusebussard gegen Feld- und Wühlmäuse); Deutsche Wildtier Stiftung, Ratgeber Greifvögel (Windenergieanlagen tödliche Gefahr).
+Quellen: Wikipedia „Mäusebussard“ (Feldmauszyklus, Anteil Nichtbrüter, Todesursachen); Naturschutzbund NABU „Mäusebussard“ (Sitzwarte, offene Flächen, Aas); Deutsche Wildtier Stiftung, Ratgeber Greifvögel.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Greifvögel stehen im **Jagdrecht**, haben aber das **ganze Jahr Schonzeit**: Niemand darf einen Mäusebussard jagen, fangen oder töten. Er ist außerdem **streng geschützt**. Trotzdem ist er der Greifvogel, der am häufigsten **illegal vergiftet, geschossen oder gefangen** wird.
+1. Greifvögel stehen im **Jagdrecht**, haben aber das **ganze Jahr Schonzeit**, und der Bussard ist **streng geschützt**. Trotzdem wird er von allen Greifvögeln am häufigsten **illegal vergiftet, geschossen oder gefangen**.
    - Frage: Darf man einen Mäusebussard schießen, wenn er Hühner jagt?
-   - ✔ Nein, er hat das ganze Jahr Schonzeit und ist streng geschützt. · ✘ Ja, im Herbst ist das erlaubt. · ✘ Ja, jeder Grundbesitzer darf das.
-2. Findest du einen **toten Greifvogel neben einem Köder** oder eine verdächtige Falle: **nichts anfassen**, den Fundort so lassen, Fotos machen und **die Polizei rufen**. Das kann eine Straftat sein, und der Fund ist ein Beweis.
-   - Frage: Neben einem toten Bussard liegt ein verdächtiger Fleischköder. Was tust du?
-   - ✔ nichts anfassen, Fotos machen und die Polizei rufen · ✘ den Köder in den Müll werfen · ✘ den Bussard mitnehmen und begraben
-3. In der Brutzeit (etwa **Mai bis Juli**) verteidigen manche Bussarde ihre Jungen und fliegen **Jogger von hinten an**, meist nur zum Schein. Dann: Kopf mit den Armen schützen, **ruhig weggehen** und die Stelle für ein paar Wochen meiden. Eine **Mütze** schützt vor Kratzern. Kratzer wie jede Wunde reinigen.
-   - Frage: Ein Bussard fliegt dich beim Joggen am Waldrand an. Was ist richtig?
-   - ✔ Kopf schützen, ruhig weggehen und die Stelle eine Zeit meiden · ✘ stehen bleiben und ihn mit Stöcken verjagen · ✘ das Nest suchen und herunterholen
+   - ✔ Nein, er ist das ganze Jahr geschützt. · ✘ Ja, im Herbst ist es erlaubt. · ✘ Ja, auf dem eigenen Grundstück.
+2. Findest du einen **toten Greifvogel neben einem Köder** oder eine verdächtige Falle: **nichts anfassen**, Fotos machen und **die Polizei rufen**. Der Fundort ist ein Beweis.
+   - Frage: Neben einem toten Bussard liegt ein Fleischköder. Was tust du?
+   - ✔ nichts anfassen, fotografieren, Polizei rufen · ✘ den Köder in die Mülltonne werfen · ✘ den Vogel mitnehmen und begraben
+3. Von etwa **Mai bis Juli** fliegen manche Bussarde **Jogger von hinten an**, um ihre Jungen zu schützen. Dann: **Kopf schützen, ruhig weggehen** und die Stelle einige Wochen meiden. Kratzer wie jede Wunde reinigen.
+   - Frage: Ein Bussard fliegt dich am Waldrand an. Was ist richtig?
+   - ✔ Kopf schützen, weggehen, die Stelle meiden · ✘ stehen bleiben und ihn mit Stöcken verjagen · ✘ nach dem Nest suchen und es entfernen
 
-Quellen: Bundesjagdgesetz § 2 (Greifvögel als Wild) und Bundesjagdzeitenverordnung (keine Jagdzeit); NABU „Rabenvögel: Vorurteile und Fakten“ und „Habicht“ (Greifvögel jagdrechtlich mit ganzjähriger Schonzeit); EU-Artenschutzverordnung 338/97 Anhang A mit Bundesnaturschutzgesetz § 7 (streng geschützt); NABU-Broschüre „Gegen illegale Greifvogelverfolgung“ (Mäusebussard am häufigsten betroffen); Bayerisches Landesamt für Umwelt „Illegale Greifvogelverfolgung“ (Fundsituation nicht verändern, nichts berühren, Polizei); Ärzte Zeitung „Wehe, wenn der Bussard attackiert“ und LBV (Scheinangriffe, nur bei Jungen im Nest, sehr selten, Wunden reinigen); Schwäbische Zeitung und nau.ch (Mai bis Mitte Juli, Kopf schützen, Gebiet verlassen, Mütze).
+Quellen: Bundesjagdgesetz § 2 und Bundesjagdzeitenverordnung (keine Jagdzeit); Bundesnaturschutzgesetz § 7 mit EU-Artenschutzverordnung 338/97 Anhang A; NABU-Broschüre „Gegen illegale Greifvogelverfolgung“; Bayerisches Landesamt für Umwelt „Illegale Greifvogelverfolgung“; LBV und Ärzte Zeitung „Wehe, wenn der Bussard attackiert“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Bauernkniff: **Sitzstangen** für Greifvögel auf Feld und Wiese aufstellen, oben mit einem Querholz (eine „Jule“). Bussarde und Turmfalken jagen von dort Mäuse. Das stimmt und wird heute noch empfohlen. Wichtig: früh im Herbst aufstellen, **stabil**, etwa **3 m hoch** und **nicht direkt an Straßen**, damit die Vögel nicht überfahren werden.
-   - Frage: Wo stellt man eine Sitzstange für Greifvögel besser nicht auf?
-   - ✔ direkt neben Straßen oder Bahnlinien · ✘ mitten auf der Wiese · ✘ am Feldrand mit freiem Blick
-2. Früher nannte man alle Greifvögel **„Raubvögel“** und schoss sie als **Hühnerdiebe**. Für den Mäusebussard ist das ein **Irrtum**: Er frisst vor allem **Mäuse, Maulwürfe, Frösche und Aas**, nur selten einen kleinen Vogel. Ein gesundes Huhn ist für ihn meist zu groß.
-   - Frage: Stimmt die alte Meinung, der Mäusebussard sei ein Hühnerdieb?
-   - ✔ Nein, er frisst vor allem Mäuse und Aas. · ✘ Ja, er frisst fast nur Hühner. · ✘ Ja, darum heißt er Hühnerbussard.
-3. Alte Förster wussten: Ein **Horstbaum** wird nicht gefällt. Heute werden große Horste im Wald oft **markiert**, und in der Brutzeit gibt es dort **keine Holzarbeit**. Wer im Wald ein großes Astnest findet, hält Abstand und bleibt nicht lange darunter stehen.
-   - Frage: Was gilt für einen Baum mit einem Greifvogelhorst?
-   - ✔ Er bleibt stehen, und in der Brutzeit ist dort Ruhe. · ✘ Er wird im Frühling gefällt. · ✘ Man klettert hinauf und zählt die Eier.
+1. Alter Bauernkniff, heute noch empfohlen: **Sitzstangen** auf Feld und Wiese, etwa **3 m hoch**, stabil und mit Querholz. Von dort jagen Bussarde Mäuse. **Nicht neben Straßen oder Bahnlinien** aufstellen.
+   - Frage: Wo stellt man eine Sitzstange besser nicht auf?
+   - ✔ direkt neben Straßen oder Bahnlinien · ✘ mitten auf einer großen Wiese · ✘ am Feldrand mit freiem Blick
+2. Die alte Meinung, der Bussard sei ein **Hühnerdieb** und Feind des Niederwilds, ist meist **falsch**. Er frisst vor allem **Wühlmäuse**, dazu Aas, Frösche und Regenwürmer, nur gelegentlich Vögel.
+   - Frage: Was frisst der Mäusebussard vor allem?
+   - ✔ Wühlmäuse und andere kleine Säugetiere · ✘ ausgewachsene Hühner vom Hof · ✘ Körner und Beeren vom Feld
+3. Alte Förster wussten: Ein **Horstbaum** (Baum mit dem großen Nest) wird **nicht gefällt**. Von etwa **Mitte Februar bis Ende August** soll dort Ruhe sein: Abstand halten.
+   - Frage: Was gilt für einen Baum mit Greifvogelhorst?
+   - ✔ Er bleibt stehen, in der Brutzeit ist Ruhe. · ✘ Er wird im Frühling als Erstes gefällt. · ✘ Man klettert hinauf und zählt die Eier.
 
-Quellen: QS-Praxistipp „Sitzstangen und Julen“; Landwirtschaftskammer Tirol „Sitzstangen für Greifvögel“ (nicht neben Straßen oder Bahnlinien); openagrar, Versuch zu Sitzstangen (3 m hohe Stangen bevorzugt); top agrar „Mäuse rechtzeitig bekämpfen“ (früh aufstellen, stabil); NABU „Mäusebussard“ (Nahrung: Kleinsäuger, Maulwürfe, Amphibien, nur gelegentlich Kleinvögel, Aas); Bayerische Staatsforsten „Großvogelhorste im Wald“; HLNUG „Horste im Wald“ (Schutz von Horstbäumen, Ruhezeit Mitte Februar bis Ende August).
+Quellen: QS-Praxistipp „Sitzstangen und Julen“; Landwirtschaftskammer Tirol „Sitzstangen für Greifvögel“; LBV Praxistipps „Greifvögel“ (Vorwurf Niederwild); Naturschutzbund NABU „Mäusebussard“ (Nahrung); HLNUG „Horste im Wald“ (Ruhezeit); Bayerische Staatsforsten „Großvogelhorste im Wald“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Bussard braucht **Feldgehölze, Hecken, Alleen und alte Einzelbäume** zum Brüten und Sitzen. Wo sie in der Feldflur stehen bleiben, gibt es Bussarde, und weniger Mäuse.
-   - Frage: Was hilft dem Mäusebussard in der Feldflur am meisten?
-   - ✔ Hecken, Feldgehölze und alte Einzelbäume · ✘ große Flächen ganz ohne Bäume · ✘ Mäusegift auf den Feldern
-2. **Mäusegift** auf Feldern ist gefährlich: Ein Bussard frisst die vergifteten Mäuse und kann selbst daran sterben. Greifvögel sind eine **natürliche Mäusebekämpfung ohne Gift**.
-   - Frage: Warum schadet Mäusegift auch dem Bussard?
-   - ✔ weil er vergiftete Mäuse frisst · ✘ weil er den Geruch nicht mag · ✘ gar nicht, Bussarde fressen keine Mäuse
-3. Ein guter Anfang zum Weitergeben: Bei jeder Autofahrt **Bussarde auf Pfählen zählen** und auf das **helle Brustband** achten. Wer den häufigsten Greifvogel sicher kennt, erkennt auch die selteneren, die anders aussehen.
-   - Frage: Warum lohnt es sich, den Mäusebussard zuerst gut zu lernen?
-   - ✔ Wer ihn sicher kennt, bemerkt seltenere Greifvögel leichter. · ✘ weil es sonst keine Greifvögel gibt · ✘ weil er nur einmal im Jahr zu sehen ist
+1. So liest du das **Alter**: Junge Bussarde sind unten **längs gestreift**, haben helle Augen und am Schwanz eine **schmale Endbinde**. Alte sind **quer gebändert**, mit dunkleren Augen und **breiter Endbinde**.
+   - Frage: Ein Bussard hat Längsstreifen am Bauch und keine breite Endbinde. Was ist er?
+   - ✔ ein junger Vogel · ✘ ein sehr altes Weibchen · ✘ ein Rotmilan
+2. Nach **6 bis 7 Wochen** verlassen die Jungen das Nest, hocken aber noch **6 bis 10 Wochen** in der Nähe und betteln laut. Ein rufender Jungvogel auf dem Ast ist also meist **nicht verwaist**.
+   - Frage: Ein junger Bussard sitzt im Sommer laut rufend im Baum. Was tust du?
+   - ✔ in Ruhe lassen, die Eltern versorgen ihn · ✘ einfangen und zu Hause füttern · ✘ mit Wasser bespritzen, damit er wegfliegt
+3. **Mäuse- und Rattengift** trifft auch ihn: Ein Bussard frisst vergiftete Nager und vergiftet sich **mit** (Fachwort: Sekundärvergiftung). Er selbst ist Mäusebekämpfung **ohne Gift**.
+   - Frage: Warum schadet Nagergift auch dem Bussard?
+   - ✔ weil er vergiftete Mäuse frisst · ✘ weil ihn der Geruch vertreibt · ✘ weil er die Köderboxen aufbricht
 
-Quellen: NABU „Mäusebussard“ (Brutplätze Feldgehölze, Waldränder, Alleen, Einzelbäume); NABU „Rattengift, tödlicher Leckerbissen“ (Greifvögel durch vergiftete Nager gefährdet); Umweltbundesamt „Rodentizide“ (Sekundärvergiftung von Greifvögeln); QS-Praxistipp „Sitzstangen und Julen“; Deutsche Wildtier Stiftung, Ratgeber Greifvögel (Flugbilder, häufige Arten zuerst kennenlernen).
+Quellen: Wikipedia „Mäusebussard“ (Alterskennzeichen, Nestlingszeit 42 bis 49 Tage, Bettelflugzeit 6 bis 10 Wochen); Naturschutzbund NABU „Rattengift, tödlicher Leckerbissen“; Umweltbundesamt „Rodentizide“ (Sekundärvergiftung).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

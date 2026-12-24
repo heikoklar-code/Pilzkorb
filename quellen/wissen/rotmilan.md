@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Rotmilan“.
 Quellen: NABU „Vogelporträt Rotmilan“; vorhandene Datei `maeusebussard.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Mehr als **die Hälfte aller Rotmilane** der Welt brütet in **Deutschland**.
-   - Frage: Warum ist Deutschland für ihn so wichtig?
-   - ✔ Hier brütet über die Hälfte aller Rotmilane. · ✘ Hier leben alle Greifvögel. · ✘ Hier legt er nie Eier.
-2. Er frisst **Mäuse, Aas** und kleine Tiere und räumt auf.
-   - Frage: Was frisst er?
-   - ✔ Mäuse, Aas und kleine Tiere · ✘ nur Beeren · ✘ nur Gras
-3. **Krähen** greifen ihn an, um ihr Revier zu verteidigen. Er weicht oft aus.
-   - Frage: Wer greift ihn oft an?
-   - ✔ Rabenkrähen · ✘ Schwalben allein · ✘ Regenwürmer
+1. **Mehr als die Hälfte** aller Rotmilane der Welt brütet in **Deutschland**. Was wir hier mit den Feldern tun, entscheidet über die ganze Art.
+   - Frage: Warum ist Deutschland für den Rotmilan so wichtig?
+   - ✔ Hier brütet über die Hälfte aller Rotmilane. · ✘ Hier überwintern alle Rotmilane der Welt. · ✘ Nur hier gibt es passende Felsen.
+2. Er frisst **Wühlmäuse**, andere Kleintiere, Vögel, **Aas** und Abfälle. Nach der **Mahd** folgt er den Mähern und sammelt getötete Tiere ein.
+   - Frage: Wann lässt sich der Rotmilan oft beim Jagen beobachten?
+   - ✔ während und nach dem Mähen · ✘ nur nachts bei Vollmond · ✘ vor allem beim Tauchen im See
+3. Er polstert sein Nest mit **Fundstücken**: Lumpen, Papier, Plastiktüten, Wäsche oder Tennisbällen. ⚠ Warum er das tut, ist noch **nicht geklärt**.
+   - Frage: Was findet man häufig in einem Rotmilannest?
+   - ✔ Lumpen, Papier und Plastik · ✘ Steine in einem Kreis · ✘ nur frischen Lehm
 
-Quellen: NABU „Vogelporträt Rotmilan“.
+Quellen: Naturschutzbund NABU Vogelporträt „Rotmilan“; Deutscher Verband für Landschaftspflege, Broschüre „Rotmilan: Land zum Leben“ (Mahd, Nestmaterial).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Kein Rattengift offen** auslegen: Vergiftete Tiere werden gefressen.
-   - Frage: Warum ist Rattengift für ihn gefährlich?
-   - ✔ Er frisst vergiftete Tiere. · ✘ Er trinkt nur Gift. · ✘ Es färbt sein Gefieder.
-2. Beim **Mähen** hilft es, wenn Flächen **gestaffelt** gemäht werden: Dann findet er länger Futter.
-   - Frage: Wie hilft Mähen dem Rotmilan?
-   - ✔ in Abschnitten und zu verschiedenen Zeiten mähen · ✘ alles auf einmal mähen · ✘ nie mähen und nur betonieren
-3. **Horstbäume** (mit Nest) lässt man in Ruhe, besonders **im Frühjahr**.
-   - Frage: Was ist ein Horst?
-   - ✔ das Nest eines Greifvogels · ✘ eine Jagdwaffe · ✘ ein Futterplatz für Katzen
+1. **Kein Rattengift offen** auslegen. Der Milan frisst vergiftete oder tote Tiere und **vergiftet sich mit**.
+   - Frage: Warum ist Rattengift für den Rotmilan gefährlich?
+   - ✔ Er frisst vergiftete Tiere. · ✘ Es lockt ihn mit seinem Geruch. · ✘ Es färbt sein Gefieder.
+2. **Gestaffelt mähen**, also Stück für Stück an verschiedenen Tagen, gibt ihm länger Futter. Besonders lohnen **Luzerne und Futterwiesen**, denn schon wenige Tage nach dem Schnitt kommt er seltener.
+   - Frage: Wie hilft man dem Rotmilan beim Mähen am meisten?
+   - ✔ in Abschnitten an verschiedenen Tagen mähen · ✘ alles an einem Tag kurz schneiden · ✘ die Wiese zu Kies umbauen
+3. **Horstbäume** (Bäume mit dem großen Nest) lässt man stehen und in Ruhe, besonders im **Frühjahr und Sommer**.
+   - Frage: Du findest einen Horst im Waldrandbaum. Was ist richtig?
+   - ✔ Abstand halten und Ruhe geben · ✘ hinaufklettern und hineinschauen · ✘ den Baum vor der Brut ausasten
 
-Quellen: NABU „Vogelporträt Rotmilan“; Hinweise zu Giften und Horstschutz (allgemeiner Greifvogelschutz). ⚠ Mäharten sind allgemeine Empfehlungen.
+Quellen: Naturschutzbund NABU „Rattengift, tödlicher Leckerbissen“; Deutscher Verband für Landschaftspflege, „Rotmilan: Land zum Leben“; HLNUG „Horste im Wald“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher galt: **Greifvögel sind Räuber und gehören weg.** Das war ein **Fehler**: Sie halten das Gleichgewicht.
-   - Frage: Sind Greifvögel schädlich?
-   - ✔ Nein, sie gehören zum Gleichgewicht. · ✘ Ja, sie sollen getötet werden. · ✘ Ja, sie fressen nur Haustiere.
-2. Ein alter Name ist **„Gabelweihe“**. Er ist eine gute Merkhilfe: **Gabel im Schwanz** heißt Rotmilan oder sein Verwandter. Der Schwanz hilft ihm beim **Steuern**.
-   - Frage: Wozu nutzt der Rotmilan seinen Gabelschwanz im Flug?
-   - ✔ zum Steuern · ✘ zum Greifen der Beute · ✘ zum Festhalten am Ast
-3. Alte Regel: **„Kreist ein Milan, holt die Küken rein.“** Prüfen: Meist frisst er **Mäuse und Aas**. Trotzdem schützt man Küken mit **Netz**.
+1. Früher galt: **Greifvögel sind Räuber und gehören weg**. Das war ein **Fehler**. Noch heute sterben Rotmilane durch Gift.
+   - Frage: Was stimmt über die alte Meinung „Greifvögel gehören weg“?
+   - ✔ Sie war falsch, Greifvögel sind geschützt. · ✘ Sie gilt heute noch auf dem Land. · ✘ Sie stimmt nur für den Rotmilan.
+2. Der alte Name **„Gabelweihe“** hilft beim Merken: **Gabel** im Schwanz. Er führt aber in die Irre, denn der Rotmilan ist **keine Weihe**, sondern ein Milan.
+   - Frage: Was ist am Namen „Gabelweihe“ falsch?
+   - ✔ Der Rotmilan ist keine Weihe. · ✘ Sein Schwanz hat keine Gabel. · ✘ Er ist in Wahrheit eine Eule.
+3. Alte Regel: **„Kreist ein Milan, holt die Küken rein.“** Meist frisst er zwar Mäuse und Aas, doch Küken im Freien schützt man sicher mit einem **Netz über dem Auslauf**. ⚠
    - Frage: Wie schützt du Küken vor Greifvögeln?
-   - ✔ mit einem Netz über dem Auslauf · ✘ mit Gift · ✘ mit Schüssen
+   - ✔ mit einem Netz über dem Auslauf · ✘ mit Gift neben dem Stall · ✘ mit Steinwürfen nach dem Vogel
 
-Quellen: NABU „Vogelporträt Rotmilan“. ⚠ Volksglauben nicht einzeln belegt.
+Quellen: Naturschutzbund NABU Vogelporträt „Rotmilan“; NABU-Broschüre „Gegen illegale Greifvogelverfolgung“; LBV Praxistipps „Greifvögel“ (Name Gabelweihe). ⚠ Die Küken-Regel ist Volksmund und nicht einzeln belegt.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er ist **streng geschützt**: Stören am Horst, Fangen oder Töten ist verboten.
-   - Frage: Was ist beim Rotmilan verboten?
-   - ✔ Stören am Horst, Fangen und Töten · ✘ Fotografieren aus der Ferne · ✘ Melden an Fachleute
-2. **Totfunde** melde der Naturschutzbehörde oder Polizei, besonders bei Verdacht auf **Vergiftung**.
-   - Frage: Wen informierst du bei einem toten Milan?
-   - ✔ Naturschutzbehörde oder Polizei · ✘ niemanden · ✘ die Müllabfuhr
-3. Gib weiter: **Offene, bunte Landschaft** und kein Gift helfen ihm.
-   - Frage: Was braucht der Rotmilan?
-   - ✔ vielfältige Felder und kein Gift · ✘ nur eine große Stadt · ✘ viel Rattengift
+1. Er ist **streng geschützt**: Stören am Horst, Fangen und Töten sind verboten. Einen **toten Milan**, besonders bei Verdacht auf Gift, fasst du nicht an und meldest ihn **Polizei oder Naturschutzbehörde**.
+   - Frage: Du findest einen toten Milan neben einem Köder. Was tust du?
+   - ✔ nicht anfassen und Polizei oder Behörde rufen · ✘ eingraben, damit nichts passiert · ✘ die Schwanzfedern als Andenken mitnehmen
+2. Forscher zählen Todesursachen an **beringten und mit Sendern versehenen** Vögeln. Zusammenstöße mit **Windrädern** machen dabei etwa **15 Prozent** der bekannten Fälle aus. ⚠ Bei vielen Vögeln bleibt die Ursache unbekannt.
+   - Frage: Wie erfahren Forscher, woran Rotmilane sterben?
+   - ✔ durch Ringfunde und Sender · ✘ durch Befragen von Spaziergängern allein · ✘ durch das Zählen leerer Nester
+3. Manche überwintern hier und schlafen gemeinsam. An einem Wochenende **Anfang Januar** werden diese **Schlafplätze** gezählt. Du kannst mitmachen und auf **ornitho.de** melden.
+   - Frage: Wie kannst du beim Schutz des Rotmilans mitforschen?
+   - ✔ bei der Winterzählung an Schlafplätzen mitmachen · ✘ am Horst Fotos aus der Nähe machen · ✘ junge Milane zu Hause aufziehen
 
-Quellen: Bundesnaturschutzgesetz § 44 (streng geschützte Arten).
+Quellen: Bundesnaturschutzgesetz § 44; Fachgruppe Rotmilan, Stellungnahme zu Todesursachen (2022, dda-web.de); Dachverband Deutscher Avifaunisten, Ergebnisse der Rotmilan-Schlafplatzzählung 2024/2025.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

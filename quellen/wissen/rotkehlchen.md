@@ -41,55 +41,55 @@ Quellen: NABU „Rotkehlchen“; obi.at „Nisthilfe für Rotkehlchen“ (dichte
 Quellen: NABU „Hausrotschwanz“; NABU „Rotkehlchen“ (Jungvögel mit braun geschuppter Brust); Utopia „Rotkehlchen: Alles zum beliebten heimischen Vogel“ (braun gesprenkeltes Tarnkleid); NABU „Gimpel“ (Vogelporträt); NABU „Stunde der Gartenvögel: Vögel bestimmen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Beim **Umgraben** kommt das Rotkehlchen oft ganz nah. Es sucht in der aufgewühlten Erde nach Würmern und Larven. Im Wald folgt es dafür sogar **Wildschweinen**.
+1. Beim **Umgraben** kommt das Rotkehlchen oft ganz nah und pickt Würmer und Larven aus der frischen Erde. Draußen folgt es dafür sogar **Wildschweinen**.
    - Frage: Warum kommt ein Rotkehlchen beim Umgraben so nah?
-   - ✔ Es sucht in der frischen Erde nach Futter. · ✘ Es will dich vertreiben. · ✘ Es ist krank.
-2. Im **Sommer** frisst es vor allem **Insekten**, im **Winter** stellt es sich auf **Beeren und Früchte** um.
-   - Frage: Was frisst das Rotkehlchen im Winter?
-   - ✔ vor allem Beeren und Früchte · ✘ nur Fisch · ✘ gar nichts
-3. Rotkehlchen verteidigen ihr Revier **heftig** gegen andere Rotkehlchen. Die rote Brust ist dabei ein **Signal** an die Rivalen: Beim Singen streckt es sie vor.
-   - Frage: Wozu dient die rote Brust des Rotkehlchens?
-   - ✔ als Signal an Rivalen im Revier · ✘ als Wärmflasche · ✘ zur Tarnung im Laub
-   
-Quellen: NABU „Rotkehlchen“ (Umgraben, Wildschweine, Reviere); Utopia „Rotkehlchen“ (Färbung gegen Rivalen); BirdLife Österreich „Rotkehlchen“; t-online „Vögel füttern im Winter“ (Umstellung auf Weichfutter).
+   - ✔ Es sucht in der frischen Erde Futter. · ✘ Es will dich aus seinem Garten jagen. · ✘ Es braucht Erde für sein Nest.
+2. Es jagt vor allem **Insekten, Spinnen, Würmer und Schnecken** am Boden. Ab **Spätsommer und Herbst** nimmt es auch **Beeren und weiche Früchte**.
+   - Frage: Was bringt ein Garten im Herbst dem Rotkehlchen außer Kleingetier?
+   - ✔ Beeren und weiche Früchte · ✘ harte Nüsse in der Schale · ✘ frische Grasspitzen
+3. Die rote Brust ist ein **Signal an Rivalen**: Beim Streit um das Revier streckt es sie beim Singen vor. Junge haben sie noch nicht.
+   - Frage: Wozu dient die rote Brust?
+   - ✔ als Signal an Rivalen im Revier · ✘ als Tarnung im roten Herbstlaub · ✘ als Wärmeschutz im Winter
+
+Quellen: Naturschutzbund NABU „Rotkehlchen“ (Nahrung, Umgraben, Wildschweine, Jungvögel); Utopia „Rotkehlchen“ (Färbung gegen Rivalen).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Im Winter helfen **Haferflocken, Rosinen, Obst, Beeren** und **Mehlwürmer**, am besten **am Boden** oder auf einem flachen Futtertisch.
-   - Frage: Welches Futter mag das Rotkehlchen im Winter?
-   - ✔ Haferflocken, Rosinen und Obst · ✘ ganze Walnüsse in der Schale · ✘ Brot
-2. Eine flache **Wassertränke** hilft das ganze Jahr. Im Winter darauf achten, dass sie **nicht zufriert**, und sie sauber halten.
-   - Frage: Worauf achtest du im Winter bei der Vogeltränke?
-   - ✔ dass sie nicht zufriert und sauber ist · ✘ dass Eis darauf ist · ✘ dass sie tief wie ein Eimer ist
-3. Rotkehlchen brüten gern in einem **Halbhöhlen-Nistkasten**: offen vorn, im **Halbschatten** unter einem Dachvorsprung oder im dichten Grün, **geschützt vor Katzen und Mardern**.
-   - Frage: Welcher Nistkasten passt für Rotkehlchen?
-   - ✔ eine Halbhöhle mit offener Vorderseite · ✘ ein Kasten mit 32-mm-Loch hoch am Baum · ✘ ein Vogelhaus aus Glas
-   
-Quellen: Utopia „Rotkehlchen füttern“ (nach NABU: Haferflocken, Rosinen, Obst, Beeren, Mehlwürmer); NABU „Gefiederte Wintergäste“ (Tränke nicht zufrieren lassen); NABU „Bauanleitung Halbhöhlen-Nistkasten“ (Rotkehlchen, Halbschatten, geschützt vor Katzen und Mardern).
+1. Im Winter helfen **Haferflocken, Rosinen, Obst, Beeren** und **Mehlwürmer**, am besten **am Boden** oder auf einem flachen Futtertisch. Kein Brot.
+   - Frage: Welches Futter passt für das Rotkehlchen?
+   - ✔ Haferflocken, Rosinen und Obst · ✘ ganze Walnüsse in der Schale · ✘ frisches Brot mit Salz
+2. Eine flache **Wassertränke** nutzt es zum Trinken und Baden. Halte sie **sauber** und im Winter möglichst **eisfrei**.
+   - Frage: Worauf achtest du bei der Vogeltränke?
+   - ✔ flach, sauber und möglichst eisfrei · ✘ tief wie ein Eimer und selten geleert · ✘ mit etwas Salz gegen das Eis
+3. Es mag eine **Halbhöhle** (Kasten mit offener Vorderseite) im Halbschatten, gut versteckt. Eine locker herumgezogene **Brombeer- oder Rosenranke** hält **Katzen und Marder** ab.
+   - Frage: Wie schützt du den Nistkasten vor Katzen?
+   - ✔ mit dornigen Ranken rundherum · ✘ mit einem Glöckchen am Dach · ✘ indem er ganz frei und niedrig hängt
+
+Quellen: Utopia „Rotkehlchen füttern“ (nach NABU); NABU „Gefiederte Wintergäste“; NABU „Bauanleitung Halbhöhlen-Nistkasten“; obi.at „Nisthilfe für Rotkehlchen“ (Ranken).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In Großbritannien heißt das Rotkehlchen **„Freund des Gärtners“**, weil es beim Umgraben so zutraulich nah kommt.
-   - Frage: Welchen Spitznamen hat das Rotkehlchen in Großbritannien?
-   - ✔ Freund des Gärtners · ✘ König des Waldes · ✘ Dieb der Kirschen
-2. Die Rotkehlchen im **Winter** sind oft **zutraulicher** als die im Frühling. Es sind meist Gäste aus dem Norden, die Menschen weniger kennen.
-   - Frage: Warum sind Winter-Rotkehlchen oft besonders zutraulich?
-   - ✔ Es sind oft Gäste aus dem Norden. · ✘ Sie sind krank. · ✘ Sie wollen ins Haus.
-3. Das Rotkehlchen war **Vogel des Jahres 1992**. Es steht für **unaufgeräumte Gärten** mit Hecken, Laub und dichten Ecken.
-   - Frage: Was braucht das Rotkehlchen im Garten?
-   - ✔ Hecken, Laub und dichte Ecken · ✘ kurzen Rasen und Kies · ✘ nur Beton
-   
-Quellen: BirdLife Österreich „Rotkehlchen“ („gardener's friend“); Beobachter „Saisoniers aus dem Norden“; NABU „Vogel des Jahres 1992: Rotkehlchen“.
+1. „Nachts singt es, weil die **Laternen** es wecken“: Eine Studie in einer englischen Stadt fand etwas anderes. Nachts sangen Rotkehlchen vor allem dort, wo es **tagsüber laut** war. Licht erklärte es kaum.
+   - Frage: Was hing am stärksten mit nächtlichem Gesang zusammen?
+   - ✔ Lärm am Tag · ✘ helle Straßenlaternen · ✘ der Vollmond
+2. Die zutraulichen Rotkehlchen im **Winter** sind oft **Gäste aus dem Norden**. Unsere eigenen ziehen zum Teil fort. Es ist also nicht unbedingt „dein“ Sommervogel.
+   - Frage: Wer besucht im Winter oft deinen Futterplatz?
+   - ✔ auch Gäste aus Nordeuropa · ✘ immer genau die Vögel vom Sommer · ✘ Vögel aus Afrika auf Besuch
+3. Alte Gärtnerregel, die stimmt: **Laub unter Hecken liegen lassen**. Darin findet das Rotkehlchen Insekten und Würmer, und im dichten Grün kann es brüten.
+   - Frage: Was machst du mit dem Laub unter der Hecke?
+   - ✔ liegen lassen als Futterplatz · ✘ jede Woche sauber wegblasen · ✘ mit Folie und Kies ersetzen
+
+Quellen: Fuller, Warren und Gaston 2007, „Daytime noise predicts nocturnal singing in urban robins“, Biology Letters (PMC2390663); BirdLife Österreich „Rotkehlchen“; Beobachter „Saisoniers aus dem Norden“; NABU „Vogelgarten im Winter“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Gegen Vogelschlag helfen außen **Fliegengitter, Schnurvorhänge, Fensterfarben** oder **milchige Klebestreifen**. Die Scheibe wird so für Vögel sichtbar.
-   - Frage: Was schützt Vögel vor Glasscheiben?
-   - ✔ Fliegengitter, Schnurvorhänge oder milchige Streifen außen · ✘ besonders sauber geputzte Scheiben · ✘ nichts
-2. Eine **Brombeer- oder Rosenranke** locker um das Nest schützt es vor **Katzen und Mardern**. Dichte, dornige Hecken sind der beste Schutz.
-   - Frage: Womit schützt du ein Rotkehlchennest vor Katzen?
-   - ✔ mit dornigen Ranken und dichten Hecken · ✘ mit einem Glöckchen am Nest · ✘ gar nicht
-3. Laub unter Hecken **liegen lassen**: Darin finden Rotkehlchen im Winter Insekten und Würmer.
-   - Frage: Warum lässt du Laub unter der Hecke liegen?
-   - ✔ weil Rotkehlchen darin Futter finden · ✘ damit es schneller kalt wird · ✘ um Mäuse zu vertreiben
-   
-Quellen: NABU „So machst du Glasscheiben vogelsicher“; obi.at „Nisthilfe für Rotkehlchen“ (Brombeer- oder Rosenranke); NABU „Rotkehlchen“; NABU „Vogelgarten im Winter“.
+1. Vögel sehen **Glas** nicht. Außen helfen **Fliegengitter, Schnurvorhänge, Fensterfarbe** oder **milchige Klebestreifen**, die die Scheibe sichtbar machen.
+   - Frage: Was schützt Vögel vor einer Glasscheibe?
+   - ✔ Muster oder Schnüre außen an der Scheibe · ✘ besonders gründlich geputztes Glas · ✘ eine Lampe hinter dem Fenster
+2. Es „spürt“ das **Magnetfeld der Erde**. Forscher fanden im Auge einen lichtempfindlichen Eiweißstoff (**Cryptochrom 4**), der vermutlich der Kompass ist. ⚠ Nachgewiesen ist das bisher **nur im Labor**.
+   - Frage: Wo vermuten Forscher den Magnetkompass des Rotkehlchens?
+   - ✔ im Auge · ✘ in den Krallen · ✘ in den Schwanzfedern
+3. In Versuchen in Oldenburg verlor das Rotkehlchen die Richtung durch **Elektrosmog aus elektrischen Geräten**, weit unter den Grenzwerten für Menschen. **Nicht** Stromleitungen oder Handymasten waren die Ursache.
+   - Frage: Was störte im Versuch den Kompass?
+   - ✔ Störwellen aus elektrischen Geräten · ✘ das Brummen der Hochspannungsleitung · ✘ der Funk von Handymasten
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Naturschutzbund NABU „So machst du Glasscheiben vogelsicher“; Universität Oldenburg, Pressemitteilung 2021/109 (Cryptochrom 4, Studie in Nature) und „Elektrosmog stört Orientierung von Zugvögeln“.
+
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
