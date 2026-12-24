@@ -43,7 +43,7 @@
 - Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift sind eingetragen).
 - Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine Zählprogramme, keine Werbung, keine externen Dienste.
 - Einsendungen: Pflicht-Häkchen „Wissen dauerhaft im Spiel und in Büchern zum Spiel verwenden“; freiwillig „Name nennen“ und „Aufnahme im Original abspielen“. Jede Einsendung bekommt eine Nummer (W0001 …). Die Liste mit Nummer, Name und E-Mail führt nur der Nutzer privat, nie auf GitHub. Bei Widerruf werden Name und Original-Aufnahme entfernt, das Wissen bleibt.
-- Original-Aufnahmen kommen NIE ins GitHub-Lager und nicht ins Claude-Artefakt, sondern nur in einen Ordner `wissen/` beim Webhoster.
+- Original-Aufnahmen kommen NIE ins GitHub-Lager, sondern nur in einen Ordner `wissen/` beim Webhoster.
 - Künftig nur mit der anonymen GitHub-Adresse speichern (nicht mit der privaten E-Mail).
 
 ## Großes Ziel
@@ -54,16 +54,14 @@
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
 - „Dein Wissen teilen“ (Reiter Erzählen): Alle Spieler dürfen einsenden, jede Einsendung wird vor dem Einbau geprüft. Projekt-E-Mail deinwissen@smart.ms (Konstante `TEIL_AN` in `index.html`, auch für „✉️ Kontakt“).
 - Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
-- Name: **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Alle Speicher-Schlüssel `pilzkorb-…` NICHT ändern, sonst ist der Spielstand weg. Das öffentliche Claude-Artefakt „Pilzkorb“ wird nicht mehr gebraucht und nicht mehr veröffentlicht (24.12.2026).
+- Name: **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Alle Speicher-Schlüssel `pilzkorb-…` NICHT ändern, sonst ist der Spielstand weg. Es gibt keine Claude-Artefakte zum Spiel mehr (am 24.12.2026 gelöscht): nichts dorthin veröffentlichen, getestet wird im Browser.
 
 ## Wissenshof: ein Name, ein Arbeitsstand (24.12.2026)
 - Das Projekt läuft bei all-inkl (wissenshof.de). Änderungen immer so durchführen, dass es dort weiter funktioniert.
 - Gebaut wird nur auf dem GitHub-Zweig `wissenshof`. Ein neuer Zweig nur, wenn wirklich eine zweite Fassung gebaut werden soll, dann mit eigenem Namen.
 - `main` ist nur die Umzugs-Seite an der alten Adresse: nicht mehr ändern und eingeschaltet lassen, bis die alten Spieler drüben sind (erst danach das Lager auf privat).
-- Test-Artefakt „Pilzkorb Test“: https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X (Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken).
 - Nicht bevormunden: Zeitplan und Umfang entscheidet der Nutzer.
-- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll. Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen.
-- wissenshof.de: Paket dem Nutzer schicken, er entpackt es bei all-inkl in den Hauptordner. Der Test-Knopf „Bücher öffnen“ steckt nur in `quellen/artefakt_test.py`, nie in `index.html`.
+- wissenshof.de: Paket dem Nutzer schicken, er entpackt es bei all-inkl in den Hauptordner.
 - WICHTIGSTE VORGABE: höchstens 3 Klicks für den Spieler.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
 - Monate (22.12.2026): Ein Waldstück = ein Monat, Start im September. 12 eigene Monatskarten (Serie 29/30, Oktober = bisherige Herbstkarte) kommen in `MONIMG` in `index.html`; Fundstellen pro Karte von Hand setzen. Neue POIs/Erweiterungen bekommen später eigene Karten oder Varianten.
