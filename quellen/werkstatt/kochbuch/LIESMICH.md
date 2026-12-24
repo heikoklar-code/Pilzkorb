@@ -130,3 +130,11 @@ Vom Nutzer am 24.12. freigegeben und bestellt (nicht noch einmal bestellen): 251
 
 Stand: 116 Bilder abgeholt und angesehen. 108 liegen in `motive/`, 8 waren falsch: Ersatz `quellen/prompts/Serie256_Prompt.txt`, am 24.12. freigegeben und bestellt: batch_6b2d619187a48190be31f5bae6dcd6e7 (nicht noch einmal bestellen).
 Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
+
+## Auftrag: Handgriff-Karten Paket 2 und 3 (Heiko am 24.12.2026: "alles starten")
+- Paket 2 (Stufe 2 und 3): Nummern aus `handgriffe.md`: 7, 8, 9, 12, 14, 18, 21, 22, 23, 33, 35, 36, 38, 39, 41, 42, 43, 48, 53, 54, 55, 56, 57. Bildserien 260 bis 279.
+- Paket 3 (Stufe 4 und 5): 10, 13, 17, 20, 24, 26, 28, 30, 31, 32, 34, 44, 46, 47, 49, 50, 52. Bildserien 280 bis 299.
+- Aufbau wie die neu gestalteten Karten von Paket 1 in `handgriffe/` (vorlage.html, bauen.py, QUELLEN.md): je Karte nur ein Handgriff, 4 Schritte mit Überschrift, eigene Bilder mit gleichen Händen, gleicher Kleidung und gleichem Brett, keine aus Rezepten zusammengesuchten Bilder, keine weißen Felder, lange Namen umbrechen.
+- Heikos Wunsch: ordentliche und sorgfältige Recherche und Ausarbeitung. Sachangaben mit Quellen in QUELLEN.md prüfen.
+- Bilder: Sammelauftrag, niedrige Qualität. Erst Anzahl und Kosten nennen, bestellen NUR nach Heikos ausdrücklicher Freigabe im eigenen Strang, dann alle 10 Minuten nachsehen.
+- Nichts in `index.html` einbauen, das macht der Einbau-Strang.
