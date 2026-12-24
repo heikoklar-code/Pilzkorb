@@ -200,13 +200,13 @@ Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsc
 3 Schrittbilder Ringelblumensalbe (Heilkunde-Muster), vom Nutzer freigegeben. Keine Artbilder.
 
 ## Serie 163 (24.12.2026)
-Kochbuch Gruppe B (Fleisch): 26 Schritt-, Bereitlege- und Falsch-Bilder für Hähnchen in Pilzrahm, Rindergulasch, Hackbraten, Schweinebraten, Rehgulasch, Sauerbraten. Keine Artbilder. Vom Nutzer freigegeben und bestellt.
+Kochbuch Gruppe B (Fleisch): 26 Schritt-, Bereitlege- und Falsch-Bilder für Hähnchen in Pilzrahm, Rindergulasch, Hackbraten, Schweinebraten, Rehgulasch, Sauerbraten. Keine Artbilder. Vom Nutzer freigegeben, abgeholt; Rand wieder gezähnt, nicht eingebunden.
 
 ## Serie 225 bis 227 (24.12.2026)
 Kochbuch Gruppe C7 (Stufe 4): 42 Bereitlege-, Schritt- und Falsch-Bilder `k4_*` für Haselnusskuchen, Nussplätzchen, Kräuterfladenbrot, Roggenbrot, Kräuterbrot, Zwetschgenkuchen. Keine Artbilder. Bestellt am 24.12. Serie 228 bleibt frei.
 
 ## Serie 229 bis 231 (24.12.2026)
-35 Schritt-, Bereitlege- und Falsch-Bilder für Kochbuch Gruppe C8 (Honigkuchen, Pilzquiche, Pilzstrudel, Apfelstrudel, Dampfnudeln, Eichelbrot). Keine Artbilder. Vom Nutzer freigegeben und bestellt.
+35 Schritt-, Bereitlege- und Falsch-Bilder für Kochbuch Gruppe C8 (Honigkuchen, Pilzquiche, Pilzstrudel, Apfelstrudel, Dampfnudeln, Eichelbrot). Keine Artbilder. Vom Nutzer freigegeben, abgeholt; Rand wieder gezähnt, nicht eingebunden.
 
 ## Serie 201 bis 203 (24.12.2026)
 Kochbuch Gruppe C1 (Stufe 1): 37 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` für Kräuterquark, Kräuterbutterbrot, Frühlingssalat mit Buchenblättern, Wildkräuter-Salat, Walderdbeerquark, Waldbeeren-Kompott. Keine Artbilder. Am 24.12. bestellt und abgelegt.
@@ -227,7 +227,7 @@ Kochbuch Gruppe C6 (Stufe 3): 35 Bereitlege- und Schrittbilder `k3_*` für Barsc
 Kochbuch Gruppe C5 (Stufe 3): 36 Bereitlege-, Schritt- und Falsch-Bilder `k3_*` für Pilzpfanne mit Bärlauch, Pilz-Bratkartoffeln, Kartoffelpuffer, Heidelbeer-Pfannkuchen, Gebratene Rotaugen, Forelle mit Bärlauchbutter. Keine Artbilder. Am 24.12. bestellt. Serie 220 bleibt frei.
 
 ## Serie 240 (24.12.2026)
-Drei Ersatzbilder Frühlingssalat (Buchenblätter mit glattem Rand), Kochbuch Gruppe C1. Keine Artbilder. Vom Nutzer freigegeben und bestellt.
+Drei Ersatzbilder Frühlingssalat (Buchenblätter mit glattem Rand), Kochbuch Gruppe C1. Keine Artbilder. Vom Nutzer freigegeben, abgeholt; Rand wieder gezähnt, nicht eingebunden.
 
 ## Serie 209 (24.12.2026)
 Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder für Kartoffelsuppe, Neunkräutersuppe, Waldpilzsuppe, Trockenpilzsuppe, Linsensuppe, Maronensuppe (mit fertigem Teller). Keine Artbilder. Vom Nutzer freigegeben und bestellt, als drei Aufträge mit den Ordnern Serie209 bis 211. Serie 212 ist frei.
