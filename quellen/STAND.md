@@ -35,3 +35,5 @@ Zuletzt geändert: 24.12.2026
 - Wöchentliche Updates mit weiteren geprüften Fundstücken.
 
 - Entwurf Kochbuch Stufe 5 liegt in `werkstatt/kochbuch/`; Schrittbilder (36) sind erzeugt und liegen in `werkstatt/kochbuch/motive/`.
+
+- 24.12.2026: Die 40 Stufe-5-Arten sind in den Stufen 4 bis 7 vertieft (quellen/wissen, AUFTRAG_Vertiefung.md). Noch nicht in bauen.py und index.html eingebaut. 31 ⚠-Stellen in diesen Stufen.
