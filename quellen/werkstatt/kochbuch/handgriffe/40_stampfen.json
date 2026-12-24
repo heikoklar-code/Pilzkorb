@@ -1,0 +1,21 @@
+{
+ "nr": 40,
+ "schluessel": "stampfen",
+ "name": "Stampfen und pürieren",
+ "bilder": [
+  {
+   "bild": "k2_apfelmus_stampfen",
+   "satz": "Weich Gekochtes mit einem Holzstampfer zerdrücken."
+  },
+  {
+   "bild": "k2_kartsuppe_stampfen",
+   "satz": "Für eine stückige Suppe nur ein paar Mal stampfen."
+  },
+  {
+   "bild": "k1_nsuppe_puerieren",
+   "satz": "Für eine feine Suppe mit dem Pürierstab arbeiten."
+  }
+ ],
+ "merk": "Mus ist gleichmäßig weich, feine Suppe hat keine Stücke mehr.",
+ "achtung": "Topf vom Herd nehmen. Den Stab erst unter der Oberfläche einschalten."
+}

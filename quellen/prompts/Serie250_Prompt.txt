@@ -1,0 +1,11 @@
+Erstelle 7 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Handgriffe in einer Bauernküche, deutlich und lehrreich. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett und Schüsseln sehen in allen Bildern gleich aus.
+
+1. h_zwiebel_halbieren.png: Zwei Hände auf einem Holzbrett: eine gelbe Zwiebel ist längs durch die Wurzel halbiert, eine Hand zieht die trockene braune Schale von einer Hälfte ab, ein Küchenmesser liegt daneben
+2. h_zwiebel_einschneiden.png: Eine geschälte halbe Zwiebel liegt mit der flachen Seite auf dem Holzbrett. Eine Hand mit eingerollten Fingerkuppen hält sie, die andere schneidet mit einem Küchenmesser mehrere parallele Längsschnitte zur Wurzel hin, das Wurzelende bleibt ganz und hält die Hälfte zusammen
+3. h_zwiebel_quer.png: Eine längs eingeschnittene halbe Zwiebel mit der flachen Seite auf dem Holzbrett wird quer zu den Schnitten geschnitten, kleine gleichmäßige Würfel fallen ab, die Fingerkuppen der haltenden Hand sind eingerollt
+4. h_kartoffel_schaelen.png: Zwei Hände schälen eine gewaschene Kartoffel mit einem Sparschäler, die Klinge läuft vom Körper weg, darunter eine Schüssel mit Schalen
+5. h_kartoffel_keime.png: Zwei Hände schneiden mit einem kleinen Küchenmesser eine grüne Stelle und kurze Keime großzügig aus einer geschälten Kartoffel heraus, auf einem Holzbrett
+6. h_ei_anschlagen.png: Eine Hand klopft ein braunes Hühnerei kurz auf ein flaches Holzbrett, die Schale zeigt einen feinen Sprung, daneben eine leere Tasse
+7. h_ei_trennen.png: Zwei Hände trennen ein Ei über einer Tasse: das ganze Eigelb liegt in einer Schalenhälfte, das klare Eiweiß fließt in die Tasse, die andere Schalenhälfte in der zweiten Hand
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 7 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie250_Pilzkorb.zip

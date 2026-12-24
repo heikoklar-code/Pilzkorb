@@ -1,0 +1,25 @@
+{
+ "nr": 15,
+ "schluessel": "maronen",
+ "name": "Maronen rösten und schälen",
+ "bilder": [
+  {
+   "bild": "k2_maronisuppe_ross",
+   "satz": "Vorsicht Verwechslung: Das ist die Rosskastanie, die isst man nicht."
+  },
+  {
+   "bild": "k2_maronisuppe_einritzen",
+   "satz": "Die Esskastanie an der runden Seite kreuzweise einritzen."
+  },
+  {
+   "bild": "k1_maronen_ofen",
+   "satz": "Mit einer Schale Wasser im Ofen rösten."
+  },
+  {
+   "bild": "k1_maronen_schaelen",
+   "satz": "Noch warm Schale und braune Haut abziehen."
+  }
+ ],
+ "merk": "Die Schale ist aufgesprungen, der Kern ist goldgelb und weich.",
+ "achtung": "Ohne Einschnitt können Maronen platzen. Sie sind sehr heiß."
+}

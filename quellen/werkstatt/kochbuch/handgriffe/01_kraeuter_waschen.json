@@ -1,0 +1,25 @@
+{
+ "nr": 1,
+ "schluessel": "kraeuter_waschen",
+ "name": "Kräuter verlesen und waschen",
+ "bilder": [
+  {
+   "bild": "k1_wildsalat_verlesen",
+   "satz": "Auf einem Tuch ausbreiten und jedes Blatt einzeln ansehen."
+  },
+  {
+   "bild": "k2_neunsuppe_verlesen",
+   "satz": "Brennnesseln nur mit Handschuhen anfassen."
+  },
+  {
+   "bild": "k1_buchsalat_waschen",
+   "satz": "In einer Schüssel mit kaltem Wasser sanft schwenken."
+  },
+  {
+   "bild": "k1_buchsalat_trocknen",
+   "satz": "Ins Tuch nehmen und vorsichtig trocken schleudern."
+  }
+ ],
+ "merk": "Am Boden der Schüssel liegen kein Sand und keine Erde mehr.",
+ "achtung": "Nimm nur, was du sicher kennst. Waschen schützt nicht sicher vor dem Fuchsbandwurm, das tut nur Erhitzen."
+}

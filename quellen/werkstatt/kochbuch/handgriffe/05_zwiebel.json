@@ -1,0 +1,25 @@
+{
+ "nr": 5,
+ "schluessel": "zwiebel",
+ "name": "Zwiebel würfeln",
+ "bilder": [
+  {
+   "bild": "h_zwiebel_halbieren",
+   "satz": "Zwiebel durch die Wurzel halbieren und die Haut abziehen."
+  },
+  {
+   "bild": "h_zwiebel_einschneiden",
+   "satz": "Längs einschneiden, die Wurzel bleibt ganz."
+  },
+  {
+   "bild": "h_zwiebel_quer",
+   "satz": "Quer schneiden, die Würfel fallen von selbst ab."
+  },
+  {
+   "bild": "g_zwiebel_wuerfeln",
+   "satz": "Den Wurzelrest wegnehmen, fertig sind die Würfel."
+  }
+ ],
+ "merk": "Die Würfel sind ungefähr gleich groß.",
+ "achtung": "Flache Seite aufs Brett, Fingerkuppen einrollen."
+}

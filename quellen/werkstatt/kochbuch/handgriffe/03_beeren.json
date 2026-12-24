@@ -1,0 +1,25 @@
+{
+ "nr": 3,
+ "schluessel": "beeren",
+ "name": "Beeren verlesen und waschen",
+ "bilder": [
+  {
+   "bild": "k1_kompott_verlesen",
+   "satz": "Auf einem Tuch ausbreiten, Blätter und schlechte Beeren heraussuchen."
+  },
+  {
+   "bild": "k1_erdquark_verlesen",
+   "satz": "Im Sieb kurz und sanft abbrausen."
+  },
+  {
+   "bild": "k2_maibeeren_verlesen",
+   "satz": "Dann erst Stiele und grüne Kelchblätter abzupfen."
+  },
+  {
+   "bild": "k2_fliedersuppe_streifen",
+   "satz": "Holunderbeeren mit einer Gabel von den Dolden streifen."
+  }
+ ],
+ "merk": "In der Schüssel liegen nur heile, reife Beeren ohne Stiele.",
+ "achtung": "Iss nur Beeren, die du sicher kennst. Holunder nie roh essen."
+}

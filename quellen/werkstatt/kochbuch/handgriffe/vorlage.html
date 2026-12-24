@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handgriff-Karten Stufe 1</title>
+<style>
+@font-face{font-family:G;font-weight:600 800;src:url(/*SCHRIFT*/) format('woff2')}
+*{box-sizing:border-box;margin:0}
+body{font:600 16px/1.3 G,system-ui,sans-serif;background:#26361f;color:#3d2a17;height:100dvh;display:grid;place-items:center;padding:8px}
+main{background:#fbf1dc;border-radius:18px;width:min(940px,100%);height:calc(100dvh - 16px);max-height:560px;display:flex;flex-direction:column;padding:10px 16px;gap:8px}
+header{display:flex;align-items:center;gap:10px}
+h1{font-size:20px;color:#8a3f14;margin-right:auto}
+.zahl{font-size:13px;color:#8a7358}
+button{font:inherit;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;color:#8a3f14;padding:6px 14px}
+button:disabled{opacity:.35;cursor:default}
+.reihe{flex:1;min-height:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:10px}
+figure{display:flex;flex-direction:column;min-height:0;gap:4px;font-size:15px;text-align:center}
+.bild{flex:1;min-height:0;position:relative}
+.bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.folgt{position:absolute;inset:4px;border:2px dashed #c8a878;border-radius:14px;color:#8a7358;display:grid;place-items:center;font-size:13px}
+.unten{display:flex;gap:8px}
+.kasten{flex:1;background:#fff;border-radius:12px;padding:6px 10px;font-size:14px}
+.achtung{background:#fde3d3}
+#liste{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;align-content:start}
+#liste button{border-radius:12px;text-align:left;font-size:14px}
+@media (max-height:400px){body{padding:4px}main{height:calc(100dvh - 8px);padding:6px 12px;gap:5px}h1{font-size:16px}figure{font-size:12.5px;line-height:1.2}.kasten{font-size:12px;padding:4px 8px}button{padding:3px 11px}#liste button{font-size:12.5px;padding:6px 8px}}
+</style></head><body><main></main>
+<script>
+const K=/*KARTEN*/[],B=/*BILDER*/{},M=document.querySelector('main');let i=-1;
+function zeige(){
+ if(i<0){M.innerHTML=`<header><h1>Handgriff-Karten Stufe 1</h1><span class="zahl">${K.length} Karten</span></header><div id="liste">${K.map((k,n)=>`<button data-k="${n}">${k.name}</button>`).join('')}</div>`;return}
+ const k=K[i];
+ M.innerHTML=`<header><h1>✋ ${k.name}</h1><span class="zahl">${i+1} von ${K.length}</span><button data-k="${i-1}" ${i?'':'disabled'} aria-label="vorige Karte">←</button><button data-k="-1">Alle</button><button data-k="${i+1}" ${i<K.length-1?'':'disabled'} aria-label="nächste Karte">→</button></header>
+<div class="reihe">${k.bilder.map((b,n)=>`<figure><div class="bild">${B[b.bild]?`<img src="${B[b.bild]}" alt="">`:'<div class="folgt">Bild folgt</div>'}</div><figcaption>${n+1}. ${b.satz}</figcaption></figure>`).join('')}</div>
+<div class="unten"><p class="kasten">👀 <b>Woran du es merkst:</b> ${k.merk}</p>${k.achtung?`<p class="kasten achtung"><b>Achtung:</b> ${k.achtung}</p>`:''}</div>`;
+}
+M.onclick=e=>{const b=e.target.closest('button');if(!b)return;i=+b.dataset.k;zeige()};zeige();
+</script></body></html>

@@ -1,0 +1,21 @@
+{
+ "nr": 45,
+ "schluessel": "feuer",
+ "name": "Feuer bis zur Glut und löschen",
+ "bilder": [
+  {
+   "bild": "feuerstelle",
+   "satz": "Im Steinkreis mit dünnem, trockenem Holz beginnen."
+  },
+  {
+   "bild": "glut",
+   "satz": "Herunterbrennen lassen, bis nur noch Glut da ist."
+  },
+  {
+   "bild": "feuer_loeschen",
+   "satz": "Mit Wasser oder Sand löschen und umrühren."
+  }
+ ],
+ "merk": "Gelöscht ist es erst, wenn nichts mehr zischt, raucht oder warm ist.",
+ "achtung": "Feuer nur an erlaubten Feuerstellen, nie im oder nah am Wald. Immer dabeibleiben."
+}

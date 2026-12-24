@@ -1,0 +1,24 @@
+{
+ "nr": 29,
+ "schluessel": "formen",
+ "name": "Laib, Kugeln und Stockbrot formen",
+ "bilder": [
+  {
+   "bild": "k4_kbrotlaib_formen",
+   "satz": "Laib: den Teig zu sich falten und länglich rollen."
+  },
+  {
+   "bild": "k5_dampfnudel_formen",
+   "satz": "Kugeln: gleich große Stücke unter der hohlen Hand rund drehen."
+  },
+  {
+   "bild": "k1_stockbrot_rollen",
+   "satz": "Stockbrot: eine lange, dünne Schlange rollen."
+  },
+  {
+   "bild": "k1_stockbrot_wickeln",
+   "satz": "Die Schlange dicht um den Stock wickeln und das Ende festdrücken."
+  }
+ ],
+ "merk": "Die Stücke sind gleich dick und haben keine offenen Risse."
+}

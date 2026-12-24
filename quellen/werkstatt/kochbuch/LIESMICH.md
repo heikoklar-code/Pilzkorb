@@ -113,3 +113,8 @@ Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f481
 - Sachangaben vor dem Einbau prüfen (Messer, heißes Fett, Feuer, Pilze, Wildpflanzen).
 - Bilder: Sammelauftrag, niedrige Qualität, Bildserien 250 bis 259. Erst Anzahl und Kosten nennen, bestellen NUR nach Heikos ausdrücklicher Freigabe, dann alle 10 Minuten nachsehen.
 - Nichts in `index.html` einbauen, das macht der Einbau-Strang.
+
+### Stand Handgriff-Karten Paket 1 (24.12.2026)
+16 Karten liegen in `handgriffe/` (eine JSON-Datei je Karte). Probierseite: `python3 quellen/werkstatt/kochbuch/handgriffe/bauen.py ZIEL.html`, getestet 760x340 und 844x390. Noch nicht im Spiel.
+7 Bilder fehlen noch: `quellen/prompts/Serie250_Prompt.txt`, erst nach Freigabe bestellen.
+Die 4 Bucheckern-Bilder aus Serie 206 sind abgeholt und liegen in `motive/`.
