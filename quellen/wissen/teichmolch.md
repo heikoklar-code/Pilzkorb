@@ -41,55 +41,55 @@ Quellen: NABU „Der Teichmolch“; NABU Leipzig „Garten-Teich-Molche“
 Quellen: NABU „Bestimmungshilfe Molche“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er frisst **Wasserflöhe, Kleinkrebse, Libellenlarven** und auch Froschlaich.
-   - Frage: Was frisst der Teichmolch?
-   - ✔ kleine Wassertiere und Froschlaich · ✘ Fichtennadeln · ✘ Brotreste
-2. Ein Weibchen heftet **100 bis 300 Eier einzeln** an Wasserpflanzen oder Falllaub.
-   - Frage: Wo legt das Weibchen die Eier ab?
-   - ✔ einzeln an Wasserpflanzen · ✘ in einem Klumpen im Schlamm · ✘ in ein Nest an Land
-3. **Fische fressen Molcheier und Larven**. Ein Teich **ohne Fische** ist darum viel besser für Molche.
-   - Frage: Was passt nicht zu einem Molchteich?
-   - ✔ ausgesetzte Fische · ✘ Wasserpflanzen · ✘ flaches Ufer
+1. Das Männchen fächelt dem Weibchen mit dem Schwanz **Duftstoffe** zu. Dann setzt es ein kleines **Samenpaket** am Boden ab, das das Weibchen mit seiner Körperöffnung aufnimmt. Die Eier werden also im Körper befruchtet.
+   - Frage: Wie kommt der Samen beim Teichmolch zum Weibchen?
+   - ✔ das Weibchen nimmt ein Samenpaket vom Boden auf · ✘ das Männchen gießt ihn über die Eier · ✘ er treibt frei durch den ganzen Teich
+2. Das Weibchen wickelt jedes Ei mit den Hinterfüßen **einzeln in ein Blatt** einer Wasserpflanze. Bei 100 bis 300 Eiern dauert das viele Wochen. Ohne feine Wasserpflanzen fehlt der Schutz.
+   - Frage: Was macht das Weibchen mit jedem Ei?
+   - ✔ es faltet ein Wasserblatt darum · ✘ es vergräbt es tief im Schlamm · ✘ es trägt es auf dem Rücken mit
+3. Die Larven schlüpfen nur **6 bis 8 mm** lang und atmen mit **Kiemenbüscheln** außen am Kopf. Nach etwa 6 bis 12 Wochen, oft im August, werden sie zu kleinen Landmolchen.
+   - Frage: Wann verlassen die meisten jungen Molche den Teich?
+   - ✔ im Spätsommer, oft im August · ✘ mitten im Winter bei Eis · ✘ erst nach etwa fünf Jahren
 
-Quellen: NABU Leipzig „Garten-Teich-Molche“; NABU „Der Teichmolch“; NABU „Der Bergmolch“
+Quellen: DGHT „Der Teichmolch“ (2010)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Kellerschächte, Lichtschächte und Gullys** sind Fallen. Ein **feines Gitter** oder ein **raues Brett** als Rampe rettet Molche.
+1. **Kellerschächte, Lichtschächte und Gullys** sind Fallen. Ein **feines Gitter** darüber oder ein **raues Brett** als Rampe rettet Molche.
    - Frage: Wie hilfst du Molchen im Lichtschacht?
-   - ✔ Gitter darüber oder raues Brett als Ausstieg · ✘ Wasser hineingießen · ✘ den Schacht offen lassen
-2. Teiche brauchen ein **flaches Ufer**. Sonst kommen die Tiere nicht mehr heraus.
-   - Frage: Was braucht ein Gartenteich für Molche?
-   - ✔ ein flaches Ufer · ✘ steile, glatte Wände · ✘ eine Abdeckung aus Folie
-3. **Laubhaufen, Totholz und Trockenmauern** sind Verstecke und Winterquartiere. **Liegen lassen.**
-   - Frage: Was hilft Molchen im Garten?
-   - ✔ Laub und Totholz liegen lassen · ✘ alles kahl mähen und räumen · ✘ Salz streuen
+   - ✔ Gitter darüber oder raues Brett hinein · ✘ Wasser bis zum Rand hineingießen · ✘ den Deckel nachts offen stehen lassen
+2. Die meisten wandern vom Teich nur **10 bis 60 Meter** in ihr Sommerquartier. Darum müssen **Laub, Totholz und Steinhaufen nah am Wasser** liegen.
+   - Frage: Wo sollen Verstecke für Molche liegen?
+   - ✔ nah am Teich, höchstens einige Dutzend Meter · ✘ möglichst einen Kilometer vom Teich entfernt · ✘ nur mitten im Wasser auf dem Grund
+3. Ein guter Molchteich ist **sonnig**, hat ein **flaches Ufer**, feine Wasserpflanzen und **keine Fische**. Fische fressen Eier und Larven.
+   - Frage: Was darf in einen Molchteich nicht hinein?
+   - ✔ Goldfische und andere Fische · ✘ feine Wasserpflanzen · ✘ ein flacher Uferbereich
 
-Quellen: NABU Leipzig „Garten-Teich-Molche“; LBV-Tipps zu amphibienfreundlichen Gärten (nach Berchtesgadener Anzeiger)
+Quellen: DGHT „Der Teichmolch“ (2010); NABU „Der Teichmolch“; NABU Leipzig „Garten-Teich-Molche“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Gewohnheit: **Molche im Eimer in den eigenen Teich holen**. Das ist **verboten**. Sie finden neue Teiche oft von selbst.
-   - Frage: Darfst du Molche in deinen Teich tragen?
-   - ✔ nein, sie sind geschützt und kommen selbst · ✘ ja, wenn du sie fütterst · ✘ ja, so viele du willst
-2. „**Molche sind giftige Echsen**“ stimmt nicht. Sie sind **keine Echsen**, sondern Lurche, und für Menschen **harmlos**, wenn man sie in Ruhe lässt.
-   - Frage: Was ist ein Molch?
-   - ✔ ein Lurch wie Frosch und Salamander · ✘ eine Giftschlange · ✘ ein Fisch mit Beinen
-3. An Land sieht er **ganz anders** aus als im Teich: oft **ohne Kamm**. Bestimmungsbücher zeigen meist das Männchen **im Wasserkleid**.
-   - Frage: Warum sieht ein Molch an Land anders aus?
-   - ✔ er trägt dort sein Landkleid ohne Kamm · ✘ er ist dann eine andere Art · ✘ er hat sich verbrannt
+1. **Molche im Glas mit nach Hause** nehmen ist **verboten**: Er ist besonders geschützt, auch seine Eier und Larven. In einen neuen Teich wandert er oft von selbst ein.
+   - Frage: Darfst du Molche in deinen Gartenteich tragen?
+   - ✔ nein, er ist geschützt und kommt oft selbst · ✘ ja, wenn du sie jeden Tag fütterst · ✘ ja, aber nur die jungen Larven
+2. „**Molche sind Wassertiere**“ stimmt nur halb. Den Winter verbringen die meisten **an Land**, ab Herbst in frostfreien Verstecken. Wer dann Laubhaufen wegräumt, trifft sie.
+   - Frage: Wo überwintern die meisten Teichmolche?
+   - ✔ an Land in frostfreien Verstecken · ✘ frei schwimmend unter dem Eis · ✘ in Nestern hoch in den Bäumen
+3. An Land sieht er **ganz anders** aus: ohne Kamm, stumpfbraun und samtig. Viele halten ihn dann für ein **anderes Tier** oder eine Eidechse. Eidechsen haben aber **Schuppen und Krallen**, Molche nicht.
+   - Frage: Woran unterscheidest du Molch und Eidechse?
+   - ✔ der Molch hat keine Schuppen und Krallen · ✘ der Molch hat Schuppen und lange Krallen · ✘ die Eidechse hat eine nackte, feuchte Haut
 
-Quellen: NABU „Der Teichmolch“; NABU „Bestimmungshilfe Molche“; Bundesnaturschutzgesetz § 44
+Quellen: Bundesnaturschutzgesetz § 44; DGHT „Der Teichmolch“ (2010); NABU „Molche sicher unterscheiden“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er ist **besonders geschützt**: **nicht fangen, verletzen oder töten**, auch die Eier nicht.
-   - Frage: Was gilt für den Teichmolch?
-   - ✔ nicht fangen, nicht töten · ✘ jagen mit Schein · ✘ sammeln für den Garten
-2. Ein Pilz, die **Salamanderpest**, bedroht Molche. **Tiere und Wasser nicht zwischen Teichen umsetzen** und nasse Stiefel nach dem Besuch **reinigen und gut trocknen**.
-   - Frage: Wie verhinderst du, die Salamanderpest zu verschleppen?
-   - ✔ nichts umsetzen, Stiefel reinigen und trocknen · ✘ Molche von Teich zu Teich tragen · ✘ mit nassen Stiefeln weiterziehen
-3. Bei der **Wanderung im Frühjahr** sterben viele auf Straßen. **Langsam fahren** und Amphibienzäune unterstützen.
-   - Frage: Wie hilfst du bei der Wanderung?
-   - ✔ langsam fahren und Helfer unterstützen · ✘ schnell durchfahren · ✘ Zäune abbauen
+1. Kenner trennen ihn vom ähnlichen **Fadenmolch** an der Kehle: Beim Fadenmolch ist sie **blass, fast durchscheinend** und meist ohne Flecken. Fadenmolch-Männchen haben außerdem einen **feinen Faden** am Schwanzende.
+   - Frage: Woran erkennst du ein Fadenmolch-Männchen?
+   - ✔ an einem feinen Faden am Schwanzende · ✘ an einem leuchtend orangen Bauch · ✘ an großen schwarzen Flecken am Bauch
+2. Die **Salamanderpest** ist ein eingeschleppter Hautpilz. Siehst du Molche mit **Hautwunden** oder tot, fotografiere und **melde** sie der unteren Naturschutzbehörde. Geräte und Stiefel danach **reinigen, desinfizieren und trocknen**.
+   - Frage: Was tust du bei toten Molchen mit Hautwunden?
+   - ✔ fotografieren und der Behörde melden · ✘ in einen anderen Teich umsetzen · ✘ mit nach Hause nehmen und pflegen
+3. Teichmolche werden erst mit **2 bis 3 Jahren** erwachsen und können in der Natur **7 bis 14 Jahre** alt werden. Ein Teich muss also **viele Jahre** erhalten bleiben, damit eine Gruppe besteht.
+   - Frage: Wie alt kann ein Teichmolch in der Natur werden?
+   - ✔ etwa 7 bis 14 Jahre · ✘ nur einen einzigen Sommer · ✘ über 100 Jahre
 
-Quellen: NABU „Der Teichmolch“; LfU Bayern „Amphibienkrankheiten“ (Bsal)
+Quellen: NABU „Molche sicher unterscheiden“; LfU Bayern „Amphibienkrankheiten“ (Bsal); DGHT „Der Teichmolch“ (2010)
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

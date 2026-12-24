@@ -41,55 +41,55 @@ Quellen: Deutsche Wildtier Stiftung „Fischotter“
 Quellen: BUND Naturschutz Schwandorf „Biber, Fischotter, Nutria und Bisamratte unterscheiden“; Deutsche Wildtier Stiftung „Auf den Spuren des Fischotters“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er frisst vor allem **Fisch**, dazu Frösche, Krebse, Wasservögel und Kleinsäuger, je nach Jahreszeit.
-   - Frage: Was frisst er hauptsächlich?
-   - ✔ Fisch · ✘ Heu · ✘ Pilze
-2. Er hat **bis zu 80 000 Haare pro Quadratzentimeter**. Die Luft darin hält ihn warm, denn er hat **keinen Speck**.
-   - Frage: Was hält den Otter warm?
-   - ✔ das sehr dichte Fell · ✘ eine dicke Speckschicht · ✘ ein Federkleid
-3. **Otterkot** liegt oft auf **auffälligen Steinen** und enthält Gräten und Schuppen. Er riecht ölig. So markiert er sein Revier.
-   - Frage: Wo findest du seinen Kot?
-   - ✔ auf auffälligen Steinen am Ufer · ✘ immer tief in der Erde · ✘ auf Baumkronen
+1. Der Otter hat **keine Fettschicht** und hält keinen Winterschlaf. Er braucht darum jeden Tag etwa **1 Kilogramm Futter**, ungefähr 15 Prozent seines Gewichts.
+   - Frage: Wie viel frisst ein erwachsener Otter etwa am Tag?
+   - ✔ ungefähr 1 Kilogramm · ✘ ungefähr 50 Gramm · ✘ ungefähr 10 Kilogramm
+2. Warm hält ihn sein Fell: Die **verhakten Unterhaare** lassen kein Wasser bis zur Haut. Auf einem Quadratzentimeter stehen Zehntausende Haare.
+   - Frage: Warum bleibt die Haut des Otters trocken und warm?
+   - ✔ dichte, verhakte Unterhaare · ✘ eine dicke Speckschicht · ✘ ein Überzug aus Federn
+3. Augen, Ohren und Nase liegen **oben am flachen Kopf**, so kann er fast untergetaucht schwimmen und alles wahrnehmen. Unter Wasser spürt er Beute auch mit seinen **Schnurrhaaren**.
+   - Frage: Wie spürt der Otter unter Wasser seine Beute auf?
+   - ✔ auch mit den Schnurrhaaren · ✘ nur mit den Ohrmuscheln · ✘ mit dem Schwanz als Fühler
 
-Quellen: Deutsche Wildtier Stiftung „Fischotter“
+Quellen: BUND Naturschutz, Ausstellung „Fischotter“; LWF Bayern „Fischotter“ (Abschlussbericht Bayerischer Wald, 2008)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Die **meisten Otter** in Deutschland sterben **im Straßenverkehr**, oft an Brücken ohne Uferweg. Dort **langsam fahren**.
-   - Frage: Was ist die häufigste Todesursache?
-   - ✔ der Straßenverkehr · ✘ Raubfische · ✘ Sonnenbrand
-2. **Uferstege unter Brücken** (Otterbermen) helfen, dass er nicht über die Straße muss.
-   - Frage: Was hilft an Brücken?
-   - ✔ ein Uferweg darunter · ✘ ein Zaun quer im Fluss · ✘ grelles Licht
-3. **Reusen und Fischnetze** können Otter ertränken. **Otterschutzgitter** und Ausstiege helfen.
-   - Frage: Was schützt ihn an der Reuse?
-   - ✔ ein Otterschutzgitter · ✘ ein offener Eingang ohne Gitter · ✘ eine tiefere Reuse
+1. Die meisten tot gefundenen Otter wurden **überfahren**, in Bayern etwa **8 von 10**. Gefährlich sind vor allem Brücken, unter denen es **keinen trockenen Uferweg** gibt. Dort langsam fahren.
+   - Frage: Woran sterben die meisten tot gefundenen Otter?
+   - ✔ am Straßenverkehr · ✘ an Fischgräten · ✘ an Kälte im Winter
+2. **Uferstege unter Brücken** (Bermen) lassen ihn unter der Straße durch. Ein Otter läuft in einer Nacht bis zu **20 Kilometer**, darum zählt jede Querung auf der Strecke.
+   - Frage: Was hilft dem Otter an Brücken?
+   - ✔ ein trockener Weg am Ufer darunter · ✘ ein hoher Zaun quer durch den Bach · ✘ helle Scheinwerfer die ganze Nacht
+3. In **Reusen und Netzen** können Otter ertrinken, denn sie müssen Luft holen. Ein **Otterschutzgitter** am Eingang lässt Fische hinein, den Otter aber nicht.
+   - Frage: Was schützt den Otter an der Reuse?
+   - ✔ ein Otterschutzgitter am Eingang · ✘ ein größerer Eingang ohne Gitter · ✘ eine Reuse, die tiefer im Wasser steht
 
-Quellen: Deutsche Wildtier Stiftung „Fischotter“
+Quellen: BUND Naturschutz, Ausstellung „Fischotter“; BfN, Artensteckbrief Fischotter; Deutsche Wildtier Stiftung „Fischotter“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurde er wegen seines **Pelzes** und als „Fischräuber“ mit Prämien gejagt. Heute ist er **streng geschützt**.
-   - Frage: Warum wurde er früher gejagt?
-   - ✔ wegen Pelz und Fischschaden · ✘ wegen seiner Stacheln · ✘ wegen seiner Eier
-2. Alte Meinung: **„Der Otter frisst alle Fische weg.“** Er frisst, was er am leichtesten fangen kann. Streit gibt es **vor allem an Fischteichen**. Dort helfen **Zäune** und Entschädigungen.
-   - Frage: Wie kann man Fischteiche schützen?
-   - ✔ mit Zäunen und Entschädigung · ✘ mit Gift im Teich · ✘ mit dem Ausbaggern aller Ufer
-3. Früher galt Otterfleisch als **Fastenspeise**, weil man ihn zu den Fischen zählte. Das ist **falsch**: Er ist ein **Säugetier**.
+1. Rund **100 Jahre** lang wurde er mit Fallen und Hunden verfolgt, als „Fischräuber“ und wegen des Pelzes. Davor lebte er fast **überall in Deutschland**. Heute sind viele Vorkommen voneinander getrennt.
+   - Frage: Warum wurde der Otter früher so stark verfolgt?
+   - ✔ wegen Pelz und Fischerei · ✘ wegen seiner Stacheln · ✘ weil er Getreide fraß
+2. „**Der Otter frisst alle Fische weg**“ ist zu einfach. In einer Studie an zwei Bächen waren die meisten Beutefische **nur 5 bis 10 cm** lang. Ernste Verluste drohen vor allem an **Fischteichen**, dort helfen Zäune.
+   - Frage: Wo entsteht durch Otter vor allem Schaden?
+   - ✔ an Fischteichen · ✘ in Gebirgsseen ohne Fische · ✘ auf Getreidefeldern
+3. Früher galt Otterfleisch bei manchen als **Fastenspeise**, weil man ihn zu den Fischen rechnete. Das ist **falsch**: Er ist ein Säugetier, ein Marder, und säugt seine Jungen.
    - Frage: Was ist der Fischotter wirklich?
-   - ✔ ein Säugetier · ✘ ein Fisch · ✘ ein Lurch
+   - ✔ ein Säugetier aus der Marderfamilie · ✘ ein großer Fisch mit Fell · ✘ ein Lurch, der im Wasser lebt
 
-Quellen: Deutsche Wildtier Stiftung „Fischotter“
+Quellen: BUND Naturschutz, Ausstellung „Fischotter“; LWF Bayern „Fischotter“ (Abschlussbericht Bayerischer Wald, 2008)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er steht in Deutschland auf der **Roten Liste als gefährdet**. Die Bestände **erholen sich** langsam. Er ist **streng geschützt**, auch wenn er im Jagdrecht steht.
-   - Frage: Darf man ihn einfach jagen?
-   - ✔ nein, er ist streng geschützt · ✘ ja, immer · ✘ ja, mit einer Angel
-2. **Spuren und Sichtungen melden**, zum Beispiel bei **otterspotter.de**.
-   - Frage: Wie hilfst du Fachleuten?
-   - ✔ Funde melden · ✘ Tiere fangen · ✘ Höhlen ausgraben
-3. **Ufer mit Gehölz und Totholz** in Ruhe lassen. Mit **Hunden** Abstand zu Verstecken halten.
-   - Frage: Was hilft dem Otter am Ufer?
-   - ✔ Verstecke in Ruhe lassen · ✘ alles kahl schneiden · ✘ Hunde in die Höhle schicken
+1. Fachleute suchen vor allem **unter Brücken** und auf auffälligen Steinen nach **Otterkot**. Er ist frisch meist dunkelgrau, oft schleimig und voller **Gräten und Schuppen**. Bei Pfotenabdrücken zählen **fünf Zehen** mit Schwimmhäuten.
+   - Frage: Wo suchen Fachleute zuerst nach Spuren?
+   - ✔ unter Brücken und auf Steinen · ✘ in Baumhöhlen weit oben · ✘ mitten auf trockenen Äckern
+2. Aus **frischem Kot** und Drüsenschleim lässt sich das Erbgut lesen. So erkennen Forscher **einzelne Otter** wieder und schätzen, wie viele an einem Gewässer leben. Fotos von Spuren macht man **senkrecht von oben mit Maßstab**.
+   - Frage: Was verrät frischer Otterkot im Labor?
+   - ✔ welches einzelne Tier dort war · ✘ wie alt die Brücke darüber ist · ✘ wie das Wetter nächste Woche wird
+3. Der Bestand wächst **nur langsam**: Ein Weibchen bekommt meist erst im dritten Jahr Junge, je Wurf nur **1 bis 3**. Die Jungen bleiben etwa ein Jahr bei der Mutter. Jedes überfahrene Weibchen fehlt lange.
+   - Frage: Warum erholt sich der Otterbestand nur langsam?
+   - ✔ wenige Junge und späte Reife · ✘ jeden Monat viele Junge · ✘ er legt nur taube Eier
 
-Quellen: Deutsche Wildtier Stiftung „Fischotter“; Deutsche Wildtier Stiftung „Auf den Spuren des Fischotters“; Bundesjagdgesetz § 2; Bundesnaturschutzgesetz. ⚠ Hinweis zum Hund ist allgemeine Naturschutzpraxis. ⚠ In Bayern sind Ausnahmen zum Abschuss einzelner Otter beschlossen und umstritten.
+Quellen: Landesfischereiverband Bayern „Nachweismöglichkeiten Fischotter“ (2023); LWF Bayern „Fischotter“ (Abschlussbericht Bayerischer Wald, 2008); BfN, Artensteckbrief Fischotter
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

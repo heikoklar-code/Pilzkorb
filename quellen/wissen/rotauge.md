@@ -41,55 +41,55 @@ Quellen: PisciPage (pivi.de) „Rotauge“; Wikipedia „Rotauge“
 Quellen: PisciPage (pivi.de) „Rotauge“; Wikipedia „Rotfeder“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Rotaugen sind **Futter für Hecht, Zander, Barsch** und für fischfressende Vögel. Ohne sie fehlt den Räubern Nahrung.
-   - Frage: Welche Rolle spielt das Rotauge?
-   - ✔ wichtige Beute für Raubfische und Vögel · ✘ gefährlicher Räuber für Hechte · ✘ es frisst nur Bäume
-2. Es frisst vor allem **Kleintiere** wie Wasserflöhe und Insektenlarven, dazu Pflanzen und kleine Muscheln.
-   - Frage: Was frisst das Rotauge?
-   - ✔ Kleintiere und Pflanzen · ✘ nur andere große Fische · ✘ nur Gras am Ufer
-3. Es **verträgt auch trüberes, nährstoffreiches Wasser**. Viele Rotaugen allein bedeuten also **noch kein sauberes Gewässer**.
-   - Frage: Zeigen viele Rotaugen sicher sauberes Wasser an?
-   - ✔ nein, sie vertragen auch belastetes Wasser · ✘ ja, immer Trinkwasserqualität · ✘ ja, sie leben nur in Quellen
+1. Rotaugen laichen, sobald das Wasser etwa **10 °C** warm ist. Ein großes Weibchen legt **50 000 bis 100 000 Eier**. Nach ein bis zwei Wochen schlüpfen die Larven.
+   - Frage: Ab welcher Wassertemperatur laichen Rotaugen meist?
+   - ✔ ab etwa 10 °C · ✘ ab etwa 25 °C · ✘ schon bei 1 °C
+2. Im Schlund haben Rotaugen **Zähne**, mit denen sie Nahrung zerkleinern. Größere Tiere fressen sogar **kleine Muscheln**: In einem Schweizer Stausee waren Wandermuscheln ein großer Teil ihres Futters.
+   - Frage: Wo sitzen die Zähne, mit denen das Rotauge Futter zerkleinert?
+   - ✔ hinten im Schlund · ✘ vorn an den Lippen · ✘ an den Brustflossen
+3. Rotaugen fressen **Wasserflöhe**, und die fressen Algen. Gibt es sehr viele Rotaugen, fehlen die Wasserflöhe, und **Algen vermehren sich** stärker. Raubfische halten diese Kette im Gleichgewicht.
+   - Frage: Was kann passieren, wenn es zu viele Rotaugen gibt?
+   - ✔ mehr Algen, weil Wasserflöhe fehlen · ✘ klareres Wasser, weil Algen fehlen · ✘ mehr Wasserflöhe im ganzen See
 
-Quellen: PisciPage (pivi.de) „Rotauge“; Wikipedia „Rotauge“
+Quellen: Guthruf u. a. „Rotaugen im Stau Wettingen“ (Kanton Aargau, 2014); Klupp, Laufener Seminarbeiträge 2/1995; Wikipedia „Rotauge“ (Schlundzähne)
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. ⚠ Zum Angeln brauchst du **Fischereischein und Erlaubnis**. Schonzeit und Mindestmaß regelt jedes Land und jedes Gewässer selbst.
-   - Frage: Was prüfst du vor dem Angeln auf Rotaugen?
-   - ✔ Schein, Erlaubnis und Regeln des Gewässers · ✘ nur das Wetter · ✘ nur die Uhrzeit
-2. Die vielen **feinen Gräten** machst du weich, indem du die Seiten **dicht an dicht einschneidest** (schröpfen) und knusprig brätst. Oder du machst **Fischfrikadellen**.
-   - Frage: Was hilft gegen die feinen Gräten?
-   - ✔ dicht einschneiden und knusprig braten · ✘ die Gräten roh mitessen · ✘ den Fisch nur abwaschen
-3. Wie jeder Süßwasserfisch gehört es **gut durchgegart** auf den Teller. **Essig oder Salz** töten Bandwurmlarven **nicht sicher**.
-   - Frage: Was macht Rotauge sicher?
-   - ✔ gründlich durchgaren · ✘ nur in Essig legen · ✘ kurz in die Sonne legen
+1. ⚠ Zum Angeln brauchst du **Fischereischein und Erlaubnis**, Schonzeit und Mindestmaß regelt jedes Land und Gewässer. Einen behaltenen Fisch **betäubst und tötest** du sofort.
+   - Frage: Was tust du mit einem Rotauge, das du behalten willst?
+   - ✔ sofort betäuben und töten · ✘ lebend im Sack mitnehmen · ✘ auf dem Trockenen liegen lassen
+2. Gegen die vielen feinen Gräten hilft **Schröpfen**: Die Seiten **dicht an dicht quer einschneiden** und knusprig braten. Oder das Fleisch fein zerkleinern und **Frikadellen** formen.
+   - Frage: Was bedeutet Schröpfen beim Fisch?
+   - ✔ die Seiten dicht einschneiden · ✘ die Schuppen stehen lassen · ✘ den Fisch in Milch einweichen
+3. Rotauge gehört **gut durchgegart** auf den Teller. Wer es anders verarbeiten will, friert es vorher **mindestens 24 Stunden bei −20 °C** ein. **Essig oder Salz** töten Bandwurmlarven nicht sicher.
+   - Frage: Was macht Rotauge vor dem Einlegen sicher?
+   - ✔ 24 Stunden bei −20 °C einfrieren · ✘ eine Stunde in Salz wenden · ✘ über Nacht in kaltes Wasser legen
 
-Quellen: Wikipedia „Rotauge“ (Gräten, Schröpfen); Tierschutz-Schlachtverordnung § 12; FIZ fischinfo.de; MSD Manual „Diphyllobothriasis“
+Quellen: Wikipedia „Rotauge“; Tierschutz-Schlachtverordnung § 12; FIZ fischinfo.de; MSD Manual „Diphyllobothriasis“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher und bis heute werden Rotaugen **sauer eingelegt**. ⚠ Die Säure kann feine Gräten weich machen. Nimm dafür **vorher gebratenen oder tiefgefrorenen** Fisch (24 Stunden bei −20 °C).
-   - Frage: Was gilt vor dem Einlegen in Essig?
-   - ✔ Fisch vorher braten oder tieffrieren · ✘ nichts, Essig reicht allein · ✘ den Fisch warm stehen lassen
-2. „**Weißfisch ist nur Katzenfutter**“ stimmt nicht. Richtig zubereitet ist Rotauge ein **gutes Essen**, vor allem in Osteuropa sehr geschätzt.
-   - Frage: Ist Rotauge als Speisefisch brauchbar?
-   - ✔ ja, mit richtiger Zubereitung · ✘ nein, es ist giftig · ✘ nein, es hat kein Fleisch
-3. Ein alter Rat für frischen Fisch: **klare Augen, rote Kiemen, kein fauliger Geruch**. Fang ihn kalt und verarbeite ihn **am selben Tag**.
-   - Frage: Woran erkennst du frischen Fisch?
-   - ✔ klare Augen, rote Kiemen, kein fauliger Geruch · ✘ trübe Augen und graue Kiemen · ✘ weiches, schmieriges Fleisch
+1. Rotaugen werden seit jeher **sauer eingelegt**. ⚠ Die Säure kann feine Gräten weich machen. Nimm dafür **vorher gebratenen oder tiefgefrorenen** Fisch.
+   - Frage: Was gilt vor dem sauren Einlegen?
+   - ✔ vorher braten oder tieffrieren · ✘ nichts, Essig reicht allein · ✘ den Fisch warm stehen lassen
+2. „**Weißfische raus, dann sind die Algen weg**“ stimmt nur eine Zeit lang. An einem bayerischen See half das Abfischen zwei Jahre gut. Dauerhaft hilft nur, **weniger Dünger und Nährstoffe** ins Wasser zu lassen.
+   - Frage: Was hilft auf Dauer gegen Algenblüten?
+   - ✔ weniger Nährstoffe im Wasser · ✘ jedes Jahr Gift in den See · ✘ mehr Futter für die Fische
+3. „**Rotaugen aussetzen hilft dem Bestand**“ ist oft ein Irrtum. In einem Schweizer Stausee wurden jahrelang über tausend Stück eingesetzt. Später stammten nur **8 von 100** untersuchten Fischen davon.
+   - Frage: Was zeigte eine Untersuchung zum Aussetzen von Rotaugen?
+   - ✔ nur wenige Fische stammten vom Besatz · ✘ fast alle Fische stammten vom Besatz · ✘ der Besatz vertrieb alle Hechte
 
-Quellen: Wikipedia „Rotauge“; FIZ fischinfo.de (Kühlung 0 bis 2 °C, am selben Tag). ⚠ Frischezeichen und Einlegen sind allgemeines Küchenwissen.
+Quellen: Wikipedia „Rotauge“; FIZ fischinfo.de; Klupp, Laufener Seminarbeiträge 2/1995; Guthruf u. a. „Rotaugen im Stau Wettingen“ (Kanton Aargau, 2014)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Zu viel Dünger** im Wasser schadet Gewässern. **Uferstreifen ohne Dünger** halten Nährstoffe zurück.
-   - Frage: Was schützt das Gewässer?
-   - ✔ ungedüngte Uferstreifen · ✘ Dünger bis ans Wasser · ✘ Rasenschnitt in den Teich
-2. **Keine Fische aussetzen oder umsetzen**, auch keine Reste vom Köderfisch. Das kann Bestände durcheinanderbringen.
-   - Frage: Was machst du mit übrigen Köderfischen?
-   - ✔ nicht in ein anderes Gewässer werfen · ✘ in den nächsten See kippen · ✘ in den Gartenteich setzen
-3. **Lebende Köderfische** sind in vielen Ländern verboten, zum Beispiel in Bayern. Das ist **Tierschutz**.
-   - Frage: Darfst du mit lebendem Rotauge angeln?
-   - ✔ nein, das ist in vielen Ländern verboten · ✘ ja, das ist überall Pflicht · ✘ ja, wenn er klein ist
+1. Kenner zählen die Schuppen entlang der **Seitenlinie** (die Linie kleiner Sinnesöffnungen an der Flanke): Rotauge meist **41 bis 46**, Rotfeder nur **38 bis 42**. Die Rotfeder hat außerdem eine **scharfe Bauchkante**.
+   - Frage: Welche Bauchkante hat die Rotfeder im Vergleich zum Rotauge?
+   - ✔ eine scharfe, gekielte · ✘ eine weiche, breit runde · ✘ eine mit Stacheln besetzte
+2. Rotaugen **kreuzen sich** mit verwandten Weißfischen. Die Mischlinge tragen Merkmale beider Arten. In einem Schweizer Stausee waren etwa **15 von 100** untersuchten Fischen Mischlinge.
+   - Frage: Warum passt ein Weißfisch manchmal zu keiner Art genau?
+   - ✔ er kann ein Mischling sein · ✘ er wechselt jedes Jahr die Art · ✘ er hat seine Schuppen getauscht
+3. Das Alter kann man an den **Jahresringen der Schuppen** ablesen. Rotaugen können **15 Jahre** alt und etwa 40 cm lang werden. Ein handlanger Fisch ist also oft erst wenige Jahre alt.
+   - Frage: Woran liest man das Alter eines Rotauges ab?
+   - ✔ an Jahresringen auf den Schuppen · ✘ an der Anzahl der Flossen · ✘ an der Farbe der Augen
 
-Quellen: PisciPage (pivi.de) „Rotauge“ (Eutrophierung, Besatz); Bayerisches Merkblatt fischereirechtliche Bestimmungen (lebender Köderfisch verboten)
+Quellen: Fischereibehörde Sachsen „Artenkunde verwechselbare Fischarten“; Guthruf u. a. „Rotaugen im Stau Wettingen“ (Kanton Aargau, 2014); Wikipedia „Altersbestimmung (Biologie)“
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

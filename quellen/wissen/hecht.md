@@ -41,55 +41,55 @@ Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“
 Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“ (Größe, Alter, rund 40 000 Eier je kg); Wikipedia „Zander“ (zwei Rückenflossen). ⚠ Die Streifen der Junghechte sind allgemeines Anglerwissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Als Raubfisch hält er **kranke und schwache Fische** kurz und verhindert, dass es zu viele kleine Weißfische gibt.
-   - Frage: Was bewirkt der Hecht im See?
-   - ✔ er hält die Bestände kleiner Fische im Zaum · ✘ er vermehrt die Algen · ✘ er vertreibt alle Vögel
-2. Hechte **fressen auch Hechte**, besonders wenn **Verstecke und Pflanzen fehlen**. Darum überleben in kahlen Gewässern wenige Junge.
-   - Frage: Was schützt junge Hechte vor großen?
-   - ✔ dichte Wasserpflanzen als Versteck · ✘ ein sauber geschnittenes, kahles Ufer · ✘ möglichst klares, leeres Wasser
-3. Wo Wiesen **entwässert** und Ufer **begradigt** werden, fehlen die Laichplätze. Dann werden die Hechte weniger.
-   - Frage: Was schadet dem Hecht besonders?
-   - ✔ trockengelegte Auwiesen und gerade Ufer · ✘ Frühjahrshochwasser auf den Wiesen · ✘ Schilf am Ufer
+1. Der Hecht hat große, bewegliche Augen, die nach vorn schauen. So sieht er vorn **mit beiden Augen zugleich** und schätzt Entfernungen. Kleine **Sinnesporen am Unterkiefer** melden ihm Druckwellen im Wasser.
+   - Frage: Womit bemerkt der Hecht Druckwellen im Wasser?
+   - ✔ mit Sinnesporen am Unterkiefer · ✘ mit Bartfäden am Oberkiefer · ✘ mit den Spitzen der Rückenflosse
+2. Junge Hechte kleben nach dem Schlupf mit einer **Drüse am Kopf** an Pflanzen und zehren vom Dottersack. Dann fressen sie winzige Schwebtiere und schon nach etwa **vier bis fünf Wochen** junge Fische.
+   - Frage: Was tut die Hechtlarve direkt nach dem Schlupf?
+   - ✔ sie klebt mit dem Kopf an Pflanzen · ✘ sie jagt sofort kleine Fische · ✘ sie gräbt sich im Kies ein
+3. Wie viele Junghechte überleben, regeln vor allem die **Hechte selbst**: Große fressen kleine. Fehlen Pflanzen als Deckung oder fehlt Futter, nimmt das noch zu.
+   - Frage: Was begrenzt die Zahl der Junghechte am stärksten?
+   - ✔ Kannibalismus unter Hechten · ✘ das Wasser ist im Sommer zu warm · ✘ Enten, die alle Eier fressen
 
-Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“
+Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; Wikipedia „Hecht“
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. ⚠ Angeln darfst du nur mit **Fischereischein und Erlaubnisschein** für das Gewässer. **Schonzeit und Mindestmaß** sind je nach Land verschieden, zum Beispiel in Bayern 15. Februar bis 15. April und 50 cm.
-   - Frage: Was brauchst du, um einen Hecht zu angeln?
-   - ✔ Fischereischein und Erlaubnis für das Gewässer · ✘ nur eine Angel aus dem Baumarkt · ✘ die Zustimmung eines Nachbarn
-2. Ein Fisch, den du behältst, wird **sofort betäubt** (Schlag auf den Kopf) und dann **getötet**, zum Beispiel durch Ausbluten. Erst danach wird er ausgenommen.
-   - Frage: Was kommt zuerst?
-   - ✔ sofort betäuben · ✘ erst ausnehmen · ✘ im Eimer ersticken lassen
-3. Im Fleisch sitzen **Y-förmige Gräten**. Man schneidet sie als schmalen Streifen aus dem Filet oder macht **Klößchen** daraus. In rohem Fleisch können **Bandwurmlarven** stecken: **gut durchgaren**.
-   - Frage: Wie bereitest du Hecht sicher zu?
-   - ✔ Gräten entfernen und gut durchgaren · ✘ roh mit Zitrone essen · ✘ mit allen Gräten kurz anwärmen
+1. ⚠ Angeln darfst du nur mit **Fischereischein und Erlaubnisschein**, Schonzeit und Mindestmaß sind je nach Land verschieden. Einen Fisch, den du behältst, **betäubst** du sofort mit einem Schlag auf den Kopf, **tötest** ihn dann und nimmst ihn erst danach aus.
+   - Frage: In welcher Reihenfolge gehst du mit einem behaltenen Hecht um?
+   - ✔ betäuben, töten, ausnehmen · ✘ ausnehmen, betäuben, töten · ✘ in den Eimer legen, warten, ausnehmen
+2. Im Hechtfilet sitzt über dem Rücken eine Reihe **Y-förmiger Gräten**. Man schneidet links und rechts davon und hebt sie als **schmalen Streifen** heraus. Dann ist das Filet fast grätenfrei.
+   - Frage: Wie wirst du die Y-Gräten beim Hecht los?
+   - ✔ den Grätenstreifen aus dem Filet schneiden · ✘ das Filet nur sehr dünn klopfen · ✘ die Gräten von der Hautseite abschaben
+3. Im Fleisch können Larven des **Fischbandwurms** stecken. **Gutes Durchgaren** oder **mindestens 24 Stunden bei −20 °C** tötet sie. Salz oder Essig allein sind nicht sicher.
+   - Frage: Was tötet Bandwurmlarven im Hecht sicher?
+   - ✔ durchgaren oder lange tieffrieren · ✘ kurz in Essig und Salz einlegen · ✘ einen Tag im Kühlschrank lagern
 
-Quellen: Bayerisches Staatsministerium, Merkblatt fischereirechtliche Bestimmungen (Fischwilderei, Schonzeit, Maß); Tierschutz-Schlachtverordnung § 12; LfL Bayern „Herstellung grätenfreier Hechtfilets“; FIZ fischinfo.de (Parasiten); MSD Manual „Diphyllobothriasis“
+Quellen: Bayerisches Staatsministerium, Merkblatt fischereirechtliche Bestimmungen; Tierschutz-Schlachtverordnung § 12; LfL Bayern „Herstellung grätenfreier Hechtfilets“; FIZ fischinfo.de (Parasiten); MSD Manual „Diphyllobothriasis“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die alte Regel **„Ein großer Hecht gehört immer entnommen“** ist überholt. Große Weibchen sind wertvoll für den Nachwuchs. Viele Gewässer haben darum ein **Entnahmefenster**: Nur mittlere Fische dürfen mit.
-   - Frage: Was bedeutet ein Entnahmefenster?
-   - ✔ nur Fische mittlerer Größe dürfen mitgenommen werden · ✘ nur die größten Fische dürfen mit · ✘ man darf nur durch ein Fenster angeln
-2. **„Junge Hechte aussetzen hilft immer“** stimmt nicht. Wo Hechte schon selbst laichen, bringt Besatz wenig. **Bessere Laichplätze** helfen mehr.
-   - Frage: Was hilft einem Hechtbestand am meisten?
-   - ✔ flache, bewachsene Laichplätze · ✘ jedes Jahr Hechte aus dem Eimer · ✘ alle Pflanzen entfernen
-3. Alter Küchengriff bei Hecht: **Gräten fein hacken** oder das Fleisch durch den Wolf drehen und **Klößchen** formen. So wird aus einem grätigen Fisch ein gutes Essen.
-   - Frage: Wie macht man grätigen Hecht gut essbar?
-   - ✔ fein zerkleinern und Klößchen formen · ✘ die Gräten mit Zucker bestreuen · ✘ den Fisch in der Sonne trocknen
+1. Eine alte Fischerregel lautet: „**Am großen Hecht erkennt man den schlechten Fischer.**“ Für natürliche Gewässer gilt das so nicht: Große Weibchen bringen **besonders viele Eier** und halten den Bestand stabil.
+   - Frage: Was ist von der Regel über den großen Hecht zu halten?
+   - ✔ in Naturgewässern sind große Weibchen wertvoll · ✘ sie stimmt, große Hechte laichen nicht mehr · ✘ sie stimmt, große Hechte sind ungenießbar
+2. „Hechtbrut aussetzen füllt den See“ wurde geprüft: Selbst viel ausgesetzte Brut brachte nur **kurz mehr Junghechte**. Nach vier Monaten war **kein Unterschied** mehr zu sehen.
+   - Frage: Was brachte das Aussetzen von Hechtbrut im Versuch?
+   - ✔ nach wenigen Monaten keinen Unterschied · ✘ dauerhaft doppelt so viele große Hechte · ✘ gar keine Fische, alle starben am ersten Tag
+3. Aus grätigem Hecht machte man seit jeher **Klößchen**: Das Fleisch wird fein zerkleinert, gebunden und in Brühe gegart. Auch **sauer eingelegt** wird Hecht.
+   - Frage: Welches alte Gericht macht den grätigen Hecht gut essbar?
+   - ✔ Hechtklößchen in Brühe · ✘ Hecht an der Sonne getrocknet · ✘ rohe Hechtscheiben mit Zwiebeln
 
-Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; DAFV AKA-Veröffentlichung Nr. 1 „Entnahmefenster“; LfL Bayern (Gräten). ⚠ Klößchen sind allgemeines Küchenwissen.
+Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; Wikipedia „Hecht“; LfL Bayern (Gräten)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Überschwemmte Wiesen und flache Ufer** sind seine Kinderstube. Wer sie erhält oder wiederherstellt, hilft dem Hecht und vielen anderen Tieren.
-   - Frage: Welche Maßnahme hilft dem Hecht?
-   - ✔ Auen und flache Ufer wiederherstellen · ✘ den Fluss geradeziehen · ✘ die Wiesen trockenlegen
-2. Ein Hecht zum **Zurücksetzen** wird nur mit **nassen Händen** angefasst, gut gestützt und schnell wieder ins Wasser gelassen.
-   - Frage: Wie setzt du einen Hecht zurück?
-   - ✔ mit nassen Händen, gestützt und rasch · ✘ an den Augen haltend · ✘ nach langem Liegen im Gras
-3. **Nie Fische** von einem Gewässer in ein anderes setzen. So verschleppt man **Krankheiten** und bringt das Gleichgewicht durcheinander.
-   - Frage: Darfst du einen Hecht in den Dorfteich umsetzen?
-   - ✔ nein, das ist Sache des Fischereiberechtigten · ✘ ja, jederzeit · ✘ ja, wenn er klein ist
+1. Von den Eiern überlebt nur ein winziger Teil, etwa **4 bis 40 von 10 000** bis zum ersten Geburtstag. Darum zählen **viele gute Laichplätze**: flache, bewachsene Ufer und überschwemmte Wiesen.
+   - Frage: Wie viele Hechteier von 10 000 werden etwa ein Jahr alt?
+   - ✔ nur etwa 4 bis 40 · ✘ etwa 1 000 bis 2 000 · ✘ mehr als 5 000
+2. Fachleute schützen Bestände mit einem **Entnahmefenster**: Kleine Hechte dürfen erst laichen, große Weibchen bleiben als Eierlieferanten. Zusätzlich gilt: Wird jährlich **weniger als etwa 30 Prozent** entnommen, gilt das als nachhaltig.
+   - Frage: Welche jährliche Entnahme gilt beim Hecht als nachhaltig?
+   - ✔ weniger als etwa 30 Prozent · ✘ bis zu etwa 70 Prozent · ✘ fast alles, wenn er laicht
+3. An den Bodden der Ostsee wurden in **Schutzgebieten drei- bis viermal so viele Hechte** gefangen wie in Vergleichsgebieten. Ein Teil davon kommt daher, dass oft beangelte Hechte **seltener anbeißen**.
+   - Frage: Was lernten Forscher über oft beangelte Hechte?
+   - ✔ sie beißen seltener an · ✘ sie wachsen doppelt so schnell · ✘ sie ziehen ins offene Meer
 
-Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; Landesfischereigesetze (Besatz); LAVES Niedersachsen „Krankheitsprävention bei Befischungen“; WWF „Fische angeln und wieder zurücksetzen“ (nasse Hände)
+Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; IGB, Pressemitteilung „Boddenhecht“ (idw-online, 2024)
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
