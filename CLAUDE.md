@@ -74,7 +74,7 @@
 - Nichts als „kommt bald“ ankündigen: Küche (`KUECHE`), Nachtwanderung (`NACHT_ON`) und morscher Ast (`AST`) erscheinen erst, wenn der Nutzer sie einführt. Küche kommt mit dem Kochbuch.
 
 ## Drei Arten von Sitzungen (24.12.2026)
-- **Bauen:** ein Thema, z. B. „Kochbuch“. Es baut immer nur eine Sitzung, damit sich nichts überschreibt.
+- **Bauen:** ein Thema, z. B. „Kochbuch“. Nur **eine** Haupt-Sitzung baut am Hauptprogramm (`index.html`, `VER`, Paket für wissenshof.de). Weitere Bau-Sitzungen dürfen parallel entwickeln: Sie legen alles in `quellen/werkstatt/THEMA/` ab, mit einer kurzen `LIESMICH.md` (was ist fertig, wie einbauen), und ändern das Hauptprogramm nicht. Die Haupt-Sitzung baut es später ein.
 - **Ideen:** Wünsche sammeln und besprechen, baut nichts.
 - **Drumherum:** Verein, Werbung, Geld, ändert nichts am Spiel.
 - Wie lange eine Sitzung läuft, bleibt flexibel. Jede Sitzung startet der Nutzer selbst in der App, keine Untersitzungen.
