@@ -41,55 +41,55 @@ Quellen: Wikipedia „Semmel-Stoppelpilz“ (Mitte Juli bis Anfang November, Hau
 Quellen: Wikipedia „Hydnum repandum“ (Hydnum rufescens kleiner, tiefer orange); DGfM, Positivliste Speisepilze (beide Arten essbar); mycopedia.ch „Hydnellum“ (zäh, korkig-holzig); Rote-Liste-Zentrum, Orangegelber Korkstacheling („stark gefährdet“); Wikipedia „Habichtspilz“ (Korkstachelinge mit gezontem Fleisch).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Semmelstoppelpilz lebt als **Partner der Bäume** (Pilz und Wurzel arbeiten zusammen). Darum gibt es ihn nur im Wald und **nicht aus der Zucht**.
+1. Er lebt als **Partner lebender Bäume** (Pilz und Wurzel tauschen Stoffe). Seine wichtigsten Partner sind **Buche und Fichte**. Darum lässt er sich **nicht im Keller züchten**.
    - Frage: Warum kann man Semmelstoppelpilze nicht im Keller züchten?
-   - ✔ Er braucht lebende Waldbäume als Partner. · ✘ Er braucht Salzwasser. · ✘ Er wächst nur bei Vollmond.
-2. Er gehört zu den Pilzen, die **besonders viel radioaktives Cäsium** speichern können, vor allem im **Bayerischen Wald und am Alpenrand**. Dort wurden über 4000 Becquerel pro Kilo gemessen. ⚠ Wie stark er belastet ist, hängt stark von der Gegend ab. In belasteten Gegenden nur selten essen.
-   - Frage: Wo kann der Semmelstoppelpilz besonders stark mit Cäsium belastet sein?
-   - ✔ im Bayerischen Wald und am Alpenrand · ✘ überall gleich wenig · ✘ nur in Gärten an der Nordsee
-3. Für alle Wildpilze rät das Bundesamt für Strahlenschutz: nicht mehr als etwa **250 g pro Woche**. Für Pilze, die man selbst sammelt, gilt kein Grenzwert. Wer sie isst, muss also **selbst** auf die Menge achten.
+   - ✔ Er braucht lebende Waldbäume als Partner. · ✘ Er braucht dafür salziges Wasser. · ✘ Er wächst nur bei Vollmond.
+2. Er speichert viel **radioaktives Cäsium**. In Messungen von 2024 und 2025 lagen die Werte meist bei **200 bis 1300 Becquerel pro Kilo**, der Steinpilz bei 30 bis 210. Im Handel wären höchstens 600 erlaubt. ⚠ Die Gegend macht viel aus.
+   - Frage: Wie steht der Semmelstoppelpilz beim Cäsium im Vergleich zum Steinpilz da?
+   - ✔ meist deutlich höher belastet · ✘ immer völlig unbelastet · ✘ viel niedriger belastet
+3. Für selbst gesammelte Pilze gilt **kein Grenzwert**. Das Bundesamt für Strahlenschutz rät: nicht mehr als etwa **250 g Wildpilze pro Woche**. Wer in belasteten Gegenden sammelt, wählt lieber öfter schwach belastete Arten.
    - Frage: Gilt für selbst gesammelte Pilze ein Grenzwert wie im Handel?
-   - ✔ Nein, man muss selbst auf die Menge achten. · ✘ Ja, der Förster prüft jeden Korb. · ✘ Ja, sie sind immer unbelastet.
+   - ✔ Nein, man muss selbst auf die Menge achten. · ✘ Ja, der Förster prüft jeden Korb. · ✘ Ja, deshalb sind sie nie belastet.
 
-Quellen: Bundesamt für Strahlenschutz (BfS), Pilzbericht 2026 und Pressemitteilung (Semmelstoppelpilze, Maronenröhrlinge, Gelbstielige Trompetenpfifferlinge erhöht; über 4000 Bq/kg im Bayerischen Wald 2019; Grenzwert 600 Bq/kg gilt nicht für privat Gesammeltes); Wikipedia „Hydnum repandum“ (Mykorrhiza).
+Quellen: Bundesamt für Strahlenschutz, Pilzbericht BfS-78-26 (2026: Messwerte 2024 und 2025 für Semmelstoppelpilz und Fichtensteinpilz); BfS-Empfehlung 250 g pro Woche, Grenzwert 600 Bq/kg nur für den Handel; Wikipedia „Semmel-Stoppelpilz“ (Baumpartner).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Junge Pilze** sind die besten. **Ältere** Semmelstoppelpilze können **bitter** schmecken. Darum nimmt man junge, feste Pilze mit und lässt alte stehen.
-   - Frage: Welche Semmelstoppelpilze nimmst du mit?
-   - ✔ junge, feste Pilze · ✘ alte, große, weiche Pilze · ✘ alle, die man findet
-2. Man putzt ihn trocken und brät ihn gut durch. Wie alle Wildpilze wird er **mindestens 15 Minuten** gegart.
+1. **Junge Pilze** schmecken mild. **Ältere** werden oft **bitter, zäh und schwerer verdaulich**. Alte Exemplare bleiben darum stehen.
+   - Frage: Welche Semmelstoppelpilze lässt du stehen?
+   - ✔ alte, die oft bitter und zäh sind · ✘ junge und feste · ✘ mittelgroße ohne Fraßstellen
+2. Man putzt ihn möglichst trocken und gart ihn **mindestens 15 Minuten** durch. Roh oder nur kurz angebraten gehört er nicht auf den Teller.
    - Frage: Wie lange gart man Semmelstoppelpilze mindestens?
-   - ✔ mindestens 15 Minuten · ✘ eine halbe Minute · ✘ gar nicht, roh schmecken sie am besten
-3. Zum Einfrieren schmort man ihn vorher in etwas Fett, **bis der Saft verdampft** ist. Dann abkühlen lassen und portionsweise einfrieren. So hält er bis zur nächsten Pilzzeit.
+   - ✔ mindestens 15 Minuten · ✘ nur eine halbe Minute · ✘ gar nicht, roh sind sie am besten
+3. Zum Einfrieren schmort man ihn vorher in etwas Fett, **bis der Saft verdampft** ist. Dann abkühlen lassen und in Portionen einfrieren.
    - Frage: Wie friert man Semmelstoppelpilze am besten ein?
    - ✔ vorher schmoren, bis der Saft verdampft ist · ✘ roh und nass in eine Tüte · ✘ in Salzwasser im Glas
 
-Quellen: Wikipedia „Hydnum repandum“ (ältere Exemplare bitter); Bundeszentrum für Ernährung „Wildpilze“ (gut durchgaren); Bund Naturschutz, Skriptum „Pilzwissen kompakt“ (Stoppelpilze vor dem Einfrieren schmoren, bis der Saft verdampft ist).
+Quellen: Wikipedia „Semmel-Stoppelpilz“ (ältere bitter, zäh, schwer verdaulich); BfR „Pilze: Verwechslungen können tödlich enden“ (2026: mindestens 15 Minuten garen); Bund Naturschutz, Skriptum „Pilzwissen kompakt“ (vor dem Einfrieren schmoren).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Faustregel sagt: **„Weiße und gelbe Stoppelpilze, die mild schmecken und nicht stinken, sind essbar.“** Sie hilft nur, wenn man sicher weiß, dass es ein **weicher Stoppelpilz** ist. Auf andere Pilze darf man sie nie übertragen.
+1. Eine alte Faustregel sagt: **„Weiße und gelbe Stoppelpilze, die mild schmecken und nicht stinken, sind essbar.“** Sie gilt nur, wenn man sicher weiß, dass es ein **weicher Stoppelpilz** ist. Auf andere Pilze darf man sie nie übertragen.
    - Frage: Darf man die Stoppelpilz-Faustregel auf andere Pilze übertragen?
-   - ✔ Nein, sie gilt nur für sicher erkannte Stoppelpilze. · ✘ Ja, sie gilt für alle gelben Pilze. · ✘ Ja, sie gilt für alle Pilze, die mild schmecken.
-2. Ein bekannter Rat lautet: **Pilze im luftigen Korb sammeln**, nie in der Plastiktüte. Das stimmt: In der Tüte schwitzen sie und verderben schnell. Der weiche Semmelstoppelpilz zerbricht dort außerdem leicht.
-   - Frage: Worin trägst du Semmelstoppelpilze nach Hause?
-   - ✔ in einem luftigen Korb · ✘ in einer geschlossenen Plastiktüte · ✘ in der Hosentasche
-3. Früher machte man im Herbst **Pilze kiloweise ein** und aß den ganzen Winter davon. In Gegenden mit viel Cäsium ist das beim Semmelstoppelpilz **keine gute Idee**, denn dann isst man übers Jahr sehr viel davon. Besser: frisch genießen und auf die Menge achten.
-   - Frage: Warum passt das kiloweise Einmachen von Semmelstoppelpilzen nicht zu belasteten Gegenden?
-   - ✔ weil man so übers Jahr viel Cäsium isst · ✘ weil eingemachte Pilze immer giftig werden · ✘ weil Einmachgläser im Wald verboten sind
+   - ✔ Nein, sie gilt nur für sicher erkannte Stoppelpilze. · ✘ Ja, sie gilt für alle gelben Pilze. · ✘ Ja, sie gilt für alle milden Pilze.
+2. Nach der alten Regel dürfte man auch weiße Stoppelpilze mitnehmen. Heute steht der **Weiße Stoppelpilz** als **gefährdet** auf der Roten Liste. Essbar heißt nicht, dass man ihn nehmen soll: Er bleibt stehen.
+   - Frage: Was tust du mit einem Weißen Stoppelpilz?
+   - ✔ stehen lassen, er ist gefährdet · ✘ mitnehmen, er ist der häufigste · ✘ zertreten, er ist giftig
+3. Früher machte man im Herbst **Pilze kiloweise ein** und aß den ganzen Winter davon. Beim Semmelstoppelpilz aus belasteten Gegenden ist das **keine gute Idee**: So isst man übers Jahr viel Cäsium.
+   - Frage: Warum passt kiloweises Einmachen nicht zu Semmelstoppeln aus belasteten Gegenden?
+   - ✔ weil man so übers Jahr viel Cäsium isst · ✘ weil eingemachte Pilze immer giftig sind · ✘ weil Einmachgläser das Cäsium erzeugen
 
-Quellen: Bund Naturschutz, Skriptum „Pilzwissen kompakt“ (Faustregel zu weißen und gelben Stoppelpilzen); BfR (über Berliner Kurier „Pilze sammeln, zubereiten“: luftiger Korb); BfS, Pilzbericht (Grenzwert nur im Handel, Rat zur Menge). Beigabe: Der Name kommt von der Farbe einer Semmel, also eines Brötchens.
+Quellen: Bund Naturschutz, Skriptum „Pilzwissen kompakt“ (Faustregel); DGfM, Positivliste Speisepilze (Stand 01.05.2026: Hydnum albidum, Rote Liste „gefährdet“); BfS, Pilzbericht 2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. ⚠ Nicht verwechseln: Der **Semmelporling** ist ein anderer Pilz und steht unter **besonderem Schutz**. Der Semmelstoppelpilz steht nach unserer Prüfung nicht auf dieser Schutzliste. Die Regeln für das Sammeln (nur kleine Mengen für den eigenen Bedarf) gelten aber für alle Pilze.
+1. Das Sporenpulver des Semmelstoppelpilzes ist **weiß**. Seine Stacheln laufen **ein Stück am Stiel herab** oder sind dort leicht ausgebuchtet. So kann man ihn genau beschreiben.
+   - Frage: Welche Farbe hat das Sporenpulver des Semmelstoppelpilzes?
+   - ✔ weiß · ✘ rostbraun · ✘ schwarzviolett
+2. Untersuchungen des Erbguts zeigen: Was lange „Semmelstoppelpilz“ hieß, sind **mehrere sehr ähnliche Arten**. Eine davon, der **Genabelte Stoppelpilz**, ist mehr orangerot und in der Hutmitte **trichterförmig vertieft**.
+   - Frage: Woran erkennt man den Genabelten Stoppelpilz?
+   - ✔ orangeroter Hut mit trichterförmiger Mitte · ✘ Lamellen statt Stacheln · ✘ ein Ring am Stiel
+3. Nicht verwechseln: Die **Semmelporlinge** (Röhrchen statt Stacheln) sind **besonders geschützt**, die Stoppelpilze nicht. In **Naturschutzgebieten und Nationalparks** ist Sammeln trotzdem meist verboten.
    - Frage: Welcher „Semmel“-Pilz ist besonders geschützt?
-   - ✔ der Semmelporling · ✘ keiner, Pilze sind nie geschützt · ✘ der Semmelstoppelpilz als einziger Pilz Deutschlands
-2. In **Naturschutzgebieten und Nationalparks** ist Pilzesammeln meist ganz verboten. Vor dem Sammeln achtet man auf die Schilder.
-   - Frage: Darfst du in einem Nationalpark Semmelstoppelpilze sammeln?
-   - ✔ meist nein, dort ist Sammeln verboten · ✘ ja, dort so viele man will · ✘ ja, aber nur mit dem Rechen
-3. Der Semmelstoppelpilz ist ein guter **erster Lernpilz für Kinder und Neulinge**: Stacheln sind leicht zu sehen. Dabei lernen sie gleich die wichtigste Gewohnheit: **immer unter den Hut schauen**.
-   - Frage: Welche Gewohnheit lernen Neulinge gut am Semmelstoppelpilz?
-   - ✔ immer unter den Hut schauen · ✘ nur auf die Hutfarbe achten · ✘ jeden Pilz probieren
+   - ✔ der Semmelporling · ✘ der Semmelstoppelpilz · ✘ keiner, Pilze sind nie geschützt
 
-Quellen: Bundesartenschutzverordnung, Anlage 1 (Semmel-Porlinge, Albatrellus, alle heimischen Arten; über Stadt Karlsruhe „Besonders geschützte Pilzarten“ und Infoblatt Stadt Hameln); Bundesnaturschutzgesetz § 39 (geringe Mengen für den eigenen Bedarf); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete). ⚠ Den Gesetzestext selbst konnte ich nicht öffnen. Eine Quelle (Bund Naturschutz) nennt den Semmelstoppelpilz als geschützt, verwechselt ihn dort aber wohl mit dem Semmelporling. Bitte vor dem Einbau in der Anlage 1 auf gesetze-im-internet.de gegenprüfen.
+Quellen: Wikipedia „Semmel-Stoppelpilz“ (weißes Sporenpulver, Stacheln, mehrere Arten nach DNA-Untersuchungen, Hydnum umbilicatum); Stadt Karlsruhe „Besonders geschützte Pilzarten“ (Albatrellus); DGfM, Positivliste Speisepilze (2026: bei Stoppelpilzen kein Schutzzeichen); NABU (Schutzgebiete).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

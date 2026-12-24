@@ -41,55 +41,55 @@ Quellen: waldwissen.net „Eine feine Gesellschaft“ (Fichte und Birke als Part
 Quellen: selbst.de „Giftiger Fliegenpilz“ (Kaiserling: gelbe Lamellen und Stiel); Bund Naturschutz Dingolfing-Landau, Liste nach DGfM (Kaiserling geschützt); DocCheck Flexikon „Pantherpilz“; heidelberg24 „Pilzexperte warnt“ (Perlpilz und Pantherpilz); Landkreis Zwickau „Wulstlinge“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wie der Steinpilz ist auch der Fliegenpilz ein **Baumpartner**: Er hilft Birken und Fichten, Wasser und Nährstoffe aufzunehmen, und bekommt dafür Zucker. Giftpilze sind darum wichtig für einen gesunden Wald.
+1. Wie der Steinpilz ist er ein **Baumpartner**: Er hilft **Birken** und Nadelbäumen, Wasser und Nährstoffe aufzunehmen, und bekommt dafür Zucker.
    - Frage: Warum ist der Fliegenpilz wichtig für den Wald?
-   - ✔ Er hilft Bäumen, Wasser und Nährstoffe aufzunehmen. · ✘ Er vertreibt alle Tiere. · ✘ Er ist nicht wichtig.
-2. Beim **Trocknen und Erhitzen** wird ein Teil der Ibotensäure zu Muscimol, das **noch stärker** wirkt. Kochen macht den Fliegenpilz also nicht harmlos.
-   - Frage: Macht Kochen den Fliegenpilz essbar?
-   - ✔ Nein, das Gift wird dabei sogar stärker. · ✘ Ja, kurz kochen reicht. · ✘ Ja, wenn man ihn trocknet.
-3. Seit einiger Zeit werden **„Fliegenpilz-Gummis“** mit Muscimol verkauft. Das BfR warnt: Sie können **Vergiftungen** auslösen, Kinder sind besonders gefährdet.
-   - Frage: Sind Süßigkeiten mit Fliegenpilzgift harmlos?
-   - ✔ Nein, sie können Vergiftungen auslösen. · ✘ Ja, weil sie aus dem Laden kommen. · ✘ Ja, für Kinder sogar gesund.
-   
-Quellen: NABU „Wie Pilze und Bäume voneinander profitieren“; BfR „Fliegenpilzgift: Gesundheitliche Risiken muscimolhaltiger Fruchtgummis“ (Umwandlung durch Trocknen und Hitze; Warnung vor Fruchtgummis); PTAheute „Muscimol-Gummies“ (2024).
+   - ✔ Er hilft Bäumen, Wasser und Nährstoffe aufzunehmen. · ✘ Er vertreibt alle schädlichen Tiere. · ✘ Er verwandelt gesunde Bäume in Erde.
+2. Besonders viel Gift sitzt in der **gelben Schicht direkt unter der roten Huthaut**, weniger im Stiel. Aber **alle Teile** sind giftig.
+   - Frage: Wo sitzt besonders viel Gift?
+   - ✔ direkt unter der roten Huthaut · ✘ nur in den weißen Flocken · ✘ nur in der Stielknolle
+3. Beim **Trocknen und Erhitzen** wird ein Teil eines Giftstoffs (Ibotensäure) zu **Muscimol**, das noch stärker wirkt. Vorsicht auch vor **„Fliegenpilz-Gummis“**: Das Bundesinstitut für Risikobewertung warnt, besonders Kinder sind gefährdet.
+   - Frage: Macht Trocknen oder Kochen den Fliegenpilz harmlos?
+   - ✔ Nein, ein Teil des Gifts wird dabei sogar stärker. · ✘ Ja, Trocknen zerstört alles Gift. · ✘ Ja, nach zehn Minuten Kochen.
+
+Quellen: Zeitschrift für Mykologie 87 (2021), „Der Fliegenpilz“ (Baumpartner, Verteilung der Gifte nach Gore und Jordan); BfR „Fliegenpilzgift“ (2024: Umwandlung durch Trocknen und Hitze, Warnung vor Fruchtgummis).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Vergiftungsverdacht:** sofort den **Giftnotruf** oder die **112** anrufen. Pilzreste mitnehmen, damit Fachleute bestimmen können, welcher Pilz es war.
-   - Frage: Was tust du, wenn jemand ein Stück Fliegenpilz gegessen hat?
-   - ✔ sofort Giftnotruf oder 112 anrufen · ✘ abwarten, bis es vorbei ist · ✘ Milch trinken lassen
-2. Hat ein **Hund** einen Pilz gefressen, sofort zum **Tierarzt**, nicht auf Anzeichen warten. Je kleiner der Hund, desto weniger Pilz reicht für eine schwere Vergiftung.
+1. Die Wirkung beginnt nach etwa **15 Minuten bis 2 Stunden** mit Übelkeit und Verwirrtheit. Danach kann ein **sehr tiefer Schlaf** bis zu 24 Stunden folgen. Das ist **kein „Ausschlafen“**, sondern ein Notfall.
+   - Frage: Jemand schläft nach Fliegenpilz sehr tief. Was heißt das?
+   - ✔ ein Notfall, sofort Hilfe holen · ✘ alles ist gut, man lässt ihn schlafen · ✘ das Gift ist damit verschwunden
+2. Sofort **Giftnotruf oder 112** anrufen und Pilzreste aufheben. **Kein Erbrechen auslösen, keine Milch.** Ein einfaches Gegenmittel gibt es nicht, Ärzte behandeln die Beschwerden.
+   - Frage: Was tust du, wenn jemand Fliegenpilz gegessen hat?
+   - ✔ Giftnotruf oder 112 anrufen, nichts selbst eingeben · ✘ Milch geben und abwarten · ✘ mit dem Finger Erbrechen auslösen
+3. Hat ein **Hund** einen Pilz gefressen, sofort zum **Tierarzt**, nicht auf Anzeichen warten. Je kleiner der Hund, desto weniger Pilz reicht.
    - Frage: Was tust du, wenn dein Hund einen Fliegenpilz gefressen hat?
-   - ✔ sofort zum Tierarzt · ✘ abwarten, ob er krank wird · ✘ ihm noch mehr Pilze geben
-3. Todesfälle durch den Fliegenpilz sind **sehr selten**, aber die Vergiftung kann schwer sein, mit Herz- und Kreislaufproblemen. Darum wird jede Vergiftung **ernst genommen**.
-   - Frage: Ist eine Fliegenpilzvergiftung harmlos, weil Todesfälle selten sind?
-   - ✔ Nein, sie kann schwer sein und muss behandelt werden. · ✘ Ja, man schläft sie einfach aus. · ✘ Ja, sie ist immer harmlos.
-   
-Quellen: BfR „Fliegenpilzgift“ (Todesfälle äußerst selten, Herz-Kreislauf-Störungen); Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; easy-dogs „Pilzvergiftung beim Hund“; ADAC „Vergiftung beim Hund“.
+   - ✔ sofort zum Tierarzt · ✘ abwarten, ob er krank wird · ✘ ihm viel Futter hinterhergeben
+
+Quellen: DocCheck Flexikon „Fliegenpilzvergiftung“ (Beginn, tiefer Schlaf, kein Gegenmittel); BfR „Pilze: Verwechslungen können tödlich enden“ (2026); easy-dogs „Pilzvergiftung beim Hund“; ADAC „Vergiftung beim Hund“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher legte man Stücke vom Fliegenpilz **in Milch**, um **Fliegen** zu töten. Daher kommen sein Name und alte Namen wie „Fliegenteufel“ und „Mückenschwamm“.
-   - Frage: Woher hat der Fliegenpilz seinen Namen?
-   - ✔ Mit ihm in Milch tötete man früher Fliegen. · ✘ Er kann fliegen. · ✘ Fliegen bauen in ihm Nester.
-2. Der Fliegenpilz ist ein **Glückssymbol**, besonders zu **Silvester**, zusammen mit Schornsteinfeger, Glücksschwein und Kleeblatt. Glück bringt er aber nur als Bild, nicht im Essen.
-   - Frage: Wann verschenkt man den Fliegenpilz als Glücksbringer?
-   - ✔ zu Silvester · ✘ zu Ostern als Speise · ✘ nie
-3. Der Fliegenpilz war **„Pilz des Jahres 2022“**. Auch ein Giftpilz kann also eine Auszeichnung bekommen, denn er gehört genauso zum Wald.
-   - Frage: Welcher Pilz war Pilz des Jahres 2022?
-   - ✔ der Fliegenpilz · ✘ der Champignon · ✘ der Schimmelpilz
-   
-Quellen: Der Standard „Das Glück ist ein Gifterl“ (2022: Milch, Fliegenteufel, Mückenschwamm, Silvester); t-online „Das ist der Pilz des Jahres 2022“; Rheinpfalz „Pilz des Jahres 2022: Roter Hut und weißer Rock“.
+1. Früher legte man Fliegenpilz **in Milch**, um **Fliegen** zu fangen. Daher der Name. Viele Fliegen sind aber nur **betäubt** und erholen sich wieder.
+   - Frage: Was passiert mit vielen Fliegen nach der alten Fliegenpilz-Milch?
+   - ✔ Sie sind nur betäubt und erholen sich. · ✘ Sie wachsen danach schneller. · ✘ Sie werden selbst zu Pilzen.
+2. **„Zieht man die Huthaut ab, ist er essbar“** ist ein **gefährlicher Irrtum**. Gerade direkt darunter sitzt viel Gift, und auch das Fleisch ist giftig.
+   - Frage: Wird der Fliegenpilz essbar, wenn man die Huthaut abzieht?
+   - ✔ Nein, gerade darunter sitzt viel Gift. · ✘ Ja, das Gift sitzt nur in der Haut. · ✘ Ja, wenn man auch die Flocken entfernt.
+3. Nach ihm ist das Gift **Muscarin** benannt. Er enthält davon aber nur **Spuren**. Seine Wirkung kommt von anderen Stoffen. Darum passt ein Mittel gegen Muscarin **nicht einfach** bei ihm: Ärzte müssen den Pilz wissen.
+   - Frage: Warum muss der Arzt wissen, welcher Pilz es war?
+   - ✔ Nach dem Pilz richtet sich die Behandlung. · ✘ Weil jeder rote Pilz Muscarin heißt. · ✘ Weil ohne Namen kein Krankenwagen kommt.
+
+Quellen: Zeitschrift für Mykologie 87 (2021), „Der Fliegenpilz“ (Fliegengift, Fliegen erholen sich, Verteilung der Gifte); DocCheck Flexikon „Fliegenpilzvergiftung“ (Muscarin nur in Spuren, Atropin nur mit Vorsicht); Der Standard „Das Glück ist ein Gifterl“ (Milch).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Giftpilze **nicht zertreten oder umstoßen**. Sie sind Baumpartner und Teil des Waldes. Man freut sich an ihnen und lässt sie stehen.
-   - Frage: Was tust du mit einem Fliegenpilz im Wald?
-   - ✔ anschauen und stehen lassen · ✘ zertreten, damit niemand ihn isst · ✘ für die Küche mitnehmen
-2. Der Fliegenpilz ist das **beste Lernbeispiel** für Kinder: Man kennt ihn, und an ihm sieht man die gefährlichen Merkmale **weiße Lamellen, Ring und Knolle**, die auch der tödliche Knollenblätterpilz hat.
-   - Frage: Welche Merkmale des Fliegenpilzes warnen auch vor dem Knollenblätterpilz?
-   - ✔ weiße Lamellen, Ring und Knolle · ✘ roter Hut und weiße Punkte · ✘ der Geruch
-3. Einen **Fliegenpilz im Garten** kann man stehen lassen, wenn keine kleinen Kinder oder Hunde dort spielen. Sonst entfernt man ihn und wäscht sich danach die Hände.
-   - Frage: Was tust du mit einem Fliegenpilz im Garten, wo kleine Kinder spielen?
-   - ✔ ihn entfernen · ✘ als Spielzeug liegen lassen · ✘ den Kindern zum Probieren geben
+1. Der seltene **Königsfliegenpilz** hat einen **gelbbraunen** Hut mit **gelblichen** Flocken. Er ist **genauso giftig** und wurde schon mit dem Parasol verwechselt.
+   - Frage: Was gilt für den braunen Königsfliegenpilz?
+   - ✔ Er enthält dieselben Gifte wie der rote. · ✘ Er ist die essbare Form. · ✘ Er ist nur roh giftig.
+2. Beim essbaren **Perlpilz** **rötet** das Fleisch bei Verletzung, und unter der Huthaut ist es weiß. Beim Königsfliegenpilz ist es dort **gelblich**. Braune Pilze mit Flocken bleiben ohne Erfahrung trotzdem stehen.
+   - Frage: Welches Merkmal passt zum Perlpilz?
+   - ✔ Das Fleisch rötet bei Verletzung. · ✘ Das Fleisch ist unter der Haut gelb. · ✘ Er hat nie Flocken auf dem Hut.
+3. Im Wald lässt man ihn **stehen und heil**, er ist Partner der Bäume. Spielen im Garten **kleine Kinder oder Hunde**, entfernt man ihn dort und wäscht sich die Hände.
+   - Frage: Wann entfernt man einen Fliegenpilz?
+   - ✔ wenn er dort wächst, wo Kinder oder Hunde spielen · ✘ immer, auch mitten im Wald · ✘ nie, auch nicht neben dem Sandkasten
 
-Quellen: Zeitschrift für Mykologie 87 (2021), „Der Fliegenpilz“ (Ökologie); NABU „Pilze: Eine faszinierende, verborgene Welt“; Landkreis Zwickau „Wulstlinge“; easy-dogs „Pilzvergiftung beim Hund“ (unbekannte Pilze aus dem Garten entfernen).
+Quellen: Wikipedia „Amanita regalis“ (Aussehen, gleiche Gifte, Verwechslung mit dem Parasol, Unterschied zum Perlpilz); Zeitschrift für Mykologie 87 (2021); easy-dogs „Pilzvergiftung beim Hund“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

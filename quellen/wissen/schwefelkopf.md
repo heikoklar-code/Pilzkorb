@@ -41,55 +41,55 @@ Quellen: BfR „Risiko Pilze“ (fast ganzjährig, Büschel auf morschem Holz in
 Quellen: BfR „Risiko Pilze“ (Hallimasch mit Ring und Schuppen; Rauchblättriger Schwefelkopf essbar, Lamellen violett- bis rauchgrau, mild, Verwechslung mit Grünblättrigem Schwefelkopf); Wikipedia „Grünblättriger Schwefelkopf“ (Sporen dunkel violettbraun, Rauchblättriger fast nur an Nadelholz); Wikipedia „Honiggelber Hallimasch“ (Sporenpulver weißlich).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine Gifte heißen **Fasciculole**. Sie wirken auf **Magen und Darm** und bleiben auch **nach dem Kochen** giftig. Auch der bittere Geschmack verschwindet beim Kochen nicht.
+1. Seine Gifte, die **Fasciculole**, werden durch Kochen **nicht zerstört**. Auch der bittere Geschmack bleibt. Abkochen und Wasser wegschütten ist keine Rettung.
    - Frage: Wird der Grünblättrige Schwefelkopf durch Kochen essbar?
-   - ✔ Nein, das Gift und der bittere Geschmack bleiben. · ✘ Ja, nach zehn Minuten Kochen. · ✘ Ja, wenn man ihn vorher trocknet.
-2. Ein einziger bitterer Schwefelkopf zwischen den Speisepilzen kann die **ganze Mahlzeit** giftig und ungenießbar machen. Ein Büschel wird darum **nie ungeprüft** in den Korb gestrichen.
-   - Frage: Warum streicht man ein ganzes Büschel nicht ungeprüft in den Korb?
-   - ✔ weil ein einziger Giftpilz die ganze Mahlzeit verdirbt · ✘ weil der Korb sonst zu schwer wird · ✘ weil die Pilze im Korb weiterwachsen
-3. Der Schwefelkopf ist ein wichtiger **Holzzersetzer**. Er baut tote Stümpfe zu **Humus** ab. Fachleute vermuten, dass er dabei sogar die Ausbreitung des schädlichen Hallimaschs bremsen kann.
-   - Frage: Welche Aufgabe hat der Schwefelkopf im Wald?
-   - ✔ Er baut totes Holz zu Humus ab. · ✘ Er tötet gesunde Bäume. · ✘ Er hat gar keine Aufgabe.
+   - ✔ Nein, Gift und Bitterkeit bleiben · ✘ Ja, wenn man das Wasser wegschüttet · ✘ Ja, nach langem Schmoren
+2. Die Beschwerden kommen meist schon nach **etwa 2 bis 6 Stunden**: Übelkeit, Erbrechen, Durchfall. Auch der **Blutdruck kann absinken**. Darum gehört die Vergiftung in ärztliche Hände.
+   - Frage: Womit muss man neben Erbrechen und Durchfall rechnen?
+   - ✔ mit sinkendem Blutdruck · ✘ mit Fieber über Wochen · ✘ mit Haarausfall
+3. Er lebt von **totem Holz** und baut Stümpfe ab, öfter **Laubholz**, aber auch Nadelholz. Wo ein Büschel steht, steckt Holz im Spiel, auch wenn man es unter der Erde **nicht sieht**.
+   - Frage: Warum kann er scheinbar mitten aus dem Waldboden wachsen?
+   - ✔ weil unter der Erde totes Holz liegt · ✘ weil er von Sand und Steinen lebt · ✘ weil Vögel seine Stiele vergraben
 
-Quellen: BfR „Risiko Pilze“ (Fasciculole, Magen-Darm-Gifte, mit bitterem Geschmack auch nach dem Kochen giftig); Wikipedia „Grünblättriger Schwefelkopf“ (wächst an totem Holz, verringert womöglich die Ausbreitung des Hallimaschs); quellen/wissen/steinpilz.md (ein Pilz verdirbt das Gericht, Grundsatz).
+Quellen: BfR „Risiko Pilze“ (Fasciculole, auch nach dem Kochen giftig); Tox Info Suisse, Merkblatt „Gastrointestinales Syndrom“ (Latenz etwa 2 bis 6 Stunden, Übelkeit, Erbrechen, Durchfall, Blutdruckabfall); Wikipedia „Grünblättriger Schwefelkopf“ und „Hypholoma fasciculare“ (Abbau von totem Holz, Laub- und Nadelholz).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Wer Holzpilze sammelt, macht bei Zweifeln die **Sporenpulver-Probe**: Hut über Nacht auf **weißes und dunkles Papier** legen. Dunkles Pulver beim „Hallimasch“ heißt: wegwerfen.
-   - Frage: Wie prüfst du einen Büschelpilz zu Hause zusätzlich?
-   - ✔ mit der Sporenpulver-Probe auf weißem und dunklem Papier · ✘ mit einem Silberlöffel im Kochtopf · ✘ indem ich ein Stück roh esse
-2. Bekommt jemand nach einem Pilzessen **Erbrechen oder Durchfall**, ruft man den **Giftnotruf** an. Man kann nicht selbst wissen, ob es „nur“ ein Schwefelkopf war oder ein viel gefährlicherer Pilz.
-   - Frage: Nach einem Pilzessen hat jemand Brechdurchfall. Was tust du?
-   - ✔ den Giftnotruf anrufen, man weiß nicht, welcher Pilz es war · ✘ abwarten, das ist sicher nur ein Schwefelkopf · ✘ Salzwasser trinken lassen
-3. **Pilzreste, Putzabfälle und Erbrochenes** hebt man auf. **Alle, die mitgegessen haben**, sagen es dem Arzt. So können Fachleute den Pilz bestimmen.
-   - Frage: Was hebst du nach einer verdächtigen Pilzmahlzeit auf?
-   - ✔ Pilzreste, Putzabfälle und Erbrochenes · ✘ nichts, alles sofort wegwerfen · ✘ nur das Rezept
+1. Übelkeit kurz nach dem Essen **entwarnt nicht**. In einer gemischten Pilzmahlzeit kann zugleich ein **viel gefährlicherer Pilz** gesteckt haben, der erst viel später wirkt.
+   - Frage: Warum ist frühes Erbrechen nach einer Pilzmahlzeit keine Entwarnung?
+   - ✔ Es kann zusätzlich ein gefährlicherer Pilz dabei gewesen sein. · ✘ Frühes Erbrechen zeigt, dass alles Gift schon draußen ist. · ✘ Nur späte Beschwerden kommen überhaupt von Pilzen.
+2. Bei Beschwerden sofort den **Giftnotruf** anrufen. **Nicht selbst Erbrechen auslösen** (Erbrochenes kann in die Lunge geraten) und **keine Milch** geben (sie kann die Giftaufnahme verstärken).
+   - Frage: Was lässt man bei einer Pilzvergiftung sein?
+   - ✔ Erbrechen auslösen und Milch geben · ✘ den Giftnotruf anrufen · ✘ Pilzreste aufheben
+3. **Pilzreste, Putzabfälle und Erbrochenes** hebt man auf. **Alle, die mitgegessen haben**, gehen zum Arzt, auch wenn sie noch nichts spüren.
+   - Frage: Was gilt für Mitesser, denen noch nichts fehlt?
+   - ✔ Sie gehören trotzdem zum Arzt. · ✘ Sie warten eine Woche ab. · ✘ Sie essen zur Probe noch einmal davon.
 
-Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026, Pilzreste aufheben, Giftinformationszentrum); BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf auf Holz mit Verwechslungsarten); Wikipedia „Grünblättriger Schwefelkopf“ (Sporen dunkel violettbraun); Giftinformationszentren der Länder.
+Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026: kein Erbrechen auslösen, keine Milch, Reste aufheben, Mitesser zum Arzt); Tox Info Suisse, Merkblatt „Gastrointestinales Syndrom“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Glaube sagt: **„Was bitter ist, ist giftig, was mild schmeckt, ist gut.“** Der erste Teil passt beim Schwefelkopf. Der zweite ist ein **gefährlicher Irrtum**: Der tödliche Knollenblätterpilz schmeckt mild.
    - Frage: Ist ein Pilz sicher, nur weil er mild schmeckt?
-   - ✔ Nein, auch der tödliche Knollenblätterpilz schmeckt mild. · ✘ Ja, giftige Pilze sind immer bitter. · ✘ Ja, wenn er auch gut riecht.
-2. Früher galt der Grünblättrige Schwefelkopf als **tödlich**, weil Versuche an Mäusen so aussahen. Heute weiß man: Er macht beim Menschen eine **heftige Magen-Darm-Vergiftung**. Ernst nehmen muss man sie trotzdem, besonders bei Kindern und alten Menschen.
+   - ✔ Nein, auch der tödliche Knollenblätterpilz schmeckt mild. · ✘ Ja, giftige Pilze sind immer bitter. · ✘ Ja, wenn er auch noch gut riecht.
+2. Früher galt er als **tödlich**, weil Versuche an Mäusen so aussahen. Beim Menschen wurde das **nicht bestätigt**: Er macht eine heftige Magen-Darm-Vergiftung. Ernst nehmen muss man sie trotzdem, besonders bei Kindern und alten Menschen.
    - Frage: Wie ernst ist eine Schwefelkopf-Vergiftung?
-   - ✔ Sie ist heftig und gehört zum Arzt, auch wenn sie meist ohne Dauerschäden heilt. · ✘ Sie ist völlig harmlos. · ✘ Sie ist immer tödlich, da hilft kein Arzt.
-3. Sein alter Name **„Bitterer Schwefelkopf“** beschreibt gut, was ihn verrät. Der häufige Irrtum **„Gelbe Büschel am Stumpf sind Hallimasch“** ist gefährlich: Gelbe Büschel sind oft gerade Schwefelköpfe.
+   - ✔ Sie ist heftig und gehört zum Arzt. · ✘ Sie ist völlig harmlos und braucht nichts. · ✘ Sie ist immer tödlich, da hilft kein Arzt.
+3. Der Irrtum **„Gelbe Büschel am Stumpf sind Hallimasch“** ist gefährlich. Gelbe Büschel sind oft gerade Schwefelköpfe. Sein alter Name **„Bitterer Schwefelkopf“** erinnert daran.
    - Frage: Sind gelbe Pilzbüschel am Stumpf immer Hallimasch?
-   - ✔ Nein, oft sind es giftige Schwefelköpfe. · ✘ Ja, gelbe Büschel sind immer Hallimasch. · ✘ Ja, im Herbst schon.
+   - ✔ Nein, oft sind es giftige Schwefelköpfe. · ✘ Ja, gelbe Büschel sind immer Hallimasch. · ✘ Ja, zumindest im Herbst.
 
-Quellen: BfR „Risiko Pilze“ (Name „Bitterer Schwefelkopf“, schwefelgelb, Büschel auf morschem Holz); Wikipedia „Grünblättriger Schwefelkopf“ (frühere Annahme tödlich aus Mäuseversuchen, beim Menschen nicht nachgewiesen, keine Dauerschäden); quellen/wissen/knollenblaetterpilz.md (mild im Geschmack, dort geprüft).
+Quellen: BfR „Risiko Pilze“ (Name „Bitterer Schwefelkopf“, Büschel auf morschem Holz); Wikipedia „Grünblättriger Schwefelkopf“ (frühere Annahme tödlich aus Mäuseversuchen, beim Menschen nicht nachgewiesen); quellen/wissen/knollenblaetterpilz.md (mild im Geschmack).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Giftpilze am Stumpf lässt man **stehen** und zertritt sie nicht. Der Schwefelkopf hilft, totes Holz in **neue Erde** zu verwandeln.
-   - Frage: Was machst du mit Schwefelköpfen am Baumstumpf?
-   - ✔ stehen lassen, sie verwandeln Holz in Erde · ✘ zertreten, damit sie niemand isst · ✘ abreißen und in den Bach werfen
-2. Wer Hallimasch sammeln möchte, lernt **zuerst den Schwefelkopf** sicher kennen. Das Wissen gibt man immer **zusammen** weiter: Speisepilz und Doppelgänger.
-   - Frage: Was sollte man vor dem ersten Hallimasch-Sammeln sicher kennen?
-   - ✔ den giftigen Schwefelkopf · ✘ nur das Rezept für Hallimasch · ✘ den Weg zum Supermarkt
-3. Unsichere Funde zeigt man einem **Pilzsachverständigen** oder einer **Pilzberatung**. Sie sehen die feinen Unterschiede an Lamellen, Stiel und Sporenpulver.
-   - Frage: Wer hilft dir bei einem unsicheren Büschelpilz?
-   - ✔ ein Pilzsachverständiger oder eine Pilzberatung · ✘ eine Handy-App mit Foto · ✘ niemand, man probiert einfach
+1. Kenner unterscheiden drei Schwefelköpfe: Der **Grünblättrige** hat gelbgrüne Lamellen. Der **Ziegelrote** hat einen kräftig ziegelroten Hut. Der essbare **Rauchblättrige** hat graue Lamellen, weißes Fleisch und wächst fast nur an Nadelholz.
+   - Frage: Welcher Schwefelkopf wächst fast nur an Nadelholz?
+   - ✔ der Rauchblättrige · ✘ der Grünblättrige · ✘ der Ziegelrote
+2. Bei der Bestimmung schaut man auf die **Stielspitze und die Lamellen**: Grünliche oder neongelbe Töne sprechen gegen den essbaren Rauchblättrigen.
+   - Frage: Was spricht gegen den essbaren Rauchblättrigen Schwefelkopf?
+   - ✔ grünliche oder neongelbe Töne an Stielspitze und Lamellen · ✘ rauchgraue Lamellen und weißes Fleisch · ✘ ein milder Geschmack
+3. Er ist auch ein **Gegenspieler des Hallimaschs**: In Versuchen wurden frische Stümpfe mit ihm beimpft. Wo er sich festgesetzt hatte, konnte der baumschädigende Hallimasch schlechter wachsen. Forstleute erproben das.
+   - Frage: Warum interessieren sich Forstleute für den Schwefelkopf?
+   - ✔ Er kann den schädlichen Hallimasch zurückdrängen. · ✘ Er liefert besonders hartes Bauholz. · ✘ Er vertreibt Borkenkäfer mit seinem Duft.
 
-Quellen: Wikipedia „Grünblättriger Schwefelkopf“ (Holzbewohner, Rolle im Wald); DGfM (Liste der Pilzsachverständigen); heidelberg24 „Pilzexperte warnt“ (Apps unsicher, dort geprüft in fliegenpilz.md); BfR „Risiko Pilze“.
+Quellen: Wikipedia „Grünblättriger Schwefelkopf“ (Ziegelroter und Rauchblättriger, Farben, Nadelholz); Frontiers in Forests and Global Change (2020), Übersicht zu Stumpfversuchen von Chapman und Xiao; Wikipedia „Hypholoma fasciculare“ (Erprobung gegen Hallimasch).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

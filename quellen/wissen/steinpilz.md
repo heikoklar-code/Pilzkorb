@@ -41,55 +41,55 @@ Quellen: DGfM; NABU; gartenjournal.net „Pilze ernten“.
 Quellen: DGfM; DocCheck Flexikon „Sekundäre Pilzvergiftung“; Wikipedia „Gallenröhrling“, „Satans-Röhrling“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Pilz und Baum sind Partner: Der Pilz bringt dem Baum Wasser und Mineralstoffe. Der Baum gibt dem Pilz **Zucker**. Darum gibt es Steinpilze nur im Wald und nicht aus der Zucht.
+1. Pilz und Baum sind Partner: Der Pilz bringt dem Baum **Wasser und Mineralstoffe**, der Baum gibt ihm **Zucker**. Darum gibt es Steinpilze nur bei lebenden Bäumen und nicht aus der Zucht.
    - Frage: Was bekommt der Steinpilz von seinem Baum?
    - ✔ Zucker · ✘ Licht · ✘ Holz
-2. Was wir pflücken, ist nur der **Fruchtkörper**. Der eigentliche Pilz ist ein Geflecht im Boden. Man schneidet den Pilz darum dicht am Boden ab oder dreht ihn vorsichtig heraus und deckt das Loch wieder mit Laub oder Moos zu, damit das Geflecht nicht austrocknet.
-   - Frage: Warum deckt man das Loch nach dem Ernten wieder zu?
-   - ✔ damit das Pilzgeflecht im Boden nicht austrocknet · ✘ damit niemand den Platz findet · ✘ damit keine Tiere hineinfallen
-3. Pilze sammeln Stoffe aus dem Boden. Manche Wildpilze enthalten noch **radioaktives Cäsium** aus dem Unfall von Tschernobyl (1986), vor allem in Süddeutschland. Das Bundesamt für Strahlenschutz rät deshalb: nicht mehr als etwa **250 g Wildpilze pro Woche**. Steinpilze sind meist nur gering belastet.
-   - Frage: Wie viele selbst gesammelte Wildpilze gelten pro Woche als unbedenklich?
-   - ✔ etwa 250 Gramm · ✘ etwa 5 Kilogramm · ✘ beliebig viele
+2. Was wir pflücken, ist nur der **Fruchtkörper**. Der eigentliche Pilz ist ein Geflecht im Boden. Man dreht den Pilz vorsichtig heraus oder schneidet ihn dicht ab und **deckt die Stelle wieder zu**, damit das Geflecht nicht austrocknet.
+   - Frage: Warum deckt man die Erntestelle wieder zu?
+   - ✔ damit das Geflecht im Boden nicht austrocknet · ✘ damit niemand den Platz findet · ✘ damit keine Tiere hineinfallen
+3. Jeder Pilz holt **radioaktives Cäsium** aus der Bodenschicht, in der sein Geflecht wächst. Steinpilze lagen 2024 und 2025 **meist niedrig** (etwa 30 bis 210 Becquerel pro Kilo). Trotzdem gilt: höchstens etwa **250 g Wildpilze pro Woche**.
+   - Frage: Wie stark war der Steinpilz zuletzt meist mit Cäsium belastet?
+   - ✔ eher niedrig · ✘ am stärksten von allen · ✘ überhaupt nie
 
-Quellen: Wikipedia „Mykorrhiza“; NABU „Tipps fürs Sammeln“; Bundesamt für Strahlenschutz (BfS), Pilzbericht und Ärzte Zeitung „Pilze weiterhin radioaktiv belastet“.
+Quellen: Wikipedia „Mykorrhiza“; NABU „Tipps fürs Sammeln“; Bundesamt für Strahlenschutz, Pilzbericht BfS-78-26 (2026: Messwerte, Bodenschicht des Myzels, 250 g pro Woche).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Getrocknet hält er monatelang, und sein **Aroma wird noch kräftiger**. Man schneidet ihn in dünne Scheiben und trocknet sie bei höchstens etwa 50 °C. Geputzt und in Scheiben kann man ihn auch roh einfrieren.
-   - Frage: Wie macht man Steinpilze lange haltbar?
-   - ✔ in dünnen Scheiben trocknen oder einfrieren · ✘ roh für Monate in den Kühlschrank legen · ✘ in Wasser einlegen
-2. Pilze gehören in einen **luftigen Korb** und werden am selben Tag verarbeitet. In Plastiktüten schwitzen sie und verderben schnell, denn Pilzeiweiß verdirbt ähnlich wie Fleisch.
-   - Frage: Warum sammelt man Pilze im Korb und nicht in der Plastiktüte?
-   - ✔ In der Tüte schwitzen sie und verderben. · ✘ Der Korb ist leichter. · ✘ Plastiktüten sind im Wald verboten.
-3. Wildpilze sollte man **gut durchgaren, mindestens 15 Minuten**. So werden sie bekömmlich, und auch mögliche Fuchsbandwurm-Eier sterben ab.
-   - Frage: Wie lange sollte man Wildpilze garen?
-   - ✔ mindestens 15 Minuten · ✘ eine Minute · ✘ gar nicht, roh sind sie am besten
+1. Ein **weißer, später goldgelber Überzug** ist der **Goldschimmel**, ein Pilz, der Röhrlinge befällt. Das Fleisch wird weich und schmierig. Befallene Pilze **nicht essen**.
+   - Frage: Ein Röhrling hat einen weißen bis goldgelben Überzug. Was tust du?
+   - ✔ nicht essen, das ist Goldschimmel · ✘ den Überzug abschaben und braten · ✘ trocknen, dann ist er wieder gut
+2. Getrocknet hält er monatelang und bleibt **sehr aromatisch**. Man schneidet ihn in dünne Scheiben und trocknet sie bei höchstens etwa **50 °C**. In Scheiben kann man ihn auch roh einfrieren.
+   - Frage: Wie trocknet man Steinpilze gut?
+   - ✔ in dünnen Scheiben bei höchstens etwa 50 °C · ✘ als ganzen Pilz bei 200 °C im Ofen · ✘ feucht in einer geschlossenen Dose
+3. Am Ende zählt das Garen: **mindestens 15 Minuten**. Selten verträgt jemand Steinpilze gar nicht, es gibt eine **Allergie** dagegen. Wer nach dem Essen Ausschlag oder Atemnot bekommt, braucht sofort Hilfe.
+   - Frage: Was kann auch ein gut gegarter Steinpilz selten auslösen?
+   - ✔ eine Allergie · ✘ eine Sehschwäche für Farben · ✘ einen Sonnenbrand
 
-Quellen: DGfM; BfR (über Berliner Kurier „Pilze sammeln, zubereiten“); Bundeszentrum für Ernährung „Wildpilze“.
+Quellen: Wikipedia „Gemeiner Steinpilz“ (Goldschimmel, Trocknen, seltene Allergie); Mykologisches Mitteilungsblatt, Beitrag zum Goldschimmel (weißer, dann goldgelber Belag, Fruchtkörper wird weich); DGfM; BfR (mindestens 15 Minuten garen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte „Giftproben“ **stimmen nicht**: Ein Silberlöffel wird bei Gift nicht schwarz, und eine mitgekochte Zwiebel färbt sich nicht. Auch der Geschmack hilft nicht, denn tödliche Pilze schmecken weder bitter noch scharf.
+1. Alte „Giftproben“ **stimmen nicht**: Ein Silberlöffel wird bei Gift nicht schwarz, und eine mitgekochte Zwiebel verfärbt sich nicht. Auch der Geschmack hilft nicht.
    - Frage: Was gilt für die alte Probe mit dem Silberlöffel?
-   - ✔ Sie stimmt nicht. Sicher ist nur, die Pilzart genau zu kennen. · ✘ Wird der Löffel schwarz, ist der Pilz giftig. · ✘ Sie stimmt nur bei Röhrlingen.
-2. „Was Schnecken und Tiere fressen, ist für uns essbar“ ist ein **gefährlicher Irrtum**. Schnecken fressen auch am tödlichen Grünen Knollenblätterpilz.
+   - ✔ Sie stimmt nicht, man muss die Art kennen. · ✘ Wird der Löffel schwarz, ist der Pilz giftig. · ✘ Sie stimmt nur bei Röhrlingen.
+2. „Was Schnecken fressen, ist für uns essbar“ ist ein **gefährlicher Irrtum**. Schnecken fressen auch am tödlichen Grünen Knollenblätterpilz.
    - Frage: Ein Pilz ist von Schnecken angefressen. Was bedeutet das?
-   - ✔ Gar nichts. Schnecken fressen auch tödliche Giftpilze. · ✘ Er ist sicher essbar. · ✘ Er ist sicher giftig.
-3. Früher hieß es: **Pilzgerichte nie aufwärmen.** Der Grund war, dass es keinen Kühlschrank gab. Heute darf man Reste aufwärmen, wenn sie schnell abgekühlt, höchstens einen Tag im Kühlschrank aufbewahrt und dann auf mindestens 70 °C durcherhitzt werden.
+   - ✔ Gar nichts, Schnecken fressen auch Giftpilze. · ✘ Er ist sicher essbar. · ✘ Er ist sicher giftig.
+3. Früher hieß es: **Pilzgerichte nie aufwärmen.** Damals fehlte der Kühlschrank. Heute geht es, wenn Reste schnell abgekühlt, höchstens einen Tag gekühlt und dann auf mindestens **70 °C** erhitzt werden.
    - Frage: Darf man ein Pilzgericht heute aufwärmen?
-   - ✔ Ja, wenn es schnell gekühlt und dann gut durcherhitzt wird. · ✘ Nein, aufgewärmte Pilze sind immer giftig. · ✘ Ja, auch nach zwei Tagen in der warmen Küche.
+   - ✔ ja, wenn es schnell gekühlt und gut erhitzt wird · ✘ nein, aufgewärmte Pilze sind immer giftig · ✘ ja, auch nach zwei Tagen in der warmen Küche
 
-Quellen: Giftnotruf München und DGfM (über Berliner Kurier); Bayerisches Landesamt für Gesundheit (LGL); AOK „Pilze aufwärmen“.
+Quellen: Giftnotruf München und DGfM (über Berliner Kurier); Bayerisches Landesamt für Gesundheit; AOK „Pilze aufwärmen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Steinpilz ist nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf nur kleine Mengen für den eigenen Bedarf sammeln, **Verkaufen ist verboten**. ⚠ Eine feste Menge steht nicht im Bundesgesetz. Als vorsichtiger Richtwert gilt etwa 1 kg pro Person und Tag, manche Kreise erlauben bis 2 kg.
-   - Frage: Was gilt für das Sammeln von Steinpilzen?
-   - ✔ kleine Mengen für den eigenen Bedarf, nicht zum Verkauf · ✘ so viele man tragen kann, auch zum Verkauf · ✘ gar nicht, er ist streng verboten
-2. Bevor du selbst gesammelte Pilze isst, kannst du sie von einem **Pilzsachverständigen** prüfen lassen. Eine Liste geprüfter Fachleute gibt es bei der DGfM. Bücher und Handy-Apps reichen nicht, denn auf Fotos lassen sich viele Arten kaum sicher unterscheiden.
-   - Frage: Wer kann deine Pilzfunde sicher prüfen?
-   - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App mit Foto · ✘ der Nachbar, der schon lange sammelt
-3. **Verdacht auf Pilzvergiftung:** sofort den Giftnotruf oder die **112** anrufen, auch wenn es einem noch gut geht. Pilzreste, Putzabfälle und Erbrochenes aufheben, damit Fachleute den Pilz bestimmen können. Bei manchen Giftpilzen kommen die Beschwerden erst nach vielen Stunden.
+1. „Steinpilz“ sind **mehrere Arten** mit verschiedenem Schutz: Der Fichten-Steinpilz ist geschützt, erlaubt ist nur wenig für den Eigenbedarf. Der **Schwarzhütige Steinpilz** ist **streng geschützt** und darf **gar nicht** gesammelt werden. Der Kiefern-Steinpilz steht auf der Vorwarnliste.
+   - Frage: Welchen Steinpilz darf man gar nicht sammeln?
+   - ✔ den Schwarzhütigen Steinpilz · ✘ den Fichten-Steinpilz · ✘ den Sommer-Steinpilz
+2. Der **Sommer-Steinpilz** wächst gern bei **Eichen**. Sein Hut ist dunkler, samtig und reißt bei Trockenheit oft **feldrig auf**. Dem Fichten-Steinpilz hilft als Merkmal ein **weißlicher Hutrand**.
+   - Frage: Welcher Steinpilz bekommt bei Trockenheit oft eine rissig-gefelderte Huthaut?
+   - ✔ der Sommer-Steinpilz · ✘ der Fichten-Steinpilz · ✘ der Gallenröhrling
+3. Bei **Verdacht auf Pilzvergiftung** sofort **Giftnotruf oder 112** anrufen, auch wenn es noch gut geht. Bei manchen Giftpilzen kommen die Beschwerden erst nach vielen Stunden. Pilzreste aufheben.
    - Frage: Was tust du bei Verdacht auf eine Pilzvergiftung?
-   - ✔ sofort Giftnotruf oder 112 anrufen und Pilzreste aufheben · ✘ abwarten, ob es schlimmer wird · ✘ viel Milch trinken und schlafen gehen
+   - ✔ sofort Giftnotruf oder 112 anrufen · ✘ abwarten, ob es schlimmer wird · ✘ viel Milch trinken und schlafen
 
-Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 39; DGfM (Liste der Pilzsachverständigen); Kreis Düren „Infos zum Pilzsammeln“ (2021); Giftinformationszentren der Länder; Deutsche Leberstiftung (über aponet).
+Quellen: DGfM, Positivliste Speisepilze (Stand 01.05.2026: Schutzzeichen und Rote Liste der Steinpilz-Arten); Bundesartenschutzverordnung § 2 und Anlage 1; Wikipedia „Boletus reticulatus“ (Eichen, rissige Huthaut, Hutrand); BfR (Vergiftungsverdacht).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

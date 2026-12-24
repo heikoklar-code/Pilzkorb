@@ -41,55 +41,55 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ und „Spitzmorc
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“, „Frühjahrslorchel, Stockmorchel“ und „Zipfellorchel“ (wabenartig gegen hirnwindungsartig; Lorchel März bis Mai bei Kiefern); Wikipedia „Frühjahrs-Giftlorchel“ (oft einige Wochen vor den Morcheln, sandige Kiefernwälder), „Speise-Morchel“ (Stinkmorchel mit Hülle und schleimiger Sporenmasse); DGfM „Liste der Giftpilze“ (Böhmische Verpel: Morchella-Syndrom).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ungenügend gegarte oder sehr viele Morcheln können das **„Morchella-Syndrom“** auslösen: nach einigen Stunden **Schwindel, Doppelbilder und Gangunsicherheit**, manchmal auch Erbrechen und Durchfall. Welcher Stoff das macht, weiß man noch nicht.
-   - Frage: Welche Beschwerden kann eine zu große oder zu kurz gegarte Morchelmahlzeit machen?
-   - ✔ Schwindel, Doppelbilder und unsicheres Gehen · ✘ nur einen leichten Schluckauf · ✘ gar keine, Morcheln sind immer harmlos
-2. Die Beschwerden kommen meist erst **nach einigen Stunden** und gehen oft von selbst vorbei. Trotzdem gilt: Bei Beschwerden nach Pilzen ruft man den **Giftnotruf** an, denn nur Fachleute können eine schlimmere Vergiftung ausschließen, etwa durch eine verwechselte Lorchel.
+1. Vom **„Morchella-Syndrom“** spricht man bei **Schwindel, Seh- und Gangstörungen** nach Morcheln, meist nach großen Portionen. Sie beginnen oft erst nach **etwa 12 Stunden**, Bauchbeschwerden schon nach etwa 5. Welcher Stoff das macht, weiß man nicht.
+   - Frage: Wann beginnen die Nervenbeschwerden nach Morcheln häufig?
+   - ✔ oft erst nach etwa 12 Stunden · ✘ sofort beim ersten Bissen · ✘ erst nach drei Wochen
+2. Die Nervenbeschwerden gehen meist innerhalb eines Tages vorbei. Schwere Magen-Darm-Beschwerden können aber **gefährlich** werden. Darum ruft man den **Giftnotruf** an. So wird auch eine verwechselte Lorchel erkannt.
    - Frage: Nach einem Morchelessen wird dir schwindelig. Was tust du?
-   - ✔ den Giftnotruf anrufen und sagen, welche Pilze ich gegessen habe · ✘ noch eine Portion essen, das hilft · ✘ abwarten und niemandem etwas sagen
-3. Morcheln brauchen bestimmte Böden und Lebensräume wie **Auwälder** und **feuchte Laubwälder mit Eschen**. Gehen diese Lebensräume verloren, werden auch Morcheln seltener. Wer Auwälder und alte Obstwiesen schont, schützt auch die Morcheln.
-   - Frage: Warum werden Morcheln seltener, wenn Auwälder verschwinden?
-   - ✔ weil sie genau solche feuchten Lebensräume brauchen · ✘ weil sie nur auf Beton wachsen · ✘ gar nicht, Morcheln wachsen überall
+   - ✔ den Giftnotruf anrufen und die Pilze nennen · ✘ noch eine Portion zum Ausgleich essen · ✘ niemandem etwas sagen und abwarten
+3. Morcheln leben vor allem von **abgestorbenem Pflanzenmaterial** im Boden. Sie erscheinen auch auf **Brandstellen und umgegrabener Erde**. ⚠ Wie genau sie leben, wird noch erforscht.
+   - Frage: Wo tauchen Morcheln außer in Auwäldern auch auf?
+   - ✔ auf Brandstellen und umgegrabener Erde · ✘ im Inneren lebender Baumstämme · ✘ auf nacktem Fels im Gebirge
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (Morchella-Syndrom, Symptome, Giftstoff unbekannt); Tox Info Suisse, Merkblatt „Morcheln“ (2026, Schwindel, Seh- und Gangstörungen, klingt meist innerhalb von etwa 24 Stunden ab); Wikipedia „Speise-Morchel“ (Lebensräume, Schutz nach BArtSchV).
+Quellen: Santé publique France, Auswertung der Giftzentralen (Nervenbeschwerden im Mittel nach 12 Stunden, Bauchbeschwerden nach 5, oft große Mengen); Tox Info Suisse, Merkblatt „Morcheln“ (2026, meist innerhalb von 24 Stunden vorbei, selten schwere Verläufe); Wikipedia „Speise-Morchel“ (Bodenzersetzer, Brand- und Grabstellen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Morcheln immer **mindestens 20 Minuten** gut durchgaren. Die DGfM rät außerdem, **nicht mehr als etwa 100 g pro Portion** zu essen.
+1. Morcheln immer **mindestens 20 Minuten** gut durchgaren. Außerdem **nicht mehr als etwa 100 g frische Morcheln pro Portion** essen.
    - Frage: Wie bereitet man Morcheln sicher zu?
-   - ✔ mindestens 20 Minuten garen und nicht mehr als etwa 100 g pro Portion · ✘ kurz in der Pfanne schwenken, damit sie knackig bleiben · ✘ roh in dünne Scheiben schneiden
-2. **Getrocknete oder tiefgefrorene Morcheln gelten als roh.** Gibt man sie erst am Ende in eine Soße oder ein Risotto, garen sie nicht genug. Sie müssen genauso lange mitgaren wie frische.
-   - Frage: Du hast getrocknete Morcheln für eine Soße. Wann kommen sie in den Topf?
-   - ✔ früh genug, damit sie mindestens 20 Minuten mitgaren · ✘ ganz am Ende, nur kurz zum Anwärmen · ✘ gar nicht garen, getrocknet sind sie schon sicher
-3. In den Waben und im hohlen Inneren sitzen oft **Sand und kleine Tiere**. Längs halbiert lassen sich Morcheln gut säubern, und man sieht dabei gleich den durchgehenden Hohlraum. Zum Trocknen kann man sie **auf einen Faden fädeln** und luftig aufhängen.
-   - Frage: Warum halbiert man Morcheln vor dem Kochen der Länge nach?
-   - ✔ So lassen sie sich säubern, und man prüft den Hohlraum. · ✘ damit sie schneller roh essbar werden · ✘ damit das Gift herausläuft
+   - ✔ mindestens 20 Minuten garen, höchstens etwa 100 g pro Portion · ✘ kurz schwenken, damit sie knackig bleiben · ✘ roh in dünnen Scheiben, höchstens 100 g
+2. **Getrocknete und tiefgefrorene** Morcheln gelten als **roh**. Getrocknete weicht man ein und gart sie dann voll mit. Sie dürfen **nicht erst am Schluss** in Soße oder Risotto.
+   - Frage: Wann kommen eingeweichte Trockenmorcheln in den Topf?
+   - ✔ früh, damit sie mindestens 20 Minuten mitgaren · ✘ ganz am Ende, nur zum Anwärmen · ✘ gar nicht, man streut sie roh darüber
+3. In den Waben und im Hohlraum sitzen oft **Sand und kleine Tiere**. **Längs halbiert** lassen sie sich säubern, und man prüft gleich den Hohlraum. Zum Trocknen fädelt man sie auf und hängt sie luftig auf.
+   - Frage: Warum halbiert man Morcheln der Länge nach?
+   - ✔ zum Säubern und zum Prüfen des Hohlraums · ✘ damit sie roh essbar werden · ✘ damit das Gift ausläuft
 
-Quellen: DGfM-Fachausschuss Pilzverwertung und Toxikologie, „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Stand 01.05.2026: 100 g pro Portion, 20 min erhitzen); Tox Info Suisse, Merkblatt „Morcheln“ (2026: mindestens 20 Minuten kochen, getrocknete und tiefgefrorene gelten als roh); Wikipedia „Speise-Morchel“ (aufgefädelt trocknen).
+Quellen: DGfM, „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Stand 01.05.2026: 100 g, 20 Minuten); Tox Info Suisse, Merkblatt „Morcheln“ (2026: getrocknete und tiefgefrorene gelten als roh, nicht am Ende zugeben); Wikipedia „Speise-Morchel“ (aufgefädelt trocknen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Annahme sagt: **„Getrocknete Pilze sind schon sicher.“** Bei Morcheln ist das ein **Irrtum**. Nach Rohverzehr getrockneter und frischer Morcheln gab es sogar Todesfälle. Sie müssen immer gut gegart werden.
+1. Eine alte Annahme sagt: **„Getrocknete Pilze sind schon sicher.“** Bei Morcheln ist das ein **Irrtum**. Nach Rohverzehr getrockneter und frischer Morcheln gab es sogar Todesfälle.
    - Frage: Stimmt es, dass getrocknete Morcheln nicht mehr gegart werden müssen?
-   - ✔ Nein, auch getrocknete Morcheln müssen gut gegart werden. · ✘ Ja, Trocknen macht sie roh essbar. · ✘ Ja, wenn sie länger als ein Jahr lagen.
-2. Früher hieß es, man könne auch die **Lorchel durch Abkochen essbar machen**. Das ist ein **gefährlicher Irrtum**: Kochen entfernt ihr Gift nur teilweise. Wer Morcheln sammelt, prüft darum jeden Pilz selbst.
+   - ✔ Nein, auch sie müssen gut gegart werden. · ✘ Ja, Trocknen macht sie roh essbar. · ✘ Ja, wenn sie ein Jahr gelagert waren.
+2. Früher hieß es, auch die **Lorchel** werde durch **Abkochen** essbar. Das ist ein **gefährlicher Irrtum**: Kochen entfernt ihr Gift nur teilweise.
    - Frage: Kann man eine Lorchel durch Abkochen sicher essbar machen?
-   - ✔ Nein, das Gift wird nur teilweise entfernt. · ✘ Ja, einmal kurz aufkochen reicht. · ✘ Ja, wenn man Salz dazugibt.
-3. Der alte Handgriff **„Morcheln immer längs aufschneiden“** ist bis heute die beste Probe. Er ersetzt aber nicht den Rat eines Pilzsachverständigen, wenn man unsicher ist.
-   - Frage: Welcher alte Handgriff hilft beim Erkennen von Morcheln bis heute?
-   - ✔ jede Morchel längs aufschneiden und den Hohlraum prüfen · ✘ an der Morchel lecken, um das Gift zu schmecken · ✘ die Morchel ins Wasser legen, ob sie schwimmt
+   - ✔ Nein, das Gift wird nur teilweise entfernt. · ✘ Ja, einmal kurz aufkochen reicht. · ✘ Ja, wenn man genug Salz dazugibt.
+3. Der alte Handgriff **„Morcheln immer längs aufschneiden“** ist bis heute eine sehr gute Probe: Echte Morcheln sind **durchgehend hohl**. Bei Zweifeln ersetzt er den Pilzsachverständigen nicht.
+   - Frage: Was zeigt der Längsschnitt bei einer echten Morchel?
+   - ✔ einen durchgehenden Hohlraum · ✘ festes weißes Fleisch · ✘ viele Kammern mit Watte
 
-Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Todesfälle nach Rohverzehr getrockneter und frischer Morcheln); Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Toxine verflüchtigen sich beim Kochen nur teilweise); Stadt Wien, Marktamt (Hutmerkmale prüfen); Wikipedia „Speise-Morchel“.
+Quellen: DGfM, „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Todesfälle nach Rohverzehr); Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Gift verflüchtigt sich nur teilweise); Stadt Wien, Marktamt (Hohlraum).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Alle heimischen Morcheln** sind nach der Bundesartenschutzverordnung **besonders geschützt**. Erlaubt sind nur **geringe Mengen für den eigenen Bedarf**. **Verkaufen ist verboten.** ⚠ Eine feste Menge steht nicht im Bundesgesetz, manche Kreise nennen eigene Richtwerte.
-   - Frage: Was gilt für das Sammeln von Morcheln in Deutschland?
-   - ✔ nur geringe Mengen für den eigenen Bedarf, kein Verkauf · ✘ so viele man will, auch für den Markt · ✘ Morcheln dürfen gar nicht berührt werden
-2. Morchelplätze schont man: Den Pilz **dicht am Boden abschneiden**, nichts umgraben und den Boden nicht zertreten. Dann können an derselben Stelle wieder Morcheln wachsen.
-   - Frage: Wie erntest du eine Morchel so, dass der Platz erhalten bleibt?
-   - ✔ dicht am Boden abschneiden und den Boden nicht umgraben · ✘ mit der Schaufel tief ausgraben · ✘ alle Morcheln samt Wurzeln mitnehmen
-3. Wer Morcheln kennt, gibt die Regel **„Wabe ja, Hirn nein, und immer längs aufschneiden“** weiter. Unsichere Funde zeigt man vor dem Essen einem **Pilzsachverständigen**.
-   - Frage: Welche Regel gibst du Morchel-Neulingen weiter?
-   - ✔ Wabe ja, Hirn nein, und immer längs aufschneiden · ✘ Alles Braune im Frühling ist eine Morchel. · ✘ Je größer, desto sicherer
+1. **Alle heimischen Morcheln** sind **besonders geschützt**. Erlaubt sind nur **geringe Mengen für den eigenen Bedarf**, **Verkaufen ist verboten**. Größere Ausnahmen kann nur die zuständige Landesbehörde erlauben.
+   - Frage: Was gilt für selbst gefundene Morcheln in Deutschland?
+   - ✔ nur wenig für den eigenen Bedarf, kein Verkauf · ✘ so viele man will, auch für den Markt · ✘ man darf sie gar nicht anfassen
+2. Auch **gekaufte Zuchtmorcheln** sind nicht harmlos. In Frankreich starben zwei Menschen nach schweren Magen-Darm-Beschwerden, die mit eingeführten Zuchtmorcheln in Verbindung gebracht wurden. Es gelten **dieselben Regeln**.
+   - Frage: Wie behandelst du gekaufte Zuchtmorcheln?
+   - ✔ genauso: gut garen und nur kleine Portionen · ✘ wie Salat: auch roh essbar · ✘ nur anwärmen, Zuchtpilze sind immer sicher
+3. Wer Gäste bekocht, **sagt vorher, dass Morcheln drin sind**, und gibt keine riesigen Portionen aus. Treten am nächsten Morgen Beschwerden auf, denkt man sonst nicht mehr an das Essen.
+   - Frage: Warum sollen Gäste wissen, dass Morcheln im Essen waren?
+   - ✔ weil Beschwerden erst viel später kommen können · ✘ weil man Morcheln nur mit Erlaubnis riecht · ✘ weil Morcheln im Magen nachwachsen
 
-Quellen: Bundesartenschutzverordnung § 2 Abs. 1 und Anlage 1 (Morchella spp., alle heimischen Arten); DGfM „Positivliste der Speisepilze“ (Zeichen § = besonders geschützt, Ausnahme geringe Mengen für den eigenen Bedarf); Bundesnaturschutzgesetz § 44 (Vermarktungsverbot); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen).
+Quellen: Bundesartenschutzverordnung § 2 Abs. 1 und Anlage 1 (Morchella, alle heimischen Arten); Bundesnaturschutzgesetz § 44; Studie der französischen Giftzentralen 2010 bis 2020 (446 Fälle, zwei Todesfälle im Zusammenhang mit eingeführten Zuchtmorcheln); Santé publique France (späte Nervenbeschwerden).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)
