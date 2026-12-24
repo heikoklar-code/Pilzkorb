@@ -1,0 +1,157 @@
+{
+ "name": "Nussplätzchen",
+ "dauer": "Etwa 1½ Stunden mit Kühlzeit · für ein Blech",
+ "oma": "Kalte Hände, kalter Teig. Halt die Finger ruhig unters Wasser.",
+ "lob": "Die verstecke ich vor Opa.",
+ "bereit": {
+  "zutaten": "Haselnüsse, Butter, Zucker, Mehl, ein Ei, eine Prise Salz",
+  "geraete": "Nussmühle, Schüssel, Nudelholz, Ausstecher, Backblech"
+ },
+ "bilder": {
+  "fertig": "nussplaetzchen",
+  "bereit": "k4_plaetzchen_bereit",
+  "mahlen": "k4_plaetzchen_mahlen",
+  "kneten": "k4_plaetzchen_kneten",
+  "kalt": "k4_plaetzchen_kalt",
+  "stechen": "k4_plaetzchen_stechen",
+  "backen": "k4_plaetzchen_backen",
+  "zerlaufen": "k4_plaetzchen_zerlaufen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "mahlen"
+   ],
+   "was": [
+    "Nüsse werden gemahlen"
+   ],
+   "t": "Die Nüsse mahlen.",
+   "m": "Es entsteht feines, lockeres Nussmehl ohne große Brocken.",
+   "w": "Mahl sie erst, wenn du backst. Ganze Nüsse halten viel länger.",
+   "a": "Finger weg vom Mahlwerk."
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig wird rasch geknetet"
+   ],
+   "t": "Alles rasch zu einem Teig kneten.",
+   "m": "Der Teig hält zusammen und klebt kaum.",
+   "w": "Nicht lange drücken, die Butter soll kalt bleiben."
+  },
+  {
+   "b": [
+    "kalt"
+   ],
+   "was": [
+    "Teig kommt in die Kälte"
+   ],
+   "t": "Den Teig zugedeckt etwa eine halbe Stunde kalt stellen.",
+   "m": "Er fühlt sich fest und kühl an.",
+   "w": "Kalte Hände, kalter Teig. Dann läuft er dir nicht weg."
+  },
+  {
+   "b": [
+    "stechen"
+   ],
+   "was": [
+    "Plätzchen werden ausgestochen"
+   ],
+   "t": "Ausrollen und ausstechen.",
+   "m": "Alle sind etwa gleich dick, ungefähr einen halben Zentimeter.",
+   "w": "Gleich dick backt gleich gut."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Goldgelbe Plätzchen auf dem Blech"
+   ],
+   "t": "Bei 175 Grad etwa 12 bis 15 Minuten goldgelb backen und auf dem Blech auskühlen lassen.",
+   "m": "Der Rand ist gerade goldgelb.",
+   "w": "Heiß sind sie noch weich. Fest werden sie beim Abkühlen.",
+   "a": "Blech und Ofen sind heiß."
+  }
+ ],
+ "zutaten": [
+  "Haselnüsse",
+  "Butter",
+  "Zucker",
+  "Mehl",
+  "ein Ei",
+  "eine Prise Salz"
+ ],
+ "falsch": [
+  "Essig",
+  "Zwiebel",
+  "Wasser literweise"
+ ],
+ "fragen": [
+  {
+   "f": "Der Teig ist geknetet. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich ausstechen",
+     "n": "Warmer Teig klebt und zerläuft.",
+     "b": "stechen"
+    },
+    {
+     "t": "kalt stellen",
+     "r": 1,
+     "b": "kalt"
+    }
+   ]
+  },
+  {
+   "f": "Welches Blech ist gelungen?",
+   "o": [
+    {
+     "t": "dieses",
+     "r": 1,
+     "b": "backen"
+    },
+    {
+     "t": "dieses",
+     "n": "Der Teig war zu warm, alles ist zerlaufen.",
+     "b": "zerlaufen"
+    }
+   ]
+  },
+  {
+   "f": "Wann holst du sie heraus?",
+   "o": [
+    {
+     "t": "wenn sie dunkelbraun sind",
+     "n": "Dann schmecken sie bitter."
+    },
+    {
+     "t": "wenn der Rand goldgelb ist",
+     "r": 1
+    },
+    {
+     "t": "wenn sie im Ofen hart sind",
+     "n": "Dann sind sie viel zu lange drin."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum ruht der Teig in der Kälte?",
+  "o": [
+   {
+    "t": "Damit die Butter fest wird und nichts zerläuft"
+   },
+   {
+    "t": "Damit er aufgeht",
+    "n": "Mürbeteig soll nicht aufgehen."
+   },
+   {
+    "t": "Damit er süßer wird",
+    "n": "Kälte macht nicht süßer."
+   }
+  ]
+ }
+}

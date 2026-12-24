@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k4_fladen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Mehl, ein Krug Wasser, eine kleine Flasche Öl, ein Schälchen Salz, junge Brennnesselspitzen, einige lange schmale Spitzwegerichblätter, ein Paar Gartenhandschuhe, ein Nudelholz. Keine Hände
+2. k4_fladen_blanchieren.png: Eine Hand hebt mit einer Schaumkelle leuchtend grüne blanchierte Brennnesseln aus einem dunkelblauen Topf mit dampfendem Wasser
+3. k4_fladen_kneten.png: Zwei Hände kneten einen glatten Teig mit feinen grünen Kräuterstückchen auf einem bemehlten Holzbrett
+4. k4_fladen_ruhen.png: Eine runde Teigkugel mit grünen Kräuterstückchen ruht unter einer halb zurückgeschlagenen blau gemusterten Keramikschüssel auf einem Holzbrett. Keine Hände
+5. k4_fladen_rollen.png: Zwei Hände rollen mit einem Nudelholz einen dünnen runden Fladen mit grünen Sprenkeln auf einem bemehlten Holzbrett aus
+6. k4_fladen_backen.png: Ein dünner Kräuterfladen mit braunen Flecken und kleinen Blasen in einer trockenen gusseisernen Pfanne. Keine Hände
+7. k4_fladen_schwarz.png: Ein schwarz verbrannter, rauchender Fladen in einer gusseisernen Pfanne. Keine Hände
+8. k4_sauerteig_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine große Schale dunkles Roggenmehl, ein Krug Wasser, ein Schälchen Salz, ein leeres großes Einmachglas mit losem Glasdeckel, ein Holzlöffel, ein kariertes Leinentuch. Keine Hände
+9. k4_sauerteig_ruehren.png: Zwei Hände verrühren mit einem Holzlöffel dunkles Roggenmehl und Wasser in einem großen Einmachglas
+10. k4_sauerteig_blasen.png: Ein großes Einmachglas mit reifem Roggensauerteig voller Bläschen, der Deckel liegt lose darauf. Keine Hände
+11. k4_sauerteig_teig.png: Zwei Hände arbeiten mit Mehl und Wasser einen klebrigen dunklen Roggenteig in einer großen Keramikschüssel, daneben ein kleines Glas mit einem Rest Sauerteig
+12. k4_sauerteig_gehen.png: Ein runder, deutlich aufgegangener Roggenteiglaib mit feinen Rissen auf einem bemehlten Leinentuch. Keine Hände
+13. k4_sauerteig_klopfen.png: Eine Hand hält ein rundes dunkles Roggenbrot in einem Tuch, die andere klopft mit dem Knöchel auf die Unterseite
+14. k4_sauerteig_schimmel.png: Ein Einmachglas mit verdorbenem Sauerteig: rosa und grünlich-schwarze pelzige Schimmelflecken auf der Oberfläche. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 14 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie226_Pilzkorb.zip

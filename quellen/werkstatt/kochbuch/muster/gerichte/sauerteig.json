@@ -1,0 +1,158 @@
+{
+ "name": "Roggenbrot mit Sauerteig",
+ "dauer": "Etwa 5 Tage für den Teig, dann ein Backtag · für ein Brot",
+ "oma": "Meiner ist älter als dein Vater. Man füttert ihn wie ein Tier im Stall.",
+ "lob": "Jetzt hast du Brot im Haus, ohne einen Bäcker zu fragen.",
+ "bereit": {
+  "zutaten": "Roggenmehl, Wasser, Salz, Zeit und Geduld",
+  "geraete": "großes Glas mit lockerem Deckel, Löffel, große Schüssel, Tuch, Backblech"
+ },
+ "bilder": {
+  "fertig": "roggenbrot",
+  "bereit": "k4_sauerteig_bereit",
+  "ruehren": "k4_sauerteig_ruehren",
+  "blasen": "k4_sauerteig_blasen",
+  "teig": "k4_sauerteig_teig",
+  "gehen": "k4_sauerteig_gehen",
+  "klopfen": "k4_sauerteig_klopfen",
+  "schimmel": "k4_sauerteig_schimmel"
+ },
+ "schritte": [
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Mehl und Wasser werden im Glas verrührt"
+   ],
+   "t": "Gleich viel Mehl und lauwarmes Wasser verrühren, Deckel lose auflegen und warm stehen lassen.",
+   "m": "Ein dicker Brei, ohne trockene Mehlnester.",
+   "w": "Warm will er es haben, so wie du im Winter am Ofen.",
+   "a": "Das Glas nie fest verschließen, der Teig bildet Gas."
+  },
+  {
+   "b": [
+    "blasen"
+   ],
+   "was": [
+    "Sauerteig wirft Blasen"
+   ],
+   "t": "Vier bis fünf Tage lang täglich mit Mehl und Wasser füttern, bis er sauer riecht und Blasen wirft.",
+   "m": "Er riecht angenehm säuerlich, ist voller Bläschen und wird höher.",
+   "w": "Schau jeden Tag nach ihm und riech daran.",
+   "a": "Riecht er faulig oder zeigt er Schimmel oder bunte Flecken, wirf alles weg."
+  },
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "Brotteig wird gemischt, ein Rest bleibt im Glas"
+   ],
+   "t": "Einen Löffel fürs nächste Mal abnehmen. Den Rest mit Mehl, Wasser und Salz zu Teig verarbeiten.",
+   "m": "Der Teig ist schwer und klebrig, das ist bei Roggen richtig.",
+   "w": "Heb dir immer ein Löffelchen auf. Im Kühlen wartet er etwa eine Woche, dann will er wieder Futter."
+  },
+  {
+   "b": [
+    "gehen"
+   ],
+   "was": [
+    "Laib ist aufgegangen"
+   ],
+   "t": "Zu einem Laib formen und warm lange gehen lassen, oft einige Stunden.",
+   "m": "Der Laib ist sichtbar größer und bekommt feine Risse.",
+   "w": "Nasse Hände, dann klebt er weniger."
+  },
+  {
+   "b": [
+    "klopfen"
+   ],
+   "was": [
+    "An die Unterseite des Brotes wird geklopft"
+   ],
+   "t": "Bei 250 Grad etwa 15 Minuten anbacken, dann bei 200 Grad etwa 45 Minuten fertig backen.",
+   "m": "Klopfst du unten darauf, klingt es hohl.",
+   "w": "Lass es ganz auskühlen, bevor du es anschneidest.",
+   "a": "Sehr heißer Ofen: dicke Lappen nehmen."
+  }
+ ],
+ "zutaten": [
+  "Roggenmehl",
+  "Wasser",
+  "Salz",
+  "Sauerteig"
+ ],
+ "falsch": [
+  "Spülmittel",
+  "Zuckerguss",
+  "Essigessenz literweise"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Glas darf ins Brot?",
+   "o": [
+    {
+     "t": "dieses",
+     "r": 1,
+     "b": "blasen"
+    },
+    {
+     "t": "dieses",
+     "n": "Schimmel. Alles wegwerfen, auch wenn nur eine Stelle befallen ist.",
+     "b": "schimmel"
+    }
+   ]
+  },
+  {
+   "f": "Der Sauerteig ist reif. Was tust du, bevor das Salz kommt?",
+   "o": [
+    {
+     "t": "alles verbacken",
+     "n": "Dann fängst du nächstes Mal wieder bei null an."
+    },
+    {
+     "t": "einen Löffel aufheben",
+     "r": 1
+    },
+    {
+     "t": "ihn aufkochen",
+     "n": "Hitze tötet, was den Teig treibt."
+    }
+   ]
+  },
+  {
+   "f": "Wie backst du Roggenbrot?",
+   "o": [
+    {
+     "t": "die ganze Zeit ganz sanft",
+     "n": "Ohne Anfangshitze läuft es breit und bekommt keine Kruste."
+    },
+    {
+     "t": "heiß anbacken, dann milder",
+     "r": 1
+    },
+    {
+     "t": "erst mild, dann immer heißer",
+     "n": "Genau andersherum."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass das Brot durch ist?",
+  "o": [
+   {
+    "t": "Es klingt unten hohl"
+   },
+   {
+    "t": "Die Kruste ist hell und weich",
+    "n": "Dann braucht es noch."
+   },
+   {
+    "t": "Es liegt eine halbe Stunde im Ofen",
+    "n": "Ein ganzer Laib braucht etwa eine Stunde."
+   }
+  ]
+ }
+}

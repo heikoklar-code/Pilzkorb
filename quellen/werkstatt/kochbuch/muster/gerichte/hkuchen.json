@@ -1,0 +1,159 @@
+{
+ "name": "Haselnusskuchen",
+ "dauer": "Etwa 1½ Stunden · für eine Kastenform",
+ "oma": "Rühr mit Geduld. Ein Kuchen merkt, ob du es eilig hast.",
+ "lob": "So einen bringst du uns am Sonntag mit.",
+ "bereit": {
+  "zutaten": "Haselnüsse, Butter, Zucker, Eier, Mehl, Backpulver, Milch",
+  "geraete": "Backblech, Küchentuch, Nussmühle, Schüssel, Rührlöffel oder Mixer, Kastenform, Holzstäbchen"
+ },
+ "bilder": {
+  "fertig": "haselnusskuchen",
+  "bereit": "k4_hkuchen_bereit",
+  "roesten": "k4_hkuchen_roesten",
+  "ruehren": "k4_hkuchen_ruehren",
+  "eier": "k4_hkuchen_eier",
+  "heben": "k4_hkuchen_heben",
+  "probe": "k4_hkuchen_probe",
+  "speckig": "k4_hkuchen_speckig"
+ },
+ "schritte": [
+  {
+   "b": [
+    "roesten"
+   ],
+   "was": [
+    "Geröstete Nüsse werden im Tuch abgerieben"
+   ],
+   "t": "Die Nüsse rösten (180 Grad, etwa 10 Minuten), im Tuch abreiben und mahlen.",
+   "m": "Es duftet kräftig, und die braunen Häutchen springen ab.",
+   "w": "Frisch geröstet schmeckt die Nuss doppelt so nussig.",
+   "a": "Schimmlige oder ranzig riechende Nüsse wegwerfen. Das Blech ist heiß."
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Butter und Zucker werden schaumig gerührt"
+   ],
+   "t": "Weiche Butter und Zucker schaumig rühren.",
+   "m": "Die Masse wird hell und locker.",
+   "w": "Erst Butter und Zucker lange rühren, davon wird er locker."
+  },
+  {
+   "b": [
+    "eier"
+   ],
+   "was": [
+    "Ei wird in eine Tasse geschlagen"
+   ],
+   "t": "Die Eier einzeln unterrühren.",
+   "m": "Jedes Ei ist ganz verschwunden, bevor das nächste kommt.",
+   "w": "Schlag jedes Ei erst in eine Tasse. So verdirbt dir ein schlechtes nicht den ganzen Teig.",
+   "a": "Rohen Teig mit Ei nicht naschen."
+  },
+  {
+   "b": [
+    "heben"
+   ],
+   "was": [
+    "Mehl und Nüsse werden untergehoben"
+   ],
+   "t": "Mehl, Backpulver, Nüsse und Milch unterheben.",
+   "m": "Kein trockenes Mehl ist mehr zu sehen, der Teig fällt schwer vom Löffel.",
+   "w": "Nur kurz, sonst wird der Kuchen fest."
+  },
+  {
+   "b": [
+    "probe"
+   ],
+   "was": [
+    "Stäbchenprobe im Kuchen"
+   ],
+   "t": "In die Form füllen und bei 175 Grad etwa 50 bis 60 Minuten backen, bis am Holzstäbchen nichts mehr klebt.",
+   "m": "Das Stäbchen kommt trocken heraus.",
+   "w": "Die Uhr hilft, aber das Stäbchen weiß es besser.",
+   "a": "Die heiße Form nur mit Lappen anfassen."
+  }
+ ],
+ "zutaten": [
+  "Haselnüsse",
+  "Butter",
+  "Zucker",
+  "Eier",
+  "Mehl",
+  "Backpulver",
+  "Milch"
+ ],
+ "falsch": [
+  "Essiggurken",
+  "Senf",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Die Nüsse sind gemahlen. Was rührst du zuerst?",
+   "o": [
+    {
+     "t": "Butter und Zucker",
+     "r": 1,
+     "b": "ruehren"
+    },
+    {
+     "t": "Mehl und Nüsse in die Eier",
+     "n": "Mehl und Nüsse kommen erst zum Schluss.",
+     "b": "heben"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Kuchen war lang genug im Ofen?",
+   "o": [
+    {
+     "t": "dieser",
+     "n": "Innen ist er noch roh.",
+     "b": "speckig"
+    },
+    {
+     "t": "dieser",
+     "r": 1,
+     "b": "probe"
+    }
+   ]
+  },
+  {
+   "f": "Wie kommen die Eier dazu?",
+   "o": [
+    {
+     "t": "alle auf einmal",
+     "n": "Dann mischt sich der Teig schlecht."
+    },
+    {
+     "t": "erst nach dem Mehl",
+     "n": "Mehl kommt zuletzt."
+    },
+    {
+     "t": "eines nach dem anderen",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass er durch ist?",
+  "o": [
+   {
+    "t": "Am Stäbchen klebt nichts mehr"
+   },
+   {
+    "t": "Er ist außen braun",
+    "n": "Außen braun kann innen noch roh sein."
+   },
+   {
+    "t": "Er riecht gut",
+    "n": "Gut riecht er schon viel früher."
+   }
+  ]
+ }
+}

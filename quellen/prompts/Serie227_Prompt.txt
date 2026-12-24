@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k4_kbrotlaib_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine große Schale helles Weizenmehl, ein Würfel frische Hefe, ein Krug Wasser, ein Schälchen Salz, eine kleine Flasche Öl, ein Bündel Bärlauchblätter. Keine Hände
+2. k4_kbrotlaib_hefe.png: Zwei Hände verrühren zerbröckelte frische Hefe mit einem Löffel in einer kleinen Schale mit Wasser, leichte Bläschen, kein Dampf
+3. k4_kbrotlaib_kneten.png: Zwei Hände kneten kräftig einen glatten hellen Hefeteig auf einem bemehlten Holzbrett
+4. k4_kbrotlaib_gehen.png: Ein heller Hefeteig hat sich in einer blau gemusterten Keramikschüssel stark aufgewölbt, ein Tuch ist halb zurückgeschlagen. Keine Hände
+5. k4_kbrotlaib_formen.png: Zwei Hände kneten gehackten Bärlauch in einen hellen Teig und formen einen länglichen Laib auf einem Holzbrett
+6. k4_kbrotlaib_backen.png: Ein goldbraunes Kräuterbrot mit grünen Sprenkeln auf einem dunklen Backblech. Keine Hände
+7. k4_kbrotlaib_flach.png: Ein flaches, dichtes, blasses Brot, aufgeschnitten, innen speckig und ohne Poren, auf einem Holzbrett. Keine Hände
+8. k4_zwetschge_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Korb reife blaue Zwetschgen, eine Schale Mehl, ein Würfel frische Hefe, ein Krug Milch, ein Stück Butter, ein Schälchen Zucker, ein kleines Glas Zimt ohne Aufdruck, ein leeres Backblech. Keine Hände
+9. k4_zwetschge_kneten.png: Zwei Hände kneten einen glatten gelblichen Hefeteig in einer blau gemusterten Keramikschüssel
+10. k4_zwetschge_gehen.png: Ein gelblicher Hefeteig hat sich in einer blau gemusterten Keramikschüssel stark aufgewölbt, ein Tuch ist halb zurückgeschlagen. Keine Hände
+11. k4_zwetschge_rollen.png: Zwei Hände rollen mit einem Nudelholz Hefeteig gleichmäßig auf einem gefetteten Backblech aus
+12. k4_zwetschge_belegen.png: Zwei Hände setzen aufgeschnittene entsteinte Zwetschgen dachziegelartig dicht in Reihen auf ausgerollten Hefeteig auf einem Backblech, daneben eine Schale mit Steinen
+13. k4_zwetschge_streuen.png: Eine Hand streut Zimtzucker über einen frisch gebackenen Zwetschgenkuchen auf dem Blech
+14. k4_zwetschge_luecken.png: Ein gebackener Blechkuchen mit nur wenigen weit auseinander liegenden Zwetschgenstücken, große blasse trockene Teigflächen dazwischen. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 14 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie227_Pilzkorb.zip

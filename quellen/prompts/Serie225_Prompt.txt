@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k4_hkuchen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale geschälte Haselnüsse, ein Stück Butter, ein Schälchen Zucker, drei Eier, eine Schale Mehl, ein Tütchen Backpulver ohne Aufdruck, ein Krug Milch, eine leere gefettete Kastenform. Keine Hände
+2. k4_hkuchen_roesten.png: Zwei Hände reiben frisch geröstete Haselnüsse in einem karierten Leinentuch, die dünnen braunen Häutchen lösen sich, daneben eine alte Nussmühle
+3. k4_hkuchen_ruehren.png: Zwei Hände rühren mit einem Holzlöffel Butter und Zucker in einer blau gemusterten Keramikschüssel zu einer hellen, lockeren Creme
+4. k4_hkuchen_eier.png: Eine Hand schlägt ein einzelnes Ei in eine kleine Tasse, daneben die blau gemusterte Schüssel mit heller Buttercreme und zwei ganze Eier
+5. k4_hkuchen_heben.png: Zwei Hände heben mit einem Holzspatel gemahlene Nüsse und Mehl locker unter einen hellen Rührteig in einer blau gemusterten Keramikschüssel
+6. k4_hkuchen_probe.png: Eine Hand zieht ein sauberes, trockenes Holzstäbchen aus einem goldbraunen Kuchen in einer Kastenform
+7. k4_hkuchen_speckig.png: Ein aufgeschnittener Kastenkuchen auf einem Holzbrett, innen in der Mitte noch roher, nasser Teig, außen dunkel. Keine Hände
+8. k4_plaetzchen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale geschälte Haselnüsse, ein Stück Butter, ein Schälchen Zucker, eine Schale Mehl, ein Ei, ein Schälchen Salz, ein Nudelholz, drei Blechausstecher. Keine Hände
+9. k4_plaetzchen_mahlen.png: Zwei Hände drehen die Kurbel einer alten Nussmühle, feine gemahlene Haselnüsse fallen in eine Schale
+10. k4_plaetzchen_kneten.png: Zwei Hände kneten rasch einen hellen, bröseligen Mürbeteig mit gemahlenen Nüssen auf einem Holzbrett zu einer Kugel
+11. k4_plaetzchen_kalt.png: Eine Hand stellt eine abgedeckte Keramikschüssel mit einer Teigkugel in eine kühle Speisekammer
+12. k4_plaetzchen_stechen.png: Zwei Hände stechen mit Blechausstechern Sterne und Kreise aus dünn ausgerolltem Nussteig auf einem Holzbrett
+13. k4_plaetzchen_backen.png: Ein dunkles Backblech mit goldgelben Nussplätzchen in Stern- und Kreisform. Keine Hände
+14. k4_plaetzchen_zerlaufen.png: Ein dunkles Backblech mit breit zerlaufenen, ineinander geflossenen Plätzchen ohne erkennbare Form. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 14 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie225_Pilzkorb.zip
