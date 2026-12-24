@@ -14,14 +14,15 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). Noch nicht im Paket; beim nächsten Paket Anleitung prüfen.
-- Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. Noch nicht im Paket; beim nächsten Paket den Vorlese-Absatz in der Anleitung streichen.
+- Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
+- Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.
 - Am 24.12. eingebaut, im Paket r41: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
 - Nicht eingebaut: Muster „Forelle blau“ und die Bebilderung der Kochgruppen (laufen noch). Elster und Star sind Beobachtungen, keine Vogelstimmen (keine Aufnahmen).
 - Krause Glucke: nur noch an einer Kiefer, August bis November, im Wald mit Stamm (`glucke_kiefer`). Im Paket r41.
 - Angeln: Krebs herausgenommen (Heiko, 24.12.), Brotteig erscheint erst, wenn ein Friedfisch freigeschaltet ist. Edelkrebs ist damit im Wald nirgends zu finden. Im Paket r41.
 - Paket r40 (nur Änderungen seit r39) am 24.12. an Heiko geliefert, gebaut aus Commit 6d4c2f8. Hochladen noch nicht bestätigt.
 - Paket r41 (alles seit r39, ersetzt r40) am 24.12. an Heiko geliefert, gebaut aus Commit f8099e6. Von Heiko am 24.12. eingespielt: wissenshof.de läuft mit r41.
+- Paket r42 gebaut aus Commit bd5641e (alles seit r41), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Entpacken bei all-inkl: Das WebFTP hat kein „Entpacken“. Weg, der ging: `quellen/umzug/entpacken.php` (ZIP-Namen darin anpassen) neben die ZIP hochladen und einmal im Browser öffnen; beides löscht sich selbst.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
