@@ -35,6 +35,7 @@ button:disabled{opacity:.35;cursor:default}
 .reihe figure{display:flex;flex-direction:column;min-height:0;font-size:13px;text-align:center}
 .reihe .bild{flex:1}
 @media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:112px;height:112px}button{padding:5px 12px}main{gap:5px;padding:6px 12px;height:calc(100dvh - 8px)}}
+.dauer{margin:4px 0}.dauer b{display:block}
 </style></head><body>
 <main><header><h1>/*NAME*/</h1><span class="punkte" id="ort"></span></header><div id="inhalt"></div><footer><button id="zurueck">← Zurück</button><button id="weiter" class="voll">Weiter →</button></footer></main>
 <div id="karte"></div>
@@ -50,7 +51,7 @@ const neu=()=>{z={fehler:0,sel:{},opts:misch([...ZUT,...FALSCH]),ordnung:misch(S
 const bildtext=(b,t)=>`<div class="zwei"><div class="bild">${b}</div><div class="text">${t}</div></div>`;
 function zeige(){
  const p=SEITEN[s];let h='',ort='',weiter=true,label='Weiter →';
- if(p==='ziel'){ort='Das Ziel';label='Zuschauen →';h=bildtext(img('fertig','das Fertige'),`<p class="satz">Das stellst du heute her.</p><p class="oma">Deine Oma: „${D.oma}“</p><p class="kasten">${D.dauer}</p>`)}
+ if(p==='ziel'){ort='Das Ziel';label='Zuschauen →';h=bildtext(img('fertig','das Fertige'),`<p class="satz">Das stellst du heute her.</p><p class="oma">Deine Oma: „${D.oma}“</p><p class="dauer"><b>So lange dauert die Zubereitung:</b> ${D.dauer}</p><p class="dauer"><b>Warum braucht das seine Zeit?</b> ${D.warum}</p>`)}
  else if(p==='bereit'){ort='Bereitlegen';h=bildtext(img('bereit','alle Zutaten und Geräte auf dem Tisch'),`<p class="satz">Leg erst alles bereit.</p><p class="kasten"><b>Zutaten:</b> ${D.bereit.zutaten}</p><p class="kasten"><b>Geräte:</b> ${D.bereit.geraete}</p>`)}
  else if(p[0]==='s'){const i=+p[1],x=S[i];ort=`Zuschauen · Schritt ${i+1} von ${N}`;h=bildtext(x.b.map((b,j)=>img(b,x.was[j])).join(''),`<p class="satz">${x.t}</p><p class="kasten">👀 <b>Woran du es merkst:</b> ${x.m}</p><p class="oma">Deine Oma: „${x.w}“</p>${x.a?`<p class="kasten achtung"><b>Achtung:</b> ${x.a}</p>`:''}${x.hg&&D.handgriff?`<div><button id="griff">✋ So geht das ${D.handgriff.name}</button></div>`:''}`);if(i===N-1)label='Mitmachen →'}
  else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von ${FRAGEN.length}`;weiter=ok;h=`<p class="satz">${q.f}</p><br><div class="wahl">${q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${o.b?img(o.b,o.t):o.t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`;if(+p[1]===FRAGEN.length-1)label='Aus dem Kopf →'}

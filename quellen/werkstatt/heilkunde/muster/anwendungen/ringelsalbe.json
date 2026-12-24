@@ -22,52 +22,164 @@
   "topf": "topf"
  },
  "schritte": [
-  {"b": ["ernte", "trocken"], "was": ["Ringelblumen im Korb", "getrocknete Blüten"],
+  {
+   "b": [
+    "ernte",
+    "trocken"
+   ],
+   "was": [
+    "Ringelblumen im Korb",
+    "getrocknete Blüten"
+   ],
    "t": "Die Blüten an einem sonnigen Vormittag pflücken und im Schatten trocknen lassen.",
    "m": "Die Blüten rascheln und fühlen sich nirgends mehr feucht an.",
-   "w": "Feuchte Blüten lassen die Salbe verderben."},
-  {"b": ["bad"], "was": ["Blüten in Öl im Wasserbad"],
+   "w": "Feuchte Blüten lassen die Salbe verderben."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Blüten in Öl im Wasserbad"
+   ],
    "t": "Die Blüten in der Schüssel mit Öl bedecken und im Wasserbad eine halbe bis ganze Stunde warm halten.",
    "m": "Das Öl ist warm und wird goldgelb. Nichts brutzelt und nichts raucht.",
    "w": "Ab und zu umrühren.",
-   "a": "Kein Wasser ins Öl kommen lassen und die Schüssel nie auf die offene Flamme stellen.", "hg": 1},
-  {"b": ["seihen"], "was": ["Öl läuft durch ein Tuch"],
+   "a": "Kein Wasser ins Öl kommen lassen und die Schüssel nie auf die offene Flamme stellen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Öl läuft durch ein Tuch"
+   ],
    "t": "Das Öl durch ein sauberes Tuch in ein trockenes Gefäß gießen und das Tuch sanft ausdrücken.",
    "m": "Im Öl schwimmt kein Blütenblatt mehr.",
-   "w": "Was im Tuch bleibt, kommt auf den Kompost."},
-  {"b": ["wachs", "probe", "schmelzen"], "was": ["geraspeltes Bienenwachs", "ein Tropfen auf dem kalten Teller", "Wachs schmilzt im Öl"],
+   "w": "Was im Tuch bleibt, kommt auf den Kompost."
+  },
+  {
+   "b": [
+    "wachs",
+    "probe",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "ein Tropfen auf dem kalten Teller",
+    "Wachs schmilzt im Öl"
+   ],
    "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann die Tropfprobe machen: einen Tropfen auf den kalten Teller.",
    "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
    "w": "So triffst du die richtige Festigkeit, ohne abzuwiegen.",
-   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."},
-  {"b": ["fuellen", "tiegel"], "was": ["Salbe wird abgefüllt", "fertiger Tiegel"],
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fuellen",
+    "tiegel"
+   ],
+   "was": [
+    "Salbe wird abgefüllt",
+    "fertiger Tiegel"
+   ],
    "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, dann erst zudecken und den Namen und das Datum draufschreiben.",
    "m": "Die Salbe ist fest, matt und gleichmäßig gelb.",
    "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
-   "a": "Riecht sie ranzig, kommt sie weg. Wer Korbblütler wie Kamille nicht verträgt, probiert erst einen Tupfer am Arm."}
+   "a": "Riecht sie ranzig, kommt sie weg. Wer Korbblütler wie Kamille nicht verträgt, probiert erst einen Tupfer am Arm."
+  }
  ],
- "handgriff": {"name": "Wasserbad", "titel": "Das Wasserbad", "bilder": [
-   ["topf", "Wenig Wasser in einen Topf füllen."],
-   ["bad", "Die Schüssel hineinhängen oder hineinstellen. Kein Wasser darf hineinschwappen."],
-   ["schmelzen", "Das Wasser nur leise heiß halten, nicht sprudeln lassen."]
- ]},
- "zutaten": ["getrocknete Ringelblumenblüten", "Pflanzenöl", "Bienenwachs"],
- "falsch": ["frische nasse Blüten", "Wasser", "Salz"],
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "bad",
+    "Die Schüssel hineinhängen oder hineinstellen. Kein Wasser darf hineinschwappen."
+   ],
+   [
+    "schmelzen",
+    "Das Wasser nur leise heiß halten, nicht sprudeln lassen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "getrocknete Ringelblumenblüten",
+  "Pflanzenöl",
+  "Bienenwachs"
+ ],
+ "falsch": [
+  "frische nasse Blüten",
+  "Wasser",
+  "Salz"
+ ],
  "fragen": [
-  {"f": "Die Blüten sind trocken. Was kommt jetzt?", "o": [
-    {"b": "seihen", "t": "durch das Tuch gießen", "n": "Noch nicht. Erst müssen die Blüten ins warme Öl."},
-    {"b": "bad", "t": "in Öl im Wasserbad wärmen", "r": 1}]},
-  {"f": "Wie wärmst du das Öl?", "o": [
-    {"t": "im Wasserbad", "r": 1},
-    {"t": "kräftig auf der Flamme", "n": "Dann verbrennen Öl und Blüten."},
-    {"t": "mit einem Schuss Wasser im Öl", "n": "Wasser im Öl lässt die Salbe verderben."}]},
-  {"f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?", "o": [
-    {"t": "noch mehr Öl dazugeben", "n": "Dann wird sie noch weicher."},
-    {"t": "etwas Bienenwachs dazugeben", "r": 1}]}
+  {
+   "f": "Die Blüten sind trocken. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "seihen",
+     "t": "durch das Tuch gießen",
+     "n": "Noch nicht. Erst müssen die Blüten ins warme Öl."
+    },
+    {
+     "b": "bad",
+     "t": "in Öl im Wasserbad wärmen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie wärmst du das Öl?",
+   "o": [
+    {
+     "t": "im Wasserbad",
+     "r": 1
+    },
+    {
+     "t": "kräftig auf der Flamme",
+     "n": "Dann verbrennen Öl und Blüten."
+    },
+    {
+     "t": "mit einem Schuss Wasser im Öl",
+     "n": "Wasser im Öl lässt die Salbe verderben."
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher."
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1
+    }
+   ]
+  }
  ],
- "merkfrage": {"f": "Wann kommt der Deckel auf den Tiegel?", "o": [
-   {"t": "Wenn die Salbe kalt ist"},
-   {"t": "Sofort, solange sie heiß ist", "n": "Dann sammeln sich Wassertropfen am Deckel."},
-   {"t": "Gar nicht", "n": "Offen verschmutzt und verdirbt sie."}
- ]}
+ "merkfrage": {
+  "f": "Wann kommt der Deckel auf den Tiegel?",
+  "o": [
+   {
+    "t": "Wenn die Salbe kalt ist"
+   },
+   {
+    "t": "Sofort, solange sie heiß ist",
+    "n": "Dann sammeln sich Wassertropfen am Deckel."
+   },
+   {
+    "t": "Gar nicht",
+    "n": "Offen verschmutzt und verdirbt sie."
+   }
+  ]
+ },
+ "warum": "Das Öl darf nur sanft warm werden. So wandert die Farbe aus den Blüten ins Öl, ohne dass etwas verbrennt. Danach braucht die Salbe noch Zeit zum Festwerden."
 }
