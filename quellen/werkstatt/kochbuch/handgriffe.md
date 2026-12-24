@@ -7,3 +7,7 @@
 - Kohlblätter blanchieren; Päckchen wickeln und binden; in der Glut garen
 - Brühe durchs Sieb gießen und abschäumen; gar ziehen lassen
 - fein hacken; Klößchen mit zwei Löffeln abstechen; Brennnesseln sicher anfassen und blanchieren
+
+## Heilkunde (24.12.2026)
+- Wasserbad (Karte im Muster Ringelblumensalbe)
+- Blüten trocknen; durch ein Tuch seihen; Tropfprobe; in Tiegel abfüllen
