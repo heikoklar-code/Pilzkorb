@@ -1,0 +1,141 @@
+{
+ "name": "Kräuterbutterbrot",
+ "dauer": "Etwa 20 Minuten · für zwei Personen",
+ "oma": "Weiche Butter nimmt alles an, harte Butter ist stur.",
+ "lob": "Dieses Brot schmeckt nach Frühling.",
+ "bereit": {
+  "zutaten": "junge Löwenzahnblätter, Butter, Brot, Salz",
+  "geraete": "Schüssel, Gabel, Messer, Brett, Tuch"
+ },
+ "bilder": {
+  "fertig": "kraeuterbutter",
+  "bereit": "k1_kbrot_bereit",
+  "butter": "k1_kbrot_butter",
+  "hacken": "k1_kbrot_hacken",
+  "kneten": "k1_kbrot_kneten",
+  "streichen": "k1_kbrot_streichen",
+  "hart": "k1_kbrot_hart"
+ },
+ "schritte": [
+  {
+   "b": [
+    "butter"
+   ],
+   "was": [
+    "Butter steht weich in der Schüssel"
+   ],
+   "t": "Die Butter eine Weile warm stehen lassen.",
+   "m": "Der Finger hinterlässt ganz leicht eine Delle.",
+   "w": "Nicht auf den heißen Ofen, sie soll weich werden und nicht laufen."
+  },
+  {
+   "b": [
+    "hacken"
+   ],
+   "was": [
+    "junge Löwenzahnblätter werden fein gehackt"
+   ],
+   "t": "Junge Blätter waschen, trocken tupfen und fein hacken.",
+   "m": "Die Stückchen sind klein wie Schnittlauchröllchen.",
+   "w": "Die jungen sind zart, die großen werden bitter."
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Blätter und Salz werden in die Butter geknetet"
+   ],
+   "t": "Blätter und Salz mit der Gabel in die Butter arbeiten.",
+   "m": "Die Butter ist gleichmäßig grün gesprenkelt.",
+   "w": "Nasse Blätter mag die Butter nicht, sie perlen wieder heraus."
+  },
+  {
+   "b": [
+    "streichen"
+   ],
+   "was": [
+    "Kräuterbutter wird dick aufs Brot gestrichen"
+   ],
+   "t": "Dick aufs Brot streichen.",
+   "m": "Vom Brot schaut fast nichts mehr hervor.",
+   "w": "Ein Prischen Salz obendrauf, wenn du magst."
+  }
+ ],
+ "zutaten": [
+  "Löwenzahnblätter",
+  "Butter",
+  "Brot",
+  "Salz"
+ ],
+ "falsch": [
+  "Honig",
+  "Backpulver",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Butter ist noch steinhart. Was tust du?",
+   "o": [
+    {
+     "t": "warten, bis sie weich ist",
+     "r": 1,
+     "b": "butter"
+    },
+    {
+     "t": "die Blätter mit Gewalt hineindrücken",
+     "n": "Sie bricht in Brocken, nichts verteilt sich.",
+     "b": "hart"
+    }
+   ]
+  },
+  {
+   "f": "Welche Blätter nimmst du?",
+   "o": [
+    {
+     "t": "die kleinen, jungen",
+     "r": 1
+    },
+    {
+     "t": "die großen, alten",
+     "n": "Die schmecken bitter."
+    },
+    {
+     "t": "die welken",
+     "n": "Welkes gehört nicht aufs Brot."
+    }
+   ]
+  },
+  {
+   "f": "Die Butter ist weich, die Blätter sind gewaschen. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich aufs Brot",
+     "n": "Erst die Kräuter in die Butter.",
+     "b": "streichen"
+    },
+    {
+     "t": "die Blätter hacken",
+     "r": 1,
+     "b": "hacken"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum tupfst du die Blätter trocken?",
+  "o": [
+   {
+    "t": "Wasser verbindet sich nicht mit der Butter"
+   },
+   {
+    "t": "Sonst werden sie giftig",
+    "n": "Giftig werden sie davon nicht."
+   },
+   {
+    "t": "Sonst wird das Brot zu hart",
+    "n": "Eher wird es matschig."
+   }
+  ]
+ }
+}

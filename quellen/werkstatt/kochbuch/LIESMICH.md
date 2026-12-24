@@ -61,3 +61,7 @@ Gleiche Schlüssel wie im Spiel. Jeder Strang nutzt nur seine eigenen Serien-Num
 6 Gerichte liegen in `muster/gerichte/`. 26 Bilder fehlen: `quellen/prompts/Serie163_Prompt.txt` (erst nach Freigabe bestellen, etwa 10 US-Cent).
 Kochangaben geprüft: 70 °C für 2 Minuten, eigenes Brett für rohes Fleisch (BfR), Huhn nicht abwaschen (AOK mit BfR/RKI).
 Gemeldete Handgriffe: Fleisch in Stücke schneiden / würfeln · in Portionen anbraten · mit Flüssigkeit ablöschen · Zwiebel schneiden · Pilze putzen und schneiden · Brötchen einweichen und Hackteig kneten · Laib formen · Braten einreiben · begießen · Häute entfernen · Beize ansetzen · Soße binden · Gargrad prüfen (anschneiden, Thermometer, Gabelprobe).
+
+### Stand Gruppe C1 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 37 Bilder fehlen: `quellen/prompts/Serie201` bis `203_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent).
+Kochangaben geprüft: Sauerklee nur wenig (Oxalsäure, utopia.de), Waschen senkt das Fuchsbandwurm-Risiko nur, sicher ist Erhitzen (AOK).

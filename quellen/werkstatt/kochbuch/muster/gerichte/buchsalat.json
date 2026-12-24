@@ -1,0 +1,144 @@
+{
+ "name": "Frühlingssalat mit Buchenblättern",
+ "dauer": "Etwa 20 Minuten · für zwei Personen",
+ "oma": "Die Buche gibt dir nur ein paar Wochen lang so zarte Blätter.",
+ "lob": "Ein Salat vom Waldrand, das macht dir so schnell keiner nach.",
+ "bereit": {
+  "zutaten": "junge Buchenblätter, Löwenzahn, Sauerklee, Essig, Öl, Salz",
+  "geraete": "Schüssel, Salatschleuder oder Tuch, kleines Glas, Löffel"
+ },
+ "bilder": {
+  "fertig": "fruehlingssalat_buche",
+  "bereit": "k1_buchsalat_bereit",
+  "waschen": "k1_buchsalat_waschen",
+  "trocknen": "k1_buchsalat_trocknen",
+  "sosse": "k1_buchsalat_sosse",
+  "giessen": "k1_buchsalat_giessen",
+  "welk": "k1_buchsalat_welk"
+ },
+ "schritte": [
+  {
+   "b": [
+    "waschen"
+   ],
+   "was": [
+    "Blätter werden in einer Schüssel Wasser gewaschen"
+   ],
+   "t": "Alle Blätter gut waschen.",
+   "m": "Im Wasser bleibt kein Sand und kein Krümel mehr zurück.",
+   "w": "Buchenblätter nimmst du nur weich und hellgrün.",
+   "a": "Vom Sauerklee nur ein paar Blättchen. Er enthält Oxalsäure. Bei Gicht, Rheuma, empfindlichem Magen, in der Schwangerschaft und für Kinder lass ihn weg."
+  },
+  {
+   "b": [
+    "trocknen"
+   ],
+   "was": [
+    "Blätter werden in einem Tuch trocken geschleudert"
+   ],
+   "t": "Die Blätter trocken schleudern.",
+   "m": "Sie fühlen sich nicht mehr nass an.",
+   "w": "Auf nassen Blättern rutscht die Soße ab."
+  },
+  {
+   "b": [
+    "sosse"
+   ],
+   "was": [
+    "Essig, Öl und Salz werden verrührt"
+   ],
+   "t": "Essig, Öl und Salz verrühren.",
+   "m": "Die Soße sieht für einen Augenblick trüb und gebunden aus.",
+   "w": "Erst das Salz im Essig lösen, dann kommt das Öl."
+  },
+  {
+   "b": [
+    "giessen"
+   ],
+   "was": [
+    "Soße wird erst kurz vor dem Essen über den Salat gegeben"
+   ],
+   "t": "Die Soße erst kurz vor dem Essen darübergeben.",
+   "m": "Die Blätter stehen noch locker und frisch in der Schüssel.",
+   "w": "Zu früh angemacht fällt er zusammen."
+  }
+ ],
+ "zutaten": [
+  "junge Buchenblätter",
+  "Löwenzahn",
+  "Sauerklee",
+  "Essig",
+  "Öl",
+  "Salz"
+ ],
+ "falsch": [
+  "Sahne",
+  "alte dunkle Blätter",
+  "Mehl"
+ ],
+ "fragen": [
+  {
+   "f": "Wann kommt die Soße darüber?",
+   "o": [
+    {
+     "t": "gleich nach dem Waschen",
+     "n": "Dann fällt der Salat zusammen.",
+     "b": "welk"
+    },
+    {
+     "t": "erst kurz vor dem Essen",
+     "r": 1,
+     "b": "giessen"
+    }
+   ]
+  },
+  {
+   "f": "Welche Buchenblätter pflückst du?",
+   "o": [
+    {
+     "t": "weiche, hellgrüne",
+     "r": 1
+    },
+    {
+     "t": "große, dunkelgrüne",
+     "n": "Die sind zäh wie Leder."
+    },
+    {
+     "t": "braune vom Boden",
+     "n": "Die sind vom letzten Jahr."
+    }
+   ]
+  },
+  {
+   "f": "Die Blätter sind gewaschen. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "trocken schleudern",
+     "r": 1,
+     "b": "trocknen"
+    },
+    {
+     "t": "sofort die Soße",
+     "n": "Erst müssen sie trocken sein.",
+     "b": "giessen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie viel Sauerklee kommt hinein?",
+  "o": [
+   {
+    "t": "Nur ein paar Blättchen zum Würzen"
+   },
+   {
+    "t": "Eine große Schüssel voll",
+    "n": "Zu viel Oxalsäure ist nicht gut."
+   },
+   {
+    "t": "So viel wie Buchenblätter",
+    "n": "Er ist nur die Würze."
+   }
+  ]
+ }
+}

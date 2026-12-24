@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k1_quark_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein kleines Bündel frische Bärlauchblätter, eine Schale Quark, ein Kännchen Milch, Schälchen mit Salz und Pfeffer, eine leere Keramikschüssel, ein Löffel, ein Küchenmesser. Keine Hände
+2. k1_quark_waschen.png: Zwei Hände halten ein einzelnes breites, spitz-ovales Bärlauchblatt mit Stiel über eine Schüssel Wasser und sehen es an, daneben weitere Bärlauchblätter auf einem Leinentuch. Keine Blüten, keine anderen Pflanzen
+3. k1_quark_schneiden.png: Zwei Hände schneiden Bärlauchblätter auf einem Holzbrett mit einem Küchenmesser in feine Streifen
+4. k1_quark_ruehren.png: Eine Hand rührt weißen Quark mit einem Holzlöffel in einer Keramikschüssel glatt, daneben ein Kännchen Milch
+5. k1_quark_heben.png: Eine Hand rührt fein geschnittene grüne Kräuterstreifen, etwas Salz und gemahlenen Pfeffer in weißen Quark in einer Keramikschüssel
+6. k1_quark_grob.png: Eine Keramikschüssel mit weißem Quark, in dem ganze große Bärlauchblätter ungeschnitten stecken. Keine Hände
+7. k1_kbrot_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Stück Butter, ein kleines Bündel junge gezackte Löwenzahnblätter, ein halber Laib Bauernbrot, ein Schälchen Salz, eine leere Keramikschüssel, eine Gabel, ein Messer. Keine Hände
+8. k1_kbrot_butter.png: Eine Fingerspitze drückt eine leichte Delle in ein weiches Stück Butter in einer Keramikschüssel
+9. k1_kbrot_hacken.png: Zwei Hände hacken junge gezackte Löwenzahnblätter auf einem Holzbrett mit einem Küchenmesser sehr fein
+10. k1_kbrot_kneten.png: Eine Hand arbeitet mit einer Gabel fein gehackte grüne Blätter in weiche Butter in einer Keramikschüssel
+11. k1_kbrot_streichen.png: Zwei Hände streichen mit einem Messer dick grün gesprenkelte Kräuterbutter auf eine Scheibe Bauernbrot
+12. k1_kbrot_hart.png: Eine Keramikschüssel mit harten, kantigen Butterbrocken, zwischen denen lose gehackte grüne Blätter liegen, eine Gabel steckt darin. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie201_Pilzkorb.zip

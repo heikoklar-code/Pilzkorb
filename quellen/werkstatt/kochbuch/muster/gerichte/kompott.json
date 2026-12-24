@@ -1,0 +1,153 @@
+{
+ "name": "Waldbeeren-Kompott",
+ "dauer": "Etwa 25 Minuten und Zeit zum Abkühlen · für vier Personen",
+ "oma": "Die Himbeeren kommen ganz zuletzt, sonst zerfallen sie dir zu Mus.",
+ "lob": "Im Winter würdest du für so ein Schälchen weit laufen.",
+ "bereit": {
+  "zutaten": "Heidelbeeren, Brombeeren, Himbeeren, Wasser, Zucker, Speisestärke",
+  "geraete": "Topf, Sieb, Tasse, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "beerenkompott",
+  "bereit": "k1_kompott_bereit",
+  "verlesen": "k1_kompott_verlesen",
+  "aufkochen": "k1_kompott_aufkochen",
+  "koecheln": "k1_kompott_koecheln",
+  "staerke": "k1_kompott_staerke",
+  "heben": "k1_kompott_heben",
+  "mus": "k1_kompott_mus"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Waldbeeren werden verlesen und gewaschen"
+   ],
+   "t": "Die Beeren verlesen und waschen.",
+   "m": "Keine Stiele, keine matschigen Beeren, keine kleinen Mitesser.",
+   "w": "Die Himbeeren stellst du extra, sie kommen erst am Schluss."
+  },
+  {
+   "b": [
+    "aufkochen"
+   ],
+   "was": [
+    "Wasser und Zucker kochen im Topf auf"
+   ],
+   "t": "Wasser und Zucker aufkochen.",
+   "m": "Der Zucker ist verschwunden und es sprudelt.",
+   "w": "Lieber wenig Wasser, die Beeren geben noch Saft."
+  },
+  {
+   "b": [
+    "koecheln"
+   ],
+   "was": [
+    "Heidelbeeren und Brombeeren köcheln kurz mit"
+   ],
+   "t": "Heidelbeeren und Brombeeren kurz mitköcheln.",
+   "m": "Der Sud wird dunkelrot, einzelne Beeren platzen auf.",
+   "w": "Nur kurz, sie sollen noch Form haben."
+  },
+  {
+   "b": [
+    "staerke"
+   ],
+   "was": [
+    "kalt angerührte Stärke wird eingerührt"
+   ],
+   "t": "Die Stärke kalt anrühren, einrühren und kurz aufkochen.",
+   "m": "Der Saft wird sämig und klar.",
+   "w": "Stärke immer kalt anrühren, heiß gibt es Klumpen.",
+   "a": "Es spritzt leicht und ist sehr heiß."
+  },
+  {
+   "b": [
+    "heben"
+   ],
+   "was": [
+    "Himbeeren werden untergehoben"
+   ],
+   "t": "Den Topf vom Herd nehmen und die Himbeeren unterheben.",
+   "m": "Die Himbeeren liegen noch ganz im dunklen Saft.",
+   "w": "Vorsichtig heben, nicht rühren."
+  }
+ ],
+ "zutaten": [
+  "Heidelbeeren",
+  "Brombeeren",
+  "Himbeeren",
+  "Wasser",
+  "Zucker",
+  "Speisestärke"
+ ],
+ "falsch": [
+  "Salz",
+  "Butter",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Wie kommt die Stärke in den Topf?",
+   "o": [
+    {
+     "t": "trocken hineinschütten",
+     "n": "Dann gibt es Klumpen."
+    },
+    {
+     "t": "erst in kaltem Wasser anrühren",
+     "r": 1,
+     "b": "staerke"
+    }
+   ]
+  },
+  {
+   "f": "Welches Kompott ist richtig?",
+   "o": [
+    {
+     "t": "dieses",
+     "n": "Alles zu Mus gekocht.",
+     "b": "mus"
+    },
+    {
+     "t": "dieses",
+     "r": 1,
+     "b": "heben"
+    }
+   ]
+  },
+  {
+   "f": "Das Zuckerwasser kocht. Was kommt hinein?",
+   "o": [
+    {
+     "t": "die Himbeeren",
+     "n": "Die kommen ganz zuletzt.",
+     "b": "heben"
+    },
+    {
+     "t": "Heidelbeeren und Brombeeren",
+     "r": 1,
+     "b": "koecheln"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum kommen die Himbeeren zuletzt?",
+  "o": [
+   {
+    "t": "Sie sind so weich, dass sie sonst zerfallen"
+   },
+   {
+    "t": "Sie müssen roh bleiben, sonst sind sie giftig",
+    "n": "Gekocht sind sie nicht giftig."
+   },
+   {
+    "t": "Sie färben sonst nicht",
+    "n": "Farbe gibt es genug."
+   }
+  ]
+ }
+}

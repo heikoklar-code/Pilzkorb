@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k1_erdquark_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine kleine Schale mit winzigen roten Walderdbeeren, eine Schale Quark, ein Kännchen Milch, ein Glas Honig ohne Etikett, eine leere Keramikschüssel, ein Löffel, eine Gabel. Keine Hände
+2. k1_erdquark_verlesen.png: Eine Hand brauset winzige rote Walderdbeeren in einem Metallsieb sanft mit Wasser ab, daneben abgezupfte Stielchen
+3. k1_erdquark_ruehren.png: Eine Hand rührt Quark in einer Keramikschüssel glatt, während ein dünner Honigfaden hineinläuft
+4. k1_erdquark_druecken.png: Eine Hand zerdrückt mit einer Gabel ein paar winzige Walderdbeeren auf einem Teller, daneben die Schüssel mit weißem Quark
+5. k1_erdquark_obendrauf.png: Eine Hand legt eine winzige rote Walderdbeere auf hellrosa Quark in einer Keramikschüssel, schon mehrere ganze Beeren liegen obenauf
+6. k1_erdquark_brei.png: Eine Keramikschüssel mit gleichmäßig zermatschtem dunkelrosa Brei ohne eine einzige ganze Beere. Keine Hände
+7. k1_kompott_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Heidelbeeren, eine Schale Brombeeren, eine kleine Schale Himbeeren, ein Krug Wasser, ein Schälchen Zucker, ein Schälchen weiße Speisestärke, eine Tasse, ein leerer Topf, ein Kochlöffel. Keine Hände
+8. k1_kompott_verlesen.png: Zwei Hände verlesen Heidelbeeren und Brombeeren auf einem Leinentuch, daneben eine Schale mit Himbeeren
+9. k1_kompott_aufkochen.png: Klares Zuckerwasser sprudelt in einem gusseisernen Topf, eine Hand hält einen Kochlöffel. Keine Früchte
+10. k1_kompott_koecheln.png: Heidelbeeren und Brombeeren köcheln in dunkelrotem Saft in einem gusseisernen Topf, eine Hand rührt mit einem Holzlöffel
+11. k1_kompott_staerke.png: Eine Hand gießt aus einer Tasse milchig angerührte Stärke in einen Topf mit dunkelrotem Beerensaft, die andere rührt
+12. k1_kompott_heben.png: Eine Hand hebt mit einem Holzlöffel ganze hellrote Himbeeren unter dunkles Beerenkompott in einem Topf
+13. k1_kompott_mus.png: Ein Topf mit völlig zerkochtem, einheitlich braunrotem Beerenmus ohne erkennbare Früchte. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 13 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie203_Pilzkorb.zip

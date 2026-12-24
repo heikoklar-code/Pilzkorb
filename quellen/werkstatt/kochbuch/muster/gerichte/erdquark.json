@@ -1,0 +1,142 @@
+{
+ "name": "Walderdbeerquark",
+ "dauer": "Etwa 15 Minuten · für zwei Personen",
+ "oma": "Walderdbeeren sind klein, aber eine davon schmeckt wie zehn große.",
+ "lob": "Davon lasse ich mir gern einen Löffel stibitzen.",
+ "bereit": {
+  "zutaten": "Walderdbeeren, Quark, Milch, Honig",
+  "geraete": "Sieb, Schüssel, Löffel, Gabel"
+ },
+ "bilder": {
+  "fertig": "walderdbeer_quark",
+  "bereit": "k1_erdquark_bereit",
+  "verlesen": "k1_erdquark_verlesen",
+  "ruehren": "k1_erdquark_ruehren",
+  "druecken": "k1_erdquark_druecken",
+  "obendrauf": "k1_erdquark_obendrauf",
+  "brei": "k1_erdquark_brei"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Walderdbeeren werden vorsichtig verlesen und gewaschen"
+   ],
+   "t": "Die Erdbeeren vorsichtig verlesen und im Sieb waschen.",
+   "m": "Es sind keine Stiele, Blättchen oder matschigen Beeren mehr dabei.",
+   "w": "Nur sanft abbrausen, sie sind empfindlich.",
+   "a": "Waschen verringert das Risiko durch den Fuchsbandwurm, nimmt es aber nicht ganz weg. Ganz sicher ist nur Erhitzen."
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Quark wird mit Milch und Honig glatt gerührt"
+   ],
+   "t": "Quark mit Milch und Honig glatt rühren.",
+   "m": "Er ist cremig und hat keine Klümpchen.",
+   "w": "Honig nur ein wenig, die Beeren bringen selbst viel mit."
+  },
+  {
+   "b": [
+    "druecken"
+   ],
+   "was": [
+    "Beeren werden mit der Gabel zerdrückt und untergerührt"
+   ],
+   "t": "Ein paar Beeren mit der Gabel zerdrücken und unterrühren.",
+   "m": "Der Quark bekommt rosa Schlieren.",
+   "w": "So schmeckt jeder Löffel nach Erdbeere."
+  },
+  {
+   "b": [
+    "obendrauf"
+   ],
+   "was": [
+    "die schönsten Beeren werden obendrauf gelegt"
+   ],
+   "t": "Die schönsten Beeren obendrauf legen.",
+   "m": "Die Beeren liegen ganz und rot auf dem hellen Quark.",
+   "w": "Das Auge isst mit."
+  }
+ ],
+ "zutaten": [
+  "Walderdbeeren",
+  "Quark",
+  "Milch",
+  "Honig"
+ ],
+ "falsch": [
+  "Salz",
+  "Zwiebel",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Beeren sind verlesen. Was machst du mit dem Quark?",
+   "o": [
+    {
+     "t": "die Beeren trocken obendrauf legen",
+     "n": "Erst wird der Quark angerührt.",
+     "b": "obendrauf"
+    },
+    {
+     "t": "mit Milch und Honig glatt rühren",
+     "r": 1,
+     "b": "ruehren"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Quark ist gelungen?",
+   "o": [
+    {
+     "t": "dieser",
+     "n": "Alles zermatscht, keine Beere mehr zu sehen.",
+     "b": "brei"
+    },
+    {
+     "t": "dieser",
+     "r": 1,
+     "b": "obendrauf"
+    }
+   ]
+  },
+  {
+   "f": "Was bringt das Waschen gegen den Fuchsbandwurm?",
+   "o": [
+    {
+     "t": "Es senkt das Risiko, aber nicht auf null",
+     "r": 1
+    },
+    {
+     "t": "Damit ist jede Gefahr weg",
+     "n": "Ganz sicher ist nur Erhitzen."
+    },
+    {
+     "t": "Gar nichts, Einfrieren hilft besser",
+     "n": "Einfrieren in der Küche tötet die Eier nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum zerdrückst du nur einen Teil der Beeren?",
+  "o": [
+   {
+    "t": "Zum Geschmack und damit noch ganze zum Schmücken bleiben"
+   },
+   {
+    "t": "Zerdrückte Beeren sind giftig",
+    "n": "Nein, sie sind gut."
+   },
+   {
+    "t": "Ganze Beeren machen den Quark hart",
+    "n": "Das tun sie nicht."
+   }
+  ]
+ }
+}

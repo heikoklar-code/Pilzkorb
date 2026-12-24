@@ -1,0 +1,145 @@
+{
+ "name": "Wildkräuter-Salat",
+ "dauer": "Etwa 20 Minuten · für zwei Personen",
+ "oma": "Eine Handvoll Wildes unter viel Zahmes, so fängt man an.",
+ "lob": "Jetzt hast du Wiese und Garten in einer Schüssel.",
+ "bereit": {
+  "zutaten": "Löwenzahn, Spitzwegerich, Kopfsalat, Essig, Öl, Salz, Zucker",
+  "geraete": "Schüssel, Sieb, kleines Glas, Löffel"
+ },
+ "bilder": {
+  "fertig": "wildkraeuter_salat",
+  "bereit": "k1_wildsalat_bereit",
+  "verlesen": "k1_wildsalat_verlesen",
+  "waschen": "k1_wildsalat_waschen",
+  "zupfen": "k1_wildsalat_zupfen",
+  "mischen": "k1_wildsalat_mischen",
+  "viel": "k1_wildsalat_viel"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Wildkräuter werden auf einem Tuch verlesen"
+   ],
+   "t": "Die Kräuter verlesen: Nur was du sicher kennst, bleibt.",
+   "m": "Jedes Blatt, das übrig bleibt, kannst du beim Namen nennen.",
+   "w": "Welke und angefressene Blätter legst du gleich weg.",
+   "a": "Was du nicht sicher erkennst, kommt weg. Nicht neben Straßen oder Hundewegen sammeln."
+  },
+  {
+   "b": [
+    "waschen"
+   ],
+   "was": [
+    "Kräuter und Salat tropfen im Sieb ab"
+   ],
+   "t": "Alles waschen und abtropfen lassen.",
+   "m": "Es tropft nichts mehr aus dem Sieb.",
+   "w": "Lieber zweimal waschen als einmal Sand beißen."
+  },
+  {
+   "b": [
+    "zupfen"
+   ],
+   "was": [
+    "Kräuter werden klein gezupft"
+   ],
+   "t": "Die Kräuter klein zupfen.",
+   "m": "Kein Stück ist größer als ein Daumennagel.",
+   "w": "So verteilt sich das Herbe gut unter dem Salat."
+  },
+  {
+   "b": [
+    "mischen"
+   ],
+   "was": [
+    "Kräuter, Kopfsalat und Soße werden gemischt"
+   ],
+   "t": "Mit Kopfsalat und Soße aus Essig, Öl, Salz und etwas Zucker mischen.",
+   "m": "Jedes Blatt glänzt ein wenig.",
+   "w": "Erst kurz vor dem Essen mischen."
+  }
+ ],
+ "zutaten": [
+  "Löwenzahn",
+  "Spitzwegerich",
+  "Kopfsalat",
+  "Essig",
+  "Öl",
+  "Salz",
+  "Zucker"
+ ],
+ "falsch": [
+  "Butter",
+  "Grieß",
+  "Zimt"
+ ],
+ "fragen": [
+  {
+   "f": "Du kommst mit dem Korb herein. Was zuerst?",
+   "o": [
+    {
+     "t": "alles klein zupfen",
+     "n": "Erst verlesen, sonst findest du Falsches nicht mehr.",
+     "b": "zupfen"
+    },
+    {
+     "t": "Blatt für Blatt verlesen",
+     "r": 1,
+     "b": "verlesen"
+    }
+   ]
+  },
+  {
+   "f": "Welche Schüssel passt für den Anfang?",
+   "o": [
+    {
+     "t": "diese",
+     "n": "Fast nur Wildes schmeckt sehr herb.",
+     "b": "viel"
+    },
+    {
+     "t": "diese",
+     "r": 1,
+     "b": "mischen"
+    }
+   ]
+  },
+  {
+   "f": "Wo sammelst du nicht?",
+   "o": [
+    {
+     "t": "am Straßenrand und an Hundewegen",
+     "r": 1
+    },
+    {
+     "t": "auf der ungedüngten Wiese hinter dem Haus",
+     "n": "Dort kannst du gut sammeln."
+    },
+    {
+     "t": "im eigenen Garten",
+     "n": "Dort kannst du gut sammeln."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie viel Wildes nimmst du beim ersten Mal?",
+  "o": [
+   {
+    "t": "Eine Handvoll unter viel Kopfsalat"
+   },
+   {
+    "t": "Nur Wildkräuter",
+    "n": "Das ist sehr herb."
+   },
+   {
+    "t": "Ein einziges Blatt",
+    "n": "Davon schmeckst du nichts."
+   }
+  ]
+ }
+}
