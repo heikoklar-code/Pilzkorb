@@ -224,7 +224,7 @@ Kochbuch Gruppe C4 (Stufe 2): 42 Bereitlege-, Schritt- und Falsch-Bilder `k2_*` 
 Kochbuch Gruppe C6 (Stufe 3): 35 Bereitlege- und Schrittbilder `k3_*` für Barsch mit Pfifferlingen, Parasol-Schnitzel, Löwenzahnsalat mit Speck, Hollerküchle, Pfifferling-Nudeln, Kräuter-Frikadellen. Keine Artbilder. Noch nicht bestellt. Serie 224 bleibt frei.
 
 ## Serie 217 bis 219 (24.12.2026)
-Kochbuch Gruppe C5 (Stufe 3): 36 Bereitlege-, Schritt- und Falsch-Bilder `k3_*` für Pilzpfanne mit Bärlauch, Pilz-Bratkartoffeln, Kartoffelpuffer, Heidelbeer-Pfannkuchen, Gebratene Rotaugen, Forelle mit Bärlauchbutter. Keine Artbilder. Am 24.12. bestellt. Serie 220 bleibt frei.
+Kochbuch Gruppe C5 (Stufe 3): 36 Bereitlege-, Schritt- und Falsch-Bilder `k3_*` für Pilzpfanne mit Bärlauch, Pilz-Bratkartoffeln, Kartoffelpuffer, Heidelbeer-Pfannkuchen, Gebratene Rotaugen, Forelle mit Bärlauchbutter. Keine Artbilder. Am 24.12. bestellt und erhalten. Serie 220 bleibt frei.
 
 ## Serie 240 (24.12.2026)
 Drei Ersatzbilder Frühlingssalat (Buchenblätter mit glattem Rand), Kochbuch Gruppe C1. Keine Artbilder. Vom Nutzer freigegeben, abgeholt; Rand wieder gezähnt, nicht eingebunden.
