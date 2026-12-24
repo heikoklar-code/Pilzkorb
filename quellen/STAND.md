@@ -28,6 +28,7 @@ Zuletzt geändert: 24.12.2026
 - Paket r43 gebaut aus Commit 0325efc (alles seit r41, ersetzt r42; rote Punkte an Figur/Gegenstand), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Paket r44 gebaut aus Commit ab8f275 (alles seit r41, ersetzt r42/r43): Kopfzeile verdeckt nichts mehr, „Weiter“ als Raum-Knopf in der Stube, Hinweis im Haus weg, Zutaten kaufen (Küche und Markt), weichgezeichneter Hintergrund. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Paket r45 gebaut aus Commit 23c1d6e (alles seit r41, ersetzt r44): vertiefte Naturkunde-Texte der 155 älteren Arten eingebaut, Heilkunde-Korrekturen Stufe 5, Tiere nach Monaten. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
+- Paket r46 gebaut aus Commit fd85bd8 (alles seit r41, ersetzt r45): Heilkunde Stufe 5 zum Durchspielen (12 Seiten), Kacheln ohne weißen Grund, Versionsnummer auf der Startseite. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Entpacken bei all-inkl: Das WebFTP hat kein „Entpacken“. Weg, der ging: `quellen/umzug/entpacken.php` (ZIP-Namen darin anpassen) neben die ZIP hochladen und einmal im Browser öffnen; beides löscht sich selbst.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
