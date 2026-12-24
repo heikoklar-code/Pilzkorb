@@ -80,16 +80,16 @@ Quellen: Landesamt für Landwirtschaft Sachsen, Flyer „Invasive Krebse“ (Tro
 Quellen: LfU Bayern, Merkblatt „Signalkrebs“; Bundesamt für Lebensmittelsicherheit und Veterinärwesen (Schweiz) „Krebspest“; Eidg. Forschungsanstalt WSL, Factsheet „Krebspest“ (Auf der Maur 2022); Tierschutz-Schlachtverordnung § 12 Abs. 11; LMTVet Bremen, Info 25 „Hummer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. An manchen Bächen baut man **Krebssperren**: glatte Stufen, die Krebse nicht hinaufklettern können. Sie halten den **Signalkrebs** von den letzten Edelkrebs-Beständen weiter oben fern. Hier muss man abwägen, denn Fische brauchen eigentlich **durchgängige** Bäche.
+1. **Krebssperren**, glatte Stufen, die Krebse nicht erklettern können, halten den **Signalkrebs** von den letzten Edelkrebsen weiter oben fern. Man muss abwägen, denn Fische brauchen eigentlich **durchgängige** Bäche.
    - Frage: Wozu dient eine Krebssperre im Bach?
-   - ✔ Sie hält den Signalkrebs von den Edelkrebsen fern. · ✘ Sie fängt Krebse zum Essen. · ✘ Sie staut Wasser zum Baden.
-2. **Funde melden** hilft: Mit Fotos von Edelkrebsen, Signalkrebsen und toten Krebsen erfahren die Fachstellen, wo es noch Edelkrebse gibt und wo die Krebspest droht. Nur so kann man die letzten Bestände rechtzeitig schützen.
-   - Frage: Warum lohnt es sich, Krebsfunde einer Fachstelle zu melden?
-   - ✔ So weiß man, wo Edelkrebse leben und wo Gefahr droht. · ✘ Dafür bekommt man den Krebs geschenkt. · ✘ Das bringt nichts.
-3. Edelkrebse werden heute an manchen Stellen **wieder angesiedelt**. Das geht nur mit **Genehmigung**, mit Tieren aus **gesunden, krebspestfreien** Beständen und nur in Gewässern, in denen **keine amerikanischen Krebse** leben.
-   - Frage: Was braucht man, um Edelkrebse wieder anzusiedeln?
-   - ✔ Genehmigung, gesunde Tiere und ein Gewässer ohne amerikanische Krebse · ✘ nur einen Eimer und gutes Wetter · ✘ ein Gewässer voller Signalkrebse
+   - ✔ Sie hält den Signalkrebs von den Edelkrebsen fern. · ✘ Sie sammelt die Edelkrebse für den Fang ein. · ✘ Sie staut Wasser, damit die Krebse wärmer leben.
+2. Zeichen für die **Krebspest**: Krebse laufen am Tag, kratzen sich oft, die **Scheren hängen schlaff**, manche liegen auf dem Rücken. Sofort die Fachstelle anrufen: Sicher ist nur ein **Labortest an ganz frischen Tieren**, möglichst höchstens 6 Stunden tot. Die Sporen überleben im Wasser oder feuchten Schlamm **bis zu 16 Tage**.
+   - Frage: Warum muss man bei Verdacht auf Krebspest schnell anrufen?
+   - ✔ Nur ganz frische Tiere lassen sich sicher im Labor prüfen. · ✘ Tote Krebse sind nach einer Stunde für Menschen giftig. · ✘ Die Krankheit heilt nur, wenn man noch am selben Tag füttert.
+3. Eine **Wiederansiedlung** geht nur mit **Genehmigung**, mit **gesunden** Tieren und in Gewässern **ohne amerikanische Krebse**. Außerdem braucht es genug Wärme: Erreicht das Wasser im Sommer nicht **zwei bis drei Monate etwa 16 Grad**, vermehren sich die Edelkrebse schlecht.
+   - Frage: Was braucht ein Gewässer, damit sich angesiedelte Edelkrebse vermehren?
+   - ✔ keine amerikanischen Krebse und genug Sommerwärme · ✘ eiskaltes Wasser und viele große Raubfische · ✘ möglichst viele Signalkrebse als Gesellschaft
 
-Quellen: Regierungspräsidien Baden-Württemberg, Handlungsleitfaden „Krebssperren“ (2018); LfU Bayern, Pressemitteilung 32/2025 und „Flusskrebse“; HLNUG Hessen, Krebssperren-Expertise (2017); LfU Bayern, Pressemitteilung 28/24; BfN, Natura-2000-Steckbrief Edelkrebs.
+Quellen: Regierungspräsidien Baden-Württemberg, Leitfaden „Krebssperren“ (2018); Sächsische Fischereibehörde, „Krebspest“ (2022); LfU Bayern, Merkblatt „Edelkrebs“; Wikipedia „Edelkrebs“ (Sommerwärme).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

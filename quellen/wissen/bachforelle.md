@@ -41,17 +41,17 @@ Quellen: NABU „Die Bachforelle im Porträt“; Landesanstalt für Umwelt Baden
 Quellen: NABU „Die Forellen sind Fische des Jahres 2013“; Kanton Solothurn „Fischarten erkennen“; Anglerverband Niedersachsen, Artenblatt „Regenbogenforelle“; LANUV NRW, Info 58.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Warmes Wasser enthält **weniger Sauerstoff**. In heißen, trockenen Sommern wird es für Forellen eng. **Bäume und Sträucher am Ufer** spenden Schatten und halten das Wasser kühl.
+1. Warmes Wasser enthält **weniger Sauerstoff**. **Bäume am Ufer** spenden Schatten, und der bewachsene **Gewässerrandstreifen** (außerorts meist 5 Meter, ⚠ je nach Land anders) hält Dünger und Erde fern.
    - Frage: Warum sind Bäume am Bachufer wichtig für die Forelle?
-   - ✔ Ihr Schatten hält das Wasser kühl und sauerstoffreich. · ✘ Die Forelle frisst die Blätter. · ✘ Sie hält das Wasser warm für die Eier.
-2. Feine Erde und Sand, die zum Beispiel bei Regen von Äckern in den Bach gespült werden, **verstopfen die Lücken im Kies**. Dann kommt kein frisches Wasser mehr an die Eier, und sie **ersticken**.
+   - ✔ Ihr Schatten hält das Wasser kühl und sauerstoffreich. · ✘ Ihre Wurzeln wärmen das Wasser für die Eier im Kies. · ✘ Ihre Blätter sind das wichtigste Futter der Forelle.
+2. Feine Erde und Sand, die etwa bei Regen von Äckern in den Bach gespült werden, **verstopfen die Lücken im Kies**. Dann kommt kein frisches Wasser mehr an die Eier, und sie **ersticken**.
    - Frage: Warum schadet Schlamm im Kies den Forelleneiern?
-   - ✔ Er verstopft die Lücken, die Eier bekommen keinen Sauerstoff. · ✘ Er macht die Eier zu schwer zum Schwimmen. · ✘ Schlamm ist das Lieblingsfutter der Eier.
-3. Die Forelle frisst vor allem **Insekten und ihre Larven**, die im Bach leben oder ins Wasser fallen, und größere Tiere auch kleine Fische. Wo viele Larven von Köcherfliegen, Steinfliegen und Eintagsfliegen leben, ist das Wasser meist sauber.
-   - Frage: Wovon ernährt sich die Bachforelle vor allem?
-   - ✔ von Insekten und ihren Larven · ✘ von Wasserpflanzen · ✘ von Brotkrumen und Körnern
+   - ✔ Er verstopft die Lücken, die Eier bekommen keinen Sauerstoff. · ✘ Er drückt die Eier zusammen, bis die Schale zerbricht. · ✘ Er lockt Würmer an, die alle Eier sofort auffressen.
+3. Zum Laichen wandern Forellen **bachaufwärts**, doch Wehre, Abstürze und Rohre versperren oft den Weg. In Deutschland wurden rund **55 000 solcher Querbauwerke** gezählt. **Fischtreppen** und **Umgehungsbäche** öffnen den Weg wieder.
+   - Frage: Wozu baut man an einem Wehr eine Fischtreppe?
+   - ✔ damit Fische wieder bachaufwärts wandern können · ✘ damit das Wasser dort schneller abfließen kann · ✘ damit Angler die Fische dort leichter fangen
 
-Quellen: NABU „Die Bachforelle im Porträt“; TU München, Pressemitteilung zu Kieslaichern und Feinsediment (2004); KEA-BW „Steckbrief Bachforelle“.
+Quellen: Wasserhaushaltsgesetz § 34 und § 38; TU München, Pressemitteilung zu Kieslaichern und Feinsediment (2004); Umweltbundesamt „Gewässerdurchgängigkeit“; Antwort der Bundesregierung an den Bundestag (Querbauwerke).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein gefangener Fisch, den man behalten darf, wird **sofort betäubt**, mit einem kräftigen Schlag auf den Kopf. Gleich danach wird er **getötet und ausgeblutet**, meist mit einem Schnitt durch die Kiemen. So schreibt es die Tierschutz-Schlachtverordnung vor.
@@ -67,29 +67,29 @@ Quellen: NABU „Die Bachforelle im Porträt“; TU München, Pressemitteilung z
 Quellen: Tierschutz-Schlachtverordnung § 12 und Anlage 1; Wissenschaftlicher Dienst des Bundestags WD 8 - 010/25 (Betäubung von Fischen); LANUV NRW, Info 58 „Forellen für die Küche vorbereiten“; Manthey-Karl u. a. (2007) „Verarbeitung von Forellen, Teil 2“ (orgprints.org).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Für die alte Zubereitung **„Forelle blau“** braucht man einen **ganz frischen** Fisch. Die **Schleimschicht** auf der Haut darf man nicht abwaschen oder abreiben, denn sie färbt sich im Essigsud blau. Man lässt den Fisch im Sud **sanft gar ziehen**, nicht sprudelnd kochen.
+1. Für die alte Zubereitung **„Forelle blau“** braucht man einen **ganz frischen** Fisch. Die **Schleimschicht** auf der Haut darf man nicht abreiben, denn sie färbt sich im Essigsud blau. Der Fisch soll **sanft gar ziehen**, nicht sprudelnd kochen.
    - Frage: Was muss man bei der „Forelle blau“ beachten?
-   - ✔ ganz frischer Fisch, Schleimschicht nicht abwaschen · ✘ den Fisch vorher gründlich abschrubben · ✘ den Fisch erst einige Tage lagern
-2. Die alte Händlerregel stimmt: **Frischen Fisch erkennt man an den Augen**. Sie sind klar und gewölbt, die Kiemen hellrot, und er riecht frisch. **Trübe, eingesunkene Augen**, schmierige, bräunliche Kiemen und starker Geruch zeigen alten Fisch.
-   - Frage: Woran erkennst du, dass ein Fisch nicht mehr frisch ist?
-   - ✔ trübe, eingesunkene Augen und schmierige Kiemen · ✘ klare, gewölbte Augen · ✘ hellrote Kiemen
-3. Früher ließ man gefangene Fische oft an Land **zappeln und ersticken**. Das ist eine **Tierquälerei** und heute verboten. Richtig ist: gleich nach dem Fang betäuben und töten, nicht erst nach Stunden.
+   - ✔ frischen Fisch nehmen und die Schleimschicht nicht abreiben · ✘ den Fisch gründlich abschrubben und dann stark kochen · ✘ den Fisch einige Tage lagern und dann in Fett backen
+2. „**Mehr eingesetzte Fische, mehr Fang**“ ist zu einfach gedacht. Fische **fremder Herkunft** passen oft schlechter zum Bach und können den angepassten heimischen Stamm schwächen. Zuerst braucht es Kies, Verstecke und freie Wege.
+   - Frage: Warum kann Besatz mit fremden Forellen schaden?
+   - ✔ Sie können den angepassten heimischen Stamm schwächen. · ✘ Sie werden nie groß und bleiben für immer Jungfische. · ✘ Sie vertreiben alle Insekten aus dem ganzen Bach.
+3. Früher ließ man gefangene Fische oft an Land **zappeln und ersticken**. Das ist **Tierquälerei** und heute verboten. Richtig ist: gleich nach dem Fang betäuben und töten.
    - Frage: Was ist an der alten Gewohnheit falsch, Fische an Land ersticken zu lassen?
-   - ✔ Das ist Tierquälerei und verboten. · ✘ Nichts, so bleiben sie frischer. · ✘ Es ist nur bei großen Fischen verboten.
+   - ✔ Es ist Tierquälerei und heute verboten. · ✘ Das Fleisch wird davon innerhalb von Minuten giftig. · ✘ Es ist nur bei Fischen unter dem Mindestmaß verboten.
 
-Quellen: Knorr und Küchengötter, Rezepte „Forelle blau“; BfR-Merkblatt „Wie frisch ist der Fisch? Kennzeichen von frischen Fischen“; Tierschutz-Schlachtverordnung § 12 Abs. 10; ZVL Jena „Tierschutz bei der Schlachtung von Fischen“.
+Quellen: Knorr und Küchengötter, Rezepte „Forelle blau“; Hessisches Umweltministerium, Faltblatt zur Atlantischen Forelle; Tierschutz-Schlachtverordnung § 12.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Zum Laichen wandern Forellen **bachaufwärts**. Wehre, Abstürze und Rohre versperren ihnen oft den Weg. In Deutschland wurden einmal rund **55 000 solcher Querbauwerke** gezählt. **Fischtreppen** und naturnahe **Umgehungsbäche** öffnen den Weg wieder. Das Wasserhaushaltsgesetz verlangt, dass Bäche durchgängig bleiben oder es wieder werden.
-   - Frage: Wozu baut man an einem Wehr eine Fischtreppe?
-   - ✔ damit Fische wieder bachaufwärts wandern können · ✘ damit Angler leichter ans Wasser kommen · ✘ damit das Wasser schneller fließt
-2. Siehst du **tote Fische** im Wasser treiben, Schaum, ölige Schlieren oder merkwürdige Färbung? Dann **sofort die Polizei (110) oder Feuerwehr (112)** anrufen und sagen, wo es ist. Je schneller jemand kommt, desto eher findet man die Ursache.
+1. Fachleute zählen den Nachwuchs an den **Laichgruben**: helle Flecken im algenbewachsenen Kies, etwa **dreieinhalbmal so lang wie das Weibchen**. Man sucht sie von November bis Januar **vom Ufer aus**, ohne hineinzutreten. Ob wirklich Junge schlüpfen, zeigt erst eine spätere Kontrolle.
+   - Frage: Woran erkennt man eine frische Laichgrube der Forelle?
+   - ✔ an einem hellen Fleck im dunklen Kies · ✘ an einem Haufen aus Blättern und Ästen · ✘ an einem Schaumteppich auf dem Wasser
+2. Werden Forellen im Sommer träge, sehr dunkel, mit **blassen Kiemen** und dickem Bauch, kann das die **Nierenkrankheit PKD** sein. Sie bricht aus, wenn das Wasser **zwei bis drei Wochen über 15 Grad** hat. Melde solche Fische der Fischereiberatung, für Menschen ist die Krankheit ungefährlich.
+   - Frage: Wann bricht die Forellenkrankheit PKD meist aus?
+   - ✔ wenn das Wasser wochenlang über 15 Grad warm ist · ✘ wenn der Bach im Winter eine Eisdecke bekommt · ✘ wenn nach Regen viel kaltes Wasser nachfließt
+3. Siehst du **tote Fische** treiben, Schaum, ölige Schlieren oder merkwürdige Färbung? Dann **sofort Polizei (110) oder Feuerwehr (112)** anrufen und den Ort nennen, damit man die Ursache noch findet.
    - Frage: Was tust du, wenn viele tote Fische im Bach treiben?
-   - ✔ sofort Polizei oder Feuerwehr anrufen und den Ort nennen · ✘ die Fische einsammeln und essen · ✘ ein paar Tage abwarten, ob es besser wird
-3. Im Außenbereich gibt es an Bächen einen **Gewässerrandstreifen** von **5 Metern**. Dort soll das Ufer bewachsen bleiben. So gelangen weniger Dünger und Erde ins Wasser. ⚠ Die Bundesländer dürfen davon abweichen.
-   - Frage: Wozu dient der Gewässerrandstreifen am Bach?
-   - ✔ Er hält Dünger und Erde vom Wasser fern. · ✘ Er ist ein Parkplatz für Angler. · ✘ Dort darf man besonders viel düngen.
+   - ✔ sofort Polizei oder Feuerwehr anrufen und den Ort nennen · ✘ die Fische einsammeln und zu Hause entsorgen · ✘ einige Tage abwarten, ob sich der Bach von selbst erholt
 
-Quellen: Wasserhaushaltsgesetz § 34 und § 38; Umweltbundesamt „Gewässerdurchgängigkeit, Schutz der Fischpopulation“; Antwort der Bundesregierung an den Bundestag (rund 55 000 Querbauwerke, vom Umweltbundesamt erfasst); LfU Bayern „Fischsterben“; Hamburg, Merkblatt „Fischsterben“.
+Quellen: Kanton Aargau, Forellen-Laichplatzkartierung (2015); Schweizer Bundesamt für Lebensmittelsicherheit und Veterinärwesen „Proliferative Nierenkrankheit“; LfU Bayern „Fischsterben“; Hamburg, Merkblatt „Fischsterben“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

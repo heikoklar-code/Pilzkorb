@@ -41,15 +41,15 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Äsche“ (Name).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Äsche wurde 2011 **Fisch des Jahres**, weil sie zu den ersten Fischen gehört, die verschwinden, wenn sich ein Fluss verschlechtert. Wo es Äschen gibt, ist der Fluss meist noch in gutem Zustand.
-   - Frage: Was zeigt es, wenn in einem Fluss viele Äschen leben?
-   - ✔ Der Fluss ist meist noch in gutem Zustand. · ✘ Das Wasser ist verschmutzt. · ✘ Der Fluss trocknet bald aus.
-2. Zwei Gefahren für die Eier: **feiner Schlamm**, der die Kieslücken verstopft, und **Schwall** von Wasserkraftwerken. Dabei steigt und fällt der Wasserstand schnell. Eier und Larven werden fortgespült oder fallen trocken.
+1. Die Äsche gehört zu den ersten Fischen, die verschwinden, wenn sich ein Fluss verschlechtert. Darum gilt sie als **Zeigerart**: Ein Fluss, in dem sich Äschen noch **selbst vermehren**, ist meist in gutem Zustand.
+   - Frage: Was zeigt es, wenn sich Äschen in einem Fluss selbst vermehren?
+   - ✔ Der Fluss ist meist noch in gutem Zustand. · ✘ Das Wasser ist stark mit Dünger belastet. · ✘ Der Fluss wird in Kürze austrocknen.
+2. Zwei Gefahren für die Eier: **feiner Schlamm**, der die Kieslücken verstopft, und **Schwall** von Wasserkraftwerken. Dabei steigt und fällt der Wasserstand schnell, Eier und Larven werden fortgespült oder fallen trocken.
    - Frage: Warum schadet ein schnell wechselnder Wasserstand der Äsche?
-   - ✔ Eier und Larven werden fortgespült oder fallen trocken. · ✘ Die Äsche bekommt davon Schluckauf. · ✘ Das Wasser wird dadurch zu salzig.
-3. Weil Äschen **frei in der Strömung** und in Gruppen schwimmen, sind sie für den **Kormoran** leichte Beute. Ein Kormoran frisst im Durchschnitt etwa **500 Gramm Fisch am Tag**. Vor allem im Winter kann das kleine Bestände stark treffen.
+   - ✔ Eier und Larven werden fortgespült oder fallen trocken. · ✘ Das Wasser wird dabei salzig und brennt in den Kiemen. · ✘ Die Eltern finden ihre eigenen Eier nicht mehr wieder.
+3. Weil Äschen **frei in der Strömung** und in Gruppen stehen, sind sie für den **Kormoran** leichte Beute. Er frisst etwa **500 Gramm Fisch am Tag**, was kleine Bestände vor allem im Winter stark trifft.
    - Frage: Warum sind Äschen für den Kormoran leichte Beute?
-   - ✔ Sie schwimmen frei in der Strömung statt sich zu verstecken. · ✘ Sie springen ihm ins Nest. · ✘ Sie schlafen nachts an Land.
+   - ✔ Sie stehen frei in der Strömung statt sich zu verstecken. · ✘ Sie schlafen nachts an der flachen Wasseroberfläche. · ✘ Sie sind zu schwer, um schnell wegschwimmen zu können.
 
 Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief Äsche“; LfL Bayern, Information zum Kormoran (a76) und Fischzustandsbericht 2024; Bayerischer Landtag, Antwort auf Schriftliche Anfrage 19/8178.
 
@@ -67,29 +67,29 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 Quellen: Anlage zu § 11 AVBayFiG und § 11 AVBayFiG (Regeln im Erlaubnisschein); BfR „Fangen Sie sich nichts ein: Verbrauchertipps im Umgang mit Fisch“; BfR-Merkblatt „Wie frisch ist der Fisch?“; Tierschutz-Schlachtverordnung § 12. ⚠ Das Schuppen ist allgemeines Küchenwissen, eine eigene Behördenquelle dazu habe ich nicht gefunden.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Anglerregel lautet: **Im Frühjahr nicht über Kiesbänke waten.** Sie stimmt. Unter den Füßen liegen dann Äschen-Eier und Larven im Kies, und jeder Schritt kann sie zerdrücken. ⚠ Im Schweizer Kanton Aargau ist das Betreten der Laichplätze von Dezember bis April sogar verboten.
+1. Eine alte Anglerregel stimmt: **Im Frühjahr nicht über Kiesbänke waten.** Dann liegen Eier und Larven im Kies, und jeder Schritt kann sie zerdrücken. ⚠ Im Schweizer Kanton Aargau ist das Betreten der Laichplätze von Dezember bis April verboten.
    - Frage: Warum soll man im Frühjahr nicht über Kiesbänke im Fluss waten?
-   - ✔ Dort liegen Eier und Larven im Kies. · ✘ Weil der Kies im Frühjahr giftig ist. · ✘ Weil man sonst nasse Füße bekommt.
-2. Früher setzte man oft Äschen aus **weit entfernten Zuchten** ein, um Flüsse aufzufüllen. Heute weiß man: Die Äschen jedes Flussgebiets sind an ihr Wasser angepasst. Besatz soll darum nur mit Fischen **aus demselben Flussgebiet** geschehen, und nur durch den Fischereiberechtigten.
+   - ✔ Dort liegen Eier und Larven im Kies. · ✘ Der Kies ist dann besonders scharfkantig. · ✘ Die Fische greifen dann die Beine an.
+2. Früher füllte man Flüsse oft mit Äschen aus **weit entfernten Zuchten** auf. Die Äschen jedes Flussgebiets sind aber an ihr Wasser angepasst, darum soll Besatz nur mit Fischen **aus demselben Flussgebiet** und nur durch den Fischereiberechtigten geschehen.
    - Frage: Mit welchen Äschen sollte man einen Fluss besetzen?
-   - ✔ mit Äschen aus demselben Flussgebiet · ✘ mit irgendwelchen Äschen aus dem Zoohandel · ✘ mit Äschen aus einem anderen Erdteil
-3. Oft hört man: „Am Äschen-Rückgang ist **nur der Kormoran** schuld.“ Das stimmt so nicht. Fachleute nennen **mehrere Ursachen** zusammen: Schlamm im Kies, Wasserkraft, Wehre, warmes Wasser und auch fressende Vögel. Wer helfen will, muss an allen Stellen ansetzen.
+   - ✔ mit Äschen aus demselben Flussgebiet · ✘ mit den größten Äschen aus fernen Zuchten · ✘ mit Äschen aus möglichst vielen Ländern
+3. Oft hört man: „Am Äschen-Rückgang ist **nur der Kormoran** schuld.“ So stimmt das nicht: Fachleute nennen **mehrere Ursachen** zusammen, etwa Schlamm im Kies, verbaute Ufer, Wehre, warmes Wasser und fressende Vögel.
    - Frage: Was ist am Satz „Nur der Kormoran ist schuld“ falsch?
-   - ✔ Es gibt mehrere Ursachen zusammen. · ✘ Der Kormoran frisst gar keine Fische. · ✘ Äschen werden in Wahrheit immer mehr.
+   - ✔ Es wirken mehrere Ursachen zusammen. · ✘ Der Kormoran frisst in Wahrheit keine Fische. · ✘ Die Äschen werden in Wahrheit immer mehr.
 
-Quellen: Kanton Aargau, Infoblatt „Laichgebiete“ und Inventar der Laichgebiete von Äsche und Forelle; Bezirksregierung Düsseldorf, Abschlussbericht „Äschengenetik NRW“ (2020); KEA-BW „Steckbrief Äsche“; LBV Positionspapier Fischerei (2017).
+Quellen: Kanton Aargau, Infoblatt „Laichgebiete“; Bezirksregierung Düsseldorf, Abschlussbericht „Äschengenetik NRW“ (2020); KEA-BW „Steckbrief Äsche“; LfL Bayern, Fischzustandsbericht 2024.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Äschen wandern zwischen Laichplätzen, Futterplätzen und Winterplätzen. **Wehre** zerschneiden ihren Fluss. **Fischtreppen** und **Umgehungsbäche** an Wehren und Wasserkraftwerken helfen ihnen, die Stücke wieder zu verbinden.
-   - Frage: Was hilft der Äsche an einem Wehr?
-   - ✔ eine Fischtreppe oder ein Umgehungsbach · ✘ ein höheres Wehr · ✘ ein Zaun im Wasser
-2. Arbeiten im und am Fluss, zum Beispiel Baggern oder Kies entnehmen, sollen **nicht zwischen März und Mitte Juni** stattfinden. Dann laichen die Äschen, und Eier und Larven liegen im Kies.
-   - Frage: Wann sollen keine Bauarbeiten im Äschenfluss stattfinden?
-   - ✔ von März bis Mitte Juni · ✘ im November · ✘ nur an Feiertagen
-3. **Naturnahe Flüsse** mit lockerem Kies, Totholz und flachen und tiefen Stellen helfen der Äsche am meisten. Wo Flüsse **renaturiert** werden, das heißt wieder natürlicher gestaltet, kommen Äschen oft zurück.
-   - Frage: Was hilft der Äsche am meisten?
-   - ✔ naturnahe Flüsse mit lockerem Kies · ✘ Flüsse in glatten Betonrinnen · ✘ möglichst viele Staustufen
+1. Das Weibchen drückt die Eier nur **3 bis 7 cm tief** in den Kies, die Laichgrube ist als **heller Fleck** von 20 bis 30 cm zu sehen. Die Eier kleben nicht, darum brauchen sie **lockeren Kies**. An manchen Flüssen lockern Fachleute verfestigte Kiesbänke alle paar Jahre mit Maschinen auf.
+   - Frage: Woran erkennen Fachleute eine Laichgrube der Äsche?
+   - ✔ an einem hellen Fleck im Kies · ✘ an einem Ring aus Wasserpflanzen · ✘ an einem Nest aus kleinen Zweigen
+2. Wie schnell die Eier reifen, bestimmt das Wasser: etwa **55 Tage bei 5 Grad**, **22 Tage bei 10 Grad** und **13 Tage bei 15 Grad**. Am besten gelingt es bei **6 bis 14 Grad**, über 16 bis 20 Grad schlüpft kaum noch etwas.
+   - Frage: Was passiert mit Äscheneiern, wenn das Wasser wärmer wird?
+   - ✔ Sie reifen schneller, ab etwa 16 Grad schlüpft aber immer weniger. · ✘ Sie reifen langsamer und schlüpfen erst im nächsten Frühjahr. · ✘ Die Wärme ist ihnen gleich, es zählt nur die Zahl der Tage.
+3. Kurz nach dem Verlassen des Kieses lassen sich die nur gut **1 cm** großen Larven abtreiben und brauchen **flache, langsame Uferstellen**. Fehlen sie, hilft auch der beste Laichplatz wenig. **Buhnen aus Baumbündeln** und entfernter Uferverbau schaffen solche Kinderstuben.
+   - Frage: Was brauchen frisch geschlüpfte Äschenlarven am Ufer?
+   - ✔ flache Stellen mit langsamer Strömung · ✘ eine steile Mauer mit schneller Strömung · ✘ tiefe dunkle Löcher mitten im Flussbett
 
-Quellen: Wasserhaushaltsgesetz § 34; LfU Bayern „Durchgängigkeit“; KEA-BW „Steckbrief Äsche“; NABU „Die Äsche ist Fisch des Jahres 2011“.
+Quellen: Österreichs Fischerei 61 (zobodat.at), Beitrag zur Fortpflanzung der Äsche; BfN, Natura-2000-Steckbrief Äsche; Kanton Aargau, Merkblatt „Lebensraum Äsche“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

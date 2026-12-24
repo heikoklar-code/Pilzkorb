@@ -41,55 +41,55 @@ Quellen: NABU „Der Biber, ein Multitalent im Ökosystem“ (Lebensraum, Bau un
 Quellen: Allgemeine Bestimmungsmerkmale (Nutria, Bisam, Kellenschlag). ⚠ Nicht einzeln nachgeprüft.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine **Dämme stauen Wasser**. So entstehen **Feuchtgebiete**, in denen viele Arten leben.
-   - Frage: Was schafft der Biber mit Dämmen?
-   - ✔ neue Feuchtgebiete · ✘ trockene Wüsten · ✘ Straßen
-2. Gestaute Flächen halten **Wasser zurück** und bremsen Hochwasser und Trockenheit.
-   - Frage: Wie hilft er in trockenen Zeiten?
-   - ✔ Er hält Wasser in der Landschaft. · ✘ Er lässt alles abfließen. · ✘ Er trinkt die Bäche leer.
-3. Er frisst **nur Pflanzen**: Rinde, Blätter, Kräuter. **Fische frisst er nicht.**
-   - Frage: Was frisst der Biber?
-   - ✔ nur Pflanzen · ✘ Fische und Frösche · ✘ Vögel
+1. Er staut Bäche vor allem, damit der **Eingang seines Baus unter Wasser** bleibt und er Holz schwimmend befördern kann. Dafür braucht er etwa **80 cm Wassertiefe**. In tiefen Flüssen und Seen baut er darum meist keinen Damm.
+   - Frage: Warum baut der Biber vor allem Dämme?
+   - ✔ damit sein Baueingang unter Wasser bleibt · ✘ damit er darin Fische fangen kann · ✘ damit er trockenen Fußes queren kann
+2. Biberteiche **halten Wasser in der Landschaft**. In einer Untersuchung in Kanada blieb in einem trockenen Sommer dadurch rund **60 Prozent mehr** offenes Wasser in der Fläche.
+   - Frage: Wie hilft der Biber in trockenen Zeiten?
+   - ✔ Er hält Wasser in der Landschaft zurück. · ✘ Er leitet das Wasser rasch in die Flüsse. · ✘ Er holt mit seinen Gängen Grundwasser hoch.
+3. Ein neuer Biberteich bringt **mehr Leben**: In einer Untersuchung **verdoppelte** sich die Zahl der Fischarten. Der Biber selbst frisst nur Pflanzen.
+   - Frage: Was geschah mit den Fischarten in einem neuen Biberteich?
+   - ✔ Ihre Zahl verdoppelte sich. · ✘ Sie verschwanden alle. · ✘ Nur eine Art blieb übrig.
 
-Quellen: NABU „Der Biber, ein Multitalent im Ökosystem“ (Feuchtgebiete, Wasserrückhalt, Pflanzenfresser).
+Quellen: Praxisfibel zum Biber (BOKU Wien); LWF Bayern, Merkblatt „Biber“ (a66); Wikipedia „Europäischer Biber“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Biberschäden** meldest du der **unteren Naturschutzbehörde** oder dem **Biberberater**.
-   - Frage: Wen rufst du bei Problemen an?
-   - ✔ Biberberater oder Naturschutzbehörde · ✘ selbst den Damm sprengen · ✘ niemanden
-2. **Wertvolle Bäume** schützt man mit festem **Draht** um den Stamm.
-   - Frage: Wie schützt du Obstbäume vor Bibern?
-   - ✔ mit festem Drahtzaun am Stamm · ✘ mit Zucker am Stamm · ✘ mit offenem Feuer
-3. Maßnahmen am Damm nur **mit Genehmigung**. Ein Rohr durch den Damm kann den **Wasserstand senken**.
-   - Frage: Was darfst du ohne Erlaubnis am Damm tun?
-   - ✔ gar nichts · ✘ ihn abreißen · ✘ ihn anzünden
+1. Wertvolle Bäume schützt ein **Drahtgitter**: **mindestens 1 Meter hoch**, aus Eisen (Aluminium wird durchgebissen) und mit **etwa 10 cm Abstand** rund um den Stamm, gut im Boden befestigt.
+   - Frage: Wie schützt du einen Obstbaum vor dem Biber?
+   - ✔ mit einem Eisengitter von mindestens 1 Meter Höhe · ✘ mit einem Band aus Aluminiumfolie am Stamm · ✘ mit einem niedrigen Gitter aus weichem Kunststoff
+2. Felder und Gärten lassen sich mit einem **Elektrozaun** schützen. Entscheidend ist, dass er **tief** sitzt: die erste Leitung etwa **10 cm** über dem Boden, die zweite etwa 10 cm darüber.
+   - Frage: Wie muss ein Elektrozaun gegen Biber verlaufen?
+   - ✔ knapp über dem Boden in zwei Höhen · ✘ als ein Draht in Hüfthöhe · ✘ hoch über dem Kopf zwischen den Bäumen
+3. An Damm oder Bau darfst du **ohne Genehmigung nichts** verändern, er ist streng geschützt. Bei Schäden hilft der **Biberberater** oder die **untere Naturschutzbehörde**, etwa mit einem genehmigten **Rohr durch den Damm**, das den Wasserstand senkt.
+   - Frage: Was tust du, wenn ein Biberdamm deine Wiese überschwemmt?
+   - ✔ den Biberberater oder die Naturschutzbehörde rufen · ✘ den Damm am Wochenende selbst abtragen · ✘ selbst ein Loch in die Biberburg schlagen
 
-Quellen: Biberberatung (Bayern ANL, München) und NABU aus der Websuche (Drahtschutz, Drainage, Genehmigung); Regeln je Bundesland ⚠.
+Quellen: Praxisfibel zum Biber (BOKU Wien); LWF Bayern, Merkblatt „Biber“ (a66); Bundesnaturschutzgesetz § 44. ⚠ Regeln und Entschädigung je Bundesland verschieden.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher jagte man ihn wegen **Pelz** und **Bibergeil** (Duftstoff) und als Fastenspeise. So war er **fast ausgerottet**.
-   - Frage: Warum war der Biber fast ausgerottet?
-   - ✔ wegen Jagd auf Pelz und Duftstoff · ✘ wegen zu vieler Fische · ✘ wegen zu kalter Sommer
-2. Alte Meinung: **„Der Biber frisst Fische.“** Falsch. Er ist **Pflanzenfresser**.
-   - Frage: Stimmt, dass Biber Fische fressen?
-   - ✔ Nein, sie fressen Pflanzen. · ✘ Ja, täglich viele. · ✘ Ja, nur Forellen.
-3. Durch **Schutz** kommt er zurück. Das zeigt, dass Artenschutz **wirken** kann.
-   - Frage: Was zeigt die Rückkehr des Bibers?
-   - ✔ Artenschutz kann wirken. · ✘ Schutz ist immer vergebens. · ✘ Jagd vermehrt die Art.
+1. Früher jagte man ihn wegen **Pelz**, **Bibergeil** (Duftdrüsensaft, als Arznei gehandelt) und als **Fastenspeise**, weil man ihn wegen des Schuppenschwanzes zum Fisch erklärte. So war er in weiten Teilen Europas **ausgerottet**.
+   - Frage: Warum durfte man den Biber früher in der Fastenzeit essen?
+   - ✔ Man zählte ihn wegen des Schuppenschwanzes zu den Fischen. · ✘ Man hielt ihn wegen seiner Größe für einen Vogel. · ✘ Er galt als Pflanze, weil er nur Rinde frisst.
+2. Alte Meinung: **„Der Biber frisst Fische.“** Falsch. Er frisst **nur Pflanzen**, im Sommer Kräuter, Gräser und Triebe, im Winter vor allem **Rinde** weicher Hölzer wie Weiden.
+   - Frage: Was frisst der Biber im Winter vor allem?
+   - ✔ Rinde von weichen Hölzern wie Weiden · ✘ kleine Fische unter der Eisdecke · ✘ Frösche und Muscheln aus dem Schlamm
+3. Er hält **keinen Winterschlaf**. Im Herbst legt er darum oft ein **Nahrungsfloß** aus Ästen im Wasser an, das er auch bei Eis erreicht. Wer so einen Asthaufen am Bau sieht, hat ein besetztes Revier vor sich.
+   - Frage: Wozu dient der Asthaufen, den der Biber im Herbst im Wasser anlegt?
+   - ✔ als Futtervorrat für den Winter · ✘ als Falle für vorbeischwimmende Fische · ✘ als Brücke für die Jungen ans Ufer
 
-Quellen: NABU „Biber“ (Verfolgung, Rückkehr). ⚠ Bibergeil und Fastenspeise: historisches Allgemeinwissen.
+Quellen: NABU „Biber“; Wikipedia „Europäischer Biber“ (Fastenspeise, Bibergeil, Nahrung, Nahrungsfloß).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er ist **streng geschützt**: Tiere, Baue und Dämme **nicht stören oder zerstören**.
-   - Frage: Was ist beim Biber verboten?
-   - ✔ Baue und Dämme zerstören · ✘ ihn aus der Ferne filmen · ✘ Beobachtungen melden
-2. Lass am Ufer einen **breiten Streifen** mit Weiden. So bleibt Platz für ihn und weniger Ärger für Nachbarn.
-   - Frage: Wie vermeidest du Ärger mit dem Biber?
-   - ✔ Uferstreifen ungenutzt lassen · ✘ bis ans Wasser ackern · ✘ Obstbäume direkt ans Ufer setzen
-3. Gib weiter: **Biber sind Baumeister**, die anderen Arten Heimat schaffen.
-   - Frage: Was sagst du über den Biber?
-   - ✔ Er schafft Lebensraum für andere. · ✘ Er zerstört alles. · ✘ Er ist ein Fischräuber.
+1. Vorsicht am Ufer: **Biberröhren** können **über 20 Meter** weit ins Land reichen und unter Wiesen oder Wegen **einbrechen**, auch unter Traktoren. Ein ungenutzter **Uferstreifen von 20 bis 30 Metern** verhindert viel Ärger.
+   - Frage: Warum ist ein breiter Uferstreifen im Biberrevier sinnvoll?
+   - ✔ Unter dem Ufer liegen Gänge, die einbrechen können. · ✘ Der Biber braucht ihn als Weg zum nächsten Wald. · ✘ Sonst friert das Wasser vor dem Bau schneller zu.
+2. Eine Familie besteht aus den **Eltern und zwei Jahrgängen Jungen**, im Schnitt leben 3 bis 4 Tiere in einem Revier von etwa **0,5 bis 6 km** Gewässerlänge. Mit zwei bis drei Jahren wandern die Jungen ab und suchen ein eigenes. So besiedelt der Biber neue Bäche.
+   - Frage: Was geschieht mit jungen Bibern nach etwa zwei Jahren?
+   - ✔ Sie wandern ab und suchen ein eigenes Revier. · ✘ Sie bleiben ihr Leben lang im Bau der Eltern. · ✘ Sie vertreiben die Eltern und übernehmen den Bau.
+3. Fachleute zählen Biber nicht Tier für Tier, sondern **Reviere**: am Ende des Winters anhand von **Burgen, frischen Nagespuren und Ausstiegen** am Ufer. Dann sind die Spuren am deutlichsten und noch nicht zugewachsen.
+   - Frage: Wann lassen sich Biberreviere am besten erfassen?
+   - ✔ am Ende des Winters an den frischen Spuren · ✘ im Hochsommer mittags beim Sonnenbaden · ✘ im Frühherbst beim großen Vogelzug
 
-Quellen: Bundesnaturschutzgesetz § 44 und FFH-Richtlinie Anhang IV (streng geschützt).
+Quellen: HLNUG Hessen, Artensteckbrief Biber (2024); LfL Bayern, Biber-Kartieranleitung (2007).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

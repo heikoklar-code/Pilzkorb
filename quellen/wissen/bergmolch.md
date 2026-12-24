@@ -41,17 +41,17 @@ Quellen: NABU „Der Bergmolch“ (Verbreitung, Laichzeit, Landtracht) und Websu
 Quellen: NABU „Der Bergmolch“ und „Teichmolch“; vorhandene Datei `feuersalamander.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er legt bis zu **250 Eier** einzeln an **Wasserpflanzen** oder Laub.
-   - Frage: Wo legt er seine Eier ab?
-   - ✔ einzeln an Wasserpflanzen · ✘ in Nestern auf Bäumen · ✘ in trockene Erde
-2. Die Larven **verwandeln** sich nach einigen Monaten und gehen an Land.
-   - Frage: Was passiert mit den Larven?
-   - ✔ sie verwandeln sich und gehen an Land · ✘ sie bleiben für immer im Wasser · ✘ sie werden zu Fröschen
-3. **Fische** fressen Molche und ihre Larven. Ein Teich hat entweder **Fische oder Molche**.
+1. Bei der Balz **wedelt** das Männchen dem Weibchen mit dem Schwanz **Duftstoffe** zu. Dann setzt es ein **Samenpaket** am Grund ab, das das Weibchen aufnimmt. Störungen und trüb gewühltes Wasser unterbrechen dieses Werben.
+   - Frage: Was tut das Bergmolch-Männchen bei der Balz?
+   - ✔ Es wedelt dem Weibchen Duftstoffe zu. · ✘ Es quakt laut mit einer Schallblase. · ✘ Es baut dem Weibchen ein Nest aus Sand.
+2. Das Weibchen legt etwa **70 bis 390 Eier** und wickelt **jedes einzeln** in ein Blatt einer Wasserpflanze. Ohne Pflanzen oder Falllaub im Wasser fehlt der Schutz für die Eier.
+   - Frage: Warum braucht der Molchteich Wasserpflanzen?
+   - ✔ Die Eier werden einzeln darin eingewickelt. · ✘ Die Molche fressen fast nur diese Blätter. · ✘ Die Larven atmen durch die Pflanzenstängel.
+3. **Fische** wie Forellen fressen Molche und Larven, ebenso Libellen- und Gelbrandkäferlarven. Besonders **eingesetzte Fische** können einen Molchbestand in kleinen Gewässern auslöschen.
    - Frage: Was brauchst du für einen Molchteich?
-   - ✔ keine Fische · ✘ viele große Fische · ✘ heißes Wasser
+   - ✔ auf keinen Fall Fische einsetzen · ✘ einige Forellen zur Wasserpflege · ✘ viele Goldfische als Gesellschaft
 
-Quellen: NABU „Der Bergmolch“ (bis 250 Eier, Metamorphose, Fische als Feinde).
+Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt zum Lurch des Jahres (a122); NABU „Der Bergmolch“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Ein **Gartenteich** ohne Fische mit **Pflanzen** und flachen Ufern zieht Molche an.
@@ -67,29 +67,29 @@ Quellen: NABU „Der Bergmolch“ (bis 250 Eier, Metamorphose, Fische als Feinde
 Quellen: NABU „Der Bergmolch“ (Teich ohne Fische); Bundesnaturschutzgesetz § 44 (Entnahme verboten).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Meinung: **„Molche sind kleine Drachen mit Gift.“** Prüfen: Für Menschen harmlos, aber Haut und Augen **nach dem Kontakt waschen** ist klug.
-   - Frage: Sind Bergmolche gefährlich?
-   - ✔ Nein, für Menschen harmlos. · ✘ Ja, sehr giftig. · ✘ Ja, sie beißen.
-2. Er ist schon **früh im Jahr** unterwegs, oft gleich nach dem Winter. **Zeigt sich Molch im Teich**, ist Frühling da.
-   - Frage: Was zeigt das Auftauchen der Molche?
-   - ✔ der Frühling hat begonnen · ✘ der Winter kommt · ✘ es wird Herbst
-3. Man kann Molche nachts mit dem Blick in den **flachen Teichrand** beobachten. Ein kurzes Licht genügt, **Kescher und Hände bleiben draußen**.
-   - Frage: Wie beobachtest du Molche im Teich schonend?
-   - ✔ vom Rand aus schauen, ohne zu fangen · ✘ mit dem Kescher alle herausholen · ✘ den Teich zum Zählen ablassen
+1. Alte Meinung: **„Molche sind kleine Drachen mit Gift.“** Für Menschen ist der Bergmolch harmlos. Wer ein Tier doch berührt hat, **wäscht die Hände** und fasst sich vorher nicht ins Gesicht.
+   - Frage: Was ist von der Angst vor Molchgift zu halten?
+   - ✔ Er ist harmlos, Händewaschen nach Kontakt genügt. · ✘ Sein Biss ist so gefährlich wie der einer Kreuzotter. · ✘ Schon sein Anblick im Teich zeigt giftiges Wasser an.
+2. „**Ein Molch ist ein Wassertier**“ stimmt nur zum Teil. Von etwa Juni bis März lebt er meist **an Land**, oft 100 bis 1 000 Meter rund ums Gewässer. Wer nur den Teich schützt, schützt ihn nur halb.
+   - Frage: Wo verbringt der Bergmolch den größten Teil des Jahres?
+   - ✔ an Land im Umkreis seines Gewässers · ✘ ganzjährig am Grund seines Teiches · ✘ im Sommer in großen Flüssen und Seen
+3. Ein „**aufgeräumter**“ Waldrand oder Garten galt als ordentlich. Für den Molch fehlen dann **Totholz, Baumstümpfe, Steinhaufen und Mauslöcher**, in denen er sich tagsüber und im Winter verbirgt.
+   - Frage: Was hilft dem Molch im Winter?
+   - ✔ Totholz und Steinhaufen liegen lassen · ✘ das Laub vollständig wegräumen · ✘ alle Löcher im Boden zuschütten
 
-Quellen: NABU „Der Bergmolch“ (Verstecke, Lebensweise). ⚠ Beobachtungstipp ist allgemeine Naturschutzpraxis.
+Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt a122; NABU „Der Bergmolch“. ⚠ Händewaschen ist allgemeine Vorsicht bei Amphibien.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Bei Amphibienwanderungen **langsam fahren** und **Krötenzäune** unterstützen.
-   - Frage: Wie hilfst du bei der Wanderung?
-   - ✔ langsam fahren und Helfer unterstützen · ✘ schnell durchfahren · ✘ Zäune abbauen
-2. **Kleine Gewässer** nicht zuschütten und nicht düngen.
-   - Frage: Was gefährdet ihn?
-   - ✔ zugeschüttete und verschmutzte Tümpel · ✘ Regen im Frühling · ✘ Vogelgesang
-3. **Zähle** und melde Funde bei NABU-naturgucker.
-   - Frage: Wie hilfst du Fachleuten?
-   - ✔ Funde melden · ✘ Tiere sammeln · ✘ Eier mitnehmen
+1. Der eingeschleppte Hautpilz **Salamanderfresser** (kurz **Bsal**) befällt Molche und Salamander, in Bayern seit 2020 nachgewiesen. Tiere mit **Wunden in der Haut** nicht anfassen, **fotografieren und der Naturschutzbehörde melden**. Stiefel danach reinigen, desinfizieren und trocknen.
+   - Frage: Was tust du bei einem Molch mit offenen Hautstellen?
+   - ✔ nicht anfassen, fotografieren und der Behörde melden · ✘ in einen sauberen Teich im Nachbarort umsetzen · ✘ mit Leitungswasser abwaschen und wieder freilassen
+2. Die Larven brauchen meist **2 bis 5 Monate** bis zum Landleben. In größeren Gewässern **überwintern** manche und verwandeln sich erst im nächsten Jahr, einige bleiben sogar für immer in **Larvenform** mit Kiemen und werden so geschlechtsreif. Darum einen Molchteich nie im Herbst ablassen.
+   - Frage: Warum lässt man einen Molchteich im Herbst nicht ab?
+   - ✔ Larven und manche Molche können darin überwintern. · ✘ Die Eier werden erst im Spätherbst dort abgelegt. · ✘ Ohne Wasser verwandelt sich der Teich in ein Moor.
+3. Im Wald nutzt der Bergmolch auch **wassergefüllte Fahrspuren** und mag **Laub- und Mischwälder** mit Totholz mehr als reine Fichtenforste. Gefährlich werden schwere Maschinen am Gewässer und **zugeschüttete Tümpel**.
+   - Frage: Welcher Wald bietet dem Bergmolch am meisten?
+   - ✔ Mischwald mit Totholz und kleinen Gewässern · ✘ dichter reiner Fichtenforst ohne Unterwuchs · ✘ frisch geräumte Fläche ohne Holz und Tümpel
 
-Quellen: NABU „Der Bergmolch“ (Gefährdung durch Zuschüttung, Dünger, Straßenverkehr).
+Quellen: LfU Bayern „Amphibienkrankheiten“ (Bsal); Wikipedia „Bergmolch“ (Larvenzeit, Neotenie); LWF Bayern, Merkblatt a122.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
