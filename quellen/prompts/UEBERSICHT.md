@@ -262,4 +262,4 @@ Kochbuch Gruppe C5: 2 Ersatzbilder `k3_puffer_bereit` und `k3_puffer_setzen`. Ke
 Ein Ersatzbild: k5_astrudel_ziehen (Kochbuch C8, Teig auf den Handrücken). Kein Artbild. Vom Nutzer freigegeben.
 
 ## Serie 250 (24.12.2026)
-Kochbuch Handgriff-Karten Stufe 1: 7 Bilder `h_*` (Zwiebel 3, Kartoffel 2, Ei 2). Keine Artbilder. Noch NICHT bestellt, wartet auf die Freigabe des Nutzers.
+Kochbuch Handgriff-Karten Stufe 1: 7 Bilder `h_*` (Zwiebel 3, Kartoffel 2, Ei 2). Keine Artbilder. Vom Nutzer am 24.12. freigegeben und bestellt: batch_6b2d547905bc81909f4fa0041a86389d (nicht noch einmal bestellen).
