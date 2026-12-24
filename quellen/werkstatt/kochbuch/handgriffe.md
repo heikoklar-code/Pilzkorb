@@ -43,3 +43,9 @@
 - Garprobe: Holzstäbchen, Brot abklopfen, auf das Knistern hören
 - Pilze putzen und gründlich durchbraten; Äpfel schälen und fein schneiden
 - Eicheln schälen, wässern, trocknen, rösten, mahlen
+
+## Gruppe C1: Stufe 1 (24.12.2026)
+- Kräuter und Blätter verlesen und sicher erkennen; Blätter und Beeren waschen; trocken tupfen oder im Tuch schleudern
+- Kräuter fein schneiden oder hacken; Blätter zupfen
+- Quark glatt rühren; Butter weich werden lassen und Kräuter einkneten; Salatsoße verrühren
+- Stärke kalt anrühren und einrühren; Früchte vorsichtig unterheben
