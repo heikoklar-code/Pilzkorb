@@ -266,3 +266,6 @@ Kochbuch Handgriff-Karten Stufe 1: 7 Bilder `h_*` (Zwiebel 3, Kartoffel 2, Ei 2)
 
 ## Serie 251 bis 255 (24.12.2026)
 Kochbuch Handgriff-Karten neu gestaltet: 116 Schrittbilder `hg_*` (29 Karten je 4 Schritte). Keine Artbilder. Vom Nutzer am 24.12. freigegeben und bestellt (nicht noch einmal bestellen): 251 batch_6b2d5be845e48190971eaa45286aeee6, 252 batch_6b2d5be9689c819099673171e2f70e64, 253 batch_6b2d5bea4c088190a5c73be2cb114a3c, 254 batch_6b2d5bebbf9c8190947017e84649b87c, 255 batch_6b2d5beccebc81908381463fc0bd9c35.
+
+## Serie 256 (24.12.2026)
+Kochbuch Handgriff-Karten: 8 Ersatzbilder zu Serie 251 bis 255 (falsch oder gefährlich dargestellt). Keine Artbilder. Noch NICHT bestellt, wartet auf die Freigabe des Nutzers.
