@@ -1398,7 +1398,7 @@ if(K3){
 
 // ===== Angeln (eingeschaltet, sobald die Bilder da sind) =====
 const ANGEL=true;
-const KOEDER={wurm:{n:'Wurm',t:'Darauf beißen viele Fische.'},teig:{n:'Brotteig',t:'Lockt Friedfische und Krebse.'},fliege:{n:'Fliege',t:'Für Forelle und Äsche.'}};
+const KOEDER={wurm:{n:'Wurm',t:'Darauf beißen viele Fische.'},teig:{n:'Brotteig',t:'Lockt Friedfische.'},fliege:{n:'Fliege',t:'Für Forelle und Äsche.'}};
 const FISCH={
  forelle:{a:'die',cm:[18,40],mm:25,sch:[0,1],kd:['wurm','fliege'],w:3},
  aesche:{a:'die',cm:[20,45],mm:30,sch:[2],kd:['fliege'],w:2,r:1},
@@ -1407,7 +1407,7 @@ const FISCH={
  barsch:{a:'der',cm:[12,35],kd:['wurm'],w:4},
  hecht:{a:'der',cm:[35,90],mm:50,sch:[2],kd:['wurm'],w:1,r:1},
  aal:{a:'der',cm:[40,80],prot:1,kd:['wurm'],w:1,r:1,se:[3,0]},
- krebs:{a:'der',cm:[8,15],prot:1,kd:['wurm','teig'],w:1,r:1}
+ krebs:{a:'der',cm:[8,15],prot:1,kd:[],w:1,r:1}
 };
 const GSTAGES=[
  {n:'Gewässerkunde I',c:10,t:'Du kannst mit der Fliege angeln. Darauf beißen Forelle und Äsche.'},
@@ -2334,10 +2334,12 @@ const angelLeft=()=>castsMax()-(st.map.angel?st.map.angel.used:0);
 const anClear=()=>{if(an&&an.tm)an.tm.forEach(clearTimeout);if(an)an.tm=[]};
 const anT=(ms,f)=>an.tm.push(setTimeout(f,ms));
 const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="true"><ellipse cx="20" cy="62" rx="18" ry="4" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/><rect x="19" y="8" width="2" height="16" fill="#222"/><ellipse cx="20" cy="40" rx="8" ry="17" fill="#d6332a"/><path d="M12 42 a8 17 0 0 0 16 0z" fill="#fff"/></svg>';
+// Köder ohne passenden Fisch in diesem Waldstück wird nicht angezeigt
+const koederOk=kd=>Object.keys(FISCH).some(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(sea()))});
 const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
   const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&(st.gstage||0)>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
 const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
-  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).filter(koederOk).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
   else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${MON[mon()]}</b> (${SE[sea()].n}).${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
@@ -2381,7 +2383,7 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
   if(tab==='I'){const ks=Object.keys(KT).filter(poiOk),K=st.kt||{},f=ks.filter(k=>K[k]).length;
     $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist.${AST?' Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.':''}`;
     $('bookGrid').innerHTML=[['i','Insekten und Spinnen'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k],k)+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt am Waldboden'}</i></div>`}).join('')).join('');return}
-  if(tab==='W'){const ks=Object.keys(FISCH).filter(poiOk),F=st.fische||{},f=ks.filter(k=>F[k]).length;
+  if(tab==='W'){const F=st.fische||{},ks=Object.keys(FISCH).filter(k=>poiOk(k)&&(FISCH[k].kd.length||F[k])),f=ks.filter(k=>F[k]).length;
     $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
     $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+zgB(k,'info')+wList(WIS[k],k)+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
   if(tab==='B'){const ks=Object.keys(BAUM).filter(poiOk),f=ks.filter(k=>st.trees[k]).length;

@@ -14,6 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
+- Angeln: Krebs herausgenommen (Heiko, 24.12.), Brotteig erscheint erst, wenn ein Friedfisch freigeschaltet ist. Edelkrebs ist damit im Wald nirgends zu finden. Noch nicht im Paket.
 - Naturkunde Stufe 5: Artenliste bestätigt (`konzept/Arten_Stufe5bis7.md`). Fakten fertig: 5 von 40 (Pilze), noch nicht in `bauen.py`/`index.html`.
   - Kräuter Stufe 5: Fakten fertig und geprüft (24.12.), noch nicht in `bauen.py`.
   - Früchte des Waldes Stufe 5: Fakten fertig (24.12.), Faulbaum statt Vogelbeere (Entscheidung Heiko), noch nicht in `bauen.py`.
