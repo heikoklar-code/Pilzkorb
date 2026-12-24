@@ -41,57 +41,57 @@ Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; FloraWeb.
 Quellen: NABU Pflanzenporträt „Wiesenschlüsselblume“ (Vergleich beider Arten); Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3; gartenjournal.net „Schlüsselblume essbar“ (Hautreizung).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Es gibt **zwei Blütenformen**: Bei der einen ist der Griffel **lang**, bei der anderen **kurz**. So wird Pollen zwischen verschiedenen Pflanzen ausgetauscht. Am besten geht das, wenn **beide Formen** beisammenstehen.
-   - Frage: Warum ist es gut, wenn viele Pflanzen beisammenstehen?
-   - ✔ weil beide Blütenformen für reichen Samen zusammenkommen müssen · ✘ weil sie sich gegenseitig wärmen wie ein Feuer · ✘ weil sie sonst nicht gelb werden
-2. **Hummeln** und **Schmetterlinge** kommen mit ihrem langen Rüssel tief an den Nektar.
-   - Frage: Wer besucht die Blüten vor allem?
-   - ✔ Hummeln und Schmetterlinge · ✘ Fische · ✘ Regenwürmer
-3. Sie gibt schon **früh im Jahr** Nahrung, wenn noch wenig blüht.
-   - Frage: Warum ist sie für Insekten wichtig?
-   - ✔ weil sie früh im Jahr Nahrung bietet · ✘ weil sie im Winter Wärme abgibt · ✘ weil sie Wasser speichert
+1. Es gibt **zwei Blütenformen**: Bei der einen sitzt der **Griffel oben** und die Staubbeutel tief in der Röhre, bei der anderen ist es **umgekehrt**. Schau oben in die Blüte: Du siehst entweder den Narbenknopf oder die Staubbeutel.
+   - Frage: Worin unterscheiden sich die zwei Blütenformen?
+   - ✔ Griffel und Staubbeutel sitzen vertauscht. · ✘ Eine blüht gelb, die andere blüht blau. · ✘ Eine hat Blätter, die andere hat keine.
+2. Guten Samen gibt es nur, wenn Pollen **von der einen Form zur anderen** kommt. Darum braucht es **viele Pflanzen beisammen**, mit beiden Formen.
+   - Frage: Wann setzt die Schlüsselblume guten Samen an?
+   - ✔ wenn Pollen zwischen beiden Formen wandert · ✘ wenn sie sich immer selbst bestäuben kann · ✘ wenn nur eine der beiden Formen dasteht
+3. Der Nektar liegt tief in der **engen Röhre**. Heran kommen vor allem Insekten mit **langem Rüssel** wie Hummeln und Schmetterlinge.
+   - Frage: Wer erreicht den Nektar gut?
+   - ✔ Insekten mit langem Rüssel wie Hummeln · ✘ Käfer mit kurzen, breiten Mundwerkzeugen · ✘ Ameisen, die außen an der Blüte sitzen
 
-Quellen: Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3; naturadb.de „Primula elatior“; NABU.
+Quellen: Botanischer Garten TU Darmstadt, „Botanischer Garten aktuell“ Nr. 165 (Verschiedengriffligkeit); Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die wilde Schlüsselblume wird **nicht gesammelt**, auch nicht für Tee. Ihr Nutzen für dich ist das **Zeichen für Frühling** und das Kennen und Schützen.
-   - Frage: Darfst du wilde Blüten für Tee sammeln?
-   - ✔ Nein, sie ist geschützt. · ✘ Ja, so viele du willst. · ✘ Ja, aber nur am Sonntag.
-2. Willst du sie selbst haben, **kaufe Saat oder Pflanzen** in der Gärtnerei. Nimm **nie** welche aus der Natur mit.
-   - Frage: Wie bekommst du eine Schlüsselblume in den Garten?
-   - ✔ aus der Gärtnerei als Pflanze oder Saat · ✘ am Wegrand ausgraben · ✘ im Wald einen Strauß pflücken
-3. Im Garten mag sie einen **sonnigen bis halbschattigen** Platz und wenig Dünger. Die Samen **keimen erst nach Kälte**: Man sät im Herbst oder Winter.
+1. Die wilde Schlüsselblume wird **nicht gesammelt**, auch nicht für Tee oder zum Verzieren von Speisen.
+   - Frage: Darfst du wilde Blüten für die Küche sammeln?
+   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, so viele, wie du essen kannst. · ✘ Ja, aber nur an Sonn- und Feiertagen.
+2. Willst du sie haben, kaufe **Saat oder Pflanzen** in der Gärtnerei. Im Garten mag sie einen **sonnigen bis halbschattigen** Platz und wenig Dünger.
+   - Frage: Wie kommt die Schlüsselblume richtig in den Garten?
+   - ✔ aus der Gärtnerei, an einen mageren Platz · ✘ am Wegrand ausgegraben, mit viel Dünger · ✘ als Strauß gepflückt und eingepflanzt
+3. Die Samen **keimen erst nach Kälte**. Darum sät man im **Herbst oder Winter** draußen aus und hat Geduld bis zum Frühjahr.
    - Frage: Wann sät man sie am besten?
-   - ✔ im Herbst oder Winter, weil die Samen Kälte brauchen · ✘ mitten in der Sommerhitze · ✘ im Backofen vorgewärmt
+   - ✔ im Herbst oder Winter, sie brauchen Kälte · ✘ im Hochsommer in die trockene Erde · ✘ jederzeit, nach einem Bad in heißem Wasser
 
-Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; gartenjournal.net „Schlüsselblume essbar“.
+Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; gartenjournal.net „Schlüsselblume essbar“; Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „Früher hat man sie doch auch gepflückt.“ Damals gab es viel mehr Wiesen mit ihr. **Heute** ist sie in vielen Gegenden selten und **geschützt**. Die Regel von früher gilt nicht mehr.
    - Frage: Warum gilt „früher durfte man das“ heute nicht?
-   - ✔ weil sie heute geschützt und vielerorts selten ist · ✘ weil sie heute giftiger riecht · ✘ weil man heute keine Vasen hat
-2. Ihr Name kommt von der **Schlüsselbund-Form**. Eine alte Legende erzählt, dass dem heiligen Petrus die Schlüssel herunterfielen und daraus Blumen wurden. Eine schöne Geschichte zum Weitererzählen.
-   - Frage: Woher hat die Schlüsselblume ihren Namen?
-   - ✔ von der Form wie ein Schlüsselbund · ✘ weil sie Türen öffnet · ✘ weil sie aus Metall besteht
+   - ✔ Sie ist heute selten und geschützt. · ✘ Sie ist heute viel giftiger als früher. · ✘ Sie blüht heute erst im tiefen Winter.
+2. „Dünger macht jede Wiese schöner.“ Für die Schlüsselblume ein **Irrtum**: Sie verschwindet bei viel Dünger. Auch wenn **niemand mehr mäht**, geht sie zurück, weil Büsche das Licht nehmen.
+   - Frage: Was schadet der Schlüsselblume?
+   - ✔ viel Dünger und gar keine Nutzung · ✘ magerer Boden und späte Mahd · ✘ sonnige Lage und wenig Dünger
 3. Als alte **Hustenpflanze** ist sie bekannt. Für Arzneien wird sie heute **angebaut oder eingeführt**, nicht im Wald geholt. Fertige Mittel bekommst du in der Apotheke.
    - Frage: Wo holt man heute ein Mittel mit Schlüsselblume?
-   - ✔ in der Apotheke, nicht in der Wiese · ✘ indem man Wurzeln im Wald ausgräbt · ✘ beim Förster
+   - ✔ in der Apotheke, nicht auf der Wiese · ✘ mit dem Spaten als Wurzel im Wald · ✘ beim Förster als frischen Strauß
 
 Wofür man sie früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3 (Legende, Arzneiware wird eingeführt); AGES „Frühlings-Schlüsselblume“.
+Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3; AGES „Frühlings-Schlüsselblume“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sie braucht Wiesen, die **wenig gedüngt** und noch **gemäht oder beweidet** werden. Sonst wachsen Büsche hinein und nehmen das Licht.
-   - Frage: Was hilft der Schlüsselblume?
-   - ✔ wenig Dünger und regelmäßiges Mähen oder Beweiden · ✘ viel Dünger · ✘ die Wiese zubauen
-2. Im eigenen Garten kannst du eine **Wildblumenecke ohne Dünger** anlegen und spät mähen, damit Samen reifen.
-   - Frage: Wann mähst du eine solche Ecke?
-   - ✔ erst, wenn die Samen reif sind · ✘ während der Blüte jeden Tag · ✘ direkt beim ersten Aufblühen
-3. Zeig Kindern die Blume **mit den Augen**: riechen, zählen, zeichnen, **stehen lassen**.
-   - Frage: Wie zeigst du Kindern eine geschützte Blume?
-   - ✔ ansehen, riechen, zeichnen und stehen lassen · ✘ jeder pflückt eine · ✘ ausgraben und mitnehmen
+1. Die Raupen des seltenen **Schlüsselblumen-Würfelfalters** brauchen die Blätter der Schlüsselblumen. Sie fressen **nachts** und verstecken sich tags unten an der Pflanze. Der Falter gilt als **gefährdet**.
+   - Frage: Wer ist auf Schlüsselblumenblätter angewiesen?
+   - ✔ die Raupe des Schlüsselblumen-Würfelfalters · ✘ die Larve des Buchdrucker-Borkenkäfers · ✘ das Junge der Weinbergschnecke
+2. Fachleute prüfen den **Kelch**, die grüne Hülle unter der Blüte: Bei der **Echten** ist er **bauchig aufgeblasen**, bei der **Hohen** liegt er **eng an**.
+   - Frage: Woran trennt man beide Arten auch ohne Duft?
+   - ✔ am bauchigen oder eng anliegenden Kelch · ✘ an der Zahl der Wurzeln im Boden · ✘ am Klang, wenn man an den Stiel tippt
+3. Die Samen reifen in einer **kleinen Kapsel**, der Wind schüttelt sie heraus. Eine Wiese mäht man darum erst **nach der Samenreife**.
+   - Frage: Wann mäht man eine Wiese mit Schlüsselblumen?
+   - ✔ erst, wenn die Samen reif sind · ✘ mitten in der Zeit der Blüte · ✘ gleich beim Erscheinen der Blätter
 
-Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; Bundesnaturschutzgesetz § 44.
+Quellen: naturadb.de „Hamearis lucina“; Universität Bayreuth, Steckbrief „Primula veris“; Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

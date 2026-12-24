@@ -41,17 +41,17 @@ Quellen: Wikipedia „Riesen-Bärenklau“; Apotheken Umschau; Pflanzenschutzdie
 Quellen: ADAC „Bärenklau“; Wikipedia „Riesen-Bärenklau“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Saft enthält **Furocumarine**. Sie werden erst durch **Sonnenlicht** richtig scharf. Darum ist die Verletzung an sonnigen Tagen am schlimmsten.
-   - Frage: Was macht den Saft so gefährlich?
-   - ✔ Er macht die Haut empfindlich gegen Sonnenlicht. · ✘ Er ist eiskalt. · ✘ Er ist klebrig wie Honig.
-2. Er stammt aus dem **Kaukasus** und breitet sich bei uns stark aus. Er gilt in der EU als **unerwünschte fremde Art**: Man darf ihn nicht vermehren oder weitergeben.
-   - Frage: Darfst du Samen vom Riesen-Bärenklau verschenken?
-   - ✔ Nein, das ist verboten. · ✘ Ja, gern. · ✘ Ja, aber nur im Frühling.
-3. Eine Pflanze bildet **viele tausend Samen**, die jahrelang keimfähig bleiben. Nach der Frucht stirbt sie ab.
-   - Frage: Warum kommt er trotz Entfernen oft wieder?
-   - ✔ weil viele Samen jahrelang im Boden liegen · ✘ weil er nachts wieder anwächst · ✘ weil er aus Steinen wächst
+1. Die Giftstoffe heißen **Furocumarine**. Erst mit **Sonnenlicht** werden sie scharf. Sie stecken in **fast allen Teilen** der Pflanze. ⚠ An heißen Tagen kann schon die Luft ganz nah am Bestand Beschwerden machen.
+   - Frage: Wodurch werden die Giftstoffe auf der Haut scharf?
+   - ✔ durch Sonnenlicht · ✘ durch kaltes Wasser · ✘ durch Dunkelheit
+2. Er kommt aus dem **Westkaukasus** und wurde als **Zierpflanze, Bienenweide** und Deckung für Wild gepflanzt. Daraus wurde ein Problem. Lehre: Fremde Pflanzen nie in die Landschaft setzen.
+   - Frage: Wie kam er in unsere Landschaft?
+   - ✔ Menschen haben ihn absichtlich gepflanzt. · ✘ Er ist mit dem Schnee herübergeweht. · ✘ Er wächst hier schon seit der Steinzeit.
+3. Er blüht nur **einmal** und stirbt danach, vorher kann er **mehrere Jahre** leben. Eine Pflanze bringt **tausende Samen**, die bis zu **drei Tage schwimmen** und jahrelang keimfähig bleiben.
+   - Frage: Was geschieht mit der Pflanze nach der Samenreife?
+   - ✔ Sie stirbt ab, die Samen bleiben im Boden. · ✘ Sie blüht jedes Jahr am selben Platz wieder. · ✘ Sie verholzt und wird zu einem Baum.
 
-Quellen: Wikipedia „Riesen-Bärenklau“ (EU-Unionsliste, Samen); Pflanzenschutzdienst Niedersachsen.
+Quellen: Wikipedia „Riesen-Bärenklau“; Planet Wissen „Riesenbärenklau“.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Bei Kontakt: **sofort gründlich mit Wasser und Seife waschen**, dann die Stelle **bedecken** und aus der Sonne gehen.
@@ -67,29 +67,29 @@ Quellen: Wikipedia „Riesen-Bärenklau“ (EU-Unionsliste, Samen); Pflanzenschu
 Quellen: Apotheken Umschau „Riesenbärenklau“; ADAC „Bärenklau“; gartenjournal.net „Bärenklau-Verbrennung“; BfR Fragen und Antworten zu Giftpflanzen.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Das ist doch nur eine Verbrennung, das vergeht schnell.“ **Falsch.** Die Haut heilt oft langsam, und **braune Flecken** können monatelang bleiben.
+1. „Das ist doch nur eine Verbrennung, das vergeht schnell.“ **Falsch.** Die Haut heilt oft langsam, es können **Narben** und lange **braune Flecken** bleiben.
    - Frage: Was stimmt über die Verbrennung?
-   - ✔ Sie heilt oft langsam und kann Flecken hinterlassen. · ✘ Sie ist in einer Stunde weg. · ✘ Sie hinterlässt nie Spuren.
-2. „Die hohlen Stängel sind gutes **Spielzeug**, als Blasrohr oder Fernrohr.“ **Gefährlich!** Im Stängel steckt besonders viel Saft. Sag das allen Kindern.
+   - ✔ Sie heilt langsam und kann Spuren lassen. · ✘ Sie ist nach einer Stunde verschwunden. · ✘ Sie hinterlässt niemals Spuren.
+2. „Die hohlen Stängel sind gutes **Spielzeug**, als Blasrohr oder Fernrohr.“ **Gefährlich!** Der Saft trifft dabei Mund und Augen. Sag das allen Kindern.
    - Frage: Dürfen Kinder die hohlen Stängel als Blasrohr nehmen?
-   - ✔ Nein, sie sind voll von gefährlichem Saft. · ✘ Ja, wenn sie trocken aussehen. · ✘ Ja, im Sommer besonders gut.
-3. „Einfach **abmähen**, dann ist er weg.“ **Stimmt nicht.** Er treibt wieder aus. Man muss die **Wurzel** tief ausstechen oder über Jahre mehrmals mähen.
+   - ✔ Nein, der Saft trifft Mund und Augen. · ✘ Ja, sobald die Blüten gelb werden. · ✘ Ja, im Sommer sogar besonders gut.
+3. „Einfach **abmähen**, dann ist er weg.“ **Stimmt nicht.** Er treibt wieder aus. Mähen wirkt nur, wenn man es **mehr als fünfmal im Jahr** tut, und das über Jahre.
    - Frage: Reicht einmal Abmähen?
-   - ✔ Nein, er treibt wieder aus. · ✘ Ja, für immer. · ✘ Ja, wenn man abends mäht.
+   - ✔ Nein, nur häufiges Mähen über Jahre wirkt. · ✘ Ja, danach kommt er nie wieder. · ✘ Ja, wenn man erst spät am Abend mäht.
 
-Quellen: Apotheken Umschau; SRF „Brandgefährlicher Riesenbärenklau“; Pflanzenschutzdienst Niedersachsen.
+Quellen: Planet Wissen „Riesenbärenklau“; HLNUG Hessen, Maßnahmenblatt Riesen-Bärenklau (2019); SRF „Brandgefährlicher Riesenbärenklau“; Apotheken Umschau.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Siehst du ihn, **melde** ihn bei der **Gemeinde**, besonders nahe Spielplätzen, Schulen und Wegen.
-   - Frage: Was tust du, wenn du einen Bestand findest?
-   - ✔ der Gemeinde melden · ✘ Samen mitnehmen · ✘ Kinder zum Ansehen hinführen und anfassen lassen
-2. Entfernen nur mit **langer, dichter Kleidung, Handschuhen, Stiefeln und Schutzbrille**, am besten bei **trübem Wetter**. Große Bestände überlässt man Fachleuten.
-   - Frage: Wie schützt man sich beim Entfernen?
-   - ✔ lange dichte Kleidung, Handschuhe und Schutzbrille, trübes Wetter · ✘ kurze Hose in der Mittagssonne · ✘ nur mit Gummischlappen
-3. Samenstände **nicht auf den Kompost**, sondern in den Restmüll. Sonst verteilst du die Samen weiter.
-   - Frage: Wohin mit den Samenständen?
-   - ✔ in den Restmüll · ✘ auf den Kompost · ✘ in den Bach
+1. Er steht auf der **EU-Liste** eindringender fremder Arten. Verboten ist unter anderem, ihn zu **halten, züchten, verkaufen, tauschen oder aussetzen**. Einen Bestand **meldest** du der Gemeinde.
+   - Frage: Was ist mit Samen vom Riesen-Bärenklau verboten?
+   - ✔ tauschen, verkaufen und aussäen · ✘ melden und aus der Ferne zeigen · ✘ fotografieren und im Buch nachlesen
+2. Fachleute stechen die Wurzel mindestens **15 bis 20 Zentimeter** tief ab, dann treibt sie nicht mehr aus. Dafür gehören lange dichte Kleidung, Handschuhe und Schutzbrille an, am besten bei **trübem Wetter**.
+   - Frage: Wie tief muss die Wurzel mindestens abgestochen werden?
+   - ✔ etwa 15 bis 20 Zentimeter tief · ✘ nur knapp unter den Blättern · ✘ ein bis zwei Zentimeter tief
+3. **Blütendolden** zu früh abzuschneiden, führt zu **Notblüten**. Samenstände nie auf den Kompost, sondern in den Restmüll. Danach muss man **mehrere Jahre nachschauen**.
+   - Frage: Was passiert, wenn man die Dolden zu früh abschneidet?
+   - ✔ Die Pflanze treibt Notblüten nach. · ✘ Die Wurzel stirbt sofort ganz ab. · ✘ Der Saft verliert seine Wirkung.
 
-Quellen: ADAC „Bärenklau“; Apotheken Umschau; Pflanzenschutzdienst Niedersachsen.
+Quellen: Verordnung (EU) Nr. 1143/2014 Artikel 7; HLNUG Hessen, Maßnahmenblatt Riesen-Bärenklau (2019); Landeskonzept Riesen-Bärenklau Sachsen.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

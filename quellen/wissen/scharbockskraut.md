@@ -41,57 +41,57 @@ Quellen: NABU Bochum „Scharbockskraut“; outdoor-magazin.com „Scharbockskra
 Quellen: quellen/wissen/sumpfdotterblume.md und baerlauch.md (dort geprüft); NABU „Sumpfdotterblume im Porträt“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. In den **Blattachseln** sitzen nach der Blüte kleine **Brutknöllchen**, so groß wie Getreidekörner. Aus ihnen wachsen neue Pflanzen.
-   - Frage: Wie vermehrt sich das Scharbockskraut vor allem?
-   - ✔ über Brutknöllchen und Wurzelknollen · ✘ nur über Pilzsporen · ✘ durch Ausläufer in der Luft
-2. Es nutzt die **kurze Zeit mit Licht** im Frühling, bevor die Bäume Schatten werfen.
-   - Frage: Warum ist es so früh dran?
-   - ✔ weil dann noch Licht auf den Waldboden fällt · ✘ weil es Frost braucht, um zu blühen im Juli · ✘ weil es im Sommer lieber klettert
-3. Bei **Regen** und früh am Morgen bleiben die Blüten **geschlossen**.
-   - Frage: Wann siehst du die Blüten offen?
-   - ✔ bei trockenem Wetter am Tag · ✘ nur bei Regen · ✘ nur mitten in der Nacht
+1. Die **Brutknöllchen** in den Blattachseln sind weiß und etwa so groß wie Getreidekörner. Sie fallen im **Mai** zu Boden, überwintern dort und treiben im nächsten Frühjahr aus.
+   - Frage: Was passiert mit den Brutknöllchen im Mai?
+   - ✔ Sie fallen ab und treiben im nächsten Frühjahr aus. · ✘ Sie öffnen sich und streuen Samen in den Wind. · ✘ Sie verholzen und wachsen zu kleinen Sträuchern.
+2. Trotz vieler Insektenbesuche bildet es bei uns **kaum Samen**. Es vermehrt sich fast nur über Knöllchen. Mit **Gartenerde** oder Pflanzgut verschleppt man es darum leicht.
+   - Frage: Wodurch verschleppt man es leicht?
+   - ✔ mit Erde, in der Knöllchen stecken · ✘ mit Blüten in der Blumenvase · ✘ mit trockenen Blättern im Buch
+3. Es nutzt die **kurze Zeit mit Licht**, bevor die Bäume Laub tragen. Danach zieht es sich zurück und wartet in seinen **Speicherknollen** auf das nächste Jahr.
+   - Frage: Warum ist es so früh im Jahr dran?
+   - ✔ Vor dem Laubaustrieb fällt Licht auf den Boden. · ✘ Es braucht die Sommerhitze für seine Blüten. · ✘ Im Herbst fressen Vögel alle seine Blätter.
 
-Quellen: apotheken.de „Scharbockskraut“; NABU Bochum „Scharbockskraut“.
+Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten der Universität Potsdam, Pflanze des Monats „Ficaria verna“; Drenckhahn u. a., Arbeit zur Gattung Ficaria (Universität Würzburg).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Junge Blätter passen **in kleiner Menge** in den Frühlingssalat oder in den Quark. Sie schmecken mild.
-   - Frage: Wie nutzt man die jungen Blätter?
-   - ✔ in kleiner Menge im Salat oder Quark · ✘ als große Schüssel Gemüse jeden Tag · ✘ man isst nur die Blüten
-2. Schmeckt ein Blatt **scharf oder bitter**, ist es schon zu spät. **Ausspucken** und stehen lassen.
+1. Nur **junge Blätter vor der Blüte**, als kleine Zugabe in Salat oder Quark. Schmeckt ein Blatt **scharf oder bitter**: ausspucken und nichts davon sammeln.
    - Frage: Was tust du, wenn ein Blatt scharf schmeckt?
-   - ✔ ausspucken und nichts davon sammeln · ✘ mehr davon essen · ✘ mit Zucker überdecken
-3. Zu viel frisches Kraut kann **Magen, Darm und Harnwege reizen**, der Saft auch die **Haut**. Bei Beschwerden den **Giftnotruf** anrufen.
-   - Frage: Was kann zu viel davon auslösen?
-   - ✔ Reizungen in Magen und Darm · ✘ gar nichts · ✘ grüne Haare
+   - ✔ ausspucken und nichts davon sammeln · ✘ mehr davon essen, bis es mild wird · ✘ mit Zucker überdecken und essen
+2. Am giftigsten sind der **Wurzelstock** und die **Brutknöllchen**. Sie gehören nie in die Küche.
+   - Frage: Welche Teile sind am giftigsten?
+   - ✔ Wurzelstock und Brutknöllchen · ✘ die ganz jungen Blätter im März · ✘ die Stiele ganz oben an der Blüte
+3. Der Giftstoff heißt **Protoanemonin**. Er reizt Haut und Schleimhäute und kann **Übelkeit, Erbrechen und Durchfall** auslösen. Dann den **Giftnotruf** anrufen.
+   - Frage: Welche Beschwerden passen zu einer Vergiftung damit?
+   - ✔ Übelkeit, Erbrechen und Durchfall · ✘ Husten, Schnupfen und Heiserkeit · ✘ Kratzen im Ohr und Schluckauf
 
-Quellen: apotheken.de „Scharbockskraut“; NABU Bochum „Scharbockskraut“; BfR Fragen und Antworten zu Giftpflanzen.
+Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten Potsdam „Ficaria verna“; DocCheck Flexikon „Protoanemonin“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „Scharbock“ ist ein altes Wort für **Skorbut**, die Krankheit bei Mangel an **Vitamin C**. Die frühen Blätter waren nach dem Winter das **erste frische Grün**.
    - Frage: Gegen welchen Mangel half das Kraut früher?
-   - ✔ gegen Vitamin-C-Mangel · ✘ gegen Wassermangel · ✘ gegen Mangel an Schlaf
-2. **Seefahrer-Wissen geprüft:** Vitamin C ist wirklich drin. Heute bekommst du es aber leicht und ohne Risiko aus Obst und Gemüse.
+   - ✔ gegen Mangel an Vitamin C · ✘ gegen Mangel an Trinkwasser · ✘ gegen Mangel an Schlaf
+2. Altes Küchenwissen: **Trocknen und Kochen** nehmen dem Kraut die Schärfe. Das stimmt. Es ist aber **kein Freibrief**, Kraut aus der Blütezeit in Mengen zu essen.
+   - Frage: Was stimmt über das Trocknen?
+   - ✔ Es nimmt Schärfe, ist aber kein Freibrief. · ✘ Es macht den Giftstoff viel stärker. · ✘ Es macht auch große Mengen ganz gesund.
+3. Gegen **Skorbut** braucht es heute niemand mehr. Obst und Gemüse liefern das ganze Jahr genug Vitamin C, ohne das Risiko durch den Giftstoff.
    - Frage: Braucht man das Kraut heute gegen Skorbut?
-   - ✔ Nein, Obst und Gemüse liefern genug Vitamin C. · ✘ Ja, ohne geht es nicht. · ✘ Ja, aber nur im Sommer.
-3. Beim **Trocknen** wird der reizende Stoff **abgebaut**. Darum hielt man getrocknetes Kraut für unbedenklich. Frisches aus der Blütezeit isst man trotzdem nicht.
-   - Frage: Was geschieht beim Trocknen?
-   - ✔ Der reizende Stoff wird abgebaut. · ✘ Er wird viel stärker. · ✘ Aus den Blättern werden Knollen.
+   - ✔ Nein, Obst und Gemüse liefern genug Vitamin C. · ✘ Ja, kein anderes Grün enthält Vitamin C. · ✘ Ja, man sollte täglich viel davon essen.
 
 Wofür man es früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: apotheken.de „Scharbockskraut“ (Name, Skorbut); NABU Bochum „Scharbockskraut“ (Vitamin C, Trocknen).
+Quellen: Spektrum Lexikon der Biologie „Scharbockskraut“; Botanischer Garten Potsdam „Ficaria verna“; NABU Bochum „Scharbockskraut“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Zupfe nur **einzelne Blätter** und lass die Pflanze mit ihren **Knöllchen** im Boden.
-   - Frage: Wie erntest du schonend?
-   - ✔ einzelne Blätter zupfen, Knollen bleiben im Boden · ✘ den ganzen Teppich ausgraben · ✘ alle Blüten abreißen
-2. Pflücke nur, wo **viel davon** steht, und nur so viel, wie du gleich brauchst. In **Naturschutzgebieten** lässt du alles stehen.
-   - Frage: Wo sammelst du nicht?
-   - ✔ im Naturschutzgebiet · ✘ im eigenen Garten · ✘ wo viel davon steht und es erlaubt ist
-3. Gib beim Zeigen immer die **Zeitregel** mit: **Vor der Blüte ja, mit Blüte nein.**
-   - Frage: Welche Merkregel gibst du weiter?
-   - ✔ vor der Blüte ja, mit Blüte nein · ✘ je gelber, desto besser · ✘ immer alles essbar
+1. Unten an den Blütenblättern ist eine Stelle, die **kaum UV-Licht** zurückwirft. Insekten sehen UV: Für sie ist das ein **Wegweiser zum Nektar**, ein Saftmal.
+   - Frage: Was ist das Saftmal beim Scharbockskraut?
+   - ✔ eine Stelle ohne UV-Glanz, die zum Nektar weist · ✘ ein roter Tropfen, der aus dem Blatt quillt · ✘ ein Fleck, den nur Menschen sehen können
+2. Fachleute schauen in die **Blattachseln**: Unsere häufige Form mit **Brutknöllchen** setzt kaum Samen an. Verwandte **ohne Knöllchen** vermehren sich über Samen.
+   - Frage: Worauf achten Fachleute, um die Formen zu trennen?
+   - ✔ ob Brutknöllchen in den Blattachseln sitzen · ✘ wie laut die Stängel beim Brechen knacken · ✘ ob die Blätter im Winter Haare bekommen
+3. Die Blüten stehen etwa von **9 bis 17 Uhr** offen, je nach Temperatur. Zum Ansehen und Fotografieren gehst du also **tagsüber** hin.
+   - Frage: Wann gehst du zum Bestimmen der Blüten?
+   - ✔ tagsüber zwischen Vormittag und Nachmittag · ✘ frühmorgens noch vor Sonnenaufgang · ✘ spät am Abend nach Einbruch der Nacht
 
-Quellen: Bundesnaturschutzgesetz § 39; NABU Bochum „Scharbockskraut“.
+Quellen: Wikipedia „Scharbockskraut“; Drenckhahn u. a., Arbeit zur Gattung Ficaria (Universität Würzburg).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

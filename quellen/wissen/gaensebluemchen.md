@@ -41,57 +41,57 @@ Quellen: LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen 
 Quellen: gartenjournal.net „Gänseblümchen: ähnliche Blumen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Was wie eine einzige Blüte aussieht, sind **viele kleine Blüten** in einem Körbchen. So ist es bei allen **Korbblütlern**, auch beim Löwenzahn.
+1. Was wie eine Blüte aussieht, ist ein **Körbchen** mit über hundert Blüten: in der Mitte etwa **75 bis 125 gelbe Röhrenblüten**, außen die weißen **Zungenblüten** in zwei Reihen.
    - Frage: Was ist ein Köpfchen des Gänseblümchens wirklich?
-   - ✔ viele kleine Blüten in einem Körbchen · ✘ eine einzige große Blüte · ✘ ein zusammengerolltes Blatt
-2. Es hält **Mähen und Betreten** gut aus. Darum steht es oft gerade dort, wo der Rasen häufig geschnitten wird.
-   - Frage: Warum findet man es oft im kurzen Rasen?
-   - ✔ weil es Mähen und Treten gut verträgt · ✘ weil es nur auf Steinen wächst · ✘ weil es jedes Jahr neu gesät werden muss
-3. Viele **Wildbienen** und **Schwebfliegen** besuchen die Köpfchen. Eine Ecke Rasen, die blühen darf, hilft ihnen.
-   - Frage: Wem hilft eine blühende Rasenecke?
-   - ✔ Wildbienen und Schwebfliegen · ✘ den Fischen · ✘ niemandem
+   - ✔ ein Körbchen mit über hundert kleinen Blüten · ✘ eine einzige Blüte mit vielen Blütenblättern · ✘ ein Büschel aus gefärbten Blättern
+2. Auf und zu geht das Köpfchen durch **Wachstum**: Nachts und bei Kälte wächst die **Außenseite** der weißen Strahlen stärker als die Innenseite, und das Körbchen schließt sich.
+   - Frage: Wie schließt sich das Köpfchen?
+   - ✔ Die Außenseite der Strahlen wächst stärker. · ✘ Die Strahlen füllen sich mit Regenwasser. · ✘ Ein Muskel im Stiel zieht sie zusammen.
+3. Es vermehrt sich nicht nur durch Samen: Kurze **Ausläufer** bilden neue Rosetten daneben. So entstehen ganze Polster im Rasen.
+   - Frage: Wie entstehen dichte Gänseblümchen-Polster?
+   - ✔ durch Ausläufer, die neue Rosetten bilden · ✘ durch Sporen wie bei den Pilzen · ✘ durch Knollen, die der Wind verweht
 
-Quellen: gartenjournal.net „Gänseblümchen Blütezeit“; naturadb.de „Bellis perennis“.
+Quellen: Wikipedia „Gänseblümchen“; Botanischer Verein Bochum, Pflanzenporträt Bellis perennis (Jahrbuch 9, 2018); Wikipedia (englisch) „Bellis perennis“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Blätter, Knospen und Blüten** sind essbar, zum Beispiel im Salat, im Kräuterquark oder als Schmuck auf dem Brot. Junge Blätter schmecken am besten, ältere werden herb.
+1. **Blätter, Knospen und Blüten** sind essbar, zum Beispiel im Salat oder Kräuterquark. Junge Blätter schmecken am besten, ältere werden herb.
    - Frage: Was kann man vom Gänseblümchen essen?
-   - ✔ Blätter, Knospen und Blüten · ✘ nur die Wurzel · ✘ gar nichts, es ist giftig
+   - ✔ Blätter, Knospen und Blüten · ✘ nur die Wurzel und den Stiel · ✘ gar nichts, es ist giftig
 2. Die geschlossenen **Knospen** kann man in Essig einlegen. Nach etwa zwei Wochen nimmt man sie **wie Kapern**.
    - Frage: Wofür legt man die Knospen in Essig?
-   - ✔ als Ersatz für Kapern · ✘ als Farbe zum Streichen · ✘ als Dünger
-3. Sammle nicht an **viel befahrenen Straßen**, bei Fabriken oder auf **gespritzten** Flächen. Auch dort, wo Hunde laufen, lässt man es besser.
-   - Frage: Wo sammelst du lieber nicht?
-   - ✔ an Straßen und auf gespritzten Flächen · ✘ im eigenen ungespritzten Garten · ✘ auf einer sauberen Wiese
-
-Quellen: gesundheit.gv.at „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“.
-
-## Stufe 6 · Altmeister · Überliefertes
-1. Eine Wetterregel für die Wiese: **Gehen die Gänseblümchen am Tag zu, wird es trüb.** Etwas ist dran, denn bei schlechtem Wetter schließen sie sich. Eine sichere Vorhersage ist es nicht.
-   - Frage: Was stimmt an dieser Wetterregel?
-   - ✔ Bei trübem Wetter gehen sie zu, sicher vorhersagen können sie nichts. · ✘ Sie sagen den Regen eine Woche genau voraus. · ✘ Sie gehen nur bei Sonne zu.
-2. Die ersten Blätter und Blüten sind **frisches Grün im Frühling**, wenn der Garten noch leer ist. Iss davon **nur kleine Mengen**, denn viel auf einmal kann den Magen ärgern.
-   - Frage: Wie viel isst man davon?
-   - ✔ kleine Mengen als Zugabe · ✘ jeden Tag eine große Schüssel pur · ✘ nur die Wurzeln, so viele man will
+   - ✔ als Ersatz für Kapern · ✘ als Farbe zum Färben · ✘ als Dünger für Beete
 3. Die Blüten lassen sich **trocknen**: locker ausbreiten, luftig oder bei etwa **50 Grad** im Ofen. So hast du sie auch später noch.
    - Frage: Wie trocknet man die Blüten?
-   - ✔ locker ausgebreitet, bei niedriger Wärme · ✘ im Plastikbeutel in der Sonne · ✘ bei 250 Grad im Ofen
+   - ✔ locker ausgebreitet, bei niedriger Wärme · ✘ dicht gestapelt in einem Plastikbeutel · ✘ bei 250 Grad kurz im heißen Ofen
+
+Quellen: gesundheit.gv.at „Gänseblümchen“; LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“.
+
+## Stufe 6 · Altmeister · Überliefertes
+1. Alte Wiesenregel: **Gehen die Gänseblümchen am Tag zu, wird es trüb.** Sie reagieren auf Kälte und schlechtes Wetter, das gerade da ist. Eine Vorhersage ist es **nicht**.
+   - Frage: Was stimmt an dieser Wetterregel?
+   - ✔ Sie zeigen das Wetter von jetzt, nicht das von morgen. · ✘ Sie sagen den Regen eine Woche im Voraus an. · ✘ Sie schließen sich nur bei großer Hitze.
+2. **Frisches Grün auch im Winter:** Die Rosette überwintert, und die Pflanze verträgt Frost bis etwa **minus 15 Grad**. In milden Wochen findest du sogar Blüten.
+   - Frage: Warum findet man auch im Winter etwas davon?
+   - ✔ Die Blattrosette überlebt auch starken Frost. · ✘ Die Pflanze wandert tief unter die Erde. · ✘ Die Blätter werden jeden Herbst neu gesät.
+3. „Wer oft genug **mäht**, wird sie los.“ **Irrtum.** Die Blätter liegen flach am Boden, und die Pflanze kommt nach dem Schnitt wieder. Freu dich lieber über die Blüten.
+   - Frage: Wird man Gänseblümchen durch häufiges Mähen los?
+   - ✔ Nein, sie kommen immer wieder. · ✘ Ja, nach dem zweiten Mal Mähen. · ✘ Ja, wenn man mittags mäht.
 
 Wofür man es früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“; naturadb.de „Bellis perennis“ (Schließen bei schlechtem Wetter).
+Quellen: Botanischer Verein Bochum, Pflanzenporträt Bellis perennis; Wikipedia „Gänseblümchen“; Wikipedia (englisch) „Bellis perennis“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Pflücke **nicht alles an einer Stelle** ab. Lass genug Köpfchen für Insekten und für Samen stehen.
-   - Frage: Wie pflückst du richtig?
-   - ✔ nur einen Teil, der Rest bleibt stehen · ✘ alles, bis nichts mehr blüht · ✘ mit Wurzeln ausreißen
-2. Wer im Rasen **nicht jedes Blümchen bekämpft** und auf Gift verzichtet, hat fast das ganze Jahr Blüten vor der Tür.
-   - Frage: Was hilft den Gänseblümchen im Garten?
-   - ✔ auf Gift verzichten und sie blühen lassen · ✘ Unkrautvernichter streuen · ✘ den Rasen mit Folie abdecken
-3. Es ist eine gute **erste Pflanze für Kinder**: leicht zu erkennen und essbar. Zeig dabei gleich die Regel: **Nur essen, was man sicher kennt**, und erst nach dem Fragen.
-   - Frage: Welche Regel gibst du Kindern mit?
-   - ✔ nur essen, was man sicher kennt, und vorher fragen · ✘ alles Weiße darf man essen · ✘ erst essen, dann nachschauen
+1. In jedem Körbchen reift **zuerst der Pollen**, erst später ist die Narbe bereit. So kommt eher Pollen von **anderen Blüten** an. Bringer sind Fliegen, Bienen und Hummeln.
+   - Frage: Warum reift der Pollen vor der Narbe?
+   - ✔ damit eher fremder Pollen die Blüte bestäubt · ✘ damit die Blüte schneller verwelken kann · ✘ damit keine Insekten an die Blüte gehen
+2. Die Samen haben **keine Schirmchen** wie beim Löwenzahn. **Regentropfen** schleudern sie weg, auch Wind, Tiere und Menschen tragen sie weiter, meist nur ein kurzes Stück.
+   - Frage: Wie verbreiten sich die Samen?
+   - ✔ Regen, Wind und Tiere tragen sie ein kurzes Stück. · ✘ Sie fliegen an Schirmchen viele Kilometer weit. · ✘ Die reife Pflanze verschießt sie mit lautem Knall.
+3. Die gefüllten **Tausendschön** aus der Gärtnerei sind dieselbe Art. Bei ihnen wurden gelbe Röhrenblüten zu Zungenblüten **umgezüchtet**. Für Insekten ist die **einfache Form** mit gelber Mitte die bessere.
+   - Frage: Was wurde beim Tausendschön verändert?
+   - ✔ Aus gelben Röhrenblüten wurden Zungenblüten. · ✘ Aus dem Stiel wurde ein verholzter Stamm. · ✘ Aus den Blättern wurden feine Dornen.
 
-Quellen: Bundesnaturschutzgesetz § 39 (Handstrauß-Regel); gesundheit.gv.at „Gänseblümchen“.
+Quellen: Wikipedia „Gänseblümchen“; Botanischer Verein Bochum, Pflanzenporträt Bellis perennis.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

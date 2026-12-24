@@ -41,38 +41,38 @@ Quellen: naturadb.de; ptaheute.de; gartenjournal.net „Sauerampfer essen“.
 Quellen: gartenjournal.net „Sauerampfer: Verwechslung“; quellen/wissen/aronstab.md (dort geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Es gibt **männliche und weibliche Pflanzen**. Nur die weiblichen bilden Samen.
-   - Frage: Was ist beim Sauerampfer besonders?
-   - ✔ männliche und weibliche Blüten sitzen auf verschiedenen Pflanzen · ✘ er blüht nie · ✘ er hat keine Wurzeln
-2. Seine Blätter sind **Futter für Raupen** der **Feuerfalter**. Ein Stück Wiese mit Ampfer hilft diesen Schmetterlingen.
-   - Frage: Wem nützt der Sauerampfer besonders?
-   - ✔ den Raupen der Feuerfalter · ✘ den Fröschen als Nest · ✘ den Spechten als Höhle
-3. Die **Pfahlwurzel** reicht tief. So kommt er auch an Wasser, das weiter unten ist. Seine **Samen** bleiben jahrelang keimfähig.
-   - Frage: Was hat der Sauerampfer unter der Erde?
-   - ✔ eine tiefe Pfahlwurzel · ✘ eine Zwiebel wie die Tulpe · ✘ eine Knolle wie die Kartoffel
+1. Es gibt **männliche und weibliche Pflanzen**. Zur Blüte erkennst du sie: männliche Blüten haben **rote Ränder**, weibliche tragen **tiefrote Narben**. Samen gibt es nur an den weiblichen.
+   - Frage: An welcher Pflanze reifen beim Sauerampfer Samen?
+   - ✔ nur an den weiblichen Pflanzen · ✘ nur an den männlichen Pflanzen · ✘ an jeder Pflanze gleich viel
+2. Den Pollen trägt der **Wind**, Insekten braucht er dafür nicht. Darum sind die Blüten klein und unscheinbar.
+   - Frage: Wer bestäubt den Sauerampfer?
+   - ✔ der Wind · ✘ die Hummeln · ✘ die Fledermäuse
+3. Seine **Pfahlwurzel** reicht bis etwa **eineinhalb Meter** tief, dazu treibt die Wurzel neue Sprosse. So kommt er nach dem Mähen wieder.
+   - Frage: Warum treibt er nach dem Mähen wieder aus?
+   - ✔ Er hat eine tiefe Wurzel, die neu austreibt. · ✘ Er sät sich noch am selben Tag neu aus. · ✘ Er holt Wasser über seine Blüten.
 
 Quellen: naturadb.de „Rumex acetosa“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Junge Blätter passen in **Salat, Suppe, Soße** oder zum Ei. Die berühmte **Frankfurter Grüne Soße** enthält ihn.
-   - Frage: Wofür nimmt man Sauerampfer?
-   - ✔ für Salat, Suppe und Soße · ✘ als Brennholz · ✘ zum Färben von Stein
-2. **Kurz in kochendes Wasser** und das Wasser **wegschütten** senkt die Oxalsäure. Mit **Milch oder Sahne** bindet sich ein Teil davon.
+   - Frage: Wofür nimmt man Sauerampfer in der Küche?
+   - ✔ für Salat, Suppe und Soße · ✘ zum Binden von Marmelade · ✘ als Ersatz für Mehl
+2. **Kurz in kochendes Wasser** und das Wasser **wegschütten** senkt die Oxalsäure. **Milch oder Sahne** binden mit ihrem Kalzium einen weiteren Teil.
    - Frage: Wie senkst du die Oxalsäure?
-   - ✔ kurz blanchieren und das Wasser wegschütten · ✘ roh in großen Mengen essen · ✘ das Kochwasser trinken
-3. Iss ihn nur **in Maßen**. Wer **Nierensteine** oder Nierenprobleme hat, lässt ihn besser weg. Kinder bekommen nur wenig.
-   - Frage: Wer sollte besonders vorsichtig sein?
-   - ✔ Menschen mit Nierensteinen oder Nierenproblemen, auch Kinder · ✘ Menschen mit Brille · ✘ niemand
+   - ✔ blanchieren, Wasser weg und Sahne dazu · ✘ roh essen und viel Essig darüber · ✘ lange liegen lassen und salzen
+3. Oxalsäure bindet **Kalzium und Eisen** und kann Nierensteine fördern. Wer **Nierensteine** oder Nierenprobleme hat, lässt ihn weg. Kinder bekommen nur wenig.
+   - Frage: Wer sollte beim Sauerampfer besonders aufpassen?
+   - ✔ Menschen mit Nierenproblemen und Kinder · ✘ Menschen mit Brille oder Hörgerät · ✘ Menschen, die gern Fahrrad fahren
 
-Quellen: gartenjournal.net „Sauerampfer essen“; ökotest „Oxalsäure“.
+Quellen: gartenjournal.net „Sauerampfer essen“; Utopia „Oxalsäure“; ökotest „Oxalsäure“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Nach dem Winter war er früher ein **frisches Grün** mit **Vitamin C**, als es kaum frisches Gemüse gab.
+1. Nach dem Winter war er früher ein begehrtes **frisches Grün** mit **Vitamin C**, als es kaum frisches Gemüse gab.
    - Frage: Warum war er früher im Frühling begehrt?
-   - ✔ als frisches Grün mit Vitamin C · ✘ als Ersatz für Salz · ✘ weil er Feuer macht
-2. „**Sauer macht gesund**, also viel davon.“ Das ist ein **Irrtum**. Zu viel Oxalsäure kann den **Nieren** schaden und das **Kalzium** im Körper stören.
+   - ✔ als frisches Grün mit Vitamin C · ✘ als Ersatz für teures Salz · ✘ weil er das Herdfeuer anfachte
+2. „**Sauer macht gesund**, also viel davon.“ Das ist ein **Irrtum**. Gerade das Saure ist die Oxalsäure, und zu viel davon belastet die **Nieren**.
    - Frage: Stimmt „viel Sauerampfer ist besonders gesund“?
-   - ✔ Nein, zu viel kann den Nieren schaden. · ✘ Ja, je mehr desto besser. · ✘ Ja, wenn man ihn roh isst.
+   - ✔ Nein, zu viel belastet die Nieren. · ✘ Ja, je saurer, desto gesünder. · ✘ Ja, solange man ihn roh isst.
 3. Haltbar machst du ihn besser durch **Einfrieren** als durch Trocknen. Beim Trocknen geht viel vom Geschmack verloren.
    - Frage: Wie hält er sich am besten?
    - ✔ eingefroren · ✘ in der Sonne getrocknet · ✘ offen auf der Fensterbank
@@ -82,16 +82,16 @@ Wofür man ihn früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 Quellen: ptaheute.de „Sauerampfer“; gartenjournal.net „Sauerampfer essen“; ökotest „Oxalsäure“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nimm nur **ein paar Blätter je Pflanze** und lass die Wurzel stehen. So treibt er nach.
-   - Frage: Wie erntest du schonend?
-   - ✔ wenige Blätter je Pflanze, Wurzel bleibt · ✘ die ganze Pflanze ausreißen · ✘ alles bis zum Boden mähen und mitnehmen
-2. Lass **einige Stängel blühen** und Samen reifen. Davon leben auch die Feuerfalter-Raupen.
-   - Frage: Warum lässt du Stängel stehen?
-   - ✔ für Samen und Raupen · ✘ damit er weniger sauer wird · ✘ damit er schneller verwelkt
-3. Sammle nicht an **Straßen**, auf **gedüngten oder gespritzten** Flächen oder wo Hunde laufen.
-   - Frage: Wo sammelst du lieber nicht?
-   - ✔ an Straßen und auf gespritzten Flächen · ✘ auf einer sauberen Wiese · ✘ im eigenen Garten ohne Gift
+1. Sein Verwandter, der **Kleine Sauerampfer**, wird nur etwa **30 Zentimeter** hoch. Er zeigt **sauren, mageren Boden ohne Kalk** an.
+   - Frage: Was verrät der Kleine Sauerampfer über den Boden?
+   - ✔ Er ist sauer, mager und ohne Kalk. · ✘ Er ist fett, nass und voller Kalk. · ✘ Er ist salzig wie am Meeresstrand.
+2. Fachmerkmal am Stängel: Wo ein Blatt ansetzt, sitzt eine dünne **häutige Scheide** um den Stängel, beim Wiesen-Sauerampfer **fransig gezähnt**.
+   - Frage: Was sitzt beim Sauerampfer am Blattansatz um den Stängel?
+   - ✔ eine dünne, fransige Hautscheide · ✘ ein Ring aus harten Dornen · ✘ eine klebrige blaue Beere
+3. Raupen des **Kleinen Feuerfalters** fressen Ampfer. Die letzte Generation **überwintert als Raupe**. Lass darum einen Streifen mit Ampfer auch im Herbst stehen.
+   - Frage: Warum lässt du im Herbst einen Streifen stehen?
+   - ✔ Raupen des Feuerfalters überwintern dort. · ✘ Die Blätter werden erst im Schnee sauer. · ✘ Der Ampfer erfriert, sobald man mäht.
 
-Quellen: Bundesnaturschutzgesetz § 39; naturadb.de; gartenjournal.net.
+Quellen: Universität Bayreuth, Steckbriefe „Rumex acetosa“ und „Rumex acetosella“; naturadb.de „Lycaena phlaeas“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
