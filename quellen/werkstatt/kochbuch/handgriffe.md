@@ -18,3 +18,11 @@
 - Brötchen einweichen und Hackteig kneten; Laib formen
 - Braten einreiben; Braten begießen; Häute entfernen; Beize ansetzen; Soße binden
 - Gargrad prüfen (anschneiden, Thermometer, Gabelprobe)
+
+## Gruppe C7: Stufe 4, Backen (24.12.2026)
+- Nüsse rösten und im Tuch abreiben; Nüsse mahlen
+- Butter und Zucker schaumig rühren; Eier einzeln in eine Tasse schlagen; Mehl locker unterheben; Stäbchenprobe
+- Mürbeteig rasch kneten; ausrollen; Plätzchen ausstechen
+- Brennnesseln blanchieren und Kräuter fein hacken
+- Sauerteig ansetzen und füttern; Hefe auflösen; Hefeteig kneten; Laib formen; Klopfprobe beim Brot
+- Zwetschgen entsteinen
