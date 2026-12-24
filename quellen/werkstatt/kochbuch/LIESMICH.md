@@ -89,8 +89,8 @@ Kochangaben geprüft: Bärlauch jedes Blatt einzeln prüfen, Geruchsprobe unsich
 Gemeldete Handgriffe: Pilze putzen und schneiden · Kräuter in Streifen schneiden und hacken · Butter mit Kräutern verkneten · kalte Kartoffeln pellen und in Scheiben schneiden · Zwiebel würfeln · Kartoffeln reiben und im Tuch ausdrücken · Pfannkuchenteig glatt rühren · Pfannkuchen wenden · brennendes Fett mit dem Deckel löschen · Fisch schuppen, ausnehmen, waschen und trocken tupfen · mehlieren · Gargrad beim Fisch prüfen (Rückenflosse, Gräte).
 
 ### Stand Gruppe C8 (24.12.2026)
-6 Gerichte liegen in `muster/gerichte/`. 35 Bilder `k5_*` vom Nutzer freigegeben und bestellt (nicht noch einmal bestellen): Serie229 batch_6b2d4c81f7c481908beedf99d4b8ce79, Serie230 batch_6b2d4c832b1081909e96350187e1a619, Serie231 batch_6b2d4c8435408190b6241227070ac30e. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
-Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holundersoße.
+6 Gerichte liegen in `muster/gerichte/`. 35 Bilder `k5_*` liegen in `motive/` (abgeholt und angesehen, nicht noch einmal bestellen): Serie229 batch_6b2d4c81f7c481908beedf99d4b8ce79, Serie230 batch_6b2d4c832b1081909e96350187e1a619, Serie231 batch_6b2d4c8435408190b6241227070ac30e. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
+Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holundersoße. Bild `k5_astrudel_ziehen` zeigt den Teig mit den Fingern gezogen, der Text rät zu den Handrücken.
 
 ## Gruppe C7: Bildauftrag (24.12.2026, vom Nutzer freigegeben, Sammelauftrag, niedrige Qualität)
 Serie225 batch_6b2d4c847e8081909a2043f6402bbf7b, Serie226 batch_6b2d4c858ae8819082a25131519a6a67, Serie227 batch_6b2d4c86a9608190a4c1c40d6fb07e4d (je 14 Bilder `k4_*`). Nicht noch einmal bestellen.
