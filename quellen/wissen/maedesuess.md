@@ -41,30 +41,30 @@ Quellen: LfL Bayern „Mädesüß“ (Standorte, Blütezeit Juni bis August, Nam
 Quellen: LfL Bayern „Mädesüß“; Suchergebnisse zu Filipendula vulgaris (kleiner, trockene Standorte). ⚠ Der Unterschied zur Dolde ist allgemeines Bestimmungswissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Viele **Insekten** holen sich an den Blüten **Blütenstaub**, besonders Käfer, Fliegen und Bienen.
-   - Frage: Was holen Insekten vor allem an den Blüten?
-   - ✔ Blütenstaub · ✘ süßes Harz · ✘ klares Wasser
-2. Feuchte Wiesen mit Mädesüß sind **Lebensraum** für viele Tiere. Wird entwässert, verschwindet beides.
-   - Frage: Was gefährdet das Mädesüß?
-   - ✔ das Entwässern feuchter Wiesen · ✘ zu viel Regen im Sommer · ✘ der Besuch von Bienen
-3. Mädesüß hält mit seinen Wurzeln **Ufer und Grabenränder** fest. Darum lässt man an Bächen einen **ungemähten Streifen** stehen.
-   - Frage: Warum lässt man Mädesüß am Ufer stehen?
-   - ✔ Es hält das Ufer fest und bietet Lebensraum. · ✘ Es staut das Wasser im Bach dauerhaft auf. · ✘ Es vertreibt alle Tiere vom Wasser.
+1. Das Mädesüß ernährt viele Tiere: **37 Wildbienenarten** holen dort Nektar oder Pollen, und **16 Raupenarten** fressen an der Pflanze, zum Beispiel die des **Kleinen Nachtpfauenauges** und des **Mädesüß-Perlmuttfalters**.
+   - Frage: Wem dient das Mädesüß außer den Menschen?
+   - ✔ vielen Wildbienen und den Raupen mehrerer Schmetterlinge · ✘ nur den Stechmücken am Wasser · ✘ keinem Tier, weil es so stark duftet
+2. Leuchtend **orange Schwellungen** an Blattstielen und Blattadern stammen vom **Mädesüß-Rost**, einem Pilz. Die Stiele sind dann dick und verkrümmt. Solche Pflanzenteile kommen nicht in den Erntekorb.
+   - Frage: Was bedeuten orange Schwellungen an den Blattstielen?
+   - ✔ Ein Rostpilz hat die Pflanze befallen. · ✘ Die Pflanze ist besonders reif und aromatisch. · ✘ Dort wachsen die neuen Blütenknospen.
+3. Aus den Blüten werden kleine **gebogene Nüsschen**. Ein Teil bleibt bis zum nächsten Frühling an den dürren Stängeln und sät sich noch aus. Im Garten lässt man die Stängel darum über den Winter stehen.
+   - Frage: Warum lässt man die dürren Stängel stehen?
+   - ✔ Daran hängen noch Früchte, die sich bis zum Frühling verbreiten. · ✘ Sie wärmen das Wasser im Graben. · ✘ Aus ihnen treiben im Frühling die Blätter neu aus.
 
-Quellen: Allgemeines ökologisches Wissen zu Hochstaudenfluren; LfL Bayern „Mädesüß“ (Ufer, Feuchtwiesen). ⚠ Uferschutz durch Wurzeln nicht einzeln nachgeprüft.
+Quellen: naturadb.de „Filipendula ulmaria“ (Wildbienen, Raupen, Nüsschen bleiben bis ins Frühjahr); Wikipedia (englisch) „Triphragmium ulmariae“ (Rostpilz an Blattstielen und Mittelrippen, orange Sporenlager).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die **Blüten** geben Getränken, **Sirup, Gelee** und Süßspeisen einen Geschmack nach Honig und Mandel. Man braucht nur wenige.
-   - Frage: Wofür nimmt man die Blüten in der Küche?
-   - ✔ für Sirup, Gelee und Süßspeisen · ✘ als scharfes Gewürz für Fleisch · ✘ als Ersatz für Speisesalz
-2. **Junge Blätter** kann man sparsam in den Salat geben. Ältere schmecken **streng nach Arznei**.
-   - Frage: Welche Blätter nimmt man für den Salat?
-   - ✔ nur junge, und davon wenig · ✘ möglichst alte, große Blätter · ✘ vertrocknete braune Blätter
-3. Pflücke an einem **trockenen Tag** nur einzelne Blütenstände und schüttle **Insekten** vorsichtig ab. Wie man sie verarbeitet, erfährst du im **Kochbuch**.
+1. Die **Blüten** geben Sirup, Gelee und Süßspeisen einen **Honig-Mandel-Geschmack**. Man braucht nur wenige. **Junge Blätter** gehen sparsam in den Salat, ältere schmecken streng nach Arznei.
+   - Frage: Was nimmst du für Sirup und was nur jung für Salat?
+   - ✔ Blüten für den Sirup, nur junge Blätter für den Salat · ✘ Wurzeln für den Sirup, alte Blätter für den Salat · ✘ dürre Stängel für den Sirup, Früchte für den Salat
+2. Ein Teil des Geruchs entsteht **erst beim Zerreiben oder Befeuchten**: Dann wird ein **Abkömmling der Salicylsäure** frei, der in der heilen Pflanze kaum vorhanden ist. Darum beim Bestimmen ein Blatt zerreiben und riechen.
+   - Frage: Wann wird der arzneiartige Duftstoff richtig frei?
+   - ✔ wenn man die Pflanze zerreibt oder befeuchtet · ✘ nur wenn man die Pflanze tiefgefriert · ✘ nur nachts bei Vollmond
+3. Pflücke an einem **trockenen Tag** nur einzelne Blütenstände, schüttle **Insekten** vorsichtig ab und lass Teile mit **orangen Rostflecken** weg. Wie man die Blüten verarbeitet, erfährst du im **Kochbuch**.
    - Frage: Wie erntest du Mädesüßblüten?
-   - ✔ wenige Blütenstände an einem trockenen Tag · ✘ alle Pflanzen mit Wurzel ausreißen · ✘ nasse Blüten in eine Plastiktüte stopfen
+   - ✔ wenige gesunde Blütenstände an einem trockenen Tag · ✘ alle Pflanzen samt Wurzel nach dem Regen · ✘ nur die Stiele mit den orangen Schwellungen
 
-Quellen: LfL Bayern „Mädesüß“ (junge Blätter für Salat, Blüten für Getränke, Süßspeisen, Gelees; älter medizinischer Geschmack).
+Quellen: LfL Bayern „Essbare Wildkräuter: Mädesüß“ (Küche, medizinischer Geschmack älterer Blätter); AGES Österreich „Mädesüß“ (Salicylsäuremethylester entsteht beim Zerreiben oder Befeuchten); Bayreuth, Artenkenntnis „Filipendula ulmaria“ (zerriebene Blätter riechen stark).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher **würzte man Met und Bier** mit den Blüten. Ein alter Name ist darum auch **Metsüße**.
@@ -73,23 +73,23 @@ Quellen: LfL Bayern „Mädesüß“ (junge Blätter für Salat, Blüten für Ge
 2. Prüfen: Man sagt, **Aspirin komme aus dem Mädesüß**. Halb richtig: Aus der Pflanze gewann man früh eine verwandte Säure, der Name A**spir**in erinnert an den alten Namen **Spiraea**. Heute wird Aspirin **künstlich** hergestellt.
    - Frage: Was stimmt über Mädesüß und Aspirin?
    - ✔ Der Name erinnert daran, hergestellt wird Aspirin künstlich. · ✘ Jede Tablette wird aus Mädesüß gepresst. · ✘ Beide haben gar nichts miteinander zu tun.
-3. Früher nutzte man Mädesüß auch als Heilpflanze. Wofür, erfährst du in der **Heilkunde**.
-   - Frage: Wo erfährst du die alte Heilverwendung?
-   - ✔ im Buch Heilkunde · ✘ im Buch Kochbuch · ✘ nirgends, sie ist verloren
+3. Früher **streute** man duftendes Mädesüß auf die Fußböden von Stuben und bei Festen auch in Kirchen. So roch der Raum angenehm. Wofür man es als Heilpflanze nutzte, erfährst du in der **Heilkunde**.
+   - Frage: Warum streute man Mädesüß auf den Boden?
+   - ✔ damit der Raum angenehm duftet · ✘ damit der Boden warm und trocken bleibt · ✘ damit das Holz haltbarer wird
 
-Quellen: LfL Bayern „Mädesüß“ (Met und Bier, Entdeckung der Salicylsäure); Name Aspirin von „Spiraea“ allgemein bekannte Namensgeschichte.
+Quellen: LfL Bayern „Mädesüß“ (Met und Bier, Salicylsäure); Name Aspirin von „Spiraea“ allgemein bekannte Namensgeschichte; Wikipedia (englisch) „Meadowsweet“ (Streukraut auf Fußböden und in Kirchen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nimm von einem Bestand nur **wenige Blütenstände**. Aus den anderen werden **Samen**, und die Insekten behalten ihr Futter.
-   - Frage: Wie viel erntest du von einem Bestand?
-   - ✔ nur wenige Blütenstände · ✘ alle offenen Blüten · ✘ so viel wie in den Kofferraum passt
-2. In **Naturschutzgebieten** wird nichts gepflückt. Auch fremde Wiesen betritt man während der Wuchszeit nicht.
-   - Frage: Wo pflückst du kein Mädesüß?
-   - ✔ im Naturschutzgebiet · ✘ im eigenen Garten · ✘ am erlaubten Wegrand
-3. Zeig anderen die **Riech- und Blattprobe** und warne gleich mit: **Nichts für Menschen, die Aspirin nicht vertragen.** Gäste fragt man vor dem Sirup.
+1. Fachleute nennen das Blatt **unterbrochen gefiedert**: bis zu **5 Paare** größerer Blättchen mit kleinen Blättchen dazwischen und einem **großen Endblättchen**. Obwohl die Blüten wie Schaum aussehen, gehört das Mädesüß zu den **Rosengewächsen**.
+   - Frage: Zu welcher Pflanzenfamilie gehört das Mädesüß?
+   - ✔ zu den Rosengewächsen · ✘ zu den Doldengewächsen · ✘ zu den Gräsern
+2. Wo Mädesüß in Mengen steht, ist der Boden **nass und nährstoffreich**: an Ufern, in Feuchtwiesen und in **Hochstaudenfluren** (Säume aus hohen Kräutern). Wird die Fläche **entwässert**, verschwindet dieser Lebensraum.
+   - Frage: Was zeigt ein großer Mädesüß-Bestand an?
+   - ✔ nassen, nährstoffreichen Boden · ✘ trockenen, mageren Sandboden · ✘ harten Fels dicht unter der Erde
+3. Nimm nur **wenige Blütenstände** und in Naturschutzgebieten gar nichts. Wer die Ernte weitergibt, warnt mit: **Nichts für Menschen, die Aspirin nicht vertragen.** Gäste fragt man vor dem Sirup.
    - Frage: Was sagst du Gästen beim Mädesüßsirup?
    - ✔ dass er bei Aspirin-Unverträglichkeit nichts für sie ist · ✘ dass er gegen jede Krankheit hilft · ✘ dass man davon beliebig viel trinken soll
 
-Quellen: Bundesnaturschutzgesetz § 39 (Handstrauß-Regel), Schutzgebietsverordnungen; Salicylat-Warnung wie oben.
+Quellen: Bayreuth, Artenkenntnis „Filipendula ulmaria“ (Rosaceae, Fiederpaare, Standorte, Hochstaudengesellschaften); AGES „Mädesüß“ (Vorsicht bei Salicylat-Allergie); Bundesnaturschutzgesetz § 39.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

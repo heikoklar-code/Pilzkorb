@@ -41,17 +41,17 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Standor
 Quellen: gartenjournal.net „Schafgarbe Verwechslung“ (Stängel kantig und behaart, Duft, Höhe, Jungpflanzen leicht zu verwechseln); Wikipedia „Gefleckter Schierling“ (runder, kahler, gefleckter Stängel, Mäusegeruch); Wikipedia „Gemeine Schafgarbe“ (Korbblütler, Köpfchen mit Zungenblüten); NABU „Wilde Möhre“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Schafgarbe ist ein **Korbblütler**, wie Kamille, Arnika und Ringelblume. Wer auf diese Pflanzen **allergisch** reagiert, soll die Schafgarbe **nicht anwenden**, weder als Tee noch auf der Haut.
+1. Die Schafgarbe ist ein **Korbblütler** wie Kamille und Arnika. Wer auf solche Pflanzen **allergisch** reagiert, soll sie **nicht anwenden**, weder innen noch auf der Haut. Auch langes Liegen auf frischen Pflanzen kann die **Haut reizen**.
    - Frage: Wer soll die Schafgarbe nicht anwenden?
    - ✔ wer gegen Korbblütler wie Kamille allergisch ist · ✘ wer gerne spazieren geht · ✘ wer Brennnesseln mag
-2. Wer lange auf frischen Pflanzen **liegt**, kann eine **gereizte, juckende Haut** bekommen, ähnlich wie nach dem Liegen auf frischem Wiesengras. Auch Hautallergien sind beschrieben.
-   - Frage: Was kann nach langem Liegen auf frischer Schafgarbe passieren?
-   - ✔ Die Haut kann gereizt sein und jucken. · ✘ Man bekommt sofort Fieber. · ✘ Gar nichts, sie pflegt jede Haut.
-3. Die vielen kleinen Blüten sind **Nahrung für viele Insekten**, darunter **Wildbienen**, Schwebfliegen und Käfer. Ein Wegrand mit blühender Schafgarbe ist ein kleiner Futterplatz.
-   - Frage: Wem nützt die blühende Schafgarbe?
-   - ✔ vielen Insekten wie Wildbienen und Schwebfliegen · ✘ nur den Schnecken · ✘ niemandem, sie ist nur Unkraut
+2. Über **80 Wildbienenarten** nutzen die Schafgarbe, mehr als zehn davon sind auf wenige Pflanzen **spezialisiert**. Wer eine Ecke erst **spät mäht**, hilft ihnen.
+   - Frage: Wie hilfst du den Wildbienen an der Schafgarbe?
+   - ✔ eine Ecke seltener und später mähen · ✘ den Rasen jede Woche ganz kurz schneiden · ✘ alle Blüten vor dem Öffnen abschneiden
+3. Sie hält sich mit **kriechenden Wurzelausläufern** und Samen und verträgt **Trockenheit** gut, aber **keine Staunässe**. Nimm nur **einzelne Stängel**. ⚠ In Naturschutzgebieten ist Pflücken meist verboten.
+   - Frage: Welchen Standort verträgt die Schafgarbe schlecht?
+   - ✔ nassen Boden mit stehendem Wasser · ✘ trockenen, sonnigen Wegrand · ✘ magere Wiese in der Sonne
 
-Quellen: Apotheken Umschau „Gemeine Schafgarbe“ und Packungsbeilagen Schafgarbenkraut-Tee (Korbblütler-Allergie); Europäische Arzneimittel-Agentur (EMA) „Millefolii herba“ (Hautallergien, Korbblütler); Wikipedia „Gemeine Schafgarbe“ (Hautreizung wie Wiesengräser-Dermatitis); NABU Mecklenburg-Vorpommern und NABU Thüringen (Nahrung für viele Insekten, Wildbienen).
+Quellen: Apotheken Umschau „Gemeine Schafgarbe“ und EMA „Millefolii herba“ (Korbblütler-Allergie, Haut); naturadb.de „Achillea millefolium“ (Wildbienen, Ausläufer, Trockenheit, Staunässe); Bundesnaturschutzgesetz § 39.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. **Junge Blätter und Blüten** sind ein **Würzkraut**: fein gehackt in Kräuterbutter, Quark, Salat, Suppe oder Brot. Sie schmecken **herb-würzig**, darum nimmt man nur wenig.
@@ -80,16 +80,16 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Würzkr
 Quellen: Wikipedia „Grut (Bier)“ (Kräutermischung vor dem Hopfen mit Gagel, Porst, Beifuß, Schafgarbe; Hopfenbier haltbarer und billiger); naturadb.de „Achillea millefolium“ (wird auf Weiden von Rindern gemieden, Schafe und Ziegen fressen sie gern); Wikipedia „Gemeine Schafgarbe“ (Gelbfärben von Wolle).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Schafgarbe sammelt, nimmt **nur einzelne Stängel** und lässt die meisten Blüten stehen. Für den eigenen Bedarf gilt die **Handstrauß-Regel**. ⚠ In Naturschutzgebieten ist Pflücken meist verboten.
-   - Frage: Wie viel Schafgarbe nimmst du am Wegrand mit?
-   - ✔ nur einzelne Stängel, so viel wie ein Handstrauß · ✘ alle Blüten, sie wachsen sofort nach · ✘ ganze Pflanzen mit Wurzel
-2. Wegränder und Wiesen, die **nicht so oft gemäht** werden, lassen der Schafgarbe Zeit zum Blühen. Davon leben viele Insekten. Im eigenen Garten kann man eine Ecke **später mähen**.
-   - Frage: Wie kann man Schafgarbe und Insekten im Garten helfen?
-   - ✔ eine Ecke seltener und später mähen · ✘ den Rasen jede Woche ganz kurz schneiden · ✘ alle Blüten früh abschneiden
-3. Man kann Schafgarbe im **eigenen Garten** säen. Sie steckt auch in vielen **Blühmischungen** mit heimischen Wildpflanzen. So hat man sicheres Würzkraut nah am Haus und muss nicht am Straßenrand sammeln.
-   - Frage: Wie kommt man sicher an eigene Schafgarbe?
-   - ✔ sie im Garten säen, etwa mit einer heimischen Blühmischung · ✘ ganze Pflanzen an der Straße ausgraben · ✘ nur getrocknet aus fremden Ländern kaufen
+1. „Die“ Schafgarbe ist für Fachleute eine **Artengruppe**: mehrere **Kleinarten**, die äußerlich sehr ähnlich sind. Sie unterscheiden sich unter anderem in der Zahl der **Chromosomen** (Träger der Erbanlagen).
+   - Frage: Was ist mit der „Artengruppe“ Schafgarbe gemeint?
+   - ✔ mehrere sehr ähnliche Kleinarten · ✘ eine Gruppe aus Pflanze, Pilz und Tier · ✘ Schafgarben, die nur in Gruppen blühen
+2. Manche Kleinarten enthalten farblose Stoffe, aus denen durch **Wärme** das **blaue Chamazulen** entsteht, andere gar nicht. Äußerlich sieht man das kaum. Darum kann Wildware sehr **verschieden** sein.
+   - Frage: Warum ist wild gesammelte Schafgarbe nicht immer gleich zusammengesetzt?
+   - ✔ Die ähnlichen Kleinarten haben verschiedene Inhaltsstoffe. · ✘ Schafe verändern die Stoffe beim Fressen. · ✘ Die Blütenfarbe wird jedes Jahr neu vererbt.
+3. Die **Sumpf-Schafgarbe** ist leicht zu verfehlen: Ihre Blätter sind **ungeteilt, schmal und fein gezähnt**, und sie wächst **feucht**. Sie ist nicht gemeint, wenn ein Rezept die Gemeine Schafgarbe nennt.
+   - Frage: Woran erkennst du die Sumpf-Schafgarbe?
+   - ✔ an ungeteilten, schmalen, gezähnten Blättern · ✘ an vielfach fein gefiederten Blättern · ✘ an großen, runden Blättern wie beim Huflattich
 
-Quellen: Bundesnaturschutzgesetz § 39 Absatz 3 (Handstrauß-Regel); NABU „Pflanzen für den Insektengarten“ und NABU Niedersachsen „Blühende Wiesen für Hautflügler“; LfL Bayern „KULAP-Qualitätsblühmischungen“ (Gemeine Schafgarbe in heimischen Blühmischungen).
+Quellen: Universität Münster, Arzneipflanze des Jahres 2025 (Artengruppe, Chromosomenzahlen, Proazulene und Chamazulen); naturadb.de „Achillea ptarmica“ (ungeteilte Blätter, feuchte Standorte).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

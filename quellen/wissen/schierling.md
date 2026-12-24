@@ -41,17 +41,17 @@ Quellen: Wikipedia „Gefleckter Schierling“ (zweijährig, Ruderalstellen, Fel
 Quellen: BfR „Giftpflanzen“ (Schierling als Doppelgänger des Wiesenkerbels); Wikipedia „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel und Petersilie, Blattstiele); NABU „Wilde Möhre“ (dunkle Mittelblüte, Vogelnest); t-online „Giersch-Doppelgänger“ und gartenjournal.net „Schierling“ (behaarter Möhrenstängel, Kerbel behaart und gerillt).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Gift **Coniin** lähmt die Muskeln: Erst brennen Mund und Hals, dann kommen Übelkeit, Sehstörungen und Lähmung. Der Tod kommt durch **Atemlähmung**, und das bei **klarem Bewusstsein**. Die ersten Zeichen können schon nach kurzer Zeit kommen.
+1. Das Gift **Coniin** besetzt die Stellen, an denen **Nerven den Muskeln Befehle geben**. Erst brennen Mund und Hals, dann kommen Übelkeit, Sehstörungen und eine **von unten aufsteigende Lähmung**. Der Tod kommt durch **Atemlähmung**, bei **klarem Bewusstsein**.
    - Frage: Woran stirbt man bei einer Schierling-Vergiftung?
    - ✔ an Atemlähmung, bei klarem Bewusstsein · ✘ an einem Sonnenbrand · ✘ an einer Erkältung
-2. Beschädigte Pflanzenteile können auf **nackter Haut** Rötung und **Blasen** machen. Darum fasst man den Schierling nicht mit bloßen Händen an und **reißt ihn nie ohne Handschuhe** aus.
+2. Das Gift kann auch **durch die Haut** eindringen, und beschädigte Pflanzenteile machen auf nackter Haut Rötung und **Blasen**. Darum fasst man Schierling **nie ohne Handschuhe** an.
    - Frage: Warum reißt man Schierling nicht mit bloßen Händen aus?
-   - ✔ weil sein Saft die Haut reizen kann · ✘ weil er Dornen hat · ✘ weil er sonst sofort wieder wächst
-3. Auf der Weide meiden Tiere den Schierling meist. **Im Grünfutter und im Heu** fressen sie ihn aber mit. Beim Trocknen baut sich das Gift **nur sehr langsam und unvollständig** ab.
+   - ✔ weil sein Saft die Haut reizt und eindringen kann · ✘ weil er Dornen hat · ✘ weil er sonst sofort wieder wächst
+3. Auf der Weide meiden Tiere den Schierling meist. **Im Grünfutter und im Heu** fressen sie ihn mit, und Trocknen baut das Gift **nur langsam und unvollständig** ab. Beim Rind können etwa **4 kg frische Pflanze** tödlich sein.
    - Frage: Wird Schierling im Heu ungiftig?
-   - ✔ Nein, das Gift baut sich beim Trocknen nur langsam ab. · ✘ Ja, Trocknen macht ihn sofort harmlos. · ✘ Ja, Tiere vertragen ihn im Heu gut.
+   - ✔ Nein, das Gift baut sich beim Trocknen nur langsam ab. · ✘ Ja, Trocknen macht ihn sofort harmlos. · ✘ Ja, Rinder vertragen ihn im Heu gut.
 
-Quellen: Wikipedia „Gefleckter Schierling“ (Symptome, Atemlähmung bei erhaltenem Bewusstsein, Hautrötung und Blasen, Weidetiere, langsamer Abbau beim Trocknen); wissen.de „Giftpflanzen: eine unterschätzte Gefahr für Kinder“ (erste Zeichen nach kurzer Zeit); AGES „Gefleckter Schierling“.
+Quellen: DocCheck Flexikon „Gefleckter Schierling“ (Wirkung an den Nerv-Muskel-Schaltstellen, aufsteigende Lähmung, Aufnahme über die Haut, Rinder); Wikipedia „Gefleckter Schierling“ (Haut, Grünfutter, Abbau beim Trocknen).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Bei Verdacht, dass jemand Schierling gegessen hat: **sofort die 112** oder den **Giftnotruf** anrufen. Nicht auf Beschwerden warten, denn die Lähmung kann rasch kommen.
@@ -80,16 +80,16 @@ Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Reste entfernen, k
 Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates); echo24 „Tödliche Verwechslungsgefahr beim Kräuter-Sammeln“ (hohle Stängel als Blasrohr); AGES (Österreichische Agentur für Gesundheit und Ernährungssicherheit) „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel, Kümmel und Anis); vorhandene Stufe 2 (unreife Früchte besonders giftig).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Wildkräuter sammelt, lernt die **giftigen Doldenblütler zuerst**. Ein Bestimmungsbuch und eine **Kräuterwanderung mit Fachleuten** sind sicherer als jede Handy-App.
-   - Frage: Was lernt man beim Sammeln von Doldenblütlern zuerst?
-   - ✔ die giftigen Doldenblütler sicher zu erkennen · ✘ die schönsten Blüten für den Strauß · ✘ wie man schnell möglichst viel erntet
-2. Merkregel für Anfänger: **Weiße Dolde am Wegrand? Stehen lassen.** Nur die eine Art sammeln, die man an **allen Merkmalen** sicher kennt, etwa den Giersch im eigenen Garten.
-   - Frage: Was rätst du einem Anfänger bei weißen Dolden am Wegrand?
-   - ✔ stehen lassen, wenn man sie nicht sicher kennt · ✘ pflücken und zu Hause nachschauen · ✘ eine kleine Probe kauen
-3. Wer Tiere hält, **kontrolliert Weiden und Futterflächen** vor dem Mähen auf Schierling. So landet er nicht im Heu, und Pferde, Rinder und Schweine bleiben gesund.
-   - Frage: Wie schützt du Weidetiere vor dem Schierling?
-   - ✔ Futterflächen vor dem Mähen kontrollieren · ✘ das Heu besonders lange trocknen · ✘ gar nicht, Tiere merken es selbst
+1. Das Gift **wandelt sich** in der Pflanze: In Knospen und Blüten überwiegt eine Vorstufe (**γ-Conicein**), in reifenden Früchten **Coniin**. Die **Früchte und Samen** gehören zu den giftigsten Teilen. Darum entfernt man Schierling **vor der Samenreife**.
+   - Frage: Wann entfernt man Schierling am besten?
+   - ✔ vor der Samenreife · ✘ erst wenn alle Samen ausgefallen sind · ✘ nur im Winter nach der Samenreife
+2. Der Giftgehalt **schwankt stark** mit Tageszeit, Licht und Wetter. Es gibt also **keine sichere Stunde** und keine sichere Jahreszeit, zu der die Pflanze harmlos wäre.
+   - Frage: Gibt es eine Tageszeit, zu der Schierling harmlos ist?
+   - ✔ Nein, der Gehalt schwankt, giftig ist er immer. · ✘ Ja, am frühen Morgen. · ✘ Ja, bei Regenwetter.
+3. Bei **trächtigen Tieren** kann Schierling auch die **Ungeborenen schädigen**: Kälber und Ferkel kommen mit **verkrümmten Gliedern** oder Gaumenspalte zur Welt. Weiden und Futterflächen **kontrolliert man vor dem Mähen**.
+   - Frage: Was kann Schierling bei trächtigen Kühen bewirken?
+   - ✔ Missbildungen beim Kalb · ✘ besonders kräftige Kälber · ✘ nur eine andere Fellfarbe
 
-Quellen: Techniker Krankenkasse „Fünf Wildpflanzen und ihre giftigen Doppelgänger“; NABU „Mit Giftpflanzen leben lernen“; Wikipedia „Gefleckter Schierling“ (Weidetiere und Schweine, Gefahr im Grünfutter und Heu); überlebenskunst.at „Liste Doldenblütler“.
+Quellen: Hotti und Rischer 2017, Molecules, „The killer of Socrates“ (Vorstufe und Coniin je Pflanzenteil, Schwankungen, Missbildungen bei Rindern und Schweinen); DocCheck Flexikon (Früchte mit höchstem Gehalt).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

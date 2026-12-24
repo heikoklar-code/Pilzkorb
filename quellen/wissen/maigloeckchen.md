@@ -41,7 +41,7 @@ Quellen: BfR-Giftgarten „Maiglöckchen“ (Blüte Mai bis Juni, rote Beeren ab
 Quellen: t-online „Bärlauch oder giftige Maiglöckchen“ (Zwiebel, Blattunterseite, Hüllblatt); BfR „Geruchstest mit Tücken“; NABU „Leckerer Bärlauch hat giftige Doppelgänger“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Beschwerden kommen etwa **eine halbe Stunde bis drei Stunden** nach dem Essen: Übelkeit, Erbrechen, Durchfall, Sehstörungen. Bei größeren Mengen gerät der **Herzschlag aus dem Takt**.
+1. Im Maiglöckchen stecken **Herzglykoside** wie beim Fingerhut. Sie stören eine **Salzpumpe in den Herzzellen**. Etwa eine halbe Stunde bis drei Stunden nach dem Essen kommen Übelkeit, Erbrechen, Durchfall, **Sehstörungen**, und bei größeren Mengen gerät der **Herzschlag aus dem Takt**.
    - Frage: Welche ernste Folge kann eine Maiglöckchen-Vergiftung haben?
    - ✔ Herzrhythmusstörungen · ✘ nur ein Schnupfen · ✘ Haarausfall nach einem Jahr
 2. Sein Gift steckt auch im **Wasser der Blumenvase**. Darum stellt man einen Maiglöckchen-Strauß so auf, dass **Kinder und Haustiere** nicht an das Wasser kommen, und gießt es danach weg.
@@ -51,7 +51,7 @@ Quellen: t-online „Bärlauch oder giftige Maiglöckchen“ (Zwiebel, Blattunte
    - Frage: Dein Hund hat an Maiglöckchen gekaut. Was tust du?
    - ✔ sofort zum Tierarzt · ✘ abwarten, Hunde vertragen das · ✘ ihm Milch geben
 
-Quellen: BfR-Giftgarten „Maiglöckchen“ (Übelkeit, Erbrechen, Herzrhythmusstörungen); Utopia „Sind Maiglöckchen giftig?“ (30 Minuten bis drei Stunden); DocCheck Flexikon „Maiglöckchen“ (Sehstörungen); Ökotest „Vorsicht bei Tulpen und Co: Auch das Blumenwasser kann giftig sein“; Utopia „Giftige Pflanzen für Katze, Hund und Nager“.
+Quellen: BfR-Giftgarten „Maiglöckchen“; DocCheck Flexikon „Maiglöckchen“ (Herzglykoside, Wirkung auf die Natrium-Kalium-Pumpe, Sehstörungen); Utopia „Sind Maiglöckchen giftig?“ (30 Minuten bis drei Stunden) und „Giftige Pflanzen für Katze, Hund und Nager“; Ökotest „Auch das Blumenwasser kann giftig sein“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Hat ein Kind Maiglöckchen gegessen: **Reste aus dem Mund nehmen**, etwas Wasser oder Tee zu trinken geben und **den Giftnotruf anrufen**. Bei Beschwerden sofort zum Arzt oder die 112.
@@ -80,16 +80,16 @@ Quellen: BfR-Giftgarten „Maiglöckchen“ (Erste Hilfe); Informationszentrale 
 Quellen: gartenjournal.net „Maiglöckchen beseitigen“ (Ausbreitung über Rhizome, Vögel verbreiten Samen, Blütenstände vor der Beerenreife abschneiden); naturadb.de „Convallaria majalis“; DocCheck Flexikon „Convallaria majalis“ (Hautreizungen); Utopia „Sind Maiglöckchen giftig?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein kleiner **Handstrauß** für den eigenen Bedarf ist erlaubt. Die Pflanzen **ausgraben** ist im Wald verboten. ⚠ In Deutschland ist das Maiglöckchen nicht besonders geschützt, in manchen Gegenden anderer Länder aber schon. In Naturschutzgebieten ist Pflücken meist ganz verboten.
+1. Ein dichter Maiglöckchen-Teppich ist oft **eine einzige Pflanze**, die sich unterirdisch vermehrt hat. Die Blüten können sich **kaum selbst bestäuben**. Darum tragen solche Teppiche oft **kaum Beeren**: Fehlende Beeren heißen also nicht, dass es kein Maiglöckchen ist.
+   - Frage: Warum trägt mancher Maiglöckchen-Teppich fast keine Beeren?
+   - ✔ Er ist oft nur eine einzige Pflanze, die sich kaum selbst bestäuben kann. · ✘ Dann sind es in Wahrheit Bärlauch-Pflanzen. · ✘ Maiglöckchen bilden grundsätzlich nie Beeren.
+2. Maiglöckchen wachsen gern in **alten Laubwäldern** auf sauren Böden,. Ein kleiner **Handstrauß** ist erlaubt, **ausgraben** im Wald nicht. ⚠ In Naturschutzgebieten ist auch Pflücken meist verboten.
    - Frage: Darfst du im Wald Maiglöckchen für deinen Garten ausgraben?
    - ✔ Nein, ausgraben ist verboten. · ✘ Ja, so viele du willst. · ✘ Ja, aber nur im Naturschutzgebiet.
-2. Im **Garten** stehen Maiglöckchen am besten nicht neben dem Bärlauch und nicht dort, wo kleine Kinder spielen. So kann beim Ernten niemand danebengreifen.
-   - Frage: Wo pflanzt du Maiglöckchen im Garten lieber nicht hin?
-   - ✔ neben den Bärlauch · ✘ in eine schattige Ecke weit weg vom Gemüse · ✘ in einen Topf auf dem Balkon
-3. Wer Bärlauch-Sammeln zeigt, zeigt immer **auch das Maiglöckchen**, am besten beide nebeneinander. Ein Blatt in der Hand lehrt mehr als jedes Bild.
-   - Frage: Wie lernt man den Unterschied zwischen Bärlauch und Maiglöckchen am besten?
-   - ✔ beide Pflanzen nebeneinander ansehen · ✘ nur Fotos im Handy anschauen · ✘ einfach probieren
+3. Wer Bärlauch-Sammeln zeigt, zeigt immer **auch das Maiglöckchen** und die **Herbstzeitlose**, die ebenfalls tödlich verwechselt wird. Im Garten pflanzt man Maiglöckchen **nicht neben den Bärlauch** und nicht dorthin, wo kleine Kinder spielen.
+   - Frage: Welche giftigen Doppelgänger zeigst du beim Bärlauch?
+   - ✔ Maiglöckchen und Herbstzeitlose · ✘ Löwenzahn und Gänseblümchen · ✘ Brennnessel und Giersch
 
-Quellen: Bundesnaturschutzgesetz § 39 (Handstrauß-Regel, Ausgraben ohne vernünftigen Grund verboten); Bundesumweltministerium „Darf ich Blumen pflücken?“ (Liste der besonders geschützten Arten, ohne Maiglöckchen); Utopia „Maiglöckchen zum Muttertag pflücken: Ist das erlaubt?“; NABU „Blumen pflücken“.
+Quellen: Vandepitte u. a. 2010, Annals of Botany (Studie an 20 Beständen: kaum Selbstbestäubung, viele Bestände nur eine Pflanze mit kaum Früchten, alte Laubwälder auf sauren Böden); Bundesnaturschutzgesetz § 39; BfR-Giftgarten „Maiglöckchen“ und NABU „Leckerer Bärlauch hat giftige Doppelgänger“ (Verwechslung).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

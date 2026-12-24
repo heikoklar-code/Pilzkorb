@@ -41,30 +41,30 @@ Quellen: Universität Bayreuth, Artenkenntnis; Friedrich Verlag „Spannende Ent
 Quellen: Palmengarten Frankfurt (Sauerklee ist kein echter Klee, Oxalidaceae); Utopia „Waldsauerklee“ (Verwechslung mit Buschwindröschen); Palmengarten Frankfurt (Glücksklee Oxalis tetraphylla bzw. deppei aus Mexiko); Utopia „So überlebt dein Glücksklee Silvester“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Sauerklee kann seine Blättchen **senken und falten**. In kleinen Gelenken am Blattgrund ändert sich der Wasserdruck. Man nennt das **Schlafbewegung**.
-   - Frage: Was kann der Sauerklee mit seinen Blättern?
-   - ✔ sie senken und zusammenfalten · ✘ sie abwerfen und neu wachsen lassen in einer Stunde · ✘ sie in Wurzeln verwandeln
-2. Der Sauerklee ist ein **Zeiger für sauren Boden**. Kalkreichen Boden verträgt er nicht. Förster und Gärtner lesen an ihm ab, wie der Boden ist.
+1. Bei **greller Sonne**, nachts und nach Berührung **klappt** der Sauerklee seine Blättchen ein. Kleine **Gelenke** am Blattgrund bewegen sie. So verdunstet er weniger Wasser. Zusammengefaltet heißt also **nicht welk**.
+   - Frage: Warum hängen die Blättchen in der Sonne zusammengefaltet herab?
+   - ✔ Die Pflanze spart so Wasser. · ✘ Die Pflanze ist abgestorben. · ✘ Die Blätter sammeln so mehr Regen.
+2. Der Sauerklee kommt mit sehr wenig Licht aus: Ihm reicht etwa **ein Sechzehntel des Tageslichts**. Darum wächst er noch dort, wo es vielen anderen Kräutern zu dunkel ist. Im Garten gehört er in den **Schatten**.
+   - Frage: Wie viel Licht braucht der Sauerklee?
+   - ✔ Ihm reicht ein kleiner Bruchteil des Tageslichts. · ✘ Er braucht den ganzen Tag volle Sonne. · ✘ Er wächst nur bei völliger Dunkelheit.
+3. Der Sauerklee ist ein **Zeiger für sauren, frischen Boden**. Wer einen Teppich sieht, weiß: Hier ist es **feucht genug** und eher **wenig kalkig**.
    - Frage: Was verrät ein Teppich aus Sauerklee über den Boden?
-   - ✔ Der Boden ist eher sauer. · ✘ Der Boden ist sehr kalkreich. · ✘ Der Boden ist aus Sand am Meer.
-3. Die Oxalsäure bindet **Calcium** im Körper. Darum nennt man sie auch „**Kalziumräuber**“. Spinat und Rhabarber enthalten sie ebenfalls.
-   - Frage: Warum heißt Oxalsäure „Kalziumräuber“?
-   - ✔ weil sie Calcium im Körper bindet · ✘ weil sie Knochen wachsen lässt · ✘ weil sie Kalk im Boden macht
-   
-Quellen: Friedrich Verlag „Spannende Entdeckungen am Wald-Sauerklee“ (Gelenkzellen, Turgor); Spektrum Lexikon (Schlafbewegungen); Universität Bayreuth (kalkmeidend); Utopia „Zeigerpflanzen“; Utopia „Waldsauerklee“ (Kalziumräuber).
+   - ✔ Er ist eher sauer und frisch. · ✘ Er ist sehr kalkreich und staubtrocken. · ✘ Er steht das ganze Jahr unter Wasser.
+
+Quellen: gartenjournal.net „Klee im Wald“ (Falten bei Sonne und nachts, Gelenkpolster, ein Sechzehntel des Tageslichts); Elemente der Naturwissenschaft (Bewegung bei Licht, Schatten und Berührung); Bayreuth, Artenkenntnis (frische, saure Böden).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein paar Blätter geben **Salat, Quark oder Kräuterbutter** eine frische, saure Note. Als Würze reicht eine Handvoll für die ganze Familie.
    - Frage: Wofür nimmt man Sauerklee in der Küche?
    - ✔ als saure Würze für Salat oder Quark · ✘ als Hauptgericht · ✘ als Brotteig
-2. **Blanchiert** man die Blätter und gießt das Wasser weg, sinkt der Gehalt an Oxalsäure.
+2. **Blanchiert** man die Blätter (kurz in kochendes Wasser) und gießt das Wasser weg, sinkt der Gehalt an Oxalsäure.
    - Frage: Wie kann man die Oxalsäure im Sauerklee verringern?
    - ✔ kurz blanchieren und das Wasser weggießen · ✘ in der Sonne trocknen · ✘ mit Zucker bestreuen
-3. Wie alle Wildkräuter wäscht man Sauerklee **gründlich** und isst ihn am selben Tag. Gesammelt wird nur, was man **sicher erkennt**.
-   - Frage: Was tust du mit gesammeltem Sauerklee vor dem Essen?
-   - ✔ gründlich waschen · ✘ ungewaschen essen · ✘ eine Woche liegen lassen
+3. Zum Ernten eignet sich der **Schatten** oder ein trüber Tag: Dann sind die Blättchen **ausgebreitet** und man erkennt die **Herzform** gut. Gefaltete Blätter prüft man erst auseinander.
+   - Frage: Woran prüfst du vor dem Pflücken gefalteter Blätter?
+   - ✔ Blättchen auseinanderfalten und die Herzform ansehen · ✘ nur am sauren Geruch aus der Ferne · ✘ an der Farbe des Bodens darunter
 
-Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (Blanchieren); t-online „Löwenzahn als Delikatesse“ und apotheken.de (Wildkräuter gründlich waschen).
+Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (Blanchieren); gartenjournal.net „Klee im Wald“ (Blattfaltung).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die **Oxalsäure** hat ihren Namen vom Sauerklee: Auf Latein heißt er **Oxalis**, von griechisch „oxys“ = sauer.
@@ -80,16 +80,16 @@ Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (B
 Quellen: Spektrum Lexikon „Sauerklee“ (Name von der Oxalsäure); Schwäbische Zeitung „Eine herrliche Erfrischung an trockenen Frühlingstagen“; Utopia „Mit dieser Zutat wird dein Spinat noch gesünder“ (nach Verbraucherzentrale: Calcium bindet Oxalsäure im Darm); t-online „Rhabarber und Spinat belasten die Nieren“ (Verbraucherzentrale Bayern: mit Milch, Quark).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Man pflückt nur **einzelne Blätter** von großen Beständen und reißt die Pflanzen **nicht mit dem Wurzelstock** heraus. So wächst der Teppich weiter.
-   - Frage: Wie erntest du Sauerklee schonend?
-   - ✔ einzelne Blätter von großen Beständen pflücken · ✘ ganze Pflanzen ausreißen · ✘ den ganzen Teppich abräumen
-2. Wer Sauerklee öfter will, kann ihn **im Garten im Schatten pflanzen**, zum Beispiel unter Sträuchern. Dann muss man ihn nicht aus dem Wald holen.
-   - Frage: Wie bekommst du Sauerklee, ohne den Wald zu belasten?
-   - ✔ im eigenen Garten im Schatten pflanzen · ✘ jedes Wochenende im Wald alles abernten · ✘ im Naturschutzgebiet sammeln
-3. In **Naturschutzgebieten** wird nichts gepflückt. Kindern zeigt man den Sauerklee am besten beim Probieren eines einzigen Blattes, mit dem Hinweis: **schmeckt gut, aber nur wenig**.
+1. Die reifen Kapseln **schleudern** die Samen bis etwa **einen Meter** weit. Die Kraft sitzt in der **Samenhaut** selbst: Sie reißt auf und wirft den Samen hinaus.
+   - Frage: Wie verbreitet der Sauerklee seine Samen?
+   - ✔ Er schleudert sie selbst bis etwa einen Meter weit. · ✘ Der Wind trägt sie mit Schirmchen kilometerweit. · ✘ Sie fallen erst, wenn die Pflanze verfault ist.
+2. Er hat **zwei Arten von Blüten**: die weißen offenen im Frühling für Insekten und später **unscheinbare geschlossene**, die sich **selbst bestäuben**. Diese bringen oft sogar mehr Samen. So sät er sich auch unter dichtem Laubdach aus.
+   - Frage: Was leisten die geschlossenen Blüten des Sauerklees?
+   - ✔ Sie bestäuben sich selbst und bilden Samen. · ✘ Sie speichern nur Wasser für den Sommer. · ✘ Sie sind kranke Blüten ohne jeden Nutzen.
+3. Weitergeben heißt: nur **einzelne Blätter** aus großen Beständen pflücken, nichts mit Wurzelstock ausreißen, in **Naturschutzgebieten** nichts nehmen. Kindern gibt man **ein Blatt** zum Probieren und sagt dazu: **nur wenig**.
    - Frage: Was erklärst du Kindern beim Sauerklee?
-   - ✔ ein Blatt schmeckt gut, viele sind nicht gesund · ✘ sie dürfen so viel essen, wie sie wollen · ✘ er ist tödlich giftig
+   - ✔ Ein Blatt schmeckt gut, viele sind nicht gesund. · ✘ Sie dürfen so viel essen, wie sie wollen. · ✘ Er ist schon beim Anfassen tödlich.
 
-Quellen: Utopia „Waldsauerklee sammeln oder pflanzen“; Bundesnaturschutzgesetz § 39 Abs. 3 (Handstrauß-Regel, geringe Mengen); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“.
+Quellen: gartenjournal.net „Klee im Wald“ (Schleudern bis 1 m, geschlossene Blüten mit mehr Samen); Zobodat, Jahrbücher für wissenschaftliche Botanik 62 (Schleuderschicht der Samenschale); Elemente der Naturwissenschaft (Selbstbestäubung unter Laubdach); Bundesnaturschutzgesetz § 39.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)
