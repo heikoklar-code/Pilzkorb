@@ -20,3 +20,18 @@ Serie154 batch_6b2cd3598a008190a758a593e7ca148b, Serie155 batch_6b2cd35a63f48190
 - Ein Strang je Gruppe von Gerichten; der Nutzer gibt jede Gruppe einzeln zum Start frei.
 - Die Gruppen-Stränge bauen keine Handgriff-Karten und bestellen dafür keine Bilder. Sie melden alle Handgriffe, die ihre Gerichte brauchen.
 - Die Meldungen werden gesammelt und, je nach Menge, als ein oder mehrere eigene Stränge umgesetzt.
+
+## Auftrag für Gruppen-Stränge (Gruppe A: Fisch, vom Nutzer am 24.12.2026 zum Start freigegeben)
+Gerichte A: Barsch im Backteig (`barschteig`), Forelle in der Salzkruste (`salzkruste`), Fisch im Blatt (`fischblatt`),
+Fischsuppe (`fischsuppe`), Hechtklößchen (`hechtkl`). Rezepte in `stufe5.py`.
+
+1. Je Gericht `muster/gerichte/SCHLUESSEL.json` nach dem Vorbild `forelleblau.json` anlegen
+   (Ablauf: Zuschauen, Mitmachen, Aus dem Kopf). `handgriff` weglassen und in den Schritten kein `hg` setzen.
+2. Alle gebrauchten Handgriffe melden, keine Handgriff-Bilder bestellen.
+3. Vorhandene Schrittbilder (`motive/k5_SCHLUESSEL_*`) nutzen, nur fehlende neu beschreiben
+   (neue Prompt-Datei mit der nächsten freien Nummer, `quellen/prompts/UEBERSICHT.md` ergänzen).
+4. Vor jeder Bestellung Anzahl und Kosten nennen und auf das ausdrückliche Ja des Nutzers warten.
+   Sammelauftrag, niedrige Qualität (`quellen/bilder_api.py`), danach alle 10 Minuten nachsehen.
+5. Jedes Bild ansehen (Messer, Hände, Fischart). Kochangaben vor dem Einbau nachprüfen.
+6. Testen: `python3 quellen/werkstatt/kochbuch/muster/bauen.py SCHLUESSEL ZIEL.html`, im Browser 760x340 und 844x390.
+7. Nichts an `index.html` ändern.
