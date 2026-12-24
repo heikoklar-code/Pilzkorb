@@ -14,12 +14,13 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- Am 24.12. eingebaut, noch in keinem Paket: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
+- Am 24.12. eingebaut, im Paket r41: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
 - Nicht eingebaut: Muster „Forelle blau“ und die Bebilderung der Kochgruppen (laufen noch). Elster und Star sind Beobachtungen, keine Vogelstimmen (keine Aufnahmen).
-- Krause Glucke: nur noch an einer Kiefer, August bis November, im Wald mit Stamm (`glucke_kiefer`). Noch nicht im Paket.
-- Angeln: Krebs herausgenommen (Heiko, 24.12.), Brotteig erscheint erst, wenn ein Friedfisch freigeschaltet ist. Edelkrebs ist damit im Wald nirgends zu finden. Noch nicht im Paket.
+- Krause Glucke: nur noch an einer Kiefer, August bis November, im Wald mit Stamm (`glucke_kiefer`). Im Paket r41.
+- Angeln: Krebs herausgenommen (Heiko, 24.12.), Brotteig erscheint erst, wenn ein Friedfisch freigeschaltet ist. Edelkrebs ist damit im Wald nirgends zu finden. Im Paket r41.
 - wissenshof.de läuft mit r39 (Paket am 24.12. hochgeladen, gebaut aus Commit 436b810).
 - Paket r40 (nur Änderungen seit r39) am 24.12. an Heiko geliefert, gebaut aus Commit 6d4c2f8. Hochladen noch nicht bestätigt.
+- Paket r41 (alles seit r39, ersetzt r40) am 24.12. an Heiko geliefert, gebaut aus Commit f8099e6. Hochladen noch nicht bestätigt.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
 - Verein: Satzungs-Entwurf (eigene Sitzung).
