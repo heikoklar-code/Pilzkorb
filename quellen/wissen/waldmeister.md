@@ -41,55 +41,55 @@ Quellen: Spektrum Lexikon „Waldmeister“; dewiki „Waldmeister“ (Waldmeist
 Quellen: NABU „Waldmeister“ (Reibeprobe, Labkräuter); gartenjournal.net „Waldmeister erkennen“ (Kletten-Labkraut); AGES „Cumarin“ (Duft aus geruchloser Vorstufe).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Für Cumarin gibt es eine **tolerierbare Tagesmenge**: 0,1 mg pro Kilogramm Körpergewicht. Für ein Kind mit 20 kg sind das nur 2 mg am Tag.
+1. Für Cumarin gibt es eine **erträgliche Tagesmenge**: 0,1 mg pro Kilogramm Körpergewicht. Für ein Kind mit 20 kg sind das nur 2 mg am Tag.
    - Frage: Warum müssen Kinder bei Waldmeister besonders vorsichtig sein?
-   - ✔ weil die erlaubte Menge vom Körpergewicht abhängt · ✘ weil Kinder kein Cumarin schmecken · ✘ das stimmt nicht
+   - ✔ weil die erlaubte Menge vom Körpergewicht abhängt · ✘ weil Kinder Cumarin nicht schmecken · ✘ weil Cumarin nur bei Kindern vorkommt
 2. Cumarin steckt auch im **Cassia-Zimt**, den es in vielen Supermärkten gibt. Wer an einem Tag viele Zimtsterne isst und Waldmeister trinkt, zählt beides zusammen.
    - Frage: In welchem Gewürz steckt auch viel Cumarin?
-   - ✔ im Cassia-Zimt · ✘ im Salz · ✘ im Pfeffer
-3. Die Wirkung auf die Leber geht bei empfindlichen Menschen **wieder zurück**, wenn sie kein Cumarin mehr aufnehmen. Gefährlich ist vor allem ständiges, übermäßiges Essen.
-   - Frage: Wann ist Cumarin vor allem gefährlich?
-   - ✔ bei ständiger, übermäßiger Aufnahme · ✘ schon bei einem Schluck Maibowle · ✘ nie
-   
-Quellen: BfR „Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln“ (TDI 0,1 mg/kg, 2012 bestätigt; Leberwirkung reversibel); BfR „Cassia-Zimt mit hohen Cumaringehalten nur maßvoll verzehren“; Stiftung Warentest „Maibowle“.
+   - ✔ im Cassia-Zimt · ✘ im Salz · ✘ im schwarzen Pfeffer
+3. Cumarin kann die **Leber** belasten, wenn man länger größere Mengen aufnimmt. Bei empfindlichen Menschen ging das nach dem Absetzen **wieder zurück**.
+   - Frage: Wann belastet Cumarin vor allem die Leber?
+   - ✔ wenn man länger größere Mengen aufnimmt · ✘ schon beim Riechen am Kraut · ✘ nur bei Frost
+
+Quellen: BfR „Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln“; AGES Österreich „Cumarin“; Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die österreichische Lebensmittelbehörde nennt als Richtwert **höchstens etwa 3 g frischen Waldmeister am Tag** für Erwachsene. Das ist nur ein kleines Sträußchen.
+1. Die österreichische Lebensmittelbehörde nennt als Richtwert **höchstens etwa 3 g frischen Waldmeister am Tag** für einen Erwachsenen mit 60 kg. Das ist nur ein kleines Sträußchen.
    - Frage: Wie viel frischen Waldmeister verwendet ein Erwachsener höchstens am Tag?
    - ✔ etwa 3 Gramm, ein kleines Sträußchen · ✘ ein halbes Kilo · ✘ so viel er will
 2. Für **Sirup** gilt: nicht mehr als **etwa 20 g frische Blätter pro Liter**. Ein Rezept mit 100 g für einen halben Liter ist **viel zu viel**.
    - Frage: Wie viel Waldmeister kommt höchstens in einen Liter Sirup?
-   - ✔ etwa 20 Gramm · ✘ 200 Gramm · ✘ ein ganzer Eimer
-3. Vor dem Verwenden lässt man das Kraut **ein paar Stunden anwelken**. Dann bildet sich der Duft, und man braucht weniger davon.
-   - Frage: Was tut man mit Waldmeister vor dem Verwenden?
-   - ✔ ein paar Stunden anwelken lassen · ✘ kochen, bis er braun ist · ✘ in Salz einlegen
-   
-Quellen: AGES Österreich „Cumarin“ (Richtwerte für frischen Waldmeister und Sirup, Beispiel 100 g in 0,5 l); Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“; REWE Gewürzlexikon „Waldmeister“.
+   - ✔ etwa 20 Gramm · ✘ etwa 200 Gramm · ✘ etwa 500 Gramm
+3. Im frischen Kraut ist der Duftstoff noch **an Zucker gebunden** und geruchlos. Darum lässt man es **ein paar Stunden anwelken**: Dann wird Cumarin frei.
+   - Frage: Was passiert beim Anwelken von Waldmeister?
+   - ✔ Aus einer geruchlosen Vorstufe wird Cumarin frei. · ✘ Das Cumarin verschwindet vollständig. · ✘ Das Kraut wird zu Gemüse.
+
+Quellen: AGES Österreich „Cumarin“ (Richtwerte, geruchlose Vorstufe); Wikipedia „Waldmeister“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die **Maibowle** mit Waldmeister ist ein alter Frühlingsbrauch. Bei normalen Mengen gibt die Stiftung Warentest **Entwarnung**: Sie ist kein Gesundheitsrisiko.
+1. Die **Maibowle** mit Waldmeister ist ein alter Frühlingsbrauch. Bei normalen Mengen gibt die Stiftung Warentest **Entwarnung**.
    - Frage: Ist eine Maibowle mit wenig Waldmeister gefährlich?
-   - ✔ Nein, in normalen Mengen nicht · ✘ Ja, immer · ✘ Ja, schon ein Glas ist giftig
-2. Getrockneter Waldmeister kommt seit langem in **Duftkissen**, oft mit Lavendel oder Salbei. Dass er Motten sicher vertreibt, ist allerdings **nicht belegt**.
+   - ✔ Nein, in normalen Mengen nicht. · ✘ Ja, immer. · ✘ Ja, schon ein Schluck ist giftig.
+2. Getrockneter Waldmeister kommt seit langem in **Duftkissen**. Dass er Motten sicher vertreibt, ist allerdings **nicht belegt**.
    - Frage: Vertreibt ein Waldmeister-Duftkissen sicher alle Motten?
    - ✔ Nein, das ist nicht belegt. · ✘ Ja, immer. · ✘ Ja, für zehn Jahre.
-3. Fertige Lebensmittel mit Waldmeister-Geschmack dürfen nur **wenig Cumarin** enthalten. Dafür gibt es in der EU **Höchstwerte**. Beim Selbermachen muss man selbst auf die Menge achten.
-   - Frage: Wer achtet beim selbst gemachten Waldmeistersirup auf die Cumarin-Menge?
-   - ✔ man selbst · ✘ der Supermarkt · ✘ niemand muss das
-   
-Quellen: Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“ (EU-Grenzwert für Fertigprodukte); gartenjournal.net „Waldmeister“ (Duftkissen); BfR „Fragen und Antworten zu Cumarin“.
+3. Cumarin gibt auch dem **Heu** seinen typischen Geruch. In der EU darf man es **nicht als reinen Stoff** in Lebensmittel mischen. Erlaubt ist es nur als natürlicher Bestandteil, wie im Waldmeister.
+   - Frage: Wie darf Cumarin in Lebensmittel kommen?
+   - ✔ nur als natürlicher Bestandteil einer Zutat · ✘ als reines Pulver in beliebiger Menge · ✘ überhaupt nicht, auch nicht durch Waldmeister
+
+Quellen: Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“; gartenjournal.net „Waldmeister“ (Duftkissen); AGES „Cumarin“ (Heugeruch); Wikipedia „Waldmeister“ (EU-Aromenverordnung 1334/2008).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Waldmeister ist ein guter **Bodendecker für schattige Gartenecken**. Wer ihn im Garten hat, muss ihn nicht im Wald sammeln.
-   - Frage: Wo kann Waldmeister im Garten wachsen?
-   - ✔ in schattigen Ecken unter Gehölzen · ✘ in der prallen Sonne auf Kies · ✘ im Teich
-2. Man vermehrt ihn ganz einfach durch **Teilen**: im Frühjahr oder Herbst ein Stück mit Wurzeln abstechen und neu einpflanzen. Er breitet sich aus und kann **schwächere Pflanzen verdrängen**.
-   - Frage: Wie vermehrt man Waldmeister am einfachsten?
-   - ✔ durch Teilen mit dem Spaten · ✘ durch Stecklinge in Wasser im Winter · ✘ gar nicht
-3. Wer Waldmeister weitergibt, gibt auch das **Mengenwissen** weiter: ein kleines Sträußchen, angewelkt. So bleibt der alte Brauch gesund.
-   - Frage: Welches Wissen gehört zum Waldmeister unbedingt dazu?
-   - ✔ wie wenig man davon braucht · ✘ dass man ihn kiloweise essen soll · ✘ dass er nur im Winter wächst
+1. Waldmeister ist eine **Zeigerpflanze**: Er verrät einen wüchsigen Waldboden, der gut mit **Nährstoffen und Wasser** versorgt und **gut durchlüftet** ist, oft über Kalkgestein.
+   - Frage: Was verrät viel Waldmeister über den Waldboden?
+   - ✔ nährstoffreich, gut mit Wasser versorgt und durchlüftet · ✘ sehr sauer und völlig nährstoffarm · ✘ dauernd überschwemmt und ohne Luft
+2. Der **Waldmeister-Buchenwald** ist ein europaweit geschützter Lebensraum (FFH-Nummer 9130). Ihm schaden unter anderem **Stickstoff aus der Luft** und das Entfernen von **Alt- und Totholz**.
+   - Frage: Was schadet dem Waldmeister-Buchenwald?
+   - ✔ zu viel Stickstoff und das Entfernen von Alt- und Totholz · ✘ alte Bäume, die stehen bleiben · ✘ liegendes Totholz
+3. Er verbreitet sich doppelt: mit **kriechenden Erdsprossen** und mit kleinen **Klettfrüchten**, deren Haken an Fell und Kleidung haften. Wer ihn aussät, tut das im **Herbst**, denn die Samen brauchen Frost zum Keimen.
+   - Frage: Wann sät man Waldmeister aus?
+   - ✔ im Herbst, weil die Samen Frost brauchen · ✘ im Hochsommer bei großer Hitze · ✘ egal wann, Kälte verhindert jedes Keimen
 
-Quellen: naturadb.de „Galium odoratum“; selbst.de „Waldmeister“ (Teilen im Frühjahr oder Herbst); gartenjournal.net „Waldmeister im Garten“ (verdrängt schwächere Pflanzen); AGES „Cumarin“.
+Quellen: Forst-Fachartikel der Landwirtschaftskammern Österreich (lko.at) „Zeigerpflanzen im Wald“; Bundesamt für Naturschutz, Steckbrief LRT 9130; Wikipedia „Waldmeister“ (Rhizome, Klettfrüchte, Frostkeimer).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

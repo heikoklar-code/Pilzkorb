@@ -41,55 +41,55 @@ Quellen: NABU „König des Wegesrands“ (Standorte); naturadb.de „Plantago l
 Quellen: gesundheit.gv.at „Spitzwegerich“ (Fasern, quer schneiden); gartenjournal.net „Wegerich-Arten“ (Breitwegerich, fünf bis neun Adern); Utopia „Breitwegerich: So bestimmst und verwendest du das Heilkraut“; Universität Oldenburg „Plantago lanceolata“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Spitzwegerich ist **Raupenfutter** für seltene Schmetterlinge, zum Beispiel verschiedene **Scheckenfalter**, die auf der Roten Liste stehen. Eine Wiesenecke mit Wegerich hilft ihnen.
+1. Der Spitzwegerich ist **Raupenfutter** für gefährdete Schmetterlinge wie den **Wegerich-Scheckenfalter** und den **Roten Scheckenfalter**. Beide gelten als stark gefährdet. Eine Wiesenecke mit Wegerich hilft solchen Faltern.
    - Frage: Für welche Tiere ist der Spitzwegerich besonders wichtig?
-   - ✔ für die Raupen seltener Scheckenfalter · ✘ für Fische im Teich · ✘ für niemanden, er ist Unkraut
-2. Seine weißen Staubbeutel geben viel **Blütenstaub**, aber kaum Nektar. **Honigbienen, Hummeln und Wildbienen** sammeln ihn eifrig. Wer Wegerich im Rasen blühen lässt, füttert Bienen.
-   - Frage: Was holen sich Bienen am Spitzwegerich?
-   - ✔ vor allem Blütenstaub · ✘ vor allem süßen Nektar · ✘ gar nichts
-3. Die reifen **Samen** werden bei **Nässe klebrig**. Sie haften an **Schuhen, Pfoten und Rädern** und werden so entlang der Wege verteilt. Darum findet man den Spitzwegerich so oft am Wegrand, und wer über eine nasse Wiese geht, trägt ihn weiter.
+   - ✔ für die Raupen gefährdeter Scheckenfalter · ✘ für Fische im Teich · ✘ für niemanden, er ist Unkraut
+2. Seine Blüten sind vor allem auf den **Wind** eingestellt, Insekten holen aber auch Blütenstaub. In jeder Blüte erscheint **erst die Narbe** (der weibliche Teil), dann kommen die Staubbeutel. So bestäubt sich eine Blüte nicht gleich selbst.
+   - Frage: Was erscheint in einer Wegerich-Blüte zuerst?
+   - ✔ die Narbe, also der weibliche Teil · ✘ die Staubbeutel · ✘ die reifen Samen
+3. Die reifen **Samen** werden bei **Nässe klebrig**. Sie haften an **Schuhen, Pfoten und Rädern** und werden so entlang der Wege verteilt.
    - Frage: Wie kommt der Spitzwegerich an neue Wegränder?
-   - ✔ Seine Samen kleben bei Nässe an Schuhen und Pfoten. · ✘ Seine Samen fliegen an kleinen Schirmchen wie beim Löwenzahn. · ✘ Vögel graben ihn aus und pflanzen ihn neu ein.
+   - ✔ Seine Samen kleben bei Nässe an Schuhen und Pfoten. · ✘ Seine Samen fliegen an kleinen Schirmchen. · ✘ Vögel graben ihn aus und pflanzen ihn neu ein.
 
-Quellen: NABU „König des Wegesrands“ (Scheckenfalter, Wildbienen, Blütenstaub); Naturschutzbund Österreich „Wegerich: Die unscheinbare Heilpflanze am Wegesrand“ (Roter Scheckenfalter); DIE PTA IN DER APOTHEKE, Heft 1/2017, S. 76 f. „Spitzwegerich“ (Samen werden feucht sehr klebrig und bleiben an Schuhen und Tierpfoten hängen); gartenjournal.net „Spitzwegerich“ (Samen haften an Pfoten, Schuhen und Rädern).
+Quellen: Wikipedia „Spitzwegerich“ (Raupenarten und Gefährdung, Windblüte, vorweiblich, pollensuchende Insekten); Naturschutzbund Österreich „Wegerich: Die unscheinbare Heilpflanze am Wegesrand“; DIE PTA IN DER APOTHEKE 1/2017 „Spitzwegerich“ (klebrige Samen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die **geschlossenen Blütenknospen** schmecken nach **Pilzen**, wie kleine Champignons. Man erkennt die jungen Ähren an ihrer dunkleren Farbe. Man brät sie kurz in Butter oder streut sie roh über Salat.
+1. Die **geschlossenen Blütenknospen** schmecken nach **Pilzen**. Man erkennt die jungen Ähren an ihrer dunkleren Farbe. Man brät sie kurz in Butter oder streut sie roh über Salat.
    - Frage: Wonach schmecken die Blütenknospen des Spitzwegerichs?
    - ✔ nach Pilzen · ✘ nach Zitrone · ✘ nach Knoblauch
-2. Die Blätter isst man nicht nur roh. Man kann sie auch **wie Spinat dünsten** oder in **Suppe, Gemüse und Auflauf** mitgaren. Auch die **Blütenstände** passen in solche Gerichte.
-   - Frage: Wie kann man Spitzwegerich-Blätter außer im Salat noch essen?
+2. Die Blätter kann man **wie Spinat dünsten** oder in **Suppe und Auflauf** mitgaren. Für Salat schneidet man sie **quer** zu den zähen Adern.
+   - Frage: Wie kann man Spitzwegerich-Blätter außer roh noch essen?
    - ✔ gedünstet wie Spinat oder in Suppe und Auflauf · ✘ nur als rohe Wurzel · ✘ gar nicht, gekocht werden sie giftig
-3. Spitzwegerich ist auch ein gutes **Futterkraut**. Landwirte säen ihn heute wieder in **Weiden und Kleegras**. Rinder und Schafe fressen ihn gern, solange er **jung** ist und noch nicht blüht. Auch **Kaninchen** mögen die Blätter, aber nur von sauberen Wiesen, nicht vom Hundeweg.
-   - Frage: Wann fressen Weidetiere den Spitzwegerich am liebsten?
-   - ✔ wenn er jung ist und noch nicht blüht · ✘ wenn er alt und vertrocknet ist · ✘ nur im Winter unter dem Schnee
+3. Als **Futterkraut** verträgt er **Trockenheit** gut, denn er wurzelt tiefer als das übliche Weidelgras. Weidetiere fressen ihn gern, solange er **jung** ist und noch nicht blüht.
+   - Frage: Warum säen Landwirte Spitzwegerich in ihre Wiesen ein?
+   - ✔ Er verträgt Trockenheit gut und wird jung gern gefressen. · ✘ Er wächst nur bei Dauerregen. · ✘ Er hält die Tiere vom Fressen ab.
 
-Quellen: gesundheit.gv.at „Spitzwegerich“ (Pilzgeschmack, junge Ähren dunkler, roh oder gedünstet); LfL Bayern „Wildkräuter: Spitzwegerich“ (Kotzi: junge Blätter und Blütenstände für Suppen, Salat, Gemüse, Eingelegtes, Aufläufe); REWE Lexikon „Spitzwegerich“ (wie Spinat oder im Salat); topagrar „Rotklee, Spitzwegerich, Zichorie: Erfolg mit alternativen Arten“ (Weide- und Stalltiere fressen ihn gern, solange er nicht zu alt ist und noch nicht blüht); gartenjournal.net „Spitzwegerich für Kaninchen“.
+Quellen: gesundheit.gv.at „Spitzwegerich“ (Pilzgeschmack, quer schneiden); LfL Bayern, Kotzi „Spitzwegerich“; REWE Lexikon „Spitzwegerich“; topagrar „Rotklee, Spitzwegerich, Zichorie: Erfolg mit alternativen Arten“ (Trockenheit, Wurzeltiefe, Futteraufnahme).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In den **Notzeiten** nach den Weltkriegen war Salat aus wildem Spitzwegerich ein beliebter **Ersatz**, wenn es kein Blattgemüse zu kaufen gab. ⚠ Das berichten Lexika, alte Kochbücher dazu sind nicht geprüft. Das Wissen hilft bis heute: Ein Wildkraut, das man **sicher erkennt** und das fast überall wächst, ist ein guter Vorrat in der Natur. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
+1. In den **Notzeiten** nach den Weltkriegen war Salat aus Spitzwegerich ein **Ersatz** für Blattgemüse. ⚠ Das berichten Lexika, alte Kochbücher dazu sind nicht geprüft. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wofür nutzte man Spitzwegerich in Notzeiten?
    - ✔ als Salat statt Blattgemüse · ✘ als Brennstoff für den Ofen · ✘ als Futter für Fische
-2. Auch die **Samen** der Wegeriche sammelte man in Notzeiten und streckte damit **Mehl**. Sie **quellen** in Wasser stark auf. Reif sind sie, wenn die Ähren **braun** sind und sich die Samen leicht lösen.
-   - Frage: Woran erkennst du reife Wegerich-Samen?
-   - ✔ Die Ähren sind braun und die Samen lösen sich leicht. · ✘ Die Ähren leuchten rot. · ✘ Die Samen sind weich und grün.
-3. Eine alte Sammlerregel: Kräuter am **späten Vormittag** pflücken, wenn der **Tau abgetrocknet** ist, und an **trockenen Tagen**. Das ist sinnvoll: Trockene Blätter halten sich im Korb länger frisch und lassen sich besser aufheben als nasse.
-   - Frage: Wann sammelst du Spitzwegerich am besten?
-   - ✔ am späten Vormittag an einem trockenen Tag · ✘ nachts im strömenden Regen · ✘ früh am Morgen, solange alles voller Tau ist
+2. In Notzeiten streckte man **Mehl** mit Wegerich-Samen. Sie **quellen** in Wasser auf. Die Samen des **Breitwegerichs** quellen dabei **stärker** als die des Spitzwegerichs.
+   - Frage: Welche Wegerich-Samen quellen stärker?
+   - ✔ die des Breitwegerichs · ✘ die des Spitzwegerichs · ✘ keine von beiden, Wegerich-Samen quellen nicht
+3. Reif sind die Samen, wenn die Ähren **braun** sind. Jede kleine **Kapsel** öffnet sich mit einem Deckel und enthält nur **zwei Samen**. Für eine Handvoll braucht man also viele Ähren.
+   - Frage: Wie viele Samen stecken in einer Spitzwegerich-Kapsel?
+   - ✔ zwei · ✘ mehrere hundert · ✘ genau einer pro ganzer Pflanze
 
-Quellen: yumda Lexikon „Spitzwegerich“ und Hornbach-Pflanzendatenblatt (Salat aus wildem Spitzwegerich als Ersatz in den Notzeiten nach den Weltkriegen; ⚠ beide Texte haben vermutlich dieselbe Vorlage); naturadb.de „Plantago lanceolata“ (in Notzeiten Samen aller Wegeriche als Mehlersatz, hohe Quellzahl); gartenjournal.net „Spitzwegerich ernten“ (Samenstände reif, wenn sie braun sind; Ernte an trockenen Tagen); Deutscher Alpenverein „Tipps zum Sammeln von Wildpflanzen“ (am späten Vormittag sammeln, wenn kein Tau mehr auf den Kräutern liegt).
+Quellen: yumda Lexikon „Spitzwegerich“ und Hornbach-Pflanzendatenblatt (Notzeiten-Salat); naturadb.de „Plantago lanceolata“ (Samen als Mehlersatz); Wikipedia „Spitzwegerich“ (Deckelkapsel, zwei Samen, Quellfähigkeit); gartenjournal.net „Spitzwegerich ernten“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Garten muss der Rasen nicht „wegerichfrei“ sein. Wer **seltener mäht** oder eine Ecke stehen lässt, schenkt Raupen und Bienen Futter und hat selbst immer frischen Wegerich zur Hand.
-   - Frage: Wie kannst du Spitzwegerich im Garten fördern?
+1. Spitzwegerich **bremst** im Boden die Umwandlung von Stickstoff (Ammonium) in **Nitrat**. Nitrat wird leicht ins Grundwasser ausgewaschen. In einem Versuch mit Luzerne und Spitzwegerich lag messbar **weniger Nitrat** im Boden.
+   - Frage: Was bewirkt Spitzwegerich im Boden?
+   - ✔ Er bremst die Bildung von Nitrat, das ausgewaschen werden kann. · ✘ Er macht den Boden salzig. · ✘ Er holt Nitrat aus dem Grundwasser nach oben in die Blüten.
+2. Seine Wurzel reicht bis etwa **60 cm** tief. In Wiesen mit **flach und tief** wurzelnden Arten wird der Boden dichter durchwurzelt, das hilft in trockenen Jahren.
+   - Frage: Wie tief kann die Wurzel des Spitzwegerichs reichen?
+   - ✔ bis etwa 60 Zentimeter · ✘ nur 2 Zentimeter · ✘ mehr als 20 Meter
+3. Im Garten muss der Rasen nicht wegerichfrei sein. Wer **seltener mäht** oder eine Ecke stehen lässt, schenkt Raupen und Insekten Futter und hat selbst frischen Wegerich.
+   - Frage: Wie förderst du Spitzwegerich im Garten?
    - ✔ seltener mähen oder eine Ecke stehen lassen · ✘ jede Woche ganz kurz mähen · ✘ Unkrautvernichter spritzen
-2. Man erntet **nur einige Blätter** pro Rosette und lässt das Herz stehen. Dann wächst die Pflanze weiter und blüht noch für die Insekten.
-   - Frage: Wie erntest du Spitzwegerich schonend?
-   - ✔ nur einige Blätter pro Pflanze nehmen und das Herz stehen lassen · ✘ die ganze Pflanze mit Wurzel ausreißen · ✘ alle Blätter auf einmal abschneiden
-3. Der Spitzwegerich war **Arzneipflanze des Jahres 2014**. Er ist ein gutes **erstes Wildkraut** für Kinder, weil man ihn fast überall findet und gut erkennt. Wer ihn zeigt, zeigt gleich auch, wie man Pflanzen genau ansieht.
-   - Frage: Warum eignet sich der Spitzwegerich gut als erstes Kraut zum Lernen?
-   - ✔ weil er fast überall wächst und gut zu erkennen ist · ✘ weil er nur im Hochgebirge wächst · ✘ weil er giftig ist und man vorsichtig sein muss
 
-Quellen: NABU „König des Wegesrands“ (Gartenecke für Falter); NABU Anleitung „Naturnahe Gartenpflege“ (seltener mähen); Karger „Arzneipflanze des Jahres 2014: Spitzwegerich“; Bundesnaturschutzgesetz § 39 Absatz 3.
+Quellen: idw-online „Luzerne mit Spitzwegerich“ (news860131, weniger Nitrat); topagrar „Rotklee, Spitzwegerich, Zichorie“ (biologische Nitrifikationshemmung, Durchwurzelung; Stärke der Wirkung noch schwer zu beziffern); Wikipedia „Spitzwegerich“ (Wurzeltiefe); NABU „König des Wegesrands“ und „Naturnahe Gartenpflege“.
 
-(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

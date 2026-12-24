@@ -41,55 +41,55 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Hecken, Waldränder, Zäune,
 Quellen: gartenjournal.net „Taubnessel und Brennnessel“; NABU „Die Purpurrote Taubnessel im Porträt“; Spektrum Lexikon der Biologie „Taubnessel“ (Goldnessel); KIT Karlsruhe, Skript „Lamiaceae“ (vierkantiger Stängel, Familie).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der süße **Nektar** sitzt tief unten in der langen Blütenröhre. Nur **Hummeln** und andere **Wildbienen mit langem Rüssel** kommen gut heran. Die Taubnessel ist eine wichtige Futterpflanze für sie.
+1. Der süße **Nektar** sitzt tief in der langen Blütenröhre. **Hummeln** mit ihrem langen Rüssel kommen gut heran.
    - Frage: Welche Insekten kommen gut an den Nektar der Weißen Taubnessel?
-   - ✔ Hummeln und Wildbienen mit langem Rüssel · ✘ nur Stubenfliegen · ✘ nur Ameisen
-2. Weil sie so **lange** blüht, von April bis in den Herbst, finden Hummeln viele Monate lang Nahrung bei ihr. Eine Taubnessel-Ecke am Zaun hilft ihnen über die ganze Saison.
+   - ✔ Hummeln mit langem Rüssel · ✘ nur Stubenfliegen · ✘ nur Blattläuse
+2. Weil sie so **lange** blüht, von April bis in den Herbst, finden Hummeln viele Monate lang Nahrung bei ihr.
    - Frage: Warum ist die lange Blütezeit der Taubnessel für Hummeln wichtig?
-   - ✔ Sie finden viele Monate lang Nahrung. · ✘ Hummeln schlafen in den Blüten den ganzen Winter. · ✘ Gar nicht, Hummeln fressen keine Blüten.
-3. Die Taubnessel breitet sich mit **Ausläufern** aus und bildet dichte Bestände. Sie ist ein **Bodendecker** für halbschattige Ecken und lässt sich im Garten gut ansiedeln.
-   - Frage: Wofür eignet sich die Weiße Taubnessel im Garten?
-   - ✔ als Bodendecker für halbschattige Ecken · ✘ als Rasen für Fußballplätze · ✘ als Kletterpflanze an Mauern
+   - ✔ Sie finden viele Monate lang Nahrung. · ✘ Hummeln schlafen den ganzen Winter in den Blüten. · ✘ Sie ist egal, Hummeln brauchen keine Blüten.
+3. An ihren kleinen Früchtchen hängt ein **ölhaltiges Anhängsel**. **Ameisen** tragen sie deswegen fort und verbreiten so die Pflanze.
+   - Frage: Wer verbreitet die Früchtchen der Taubnessel?
+   - ✔ Ameisen · ✘ Fische · ✘ nur der Wind mit Flughaaren
 
-Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Nektar für Hummeln und Bienen); naturadb.de „Lamium album“ (langrüsselige Wildbienen, Ausläufer); PTA heute „Weiße Taubnessel“ (Blüte April bis Oktober).
+Quellen: LfL Bayern „Wildkräuter: Taubnessel“; Wikipedia „Weiße Taubnessel“ (Hummeln, Ameisenausbreitung mit Elaiosom).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Junge Triebe und Blätter** isst man roh im Salat oder gedünstet **wie Spinat**, in Suppe und Auflauf. Anders als die Brennnessel muss man sie dafür nicht erst blanchieren.
+1. **Junge Triebe und Blätter** isst man roh im Salat oder gedünstet **wie Spinat**, in Suppe und Auflauf. Anders als die Brennnessel muss man sie nicht erst blanchieren.
    - Frage: Wie kann man junge Taubnessel-Blätter essen?
    - ✔ roh im Salat oder gedünstet wie Spinat · ✘ nur nach stundenlangem Kochen · ✘ gar nicht, sie sind giftig
-2. Die **Blüten** schmecken süß nach Honig. Man zupft sie einzeln ab und streut sie über **Salat und Süßspeisen** oder gibt sie in Getränke. Wofür man die Blüten früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+2. Die **Blüten** schmecken süß nach Honig. Man zupft sie einzeln ab und streut sie über **Salat und Süßspeisen** oder gibt sie in Getränke.
    - Frage: Wie schmecken die Blüten der Weißen Taubnessel?
    - ✔ süß nach Honig · ✘ scharf wie Pfeffer · ✘ bitter wie Galle
-3. Die Blätter schmecken **mild**, manche finden sogar leicht **pilzartig**. Darum passen sie gut in herzhafte Gerichte, zum Beispiel mit Kartoffelscheiben und Käse überbacken als **Gratin** oder statt Spinat in einer **Füllung**.
+3. Die Blätter schmecken **mild**, manche finden sogar leicht **pilzartig**. Sie passen in ein **Kartoffelgratin** oder statt Spinat in eine **Füllung**.
    - Frage: In welches Gericht passen Taubnessel-Blätter gut?
-   - ✔ in ein Kartoffelgratin oder eine Füllung statt Spinat · ✘ in Vanilleeis mit Schokolade · ✘ nur roh in Limonade
+   - ✔ in ein Kartoffelgratin oder eine Füllung · ✘ in Vanilleeis mit Schokolade · ✘ nur roh in Limonade
 
-Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Triebe, Blätter, Blüten in Salat, Getränke, Süßspeisen); gartenjournal.net „Taubnessel“ (wie Spinat) und „Taubnesselblüten“; EGK Gesundheitskasse, Newsletter April 2018 „Echte Taubnessel“ (Blätter mit Kartoffelscheiben und Reibkäse überbacken); Utopia „Taubnessel: Anwendung in der Küche“ (Geschmack mild, leicht pilzartig).
+Quellen: LfL Bayern „Wildkräuter: Taubnessel“; gartenjournal.net „Taubnessel“ und „Taubnesselblüten“; EGK Gesundheitskasse, April 2018 „Echte Taubnessel“; Utopia „Taubnessel: Anwendung in der Küche“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Viele Großeltern kennen es aus der Kindheit: Man zupft eine Blüte ab und **saugt den süßen Nektar** aus dem Ende. Das ist harmlos. Nur Blüten nehmen, die **sicher von der Weißen Taubnessel** stammen, und nur dort, wo nicht gespritzt wird.
+1. Viele Großeltern kennen es: Man zupft eine Blüte ab und **saugt den Nektar** aus dem Ende. Das ist harmlos, wenn die Blüte **sicher von der Taubnessel** stammt und dort nicht gespritzt wird.
    - Frage: Darf man den Nektar aus Taubnessel-Blüten saugen?
    - ✔ Ja, wenn man die Pflanze sicher kennt und dort nicht gespritzt wird. · ✘ Nein, der Nektar ist giftig. · ✘ Ja, bei jeder weißen Blüte am Wegrand.
-2. Eine alte Regel sagt: **„Wer die Brennnessel fest anpackt, wird nicht gebrannt.“** Prüfen: Das stimmt nur zum Teil. Die Brennhaare zeigen nach oben. Streift man **fest von unten nach oben**, legen sie sich an, ohne abzubrechen. Sicher ist das nicht, darum lieber **Handschuhe**. Bei der Taubnessel braucht man das alles nicht.
+2. Eine alte Regel sagt: Wer die **Brennnessel** fest anpackt, wird nicht gebrannt. Geprüft: Die Brennhaare zeigen nach oben. Streift man **fest von unten nach oben**, legen sie sich oft an. Sicher ist das nicht. Die Taubnessel braucht das alles nicht.
    - Frage: Wie fasst man eine Brennnessel am ehesten an, ohne gebrannt zu werden?
    - ✔ fest und von unten nach oben streifen · ✘ ganz sanft von oben nach unten streicheln · ✘ mit nassen Händen kurz antippen
-3. Eine alte Angst lautet: **„Wegen des Fuchsbandwurms darf man nichts aus Bodennähe roh essen.“** Prüfen: Der Weg über Kräuter und Beeren gilt als **selten** und ist kaum belegt. Wichtiger ist **Händewaschen** nach Garten- und Erdarbeit. Bodennahe Kräuter **gründlich waschen** senkt das Risiko weiter, **Kochen** tötet die Eier sicher ab. **Einfrieren** tut das nicht.
+3. Eine alte Angst: Wegen des **Fuchsbandwurms** dürfe man nichts Bodennahes roh essen. Geprüft: Der Weg über Kräuter gilt als **selten**. Wichtig sind **Händewaschen** nach Erdarbeit und gründliches Waschen. **Kochen** tötet die Eier sicher, **Einfrieren** nicht.
    - Frage: Was tötet Fuchsbandwurm-Eier an Kräutern sicher ab?
    - ✔ Kochen · ✘ Einfrieren · ✘ kurz in kaltes Wasser legen
 
-Quellen: gartenjournal.net „Taubnesselblüten“ (Nektar aussaugen); LfL Bayern „Wildkräuter: Taubnessel“ (Nektar bei Kindern beliebt); Roche, EXPERIO@home Ausgabe 58 (Brennhaare zeigen nach oben, Stängel fest von unten nach oben anfassen); gartenjournal.net „Brennnessel: Brennhaare“ (von unten nach oben abstreifen); Stuttgarter Zeitung „Was hilft gegen Brennnessel?“ (braucht Übung); Pharmazeutische Zeitung „Was zum Fuchsbandwurm bekannt ist“ (nach RKI-Ratgeber vor allem über die Hände; Waschen sinnvoll; Erhitzen auf mindestens 60 °C tötet die Eier, Einfrieren nicht); Stiftung Warentest „Fuchsbandwurm: Keine Bange vor wilden Beeren“.
+Quellen: gartenjournal.net „Taubnesselblüten“ und „Brennnessel: Brennhaare“; Roche EXPERIO@home 58; Pharmazeutische Zeitung „Was zum Fuchsbandwurm bekannt ist“; Stiftung Warentest „Fuchsbandwurm“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Für die Küche **zupft man nur einzelne Blüten** und Triebspitzen und lässt die Pflanzen stehen. So bleibt Nektar für die Hummeln übrig.
-   - Frage: Wie erntest du Taubnessel-Blüten schonend?
-   - ✔ einzelne Blüten zupfen und die Pflanzen stehen lassen · ✘ den ganzen Bestand abmähen · ✘ die Pflanzen mit Wurzel ausreißen
-2. Eine **wilde Ecke** am Zaun mit Brennnessel und Taubnessel ist doppelt nützlich: Raupenfutter, Hummelfutter und Wildgemüse an einem Platz.
-   - Frage: Welchen Nutzen hat eine wilde Ecke mit Brennnessel und Taubnessel?
-   - ✔ Futter für Raupen und Hummeln und Gemüse für die Küche · ✘ keinen, das ist nur Unkraut · ✘ sie vertreibt alle Insekten
-3. Die Taubnessel ist ein gutes **Lernbeispiel**: Wer sie neben der Brennnessel zeigt, lehrt, dass ähnliche Blätter nicht dieselbe Pflanze bedeuten. Darum **mehrere Merkmale** prüfen: Blüte, Haare, Stängel.
-   - Frage: Was lernt man am Beispiel von Taubnessel und Brennnessel?
-   - ✔ Ähnliche Blätter heißen nicht dieselbe Pflanze, man prüft mehrere Merkmale. · ✘ Alle Pflanzen mit gezähnten Blättern sind gleich. · ✘ Man braucht nur auf die Blattfarbe zu achten.
+1. Jede Blüte hat männliche und weibliche Teile, die **gleichzeitig** reif sind. Bleiben Insekten aus, kann sie sich **selbst bestäuben**. Eigener Blütenstaub ist für sie also kein Hindernis.
+   - Frage: Was passiert bei der Taubnessel, wenn keine Insekten kommen?
+   - ✔ Sie kann sich selbst bestäuben. · ✘ Sie kann nie Früchte bilden. · ✘ Sie wird dann vom Wind bestäubt wie ein Gras.
+2. Wer sie ansiedelt, braucht **Geduld**: Aus Samen blüht sie erst im **zweiten oder dritten Jahr**. Die Samen brauchen zum Keimen **Licht**, also nur ganz flach säen. Schneller geht es mit ihren **Ausläufern**, die grün überwintern.
+   - Frage: Wie sät man die Weiße Taubnessel richtig?
+   - ✔ ganz flach, weil die Samen Licht brauchen · ✘ möglichst tief im Dunkeln · ✘ auf Steinplatten ohne Erde
+3. ⚠ Eine Pflanzendatenbank zählt an ihr **44 Wildbienenarten** und **36 Raupenarten**. Ein unscheinbares Kraut am Zaun ernährt also weit mehr als nur ein paar Hummeln.
+   - Frage: Wem nützt die Weiße Taubnessel laut Fachdatenbank?
+   - ✔ vielen Wildbienen und Raupen · ✘ nur einer einzigen Hummelart · ✘ keinem Tier, weil sie nicht brennt
 
-Quellen: LfL Bayern „Wildkräuter: Taubnessel“; NABU „Die Brennnessel im Porträt“ (wilde Ecke); Bundesnaturschutzgesetz § 39 Absatz 3 (Handstrauß-Regel).
+Quellen: Wikipedia „Weiße Taubnessel“ (gleichzeitige Reife, Selbstbestäubung, Ausläufer, Blüte ab dem 2. oder 3. Jahr); naturadb.de „Lamium album“ (Lichtkeimer, Keimtiefe, Wildbienen- und Raupenzahlen).
 
-(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

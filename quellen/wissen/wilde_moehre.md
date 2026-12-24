@@ -43,15 +43,15 @@ Quellen: NABU „Wilde Möhre“ (Vogelnest, Mohrenblüte); vorhandene Datei `sc
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Wilde Möhre ist eine der **Stammpflanzen unserer Gartenmöhre**. Sie bewahrt Erbgut, das man für die Züchtung braucht.
    - Frage: Was hat die Wilde Möhre mit der Gartenmöhre zu tun?
-   - ✔ Sie ist eine ihrer Stammpflanzen. · ✘ Sie ist nur dem Namen nach ähnlich. · ✘ Sie stammt von der Gartenmöhre ab, nie umgekehrt.
-2. Die Raupen des **Schwalbenschwanzes** fressen ihr Kraut. Er ist ein seltener, großer Schmetterling.
-   - Frage: Welche Raupen leben an der Wilden Möhre?
-   - ✔ die des Schwalbenschwanzes · ✘ die des Kohlweißlings allein · ✘ die des Eichenprozessionsspinners
-3. Ihre Blüten füttern **Wildbienen, Käfer und Fliegen**. Die dunkle Mittelblüte sieht aus wie ein Insekt und kann Besucher anlocken.
-   - Frage: Warum ist die Wilde Möhre für die Natur wertvoll?
-   - ✔ Viele Insekten finden dort Nahrung. · ✘ Sie vertreibt alle Insekten vom Weg. · ✘ Sie wird nur vom Wind bestäubt.
+   - ✔ Sie ist eine ihrer Stammpflanzen. · ✘ Sie ist nur dem Namen nach ähnlich. · ✘ Sie ist erst aus Saatgut aus dem Weltall entstanden.
+2. Die Raupen des **Schwalbenschwanzes** fressen ihr Kraut. Ihre Blüten ernähren außerdem Wildbienen, Schwebfliegen und Käfer, bis in den September.
+   - Frage: Welcher Schmetterling lebt als Raupe an der Wilden Möhre?
+   - ✔ der Schwalbenschwanz · ✘ der Eichenprozessionsspinner · ✘ das Tagpfauenauge allein
+3. Die trockenen Fruchtstände **bewegen sich mit der Feuchte**: Bei Nässe schließen sie sich, bei Trockenheit spreizen sie sich. Die borstigen Früchtchen **haften am Tierfell** und reisen so mit.
+   - Frage: Wie reisen die Früchte der Wilden Möhre?
+   - ✔ Sie haften mit Borsten an Tieren. · ✘ Sie platzen und schießen hunderte Meter weit. · ✘ Sie schwimmen als Beeren im Bach.
 
-Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“ (Stammpflanze, Schwalbenschwanz, Wildbienen, Mohrenblüte als Lockmittel).
+Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“; Öko-Test „Wilde Möhre“ (Insekten, Blütezeit); Wikipedia „Wilde Möhre“ (Fruchtstände, Klettfrüchte).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Essbar ist die weiße Wurzel nur bei **jungen, einjährigen** Pflanzen. Bei blühenden Pflanzen ist sie **holzig und scharf**.
@@ -62,34 +62,34 @@ Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“ (Stammpflanze, Schwa
    - ✔ Ohne Blüte sind Giftpflanzen schwer zu unterscheiden. · ✘ Die Möhrenwurzel sticht beim Ausgraben. · ✘ Die Wurzel wird an der Luft sofort giftig.
 3. Wurzeln darf man **nicht einfach ausgraben**: Dafür braucht es die Erlaubnis des Grundbesitzers. Im eigenen Garten geht es ohne Sorge.
    - Frage: Was brauchst du, um fremde Wurzeln auszugraben?
-   - ✔ die Erlaubnis des Grundbesitzers · ✘ gar nichts, das ist immer erlaubt · ✘ nur eine sehr große Schaufel
+   - ✔ die Erlaubnis des Grundbesitzers · ✘ gar nichts, das ist immer erlaubt · ✘ nur eine große Schaufel
 
-Quellen: NABU „Wilde Möhre“ (nur einjährige Wurzeln, blühende holzig und scharf); Bundesnaturschutzgesetz § 39 Abs. 3 (Handstrauß-Regel erfasst keine gewerbliche Entnahme, fremdes Eigentum bleibt zu beachten). ⚠ Wurzelgraben und Eigentumsrecht: allgemeine Rechtslage, im Einzelfall nachfragen.
+Quellen: NABU „Wilde Möhre“ (einjährige Wurzeln, holzig und scharf); Bundesnaturschutzgesetz § 39 Abs. 3. ⚠ Wurzelgraben und Eigentumsrecht: allgemeine Rechtslage, im Einzelfall nachfragen.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Regel: **„Riecht es nach Möhre, ist es Möhre.“** Prüfen: Der Geruch hilft, reicht aber **nicht allein**. Die Finger nehmen Gerüche an, und Nasen irren.
+1. Alte Regel: **Riecht es nach Möhre, ist es Möhre.** Geprüft: Der Geruch hilft, reicht aber **nicht allein**. Finger nehmen Gerüche an, und Nasen irren.
    - Frage: Reicht der Möhrengeruch allein?
-   - ✔ Nein, man prüft zusätzlich Stängel und Blüte. · ✘ Ja, die Nase irrt sich beim Geruch nie. · ✘ Ja, wenn man dreimal daran riecht.
-2. Die weiße Möhre war früher ein **Gemüse aus dem Garten**, die **orange** Sorte entstand erst durch Züchtung im 18. Jahrhundert. Farbe ist also kein Zeichen für die Art.
+   - ✔ Nein, man prüft zusätzlich Stängel und Blüte. · ✘ Ja, die Nase irrt sich nie. · ✘ Ja, wenn man dreimal daran riecht.
+2. Möhren mit **weißer Wurzel** gab es, bevor die **orange** Sorte etwa im 18. Jahrhundert gezüchtet wurde. Farbe ist also kein Zeichen für die Art.
    - Frage: Seit wann gibt es die bekannten orangen Möhren?
    - ✔ etwa seit dem 18. Jahrhundert · ✘ schon seit der Steinzeit · ✘ erst seit dem Jahr 2000
-3. Früher nutzte man Kraut und Samen auch als Heilmittel. Wofür, erfährst du in der **Heilkunde**.
-   - Frage: Wo erfährst du, wofür man sie früher als Heilkraut nutzte?
-   - ✔ im Buch Heilkunde · ✘ im Buch Naturkunde · ✘ auf der Samentüte
+3. Kinder basteln aus hohlen Stängeln gern **Pfeifen oder Trinkhalme**. Bei Doldenpflanzen ist das lebensgefährlich: Der **Gefleckte Schierling** hat einen hohlen Stängel, und sein Gift kann **sogar durch die Haut** aufgenommen werden.
+   - Frage: Was gilt für hohle Stängel von Doldenpflanzen?
+   - ✔ nie in den Mund nehmen und nicht damit spielen · ✘ als Trinkhalm immer sicher · ✘ nur gefährlich, wenn man sie kocht
 
-Quellen: NABU „Wilde Möhre“ (orange Sorten im 18. Jahrhundert, Wurzel weiß).
+Quellen: NABU „Wilde Möhre“ (orange Sorten, weiße Wurzel); AGES Österreich „Gefleckter Schierling“ (hohler Stängel, Aufnahme durch die Haut).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Wildmöhren am Wegrand **bis zum Herbst stehen lässt**, gibt Insekten Nahrung und lässt Samen reifen.
-   - Frage: Wie hilfst du der Wilden Möhre am Wegrand?
-   - ✔ stehen lassen, bis die Samen reif sind · ✘ vor der Blüte alles kurz mähen · ✘ alle Dolden für die Vase pflücken
-2. Im Garten kannst du Wilde Möhre **aussäen**. So lernen auch Kinder die Pflanze **ohne Sammeldruck** in der Natur kennen.
-   - Frage: Wie lernt man die Pflanze naturschonend kennen?
-   - ✔ im eigenen Garten aussäen · ✘ Wurzeln im Naturschutzgebiet graben · ✘ Büschel vom Acker mit nach Hause nehmen
-3. Kindern sagt man klar: **Weiße Schirme nie in den Mund**, auch keine Stängel als Trinkhalm oder Pfeife.
-   - Frage: Welche Regel gibst du Kindern mit?
-   - ✔ Weiße Dolden nie in den Mund nehmen. · ✘ Hohle Stängel sind gute Trinkhalme. · ✘ Weiße Blüten darf man immer kosten.
+1. Forscher prüften die dunkle **Mohrenblüte**: Sie brachte **nicht mehr Bestäuber**. Dolden mit ihr wurden aber **seltener von einer Gallmücke befallen**. Die Mücke hält sie womöglich für eine schon besetzte Stelle.
+   - Frage: Was fand eine Studie zur Mohrenblüte?
+   - ✔ weniger Befall durch eine Gallmücke, aber nicht mehr Bestäuber · ✘ doppelt so viele Bienen · ✘ dass sie giftig für alle Insekten ist
+2. Die giftige **Hundspetersilie** verrät sich durch lange, **nach unten hängende Hüllblättchen** unter den kleinen Teildolden und eine **glänzende Blattunterseite**. Sie riecht eher unangenehm.
+   - Frage: Woran erkennst du die Hundspetersilie?
+   - ✔ hängende Hüllblättchen und glänzende Blattunterseite · ✘ eine dunkle Mittelblüte und Möhrengeruch · ✘ gelbe Blüten und runde Blätter
+3. Hat jemand eine verdächtige Pflanze gegessen: Reste aus dem Mund holen und den **Giftnotruf** anrufen. **Kein Erbrechen auslösen**, kein Salzwasser, keine Milch. Ein Stück der Pflanze oder ein Foto aufheben.
+   - Frage: Was tust du bei Verdacht auf eine Vergiftung durch eine Doldenpflanze?
+   - ✔ Reste aus dem Mund holen, Giftnotruf anrufen, kein Erbrechen auslösen · ✘ Salzwasser trinken, bis man erbricht · ✘ abwarten, ob am nächsten Tag etwas passiert
 
-Quellen: NABU „Wilde Möhre“; vorhandene Datei `schierling.md`; Warnung vor hohlen Stängeln als allgemeine Giftpflanzen-Vorsicht.
+Quellen: Studie „The function of the wild carrot's dark central floret: attract, guide or deter?“ (Universität Bielefeld, Publikationseintrag 2607438); Utopia „Hundspetersilie: So erkennst du sie“; BfR „Giftpflanzen: Wie kann man sich schützen“.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

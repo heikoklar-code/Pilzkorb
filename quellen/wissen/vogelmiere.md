@@ -44,52 +44,52 @@ Quellen: Wikipedia „Acker-Gauchheil“ (scharf vierkantiger Stängel, Blätter
 1. Der grüne Teppich der Vogelmiere **schützt den Boden** vor Austrocknung, Kälte und Abschwemmen. Zwischen größeren Pflanzen darf sie darum ruhig etwas stehen bleiben.
    - Frage: Was tut die Vogelmiere für den Gartenboden?
    - ✔ Sie schützt ihn vor Austrocknung, Kälte und Abschwemmen. · ✘ Sie macht ihn steinhart. · ✘ Sie vergiftet ihn für andere Pflanzen.
-2. Ihr Name sagt es: **Vögel** fressen gern alle Teile der Pflanze, besonders die Samen. Wer im Winter ein Stück Vogelmiere wachsen lässt, hilft Finken und anderen Körnerfressern.
-   - Frage: Wem hilft ein Stück Vogelmiere im Garten?
-   - ✔ Vögeln, die Blätter und Samen fressen · ✘ nur Maulwürfen · ✘ niemandem, sie ist wertlos
-3. Vogelmiere kann **Blattläuse** beherbergen, die Viruskrankheiten zum Beispiel auf **Gurken** übertragen. Neben Gurken und im Gewächshaus jätet man sie darum lieber.
+2. Die Kapseln streuen ihre Samen selbst aus. Danach tragen **Ameisen** die warzigen Samen weiter, und wir Menschen verschleppen sie mit **Erde und Schuhen**.
+   - Frage: Wer hilft, die Samen der Vogelmiere weiterzutragen?
+   - ✔ Ameisen und Menschen mit Erde an den Schuhen · ✘ nur der Wind mit kleinen Schirmchen · ✘ Fische im Bach
+3. Auf Vogelmiere können **Blattläuse** leben, die Viren auf **Gurken** übertragen. Neben Gurken und im Gewächshaus jätet man sie darum lieber.
    - Frage: Wo jätest du Vogelmiere lieber?
-   - ✔ neben Gurken und im Gewächshaus, wegen der Blattläuse · ✘ nirgends, sie schadet nie · ✘ nur auf dem Rasen
+   - ✔ neben Gurken und im Gewächshaus · ✘ nirgends, sie schadet nie · ✘ nur auf dem Rasen
 
-Quellen: Wikipedia „Vogelmiere“ (schützt Böden vor Austrocknung, Kälte und Erosion; Vögel fressen alle Pflanzenteile; Überträger von Blattläusen, die das Gurkenmosaikvirus verbreiten).
+Quellen: Wikipedia „Vogelmiere“ (Bodenschutz, Selbstausstreuung, Ameisen, Ausbreitung durch Menschen, Blattläuse und Gurkenmosaikvirus).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die frischen Triebe isst man **roh im Salat**. Sie schmecken **mild**, ein wenig wie **junge Maiskolben**, und passen gut zu sehr würzigen Kräutern.
+1. Die frischen Triebe isst man **roh im Salat**. Sie schmecken mild, ein wenig wie **junge Maiskolben**. Sie passen auch in Gemüse, Pfannkuchen und Brot.
    - Frage: Wie schmeckt Vogelmiere roh?
    - ✔ mild, ein wenig wie junge Maiskolben · ✘ brennend scharf wie Chili · ✘ sehr bitter wie Galle
-2. Man kann sie auch für **Gemüse, Pfannkuchen und Brot** nehmen. Am besten schneidet man nur die **oberen, frischen Triebspitzen** ab. Die Pflanze wächst dann weiter.
-   - Frage: Welchen Teil der Vogelmiere erntest du am besten?
-   - ✔ die oberen, frischen Triebspitzen · ✘ nur die Wurzeln · ✘ die verwelkten, gelben Teile
-3. Früher bekamen **Hühner und anderes Geflügel** Vogelmiere als **Frischfutter**. Auch heute ist sie ein gutes Grünfutter für Hühner aus dem eigenen Garten.
-   - Frage: Welchen Tieren gab man Vogelmiere früher als Frischfutter?
+2. Vogelmiere enthält **Saponine**, das sind seifenartige Pflanzenstoffe. Darum isst man sie nicht in **großen Mengen**, sondern als Beigabe.
+   - Frage: Warum isst man Vogelmiere nicht in großen Mengen?
+   - ✔ weil sie Saponine enthält · ✘ weil sie Cumarin wie Waldmeister enthält · ✘ weil sie Brennhaare hat
+3. Früher bekamen **Hühner und anderes Geflügel** Vogelmiere als **Frischfutter**. Was beim Jäten anfällt, ist auch heute Grünfutter für Hühner im Garten.
+   - Frage: Welchen Tieren gab man Vogelmiere als Frischfutter?
    - ✔ Hühnern und anderem Geflügel · ✘ Katzen als Hauptmahlzeit · ✘ Fischen im Aquarium
 
-Quellen: LfL Bayern, Kotzi „Vogelmiere“ (frische Triebe für Salat, Gemüse, Pfannkuchen, Brot, mild, wie junge Maiskolben, Frischfutter für Geflügel); Wikipedia „Vogelmiere“ (Wildgemüse roh im Salat, Frischfutter).
+Quellen: LfL Bayern, Kotzi „Vogelmiere“ (Küche, Geschmack, Geflügelfutter); Wikipedia „Vogelmiere“ (Saponine, nicht zu große Mengen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter **Handgriff** zur Prüfung: Zieht man einen Stängel vorsichtig auseinander, bleibt innen ein **weißer, dehnbarer Faden** übrig, wie ein kleiner Darm. Daher stammen die alten Namen **„Hühnerdarm“** und **„Mäusedarm“**.
+1. Ein alter **Handgriff** zur Prüfung: Zieht man einen Stängel vorsichtig auseinander, bleibt innen ein **weißer, dehnbarer Faden**. Daher stammen die alten Namen **Hühnerdarm** und **Mäusedarm**.
    - Frage: Was siehst du, wenn du einen Vogelmiere-Stängel auseinanderziehst?
    - ✔ einen weißen, dehnbaren Faden in der Mitte · ✘ roten Saft wie Blut · ✘ gar nichts, er zerfällt zu Staub
-2. Früher nutzte man sie auch als **Heilkraut**. Wofür man sie früher als Heilkraut nutzte, erfährst du in der **Heilkunde**. In der Naturkunde lernst du, sie sicher vom Gauchheil zu unterscheiden.
-   - Frage: Wo erfährst du, wofür man die Vogelmiere früher als Heilkraut nutzte?
-   - ✔ im Buch Heilkunde · ✘ auf der Samentüte · ✘ nirgends, das bleibt geheim
-3. Viele halten die Vogelmiere nur für **Unkraut** und werfen sie weg. Das ist schade: Sie ist ein **frisches Wildgemüse**, sogar im Winter, und kostet nichts. Wer sie kennt, erntet, was andere jäten.
-   - Frage: Was machst du mit Vogelmiere aus dem Beet, die du sicher erkannt hast?
-   - ✔ als Wildgemüse essen oder an Hühner verfüttern · ✘ in den Restmüll werfen · ✘ im Wald ausstreuen
+2. Die Blüten reagieren auf das **Wetter**: Bei Trockenheit öffnen sie sich am Vormittag, bei **feuchtem Wetter bleiben sie zu**. Wer Blüten sehen will, sucht an einem trockenen Tag.
+   - Frage: Was machen die Blüten der Vogelmiere bei feuchtem Wetter?
+   - ✔ Sie bleiben zusammengezogen. · ✘ Sie färben sich rot. · ✘ Sie fallen alle ab.
+3. Viele halten die Vogelmiere nur für **Unkraut**. Dabei ist sie ein **Wildgemüse**, das man in milden Wintern frisch ernten kann. Wofür man sie früher als Heilkraut nutzte, erfährst du in der Heilkunde.
+   - Frage: Wann liefert die Vogelmiere frisches Grün, wenn es mild ist?
+   - ✔ sogar im Winter · ✘ nur an wenigen Tagen im Juni · ✘ nur bei großer Sommerhitze
 
-Quellen: Wikipedia „Vogelmiere“ (Zugtest, Innenteil wie ein weißer Darm, Namensherkunft; Naturheilkunde nur erwähnt); LfL Bayern, Kotzi „Vogelmiere“ (andere Namen Mäusedarm, Hühnerdarm, Volksheilkunde, reich an Vitaminen und Mineralien, ganzjährig); quellen/konzept/Wissensbuecher.md (Heilkunde-Grundsatz).
+Quellen: Wikipedia „Vogelmiere“ (Zugtest, Namen, Öffnen und Schließen der Blüten, Winterwuchs); LfL Bayern, Kotzi „Vogelmiere“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Man sammelt Vogelmiere am besten im **eigenen Garten** oder an sauberen Stellen. Von Äckern, die mit **Spritzmitteln** behandelt werden, und von Hundewegen nimmt man nichts.
-   - Frage: Wo sammelst du Vogelmiere am besten?
-   - ✔ im eigenen Garten oder an sauberen Stellen · ✘ am Rand eines gespritzten Ackers · ✘ an der Hundewiese im Park
-2. Kindern zeigt man die **Haarlinie** mit einer Lupe und den **Zugtest**. So lernen sie spielerisch, eine essbare Pflanze an **festen Merkmalen** zu erkennen.
-   - Frage: Wie lernen Kinder die Vogelmiere am besten kennen?
-   - ✔ mit der Lupe an der Haarlinie und mit dem Zugtest · ✘ indem sie jedes grüne Kraut probieren · ✘ indem sie nur Bilder im Handy anschauen
-3. Wer im Garten nicht jede Ecke kahl jätet, hilft **Boden, Vögeln und Insekten**. Ein Stück Vogelmiere im Winterbeet ist Bodenschutz und Futter zugleich.
-   - Frage: Warum lässt du im Winterbeet ein Stück Vogelmiere stehen?
-   - ✔ Sie schützt den Boden und ist Futter für Vögel. · ✘ Sie vertreibt alle Vögel. · ✘ Sie macht den Boden für immer unfruchtbar.
+1. Die **Haarlinie** ist mehr als ein Erkennungszeichen: Sie **leitet Tautropfen** am Stängel zum nächsten Blattpaar. Dort kann die Pflanze Wasser aufnehmen, der Rest läuft weiter nach unten.
+   - Frage: Wozu dient die Haarlinie der Vogelmiere?
+   - ✔ Sie leitet Tau zum nächsten Blattpaar, wo Wasser aufgenommen wird. · ✘ Sie brennt bei Berührung und wehrt Tiere ab. · ✘ Sie dient als Kletterhaken.
+2. Fachleute zählen die **Griffel** (die kleinen Fäden in der Blütenmitte): Die Vogelmiere hat **3**, die ähnliche **Wassermiere** an Ufern und Gräben hat **5**.
+   - Frage: Wie viele Griffel hat die Vogelmiere?
+   - ✔ drei · ✘ fünf · ✘ zehn
+3. Sie braucht meist **keine Insekten**: Die Staubblätter krümmen sich zur Narbe, und die Blüte **bestäubt sich selbst**. Darum kann sie auch in der kalten Zeit Samen bilden und sich rasch vermehren.
+   - Frage: Wie wird die Vogelmiere meist bestäubt?
+   - ✔ Sie bestäubt sich selbst. · ✘ nur durch Fledermäuse · ✘ gar nicht, sie bildet keine Samen
 
-Quellen: LfL Bayern, Kotzi „Vogelmiere“ (Garten, Kulturbegleiter); Wikipedia „Vogelmiere“ (Haarlinie, Zugtest, Bodenschutz, Vogelfutter); Deutscher Alpenverein „Tipps zum Sammeln von Wildpflanzen“ und Ernährungs-Umschau 5/2013 (nicht an viel befahrenen Straßen, Hunderunden und bewirtschafteten Ackerflächen sammeln).
+Quellen: Wikipedia „Vogelmiere“ (Wasserleitung an der Haarlinie, drei Griffel, Selbstbestäubung, spärlicher Insektenbesuch, Keimung im Winter); Spektrum Lexikon „Wassermiere“ (fünf Griffel, Standorte).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
