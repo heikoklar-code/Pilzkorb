@@ -1,0 +1,16 @@
+Ich lade dir 8 Zeichnungen für mein Naturspiel „Pilzkorb“ hoch. Mach aus jeder ein fotorealistisches Bild.
+
+GANZ WICHTIG: Ändere nur das Aussehen (Material, Licht, Oberfläche), NIE die Form. Jedes Teil bleibt genau an seinem Platz. Bei den Knoten bleibt bei jeder Überkreuzung dasselbe Seil oben und dasselbe unten. Nichts hinzufügen, nichts weglassen, nicht spiegeln, nicht drehen.
+
+Ausgabe: je Bild ein PNG mit durchsichtigem Hintergrund (das Weiße wird durchsichtig), quadratisch, ohne Schrift. Die Dateien behalten ihren Namen.
+
+1. knoten_kreuz.png: Kreuzknoten aus zwei Baumwollseilen, ein helles und ein blaues
+2. knoten_mastwurf.png: Mastwurf an einem Rundholz. Wo das Seil oben und unten am Holz endet, läuft es hinter das Holz
+3. knoten_schot.png: Schotstek, dickes blaues und dünnes helles Seil
+4. knoten_palstek.png: Palstek aus hellem Seil; das lose Ende liegt innen in der großen Schlaufe
+5. knoten_prusik.png: Prusikknoten: dünne blaue Reepschnur um ein dickes helles Seil, sechs Windungen und ein senkrechter Steg davor
+6. dachs_spur.png: Abdruck eines Dachses im feuchten Schlamm: GENAU fünf Zehen, davor fünf kleine Krallenpunkte, breiter Ballen
+7. hase_spur.png: Hasenspur im Schnee: oben zwei große Abdrücke nebeneinander, darunter zwei kleine hintereinander
+8. abendpfauenauge.png: Abendpfauenauge, ein Nachtfalter (Schwärmer) mit dickem Körper: rindenfarbene Vorderflügel ohne Augen, rosarote Hinterflügel mit je einem blauen Augenfleck
+
+Pack alle 8 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie153_Pilzkorb.zip
