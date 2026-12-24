@@ -29,6 +29,6 @@
 
 Bildauftrag Serie 162 (freigegeben 24.12.): `batch_6b2cf83e71c48190bdab550c5ed3cebe`, alle 10 Minuten nachsehen. Erledigt, liegt in `img/motive/`.
 
-**Durchspielen, alle 12 (24.12.):** `muster/anwendungen/*.json`, alle im Browser durchgespielt. Es fehlen 34 Bilder, Prompts Serie 164 bis 166 (noch nicht bestellt, erst nach Ja des Nutzers).
+**Durchspielen, alle 12 (24.12.):** `muster/anwendungen/*.json`, alle im Browser durchgespielt. Alle 34 Bilder (Serie 164 bis 166) sind in `img/motive/`; bei `hk_wegsalbe_seihen` wurden falsche Blätter wegretuschiert. Bereit zum Einbau, sobald der Nutzer die Seiten angesehen hat.
 
-Bildaufträge Serie 164 bis 166 (freigegeben 24.12.): `batch_6b2d527209148190854b6139c492735c`, `batch_6b2d52735d0c8190bdb38364c0a3cb82`, `batch_6b2d5274acf4819087fa192d2ad4f581`. Alle 10 Minuten nachsehen.
+Bildaufträge Serie 164 bis 166 (freigegeben 24.12.): `batch_6b2d527209148190854b6139c492735c`, `batch_6b2d52735d0c8190bdb38364c0a3cb82`, `batch_6b2d5274acf4819087fa192d2ad4f581`. Abgeholt.
