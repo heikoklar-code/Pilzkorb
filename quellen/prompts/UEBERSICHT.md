@@ -198,3 +198,6 @@ Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsc
 
 ## Serie 162 (24.12.2026)
 3 Schrittbilder Ringelblumensalbe (Heilkunde-Muster), vom Nutzer freigegeben. Keine Artbilder.
+
+## Serie 209 (24.12.2026)
+Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder für Kartoffelsuppe, Neunkräutersuppe, Waldpilzsuppe, Trockenpilzsuppe, Linsensuppe, Maronensuppe (mit fertigem Teller). Keine Artbilder. Noch nicht bestellt. Serien 210 bis 212 sind für C3 reserviert und frei.

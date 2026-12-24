@@ -1,0 +1,157 @@
+{
+ "name": "Waldpilzsuppe mit Sauerklee",
+ "dauer": "Etwa 45 Minuten · für die Familie",
+ "oma": "Nur ein paar Blättchen Sauerklee, die sind sauer wie dein Onkel am Montag.",
+ "lob": "So riecht der Herbstwald im Teller.",
+ "bereit": {
+  "zutaten": "geprüfte Waldpilze, Zwiebel, Butter, etwas Mehl, Gemüsebrühe, Sahne, Sauerklee",
+  "geraete": "Pilzmesser mit Bürste, Brett, Topf, Schneebesen, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "waldpilzsuppe",
+  "bereit": "k2_pilzsuppe_bereit",
+  "putzen": "k2_pilzsuppe_putzen",
+  "anbraten": "k2_pilzsuppe_anbraten",
+  "mehl": "k2_pilzsuppe_mehl",
+  "aufgiessen": "k2_pilzsuppe_aufgiessen",
+  "klumpen": "k2_pilzsuppe_klumpen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "putzen"
+   ],
+   "was": [
+    "Pilze werden trocken geputzt"
+   ],
+   "t": "Die Pilze trocken putzen und schneiden.",
+   "m": "Erde und Nadeln sind weg, das Fleisch ist fest.",
+   "w": "Pilze werden nicht gebadet, sie saugen sich voll.",
+   "a": "Nur geprüfte Pilze verwenden. Echte Pilze immer von einer Pilzberatung prüfen lassen."
+  },
+  {
+   "b": [
+    "anbraten"
+   ],
+   "was": [
+    "Zwiebel und Pilze braten"
+   ],
+   "t": "Zwiebel und Pilze in Butter anbraten.",
+   "m": "Die Pilze verlieren Wasser und bekommen etwas Farbe.",
+   "w": "Nimm einen breiten Topf, dann braten sie und kochen nicht."
+  },
+  {
+   "b": [
+    "mehl"
+   ],
+   "was": [
+    "Mehl wird darüber gestreut"
+   ],
+   "t": "Mit etwas Mehl bestäuben und kurz verrühren.",
+   "m": "Man sieht kein weißes Mehl mehr.",
+   "w": "Das Mehl macht die Suppe sämig."
+  },
+  {
+   "b": [
+    "aufgiessen"
+   ],
+   "was": [
+    "Brühe wird eingerührt"
+   ],
+   "t": "Die Brühe unter Rühren angießen und mindestens 15 Minuten gut durchkochen.",
+   "m": "Die Suppe ist glatt, ohne Klümpchen, und blubbert.",
+   "w": "Gieß langsam und rühr dabei.",
+   "a": "Wildpilze nie halb gar essen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Suppe mit Sahne und Sauerklee"
+   ],
+   "t": "Sahne dazugeben und Sauerklee obendrauf streuen.",
+   "m": "Die Suppe ist hell und cremig.",
+   "w": "Probier und salze erst jetzt, wenn etwas fehlt.",
+   "a": "Sauerklee nur wenig nehmen, er enthält viel Oxalsäure."
+  }
+ ],
+ "zutaten": [
+  "geprüfte Waldpilze",
+  "Zwiebel",
+  "Butter",
+  "Mehl",
+  "Gemüsebrühe",
+  "Sahne",
+  "Sauerklee"
+ ],
+ "falsch": [
+  "Zucker",
+  "Backpulver",
+  "Vanille"
+ ],
+ "fragen": [
+  {
+   "f": "Die Pilze sind angebraten. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "mehl",
+     "t": "Mehl darüber stäuben",
+     "r": 1
+    },
+    {
+     "t": "gleich servieren",
+     "n": "Die Pilze sind noch nicht durchgekocht."
+    }
+   ]
+  },
+  {
+   "f": "Welche Suppe ist gelungen?",
+   "o": [
+    {
+     "b": "klumpen",
+     "t": "mit Mehlklumpen",
+     "n": "Die Brühe kam zu schnell und ohne Rühren."
+    },
+    {
+     "b": "aufgiessen",
+     "t": "glatt gerührt",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie lange werden Wildpilze mindestens gegart?",
+   "o": [
+    {
+     "t": "2 Minuten",
+     "n": "Viel zu kurz. Viele Pilze sind halb gar unverträglich."
+    },
+    {
+     "t": "15 Minuten",
+     "r": 1
+    },
+    {
+     "t": "gar nicht, Sauerklee reicht",
+     "n": "Rohe Wildpilze können krank machen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie putzt du Waldpilze?",
+  "o": [
+   {
+    "t": "Trocken mit Messer und Bürste"
+   },
+   {
+    "t": "Lange im Wasser baden",
+    "n": "Sie saugen sich voll."
+   },
+   {
+    "t": "Gar nicht",
+    "n": "Erde und Sand willst du nicht essen."
+   }
+  ]
+ }
+}
