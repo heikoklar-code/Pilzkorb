@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Gimpel“.
 Quellen: NABU „Vogelporträt Gimpel“; vorhandene Datei `buchfink.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er frisst **Knospen, Samen und Beeren**. Zur Aufzucht gibt er auch **Insekten**.
-   - Frage: Was frisst der Gimpel am liebsten?
-   - ✔ Knospen, Samen und Beeren · ✘ Mäuse · ✘ Fische
-2. **Hecken mit Beeren** ernähren ihn im Winter.
-   - Frage: Was hilft ihm im Winter?
-   - ✔ Sträucher mit Samen und Beeren · ✘ kurz gemähter Rasen · ✘ leere Kieswege
-3. Manchmal frisst er **Obstknospen**. Meist ist der Schaden **klein**. Man vertreibt ihn nicht mit Gift.
-   - Frage: Was tust du, wenn er ein paar Knospen frisst?
-   - ✔ dulden, der Schaden ist meist klein · ✘ Gift auslegen · ✘ sein Nest suchen und zerstören
+1. Sein Speiseplan folgt dem Jahr: Er nimmt vor allem **halbreife und reife Samen** von Kräutern und Bäumen, etwa von **Birke, Fichte, Brennnessel und Brombeere**. Die **Jungen** bekommen auch Insekten und Spinnen.
+   - Frage: Was frisst der Gimpel vor allem?
+   - ✔ Samen von Kräutern und Bäumen · ✘ Mäuse und Frösche · ✘ Rinde und Holzspäne
+2. Im Herbst und Frühwinter sind **Eschensamen** (die hängenden „Schlüsselchen“) eine wichtige Nahrung. Sind sie und andere Samen knapp, geht er eher an **Knospen**.
+   - Frage: Welche Baumsamen sind im Herbst wichtig für ihn?
+   - ✔ die Samen der Esche · ✘ die Samen der Banane · ✘ die Schuppen der Borke
+3. Die Knospen von **Obstbäumen** frisst er nur im **Winter und Frühjahr**. In englischen Obstgegenden wurde er deshalb in den 1950er und 60er Jahren massenhaft gefangen und geschossen. ⚠ Bei uns ist das verboten: Er ist geschützt.
+   - Frage: Wann geht der Gimpel an Obstknospen?
+   - ✔ im Winter und Frühjahr · ✘ nur im Hochsommer · ✘ nur zur Erntezeit
 
-Quellen: NABU „Vogelporträt Gimpel“ (Nahrung). ⚠ Knospenfraß an Obst: allgemeines Gärtnerwissen.
+Quellen: Wikipedia „Gimpel“ (Samen, Knospen) und „Eurasian bullfinch“ (Eschensamen); NABU „Vogelporträt Gimpel“ (Insekten für die Jungen); BTO „Bullfinch“ (Obstknospen, Verfolgung, Eschensamen); Bundesnaturschutzgesetz § 44
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Stauden mit Samen** nicht im Herbst abschneiden. So bleibt Futter für den Winter.
-   - Frage: Was lässt du im Herbst stehen?
-   - ✔ die Samenstände der Stauden · ✘ nur die Wege · ✘ gar nichts
-2. **Heimische Sträucher** wie Weißdorn und Eberesche geben Beeren und Nistplätze.
-   - Frage: Welche Pflanzen helfen ihm?
-   - ✔ heimische Beerensträucher · ✘ fremde Zierpflanzen ohne Früchte · ✘ Plastikhecken
-3. Am Futterhaus mag er **Sonnenblumenkerne**. Das Haus hält man **sauber**, sonst verbreiten sich Krankheiten.
-   - Frage: Warum reinigst du das Futterhaus?
-   - ✔ damit sich keine Krankheiten verbreiten · ✘ damit es schöner glänzt · ✘ damit keine Vögel kommen
+1. Er brütet **niedrig**, oft nur **1,2 bis 1,8 m** hoch, gern in einer **dichten jungen Fichte** oder in dichtem Gebüsch. Schneide Hecken und Büsche deshalb **nicht in der Brutzeit** (April bis August).
+   - Frage: Warum schneidest du dichtes Gebüsch nicht im Sommer?
+   - ✔ Sein Nest sitzt oft niedrig darin. · ✘ Er schläft dort den ganzen Winter. · ✘ Die Büsche wachsen dann nicht.
+2. Lass an einer Ecke **Wildkräuter aussamen**, etwa Brennnessel, und dulde **Birke und Brombeere**. Das sind seine Lieblingssamen, auch im Winter.
+   - Frage: Welche Ecke im Garten hilft ihm besonders?
+   - ✔ eine mit aussamenden Wildkräutern · ✘ eine mit kurz gemähtem Rasen · ✘ eine mit Kies und Folie
+3. Beim Füttern nimmt er gern **Sonnenblumenkerne**. Reinige die Futterstelle regelmäßig. **Kranke, aufgeplusterte Vögel** sind das Zeichen: sofort mit dem Füttern aufhören.
+   - Frage: Was tust du bei kranken Vögeln an der Futterstelle?
+   - ✔ mit dem Füttern aufhören · ✘ doppelt so viel füttern · ✘ die Vögel einfangen
 
-Quellen: NABU „Vogelporträt Gimpel“ und Fütterungshinweise (allgemein).
+Quellen: Wikipedia „Gimpel“ (Nistplatz, Brutzeit, Lieblingssamen); BTO „Bullfinch“ (Sonnenblumenkerne); NABU „Tipps zur Vogelfütterung“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher hielt man Gimpel in **Käfigen** und pfiff ihnen **Lieder** vor. Heute ist das **Fangen wilder Vögel verboten**.
-   - Frage: Darf man wilde Gimpel fangen?
-   - ✔ Nein, das ist verboten. · ✘ Ja, zum Singenlernen. · ✘ Ja, wenn man sie füttert.
-2. Der Name **Dompfaff** kommt vom **roten Gewand** der Geistlichen. So merkst du dir die Farbe.
-   - Frage: Woran erinnert der Name Dompfaff?
-   - ✔ an den roten Gefiederton · ✘ an seinen Gesang · ✘ an eine Kirchturmspitze
-3. Alte Meinung: **„Ein dummer Gimpel.“** Prüfen: Das Wort meint leichtgläubig, aber der Vogel **lernt Melodien** sehr gut.
-   - Frage: Sind Gimpel wirklich dumm?
-   - ✔ Nein, sie können Melodien lernen. · ✘ Ja, sie lernen nichts. · ✘ Ja, sie erkennen kein Futter.
+1. Früher pfiff man **Käfig-Gimpeln** Melodien vor. Ein Versuch bestätigt ihr Talent: Ein Gimpel lernte eine **menschliche Melodie aus 45 Tönen** mit Tonabständen und Takt. ⚠ Wilde Vögel fangen ist heute **verboten**.
+   - Frage: Was zeigte der Versuch mit dem Gimpel?
+   - ✔ Er lernte eine lange Melodie genau. · ✘ Er konnte keinen Ton behalten. · ✘ Er sprach ganze Sätze nach.
+2. Sprichwort: **„Ein dummer Gimpel.“** Geprüft stimmt das nicht: Wer eine Melodie **im Ganzen** erfasst und sogar **etwas höher** richtig nachsingt, ist nicht dumm.
+   - Frage: Stimmt der Spott vom dummen Gimpel?
+   - ✔ Nein, er lernt Melodien erstaunlich gut. · ✘ Ja, er kann gar nichts lernen. · ✘ Ja, er findet kein Futter.
+3. Sein **wilder Gesang** ist leise, mit pfeifenden, knarrenden und krächzenden Lauten. Verlass dich beim Suchen auf den **Ruf** „düüh“, nicht auf lautes Singen.
+   - Frage: Woran findest du den Gimpel eher?
+   - ✔ am weichen Ruf „düüh“ · ✘ an lautem Gesang vom Dach · ✘ am Trommeln auf Holz
 
-Quellen: NABU „Vogelporträt Gimpel“ (Haltung in Käfigen, Name); Bundesnaturschutzgesetz § 44.
+Quellen: Güttinger u. a. (2002), Journal of Ornithology (Melodielernen); NABU „Vogelporträt Gimpel“ (Käfighaltung, Ruf); Wikipedia „Gimpel“ (Gesang); Bundesnaturschutzgesetz § 44
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sein Lebensraum sind **Sträucher und junge Bäume**. Wer alles ausräumt, nimmt ihm die Heimat.
-   - Frage: Was nimmt ihm die Heimat?
-   - ✔ das Ausräumen der Sträucher · ✘ das Aufhängen von Nistkästen · ✘ das Pflanzen von Hecken
-2. Melde Beobachtungen bei **Vogelzählungen**.
-   - Frage: Wie hilfst du Fachleuten?
-   - ✔ Vögel bei Zählungen melden · ✘ Nester sammeln · ✘ Vögel fangen
-3. Gib weiter: **Ein Garten mit Sträuchern** bringt Farbe ins Winterhalbjahr.
-   - Frage: Was bringt Gimpel in den Garten?
-   - ✔ viele Sträucher · ✘ ein Plastikzaun · ✘ ein gemähter Rasen
+1. Die Partner werben sanft: Das Männchen **bietet einen Halm an**, beide schnäbeln, dann **füttert** er sie. Sie bettelt dabei wie ein Jungvogel.
+   - Frage: Du siehst einen Gimpel das Weibchen füttern. Was ist das meist?
+   - ✔ Balz eines Paares · ✘ Streit um das Revier · ✘ eine kranke Alte
+2. Das Gelege hat meist **4 bis 6 Eier**. Das **Weibchen brütet** 13 bis 14 Tage, das Männchen bringt ihm Futter. Darum am Nest nicht stören.
+   - Frage: Wer bebrütet beim Gimpel die Eier?
+   - ✔ das Weibchen, er füttert es · ✘ das Männchen ganz allein · ✘ keiner, die Sonne wärmt
+3. Im Winter kommen manchmal **Gimpel aus dem Norden**, die ganz anders rufen: wie eine kleine **Tröte** („Trompetergimpel“). Fällt dir das auf, melde es Vogelbeobachtern.
+   - Frage: Was verrät Gimpel aus dem Norden?
+   - ✔ ein trötender Ruf · ✘ ein blauer Rücken · ✘ ein langer Schwanz
 
-Quellen: NABU „Vogelporträt Gimpel“.
+Quellen: Wikipedia „Gimpel“ (Balz, Brut, Trompetergimpel)
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

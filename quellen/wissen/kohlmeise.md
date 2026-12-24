@@ -41,9 +41,9 @@ Quellen: NABU „Kohlmeise“; t-online „Kohlmeise: Brutzeit und Jungvogelaufz
 Quellen: NABU „Meisen im Vergleich“; NABU Vogelporträts „Kohlmeise“, „Blaumeise“, „Tannenmeise“; t-online „Meisen bestimmen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Mit ihrem großen Raupenhunger sind Meisen **natürliche Helfer in Obstgarten und Wald**. Was die Jungen fressen, frisst keine Blätter mehr.
-   - Frage: Warum sind Meisen im Obstgarten willkommen?
-   - ✔ weil sie sehr viele Raupen fressen · ✘ weil sie Äpfel pflücken · ✘ weil sie die Bäume gießen
+1. Meisen sind **natürliche Helfer** in Obstgarten und Wald: Was die Jungen fressen, frisst keine Blätter mehr. Genug Raupen gibt es nur mit **heimischen Sträuchern** und **ohne Insektengift**.
+   - Frage: Was brauchen Meisen für ihre Brut im Garten?
+   - ✔ heimische Sträucher ohne Insektengift · ✘ kurzen Rasen ohne Sträucher · ✘ viel Brot am Futterhaus
 2. Kohlmeisen fressen sogar Raupen des **Eichenprozessionsspinners**, deren Haare für Menschen gefährlich sind. Sie siedeln sich aber nur an, wo es auch anderes Futter gibt.
    - Frage: Welche gefährlichen Raupen fressen Kohlmeisen auch?
    - ✔ Raupen des Eichenprozessionsspinners · ✘ Kreuzottern · ✘ gar keine
@@ -80,16 +80,16 @@ Quellen: NABU „Bauanleitung Nistkasten für Höhlenbrüter“; Stiftung Warent
 Quellen: NABU „Vogelfütterung“ und „Tipps zur Vogelfütterung“; test.de „Vögel im Winter“; NABU „Bauanleitung Nistkasten für Höhlenbrüter“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Meisen helfen will, pflanzt **heimische Sträucher und Bäume** und verzichtet auf Insektengift im Garten. Dann gibt es genug Raupen für die Jungen, wichtiger als jedes Winterfutter.
-   - Frage: Was hilft Meisen im Garten am meisten?
-   - ✔ heimische Sträucher und kein Insektengift · ✘ ein ganz kurzer Rasen ohne Sträucher · ✘ viel Brot
-2. Während der Brut den Nistkasten **nicht öffnen** und die Vögel nicht stören. Nester brütender Vögel sind gesetzlich geschützt.
-   - Frage: Darfst du im Mai in den Nistkasten schauen, wenn Meisen darin brüten?
-   - ✔ Nein, brütende Vögel nicht stören. · ✘ Ja, jeden Tag. · ✘ Ja, und die Eier zählen.
-3. Futterstellen und Nistkästen hängt man so auf, dass sich **Katzen nicht anschleichen** können: frei stehend, mit guter Sicht, nicht direkt neben dichten Büschen oder Mauern.
-   - Frage: Wo hängt man eine Futterstelle am besten auf?
-   - ✔ frei stehend, wo sich keine Katze anschleichen kann · ✘ direkt hinter einem dichten Busch · ✘ auf dem Boden
+1. Meisen **lernen voneinander**. In den 1920er Jahren öffneten einige in England die Deckel von **Milchflaschen**, um an den Rahm zu kommen. In etwa 20 Jahren konnten es Meisen im **ganzen Land**.
+   - Frage: Wie verbreitete sich der Milchflaschen-Trick?
+   - ✔ Die Meisen lernten ihn voneinander. · ✘ Jede war damit geboren. · ✘ Menschen brachten ihn ihnen bei.
+2. In harten Wintern wird sie zum **Jäger**: In einer ungarischen Höhle suchten Kohlmeisen **winterschlafende Fledermäuse** und fraßen sie. Lag Futter am Eingang, jagte fast keine mehr.
+   - Frage: Was taten hungrige Kohlmeisen in der ungarischen Höhle?
+   - ✔ Sie fraßen schlafende Fledermäuse. · ✘ Sie hielten selbst Winterschlaf. · ✘ Sie bauten dort Nester.
+3. **Brütende Vögel** nicht stören und den Kasten dann **nicht öffnen**, Nester sind gesetzlich geschützt. Hänge Kasten und Futter so auf, dass sich **Katzen nicht anschleichen** können.
+   - Frage: Darfst du im Mai in den besetzten Kasten schauen?
+   - ✔ Nein, die Brut darf man nicht stören. · ✘ Ja, jeden Tag einmal. · ✘ Ja, um die Eier zu zählen.
 
-Quellen: NABU „Vogelfreundlicher Garten“; Bundesnaturschutzgesetz § 44 (Schutz von Fortpflanzungsstätten); NABU „Tipps zur Vogelfütterung“.
+Quellen: NABU „Vogelfreundlicher Garten“; Bundesnaturschutzgesetz § 44 (Schutz von Fortpflanzungsstätten); NABU „Tipps zur Vogelfütterung“; Max-Planck-Gesellschaft „Kultureller Fortschritt bei Kohlmeisen“; Max-Planck-Gesellschaft „Great Tits eat bats in times of need“ (2009).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

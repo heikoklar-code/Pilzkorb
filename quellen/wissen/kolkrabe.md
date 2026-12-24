@@ -41,9 +41,9 @@ Quellen: NABU „Kolkrabe“ (Lebensraum, zunehmend in Stadtnähe, lebenslange T
 Quellen: NABU „Rabenvögel im Vergleich“ (Rabenkrähe ganz schwarz, Saatkrähe nackter heller Schnabel und Kolonien, Dohle kleiner mit hellgrauem Nacken); NABU „Rabenkrähe“ (harter, rauer Ruf „kraah“); heidelberg24 „Krähe oder Rabe?“ (Rabenkrähe 45 bis 52 cm, Schwanz rund oder gerade, Kolkrabe keilförmig); Wikipedia „Kolkrabe“ (keilförmiger Schwanz); quellen/wissen/schwarzspecht.md (dort geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Kolkrabe frisst fast alles, vor allem aber **Aas**: tote Rehe, Wildschweine und Fallwild. Damit ist er eine **Gesundheitspolizei** des Waldes, er räumt Kadaver weg. Daneben frisst er kleine Tiere, Insekten, Eier, Beeren und Getreide.
-   - Frage: Welche wichtige Aufgabe hat der Kolkrabe im Wald?
-   - ✔ Er frisst Aas und räumt tote Tiere weg. · ✘ Er pflanzt Fichten. · ✘ Er bestäubt Blumen.
+1. Er frisst fast alles, vor allem **Aas**: tote Rehe, Wildschweine und Fallwild. Damit ist er eine **Gesundheitspolizei** des Waldes. Rabenvögel **rotten** andere Vögel **nicht aus**, ihr Bestand wächst nur, soweit Futter und Brutplätze reichen.
+   - Frage: Was stimmt über den Kolkraben?
+   - ✔ Er räumt Aas weg und rottet keine Vögel aus. · ✘ Er vermehrt sich ohne jede Grenze. · ✘ Er frisst nur lebende Vögel.
 2. Er ist **sehr klug**: Er versteckt Futter, merkt sich die Verstecke und kann Laute anderer Tiere nachahmen. Kolkraben wissen, wer sie gesehen hat, wenn sie etwas verstecken.
    - Frage: Was macht der Kolkrabe mit Futter, das er gerade nicht braucht?
    - ✔ Er versteckt es und merkt sich das Versteck. · ✘ Er wirft es in einen Bach. · ✘ Er schenkt es den Krähen.
@@ -73,23 +73,23 @@ Quellen: NABU „Rabenvögel: Vorurteile und Fakten“ (Kolkrabe jagdrechtlich m
 2. Alte Jäger und Hirten wussten: **Kreisen und rufen Kolkraben** über einer Stelle, liegt dort oft **ein totes Tier**. Das stimmt: Raben finden Aas schnell. Wer ein vermisstes Weidetier oder ein angefahrenes Reh sucht, achtet auf die Raben.
    - Frage: Viele Kolkraben sammeln sich rufend über einer Stelle im Wald. Was ist dort oft?
    - ✔ ein totes Tier · ✘ ein Gewitter, das bald kommt · ✘ ein Schatz
-3. Früher galt der Rabe als **Unglücksvogel und Schädling** und wurde darum gejagt und vergiftet. Heute weiß man: Rabenvögel **rotten keine anderen Vögel aus**, und ihr Bestand wächst nicht endlos, sondern nur so weit, wie es **Futter und Brutplätze** erlauben. In Sagen war er auch der kluge Bote, so wie bei Odin mit seinen Raben Hugin und Munin.
-   - Frage: Stimmt die alte Meinung, Raben würden sich endlos vermehren?
-   - ✔ Nein, Futter und Brutplätze begrenzen ihren Bestand. · ✘ Ja, darum muss man sie vergiften. · ✘ Ja, sie legen jeden Monat Eier.
+3. Oft heißt es: **„Raben folgen den Wölfen.“** Forscher im US-Park Yellowstone prüften das mit Sendern: Raben folgten Wölfen **kaum**. Sie **merken sich Gegenden**, in denen oft Beute liegt, und fliegen gezielt hin.
+   - Frage: Wie finden Raben die Beute der Wölfe vor allem?
+   - ✔ Sie merken sich gute Jagdgegenden. · ✘ Sie laufen den Wölfen tagelang nach. · ✘ Sie finden sie nur durch Zufall.
 
-Quellen: Planet Wissen „Wissensfrage: Woher kommt der Begriff Rabeneltern?“ (Junge verlassen das Nest vor dem Flüggewerden, werden weiter versorgt); NABU „Jungvogel gefunden, was tun?“; Wikipedia „Kolkrabe“ (Aasfresser, Mythen und Volksglauben); NABU „Rabenvögel: Vorurteile und Fakten“ (Übervermehrung ein Mythos, Bestand durch Nahrung und Brutplätze begrenzt; Rabenvögel rotten andere Arten nicht aus).
+Quellen: Planet Wissen „Wissensfrage: Woher kommt der Begriff Rabeneltern?“ (Junge verlassen das Nest vor dem Flüggewerden, werden weiter versorgt); NABU „Jungvogel gefunden, was tun?“; Wikipedia „Kolkrabe“ (Aasfresser, Mythen und Volksglauben); NABU „Rabenvögel: Vorurteile und Fakten“ (Übervermehrung ein Mythos, Bestand durch Nahrung und Brutplätze begrenzt; Rabenvögel rotten andere Arten nicht aus); Loretto u. a. (2026), Science, berichtet von Spektrum.de „Wie Raben Wolfsrisse finden“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Blei** aus Jagdmunition ist für Aasfresser gefährlich. Fressen Raben oder **Seeadler** die liegen gelassenen Innereien (den **Aufbruch**) erlegter Tiere, nehmen sie Bleisplitter auf und können daran **sterben**. **Bleifreie Munition** tötet ebenso sicher und schützt die Aasfresser.
    - Frage: Wie schützen Jäger Kolkraben und Seeadler vor Bleivergiftung?
    - ✔ mit bleifreier Munition · ✘ indem sie den Aufbruch mit Salz bestreuen · ✘ gar nicht, Blei schadet Vögeln nicht
-2. Der Kolkrabe braucht **große, ruhige Wälder** mit **alten, hohen Bäumen** oder Felsen für seinen Horst. Horstbäume bleiben stehen, und ab **Februar** braucht er am Nest **Ruhe**.
-   - Frage: Was braucht der Kolkrabe für sein Nest?
-   - ✔ alte, hohe Bäume oder Felsen und Ruhe ab Februar · ✘ einen Nistkasten am Balkon · ✘ ein Nest am Boden im Acker
-3. Seine Rückkehr zeigt: **Schutz wirkt**. Eine Art, die fast verschwunden war, kann zurückkommen, wenn man sie nicht mehr verfolgt. Wer Kindern einen Kolkraben zeigt, erzählt am besten genau diese Geschichte.
-   - Frage: Was lehrt die Rückkehr des Kolkraben?
-   - ✔ Schutz wirkt: Verfolgte Arten können zurückkommen. · ✘ Raben kommen immer zurück, egal was man tut. · ✘ Raben sind nie verschwunden gewesen.
+2. Er braucht **große, ruhige Wälder** mit alten Bäumen oder Felsen und **ab Februar Ruhe** am Horst. Dass er zurückkam, zeigt: **Schutz wirkt**.
+   - Frage: Was braucht der Kolkrabe am Horst?
+   - ✔ Ruhe ab Februar · ✘ Lärm und Licht · ✘ einen Nistkasten
+3. Raben haben ein **soziales Gedächtnis**: Junge, noch unverpaarte Raben in Gruppen erkennen frühere Gefährten **nach Jahren** wieder und wissen, wer zu wem hält. Auch mit dem **Schnabel zeigen** sie einander Moos oder Steine.
+   - Frage: Was können Raben in Gruppen?
+   - ✔ sich an alte Gefährten erinnern · ✘ nur den eigenen Partner erkennen · ✘ gar keine Vögel unterscheiden
 
-Quellen: Leibniz-Institut für Zoo- und Wildtierforschung (IZW) und Universität Cambridge (Bleimunition: 55.000 Greifvögel weniger in Europa; bleihaltiger Aufbruch als Quelle; bleifreie Munition tötet ebenso wirksam; auch andere Aasfresser betroffen); BfR „Bleimunition: ein Problem des Arten- und Tierschutzes bei Greifvögeln“; NABU „Kolkrabe“ (Lebensraum große Wälder, Bestandsanstieg); HLNUG „Horste im Wald“ (Schutz von Horstbäumen, Ruhezeit ab Mitte Februar); Wikipedia „Kolkrabe“ (Erholung seit den 1960er Jahren durch Schutz).
+Quellen: Leibniz-Institut für Zoo- und Wildtierforschung (IZW) und Universität Cambridge (Bleimunition: 55.000 Greifvögel weniger in Europa; bleihaltiger Aufbruch als Quelle; bleifreie Munition tötet ebenso wirksam; auch andere Aasfresser betroffen); BfR „Bleimunition: ein Problem des Arten- und Tierschutzes bei Greifvögeln“; NABU „Kolkrabe“ (Lebensraum große Wälder, Bestandsanstieg); HLNUG „Horste im Wald“ (Schutz von Horstbäumen, Ruhezeit ab Mitte Februar); Wikipedia „Kolkrabe“ (Erholung seit den 1960er Jahren durch Schutz); Bugnyar, Übersichtsarbeit zum Sozialleben der Raben (PMC10787684); Pika und Bugnyar (2011), Max-Planck-Gesellschaft „Ravens use gestures“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -67,9 +67,9 @@ Quellen: NABU „Kleiber“ (Name vom mittelhochdeutschen Lehmwand-Handwerker, v
 Quellen: NABU „Nistkästen selber bauen“ und Bauanleitung Höhlenbrüter-Nistkasten (Kohlmeise 32 mm, Kleiber 32 bis 45 mm); BirdLife Schweiz (Kleiber 32 mm); NABU „Nistkästen selber bauen“ und „Die richtige Vogelnisthilfe finden und anbringen“ (2 bis 3 m, Flugloch Osten bis Südosten, reinigen nach der Brutsaison im Spätsommer, gegen Flöhe und Milben); NABU „Vögel füttern“; quellen/wissen/kohlmeise.md und buntspecht.md (Winterfutter, dort geprüft).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Name des Kleibers ist **„Spechtmeise“**. Er ist aber **weder Specht noch Meise**, sondern bildet eine eigene Vogelfamilie. Das hilft beim Bestimmen: Man achtet nicht auf den Namen, sondern auf **Farbe und Kletterweise**.
-   - Frage: Was ist der Kleiber wirklich?
-   - ✔ ein Vogel aus einer eigenen Familie, weder Specht noch Meise · ✘ ein junger Buntspecht · ✘ eine Meise, die sich verfärbt hat
+1. Alte Meinung: Wer Samen wegträgt, **raubt** dem Wald etwas. Geprüft: Aus **vergessenen Verstecken** keimen neue Bäume. So pflanzt der Kleiber **Buchen, Hainbuchen und sogar Eiben** in Felsspalten und Mauerfugen.
+   - Frage: Was geschieht mit vergessenen Vorräten des Kleibers?
+   - ✔ Aus ihnen können neue Bäume keimen. · ✘ Sie verfaulen immer ohne Nutzen. · ✘ Sie vergiften den Waldboden.
 2. Der Name stammt von einem alten Handwerk: Ein **„Kleiber“** war früher ein Mann, der **Lehmwände** baute. Der Vogel macht es genauso: feuchten Lehm andrücken und trocknen lassen. Der Lehm wird hart wie eine kleine Mauer.
    - Frage: Woher hat der Kleiber seinen Namen?
    - ✔ von einem alten Handwerker, der Lehmwände baute · ✘ von einem Bäcker · ✘ von einem Fischer
@@ -77,7 +77,7 @@ Quellen: NABU „Nistkästen selber bauen“ und Bauanleitung Höhlenbrüter-Nis
    - Frage: Eine Nuss steckt in einer Rindenspalte und ist aufgehackt. Wer war es oft?
    - ✔ ein Kleiber · ✘ ein Fuchs · ✘ ein Reh
 
-Quellen: Wikipedia „Kleiber (Art)“ (auch Spechtmeise, eigene Familie Kleiber, Nüsse in Rindenspalten); NABU „Kleiber“ (Name vom mittelhochdeutschen Handwerker, der Lehmwände baut); quellen/wissen/haselnuss.md und eichhoernchen.md (Fraßspuren an Haselnüssen, dort geprüft).
+Quellen: Wikipedia „Kleiber (Art)“ (auch Spechtmeise, eigene Familie Kleiber, Nüsse in Rindenspalten); NABU „Kleiber“ (Name vom mittelhochdeutschen Handwerker, der Lehmwände baut); quellen/wissen/haselnuss.md und eichhoernchen.md (Fraßspuren an Haselnüssen, dort geprüft); waldwissen.net „Der Kleiber, Verbreiter von Eiben und Laubbäumen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Kleiber war **Vogel des Jahres 2006**. Er steht für **alte Laubwälder mit Eichen und Buchen**. Ohne alte Bäume mit Höhlen kann er nicht brüten.
@@ -86,10 +86,10 @@ Quellen: Wikipedia „Kleiber (Art)“ (auch Spechtmeise, eigene Familie Kleiber
 2. Etwa **8 Prozent aller Kleiber der Welt** leben in Deutschland. Darum tragen wir eine **besondere Verantwortung** für ihn und für seine alten Wälder.
    - Frage: Warum hat Deutschland eine besondere Verantwortung für den Kleiber?
    - ✔ weil ein großer Teil aller Kleiber hier lebt · ✘ weil er nur in Gärten lebt · ✘ weil er aus Deutschland stammt und sonst nirgends lebt
-3. Mitzählen hilft: Bei der **„Stunde der Wintervögel“** im Januar zählen alle eine Stunde lang die Vögel am Futterhaus und melden sie dem NABU. So erfahren Fachleute, wie es Kleiber und anderen Vögeln geht. Kinder können gut mitmachen.
-   - Frage: Wie kannst du mithelfen, Vögel wie den Kleiber zu erforschen?
-   - ✔ bei der Stunde der Wintervögel zählen und melden · ✘ Vögel fangen und beringen · ✘ Nester ausräumen und zählen
+3. Ein Kenner-Zusammenhang: Seine Verstecke in der Rinde von **liegendem Totholz** lassen dort oft viele junge **Buchen und Hainbuchen** keimen. Lass totes Holz liegen, wo es sicher ist.
+   - Frage: Warum lässt du totes Holz liegen?
+   - ✔ Dort keimen Bäume aus Kleiber-Vorräten. · ✘ Dort brütet der Kleiber im Wasser. · ✘ Das Holz wird dort zu Lehm.
 
-Quellen: NABU „Vogel des Jahres 2006: Kleiber“; Wikipedia „Kleiber (Art)“ (Vogel des Jahres 2006 wegen Eichen- und Buchenwäldern, etwa 8 % des Weltbestands in Deutschland); NABU „Kleiber“ und „Stunde der Wintervögel“.
+Quellen: NABU „Vogel des Jahres 2006: Kleiber“; Wikipedia „Kleiber (Art)“ (Vogel des Jahres 2006 wegen Eichen- und Buchenwäldern, etwa 8 % des Weltbestands in Deutschland); NABU „Kleiber“ und „Stunde der Wintervögel“; waldwissen.net „Der Kleiber, Verbreiter von Eiben und Laubbäumen“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

@@ -41,17 +41,17 @@ Quellen: NABU „Vogelporträt Grünspecht“ (Lebensraum, Bodennahrung, Standvo
 Quellen: NABU „Vogelporträt Grünspecht“ (Verwechslung Grauspecht, Geschlechter, seltenes Trommeln); vorhandene Datei `buntspecht.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er baut oder **bessert alte Höhlen** aus. Später nutzen auch andere Tiere sie.
-   - Frage: Wem nützen Spechthöhlen?
-   - ✔ auch anderen Tieren · ✘ niemandem · ✘ nur dem Fuchs
-2. Er ist ein **Ameisenspezialist**. Ohne Ameisen kein Grünspecht.
-   - Frage: Was braucht er zum Leben vor allem?
-   - ✔ Ameisen · ✘ Fische · ✘ Gras
-3. **Alte, dicke Bäume** braucht er zum Brüten. Darum sind **Streuobstwiesen** wichtig.
-   - Frage: Was braucht er zum Brüten?
-   - ✔ alte, dicke Bäume · ✘ ein Holzhaus im Rasen · ✘ hohes Schilf
+1. Er ist ein **Ameisenspezialist**: Vor allem holt er Wiesenameisen und **Waldameisen** samt Larven und Puppen. Seine bis **10 cm** lange Zunge hat eine **hornige Spitze mit Widerhaken**.
+   - Frage: Womit holt er Ameisen aus den Gängen?
+   - ✔ mit der Zunge mit Widerhaken · ✘ mit den Flügeln · ✘ mit einem Saugschnabel
+2. Bei Schnee gräbt er **Tunnel** bis in die **Ameisenhaufen**. Liegt der Schnee sehr lange und hoch, sterben viele. Die Bestände brauchen dann oft etwa **zehn Jahre**.
+   - Frage: Was setzt dem Grünspecht besonders zu?
+   - ✔ lange Winter mit hohem Schnee · ✘ warme, sonnige Herbsttage · ✘ ein Sommerregen
+3. Er nutzt oft **alte Spechthöhlen** oder hackt selbst in **weiches, morsches Holz**. Ist das Holz zu hart, gibt er auf. Darum sind **alte Obstbäume** wertvoll.
+   - Frage: Wo legt er selbst eine Höhle an?
+   - ✔ in weichem, morschem Holz · ✘ in hartem, gesundem Holz · ✘ in einer Steinmauer
 
-Quellen: NABU „Vogelporträt Grünspecht“.
+Quellen: NABU „Vogelporträt Grünspecht“; Wikipedia „Grünspecht“ (Zunge, Ameisen, Schnee, Höhlenbau).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Lass im Garten **Ameisennester** in Ruhe und dünge den Rasen wenig. Ein **blütenreicher Rasen** hat mehr Ameisen.
@@ -60,9 +60,9 @@ Quellen: NABU „Vogelporträt Grünspecht“.
 2. **Obstbäume** zu pflanzen oder zu erhalten hilft. Alte Bäume **nicht fällen**, wenn sie sicher stehen.
    - Frage: Welche Bäume helfen ihm besonders?
    - ✔ alte Obstbäume · ✘ junge Plastikbäume · ✘ abgesägte Stümpfe
-3. Löcher im Rasen sind oft seine **Futtersuche**. Sie sind **kein Schaden**.
-   - Frage: Was bedeuten kleine Löcher im Rasen oft?
-   - ✔ Er hat nach Ameisen gesucht. · ✘ Ein Maulwurf frisst Vögel. · ✘ Jemand hat Saatgut gestreut.
+3. Trichter und kleine Löcher im Rasen sind oft seine **Ameisensuche**. Sie sind **kein Schaden**, sondern zeigen, dass dein Rasen lebt.
+   - Frage: Was bedeuten solche Löcher oft?
+   - ✔ Er hat nach Ameisen gesucht. · ✘ Ein Marder frisst das Gras. · ✘ Die Wurzeln sind krank.
 
 Quellen: NABU „Vogelporträt Grünspecht“ (Obstwiesen, naturnahe Gärten).
 
@@ -70,26 +70,26 @@ Quellen: NABU „Vogelporträt Grünspecht“ (Obstwiesen, naturnahe Gärten).
 1. Alte Meinung: **„Spechte machen Bäume krank.“** Falsch: Sie suchen meist **schon kranke** Stellen und nisten dort.
    - Frage: Machen Spechte gesunde Bäume krank?
    - ✔ Nein, sie nutzen meist schon morsche Stellen. · ✘ Ja, jeder Schlag tötet den Baum. · ✘ Ja, mit Gift im Schnabel.
-2. Ein alter Kniff: **Dem Lachen folgen.** Bleib stehen, hör zu und geh langsam dem Ruf nach. So findest du den Vogel oft **auf der Wiese** oder an einem alten Baum.
-   - Frage: Wie spürst du den Grünspecht am besten auf?
-   - ✔ langsam dem lachenden Ruf folgen · ✘ an jeden Baumstamm laut klopfen · ✘ nachts mit der Lampe suchen
+2. Auch **Weibchen rufen lachend**, das Männchen aber eifriger. Die Reviere werden etwa von **Mitte März bis Anfang April** festgelegt: Dann hörst und findest du ihn am leichtesten.
+   - Frage: Wann findest du ihn am leichtesten am Ruf?
+   - ✔ von März bis Anfang April · ✘ nur mitten in der Nacht · ✘ erst im Hochsommer
 3. Alte Regel: **„Wenn der Specht lacht, regnet es.“** Prüfen: Dafür gibt es **keinen Beleg**. Er ruft vor allem, um sein **Revier** zu zeigen.
    - Frage: Warum ruft der Grünspecht vor allem?
    - ✔ um sein Revier zu zeigen · ✘ um Regen zu machen · ✘ um Ameisen zu erschrecken
 
-Quellen: NABU „Vogelporträt Grünspecht“ (Gesang). ⚠ Wetterregeln sind Volksglaube.
+Quellen: NABU „Vogelporträt Grünspecht“ (Gesang). ⚠ Wetterregeln sind Volksglaube; Wikipedia „Grünspecht“ (Ruf, Revier).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Nester und Höhlen** sind geschützt. Bäume mit Höhlen darf man nicht einfach fällen.
    - Frage: Darf man einen Baum mit Spechthöhle einfach fällen?
    - ✔ Nein, die Höhlen sind geschützt. · ✘ Ja, immer im Mai. · ✘ Ja, wenn der Baum alt ist.
-2. **Gib Ameisen und alte Bäume** eine Chance. Damit hilfst du vielen Arten auf einmal.
-   - Frage: Was schützt gleich mehrere Arten?
-   - ✔ alte Bäume und Ameisen erhalten · ✘ Gift im Garten verteilen · ✘ Totholz sofort verbrennen
-3. Zeig anderen den **Ruf**. Wer ihn kennt, findet den Vogel auch im dichten Park.
-   - Frage: Wie lehrst du andere, ihn zu finden?
-   - ✔ auf den lachenden Ruf achten · ✘ nachts mit Lampe suchen · ✘ Nester anfassen
+2. Verwechslung für Kenner: Der seltene **Grauspecht** hat einen **grauen Kopf** und nur einen **schmalen** Kinnstreif. Sein Gesang klingt **reiner** und meist **höher**.
+   - Frage: Wie unterscheidet sich der Grauspecht im Gesang?
+   - ✔ reiner und meist höher · ✘ tiefer und rauer · ✘ er singt nie
+3. Das Flugloch seiner Höhle ist etwa **5 bis 7,5 cm** weit, der Raum dahinter bis **60 cm** tief. Siehst du ein solches Loch im Obstbaum, lass den Baum **stehen**.
+   - Frage: Du siehst ein etwa 6 cm weites Loch im Obstbaum. Was tust du?
+   - ✔ den Baum stehen lassen · ✘ das Loch zumauern · ✘ den Baum gleich fällen
 
-Quellen: Bundesnaturschutzgesetz § 44 (Fortpflanzungs- und Ruhestätten geschützt).
+Quellen: Bundesnaturschutzgesetz § 44 (Fortpflanzungs- und Ruhestätten geschützt); Wikipedia „Grünspecht“ (Grauspecht, Höhlenmaße).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
