@@ -41,55 +41,55 @@ Quellen: LfL Bayern „Die Birke: Symbol des Neubeginns“ (Pionierbaum); LWF Ba
 Quellen: LWF Bayern „Beiträge zur Moorbirke“ (Unterschiede Hänge- und Moorbirke); LWF Bayern „Beiträge zur Sandbirke“; SDW-Steckbrief „Birke“; Deutsche Gesellschaft für Mykologie „Birkenporling“ (wächst an geschwächten und toten Birken).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wo **Fichtenwälder** abgestorben sind, kommen oft zuerst **Birken**. Sie spenden Schatten und bereiten den Boden für Buche, Eiche und andere Bäume vor.
-   - Frage: Was tut die Birke auf kahlen Waldflächen?
-   - ✔ Sie wächst zuerst und bereitet den Boden für andere Bäume. · ✘ Sie verhindert jeden anderen Baum. · ✘ Sie wächst dort nie.
-2. Die Birke ist für **viele Insekten** und Vögel wichtig. Ihre Samen fressen im Winter **Zeisige** und andere Finken.
-   - Frage: Wer frisst im Winter gern Birkensamen?
-   - ✔ Zeisige und andere Finken · ✘ Füchse · ✘ Fische
-3. **Birkenrinde** enthält viele **ölige Stoffe**. Darum brennt sie **sogar leicht feucht** mit öliger Flamme.
-   - Frage: Warum brennt Birkenrinde so gut?
-   - ✔ weil sie ölige Stoffe enthält · ✘ weil sie aus Papier ist · ✘ weil sie innen hohl ist
-   
-Quellen: LfL Bayern „Die Birke: Symbol des Neubeginns“; Thünen-Institut „BWI 2022“; Schweizerisches Nationalmuseum „Birkenpech: der erste Klebstoff der Menschheit“ (Rinde brennt auch leicht feucht mit öliger Flamme); LWF Bayern „Beiträge zur Sandbirke“.
+1. Eine einzige alte Birke kann **Millionen winziger Samen** bilden. Schon mit **5 bis 10 Jahren** trägt sie erstmals. Darum ist sie auf Kahlflächen nach Sturm oder Käfer oft **als Erste da** und schützt den Boden für andere Bäume.
+   - Frage: Warum besiedeln Birken kahle Flächen so schnell?
+   - ✔ Sie bilden früh Millionen leichter Samen. · ✘ Ihre schweren Samen liegen jahrzehntelang bereit. · ✘ Sie wachsen nur aus alten Wurzeln nach.
+2. An Birken leben über **160 Insektenarten**, und über **30 Vogelarten** nutzen sie als Nahrung. Der **Birkenzeisig** hängt im Winter besonders an ihren Samen.
+   - Frage: Was bedeutet eine Birke für die Tierwelt?
+   - ✔ Sie ernährt über 160 Insekten- und über 30 Vogelarten. · ✘ Sie ist so ölig, dass Insekten sie meiden. · ✘ Sie nützt nur Rehen, sonst keinem Tier.
+3. Dichte **Zweigknäuel** in der Krone sehen aus wie Nester. Meist sind es **Hexenbesen**: Ein winziger Pilz lässt viele Knospen austreiben. Dem Baum **schadet das in der Regel nicht**.
+   - Frage: Was sind die nestartigen Zweigknäuel in Birken meistens?
+   - ✔ Hexenbesen, ein meist harmloser Pilzbefall · ✘ Misteln, die den Baum bald austrocknen · ✘ Nester von Wespen, die man entfernen muss
+
+Quellen: LWF Wissen 28 „Birke: Vermehrungskünstler und Überlebensstratege“ (Samenmenge, Mannbarkeit); LWF Wissen 28 „Ökologische Bedeutung der Birke für die Tierwelt“; waldwissen.net „Hexenbesen auf Bäumen“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Zum **Feueranzünden** sammelt man **lose, abgefallene Rindenstücke** am Boden oder von toten Birken. Von lebenden Bäumen schält man **keine Rinde**, das verletzt sie.
-   - Frage: Woher nimmst du Birkenrinde zum Feuermachen?
-   - ✔ lose Stücke vom Boden oder von toten Birken · ✘ vom lebenden Baum abschälen · ✘ gar nicht, sie brennt nicht
-2. **Birkensaft** zapft man im Frühjahr nur von **kräftigen, gesunden** Birken mit mindestens **20 cm Stammdurchmesser**. Danach braucht der Baum **mindestens zwei Jahre** Ruhe.
-   - Frage: Wie lange braucht eine Birke nach dem Anzapfen Ruhe?
-   - ✔ mindestens zwei Jahre · ✘ einen Tag · ✘ gar keine
-3. Birkensaft zapft man **nur an eigenen Bäumen** oder **mit Erlaubnis** des Besitzers. Man wechselt zwischen mehreren Bäumen, damit keiner zu oft verletzt wird.
-   - Frage: Darfst du im Wald einfach eine Birke anbohren?
-   - ✔ Nein, nur mit Erlaubnis des Besitzers · ✘ Ja, jede Birke · ✘ Ja, wenn niemand hinsieht
-   
-Quellen: Schweizerisches Nationalmuseum „Birkenpech“ (Rinde als Zunder); gartenjournal.net „Birkensaft ernten“ (20 cm, zwei Jahre Ruhe, Bäume wechseln, Bohrloch verschließen); gartenjournal.net „Birke und Naturschutz“; Bundeswaldgesetz (Eigentum des Waldbesitzers).
+1. Birkenholz ist gegen Pilze **überhaupt nicht dauerhaft**. Gefällte Birken **verstocken** leicht. Man fällt sie im Winter, sägt und **spaltet sie bald** und lagert sie luftig. Für Zaunpfähle taugt Birke nicht.
+   - Frage: Was tust du mit frisch gefälltem Birkenholz?
+   - ✔ bald spalten und luftig lagern · ✘ ungespalten draußen am Boden liegen lassen · ✘ als Zaunpfahl in die nasse Erde schlagen
+2. Als Brennholz liefert Birke bei **15 % Wassergehalt** gut **4 Kilowattstunden je Kilo**. Brennholz soll **höchstens 20 % Wasser** enthalten, sonst qualmt es und heizt schlecht.
+   - Frage: Wie viel Wasser darf gutes Brennholz höchstens enthalten?
+   - ✔ etwa 20 Prozent · ✘ etwa 40 Prozent · ✘ etwa 60 Prozent
+3. **Birkensaft** zapft man im Frühjahr nur mit **Erlaubnis** an **kräftigen, gesunden** Birken ab etwa **20 cm Stammdicke**. Danach braucht der Baum **mindestens zwei Jahre** Ruhe.
+   - Frage: Welche Birke darf man mit Erlaubnis anzapfen?
+   - ✔ eine gesunde ab etwa 20 cm Dicke, die zwei Jahre Ruhe hatte · ✘ eine junge, daumendicke Birke am Wegrand · ✘ eine kranke Birke mit vielen Pilzen am Stamm
+
+Quellen: LWF Wissen 28 „Das Holz der Birken“ (nicht dauerhaft, Verstockung, Winterfällung, rasche Verarbeitung); LWF Bayern, Merkblatt 20 „Scheitholz“ (2025, Heizwert, Wassergehalt); gartenjournal.net „Birkensaft ernten“; Bundeswaldgesetz (Eigentum).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Birkenpech** ist der **älteste Klebstoff** der Menschheit. Schon **Neandertaler** nutzten ihn. Man gewinnt ihn durch **Verschwelen** von Birkenrinde.
-   - Frage: Wie stellt man Birkenpech her?
-   - ✔ durch Verschwelen von Birkenrinde · ✘ durch Kochen von Birkenblättern · ✘ aus Birkensaft und Zucker
-2. **Ötzi**, der Mann aus dem Eis, befestigte seine **Pfeilspitzen** mit Birkenpech an den Schäften. Damit dichtete man auch Gefäße und Boote ab.
+1. **Birkenpech** ist der **älteste bekannte Klebstoff**. Schon **Neandertaler** nutzten ihn. Man gewinnt ihn, indem man Birkenrinde **ohne viel Luft stark erhitzt** (verschwelt).
+   - Frage: Wie entsteht Birkenpech?
+   - ✔ Rinde wird unter wenig Luft stark erhitzt. · ✘ Blätter werden in Wasser lange gekocht. · ✘ Saft wird mit Asche kalt verrührt.
+2. **Ötzi**, der Mann aus dem Eis, klebte seine **Pfeilspitzen** mit Birkenpech fest. Damit dichtete man auch **Gefäße und Boote** ab.
    - Frage: Wofür nutzte Ötzi Birkenpech?
-   - ✔ um Pfeilspitzen zu befestigen · ✘ als Zahnpasta · ✘ als Haarfarbe
-3. Die Birke gilt seit alter Zeit als **Baum des Neubeginns**: Sie ist einer der ersten Bäume, die nach der Eiszeit und nach Kahlschlägen wieder wachsen.
-   - Frage: Warum gilt die Birke als Baum des Neubeginns?
-   - ✔ weil sie als einer der ersten Bäume auf freien Flächen wächst · ✘ weil sie im Winter blüht · ✘ weil sie nie stirbt
-   
-Quellen: derStandard „Der erstaunlich simple Superkleber der Neandertaler“; Spektrum „Birkenpech: Das Rätsel um den ältesten Kunststoff der Menschheit“; Schweizerisches Nationalmuseum „Birch pitch, humankind’s first glue“ (Ötzi, Gefäße, Boote); LfL Bayern „Die Birke: Symbol des Neubeginns“.
+   - ✔ um Pfeilspitzen zu befestigen · ✘ um seine Zähne zu putzen · ✘ um seine Haare zu färben
+3. **Birkenrinde** ist der alte Feueranzünder: Ihre öligen Stoffe lassen sie **sogar leicht feucht** brennen. Man nimmt **lose Stücke** vom Boden oder von toten Stämmen, **nie** vom lebenden Baum.
+   - Frage: Woher nimmst du Rinde zum Feuermachen bei nassem Wetter?
+   - ✔ lose Stücke vom Boden oder von toten Birken · ✘ ein frisch geschältes Band vom lebenden Baum · ✘ dicke Borke von einer gesunden Eiche
+
+Quellen: Spektrum „Birkenpech: Das Rätsel um den ältesten Kunststoff der Menschheit“; Schweizerisches Nationalmuseum „Birkenpech: der erste Klebstoff der Menschheit“ (Neandertaler, Ötzi, Gefäße, Boote, Rinde als Zunder).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Nie Rinde von lebenden Birken** abschälen. Geschälte Stellen sind offene Wunden, durch die Pilze eindringen.
-   - Frage: Warum schälst du keine Rinde von lebenden Bäumen?
-   - ✔ weil der Baum dadurch verletzt wird · ✘ weil die Rinde nicht brennt · ✘ weil es zu lange dauert
-2. Größere Birken im Garten darf man je nach **Baumschutzsatzung** nicht ohne Genehmigung fällen. Fällen und starkes Zurückschneiden ist außerdem vom **1. März bis 30. September** verboten.
-   - Frage: Wann darf man Bäume im Garten in der Regel nicht fällen?
-   - ✔ vom 1. März bis 30. September · ✘ im Dezember · ✘ nie, immer erlaubt
-3. Das alte Wissen um **Birkenpech und Birkenrinde** gibt man am besten **beim Tun** weiter: Rinde sammeln, Feuer machen, zeigen, wie gut sie brennt.
-   - Frage: Wie gibt man das Wissen über Birkenrinde am besten weiter?
-   - ✔ beim gemeinsamen Ausprobieren · ✘ gar nicht · ✘ nur durch Bücher ohne Rinde
-   
-Quellen: gartenjournal.net „Birke und Naturschutz“ (Baumschutzsatzung, Genehmigung); Senatsverwaltung Berlin „§ 39 BNatSchG: Verbotszeitraum für Gehölzmaßnahmen“; Bundesnaturschutzgesetz § 39 Abs. 5.
+1. Morsche Birkenstämme sind weich genug, dass der seltene **Kleinspecht** darin seine Höhle zimmert. Wer eine abgestorbene Birke **stehen lässt**, wo sie niemanden gefährdet, schafft Wohnraum.
+   - Frage: Warum lässt man eine morsche Birke an sicherer Stelle stehen?
+   - ✔ Der Kleinspecht baut darin seine Bruthöhle. · ✘ Sie treibt im Frühjahr wieder neu aus. · ✘ Ihr Holz wird im Stehen besonders dauerhaft.
+2. Birken im **Moor** muss man meist **nicht abholzen**: Ohne Wasser wachsen sie oft dichter nach. Besser hilft **Wiedervernässen**, etwa durch Schließen von Gräben. **Moorbirkenwald** ist sogar europaweit geschützt.
+   - Frage: Was hilft einem trockengelegten Moor mit vielen Birken meist am besten?
+   - ✔ Gräben schließen und das Wasser zurückholen · ✘ alle Birken jedes Jahr kahl abschneiden · ✘ tote Birken sofort restlos verbrennen
+3. Vor dem **Fällen** im Garten prüft man die örtliche **Baumschutzsatzung** und ob **Vögel brüten** oder Tiere in Höhlen wohnen. Die gesetzliche Sperre vom 1. März bis 30. September gilt für Bäume **außerhalb** von Wald und Gärten. ⚠ Im Zweifel bei der Gemeinde fragen.
+   - Frage: Was prüfst du vor dem Fällen einer Birke im Garten immer?
+   - ✔ Baumschutzsatzung und ob Tiere darin brüten · ✘ nur, ob die Rinde noch weiß ist · ✘ nichts, im eigenen Garten gilt kein Recht
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: LWF Wissen 28 „Ökologische Bedeutung der Birke“ (Kleinspecht); LWF Wissen 87 „Die Moorbirke im Moorschutz“ (stehen lassen, wiedervernässen, FFH-Lebensraum); Bundesnaturschutzgesetz § 39 Abs. 5 und § 44; gartenjournal.net „Birke und Naturschutz“ (Baumschutzsatzung).
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

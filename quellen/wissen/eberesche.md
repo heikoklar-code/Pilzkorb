@@ -41,55 +41,55 @@ Quellen: LWF Wissen 17 „Vogelbeere: Porträt“ (Fruchtreife); gartenjournal.n
 Quellen: gartenjournal.net „Esche und Eberesche: Unterschied“; Wohllebens Waldakademie „Sind Esche und Eberesche verwandt?“ (Aber-Esche); Universität Göttingen „Eberesche: Biologie“ (Knospen); Utopia „Holunderbeeren: Verwechslungsgefahr“ (Roter Holunder in aufrechter Traube); Apotheken Umschau „Holunder“ und Ökotest „Holunderbeeren nicht roh essen“ (roh giftig, Kerne auch gekocht giftig); BUND Schleswig-Holstein „Eberesche“ (var. edulis oder moravica); LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Unter allen untersuchten heimischen Gehölzen hat die Vogelbeere die **meisten Vogelarten**, die ihre Früchte fressen: zum Beispiel **Drosseln, Rotkehlchen** und im Winter **Seidenschwanz** und **Rotdrossel**. Die Vögel scheiden die Samen aus und **pflanzen** so neue Bäume.
-   - Frage: Warum heißt die Eberesche auch Vogelbeere?
-   - ✔ Sehr viele Vogelarten fressen ihre Früchte. · ✘ Vögel bauen nur in ihr ihre Nester. · ✘ Ihre Blüten sehen aus wie Vögel.
-2. Auch **Säugetiere** fressen die Früchte, etwa Siebenschläfer, Haselmaus, Rehe, Füchse und Dachse. An der Eberesche leben außerdem **über 70 Insektenarten**.
-   - Frage: Wer frisst außer Vögeln noch Vogelbeeren?
-   - ✔ Haselmaus, Reh, Fuchs und Dachs · ✘ nur Fische · ✘ niemand, sie sind für alle Tiere giftig
-3. Auf **Kahlflächen** nach Sturm, Dürre und Borkenkäfer wächst die Eberesche oft von selbst. Sie schützt den Boden und bereitet Platz für Buche, Tanne und andere Bäume. Förster schätzen solche **Pionierbäume** im Klimawandel heute **viel mehr** als früher.
-   - Frage: Warum sind Ebereschen auf kahlen Waldflächen wertvoll?
-   - ✔ Sie wachsen schnell von selbst und schützen den Boden. · ✘ Sie verhindern, dass dort je wieder Wald wächst. · ✘ Sie vergiften den Boden für andere Bäume.
-   
-Quellen: LWF Wissen 17 „Vogelbeere und Tierwelt“ (höchste Zahl an Vogelarten unter den untersuchten Gehölzen Mitteleuropas; Vergleich Schwarzer Holunder 62 Arten); SDW „Faltblatt Eberesche“ (Rotdrossel, Seidenschwanz); BUND Schleswig-Holstein „Eberesche“ (Siebenschläfer, Haselmaus, Rehe, Fuchs, Dachs); LWF Aktuell 122 „Pionierbaumarten“ und LWF Aktuell 127 „Pionierbaumarten im Klimawandel“ (Neubewertung nach Kahlflächen und Trockenjahren); waldwissen.net „Unterschätzte Pioniere“.
+1. Keine andere heimische Baum- oder Strauchart hat so viele **fruchtfressende Vögel**: **63 Arten** sind für die Vogelbeere genannt. Die Vögel fressen das Fruchtfleisch und **säen die Kerne** mit ihrem Kot neu aus.
+   - Frage: Was haben Eberesche und Vögel voneinander?
+   - ✔ Die Vögel bekommen Futter und verbreiten die Samen. · ✘ Die Vögel bestäuben die Blüten erst im Winter. · ✘ Die Vögel schützen die Beeren vor jedem Frost.
+2. Rehe und Hirsche fressen Knospen und Triebe der Eberesche **besonders gern**. Förster nennen sie darum **„Blitzableiter“**: Sie lenkt Verbiss von anderen jungen Bäumen ab. Fehlt junger Nachwuchs, ist der Wilddruck oft hoch.
+   - Frage: Warum nennen Förster die Eberesche auch „Blitzableiter“?
+   - ✔ Sie zieht den Wildverbiss auf sich. · ✘ Sie wird häufig vom Blitz getroffen. · ✘ Ihr Holz leitet keinen Strom.
+3. Ihr Laub enthält viel **Phosphor**, einen wichtigen Pflanzennährstoff, und verrottet gut. So **verbessert** sie den Waldboden, gerade zwischen Nadelbäumen.
+   - Frage: Wie hilft das Laub der Eberesche dem Wald?
+   - ✔ Es verrottet gut und verbessert den Boden. · ✘ Es bleibt jahrelang liegen und erstickt alles. · ✘ Es macht den Boden für andere Bäume giftig.
+
+Quellen: LWF, „Beerenstarke Vogelbeere“ (LWF Aktuell 119: 63 Vogelarten, „Blitzableiter“, Phosphor, Streu); LWF Wissen 17 „Beiträge zur Vogelbeere“ (Verbiss).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Vogelbeeren erntet man am besten **nach dem ersten Frost**. Dann schmecken sie **milder**. Wer früher erntet, kann sie **einfrieren**, das mildert die Bitterkeit ebenfalls. Danach werden sie trotzdem **gekocht**.
-   - Frage: Wie werden Vogelbeeren milder?
-   - ✔ durch Frost oder Einfrieren, danach kochen · ✘ durch Waschen mit Seife · ✘ durch langes Liegen in der Sonne
-2. Für **Gelee, Mus oder Marmelade** kocht man die Beeren weich und streicht sie durch ein **feines Sieb**. So bleiben die **Kerne** zurück, in denen am meisten Parasorbinsäure steckt. Mit **Apfel oder Quitte** gemischt schmeckt es milder.
-   - Frage: Warum streicht man gekochte Vogelbeeren durch ein Sieb?
-   - ✔ um die Kerne zu entfernen · ✘ damit sie roter werden · ✘ um sie wieder roh zu machen
-3. Das Holz der Eberesche ist **hart, zäh und elastisch**, aber schwer zu spalten und im Freien **wenig haltbar**. Man nutzt es zum **Drechseln** und als **Brennholz**.
-   - Frage: Wofür nutzt man das Holz der Eberesche?
-   - ✔ zum Drechseln und als Brennholz · ✘ für Zaunpfähle, die hundert Jahre halten · ✘ für Papiertaschentücher
-   
-Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“ (Ernte nach dem ersten Frost); Utopia „Sind Vogelbeeren wirklich giftig?“ (Einfrieren mildert, kochen); familie.de „Wildfrüchte erst nach dem Frost ernten“ (passieren entfernt die Kerne); pharmawiki.ch „Vogelbeeren“ (Samen enthalten besonders viel, durch feines Sieb streichen); gartenjournal.net „Eberesche Frucht“ (mit Quitte, Apfel, Birne); WSL (Schweiz) „Vogelbeere“ (Holz hart, zäh, elastisch, schwer spaltbar, wenig dauerhaft; Drechseln, Brennholz).
+1. Für **Mus oder Gelee** kocht man die Beeren weich und streicht sie durch ein **feines Sieb**, damit die Kerne zurückbleiben. **Frost oder Einfrieren** mildert vorher die Bitterkeit, ersetzt das Kochen aber nicht.
+   - Frage: Wie bereitet man Vogelbeeren zu Mus richtig zu?
+   - ✔ weich kochen und durch ein feines Sieb streichen · ✘ roh zerdrücken und mit Zucker verrühren · ✘ nur einfrieren und gleich roh essen
+2. Die **Mährische Eberesche** ist eine süße Form ohne die starke Bitterkeit. Sie wurde Anfang des **19. Jahrhunderts** in Nordmähren entdeckt. Ihre Früchte enthalten sehr viel **Vitamin C**, etwa doppelt so viel wie die wilde Vogelbeere.
+   - Frage: Was zeichnet die Mährische Eberesche aus?
+   - ✔ mildere Früchte mit besonders viel Vitamin C · ✘ essbare Nüsse mit harter brauner Schale · ✘ Beeren, die erst nach Jahren reifen
+3. Das Holz ist **hart, zäh und elastisch**, aber schwer zu spalten und draußen **wenig haltbar**. Es eignet sich zum **Drechseln** und als Brennholz.
+   - Frage: Wofür taugt Ebereschenholz NICHT?
+   - ✔ für Pfähle im Freien · ✘ für gedrechselte Schalen · ✘ als Brennholz im Ofen
+
+Quellen: pharmawiki.ch „Vogelbeeren“; Utopia „Sind Vogelbeeren wirklich giftig?“; LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“ (Mährische Eberesche, Vitamin C im Saft 0,96 gegenüber 0,48 g je Liter); WSL (Schweiz) „Vogelbeere“ (Holz).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Regel: **„Vogelbeeren erst nach dem Frost.“** Prüfen: Das stimmt **zum Teil**. Frost macht sie milder und weniger bitter. **Sicher bekömmlich** werden sie aber erst durch **Kochen**. Wer zu lange wartet, findet keine mehr: Dann haben die **Vögel** den Baum schon leer gefressen.
+1. Alte Regel: **„Vogelbeeren erst nach dem Frost.“** Prüfen: Das stimmt **zum Teil**. Frost macht sie milder. **Gut bekömmlich** werden sie aber erst durch **Kochen**.
    - Frage: Was macht Vogelbeeren wirklich gut bekömmlich?
-   - ✔ das Kochen · ✘ nur der Frost, danach kann man sie roh essen · ✘ das Abwaschen mit kaltem Wasser
-2. Man kann Vogelbeeren auch **trocknen**. Auch dabei wird die Parasorbinsäure **abgebaut**. Getrocknete Beeren halten lange und eignen sich als **Wintervorrat**.
-   - Frage: Was passiert mit der Parasorbinsäure beim Trocknen?
-   - ✔ Sie wird abgebaut. · ✘ Sie wird doppelt so stark. · ✘ Sie wird zu Zucker und Salz.
-3. Früher fing man mit Vogelbeeren als Köder **Vögel**, daher der Name. **Heute ist das verboten**: Alle wild lebenden europäischen Vogelarten sind **geschützt**. Man darf sie nicht fangen, verletzen oder töten.
-   - Frage: Darf man heute Vögel mit Vogelbeeren als Köder fangen?
-   - ✔ Nein, alle wild lebenden Vogelarten sind geschützt. · ✘ Ja, im Herbst ist es erlaubt. · ✘ Ja, wenn man sie danach füttert.
-   
-Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“ (Frost, Vögel ernten den Baum ab); Utopia „Sind Vogelbeeren wirklich giftig?“; LWF Wissen 17 „Pharmazie und Medizin, Volksmedizin“ (Erhitzen oder Trocknen baut Parasorbinsäure ab); pharmawiki.ch „Vogelbeeren“ (Trocknen und Frost senken den Gehalt); Bundesnaturschutzgesetz § 7 und § 44 (alle europäischen Vogelarten besonders geschützt, Fangverbot); EU-Vogelschutzrichtlinie 2009/147/EG. Beigabe: Der wissenschaftliche Name „aucuparia“ kommt vom lateinischen „avis capere“, Vögel fangen.
+   - ✔ das Kochen · ✘ allein der Frost · ✘ das kalte Abwaschen
+2. In armen Gegenden hat man Ebereschen **geschneitelt**: Man schnitt **Zweige mit Laub** als **Futter** für das Vieh. So nutzte man den Baum, ohne ihn zu fällen.
+   - Frage: Was bedeutet es, einen Baum zu „schneiteln“?
+   - ✔ Zweige mit Laub als Viehfutter abschneiden · ✘ die Rinde rundherum vom Stamm schälen · ✘ den Saft durch ein Bohrloch abzapfen
+3. Der Name **Vogelbeere** kommt auch vom alten **Vogelfang**: Die Beeren dienten als Köder. **Heute ist das verboten**, alle wild lebenden europäischen Vogelarten sind **geschützt**.
+   - Frage: Darf man heute Vögel mit Vogelbeeren ködern und fangen?
+   - ✔ Nein, wild lebende Vögel sind geschützt. · ✘ Ja, im Herbst ist es erlaubt. · ✘ Ja, wenn man sie wieder füttert.
+
+Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“; LWF Wissen 17 „Beiträge zur Vogelbeere“ (Schneiteln, Köder zum Vogelfang); Bundesnaturschutzgesetz § 44; EU-Vogelschutzrichtlinie 2009/147/EG.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Beim Ernten an die **Vögel** denken: nur so viel pflücken, wie man **verarbeiten kann**, und **genug am Baum lassen**. Für viele Vögel sind Vogelbeeren im Herbst und Winter **wichtiges Futter**.
-   - Frage: Wie viele Vogelbeeren pflückst du an einem Baum?
-   - ✔ nur so viele, wie ich verarbeiten kann, den Rest lasse ich den Vögeln · ✘ alle, damit nichts verdirbt · ✘ ganze Äste mit Früchten abbrechen
-2. Eine Eberesche ist ein guter **Gartenbaum**: Sie bleibt eher klein, ist **heimisch** und lockt viele Vögel an. Wer selbst ernten will, pflanzt zusätzlich eine **Mährische Eberesche**.
-   - Frage: Warum ist die Eberesche ein guter Baum für den Garten?
-   - ✔ Sie ist heimisch und ernährt viele Vögel. · ✘ Sie vertreibt alle Vögel aus dem Garten. · ✘ Sie wächst höher als jede Eiche.
-3. Wer im Wald arbeitet oder Waldbesitzer ist, lässt junge Ebereschen bei der Pflege **stehen**. Förster raten, diese Pionierbäume **fast immer zu schonen**, weil ihr Nutzen für den Wald und die Tiere groß ist.
-   - Frage: Was tun Förster mit jungen Ebereschen bei der Waldpflege?
-   - ✔ Sie lassen sie meist stehen. · ✘ Sie entfernen sie immer als Unkraut. · ✘ Sie fällen nur die mit Früchten.
-   
-Quellen: Apotheken Umschau „Eberesche“ (Vögel ernten die Bäume ab); LWF Wissen 17 „Vogelbeere und Tierwelt“; gartenjournal.net „Eberesche im Garten“; BUND Schleswig-Holstein „Eberesche“ (Mährische Eberesche); LWF Wissen 17 „Die Vogelbeere und ihre Bedeutung und Behandlung im Waldbau“ (bei Pflegemaßnahmen fast ausnahmslos zu schonen); LWF Aktuell 122 „Pionierbaumarten“ (ökologische Vorteile überwiegen).
+1. Vogelbeersamen **keimen nicht sofort**. Man löst das Fruchtfleisch ab, weil es die Keimung hemmt, und sät im **Herbst** gleich aus. Oder man lagert die Samen **feucht und kühl** etwa **5 Monate** bis April.
+   - Frage: Wie bringst du Vogelbeersamen zum Keimen?
+   - ✔ Fruchtfleisch entfernen und über den Winter feucht kühl lagern · ✘ ganze Beeren trocknen und im Juli aussäen · ✘ Samen kurz kochen und sofort in Töpfe legen
+2. Die süße Mährische Eberesche wird meist auf **junge wilde Ebereschen** **veredelt**: Ein Trieb der süßen Sorte wird mit dem wilden Stämmchen verbunden. Aus Samen bekommt man die Sorte **nicht zuverlässig**.
+   - Frage: Wie vermehrt man die süße Mährische Eberesche meist?
+   - ✔ durch Veredeln auf eine junge wilde Eberesche · ✘ durch Aussäen beliebiger wilder Vogelbeeren · ✘ durch Einpflanzen eines abgefallenen Blattes
+3. Die Eberesche kann **Feuerbrand** bekommen, eine gefährliche Bakterienkrankheit, die auch **Apfel und Birne** trifft. Blüten und Triebe welken und werden braunschwarz, die Spitzen biegen sich **hakenförmig**. Bei Verdacht den **Pflanzenschutzdienst** fragen und nichts herumtragen.
+   - Frage: Welches Zeichen passt zu Feuerbrand?
+   - ✔ braunschwarze, hakenförmig gebogene Triebspitzen · ✘ leuchtend gelbe Blätter im späten Oktober · ✘ viele rote Beeren auf kahlen Zweigen
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: LWF Wissen 17 „Die Vogelbeere: ihre Beerntung und Nachzucht“ (Keimhemmung, Stratifikation, Herbstsaat); LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“ (Veredelung); Julius Kühn-Institut, Datenblatt Feuerbrand (Sorbus als Wirt, Symptome). ⚠ Dass Samen die süße Sorte nicht sortenecht ergeben, ist Gärtner-Grundwissen.
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

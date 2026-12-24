@@ -41,55 +41,55 @@ Quellen: LWF Wissen 62 „Bergahorn: Mischwald-Baumart“ (kühl-feuchte Berggeb
 Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nach den **Dürrejahren seit 2018** breitet sich die **Rußrindenkrankheit** aus. Ein Pilz lässt die Rinde aufplatzen, darunter liegt ein **schwarzer, rußartiger Belag** aus Sporen. Die Sporen können beim Einatmen **Lunge und Atemwege** schädigen. Darum: **nicht anfassen, nicht aufwirbeln**, Abstand halten.
-   - Frage: Was tust du, wenn du an einem Ahorn schwarzen, rußigen Belag unter abplatzender Rinde siehst?
-   - ✔ Abstand halten und den Staub nicht einatmen · ✘ die Rinde abkratzen und mitnehmen · ✘ das Holz für den Ofen sammeln
-2. In den **Mittelgebirgen** wird der Bergahorn vom wärmeren Klima eher **profitieren**, weil er länger wachsen kann. In **heißen, trockenen Städten** leidet er dagegen unter **Trockenstress**. Im Wald ist er eine wertvolle **Mischbaumart**.
-   - Frage: Wo leidet der Bergahorn im Klimawandel am meisten?
-   - ✔ in heißen, trockenen Städten · ✘ in kühlen Bergwäldern · ✘ in feuchten Schluchten
-3. Zwischen **Nadelbäumen** verbessert der Bergahorn den **Waldboden**. Mischwälder mit Ahorn sind gesünder und stabiler als reine Fichtenwälder.
-   - Frage: Was bewirkt der Bergahorn in einem Nadelwald?
-   - ✔ Er verbessert den Waldboden. · ✘ Er vergiftet den Boden. · ✘ Er nimmt allen anderen Bäumen das Licht.
-   
-Quellen: LWF Bayern, Merkblatt 52 „Rußrindenkrankheit an Ahorn“ (Erstbefund Bayern 2018, Trockenheit, Atemmaske); Bayerisches Landesamt für Gesundheit (LGL) „Rußrindenkrankheit“ (Sporen lösen allergische Reaktionen aus); Pflanzenschutzamt Berlin „Rußrindenkrankheit am Ahorn“ (Atemwegsreizungen, Entzündung der Lungenbläschen); LWF Wissen 62 „Bergahorn: Mischwald-Baumart“ (Mittelgebirge begünstigt, Trockenstress in der Stadt, Bodenverbesserung).
+1. Seit 2018 bricht an Ahornen häufiger die **Rußrindenkrankheit** aus. Der Pilz **Cryptostroma corticale** kann lange unbemerkt im Holz eines gesund wirkenden Baums stecken. Erst **Hitze und Trockenheit** lassen ihn losschlagen.
+   - Frage: Warum kann ein gesund wirkender Ahorn plötzlich an Rußrinde erkranken?
+   - ✔ Der Pilz steckt schon im Holz und bricht bei Hitzestress aus. · ✘ Er fällt nur im Winter mit dem Schnee auf die Rinde. · ✘ Er entsteht, wenn der Baum zu viel Wasser bekommt.
+2. Frühe Zeichen sind **Welke**, viele **tote Äste** in der Krone, neue Triebe direkt am Stamm und **blasig aufgewölbte Rinde**. Später platzt die Rinde ab, darunter liegt **schwarzbrauner Sporenstaub**. Ihn atmet man nicht ein: **Abstand halten**.
+   - Frage: Was ist ein frühes Zeichen, bevor schwarzer Staub zu sehen ist?
+   - ✔ blasig aufgewölbte Rinde und tote Äste in der Krone · ✘ besonders große und glänzende Blätter im Sommer · ✘ weiße Blüten direkt unten am Stamm
+3. **Schwarze, runde Flecken** auf den Blättern, oft mit gelbem Rand, stammen vom **Teerflecken-Pilz**. Er sieht auffällig aus, **schadet dem Baum aber kaum** und hat mit der Rußrinde nichts zu tun.
+   - Frage: Was bedeuten runde, schwarze Flecken auf Ahornblättern?
+   - ✔ ein auffälliger, aber für den Baum harmloser Blattpilz · ✘ das erste sichere Zeichen der Rußrindenkrankheit · ✘ der Baum muss deshalb sofort gefällt werden
+
+Quellen: LWF Bayern, Merkblatt 52 „Rußrindenkrankheit an Ahorn“ (Erreger, symptomlose Besiedlung, Auslöser Hitze und Trockenheit, Kennzeichen); waldwissen.net „Im und am Bergahorn“ (Teerflecken durch Rhytisma-Arten, keine ernsten Schäden).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Bergahornholz ist **fast weiß**, fest und lässt sich **sehr gut reinigen**. Darum macht man daraus **Schneidebretter, Kochlöffel** und Tischplatten für Küchen und Wirtshäuser.
-   - Frage: Warum nimmt man Ahornholz gern für Küchenbretter?
-   - ✔ Es ist hell, fest und gut zu reinigen. · ✘ Es ist weich wie Kork. · ✘ Es riecht stark nach Harz.
-2. Schön gemasertes Bergahornholz ist begehrt für **Geigen** und andere Saiteninstrumente: Boden, Zargen und Hals sind oft aus Ahorn. Solche Stämme bringen dem Waldbesitzer **viel Geld**.
-   - Frage: Welche Instrumente baut man oft mit Bergahornholz?
-   - ✔ Geigen und andere Saiteninstrumente · ✘ Trompeten · ✘ Trommelfelle
-3. Als **Brennholz** ist Ahorn gut, er brennt **ähnlich wie Buche**. Aber: Holz aus Beständen mit **Rußrindenkrankheit** darf man **nie** verfeuern oder zerkleinern, weil dabei sehr viele Sporen frei werden.
-   - Frage: Was gilt für Ahornholz mit Rußrindenkrankheit?
-   - ✔ nicht als Brennholz nutzen · ✘ besonders gut zum Räuchern · ✘ erst recht schnell spalten
-   
-Quellen: LWF Wissen 62 „Das Holz des Bergahorns: Eigenschaften und Verwendung“ (gelblich-weiß bis fast weiß); LWF Wissen 62 „Der Bergahorn im Instrumentenbau“ (Geigenbauschule Mittenwald); Universität Göttingen „Bergahorn: Holz und Nutzung“ (Wirtshaustische und Küchen, gut zu reinigen); topagrar „Brennholz: Muss es immer Buche sein?“ (Ahorn brennt ähnlich wie Buche); LWF Merkblatt 52 und Wald und Holz NRW „Rußrindenerkrankung“ (kein Brennholz); SVLFG Betriebsanweisung B 01.18.
+1. Ahornholz ist hell, mittelschwer und **feinporig**, darum lässt es sich gut reinigen. Unter **Licht vergilbt** es aber deutlich. Wer ein weißes Brett will, stellt es nicht in die pralle Sonne.
+   - Frage: Was passiert mit hellem Ahornholz, das lange im Licht liegt?
+   - ✔ Es wird deutlich gelblicher. · ✘ Es wird mit der Zeit immer weißer. · ✘ Es färbt sich tiefschwarz.
+2. **Riegelahorn** hat im Holz wellige Fasern, die wie **quer laufende Streifen** schimmern. Solches Holz ist selten und für **Geigen und Furniere** sehr gesucht. Man wirft so einen Stamm also nicht ins Brennholz.
+   - Frage: Woran erkennt man Riegelahorn?
+   - ✔ an schimmernden Querstreifen durch wellige Fasern · ✘ an vielen dunklen Astlöchern im ganzen Stamm · ✘ an roten Streifen und starkem Harzgeruch
+3. Holz aus Beständen mit **Rußrinde** wird **nicht** verarbeitet oder verheizt, auch nicht von gesund aussehenden Stämmen. Es gehört abgedeckt in eine **Großfeuerungsanlage**.
+   - Frage: Was gilt für gesund aussehendes Holz aus einem Bestand mit Rußrinde?
+   - ✔ Es wird weder verarbeitet noch im eigenen Ofen verheizt. · ✘ Man darf es nutzen, solange kein Staub zu sehen ist. · ✘ Man lagert es einen Sommer offen im Garten.
+
+Quellen: LWF Wissen 62 „Das Holz des Bergahorns: Eigenschaften und Verwendung“ (Rohdichte 0,63, Vergilben, Riegelahorn); LWF Wissen 62 „Der Bergahorn im Instrumentenbau“; LWF Merkblatt 52 (Holz aus befallenen Beständen nicht nutzen, Großfeuerungsanlage).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In den **Alpen** gibt es uralte **Bergahornweiden**, zum Beispiel den Großen Ahornboden im Karwendel. Über Jahrhunderte weidete das Vieh unter einzelnen großen Ahornen, die Schatten gaben. ⚠ Das Laub nutzte man wohl auch als **Einstreu** im Stall.
-   - Frage: Was ist eine Bergahornweide?
-   - ✔ eine Viehweide mit einzelnen großen Ahornbäumen · ✘ ein Zaun aus Ahornästen · ✘ ein Garten nur für Ahornsamen
-2. Alte Meinung: **„Unter Bäumen ist die Weide sicher.“** Prüfen: Beim **Bergahorn** stimmt das nicht. Pferdehalter halten im Herbst die Tiere von Flächen mit vielen **Ahornsamen** fern. Auch **Heu** von solchen Wiesen kann gefährlich sein.
-   - Frage: Wann ist eine Pferdeweide unter Bergahorn besonders gefährlich?
-   - ✔ im Herbst, wenn viele Samen liegen · ✘ nur im Hochsommer bei Hitze · ✘ nie, Ahorn ist harmlos
-3. Kann man aus heimischem Ahorn **Sirup** machen? ⚠ Auch der Saft des Bergahorns enthält Zucker, aber **weniger** als der des **Zuckerahorns** aus Kanada. Für einen Liter Sirup braucht man schon beim Zuckerahorn **30 bis 50 Liter** Saft. Anzapfen darf man nur eigene Bäume oder mit **Erlaubnis**.
-   - Frage: Warum lohnt Ahornsirup aus heimischem Bergahorn kaum?
-   - ✔ Sein Saft enthält weniger Zucker als der des Zuckerahorns. · ✘ Sein Saft ist giftig. · ✘ Bergahorn hat gar keinen Saft.
-   
-Quellen: Karwendel.org „Großer Ahornboden“; WSL (Schweiz), Bachelorarbeit Gosteli „Bergahornweiden in den Nordalpen“ (Kapitel zur Nutzung des Laubs als Einstreu); Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Herbst, Heu von Wiesen mit Ahorn); LWF Bayern „Ahorne als Zuckerbäume“; UGB „Süßes aus Übersee: Ahornsirup“ (30 bis 50 Liter Saft je Liter Sirup); Bundeswaldgesetz (Eigentum des Waldbesitzers).
+1. In Notzeiten zapfte man im Frühjahr **Ahornsaft** und kochte ihn zu Sirup und Zucker ein. Für **ein Kilo Zucker** brauchte man etwa **100 Liter Saft**. Angezapft werden nur eigene Bäume oder mit Erlaubnis.
+   - Frage: Wie viel Ahornsaft brauchte man ungefähr für ein Kilo Zucker?
+   - ✔ etwa 100 Liter · ✘ etwa 2 Liter · ✘ etwa 10 Liter
+2. In den Alpen **rechte man im Herbst das Ahornlaub** zusammen. Es diente als **Einstreu** im Stall und im Berner Oberland sogar als Füllung für **Bettsäcke**, also als Matratze.
+   - Frage: Wofür nutzte man in den Alpen das zusammengerechte Ahornlaub?
+   - ✔ als Stallstreu und als Füllung für Matratzen · ✘ als Gemüse für den Wintervorrat · ✘ als Dichtung für hölzerne Fässer
+3. Prüfen: **„Alte Bergahornweiden erneuern sich von selbst.“** Das stimmt oft nicht, weil das Vieh, besonders **Ziegen**, die jungen Bäume frisst. Wer solche Weiden erhalten will, muss **Jungbäume schützen** und nachpflanzen.
+   - Frage: Warum fehlt auf alten Ahornweiden oft der Nachwuchs?
+   - ✔ Das Weidevieh frisst die jungen Bäume. · ✘ Alte Bergahorne tragen nie Samen. · ✘ Die Samen keimen nur im Wasser.
+
+Quellen: LWF Wissen 62 „Der Bergahorn in Volksglauben und Geschichte“ (Saft, Sirup, Zucker, etwa 100 Liter je Kilogramm); WSL (Schweiz), Bachelorarbeit Gosteli „Bergahornweiden in den Nordalpen“ (Einstreu, Bettenlaub, Verbiss, Nachpflanzung am Großen Ahornboden).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Einen Verdacht auf **Rußrindenkrankheit** meldest du dem **Forstamt** oder dem **Pflanzenschutzdienst** deines Landes. Kranke Bäume fällen nur **Fachleute mit Atemschutz**.
-   - Frage: Wem meldest du einen Ahorn mit Verdacht auf Rußrindenkrankheit?
-   - ✔ dem Forstamt oder dem Pflanzenschutzdienst · ✘ niemandem, das ist egal · ✘ dem Schornsteinfeger
-2. Wer **Pferde** hält, sammelt im Herbst **Ahornsamen** auf der Weide ab oder **zäunt** die Bereiche unter Bergahornen ab. Bei Muskelzittern, Steifheit oder **dunklem Urin** sofort zum **Tierarzt**.
-   - Frage: Was tust du, wenn ein Pferd nach dem Weidegang steif ist und dunklen Urin hat?
-   - ✔ sofort den Tierarzt rufen · ✘ abwarten bis zum nächsten Frühling · ✘ ihm mehr Ahornlaub geben
-3. Der Bergahorn ist ein wertvoller heimischer Baum für **Bienen**, viele **Raupen** und Vögel. Wer Platz hat, pflanzt ihn gern, aber **nicht neben Pferdeweiden**.
-   - Frage: Wo pflanzt man besser keinen Bergahorn?
-   - ✔ neben einer Pferdeweide · ✘ in einem großen Park · ✘ im Bergmischwald
-   
-Quellen: Stadt Bad Homburg „Rußrindenkrankheit“ (Verdacht durch die Behörde bestätigen lassen); Wald und Holz NRW „Rußrindenerkrankung“ (Proben an den Pflanzenschutzdienst); Pflanzenschutzamt Berlin „Rußrindenkrankheit am Ahorn“ (Fällung nur mit Schutzmaßnahmen); Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Anzeichen, Vorbeugung); NABU „Der Bergahorn im Porträt“ (Nektar für Bienen, Blätter für viele Raupenarten).
+1. Ob ein Bergahorn **viel oder wenig Gift** in den Samen hat, sieht man ihm **nicht** an. Der Gehalt schwankt stark zwischen Bäumen und von Jahr zu Jahr. Auch Teerflecken oder Baumalter verraten nichts. Für Pferdehalter gilt darum **jeder Bergahorn** als Risiko.
+   - Frage: Kann man ungefährliche Bergahorne für Pferdeweiden am Aussehen erkennen?
+   - ✔ Nein, der Giftgehalt lässt sich nur im Labor messen. · ✘ Ja, Bäume mit Teerflecken sind sicher harmlos. · ✘ Ja, alte Bäume bilden gar kein Gift mehr.
+2. Die **Weidekrankheit** der Pferde endet oft tödlich, in schweren Ausbrüchen bei bis zu **80 %**. Besonders aufpassen heißt es bei **nasskaltem Wetter und Frost** im Herbst und Frühjahr. Dann **zufüttern**, die Weidezeit begrenzen und bei Verdacht sofort den Tierarzt holen.
+   - Frage: Wann ist besondere Vorsicht vor der Weidekrankheit nötig?
+   - ✔ bei kaltem Wetter und Frost im Herbst und Frühjahr · ✘ nur an heißen Tagen mitten im Hochsommer · ✘ nur bei trockenem Schnee im tiefen Januar
+3. Bergahorne können rund **500 Jahre** alt werden. Auf ihrer Rinde wachsen viele **Flechten und Moose**, auf alter, rissiger Rinde andere als auf junger. Wer alte Ahorne **stehen lässt**, bewahrt damit auch diese Mitbewohner.
+   - Frage: Warum sind alte Bergahorne für Flechten und Moose wichtig?
+   - ✔ Ihre rissige Rinde bietet anderen Arten Platz als junge Rinde. · ✘ Ihre Rinde ist so glatt, dass nichts darauf wächst. · ✘ Sie geben Flechten nachts eigenes Licht zum Wachsen.
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Studie zu Hypoglycin A in Bergahorn (PMC12508288, Schwankung zwischen Bäumen und Jahren, kein Zusammenhang mit Teerflecken oder Alter); Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Sterblichkeit bis 80 %, Kälte, Zufüttern, Weidezeit); LWF Wissen 62 „Bergahorn“ (Alter rund 500 Jahre, Trägerbaum für Flechten); waldwissen.net „Im und am Bergahorn“ (Rinde und Flechten).
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

@@ -41,55 +41,55 @@ Quellen: Wikipedia „Douglasie“ (Heimat westliches Nordamerika; erste Pflanze
 Quellen: Wikipedia „Douglasie“ (anders als bei Fichten sitzen die Nadeln unmittelbar auf dem Zweig; anders als bei Tannen ist der Nadelgrund nicht verdickt); LWL Westfalen Regional „Douglasie“ (Fichtennadeln stechender auf holzigen Höckern; Weißtanne mit aufrechten, am Baum zerfallenden Zapfen; Geruch allein unsicher); vorhandene Dateien `fichte.md` und `weisstanne.md` (Tannennadeln mit zwei weißen Wachsstreifen); SDW, Faltblatt „Die Douglasie“ (zwei weiße Streifen auch bei der Douglasie).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Douglasie verträgt **Trockenheit** besser als die **Fichte**. Darum pflanzen Förster sie in Zeiten des **Klimawandels** öfter, am besten **gemischt** mit heimischen Bäumen wie der Buche. ⚠ Auch Douglasien haben in den trockenen Jahren seit 2018 gelitten. Sie ist **kein Wunderbaum**.
-   - Frage: Wie pflanzt man Douglasien am besten?
-   - ✔ gemischt mit heimischen Bäumen wie der Buche · ✘ in riesigen Flächen nur mit Douglasien · ✘ mitten in ein Moor
-2. ⚠ Auf **trockenen, sauren** und **nährstoffarmen** Böden kann sich die Douglasie von selbst **ausbreiten** und seltene Pflanzen verdrängen. Das **Bundesamt für Naturschutz** stuft sie darum als **invasiv** ein und rät, sie **nicht näher als 300 m** an seltene Lebensräume wie offene **Felsen** zu pflanzen. Forstleute sehen das zum Teil **anders**.
+1. Die Douglasie kommt mit Trockenheit oft besser zurecht als die Fichte, ist aber **kein Wunderbaum**. Seit 2018 starben auch viele junge Douglasien. Am besten steht sie **gemischt** mit heimischen Bäumen wie der Buche.
+   - Frage: Was stimmt über die Douglasie bei Trockenheit?
+   - ✔ Sie hält oft mehr aus als die Fichte, kann aber auch vertrocknen. · ✘ Sie kann auch in Dürrejahren nie Schaden nehmen. · ✘ Sie vertrocknet immer schneller als die Fichte.
+2. ⚠ Auf **trockenen, sauren** Böden kann sie sich selbst **ausbreiten** und seltene Pflanzen verdrängen. Das **Bundesamt für Naturschutz** stuft sie als **invasiv** ein und rät zu **300 m Abstand** von offenen Felsen und ähnlichen Lebensräumen. Forstleute sehen das zum Teil anders.
    - Frage: Wo soll man nach Rat des Naturschutzes keine Douglasien pflanzen?
-   - ✔ in der Nähe von seltenen Lebensräumen wie offenen Felsen · ✘ in einem Mischwald auf frischem Boden · ✘ in einem Topf auf dem Balkon
-3. Auf der Douglasie leben im **Winter** nur **wenige Insekten**. Das heißt: **Vögel**, die bei uns überwintern, finden dort wenig **Futter**. Darum mischen Förster sie mit **heimischen Laubbäumen**. Ein Vorteil: Ihre Nadeln **versauern** den Boden nicht so wie Fichtennadeln.
-   - Frage: Warum mischt man Douglasien mit heimischen Laubbäumen?
-   - ✔ Auf Douglasien finden Vögel im Winter wenig Insekten als Futter. · ✘ Weil Douglasien allein im Winter erfrieren. · ✘ Weil Laubbäume die Douglasien düngen.
+   - ✔ in der Nähe seltener Lebensräume wie offener Felsen · ✘ in einem Mischwald auf frischem Boden · ✘ auf einer Fläche, wo vorher Fichten standen
+3. Im **Winter** leben auf Douglasien nur **wenige Insekten**. Überwinternde Vögel finden dort wenig Futter. Auch darum mischt man **Laubbäume** dazu.
+   - Frage: Warum finden Vögel in reinen Douglasienwäldern im Winter wenig?
+   - ✔ Auf den Bäumen überwintern nur wenige Insekten. · ✘ Die Nadeln vertreiben Vögel durch Gift. · ✘ Die Zapfen haben niemals Samen.
 
-Quellen: Wikipedia „Douglasie“ (BfN 2013 Schwarze Liste invasiver Arten, Dominanz auf trockenen, sauren Böden, Empfehlung keine Pflanzung im Umkreis von 300 m um gefährdete Lebensräume wie Silikatfelsen; Bewertung von Teilen der Forstwirtschaft bestritten, Bayern sah keine nachgewiesene Gefahr; eingeschleppte Douglasien-Wolllaus und Samenwespe, Contarinia-Gallmücken seit 2015; 24 Borkenkäfer- und 14 Bockkäferarten auf Douglasienholz); SDW, Faltblatt „Die Douglasie“ (Insektenarmut im Winter, Nahrungsmangel für überwinternde Vögel, Mischung mit heimischen Laubbäumen; Nadelstreu bewirkt anders als bei Fichte und Kiefer keine Bodenversauerung; Anpassungsfähigkeit im Klimawandel, nur in wenigen Prozent beimischen). ⚠ Dass Douglasien in den Trockenjahren seit 2018 ebenfalls Schäden zeigten, habe ich nicht eigens nachgeprüft. Ob und wie stark die Douglasie invasiv ist, ist fachlich umstritten.
+Quellen: LWF Aktuell 138 „Douglasie: Wurzelschäden verstärken Trockenstress“; Wikipedia „Douglasie“ (BfN-Einstufung, 300 m, Widerspruch der Forstwirtschaft); SDW, Faltblatt „Die Douglasie“ (Insektenarmut im Winter, Mischung).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Das **Kernholz** ist rötlich-braun und hält im Freien **länger als Fichtenholz**. Man kann es ohne Holzschutzmittel dort nehmen, wo es **ab und zu nass** wird, zum Beispiel für **Hochbeete, Terrassen oder Fassaden**. ⚠ Im **Boden** oder dauernd nass fault es trotzdem nach einigen Jahren.
-   - Frage: Wofür eignet sich Douglasien-Kernholz gut?
-   - ✔ für Hochbeete und Terrassen, die ab und zu nass werden · ✘ für Pfähle, die dauerhaft im nassen Boden stecken · ✘ für gar nichts, es fault sofort
-2. Achte beim Kauf auf **Kernholz**. Das **hellbraune Splintholz** am Rand des Stammes ist **nicht dauerhaft** und fault schnell. Ein Brett mit viel hellem Rand hält im Garten nicht lange. Mit **Erdkontakt** muss auch Douglasienholz **geschützt** werden.
-   - Frage: Welcher Teil des Douglasienholzes ist im Garten NICHT dauerhaft?
-   - ✔ das helle Splintholz am Rand · ✘ das rötliche Kernholz · ✘ beide sind gleich dauerhaft
-3. Wer einen eigenen **Wald** hat und Douglasien pflanzen will, mischt sie mit **heimischen Bäumen** und lässt sich vom **Förster** beraten. Für den Wald darf man nur **zugelassenes Pflanzgut** aus geprüften Beständen verwenden.
-   - Frage: Was brauchst du, wenn du Douglasien im eigenen Wald pflanzt?
-   - ✔ zugelassenes Pflanzgut und Rat vom Förster · ✘ Samen aus dem Urlaub in Amerika · ✘ gar nichts, man pflanzt einfach drauflos
+1. Das rötliche **Kernholz** hält im Freien länger als Fichte. Das helle **Splintholz** am Rand ist **nicht dauerhaft**. Für Hochbeet oder Terrasse wählt man Kernholz, und in dauernd nasser Erde fault auch dieses.
+   - Frage: Welcher Teil eines Douglasienbretts fault draußen zuerst?
+   - ✔ der helle Rand, das Splintholz · ✘ die rötliche Mitte, das Kernholz · ✘ beide genau gleich schnell
+2. Douglasie enthält **Gerbstoffe**. Kommt feuchtes Holz mit **Eisen** in Berührung, entstehen **blauschwarze Flecken**. Darum nimmt man **Edelstahlschrauben** und lässt keine Stahlspäne liegen.
+   - Frage: Woher kommen blauschwarze Flecken auf einer Douglasienterrasse meist?
+   - ✔ Gerbstoffe im Holz reagieren mit Eisen. · ✘ Das Holz blutet grünes Harz aus. · ✘ Die Sonne verbrennt das feuchte Holz.
+3. Im **Wald** darf man Douglasien nur aus **zugelassenem Saatgut** pflanzen. Die **grüne Küstenform** wächst bei uns meist viel besser als die **graue Inlandsform** und leidet seltener unter Nadelkrankheiten.
+   - Frage: Welche Douglasien-Form ist bei uns meist die bessere Wahl?
+   - ✔ die grüne Küstenform · ✘ die graue Inlandsform · ✘ beide sind völlig gleich
 
-Quellen: Wikipedia „Douglasie“ (Kernholz nach DIN 68364 Resistenzklasse 3 „mäßig dauerhaft“, ohne chemischen Holzschutz verwendbar, wo gelegentliche Befeuchtung möglich ist; dauerhafter als Fichte); SDW, Faltblatt „Die Douglasie“ (Dauerhaftigkeit der Fichte deutlich überlegen, bei Erdkontakt zusätzlich behandeln; rotbrauner Kern, hellbrauner Splint; Terrassen-, Balkon- und Schalungsholz; im Handel oft als „Douglasie/Lärche“); DIN EN 350 (Splintholz gilt bei allen Holzarten als nicht dauerhaft); Forstvermehrungsgutgesetz (FoVG) § 2 und Anlage (Douglasie ist eine Baumart nach dem FoVG; Vermehrungsgut nur aus zugelassenem Ausgangsmaterial). ⚠ Die Angaben zur Dauerhaftigkeit schwanken in der Literatur zwischen Klasse 3 und 4.
+Quellen: SDW, Faltblatt „Die Douglasie“ (Kern, Splint, Erdkontakt); Fachblatt „Schwarzfärbung durch Eisen“ (sofortholz.de, Gerbstoff-Eisen-Reaktion); LWF Wissen 59 „Die Douglasie“ und NW-FVA „Douglasie ist nicht gleich Douglasie“ (Küsten- und Inlandsform); Forstvermehrungsgutgesetz.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Namen: **„Douglastanne“** und **„Douglasfichte“**. Prüfen: Beides ist **falsch**. Die Douglasie ist **weder Tanne noch Fichte**, sondern eine eigene Gattung. Wer sie für eine Tanne hält, sucht vergeblich nach **aufrechten** Zapfen.
+1. Alte Namen wie **„Douglastanne“** führen in die Irre. Die Douglasie ist **weder Tanne noch Fichte**. Wer sie für eine Tanne hält, sucht vergeblich nach **aufrechten** Zapfen.
    - Frage: Ist die „Douglastanne“ eine Tanne?
-   - ✔ Nein, sie ist weder Tanne noch Fichte. · ✘ Ja, sie ist die größte Tanne der Welt. · ✘ Ja, sie ist eine Kreuzung aus Tanne und Fichte.
-2. Merkhilfe von alters her: Die **Mäuse im Zapfen**. Ein Märchen aus ihrer Heimat erzählt: Mäuse wollten nachts die **Samen stehlen**, da klappte der Baum die Schuppen zu, und man sieht noch heute ihre **Hinterbeine und Schwänzchen**. Prüfen: Die Geschichte ist erfunden, aber als **Eselsbrücke** zum Bestimmen funktioniert sie **sehr gut**.
-   - Frage: Wofür ist die Geschichte von den Mäusen im Zapfen nützlich?
-   - ✔ als Eselsbrücke, um den Douglasienzapfen zu erkennen · ✘ um Mäuse im Wald zu fangen · ✘ um Brände zu löschen
-3. Alte Meinung: **„Fremde Bäume sind immer schlecht“** oder umgekehrt **„Die Douglasie rettet unseren Wald“**. Prüfen: **Beides** ist zu einfach. Die Douglasie kann im **Mischwald** helfen, kann sich aber auf manchen Böden **ausbreiten** und seltene Pflanzen verdrängen. Es kommt auf den **Ort** an.
-   - Frage: Was stimmt über die Douglasie im Wald?
-   - ✔ Es kommt auf den Ort an: im Mischwald nützlich, an seltenen Lebensräumen schädlich. · ✘ Sie ist überall nur schädlich. · ✘ Sie ist überall die Rettung für jeden Wald.
+   - ✔ Nein, sie ist eine eigene Gattung. · ✘ Ja, sie ist die größte Tanne. · ✘ Ja, sie hat aufrechte Tannenzapfen.
+2. Merkhilfe aus einem **Märchen**: Mäuse wollten die Samen stehlen, da klappte der Zapfen zu. Nun schauen **Hinterbeine und Schwänzchen** heraus. Die Geschichte ist erfunden, als **Eselsbrücke** zum Bestimmen aber sehr gut.
+   - Frage: Was stellen die „Mäuseschwänzchen“ am Zapfen wirklich dar?
+   - ✔ dreizipflige Schuppen zwischen den Samenschuppen · ✘ Keimlinge, die schon am Baum wachsen · ✘ Würmer, die den Zapfen aushöhlen
+3. Prüfen: **„Eine fremde Baumart pflanzt man einfach wie jede andere.“** Beim Pflanzen rächt sich Pfusch: **Umgebogene oder verdrehte Wurzeln** wachsen sich nicht aus. Die Bäume vertrocknen oder kippen später leichter.
+   - Frage: Was passiert mit krumm eingepflanzten Douglasienwurzeln?
+   - ✔ Der Schaden bleibt und schwächt den Baum. · ✘ Sie richten sich nach einem Regen gerade. · ✘ Sie fallen ab und wachsen neu und gerade.
 
-Quellen: Wikipedia „Douglasie“ (eigene Gattung Pseudotsuga; Bewertungen von BfN und Forstwirtschaft); LWL Westfalen Regional „Douglasie“; SDW, Faltblatt „Die Douglasie“ („Das Märchen vom Douglasienzapfen“, den Ureinwohnern der Nordwestküste zugeschrieben; weder Fichte noch Tanne; 1827 von David Douglas nach Europa gebracht). ⚠ Die Herkunft des Märchens ist nicht belegt; es dient hier nur als Merkhilfe. Als kleine Beigabe: Der Name kommt vom schottischen Pflanzensammler **David Douglas**, der die Samen 1827 nach Europa brachte.
+Quellen: SDW, Faltblatt „Die Douglasie“ („Das Märchen vom Douglasienzapfen“, weder Fichte noch Tanne); Wikipedia „Douglasie“ (eigene Gattung); LWF Aktuell 138 (Wurzeldeformationen heilen nicht).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Zeig Kindern den **Douglasienzapfen** mit den „Mäusen“ und lass sie selbst einen am Boden suchen. Wer die Douglasie kennt, unterscheidet auch **Fichte und Tanne** besser und lernt, warum fast alle Zapfen am Boden **keine Tannenzapfen** sind.
-   - Frage: Warum findest du am Boden nie einen ganzen Weißtannenzapfen?
-   - ✔ Tannenzapfen zerfallen schon oben am Baum. · ✘ Weil Eichhörnchen alle Tannenzapfen verstecken. · ✘ Weil Tannen keine Zapfen haben.
-2. **Seltene Lebensräume** wie offene Felsen, Heiden und Trockenrasen schützt man vor jungen Douglasien. Wo dort Douglasien von selbst aufwachsen, kümmert sich der **Naturschutz** oder der **Förster** darum. ⚠ Man reißt sie nicht selbst im fremden Wald aus, sondern **meldet** es.
-   - Frage: Was tust du, wenn junge Douglasien an einem seltenen Felsen im Schutzgebiet aufwachsen?
-   - ✔ es der Naturschutzbehörde oder dem Förster melden · ✘ selbst mit der Säge alles abschneiden · ✘ noch mehr Douglasien dazupflanzen
-3. Gib weiter: Ein **gemischter Wald** mit vielen verschiedenen Bäumen ist **stabiler** als ein Wald aus nur einer Baumart, egal ob Fichte oder Douglasie. Fällt eine Art durch Trockenheit oder Schädlinge aus, bleiben die anderen stehen.
-   - Frage: Warum ist ein Mischwald stabiler als ein Wald aus nur einer Baumart?
-   - ✔ Fällt eine Art aus, bleiben die anderen stehen. · ✘ Weil im Mischwald nie Wind weht. · ✘ Weil Mischwälder keine Wurzeln brauchen.
+1. Die beste Pflanzzeit für junge Douglasien ist in Bayern nach Forschern **Mitte September bis Mitte Oktober**: Dann wachsen die Wurzeln noch weiter. Man pflanzt nur in **feuchte, warme Erde** (über 8 Grad) und setzt die Wurzeln gerade hinein.
+   - Frage: Wann pflanzt man junge Douglasien am besten?
+   - ✔ Mitte September bis Mitte Oktober · ✘ mitten im trockenen Juli · ✘ bei Frost Ende Januar
+2. Fachleute prüfen die **Herkunft** des Saatguts, weil man sie dem jungen Baum **nicht sicher ansieht**. Dafür gibt es auch **Gentests**. Ein alter Versuch brachte mit der besten Küstenherkunft mehr als **doppelt so viel Holz** wie mit der besten grauen.
+   - Frage: Warum reicht beim Saatgut der Blick auf das Aussehen nicht?
+   - ✔ Die Herkunft lässt sich äußerlich nicht sicher erkennen. · ✘ Alle Douglasien stammen vom selben Baum ab. · ✘ Samen verändern ihre Herkunft beim Lagern.
+3. **Offene Felsen, Heiden und Trockenrasen** schützt man vor jungen Douglasien. Wachsen dort welche von selbst, **meldest** du das dem Förster oder der Naturschutzbehörde, statt selbst zu sägen.
+   - Frage: Was tust du, wenn junge Douglasien in einem Schutzgebiet an Felsen aufwachsen?
+   - ✔ es dem Förster oder der Naturschutzbehörde melden · ✘ selbst mit der Säge alles abschneiden · ✘ sie gießen, damit sie schneller wachsen
 
-Quellen: vorhandene Dateien `weisstanne.md` und `fichte.md` (Tannenzapfen zerfallen am Baum, die meisten Zapfen am Boden sind Fichtenzapfen); Wikipedia „Douglasie“ (BfN-Empfehlung zu gefährdeten Lebensräumen); SDW, Faltblatt „Die Douglasie“ (Mischung mit heimischen Laubbäumen, nur in wenigen Prozent beimischen); waldwissen.net „Waldbau mit Douglasie in Deutschland und Frankreich“. ⚠ Die allgemeine Regel „Mischwald verteilt das Risiko“ ist forstliches Grundwissen; ich habe sie nicht in einer einzelnen Quelle Wort für Wort nachgeprüft.
+Quellen: LWF Aktuell 138 „Douglasie: Wurzelschäden verstärken Trockenstress“ (Pflanzzeit, Bodenwärme, Wurzeln); NW-FVA „Douglasie ist nicht gleich Douglasie“ (Gentests); LWF Wissen 59 „Die Douglasie“ (Ertrag grüne und graue Herkunft); Wikipedia „Douglasie“ (BfN-Empfehlung).
 
-(Alle Stufen geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
