@@ -118,3 +118,4 @@ Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f481
 16 Karten liegen in `handgriffe/` (eine JSON-Datei je Karte). Probierseite: `python3 quellen/werkstatt/kochbuch/handgriffe/bauen.py ZIEL.html`, getestet 760x340 und 844x390. Noch nicht im Spiel.
 7 Bilder (`quellen/prompts/Serie250_Prompt.txt`) am 24.12. freigegeben und bestellt: batch_6b2d547905bc81909f4fa0041a86389d (nicht noch einmal bestellen).
 Die 4 Bucheckern-Bilder aus Serie 206 sind abgeholt und liegen in `motive/`.
+Serie228 abgeholt, angesehen und eingesetzt. Alle 42 Bilder von C7 sind fertig.
