@@ -41,55 +41,55 @@ Quellen: Umweltbundesamt „Nacktschnecken umweltfreundlich abwehren“; Natur i
 Quellen: Umweltbundesamt „Nacktschnecken umweltfreundlich abwehren“; Natur im Garten Burgenland.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Eine Schnecke legt **hunderte Eier**, bis zu etwa 400. Darum werden es schnell sehr viele.
-   - Frage: Wie viele Eier kann eine Wegschnecke legen?
-   - ✔ bis zu einige hundert · ✘ nur eines im Leben · ✘ gar keine
-2. **Feuchte Frühjahre, nasse Sommer und milde Winter** lassen die Zahl steigen.
-   - Frage: Welches Wetter begünstigt Schnecken?
-   - ✔ feucht und mild · ✘ trocken und heiß · ✘ lange und tiefe Fröste
-3. Schnecken gehören zur Nahrung vieler Tiere. **Vögel, Igel, Kröten** und Käfer helfen mit.
-   - Frage: Wer frisst Schnecken?
-   - ✔ Igel, Kröten und Vögel · ✘ Hasen und Rehe · ✘ niemand
+1. Sie ist ein **Zwitter**: Jede Schnecke kann befruchten und Eier legen. Sie lebt meist nur **ein Jahr** und legt dabei bis zu etwa **400 Eier**.
+   - Frage: Was bedeutet es, dass die Schnecke ein Zwitter ist?
+   - ✔ Jede Schnecke kann selbst Eier legen. · ✘ Nur jede zehnte Schnecke legt Eier. · ✘ Sie wechselt jedes Jahr die Farbe.
+2. **Feuchte Frühjahre, nasse Sommer und milde Winter** mit wenig Frost lassen mehr Eier und Jungtiere überleben. Danach muss man mit vielen Schnecken rechnen.
+   - Frage: Welches Wetter lässt die Schnecken stark zunehmen?
+   - ✔ feucht und mild · ✘ trocken und heiß · ✘ lang anhaltender tiefer Frost
+3. In einer Nacht kriecht sie bis zu **25 Meter** weit und riecht Futter aus rund **50 Metern**. Darum kommen auch Schnecken von nebenan ins Beet.
+   - Frage: Wie weit kann eine Spanische Wegschnecke Futter riechen?
+   - ✔ etwa 50 Meter · ✘ etwa 5 Zentimeter · ✘ etwa 5 Kilometer
 
 Quellen: Umweltbundesamt „Nacktschnecken“ und „Nacktschnecken umweltfreundlich abwehren“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Am wirksamsten ist **Absammeln**, am Abend oder frühen Morgen, mit Handschuh oder Zange. Bretter als Verstecke machen das leichter.
+1. Am wirksamsten ist **Absammeln**: früh morgens, spät abends oder bei Regen. **Bretter** oder umgedrehte Töpfe als Verstecke machen es leichter.
    - Frage: Was hilft gegen Schnecken im Beet am besten?
-   - ✔ regelmäßig absammeln · ✘ Brot ausstreuen · ✘ täglich alles nass spritzen
-2. Ein **Schneckenzaun** mit nach außen gebogenem Rand hält Schnecken gut fern. Was schon drin ist, muss man absammeln.
+   - ✔ regelmäßig absammeln · ✘ Brotkrumen ausstreuen · ✘ mittags kräftig gießen
+2. Ein **Schneckenzaun** mit nach außen gebogenem Rand hält Schnecken von außen ab. Was schon **drinnen** ist, muss man absammeln.
    - Frage: Was leistet ein Schneckenzaun?
-   - ✔ Er hält Schnecken von außen ab. · ✘ Er lockt Schnecken ins Beet. · ✘ Er tötet alle Schnecken im Boden.
-3. **Morgens** und nur dort gießen, wo es nötig ist. Dann ist das Beet abends trockener und die Schnecken kommen schwerer voran.
-   - Frage: Wann gießt man gegen Schnecken am besten?
-   - ✔ morgens, gezielt an den Pflanzen · ✘ abends, den ganzen Garten · ✘ mitten in der Nacht
+   - ✔ Er hält Schnecken von außen ab. · ✘ Er tötet alle Schnecken im Boden. · ✘ Er lockt Schnecken aus dem Beet.
+3. Such auch die **weißen Eigelege** unter Kompost, Platten und Töpfen. Nimm sie weg oder **leg sie frei**, dann holen sie sich Feinde oder der Frost.
+   - Frage: Was tust du mit gefundenen Eigelegen?
+   - ✔ entfernen oder offen an die Luft legen · ✘ vorsichtig wieder gut zudecken · ✘ im Gemüsebeet tiefer eingraben
 
-Quellen: Umweltbundesamt „Nacktschnecken“; Natur im Garten Burgenland.
+Quellen: Umweltbundesamt „Nacktschnecken umweltfreundlich abwehren“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **„Bierfallen helfen“** ist ein Irrtum. Der Geruch lockt Schnecken eher an, kaum eine ertrinkt, und viele Nützlinge sterben darin.
+1. „**Bierfallen helfen**“ ist ein Irrtum. Der Geruch lockt Schnecken erst an, und auch **Nützlinge** sterben darin. Das Umweltbundesamt rät davon ab.
    - Frage: Warum rät man von Bierfallen ab?
-   - ✔ Sie locken an und treffen Nützlinge. · ✘ Bier macht die Erde sauer. · ✘ Schnecken trinken nur Wasser.
-2. ⚠ Der Name **„Spanische“** führt in die Irre: Untersuchungen am Erbgut deuten darauf hin, dass sie aus **Mitteleuropa** stammt.
-   - Frage: Kommt die Spanische Wegschnecke sicher aus Spanien?
-   - ✔ Nein, wohl eher aus Mitteleuropa. · ✘ Ja, ganz sicher. · ✘ Nein, aus der Arktis.
-3. Schneckenkorn ist nur für den **Notfall**. Mittel mit **Metaldehyd** sind giftig für Vögel, Säugetiere und Hunde.
-   - Frage: Warum ist Vorsicht bei Schneckenkorn nötig?
-   - ✔ Metaldehyd ist für Tiere giftig. · ✘ Es lässt Pflanzen verdorren. · ✘ Es macht Schnecken größer.
+   - ✔ Sie locken an und treffen Nützlinge. · ✘ Bier macht die Gartenerde sauer. · ✘ Schnecken meiden jedes Bier.
+2. Das alte Hausmittel **Salz** ist keine gute Idee, ebenso Essig oder Ertränken: Das **quält** die Tiere. Das Umweltbundesamt nennt kochendes Wasser, schnellen Schnitt oder Einfrieren.
+   - Frage: Was rät das Umweltbundesamt beim Salz?
+   - ✔ nicht verwenden, es quält die Tiere · ✘ reichlich über das ganze Beet streuen · ✘ nur bei Vollmond auf die Schnecken geben
+3. „**Hühner lösen jedes Schneckenproblem**“ stimmt nicht: Sie fressen die **Eier**, aber keine erwachsenen Wegschnecken. **Laufenten** fressen viele Schnecken, aber auch Gemüse und Nützlinge.
+   - Frage: Was fressen Hühner von der Spanischen Wegschnecke?
+   - ✔ die Eier, nicht die großen Tiere · ✘ nur die großen Tiere · ✘ weder Eier noch Tiere
 
-Quellen: Umweltbundesamt „Nacktschnecken“ und „Nacktschnecken umweltfreundlich abwehren“.
+Quellen: Umweltbundesamt „Nacktschnecken umweltfreundlich abwehren“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Schnecken können **Lungenwürmer** auf **Hunde** übertragen. Hunde sollen keine Schnecken fressen. Bei Husten oder Atemnot zum Tierarzt.
+1. Die käuflichen **Fadenwürmer** (Nematoden) gegen Schnecken wirken gut gegen kleine **Ackerschnecken**. Gegen die **Spanische Wegschnecke** helfen sie laut Umweltbundesamt **nicht**.
+   - Frage: Gegen welche Schnecken wirken die Fadenwürmer gut?
+   - ✔ gegen Ackerschnecken · ✘ gegen die Spanische Wegschnecke · ✘ gegen Weinbergschnecken
+2. Sie kann sich mit der heimischen **Roten Wegschnecke kreuzen**, und die Mischlinge sind fruchtbar. Sicher bestimmen lässt sie sich oft nur über das **Erbgut**. ⚠ Woher sie stammt, ist noch umstritten.
+   - Frage: Wie bestimmen Fachleute sie sicher?
+   - ✔ mit einer Untersuchung des Erbguts · ✘ allein an der Farbe des Rückens · ✘ an der Länge der Schleimspur
+3. Schnecken können **Lungenwürmer** auf **Hunde** übertragen. Hunde sollen keine Schnecken fressen. Bei Husten oder Atemnot geht es zum Tierarzt.
    - Frage: Was beachtet man bei Hunden und Schnecken?
-   - ✔ keine Schnecken fressen lassen · ✘ täglich Schnecken füttern · ✘ Schneckenschleim ins Futter geben
-2. **Totholz, Laubhaufen** und ein Garten ohne Gift geben Igeln, Käfern und Kröten ein Zuhause. So helfen Feinde mit.
-   - Frage: Wie fördert man natürliche Schneckenfeinde?
-   - ✔ mit Totholz, Laubhaufen und ohne Gift · ✘ mit Kieswüste · ✘ mit viel Licht in der Nacht
-3. Kippe **Gartenabfall und Erde nicht in die Natur**. Darin reisen Schnecken und Eier mit.
-   - Frage: Was passiert, wenn man Gartenabfall im Wald ablädt?
-   - ✔ Schnecken und Eier werden verschleppt. · ✘ Die Schnecken verschwinden sofort. · ✘ Der Wald wird gesünder.
+   - ✔ keine Schnecken fressen lassen · ✘ regelmäßig Schnecken füttern · ✘ Schneckenschleim ins Futter geben
 
-Quellen: Universität Zürich, Tierspital „Angiostrongylus vasorum“; Umweltbundesamt „Nacktschnecken“.
+Quellen: Umweltbundesamt „Nacktschnecken“; BMC Ecology (2018), Gartenschnecken in Österreich; Universität Zürich, Tierspital „Angiostrongylus vasorum“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

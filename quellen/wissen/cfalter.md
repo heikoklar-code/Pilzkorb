@@ -41,55 +41,55 @@ Quellen: BUND Rheinland-Pfalz „C-Falter“.
 Quellen: BUND Rheinland-Pfalz „C-Falter“; BUND Rheinland-Pfalz „Kleiner Fuchs“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine Raupen fressen vor allem **Brennnessel**, aber auch Ulme, Hasel, Weide, Johannisbeere und Stachelbeere.
-   - Frage: Was frisst die Raupe am liebsten?
-   - ✔ Brennnessel · ✘ Fichtennadeln · ✘ Moos
-2. Im Jahr gibt es **zwei Generationen**: die Sommerfalter und die Falter, die überwintern.
-   - Frage: Wie viele Generationen hat er im Jahr?
-   - ✔ zwei · ✘ zehn · ✘ keine, er lebt nur ein Jahr als Raupe
-3. Weil er als Falter überwintert, braucht er **Verstecke** wie Efeu und dichte Büsche.
-   - Frage: Was hilft ihm durch den Winter?
-   - ✔ Efeu und dichte Büsche stehen lassen · ✘ alle Ranken entfernen · ✘ den Garten im Herbst kahl räumen
+1. Das Weibchen klebt seine Eier meist **einzeln** an **halbschattig** stehende Pflanzen. Nach jedem Ei sucht es oft eine neue Pflanze. Große Eihaufen findet man bei ihm nicht.
+   - Frage: Wie legt der C-Falter seine Eier?
+   - ✔ meist einzeln, auf verschiedene Pflanzen · ✘ in großen Haufen auf ein einziges Blatt · ✘ in Gängen tief unter der Baumrinde
+2. Die **Tageslänge**, die die Raupe erlebt, lenkt ihre Zukunft. Bei langen Tagen wird sie zum **hellen Sommerfalter**, der sich gleich fortpflanzt. Bei kurzen Tagen wird sie zum **dunklen Winterfalter**.
+   - Frage: Was entscheidet mit, ob ein heller oder dunkler C-Falter schlüpft?
+   - ✔ wie lang die Tage für die Raupe sind · ✘ ob die Puppe nach Norden hängt · ✘ wie alt der Baum neben der Raupe ist
+3. Seine Raupen kommen auf mehreren Pflanzen durch. Am **schnellsten** wachsen sie auf der **Brennnessel**. Die Entwicklung der Raupe dauert je nach Wärme etwa zwei bis vier Wochen.
+   - Frage: Auf welcher Pflanze wachsen die Raupen am schnellsten?
+   - ✔ auf der Brennnessel · ✘ auf der Birke · ✘ auf der Fichte
+
+Quellen: BUND Rheinland-Pfalz „C-Falter“; Wikipedia (englisch) „Polygonia c-album“.
+
+## Stufe 5 · Meister · Nutzen und Helfen
+1. Im **Frühjahr** braucht der erwachte Falter Nektar, wenn noch wenig blüht. **Weidenkätzchen** und **Schlehenblüten** helfen ihm. Darum lohnt es, Weide und Schlehe stehen zu lassen.
+   - Frage: Was hilft dem C-Falter im zeitigen Frühjahr?
+   - ✔ Weidenkätzchen und Schlehenblüten · ✘ Rosenblüten und Sonnenblumen · ✘ Fichtenzapfen und Moospolster
+2. Im **Spätsommer** saugt er gern an **Dost** (wildem Oregano) und an **Disteln**. Lässt man ein paar davon blühen, hat er Futter.
+   - Frage: Welche Pflanzen nützen ihm im Spätsommer?
+   - ✔ Dost und Disteln · ✘ Farne und Gräser · ✘ Efeu und Misteln
+3. Im **Herbst** tankt er an **Fallobst** und an **blühendem Efeu**. Ein paar reife Früchte unter dem Baum liegen zu lassen, hilft ihm in den Winter.
+   - Frage: Was kannst du im Herbst für ihn tun?
+   - ✔ etwas Fallobst liegen lassen · ✘ alle Früchte sofort wegräumen · ✘ den Efeu vor der Blüte abschneiden
 
 Quellen: BUND Rheinland-Pfalz „C-Falter“.
 
-## Stufe 5 · Meister · Nutzen und Helfen
-1. Eine **Brennnesselecke** im Garten gibt seinen Raupen Futter.
-   - Frage: Wie hilfst du dem C-Falter im Garten?
-   - ✔ Brennnesseln stehen lassen · ✘ alle Brennnesseln ausreißen · ✘ Gift spritzen
-2. Die Raupe ist auf Blättern schwer zu sehen. Schau **vor dem Mähen oder Schneiden** auf die Blätter, auch die Unterseite.
-   - Frage: Was tust du vor dem Schneiden der Brennnesseln?
-   - ✔ nach Raupen auf den Blättern schauen · ✘ erst alles abbrennen · ✘ nichts, Raupen leben nur in Bäumen
-3. **Beerensträucher** wie Johannisbeere können auch Raupen tragen. Ein paar angefressene Blätter schaden dem Strauch nicht viel, man lässt sie in Ruhe.
-   - Frage: Was tust du bei einer Raupe am Johannisbeerstrauch?
-   - ✔ sie in Ruhe lassen · ✘ sofort spritzen · ✘ den Strauch roden
-
-Quellen: BUND Rheinland-Pfalz „C-Falter“; NABU „Die Brennnessel im Porträt“.
-
 ## Stufe 6 · Altmeister · Überliefertes
-1. Viele denken, **Schmetterlinge sterben alle im Winter**. Das stimmt nicht: Der C-Falter schläft als Falter.
-   - Frage: Sterben alle Falter im Winter?
-   - ✔ Nein, manche überwintern. · ✘ Ja, alle. · ✘ Ja, außer im Haus.
-2. **„Zerrissene Flügel, der ist verletzt“** ist beim C-Falter meist ein Irrtum. Die Zacken gehören zu ihm.
-   - Frage: Ist ein C-Falter mit Zacken verletzt?
-   - ✔ Meist nicht, die Zacken gehören dazu. · ✘ Ja, immer. · ✘ Ja, ein Vogel war das immer.
-3. Brennnesseln sind **kein Unkraut**, das weg muss. Mehr als **30 Schmetterlingsarten** nutzen sie als Raupenfutter.
-   - Frage: Warum lohnt sich eine Brennnesselecke?
-   - ✔ Viele Raupen brauchen sie. · ✘ Sie vertreibt alle Insekten. · ✘ Sie macht den Boden unfruchtbar.
+1. „**Schmetterlinge trinken nur Blütensaft**“ stimmt nicht. Der C-Falter saugt auch an **Kot**, an **Pfützen** und sogar an **Schweiß**. Ein Falter auf dem Arm will nur trinken.
+   - Frage: Warum setzt sich ein C-Falter manchmal auf die Haut?
+   - ✔ Er saugt Schweiß auf. · ✘ Er will dort seine Eier ablegen. · ✘ Er will mit dem Rüssel stechen.
+2. „**Ein Schmetterling lebt nur ein paar Tage**“ ist falsch. Sommerfalter des C-Falters leben etwa **25 bis 60 Tage**, die Winterfalter viele **Monate**.
+   - Frage: Wie lange kann ein überwinternder C-Falter leben?
+   - ✔ viele Monate · ✘ höchstens drei Tage · ✘ mehr als zehn Jahre
+3. „**Zerfetzte Flügel, der ist verletzt**“ ist bei ihm meist ein Irrtum. Die tiefen Zacken gehören zu ihm und machen ihn zum **welken Blatt**, wenn er die Flügel schließt.
+   - Frage: Was bringen dem C-Falter die gezackten Flügel?
+   - ✔ Er sieht aus wie ein welkes Blatt. · ✘ Er kann damit Feinde verletzen. · ✘ Er sammelt damit Regenwasser.
 
-Quellen: BUND Rheinland-Pfalz „C-Falter“; NABU „Die Brennnessel im Porträt“.
+Quellen: BUND Rheinland-Pfalz „C-Falter“; Wikipedia (englisch) „Polygonia c-album“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In Deutschland gilt er **nicht als gefährdet**. Damit das so bleibt, braucht er Brennnesseln, Büsche und Verstecke.
-   - Frage: Was braucht er, damit er häufig bleibt?
-   - ✔ Futterpflanzen und Verstecke · ✘ Fütterung mit Zucker · ✘ Käfighaltung
-2. **Blütenreiche Wiesen und Wegränder** geben den Faltern Nektar.
-   - Frage: Was finden Falter auf blühenden Rändern?
-   - ✔ Nektar · ✘ Nistkästen · ✘ Eier zum Fressen
-3. Erzähl Kindern vom **weißen C**: Wer genau hinschaut, entdeckt die Art. Dafür muss man sie nicht fangen.
-   - Frage: Wie zeigt man Kindern das C am besten?
-   - ✔ ruhig beobachten, ohne zu fangen · ✘ Falter in ein Glas sperren · ✘ Flügel festhalten
+1. Die **Raupe** tarnt sich in zwei Stufen: Jung ist sie **dunkel** und bleibt unter dem Blatt. Später trägt sie einen **weißen Rücken** und sieht gekrümmt aus wie **Vogelkot**.
+   - Frage: Wem gleicht die ältere Raupe des C-Falters?
+   - ✔ einem Klecks Vogelkot · ✘ einer kleinen Wespe · ✘ einer reifen Beere
+2. In **Großbritannien** brach er im 19. Jahrhundert stark ein, wohl weil immer weniger **Hopfen** angebaut wurde, damals eine wichtige Raupenpflanze. Später erholte er sich und nutzt heute vor allem **Brennnessel und Ulme**.
+   - Frage: Was steckte wohl hinter seinem Rückgang in Großbritannien?
+   - ✔ der Rückgang des Hopfenanbaus · ✘ das Verschwinden der Fichten · ✘ das Verbot von Obstgärten
+3. Er gehört zu den Faltern, die sich mit dem wärmeren **Klima** weiter ausbreiten. Dabei hilft ihm, dass seine Raupen **mehrere Pflanzen** nutzen können.
+   - Frage: Warum kann er sich im Klimawandel gut ausbreiten?
+   - ✔ Seine Raupen nutzen mehrere Pflanzen. · ✘ Er zieht jeden Winter nach Afrika. · ✘ Seine Raupen fressen nur eine seltene Art.
 
-Quellen: BUND Rheinland-Pfalz „C-Falter“; NABU „Die Brennnessel im Porträt“.
+Quellen: Wikipedia (englisch) „Polygonia c-album“; Braschler und Hill (2007), Journal of Animal Ecology 76, 415 bis 423.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

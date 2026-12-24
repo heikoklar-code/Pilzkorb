@@ -41,55 +41,55 @@ Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“.
 Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“ und „C-Falter“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Raupen fressen fast nur **Große Brennnessel**. Ohne sie gibt es keinen Kleinen Fuchs.
-   - Frage: Wovon leben seine Raupen?
-   - ✔ von Brennnesseln · ✘ von Rosen · ✘ von Fichten
-2. Es gibt **zwei bis drei Generationen** im Jahr. Darum sieht man ihn lange.
-   - Frage: Wie viele Generationen schafft er im Jahr?
-   - ✔ zwei bis drei · ✘ nur eine in drei Jahren · ✘ über zwanzig
-3. **Vögel, Spinnen und Schlupfwespen** fressen Falter und Raupen. Seine Zahl schwankt deshalb und auch mit dem Wetter, etwa in heißen Sommern.
-   - Frage: Warum gibt es manche Jahre wenig Kleine Füchse?
-   - ✔ Feinde und Wetter spielen mit. · ✘ Sie ziehen ins Meer. · ✘ Man darf sie nicht zählen.
+1. Zur Balz folgt das Männchen einem Weibchen und **trommelt** mit den Fühlern auf dessen Flügel. Danach jagen sich die beiden.
+   - Frage: Was tut das Männchen bei der Balz?
+   - ✔ mit den Fühlern auf die Flügel trommeln · ✘ ein Netz um das Weibchen spinnen · ✘ laut mit den Vorderbeinen zirpen
+2. Das Weibchen sucht **frisch ausgetriebene**, niedrige Brennnesseln, etwa bis **15 Zentimeter** hoch, und legt dort **viele Eier auf einen Haufen**.
+   - Frage: Welche Brennnesseln wählt das Weibchen gern zur Eiablage?
+   - ✔ junge, niedrige Triebe · ✘ alte, verholzte Stängel · ✘ abgestorbene, trockene Blätter
+3. Die ausgewachsene Raupe wandert oft ein paar Meter weg, hängt sich **kopfüber** auf und wird zur **Puppe**. Nach etwa **zehn Tagen** schlüpft der Falter.
+   - Frage: Wie verpuppt sich der Kleine Fuchs?
+   - ✔ er hängt kopfüber an Stängel oder Ast · ✘ er gräbt sich tief in den Waldboden · ✘ er baut eine Hülle unter Wasser
 
-Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Die Brennnessel im Porträt“.
+Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Der Kleine Fuchs“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Findest du im Winter einen Falter in der **warmen Stube**, bring ihn in einen **kühlen, unbeheizten Raum**. In der Wärme verbraucht er seine Kraft und stirbt.
+1. Findest du im Winter einen Falter in der **warmen Stube**, bring ihn in einen **kühlen, unbeheizten Raum**. In der Wärme wacht er auf, verbraucht seine Vorräte und stirbt.
    - Frage: Was tust du mit einem Falter im warmen Zimmer im Winter?
-   - ✔ in einen kühlen Raum bringen · ✘ auf die Heizung setzen · ✘ mit Zuckerwasser übergießen
-2. Im **Frühjahr** öffnest du Keller- und Dachfenster ab und zu einen Spalt, damit er hinaus kann.
-   - Frage: Was braucht der Falter im Keller im Frühjahr?
-   - ✔ ein offenes Fenster nach draußen · ✘ eine Fliegenfalle · ✘ eine Heizlampe
-3. Lass eine **sonnige Brennnesselecke** stehen und pflanze **Blumen mit Nektar** wie Klee oder Flockenblumen.
-   - Frage: Was hilft ihm im Garten?
-   - ✔ Brennnesseln und Nektarblumen · ✘ Steine und Kies · ✘ kurz geschorener Rasen
+   - ✔ in einen kühlen Raum bringen · ✘ auf die Heizung setzen · ✘ in ein Glas mit Zucker sperren
+2. Gute Winterplätze sind **Schuppen, Garage, Dachboden, Keller, Holzstapel** und Mauerfugen. Wer im Winter dort räumt, schaut vorher, ob **Falter** sitzen.
+   - Frage: Wo überwintert der Kleine Fuchs gern?
+   - ✔ in Schuppen, Dachboden und Holzstapel · ✘ frei auf gemähten Wiesen · ✘ im Wasser von Gartenteichen
+3. Er saugt gern an **Wasserdost, Disteln, Klee und Flockenblumen**. Solche Blüten im Garten geben ihm Nektar.
+   - Frage: Welche Blüten nützen dem Kleinen Fuchs?
+   - ✔ Wasserdost, Disteln und Klee · ✘ Gräser, Farne und Moose · ✘ Fichten, Kiefern und Lärchen
 
-Quellen: NABU „Hausgäste auf Zeit“; NABU Insektenporträt „Der Kleine Fuchs“.
+Quellen: NABU „Hausgäste auf Zeit“; BUND Rheinland-Pfalz und NABU „Der Kleine Fuchs“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Gartenregel: **Brennnesseln sind Unkraut und müssen weg.** Das ist zu kurz gedacht, sie sind Kinderstube für viele Falter.
+1. Alte Gartenregel: „**Brennnesseln sind Unkraut und müssen weg.**“ Das ist zu kurz gedacht. Eine sonnige Nesselecke ist die Kinderstube für diesen Falter.
    - Frage: Muss man jede Brennnessel entfernen?
-   - ✔ Nein, eine Ecke darf bleiben. · ✘ Ja, sie schaden allen Tieren. · ✘ Ja, sie sind giftig für Falter.
-2. Ein Falter, der im Winter **reglos im Schuppen** hängt, ist meist **nicht tot**, sondern in Winterruhe. Man lässt ihn.
-   - Frage: Was bedeutet ein reglos hängender Falter im kalten Schuppen?
-   - ✔ Er hält Winterruhe. · ✘ Er ist immer tot. · ✘ Er braucht Wärme.
-3. Ein **Falter mit zugeklappten Flügeln** ist kein Nachtfalter nur, weil er dunkel aussieht. Erst offen sieht man die Farben.
-   - Frage: Warum sieht der Kleine Fuchs manchmal dunkel aus?
-   - ✔ weil die Flügel geschlossen sind · ✘ weil er verbrannt ist · ✘ weil er krank ist
+   - ✔ Nein, eine sonnige Ecke darf bleiben. · ✘ Ja, sie schadet allen Schmetterlingen. · ✘ Ja, ihre Haare töten die Raupen.
+2. Ein Falter, der im Winter **reglos im Schuppen** hängt, ist meist **nicht tot**. Er ruht. Man lässt ihn, wo er ist.
+   - Frage: Was ist mit einem reglosen Falter im kalten Schuppen?
+   - ✔ Er hält Winterruhe. · ✘ Er ist sicher gestorben. · ✘ Er braucht sofort Wärme.
+3. „**Im Winter muss man ihn füttern**“ ist ein Irrtum. Er frisst sich schon im **Herbst** Vorräte an und kommt dann **monatelang ohne Nahrung** aus. Darum zählen späte Blüten.
+   - Frage: Wovon lebt der Kleine Fuchs im Winter?
+   - ✔ von Vorräten aus dem Herbst · ✘ von Honig aus Bienenstöcken · ✘ von Blättern im Keller
 
-Quellen: NABU „Hausgäste auf Zeit“; BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Die Brennnessel im Porträt“.
+Quellen: NABU „Hausgäste auf Zeit“; Naturschutzbund Österreich „Wo Tagfalter den Winter verbringen“; BUND Rheinland-Pfalz „Kleiner Fuchs“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er gilt in Deutschland **nicht als gefährdet**. Aber auch häufige Arten brauchen Futter und Verstecke.
-   - Frage: Braucht ein häufiger Falter Schutz seines Lebensraums?
-   - ✔ Ja, er braucht Futter und Verstecke. · ✘ Nein, niemals. · ✘ Nur, wenn man ihn isst.
-2. **Offene Kellerfenster** und unaufgeräumte Schuppenecken sind kleine Winterhilfe, die nichts kostet.
-   - Frage: Was kostet nichts und hilft Faltern im Winter?
-   - ✔ ruhige, kühle Verstecke lassen · ✘ jeden Winkel ausfegen · ✘ Falter in Gläser sammeln
-3. Erzähl weiter: **Raupen nicht sammeln**, nur anschauen. Sie brauchen genau ihre Pflanze.
-   - Frage: Was tut man mit Raupen an der Brennnessel?
-   - ✔ anschauen und dort lassen · ✘ im Glas mit nach Hause nehmen · ✘ zertreten
+1. In England nahm er von **2003 bis 2008** stark ab. Zur selben Zeit breitete sich eine zugewanderte **Raupenfliege** (Sturmia bella) aus, deren Maden Raupen töten. Sie **könnte** beitragen, andere Ursachen sind nicht ausgeschlossen.
+   - Frage: Welcher Feind steht beim Rückgang in England im Verdacht?
+   - ✔ eine zugewanderte Raupenfliege · ✘ eine neue Art von Fledermaus · ✘ ein Pilz an den Nektarblüten
+2. Seine Zahl **schwankt** stark, von Jahr zu Jahr. Fachleute nennen Parasiten, Kälteeinbrüche und heiße Sommer. **Sicher geklärt** ist das nicht, darum zählt genaues Beobachten über viele Jahre.
+   - Frage: Was weiß man über die Schwankungen beim Kleinen Fuchs?
+   - ✔ Die Ursachen sind nicht sicher geklärt. · ✘ Sie kommen allein vom Vollmond. · ✘ Er ist jedes Jahr gleich häufig.
+3. Eine Studie aus **Schweden** zeigte: Ob er noch im selben Jahr Nachwuchs bekommt, entscheidet **nicht** die Tageslänge der Raupenzeit. Manche Falter machen immer nur **eine** Generation, andere richten sich **als Falter** nach dem Tageslicht.
+   - Frage: Wann richten sich manche Kleine Füchse nach der Tageslänge?
+   - ✔ erst als Falter · ✘ schon als Ei · ✘ gar nie in ihrem Leben
 
-Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Hausgäste auf Zeit“.
+Quellen: Gripenberg u. a. (2011), Ecological Entomology; BUND Rheinland-Pfalz „Kleiner Fuchs“; Studie der Universität Lund „Diapause decision in the small tortoiseshell butterfly“ (2019).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

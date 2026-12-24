@@ -41,55 +41,55 @@ Quellen: Wikipedia (englisch) „Anoplotrupes stercorosus“.
 Quellen: Wikipedia (englisch) „Anoplotrupes stercorosus“; Kanton Zug, Merkblatt „Dungfauna“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Weibchen **gräbt Gänge** in den Boden, oft rund **70 bis 80 Zentimeter** lang, und legt am Ende Eier ab.
-   - Frage: Wo legt der Waldmistkäfer seine Eier ab?
-   - ✔ in Gängen im Boden · ✘ in Vogelnestern · ✘ in Blüten
-2. In den Gängen liegt **Futter** für die Larven: Kot und abgestorbene Pflanzen. Die Larven überwintern dort und verpuppen sich im nächsten Frühjahr.
-   - Frage: Wovon leben die Larven?
-   - ✔ von dem Futter im Gang · ✘ von frischen Blüten · ✘ sie fressen nichts
-3. Mistkäfer **räumen auf**: Sie bringen Nährstoffe in den Boden und lockern ihn.
-   - Frage: Welchen Nutzen haben Mistkäfer für den Wald?
-   - ✔ Sie düngen und lockern den Boden. · ✘ Sie fällen Bäume. · ✘ Sie fressen alle Zapfen.
+1. Im Frühjahr graben Weibchen und Männchen **gemeinsam** einen Brutgang, oft **70 bis 80 Zentimeter** tief. Sie gräbt unten, er schafft die Erde fort.
+   - Frage: Wie baut ein Mistkäferpaar den Brutgang?
+   - ✔ Beide teilen sich die Arbeit. · ✘ Nur das Männchen gräbt. · ✘ Sie nutzen nur fremde Mauselöcher.
+2. Die Larve frisst den Vorrat in ihrer Kammer und braucht rund **ein Jahr**: Sie überwintert, verpuppt sich im Frühjahr und wird im Sommer zum Käfer. Selbst Nachwuchs bekommt er erst **im Frühjahr darauf**.
+   - Frage: Wie lange dauert die Entwicklung der Larve etwa?
+   - ✔ ungefähr ein Jahr · ✘ ungefähr eine Woche · ✘ ungefähr zehn Jahre
+3. Die Gänge **lüften den Boden** und lassen **Wasser** besser einsickern. Der vergrabene Mist düngt genau dort, wo die Wurzeln sind.
+   - Frage: Was bewirken die Gänge im Boden?
+   - ✔ Luft und Wasser gelangen besser hinein. · ✘ Der Boden wird steinhart und dicht. · ✘ Die Wurzeln der Bäume sterben ab.
 
-Quellen: Wikipedia (englisch) „Anoplotrupes stercorosus“; Spektrum „Star Bugs: Stierkäfer“; Kanton Zug „Dungfauna“.
+Quellen: Offene Naturführer „Waldmistkäfer“; NABU Schwieberdingen-Hemmingen „Der Mistkäfer“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Liegt ein Mistkäfer auf dem **Rücken** und strampelt, hilf ihm mit einem Blatt oder Stöckchen wieder auf die Beine.
-   - Frage: Wie hilfst du einem Käfer auf dem Rücken?
-   - ✔ vorsichtig mit einem Stöckchen umdrehen · ✘ in ein Glas sperren · ✘ mit Wasser übergießen
-2. Auf dem Weg **aufpassen**: Fahrräder und Schuhe treffen viele Käfer, die langsam laufen.
-   - Frage: Was schont die Käfer auf Waldwegen?
-   - ✔ hinschauen und ausweichen · ✘ schneller gehen · ✘ die Wege teeren
-3. **Totes Laub und Äste** ruhig liegen lassen. Sie schützen den Boden, in dem die Käfer arbeiten.
-   - Frage: Was braucht der Waldboden?
-   - ✔ Laub und Äste dürfen liegen bleiben. · ✘ Er muss jede Woche gefegt werden. · ✘ Er braucht Folie darüber.
+1. Mistkäfer sind eine **Gesundheitspolizei**: Sie schaffen Kot rasch weg und bremsen so die Verbreitung von **Parasiten**.
+   - Frage: Warum nennt man Mistkäfer eine Gesundheitspolizei?
+   - ✔ Sie bremsen die Verbreitung von Parasiten. · ✘ Sie verjagen kranke Rehe aus dem Wald. · ✘ Sie fressen alle giftigen Pilze weg.
+2. Wer mit dem **Rad** durch den Wald fährt, schaut besonders am **frühen Abend** auf den Weg. In einer Zählung waren dann die meisten Käfer unterwegs, und viele tote waren **überfahren**.
+   - Frage: Wann heißt es auf Waldwegen besonders aufpassen?
+   - ✔ am frühen Abend · ✘ nur um Mitternacht · ✘ nur bei Schneefall
+3. Er frisst auch **Pilze**, gern **Steinpilze**. Wenn er Kot und Pilze verschleppt, nimmt er **Sporen** und Samen mit und verbreitet sie. Also lass ihn im Pilz oder daneben in Ruhe.
+   - Frage: Was verbreiten Mistkäfer beim Fressen nebenbei?
+   - ✔ Sporen und Samen · ✘ Vogeleier und Federn · ✘ Harz und Wachs
 
-Quellen: Spektrum „Star Bugs: Stierkäfer“; Kanton Zug „Dungfauna“. ⚠ Die drei Tipps zur Rücksicht sind eigene Empfehlungen ohne eigene Fachquelle.
+Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmingen; Beiträge zur Naturkunde Niedersachsens 54 (Beobachtung von 1999).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **„Mist ist nur Dreck“** stimmt nicht. Für viele Käfer ist er Kinderstube und Futter, und so kommt er als Dünger in den Boden zurück.
+1. „**Mist ist nur Dreck**“ stimmt nicht. Für Mistkäfer ist er **Futter und Kinderstube**, und durch sie wird er zu Dünger im Boden.
    - Frage: Was passiert mit Kot dank der Mistkäfer?
-   - ✔ Er wird in den Boden eingearbeitet. · ✘ Er bleibt für immer liegen. · ✘ Er verwandelt sich in Steine.
-2. Wer Tiere hält, sollte **Wurmmittel nur gezielt** geben, am besten nach einer Kotprobe. Reste davon im Mist schaden den Käfern.
-   - Frage: Warum gibt man Wurmmittel nur gezielt?
-   - ✔ Reste im Mist schaden Dungkäfern. · ✘ Käfer werden sonst riesig. · ✘ Es macht den Mist giftig für Bäume.
-3. Weniger Mistkäfer heißt: **mehr liegender Kot** und damit mehr Fliegen. Wo Käfer arbeiten, verschwindet Mist schneller.
-   - Frage: Wobei helfen Dungkäfer auf Weiden?
-   - ✔ Kot schneller wegzuschaffen · ✘ Zäune zu reparieren · ✘ Kühe zu melken
+   - ✔ Er wird in den Boden eingearbeitet. · ✘ Er bleibt für immer oben liegen. · ✘ Er verwandelt sich in Steine.
+2. Der Mistkäfer kann **zirpen**. Hält man ihn behutsam in der Hand nahe ans **Ohr**, hört man seinen Protest. Er erzeugt ihn durch **Reiben** von Körperteilen. Danach setzt man ihn zurück.
+   - Frage: Wie macht der Mistkäfer seine Zirptöne?
+   - ✔ durch Reiben von Körperteilen · ✘ durch Pfeifen mit dem Mund · ✘ durch Schlagen auf den Boden
+3. Wer Weidetiere hält, gibt **Wurmmittel** nicht auf Verdacht an alle. Eine **Kotprobe** zeigt, welche Tiere es brauchen. Reste im Mist schaden Dungkäfern.
+   - Frage: Was klärt man vor einer Wurmkur?
+   - ✔ mit einer Kotprobe, welche Tiere sie brauchen · ✘ mit dem Kalender, welcher Mond gerade ist · ✘ mit einer Waage, wie schwer der Mist ist
 
-Quellen: Kanton Zug, Merkblatt „Dungfauna“; Spektrum „Star Bugs: Stierkäfer“.
+Quellen: Offene Naturführer „Waldmistkäfer“; Kanton Zug, Merkblatt „Dungfauna“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Weltweit gehen **viele Dungkäfer zurück**, auch durch Entwurmungsmittel. Darum lohnt es sich, hinzuschauen.
-   - Frage: Was schadet Dungkäfern?
-   - ✔ Gift im Kot, etwa aus Wurmmitteln · ✘ frische Waldluft · ✘ Laub am Boden
-2. Ein **Wald mit Tieren** und Bodenstreu hat Futter und Platz für Mistkäfer.
-   - Frage: Was hilft Mistkäfern dauerhaft?
-   - ✔ lebendiger Waldboden mit Tieren · ✘ kahler Boden ohne Laub · ✘ viele neue Teerstraßen
-3. Erzähl Kindern, dass der glänzende Käfer ein **Aufräumer** ist. Wer das weiß, tritt nicht darauf.
-   - Frage: Wie nennt man seine Rolle im Wald?
-   - ✔ ein Aufräumer des Waldbodens · ✘ ein Baumfäller · ✘ ein Honigsammler
+1. Eine große deutsche Studie zeigt: Der Waldmistkäfer stellt oft **über neun Zehntel** der Mistkäfer-Masse im Wald. Wo man die Käfer vom Kot fernhielt, ging der Abbau in kühleren Gegenden um **77 bis 91 Prozent** zurück.
+   - Frage: Was geschah in der Studie ohne die Käfer?
+   - ✔ Der Kot wurde viel langsamer abgebaut. · ✘ Der Kot verschwand doppelt so schnell. · ✘ Am Abbau änderte sich gar nichts.
+2. Nicht das **Futter** begrenzt ihn, sondern das **Klima**. Kahle Lücken im Wald werden heiß und trocken, das verträgt er schlecht. **Dichte, kühle Waldteile** sind für ihn wichtig.
+   - Frage: Was braucht der Waldmistkäfer laut Studie vor allem?
+   - ✔ kühle, feuchte und geschlossene Waldteile · ✘ möglichst große Kahlflächen in der Sonne · ✘ zusätzliches Futter in Kisten
+3. Manche Wurmmittel bleiben **über ein Jahr** im Boden. Mittel zum **Aufgießen auf den Rücken** (Pour-on) gelten als besonders schädlich, und **Larven** trifft es stärker als erwachsene Käfer.
+   - Frage: Welche Wurmmittel gelten als besonders umweltschädlich?
+   - ✔ Aufgussmittel auf den Rücken (Pour-on) · ✘ alle Mittel, die bitter schmecken · ✘ nur Mittel, die man im Winter gibt
 
-Quellen: Spektrum „Star Bugs: Stierkäfer“; Kanton Zug „Dungfauna“.
+Quellen: Universität Würzburg, idw-Meldung 866056 (Asch u. a. 2026, Journal of Applied Ecology); Kanton Zug, Merkblatt „Dungfauna“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
