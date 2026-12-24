@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k2_griess_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Krug Milch, ein Schälchen Weichweizengrieß, ein Schälchen Zucker, ein kleines Schälchen Salz, eine Schale Heidelbeeren und Brombeeren, ein leerer Kochtopf, ein Schneebesen. Keine Hände
+2. k2_griess_milch.png: Ein gusseiserner Kochtopf mit Milch, die gerade schäumend am Rand hochsteigt. Keine Hände
+3. k2_griess_einrieseln.png: Eine Hand lässt Grieß aus einem Schälchen in einen Topf mit heißer Milch rieseln, die andere rührt mit einem Schneebesen
+4. k2_griess_quellen.png: Ein Kochtopf mit dickem, cremigem Grießbrei und einem Holzlöffel darin. Keine Hände
+5. k2_griess_beeren.png: Ein kleiner Topf mit warmen Heidelbeeren und Brombeeren in wenig dunklem Saft, leichter Dampf. Keine Hände
+6. k2_griess_anrichten.png: Eine Hand löffelt warme Heidelbeeren und Brombeeren über eine Schale mit hellem Grießbrei
+7. k2_griess_angebrannt.png: Ein Kochtopf, von innen am Boden braunschwarz angebrannt, mit Resten von Milchbrei. Keine Hände
+8. k2_maibeeren_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Walderdbeeren, ein sehr kleines Sträußchen Waldmeister ohne Blüten, ein Schälchen Zucker, ein Krug Wasser, eine halbe Zitrone, Küchengarn, ein kleiner leerer Topf. Keine Hände
+9. k2_maibeeren_welken.png: Ein sehr kleines Sträußchen aus vier angewelkten Waldmeisterstängeln ohne Blüten, mit Küchengarn zusammengebunden, auf einem Leinentuch. Keine Hände
+10. k2_maibeeren_sirup.png: Ein kleiner Kochtopf mit klarem Zuckersirup und einem Löffel, auf einem Holzbrett. Keine Hände
+11. k2_maibeeren_haengen.png: Eine Hand hält ein kleines Waldmeistersträußchen am Küchengarn kopfüber in einen Topf mit klarem Sirup, nur die Blätter tauchen ein, die Stielenden bleiben darüber
+12. k2_maibeeren_verlesen.png: Zwei Hände verlesen kleine rote Walderdbeeren in einer Schüssel und zupfen die grünen Kelche ab
+13. k2_maibeeren_giessen.png: Eine Hand gießt klaren Sirup aus einem kleinen Kännchen über Walderdbeeren in einer Keramikschale, daneben eine halbe Zitrone
+14. k2_maibeeren_bund.png: Ein großer dicker Bund blühender Waldmeister mit vielen weißen Blüten neben einem Kochtopf. Keine Hände
+
+Nenne die ZIP-Datei genau: Serie214_Pilzkorb.zip

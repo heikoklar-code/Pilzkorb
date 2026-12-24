@@ -70,3 +70,9 @@ Kochangaben geprüft: Sauerklee nur wenig (Oxalsäure, utopia.de), Waschen senkt
 6 Gerichte liegen in `muster/gerichte/`. 24 Bilder `k1_*` fehlen: `quellen/prompts/Serie205_Prompt.txt` (erst nach Freigabe bestellen, etwa 10 US-Cent).
 Vorhandene Bilder werden mitgenutzt (z. B. `maronen_einritzen`, `pilze_putzen`, `stockbrot`). Beim Stockbrot nutzt das Spiel als fertiges Gericht noch `holzstapel`.
 Gemeldete Handgriffe: Bucheckern schälen · Maronen einritzen und warm schälen · Hagebutten halbieren und auskratzen · Kräuter trocknen · Brennnesseln mit Handschuhen pflücken · Zwiebel würfeln · Kartoffeln schälen und würfeln · Suppe pürieren · Pilze putzen und schneiden · Eier aufschlagen und verquirlen · Teig kneten und gehen lassen · Teig rollen und um den Stock wickeln · Feuer machen bis zur Glut und löschen.
+
+### Stand Gruppe C4 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 42 Bilder `k2_*` fehlen: `quellen/prompts/Serie213` bis `215_Prompt.txt` (erst nach Freigabe bestellen, etwa 17 US-Cent).
+Kochangaben geprüft: Holunder 10 bis 20 Minuten über 80 °C, Kerne aussieben (oekotest.de), Waldmeister wenig, angewelkt, Stielenden nicht eintauchen (nabu.de).
+Beim Einbau beachten: Fertigbilder zeigen Dinge, die nicht im Rezept stehen (Holunderbeerensuppe mit Klößchen, Waldmeister in Blüte, Bratapfel mit Walnüssen, Grütze mit Vanillesoße). Apfelmus und Bratapfel nutzen `apfelmus` und `bratapfel`, das Spiel noch `b_wildapfel`.
+Gemeldete Handgriffe: Beeren verlesen und waschen · Beeren mit der Gabel abstreifen · durch ein Sieb streichen · Stärke anrühren und binden · Grieß einrieseln lassen · Kräuter anwelken · Zuckersirup kochen · Äpfel vierteln und Kerngehäuse entfernen · Apfel ausstechen · Nüsse hacken · dünsten · zerstampfen · im Ofen backen.

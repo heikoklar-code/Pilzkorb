@@ -1,0 +1,154 @@
+{
+ "name": "Bratapfel",
+ "dauer": "Etwa 45 Minuten · für vier Äpfel",
+ "oma": "Wenn das ganze Haus danach riecht, ist Winter.",
+ "lob": "Jetzt ist wirklich Winter in der Stube.",
+ "bereit": {
+  "zutaten": "Äpfel, Haselnüsse, Butter, Honig, Rosinen, Zimt",
+  "geraete": "Ofenform, Ausstecher, Messer, Brett, Schüssel, Löffel, Topflappen"
+ },
+ "bilder": {
+  "fertig": "bratapfel",
+  "bereit": "k2_bratapfel_bereit",
+  "ausstechen": "k2_bratapfel_ausstechen",
+  "hacken": "k2_bratapfel_hacken",
+  "mischen": "k2_bratapfel_mischen",
+  "fuellen": "k2_bratapfel_fuellen",
+  "backen": "k2_bratapfel_backen",
+  "verbrannt": "k2_bratapfel_verbrannt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "ausstechen"
+   ],
+   "was": [
+    "Kerngehäuse wird ausgestochen"
+   ],
+   "t": "Die Äpfel waschen und das Kerngehäuse ausstechen.",
+   "m": "Ein sauberes Loch, der Apfel bleibt ganz.",
+   "w": "Stell den Apfel fest aufs Brett.",
+   "a": "Nie in die Hand stechen, die bleibt neben dem Apfel."
+  },
+  {
+   "b": [
+    "hacken"
+   ],
+   "was": [
+    "Haselnüsse werden gehackt"
+   ],
+   "t": "Die Nüsse hacken.",
+   "m": "Kleine Stückchen, kein Mehl.",
+   "w": "Nicht zu fein, sie sollen knacken.",
+   "a": "Finger weg von der Schneide."
+  },
+  {
+   "b": [
+    "mischen"
+   ],
+   "was": [
+    "Nüsse, Honig, Rosinen und Zimt werden gemischt"
+   ],
+   "t": "Die Nüsse mit Honig, Rosinen und Zimt mischen.",
+   "m": "Alles klebt zu einer Füllung zusammen.",
+   "w": "So fällt beim Füllen nichts daneben."
+  },
+  {
+   "b": [
+    "fuellen"
+   ],
+   "was": [
+    "Äpfel werden gefüllt, Butter kommt obendrauf"
+   ],
+   "t": "Die Äpfel füllen und ein Stückchen Butter obendrauf setzen.",
+   "m": "Die Füllung schaut oben heraus.",
+   "w": "Die Butter läuft beim Backen hinein."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Äpfel werden aus dem Ofen geholt"
+   ],
+   "t": "Im Ofen bei etwa 180 Grad backen, bis die Schale platzt.",
+   "m": "Die Schale ist aufgeplatzt, der Apfel weich.",
+   "w": "Nach etwa einer halben Stunde schaust du nach.",
+   "a": "Die Form ist sehr heiß, nimm Topflappen."
+  }
+ ],
+ "zutaten": [
+  "Äpfel",
+  "Haselnüsse",
+  "Butter",
+  "Honig",
+  "Rosinen",
+  "Zimt"
+ ],
+ "falsch": [
+  "Salzheringe",
+  "Knoblauch",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Was passiert mit dem Kerngehäuse?",
+   "o": [
+    {
+     "t": "ausstechen",
+     "r": 1,
+     "b": "ausstechen"
+    },
+    {
+     "t": "mitbacken",
+     "n": "Dann bleibt kein Platz für die Füllung."
+    }
+   ]
+  },
+  {
+   "f": "Wann sind die Äpfel fertig?",
+   "o": [
+    {
+     "t": "wenn sie schwarz sind",
+     "n": "Viel zu lange im Ofen.",
+     "b": "verbrannt"
+    },
+    {
+     "t": "wenn die Schale platzt",
+     "r": 1,
+     "b": "backen"
+    }
+   ]
+  },
+  {
+   "f": "Die Nüsse sind gehackt. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "mit Honig, Rosinen, Zimt mischen",
+     "r": 1,
+     "b": "mischen"
+    },
+    {
+     "t": "gleich in den Ofen",
+     "n": "Erst kommt die Füllung in die Äpfel."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du den fertigen Bratapfel?",
+  "o": [
+   {
+    "t": "Die Schale platzt und der Apfel ist weich"
+   },
+   {
+    "t": "Er ist ganz schwarz",
+    "n": "Dann ist er verbrannt."
+   },
+   {
+    "t": "Die Butter ist noch kalt",
+    "n": "Dann war er noch gar nicht richtig warm."
+   }
+  ]
+ }
+}

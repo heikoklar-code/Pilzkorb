@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k2_fliedersuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: mehrere Dolden reifer schwarzer Holunderbeeren, zwei Äpfel, ein Schälchen Zucker, ein Schälchen weiße Speisestärke, ein Krug Wasser, ein leerer Kochtopf, ein Metallsieb, eine Gabel. Keine Hände
+2. k2_fliedersuppe_streifen.png: Zwei Hände streifen mit einer Gabel reife schwarze Holunderbeeren von den rötlichen Stielen in eine Schüssel, daneben ein Häufchen leerer Stiele
+3. k2_fliedersuppe_kochen.png: Ein gusseiserner Kochtopf mit kräftig sprudelnden, aufgeplatzten Holunderbeeren in dunkelviolettem Saft, leichter Dampf. Keine Hände
+4. k2_fliedersuppe_sieb.png: Zwei Hände streichen mit einem Holzlöffel gekochte Holunderbeeren durch ein Metallsieb über einem Topf, im Sieb bleiben Kerne und Häute
+5. k2_fliedersuppe_aepfel.png: Eine Hand gibt helle Apfelstücke von einem Holzbrett in einen Topf mit dampfendem dunkelviolettem Holundersaft
+6. k2_fliedersuppe_staerke.png: Eine Hand gießt milchig weiß angerührte Stärke aus einer Tasse in einen Topf mit dunkelvioletter Suppe, die andere rührt mit einem Holzlöffel
+7. k2_fliedersuppe_gruen.png: Eine Dolde mit vielen grünen und rötlichen unreifen Holunderbeeren auf einem Holzbrett. Keine Hände
+8. k2_gruetze_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Himbeeren, ein Schälchen kleine Walderdbeeren, eine Flasche roter Kirschsaft ohne Etikett, ein Schälchen Zucker, ein Schälchen weiße Speisestärke, eine leere Tasse, ein leerer Topf, ein Schneebesen. Keine Hände
+9. k2_gruetze_verlesen.png: Zwei Hände verlesen Himbeeren und kleine Walderdbeeren auf einem Leinentuch, daneben eine Schale mit sauberen Beeren
+10. k2_gruetze_aufkochen.png: Ein gusseiserner Kochtopf mit sprudelnd kochendem rotem Kirschsaft. Keine Hände
+11. k2_gruetze_staerke.png: Zwei Hände rühren in einer Tasse weiße Speisestärke mit etwas kaltem rotem Saft glatt
+12. k2_gruetze_einruehren.png: Eine Hand gießt angerührte Stärke aus einer Tasse in einen Topf mit kochendem rotem Saft, die andere rührt mit einem Schneebesen
+13. k2_gruetze_heben.png: Eine Hand hebt mit einem Holzlöffel Himbeeren und Walderdbeeren unter eine dicke rote Grütze in einem Topf, der auf einem Holzbrett steht
+14. k2_gruetze_klumpen.png: Eine Glasschale mit roter Grütze voller dicker weißlicher Stärkeklumpen. Keine Hände
+
+Nenne die ZIP-Datei genau: Serie213_Pilzkorb.zip

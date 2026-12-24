@@ -1,0 +1,18 @@
+Erstelle 14 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k2_apfelmus_bereit.png: Auf einem Holzbrett und daneben liegen bereit: sechs Äpfel, einige davon Fallobst mit braunen Stellen, ein kleines Küchenmesser, ein Krug Wasser, ein Schälchen Zucker, ein Schälchen Zimt, ein leerer Topf mit Deckel, ein Holzstampfer. Keine Hände
+2. k2_apfelmus_vierteln.png: Zwei Hände schneiden mit einem Küchenmesser einen Apfel auf einem Holzbrett in Viertel, die Finger sicher gekrümmt, daneben weggeschnittene braune Stellen
+3. k2_apfelmus_kerne.png: Zwei Hände schneiden mit einem kleinen Messer keilförmig das Kerngehäuse aus einem Apfelviertel
+4. k2_apfelmus_duensten.png: Eine Hand hebt den Deckel schräg von einem Topf mit weich gedünsteten hellen Apfelstücken, Dampf steigt auf
+5. k2_apfelmus_stampfen.png: Zwei Hände zerstampfen mit einem Holzstampfer weiche Äpfel in einem Topf zu Mus
+6. k2_apfelmus_wuerzen.png: Eine Hand streut Zimt mit einem kleinen Löffel über hellgelbes Apfelmus in einem Topf
+7. k2_apfelmus_braun.png: Matschige, verschimmelte braune Äpfel mit weißgrauen Schimmelflecken auf einem Holzbrett. Keine Hände
+8. k2_bratapfel_bereit.png: Auf einem Holzbrett und daneben liegen bereit: vier rote Äpfel, eine Handvoll Haselnüsse, ein Stück Butter, ein Glas Honig ohne Etikett, ein Schälchen Rosinen, ein Schälchen Zimt, eine leere Ofenform, ein Apfelausstecher. Keine Hände
+9. k2_bratapfel_ausstechen.png: Eine Hand hält einen roten Apfel seitlich auf einem Holzbrett, die andere sticht mit einem Apfelausstecher von oben das Kerngehäuse heraus
+10. k2_bratapfel_hacken.png: Zwei Hände hacken mit einem Küchenmesser geschälte Haselnüsse auf einem Holzbrett
+11. k2_bratapfel_mischen.png: Zwei Hände rühren in einer Schüssel gehackte Haselnüsse, Rosinen, Honig und Zimt zusammen
+12. k2_bratapfel_fuellen.png: Eine Hand füllt mit einem Löffel Nussfüllung in ausgehöhlte rote Äpfel in einer Ofenform, auf einigen liegt ein Butterstückchen
+13. k2_bratapfel_backen.png: Zwei Hände mit Topflappen halten eine Ofenform mit gebackenen, aufgeplatzten gefüllten Äpfeln
+14. k2_bratapfel_verbrannt.png: Schwarz verbrannte, zusammengefallene Bratäpfel in einer Ofenform. Keine Hände
+
+Nenne die ZIP-Datei genau: Serie215_Pilzkorb.zip
