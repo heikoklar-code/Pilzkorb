@@ -41,55 +41,55 @@ Quellen: NABU „Tagpfauenauge“; naturadb.de „Wie überwintern Schmetterling
 Quellen: NABU „Der Kleine Fuchs im Porträt“; naturadb.de „Aglais urticae“; gartenjournal.net „Schwarze Raupen auf Brennnessel“ (gesellig, Gespinst, Verpuppung an Stängeln); Naturschutzzentrum Erzgebirge „Steckbrief Tagpfauenauge“ (Augenflecken als Schutz).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ohne **Brennnessel** gibt es kein Tagpfauenauge. Wer **Brennnesselecken stehen lässt**, hilft gleich mehreren Falterarten.
-   - Frage: Was hilft dem Tagpfauenauge am meisten?
-   - ✔ eine Brennnesselecke im Garten · ✘ ein kurz gemähter Rasen · ✘ Unkrautvernichter
-2. Die Falter sind nicht wählerisch: Sie saugen an **über 200 Pflanzenarten** Nektar, am liebsten an **violetten Blüten** wie **Disteln, Flockenblumen und Rotklee**.
-   - Frage: Welche Blüten mögen Tagpfauenaugen besonders?
-   - ✔ violette Blüten wie Disteln und Rotklee · ✘ nur weiße Rosen · ✘ gar keine, sie fressen Blätter
-3. Ein Falter, der im **warmen Haus** aufwacht, findet keine Blüten und **verhungert** oder vertrocknet. Wärme über etwa **12 °C** weckt ihn zu früh.
-   - Frage: Warum ist die geheizte Wohnung gefährlich für überwinternde Falter?
-   - ✔ Sie wachen zu früh auf und finden kein Futter. · ✘ Sie frieren. · ✘ Gar nicht, sie lieben die Wärme.
-   
-Quellen: NABU „Die Brennnessel im Porträt“ (essenziell für Schmetterlingsraupen); NABU „Tagpfauenauge“ (Brennnessel-Horste stehen lassen); naturadb.de „Inachis io“ (über 200 Nektarpflanzen, violette Blüten); web.de „Schmetterlinge in der Wohnung“ (Aufwachen über 12 °C).
+1. Ein Weibchen legt **50 bis 200 Eier** auf die **Unterseite** von Brennnesselblättern, an sonnigen, windgeschützten, etwas feuchten Stellen. Dort lohnt das Nachsehen.
+   - Frage: Wo liegen die Eier des Tagpfauenauges?
+   - ✔ auf der Unterseite von Brennnesselblättern · ✘ einzeln in der Erde unter Steinen · ✘ oben auf den Blüten von Disteln
+2. Die jungen Raupen spinnen ein **gemeinsames Gespinst** und häuten sich mehrmals. Das Gespinst **schützt** sie vor **Schlupfwespen**, die ihre Eier in Raupen legen wollen.
+   - Frage: Wovor schützt das gemeinsame Gespinst die Raupen?
+   - ✔ vor Schlupfwespen · ✘ vor dem Mähen · ✘ vor Frost im Januar
+3. Gegen Mäuse hilft ein **Geräusch**: Der Falter reißt die Flügel auf und **zischt**. Dazu gibt er **Ultraschall-Klicks** von sich, die wir nicht hören.
+   - Frage: Womit wehrt sich der ruhende Falter gegen Mäuse?
+   - ✔ mit Zischen beim Aufklappen der Flügel · ✘ mit einem giftigen Stachel · ✘ mit klebrigem Saft aus den Fühlern
+
+Quellen: Wikipedia „Tagpfauenauge“ (Eiablage, Raupen, Schlupfwespen, Zischen); Olofsson u. a., Versuch mit Hühnern, PMC3518204 (Zischen und Ultraschall-Klicks).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Findest du im Winter einen Falter in der **Wohnung**, setzt du ihn vorsichtig in einen **kühlen, frostfreien Raum** wie Keller, Schuppen oder Garage, mit einem offenen Spalt nach draußen.
+1. Ein Falter im **warmen Zimmer** wacht auf, verbraucht seine Kraft und stirbt. Mit Glas oder Papier in einen **kühlen, frostfreien Raum** bringen, ohne die Flügel zu greifen.
    - Frage: Ein Tagpfauenauge flattert im Dezember im Wohnzimmer. Was tust du?
-   - ✔ es in einen kühlen, frostfreien Raum bringen · ✘ es nach draußen in den Frost setzen · ✘ es im warmen Zimmer lassen
-2. Falter fasst man **nicht an den Flügeln** an. Am besten lässt man ihn auf ein Blatt Papier krabbeln oder fängt ihn sanft unter einem Glas.
-   - Frage: Wie trägst du einen Schmetterling hinaus?
-   - ✔ unter einem Glas oder auf einem Blatt Papier · ✘ an den Flügeln festhalten · ✘ in der Faust
-3. Im **Frühjahr** brauchen die Falter nach dem Winter rasch Nektar. Frühe Blüten wie **Weidenkätzchen, Huflattich und Schlehe** helfen ihnen.
-   - Frage: Was hilft Tagpfauenaugen im Frühjahr?
-   - ✔ frühe Blüten wie Weidenkätzchen · ✘ ein Steingarten · ✘ eine Plastikblume
-   
-Quellen: NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; web.de „Schmetterlinge in der Wohnung: So rettest du ihr Leben“; Deutsche Wildtier Stiftung „Ratgeber Schmetterlinge“; naturadb.de „Inachis io“ (Weide, Huflattich, Schlehe im Frühjahr).
+   - ✔ in einen kühlen, frostfreien Raum setzen · ✘ nach draußen in den Frost werfen · ✘ mit Zuckerwasser im Warmen behalten
+2. Gute Winterquartiere sind **kühl und leicht feucht**: Keller, Schuppen, Höhlen. Auf **trockenen Dachböden** kann er vertrocknen. Im Frühling braucht er einen **Weg nach draußen**.
+   - Frage: Welcher Ort ist zum Überwintern am besten?
+   - ✔ ein kühler, leicht feuchter Keller · ✘ ein trockener, warmer Dachboden · ✘ ein beheiztes Treppenhaus
+3. Im Frühjahr braucht der Falter rasch Nektar. **Weidenkätzchen, Huflattich und Schlehe** blühen früh genug.
+   - Frage: Was hilft dem Tagpfauenauge im Vorfrühling?
+   - ✔ Weiden und Schlehen stehen lassen · ✘ Herbstastern pflanzen · ✘ den Huflattich ausstechen
+
+Quellen: NABU „Hausgäste auf Zeit“; Wikipedia „Tagpfauenauge“ (feuchte Quartiere, Dachböden); naturadb.de „Inachis io“ (Frühblüher).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der Name kommt von den Flügeln: Ihre Augen erinnern an die **Federn eines Pfaus**.
-   - Frage: Woher hat das Tagpfauenauge seinen Namen?
-   - ✔ von den Augen auf den Flügeln, wie beim Pfau · ✘ weil es wie ein Pfau schreit · ✘ weil es nur am Tag Augen hat
-2. Früher galt Brennnessel als **lästiges Unkraut** und wurde gründlich ausgerissen. Heute weiß man: Ein **Brennnesselstück** im Garten ist ein Stück **Schmetterlingsschutz**.
-   - Frage: Was weiß man heute über Brennnesseln im Garten?
-   - ✔ Sie sind wichtig für Schmetterlingsraupen. · ✘ Sie sind überall schädlich. · ✘ Sie locken nur Mücken an.
-3. Für einen Schmetterling wird das Tagpfauenauge **alt**: Weil es als Falter überwintert, lebt es oft **sechs bis elf Monate**. Dieselben Falter, die im Herbst Nektar tanken, fliegen im März wieder.
-   - Frage: Wie lange lebt ein Tagpfauenauge als Falter?
-   - ✔ oft viele Monate, weil es überwintert · ✘ nur einen Tag · ✘ zehn Jahre
-   
-Quellen: NABU „Tagpfauenauge“; NABU „Die Brennnessel im Porträt“; gartenjournal.net „Tagpfauenauge Lebensdauer“ (sechs bis elf Monate).
+1. „Die schwarzen Raupen fressen bald das **Gemüse**.“ Falsch: Sie fressen **Brennnessel** und lassen Kohl und Salat in Ruhe.
+   - Frage: Muss man die schwarzen Raupen vom Gemüsebeet fernhalten?
+   - ✔ Nein, sie fressen Brennnessel. · ✘ Ja, sie fressen jeden Kohl kahl. · ✘ Ja, sie fressen vor allem Salat.
+2. „Schmetterlinge leben nur **einen Sommer**.“ Beim Tagpfauenauge falsch: Es kann **bis zu 11 Monate** alt werden. Wer es im März sieht, sieht einen Überwinterer.
+   - Frage: Woher kommt ein Tagpfauenauge im März?
+   - ✔ Es hat als Falter überwintert. · ✘ Es ist gerade aus dem Ei geschlüpft. · ✘ Es ist aus Afrika angereist.
+3. Die **Augen** sind kein bloßer Schmuck. Im Versuch mit Hühnern trauten sich die Vögel nach einem Falter **mit** sichtbaren Augen erst nach rund **dreieinhalb Minuten** wieder heran, ohne Augen schon nach Sekunden.
+   - Frage: Was bewirken die Augenflecken bei Vögeln?
+   - ✔ Sie halten die Vögel deutlich länger fern. · ✘ Sie locken die Vögel erst recht an. · ✘ Sie machen keinen messbaren Unterschied.
+
+Quellen: Stuttgarter Zeitung „Tiere in Feld und Weinberg“ (Raupen nur an Großer Brennnessel); Wikipedia „Tagpfauenauge“ (bis 11 Monate); Olofsson u. a., Behavioral Ecology (PMC3518204).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Keine Insektengifte** im Garten: Sie treffen auch Raupen und Falter.
-   - Frage: Was schadet Schmetterlingen im Garten?
-   - ✔ Insektengifte · ✘ eine Brennnesselecke · ✘ Wildblumen
-2. Wer einen Falter im Keller entdeckt, lässt ihn **in Ruhe** schlafen und sorgt im Frühling für einen **Weg nach draußen**, etwa ein gekipptes Fenster.
-   - Frage: Ein Falter überwintert im Keller. Was tust du im Frühling?
-   - ✔ ein Fenster öffnen, damit er hinausfliegen kann · ✘ ihn ins Wohnzimmer holen · ✘ ihn wegsaugen
-3. Raupen an der Brennnessel **lässt man sitzen**. Kindern zeigt man daran den ganzen Weg vom Ei über Raupe und Puppe zum Falter.
-   - Frage: Was zeigst du Kindern an der Brennnessel?
-   - ✔ wie aus Raupen Schmetterlinge werden · ✘ wie man Raupen zertritt · ✘ wie man Brennnesseln verbrennt
-   
-Quellen: NABU „Schmetterlinge im Garten“; NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; Deutsche Wildtier Stiftung „Ratgeber Schmetterlinge“; SRF „Die vier Stadien des Schmetterlings“.
+1. Tote Raupen heißen nicht immer Gift. **Raupenfliegen** und **Schlupfwespen** leben von ihnen. Sie gehören zum natürlichen Gleichgewicht: **nicht bekämpfen**.
+   - Frage: Wer lebt von Tagpfauenaugen in der Natur?
+   - ✔ Raupenfliegen und Schlupfwespen · ✘ Honigbienen und Hummeln · ✘ Ameisenlöwen und Wasserläufer
+2. Es gibt meist **zwei Generationen** im Jahr, also Raupen vom Frühsommer bis in den Spätsommer. **Vor dem Mähen nachsehen** und Brennnesseln nur **stückweise** schneiden.
+   - Frage: Wie mäht man Brennnesseln falterfreundlich?
+   - ✔ vorher nachsehen und nur ein Stück mähen · ✘ im Sommer alle auf einmal · ✘ jede Woche kurz halten
+3. Weitergeben kann man den ganzen **Kreislauf** an einer Pflanze: Ei, Gespinst, **kopfüber hängende Puppe**, Falter. Nur schauen, **nichts abreißen**. Auf **Insektengift** verzichten.
+   - Frage: Wie zeigst du Kindern die Entwicklung richtig?
+   - ✔ an der Brennnessel beobachten, ohne etwas abzureißen · ✘ Raupen in einer Dose ohne Futter sammeln · ✘ Puppen abschneiden und ins Warme legen
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Wikipedia „Tagpfauenauge“ (Raupenfliegen, Schlupfwespen, zwei Generationen, Puppe); NABU „Tagpfauenauge“ (Brennnessel-Horste stehen lassen); Deutsche Wildtier Stiftung „Ratgeber Schmetterlinge“.
+
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

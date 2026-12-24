@@ -41,55 +41,55 @@ Quellen: NABU „Der Hirschkäfer im Porträt“ (Mitte Juni bis Ende Juli, schw
 Quellen: HLNUG „Flyer Hirschkäfer“ (Larve C-förmig, Bestimmung schwierig, Foto von Kopf und Hinterteil, drei bis acht Jahre); LWF Bayern „Merkblatt 61“; NLWKN „Vollzugshinweise Hirschkäfer“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Larven brauchen **besonntes, stark zersetztes Totholz mit Bodenkontakt**, am liebsten alte **Eichenstümpfe** und Wurzelstöcke.
-   - Frage: Was braucht die Hirschkäfer-Larve?
-   - ✔ morsches Holz mit Bodenkontakt, gern von Eichen · ✘ frisches grünes Laub · ✘ Sand am Strand
-2. Erwachsene Käfer lecken **Baumsaft** an verletzten, „blutenden“ Eichen. Diese **Saftstellen** sind auch ihr **Treffpunkt** zur Paarung.
-   - Frage: Wo treffen sich Hirschkäfer zur Paarung?
-   - ✔ an Saftstellen alter Eichen · ✘ auf Blumenwiesen · ✘ im Bach
-3. Wo **Stubben gerodet** und **alte Bäume** gefällt werden, verschwindet der Hirschkäfer. Er ist nach EU-Recht eine **FFH-Art**, für die Schutzgebiete ausgewiesen werden.
-   - Frage: Was bedroht den Hirschkäfer am meisten?
-   - ✔ das Entfernen von alten Bäumen, Stubben und Totholz · ✘ zu viele Spaziergänger mit Hunden · ✘ der Regen
-   
-Quellen: LWF Bayern „Merkblatt 61“ (besonntes Totholz mit Bodenkontakt, Saftbäume); NABU „Der Hirschkäfer im Porträt“ (blutende Eichen als Treffpunkt); LfL Bayern „Hirschkäfer“ (Beseitigung von Stubben als Gefährdung); BfN „Natura 2000: Lucanus cervus“ (FFH-Anhang II).
+1. Die Larven fressen **Wurzelholz, das ein Pilz schon mürbe gemacht hat** (Weißfäule), am liebsten von Eichen. Wichtig: Die **Sonne** muss den Boden dort wärmen.
+   - Frage: Was frisst die Hirschkäfer-Larve?
+   - ✔ pilzig mürbes Wurzelholz · ✘ frische grüne Eichenblätter · ✘ lebende Regenwürmer
+2. Den **Baumsaft** riechen die Käfer bis zu **200 m** weit. Sie brauchen ihn, damit Eier und Samen reifen. Die Saftstelle ist auch ihr **Treffpunkt** zur Paarung.
+   - Frage: Wozu brauchen erwachsene Hirschkäfer den Eichensaft?
+   - ✔ damit Eier und Samen reifen können · ✘ um damit ein Nest zu kleben · ✘ um sich im Winter zu wärmen
+3. Sie kommen **nicht weit**: Weibchen laufen meist und fliegen gezielt nur etwa **160 m**, Männchen meist **400 bis 800 m**. Verschwindet ein Brutplatz, muss der nächste **nah** sein.
+   - Frage: Warum brauchen Hirschkäfer Brutplätze dicht beieinander?
+   - ✔ weil besonders die Weibchen nur kurze Strecken schaffen · ✘ weil sie nur in Gruppen fressen können · ✘ weil die Larven zwischen den Bäumen wandern
+
+Quellen: LWF Bayern, Merkblatt 61 „Hirschkäfer erkennen und schützen“ (waldwissen.net: Larvennahrung, Saftbäume, 200 m, Flugstrecken).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Alte **Baumstümpfe von Eichen** und anderen Laubbäumen **nicht ausgraben**. Sie sind die Kinderstube des Hirschkäfers.
-   - Frage: Im Garten steht ein alter Eichenstumpf. Was ist am besten?
-   - ✔ ihn stehen lassen · ✘ ihn ausfräsen · ✘ ihn mit Gift behandeln
-2. Naturschützer bauen **„Hirschkäferwiegen“**: **Eichenstammstücke**, mit **Holzhackschnitzeln** bedeckt, an einem **sonnigen** Platz nahe alter Eichen. Darin können Larven heranwachsen.
-   - Frage: Was ist eine Hirschkäferwiege?
-   - ✔ Eichenholz unter Hackschnitzeln an einem sonnigen Platz · ✘ ein Vogelhaus aufhängen · ✘ einen Teich anlegen
-3. Wer im Wald oder Garten **Holz macht**, lässt **starkes Totholz und Stubben** stehen oder liegen. Aufgeräumte Wälder ohne morsches Holz bieten den Larven keinen Platz.
-   - Frage: Was lässt man beim Holzmachen für den Hirschkäfer zurück?
-   - ✔ starkes Totholz und Baumstümpfe · ✘ nichts, alles wird weggeräumt · ✘ nur frische Äste
-   
-Quellen: HLNUG „Artenschutzreihe 1: Hirschkäfer“ (Hirschkäferwiege: Eichenstammstücke unter Hackschnitzeln); Staatsbetrieb Sachsenforst „Hirschkäfer im Revier Schmannewitz“ (sonniger Platz nahe alter Eichen); LWF Bayern „Merkblatt 61“ (starkes Totholz und Stöcke belassen); NABU „Erste Hirschkäferwiege in Thüringen“.
+1. Eichenstümpfe **nicht roden**. Und gelagertes **Eichenholz** innerhalb von **zwei Jahren** abfahren: Sonst legen Weibchen dort Eier, und die Larven gehen beim Abtransport verloren.
+   - Frage: Warum soll ein Eichenholzstapel nicht jahrelang liegen und dann verschwinden?
+   - ✔ weil darin abgelegte Larven dann verloren gehen · ✘ weil Eichenholz für Käfer giftig wird · ✘ weil Käfer den Stapel zum Überfliegen brauchen
+2. Ein **Hirschkäfermeiler** hilft: Eichenstämme ab **20 cm Dicke**, 50 bis 80 cm lang, stehend in eine **30 bis 50 cm tiefe Grube**. Sonniger Platz nahe alter Eichen.
+   - Frage: Wie baut man einen Hirschkäfermeiler?
+   - ✔ Eichenstämme stehend halb in die Erde setzen, sonnig · ✘ Fichtenbretter flach in den Schatten stapeln · ✘ frische Zweige in einen Teich legen
+3. Dicke Larven in **Kompost oder Hackschnitzeln** sind oft vom **Nashornkäfer**. Er ist auch geschützt. Darum jede große Larve **vorsichtig zurücklegen**.
+   - Frage: Du findest dicke Larven im Komposthaufen. Was ist klug?
+   - ✔ vorsichtig zurücklegen, oft ist es der Nashornkäfer · ✘ als Schädlinge in den Müll werfen · ✘ in einen Eichenwald tragen und verteilen
+
+Quellen: LWF Bayern, Merkblatt 61 (Eichenholz binnen zwei Jahren abfahren, Meiler-Maße, Nashornkäfer im Kompost); Utopia „Nashornkäfer: So schützt du den Gartennützling“ (besonders geschützt, Larven zurücklegen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der Name kommt vom **„Geweih“**, das an einen Hirsch erinnert. Der wissenschaftliche Name **cervus** heißt auf Latein ebenfalls **Hirsch**.
-   - Frage: Was bedeutet „cervus“ im Namen Lucanus cervus?
-   - ✔ Hirsch · ✘ Käfer · ✘ Eiche
-2. Bis in die 1980er-Jahre ging der Anteil der Laubbäume zurück, viele **Eichenwälder** verschwanden. Mit den alten Eichen verschwand vielerorts der Hirschkäfer. Wo heute wieder Eichen wachsen dürfen, kann er zurückkehren.
-   - Frage: Warum wurde der Hirschkäfer seltener?
-   - ✔ weil alte Eichenwälder verschwanden · ✘ weil es wärmer wurde · ✘ weil Vögel ihn alle fraßen
-3. In mehreren Bundesländern kann jeder **Hirschkäfer melden**, etwa über den **„Artenfinder“** in Hessen. So erfahren Fachleute, wo er noch lebt.
-   - Frage: Wie hilfst du, Hirschkäfer zu schützen?
-   - ✔ Funde mit Foto bei einem Meldeportal melden · ✘ Käfer sammeln und verkaufen · ✘ nichts sagen
-   
-Quellen: NABU „Brummender Geweihträger“; HLNUG „Artenschutzreihe 1: Hirschkäfer“ (Rückgang der Eichenwälder bis in die 1980er-Jahre); HLNUG „Flyer Hirschkäfer 2025“ (Hirschkäfer-Meldenetz seit 2007, artenfinder.hessen.de).
+1. Ein **taumelnder** Hirschkäfer am Saftbaum muss nicht krank sein: Der Saft kann **gären**, dann ist er regelrecht **betrunken** und leichte Beute für Vögel.
+   - Frage: Warum torkeln manche Hirschkäfer am Saftbaum?
+   - ✔ weil der Baumsaft gärt und berauscht · ✘ weil sie immer blind sind · ✘ weil das Geweih nachts abfällt
+2. Liegen **Köpfe mit Geweih** am Weg, war das meist **kein Mensch**: Vögel fressen den weichen Hinterleib und lassen harte Reste liegen. Solche Funde sind **gute Nachweise** zum Melden.
+   - Frage: Du findest nur den Kopf eines Hirschkäfers. Was tust du?
+   - ✔ fotografieren und den Fund melden · ✘ einen Tierquäler anzeigen · ✘ den Kopf als Schmuck verkaufen
+3. „**Aufgeräumt** ist der Wald gesund“: Für den Hirschkäfer falsch. Als man Stümpfe rodete und Eichenwälder verschwanden, verschwand er vielerorts mit.
+   - Frage: Welche alte Gewohnheit schadet dem Hirschkäfer?
+   - ✔ Stümpfe und morsches Holz restlos wegräumen · ✘ alte Eichen lange stehen lassen · ✘ Fallholz am Boden liegen lassen
+
+Quellen: LWF Bayern, Merkblatt 61 (gärender Saft); HLNUG „Die große Hirschkäfer-Pirsch“ (Reste von Vögeln); NLWKN „Vollzugshinweise Hirschkäfer“ (Köpfe als Nachweis); HLNUG „Artenschutzreihe 1: Hirschkäfer“ (Rückgang der Eichenwälder).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Hirschkäfer ist **besonders geschützt**. Man darf ihn nicht fangen, töten oder mitnehmen, auch nicht seine Larven.
-   - Frage: Darf man Hirschkäfer-Larven ausgraben und mitnehmen?
-   - ✔ Nein, sie sind geschützt. · ✘ Ja, als Angelköder. · ✘ Ja, wenn man sie zählt.
-2. **Alte Saftbäume** und **lichte, alte Eichenbestände** bleiben stehen. Das hilft Hirschkäfern und vielen anderen Tieren zugleich.
-   - Frage: Welche Bäume sind für Hirschkäfer besonders wichtig?
-   - ✔ alte Eichen mit Saftstellen · ✘ junge Plastikbäume · ✘ Weihnachtsbäume im Topf
-3. Wer einem Kind einen Hirschkäfer zeigt, erklärt am besten den **ganzen Kreislauf**: Ohne morsches Holz keine Larve, ohne Larve kein Käfer.
-   - Frage: Warum ist morsches Holz für den Hirschkäfer so wichtig?
-   - ✔ Darin wachsen seine Larven jahrelang heran. · ✘ Er baut daraus ein Nest. · ✘ Gar nicht.
-   
-Quellen: Bundesartenschutzverordnung, Anlage 1 (Lucanus cervus, besonders geschützt); Bundesnaturschutzgesetz § 44; LWF Bayern „Merkblatt 61“ (Saftbäume, lichte Altbestände); HLNUG „Flyer Hirschkäfer“.
+1. Der Hirschkäfer ist **besonders geschützt**. Käfer und Larven darf man **nicht fangen, töten oder mitnehmen**.
+   - Frage: Darf man Hirschkäfer-Larven mitnehmen?
+   - ✔ Nein, sie sind geschützt. · ✘ Ja, für den eigenen Garten. · ✘ Ja, wenn der Baumstumpf gefällt ist.
+2. Eine brauchbare **Meldung** enthält: **Anzahl, Männchen oder Weibchen, genauen Ort** und möglichst **Fotos**, besonders von Weibchen. In Hessen geht das über den „Artenfinder“.
+   - Frage: Was gehört in eine gute Hirschkäfer-Meldung?
+   - ✔ Anzahl, Geschlecht, genauer Ort und Foto · ✘ nur das Wort „Käfer“ und das Jahr · ✘ das gefangene Tier in einer Schachtel
+3. Ein einzelner alter Baum rettet den Bestand nicht. Fachleute planen **Ketten von Brutbäumen** im Abstand von etwa **160 bis 800 m**, mit jungen Eichen für später.
+   - Frage: Wie sichert man den Hirschkäfer auf Dauer?
+   - ✔ mehrere Brutbäume in erreichbarem Abstand erhalten · ✘ einen einzigen Baum einzäunen und alle anderen fällen · ✘ Käfer jedes Jahr von weit her holen
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 44; NLWKN „Vollzugshinweise Hirschkäfer“ (Meldeangaben); HLNUG „Flyer Hirschkäfer 2025“ (artenfinder.hessen.de); LWF Bayern, Merkblatt 61 (Abstand der Brutbäume).
+
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

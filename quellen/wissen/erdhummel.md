@@ -41,55 +41,55 @@ Quellen: Spektrum „Hummeln auf Abwegen“ (bis 600 Tiere, Mäusenester); garte
 Quellen: NABU „Nur echt mit der gelben Binde“ (Dunkle und Helle Erdhummel); Thünen-Institut „Hummel-Feldbestimmungshilfe 2023“; NABU „Die Steinhummel im Porträt“; NABU „Ackerhummel“; Universität Bonn (einjährige Völker).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Hummeln können Blüten **vibrieren** lassen: Sie beißen sich fest und schütteln mit ihren Flugmuskeln den Pollen heraus. So bestäuben sie **Tomaten** besonders gut.
-   - Frage: Wie bestäuben Hummeln Tomatenblüten?
-   - ✔ durch Vibrieren mit den Flugmuskeln · ✘ durch Darüberlaufen · ✘ gar nicht
-2. Darum werden Erdhummeln **gezüchtet** und in **Gewächshäuser** gestellt. Ein Teil entkommt fast immer und kann sich mit wilden Hummeln paaren.
-   - Frage: Warum gibt es Erdhummel-Völker in Gewächshäusern?
-   - ✔ zur Bestäubung, etwa von Tomaten · ✘ um Honig zu ernten · ✘ als Haustiere
-3. Im **Hochsommer** finden Hummeln oft **zu wenig Blüten**. Tote Hummeln unter spät blühenden Linden sind meist **verhungert**, nicht vergiftet.
-   - Frage: Warum liegen im Sommer manchmal tote Hummeln unter Linden?
-   - ✔ weil sie zu wenig Nahrung fanden · ✘ weil Linden giftig sind · ✘ weil sie zu viel gefressen haben
-   
-Quellen: gartenjournal.net „Tomaten bestäuben“ (Vibration); Omya „Hummeln“ (Bestäubung im Gewächshaus); NABU „Hummeln aus dem Gewächshaus“ (Entkommen, Paarung mit Wildhummeln); Utopia „Tote Hummeln unter Linden: Das kannst du gegen das Hummelsterben tun“.
+1. Hummeln können Blüten **rütteln**: Sie halten sich fest und lassen ihre Flugmuskeln vibrieren, bis der Pollen herausfällt. So bestäuben sie **Tomaten** besonders gut. Darum setzt man sie in Gewächshäuser.
+   - Frage: Wie holt die Hummel Pollen aus Tomatenblüten?
+   - ✔ Sie rüttelt ihn mit ihren Flugmuskeln heraus. · ✘ Sie beißt die ganze Blüte ab. · ✘ Sie wartet, bis der Wind ihn bringt.
+2. Ist es kalt, **heizt die Hummel sich selbst auf**: Sie lässt die Flugmuskeln zittern, bis sie warm genug zum Starten sind. Eine still sitzende Hummel am kühlen Morgen ist darum **nicht krank**.
+   - Frage: Warum sitzt eine Hummel morgens oft erst still da?
+   - ✔ Sie zittert ihre Flugmuskeln warm. · ✘ Sie schläft, weil sie nachtblind ist. · ✘ Sie wartet auf die Königin.
+3. Hummeln **markieren** besuchte Blüten mit einem Duft von ihren Füßen. Außerdem spüren sie mit ihren Haaren **schwache elektrische Felder** an Blüten. So sparen sie sich leere Besuche.
+   - Frage: Wie erkennt eine Hummel, dass eine Blüte gerade besucht wurde?
+   - ✔ an Duftspuren und am veränderten elektrischen Feld · ✘ an der Uhrzeit und der Farbe der Blätter · ✘ an Kratzern, die sie in die Blüte ritzt
+
+Quellen: gartenjournal.net „Tomaten bestäuben“ (Vibration); Deutsche Wildtier Stiftung „Verstehen und entdecken: Hummeln“ (Aufwärmen, Duftmarken); Spektrum.de, Schlichting „Wie Hummeln elektrische Felder von Blüten spüren“ (2020).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Eine **erschöpfte Hummel** im Frühjahr kann man retten: ein paar Tropfen **Zuckerwasser** (Zucker in lauwarmem Wasser gelöst) auf einem Löffel anbieten. Oft rettet man damit eine **Königin und ihr ganzes künftiges Volk**.
-   - Frage: Eine Hummel sitzt im März matt am Boden. Was hilft?
-   - ✔ ein paar Tropfen Zuckerwasser auf einem Löffel · ✘ Milch · ✘ sie in den Kühlschrank legen
-2. **Kein Honig** und **keine offenen Zuckerschalen** im Garten: Sie locken viele Insekten an und können Krankheiten verbreiten. Zuckerwasser ist nur **Erste Hilfe**.
-   - Frage: Warum stellt man keine offene Zuckerschale für Hummeln auf?
-   - ✔ weil sie Krankheiten verbreiten kann · ✘ weil Hummeln keinen Zucker mögen · ✘ weil sie sonst zu schnell fliegen
-3. Wer Hummeln helfen will, pflanzt Blüten **vom Frühjahr bis in den Herbst**: Weiden, Obstbäume, Klee, Lavendel, Taubnesseln, Astern.
-   - Frage: Was hilft Hummeln am meisten?
-   - ✔ Blüten vom Frühjahr bis in den Herbst · ✘ ein kurz gemähter Rasen · ✘ Plastikblumen
-   
-Quellen: NABU „Erschöpfte Hummeln: Erste Hilfe“ (Zuckerwasser nur kurzfristig); Utopia „Hummelkönigin: Starthilfe mit Zuckerwasser“; gartenjournal.net „Hummel aufpäppeln“ (lauwarmes Wasser, keine frei stehenden Schalen); Utopia „Tote Hummeln unter Linden“ (Blüten über das ganze Jahr).
+1. Eine **matte Königin** im Frühjahr bekommt ein paar Tropfen **Zuckerwasser** auf einem Löffel. **Keinen Honig** und keine offene Schale aufstellen: Darüber können sich Krankheiten verbreiten.
+   - Frage: Was gibst du einer erschöpften Hummel?
+   - ✔ ein paar Tropfen Zuckerwasser auf einem Löffel · ✘ einen Klecks Honig in einer offenen Schale · ✘ einen Tropfen Milch
+2. Dicke **Pollenhöschen** an den Hinterbeinen zeigen: Das ist eine **Königin oder Arbeiterin**, die ein Nest versorgt. Männchen haben keine Sammelkörbchen.
+   - Frage: Was verrät eine Hummel mit Pollenpaketen am Bein?
+   - ✔ Sie versorgt ein Nest. · ✘ Sie ist ein Männchen. · ✘ Sie wird bald sterben.
+3. Eine Erdhummel-Königin braucht Futter **vom Vorfrühling bis zum Herbst**. Gute Reihenfolge: **Weiden, Obstbäume, Taubnesseln, Klee, Lavendel, Astern**.
+   - Frage: Welcher Garten hilft Hummeln am besten?
+   - ✔ einer, in dem vom Vorfrühling bis Herbst etwas blüht · ✘ einer mit vielen Blüten nur im Mai · ✘ einer mit kurz gemähtem Rasen und Kies
+
+Quellen: NABU „Erschöpfte Hummeln: Erste Hilfe“; gartenjournal.net „Hummel aufpäppeln“; BUND Naturschutz „Faszination Hummeln“ (2024, Pollenkörbchen); Utopia „Tote Hummeln unter Linden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Opa als Imker weiß: Honigbiene und Hummel sind **Verwandte**. Die Hummel fliegt aber schon bei **kühlem Wetter**, wenn Honigbienen noch im Stock bleiben.
-   - Frage: Wer fliegt im kühlen Frühjahr früher: Hummel oder Honigbiene?
-   - ✔ die Hummel · ✘ die Honigbiene · ✘ keine von beiden
-2. Im Spätsommer schlüpfen **Männchen** und junge Königinnen. Die **Männchen haben keinen Stachel**, denn der Stachel ist ein umgebauter Legebohrer, und den haben nur Weibchen.
-   - Frage: Welche Hummeln können gar nicht stechen?
-   - ✔ die Männchen · ✘ die Königinnen · ✘ alle können stechen
-3. Man kann Erdhummeln einen **Nistkasten** bauen: ein Holzkasten mit Einflugloch, innen mit **Polstermaterial**, halb **im Boden** an einem ruhigen Platz.
-   - Frage: Was braucht ein Erdhummel-Nistkasten?
-   - ✔ ein weiches Polster und einen ruhigen Platz am Boden · ✘ einen Platz auf dem Dach in der Sonne · ✘ Wasser im Kasten
-   
-Quellen: gartenjournal.net „Erdhummel“ (fliegt schon bei etwa 2 °C); NABU „Hummeln“; Landkreis Marburg-Biedenkopf „Auch Erdhummeln benötigen ein Zuhause“ (Bauanleitung).
+1. „Tote Hummeln unter der Linde: Der Baum ist **giftig**.“ Meist falsch: Sie sind **verhungert**, weil es im Hochsommer zu wenig andere Blüten gibt.
+   - Frage: Woran sterben Hummeln unter blühenden Linden meist?
+   - ✔ an Hunger, weil zu wenig blüht · ✘ am Gift der Lindenblüten · ✘ an zu viel Schatten
+2. „Jede Hummel sticht.“ Falsch: **Männchen haben keinen Stachel**, denn er ist ein umgebauter Legebohrer. Königinnen und Arbeiterinnen **können** stechen. Darum Abstand halten.
+   - Frage: Welche Hummeln können nicht stechen?
+   - ✔ die Männchen · ✘ die Arbeiterinnen · ✘ die Königinnen
+3. Man kann ihnen einen **Nistkasten** bauen: Holzkasten mit Einflugloch, innen **weiches Polster**, ruhig und halb im Boden. Die Erdhummel nimmt sonst gern **alte Mäusenester**.
+   - Frage: Was gehört in einen Erdhummel-Nistkasten?
+   - ✔ ein weiches Polster · ✘ eine Schale Honig · ✘ eine Schicht nasser Sand
+
+Quellen: Utopia „Tote Hummeln unter Linden“; gartenjournal.net „Hummeln“; Landkreis Marburg-Biedenkopf „Auch Erdhummeln benötigen ein Zuhause“; BUND Naturschutz „Faszination Hummeln“ (Nest in Mäusebauten).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Hummeln sind **besonders geschützt**. Ein Hummelnest darf man **nicht selbst entfernen oder umsiedeln**. Dafür braucht es eine **Erlaubnis** der Naturschutzbehörde und Fachleute.
-   - Frage: Im Garten ist ein Hummelnest. Darfst du es einfach wegmachen?
-   - ✔ Nein, nur mit Erlaubnis und durch Fachleute · ✘ Ja, jederzeit · ✘ Ja, mit kochendem Wasser
-2. Meist ist das gar nicht nötig: Ein Hummelnest ist **nach einem Sommer** leer. Wer Abstand hält, hat friedliche Nachbarn, die den Garten bestäuben.
-   - Frage: Wie lange bleibt ein Hummelvolk in seinem Nest?
-   - ✔ nur einen Sommer · ✘ zehn Jahre · ✘ für immer
-3. **Gezüchtete Hummeln** sollen nicht einfach in die Natur entlassen werden. Wilde Hummeln fördert man mit **Blüten und Nistplätzen**, nicht mit gekauften Völkern.
-   - Frage: Wie hilfst du wilden Hummeln richtig?
-   - ✔ mit Blüten und Nistplätzen · ✘ mit gekauften Zuchtvölkern · ✘ mit Insektengift
-   
-Quellen: Bundesartenschutzverordnung, Anlage 1 (Bombus spp., besonders geschützt); gartenjournal.net „Hummelnest“ (nicht eigenmächtig umsiedeln, behördliche Erlaubnis, meist nicht nötig); Universität Bonn (einjährige Völker); NABU „Hummeln aus dem Gewächshaus“.
+1. **Kuckuckshummeln** bauen kein eigenes Volk auf. Sie dringen in fremde Hummelnester ein und lassen ihre Brut dort versorgen. Sie haben **kein Pollenkörbchen**. Sie sind ebenfalls **geschützt** und gehören zur Natur.
+   - Frage: Woran erkennt man die Lebensweise der Kuckuckshummel?
+   - ✔ Sie lässt ihre Brut von fremden Hummeln versorgen. · ✘ Sie baut riesige Nester in Baumkronen. · ✘ Sie sammelt den größten Pollenvorrat.
+2. Selbst Fachleute können **Dunkle Erdhummel** und ihre nahen Verwandten am Aussehen **nicht sicher trennen**. Gewissheit gibt nur eine **Erbgut-Untersuchung**. Ehrlich melden heißt: „Erdhummel“.
+   - Frage: Wie meldest du eine Erdhummel, wenn du unsicher bist?
+   - ✔ nur als „Erdhummel“ ohne genaue Art · ✘ immer als Dunkle Erdhummel · ✘ immer als die seltenste Art
+3. Hummeln sind **besonders geschützt**. Ein Nest **nicht selbst entfernen oder umsiedeln**: Dafür braucht es eine Erlaubnis der Naturschutzbehörde. Meist lohnt Warten, denn es ist nach **einem Sommer** leer.
+   - Frage: Im Garten ist ein Hummelnest. Was gilt?
+   - ✔ Nicht selbst entfernen, es ist geschützt. · ✘ Man darf es mit Wasser fluten. · ✘ Man muss es sofort ausgraben.
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: BUND Naturschutz „Faszination Hummeln“ und Deutsche Wildtier Stiftung (Kuckuckshummeln); Thünen-Institut „Hummel-Feldbestimmungshilfe 2023“ (DNA nötig); Bundesartenschutzverordnung, Anlage 1; gartenjournal.net „Hummelnest“.
+
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -41,55 +41,55 @@ Quellen: NABU „Wanderfalter beobachten und melden“ (im Herbst bis in den Nov
 Quellen: Helmholtz-Zentrum für Umweltforschung (UFZ), „Bestimmungshilfe Edelfalter“ (Distelfalter ledergelb); BUND Naturschutz, Flyer „Schmetterlingsbestimmung“ (Admiral mit rotem Band und weißen Flecken); quellen/wissen/tagpfauenauge.md; NABU „Wanderfalter beobachten und melden“ (Zuwanderer abgeflogen, hier geschlüpfte fast makellos).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Admiral stammt aus **Südeuropa**. Jedes Frühjahr fliegen viele **über die Alpen nach Norden**, im Herbst wieder nach Süden. Dabei schaffen sie **2.000 bis 3.000 km** in etwa zwei Wochen.
-   - Frage: Wie weit fliegt ein wandernder Admiral?
-   - ✔ 2.000 bis 3.000 km in etwa zwei Wochen · ✘ höchstens bis zum Nachbargarten · ✘ einmal um die ganze Erde
-2. Die Weibchen legen ihre Eier **einzeln** an die Blätter der **Brennnessel**. In Mitteleuropa fressen die Raupen **nur Brennnessel**. Darum heißt er auch „Nesselfalter“.
-   - Frage: Was fressen die Raupen des Admirals bei uns?
-   - ✔ nur Brennnesseln · ✘ Kohl und Salat · ✘ Holz von Eichen
-3. Für die lange Reise braucht der Falter viel **Energie**. Spät blühender **Efeu** und süßes **Fallobst** sind im Herbst wichtige Tankstellen, wenn sonst kaum noch etwas blüht.
-   - Frage: Warum sind Efeublüten im Herbst so wichtig für Falter?
-   - ✔ weil sonst kaum noch etwas blüht · ✘ weil Efeu Schnee abhält · ✘ weil die Raupen Efeu fressen
+1. Der Admiral **wandert** 2.000 bis 3.000 km, in etwa zwei Wochen. Er steigt dafür **hoch in die Luft** und lässt sich von **schnellen Winden** tragen. Das spart Kraft.
+   - Frage: Wie spart der Admiral auf der langen Reise Kraft?
+   - ✔ Er lässt sich in großer Höhe vom Wind tragen. · ✘ Er fliegt dicht über dem Boden von Blüte zu Blüte. · ✘ Er reist im Gefieder von Zugvögeln mit.
+2. Die ältere Raupe **beißt Blattstiele an** und zieht Blätter zu einer **Tüte** zusammen. Sie frisst ihr eigenes Haus von der Spitze her auf, bis es keinen Schutz mehr bietet, und baut dann ein neues. Hängende Tüten an der Brennnessel verraten sie.
+   - Frage: Woran findet man eine Admiral-Raupe?
+   - ✔ an zur Tüte gefalteten, teils angefressenen Brennnesselblättern · ✘ an einem großen Gespinst voller Raupen an der Spitze · ✘ an kreisrunden Löchern in Kohlblättern
+3. Männchen und Weibchen sehen fast gleich aus. Das **Weibchen** hat aber fast immer einen **kleinen weißen Fleck im roten Band** des Vorderflügels. Beim Männchen fehlt er.
+   - Frage: Woran kann man ein Admiral-Weibchen meist erkennen?
+   - ✔ an einem kleinen weißen Fleck im roten Band · ✘ an einem ganz fehlenden roten Band · ✘ an zwei Augenflecken auf den Hinterflügeln
 
-Quellen: NABU „Der Admiral im Porträt“ (Südeuropa, über die Alpen, 2.000 bis 3.000 km in etwa zwei Wochen, Raupen in Mitteleuropa nur an Brennnessel, Fallobst und Efeublüten); BUND Rheinland-Pfalz, Artenporträt „Admiral“ (Eiablage an Blattoberseite, Blattrand oder Spitze); NABU „Falter-Tankstellen gesucht“; quellen/wissen/brennnessel.md.
+Quellen: NABU „Der Admiral im Porträt“ (2.000 bis 3.000 km); Wikipedia „Admiral (Schmetterling)“ (Höhenwinde, Blattstiele und Blatttüten, weißer Fleck beim Weibchen).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Eine **Brennnesselecke** im Garten ist die Kinderstube des Admirals, aber auch von Tagpfauenauge und Kleinem Fuchs. Am besten an einem **sonnigen Platz** stehen lassen.
-   - Frage: Was hilft dem Admiral im Garten am meisten?
-   - ✔ eine Brennnesselecke stehen lassen · ✘ alle Brennnesseln ausreißen · ✘ den Rasen jede Woche mähen
-2. Im Herbst einen Teil des **Fallobstes liegen lassen** und **Efeu blühen lassen**. Das ist Futter für Admirale und viele andere Insekten vor dem Winter.
+1. Die Eier liegen **einzeln** an Brennnesseln, oft im **Halbschatten**. Wer Admirale will, lässt darum nicht nur die sonnige Brennnesselecke stehen, sondern auch ein Stück unter Büschen.
+   - Frage: Welche Brennnesseln nutzt der Admiral zur Eiablage gern?
+   - ✔ auch solche im Halbschatten · ✘ nur frisch gemähte auf offenem Rasen · ✘ nur vertrocknete im Winter
+2. Im Herbst braucht der Falter Treibstoff: **Fallobst** liegen lassen und **Efeu blühen lassen**. Dann blüht sonst kaum noch etwas.
    - Frage: Was kannst du im Herbst für Admirale tun?
-   - ✔ etwas Fallobst liegen und Efeu blühen lassen · ✘ den Efeu im September abschneiden · ✘ das Fallobst mit Gift bespritzen
-3. Für den Nektar sind **heimische Blüten** wie **Brombeere, Fetthenne und Wasserdost** gut. Den **Schmetterlingsflieder** (Buddleja) besser nicht pflanzen: Er stammt aus Asien und **verwildert** leicht.
-   - Frage: Welche Pflanze ist für Falter besser als der Schmetterlingsflieder?
-   - ✔ heimischer Wasserdost oder Fetthenne · ✘ Plastikblumen · ✘ gar keine, Falter brauchen keine Blüten
-   
-Quellen: NABU „Der Admiral im Porträt“ (Brennnesseln und Disteln pflanzen; Nektar an Brombeeren, Fetthenne, Wasserdost; Fallobst und Efeublüten; Buddleja ist invasiv, heimische Nektarpflanzen sind besser); quellen/wissen/tagpfauenauge.md (Brennnesselecke).
+   - ✔ etwas Fallobst liegen und Efeu blühen lassen · ✘ den Efeu vor der Blüte zurückschneiden · ✘ alles Fallobst sofort vergraben
+3. **Wasserdost, Fetthenne und Brombeere** sind gute Nektarpflanzen. Der **Schmetterlingsflieder** lockt zwar Falter an, **verwildert** aber und verdrängt heimische Pflanzen.
+   - Frage: Warum pflanzt man besser Wasserdost als Schmetterlingsflieder?
+   - ✔ Der Flieder stammt aus Asien und verwildert leicht. · ✘ Der Flieder ist für Menschen tödlich giftig. · ✘ Am Flieder wachsen keine Blüten.
+
+Quellen: NABU „Der Admiral im Porträt“ (Nektarpflanzen, Fallobst, Efeu, Buddleja invasiv); Wikipedia „Admiral (Schmetterling)“ (Eiablage an halbschattigen Pflanzen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher galt: Der Admiral ist nur ein **Sommergast** aus dem Süden und stirbt bei uns im Winter. Das stimmt **nicht mehr**: Seit einigen Jahrzehnten **überwintern** immer mehr Admirale bei uns, vor allem im Südwesten. Es hat sich eine eigene mitteleuropäische Gruppe gebildet. ⚠ Fachleute führen das auf mildere Winter zurück, ganz geklärt ist es nicht.
-   - Frage: Stimmt es noch, dass der Admiral nie bei uns überwintert?
-   - ✔ Nein, heute überwintern immer mehr Admirale bei uns. · ✘ Ja, er stirbt immer im ersten Frost. · ✘ Ja, er schläft nur in Afrika.
-2. Ein alter Gärtnerrat lautet: **Brennnesseln sind Unkraut** und kommen weg. Für Schmetterlinge ist das ein **Irrtum**: Ohne Brennnessel gäbe es keinen Admiral. Wer sie an einer Ecke stehen lässt, hat beides: einen ordentlichen Garten und Falter.
-   - Frage: Warum lässt man eine Ecke mit Brennnesseln stehen?
-   - ✔ weil die Raupen des Admirals nur davon leben · ✘ weil Brennnesseln Mücken vertreiben · ✘ weil sie im Winter blühen
-3. Findest du im Winter einen **Falter in der warmen Wohnung**, bringst du ihn an einen **kühlen, frostfreien Ort** wie Garage, Schuppen oder Keller. In der Wärme wacht er zu früh auf und **verhungert**, weil draußen nichts blüht.
-   - Frage: Wohin bringst du einen Schmetterling, der im Winter im warmen Zimmer flattert?
-   - ✔ an einen kühlen, frostfreien Ort wie Schuppen oder Garage · ✘ nah an die warme Heizung, damit er sich schnell erholt · ✘ in den Kühlschrank oder ins Gefrierfach bis zum Frühling
-   
-Quellen: NABU „Der Admiral im Porträt“ (Überwinterung heute häufig, eigene mitteleuropäische Population); idw, Informationsdienst Wissenschaft (seit etwa 10 bis 20 Jahren Überwinterung in Mitteleuropa); Naturschutzbund Österreich „Wo Tagfalter den Winter verbringen“ (mildere Bedingungen); Zobodat, thema vorarlberg 2024 (Verhaltensänderungen nicht vorschnell allein dem Klima zuschreiben); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; web.de „Schmetterlinge in der Wohnung“ (Aufwachen über etwa 12 °C); quellen/wissen/tagpfauenauge.md.
+1. Früher galt: Der Admiral **stirbt** bei uns im Winter. Heute **überwintern** immer mehr, vor allem im Südwesten. ⚠ Ob allein mildere Winter schuld sind, ist nicht ganz geklärt.
+   - Frage: Stimmt es, dass kein Admiral bei uns den Winter übersteht?
+   - ✔ Nein, immer mehr überwintern hier. · ✘ Ja, er stirbt stets beim ersten Frost. · ✘ Ja, nur seine Raupen überleben als Eier.
+2. Gut gemeint ist oft falsch: Ein Falter in der **warmen Stube** braucht keine Wärme, sondern einen **kühlen, frostfreien Ort** wie Schuppen oder Garage. Sonst verbraucht er seine Kraft und stirbt.
+   - Frage: Wohin bringst du im Winter einen Falter aus dem warmen Zimmer?
+   - ✔ in einen kühlen, frostfreien Schuppen · ✘ dicht neben die Heizung · ✘ in das Gefrierfach
+3. „Brennnesseln sind **nur Unkraut**“ ist ein Irrtum. Die Raupen des Admirals fressen bei uns **nichts anderes**.
+   - Frage: Warum lässt man Brennnesseln für den Admiral stehen?
+   - ✔ Seine Raupen leben bei uns nur davon. · ✘ Sie halten ihm im Winter den Frost ab. · ✘ Der Falter saugt nur an ihren Blüten.
+
+Quellen: NABU „Der Admiral im Porträt“ (Überwinterung, Raupen nur an Brennnessel); idw (Überwinterung in Mitteleuropa); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; NABU „Hausgäste auf Zeit“ (kühler Raum).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wanderfalter kann man **melden**: bei der **Forschungszentrale für Schmetterlingswanderungen** (science4you.org) oder bei NABU-naturgucker. Gefragt sind Falter, Eier und Raupen, am besten mit dem **Zustand** des Falters.
-   - Frage: Was hilft der Forschung über Wanderfalter?
-   - ✔ Beobachtungen mit Ort, Datum und Zustand melden · ✘ Falter fangen und aufspießen · ✘ nichts, die Forschung braucht keine Hilfe
-2. **Insektengift** im Garten und **gespritzte Wegränder** töten auch Raupen. Wer auf Gift verzichtet und Brennnesseln nicht spritzt, hilft dem Admiral.
-   - Frage: Was schadet den Admiral-Raupen?
-   - ✔ Insektengift auf Brennnesseln · ✘ Regen · ✘ Sonnenschein
-3. Mit Kindern im Sommer an Brennnesseln nach **eingerollten Blatttüten** suchen und hineinschauen, ohne sie abzureißen. Wer einmal eine Raupe gefunden hat, sieht die Brennnessel mit anderen Augen.
-   - Frage: Wie zeigst du Kindern die Raupe des Admirals?
-   - ✔ an Brennnesseln nach eingerollten Blättern suchen, ohne sie abzureißen · ✘ alle Brennnesseln abmähen und dann suchen · ✘ im Winter im Schnee graben
-   
-Quellen: NABU „Wanderfalter beobachten und melden“ (Forschungszentrale für Schmetterlingswanderungen, www.science4you.org, auch Eier und Raupen, Zustand notieren); NABU „Der Admiral im Porträt“ (Meldung bei NABU-naturgucker); Natur in NRW „Admiral“ (Blatttüte); NABU „Tagpfauenauge“ (Brennnessel-Horste stehen lassen).
+1. Forscher können am **Flügel** ablesen, wo ein Falter aufgewachsen ist. Der **Wasserstoff** darin unterscheidet sich je nach Gegend, wie ein **Herkunftsstempel** (Isotopen-Untersuchung).
+   - Frage: Wie finden Forscher heraus, wo ein Admiral aufgewachsen ist?
+   - ✔ Sie untersuchen den Wasserstoff in seinen Flügeln. · ✘ Sie zählen die weißen Flecken auf den Flügeln. · ✘ Sie messen die Länge seiner Fühler.
+2. An der Ostsee gemessen: Im **Frühjahr** kamen Falter aus dem **Süden**, die Weibchen mit **reifenden Eiern**. Im **Herbst** stammten sie von dort oder aus dem **Nordosten** und hatten noch keine sichtbaren Eier. Sie sparen die Fortpflanzung für später.
+   - Frage: Was unterscheidet die Weibchen im Herbst von denen im Frühjahr?
+   - ✔ Sie haben noch keine sichtbaren reifen Eier. · ✘ Sie haben viel größere Flügel. · ✘ Sie haben ihr rotes Band verloren.
+3. Wanderfalter kann man **melden**: bei der **Forschungszentrale für Schmetterlingswanderungen** (science4you.org) oder bei NABU-naturgucker. Gefragt sind Ort, Datum und **Zustand**, auch von Eiern und Raupen. Abgeflogene Flügel deuten auf Zuwanderer.
+   - Frage: Was macht eine Meldung für die Forschung besonders wertvoll?
+   - ✔ Ort, Datum und Zustand des Falters · ✘ ein gefangenes und aufgespießtes Tier · ✘ nur der Name des Falters
 
-(Alle Stufen geprüft am 23.12.2026.)
+Quellen: Brattström u. a. (2018), Movement Ecology, zur Kurischen Nehrung (Isotope, Frühjahr und Herbst, PMC6302385); NABU „Wanderfalter beobachten und melden“.
+
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

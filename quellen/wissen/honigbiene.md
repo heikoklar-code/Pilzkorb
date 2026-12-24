@@ -41,55 +41,55 @@ Quellen: Deutscher Imkerbund; Ökotest „Bienentränke selber machen“; NABU /
 Quellen: Wikipedia „Schwebfliegen“, „Hummeln“, „Wespen“; NABU „Biene, Wespe oder Schwebfliege?“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ein Volk hat **eine Königin**, im Sommer viele tausend **Arbeiterinnen** und einige hundert **Drohnen**. Drohnen sind die Männchen.
-   - Frage: Wie heißen die männlichen Bienen?
-   - ✔ Drohnen · ✘ Arbeiterinnen · ✘ Königinnen
-2. Fast **80 % unserer Nutz- und Wildpflanzen** brauchen Insekten zur Bestäubung, zum Beispiel Äpfel, Kirschen, Erdbeeren und Raps. Ohne Bestäuber gäbe es viel weniger Obst. Die Honigbiene schafft das nicht allein: **Wildbienen und Hummeln** sind für viele Pflanzen sogar die besseren Bestäuber.
-   - Frage: Wie viele unserer Nutz- und Wildpflanzen brauchen Insekten zur Bestäubung?
-   - ✔ fast 80 Prozent · ✘ etwa 5 Prozent · ✘ keine, das macht der Wind
-3. Mit dem **Schwänzeltanz** zeigt eine Biene den anderen, in welcher Richtung und wie weit gutes Futter ist. Karl von Frisch bekam dafür 1973 den Nobelpreis.
-   - Frage: Wie zeigt eine Biene den anderen den Weg zum Futter?
-   - ✔ mit dem Schwänzeltanz · ✘ mit einem Pfiff · ✘ mit einer Duftspur auf dem Boden
+1. Eine Arbeiterin wechselt mit dem Alter den **Beruf**: erst **Zellen putzen**, dann **Brut füttern**, dann **Waben bauen und Wache halten**, zuletzt etwa ab dem 21. Tag **Sammeln**.
+   - Frage: Was macht eine junge Arbeiterin zuerst?
+   - ✔ Zellen putzen · ✘ Pollen sammeln · ✘ den Stock bewachen
+2. Eine **Sommerbiene** lebt nur etwa **35 Tage**. Eine **Winterbiene** lebt **über 200 Tage** und bringt das Volk ins Frühjahr. Gesunde Winterbienen entscheiden, ob ein Volk überlebt.
+   - Frage: Wie lange lebt eine Winterbiene?
+   - ✔ über 200 Tage · ✘ etwa 35 Tage · ✘ genau zehn Jahre
+3. Beim **Schwänzeltanz** auf der senkrechten Wabe bedeutet **oben** „Richtung Sonne“. Der Winkel zur Senkrechten zeigt die Richtung, **längeres Schwänzeln** eine **weitere** Strecke.
+   - Frage: Eine Biene schwänzelt senkrecht nach oben. Was heißt das?
+   - ✔ Das Futter liegt in Richtung der Sonne. · ✘ Das Futter liegt oben in einem Baum. · ✘ Das Futter ist sofort leer.
 
-Quellen: Helmholtz-Zentrum für Umweltforschung (UFZ), Fallstudie Bienen; NABU „Warum Insektenbestäubung lebenswichtig ist“; Wikipedia „Schwänzeltanz“, „Karl von Frisch“.
+Quellen: LAVES Institut für Bienenkunde Celle „Bienenbiologie, eine Einführung“ (Arbeitsteilung, Lebensdauer); Universität Graz, Stocker „Der Schwänzeltanz der Bienen“.
 
-## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Echter Honig wird mit der Zeit **fest**. Das ist natürlich. Kühl, trocken, dunkel und gut verschlossen hält er sich jahrelang. In einem warmen Wasserbad, höchstens 40 °C, wird er unter Rühren wieder flüssig.
-   - Frage: Was bedeutet es, wenn Honig fest wird?
-   - ✔ Das ist natürlich und ein Zeichen für echten Honig. · ✘ Er ist verdorben. · ✘ Er wurde gefälscht.
-2. Bienen machen **Wachs** aus Drüsen an ihrem Hinterleib. Daraus entstehen Kerzen, Wachstücher und Pflegemittel für Holz und Leder.
-   - Frage: Woraus machen Bienen ihr Wachs?
-   - ✔ aus Drüsen an ihrem Hinterleib · ✘ aus Baumharz · ✘ aus Blütenblättern
-3. **Babys unter einem Jahr** dürfen keinen Honig bekommen. Er kann Keime enthalten, die für sie gefährlich sind.
+## Stufe 5 · Meister · Nutzen und Helfen
+1. Honig wird **fest**, weil sein **Traubenzucker** Kristalle bildet. Das ist natürlich. Zum Verflüssigen **höchstens 40 °C** im Wasserbad: Mehr Hitze schadet den wertvollen Inhaltsstoffen.
+   - Frage: Wie machst du festen Honig schonend flüssig?
+   - ✔ im Wasserbad bei höchstens 40 °C · ✘ in kochendem Wasser · ✘ mit einem Schuss Wasser im Glas
+2. Reifen Honig erkennt man daran, dass die Bienen ihn eingedickt und die Zellen mit **Wachs verdeckelt** haben. Gesetzlich darf Honig meist höchstens **20 % Wasser** enthalten, im Glas des Deutschen Imkerbundes meist **18 %**.
+   - Frage: Woran erkennt der Imker reifen Honig?
+   - ✔ Die Zellen sind mit Wachs verdeckelt. · ✘ Die Waben sind noch offen und tropfen. · ✘ Der Honig schäumt und riecht sauer.
+3. **Babys unter einem Jahr** dürfen **keinen Honig** bekommen. Er kann Keime enthalten, die für sie gefährlich sind.
    - Frage: Wer darf keinen Honig essen?
-   - ✔ Babys unter einem Jahr · ✘ Kinder über zehn · ✘ Großeltern
+   - ✔ Babys unter einem Jahr · ✘ Kinder im Schulalter · ✘ Menschen über siebzig
 
-Quellen: Deutscher Imkerbund; Bundesinstitut für Risikobewertung „Säuglingsbotulismus“; Honigverordnung.
+Quellen: LAVES Bieneninstitut Celle „Kleine Honigkunde für Einsteiger“ (Kristalle, 40 °C, Wassergehalt, Verdeckeln); Honigverordnung; Bundesinstitut für Risikobewertung „Säuglingsbotulismus“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Im Mai und Juni kann ein Volk **schwärmen**: Tausende Bienen hängen als Traube an einem Ast. Ein Schwarm ist meist friedlich. Nicht anfassen, Abstand halten und einen **Imker** oder den Imkerverein rufen. Ein alter Spruch sagt: „Ein Schwarm im Mai ist wert ein Fuder Heu.“
-   - Frage: Was tust du, wenn ein Bienenschwarm an einem Ast hängt?
-   - ✔ Abstand halten und einen Imker rufen · ✘ mit einem Stock hineinstochern · ✘ mit Wasser bespritzen
-2. Alte Imker-Weisheit: **Ruhig bleiben**, nicht schlagen und nicht pusten. Atem, hektische Bewegungen und starker Duft reizen Bienen. Der Imker nutzt **Rauch**: Dann füllen sich die Bienen mit Honig und werden ruhiger.
-   - Frage: Was tust du, wenn eine Biene um dich herumfliegt?
-   - ✔ ruhig bleiben und langsam weggehen · ✘ nach ihr schlagen · ✘ sie wegpusten
-3. Ein alter Spruch sagt: **„Honig verdirbt nie.“** Prüfen: Fast richtig. Gut verschlossen hält er jahrelang. Steht das Glas aber offen, zieht Honig **Wasser aus der Luft**. Wird er zu feucht, kann er **gären** und sauer schmecken. Darum das Glas immer gut schließen. Wofür man Honig früher als Heilmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Was kann passieren, wenn ein Honigglas lange offen steht?
-   - ✔ Er zieht Wasser an und kann gären. · ✘ Er wird mit der Zeit immer süßer. · ✘ Nichts, Honig verdirbt nie.
+1. Im Mai und Juni kann ein Volk **schwärmen** und als Traube am Ast hängen. Abstand halten und einen **Imker** rufen. „Ein Schwarm im Mai ist wert ein Fuder Heu“, sagt ein alter Spruch.
+   - Frage: Was tust du bei einem Bienenschwarm am Ast?
+   - ✔ Abstand halten und einen Imker rufen · ✘ ihn mit Wasser vom Ast spritzen · ✘ ihn mit einem Stock abschütteln
+2. Alte Imkerregel: **Ruhig bleiben**, nicht schlagen, nicht pusten. Der Imker nutzt **Rauch**: Die Bienen füllen sich dann mit Honig und werden ruhiger.
+   - Frage: Warum nutzt der Imker Rauch?
+   - ✔ Die Bienen füllen sich mit Honig und werden ruhiger. · ✘ Der Rauch betäubt sie für Stunden. · ✘ Der Rauch lockt die Königin aus dem Stock.
+3. „**Honig verdirbt nie**“ stimmt nur fast: Offen zieht er **Wasser aus der Luft** und kann **gären**. Darum gut verschlossen, kühl und trocken lagern. Wofür man ihn früher als Heilmittel nutzte, erfährst du in der Heilkunde.
+   - Frage: Was passiert mit lange offen stehendem Honig?
+   - ✔ Er zieht Wasser an und kann gären. · ✘ Er wird von allein immer haltbarer. · ✘ Er verliert seine ganze Süße.
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau „Arbeitsmittel für Pflegemaßnahmen“ (Rauch); Humboldt-Universität „Umgang mit Bienen“; LAVES Bieneninstitut Celle „Wassergehalt im Honig“ (über 18 % Wasser gärungsgefährdet, schlecht verschlossener Honig zieht Wasser); CORRECTIV Faktencheck „Honig kann verderben, aber er ist sehr lange haltbar“ (2020); Merkblätter der Feuerwehren zu Bienenschwärmen.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau (Rauch); Humboldt-Universität „Umgang mit Bienen“; LAVES Bieneninstitut Celle „Kleine Honigkunde“; CORRECTIV Faktencheck zur Haltbarkeit von Honig; Merkblätter der Feuerwehren zu Bienenschwärmen.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die größte Gefahr ist die **Varroamilbe**. Sie stammt aus Asien und wurde 1977 zum ersten Mal in Deutschland gefunden. Heute sitzt sie in jedem Bienenvolk. Imker müssen ihre Völker jedes Jahr dagegen behandeln, sonst sterben sie.
-   - Frage: Was ist die größte Gefahr für Honigbienen?
-   - ✔ die Varroamilbe · ✘ der Specht · ✘ der Regenwurm
-2. Pflanzenschutzmittel mit der Kennzeichnung **B1 (bienengefährlich)** dürfen **nie auf blühende Pflanzen** gespritzt werden, auch nicht auf blühende Unkräuter am Feldrand oder Pflanzen, die Bienen besuchen. Das schreibt die **Bienenschutzverordnung** vor. Das schützt auch die rund 600 Wildbienenarten, von denen etwa die Hälfte gefährdet ist.
-   - Frage: Wohin darf ein bienengefährliches Spritzmittel (B1) nie?
-   - ✔ auf blühende Pflanzen und Pflanzen, die Bienen besuchen · ✘ auf den Acker im Winter · ✘ es darf überall hin, wenn es nicht regnet
-3. Wer **Imker werden** will, findet Hilfe im Imkerverein. Wer Bienen hält, muss das spätestens zu Beginn beim **Veterinäramt** melden, mit der Zahl und dem Standort der Völker.
-   - Frage: Wo muss man seine Bienenvölker anmelden?
-   - ✔ beim Veterinäramt · ✘ beim Fundbüro · ✘ nirgends
+1. Die größte Gefahr ist die **Varroamilbe** aus Asien. Imker müssen jedes Jahr gegen sie behandeln. Wer selbst imkern will, lernt das im **Imkerverein** und **meldet seine Völker beim Veterinäramt**.
+   - Frage: Was muss man tun, bevor man Bienen hält?
+   - ✔ die Völker beim Veterinäramt melden · ✘ sie beim Fundbüro eintragen · ✘ eine Jagdprüfung ablegen
+2. **Leere Honiggläser ausspülen**, bevor sie in den Altglascontainer kommen. Besonders Importhonig kann Sporen der **Amerikanischen Faulbrut** enthalten. Bienen naschen die Reste und stecken ihr Volk an. Die Seuche ist **anzeigepflichtig**.
+   - Frage: Warum spült man leere Honiggläser aus?
+   - ✔ Reste können eine Bienenseuche verbreiten. · ✘ Sonst zerspringt das Glas im Container. · ✘ Honig macht Altglas unbrauchbar.
+3. Spritzmittel mit der Kennzeichnung **B1 (bienengefährlich)** dürfen **nie auf blühende Pflanzen** oder andere Pflanzen, die Bienen besuchen. Das schützt auch die **Wildbienen**.
+   - Frage: Wohin darf ein B1-Mittel nie?
+   - ✔ auf blühende und von Bienen besuchte Pflanzen · ✘ auf gepflasterte Wege im Winter · ✘ in einen verschlossenen Schrank
 
-Quellen: LAVES Institut für Bienenkunde Celle „Die Varroa-Milbe“; Bienenschutzverordnung § 2; ISIP „Hinweise zum Bienenschutz“ (2026); Rote Liste der Bienen Deutschlands (Stand 2023); Bienenseuchen-Verordnung § 1a; Merkblätter der Veterinärämter.
+Quellen: LAVES Institut für Bienenkunde Celle „Die Varroa-Milbe“; Bienenseuchen-Verordnung § 1a; LWG Bayern „Amerikanische Faulbrut“; Stiftung Warentest „Bienen schützen: Honiggläser ausspülen“; Bienenschutzverordnung § 2.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
