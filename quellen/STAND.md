@@ -19,7 +19,7 @@ Zuletzt geändert: 24.12.2026
   - Früchte des Waldes Stufe 5: Fakten fertig (24.12.), Faulbaum statt Vogelbeere (Entscheidung Heiko), noch nicht in `bauen.py`.
 - Heilkunde Stufe 5: Entwurf in `quellen/werkstatt/heilkunde/` (12 Texte, Bilder vorhanden), wartet auf Durchsicht und Einbau.
 - wissenshof.de läuft mit r39 (Paket am 24.12. hochgeladen, gebaut aus Commit 436b810).
-- Paket r40 (nur Änderungen seit r39) am 24.12. an Heiko geliefert, gebaut aus Commit 40d3467. Hochladen noch nicht bestätigt.
+- Paket r40 (nur Änderungen seit r39) am 24.12. an Heiko geliefert, gebaut aus Commit 6d4c2f8. Hochladen noch nicht bestätigt.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
 - Verein: Satzungs-Entwurf (eigene Sitzung).
