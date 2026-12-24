@@ -31,14 +31,14 @@ Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“
 1. Der **Zander** ist der andere große Raubfisch. Er hat **zwei Rückenflossen**, die vordere mit Stacheln. Der Hecht hat nur **eine**, weit hinten.
    - Frage: Wie unterscheidest du Hecht und Zander?
    - ✔ der Hecht hat nur eine Rückenflosse, weit hinten · ✘ der Hecht hat drei Rückenflossen · ✘ der Zander hat gar keine Flossen
-2. **Junge Hechte** sind kräftig quer gestreift und sehen aus wie kleine Stöcke. Sie sind keine eigene Art. **Zurücksetzen**, denn sie sind zu klein.
+2. ⚠ **Junge Hechte** sind kräftig quer gestreift und sehen aus wie kleine Stöcke. Sie sind keine eigene Art. **Zurücksetzen**, denn sie sind zu klein.
    - Frage: Was machst du mit einem sehr kleinen Hecht am Haken?
    - ✔ schonend ins Wasser zurücksetzen · ✘ als Köderfisch behalten · ✘ im Garten in die Regentonne setzen
 3. Ein Hecht kann **über 1 Meter** lang werden, meist sind das Weibchen. Große Fische sind **alte Tiere mit sehr vielen Eiern** und wichtig für den Bestand.
    - Frage: Warum sind große Hechte wichtig?
    - ✔ große Weibchen legen besonders viele Eier · ✘ sie fressen gar keine Fische mehr · ✘ sie reinigen das Wasser von Öl
 
-Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“ (Größe, Alter, rund 40 000 Eier je kg)
+Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“ (Größe, Alter, rund 40 000 Eier je kg); Wikipedia „Zander“ (zwei Rückenflossen). ⚠ Die Streifen der Junghechte sind allgemeines Anglerwissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Als Raubfisch hält er **kranke und schwache Fische** kurz und verhindert, dass es zu viele kleine Weißfische gibt.
@@ -90,6 +90,6 @@ Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; DAFV AKA-Veröffentlichung
    - Frage: Darfst du einen Hecht in den Dorfteich umsetzen?
    - ✔ nein, das ist Sache des Fischereiberechtigten · ✘ ja, jederzeit · ✘ ja, wenn er klein ist
 
-Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; Landesfischereigesetze (Besatz); LAVES Niedersachsen „Krankheitsprävention bei Befischungen“
+Quellen: DAFV „Fisch des Jahres 2016: Der Hecht“; Landesfischereigesetze (Besatz); LAVES Niedersachsen „Krankheitsprävention bei Befischungen“; WWF „Fische angeln und wieder zurücksetzen“ (nasse Hände)
 
 (Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

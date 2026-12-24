@@ -31,10 +31,10 @@ Quellen: DAFV „Fisch des Jahres 2018: Der Dreistachlige Stichling“
 1. Der **Neunstachlige Stichling** (Zwergstichling) hat **7 bis 11 kurze Stacheln** auf dem Rücken. Er ist in manchen Ländern **ganzjährig geschont**, zum Beispiel in Bayern.
    - Frage: Wie unterscheidest du die beiden Stichlinge?
    - ✔ Anzahl der Rückenstacheln · ✘ Farbe des Ufers · ✘ Alter der Angel
-2. **Jungfische** anderer Arten haben keine einzelnen Rückenstacheln, sondern weiche Flossen.
+2. ⚠ **Jungfische** anderer Arten haben keine einzelnen Rückenstacheln, sondern weiche Flossen.
    - Frage: Was hat ein junger Stichling, das Jungfische anderer Arten nicht haben?
    - ✔ einzelne Stacheln auf dem Rücken · ✘ Kiemen · ✘ Augen
-3. Ein Stichling mit **dick aufgeblähtem Bauch** kann einen **Bandwurm** tragen. Er frisst ihn dann nicht selbst, ein Vogel soll den Fisch fressen. ⚠ Fass solche Fische nicht an.
+3. Ein Stichling mit **dick aufgeblähtem Bauch** kann einen **Bandwurm** tragen. Der Fisch ist dann leicht zu fangen. Frisst ihn ein Vogel, wandert der Wurm weiter. ⚠ Fass solche Fische nicht an.
    - Frage: Was kann ein dicker Bauch beim Stichling bedeuten?
    - ✔ Er trägt einen Bandwurm. · ✘ Er hat gerade Mais gegessen. · ✘ Er ist ein anderer Fisch.
 
