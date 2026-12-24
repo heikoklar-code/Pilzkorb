@@ -159,7 +159,7 @@
 | 148 | Bilder in img/motive, noch nicht eingebaut (ohne holzwurm_loecher, neu machen) | **Tierspuren auf dem Hof und ungebetene Gäste:**. Dateien: hausmaus, wanderratte, siebenschlaefer_haus, kornkaefer, mehlmotte, kleidermotte, stubenfliege, mausefalle_lebend, marder_kratzer, mehlsieb_kaefer, holzwurm_loecher, schwalbe_stall |
 | 149 | Bilder in img/motive, noch nicht eingebaut | **Spiel:** Figuren und Begleiter. Dateien: oma_sitzend, oma_kocht, oma_kraeuter, opa_holz, opa_imker, opa_schnitzt, mueller, haendlerin, schmied, fischer, schaeferin, hofkatze_schlaf |
 | 150 | Bilder in img/motive, noch nicht eingebaut | **Spiel:** Schilder und Zeichen. Dateien: sym_haltbar, sym_feuer, sym_wasser, sym_garten, sym_hof, sym_holz, sym_wolle, sym_biene, sym_warnung, sym_richtig, sym_gesperrt, sym_neu |
-| 151 | Prompt fertig | **Ersatzbilder:** 12 aussortierte Motive neu, siehe Serie101_Sammelliste.md |
+| 151 | Teilweise: vkirsch_bluete, pestwurz, zapfen_wetter, lashing_kreuz abgelegt (API); falsch und offen: dachs_spur, hase_spur, abendpfauenauge, knoten_palstek, knoten_kreuz, knoten_mastwurf, knoten_schot, knoten_prusik | **Ersatzbilder:** 12 aussortierte Motive neu, siehe Serie101_Sammelliste.md |
 | 152 | Eingebaut (über OpenAI-API erzeugt) | **Spielerin und Waldfunde:** me_maedchen, pilzstiel_angeknabbert, pilz_madig |
 
 **Ab Serie 41 (23.12.2026):** Die Serien wechseln sich ab: Naturkunde (41, 44, 47 … 98), Kochbuch (42, 45 … 99), Heilkunde (43, 46 … 100). Neue Arten für spätere Stufen sind nur Vorschläge (Bildvorrat); welche ins Spiel kommen, wird später entschieden.
