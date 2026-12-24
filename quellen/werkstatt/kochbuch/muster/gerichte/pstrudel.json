@@ -1,0 +1,140 @@
+{
+ "name": "Pilzstrudel",
+ "dauer": "Etwa 1 1/2 Stunden · für die Familie",
+ "oma": "Ein Strudel verzeiht kein nasses Innenleben. Brösel sind deine Freunde.",
+ "lob": "Schön gerollt und nichts ausgelaufen.",
+ "bereit": {
+  "zutaten": "Strudelteig, geprüfte Pilze, Zwiebel, Butter, saure Sahne, Semmelbrösel, Bärlauch",
+  "geraete": "Pfanne, Messer, Brett, sauberes Küchentuch, Pinsel, Backblech"
+ },
+ "bilder": {
+  "fertig": "pilz_strudel",
+  "bereit": "k5_pstrudel_bereit",
+  "braten": "k5_pstrudel_braten",
+  "teig": "k5_pstrudel_teig",
+  "rollen": "k5_pstrudel_rollen",
+  "backen": "k5_pstrudel_backen",
+  "heiss": "k5_pstrudel_heiss"
+ },
+ "schritte": [
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Pilze und Zwiebel braten in der Pfanne"
+   ],
+   "t": "Pilze mit Zwiebel mindestens 15 Minuten durchbraten, abkühlen lassen, dann saure Sahne und Bärlauch unterrühren.",
+   "m": "Die Flüssigkeit ist verdampft, die Füllung ist nicht mehr heiß.",
+   "w": "Heiße Füllung macht den Teig weich, und er reißt.",
+   "a": "Bärlauch nur nehmen, wenn du ihn sicher kennst."
+  },
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "Teig auf dem Tuch wird mit Butter bestrichen"
+   ],
+   "t": "Den Teig auf einem Tuch ausbreiten, mit flüssiger Butter bestreichen und Brösel darauf streuen.",
+   "m": "Der Teig glänzt, die Brösel liegen gleichmäßig.",
+   "w": "Die Brösel trinken den Saft."
+  },
+  {
+   "b": [
+    "rollen"
+   ],
+   "was": [
+    "Strudel wird mit dem Tuch eingerollt"
+   ],
+   "t": "Die Füllung an eine Seite legen und den Strudel mit dem Tuch einrollen.",
+   "m": "Die Rolle ist fest, die Enden sind eingeschlagen.",
+   "w": "Heb das Tuch, nicht den Teig. So reißt nichts."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "goldbrauner Strudel auf dem Blech"
+   ],
+   "t": "Mit Butter bestreichen und backen, etwa 190 Grad, 30 bis 40 Minuten.",
+   "m": "Der Strudel ist goldbraun und klingt knusprig.",
+   "w": "Die Naht gehört nach unten.",
+   "a": "Das Blech ist heiß."
+  }
+ ],
+ "zutaten": [
+  "Strudelteig",
+  "Zwiebel",
+  "Butter",
+  "saure Sahne",
+  "Semmelbrösel"
+ ],
+ "falsch": [
+  "Gelierzucker",
+  "Senf",
+  "Marmelade"
+ ],
+ "fragen": [
+  {
+   "f": "Die Pilze sind fertig gebraten. Was jetzt?",
+   "o": [
+    {
+     "t": "Heiß auf den Teig",
+     "n": "Dann wird der Teig weich und reißt.",
+     "b": "heiss"
+    },
+    {
+     "t": "Abkühlen lassen",
+     "r": 1,
+     "b": "braten"
+    }
+   ]
+  },
+  {
+   "f": "Was kommt unter die Füllung?",
+   "o": [
+    {
+     "t": "ein Schluck Wasser",
+     "n": "Dann wird der Boden matschig."
+    },
+    {
+     "t": "Butter und Semmelbrösel",
+     "r": 1,
+     "b": "teig"
+    }
+   ]
+  },
+  {
+   "f": "Wie rollst du ein?",
+   "o": [
+    {
+     "t": "mit den Fingern am Teig ziehen",
+     "n": "Der dünne Teig reißt."
+    },
+    {
+     "t": "das Tuch anheben",
+     "r": 1,
+     "b": "rollen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wozu sind die Brösel da?",
+  "o": [
+   {
+    "t": "Sie trinken den Saft, damit der Boden nicht matschig wird"
+   },
+   {
+    "t": "Sie machen den Strudel süß",
+    "n": "Semmelbrösel sind nicht süß."
+   },
+   {
+    "t": "Sie ersetzen das Braten der Pilze",
+    "n": "Das Braten ersetzt nichts."
+   }
+  ]
+ }
+}

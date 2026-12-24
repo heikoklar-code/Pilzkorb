@@ -1,0 +1,146 @@
+{
+ "name": "Apfelstrudel",
+ "dauer": "Etwa 1 1/2 Stunden · für die Familie",
+ "oma": "Durch den Teig musst du die Zeitung lesen können, hat meine Mutter gesagt.",
+ "lob": "Meine Mutter hätte genickt.",
+ "bereit": {
+  "zutaten": "Strudelteig, Äpfel, Rosinen, Zimt, Zucker, Butter, Semmelbrösel, Haselnüsse",
+  "geraete": "Messer, Brett, Schüssel, sauberes Küchentuch, Pinsel, Backblech"
+ },
+ "bilder": {
+  "fertig": "apfelstrudel",
+  "bereit": "k5_astrudel_bereit",
+  "schneiden": "k5_astrudel_schneiden",
+  "ziehen": "k5_astrudel_ziehen",
+  "rollen": "k5_astrudel_rollen",
+  "backen": "k5_astrudel_backen",
+  "dick": "k5_astrudel_dick"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Äpfel werden fein geschnitten"
+   ],
+   "t": "Äpfel schälen, entkernen, fein schneiden und mit Zucker, Zimt, Rosinen und Nüssen mischen.",
+   "m": "Die Scheiben sind dünn und alle ähnlich dick.",
+   "w": "Saure Äpfel schmecken im Strudel am besten.",
+   "a": "Schneide vom Finger weg."
+  },
+  {
+   "b": [
+    "ziehen"
+   ],
+   "was": [
+    "Teig wird hauchdünn ausgezogen"
+   ],
+   "t": "Den Teig auf dem Tuch hauchdünn ausziehen und buttern.",
+   "m": "Du siehst das Muster vom Tuch durch den Teig.",
+   "w": "Nimm die Handrücken, Fingernägel machen Löcher."
+  },
+  {
+   "b": [
+    "rollen"
+   ],
+   "was": [
+    "Strudel wird mit dem Tuch eingerollt"
+   ],
+   "t": "Brösel und Äpfel darauf geben und mit dem Tuch einrollen.",
+   "m": "Die Rolle ist fest und an den Enden zu.",
+   "w": "Die Brösel fangen den Apfelsaft."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "goldbrauner Strudel auf dem Blech"
+   ],
+   "t": "Buttern und backen, etwa 190 Grad, 35 bis 45 Minuten.",
+   "m": "Der Teig ist goldbraun und knusprig, es duftet nach Apfel.",
+   "w": "Zwischendurch noch einmal buttern.",
+   "a": "Die Füllung bleibt lange heiß."
+  }
+ ],
+ "zutaten": [
+  "Strudelteig",
+  "Äpfel",
+  "Rosinen",
+  "Zimt",
+  "Zucker",
+  "Butter",
+  "Semmelbrösel"
+ ],
+ "falsch": [
+  "Zwiebel",
+  "Senf",
+  "rohe Kartoffeln"
+ ],
+ "fragen": [
+  {
+   "f": "Die Äpfel sind gemischt. Was jetzt?",
+   "o": [
+    {
+     "t": "Alles auf den gefalteten Teig",
+     "n": "Erst muss der Teig dünn ausgezogen sein.",
+     "b": "dick"
+    },
+    {
+     "t": "Teig dünn ausziehen",
+     "r": 1,
+     "b": "ziehen"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Teig ist richtig?",
+   "o": [
+    {
+     "t": "dick wie ein Brett",
+     "n": "Dick bleibt er innen teigig.",
+     "b": "dick"
+    },
+    {
+     "t": "so dünn, dass man durchsieht",
+     "r": 1,
+     "b": "ziehen"
+    }
+   ]
+  },
+  {
+   "f": "Was streust du unter die Äpfel?",
+   "o": [
+    {
+     "t": "Salz",
+     "n": "Salz zieht noch mehr Saft."
+    },
+    {
+     "t": "Semmelbrösel",
+     "r": 1
+    },
+    {
+     "t": "nichts",
+     "n": "Dann weicht der Saft den Boden durch."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du den richtig gezogenen Teig?",
+  "o": [
+   {
+    "t": "Man sieht das Tuch hindurch"
+   },
+   {
+    "t": "Er ist fingerdick",
+    "n": "Dann ist es kein Strudel."
+   },
+   {
+    "t": "Er hat viele Löcher",
+    "n": "Löcher lassen den Saft heraus."
+   }
+  ]
+ }
+}

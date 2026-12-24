@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Backschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Formen sehen in allen Bildern gleich aus.
+
+1. k5_pstrudel_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein zusammengelegter Strudelteig, ein Körbchen Maronenröhrlinge, eine Zwiebel, ein Stück Butter, ein Becher saure Sahne, eine Schale Semmelbrösel, ein Bündel Bärlauchblätter, ein Backpinsel. Keine Hände
+2. k5_pstrudel_braten.png: Zwei Hände rühren gehackten Bärlauch und einen Löffel saure Sahne in gebräunte Pilze und Zwiebeln in einer blau gemusterten Keramikschüssel
+3. k5_pstrudel_teig.png: Eine Hand bestreicht mit einem Pinsel einen dünnen Strudelteig auf einem karierten Küchentuch mit flüssiger Butter, ein Teil ist schon mit Semmelbröseln bestreut
+4. k5_pstrudel_rollen.png: Zwei Hände heben ein kariertes Küchentuch an und rollen damit einen Strudel mit Pilzfüllung ein
+5. k5_pstrudel_backen.png: Ein goldbrauner knuspriger Strudel auf einem dunklen Backblech, leichter Dampf. Keine Hände
+6. k5_pstrudel_heiss.png: Ein dünner Strudelteig auf einem karierten Tuch, darauf ein dampfend heißer nasser Pilzhaufen, der Teig ist aufgeweicht und gerissen. Keine Hände
+7. k5_astrudel_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein zusammengelegter Strudelteig, vier Äpfel, eine Schale Rosinen, Zimtstangen mit einem Schälchen Zimt, eine Schale Zucker, ein Stück Butter, eine Schale Semmelbrösel, eine Schale gehackte Haselnüsse. Keine Hände
+8. k5_astrudel_schneiden.png: Zwei Hände schneiden mit einem Küchenmesser geschälte Apfelviertel in dünne Scheiben, die Finger sind eingezogen
+9. k5_astrudel_ziehen.png: Zwei Hände ziehen mit den Handrücken einen hauchdünnen, durchscheinenden Strudelteig über einem karierten Küchentuch aus
+10. k5_astrudel_rollen.png: Zwei Hände heben ein kariertes Küchentuch an und rollen damit einen Strudel mit Apfelscheiben und Rosinen ein
+11. k5_astrudel_backen.png: Ein goldbrauner knuspriger Apfelstrudel auf einem dunklen Backblech, eine Hand bestreicht ihn mit einem Butterpinsel
+12. k5_astrudel_dick.png: Ein dicker, fester, undurchsichtiger Teigfladen auf einem karierten Tuch mit einem hohen Haufen Apfelstücke darauf. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie230_Pilzkorb.zip
