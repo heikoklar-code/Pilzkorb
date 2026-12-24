@@ -59,3 +59,8 @@ Der Nutzer hat die Variante am 22.12.2026 mit seinem Steuerberater besprochen. N
 - Nutzung des Hofs durch den Verein schriftlich regeln; der Hof darf nicht unangemessen begünstigt werden. Haftpflichtversicherung für Veranstaltungen klären.
 - Quellen: https://ao.bundesfinanzministerium.de/ao/2026/Abgabenordnung/Zweiter-Teil/Dritter-Abschnitt/Paragraf-52/inhalt.html , https://www.iww.de/vb/steuergestaltung/spenden-eintrittsspenden-bei-veranstaltungen-neues-urteil-zeigt-gestaltungs-und-handlungsbedarf-f91540 , https://www.justiz.bayern.de/media/images/behoerden-und-gerichte/2012_rund_um_den_verein.pdf
 
+
+### Mitgründer finden (24.12.2026)
+- Der Nutzer möchte niemanden überreden. Idee: Mitgründer unter den Spielern finden.
+- Vorschlag: nach dem Relaunch eine freiwillige Einladung (Antwort per E-Mail), vorher persönlich kennenlernen; zusätzlich eigene Bekannte einmal fragen.
+- Deutlich sagen: Das Spielabzeichen „Gründungsmitglied“ ist keine Vereinsmitgliedschaft.
