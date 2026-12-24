@@ -103,3 +103,4 @@ Alle 37 Bilder liegen in `motive/` (die 4 Pilzbilder aus Serie 212 ersetzt, gepr
 Gemeldete Handgriffe: Gemüse und Zwiebel würfeln · Zwiebel glasig dünsten · mit Brühe oder Wasser aufgießen · stampfen · heiße Suppe pürieren · Kräuter verlesen und waschen, Brennnessel anfassen · Pilze trocken putzen · mit Mehl bestäuben und glatt angießen · Trockenpilze einweichen und Sud durchseihen · Linsen verlesen · Maronen einritzen, rösten, heiß schälen.
 Stand: alle 42 Bilder abgeholt und in `motive/`, Seiten getestet. Schwach: `k4_sauerteig_gehen` (sieht schon gebacken aus), `k4_kbrotlaib_flach` (kaum als misslungen erkennbar), `k4_kbrotlaib_bereit` (Bärlauch nicht eindeutig). Ersatz als Serie228 erst nach Freigabe.
 Serie228 (3 Ersatzbilder) freigegeben und bestellt: batch_6b2d5225c14881909732bb46d7498295. Nicht noch einmal bestellen.
+Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f4819083875ef01459b2b0. Nicht noch einmal bestellen.

@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Backschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Formen sehen in allen Bildern gleich aus.
+
+1. k5_astrudel_ziehen.png: Zwei Hände liegen mit den Handrücken nach oben UNTER einem hauchdünnen, durchscheinenden Strudelteig und dehnen ihn über einem karierten Küchentuch nach außen. Die Hände sind zu lockeren Fäusten geschlossen, die Finger sind nach innen eingeschlagen, keine Fingerspitze und kein Fingernagel berührt den Teig. Man sieht die Handknöchel durch den Teig schimmern
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Nenne die ZIP-Datei genau: Serie232_Pilzkorb.zip

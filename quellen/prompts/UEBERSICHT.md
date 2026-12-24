@@ -257,3 +257,6 @@ Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnü
 
 ## Serie 220 (24.12.2026)
 Kochbuch Gruppe C5: 2 Ersatzbilder `k3_puffer_bereit` und `k3_puffer_setzen`. Keine Artbilder. Bestellt.
+
+## Serie 232 (24.12.2026)
+Ein Ersatzbild: k5_astrudel_ziehen (Kochbuch C8, Teig auf den Handrücken). Kein Artbild. Vom Nutzer freigegeben.
