@@ -1,0 +1,146 @@
+{
+ "name": "Pilzquiche",
+ "dauer": "Etwa 1 1/2 Stunden · für die Familie",
+ "oma": "Nur Pilze, die geprüft sind. Und erst in die Pfanne, dann in den Kuchen.",
+ "lob": "Der Boden ist knusprig. Besser kann ich es auch nicht.",
+ "bereit": {
+  "zutaten": "Mehl, Butter, Eier, Sahne, Käse, Zwiebel, Salz, geprüfte Pilze",
+  "geraete": "Schüssel, Messer, Brett, Pfanne, runde Backform"
+ },
+ "bilder": {
+  "fertig": "pilz_quiche",
+  "bereit": "k5_quiche_bereit",
+  "kneten": "k5_quiche_kneten",
+  "braten": "k5_quiche_braten",
+  "form": "k5_quiche_form",
+  "guss": "k5_quiche_guss",
+  "roh": "k5_quiche_roh"
+ },
+ "schritte": [
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Mürbteig wird rasch geknetet"
+   ],
+   "t": "Aus Mehl, kalter Butter, Salz und wenig kaltem Wasser rasch einen Teig kneten und kalt stellen.",
+   "m": "Der Teig ist glatt und klebt nicht.",
+   "w": "Kurz kneten. Warme Hände machen ihn zäh."
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Pilze und Zwiebel braten in der Pfanne"
+   ],
+   "t": "Pilze und Zwiebel gründlich durchbraten, mindestens 15 Minuten.",
+   "m": "Das Wasser der Pilze ist verdampft, sie bräunen.",
+   "w": "Sonst schwimmt dir die Quiche davon.",
+   "a": "Waldpilze nie roh essen."
+  },
+  {
+   "b": [
+    "form"
+   ],
+   "was": [
+    "Teig in der Form, Pilze darauf"
+   ],
+   "t": "Den Teig in die Form drücken, auch am Rand, und die Pilze darauf verteilen.",
+   "m": "Der Rand steht rundum etwa zwei Finger hoch.",
+   "w": "Der Rand hält den Guss fest."
+  },
+  {
+   "b": [
+    "guss"
+   ],
+   "was": [
+    "Eiersahne wird darüber gegossen"
+   ],
+   "t": "Eier, Sahne und Käse verrühren, darüber gießen und backen, etwa 200 Grad, 35 bis 45 Minuten.",
+   "m": "Die Mitte wackelt nicht mehr und ist goldgelb.",
+   "w": "Probier das Salz am Guss erst, wenn der Käse drin ist, aber vor den Eiern.",
+   "a": "Heiße Form nur mit Topflappen anfassen."
+  }
+ ],
+ "zutaten": [
+  "Mehl",
+  "Butter",
+  "Eier",
+  "Sahne",
+  "Käse",
+  "Zwiebel",
+  "Salz"
+ ],
+ "falsch": [
+  "Zucker",
+  "Backpflaumen",
+  "Kakao"
+ ],
+ "fragen": [
+  {
+   "f": "Der Teig ist geknetet. Was jetzt?",
+   "o": [
+    {
+     "t": "Sofort backen mit allem",
+     "n": "Erst braucht er Kälte, und die Pilze müssen gebraten werden.",
+     "b": "guss"
+    },
+    {
+     "t": "Kalt stellen und Pilze braten",
+     "r": 1,
+     "b": "braten"
+    }
+   ]
+  },
+  {
+   "f": "Welche Pilze kommen auf den Teig?",
+   "o": [
+    {
+     "t": "roh geschnitten",
+     "n": "Rohe Pilze wässern, und viele sind roh giftig.",
+     "b": "roh"
+    },
+    {
+     "t": "gut durchgebraten",
+     "r": 1,
+     "b": "braten"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass sie fertig ist?",
+   "o": [
+    {
+     "t": "Der Rand ist braun",
+     "n": "Die Mitte kann noch flüssig sein."
+    },
+    {
+     "t": "Die Mitte wackelt nicht mehr",
+     "r": 1
+    },
+    {
+     "t": "Der Käse ist weich",
+     "n": "Weich ist er schon nach wenigen Minuten."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum brätst du die Pilze vorher?",
+  "o": [
+   {
+    "t": "Damit sie gar sind und kein Wasser in den Guss geben"
+   },
+   {
+    "t": "Damit sie bunter werden",
+    "n": "Darum geht es nicht."
+   },
+   {
+    "t": "Das muss man gar nicht",
+    "n": "Doch, Waldpilze müssen ganz durchgegart werden."
+   }
+  ]
+ }
+}

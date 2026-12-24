@@ -1,0 +1,15 @@
+Erstelle 11 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Backschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Formen sehen in allen Bildern gleich aus.
+
+1. k5_dampfnudel_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Mehl, ein Würfel Hefe, ein Krug Milch, ein Stück Butter, eine Schale Zucker, ein Schälchen Salz, eine Schale mit reifen schwarzen Holunderbeeren, ein leerer gusseiserner Topf mit Deckel. Keine Hände
+2. k5_dampfnudel_teig.png: Zwei Hände kneten einen weichen hellen Hefeteig in einer blau gemusterten Keramikschüssel
+3. k5_dampfnudel_formen.png: Runde Hefeteigkugeln mit Abstand auf einem bemehlten Holzbrett, halb mit einem Leinentuch bedeckt, eine Hand formt die letzte Kugel
+4. k5_dampfnudel_topf.png: Zwei Hände setzen Hefeteigkugeln in einen gusseisernen Topf, dessen Boden mit wenig Milch und Butter bedeckt ist
+5. k5_dampfnudel_deckel.png: Ein gusseiserner Topf mit fest geschlossenem Deckel auf einem Herd, ein wenig Dampf am Rand. Keine Hände
+6. k5_dampfnudel_offen.png: Eine Hand hebt den Deckel von einem gusseisernen Topf, viel Dampf entweicht, darin zusammengefallene flache blasse Hefeklöße
+7. k5_eichelbrot_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale braune reife Eicheln, eine Schale Weizenmehl, ein Würfel Hefe, ein Krug Wasser, ein Schälchen Salz, eine alte Handmühle, eine leere Kastenform. Keine Hände
+8. k5_eichelbrot_schaelen.png: Zwei Hände schälen braune Eicheln mit einem kleinen Messer, daneben eine Schale mit hellen Eichelstücken und ein Häufchen Schalen
+9. k5_eichelbrot_kneten.png: Zwei Hände kneten einen hellbraunen Brotteig auf einem bemehlten Holzbrett, daneben zwei Schälchen mit hellem Weizenmehl und bräunlichem Eichelmehl
+10. k5_eichelbrot_backen.png: Eine Hand klopft mit dem Fingerknöchel auf die Unterseite eines dunkelbraunen Brotlaibs, den die andere Hand in einem Tuch hält
+11. k5_eichelbrot_roh.png: Eine alte Handmühle, in deren Trichter frische ungeschälte grüne und braune Eicheln liegen. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 11 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie231_Pilzkorb.zip

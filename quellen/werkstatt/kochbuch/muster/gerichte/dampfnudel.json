@@ -1,0 +1,144 @@
+{
+ "name": "Dampfnudeln",
+ "dauer": "Etwa 2 Stunden · für die Familie",
+ "oma": "Wer den Deckel hebt, hat Pfannkuchen. Hör lieber hin.",
+ "lob": "Weich oben, braun unten. So gehört das.",
+ "bereit": {
+  "zutaten": "Mehl, Hefe, Milch, Butter, Zucker, eine Prise Salz, Holunderbeeren",
+  "geraete": "Schüssel, Tuch, hoher Topf oder Pfanne mit dicht schließendem Deckel, kleiner Topf"
+ },
+ "bilder": {
+  "fertig": "dampfnudeln",
+  "bereit": "k5_dampfnudel_bereit",
+  "teig": "k5_dampfnudel_teig",
+  "formen": "k5_dampfnudel_formen",
+  "topf": "k5_dampfnudel_topf",
+  "deckel": "k5_dampfnudel_deckel",
+  "offen": "k5_dampfnudel_offen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "Hefeteig wird geknetet"
+   ],
+   "t": "Aus Mehl, Hefe, lauwarmer Milch, Butter, Zucker und Salz einen Teig kneten und gehen lassen.",
+   "m": "Der Teig ist etwa doppelt so groß.",
+   "w": "Die Milch nur lauwarm, sonst stirbt die Hefe."
+  },
+  {
+   "b": [
+    "formen"
+   ],
+   "was": [
+    "Teigkugeln ruhen auf dem Brett"
+   ],
+   "t": "Kugeln formen und unter einem Tuch noch einmal ruhen lassen.",
+   "m": "Die Kugeln sind sichtbar aufgegangen.",
+   "w": "Lass ihnen Abstand, sie wachsen."
+  },
+  {
+   "b": [
+    "topf"
+   ],
+   "was": [
+    "Kugeln werden in Milch und Butter gesetzt"
+   ],
+   "t": "Wenig Milch und Butter in den Topf geben und die Kugeln hineinsetzen.",
+   "m": "Der Boden ist bedeckt, die Kugeln stehen locker.",
+   "w": "Nur wenig Milch, sonst werden sie nass."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Topf mit geschlossenem Deckel auf dem Herd"
+   ],
+   "t": "Deckel drauf und bei kleiner Hitze etwa 20 bis 30 Minuten nicht mehr öffnen. Holunderbeeren gut durchkochen und als Soße dazu geben.",
+   "m": "Es knistert leise im Topf, dann ist die Milch verkocht.",
+   "w": "Dein Ohr ist hier die Uhr.",
+   "a": "Holunderbeeren nie roh essen. Beim Öffnen kommt heißer Dampf."
+  }
+ ],
+ "zutaten": [
+  "Mehl",
+  "Hefe",
+  "Milch",
+  "Butter",
+  "Zucker",
+  "eine Prise Salz"
+ ],
+ "falsch": [
+  "Essig",
+  "Backpflaumen",
+  "Knoblauch"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kugeln sind geformt. Was jetzt?",
+   "o": [
+    {
+     "t": "Gleich in den Topf",
+     "n": "Erst sollen sie noch einmal gehen.",
+     "b": "topf"
+    },
+    {
+     "t": "Zugedeckt ruhen lassen",
+     "r": 1,
+     "b": "formen"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Topf ist richtig?",
+   "o": [
+    {
+     "t": "Deckel ab, um zu schauen",
+     "n": "Der Dampf entweicht, die Nudeln fallen zusammen.",
+     "b": "offen"
+    },
+    {
+     "t": "Deckel bleibt zu",
+     "r": 1,
+     "b": "deckel"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass sie fertig sind?",
+   "o": [
+    {
+     "t": "Nach einem Blick in den Topf",
+     "n": "Genau den sollst du nicht tun."
+    },
+    {
+     "t": "Es knistert leise",
+     "r": 1
+    },
+    {
+     "t": "Die Küche wird warm",
+     "n": "Das sagt nichts."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was musst du bei Holunderbeeren wissen?",
+  "o": [
+   {
+    "t": "Roh machen sie krank, sie müssen gut gekocht werden"
+   },
+   {
+    "t": "Roh sind sie am gesündesten",
+    "n": "Roh lösen sie Übelkeit und Erbrechen aus."
+   },
+   {
+    "t": "Die grünen Beeren sind die besten",
+    "n": "Grüne Beeren werden aussortiert."
+   }
+  ]
+ }
+}

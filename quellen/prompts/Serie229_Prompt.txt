@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Backschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Formen sehen in allen Bildern gleich aus.
+
+1. k5_honigkuchen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Glas Honig, eine Schale Mehl, drei Eier, ein Stück Butter, ein Schälchen braunes Lebkuchengewürz, ein kleines Schälchen weißes Natron, eine leere Kastenform. Keine Hände
+2. k5_honigkuchen_waermen.png: Eine Hand rührt mit einem Holzlöffel in einem kleinen Topf, in dem goldener Honig und schmelzende Butter ruhig und ohne Blasen liegen
+3. k5_honigkuchen_ruehren.png: Zwei Hände rühren mit einem Holzlöffel einen zähen braunen Honigteig in einer blau gemusterten Keramikschüssel, daneben eine leere Eierschale
+4. k5_honigkuchen_form.png: Zwei Hände füllen zähen braunen Teig aus der blau gemusterten Schüssel in eine gefettete Kastenform, die Form wird nur gut halb voll
+5. k5_honigkuchen_backen.png: Eine Hand sticht ein Holzstäbchen in einen dunkelbraunen Kuchen in der Kastenform, die andere hält die Form mit einem Topflappen
+6. k5_honigkuchen_kocht.png: Blick schräg von oben in einen kleinen Topf: dunkelbrauner, angebrannter Honig kocht wild sprudelnd mit Rauch. Keine Hände
+7. k5_quiche_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale Mehl, ein Stück Butter, drei Eier, ein Kännchen Sahne, ein Stück Käse, eine Zwiebel, ein Schälchen Salz, ein Körbchen Maronenröhrlinge, eine leere runde Backform. Keine Hände
+8. k5_quiche_kneten.png: Zwei Hände kneten rasch einen hellen Mürbteig mit Butterstückchen auf einem bemehlten Holzbrett
+9. k5_quiche_braten.png: Eine gusseiserne Pfanne mit gut gebräunten Pilzscheiben und Zwiebelwürfeln, eine Hand wendet sie mit einem Holzlöffel
+10. k5_quiche_form.png: Zwei Hände verteilen gebratene Pilze auf einem rohen Teigboden mit hochgezogenem Rand in einer runden Backform
+11. k5_quiche_guss.png: Zwei Hände gießen aus einem Krug eine hellgelbe Eiersahne mit geriebenem Käse über die Pilze in der runden Backform mit Teigrand
+12. k5_quiche_roh.png: Ein roher Teigboden in einer runden Backform, obendrauf liegen rohe weißliche Pilzscheiben in einer kleinen Wasserpfütze. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie229_Pilzkorb.zip
