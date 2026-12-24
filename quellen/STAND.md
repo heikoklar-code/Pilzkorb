@@ -15,6 +15,7 @@ Zuletzt geändert: 24.12.2026
 
 ## Offen
 - Naturkunde Stufe 5: Artenliste bestätigt (`konzept/Arten_Stufe5bis7.md`). Fakten fertig: 5 von 40 (Pilze), noch nicht in `bauen.py`/`index.html`.
+  - Kräuter Stufe 5: Fakten fertig und geprüft (24.12.), noch nicht in `bauen.py`.
 - Heilkunde Stufe 5: Entwurf in `quellen/werkstatt/heilkunde/` (12 Texte, Bilder vorhanden), wartet auf Durchsicht und Einbau.
 - wissenshof.de läuft mit r39 (Paket am 24.12. hochgeladen, gebaut aus Commit 436b810).
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
