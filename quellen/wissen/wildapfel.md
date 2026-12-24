@@ -41,17 +41,17 @@ Quellen: LWF Wissen 73, Aas (Licht- bis Halbschattbaumart, konkurrenzschwach; Vo
 Quellen: LWF Wissen 73, Aas (Tabelle 1: Blütenbecher und Kelchblätter beim Wildapfel kahl, beim Kulturapfel dicht behaart; mehrere Merkmale verwenden; Hybridisierung und Introgression, auch molekulare Marker nicht immer eindeutig; Wildbirne mit markanten Sprossdornen, beim Wildapfel keine echten Dornen, sondern spitz zulaufende Kurztriebe); LfULG Sachsen „Der Wildapfel“ (eindeutige Bestimmung oft nur mit genetischer Analyse).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Wildapfel ist **einer der Vorfahren** unserer Gartenäpfel. Der Gartenapfel stammt ursprünglich aus **Mittelasien**. In Europa wurde er immer wieder mit dem Wildapfel **gekreuzt**. Darum steckt viel Wildapfel in unseren Apfelsorten.
+1. Der Wildapfel ist **einer der Vorfahren** unserer Gartenäpfel. Der Gartenapfel stammt vor allem aus **Mittelasien**. In Europa wurde er immer wieder mit dem Wildapfel **gekreuzt**. Darum steckt viel Wildapfel in unseren Sorten.
    - Frage: Wie hängen Wildapfel und Gartenapfel zusammen?
    - ✔ Der Wildapfel hat viel Erbgut zu unseren Apfelsorten beigetragen. · ✘ Der Gartenapfel stammt vom Ahorn ab. · ✘ Sie haben gar nichts miteinander zu tun.
-2. **Apfelbäume** können sich **nicht selbst** befruchten. Sie brauchen den **Blütenstaub** eines anderen Apfelbaums. Steht ein seltener Wildapfel allein, kommt dieser Blütenstaub meist von **Gartenäpfeln** in der Nähe. So entstehen immer mehr **Mischlinge**, und der echte Wildapfel verschwindet langsam.
+2. Apfelbäume können sich **nicht selbst** befruchten. Steht ein Wildapfel allein, kommt der **Blütenstaub** meist von **Gartenäpfeln** in der Nähe. So entstehen immer mehr **Mischlinge**.
    - Frage: Warum bedrohen Gartenäpfel den Wildapfel?
    - ✔ Ihr Blütenstaub kreuzt sich ein, so entstehen Mischlinge. · ✘ Sie fressen ihm die Blätter weg. · ✘ Sie stechen ihn mit Dornen.
-3. Die Blüten im Frühling sind **Futter** für Bienen und andere Insekten, die sie **bestäuben**. Die Früchte im Herbst sind **Futter** für Wild und Vögel. Ein Wildapfel am Waldrand ist darum für viele Tiere wertvoll.
-   - Frage: Wem nützt ein Wildapfel am Waldrand?
-   - ✔ Insekten im Frühling und Wild und Vögeln im Herbst · ✘ nur den Menschen, die Tiere meiden ihn · ✘ niemandem, er ist giftig
+3. Die meisten Vorkommen in Deutschland sind **winzig**, oft nur **5 bis 10 Bäume**. Bei etwa **vier von fünf** Vorkommen wächst **kein Nachwuchs** von selbst nach. Die Bestände werden **immer älter**.
+   - Frage: Was ist das größte Problem vieler Wildapfel-Vorkommen?
+   - ✔ Sie sind sehr klein und haben keinen Nachwuchs. · ✘ Es wachsen zu viele junge Bäume. · ✘ Die Bäume tragen nie Blüten.
 
-Quellen: LWF Wissen 73, Aas (Kulturapfel vor allem aus Malus sieversii aus Zentralasien domestiziert, nach Einführung in Europa erheblicher Beitrag von M. sylvestris, M. domestica dem Wildapfel genetisch ähnlicher als M. sieversii; Apfelbäume selbstinkompatibel, Bestäubung durch Insekten, Wildäpfel oft isoliert und durch Pollen von Kulturäpfeln bestäubt); SDW, Faltblatt „Der Wildapfel“ (Bestäubung durch Insekten; Früchte als Wildfutter).
+Quellen: LWF Wissen 73, Aas (Gartenapfel aus Zentralasien, Beitrag des Wildapfels, selbstunverträglich, Pollen von Kulturäpfeln) und „Verbreitung, Genetik und Erhaltungsstrategien des Wildapfels“ (47 Prozent der Vorkommen mit 5 bis 10 Bäumen, bei rund 80 Prozent keine natürliche Verjüngung, Bestände überaltert).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Roh sind Wildäpfel **kaum genießbar**. **Gedörrt oder gekocht** schmecken sie aber gut. Sie enthalten viel **Geliermittel** (Pektin) und helfen darum, Marmelade **fest** zu machen. Wie man sie verarbeitet, erfährst du im **Kochbuch**.
@@ -80,16 +80,16 @@ Quellen: LWF Wissen 73, Aas (roh kaum genießbar, gedörrt oder gekocht schmackh
 Quellen: LWF Wissen 73, Aas (in vielen Regionen verwilderte Kulturäpfel weit häufiger als echte Wildäpfel; Wildapfel-Früchte max. 4 cm, Kulturapfel über 4 cm und süß; anhaltende Introgression beeinträchtigt die genetische Identität); Wikipedia „Holzapfel“ (Name, „Holz“ für Wald); Stiftung Warentest „Dörrautomaten im Test: Gut Ding will Weile haben“ (Wasserentzug nimmt Schimmel die Lebensgrundlage; Probe im Beutel: beschlägt er, nachtrocknen; ältere Vorräte auf Schimmel prüfen). Als kleine Beigabe: Der Wildapfel war **Baum des Jahres 2013**.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In **Bayern** steht der Wildapfel auf der Roten Liste als **„gefährdet“**. ⚠ In anderen Ländern und auf der deutschen Liste ist er verschieden eingestuft, teils nur auf der **Vorwarnliste**, teils **stark gefährdet**. Sicher ist: Echte Wildäpfel sind **sehr selten**.
+1. Forscher haben in Deutschland **244 Vorkommen** mit zusammen rund **5600 Bäumen** erfasst, 8 von 10 gelten als **bedroht**. In **Bayern** sind es nur wenige Dutzend Bäume, die größten Reste an der **Lechmündung**.
    - Frage: Wie steht es um den Wildapfel in Deutschland?
-   - ✔ Echte Wildäpfel sind sehr selten und vielerorts gefährdet. · ✘ Er ist der häufigste Baum in jedem Wald. · ✘ Er ist ausgestorben und kommt nicht mehr vor.
-2. Kennst du einen alten Apfelbaum am Waldrand mit **kleinen, sauren** Äpfeln und **kahlen** Blättern? **Melde** ihn dem **Forstamt** oder einer **Naturschutzgruppe**. Fachleute können prüfen, ob es ein echter Wildapfel ist, und ihn **erhalten**.
-   - Frage: Was tust du, wenn du einen möglichen echten Wildapfel findest?
-   - ✔ ihn dem Forstamt oder einer Naturschutzgruppe melden · ✘ ihn fällen, damit Platz für Fichten ist · ✘ ihn sofort mit einem Gartenapfel veredeln
-3. Wildäpfel brauchen **Licht**. Förster helfen ihnen, indem sie **bedrängende Nachbarbäume** vorsichtig entnehmen. Wer einen Wildapfel im Garten oder am Feldrand hat, lässt ihn **stehen** und gibt ihm Platz.
-   - Frage: Wie hilft man einem Wildapfel, der im Wald zugewachsen ist?
-   - ✔ Man gibt ihm Licht, indem man Nachbarbäume vorsichtig entnimmt. · ✘ Man pflanzt dicht daneben schnell wachsende Fichten. · ✘ Man schneidet ihm alle Äste ab.
+   - ✔ Es gibt nur wenige, meist bedrohte Vorkommen. · ✘ Er ist der häufigste Baum in jedem Wald. · ✘ Er ist ausgestorben.
+2. Ob ein Baum **echt wild** ist, prüfen Fachleute am **Erbgut**. Bei einer Untersuchung von 783 Bäumen war etwa **jeder achte** ein Kulturapfel oder nahe dran, manche waren sogar **Wildbirnen**. Findest du einen Baum mit **kleinen, sauren** Äpfeln und **kahlen** Blättern, **melde** ihn dem **Forstamt** oder einer Naturschutzgruppe.
+   - Frage: Du findest einen möglichen echten Wildapfel. Was ist richtig?
+   - ✔ melden, damit Fachleute ihn am Erbgut prüfen können · ✘ selbst sicher bestimmen und sofort Zweige abschneiden · ✘ fällen, damit Platz für Fichten ist
+3. Wildäpfel werden etwa **100 Jahre** alt und brauchen **Licht**. Förster nehmen **bedrängende Nachbarbäume** vorsichtig heraus. Zur Rettung zieht man Nachkommen geprüfter Bäume auch in **Erhaltungsplantagen**, in Bayern in Laufen und Übersee.
+   - Frage: Wie hilft man seltenen Wildäpfeln?
+   - ✔ Licht schaffen und Nachkommen in Erhaltungsplantagen ziehen · ✘ dicht daneben schnell wachsende Fichten pflanzen · ✘ alle Äste absägen
 
-Quellen: LWF Wissen 73, Aas (Rote Liste Bayern Kategorie 3 „gefährdet“, LfU 2003; konkurrenzschwach, forstlich kaum gefördert, braucht dringend Schutz); Rote-Liste-Zentrum, Eintrag „Malus sylvestris“ (Deutschland: Vorwarnliste); NW-FVA, Poster „Baum des Jahres 2013: Wildapfel“ (sehr selten, stark gefährdet); LfULG Sachsen „Der Wildapfel“ (Erfassung und Erhaltung von Vorkommen). ⚠ Die Einstufung ist je nach Liste und Bundesland verschieden.
+Quellen: LWF Wissen 73 „Verbreitung, Genetik und Erhaltungsstrategien des Wildapfels in Deutschland und in Bayern“ (244 Vorkommen, 5641 Bäume, 81 Prozent bedroht, Lechmündung, Gentest an 783 Bäumen, 12 Prozent kulturnah, Verwechslung mit Wildbirne, Erhaltungsplantagen Laufen und Übersee) und Aas (etwa 100 Jahre, Lichtbedarf).
 
-(Alle Stufen geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

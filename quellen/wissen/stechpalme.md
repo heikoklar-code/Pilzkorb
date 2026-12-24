@@ -41,55 +41,55 @@ Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“ (Blüte Mai bis Anfang Jun
 Quellen: LWF Wissen 85 (zweihäusig, Blattformen); vorhandene Datei `eibe.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ihre **Blüten** ernähren Bienen, ihre **Beeren** im Winter **Vögel** wie Drosseln.
-   - Frage: Wer profitiert von den Winterbeeren?
-   - ✔ Vögel wie Drosseln · ✘ Menschen als Obst · ✘ Fische
-2. Vögel vertragen die Beeren und **tragen die Samen** weiter. Für Menschen bleiben sie **giftig**.
-   - Frage: Gilt das auch für Menschen?
-   - ✔ Nein, für Menschen bleiben sie giftig. · ✘ Ja, was Vögel fressen, ist immer essbar. · ✘ Ja, gekocht.
-3. Das **dichte grüne Laub** bietet Vögeln im Winter **Schutz** und Nistplätze.
-   - Frage: Warum mögen Vögel die Stechpalme?
-   - ✔ Sie bietet im Winter Deckung. · ✘ Sie wärmt wie ein Ofen. · ✘ Sie hält Katzen fern wie ein Wall ohne Lücken.
+1. Die Beeren hängen von **August** bis in den **April oder Mai**. Vögel fressen sie meist erst im **Hoch- und Spätwinter**, wenn anderes knapp wird, und verbreiten die Samen mit ihrem Kot. **Misteldrosseln** verteidigen manchmal schon früh „ihren“ Strauch.
+   - Frage: Wann fressen die Vögel die Beeren meist?
+   - ✔ erst im Hoch- und Spätwinter, wenn anderes knapp ist · ✘ sofort im August, bevor sie reif sind · ✘ nie, Vögel meiden sie ganz
+2. Die Stacheln sind ein **Schutz gegen Fraß**: Unten sind die Blätter hart, wellig und spitz, **oben** oft glatt. Wird die Pflanze **abgebissen**, treibt sie mit **besonders vielen Stachelblättern** nach.
+   - Frage: Was passiert, wenn Tiere eine Stechpalme abfressen?
+   - ✔ Der neue Austrieb hat mehr Stachelblätter. · ✘ Sie bildet nur noch Nadeln. · ✘ Sie verliert für immer alle Stacheln.
+3. Helle Gänge und Flecken im Blatt stammen oft von der winzigen **Ilex-Minierfliege**. Ihre Larve lebt und überwintert **im Blatt**. **Blaumeisen** picken die Gänge auf und holen sich die Larven, in einer Untersuchung 25 bis 50 von 100.
+   - Frage: Wer lebt in den Fraßgängen im Stechpalmenblatt?
+   - ✔ die Larve der Ilex-Minierfliege · ✘ eine junge Kreuzspinne · ✘ der Borkenkäfer der Fichte
 
-Quellen: LWF Wissen 85 (Tierökologie); allgemeine Regel zu Vogelfraß und Giftigkeit.
+Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“: Schmidt „Die Stechpalme aus tierischer Sicht“ (Früchte August/September bis April/Mai, Fraß im Hoch- und Spätwinter, Misteldrossel, Ilex-Minierfliege, Blaumeise) und Aas „Stechpalme: Verbreitung, Morphologie, Ökologie“ (Stacheln als Fraßschutz, Neuaustrieb nach Verbiss stachliger).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Hat ein **Kind** Beeren gegessen: **Reste entfernen**, etwas **Wasser** geben, **Giftnotruf** anrufen.
-   - Frage: Was tust du, wenn ein Kind Beeren gegessen hat?
-   - ✔ Reste entfernen und den Giftnotruf anrufen · ✘ abwarten ohne Anruf · ✘ zum Erbrechen zwingen
-2. **Kein Erbrechen auslösen**. Merke: **wie viele**, **wann** und **wer**.
-   - Frage: Was merkst du dir für den Anruf?
-   - ✔ Menge, Zeit und wer betroffen ist · ✘ die Farbe des Himmels · ✘ den Namen des Nachbarn
-3. Beschwerden sind meist **Übelkeit, Erbrechen, Bauchweh** und Durchfall. Bei starken Zeichen die **112**.
-   - Frage: Welche Beschwerden sind typisch?
-   - ✔ Übelkeit, Erbrechen, Bauchweh · ✘ Haarausfall nach einem Tag · ✘ sofort lahme Beine
+1. Hat ein **Kind** Beeren gegessen: Reste aus dem Mund holen und in **kleinen Schlucken Wasser, Tee oder Saft** geben, **keine Milch** (sie kann die Aufnahme von Giften beschleunigen). Dann den **Giftnotruf** anrufen, zum Beispiel Bonn **0228 19240**.
+   - Frage: Was gibst du einem Kind, das Beeren gegessen hat?
+   - ✔ kleine Schlucke Wasser, Tee oder Saft und den Giftnotruf anrufen · ✘ viel Milch als Gegengift und abwarten · ✘ Salzwasser, bis es erbricht
+2. **Kein Erbrechen auslösen**, weder mit dem Finger noch mit **Salzwasser**. Beim Anruf wird gefragt: **Was, wann, wie viel, wer**, wie **schwer** das Kind ist und wie es ihm geht.
+   - Frage: Was gehört zu den Fragen beim Giftnotruf?
+   - ✔ was, wann und wie viel gegessen wurde und wie schwer das Kind ist · ✘ welche Farbe die Haustür hat · ✘ wie alt der Strauch ist
+3. Typisch sind **Übelkeit, Erbrechen und Bauchweh**, bei größeren Mengen auch Durchfall, Kreislaufprobleme oder **Schläfrigkeit**, dann **112**. Auch **Hunde, Katzen, Kaninchen und Pferde** reagieren empfindlich: **Tierarzt** anrufen.
+   - Frage: Dein Hund hat viele Stechpalmenbeeren gefressen. Was tust du?
+   - ✔ den Tierarzt anrufen, Hunde reagieren empfindlich · ✘ nichts, für Tiere sind die Beeren harmlos · ✘ ihm Salzwasser einflößen
 
-Quellen: Giftzentrale Bonn und Stiftung Kindergesundheit (aus der Websuche); Apotheken Umschau zur Ersten Hilfe bei Pflanzen.
+Quellen: Giftzentrale Bonn, Ratgeber „Vergiftungsunfälle bei Kindern“ (Flüssigkeit in kleinen Schlucken, keine Milch, kein Erbrechen, kein Salzwasser, Fragen beim Anruf, Notruf 0228 19240); gartenjournal.net „Stechpalme: giftig“ (Giftstoffe, Beschwerden, empfindliche Haustiere).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Zu **Weihnachten** nutzte man die Zweige als Schmuck. Prüfen: Im Haus sind **Beeren für Kinder und Haustiere** erreichbar. Also hoch hängen.
+1. Weil hier keine Palmen wachsen, trug man am **Palmsonntag** Stechpalmenzweige, daher der Name. Auch als **Weihnachtsschmuck** sind sie seit Jahrhunderten beliebt. Prüfen: Im Haus hängen sie **hoch**, unerreichbar für **Kinder und Haustiere**. Im Garten pflanzt man sie nicht dort, wo kleine Kinder spielen.
    - Frage: Worauf achtest du bei Stechpalmenschmuck?
-   - ✔ unerreichbar für Kinder und Haustiere · ✘ auf dem Fußboden verteilen · ✘ in die Obstschale legen
+   - ✔ unerreichbar für Kinder und Haustiere aufhängen · ✘ auf dem Fußboden verteilen · ✘ in die Obstschale legen
 2. Alte Meinung: **„Vögel fressen sie, also ist sie gut.“** Falsch. Vögel vertragen anderes als wir.
-   - Frage: Ist eine Vogelbeere für uns sicher?
+   - Frage: Ist eine Beere für uns sicher, weil Vögel sie fressen?
    - ✔ Nein, das ist kein Beweis. · ✘ Ja, immer. · ✘ Ja, im Winter.
-3. Das Holz ist **sehr hart und hell**. Man nahm es früher für **Drechselarbeiten** und Griffe.
-   - Frage: Wofür nahm man das harte Holz?
-   - ✔ für Griffe und Drechselarbeiten · ✘ für Boote auf hoher See · ✘ für Papier
+3. Das Holz ist **schwer, dicht** und gelblich und lässt sich **schön polieren**. Schwarz gebeizt ersetzte es das teure **Ebenholz**. Man machte daraus Einlegearbeiten, Peitschenstiele und **Spazierstöcke**, auch Goethe hatte einen.
+   - Frage: Welches teure Holz ersetzte schwarz gebeiztes Stechpalmenholz?
+   - ✔ Ebenholz · ✘ Balsaholz · ✘ Kork
 
-Quellen: LWF Wissen 85 (Verwendung, Holz). Der Schmuckbrauch ist allgemein bekannt.
+Quellen: LWF Wissen 85, Wauer „Stechpalme: verehrt, geschätzt, vielseitig verwendet“ (Palmsonntag, Weihnachtsschmuck, dichtes polierfähiges Holz, Ebenholzersatz, Intarsien, Peitschenstiele, Goethes Wanderstock).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In Deutschland ist sie **besonders geschützt**. **Wild** darf man **keine Zweige** abschneiden und nichts ausgraben.
-   - Frage: Darfst du wilde Zweige für den Advent schneiden?
-   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, so viele ich will. · ✘ Ja, nur die mit Beeren.
-2. Für Schmuck kauft man Zweige aus der **Gärtnerei** oder schneidet im **eigenen Garten**.
-   - Frage: Woher nimmst du Zweige richtig?
-   - ✔ aus dem Garten oder der Gärtnerei · ✘ aus dem Wald · ✘ aus dem Naturschutzgebiet
-3. Pflanze eine weibliche und eine männliche Stechpalme für Beeren und Vögel, aber **nicht dort, wo kleine Kinder** spielen.
-   - Frage: Wo pflanzt du sie nicht?
-   - ✔ wo kleine Kinder spielen · ✘ am Rand des eigenen Gartens · ✘ in einer Vogelhecke ohne Spielplatz
+1. Nach jahrhundertelanger **Übernutzung** wurde die Stechpalme **1935** unter Schutz gestellt und ist heute **besonders geschützt**. **Wild** darfst du keine Zweige abschneiden und nichts ausgraben. Schmuck kommt aus dem **eigenen Garten** oder der **Gärtnerei**.
+   - Frage: Woher nimmst du Stechpalmenzweige richtig?
+   - ✔ aus dem eigenen Garten oder der Gärtnerei · ✘ aus dem Wald, so viele man will · ✘ aus dem Naturschutzgebiet
+2. Sie wird bis **300**, höchstens etwa 500 Jahre alt. Liegt ein unterer Ast am Boden, kann er **Wurzeln schlagen** (**Absenker**) und zu einer eigenen Pflanze werden. So entstehen dichte Gruppen, die alle **dieselbe Pflanze** sind.
+   - Frage: Wie entsteht oft ein dichtes Stechpalmen-Gebüsch?
+   - ✔ Untere Äste schlagen Wurzeln und werden zu neuen Pflanzen. · ✘ Alle Pflanzen kommen aus einer einzigen Beere im selben Jahr. · ✘ Vögel stecken Zweige in den Boden.
+3. Sie braucht **milde Winter**: Ihre Grenze liegt etwa dort, wo der **Januar** im Mittel **−0,5 °C** hat. In Dänemark ist sie seit 1960 nach Osten gewandert. ⚠ Ob allein durch das Klima oder auch aus Gärten, ist nicht sicher.
+   - Frage: Was begrenzt die Verbreitung der Stechpalme vor allem?
+   - ✔ kalte Winter · ✘ zu viel Regen im Sommer · ✘ fehlende Ameisen
 
-Quellen: Bundesartenschutzverordnung (Ilex aquifolium besonders geschützt; bestätigt durch LWG und LWF Bayern); NABU „Mit Giftpflanzen leben lernen“.
+Quellen: Bundesartenschutzverordnung (Ilex aquifolium besonders geschützt); LWF Wissen 85: Wauer (Übernutzung, Schutz 1935), Aas (Alter, Absenker und Klone), Ewald „Ausbreitung von Ilex aquifolium“ (Januar-Isotherme −0,5 °C, Ausbreitung in Dänemark, Herkunft aus Gärten möglich).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

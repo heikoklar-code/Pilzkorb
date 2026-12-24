@@ -41,30 +41,30 @@ Quellen: LWF Wissen 42 „Die Schwarzerle: Dendrologische Anmerkungen“ (Stando
 Quellen: Wikipedia „Grau-Erle“ (Blätter zugespitzt, unterseits graugrün, jung grau-filzig, nicht klebrig; Rinde hellgrau, glatt; montan an Gebirgsbächen, auf Kies und Schotter); LWF Wissen 42 „Die Schwarzerle“ (Grauerle ersetzt die Schwarzerle hochmontan; „Roterle“ nach dem roten Holz frisch geschnittener Erlen); LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“ (Teerflecken am Stammfuß, kleine vergilbte Blätter); vorhandene Datei `haselnuss.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. An den Wurzeln der Erle sitzen kleine **Knöllchen**. Darin leben **Bakterien**, die **Stickstoff aus der Luft** binden. So düngt sich die Erle **selbst** und kann auch auf armem Boden wachsen. Ihr Laub verrottet schnell und bringt diesen Dünger in den Boden.
-   - Frage: Was leistet die Erle mit ihren Wurzelknöllchen?
-   - ✔ Sie holt sich mit Bakterien Stickstoff aus der Luft. · ✘ Sie speichert darin Wasser für den Sommer. · ✘ Darin wohnen Ameisen, die sie beschützen.
-2. Erlen **verklammern das Ufer** mit einem dichten Wurzelwerk, teils über **vier Meter** lang. So spült das Hochwasser das Ufer nicht so leicht weg. Ihr Schatten hält das Wasser im Sommer **kühl**. Davon profitieren Fische wie die **Bachforelle**.
-   - Frage: Wie hilft die Erle dem Bach?
-   - ✔ Ihre Wurzeln halten das Ufer fest, ihr Schatten kühlt das Wasser. · ✘ Sie trinkt den Bach im Sommer leer. · ✘ Sie macht das Wasser salzig.
-3. Im Winter fressen **Erlenzeisige** und andere Finken die Samen aus den Erlenzäpfchen. Die Erlen-**Wurzelhalsfäule** (Phytophthora) dagegen ist eine Krankheit, deren Sporen **im Wasser schwimmen**. Darum breitet sie sich **bachabwärts** aus.
-   - Frage: Warum breitet sich die Wurzelhalsfäule der Erle bachabwärts aus?
-   - ✔ Ihre Sporen schwimmen im Wasser. · ✘ Erlenzeisige tragen sie im Schnabel. · ✘ Sie fliegt nur gegen den Wind.
+1. An den Wurzeln sitzen **korallenartige Knöllchen**, die bis zu **apfelgroß** werden. Darin leben Bakterien namens **Frankia**, die **Stickstoff aus der Luft** binden. Auf armen Böden bildet die Erle deutlich **mehr** davon. In gesunden Erlenwäldern auf nassem Boden kommen so bis über **70 kg** Stickstoff je Hektar und Jahr in den Boden.
+   - Frage: Was tut die Erle auf einem Boden mit wenig Stickstoff?
+   - ✔ Sie bildet mehr Wurzelknöllchen mit Stickstoff-Bakterien. · ✘ Sie wirft alle Wurzeln ab. · ✘ Sie holt sich Stickstoff aus dem Bachwasser mit den Blättern.
+2. Die meisten Bäume ziehen vor dem Herbst Nährstoffe aus den Blättern zurück. Die Erle wirft ihre Blätter **grün** ab, noch **voller Stickstoff**. Dieses Laub **verrottet sehr schnell** und düngt so Boden und Nachbarpflanzen.
+   - Frage: Warum fällt das Erlenlaub oft noch grün vom Baum?
+   - ✔ Die Erle zieht den Stickstoff kaum zurück, das Laub düngt den Boden. · ✘ Die Blätter sind immer krank. · ✘ Im Herbst fehlt ihr die Sonne zum Gelbfärben.
+3. Erlen **verklammern das Ufer** mit ihrem Wurzelwerk, teils über **vier Meter** lang, und ihr Schatten hält das Wasser **kühl**. Ein **Gehölzstreifen** hält außerdem Dünger und Erde von den Feldern zurück. An Bächen gibt es einen gesetzlichen **Gewässerrandstreifen**. ⚠ Wie breit er ist, regeln die Länder zum Teil anders.
+   - Frage: Was leistet ein Erlenstreifen am Bach?
+   - ✔ Er hält das Ufer fest, kühlt das Wasser und filtert Stoffe von den Feldern. · ✘ Er macht das Wasser warm und schnell. · ✘ Er verhindert, dass Fische laichen.
 
-Quellen: LWF Wissen 42 „Die Schwarzerle: Dendrologische Anmerkungen“ (Symbiose mit Frankia, Luftstickstoff; leicht abbaubare Laubstreu, bis über 70 kg Stickstoff je Hektar und Jahr) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (Uferbefestigung, Wurzeln teils über vier Meter, Beschattung des Wassers); Universität Göttingen „Schwarzerle: Biologie und Ökologie“; Wikipedia „Schwarz-Erle“ (Fruchtzapfen als Winterfutter für Finken); LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“ (bewegliche Sporen im Wasser, Schäden flussabwärts).
+Quellen: LWF Wissen 42, „Die Schwarzerle: Dendrologische Anmerkungen“ (Knöllchen bis Apfelgröße, Frankia, mehr auf stickstoffarmen Böden, über 70 kg je ha und Jahr, grün abgeworfenes, leicht abbaubares Laub) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (Uferbefestigung, Wurzeln teils über vier Meter, Beschattung, Puffer gegen Stoffeinträge); Wasserhaushaltsgesetz § 38.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Erlenholz hält **unter Wasser** fast so lange wie Eiche. Darum stehen Teile von **Venedig und Amsterdam** auf Erlenpfählen. An der Luft, im **Wechsel von nass und trocken** oder in der Erde **fault** es aber schnell.
+1. Erlenholz hält **ständig unter Wasser** fast so lange wie Eiche. Darum stehen Teile von **Venedig und Amsterdam** auf Erlenpfählen. Bei Erdkontakt oder im **Wechsel von nass und trocken** **fault** es aber schnell.
    - Frage: Wo hält Erlenholz besonders lange?
    - ✔ ständig unter Wasser · ✘ als Zaunpfahl in der Erde · ✘ im Wechsel von Regen und Sonne
-2. **Erlenspäne** und Erlenholz sind beliebt zum **Räuchern**, zum Beispiel von **Forellen**. Man nimmt nur **trockenes, unbehandeltes** Holz, nie lackiertes oder gestrichenes.
+2. Beim Trocknen **reißt und wirft** sich Erle kaum. Dafür **verstockt** sie leicht (das Holz wird fleckig und mürbe). Darum fällt man sie **im Winter**, sägt sie **rasch** auf und lagert sie **luftig unter Dach**, mit geschützten Stirnseiten.
+   - Frage: Wie behandelst du frisches Erlenholz richtig?
+   - ✔ im Winter fällen, rasch aufsägen, luftig und überdacht lagern · ✘ monatelang als ganzer Stamm im Gras liegen lassen · ✘ in einer Plastikfolie dicht einpacken
+3. **Erlenspäne** sind beliebt zum **Räuchern**, zum Beispiel von **Forellen**. Man nimmt nur **trockenes, unbehandeltes** Holz, nie lackiertes oder gestrichenes.
    - Frage: Welches Holz nimmst du zum Räuchern?
    - ✔ trockenes, unbehandeltes Erlenholz · ✘ alte, lackierte Bretter · ✘ gestrichene Zaunlatten
-3. Das Holz ist **leicht, weich und gut zu bearbeiten** und „arbeitet“ nach dem Trocknen kaum. Daraus macht man **Möbel, Spielzeug, Bauklötze** und früher **Holzschuhe**. In Westfalen hieß die Erle darum „Holschenboom“, Holzschuhbaum.
-   - Frage: Was machte man früher oft aus Erlenholz?
-   - ✔ Holzschuhe · ✘ Werkzeugstiele für schwere Äxte · ✘ Dachschindeln für die Berge
 
-Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und Verwendung“ (unter Wasser ungewöhnlich hohe, der Eiche nicht viel nachstehende Dauerhaftigkeit; Amsterdam und Venedig teils auf Erlenpfählen; bei Erdkontakt und Wechsel geringe Dauerhaftigkeit; Möbel, Spielzeug, Holzschuhe, „Holschenboom“; Räucherspäne; gutes Stehvermögen); vorhandene Datei `bachforelle.md` (Räuchern).
+Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und Verwendung“ (unter Wasser sehr dauerhaft, Venedig und Amsterdam; bei Erdkontakt gering; reißt und wirft nicht, verstockt leicht; Winterfällung, rascher Einschnitt, luftige Lagerung; Räucherspäne); vorhandene Datei `bachforelle.md`.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. An Bächen wurden Erlen seit alters **„auf den Stock gesetzt“**: Man sägte sie knapp über dem Boden ab und nutzte das Holz als **Brennholz**. Die Erle **schlägt aus dem Stumpf wieder aus** und wächst rasch nach. Außerhalb des Waldes ist das nur **vom 1. Oktober bis Ende Februar** erlaubt.
@@ -80,16 +80,16 @@ Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und V
 Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald, Auf-den-Stock-Setzen, gutes Stockausschlagvermögen) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (an Gewässern noch heute zur Brennholzgewinnung auf den Stock gesetzt); Bundesnaturschutzgesetz § 39 Abs. 5 Satz 1 Nr. 2 (Verbot vom 1. März bis 30. September); Schutzgemeinschaft Deutscher Wald, Steckbrief „Schwarzerle“ (Regierungspräsidium Freiburg: dunkle Rinde früher zum Färben von Leder); ARTECHNE (Universität Utrecht) „Das Farbbüechlin“, Codex 431, 1550 bis 1600 (schwarze Farbe aus Erlenrinde mit Hammerschlag und Eisenfeilspänen); Wikipedia „Schwarz-Erle“ (Rinde zum Gerben; frisch geschnittenes Holz verfärbt sich durch Oxidation rot; Volksglaube Hexen und Teufel).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Siehst du an Erlen am Bach **schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine absterbende Krone, kann das die **Wurzelhalsfäule** sein. Melde es dem **Forstamt** oder dem Gewässer-Unterhalter. Der Erreger kam vermutlich mit **kranken Pflanzen aus Baumschulen**. Darum nur **geprüfte** Erlen an Bäche pflanzen.
-   - Frage: Was tust du, wenn Erlen am Bach Teerflecken am Stammfuß haben?
-   - ✔ dem Forstamt oder dem Gewässer-Unterhalter melden · ✘ die Flecken mit Farbe überstreichen · ✘ Zweige davon an einen anderen Bach pflanzen
-2. Ein Streifen mit **Bäumen und Büschen am Ufer** schützt den Bach: Er hält **Dünger und Erde** von den Feldern zurück, gibt Schatten und verbindet Lebensräume. Ufergehölze mit Erlen lässt man darum **stehen**. An Bächen gibt es einen gesetzlichen **Gewässerrandstreifen**. ⚠ Wie breit er ist, regeln die Bundesländer zum Teil anders.
-   - Frage: Warum lässt man die Erlen am Bachufer stehen?
-   - ✔ Sie filtern Dünger und Erde und schützen das Wasser. · ✘ Sie halten Fische vom Laichen ab. · ✘ Sie machen den Bach breiter.
-3. Wo der **Biber** wohnt, nagt er gern Erlen um. Das ist für die Erle meist kein Ende: Sie **treibt aus dem Stumpf wieder aus**, und an den neuen Biberteichen keimen bald **junge Erlen**. Biber sind **streng geschützt** und werden nicht gestört.
+1. **Schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine lichte Krone deuten auf die **Wurzelhalsfäule** (Phytophthora). Ihre Sporen **schwimmen im Wasser**, darum wandert die Krankheit **bachabwärts**. Melde befallene Erlen dem **Forstamt** oder dem Gewässer-Unterhalter. Der Erreger kam vermutlich mit **kranken Baumschul-Pflanzen**, darum pflanzt man nur **geprüfte** Erlen.
+   - Frage: Du siehst Teerflecken am Stammfuß von Erlen am Bach. Was ist richtig?
+   - ✔ melden, denn die Sporen wandern mit dem Wasser bachabwärts · ✘ die Flecken mit Farbe überstreichen · ✘ Zweige davon an einen anderen Bach pflanzen
+2. Der **Erlenbruchwald** steht auf Torf, das Grundwasser reicht **fast bis an die Oberfläche**, im Winter oft darüber. Keine andere Baumart wagt sich so weit ins Nasse. Dort leben Arten, die es **fast nur hier** gibt. Wer solchen Boden **entwässert**, zerstört diesen Lebensraum.
+   - Frage: Was zeichnet einen Erlenbruchwald aus?
+   - ✔ sehr nasser Torfboden mit eigenen Arten, die fast nur dort leben · ✘ trockener Sandboden mit vielen Buchen · ✘ eine Wiese, die jedes Jahr gemäht wird
+3. Wo der **Biber** wohnt, nagt er gern Erlen um. Das ist meist kein Ende: Sie **treibt aus dem Stumpf wieder aus**, und an neuen Biberteichen siedeln bald **junge Erlen**. Biber sind **streng geschützt** und werden nicht gestört.
    - Frage: Ein Biber hat eine Erle umgenagt. Was passiert mit der Erle?
-   - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer, die Art verschwindet. · ✘ Sie wächst nie wieder an diesem Bach.
+   - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer und die Art verschwindet. · ✘ Sie wächst nie wieder an diesem Bach.
 
-Quellen: LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“ (Merkmale; Einschleppung mit verseuchtem Pflanzgut vermutet; nur Pflanzmaterial aus überprüften Baumschulquartieren); waldwissen.net „Wurzelhalsfäule der Erle“; LWF Wissen 42, Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (Gehölzstreifen als Puffer und Filter gegen Stoffeinträge, Vernetzung) und „Pflanzengesellschaften“ (Stockausschlag nach Biberfraß, Besiedlung neuer Biberstandorte durch Erlen); Wasserhaushaltsgesetz § 38 (Gewässerrandstreifen, Länder dürfen abweichen); Bundesnaturschutzgesetz § 7 und § 44 (Biber streng geschützt, FFH-Anhang IV).
+Quellen: LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“; LWF Wissen 42 „Die Rolle der Schwarzerle in den Pflanzengesellschaften Mitteleuropas“ (Erlenbruch auf Torf, Grundwasser nah an der Oberfläche, eigene Artenausstattung, Stockausschlag nach Biberfraß, Besiedlung neuer Biberstandorte); Bundesnaturschutzgesetz § 7 und § 44.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
