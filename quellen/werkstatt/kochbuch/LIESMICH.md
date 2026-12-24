@@ -63,7 +63,7 @@ Kochangaben geprüft: 70 °C für 2 Minuten, eigenes Brett für rohes Fleisch (B
 Gemeldete Handgriffe: Fleisch in Stücke schneiden / würfeln · in Portionen anbraten · mit Flüssigkeit ablöschen · Zwiebel schneiden · Pilze putzen und schneiden · Brötchen einweichen und Hackteig kneten · Laib formen · Braten einreiben · begießen · Häute entfernen · Beize ansetzen · Soße binden · Gargrad prüfen (anschneiden, Thermometer, Gabelprobe).
 
 ### Stand Gruppe C1 (24.12.2026)
-6 Gerichte liegen in `muster/gerichte/`. 37 Bilder fehlen: `quellen/prompts/Serie201` bis `203_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent).
+6 Gerichte liegen in `muster/gerichte/`. 37 Bilder am 24.12. vom Nutzer freigegeben und bestellt (nicht noch einmal bestellen): Serie201 batch_6b2d02f1017081908f82acb51ad1b969, Serie202 batch_6b2d02f266888190bcdbeb083cf81b46, Serie203 batch_6b2d02f3406081908d48d375cc7fe3fe.
 Kochangaben geprüft: Sauerklee nur wenig (Oxalsäure, utopia.de), Waschen senkt das Fuchsbandwurm-Risiko nur, sicher ist Erhitzen (AOK).
 
 ### Stand Gruppe C2 (24.12.2026)
