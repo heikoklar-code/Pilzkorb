@@ -47,11 +47,11 @@ Quellen: NABU „Vogelporträt Star“; Museum für Naturkunde Berlin „Naturbl
 2. Seine **Jungen** bekommen vor allem **tierische Nahrung**. Ohne Insekten und Würmer geht es nicht.
    - Frage: Was brauchen junge Stare vor allem?
    - ✔ Insekten und Würmer · ✘ Brot · ✘ nur Kirschen
-3. Außerhalb der Brutzeit bilden Stare **große Schwärme** und schlafen oft im **Schilf**. Die Schwärme schützen vor Greifvögeln.
+3. Außerhalb der Brutzeit bilden Stare **große Schwärme** und schlafen oft im **Schilf**.
    - Frage: Wo schlafen große Starenschwärme oft?
    - ✔ im Schilf · ✘ in Mäuselöchern · ✘ auf dem Wasser schwimmend
 
-Quellen: NABU „Vogelporträt Star“; natur-in-nrw.de „Star“; Schutz im Schwarm (allgemeines Vogelwissen) ⚠
+Quellen: NABU „Vogelporträt Star“; natur-in-nrw.de „Star“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Ein **Starenkasten** braucht ein Flugloch von **45 mm**.
@@ -73,9 +73,9 @@ Quellen: NABU Bauanleitung „Starenkasten“; Plantura „Gemeiner Star“ (Nah
 2. „Stare gibt es **massenhaft**, sie brauchen keinen Schutz“ ist ein **Irrtum**. Sie gelten in Deutschland als **gefährdet**.
    - Frage: Wie steht es um den Star in Deutschland?
    - ✔ Er gilt als gefährdet. · ✘ Er wird immer häufiger. · ✘ Er ist nur eingeschleppt und unerwünscht.
-3. „Große Schwärme heißen, es gibt genug“ **täuscht**. Im Schwarm sammeln sich Vögel aus **großem Umkreis**.
-   - Frage: Zeigt ein großer Schwarm, dass alles gut ist?
-   - ✔ Nein, er sammelt Vögel von weit her. · ✘ Ja, immer. · ✘ Ja, ab 10 Vögeln.
+3. „Im Winter sind **alle** Stare im Süden“ stimmt **nicht**. Manche bleiben, und aus dem Norden kommen **Wintergäste**.
+   - Frage: Kann man im Winter bei uns Stare sehen?
+   - ✔ Ja, manche sind auch im Winter da. · ✘ Nein, niemals. · ✘ Nur im Käfig.
 
 Quellen: NABU „Vogelporträt Star“ (Bestandsrückgang); Plantura „Gemeiner Star“ (Rote Liste „gefährdet“); NABU „Starenkasten“
 

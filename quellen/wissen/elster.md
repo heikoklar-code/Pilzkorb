@@ -90,6 +90,6 @@ Quellen: NABU „Vogelporträt Elster“ und „Artenschutz Rabenvögel“; Univ
    - Frage: Was gibst du über die Elster weiter?
    - ✔ Sie ist klug und wird oft zu Unrecht beschuldigt. · ✘ Sie ist gefährlich für Menschen. · ✘ Sie stiehlt jeden Ring.
 
-Quellen: NABU „Artenschutz Rabenvögel“; Bundesjagdgesetz und Landesjagdgesetze ⚠; Bundesnaturschutzgesetz § 39
+Quellen: NABU „Artenschutz Rabenvögel“; Landesjagdgesetze ⚠; Bundesnaturschutzgesetz § 39
 
 (Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
