@@ -14,6 +14,8 @@
 - Nur bauen und schicken, wenn der Nutzer darum bittet, nicht nach jeder Änderung.
 - Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND` (STAND = letzter Commit mit dieser VER, damit nichts fehlt).
 
+- Abgleich mehrerer Geräte (24.12.2026): `spielstand.php` speichert auf wissenshof.de unter einem Code im Ordner `spielstaende/` (nie löschen oder überschreiben). Test mit `php -S`. Änderungen am gespeicherten Inhalt auch im Datenschutz nachführen.
+
 ## Bilder von ChatGPT
 - Bilder können auch direkt über die OpenAI-API erzeugt werden (24.12.2026): `python3 quellen/bilder_api.py ZIELORDNER PROMPTDATEI` (Wunsch des Nutzers: immer als Sammelauftrag in niedriger Qualität; Abholen mit `--holen`) (Schlüssel liegt in der Umgebung „Pilzkorb“). Kostet Geld des Nutzers: vorher Anzahl und ungefähre Kosten nennen und auf sein Ja warten. Ergebnisse ansehen, erst dann als WebP in `img/motive/` ablegen.
 - Immer schon den Prompt für die NÄCHSTE Bildserie mitliefern, bevor der Nutzer das Ergebnis der letzten Serie schickt.

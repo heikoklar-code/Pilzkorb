@@ -203,7 +203,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 <p id="bookTxt"></p>
 <div class="grid" id="bookGrid"></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
-<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Wissenshof%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm docBtn" type="button" data-recht="imp" style="margin-left:8px">§ Impressum und Datenschutz</button><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm saveBtn" id="stimmeBtn" type="button">🗣 Stimme wechseln</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
+<a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Wissenshof%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm docBtn" type="button" data-recht="imp" style="margin-left:8px">§ Impressum und Datenschutz</button><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="syBtn" type="button" hidden>🔄 Auf mehreren Geräten spielen</button><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm saveBtn" id="stimmeBtn" type="button">🗣 Stimme wechseln</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
@@ -2441,7 +2441,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-24r38';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-24r39';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -3722,9 +3722,10 @@ const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
 <p><b>Bilder:</b> Die Bilder wurden mit KI erstellt und sind keine Bestimmungshilfe.</p>
 <p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung. Die Namen der Aufnehmenden stehen im Fundbuch bei den Vögeln.</p>`;
 const ds=`<h2 id="rDs">Datenschutz</h2>
-<p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung, keine Werbung, keine Zählprogramme und keine Cookies.</p>
+<p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung mit Name oder E-Mail, keine Werbung, keine Zählprogramme und keine Cookies.</p>
 <h3>Wer ist verantwortlich?</h3><p>Die Person, die im Impressum genannt ist. Fragen zum Datenschutz an: ${impV(IMP.mail)}</p>
 <h3>Was auf deinem Gerät bleibt</h3><p>Dein Spielstand, deine Schriftgröße und der Entwurf einer Einsendung werden nur im Speicher deines Browsers auf deinem Gerät abgelegt. Wir sehen davon nichts. Du kannst alles löschen, indem du die Website-Daten im Browser löschst. Vorher kannst du deinen Spielstand im Fundbuch sichern.</p>
+<h3>Auf mehreren Geräten spielen (nur wenn du willst)</h3><p>Wenn du dir im Fundbuch einen Code erstellst, wird dein Spielstand zusätzlich auf unserem Webspace beim unten genannten Anbieter gespeichert, damit deine Geräte ihn abgleichen können. Gespeichert werden nur Spieldaten (zum Beispiel Punkte, Funde, Waldkarte) unter einer verschlüsselten Form deines Codes, ohne Namen, E-Mail-Adresse oder IP-Adresse. Rechtsgrundlage: Du willst diese Funktion nutzen (Art. 6 Abs. 1 lit. b DSGVO). Mit „Gespeicherten Stand löschen“ entfernst du ihn sofort. Stände, die gut ein Jahr lang nicht benutzt wurden, werden gelöscht, spätestens wenn danach jemand einen neuen Code erstellt.</p>
 <h3>Wenn du das Spiel aufrufst</h3><p>Das Spiel liegt bei: ${impV(IMP.host)} Wie bei jeder Website erhält der Anbieter dabei technisch nötige Angaben, zum Beispiel deine IP-Adresse, die Uhrzeit und die abgerufene Datei. Das ist nötig, damit das Spiel zu dir kommt und sicher läuft (Art. 6 Abs. 1 lit. f DSGVO). Schrift, Bilder und Töne kommen vom selben Ort, es gibt keine Verbindung zu anderen Anbietern. Nur wenn du selbst einen Link antippst, zum Beispiel zu xeno-canto.org, verlässt du das Spiel.</p>
 <h3>Mikrofon</h3><p>Das Mikrofon wird nur benutzt, wenn du bei „Dein Wissen teilen“ auf „Aufnahme starten“ tippst. Die Aufnahme bleibt auf deinem Gerät, bis du sie selbst verschickst.</p>
 <h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Das gilt genauso für Verbesserungen, die du über den kleinen Bleistift im Fundbuch schickst.</p>
@@ -3757,7 +3758,7 @@ $('impFile').addEventListener('change',e=>{const f=e.target.files[0];e.target.va
   say(`Spielstand geladen: <b>${st.score} Punkte</b>, gesichert am ${o.datum?new Date(o.datum).toLocaleDateString('de-DE'):'?'}. Willkommen zurück im Wald!`)})
   .catch(()=>say('Diese Datei ist kein Spielstand vom Wissenshof. Nimm die Datei, die du mit <b>Spielstand sichern</b> gespeichert hast.'))});
 let rsQ=0;
-$('reset').addEventListener('click',()=>{if(!rsQ){rsQ=1;$('reset').textContent='Wirklich alles löschen? Nochmal tippen';setTimeout(()=>{rsQ=0;$('reset').textContent='Neu anfangen'},4000);return}
+$('reset').addEventListener('click',()=>{if(!rsQ){rsQ=1;$('reset').textContent=syL()?'Wirklich alles löschen, auch auf den anderen Geräten? Nochmal tippen':'Wirklich alles löschen? Nochmal tippen';setTimeout(()=>{rsQ=0;$('reset').textContent='Neu anfangen'},4000);return}
   rsQ=0;$('reset').textContent='Neu anfangen';st=fresh();genMap();$('book').style.display='none';$('scene').style.display='none';cur=-1;drawMap();say(`Ein neuer Tag im Wald. ${where()} Viel Glück beim Suchen!`)});
 $('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent=sound?'Ton aus':'Ton an';if(sound)beep(660,.15)});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;
@@ -3769,6 +3770,55 @@ addEventListener('keydown',e=>{if(e.key!=='Escape')return;
   if($('book').style.display==='grid')$('book').style.display='none';else if($('hutP').style.display==='grid'){$('hutP').style.display='none';drawMap()}else if(cur>=0)closeScene()});
 
 let rsT=0;const ro=new ResizeObserver(()=>{clearTimeout(rsT);rsT=setTimeout(()=>{if(!st)return;drawMap();if(cur>=0)drawSpots()},60)});
+
+// ===== Auf mehreren Geräten spielen: Abgleich über einen persönlichen Code (spielstand.php) =====
+const SYK='pilzkorb-sync',SY_DA=/(^|\.)wissenshof\.de$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+const SYW='AHORN AMSEL APFEL BACH BAER BEERE BIBER BIENE BIRKE BIRNE BLATT BLUME BUCHE BUSCH DACHS DISTEL DOHLE DROSSEL EBER EFEU EIBE EICHE ELCH ELSTER ERLE ESCHE EULE FALKE FARN FEDER FELD FICHTE FINK FISCH FLIEDER FLUSS FOEHRE FORELLE FROSCH FUCHS GANS GINSTER GRAS GRILLE HABICHT HAFER HAGEL HASE HASEL HECHT HECKE HEIDE HIMBEERE HIRSCH HOLZ HONIG HUMMEL IGEL KAEFER KASTANIE KAUZ KIEFER KIESEL KIRSCHE KLEE KORB KRAEHE LAERCHE LAUB LERCHE LINDE LUCHS MARDER MEISE MINZE MOHN MOOR MOOS MORCHEL NEBEL NELKE NUSS OTTER PILZ QUELLE QUITTE RABE REGEN REH RINDE ROSE SALBEI SCHILF SCHNEE SPECHT STEIN STERN STORCH TANNE TAU TEICH ULME WEIDE WIESE WOLKE ZAPFEN ZEISIG'.split(' ');
+const syL=()=>{try{const o=JSON.parse(localStorage.getItem(SYK));return o&&o.c?o:null}catch(e){return null}};
+const syS=o=>{try{o?localStorage.setItem(SYK,JSON.stringify(o)):localStorage.removeItem(SYK)}catch(e){}};
+const syN=c=>c.toUpperCase().replace(/Ä/g,'AE').replace(/Ö/g,'OE').replace(/Ü/g,'UE').replace(/[^A-Z0-9]/g,'');
+const syH=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h+':'+t.length};
+const syRoh=()=>{try{return localStorage.getItem('pilzkorb-wald')||''}catch(e){return ''}};
+const syPaket=()=>{let g=null;try{g=localStorage.getItem(GRK)}catch(e){}return{st:JSON.parse(syRoh()),g}};
+const syCode=()=>{const r=n=>{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n},w=()=>SYW[r(SYW.length)];return `${w()}-${w()}-${1000+r(9000)}-${w()}`};
+const syPost=async b=>{const r=await fetch('spielstand.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),cache:'no-store'}),j=await r.json();j.s=r.status;return j};
+// Stand vom Server übernehmen: speichern und Seite neu laden
+const syNimm=(o,j)=>{if(!j.d||!j.d.st||j.d.st.v!==3||!j.d.st.map)return;const t=JSON.stringify(j.d.st);
+  try{localStorage.setItem('pilzkorb-wald',t);if(j.d.g)localStorage.setItem(GRK,j.d.g);if(!localStorage.getItem(RLK))localStorage.setItem(RLK,new Date().toISOString());sessionStorage.setItem('pilzkorb-geholt','1')}catch(e){return}
+  syS({c:o.c,k:o.k,rev:j.rev,h:syH(t)});location.reload()};
+let syBusy=false,syFrage=false,syZeit=0;
+// holen: beim Öffnen und Zurückkommen; sonst nur eigene Änderungen hochladen
+const syAbgleich=async holen=>{const o=syL();if(!SY_DA||!o||syBusy||syFrage||!syRoh())return;
+  const dirty=syH(syRoh())!==o.h;if(!holen&&!dirty)return;syBusy=true;
+  try{if(dirty){const t=syRoh(),j=await syPost({a:'speichern',c:o.k,rev:o.rev,d:syPaket()});
+      if(j.s===200){syS({...o,rev:j.rev,h:syH(t)});syZeit=Date.now()}else if(j.s===409)await syKonflikt(o);else if(j.s===404)syWeg()}
+    else{const j=await syPost({a:'holen',c:o.k,rev:o.rev});
+      if(j.s===200){syZeit=Date.now();if(j.rev!==o.rev&&syH(syRoh())===o.h)syNimm(o,j)}else if(j.s===404)syWeg()}}
+  catch(e){}syBusy=false};
+const syWeg=()=>{syS(null);say('Der gemeinsame Spielstand wurde gelöscht. Dieses Gerät spielt jetzt wieder für sich allein.')};
+const syZeige=h=>{$('zgC').innerHTML=h;$('zgP').style.display='grid';$('zgC').scrollTop=0};
+const syZu='<button type="button" class="sm" id="syZu">Schließen</button>';
+const syKonflikt=async o=>{const j=await syPost({a:'holen',c:o.k});if(j.s!==200)return;syFrage=true;
+  const p=s=>`<b>${s.score||0} Punkte</b>`;
+  syZeige(`<h2>Zwei verschiedene Spielstände</h2><p>Auf beiden Geräten wurde weitergespielt. Welcher Stand soll gelten? Der andere geht verloren.</p><p>Hier: ${p(JSON.parse(syRoh()))}<br>Anderes Gerät: ${p(j.d.st)}</p><div class="acts"><button type="button" class="go" id="syHier">Diesen hier behalten</button><button type="button" class="go" id="syDort">Den anderen nehmen</button></div>`);
+  $('syHier').onclick=()=>{zgClose();syS({...o,rev:j.rev,h:''});syFrage=false;syAbgleich()};
+  $('syDort').onclick=()=>{zgClose();syFrage=false;syNimm(o,j)}};
+const syPanel=(msg='')=>{const o=syL(),m=msg?`<p><b>${msg}</b></p>`:'';
+  if(o){syZeige(`<h2>🔄 Auf mehreren Geräten spielen</h2>${m}<p>Dein Code:</p><p style="font-size:1.3em;text-align:center;user-select:all"><b>${o.c}</b></p><p><b>Schreib ihn auf.</b> Auf dem anderen Gerät öffnest du wissenshof.de, dann das Fundbuch, dann diesen Knopf, und gibst den Code ein. Wer den Code kennt, kann deinen Spielstand sehen und ändern.</p><p class="hint">${syZeit?'Zuletzt abgeglichen um '+new Date(syZeit).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr.':'Der Abgleich läuft von selbst, wenn du online bist.'}</p><div class="acts">${syZu}<button type="button" class="sm" id="syAus">Dieses Gerät trennen</button><button type="button" class="sm" id="syDel">Gespeicherten Stand löschen</button></div>`);
+    $('syAus').onclick=()=>{syS(null);syPanel('Dieses Gerät ist getrennt. Der Spielstand bleibt hier erhalten.')};
+    let q=0;$('syDel').onclick=async()=>{if(!q){q=1;$('syDel').textContent='Wirklich löschen? Nochmal tippen';return}
+      try{const j=await syPost({a:'loeschen',c:o.k});if(j.s!==200&&j.s!==404)throw 0;syS(null);syPanel('Der Stand auf dem Server ist gelöscht. Auf diesem Gerät bleibt er erhalten.')}catch(e){syPanel('Das hat nicht geklappt. Bist du online?')}}}
+  else{syZeige(`<h2>🔄 Auf mehreren Geräten spielen</h2>${m}<p>Du bekommst einen persönlichen Code. Damit spielst du auf Handy, Tablet und PC mit demselben Spielstand. Du brauchst keinen Namen und keine E-Mail. Dafür wird dein Spielstand auf unserem Webspace gespeichert. <button class="lnk" type="button" data-recht="ds">Mehr im Datenschutz</button></p><div class="acts"><button type="button" class="go" id="syNeu">Neuen Code erstellen</button></div><p>Du hast schon einen Code?</p><p><input id="syIn" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="z. B. FUCHS-BUCHE-4821-MOOS" aria-label="Dein Code" style="width:100%;box-sizing:border-box;font:inherit;padding:8px"></p><div class="acts"><button type="button" class="go" id="syMit">Code verwenden</button>${syZu}</div>`);
+    $('syNeu').onclick=async()=>{$('syNeu').disabled=true;save();const c=syCode(),k=syN(c),t=syRoh();
+      try{const j=await syPost({a:'neu',c:k,d:syPaket()});if(j.s!==200)throw 0;syS({c,k,rev:j.rev,h:syH(t)});syZeit=Date.now();syPanel('Fertig!')}catch(e){syPanel('Das hat nicht geklappt. Bist du online? Versuch es später noch einmal.')}};
+    $('syMit').onclick=async()=>{const c=$('syIn').value.trim().toUpperCase(),k=syN(c);if(k.length<12){syPanel('Bitte gib den ganzen Code ein.');return}
+      try{const j=await syPost({a:'holen',c:k});if(j.s===404){syPanel('Diesen Code gibt es nicht. Schau noch einmal genau hin.');return}if(j.s!==200)throw 0;
+        if(confirm(`Spielstand mit ${j.d.st.score||0} Punkten laden? Der Spielstand auf diesem Gerät wird ersetzt.`))syNimm({c,k},j)}catch(e){syPanel('Das hat nicht geklappt. Bist du online?')}}}
+  const z=$('syZu');if(z)z.onclick=zgClose};
+if(SY_DA){$('syBtn').hidden=false;$('syBtn').addEventListener('click',()=>{$('book').style.display='none';syPanel()});
+  setTimeout(()=>{try{if(sessionStorage.getItem('pilzkorb-geholt')){sessionStorage.removeItem('pilzkorb-geholt');say('Dein Spielstand ist auf dem neuesten Stand.')}}catch(e){}syAbgleich(true)},800);
+  setInterval(()=>{if(document.visibilityState==='visible')syAbgleich()},15000);
+  document.addEventListener('visibilitychange',()=>syAbgleich(document.visibilityState==='visible'))}
 
 // ===== Umzug: Spielstand von der alten Adresse übernehmen =====
 // Die Umzugs-Seite an der alten Adresse schickt den Spielstand als #umzug=… mit.
