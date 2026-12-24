@@ -14,8 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- Beim nächsten Einbau: zwei von Heiko abgenommene Textkorrekturen der Heilkunde Stufe 5 aus `quellen/werkstatt/heilkunde/stufe5.py` (Commit c0abe75: „Abseihen“, Arnikatinktur) nach `quellen/buecher/inhalt.py` übernehmen und `bauen.py` laufen lassen.
-- Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. Noch nicht im Paket. Neue Tiere dort eintragen.
+- Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. In Paket r45. Neue Tiere dort eintragen.
 - Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.
 - Am 24.12. eingebaut, im Paket r41: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
@@ -27,6 +26,7 @@ Zuletzt geändert: 24.12.2026
 - Paket r42 gebaut aus Commit bd5641e (alles seit r41), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Paket r43 gebaut aus Commit 0325efc (alles seit r41, ersetzt r42; rote Punkte an Figur/Gegenstand), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Paket r44 gebaut aus Commit ab8f275 (alles seit r41, ersetzt r42/r43): Kopfzeile verdeckt nichts mehr, „Weiter“ als Raum-Knopf in der Stube, Hinweis im Haus weg, Zutaten kaufen (Küche und Markt), weichgezeichneter Hintergrund. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
+- Paket r45 gebaut aus Commit 23c1d6e (alles seit r41, ersetzt r44): vertiefte Naturkunde-Texte der 155 älteren Arten eingebaut, Heilkunde-Korrekturen Stufe 5, Tiere nach Monaten. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Entpacken bei all-inkl: Das WebFTP hat kein „Entpacken“. Weg, der ging: `quellen/umzug/entpacken.php` (ZIP-Namen darin anpassen) neben die ZIP hochladen und einmal im Browser öffnen; beides löscht sich selbst.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
