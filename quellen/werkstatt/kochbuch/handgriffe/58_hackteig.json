@@ -1,0 +1,33 @@
+{
+ "nr": 58,
+ "schluessel": "hackteig",
+ "name": "Hackteig kneten und formen",
+ "merk": "Die Masse hält zusammen und löst sich von der Schüssel.",
+ "achtung": "Rohes Hackfleisch nicht probieren. Danach Hände und Schüssel heiß waschen.",
+ "bilder": [
+  {
+   "bild": "hg_hackteig_1",
+   "titel": "Brötchen",
+   "satz": "Weiche ein altes Brötchen ein und drück es aus.",
+   "motiv": "Zwei Hände drücken ein eingeweichtes Brötchen über einer Schüssel kräftig aus"
+  },
+  {
+   "bild": "hg_hackteig_2",
+   "titel": "Kneten",
+   "satz": "Kneten mit Fleisch, Ei, Zwiebel und Gewürzen.",
+   "motiv": "Zwei Hände kneten in einer Schüssel rohes Hackfleisch mit Ei, Zwiebelwürfeln und Brötchen"
+  },
+  {
+   "bild": "hg_hackteig_3",
+   "titel": "Formen",
+   "satz": "Mit nassen Händen gleich große Kugeln drehen.",
+   "motiv": "Zwei nasse Hände formen eine Kugel aus rohem Hackfleischteig, daneben eine kleine Schüssel Wasser"
+  },
+  {
+   "bild": "hg_hackteig_4",
+   "titel": "Flach drücken",
+   "satz": "Drück sie etwas flach, dann garen sie innen durch.",
+   "motiv": "Mehrere gleich große flache rohe Frikadellen auf dem Holzbrett, eine Hand drückt die letzte etwas flach"
+  }
+ ]
+}

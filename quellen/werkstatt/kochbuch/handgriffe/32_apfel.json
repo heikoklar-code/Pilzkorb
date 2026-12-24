@@ -1,0 +1,33 @@
+{
+ "nr": 32,
+ "schluessel": "apfel",
+ "name": "Äpfel schälen und entkernen",
+ "merk": "Kein Stück Kerngehäuse ist mehr zu sehen.",
+ "achtung": "Schneide immer auf dem Brett, nie auf die Hand zu.",
+ "bilder": [
+  {
+   "bild": "hg_apfel_1",
+   "titel": "Schälen",
+   "satz": "Schäl den Apfel dünn rundherum.",
+   "motiv": "Eine Hand hält einen Apfel, die andere schält mit einem Sparschäler, ein langes Stück Schale hängt herunter, über dem Holzbrett"
+  },
+  {
+   "bild": "hg_apfel_2",
+   "titel": "Vierteln",
+   "satz": "Stell ihn auf den Boden und teile ihn in vier Teile.",
+   "motiv": "Ein Küchenmesser halbiert die Hälfte eines geschälten Apfels zu Vierteln auf dem Holzbrett, die haltende Hand mit eingerollten Fingern"
+  },
+  {
+   "bild": "hg_apfel_3",
+   "titel": "Gehäuse weg",
+   "satz": "Leg jedes Viertel hin und schneide das Kerngehäuse flach heraus.",
+   "motiv": "Ein Apfelviertel liegt auf dem Holzbrett, ein kleines Messer schneidet das Kerngehäuse mit einem geraden Schnitt ab, die andere Hand hält oben fest"
+  },
+  {
+   "bild": "hg_apfel_4",
+   "titel": "In Spalten",
+   "satz": "Schneide die Viertel in gleiche Spalten, dann garen sie gleich schnell.",
+   "motiv": "Gleichmäßige Apfelspalten auf dem Holzbrett, eine Hand mit eingerollten Fingern schneidet die letzte Spalte"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 56,
+ "schluessel": "begiessen",
+ "name": "Braten begießen",
+ "merk": "Die Oberfläche glänzt und wird gleichmäßig braun.",
+ "achtung": "Ofentür öffnen, kurz zurücktreten, Form nur mit Topflappen halten.",
+ "bilder": [
+  {
+   "bild": "hg_begiessen_1",
+   "titel": "Herausziehen",
+   "satz": "Zieh den Rost ein Stück heraus.",
+   "motiv": "Zwei Hände in Topflappen ziehen einen Bräter mit Schweinebraten auf dem Rost ein Stück aus dem offenen Backofen"
+  },
+  {
+   "bild": "hg_begiessen_2",
+   "titel": "Schöpfen",
+   "satz": "Nimm Saft vom Boden mit einem großen Löffel.",
+   "motiv": "Eine Hand im Topfhandschuh kippt den Bräter leicht, die andere schöpft mit einem großen Löffel Bratensaft"
+  },
+  {
+   "bild": "hg_begiessen_3",
+   "titel": "Übergießen",
+   "satz": "Gieß ihn langsam über den ganzen Braten.",
+   "motiv": "Ein großer Löffel gießt Bratensaft über einen halb gebräunten Schweinebraten im Bräter"
+  },
+  {
+   "bild": "hg_begiessen_4",
+   "titel": "Wieder hinein",
+   "satz": "Schieb ihn zurück und wiederhole es alle 20 Minuten.",
+   "motiv": "Zwei Hände in Topflappen schieben den Bräter zurück in den Backofen"
+  }
+ ]
+}

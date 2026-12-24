@@ -1,0 +1,33 @@
+{
+ "nr": 38,
+ "schluessel": "schuppen",
+ "name": "Fisch schuppen",
+ "merk": "Beim Darüberstreichen fühlt sich die Haut glatt an.",
+ "achtung": "Flossen können stechen, vor allem beim Barsch. Fass den Fisch mit einem Tuch.",
+ "bilder": [
+  {
+   "bild": "hg_schuppen_1",
+   "titel": "Nass machen",
+   "satz": "Spüle den ganzen Fisch kurz kalt ab, nasse Schuppen fliegen weniger.",
+   "motiv": "Zwei Hände halten einen ganzen Flussbarsch mit dunklen Querstreifen und roten Bauchflossen unter einen dünnen Wasserstrahl"
+  },
+  {
+   "bild": "hg_schuppen_2",
+   "titel": "Am Schwanz halten",
+   "satz": "Halte ihn mit einem Tuch fest am Schwanz.",
+   "motiv": "Eine Hand mit einem Tuch hält einen ganzen Flussbarsch am Schwanz flach auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_schuppen_3",
+   "titel": "Gegen den Strich",
+   "satz": "Schabe mit dem Messerrücken vom Schwanz zum Kopf.",
+   "motiv": "Eine Hand hält den Flussbarsch mit einem Tuch am Schwanz, die andere schabt mit dem stumpfen Messerrücken in Richtung Kopf, einige Schuppen springen ab"
+  },
+  {
+   "bild": "hg_schuppen_4",
+   "titel": "Abspülen",
+   "satz": "Spüle die losen Schuppen ab, auch an Bauch und Flossen.",
+   "motiv": "Zwei Hände spülen einen geschuppten Flussbarsch in einer Schüssel mit klarem Wasser ab, Schuppen schwimmen im Wasser"
+  }
+ ]
+}

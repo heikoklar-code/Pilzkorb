@@ -1,0 +1,33 @@
+{
+ "nr": 54,
+ "schluessel": "fettbrand",
+ "name": "Brennendes Fett löschen",
+ "merk": "Die Flamme ist aus und der Deckel bleibt liegen.",
+ "achtung": "NIEMALS Wasser. Geht es nicht sofort aus: raus, Tür zu, 112 rufen.",
+ "bilder": [
+  {
+   "bild": "hg_fettbrand_1",
+   "titel": "Deckel bereit",
+   "satz": "Leg beim Braten immer einen passenden Deckel daneben.",
+   "motiv": "Eine schwarze Eisenpfanne mit Öl auf dem Herd, direkt daneben liegt ein passender Metalldeckel, keine Flammen"
+  },
+  {
+   "bild": "hg_fettbrand_2",
+   "titel": "Deckel drauf",
+   "satz": "Schieb den Deckel von vorn über die Pfanne, die Hand dahinter geschützt.",
+   "motiv": "Eine Hand mit dickem Topfhandschuh schiebt einen Metalldeckel von der Seite über eine Pfanne mit kleinen Flammen, der Deckel schützt die Hand"
+  },
+  {
+   "bild": "hg_fettbrand_3",
+   "titel": "Herd aus",
+   "satz": "Dreh den Herd aus, wenn du gefahrlos herankommst.",
+   "motiv": "Eine Hand dreht den Schaltknopf eines Herdes zurück, die Pfanne ist mit dem Deckel fest geschlossen, keine Flammen"
+  },
+  {
+   "bild": "hg_fettbrand_4",
+   "titel": "Zu lassen",
+   "satz": "Lass den Deckel lange liegen, sonst flammt es wieder auf.",
+   "motiv": "Eine Pfanne mit geschlossenem Deckel steht auf dem ausgeschalteten Herd, keine Hände, keine Flammen"
+  }
+ ]
+}

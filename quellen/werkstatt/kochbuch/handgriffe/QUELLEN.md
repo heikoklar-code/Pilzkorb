@@ -13,3 +13,15 @@
 - Feuer (Wasser und Sand bereit, erst gehen wenn kalt): https://www.feuerwehrverband.de/app/uploads/2025/07/DFV-vfdb-Information_Feuer_im_Freien.pdf
 
 Die übrigen Schritte sind gewöhnliches Küchenhandwerk und nicht einzeln mit Quellen belegt.
+
+## Paket 2, Karten 30 bis 64 (Stufe 2 und 3, 24.12.2026)
+
+- Fleisch, Geflügel, Fisch gar (70 °C für 2 Minuten, klarer Fleischsaft, Fisch nicht mehr glasig, rohes Fleisch nicht waschen): https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/
+- Fettbrand (Deckel oder Löschdecke, nie Wasser, Herd aus, sonst raus und 112): https://utopia.de/ratgeber/viele-reagieren-falsch-experte-warnt-vor-fehler-bei-fettbraenden-in-der-kueche_763354/
+- Ausbacken (etwa 175 °C, Holzlöffelprobe, wenige Stücke, abtropfen): https://www.lecker.de/ausbacken-goldbraun-im-heissen-fett-49613.html
+- Waldmeister (anwelken, Stielenden nicht eintauchen): https://www.nabu.de/aktiv-werden/tipps-und-anleitungen/ernaehrung/waldmeister-maibowle-selbst-herstellen
+- Haselnüsse rösten (175 °C, 10 bis 15 Minuten, im Tuch abreiben): https://www.oekotest.de/essen-trinken/Haselnuesse-roesten-So-gelingt-es-im-Backofen-oder-der-Pfanne_14227_1.html
+- Linsen (verlesen, spülen bis klar): https://utopia.de/ratgeber/linsen-kochen-so-funktioniert-die-zubereitung/
+- Nudeln (1 Liter je 100 g, kurz vor der Zeit probieren): https://www.oekotest.de/essen-trinken/Nudeln-kochen-5-Tipps-damit-die-perfekte-Pasta-gelingt_11684_1.html
+
+Die übrigen Schritte (Schneiden, Kneten, Rühren, Schuppen, Filetieren, Blanchieren, Sirup usw.) sind gewöhnliches Küchenhandwerk und nicht einzeln mit Quellen belegt.

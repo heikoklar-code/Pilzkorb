@@ -1,0 +1,33 @@
+{
+ "nr": 45,
+ "schluessel": "abloeschen",
+ "name": "Ablöschen und aufgießen",
+ "merk": "Der braune Bodensatz hat sich gelöst.",
+ "achtung": "Es zischt und dampft heiß. Hände und Gesicht zurück, nie bei brennendem Fett.",
+ "bilder": [
+  {
+   "bild": "hg_abloeschen_1",
+   "titel": "Bräunen",
+   "satz": "Am Boden hat sich ein brauner Satz gebildet, nicht schwarz.",
+   "motiv": "Angebratene Zwiebeln und brauner Bratensatz in einem weißen Emailtopf mit blauem Rand, von oben"
+  },
+  {
+   "bild": "hg_abloeschen_2",
+   "titel": "Vom Rand",
+   "satz": "Gieß die Flüssigkeit langsam am Rand hinein.",
+   "motiv": "Eine Hand gießt aus einem kleinen Krug Brühe am Rand in den Emailtopf, kräftiger Dampf, die Hand weit über dem Topf"
+  },
+  {
+   "bild": "hg_abloeschen_3",
+   "titel": "Lösen",
+   "satz": "Schab mit dem Holzlöffel den Satz vom Boden.",
+   "motiv": "Ein Holzlöffel schabt in der schäumenden Flüssigkeit den braunen Satz vom Boden des Emailtopfs"
+  },
+  {
+   "bild": "hg_abloeschen_4",
+   "titel": "Aufgießen",
+   "satz": "Füll auf, bis alles knapp bedeckt ist, und lass es aufkochen.",
+   "motiv": "Eine Hand gießt mit einer Schöpfkelle klare Brühe in den Emailtopf, das Gemüse ist knapp bedeckt"
+  }
+ ]
+}

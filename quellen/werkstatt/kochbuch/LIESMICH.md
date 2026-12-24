@@ -138,3 +138,6 @@ Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
 - Heikos Wunsch: ordentliche und sorgfältige Recherche und Ausarbeitung. Sachangaben mit Quellen in QUELLEN.md prüfen.
 - Bilder: Sammelauftrag, niedrige Qualität. Erst Anzahl und Kosten nennen, bestellen NUR nach Heikos ausdrücklicher Freigabe im eigenen Strang, dann alle 10 Minuten nachsehen.
 - Nichts in `index.html` einbauen, das macht der Einbau-Strang.
+
+### Stand Handgriff-Karten Paket 2 (24.12.2026)
+35 Karten (Nummern 30 bis 64) liegen in `handgriffe/`, Prompts `quellen/prompts/Serie260` bis `265` (140 Bilder). Bilder noch NICHT bestellt, wartet auf Heikos Freigabe. Noch nicht im Spiel.

@@ -1,0 +1,33 @@
+{
+ "nr": 60,
+ "schluessel": "trockenpilze",
+ "name": "Trockenpilze einweichen",
+ "merk": "Die Pilze sind weich und wieder groß.",
+ "achtung": "Eingeweichte Pilze immer gut durchgaren.",
+ "bilder": [
+  {
+   "bild": "hg_trockenpilze_1",
+   "titel": "Ansehen",
+   "satz": "Prüf die Pilze auf Schimmel und kleine Tiere.",
+   "motiv": "Getrocknete Steinpilzscheiben liegen auf hellem Tuch, zwei Finger halten eine Scheibe prüfend hoch"
+  },
+  {
+   "bild": "hg_trockenpilze_2",
+   "titel": "Einweichen",
+   "satz": "Übergieße sie mit warmem Wasser, etwa 30 Minuten.",
+   "motiv": "Eine Hand gießt warmes Wasser aus einem Krug über getrocknete Steinpilzscheiben in einer Glasschüssel"
+  },
+  {
+   "bild": "hg_trockenpilze_3",
+   "titel": "Herausheben",
+   "satz": "Heb sie heraus, der Sand bleibt unten.",
+   "motiv": "Eine Hand hebt weiche eingeweichte Steinpilzscheiben aus der Glasschüssel mit braunem Wasser"
+  },
+  {
+   "bild": "hg_trockenpilze_4",
+   "titel": "Sud retten",
+   "satz": "Gieß das Wasser durch ein Tuch, es schmeckt kräftig.",
+   "motiv": "Braunes Pilzwasser wird langsam durch ein Sieb mit hellem Tuch in eine zweite Schüssel gegossen"
+  }
+ ]
+}

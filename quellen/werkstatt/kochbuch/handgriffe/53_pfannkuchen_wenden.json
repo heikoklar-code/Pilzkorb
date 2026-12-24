@@ -1,0 +1,33 @@
+{
+ "nr": 53,
+ "schluessel": "pfannkuchen_wenden",
+ "name": "Pfannkuchen wenden",
+ "merk": "Er ist oben nicht mehr flüssig und lässt sich rütteln.",
+ "achtung": "Nicht hochwerfen, solange du übst. Heißes Fett spritzt.",
+ "bilder": [
+  {
+   "bild": "hg_pfannkuchen_wenden_1",
+   "titel": "Abwarten",
+   "satz": "Warte, bis die Oberseite gestockt ist.",
+   "motiv": "Ein Pfannkuchen in der schwarzen Eisenpfanne, die Oberfläche matt und gestockt, Rand goldbraun"
+  },
+  {
+   "bild": "hg_pfannkuchen_wenden_2",
+   "titel": "Lösen",
+   "satz": "Fahr mit dem Wender rund um den Rand.",
+   "motiv": "Ein Pfannenwender fährt unter den Rand eines Pfannkuchens in der schwarzen Eisenpfanne"
+  },
+  {
+   "bild": "hg_pfannkuchen_wenden_3",
+   "titel": "Ganz drunter",
+   "satz": "Schieb den Wender bis unter die Mitte.",
+   "motiv": "Ein breiter Pfannenwender liegt weit unter dem Pfannkuchen und hebt ihn leicht an, die andere Hand hält den Pfannenstiel"
+  },
+  {
+   "bild": "hg_pfannkuchen_wenden_4",
+   "titel": "Umdrehen",
+   "satz": "Dreh ihn knapp über der Pfanne mit einer ruhigen Bewegung.",
+   "motiv": "Ein halb gewendeter Pfannkuchen auf dem Wender knapp über der schwarzen Eisenpfanne, goldbraune Unterseite sichtbar"
+  }
+ ]
+}

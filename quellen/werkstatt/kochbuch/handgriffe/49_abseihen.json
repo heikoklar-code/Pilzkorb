@@ -1,0 +1,33 @@
+{
+ "nr": 49,
+ "schluessel": "abseihen",
+ "name": "Durch ein Tuch abseihen",
+ "merk": "Unten ist die Flüssigkeit klar, Sand bleibt im Tuch.",
+ "achtung": "Heißes nie freihändig halten. Schüssel fest auf den Tisch.",
+ "bilder": [
+  {
+   "bild": "hg_abseihen_1",
+   "titel": "Sieb und Tuch",
+   "satz": "Leg ein sauberes Tuch in ein Sieb und häng es über eine Schüssel.",
+   "motiv": "Zwei Hände legen ein dünnes helles Mulltuch in ein Metallsieb, das auf einer Schüssel liegt"
+  },
+  {
+   "bild": "hg_abseihen_2",
+   "titel": "Langsam gießen",
+   "satz": "Gieß langsam, den Bodensatz lässt du zurück.",
+   "motiv": "Zwei Hände gießen aus dem weißen Emailtopf mit blauem Rand langsam braune Brühe durch das Sieb mit Tuch, Topflappen"
+  },
+  {
+   "bild": "hg_abseihen_3",
+   "titel": "Abtropfen",
+   "satz": "Lass alles in Ruhe durchlaufen.",
+   "motiv": "Brühe tropft durch ein Sieb mit Tuch in eine Glasschüssel, keine Hände"
+  },
+  {
+   "bild": "hg_abseihen_4",
+   "titel": "Klare Brühe",
+   "satz": "Die klare Brühe kommt zurück in den Topf.",
+   "motiv": "Zwei Hände heben das Tuch mit den Rückständen aus dem Sieb, darunter klare Brühe in der Glasschüssel"
+  }
+ ]
+}

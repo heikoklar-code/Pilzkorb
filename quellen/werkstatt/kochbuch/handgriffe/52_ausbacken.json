@@ -1,0 +1,33 @@
+{
+ "nr": 52,
+ "schluessel": "ausbacken",
+ "name": "Im heißen Fett ausbacken",
+ "merk": "An einem Holzlöffel steigen feine Bläschen auf, die Stücke werden goldbraun.",
+ "achtung": "Nie unbeaufsichtigt. Nasses spritzt. Raucht das Fett, ist es zu heiß.",
+ "bilder": [
+  {
+   "bild": "hg_ausbacken_1",
+   "titel": "Probe",
+   "satz": "Halte den Holzstiel ins Fett. Steigen Bläschen, ist es heiß genug.",
+   "motiv": "Der Stiel eines Holzlöffels steht in klarem heißem Öl in einer schwarzen Eisenpfanne, feine Bläschen rund um den Stiel"
+  },
+  {
+   "bild": "hg_ausbacken_2",
+   "titel": "Vom Körper weg",
+   "satz": "Lass die Stücke flach und von dir weg hineingleiten.",
+   "motiv": "Eine Hand lässt mit einer Gabel ein in Teig getauchtes Stück vorsichtig vom Körper weg in heißes Öl in der schwarzen Eisenpfanne gleiten"
+  },
+  {
+   "bild": "hg_ausbacken_3",
+   "titel": "Wenden",
+   "satz": "Nur wenige auf einmal, nach halber Zeit wenden.",
+   "motiv": "Drei goldbraune ausgebackene Teigstücke in Öl in der schwarzen Eisenpfanne, eine Küchenzange wendet eines"
+  },
+  {
+   "bild": "hg_ausbacken_4",
+   "titel": "Abtropfen",
+   "satz": "Heb sie heraus und lass sie auf Küchenpapier abtropfen.",
+   "motiv": "Ein Schaumlöffel legt goldbraune ausgebackene Stücke auf einen Teller mit Küchenpapier"
+  }
+ ]
+}

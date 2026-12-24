@@ -1,0 +1,33 @@
+{
+ "nr": 44,
+ "schluessel": "anwelken",
+ "name": "Waldmeister anwelken",
+ "merk": "Die Blätter sind schlaff und duften nach Heu.",
+ "achtung": "Nur wenig nehmen und vor der Blüte pflücken. Zu viel macht Kopfweh.",
+ "bilder": [
+  {
+   "bild": "hg_anwelken_1",
+   "titel": "Kleines Bündel",
+   "satz": "Ein paar Stängel reichen. Binde sie mit einem Faden zusammen.",
+   "motiv": "Zwei Hände binden ein kleines Bündel Waldmeister ohne Blüten mit hellem Küchengarn, schmale Blätter sternförmig in Quirlen am vierkantigen Stängel"
+  },
+  {
+   "bild": "hg_anwelken_2",
+   "titel": "Welken lassen",
+   "satz": "Leg es ein paar Stunden oder über Nacht luftig hin.",
+   "motiv": "Ein kleines Bündel leicht welker Waldmeister ohne Blüten liegt auf einem hellen Küchentuch"
+  },
+  {
+   "bild": "hg_anwelken_3",
+   "titel": "Kopfüber",
+   "satz": "Häng das Bündel so hinein, dass die Stielenden draußen bleiben.",
+   "motiv": "Ein Bündel welker Waldmeister hängt an einem Faden kopfüber in einer Schüssel mit klarem Saft, die abgeschnittenen Stielenden ragen oben heraus, der Faden ist an einen quer liegenden Holzlöffel gebunden"
+  },
+  {
+   "bild": "hg_anwelken_4",
+   "titel": "Herausnehmen",
+   "satz": "Nach etwa einer halben Stunde nimmst du es wieder heraus.",
+   "motiv": "Eine Hand zieht das tropfende Waldmeisterbündel am Faden aus der Schüssel"
+  }
+ ]
+}

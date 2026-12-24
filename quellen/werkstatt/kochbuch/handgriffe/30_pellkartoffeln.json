@@ -1,0 +1,33 @@
+{
+ "nr": 30,
+ "schluessel": "pellkartoffeln",
+ "name": "Pellkartoffeln pellen und schneiden",
+ "merk": "Die Scheiben sind heil und gleich dick.",
+ "achtung": "Frisch gekocht sind Kartoffeln innen sehr heiß. Grüne Stellen und Keime schneidest du weg.",
+ "bilder": [
+  {
+   "bild": "hg_pellkartoffeln_1",
+   "titel": "Gar stechen",
+   "satz": "Stich mit einem spitzen Messer hinein. Geht es leicht durch, sind sie gar.",
+   "motiv": "Eine Hand sticht mit einem kleinen Messer in eine Kartoffel mit Schale, die in einem weißen Emailtopf mit blauem Rand liegt, leichter Dampf"
+  },
+  {
+   "bild": "hg_pellkartoffeln_2",
+   "titel": "Auskühlen",
+   "satz": "Gieße sie ab und lass sie ganz auskühlen. Dann schneiden sie sich besser.",
+   "motiv": "Gekochte Kartoffeln mit Schale liegen ausgebreitet auf dem Holzbrett, keine Hände"
+  },
+  {
+   "bild": "hg_pellkartoffeln_3",
+   "titel": "Pellen",
+   "satz": "Zieh die Schale mit einem kleinen Messer in Streifen ab.",
+   "motiv": "Eine Hand hält eine gekochte Kartoffel, die andere zieht mit einem kleinen Messer einen dünnen Schalenstreifen ab, daneben Schalen"
+  },
+  {
+   "bild": "hg_pellkartoffeln_4",
+   "titel": "In Scheiben",
+   "satz": "Schneide sie in Scheiben, so dick wie dein kleiner Finger breit ist.",
+   "motiv": "Eine Hand mit eingerollten Fingerkuppen hält eine gepellte gekochte Kartoffel, ein Küchenmesser schneidet gleichmäßige Scheiben, mehrere Scheiben liegen aufgefächert"
+  }
+ ]
+}

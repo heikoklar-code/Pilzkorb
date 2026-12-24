@@ -1,0 +1,33 @@
+{
+ "nr": 35,
+ "schluessel": "nuesse_roesten",
+ "name": "Nüsse rösten und abreiben",
+ "merk": "Sie duften kräftig und die braune Haut löst sich.",
+ "achtung": "Nüsse werden schnell schwarz, bleib dabei. Schimmelige oder bittere wirfst du weg.",
+ "bilder": [
+  {
+   "bild": "hg_nuesse_roesten_1",
+   "titel": "Ansehen",
+   "satz": "Sortiere schwarze, weiche und schimmelige Nüsse aus.",
+   "motiv": "Geschälte Haselnusskerne mit brauner Haut auf hellem Tuch, eine Hand nimmt einen dunklen verschrumpelten Kern heraus"
+  },
+  {
+   "bild": "hg_nuesse_roesten_2",
+   "titel": "Rösten",
+   "satz": "Auf ein Blech in einer Lage, bei 175 Grad etwa 10 bis 15 Minuten.",
+   "motiv": "Zwei Hände in dicken Topflappen halten ein Backblech mit einer lockeren Lage gerösteter Haselnusskerne, die Haut ist aufgeplatzt"
+  },
+  {
+   "bild": "hg_nuesse_roesten_3",
+   "titel": "Ins Tuch",
+   "satz": "Schütte sie noch warm in ein Tuch und schlag es zu.",
+   "motiv": "Geröstete Haselnüsse liegen in der Mitte eines hellen Küchentuchs, zwei Hände schlagen die Ecken darüber"
+  },
+  {
+   "bild": "hg_nuesse_roesten_4",
+   "titel": "Abreiben",
+   "satz": "Reib kräftig, bis die Haut abgeht.",
+   "motiv": "Ein geöffnetes Küchentuch mit hellen goldenen Haselnüssen und abgeriebenen braunen Hautflocken, zwei Hände reiben im Tuch"
+  }
+ ]
+}

@@ -275,3 +275,6 @@ Kochbuch Handgriff-Karten: 8 Ersatzbilder zu Serie 251 bis 255 (falsch oder gefÃ
 
 ## Serie 168 (24.12.2026)
 Ersatz fÃ¼r `hk_q_wunde` aus Serie 167 (vom Sicherheitsfilter abgelehnt).
+
+## Serie 260 bis 265 (24.12.2026)
+Kochbuch Handgriff-Karten Paket 2 (Stufe 2 und 3): 140 Schrittbilder `hg_*` (35 Karten je 4 Schritte). Keine Artbilder. Wartet auf Freigabe.

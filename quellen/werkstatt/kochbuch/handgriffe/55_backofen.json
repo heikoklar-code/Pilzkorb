@@ -1,0 +1,33 @@
+{
+ "nr": 55,
+ "schluessel": "backofen",
+ "name": "Im Ofen backen",
+ "merk": "Oben goldbraun, ein Holzstäbchen kommt sauber heraus.",
+ "achtung": "Immer mit trockenen Topflappen, nasse leiten die Hitze durch.",
+ "bilder": [
+  {
+   "bild": "hg_backofen_1",
+   "titel": "Vorheizen",
+   "satz": "Heiz den Ofen vor, bevor du etwas hineinschiebst.",
+   "motiv": "Eine Hand dreht den Temperaturknopf eines einfachen Backofens, die Ofentür ist geschlossen"
+  },
+  {
+   "bild": "hg_backofen_2",
+   "titel": "Mittlere Schiene",
+   "satz": "Stell die Form auf den Rost in der Mitte.",
+   "motiv": "Zwei Hände in dicken Topflappen schieben eine Auflaufform mit rohen Äpfeln auf den mittleren Rost im offenen Backofen"
+  },
+  {
+   "bild": "hg_backofen_3",
+   "titel": "Tür zu lassen",
+   "satz": "Lass die Tür am Anfang zu, schau durch die Scheibe.",
+   "motiv": "Blick durch die geschlossene Glastür eines Backofens auf eine Form, warmes Licht"
+  },
+  {
+   "bild": "hg_backofen_4",
+   "titel": "Herausholen",
+   "satz": "Stell die heiße Form auf ein Brett oder einen Untersetzer.",
+   "motiv": "Zwei Hände in Topflappen stellen eine Form mit goldbraunen Bratäpfeln auf das Holzbrett"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 50,
+ "schluessel": "abschaeumen",
+ "name": "Abschäumen",
+ "merk": "Die Brühe bleibt klar.",
+ "achtung": "Vorsicht vor heißem Dampf. Nicht umrühren, sonst wird es trüb.",
+ "bilder": [
+  {
+   "bild": "hg_abschaeumen_1",
+   "titel": "Warten",
+   "satz": "Beim Aufkochen steigt grauer Schaum nach oben.",
+   "motiv": "Brühe mit Gemüse kocht im weißen Emailtopf mit blauem Rand, grauweißer Schaum an der Oberfläche"
+  },
+  {
+   "bild": "hg_abschaeumen_2",
+   "titel": "Abheben",
+   "satz": "Zieh die Schaumkelle flach unter den Schaum.",
+   "motiv": "Eine Hand hebt mit einer Schaumkelle flach grauen Schaum von der Brühe"
+  },
+  {
+   "bild": "hg_abschaeumen_3",
+   "titel": "Abstreifen",
+   "satz": "Streif den Schaum in eine Tasse ab.",
+   "motiv": "Eine Schaumkelle wird über einer Tasse mit etwas Wasser abgeklopft, Schaum darin"
+  },
+  {
+   "bild": "hg_abschaeumen_4",
+   "titel": "Leise weiter",
+   "satz": "Dreh herunter, die Brühe soll nur leise ziehen.",
+   "motiv": "Klare goldene Brühe mit Gemüse im Emailtopf, ganz wenige kleine Bläschen"
+  }
+ ]
+}

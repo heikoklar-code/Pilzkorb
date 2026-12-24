@@ -1,0 +1,33 @@
+{
+ "nr": 46,
+ "schluessel": "mehlbinden",
+ "name": "Mit Mehl binden",
+ "merk": "Die Soße ist sämig und ohne Klümpchen.",
+ "achtung": "Nach dem Mehl ein paar Minuten kochen, sonst schmeckt es roh.",
+ "bilder": [
+  {
+   "bild": "hg_mehlbinden_1",
+   "titel": "Bestäuben",
+   "satz": "Streu das Mehl dünn über das gebratene Gemüse.",
+   "motiv": "Eine Hand siebt Mehl aus einem kleinen Sieb über angeschwitzte Zwiebeln im weißen Emailtopf mit blauem Rand"
+  },
+  {
+   "bild": "hg_mehlbinden_2",
+   "titel": "Anschwitzen",
+   "satz": "Rühr eine Minute, bis das Mehl das Fett aufgesogen hat.",
+   "motiv": "Ein Holzlöffel rührt Zwiebeln, die gleichmäßig von hellem Mehl überzogen sind, im Emailtopf"
+  },
+  {
+   "bild": "hg_mehlbinden_3",
+   "titel": "Kalt angießen",
+   "satz": "Gieß kalte Flüssigkeit in kleinen Schlucken zu und rühr kräftig.",
+   "motiv": "Eine Hand gießt kalte Brühe in kleinem Schluck in den Emailtopf, die andere rührt mit einem Schneebesen eine glatte dicke Masse"
+  },
+  {
+   "bild": "hg_mehlbinden_4",
+   "titel": "Köcheln",
+   "satz": "Lass alles 5 Minuten leise kochen und rühr dabei.",
+   "motiv": "Sämige helle Soße im Emailtopf mit kleinen Blasen, ein Holzlöffel zeigt, dass sie am Löffel haftet"
+  }
+ ]
+}

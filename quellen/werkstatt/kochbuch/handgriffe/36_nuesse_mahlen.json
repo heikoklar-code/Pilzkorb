@@ -1,0 +1,33 @@
+{
+ "nr": 36,
+ "schluessel": "nuesse_mahlen",
+ "name": "Nüsse mahlen",
+ "merk": "Feine lockere Brösel, nichts Schmieriges.",
+ "achtung": "Nie die Finger in die Mühle. Nachschieben nur mit dem Stopfer.",
+ "bilder": [
+  {
+   "bild": "hg_nuesse_mahlen_1",
+   "titel": "Abkühlen",
+   "satz": "Die gerösteten Nüsse müssen ganz kalt sein, sonst schmiert die Mühle.",
+   "motiv": "Goldene geschälte Haselnüsse liegen ausgebreitet auf einem flachen weißen Teller, keine Hände"
+  },
+  {
+   "bild": "hg_nuesse_mahlen_2",
+   "titel": "Mühle festmachen",
+   "satz": "Spann die Mühle fest an den Tisch und stell eine Schüssel darunter.",
+   "motiv": "Zwei Hände schrauben eine altmodische Nussmühle aus Metall mit Kurbel an eine Tischkante, darunter eine Schüssel"
+  },
+  {
+   "bild": "hg_nuesse_mahlen_3",
+   "titel": "Kurbeln",
+   "satz": "Fülle wenige Nüsse ein und kurble gleichmäßig.",
+   "motiv": "Eine Hand dreht die Kurbel einer altmodischen Nussmühle, die andere drückt mit dem hölzernen Stopfer nach, feine Nussbrösel fallen in die Schüssel"
+  },
+  {
+   "bild": "hg_nuesse_mahlen_4",
+   "titel": "Locker lassen",
+   "satz": "Drück das Nussmehl nicht zusammen. Verbrauche es bald.",
+   "motiv": "Eine Schüssel voll lockerer fein gemahlener Haselnüsse, ein Löffel hebt etwas heraus"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken. Wo eine Pfanne vorkommt, ist es immer dieselbe schwarze Eisenpfanne; wo ein Topf vorkommt, immer derselbe weiße Emailtopf mit blauem Rand. Ohne Holzbrett, wenn am Herd, Ofen oder Spülbecken gearbeitet wird.
+
+1. hg_pellkartoffeln_1.png: Eine Hand sticht mit einem kleinen Messer in eine Kartoffel mit Schale, die in einem weißen Emailtopf mit blauem Rand liegt, leichter Dampf
+2. hg_pellkartoffeln_2.png: Gekochte Kartoffeln mit Schale liegen ausgebreitet auf dem Holzbrett, keine Hände
+3. hg_pellkartoffeln_3.png: Eine Hand hält eine gekochte Kartoffel, die andere zieht mit einem kleinen Messer einen dünnen Schalenstreifen ab, daneben Schalen
+4. hg_pellkartoffeln_4.png: Eine Hand mit eingerollten Fingerkuppen hält eine gepellte gekochte Kartoffel, ein Küchenmesser schneidet gleichmäßige Scheiben, mehrere Scheiben liegen aufgefächert
+5. hg_reiben_1.png: Eine Hand hält eine Vierkantreibe in einer Schüssel, die andere reibt eine große geschälte rohe Kartoffel, die Finger weit von den Zacken
+6. hg_reiben_2.png: Zwei Hände geben geriebene rohe Kartoffeln aus einer Schüssel in die Mitte eines hellen Küchentuchs
+7. hg_reiben_3.png: Zwei Hände drehen ein zum Säckchen geschlossenes Küchentuch mit geriebenen Kartoffeln zu und drücken Saft in eine Schüssel
+8. hg_reiben_4.png: Eine Hand kippt braunen Kartoffelsaft vorsichtig aus einer Glasschüssel ab, am Schüsselboden bleibt eine weiße Stärkeschicht
+9. hg_apfel_1.png: Eine Hand hält einen Apfel, die andere schält mit einem Sparschäler, ein langes Stück Schale hängt herunter, über dem Holzbrett
+10. hg_apfel_2.png: Ein Küchenmesser halbiert die Hälfte eines geschälten Apfels zu Vierteln auf dem Holzbrett, die haltende Hand mit eingerollten Fingern
+11. hg_apfel_3.png: Ein Apfelviertel liegt auf dem Holzbrett, ein kleines Messer schneidet das Kerngehäuse mit einem geraden Schnitt ab, die andere Hand hält oben fest
+12. hg_apfel_4.png: Gleichmäßige Apfelspalten auf dem Holzbrett, eine Hand mit eingerollten Fingern schneidet die letzte Spalte
+13. hg_ausstechen_1.png: Zwei Hände reiben einen roten ungeschälten Apfel mit einem hellen Tuch trocken
+14. hg_ausstechen_2.png: Ein roter Apfel steht auf dem Holzbrett, eine Hand hält ihn seitlich, die andere setzt einen Apfelausstecher aus Metall von oben auf den Stiel
+15. hg_ausstechen_3.png: Eine Hand hält den stehenden roten Apfel seitlich, die andere dreht den Apfelausstecher von oben tief hinein
+16. hg_ausstechen_4.png: Ein ausgehöhlter roter Apfel steht auf dem Holzbrett, daneben das ausgestochene Kerngehäuse, eine Hand schabt mit einem Teelöffel das Loch sauber
+17. hg_speck_1.png: Eine Hand mit eingerollten Fingern hält ein Stück durchwachsenen Räucherspeck, ein Messer schneidet kleine Würfel auf dem Holzbrett
+18. hg_speck_2.png: Eine Hand schiebt rohe Speckwürfel vom Holzbrett in eine leere schwarze Eisenpfanne
+19. hg_speck_3.png: Speckwürfel braten in einer schwarzen Eisenpfanne in etwas klarem Fett, eine Hand rührt mit einem Holzlöffel
+20. hg_speck_4.png: Ein Schaumlöffel hebt goldbraune Speckwürfel aus einer schwarzen Eisenpfanne, klares Fett tropft ab
+21. hg_nuesse_roesten_1.png: Geschälte Haselnusskerne mit brauner Haut auf hellem Tuch, eine Hand nimmt einen dunklen verschrumpelten Kern heraus
+22. hg_nuesse_roesten_2.png: Zwei Hände in dicken Topflappen halten ein Backblech mit einer lockeren Lage gerösteter Haselnusskerne, die Haut ist aufgeplatzt
+23. hg_nuesse_roesten_3.png: Geröstete Haselnüsse liegen in der Mitte eines hellen Küchentuchs, zwei Hände schlagen die Ecken darüber
+24. hg_nuesse_roesten_4.png: Ein geöffnetes Küchentuch mit hellen goldenen Haselnüssen und abgeriebenen braunen Hautflocken, zwei Hände reiben im Tuch
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie260_Pilzkorb.zip

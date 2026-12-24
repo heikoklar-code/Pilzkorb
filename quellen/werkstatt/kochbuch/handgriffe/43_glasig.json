@@ -1,0 +1,33 @@
+{
+ "nr": 43,
+ "schluessel": "glasig",
+ "name": "Zwiebeln glasig dünsten",
+ "merk": "Die Würfel sind weich und durchscheinend, noch nicht braun.",
+ "achtung": "Kleine Hitze. Verbrannte Zwiebeln schmecken bitter.",
+ "bilder": [
+  {
+   "bild": "hg_glasig_1",
+   "titel": "Fett warm",
+   "satz": "Lass etwas Butter im Topf bei mittlerer Hitze schmelzen.",
+   "motiv": "Ein Stück Butter schmilzt am Boden eines weißen Emailtopfs mit blauem Rand, eine Hand hält den Griff"
+  },
+  {
+   "bild": "hg_glasig_2",
+   "titel": "Zwiebeln rein",
+   "satz": "Gib die Würfel dazu und rühr sie durch.",
+   "motiv": "Eine Hand schiebt rohe weiße Zwiebelwürfel vom Holzbrett in den Emailtopf mit blauem Rand"
+  },
+  {
+   "bild": "hg_glasig_3",
+   "titel": "Kleine Hitze",
+   "satz": "Dreh herunter und rühr ab und zu.",
+   "motiv": "Zwiebelwürfel im Emailtopf, eine Hand rührt mit einem Holzlöffel, leichter Dampf, nichts gebräunt"
+  },
+  {
+   "bild": "hg_glasig_4",
+   "titel": "Glasig",
+   "satz": "Jetzt sind sie durchscheinend und duften süß.",
+   "motiv": "Nahaufnahme: ein Holzlöffel hebt weiche glänzende durchscheinende Zwiebelwürfel aus dem Emailtopf, nichts gebräunt"
+  }
+ ]
+}

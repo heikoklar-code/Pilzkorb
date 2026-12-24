@@ -1,0 +1,33 @@
+{
+ "nr": 62,
+ "schluessel": "panieren",
+ "name": "Mehlieren und panieren",
+ "merk": "Die Kruste sitzt rundum ohne Lücken.",
+ "achtung": "Reste von Mehl, Ei und Bröseln nach rohem Fleisch oder Fisch wegwerfen.",
+ "bilder": [
+  {
+   "bild": "hg_panieren_1",
+   "titel": "Drei Teller",
+   "satz": "Stell Mehl, verquirltes Ei und Brösel nebeneinander.",
+   "motiv": "Drei flache weiße Teller nebeneinander auf dem Tisch: Mehl, verquirltes Ei, Semmelbrösel, keine Hände"
+  },
+  {
+   "bild": "hg_panieren_2",
+   "titel": "In Mehl",
+   "satz": "Wende das Stück in Mehl und klopf es ab.",
+   "motiv": "Eine Hand wendet eine große Scheibe vom Hut eines Parasolpilzes in einem Teller mit Mehl"
+  },
+  {
+   "bild": "hg_panieren_3",
+   "titel": "Durch Ei",
+   "satz": "Zieh es durch das Ei und lass es abtropfen.",
+   "motiv": "Eine Gabel hebt eine bemehlte Parasolpilzhut-Scheibe tropfend aus einem Teller mit verquirltem Ei"
+  },
+  {
+   "bild": "hg_panieren_4",
+   "titel": "In Bröseln",
+   "satz": "Drück die Brösel nur sanft an und brate gleich.",
+   "motiv": "Zwei Fingerspitzen drücken Semmelbrösel sanft auf eine Parasolpilzhut-Scheibe im Bröselteller"
+  }
+ ]
+}

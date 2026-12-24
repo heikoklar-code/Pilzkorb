@@ -1,0 +1,33 @@
+{
+ "nr": 63,
+ "schluessel": "nudeln",
+ "name": "Nudeln kochen",
+ "merk": "Innen noch ein wenig fest, außen weich.",
+ "achtung": "Beim Abgießen den Dampf von dir weg.",
+ "bilder": [
+  {
+   "bild": "hg_nudeln_1",
+   "titel": "Viel Wasser",
+   "satz": "Ein Liter Wasser auf 100 Gramm Nudeln, zum Kochen bringen.",
+   "motiv": "Sprudelnd kochendes Wasser in einem großen weißen Emailtopf mit blauem Rand, eine Hand streut Salz hinein"
+  },
+  {
+   "bild": "hg_nudeln_2",
+   "titel": "Rein und rühren",
+   "satz": "Gib die Nudeln hinein und rühr gleich um.",
+   "motiv": "Eine Hand gibt Bandnudeln in kochendes Wasser im großen Emailtopf, die andere rührt mit einem Holzlöffel"
+  },
+  {
+   "bild": "hg_nudeln_3",
+   "titel": "Probieren",
+   "satz": "Probiere kurz vor der angegebenen Zeit.",
+   "motiv": "Eine Gabel hebt eine einzelne Bandnudel aus dem Topf"
+  },
+  {
+   "bild": "hg_nudeln_4",
+   "titel": "Abgießen",
+   "satz": "Gieß ins Sieb in der Spüle, vom Körper weg.",
+   "motiv": "Zwei Hände in Topflappen gießen Nudeln vom Körper weg in ein Sieb in einer Spüle, viel Dampf"
+  }
+ ]
+}

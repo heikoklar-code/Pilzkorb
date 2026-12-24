@@ -1,0 +1,33 @@
+{
+ "nr": 34,
+ "schluessel": "speck",
+ "name": "Speck auslassen",
+ "merk": "Die Würfel sind goldbraun und schwimmen in klarem Fett.",
+ "achtung": "Kleine Hitze. Spritzt es, halte den Deckel als Schild bereit.",
+ "bilder": [
+  {
+   "bild": "hg_speck_1",
+   "titel": "Würfeln",
+   "satz": "Schneide den Speck in kleine gleiche Würfel.",
+   "motiv": "Eine Hand mit eingerollten Fingern hält ein Stück durchwachsenen Räucherspeck, ein Messer schneidet kleine Würfel auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_speck_2",
+   "titel": "Kalt ansetzen",
+   "satz": "Gib die Würfel in die kalte Pfanne und schalte erst dann ein.",
+   "motiv": "Eine Hand schiebt rohe Speckwürfel vom Holzbrett in eine leere schwarze Eisenpfanne"
+  },
+  {
+   "bild": "hg_speck_3",
+   "titel": "Langsam braten",
+   "satz": "Rühr oft um, bis das Fett austritt.",
+   "motiv": "Speckwürfel braten in einer schwarzen Eisenpfanne in etwas klarem Fett, eine Hand rührt mit einem Holzlöffel"
+  },
+  {
+   "bild": "hg_speck_4",
+   "titel": "Herausheben",
+   "satz": "Hebe die goldbraunen Würfel heraus. Im Fett kannst du weiterkochen.",
+   "motiv": "Ein Schaumlöffel hebt goldbraune Speckwürfel aus einer schwarzen Eisenpfanne, klares Fett tropft ab"
+  }
+ ]
+}

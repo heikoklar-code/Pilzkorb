@@ -1,0 +1,33 @@
+{
+ "nr": 57,
+ "schluessel": "fleisch_gar",
+ "name": "Ist das Fleisch gar?",
+ "merk": "Klarer Saft, nichts Rosa bei Geflügel, Hack und Schwein.",
+ "achtung": "Geflügel, Hackfleisch und Wild immer ganz durch: 70 Grad für 2 Minuten.",
+ "bilder": [
+  {
+   "bild": "hg_fleisch_gar_1",
+   "titel": "Dickste Stelle",
+   "satz": "Such die dickste Stelle, dort dauert es am längsten.",
+   "motiv": "Ein gegartes Hähnchenbrustfilet in der schwarzen Eisenpfanne, ein Finger zeigt auf die dickste Stelle ohne sie zu berühren"
+  },
+  {
+   "bild": "hg_fleisch_gar_2",
+   "titel": "Messen",
+   "satz": "Stich das Thermometer bis in die Mitte: 70 Grad.",
+   "motiv": "Ein Einstich-Küchenthermometer mit Zeiger steckt seitlich bis zur Mitte in einer gebratenen Frikadelle, keine Ziffern lesbar"
+  },
+  {
+   "bild": "hg_fleisch_gar_3",
+   "titel": "Anschneiden",
+   "satz": "Ohne Thermometer: schneide hinein und sieh nach.",
+   "motiv": "Ein Messer und eine Gabel öffnen ein gegartes Hähnchenbrustfilet, innen durchgehend weiß"
+  },
+  {
+   "bild": "hg_fleisch_gar_4",
+   "titel": "Saft ansehen",
+   "satz": "Der Saft muss klar sein, nicht rosa.",
+   "motiv": "Nahaufnahme: klarer heller Fleischsaft tritt aus dem Einschnitt eines durchgegarten Hähnchenstücks auf einem weißen Teller"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 48,
+ "schluessel": "duensten",
+ "name": "Dünsten",
+ "merk": "Das Gemüse ist weich und behält seine Farbe.",
+ "achtung": "Beim Deckelheben die Öffnung von dir weg, der Dampf ist heiß.",
+ "bilder": [
+  {
+   "bild": "hg_duensten_1",
+   "titel": "Wenig Flüssigkeit",
+   "satz": "Gib nur einen kleinen Schluck Wasser in den Topf.",
+   "motiv": "Eine Hand gießt aus einem kleinen Glas wenig Wasser zu Apfelstücken im weißen Emailtopf mit blauem Rand, der Boden ist knapp bedeckt"
+  },
+  {
+   "bild": "hg_duensten_2",
+   "titel": "Deckel drauf",
+   "satz": "Leg den Deckel auf, der Dampf gart alles.",
+   "motiv": "Eine Hand setzt einen Deckel auf den weißen Emailtopf"
+  },
+  {
+   "bild": "hg_duensten_3",
+   "titel": "Leise",
+   "satz": "Kleine Hitze, ab und zu rühren.",
+   "motiv": "Eine Hand hebt den Deckel schräg vom Körper weg, Dampf zieht nach hinten, die andere rührt mit einem Holzlöffel Apfelstücke"
+  },
+  {
+   "bild": "hg_duensten_4",
+   "titel": "Probe",
+   "satz": "Geht die Gabel leicht hinein, ist es fertig.",
+   "motiv": "Eine Gabel sticht in ein weiches Apfelstück im Emailtopf"
+  }
+ ]
+}

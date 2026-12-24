@@ -1,0 +1,33 @@
+{
+ "nr": 64,
+ "schluessel": "blanchieren",
+ "name": "Blanchieren",
+ "merk": "Die Blätter sind leuchtend grün und zusammengefallen.",
+ "achtung": "Heißes Wasser spritzt. Blätter mit der Kelle hineinlegen.",
+ "bilder": [
+  {
+   "bild": "hg_blanchieren_1",
+   "titel": "Kochen",
+   "satz": "Bring viel Wasser mit etwas Salz zum Kochen.",
+   "motiv": "Sprudelnd kochendes Wasser im weißen Emailtopf mit blauem Rand, daneben eine Schüssel mit kaltem Wasser"
+  },
+  {
+   "bild": "hg_blanchieren_2",
+   "titel": "Kurz hinein",
+   "satz": "Die Blätter nur etwa eine halbe Minute hineinlegen.",
+   "motiv": "Eine Schaumkelle taucht frische Brennnesselblätter in kochendes Wasser im Emailtopf, die Hand hält nur den Kellenstiel"
+  },
+  {
+   "bild": "hg_blanchieren_3",
+   "titel": "Abschrecken",
+   "satz": "Heb sie sofort in kaltes Wasser.",
+   "motiv": "Eine Schaumkelle legt leuchtend grüne blanchierte Blätter in eine Schüssel mit kaltem Wasser"
+  },
+  {
+   "bild": "hg_blanchieren_4",
+   "titel": "Ausdrücken",
+   "satz": "Drück das Wasser mit den Händen heraus.",
+   "motiv": "Zwei Hände drücken eine Kugel leuchtend grüner blanchierter Blätter über der Schüssel aus"
+  }
+ ]
+}

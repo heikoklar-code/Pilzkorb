@@ -1,0 +1,33 @@
+{
+ "nr": 47,
+ "schluessel": "garziehen",
+ "name": "Gar ziehen lassen",
+ "merk": "Das Wasser dampft und zittert, es sprudelt nicht.",
+ "achtung": "Sprudelndes Wasser lässt Klößchen und Fisch zerfallen.",
+ "bilder": [
+  {
+   "bild": "hg_garziehen_1",
+   "titel": "Aufkochen",
+   "satz": "Bring Wasser mit Salz erst zum Kochen.",
+   "motiv": "Sprudelnd kochendes Wasser im weißen Emailtopf mit blauem Rand, eine Hand streut Salz hinein"
+  },
+  {
+   "bild": "hg_garziehen_2",
+   "titel": "Zurückdrehen",
+   "satz": "Dreh herunter, bis das Sprudeln aufhört.",
+   "motiv": "Eine Hand dreht am Schaltknopf eines Herdes, auf dem der weiße Emailtopf steht, die Wasserfläche ist ruhig"
+  },
+  {
+   "bild": "hg_garziehen_3",
+   "titel": "Einlegen",
+   "satz": "Lass das Gargut sanft mit der Schaumkelle hinein.",
+   "motiv": "Eine Schaumkelle senkt ein helles Klößchen in ruhiges dampfendes Wasser im Emailtopf"
+  },
+  {
+   "bild": "hg_garziehen_4",
+   "titel": "Obenauf",
+   "satz": "Klößchen sind meist gar, wenn sie oben schwimmen und kurz gezogen haben.",
+   "motiv": "Mehrere helle Klößchen schwimmen an der ruhigen Wasserfläche im Emailtopf, eine Schaumkelle hebt eines heraus"
+  }
+ ]
+}
