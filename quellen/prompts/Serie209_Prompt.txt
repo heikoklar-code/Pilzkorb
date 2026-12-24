@@ -1,0 +1,41 @@
+Erstelle 37 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Suppen kochen in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k2_kartsuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: rohe Kartoffeln, eine Zwiebel, eine Möhre, ein Stück Butter, ein Krug klare Gemüsebrühe, ein Schälchen Salz, ein Bündel junge Spitzwegerichblätter (lange schmale Blätter mit deutlichen parallelen Adern), ein leerer dunkelblauer Kochtopf. Keine Hände
+2. k2_kartsuppe_wuerfeln.png: Zwei Hände schneiden geschälte Kartoffeln in gleich große Würfel auf einem Holzbrett, daneben gewürfelte Möhre und Zwiebel, die Finger sind eingerollt
+3. k2_kartsuppe_duensten.png: Blick schräg von oben in einen dunkelblauen Kochtopf: glasige helle Zwiebelwürfel in schäumender Butter, eine Hand rührt mit einem Holzlöffel
+4. k2_kartsuppe_aufgiessen.png: Eine Hand gießt aus einem Krug klare Gemüsebrühe in einen dunkelblauen Kochtopf mit Kartoffel- und Möhrenwürfeln
+5. k2_kartsuppe_stampfen.png: Eine Hand zerdrückt mit einem Kartoffelstampfer weich gekochte Kartoffeln und Möhren in einem dunkelblauen Kochtopf, einige Stücke bleiben ganz
+6. k2_kartsuppe_verbrannt.png: Blick schräg von oben in einen dunkelblauen Kochtopf mit schwarz angebrannten Zwiebelwürfeln, leichter Rauch. Keine Hände
+7. k2_neunsuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein flacher Korb mit jungen Brennnesselspitzen, Löwenzahnblättern, Spitzwegerichblättern und wenigen Blättchen Waldsauerklee, eine Zwiebel, eine Kartoffel, Butter, ein Krug Gemüsebrühe, ein Kännchen Sahne, ein Paar Gartenhandschuhe. Keine Hände
+8. k2_neunsuppe_verlesen.png: Zwei Hände in dünnen Gartenhandschuhen verlesen über einem Sieb junge Brennnesselspitzen und Löwenzahnblätter, die Blätter sind nass
+9. k2_neunsuppe_duensten.png: Blick schräg von oben in einen cremefarbenen Suppentopf: Zwiebel- und Kartoffelwürfel in Butter, eine Hand rührt mit einem Holzlöffel
+10. k2_neunsuppe_aufgiessen.png: Eine Hand gießt aus einem Krug klare Brühe in einen cremefarbenen Suppentopf mit angedünsteten Kartoffelwürfeln
+11. k2_neunsuppe_kraeuter.png: Zwei Hände geben frische grüne Kräuter (Brennnessel, Löwenzahn, Spitzwegerich) von einem Holzbrett in einen dampfenden cremefarbenen Suppentopf, mit einem Holzlöffel
+12. k2_neunsuppe_kocht.png: Blick schräg von oben in einen cremefarbenen Suppentopf: wild sprudelnde Brühe mit zerkochten grau-braunen matschigen Kräutern. Keine Hände
+13. k2_pilzsuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Korb mit frischen Maronenröhrlingen und Pfifferlingen, eine Zwiebel, Butter, ein Schälchen Mehl, ein Krug Gemüsebrühe, ein Kännchen Sahne, wenige Blättchen Waldsauerklee, ein Pilzmesser mit Bürste. Keine Hände
+14. k2_pilzsuppe_putzen.png: Zwei Hände putzen einen Maronenröhrling trocken mit der Bürste eines Pilzmessers über einem Holzbrett, daneben geschnittene Pilzscheiben
+15. k2_pilzsuppe_anbraten.png: Blick schräg von oben in einen breiten emaillierten Kochtopf: leicht gebräunte Pilzscheiben und Zwiebelwürfel in Butter, eine Hand rührt mit einem Holzlöffel
+16. k2_pilzsuppe_mehl.png: Eine Hand streut mit einem Löffel etwas Mehl über angebratene Pilze in einem breiten emaillierten Kochtopf
+17. k2_pilzsuppe_aufgiessen.png: Eine Hand gießt aus einem Krug Brühe in einen breiten emaillierten Kochtopf mit Pilzen, die andere Hand rührt mit einem Schneebesen, die Suppe ist glatt
+18. k2_pilzsuppe_klumpen.png: Blick schräg von oben in einen breiten emaillierten Kochtopf: Pilzsuppe mit dicken weißen Mehlklumpen. Keine Hände
+19. k2_trockensuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale mit getrockneten Steinpilzscheiben, ein Krug Wasser, eine Zwiebel, Butter, eine Schale Gerstengraupen, ein Schälchen Salz, ein sauberes Leinentuch, ein Sieb, eine leere Keramikschüssel. Keine Hände
+20. k2_trockensuppe_einweichen.png: Eine Hand drückt getrocknete Pilzscheiben in einer Keramikschüssel voller Wasser unter, das Wasser färbt sich hellbraun
+21. k2_trockensuppe_seihen.png: Zwei Hände gießen braunes Pilzwasser aus einer Keramikschüssel durch ein Leinentuch in einem Sieb in einen Topf, im Tuch bleibt etwas Sand
+22. k2_trockensuppe_duensten.png: Blick schräg von oben in einen schwarzen gusseisernen Topf: glasige Zwiebelwürfel in Butter, eine Hand rührt mit einem Holzlöffel
+23. k2_trockensuppe_dazu.png: Eine Hand schüttet Gerstengraupen in einen schwarzen gusseisernen Topf mit eingeweichten Pilzen und brauner Brühe
+24. k2_trockensuppe_wegschuetten.png: Zwei Hände gießen braunes Pilz-Einweichwasser aus einer Keramikschüssel in einen steinernen Ausguss
+25. k2_linsen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale trockene braune Linsen, eine Zwiebel, eine Möhre, ein Stück Knollensellerie, eine Flasche Essig, ein Schälchen Salz, ein Krug Wasser, ein leerer roter emaillierter Kochtopf. Keine Hände
+26. k2_linsen_verlesen.png: Zwei Hände verlesen braune Linsen in einem Sieb und nehmen ein kleines Steinchen heraus
+27. k2_linsen_duensten.png: Blick schräg von oben in einen roten emaillierten Kochtopf: Würfel von Zwiebel, Möhre und Sellerie dünsten, eine Hand rührt mit einem Holzlöffel
+28. k2_linsen_wasser.png: Eine Hand gießt aus einem Krug Wasser in einen roten emaillierten Kochtopf mit Linsen und Gemüsewürfeln
+29. k2_linsen_kochen.png: Zwei Finger zerdrücken eine weich gekochte Linse über einem roten emaillierten Kochtopf mit leise köchelnden Linsen
+30. k2_linsen_hart.png: Eine Hand hält einen Holzlöffel mit noch harten, trockenen, unzerkochten ganzen Linsen
+31. k2_maronisuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale glänzende Esskastanien mit spitzer Spitze und hellem Haarbüschel, eine Zwiebel, Butter, ein Krug Gemüsebrühe, ein Kännchen Sahne, ein Schälchen Salz, ein kurzes spitzes Messer, ein leeres dunkles Backblech. Keine Hände
+32. k2_maronisuppe_einritzen.png: Zwei Hände ritzen mit einem kurzen spitzen Messer ein Kreuz in die gewölbte Seite einer Esskastanie auf einem Holzbrett, die Klinge zeigt von den Fingern weg
+33. k2_maronisuppe_schaelen.png: Zwei Hände schälen mit Hilfe eines Geschirrtuchs eine heiße geröstete Esskastanie, die helle Frucht kommt aus der aufgesprungenen Schale
+34. k2_maronisuppe_duensten.png: Blick schräg von oben in einen kupferfarbenen Kochtopf: glasige Zwiebelwürfel in Butter, eine Hand rührt mit einem Holzlöffel
+35. k2_maronisuppe_kochen.png: Blick schräg von oben in einen kupferfarbenen Kochtopf: geschälte Esskastanien köcheln in Brühe, eine Hand sticht mit einer Gabel in eine Kastanie
+36. k2_maronisuppe_ross.png: Zwei ganze Rosskastanien neben ihrer grünen Fruchtschale mit wenigen groben Stacheln, rundlich mit großem hellem Fleck, ohne Haarbüschel. Keine Hände
+37. k2_maronisuppe_fertig.png: Ein tiefer Keramikteller mit glatter hellbrauner Maronensuppe, ein Sahnewirbel und ein paar Kastanienstückchen darauf. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 37 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie209_Pilzkorb.zip

@@ -1,0 +1,155 @@
+{
+ "name": "Suppe aus Trockenpilzen",
+ "dauer": "Einweichen 1 Stunde, kochen etwa 45 Minuten · für die Familie",
+ "oma": "Im Einweichwasser steckt der ganze Wald. Nur den Sand unten lässt du drin.",
+ "lob": "Im tiefsten Winter schmeckt es nach September.",
+ "bereit": {
+  "zutaten": "getrocknete, geprüfte Pilze, Wasser, Zwiebel, Butter, Gerstengraupen, Salz",
+  "geraete": "Schüssel, Sieb, sauberes Tuch, Messer, Brett, Topf, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "trockenpilzsuppe",
+  "bereit": "k2_trockensuppe_bereit",
+  "einweichen": "k2_trockensuppe_einweichen",
+  "seihen": "k2_trockensuppe_seihen",
+  "duensten": "k2_trockensuppe_duensten",
+  "dazu": "k2_trockensuppe_dazu",
+  "wegschuetten": "k2_trockensuppe_wegschuetten"
+ },
+ "schritte": [
+  {
+   "b": [
+    "einweichen"
+   ],
+   "was": [
+    "Trockenpilze liegen in Wasser"
+   ],
+   "t": "Die getrockneten Pilze in Wasser einweichen.",
+   "m": "Die Pilze sind weich und prall.",
+   "w": "Etwa eine Stunde, dann sind sie wieder wach.",
+   "a": "Riechen die Pilze muffig oder sind Fraßspuren dran, wegwerfen."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Einweichwasser läuft durch ein Tuch"
+   ],
+   "t": "Das Einweichwasser durch ein Tuch gießen und aufheben.",
+   "m": "Im Tuch bleibt Sand hängen, das Wasser darunter ist braun und klar.",
+   "w": "Gieß langsam, den letzten Schluck lässt du in der Schüssel."
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Zwiebel dünstet in Butter"
+   ],
+   "t": "Die Zwiebel würfeln und in Butter andünsten.",
+   "m": "Die Zwiebel wird glasig.",
+   "w": "Kleine Hitze, sie soll nicht braun werden."
+  },
+  {
+   "b": [
+    "dazu"
+   ],
+   "was": [
+    "Pilze, Graupen und Wasser kommen dazu"
+   ],
+   "t": "Pilze, Graupen und Einweichwasser dazugeben.",
+   "m": "Alles ist gut mit Flüssigkeit bedeckt.",
+   "w": "Graupen trinken viel, halt Wasser bereit."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Suppe mit Graupen"
+   ],
+   "t": "Lange sanft kochen und salzen.",
+   "m": "Die Graupen sind weich, die Suppe ist sämig.",
+   "w": "Ab und zu umrühren, sonst setzt sie an.",
+   "a": "Trockenpilze gut durchkochen, mindestens 20 Minuten."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Pilze",
+  "Wasser",
+  "Zwiebel",
+  "Butter",
+  "Gerstengraupen",
+  "Salz"
+ ],
+ "falsch": [
+  "Zucker",
+  "Essig",
+  "Vanille"
+ ],
+ "fragen": [
+  {
+   "f": "Die Pilze sind weich. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "wegschuetten",
+     "t": "Wasser wegschütten",
+     "n": "Dann geht der ganze Geschmack in den Ausguss."
+    },
+    {
+     "b": "seihen",
+     "t": "Wasser durch ein Tuch gießen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wozu das Tuch?",
+   "o": [
+    {
+     "t": "um Sand zurückzuhalten",
+     "r": 1
+    },
+    {
+     "t": "um die Farbe zu entfernen",
+     "n": "Die braune Farbe darf bleiben."
+    },
+    {
+     "t": "um das Wasser zu kühlen",
+     "n": "Dafür braucht man kein Tuch."
+    }
+   ]
+  },
+  {
+   "f": "Wann ist die Suppe fertig?",
+   "o": [
+    {
+     "b": "dazu",
+     "t": "wenn die Graupen weich sind",
+     "r": 1
+    },
+    {
+     "t": "sobald sie einmal aufkocht",
+     "n": "Dann sind die Graupen noch hart."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was machst du mit dem Einweichwasser?",
+  "o": [
+   {
+    "t": "Durch ein Tuch gießen und mitkochen"
+   },
+   {
+    "t": "Wegschütten",
+    "n": "Darin steckt der Geschmack."
+   },
+   {
+    "t": "Kalt dazu trinken",
+    "n": "Es muss mitkochen."
+   }
+  ]
+ }
+}

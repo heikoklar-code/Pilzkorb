@@ -94,3 +94,8 @@ Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holund
 
 ## Gruppe C7: Bildauftrag (24.12.2026, vom Nutzer freigegeben, Sammelauftrag, niedrige Qualität)
 Serie225 batch_6b2d4c847e8081909a2043f6402bbf7b, Serie226 batch_6b2d4c858ae8819082a25131519a6a67, Serie227 batch_6b2d4c86a9608190a4c1c40d6fb07e4d (je 14 Bilder `k4_*`). Nicht noch einmal bestellen.
+
+### Stand Gruppe C3 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 37 Bilder `k2_*` vom Nutzer freigegeben und bestellt (nicht noch einmal bestellen): Serie209 batch_6b2d4cb4158c81908832dec2cd00fb16, Serie210 batch_6b2d4cb51be88190bd031ae2289a8fbf, Serie211 batch_6b2d4cb5ec3c81908a1fbf58f213f807. Prompt für alle drei: `quellen/prompts/Serie209_Prompt.txt`. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
+Beim Einbau: Linsensuppe nutzt als fertiges Gericht `linsensuppe` (das Spiel zeigt noch `einkochtopf`), Maronensuppe das neue `k2_maronisuppe_fertig`.
+Gemeldete Handgriffe: Gemüse und Zwiebel würfeln · Zwiebel glasig dünsten · mit Brühe oder Wasser aufgießen · stampfen · heiße Suppe pürieren · Kräuter verlesen und waschen, Brennnessel anfassen · Pilze trocken putzen · mit Mehl bestäuben und glatt angießen · Trockenpilze einweichen und Sud durchseihen · Linsen verlesen · Maronen einritzen, rösten, heiß schälen.

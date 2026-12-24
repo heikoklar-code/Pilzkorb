@@ -228,3 +228,6 @@ Kochbuch Gruppe C5 (Stufe 3): 36 Bereitlege-, Schritt- und Falsch-Bilder `k3_*` 
 
 ## Serie 240 (24.12.2026)
 Drei Ersatzbilder Frühlingssalat (Buchenblätter mit glattem Rand), Kochbuch Gruppe C1. Keine Artbilder. Vom Nutzer freigegeben und bestellt.
+
+## Serie 209 (24.12.2026)
+Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder für Kartoffelsuppe, Neunkräutersuppe, Waldpilzsuppe, Trockenpilzsuppe, Linsensuppe, Maronensuppe (mit fertigem Teller). Keine Artbilder. Vom Nutzer freigegeben und bestellt, als drei Aufträge mit den Ordnern Serie209 bis 211. Serie 212 ist frei.
