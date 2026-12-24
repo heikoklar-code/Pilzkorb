@@ -92,4 +92,4 @@ Quellen: Öko-Test „Bundesamt warnt: Nüsse können Schimmelpilzgifte enthalte
 
 Quellen: Bürgerliches Gesetzbuch § 911 (Früchte, die auf ein Nachbargrundstück fallen; gilt nicht bei öffentlichem Grund); Wikipedia „Echte Walnuss“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 2 und 3 (Platz, Tiere).)

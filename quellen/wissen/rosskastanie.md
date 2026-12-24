@@ -92,4 +92,4 @@ Quellen: Wikipedia „Gewöhnliche Rosskastanie“; bussgeldkatalog.org „Wildt
 
 Quellen: Wikipedia „Gewöhnliche Rosskastanie“ (Pseudomonas); NABU „Rosskastanien leiden stark unter der Miniermotte“; Pflanzenschutzamt Berlin „Laubsammeln und -entsorgung“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 1 bis 3 (Melden, Entsorgen, Wurzeln schonen).)

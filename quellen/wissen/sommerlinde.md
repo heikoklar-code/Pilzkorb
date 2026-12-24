@@ -92,4 +92,4 @@ Quellen: SDW Faltblatt „Linde“; Wikipedia „Sommerlinde“; VDE „Blitzsch
 
 Quellen: Bundesnaturschutzgesetz § 28 (Naturdenkmäler); vorhandene Datei `winterlinde.md`.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 2 und 3 (schonend sammeln, Wurzelbereich).)

@@ -92,4 +92,4 @@ Quellen: Wikipedia „Spitzahorn“; vorhandene Datei `bergahorn.md` (Pferde, Si
 
 Quellen: Sächsisches Landesamt für Landwirtschaft, Merkblatt „Asiatischer Laubholzbockkäfer“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 5 Fakt 2 (Holz lagern).)
