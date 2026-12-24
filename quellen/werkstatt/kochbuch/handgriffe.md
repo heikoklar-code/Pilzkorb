@@ -67,3 +67,79 @@
 - Speck würfeln und auslassen; mit Essig ablöschen; Kräuter waschen und zupfen
 - Dünnen Teig rühren; im heißen Fett ausbacken (mit Fettbrand-Regel); Nudeln kochen; Kräuter blanchieren und hacken
 - Brötchen einweichen und Hackteig kneten; Frikadellen formen; Gargrad prüfen
+
+## Gruppe C5: Stufe 3 (24.12.2026)
+- Pilze putzen und schneiden; Kräuter in Streifen schneiden und hacken; Butter mit Kräutern verkneten
+- Kalte Kartoffeln pellen und in Scheiben schneiden; Zwiebel würfeln; Kartoffeln reiben und im Tuch ausdrücken
+- Pfannkuchenteig glatt rühren; Pfannkuchen wenden; brennendes Fett mit dem Deckel löschen
+- Fisch schuppen, ausnehmen, waschen und trocken tupfen; mehlieren; Gargrad beim Fisch prüfen
+
+# Zusammengefasst (alle 10 Gruppen, Doppelte entfernt)
+
+Jede Zeile ist eine Handgriff-Karte. Zahl der Karten steht in der Überschrift.
+
+## 1. Waschen, Putzen, Schneiden (13)
+1. Kräuter und Blätter verlesen, sicher erkennen, waschen, trocknen (auch Brennnesseln anfassen)
+2. Kräuter schneiden, zupfen und hacken
+3. Beeren verlesen, waschen und abstreifen
+4. Pilze putzen und schneiden (auch Parasol-Stiel herausdrehen)
+5. Zwiebel würfeln
+6. Gemüse und Kartoffeln schälen und würfeln
+7. Kartoffeln pellen und in Scheiben schneiden
+8. Kartoffeln reiben und ausdrücken
+9. Äpfel schälen, vierteln, entkernen, ausstechen
+10. Zwetschgen entsteinen
+11. Hagebutten auskratzen
+12. Speck würfeln und auslassen
+13. Fleisch von Häuten befreien und würfeln
+
+## 2. Nüsse und Wildfrüchte (4)
+14. Nüsse rösten, abreiben, mahlen, hacken
+15. Maronen einritzen, rösten, schälen
+16. Bucheckern schälen
+17. Eicheln schälen, wässern, rösten, mahlen
+
+## 3. Fisch (5)
+18. Fisch schuppen
+19. Fisch ausnehmen, waschen, trocken tupfen (gibt es schon im Muster)
+20. Stachelige Rückenflosse abschneiden
+21. Fisch filetieren und Gräten ziehen
+22. Gargrad beim Fisch prüfen
+
+## 4. Teig (10)
+23. Glatten Pfannkuchen- und Ausbackteig rühren
+24. Butter und Zucker schaumig rühren, Mehl unterheben
+25. Eier aufschlagen und trennen
+26. Mürbeteig kneten und ausrollen, ausstechen
+27. Hefe auflösen, Hefeteig kneten und gehen lassen
+28. Sauerteig ansetzen und füttern
+29. Laib, Kugeln und Stockbrot formen
+30. Strudelteig ausziehen und einrollen
+31. Backform fetten und Teig hineindrücken
+32. Garprobe beim Backen (Stäbchen, Klopfen)
+
+## 5. Herd, Pfanne, Topf, Ofen (13)
+33. Zwiebel glasig dünsten, Kräuter anwelken
+34. In Portionen scharf anbraten
+35. Mit Flüssigkeit ablöschen und aufgießen
+36. Mit Mehl binden (bestäuben, klümpchenfrei angießen)
+37. Mit Stärke oder Grieß binden
+38. Gar ziehen lassen und dünsten
+39. Sieben, Sud abgießen, abschäumen
+40. Stampfen und pürieren
+41. Im heißen Fett ausbacken, wenden, Fettbrand löschen
+42. Im Ofen backen und begießen
+43. Gargrad beim Fleisch prüfen
+44. Soße binden und abschmecken
+45. Feuer bis zur Glut und löschen
+
+## 6. Besondere Zubereitungen (9)
+46. Kohlblätter blanchieren, Päckchen wickeln, in der Glut garen
+47. Klößchen mit zwei Löffeln abstechen
+48. Hackteig mit eingeweichtem Brötchen kneten und formen
+49. Braten einreiben
+50. Beize ansetzen
+51. Kräuterbutter und Quark rühren, Salatsoße
+52. Honig und Butter sanft schmelzen
+53. Zuckersirup kochen
+54. Trockenpilze und Linsen vorbereiten
