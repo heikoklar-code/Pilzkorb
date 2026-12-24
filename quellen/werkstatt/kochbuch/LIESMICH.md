@@ -119,3 +119,6 @@ Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f481
 7 Bilder (`quellen/prompts/Serie250_Prompt.txt`) am 24.12. freigegeben und bestellt: batch_6b2d547905bc81909f4fa0041a86389d (nicht noch einmal bestellen).
 Die 4 Bucheckern-Bilder aus Serie 206 sind abgeholt und liegen in `motive/`.
 Serie228 abgeholt, angesehen und eingesetzt. Alle 42 Bilder von C7 sind fertig.
+
+## Gruppe A (Fisch), Stand 24.12.2026
+Fertig: 5 Gerichte in `muster/gerichte/` mit allen Bildern (Serie 154, 155, 161, 242). Handgriffe an den Strang "Kochbuch weiterentwickeln" gemeldet. Noch nicht im Spiel.
