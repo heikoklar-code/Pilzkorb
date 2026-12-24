@@ -55,3 +55,9 @@
 - Brennnesseln mit Handschuhen pflücken; Zwiebel würfeln; Kartoffeln schälen und würfeln; Suppe pürieren
 - Pilze putzen und schneiden; Eier aufschlagen und verquirlen
 - Teig kneten und gehen lassen; Teig rollen und um den Stock wickeln; Feuer bis zur Glut und löschen
+
+## Gruppe C4: Stufe 2 (24.12.2026)
+- Beeren verlesen und waschen; Beeren mit der Gabel abstreifen; durch ein Sieb streichen
+- Stärke kalt anrühren und binden; Grieß einrieseln lassen; Kräuter anwelken; Zuckersirup kochen
+- Äpfel vierteln und Kerngehäuse entfernen; Apfel ausstechen; Nüsse hacken
+- Dünsten; zerstampfen; im Ofen backen
