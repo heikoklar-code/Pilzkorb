@@ -32,3 +32,16 @@ Bildauftrag Serie 162 (freigegeben 24.12.): `batch_6b2cf83e71c48190bdab550c5ed3c
 **Durchspielen, alle 12 (24.12.):** `muster/anwendungen/*.json`, alle im Browser durchgespielt. Alle 34 Bilder (Serie 164 bis 166) sind in `img/motive/`; bei `hk_wegsalbe_seihen` wurden falsche Blätter wegretuschiert. Bereit zum Einbau, sobald der Nutzer die Seiten angesehen hat.
 
 Bildaufträge Serie 164 bis 166 (freigegeben 24.12.): `batch_6b2d527209148190854b6139c492735c`, `batch_6b2d52735d0c8190bdb38364c0a3cb82`, `batch_6b2d5274acf4819087fa192d2ad4f581`. Abgeholt.
+
+## Vorgaben für Stufe 1 bis 4 (aus der Abnahme von Stufe 5, 24.12.)
+Je Stufe 12 Einträge (Namen in `BUCH.hk` in `index.html`). Vorlage: `stufe5.py`, `lernen5.py`, `muster/`.
+- Je Eintrag: warmer Informationstext (keine drei Überschriften), jedes Fachwort erklären, 3 Bilder in zeitlicher Reihenfolge (Pflanze/Zutat, Zubereitung, fertig), „Das merkst du dir“ (3 Sätze), 3 Lernfragen, Durchspielen (Zuschauen, Mitmachen, Aus dem Kopf).
+- Jeden Fakt sorgfältig im Internet prüfen und Quellen nennen. Keine Heilversprechen.
+- Zielseite: „So lange dauert die Zubereitung“ mit genauer Angabe (nie „ein paar Wochen“) und „Warum braucht das seine Zeit?“.
+- Keine weißen Felder und Knöpfe, nur Rahmen.
+- Beim Mitmachen hat jede Antwort ein Bild (vorhandene zuerst nutzen).
+- Gefäße stehen bei den Geräten, nicht bei den Zutaten; die Pflanze darf in der Zutatenliste nicht fehlen.
+- Bilder ansehen: nur die richtige Pflanze, keine falschen Blätter oder Blüten. Vorhandene Bilder nutzen.
+- Handgriffe an `quellen/werkstatt/kochbuch/handgriffe.md` melden.
+- Bilder erst nach Ja des Nutzers bestellen (Anzahl und Kosten nennen; Sammelauftrag, niedrige Qualität, alle 10 Minuten nachsehen). Je Stufe etwa 40 Bilder, höchstens 30 US-Cent; Antwortbilder mitzählen. Seriennummer vorher mit `git pull` prüfen (andere Stränge zählen gleichzeitig).
+- `index.html` nicht ändern. Alles nach `quellen/werkstatt/heilkunde/` (eigene Dateien je Stufe, z. B. `stufe1.py`, `lernen1.py`, `muster/anwendungen/*.json`).
