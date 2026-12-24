@@ -34,3 +34,12 @@
 - Mit Mehl bestäuben und klümpchenfrei angießen
 - Trockenpilze einweichen und den Sud durch ein Tuch gießen; Linsen verlesen und abspülen
 - Maronen einritzen, rösten und heiß schälen
+
+## Gruppe C8: Stufe 4 (24.12.2026)
+- Honig und Butter sanft schmelzen, abkühlen lassen; Mürbteig rasch kneten und kalt stellen
+- Hefeteig kneten, gehen lassen, Kugeln formen (auch Brotteig)
+- Strudelteig auf dem Tuch hauchdünn ausziehen; Strudel mit dem Tuch einrollen
+- Teig in die Form drücken, Kuchenform fetten
+- Garprobe: Holzstäbchen, Brot abklopfen, auf das Knistern hören
+- Pilze putzen und gründlich durchbraten; Äpfel schälen und fein schneiden
+- Eicheln schälen, wässern, trocknen, rösten, mahlen
