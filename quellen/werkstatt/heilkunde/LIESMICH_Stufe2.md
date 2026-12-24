@@ -2,7 +2,7 @@
 
 **Fertig:** 12 Texte (`stufe2.py`), Merksätze und Lernfragen (`lernen2.py`), Durchspielen Zuschauen/Mitmachen/Aus dem Kopf (`muster/anwendungen/*.json`, alle 12 im Browser durchgeklickt). Der Nutzer hat noch nichts davon geprüft.
 
-**Offen:** Bilder, Prompt `quellen/prompts/Serie290_Prompt.txt` (55 Stück). Noch nicht bestellt, erst nach seinem Ja. Bis dahin steht dort "Bild folgt", und die Antwortknöpfe zeigen nur Text.
+**Offen:** Bilder, Prompt `quellen/prompts/Serie290_Prompt.txt` (54 Stück). Noch nicht bestellt, erst nach seinem Ja. Bis dahin steht dort "Bild folgt", und die Antwortknöpfe zeigen nur Text.
 
 **Einbauen (später, Haupt-Sitzung):** `STUFE` aus `stufe2.py` ersetzt "Mischen und Auskochen" in `HEIL` in `quellen/buecher/inhalt.py`. Schlüssel und Wald-Zutaten sind gleich geblieben. Bei `haustee` steht dort Brennnessel als Wald-Zutat (`{'nessel': 1}`), in der Mischung kommt sie nicht vor.
 
