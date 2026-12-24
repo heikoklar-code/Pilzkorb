@@ -41,55 +41,55 @@ Quellen: DGfM „Pilz des Jahres 2017: Judasohr“
 Quellen: DGfM „Pilz des Jahres 2017: Judasohr“; pilzkurse.com „Judasohr“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er **zersetzt Holz**, meist an alten Holunderästen.
-   - Frage: Was macht er mit Holz?
-   - ✔ Er baut es ab. · ✘ Er macht es frisch. · ✘ Er leuchtet darin.
-2. Er kann **Trockenzeiten überstehen** und lebt nach Regen weiter.
-   - Frage: Was übersteht er?
-   - ✔ Trockenheit · ✘ Feuer im Ofen · ✘ Dauerfrost im Eisfach
-3. **Alte Holunder** mit toten Ästen sind sein Zuhause. Man muss nicht alles zurückschneiden.
-   - Frage: Was hilft ihm im Garten?
-   - ✔ alten Holunder mit totem Holz stehen lassen · ✘ Holunder jedes Jahr ganz abschneiden · ✘ Holunder in Plastik wickeln
+1. Er lebt von **totem Holz** und befällt als **Schwächeparasit** auch kränkelnde Bäume. Er erzeugt **Weißfäule**: Er baut auch den harten Holzstoff ab.
+   - Frage: Welche Fäule erzeugt das Judasohr?
+   - ✔ Weißfäule · ✘ Wurzelfäule an Kartoffeln · ✘ gar keine
+2. Selbst wenn er beim Trocknen etwa **neun Zehntel** seines Gewichts verloren hat, wirft er **noch einige Sporen** ab.
+   - Frage: Was kann er noch, wenn er fast ausgetrocknet ist?
+   - ✔ einige Sporen abwerfen · ✘ Blätter bilden · ✘ durch die Luft fliegen
+3. Gut befeuchtet schießt ein Fruchtkörper bis zu **einige hunderttausend Sporen je Stunde** ab. So besiedelt er neue Äste.
+   - Frage: Wie viele Sporen kann er in einer Stunde abschießen?
+   - ✔ einige hunderttausend · ✘ genau drei · ✘ höchstens zehn
 
-Quellen: DGfM „Pilz des Jahres 2017: Judasohr“
+Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon „Judasohr“
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man **kocht ihn gut**. Roh ist er schwer verdaulich.
-   - Frage: Wie isst man Judasohren?
-   - ✔ gekocht · ✘ roh · ✘ gefroren
-2. Zum Aufbewahren **trocknet** man ihn. Später weicht man ihn in warmem Wasser ein.
-   - Frage: Wie bewahrt man ihn auf?
-   - ✔ trocknen und später einweichen · ✘ in Öl frisch lassen · ✘ in der Sonne liegen lassen
-3. Er schmeckt **mild** und nimmt Würze gut an, etwa in Suppen.
-   - Frage: Wie schmeckt er?
-   - ✔ mild, er nimmt Würze gut an · ✘ sehr scharf · ✘ wie Zitrone
+1. **Gut garen**, mindestens 15 Minuten. Er ist **schwer verdaulich**: Roh, in Mengen oder schlecht gekaut kann er **Bauchkrämpfe** machen.
+   - Frage: Was kann rohes Judasohr verursachen?
+   - ✔ Bauchkrämpfe · ✘ Sonnenbrand · ✘ Haarausfall
+2. Getrocknet hält er sich lange. Er schrumpft bis auf etwa ein Zehntel und **quillt beim Einweichen auf ein Vielfaches**. Also **sparsam** abmessen.
+   - Frage: Was passiert beim Einweichen getrockneter Judasohren?
+   - ✔ Sie quellen auf ein Vielfaches. · ✘ Sie lösen sich auf. · ✘ Sie werden steinhart.
+3. Bei der Belastung mit **Cäsium** gehört er zu den **niedrigsten** Pilzen: In bayerischen Proben lag er von 2023 bis 2025 **unter 5 Becquerel** je Kilogramm.
+   - Frage: Wie stark war das Judasohr in Bayern mit Cäsium belastet?
+   - ✔ sehr gering · ✘ höher als alle anderen Pilze · ✘ so hoch, dass er verboten ist
 
-Quellen: pilzkurse.com „Judasohr“
+Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); S. Berndt, DGfM-Mitteilungen 26/2 (2017); yumda.com, Lexikon „Judasohr“; Bundesamt für Strahlenschutz, Bericht zu Radiocäsium in Wildpilzen (2026)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. ⚠ Manche sagen, er **verdünne das Blut**. Das ist nicht gut belegt. Wer Blutverdünner nimmt, fragt vorher den Arzt.
+1. „**Mu-Err** aus dem Laden ist getrocknetes Judasohr“ stimmt **meist nicht**. In Ostasien züchtet man eine **eigene, sehr ähnliche Art**.
+   - Frage: Was steckt meist in einer Packung Mu-Err?
+   - ✔ eine verwandte asiatische Art · ✘ unser Judasohr vom Holunder · ✘ getrocknete Austernseitlinge
+2. „Das Judasohr wächst **nur am Holunder**“ ist **falsch**. Man findet es auch an Ahorn, Buche, Esche, Ulme oder Walnuss. Selten sogar an Nadelholz.
+   - Frage: Wächst das Judasohr nur am Holunder?
+   - ✔ Nein, auch an anderen Bäumen. · ✘ Ja, ausschließlich. · ✘ Nein, meist auf Wiesen.
+3. ⚠ Ihm wird nachgesagt, er **verdünne das Blut**. Sicher ist das nicht. Wer **Blutverdünner** nimmt, klärt größere Mengen **vorher mit dem Arzt**. Wofür man ihn früher als Heilpilz nutzte, erfährst du in der Heilkunde.
    - Frage: Was tust du, wenn du Blutverdünner nimmst?
-   - ✔ vorher den Arzt fragen · ✘ besonders viel davon essen · ✘ die Tabletten weglassen
-2. Ein Pilz ersetzt **keine Medizin**.
-   - Frage: Kann er Medikamente ersetzen?
-   - ✔ Nein · ✘ Ja · ✘ Ja, am Abend
-3. Der Name **Judasohr** erzählt nur von der Ohrform. Er sagt nichts über Gift oder Essbarkeit.
-   - Frage: Woher kommt das „Ohr“ im Namen?
-   - ✔ von der Form · ✘ vom Geschmack · ✘ vom Geruch
+   - ✔ vorher den Arzt fragen · ✘ die Tabletten durch den Pilz ersetzen · ✘ doppelt so viel davon essen
 
-Quellen: pilzkurse.com „Judasohr“; DGfM „Pilz des Jahres 2017: Judasohr“
+Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon „Judasohr“; S. Berndt, DGfM-Mitteilungen 26/2 (2017)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nimm nur **wenige Ohren** pro Strauch, damit der Pilz weiterwachsen kann.
-   - Frage: Wie viel erntet man pro Strauch?
-   - ✔ nur wenige · ✘ alles · ✘ den ganzen Ast
-2. **Brich keine Äste ab**, sondern schneide die Pilze vorsichtig ab.
-   - Frage: Wie erntet man schonend?
-   - ✔ vorsichtig abschneiden · ✘ Äste abreißen · ✘ den Strauch fällen
-3. Man sammelt nicht an **stark befahrenen Straßen**.
-   - Frage: Wo sammelt man nicht?
-   - ✔ an stark befahrenen Straßen · ✘ an einem ruhigen Waldrand · ✘ im eigenen Garten
+1. Sein Doppelgänger ist der **Gezonte Ohrlappenpilz**: Er hat **Ringzonen**, ist **zottiger** behaart und unten dunkler.
+   - Frage: Woran erkennt man den Gezonten Ohrlappenpilz?
+   - ✔ an Ringzonen und zottigem Filz · ✘ an einem Ring am Stiel · ✘ an leuchtend gelben Röhren
+2. Unter dem Mikroskop: **wurstförmig gebogene Sporen**, weißes Sporenpulver und Sporenständer, die durch Querwände in **vier Zellen** geteilt sind.
+   - Frage: Wie sehen die Sporenständer des Judasohrs aus?
+   - ✔ durch Querwände in vier Zellen geteilt · ✘ eine einzige runde Blase · ✘ lange Röhren mit Deckel
+3. Erbgut-Untersuchungen zeigten: Was man weltweit „Judasohr“ nannte, sind **mindestens sieben Arten**. Der Name gehört heute nur zur **europäischen**.
+   - Frage: Was zeigten Erbgut-Untersuchungen?
+   - ✔ Es sind mehrere Arten. · ✘ Er ist eine Flechte. · ✘ Er ist mit dem Champignon gleich.
 
-Quellen: DGfM „Pilz des Jahres 2017: Judasohr“; BfR
+Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon „Judasohr“
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

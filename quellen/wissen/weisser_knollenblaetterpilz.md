@@ -41,55 +41,55 @@ Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; 
 Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; natur-in-nrw.de „Kegelhütiger Weißer Knollenblätterpilz“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die ersten Beschwerden kommen erst **8 bis 24 Stunden** nach dem Essen.
-   - Frage: Wann beginnen die Beschwerden?
-   - ✔ erst nach 8 bis 24 Stunden · ✘ sofort am Tisch · ✘ nach einem Jahr
-2. Zuerst kommen Übelkeit, Erbrechen und wässriger Durchfall, später kann die **Leber versagen**.
-   - Frage: Welches Organ wird stark geschädigt?
-   - ✔ die Leber · ✘ die Haare · ✘ die Fingernägel
-3. Kochen, Braten und Trocknen machen ihn **nicht essbar**.
-   - Frage: Macht Kochen das Gift unschädlich?
-   - ✔ Nein · ✘ Ja, nach 10 Minuten · ✘ Ja, mit Essig
+1. Sein Gift heißt **Amatoxin**. Es legt in den Zellen das **Ablesen der Erbanlagen** lahm. Die Zelle kann keine neuen Eiweiße mehr bauen. Am schwersten trifft es **Leber und Nieren**.
+   - Frage: Wie wirkt das Gift Amatoxin?
+   - ✔ Die Zellen können keine neuen Eiweiße mehr bauen. · ✘ Es betäubt nur die Zunge. · ✘ Es macht die Zähne locker.
+2. Meist bleibt man **6 bis 15 Stunden** ohne Beschwerden, selten bis 24. Je **kürzer** diese Ruhe ist, desto **schwerer** verläuft die Vergiftung meist.
+   - Frage: Was bedeutet eine kurze beschwerdefreie Zeit?
+   - ✔ Die Vergiftung verläuft eher schwerer. · ✘ Die Menge war harmlos. · ✘ Man hat die Gefahr schon hinter sich.
+3. Nach heftigem Brechdurchfall scheint es etwa **24 bis 48 Stunden** nach dem Essen **besser** zu werden. Das täuscht: Jetzt können **Leber und Nieren versagen**.
+   - Frage: Was bedeutet die Besserung am zweiten Tag?
+   - ✔ Sie kann täuschen, das Organversagen folgt. · ✘ Das Gift ist vollständig abgebaut. · ✘ Es war nur ein verdorbener Magen.
 
-Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; Tox Info Suisse, Merkblatt „Amanita“
+Quellen: Tox Info Suisse, Merkblatt „Amanita“ (2024)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Bei Verdacht zählt jede Stunde: **sofort Notarzt (112) oder Giftnotruf**, auch ohne Beschwerden.
-   - Frage: Was tust du bei Verdacht auf eine Vergiftung?
-   - ✔ sofort 112 oder Giftnotruf anrufen · ✘ erst einmal schlafen · ✘ Milch trinken und warten
-2. **Pilzreste, Putzabfälle und Erbrochenes aufheben**. Fachleute können den Pilz so bestimmen.
-   - Frage: Was hebt man auf?
-   - ✔ Pilzreste und Erbrochenes · ✘ nur die Rechnung · ✘ nichts
-3. Alle, die **mitgegessen** haben, müssen ebenfalls zum Arzt.
-   - Frage: Wer muss zum Arzt?
-   - ✔ alle, die mitgegessen haben · ✘ nur wer sich schlecht fühlt · ✘ nur der Koch
+1. Bei Verdacht sofort **112 oder Giftnotruf**. **Kein Erbrechen auslösen** und **keine Milch** geben: Erbrochenes kann in die Lunge geraten, Milch kann die Aufnahme von Gift fördern.
+   - Frage: Was tust du bei Verdacht auf diese Vergiftung?
+   - ✔ Notruf wählen, kein Erbrechen auslösen · ✘ Milch geben und abwarten · ✘ den Finger in den Hals stecken
+2. Alle **Mitesser** müssen sich untersuchen lassen, auch ohne Beschwerden. **Pilzreste, Essensreste und Erbrochenes** nimmt man mit, damit man den Pilz bestimmen kann.
+   - Frage: Wer lässt sich untersuchen?
+   - ✔ alle, die mitgegessen haben · ✘ nur wer schon erbricht · ✘ nur wer am meisten gegessen hat
+3. Ärzte können das Gift im **Urin nachweisen**, frühestens nach 6 Stunden und verlässlich nur etwa **zweieinhalb Tage** lang. Darum **Uhrzeit des Essens** merken und nicht warten.
+   - Frage: Was hilft den Ärzten beim Nachweis?
+   - ✔ die Uhrzeit des Essens und schnelles Kommen · ✘ erst in der nächsten Woche kommen · ✘ vorher viel Kaffee trinken
 
-Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; BfR
+Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); Tox Info Suisse, Merkblatt „Amanita“ (2024); Apotheken Umschau „Pilze sammeln: lebensgefährliche Verwechslungen vermeiden“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Weiße Pilze sind harmlos“ ist ein **tödlicher Irrtum**.
-   - Frage: Stimmt es, dass weiße Pilze harmlos sind?
-   - ✔ Nein, das kann tödlich sein. · ✘ Ja, immer. · ✘ Ja, wenn sie klein sind.
-2. „Was Schnecken fressen, ist essbar“ stimmt **nicht**.
-   - Frage: Was beweist Schneckenfraß?
-   - ✔ nichts, auch Giftpilze werden angefressen · ✘ dass der Pilz essbar ist · ✘ dass der Pilz jung ist
-3. Ganz junge Pilze stecken noch in einer Hülle wie ein **Ei** und sehen wie ein kleiner Bovist aus. Aufgeschnitten sieht man die Pilzform.
-   - Frage: Ein weißes Pilz-Ei zeigt innen schon die Form eines Pilzes. Was heißt das?
-   - ✔ nicht essen, es kann ein Knollenblätterpilz sein · ✘ es ist ein Zuchtpilz · ✘ es ist ein Ei von einem Vogel
+1. „Was **Schnecken** anfressen, kann man essen“ ist **falsch**. Schnecken vertragen Gifte, die für Menschen **tödlich** sind.
+   - Frage: Was beweist Schneckenfraß an einem Pilz?
+   - ✔ gar nichts über das Gift für Menschen · ✘ dass er für Menschen essbar ist · ✘ dass er höchstens roh schadet
+2. „Einen Giftpilz **riecht** man“ ist **gefährlich**. Sein unangenehmer Geruch ist bei reifen Pilzen nur **schwach** und im Freien leicht zu übersehen. **Probieren** darf man ihn nie.
+   - Frage: Kann man sich beim Weißen Knollenblätterpilz auf die Nase verlassen?
+   - ✔ Nein, der Geruch ist schwach. · ✘ Ja, er stinkt von weitem. · ✘ Ja, wenn man kurz daran leckt.
+3. Ganz junge Pilze stecken in einer Hülle und sehen wie ein kleiner **Bovist** aus. Man **schneidet** jeden Bovist **längs durch**: Zeigt sich innen die Anlage von Hut und Stiel, ist es kein Bovist.
+   - Frage: Wie prüft man einen kleinen weißen Bovist?
+   - ✔ längs durchschneiden und innen nachsehen · ✘ von außen drücken · ✘ kurz in Wasser legen
 
-Quellen: BfR; DGfM; Wikipedia „Grüner Knollenblätterpilz“
+Quellen: Apotheken Umschau „Pilze sammeln: lebensgefährliche Verwechslungen vermeiden“; first-nature.com „Amanita virosa“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er gehört zum Wald und ist **Partner der Bäume**. Man lässt ihn stehen und zertritt ihn nicht.
-   - Frage: Was machst du, wenn du ihn siehst?
-   - ✔ stehen lassen · ✘ zertreten · ✘ mitnehmen
-2. Wer ihn kennt, **warnt Kinder, Gäste und Nachbarn**.
-   - Frage: Warum erzählt man anderen davon?
-   - ✔ Damit niemand ihn für essbar hält. · ✘ Damit alle ihn sammeln. · ✘ Damit er verschwindet.
-3. Am besten lernt man Pilze bei **Wanderungen mit Sachverständigen**.
-   - Frage: Wo lernt man Pilze sicher?
-   - ✔ bei einer geführten Pilzwanderung · ✘ durch Probieren · ✘ aus dem Gefühl
+1. Fachleute prüfen mit **Kalilauge** (eine ätzende Flüssigkeit): Sein Fleisch wird sofort **gelb**. ⚠ Beim ähnlichen **Frühlings-Knollenblätterpilz** bleibt die Verfärbung aus. Er ist **ebenso tödlich**.
+   - Frage: Was zeigt Kalilauge beim Kegelhütigen Weißen Knollenblätterpilz?
+   - ✔ Das Fleisch wird sofort gelb. · ✘ Das Fleisch wird tiefschwarz. · ✘ Es zeigt, dass er essbar ist.
+2. Unter dem Mikroskop sind seine Sporen **kugelig bis fast kugelig**, etwa 7 bis 8 tausendstel Millimeter groß. Das Sporenpulver ist **weiß**.
+   - Frage: Wie sehen seine Sporen aus?
+   - ✔ fast kugelig, das Pulver ist weiß · ✘ lang und spitz, das Pulver ist braun · ✘ würfelförmig, das Pulver ist rosa
+3. Seine **sackartige Scheide** steckt oft tief im Boden und zerfällt in **mehlige Flocken**. Zum Bestimmen hebt man den Pilz **mitsamt der Basis** heraus. Wer nur den Stiel abschneidet, verliert das wichtigste Merkmal.
+   - Frage: Wie entnimmt man einen Pilz zum Bestimmen?
+   - ✔ ganz, mitsamt der Stielbasis · ✘ nur den Hut abbrechen · ✘ den Stiel oben abschneiden
 
-Quellen: NABU; DGfM
+Quellen: first-nature.com „Amanita virosa“; Südwestdeutsche Pilzrundschau 35/2 (1999), Schlüssel zu weißen Knollenblätterpilzen; Tox Info Suisse, Merkblatt „Amanita“ (2024)
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

@@ -41,55 +41,55 @@ Quellen: 123pilzsuche.de „Austernseitling“
 Quellen: 123pilzsuche.de „Austernseitling“; 123pilzsuche.de „Ohrförmiger Seitling“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er **baut totes und krankes Holz ab** und gibt Nährstoffe an den Wald zurück.
-   - Frage: Was macht er mit Holz?
-   - ✔ Er baut es ab. · ✘ Er macht es härter. · ✘ Er färbt nur die Rinde.
-2. Auf **lebenden, geschwächten Bäumen** kann er auch wachsen.
-   - Frage: Kann er an lebenden Bäumen wachsen?
-   - ✔ Ja, an geschwächten · ✘ Nein, niemals · ✘ Nur an Büschen aus Plastik
-3. Man kann ihn auch **zu Hause züchten**, darum gibt es ihn im Laden.
-   - Frage: Woher kommt er im Supermarkt meist?
-   - ✔ aus der Zucht · ✘ aus dem Meer · ✘ aus Höhlen
+1. Er ist ein **Weißfäule-Pilz**: Er kann sogar **Lignin** abbauen, den harten Stoff, der Holz fest macht. Zurück bleibt helles, mürbes Holz.
+   - Frage: Was kann der Austernseitling, was nur wenige Lebewesen können?
+   - ✔ den harten Holzstoff Lignin abbauen · ✘ Steine auflösen · ✘ Metall rosten lassen
+2. Er **fängt Fadenwürmer**. Auf seinem Geflecht sitzen winzige Kügelchen. Stößt ein Wurm daran, platzen sie, und ein Gas **lähmt** ihn in wenigen Minuten.
+   - Frage: Was geschieht, wenn ein Fadenwurm die Kügelchen berührt?
+   - ✔ Er wird gelähmt. · ✘ Er wächst schneller. · ✘ Er leuchtet.
+3. Im Holz ist **Stickstoff** sehr knapp, ein Baustein für Eiweiß. Die Forscher nehmen an, dass der Pilz ihn sich unter anderem **aus den Würmern** holt.
+   - Frage: Wozu nutzt der Pilz wohl die Würmer?
+   - ✔ um an knappen Stickstoff zu kommen · ✘ um sich zu wärmen · ✘ um Sporen zu färben
 
-Quellen: 123pilzsuche.de „Austernseitling“
+Quellen: Spektrum, Kompaktlexikon der Biologie „Austernseitling“; Lee u. a., „A carnivorous mushroom paralyzes and kills nematodes via a volatile ketone“, Science Advances (2023)
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Roh enthält er Stoffe, die **rote Blutkörperchen angreifen**. Durch Erhitzen werden sie zerstört.
-   - Frage: Darf man ihn roh essen?
-   - ✔ Nein, immer gut erhitzen. · ✘ Ja, roh ist er am besten. · ✘ Ja, als Salatblatt.
-2. Man schneidet ihn **fein und schmort ihn lange**, weil Stiel und Huthaut zäh sind.
-   - Frage: Wie bereitet man ihn zu?
-   - ✔ fein schneiden und lange schmoren · ✘ ganz roh lassen · ✘ nur kurz abspülen
-3. Den zähen **Stielansatz** lässt man besser weg.
-   - Frage: Was lässt man weg?
-   - ✔ den zähen Stielansatz · ✘ den ganzen Hut · ✘ die Lamellen
+1. Wilde Austernseitlinge enthalten Stoffe, die **rote Blutkörperchen zerstören**. Erhitzen macht sie unschädlich. Wie jedes Wildpilzgericht gart man sie **mindestens 15 Minuten**.
+   - Frage: Was zerstört die blutschädigenden Stoffe?
+   - ✔ gründliches Erhitzen · ✘ kurzes Waschen · ✘ Salz auf dem Hut
+2. Er wird nur **kurz abgerieben** oder abgespült, **nie eingeweicht**: Sonst verliert er Aroma.
+   - Frage: Wie putzt man Austernseitlinge?
+   - ✔ abreiben, nicht einweichen · ✘ eine Nacht wässern · ✘ in Seifenwasser waschen
+3. Er ist leicht **selbst zu züchten**: Seine Brut wächst auf Pflanzenresten wie **Sägemehl** oder Getreideresten. So hat man ihn zu jeder Jahreszeit.
+   - Frage: Worauf lässt er sich züchten?
+   - ✔ auf Pflanzenresten wie Sägemehl · ✘ auf blankem Glas · ✘ auf reinem Sand
 
-Quellen: 123pilzsuche.de „Austernseitling“
+Quellen: Apotheken Umschau „Austernpilze“; BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); Dissertation zu Pilzen auf Brauresten, Universität Gießen
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Holzpilze sind alle essbar“ ist **falsch**. Auf Holz wachsen auch giftige Arten wie der Gift-Häubling.
-   - Frage: Sind alle Holzpilze essbar?
-   - ✔ Nein, es gibt giftige. · ✘ Ja, alle. · ✘ Ja, außer im Herbst.
-2. Bei Verdacht auf Vergiftung ruft man den **Giftnotruf** oder die 112, auch ohne Beschwerden.
-   - Frage: Wen ruft man an?
-   - ✔ Giftnotruf oder 112 · ✘ den Förster · ✘ niemanden
-3. „Ein Bild in der App reicht“ ist **gefährlich**. Fotos zeigen nicht alle Merkmale.
-   - Frage: Reicht eine Foto-App zum Bestimmen?
-   - ✔ Nein · ✘ Ja, immer · ✘ Ja, bei weißen Pilzen
+1. „Holzpilze sind alle essbar“ ist **falsch**. Der **Gelbstielige Muschelseitling** wächst auch spät im Jahr auf Holz, galt früher als essbar und steht heute **im Verdacht, giftig** zu sein.
+   - Frage: Wie steht es um den Gelbstieligen Muschelseitling?
+   - ✔ Er steht im Verdacht, giftig zu sein. · ✘ Er ist der beste Speisepilz. · ✘ Er wächst nur auf Wiesen.
+2. Du erkennst ihn am **gelben Stiel** und daran, dass die Lamellen **am Stiel plötzlich enden**, statt weit herabzulaufen.
+   - Frage: Woran erkennt man den Gelbstieligen Muschelseitling?
+   - ✔ gelber Stiel, Lamellen enden abrupt · ✘ roter Stiel mit Knolle · ✘ Röhren statt Lamellen
+3. „Ein Zuchtpilz darf roh, also auch der wilde“ ist **falsch**. Für **wilde** Austernseitlinge gilt: **immer durchgaren**.
+   - Frage: Gilt für wilde Austernseitlinge dasselbe wie für gezüchtete?
+   - ✔ Nein, wilde immer durchgaren. · ✘ Ja, alle roh essen. · ✘ Ja, roh sind wilde besser.
 
-Quellen: DGfM; 123pilzsuche.de „Samtfußrübling“; BfR
+Quellen: mycopedia.ch „Gelbstieliger Muschelseitling“; Apotheken Umschau „Austernpilze“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Totholz** ist sein Lebensraum. Man lässt liegende Stämme liegen.
-   - Frage: Was hilft diesem Pilz?
-   - ✔ Totholz liegen lassen · ✘ Stämme verbrennen · ✘ Wälder ausfegen
-2. Man nimmt nur **junge, frische** Büschel und lässt die alten stehen, damit er Sporen verbreiten kann.
-   - Frage: Welche Büschel nimmt man?
-   - ✔ junge und frische · ✘ nur alte und weiche · ✘ alle
-3. Sammeln nur in **kleinen Mengen** für den eigenen Bedarf, nicht zum Verkauf.
-   - Frage: Wofür darf man sammeln?
-   - ✔ für den eigenen Bedarf in kleinen Mengen · ✘ zum Verkaufen in Säcken · ✘ zum Vergraben
+1. Seine **Sporen** können **Allergien** auslösen. Daran sollte denken, wer ihn **zu Hause züchtet**.
+   - Frage: Was können seine Sporen auslösen?
+   - ✔ Allergien · ✘ Holzbrand · ✘ Rost an Werkzeug
+2. Die kleinen Kügelchen, mit denen er Würmer lähmt, heißen **Toxocysten**. Darin steckt der Stoff **3-Octanon**. Forscher fanden: Pilze ohne diese Kügelchen lähmen keine Würmer.
+   - Frage: Wie bewiesen Forscher die Rolle der Kügelchen?
+   - ✔ Ohne Kügelchen blieben die Würmer unversehrt. · ✘ Sie zählten die Lamellen. · ✘ Sie wogen die Hüte.
+3. Als Holzpilz kann er auch **Cäsium** aus alter Strahlenbelastung aufnehmen, meist aber **wenig**: Eine Wildprobe in Bayern hatte 2025 nur 17 Becquerel je Kilogramm.
+   - Frage: Wie viel Cäsium hatte eine bayerische Wildprobe 2025?
+   - ✔ wenig, 17 Becquerel je Kilogramm · ✘ über eine Million Becquerel · ✘ gar keine Pilze wurden je gemessen
 
-Quellen: Bundesnaturschutzgesetz § 39; DGfM
+Quellen: Spektrum, Kompaktlexikon der Biologie „Austernseitling“; Lee u. a., „A carnivorous mushroom paralyzes and kills nematodes via a volatile ketone“, Science Advances (2023); Bundesamt für Strahlenschutz, Bericht zu Radiocäsium in Wildpilzen (2026)
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

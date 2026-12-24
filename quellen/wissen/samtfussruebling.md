@@ -41,55 +41,55 @@ Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina ve
 Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“; DGfM
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er **zersetzt Holz** und hilft, dass aus totem Holz wieder Erde wird.
-   - Frage: Welche Aufgabe hat er im Wald?
-   - ✔ Er baut totes Holz ab. · ✘ Er tauscht Zucker mit lebenden Wurzeln im Sand. · ✘ Er frisst Insekten.
-2. Totholz ist sein Zuhause. **Alte Stümpfe liegen zu lassen** hilft ihm und vielen Tieren.
-   - Frage: Was hilft ihm?
-   - ✔ alte Stümpfe liegen lassen · ✘ jeden Stumpf entfernen · ✘ den Waldboden fegen
-3. Weil er im Winter wächst, ist er eine der wenigen Pilzarten, die man dann **frisch sammeln** kann.
-   - Frage: Was ist besonders an ihm?
-   - ✔ Er ist im Winter frisch zu finden. · ✘ Er wächst nur in Wohnungen. · ✘ Er leuchtet tagsüber.
+1. Der eigentliche Pilz ist ein **Geflecht im Holz**. Es kann dort **Jahrzehnte** leben. Die Büschel sind nur seine Fruchtkörper.
+   - Frage: Wie lange kann das Geflecht im Holz leben?
+   - ✔ Jahrzehnte · ✘ nur eine Nacht · ✘ höchstens eine Woche
+2. Er wächst bei Werten **um den Gefrierpunkt**, nicht darunter. Friert er durch, kann er **nach dem Auftauen weiterwachsen**.
+   - Frage: Was geschieht nach dem Auftauen?
+   - ✔ Er kann weiterwachsen. · ✘ Er ist sofort verfault. · ✘ Er wird giftig.
+3. Forscher fanden in ihm einen **natürlichen Frostschutz** aus Zuckerbausteinen. Er **bremst das Wachsen großer Eiskristalle**, die Zellen zerstören können.
+   - Frage: Wie wirkt sein Frostschutz?
+   - ✔ Er bremst das Wachsen von Eiskristallen. · ✘ Er heizt den Stamm auf. · ✘ Er lässt das Wasser im Pilz verdampfen.
 
-Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“
+Quellen: Missouri Department of Conservation „Velvet Foot“; Utopia „Winterpilze“; Studie zum Frostschutzstoff Xylomannan aus Flammulina velutipes, Biocontrol Science 21/3
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man isst nur die **Hüte**. Die Stiele sind sehr zäh.
-   - Frage: Was verwendet man in der Küche?
-   - ✔ nur die Hüte · ✘ nur die Stiele · ✘ die Erde daran
-2. Die zähen Stiele kann man **trocknen und zu Pilzpulver** mahlen.
-   - Frage: Was macht man mit den zähen Stielen?
-   - ✔ trocknen und zu Pulver mahlen · ✘ roh essen · ✘ in Wasser lagern
-3. Die weiße Sorte aus dem Laden heißt **Enoki** und ist ein Verwandter.
-   - Frage: Wie heißt der Zuchtpilz, der mit ihm verwandt ist?
-   - ✔ Enoki · ✘ Champignon · ✘ Austernpilz
+1. Man nimmt vor allem die **Hüte**, die Stiele sind **zäh**. Wie jedes Pilzgericht gart man sie **mindestens 15 Minuten**.
+   - Frage: Wie lange gart man Samtfußrüblinge mindestens?
+   - ✔ 15 Minuten · ✘ 30 Sekunden · ✘ gar nicht, roh ist am besten
+2. **Enoki** aus dem Laden bitte immer **gut erhitzen**. Auf rohen Enoki wurden **Listerien** gefunden, Bakterien, die auch im Kühlschrank wachsen und für Schwangere und Alte gefährlich sind.
+   - Frage: Warum erhitzt man Enoki gut?
+   - ✔ wegen möglicher Listerien · ✘ damit sie wieder weiß werden · ✘ weil sie sonst gefrieren
+3. Die dünnen, weißen Enoki entstehen durch die Zucht **im Dunkeln**: lange Stiele, winzige Hüte. Vergleiche also **nie** einen Wildpilz mit dem Bild aus dem Laden.
+   - Frage: Warum sehen Enoki so anders aus?
+   - ✔ Sie werden im Dunkeln gezogen. · ✘ Sie werden mit Kalk bestäubt. · ✘ Sie wachsen unter Wasser.
 
-Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“
+Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); CDC, Listerien-Ausbruch durch Enoki (2022/23); Wikipedia (engl.) „Flammulina filiformis“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Im Winter gibt es keine Pilze“ ist **falsch**. Samtfußrübling, Austernseitling und Judasohr wachsen dann.
-   - Frage: Gibt es im Winter Speisepilze?
-   - ✔ Ja, zum Beispiel den Samtfußrübling. · ✘ Nein, gar keine. · ✘ Nur giftige.
-2. „Frost macht Pilze unschädlich“ ist **falsch**. Auch im Winter muss jeder Pilz sicher bestimmt sein.
-   - Frage: Macht Frost einen unbekannten Pilz essbar?
-   - ✔ Nein · ✘ Ja, nach einer Nacht · ✘ Ja, bei minus zehn Grad
-3. Wer unsicher ist, lässt den Fund von einer **Pilzberatung** prüfen.
-   - Frage: Wen fragst du bei Unsicherheit?
-   - ✔ die Pilzberatung · ✘ niemanden · ✘ den Nachbarshund
+1. „Im Winter gibt es keine Giftpilze“ ist **falsch**. Der **Gift-Häubling** enthält **dasselbe Gift** wie der Knollenblätterpilz. ⚠ Er wächst vor allem vom Sommer bis Herbst, kann aber in milden Wochen noch auftauchen.
+   - Frage: Welches Gift enthält der Gift-Häubling?
+   - ✔ dasselbe wie der Knollenblätterpilz · ✘ nur einen harmlosen Bitterstoff · ✘ gar keines
+2. „Holzpilz an **Laubholz** ist sicher“ ist **falsch**. Der Gift-Häubling liebt Nadelholz, kommt aber auch auf **Laubholz** vor. Er kann sogar auf **vergrabenem Holz** stehen und scheint dann aus der Erde zu wachsen.
+   - Frage: Kann der Gift-Häubling auf Laubholz wachsen?
+   - ✔ Ja, das kommt vor. · ✘ Nein, niemals. · ✘ Nur auf Möbelholz.
+3. Die sicherste eigene Probe ist der **Sporenabdruck**: Hut über Nacht auf Papier legen. Beim Samtfußrübling ist das Pulver **weiß**, beim Gift-Häubling **rostbraun**. Das **ersetzt keine Pilzberatung**, deckt aber Irrtümer auf.
+   - Frage: Welche Farbe darf der Sporenabdruck des Samtfußrüblings haben?
+   - ✔ weiß · ✘ rostbraun · ✘ violettschwarz
 
-Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“; DGfM
+Quellen: Wikipedia (engl.) „Galerina marginata“; Missouri Department of Conservation „Velvet Foot“; Tox Info Suisse, Merkblatt „Amanita“ (2024)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Man nimmt **nur so viel, wie man verarbeitet**, und lässt kleine Pilze stehen.
-   - Frage: Wie viel nimmt man mit?
-   - ✔ so viel, wie man verarbeitet · ✘ alles vom Stumpf · ✘ nur zum Wegwerfen
-2. Schneide vorsichtig ab und lass das **Holz unbeschädigt**, damit er wiederkommen kann.
-   - Frage: Wie erntet man schonend?
-   - ✔ sauber abschneiden, Holz nicht zerstören · ✘ den Stumpf zerschlagen · ✘ Rinde abreißen
-3. Eigene Fundstellen kann man sich **merken** und im nächsten Winter wieder nachsehen.
-   - Frage: Was lohnt sich?
-   - ✔ die Fundstelle merken · ✘ den Stumpf verbrennen · ✘ die Stelle zuschütten
+1. Unter seinem Namen verbergen sich **mehrere sehr ähnliche Arten**. Sicher trennen kann man sie nur mit dem **Mikroskop** oder über die Erbanlagen.
+   - Frage: Wie trennen Fachleute die ähnlichen Samtfußrüblinge?
+   - ✔ mit Mikroskop oder Erbanlagen · ✘ nach dem Gewicht · ✘ nach dem Fundtag
+2. Dabei schauen sie auf die **Huthaut** und die **Sporen**: Form und Verhältnis von Länge zu Breite. Manche Funde lassen sich trotzdem **nicht sicher** zuordnen.
+   - Frage: Worauf achten Fachleute unter dem Mikroskop?
+   - ✔ auf Huthaut und Sporen · ✘ auf die Jahresringe · ✘ auf die Farbe der Wurzeln
+3. Der asiatische **Zucht-Enoki** ist nach Erbgut-Untersuchungen eine **eigene Art** (Flammulina filiformis), nicht unser Samtfußrübling.
+   - Frage: Was ergaben Erbgut-Untersuchungen beim Zucht-Enoki?
+   - ✔ Er ist eine eigene Art. · ✘ Er ist ein junger Gift-Häubling. · ✘ Er ist gar kein Pilz.
 
-Quellen: DGfM; NABU
+Quellen: Universität Wien, Bestimmung der Gattung Flammulina; Wikipedia (engl.) „Flammulina filiformis“
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
