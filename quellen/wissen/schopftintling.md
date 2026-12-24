@@ -41,30 +41,30 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (Frühsommer bi
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (giftige Doppelgänger Faltentintling, Spechttintling) und „Faltentintling, Grauer Faltentintling“ (aschgrau, längsfaltig, Coprin, Beschwerden mit Alkohol, 3 Tage vorher und nachher kein Alkohol); DGfM „Liste der Giftpilze“ (Spechttintling, Faltentintling: Acetaldehyd-Syndrom); Wikipedia „Specht-Tintling“ (jung weiß und dem Schopf-Tintling ähnlich, Buchenwälder, Geruch nach Mottenpulver).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Zerfließen ist **Absicht der Natur**: So werden die **Sporen** verbreitet, sie tropfen mit der Flüssigkeit ab. Für dich heißt das: Der Pilz verdirbt **schon nach wenigen Stunden**.
+1. Das Zerfließen ist **Absicht der Natur**: Die Sporen reifen von **unten nach oben** an den Lamellen. Ist eine Schicht fertig, **verdaut sie sich selbst** und rollt sich auf. So liegen die nächsten Sporen frei. Für dich heißt das: Der Pilz verdirbt **schon nach wenigen Stunden**.
    - Frage: Warum musst du einen Schopftintling sehr schnell verarbeiten?
    - ✔ weil er schon nach wenigen Stunden schwarz zerfließt · ✘ weil er sonst im Kühlschrank Wurzeln schlägt · ✘ weil er sonst zu süß wird
 2. Der Schopftintling lebt von **abgestorbenen Pflanzenresten** im Boden und braucht keinen Baum. Darum kann man ihn **züchten**: Im Handel gibt es Pilzbrut, mit der man ihn im Garten oder Rasen ansiedeln kann.
    - Frage: Warum kann man den Schopftintling im Garten züchten?
    - ✔ weil er keinen Baumpartner braucht, sondern von Pflanzenresten lebt · ✘ weil er nur in Blumentöpfen wächst · ✘ Man kann ihn gar nicht züchten.
-3. Er enthält nur **sehr wenig** von dem Stoff, der den Faltentintling mit Alkohol giftig macht. Die DGfM führt ihn ohne Warnung in der Liste der Speisepilze. ⚠ Wer empfindlich ist oder unsicher bei der Bestimmung, verzichtet zur Pilzmahlzeit trotzdem auf Alkohol.
+3. Er enthält nur **sehr wenig** von dem Stoff, der den Faltentintling mit Alkohol giftig macht: etwa **ein Fünftel** davon. Die DGfM führt ihn ohne Warnung in der Liste der Speisepilze. ⚠ Wer empfindlich ist oder bei der Bestimmung unsicher, verzichtet zur Pilzmahlzeit trotzdem auf Alkohol.
    - Frage: Was gilt beim Schopftintling für Alkohol?
    - ✔ Er gilt als verträglich, wer unsicher ist, verzichtet trotzdem. · ✘ Er ist mit Alkohol tödlich. · ✘ Man muss eine Woche lang verzichten.
 
-Quellen: Wikipedia „Schopf-Tintling“ (Autolyse zur Sporenverbreitung, kultivierbar mit Körnerbrut, nur etwa ein Fünftel des Coprins des Faltentintlings); Stadt Wien, Marktamt (nicht lagerfähig, zerfließt nach wenigen Stunden); DGfM „Positivliste der Speisepilze“ (Schopf-Tintling ohne Einschränkung). ⚠ Die Angaben zum Coprin im Schopftintling sind in der Fachwelt nicht ganz einheitlich.
+Quellen: Wikipedia „Schopf-Tintling“ (Autolyse zur Sporenverbreitung, kultivierbar mit Körnerbrut, etwa ein Fünftel des Coprin-Gehalts des Faltentintlings); Tom Volk, „Fungus of the Month“ Mai 2004 (Sporen reifen von unten nach oben, Selbstverdauung der Lamellen); Stadt Wien, Marktamt (nicht lagerfähig, zerfließt nach wenigen Stunden); DGfM „Positivliste der Speisepilze“. ⚠ Die Angaben zum Coprin im Schopftintling sind in der Fachwelt nicht ganz einheitlich.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Schopftintlinge sind **nicht lagerfähig**. Man erntet nur so viele, wie man **noch am selben Tag** kocht, und bereitet sie **gleich nach dem Sammeln** zu.
    - Frage: Wann bereitest du Schopftintlinge zu?
    - ✔ gleich nach dem Sammeln, noch am selben Tag · ✘ nach einer Woche im Kühlschrank · ✘ erst wenn sie schwarz sind
-2. Wie alle Wildpilze werden sie **gut durchgegart**, mindestens etwa 15 Minuten. Roh isst man sie nicht.
+2. Wie alle Wildpilze werden sie **gut durchgegart**, mindestens etwa 15 Minuten. Roh isst man sie nicht. Der Geschmack ist **zart und mild**, darum passen sie gut in **Suppen, Rührei und Soßen**, wo kräftige Pilze zu aufdringlich wären.
    - Frage: Wie lange sollte man Schopftintlinge garen?
    - ✔ gut durch, mindestens etwa 15 Minuten · ✘ gar nicht, roh sind sie am besten · ✘ nur zehn Sekunden
 3. Beim Putzen schaut man ins **Fleisch**: Jung ist es weiß, später wird es **rötlich** und zerfließt schwarz. Ist es schon rötlich oder dunkel, ist der Pilz zu alt und kommt auf den Kompost, nicht in die Pfanne.
    - Frage: Ein Schopftintling ist innen schon dunkel geworden. Was tust du?
    - ✔ nicht mehr essen, ab auf den Kompost · ✘ besonders lange braten · ✘ mit viel Salz essen
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (rasch zubereiten, nicht lagerfähig); Stadt Wien, Marktamt (Fleisch weiß, später rötend, im Alter schwarz zerfließend); Wikipedia „Schopf-Tintling“ (nur junge mit weißen Lamellen essbar, schnell verzehren); Bundeszentrum für Ernährung „Wildpilze“ und BfR (Wildpilze gut durchgaren).
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (rasch zubereiten, nicht lagerfähig; Fleisch weiß, später rötend, im Alter schwarz zerfließend); Wikipedia „Schopf-Tintling“ (nur junge mit weißen Lamellen essbar, zarte Konsistenz, mildes Aroma, schnell verzehren); Bundeszentrum für Ernährung „Wildpilze“ und BfR (Wildpilze gut durchgaren). ⚠ Die Küchentipps zu Suppen und Rührei sind Erfahrungswerte, keine Quellenangabe.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Alle Tintlinge vertragen keinen Alkohol.“** Das stimmt so nicht: Gefährlich ist vor allem der **Graue Faltentintling**. Richtig bleibt aber: Wer die Art nicht sicher kennt, trinkt keinen Alkohol dazu oder isst den Pilz gar nicht.
@@ -73,23 +73,23 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (rasch zubereit
 2. Man hört oft: **„Pilze vom Wegrand sind so gut wie aus dem Wald.“** An **verkehrsreichen Straßen** ist das ein Irrtum, weil Pilze dort Schwermetalle aufnehmen können. Ruhige Wiesen sind besser.
    - Frage: Sind Schopftintlinge vom Rand einer Bundesstraße so gut wie von einer ruhigen Wiese?
    - ✔ Nein, an viel befahrenen Straßen können sie Schwermetalle enthalten. · ✘ Ja, Abgase machen sie würziger. · ✘ Ja, sie sind dort sogar sauberer.
-3. Ein alter Name ist **„Tintenpilz“**: Die schwarze Flüssigkeit sieht aus wie Tinte. Für die Küche heißt das: **Weiß ist gut, Schwarz ist zu spät.**
+3. Die Namen **Spargelpilz**, **Porzellantintling** und **Tintenpilz** erzählen vom Aussehen: schlank wie ein Spargel, glatt weiß wie Porzellan und am Ende schwarz wie Tinte. Für die Küche heißt das: **Weiß ist gut, Schwarz ist zu spät.** Aus der Tinte soll man früher sogar **geschrieben** haben.
    - Frage: Was bedeutet die Regel „Weiß ist gut, Schwarz ist zu spät“?
    - ✔ Nur junge, weiße Schopftintlinge sind zum Essen geeignet. · ✘ Schwarze Tintlinge schmecken am besten. · ✘ Man muss den Pilz weiß anmalen.
 
-Quellen: DGfM „Liste der Giftpilze“ und „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Faltentintling mit Alkohol giftig); DGfM „Positivliste der Speisepilze“ (Schwermetalle an verkehrsreichen Straßen); Wikipedia „Schopf-Tintling“ (Name Tintenpilz, nur jung essbar).
+Quellen: DGfM „Liste der Giftpilze“ und „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Faltentintling mit Alkohol giftig); DGfM „Positivliste der Speisepilze“ (Schwermetalle an verkehrsreichen Straßen); Wikipedia „Schopf-Tintling“ (Namen Spargelpilz, Porzellantintling, Tintenpilz; nur jung essbar). ⚠ Dass man mit der Tinte schrieb, ist eine verbreitete Überlieferung, in den gelesenen Quellen nicht belegt.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die DGfM hat den Schopftintling zum **Pilz des Jahres 2024** gewählt. Er ist häufig und gut zu erkennen. Darum eignet er sich gut, um **Kindern und Neulingen** das genaue Hinschauen beizubringen: Hut, Schuppen, Ring und Farbe der Lamellen.
-   - Frage: Warum eignet sich der Schopftintling gut zum Lernen für Neulinge?
-   - ✔ Er ist häufig und hat gut sichtbare Merkmale. · ✘ Er hat keine giftigen Doppelgänger. · ✘ Man darf ihn roh probieren.
-2. Auch beim Schopftintling gilt der Sammel-Grundsatz: **Nur so viele ernten, wie man am selben Tag verarbeiten kann.** Die übrigen bleiben stehen und verbreiten ihre Sporen.
-   - Frage: Wie viele Schopftintlinge nimmst du von einer großen Gruppe mit?
-   - ✔ nur so viele, wie ich am selben Tag kochen kann · ✘ alle, auch die alten · ✘ so viele, dass sie eine Woche reichen
-3. Unsichere Tintlinge zeigt man vor dem Essen einem **Pilzsachverständigen**. Dazu sagt man ehrlich, ob man **Alkohol trinken** möchte, denn das ist bei manchen Tintlingen wichtig.
+1. Der Schopftintling ist ein **Fänger**: Sein Pilzgeflecht im Boden bildet kleine **Fangorgane mit Dornen**, die ein Gift ausscheiden und **Fadenwürmer (Nematoden)** lähmen. Danach wachsen Pilzfäden in die Würmer und verdauen sie **innerhalb weniger Tage**. So bekommt er zusätzlich Stickstoff, den er auf nährstoffarmen Böden gut brauchen kann.
+   - Frage: Was fängt das Pilzgeflecht des Schopftintlings?
+   - ✔ Fadenwürmer im Boden · ✘ Bienen · ✘ kleine Fische
+2. Er ist ein enger **Verwandter der Champignons** (Familie der Champignonverwandten). Früher stellte man **alle Tintlinge** in eine Gattung. DNA-Untersuchungen zeigten, dass viele gar nicht verwandt sind, und teilten sie auf. In der Gattung **Coprinus** blieben nur **drei** Arten, darunter der Schopftintling. Der **Graue Faltentintling** wurde in eine andere Gattung verschoben.
+   - Frage: Was zeigten die DNA-Untersuchungen bei den Tintlingen?
+   - ✔ Viele Tintlinge sind nicht eng verwandt und wurden aufgeteilt. · ✘ Alle Tintlinge sind Zwillinge. · ✘ Sie sind mit den Röhrlingen verwandt.
+3. Die DGfM hat den Schopftintling zum **Pilz des Jahres 2024** gewählt. Er ist häufig und gut zu erkennen. Darum eignet er sich gut, um **Kindern und Neulingen** das genaue Hinschauen beizubringen: Hut, Schuppen, Ring und Farbe der Lamellen. Unsichere Tintlinge zeigt man vor dem Essen einem **Pilzsachverständigen**, und man sagt ehrlich, ob man **Alkohol trinken** möchte. Beim Sammeln: **nur so viele, wie man am selben Tag kocht**.
    - Frage: Wer prüft deinen Tintling sicher, bevor du ihn isst?
    - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App mit Foto · ✘ jemand im Internet-Forum
 
-Quellen: DGfM (Pilz des Jahres 2024: Schopf-Tintling); Wikipedia „Schopf-Tintling“ (häufig, Pilz des Jahres 2024); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen).
+Quellen: Wikipedia „Schopf-Tintling“ (nematophag, Fangorgane mit dornigen Auswüchsen, Toxin lähmt Nematoden, Verdauung in wenigen Tagen; Champignonverwandte; Pilz des Jahres 2024); Tom Volk, „Fungus of the Month“ Mai 2004 (Aufspaltung der Gattung Coprinus nach DNA, Hopple 1994, nur drei Arten bei Coprinus, Schopftintling in den Agaricaceae); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen). ⚠ Dass der Pilz mit den Würmern Stickstoff gewinnt, ist die übliche Erklärung für solche Fangpilze, in der gelesenen Quelle aber nicht ausdrücklich genannt.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

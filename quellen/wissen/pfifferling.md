@@ -41,55 +41,55 @@ Quellen: Verbraucherzentrale NRW „Pfifferlinge: Frische und Qualität beim Kau
 Quellen: t-online „Echter Pfifferling“; Planet Wissen „Giftig oder ungiftig?“; Techniker Krankenkasse (Schleierlinge); gartenjournal.net „Pfifferlinge giftig“ (Ölbaumpilz); DocCheck Flexikon „Cortinarius orellanus“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Pfifferling ist **seltener geworden**, vor allem außerhalb der Mittelgebirge und Alpen. Als Grund gelten vor allem **Luftverschmutzung**, wie bei vielen Pilzen, die mit Bäumen zusammenleben.
-   - Frage: Warum ist der Pfifferling vielerorts seltener geworden?
-   - ✔ vor allem durch Luftverschmutzung · ✘ weil Rehe alle fressen · ✘ weil er nur alle zehn Jahre wächst
-2. Weil er so empfindlich ist, steht er auf der Liste der **besonders geschützten Arten**. Man darf ihn nur in **geringen Mengen für den eigenen Bedarf** sammeln, verkaufen ist verboten.
+1. Der Pfifferling lebt in **Partnerschaft mit Bäumen**. Bei uns ist die **Fichte** der häufigste Partner, danach die **Rotbuche**, dazu Eiche, Kiefer und Tanne. Der Baum liefert Zucker, das Pilzgeflecht im Boden liefert Wasser und Nährstoffe. Wo der Wald verschwindet, verschwindet auch der Pfifferling.
+   - Frage: Welcher Baum ist bei uns der häufigste Partner des Pfifferlings?
+   - ✔ die Fichte, danach die Rotbuche · ✘ nur die Birke · ✘ Obstbäume im Garten
+2. Der Pfifferling ist **langsam**: Er wächst nur etwa **2 bis 5 cm im Monat** und bleibt im Schnitt rund **44 Tage** stehen, manchmal mehr als 90. Darum lohnt es sich, **ganz junge Exemplare stehen zu lassen**. In ein bis zwei Wochen sind sie deutlich größer.
+   - Frage: Warum lässt du ganz kleine Pfifferlinge stehen?
+   - ✔ Sie wachsen nur langsam und sind bald größer und ergiebiger. · ✘ Sie sind giftig, solange sie klein sind. · ✘ Sie wachsen über Nacht auf Tellergröße.
+3. Der Pfifferling ist **seltener geworden**. Als Gründe gelten **Luftverschmutzung**, langjährige **Trockenheit**, abgesenktes Grundwasser, Eingriffe im Forst und **verdichteter Boden** in stark betretenen Wäldern. Er steht in der Bundesartenschutzverordnung als **besonders geschützt**: Man darf ihn nur in **geringen Mengen für den eigenen Bedarf** sammeln, **verkaufen ist verboten**.
    - Frage: Darf man selbst gesammelte Pfifferlinge auf dem Markt verkaufen?
-   - ✔ Nein, nur für den eigenen Bedarf sammeln · ✘ Ja, so viele man will · ✘ Ja, aber nur im Sommer
-3. Das Gift des Raukopfs (Orellanin) wirkt **sehr spät**: erst nach etwa **2 bis 17 Tagen**, dann können die **Nieren** versagen. Bis dahin denkt niemand mehr an Pilze. Darum beim Arzt immer sagen, wenn man in den letzten Wochen Wildpilze gegessen hat.
-   - Frage: Wann zeigt sich eine Vergiftung durch den Raukopf?
-   - ✔ erst nach Tagen, dann sind die Nieren in Gefahr · ✘ sofort nach dem Essen · ✘ nie, er ist harmlos
-   
-Quellen: Boletus 21, Schnittler (Rückgang durch Luftverschmutzung); ANL Bayern „Artenschutz für Pilze“ (1996); Bundesartenschutzverordnung Anlage 1 („Pfifferling – alle heimischen Arten“) und § 2; Stadt Karlsruhe „Besonders geschützte Pilzarten“; Tox Info Suisse „Orellanus-Syndrom“ (2–17 Tage).
+   - ✔ Nein, nur geringe Mengen für den eigenen Bedarf sammeln · ✘ Ja, so viele man will · ✘ Ja, aber nur im Sommer
+
+Quellen: Wikipedia „Echter Pfifferling“ (Partner Fichte, dann Rotbuche, Eiche, Kiefer, Tanne; Gefährdungsfaktoren Trockenheit, Grundwasserabsenkung, Forst, Bodenverdichtung; besonders geschützt, geringe Mengen für den Eigenbedarf); USDA Forest Service, PNW-GTR-576 (2 bis 5 cm pro Monat, im Mittel 44 Tage); Boletus 21, Schnittler (Rückgang durch Luftverschmutzung); Bundesartenschutzverordnung Anlage 1 und § 2; Stadt Karlsruhe „Besonders geschützte Pilzarten“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Pfifferlinge **nicht waschen**, sonst saugen sie sich voll und werden matschig. Man putzt sie **trocken mit Pinsel oder Küchenpapier**. Sind sie sehr schmutzig, mit etwas Mehl bestäuben und kurz abspülen.
    - Frage: Wie putzt man Pfifferlinge?
    - ✔ trocken mit Pinsel oder Küchenpapier · ✘ lange im Wasser einweichen · ✘ mit Spülmittel
-2. Man brät sie in einer heißen Pfanne und **salzt erst am Ende**. Vorher gesalzen ziehen sie Wasser und werden zäh.
-   - Frage: Wann salzt man Pfifferlinge?
-   - ✔ erst am Ende des Bratens · ✘ eine Stunde vorher · ✘ gar nicht, Salz ist verboten
-3. Roh eingefroren werden Pfifferlinge **bitter**. Darum vorher **kurz blanchieren** oder anbraten, dann einfrieren. Gefroren kommen sie direkt in die Pfanne.
+2. Roh eingefroren werden Pfifferlinge **bitter**. Darum vorher **kurz blanchieren** oder anbraten, dann einfrieren. Gefroren kommen sie direkt in die Pfanne.
    - Frage: Was passiert, wenn man Pfifferlinge roh einfriert?
    - ✔ Sie werden bitter. · ✘ Sie werden süß. · ✘ Sie werden giftig.
-   
-Quellen: Ökotest „Pfifferlinge putzen: Mit einem einfachen Trick“ und „Pfifferlinge einfrieren“; Utopia „Pfifferlinge einfrieren“; REWE „Pfifferlinge – Wissen und Tipps“; Bosch „Pilze richtig zubereiten“.
+3. Der volle, lang anhaltende Geschmack des Pfifferlings („Kokumi“) kommt von bestimmten **Fettsäure-Stoffen** im Pilz. Forscher der Technischen Universität München fanden: **Lagerzeit, Temperatur und Zerkleinern verändern** diese Stoffe. Darum: **frisch kaufen oder sammeln, bald zubereiten, nicht lange gehackt herumliegen lassen.**
+   - Frage: Was verändert den vollen Geschmack des Pfifferlings?
+   - ✔ Lagerzeit, Temperatur und Zerkleinern · ✘ nur die Farbe des Hutes · ✘ nichts, der Geschmack bleibt immer gleich
+
+Quellen: Ökotest „Pfifferlinge putzen: Mit einem einfachen Trick“ und „Pfifferlinge einfrieren“; Utopia „Pfifferlinge einfrieren“; REWE „Pfifferlinge – Wissen und Tipps“; Pressemitteilung der Technischen Universität München und des Leibniz-Instituts für Lebensmittel-Systembiologie (2020) zu Kokumi-Stoffen im Pfifferling. ⚠ Wie sich die Stoffe genau verändern (mehr oder weniger), steht in der gelesenen Mitteilung nicht. Der Rat „frisch zubereiten“ ist unsere Folgerung.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In Österreich heißt der Pfifferling **„Eierschwammerl“**. Gleicher Pilz, verschiedene Namen: Darum lernt man Pilze am besten an ihren Merkmalen, nicht nur am Namen.
-   - Frage: Wie heißt der Pfifferling in Österreich?
-   - ✔ Eierschwammerl · ✘ Steinling · ✘ Rotkappe
-2. Auch gekaufte Pfifferlinge sind **Wildpilze**. Sie können wie selbst gesammelte Schadstoffe wie **Cadmium, Quecksilber oder Cäsium** enthalten. Darum gilt für alle Wildpilze: höchstens etwa **250 g pro Woche**, Kinder weniger.
+1. Der Pilz hat **viele Namen**: In Österreich und Bayern **Eierschwammerl** oder **Reherl**, in Franken **Gelberle**, in Sachsen **Gelchen**, in der Schweiz **Eierschwämmli**. Wer nach dem Namen kauft oder sammelt, kann sich irren. Darum lernt man Pilze an ihren **Merkmalen**.
+   - Frage: Wie heißt der Pfifferling in der Schweiz?
+   - ✔ Eierschwämmli · ✘ Steinling · ✘ Rotkappe
+2. Auch **gekaufte Pfifferlinge sind Wildpilze**. Sie stammen in Deutschland meist aus **Ost- und Südosteuropa**, wo sie gesammelt werden. Sie können wie selbst gesammelte Schadstoffe wie **Cadmium, Quecksilber oder Cäsium** enthalten. Für alle Wildpilze gilt: höchstens etwa **250 g pro Woche**, Kinder weniger.
    - Frage: Gilt die Mengenregel für Wildpilze auch für gekaufte Pfifferlinge?
    - ✔ Ja, sie sind ebenfalls Wildpilze. · ✘ Nein, gekaufte Pilze sind immer Zuchtpilze. · ✘ Nein, Pfifferlinge enthalten nie Schadstoffe.
-3. Gute Pfifferlinge im Laden riechen **frisch und fruchtig**, sind fest und trocken. Schmierige, dunkle oder muffig riechende Pfifferlinge lässt man liegen.
-   - Frage: Woran erkennst du frische Pfifferlinge im Laden?
-   - ✔ fest, trocken und fruchtig riechend · ✘ schmierig und dunkel · ✘ muffig riechend
+3. Man hört oft: **„Der Falsche Pfifferling ist giftig.“** Fachbücher beschreiben ihn meist als **essbar, aber fad**, mit dem Hinweis, dass manche Menschen Magenbeschwerden bekommen. Für Anfänger gilt trotzdem: Er hat **Lamellen** und bleibt stehen, denn mit ihm verwechselt man schnell auch **Gefährlicheres**.
+   - Frage: Wie beurteilen Fachbücher meist den Falschen Pfifferling?
+   - ✔ essbar, aber fad, manche vertragen ihn nicht · ✘ tödlich giftig · ✘ ein Spitzenpilz
    
-Quellen: selbst.de „Eierschwammerl“; Verbraucherzentrale NRW „Pfifferlinge: Frische und Qualität beim Kauf“ (250 g, Cadmium, Quecksilber); Bundesamt für Strahlenschutz, Pilzbericht (250 g pro Woche); Utopia „Pfifferlinge sind gesund, aber haben einen Haken“.
+Quellen: Wikipedia „Echter Pfifferling“ (Regionalnamen, Herkunft des Handelsguts aus Ost- und Südosteuropa, Schadstoffhinweis); Verbraucherzentrale NRW „Pfifferlinge: Frische und Qualität beim Kauf“ (250 g, Cadmium, Quecksilber); Bundesamt für Strahlenschutz, Pilzbericht (250 g pro Woche); Wikipedia „Falscher Pfifferling“ (gilt als essbar, geringer Geschmackswert, bei größeren Mengen Magen-Darm-Beschwerden möglich). ⚠ Einzelne Pilzbücher nennen ihn „unverträglich“ oder „giftig“, die Einschätzungen sind uneinheitlich.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In **Naturschutzgebieten und Nationalparks** ist Pilzesammeln meist ganz verboten. Vor dem Sammeln die Schilder beachten.
-   - Frage: Darfst du in einem Naturschutzgebiet Pfifferlinge sammeln?
-   - ✔ meist nein, dort ist Sammeln verboten · ✘ ja, dort sogar besonders viele · ✘ ja, mit einem großen Eimer
-2. Beim Ernten **kein Moos umdrehen** und das weiße Pilzgeflecht im Boden nicht verletzen. Die kleine Mulde deckt man mit **Erde oder Laub** zu, damit das Geflecht nicht austrocknet. Dann wachsen nächstes Jahr wieder Pfifferlinge.
-   - Frage: Was tust du nach dem Ernten mit der kleinen Mulde im Boden?
-   - ✔ mit Erde oder Laub zudecken · ✘ noch tiefer aufgraben · ✘ offen lassen
-3. Einen guten Pfifferlingsplatz behandelt man schonend: nicht den Boden aufwühlen, **nicht mit Rechen oder Harke** suchen. In manchen Gegenden, zum Beispiel in Salzburg und Tirol, ist das sogar verboten.
-   - Frage: Was schadet dem Pfifferling-Platz?
-   - ✔ den Boden mit dem Rechen aufwühlen · ✘ vorsichtig abschneiden · ✘ das Moos wieder andrücken
+1. Der **Falsche Pfifferling** ist gar nicht mit dem Pfifferling verwandt. Trotz seiner Lamellen gehört er zu den **Dickröhrlingsartigen** (Verwandte des Steinpilzes). Sein **Sporenpulver ist weiß**, das des Echten Pfifferlings **blassgelb**. Der Gelbton ist zugleich ein Merkmal für Fachleute.
+   - Frage: Mit wem ist der Falsche Pfifferling verwandt?
+   - ✔ mit den Steinpilzverwandten, nicht mit dem Pfifferling · ✘ er ist ein junger Pfifferling · ✘ er ist ein Verwandter des Champignons
+2. Auch beim Echten Pfifferling gibt es **Verwandte**. In Mitteleuropa gibt es etwa **sieben Pfifferlingsarten**, weltweit rund 65. Bekannt sind der **Blasse Pfifferling** (fast weiß), der **Samtige** (orange, feinsamtig), der **Amethyst-Pfifferling** (mit violetten Schüppchen) und der **Rostfleckige** (blass, bräunt rostrot). Sie alle haben **Leisten**, keine Lamellen, und sind essbar.
+   - Frage: Was haben alle echten Pfifferlinge gemeinsam?
+   - ✔ Leisten statt Lamellen · ✘ immer dottergelber Hut · ✘ immer ein Ring am Stiel
+3. Eine Schweizer Langzeitstudie (1977 bis 2003, 27 Jahre) zeigte: **Pilze zu pflücken oder abzuschneiden schadet den späteren Ernten nicht**. Dagegen sank durch **Betrampeln** der Fläche die Zahl der Fruchtkörper um etwa **30 %**. Darum: Beim Suchen **auf dem Weg bleiben, wenig herumlaufen, keinen Rechen benutzen**. In **Naturschutzgebieten** und Nationalparks ist Sammeln meist verboten.
+   - Frage: Was schadet dem Pilzbestand mehr: das Pflücken oder das Betrampeln?
+   - ✔ das Betrampeln des Bodens · ✘ das vorsichtige Pflücken · ✘ gar nichts davon schadet
 
-Quellen: NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); NABU „Auf geht's in die Pilze“ (Myzel schonen); Österreichische Mykologische Gesellschaft (Mulde abdecken, nach Kreis Düren „Infos zum Pilzsammeln“ 2021); Naturfreunde Österreich „Factsheet Sammeln“ (Rechen in Salzburg und Tirol verboten).
+Quellen: Wikipedia „Falscher Pfifferling“ (Dickröhrlingsartige, Sporenpulver weiß); Wikipedia „Echter Pfifferling“ (Sporenpulver blassgelb, verwandte Arten); Spektrum Lexikon der Biologie „Leistenpilze“ (etwa 65 Arten, davon etwa 7 in Mitteleuropa); Egli u. a. (2006), Biological Conservation, Langzeitstudie Schweiz (Pflücken ohne Wirkung, Betrampeln etwa 30 % weniger); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); Naturfreunde Österreich „Factsheet Sammeln“ (Rechen in Salzburg und Tirol verboten). ⚠ Die Schweizer Studie untersuchte alle Pilze, nicht nur Pfifferlinge.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

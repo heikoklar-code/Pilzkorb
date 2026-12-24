@@ -41,17 +41,17 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Juli bis September
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Doppelgänger Marone, Steinpilz, Sommer-Eichensteinpilz, Netzstieliger Hexenröhrling), „Flockenstieliger Hexenröhrling“ (tabak- bis kastanienbraun, rote Flöckchen, keine Netzzeichnung, sofort stark blauend) und „Hexenröhrling“ (Netz am Stiel, nur gut gekocht essbar, roh giftig, Doppelgänger Schönfußröhrling, Satansröhrling, Falscher Satansröhrling); `steinpilz.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Beschwerden kommen **schnell**, meist schon **1 bis 6 Stunden** nach dem Essen. Der Körper verliert dabei viel Wasser. Das ist besonders für **Kinder und ältere Menschen** gefährlich.
+1. Die Beschwerden kommen **schnell**, meist schon **1 bis 6 Stunden** nach dem Essen. Der Körper verliert dabei viel Wasser. Das ist besonders für **Kinder und ältere Menschen** gefährlich. Das Gift heißt **Bolesatin** und ist ein **Eiweißstoff**.
    - Frage: Wann beginnen die Beschwerden nach einem Satansröhrling?
    - ✔ meist schon 1 bis 6 Stunden nach dem Essen · ✘ erst nach drei Wochen · ✘ nie, er ist harmlos
 2. Achtung bei **gemischten Pilzgerichten**: Frühe Beschwerden schließen ein **zweites, später wirkendes Gift** nicht aus, etwa vom Knollenblätterpilz. Darum ruft man auch bei schnellen Beschwerden den **Giftnotruf** an.
    - Frage: Nach einem Pilzgericht mit mehreren Arten erbricht jemand nach zwei Stunden. Ist ein langsames Gift damit ausgeschlossen?
    - ✔ Nein, deshalb den Giftnotruf anrufen. · ✘ Ja, schnelle Beschwerden sind immer harmlos. · ✘ Ja, Erbrechen spült jedes Gift heraus.
-3. Die DGfM führt den Satansröhrling **ohne Einschränkung** als Giftpilz, anders als Pilze, die nur **roh** giftig sind. ⚠ Auch gekochte Satansröhrlinge gelten darum als ungenießbar und giftig.
+3. Er ist **weniger giftig als lange angenommen**: Er macht schwer krank, gilt aber **nicht als lebensgefährlich**, tödliche Röhrlingsvergiftungen sind nicht belegt. Die DGfM führt ihn trotzdem **ohne Einschränkung** als Giftpilz. ⚠ Auch gekochte Satansröhrlinge gelten darum als ungenießbar und giftig.
    - Frage: Wird der Satansröhrling durch Kochen zum Speisepilz?
    - ✔ Nein, er gilt auch gekocht als giftig. · ✘ Ja, nach fünf Minuten Kochen. · ✘ Ja, wenn man ihn vorher trocknet.
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Latenzzeit ein bis sechs Stunden); Wikipedia „Satans-Röhrling“ (schnell einsetzendes Erbrechen und Durchfall); DGfM „Liste der Giftpilze“ (Satansröhrling: gastrointestinales Syndrom, ohne Hinweis „roh“; Morcheln dagegen „roh sehr giftig“); `knollenblaetterpilz.md`, Stufe 4 (späte Beschwerden). ⚠ Untersuchungen, wie viel Gift beim Kochen bleibt, wurden nicht gefunden.
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Latenzzeit ein bis sechs Stunden); Wikipedia „Satans-Röhrling“ (Glykoprotein Bolesatin, schnell einsetzendes Erbrechen und Durchfall, keine tödlichen Vergiftungen bekannt); DGfM „Pilz des Jahres 1999“ (weniger giftig als lange angenommen, nicht lebensgefährlich); DGfM „Liste der Giftpilze“ (ohne Hinweis „roh“); `knollenblaetterpilz.md`, Stufe 4. ⚠ Wie viel Gift beim Kochen bleibt, wurde nicht gefunden. Die Quellen widersprechen sich zur Hitzebeständigkeit des Eiweißes.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Bei Erbrechen und Durchfall nach Pilzen ruft man den **Giftnotruf** an. Bei Kindern, älteren Menschen oder wenn jemand sehr schwach wird, holt man **sofort ärztliche Hilfe** oder ruft die **112**.
@@ -60,36 +60,36 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Latenzzeit ein bis
 2. **Kein Erbrechen auslösen** und **keine Milch** oder Salzwasser geben. Das hilft nicht und kann schaden. Richtig sind nur der Rat des Giftnotrufs und ärztliche Hilfe.
    - Frage: Hilft es, nach einer Pilzvergiftung Salzwasser zu trinken?
    - ✔ Nein, das kann schaden, richtig ist ärztlicher Rat. · ✘ Ja, Salzwasser bindet das Gift. · ✘ Ja, zusammen mit viel Milch.
-3. **Pilzreste und Putzabfälle aufheben** und mitnehmen. Gerade bei Röhrlingen können Fachleute die Art oft noch an Resten bestimmen.
+3. **Pilzreste und Putzabfälle aufheben** und mitnehmen. Gerade bei Röhrlingen können Fachleute die Art oft noch an Resten bestimmen. Beschreibe dem Arzt auch, **was** und **wann** gegessen wurde.
    - Frage: Was nimmst du nach einer verdächtigen Pilzmahlzeit mit zum Arzt?
    - ✔ Pilzreste und Putzabfälle · ✘ nur das Kochbuch · ✘ gar nichts, alles wegwerfen
 
 Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026, Pilzreste aufheben, Arzt oder Giftinformationszentrum); Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; Giftinformationszentren der Länder.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone und der Flockenstielige Hexenröhrling werden stark blau, der giftige Satansröhrling nur **leicht**. Die Farbe beim Anschneiden sagt nichts über Gift.
+1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone und der Flockenstielige Hexenröhrling werden stark blau, der giftige Satansröhrling nur **leicht** (und seine Huthaut gar nicht). Die Farbe beim Anschneiden sagt nichts über Gift.
    - Frage: Ein Röhrling wird beim Anschneiden kaum blau. Ist er damit essbar?
    - ✔ Nein, das Blauwerden sagt nichts über Gift. · ✘ Ja, nur stark blaue Pilze sind giftig. · ✘ Ja, alle kaum blauen Röhrlinge sind Steinpilze.
-2. Man hört oft: **„Unter den Röhrlingen gibt es keine Giftpilze.“** Das ist ein **Irrtum**. Tödliche Röhrlingsvergiftungen sind zwar nicht bekannt, aber der Satansröhrling macht schwer krank und der Gallenröhrling verdirbt jedes Gericht.
+2. Man hört oft: **„Unter den Röhrlingen gibt es keine Giftpilze.“** Das ist ein **Irrtum**. Tödliche Röhrlingsvergiftungen sind zwar nicht bekannt, aber der Satansröhrling macht schwer krank, und rotporige Arten werden leicht mit **essbaren Hexenröhrlingen** verwechselt, die **roh giftig** sind.
    - Frage: Stimmt es, dass alle Röhrlinge essbar sind?
    - ✔ Nein, der Satansröhrling macht schwer krank. · ✘ Ja, alle Röhrlinge sind sicher. · ✘ Ja, wenn sie größer als eine Hand sind.
-3. Ältere Satansröhrlinge riechen oft **unangenehm nach Aas**. Der Geruch ist aber **kein sicheres Merkmal**, denn junge riechen kaum. Auf keinen Fall **kosten**, um ihn zu prüfen.
+3. Ältere Satansröhrlinge riechen oft **unangenehm nach Aas**, junge kaum. Der Geruch ist also **kein sicheres Merkmal**. Auf keinen Fall **kosten**, um ihn zu prüfen.
    - Frage: Ein rotporiger Röhrling riecht nicht schlecht. Ist er damit sicher kein Satansröhrling?
    - ✔ Nein, junge Satansröhrlinge riechen oft kaum. · ✘ Ja, Satansröhrlinge stinken immer. · ✘ Ja, dann darf man ihn probieren.
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht blau verfärbend, Geruch unauffällig bis aasartig) und „Flockenstieliger Hexenröhrling“ (sofort stark blauend); `maronenroehrling.md`, Stufe 6; Wikipedia „Satans-Röhrling“ (keine tödlichen Röhrlingsvergiftungen belegt, Geruch im Alter aasartig); `gallenroehrling.md`.
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht blau, Geruch unauffällig bis aasartig) und „Flockenstieliger Hexenröhrling“ (sofort stark blauend); Wikipedia „Satans-Röhrling“ (Huthaut blaut nicht, keine tödlichen Röhrlingsvergiftungen belegt, Geruch im Alter aasartig; Hexenröhrlinge oft verwechselt); `maronenroehrling.md`.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Satansröhrling ist in Deutschland **selten**. Die DGfM hat ihn **1999 zum Pilz des Jahres** gewählt. ⚠ In der Schweiz steht er als potenziell gefährdet auf der Roten Liste. Die Einstufung für Deutschland konnte nicht nachgeprüft werden.
-   - Frage: Was machst du mit einem Satansröhrling im Wald?
-   - ✔ stehen lassen und höchstens fotografieren · ✘ ausreißen, damit niemand ihn isst · ✘ mitnehmen und wegwerfen
-2. Er ist ein **Partner der Laubbäume** auf Kalkboden. Giftpilze lässt man stehen und zertritt sie nicht. Sie gehören zum gesunden Wald.
-   - Frage: Warum lässt man auch Giftpilze wie den Satansröhrling stehen?
-   - ✔ weil sie Partner der Bäume sind und zum Wald gehören · ✘ weil sie sonst explodieren · ✘ weil man sie später verkaufen kann
-3. Gib die Röhrlings-Regel weiter: **„Jeden Röhrling umdrehen. Rote Poren: stehen lassen oder vom Pilzsachverständigen prüfen lassen.“**
+1. Der Satansröhrling ist **gefährdet**: Die DGfM nannte ihn bei der Wahl zum **Pilz des Jahres 1999** „stark gefährdet“, in einzelnen Bundesländern sogar „vom Aussterben bedroht“. Hauptgrund ist der **Umbau von Buchenwäldern in Nadelholzforste**. **Das Sammeln spielt keine Rolle**, denn niemand isst ihn. Wer ihn findet, lässt ihn stehen und fotografiert ihn höchstens.
+   - Frage: Warum ist der Satansröhrling gefährdet?
+   - ✔ weil Buchenwälder zu Nadelforsten umgebaut werden · ✘ weil alle ihn essen · ✘ weil Rehe ihn fressen
+2. Der **Falsche Satansröhrling** (Weinroter Satansröhrling) sieht dem Satansröhrling jung sehr ähnlich. Unterscheiden kann man sie vor allem am **Geruch** (der Falsche riecht würzig angenehm nach **Liebstöckel oder Sellerie**) und am **Sporenpulver** (olivbraun, mit anderen Sporen). Der Wissenschaftler **Lenz** beschrieb den Satansröhrling schon **1831**. Seit **2014** steht er in einer eigenen Gattung (Purpur-Röhrlinge, *Rubroboletus*).
+   - Frage: Woran erkennst du den Falschen Satansröhrling?
+   - ✔ am würzigen Geruch nach Liebstöckel oder Sellerie · ✘ an gelben Lamellen · ✘ an einem schwarzen Hut
+3. Gib die Röhrlings-Regel weiter: **„Jeden Röhrling umdrehen. Rote Poren: stehen lassen oder vom Pilzsachverständigen prüfen lassen.“** Er ist ein **Partner der Laubbäume** auf Kalkboden und gehört zum gesunden Wald.
    - Frage: Welche Regel gibst du Neulingen beim Röhrlingsammeln weiter?
    - ✔ jeden Röhrling umdrehen, rote Poren stehen lassen · ✘ nur auf die Hutfarbe achten · ✘ alle großen Röhrlinge mitnehmen
 
-Quellen: Wikipedia „Satans-Röhrling“ (Pilz des Jahres 1999, Mykorrhiza mit Laubbäumen, kalkhaltige Böden); Rote Liste gefährdeter Großpilze der Schweiz (Satanspilz: potenziell gefährdet); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen). ⚠ Die aktuelle bundesweite Einstufung in der Roten Liste Deutschlands konnte nicht nachgeprüft werden.
+Quellen: DGfM „Pilz des Jahres 1999: Satansröhrling“ (Lenz 1831, stark gefährdet, Ursache Nadelholzforste, Sammeln spielt keine Rolle); Wikipedia „Satans-Röhrling“ (Gattung Rubroboletus 2014, Mykorrhiza mit Laubbäumen); 123pilzsuche.de „Falscher Satansröhrling“ (Geruch würzig nach Liebstöckel, Zichorien oder Sellerie, Sporenpulver olivbraun); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen). ⚠ Die Einstufung stammt von 1998 und wurde seitdem nicht von uns nachgeprüft. Die Einstufung der Art im Gesamt-Rotliste Deutschlands kann heute anders sein.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

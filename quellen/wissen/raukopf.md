@@ -80,16 +80,16 @@ Quellen: Stadt Wien, Marktamt; Giftinformationszentren der Länder; BfR „Pilze
 Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; DocCheck Flexikon „Orellanus-Syndrom“ (hitzestabil, späte Beschwerden).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auch der Raukopf ist ein **Partner der Waldbäume**. Giftpilze lässt man stehen und zertritt sie nicht. Sie gehören zum gesunden Wald.
-   - Frage: Was machst du mit einem Raukopf im Wald?
-   - ✔ stehen lassen, er gehört zum Wald · ✘ zertreten, damit niemand ihn isst · ✘ mitnehmen und in den Kompost werfen
-2. Wer Pfifferlinge sammelt, gibt eine Regel weiter: **„Leisten ja, Lamellen nein.“** Diese eine Regel schützt vor dem Raukopf, dem Falschen Pfifferling und dem Ölbaumpilz.
-   - Frage: Welche Regel gibst du Pfifferling-Neulingen weiter?
-   - ✔ Leisten ja, Lamellen nein · ✘ Orange ist immer essbar · ✘ Je kleiner, desto sicherer
-3. Unsichere Funde zeigt man einem **Pilzsachverständigen**, bevor man sie isst. Handy-Apps und Fotos reichen nicht, denn viele Schleierlinge sehen sich zum Verwechseln ähnlich.
+1. Dass der Raukopf giftig ist, wurde erst **in den 1950er Jahren** erkannt, nach einer **Massenvergiftung in Polen**. Davor hatte niemand den Zusammenhang gesehen, weil die Beschwerden erst nach Tagen kommen. Daraus lernt man bis heute: Auch **lange nach der Pilzmahlzeit** denkt man an Pilze und sagt es dem Arzt.
+   - Frage: Warum blieb die Giftigkeit des Raukopfs so lange unerkannt?
+   - ✔ weil die Beschwerden erst Tage nach dem Essen kamen · ✘ weil niemand Pilze gegessen hat · ✘ weil er früher harmlos war
+2. Der Raukopf mag **Wärme**: Er wächst in **warmen Laubwäldern** als Partner von **Rotbuche, Eiche, Hasel und Esskastanie**. Er ist über Europa, Asien und Nordafrika verbreitet. Die Deutsche Gesellschaft für Mykologie wählte ihn zum **Pilz des Jahres 2002**, damit Menschen ihn kennen und meiden. Er bleibt im Wald stehen, denn Giftpilze gehören zum gesunden Wald.
+   - Frage: Warum wurde der Raukopf zum Pilz des Jahres gewählt?
+   - ✔ damit Menschen ihn kennenlernen und meiden · ✘ weil er besonders gut schmeckt · ✘ weil er selten ist und gesammelt werden soll
+3. Wer Pfifferlinge sammelt, gibt eine Regel weiter: **„Leisten ja, Lamellen nein.“** Unsichere Funde zeigt man einem **Pilzsachverständigen**, bevor man sie isst. Handy-Apps und Fotos reichen nicht, denn viele Schleierlinge sehen sich zum Verwechseln ähnlich.
    - Frage: Wer prüft deine Pilze sicher, bevor du sie isst?
    - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App · ✘ jemand im Internet-Forum
 
-Quellen: Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“ (Mykorrhiza-Partner); NABU „Tipps fürs Sammeln“; gartenjournal.net „Pfifferlinge giftig“ (Ölbaumpilz); DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“.
+Quellen: Wikipedia „Orangefuchsiger Raukopf“ (polnische Wissenschaftler, 1950er Jahre, Massenvergiftung; Partner Rotbuche, Eiche, Haselnuss, Esskastanie, wärmebegünstigte Laubwälder; Europa, Asien, Nordafrika; Pilz des Jahres 2002); Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“; gartenjournal.net „Pfifferlinge giftig“; DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 6 geprüft am 22.12.2026, Stufe 7 neu geschrieben am 24.12.2026.)
