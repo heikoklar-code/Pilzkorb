@@ -51,7 +51,7 @@ Quellen: NABU „Fitis“ (Vogelporträt: sehr ähnlich, Gesang der sicherste Un
    - Frage: Warum fehlt der Zilpzalp in ganz aufgeräumten Gärten?
    - ✔ weil er dichtes Kraut und Gestrüpp für sein Bodennest braucht · ✘ weil er nur in Städten brütet · ✘ weil er Rasen nicht sehen kann
 
-Quellen: Wikipedia „Zilpzalp“ (Nahrung: kleine weichhäutige Insekten, Blattläuse wichtiger Teil, Beeren im Spätsommer; Nest in Brombeeren und Brennnesseln); NABU „Zilpzalp“ (Insekten, Larven und Puppen; immer mehr überwintern in Deutschland; dichte Strauch- und Krautschicht, verwilderte Gärten).
+Quellen: Wikipedia „Zilpzalp“; NABU „Zilpzalp“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. **Brennnesseln, Brombeeren und hohes Gras** in einer Gartenecke stehen lassen. Dort kann der Zilpzalp brüten und findet Insekten. Die Ecke erst im Herbst oder Winter schneiden, wenn die Brut vorbei ist.
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Zilpzalp“ (Nahrung: kleine weichhäutige Insekten, Blatt
    - Frage: Warum schadet Gift gegen Blattläuse dem Zilpzalp?
    - ✔ weil es ihm und seinen Jungen das Futter nimmt · ✘ weil er Gift gern trinkt · ✘ gar nicht, er frisst nur Samen
 
-Quellen: NABU „Zilpzalp“ (Bodenvegetation, verwilderte Gärten); Wikipedia „Zilpzalp“ (Nest in Brombeeren, Brennnesseln; Blattläuse als Nahrung); quellen/wissen/amsel.md (Heckenschnitt-Regel); ERGO-Ratgeber und Landeshauptstadt Hannover „Anleinpflicht während der Brut- und Setzzeit 2026“ (meist 1. April bis 15. Juli, je nach Land verschieden, in Sachsen-Anhalt und Baden-Württemberg ab 1. März, im Saarland und in Sachsen keine allgemeine Leinenpflicht).
+Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; quellen/wissen/amsel.md; ERGO-Ratgeber und Landeshauptstadt Hannover „Anleinpflicht während der Brut- und Setzzeit 2026“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Art, **Vögel am Ohr zu lernen**: Man merkt sich Gesänge mit Wörtern. Beim Zilpzalp ist es leicht, er **sagt seinen Namen**. So lernen auch Kinder schnell, Vögel zu bestimmen, ohne sie zu sehen. Das funktioniert auch bei Vögeln, die sich im Laub verstecken.
@@ -77,19 +77,19 @@ Quellen: NABU „Zilpzalp“ (Bodenvegetation, verwilderte Gärten); Wikipedia �
    - Frage: Du findest ein kugeliges Vogelnest dicht am Boden. Was tust du?
    - ✔ nicht anfassen und die Stelle in Ruhe lassen · ✘ es höher in einen Baum setzen · ✘ es mit nach Hause nehmen
 
-Quellen: NABU „Zilpzalp“ (Gesang gibt den Namen; Nest in der Bodenvegetation); Wikipedia „Zilpzalp“ (Heimzug ab Ende Februar, Bodennest); Bundesnaturschutzgesetz § 39 Absatz 5 (Schnittverbot 1. März bis 30. September); Bundesnaturschutzgesetz § 44 Absatz 1 (Fortpflanzungsstätten nicht beschädigen); NABU „Jungvogel gefunden, was tun?“.
+Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; Bundesnaturschutzgesetz § 39 Absatz 5 und § 44; NABU „Jungvogel gefunden, was tun?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Zilpzalp ist noch häufig. Sein Zwilling, der **Fitis**, hat aber in kurzer Zeit **etwa die Hälfte** seines Bestands verloren. Gründe sind Verlust von Lebensraum, Forstwirtschaft und Probleme auf dem langen Zug nach Afrika. Wer beide am Gesang unterscheiden kann, hilft beim Zählen.
+1. Sieht man ihn nur, hilft der Blick auf Feinheiten: Der **Zilpzalp** hat meist **dunkle Beine**. Sein Zwilling, der **Fitis**, hat **hellere Beine**, einen **deutlicheren Streifen** über dem Auge und **längere Flügelspitzen**. Am sichersten bleibt der Gesang: Der Fitis singt eine weiche, **abfallende** Strophe.
+   - Frage: Ein kleiner Laubvogel hat helle Beine und singt eine abfallende Strophe. Wer ist es?
+   - ✔ der Fitis · ✘ der Zilpzalp · ✘ der Zaunkönig
+2. Der Zilpzalp ist noch häufig, der **Fitis** hat dagegen **etwa die Hälfte** seines Bestands verloren. Er ist ein **Weitzieher** und fliegt bis südlich der Sahara. Gründe sind Verlust von Lebensraum, Forstwirtschaft und Folgen des Klimawandels auf dem Zug. Wer beide trennen kann, hilft beim **Zählen**.
    - Frage: Warum ist es wichtig, Zilpzalp und Fitis auseinanderzuhalten?
-   - ✔ weil der Fitis stark abnimmt und man ihn nur so richtig zählen kann · ✘ weil beide dieselbe Art sind · ✘ weil der Zilpzalp verboten ist
-2. Bei der **„Stunde der Gartenvögel“** im **Mai** zählt man eine Stunde lang die Vögel im Garten oder Park und meldet sie dem NABU. Auch gehörte Vögel wie der Zilpzalp zählen.
-   - Frage: Wann ist die Stunde der Gartenvögel?
-   - ✔ im Mai · ✘ an Silvester · ✘ im Januar am Futterhaus
-3. Schöne Übung zum Weitergeben: Im Frühling mit Kindern **still stehen und zählen, wie viele Zilpzalpe man hört**. Wer das jedes Jahr am gleichen Ort tut, merkt, ob es mehr oder weniger werden.
-   - Frage: Wie merkst du, ob es an einem Ort mehr oder weniger Zilpzalpe gibt?
-   - ✔ jedes Jahr am gleichen Ort die singenden Vögel zählen · ✘ einmal ein Foto machen · ✘ Nester suchen und öffnen
+   - ✔ weil der Fitis stark abnimmt und man ihn richtig zählen muss · ✘ weil man nur den Zilpzalp beobachten und melden darf · ✘ weil beide dieselbe Art in Sommerkleid und Winterkleid sind
+3. Zählen kann jeder: bei der **„Stunde der Gartenvögel“** im **Mai** oder jedes Jahr am **gleichen Ort** zur gleichen Zeit. Gehörte Vögel zählen mit. Erst viele Jahre zeigen, ob es **mehr oder weniger** werden.
+   - Frage: Wie merkst du, ob es an einem Ort weniger Singvögel werden?
+   - ✔ jedes Jahr am gleichen Ort zur gleichen Zeit zählen · ✘ einmal an einem beliebigen Tag alle Nester suchen · ✘ nur die Vögel zählen, die man ganz aus der Nähe sieht
 
-Quellen: NABU „Fitis“ (Bestand −52 %, Ursachen Forstwirtschaft, Lebensraumverlust und Folgen des Klimawandels auf dem Zug); NABU „Stunde der Gartenvögel“ (Zählaktion im Mai); NABU „Zilpzalp“.
+Quellen: Wikipedia „Zilpzalp“ und „Fitis“ (Beinfarbe, Überaugenstreif, Flügel, Winterquartier); NABU „Fitis“ (Gesang, Bestand minus 52 Prozent); NABU „Stunde der Gartenvögel“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

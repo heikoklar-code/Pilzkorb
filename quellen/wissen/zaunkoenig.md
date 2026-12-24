@@ -51,7 +51,7 @@ Quellen: NABU „Wintergoldhähnchen“ (kleinster Vogel Europas, 5 bis 6 Gramm,
    - Frage: Was macht ein Revier für Zaunkönige besonders gut?
    - ✔ viel dichtes Gestrüpp mit Verstecken und Insekten · ✘ kurz gemähter Rasen · ✘ glatte Mauern ohne Ritzen
 
-Quellen: web.de „Kleine Sänger mit großem Herz: Zaunkönige im Winter“ (nach NABU) (Wärmeverlust, bis zu 20 Artgenossen in Höhle oder Nistkasten); Zobodat, Vogelwarte 52 (2014) (Gruppenschlafplatz im Nistkasten); NABU „Was fressen unsere Wintervögel?“ (Insektenfresser, Ritzen, Laub, Gewässerränder); Spektrum „Eulbergs tönende Tierwelt“ (mehrere Gelege parallel); naturadb „Zaunkönig“ (Polygynie bei guter Nahrung und Lebensraum).
+Quellen: web.de „Zaunkönige im Winter“ (nach NABU); Wikipedia „Zaunkönig“ (Schlafgemeinschaften bis 20); NABU „Was fressen unsere Wintervögel?“; Spektrum „Eulbergs tönende Tierwelt: der Zaunkönig“ (mehrere Gelege zugleich).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Ein **Reisig- oder Totholzhaufen** in einer ruhigen Gartenecke ist für den Zaunkönig ein Geschenk. Er brütet gern in solchem **bodennahen, dichten Astwerk** und findet dort Insekten.
@@ -64,7 +64,7 @@ Quellen: web.de „Kleine Sänger mit großem Herz: Zaunkönige im Winter“ (na
    - Frage: Warum lässt man im Herbst Laub unter den Büschen liegen?
    - ✔ Darin überwintern Insekten, die der Zaunkönig frisst. · ✘ Damit es schneller schimmelt. · ✘ Weil Zaunkönige Laub essen.
 
-Quellen: PH St. Gallen „Totholzhaufen“ (Zaunkönig nistet in bodennahem, undurchdringlichem Astwerk); naturadb „Zaunkönig“ (dichte Vegetation über dem Boden, Wildrosen, Weißdorn); NABU „Vogelfreundlicher Garten“ und „Reisighaufen im Garten“ (Zaunkönig, Laub und Stängel stehen lassen); NABU „Winterquartiere im Garten“.
+Quellen: PH St. Gallen „Totholzhaufen“; naturadb „Zaunkönig“; NABU „Vogelfreundlicher Garten“ und „Reisighaufen im Garten“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. **Osterfeuer** sind ein alter Brauch. Aber in aufgeschichteten Reisighaufen brüten oft schon **Zaunkönig und Rotkehlchen**, und **Igel** schlafen darin. Darum: den Haufen **erst kurz vor dem Feuer aufschichten** oder am Tag des Feuers **vorsichtig umschichten**. Alte Haufen, die lange lagen, gar nicht anzünden.
@@ -77,19 +77,19 @@ Quellen: PH St. Gallen „Totholzhaufen“ (Zaunkönig nistet in bodennahem, und
    - Frage: Du holst im Mai Holz vom Stapel. Worauf achtest du?
    - ✔ vorher nach Nestern schauen und Nester in Ruhe lassen · ✘ den ganzen Stapel schnell umwerfen · ✘ ein Nest einfach beiseitelegen
 
-Quellen: NABU „Osterfeuer nicht unbedacht entzünden“ (Rotkehlchen, Zaunkönig, Igel; umschichten, alte Haufen nicht anrühren); LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44 (Schutz der Fortpflanzungsstätten); Brüder Grimm, Kinder- und Hausmärchen „Der Zaunkönig“.
+Quellen: NABU „Osterfeuer nicht unbedacht entzünden“; LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44; Brüder Grimm „Der Zaunkönig“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Nistkästen** bleiben im Winter hängen. Für Zaunkönige und andere kleine Vögel sind sie in kalten Nächten **Schlafplätze**. Reinigen ja, abhängen nein.
-   - Frage: Warum bleiben Nistkästen im Winter hängen?
-   - ✔ Kleine Vögel wie der Zaunkönig schlafen darin. · ✘ Damit sie schneller verrotten. · ✘ Damit Spatzen darin Futter lagern.
-2. Der Zaunkönig war **Vogel des Jahres 2004**. Er steht für Gärten und Wälder mit **Unterholz, Hecken und Totholz**, also für eine Natur, die auch mal „unordentlich“ sein darf.
-   - Frage: Wofür steht der Zaunkönig als Vogel des Jahres?
-   - ✔ für Gärten und Wälder mit Unterholz, Hecken und Totholz · ✘ für Parkplätze · ✘ für kurz gemähten Rasen
+1. Ein harter Winter mit langem Frost und Schnee kann in einer Gegend **bis zu 80 Prozent** der Zaunkönige töten. Meist holen sie das in **einigen Jahren** auf, weil ein Männchen mehrere Weibchen haben kann und zwei Bruten möglich sind. **Nistkästen** als Schlafplatz im Winter hängen lassen.
+   - Frage: Nach einem strengen Winter hörst du kaum Zaunkönige. Was ist wahrscheinlich?
+   - ✔ Viele sind erfroren, der Bestand erholt sich in Jahren. · ✘ Sie sind alle nach Afrika gezogen und bleiben dort. · ✘ Sie halten noch bis zum Sommer Winterschlaf.
+2. Sein Lied ist gebaut wie ein kleines Musikstück: In **4 bis 5 Sekunden** folgen Einleitung, **Schmettern**, Zwischentöne und ein **Roller** (schneller Triller). Auch **Weibchen singen**, nur leiser. Ein Sänger ist also nicht sicher ein Männchen.
+   - Frage: Kann man am Singen allein erkennen, dass ein Zaunkönig ein Männchen ist?
+   - ✔ Nein, auch die Weibchen singen. · ✘ Ja, Weibchen geben nie einen Laut von sich. · ✘ Ja, Weibchen können nur wie Krähen rufen.
 3. Vor jedem **Heckenschnitt** und vor dem Umsetzen von Reisighaufen in der Brutzeit (April bis Juli) erst **nachschauen**. Starker Rückschnitt ist vom **1. März bis 30. September** ohnehin verboten. Diese Regel gibt man an Nachbarn und Kinder weiter.
    - Frage: Wann ist starker Heckenrückschnitt verboten?
    - ✔ vom 1. März bis 30. September · ✘ nur im Dezember · ✘ nie
 
-Quellen: web.de „Kleine Sänger mit großem Herz: Zaunkönige im Winter“ (nach NABU) (Nistkasten als Winterschlafplatz); Zobodat, Vogelwarte 52 (2014); NABU „Vogel des Jahres 2004: Zaunkönig“; Bundesnaturschutzgesetz § 39 Absatz 5 und § 44.
+Quellen: Wikipedia „Zaunkönig“ (Winterverluste bis 80 Prozent, Strophenbau, Dauer); Spektrum „Eulbergs tönende Tierwelt: der Zaunkönig“ (Weibchen singen); Zobodat, Vogelwarte 52 (2014) (Nistkasten als Schlafplatz); Bundesnaturschutzgesetz § 39 Absatz 5 und § 44.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

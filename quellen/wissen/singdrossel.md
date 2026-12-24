@@ -51,7 +51,7 @@ Quellen: NABU „Misteldrossel“ (26 bis 29 cm, größte europäische Drossel, 
    - Frage: Warum ist Schneckenkorn mit Metaldehyd schlecht für die Singdrossel?
    - ✔ Sie kann vergiftete Schnecken oder die Körner fressen. · ✘ Sie verliert davon ihre Flecken. · ✘ Es macht sie zu laut.
 
-Quellen: NABU „Singdrossel“ (Nahrung, Schneckenhäuser auf einem Stein aufknacken, „Drosselschmiede“); Wikipedia „Singdrossel“ (Bänderschnecken); Umweltbundesamt „Schneckenkorn“ (Vögel und Säugetiere können vergiftete Schnecken fressen, kleine Vögel besonders gefährdet); Verbraucherzentrale „Ist Schneckenkorn giftig?“ (Metaldehyd sehr giftig, Eisen-III-Phosphat weniger gefährlich).
+Quellen: NABU „Singdrossel“; Spektrum „Eulbergs tönende Tierwelt“ (Bänderschnecken, Drosselschmiede); Umweltbundesamt „Schneckenkorn“; Verbraucherzentrale „Ist Schneckenkorn giftig?“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. **Dichte Hecken und Nadelgehölze** im Garten sind gute Brutplätze. **Laub und feuchte, schattige Ecken** liegen lassen, dort findet sie Würmer und Schnecken.
@@ -64,7 +64,7 @@ Quellen: NABU „Singdrossel“ (Nahrung, Schneckenhäuser auf einem Stein aufkn
    - Frage: Darf man eine Singdrossel fangen und im Käfig halten?
    - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, wenn sie schön singt. · ✘ Ja, im Winter.
 
-Quellen: NABU „Singdrossel“ (Nester gut versteckt in Nadelgehölzen, Nahrung, Drosselschmiede, Jagd in Südeuropa); quellen/wissen/amsel.md (Hecken und Laub, dort geprüft); Bundesnaturschutzgesetz § 7 und § 44 (alle europäischen Vogelarten besonders geschützt, Fang- und Besitzverbot); EU-Vogelschutzrichtlinie 2009/147/EG.
+Quellen: NABU „Singdrossel“ (Nester in Nadelgehölzen, Jagd in Südeuropa); quellen/wissen/amsel.md; Bundesnaturschutzgesetz § 7 und § 44; EU-Vogelschutzrichtlinie 2009/147/EG.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Wer im Wald eine **Drosselschmiede** findet, liest eine alte Spur: Hier jagt eine Drossel regelmäßig Schnecken. Das hilft beim **Spurenlesen**. Zerbrochene Schneckenhäuser um einen Stein bedeuten fast immer Drossel, keine Maus und kein Igel.
@@ -73,23 +73,23 @@ Quellen: NABU „Singdrossel“ (Nester gut versteckt in Nadelgehölzen, Nahrung
 2. Früher fing man **Drosseln als Speise** mit Schlingen und Netzen. Das ist heute in der EU **verboten**, ebenso das Fangen mit Leimruten. Trotzdem schießen viele Länder im Süden Europas die Singdrossel noch **legal**: keine andere europäische Singvogelart wird so oft geschossen.
    - Frage: Darf man bei uns Drosseln mit Netzen oder Schlingen fangen?
    - ✔ Nein, das ist verboten. · ✘ Ja, im Herbst ist das erlaubt. · ✘ Ja, wenn man sie danach isst.
-3. Alte Gärtnerregel: **Schnecken absammeln** statt Gift streuen. Das stimmt bis heute: So bleiben Drossel, Igel und Kröte als natürliche Schneckenfresser gesund.
-   - Frage: Was ist bei Schnecken im Beet besser für die Drossel?
-   - ✔ Schnecken absammeln statt Gift zu streuen · ✘ möglichst viel Schneckenkorn streuen · ✘ die Drossel verjagen
+3. Der NABU unterstützt seit über **30 Jahren** Vogelschutz in den Ländern, in denen Zugvögel gejagt werden. Wer im Urlaub **Leimruten oder Fallen** sieht, meldet das dort bei Naturschützern oder der Polizei und **kauft oder isst keine** gefangenen Singvögel.
+   - Frage: Du siehst im Urlaub Leimruten mit gefangenen Vögeln. Was ist richtig?
+   - ✔ melden und keine gefangenen Singvögel kaufen oder essen · ✘ ein paar Vögel als Andenken mit nach Hause nehmen · ✘ nichts tun, weil Leimruten in Südeuropa überall erlaubt sind
 
-Quellen: NABU „Singdrossel“ (Drosselschmiede; legal in fast allen südeuropäischen Ländern geschossen, keine andere Singvogelart so oft legal abgeschossen); EU-Vogelschutzrichtlinie 2009/147/EG Artikel 8 und Anhang IV (Verbot von Schlingen, Netzen und Leimruten); Umweltbundesamt „Schneckenkorn“; Verbraucherzentrale „Ist Schneckenkorn giftig?“.
+Quellen: NABU „Singdrossel“ (Drosselschmiede, Jagd, Vogelschutzprojekte); EU-Vogelschutzrichtlinie 2009/147/EG Artikel 8 und Anhang IV.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der NABU unterstützt seit über **30 Jahren** Vogelschutz in den Ländern, in denen Zugvögel gejagt werden. Wer im Urlaub im Süden **Vogelfallen oder Leimruten** sieht, meldet das dort bei Naturschutzverbänden oder der Polizei. **Gefangene Singvögel** kauft oder isst man nicht.
-   - Frage: Du siehst im Urlaub in Südeuropa Leimruten mit gefangenen Vögeln. Was ist richtig?
-   - ✔ melden und keine gefangenen Singvögel kaufen oder essen · ✘ ein paar Vögel als Andenken mitnehmen · ✘ gar nichts, das ist überall erlaubt
-2. Die Singdrossel braucht **feuchte, schattige Wälder und Gärten mit Würmern und Schnecken**. Laub, Mulch und schattige Hecken halten den Boden feucht.
-   - Frage: Was hält im Garten den Boden feucht und hilft so der Drossel?
-   - ✔ Laub, Mulch und schattige Hecken · ✘ Kies und Schotter · ✘ täglich alles umgraben
-3. Schöne Aufgabe für Kinder: im Frühling am **Gesang** lernen, die Singdrossel zu erkennen: **Wiederholt** der Vogel jedes Motiv mehrmals, ist es meist die Singdrossel. Die Amsel singt weicher und wiederholt kaum.
-   - Frage: Wie erkennst du die Singdrossel am Gesang leicht?
-   - ✔ Sie wiederholt jedes Motiv mehrmals. · ✘ Sie singt immer nur einen Ton. · ✘ Sie singt nur im Winter.
+1. Singdrosseln ziehen auch **nachts**. Ein kurzes, hohes **„zip“** vom dunklen Himmel, vor allem im **Oktober**, verrät den Zug. So zählen Kenner Vögel, die sie gar nicht sehen.
+   - Frage: Du hörst in einer Oktobernacht von oben ein kurzes, hohes „zip“. Was ist das wahrscheinlich?
+   - ✔ Singdrosseln auf dem Zug · ✘ eine Amsel, die im Nest brütet · ✘ ein Schwarzspecht beim Trommeln
+2. Ihr Gesang kann **bis zu 50 Minuten** ohne längere Pause dauern. Bei Aufregung klingt sie ganz anders: ein kurzes **„djück djück“**, das in lautes Schimpfen übergeht. Dann ist oft **ein Feind** nah, und man hält Abstand oder ruft die Katze weg.
+   - Frage: Eine Drossel ruft heftig „djück djück“ im Gebüsch. Was bedeutet das?
+   - ✔ Sie ist aufgeregt, oft ist ein Feind in der Nähe. · ✘ Sie singt ihr Liebeslied für das Weibchen. · ✘ Sie zeigt an, dass sie gleich nach Süden zieht.
+3. Sie brütet nur **12 bis 14 Tage** und schafft oft **zwei Bruten** im Jahr. Durch Beringen weiß man: Eine Singdrossel kann über **18 Jahre** alt werden. Findest du einen toten Vogel mit **Ring**, melde die Ringnummer einer **Vogelwarte**.
+   - Frage: Du findest eine tote Drossel mit Ring am Bein. Was ist richtig?
+   - ✔ Ringnummer und Fundort einer Vogelwarte melden · ✘ den Ring als Glücksbringer aufheben und niemandem davon erzählen · ✘ den Ring einer anderen Drossel ans Bein stecken
 
-Quellen: NABU „Singdrossel“ (Vogelschutzprojekte seit über 30 Jahren vor Ort; Lebensraum, Nahrung, Gesang); EU-Vogelschutzrichtlinie 2009/147/EG Artikel 8 (Leimruten verboten); Wikipedia „Singdrossel“ (schattig und feucht; Gesang weniger weich als bei der Amsel); quellen/wissen/amsel.md.
+Quellen: Wikipedia „Singdrossel“ (Nachtzug, Flugruf „zip“, Zuggipfel Oktober, Erregungsruf, Brutdauer 12 bis 14 Tage, Ringfund 18 Jahre 6 Monate); Spektrum „Eulbergs tönende Tierwelt“ (Gesang bis 50 Minuten, zwei Bruten). NABU „Ring gefunden“ (Meldung an die Vogelwarte).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

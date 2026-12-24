@@ -41,7 +41,7 @@ Quellen: NABU „Schwarzspecht“ (Lebensraum, Reviere über 200 ha, 3 bis 5 Eie
 Quellen: NABU „Verwechslungsgefahr“ (Rabenkrähe ganz schwarz mit Schnabel und Beinen); waldwissen.net „Der Schwarzspecht“ (heller Schnabel, Verwechslung mit Krähen im Flug möglich); NABU „Spechte im Vergleich“ und „Vogel des Jahres 2014: Grünspecht“; quellen/wissen/waldameise.md (Grünspecht frisst Ameisen); LBV „Buntspecht-Broschüre“ (Einflugloch 45 bis 50 mm); Naturpark Nassau „Baumhöhlenbewohner“ (Schwarzspecht ovales Loch 10 bis 15 cm hoch, 6 bis 10 cm breit); Zobodat, Abhandlungen Museum Heineanum 5 (Löcher wachsen in wenigen Jahren zu).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Schwarzspecht ist der **Wohnungsbauer des Waldes**. In seine verlassenen Höhlen ziehen **Hohltaube, Raufußkauz, Dohle, Fledermäuse, Baummarder und Hornissen**. Mehr als **50 Tierarten** nutzen solche Höhlen. Ohne ihn gäbe es manche davon in vielen Wäldern kaum.
+1. Der Schwarzspecht ist der **Wohnungsbauer des Waldes**. In seine verlassenen Höhlen ziehen **Hohltaube, Raufußkauz, Waldkauz, Dohle, Baummarder, Fledermäuse und Hornissen**. Über **60 Tierarten** nutzen solche Höhlen.
    - Frage: Warum ist der Schwarzspecht für viele andere Tiere so wichtig?
    - ✔ Sie wohnen in seinen alten Höhlen. · ✘ Er füttert ihre Jungen mit. · ✘ Er warnt sie vor dem Winter.
 2. Er frisst zu über **90 Prozent Ameisen**, vor allem große **Rossameisen** und **Waldameisen**, dazu Käferlarven. Er sucht sie in **Baumstümpfen**, liegendem und stehendem **Totholz** und in Fichten mit faulem Kern, wo die Ameisen überwintern.
@@ -51,12 +51,12 @@ Quellen: NABU „Verwechslungsgefahr“ (Rabenkrähe ganz schwarz mit Schnabel u
    - Frage: Welche Buchen wählt der Schwarzspecht gern für seine Höhle?
    - ✔ alte Buchen, die innen schon etwas faul sind · ✘ ganz junge, kerngesunde Buchen · ✘ frisch gefällte Stämme am Boden
 
-Quellen: Zobodat, Ornithologische Jahreshefte Baden-Württemberg 24 (über 50 Folgenutzer); DBU-Abschlussbericht AZ 31033 (Hohltaube, Raufußkauz, im Schnitt drei Arten je Höhle); HLNUG „Der Schwarzspecht im Burgwald“ (Dohle, Hohltaube, Raufußkauz); Zobodat, Beiträge zur Naturkunde Niedersachsens 61 (Baummarder); BirdLife Österreich „Schwarzspecht“ (über 90 Prozent Ameisen); waldwissen.net „Schwarzspecht“ (Waldameisen, Fichten mit faserigem Kern); Regierungspräsidium Freiburg „Lebensstätte Schwarzspecht“ (Baumstümpfe, Totholz); waldwissen.net „Schwarzspecht und Stammfäule“ (94 Prozent der Höhlenbuchen mit Fäule).
+Quellen: waldwissen.net „Schwarzspecht“ (über 60 Folgenutzer, Weißfäule, Abklopfen nach Klang); BirdLife Österreich „Schwarzspecht“ (über 90 Prozent Ameisen); Regierungspräsidium Freiburg „Lebensstätte Schwarzspecht“ (Baumstümpfe, Totholz).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Höhlenbäume** werden beim Holzmachen **markiert und stehen gelassen**. Solche Habitatbäume sind Wohnungen für viele Tiere nacheinander. Spechthöhlen gelten als **Fortpflanzungs- und Ruhestätten**, die man nicht zerstören darf. ⚠ Wann eine Fällung trotzdem erlaubt ist, entscheidet im Einzelfall die Naturschutzbehörde.
-   - Frage: Was macht man mit einer alten Buche mit Schwarzspechthöhle?
-   - ✔ markieren und stehen lassen · ✘ zuerst fällen, weil sie faul ist · ✘ die Höhle zunageln
+1. **Höhlenbäume** werden oft **aus Versehen gefällt**, weil man den Eingang schlecht sieht. Darum sucht man sie vor dem Holzeinschlag und **markiert** sie. Spechthöhlen gelten als geschützte **Fortpflanzungs- und Ruhestätten**. ⚠ Wann eine Fällung trotzdem erlaubt ist, entscheidet die Naturschutzbehörde.
+   - Frage: Warum markiert man Höhlenbäume vor dem Holzmachen?
+   - ✔ weil man den Eingang leicht übersieht und sie aus Versehen fällt · ✘ damit man sie als Erstes findet und zu Brennholz macht · ✘ damit der Specht seinen Baum an der Farbe wiedererkennt
 2. **Baumstümpfe, liegendes Totholz und Ameisenhügel** sind die Speisekammer des Schwarzspechts. Darum bleiben sie im Wald, und Ameisenhügel werden nie zerstört.
    - Frage: Warum lässt man Baumstümpfe und Totholz im Wald?
    - ✔ Darin findet der Schwarzspecht seine Ameisen. · ✘ Damit der Wald ordentlich aussieht. · ✘ Weil man sie nicht wegtragen kann.
@@ -64,32 +64,32 @@ Quellen: Zobodat, Ornithologische Jahreshefte Baden-Württemberg 24 (über 50 Fo
    - Frage: Was tust du, wenn Sturm angesagt ist?
    - ✔ den Wald meiden, auch kurz nach dem Sturm · ✘ unter einem Höhlenbaum Schutz suchen · ✘ schnell noch tote Äste sammeln
 
-Quellen: Stadt Jena „Hinweise zum Artenschutz: Schutz von Höhlenbäumen“ (Spechthöhlen als Fortpflanzungs- und Ruhestätte, § 44 Absatz 1 Nummer 3 BNatSchG); Wald und Holz NRW „Artenschutz im Wald“ (2023); quellen/wissen/buche.md (Habitatbäume); quellen/wissen/waldameise.md; Regierungspräsidium Freiburg „Lebensstätte Schwarzspecht“; Land Baden-Württemberg „Bei stürmischen Wetterlagen Wälder meiden“; Wald und Holz NRW „FAQ Verkehrssicherungspflicht“ (typische Waldgefahren).
+Quellen: waldwissen.net „Schwarzspecht“ (Fällung aus Versehen, Markieren); Stadt Jena „Hinweise zum Artenschutz: Schutz von Höhlenbäumen“ (§ 44 BNatSchG); quellen/wissen/waldameise.md; Land Baden-Württemberg „Bei stürmischen Wetterlagen Wälder meiden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Oft hört man: **„Wo der Specht seine Höhle baut, ist der Baum innen krank.“** Beim Schwarzspecht stimmt das meist: Seine Höhlen liegen fast immer in Buchen mit Fäule. Für Holz ist so ein Baum weniger wert, für die Tiere des Waldes aber **besonders wertvoll**.
    - Frage: Was verrät eine Schwarzspechthöhle über die Buche?
    - ✔ Sie ist innen oft schon faul, aber für Tiere sehr wertvoll. · ✘ Sie ist besonders gesund und hart. · ✘ Sie wird bald Früchte tragen.
-2. Findest du im Winter **frisch aufgehackte Baumstümpfe** mit großen Löchern und Spänen darum, hat oft ein Schwarzspecht nach Ameisen gesucht. Solche Spuren zeigen dir, dass er im Wald lebt, auch wenn du ihn nicht siehst.
-   - Frage: Was bedeuten große frische Hacklöcher in einem morschen Baumstumpf im Winter?
-   - ✔ Dort hat oft ein Specht nach Ameisen oder Larven gesucht. · ✘ Dort hat ein Fuchs sein Nest. · ✘ Dort hat jemand Feuerholz gestohlen.
-3. Der Schwarzspecht war **Vogel des Jahres 1981**. Heute nimmt sein Bestand in Deutschland deutlich zu. Fachleute sehen darin auch einen Erfolg des Waldvogelschutzes, bei dem mehr **alte Bäume und Totholz** stehen bleiben.
-   - Frage: Warum gibt es heute wieder mehr Schwarzspechte?
-   - ✔ weil mehr alte Bäume und Totholz stehen bleiben · ✘ weil man sie füttert · ✘ weil sie aus dem Zoo kommen
+2. Spechtspuren kann man **lesen wie eine Handschrift**: Die Hackspuren des Schwarzspechts sind **länglich, oft fast rechteckig** und können **sehr tief** ins Holz gehen. Er schält auch große Stücke **Rinde** ab, um an Insekten zu kommen.
+   - Frage: Woran erkennst du die Hackspuren des Schwarzspechts?
+   - ✔ an länglichen, oft rechteckigen und tiefen Löchern · ✘ an winzigen Löchern in einem sauberen Ring um den Stamm · ✘ an flachen Kratzern von unten nach oben ohne jede Vertiefung
+3. Ältere Leute wundern sich, dass es den „Waldvogel“ heute auch dort gibt, wo er früher fehlte. Das stimmt: Seit Ende des **19. Jahrhunderts** hat er sich stark ausgebreitet, wohl weil aus niedrigen Wäldern **hohe Wälder** wurden und viele **Nadelbäume** gepflanzt wurden. Norddeutschland war bis etwa 1920 weitgehend besiedelt.
+   - Frage: Was half dem Schwarzspecht, sich auszubreiten?
+   - ✔ dass hohe Wälder mit dicken Stämmen entstanden · ✘ dass man ihn in Norddeutschland massenhaft ausgesetzt hat · ✘ dass die Wälder überall in Äcker verwandelt wurden
 
-Quellen: waldwissen.net „Schwarzspecht und Stammfäule“; waldwissen.net „Der Schwarzspecht“ (Höhlen in Buchen mit weißfaulem Kern); Regierungspräsidium Freiburg „Lebensstätte Schwarzspecht“ (sucht vermodernde Baumstümpfe und Totholz nach Nahrung ab); NABU „Vogel des Jahres 1981: Schwarzspecht“; NABU „Schwarzspecht“ (43.000 bis 67.000 Brutpaare, Trend plus 41 Prozent); LfL Bayern „Waldvogelschutz auf Erfolgskurs“.
+Quellen: waldwissen.net „Schwarzspecht“ (Höhlen in Buchen mit Weißfäule); Wikipedia „Schwarzspecht“ (Form der Hackspuren, Rinde ablösen, Ausbreitung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eine Schwarzspechthöhle hält **viele Jahre**. Nacheinander wohnen darin der Specht, Tauben, Käuze, Fledermäuse und Insekten. Wer einen Höhlenbaum fällt, nimmt **vielen Tieren die Wohnung** auf einmal.
-   - Frage: Was verliert der Wald, wenn ein Höhlenbaum gefällt wird?
-   - ✔ eine Wohnung für viele Tierarten · ✘ nur ein Stück Brennholz · ✘ gar nichts, der Specht baut sofort eine neue
-2. Deutschland trägt **große Verantwortung**: Hier brütet einer der größten Schwarzspecht-Bestände Europas. Alte **Buchenwälder** sind dafür besonders wichtig.
-   - Frage: Warum ist Deutschland für den Schwarzspecht so wichtig?
-   - ✔ Hier lebt einer der größten Bestände Europas in alten Buchenwäldern. · ✘ Weil er nur in Städten brütet. · ✘ Weil er im Winter hierher zieht, sonst nicht.
-3. Wer Kindern den Wald zeigt, zeigt ihnen einen **Höhlenbaum** und erklärt: Ein Specht baut, viele wohnen. So lernen sie, warum **alte und tote Bäume** kein Abfall sind, sondern Leben.
-   - Frage: Was lernen Kinder an einem Höhlenbaum?
-   - ✔ dass alte und tote Bäume vielen Tieren Leben geben · ✘ dass man faule Bäume sofort fällen muss · ✘ dass Spechte Bäume kaputt machen
+1. Sein **Trommeln** kann man sicher vom Buntspecht trennen: Der Schwarzspecht trommelt bis zu **3 Sekunden** lang mit bis zu **60 Schlägen**. Der Buntspecht bringt es nur auf etwa **10 bis 15 Schläge** in höchstens 2 Sekunden.
+   - Frage: Ein sehr langer Trommelwirbel von etwa drei Sekunden: Wer ist es eher?
+   - ✔ der Schwarzspecht · ✘ der Buntspecht · ✘ der Zilpzalp
+2. Eine neue Höhle kostet ein Paar etwa **vier Wochen** Arbeit, und nur **alle 3 bis 5 Jahre** beginnt es eine. Oft hackt der Specht erst ein flaches Loch an, lässt dort **jahrelang die Fäule** arbeiten und baut später weiter. Ein **angefangenes Loch** ist also kein verlassener Versuch, sondern oft die nächste Wohnung.
+   - Frage: Du siehst an einer alten Buche ein nur halb gehacktes großes Loch. Was ist richtig?
+   - ✔ Baum stehen lassen, daraus kann in Jahren eine Höhle werden · ✘ Baum fällen, denn der Specht hat ihn endgültig aufgegeben · ✘ das Loch zuspachteln, damit die Buche wieder ganz gesund wird
+3. Stehen viele geeignete Buchen beisammen, entstehen **Höhlenzentren**. Ein Stamm mit mehreren Löchern übereinander heißt **„Baumflöte“**. Die meisten Höhlen dienen als **Schlafplatz**, Männchen und Weibchen schlafen oft **einige hundert Meter** getrennt.
+   - Frage: Was ist eine „Baumflöte“?
+   - ✔ ein Stamm mit mehreren Spechthöhlen · ✘ eine Pfeife aus einem hohlen Buchenast · ✘ ein Ast, der beim Trommeln des Spechts pfeift
 
-Quellen: Deutsche Wildtier Stiftung „Schwarzspecht: Zimmermann der Artenvielfalt“, Endberichte 2008 und 2016; Zobodat, Ornithologische Jahreshefte Baden-Württemberg 24; Universität Hamburg, „Spechte in Baden-Württemberg“ (Deutschland mit dem zweitgrößten Brutbestand Europas); NABU „Schwarzspecht“; quellen/wissen/buche.md.
+Quellen: Wikipedia „Schwarzspecht“ (Trommelwirbel bis 60 Schläge, etwa 17 je Sekunde; Neubau etwa vier Wochen); Wikipedia „Buntspecht“ (10 bis 15 Schläge, bis 2 Sekunden); waldwissen.net „Schwarzspecht“ (alle 3 bis 5 Jahre, flacher Anschlag, Höhlenzentren, Baumflöte, Schlafhöhlen).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
