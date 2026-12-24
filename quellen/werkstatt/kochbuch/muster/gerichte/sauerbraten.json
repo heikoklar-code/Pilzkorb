@@ -1,0 +1,163 @@
+{
+ "name": "Sauerbraten",
+ "dauer": "3 bis 5 Tage Beize, dann etwa 2½ Stunden · für die Familie",
+ "oma": "Der braucht Tage. Wer Hunger hat, fängt am Sonntag an, nicht am Sonntagmittag.",
+ "lob": "Mürbe und würzig. Jetzt hast du Geduld gelernt.",
+ "bereit": {
+  "zutaten": "Rindfleisch, Essig, Wasser, Zwiebel, Suppengemüse, Lorbeer, Nelken, Salz, Lebkuchen, Preiselbeeren",
+  "geraete": "Topf, Steinguttopf mit Deckel, Tuch, Schmortopf, Sieb"
+ },
+ "bilder": {
+  "fertig": "sauerbraten",
+  "bereit": "k5_sauerbraten_bereit",
+  "beize": "k5_sauerbraten_beize",
+  "einlegen": "k5_sauerbraten_einlegen",
+  "tupfen": "k5_sauerbraten_tupfen",
+  "anbraten": "k5_sauerbraten_anbraten",
+  "schmoren": "k5_sauerbraten_schmoren",
+  "binden": "k5_sauerbraten_binden",
+  "warm": "k5_sauerbraten_warm"
+ },
+ "schritte": [
+  {
+   "b": [
+    "beize"
+   ],
+   "was": [
+    "Beize mit Gemüse kocht im Topf"
+   ],
+   "t": "Essig, Wasser, Gemüse und Gewürze aufkochen und ganz abkühlen lassen.",
+   "m": "Der Topf ist außen kalt.",
+   "w": "Warme Beize am rohen Fleisch ist ein Fest für Keime."
+  },
+  {
+   "b": [
+    "einlegen"
+   ],
+   "was": [
+    "Fleisch liegt in der Beize"
+   ],
+   "t": "Das Fleisch einlegen und 3 bis 5 Tage zugedeckt im Kühlschrank lassen, ab und zu wenden.",
+   "m": "Das Fleisch ist außen grau-braun geworden.",
+   "w": "Nimm Steingut, Glas oder Porzellan. Blankes Metall verträgt den Essig nicht."
+  },
+  {
+   "b": [
+    "tupfen",
+    "anbraten"
+   ],
+   "was": [
+    "Fleisch wird trocken getupft",
+    "Braten bräunt im Topf"
+   ],
+   "t": "Herausnehmen, trocken tupfen und kräftig anbraten.",
+   "m": "Rundum dunkelbraun.",
+   "w": "Ein nasses Stück wird nicht braun.",
+   "a": "Nasses Fleisch spritzt im heißen Fett."
+  },
+  {
+   "b": [
+    "schmoren"
+   ],
+   "was": [
+    "Braten schmort in der Beize"
+   ],
+   "t": "Mit der durchgesiebten Beize zugedeckt lange schmoren, etwa 2 Stunden.",
+   "m": "Die Gabel geht leicht hinein.",
+   "w": "Nur leise köcheln lassen."
+  },
+  {
+   "b": [
+    "binden"
+   ],
+   "was": [
+    "Lebkuchen wird eingerührt"
+   ],
+   "t": "Die Soße mit Lebkuchen binden und mit Preiselbeeren anrichten.",
+   "m": "Die Soße wird dunkel und sämig.",
+   "w": "Nach und nach bröseln und probieren."
+  }
+ ],
+ "zutaten": [
+  "Rindfleisch",
+  "Essig",
+  "Wasser",
+  "Zwiebel",
+  "Suppengemüse",
+  "Lorbeer",
+  "Nelken",
+  "Salz",
+  "Lebkuchen",
+  "Preiselbeeren"
+ ],
+ "falsch": [
+  "Milch",
+  "Backpulver",
+  "Gurkensaft"
+ ],
+ "fragen": [
+  {
+   "f": "Die Beize hat gekocht. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich anbraten",
+     "n": "Noch nicht. Das Fleisch war noch gar nicht in der Beize.",
+     "b": "anbraten"
+    },
+    {
+     "t": "abkühlen und Fleisch einlegen",
+     "r": 1,
+     "b": "einlegen"
+    }
+   ]
+  },
+  {
+   "f": "Wo steht der Topf richtig?",
+   "o": [
+    {
+     "t": "offen auf der warmen Fensterbank",
+     "n": "Rohes Fleisch verdirbt in der Wärme, auch in Essig.",
+     "b": "warm"
+    },
+    {
+     "t": "zugedeckt und kühl",
+     "r": 1,
+     "b": "einlegen"
+    }
+   ]
+  },
+  {
+   "f": "Womit wird die Soße gebunden?",
+   "o": [
+    {
+     "t": "Mit Gurkensaft",
+     "n": "Der macht sie nur dünner."
+    },
+    {
+     "t": "Mit Lebkuchen",
+     "r": 1
+    },
+    {
+     "t": "Mit Backpulver",
+     "n": "Das schäumt und schmeckt seifig."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange bleibt das Fleisch in der Beize?",
+  "o": [
+   {
+    "t": "Mehrere Tage, im Kühlschrank"
+   },
+   {
+    "t": "Eine halbe Stunde",
+    "n": "Das reicht nicht."
+   },
+   {
+    "t": "Eine Woche auf dem Küchentisch",
+    "n": "Ungekühlt verdirbt es."
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "name": "Hackbraten",
+ "dauer": "Etwa 1½ Stunden · für die Familie",
+ "oma": "Hack kommt noch am selben Tag in den Ofen. Aufheben tut man den fertigen Braten, nicht das rohe Fleisch.",
+ "lob": "Außen knusprig, innen durch. Der reicht sogar für morgen aufs Brot.",
+ "bereit": {
+  "zutaten": "Hackfleisch, Pilze, altbackenes Brötchen, Ei, Zwiebel, Senf, Salz und Pfeffer",
+  "geraete": "Schüssel, Messer, Brett, Pfanne, Bräter, Backofen"
+ },
+ "bilder": {
+  "fertig": "hackbraten_pilze",
+  "bereit": "k5_hackbraten_bereit",
+  "broetchen": "k5_hackbraten_broetchen",
+  "pilze": "k5_hackbraten_pilze",
+  "kneten": "k5_hackbraten_kneten",
+  "formen": "k5_hackbraten_formen",
+  "gar": "k5_hackbraten_gar",
+  "roh": "k5_hackbraten_roh"
+ },
+ "schritte": [
+  {
+   "b": [
+    "broetchen"
+   ],
+   "was": [
+    "Brötchen wird ausgedrückt"
+   ],
+   "t": "Das Brötchen einweichen und ausdrücken.",
+   "m": "Es ist weich und tropft nicht mehr.",
+   "w": "So wird der Braten saftig und hält zusammen."
+  },
+  {
+   "b": [
+    "pilze"
+   ],
+   "was": [
+    "gehackte Pilze und Zwiebel braten"
+   ],
+   "t": "Pilze und Zwiebel klein hacken und anbraten.",
+   "m": "Die Flüssigkeit ist verkocht.",
+   "w": "Lass alles abkühlen, bevor es ans rohe Fleisch kommt.",
+   "a": "Nur Pilze nehmen, die eine Pilzberatung geprüft hat."
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig wird geknetet"
+   ],
+   "t": "Alles mit dem Hackfleisch gut verkneten.",
+   "m": "Die Masse ist gleichmäßig und klebt zusammen.",
+   "w": "Ei, Senf, Salz und Pfeffer nicht vergessen.",
+   "a": "Rohes Hack nicht kosten. Hände danach gründlich waschen."
+  },
+  {
+   "b": [
+    "formen"
+   ],
+   "was": [
+    "Laib wird geformt"
+   ],
+   "t": "Mit nassen Händen einen Laib formen.",
+   "m": "Die Oberfläche ist glatt, ohne Risse.",
+   "w": "Nasse Hände, dann klebt nichts."
+  },
+  {
+   "b": [
+    "gar"
+   ],
+   "was": [
+    "Scheibe zeigt: durch bis in die Mitte"
+   ],
+   "t": "Im Ofen braten, bis er auch in der Mitte durch ist, etwa 1 Stunde bei 180 Grad.",
+   "m": "In der Mitte grau-braun, nichts rosa, der Saft klar.",
+   "w": "Mit dem Thermometer sind es innen mindestens 70 Grad, zwei Minuten lang."
+  }
+ ],
+ "zutaten": [
+  "Hackfleisch",
+  "Pilze",
+  "Brötchen",
+  "Ei",
+  "Zwiebel",
+  "Senf",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Zucker",
+  "Vanille",
+  "Hack von letzter Woche"
+ ],
+ "fragen": [
+  {
+   "f": "Das Brötchen ist ausgedrückt. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Laib formen",
+     "n": "Noch nicht. Die Pilze fehlen und geknetet ist auch nichts.",
+     "b": "formen"
+    },
+    {
+     "t": "Pilze und Zwiebel anbraten",
+     "r": 1,
+     "b": "pilze"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Braten ist fertig?",
+   "o": [
+    {
+     "t": "in der Mitte rosa",
+     "n": "Er ist innen noch roh. Zurück in den Ofen.",
+     "b": "roh"
+    },
+    {
+     "t": "bis innen durch",
+     "r": 1,
+     "b": "gar"
+    }
+   ]
+  },
+  {
+   "f": "Wann verarbeitest du gekauftes Hack?",
+   "o": [
+    {
+     "t": "Irgendwann in der Woche",
+     "n": "Hack verdirbt sehr schnell."
+    },
+    {
+     "t": "Noch am selben Tag",
+     "r": 1
+    },
+    {
+     "t": "Nach drei Tagen auf dem Küchentisch",
+     "n": "Das ist gefährlich."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass der Hackbraten durch ist?",
+  "o": [
+   {
+    "t": "Innen nichts Rosa, der Saft ist klar"
+   },
+   {
+    "t": "Die Kruste ist braun",
+    "n": "Die Mitte braucht länger als die Kruste."
+   },
+   {
+    "t": "Es riecht gut",
+    "n": "Gut riecht er schon nach ein paar Minuten."
+   }
+  ]
+ }
+}

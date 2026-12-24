@@ -198,3 +198,6 @@ Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsc
 
 ## Serie 162 (24.12.2026)
 3 Schrittbilder Ringelblumensalbe (Heilkunde-Muster), vom Nutzer freigegeben. Keine Artbilder.
+
+## Serie 163 (24.12.2026)
+Kochbuch Gruppe B (Fleisch): 26 Schritt-, Bereitlege- und Falsch-Bilder für Hähnchen in Pilzrahm, Rindergulasch, Hackbraten, Schweinebraten, Rehgulasch, Sauerbraten. Keine Artbilder. Noch nicht bestellt.

@@ -1,0 +1,30 @@
+Erstelle 26 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_huhnpilz_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Stück rohes Hähnchenfleisch auf einem eigenen Teller, frische Steinpilze, eine Zwiebel, ein Stück Butter, ein Kännchen Sahne, Schälchen mit Salz und Pfeffer, eine leere gusseiserne Pfanne. Keine Hände
+2. k5_huhnpilz_putzen.png: Zwei Hände putzen mit einem kleinen Messer mit Pinsel einen frischen Steinpilz auf einem Holzbrett, daneben saubere Pilzscheiben. Kein Fleisch
+3. k5_huhnpilz_gar.png: Eine Hand hält mit einer Gabel ein durchgeschnittenes gebratenes Hähnchenstück über eine Pfanne mit Pilzrahm, das Innere ist durch und durch weiß, klarer Saft
+4. k5_huhnpilz_rosa.png: Ein durchgeschnittenes Hähnchenstück auf einem Teller, außen gebräunt, in der Mitte noch deutlich rosa und glasig. Keine Hände
+5. k5_rindgulasch_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Stück rohes Rindfleisch, viele Zwiebeln, ein Schälchen rotes Paprikapulver, ein Stück Schmalz, ein Krug Wasser, ein Schälchen Salz, frische Pfifferlinge, ein leerer Schmortopf mit Deckel. Keine Hände
+6. k5_rindgulasch_zwiebeln.png: Eine Hand rührt mit einem Holzlöffel goldbraune Zwiebeln und dunkel angebratene Rindfleischwürfel in einem gusseisernen Schmortopf
+7. k5_rindgulasch_paprika.png: Wasser wird aus einem Krug in einen Schmortopf mit Fleischwürfeln, Zwiebeln und leuchtend rotem Paprikapulver gegossen, leichter Dampf
+8. k5_rindgulasch_pfiff.png: Gebratene goldgelbe Pfifferlinge werden mit einem Holzlöffel aus einer kleinen Pfanne in einen Topf mit dunkelrotem Rindergulasch gegeben
+9. k5_rindgulasch_voll.png: Blick schräg von oben in einen gusseisernen Schmortopf, randvoll übereinander mit Rindfleischwürfeln, blass grau, im eigenen Saft schwimmend. Keine Hände
+10. k5_hackbraten_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine Schale rohes Hackfleisch, frische Pilze, ein altes Brötchen, ein Ei, eine Zwiebel, ein Glas Senf ohne Etikett, Schälchen mit Salz und Pfeffer, ein leerer Bräter. Keine Hände
+11. k5_hackbraten_pilze.png: Fein gehackte Pilze und Zwiebeln braten in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel. Kein Fleisch
+12. k5_hackbraten_gar.png: Ein gebratener Hackbraten mit brauner Kruste im Bräter, vorne eine Scheibe abgeschnitten, das Innere ist durch und durch graubraun ohne jedes Rosa. Keine Hände
+13. k5_hackbraten_roh.png: Ein Hackbraten mit dunkler Kruste auf einem Holzbrett, aufgeschnitten, in der Mitte noch deutlich rosa und roh. Keine Hände
+14. k5_schweinebraten_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Stück rohes Schweinefleisch, Zwiebeln, Möhren, Lauch, Sellerie, ein Schälchen Kümmel, Schälchen mit Salz und Pfeffer, ein Bündel Bärlauchblätter, ein leerer Bräter. Keine Hände
+15. k5_schweinebraten_anbraten.png: Ein großes Stück Schweinebraten wird in einem heißen Bräter mit zwei Holzlöffeln gewendet, die Seiten goldbraun
+16. k5_schweinebraten_aufschneiden.png: Zwei Hände schneiden mit einem großen Messer einen fertigen Schweinebraten auf einem Holzbrett in saftige Scheiben, daneben gehackter Bärlauch
+17. k5_schweinebraten_blass.png: Ein blasses, graues, ungebräuntes Stück Schweinefleisch liegt in einem Bräter ohne Gemüse. Keine Hände
+18. k5_rehgulasch_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Stück dunkelrotes rohes Rehfleisch, Zwiebeln, Fett, eine Schale Mehl, Wacholderbeeren, Lorbeerblätter, ein Krug Brühe, ein Schälchen Salz, frische Pilze, ein Glas Preiselbeeren ohne Etikett. Keine Hände
+19. k5_rehgulasch_anbraten.png: Dunkle Rehfleischwürfel mit Abstand bräunen in einem roten Schmortopf, eine Hand wendet ein Stück mit einem Holzlöffel
+20. k5_rehgulasch_anrichten.png: Eine Hand setzt mit einem Löffel Preiselbeeren auf einen Teller mit Rehgulasch und gebratenen Pilzen
+21. k5_rehgulasch_halbroh.png: Ein aufgeschnittener Würfel Rehfleisch auf einem Löffel, außen braun, innen noch leuchtend rot und roh. Keine Hände außer der Hand am Löffel
+22. k5_sauerbraten_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein großes Stück rohes Rindfleisch, eine Flasche Essig, ein Krug Wasser, Zwiebeln, Möhren, Sellerie, Lorbeerblätter, Nelken, ein Lebkuchen, ein Schälchen Salz, ein leerer Steinguttopf mit Deckel. Keine Hände
+23. k5_sauerbraten_beize.png: Ein Topf mit dunkler Essigbeize, Zwiebelringen, Möhren und Lorbeerblättern dampft, eine Hand rührt mit einem Holzlöffel. Kein Fleisch
+24. k5_sauerbraten_anbraten.png: Ein großes mariniertes Stück Rindfleisch wird in einem gusseisernen Schmortopf kräftig dunkelbraun angebraten, eine Hand wendet es mit einem Holzlöffel
+25. k5_sauerbraten_schmoren.png: Dunkle Beize wird durch ein feines Metallsieb in einen Schmortopf mit einem angebratenen Rinderbraten gegossen
+26. k5_sauerbraten_warm.png: Ein offener Steinguttopf mit rohem Rindfleisch in Beize steht auf einer Holzfensterbank in praller Sonne, ohne Deckel, eine Fliege am Rand. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 26 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie163_Pilzkorb.zip
