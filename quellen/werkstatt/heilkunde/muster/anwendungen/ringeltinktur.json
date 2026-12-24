@@ -1,0 +1,133 @@
+{
+ "name": "Ringelblumentinktur",
+ "dauer": "Ein paar Wochen",
+ "oma": "Immer verdünnt, sonst brennt es.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Ringelblumenblüten, starker Alkohol, ein Schraubglas, eine dunkle Flasche",
+  "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "ringelblumentinktur_flasche",
+  "bereit": "hk_ringeltinktur_bereit",
+  "trocken": "t_ringelblume",
+  "ansetzen": "tinktur_ansetzen",
+  "seihen": "hk_ringeltinktur_seihen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "getrocknete Ringelblumen"
+   ],
+   "t": "Gut getrocknete Ringelblumenblüten nehmen.",
+   "m": "Sie rascheln.",
+   "w": "Die vom sonnigen Vormittag sind die besten."
+  },
+  {
+   "b": [
+    "ansetzen"
+   ],
+   "was": [
+    "Blüten in Alkohol"
+   ],
+   "t": "Ins Glas geben und mit Alkohol bedecken. Deckel drauf, ein paar Wochen stehen lassen und immer wieder schütteln.",
+   "m": "Nichts schaut aus dem Alkohol heraus. Er nimmt langsam die Farbe an.",
+   "w": "Schreib Inhalt und Datum aufs Glas.",
+   "a": "Alkohol brennt: nicht an den Herd stellen."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch ein feines Tuch oder Filterpapier gießen.",
+   "m": "Die Flüssigkeit läuft klar durch, ohne Krümel.",
+   "w": "Das dauert, drängeln hilft nicht."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Tropfflasche"
+   ],
+   "t": "In eine dunkle Flasche füllen und beschriften.",
+   "m": "Die Flasche ist dicht, Inhalt und Datum stehen drauf.",
+   "w": "Dunkel aufheben, außer Reichweite der Kinder.",
+   "a": "Immer mit Wasser verdünnen, pur brennt sie. Nichts für Kinder und Schwangere."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Ringelblumenblüten",
+  "starker Alkohol",
+  "ein Schraubglas",
+  "eine dunkle Flasche"
+ ],
+ "falsch": [
+  "Wasser allein",
+  "Zucker",
+  "ein offenes Glas"
+ ],
+ "fragen": [
+  {
+   "f": "Worin ziehen die Blüten?",
+   "o": [
+    {
+     "t": "in Milch",
+     "n": "Milch verdirbt."
+    },
+    {
+     "t": "in starkem Alkohol",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Die Wochen sind um. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "durch ein Tuch gießen",
+     "r": 1
+    },
+    {
+     "t": "Wasser ins Glas geben",
+     "n": "Verdünnt wird erst beim Benutzen."
+    }
+   ]
+  },
+  {
+   "f": "Wie benutzt du sie?",
+   "o": [
+    {
+     "t": "mit Wasser verdünnt",
+     "r": 1
+    },
+    {
+     "t": "pur auf die Stelle",
+     "n": "Das brennt."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was nehmen Kinder stattdessen?",
+  "o": [
+   {
+    "t": "Einen Tee aus den Blüten"
+   },
+   {
+    "t": "Die Tinktur pur",
+    "n": "Alkohol ist nichts für Kinder."
+   },
+   {
+    "t": "Die doppelte Menge",
+    "n": "Auf keinen Fall."
+   }
+  ]
+ }
+}

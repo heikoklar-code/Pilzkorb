@@ -1,0 +1,167 @@
+{
+ "name": "Wachswickel",
+ "dauer": "Etwa eine halbe Stunde",
+ "oma": "Warm und duftend, da schläft sich der Husten besser.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Bienenwachs, ein dünnes Baumwolltuch, ein Wollschal",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, zwei Holzlöffel oder eine Zange, Backpapier, Wärmflasche"
+ },
+ "bilder": {
+  "fertig": "wachswickel",
+  "bereit": "hk_wachswickel_bereit",
+  "wachs": "wachsbloecke",
+  "tuecher": "wickeltuecher",
+  "tauchen": "hk_wachswickel_tauchen",
+  "pruefen": "hk_wachswickel_pruefen",
+  "schal": "hk_wachswickel_schal",
+  "fertig2": "wachswickel",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "wachs",
+    "tuecher"
+   ],
+   "was": [
+    "Bienenwachs",
+    "Baumwolltücher"
+   ],
+   "t": "Ein dünnes Baumwolltuch zurechtschneiden, passend für die Brust.",
+   "m": "Das Tuch ist sauber und trocken.",
+   "w": "Lieber etwas kleiner als zu groß."
+  },
+  {
+   "b": [
+    "schmelzen"
+   ],
+   "was": [
+    "Wachs im Wasserbad"
+   ],
+   "t": "Das Wachs im Wasserbad schmelzen.",
+   "m": "Es ist ganz flüssig und klar.",
+   "w": "Langsam, Wachs hat es nicht eilig.",
+   "a": "Nie auf die offene Flamme, Wachs kann brennen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "tauchen"
+   ],
+   "was": [
+    "Tuch wird getränkt"
+   ],
+   "t": "Das Tuch eintauchen, abtropfen und hart werden lassen.",
+   "m": "Es ist steif und gleichmäßig gelb.",
+   "w": "Auf Backpapier legen, sonst klebt es.",
+   "a": "Das Wachs ist heiß, nimm Löffel oder Zange."
+  },
+  {
+   "b": [
+    "pruefen"
+   ],
+   "was": [
+    "Wärme am Handgelenk prüfen"
+   ],
+   "t": "Sanft anwärmen und am Handgelenk prüfen.",
+   "m": "Angenehm warm, nicht heiß.",
+   "w": "Erst du, dann der Kranke.",
+   "a": "Zu heiß verbrennt die Haut."
+  },
+  {
+   "b": [
+    "schal"
+   ],
+   "was": [
+    "Wachstuch mit Wollschal"
+   ],
+   "t": "Auf die Brust legen und den Wollschal darüber.",
+   "m": "Die Wärme bleibt lange.",
+   "w": "Und jetzt ruh dich aus.",
+   "a": "Nicht bei Fieber oder Bienenallergie. Bei kleinen Kindern nur nach Rat vom Arzt."
+  }
+ ],
+ "zutaten": [
+  "Bienenwachs",
+  "ein dünnes Baumwolltuch",
+  "ein Wollschal"
+ ],
+ "falsch": [
+  "kochend heißes Wachs",
+  "Kerzenreste mit Docht",
+  "Plastikfolie"
+ ],
+ "fragen": [
+  {
+   "f": "Wie schmilzt du das Wachs?",
+   "o": [
+    {
+     "t": "im Wasserbad",
+     "r": 1
+    },
+    {
+     "t": "auf offener Flamme",
+     "n": "Wachs kann brennen."
+    }
+   ]
+  },
+  {
+   "f": "Was tust du vor dem Auflegen?",
+   "o": [
+    {
+     "t": "in den Kühlschrank legen",
+     "n": "Der Wickel soll wärmen."
+    },
+    {
+     "t": "die Wärme am Handgelenk prüfen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wann lässt du den Wickel weg?",
+   "o": [
+    {
+     "t": "bei Fieber",
+     "r": 1
+    },
+    {
+     "t": "am Abend",
+     "n": "Abends tut er gerade gut."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was bewirkt der Wickel sicher?",
+  "o": [
+   {
+    "t": "Angenehme Wärme"
+   },
+   {
+    "t": "Er beseitigt jede Erkältung",
+    "n": "Das ist nicht nachgewiesen."
+   },
+   {
+    "t": "Er ersetzt den Arzt",
+    "n": "Bei Atemnot holt ihr Hilfe."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ }
+}

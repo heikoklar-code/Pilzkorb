@@ -1,0 +1,168 @@
+{
+ "name": "Gänseblümchensalbe",
+ "dauer": "Trocknen ein paar Tage, dann etwa eine Stunde",
+ "oma": "Die Kinderarnika haben wir sie genannt.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Gänseblümchen, Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "gaensebluemchensalbe",
+  "bereit": "hk_gaensesalbe_bereit",
+  "pflanze": "gaensebluemchen",
+  "trocken": "hk_gaensesalbe_trocken",
+  "bad": "hk_gaensesalbe_bad",
+  "seihen": "hk_gaensesalbe_seihen",
+  "wachs": "wachs_raspeln",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze",
+    "trocken"
+   ],
+   "was": [
+    "Gänseblümchen auf der Wiese",
+    "getrocknete Blüten"
+   ],
+   "t": "Blüten auf einer Wiese ohne Dünger und Hunde pflücken und gründlich trocknen.",
+   "m": "Die Blüten sind leicht und fühlen sich nirgends feucht an.",
+   "w": "Auf ein Tuch legen, jede für sich."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Blüten in Öl im Wasserbad"
+   ],
+   "t": "Mit Öl bedecken und etwa eine Stunde im Wasserbad sanft warm halten.",
+   "m": "Das Öl wird gelblich, nichts brutzelt.",
+   "w": "Geduld, die Kleinen brauchen ihre Zeit.",
+   "a": "Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Öl läuft durch ein Tuch"
+   ],
+   "t": "Das Öl durch ein sauberes Tuch gießen.",
+   "m": "Keine Blüte mehr im Öl.",
+   "w": "Sanft ausdrücken, dann kommt alles heraus."
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Wachs schmilzt im Wasserbad"
+   ],
+   "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann ein Tropfen auf den kalten Teller: die Tropfprobe.",
+   "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und gleichmäßig fest.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Wer von Kamille Ausschlag bekommt, lässt die Salbe besser weg."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Gänseblümchen",
+  "Pflanzenöl",
+  "Bienenwachs",
+  "saubere Tiegel"
+ ],
+ "falsch": [
+  "klatschnasse Blüten",
+  "Waschmittel",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Die Blüten sind gepflückt. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich Wachs dazugeben",
+     "n": "Noch nicht, erst trocknen und ins Öl."
+    },
+    {
+     "t": "gründlich trocknen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Welche Wiese ist richtig?",
+   "o": [
+    {
+     "t": "eine ohne Dünger und Hunde",
+     "r": 1
+    },
+    {
+     "t": "der Hundeplatz",
+     "n": "Dort ist es nicht sauber."
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher."
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ist die Wirkung dieser Salbe bewiesen?",
+  "o": [
+   {
+    "t": "Nein, es ist ein altes Hausmittel"
+   },
+   {
+    "t": "Ja, ganz sicher",
+    "n": "Die Forschung hat es nicht bewiesen."
+   },
+   {
+    "t": "Sie ersetzt den Arzt",
+    "n": "Das tut keine Salbe."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ }
+}

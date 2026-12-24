@@ -1,0 +1,167 @@
+{
+ "name": "Johanniskrautsalbe",
+ "dauer": "Etwa eine halbe Stunde, wenn das Rotöl fertig ist",
+ "oma": "Die rote Salbe für raue Haut und müde Muskeln.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Rotöl aus Johanniskraut, Bienenwachs, saubere Tiegel",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "johanniskrautsalbe",
+  "bereit": "hk_johannissalbe_bereit",
+  "pflanze": "johanniskraut",
+  "rotoel": "rotoel",
+  "seihen": "hk_johannissalbe_seihen",
+  "bad": "hk_johannissalbe_bad",
+  "wachs": "wachs_raspeln",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze",
+    "rotoel"
+   ],
+   "was": [
+    "Johanniskraut",
+    "Rotöl im Glas"
+   ],
+   "t": "Fertiges Rotöl nehmen: Blüten und Knospen standen dafür ein paar Wochen hell in Öl.",
+   "m": "Das Öl ist dunkelrot wie Kirschsaft.",
+   "w": "Ohne Rotöl keine rote Salbe."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Rotöl läuft durch ein Tuch"
+   ],
+   "t": "Das Rotöl durch ein sauberes Tuch gießen.",
+   "m": "Klares rotes Öl ohne Blüten.",
+   "w": "Vorsicht, die Flecken gehen schlecht raus."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Rotöl im Wasserbad"
+   ],
+   "t": "Das Öl im Wasserbad sanft warm machen.",
+   "m": "Warm, aber es raucht nicht.",
+   "w": "Nicht kochen.",
+   "a": "Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Wachs schmilzt im Wasserbad"
+   ],
+   "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann ein Tropfen auf den kalten Teller: die Tropfprobe.",
+   "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und fest und rötlich.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Nach dem Einreiben nicht gleich in die pralle Sonne."
+  }
+ ],
+ "zutaten": [
+  "Rotöl aus Johanniskraut",
+  "Bienenwachs",
+  "saubere Tiegel"
+ ],
+ "falsch": [
+  "frisches Kraut mit Wurzel",
+  "Wasser",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Das Rotöl ist dunkelrot. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Wasser dazugießen",
+     "n": "Wasser gehört nie in die Salbe."
+    },
+    {
+     "t": "durch ein Tuch gießen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher."
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was meidest du nach dem Einreiben?",
+   "o": [
+    {
+     "t": "die pralle Sonne",
+     "r": 1
+    },
+    {
+     "t": "den Schatten",
+     "n": "Im Schatten passiert nichts."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was gilt für Johanniskraut zum Schlucken?",
+  "o": [
+   {
+    "t": "Nur mit dem Arzt"
+   },
+   {
+    "t": "So viel man will",
+    "n": "Es verträgt sich mit vielen Tabletten nicht."
+   },
+   {
+    "t": "Es ist dasselbe wie die Salbe",
+    "n": "Nein, das ist etwas ganz anderes."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ }
+}

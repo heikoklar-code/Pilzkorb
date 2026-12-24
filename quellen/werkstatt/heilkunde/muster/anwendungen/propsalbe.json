@@ -1,0 +1,183 @@
+{
+ "name": "Propolissalbe",
+ "dauer": "Etwa eine Stunde und eine Nacht im Kühlschrank",
+ "oma": "Das Kittharz aus Opas Bienenstock.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Propolis von Opas Bienen, Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "propolissalbe",
+  "bereit": "hk_propsalbe_bereit",
+  "opa": "opa_imker",
+  "rahmen": "propolis",
+  "klein": "hk_propolis_broeckeln",
+  "bad": "hk_propsalbe_bad",
+  "seihen": "propolis_filtern",
+  "wachs": "wachs_raspeln",
+  "probe": "hk_tropfprobe",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "opa",
+    "rahmen"
+   ],
+   "was": [
+    "Opa mit dem Rahmen",
+    "Propolis am Holzrahmen"
+   ],
+   "t": "Opa kratzt das Propolis von den Holzrahmen.",
+   "m": "Braune, klebrige Krümel, die nach Harz und Honig riechen.",
+   "w": "Ohne die Bienen gäbe es das nicht."
+  },
+  {
+   "b": [
+    "klein"
+   ],
+   "was": [
+    "Propolis wird zerkleinert"
+   ],
+   "t": "Kalt stellen und dann zerbröseln.",
+   "m": "Es ist spröde und bricht leicht.",
+   "w": "Warm schmiert es nur."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Propolis in Öl im Wasserbad"
+   ],
+   "t": "Mit Öl im Wasserbad sanft erwärmen und rühren.",
+   "m": "Das Öl wird goldbraun und duftet.",
+   "w": "Nicht zu heiß werden lassen.",
+   "a": "Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "durch den Filter gießen"
+   ],
+   "t": "Durch ein Tuch oder einen Filter gießen.",
+   "m": "Keine Krümel mehr im Öl.",
+   "w": "Die braunen Flecken gehen schlecht raus."
+  },
+  {
+   "b": [
+    "wachs",
+    "probe",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Tropfprobe",
+    "Wachs schmilzt"
+   ],
+   "t": "Bienenwachs darin schmelzen und die Tropfprobe auf dem kalten Teller machen.",
+   "m": "Der Tropfen wird weich-fest.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und fest und goldbraun.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Erst einen Tupfer am Arm probieren. Wird die Haut rot, lass es für immer sein."
+  }
+ ],
+ "zutaten": [
+  "Propolis von Opas Bienen",
+  "Pflanzenöl",
+  "Bienenwachs",
+  "saubere Tiegel"
+ ],
+ "falsch": [
+  "auf offener Flamme kochen",
+  "Honigreste mit Wasser",
+  "Spülmittel"
+ ],
+ "fragen": [
+  {
+   "f": "Warum stellst du das Propolis kalt?",
+   "o": [
+    {
+     "t": "damit es sich zerbröseln lässt",
+     "r": 1
+    },
+    {
+     "t": "damit es süß wird",
+     "n": "Süß wird es davon nicht."
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher."
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Die Haut wird rot und juckt. Was tust du?",
+   "o": [
+    {
+     "t": "mehr auftragen",
+     "n": "Dann wird es schlimmer."
+    },
+    {
+     "t": "abwaschen und nicht mehr benutzen",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was ist Propolis?",
+  "o": [
+   {
+    "t": "Das Kittharz der Bienen"
+   },
+   {
+    "t": "Eine Blüte",
+    "n": "Nein, die Bienen machen es aus Harz."
+   },
+   {
+    "t": "Eine Honigsorte",
+    "n": "Honig ist etwas anderes."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ }
+}

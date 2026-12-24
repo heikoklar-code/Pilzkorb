@@ -1,0 +1,168 @@
+{
+ "name": "Pechsalbe",
+ "dauer": "Etwa eine Stunde",
+ "oma": "Die Holzfäller hatten sie immer dabei.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Fichtenharz, Pflanzenöl oder Fett, Bienenwachs, ein alter Topf",
+  "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "pechsalbe",
+  "bereit": "hk_pechsalbe_bereit",
+  "baum": "kiefer_harz",
+  "stuecke": "fichtenharz_stuecke",
+  "bad": "hk_pechsalbe_bad",
+  "seihen": "hk_pechsalbe_seihen",
+  "wachs": "wachs_raspeln",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "baum",
+    "stuecke"
+   ],
+   "was": [
+    "Harz am Baum",
+    "gesammelte Harzstücke"
+   ],
+   "t": "Nur Harz sammeln, das der Baum schon selbst abgegeben hat.",
+   "m": "Die Stücke sind fest und duften nach Wald.",
+   "w": "Wir ritzen keinen Baum an."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Harz schmilzt im Wasserbad"
+   ],
+   "t": "Das Harz mit Öl im Wasserbad schmelzen.",
+   "m": "Die Stücke sind weich und verlaufen im Öl.",
+   "w": "Nimm einen alten Topf, der klebt nachher für immer.",
+   "a": "Harz brennt leicht. Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Harzöl läuft durch ein Tuch"
+   ],
+   "t": "Noch warm durch ein Tuch gießen.",
+   "m": "Rinde und Schmutz bleiben im Tuch.",
+   "w": "Kalt geht es nicht mehr durch."
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Wachs schmilzt im Wasserbad"
+   ],
+   "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann ein Tropfen auf den kalten Teller: die Tropfprobe.",
+   "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und dunkelgolden und zäh.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Erst einen Tupfer am Arm probieren. Eitrige, tiefe oder heiße Stellen gehören zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "Fichtenharz",
+  "Pflanzenöl oder Fett",
+  "Bienenwachs",
+  "ein alter Topf"
+ ],
+ "falsch": [
+  "den Baum anritzen",
+  "auf offener Flamme kochen",
+  "Teer von der Straße"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du das Harz?",
+   "o": [
+    {
+     "t": "den Baum anritzen",
+     "n": "Das verletzt den Baum."
+    },
+    {
+     "t": "was er selbst schon abgegeben hat",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie schmilzt du es?",
+   "o": [
+    {
+     "t": "im Wasserbad",
+     "r": 1
+    },
+    {
+     "t": "auf offener Flamme",
+     "n": "Harz brennt leicht."
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher."
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was tust du vor dem ersten Gebrauch?",
+  "o": [
+   {
+    "t": "Einen Tupfer am Arm probieren"
+   },
+   {
+    "t": "Gleich alles eincremen",
+    "n": "Viele sind gegen Harz allergisch."
+   },
+   {
+    "t": "Die Salbe kosten",
+    "n": "Sie kommt nicht in den Mund."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ }
+}
