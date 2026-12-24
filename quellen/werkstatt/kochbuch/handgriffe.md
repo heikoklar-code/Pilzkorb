@@ -49,3 +49,9 @@
 - Kräuter fein schneiden oder hacken; Blätter zupfen
 - Quark glatt rühren; Butter weich werden lassen und Kräuter einkneten; Salatsoße verrühren
 - Stärke kalt anrühren und einrühren; Früchte vorsichtig unterheben
+
+## Gruppe C2: Stufe 1 (24.12.2026)
+- Bucheckern schälen; Maronen einritzen und warm schälen; Hagebutten halbieren und auskratzen; Früchte trocknen
+- Brennnesseln mit Handschuhen pflücken; Zwiebel würfeln; Kartoffeln schälen und würfeln; Suppe pürieren
+- Pilze putzen und schneiden; Eier aufschlagen und verquirlen
+- Teig kneten und gehen lassen; Teig rollen und um den Stock wickeln; Feuer bis zur Glut und löschen
