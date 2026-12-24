@@ -183,3 +183,6 @@ Kochschritte für Kochbuch Stufe 5 (36 Bilder `k5_*`, je 3 pro Gericht). Keine A
 
 ## Serie 157 (24.12.2026)
 Tinktur-Flaschen mit gemaltem Etikett und Propolis filtern für Heilkunde Stufe 5 (5 Bilder, wartet auf Freigabe). Keine Artbilder.
+
+## Serie 158 (24.12.2026)
+Ein Ersatzbild: k5_forelleblau_ziehen (Kochbuch Stufe 5). Kein Artbild.

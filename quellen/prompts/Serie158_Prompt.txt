@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_forelleblau_ziehen.png: Eine gegarte Forelle blau, ihre Haut deutlich kräftig stahlblau glänzend und an einigen Stellen aufgeplatzt mit hellem Fleisch, liegt auf einer Schaumkelle und wird aus einem länglichen dunkelblauen Fischtopf gehoben. Im Topf nur klares, leicht dampfendes Wasser, ohne Gemüse, ohne Kräuter, ohne Möhren. Nichts anderes daneben. Zu sehen sind nur zwei Hände.
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 1 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie158_Pilzkorb.zip
