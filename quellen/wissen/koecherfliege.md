@@ -41,20 +41,20 @@ Quellen: Wikipedia „Köcherfliegen“ (Lebensraum, Schlupf meist nachts in Sch
 Quellen: Wikipedia „Köcherfliegen“ (behaarte Flügel, kein Rollrüssel, köcherlose Familien, Netzbauer); HLNUG Hessen, Rote Liste der Köcherfliegen (Wassermotten mit Fangnetz); LfU Bayern, Bestimmungsbogen Gewässer; ANL Bayern „Gewässer entdecken“, Bestimmungshilfe.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Köcherfliegen gehören mit Eintags- und Steinfliegen zu den wichtigsten **Zeigern für die Wassergüte**. Die meisten Arten brauchen **gutes bis sehr gutes**, sauerstoffreiches Wasser. Findest du viele verschiedene Larven, ist der Bach meist gesund.
-   - Frage: Was zeigen viele verschiedene Köcherfliegenlarven in einem Bach an?
-   - ✔ Das Wasser ist meist gut und sauerstoffreich. · ✘ Der Bach ist stark mit Abwasser belastet. · ✘ Im Bach leben keine Fische.
-2. Die Larven fressen ganz verschieden: Manche **weiden Algenbelag** von Steinen, manche **zerkleinern Falllaub**, manche filtern mit Netzen, manche jagen. So helfen sie, **Laub abzubauen** und den Bach sauber zu halten.
-   - Frage: Was tun manche Köcherfliegenlarven mit dem Laub im Bach?
-   - ✔ Sie fressen und zerkleinern es. · ✘ Sie bauen daraus Dämme. · ✘ Sie lassen es verfaulen und meiden es.
-3. Köcherfliegenlarven sind wichtiges **Futter** für Bachforelle, Groppe und Wasseramsel. Verschwinden die Larven, fehlt diesen Tieren die Nahrung. Gefahr droht durch **Feinsediment** und Schlamm, der die Lücken zwischen den Steinen verstopft, und durch Dünger und Gifte.
-   - Frage: Welche Tiere am Bach fressen gern Köcherfliegenlarven?
-   - ✔ Bachforelle, Groppe und Wasseramsel · ✘ Reh, Fuchs und Feldhase · ✘ Buchfink, Kohlmeise und Specht
+1. Die meisten Arten brauchen **sauerstoffreiches Wasser** und zeigen als **Zeigerarten** die Wassergüte an. Entscheidend ist die **Vielfalt**: Eine einzelne häufige Art sagt wenig, viele verschiedene Köcher und Larven sprechen für einen gesunden Bach.
+   - Frage: Was spricht am meisten für einen gesunden Bach?
+   - ✔ viele verschiedene Arten von Larven · ✘ sehr viele Larven einer einzigen Art · ✘ ein einzelner besonders großer Köcher
+2. Die Larven teilen sich die Arbeit: **Weidegänger** schaben Algen von Steinen, **Zerkleinerer** fressen Falllaub, **Netzbauer** wie Hydropsyche fischen Futter aus der Strömung, **Räuber** wie Rhyacophila jagen ohne Köcher. Fehlt eine Gruppe, stimmt oft etwas am Lebensraum nicht, etwa Licht, Laub oder Strömung.
+   - Frage: Was fressen Netzbauer unter den Köcherfliegenlarven?
+   - ✔ Futter, das die Strömung in ihr Netz treibt · ✘ nur die Köcher anderer Larven am Grund · ✘ Blätter, die oben am Ufer wachsen
+3. Die Larve **häutet** sich beim Wachsen. Ihren Köcher baut sie dabei **vorne weiter und größer**, alte Teile brechen hinten ab. Das Baumaterial kann mit dem Alter wechseln. Zwei verschiedene Köcher müssen darum nicht zwei Arten sein.
+   - Frage: Wie passt die Larve ihren Köcher an ihr Wachstum an?
+   - ✔ Sie baut vorne an, hinten bricht Altes ab. · ✘ Sie dehnt den alten Köcher wie Gummi. · ✘ Sie behält ihr Leben lang dieselbe Größe.
 
-Quellen: Wikipedia „Köcherfliegen“ (Bioindikatoren, Ernährungsweisen); HLNUG Hessen, Bericht „Insektensterben in Fließgewässern“; HLNUG Hessen, Rote Liste der Köcherfliegen (Indikatorfunktion, Bedeutung als Fischnahrung); NABU, Vogelporträt „Wasseramsel“ (Köcherfliegenlarven als Hauptnahrung); TU München, Pressemitteilung zu Feinsediment (2004).
+Quellen: Wikipedia „Köcherfliegen“ (Zeigerarten, Ernährung); Spektrum, Lexikon der Biologie „Köcherfliegen“ (Netzbauer, Räuber ohne Röhre, Verlängern des Köchers, Materialwechsel); HLNUG Hessen, Rote Liste der Köcherfliegen.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Mit **Becherlupe und Kescher** kannst du selbst prüfen, wie gut ein Bach ist. Hebe **größere Steine vorsichtig** aus dem Wasser und sieh dir an, wer darunter sitzt. Danach **Tiere zurück ins Wasser** und den Stein **genau so zurücklegen**, wie er lag.
+1. Mit **Becherlupe und Kescher** kannst du selbst prüfen, wie gut ein Bach ist. Hebe **größere Steine vorsichtig** aus dem Wasser und sieh dir an, wer darunter sitzt. Danach **Tiere zurück ins Wasser** und den Stein **genau so zurücklegen**, wie er lag. ⚠ Nur ansehen: In Bayern gehören die Nährtiere der Fische zum **Fischereirecht**, als Köder darf man sie nicht einfach sammeln.
    - Frage: Was tust du, nachdem du einen Stein im Bach angesehen hast?
    - ✔ Tiere zurück ins Wasser und den Stein genau so zurücklegen · ✘ den Stein ans Ufer legen, damit er trocknet · ✘ die Larven zum Zählen mit nach Hause nehmen
 2. **Nicht nach Hochwasser oder starkem Regen** untersuchen. Dann sind empfindliche Arten oft fortgespült, und der Bach wirkt schlechter, als er ist. Am besten an einem ruhigen Tag bei normalem Wasserstand.
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Köcherfliegen“ (Bioindikatoren, Ernährungsweisen); HLN
    - Frage: Wie hilfst du Köcherfliegen bei einem Haus am Bach?
    - ✔ Lampen am Ufer nachts ausschalten oder nach unten abschirmen · ✘ eine helle Leuchte die ganze Nacht auf das Wasser richten · ✘ eine Lichterkette über den Bach spannen
 
-Quellen: NABU „Zeigerarten für sauberes Gewässer“ (Becherlupe, Kescher, Steine vorsichtig anheben); LfU Bayern, Bestimmungsbogen Gewässer (keine Bewertung bei Hochwasser oder nach Starkregen); ANL Bayern, ANLiegen Natur 46 „Lichtverschmutzung“ (Hoiß 2024); IGB Berlin, Pressemitteilung zu abgeschirmten LED-Leuchten am Wasser.
+Quellen: NABU „Zeigerarten für sauberes Gewässer“; LfU Bayern, Bestimmungsbogen Gewässer; Bayerisches Fischereigesetz Art. 1; ANL Bayern, ANLiegen Natur 46 „Lichtverschmutzung“; IGB Berlin, abgeschirmte LED-Leuchten am Wasser.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Viele glauben: **Klares Wasser ist sauberes Wasser.** Das ist ein Irrtum. Krankheitserreger und Gifte sieht man nicht. Die Tiere unter den Steinen zeigen, wie gesund ein Bach **für Tiere** ist. Trinkwasser ist Bachwasser deshalb trotzdem nicht: Bachwasser **nie ungekocht trinken**.
@@ -77,19 +77,19 @@ Quellen: NABU „Zeigerarten für sauberes Gewässer“ (Becherlupe, Kescher, St
    - Frage: Warum lässt man Laub und Holz im Bach meist liegen?
    - ✔ Es ist Futter und Baustoff für Köcherfliegenlarven. · ✘ Weil es das Wasser rot färbt. · ✘ Weil Laub im Bach verboten ist.
 
-Quellen: ADAC „Kann man Bergwasser trinken?“; Ökotest „Kann Wasser schlecht werden?“; Wikipedia „Saprobiensystem“ (Kolkwitz und Marsson, Anfang des 20. Jahrhunderts); LANUV NRW, Infoblatt „Biologische Gewässeruntersuchung“ (2025); Wikipedia „Köcherfliegen“ (Ernährung und Köcherbau); Umweltbundesamt, Text zu Lebensräumen in Fließgewässern (Totholz als Struktur).
+Quellen: ADAC „Kann man Bergwasser trinken?“; Wikipedia „Saprobiensystem“; LANUV NRW, „Biologische Gewässeruntersuchung“; Wikipedia „Köcherfliegen“; Umweltbundesamt, Text zu Lebensräumen in Fließgewässern.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auch bei Wasserinsekten gibt es einen **Rückgang**. Fachleute in Hessen haben untersucht, wie stark Insekten in Fließgewässern abnehmen. Wer Köcherfliegen schützen will, schützt den **ganzen Bach**: keine Gülle, kein Gift, kein Schlamm ins Wasser, Ufer mit Gehölz erhalten.
-   - Frage: Wie schützt man Köcherfliegen am besten?
-   - ✔ den ganzen Bach sauber halten und die Ufer erhalten · ✘ die Larven sammeln und zu Hause füttern · ✘ den Bach in ein Rohr legen
-2. **Bachpaten**, Schulklassen und Vereine untersuchen ihren Bach oft regelmäßig mit **Bestimmungsbögen**. Viele Ämter stellen solche Bögen kostenlos zum Herunterladen bereit. Werden die Larven plötzlich weniger, ist das ein Warnzeichen, das man der Gemeinde oder Wasserbehörde melden sollte.
-   - Frage: Was tust du, wenn in deinem Bach plötzlich kaum noch Larven leben?
-   - ✔ es der Gemeinde oder der Wasserbehörde melden · ✘ nichts, das ist immer so · ✘ neue Larven aus einem anderen Bach holen
-3. In manchen Ländern gehören die **Nährtiere der Fische** zum **Fischereirecht**, zum Beispiel in Bayern. Dann darf man Larven nicht einfach massenhaft aus dem Bach holen, etwa als Köder. ⚠ Was genau gilt, regelt jedes Bundesland. Im Zweifel nur ansehen und wieder zurücksetzen.
-   - Frage: Was tust du im Zweifel mit Köcherfliegenlarven aus dem Bach?
-   - ✔ nur ansehen und wieder zurücksetzen · ✘ möglichst viele als Köder sammeln · ✘ sie in einen anderen Bach bringen
+1. Der Köcher ist ein **Bestimmungsmerkmal**: Kuppelförmige Steinchenköcher bauen die **Glossosomatidae**, winzige flaschenhalsförmige die Gattung **Oxyethira**, **gar keinen** die räuberischen Rhyacophila. Selbst Fachleute können viele Larven nur bis zur Gattung bestimmen und sichern die Art an Puppen oder erwachsenen Tieren.
+   - Frage: Wie sichern Fachleute die genaue Art, wenn die Larve nicht reicht?
+   - ✔ mit reifen Puppen oder erwachsenen Tieren · ✘ mit dem Gewicht des leeren Köchers · ✘ mit der Wassertemperatur am Fundort
+2. Die **Puppe** hat eigene **Kiefer**. Damit schneidet sie den verschlossenen Köcher auf, schwimmt oder kriecht nach oben und häutet sich dort zum fliegenden Tier. Diesen Augenblick nutzen **Forellen** und ahmen Fliegenfischer mit künstlichen Fliegen nach.
+   - Frage: Wie kommt die Puppe aus ihrem verschlossenen Köcher?
+   - ✔ Sie schneidet ihn mit ihren Kiefern auf. · ✘ Sie wartet, bis das Wasser ihn auflöst. · ✘ Sie lässt ihn von Fischen aufknacken.
+3. Manche Arten verraten auch **Versauerung** (saures Wasser, etwa in manchen Waldbächen): **Agapetus fuscipes** reagiert empfindlich darauf. Allein in Nordrhein-Westfalen beschreibt die Bestimmungshilfe der Behörde **224 Larvenformen**. Werden die Larven plötzlich weniger, **melde es** der Wasserbehörde.
+   - Frage: Worauf kann das Fehlen empfindlicher Arten wie Agapetus fuscipes hinweisen?
+   - ✔ auf saures Wasser · ✘ auf zu viel Sauerstoff · ✘ auf zu klare Luft
 
-Quellen: HLNUG Hessen, Bericht „Insektensterben in Fließgewässern“; LfU Bayern, Bestimmungsbogen Gewässer; LfU Bayern „Bachpatenschaften“; LfU Rheinland-Pfalz, Faltblatt „Bachpate werden“; Bayerisches Fischereigesetz Art. 1 (Fischereirecht erstreckt sich auch auf Fischnährtiere).
+Quellen: LANUK NRW, Arbeitsblatt 46 „Köcherfliegenlarven“ (Köcherformen, Bestimmung, Versauerung, 224 Formen); Spektrum, Lexikon der Biologie (Puppe, Schlupf); Wikipedia (engl.) „Caddisfly“ (Kiefer der Puppe, Fliegenfischen).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

@@ -41,30 +41,30 @@ Quellen: NABU, Vogelporträt „Eisvogel“ (Schachtelbrut, Lebensraum); waldwis
 Quellen: Wikipedia „Eisvogel“ (Geschlechter, Stoßtauchen); NABU, Vogelporträts „Uferschwalbe“ und „Wasseramsel“; NLWKN Niedersachsen, Vollzugshinweise „Uferschwalbe“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Eisvogel jagt mit den Augen. Er braucht **klares Wasser**, um die Fische von oben zu sehen. Er frisst vor allem **kleine Fische von 4 bis 7 cm**, zum Beispiel Elritzen, Stichlinge und junge Forellen, im Sommer auch Insekten und Kaulquappen. Darum zeigt er **naturnahe, saubere** Gewässer an.
-   - Frage: Warum braucht der Eisvogel klares Wasser?
-   - ✔ Er muss die kleinen Fische von oben sehen können. · ✘ Er trinkt nur ganz reines Wasser. · ✘ In klarem Wasser ist es wärmer.
-2. **Harte Winter** sind für ihn gefährlich: Frieren die Gewässer zu, findet er kein Futter. In manchen Gegenden sterben dann **bis zu neun von zehn** Eisvögeln. Weil er viele Junge hat, erholt sich der Bestand meist **in wenigen Jahren**, wenn genug Brutplätze da sind.
-   - Frage: Warum erholt sich der Eisvogel nach einem harten Winter meist wieder?
-   - ✔ Er hat viele Junge, wenn er genug Brutplätze findet. · ✘ Er zieht im Winter immer nach Afrika. · ✘ Er hält Winterschlaf in seiner Röhre.
-3. Steilwände entstehen nur, wo ein Bach sich **frei bewegen** darf und Hochwasser das Ufer abträgt. **Begradigte und mit Steinen befestigte** Ufer bieten keine neuen Brutwände. Darum hilft dem Eisvogel jeder Bach, der wieder **naturnah** werden darf.
-   - Frage: Warum fehlen dem Eisvogel an begradigten Bächen die Brutplätze?
-   - ✔ Dort entstehen keine neuen Steilwände, weil das Ufer befestigt ist. · ✘ Dort ist das Wasser zu sauber. · ✘ Dort gibt es zu viele Äste.
+1. Der Eisvogel braucht jeden Tag etwa **die Hälfte seines Körpergewichts** an Nahrung, vor allem **Fische von 4 bis 7 cm**. Sitzt sein Ansitz **höher als 2 bis 3 Meter** über dem Wasser, fängt er deutlich schlechter. Ohne niedrige Äste über **klarem** Wasser hilft ihm auch ein fischreicher Bach wenig.
+   - Frage: Was braucht der Eisvogel neben Fischen und klarem Wasser zum erfolgreichen Jagen?
+   - ✔ niedrige Ansitze, höchstens etwa 2 bis 3 Meter über dem Wasser · ✘ hohe Baumwipfel mit weitem Blick über das ganze Tal · ✘ breite Kiesbänke ohne Sträucher und Äste am Ufer
+2. **Die meisten Eisvögel werden nicht alt**: Fachleute rechnen, dass 70 bis 80 von 100 Vögeln eines Jahrgangs sterben, vor allem durch Hunger in harten Wintern oder durch Hochwasser. Ausgeglichen wird das durch **bis zu 4 Bruten** im Jahr mit meist 6 bis 7 Eiern.
+   - Frage: Wie gleicht der Eisvogel die hohen Verluste aus?
+   - ✔ mit mehreren Bruten im Jahr und vielen Eiern · ✘ mit einem sehr langen Leben und nur einer Brut · ✘ mit Winterschlaf, der alle Jungvögel schützt
+3. Steilwände entstehen nur, wo ein Bach sich **frei bewegen** darf und am **Prallufer** (Außenseite der Kurve) Erde abträgt. Die Wand muss mindestens **50 cm hoch** und frei von Bewuchs sein. Befestigte Ufer liefern keine neuen Brutwände.
+   - Frage: Wo entsteht an einem natürlichen Bach am ehesten eine Brutwand?
+   - ✔ an der Außenseite einer Kurve, wo das Ufer abbricht · ✘ an der Innenseite einer Kurve, wo sich Kies ablagert · ✘ an geraden Ufern, die mit großen Steinen gesichert sind
 
-Quellen: waldwissen.net „Botschafter für klare Flüsse“ (Beutegröße, Zeigerart, Gewässerdynamik); Wikipedia „Eisvogel“ (Winterverluste, Erholung); NABU, Vogelporträt „Eisvogel“ (Gewässerverbauung).
+Quellen: Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Der Eisvogel“ (Nahrungsbedarf, Beutegröße, Ansitzhöhe, Sterblichkeit, Bruten, Abbruchkanten).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. An einer Brutwand **nicht stehen bleiben**, nicht davor angeln, lagern oder fotografieren. Kann der Eisvogel seine Röhre **lange nicht anfliegen**, verhungern die Jungen oder er gibt die Brut auf. Angler, Paddler und Fotografen gehören zu den häufigen Störungen.
-   - Frage: Was passiert, wenn Menschen lange vor einer Eisvogel-Brutwand bleiben?
-   - ✔ Die Eltern können die Jungen nicht füttern und geben die Brut vielleicht auf. · ✘ Der Eisvogel gewöhnt sich sofort daran und füttert weiter. · ✘ Die Jungen fliegen schneller aus.
-2. Mit dem **Boot oder Paddelbrett** nicht an Steilufern anlegen und zügig, mit Abstand vorbeifahren. Hunde nicht an Steilwänden graben oder klettern lassen. Auch **Kinder** sollen dort nicht klettern oder Löcher graben.
-   - Frage: Wie verhältst du dich mit dem Kanu an einem Steilufer?
-   - ✔ nicht anlegen und mit Abstand zügig vorbeifahren · ✘ genau dort Pause machen und anlegen · ✘ mit dem Paddel an die Wand klopfen
-3. Wo natürliche Steilwände fehlen, bauen Naturschützer **künstliche Brutwände** aus Lehm oder Sand, am besten **direkt über einer tiefen Stelle** im Wasser. Dort kommen Feinde und Menschen schwer heran. ⚠ Solche Bauten am Gewässer nur mit **Genehmigung** der Naturschutz- und Wasserbehörde.
-   - Frage: Wo ist eine künstliche Eisvogel-Brutwand besonders günstig?
-   - ✔ direkt über einer tiefen Stelle im Wasser · ✘ mitten auf einem trockenen Acker · ✘ an einem viel benutzten Spielplatz
+1. An einer Brutwand **nicht stehen bleiben**, nicht angeln, lagern, fotografieren oder mit dem Boot anlegen. Fachleute halten meist **etwa 100 Meter** Abstand für ausreichend. Kommen die Eltern lange nicht zur Röhre, sind Eier oder Junge in Gefahr.
+   - Frage: Welcher Abstand zu einer besetzten Brutwand reicht meistens aus?
+   - ✔ etwa 100 Meter · ✘ etwa 5 Meter · ✘ etwa 2 Kilometer
+2. Eine gute **künstliche Brutwand** ist senkrecht oder leicht überhängend, **2 bis 5 Meter breit** und ragt mindestens **1,5 bis 2 Meter** über den mittleren Hochwasserstand. Sonst läuft die Brut beim nächsten Hochwasser voll. ⚠ Nur mit Zustimmung des Eigentümers und mit den nötigen Genehmigungen.
+   - Frage: Warum muss eine Brutwand hoch über dem Wasser liegen?
+   - ✔ damit Hochwasser die Brut nicht überschwemmt · ✘ damit der Eisvogel im Flug mehr Anlauf bekommt · ✘ damit die Fische die Vögel nicht sehen können
+3. Alte Wände verfallen und wachsen zu. Man **sticht sie im Frühjahr frisch ab**, mindestens ein Jahr vor der Nutzung, und kontrolliert sie jedes Jahr nach dem Frost. Am besten gibt es **2 bis 3 Wände** im Umkreis von etwa 500 Metern, weil der Eisvogel oft wechselt.
+   - Frage: Warum legt man mehrere Brutwände in der Nähe an?
+   - ✔ weil der Eisvogel seine Brutwand oft wechselt · ✘ weil jedes Junge eine eigene Wand braucht · ✘ weil Eisvögel in dichten Kolonien brüten
 
-Quellen: NABU, Vogel des Jahres 2009 „Eisvogel“ (Störungen an der Brutröhre); NLWKN Niedersachsen, Vollzugshinweise „Eisvogel“ (Angler, Wassersportler, Fotografen); Vogelschutzwarte Hessen, Artensteckbrief „Eisvogel“ (Kanu- und Bootsbetrieb); HLNUG Hessen, Maßnahmenblatt „Eisvogel“ (Brutwand über einem Kolk); IGB Berlin, AQUATAG „Stört Paddeln den Eisvogel?“.
+Quellen: HLNUG Hessen, Maßnahmenblatt „Eisvogel“ (Störabstand, Maße, Pflege, Genehmigung, mehrere Wände).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher galt der Eisvogel als **Fischereischädling** und wurde verfolgt. Er frisst aber fast nur **kleine Fische von 4 bis 7 cm**, meist Arten ohne Wert für Angler. Seine Verfolgung war ein **Irrtum**. Heute ist er streng geschützt, auch an Fischteichen. ⚠ Wer an einer Fischzucht Schaden hat, fragt die Naturschutzbehörde, was erlaubt ist.
@@ -80,16 +80,16 @@ Quellen: NABU, Vogel des Jahres 2009 „Eisvogel“ (Störungen an der Brutröhr
 Quellen: Vogelschutzwarte Hessen, Artensteckbrief „Eisvogel“ (frühere Verfolgung als Fischereischädling); waldwissen.net „Botschafter für klare Flüsse“ (Beutegröße); Wikipedia „Eisvogel“ (Federhandel im 19. Jahrhundert, Winterverluste); Bundesnaturschutzgesetz § 44 Abs. 2 (Besitzverbot). Als kleine Beigabe: Früher glaubte man, eine Eisvogelfeder schütze vor Blitzschlag. Das ist Aberglaube.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Eisvogel war **1973 und 2009 Vogel des Jahres** in Deutschland. Er soll zeigen, wie wichtig **naturnahe, saubere Gewässer** sind, die sich frei bewegen dürfen. Nur etwa ein Zehntel unserer Gewässer gilt noch als naturnah.
-   - Frage: Wofür steht der Eisvogel als Vogel des Jahres?
-   - ✔ für naturnahe, saubere Gewässer · ✘ für schnelle Autobahnen · ✘ für gepflasterte Ufer
-2. Eine Brutröhre gefunden? **Melde sie der Naturschutzbehörde** oder dem örtlichen NABU oder LBV, aber **stelle den Ort nicht ins Internet**. Sonst kommen viele Fotografen, und die Brut kann scheitern.
-   - Frage: Was tust du, wenn du eine Eisvogel-Brutröhre entdeckst?
-   - ✔ sie Fachleuten melden, aber den Ort nicht ins Internet stellen · ✘ den Ort öffentlich teilen, damit viele Fotos machen · ✘ die Röhre markieren und jeden Tag hineinschauen
-3. **Müll am Bach** schadet Fischen und Vögeln. Wer bei einer Aufräumaktion mitmacht oder wilden Müll an Gewässern meldet, hilft auch dem Eisvogel. Der NABU sammelt solche Meldungen zum Beispiel in der Aktion „Gewässerretter“.
-   - Frage: Wie kannst du am Bach ganz einfach helfen?
-   - ✔ Müll sammeln oder wilden Müll melden · ✘ alte Reifen ins Wasser werfen · ✘ Äste über dem Wasser absägen
+1. Das Blau des Eisvogels ist **kein Farbstoff**. Es ist eine **Strukturfarbe**: Der feine Bau der Federn wirft das blaue Licht zurück. Deshalb wechselt der Farbton mit Licht und Blickwinkel. Verlass dich beim Bestimmen nicht auf den genauen Blauton.
+   - Frage: Woher kommt das Blau des Eisvogels?
+   - ✔ vom feinen Bau der Federn, der das Licht zurückwirft · ✘ von blauem Farbstoff aus den gefressenen Fischen · ✘ von einer blauen Fettschicht aus der Bürzeldrüse
+2. Eier brüten die Eltern etwa **3 Wochen**, dann sind die Jungen noch gut 3 Wochen in der Röhre. Oft folgt gleich die nächste Brut (**Schachtelbrut**), und manche Männchen versorgen **mehrere Weibchen**. Eine Brutwand kann so **vom Frühjahr bis in den Spätsommer** besetzt sein, auch wenn gerade Junge ausgeflogen sind.
+   - Frage: Warum darf man nach dem Ausfliegen der Jungen an der Brutwand nicht gleich wieder lagern?
+   - ✔ weil oft sofort die nächste Brut folgt · ✘ weil die Jungen nachts zurück in die Eier gehen · ✘ weil die Wand dann ein Jahr lang giftig ist
+3. Eine Brutröhre gefunden? **Melde sie** der Naturschutzbehörde oder dem örtlichen NABU oder LBV, aber **stelle den Ort nicht ins Internet**. Ein Zeichen für Fütterung ist **frischer Kot**, den die Jungen zum Ausgang spritzen. Nur aus der Ferne schauen, nie hineingreifen oder leuchten.
+   - Frage: Du siehst frischen Kot am Eingang einer Röhre. Was tust du?
+   - ✔ Abstand halten und Fachleuten melden, ohne den Ort zu veröffentlichen · ✘ mit der Taschenlampe nachsehen, wie viele Junge darin sitzen · ✘ ein Foto mit genauem Standort für andere ins Netz stellen
 
-Quellen: NABU, Vogel des Jahres 1973 und 2009 „Eisvogel“; NABU, Vogelporträt „Eisvogel“ (Aktion „Gewässerretter“); waldwissen.net „Botschafter für klare Flüsse“ (Anteil naturnaher Gewässer); Vogelschutzwarte Hessen, Artensteckbrief „Eisvogel“ (Störung durch Fotografen und Vogelbeobachter).
+Quellen: LfL Bayern, Merkblatt „Der Eisvogel“ (Strukturfarbe, Brutdauer, Bruten, Männchen mit mehreren Weibchen); AVK-Nachrichten 56 (2009), Artikel zum Eisvogel (Nestlingszeit, Kot in der Röhre, Schachtelbruten); NABU, Vogelporträt „Eisvogel“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

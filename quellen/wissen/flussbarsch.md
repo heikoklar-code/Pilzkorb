@@ -41,30 +41,30 @@ Quellen: Kanton Solothurn „Fischarten erkennen“; Anglerverband Niedersachsen
 Quellen: Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Anglerboard „Der Kaulbarsch“; BfN, Merkmale Donaukaulbarsch; Kanton Solothurn „Fischarten erkennen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Große Barsche fressen auch **kleine Barsche**. Das klingt grausam, hält den Bestand aber im Gleichgewicht. Fehlen die großen Räuber, gibt es oft sehr viele kleine Barsche, die kaum wachsen. Das nennt man **Verbuttung**.
-   - Frage: Was passiert oft, wenn in einem See die großen Barsche fehlen?
-   - ✔ Es gibt sehr viele kleine Barsche, die kaum wachsen. · ✘ Alle Barsche werden riesig. · ✘ Die Barsche verschwinden sofort ganz.
-2. Barsche brauchen **Pflanzen, Schilf und Totholz** im Wasser. Dort hängen sie ihre Laichschnüre auf, und die Jungfische verstecken sich darin. Werden Ufer kahl geräumt, fehlen Laichplätze.
-   - Frage: Warum braucht der Barsch Pflanzen und Totholz im Wasser?
-   - ✔ zum Ablegen der Laichschnüre und als Versteck für Jungfische · ✘ weil er nur Holz frisst · ✘ als Schattenplatz zum Schlafen an Land
-3. Der Barsch ist ein **Räuber**: Er frisst kleine Fische, Insektenlarven und Krebstiere. Damit gehört er zu den Tieren, die das Leben im Gewässer im Gleichgewicht halten.
-   - Frage: Was frisst ein erwachsener Flussbarsch vor allem?
-   - ✔ kleine Fische, Insektenlarven und Krebstiere · ✘ Wasserpflanzen und Algen · ✘ nur Mücken über dem Wasser
+1. Junge Barsche fressen Kleintiere. Ab etwa **12 cm** steigen sie meist auf Fisch um, auch auf **kleine Barsche**. Fehlt das Futter, bleiben viele klein: Das heißt **Verbuttung**. In solchen Beständen sind Barsche schon mit **5 bis 8 cm** geschlechtsreif.
+   - Frage: Was bedeutet es, wenn in einem See viele winzige Barsche schon laichen?
+   - ✔ Der Bestand ist wahrscheinlich verbuttet, also zu dicht für sein Futter. · ✘ Der See ist besonders nahrungsreich und die Barsche wachsen schnell. · ✘ Es sind junge Hechte, die den Barschen nur sehr ähnlich sehen.
+2. Ein Weibchen legt bis zu **300.000 Eier** in **Laichbändern** an Pflanzen und Totholz. Sie schlüpfen nach etwa **140 Gradtagen** (Tage mal Wassertemperatur, bei 14 Grad also rund 10 Tage). In dieser Zeit nicht durch **Schilf** waten oder fahren und Äste im Wasser liegen lassen.
+   - Frage: Wie lange dauert es bei 14 Grad Wasser ungefähr, bis Barscheier schlüpfen?
+   - ✔ etwa 10 Tage · ✘ etwa 1 Tag · ✘ etwa 4 Monate
+3. Der Barsch **saugt** seine Beute gierig ein. Schon 10 cm kleine Barsche greifen Köder an, die so lang sind wie sie selbst. Bei Naturködern sitzt der Haken darum oft **tief im Schlund**. Also beim Angeln aufmerksam bleiben, sofort anschlagen und den **Hakenlöser** bereitlegen.
+   - Frage: Warum sitzt beim Barsch der Haken oft tief?
+   - ✔ Er saugt den Köder gierig mit ins Maul. · ✘ Er hat gar keine Zähne zum Zupacken. · ✘ Er beißt immer nur mit dem Kiemendeckel.
 
-Quellen: Anglerverband Niedersachsen „Faktencheck Barsch, Fisch des Jahres 2023“; Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Universität zu Köln, Beitrag zum Fisch des Jahres 2023.
+Quellen: DAFV, Broschüre „Der Flussbarsch, Fisch des Jahres 2023“ (Umstellung auf Fisch, Kannibalismus, Verbuttung, Eizahl, Gradtage, Fressverhalten). Schilfschutz: § 30 BNatSchG (Röhricht).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein Barsch, den man behalten darf, wird **sofort betäubt**, mit einem Schlag auf den Kopf, und dann **ausgeblutet**, zum Beispiel mit einem Schnitt durch die Kiemen. Erst danach wird er ausgenommen.
    - Frage: In welcher Reihenfolge behandelt man einen gefangenen Barsch?
    - ✔ betäuben, ausbluten, dann ausnehmen · ✘ ausnehmen, dann betäuben · ✘ erst nach Stunden betäuben
-2. Barsche haben feste Schuppen und viele Stacheln. Darum werden sie oft **filetiert**: Man schneidet das Fleisch vom Rücken her an den Gräten entlang ab. Vorher schneidet man am besten die **stacheligen Flossen ab**, damit man sich nicht sticht. ⚠ Das ist allgemeines Küchenwissen.
-   - Frage: Was tust du am besten, bevor du einen Barsch filetierst?
-   - ✔ die stacheligen Flossen abschneiden · ✘ ihn eine Stunde in die Sonne legen · ✘ die Stacheln mit bloßer Hand abbrechen
+2. Die Schwimmblase des Barsches hat **keine Verbindung zum Darm**. Wird er schnell aus großer Tiefe geholt, kann sie sich nicht rasch ausgleichen (**Trommelsucht**): hervorquellende Augen, aufgeblähter Bauch. Im Winter darum **nicht tiefer als etwa 10 Meter** gezielt auf Barsch angeln. ⚠ Was mit einem verletzten Fisch erlaubt ist, regeln Landesrecht und Erlaubnisschein.
+   - Frage: Warum soll man im Winter nicht gezielt in großer Tiefe auf Barsche angeln?
+   - ✔ Beim Hochholen wird die Schwimmblase geschädigt. · ✘ Die Barsche sind dort unten immer giftig. · ✘ Die Stacheln werden in der Tiefe länger.
 3. In rohem Süßwasserfisch, auch im Barsch, kann ein **Fischbandwurm** stecken. Barsch darum **gut durchgaren**. Wer ihn roh oder nur mariniert essen will, muss ihn vorher **mindestens 24 Stunden bei −20 °C** tiefgefrieren. **Salzen, Marinieren oder Räuchern töten die Larven nicht sicher.**
    - Frage: Wie schützt du dich beim Barsch vor dem Fischbandwurm?
    - ✔ gut durchgaren oder vorher tiefgefrieren · ✘ nur kurz mit Zitrone beträufeln · ✘ ihn roh mit viel Salz essen
 
-Quellen: Tierschutz-Schlachtverordnung § 12 Abs. 6 und 10 mit Anlage 1; Wissenschaftlicher Dienst des Bundestags WD 8 - 010/25; AGES Österreich „Fisch“ (Tiefgefrieren −20 °C, 24 h); MSD Manual „Diphyllobothriasis (Fischbandwurminfektion)“; CDC „About Diphyllobothrium“; „Diphyllobothrium latum Outbreak from Marinated Raw Perch, Lake Geneva, Switzerland“ (Emerging Infectious Diseases, PMC2876774).
+Quellen: Tierschutz-Schlachtverordnung § 12 mit Anlage 1; DAFV, Broschüre „Fisch des Jahres 2023“ (Winterangeln, Druckempfindlichkeit); Barsch-Alarm, „Barotrauma bzw. Trommelsucht“ (Schwimmblase, Anzeichen); Wissenschaftlicher Dienst des Bundestags WD 8 - 010/25; AGES Österreich „Fisch“ (Tiefgefrieren −20 °C, 24 h); CDC „About Diphyllobothrium“; Ausbruchsbericht Genfersee (PMC2876774).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Brauch der Angelvereine: Nach Weihnachten werden **ausgediente Christbäume** mit Steinen beschwert und in Ufernähe **im Wasser versenkt**. Barsche hängen ihre Laichschnüre gern an die Zweige, und Jungfische finden Verstecke. Der Baum muss **ganz ohne Schmuck und Lametta** sein. ⚠ Nur mit Erlaubnis des Fischereiberechtigten und, wo nötig, der Behörde.
@@ -73,23 +73,23 @@ Quellen: Tierschutz-Schlachtverordnung § 12 Abs. 6 und 10 mit Anlage 1; Wissens
 2. Früher sagte man: „**Rohen Fisch kann man mit Salz oder Essig sicher machen.**“ Das stimmt **nicht**. Gegen Bandwurmlarven helfen nur **gründliches Garen** oder **Tiefgefrieren**. Bei Marinaden aus rohem Barsch gab es schon Erkrankungen, zum Beispiel am Genfersee.
    - Frage: Macht Einlegen in Essig rohen Barsch sicher vor Bandwürmern?
    - ✔ Nein, nur Garen oder Tiefgefrieren hilft sicher. · ✘ Ja, Essig tötet alles ab. · ✘ Ja, wenn man genug Zwiebeln dazugibt.
-3. Angler wissen aus Erfahrung: **Wo ein Barsch beißt, sind meist noch mehr**, denn Barsche leben in Schwärmen. Gerade darum gilt: Nur so viele Fische mitnehmen, wie man **wirklich braucht und frisch verarbeiten** kann.
-   - Frage: Was folgt daraus, dass man an einer Stelle oft viele Barsche fängt?
-   - ✔ nur so viele mitnehmen, wie man frisch verarbeiten kann · ✘ so viele wie möglich mitnehmen · ✘ die übrigen an Land liegen lassen
+3. Ein alter Küchenhandgriff spart das mühsame Schuppen: Man zieht beim Barsch die **Haut mitsamt den Schuppen ab**, statt ihn zu schuppen. Vorher die **stacheligen Flossen** entfernen. Aus den Fleischresten an den Gräten kocht man noch eine **Fischsuppe**.
+   - Frage: Wie wird man die festen Barschschuppen am einfachsten los?
+   - ✔ die Haut mitsamt den Schuppen abziehen · ✘ den Fisch lange in der Sonne trocknen · ✘ die Schuppen mit heißem Fett wegbraten
 
-Quellen: Stuttgarter Zeitung „Warum im Max-Eyth-See Christbäume versenkt werden“; Tips.at „Ennser Fischereiverein versenkte 100 Christbäume als Laichstätten“; CDC „About Diphyllobothrium“; Ausbruchsbericht Genfersee (Emerging Infectious Diseases, PMC2876774); Anglerverband Niedersachsen „Faktencheck Barsch“.
+Quellen: Stuttgarter Zeitung „Warum im Max-Eyth-See Christbäume versenkt werden“; Tips.at „Ennser Fischereiverein versenkte 100 Christbäume als Laichstätten“; CDC „About Diphyllobothrium“; Ausbruchsbericht Genfersee (PMC2876774); DAFV, Broschüre „Fisch des Jahres 2023“ (Haut abziehen, Suppe).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Schilf und Wasserpflanzen** am Ufer sind die Kinderstube des Barsches. Sie stehen oft unter Schutz. Darum nicht durch Schilfgürtel laufen oder mit dem Boot hineinfahren, und Uferpflanzen nicht ausreißen.
-   - Frage: Warum soll man nicht durch den Schilfgürtel am See laufen?
-   - ✔ Dort laichen Fische und verstecken sich Jungfische. · ✘ Weil Schilf giftig ist. · ✘ Weil dort Schätze vergraben sind.
-2. **Nie Fische** aus einem Gewässer in ein anderes setzen, auch keine übrig gebliebenen Köderfische. So verschleppt man **Krankheiten und fremde Arten**. Besatz macht nur der Fischereiberechtigte, nach Plan und mit gesunden Fischen.
-   - Frage: Darfst du übrig gebliebene Köderfische in einen anderen See schütten?
-   - ✔ Nein, so verschleppt man Krankheiten und fremde Arten. · ✘ Ja, dann haben sie es gut. · ✘ Ja, aber nur im Sommer.
-3. Gib dein Wissen weiter: **Kinder und Neulinge** lernen am besten am Wasser, wie man einen Fisch schonend anfasst, sicher bestimmt und waidgerecht behandelt. Viele Angelvereine haben dafür eine **Jugendgruppe**. ⚠ Ab welchem Alter man einen Jugendfischereischein bekommt, regelt jedes Land.
-   - Frage: Wo können Jugendliche das Angeln richtig lernen?
-   - ✔ in der Jugendgruppe eines Angelvereins · ✘ heimlich ohne Erlaubnis am Bach · ✘ nur aus Videos im Internet
+1. Weniger Barsche heißt **nicht** automatisch schlechteres Wasser. Am **Bodensee** gingen die Barschfänge von 1997 bis 2014 um etwa **60 %** zurück, nachdem weniger **Phosphor** (ein Nährstoff) ins Wasser kam. Sauberes, nährstoffarmes Wasser trägt weniger Fisch.
+   - Frage: Warum fingen die Fischer am Bodensee viel weniger Barsche?
+   - ✔ Es kamen weniger Nährstoffe in den See. · ✘ Es wurde viel mehr Gülle eingeleitet. · ✘ Alle Barsche zogen ins Meer hinaus.
+2. Barsche können bis zu **22 Jahre** alt werden, freilebend bis **60 cm** und knapp **5 kg**. Meist sind sie aber nur 20 bis 35 cm. Die Weibchen werden oft später reif als die Männchen, erst im **2. bis 4. Jahr**. Wachstum hängt an **Futter und Wärme**, darum verrät die Länge allein das Alter nicht.
+   - Frage: Warum verrät die Länge eines Barsches sein Alter nicht sicher?
+   - ✔ Das Wachstum hängt stark von Futter und Wassertemperatur ab. · ✘ Alle Barsche sind spätestens nach einem Jahr ausgewachsen. · ✘ Barsche schrumpfen jeden Winter wieder auf Anfangsgröße.
+3. **Nie Fische** aus einem Gewässer in ein anderes setzen, auch keine übrigen Köderfische. So verschleppt man **Krankheiten und fremde Arten**, und zusätzliche Barsche können einen Teich in die Verbuttung treiben. Besatz macht nur der Fischereiberechtigte nach Plan.
+   - Frage: Darfst du übrig gebliebene Köderfische in einen anderen See setzen?
+   - ✔ Nein, Besatz macht nur der Fischereiberechtigte nach Plan. · ✘ Ja, jeder See freut sich über zusätzliche Fische. · ✘ Ja, aber nur, wenn sie kleiner als ein Finger sind.
 
-Quellen: Wasserhaushaltsgesetz und Landesnaturschutzgesetze (Röhricht als geschütztes Biotop, § 30 BNatSchG); BAFU-Merkblatt „Invasive Grundeln“; LAVES Niedersachsen „Krankheitsprävention bei Befischungen“; Anglerverband Niedersachsen; Landesfischereigesetze (Jugendfischereischein).
+Quellen: DAFV, Broschüre „Fisch des Jahres 2023“ (Bodensee, Alter, Größe, Geschlechtsreife, Verbuttung); LAVES Niedersachsen „Krankheitsprävention bei Befischungen“; BAFU-Merkblatt „Invasive Grundeln“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

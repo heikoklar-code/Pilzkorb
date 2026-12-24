@@ -41,17 +41,17 @@ Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; NABU „Fi
 Quellen: Bundesamt für Umwelt BAFU, Merkblatt „Invasive Grundeln“; Kanton Thurgau „Invasive Grundeln erkennen und richtig handeln“; Landesamt für Landwirtschaft Sachsen, Vortrag „Schwarzmundgrundel“ (fischerei.sachsen.de); Kanton Solothurn „Fischarten erkennen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Groppe hat **keine Schwimmblase**. Sie kann nicht im Wasser schweben und hüpft ruckartig über den Grund. Schon **Stufen von 10 bis 15 cm Höhe** kann sie bachaufwärts kaum überwinden.
-   - Frage: Warum ist schon eine kleine Stufe im Bach für die Groppe ein Hindernis?
-   - ✔ Sie hat keine Schwimmblase und kann nicht springen. · ✘ Sie hat Angst vor Wasserfällen. · ✘ Sie schwimmt nur bachabwärts.
-2. Die Groppe ist **sehr empfindlich gegen Verschmutzung**. Darum gilt sie als **Anzeiger für sauberes Wasser**. Wo es viele Groppen gibt, ist der Bach meist gesund.
-   - Frage: Was zeigt es, wenn in einem Bach viele Groppen leben?
-   - ✔ Das Wasser ist meist sauber. · ✘ Der Bach ist stark verschmutzt. · ✘ Im Bach gibt es zu viele Forellen.
-3. Das **Männchen bewacht** die Eier unter dem Stein und **fächelt** mit den Brustflossen frisches Wasser heran, bis die Larven schlüpfen. Verschlammt der Bachgrund, gibt es keine Lücken unter den Steinen mehr, und die Groppe findet weder Versteck noch Laichplatz.
-   - Frage: Was tut das Groppen-Männchen mit den Eiern?
-   - ✔ Es bewacht sie und fächelt frisches Wasser heran. · ✘ Es frisst sie auf. · ✘ Es trägt sie im Maul an Land.
+1. Die Groppe hat **keine Schwimmblase** und hüpft ruckartig über den Grund. Schon **Stufen von 10 bis 15 cm** kommt sie kaum hinauf. Werden Tiere bei Hochwasser abgetrieben, fehlt dann oben der Nachschub, und Bestände werden **zerschnitten**.
+   - Frage: Was passiert, wenn Hochwasser Groppen über eine Stufe hinabspült?
+   - ✔ Sie kommen oft nicht mehr zurück, der obere Bachteil bleibt leer. · ✘ Sie springen beim nächsten Regen mühelos wieder hinauf. · ✘ Sie laufen nachts am Ufer entlang zu ihrem alten Platz.
+2. Die größte heutige Gefahr ist oft **Feinsediment**: feine Erde von Äckern, die in den Bach gespült wird. Sie **verstopft die Lücken** unter den Steinen und zehrt Sauerstoff. Dann fehlen Versteck und Laichplatz, auch wenn das Wasser klar aussieht.
+   - Frage: Warum schadet eingeschwemmte Ackererde der Groppe?
+   - ✔ Sie verstopft die Lücken unter den Steinen. · ✘ Sie macht das Wasser zu salzig zum Atmen. · ✘ Sie lockt Reiher an die flachen Stellen.
+3. Das **Männchen bewacht** die Eier unter dem Stein etwa **4 bis 5 Wochen** lang bis zum Schlupf. Wird der Stein in dieser Zeit umgedreht oder verschoben, ist die **ganze Brut** in Gefahr.
+   - Frage: Wie lange bewacht das Groppen-Männchen die Eier ungefähr?
+   - ✔ 4 bis 5 Wochen · ✘ 4 bis 5 Minuten · ✘ 4 bis 5 Jahre
 
-Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; Kanton Schwyz, Artenblatt „Groppe“; NABU „Fisch des Jahres 2006“.
+Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; HLNUG Hessen, Artensteckbrief „Groppe“ 2020 (Verdriftung, Feinsediment); Steckbrief Groppe der KEA-BW (Brutpflege).
 
 ## Stufe 5 · Meister · Schützen und Helfen
 1. **Steine im Bach liegen lassen**, besonders von Februar bis Mai. Unter vielen Steinen kleben dann Eier, und das Männchen bewacht sie. Wer einen Stein zum Schauen anhebt, legt ihn **vorsichtig genau so zurück**.
@@ -77,19 +77,19 @@ Quellen: LfU Bayern „Durchgängigkeit“; Wasserhaushaltsgesetz § 34; BfN „
    - Frage: Was gilt heute für die alte Gewohnheit, Groppen als Köder zu nehmen?
    - ✔ Wo die Groppe geschont ist, ist das verboten. · ✘ Das ist bis heute überall erlaubt. · ✘ Das ist nur sonntags verboten.
 
-Quellen: NABU „Gut versteckt am steinigen Bachgrund“; Umweltbundesamt, Text zu Lebensräumen in Fließgewässern (Unterstände aus Wurzeln und Totholz); Kanton St. Gallen „Lebensräume“ (Strukturen in Bächen); TU München, Pressemitteilung Feinsediment (2004). Zum Köderfisch: Sächsische Fischereiverordnung und Fischereiordnung Brandenburg (ganzjährige Schonung); BAFU-Merkblatt „Invasive Grundeln“ (keine lebenden Köderfische verschleppen).
+Quellen: NABU „Gut versteckt am steinigen Bachgrund“; Umweltbundesamt, Text zu Lebensräumen in Fließgewässern; Kanton St. Gallen „Lebensräume“; Sächsische Fischereiverordnung und Fischereiordnung Brandenburg (ganzjährige Schonung); BAFU-Merkblatt „Invasive Grundeln“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Groppe war **2006 Fisch des Jahres**, gemeinsam in Deutschland und Österreich. So sollten die Menschen auf die vielen kleinen Bachfische aufmerksam werden, die man nie auf dem Teller sieht, die aber zum gesunden Bach gehören.
-   - Frage: Warum lohnt es sich, auch kleine Fische wie die Groppe zu schützen?
-   - ✔ Sie gehören zum gesunden Bach und zeigen sauberes Wasser an. · ✘ Weil man sie gut braten kann. · ✘ Das lohnt sich nicht.
-2. Siehst du, dass jemand einen Bach **zuschüttet, verrohrt oder mit Gift oder Gülle** verschmutzt? Dann melde es der **Polizei** oder der Unteren Wasserbehörde im Landratsamt. Bei toten Fischen sofort 110 oder 112.
-   - Frage: Wem meldest du, dass jemand Gülle in einen Bach leitet?
-   - ✔ der Polizei oder der Wasserbehörde · ✘ niemandem, das geht dich nichts an · ✘ nur dem Bäcker
-3. In vielen Gemeinden kann man **Bachpate** werden, zum Beispiel als Schulklasse oder Verein. Bachpaten beobachten ihren Bachabschnitt regelmäßig und **melden Schäden sofort** der Gemeinde. Das geht nur mit Zustimmung der Gemeinde, die für den Bach zuständig bleibt. ⚠ Die Regeln sind je nach Bundesland und Gemeinde verschieden.
-   - Frage: Was tut ein Bachpate?
-   - ✔ den Bach regelmäßig beobachten und Schäden melden · ✘ den Bach eigenmächtig umbauen · ✘ die Fische im Bach füttern
+1. Fachleute planen Arbeiten am Bach **nicht zwischen Februar und Juni**, denn dann laichen Groppen und entwickeln sich die Jungen. Ufergehölze bleiben stehen: Ihr **Schatten** hält das Wasser kühl. Schon **wenige hundert Meter** durchgängiger Bach mit Verstecken für Jung und Alt können einen Bestand tragen.
+   - Frage: In welcher Zeit soll möglichst nicht im Groppenbach gebaut werden?
+   - ✔ von Februar bis Juni · ✘ von September bis Oktober · ✘ nur an Sonntagen im Winter
+2. Zwei wenig bekannte Gefahren: Der eingewanderte **Signalkrebs** frisst Groppen, und **zu viel Forellenbesatz** macht ihnen Konkurrenz, besonders wo es nur wenige Groppen gibt. Mehr Besatz ist also **nicht** automatisch besser für den Bach.
+   - Frage: Warum kann viel Forellenbesatz der Groppe schaden?
+   - ✔ Die Forellen machen den wenigen Groppen Konkurrenz. · ✘ Die Forellen bauen Staudämme aus Ästen und Laub. · ✘ Die Forellen wärmen das Wasser stark auf.
+3. Siehst du **tote Fische** oder dass Gülle oder Gift in einen Bach läuft, rufe sofort **110 oder 112**. Bestände prüfen Fachleute mit **Elektrofischerei** (kurze Betäubung mit Strom). Das dürfen nur Befugte.
+   - Frage: Was tust du bei plötzlich vielen toten Fischen im Bach?
+   - ✔ sofort 110 oder 112 anrufen · ✘ ein paar Tage abwarten und beobachten · ✘ die Fische einsammeln und vergraben
 
-Quellen: NABU „Fisch des Jahres 2006“; Der Standard „Die Koppe ist der Fisch des Jahres 2006“; LfU Bayern „Fischsterben“; Wasserhaushaltsgesetz; LfU Bayern „Bachpatenschaften“; LfU Rheinland-Pfalz, Faltblatt „Bachpate werden“.
+Quellen: Steckbrief Groppe der KEA-BW (Bauzeit, Beschattung, Streckenlänge); HLNUG Hessen, Artensteckbrief „Groppe“ 2020 (Signalkrebs, Forellenbesatz, Elektrofischerei); LfU Bayern „Fischsterben“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)
