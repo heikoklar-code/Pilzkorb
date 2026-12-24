@@ -41,55 +41,55 @@ Quellen: gartenjournal.net „Zwergholunder“.
 Quellen: gartenjournal.net „Zwergholunder“; Utopia „Holunderbeeren: Verwechslungsgefahr“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nach dem ersten Frost **stirbt er oben ab** und treibt im Frühjahr neu aus. Ein Holzstamm bleibt nicht stehen.
-   - Frage: Was sieht man im Winter vom Zwergholunder?
-   - ✔ höchstens welke Stängel, keinen Holzstamm · ✘ grüne Blätter · ✘ einen dicken Stamm mit Rinde
-2. Auch für **Haustiere und Weidevieh** ist er giftig. Schon früher gab es Vergiftungen bei Tieren.
-   - Frage: Für wen ist der Zwergholunder noch gefährlich?
-   - ✔ für Haustiere und Weidevieh · ✘ nur für Fische · ✘ für niemanden außer Menschen
-3. Wer ihn im Garten hat, muss die **Ausläufer** mit ausstechen oder sperren, sonst breitet er sich aus.
-   - Frage: Wie hält man den Zwergholunder im Garten in Grenzen?
-   - ✔ Ausläufer ausstechen oder sperren · ✘ ihn viel düngen · ✘ die Ausläufer verlängern
+1. Er ist im Winter nicht tot: Oben **stirbt er ab**, unten überdauert der **Wurzelstock** mit Ausläufern. So bildet er über Jahre **dichte Bestände**.
+   - Frage: Wie übersteht der Zwergholunder den Winter?
+   - ✔ im Boden mit seinem Wurzelstock · ✘ mit grünen Blättern am Holzstamm · ✘ nur als Samen im Vogelnest
+2. Er ist ein **Zeiger**: Wo er dicht steht, ist der Boden meist **nährstoffreich** (viel Stickstoff) und **kalkhaltig oder basisch**, also nicht sauer.
+   - Frage: Was verrät ein dichter Bestand über den Boden?
+   - ✔ Er ist nährstoffreich und nicht sauer. · ✘ Er ist mager und stark sauer. · ✘ Er ist salzig wie am Meer.
+3. Seine Blüten bieten **offen liegenden Nektar**. Ihn holen **Käfer, Fliegen, Schwebfliegen, Wespen** und auch Bienen.
+   - Frage: Wer besucht die Blüten des Zwergholunders?
+   - ✔ Käfer, Fliegen, Wespen und Bienen · ✘ nur Fledermäuse in der Nacht · ✘ niemand, der Wind bestäubt ihn
 
-Quellen: gartenjournal.net „Zwergholunder“.
+Quellen: Wikipedia „Zwerg-Holunder“ (Rhizom, Standort, Zeigerwerte, Bestäuber).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Vor dem Ernten von Holunder gilt der **Dreier-Blick**: **Holz** am Stamm? Früchte **hängen**? **Weißes Mark**? Erst dann ist es Schwarzer Holunder.
    - Frage: Was prüfst du, bevor du Holunder erntest?
-   - ✔ Holz, hängende Früchte, weißes Mark · ✘ nur die Farbe der Beeren · ✘ ob die Pflanze nach Parfüm riecht
-2. **Nur Dolden vom sicher erkannten Strauch** in den Korb. Nichts von unbekannten Stauden dazumischen, denn beim Saftkochen merkt man die Verwechslung nicht.
-   - Frage: Warum erkennt man die Pflanze schon beim Ernten sicher?
-   - ✔ Im Saft merkt man die Verwechslung nicht mehr. · ✘ Die Beeren sind sonst zu klein. · ✘ Der Korb färbt ab.
-3. Wer beim Ernten **zweifelt**, lässt die Pflanze stehen. Ein leerer Korb ist besser als ein giftiger Saft.
-   - Frage: Was tust du im Zweifel?
-   - ✔ stehen lassen · ✘ kosten · ✘ mitnehmen und lange kochen
+   - ✔ Holz, hängende Früchte, weißes Mark · ✘ nur die schwarze Farbe der Beeren · ✘ ob Wespen auf den Beeren sitzen
+2. Im Garten setzt man ihm eine **Rhizomsperre** (eine feste Wand im Boden). Sonst wandern die Ausläufer in die Beete.
+   - Frage: Womit stoppt man die Ausläufer?
+   - ✔ mit einer Sperre im Boden · ✘ mit viel Dünger · ✘ mit häufigem Gießen
+3. **Nur Dolden vom sicher erkannten Strauch** in den Korb. Nichts von unbekannten Stauden dazumischen, denn beim Saftkochen merkt man die Verwechslung **nicht mehr**.
+   - Frage: Warum muss man die Pflanze schon beim Ernten sicher erkennen?
+   - ✔ Im Saft merkt man die Verwechslung nicht mehr. · ✘ Die Beeren sind sonst zu klein. · ✘ Der Korb färbt sonst ab.
 
-Quellen: gartenjournal.net „Zwergholunder“; t-online „Ist Holunder giftig? Vorsicht bei Attich“.
+Quellen: gartenjournal.net „Zwergholunder“ (Staude, aufrechte Früchte, Rhizomsperre, Gift); t-online „Ist Holunder giftig? Vorsicht bei Attich“; LWF Aktuell 147 „Traubenholunder“ (weißes Mark beim Schwarzen Holunder).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In der **alten Volksmedizin** wurden Blätter, Früchte und Wurzel genutzt. Heute gilt: **nicht nachmachen**, denn die Pflanze kann vergiften.
-   - Frage: Sollte man alte Attich-Hausmittel heute nachmachen?
-   - ✔ Nein, die Pflanze kann vergiften. · ✘ Ja, sie sind immer harmlos. · ✘ Ja, in doppelter Menge.
-2. Aus den Früchten wurde früher auch **Farbe** gewonnen. Färben ist etwas anderes als essen.
-   - Frage: Wofür nutzte man die Früchte auch?
-   - ✔ zum Färben · ✘ als Brotgetreide · ✘ als Lampenöl für den Leuchtturm
-3. Nach einer Verwechslung: **Giftnotruf oder 112** anrufen, **kein Erbrechen auslösen**, keine Milch, und Pflanzenreste aufheben.
-   - Frage: Was tust du nach einer Verwechslung mit Attich?
-   - ✔ Giftnotruf anrufen und Pflanzenreste aufheben · ✘ abwarten bis morgen · ✘ viel Milch trinken
+1. Aus den Früchten gewann man früher **Farbe**. Färben ist etwas anderes als essen: Auch als Farbquelle bleibt die Pflanze **giftig**.
+   - Frage: Wofür nutzte man die Früchte früher?
+   - ✔ zum Färben · ✘ als Brotgetreide · ✘ zum Süßen von Brei
+2. Seit der Antike galt er als **Heilpflanze**. Heute wird er **kaum noch** genutzt, und Beeren können **Erbrechen und Durchfall** auslösen. Alte Rezepte nicht nachmachen. Mehr dazu erfährst du in der Heilkunde.
+   - Frage: Sollte man alte Attich-Rezepte heute nachkochen?
+   - ✔ Nein, die Pflanze kann vergiften. · ✘ Ja, alte Rezepte sind immer sicher. · ✘ Ja, wenn man sie doppelt süßt.
+3. In alten Schriften gehen die Namen **durcheinander**: Der Attich hieß lateinisch **ebulus**, manchmal aber auch **sambucus** wie der Holunder. Bei alten Rezepten erst klären, **welche Pflanze** gemeint ist.
+   - Frage: Was ist bei alten Holunder-Rezepten zu klären?
+   - ✔ welche Pflanze wirklich gemeint ist · ✘ bei welchem Mond gekocht wurde · ✘ welche Farbe der Kochtopf hatte
 
-Quellen: Spektrum Lexikon „Sambucus ebulus“ (Volksmedizin, Färbemittel); gartenjournal.net „Zwergholunder“; BfR „Giftpflanzen: Wie kann man sich schützen?“.
+Quellen: Spektrum Lexikon „Sambucus ebulus“ (Färbemittel, Antike); Wikipedia „Zwerg-Holunder“ (Namen, heutige Nutzung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Merksatz für Kinder: **„Holunder ohne Holz bleibt stehen.“**
-   - Frage: Welcher Merksatz hilft beim Attich?
-   - ✔ Holunder ohne Holz bleibt stehen. · ✘ Holunder ohne Holz ist der süßeste. · ✘ Jeder Holunder ist gleich.
-2. Am besten zeigt man **beide Pflanzen draußen** nebeneinander oder auf Bildern. So lernt man den Unterschied sicher.
-   - Frage: Wie lernen Kinder den Unterschied am besten?
-   - ✔ beide Pflanzen zusammen ansehen und vergleichen · ✘ beide kosten · ✘ nur den Namen auswendig lernen
-3. Er muss **nicht ausgerottet** werden: Wild darf er wachsen, man **erntet ihn nur nicht**.
-   - Frage: Was machst du mit Zwergholunder am Waldrand?
-   - ✔ wachsen lassen und nicht ernten · ✘ überall ausreißen · ✘ als Saft einkochen
+1. Das feinste Merkmal sind die **Nebenblätter**: Unten am Blattstiel sitzen **auffällige, gesägte Blättchen**, die wie kleine Laubblätter aussehen.
+   - Frage: Was sitzt beim Attich auffällig am Grund des Blattstiels?
+   - ✔ gesägte Nebenblätter wie kleine Laubblätter · ✘ spitze holzige Dornen · ✘ runde rote Honigdrüsen aus Wachs
+2. Die Staubbeutel sind **erst rot, später schwarz**, und die Blüten duften nach **Bittermandel**. Die Stiele im Fruchtstand werden zur Reife **violett bis purpurrot**.
+   - Frage: Wie duften die Blüten des Zwergholunders?
+   - ✔ nach Bittermandel · ✘ nach Zitrone · ✘ gar nicht, nach nichts
+3. Er stammt aus wärmeren Gegenden: Seine natürliche Nordgrenze liegt etwa in **Mitteldeutschland**. In England oder Schweden wurde er **eingeschleppt**.
+   - Frage: Wo ist der Zwergholunder ursprünglich zu Hause?
+   - ✔ im Süden bis etwa Mitteldeutschland · ✘ in Nordskandinavien · ✘ in Südamerika
 
-Quellen: Universität Wien, Infoblatt Holunder (Vergleich Staude und Strauch); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“.
+Quellen: Wikipedia „Zwerg-Holunder“ (Nebenblätter, Blüte, Fruchtstand, Verbreitung).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

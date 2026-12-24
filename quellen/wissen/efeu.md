@@ -41,55 +41,55 @@ Quellen: waldwissen.net „Efeu, der immergrüne Kletterer“; NABU „Herbstlic
 Quellen: waldwissen.net „Efeu“; Utopia „Ist Efeu giftig?“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine späten Blüten sind **wichtiges Futter** für Bienen, Wespen, Fliegen und Falter im Herbst.
-   - Frage: Warum ist blühender Efeu wertvoll?
-   - ✔ Er gibt Insekten spät im Jahr Futter. · ✘ Er vertreibt alle Bienen. · ✘ Er blüht, wenn alles andere auch blüht.
-2. Die Beeren ernähren **Amseln, Drosseln und Stare** im späten Winter. Für Vögel sind sie Futter, für uns Gift.
-   - Frage: Wer frisst Efeubeeren im Winter?
-   - ✔ Amseln, Drosseln und Stare · ✘ Kinder · ✘ niemand
-3. „Efeu **saugt** den Baum aus“ ist **falsch**. Er ist **kein Schmarotzer**: Seine Haftwurzeln halten nur fest und dringen nicht ins Holz ein.
-   - Frage: Saugt Efeu den Baum aus?
-   - ✔ Nein, er hält sich nur daran fest. · ✘ Ja, er trinkt den Saft. · ✘ Ja, er frisst die Wurzeln.
+1. „Efeu **saugt** den Baum aus“ ist **falsch**. Er ist **kein Schmarotzer**: Seine Haftwurzeln halten nur fest, Wasser holt er **selbst aus dem Boden**.
+   - Frage: Woher bekommt Efeu am Baum sein Wasser?
+   - ✔ mit eigenen Wurzeln aus dem Boden · ✘ aus dem Saft des Baumes · ✘ nur aus den Haftwurzeln im Holz
+2. Seine Herbstblüten ernähren **Bienen, Wespen, Schwebfliegen** und Falter wie den **Admiral**. Auch **Marienkäfer** holen dort Nektar, wenn die Blattläuse knapp werden.
+   - Frage: Was holen Marienkäfer im Herbst am Efeu?
+   - ✔ Nektar aus den Blüten · ✘ Holz für ihre Nester · ✘ Salz von den Haftwurzeln
+3. Die Beeren reifen erst **gegen Winterende**. Dann fressen sie **Amsel, Star, Rotkehlchen, Mönchsgrasmücke** und Gartenrotschwanz und säen den Efeu aus.
+   - Frage: Warum sind Efeubeeren für Vögel so wertvoll?
+   - ✔ Sie reifen, wenn das Futter knapp ist. · ✘ Sie reifen mitten im Sommer im Überfluss. · ✘ Sie sind das ganze Jahr grün und süß.
 
-Quellen: waldwissen.net „Efeu“; NABU „Herbstlicher Lebensspender“.
+Quellen: waldwissen.net „Efeu, der immergrüne Kletterer“ und „Efeu an Waldbäumen“; NABU „Herbstlicher Lebensspender“; Wikipedia „Gemeiner Efeu“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Beim **Zurückschneiden** trägt man **Handschuhe**: Der Saft kann die Haut reizen, sogar mit Blasen.
+1. Beim **Zurückschneiden** trägt man **Handschuhe**: Der Stoff **Falcarinol** in den Blättern kann die Haut röten, sogar mit Blasen.
    - Frage: Warum trägt man beim Efeuschneiden Handschuhe?
-   - ✔ Der Saft kann die Haut reizen. · ✘ Die Blätter sind eiskalt. · ✘ Efeu gibt elektrische Schläge.
-2. Bei **Hautkontakt** wäscht man mit **lauwarmem Wasser und milder Seife** und fasst sich nicht in die Augen.
-   - Frage: Was tust du nach Hautkontakt mit Efeusaft?
-   - ✔ lauwarm mit Seife waschen, nicht in die Augen fassen · ✘ Augen reiben · ✘ Saft antrocknen lassen
-3. An **gesunden Mauern** ist Efeu nützlich. An **Dächern, Schiefer und Rollladenkästen** kann er **Schäden** machen, dort hält man ihn kurz.
-   - Frage: Wo sollte man Efeu kurz halten?
-   - ✔ an Dächern und Rollladenkästen · ✘ an jedem Baum · ✘ auf dem Waldboden
+   - ✔ Ein Stoff in den Blättern reizt die Haut. · ✘ Die Blätter sind eiskalt. · ✘ Efeu gibt elektrische Schläge.
+2. An **heiler Mauer** schützt Efeu vor Regen und starken Temperaturwechseln. An **rissigem Putz**, Verkleidungen oder **Dämmplatten** sprengt und beschwert er: dort gehört er nicht hin.
+   - Frage: An welcher Wand ist Efeu ungeeignet?
+   - ✔ an rissigem Putz und Dämmplatten · ✘ an einer festen, heilen Ziegelmauer · ✘ an einem massiven Steinwall
+3. Bedroht er die **Krone eines kleinen Baumes**, schneidet man ihn nur **oben am Kronenansatz** zurück. Alles abreißen ist unnötig, und die plötzlich besonnte Rinde kann **Sonnenbrand** bekommen.
+   - Frage: Wie rettet man eine kleine Baumkrone vor Efeu?
+   - ✔ ihn am Kronenansatz zurückschneiden · ✘ den Baum fällen und neu pflanzen · ✘ Dünger an den Stamm streichen
 
-Quellen: Utopia „Ist Efeu giftig?“ (Handschuhe, Hautkontakt); waldwissen.net „Efeu“ (Gebäude).
+Quellen: Utopia „Ist Efeu giftig?“ (Falcarinol, Handschuhe); Wikipedia „Gemeiner Efeu“ (Fassaden); waldwissen.net „Efeu an Waldbäumen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus Efeu**blättern** macht man **Hustenmittel**. Das sind **geprüfte Arzneien** aus der Apotheke. Selbst Tee oder Saft kochen ist **gefährlich**.
-   - Frage: Wie nutzt man Efeu gegen Husten richtig?
-   - ✔ nur als fertiges Mittel aus der Apotheke · ✘ Beeren zu Saft kochen · ✘ Blätter frisch kauen
-2. Aus Efeublättern kann man ein einfaches **Waschmittel** ansetzen, denn sie enthalten **Saponine**, die schäumen. Danach gut spülen und Handschuhe tragen.
+1. Alte Meinung: **„Efeu erwürgt die Bäume.“** Geprüft: Meist ist das **nicht belegt**. Bei **jungen oder kleinen** Bäumen kann er aber die Krone **überschatten**, sodass sie sterben.
+   - Frage: Wann kann Efeu einem Baum wirklich schaden?
+   - ✔ wenn er eine kleine Krone überschattet · ✘ immer schon beim ersten Trieb am Stamm · ✘ sobald er die erste Beere trägt
+2. Aus Efeublättern kann man ein einfaches **Waschmittel** ansetzen, denn sie enthalten **Saponine**, die schäumen. Dabei Handschuhe tragen, gut spülen und kein Küchengeschirr nehmen.
    - Frage: Warum kann man mit Efeublättern waschen?
-   - ✔ Sie enthalten schäumende Saponine. · ✘ Sie enthalten Sand. · ✘ Sie sind aus Seife.
-3. Efeu kann **sehr alt** werden, mehrere **hundert Jahre**. Einen alten, dicken Efeustamm durchtrennt man nicht leichtfertig.
-   - Frage: Wie alt kann Efeu werden?
-   - ✔ mehrere hundert Jahre · ✘ nur ein Jahr · ✘ genau fünf Jahre
+   - ✔ Sie enthalten schäumende Saponine. · ✘ Sie enthalten feinen Sand. · ✘ Sie sind von Natur aus aus Seife.
+3. Gärtner-Kniff: Stecklinge von **blühenden Zweigen** (mit ungelappten Blättern) wachsen als **aufrechter Strauch** und klettern nicht. So bekommt man Insektenfutter **ohne Kletterer**.
+   - Frage: Was wächst aus einem Steckling vom blühenden Zweig?
+   - ✔ ein aufrechter Strauch, der nicht klettert · ✘ eine besonders schnelle Kletterranke · ✘ ein Baum mit essbaren Früchten
 
-Quellen: NABU „Herbstlicher Lebensspender“ (Hustenlöser); Utopia „Ist Efeu giftig?“ (Saponine, Waschmittel); waldwissen.net „Efeu“ (Alter).
+Quellen: waldwissen.net „Efeu an Waldbäumen“; Utopia „Ist Efeu giftig?“ (Saponine, Seife aus Blättern); Wikipedia „Gemeiner Efeu“ (Stecklinge der Altersform).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Blühenden Efeu** schneidet man nicht, damit Insekten und Vögel Futter haben.
-   - Frage: Was tust du mit blühendem Efeu?
-   - ✔ stehen lassen und nicht schneiden · ✘ sofort abschneiden · ✘ mit Gift besprühen
-2. Im dichten Efeu **brüten** und verstecken sich Vögel wie Zaunkönig und Zilpzalp. Er ist ein **Zuhause**, kein Unkraut.
-   - Frage: Was bietet dichter Efeu den Vögeln?
-   - ✔ Verstecke und Nistplätze · ✘ Trinkwasser · ✘ eine Rutschbahn
-3. Zu Kindern sagt man: **Efeu schauen wir an, gegessen wird nichts davon.**
-   - Frage: Was sagst du Kindern über Efeu?
-   - ✔ anschauen, aber nichts essen · ✘ Die Beeren sind Bonbons. · ✘ Nur die Blätter darf man kauen.
+1. Die **Efeu-Seidenbiene** sammelt fast nur Efeupollen und fliegt erst im **September und Oktober**. Sie nistet im **offenen, trockenen Boden**, auch in Sandkästen, und ist friedlich.
+   - Frage: Wo nistet die Efeu-Seidenbiene?
+   - ✔ in offenem, trockenem Boden · ✘ hoch in hohlen Eichenästen · ✘ unter Wasser im Uferschlamm
+2. Efeu kann sich **nicht selbst bestäuben**: Der Blütenstaub muss von **einer anderen Efeupflanze** kommen. Dafür braucht er die Insekten.
+   - Frage: Was braucht Efeu, damit Beeren entstehen?
+   - ✔ Blütenstaub von einer anderen Efeupflanze · ✘ nur den eigenen Blütenstaub · ✘ einen strengen Frost während der Blüte
+3. Uralter Efeu wird **mehrere hundert Jahre** alt, der Stamm in Ausnahmen bis **1 Meter** dick. ⚠ Ihn ohne guten Grund zu entfernen, kann verboten sein, etwa wenn geschützte Vögel darin nisten.
+   - Frage: Was ist vor dem Entfernen eines alten Efeus zu prüfen?
+   - ✔ ob geschützte Tiere darin nisten · ✘ ob er nachts leuchtet · ✘ ob der Baum ihn selbst abwirft
 
-Quellen: NABU „Herbstlicher Lebensspender“; waldwissen.net „Efeu“; BfR „Giftpflanzen“.
+Quellen: wildbienen.de „Efeu-Seidenbiene“; NABU Baden-Württemberg Faltblatt „Wildbiene des Jahres 2023“; Wikipedia „Gemeiner Efeu“; waldwissen.net „Efeu, der immergrüne Kletterer“ und „Efeu an Waldbäumen“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

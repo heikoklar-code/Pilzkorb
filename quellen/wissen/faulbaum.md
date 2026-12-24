@@ -41,55 +41,55 @@ Quellen: SDW-Steckbrief „Faulbaum“; Naturschutzbund Österreich „Faulbaum�
 Quellen: SDW-Steckbrief „Faulbaum“; BayCEER „Frangula alnus“; NaturaDB „Rhamnus cathartica“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die **Raupen des Zitronenfalters** leben von seinen Blättern, außer ihm fast nur noch am Kreuzdorn.
-   - Frage: Welcher Falter braucht den Faulbaum für seine Raupen?
-   - ✔ der Zitronenfalter · ✘ der Ligusterschwärmer · ✘ die Kleidermotte
-2. Die lange Blütezeit gibt **Bienen und anderen Insekten** über Monate Nahrung.
-   - Frage: Warum ist der Faulbaum für Insekten wertvoll?
-   - ✔ Er blüht über mehrere Monate. · ✘ Er blüht nur eine Nacht. · ✘ Er hat gar keine Blüten.
-3. **Vögel** fressen die Früchte und verbreiten die Samen. Was Vögel vertragen, ist für uns noch lange nicht essbar.
-   - Frage: Vögel fressen die Beeren. Was heißt das für uns?
-   - ✔ Gar nichts, für uns bleiben sie giftig. · ✘ Dann sind sie auch für uns essbar. · ✘ Dann sind sie nur morgens giftig.
+1. Seine Blätter sind Raupenfutter für gleich **drei Falter**: **Zitronenfalter**, **Faulbaum-Bläuling** und **Brombeer-Zipfelfalter**. Wer den Strauch stehen lässt, hilft allen dreien.
+   - Frage: Welche Falter brauchen den Faulbaum für ihre Raupen?
+   - ✔ Zitronenfalter, Faulbaum-Bläuling, Brombeer-Zipfelfalter · ✘ Tagpfauenauge, Admiral, Kleiner Fuchs · ✘ Totenkopfschwärmer, Ligusterschwärmer, Weinschwärmer
+2. Er blüht von Mai oft **bis in den August**. So finden Bienen, Hummeln, kleine Schlupfwespen und Käfer auch dann Nahrung, wenn andere Sträucher **längst verblüht** sind.
+   - Frage: Warum ist der Faulbaum im Hochsommer für Insekten wichtig?
+   - ✔ Er blüht noch, wenn viele Sträucher fertig sind. · ✘ Er bietet ihnen dann warme Höhlen zum Schlafen. · ✘ Seine alten Blätter tropfen süßen Saft.
+3. Die Früchte reifen nach und nach und fallen erst zwischen **September und Dezember** ab. **Drosseln und Fasane** tragen die Samen fort, unter dem Strauch wächst zusätzlich reichlich Nachwuchs.
+   - Frage: Wie verbreitet sich der Faulbaum?
+   - ✔ Vögel tragen die Samen fort, viele keimen auch darunter. · ✘ Der Wind trägt die Samen an kleinen Flügeln davon. · ✘ Die Früchte platzen und schleudern die Samen weg.
 
-Quellen: Naturschutzbund Österreich „Faulbaum“; Utopia „Faulbaum“; NABU „Frühlingsbote mit eingebautem Frostschutz“.
+Quellen: Naturschutzbund Österreich „Strauch des Monats: Faulbaum“; Wikipedia „Faulbaum“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. In der Küche hat der Faulbaum **keinen Platz**. Sein Nutzen liegt draußen: Futter für Falter, Bienen und Vögel.
-   - Frage: Was macht man in der Küche mit Faulbaumbeeren?
-   - ✔ nichts, sie sind giftig · ✘ Marmelade · ✘ Saft für Kinder
-2. Früchte und Rinde dienten als **Naturfarbe** für Stoffe, von goldgelb bis rotbraun.
-   - Frage: Wofür nutzte man Früchte und Rinde außer als Arznei?
-   - ✔ zum Färben von Stoffen · ✘ zum Süßen von Brot · ✘ als Kaffee
-3. Wegen seiner Vorliebe für Feuchte eignet er sich zum **Befestigen von Böschungen** und für nasse Gartenecken.
-   - Frage: Wo pflanzt man einen Faulbaum sinnvoll?
-   - ✔ an Böschungen und feuchten Ecken · ✘ im Sandkasten · ✘ im Gemüsebeet
+1. Faulbaum hält mit seinen Wurzeln **feuchte Böschungen** fest. Er mag frische bis **wechselfeuchte, saure** Böden, **stehendes Wasser** dagegen nicht.
+   - Frage: Welcher Platz passt zum Faulbaum?
+   - ✔ eine feuchte Böschung mit saurem Boden · ✘ ein Tümpel, in dem die Wurzeln dauernd stehen · ✘ ein trockenes Kiesdach in voller Sonne
+2. Wild **frisst** den Faulbaum **nicht** ab. Rehböcke und Hirsche **fegen** aber daran, das heißt: Sie reiben ihr Geweih oder Gehörn an den Stämmchen.
+   - Frage: Was macht Wild am Faulbaum?
+   - ✔ Es frisst ihn nicht, fegt aber daran. · ✘ Es frisst ihn kahl bis auf den Boden. · ✘ Es gräbt seine Wurzeln als Winterfutter aus.
+3. Der Zitronenfalter legt seine Eier **schon im zeitigen Frühjahr** an die Blätter, gern an die Unterseite. Darum schneidet man den Strauch **nicht im Frühling** zurück.
+   - Frage: Warum schneidet man den Faulbaum nicht im Frühling?
+   - ✔ Dann sitzen schon Falter-Eier daran. · ✘ Dann ist sein Holz besonders hart. · ✘ Dann sind die Früchte schon reif.
 
-Quellen: Naturschutzbund Österreich „Faulbaum“; Utopia „Faulbaum“; gartenjournal.net „Faulbaum giftig“.
+Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Monats: Faulbaum“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Er hieß **„Pulverholz“**: Aus seiner Holzkohle machte man feines **Schießpulver**.
-   - Frage: Warum hieß der Faulbaum auch Pulverholz?
-   - ✔ Seine Holzkohle diente für Schießpulver. · ✘ Sein Holz zerfällt von selbst zu Staub. · ✘ Man machte daraus Waschpulver.
-2. Die getrocknete, **lange gelagerte** Rinde ist ein altes **Abführmittel**. **Frische Rinde** führt zu heftigem Erbrechen. Darum nur fertige Mittel aus der Apotheke, nie selbst schälen.
-   - Frage: Was gilt für die Rinde als Abführmittel?
-   - ✔ nur fertig aus der Apotheke, frisch ist sie giftig · ✘ frisch gekaut wirkt sie am besten · ✘ als Tee für kleine Kinder
-3. Hat jemand davon gegessen: **Giftnotruf oder 112**, etwas Wasser oder Tee geben, **keine Milch, kein Erbrechen auslösen**, Pflanzenreste mitnehmen.
-   - Frage: Was tust du nach dem Verschlucken von Faulbaum?
-   - ✔ Giftnotruf anrufen, kein Erbrechen auslösen · ✘ viel Milch trinken · ✘ abwarten ohne zu fragen
+1. Er hieß **„Pulverholz“**: Seine Holzkohle hat **sehr wenig Asche** und war darum für **Schwarzpulver** begehrt.
+   - Frage: Warum war Faulbaum-Kohle so begehrt für Schießpulver?
+   - ✔ Sie hinterlässt sehr wenig Asche. · ✘ Sie brennt auch unter Wasser weiter. · ✘ Sie riecht angenehm nach Harz.
+2. Mit **Früchten und Rinde** färbte man Stoffe und Haare, von **goldgelb bis rotbraun**. Die Pflanze ist giftig, darum nimmt man dafür Geschirr, das **nicht zum Kochen** dient.
+   - Frage: Welche Farben gewann man aus dem Faulbaum?
+   - ✔ Goldgelb bis Rotbraun · ✘ Himmelblau bis Violett · ✘ Schneeweiß bis Silbergrau
+3. Vorsicht bei alten Namen: Auch die **Traubenkirsche** wird mancherorts **„Faulbaum“** genannt. Sie hat **hängende weiße Blütentrauben**, der echte Faulbaum nur kleine grünliche Blüten.
+   - Frage: Welche Pflanze kann mit „Faulbaum“ auch gemeint sein?
+   - ✔ die Traubenkirsche · ✘ die Stechpalme · ✘ die Winterlinde
 
-Quellen: SDW-Steckbrief „Faulbaum“; Apotheken Umschau „Faulbaum“; gartenjournal.net „Faulbaum giftig“. Beigabe: Den Namen hat er vom leicht fauligen Geruch der Rinde.
+Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Monats: Faulbaum“; NaturaDB „Prunus padus“ (auch Faulbaum genannt); SDW-Steckbrief „Traubenkirsche“. Beigabe: Den Namen hat er vom leicht fauligen Geruch der Rinde.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein Faulbaum in der Hecke ist eine **Kinderstube für Zitronenfalter**. Ihn stehen zu lassen hilft dem Falter.
-   - Frage: Wie hilfst du dem Zitronenfalter?
-   - ✔ einen Faulbaum pflanzen oder stehen lassen · ✘ alle Raupen absammeln · ✘ den Strauch im Frühling roden
-2. Findest du **angefressene Blätter**, ist das kein Schaden, sondern oft eine Raupe, die hier groß wird. Nicht spritzen.
-   - Frage: Was tust du bei Raupenfraß am Faulbaum?
-   - ✔ in Ruhe lassen · ✘ mit Gift spritzen · ✘ den Strauch abschneiden
-3. Seine Zweige **brechen leicht**. Beim Ansehen biegt und knickt man sie nicht.
-   - Frage: Wie gehst du mit den Zweigen um?
-   - ✔ vorsichtig, sie brechen leicht · ✘ kräftig ziehen · ✘ zum Klettern benutzen
+1. Kenner zählen die **Blattadern**: Von der Mittelader gehen meist **7 bis 9 Paare** ab, der Rand bleibt glatt.
+   - Frage: Wie viele Paare Seitenadern hat ein Faulbaumblatt meist?
+   - ✔ etwa 7 bis 9 · ✘ nur 1 bis 2 · ✘ über 30
+2. Die Raupen des **Faulbaum-Bläulings** leben oft mit **Ameisen** zusammen: Sie geben einen **zuckrigen Saft** ab, die Ameisen schützen sie dafür vor Feinden.
+   - Frage: Was bekommen Ameisen von den Bläulings-Raupen?
+   - ✔ zuckrigen Saft, und sie schützen die Raupen dafür · ✘ frische Blattstücke für ihren Pilzgarten · ✘ die Eier der Raupen als Futter
+3. Frisches Holz zeigt zwei Farben: außen **gelblich-weiß**, im Kern **gelbrot bis rot**. Daran erkennen Holzkundige ihn auch ohne Blätter.
+   - Frage: Wie sieht das Holz des Faulbaums im Querschnitt aus?
+   - ✔ außen gelblich-weiß, innen gelbrot · ✘ außen schwarz, innen grün · ✘ durchgehend blaugrau
 
-Quellen: Naturschutzbund Österreich „Faulbaum“; NABU „Frühlingsbote mit eingebautem Frostschutz“.
+Quellen: SDW-Steckbrief „Faulbaum“; BUND Rheinland-Pfalz „Faulbaum-Bläuling“; Wikipedia „Faulbaum“.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

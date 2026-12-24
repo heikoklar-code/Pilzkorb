@@ -41,55 +41,55 @@ Quellen: LWF Aktuell 147 „Traubenholunder“ (Verbreitung, Kahlflächen, Boden
 Quellen: LWF Aktuell 147 „Traubenholunder“ (Mark, Blüte, meist 5 Blättchen); LWF Wissen 17 „Vogelbeere: Porträt“ (9 bis 19 Fiedern).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er ist ein **Pionier**: Auf Kahlflächen schützt er den Boden vor praller Sonne und davor, **weggeschwemmt** zu werden.
+1. Er ist ein **Pionier** auf Sturm- und Borkenkäferflächen: Er beschattet den nackten Boden und bremst, dass Regen **Erde und Nährstoffe wegschwemmt**.
    - Frage: Was bewirkt der Rote Holunder auf einer Kahlfläche?
-   - ✔ Er schützt den Boden. · ✘ Er vergiftet den Boden für immer. · ✘ Er verhindert jeden neuen Wald.
-2. Sein Laub **verrottet leicht** und verbessert den Boden. Später können unter Birken, Weiden und Ebereschen wieder **Buche und Tanne** nachwachsen.
-   - Frage: Was passiert mit seinem Laub?
-   - ✔ Es verrottet leicht und verbessert den Boden. · ✘ Es bleibt jahrzehntelang liegen. · ✘ Es wird zu Stein.
-3. Für **Vögel** ist er wichtiges Futter, vor allem im Bergland. Sie scheiden die Kerne wieder aus und **säen** ihn so weiter. Was Vögel fressen, ist darum noch lange **nicht für uns** essbar.
-   - Frage: Vögel fressen die roten Beeren. Sind sie dann für uns essbar?
-   - ✔ Nein, das sagt nichts über Menschen. · ✘ Ja, was Vögel fressen ist immer sicher. · ✘ Ja, aber nur im Juli.
+   - ✔ Er schützt Boden und Nährstoffe. · ✘ Er vergiftet den Boden für Bäume. · ✘ Er trocknet die Fläche völlig aus.
+2. Unter ihm und nach ihm kommen **Birke, Aspe, Salweide und Vogelbeere**. In deren lichtem Schatten wachsen dann wieder **Buche und Tanne** auf.
+   - Frage: Welche Bäume wachsen am Ende wieder auf?
+   - ✔ Buche und Tanne · ✘ Palme und Zypresse · ✘ Apfel und Birne
+3. Für Vögel ist er ein Festmahl: **47 Arten** wurden an den Früchten gezählt, besonders wichtig ist er für das **Rotkehlchen**. Die Kerne kommen heil wieder heraus und werden so **ausgesät**.
+   - Frage: Welcher Vogel ist besonders auf den Roten Holunder angewiesen?
+   - ✔ das Rotkehlchen · ✘ der Mäusebussard · ✘ die Stockente
 
-Quellen: LWF Aktuell 147 „Traubenholunder“ (Pionierart, Bodenschutz, Streu, Vögel, Verbreitung der Kerne).
+Quellen: LWF Aktuell 147 „Traubenholunder“; waldwissen.net „Der Traubenholunder“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Erfahrene machen aus dem **entkernten, gut erhitzten** Saft Gelee. Die Kerne müssen **vollständig** heraus. Fachleute sehen das verschieden: Die bayerische Forstanstalt nennt die Früchte auch gekocht **ungenießbar**.
+1. Erfahrene machen aus dem **entkernten, gut erhitzten** Saft Gelee. Die Kerne müssen **vollständig** heraus. Fachleute sehen das verschieden: ⚠ Die bayerische Forstanstalt nennt die Früchte auch gekocht **ungenießbar**.
    - Frage: Was wäre für ein Gelee aus Rotem Holunder unbedingt nötig?
    - ✔ alle Kerne entfernen und gut erhitzen · ✘ die Kerne mahlen und mitkochen · ✘ die Beeren roh pressen
-2. Am **Schwarzen** Holunder gibt es alles, was man für Saft braucht, und er ist viel einfacher. Wer unsicher ist, ob ein Holunder rot oder schwarz wird, **wartet auf die Reife**.
-   - Frage: Welchen Holunder nimmst du für Saft?
-   - ✔ den Schwarzen, ganz reif und gekocht · ✘ den Roten, roh gepresst · ✘ jeden, den ich finde
-3. Wer die Beeren trotzdem berührt oder mit Kindern unterwegs ist, erklärt: **Rot ist hier kein Zeichen für reif und lecker.** Kinder nicht davon naschen lassen.
-   - Frage: Was erklärst du Kindern über die roten Beeren?
-   - ✔ Nicht naschen, sie sind giftig. · ✘ Rot heißt reif und lecker. · ✘ Eine Handvoll ist gesund.
+2. Gegenüber dem Schwarzen Holunder hat er viel **weniger Zucker** (etwa 6 statt 17 Prozent) und viel **mehr Fett** (etwa 23 statt 3 Prozent). Ein gleichwertiger **Ersatz** ist er also nicht.
+   - Frage: Wie unterscheiden sich die Früchte von denen des Schwarzen Holunders?
+   - ✔ viel weniger Zucker, viel mehr Fett · ✘ viel mehr Zucker, gar kein Fett · ✘ genau gleich in Zucker und Fett
+3. Waldbesitzer **nutzen ihn als Helfer**: Nach einem Sturm muss man ihn nicht roden. Er bereitet den Boden für den **nächsten Wald** vor.
+   - Frage: Was tut ein kluger Waldbesitzer mit ihm nach einem Sturm?
+   - ✔ ihn als Helfer für den neuen Wald stehen lassen · ✘ ihn sofort restlos ausreißen · ✘ ihn mit Kalk kräftig düngen
 
-Quellen: gartenjournal.net „Roter Holunder giftig“ (Kerne entfernen, Erhitzen); LWF Aktuell 147 „Traubenholunder“ (auch nach dem Abkochen nicht genießbar).
+Quellen: gartenjournal.net „Roter Holunder giftig“ (Kerne, Erhitzen); LWF Aktuell 147 „Traubenholunder“ (Inhaltsstoffe nach Pfeifer 2017, auch gekocht nicht genießbar); waldwissen.net „Der Traubenholunder“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „Kochen macht **jeden** Holunder sicher“ ist ein **gefährlicher Irrtum**. Beim Roten Holunder bleiben die **Kerne** ein Problem.
    - Frage: Macht Kochen jeden Holunder sicher?
-   - ✔ Nein, beim Roten bleiben die Kerne giftig. · ✘ Ja, jede Beere wird durch Kochen gut. · ✘ Ja, wenn man Zucker dazugibt.
-2. Hat jemand davon gegessen und fühlt sich schlecht: **Giftnotruf** oder Arzt anrufen. **Kein Erbrechen auslösen** und **keine Milch** geben.
-   - Frage: Was tust du bei Beschwerden nach roten Holunderbeeren?
-   - ✔ Giftnotruf anrufen, kein Erbrechen auslösen · ✘ viel Milch trinken · ✘ Salzwasser geben, damit er sich übergibt
-3. Ein paar Schlucke **Wasser oder Tee** sind als erste Hilfe richtig. **Pflanzenreste aufheben**, damit die Fachleute wissen, was es war.
-   - Frage: Was hebst du nach einer Vergiftung auf?
-   - ✔ Reste der Pflanze zum Zeigen · ✘ nichts, alles wegwerfen · ✘ nur ein Foto vom Himmel
+   - ✔ Nein, beim Roten bleiben die Kerne ein Problem. · ✘ Ja, jede Beere wird durch Kochen gut. · ✘ Ja, wenn man Zucker dazugibt.
+2. „Was **Vögel** fressen, vertragen auch wir“ ist **falsch**. Das Rotkehlchen lebt gut von den Beeren, Menschen bekommen davon **Erbrechen und Durchfall**.
+   - Frage: Was taugt die alte Regel „Was Vögel fressen, ist essbar“?
+   - ✔ nichts, Vögel vertragen anderes als wir · ✘ sie gilt immer bei roten Beeren · ✘ sie gilt, wenn es Singvögel sind
+3. Wer in alten Büchern liest: **Trauben-Holunder** und **Hirsch-Holunder** meinen den **Roten**. Ein Rezept für „Holunder“ gilt **nicht** automatisch für ihn.
+   - Frage: Welcher Name meint den Roten Holunder?
+   - ✔ Trauben-Holunder · ✘ Flieder-Holunder · ✘ Schwarz-Holunder
 
-Quellen: LWF Aktuell 147 „Traubenholunder“; gartenjournal.net „Roter Holunder giftig“; BfR „Giftpflanzen: Wie kann man sich schützen?“ (erste Hilfe). Beigabe: Weil Rotkehlchen die Beeren so gern fressen, hieß er auch „Rotkehlchenbeere“.
+Quellen: LWF Aktuell 147 „Traubenholunder“; gartenjournal.net „Roter Holunder giftig“; waldwissen.net „Der Traubenholunder“. Beigabe: Im Erzgebirge und Frankenwald heißt er „Rotkehlchenbaum“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Weil er **Vögeln** Futter gibt, lässt man ihn an Waldrändern und auf Kahlflächen **stehen**.
-   - Frage: Was tust du mit einem Roten Holunder am Waldrand?
-   - ✔ stehen lassen, als Futter für Vögel · ✘ abholzen, weil er giftig ist · ✘ alle Beeren abreißen und wegwerfen
-2. Zum Weitergeben reicht eine Eselsbrücke: **Rot, aufrecht, braunes Mark: stehen lassen.**
-   - Frage: Welche drei Zeichen nennst du beim Roten Holunder?
-   - ✔ rote Beeren, aufrechte Büschel, braunes Mark · ✘ blaue Beeren, hängende Dolden, weißes Mark · ✘ gelbe Beeren, Dornen, Nadeln
-3. **Zweige abzubrechen**, nur um das Mark zu sehen, ist nicht nötig. Ein kleiner abgefallener Zweig oder ein sauberer Schnitt an **einer** Stelle genügt.
-   - Frage: Wie prüfst du das Mark schonend?
-   - ✔ nur an einem kleinen Zweig nachsehen · ✘ den ganzen Strauch zerbrechen · ✘ den Stamm fällen
+1. Auch **ohne Früchte** erkennt man ihn: Die jungen Triebe sind **rötlich-violett** und die Knospen **rund**. Beim Schwarzen Holunder sind die Triebe grün und die Knospen länglich.
+   - Frage: Wie sehen die Knospen des Roten Holunders aus?
+   - ✔ rund, an rötlich-violetten Trieben · ✘ lang und spitz, an grünen Trieben · ✘ schwarz und klebrig, an weißen Trieben
+2. Die meisten Pflanzenfresser-Insekten **meiden** ihn, wohl wegen **Sambunigrin**, einem Stoff, der **Blausäure** abgeben kann. Eine Ausnahme ist die Raupe des **Holunderspanners**, eines Nachtfalters.
+   - Frage: Welche Raupe frisst trotzdem am Holunder?
+   - ✔ die des Holunderspanners · ✘ die des Kohlweißlings · ✘ die des Zitronenfalters
+3. Hängen **einzelne Beeren zu früh rot** im Büschel, kann ein **kleiner Käfer** dahinterstecken: Seine Larve lebt im Kern und löst eine **Notreife** aus.
+   - Frage: Was kann verfrüht rote Beeren auslösen?
+   - ✔ eine Käferlarve im Kern · ✘ der erste Vollmond im Mai · ✘ zu viel Regen in der Nacht
 
-Quellen: LWF Aktuell 147 „Traubenholunder“ (Vogelnährgehölz); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“.
+Quellen: LWF Aktuell 147 „Traubenholunder“ (Triebe, Knospen, Sambunigrin); waldwissen.net „Der Traubenholunder“ (Holunderspanner, Käfer Heterhelus).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

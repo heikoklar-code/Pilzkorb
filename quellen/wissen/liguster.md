@@ -41,55 +41,55 @@ Quellen: SDW-Steckbrief „Liguster“ (RP Freiburg); NaturaDB „Ligustrum vulg
 Quellen: NaturaDB „Ligustrum vulgare“ (Blätter, Rispen, wintergrün); SDW-Steckbrief „Liguster“; gartenjournal.net „Heidelbeere: giftige Doppelgänger“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. **Vögel** fressen die Beeren im Herbst und Winter. Für sie sind sie nicht giftig.
-   - Frage: Für wen sind Ligusterbeeren Futter?
-   - ✔ für viele Vögel · ✘ für Kinder · ✘ für Pferde
-2. Die Blüten sind Nahrung für **Bienen und Falter**. Die Raupen des **Ligusterschwärmers** fressen sogar die Blätter.
-   - Frage: Welcher große Falter trägt den Liguster im Namen?
-   - ✔ der Ligusterschwärmer · ✘ der Zitronenfalter · ✘ der Admiral
+1. Seine Beeren bleiben lange hängen und werden oft **erst im Spätwinter** gefressen. **20 Vogelarten** wurden dabei beobachtet, zum Beispiel Amsel, Singdrossel und Gimpel.
+   - Frage: Wann sind Ligusterbeeren für Vögel besonders wertvoll?
+   - ✔ im Spätwinter, wenn wenig anderes da ist · ✘ nur im Juni während der Blüte · ✘ gar nicht, Vögel meiden sie
+2. An den Blättern fressen der **Ligusterschwärmer**, ein Nachtfalter mit **9 bis 12 cm** Spannweite, und mehrere **Spanner-Raupen**. Wer eine große Raupe findet, **lässt sie sitzen**.
+   - Frage: Wie groß wird die Spannweite des Ligusterschwärmers?
+   - ✔ etwa 9 bis 12 cm · ✘ etwa 1 bis 2 cm · ✘ etwa 40 bis 50 cm
 3. Für **Pferde, Rinder und Schafe** kann er sehr gefährlich sein. Schnittgut gehört darum **nicht auf die Weide**.
    - Frage: Wohin gehört Heckenschnitt vom Liguster nicht?
-   - ✔ auf die Weide zu Pferden oder Schafen · ✘ auf den Kompost · ✘ auf einen Totholzhaufen
+   - ✔ auf die Weide zu Pferden oder Schafen · ✘ auf einen abgezäunten Häckselplatz · ✘ auf einen Totholzhaufen
 
-Quellen: Utopia „Ist Liguster giftig?“ (Vögel, Bienen, Schmetterlinge); NaturaDB (Ligusterschwärmer); DocCheck Flexikon (Pferde, Rinder, Schafe).
+Quellen: Wikipedia „Gewöhnlicher Liguster“ (Vögel, Raupen); DocCheck Flexikon „Gewöhnlicher Liguster“ (Weidetiere).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Beim **Schneiden** trägt man **Handschuhe**, denn der Saft kann die Haut reizen (Liguster-Ekzem).
-   - Frage: Warum trägt man beim Liguster-Schneiden Handschuhe?
-   - ✔ Der Saft kann die Haut reizen. · ✘ Die Äste sind glühend heiß. · ✘ Die Blätter stechen wie Nadeln.
-2. Sein **Holz ist sehr hart** und wurde zum **Schnitzen und Drechseln** genutzt.
-   - Frage: Wofür eignet sich das harte Ligusterholz?
-   - ✔ zum Schnitzen und Drechseln · ✘ für Zuckerstangen · ✘ als Schwamm
-3. Als **Hecke** ist er beliebt: Er verträgt **starken Schnitt** und bleibt lange belaubt.
-   - Frage: Warum ist Liguster eine gute Hecke?
-   - ✔ Er verträgt Schnitt und bleibt lange belaubt. · ✘ Er wächst nie nach. · ✘ Er braucht gar kein Licht.
+1. Beim **Schneiden** trägt man **Handschuhe und lange Ärmel**: Der Saft kann einen Ausschlag auslösen, das **Liguster-Ekzem**.
+   - Frage: Was schützt beim Liguster-Schneiden?
+   - ✔ Handschuhe und lange Ärmel · ✘ eine Sonnenbrille allein · ✘ barfuß und kurze Ärmel
+2. Er verträgt **starken Schnitt** und eignet sich für Formhecken. Zwischen **1. März und 30. September** sind aber nur **schonende Pflegeschnitte** erlaubt, starkes Zurückschneiden gehört in den Winter.
+   - Frage: Wann darf man eine Hecke stark zurückschneiden?
+   - ✔ von Oktober bis Februar · ✘ nur im Juni und Juli · ✘ mitten in der Brutzeit im Mai
+3. Sein **Holz** ist außergewöhnlich **hart und zäh** und glatt. Es taugt zum **Drechseln, Schnitzen** und für **Werkzeuggriffe**.
+   - Frage: Wofür eignet sich Ligusterholz?
+   - ✔ für Werkzeuggriffe und Schnitzarbeit · ✘ für leichte Flöße · ✘ als weicher Zunder zum Stopfen
 
-Quellen: NaturaDB (Handschuhe, Schnitt); DocCheck Flexikon (Ekzem); SDW-Steckbrief „Liguster“ (Holz, Hecke).
+Quellen: NaturaDB „Ligustrum vulgare“ (Hautschutz, Schnitt); DocCheck Flexikon (Ekzem); Bundesnaturschutzgesetz § 39 Abs. 5; Wikipedia „Gewöhnlicher Liguster“ (Holz).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Stecklinge** von etwa **20 cm** Länge, im Herbst oder Winter in die Erde gesteckt, wachsen meist an. So hat man seit jeher Hecken vermehrt.
-   - Frage: Wie vermehrt man Liguster einfach?
-   - ✔ etwa 20 cm lange Stecklinge in die Erde stecken · ✘ die Beeren braten · ✘ Blätter trocknen
-2. Früher nahm man Liguster als **Mittel im Mund und Hals**. Heute **nicht mehr**, er ist giftig.
-   - Frage: Nutzt man Liguster heute noch als Hausmittel?
-   - ✔ Nein, er ist giftig. · ✘ Ja, als Saft für Kinder. · ✘ Ja, als Tee jeden Morgen.
-3. Hat ein Kind viele Beeren gegessen oder fühlt sich schlecht: **Giftnotruf** anrufen, etwas Wasser trinken lassen, **kein Erbrechen auslösen**.
-   - Frage: Was tust du, wenn ein Kind viele Ligusterbeeren gegessen hat?
-   - ✔ Giftnotruf anrufen, Wasser geben, kein Erbrechen auslösen · ✘ Salzwasser geben · ✘ abwarten ohne zu fragen
+1. Die biegsamen **jungen Ruten** nahm man für **Korbarbeiten**.
+   - Frage: Was machte man aus jungen Ligusterruten?
+   - ✔ Körbe flechten · ✘ Nägel schmieden · ✘ Kerzen ziehen
+2. Mit den reifen Beeren färbte man **Wolle tiefblau**, meist nach einer **Beize**: Die Wolle wird vorher in Salzen vorbereitet, damit die Farbe hält. Ein Färbebuch aus dem **15. Jahrhundert** nennt das.
+   - Frage: Wozu dient die Beize beim Färben?
+   - ✔ damit die Farbe auf der Wolle hält · ✘ damit die Beeren essbar werden · ✘ damit die Wolle länger wächst
+3. Weil das Holz so fest ist, hieß er auch **„Beinholz“** (Bein bedeutet Knochen). Daraus machte man **Holznägel für Schuhe** und **Stangen im Weinbau**.
+   - Frage: Warum hieß der Liguster auch „Beinholz“?
+   - ✔ Sein Holz ist hart wie Knochen. · ✘ Man schnitzte daraus Holzbeine für Tische. · ✘ Er wächst so hoch wie ein Bein.
 
-Quellen: NaturaDB (Stecklinge); DocCheck Flexikon (frühere Anwendung); BfR „Giftpflanzen: Wie kann man sich schützen?“. Beigabe: Er heißt auch Rainweide oder Tintenbeere.
+Quellen: Wikipedia „Gewöhnlicher Liguster“ (Korbruten, Färben, Färbebüchlein Cgm 317, Holz, Namen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Zwischen **1. März und 30. September** darf man Hecken **nicht stark zurückschneiden**, weil Vögel brüten. Ein schonender Pflegeschnitt ist erlaubt.
-   - Frage: Wann ist der starke Heckenschnitt verboten?
-   - ✔ von März bis September · ✘ nur an Weihnachten · ✘ nie
-2. **Heimischer Liguster** in einer gemischten Hecke gibt Vögeln **Nistplätze und Futter**.
-   - Frage: Was bringt eine Liguster-Hecke den Vögeln?
-   - ✔ Nistplätze und Futter · ✘ nur Lärm · ✘ Wasser zum Baden
-3. Wo **kleine Kinder** spielen, pflanzt man besser **keinen** Liguster oder lässt sie nicht allein daran.
-   - Frage: Was bedenkst du bei einer Hecke am Spielplatz?
-   - ✔ Kinder könnten giftige Beeren essen. · ✘ Liguster zieht Haie an. · ✘ Die Hecke macht Kinder unsichtbar.
+1. Der ähnliche **Ovalblättrige Liguster** steht in vielen Gärten. Bei ihm liegt die **breiteste Stelle** des Blattes **näher am Stiel**, beim heimischen etwa in der **Mitte**.
+   - Frage: Wo ist das Blatt des heimischen Ligusters am breitesten?
+   - ✔ etwa in der Mitte · ✘ ganz an der Spitze · ✘ direkt am Blattstiel
+2. Der Beerensaft ist ein **Säure-Anzeiger**: Mit **Kalk oder Pottasche** (also basisch) wird er **blau**, mit anderen Zusätzen rot bis purpurn. Färber lenkten so den Ton.
+   - Frage: Welche Farbe bekommt der Saft mit Kalk oder Pottasche?
+   - ✔ blau · ✘ gelb · ✘ weiß
+3. Die Samen keimen besser, wenn sie **Frost** abbekommen haben. Wer Liguster aus Samen zieht, sät darum **vor dem Winter** draußen aus.
+   - Frage: Was fördert die Keimung der Ligustersamen?
+   - ✔ Frost · ✘ Backofenhitze · ✘ völlige Trockenheit
 
-Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (Schnittverbot); Utopia „Ist Liguster giftig?“.
+Quellen: Wikipedia „Gewöhnlicher Liguster“ (Ovalblättriger Liguster, Saftfarbe, Keimung).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
