@@ -14,7 +14,7 @@ Serie154 batch_6b2cd3598a008190a758a593e7ca148b, Serie155 batch_6b2cd35a63f48190
 
 ## Muster "Forelle blau" (Konzept Zubereiten lernen)
 `python3 quellen/werkstatt/kochbuch/muster/bauen.py ZIEL.html` baut eine eigene Probierseite (noch nicht im Spiel).
-9 Bilder fehlen: `quellen/prompts/Serie160_Prompt.txt` (erst nach Freigabe bestellen).
+Die 9 Bilder aus Serie 160 liegen in `motive/`.
 
 ## Weitere Gerichte nach dem Muster (Vorgabe des Nutzers, 24.12.2026)
 - Ein Strang je Gruppe von Gerichten; der Nutzer gibt jede Gruppe einzeln zum Start frei.
