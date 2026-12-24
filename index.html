@@ -1721,7 +1721,7 @@ Object.assign(WX,{
 [...Object.keys(KT),'wildschwein','luchs','hermelin','haselmaus','waldmaus','biber','fischotter','kleiber','uhu','graureiher'].forEach(k=>S[k]=`<svg viewBox="0 0 80 80">${MOTIV(k)}</svg>`);
 EMPTY.push('Die Erde ist aufgewühlt. Hier hat ein Wildschwein nach Futter gesucht.','Ein angeknabberter Pilzstiel. Die feinen Zahnspuren stammen von einer Maus.','Unter einem alten Pilz krabbeln winzige Maden. Das sind Larven der Pilzmücke. Madige Pilze lässt man stehen.');
 // Waldfunde und Vorräte: Bilder statt Zeichnungen
-Object.entries({blatt:'v_laub',zapfen:'kiefer_zapfen',eichel:'eichl',buchecker:'bueckr',wurm:'regenwurm',erde:'erde_gut',feather:'eichelhaeher_feder',kaeferle:'moos_kaefer',wuehle:'wildschwein_wuehle',knabber:'birkenpilz_stiel',maden:'steinpilz',trpilz:'stein_trocken',pulver:'pilzpulver',glas:'einweckglas',b_salweide:'salweide'}).forEach(([k,f])=>S[k]=MOTIV(f).replace(/^/,'<svg viewBox="0 0 80 80">')+'</svg>');
+Object.entries({blatt:'v_laub',zapfen:'kiefer_zapfen',eichel:'eichl',buchecker:'bueckr',wurm:'regenwurm',erde:'erde_gut',feather:'eichelhaeher_feder',kaeferle:'moos_kaefer',wuehle:'wildschwein_wuehle',knabber:'pilzstiel_angeknabbert',maden:'pilz_madig',trpilz:'stein_trocken',pulver:'pilzpulver',glas:'einweckglas',b_salweide:'salweide'}).forEach(([k,f])=>S[k]=MOTIV(f).replace(/^/,'<svg viewBox="0 0 80 80">')+'</svg>');
 Object.assign(EIC,{[EMPTY[EMPTY.length-3]]:'wuehle',[EMPTY[EMPTY.length-2]]:'knabber',[EMPTY[EMPTY.length-1]]:'maden'});
 // Spielerin oder Spieler: Das Mädchenbild wird benutzt, sobald es da ist
 {const bub=S.me,img=new Image();let da=false;img.onload=()=>{da=true};img.src='img/motive/me_maedchen.webp';
@@ -2441,7 +2441,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-23r37';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
+const VER='2026-12-24r38';$('verTxt').textContent='Version vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
