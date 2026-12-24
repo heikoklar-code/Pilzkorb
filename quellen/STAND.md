@@ -41,5 +41,5 @@ Zuletzt geändert: 24.12.2026
 - Kochbuch-Gruppe C6 liegt in der Werkstatt; alle Bilder sind drin, noch nicht im Spiel.
 
 
-- 24.12.2026: Auch die 155 älteren Arten sind in den Stufen 4 bis 7 vertieft (AUFTRAG_Vertiefung2.md). 268 ⚠-Stellen in den Stufen 4 bis 7 aller 195 Arten. Noch nicht neu ins Spiel eingebaut.
+- 24.12.2026: Auch die 155 älteren Arten sind in den Stufen 4 bis 7 vertieft (AUFTRAG_Vertiefung2.md). 268 ⚠-Stellen in den Stufen 4 bis 7 aller 195 Arten. Eingebaut mit Paket r45. Offen in der Naturkunde: Arten für Stufe 6 und 7 (je 40).
 - Kochbuch-Gruppe C5 liegt fertig mit Bildern in der Werkstatt (6 Gerichte), noch nicht ins Spiel eingebaut.
