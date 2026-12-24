@@ -11,3 +11,10 @@
 ## Heilkunde (24.12.2026)
 - Wasserbad (Karte im Muster Ringelblumensalbe)
 - Blüten trocknen; durch ein Tuch seihen; Tropfprobe; in Tiegel abfüllen
+
+## Gruppe B: Fleisch (24.12.2026)
+- Fleisch in Stücke schneiden bzw. würfeln; in Portionen anbraten; mit Flüssigkeit ablöschen
+- Zwiebel schneiden; Pilze putzen und schneiden
+- Brötchen einweichen und Hackteig kneten; Laib formen
+- Braten einreiben; Braten begießen; Häute entfernen; Beize ansetzen; Soße binden
+- Gargrad prüfen (anschneiden, Thermometer, Gabelprobe)
