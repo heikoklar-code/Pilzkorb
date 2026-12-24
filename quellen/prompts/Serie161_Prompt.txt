@@ -1,0 +1,24 @@
+Erstelle 20 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_barschteig_bereit.png: Auf einem Holzbrett und daneben liegen bereit: zwei rohe Flussbarsche, eine Schale Mehl, ein Ei, ein Krug Milch, ein Schälchen Salz, eine Flasche Öl, eine leere gusseiserne Pfanne. Keine Hände
+2. k5_barschteig_filet.png: Zwei Hände schneiden mit einem schmalen Messer das Filet flach an der Mittelgräte von einem rohen Flussbarsch ab, die Klinge zeigt von den Fingern weg. Fast ohne Blut
+3. k5_barschteig_ruehren.png: Zwei Hände rühren mit einem Schneebesen einen glatten hellen Backteig in einer blau gemusterten Keramikschüssel. Kein Fisch
+4. k5_barschteig_kalt.png: Blick schräg von oben in eine gusseiserne Pfanne: blasse, weiche, fettig glänzende Fischfilets im Teig liegen in ruhigem Öl ohne jede Blase. Keine Hände
+5. k5_salzkruste_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine rohe ausgenommene Bachforelle, eine große Schale grobes Salz, zwei Eier, eine Zitrone, ein kleines Bündel Sauerklee, ein leeres dunkles Backblech. Keine Hände
+6. k5_salzkruste_masse.png: Zwei Hände mischen in einer großen Keramikschüssel grobes Salz mit Eiweiß zu einer feuchten Masse, die wie nasser Sand aussieht. Kein Fisch
+7. k5_salzkruste_ofen.png: Eine feste weiße Salzhaube in Fischform auf einem dunklen Backblech, an den Rändern leicht goldbraun, leichter Dampf. Vom Fisch ist nichts zu sehen. Keine Hände
+8. k5_salzkruste_luecke.png: Eine Forelle auf einem dunklen Backblech ist nur schlecht mit grobem Salz bedeckt, mit großen Lücken, durch die die Haut zu sehen ist. Keine Hände
+9. k5_fischblatt_bereit.png: Auf einem Holzbrett und daneben liegen bereit: eine rohe ausgenommene Bachforelle, große Wirsingblätter, ein Bündel Bärlauchblätter, ein Stück Butter, ein Schälchen Salz, eine Rolle Küchengarn. Keine Hände
+10. k5_fischblatt_fuellen.png: Zwei Hände legen Bärlauchblätter und Butterstücke in den geöffneten Bauch einer rohen Bachforelle auf einem Holzbrett
+11. k5_fischblatt_gar.png: Ein aufgeschlagenes Päckchen aus dunkel gegarten Wirsingblättern mit durchtrenntem Garn, darin eine gegarte Forelle, an einer Stelle mit der Gabel geöffnet, das Fleisch ist weiß. Keine Hände
+12. k5_fischblatt_folie.png: Eine rohe Forelle, in dünne durchsichtige Plastikfolie gewickelt, liegt neben glühender Holzkohle, die Folie schrumpft und schmilzt an einer Ecke. Keine Hände
+13. k5_fischsuppe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: zwei rohe Rotaugen, ein roher Flussbarsch, Möhren, Lauch, Sellerie, eine Zwiebel, ein Schälchen Salz, ein kleines Bündel Sauerklee, ein leerer cremefarbener Suppentopf und ein feines Sieb. Keine Hände
+14. k5_fischsuppe_ausloesen.png: Zwei Hände lösen mit einem schmalen Messer das Fleisch von einem geschuppten rohen Fisch auf einem Holzbrett, daneben liegen helle Filetstücke. Fast ohne Blut
+15. k5_fischsuppe_kochen.png: Blick schräg von oben in einen Topf mit heller Brühe: Fischgräten, Fischköpfe ohne Kiemen, Möhren, Lauch und Zwiebel, nur kleine Bläschen. Eine Hand schöpft mit einem Löffel etwas Schaum ab
+16. k5_fischsuppe_sprudeln.png: Blick schräg von oben in einen cremefarbenen Suppentopf: die Suppe kocht wild sprudelnd, die weißen Fischstücke zerfallen in Fetzen. Keine Hände
+17. k5_hechtkl_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein roher Hecht, ein Ei, ein Kännchen Sahne, ein Krug klare Brühe, ein Schälchen Salz, junge Brennnesselspitzen, eine Grätenzange, zwei Löffel. Keine Hände
+18. k5_hechtkl_ruehren.png: Zwei Hände rühren mit einem Holzlöffel Ei und Sahne in fein gehacktes rohes weißes Fischfleisch in einer blau gemusterten Keramikschüssel
+19. k5_hechtkl_nessel.png: Eine Hand hebt mit einer Schaumkelle dunkelgrüne blanchierte Brennnesseln aus einem Topf mit dampfendem Wasser
+20. k5_hechtkl_sprudeln.png: Blick schräg von oben in einen dunkelblauen Topf: die Brühe kocht wild sprudelnd, die Fischklößchen zerfallen in Flocken. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 20 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie161_Pilzkorb.zip

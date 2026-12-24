@@ -1,0 +1,162 @@
+{
+ "name": "Fisch im Blatt",
+ "dauer": "Etwa 50 Minuten · für eine Person",
+ "oma": "Nimm nur Blätter, die du sicher kennst und die man essen kann. Nicht jedes große Blatt im Wald ist ein Teller.",
+ "lob": "Sauber gewickelt. Das riecht schon gut.",
+ "bereit": {
+  "zutaten": "1 Forelle, Bärlauch, große Kohlblätter, Butter, Salz, Küchengarn",
+  "geraete": "Topf, Zange, Messer, Brett, Grillzange oder Backblech"
+ },
+ "bilder": {
+  "fertig": "fisch_im_blatt",
+  "bereit": "k5_fischblatt_bereit",
+  "innen": "k5_forelleblau_innen",
+  "blaetter": "k5_fischblatt_blaetter",
+  "fuellen": "k5_fischblatt_fuellen",
+  "wickeln": "k5_fischblatt_wickeln",
+  "glut": "k5_fischblatt_glut",
+  "gar": "k5_fischblatt_gar",
+  "folie": "k5_fischblatt_folie"
+ },
+ "schritte": [
+  {
+   "b": [
+    "blaetter"
+   ],
+   "was": [
+    "Kohlblatt in heißem Wasser"
+   ],
+   "t": "Die Kohlblätter kurz in heißes Wasser legen, bis sie weich sind.",
+   "m": "Die Blätter lassen sich biegen, ohne zu brechen.",
+   "w": "Die dicke Rippe in der Mitte schneidest du flach ab.",
+   "a": "Vorsicht, heißes Wasser. Nimm eine Zange."
+  },
+  {
+   "b": [
+    "innen"
+   ],
+   "was": [
+    "Forelle wird ausgespült"
+   ],
+   "t": "Die Forelle ausnehmen, waschen und salzen.",
+   "m": "Der Bauch ist sauber.",
+   "w": "Salz auch innen.",
+   "a": "Die Gallenblase nicht verletzen, sonst schmeckt der Fisch bitter."
+  },
+  {
+   "b": [
+    "fuellen"
+   ],
+   "was": [
+    "Bärlauch und Butter in den Bauch"
+   ],
+   "t": "Bärlauch und Butter in den Bauch geben.",
+   "m": "Die Blätter riechen beim Reiben nach Knoblauch.",
+   "w": "Ein paar Blätter reichen.",
+   "a": "Bärlauch kann man mit Maiglöckchen und Herbstzeitlose verwechseln. Beide sind giftig."
+  },
+  {
+   "b": [
+    "wickeln"
+   ],
+   "was": [
+    "Fisch wird gewickelt und gebunden"
+   ],
+   "t": "Den Fisch in die Blätter wickeln und binden.",
+   "m": "Vom Fleisch schaut nichts heraus, das Paket hält beim Anheben.",
+   "w": "Zwei Lagen Blätter sind besser als eine."
+  },
+  {
+   "b": [
+    "glut",
+    "gar"
+   ],
+   "was": [
+    "Paket am Rand der Glut",
+    "aufgeschlagenes Paket mit garem Fisch"
+   ],
+   "t": "Am Rand der Glut oder im Ofen bei 200 Grad gar werden lassen, etwa 25 bis 30 Minuten.",
+   "m": "Die äußeren Blätter sind dunkel. Das Fleisch ist weiß und geht leicht von der Gräte.",
+   "w": "Nicht mitten ins Feuer. Der Rand der Glut reicht.",
+   "a": "Ist das Fleisch innen noch glasig, wickel es wieder ein."
+  }
+ ],
+ "zutaten": [
+  "Forelle",
+  "Bärlauch",
+  "große Kohlblätter",
+  "Butter",
+  "Salz",
+  "Küchengarn"
+ ],
+ "falsch": [
+  "Zeitungspapier",
+  "Plastikfolie",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Die Blätter sind noch steif. Was machst du?",
+   "o": [
+    {
+     "b": "wickeln",
+     "t": "trotzdem wickeln",
+     "n": "Steife Blätter brechen beim Wickeln."
+    },
+    {
+     "b": "blaetter",
+     "t": "kurz in heißes Wasser",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Womit wickelst du den Fisch ein?",
+   "o": [
+    {
+     "b": "folie",
+     "t": "Plastikfolie",
+     "n": "Folie schmilzt in der Glut und gehört nicht ans Essen."
+    },
+    {
+     "b": "wickeln",
+     "t": "Kohlblätter",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wohin kommt das Paket?",
+   "o": [
+    {
+     "t": "mitten in die Flammen",
+     "n": "Dort verbrennt es außen und bleibt innen roh."
+    },
+    {
+     "t": "an den Rand der Glut",
+     "r": 1
+    },
+    {
+     "t": "in kaltes Wasser",
+     "n": "So wird nichts gar."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass der Fisch gar ist?",
+  "o": [
+   {
+    "t": "Das Fleisch ist weiß und geht leicht von der Gräte"
+   },
+   {
+    "t": "Die Blätter sind noch hellgrün",
+    "n": "Dann war das Paket kaum heiß."
+   },
+   {
+    "t": "Das Garn ist gerissen",
+    "n": "Das sagt nichts über den Fisch."
+   }
+  ]
+ }
+}

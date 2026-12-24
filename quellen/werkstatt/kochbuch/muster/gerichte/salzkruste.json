@@ -1,0 +1,160 @@
+{
+ "name": "Forelle in der Salzkruste",
+ "dauer": "Etwa 1 Stunde · für eine Person",
+ "oma": "Keine Sorge, so salzig wie es aussieht, wird er nicht. Die Haut hält das Salz draußen.",
+ "lob": "Saftig und nicht versalzen. So muss das.",
+ "bereit": {
+  "zutaten": "1 Forelle, grobes Salz, 2 Eiweiß, Zitrone, Sauerklee",
+  "geraete": "Messer, Brett, Küchentuch, Schüssel, Backblech, Holzlöffel, Topflappen"
+ },
+ "bilder": {
+  "fertig": "fisch_salzkruste",
+  "bereit": "k5_salzkruste_bereit",
+  "innen": "k5_forelleblau_innen",
+  "fuellen": "k5_salzkruste_fuellen",
+  "masse": "k5_salzkruste_masse",
+  "einpacken": "k5_salzkruste_einpacken",
+  "ofen": "k5_salzkruste_ofen",
+  "aufklopfen": "k5_salzkruste_aufklopfen",
+  "luecke": "k5_salzkruste_luecke"
+ },
+ "schritte": [
+  {
+   "b": [
+    "innen"
+   ],
+   "was": [
+    "Forelle wird ausgespült"
+   ],
+   "t": "Die Forelle ausnehmen, waschen und trocken tupfen.",
+   "m": "Der Bauch ist sauber, die Haut ist noch heil.",
+   "w": "Die Haut ist dein Schutz gegen das Salz. Lass sie ganz.",
+   "a": "Die Gallenblase nicht verletzen, sonst schmeckt der Fisch bitter."
+  },
+  {
+   "b": [
+    "fuellen"
+   ],
+   "was": [
+    "Bauch wird gefüllt"
+   ],
+   "t": "Sauerklee und Zitrone in den Bauch legen.",
+   "m": "Der Bauch lässt sich noch zuklappen.",
+   "w": "Klapp ihn gut zu, damit kein Salz hineinrieselt.",
+   "a": "Vom Sauerklee nur eine kleine Handvoll, er enthält viel Oxalsäure."
+  },
+  {
+   "b": [
+    "masse"
+   ],
+   "was": [
+    "Salz wird mit Eiweiß gemischt"
+   ],
+   "t": "Salz mit Eiweiß zu einer feuchten Masse rühren.",
+   "m": "Die Masse klebt zusammen wie nasser Sand.",
+   "w": "Für eine Forelle brauchst du gut ein Kilo grobes Salz und zwei Eiweiß."
+  },
+  {
+   "b": [
+    "einpacken"
+   ],
+   "was": [
+    "Fisch wird in Salz eingepackt"
+   ],
+   "t": "Den Fisch ganz damit einpacken.",
+   "m": "Nirgends schaut mehr Haut heraus.",
+   "w": "Drück das Salz fest an, dann wird es eine dichte Haube."
+  },
+  {
+   "b": [
+    "ofen",
+    "aufklopfen"
+   ],
+   "was": [
+    "Salzhaube im Ofen",
+    "Kruste wird aufgeklopft"
+   ],
+   "t": "Bei 200 Grad etwa 30 bis 40 Minuten backen, die Kruste aufklopfen und die Haut abziehen.",
+   "m": "Die Kruste ist hart. Das Fleisch ist weiß und geht leicht von der Gräte.",
+   "w": "Lass sie noch ein paar Minuten stehen, bevor du klopfst.",
+   "a": "Die Kruste ist sehr heiß. Topflappen nehmen."
+  }
+ ],
+ "zutaten": [
+  "Forelle",
+  "grobes Salz",
+  "Eiweiß",
+  "Zitrone",
+  "Sauerklee"
+ ],
+ "falsch": [
+  "Zucker",
+  "Mehl",
+  "Senf"
+ ],
+ "fragen": [
+  {
+   "f": "Die Forelle ist gefüllt. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "ofen",
+     "t": "in den Ofen",
+     "n": "Noch nicht. Erst kommt die Salzhaube darum."
+    },
+    {
+     "b": "einpacken",
+     "t": "in Salz einpacken",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Welche Forelle ist richtig eingepackt?",
+   "o": [
+    {
+     "b": "luecke",
+     "t": "mit Lücken",
+     "n": "Durch die Lücken trocknet der Fisch aus."
+    },
+    {
+     "b": "einpacken",
+     "t": "rundum bedeckt",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wozu kommt Eiweiß ins Salz?",
+   "o": [
+    {
+     "t": "Damit der Fisch süß wird",
+     "n": "Eiweiß macht nichts süß."
+    },
+    {
+     "t": "Damit das Salz eine feste Kruste wird",
+     "r": 1
+    },
+    {
+     "t": "Damit die Haut blau wird",
+     "n": "Blau wird die Forelle mit Essigwasser, nicht hier."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum wird der Fisch in der Kruste nicht versalzen?",
+  "o": [
+   {
+    "t": "Die Haut hält das Salz draußen"
+   },
+   {
+    "t": "Das Salz verbrennt im Ofen",
+    "n": "Salz verbrennt nicht."
+   },
+   {
+    "t": "Die Zitrone frisst das Salz auf",
+    "n": "Das kann sie nicht."
+   }
+  ]
+ }
+}
