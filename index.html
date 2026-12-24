@@ -1135,7 +1135,7 @@ const wbNext=()=>{const w=wbSt(),c=w.cur;c.pick=null;
   save();hud()};
 const wbReady=()=>WB.kat.filter(([id])=>katOn(id)).every(([id])=>wbSt().et[id]);
 const wbUp=()=>{const w=wbSt(),k=wbCost();if(!wbReady()||st.know<k)return;st.know-=k;w.lv++;w.et={};w.dn={};st.score+=WBS;w.cur={ph:'stufe',kat:''};tune([523,659,784,1046]);save();hud()};
-const wbQuizHtml=()=>{const w=wbSt(),c=w.cur,head=`<b class="wqh">Stufen-Quiz bei deiner Oma${w.lv<7?` · Stufe ${w.lv+1}: ${wbN(w.lv)}`:''}</b>`;
+const wbQuizHtml=()=>{const w=wbSt();if(w.cur&&w.cur.L&&w.cur.L.length>WBR){w.cur=null;save()}const c=w.cur,head=`<b class="wqh">Stufen-Quiz bei deiner Oma${w.lv<7?` · Stufe ${w.lv+1}: ${wbN(w.lv)}`:''}</b>`;
   if(c&&(c.ph==='q'||c.ph==='nach')){const it=wbItem(c),p=WB.poi[it.p],x=p.s[(it.s||c.s)-1][it.i],kn=WB.kat.find(k=>k[0]===c.kat)[1],done=c.pick!=null;
     const r=wbRunden(c.kat);
     return `<div class="wq wbqz">${head}<p class="hn">Etappe <b>${kn}</b> · Runde ${r.akt} von ${r.n} · ${c.ph==='q'?`Frage ${c.n+1} von ${c.L.length} · ${c.ok} richtig`:`Nachprüfung · noch ${c.bad.length} ${c.bad.length===1?'Frage':'Fragen'}`}</p>`
