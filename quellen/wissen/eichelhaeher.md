@@ -80,16 +80,17 @@ Quellen: proQuercus und Schweizerische Zeitschrift für Forstwesen (unterstützt
 Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; Bayerischer Landtag, Drucksache 17/1429; Zobodat, Corax 13 (Diskussion um Bejagung von Rabenvögeln); Rheinpfalz „Der Eichelhäher ist der Wachposten des Waldes“; waldwissen.net „Markwart, der vorlaute Eichenpflanzer“; Bundesnaturschutzgesetz § 44 (Besitzverbot besonders geschützter Arten); Utopia „Vogelfeder mitnehmen: Ist das Sammeln verboten?“; heidelberg24 „Warum das Sammeln von Wildvogelfedern verboten ist“ (kein Urteil bekannt).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Eichelhäher braucht **alte Eichen und Buchen**, die viele Früchte tragen. Wo solche Bäume stehen bleiben, hat er Futter, und er sorgt im Gegenzug für den Nachwuchs des Waldes. Wald und Vogel helfen sich so gegenseitig.
-   - Frage: Warum gehören alte Eichen und der Eichelhäher zusammen?
-   - ✔ Die Eichen geben ihm Futter, und er pflanzt neue Eichen. · ✘ Er hackt Höhlen in die Eichen. · ✘ Die Eichen schützen ihn vor dem Regen, sonst nichts.
-2. Mit der Hähersaat wachsen Eichen auch in **Lücken und Nadelwäldern**. Viele Förster setzen darauf, um die Wälder **gemischter und vielfältiger** zu machen. Wer junge Eichen im Wald stehen lässt, hilft mit.
-   - Frage: Wie hilft der Eichelhäher, den Wald für die Zukunft stärker zu machen?
-   - ✔ Er bringt Eichen in Nadelwälder und macht sie gemischter. · ✘ Er fällt kranke Fichten. · ✘ Er düngt den Boden mit Federn.
-3. Ein einfacher Versuch für Kinder: Im Herbst **beobachten**, wohin ein Häher mit Eicheln fliegt, und im nächsten Frühling an solchen Stellen nach **Eichenkeimlingen** suchen. So versteht man, dass Tiere den Wald pflanzen.
-   - Frage: Wo findest du im Frühling oft junge Eichenkeimlinge?
-   - ✔ dort, wo Eichelhäher im Herbst Eicheln versteckt haben · ✘ nur in Blumentöpfen im Haus · ✘ nur direkt im Bach
+1. Der Häher **prüft sein Saatgut**: Er sortiert Eicheln genau durch und lässt schlechte liegen. Verstecke legt er einzeln an, oft **neben Stämmen oder Stümpfen**. Wer selbst Eicheln sät, nimmt ebenfalls nur **gesunde** ohne Löcher.
+   - Frage: Was macht der Eichelhäher mit schlechten Eicheln?
+   - ✔ Er lässt sie liegen. · ✘ Er versteckt sie besonders tief. · ✘ Er verfüttert sie zuerst an die Jungen.
+2. Er rechnet mit **Dieben**. Schaut ein stärkerer Häher zu, versteckt er sein Futter **weiter weg** von ihm. Kann der andere ihn nur **hören**, nimmt er eher leisen Sand als klappernden Kies. ⚠ Das zweite zeigte ein kleiner Versuch mit acht Vögeln.
+   - Frage: Was tut ein Häher, wenn ein anderer beim Verstecken zuschaut?
+   - ✔ Er versteckt das Futter weiter weg von ihm. · ✘ Er legt es dem anderen vor die Füße. · ✘ Er hört für immer auf zu verstecken.
+3. In der Balz **füttert das Männchen** das Weibchen. In Versuchen richtete es sich oft danach, worauf **sie** gerade Appetit hatte, auch wenn es selbst anderes wollte.
+   - Frage: Was zeigten Versuche beim Füttern unter Eichelhäher-Paaren?
+   - ✔ Das Männchen achtet oft darauf, was das Weibchen möchte. · ✘ Das Männchen gibt immer nur Reste ab. · ✘ Das Männchen versteckt sein Futter vor ihr.
 
-Quellen: quellen/wissen/eiche.md (Mastjahre, Habitatbäume); waldwissen.net „Markwart, der vorlaute Eichenpflanzer“; Schweizerische Zeitschrift für Forstwesen (Eichelhäher trägt maßgeblich zur Verjüngung und Ausbreitung der Eichenwälder bei); Wald und Holz NRW „Wer verbreitet Früchte und Samen im Wald? Eichhörnchen und Co.“ (Umweltbildung).
+Quellen: waldwissen.net „Markwart, der vorlaute Eichenpflanzer“ (Auswahl der Eicheln, Versteckorte); Studien zum Verstecken: Eichelhäher mit Zuschauern (PMC4891366) und mit Zuhörern, Shaw und Clayton (PMC3574300); Universität Cambridge, „Male Eurasian jays know that their female partners’ desires can differ from their own“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

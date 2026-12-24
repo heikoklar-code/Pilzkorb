@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Blaumeise“ (Lebensraum, Standvogel, Nest, Eier 
 Quellen: NABU „Vogelporträt Blaumeise“ (Gesang, Geschlechter); vorhandene Datei `kohlmeise.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie frisst **Insekten, Raupen und Spinnen**. Gerade ihre Jungen brauchen viele davon.
-   - Frage: Was füttern Blaumeisen vor allem ihren Jungen?
-   - ✔ Raupen, Insekten und Spinnen · ✘ nur Sonnenblumenkerne · ✘ nur Brot
-2. Sie nutzt **alte Höhlen**. Wer alte Bäume mit Löchern stehen lässt, hilft ihr und vielen anderen.
-   - Frage: Warum sind alte Bäume wichtig?
-   - ✔ Sie bieten Höhlen zum Brüten. · ✘ Sie halten den Regen ab. · ✘ Sie vertreiben alle Vögel.
-3. Sie ist Beute von **Sperber** und Katzen. Dichte **Sträucher** bieten Deckung.
-   - Frage: Was schützt Blaumeisen vor dem Sperber?
-   - ✔ dichte Sträucher als Deckung · ✘ eine kahle Rasenfläche · ✘ ein hohes, leeres Dach
+1. Die Jungen bekommen vor allem **Schmetterlingsraupen**, je nach Gegend etwa die Hälfte bis fast alles. Fehlen Raupen, füttern die Eltern Spinnen und Käfer. Ein Garten **ohne Insekten** ist darum ein schlechter Brutplatz.
+   - Frage: Was brauchen junge Blaumeisen vor allem?
+   - ✔ Raupen von Schmetterlingen · ✘ Sonnenblumenkerne aus dem Futterhaus · ✘ Brotkrumen und Haferflocken
+2. Sie legt meist **6 bis 12 Eier**, jeden Tag eins. Richtig gebrütet wird erst **nach dem letzten Ei**, und nur vom Weibchen. So schlüpfen die Jungen ungefähr gleichzeitig.
+   - Frage: Warum brütet das Weibchen erst nach dem letzten Ei richtig?
+   - ✔ Damit die Jungen etwa gleichzeitig schlüpfen. · ✘ Damit nur das erste Ei schlüpft. · ✘ Weil das Männchen sonst nicht brütet.
+3. Ihre wichtigsten Feinde sind der **Sperber** bei den Alten und der **Buntspecht** bei den Jungen im Nest. Dichte **Sträucher** geben Deckung. Vom **1. März bis 30. September** schneidet man sie nicht stark zurück.
+   - Frage: Wer plündert am ehesten ein Blaumeisennest?
+   - ✔ der Buntspecht · ✘ der Graureiher · ✘ die Ringeltaube
 
-Quellen: NABU „Vogelporträt Blaumeise“ und „Sperber“.
+Quellen: Austria-Forum „Blaumeise“ (Raupenanteil 45 bis 91 %, Gelege 6 bis 12, Brutbeginn nach dem letzten Ei, Sperber und Buntspecht); Bundesnaturschutzgesetz § 39 Absatz 5.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Nistkästen** mit kleinem Einflugloch (etwa **26 bis 28 mm**) sind ideal. Reinige sie **nach der Brut** im Herbst.
-   - Frage: Welches Einflugloch passt für die Blaumeise?
-   - ✔ etwa 26 bis 28 mm · ✘ etwa 10 cm · ✘ etwa 3 mm
-2. Große **Fensterscheiben** sind tödlich. **Markierungen** außen, dicht gesetzt, helfen. Einzelne Greifvogel-Aufkleber **reichen nicht**.
+1. **Nistkästen** mit einem Einflugloch von etwa **26 bis 28 mm** passen ihr, größere Vögel kommen nicht hinein. Ein **Metallring** um das Loch hält den Buntspecht ab.
+   - Frage: Welcher Nistkasten passt für die Blaumeise?
+   - ✔ Loch von 26 bis 28 mm mit Metallring · ✘ Loch von 6 cm ohne jeden Schutz · ✘ offener Kasten ohne Vorderwand
+2. Sitzen Blaumeisen **aufgeplustert**, matt und mit Atemnot da, kann es eine **ansteckende Krankheit** sein (Bakterium Suttonella). Bei mehr als einem kranken Vogel: Futter und Tränke **wegräumen**, frühestens nach **drei bis vier Wochen** neu beginnen, und beim NABU melden.
+   - Frage: Mehrere Meisen an deiner Futterstelle wirken krank. Was tust du?
+   - ✔ Futter und Tränke für Wochen wegräumen und melden · ✘ mehr Futter streuen, damit sie stärker werden · ✘ die Vögel einfangen und ins Haus holen
+3. Große **Scheiben** sind tödlich. Dicht gesetzte **Markierungen außen** helfen. Einzelne Greifvogel-Aufkleber reichen nicht.
    - Frage: Wie schützt du Vögel an Fenstern?
-   - ✔ mit dicht gesetzten Markierungen außen · ✘ mit einem einzigen Aufkleber · ✘ mit sauber geputzten Scheiben
-3. **Heimische Sträucher** und weniger Gift geben Raupen und damit Jungvögeln Nahrung.
-   - Frage: Was hilft Meisen im Garten am meisten?
-   - ✔ heimische Sträucher ohne Insektengift · ✘ Kieselsteine statt Pflanzen · ✘ viel Mäusegift
+   - ✔ mit dicht gesetzten Markierungen außen · ✘ mit einem einzigen Aufkleber in der Mitte · ✘ mit besonders sauber geputzten Scheiben
 
-Quellen: NABU Empfehlungen zu Nistkästen und Vogelschlag (allgemein). ⚠ Lochgröße: NABU nennt 26 bis 28 mm.
+Quellen: NABU Empfehlungen zu Nistkästen; NABU „Blaumeisensterben durch Suttonella“; NABU „Tipps gegen Vogelschlag an Glas“. ⚠ Lochgröße: NABU nennt 26 bis 28 mm.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Regel: **„Vögel mit Brot füttern.“** Falsch: Brot quillt und ist salzig. Besser **Körner, Fett, Nüsse** ohne Salz.
+1. Alter Brauch: **Vögeln Brot hinlegen.** Besser nicht: Brot quillt und ist salzig. Nimm **Körner, Fett und Nüsse** ohne Salz.
    - Frage: Was gibst du Vögeln im Winter?
-   - ✔ ungesalzene Körner und Fett · ✘ Brot und Chips · ✘ Reste aus der Pfanne
-2. Meisen lernten in England, **Milchflaschen-Deckel** zu öffnen. Das zeigt, dass Vögel **Neues lernen** und voneinander abschauen.
-   - Frage: Was zeigt das Öffnen der Milchflaschen?
-   - ✔ Meisen lernen voneinander. · ✘ Meisen trinken am liebsten nur Milch. · ✘ Meisen haben Hände.
-3. Alter Glaube: **„Die Meise kündigt Regen an.“** Prüfen: Vögel reagieren auf Wetter, aber für eine Vorhersage **verlässt man sich nicht** darauf.
-   - Frage: Kann man sich auf die Meise als Wetterbericht verlassen?
-   - ✔ Nein, eine Vorhersage ist das nicht. · ✘ Ja, sie irrt sich nie. · ✘ Ja, nur sonntags.
+   - ✔ ungesalzene Körner und Fett · ✘ Brot und salzige Chips · ✘ Reste aus der Bratpfanne
+2. Oft gehört: „Ein angefasster Jungvogel wird **verstoßen**, weil er nach Mensch riecht.“ Das **stimmt nicht**. Vögel stören sich nicht am Menschengeruch. Man darf einen Jungvogel also aus der Gefahr in einen Busch setzen.
+   - Frage: Darfst du einen Jungvogel von der Straße in den Busch setzen?
+   - ✔ Ja, die Eltern stört der Menschengeruch nicht. · ✘ Nein, dann füttern die Eltern nie wieder. · ✘ Nur mit dem Schnabel voller Brot.
+3. **Nistkästen putzt** man am besten im **Spätsommer**: ausfegen, ohne Putzmittel. So verschwinden alte Nester mit Flöhen und Milben, und in kalten Nächten können Meisen darin **schlafen**.
+   - Frage: Wann und wie reinigt man einen Nistkasten am besten?
+   - ✔ im Spätsommer ausfegen, ohne Putzmittel · ✘ im Mai mit Desinfektionsmittel · ✘ gar nie, altes Nest bleibt immer drin
 
-Quellen: NABU-Fütterungshinweise (allgemein); britische Milchflaschen-Beobachtung (bekannte Verhaltensforschung, Fisher und Hinde 1949). ⚠ Wetterregel nicht belegt.
+Quellen: NABU-Fütterungshinweise; NABU „Jungvogel gefunden“ (Menschengeruch stört nicht); NABU „Tipps für die Nistkastenreinigung“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Zähle Vögel bei der **„Stunde der Wintervögel“** vom NABU. So sieht man, wie es ihnen geht.
-   - Frage: Wie kannst du Fachleuten helfen?
-   - ✔ bei der Stunde der Wintervögel mitzählen · ✘ Vögel einfangen und wiegen · ✘ Nester ausräumen und zählen
-2. **Nester** sind geschützt. Hecken schneidet man nicht radikal in der **Brutzeit**.
-   - Frage: Wann schneidet man Hecken nicht radikal zurück?
-   - ✔ vom 1. März bis 30. September · ✘ nur an Feiertagen · ✘ nur im Januar
-3. Gib weiter: **Höhlen, Sträucher, Insekten** sind das Wichtigste für Meisen.
-   - Frage: Was braucht die Meise am meisten?
-   - ✔ Höhlen, Sträucher und Insekten · ✘ einen Käfig mit Stange · ✘ nur ein volles Futterhaus
+1. Für uns sehen Männchen und Weibchen fast gleich aus, für **Vögel nicht**: Sie sehen auch **UV-Licht**. Darin unterscheidet sich vor allem die **blaue Kappe**, und im Versuch wählten Weibchen die Männchen mit der **hellsten Kappe**.
+   - Frage: Warum erkennen Blaumeisen das Geschlecht besser als wir?
+   - ✔ Sie sehen auch UV-Licht, das die Kappe zurückwirft. · ✘ Sie können die Federn zählen. · ✘ Die Weibchen sind bei Nacht rot.
+2. Auf **Korsika** tragen Blaumeisen frische **Duftkräuter** ins Nest, zum Beispiel wilden Lavendel. Forscher fanden dann **weniger Bakterien** auf den Nestlingen, und die Jungen entwickelten sich besser.
+   - Frage: Was bewirken Duftkräuter im Nest der Blaumeisen auf Korsika?
+   - ✔ weniger Bakterien auf den Nestlingen · ✘ sie ersetzen das Futter der Jungen · ✘ sie machen die Eier größer
+3. Das **Alter** kann man sehen: Junge Blaumeisen haben am Kopf noch **blassgelbe** Stellen, wo die Alten **weiß** sind. So bleibt es bis in den Herbst.
+   - Frage: Woran erkennst du im Sommer eine junge Blaumeise?
+   - ✔ blassgelbe statt weiße Stellen am Kopf · ✘ ganz schwarzer Kopf ohne Weiß · ✘ roter Schnabel und rote Füße
 
-Quellen: NABU „Stunde der Wintervögel“; Bundesnaturschutzgesetz § 39 Abs. 5 und § 44.
+Quellen: Hunt u. a. (1998), Proceedings of the Royal Society B (UV-Reflexion der Kappe, Partnerwahl); Mennerat u. a., Studien an korsischen Blaumeisen (Duftpflanzen, Bakterien, Wachstum); Austria-Forum „Blaumeise“ (Jugendkleid).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

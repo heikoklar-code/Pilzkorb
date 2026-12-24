@@ -41,30 +41,30 @@ Quellen: NABU „Amsel“; Austria-Forum „Amsel“; Vogelwarte Sempach (vogelw
 Quellen: NABU „Drosseln im Vergleich“ und „Gartenvögel im Vergleich“; Wikipedia „Star (Vogel)“, „Wasseramsel“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Auf dem Rasen hüpft sie, bleibt stehen und hält den **Kopf schief**. So sucht sie mit Augen und Ohren nach **Regenwürmern**.
-   - Frage: Warum hält die Amsel auf dem Rasen den Kopf schief?
-   - ✔ Sie sucht nach Regenwürmern. · ✘ Sie ist müde. · ✘ Sie will den anderen etwas zeigen.
-2. Sieht sie eine Katze, warnt sie laut mit **„tix tix tix“**. Auch andere Vögel verstehen diese Warnung.
-   - Frage: Was bedeutet das laute „tix tix tix“ der Amsel?
-   - ✔ Sie warnt vor einer Gefahr, zum Beispiel einer Katze. · ✘ Sie ruft ihre Jungen zum Essen. · ✘ Sie freut sich über Sonne.
+1. Die Amsel hat **zwei verschiedene Warnungen**. Ein scharfes, schnelles **„tix, tix“** ruft andere Vögel herbei, um zum Beispiel eine **Katze oder Elster** gemeinsam zu bedrängen. Ein hohes, dünnes **„ssiih“** warnt meist vor Gefahr **aus der Luft**.
+   - Frage: Eine Amsel ruft hoch und dünn „ssiih“. Wo ist die Gefahr meist?
+   - ✔ in der Luft, zum Beispiel ein Greifvogel · ✘ im Boden, zum Beispiel ein Maulwurf · ✘ im Wasser, zum Beispiel ein Hecht
+2. Ihr Gesang ist **teils angeboren, teils gelernt**. Viele Teile übernimmt ein junges Männchen vom **Vater und von Nachbarn**, manches ahmt es von anderen Vögeln nach. Darum singt nicht jede Amsel gleich.
+   - Frage: Warum klingt nicht jede Amsel gleich?
+   - ✔ Sie lernt Teile des Liedes von anderen und ahmt nach. · ✘ Ihr Lied ist bei allen starr angeboren. · ✘ Nur die Weibchen erfinden neue Lieder.
 3. Im Herbst frisst sie **Beeren** wie Holunder und Eberesche. Die Samen verbreitet sie mit dem Kot. So pflanzt sie neue Sträucher.
    - Frage: Wie hilft die Amsel, neue Sträucher zu pflanzen?
-   - ✔ Sie frisst Beeren und verbreitet die Samen. · ✘ Sie gräbt Löcher für Samen. · ✘ Sie trägt Zweige ins Nest.
+   - ✔ Sie frisst Beeren und verbreitet die Samen. · ✘ Sie gräbt Löcher für die Samen. · ✘ Sie trägt blühende Zweige ins Nest.
 
-Quellen: Wikipedia „Amsel“; NABU; Vogelwarte Sempach.
+Quellen: Austria-Forum „Amsel“ (Rufe „tix“ und „ssiih“, gemeinsames Bedrängen von Katzen und Elstern, Gesang teils angeboren, teils gelernt); Wikipedia „Amsel“; Vogelwarte Sempach „Amsel“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Amseln sind **Weichfutterfresser**. Im Winter freuen sie sich über Äpfel, Rosinen und Haferflocken **am Boden**, nicht so sehr über harte Körner.
-   - Frage: Was frisst eine Amsel im Winter gern?
-   - ✔ Äpfel, Rosinen und Haferflocken am Boden · ✘ nur harte Sonnenblumenkerne im Spender · ✘ Brot mit Salz
-2. Im Sommer hilft eine **saubere Vogeltränke**. Sie muss oft gereinigt werden, damit sich keine Krankheiten verbreiten.
-   - Frage: Worauf muss man bei einer Vogeltränke achten?
-   - ✔ Sie muss oft sauber gemacht werden. · ✘ Das Wasser darf nie gewechselt werden. · ✘ Sie muss ganz tief sein.
-3. **Hecken und liegen gelassenes Laub** helfen der Amsel. In der Hecke brütet sie, und unter dem Laub findet sie Würmer und Insekten.
-   - Frage: Was hilft der Amsel im Garten?
-   - ✔ Hecken und liegen gelassenes Laub · ✘ ein ganz kurz gemähter Rasen ohne Büsche · ✘ viel Kies und Beton
+1. Amseln sind **Weichfutterfresser**. Im Winter nehmen sie gern Äpfel, Rosinen und Haferflocken **am Boden**. Der Platz und die **Vogeltränke** müssen sauber bleiben, sonst verbreiten sich dort Krankheiten.
+   - Frage: Wie fütterst du Amseln im Winter richtig?
+   - ✔ Äpfel und Haferflocken am Boden, den Platz sauber halten · ✘ harte Kerne in einem engen Spender, nie putzen · ✘ gesalzenes Brot, das lange liegen bleibt
+2. Liegt eine Amsel **flach am Boden**, mit ausgebreiteten Flügeln und gefächertem Schwanz, nimmt sie oft nur ein **Sonnenbad**. Das sieht wie verletzt aus, ist aber normal. Erst aus der Ferne beobachten, nicht gleich anfassen.
+   - Frage: Eine Amsel liegt mit ausgebreiteten Flügeln in der Sonne. Was tust du zuerst?
+   - ✔ aus der Ferne beobachten, es ist oft ein Sonnenbad · ✘ sofort fangen und in eine Kiste setzen · ✘ ihr Wasser in den Schnabel träufeln
+3. **Hecken und liegen gelassenes Laub** helfen ihr: In der Hecke brütet sie, unter dem Laub findet sie Würmer und Insekten. Wer eine **Katze** hat, lässt sie in der Zeit der Jungvögel besonders **morgens im Haus**.
+   - Frage: Was hilft Amseln in der Brutzeit am meisten?
+   - ✔ Hecken, Laub und die Katze morgens im Haus · ✘ kurzer Rasen ohne Büsche und viel Kies · ✘ ein Glöckchen an jedem Strauch im Garten
 
-Quellen: NABU „Vögel füttern“; Landesbund für Vogel- und Naturschutz (lbv.de).
+Quellen: NABU „Vögel füttern“; LBV (lbv.de); Austria-Forum „Amsel“ (Sonnenbad mit gespreiztem Schwanz und ausgebreiteten Flügeln).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Gärtnerregel: **Hecken schneidet man im Winter.** Heute ist das sogar Gesetz: Vom 1. März bis 30. September ist starker Rückschnitt verboten, damit Amseln und andere Vögel in Ruhe brüten können. Ein leichter Formschnitt ist erlaubt.
@@ -73,23 +73,23 @@ Quellen: NABU „Vögel füttern“; Landesbund für Vogel- und Naturschutz (lbv
 2. Gegen Amseln an Kirschen und Beeren spannte man früher **Netze**. Sie müssen **engmaschig und straff** sein. In losen, weiten Netzen verfangen sich Vögel und sterben.
    - Frage: Wie muss ein Netz über Beeren sein, damit sich keine Vögel verfangen?
    - ✔ engmaschig und straff gespannt · ✘ weitmaschig und locker · ✘ möglichst lang und lose am Boden
-3. Ist eine Amsel gegen eine Scheibe geflogen und liegt benommen da: in eine **Schachtel mit Luftlöchern** und einem Handtuch setzen, dunkel und ruhig hinstellen und nach ein bis zwei Stunden draußen öffnen. Kein Futter geben und kein Wasser in den Schnabel träufeln, er könnte ersticken. Erholt er sich nicht, bringt man ihn zu einer Wildvogelstation.
+3. Ist eine Amsel gegen eine Scheibe geflogen und liegt benommen da: in eine **Schachtel mit Luftlöchern** und einem Handtuch setzen, dunkel und ruhig hinstellen und nach ein bis zwei Stunden draußen öffnen. Kein Futter geben und kein Wasser in den Schnabel träufeln, er könnte ersticken. Erholt er sich nicht, bringt man ihn zu einer Wildvogelstation. **Vorbeugen:** dichte Muster oder Streifen **außen** auf der Scheibe, einzelne Greifvogel-Aufkleber helfen nicht.
    - Frage: Was hilft einem Vogel, der gegen eine Scheibe geflogen ist?
    - ✔ Ruhe in einer dunklen Schachtel mit Luftlöchern · ✘ Wasser in den Schnabel träufeln · ✘ ihn kräftig schütteln, damit er aufwacht
 
 Quellen: Bundesnaturschutzgesetz § 39 Absatz 5; NABU „Wildvogel in Not – was tun?“ und Flyer „Vogelfalle Glas“; LBV „Netze im Garten“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das **Usutu-Virus** stammt aus Afrika und breitet sich seit 2011 in Deutschland aus. Heimische Stechmücken übertragen es. In manchen Sommern sind daran Zehntausende Amseln gestorben. Kranke oder tote Amseln kann man beim NABU melden. Tote Vögel nur mit Handschuhen anfassen.
-   - Frage: Welche Krankheit tötet in manchen Sommern viele Amseln?
-   - ✔ das Usutu-Virus · ✘ Schnupfen · ✘ Heuschnupfen
-2. Katzen fangen viele junge Vögel. In der Brutzeit hilft es, Katzen **morgens im Haus** zu lassen, wenn die Jungvögel unterwegs sind.
-   - Frage: Wie können Katzenbesitzer junge Amseln schützen?
-   - ✔ die Katze in der Brutzeit morgens im Haus lassen · ✘ die Katze besonders früh hinauslassen · ✘ gar nicht, das ist egal
-3. An Glasscheiben sterben in Deutschland jedes Jahr schätzungsweise **100 Millionen Vögel**. **Greifvogel-Aufkleber helfen nicht**, die Vögel fliegen einfach daneben gegen das Glas. Was hilft: dichte Muster oder Streifen **außen** auf der Scheibe, zum Beispiel senkrechte Streifen mit höchstens 10 cm Abstand.
-   - Frage: Was schützt Vögel wirklich vor Glasscheiben?
-   - ✔ dichte Muster oder Streifen außen auf der Scheibe · ✘ ein einzelner Greifvogel-Aufkleber · ✘ die Scheibe besonders gut putzen
+1. Kenner sehen oft das **Alter**: Ein Männchen im **ersten Jahr** ist schon schwarz, hat aber noch **braune Flugfedern** in den Flügeln. Früher nannte man es „Stockamsel“.
+   - Frage: Woran erkennt man ein junges Amsel-Männchen im ersten Jahr?
+   - ✔ schwarzer Körper, aber noch braune Flugfedern · ✘ weißer Bauch mit schwarzen Punkten · ✘ roter Fleck im Nacken und gelbe Füße
+2. Die Amsel war ein **Waldvogel** und zog erst ab dem 19. Jahrhundert in die Städte. Stadtamseln brüten **früher**. Forscher zogen Stadt- und Waldamseln unter **gleichen Bedingungen** auf: Der Unterschied blieb, er ist also **zum Teil erblich**.
+   - Frage: Was zeigte der Versuch mit Stadt- und Waldamseln?
+   - ✔ Der frühere Brutbeginn ist zum Teil erblich. · ✘ Er kommt nur vom Futter in der Stadt. · ✘ Stadt- und Waldamseln unterscheiden sich gar nicht.
+3. Das **Usutu-Virus** stammt aus Afrika, Stechmücken übertragen es. Es wurde in Deutschland **2010** nachgewiesen und hat in manchen Sommern sehr viele Amseln getötet. Kranke oder tote Amseln kann man beim **NABU melden**, tote nur mit **Handschuhen** anfassen.
+   - Frage: Was tust du, wenn du im Sommer eine tote Amsel findest?
+   - ✔ nur mit Handschuhen anfassen und melden · ✘ mit bloßen Händen auf den Kompost legen · ✘ als Futter für die Katze liegen lassen
 
-Quellen: NABU „Usutu-Virus bedroht Amseln“ und Meldeaktion; NABU „Tipps gegen Vogelschlag an Glas“; Bayerisches Landesamt für Umwelt „Vogelschlag an Glasflächen vermeiden“; Bernhard-Nocht-Institut für Tropenmedizin.
+Quellen: Austria-Forum „Amsel“ (braune Schwungfedern bei Männchen im ersten Jahr); waldwissen.net „Die Amsel: vom Wald in die Stadt“ (Verstädterung, Usutu 2010); Max-Planck-Gesellschaft, „Was unterscheidet Stadt- von Waldvögeln?“ (2004); NABU „Usutu-Virus bedroht Amseln“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

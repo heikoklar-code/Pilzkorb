@@ -80,16 +80,16 @@ Quellen: NABU „Wer frisst was?“ (Buchfink und Bergfink: Sonnenblumenkerne, g
 Quellen: Journal of Ornithology 2024, Artikel 10.1007/s10336-024-02153-4 (kein Zusammenhang zwischen Regenruf und Regen, mehr Rufe bei Wolken und Wind); Zobodat, Anzeiger der Ornithologischen Gesellschaft Bayerns (Regenruf an Regentagen nicht häufiger); Correctiv „Das Finkenmanöver“ (Brauch im Harz, immaterielles Kulturerbe seit 2014); Bundesnaturschutzgesetz § 44 (Fang- und Tötungsverbot für alle wildlebenden Vogelarten); NABU „Tote Grünfinken durch Trichomonaden“ (scheinbare Furchtlosigkeit kranker Vögel).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Buchfinken brüten in **Bäumen und Sträuchern**, oft auch im Garten. Darum gilt: Vom **1. März bis 30. September** keine Hecken und Gebüsche stark zurückschneiden oder roden. Auch vor einem erlaubten leichten Formschnitt **nach Nestern schauen**, denn besetzte Nester darf man nie zerstören.
-   - Frage: Was tust du vor einem leichten Heckenschnitt im Juni?
-   - ✔ nach Nestern schauen und besetzte Stellen in Ruhe lassen · ✘ einfach schneiden, im Juni brütet kein Vogel · ✘ die Nester in einen anderen Busch tragen
+1. Jedes Männchen kann meist **zwei bis drei verschiedene Strophen**. Gelernt wird durch **Nachahmen**, darum entstehen **Dialekte**, vor allem beim Regenruf („hüit“, „wrüd“). Am Buchfinken erforschte man in den 1950er-Jahren erstmals, wie Vögel ihren Gesang lernen.
+   - Frage: Warum rufen Buchfinken in verschiedenen Gegenden verschieden?
+   - ✔ Sie lernen voneinander, so entstehen Dialekte. · ✘ Das Wetter verstellt ihre Stimme. · ✘ Jede Gegend hat eine eigene Finkenart.
 2. Bei der **„Stunde der Gartenvögel“** (Mai) und der **„Stunde der Wintervögel“** (Januar) zählt man eine Stunde lang die Vögel im Garten und meldet sie dem NABU. So merken Fachleute, wenn eine Art seltener wird. Beim Buchfink zeigen die Meldungen in den letzten Jahren einen **leichten Rückgang**.
    - Frage: Wie kannst du helfen, dass man Veränderungen bei Buchfinken bemerkt?
    - ✔ bei den Vogelzählungen mitmachen und melden · ✘ Buchfinken fangen und zählen · ✘ Nester ausnehmen und zählen
-3. Wer den Buchfinken kennt, lernt daran **Ruf und Gesang** zu unterscheiden: Der **Gesang** (Finkenschlag) ist die lange Strophe im Frühling für das Revier. Der **Ruf** („pink“) ist kurz und dient zum Verständigen und Warnen. So kann man vielen Kindern und Enkeln die ersten Vogelstimmen beibringen.
-   - Frage: Was ist beim Buchfinken der Unterschied zwischen Gesang und Ruf?
-   - ✔ Der Gesang ist die lange Revierstrophe, der Ruf ein kurzes Verständigen oder Warnen. · ✘ Es gibt keinen Unterschied. · ✘ Nur die Weibchen singen, nur die Männchen rufen.
+3. Die Brut läuft auf festen Fristen: **4 bis 6 Eier**, das Weibchen brütet **13 bis 14 Tage**, nach etwa **zwei Wochen** verlassen die Jungen das Nest und werden noch weitergefüttert. Von März bis September gilt: Hecken **nicht stark schneiden**, vor jedem Schnitt nach Nestern schauen.
+   - Frage: Wie lange brütet das Buchfinkenweibchen ungefähr?
+   - ✔ etwa 13 bis 14 Tage · ✘ nur 3 Tage · ✘ mehr als 6 Wochen
 
-Quellen: Bundesnaturschutzgesetz § 39 Absatz 5 (Schnittverbot 1. März bis 30. September) und § 44 (Schutz der Nester); NABU „Buchfink“ (Nest in Astgabeln und Sträuchern); NABU „Stunde der Gartenvögel“, Ergebnisse (Trend beim Buchfink minus 2,9 Prozent); Austria-Forum „Buchfink“ (Kontaktruf „pink“, Reviergesang).
+Quellen: Amrhein (2021), Ornis „Vogeldialekte“; NABU „Buchfink“ und „Stunde der Gartenvögel“ (Trend beim Buchfink minus 2,9 Prozent); Austria-Forum „Buchfink“ (Gelege, Brutdauer, Nestlingszeit); Bundesnaturschutzgesetz § 39 Absatz 5 und § 44.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

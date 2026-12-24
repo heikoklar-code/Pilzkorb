@@ -41,17 +41,17 @@ Quellen: NABU „Buntspecht“; derStandard „Buntspechte: Hör mal, wer da hä
 Quellen: NABU „Mittelspecht“ (roter Scheitel, blassroter Bauch, trommelt kaum, Quäken); NABU „Spechte im Vergleich“; waldwissen.net „Der Mittelspecht“; Hessische Vogelschutzwarte „Steckbrief Mittelspecht“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Warum bekommt der Specht **kein Kopfweh**? Sein Schnabel sitzt **unterhalb des Gehirns**, so treffen die Schläge nicht direkt auf das Gehirn.
-   - Frage: Was schützt das Gehirn des Spechts beim Hämmern?
-   - ✔ Der Schnabel sitzt unterhalb des Gehirns. · ✘ ein Helm aus Moos · ✘ Er hämmert nur ganz leise.
-2. Spechte zimmern sich **Bruthöhlen** in Bäume. Verlassene Höhlen nutzen viele **Nachmieter**: andere Vögel und auch **Eichhörnchen**.
-   - Frage: Wer zieht in verlassene Spechthöhlen ein?
-   - ✔ andere Vögel und Eichhörnchen · ✘ Fische · ✘ niemand
+1. Seine Zunge ist etwa **4 cm** lang, schmal und klebrig. Damit zieht er **Käferlarven** aus ihren Gängen im Holz, nachdem er sie freigehackt hat.
+   - Frage: Wie holt der Specht Larven aus dem Holz?
+   - ✔ mit der langen, klebrigen Zunge · ✘ mit den Krallen seiner Füße · ✘ durch lautes Trommeln, bis sie herausfallen
+2. An einer **Bruthöhle** arbeitet ein Paar etwa **zwei bis drei Wochen**, meist in **krankem oder morschem Holz**. Später ziehen dort andere Vögel oder das **Eichhörnchen** ein.
+   - Frage: Wo baut der Buntspecht seine Höhle meist?
+   - ✔ in krankem oder morschem Holz · ✘ in harten, frisch gefällten Stämmen · ✘ in Erdlöchern am Bachufer
 3. Der Buntspecht frisst nicht nur Insekten und Samen. Er ist auch **Nesträuber** und hackt manchmal die Bruthöhlen von **Meisen** auf. Ein **Metallring um das Flugloch** von Nistkästen verhindert, dass er das Loch erweitert.
    - Frage: Warum haben manche Meisenkästen ein Metallblech um das Flugloch?
    - ✔ damit Spechte das Loch nicht aufhacken · ✘ zur Verzierung · ✘ damit es nicht reinregnet
-   
-Quellen: Spektrum „Warum bekommt der Specht beim Hämmern kein Kopfweh?“; NABU „Buntspecht“ (Nachmieter, Nesträuber an Meisenhöhlen); NABU „Spechte im Vergleich: Vögel mit eingebautem Stoßdämpfer“; NABU „Nistkästen: Bauanleitungen und praktische Tipps“.
+
+Quellen: LBV „Wer klopft denn da?“ (Zunge 4 cm, Höhlenbau zwei bis drei Wochen in morschem Holz); NABU „Buntspecht“ (Nachmieter, Nesträuber); NABU „Nistkästen: Bauanleitungen und praktische Tipps“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Spechte hacken manchmal Löcher in **gedämmte Hauswände**. Sie halten die Fassade für einen Baum und suchen Insektenlarven. Durch die Löcher kann **Feuchtigkeit** in die Wand dringen.
@@ -67,29 +67,29 @@ Quellen: Spektrum „Warum bekommt der Specht beim Hämmern kein Kopfweh?“; NA
 Quellen: LBV „Buntspecht-Broschüre“ (Schutz der Niststätten an Gebäuden); test.de „Fassadendämmung: Wie Sie Specht-Löcher am Gebäude verhindern“ (Feuchtigkeit, Reparatur nach Entfernen des Nistmaterials); BirdLife Österreich „Spechtschäden an Gebäuden“ (Girlanden, Windspiele, Gewöhnung an Attrappen); Utopia „Specht hackt an der Hauswand: Was tun?“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Beim Klettern zeigen **zwei Zehen nach oben und zwei nach unten**. Mit diesem Kletterfuß und dem steifen Schwanz als Stütze hält er sich am Stamm.
-   - Frage: Wie hält sich der Specht am Stamm fest?
-   - ✔ mit zwei Zehen nach oben, zwei nach unten und dem Schwanz als Stütze · ✘ mit Klebstoff · ✘ mit dem Schnabel allein
-2. Wer im Wald **Zapfen** mit zerhackten Schuppen in einer Astgabel oder Rindenspalte findet, hat eine **Spechtschmiede** entdeckt. Darunter liegen oft viele leere Zapfen.
+1. Lange hieß es: Der Spechtkopf hat einen **Stoßdämpfer**. Messungen mit Zeitlupe (2022) zeigen: **Nein**. Der Kopf wirkt wie ein **steifer Hammer**. Das Gehirn bleibt heil, vor allem weil es so **klein** ist.
+   - Frage: Warum schadet das Hämmern dem Spechtgehirn nicht?
+   - ✔ Es ist so klein, dass es die Stöße aushält. · ✘ Ein weiches Polster im Schädel fängt alles ab. · ✘ Der Specht hackt nur mit ganz wenig Kraft.
+2. Wer im Wald **zerhackte Zapfen** findet, die in einer Astgabel oder Rindenspalte klemmen, hat eine **Spechtschmiede** entdeckt. Darunter liegen oft viele leere Zapfen.
    - Frage: Was liegt unter einer Spechtschmiede oft auf dem Boden?
-   - ✔ viele leere, zerhackte Zapfen · ✘ Eierschalen · ✘ Nüsse in der Schale
-3. Der Buntspecht war **Vogel des Jahres 1997**. Er steht für Wälder mit **alten und toten Bäumen**.
-   - Frage: Wofür steht der Buntspecht als Vogel des Jahres?
-   - ✔ für Wälder mit alten und toten Bäumen · ✘ für Großstädte ohne Bäume · ✘ für Seen
-   
-Quellen: NABU „Spechte im Vergleich“ (Kletterfuß); LBV „Wer klopft denn da?“; NABU „Vogel des Jahres 1997: Buntspecht“; Österreichische Bundesforste „Fraßspurenbestimmung“.
+   - ✔ viele leere, zerhackte Zapfen · ✘ Haufen von Eierschalen · ✘ ungeöffnete Nüsse
+3. Beim Klettern zeigen **zwei Zehen nach vorn und zwei nach hinten**. Mit diesem Kletterfuß und dem steifen Schwanz als **Stütze** hält er sich am Stamm.
+   - Frage: Wie hält sich der Specht am Stamm fest?
+   - ✔ mit zwei Zehen vorn, zwei hinten und dem Schwanz als Stütze · ✘ mit klebrigen Sohlen an den Füßen · ✘ allein mit dem Schnabel, der im Holz steckt
+
+Quellen: Van Wassenbergh u. a. (2022), Current Biology (Spechtköpfe sind keine Stoßdämpfer); LBV „Wer klopft denn da?“; NABU „Spechte im Vergleich“ (Kletterfuß).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Höhlenbäume** und **abgestorbene Bäume** bleiben stehen, wo sie niemanden gefährden. Eine Spechthöhle ist Wohnung für viele Tiere nacheinander.
+1. Findest du **waagrechte Reihen kleiner Löcher** um einen Stamm, war oft ein Buntspecht am Werk: Er **ringelt** den Baum und trinkt den austretenden **Saft**, ab etwa Februar gern am **Ahorn**. Ein Borkenkäfer ist das nicht. Meist übersteht der Baum es gut.
+   - Frage: Was bedeuten waagrechte Lochreihen rund um einen gesunden Ahorn?
+   - ✔ Ein Specht hat den Baum geringelt und Saft getrunken. · ✘ Borkenkäfer haben den Baum befallen. · ✘ Ein Reh hat die Rinde abgenagt.
+2. ⚠ **Warum** Spechte ringeln, ist nicht ganz geklärt. Der Saft allein macht wohl zu wenig satt. Beobachtet wurde es an etwa **130 Baumarten**, besonders oft an **Eichen**. Deine Beobachtungen mit Baumart und Monat sind darum wertvoll.
+   - Frage: Was weiß man über den Grund des Ringelns?
+   - ✔ Er ist noch nicht ganz geklärt. · ✘ Der Specht markiert damit Bäume zum Fällen. · ✘ Der Specht baut so seine Bruthöhle.
+3. **Höhlenbäume** und totes Holz bleiben stehen, wo sie niemanden gefährden. Eine Spechthöhle dient vielen Tieren **nacheinander**, und im toten Holz findet der Specht sein Futter.
    - Frage: Warum lässt man Bäume mit Spechthöhlen stehen?
-   - ✔ weil viele Tiere die Höhle nach dem Specht nutzen · ✘ weil man sie nicht fällen kann · ✘ gar nicht, sie sind gefährlich
-2. Im Winter kommt der Buntspecht gern an **Meisenknödel** (ohne Netz) und **Fettfutter**. So kann man ihn aus der Nähe beobachten.
-   - Frage: Womit lockst du im Winter einen Buntspecht ans Futterhaus?
-   - ✔ Meisenknödel ohne Netz oder Fettfutter · ✘ Brot · ✘ gesalzene Chips
-3. Wer Kindern einen Specht zeigt, erklärt den Unterschied: **Trommeln** ist Sprache, **Hacken** ist Arbeit. Am Klang hört man, was der Specht gerade tut.
-   - Frage: Was bedeutet das schnelle, gleichmäßige Trommeln des Spechts?
-   - ✔ Er spricht: Hier ist mein Revier. · ✘ Er sucht Futter. · ✘ Er ruft um Hilfe.
-   
-Quellen: NABU „Buntspecht“ (Nachmieter); quellen/wissen/kohlmeise.md (Meisenknödel ohne Netz, dort geprüft); NABU „Gefiederte Wintergäste“; derStandard „Buntspechte: Hör mal, wer da hämmert“ (Trommeln nicht zur Nahrungssuche).
+   - ✔ weil viele Tiere die Höhle nacheinander nutzen · ✘ weil man Höhlenbäume nicht fällen kann · ✘ weil der Baum dann wieder gesund wird
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Arbofux „Specht“ (Ringelung, Ahorn, ab Februar); Dengler, spechtringelung.de (Baumarten, Ursache umstritten); NABU „Buntspecht“ (Nachmieter).
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
