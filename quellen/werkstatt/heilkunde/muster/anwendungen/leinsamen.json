@@ -1,0 +1,144 @@
+{
+ "name": "Leinsamenschleim",
+ "dauer": "Über Nacht, am Morgen noch zehn Minuten",
+ "oma": "Über Nacht arbeitet er ganz allein.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "ganze Leinsamen, Wasser",
+  "geraete": "großes Glas, Teller zum Zudecken, kleiner Topf, Löffel, Sieb"
+ },
+ "bilder": {
+  "fertig": "hk_leinsamen_fertig",
+  "bereit": "hk_leinsamen_bereit",
+  "leinsamen": "leinsamen",
+  "hk_leinsamen_quellen": "hk_leinsamen_quellen",
+  "hk_leinsamen_seihen": "hk_leinsamen_seihen",
+  "hk_leinsamen_fertig": "hk_leinsamen_fertig",
+  "q_g_moersern": "g_moersern",
+  "q_leinsamen": "leinsamen",
+  "q_hk_leinsamen_quellen": "hk_leinsamen_quellen",
+  "q_sanduhr_tee": "sanduhr_tee",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_q_schlucken": "hk_q_schlucken"
+ },
+ "schritte": [
+  {
+   "b": [
+    "leinsamen"
+   ],
+   "was": [
+    "ganze Leinsamen"
+   ],
+   "t": "Einen Esslöffel ganze Leinsamen in ein großes Glas Wasser geben.",
+   "m": "Die Samen sind ganz, nicht geschrotet.",
+   "w": "Die ganzen sind die richtigen."
+  },
+  {
+   "b": [
+    "hk_leinsamen_quellen"
+   ],
+   "was": [
+    "gequollene Samen im Glas"
+   ],
+   "t": "Zudecken und über Nacht quellen lassen.",
+   "m": "Am Morgen ist das Wasser dicklich.",
+   "w": "Er arbeitet, während du schläfst."
+  },
+  {
+   "b": [
+    "hk_leinsamen_seihen"
+   ],
+   "was": [
+    "Schleim läuft durch ein Sieb"
+   ],
+   "t": "Leicht anwärmen, umrühren und durch das Sieb gießen.",
+   "m": "Der Schleim zieht Fäden.",
+   "w": "Nur anwärmen, nicht anbrennen lassen."
+  },
+  {
+   "b": [
+    "hk_leinsamen_fertig"
+   ],
+   "was": [
+    "Glas mit Leinsamenschleim"
+   ],
+   "t": "Eine halbe Stunde vor dem Essen in kleinen Schlucken trinken.",
+   "m": "Er ist lauwarm und mild.",
+   "w": "Ein Glas Wasser danach schadet nie.",
+   "a": "Nicht bei Schluckbeschwerden oder verengtem Darm. Zu Tabletten Abstand halten."
+  }
+ ],
+ "zutaten": [
+  "ganze Leinsamen",
+  "Wasser"
+ ],
+ "falsch": [
+  "Zucker und Schnaps",
+  "Essig",
+  "Pfeffer"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Samen nimmst du?",
+   "o": [
+    {
+     "t": "zerstampfte Leinsamen",
+     "b": "q_g_moersern",
+     "n": "Zerstoßen können sie Blausäure freisetzen."
+    },
+    {
+     "t": "ganze Leinsamen",
+     "b": "q_leinsamen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie lange quellen sie?",
+   "o": [
+    {
+     "t": "über Nacht",
+     "b": "q_hk_leinsamen_quellen",
+     "r": 1
+    },
+    {
+     "t": "eine Minute",
+     "b": "q_sanduhr_tee",
+     "n": "Dann ist noch kein Schleim da."
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt den Schleim weg?",
+   "o": [
+    {
+     "t": "wer früh aufsteht",
+     "b": "q_hk_q_sonne",
+     "n": "Daran liegt es nicht."
+    },
+    {
+     "t": "wer schlecht schlucken kann",
+     "b": "q_hk_q_schlucken",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann nimmst du ihn?",
+  "o": [
+   {
+    "t": "eine halbe Stunde vor dem Essen"
+   },
+   {
+    "t": "zusammen mit den Tabletten",
+    "n": "Er kann die Tabletten festhalten."
+   },
+   {
+    "t": "mitten im Schlaf",
+    "n": "Da schläfst du besser."
+   }
+  ]
+ },
+ "warum": "Die Samen brauchen viele Stunden, bis sie ihren Schleim abgegeben haben."
+}

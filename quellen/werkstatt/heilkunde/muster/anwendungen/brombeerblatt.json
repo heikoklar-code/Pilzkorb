@@ -1,0 +1,151 @@
+{
+ "name": "Brombeerblättertee",
+ "dauer": "Eine Viertelstunde, dazu vorher einige Tage zum Trocknen",
+ "oma": "Schmeckt fast wie schwarzer Tee.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "junge Brombeerblätter, Wasser",
+  "geraete": "Handschuhe, Schere, flacher Korb, Tasse mit Deckel, Teesieb"
+ },
+ "bilder": {
+  "fertig": "brombeerblatttee",
+  "bereit": "hk_brombeerblatt_bereit",
+  "hk_brombeerblatt_pfluecken": "hk_brombeerblatt_pfluecken",
+  "hk_brombeerblatt_rippen": "hk_brombeerblatt_rippen",
+  "hk_brombeerblatt_trocknen": "hk_brombeerblatt_trocknen",
+  "brombeerblatttee": "brombeerblatttee",
+  "q_hk_brombeerblatt_pfluecken": "hk_brombeerblatt_pfluecken",
+  "q_hk_brombeerblatt_rippen": "hk_brombeerblatt_rippen",
+  "q_einweckglas": "einweckglas",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_teekessel_feuer": "teekessel_feuer",
+  "q_hk_q_fieber": "hk_q_fieber"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk_brombeerblatt_pfluecken"
+   ],
+   "was": [
+    "Hände mit Handschuhen pflücken junge Blätter"
+   ],
+   "t": "Junge, saubere Blätter mit Handschuhen pflücken.",
+   "m": "Die Blätter sind hellgrün und weich, ohne Flecken.",
+   "w": "Lass am Strauch genug stehen.",
+   "a": "Die Stacheln kratzen tief."
+  },
+  {
+   "b": [
+    "hk_brombeerblatt_rippen"
+   ],
+   "was": [
+    "Mittelrippe wird herausgeschnitten"
+   ],
+   "t": "Auf der Rückseite die stachelige Mittelrippe wegschneiden.",
+   "m": "Du fühlst keine Stacheln mehr.",
+   "w": "Sonst piekt es noch in der Tasse."
+  },
+  {
+   "b": [
+    "hk_brombeerblatt_trocknen"
+   ],
+   "was": [
+    "Blätter im Korb im Schatten"
+   ],
+   "t": "Die Blätter luftig im Schatten trocknen.",
+   "m": "Sie rascheln und zerbrechen.",
+   "w": "Jeden Tag einmal wenden."
+  },
+  {
+   "b": [
+    "brombeerblatttee"
+   ],
+   "was": [
+    "Tasse Brombeerblättertee"
+   ],
+   "t": "Zwei Teelöffel Blätter mit kochendem Wasser übergießen, zehn Minuten ziehen lassen, abseihen.",
+   "m": "Der Tee ist kräftig und zieht den Mund ein wenig zusammen.",
+   "w": "Trink ihn gleich.",
+   "a": "Blut im Stuhl, Fieber oder mehr als zwei Tage Durchfall: zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "junge Brombeerblätter, selbst getrocknet",
+  "Wasser"
+ ],
+ "falsch": [
+  "unbekannte Blätter",
+  "Milch",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Was schneidest du weg?",
+   "o": [
+    {
+     "t": "die Blattspitze allein",
+     "b": "q_hk_brombeerblatt_pfluecken",
+     "n": "Die Stacheln sitzen an der Rippe."
+    },
+    {
+     "t": "die stachelige Mittelrippe",
+     "b": "q_hk_brombeerblatt_rippen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wo trocknen die Blätter?",
+   "o": [
+    {
+     "t": "nass in einem Glas",
+     "b": "q_einweckglas",
+     "n": "Dort schimmeln sie."
+    },
+    {
+     "t": "luftig im Schatten",
+     "b": "q_hk_q_schatten",
+     "r": 1
+    },
+    {
+     "t": "in der prallen Sonne",
+     "b": "q_hk_q_sonne",
+     "n": "Dort bleichen sie aus."
+    }
+   ]
+  },
+  {
+   "f": "Der Durchfall bringt Fieber mit. Was tust du?",
+   "o": [
+    {
+     "t": "nur mehr Tee kochen",
+     "b": "q_teekessel_feuer",
+     "n": "Fieber gehört zum Arzt."
+    },
+    {
+     "t": "zum Arzt gehen",
+     "b": "q_hk_q_fieber",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Stoffe ziehen den Mund zusammen?",
+  "o": [
+   {
+    "t": "Gerbstoffe"
+   },
+   {
+    "t": "Zucker",
+    "n": "Zucker macht süß."
+   },
+   {
+    "t": "Salz",
+    "n": "Salz ist nicht drin."
+   }
+  ]
+ },
+ "warum": "Die Blätter müssen ganz trocken sein, und die Gerbstoffe brauchen zehn Minuten ins Wasser."
+}

@@ -1,0 +1,166 @@
+{
+ "name": "Blutwurz abkochen",
+ "dauer": "Etwa eine halbe Stunde mit Abkühlen",
+ "oma": "Vier gelbe Blütenblätter, und innen rot.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Blutwurz aus dem Kräuterladen, Wasser",
+  "geraete": "Mörser, kleiner Topf, Sieb, Glas"
+ },
+ "bilder": {
+  "fertig": "hk_blutwurz_fertig",
+  "bereit": "hk_blutwurz_bereit",
+  "t_blutwurz": "t_blutwurz",
+  "hk_blutwurz_kochen": "hk_blutwurz_kochen",
+  "hk_blutwurz_seihen": "hk_blutwurz_seihen",
+  "hk_blutwurz_fertig": "hk_blutwurz_fertig",
+  "hk_eichenrinde_kalt": "hk_eichenrinde_kalt",
+  "hk_eichenrinde_kochen": "hk_eichenrinde_kochen",
+  "hk_eichenrinde_seihen": "hk_eichenrinde_seihen",
+  "q_t_blutwurz": "t_blutwurz",
+  "q_blutwurz": "blutwurz",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_blutwurz_kochen": "hk_blutwurz_kochen",
+  "q_hk_q_spucken": "hk_q_spucken",
+  "q_emaille_kanne": "emaille_kanne"
+ },
+ "schritte": [
+  {
+   "b": [
+    "t_blutwurz"
+   ],
+   "was": [
+    "getrocknete Blutwurzstücke"
+   ],
+   "t": "Die gekaufte Wurzel etwas zerstoßen, einen Teelöffel für eine große Tasse.",
+   "m": "Die Stücke sind innen rötlich braun.",
+   "w": "Gekauft, nicht gegraben."
+  },
+  {
+   "b": [
+    "hk_blutwurz_kochen"
+   ],
+   "was": [
+    "Wurzel köchelt im Topf"
+   ],
+   "t": "In kaltem Wasser ansetzen, aufkochen und zehn Minuten leise köcheln.",
+   "m": "Der Sud wird rotbraun.",
+   "w": "Leise, sonst kocht er weg.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk_blutwurz_seihen"
+   ],
+   "was": [
+    "Sud läuft durch ein Sieb"
+   ],
+   "t": "Durch ein Sieb gießen und abkühlen lassen.",
+   "m": "Der Sud ist nur noch handwarm.",
+   "w": "Heiß gehört er nicht in den Mund."
+  },
+  {
+   "b": [
+    "hk_blutwurz_fertig"
+   ],
+   "was": [
+    "Glas mit rotbraunem Spülwasser"
+   ],
+   "t": "Damit den Mund spülen und ausspucken.",
+   "m": "Das Zahnfleisch fühlt sich fest an.",
+   "w": "Ein paar Tage, nicht wochenlang.",
+   "a": "Nur für Erwachsene, nicht in Schwangerschaft und Stillzeit."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Blutwurz aus dem Kräuterladen",
+  "Wasser"
+ ],
+ "falsch": [
+  "selbst ausgraben, was rot aussieht",
+  "Milch",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du die Wurzel?",
+   "o": [
+    {
+     "t": "aus dem Kräuterladen",
+     "b": "q_t_blutwurz",
+     "r": 1
+    },
+    {
+     "t": "selbst ausgegraben",
+     "b": "q_blutwurz",
+     "n": "Ohne Wurzel ist die Pflanze weg."
+    }
+   ]
+  },
+  {
+   "f": "Wie bereitest du sie zu?",
+   "o": [
+    {
+     "t": "nur kurz in kaltes Wasser",
+     "b": "q_klares_wasser",
+     "n": "Die harte Wurzel gibt dann wenig her."
+    },
+    {
+     "t": "kochen und köcheln",
+     "b": "q_hk_blutwurz_kochen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was tust du mit dem Sud?",
+   "o": [
+    {
+     "t": "spülen und ausspucken",
+     "b": "q_hk_q_spucken",
+     "r": 1
+    },
+    {
+     "t": "literweise trinken",
+     "b": "q_emaille_kanne",
+     "n": "Er ist nur zum Spülen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie viele Blütenblätter hat die Blutwurz?",
+  "o": [
+   {
+    "t": "vier"
+   },
+   {
+    "t": "fünf",
+    "n": "So viele haben ihre Verwandten."
+   },
+   {
+    "t": "zehn",
+    "n": "Das sind zu viele."
+   }
+  ]
+ },
+ "warum": "Die harte Wurzel gibt ihre Gerbstoffe erst beim Kochen her.",
+ "handgriff": {
+  "name": "Abkochen",
+  "titel": "Hartes abkochen",
+  "bilder": [
+   [
+    "hk_eichenrinde_kalt",
+    "Rinde oder Wurzel in kaltes Wasser geben."
+   ],
+   [
+    "hk_eichenrinde_kochen",
+    "Aufkochen und dann nur noch leise köcheln."
+   ],
+   [
+    "hk_eichenrinde_seihen",
+    "Durch ein Sieb gießen."
+   ]
+  ]
+ }
+}

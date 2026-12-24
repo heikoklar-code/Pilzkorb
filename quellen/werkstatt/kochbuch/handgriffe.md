@@ -149,3 +149,6 @@ Jede Zeile ist eine Handgriff-Karte. Zahl der Karten steht in der Überschrift.
 56. Nudeln kochen
 57. Blanchieren (Kräuter, Brennnesseln)
 - Heilkunde Stufe 5, alle 12: Wasserbad; Tinktur ansetzen; durch Filter abseihen; Propolis zerbröseln; Wachstuch tauchen und Wärme prüfen
+
+## Heilkunde Stufe 2 (24.12.2026)
+- Im Mörser andrücken; Aufgießen, zudecken, seihen; Kaltauszug ansetzen; Rinde oder Wurzel abkochen (Karten stecken in `quellen/werkstatt/heilkunde/muster/anwendungen/`)
