@@ -64,7 +64,7 @@ Quellen: Wikipedia (englisch) „Anoplotrupes stercorosus“; Spektrum „Star B
    - Frage: Was braucht der Waldboden?
    - ✔ Laub und Äste dürfen liegen bleiben. · ✘ Er muss jede Woche gefegt werden. · ✘ Er braucht Folie darüber.
 
-Quellen: Spektrum „Star Bugs: Stierkäfer“; Kanton Zug „Dungfauna“.
+Quellen: Spektrum „Star Bugs: Stierkäfer“; Kanton Zug „Dungfauna“. ⚠ Die drei Tipps zur Rücksicht sind eigene Empfehlungen ohne eigene Fachquelle.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. **„Mist ist nur Dreck“** stimmt nicht. Für viele Käfer ist er Kinderstube und Futter, und so kommt er als Dünger in den Boden zurück.
