@@ -24,6 +24,7 @@ Zuletzt geändert: 24.12.2026
 - Später: GitHub-Lager auf privat, wenn die alten Spieler drüben sind. Evtl. automatisches Hochladen zu all-inkl.
 
 ## Als Nächstes
+- Recherche läuft in eigenen Strängen, je 5 Arten (Regel in `CLAUDE.md`, Abschnitt „Sparsam arbeiten“).
 - Kochbuch und Heilkunde (`konzept/Besprechung_Kochbuch_Heilkunde.md`, `konzept/Wissensbuecher.md`).
 - Wöchentliche Updates mit weiteren geprüften Fundstücken.
 
