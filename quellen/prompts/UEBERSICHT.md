@@ -251,3 +251,6 @@ Kochbuch Gruppe A: 4 Ersatzbilder zu Serie 161 (Flussbarsch statt falscher Fisch
 
 ## Serie 206 (24.12.2026)
 Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnüsse oder Mandeln aus). Noch nicht bestellt.
+
+## Serie 164 bis 166 (24.12.2026)
+34 Schrittbilder Heilkunde Stufe 5 (`hk_*`), wartet auf Freigabe. Keine Artbilder.

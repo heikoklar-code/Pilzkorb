@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Salben, Tinkturen und Wickel herstellen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_beinsalbe_bad.png: Helle Wurzelstücke mit dunkelbrauner Schale in goldgelbem Öl in einer Schüssel, die in einem Kupfertopf mit heißem Wasser steht
+2. hk_beinsalbe_seihen.png: Öl wird durch ein Leinentuch mit gekochten Beinwell-Wurzelstücken in ein Glas gegossen, keine Blüten und keine Kräuter
+3. hk_beinsalbe_bereit.png: Auf einem Holzbrett bereitgelegt: saubere Beinwellwurzeln, eine Bürste, ein Messer, eine Flasche Pflanzenöl, ein Stück Bienenwachs, eine Schüssel, leere Glastiegel und ein weißer Teller
+4. hk_wegsalbe_bad.png: Klein geschnittene lange grüne Spitzwegerichblätter in goldgelbem Öl in einer Schüssel, die in einem Kupfertopf mit heißem Wasser steht, keine Blüten
+5. hk_wegsalbe_seihen.png: Grünliches Öl wird durch ein Leinentuch mit zerkleinerten grünen Blättern in ein Glas gegossen, keine Blüten
+6. hk_wegsalbe_bereit.png: Auf einem Holzbrett bereitgelegt: frische Spitzwegerichblätter, ein Wiegemesser, eine Flasche Pflanzenöl, ein Stück Bienenwachs, eine Schüssel, leere Glastiegel und ein weißer Teller
+7. hk_gaensesalbe_trocken.png: Flache Holzschale mit getrockneten Gänseblümchenblüten, keine anderen Blumen
+8. hk_gaensesalbe_bad.png: Gänseblümchenblüten in goldgelbem Öl in einer Schüssel, die in einem Kupfertopf mit heißem Wasser steht, keine anderen Blumen
+9. hk_gaensesalbe_seihen.png: Öl wird durch ein Leinentuch mit Gänseblümchenblüten in ein Glas gegossen, keine anderen Blumen
+10. hk_gaensesalbe_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale getrocknete Gänseblümchen, eine Flasche Pflanzenöl, ein Stück Bienenwachs, eine Schüssel, leere Glastiegel und ein weißer Teller
+11. hk_johannissalbe_seihen.png: Dunkelrotes Öl wird durch ein Leinentuch mit gelben Johanniskrautblüten in ein Glas gegossen
+12. hk_johannissalbe_bad.png: Dunkelrotes Öl in einer Schüssel, die in einem Kupfertopf mit heißem Wasser steht, ohne Blüten
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie164_Pilzkorb.zip

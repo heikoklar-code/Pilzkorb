@@ -28,3 +28,5 @@
 `python3 quellen/werkstatt/heilkunde/muster/bauen.py ringelsalbe ZIEL.html` baut eine Probierseite, noch nicht im Spiel. Inhalt: `muster/anwendungen/ringelsalbe.json`. Alle Bilder sind da (3 aus Serie 162). Der Nutzer hat das Muster noch nicht geprüft.
 
 Bildauftrag Serie 162 (freigegeben 24.12.): `batch_6b2cf83e71c48190bdab550c5ed3cebe`, alle 10 Minuten nachsehen. Erledigt, liegt in `img/motive/`.
+
+**Durchspielen, alle 12 (24.12.):** `muster/anwendungen/*.json`, alle im Browser durchgespielt. Es fehlen 34 Bilder, Prompts Serie 164 bis 166 (noch nicht bestellt, erst nach Ja des Nutzers).

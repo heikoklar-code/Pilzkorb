@@ -1,0 +1,14 @@
+Erstelle 10 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Salben, Tinkturen und Wickel herstellen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_proptinktur_ansetzen.png: Schraubglas mit braunen Propolisbröckchen in dunkelbraunem Alkohol, keine Blüten
+2. hk_proptinktur_bereit.png: Auf einem Holzbrett bereitgelegt: braune Propolisbrocken, ein Mörser, eine Flasche klarer Alkohol ohne Etikett, ein Schraubglas, ein Trichter, Filterpapier und eine leere braune Tropfflasche
+3. hk_baldriantinktur_schneiden.png: Getrocknete hellbraune Baldrianwurzeln werden auf einem Holzbrett mit einem Messer klein geschnitten, keine Blüten
+4. hk_baldriantinktur_ansetzen.png: Schraubglas mit klein geschnittener Baldrianwurzel in bräunlichem Alkohol, keine Blüten
+5. hk_baldriantinktur_seihen.png: Braune Tinktur wird aus einem Glas mit Wurzelstückchen durch ein Tuch im Trichter in eine braune Flasche gegossen, keine Blüten
+6. hk_baldriantinktur_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknete Baldrianwurzeln, ein Messer, eine Flasche klarer Alkohol ohne Etikett, ein Schraubglas, ein Trichter, ein Leinentuch und eine leere braune Tropfflasche
+7. hk_wachswickel_tauchen.png: Ein helles Baumwolltuch wird mit zwei Holzlöffeln aus einer Schüssel mit geschmolzenem gelbem Bienenwachs gehoben
+8. hk_wachswickel_pruefen.png: Ein gelbes Wachstuch wird an die Innenseite eines Handgelenks gehalten, nur zwei Hände zu sehen
+9. hk_wachswickel_schal.png: Ein gefaltetes gelbes Wachstuch auf einem cremefarbenen Wollschal, daneben eine Wärmflasche
+10. hk_wachswickel_bereit.png: Auf einem Holzbrett bereitgelegt: ein Block gelbes Bienenwachs, gefaltete helle Baumwolltücher, eine Schüssel, zwei Holzlöffel, ein Wollschal und eine Wärmflasche
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 10 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie166_Pilzkorb.zip
