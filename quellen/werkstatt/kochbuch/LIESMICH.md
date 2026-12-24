@@ -41,3 +41,18 @@ Gerichte B: Hähnchen in Pilzrahm (`huhnpilz`), Rindergulasch mit Pilzen (`rindg
 Schweinebraten (`schweinebraten`), Rehgulasch (`rehgulasch`), Sauerbraten (`sauerbraten`). Rezepte in `stufe5.py`.
 Es gilt derselbe Auftrag wie oben für Gruppe A (Punkte 1 bis 7).
 Zusätzlich: Geflügel, Hackfleisch und Wild ganz durchgaren (innen mindestens 70 °C für zwei Minuten).
+
+## Gruppe C: Stufe 1 bis 4 (vom Nutzer am 24.12.2026 zum Start freigegeben)
+Es gilt der Auftrag oben (Punkte 1 bis 7). Rezepte in `quellen/buecher/inhalt.py` (nur lesen). Vorhandene Schrittbilder gibt es hier keine.
+Gleiche Schlüssel wie im Spiel. Jeder Strang nutzt nur seine eigenen Serien-Nummern, damit sich nichts doppelt.
+
+| Gruppe | Stufe | Gerichte | Serien |
+|---|---|---|---|
+| C1 | 1 | Kräuterquark (`quark`), Kräuterbutterbrot (`kbrot`), Frühlingssalat mit Buchenblättern (`buchsalat`), Wildkräuter-Salat (`wildsalat`), Walderdbeerquark (`erdquark`), Waldbeeren-Kompott (`kompott`) | 201 bis 204 |
+| C2 | 1 | Geröstete Bucheckern (`bucheckern`), Heiße Maronen (`maronen`), Hagebuttentee (`hagetee`), Brennnesselsuppe (`nsuppe`), Pilz-Rührei (`ruehrei`), Stockbrot (`stockbrot`) | 205 bis 208 |
+| C3 | 2 | Kartoffelsuppe mit Kräutern (`kartsuppe`), Neunkräutersuppe (`neunsuppe`), Waldpilzsuppe mit Sauerklee (`pilzsuppe`), Suppe aus Trockenpilzen (`trockensuppe`), Linsensuppe (`linsen`), Maronensuppe (`maronisuppe`) | 209 bis 212 |
+| C4 | 2 | Holunderbeerensuppe (`fliedersuppe`), Rote Waldgrütze (`gruetze`), Grießbrei mit Waldbeeren (`griess`), Walderdbeeren mit Waldmeister (`maibeeren`), Apfelmus (`apfelmus`), Bratapfel (`bratapfel`) | 213 bis 216 |
+| C5 | 3 | Pilzpfanne mit Bärlauch (`pfanne`), Pilz-Bratkartoffeln (`bratkart`), Kartoffelpuffer (`puffer`), Heidelbeer-Pfannkuchen (`pfannkuchen`), Gebratene Rotaugen (`rotaugen`), Forelle mit Bärlauchbutter (`forellebutter`) | 217 bis 220 |
+| C6 | 3 | Barsch mit Pfifferlingen (`barschpfanne`), Parasol-Schnitzel (`parasolschnitzel`), Löwenzahnsalat mit Speck (`speckloewe`), Hollerküchle (`hollerkuechle`), Pfifferling-Nudeln (`pfiffnudeln`), Kräuter-Frikadellen (`frikadellen`) | 221 bis 224 |
+| C7 | 4 | Haselnusskuchen (`hkuchen`), Nussplätzchen (`plaetzchen`), Kräuterfladenbrot (`fladen`), Roggenbrot mit Sauerteig (`sauerteig`), Kräuterbrot (`kbrotlaib`), Zwetschgenkuchen (`zwetschge`) | 225 bis 228 |
+| C8 | 4 | Honigkuchen (`honigkuchen`), Pilzquiche (`quiche`), Pilzstrudel (`pstrudel`), Apfelstrudel (`astrudel`), Dampfnudeln (`dampfnudel`), Eichelbrot (`eichelbrot`) | 229 bis 232 |
