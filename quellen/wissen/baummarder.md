@@ -41,55 +41,55 @@ Quellen: BUND „Steckbrief Baummarder“; Wildtierportal Bayern „Baummarder�
 Quellen: BUND „Steckbrief Baummarder“ (Kehlfleck, behaarte Sohlen); Naturnetz Pfannenstil „Marder im Wohngebiet“ (Steinmarder: Fleck, Nase). ⚠ Kehlfarbe kann täuschen: allgemeines Bestimmungswissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er ist ein **Allesfresser**: Kleinsäuger wie Eichhörnchen und Mäuse, Vögel, Eier, Insekten, im Herbst auch **Beeren und Nüsse**.
-   - Frage: Was frisst der Baummarder?
-   - ✔ kleine Tiere, Eier, Beeren und Nüsse · ✘ nur Gras · ✘ nur Holz
-2. Er klettert geschickt und springt bis zu **vier Meter** weit. Der buschige Schwanz hält ihn im **Gleichgewicht**.
-   - Frage: Wozu dient ihm der buschige Schwanz beim Klettern?
-   - ✔ zum Gleichgewicht halten · ✘ zum Graben · ✘ zum Trinken
-3. Die Paarung ist im **Sommer**, die Jungen kommen erst im **Frühling** danach. Das befruchtete Ei macht eine lange **Keimruhe**.
-   - Frage: Wann kommen die Jungen zur Welt?
-   - ✔ im Frühling nach der Sommerpaarung · ✘ zwei Wochen nach der Paarung · ✘ immer an Weihnachten
+1. Gepaart wird im **Hochsommer**, geboren erst im **Frühjahr**. Von etwa neun Monaten ruht das befruchtete Ei rund **fünf Monate** (**Keimruhe**), bevor es weiterwächst.
+   - Frage: Warum liegen zwischen Paarung und Geburt so viele Monate?
+   - ✔ Das befruchtete Ei ruht monatelang. · ✘ Die Jungen wachsen besonders langsam. · ✘ Die Mutter schläft den ganzen Winter.
+2. Beim Klettern kann er seine Füße um **180 Grad** drehen. Das gibt ihm beim Klettern am Stamm **guten Halt**.
+   - Frage: Was gibt dem Baummarder am Stamm besonderen Halt?
+   - ✔ Er kann seine Füße weit nach hinten drehen. · ✘ Er hat Saugnäpfe an den Zehen. · ✘ Er klebt sich mit Speichel fest.
+3. Im **Spätsommer und Herbst** frisst er viele Früchte, Beeren und Nüsse und legt **Vorräte** für den Winter an.
+   - Frage: Wie bereitet sich der Baummarder auf den Winter vor?
+   - ✔ Er legt Nahrungsvorräte an. · ✘ Er frisst gar nichts mehr. · ✘ Er zieht in wärmere Länder.
 
-Quellen: BUND „Steckbrief Baummarder“ (Nahrung, Klettern, Fortpflanzung); Wildtierportal Bayern „Baummarder“ (Paarung Juli und August, Junge März und April).
+Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“ (Keimruhe, Wurfhöhlen); Wikipedia „Baummarder“ (Füße, Vorrat).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Höhlenbäume und alte Bäume** stehen lassen: Dort schläft er und zieht Junge auf.
-   - Frage: Was hilft dem Baummarder am meisten?
-   - ✔ alte Bäume mit Höhlen stehen lassen · ✘ jeden hohlen Baum fällen · ✘ Futterteller im Wald aufstellen
-2. Er frisst viele **Mäuse** und verbreitet mit dem Kot **Samen** von Beeren.
-   - Frage: Wie nützt er dem Wald?
-   - ✔ Er fängt Mäuse und verbreitet Samen. · ✘ Er düngt mit Müll. · ✘ Er schält alle Bäume.
-3. Einen **jungen Marder** allein nicht einfach mitnehmen. Erst **aus Abstand beobachten** und bei Verletzung eine **Wildtierstation** anrufen.
-   - Frage: Du findest einen jungen Marder. Was tust du zuerst?
-   - ✔ aus Abstand beobachten und Fachleute fragen · ✘ sofort mit nach Hause nehmen · ✘ ihm Milch einflößen
+1. Für die **Kinderstube** brauchen die Weibchen **große Baumhöhlen**. Solche dicken, alten Bäume sollte man stehen lassen.
+   - Frage: Was braucht die Marderin für ihre Jungen?
+   - ✔ eine große Baumhöhle in einem alten Baum · ✘ einen Erdbau auf freiem Feld · ✘ ein Schilfnest am Teich
+2. Zum Ruhen am Tag nutzt er auch **Vogelnester und Eichhörnchenkobel**. Wer beim Waldarbeiten **große Nester** schont, lässt ihm Schlafplätze.
+   - Frage: Warum schont man große alte Nester im Baum?
+   - ✔ Sie dienen auch als Ruheplatz für den Marder. · ✘ Sie halten den Stamm warm. · ✘ Sie vertreiben die Borkenkäfer.
+3. Der **Straßenverkehr** trifft ihn stark: In Baden-Württemberg ist etwa **ein Drittel** der in der Jagdstatistik erfassten Baummarder überfahren.
+   - Frage: Wie groß ist der Anteil überfahrener Tiere in der Statistik in Baden-Württemberg?
+   - ✔ etwa ein Drittel · ✘ weniger als einer von hundert · ✘ fast alle
 
-Quellen: BUND „Steckbrief Baummarder“ (Höhlen, Nahrung, Früchte). ⚠ Samenverbreitung und Umgang mit Jungtieren: allgemeines Wildtierwissen.
+Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“ (Höhlen, Ruheplätze, Verkehr). ⚠ Umgang mit Jungtieren: allgemeines Wildtierwissen.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Sein Name **„Edelmarder“** kommt vom früher sehr begehrten **Pelz**. Die Pelzjagd hat ihn mancherorts selten gemacht.
-   - Frage: Warum heißt er auch Edelmarder?
-   - ✔ wegen seines früher begehrten Pelzes · ✘ weil er Edelsteine sammelt · ✘ weil er nur Trüffel frisst
-2. Alter Spruch: **„Marder trinken nur das Blut.“** Prüfen: Falsch. Er frisst seine Beute und auch viele Früchte.
-   - Frage: Stimmt es, dass Marder nur Blut trinken?
-   - ✔ Nein, sie fressen Beute und Früchte. · ✘ Ja, immer. · ✘ Ja, nur im Winter.
-3. Alter Rat für den Hühnerstall, der heute noch gilt: **Abends zumachen** und **Löcher verschließen**, denn Marder schlüpfen durch kleine Spalten.
-   - Frage: Wie schützt man Hühner vor Mardern?
-   - ✔ den Stall abends dicht verschließen · ✘ die Tür offen lassen · ✘ Eier vor den Stall legen
+1. Der Name **„Edelmarder“** stammt vom früher sehr begehrten **Winterpelz**. Die starke Pelzjagd hat ihn mancherorts **selten** gemacht.
+   - Frage: Was hat den Baummarder früher mancherorts selten gemacht?
+   - ✔ die Jagd nach seinem wertvollen Pelz · ✘ der Bau von Nistkästen · ✘ das Sammeln von Pilzen
+2. Alter Spruch: **„Marder trinken nur das Blut.“** Falsch. Er **frisst** seine Beute und dazu viele Früchte.
+   - Frage: Was stimmt über die Nahrung des Marders?
+   - ✔ Er frisst die Beute selbst und auch Früchte. · ✘ Er trinkt ausschließlich Blut. · ✘ Er lebt nur von Baumrinde.
+3. Alte Spurenleser-Regel: **„An der Fährte erkennst du den Marder.“** Nur teilweise: **Marder** ja, aber **Baum- und Steinmarder** lassen sich an Trittspuren **nicht sicher** trennen.
+   - Frage: Was kann eine Marderspur im Schnee nicht sicher zeigen?
+   - ✔ ob es ein Baum- oder ein Steinmarder war · ✘ ob ein Tier dort gelaufen ist · ✘ in welche Richtung es ging
 
-Quellen: BUND „Steckbrief Baummarder“ (Pelz, Nahrung); Naturnetz Pfannenstil „Marder im Wohngebiet“ (Haustiere nachts einschließen). ⚠ Blut-Spruch: verbreiteter Volksglaube.
+Quellen: BUND „Steckbrief Baummarder“ (Pelz, Nahrung); HLNUG Artgutachten Baummarder 2008 (Trittspuren). ⚠ Blut-Spruch: verbreiteter Volksglaube.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er unterliegt dem **Jagdrecht**. Nur **Jäger** dürfen ihn und nur in der **Jagdzeit** bejagen. Du fängst und tötest ihn nicht.
-   - Frage: Darfst du selbst einen Baummarder fangen?
-   - ✔ Nein, das dürfen nur Berechtigte zur Jagdzeit. · ✘ Ja, jederzeit mit einer Kiste. · ✘ Ja, wenn er hübsch ist.
-2. Er steht auf der **Vorwarnliste** der Roten Liste. Er braucht **große, zusammenhängende Wälder**.
-   - Frage: Was braucht der Baummarder, damit es ihm gut geht?
-   - ✔ große zusammenhängende Wälder · ✘ viele neue Straßen · ✘ kahle Flächen
-3. Viele Marder sterben **im Straßenverkehr**. In der Dämmerung im Wald **vorsichtig fahren**.
-   - Frage: Wie schützt du Marder unterwegs?
-   - ✔ im Wald bei Dämmerung langsam fahren · ✘ laut hupend rasen · ✘ Futter an die Straße legen
+1. Am **Schädel** trennen Fachleute die beiden Marder an den Backenzähnen: Beim Baummarder ist der dritte vordere Backenzahn außen **eingebuchtet**, beim Steinmarder **nach außen gewölbt**.
+   - Frage: Woran unterscheidet man die Schädel von Baum- und Steinmarder?
+   - ✔ an der Form bestimmter Backenzähne · ✘ an der Zahl der Augenhöhlen · ✘ an der Farbe der Knochen
+2. Forschende stellen **Lockstöcke** auf, an denen Haare hängen bleiben. Die Art bestimmen sie am sichersten über das **Erbgut**. Unter dem Mikroskop braucht man dafür mindestens **10 bis 20** lange Deckhaare.
+   - Frage: Wie weist man Baummarder nach, ohne sie zu fangen?
+   - ✔ mit Haaren, die an Lockstöcken hängen bleiben · ✘ indem man Bäume fällt und nachsieht · ✘ durch Zählen aller Eichhörnchen
+3. Auch **Fotofallen** helfen, aber Geduld ist nötig: In einer Schweizer Studie brauchte man **sieben Zeiträume von je 14 Tagen**, um ihn mit 95 % Sicherheit nachzuweisen, wenn er da war.
+   - Frage: Was zeigt die Schweizer Fotofallen-Studie?
+   - ✔ Man muss viele Wochen lang warten. · ✘ Ein einziger Nachmittag reicht immer. · ✘ Baummarder lassen sich nie fotografieren.
 
-Quellen: BUND „Steckbrief Baummarder“ (Vorwarnliste, Verkehr); Wildtierportal Bayern „Baummarder“ (Jagdrecht).
+Quellen: HLNUG Artgutachten Baummarder 2008 (Haarfallen, Fotofallen); Ebertseifen Lebensräume „Der Steinmarder“ (Gebiss).
 
-(Geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

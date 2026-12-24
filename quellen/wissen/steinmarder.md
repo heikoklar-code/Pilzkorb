@@ -41,55 +41,55 @@ Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“; Naturnetz Pfannenst
 Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Abdrücke, Kot, Mehl). ⚠ Vergleich mit der Katze: allgemeines Spurenwissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er ist ein **Allesfresser**: Mäuse, Ratten und Vögel, aber auch **Obst**, Insekten und Essensreste.
-   - Frage: Was frisst der Steinmarder?
-   - ✔ Mäuse, Obst, Insekten und Reste · ✘ nur Gummi von Kabeln · ✘ nur Heu
-2. Im Auto **beißt er Kabel und Schläuche** an, oft weil ein **anderer Marder** dort seinen Geruch hinterlassen hat. Er frisst das Gummi nicht zum Sattwerden.
-   - Frage: Warum beißt ein Marder oft besonders wütend ins Auto?
-   - ✔ weil ein Rivale dort gerochen hat · ✘ weil Gummi seine Hauptnahrung ist · ✘ weil er Benzin trinkt
-3. Er verteidigt ein **Revier**. Vertreibt oder tötet man ihn, zieht meist **bald ein anderer** ein. Darum hilft vor allem **Aussperren**.
-   - Frage: Warum bringt Wegfangen wenig?
-   - ✔ Ein anderer Marder übernimmt das Revier. · ✘ Er findet immer zurück, auch vom Mond. · ✘ Marder werden davon größer.
+1. Gepaart wird von **Juni bis August**, die Jungen kommen aber erst im **März oder April**. Die eigentliche Tragzeit dauert nur rund **einen Monat**, davor ruht das befruchtete Ei (**Keimruhe**).
+   - Frage: Wie lange dauert beim Steinmarder die eigentliche Tragzeit?
+   - ✔ nur rund einen Monat · ✘ volle acht Monate · ✘ etwa zwei Jahre
+2. Ein Revier misst etwa **12 bis 210 Hektar**. Männchen haben **größere** Reviere als Weibchen, und im **Winter** sind die Reviere **kleiner** als im Sommer.
+   - Frage: Wann ist das Revier eines Steinmarders eher kleiner?
+   - ✔ im Winter · ✘ im Hochsommer · ✘ immer gleich groß
+3. **Autobisse** kosten viel: 2022 meldeten die Versicherer rund **214.000** Marderschäden an teilkasko- und vollkaskoversicherten Autos, zusammen **104 Millionen Euro**.
+   - Frage: Wie viele Marderschäden an Autos gab es 2022 ungefähr bei den Versicherern?
+   - ✔ über 200.000 · ✘ etwa 200 · ✘ über 20 Millionen
 
-Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“; Naturnetz Pfannenstil „Marder im Wohngebiet“.
+Quellen: Wikipedia „Steinmarder“ (Keimruhe, Reviergröße, Autoschäden nach Zahlen der Versicherer 2022).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Fürs Auto helfen: **Hartplastik-Schläuche um Kabel**, **Motorwäsche** gegen Duftmarken und eine **Elektroschutz-Anlage**, die am wirksamsten ist.
-   - Frage: Was schützt das Auto am besten?
-   - ✔ Kabelschutz, Motorwäsche und Elektroschutz · ✘ Wurst im Motorraum · ✘ die Motorhaube offen lassen
-2. Ein Loch zum Dachboden verschließt man **erst, wenn der Marder draußen ist**, am besten **nachts**, wenn er unterwegs ist.
-   - Frage: Wann verschließt du den Einschlupf?
-   - ✔ wenn der Marder sicher draußen ist · ✘ wenn er gerade drinnen schläft · ✘ sofort, egal wer drin ist
-3. **Von März bis in den Sommer** ziehen Marder Junge auf. Dann nicht aussperren, sonst verhungern die Jungen im Haus.
-   - Frage: Warum verschließt du im Frühling nichts?
-   - ✔ Junge könnten eingesperrt werden und verhungern. · ✘ Der Putz hält im Frühling nie. · ✘ Marder sind dann unsichtbar.
+1. Fürs Auto: **Hartplastik-Schläuche** um die Kabel, eine **Motorwäsche** gegen fremde Duftmarken und am wirksamsten eine **Elektroschutz-Anlage**.
+   - Frage: Warum hilft eine Motorwäsche nach Marderbesuch?
+   - ✔ Sie entfernt Duftmarken, die Rivalen reizen. · ✘ Sie macht das Gummi härter als Stahl. · ✘ Sie vertreibt den Marder für immer aus dem Ort.
+2. Den Einschlupf zum Dachboden verschließt man **nachts**, wenn der Marder sicher **draußen** ist.
+   - Frage: Wann verschließt du das Marderloch?
+   - ✔ nachts, wenn er unterwegs ist · ✘ mittags, wenn er schläft · ✘ egal wann, auch mit Tier im Haus
+3. **Von März bis in den Sommer** ziehen Marder Junge auf. Dann nicht aussperren, sonst **verhungern** die Jungen im Haus.
+   - Frage: Warum sperrst du im Frühling keinen Marder aus?
+   - ✔ Die Jungen könnten eingesperrt verhungern. · ✘ Der Mörtel hält im Frühling nicht. · ✘ Marder ziehen dann ohnehin fort.
 
-Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Schutz, nachts verschließen, nicht März bis Juni); Naturnetz Pfannenstil „Marder im Wohngebiet“ (März bis Juli, Kabelschutz, Motorwäsche).
+Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Schutz, nachts verschließen, Jungenzeit); Naturnetz Pfannenstil „Marder im Wohngebiet“ (Kabelschutz, Motorwäsche).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Tipp: **Hundehaare und Ultraschall vertreiben jeden Marder.** Prüfen: Darauf ist **kein Verlass**.
-   - Frage: Kann man sich auf Hundehaare verlassen?
-   - ✔ Nein, sie wirken nicht zuverlässig. · ✘ Ja, für immer. · ✘ Ja, wenn der Hund schwarz ist.
-2. Alte Hühnerstall-Regel: **Abends dicht machen.** Gehege haben kleine Maschen, höchstens **4 cm**.
-   - Frage: Wie weit dürfen die Maschen höchstens sein?
-   - ✔ etwa 4 cm · ✘ etwa 30 cm · ✘ so groß wie ein Fenster
-3. **Fallobst aufsammeln** und **Kompost abdecken**: So lockt der Garten weniger Marder an.
-   - Frage: Was hilft im Garten gegen Marderbesuch?
-   - ✔ Fallobst sammeln, Kompost abdecken · ✘ Obst liegen lassen · ✘ Essensreste auslegen
+1. Alter Tipp: **„Hundehaare vertreiben jeden Marder.“** Darauf ist **kein Verlass**, ebenso wenig auf Ultraschall.
+   - Frage: Was gilt für Hundehaare und Ultraschall?
+   - ✔ Beides wirkt nicht zuverlässig. · ✘ Beides wirkt ein Leben lang. · ✘ Nur schwarze Hundehaare wirken.
+2. Alter Weg: **„Fang den Marder weg, dann ist Ruhe.“** Meist zieht **bald ein anderer** in das freie Revier ein. Nur **Aussperren** hilft dauerhaft.
+   - Frage: Was passiert oft, wenn ein Marder weggefangen wird?
+   - ✔ Ein anderer übernimmt das Revier. · ✘ Alle Marder meiden den Ort für immer. · ✘ Die Mäuse verschwinden gleich mit.
+3. Alte Hühnerstall-Regel: **Abends dicht machen.** Am Gehege dürfen die Maschen höchstens etwa **4 cm** weit sein.
+   - Frage: Wie weit dürfen die Maschen am Hühnergehege höchstens sein?
+   - ✔ etwa 4 cm · ✘ etwa 15 cm · ✘ etwa 30 cm
 
-Quellen: Naturnetz Pfannenstil „Marder im Wohngebiet“.
+Quellen: Naturnetz Pfannenstil „Marder im Wohngebiet“; „Wildtiere im Stadtgebiet – Der Steinmarder“ (Revier).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er unterliegt dem **Jagdrecht**. **Fangen oder töten** darfst du ihn nicht selbst, das ist Sache von **Berechtigten**.
-   - Frage: Darfst du eine Falle für den Marder aufstellen?
-   - ✔ Nein, das dürfen nur Berechtigte mit Erlaubnis. · ✘ Ja, jede beliebige Falle. · ✘ Ja, mit Gift geht es auch.
-2. **Nicht füttern**, auch nicht versehentlich mit Tierfutter vor der Tür.
-   - Frage: Wohin mit dem Katzenfutter über Nacht?
-   - ✔ ins Haus holen · ✘ vor die Tür stellen · ✘ auf den Dachboden tragen
-3. Gib weiter: **Aussperren statt verfolgen.** So kommt man friedlich mit dem Nachbarn Marder aus.
-   - Frage: Was ist der beste Weg mit einem Marder am Haus?
-   - ✔ Zugänge dicht machen, zur richtigen Zeit · ✘ Gift auslegen · ✘ ihn anfüttern
+1. Ein verstecktes Merkmal: Die **Unterwolle** des Steinmarders ist **weiß**. Man sieht sie, wenn das dunklere Deckhaar auseinanderfällt.
+   - Frage: Welche Farbe hat die Unterwolle des Steinmarders?
+   - ✔ weiß · ✘ leuchtend rot · ✘ tiefschwarz
+2. Am **Gebiss**: Der Steinmarder hat **38 Zähne**. Sein dritter vorderer Backenzahn ist außen **gewölbt**, beim Baummarder **eingebuchtet**.
+   - Frage: Wie sieht beim Steinmarder der dritte vordere Backenzahn außen aus?
+   - ✔ nach außen gewölbt · ✘ tief eingebuchtet · ✘ gegabelt wie der Kehlfleck
+3. Von **3 bis 5 Jungen** überleben das erste Jahr oft nur **1 bis 2**. Frei lebend werden Steinmarder höchstens etwa **10 Jahre** alt, die meisten sterben viel früher.
+   - Frage: Wie viele Junge eines Wurfs überleben oft das erste Jahr?
+   - ✔ nur ein bis zwei · ✘ immer alle · ✘ mindestens zehn
 
-Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Jagdrecht, Fütterverbot Berlin, Aussperren).
+Quellen: Ebertseifen Lebensräume „Der Steinmarder“ (Gebiss, Unterwolle, Lebensdauer, Jungensterblichkeit).
 
-(Geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

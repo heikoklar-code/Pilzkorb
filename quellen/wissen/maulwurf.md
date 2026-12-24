@@ -41,55 +41,55 @@ Quellen: NABU-Info „Maulwürfe“.
 Quellen: NABU-Info „Maulwürfe“ (Hügel, Wühlmaus, Nahrung).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er frisst vor allem **Regenwürmer**, dazu Engerlinge, Schnecken und Larven, am Tag etwa **die Hälfte seines Gewichts**.
-   - Frage: Was frisst der Maulwurf vor allem?
-   - ✔ Regenwürmer und Insektenlarven · ✘ Blumenzwiebeln · ✘ Rasenhalme
-2. Er ist ein **Einzelgänger** und läuft seine Gänge alle paar Stunden ab, um zu fressen, was hineingeraten ist.
-   - Frage: Wozu dienen ihm die Gänge auch?
-   - ✔ als Jagdstrecke für Beute · ✘ als Treffpunkt für viele Maulwürfe · ✘ als Wasserleitung
-3. Seine Hügel zeigen einen **lebendigen Boden** mit viel Futter.
-   - Frage: Was verraten Maulwurfshügel über den Boden?
-   - ✔ Er lebt und hat viele Bodentiere. · ✘ Er ist vergiftet. · ✘ Er besteht nur aus Stein.
+1. Für den Winter legt er **lebende Regenwürmer** auf Vorrat: Er **beißt ihnen das Vorderende** an, sodass sie nicht fliehen, aber frisch bleiben. Man hat schon fast **800 Würmer** in einem Vorrat gefunden.
+   - Frage: Wie hält der Maulwurf seinen Wurmvorrat frisch?
+   - ✔ Er verletzt das Vorderende, die Würmer leben weiter. · ✘ Er trocknet sie oben in der Sonne. · ✘ Er legt sie in eine Wasserpfütze.
+2. In den Gängen ist die Luft **knapp an Sauerstoff**. Sein Blut enthält darum sehr viel **Hämoglobin**, den roten Stoff, der Sauerstoff trägt.
+   - Frage: Wie kommt der Maulwurf mit der schlechten Luft zurecht?
+   - ✔ Sein Blut kann besonders viel Sauerstoff tragen. · ✘ Er atmet durch die Haut seiner Pfoten. · ✘ Er hält stundenlang den Atem an.
+3. Sein Fell hat **keinen Strich**. Es lässt sich in jede Richtung legen, darum kann er in engen Gängen **vorwärts und rückwärts** laufen.
+   - Frage: Warum kann der Maulwurf gut rückwärts durch enge Gänge laufen?
+   - ✔ Sein Fell hat keine feste Wuchsrichtung. · ✘ Er hat Augen am Hinterteil. · ✘ Seine Gänge sind sehr breit.
 
-Quellen: NABU-Info „Maulwürfe“.
+Quellen: NABU „Beim Maulwurf zu Besuch“ (Vorrat, Blut, Fell); Wikipedia „Europäischer Maulwurf“ (Vorratsmenge).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Er ist ein **Nützling**: Er frisst Schnecken und Engerlinge und **lockert den Boden**.
-   - Frage: Warum ist der Maulwurf im Garten nützlich?
-   - ✔ Er frisst Schädlinge und lockert den Boden. · ✘ Er düngt mit Salz. · ✘ Er mäht den Rasen.
-2. Die **lockere Erde** aus den Hügeln ist gute **Erde für Beete und Töpfe**.
-   - Frage: Was kannst du mit der Hügelerde machen?
-   - ✔ für Beete und Töpfe verwenden · ✘ als Brennstoff nutzen · ✘ sofort wegwerfen, sie ist giftig
-3. Stört er sehr, darf man ihn höchstens **sanft vertreiben**, etwa durch **Klopfen** auf Pfähle oder Gerüche. Nie ertränken.
-   - Frage: Was ist erlaubt?
-   - ✔ sanft vertreiben, etwa durch Klopfen · ✘ die Gänge fluten · ✘ eine Falle stellen
+1. Die **Verwühlprobe** zeigt, wer im Gang lebt: Öffne ein kurzes Stück. Eine **Wühlmaus** stopft es oft in wenigen Stunden zu. Der **Maulwurf** braucht meist Tage. Sein Gang ist **quer-oval**, der der Wühlmaus **rund bis hoch-oval**.
+   - Frage: Ein geöffneter Gang ist nach wenigen Stunden zugestopft. Wer war das eher?
+   - ✔ eine Wühlmaus · ✘ ein Maulwurf · ✘ ein Regenwurm
+2. Stört er sehr, darf man ihn nur **sanft vertreiben**, etwa durch regelmäßiges **Klopfen** auf eingeschlagene Holzpfähle. Fangen, ertränken oder vergasen ist verboten.
+   - Frage: Was ist als Mittel gegen den Maulwurf erlaubt?
+   - ✔ Klopfen auf Holzpfähle · ✘ Wasser in die Gänge pumpen · ✘ eine Zangenfalle stellen
+3. **Lichtschächte und Gruben abdecken**: Ohne Futter überlebt ein Maulwurf nur etwa **zehn Stunden**.
+   - Frage: Wie lange hält ein Maulwurf ohne Futter durch?
+   - ✔ nur etwa zehn Stunden · ✘ rund drei Wochen · ✘ den ganzen Winter
 
-Quellen: NABU-Info „Maulwürfe“ (Nutzen, Erde, Vergrämen).
+Quellen: Sächsische Publikationsdatenbank, Merkblatt zu Wühlmäusen (Gangform, Verwühlprobe); NABU-Info „Maulwürfe“ (Vergrämen); NABU „Beim Maulwurf zu Besuch“ (Hunger).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Klage: **„Der Maulwurf frisst die Wurzeln.“** Falsch. Er frisst Tiere, Pflanzen nur aus Versehen.
-   - Frage: Frisst der Maulwurf deine Wurzeln?
-   - ✔ Nein, er frisst vor allem Kleintiere. · ✘ Ja, am liebsten Salat. · ✘ Ja, nur die Kartoffeln.
-2. Alter Glaube: **„Der Maulwurf ist blind.“** Nicht ganz: Er hat **winzige Augen** im Fell und verlässt sich vor allem auf die **Tasthaare** an der Schnauze.
-   - Frage: Womit findet sich der Maulwurf vor allem zurecht?
-   - ✔ mit feinen Tasthaaren an der Schnauze · ✘ mit großen scharfen Augen · ✘ mit langen Ohrmuscheln
-3. Alter Trick mit **eingegrabenen Flaschen**, die im Wind pfeifen: Geprüft hilft er **nicht**.
-   - Frage: Helfen halb eingegrabene Flaschen?
-   - ✔ Nein, sie helfen nicht. · ✘ Ja, immer. · ✘ Ja, wenn Saft drin ist.
+1. Alte Meinung: **„Viele Hügel, viele Maulwürfe.“** Oft ist es **nur einer**: Sein Gangsystem kann bis **2 Kilometer** lang sein.
+   - Frage: Was bedeuten viele Hügel auf einer Wiese oft?
+   - ✔ Ein einzelnes Tier hat weit gegraben. · ✘ Jeder Hügel hat seinen eigenen Maulwurf. · ✘ Eine ganze Herde ist zu Besuch.
+2. Alter Glaube: **„Der Maulwurf ist blind.“** Nicht ganz: Er hat **winzige Augen** im Fell, verlässt sich aber vor allem auf Tasten, Riechen und Hören.
+   - Frage: Was stimmt über die Augen des Maulwurfs?
+   - ✔ Sie sind winzig und im Fell verborgen. · ✘ Er hat gar keine Augen. · ✘ Er sieht so scharf wie ein Greifvogel.
+3. Alter Gartentrick: **halb eingegrabene Flaschen**, in denen der Wind pfeift. Er **hilft nicht**.
+   - Frage: Helfen eingegrabene Flaschen gegen Maulwürfe?
+   - ✔ Nein, sie helfen nicht. · ✘ Ja, jede Flasche vertreibt ihn sofort. · ✘ Ja, aber nur mit Saft darin.
 
-Quellen: NABU-Info „Maulwürfe“.
+Quellen: Deutsche Wildtier Stiftung „Maulwurf“ (Gangsystem); NABU-Info „Maulwürfe“ (Augen, Flaschen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nach dem Gesetz darfst du ihn **nicht stören, fangen oder töten**. Auch seine Wohnstätte ist geschützt.
-   - Frage: Was schützt das Gesetz beim Maulwurf?
-   - ✔ das Tier und seine Wohnung · ✘ nur seine Hügel im Winter · ✘ gar nichts
-2. **Schächte und Gruben abdecken**: Fällt er hinein, **verhungert er nach wenigen Stunden**.
-   - Frage: Warum deckst du Lichtschächte ab?
-   - ✔ Damit kein Maulwurf darin verhungert. · ✘ Damit er besser hineinkommt. · ✘ Damit er im Licht schlafen kann.
-3. Gib weiter: **Hügel mit Gelassenheit sehen.** Ein paar Haufen sind ein Zeichen für Leben.
-   - Frage: Wie erklärst du einem Nachbarn die Hügel?
-   - ✔ als Zeichen für einen lebendigen Boden · ✘ als Grund für Gift · ✘ als Zeichen für ein Erdbeben
+1. An der Rüsselspitze sitzt das **Eimersche Organ**, ein feines Tastorgan mit **fünfmal so vielen Nervenfasern** wie in einer Menschenhand.
+   - Frage: Wozu dient das Eimersche Organ?
+   - ✔ zum sehr feinen Tasten an der Schnauze · ✘ zum Lagern von Würmern · ✘ zum Wärmen der Jungen
+2. Seine Grabhand hat eine Art **sechsten Finger**: ein **sichelförmiger Knochen** am Rand macht die Schaufel breiter.
+   - Frage: Was macht die Grabschaufel des Maulwurfs noch breiter?
+   - ✔ ein zusätzlicher sichelförmiger Knochen · ✘ eine Schwimmhaut aus Horn · ✘ ein Büschel langer Krallenhaare
+3. Auch die **Jahreszeit** hilft beim Deuten: Neue **Maulwurfshügel** entstehen am meisten im **Juni**, die großen Erdhaufen im **Herbst** stammen vor allem von **Wühlmäusen**.
+   - Frage: Von wem stammen große neue Erdhaufen im Herbst vor allem?
+   - ✔ von Wühlmäusen · ✘ von Maulwürfen · ✘ von Feldhasen
 
-Quellen: NABU-Info „Maulwürfe“; Bundesnaturschutzgesetz § 44.
+Quellen: Deutsche Wildtier Stiftung „Maulwurf“ (Eimersches Organ); Wikipedia „Europäischer Maulwurf“ (Sichelbein); Merkblatt zu Wühlmäusen (Zeit der Hügel).
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

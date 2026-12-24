@@ -41,55 +41,55 @@ Quellen: NABU „Wölfe in Deutschland – Fragen und Antworten“ (keine Wildni
 Quellen: DBBW „Portrait des europäischen Grauwolfes“ (Körperbau, Trab); Wolfsmonitoring Sachsen, Spurenbogen (Gangart wird über längere Strecken erfasst). ⚠ Ähnliche Hunderassen und Einzelabdruck: allgemeines Bestimmungswissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ein **Rudel ist eine Familie**: Eltern, Welpen und die Jungen vom Vorjahr, meist **5 bis 10 Tiere**.
-   - Frage: Wer lebt in einem Wolfsrudel?
-   - ✔ eine Familie mit Eltern und Jungen · ✘ hundert fremde Wölfe · ✘ Wölfe und Füchse zusammen
-2. Seine Hauptbeute sind **Rehe, Rothirsche und Wildschweine**. Oft erwischt er **kranke und schwache** Tiere.
-   - Frage: Was frisst der Wolf bei uns vor allem?
-   - ✔ Rehe, Hirsche und Wildschweine · ✘ Pilze und Beeren · ✘ vor allem Fische
-3. Ungeschützte **Schafe und Ziegen** sind für ihn leichte Beute. Ein **Elektrozaun** (mindestens 90 cm, besser 120 cm hoch, unterster Draht höchstens 20 cm über dem Boden) schützt die Herde.
-   - Frage: Wie schützt man Schafe vor dem Wolf?
-   - ✔ mit einem guten Elektrozaun bis dicht an den Boden · ✘ mit einer bunten Schnur · ✘ indem man die Schafe nachts weit verteilt
+1. Eine Wolfsfamilie verteidigt ein **Revier von etwa 100 bis 350 Quadratkilometern**. Es wird mit **Kot, Urin und Heulen** markiert. Je weniger Beute, desto größer das Revier. Heulen hören andere Wölfe über **mehrere Kilometer**.
+   - Frage: Wovon hängt die Größe eines Wolfsreviers vor allem ab?
+   - ✔ davon, wie viel Beute es gibt · ✘ von der Fellfarbe der Eltern · ✘ von der Zahl der Spaziergänger
+2. Forschende haben in der Lausitz über **2.000 Kotproben** untersucht: Rund die Hälfte der Beute waren **Rehe** (52 %), dann **Rothirsche** (25 %) und **Wildschweine** (16 %). Nutztiere machten **weniger als 1 %** aus.
+   - Frage: Was fand man am häufigsten im Kot der Wölfe in der Lausitz?
+   - ✔ Reste von Rehen · ✘ Reste von Schafen · ✘ Reste von Fischen
+3. Junge Wölfe wandern auf Reviersuche sehr weit: **70 bis 80 Kilometer in einer Nacht** sind keine Seltenheit, manche legen **über 1.000 Kilometer** zurück.
+   - Frage: Wie weit kann ein junger Wolf auf Wanderschaft in einer Nacht laufen?
+   - ✔ rund 70 bis 80 Kilometer · ✘ höchstens 2 Kilometer · ✘ mehr als 500 Kilometer
 
-Quellen: DBBW „FAQ“ (Rudel, Beute); NABU „Wölfe in Deutschland – Fragen und Antworten“ (kranke Tiere, Zaunmaße).
+Quellen: DBBW „FAQ“ (Reviergröße, Markieren); HLNUG „Wie lebt ein Wolf“ (Hörweite, Wanderungen); NABU „Was frisst der Wolf?“ (Losungsanalysen aus der Lausitz).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Wölfe **nie anlocken oder füttern**, auch keine Essensreste liegen lassen. Sonst verlieren sie die Scheu und werden aufdringlich.
-   - Frage: Warum darf man Wölfe nicht füttern?
-   - ✔ Sie verlieren die Scheu vor Menschen. · ✘ Sie werden davon zu müde. · ✘ Sie wechseln dann die Fellfarbe.
-2. **Sichtungen** meldet man an die **Wolfsstelle oder Behörde** im Bundesland, möglichst mit Foto, Ort und Uhrzeit.
-   - Frage: Was tust du nach einer Wolfssichtung?
-   - ✔ mit Ort und Zeit bei der zuständigen Stelle melden · ✘ den Wolf verfolgen · ✘ Futter an die Stelle legen
-3. Wölfe sind **in der Regel nicht gefährlich** für Menschen, Angriffe sind eine extreme Ausnahme. Trotzdem ist es ein **Wildtier**: 2026 wurde erstmals seit der Rückkehr ein Mensch verletzt. Darum immer Abstand.
-   - Frage: Wie gefährlich ist der Wolf für Menschen?
-   - ✔ Angriffe sind sehr selten, Abstand bleibt wichtig. · ✘ Er jagt jeden Spaziergänger. · ✘ Er ist zahm wie ein Haushund.
+1. Empfohlen wird ein **Elektrozaun** von mindestens **120 cm** Höhe mit **4.000 Volt**. Der unterste stromführende Draht verläuft höchstens **20 cm** über dem Boden, damit der Wolf nicht **untendurch** gräbt oder schlüpft.
+   - Frage: Warum sitzt der unterste Draht so tief?
+   - ✔ damit der Wolf nicht untendurch kommt · ✘ damit Schafe darauf ruhen können · ✘ damit er Regenwasser ableitet
+2. Findest du eine Spur, verfolge und **fotografiere** sie mit etwas zum **Größenvergleich**. Ein Wolf läuft oft **über weite Strecken gerade**, ein Hund in **Schleifen** und unruhig. Ein einzelner Abdruck beweist nichts.
+   - Frage: Was macht eine Wolfsspur für Fachleute aussagekräftig?
+   - ✔ ein langer, gerader Verlauf · ✘ ein einzelner besonders tiefer Abdruck · ✘ viele Schleifen rund um Bäume
+3. Seit April 2026 steht der Wolf im **Bundesjagdgesetz**. Er ist trotzdem **geschützt**: Abschießen dürfen ihn nur Berechtigte nach **strengen Regeln**.
+   - Frage: Was bedeutet es, dass der Wolf im Jagdrecht steht?
+   - ✔ Er bleibt geschützt, Abschüsse sind streng geregelt. · ✘ Jeder darf ihn jederzeit schießen. · ✘ Er darf als Haustier gehalten werden.
 
-Quellen: DBBW „FAQ“ (Füttern, Melden, Gefährlichkeit); BfN „Häufig gefragt: Wolf“ (Verletzung am 30.03.2026).
+Quellen: NABU „Wölfe in Deutschland – Fragen und Antworten“ (Zaunmaße, Spannung); Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“ (in Kraft seit 2. April 2026); HLNUG „Wölfe erkennen“ (Spur, Kot, Handschuhe).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Angst aus Märchen: **„Der böse Wolf lauert Menschen auf.“** Prüfen: Menschen gehören nicht zu seiner Beute. Er jagt vor allem Rehe, Hirsche und Wildschweine.
-   - Frage: Stimmt es, dass Wölfe Menschen auflauern?
-   - ✔ Nein, Menschen sind nicht seine Beute. · ✘ Ja, wie im Rotkäppchen. · ✘ Ja, aber nur sonntags.
-2. Früher war **Tollwut** ein häufiger Grund für gefährliche Wölfe. Deutschland ist seit **2008** frei von der bodengebundenen Tollwut.
-   - Frage: Welche Krankheit machte früher viele Wölfe gefährlich?
-   - ✔ die Tollwut · ✘ der Schnupfen · ✘ die Masern
-3. Ein alter Hirtenschutz wirkt heute noch: **Herdenschutzhunde** bleiben bei der Herde und vertreiben Angreifer.
-   - Frage: Welches alte Mittel schützt Herden vor dem Wolf?
-   - ✔ Herdenschutzhunde · ✘ Glöckchen an jedem Grashalm · ✘ ein Spiegel am Stall
+1. Alte Angst: **„Der Wolf lauert Menschen auf.“** Menschen gehören nicht zu seiner Beute. Früher war oft die **Tollwut** schuld an gefährlichen Wölfen. Deutschland gilt seit **2008** als frei von dieser Tollwut.
+   - Frage: Welche Krankheit steckte früher oft hinter gefährlichen Wölfen?
+   - ✔ die Tollwut · ✘ die Masern · ✘ der Schnupfen
+2. Alte Sorge: **„Bald ist der ganze Wald voller Wölfe.“** Ein Revier gehört **einer Familie** und wird gegen fremde Wölfe verteidigt. Darum passen in ein Gebiet nur begrenzt viele.
+   - Frage: Warum leben in einem Gebiet nicht beliebig viele Wölfe?
+   - ✔ Jede Familie verteidigt ein großes Revier. · ✘ Wölfe bekommen nur alle zehn Jahre Junge. · ✘ Wölfe vertragen keinen Regen.
+3. Ein alter Hirtenschutz wirkt noch heute: **Herdenschutzhunde** wachsen als Welpen **in die Herde** hinein und verteidigen sie wie ihr Rudel, vor allem nachts. **Hütehunde** dagegen halten die Herde tagsüber **zusammen**.
+   - Frage: Was unterscheidet den Herdenschutzhund vom Hütehund?
+   - ✔ Er lebt in der Herde und bewacht sie. · ✘ Er treibt die Schafe auf Pfiff umher. · ✘ Er jagt Wölfe bis in ihr Revier.
 
-Quellen: DBBW „FAQ“ (Tollwut, Beute); Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“ (Zäune, Herdenschutzhunde).
+Quellen: DBBW „FAQ“ (Tollwut, Beute, Reviere); Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“; NABU „Wölfe in Deutschland – Fragen und Antworten“ (Herdenschutzhunde).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Seit April 2026 steht der Wolf im **Jagdrecht**. Er ist trotzdem **geschützt**: Schießen dürfen ihn nur Berechtigte nach **strengen Regeln**.
-   - Frage: Darf jeder einen Wolf schießen?
-   - ✔ Nein, nur Berechtigte nach strengen Regeln. · ✘ Ja, jederzeit. · ✘ Ja, wenn er durch den Garten läuft.
-2. Viele Wölfe sterben **im Straßenverkehr**. In Wolfsgebieten fährt man besonders in der Dämmerung aufmerksam.
-   - Frage: Was ist eine große Gefahr für Wölfe?
-   - ✔ der Straßenverkehr · ✘ zu viel Regen · ✘ brütende Meisen
-3. Gib weiter: **Keine Panik, aber Respekt.** Wissen und guter Herdenschutz helfen Mensch und Wolf.
-   - Frage: Was hilft beim Zusammenleben mit dem Wolf?
-   - ✔ Wissen, Abstand und Herdenschutz · ✘ Gerüchte weitererzählen · ✘ Wölfe anfüttern
+1. Fachleute ordnen Meldungen in drei Klassen: **C1** ist ein **eindeutiger Nachweis** (Foto, Totfund, Erbgut), **C2** eine von Geschulten **bestätigte** Spur oder ein Riss, **C3** ein **unbestätigter** Hinweis. Eine Sichtung ohne Foto bleibt **C3**, auch von Erfahrenen.
+   - Frage: Wie wird eine Sichtung ohne Foto eingestuft?
+   - ✔ als unbestätigter Hinweis (C3) · ✘ als eindeutiger Nachweis (C1) · ✘ als bestätigter Riss (C2)
+2. Über **Erbgut** aus Kot, Haaren oder Speichel erkennt das Senckenberg-Institut das **einzelne Tier**, seine Verwandtschaft und das **Herkunftsrudel**. Dort werden jährlich **über 3.000 Proben** untersucht.
+   - Frage: Was verrät eine gute Erbgutprobe über einen Wolf?
+   - ✔ welches Tier es ist und aus welchem Rudel es stammt · ✘ was er nächste Woche fressen wird · ✘ wie viele Kilometer er gestern lief
+3. **Mischlinge** aus Wolf und Hund sind selten, in Deutschland wurden nur **wenige Fälle** belegt. Weil sie die Wildart verfälschen, hat man die Tiere **aus der Natur genommen**.
+   - Frage: Was geschah mit den bekannten Wolf-Hund-Mischlingen?
+   - ✔ Man nahm sie aus der Natur. · ✘ Man setzte sie in andere Wälder aus. · ✘ Man zählte sie als neue Wolfsart.
 
-Quellen: Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“ (in Kraft seit 2. April 2026); NABU „Wölfe in Deutschland – Fragen und Antworten“ (Verkehr).
+Quellen: DBBW „SCALP-Kriterien“; DBBW „FAQ“ (Genetik am Senckenberg-Institut, Mischlinge).
 
-(Geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
