@@ -91,7 +91,7 @@ Gemeldete Handgriffe: Pilze putzen und schneiden · Kräuter in Streifen schneid
 
 ### Stand Gruppe C8 (24.12.2026)
 6 Gerichte liegen in `muster/gerichte/`. 35 Bilder `k5_*` liegen in `motive/` (abgeholt und angesehen, nicht noch einmal bestellen): Serie229 batch_6b2d4c81f7c481908beedf99d4b8ce79, Serie230 batch_6b2d4c832b1081909e96350187e1a619, Serie231 batch_6b2d4c8435408190b6241227070ac30e. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
-Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holundersoße. Bild `k5_astrudel_ziehen` zeigt den Teig mit den Fingern gezogen, der Text rät zu den Handrücken.
+Beim Einbau: Fertigbild `dampfnudeln` zeigt Vanillesoße, im Rezept steht Holundersoße.
 
 ## Gruppe C7: Bildauftrag (24.12.2026, vom Nutzer freigegeben, Sammelauftrag, niedrige Qualität)
 Serie225 batch_6b2d4c847e8081909a2043f6402bbf7b, Serie226 batch_6b2d4c858ae8819082a25131519a6a67, Serie227 batch_6b2d4c86a9608190a4c1c40d6fb07e4d (je 14 Bilder `k4_*`). Nicht noch einmal bestellen.
@@ -103,7 +103,7 @@ Alle 37 Bilder liegen in `motive/` (die 4 Pilzbilder aus Serie 212 ersetzt, gepr
 Gemeldete Handgriffe: Gemüse und Zwiebel würfeln · Zwiebel glasig dünsten · mit Brühe oder Wasser aufgießen · stampfen · heiße Suppe pürieren · Kräuter verlesen und waschen, Brennnessel anfassen · Pilze trocken putzen · mit Mehl bestäuben und glatt angießen · Trockenpilze einweichen und Sud durchseihen · Linsen verlesen · Maronen einritzen, rösten, heiß schälen.
 Stand: alle 42 Bilder abgeholt und in `motive/`, Seiten getestet. Schwach: `k4_sauerteig_gehen` (sieht schon gebacken aus), `k4_kbrotlaib_flach` (kaum als misslungen erkennbar), `k4_kbrotlaib_bereit` (Bärlauch nicht eindeutig). Ersatz als Serie228 erst nach Freigabe.
 Serie228 (3 Ersatzbilder) freigegeben und bestellt: batch_6b2d5225c14881909732bb46d7498295. Nicht noch einmal bestellen.
-Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f4819083875ef01459b2b0. Nicht noch einmal bestellen.
+Serie232 (Ersatz k5_astrudel_ziehen, freigegeben) bestellt: batch_6b2d531491f4819083875ef01459b2b0. Abgeholt und eingesetzt: der Teig liegt jetzt auf den Handrücken.
 
 ## Auftrag: Handgriff-Karten Paket 1 (Stufe 1), Start von Heiko am 24.12.2026 freigegeben
 - 16 Karten, Nummern aus `handgriffe.md`: 1, 2, 3, 4, 5, 6, 11, 15, 16, 25, 27, 29, 37, 40, 45, 51.
