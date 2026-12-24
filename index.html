@@ -506,6 +506,15 @@ const SK={
  salamander:[{n:'Feuchte Ecken',t:'Am Bachufer und im Farnfeld gibt es ein Versteck mehr.'},{n:'Glücksbringer',t:'Seltene Pilzarten wachsen öfter.'}]
 };
 const FR=[6,20];
+// In welchen Monaten man ein Tier sehen kann [von,bis], 1 = Januar. Fehlt ein Tier, ist es das ganze Jahr da.
+const TMON={igel:[4,10],frosch:[3,10],kaefer:[4,10],schnecke:[4,10],dachs:[3,11],frischling:[3,7],salamander:[3,10],hirschk:[5,8],hirschkaefer_weibchen:[5,8],heldbock:[5,8],
+ siebens:[5,10],haselmaus:[5,10],langohr:[4,10],blindschl:[4,10],kroete:[3,10],ameise:[3,10],kaiserm:[6,9],zwergmaus:[4,10],
+ ringelnatter:[4,10],kreuzotter:[4,10],zauneidechse:[4,10],waldeidechse:[4,10],schlingnatter:[4,10],aeskulapnatter:[5,9],
+ gelbbauchunke:[4,9],bergmolch:[3,10],kammmolch:[3,10],teichmolch:[3,10],moorfrosch:[3,4],springfrosch:[3,10],
+ koecherfliege:[4,10],signalkrebs:[4,10],buchdrucker:[4,9],stinkmorchel:[6,10],riesenporling:[6,10],rehkitz:[5,7],
+ gartenrotschwanz:[4,9],schwarzstorch:[3,9],pirol:[5,8],wendehals:[4,9],singdrossel:[3,10],moenchsgrasmuecke:[4,9],waldlaubsaenger:[4,8],
+ wespenbussard:[5,9],rotmilan:[3,10],star:[3,10],waldschnepfe:[3,10],hohltaube:[3,10],bergfink:[10,3]};
+const tierZeit=(k,m=mon())=>{const z=TMON[k];if(!z)return true;const [a,b]=z,n=m+1;return a<=b?n>=a&&n<=b:n>=a||n<=b};
 // Bäume (Laub erkennen) und Partnerpilze
 const BAUM={
  buche:{n:'Rotbuche',p:['altebuche','totholz','moosfels'],f:'Buchenblätter haben einen glatten, leicht welligen Rand und am Rand feine Härchen.'},
@@ -756,9 +765,9 @@ const genMap=()=>{useMap(mon());
   const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
   if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&!((k==='haselmaus'||k==='ringelnatter'||k==='kreuzotter')&&se===1)&&!SURP[k].nacht&&!(SURP[k].ws&&se===1)&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
-  (st.lure||[]).forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...(st.lure||[])];st.lure=[];
+  const da=(st.lure||[]).filter(k=>tierZeit(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=da;st.lure=(st.lure||[]).filter(k=>!tierZeit(k));
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   if(!surp.includes('kiste')&&(fl('marder')>=2||fl('marder')&&R()<.5))surp.push('kiste');
   const PREF={frosch:['bach','farn'],salamander:['bach','farn','moosfels'],hoernchen:['altebuche','kiefer','fichten'],specht:['totholz','altebuche','birken'],dachs:['altebuche','kiefer'],frischling:['altebuche','lichtung'],reh:['lichtung','birken'],eule:['fichten','altebuche'],igel:['altebuche','lichtung','farn']};
@@ -1069,7 +1078,7 @@ const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].leng
    +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Danke! (+${SPENDE.p} Punkte)</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
 const tiereHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
   return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier ins nächste Waldstück und frisst: <b>+3 Freundschaftspunkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
-   +(opts.length?opts.map(([a,f])=>`<div class="stage"><div><b>${SURP[a].n}</b><span>mag ${SP[f].n}${(st.lure||[]).includes(a)?' · kommt ins nächste Waldstück':''}</span></div><button class="go" type="button" data-lure="${a}" ${(st.lure||[]).includes(a)?'disabled':''}>${SP[f].n} auslegen</button></div>`).join(''):'<p>Sammle Nüsse, Beeren und Kastanien. Damit kannst du Tiere ins nächste Waldstück locken.</p>')
+   +(opts.length?opts.map(([a,f])=>`<div class="stage"><div><b>${SURP[a].n}</b><span>mag ${SP[f].n}${(st.lure||[]).includes(a)?' · kommt ins nächste Waldstück':''}</span></div><button class="go" type="button" data-lure="${a}" ${(st.lure||[]).includes(a)||!tierZeit(a,(mon()+1)%12)?'disabled':''}>${tierZeit(a,(mon()+1)%12)?SP[f].n+' auslegen':'Zu dieser Zeit nicht da'}</button></div>`).join(''):'<p>Sammle Nüsse, Beeren und Kastanien. Damit kannst du Tiere ins nächste Waldstück locken.</p>')
    +`<h3>Deine Freundschaften</h3>`+Object.keys(SK).filter(k=>st.book[k]).map(k=>{const f=fl(k),pt=(st.fp||{})[k]||0,nx=FR[Math.min(f,1)];
      return `<div class="stage"><div><b>${SURP[k].n} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span></b><span>${f>=2?'Beste Freunde!':`${pt} von ${nx} Punkten bis ${f?'beste Freunde':'Freunde'}`}</span>${f<2?`<div class="bar"><i style="width:${Math.min(100,pt/nx*100)}%"></i></div>`:''}</div></div>`}).join('')
    +'<small>Nur im Spiel: Im echten Wald Wildtiere bitte nicht füttern.</small>'};

@@ -14,6 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
+- Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. Noch nicht im Paket. Neue Tiere dort eintragen.
 - Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.
 - Am 24.12. eingebaut, im Paket r41: Naturkunde Stufe 5 (40 Arten), Kochbuch Stufe 5, Heilkunde Stufe 5, Räume in Omas Haus (`img/raeume/`). Stufe 5 der Naturkunde hat noch ⚠-Stellen, die Heilkunde-Texte sind nur teilweise gegengelesen.
