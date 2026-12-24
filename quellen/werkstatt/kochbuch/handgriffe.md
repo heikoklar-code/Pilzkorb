@@ -143,3 +143,8 @@ Jede Zeile ist eine Handgriff-Karte. Zahl der Karten steht in der Überschrift.
 52. Honig und Butter sanft schmelzen
 53. Zuckersirup kochen
 54. Trockenpilze und Linsen vorbereiten
+
+## Nachgetragen (in der Zusammenfassung gefehlt)
+55. Mehlieren und panieren
+56. Nudeln kochen
+57. Blanchieren (Kräuter, Brennnesseln)
