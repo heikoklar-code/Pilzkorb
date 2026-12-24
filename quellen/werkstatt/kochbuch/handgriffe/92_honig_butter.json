@@ -1,0 +1,33 @@
+{
+ "nr": 52,
+ "schluessel": "honig_butter",
+ "name": "Honig und Butter sanft schmelzen",
+ "merk": "Alles ist flüssig und glatt, nichts blubbert.",
+ "achtung": "Heißer Honig klebt und verbrennt die Haut. Lauwarm abkühlen, bevor Eier dazukommen.",
+ "bilder": [
+  {
+   "bild": "hg_honig_butter_1",
+   "titel": "In den Topf",
+   "satz": "Butter und Honig in einen kleinen Topf geben.",
+   "motiv": "Eine Hand lässt goldenen Honig von einem Holzlöffel auf Butterstücke in einem kleinen Topf laufen"
+  },
+  {
+   "bild": "hg_honig_butter_2",
+   "titel": "Kleine Hitze",
+   "satz": "Nur sanft erwärmen.",
+   "motiv": "Ein kleiner Topf mit schmelzender Butter und Honig steht am Rand eines alten Herds, eine Hand zieht ihn von der heißen Mitte weg"
+  },
+  {
+   "bild": "hg_honig_butter_3",
+   "titel": "Rühren",
+   "satz": "Rühren, bis alles glatt ist.",
+   "motiv": "Ein Holzlöffel rührt glatte goldene geschmolzene Butter mit Honig in einem kleinen Topf"
+  },
+  {
+   "bild": "hg_honig_butter_4",
+   "titel": "Abkühlen",
+   "satz": "Vom Herd nehmen, bis du gut hinfassen kannst.",
+   "motiv": "Der kleine Topf mit goldener Masse steht auf einem Holzbrett zum Abkühlen, eine Hand fühlt vorsichtig außen am Topf"
+  }
+ ]
+}

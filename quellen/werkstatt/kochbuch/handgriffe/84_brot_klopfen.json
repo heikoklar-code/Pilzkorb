@@ -1,0 +1,33 @@
+{
+ "nr": 32,
+ "schluessel": "brot_klopfen",
+ "name": "Klopfprobe beim Brot",
+ "merk": "Es klingt hohl, wie beim Klopfen auf Holz.",
+ "achtung": "Das Brot ist sehr heiß. Immer mit Tuch anfassen.",
+ "bilder": [
+  {
+   "bild": "hg_brot_klopfen_1",
+   "titel": "Ansehen",
+   "satz": "Die Kruste ist kräftig braun.",
+   "motiv": "Ein rundes kräftig braun gebackenes Brot auf einem Holzschieber vor einem Holzofen, eine Hand mit Tuch hält den Schieber"
+  },
+  {
+   "bild": "hg_brot_klopfen_2",
+   "titel": "Umdrehen",
+   "satz": "Nimm das Brot mit einem Tuch und dreh es um.",
+   "motiv": "Zwei Hände drehen mit einem dicken Küchentuch ein rundes Brot um, die flache Unterseite kommt nach oben"
+  },
+  {
+   "bild": "hg_brot_klopfen_3",
+   "titel": "Klopfen",
+   "satz": "Klopf mit dem Fingerknöchel auf die Unterseite.",
+   "motiv": "Ein Fingerknöchel klopft auf die helle mehlige Unterseite eines umgedrehten Brotes, die andere Hand hält es mit Tuch"
+  },
+  {
+   "bild": "hg_brot_klopfen_4",
+   "titel": "Auskühlen",
+   "satz": "Klingt es dumpf, muss es noch einmal in den Ofen.",
+   "motiv": "Ein fertiges rundes Brot liegt zum Auskühlen auf einem hölzernen Gitter, eine Hand deckt ein Tuch daneben"
+  }
+ ]
+}

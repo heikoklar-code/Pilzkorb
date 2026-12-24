@@ -1,0 +1,33 @@
+{
+ "nr": 13,
+ "schluessel": "fleisch_parieren",
+ "name": "Häute und Sehnen entfernen",
+ "merk": "Das Fleisch ist ohne die glänzend weiße Haut.",
+ "achtung": "Rohes Fleisch nicht waschen. Eigenes Brett nehmen und danach Hände, Brett und Messer heiß spülen.",
+ "bilder": [
+  {
+   "bild": "hg_fleisch_parieren_1",
+   "titel": "Trocken tupfen",
+   "satz": "Tupfe das Fleisch mit Küchenpapier trocken.",
+   "motiv": "Zwei Hände tupfen ein rohes Stück Rindfleisch auf dem Holzbrett mit Küchenpapier trocken"
+  },
+  {
+   "bild": "hg_fleisch_parieren_2",
+   "titel": "Unterfahren",
+   "satz": "Schieb die Messerspitze unter die silbrige Haut.",
+   "motiv": "Eine Messerspitze eines schmalen Messers ist flach unter die weißlich glänzende Silberhaut eines rohen Rindfleischstücks geschoben, die haltende Hand liegt weit hinter der Klinge"
+  },
+  {
+   "bild": "hg_fleisch_parieren_3",
+   "titel": "Abziehen",
+   "satz": "Zieh die Haut straff und schneide flach von dir weg.",
+   "motiv": "Eine Hand zieht einen Streifen Silberhaut straff nach oben, die andere schneidet mit flach gehaltenem schmalem Messer darunter entlang, weg vom Körper und von den Fingern"
+  },
+  {
+   "bild": "hg_fleisch_parieren_4",
+   "titel": "Fertig",
+   "satz": "Harte Sehnen und dickes Fett kommen auch ab.",
+   "motiv": "Sauber zugeschnittenes rotes Rindfleisch auf dem Holzbrett, daneben ein kleines Häufchen abgeschnittener Haut und Sehnen, eine Hand schiebt das Häufchen weg"
+  }
+ ]
+}

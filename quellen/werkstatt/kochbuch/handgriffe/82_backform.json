@@ -1,0 +1,33 @@
+{
+ "nr": 31,
+ "schluessel": "backform",
+ "name": "Form fetten und Teig hineindrücken",
+ "merk": "Die Form glänzt überall, der Teigrand ist gleich hoch.",
+ "achtung": "Auch Ecken und Rillen fetten, dort klebt es zuerst.",
+ "bilder": [
+  {
+   "bild": "hg_backform_1",
+   "titel": "Fetten",
+   "satz": "Streich die Form dünn mit weicher Butter aus.",
+   "motiv": "Eine Hand fettet mit einem kleinen Backpinsel eine runde Backform aus Metall mit weicher Butter ein"
+  },
+  {
+   "bild": "hg_backform_2",
+   "titel": "Ausstreuen",
+   "satz": "Mehl oder Brösel hinein, drehen und ausklopfen.",
+   "motiv": "Zwei Hände drehen und klopfen eine gefettete runde Backform, die innen mit Mehl bestäubt ist"
+  },
+  {
+   "bild": "hg_backform_3",
+   "titel": "Boden",
+   "satz": "Drück den Teig von der Mitte nach außen.",
+   "motiv": "Zwei Hände drücken Mürbeteig mit den Fingern gleichmäßig in den Boden einer runden Backform"
+  },
+  {
+   "bild": "hg_backform_4",
+   "titel": "Rand",
+   "satz": "Zieh ringsum einen gleich hohen Rand hoch.",
+   "motiv": "Finger drücken den Teigrand an der Wand einer runden Backform gleichmäßig hoch, der Boden ist schon bedeckt"
+  }
+ ]
+}

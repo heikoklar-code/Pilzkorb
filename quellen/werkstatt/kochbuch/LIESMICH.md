@@ -141,3 +141,6 @@ Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
 
 ### Stand Handgriff-Karten Paket 2 (24.12.2026)
 35 Karten (Nummern 30 bis 64) liegen in `handgriffe/`, Prompts `quellen/prompts/Serie260` bis `265` (140 Bilder). Bilder noch NICHT bestellt, wartet auf Heikos Freigabe. Noch nicht im Spiel.
+
+### Stand Handgriff-Karten Paket 3 (24.12.2026)
+23 Karten (Stufe 4 und 5) liegen in `handgriffe/` (70_ bis 92_), Quellen in `handgriffe/QUELLEN_paket3.md`, auf 760x340 und 844x390 geprüft. 92 Bilder beschrieben in `quellen/prompts/Serie280` bis `283_Prompt.txt`, noch NICHT bestellt: erst nach Heikos Freigabe.

@@ -1,0 +1,33 @@
+{
+ "nr": 24,
+ "schluessel": "unterheben",
+ "name": "Mehl locker unterheben",
+ "merk": "Kein trockenes Mehl mehr zu sehen, der Teig ist noch luftig.",
+ "achtung": "Nicht lange rühren, sonst wird der Kuchen fest.",
+ "bilder": [
+  {
+   "bild": "hg_unterheben_1",
+   "titel": "Mehl sieben",
+   "satz": "Siebe das Mehl über den Teig.",
+   "motiv": "Eine Hand klopft an ein Mehlsieb, Mehl rieselt auf eine helle cremige Teigmasse in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_unterheben_2",
+   "titel": "Am Rand hinein",
+   "satz": "Fahr mit dem Löffel am Rand bis zum Boden.",
+   "motiv": "Ein Holzspatel taucht am Rand der Tonschüssel tief in Teig mit Mehl darauf, die andere Hand hält die Schüssel"
+  },
+  {
+   "bild": "hg_unterheben_3",
+   "titel": "Überklappen",
+   "satz": "Hol den Teig hoch, klapp ihn über und dreh die Schüssel.",
+   "motiv": "Ein Holzspatel klappt eine Portion Teig von unten nach oben über das Mehl, die andere Hand dreht die Schüssel"
+  },
+  {
+   "bild": "hg_unterheben_4",
+   "titel": "Rechtzeitig aufhören",
+   "satz": "Hör auf, sobald das Mehl verschwunden ist.",
+   "motiv": "Glatter luftiger Kuchenteig ohne Mehlreste in der Tonschüssel, eine Hand legt den Holzspatel an den Rand"
+  }
+ ]
+}

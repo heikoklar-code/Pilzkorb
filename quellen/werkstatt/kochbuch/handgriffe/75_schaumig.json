@@ -1,0 +1,33 @@
+{
+ "nr": 24,
+ "schluessel": "schaumig",
+ "name": "Butter und Zucker schaumig rühren",
+ "merk": "Die Masse ist hell, locker und cremig.",
+ "achtung": "Die Butter muss weich sein, aber nicht geschmolzen.",
+ "bilder": [
+  {
+   "bild": "hg_schaumig_1",
+   "titel": "Weich werden",
+   "satz": "Nimm die Butter eine Stunde vorher heraus.",
+   "motiv": "Ein Finger drückt leicht in ein Stück weiche gelbe Butter auf einem Teller, eine kleine Delle bleibt"
+  },
+  {
+   "bild": "hg_schaumig_2",
+   "titel": "Zusammen",
+   "satz": "Gib Butter und Zucker in eine große Schüssel.",
+   "motiv": "Eine Hand schüttet Zucker aus einem Schälchen zu Butterstücken in eine große Tonschüssel"
+  },
+  {
+   "bild": "hg_schaumig_3",
+   "titel": "Rühren",
+   "satz": "Rühre kräftig in Kreisen, mehrere Minuten.",
+   "motiv": "Zwei Hände rühren mit einem Holzlöffel Butter und Zucker kräftig in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_schaumig_4",
+   "titel": "Hell und cremig",
+   "satz": "So sieht es richtig aus: fast weiß und luftig.",
+   "motiv": "Sehr helle, luftig cremige Butter-Zucker-Masse in einer Tonschüssel, eine Hand hebt etwas davon mit dem Holzlöffel an"
+  }
+ ]
+}

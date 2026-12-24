@@ -278,3 +278,6 @@ Ersatz für `hk_q_wunde` aus Serie 167 (vom Sicherheitsfilter abgelehnt).
 
 ## Serie 260 bis 265 (24.12.2026)
 Kochbuch Handgriff-Karten Paket 2 (Stufe 2 und 3): 140 Schrittbilder `hg_*` (35 Karten je 4 Schritte). Keine Artbilder. Wartet auf Freigabe.
+
+## Serie 280 bis 283 (24.12.2026)
+Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.

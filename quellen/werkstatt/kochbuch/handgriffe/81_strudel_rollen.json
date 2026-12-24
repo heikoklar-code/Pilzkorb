@@ -1,0 +1,33 @@
+{
+ "nr": 30,
+ "schluessel": "strudel_rollen",
+ "name": "Strudel mit dem Tuch einrollen",
+ "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten.",
+ "achtung": "Nicht zu viel Füllung und keinen nassen Saft, sonst reißt der Teig.",
+ "bilder": [
+  {
+   "bild": "hg_strudel_rollen_1",
+   "titel": "Bestreichen",
+   "satz": "Butter darauf, dann Brösel.",
+   "motiv": "Eine Hand bestreicht dünn ausgezogenen Strudelteig auf einem karierten Tuch mit flüssiger Butter aus einem Schälchen, daneben Semmelbrösel"
+  },
+  {
+   "bild": "hg_strudel_rollen_2",
+   "titel": "Füllen",
+   "satz": "Die Füllung an eine Seite legen, Rand frei lassen.",
+   "motiv": "Zwei Hände legen Apfelscheiben als Streifen an eine lange Seite des Strudelteigs, der mit Bröseln bestreut ist"
+  },
+  {
+   "bild": "hg_strudel_rollen_3",
+   "titel": "Rollen",
+   "satz": "Heb das Tuch an und lass den Strudel rollen.",
+   "motiv": "Zwei Hände heben die Kante eines karierten Tuchs an, dadurch rollt sich der gefüllte Strudel ein"
+  },
+  {
+   "bild": "hg_strudel_rollen_4",
+   "titel": "Aufs Blech",
+   "satz": "Seiten zudrücken, mit der Naht nach unten aufs Blech.",
+   "motiv": "Zwei Hände heben mit dem Tuch eine rohe Strudelrolle auf ein Backblech, die Enden sind zugedrückt"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 44,
+ "schluessel": "bratensosse",
+ "name": "Bratensoße binden und abschmecken",
+ "merk": "Die Soße läuft langsam und überzieht den Löffel.",
+ "achtung": "Zum Kosten jedes Mal einen sauberen Löffel nehmen. Umrühren, sonst brennt sie an.",
+ "bilder": [
+  {
+   "bild": "hg_bratensosse_1",
+   "titel": "Zerbröseln",
+   "satz": "Zerbrösle den Soßenlebkuchen fein.",
+   "motiv": "Zwei Hände zerbröseln dunklen Soßenlebkuchen in eine kleine Schüssel"
+  },
+  {
+   "bild": "hg_bratensosse_2",
+   "titel": "Einrühren",
+   "satz": "Nach und nach in die heiße Soße rühren.",
+   "motiv": "Eine Hand streut Lebkuchenbrösel in einen Topf mit dunkelbrauner Soße, die andere rührt mit dem Schneebesen"
+  },
+  {
+   "bild": "hg_bratensosse_3",
+   "titel": "Köcheln",
+   "satz": "Ein paar Minuten leise köcheln lassen.",
+   "motiv": "Dickliche dunkle Bratensoße köchelt leise in einem Topf, ein Holzlöffel wird angehoben und die Soße überzieht ihn"
+  },
+  {
+   "bild": "hg_bratensosse_4",
+   "titel": "Abschmecken",
+   "satz": "Koste und gib Salz oder etwas Süßes dazu.",
+   "motiv": "Eine Hand hält einen kleinen Probierlöffel mit Soße, die andere streut eine Prise Salz in den Topf"
+  }
+ ]
+}

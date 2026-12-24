@@ -1,0 +1,33 @@
+{
+ "nr": 49,
+ "schluessel": "einreiben",
+ "name": "Braten einreiben",
+ "merk": "Die Gewürze haften gleichmäßig auf allen Seiten.",
+ "achtung": "Die Gewürzschale vorher füllen. Nicht mit rohen Fleischhänden ins Salzfass greifen.",
+ "bilder": [
+  {
+   "bild": "hg_einreiben_1",
+   "titel": "Mischen",
+   "satz": "Salz, Pfeffer und Kümmel in einer Schale mischen.",
+   "motiv": "Eine Hand mischt mit einem Löffel Salz, grob gemahlenen Pfeffer und Kümmel in einer kleinen Tonschale"
+  },
+  {
+   "bild": "hg_einreiben_2",
+   "titel": "Trocken tupfen",
+   "satz": "Tupfe das Fleisch trocken.",
+   "motiv": "Zwei Hände tupfen ein großes rohes Stück Schweinebraten mit Küchenpapier trocken"
+  },
+  {
+   "bild": "hg_einreiben_3",
+   "titel": "Einreiben",
+   "satz": "Reib die Gewürze kräftig auf alle Seiten.",
+   "motiv": "Zwei Hände reiben Salz und Kümmel kräftig in ein großes rohes Stück Schweinebraten auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_einreiben_4",
+   "titel": "Hände waschen",
+   "satz": "Danach Hände, Brett und Schale mit Spülmittel waschen.",
+   "motiv": "Zwei Hände werden mit Seife unter fließendem Wasser an einem alten Spülstein gewaschen"
+  }
+ ]
+}

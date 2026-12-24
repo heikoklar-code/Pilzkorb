@@ -1,0 +1,33 @@
+{
+ "nr": 13,
+ "schluessel": "fleisch_wuerfeln",
+ "name": "Fleisch würfeln",
+ "merk": "Alle Würfel sind etwa gleich groß, dann garen sie gleich.",
+ "achtung": "Rohes Fleisch nur auf eigenem Brett, danach alles heiß spülen und Hände mit Seife waschen.",
+ "bilder": [
+  {
+   "bild": "hg_fleisch_wuerfeln_1",
+   "titel": "Faser ansehen",
+   "satz": "Sieh, in welche Richtung die Fasern laufen.",
+   "motiv": "Ein Stück rohes Rindfleisch auf dem Holzbrett mit deutlich sichtbaren Fasern, ein Finger zeigt entlang der Faserrichtung"
+  },
+  {
+   "bild": "hg_fleisch_wuerfeln_2",
+   "titel": "Scheiben",
+   "satz": "Schneide quer zur Faser dicke Scheiben.",
+   "motiv": "Ein Küchenmesser schneidet rohes Rindfleisch quer zur Faser in drei Finger dicke Scheiben, die haltende Hand hat die Fingerkuppen eingerollt"
+  },
+  {
+   "bild": "hg_fleisch_wuerfeln_3",
+   "titel": "Streifen",
+   "satz": "Teile die Scheiben in dicke Streifen.",
+   "motiv": "Eine dicke Scheibe rohes Rindfleisch wird in breite Streifen geschnitten, Fingerkuppen der haltenden Hand eingerollt"
+  },
+  {
+   "bild": "hg_fleisch_wuerfeln_4",
+   "titel": "Würfel",
+   "satz": "Schneide die Streifen in Würfel.",
+   "motiv": "Streifen von rohem Rindfleisch werden mit dem Messer in gleich große Würfel geschnitten, daneben liegen fertige Würfel, Fingerkuppen eingerollt"
+  }
+ ]
+}

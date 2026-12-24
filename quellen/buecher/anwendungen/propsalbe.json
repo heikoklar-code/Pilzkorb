@@ -1,0 +1,195 @@
+{
+ "name": "Propolissalbe",
+ "dauer": "Etwa eine Stunde und eine Nacht im Kühlschrank",
+ "oma": "Das Kittharz aus Opas Bienenstock.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Propolis von Opas Bienen, Pflanzenöl, Bienenwachs",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "propolissalbe",
+  "bereit": "hk_propsalbe_bereit",
+  "opa": "opa_imker",
+  "rahmen": "propolis",
+  "klein": "hk_propolis_broeckeln",
+  "bad": "hk_propsalbe_bad",
+  "seihen": "propolis_filtern",
+  "wachs": "wachs_raspeln",
+  "probe": "hk_tropfprobe",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_propolis_broeckeln": "hk_propolis_broeckeln",
+  "q_honigglas": "honigglas",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_propolissalbe": "propolissalbe",
+  "q_wasserkanne_wasch": "wasserkanne_wasch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "opa",
+    "rahmen"
+   ],
+   "was": [
+    "Opa mit dem Rahmen",
+    "Propolis am Holzrahmen"
+   ],
+   "t": "Opa kratzt das Propolis von den Holzrahmen.",
+   "m": "Braune, klebrige Krümel, die nach Harz und Honig riechen.",
+   "w": "Ohne die Bienen gäbe es das nicht."
+  },
+  {
+   "b": [
+    "klein"
+   ],
+   "was": [
+    "Propolis wird zerkleinert"
+   ],
+   "t": "Kalt stellen und dann zerbröseln.",
+   "m": "Es ist spröde und bricht leicht.",
+   "w": "Warm schmiert es nur."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Propolis in Öl im Wasserbad"
+   ],
+   "t": "Mit Öl im Wasserbad sanft erwärmen und rühren.",
+   "m": "Das Öl wird goldbraun und duftet.",
+   "w": "Nicht zu heiß werden lassen.",
+   "a": "Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "durch den Filter gießen"
+   ],
+   "t": "Durch ein Tuch oder einen Filter gießen.",
+   "m": "Keine Krümel mehr im Öl.",
+   "w": "Die braunen Flecken gehen schlecht raus."
+  },
+  {
+   "b": [
+    "wachs",
+    "probe",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Tropfprobe",
+    "Wachs schmilzt"
+   ],
+   "t": "Bienenwachs darin schmelzen und die Tropfprobe auf dem kalten Teller machen.",
+   "m": "Der Tropfen wird weich-fest.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und fest und goldbraun.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Erst einen Tupfer am Arm probieren. Wird die Haut rot, lass es für immer sein."
+  }
+ ],
+ "zutaten": [
+  "Propolis von Opas Bienen",
+  "Pflanzenöl",
+  "Bienenwachs"
+ ],
+ "falsch": [
+  "auf offener Flamme kochen",
+  "Honigreste mit Wasser",
+  "Spülmittel"
+ ],
+ "fragen": [
+  {
+   "f": "Warum stellst du das Propolis kalt?",
+   "o": [
+    {
+     "t": "damit es sich zerbröseln lässt",
+     "r": 1,
+     "b": "q_hk_propolis_broeckeln"
+    },
+    {
+     "t": "damit es süß wird",
+     "n": "Süß wird es davon nicht.",
+     "b": "q_honigglas"
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1,
+     "b": "q_wachs_raspeln"
+    }
+   ]
+  },
+  {
+   "f": "Die Haut wird rot und juckt. Was tust du?",
+   "o": [
+    {
+     "t": "mehr auftragen",
+     "n": "Dann wird es schlimmer.",
+     "b": "q_propolissalbe"
+    },
+    {
+     "t": "abwaschen und nicht mehr benutzen",
+     "r": 1,
+     "b": "q_wasserkanne_wasch"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was ist Propolis?",
+  "o": [
+   {
+    "t": "Das Kittharz der Bienen"
+   },
+   {
+    "t": "Eine Blüte",
+    "n": "Nein, die Bienen machen es aus Harz."
+   },
+   {
+    "t": "Eine Honigsorte",
+    "n": "Honig ist etwas anderes."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ },
+ "warum": "In der Kälte wird das Kittharz spröde und lässt sich zerkleinern. Danach löst es sich nur langsam im warmen Öl."
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 17,
+ "schluessel": "eicheln",
+ "name": "Eicheln genießbar machen",
+ "merk": "Das Wasser bleibt klar und die Eichel schmeckt nicht mehr bitter.",
+ "achtung": "Nie roh essen: Eicheln enthalten viel Gerbstoff. Nur heile Eicheln ohne Löcher nehmen.",
+ "bilder": [
+  {
+   "bild": "hg_eicheln_1",
+   "titel": "Schälen",
+   "satz": "Knack die Schale und zieh die braune Haut ab.",
+   "motiv": "Zwei Hände schälen eine längliche braune Eichel mit geknackter Schale, der helle Kern kommt heraus, daneben ganze Eicheln (länglich, braun, glatt) und Schalen"
+  },
+  {
+   "bild": "hg_eicheln_2",
+   "titel": "Wässern",
+   "satz": "Ein bis zwei Tage wässern und das Wasser oft wechseln.",
+   "motiv": "Zerkleinerte helle Eichelkerne liegen in einer Glasschüssel mit bräunlich-gelbem Wasser, eine Hand gießt das Wasser ab"
+  },
+  {
+   "bild": "hg_eicheln_3",
+   "titel": "Trocknen und rösten",
+   "satz": "Gut trocknen, dann kurz in der Pfanne rösten.",
+   "motiv": "Gehackte Eichelkerne werden in einer trockenen Eisenpfanne geröstet und mit einem Holzlöffel gewendet, leicht gebräunt"
+  },
+  {
+   "bild": "hg_eicheln_4",
+   "titel": "Mahlen",
+   "satz": "Mahle sie zu Mehl für Brot oder Gebäck.",
+   "motiv": "Eine Hand dreht die Kurbel einer alten hölzernen Handmühle, darunter bräunliches Eichelmehl, daneben geröstete Eichelstücke"
+  }
+ ]
+}

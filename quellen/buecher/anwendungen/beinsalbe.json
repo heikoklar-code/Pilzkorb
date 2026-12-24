@@ -1,0 +1,199 @@
+{
+ "name": "Beinwellsalbe",
+ "dauer": "Etwa anderthalb Stunden",
+ "oma": "Für verknackste Füße. Aber nie in den Mund.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Beinwellwurzel aus dem Garten, Pflanzenöl, Bienenwachs",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, Bürste, Messer"
+ },
+ "bilder": {
+  "fertig": "beinwellsalbe",
+  "bereit": "hk_beinsalbe_bereit",
+  "pflanze": "beinwell",
+  "wurzel": "beinwell_wurzel",
+  "waschen": "wurzeln_waschen",
+  "bad": "hk_beinsalbe_bad",
+  "seihen": "hk_beinsalbe_seihen",
+  "wachs": "wachs_raspeln",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_beinsalbe_bad": "hk_beinsalbe_bad",
+  "q_wurzeln_waschen": "wurzeln_waschen",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_wunde": "hk_q_wunde",
+  "q_pfefferminztee": "pfefferminztee"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze",
+    "wurzel"
+   ],
+   "was": [
+    "Beinwell mit Blüten",
+    "Beinwellwurzel"
+   ],
+   "t": "Beinwell sicher erkennen und die Wurzel ausgraben.",
+   "m": "Die Wurzel ist außen dunkel und innen hell und schleimig.",
+   "w": "Nimm nur Beinwell, den du ganz sicher kennst, am besten aus dem eigenen Garten.",
+   "a": "Junge Blätter sehen denen vom giftigen Fingerhut ähnlich."
+  },
+  {
+   "b": [
+    "waschen"
+   ],
+   "was": [
+    "Wurzeln werden gebürstet"
+   ],
+   "t": "Die Wurzel sauber bürsten, abtrocknen und klein schneiden.",
+   "m": "Keine Erde mehr zu sehen, die Stücke sind außen trocken.",
+   "w": "Erde und Wasser gehören nicht in die Salbe."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Wurzel in Öl im Wasserbad"
+   ],
+   "t": "Die Stücke mit Öl bedecken und etwa eine Stunde im Wasserbad sanft warm halten.",
+   "m": "Das Öl ist warm, nichts brutzelt und nichts raucht.",
+   "w": "Langsam gehen die Wirkstoffe ins Öl.",
+   "a": "Kein Wasser ins Öl kommen lassen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Öl läuft durch ein Tuch"
+   ],
+   "t": "Das Öl durch ein sauberes Tuch gießen.",
+   "m": "Im Öl schwimmt kein Wurzelstück mehr.",
+   "w": "Was im Tuch bleibt, kommt weg."
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Wachs schmilzt im Wasserbad"
+   ],
+   "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann ein Tropfen auf den kalten Teller: die Tropfprobe.",
+   "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und gleichmäßig fest.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Nie in den Mund, nur auf heile Haut, nur ein paar Tage. Nichts für Kinder, Schwangere und Stillende."
+  }
+ ],
+ "zutaten": [
+  "Beinwellwurzel aus dem Garten",
+  "Pflanzenöl",
+  "Bienenwachs"
+ ],
+ "falsch": [
+  "Fingerhutblätter",
+  "Wasser",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Die Wurzel ist ausgegraben. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich ins Öl geben",
+     "n": "Noch nicht, sie ist voller Erde.",
+     "b": "q_hk_beinsalbe_bad"
+    },
+    {
+     "t": "bürsten, trocknen und klein schneiden",
+     "r": 1,
+     "b": "q_wurzeln_waschen"
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1,
+     "b": "q_wachs_raspeln"
+    }
+   ]
+  },
+  {
+   "f": "Wohin darf die Beinwellsalbe?",
+   "o": [
+    {
+     "t": "nur auf heile Haut",
+     "r": 1,
+     "b": "q_hk_q_haut"
+    },
+    {
+     "t": "auf eine offene Wunde",
+     "n": "Auf keinen Fall, die Stoffe schaden der Leber.",
+     "b": "q_hk_q_wunde"
+    },
+    {
+     "t": "in den Tee",
+     "n": "Beinwell kommt nie in den Mund.",
+     "b": "q_pfefferminztee"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange nimmt man die selbst gemachte Beinwellsalbe?",
+  "o": [
+   {
+    "t": "Nur ein paar Tage"
+   },
+   {
+    "t": "Den ganzen Winter",
+    "n": "Zu lang, sie enthält Stoffe, die der Leber schaden."
+   },
+   {
+    "t": "So lange der Tiegel reicht",
+    "n": "Auch das ist zu lang."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ },
+ "warum": "Die Wurzel ist dick und fest. Im nur sanft warmen Öl braucht es seine Zeit, bis es etwas von ihr aufgenommen hat."
+}

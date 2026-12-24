@@ -1,30 +1,30 @@
 {
  "nr": 33,
- "schluessel": "ausstechen",
+ "schluessel": "apfelstechen",
  "name": "Apfel ausstechen",
  "merk": "Du kannst durch das Loch hindurchsehen und unten ist ein Boden.",
  "achtung": "Stich nie auf die Handfläche zu, der Apfel steht auf dem Brett.",
  "bilder": [
   {
-   "bild": "hg_ausstechen_1",
+   "bild": "hg_apfelstechen_1",
    "titel": "Waschen",
    "satz": "Wasch den Apfel und reib ihn trocken. Die Schale bleibt dran.",
    "motiv": "Zwei Hände reiben einen roten ungeschälten Apfel mit einem hellen Tuch trocken"
   },
   {
-   "bild": "hg_ausstechen_2",
+   "bild": "hg_apfelstechen_2",
    "titel": "Ansetzen",
    "satz": "Stell ihn auf das Brett und setz den Ausstecher genau über den Stiel.",
    "motiv": "Ein roter Apfel steht auf dem Holzbrett, eine Hand hält ihn seitlich, die andere setzt einen Apfelausstecher aus Metall von oben auf den Stiel"
   },
   {
-   "bild": "hg_ausstechen_3",
+   "bild": "hg_apfelstechen_3",
    "titel": "Drehen",
    "satz": "Drück und dreh bis kurz über den Boden.",
    "motiv": "Eine Hand hält den stehenden roten Apfel seitlich, die andere dreht den Apfelausstecher von oben tief hinein"
   },
   {
-   "bild": "hg_ausstechen_4",
+   "bild": "hg_apfelstechen_4",
    "titel": "Kerne raus",
    "satz": "Zieh den Ausstecher heraus und hol die Reste mit einem Löffel nach.",
    "motiv": "Ein ausgehöhlter roter Apfel steht auf dem Holzbrett, daneben das ausgestochene Kerngehäuse, eine Hand schabt mit einem Teelöffel das Loch sauber"

@@ -1,0 +1,33 @@
+{
+ "nr": 20,
+ "schluessel": "rueckenflosse",
+ "name": "Stachelflosse beim Barsch abschneiden",
+ "merk": "Der Rücken ist glatt, keine Spitze steht mehr hoch.",
+ "achtung": "Die Stacheln stechen schmerzhaft. Auch der Kiemendeckel hat eine Spitze.",
+ "bilder": [
+  {
+   "bild": "hg_rueckenflosse_1",
+   "titel": "Sicher fassen",
+   "satz": "Halte den Barsch mit einem Tuch, Flosse angelegt.",
+   "motiv": "Eine Hand hält mit einem Küchentuch einen ganzen Flussbarsch (grünlich-gelb, dunkle Querstreifen, rote Bauchflossen) flach auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_rueckenflosse_2",
+   "titel": "Schere ansetzen",
+   "satz": "Setze die Schere hinten an der Flosse an.",
+   "motiv": "Eine Küchenschere ist am hinteren Ende der aufgestellten stacheligen ersten Rückenflosse eines Flussbarschs angesetzt, die andere Hand hält den Fisch mit Tuch"
+  },
+  {
+   "bild": "hg_rueckenflosse_3",
+   "titel": "Nach vorn schneiden",
+   "satz": "Schneide dicht am Rücken bis zum Kopf.",
+   "motiv": "Eine Küchenschere schneidet die stachelige Rückenflosse eines Flussbarschs dicht am Rücken in Richtung Kopf ab, die haltende Hand mit Tuch"
+  },
+  {
+   "bild": "hg_rueckenflosse_4",
+   "titel": "Wegräumen",
+   "satz": "Wickle die Stacheln ein und wirf sie weg.",
+   "motiv": "Zwei Hände wickeln die abgeschnittene stachelige Flosse in ein Stück Papier, daneben der Flussbarsch ohne erste Rückenflosse auf dem Brett"
+  }
+ ]
+}

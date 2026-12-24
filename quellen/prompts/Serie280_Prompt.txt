@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_zwetschge_1.png: Zwei Hände trocknen frisch gewaschene blaue Zwetschgen (länglich-oval) mit einem Küchentuch, einige liegen auf dem Holzbrett
+2. hg_zwetschge_2.png: Eine Hand hält eine blaue Zwetschge, die andere schneidet mit kleinem Küchenmesser entlang der Längsfurche, Klinge vom Daumen weg
+3. hg_zwetschge_3.png: Zwei Hände öffnen eine halbierte Zwetschge, gelbgrünes Fruchtfleisch, in einer Hälfte sitzt der braune Stein, Finger heben ihn heraus
+4. hg_zwetschge_4.png: Zwei Hände halten eine entsteinte Zwetschgenhälfte mit sauberem Fruchtfleisch prüfend hoch, darunter eine Schale sauberer Hälften und ein Häufchen Steine
+5. hg_fleisch_parieren_1.png: Zwei Hände tupfen ein rohes Stück Rindfleisch auf dem Holzbrett mit Küchenpapier trocken
+6. hg_fleisch_parieren_2.png: Eine Messerspitze eines schmalen Messers ist flach unter die weißlich glänzende Silberhaut eines rohen Rindfleischstücks geschoben, die haltende Hand liegt weit hinter der Klinge
+7. hg_fleisch_parieren_3.png: Eine Hand zieht einen Streifen Silberhaut straff nach oben, die andere schneidet mit flach gehaltenem schmalem Messer darunter entlang, weg vom Körper und von den Fingern
+8. hg_fleisch_parieren_4.png: Sauber zugeschnittenes rotes Rindfleisch auf dem Holzbrett, daneben ein kleines Häufchen abgeschnittener Haut und Sehnen, eine Hand schiebt das Häufchen weg
+9. hg_fleisch_wuerfeln_1.png: Ein Stück rohes Rindfleisch auf dem Holzbrett mit deutlich sichtbaren Fasern, ein Finger zeigt entlang der Faserrichtung
+10. hg_fleisch_wuerfeln_2.png: Ein Küchenmesser schneidet rohes Rindfleisch quer zur Faser in drei Finger dicke Scheiben, die haltende Hand hat die Fingerkuppen eingerollt
+11. hg_fleisch_wuerfeln_3.png: Eine dicke Scheibe rohes Rindfleisch wird in breite Streifen geschnitten, Fingerkuppen der haltenden Hand eingerollt
+12. hg_fleisch_wuerfeln_4.png: Streifen von rohem Rindfleisch werden mit dem Messer in gleich große Würfel geschnitten, daneben liegen fertige Würfel, Fingerkuppen eingerollt
+13. hg_eicheln_1.png: Zwei Hände schälen eine längliche braune Eichel mit geknackter Schale, der helle Kern kommt heraus, daneben ganze Eicheln (länglich, braun, glatt) und Schalen
+14. hg_eicheln_2.png: Zerkleinerte helle Eichelkerne liegen in einer Glasschüssel mit bräunlich-gelbem Wasser, eine Hand gießt das Wasser ab
+15. hg_eicheln_3.png: Gehackte Eichelkerne werden in einer trockenen Eisenpfanne geröstet und mit einem Holzlöffel gewendet, leicht gebräunt
+16. hg_eicheln_4.png: Eine Hand dreht die Kurbel einer alten hölzernen Handmühle, darunter bräunliches Eichelmehl, daneben geröstete Eichelstücke
+17. hg_rueckenflosse_1.png: Eine Hand hält mit einem Küchentuch einen ganzen Flussbarsch (grünlich-gelb, dunkle Querstreifen, rote Bauchflossen) flach auf dem Holzbrett
+18. hg_rueckenflosse_2.png: Eine Küchenschere ist am hinteren Ende der aufgestellten stacheligen ersten Rückenflosse eines Flussbarschs angesetzt, die andere Hand hält den Fisch mit Tuch
+19. hg_rueckenflosse_3.png: Eine Küchenschere schneidet die stachelige Rückenflosse eines Flussbarschs dicht am Rücken in Richtung Kopf ab, die haltende Hand mit Tuch
+20. hg_rueckenflosse_4.png: Zwei Hände wickeln die abgeschnittene stachelige Flosse in ein Stück Papier, daneben der Flussbarsch ohne erste Rückenflosse auf dem Brett
+21. hg_schaumig_1.png: Ein Finger drückt leicht in ein Stück weiche gelbe Butter auf einem Teller, eine kleine Delle bleibt
+22. hg_schaumig_2.png: Eine Hand schüttet Zucker aus einem Schälchen zu Butterstücken in eine große Tonschüssel
+23. hg_schaumig_3.png: Zwei Hände rühren mit einem Holzlöffel Butter und Zucker kräftig in einer Tonschüssel
+24. hg_schaumig_4.png: Sehr helle, luftig cremige Butter-Zucker-Masse in einer Tonschüssel, eine Hand hebt etwas davon mit dem Holzlöffel an
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie280_Pilzkorb.zip

@@ -1,0 +1,146 @@
+{
+ "name": "Propolistinktur",
+ "dauer": "Zwei bis vier Wochen ziehen lassen",
+ "oma": "Ein Tupfer aufs Zahnfleisch, mehr nicht.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Propolis von Opas Bienen, hochprozentiger Alkohol",
+  "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "propolistinktur_flasche",
+  "bereit": "hk_proptinktur_bereit",
+  "rahmen": "propolis",
+  "klein": "hk_propolis_broeckeln",
+  "ansetzen": "hk_proptinktur_ansetzen",
+  "seihen": "propolis_filtern",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_proptinktur_ansetzen": "hk_proptinktur_ansetzen",
+  "q_hk_q_asthma": "hk_q_asthma",
+  "q_schlafkissen": "schlafkissen",
+  "q_hk_q_notruf": "hk_q_notruf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "rahmen",
+    "klein"
+   ],
+   "was": [
+    "Propolis am Rahmen",
+    "zerkleinertes Propolis"
+   ],
+   "t": "Propolis kalt stellen und zerbröseln.",
+   "m": "Kleine harte Bröckchen.",
+   "w": "Je kleiner, desto besser löst es sich."
+  },
+  {
+   "b": [
+    "ansetzen"
+   ],
+   "was": [
+    "Propolis in Alkohol"
+   ],
+   "t": "Mit hochprozentigem Alkohol übergießen, Deckel drauf, zwei bis vier Wochen stehen lassen und schütteln.",
+   "m": "Nichts schaut aus dem Alkohol heraus. Er nimmt langsam die Farbe an.",
+   "w": "In Wasser löst sich das Kittharz nicht.",
+   "a": "Alkohol brennt: nicht an den Herd stellen."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Propolis filtern"
+   ],
+   "t": "Durch ein feines Tuch oder Filterpapier gießen.",
+   "m": "Die Flüssigkeit läuft klar durch, ohne Krümel.",
+   "w": "Das dauert, drängeln hilft nicht."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Tropfflasche"
+   ],
+   "t": "In eine dunkle Flasche füllen und beschriften.",
+   "m": "Die Flasche ist dicht, Inhalt und Datum stehen drauf.",
+   "w": "Dunkel aufheben, außer Reichweite der Kinder.",
+   "a": "Allergien sind häufig. Nichts für Kinder, Schwangere und wer Asthma hat. Bei Schwellung oder Atemnot sofort die 112."
+  }
+ ],
+ "zutaten": [
+  "Propolis von Opas Bienen",
+  "hochprozentiger Alkohol"
+ ],
+ "falsch": [
+  "heißes Wasser allein",
+  "offene Flamme",
+  "Milch"
+ ],
+ "fragen": [
+  {
+   "f": "Worin löst sich Propolis?",
+   "o": [
+    {
+     "t": "in kaltem Wasser",
+     "n": "Darin bleibt es liegen.",
+     "b": "q_klares_wasser"
+    },
+    {
+     "t": "in starkem Alkohol",
+     "r": 1,
+     "b": "q_hk_proptinktur_ansetzen"
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt die Tinktur weg?",
+   "o": [
+    {
+     "t": "wer Asthma hat",
+     "r": 1,
+     "b": "q_hk_q_asthma"
+    },
+    {
+     "t": "wer gut schläft",
+     "n": "Das ist kein Grund.",
+     "b": "q_schlafkissen"
+    }
+   ]
+  },
+  {
+   "f": "Der Mund schwillt an. Was tust du?",
+   "o": [
+    {
+     "t": "sofort die 112 rufen",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    },
+    {
+     "t": "schlafen gehen",
+     "n": "Das ist gefährlich.",
+     "b": "q_schlafkissen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum stellst du das Propolis vorher kalt?",
+  "o": [
+   {
+    "t": "Dann lässt es sich zerbröseln"
+   },
+   {
+    "t": "Dann wird es süß",
+    "n": "Süß wird es davon nicht."
+   },
+   {
+    "t": "Dann löst es sich in Wasser",
+    "n": "Das tut es auch kalt nicht."
+   }
+  ]
+ },
+ "warum": "Der Alkohol braucht Zeit, um die Wirkstoffe aus dem zähen Kittharz zu ziehen. Das tägliche Schütteln hilft ihm dabei, schneller geht es trotzdem nicht."
+}

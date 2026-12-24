@@ -1,0 +1,33 @@
+{
+ "nr": 50,
+ "schluessel": "beize",
+ "name": "Beize ansetzen",
+ "merk": "Das Fleisch ist ganz bedeckt und steht kalt.",
+ "achtung": "Nie warme Beize auf rohes Fleisch. Kein Aluminium, die Säure greift es an.",
+ "bilder": [
+  {
+   "bild": "hg_beize_1",
+   "titel": "Aufkochen",
+   "satz": "Essig, Wasser, Gemüse und Gewürze aufkochen.",
+   "motiv": "Eine Hand gibt Zwiebelringe, Möhren, Lorbeerblätter und Nelken in einen emaillierten Topf mit kochender Flüssigkeit"
+  },
+  {
+   "bild": "hg_beize_2",
+   "titel": "Ganz abkühlen",
+   "satz": "Warte, bis die Beize wirklich kalt ist.",
+   "motiv": "Ein emaillierter Topf mit Beize und Gemüse steht ohne Deckel zum Abkühlen auf einem Holzbrett, kein Dampf"
+  },
+  {
+   "bild": "hg_beize_3",
+   "titel": "Einlegen",
+   "satz": "Fleisch in eine Steingutschüssel, Beize darüber.",
+   "motiv": "Zwei Hände gießen kalte Beize mit Gemüse über ein Stück rohes Rindfleisch in einer Steingutschüssel"
+  },
+  {
+   "bild": "hg_beize_4",
+   "titel": "Kühl und wenden",
+   "satz": "Zugedeckt in den Kühlschrank, jeden Tag wenden, 3 bis 5 Tage.",
+   "motiv": "Eine Hand wendet mit einer Gabel ein Stück Fleisch in dunkler Beize in einer Steingutschüssel, daneben der Deckel"
+  }
+ ]
+}

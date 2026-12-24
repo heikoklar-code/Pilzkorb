@@ -1,0 +1,33 @@
+{
+ "nr": 10,
+ "schluessel": "zwetschge",
+ "name": "Zwetschgen entsteinen",
+ "merk": "Die Hälften sind sauber, ohne Stein und ohne Loch.",
+ "achtung": "Sieh in jede Frucht: Braune Gänge und Krümel stammen von Maden, die kommen weg.",
+ "bilder": [
+  {
+   "bild": "hg_zwetschge_1",
+   "titel": "Waschen",
+   "satz": "Wasche die Früchte und tupfe sie trocken.",
+   "motiv": "Zwei Hände trocknen frisch gewaschene blaue Zwetschgen (länglich-oval) mit einem Küchentuch, einige liegen auf dem Holzbrett"
+  },
+  {
+   "bild": "hg_zwetschge_2",
+   "titel": "Aufschneiden",
+   "satz": "Schneide entlang der Furche rundum bis zum Stein.",
+   "motiv": "Eine Hand hält eine blaue Zwetschge, die andere schneidet mit kleinem Küchenmesser entlang der Längsfurche, Klinge vom Daumen weg"
+  },
+  {
+   "bild": "hg_zwetschge_3",
+   "titel": "Stein lösen",
+   "satz": "Dreh die Hälften gegeneinander und nimm den Stein heraus.",
+   "motiv": "Zwei Hände öffnen eine halbierte Zwetschge, gelbgrünes Fruchtfleisch, in einer Hälfte sitzt der braune Stein, Finger heben ihn heraus"
+  },
+  {
+   "bild": "hg_zwetschge_4",
+   "titel": "Ansehen",
+   "satz": "Prüfe innen jede Hälfte, bevor sie in den Teig kommt.",
+   "motiv": "Zwei Hände halten eine entsteinte Zwetschgenhälfte mit sauberem Fruchtfleisch prüfend hoch, darunter eine Schale sauberer Hälften und ein Häufchen Steine"
+  }
+ ]
+}

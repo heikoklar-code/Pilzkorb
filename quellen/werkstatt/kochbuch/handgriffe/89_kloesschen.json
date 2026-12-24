@@ -1,0 +1,33 @@
+{
+ "nr": 47,
+ "schluessel": "kloesschen",
+ "name": "Klößchen mit zwei Löffeln abstechen",
+ "merk": "Sie sind gleich groß, schwimmen oben und sind innen fest.",
+ "achtung": "Die Brühe darf nur leise sieden, sonst zerfallen sie.",
+ "bilder": [
+  {
+   "bild": "hg_kloesschen_1",
+   "titel": "Löffel nass",
+   "satz": "Tauch zwei Esslöffel in heißes Wasser.",
+   "motiv": "Eine Hand taucht zwei Esslöffel in eine Tasse mit dampfendem Wasser"
+  },
+  {
+   "bild": "hg_kloesschen_2",
+   "titel": "Abstechen",
+   "satz": "Nimm mit einem Löffel etwas Masse auf.",
+   "motiv": "Ein Esslöffel sticht eine Portion helle Fischmasse aus einer Schüssel ab"
+  },
+  {
+   "bild": "hg_kloesschen_3",
+   "titel": "Formen",
+   "satz": "Mit dem zweiten Löffel drehen, bis es glatt ist.",
+   "motiv": "Zwei Hände formen mit zwei Esslöffeln ein glattes ovales Klößchen aus heller Fischmasse"
+  },
+  {
+   "bild": "hg_kloesschen_4",
+   "titel": "Gar ziehen",
+   "satz": "In die leise Brühe gleiten lassen, 10 bis 15 Minuten.",
+   "motiv": "Ein Löffel lässt ein ovales helles Klößchen in einen Topf mit klarer, nur leicht dampfender Brühe gleiten, weitere Klößchen schwimmen oben"
+  }
+ ]
+}

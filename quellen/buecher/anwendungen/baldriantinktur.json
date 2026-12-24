@@ -1,0 +1,159 @@
+{
+ "name": "Baldriantinktur",
+ "dauer": "Zwei bis vier Wochen ziehen lassen",
+ "oma": "Riecht nach alten Socken und macht ruhig.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Baldrianwurzel, Alkohol",
+  "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett, Messer"
+ },
+ "bilder": {
+  "fertig": "baldriantinktur_flasche",
+  "bereit": "hk_baldriantinktur_bereit",
+  "pflanze": "baldrian",
+  "wurzel": "baldrian_wurzel",
+  "schneiden": "hk_baldriantinktur_schneiden",
+  "ansetzen": "hk_baldriantinktur_ansetzen",
+  "seihen": "hk_baldriantinktur_seihen",
+  "q_baldrian": "baldrian",
+  "q_hk_baldriantinktur_schneiden": "hk_baldriantinktur_schneiden",
+  "q_hk_baldriantinktur_ansetzen": "hk_baldriantinktur_ansetzen",
+  "q_hk_baldriantinktur_seihen": "hk_baldriantinktur_seihen",
+  "q_hk_q_auto": "hk_q_auto",
+  "q_oma_sitzend": "oma_sitzend"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze",
+    "wurzel"
+   ],
+   "was": [
+    "Baldrian",
+    "Baldrianwurzel"
+   ],
+   "t": "Getrocknete Baldrianwurzel nehmen, gekauft oder aus dem Garten.",
+   "m": "Sie riecht kräftig nach alten Socken.",
+   "w": "Die Katzen sind gleich zur Stelle."
+  },
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Wurzel wird geschnitten"
+   ],
+   "t": "Die Wurzel klein schneiden.",
+   "m": "Kleine, gleich große Stücke.",
+   "w": "So gibt sie mehr ab."
+  },
+  {
+   "b": [
+    "ansetzen"
+   ],
+   "was": [
+    "Wurzel in Alkohol"
+   ],
+   "t": "Ins Glas geben und mit Alkohol bedecken. Deckel drauf, zwei bis vier Wochen stehen lassen und immer wieder schütteln.",
+   "m": "Nichts schaut aus dem Alkohol heraus. Er nimmt langsam die Farbe an.",
+   "w": "Schreib Inhalt und Datum aufs Glas.",
+   "a": "Alkohol brennt: nicht an den Herd stellen."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch ein feines Tuch oder Filterpapier gießen.",
+   "m": "Die Flüssigkeit läuft klar durch, ohne Krümel.",
+   "w": "Das dauert, drängeln hilft nicht."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Tropfflasche"
+   ],
+   "t": "In eine dunkle Flasche füllen und beschriften.",
+   "m": "Die Flasche ist dicht, Inhalt und Datum stehen drauf.",
+   "w": "Dunkel aufheben, außer Reichweite der Kinder.",
+   "a": "Macht müde: danach nicht Auto fahren. Nichts für Kinder unter zwölf und nicht in der Schwangerschaft."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Baldrianwurzel",
+  "Alkohol"
+ ],
+ "falsch": [
+  "Kaffee",
+  "Zucker und Hefe",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welcher Teil kommt ins Glas?",
+   "o": [
+    {
+     "t": "die Blüte",
+     "n": "Für die Tinktur nimmt man die Wurzel.",
+     "b": "q_baldrian"
+    },
+    {
+     "t": "die Wurzel",
+     "r": 1,
+     "b": "q_hk_baldriantinktur_schneiden"
+    }
+   ]
+  },
+  {
+   "f": "Die Wurzel ist klein geschnitten. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "mit Alkohol bedecken",
+     "r": 1,
+     "b": "q_hk_baldriantinktur_ansetzen"
+    },
+    {
+     "t": "gleich abseihen",
+     "n": "Erst muss sie wochenlang ziehen.",
+     "b": "q_hk_baldriantinktur_seihen"
+    }
+   ]
+  },
+  {
+   "f": "Was tust du nach den Tropfen nicht?",
+   "o": [
+    {
+     "t": "Auto fahren",
+     "r": 1,
+     "b": "q_hk_q_auto"
+    },
+    {
+     "t": "ein Buch lesen",
+     "n": "Lesen darfst du.",
+     "b": "q_oma_sitzend"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Du schläfst seit Wochen schlecht. Was tust du?",
+  "o": [
+   {
+    "t": "Mit dem Arzt sprechen"
+   },
+   {
+    "t": "Die ganze Flasche trinken",
+    "n": "Auf keinen Fall."
+   },
+   {
+    "t": "Kaffee dazu trinken",
+    "n": "Kaffee macht wach."
+   }
+  ]
+ },
+ "warum": "Der Alkohol braucht Zeit, um die Wirkstoffe aus der harten Wurzel zu ziehen. Das tägliche Schütteln hilft ihm dabei, schneller geht es trotzdem nicht."
+}
