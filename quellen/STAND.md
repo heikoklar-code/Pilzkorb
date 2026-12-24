@@ -13,7 +13,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- wissenshof.de läuft mit r38, im Lager liegt r39: Paket zum Hochladen (nur auf Wunsch).
+- wissenshof.de läuft mit r39 (Paket am 24.12. hochgeladen, gebaut aus Commit 436b810).
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
 - Verein: Satzungs-Entwurf (eigene Sitzung).
