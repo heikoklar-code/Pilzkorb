@@ -234,3 +234,8 @@ Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder 
 
 ## Serie 212 (24.12.2026)
 Kochbuch Gruppe C3: 4 Ersatzbilder Waldpilzsuppe (statt Champignons nur Maronenröhrlinge und Pfifferlinge). Keine Artbilder. Noch nicht bestellt.
+
+Kochbuch Gruppe C3 (Suppen Stufe 2): 37 Schritt-, Bereitlege- und Falsch-Bilder für Kartoffelsuppe, Neunkräutersuppe, Waldpilzsuppe, Trockenpilzsuppe, Linsensuppe, Maronensuppe (mit fertigem Teller). Keine Artbilder. Vom Nutzer freigegeben und bestellt, als drei Aufträge mit den Ordnern Serie209 bis 211. Serie 212 ist frei.
+
+## Serie 241 (24.12.2026)
+Drei Ersatzbilder Frühlingssalat mit zwei Beispielfotos des Nutzers als Vorlage, mittlere Qualität. Keine Artbilder. Rand wieder gezähnt, nicht eingebunden. Die Fotos liegen nicht im Lager.
