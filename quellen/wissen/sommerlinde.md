@@ -41,55 +41,55 @@ Quellen: Wikipedia „Sommerlinde“; SDW Faltblatt „Linde“.
 Quellen: gartenjournal.net „Sommerlinde und Winterlinde unterscheiden“; Wikipedia „Sommerlinde“; vorhandene Datei `winterlinde.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der **Nektar** ist sehr **zuckerreich**: Die Blüten sind eine gute **Bienenweide** und geben Honig.
-   - Frage: Was bedeutet die Sommerlinde für Bienen?
-   - ✔ eine reiche Nahrungsquelle · ✘ eine Falle aus Leim · ✘ gar nichts
-2. Weil sie vor der Winterlinde blüht, **verlängern** beide zusammen die **Lindenblüte** für Insekten.
-   - Frage: Was bringt es, beide Lindenarten zu haben?
-   - ✔ Die Blütezeit für Insekten dauert länger. · ✘ Die Bäume wachsen dann nicht. · ✘ Die Blüten werden giftig.
-3. Auch **hohle, uralte** Linden leben oft weiter: Sie bilden **neue Wurzeln im Inneren** und junge Kronen.
-   - Frage: Muss eine hohle alte Linde sofort gefällt werden?
-   - ✔ Nein, sie kann weiterleben. Fachleute prüfen die Sicherheit. · ✘ Ja, sie ist sicher tot. · ✘ Ja, jede Höhle ist ein Loch zu viel.
+1. Ihr Laub **zersetzt sich schnell**, meist innerhalb eines Jahres, und **verbessert den Boden**.
+   - Frage: Was bewirkt das Laub der Sommerlinde im Boden?
+   - ✔ Es verrottet rasch und verbessert ihn. · ✘ Es liegt jahrelang und macht ihn sauer. · ✘ Es verhindert, dass dort etwas wächst.
+2. Sie treibt nach dem Fällen **neu aus dem Stock** und bildet Triebe aus den Wurzeln. Darum spielte sie im **Nieder- und Mittelwald** eine große Rolle, wo man immer wieder Holz schnitt.
+   - Frage: Warum passte die Linde gut in den Niederwald?
+   - ✔ Sie treibt nach dem Schnitt wieder aus. · ✘ Sie wächst nach dem Fällen nie wieder. · ✘ Sie vermehrt sich nur durch gekaufte Samen.
+3. Wird eine alte Linde innen **hohl**, kann sie **Innenwurzeln** bilden: Sie wachsen von oben durch den Hohlraum bis in den Boden, ernähren und stützen den Baum. ⚠ Ob er sicher steht, prüfen Fachleute.
+   - Frage: Wie kann sich eine hohle alte Linde selbst helfen?
+   - ✔ Sie bildet Wurzeln im hohlen Inneren. · ✘ Sie füllt das Loch mit neuem Kernholz. · ✘ Sie wirft alle Äste für immer ab.
 
-Quellen: Wikipedia „Sommerlinde“.
+Quellen: waldwissen.net „Winterlinde und Sommerlinde“; NW-FVA, Porträt „Sommerlinde“; Universität Göttingen, Projekt Linde (Innenwurzeln).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die **Blüten samt Flügelblatt** pflückt man **trocken** und **frisch geöffnet**, nicht nass oder verblüht.
    - Frage: Wann pflückst du Lindenblüten?
-   - ✔ bei trockenem Wetter, frisch geöffnet · ✘ nach einem Regenschauer · ✘ wenn sie braun sind
+   - ✔ bei trockenem Wetter, frisch geöffnet · ✘ gleich nach einem Regenschauer · ✘ erst wenn sie braun geworden sind
 2. Man **trocknet** sie **luftig im Schatten** und hebt sie **dunkel und trocken** in einem Glas oder Beutel auf.
-   - Frage: Wo trocknen Lindenblüten am besten?
-   - ✔ luftig im Schatten · ✘ in der prallen Sonne · ✘ im feuchten Bad
-3. Das **helle, weiche Holz** eignet sich gut zum **Schnitzen** und Drechseln.
-   - Frage: Wofür ist Lindenholz gut?
-   - ✔ zum Schnitzen · ✘ für Zaunpfähle im Boden · ✘ für harte Schlägel
+   - Frage: Wie trocknen Lindenblüten am besten?
+   - ✔ luftig im Schatten · ✘ in der prallen Sonne · ✘ im feuchten Badezimmer
+3. Das weiche Holz lässt sich **in jede Richtung schnitzen**, ist aber **nicht haltbar** und wird gern vom **Nagekäfer** befallen. Es gehört darum nach **drinnen**.
+   - Frage: Wofür nimmst du Lindenholz?
+   - ✔ für eine Schnitzfigur im Haus · ✘ für einen Zaunpfahl im Boden · ✘ für ein Brett im Gartenweg
 
-Quellen: vorhandene Datei `winterlinde.md` (Sammeln und Trocknen); Wikipedia „Sommerlinde“; SDW Faltblatt „Linde“.
+Quellen: vorhandene Datei `winterlinde.md` (Sammeln und Trocknen); LWF Bayern „Das Holz der Winterlinde“ (gilt auch für die Sommerlinde).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die **Dorflinde** war **Treffpunkt**: Unter ihr wurde beraten, gefeiert und getanzt.
-   - Frage: Wozu diente die Dorflinde?
-   - ✔ als Treffpunkt des Dorfes · ✘ als Brennholzlager · ✘ als Kirchturm
-2. Die berühmten **Holzschnitzer** wie Riemenschneider nutzten **Lindenholz**: Es ist weich und gut zu schnitzen.
-   - Frage: Welches Holz nahmen viele alte Bildschnitzer?
-   - ✔ Lindenholz · ✘ Eibenrinde · ✘ Holunderzweige
-3. „**Unter der Linde ist man bei Gewitter sicher**“ ist **falsch**. Der Blitz macht bei **keiner** Baumart Halt.
-   - Frage: Ist man unter einer Linde bei Gewitter sicher?
-   - ✔ Nein, unter keinem Baum. · ✘ Ja, unter Linden immer. · ✘ Ja, wenn sie blüht.
+1. **Lindenbast**, die zähe Schicht unter der Rinde, wurde Mitte **Mai** geschält, in etwa **10 cm breite Streifen** geschnitten und getrocknet. Heute schält man nichts von lebenden Bäumen, das verletzt sie.
+   - Frage: Wann wurde Lindenbast geschält?
+   - ✔ Mitte Mai · ✘ mitten im Januar · ✘ nach dem Laubfall im November
+2. Aus Bast drehten Seiler **Seile**, man machte daraus auch **Säcke, Körbe und Bogensehnen**.
+   - Frage: Wozu nutzte man Lindenbast?
+   - ✔ für Seile, Säcke und Körbe · ✘ für Fenster, Glas und Spiegel · ✘ für Nägel, Messer und Beile
+3. Aus Lindenholz brennt man eine **ausgezeichnete Zeichenkohle**.
+   - Frage: Wofür ist verkohltes Lindenholz bekannt?
+   - ✔ als gute Zeichenkohle · ✘ als harter Schleifstein · ✘ als wasserfester Leim
 
-Quellen: SDW Faltblatt „Linde“; Wikipedia „Sommerlinde“; VDE „Blitzschutz im Freien“.
+Quellen: Universität Göttingen, Projekt Linde „Nutzung in der Vergangenheit“; waldwissen.net „Winterlinde und Sommerlinde“; LWF Bayern „Das Holz der Winterlinde“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Viele sehr alte Linden sind **Naturdenkmal**. Man darf sie **nicht beschädigen**.
-   - Frage: Was gilt für eine Linde, die Naturdenkmal ist?
-   - ✔ nicht beschädigen · ✘ Äste absägen ist erlaubt · ✘ Rinde darf man abschälen
-2. Beim Sammeln von Blüten nimmt man **wenig von mehreren Bäumen** und lässt **Bienen** genug.
-   - Frage: Wie pflückst du Lindenblüten?
-   - ✔ nur wenig von mehreren Bäumen · ✘ einen Baum ganz leer · ✘ mit ganzen Ästen
-3. Unter alten Linden **nicht** mit Autos oder Maschinen auf den **Wurzelbereich** fahren: Das drückt den Boden zusammen.
-   - Frage: Was schadet den Wurzeln einer alten Linde?
-   - ✔ schwere Fahrzeuge auf dem Boden darüber · ✘ Regen · ✘ Vögel in der Krone
+1. Lindensamen haben eine **dichte, harte Schale** und keimen oft **erst ein Jahr später**. Förster ernten sie darum gern **schon vor der vollen Reife** oder behandeln sie mit Kälte und Feuchte.
+   - Frage: Warum keimen Lindensamen oft lange nicht?
+   - ✔ Die harte Schale sperrt das Wasser aus. · ✘ Sie haben gar keinen Keimling im Inneren. · ✘ Sie brauchen ein Jahr pralle Sommersonne.
+2. Im Winter helfen die **Knospen**: Bei der Sommerlinde sind sie **tiefrötlich und rundlich**, bei der Winterlinde **hellbraun und länglich**.
+   - Frage: Eine Linde hat rötliche, runde Knospen. Welche ist es wohl?
+   - ✔ die Sommerlinde · ✘ die Winterlinde · ✘ die Silberlinde ganz sicher
+3. Tote Hummeln unter der **Silberlinde** sind **nicht vergiftet**, sondern **verhungert**: Sie blüht spät, wenn sonst wenig blüht. Es hilft, **späte Blüten** im Garten zu haben.
+   - Frage: Warum liegen oft tote Hummeln unter Silberlinden?
+   - ✔ Im Hochsommer fehlt ihnen genug Nektar. · ✘ Der Nektar der Silberlinde ist giftig. · ✘ Die Blätter verkleben ihnen die Flügel.
 
-Quellen: Bundesnaturschutzgesetz § 28 (Naturdenkmäler); vorhandene Datei `winterlinde.md`.
+Quellen: NW-FVA, Porträt „Sommerlinde“; waldwissen.net „Winterlinde und Sommerlinde“; NABU „Wo kommen all die toten Hummeln her?“.
 
-(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 2 und 3 (schonend sammeln, Wurzelbereich).)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

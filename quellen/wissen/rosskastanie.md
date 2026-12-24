@@ -41,55 +41,55 @@ Quellen: Wikipedia „Gewöhnliche Rosskastanie“.
 Quellen: vorhandene Datei `esskastanie.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Braune Blätter schon im Sommer kommen oft von der **Miniermotte**: Ihre kleinen Larven **fressen im Blatt**.
-   - Frage: Warum werden Kastanienblätter oft schon im Sommer braun?
-   - ✔ Larven der Miniermotte fressen darin. · ✘ Der Baum will Winterschlaf halten. · ✘ Bienen beißen sie ab.
-2. Die Motte überlebt im **alten Laub**. Wer das Laub **sammelt und wegbringt**, hilft dem Baum. Eine Plane über dem Haufen reicht nicht.
-   - Frage: Wie hilfst du einer befallenen Kastanie?
-   - ✔ Laub gründlich einsammeln und wegbringen · ✘ Laub unter dem Baum liegen lassen · ✘ Haufen nur mit Plane abdecken
-3. Die Blüten haben einen Fleck, der **erst gelb, dann rot** wird. So sehen **Bienen**, wo es noch Nektar gibt.
+1. Braune Flecken im Sommer: Die **Miniermotte** erkennt man daran, dass die Flecken **nur oben** auf dem Blatt zu sehen sind. Hält man es **gegen das Licht**, sieht man Räupchen oder Kot. Der **Blattbräunepilz** zeigt sich auf **beiden Seiten**.
+   - Frage: Wie prüfst du, ob in einem braunen Blatt die Miniermotte steckt?
+   - ✔ gegen das Licht halten · ✘ das Blatt in Wasser legen · ✘ an der Blattfläche riechen
+2. Die Motte bringt meist **drei Generationen** im Jahr hervor. Die letzte überwintert als **Puppe im Falllaub**. Darum hilft es am meisten, das Laub **gründlich zu entfernen**.
+   - Frage: Wo überwintert die Miniermotte?
+   - ✔ als Puppe im abgefallenen Laub · ✘ als Falter in den Winterknospen · ✘ als Ei tief in den Wurzeln
+3. Der Fleck in der Blüte ist erst **gelb** und wird dann **rot**. Mit dem Farbwechsel **endet der Nektar**. Bienen lernen das schnell.
    - Frage: Was bedeutet der rote Fleck in der Blüte?
-   - ✔ Hier ist für Bienen nichts mehr zu holen. · ✘ Die Blüte ist giftig geworden. · ✘ Gleich fällt der Baum.
+   - ✔ Hier gibt es keinen Nektar mehr. · ✘ Hier gibt es besonders viel Nektar. · ✘ Die Blüte ist jetzt giftig für Bienen.
 
-Quellen: NABU „Rosskastanien leiden stark unter der Miniermotte“; Wikipedia „Gewöhnliche Rosskastanie“.
+Quellen: AGES „Kastanienminiermotte“; Pflanzenschutzamt Berlin, Merkblatt „Kastanienminiermotte“; LWF Wissen 48 „Zur Systematik und Biologie der Gemeinen Rosskastanie“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Aus den Samen lässt sich **Waschlauge** machen: **klein hacken**, in Wasser einweichen, **abseihen** und die milchige Flüssigkeit ins Waschmittelfach geben.
    - Frage: Wie machst du Waschlauge aus Rosskastanien?
-   - ✔ hacken, einweichen, abseihen · ✘ rösten und mahlen · ✘ ganz in die Trommel legen
-2. Die Lauge eignet sich für **leicht schmutzige Wäsche**. Sie **bleicht nicht** und **enthärtet nicht**. Man setzt sie **frisch** an und lässt sie nicht länger als **zwei Tage** stehen.
+   - ✔ hacken, einweichen, abseihen · ✘ rösten, mahlen, aufkochen · ✘ ganze Kastanien in die Trommel legen
+2. Die Lauge **bleicht nicht** und **enthärtet nicht**. Man setzt sie **frisch** an und lässt sie nicht länger als **zwei Tage** stehen.
    - Frage: Was gilt für Kastanienlauge?
-   - ✔ frisch ansetzen, für leicht schmutzige Wäsche · ✘ hält jahrelang und bleicht · ✘ auch als Getränk geeignet
+   - ✔ frisch ansetzen, sie bleicht nicht · ✘ jahrelang haltbar, sie bleicht gut · ✘ sie ersetzt jeden Wasserenthärter
 3. Zum Aufbewahren **hackt und trocknet** man die Kastanien gründlich, sonst **schimmeln** sie.
    - Frage: Wie hebst du Kastanien für die Wäsche auf?
-   - ✔ gehackt und gut getrocknet · ✘ nass in einer Tüte · ✘ in Salzwasser
+   - ✔ gehackt und gut getrocknet · ✘ nass in einer Plastiktüte · ✘ ganz in kaltem Salzwasser
 
 Quellen: Utopia „Waschmittel aus Kastanien selber machen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „**Wilde Kastanien kann man wie Maronen rösten**“ ist ein **gefährlicher Irrtum**. Rösten macht Rosskastanien nicht essbar.
    - Frage: Macht Rösten die Rosskastanie essbar?
-   - ✔ Nein · ✘ Ja, immer · ✘ Ja, mit Salz
-2. Das Holz ist hell und gut zu bearbeiten, aber **draußen nicht haltbar**. Man nutzte es für **Kisten**.
+   - ✔ Nein, sie bleibt ungenießbar. · ✘ Ja, sobald die Schale platzt. · ✘ Ja, wenn man sie kräftig salzt.
+2. Das weiche Holz lässt sich gut bearbeiten, ist aber **draußen nicht haltbar**. Früher machte man daraus **Küchentische**, kleine Hausgeräte und verdeckte Möbelteile.
    - Frage: Wofür taugt Rosskastanienholz nicht?
-   - ✔ für Pfähle im Freien · ✘ für Kisten · ✘ für den Ofen
-3. Die Samen wurden als **Winterfutter für Wild** gesammelt. **Füttern** darf man Wild nicht einfach: Das ist **je nach Land geregelt**, also erst Förster oder Jäger fragen. ⚠
-   - Frage: Du willst Kastanien im Wald ans Wild verfüttern. Was tust du?
-   - ✔ erst Förster oder Jäger fragen · ✘ einfach säckeweise auskippen · ✘ nachts heimlich verteilen
+   - ✔ für Pfähle und Bauten im Freien · ✘ für verdeckte Teile in Möbeln · ✘ für kleine Geräte im Haushalt
+3. Die Samen wurden als **Futter für Wild** genutzt. **Füttern** darf man Wild nicht einfach: Das ist **je nach Land geregelt**, also erst Förster oder Jäger fragen. ⚠
+   - Frage: Du willst Kastanien ans Wild verfüttern. Was tust du?
+   - ✔ erst Förster oder Jäger fragen · ✘ einfach säckeweise auskippen · ✘ nachts am Waldrand verteilen
 
-Quellen: Wikipedia „Gewöhnliche Rosskastanie“; bussgeldkatalog.org „Wildtiere füttern“ (Regeln je nach Bundesland).
+Quellen: LWF Wissen 48 „Beiträge zur Rosskastanie“ (Holz, Wildäsung); vorhandene Datei `esskastanie.md`; bussgeldkatalog.org „Wildtiere füttern“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Schleimfluss und aufgeplatzte Rinde** können von einem **Bakterium** kommen. Man meldet solche Stadtbäume dem **Grünflächenamt**.
-   - Frage: Ein Stadtbaum blutet dunklen Saft aus der Rinde. Was tust du?
-   - ✔ dem Grünflächenamt melden · ✘ die Rinde abziehen · ✘ den Saft probieren
-2. Laub mit Miniermotten gehört **nicht auf den offenen Komposthaufen**, sondern wird **abtransportiert** oder so entsorgt, wie es die Gemeinde vorgibt.
-   - Frage: Wohin mit befallenem Kastanienlaub?
-   - ✔ wegbringen, wie die Gemeinde es vorgibt · ✘ unter dem Baum verteilen · ✘ als lose Schicht ins Beet
-3. Alte Kastanien spenden in der Stadt **Schatten und Kühle**. Verletzungen an Stamm und Wurzeln schaden ihnen, darum **nicht anritzen oder anfahren**.
-   - Frage: Wie schützt du alte Stadtkastanien?
-   - ✔ Stamm und Wurzeln nicht verletzen · ✘ Namen in die Rinde schnitzen · ✘ Autos an den Stamm stellen
+1. Wild gibt es die Rosskastanie nur noch in **Bergschluchten des Balkans**, mit **weniger als 2.500** ausgewachsenen Bäumen. Bei uns ist sie häufig, in ihrer Heimat **selten**.
+   - Frage: Wie steht es um die Rosskastanie in ihrer Heimat?
+   - ✔ Sie ist dort selten geworden. · ✘ Sie bedeckt dort ganze Länder. · ✘ Sie ist dort längst ausgestorben.
+2. Ein **Bakterium** (Pseudomonas) lässt Rinde absterben, oft mit **Saftfluss**. Danach ziehen rasch Holzpilze wie **Austernseitling** und **Samtfußrübling** ein. Der Baum kann **brechen**: melden!
+   - Frage: Was bedeuten Austernseitlinge an einer kranken Stadtkastanie?
+   - ✔ Das Holz fault, Bruchgefahr droht. · ✘ Der Baum ist besonders gesund. · ✘ Die Miniermotte wird nun vertrieben.
+3. **Meisen** und Schlupfwespen fressen oder befallen die Motte, schaffen aber nur wenig. **Laub häckseln** vor dem Kompostieren tötet über **80 %** der Puppen. Der Gartenkompost allein wird **nicht heiß genug**.
+   - Frage: Wie machst du befallenes Laub vor dem Kompostieren unschädlicher?
+   - ✔ gründlich häckseln · ✘ locker aufschütten · ✘ mit Wasser begießen
 
-Quellen: Wikipedia „Gewöhnliche Rosskastanie“ (Pseudomonas); NABU „Rosskastanien leiden stark unter der Miniermotte“; Pflanzenschutzamt Berlin „Laubsammeln und -entsorgung“.
+Quellen: Europäischer Waldbaumatlas (JRC) „Aesculus hippocastanum“; Pflanzenschutzamt Berlin, Merkblätter „Pseudomonas an Kastanien“ und „Kastanienminiermotte“.
 
-(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 1 bis 3 (Melden, Entsorgen, Wurzeln schonen).)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

@@ -41,55 +41,55 @@ Quellen: SDW Faltblatt „Eiche“; waldwissen.net „Traubeneiche und Stieleich
 Quellen: waldwissen.net „Trauben- oder Stieleiche?“; Wikipedia „Traubeneiche“; vorhandene Datei `eiche.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Traubeneiche hat eine kräftige **Pfahlwurzel**. Sie steht sehr **sturmfest** und holt Wasser aus der Tiefe.
-   - Frage: Was bringt der Traubeneiche ihre tiefe Wurzel?
-   - ✔ Sie steht fest im Sturm. · ✘ Sie wächst ohne Licht. · ✘ Sie braucht keinen Boden.
-2. Sie braucht **viel Licht**. Wo die Buche gut wächst, nimmt die **Buche** ihr das Licht weg.
-   - Frage: Was braucht eine junge Traubeneiche besonders?
-   - ✔ viel Licht · ✘ tiefen Schatten · ✘ Wasser um den Stamm
-3. **Rehe und Hirsche** fressen gern junge Triebe. Junge Eichen schützt man darum oft mit **Zaun oder Hülle**.
-   - Frage: Warum stehen junge Eichen oft hinter einem Zaun?
-   - ✔ zum Schutz vor Wildverbiss · ✘ damit sie nicht weglaufen · ✘ zum Schutz vor Regen
+1. Die Traubeneiche hat eine kräftige **Pfahlwurzel**. Sie gilt als sehr **sturmfest**.
+   - Frage: Was macht die Traubeneiche so sturmfest?
+   - ✔ ihre kräftige Pfahlwurzel · ✘ ihre dünne, glatte Rinde · ✘ ihre flachen Seitenwurzeln
+2. Sie braucht **Licht**. Auf gewöhnlichen Böden verdrängt sie die schattenfeste **Buche**. Behaupten kann sich die Eiche eher auf **schweren Tonböden** oder **trockenem, armem Sand**.
+   - Frage: Wo kann sich die Traubeneiche gegen die Buche eher halten?
+   - ✔ auf schwerem Ton oder trockenem Sand · ✘ auf den besten, frischen Waldböden · ✘ im tiefen Schatten alter Buchen
+3. Fressen Raupen wie **Eichenwickler** und **Frostspanner** die Eiche im Frühling kahl, treibt sie im Sommer neu aus (**Johannistrieb**). Befällt dann **Mehltau** diese Triebe, gehen die Reserven aus.
+   - Frage: Warum ist Mehltau nach einem Raupenfraß so gefährlich?
+   - ✔ Er trifft den neuen Ersatzaustrieb. · ✘ Er lockt noch mehr Raupen zum Stamm. · ✘ Er löst die Wurzeln aus dem Boden.
 
-Quellen: Wikipedia „Traubeneiche“; SDW Faltblatt „Eiche“; waldwissen.net „Traubeneiche und Stieleiche im Portrait“.
+Quellen: Wikipedia „Traubeneiche“; waldwissen.net „Schadorganismen an der Traubeneiche“ und „Eichenschäden“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Ihr Holz ist **hart, zäh und sehr haltbar**, auch draußen und im Wasser. Man nimmt es für **Pfähle, Treppen, Böden und Möbel**.
-   - Frage: Wofür eignet sich Traubeneichenholz besonders?
-   - ✔ für Dinge, die lange halten müssen · ✘ für Papiertaschentücher · ✘ für leichte Flöße
-2. Aus Eichenholz macht man **Fässer** für Wein und Whisky. Das Holz gibt dem Inhalt Geschmack.
-   - Frage: Was wird traditionell aus Traubeneiche gemacht?
-   - ✔ Weinfässer · ✘ Glasflaschen · ✘ Korken
-3. Eichenholz ist gutes **Brennholz**, muss aber lange trocknen, meist **zwei bis drei Jahre**.
-   - Frage: Was gilt für frisches Eichenholz im Ofen?
-   - ✔ erst lange trocknen lassen · ✘ sofort verheizen · ✘ vorher wässern
+1. Haltbar ist nur das dunklere **Kernholz**. Der helle **Splint** außen, meist 2,5 bis 5 cm breit, gehört bei Außenbauten weg. **Unter Wasser** hält Kernholz fast unbegrenzt.
+   - Frage: Du baust einen Eichenpfosten für draußen. Was nimmst du?
+   - ✔ das dunkle Kernholz ohne hellen Splint · ✘ das helle Holz direkt unter der Rinde · ✘ ein Stück, das fast nur aus Splint besteht
+2. Im Kernholz verstopfen sich die großen Poren mit **Thyllen** (eingewachsenen Zellblasen). Darum sind Eichenfässer **dicht** für Wein und Whisky.
+   - Frage: Warum läuft aus einem Eichenfass fast nichts durch das Holz?
+   - ✔ Die Poren im Kernholz sind verstopft. · ✘ Die Jahrringe sind mit Harz gefüllt. · ✘ Das Holz quillt durch den Alkohol auf.
+3. Eisen und der **Gerbstoff** der Eiche ergeben **blaugraue bis schwarze Flecken**. Darum kein **blankes Eisen** ans Holz. Flecken lassen sich mit **Oxalsäure** (Kleesalz) weitgehend entfernen.
+   - Frage: Wovon bekommt Eichenholz schwarze Flecken?
+   - ✔ von Eisen, das auf den Gerbstoff trifft · ✘ von zu viel Sonnenlicht auf dem Splint · ✘ von Kalk aus hartem Gießwasser
 
-Quellen: waldwissen.net „Traubeneiche und Stieleiche im Portrait“; SDW Faltblatt „Eiche“; Wikipedia „Traubeneiche“; vorhandene Datei `eiche.md` (Trockenzeit).
+Quellen: LWF Wissen 75 „Das Holz der Eiche: Eigenschaften und Verwendung“ (Kernholz, Splint, Thyllen, Eisenverfärbung).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Mit **Eichenrinde** wurde früher **Leder gegerbt**, weil sie viel **Gerbstoff** enthält.
-   - Frage: Wozu brauchten Gerber Eichenrinde?
-   - ✔ um aus Häuten Leder zu machen · ✘ um Brot zu backen · ✘ um Glas zu schmelzen
-2. Für **Pfähle** im Boden oder Wasser nahm man Eiche. Haltbar ist aber vor allem das dunkle **Kernholz**. Das helle äußere Holz (Splint) verrottet schnell.
-   - Frage: Welcher Teil des Eichenholzes hält draußen lange?
-   - ✔ das dunkle Kernholz · ✘ das helle Splintholz · ✘ beide sind gleich
-3. Alte Weisheit: **„Eichen sollst du weichen“** bei Gewitter. Sie ist **gefährlich halb**: Unter **keinem** Baum ist man sicher, auch nicht unter Buchen.
-   - Frage: Wo stellt man sich bei Gewitter unter?
-   - ✔ unter keinen Baum · ✘ immer unter eine Buche · ✘ unter die höchste Eiche
+1. Im **Schälwald** schnitt man junge Eichen alle **15 bis 30 Jahre** ab. Die Rinde schälte man im **Mai und Juni**, wenn der Saft steigt und sie sich gut löst. Sie diente zum **Gerben** von Leder.
+   - Frage: Wann schälte man Eichenrinde für die Gerber?
+   - ✔ im Mai und Juni, wenn der Saft steigt · ✘ mitten im Winter bei starkem Frost · ✘ im Spätherbst nach dem Laubfall
+2. Nach dem Abschneiden trieb der Stock **von selbst neu aus**. So lieferte **eine Wurzel** viele Male Holz, ohne neu zu pflanzen.
+   - Frage: Was passierte mit dem Eichenstock nach der Ernte?
+   - ✔ Er trieb wieder aus. · ✘ Er wurde ausgegraben. · ✘ Er blieb für immer kahl.
+3. Alter Handgriff vor dem Säen: Eicheln **ins Wasser legen**. **Leichte und kranke** schwimmen oben, **schwere, gesunde** sinken.
+   - Frage: Welche Eicheln nimmst du nach dem Wasserbad zum Säen?
+   - ✔ die untergegangenen · ✘ die schwimmenden · ✘ nur die ganz leichten
 
-Quellen: Wikipedia „Traubeneiche“ (Gerbrinde, Wasserbau); baunetzwissen.de „Natürliche Dauerhaftigkeit von Holzbauteilen“ (Splintholz nicht dauerhaft); VDE „Blitzschutz im Freien“.
+Quellen: Broschüre „Louhecken“ (Luxemburger Forstverwaltung, 2006); proQuercus-Merkblatt „Die Samenernte bei der Eiche“ auf waldwissen.net.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eichen werden **600 Jahre und älter**. Wer heute eine pflanzt, pflanzt für **viele Generationen**.
-   - Frage: Wie alt kann eine Traubeneiche werden?
-   - ✔ über 600 Jahre · ✘ etwa 30 Jahre · ✘ höchstens 80 Jahre
-2. An Eichen leben **hunderte Insektenarten**, darunter seltene Käfer wie der **Hirschkäfer**. Alte Eichen und Totholz lässt man darum stehen.
-   - Frage: Was hilft den seltenen Eichenkäfern?
-   - ✔ alte Eichen und Totholz stehen lassen · ✘ jeden toten Ast verbrennen · ✘ nur junge Bäume dulden
-3. Weil sie **Trockenheit** gut verträgt, gilt die Traubeneiche als wichtiger Baum für den **Wald der Zukunft**.
-   - Frage: Warum pflanzt man wieder mehr Traubeneichen?
-   - ✔ Sie kommt mit Trockenheit gut zurecht. · ✘ Sie braucht Überschwemmungen. · ✘ Sie wächst in wenigen Wochen.
+1. Eiche ist **ringporig**: Jeder Jahrring beginnt mit großen Poren und ist scharf zu sehen. **Breite Ringe** ergeben **schweres, hartes** Holz, **schmale Ringe** mildes, leichter zu bearbeitendes.
+   - Frage: Welches Eichenholz lässt sich eher leichter bearbeiten?
+   - ✔ das mit schmalen Jahrringen · ✘ das mit sehr breiten Jahrringen · ✘ das mit den dichtesten dunklen Streifen
+2. An den Jahrringen können Fachleute **Eichenholz datieren**. So prüft man zum Beispiel, ob eine alte **Bildtafel echt** sein kann.
+   - Frage: Wozu dient die Jahrringdatierung bei einer alten Bildtafel?
+   - ✔ um zu prüfen, ob sie echt sein kann · ✘ um den Namen des Malers abzulesen · ✘ um die verwendeten Farben zu bestimmen
+3. Eicheln vertragen **kein Austrocknen** und erhitzen sich im Sack. Zum Säen breitet man sie **dünn** aus und wendet sie täglich oder sät gleich im **Herbst**, mit Schutz vor Mäusen und Vögeln.
+   - Frage: Was schadet gesammelten Saat-Eicheln?
+   - ✔ tagelang in einem Sack zu liegen · ✘ dünn ausgebreitet zu liegen · ✘ gleich im Herbst in die Erde zu kommen
 
-Quellen: waldwissen.net „Traubeneiche und Stieleiche im Portrait“; SDW Faltblatt „Eiche“.
+Quellen: LWF Wissen 75 „Das Holz der Eiche“; proQuercus-Merkblatt „Die Samenernte bei der Eiche“ auf waldwissen.net.
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

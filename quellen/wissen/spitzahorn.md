@@ -41,55 +41,55 @@ Quellen: Wikipedia „Spitzahorn“; gartenjournal.net „Bergahorn und Spitzaho
 Quellen: gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; vorhandene Dateien `bergahorn.md` und `feldahorn.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seine frühen Blüten sind **wichtige Nahrung für Bienen und Hummeln**, wenn noch wenig blüht.
+1. Er blüht im April **vor dem Laubaustrieb**. Die nektarreichen Blüten sind dann eine wichtige Nahrung für **Bienen, Hummeln und Schmetterlinge**.
    - Frage: Warum ist der Spitzahorn im April wichtig?
-   - ✔ Er bietet Insekten früh Nahrung. · ✘ Er vertreibt Bienen. · ✘ Er trägt dann reife Nüsse.
-2. **Große schwarze Flecken** auf den Blättern sind meist die **Teerfleckenkrankheit**, ein Pilz. Dem Baum schadet er **kaum**.
-   - Frage: Was bedeuten schwarze Teerflecken auf Ahornblättern meist?
-   - ✔ ein Pilz, der dem Baum kaum schadet · ✘ der Baum stirbt sofort · ✘ jemand hat Teer verschüttet
+   - ✔ Er bietet Insekten früh Nektar. · ✘ Er trägt dann schon reife Samen. · ✘ Er vertreibt mit dem Duft die Blattläuse.
+2. Jung verträgt er **Schatten** und wächst den anderen davon. Später braucht er **mehr Licht**, und die **Buche** holt ihn mit etwa 40 bis 70 Jahren ein. Dann muss man ihn **freistellen**.
+   - Frage: Was braucht ein älterer Spitzahorn neben Buchen?
+   - ✔ mehr Platz und Licht · ✘ mehr Schatten von oben · ✘ einen dichten Ring junger Buchen
 3. Für **Pferde** ist der gefährliche Ahorn der **Bergahorn**. Im Spitzahorn wurde das Gift nicht gefunden. **Vor dem Weiden sicher bestimmen!**
    - Frage: In welchem Ahorn fand man das Pferdegift nicht?
    - ✔ im Spitzahorn · ✘ im Bergahorn · ✘ im Eschen-Ahorn
 
-Quellen: Wikipedia „Spitzahorn“ und „Teerfleckenkrankheit“; gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; vorhandene Datei `bergahorn.md` (Tierärztliche Hochschule Hannover, Universität Zürich).
+Quellen: Nordwestdeutsche Forstliche Versuchsanstalt (NW-FVA), Porträt „Spitzahorn“; vorhandene Datei `bergahorn.md` (Tierärztliche Hochschule Hannover, Universität Zürich).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Sein **Holz ist fest** und wurde für **Werkzeuge, Stiele und Schlittenkufen** genutzt.
-   - Frage: Wofür nahm man Spitzahornholz?
-   - ✔ für Stiele, Werkzeuge und Schlitten · ✘ für Fensterglas · ✘ für Angelschnur
-2. Als **Brennholz** taugt Ahorn gut. Wie jedes Holz muss er **vorher trocknen**, am besten gespalten, luftig und mit Regenschutz.
-   - Frage: Wie lagert man Brennholz?
-   - ✔ gespalten, luftig und von oben geschützt · ✘ in Plastik eingewickelt · ✘ in der Regentonne
-3. Heruntergefallenes **Ahornlaub** kann man als **Mulch oder Laubkompost** nutzen. Laub mit **vielen Teerflecken** räumt man unter eigenen Ahornen weg.
+1. Das Holz ist **hart, zäh, elastisch** und gut spaltbar, aber **nicht wetterfest**. Man nimmt es für **Möbel, Küchengeräte, Drechselarbeiten** und Geigenrücken.
+   - Frage: Wofür eignet sich Spitzahornholz nicht?
+   - ✔ für Pfähle im Freien · ✘ für Küchengeräte · ✘ für Möbel im Haus
+2. Die Samen keimen erst nach **2 bis 3 Monaten Kälte** (0 bis 5 Grad). Wer im **Herbst** sät, überlässt das dem Winter.
+   - Frage: Was brauchen Spitzahornsamen, bevor sie keimen?
+   - ✔ mehrere Monate Kälte · ✘ ein paar Stunden große Hitze · ✘ ein Jahr lang völlige Trockenheit
+3. Die schwarzen **Teerflecken** sind ein Pilz, der dem Baum kaum schadet. Er **überwintert im Falllaub**. Bei starkem Befall hilft es, das Laub im Herbst **wegzurechen**.
    - Frage: Was hilft bei starkem Teerfleckenbefall?
-   - ✔ das Laub im Herbst wegrechen · ✘ den Baum mit Öl bestreichen · ✘ die Rinde abschälen
+   - ✔ das Laub im Herbst wegrechen · ✘ den Stamm mit Öl bestreichen · ✘ im Frühling die Knospen abschneiden
 
-Quellen: Wikipedia „Spitzahorn“ und „Teerfleckenkrankheit“; vorhandene Datei `bergahorn.md` (Ahorn als Brennholz); topagrar „Brennholz: Muss es immer Buche sein?“.
+Quellen: NW-FVA, Porträt „Spitzahorn“ (Holz, Samen); Wikipedia „Teerfleckenkrankheit“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher nutzte man Ahornlaub als **Viehfutter**. Wer das heute tut, muss die Art **sicher kennen**: Bergahorn ist für Pferde gefährlich.
    - Frage: Was musst du vor dem Verfüttern von Ahornlaub wissen?
-   - ✔ welche Ahornart es genau ist · ✘ nur wie alt der Baum ist · ✘ nichts, jedes Laub ist gut
-2. „**Alle Ahorne sind für Pferde gleich**“ stimmt **nicht**. Entscheidend ist die Art.
-   - Frage: Sind alle Ahorne für Pferde gleich gefährlich?
-   - ✔ Nein, es kommt auf die Art an. · ✘ Ja, alle gleich. · ✘ Ja, aber nur im Winter.
-3. Den Saft kann man auch bei uns **zu Sirup einkochen**, es lohnt aber wenig. Anzapfen nur an **eigenen Bäumen** oder mit Erlaubnis, denn jedes Bohrloch ist eine **Wunde**.
-   - Frage: Wann darf man einen Ahorn anzapfen?
-   - ✔ nur beim eigenen Baum oder mit Erlaubnis · ✘ bei jedem Baum im Park · ✘ nur bei fremden Bäumen
+   - ✔ welche Ahornart es genau ist · ✘ nur wie alt der Baum ist · ✘ nichts, jedes Ahornlaub ist gleich
+2. Ahornsaft nutzte man schon im Mittelalter. Ende des **18. Jahrhunderts**, als **Rohrzucker teuer** war, erlebte Ahornsirup in Deutschland eine große Zeit. Durchgesetzt hat er sich nicht.
+   - Frage: Wann war Ahornsirup in Deutschland besonders gefragt?
+   - ✔ als Rohrzucker sehr teuer war · ✘ als es besonders viel Honig gab · ✘ erst seit es Supermärkte gibt
+3. Ahornsaft fließt **vor dem Knospenaufbruch** (Februar bis April), am besten bei **Nachtfrost und milden Tagen**. Heimische Ahorne bringen wenig. Anzapfen nur **eigene Bäume** oder mit Erlaubnis.
+   - Frage: Bei welchem Wetter fließt Ahornsaft gut?
+   - ✔ nachts Frost, tagsüber über null · ✘ tagelang strenger Dauerfrost · ✘ heiße Tage nach dem Laubaustrieb
 
-Quellen: Wikipedia „Spitzahorn“; vorhandene Datei `bergahorn.md` (Pferde, Sirup, Erlaubnis).
+Quellen: LWF Bayern „Ahorn-Zuckerbäume“; vorhandene Datei `bergahorn.md` (Pferde, Erlaubnis).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Kreisrunde Löcher** von 1 bis 1,5 cm im Stamm und **grobe Späne** am Fuß können vom **Asiatischen Laubholzbockkäfer** stammen. Er befällt besonders gern Ahorn.
-   - Frage: Was kann auf den Asiatischen Laubholzbockkäfer hinweisen?
-   - ✔ runde Löcher im Stamm und grobe Späne · ✘ schwarze Flecken auf den Blättern · ✘ weißer Milchsaft
-2. Schon einen **Verdacht** meldet man dem **Pflanzenschutzdienst** seines Bundeslandes. Der Käfer ist meldepflichtig.
-   - Frage: Wem meldest du den Verdacht?
-   - ✔ dem Pflanzenschutzdienst · ✘ niemandem · ✘ der Post
-3. Befallenes Holz wird **nie als Brennholz** mitgenommen oder gelagert, denn daraus können Käfer **schlüpfen** und neue Bäume befallen.
-   - Frage: Was gilt für befallenes Holz?
-   - ✔ nicht mitnehmen und nicht lagern · ✘ im Garten stapeln · ✘ an Nachbarn verschenken
+1. Die **Rußrindenkrankheit** trifft vor allem den Bergahorn, **kann aber auch den Spitzahorn** treffen, besonders nach heißen, trockenen Sommern. Die Sporen machen krank: Beim Fällen ist **Atemschutz** nötig.
+   - Frage: Was ist beim Fällen eines Ahorns mit Rußrinde nötig?
+   - ✔ ein Atemschutz gegen die Sporen · ✘ nur ein Regenschutz für den Kopf · ✘ nichts, der Pilz ist harmlos
+2. **Kreisrunde Löcher** von 1 bis 1,5 cm und **grobe Späne** können vom **Asiatischen Laubholzbockkäfer** stammen. Schon einen **Verdacht** meldet man dem **Pflanzenschutzdienst**.
+   - Frage: Du siehst am Ahorn runde Löcher und grobe Späne. Was tust du?
+   - ✔ dem Pflanzenschutzdienst melden · ✘ die Löcher mit Lehm zuschmieren · ✘ abwarten, ob im Herbst Blätter fallen
+3. Ein ähnlicher Verwandter, der **Citrusbockkäfer**, entwickelt sich im **Stammfuß und in den Wurzeln**. Der Laubholzbock legt seine Eier vor allem **in der Krone** ab. Man schaut also **oben und unten**.
+   - Frage: Wo sucht man nach dem Citrusbockkäfer?
+   - ✔ am Stammfuß und an den Wurzeln · ✘ nur an den obersten Zweigspitzen · ✘ ausschließlich in den Früchten
 
-Quellen: Sächsisches Landesamt für Landwirtschaft, Merkblatt „Asiatischer Laubholzbockkäfer“.
+Quellen: NW-FVA, Porträt „Spitzahorn“ (Rußrinde); Sächsisches Landesamt für Landwirtschaft, Merkblätter „Asiatischer Laubholzbockkäfer“ und „Verwechslungsmöglichkeiten“.
 
-(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 5 Fakt 2 (Holz lagern).)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

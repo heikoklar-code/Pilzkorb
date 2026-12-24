@@ -41,55 +41,55 @@ Quellen: Wikipedia „Echte Walnuss“; Utopia „Walnüsse trocknen“.
 Quellen: Wikipedia „Echte Walnuss“; vorhandene Dateien `esche.md` und `rosskastanie.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die grünen Teile enthalten **Juglon**. Es **bremst das Wachstum** anderer Pflanzen, darum gedeiht manches unter Walnussbäumen schlecht.
+1. Blätter und grüne Hülle enthalten eine Vorstufe von **Juglon**. Regen wäscht sie in den Boden. Im Versuch **bremst** es Pflanzen. ⚠ Wie stark das im Garten wirkt, ist **kaum belegt**: Auch Schatten und Durst spielen mit.
    - Frage: Warum wächst unter Walnussbäumen manches schlecht?
-   - ✔ Juglon hemmt andere Pflanzen. · ✘ Die Nüsse fressen die Erde. · ✘ Der Baum trinkt Salzwasser.
-2. Ist die Hülle **schwarz und matschig**, steckt oft die **Walnussfruchtfliege** dahinter. Man **prüft die Nuss** und wirft verdorbene weg.
-   - Frage: Was kann hinter schwarzen, matschigen Hüllen stecken?
-   - ✔ die Walnussfruchtfliege · ✘ Sonnenbrand des Baumes · ✘ zu viel Honig
-3. In **nassen Jahren** kann ein **Blattfleckenpilz** viel Ernte vernichten.
-   - Frage: Wann ist die Ernte durch Pilze besonders bedroht?
-   - ✔ in nassen Jahren · ✘ in trockenen Jahren ohne Regen · ✘ nur bei Schnee im Juli
+   - ✔ Juglon, Schatten und Wassermangel kommen infrage. · ✘ Es liegt nachweislich allein am Juglon. · ✘ Die Wurzeln versalzen den ganzen Boden.
+2. Männliche Kätzchen und weibliche Blüten eines Baumes sind oft **nicht gleichzeitig** reif. Den Pollen trägt der **Wind**. Viele Sorten brauchen darum einen **zweiten Walnussbaum**.
+   - Frage: Warum trägt eine einzelne Walnuss manchmal schlecht?
+   - ✔ Ihre Blüten sind nicht gleichzeitig reif. · ✘ Ihr fehlen die Bienen zum Bestäuben. · ✘ Sie blüht nur jedes zehnte Jahr.
+3. Die **Walnussfruchtfliege** aus Nordamerika legt Eier in die grüne Hülle, die dann **schwarz und weich** wird. Die Larven verpuppen sich **im Boden**. **Gelbtafeln** zeigen, ob die Fliege da ist.
+   - Frage: Wo überwintert die Walnussfruchtfliege?
+   - ✔ als Puppe im Boden · ✘ als Fliege in der Krone · ✘ als Ei in den Blattknospen
 
-Quellen: Wikipedia „Echte Walnuss“.
+Quellen: Universität Göttingen „Chemische Interaktionen“ (Juglon); Washington State University Extension zu Walnuss und Juglon; FiBL Merkblatt „Walnüsse“; AGES „Walnussfruchtfliege“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die Hülle entfernt man sofort mit einer **Bürste**. **Nicht waschen**, Nässe lässt die Nuss schimmeln.
    - Frage: Wie reinigst du frisch gesammelte Walnüsse?
    - ✔ trocken abbürsten · ✘ lange in Wasser legen · ✘ mit Spülmittel waschen
-2. Man trocknet sie **einlagig** und luftig bei **20 bis 25 Grad**, etwa **4 bis 6 Wochen**, und wendet sie oft. **Nicht** in den Backofen.
-   - Frage: Wie trocknest du Walnüsse richtig?
-   - ✔ einlagig, luftig, mehrere Wochen · ✘ im heißen Backofen · ✘ in einem dicht verschlossenen Eimer
-3. Trockene Nüsse hält man **kühl, trocken und luftig**, etwa im **Netz oder Korb**. So halten sie **bis zu einem Jahr**.
+2. Man trocknet sie **bald**, luftig und **höchstens bei 30 Grad**. Fertig sind sie, wenn die **Zwischenwände** innen beim Öffnen **knackig brechen**.
+   - Frage: Woran merkst du, dass eine Walnuss trocken genug ist?
+   - ✔ Die Zwischenwände brechen knackig. · ✘ Die Schale wird außen ganz schwarz. · ✘ Der Kern biegt sich weich wie Gummi.
+3. Gut getrocknet, **kühl** (etwa 10 Grad) und luftig im **Sack oder Netz** halten Nüsse **über ein Jahr**. Vor **Mäusen** schützen.
    - Frage: Wo lagerst du trockene Walnüsse?
-   - ✔ kühl und luftig im Netz oder Korb · ✘ im feuchten Keller in Plastik · ✘ in der Sonne am Fenster
+   - ✔ kühl und luftig im Sack oder Netz · ✘ dicht in Plastik im feuchten Keller · ✘ auf der sonnigen Fensterbank
 
-Quellen: Utopia „Walnüsse trocknen: So vermeidest du Schimmel“; Wikipedia „Echte Walnuss“.
+Quellen: FiBL Merkblatt „Walnüsse“; Utopia „Walnüsse trocknen: So vermeidest du Schimmel“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „**Den Schimmel wegschneiden oder rösten**“ ist **gefährlich**. **Schimmelgifte** überstehen Kochen und Backen. Muffige, bittere oder innen schwarze Nüsse wirft man weg.
    - Frage: Was tust du mit einer schimmeligen Walnuss?
-   - ✔ wegwerfen · ✘ rösten und essen · ✘ den Fleck wegschneiden
-2. Mit der **grünen Hülle** färbte man früher **Stoffe und Holz braun**.
-   - Frage: Wozu dient die grüne Walnusshülle von alters her?
-   - ✔ zum Braunfärben · ✘ zum Blaufärben von Glas · ✘ als Kerzenwachs
-3. Walnussholz gilt als **sehr wertvoll**: für **Möbel**, Instrumente und Gewehrschäfte.
-   - Frage: Wofür wird Walnussholz besonders geschätzt?
-   - ✔ für edle Möbel · ✘ für Papiertüten · ✘ als billiges Anzündholz
-
-Quellen: Öko-Test „Bundesamt warnt: Nüsse können Schimmelpilzgifte enthalten“ (BVL); Utopia „Walnüsse trocknen“; Wikipedia „Echte Walnuss“.
-
-## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nüsse, die **von selbst** vom Nachbarbaum auf **dein** Grundstück fallen, gehören **dir**. **Nicht schütteln** und nichts vom Ast pflücken. Auf fremdem Grund **fragt** man erst.
+   - ✔ ganz wegwerfen · ✘ kräftig rösten · ✘ den Fleck wegschneiden
+2. **Schwarze Nüsse** macht man aus **unreifen**, noch weichen Früchten um **Johanni** (24. Juni). Man sticht sie ein und **wässert sie 2 bis 3 Wochen** mit Wasserwechsel, damit die Gerbstoffe herausgehen.
+   - Frage: Wann erntet man Walnüsse für schwarze Nüsse?
+   - ✔ um Johanni, solange sie weich sind · ✘ im Oktober, wenn sie abfallen · ✘ im Winter nach dem ersten Frost
+3. Alte Regel, die heute noch **im Gesetz** steht: Früchte, die **von selbst** auf das Nachbargrundstück fallen, gehören dem **Nachbarn dort**. Nicht schütteln! Bei öffentlichem Grund gilt das nicht.
    - Frage: Eine Nuss vom Nachbarbaum fällt von selbst in deinen Garten. Wem gehört sie?
    - ✔ mir · ✘ weiter dem Nachbarn · ✘ der Gemeinde
-2. Wer eine Walnuss pflanzt, braucht **viel Platz**, sie wird groß und wirft **viel Schatten**.
-   - Frage: Was bedenkst du vor dem Pflanzen einer Walnuss?
-   - ✔ sie braucht viel Platz · ✘ sie bleibt immer klein · ✘ sie passt in einen Blumentopf
-3. Walnüsse sind **guter Wintervorrat**. Auch **Eichhörnchen und Vögel** holen sich welche. **Ein paar liegen lassen**.
-   - Frage: Was tust du beim Ernten für die Tiere?
-   - ✔ ein paar Nüsse liegen lassen · ✘ jede Nuss wegfegen · ✘ die Tiere vertreiben
 
-Quellen: Bürgerliches Gesetzbuch § 911 (Früchte, die auf ein Nachbargrundstück fallen; gilt nicht bei öffentlichem Grund); Wikipedia „Echte Walnuss“.
+Quellen: Öko-Test „Bundesamt warnt: Nüsse können Schimmelpilzgifte enthalten“ (BVL); gartenjournal.net „Walnüsse einlegen“; Bürgerliches Gesetzbuch § 911.
 
-(Geprüft am 24.12.2026. ⚠ Noch ohne nachgelesene Fachquelle: Stufe 7 Fakt 2 und 3 (Platz, Tiere).)
+## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
+1. Ein **Sämling** trägt oft erst nach **10 bis 15 Jahren** und seine Nüsse sind eine Überraschung. **Veredelte** Bäume tragen schon nach **2 bis 3 Jahren** und in der gewünschten Sorte.
+   - Frage: Was hat eine veredelte Walnuss dem Sämling voraus?
+   - ✔ Sie trägt früher und sortenecht. · ✘ Sie wird viel älter und größer. · ✘ Sie braucht nie wieder Wasser.
+2. Schneiden soll man die Walnuss im **Juli oder August**. Dann verliert sie **weniger Saft** und die Wunde heilt am besten.
+   - Frage: Wann schneidest du eine Walnuss?
+   - ✔ im Juli oder August · ✘ im März kurz vor dem Austrieb · ✘ im tiefsten Frost im Januar
+3. Zwei ähnliche Krankheiten: Der **Pilz Marssonina** macht Blattflecken mit **gelblichem Hof** und überwintert im **Falllaub**. Der **Bakterienbrand** macht schnell **schwarze**, an Früchten schleimige Stellen und überwintert meist in den **Knospen**.
+   - Frage: Bei welcher Krankheit hilft es besonders, das Falllaub zu entfernen?
+   - ✔ bei der Pilzkrankheit Marssonina · ✘ beim Bakterienbrand in den Knospen · ✘ bei keiner von beiden Krankheiten
+
+Quellen: LWG Bayern, Merkblatt „Echte Walnuss“; LfL Bayern „Integrierter Pflanzenschutz bei Walnuss und Haselnuss“.
+
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)
