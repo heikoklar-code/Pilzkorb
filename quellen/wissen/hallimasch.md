@@ -41,30 +41,30 @@ Quellen: BfR „Risiko Pilze“ (Vorkommen ab Juli, oft erst im September in Mas
 Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf: Lamellen gelb, gelbgrün, graugrün, bitter, nur manschettenartiger Hautrest; Nadelholzhäubling: Gift wie Grüner Knollenblätterpilz, Lamellen zimtbraun, auf morschem Holz); Wikipedia „Grünblättriger Schwefelkopf“ (Sporen dunkel violettbraun); Wikipedia „Honiggelber Hallimasch“ (Sporenpulver weißlich).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Hallimasch ist ein **Baumschädling**. Er befällt geschwächte Bäume, zersetzt das Holz am **Stammfuß** und kann den Baum töten. Danach lebt er noch einige Jahre vom toten Holz.
-   - Frage: Was macht der Hallimasch mit einem geschwächten Baum?
-   - ✔ Er zersetzt das Holz am Stammfuß und kann den Baum töten. · ✘ Er düngt ihn, damit er schneller wächst. · ✘ Er schützt ihn vor Borkenkäfern.
-2. Unter der Rinde und im Boden bildet er **schwarze, wurzelähnliche Schnüre**. Mit ihnen wächst er weit von Baum zu Baum. Ein Hallimasch in den USA gilt mit rund **9 Quadratkilometern** als eines der größten Lebewesen der Erde.
-   - Frage: Wie breitet sich der Hallimasch im Boden aus?
-   - ✔ mit schwarzen, wurzelähnlichen Schnüren von Baum zu Baum · ✘ nur mit dem Wind über die Sporen · ✘ gar nicht, jeder Pilz bleibt allein
-3. Ein Baum mit Hallimasch am Stammfuß kann **umstürzen**, auch wenn seine Krone noch grün aussieht. Unter solchen Bäumen rastet man nicht, besonders bei Wind.
-   - Frage: Warum rastest du nicht unter einem Baum mit Hallimasch am Fuß?
-   - ✔ weil er seinen Halt verlieren und umstürzen kann · ✘ weil die Pilze nachts leuchten · ✘ weil dort keine Sonne hinkommt
+1. Der Hallimasch lebt meist von **totem Holz** und hilft beim Abbau. **Geschwächte Bäume**, etwa nach Trockenheit, kann er aber befallen und töten. Gesunde wehren ihn meist ab.
+   - Frage: Welche Bäume sind durch den Hallimasch besonders gefährdet?
+   - ✔ durch Trockenheit oder Stress geschwächte · ✘ besonders kräftige und gesunde · ✘ nur solche mit sehr glatter Rinde
+2. Im Boden bildet er **schwarze, wurzelähnliche Schnüre**, die bis zu **3 Meter im Jahr** wachsen und in Wurzeln von Nachbarbäumen eindringen. Ein Hallimasch in den USA bedeckt rund **9 Quadratkilometer**.
+   - Frage: Wie erreicht der Hallimasch den Nachbarbaum?
+   - ✔ mit schwarzen Schnüren durch den Boden · ✘ nur mit Sporen, die der Wind trägt · ✘ über Käfer, die seine Hüte fressen
+3. Er zersetzt das Holz an Wurzeln und Stammfuß. Ein befallener Baum kann bei Wind **umstürzen oder brechen**. Darunter rastet man nicht.
+   - Frage: Warum rastest du nicht unter einem befallenen Baum?
+   - ✔ Er kann seinen Halt verlieren und umstürzen. · ✘ Seine Blätter tropfen dann giftigen Saft. · ✘ Die Pilze werfen nachts heiße Sporen ab.
 
-Quellen: Wikipedia „Honiggelber Hallimasch“ (wichtiger Krankheitserreger in Wäldern, tötet den Wirtsbaum, schwarze Rhizomorphen); Wikipedia „Dunkler Hallimasch“ (Exemplar in Oregon rund 9 km², Netz aus Rhizomorphen); waldwissen.net „Auch der Hallimasch setzt den Eschen stark zu“ und quellen/wissen/esche.md (Stammfuß, Halt, dort geprüft).
+Quellen: waldwissen.net „Die Hallimasch-Arten“; Wikipedia „Hallimasch“ (Rhizomorphen bis 3 m pro Jahr), „Dunkler Hallimasch“ (Oregon rund 9 km²).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man nimmt nur **junge Hüte**. Ältere Stiele sind **zäh** und bleiben im Wald. Gute Pilze haben noch einen geschlossenen oder frischen Ring.
+1. Man nimmt nur **junge Hüte**. Ältere Stiele sind **zäh** und bleiben weg.
    - Frage: Welche Teile vom Hallimasch kommen in die Küche?
-   - ✔ vor allem junge Hüte, die zähen Stiele bleiben weg · ✘ nur die harten Stiele · ✘ der ganze Pilz samt Holzstück
-2. Das BfR rät: Hallimasch **vor dem Essen abbrühen** und das **Brühwasser weggießen**, denn seine Magen-Darm-Gifte lösen sich im Wasser. Danach wird er **mindestens 20 Minuten** durchgegart. ⚠ Manche Fachleute halten das Abbrühen für unnötig, gut durchgaren muss man ihn aber immer.
-   - Frage: Was macht man mit dem Wasser, in dem Hallimasch abgebrüht wurde?
-   - ✔ weggießen, denn darin sind gelöste Magen-Darm-Gifte · ✘ als Suppe trinken · ✘ zum Gießen der Kräuter aufheben
-3. Auch gut gegart **verträgt ihn nicht jeder**. Wer ihn zum ersten Mal isst, nimmt nur eine **kleine Menge**. Pilze von **Nadelholz** gelten als bekömmlicher als solche von Laubholz.
+   - ✔ vor allem die jungen Hüte · ✘ nur die zähen alten Stiele · ✘ der ganze Pilz samt Holzstücken
+2. Zuerst **abbrühen** und das **Brühwasser weggießen**, denn seine Magen-Darm-Gifte lösen sich im Wasser. Danach **mindestens 20 Minuten** durchgaren. ⚠ Manche halten das Abbrühen für unnötig, gut garen muss man immer.
+   - Frage: In welcher Reihenfolge bereitest du Hallimasch zu?
+   - ✔ abbrühen, Wasser weg, dann mindestens 20 Minuten garen · ✘ kurz anbraten und mit dem eigenen Saft ablöschen · ✘ roh einsalzen und am nächsten Tag kalt essen
+3. Auch richtig gegart **verträgt ihn nicht jeder**, Fachleute führen ihn als häufig unbekömmlich. Beim ersten Mal nimmst du nur eine **kleine Portion**.
    - Frage: Was beachtest du, wenn du Hallimasch zum ersten Mal isst?
-   - ✔ nur eine kleine Menge essen, nicht jeder verträgt ihn · ✘ gleich einen großen Teller essen · ✘ ihn mit viel Alkohol herunterspülen
+   - ✔ nur eine kleine Portion essen · ✘ gleich eine große Portion, zum Testen · ✘ ihn mit viel Alkohol verträglicher machen
 
-Quellen: BfR „Risiko Pilze“ (wasserlösliche Magen-Darm-Gifte, abbrühen und Brühwasser entsorgen, individuelle Unverträglichkeit, Pilze von Nadelholz günstiger; zu viele Pilze mit Alkohol lösen Unverträglichkeit aus); Wikipedia „Honiggelber Hallimasch“ (ältere Stiele zäh, gründlich garen, Wegschütten des Kochwassers gilt manchen als unnötig); Wikipedia „Dunkler Hallimasch“ (mindestens 20 Minuten durchgaren).
+Quellen: BfR „Risiko Pilze“ (abbrühen, Brühwasser entsorgen); Wikipedia „Honiggelber Hallimasch“, „Dunkler Hallimasch“ (mindestens 20 Minuten); DGfM „Pilze mit uneinheitlichem Speisewert“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Annahme lautet: **„Pilze, die auf Holz wachsen, sind harmlos.“** Das ist ein **gefährlicher Irrtum**. Auf Holz wachsen auch der giftige Schwefelkopf und der tödliche Nadelholzhäubling.
@@ -80,16 +80,16 @@ Quellen: BfR „Risiko Pilze“ (wasserlösliche Magen-Darm-Gifte, abbrühen und
 Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf und Nadelholzhäubling auf Holz; Nadelholzhäubling mit häutigem, vergänglichem Ring); Wikipedia „Honiggelber Hallimasch“ (roh oder ungenügend erhitzt giftig, befallenes Holz leuchtet im Dunkeln, Biolumineszenz).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auf **einem Stumpf** können verschiedene Pilzarten **dicht nebeneinander** wachsen. Darum prüft man **jeden Pilz einzeln** und nicht nur das Büschel. Im Zweifel hilft ein **Pilzsachverständiger**.
-   - Frage: Warum prüfst du jeden Pilz eines Büschels einzeln?
-   - ✔ weil am selben Holz auch Giftpilze wachsen können · ✘ weil das Zählen Spaß macht · ✘ gar nicht, ein Büschel ist immer eine Art
-2. Siehst du Hallimasch am Fuß von Bäumen an **Wegen, Spielplätzen oder im Garten**, sagst du es dem **Eigentümer oder Förster**. Kranke Bäume können für Menschen gefährlich werden.
-   - Frage: Wem sagst du Bescheid, wenn ein Baum am Spielplatz Hallimasch am Fuß hat?
-   - ✔ dem Eigentümer oder dem Förster · ✘ niemandem, Pilze sind harmlos · ✘ nur den Kindern, damit sie hinaufklettern
-3. Den Hallimasch lernt man am besten **zusammen mit seinen Doppelgängern**: Schwefelkopf und Nadelholzhäubling. Wer ihn anderen zeigt, zeigt auch immer diese Giftpilze.
-   - Frage: Was zeigst du immer mit, wenn du jemandem den Hallimasch erklärst?
-   - ✔ seine giftigen Doppelgänger am Holz · ✘ nur das schönste Rezept · ✘ den besten Platz, damit niemand anderes ihn findet
+1. „Den“ Hallimasch gibt es nicht: In Europa leben **sieben Arten**, sicher trennbar oft nur im Labor. Der **Honiggelbe** hat einen häutigen Ring, der **Dunkle** einen wattigen Ring und kräftige Hutschuppen. ⚠ Eine Schweizer Forstquelle rät, gerade den Honiggelben auch abgebrüht **nicht zu essen**.
+   - Frage: Woran kann man den Dunklen vom Honiggelben Hallimasch unterscheiden?
+   - ✔ wattiger Ring und kräftige Hutschuppen · ✘ blaue Lamellen und ein hohler Hut · ✘ Er wächst einzeln auf Wiesen ohne Holz.
+2. Förster erkennen den Befall an **weißen Geflechtmatten unter der Rinde** am Stammfuß, bei Nadelbäumen auch an **Harzfluss** unten am Stamm. Am Weg, Spielplatz oder Garten meldest du das dem **Eigentümer oder Förster**.
+   - Frage: Welche Zeichen verraten den Befall auch ohne Pilzhüte?
+   - ✔ weiße Matten unter der Rinde und Harz am Stammfuß · ✘ rote Punkte auf den Blättern und süßer Geruch · ✘ Moos an der Nordseite und Flechten an den Ästen
+3. Vorbeugen kann man: **passende Baumarten am richtigen Standort**, **gemischte Bestände** und **keine verletzten Wurzeln**. Im Garten werden befallene Gehölze früh entfernt, möglichst **mit dem Wurzelstock**.
+   - Frage: Was hilft im Garten gegen die Ausbreitung?
+   - ✔ befallene Gehölze samt Wurzelstock entfernen · ✘ den Stamm hoch mit Erde anhäufeln · ✘ nur die Pilzhüte abschneiden und liegen lassen
 
-Quellen: Zivilschutzverband Steiermark „Pilzfolder 2024“ (Speisepilze und Giftpilze am selben Holz, jedes Stück prüfen); DGfM (Liste der Pilzsachverständigen); waldwissen.net (Hallimasch an kranken Bäumen, Standfestigkeit); BfR „Risiko Pilze“ (Doppelgänger).
+Quellen: waldwissen.net „Die Hallimasch-Arten“ (sieben Arten, Ringunterschiede, Essbarkeit, Myzelmatten, Harzfluss); WSL Waldschutz Schweiz „Hallimasch-Wurzelfäule“ (Vorbeugung, Wurzelstock).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

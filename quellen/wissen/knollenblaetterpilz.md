@@ -41,30 +41,30 @@ Quellen: Bayerische Akademie für Naturschutz (ANL) „Ökosysteme entdecken: Pi
 Quellen: wissen.de; BfR; Utopia „Knollenblätterpilz und Champignon verwechselt“ (mit Pilzsachverständigen); Wikipedia „Grüner Knollenblätterpilz“, „Riesenbovist“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Gift wirkt **heimtückisch spät**: Die ersten Beschwerden (Erbrechen, Durchfall) kommen meist erst **6 bis 15 Stunden**, manchmal bis 24 Stunden nach dem Essen. Dann ist das Gift längst im Körper.
+1. Das Gift wirkt **heimtückisch spät**: Erbrechen und Durchfall beginnen meist erst **6 bis 15 Stunden**, manchmal bis 24 Stunden nach dem Essen.
    - Frage: Wann zeigen sich die ersten Beschwerden nach einer Knollenblätterpilz-Mahlzeit?
-   - ✔ meist erst nach 6 bis 15 Stunden · ✘ sofort beim Essen · ✘ nach einem Monat
-2. Nach dem Brechdurchfall geht es oft **scheinbar besser**. Genau dann, ein bis zwei Tage nach dem Essen, beginnt das Gift die **Leber zu zerstören**.
-   - Frage: Was bedeutet es, wenn es nach dem Brechdurchfall scheinbar besser geht?
-   - ✔ Gar nichts Gutes, jetzt wird oft die Leber zerstört. · ✘ Die Vergiftung ist vorbei. · ✘ Man darf wieder Pilze essen.
-3. Das Gift ist **hitzefest**: Kochen, Braten und Trocknen machen den Pilz nicht essbar.
-   - Frage: Wird der Knollenblätterpilz durch Kochen essbar?
-   - ✔ Nein, das Gift bleibt beim Kochen, Braten und Trocknen erhalten. · ✘ Ja, nach 20 Minuten Kochen. · ✘ Ja, wenn man das Kochwasser wegschüttet.
+   - ✔ meist erst nach 6 bis 15 Stunden · ✘ sofort schon beim Essen · ✘ erst nach etwa einem Monat
+2. Nach ein bis zwei Tagen geht es oft **scheinbar besser**. Genau dann folgen **Leber- und Nierenversagen** und Störungen der Blutgerinnung.
+   - Frage: Was bedeutet es, wenn es nach dem Brechdurchfall besser geht?
+   - ✔ keine Entwarnung, jetzt droht Leberversagen · ✘ die Vergiftung ist damit überstanden · ✘ der Körper hat das Gift ausgeschieden
+3. Die **Amatoxine** legen in den Zellen das Werkzeug lahm, das Baupläne für Eiweiße abschreibt. Vor allem **Leberzellen** sterben. Kochen, Braten und Trocknen ändern daran nichts, und schon **weniger als 35 g** frischer Pilz können einen Erwachsenen töten.
+   - Frage: Wie wirkt das Gift des Knollenblätterpilzes?
+   - ✔ Es hindert die Zellen daran, Eiweiße herzustellen. · ✘ Es verklebt nur die Magenwand für einige Stunden. · ✘ Es lähmt sofort die Muskeln, bis man es ausschwitzt.
 
-Quellen: Tox Info Suisse, Merkblatt „Amanita“ (2024); Ärzte Zeitung „Experten warnen vor Giftpilz-Verzehr“; Spektrum Lexikon der Ernährung „Amatoxine“; Ökotest „Verdacht auf Pilzvergiftung“.
+Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Latenz, Verlauf, RNA-Polymerase II); Wikipedia „Grüner Knollenblätterpilz“ (hitzestabil, tödliche Menge).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Unbekannte Pilze kommen **nie zu den Speisepilzen** in den Korb, sondern getrennt in eine eigene Dose. Schon ein Stück Knollenblätterpilz kann die ganze Mahlzeit gefährlich machen.
-   - Frage: Wohin kommt ein unbekannter Pilz, den du bestimmen lassen willst?
-   - ✔ getrennt in eine eigene Dose · ✘ zu den anderen Pilzen in den Korb · ✘ gleich in die Pfanne zum Probieren
-2. Bei Verdacht auf eine Vergiftung zählt jede Stunde: **sofort** Giftnotruf, 112 oder Krankenhaus, auch wenn man sich noch gut fühlt. Je früher die Behandlung beginnt, desto besser sind die Aussichten.
-   - Frage: Warum soll man bei Verdacht sofort Hilfe holen, auch ohne Beschwerden?
-   - ✔ Weil die Behandlung umso besser hilft, je früher sie beginnt. · ✘ Damit man rechtzeitig zum Abendessen zurück ist. · ✘ Gar nicht, man wartet auf die Beschwerden.
-3. Alle, die **mitgegessen** haben, müssen ebenfalls zum Arzt. Pilzreste, Putzabfälle und Erbrochenes nimmt man mit, damit Fachleute den Pilz bestimmen können.
-   - Frage: Wer muss nach einer verdächtigen Pilzmahlzeit zum Arzt?
-   - ✔ alle, die mitgegessen haben · ✘ nur wer sich schon schlecht fühlt · ✘ nur der Koch
+1. Merke dir die **Uhr**: Beschwerden, die erst **mehr als 4 bis 6 Stunden** nach einem Pilzessen beginnen, sind ein Alarmzeichen. Frühe Beschwerden schließen ihn nicht aus, wenn **mehrere Pilze** im Topf waren.
+   - Frage: Acht Stunden nach einem Pilzessen beginnt Brechdurchfall. Was heißt das?
+   - ✔ höchster Alarm, Verdacht auf eine schwere Vergiftung · ✘ harmlos, so spät kann kein Pilzgift mehr wirken · ✘ nur eine normale Verstimmung, Tee genügt
+2. Dann zählt jede Stunde: **sofort Giftnotruf, 112 oder Krankenhaus**, auch wenn es zwischendurch besser geht. **Jeder Brechdurchfall nach Pilzen** muss auf Knollenblätterpilz abgeklärt werden.
+   - Frage: Was tust du bei Brechdurchfall nach einem Pilzessen?
+   - ✔ sofort Hilfe holen und die Pilze erwähnen · ✘ einen Tag abwarten und viel schlafen · ✘ ein Mittel gegen Durchfall nehmen und warten
+3. **Alle, die mitgegessen haben**, müssen zum Arzt, auch ohne Beschwerden. **Pilzreste, Putzabfälle und Erbrochenes** nimmt man mit, damit Fachleute den Pilz bestimmen können.
+   - Frage: Was nimmst du mit ins Krankenhaus?
+   - ✔ Pilzreste, Putzabfälle und Erbrochenes · ✘ nur das Rezept und die Einkaufsliste · ✘ ein Foto der Stelle im Wald genügt immer
 
-Quellen: BfR (Pilzreste aufheben, sofort Arzt oder Giftinformationszentrum); Tox Info Suisse (Therapie sofort beginnen); Pharmazeutische Zeitung „Vorsicht vor dem Knollenblätterpilz“; NABU.
+Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Faustregel 4 bis 6 Stunden, Mischgerichte); BfR „Risiko Pilze“ (jeder Brechdurchfall nach Pilzverzehr) und „Pilze: Verwechslungen können tödlich enden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Überlebende berichten, dass der Knollenblätterpilz **mild und gut schmeckt**. Der Geschmack warnt also nicht: Tödliche Pilze schmecken weder bitter noch scharf.
@@ -80,16 +80,16 @@ Quellen: BfR (Pilzreste aufheben, sofort Arzt oder Giftinformationszentrum); Tox
 Quellen: DGfM und Giftnotruf München (über Berliner Kurier); Ökotest „Was Sie keinesfalls tun sollten“; Utopia (Pilzsachverständiger: „immer weiße Lamellen, der Champignon nie“).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auch der Knollenblätterpilz ist ein **wichtiger Partner der Eichen**. Giftpilze lässt man stehen und zertritt sie nicht. Sie gehören zum gesunden Wald.
-   - Frage: Was machst du mit einem Knollenblätterpilz im Wald?
-   - ✔ stehen lassen, er ist Partner der Eichen · ✘ zertreten, damit niemand ihn isst · ✘ ausreißen und mitnehmen
-2. Menschen, die erst kurz in Deutschland leben, kennen ihn oft nicht, weil er in ihrer Heimat kaum vorkommt, zum Beispiel im Nahen Osten oder in Afghanistan. Ärzte sagen, die Gefahr wird darum unterschätzt. **Wer Bescheid weiß, warnt Nachbarn und Gäste.**
-   - Frage: Warum ist es gut, neue Nachbarn vor dem Knollenblätterpilz zu warnen?
-   - ✔ Viele kennen ihn aus ihrer Heimat nicht. · ✘ Weil er nur in Städten wächst. · ✘ Gar nicht, das weiß jeder.
-3. Sicheres Pilzwissen lernt man am besten bei **Pilzwanderungen und Kursen** mit geprüften Pilzsachverständigen. Kinder lernen dort: Pilze anschauen ja, essen nur, was ein Erwachsener sicher kennt.
-   - Frage: Wo lernt man Pilze am sichersten kennen?
-   - ✔ bei einer Pilzwanderung mit einem Pilzsachverständigen · ✘ allein mit einer Handy-App · ✘ durch Probieren
+1. **Dasselbe Gift** steckt nicht nur in ihm: auch im **Frühlings-** und im **Kegelhütigen Knollenblätterpilz**, im **Nadelholz-Gifthäubling** und in vielen kleinen **Giftschirmlingen**.
+   - Frage: Welche Pilze enthalten dasselbe tödliche Gift?
+   - ✔ Nadelholz-Gifthäubling und viele kleine Giftschirmlinge · ✘ Steinpilz und Maronenröhrling nach Regenwetter · ✘ alle Pilze, die auf der Wiese im Kreis wachsen
+2. Im Krankenhaus lässt sich das Gift **im Urin nachweisen**, ab etwa 6 Stunden nach dem Essen. Das Gegenmittel **Silibinin** aus der Mariendistel kommt **als Infusion**, ohne auf den Test zu warten. In schweren Fällen rettet nur eine **neue Leber**. Mariendistel-Präparate zu Hause ersetzen das nicht.
+   - Frage: Was gilt für die Behandlung?
+   - ✔ Infusion im Krankenhaus, sofort bei Verdacht · ✘ Mariendisteltee zu Hause reicht aus · ✘ Man beginnt erst, wenn die Leber versagt
+3. Menschen, die erst kurz hier leben, kennen ihn oft nicht, weil er in ihrer Heimat kaum vorkommt. **Wer Bescheid weiß, warnt Nachbarn und Gäste**, und erklärt: Unbekannte Pilze kommen **getrennt** von den Speisepilzen.
+   - Frage: Wie schützt du neue Nachbarn am besten?
+   - ✔ vor ihm warnen und Unbekanntes getrennt sammeln lassen · ✘ ihnen raten, nach Geruch und Geschmack zu gehen · ✘ ihnen nur die Pilze zeigen, die weiß sind
 
-Quellen: ANL Bayern (Mykorrhizapartner von Laubbäumen); NABU; Schön Klinik Hamburg Eilbek (über web.de „Pilzvergiftungen: Im Notfall richtig handeln“); DGfM (Pilzsachverständige und Lehrwanderungen).
+Quellen: Tox Info Suisse, Merkblatt „Amanita“ (andere amatoxinhaltige Pilze, Urintest, Silibinin, Transplantation); Wikipedia „Grüner Knollenblätterpilz“; Schön Klinik Hamburg Eilbek (über web.de „Pilzvergiftungen: Im Notfall richtig handeln“).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

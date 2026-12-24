@@ -41,30 +41,30 @@ Quellen: BfR „Risiko Pilze“ (Juni bis Oktober unter Birken in Wäldern, auf 
 Quellen: quellen/wissen/steinpilz.md und gallenroehrling.md (Netz, rosa Röhren, bitter, dort geprüft); Wikipedia „Gemeiner Birkenpilz“ (alle Arten der Gattung essbar, andere Birkenpilze mit blau verfärbender Stielbasis); BfR „Risiko Pilze“ (Röhren).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Birkenpilz und Birke sind **Partner**: Der Pilz bringt dem Baum Wasser und Mineralstoffe, die Birke gibt ihm **Zucker**. Ohne Birke gibt es keinen Birkenpilz.
+1. Birkenpilz und Birke sind **Partner**: Das Pilzgeflecht bringt dem Baum Wasser und Mineralstoffe, die Birke gibt ihm **Zucker**. Ohne Birke gibt es keinen Birkenpilz.
    - Frage: Warum wächst der Birkenpilz nur bei Birken?
-   - ✔ weil er mit der Birke Wasser und Zucker tauscht · ✘ weil er Birkenrinde frisst · ✘ weil er Schatten von weißen Bäumen braucht
-2. Jung ist sein Fleisch **fest**. Älter wird es **weich, schwammig und wasserreich**. Solche Pilze verderben schnell und bleiben besser im Wald.
-   - Frage: Was passiert mit dem Fleisch älterer Birkenpilze?
-   - ✔ Es wird weich, schwammig und wasserreich. · ✘ Es wird hart wie Holz. · ✘ Es wird süß wie Honig.
-3. Pilze sammeln Stoffe aus dem Boden. Manche Wildpilze enthalten noch **radioaktives Cäsium** aus Tschernobyl, vor allem in Süddeutschland. Das Bundesamt für Strahlenschutz rät: nicht mehr als etwa **250 g Wildpilze pro Woche**.
-   - Frage: Wie viele selbst gesammelte Wildpilze gelten pro Woche als unbedenklich?
-   - ✔ etwa 250 Gramm · ✘ etwa fünf Kilogramm · ✘ beliebig viele
+   - ✔ weil er mit der Birke Mineralstoffe gegen Zucker tauscht · ✘ weil er sich nur von gefallener Birkenrinde ernährt · ✘ weil seine Sporen nur im Schatten weißer Stämme keimen
+2. Unter dem Namen Birkenpilz laufen **mehrere nah verwandte Arten**, zum Beispiel der **Moor-Birkenpilz** und der **Grobschuppige Birkenpilz**. Auch die **Birken-Rotkappe** lebt nur mit Birken.
+   - Frage: Was verbirgt sich hinter dem Namen „Birkenpilz“?
+   - ✔ mehrere nah verwandte Arten, die an Birken leben · ✘ eine einzige Art, die überall gleich aussieht · ✘ junge Steinpilze, die unter Birken stehen
+3. Wie viel **radioaktives Cäsium** aus Tschernobyl ein Pilz aufnimmt, hängt davon ab, **in welcher Bodenschicht** sein Geflecht wächst. Selbst an nahen Fundorten schwanken die Werte stark. Am höchsten sind sie in Teilen Süddeutschlands. Rat: nicht mehr als **200 bis 250 g Wildpilze pro Woche**.
+   - Frage: Wovon hängt die Cäsium-Belastung eines Pilzes vor allem ab?
+   - ✔ von der Art, der Bodenschicht ihres Geflechts und dem Fundort · ✘ von der Farbe seines Hutes und der Länge seines Stiels · ✘ nur davon, ob es beim Sammeln gerade geregnet hat
 
-Quellen: Wikipedia „Mykorrhiza“; Wikipedia „Gemeiner Birkenpilz“ (jung fest, dann schwammig und wasserhaltig); Bundesamt für Strahlenschutz (BfS), Pilzbericht (dort geprüft in steinpilz.md); BfR „Risiko Pilze“ (WHO-Empfehlung höchstens 250 g Pilze pro Person und Woche).
+Quellen: Wikipedia „Gemeiner Birkenpilz“, „Mykorrhiza“; Bayerische Landesanstalt für Landwirtschaft (LfL) „Pilze an Birke“; Bundesamt für Strahlenschutz, Pilzbericht 2024.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man nimmt **junge, feste** Birkenpilze. Bei etwas älteren löst man die **weiche Röhrenschicht** ab, denn sie lässt sich leicht vom Hut trennen und ist voll Wasser.
+1. Jung ist sein Fleisch **fest**, älter wird es **weich, schwammig und wasserreich**. Nimm feste Pilze. Bei etwas älteren löst du die **weiche Röhrenschicht** vom Hut ab, das geht leicht.
    - Frage: Was machst du bei einem etwas älteren Birkenpilz?
-   - ✔ die weiche Röhrenschicht ablösen · ✘ nur den Stiel essen und den Hut wegwerfen · ✘ ihn eine Woche liegen lassen
-2. Wie alle Wildpilze wird er **mindestens 15 Minuten** gut **durchgegart**. Roh isst man ihn nicht.
-   - Frage: Wie bereitet man Birkenpilze zu?
-   - ✔ mindestens 15 Minuten gut durchgaren · ✘ roh im Salat · ✘ nur kurz eine Minute anbraten
-3. Beim Kochen wird sein Fleisch **dunkel bis schwarz**. Das ist bei ihm **normal** und kein Zeichen von Gift. Es sieht nur nicht so schön aus.
-   - Frage: Dein Birkenpilz wird beim Kochen schwarz. Was bedeutet das?
-   - ✔ Das ist normal beim Birkenpilz, kein Gift. · ✘ Er ist giftig geworden. · ✘ Der Topf war schmutzig.
+   - ✔ die weiche Röhrenschicht vom Hut ablösen · ✘ nur den Stiel essen und den Hut wegwerfen · ✘ ihn ein paar Tage liegen lassen, bis er fest wird
+2. Wie jedes Pilzgericht wird er **mindestens 15 Minuten** gegart. Roh verursachen Pilze oft Beschwerden.
+   - Frage: Wie lange garst du Birkenpilze mindestens?
+   - ✔ 15 Minuten · ✘ 3 Minuten scharf anbraten · ✘ gar nicht, jung geht er roh
+3. Beim Anschneiden bleibt das Fleisch weiß, **beim Kochen wird es dunkel bis schwarz**. Das ist bei ihm **normal** und kein Zeichen von Gift oder Verderb.
+   - Frage: Dein Birkenpilz wird im Topf fast schwarz. Was bedeutet das?
+   - ✔ Das ist bei ihm normal und harmlos. · ✘ Ein Giftpilz ist mit in den Topf geraten. · ✘ Die Pilze waren verdorben und müssen weg.
 
-Quellen: BfR „Risiko Pilze“ (Röhren vom Hut leicht zu lösen); Wikipedia „Gemeiner Birkenpilz“ (schwammig und wasserhaltig, beim Kochen sehr dunkel bis schwarz); Bundeszentrum für Ernährung „Wildpilze“ (mindestens 15 Minuten garen, dort geprüft in steinpilz.md).
+Quellen: BfR „Risiko Pilze“ (mindestens 15 Minuten, Röhren vom Hut leicht lösbar); Wikipedia „Gemeiner Birkenpilz“ (jung fest, dann schwammig, beim Kochen schwarz).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Pilze, die sich verfärben, sind giftig.“** Das stimmt **nicht**. Der Birkenpilz wird beim Kochen schwarz und ist essbar. Der tödliche Knollenblätterpilz verfärbt sich gar nicht.
@@ -80,16 +80,16 @@ Quellen: BfR „Risiko Pilze“ (Röhren vom Hut leicht zu lösen); Wikipedia �
 Quellen: Wikipedia „Gemeiner Birkenpilz“ (beim Kochen schwarz, essbar); quellen/wissen/knollenblaetterpilz.md, satansroehrling.md und gallenroehrling.md (dort geprüft); quellen/wissen/fliegenpilz.md (Partner der Birke); BfR „Risiko Pilze“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Birkenpilze und Rotkappen sind nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf nur **kleine Mengen für den eigenen Bedarf** sammeln, **Verkaufen ist verboten**. ⚠ Eine feste Menge steht nicht im Bundesgesetz, die Regeln der Länder und Kreise sind verschieden.
+1. Die Birkenpilz-Arten sind **schwer zu trennen**. Fachleute brauchen dafür oft das **Mikroskop**: Sie messen die Sporen und schauen sich die Zellen auf den Stielschuppen an.
+   - Frage: Wie trennen Fachleute nah verwandte Birkenpilze sicher?
+   - ✔ mit dem Mikroskop an Sporen und Stielzellen · ✘ allein an der Größe und am Gewicht des Hutes · ✘ mit einer Kostprobe auf der Zungenspitze
+2. Feine Hinweise verraten Verwandte: Manche haben eine **blau anlaufende Stielbasis**, bei einer Art verfärbt sich das Fleisch **blaugrünlich**. Der echte Gemeine Birkenpilz **verfärbt sich beim Schneiden nicht**.
+   - Frage: Dein Raufußröhrling läuft unten am Stiel blau an. Was bedeutet das?
+   - ✔ Es ist eine verwandte Art, nicht der Gemeine Birkenpilz. · ✘ Es ist ein Gallenröhrling, der immer unten blaut. · ✘ Der Pilz ist erfroren und dadurch giftig geworden.
+3. Birkenpilze und Rotkappen sind nach der Bundesartenschutzverordnung **besonders geschützt**: nur **kleine Mengen für den eigenen Bedarf**, **kein Verkauf**. ⚠ In Naturschutzgebieten und Nationalparks ist das Sammeln meist ganz verboten.
    - Frage: Was gilt für das Sammeln von Birkenpilzen?
-   - ✔ kleine Mengen für den eigenen Bedarf, nicht zum Verkauf · ✘ so viele man tragen kann, auch zum Verkauf · ✘ nur mit Jagdschein
-2. In **Naturschutzgebieten und Nationalparks** ist Pilzesammeln meist ganz verboten. ⚠ Was genau gilt, steht auf den Schildern und in der Schutzverordnung des Gebiets.
-   - Frage: Wo ist das Pilzesammeln meist ganz verboten?
-   - ✔ in Naturschutzgebieten und Nationalparks · ✘ in Gärten und Parks am Stadtrand · ✘ in allen Wäldern mit vielen Birken
-3. Birkenpilze gibt es nur, wo **Birken** wachsen. Wer alte Birken an Moor, Heide und Waldrand erhält, erhält auch die Pilze. Unsichere Funde zeigst du einem **Pilzsachverständigen**.
-   - Frage: Was hilft dem Birkenpilz am meisten?
-   - ✔ Birken an Moor, Heide und Waldrand zu erhalten · ✘ alle Birken zu fällen · ✘ den Boden umzugraben
+   - ✔ kleine Mengen für den eigenen Bedarf, kein Verkauf · ✘ beliebig viel, auch zum Verkauf auf dem Markt · ✘ nur mit Jagdschein und nur am Wochenende
 
-Quellen: Bundesartenschutzverordnung, Anlage 1 („Birkenpilz und Rotkappe, alle heimischen Arten“) und § 2 (geringe Mengen für den eigenen Bedarf); Bundesnaturschutzgesetz § 44; NABU „Eine faszinierende, verborgene Welt: Pilze“ (Naturschutzgebiete und Nationalparks); Kreis Düren „Infos zum Pilzsammeln“ (2021); DGfM (Pilzsachverständige).
+Quellen: Wikipedia „Gemeiner Birkenpilz“ (Arten der Gattung, mikroskopische Trennung); Bundesartenschutzverordnung, Anlage 1 und § 2; NABU „Pilze“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

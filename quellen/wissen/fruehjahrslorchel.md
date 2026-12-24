@@ -41,55 +41,55 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel“ (März bis M
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (bienenwabenartig gegen hirnwindungsartig), „Zipfellorchel“ und „Riesenlorchel“ (nicht zu Speisezwecken sammeln, vom Verzehr dringend abgeraten); Wikipedia „Frühjahrs-Giftlorchel“ (Stiel später hohl und gekammert), „Speise-Morchel“ (Giftlorcheln ohne durchgängigen Hohlraum); DGfM „Liste der Giftpilze“ (Böhmische Verpel). Siehe auch `speisemorchel.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Beschwerden kommen **spät**, meist erst **6 bis 24 Stunden** nach dem Essen: Übelkeit, Erbrechen, Durchfall, dazu Störungen der Nerven bis zu Krämpfen. Später kann die Leber geschädigt werden.
+1. Die Beschwerden kommen **spät**, meist erst **6 bis 24 Stunden** nach dem Essen: Erbrechen und Durchfall, dazu Störungen der Nerven. Auch Leber und Nieren können geschädigt werden.
    - Frage: Wann zeigen sich die ersten Beschwerden nach einer Lorchel-Mahlzeit?
-   - ✔ meist erst nach 6 bis 24 Stunden · ✘ sofort beim ersten Bissen · ✘ erst nach einem Jahr
-2. Das Gift ist **flüchtig**: Es steigt beim Kochen mit dem Dampf auf. Auch die **Kochdämpfe** sollen nicht eingeatmet werden. Abkochen entfernt das Gift nur **teilweise**.
-   - Frage: Warum ist schon das Kochen von Lorcheln gefährlich?
-   - ✔ weil das Gift mit den Kochdämpfen aufsteigt · ✘ weil die Lorchel im Topf explodiert · ✘ gar nicht, nur das Essen ist gefährlich
-3. Wer **mehrmals** Lorcheln isst, wird oft **schwerer** krank als nach einer einzigen Mahlzeit. Fachleute haben außerdem den **Verdacht**, dass ihre Giftstoffe **Krebs** fördern oder das Erbgut schädigen können.
-   - Frage: Was gilt, wenn jemand mehrmals Lorcheln gegessen hat?
-   - ✔ Die Vergiftung kann schwerer verlaufen als nach einer Mahlzeit. · ✘ Der Körper gewöhnt sich daran, es wird harmloser. · ✘ Ab der dritten Mahlzeit ist sie essbar.
+   - ✔ meist erst nach 6 bis 24 Stunden · ✘ schon während der Mahlzeit · ✘ erst nach etwa zwei Wochen
+2. Aus dem Pilzgift **Gyromitrin** wird im Magen **Monomethylhydrazin**. Derselbe Stoff diente als **Raketentreibstoff**, und Vergiftungen bei dieser Arbeit halfen, das Lorchelgift zu verstehen.
+   - Frage: Was entsteht aus dem Gift der Lorchel im Magen?
+   - ✔ ein Stoff, der auch als Raketentreibstoff diente · ✘ ein Zucker, den der Körper nicht verdauen kann · ✘ ein Bitterstoff, der nur den Appetit verdirbt
+3. Dieser Giftstoff siedet schon bei **87 Grad**, also unter der Temperatur von kochendem Wasser. Er **steigt mit dem Dampf auf**, und auch das Einatmen kann vergiften. Ins Essen gelangt trotz Abkochen oft ein Rest.
+   - Frage: Warum ist schon das Abkochen von Lorcheln gefährlich?
+   - ✔ weil das Gift mit dem Dampf in die Atemluft gelangt · ✘ weil das Gift beim Kochen den Topf angreift · ✘ weil kochendes Wasser neues Gift im Pilz bildet
 
-Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Latenz 6 bis 24 h, Nervensystem, Leber und Niere, Toxine verflüchtigen sich beim Kochen teilweise, schwererer Verlauf nach mehrfachen Mahlzeiten); Wikipedia „Frühjahrs-Giftlorchel“ (Dämpfe nicht einatmen, Latenz meist 6 bis 12, bis 24 Stunden); DGfM „Liste der Giftpilze“ (Verdacht auf Kanzerogenität oder Mutagenität); Stadt Wien, Marktamt („bei Mehrfachgenuss Leberschäden“).
+Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Wikipedia „Frühjahrs-Giftlorchel“ (Monomethylhydrazin, Raketentreibstoff, Siedepunkt 87 °C, Dämpfe).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Lorcheln kommen **nie** in die Küche. Wer einen Frühjahrsfund nicht ganz sicher kennt, legt ihn **getrennt** in eine eigene Dose und zeigt ihn einem **Pilzsachverständigen**.
-   - Frage: Wohin kommt ein unsicherer Frühjahrsfund?
-   - ✔ getrennt in eine Dose und zum Pilzsachverständigen · ✘ sofort in die Pfanne · ✘ zu den Morcheln in den Korb
-2. Bei Verdacht auf eine Lorchel-Vergiftung ruft man **sofort den Giftnotruf oder die 112** an, auch wenn es einem noch gut geht. Weil die Beschwerden so spät kommen, zählt jede Stunde.
-   - Frage: Was tust du, wenn du glaubst, dass jemand Lorcheln gegessen hat?
-   - ✔ sofort Giftnotruf oder 112 anrufen, auch ohne Beschwerden · ✘ bis zum nächsten Tag abwarten · ✘ viel Milch trinken lassen
-3. **Alle, die mitgegessen haben**, müssen zum Arzt. Pilzreste und Putzabfälle hebt man auf, damit Fachleute den Pilz bestimmen können. Sag auch, **wer beim Kochen dabei war**, denn schon die Dämpfe sind giftig.
-   - Frage: Wen nennst du dem Arzt nach einer verdächtigen Lorchel-Mahlzeit?
-   - ✔ alle, die gegessen haben, und auch, wer beim Kochen dabei war · ✘ nur den, dem es am schlechtesten geht · ✘ niemanden, das ist peinlich
+1. Bei Verdacht rufst du **sofort den Giftnotruf oder die 112**, auch ohne Beschwerden. Nenne **alle, die gegessen haben**, und auch, **wer beim Kochen dabei war**. Pilzreste und Putzabfälle hebst du zum Bestimmen auf.
+   - Frage: Wen nennst du nach einer verdächtigen Lorchel-Mahlzeit?
+   - ✔ alle Mitesser und alle, die beim Kochen dabei waren · ✘ nur die Person, der es am schlechtesten geht · ✘ nur den Koch, weil er die Pilze gesammelt hat
+2. Im Krankenhaus werden die Beschwerden behandelt. Bei schweren Vergiftungen geben Ärzte **Vitamin B6 (Pyridoxin) und Folsäure** in ärztlicher Dosis. Das ist **keine Selbstbehandlung** mit Tabletten aus dem Schrank.
+   - Frage: Was geben Ärzte bei schwerer Lorchel-Vergiftung zusätzlich?
+   - ✔ Vitamin B6 und Folsäure in ärztlicher Dosis · ✘ viel Milch und starken schwarzen Tee · ✘ Vitamin C aus der Hausapotheke
+3. Wie stark jemand erkrankt, ist **nicht vorhersehbar**: Menschen vertragen das Gift sehr verschieden. Wer früher einmal nichts gemerkt hat, ist **nicht geschützt**. Mehrere Mahlzeiten verlaufen oft schwerer, und das Gift steht im **Verdacht, Krebs zu fördern**.
+   - Frage: Jemand hat früher ohne Folgen Lorcheln gegessen. Was heißt das?
+   - ✔ nichts, die nächste Mahlzeit kann schwer krank machen · ✘ der Körper ist nun an das Gift gewöhnt · ✘ diese Person kann Lorcheln für immer gefahrlos essen
 
-Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026, Pilzreste aufheben, sofort Arzt oder Giftinformationszentrum); Giftinformationszentren der Länder; Wikipedia „Frühjahrs-Giftlorchel“ (Dämpfe); DGfM (Liste der Pilzsachverständigen).
+Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Pyridoxin und Folsäure bei schweren Symptomen); Wikipedia „Frühjahrs-Giftlorchel“ (Verträglichkeit sehr verschieden, Hinweise auf Krebsgefahr); DGfM „Liste der Giftpilze“; BfR „Pilze: Verwechslungen können tödlich enden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurde die Lorchel **viel gegessen**, nachdem man sie mehrmals abgekocht und das Wasser weggeschüttet hatte. Um 1900 wurden auf dem Münchner Viktualienmarkt jedes Jahr etwa 1,5 Tonnen verkauft. Heute weiß man: **Abkochen macht sie nicht sicher.** Fachleute raten von jedem Verzehr ab.
-   - Frage: Stimmt die alte Regel, dass mehrmals abgekochte Lorcheln sicher sind?
-   - ✔ Nein, Abkochen entfernt das Gift nur teilweise. · ✘ Ja, dreimal abkochen reicht immer. · ✘ Ja, wenn man Essig ins Wasser gibt.
-2. Der wissenschaftliche Name **„esculenta“ heißt „essbar“**, in Österreich heißt sie auch **„Stockmorchel“**. Beide Namen **täuschen**: Die Frühjahrslorchel ist ein Giftpilz und keine Morchel.
-   - Frage: Was zeigt der Name „Stockmorchel“ für die Frühjahrslorchel?
-   - ✔ Namen können täuschen, sie ist ein Giftpilz und keine Morchel. · ✘ Sie ist eine besonders gute Morchel. · ✘ Sie wächst nur an Spazierstöcken.
-3. Man glaubt oft: **„Wenn nach ein paar Stunden nichts passiert ist, war der Pilz harmlos.“** Bei der Lorchel ist das ein **gefährlicher Irrtum**, denn die Beschwerden kommen oft erst nach einem halben bis ganzen Tag.
-   - Frage: Fünf Stunden nach einem Lorchelessen geht es dir gut. Ist die Gefahr vorbei?
-   - ✔ Nein, die Beschwerden kommen oft erst nach 6 bis 24 Stunden. · ✘ Ja, Gift wirkt immer in der ersten Stunde. · ✘ Ja, wenn man gut geschlafen hat.
+1. Früher wurde die Lorchel **viel gegessen**, abgekocht oder getrocknet: Um 1900 wurden auf dem Münchner Viktualienmarkt jedes Jahr etwa 1,5 Tonnen verkauft. Heute weiß man: **Weder Abkochen noch Trocknen** schließt eine Vergiftung sicher aus.
+   - Frage: Stimmt es, dass getrocknete oder abgekochte Lorcheln sicher sind?
+   - ✔ Nein, beides schließt eine Vergiftung nicht sicher aus. · ✘ Ja, wenn man sie ein ganzes Jahr trocknet. · ✘ Ja, wenn man das Kochwasser dreimal wechselt.
+2. Der wissenschaftliche Name **„esculenta“ heißt „essbar“**, in Österreich heißt sie auch **„Stockmorchel“**. Beide Namen **täuschen**: Sie ist ein Giftpilz und keine Morchel.
+   - Frage: Was zeigen die Namen „esculenta“ und „Stockmorchel“?
+   - ✔ Namen können täuschen, sie ist ein Giftpilz. · ✘ Sie ist die wertvollste aller Morcheln. · ✘ Nur die am Stock getrocknete ist giftig.
+3. Vorsicht bei **alten oder übersetzten Kochrezepten**: In Finnland stand jahrelang ein Lorchelsalat in einem Kochbuch, bei dem durch die Übersetzung aus „Morchel“ sogar das **Abkochen fehlte**.
+   - Frage: Du findest in einem alten Kochbuch ein Lorchelrezept. Was tust du?
+   - ✔ nicht nachkochen, das Rezept ist gefährlich · ✘ nachkochen, gedruckte Rezepte sind geprüft · ✘ nachkochen, aber nur die halbe Menge
 
-Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (früherer Speisepilz nach mehrfachem Abkochen, 1,5 t pro Jahr auf dem Viktualienmarkt um 1900); Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Kochen entfernt Toxine nur teilweise, Latenz 6 bis 24 h); Stadt Wien, Marktamt „Frühjahrslorchel, Stockmorchel“; DGfM „Liste der Giftpilze“.
+Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (1,5 t auf dem Viktualienmarkt, finnisches Kochbuch); BfR „Risiko Pilze“ (Trocknen und wiederholtes Abkochen schließen Vergiftungen nicht sicher aus); Stadt Wien, Marktamt „Frühjahrslorchel, Stockmorchel“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. ⚠ **In Deutschland ist der Handel mit der Frühjahrslorchel verboten.** Wird sie irgendwo angeboten, frisch oder getrocknet, kauft man sie nicht. Die genaue Vorschrift konnte nicht am Gesetzestext selbst nachgeprüft werden.
-   - Frage: Was gilt in Deutschland für den Verkauf von Frühjahrslorcheln?
-   - ✔ Der Handel ist verboten. · ✘ Sie dürfen nur getrocknet verkauft werden. · ✘ Sie sind auf jedem Wochenmarkt erlaubt.
-2. Auch die Lorchel ist ein **Teil des Waldes**. Giftpilze lässt man stehen und zertritt sie nicht.
-   - Frage: Was machst du mit einer Frühjahrslorchel im Wald?
-   - ✔ stehen lassen, sie gehört zum Wald · ✘ zertreten, damit niemand sie isst · ✘ mitnehmen und verschenken
-3. Viele ältere Menschen kennen die Lorchel noch als **Speisepilz von früher**. Wer heute Bescheid weiß, erklärt freundlich, warum man sie **nicht mehr isst**, und gibt die Regel **„Wabe ja, Hirn nein“** weiter.
-   - Frage: Ein älterer Nachbar will Lorcheln abkochen wie früher. Was tust du?
-   - ✔ freundlich erklären, dass Abkochen nicht sicher entgiftet · ✘ mitessen, früher hat es auch geklappt · ✘ nichts sagen, er weiß es schon
+1. Anders als viele Waldpilze ist sie **kein Baumpartner**, sondern lebt von **abgestorbenem Material**. Darum findet man sie bei **Stümpfen, Rinde, Reisig** und sogar auf Holzabfall-Plätzen, gern auf Sandboden.
+   - Frage: Wovon lebt die Frühjahrslorchel?
+   - ✔ von abgestorbenem Material wie Holzresten · ✘ von Zucker aus lebenden Kiefernwurzeln · ✘ von anderen Pilzen, die sie überwuchert
+2. Zur Verwandtschaft gehören weitere Lorcheln wie die **Riesenlorchel**, manche nur **mit dem Mikroskop** zu trennen. Die **Bischofsmütze**, ebenfalls eine Lorchel, erscheint erst im **Herbst**. Lorcheln gibt es also nicht nur im Frühling.
+   - Frage: Kann man auch im Herbst auf eine Lorchel treffen?
+   - ✔ Ja, die Bischofsmütze wächst im Herbst. · ✘ Nein, alle Lorcheln wachsen nur im März. · ✘ Nein, im Herbst werden aus ihnen Morcheln.
+3. ⚠ **In Deutschland ist der Handel mit der Frühjahrslorchel verboten**, die Vorschrift selbst konnte nicht nachgeprüft werden. Wer älteren Sammlern erklärt, warum man sie nicht mehr isst, gibt die Regel **„Wabe ja, Hirn nein“** mit.
+   - Frage: Was gibst du älteren und jungen Sammlern mit?
+   - ✔ Wabe ja, Hirn nein, und Abkochen rettet nicht · ✘ Kleine Lorcheln sind mild, große sind giftig · ✘ Was früher gegessen wurde, ist auch heute sicher
 
-Quellen: Wikipedia „Frühjahrs-Giftlorchel“ („In Deutschland ist der Handel mit dem Pilz verboten.“); selbst.de „Gefährlicher Pilz: Frühjahrs-Giftlorchel“ (Verkauf in Deutschland verboten); Tox Info Suisse (Abkochen entfernt Gift nur teilweise); NABU „Tipps fürs Sammeln“ (Giftpilze stehen lassen). ⚠ Das Handelsverbot wird nur in diesen Quellen genannt, eine Behörden- oder Gesetzesstelle war nicht erreichbar.
+Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (Lebensweise als Saprobiont, verwandte Arten, Bischofsmütze im Herbst, Handelsverbot). ⚠ Das Handelsverbot wurde nicht am Gesetzestext geprüft.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

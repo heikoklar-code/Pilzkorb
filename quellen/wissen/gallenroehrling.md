@@ -41,30 +41,30 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF) „Diversi
 Quellen: Utopia „Verwechslungsgefahr beim Steinpilz“ (Porenfarbe als wichtigstes Merkmal, Netz bei jungen Pilzen); Südostschweiz „Diese zwei Steinpilz-Doppelgänger sollte man kennen“; web.de „Essbar erkennen: giftige Röhrlinge“ (Maronenröhrling blaut); Wikipedia „Tylopilus felleus“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. **Ein einziger Gallenröhrling** reicht, um eine ganze Pfanne voller Steinpilze **ungenießbar** zu machen. Die Bitterkeit zieht in das ganze Gericht.
-   - Frage: Was passiert, wenn ein Gallenröhrling zwischen die Steinpilze gerät?
-   - ✔ Das ganze Gericht wird bitter und ungenießbar. · ✘ Man schmeckt ihn gar nicht heraus. · ✘ Das Gericht wird dadurch würziger.
-2. Die Bitterstoffe **verschwinden beim Kochen nicht**. Manche sagen sogar, sie werden beim Erhitzen noch stärker. Abkochen oder lange Garzeit retten das Gericht also nicht.
-   - Frage: Kann man den Gallenröhrling durch langes Kochen essbar machen?
-   - ✔ Nein, die Bitterkeit bleibt auch beim Kochen. · ✘ Ja, nach einer Stunde Kochen ist er mild. · ✘ Ja, wenn man das Kochwasser einmal wechselt.
-3. Nicht jeder Mensch schmeckt die Bitterkeit gleich stark. Einige merken sie kaum. Darum verlässt man sich nicht auf den Geschmack eines Einzelnen, sondern auf die **Merkmale** Netz und Röhrenfarbe.
-   - Frage: Warum verlässt man sich nicht darauf, dass „jemand nichts Bitteres geschmeckt hat“?
-   - ✔ Manche Menschen schmecken die Bitterkeit kaum, für andere ist das Gericht verdorben. · ✘ Weil Bitteres immer giftig ist. · ✘ Weil alle Röhrlinge gleich schmecken.
+1. **Ein einziger Gallenröhrling** kann eine ganze Pfanne Steinpilze **ungenießbar** machen. Die Bitterkeit verschwindet auch **beim Kochen nicht**.
+   - Frage: Kann man ein bitter gewordenes Pilzgericht durch langes Kochen retten?
+   - ✔ Nein, die Bitterkeit bleibt. · ✘ Ja, nach einer Stunde ist es mild. · ✘ Ja, wenn man Sahne und Zucker zugibt.
+2. Auf den Geschmack allein ist **kein Verlass**: Manche Menschen schmecken die Bitterkeit kaum, und **manche Exemplare sind sogar mild**. Entscheidend bleiben die Merkmale am Pilz.
+   - Frage: Ein verdächtiger Röhrling schmeckt mild. Ist er damit kein Gallenröhrling?
+   - ✔ Doch, er kann einer sein, es gibt milde Exemplare. · ✘ Nein, Gallenröhrlinge sind ausnahmslos bitter. · ✘ Nein, milde Röhrlinge sind immer Steinpilze.
+3. Er ist Baumpartner vor allem von **Nadelbäumen** und liebt **saure, nährstoffarme Böden**, auch in Moor und Heide. Gelegentlich sitzt er sogar an **morschen Stümpfen**.
+   - Frage: Wo musst du mit dem Gallenröhrling besonders rechnen?
+   - ✔ bei Nadelbäumen auf saurem, magerem Boden · ✘ auf frisch gedüngten Äckern und Feldern · ✘ nur auf kalkreichen Wiesen ohne Bäume
 
-Quellen: leinetal24 (Pilzexpertin: ein kleiner Gallenröhrling verdirbt die ganze Mahlzeit; Bitterstoffe bleiben beim Kochen); Utopia „Vorsicht: Steinpilze nicht mit diesen Doppelgängern verwechseln“ (ein Exemplar macht eine ganze Pilzpfanne ungenießbar); Utopia „Verwechslungsgefahr beim Steinpilz: darauf solltest du achten“ (manche Menschen schmecken die Bitterkeit kaum). ⚠ Dass die Bitterkeit beim Erhitzen stärker wird, ist nur „manche sagen“ und nicht sicher belegt. Sicher ist nur: Sie geht nicht weg.
+Quellen: leinetal24 „Eine kleine Verwechslung kann die komplette Steinpilzernte ruinieren“; Utopia „Verwechslungsgefahr beim Steinpilz“; Wikipedia „Gemeiner Gallenröhrling“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Röhrlinge werden **schon im Wald einzeln geprüft**: Röhren anschauen, Netz am Stiel anschauen. Wer erst zu Hause prüft, hat ihn vielleicht schon mit den anderen Pilzen vermischt.
-   - Frage: Wann prüfst du einen Röhrling am besten auf den Gallenröhrling?
-   - ✔ schon im Wald, bevor er zu den anderen Pilzen kommt · ✘ erst in der Pfanne · ✘ gar nicht, man schmeckt es später
-2. Beim **Putzen zu Hause** schneidet man jeden Röhrling einzeln auf und schaut noch einmal hin, bevor er in den Topf kommt. Zweifelhafte Pilze kommen nicht in das Gericht.
-   - Frage: Was tust du beim Putzen mit einem Röhrling, bei dem du unsicher bist?
-   - ✔ aussortieren, er kommt nicht ins Gericht · ✘ klein schneiden, dann fällt er nicht auf · ✘ trotzdem mitkochen
-3. Ist ein Pilzgericht schon bitter geworden, lässt es sich **nicht mehr retten**. Gewürze, Sahne oder Zucker überdecken die Bitterkeit nicht, und manche bekommen davon Bauchweh. Das Gericht wird entsorgt.
-   - Frage: Dein Pilzgericht schmeckt plötzlich sehr bitter. Was tust du?
-   - ✔ nicht essen und entsorgen · ✘ viel Zucker dazugeben und essen · ✘ einfach länger kochen
+1. Bei **älteren** Gallenröhrlingen werden die Poren **auf Druck kräftiger rosa**. **Junge** tun das noch nicht. Bei ihnen zählt das grobe, dunkle **Netz am Stiel**.
+   - Frage: Worauf schaust du bei einem ganz jungen, verdächtigen Röhrling?
+   - ✔ auf das grobe, dunkle Netz am Stiel · ✘ auf rosa Druckstellen an den Poren · ✘ auf Maden und Schneckenfraß im Hut
+2. Auch die **Hitze** verrät ihn: Sein Fleisch wird beim Erhitzen **leicht rosa**, das des Steinpilzes **bleibt weiß**.
+   - Frage: Was fällt beim Braten an einem Gallenröhrling auf?
+   - ✔ Sein Fleisch wird leicht rosa. · ✘ Sein Fleisch wird tiefschwarz. · ✘ Sein Fleisch wird leuchtend gelb.
+3. Ist ein Gericht **deutlich bitter**, wird es **entsorgt**. Der Gallenröhrling gilt als ungenießbar und kann **Magen-Darm-Beschwerden** verursachen, die schon nach 20 Minuten oder erst viel später kommen.
+   - Frage: Dein Pilzgericht schmeckt sehr bitter. Was tust du?
+   - ✔ nicht essen und entsorgen · ✘ stark würzen und trotzdem essen · ✘ für morgen aufheben und neu probieren
 
-Quellen: Utopia „Steinpilze sammeln: Vorsicht bei diesen Doppelgängern“; leinetal24 (Bitterkeit bleibt); DGfM „Pilze mit uneinheitlichem Speisewert“ (gelegentlich Magen-Darm-Beschwerden); NABU „Auf geht’s in die Pilze“ (Pilze genau bestimmen).
+Quellen: Wikipedia „Gemeiner Gallenröhrling“ (Druckstellen, Rosafärbung beim Erhitzen); BfR „Risiko Pilze“ (Unverträglichkeit, 20 Minuten bis 24 Stunden); DGfM „Pilze mit uneinheitlichem Speisewert“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Was bitter ist, ist giftig, was mild ist, ist essbar.“** Das stimmt nicht. Der bittere Gallenröhrling ist nicht giftig, und der tödliche Knollenblätterpilz schmeckt mild.
@@ -80,16 +80,16 @@ Quellen: Utopia „Steinpilze sammeln: Vorsicht bei diesen Doppelgängern“; le
 Quellen: Giftnotruf München und DGfM (über Berliner Kurier: tödliche Pilze schmecken nicht bitter); Utopia „Vorsicht: Steinpilze nicht mit diesen Doppelgängern verwechseln“ (Geschmacksprobe nur an winzigem Stück); Südostschweiz „Achtung Verwechslungsgefahr: Steinpilz oder Doppelgänger“ (Madenbefall hilft nicht bei der Bestimmung). Beigabe: Der Name kommt vom lateinischen „fel“, die Galle, wegen des bitteren Geschmacks.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Gallenröhrling ist ein **Partner der Waldbäume** wie der Steinpilz. Man lässt ihn stehen und tritt ihn nicht kaputt, auch wenn man ihn nicht essen kann.
-   - Frage: Was machst du mit einem Gallenröhrling im Wald?
-   - ✔ stehen lassen, er gehört zum Wald · ✘ zertreten, damit ihn niemand sammelt · ✘ mitnehmen und wegwerfen
-2. Wer Kindern oder Neulingen das Steinpilzsammeln zeigt, bringt ihnen **zuerst den Gallenröhrling** bei: dunkles Netz, rosa Röhren. Diese zwei Merkmale sind leicht zu merken und ersparen viel Ärger.
-   - Frage: Welche zwei Merkmale bringst du Neulingen zum Gallenröhrling bei?
-   - ✔ dunkles Netz am Stiel und rosa Röhren · ✘ roter Hut und weiße Punkte · ✘ Ring am Stiel und Knolle
-3. Bist du unsicher, zeigst du deinen Fund einem **Pilzsachverständigen**. Eine Liste geprüfter Fachleute gibt es bei der DGfM. Viele bieten in der Pilzzeit Beratungsstunden an.
-   - Frage: Wer kann dir sicher sagen, ob dein Röhrling ein Gallenröhrling ist?
-   - ✔ ein geprüfter Pilzsachverständiger · ✘ ein Foto in einer Handy-App · ✘ der nächste Spaziergänger im Wald
+1. Kenner prüfen das **Sporenpulver**: Beim Gallenröhrling ist es **rosabraun**, unter den europäischen Röhrlingen einmalig. Lege den Hut mit den Röhren nach unten über Nacht auf weißes Papier.
+   - Frage: Welche Farbe hat das Sporenpulver des Gallenröhrlings?
+   - ✔ rosabraun · ✘ reinweiß · ✘ tiefschwarz
+2. Fachleute kennen **Abweichler**: eine **milde** Form mit blassem, kaum genetztem Stiel und sehr selten eine, deren Fleisch **blau** anläuft. Darum zählen immer **mehrere Merkmale zusammen**.
+   - Frage: Warum reicht ein einziges Merkmal beim Gallenröhrling nicht?
+   - ✔ weil es Formen ohne deutliches Netz oder ohne Bitterkeit gibt · ✘ weil er jede Woche seine Art und Gestalt ändert · ✘ weil alle Röhrlinge dieselben Merkmale tragen
+3. Wer Neulingen das Steinpilzsammeln zeigt, erklärt **zuerst den Gallenröhrling**: **grobes dunkles Netz** gegen feines helles, **rosa Röhren** gegen gelbliche bis olivgrüne.
+   - Frage: Welchen Vergleich bringst du Neulingen bei?
+   - ✔ dunkles Netz und rosa Röhren gegen helles Netz und olive Röhren · ✘ helles Netz und rosa Röhren gegen dunkles Netz und weiße Lamellen · ✘ roter Hut mit Punkten gegen brauner Hut mit Ring
 
-Quellen: LWF Bayern (Gallenröhrling als Mykorrhiza-Partner der Kiefer); NABU „Tipps fürs Sammeln“ (Pilze stehen lassen, nicht zertreten); DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“.
+Quellen: Wikipedia „Gemeiner Gallenröhrling“ (Sporenpulver rosabraun; Varietäten alutarius und fuscescens; Vergleich mit dem Steinpilz).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)
