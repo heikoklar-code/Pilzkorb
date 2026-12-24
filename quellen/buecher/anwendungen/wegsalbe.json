@@ -1,0 +1,189 @@
+{
+ "name": "Spitzwegerichsalbe",
+ "dauer": "Ein Tag zum Antrocknen, dann etwa eine Stunde",
+ "oma": "Das Pflaster vom Wegrand, nur haltbar gemacht.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "frische Spitzwegerichblätter, Pflanzenöl, Bienenwachs",
+  "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, Messer oder Wiegemesser"
+ },
+ "bilder": {
+  "fertig": "spitzwegerichsalbe",
+  "bereit": "hk_wegsalbe_bereit",
+  "pflanze": "spitzwegerich",
+  "schneiden": "g_kraeuter_hacken",
+  "bad": "hk_wegsalbe_bad",
+  "seihen": "hk_wegsalbe_seihen",
+  "wachs": "wachs_raspeln",
+  "topf": "topf",
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_wegsalbe_bad": "hk_wegsalbe_bad",
+  "q_g_kraeuter_hacken": "g_kraeuter_hacken",
+  "q_spitzwegerich": "spitzwegerich",
+  "q_hk_q_strasse": "hk_q_strasse",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Spitzwegerich"
+   ],
+   "t": "Saubere Blätter abseits von Wegen und Hundewiesen pflücken.",
+   "m": "Lange, schmale Blätter mit deutlichen Längsrippen.",
+   "w": "Vom Straßenrand nehmen wir nichts."
+  },
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Blätter werden klein geschnitten"
+   ],
+   "t": "Die Blätter einen Tag antrocknen lassen und dann klein schneiden.",
+   "m": "Sie sind weich und schlapp, aber nicht mehr nass.",
+   "w": "Zu viel Wasser verdirbt die Salbe."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Blätter in Öl im Wasserbad"
+   ],
+   "t": "Mit Öl bedecken und etwa eine Stunde im Wasserbad sanft warm halten.",
+   "m": "Das Öl wird grünlich und riecht nach Heu.",
+   "w": "Ab und zu umrühren.",
+   "a": "Nie auf die offene Flamme.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Öl läuft durch ein Tuch"
+   ],
+   "t": "Durch ein sauberes Tuch gießen und sanft ausdrücken.",
+   "m": "Keine Blattstückchen mehr im Öl.",
+   "w": "Der Rest kommt auf den Kompost."
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Bienenwachs",
+    "Wachs schmilzt im Wasserbad"
+   ],
+   "t": "Etwas geraspeltes Bienenwachs ins Öl geben und im Wasserbad schmelzen. Dann ein Tropfen auf den kalten Teller: die Tropfprobe.",
+   "m": "Der Tropfen wird weich-fest. Läuft er noch, kommt etwas Wachs dazu. Ist er hart, etwas Öl.",
+   "w": "So triffst du die Festigkeit, ohne abzuwiegen.",
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertiger Tiegel"
+   ],
+   "t": "Warm in saubere, trockene Tiegel füllen, abkühlen lassen, erst dann zudecken und Name und Datum draufschreiben.",
+   "m": "Die Salbe ist matt und gleichmäßig fest.",
+   "w": "Deckel erst drauf, wenn sie kalt ist, sonst tropft Wasser hinein.",
+   "a": "Riecht sie ranzig, kommt sie weg."
+  }
+ ],
+ "zutaten": [
+  "frische Spitzwegerichblätter",
+  "Pflanzenöl",
+  "Bienenwachs"
+ ],
+ "falsch": [
+  "Blätter vom Straßenrand",
+  "nasse Blätter",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Blätter sind frisch gepflückt. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "nass ins Öl geben",
+     "n": "Nasse Blätter verderben die Salbe.",
+     "b": "q_hk_wegsalbe_bad"
+    },
+    {
+     "t": "antrocknen lassen und klein schneiden",
+     "r": 1,
+     "b": "q_g_kraeuter_hacken"
+    }
+   ]
+  },
+  {
+   "f": "Wo pflückst du die Blätter?",
+   "o": [
+    {
+     "t": "auf sauberen Flächen abseits von Wegen",
+     "r": 1,
+     "b": "q_spitzwegerich"
+    },
+    {
+     "t": "direkt am Straßenrand",
+     "n": "Dort sind sie verschmutzt.",
+     "b": "q_hk_q_strasse"
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen auf dem kalten Teller läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "noch mehr Öl dazugeben",
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1,
+     "b": "q_wachs_raspeln"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum lässt man die Blätter antrocknen?",
+  "o": [
+   {
+    "t": "Weil zu viel Wasser die Salbe verderben lässt"
+   },
+   {
+    "t": "Damit sie süß werden",
+    "n": "Darum geht es nicht."
+   },
+   {
+    "t": "Damit sie braun werden",
+    "n": "Braun sollen sie nicht sein."
+   }
+  ]
+ },
+ "handgriff": {
+  "name": "Wasserbad",
+  "titel": "Das Wasserbad",
+  "bilder": [
+   [
+    "topf",
+    "Wenig Wasser in einen Topf füllen."
+   ],
+   [
+    "schmelzen",
+    "Ein kleineres Gefäß hineinstellen, kein Wasser darf hineinschwappen. Nur leise heiß halten."
+   ]
+  ]
+ },
+ "warum": "Frische Blätter haben viel Wasser. Sie müssen erst antrocknen, sonst verdirbt die Salbe. Dann wärmt das Öl sie in Ruhe."
+}

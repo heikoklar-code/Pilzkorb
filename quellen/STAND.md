@@ -14,6 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
+- Kochbuch Stufe 1 einbauen (Heiko 24.12. „alles starten“): 12 Gerichte mit Zuschauen/Mitmachen/Aus dem Kopf (`quellen/werkstatt/kochbuch/muster/`, Gruppen C1, C2) und 29 Handgriff-Karten. Spieler-Ansicht wie bei Heilkunde Stufe 5 (`muOpen` in index.html).
 - Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. In Paket r45. Neue Tiere dort eintragen.
 - Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.

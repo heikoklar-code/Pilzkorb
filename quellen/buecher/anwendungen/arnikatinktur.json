@@ -1,0 +1,144 @@
+{
+ "name": "Arnikatinktur",
+ "dauer": "Zwei bis vier Wochen ziehen lassen",
+ "oma": "Der Schnaps, den keiner trinken darf.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Arnikablüten aus der Apotheke, starker Alkohol",
+  "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "arnikatinktur_flasche",
+  "bereit": "hk_arnikatinktur_bereit",
+  "pflanze": "arnika",
+  "ansetzen": "hk_arnikatinktur_ansetzen",
+  "seihen": "hk_arnikatinktur_seihen",
+  "q_apotheke_regal": "apotheke_regal",
+  "q_blumenwiese": "blumenwiese",
+  "q_pfefferminztee": "pfefferminztee",
+  "q_wadenwickel": "wadenwickel",
+  "q_hk_q_umschlag": "hk_q_umschlag",
+  "q_hk_q_wunde": "hk_q_wunde"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Arnika"
+   ],
+   "t": "Getrocknete Arnikablüten in der Apotheke kaufen.",
+   "m": "Die Tüte ist beschriftet: Arnikablüten.",
+   "w": "Arnika ist geschützt, auf der Wiese bleibt sie stehen."
+  },
+  {
+   "b": [
+    "ansetzen"
+   ],
+   "was": [
+    "Arnikablüten in Alkohol"
+   ],
+   "t": "Ins Glas geben und mit Alkohol bedecken. Deckel drauf, zwei bis vier Wochen stehen lassen und immer wieder schütteln.",
+   "m": "Nichts schaut aus dem Alkohol heraus. Er nimmt langsam die Farbe an.",
+   "w": "Schreib Inhalt und Datum aufs Glas.",
+   "a": "Alkohol brennt: nicht an den Herd stellen."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch ein feines Tuch oder Filterpapier gießen.",
+   "m": "Die Flüssigkeit läuft klar durch, ohne Krümel.",
+   "w": "Das dauert, drängeln hilft nicht."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Tropfflasche"
+   ],
+   "t": "In die dunkle Flasche füllen und groß „nur außen“ daraufschreiben.",
+   "m": "Die Flasche ist dicht, Inhalt und Datum stehen drauf.",
+   "w": "Dunkel aufheben, außer Reichweite der Kinder.",
+   "a": "Nur außen, nur auf heile Haut, verdünnt. Geschluckt ist Arnika giftig."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Arnikablüten aus der Apotheke",
+  "starker Alkohol"
+ ],
+ "falsch": [
+  "Arnika auf der Bergwiese ausreißen",
+  "Tee daraus kochen",
+  "auf offene Haut tupfen"
+ ],
+ "fragen": [
+  {
+   "f": "Woher kommen die Blüten?",
+   "o": [
+    {
+     "t": "aus der Apotheke",
+     "r": 1,
+     "b": "q_apotheke_regal"
+    },
+    {
+     "t": "von der Bergwiese",
+     "n": "Arnika ist geschützt.",
+     "b": "q_blumenwiese"
+    }
+   ]
+  },
+  {
+   "f": "Was schreibst du auf die Flasche?",
+   "o": [
+    {
+     "t": "zum Trinken",
+     "n": "Geschluckt ist sie giftig.",
+     "b": "q_pfefferminztee"
+    },
+    {
+     "t": "nur außen",
+     "r": 1,
+     "b": "q_wadenwickel"
+    }
+   ]
+  },
+  {
+   "f": "Wie machst du einen Umschlag?",
+   "o": [
+    {
+     "t": "mit viel Wasser verdünnt auf heile Haut",
+     "r": 1,
+     "b": "q_hk_q_umschlag"
+    },
+    {
+     "t": "pur auf die offene Wunde",
+     "n": "Niemals auf offene Haut.",
+     "b": "q_hk_q_wunde"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wer lässt die Finger von Arnika?",
+  "o": [
+   {
+    "t": "Wer Kamille nicht verträgt"
+   },
+   {
+    "t": "Wer gern wandert",
+    "n": "Das hat damit nichts zu tun."
+   },
+   {
+    "t": "Wer Gemüse anbaut",
+    "n": "Das hat damit nichts zu tun."
+   }
+  ]
+ },
+ "warum": "Der Alkohol braucht Zeit, um die Wirkstoffe aus den getrockneten Blüten zu ziehen. Das tägliche Schütteln hilft ihm dabei, schneller geht es trotzdem nicht."
+}

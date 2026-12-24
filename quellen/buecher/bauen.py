@@ -16,6 +16,15 @@ for b in daten.values():
             w = WUNSCH.get(x['k'])
             if w and os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', w + '.webp')):
                 x['img'] = w
+# Anwendungen zum Durchspielen (Zuschauen, Mitmachen, Aus dem Kopf): eine Datei je Eintrag in anwendungen/
+for b in daten.values():
+    for s in b['st']:
+        for x in s['r']:
+            p = os.path.join(HIER, 'anwendungen', x['k'] + '.json')
+            if os.path.exists(p):
+                x['mu'] = json.load(open(p, encoding='utf-8'))
+                for n in x['mu']['bilder'].values():
+                    assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 for b in daten.values():
     for s in b['st']:
         for x in s['r']:
