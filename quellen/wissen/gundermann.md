@@ -41,17 +41,17 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Standor
 Quellen: gartenjournal.net „Gundermann Verwechslung“ und „Efeu oder Gundermann“ (derbe, immergrüne Efeublätter; Günsel mit kerzenförmigem Blütenstand, Stängel endet mit Blüten); LfL Bayern „Gundermann“ (Kotzi); Wikipedia „Gundermann“ (vierkantig, kreuzgegenständig).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Für **Menschen** sind keine Vergiftungen bekannt. Für **Pferde** gilt er aber als giftig. Belegte Fälle gab es vor allem, wenn Pferde **sehr viel** davon im Futter bekamen, etwa frisch gemähte Luzerne mit viel Gundermann.
-   - Frage: Für welches Tier gilt der Gundermann als giftig?
-   - ✔ für Pferde, vor allem bei viel Gundermann im Futter · ✘ für Bienen und Hummeln · ✘ für Regenwürmer
-2. Er blüht früh im Jahr und ist eine wichtige **Bienenweide**: Wildbienen, **Hummeln**, Schwebfliegen und Falter wie der **Zitronenfalter** holen sich dort Nektar.
-   - Frage: Warum ist der Gundermann für Insekten wichtig?
-   - ✔ Er blüht früh und bietet Nektar für Bienen und Falter. · ✘ Er vertreibt alle Insekten. · ✘ Er blüht nur nachts für Motten.
-3. Manchmal tragen die Blätter **rote, runde Knubbel**. Das sind **Gallen**: Eine kleine **Gallwespe** legt dort ihre Eier ab. Sie schaden dem Menschen nicht, solche Blätter lässt man einfach liegen.
-   - Frage: Was sind rote Knubbel auf Gundermann-Blättern?
-   - ✔ Gallen einer kleinen Gallwespe · ✘ giftige Beeren · ✘ Sonnenbrand der Blätter
+1. Ein dichter Teppich Gundermann kann **eine einzige Pflanze** sein. Ihre Triebe wurzeln an den Knoten und breiten sich als **Klon**, also als Kopien ihrer selbst, **mehrere Meter** weit aus. Darum wird man ihn im Beet schwer los, wenn bewurzelte Stücke liegen bleiben.
+   - Frage: Warum kommt Gundermann im Beet oft wieder?
+   - ✔ Aus bewurzelten Trieben wächst dieselbe Pflanze weiter. · ✘ Seine Samen keimen noch am selben Tag. · ✘ Er wird jede Nacht vom Wind neu gesät.
+2. Jede kleine Teilfrucht trägt ein **nahrhaftes Anhängsel**. Ameisen sind darauf aus, schleppen die Samen mit und **säen** den Gundermann so an neuen Stellen aus.
+   - Frage: Wie helfen Ameisen dem Gundermann?
+   - ✔ Sie tragen die Samen fort, wegen eines nahrhaften Anhängsels. · ✘ Sie bestäuben die Blüten in der Nacht. · ✘ Sie fressen die Gallwespen von den Blättern.
+3. Für **Menschen** sind keine Vergiftungen bekannt, **Pferden** kann er aber schaden. Belegte Fälle gab es vor allem, wenn **sehr viel** davon im Futter war, etwa in frisch gemähter Luzerne.
+   - Frage: Für welches Tier kann viel Gundermann giftig sein?
+   - ✔ für Pferde · ✘ für Hummeln · ✘ für Regenwürmer
 
-Quellen: Wikipedia „Gundermann“ (keine Vergiftungen beim Menschen bekannt, giftig für Pferde, Bienenweide, Gundermann-Gallwespe); Vanselow und Brendieck-Worm, Zeitschrift für Ganzheitliche Tiermedizin 2012 (Pferdefälle bei stark belastetem Futter); NABU „Gundermann“ (Bienenweide, Zitronenfalter, Aurorafalter, rote Pusteln durch Gallwespe).
+Quellen: naturadb.de „Glechoma hederacea“ (Anhängsel an den Teilfrüchten, Ameisen verbreiten sie); Wikipedia englisch „Glechoma hederacea“ (Klone über mehrere Meter, schwer zu entfernen, giftig für Vieh, besonders Pferde); Wikipedia „Gundermann“ (keine Vergiftungen beim Menschen bekannt); Vanselow und Brendieck-Worm, Zeitschrift für Ganzheitliche Tiermedizin 2012 (Pferdefälle).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Junge **Blätter und Blüten** würzen **herzhafte und süße** Speisen: Kräuterquark, Suppe und Salat, aber auch Süßspeisen und Getränke. Die blauen Blüten sehen im Salat hübsch aus.
@@ -67,29 +67,29 @@ Quellen: Wikipedia „Gundermann“ (keine Vergiftungen beim Menschen bekannt, g
 Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Würzkraut für pikante und süße Speisen und Getränke, Blätter und Blüten in geringen Mengen); NABU „Gundermann“ (wie Spinat, Pfannengemüse, Blüten im Salat); Wikipedia „Gundermann“ (Ausläufer).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Bevor es **Hopfen** gab, nahm man Gundermann zum **Würzen und Haltbarmachen von Bier**. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
-   - Frage: Wofür nutzte man Gundermann, bevor es Hopfen gab?
-   - ✔ zum Würzen und Haltbarmachen von Bier · ✘ zum Färben von Leder · ✘ als Kleber für Holz
-2. Junge Gundermann-Blätter gehörten zu den Kräutern, die man im Frühling, etwa am **Gründonnerstag**, als **Gemüse** kochte. Nach dem langen Winter war das frisches Grün aus dem eigenen Garten.
-   - Frage: Wann kochte man Gundermann früher traditionell als Gemüse?
-   - ✔ im Frühling, etwa am Gründonnerstag · ✘ nur zu Weihnachten · ✘ nur im Hochsommer
-3. Früher pflückte man Gundermann einfach im Rasen und am Weg. Heute schaut man vorher genau hin: nicht an **stark befahrenen Straßen**, nicht auf **Hundewiesen** und nicht dort, wo **Spritzmittel** oder Unkrautvernichter ausgebracht wurden. Zu Hause wäscht man die Kräuter gründlich.
-   - Frage: Wo sammelst du Gundermann lieber nicht?
-   - ✔ auf Hundewiesen und an stark befahrenen Straßen · ✘ unter Hecken im eigenen, ungespritzten Garten · ✘ am ruhigen Waldrand abseits der Wege
+1. Bevor **Hopfen** üblich wurde, würzte, klärte und konservierte man **Bier** mit Gundermann. In England heißt er darum bis heute auch „alehoof“, nach dem Ale. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
+   - Frage: Wozu diente Gundermann beim Bierbrauen vor dem Hopfen?
+   - ✔ zum Würzen, Klären und Haltbarmachen · ✘ zum Färben der Fässer · ✘ als Ersatz für das Malz
+2. Junge Blätter gehörten zu den Kräutern, die man im Frühling, etwa am **Gründonnerstag**, als **Gemüse** kochte. Nach dem Winter war das frühes Grün, weil der Gundermann seine Blätter behält.
+   - Frage: Wann kochte man Gundermann traditionell als Gemüse?
+   - ✔ im Frühling, etwa am Gründonnerstag · ✘ zur Weinlese im Herbst · ✘ nur am Johannistag im Juni
+3. Manche halten rote **Knubbel** auf den Blättern für Krankheit oder Beeren. Es sind **Gallen**: Eine winzige **Gallwespe** hat ein Ei ins Blatt gelegt, und das Blatt baut der Larve ein Häuschen. Solche Blätter lässt man stehen.
+   - Frage: Was steckt in einem roten Knubbel auf dem Gundermann?
+   - ✔ die Larve einer Gallwespe · ✘ der Samen der Pflanze · ✘ ein Rostpilz-Speicher
 
-Quellen: Wikipedia „Gundermann“ (Bierwürze vor dem Hopfen, Gemüse am Gründonnerstag); Deutscher Alpenverein „Tipps zum Sammeln von Wildpflanzen“ (nicht nahe bewirtschafteter Flächen mit Chemie, abseits der Hunde-Gassirunden); Utopia „Wildkräuter sammeln, bestimmen, essen: 11 Tipps“ (nicht an stark befahrenen Straßen, nicht auf Hundewiesen, gründlich waschen).
+Quellen: Wikipedia englisch „Glechoma hederacea“ (Ale vor dem Hopfen, Name alehoof); Wikipedia „Gundermann“ (Gründonnerstag, Gallwespe); NABU „Gundermann“ (rote Pusteln durch Gallwespe).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Rasen ist der Gundermann **kein Feind**. Er ist eine frühe Futterquelle für Hummeln und Bienen. Wer ihn blühen lässt, hilft den Insekten im Frühling.
-   - Frage: Was tust du mit Gundermann im Rasen?
-   - ✔ ihn blühen lassen, weil er Insekten früh Futter gibt · ✘ ihn sofort mit Gift spritzen · ✘ die ganze Wiese umgraben
-2. Wer **Pferde** hält, behält Koppel und **Futterflächen** im Blick. Wächst dort sehr viel Gundermann, sollte er nicht in großen Mengen ins Futter gelangen.
-   - Frage: Worauf achtet jemand mit Pferden beim Gundermann?
-   - ✔ dass nicht sehr viel davon ins Futter gelangt · ✘ dass Pferde täglich einen Eimer voll fressen · ✘ auf gar nichts, Pferde vertragen ihn immer
-3. Der Gundermann ist ein **gutes Einsteiger-Kraut**, denn Duft, vierkantiger Stängel und Lippenblüten machen ihn gut erkennbar. Wer ihn anderen zeigt, zeigt **auch den Efeu** daneben und erklärt den Unterschied.
-   - Frage: Was zeigst du mit, wenn du jemandem den Gundermann erklärst?
-   - ✔ den giftigen Efeu und den Unterschied · ✘ nur die schönsten Blüten · ✘ gar nichts, jeder erkennt ihn sofort
+1. Beim Gundermann gibt es zwei Sorten von Pflanzen: **Zwittrige** mit Staubblättern und Stempel und **rein weibliche**. Die weiblichen Blüten sind **kleiner** und können nur mit fremdem Pollen Samen bilden.
+   - Frage: Woran kannst du eine rein weibliche Gundermann-Pflanze erkennen?
+   - ✔ an deutlich kleineren Blüten ohne nutzbaren Pollen · ✘ an gelben statt blauen Blüten · ✘ an runden statt vierkantigen Stängeln
+2. **Zwittrige** Pflanzen können sich mit eigenem Pollen befruchten. Trotzdem ist oft **zu wenig Pollen** da: Wo große Klone dicht stehen, bekommen die weiblichen Pflanzen weniger Samen.
+   - Frage: Warum setzen weibliche Pflanzen in großen Teppichen oft wenig Samen an?
+   - ✔ Es kommt zu wenig fremder Pollen zu ihnen. · ✘ Sie bekommen zu viel Regen. · ✘ Ameisen fressen alle Blüten.
+3. Fachleute prüfen mit **Erbgut-Merkmalen**, was zusammengehört. In Schweden zeigte sich: An unruhigen Standorten stehen **viele verschiedene** Pflanzen, an lange ungestörten oft **wenige große Klone**.
+   - Frage: Wo findet man laut Untersuchung eher wenige, große Gundermann-Klone?
+   - ✔ an lange ungestörten Standorten · ✘ an frisch umgegrabenen Stellen · ✘ auf jedem Standort genau gleich
 
-Quellen: NABU „Gundermann“ (Bienenweide); Wikipedia „Gundermann“ (Wildbienen, Hummeln, Pferde); Vanselow und Brendieck-Worm 2012 (Futter mit hohem Gundermann-Anteil); gartenjournal.net „Efeu oder Gundermann“.
+Quellen: Universität Lund, Forschungsarbeit „Clonal structure and reproductive biology in the gynodioecious herb Glechoma hederacea“ (weibliche und zwittrige Pflanzen, Selbstverträglichkeit, Pollenmangel, Klonvielfalt); Wikipedia englisch „Glechoma hederacea“ (kleinere weibliche Blüten).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

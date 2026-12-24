@@ -41,55 +41,54 @@ Quellen: gartenjournal.net „Löwenzahn-Verwechslung“ (Blütezeit) und „Lö
 Quellen: Utopia „Ferkelkraut: So kannst du das Wildkraut erkennen“; gartenjournal.net „Habichtskraut oder Löwenzahn“; gartenjournal.net „Löwenzahnähnliche Pflanzen“; Utopia „Sehen aus wie Löwenzahn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Löwenzahn ist eine der **ersten großen Futterquellen im Frühling** für Honigbienen, Hummeln und Wildbienen, die gerade aus dem Winter kommen.
-   - Frage: Warum ist Löwenzahn im Frühling so wichtig für Bienen?
-   - ✔ Er gibt früh im Jahr Nektar und Pollen. · ✘ Bienen schlafen darin. · ✘ Er ist nicht wichtig.
-2. **Über 100 Wildbienenarten** sammeln am Löwenzahn Pollen für ihre Brut, zum Beispiel Sandbienen, Furchenbienen und Mauerbienen.
-   - Frage: Wie viele Wildbienenarten besuchen den Löwenzahn?
-   - ✔ über 100 · ✘ genau eine · ✘ keine
-3. Wo sehr viel Löwenzahn blüht, machen Bienen **Löwenzahnhonig**: gelb und cremig. Wildbienen fliegen schon bei **niedrigeren Temperaturen** als Honigbienen und bestäuben darum im zeitigen Frühjahr besonders viel.
-   - Frage: Wie ist Löwenzahnhonig?
-   - ✔ gelb und cremig · ✘ schwarz und flüssig · ✘ salzig
-   
-Quellen: naturadb.de „Taraxacum officinale“ (über 100 Wildbienenarten); LWG Bayern „Bienen und Ökologie“ (Wildbienen bei niedrigen Temperaturen); Utopia „11 bienenfreundliche Pflanzen“; Wikibooks „Einführung in die Imkerei: Trachtpflanzen“.
+1. Löwenzahn ist eine der **ersten großen Futterquellen** im Frühling. **Über 100 Wildbienenarten** sammeln an ihm Pollen oder Nektar.
+   - Frage: Warum ist Löwenzahn im Frühling wichtig?
+   - ✔ Er bietet früh Futter für sehr viele Bienen. · ✘ Bienen überwintern in seinem Stängel. · ✘ Er vertreibt die Blattläuse aus Bäumen.
+2. Echter Löwenzahn hat **einen** Kopf je **hohlem, blattlosem** Stängel und **weißen Milchsaft**. **Ferkelkraut** und **Herbst-Löwenzahn** haben oft **verzweigte** Stängel mit mehreren Köpfen. Ferkelkraut ist zudem **borstig**.
+   - Frage: Ein gelber Korbblütler hat einen verzweigten Stängel mit mehreren Köpfen. Was ist es?
+   - ✔ kein echter Löwenzahn · ✘ ein besonders alter Löwenzahn · ✘ ein Löwenzahn nach der Mahd
+3. Auf der Wiese gilt viel Löwenzahn als **Lückenbüßer**: Er zeigt oft **Lücken in der Grasnarbe**, etwa durch falsches Düngen oder Nutzen.
+   - Frage: Was zeigt sehr viel Löwenzahn auf einer Weide oft an?
+   - ✔ Lücken im Grasbestand und Pflegefehler · ✘ sehr sauren Moorboden · ✘ eine besonders dichte Grasnarbe
+
+Quellen: naturadb.de „Taraxacum officinale“ (über 100 Wildbienenarten); Universität Bayreuth, Steckbrief „Taraxacum“ (ein Kopf, hohl, blattlos, Milchsaft); Utopia „Sehen aus wie Löwenzahn“ (Ferkelkraut, Herbst-Löwenzahn); Land Steiermark „Zeigerpflanzen im Wirtschaftsgrünland“ (Lückenbüßer).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Junge Blätter schmecken im **Salat**. Legt man sie **kurz in kaltes Wasser**, werden sie milder.
+1. Junge Blätter schmecken im **Salat**. Legt man sie **kurz in kaltes Wasser**, werden sie milder. Wildes Grün wird dabei **gründlich gewaschen**, auch wegen möglicher **Fuchsbandwurm-Eier**.
    - Frage: Wie werden Löwenzahnblätter weniger bitter?
-   - ✔ kurz in kaltes Wasser legen · ✘ in Zucker wälzen und trocknen · ✘ gar nicht
+   - ✔ kurz in kaltes Wasser legen · ✘ in der Sonne welken lassen · ✘ mit Zucker einreiben
 2. Aus den **geöffneten Blüten** kocht man **Löwenzahnsirup**, oft „Löwenzahnhonig“ genannt, mit Zucker und Zitrone. Er ist eine Alternative zu Bienenhonig.
    - Frage: Woraus kocht man Löwenzahnsirup?
    - ✔ aus den gelben Blüten · ✘ aus der Pusteblume · ✘ aus der Wurzel
-3. Wildkräuter wäscht man **immer gründlich** und isst sie am selben Tag. So werden auch mögliche Fuchsbandwurm-Eier abgespült, und die Kräuter sind frisch.
-   - Frage: Was tust du mit gesammeltem Löwenzahn vor dem Essen?
-   - ✔ gründlich waschen und am selben Tag essen · ✘ ungewaschen essen · ✘ eine Woche lagern
-   
-Quellen: t-online „Löwenzahn: Kaltes Wasser mindert bitteren Geschmack“; AOK „Gewöhnlicher Löwenzahn“ (Sirup); gesundheit.gv.at „Löwenzahn“; apotheken.de „Keine Chance dem Fuchsbandwurm“; t-online „Löwenzahn als Delikatesse“ (waschen, am selben Tag).
+3. Auch die noch **geschlossenen Knospen** kann man nutzen: **Sauer eingelegt** ersetzen sie **Kapern**.
+   - Frage: Was kann man aus Löwenzahnknospen machen?
+   - ✔ sie sauer einlegen wie Kapern · ✘ sie zu Mehl mahlen · ✘ sie als Kaffee rösten
+Quellen: t-online „Löwenzahn: Kaltes Wasser mindert bitteren Geschmack“; apotheken.de „Keine Chance dem Fuchsbandwurm“; AOK „Gewöhnlicher Löwenzahn“ (Sirup); LfL Bayern, Kotzi „Wildkräuter: Löwenzahn“ (Knospen wie Kapern).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. In der **Nachkriegszeit** röstete man die getrocknete **Löwenzahnwurzel** als **Ersatzkaffee**.
-   - Frage: Was machte man in Notzeiten aus der Löwenzahnwurzel?
-   - ✔ Ersatzkaffee · ✘ Mehl für Kuchen · ✘ Schuhcreme
-2. Viele glauben, die **braunen Flecken** vom Milchsaft seien giftig. Das **stimmt nicht**. Sie lassen sich nur schwer auswaschen.
-   - Frage: Sind die braunen Löwenzahnflecken an den Fingern giftig?
-   - ✔ Nein, das ist ein Irrtum. · ✘ Ja, sehr giftig. · ✘ Ja, man muss zum Arzt.
-3. Löwenzahn ist seit langem ein beliebtes **Grünfutter für Kaninchen** und Meerschweinchen. Auch dort gilt: von sauberen Wiesen, nicht vom Straßenrand.
-   - Frage: Welche Haustiere fressen gern Löwenzahn?
-   - ✔ Kaninchen und Meerschweinchen · ✘ Goldfische · ✘ Katzen als Hauptfutter
-   
-Quellen: gesundheit.gv.at „Löwenzahn“ (Ersatzkaffee in der Nachkriegszeit); LfL Bayern „Wildkräuter: Löwenzahn“ (Flecken nicht giftig); familie.de „Löwenzahn für Kaninchen“.
+   - Frage: Was machte man in Notzeiten aus der Wurzel?
+   - ✔ Ersatzkaffee · ✘ Kuchenmehl · ✘ Kerzenwachs
+2. Viele halten die **braunen Flecken** vom Milchsaft für giftig. Das **stimmt nicht**. Sie lassen sich nur schwer auswaschen.
+   - Frage: Sind die braunen Flecken an den Fingern gefährlich?
+   - ✔ nein, das ist ein Irrtum · ✘ ja, man muss zum Arzt · ✘ ja, sie brennen wie Nesseln
+3. Die Blüten im Sirup, oft „**Löwenzahnhonig**“ genannt, waren ein Ersatz für teuren Honig. Gekocht wird mit **Zucker und Zitrone**, nur aus **geöffneten** Blüten.
+   - Frage: Woraus kocht man den sogenannten Löwenzahnhonig?
+   - ✔ aus geöffneten Blüten mit Zucker und Zitrone · ✘ aus der Pusteblume mit Salz · ✘ aus der Wurzel mit Essig
+
+Quellen: gesundheit.gv.at „Löwenzahn“ (Ersatzkaffee); LfL Bayern „Wildkräuter: Löwenzahn“ (Flecken nicht giftig); AOK „Gewöhnlicher Löwenzahn“ (Sirup).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Lass im Frühling im Garten **ein paar Löwenzahn blühen**, statt alles früh zu mähen. Die ersten Bienen brauchen ihn.
-   - Frage: Wie hilfst du im Frühling den Bienen?
-   - ✔ ein paar Löwenzahn im Garten blühen lassen · ✘ alles sofort mähen · ✘ die Blüten abschneiden und wegwerfen
-2. Beim Blütensammeln für Sirup pflückt man **nie alle Blüten** einer Wiese. Ein großer Teil bleibt für Bienen und für die Samen stehen.
-   - Frage: Wie viele Blüten einer Wiese pflückst du für Sirup?
-   - ✔ nur einen Teil, der Rest bleibt für Bienen · ✘ alle · ✘ alle und die Blätter dazu
-3. Junger Löwenzahn ist eine frische, kostenlose Alternative zu **Treibhaus-Salat** im Frühjahr. Wer ihn kennt, hat schon im April eigenes Grün.
-   - Frage: Was kann junger Löwenzahn im Frühjahr ersetzen?
-   - ✔ Salat aus dem Treibhaus · ✘ Brot · ✘ Milch
-   
-Quellen: naturadb.de „Taraxacum officinale“; LWG Bayern „Bienen und Ökologie“; t-online „Löwenzahn-Salat: Gesunde Alternative zu Treibhaus-Salat“.
+1. Viele Löwenzahn-Pflanzen bilden Samen **ohne Befruchtung** (Fachwort: **Apomixis**). Die Samen sind **genaue Kopien** der Mutter. So entstehen viele **Kleinarten**, und Fachleute bestimmen oft nur die Gruppe.
+   - Frage: Was sind die Samen bei dieser Vermehrung?
+   - ✔ genaue Kopien der Mutterpflanze · ✘ Mischungen aus zwei Eltern · ✘ leere Hüllen ohne Keimling
+2. Aus **Stücken der tiefen Pfahlwurzel** kann eine neue Pflanze wachsen. Wer Löwenzahn im Beet entfernen will, muss die **ganze Wurzel** herausholen, nicht nur abreißen.
+   - Frage: Warum wächst abgerissener Löwenzahn oft wieder?
+   - ✔ Aus Wurzelstücken treibt er neu aus. · ✘ Er hat Samen im Stängel. · ✘ Der Milchsaft klebt ihn zusammen.
+3. Der Schirm der **Pusteblume** ist kein dichter Fallschirm. Er erzeugt über sich einen **ringförmigen Luftwirbel**, der den Samen lange in der Luft hält. Darum landen Samen auch weit weg.
+   - Frage: Wie bleibt ein Löwenzahnsame so lange in der Luft?
+   - ✔ Ein Wirbelring über dem Schirm trägt ihn. · ✘ Er ist mit leichtem Gas gefüllt. · ✘ Er flattert wie ein Flügel.
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: gartenjournal.net „Löwenzahn vermehren“ (Apomixis, Kopien, Wurzelstücke); Cummins u. a., Nature 2018 „A separated vortex ring underlies the flight of the dandelion“.
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

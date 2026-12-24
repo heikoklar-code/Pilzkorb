@@ -41,17 +41,17 @@ Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (halbschattig bis schattig, nä
 Quellen: quellen/wissen/gundermann.md (kriechend, vierkantig, blau-violette Lippenblüten, dort geprüft); t-online „Knoblauchsrauke und Gundermann: Verwechslungsgefahr“ (Wuchs, Blütenfarbe, Geruch); quellen/wissen/baerlauch.md (Blattform, dort geprüft); LfL Bayern, Kotzi „Knoblauchsrauke“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Knoblauchduft kommt von einem **Senföl**. Es entsteht erst, wenn die Zellen verletzt werden, und **verfliegt beim Kochen**. Darum nimmt man die Blätter **roh** und gibt sie erst am Schluss dazu.
-   - Frage: Warum gibt man Knoblauchsrauke erst am Schluss oder roh ins Essen?
-   - ✔ weil ihr Geschmack beim Kochen verfliegt · ✘ weil sie roh giftig ist · ✘ weil sie sonst zu scharf wird
-2. Die Raupen des **Aurorafalters** fressen an der Knoblauchsrauke, und der Falter trinkt an ihren Blüten. Wer sammelt, lässt darum **genug Pflanzen stehen**.
-   - Frage: Welchem Schmetterling hilfst du, wenn du Knoblauchsrauke stehen lässt?
-   - ✔ dem Aurorafalter, seine Raupen fressen daran · ✘ dem Kohlweißling, der nur Kohl frisst · ✘ keinem, Schmetterlinge meiden sie
-3. Ihre Stoffe hemmen **Pilze**, die junge Bäume als Partner brauchen. In **Nordamerika**, wo sie eingeschleppt wurde, verdrängt sie darum andere Pflanzen. Samen nimmt man **nicht in andere Erdteile** mit.
-   - Frage: Warum nimmt man Samen der Knoblauchsrauke nicht nach Amerika mit?
-   - ✔ weil sie dort eingeschleppt andere Pflanzen verdrängt · ✘ weil sie dort sofort erfriert · ✘ weil sie dort verboten schmeckt
+1. Sie lebt **zwei Jahre**: Im ersten Jahr nur **nierenförmige Blätter** am Boden, im zweiten schießt der **Blütenstängel** hoch, dann stirbt sie ab. Wer alle Pflanzen eines Jahrgangs erntet, nimmt ihr den Nachwuchs.
+   - Frage: Wie sieht die Knoblauchsrauke im ersten Jahr aus?
+   - ✔ nur Blätter am Boden, keine Blüten · ✘ hoher Stängel mit weißen Blüten · ✘ kahler Holzstamm mit Knospen
+2. Der Knoblauchduft kommt von einem **Senföl**, das erst entsteht, wenn die Zellen verletzt werden. Beim **Kochen verfliegt** der Geschmack. Darum gibt man die Blätter **roh** oder erst am Schluss dazu.
+   - Frage: Wann gibt man Knoblauchsrauke ins warme Essen?
+   - ✔ erst ganz am Schluss · ✘ gleich zu Beginn · ✘ nach dem Trocknen, lange gekocht
+3. Der **Aurorafalter** legt meist nur **ein Ei** je Pflanze an die Blüte. Die Raupe frisst die **Schoten**. Wer alle Stängel mit Schoten abschneidet, nimmt ihr das Futter.
+   - Frage: Welchen Teil der Knoblauchsrauke braucht die Aurorafalter-Raupe?
+   - ✔ die Schoten · ✘ die Wurzel · ✘ die welken Blätter vom Vorjahr
 
-Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (Senfölglycosid, Senföl wird bei Verletzung frei); Wikipedia „Knoblauchsrauke“ (Geschmack verfliegt beim Kochen, darum roh; Aurorafalter Nektar- und Raupenfutterpflanze; Inhaltsstoffe hemmen Mykorrhizapilze; in Nordamerika invasiv); NABU „Wiesenschaumkraut: Da freut sich der Aurorafalter“ (Raupen ernähren sich von Kreuzblütlern wie dem Schaumkraut).
+Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (zweijährig, nierenförmige Blätter, Senfölglycosid); Wikipedia „Knoblauchsrauke“ (Geschmack verfliegt beim Kochen); natur-in-nrw.de „Aurorafalter“ (Eiablage meist ein Ei je Pflanze, Raupe frisst Schoten).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die frischen Blätter würzen **Salat, Quark, Kräuterbutter, Aufstriche** und **Pesto**. Sie schmecken mild nach Knoblauch und etwas pfeffrig.
@@ -67,29 +67,29 @@ Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (Senfölglycosid, Senföl wird 
 Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (Blätter, Blüten und Samen als Würzkraut für Salate, Brot, Aufstriche, Senf); Wikipedia „Knoblauchsrauke“ (pfeffrig-knoblauchartig, Salatsoßen, Quark, Pesto, Samen wie Pfeffer, Blüten zur Dekoration, Nektar für Insekten).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die Knoblauchsrauke gilt als eines der **ältesten heimischen Gewürze**. Im Mittelalter würzten vor allem **arme Leute** damit, denn sie wuchs **kostenlos** vor der Tür. Auch heute ist sie ein Würzkraut, das man nicht kaufen muss.
-   - Frage: Warum war die Knoblauchsrauke früher bei armen Leuten beliebt?
-   - ✔ Sie war ein kostenloses Gewürz, das vor der Tür wuchs. · ✘ Sie war ein teures Geschenk für Könige. · ✘ Sie wurde nur als Schmuck an die Tür gehängt.
-2. Früher nutzte man sie auch als **Heilkraut**. Wofür man sie früher als Heilkraut nutzte, erfährst du in der **Heilkunde**. In der Naturkunde lernst du, sie sicher zu erkennen.
-   - Frage: Wo erfährst du, wofür man die Knoblauchsrauke früher als Heilkraut nutzte?
-   - ✔ im Buch Heilkunde · ✘ auf dem Etikett im Supermarkt · ✘ nirgends, das ist verboten
-3. Eine alte Sammlerregel sagt: **Nie die ganze Pflanze nehmen**, höchstens etwa **ein Drittel** der Blätter. So wächst sie weiter, bildet Samen und kommt im nächsten Jahr wieder.
-   - Frage: Wie viel einer Pflanze nimmt man nach der alten Sammlerregel?
-   - ✔ höchstens etwa ein Drittel · ✘ die ganze Pflanze mit Wurzel · ✘ so viel, wie in die Tasche passt
+1. Die Knoblauchsrauke gilt als eines der **ältesten heimischen Gewürze**. Im Mittelalter würzten vor allem **arme Leute** damit, denn sie wuchs **kostenlos** vor der Tür.
+   - Frage: Warum war sie früher bei armen Leuten beliebt?
+   - ✔ Sie war ein kostenloses Gewürz vor der Tür. · ✘ Sie ersetzte das teure Mehl. · ✘ Sie brannte lange im Ofen.
+2. Ihre kleinen **schwarzen Samen** dienten als billiger **Pfefferersatz** und für **Senf**. Man sammelt die Schoten, wenn sie reif werden, und lässt genug für die nächste Generation stehen.
+   - Frage: Was machte man aus den Samen der Knoblauchsrauke?
+   - ✔ Pfefferersatz und Senf · ✘ Lampenöl und Seife · ✘ Mehl für helles Brot
+3. Wofür man sie früher als Heilkraut nutzte, erfährst du in der **Heilkunde**. Die alte Sammlerregel für die Küche lautet: höchstens etwa **ein Drittel** der Blätter einer Pflanze nehmen.
+   - Frage: Wie viel nimmt man nach der alten Sammlerregel?
+   - ✔ höchstens etwa ein Drittel · ✘ die ganze Pflanze · ✘ alle Blätter, aber keine Blüten
 
-Quellen: Wikipedia „Knoblauchsrauke“ (ältestes bekanntes einheimisches Gewürz, im Mittelalter von ärmeren Bevölkerungsschichten genutzt, früher Heilpflanze); LfL Bayern, Kotzi „Knoblauchsrauke“ (schon im Mittelalter beliebt); Utopia „Knoblauchsrauke: Anwendung“ (Drittel-Regel); quellen/konzept/Wissensbuecher.md (Heilkunde-Grundsatz).
+Quellen: Wikipedia „Knoblauchsrauke“ (ältestes heimisches Gewürz, Mittelalter, Samen wie Pfeffer); LfL Bayern, Kotzi „Knoblauchsrauke“ (Senf); Utopia „Knoblauchsrauke: Anwendung“ (Drittel-Regel).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Knoblauchsrauke lässt sich **leicht mit Samen im eigenen Garten** ansiedeln, an einer halbschattigen Hecke. So hat man einen eigenen Vorrat und schont die Pflanzen am Waldrand.
-   - Frage: Wie bekommst du Knoblauchsrauke in den eigenen Garten?
-   - ✔ mit Samen an einer halbschattigen Hecke · ✘ indem ich am Waldrand alle Pflanzen ausgrabe · ✘ gar nicht, sie wächst nur im Wald
-2. Raupen und Puppen von Schmetterlingen leben an Pflanzen und im Laub. Darum lässt man im Garten **kleine Bereiche verwildern**, zum Beispiel einen Saum mit Knoblauchsrauke an der Hecke. So finden Aurorafalter und andere Insekten Futter.
-   - Frage: Wie hilfst du dem Aurorafalter im Garten?
-   - ✔ eine kleine Ecke mit Knoblauchsrauke verwildern lassen · ✘ alles im Frühling kurz mähen · ✘ die Hecke ganz entfernen
-3. Kindern zeigt man die **Geruchsprobe**: Ein Blatt zerreiben und riechen. So lernen sie, wie man ein Wildkraut prüft, und dass man **nur isst, was man sicher kennt**.
-   - Frage: Was lernen Kinder bei der Geruchsprobe mit der Knoblauchsrauke?
-   - ✔ wie man ein Kraut prüft und nur isst, was man sicher kennt · ✘ dass alle Blätter nach Knoblauch riechen · ✘ dass man jedes Blatt probieren darf
+1. Eine einzelne Pflanze kann sich **selbst bestäuben** und so auch ohne Nachbarn Samen bilden. Kräftige Pflanzen bringen **mehrere tausend** Samen. Darum reicht schon eine, um eine Stelle zu besiedeln.
+   - Frage: Warum kann eine einzige Knoblauchsrauke eine neue Stelle erobern?
+   - ✔ Sie kann sich selbst bestäuben und viele Samen bilden. · ✘ Sie wandert mit ihren Wurzeln weiter. · ✘ Sie bildet Sporen wie ein Farn.
+2. In **Nordamerika** wurde sie eingeschleppt und verdrängt dort andere Pflanzen, auch weil ihre Stoffe **Pilze** hemmen, die junge Bäume als Partner brauchen. Samen nimmt man **nicht in andere Erdteile** mit.
+   - Frage: Warum nimmt man ihre Samen nicht nach Amerika mit?
+   - ✔ Sie verdrängt dort eingeschleppt andere Pflanzen. · ✘ Sie erfriert dort sofort. · ✘ Sie ist dort schon überall ausgestorben.
+3. Dort suchen Forschende gezielt nach **Rüsselkäfern** aus Europa, die nur an ihr fressen, um sie zu bremsen. Bei uns halten solche Mitbewohner sie im Zaum, darum ist sie hier **kein Problem**.
+   - Frage: Warum ist sie bei uns weniger ein Problem als in Amerika?
+   - ✔ Hier gibt es Insekten, die von ihr leben. · ✘ Hier wächst sie nur im Garten. · ✘ Hier bildet sie keine Samen.
 
-Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (leicht durch Samen im Garten anzusiedeln); NABU „Schmetterlinge im Garten“ (kleine Bereiche verwildern lassen, Raupen und Puppen überwintern im Laub); Wikipedia „Knoblauchsrauke“ (Raupenfutterpflanze des Aurorafalters); quellen/wissen/baerlauch.md (Geruchsprobe, dort geprüft).
+Quellen: invasive.org „Garlic Mustard“ (zweijährig, Selbstbestäubung, bis etwa 7900 Samen, Rüsselkäfer als Gegenspieler geprüft); Wikipedia „Knoblauchsrauke“ (in Nordamerika invasiv, Mykorrhizapilze).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

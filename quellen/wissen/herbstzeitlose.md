@@ -41,55 +41,55 @@ Quellen: AGES Infoblatt „Herbstzeitlose“ (Auen, Waldränder, extensive Fläc
 Quellen: BfR „Verwechslungsgefahr bei Bärlauch“ und „Geruchstest mit Tücken“; SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“; NABU „Krokusse eröffnen und schließen das Gartenjahr“; gartenjournal.net „Herbstzeitlose und Krokus“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Gift wirkt **erst nach einigen Stunden**: Brennen im Mund, Übelkeit, Erbrechen und schwerer Durchfall, später können Organe versagen. Es gibt **kein Gegengift**.
-   - Frage: Was macht eine Vergiftung mit Herbstzeitlose so gefährlich?
-   - ✔ Sie wirkt erst nach Stunden, und es gibt kein Gegengift. · ✘ Sie wirkt sofort und vergeht von selbst. · ✘ Sie macht nur einen kurzen Schluckauf.
-2. Die Gefahr ist echt: In der Schweiz wurden in 15 Jahren **35 Vergiftungen** nachgewiesen, **drei Menschen starben**. In Österreich starb ein Ehepaar, das Herbstzeitlose für Bärlauch hielt.
-   - Frage: Ist die Verwechslung mit Bärlauch nur ein Märchen?
-   - ✔ Nein, es gab nachgewiesene Vergiftungen und Todesfälle. · ✘ Ja, es ist noch nie etwas passiert. · ✘ Ja, Herbstzeitlose ist nur für Tiere giftig.
-3. Auf der Weide meiden Tiere die Pflanze, weil sie **bitter** schmeckt. Im **Heu** ist der bittere Geschmack weg, **das Gift bleibt** aber erhalten. Darum fressen Rinder und Pferde sie im Heu mit und können daran sterben.
-   - Frage: Warum ist Herbstzeitlose im Heu besonders gefährlich?
-   - ✔ Der bittere Geschmack verschwindet, das Gift bleibt. · ✘ Beim Trocknen wird sie ungiftig. · ✘ Tiere mögen kein Heu.
+1. Die Vergiftung beginnt **erst nach Stunden**: Brennen im Mund, Übelkeit, Erbrechen, schwerer Durchfall, später können Organe versagen. Es gibt **kein Gegengift**. Bei Verdacht sofort **Giftnotruf oder 112**, **Essensreste** mitnehmen, und **alle Mitesser** werden untersucht.
+   - Frage: Dir wird Stunden nach einer Bärlauchsuppe schlecht. Was tust du?
+   - ✔ sofort Giftnotruf oder 112, Reste mitnehmen, alle Mitesser melden · ✘ bis morgen abwarten und viel Wasser trinken · ✘ ein Gegenmittel aus der Apotheke holen
+2. **Colchicin** ist ein **Spindelgift**: Es stört die **Zellteilung**. Darum trifft es den ganzen Körper.
+   - Frage: Was stört das Gift der Herbstzeitlose?
+   - ✔ die Teilung der Zellen · ✘ nur den Geschmackssinn · ✘ nur das Sehen bei Nacht
+3. Die Pflanze steht **kopf**: Zur Blüte im Herbst liegt der **Fruchtknoten** tief unten in der **Knolle**. Was wie ein Stängel aussieht, ist die lange **Röhre der Blüte**. Erst im Frühling schiebt sich die Samenkapsel mit den Blättern aus dem Boden.
+   - Frage: Wo liegt der Fruchtknoten, während die Herbstzeitlose blüht?
+   - ✔ unter der Erde bei der Knolle · ✘ oben in der Blüte · ✘ an der Spitze eines Blattes
 
-Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“ (35 Fälle, drei Tote); NABU „Leckerer Bärlauch hat giftige Doppelgänger“ (Todesfall Linz); AGES „Bärlauch“ (kein Gegengift); AGES Infoblatt „Herbstzeitlose“ (Heu); Veterinärmedizinische Universität Wien, Newsletter 2/2023 „Herbstzeitlose“.
+Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“ (sofort anrufen, Nachweis); AGES „Bärlauch“ (kein Gegengift); BfR „Verwechslungsgefahr bei Bärlauch“; Botanischer Garten der Universität Wien, Infoblatt „Colchicum“ (Fruchtknoten in der Knolle, Blütenröhre, Spindelgift).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Wer nach einem Bärlauch-Essen **Übelkeit, Erbrechen oder Durchfall** bekommt, ruft **sofort den Giftnotruf oder die 112**. Nicht abwarten, auch wenn es erst Stunden später beginnt.
-   - Frage: Dir wird einige Stunden nach einer Bärlauchsuppe schlecht. Was tust du?
-   - ✔ sofort Giftnotruf oder 112 anrufen · ✘ ein Glas Milch trinken und schlafen · ✘ bis morgen abwarten
-2. **Reste des Essens** und übrige Blätter aufheben und mit ins Krankenhaus nehmen. Das Gift lässt sich im Blut oder Urin nachweisen. **Alle, die mitgegessen haben**, müssen ebenfalls untersucht werden.
-   - Frage: Wer muss nach einer verdächtigen Bärlauch-Mahlzeit zum Arzt?
-   - ✔ alle, die mitgegessen haben · ✘ nur wer schon Beschwerden hat · ✘ nur der Koch
-3. Wer Tiere hält, schützt sie: Wiesen **vor der Heuernte ansehen** und einzelne Pflanzen ausstechen. Ist Heu verdächtig, kann man es untersuchen lassen. ⚠ Auf geschützten Wiesen nur nach Absprache mit der Naturschutzbehörde eingreifen.
-   - Frage: Wie schützt man Pferde und Rinder vor der Herbstzeitlose?
-   - ✔ die Wiese vor der Heuernte kontrollieren · ✘ das Heu besonders lange trocknen · ✘ gar nicht, Tiere merken es selbst
+1. Einzelne Pflanzen **zieht oder sticht** man **Ende April bis Anfang Mai** aus, und zwar **zwei bis drei Jahre** hintereinander. Die Blüten im Herbst abzupflücken bringt wenig. ⚠ Auf geschützten Wiesen vorher die Naturschutzbehörde fragen.
+   - Frage: Wann entfernt man einzelne Herbstzeitlosen am wirksamsten?
+   - ✔ Ende April bis Anfang Mai, mehrere Jahre lang · ✘ im Oktober durch Abpflücken der Blüten · ✘ einmal im Winter unter dem Schnee
+2. Auf der ganzen Fläche hilft ein **früher Schnitt** Ende April bis Anfang Mai, wenn die Blätter etwa **25 cm** lang sind und die Kapseln getroffen werden. Ein erster Schnitt erst **Mitte Juli** hat in einem Versuch **nichts** gebracht.
+   - Frage: Welcher Mähzeitpunkt drängt die Herbstzeitlose zurück?
+   - ✔ ein früher Schnitt um Anfang Mai · ✘ ein erster Schnitt Mitte Juli · ✘ ein Schnitt im Januar
+3. Das Gift bleibt im **Heu** und in der **Silage** erhalten, nur der bittere Geschmack verschwindet. Darum wird die Wiese **vor der Ernte** kontrolliert, verdächtiges Heu kann man **untersuchen lassen**.
+   - Frage: Was schützt Rinder und Pferde?
+   - ✔ die Wiese vor der Heuernte kontrollieren · ✘ das Heu extra lange trocknen · ✘ das Heu zu Silage machen
 
-Quellen: SRF / Tox Info Suisse (sofort anrufen, Nachweis im Blut oder Urin); BfR „Verwechslungsgefahr bei Bärlauch“; AGES Infoblatt „Herbstzeitlose“ (Ausstechen, Weidekontrolle, Futteruntersuchung); Bayerische Akademie für Naturschutz (ANL) „ANLiegen Natur“ 44 (2022) und 45 (2023) zur Herbstzeitlose.
+Quellen: ANL Bayern „ANLiegen Natur“ 44, Hoiß u. a. 2022 (Ausziehen Ende April/Anfang Mai 2 bis 3 Jahre, Herbstblüten entfernen wenig wirksam, früher Schnitt bei etwa 25 cm Blattlänge); LfL, Seither und Elsäßer 2014 (Heuschnitt Mitte Juli ohne Rückgang); AGES Infoblatt „Herbstzeitlose“; Veterinärmedizinische Universität Wien (Gift bleibt in Heu und Silage).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Schafe und Ziegen** gelten als **weniger empfindlich** und fressen manchmal Herbstzeitlose, ohne sichtbar krank zu werden. Harmlos ist das trotzdem nicht: Das Gift kann in ihre **Milch** übergehen. Wer eigene Milchtiere hält, hält Weide und Heu darum frei von Herbstzeitlosen.
+1. „**Das Vieh rührt sie nicht an**“ stimmt nur **auf der Weide**, wo sie bitter schmeckt. Im Heu fressen Rinder und Pferde sie mit und können daran sterben.
+   - Frage: Stimmt die Regel „Das Vieh rührt die Herbstzeitlose nicht an“?
+   - ✔ nur auf der Weide, im Heu nicht · ✘ ja, immer und überall · ✘ ja, weil sie im Heu ungiftig wird
+2. **Schafe und Ziegen** gelten als **weniger empfindlich**. Das Gift kann trotzdem in ihre **Milch** übergehen. ⚠ Wie stark, ist je nach Quelle verschieden. Wer Milchtiere hält, hält Weide und Heu frei davon.
    - Frage: Eine Ziege hat Herbstzeitlose gefressen und wirkt gesund. Was musst du wissen?
-   - ✔ Das Gift kann trotzdem in ihre Milch übergehen. · ✘ Dann ist auch ihre Milch sicher harmlos. · ✘ Ihre Milch wird davon besonders gesund.
-2. Manche glauben, im **Herbst ohne Blätter** sei sie harmlos. Das ist ein **gefährlicher Irrtum**: Gerade Blüten und Samen enthalten besonders viel Gift. Kinder pflücken die hübschen lila Blüten gern. Wofür man ihr Gift heute als Arznei nutzt, erfährst du in der Heilkunde.
-   - Frage: Sind die lila Blüten der Herbstzeitlose im Herbst harmlos?
-   - ✔ Nein, Blüten und Samen sind besonders giftig. · ✘ Ja, ohne Blätter ist sie ungiftig. · ✘ Ja, nur die Frühlingsblätter sind giftig.
-3. Eine alte Bauernregel sagt: „Das Vieh rührt sie nicht an.“ Das stimmt nur **auf der Weide**. Im Heu und in der Silage fressen die Tiere sie mit. Das Gift bleibt beim Trocknen, Silieren und Lagern erhalten.
-   - Frage: Stimmt der Satz „Das Vieh rührt die Herbstzeitlose nicht an“?
-   - ✔ Nur auf der Weide, im Heu fressen Tiere sie mit. · ✘ Ja, immer und überall. · ✘ Ja, weil sie im Heu ungiftig wird.
+   - ✔ Das Gift kann trotzdem in ihre Milch übergehen. · ✘ Dann ist ihre Milch sicher harmlos. · ✘ Ihre Milch wird davon nur etwas bitter.
+3. Die Regel „**Ohne Blätter harmlos**“ ist ein **gefährlicher Irrtum**: Gerade **Blüten und Samen** enthalten besonders viel Gift. Kinder pflücken die lila Blüten gern. Wofür man ihr Gift heute als Arznei nutzt, erfährst du in der Heilkunde.
+   - Frage: Sind die lila Blüten im Herbst harmlos?
+   - ✔ Nein, sie gehören zu den giftigsten Teilen. · ✘ Ja, ohne Blätter ist sie ungiftig. · ✘ Ja, nur die Blätter im Frühling sind giftig.
 
-Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Hamburg, Botanischer Sondergarten „Herbstzeitlose“ (etwa 5 g Samen tödlich); Universität Frankfurt, Publikation „Colchicum autumnale“ (Gehalt in Blüten und Samen am höchsten); Veterinärmedizinische Universität Wien (Gift bleibt nach Trocknung, Silierung und Lagerung) und Newsletter Tierernährung 2/2023 „Herbstzeitlose“ (Gift kann in die Milch der Tiere übergehen); ⚠ Schafe und Ziegen weniger empfindlich, ihre Milch enthält dann das Gift: Angabe eines Landwirtschafts-Faltblatts (ISIP „Herbstzeitlose im Grünland“), nur über Suchergebnisse gelesen.
+Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Veterinärmedizinische Universität Wien, Newsletter Tierernährung 2/2023 (Gift in der Milch); ⚠ ISIP „Herbstzeitlose im Grünland“ (Schafe und Ziegen, nur über Suchergebnisse gelesen); Universität Frankfurt „Colchicum autumnale“ (höchster Gehalt in Blüten und Samen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Herbstzeitlose gehört zu **artenreichen, wenig gedüngten Wiesen**. Man rottet sie dort nicht aus, sondern **kennt sie**. Wer Bescheid weiß, kann neben ihr leben.
-   - Frage: Was ist der beste Schutz vor der Herbstzeitlose?
-   - ✔ sie sicher kennen · ✘ alle Wiesen mit Gift spritzen · ✘ nie mehr in die Natur gehen
-2. Wer Bärlauch sammelt, zeigt **Kindern und Neulingen** den Unterschied: Stiel, Duft, Samenkapsel. Wer unsicher ist, kauft Bärlauch aus dem Anbau oder pflanzt ihn im eigenen Garten.
-   - Frage: Was rätst du jemandem, der Bärlauch nicht sicher erkennt?
-   - ✔ Bärlauch aus dem Anbau kaufen oder im Garten pflanzen · ✘ einfach probieren, ob es brennt · ✘ nur große Blätter nehmen
-3. Pflanzt jemand Herbstzeitlosen im **Garten**, gehören sie nicht dorthin, wo kleine Kinder spielen oder **Bärlauch wächst**. So kann niemand beim Ernten danebengreifen.
-   - Frage: Wo sollten im Garten keine Herbstzeitlosen stehen?
-   - ✔ neben dem Bärlauch und wo kleine Kinder spielen · ✘ überall, sie sind harmlos · ✘ nur nicht neben Rosen
+1. Jedes Jahr wird die Pflanze **neu gebaut**: Die alte **Mutterknolle** ernährt Blätter und Kapsel, im Mai und Juni entsteht eine **Tochterknolle**, etwas tiefer. Die Knollen sitzen mindestens **15 bis 20 cm** tief, darum erreicht sie das Walzen kaum.
+   - Frage: Warum schadet das Walzen der Wiese der Herbstzeitlose wenig?
+   - ✔ Die Knollen sitzen sehr tief im Boden. · ✘ Ihre Blätter sind aus Holz. · ✘ Sie wächst nur auf Steinen.
+2. Die **Samen** reifen früh, die Blätter sind beim ersten Schnitt im Juni oft schon welk. Im Boden bleiben Samen nicht ewig: Nach **drei Jahren** waren in Versuchen nur noch etwa **1 bis 5 %** keimfähig. Wer das Aussamen jahrelang verhindert, erschöpft den Vorrat.
+   - Frage: Was bringt es, mehrere Jahre kein Aussamen zuzulassen?
+   - ✔ Der Samenvorrat im Boden geht stark zurück. · ✘ Die Knolle wird dadurch ungiftig. · ✘ Gar nichts, die Samen leben hundert Jahre.
+3. Züchter nutzen **Colchicin**: Weil es die Zellteilung stört, verdoppelt es den **Chromosomensatz**, also die Träger des Erbguts. Solche Pflanzen sind oft **größer und ertragreicher**.
+   - Frage: Wozu nutzt die Pflanzenzüchtung das Colchicin?
+   - ✔ um den Erbgutsatz von Pflanzen zu verdoppeln · ✘ um Pflanzen vor Schnecken zu schützen · ✘ um Früchte schneller reifen zu lassen
 
-Quellen: ANL Bayern (Herbstzeitlose in extensivem, artenreichem Grünland); BfR (Bärlauch aus kontrolliertem Anbau); NABU; t-online „Vorsicht: Herbstzeitlose können tödlich wirken“ (Gartenpflanzen und Kinder).
+Quellen: ANL Bayern „ANLiegen Natur“ 44, Hoiß u. a. 2022 (Mutter- und Tochterknolle, Tiefe, welke Blätter beim ersten Schnitt, Keimfähigkeit 1,2 bis 4,6 % nach drei Jahren); LfL, Seither und Elsäßer 2014 (Walzen kaum wirksam); Botanischer Garten der Universität Wien, Infoblatt „Colchicum“ (Züchtung).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)
