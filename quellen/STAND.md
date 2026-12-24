@@ -36,3 +36,4 @@ Zuletzt geändert: 24.12.2026
 - Kochbuch-Gruppe C6 liegt in der Werkstatt; 35 Bilder (Serie 221 bis 223) warten auf Heikos Freigabe.
 
 
+- 24.12.2026: Auch die 155 älteren Arten sind in den Stufen 4 bis 7 vertieft (AUFTRAG_Vertiefung2.md). 268 ⚠-Stellen in den Stufen 4 bis 7 aller 195 Arten. Noch nicht neu ins Spiel eingebaut.
