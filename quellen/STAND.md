@@ -25,3 +25,5 @@ Zuletzt geändert: 24.12.2026
 ## Als Nächstes
 - Kochbuch und Heilkunde (`konzept/Besprechung_Kochbuch_Heilkunde.md`, `konzept/Wissensbuecher.md`).
 - Wöchentliche Updates mit weiteren geprüften Fundstücken.
+
+- Entwurf Kochbuch Stufe 5 liegt in `werkstatt/kochbuch/`; Schrittbilder: Prompts Serie 154 bis 156 (noch nicht erzeugt).

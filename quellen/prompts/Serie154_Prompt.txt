@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_forelleblau_innen.png: Zwei Hände waschen eine ausgenommene rohe Bachforelle vorsichtig nur innen unter einem Wasserstrahl
+2. k5_forelleblau_sud.png: Ein länglicher Fischtopf mit leicht dampfendem, nicht sprudelndem Wasser, daneben eine Flasche Essig und ein Schälchen Salz
+3. k5_forelleblau_ziehen.png: Eine blau gewordene Forelle wird mit einer Schaumkelle aus dem dampfenden Sud gehoben
+4. k5_barschteig_flosse.png: Zwei Hände schneiden mit einer Küchenschere die stachelige Rückenflosse eines Flussbarschs ab, auf einem Holzbrett
+5. k5_barschteig_teig.png: Ein rohes Barschfilet wird durch einen hellen Backteig in einer Keramikschüssel gezogen
+6. k5_barschteig_backen.png: Eine gusseiserne Pfanne mit heißem Öl, darin goldbraun backende Fischfilets im Teig
+7. k5_salzkruste_fuellen.png: Eine ausgenommene rohe Bachforelle auf einem Holzbrett, im geöffneten Bauch Zitronenscheiben und Sauerkleeblätter
+8. k5_salzkruste_einpacken.png: Zwei Hände bedecken eine Forelle auf einem Backblech mit feuchtem grobem Salz
+9. k5_salzkruste_aufklopfen.png: Eine gebackene harte Salzkruste wird mit dem Rücken eines Löffels aufgeklopft, darunter der gegarte Fisch
+10. k5_fischblatt_blaetter.png: Große grüne Weißkohlblätter werden mit einer Holzzange in einen Topf mit heißem Wasser getaucht
+11. k5_fischblatt_wickeln.png: Zwei Hände wickeln eine Forelle in weiche Kohlblätter und binden sie mit Küchengarn zusammen
+12. k5_fischblatt_glut.png: Ein mit Garn gebundenes Kohlblattpäckchen liegt am Rand einer Holzglut
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie154_Pilzkorb.zip

@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k5_fischsuppe_schuppen.png: Zwei Hände schuppen mit einem Fischschupper einen Süßwasserfisch auf einem Holzbrett
+2. k5_fischsuppe_sieben.png: Fischbrühe wird aus einem Topf durch ein feines Metallsieb in einen zweiten Topf gegossen
+3. k5_fischsuppe_einlegen.png: Rohe helle Fischfiletstücke werden mit einem Löffel in klare heiße Brühe gelegt
+4. k5_hechtkl_graeten.png: Zwei Hände ziehen mit einer Pinzette Gräten aus einem rohen Hechtfilet
+5. k5_hechtkl_hacken.png: Rohes helles Fischfleisch wird mit einem großen Küchenmesser sehr fein gehackt
+6. k5_hechtkl_abstechen.png: Mit zwei Löffeln werden Fischklößchen geformt und in einen Topf mit heißer Brühe gesetzt
+7. k5_huhnpilz_anbraten.png: Helle Hähnchenstücke werden in einer gusseisernen Pfanne goldbraun angebraten
+8. k5_huhnpilz_pilze.png: In derselben Art Pfanne liegen gebratene Hähnchenstücke mit geschnittenen Steinpilzen und Zwiebelwürfeln
+9. k5_huhnpilz_sahne.png: Sahne wird aus einem Kännchen in eine Pfanne mit Hähnchen und Pilzen gegossen
+10. k5_rindgulasch_wuerfeln.png: Zwei Hände schneiden rohes Rindfleisch auf einem Holzbrett in Würfel
+11. k5_rindgulasch_anbraten.png: Wenige Rindfleischwürfel mit Abstand bräunen kräftig in einem gusseisernen Schmortopf
+12. k5_rindgulasch_schmoren.png: Ein Schmortopf mit leise köchelndem Gulasch, der Deckel halb aufgelegt
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie155_Pilzkorb.zip
