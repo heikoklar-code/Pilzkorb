@@ -41,55 +41,55 @@ Quellen: Rote-Liste-Zentrum, Steckbrief „Kreuzotter“ (Verbreitungsschwerpunk
 Quellen: BUND Naturschutz, Bestimmungsschlüssel Schlangen; Bundesamt für Naturschutz, Merkblatt „Coronella austriaca“ (Schlingnatter); DGHT, Faltblatt „Schlangen“; NABU „Schlingnatter“ und „Farbenvielfalt: Eine schwarz gefärbte Kreuzotter“; Bayerisches Landesamt für Umwelt „Kreuzottern: faszinierend und gefährdet“ (Färbung nicht immer sicher).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Kreuzotter gilt in Deutschland als **stark gefährdet**. Ihr Bestand ist sehr stark zurückgegangen, weil **Moore austrocknen**, Heiden zuwachsen und **sonnige Lichtungen** fehlen.
-   - Frage: Warum wird die Kreuzotter immer seltener?
-   - ✔ weil Moore austrocknen und sonnige Lichtungen fehlen · ✘ weil sie zu viele Mäuse frisst · ✘ weil es zu viele Störche gibt
-2. Die Kreuzotter ist **besonders geschützt**. Man darf sie **nicht fangen, verletzen oder töten**. Wer das tut, muss mit hohen Bußgeldern rechnen. ⚠ Die Höhe ist je nach Bundesland verschieden.
-   - Frage: Darf man eine Kreuzotter töten, die man im Wald findet?
-   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, Giftschlangen darf man immer töten. · ✘ Ja, aber nur im Sommer.
-3. Die Kreuzotter ist **scheu**. Sie **beißt nur**, wenn sie sich **bedroht fühlt**, berührt oder getreten wird. Schlangen haben keine Ohren, spüren aber **Erschütterungen im Boden**. Die meisten Kreuzottern fliehen, lange bevor man sie sieht.
-   - Frage: Wann beißt eine Kreuzotter einen Menschen?
-   - ✔ wenn sie sich bedroht fühlt oder berührt wird · ✘ immer, wenn sie einen Menschen sieht · ✘ nur bei Vollmond
+1. Die Jungen wachsen **im Mutterleib** in dünnen Eihäuten heran und kommen im **August oder September** lebend zur Welt. In Mitteleuropa bekommt ein Weibchen meist nur **jedes zweite Jahr** Nachwuchs. Darum wiegt jedes getötete Weibchen schwer.
+   - Frage: Wie oft bekommt ein Kreuzotter-Weibchen bei uns meist Junge?
+   - ✔ nur etwa jedes zweite Jahr · ✘ jeden Monat · ✘ dreimal im Sommer
+2. Sie ist ein **Lauerjäger**: beißen, loslassen, warten und der geschwächten Beute **hinterherzüngeln**, vor allem Mäuse, Frösche und Eidechsen. Beim **Verteidigungsbiss** gibt sie oft nur **wenig oder gar kein Gift** ab. Trotzdem muss jeder Biss zum Arzt, denn man sieht es nicht sofort.
+   - Frage: Ein Biss tut kaum weh. Heißt das, es ist kein Gift in der Wunde?
+   - ✔ Nicht sicher, darum muss jeder Biss ärztlich abgeklärt werden. · ✘ Ja, dann ist nie Gift in der Wunde. · ✘ Ja, wenn die Schlange klein war.
+3. Sie ist **stark gefährdet** und wandert zwischen Winterquartier und Sommerplatz oft bis zu **einem Kilometer**. Entwässerte Moore, zuwachsende Lichtungen und **Straßen** dazwischen nehmen ihr den Lebensraum.
+   - Frage: Warum schaden Straßen der Kreuzotter besonders?
+   - ✔ weil sie zwischen Winterquartier und Sommerplatz wandern muss · ✘ weil sie auf Asphalt Nester baut · ✘ weil sie Autos für Beute hält
 
-Quellen: Rote-Liste-Zentrum, Rote Liste der Reptilien Deutschlands (2020), Steckbrief „Kreuzotter“ (stark gefährdet); Utopia „Kreuzotter: giftig und vom Aussterben bedroht“; NLWKN Niedersachsen „Besonders geschützte Tier- und Pflanzenarten“ (alle europäischen Reptilien besonders geschützt); NABU/DGHT (besonders geschützt); bussgeldkatalog.org „Wild lebendes Reptil fangen, verletzen oder töten“; DGHT, Faltblatt „Schlangen“; t-online „Haben Schlangen Ohren?“.
+Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; Wikipedia „Kreuzotter“; Rote-Liste-Zentrum, Steckbrief „Kreuzotter“ (2020)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Wer in Mooren, Heiden oder auf Lichtungen wandert, trägt **feste, hohe Schuhe** und **lange Hosen**. **Nicht in Gebüsch, Steinhaufen oder Holzstapel greifen**, und nicht barfuß durch hohes Gras laufen.
-   - Frage: Wie schützt du dich im Moor vor einem Kreuzotterbiss?
-   - ✔ feste, hohe Schuhe und lange Hosen tragen · ✘ barfuß laufen, damit man leiser ist · ✘ in Steinhaufen nach Schlangen suchen
-2. Siehst du eine Kreuzotter: **stehen bleiben**, **keine hastigen Bewegungen** und dann **langsam zurückgehen**. Aus etwa **zwei Metern** Abstand kann man sie ruhig ansehen. **Nie anfassen und nie angreifen.**
-   - Frage: Vor dir liegt eine Kreuzotter auf dem Weg. Was tust du?
-   - ✔ stehen bleiben und langsam zurückgehen · ✘ schnell darüber springen · ✘ sie mit einem Stock wegschleudern
-3. Wird ein **Hund** gebissen, meist in Schnauze oder Pfote: **sofort zum Tierarzt**. Den Hund ruhig halten, große Hunde wenn nötig **tragen**. Mit richtiger Behandlung überleben die meisten Hunde, ohne Behandlung kann ein Biss tödlich sein.
+1. Nach einem Biss hilft es dem Arzt, wenn du die **Uhrzeit** und den Verlauf der Beschwerden **aufschreibst**. Ringe und Uhr ab, Glied ruhig halten. Bei Atemnot, Schwellung von Zunge oder Hals, Schwindel: sofort **112**. Ein **Gegengift** gibt es, der Arzt entscheidet je nach Schwere.
+   - Frage: Was hilft dem Arzt nach einem Schlangenbiss besonders?
+   - ✔ die notierte Uhrzeit und der Verlauf der Beschwerden · ✘ eine abgebundene Bissstelle · ✘ eine getötete Schlange in der Tasche
+2. Im Kreuzottergebiet: **hohe Schuhe, lange Hosen**, nicht blind in Stein- und Holzhaufen greifen. Siehst du eine, **stehen bleiben** und **langsam zurückgehen**, aus etwa **zwei Metern** kann man sie ansehen. Wird der **Hund** gebissen (meist Schnauze oder Pfote): ruhig halten, wenn möglich **tragen**, sofort zum Tierarzt.
    - Frage: Dein Hund wurde von einer Kreuzotter gebissen. Was tust du?
-   - ✔ ihn ruhig halten und sofort zum Tierarzt bringen · ✘ abwarten, ob die Schwellung weggeht · ✘ ihn zum Abkühlen in einen Bach laufen lassen
+   - ✔ ihn ruhig halten, wenn möglich tragen und sofort zum Tierarzt · ✘ ihn rennen lassen, damit das Gift abgebaut wird · ✘ abwarten, ob die Schwellung weggeht
+3. Wer eine Wiese oder ein Stück Heide pflegt, **mäht statt zu mulchen** und lässt mindestens **15 cm** stehen. So werden Schlangen seltener verletzt. Auch Mäusegift hat dort nichts zu suchen, es nimmt ihr die Beute.
+   - Frage: Wie mäht man in einem Kreuzottergebiet schonend?
+   - ✔ mähen statt mulchen und mindestens 15 cm stehen lassen · ✘ so kurz wie möglich mulchen · ✘ alle Steinhaufen mit wegräumen
 
-Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“ (Schutz, Verhalten, Haustiere); Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“ (aus 2 m beobachten, nie angreifen); Veterinärmedizinische Universität Wien, „Tipps fürs Tier: Erste Hilfe bei Hunden“ (2023); Tierärztliche Praxis Kleintiere 2015; 43(04): 221–230 (Kreuzotterbiss beim Hund); ARAG „Erste Hilfe beim Hund“ (Transport).
+Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“; Veterinärmedizinische Universität Wien, „Erste Hilfe bei Hunden“ (2023); ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher hieß es: **Gift aussaugen** oder die Bissstelle **einschneiden**. Das ist ein **gefährlicher Irrtum**. Aussaugen holt kein Gift heraus, Schneiden bringt **Keime** in die Wunde und macht den Schaden größer.
-   - Frage: Was hältst du vom alten Rat, das Gift auszusaugen?
-   - ✔ Das ist ein Irrtum: Es hilft nicht und schadet. · ✘ Das ist die beste Erste Hilfe. · ✘ Man soll das Gift aussaugen und schlucken.
-2. Auch **Abbinden** und **Alkohol** sind alte Mittel, die man heute **nicht mehr empfiehlt**: kein Abbinden, kein Schnaps zum Trinken und kein Alkohol auf die Wunde. ⚠ Einzelne ärztliche Quellen nennen ein lockeres Abbinden. Im Zweifel fragt man den **Giftnotruf**, er berät rund um die Uhr.
-   - Frage: Was rät man heute nach einem Kreuzotterbiss nicht mehr?
-   - ✔ Abbinden und Alkohol · ✘ ruhig bleiben · ✘ den Notruf wählen
-3. Ein alter Wandererrat: **fest auftreten** oder mit dem **Stock auf den Boden klopfen**. Das stimmt meist, denn Schlangen spüren die Erschütterung und fliehen. Ein **sicherer Schutz** ist es aber nicht. Wegen der Verwechslung wurde die harmlose Schlingnatter übrigens jahrhundertelang erschlagen.
+1. Alte Ratschläge: Gift **aussaugen**, Wunde **einschneiden**, **abbinden**, **Schnaps** trinken. **Alles falsch**: Es hilft nicht oder schadet. ⚠ Einzelne ärztliche Quellen nennen ein lockeres Abbinden. Im Zweifel berät der **Giftnotruf** rund um die Uhr.
+   - Frage: Welcher alte Rat hilft nach einem Kreuzotterbiss wirklich?
+   - ✔ keiner davon: ruhig halten und Hilfe rufen · ✘ das Gift kräftig aussaugen · ✘ die Wunde aufschneiden
+2. „**Höllenotter**“ und „**Kupferotter**“ hielt man früher für eigene Schlangen. Es sind **Kreuzottern** in Schwarz oder Kupferrot, **ohne sichtbares Zickzack** bei der schwarzen. Sie sind genauso giftig. In manchen Gegenden ist mehr als die Hälfte schwarz.
+   - Frage: Was ist eine „Höllenotter“?
+   - ✔ eine ganz schwarze Kreuzotter, bei der man das Zickzack kaum sieht · ✘ eine harmlose Blindschleiche · ✘ eine eingeschleppte Tropenschlange
+3. Ein alter Wandererrat: **fest auftreten** oder mit dem **Stock klopfen**. Schlangen spüren die Erschütterung und **fliehen meist**. Ein sicherer Schutz ist es aber nicht.
    - Frage: Was bringt es, auf dem Weg fest aufzutreten?
    - ✔ Schlangen spüren das und fliehen meist, sicher ist es aber nicht. · ✘ Es lockt Schlangen an. · ✘ Gar nichts, Schlangen spüren nichts.
 
-Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“ (nicht abbinden, nicht einschneiden, nicht aussaugen, kein Alkohol); derStandard „Schlangengift aussaugen? Besser nicht“ (Österreichisches Rotes Kreuz); Bayerisches Ärzteblatt 12/2019 (lockeres Abbinden als Einzelmeinung); Utopia „Schlangenbiss: Das solltest du tun“ (Wanderstock, festes Auftreten); Land Niederösterreich „Heimische Schlangen“ (Flucht durch Bodenerschütterung); DGHT, Faltblatt „Schlangen“ (Verfolgung der Schlingnatter).
+Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“; derStandard „Schlangengift aussaugen? Besser nicht“; Bayerisches Ärzteblatt 12/2019; Wikipedia „Kreuzotter“; Land Niederösterreich „Heimische Schlangen“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Gib weiter: **Schlangen nie töten.** Die Kreuzotter beißt nur, wenn man ihr zu nahe kommt. Wer eine Schlange erschlägt, trifft dabei oft die **harmlose Schlingnatter**, die selbst gefährdet ist.
-   - Frage: Warum soll man Schlangen nie erschlagen?
-   - ✔ Sie sind geschützt, und oft trifft es die harmlose Schlingnatter. · ✘ Weil sie sonst schneller wachsen. · ✘ Weil man sie lieber essen soll.
-2. Die Kreuzotter braucht **nasse Moore**, **offene Heiden** und **sonnige Lichtungen** mit Verstecken wie **Totholz und Steinhaufen**. Moore nicht entwässern und solche Plätze nicht aufräumen, das hilft ihr am meisten.
-   - Frage: Was hilft der Kreuzotter am meisten?
-   - ✔ nasse Moore und sonnige Lichtungen mit Verstecken erhalten · ✘ alle Steinhaufen und Totholz wegräumen · ✘ Moore trockenlegen
-3. Kindern erklärt man: Eine Schlange sehen heißt **stehen bleiben, Abstand halten** und einem **Erwachsenen Bescheid sagen**. Nie anfassen, auch nicht mit einem Stock.
-   - Frage: Was soll ein Kind tun, das eine Schlange sieht?
-   - ✔ stehen bleiben, Abstand halten und einem Erwachsenen Bescheid sagen · ✘ sie fangen und mitbringen · ✘ einen Stein nach ihr werfen
+1. Die kleinen **Schuppen auf dem Kopf** sind bei jeder Kreuzotter anders angeordnet, wie ein **Fingerabdruck**. Fachleute erkennen so einzelne Tiere auf Fotos wieder. Die **Ringelnatter** hat dagegen **neun große** Kopfschilde.
+   - Frage: Woran erkennen Fachleute eine einzelne Kreuzotter wieder?
+   - ✔ an der Anordnung der Kopfschuppen · ✘ an der Länge der Zunge · ✘ an einem angeklebten Halsband
+2. Schutzprogramme schaffen **lichte Wälder**, halten Wegränder und Waldwiesen offen und bauen **Winterquartiere** aus Wurzelstöcken und Steinhaufen an Südhängen. Im Fichtelgebirge wuchs so ein Bestand von **9 auf 30** Tiere.
+   - Frage: Was hilft einer Kreuzotter-Population nachweislich?
+   - ✔ offene, sonnige Flächen und Winterquartiere aus Wurzeln und Steinen · ✘ dicht gepflanzte, dunkle Fichten · ✘ aufgeräumte Wege ohne Steine und Holz
+3. Die Kreuzotter ist **besonders geschützt**: **nicht fangen, nicht verletzen, nicht töten**, sonst drohen hohe Bußgelder. Wer eine Schlange erschlägt, trifft oft die **harmlose Schlingnatter**. Sie kann über **25 Jahre** alt werden.
+   - Frage: Darfst du eine Schlange im Garten erschlagen?
+   - ✔ Nein, alle heimischen Schlangen sind geschützt. · ✘ Ja, wenn sie ein Zickzack hat. · ✘ Ja, aber nur im Frühjahr.
 
-Quellen: DGHT, Broschüre und Kinderbroschüre „Kreuzotter, Reptil des Jahres 2024“; Bayerisches Landesamt für Umwelt, Artenhilfsprogramm Kreuzotter; ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; Utopia „Kreuzotter: giftig und vom Aussterben bedroht“ (austrocknende Moore, fehlende Lichtungen); Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“.
+Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; NLWKN Niedersachsen „Besonders geschützte Tier- und Pflanzenarten“; NABU „Die Kreuzotter im Porträt“
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

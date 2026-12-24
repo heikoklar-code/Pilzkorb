@@ -41,55 +41,55 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 �
 Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 (gelbe Flecken der Larven); BUND Naturschutz, „Feuersalamander Handsteckbrief“ (Larven ähneln Molchlarven); Spektrum Lexikon der Biologie „Schwanzlurche“ (Molche mit seitlich abgeflachtem Schwanz, Salamander drehrund); Bezirksregierung Arnsberg, Infoblatt „Salamanderpest“ (2023); HLNUG Hessen, Artenschutzprojekt Feuersalamander (Hautläsionen, Fotos, Meldung).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die **Salamanderpest** ist eine Hautkrankheit durch den Pilz **Bsal**. Er wurde sehr wahrscheinlich mit dem **Handel lebender Amphibien aus Ostasien** eingeschleppt und ist in Europa seit etwa **2010** bekannt. Befallene Feuersalamander **sterben fast alle** innerhalb von Tagen bis wenigen Wochen. In den Niederlanden hat er die Bestände fast ausgelöscht.
-   - Frage: Was ist die Salamanderpest?
-   - ✔ eine tödliche Hautkrankheit durch einen eingeschleppten Pilz · ✘ eine harmlose Erkältung im Winter · ✘ ein Gift, das Salamander selbst herstellen
-2. In Deutschland ist die Salamanderpest vor allem in der **Eifel** und im **Ruhrgebiet** verbreitet, aber auch in **Bayern** und anderen Gegenden nachgewiesen. Der Pilz befällt nur **Schwanzlurche**, also Salamander und Molche. Für **Menschen** ist er **ungefährlich**. Aber **Menschen verschleppen ihn**: an Schuhen, Reifen, Angelzeug und an nassen Hundepfoten.
-   - Frage: Wie kommt die Salamanderpest von einem Bach zum nächsten?
-   - ✔ auch an Schuhen, Ausrüstung und Hundepfoten von Menschen · ✘ nur durch den Wind über die Berge · ✘ gar nicht, sie bleibt immer an einem Ort
-3. Deutschland ist ein **Verbreitungsschwerpunkt** des Feuersalamanders. Ein bedeutender Teil aller Feuersalamander der Welt lebt hier. Darum trägt Deutschland eine **besondere Verantwortung** für ihn. Auf der Roten Liste steht er bundesweit auf der **Vorwarnliste**, in Bayern gilt er schon als **gefährdet**.
-   - Frage: Warum trägt Deutschland eine besondere Verantwortung für den Feuersalamander?
-   - ✔ weil ein großer Teil aller Feuersalamander der Welt hier lebt · ✘ weil er nur in Zoos überlebt · ✘ weil er bei uns erst neu eingewandert ist
+1. Die Paarung ist an Land, meist im Sommer. Das Weibchen kann den **Samen mehrere Jahre speichern** und so auch ohne neuen Partner Nachwuchs bekommen. Die Larven trägt es etwa **8 bis 9 Monate** und setzt dann durchschnittlich **rund 30** ins Wasser.
+   - Frage: Warum kann ein Weibchen auch ohne neuen Partner Larven bekommen?
+   - ✔ Es kann den Samen mehrere Jahre im Körper speichern. · ✘ Es wechselt im Winter das Geschlecht. · ✘ Die Larven entstehen von allein im Bachwasser.
+2. Die **Salamanderpest** (Pilz **Bsal**, mit dem Tierhandel aus Asien eingeschleppt) zerfrisst die Haut: runde, **schwarz umrandete** Wunden und Geschwüre. Am Anfang sieht man oft **nichts**, der Tod folgt meist nach **12 bis 18 Tagen**. Sicher nachweisen kann man ihn nur im Labor mit einem **Hautabstrich**.
+   - Frage: Warum reicht ein Blick nicht, um einen Salamander für gesund zu erklären?
+   - ✔ Am Anfang sind oft noch keine Wunden zu sehen. · ✘ Kranke Salamander werden unsichtbar. · ✘ Die Pest befällt nur die Zunge.
+3. **Frösche und Kröten** können den Pilz wohl auf der Haut tragen, **ohne krank zu werden**. Außerdem bildet er **Dauersporen**, die lange in Boden und Wasser überleben. Darum ist er nach einem Ausbruch kaum wieder loszuwerden.
+   - Frage: Warum ist die Salamanderpest so schwer wieder loszuwerden?
+   - ✔ Frösche können sie unbemerkt tragen, und Dauersporen überleben lange. · ✘ Sie lebt nur in der Luft und fliegt immer weiter. · ✘ Sie wird jedes Jahr neu eingeschleppt, weil der Pilz sofort stirbt.
 
-Quellen: AGES Österreich „Chytridiomykose: Infektion mit Batrachochytrium salamandrivorans“ (Herkunft Ostasien); Deutscher Bundestag, Drucksache 18/8338 (Amphibienhandel, Niederlande); NABU „Salamanderfresser“ (seit 2010 bekannt, Tod nach wenigen Tagen); Böning u. a. 2024, Zeitschrift für Feldherpetologie „Übersicht Bsal“ (88 % der Ausbrüche in Deutschland); Universität Trier „Der Kampf gegen die Salamanderpest“; Bezirksregierung Arnsberg, Infoblatt „Salamanderpest“ (nur Schwanzlurche, keine Gefahr für Menschen); LANUV NRW, Arbeitsblatt 60; Rote-Liste-Zentrum, Steckbrief „Feuersalamander“ (Vorwarnliste, in hohem Maße verantwortlich); NABU „Feuersalamander gilt in Bayern als gefährdet“.
+Quellen: Wikipedia „Feuersalamander“; AGES Österreich „Chytridiomykose: Infektion mit Batrachochytrium salamandrivorans“; NABU „Salamanderpest“; Deutscher Bundestag, Drucksache 18/8338 (Amphibienhandel)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Im Salamanderwald gilt: **auf den Wegen bleiben**, **Bäche, Ufer und Pfützen nicht betreten** und den **Hund an der Leine** führen. Hunde nicht in Bäche und Tümpel laufen lassen.
-   - Frage: Wie verhältst du dich in einem Wald mit Feuersalamandern?
-   - ✔ auf den Wegen bleiben und den Hund nicht in Bäche lassen · ✘ quer durch den Bach waten, um Larven zu suchen · ✘ den Hund frei an den Quellen spielen lassen
-2. **Schuhe putzen** hilft gegen die Salamanderpest: Nach dem Waldbesuch grob mit **Wasser und Bürste** reinigen und **gut trocknen lassen**. Wer zwischen Bächen oder Gebieten wechselt, **desinfiziert** sie zusätzlich, zum Beispiel mit **70-prozentigem Alkohol**, der einige Minuten einwirken muss.
-   - Frage: Was tust du nach einer Wanderung an Salamanderbächen mit deinen Schuhen?
-   - ✔ abbürsten, trocknen und beim Gebietswechsel desinfizieren · ✘ gleich im nächsten Bach abspülen · ✘ nichts, Schuhe tragen keine Keime
-3. Kranke oder tote Feuersalamander und Molche **meldet** man der **Naturschutzbehörde** oder dem Artenschutzprojekt des Landes, am besten mit **Fotos und genauem Fundort**. Auch Sichtungen von gesunden Tieren und Larven helfen den Fachleuten. ⚠ Die Meldestelle ist je nach Bundesland verschieden.
-   - Frage: Wem meldest du einen kranken Feuersalamander?
-   - ✔ der Naturschutzbehörde oder dem Artenschutzprojekt des Landes · ✘ niemandem, das ist Privatsache · ✘ dem Fundbüro
+1. Im Salamanderwald gilt: **auf den Wegen bleiben**, nicht in Quellbäche und Tümpel steigen, den **Hund an der Leine** und aus dem Wasser halten. Kranke oder tote Tiere **nicht anfassen**, sondern mit **Foto und Fundort** der Naturschutzbehörde oder dem Artenschutzprojekt melden.
+   - Frage: Du siehst im Bach einen Salamander mit Geschwüren. Was tust du?
+   - ✔ nicht anfassen, fotografieren und mit Fundort melden · ✘ herausholen und im nächsten Teich aussetzen · ✘ mit nach Hause nehmen und gesund pflegen
+2. An Stiefeln wandert der Pilz mit. Zuerst den **Schlamm abbürsten**, dann desinfizieren, zum Beispiel mit **70-prozentigem Alkohol** (mehrere Minuten), und **gut trocknen**. Fachleute nehmen **Virkon S** oder mindestens **60 °C** für 5 Minuten, und niemals direkt am Gewässer.
+   - Frage: Wie machst du Gummistiefel nach einem Gang an Salamanderbächen keimfrei?
+   - ✔ Schlamm abbürsten, dann mit 70-prozentigem Alkohol desinfizieren · ✘ kurz im nächsten Bach abspülen · ✘ nass in den Kofferraum stellen
+3. Das Fleckenmuster ist so **einmalig wie ein Fingerabdruck**. Ein Foto **von oben** auf den Rücken zeigt Fachleuten, ob es dasselbe Tier wie früher ist. So lässt sich verfolgen, wer überlebt, **ohne das Tier zu fangen**.
+   - Frage: Wozu ist ein Foto vom Rücken eines Feuersalamanders gut?
+   - ✔ Man erkennt das einzelne Tier am Muster wieder. · ✘ Man liest daraus ab, ob er giftig ist. · ✘ Man kann damit die Wassertemperatur messen.
 
-Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ (Wege, Hunde, Gewässer meiden, Schuhe säubern und trocknen, Totfunde melden) und „Desinfektionsanleitung“ (2024, Ethanol 70 %, mindestens 3 Minuten); Bayerisches Landesamt für Umwelt, Hygieneprotokoll; Bezirksregierung Arnsberg, Infoblatt „Salamanderpest“ (2023); Stadt Dortmund „Salamanderpest“.
+Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desinfektionsanleitung“ (2024); NABU „Salamanderpest“ (Hygiene); AGES Österreich „Chytridiomykose“; DGHT, Broschüre „Feuersalamander 2016“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher glaubte man, Feuersalamander seien **tödlich giftig** und ein Salamander im **Brunnen** mache das Wasser giftig. **Prüfung:** Für die Haut des Menschen ist das Gift **harmlos**, es reizt nur Augen und Schleimhäute. Gefährlich ist es vor allem für **Tiere**, die ihn ins Maul nehmen. Ein Salamander im Brunnen setzt dort eher seine Larven ab.
-   - Frage: Was ist am alten Glauben dran, Feuersalamander seien für Menschen tödlich giftig?
-   - ✔ Nichts: Für unsere Haut ist das Gift harmlos, es reizt nur Augen und Schleimhäute. · ✘ Er stimmt: Schon eine Berührung ist tödlich. · ✘ Er stimmt: Salamander vergiften jeden Brunnen.
-2. Der Name kommt vom alten Glauben, der Salamander könne **im Feuer leben**. Die wahre Erklärung: Er versteckt sich gern in **feuchtem Holz**. Wurde solches Holz verbrannt, krochen manchmal Salamander heraus. Darum gilt bis heute: **Holz aus dem Wald und Holzstapel** am Waldrand vor dem Umschichten und Verfeuern **ansehen**.
+1. Früher glaubte man, Salamander seien tödlich giftig, vergifteten **Brunnen** und töteten sogar mit dem **Atem**. **Prüfung:** Das Hautgift reizt beim Menschen vor allem **Augen und Schleimhäute**, der Atem tut nichts. Gefährlich ist es für Tiere, die ihn ins Maul nehmen. In Brunnen setzt das Weibchen eher **Larven** ab.
+   - Frage: Was ist am alten Glauben vom brunnenvergiftenden Salamander dran?
+   - ✔ Nichts Wahres: Im Brunnen setzt er eher seine Larven ab. · ✘ Er stimmt, ein Salamander macht jeden Brunnen tödlich. · ✘ Er stimmt, aber nur, wenn der Salamander singt.
+2. Der Name „Feuer“-Salamander kommt vom Glauben, er könne **im Feuer leben** oder es sogar löschen. Die Erklärung: Er versteckt sich gern in **feuchtem Holz** und kroch beim Verbrennen heraus. Darum heute noch: **Holzstapel am Waldrand ansehen**, bevor das Holz in den Ofen wandert.
    - Frage: Warum schaust du einen Holzstapel am Waldrand an, bevor du das Holz verfeuerst?
    - ✔ Weil sich Feuersalamander gern in feuchtem Holz verstecken. · ✘ Weil Salamander Holz zum Brennen bringen. · ✘ Weil Salamander das Holz schneller trocknen.
-3. Eine alte Regel heißt: **„Regenwetter ist Salamanderwetter.“** Das stimmt: In milden, nassen Nächten sind besonders viele Salamander auf **Waldwegen und Straßen** unterwegs. Wer dann im Wald geht oder fährt, ist **langsam** und schaut auf den Boden.
+3. **„Regenwetter ist Salamanderwetter.“** Das stimmt: In milden, nassen Nächten sind besonders viele auf **Waldwegen und Straßen** unterwegs. Dann geht und fährt man dort **langsam** und schaut auf den Boden.
    - Frage: Wann musst du auf Waldwegen besonders auf Feuersalamander achten?
    - ✔ in milden, regnerischen Nächten · ✘ an trockenen Sommermittagen · ✘ bei starkem Frost
-   
-Quellen: DGHT, Broschüre „Feuersalamander 2016“ (alte Vorstellungen: Überleben im Feuer, Gift, Brunnen); Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg 18 (Tiere ins Feuer geworfen); studyflix „Feuersalamander“ (Verstecke in feuchtem Holz); Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 (Larven auch in Brunnen, Aktivität bei Regen, Straßenverkehr als Gefahr); Bayerisches Landesamt für Umwelt „Feuersalamander“; waldwissen.net „Der Feuersalamander“ (größter Teil nachts bei Regen unterwegs).
+
+Quellen: DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58; Bayerisches Landesamt für Umwelt „Feuersalamander“; studyflix „Feuersalamander“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Keine Fische** in Quellbäche und kleine Waldtümpel setzen. Die Larven des Feuersalamanders brauchen **Bäche ohne Raubfische**, sonst werden sie gefressen.
-   - Frage: Warum setzt man keine Fische in einen Quellbach mit Salamanderlarven?
-   - ✔ weil die Fische die Larven fressen · ✘ weil die Fische dort frieren · ✘ weil Salamander Fische jagen
-2. Feuersalamander brauchen **naturnahe Laubwälder** mit **Totholz**, **Quellen** und sauberen, beschatteten **Bächen**. Quellen nicht zuschütten oder in Rohre fassen, und Totholz liegen lassen.
-   - Frage: Was braucht der Feuersalamander zum Leben?
-   - ✔ feuchte Laubwälder mit Totholz und sauberen Quellbächen · ✘ trockene Nadelwälder ohne Wasser · ✘ Gartenteiche mit Goldfischen
-3. Gib weiter: **Salamander und Molche nie anfassen** und **nie mitnehmen**, auch nicht in den eigenen Garten. Jedes Tier, das umgesetzt wird, kann die Salamanderpest in ein neues Gebiet tragen.
-   - Frage: Darfst du einen Feuersalamander mit in deinen Garten nehmen?
-   - ✔ Nein, nie mitnehmen, er könnte die Salamanderpest verbreiten. · ✘ Ja, dort ist er sicherer. · ✘ Ja, wenn du ihn vorher wäschst.
+1. Fachleute überwachen Bestände über die **Larven**: Sie gehen tagsüber im Frühjahr einen **100 Meter** langen Bachabschnitt **gegen die Strömung** ab, etwa **45 Minuten** lang, **dreimal** im Jahr. So werden die Zahlen von Jahr zu Jahr vergleichbar.
+   - Frage: Wie zählen Fachleute Salamander, um Bestände zu vergleichen?
+   - ✔ Sie zählen Larven auf einer festen Bachstrecke, mehrmals im Jahr. · ✘ Sie fangen alle erwachsenen Tiere im Wald ein. · ✘ Sie zählen die Rufe in der Nacht.
+2. Die Larven brauchen **Bäche ohne ausgesetzte Fische**, sie fressen Bachflohkrebse und Insektenlarven. Wird das Futter knapp und sind es viele, **fressen Larven sogar einander**. Also: **keine Fische** in Quellbäche und Waldtümpel setzen, Quellen nicht in Rohre fassen, Totholz liegen lassen.
+   - Frage: Was schadet den Salamanderlarven besonders?
+   - ✔ Fische, die jemand in den Quellbach setzt · ✘ Totholz am Ufer · ✘ Bachflohkrebse im Wasser
+3. Salamander und Molche **nie mitnehmen oder umsetzen**, auch nicht in den eigenen Garten: Jedes versetzte Tier kann die Salamanderpest in ein neues Gebiet tragen. Ein Tier kann über **20 Jahre** alt werden und bleibt seinem Versteck und seinem Bach treu.
+   - Frage: Warum setzt man Feuersalamander nicht in ein anderes Gebiet um?
+   - ✔ Er kann die Pest verschleppen und gehört an seinen angestammten Platz. · ✘ Er wird dort sofort unsichtbar. · ✘ Er stirbt nach einem Tag an Heimweh.
 
-Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 (raubfischfreie Bäche, Waldrodung als Gefahr); waldwissen.net „Minidrache im Buchenwald“; LANUV NRW, Arbeitsblatt 60 „Landeskonzept zum Umgang mit dem Chytridpilz Bsal“ (Verbreitung durch Tiere und Menschen); HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“; LUBW Baden-Württemberg, Naturschutz-Info 1/2016 „Feuersalamander“ (Salamander und Molche nicht berühren).
+Quellen: LANUK NRW, „Erfassungsbogen vereinfachtes Larvenmonitoring“; DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58; LANUV NRW, Arbeitsblatt 60; AGES Österreich „Chytridiomykose“
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

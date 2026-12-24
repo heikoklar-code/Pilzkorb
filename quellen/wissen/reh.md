@@ -41,55 +41,55 @@ Quellen: Deutsche Wildtier Stiftung; Wikipedia „Reh“.
 Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström: Tierspuren.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Nur der Bock trägt ein **Gehörn**, so heißt es beim Reh. Er **wirft es jeden Herbst ab** (Oktober und November), und im Winter wächst ein neues unter einer pelzigen Haut, dem **Bast**. Im Frühjahr reibt er den Bast an jungen Bäumen ab. Das heißt **Fegen** und schadet den Bäumchen, weil die Rinde verletzt wird.
-   - Frage: Was passiert jedes Jahr mit dem Gehörn des Rehbocks?
-   - ✔ Es fällt ab, und ein neues wächst nach. · ✘ Es wächst ein Leben lang weiter. · ✘ Es wird im Winter weich und lila.
-2. Rehe paaren sich im Hochsommer. Das Junge **ruht dann monatelang** und wächst erst ab Dezember weiter. So kommt es im Mai zur Welt, wenn es genug Futter gibt. Das nennt man **Keimruhe**.
-   - Frage: Warum kommen Rehkitze im Mai zur Welt, obwohl die Paarung im Sommer ist?
-   - ✔ Das Junge ruht monatelang und wächst erst ab Dezember weiter. · ✘ Rehe sind über zwei Jahre schwanger. · ✘ Die Kitze schlafen bis Mai im Ei.
-3. Rehe fressen gern **Knospen und junge Triebe**. Darum schützt man junge Bäume mit Zäunen oder Hüllen vor dem **Verbiss**.
-   - Frage: Warum stehen um junge Bäume oft Zäune?
-   - ✔ damit Rehe die Knospen nicht abfressen · ✘ damit die Bäume nicht umfallen · ✘ damit Kinder nicht hinaufklettern
+1. Nur der Bock trägt ein **Gehörn**. Er **wirft es im Herbst ab**, das neue wächst **im Winter** unter einer pelzigen Haut (**Bast**), die er im Frühjahr an Bäumchen abreibt (**Fegen**). Eine gefundene Stange darfst du ohne Erlaubnis des Jägers **nicht mitnehmen**, das kann Wilderei sein.
+   - Frage: Darfst du eine abgeworfene Stange aus dem Wald mitnehmen?
+   - ✔ Nein, nicht ohne Erlaubnis des Jagdberechtigten. · ✘ Ja, sie gehört immer dem Finder. · ✘ Ja, aber nur im Winter.
+2. Paarung ist im **Hochsommer**, doch der Keim **ruht** und entwickelt sich erst ab **Dezember** weiter. So kommen die Kitze im **Mai und Juni** zur Welt, wenn es das beste Futter gibt.
+   - Frage: Warum kommen Kitze erst im Mai oder Juni, obwohl die Paarung im Sommer ist?
+   - ✔ Der Keim ruht und entwickelt sich erst ab Dezember weiter. · ✘ Rehe sind über zwei Jahre trächtig. · ✘ Die Kitze schlafen bis Mai im Ei.
+3. Rehe haben für ihre Größe einen **kleinen Pansen** (Gärmagen). Sie können nicht viel Grobes verdauen und **picken das Beste heraus**: Knospen, Kräuter, junge Triebe. Darum fressen sie gezielt an jungen Bäumen.
+   - Frage: Warum fressen Rehe so gern Knospen und junge Triebe?
+   - ✔ Ihr kleiner Pansen braucht leicht verdauliches Futter. · ✘ Sie können kein Wasser trinken und holen es aus Holz. · ✘ Knospen machen ihr Gehörn weiß.
 
-Quellen: NABU „Das Reh im Porträt“; Schutzgemeinschaft Deutscher Wald, Tierfaltblatt „Reh“; Deutscher Jagdverband, Unterrichtsbaustein „Rehwild“.
+Quellen: Wikipedia „Reh“; NABU „Das Reh im Porträt“; Schutzgemeinschaft Deutscher Wald, Tierfaltblatt „Reh“; Deutscher Jagdverband, Unterrichtsbaustein „Rehwild“; Bundesjagdgesetz § 1
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Rehfleisch heißt **Wildbret**. Es ist sehr mager und kommt aus der Gegend. Der Jäger bringt es zum Beispiel zum Fleischer oder verkauft es selbst.
-   - Frage: Wie nennt man das Fleisch von Wildtieren?
-   - ✔ Wildbret · ✘ Waldschinken · ✘ Grünfleisch
-2. Ein abgeworfenes Gehörn im Wald darf sich in vielen Bundesländern nur der **Jäger** des Gebiets nehmen. Wer es ohne Erlaubnis mitnimmt, kann sich wegen Jagdwilderei strafbar machen. ⚠ Die Regeln stehen in den Landesjagdgesetzen.
-   - Frage: Darfst du ein abgeworfenes Gehörn aus dem Wald mitnehmen?
-   - ✔ Nein, nicht ohne Erlaubnis des Jägers. · ✘ Ja, es gehört immer dem Finder. · ✘ Ja, aber nur im Winter.
-3. Vor dem Mähen suchen Landwirte und Helfer die Wiesen **nach Kitzen ab**, heute oft mit einer Drohne mit Wärmebild. So werden jedes Jahr viele Kitze gerettet. Gefundene Kitze tragen die Helfer nur mit Handschuhen und einem dicken Büschel Gras aus der Wiese, damit kein Menschengeruch an ihnen bleibt.
-   - Frage: Wie retten Landwirte Kitze vor dem Mähen?
-   - ✔ Sie suchen die Wiese vorher ab, zum Beispiel mit einer Drohne. · ✘ Sie mähen besonders schnell. · ✘ Sie mähen nur nachts.
+1. Rehfleisch (**Wildbret**) ist mager. Frag den Jäger nach der Munition: **Bleisplitter** können bis **40 cm** um den Schusskanal stecken, Wegschneiden reicht nicht. **Kinder bis 7, Schwangere und Frauen mit Kinderwunsch** sollten mit Blei erlegtes Wild möglichst nicht essen.
+   - Frage: Was fragst du beim Kauf von Rehfleisch, wenn Kinder mitessen?
+   - ✔ ob bleifrei geschossen wurde · ✘ ob das Reh männlich war · ✘ ob es bei Vollmond erlegt wurde
+2. Ein **einsames Kitz** ist meist **nicht verlassen**: Die Mutter legt es ab und kommt nur zum Säugen. **Nicht anfassen**, Hund an die Leine, weggehen. Nur wenn es verletzt oder krank ist, rufst du **Jäger oder Polizei**.
+   - Frage: Du findest ein Kitz allein im Gras. Was tust du?
+   - ✔ nicht anfassen und leise weggehen · ✘ mitnehmen und mit Kuhmilch füttern · ✘ streicheln, damit es nicht friert
+3. **Kitzrettung mit Drohne** gelingt am besten **zwischen 4 und 8 Uhr**, wenn das Kitz viel wärmer ist als die Wiese. Helfer tragen es mit **Handschuhen und Grasbüscheln** in eine luftige Kiste am Rand und lassen es **gleich nach dem Mähen** wieder frei. Weglaufen würde es in den ersten zwei Wochen nicht, es **drückt sich** ins Gras.
+   - Frage: Warum sucht man Kitze mit der Wärmebild-Drohne früh am Morgen?
+   - ✔ Dann hebt sich die Körperwärme am deutlichsten von der Wiese ab. · ✘ Dann rufen die Kitze am lautesten. · ✘ Dann stehen sie aufrecht und winken.
 
-Quellen: Bundesjagdgesetz § 1 (Aneignungsrecht); Deutsche Wildtier Stiftung „Kitzrettung“.
+Quellen: Bundesinstitut für Risikobewertung (BfR), „Fragen und Antworten zum Verzehr von Wild, das mit bleihaltiger Munition geschossen wurde“; Deutsche Wildtier Stiftung, Ratgeber „Erste Wildtierhilfe“; Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie, „Drohneneinsatz zur Wildtierrettung“ (2025)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Am **Vorabend des Mähens**, höchstens ein bis zwei Tage vorher, stellt man Scheuchen in die Wiese, zum Beispiel Stangen mit Knistertüten oder Flatterband. Die Unruhe soll die Ricke dazu bringen, die Wiese mit ihrem Kitz zu verlassen. Stehen die Scheuchen länger, **gewöhnen sich die Rehe daran**. Allein reicht das oft nicht. Am sichersten ist es, die Wiese zusätzlich direkt vor dem Mähen abzusuchen.
+1. **Am Vorabend des Mähens**, höchstens ein bis zwei Tage vorher, stellt man **Scheuchen** auf, etwa Stangen mit Knistertüten. Die Ricke soll ihr Kitz wegholen. Stehen sie länger, **gewöhnen** sich die Rehe daran. Am sichersten sucht man zusätzlich direkt vorher ab.
    - Frage: Warum stellt man Scheuchen erst kurz vor dem Mähen auf?
    - ✔ Sonst gewöhnen sich die Rehe daran. · ✘ Sonst weht der Wind sie weg. · ✘ Weil sie tagsüber verboten sind.
-2. Man mäht eine Wiese **von innen nach außen** und fährt langsam. Liegt eine Straße daneben, beginnt man an der Straße und mäht in Richtung Wald. So können Rehe, Hasen und Fasane fliehen und werden nicht in der Mitte eingeschlossen. ⚠ In Bayern ist das Mähen von außen nach innen bei Wiesen über 1 Hektar verboten.
+2. Man mäht **von innen nach außen** und langsam, neben einer Straße von der Straße weg Richtung Wald. So werden Tiere nicht in der Mitte eingeschlossen. ⚠ In Bayern ist das Mähen von außen nach innen bei Wiesen über 1 Hektar verboten.
    - Frage: In welcher Richtung mäht man eine Wiese tierfreundlich?
    - ✔ von innen nach außen · ✘ von außen nach innen · ✘ das ist egal
-3. Nach einem **Wildunfall**: Warnblinker an, Unfallstelle sichern, das Tier nicht anfassen und **nicht mitnehmen**, das wäre Wilderei. Dann die Polizei rufen. Ihre Bescheinigung braucht man für die Versicherung.
+3. Steht ein Reh auf der Straße: **abblenden, hupen, bremsen**, oft folgen weitere. Nach einem **Unfall**: Warnblinker, sichern, Tier **nicht anfassen und nicht mitnehmen** (das wäre Wilderei), **Polizei** rufen. Ihre Bescheinigung braucht die Versicherung.
    - Frage: Was tust du nach einem Unfall mit einem Reh?
    - ✔ Stelle sichern, Tier liegen lassen, Polizei rufen · ✘ das Reh mitnehmen und essen · ✘ einfach weiterfahren
 
-Quellen: Hessisches Umweltministerium, Merkblatt „Wildtierschutz bei der Mahd“ (2023); LfL Bayern „Mäh-Knigge“; Sachsen LfULG „Praxisempfehlung tierschonende Mahd“; waldwissen.net „Strategien für die Rehkitzrettung“; Deutscher Jagdverband „Wildunfall“. (Mäh-Fakten geprüft am 22.12.2026.)
+Quellen: Hessisches Umweltministerium, Merkblatt „Wildtierschutz bei der Mahd“ (2023); LfL Bayern „Mäh-Knigge“; Sachsen LfULG „Praxisempfehlung tierschonende Mahd“; waldwissen.net „Strategien für die Rehkitzrettung“; Deutscher Jagdverband „Wildunfall“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Frühling und Frühsommer gehören **Hunde an die Leine**, damit sie keine Kitze aufscheuchen. ⚠ Die genauen Zeiten und Regeln sind je nach Bundesland verschieden.
-   - Frage: Warum gehören Hunde im Frühling an die Leine?
-   - ✔ damit sie keine Rehkitze und Jungtiere aufscheuchen · ✘ weil sie sonst Bärlauch fressen · ✘ weil es im Frühling zu nass ist
-2. Steht ein Reh auf der Straße: **abblenden, hupen, bremsen**. Wo eines ist, kommen oft noch mehr.
-   - Frage: Was tust du, wenn nachts ein Reh auf der Straße steht?
-   - ✔ abblenden, hupen und bremsen · ✘ Fernlicht an und schnell vorbei · ✘ aussteigen und es streicheln
-3. Gibt es **zu viele Rehe**, kommen kaum junge Bäume hoch. Jäger und Förster sorgen gemeinsam dafür, dass Wald und Wild im Gleichgewicht bleiben.
-   - Frage: Was passiert, wenn es in einem Wald zu viele Rehe gibt?
-   - ✔ Es wachsen kaum junge Bäume nach. · ✘ Der Wald wird schneller groß. · ✘ Es gibt mehr Pilze.
+1. Das Alter liest man am **Gebiss**, nicht am Gehörn: Der **dritte vordere Backenzahn** ist als Milchzahn **dreiteilig**, als bleibender Zahn **zweiteilig**. Ein dreiteiliger Zahn verrät also ein **junges Tier**. Danach schätzt man nach der **Abnutzung**.
+   - Frage: Woran erkennen Fachleute ein junges Reh am Unterkiefer?
+   - ✔ an einem dreiteiligen dritten Vorderbackenzahn · ✘ an der Zahl der Gehörnspitzen · ✘ an der Farbe der Zunge
+2. **Wer war am Bäumchen?** Beim **Reh** ist die Bissstelle **rau und gefranst**, meist in **20 bis 90 cm** Höhe. Der **Hase** hinterlässt eine **glatte, schräge** Fläche, tiefer. Besonders schadet der Biss in den **Leittrieb** (die Spitze).
+   - Frage: Ein junger Trieb ist glatt und schräg abgeschnitten. Wer war es eher?
+   - ✔ ein Hase · ✘ ein Reh · ✘ ein Specht
+3. Kitze liegen in den ersten **3 bis 4 Wochen** versteckt und wechseln ihren Platz **täglich**, Geschwister bis zu 80 m auseinander. Darum im **Mai und Juni** Hunde an die Leine und nicht quer durch hohes Gras. ⚠ Leinenpflicht regelt jedes Land anders.
+   - Frage: Warum lässt du im Mai deinen Hund nicht durch hohe Wiesen laufen?
+   - ✔ Dort liegen an wechselnden Plätzen Kitze. · ✘ Dort wachsen im Mai giftige Rehe. · ✘ Das Gras würde nie mehr nachwachsen.
 
-Quellen: Landesjagd- und Landeswaldgesetze; Deutscher Jagdverband „Wildunfall“; Bundesamt für Naturschutz.
+Quellen: LANUV NRW / Rheinisch-Westfälischer Jäger, „Altersbestimmung“ (2023); waldwissen.net / LWF „Verbiss richtig ansprechen“; Wikipedia „Reh“
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

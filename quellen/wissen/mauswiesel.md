@@ -41,55 +41,55 @@ Quellen: Wikipedia „Mauswiesel“ (Lebensraum, lineare Strukturen wie Hecken u
 Quellen: Wikipedia „Mauswiesel“ (Schwanz ohne schwarze Spitze, gezackte Fellgrenze); Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“ (schwarze Schwanzspitze des Hermelins ganzjährig); Wikipedia „Iltis“ und „Steinmarder“ (Größe, Gesichtsmaske).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Mauswiesel ist so schlank, dass es **Wühlmäusen bis in ihre Gänge folgen** kann. Weil es sehr viel Energie verbraucht, muss es **ständig fressen**. Darum ist es ein besonders **wirksamer Mäusejäger**.
-   - Frage: Warum ist das Mauswiesel ein so guter Mäusejäger?
-   - ✔ weil es Mäusen bis in ihre Gänge folgen kann · ✘ weil es Mäuse mit Gift lähmt · ✘ weil es nur auf Bäumen jagt
-2. Wie viele Mauswiesel es gibt, hängt stark von den **Mäusen** ab. Gibt es viele Mäuse, gibt es bald mehr Wiesel. Selbst wird es von **Greifvögeln, Eulen, Füchsen** und dem **Hermelin** gejagt. Darum braucht es **Verstecke** in kurzen Abständen.
-   - Frage: Warum braucht ein Mauswiesel viele Verstecke in seinem Gebiet?
-   - ✔ weil es selbst von Greifvögeln, Eulen und Füchsen gejagt wird · ✘ weil es dort Vorräte für den Winterschlaf lagert · ✘ weil es kein Fell hat
-3. Wo **Hecken, Raine und Haufen** verschwinden, wird das Mauswiesel selten. Auf der Roten Liste Deutschlands (2020) steht es bei **„Daten unzureichend“**: Man weiß zu wenig, wie es ihm geht. In der Schweiz gilt es schon als **gefährdet**.
+1. Es braucht am Tag etwa **ein Drittel seines Körpergewichts** an Futter, säugende Weibchen das **Doppelte**. Gibt es reichlich Beute, legt es **Vorräte** an. Darum ist es so ein eifriger Mäusejäger.
+   - Frage: Wie viel muss ein Mauswiesel am Tag etwa fressen?
+   - ✔ rund ein Drittel seines Körpergewichts · ✘ nur eine Maus im Monat · ✘ genau sein zehnfaches Gewicht
+2. Die Tragzeit ist kurz, etwa **5 Wochen**. In guten **Mäusejahren** sind **zwei Würfe** möglich, mit meist um die fünf Jungen. So folgt die Zahl der Wiesel den Mäusen. In freier Natur wird es selten älter als **3 bis 5 Jahre**.
+   - Frage: Warum gibt es in Mäusejahren plötzlich mehr Mauswiesel?
+   - ✔ Sie können dann zweimal im Jahr Junge bekommen. · ✘ Sie wandern aus Afrika ein. · ✘ Sie schlafen weniger und werden dadurch doppelt.
+3. Männchen nutzen Reviere bis zu **50 Hektar** und markieren sie mit Duft. Es wird selbst von Greifvögeln, Eulen, Füchsen und dem **Hermelin** gejagt. Wo Hecken, Raine und Haufen fehlen, wird es selten. Auf der Roten Liste steht „**Daten unzureichend**“: Man weiß zu wenig.
    - Frage: Warum verschwindet das Mauswiesel aus aufgeräumten Feldern?
-   - ✔ weil Hecken, Raine und Verstecke fehlen · ✘ weil es dort zu viele Hecken gibt · ✘ weil es nur Getreide frisst
+   - ✔ weil Deckung und Verstecke fehlen · ✘ weil es dort zu viele Hecken gibt · ✘ weil es nur Getreide frisst
 
-Quellen: Wikipedia „Mauswiesel“ (hoher Stoffwechsel, Nahrung, Feinde, Schweiz gefährdet); Kanton Aargau, „Umwelt Aargau“ Nr. 83 (Mauswiesel jagt Wühlmäuse in ihren Gängen); Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; Rote-Liste-Zentrum, Steckbrief „Mauswiesel“ (Meinig u. a. 2020: Daten unzureichend).
+Quellen: waldwissen.net „Das Mauswiesel im Kanton Luzern“; Wikipedia „Mauswiesel“; Rote-Liste-Zentrum, Steckbrief „Mauswiesel“ (2020)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Mauswiesel helfen **Gärtnern und Landwirten**, weil sie Wühl- und Feldmäuse jagen. Wer **Gift** gegen Mäuse auslegt oder Gänge **begast**, schadet auch den Wieseln, die dort jagen.
-   - Frage: Warum ist Mäusegift auch für Wiesel gefährlich?
-   - ✔ weil Wiesel in den Gängen jagen und vergiftete Mäuse fressen können · ✘ weil Wiesel das Gift lieber mögen als Mäuse · ✘ gar nicht, Wiesel sind gegen Gift geschützt
-2. Ein **großer Ast- oder Steinhaufen** mit Hohlräumen ist ein Wieselhaus. Unten legt man **dicke Äste** so, dass eine kleine **Kammer** frei bleibt, darüber dünnere Äste und Reisig. Am besten liegt er an einer **Hecke** oder einem Grasstreifen.
-   - Frage: Wie baust du einen Haufen, in dem Wiesel ihre Jungen aufziehen können?
-   - ✔ unten dicke Äste mit einer Kammer, darüber dünne Äste, an einer Hecke · ✘ nur ein paar Blätter auf den Rasen streuen · ✘ einen Haufen aus Plastikmüll
-3. **Mausefallen**, die offen im Gelände stehen, können auch Wiesel töten. Wer Fallen gegen Wühlmäuse nutzt, stellt sie **direkt in die Gänge** und kontrolliert sie oft.
-   - Frage: Worauf achtest du bei Wühlmausfallen im Garten?
-   - ✔ Sie können auch Wiesel treffen, also sorgfältig und nur in den Gängen aufstellen. · ✘ Man stellt sie offen auf den Rasen. · ✘ Man darf sie wochenlang nicht ansehen.
+1. **Gift** und **Begasen** gegen Wühlmäuse schaden auch dem Wiesel: Es jagt in denselben Gängen und kann vergiftete Mäuse fressen.
+   - Frage: Warum ist Mäusegift auch für Mauswiesel gefährlich?
+   - ✔ weil sie in den Gängen jagen und vergiftete Mäuse fressen · ✘ weil sie das Gift lieber mögen als Mäuse · ✘ gar nicht, Wiesel sind dagegen geschützt
+2. **Mausefallen** können auch Wiesel töten, denn sie passen in jeden Gang. Wer Fallen nutzt, stellt sie nie offen auf, kontrolliert sie oft und verzichtet besser darauf, wenn im Garten Wiesel leben. ⚠
+   - Frage: Worauf achtest du bei Wühlmausfallen?
+   - ✔ Sie können auch Wiesel treffen, also nie offen und oft kontrollieren. · ✘ Man stellt sie offen auf den Rasen. · ✘ Man sieht wochenlang nicht nach.
+3. Ein **Wieselhaus**: ein großer Haufen mit einer kleinen **Kammer** unten aus dicken Ästen, darüber dünne Äste und Reisig, an einer Hecke oder einem Grasstreifen. Dort kann es Junge aufziehen.
+   - Frage: Wie baust du einen Haufen, in dem Wiesel Junge aufziehen können?
+   - ✔ unten eine Kammer aus dicken Ästen, darüber Reisig, an einer Hecke · ✘ ein paar Blätter auf den Rasen streuen · ✘ einen Haufen aus Plastikmüll
 
-Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 und Nr. 64; Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“ (Ast- und Steinhaufen mit Aufzuchtkammer aus großen Ästen, Hecken); Pro Natura, Merkblatt „Wiesel“; BUND Lemgo, Faltblatt „Hermelin und Mauswiesel“ (Fallen als Gefahr, Nisthöhlen in Haufen); zobodat, Naturschutz Bunt 2020/1 (Begasung schadet Mauswiesel und Hermelin). ⚠ Die Fallen-Regel wurde nur über Suchergebnisse geprüft.
+Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 und Nr. 64; Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; BUND Lemgo, Faltblatt „Hermelin und Mauswiesel“; zobodat, Naturschutz Bunt 2020/1
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher lagen an vielen Feldrändern **Lesesteinhaufen**: Steine, die Bauern vom Acker gesammelt hatten. Dazu kamen **Hecken** zwischen den Feldern. Genau das sind die Verstecke, die das Mauswiesel braucht. Wer solche alten Haufen und Hecken **erhält**, hilft ihm.
+1. Früher lagen an Feldrändern **Lesesteinhaufen**, vom Acker gesammelte Steine, dazwischen wuchsen **Hecken**. Das waren ideale Wieselwohnungen. Wer alte Haufen und Hecken **erhält**, hilft ihm.
    - Frage: Warum sind alte Lesesteinhaufen am Feldrand wertvoll?
    - ✔ weil Wiesel und andere Tiere darin Verstecke finden · ✘ weil sie den Acker wärmer machen · ✘ gar nicht, man soll sie wegräumen
-2. Früher galt: **Jedes Raubtier am Hof ist ein Feind.** Das stimmt beim Mauswiesel nur selten. Es frisst vor allem **Mäuse**. Eier und Küken kann es aber auch nehmen. Darum schützt man **Hühnerställe** mit **engem Gitter** und lässt die Wiesel draußen ihre Arbeit tun.
+2. Früher galt jedes Raubtier am Hof als Feind. Beim Mauswiesel stimmt das **selten**: Es frisst vor allem **Mäuse**, kann aber auch Eier und Küken nehmen. Darum: **Hühnerstall mit engem Gitter** sichern und die Wiesel draußen arbeiten lassen.
    - Frage: Was tust du, damit kein Wiesel an deine Küken kommt?
    - ✔ den Stall mit engem Gitter sichern · ✘ alle Wiesel in der Gegend fangen · ✘ Gift um den Stall streuen
-3. Mäuse wurden lange vor allem mit **Gift** bekämpft. Heute fördern Obstbauern und Landwirte wieder die **natürlichen Mäusejäger**: Wiesel, Greifvögel und Eulen. Das Wiesel jagt Mäuse dort, wo keine Katze hinkommt, **in ihren Gängen**.
-   - Frage: Was ist dran an der Idee, Wiesel gegen Mäuse zu fördern?
-   - ✔ Es stimmt: Wiesel jagen Mäuse sogar in ihren Gängen. · ✘ Es ist ein Irrtum: Wiesel fressen das Gras. · ✘ Es ist ein Irrtum: Wiesel locken Mäuse an.
+3. Obstbauern fördern heute wieder **natürliche Mäusejäger**, statt nur Gift zu legen. Das Wiesel erreicht Mäuse dort, wo keine Katze hinkommt: **in ihren Gängen**.
+   - Frage: Was kann das Mauswiesel, was eine Katze nicht kann?
+   - ✔ Mäuse bis in ihre Gänge verfolgen · ✘ fliegen · ✘ Mäuse mit Gift lähmen
 
-Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“ (Steinhaufen, Hecken, Natursteinmauern); Wikipedia „Mauswiesel“ (Nahrung: vor allem Mäuse, auch Vögel und Eier); Kanton Aargau, „Umwelt Aargau“ Nr. 83 (Jagd in den Gängen); Wallierhof Solothurn, „Mäusebekämpfung in Obstanlagen“, und bioaktuell.ch 8/2019 „Mäuse“ (natürliche Feinde fördern). ⚠ Die Fakten zur Hühnerstall-Sicherung und zur Wieselförderung im Obstbau wurden nur über Suchergebnisse geprüft.
+Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; Wikipedia „Mauswiesel“; Wallierhof Solothurn „Mäusebekämpfung in Obstanlagen“; bioaktuell.ch 8/2019 „Mäuse“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das Mauswiesel steht im **Bundesjagdgesetz**. Ob es gejagt werden darf, regeln die **Länder**: In vielen hat es **das ganze Jahr Schonzeit**, in einigen gibt es eine Jagdzeit im Winterhalbjahr. ⚠ In Nordrhein-Westfalen ist es seit 2015 gar nicht mehr jagdbar. Für alle anderen gilt: **nicht fangen und nicht töten**.
+1. Ein Kennerzeichen neben der Schwanzspitze: Beim braunen Mauswiesel im Winter verläuft die **Grenze zwischen Braun und Weiß** an der Seite **wellig**, beim Hermelin **gerade**. Gilt nicht immer, darum zuerst auf den **Schwanz** achten.
+   - Frage: Wie verläuft die Farbgrenze beim winterbraunen Mauswiesel?
+   - ✔ wellig · ✘ schnurgerade wie beim Hermelin · ✘ es gibt gar keine Grenze
+2. Nachweisen lässt es sich schwer, im tiefen Schnee läuft es **unter der Decke**. Fachleute nutzen **Spurentunnel** mit Farbe und Papier. Deine Meldung mit **Foto, Ort und Datum** an einen Naturschutzverband schließt Wissenslücken.
+   - Frage: Warum sieht man im Winter so wenig Spuren vom Mauswiesel?
+   - ✔ Bei tiefem Schnee bewegt es sich meist unter der Oberfläche. · ✘ Es hält Winterschlaf bis Mai. · ✘ Es hinterlässt nie Spuren.
+3. Es steht im **Bundesjagdgesetz**, die **Länder** regeln die Jagd: In vielen ist es **ganzjährig geschont**, in einigen gibt es eine Jagdzeit. ⚠ In Nordrhein-Westfalen ist es seit 2015 nicht mehr jagdbar. Für alle anderen gilt: **nicht fangen, nicht töten**.
    - Frage: Darfst du ein Mauswiesel fangen?
    - ✔ Nein, das darf nur ein Jäger, und in vielen Ländern gar nicht. · ✘ Ja, jeder darf Wiesel fangen. · ✘ Ja, wenn es im eigenen Garten ist.
-2. Gib weiter: **Hecken, Raine, Altgrasstreifen und Haufen** nicht wegräumen. Sie sind für das Mauswiesel **Wohnung, Jagdrevier und Weg** zugleich. Ein Haufen allein reicht nicht, sie müssen durch Hecken oder Grasstreifen **verbunden** sein.
-   - Frage: Warum müssen Verstecke für Wiesel miteinander verbunden sein?
-   - ✔ weil es gedeckt von einem Versteck zum nächsten laufen muss · ✘ weil Wiesel nie laufen, nur springen · ✘ das ist egal, ein Haufen reicht
-3. Wer Wiesel sieht, kann es mit **Foto, Ort und Datum** einem Naturschutzverband melden. Weil man so wenig über das Mauswiesel weiß, hilft **jede Beobachtung**.
-   - Frage: Warum lohnt es sich, Mauswiesel-Beobachtungen zu melden?
-   - ✔ weil man noch zu wenig über seinen Bestand weiß · ✘ weil man dafür Geld bekommt · ✘ weil es sonst ausgewildert wird
 
-Quellen: Bundesjagdgesetz § 2 Abs. 1 (Mauswiesel als Haarwild; gesetze-im-internet.de, über Suchergebnis geprüft); Wikipedia „Mauswiesel“ (Jagdzeit in einigen Ländern 1. August bis 28. Februar, NRW 2015 aus dem Jagdrecht genommen); NABU Hessen, Stellungnahme zur Jagdverordnung (Datenlage unzureichend, NABU lehnt Jagdzeit ab); Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“ (vernetzte Strukturen); Rote-Liste-Zentrum, Steckbrief „Mauswiesel“.
+Quellen: waldwissen.net „Das Mauswiesel im Kanton Luzern“; WWF Schweiz, Lehrmittel „Spurentunnel“; Bundesjagdgesetz § 2; Wikipedia „Mauswiesel“; NABU Hessen, Stellungnahme zur Jagdverordnung
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
