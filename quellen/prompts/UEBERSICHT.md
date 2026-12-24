@@ -186,3 +186,6 @@ Tinktur-Flaschen mit gemaltem Etikett und Propolis filtern für Heilkunde Stufe 
 
 ## Serie 158 (24.12.2026)
 Ein Ersatzbild: k5_forelleblau_ziehen (Kochbuch Stufe 5). Kein Artbild.
+
+## Serie 159 (24.12.2026)
+Raum-Hintergründe für Omas Haus (10 Bilder, 2 je Raum, über die API). Keine Artbilder.

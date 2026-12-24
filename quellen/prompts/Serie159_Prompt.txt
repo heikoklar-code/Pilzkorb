@@ -1,0 +1,14 @@
+Erstelle 10 einzelne Bilder für mein Naturspiel „Wissenshof“: Hintergründe für die Räume in Omas altem Bauernhaus, fotorealistisch, natürliche warme Farben, gemütliches Licht, breites Querformat, Blick geradeaus auf Augenhöhe, das Bild ganz ausgefüllt. Keine Menschen, keine Tiere, keine Schrift, keine Rahmen, keine Markennamen. Der oberste Streifen bleibt ruhig (dort liegen später Knöpfe). Alle Räume gehören sichtbar zum selben Haus: alte Holzbalken, verputzte Wände, Dielenboden.
+
+1. r_stube_1.png: Gute Stube mit brennendem offenen Kamin etwas rechts der Mitte, davor ein stabiler Holztisch mit freier Tischplatte im unteren mittleren Bereich, kleines Fenster links mit verschneitem Wald; links neben dem Tisch und ganz rechts bleibt freier Platz für Figuren
+2. r_stube_2.png: Gute Stube mit brennendem offenen Kamin etwas rechts der Mitte, davor ein stabiler Holztisch mit freier Tischplatte im unteren mittleren Bereich, kleines Fenster links mit verschneitem Wald; links neben dem Tisch und ganz rechts bleibt freier Platz für Figuren
+3. r_kueche_1.png: Alte Bauernküche mit brennendem Holzherd links, Regal mit Töpfen und Krügen, Fenster in der Mitte, Arbeitstisch rechts mit freier Tischplatte; hinter dem Tisch freier Platz für eine Figur
+4. r_kueche_2.png: Alte Bauernküche mit brennendem Holzherd links, Regal mit Töpfen und Krügen, Fenster in der Mitte, Arbeitstisch rechts mit freier Tischplatte; hinter dem Tisch freier Platz für eine Figur
+5. r_vorrat_1.png: Kühle Vorratskammer mit Steinboden, Holzregale voller Einmachgläser, Steinguttöpfe, ein Holzfass, Säcke und Körbe, hängende Zwiebelzöpfe, eine brennende Laterne
+6. r_vorrat_2.png: Kühle Vorratskammer mit Steinboden, Holzregale voller Einmachgläser, Steinguttöpfe, ein Holzfass, Säcke und Körbe, hängende Zwiebelzöpfe, eine brennende Laterne
+7. r_kraeuter_1.png: Kräuterapotheke mit einem Apothekerschrank voller kleiner Schubladen links, Regal mit Gläsern, braunen Flaschen und Salbentiegeln rechts, unter der Decke hängende Kräuterbüschel, kleines Fenster, in der Mitte ein Tisch mit Mörser und freier Fläche; neben dem Schrank freier Platz für eine Figur
+8. r_kraeuter_2.png: Kräuterapotheke mit einem Apothekerschrank voller kleiner Schubladen links, Regal mit Gläsern, braunen Flaschen und Salbentiegeln rechts, unter der Decke hängende Kräuterbüschel, kleines Fenster, in der Mitte ein Tisch mit Mörser und freier Fläche; neben dem Schrank freier Platz für eine Figur
+9. r_markt_1.png: Hölzerner Marktstand mit rot-weiß gestreiftem Dach von vorn, breiter Verkaufstisch mit ganz freier Tischplatte, dahinter und daneben ein alter Dorfplatz mit Fachwerkhäusern und Kopfsteinpflaster, heller Tag
+10. r_markt_2.png: Hölzerner Marktstand mit rot-weiß gestreiftem Dach von vorn, breiter Verkaufstisch mit ganz freier Tischplatte, dahinter und daneben ein alter Dorfplatz mit Fachwerkhäusern und Kopfsteinpflaster, heller Tag
+
+Nenne die ZIP-Datei genau: Serie159_Pilzkorb.zip

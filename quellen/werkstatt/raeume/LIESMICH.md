@@ -5,3 +5,6 @@ Vorratskammer, Kräuterapotheke, Marktstand. **Nur Vorschlag, noch nicht im Spie
 
 `python3 entwurf.py` baut `entwurf.html` (Querformat 844x390, `?raum=stube|kueche|vorrat|kraeuter|markt`)
 aus vorhandenen Bildern in `img/motive/`.
+
+Hintergründe: `python3 quellen/werkstatt/raeume/auftrag.py` (Serie 159), Auftrag `batch_6b2ce594af6c81908d8d26fb281e624d`,
+Ablage in den Projektdateien unter `raeume/bilder/Serie159/`.
