@@ -17,6 +17,8 @@ Hier liegt für jeden POI eine Datei mit allen 7 Wissensstufen, zum Beispiel `st
 
 **Tiefe (24.12.2026):** Die Fakten werden mit jeder Stufe **hochwertiger**. Unten steht das Grundwissen, oben echtes Fachwissen, das auch Kenner noch etwas lehrt. Allgemeine Sätze, die bei jeder Art passen (Pilzberatung fragen, nur kleine Mengen, Korb), gehören nicht in die Stufen 5 bis 7.
 
+**Keine Wiederholungen (24.12.2026):** Jede Stufe erzählt Neues. Eine Warnung steht in den Stufen 4 bis 7 nur einmal, nicht in abgewandelter Form in jeder Stufe.
+
 **Prüfen:** Jeder Fakt wird vor dem Einbau im Internet nachgeprüft (Behörden, Fachverbände, Gesetze). Unter jeder geprüften Stufe steht „Geprüft am …“. Der Pilot wurde am 22.12.2026 geprüft.
 
 **Was in Stufe 6 (Überliefertes) gehört:** Nur Wissen, das heute noch jemandem nützt. Prüffrage: *Wem nutzt es, das zu wissen?* Gut sind:

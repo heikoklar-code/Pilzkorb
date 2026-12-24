@@ -41,55 +41,55 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ und „Spitzmorc
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“, „Frühjahrslorchel, Stockmorchel“ und „Zipfellorchel“ (wabenartig gegen hirnwindungsartig; Lorchel März bis Mai bei Kiefern); Wikipedia „Frühjahrs-Giftlorchel“ (oft einige Wochen vor den Morcheln, sandige Kiefernwälder), „Speise-Morchel“ (Stinkmorchel mit Hülle und schleimiger Sporenmasse); DGfM „Liste der Giftpilze“ (Böhmische Verpel: Morchella-Syndrom).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Vom **„Morchella-Syndrom“** spricht man bei **Schwindel, Seh- und Gangstörungen** nach Morcheln, meist nach großen Portionen. Sie beginnen oft erst nach **etwa 12 Stunden**, Bauchbeschwerden schon nach etwa 5. Welcher Stoff das macht, weiß man nicht.
-   - Frage: Wann beginnen die Nervenbeschwerden nach Morcheln häufig?
-   - ✔ oft erst nach etwa 12 Stunden · ✘ sofort beim ersten Bissen · ✘ erst nach drei Wochen
-2. Die Nervenbeschwerden gehen meist innerhalb eines Tages vorbei. Schwere Magen-Darm-Beschwerden können aber **gefährlich** werden. Darum ruft man den **Giftnotruf** an. So wird auch eine verwechselte Lorchel erkannt.
-   - Frage: Nach einem Morchelessen wird dir schwindelig. Was tust du?
-   - ✔ den Giftnotruf anrufen und die Pilze nennen · ✘ noch eine Portion zum Ausgleich essen · ✘ niemandem etwas sagen und abwarten
-3. Morcheln leben vor allem von **abgestorbenem Pflanzenmaterial** im Boden. Sie erscheinen auch auf **Brandstellen und umgegrabener Erde**. ⚠ Wie genau sie leben, wird noch erforscht.
-   - Frage: Wo tauchen Morcheln außer in Auwäldern auch auf?
-   - ✔ auf Brandstellen und umgegrabener Erde · ✘ im Inneren lebender Baumstämme · ✘ auf nacktem Fels im Gebirge
+1. Die Morchel überwintert oft als **Sklerotium**: ein hartes, braunes Knöllchen im Boden voller **Vorräte**. Aus diesem Speicher kann im Frühjahr der Fruchtkörper wachsen.
+   - Frage: Was ist ein Sklerotium der Morchel?
+   - ✔ ein hartes Vorratsknöllchen im Boden · ✘ die Hülle um den jungen Hut · ✘ ein Schlauch, der Sporen abschießt
+2. Wovon Morcheln leben, ist **noch nicht ganz geklärt**. Sie können **totes Pflanzenmaterial** zersetzen, und ⚠ manche Forscher halten sie auch für **Partner von Baumwurzeln**, etwa bei Esche, Ulme und Apfelbaum.
+   - Frage: Wovon lebt die Morchel nach heutigem Wissen?
+   - ✔ von totem Material und vielleicht als Baumpartner · ✘ nur vom Sonnenlicht wie eine grüne Pflanze · ✘ nur als Schmarotzer auf anderen Pilzen
+3. Zum Wachsen braucht es **Wärme und Feuchtigkeit zugleich**. ⚠ Als guter Auslöser gilt ein Boden von etwa **10 bis 15 Grad**. Nach einem Regen und milden Tagen lohnt sich die Suche, Trockenheit und Spätfrost verkürzen die Zeit.
+   - Frage: Wann lohnt sich die Morchelsuche besonders?
+   - ✔ nach Regen und milden Tagen · ✘ nach wochenlanger Trockenheit · ✘ mitten in einer Frostperiode
 
-Quellen: Santé publique France, Auswertung der Giftzentralen (Nervenbeschwerden im Mittel nach 12 Stunden, Bauchbeschwerden nach 5, oft große Mengen); Tox Info Suisse, Merkblatt „Morcheln“ (2026, meist innerhalb von 24 Stunden vorbei, selten schwere Verläufe); Wikipedia „Speise-Morchel“ (Bodenzersetzer, Brand- und Grabstellen).
+Quellen: Scienceblog.at „Das ganze Jahr ist Morchelzeit“ (Sklerotien als Nährstoffgrundlage); Pilzkurse.com „Die Morcheln“ (Lebenszyklus, Partnerbäume, 10 bis 15 °C); Wikipedia „Speise-Morchel“ (Bodenzersetzer); Petrželová & Sochor 2019, MycoKeys 52 (Lebensweise uneinheitlich).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Morcheln immer **mindestens 20 Minuten** gut durchgaren. Außerdem **nicht mehr als etwa 100 g frische Morcheln pro Portion** essen.
-   - Frage: Wie bereitet man Morcheln sicher zu?
-   - ✔ mindestens 20 Minuten garen, höchstens etwa 100 g pro Portion · ✘ kurz schwenken, damit sie knackig bleiben · ✘ roh in dünnen Scheiben, höchstens 100 g
-2. **Getrocknete und tiefgefrorene** Morcheln gelten als **roh**. Getrocknete weicht man ein und gart sie dann voll mit. Sie dürfen **nicht erst am Schluss** in Soße oder Risotto.
+1. Morcheln immer **mindestens 20 Minuten** garen, höchstens etwa **100 g frische** pro Portion. **Getrocknete und gefrorene** gelten als **roh**: Sie kommen früh in den Topf, nicht erst am Schluss.
    - Frage: Wann kommen eingeweichte Trockenmorcheln in den Topf?
    - ✔ früh, damit sie mindestens 20 Minuten mitgaren · ✘ ganz am Ende, nur zum Anwärmen · ✘ gar nicht, man streut sie roh darüber
-3. In den Waben und im Hohlraum sitzen oft **Sand und kleine Tiere**. **Längs halbiert** lassen sie sich säubern, und man prüft gleich den Hohlraum. Zum Trocknen fädelt man sie auf und hängt sie luftig auf.
+2. **Schwindel, Seh- oder Gangstörungen** können noch **etwa 12 Stunden** nach dem Essen beginnen, meist nach großen Portionen. Dann den **Giftnotruf** anrufen. Das gilt auch für **gekaufte Zuchtmorcheln**.
+   - Frage: Am Morgen nach dem Morchelessen ist dir schwindelig. Was tust du?
+   - ✔ den Giftnotruf anrufen und die Morcheln nennen · ✘ nichts, das kann nicht mehr vom Essen kommen · ✘ noch eine kleine Portion zum Ausgleich essen
+3. In Waben und Hohlraum sitzen oft **Sand und kleine Tiere**. **Längs halbiert** lassen sie sich säubern und prüfen. Zum **Trocknen** fädelt man sie auf und hängt sie luftig auf.
    - Frage: Warum halbiert man Morcheln der Länge nach?
    - ✔ zum Säubern und zum Prüfen des Hohlraums · ✘ damit sie roh essbar werden · ✘ damit das Gift ausläuft
 
-Quellen: DGfM, „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Stand 01.05.2026: 100 g, 20 Minuten); Tox Info Suisse, Merkblatt „Morcheln“ (2026: getrocknete und tiefgefrorene gelten als roh, nicht am Ende zugeben); Wikipedia „Speise-Morchel“ (aufgefädelt trocknen).
+Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (100 g, 20 Minuten); Tox Info Suisse, Merkblatt „Morcheln“ (getrocknete und tiefgefrorene gelten als roh); Santé publique France (späte Nervenbeschwerden); Studie der französischen Giftzentralen 2010 bis 2020 (auch Zuchtmorcheln); Wikipedia „Speise-Morchel“ (Trocknen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Annahme sagt: **„Getrocknete Pilze sind schon sicher.“** Bei Morcheln ist das ein **Irrtum**. Nach Rohverzehr getrockneter und frischer Morcheln gab es sogar Todesfälle.
-   - Frage: Stimmt es, dass getrocknete Morcheln nicht mehr gegart werden müssen?
-   - ✔ Nein, auch sie müssen gut gegart werden. · ✘ Ja, Trocknen macht sie roh essbar. · ✘ Ja, wenn sie ein Jahr gelagert waren.
-2. Früher hieß es, auch die **Lorchel** werde durch **Abkochen** essbar. Das ist ein **gefährlicher Irrtum**: Kochen entfernt ihr Gift nur teilweise.
+1. Früher hieß es, die giftige **Lorchel** werde durch **Abkochen** essbar. Das ist ein **gefährlicher Irrtum**: Kochen entfernt ihr Gift nur teilweise.
    - Frage: Kann man eine Lorchel durch Abkochen sicher essbar machen?
    - ✔ Nein, das Gift wird nur teilweise entfernt. · ✘ Ja, einmal kurz aufkochen reicht. · ✘ Ja, wenn man genug Salz dazugibt.
-3. Der alte Handgriff **„Morcheln immer längs aufschneiden“** ist bis heute eine sehr gute Probe: Echte Morcheln sind **durchgehend hohl**. Bei Zweifeln ersetzt er den Pilzsachverständigen nicht.
-   - Frage: Was zeigt der Längsschnitt bei einer echten Morchel?
-   - ✔ einen durchgehenden Hohlraum · ✘ festes weißes Fleisch · ✘ viele Kammern mit Watte
+2. Ein alter Sammlertipp stimmt: Nach **Waldbränden** tauchen Morcheln auf. Vor allem **dunkle Spitzmorcheln** findet man oft **ein bis zwei Jahre** danach auf Brandflächen.
+   - Frage: Wann findet man nach einem Waldbrand oft dunkle Morcheln?
+   - ✔ ein bis zwei Jahre danach · ✘ frühestens nach fünfzig Jahren · ✘ nie, Feuer tötet sie für immer
+3. Morcheln zu **züchten** war lange ein Traum. Schon **1901** gelangen Versuche in Blumentöpfen. Heute wachsen sie in **China** auf großen Feldern, doch ⚠ die Ernte fällt oft aus: In einer Erhebung trug **etwa die Hälfte** der Felder wenig oder nichts.
+   - Frage: Wie sicher gelingt die Morchelzucht im Freiland?
+   - ✔ Sie ist unsicher, viele Felder bringen wenig. · ✘ Sie gelingt immer, wie bei Kresse. · ✘ Sie ist bis heute nirgends gelungen.
 
-Quellen: DGfM, „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Todesfälle nach Rohverzehr); Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Gift verflüchtigt sich nur teilweise); Stadt Wien, Marktamt (Hohlraum).
+Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Pilzkurse.com „Die Morcheln“ (Brandstellen); Wikipedia „Speise-Morchel“ (Repin 1901); Scienceblog.at „Das ganze Jahr ist Morchelzeit“ (Freilandzucht in China).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Alle heimischen Morcheln** sind **besonders geschützt**. Erlaubt sind nur **geringe Mengen für den eigenen Bedarf**, **Verkaufen ist verboten**. Größere Ausnahmen kann nur die zuständige Landesbehörde erlauben.
+1. Die Sporen reifen in den **Gruben**, nicht auf den Rippen. Sie liegen in winzigen **Schläuchen**, je **acht Stück** in einem. Darum nennt man Morcheln **Schlauchpilze**.
+   - Frage: Wo und wie bildet die Morchel ihre Sporen?
+   - ✔ in den Gruben, je acht in einem Schlauch · ✘ auf Lamellen unter dem Hut · ✘ in Röhren an der Unterseite
+2. Hinter „der Morchel“ stecken viele Arten. Erbgut-Untersuchungen unterscheiden weltweit **über 70**, davon rund **25 in Europa**. Grob gibt es **gelbe**, **schwarze** und **weiße** Verwandtschaftsgruppen.
+   - Frage: Was zeigen Erbgut-Untersuchungen über Morcheln?
+   - ✔ Es gibt viele Arten in mehreren Gruppen. · ✘ Weltweit gibt es nur eine einzige Art. · ✘ Morcheln sind in Wahrheit Flechten.
+3. **Alle heimischen Morcheln** sind **besonders geschützt**. Erlaubt sind nur **geringe Mengen für den eigenen Bedarf**, **Verkaufen ist verboten**.
    - Frage: Was gilt für selbst gefundene Morcheln in Deutschland?
    - ✔ nur wenig für den eigenen Bedarf, kein Verkauf · ✘ so viele man will, auch für den Markt · ✘ man darf sie gar nicht anfassen
-2. Auch **gekaufte Zuchtmorcheln** sind nicht harmlos. In Frankreich starben zwei Menschen nach schweren Magen-Darm-Beschwerden, die mit eingeführten Zuchtmorcheln in Verbindung gebracht wurden. Es gelten **dieselben Regeln**.
-   - Frage: Wie behandelst du gekaufte Zuchtmorcheln?
-   - ✔ genauso: gut garen und nur kleine Portionen · ✘ wie Salat: auch roh essbar · ✘ nur anwärmen, Zuchtpilze sind immer sicher
-3. Wer Gäste bekocht, **sagt vorher, dass Morcheln drin sind**, und gibt keine riesigen Portionen aus. Treten am nächsten Morgen Beschwerden auf, denkt man sonst nicht mehr an das Essen.
-   - Frage: Warum sollen Gäste wissen, dass Morcheln im Essen waren?
-   - ✔ weil Beschwerden erst viel später kommen können · ✘ weil man Morcheln nur mit Erlaubnis riecht · ✘ weil Morcheln im Magen nachwachsen
 
-Quellen: Bundesartenschutzverordnung § 2 Abs. 1 und Anlage 1 (Morchella, alle heimischen Arten); Bundesnaturschutzgesetz § 44; Studie der französischen Giftzentralen 2010 bis 2020 (446 Fälle, zwei Todesfälle im Zusammenhang mit eingeführten Zuchtmorcheln); Santé publique France (späte Nervenbeschwerden).
+Quellen: Wikipedia „Speise-Morchel“ (acht Sporen je Schlauch, Gruben, sterile Rippen); Petrželová & Sochor 2019, MycoKeys 52 (76 Arten, 25 in Europa, drei Gruppen); Bundesartenschutzverordnung § 2 Abs. 1 und Anlage 1; Bundesnaturschutzgesetz § 44.
 
-(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)
+(Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 ohne Wiederholungen neu geschrieben am 24.12.2026.)
