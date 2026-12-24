@@ -373,7 +373,7 @@ const SP={
  samt:{n:'Samtfußrübling',p:2,s:[1,0],tree:1,f:'Der Samtfußrübling wächst sogar bei Frost an Laubholz. Sein Stiel ist samtig und dunkelbraun.'},
  auster:{n:'Austernseitling',p:2,s:[1,0],tree:1,f:'Austernseitlinge wachsen wie Dachziegel übereinander an Baumstämmen.'},
  rotkappe:{n:'Rotkappe',p:3,s:[3,0],need:1,f:'Rotkappen haben einen orangeroten Hut und einen hellen Stiel mit dunklen Schüppchen. Roh sind sie giftig.'},
- glucke:{n:'Krause Glucke',p:4,s:[0],need:1,tree:1,f:'Die Krause Glucke sieht aus wie ein großer Badeschwamm und wächst am Fuß von Kiefern.'},
+ glucke:{n:'Krause Glucke',p:4,s:[3,0],mo:[7,8,9],need:1,tree:1,f:'Die Krause Glucke sieht aus wie ein großer Badeschwamm und wächst am Fuß von Kiefern.'},
  parasol:{n:'Parasol',p:4,s:[3,0],need:3,f:'Der Parasol wird bis zu 30 Zentimeter breit und hat einen Ring, den man am Stiel verschieben kann.'},
  tintling:{n:'Schopftintling',p:3,s:[2,3,0],need:3,f:'Der Schopftintling zerfließt nach kurzer Zeit zu schwarzer Tinte. Man muss ihn ganz jung ernten.'},
  galle:{n:'Gallenröhrling',twin:'stein',s:[3,0],d:'Rosa Röhren und ein dunkles Netz am Stiel',f:'Der Gallenröhrling hat rosa Röhren und ein dunkles Netz am Stiel. Er ist so bitter, dass er ein ganzes Gericht verdirbt.'},
@@ -594,7 +594,7 @@ const HAB={
  samt:{p:['totholz','stumpf'],t:'an totem Laubholz'},
  auster:{p:['totholz','stumpf'],t:'an totem Holz'},
  rotkappe:{p:['lichtung','birken'],t:'unter Birken und Pappeln am Waldrand'},
- glucke:{p:['kiefer'],t:'am Fuß von Kiefern'},
+ glucke:{p:['kiefer'],nur:1,t:'am Fuß von Kiefern'},
  parasol:{p:['lichtung'],t:'auf Lichtungen und Wiesen'},
  tintling:{p:['lichtung','bach'],t:'am Wegrand und auf Wiesen'},
  galle:{p:['altebuche','fichten','moosfels','farn'],t:'unter Buchen und Fichten'},
@@ -708,7 +708,7 @@ const angelOn=()=>katOn('bach');
 const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi&&!SP[k].pr;
 const isH=k=>SP[k]&&SP[k].h;
 const growingH=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return v.h&&!v.twin&&v.s.includes(se)&&P.has(k)})};
-const growing=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&P.has(k)})};
+const growing=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&(!v.mo||v.mo.includes(mon()))&&P.has(k)})};
 const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const streamX=y=>.5+.17*Math.sin(y*6.3+.8);
 
@@ -719,11 +719,14 @@ const genMap=()=>{useMap(mon());
   const a=area(),se=sea(),places=[],gen=shuffle([...a.gen]);
   FIX.forEach(f=>places.push({t:f.t,x:f.x/MW,y:f.y/MH,spots:[]}));
   GEN.slice(0,2+fl('reh')+(st.stage>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:f.t||gen[i%gen.length],x:f.x/MW,y:f.y/MH,spots:[]}));
+  // Die Krause Glucke braucht eine Kiefer: hat die Monatskarte keine, wird eine der freien Stellen zur Kiefer
+  if(SP.glucke.mo.includes(mon())&&poiOk('glucke')&&!places.some(p=>p.t==='kiefer')){const g=places.slice(FIX.length);(g.find(p=>p.t==='fichten')||g[0]).t='kiefer'}
   places.forEach(p=>{p.cov=T[p.t].cov.concat(fl('salamander')&&(p.t==='bach'||p.t==='farn')?['moos']:[])});
   const cap=places.map(p=>p.cov.length);
   const slots=[];places.forEach((p,i)=>{for(let j=0;j<cap[i];j++)slots.push(null)});
   const fill=places.map(()=>[]);
   const put=(it,pref)=>{let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
+    if(HAB[it]&&HAB[it].nur){if(c.length)fill[rnd(c)].push(it);return}
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);
     if(isM(it)){const n=i=>fill[i].filter(isM).length,frei=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]),min=Math.min(...frei.map(n)),pas=c.filter(i=>n(i)===min);c=pas.length?pas:frei.filter(i=>n(i)===min)}
     if(c.length)fill[rnd(c)].push(it)};
@@ -876,7 +879,8 @@ const drawSpots=()=>{const p=st.map.places[cur],sc=$('scene'),W=sc.clientWidth,H
   $('sceneSpots').innerHTML=p.spots.map((s,j)=>{const [px,py]=pos[j],zz=z*(.8+(py-70)/60);
     const cls=['spot',!s.open&&fl('schnecke')>=2&&SP[s.it]&&SP[s.it].twin?'slime':'',s.cv?'':'bare',!s.cv&&!s.open&&['stein','parasol','bovist','hexen','rotkappe','birken','maron','champ','taeub','flieg'].includes(s.it)?'big':'',s.it?'':'nil',s.peek?'peek':'',s.open?'open':'',s.open&&(s.it&&!s.stay||s.weg)?'taken':''].join(' ');
     const mk=st.mark&&st.mark[0]===cur&&st.mark[1]===j&&!s.open?`<span class="sf">${S.feather}</span>`:'';
-    return `<button class="${cls}" type="button" data-s="${j}" style="left:${px/100*W-zz/2}px;top:${py/100*H-zz*.92}px;width:${zz}px;height:${zz}px;z-index:${py}" aria-label="${s.open?'schon nachgesehen':'Hier nachsehen'}">${mk}${s.cv?`<span class="cv">${S[s.cv]}</span>`:''}<span class="it">${s.it?S[s.it]:(s.leaf?`<span style="display:block;width:100%;height:100%;${sea()===0?'filter:sepia(.7) saturate(2.4) hue-rotate(-25deg)':''}">${S['b_'+s.leaf]}</span>`:S[EIC[s.e]]||'')}</span></button>`}).join('')};
+    return `<button class="${cls}" type="button" data-s="${j}" style="left:${px/100*W-zz/2}px;top:${py/100*H-zz*.92}px;width:${zz}px;height:${zz}px;z-index:${py}" aria-label="${s.open?'schon nachgesehen':'Hier nachsehen'}">${mk}${s.cv?`<span class="cv">${S[s.cv]}</span>`:''}<span class="it">${s.it?wS(s.it):(s.leaf?`<span style="display:block;width:100%;height:100%;${sea()===0?'filter:sepia(.7) saturate(2.4) hue-rotate(-25deg)':''}">${S['b_'+s.leaf]}</span>`:S[EIC[s.e]]||'')}</span></button>`}).join('')};
+const wS=k=>k==='glucke'?`<svg viewBox="0 0 80 80">${MOTIV('glucke_kiefer')}</svg>`:S[k];
 const closeScene=()=>{$('scene').style.display='none';cur=-1;drawMap();
   const l=leftHere();say(l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück. Wohin geht es als Nächstes?`:'Alle Pilze gefunden! Bring deinen Korb nach Hause zu <b>deiner Oma</b>.')};
 $('back').addEventListener('click',closeScene);
@@ -937,7 +941,7 @@ const natUp=()=>{const b=natOn();st.nat=(st.nat||0)+1;if(!b&&natOn())setTimeout(
 let pk=null;
 const askPick=(pi,j)=>{const it=st.map.places[pi].spots[j].it,v=SP[it];pk={pi,j};
   const pilz=isM(it),l=leftHere(),known=!pilz&&st.species[it]&&!v.twin,txt=pilz||v.twin?`Sieht aus wie: <b>${SP[v.twin||it].n}</b>.`:`Du findest: <b>${v.n}</b>.`;
-  $('pickC').innerHTML=`<div class="ckRow"><div class="celeImg">${S[it]}</div><div class="ckSide"><h2>${pilz?'Mitnehmen':'Pflücken'} oder stehen lassen?</h2><div class="bubble">${txt} ${known&&v.cat?catTag(v):''} ${pilz?`Schau genau hin, ob er es wirklich ist! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das ist der letzte Pilz hier.'}`:'Schau genau hin: Ist die Pflanze essbar, giftig oder geschützt?'}</div><div class="acts"><button class="go" type="button" data-pick="1"><img src="img/motive/henkelkorb.webp" alt="" style="width:1.8em;height:1.8em;vertical-align:middle;margin:-.45em .25em -.4em -.2em"> ${pilz?'In den Korb':'Pflücken'}</button><button class="go alt" type="button" data-pick="0">🌱 Stehen lassen</button></div></div></div>`;
+  $('pickC').innerHTML=`<div class="ckRow"><div class="celeImg">${wS(it)}</div><div class="ckSide"><h2>${pilz?'Mitnehmen':'Pflücken'} oder stehen lassen?</h2><div class="bubble">${txt} ${known&&v.cat?catTag(v):''} ${pilz?`Schau genau hin, ob er es wirklich ist! ${l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück.`:'Das ist der letzte Pilz hier.'}`:'Schau genau hin: Ist die Pflanze essbar, giftig oder geschützt?'}</div><div class="acts"><button class="go" type="button" data-pick="1"><img src="img/motive/henkelkorb.webp" alt="" style="width:1.8em;height:1.8em;vertical-align:middle;margin:-.45em .25em -.4em -.2em"> ${pilz?'In den Korb':'Pflücken'}</button><button class="go alt" type="button" data-pick="0">🌱 Stehen lassen</button></div></div></div>`;
   $('pickP').style.display='grid';beep(620,.08,'triangle')};
 const doPick=take=>{if(!pk)return;const {pi,j}=pk;pk=null;$('pickP').style.display='none';
   const p=st.map.places[pi],s=p.spots[j],it=s.it,v=SP[it],b=document.querySelector(`#sceneSpots .spot[data-s="${j}"]`);
