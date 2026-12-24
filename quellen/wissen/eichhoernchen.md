@@ -41,55 +41,55 @@ Quellen: NABU „Eichhörnchen“; Utopia „Halten Eichhörnchen Winterschlaf?�
 Quellen: derStandard „Eichkatzerl im Winterpelz“; t-online „Eichhörnchen-Steckbrief“ (Ohrpinsel bis 3,5 cm); NABU „Wer war denn das?“ (Zapfen-Fraßspuren); ANL Bayern „Tierspuren“; Österreichische Bundesforste „Fraßspurenbestimmung“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Eichhörnchen legen im Herbst **viele kleine Verstecke** an und finden sie vor allem mit der **Nase** wieder.
-   - Frage: Wie findet ein Eichhörnchen seine Verstecke wieder?
-   - ✔ vor allem mit dem Geruchssinn · ✘ mit einer Landkarte · ✘ gar nicht
-2. Nicht alle Verstecke werden gefunden. Aus den vergessenen Nüssen und Samen wachsen **neue Bäume**. So **pflanzt** das Eichhörnchen den Wald mit.
-   - Frage: Was passiert mit vergessenen Eichhörnchen-Verstecken?
-   - ✔ Daraus wachsen neue Bäume und Sträucher. · ✘ Sie verfaulen immer. · ✘ Sie werden zu Steinen.
-3. Nicht jedes Jahr bringt viele Nüsse und Samen. Nach schlechten Ernten oder bei **Spätfrost** im Frühling wird das Futter knapp.
-   - Frage: Wann wird das Futter für Eichhörnchen knapp?
-   - ✔ nach schlechten Ernten oder bei Spätfrost · ✘ nie · ✘ immer im Hochsommer
-   
-Quellen: Utopia „Halten Eichhörnchen Winterschlaf?“ (viele Verstecke, Geruchssinn, Keimlinge); planet-wissen.de „Eichhörnchen“; Stuttgarter Zeitung „Wie kommen Eichhörnchen durch Herbst und Winter?“; Land Salzburg „Gartentipp Winter 2024: Eichhörnchen“.
+1. Die Nester, **Kobel**, sind **gepolsterte Reisigkugeln** im Baum, innen etwa **15 cm** weit. Ein Tier nutzt oft **mehrere**, die Mutter zieht ihre Jungen in einem eigenen **Wurfkobel** auf.
+   - Frage: Wie viele Kobel nutzt ein Eichhörnchen oft?
+   - ✔ mehrere, zum Schlafen und Ruhen · ✘ genau einen sein ganzes Leben · ✘ gar keinen, es schläft am Boden
+2. Es hält **keinen Winterschlaf** und frisst sich kaum Speck an. Darum lebt es von **Vorräten** und ist bei Kälte nur wenige Stunden unterwegs.
+   - Frage: Wie kommt das Eichhörnchen durch den Winter?
+   - ✔ mit vergrabenen Vorräten und kurzen Ausflügen · ✘ mit tiefem Winterschlaf bis April · ✘ mit einer dicken Fettschicht ohne Futter
+3. Junge kommen nackt zur Welt, wiegen etwa **10 g** und öffnen erst mit rund **32 Tagen** die Augen. Die Mutter zieht sie **allein** auf. Vergessene Verstecke säen nebenbei **neue Bäume**.
+   - Frage: Wann öffnen junge Eichhörnchen die Augen?
+   - ✔ erst nach etwa einem Monat · ✘ schon bei der Geburt · ✘ nach zwei Tagen
+
+Quellen: NABU „Das Eichhörnchen im Porträt“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **junges Eichhörnchen**, das allein am Boden sitzt, ist nicht immer verlassen. Erst **etwa eine Stunde aus der Ferne beobachten**, ob die Mutter es holt.
-   - Frage: Du findest ein junges Eichhörnchen allein. Was tust du zuerst?
-   - ✔ eine Weile aus der Ferne beobachten · ✘ sofort mit nach Hause nehmen · ✘ es auf einen Baum werfen
-2. Läuft ein junges Eichhörnchen **auf dich zu** oder klettert an dir hoch, braucht es **Hilfe**. Dann warm halten, zum Beispiel mit einer **Wärmflasche** im Karton, und eine **Eichhörnchen-Notstation** oder einen Tierarzt anrufen.
-   - Frage: Ein junges Eichhörnchen klettert an deinem Hosenbein hoch. Was bedeutet das?
-   - ✔ Es braucht Hilfe. · ✘ Es will spielen, alles ist gut. · ✘ Es greift an.
-3. **Keine Kuhmilch** und kein Futter auf eigene Faust geben. Die Fachleute in der Notstation wissen, was das Tier braucht.
-   - Frage: Was gibst du einem gefundenen Eichhörnchen-Baby zu trinken?
-   - ✔ nichts auf eigene Faust, erst Fachleute fragen · ✘ Kuhmilch · ✘ Limonade
-   
-Quellen: heidelberg24 „Erste Hilfe für Eichhörnchenbabys“ (eine Stunde warten, Hosenbein); Berliner Landesbeauftragte für Tierschutz „Eichhörnchen“; Utopia „Verletztes Eichhörnchen gefunden“; Landeshauptstadt München „Wildtiere in Not“.
+1. Ein junges Eichhörnchen, das **auf dich zuläuft**, dir nachläuft oder an dir hochklettert, braucht fast sicher **Hilfe**. Ein ruhig sitzendes erst **aus der Ferne beobachten**.
+   - Frage: Ein Jungtier klettert an deinem Bein hoch. Was bedeutet das?
+   - ✔ es sucht Hilfe und braucht sie wohl · ✘ es will nur spielen · ✘ es verteidigt seinen Baum
+2. Siehst du an einem verletzten Tier **Fliegeneier oder Maden**, zählt jede Stunde. Mit **Handtuch** in eine belüftete, weich ausgelegte Kiste, **warm** halten und eine **Notstation oder Tierarzt** anrufen.
+   - Frage: Du siehst Fliegeneier im Fell. Was tust du?
+   - ✔ sofort in eine warme Kiste und Fachleute anrufen · ✘ im Gras liegen lassen, das gibt sich · ✘ mit kaltem Wasser abduschen
+3. **Keine Kuhmilch** und kein Futter oder Trinken auf eigene Faust einflößen. Erst die Notstation fragen.
+   - Frage: Was gibst du einem Findelkind zuerst zu trinken?
+   - ✔ nichts auf eigene Faust, erst Fachleute fragen · ✘ warme Kuhmilch aus der Spritze · ✘ gezuckerten Tee mit dem Löffel
+
+Quellen: Utopia „Verletztes Eichhörnchen gefunden“; Landeshauptstadt München „Wildtiere in Not“; Berliner Landesbeauftragte für Tierschutz „Eichhörnchen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In Österreich und Bayern heißt das Eichhörnchen **„Eichkatzerl“**. Alte Namen zeigen, wie vertraut die Menschen mit ihm waren.
-   - Frage: Wie nennt man das Eichhörnchen in Österreich?
-   - ✔ Eichkatzerl · ✘ Waldhase · ✘ Nussmaus
-2. Wer früher Haselnüsse oder Walnüsse sammelte, wusste: Das Eichhörnchen ist schneller. Die besten Nüsse **sammelt man zeitig**, und **einen Teil lässt man liegen**.
-   - Frage: Warum lässt man beim Nüssesammeln einen Teil liegen?
-   - ✔ als Vorrat für Eichhörnchen und andere Tiere · ✘ weil sie giftig sind · ✘ weil man sie nicht tragen kann
-3. Bei **Schnee und strengem Frost** darf man Eichhörnchen helfen: mit **ungesalzenen Nüssen**, Sonnenblumenkernen oder Bucheckern an einer Stelle, die Katzen nicht erreichen.
-   - Frage: Womit hilfst du Eichhörnchen bei Schnee und Frost?
-   - ✔ ungesalzene Nüsse und Sonnenblumenkerne · ✘ gesalzene Erdnüsse · ✘ Brot und Kuchen
-   
-Quellen: derStandard „Eichkatzerl im Winterpelz“ und „Hamstern wie ein Eichkatzerl“; gartenjournal.net „Haselnuss Ernte“ (genug für die Tiere übrig lassen); Ökotest „Eichhörnchen füttern: Wann ist das sinnvoll?“; Utopia „Winter: So kannst du Eichhörnchen jetzt helfen“.
+1. Alte Fährtenkunde: Eine **Haselnuss in zwei Hälften gesprengt**, ohne Nagespuren am Rand, war ein **Eichhörnchen**.
+   - Frage: Eine Haselnuss liegt in zwei sauberen Hälften da. Wer war es?
+   - ✔ ein Eichhörnchen · ✘ eine Haselmaus · ✘ eine Waldmaus
+2. Ein **kreisrundes, glattes Loch** in der Nuss mit **schrägen oder parallelen Zahnspuren** stammt von der **Haselmaus**. **Rauer Rand** mit senkrechten Spuren deutet auf **Mäuse**.
+   - Frage: Eine Nuss hat ein rundes Loch mit glattem Rand. Wer war es?
+   - ✔ die Haselmaus · ✘ das Eichhörnchen · ✘ die Waldmaus
+3. „**Schwarze Eichhörnchen** sind Fremde“ ist falsch. Sie sind **heimisch**. Ihr Fell ist länger und dichter, darum sieht man sie öfter in **höheren, kühlen und feuchten Lagen**. Der **Bauch bleibt hell**.
+   - Frage: Wo sind dunkle Eichhörnchen häufiger?
+   - ✔ in höheren, kühlen Lagen · ✘ nur in Südeuropas Städten · ✘ nur dort, wo Grauhörnchen leben
+
+Quellen: Pro Natura „Wer hat die Nuss benagt?“; NABU „Das Eichhörnchen im Porträt“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das Eichhörnchen ist in Deutschland **besonders geschützt**. Man darf es nicht fangen, halten oder sein Kobel zerstören.
-   - Frage: Darf man ein Eichhörnchen fangen und als Haustier halten?
-   - ✔ Nein, es ist besonders geschützt. · ✘ Ja, jederzeit. · ✘ Ja, wenn es klein ist.
-2. In heißen, trockenen Sommern hilft eine **flache Wasserschale** im Garten, gut erreichbar und sauber gehalten.
-   - Frage: Wie hilfst du Eichhörnchen im heißen Sommer?
-   - ✔ mit einer flachen, sauberen Wasserschale · ✘ mit einem Eimer voll Limonade · ✘ gar nicht
-3. Wer **Nussbäume, Haselsträucher** oder **alte Bäume** im Garten stehen lässt oder pflanzt, gibt Eichhörnchen Futter und Platz für ihren Kobel.
-   - Frage: Was hilft Eichhörnchen auf Dauer am meisten?
-   - ✔ Nussbäume, Haselsträucher und alte Bäume · ✘ Steingärten · ✘ ein kurz gemähter Rasen
-   
-Quellen: Bundesartenschutzverordnung, Anlage 1 (Sciurus vulgaris, besonders geschützt); Bundesnaturschutzgesetz § 44; SDW „Tierfaltblatt Eichhörnchen“; zooplus Magazin „Eichhörnchen“ (Wasserschale); Land Salzburg „Gartentipp Winter 2024“.
+1. Das **Grauhörnchen** aus Nordamerika **verdrängt** unsere Art: Es ist größer, lebt dichter und plündert Vorräte. Oft trägt es ein **Pockenvirus**, das ihm nicht schadet, unsere Eichhörnchen aber **tötet**.
+   - Frage: Warum ist das Grauhörnchen so gefährlich für unsere Art?
+   - ✔ es verdrängt sie und überträgt ein tödliches Virus · ✘ es frisst vor allem junge Eichhörnchen · ✘ es paart sich mit ihnen und färbt sie grau
+2. Erkennen: Das Grauhörnchen hat **keine Haarbüschel an den Ohren**, einen **weißen Rand am Schwanz** und ist schwerer (etwa 400 bis 700 g statt rund 300 g). **Nie fremde Tiere aussetzen.**
+   - Frage: Woran erkennst du ein Grauhörnchen?
+   - ✔ keine Ohrpinsel und weißer Schwanzrand · ✘ lange Ohrpinsel und roter Schwanz · ✘ schwarzer Rücken mit gelbem Bauch
+3. Das Eichhörnchen ist **besonders geschützt**: nicht fangen, halten oder Kobel zerstören. Am meisten helfen **Nussbäume, Haselsträucher und alte Bäume**, im heißen Sommer eine **flache Wasserschale**.
+   - Frage: Was hilft auf Dauer am meisten?
+   - ✔ Nussbäume, Haselsträucher und alte Bäume · ✘ ein Eichhörnchen im Käfig pflegen · ✘ den Garten regelmäßig kahl schneiden
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: waldwissen.net „Grauhörnchen in der Schweiz“; Bundesartenschutzverordnung Anlage 1; Bundesnaturschutzgesetz § 44; SDW „Tierfaltblatt Eichhörnchen“.
+
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

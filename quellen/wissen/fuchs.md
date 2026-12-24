@@ -41,55 +41,55 @@ Quellen: NABU „Keine Scheu vor Menschen in der Stadt“; Senatsverwaltung Berl
 Quellen: Lanius 28 (2019) „Fuchs oder Hund?“ (Trittsiegel, Balken, Zehenstellung, Gangart); Deutsche Wildtier Stiftung „Ratgeber Fährten und Spuren“; waldwissen.net „Die Kunst des Fährtenlesens“; ANL Bayern „Tierspuren“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Hauptbeute des Fuchses sind **Mäuse**, vor allem Feld- und Wühlmäuse. Damit hilft er Bauern und **jungen Waldpflanzungen**, an denen Mäuse nagen.
-   - Frage: Wie nützt der Fuchs jungen Bäumen?
-   - ✔ Er frisst viele Mäuse, die an jungen Bäumen nagen. · ✘ Er düngt sie mit Laub. · ✘ Gar nicht.
-2. Im Sommer und Herbst frisst er auch **Früchte**, zum Beispiel Heidelbeeren, dazu Käfer, Vögel und Aas. In der Stadt sucht er Essensreste.
-   - Frage: Was frisst ein Fuchs außer Mäusen?
-   - ✔ auch Beeren, Käfer und Essensreste · ✘ nur Gras · ✘ nur Fische
-3. Der Fuchs ist der wichtigste Wirt des **Fuchsbandwurms**. Auch **Hunde und Katzen, die Mäuse fangen**, können ihn bekommen. Man lässt sie darum regelmäßig **entwurmen**.
-   - Frage: Welche Haustiere sollten besonders regelmäßig entwurmt werden?
-   - ✔ Hunde und Katzen, die Mäuse fangen · ✘ Goldfische · ✘ Wellensittiche
-   
-Quellen: Kanton Freiburg „Fuchs“ (Feld- und Wühlmäuse Hauptbeute); Senatsverwaltung Berlin „Fuchs“ (Dezimierung der Mäuse bei Aufforstungen); Wildpark Eekholt „Rotfuchs“ (Früchte); LGL Bayern „Der Fuchsbandwurm“; Landratsamt Böblingen „Fuchsbandwurm“ (Entwurmung mäusefangender Hunde und Katzen).
+1. Beim **Mäusesprung** springt der Fuchs hoch und stößt von oben zu. Forscher sahen: In hohem Gras oder Schnee gelang das Richtung **Norden** in über 80 %, in manche Richtungen in unter 15 %. Vermutlich hilft ihm das **Erdmagnetfeld**. ⚠ Die Erklärung ist eine Deutung der Forscher.
+   - Frage: In welche Richtung trafen Füchse beim Mäusesprung am besten?
+   - ✔ nach Norden · ✘ nach Westen · ✘ immer zur Sonne hin
+2. Die **Reviere** sind sehr verschieden groß: auf dem Land oft **200 bis 700 Hektar**, in der Stadt viel kleiner (in Zürich etwa 30). Viel Futter bedeutet **kleine Reviere**.
+   - Frage: Warum haben Stadtfüchse kleine Reviere?
+   - ✔ weil sie dort viel Futter auf kleinem Raum finden · ✘ weil sie in der Stadt langsamer laufen · ✘ weil sie dort keine Jungen bekommen
+3. Meist lebt ein **Paar** zusammen, und der **Rüde hilft** bei den Jungen. Bei manchen Füchsen bleiben **Töchter** in der Familie und helfen mit.
+   - Frage: Wer hilft in Mitteleuropa meist bei der Aufzucht?
+   - ✔ der Vater der Welpen · ✘ ein benachbarter Dachs · ✘ niemand außer der Mutter
+
+Quellen: Universität Duisburg-Essen, Pressemitteilung 2011 (Mäusesprung); Umweltministerium Luxemburg „Füchse in Luxemburg“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Gegen Füchse im Garten hilft: **Mülltonnen schließen**, **Kompost abdecken** und **kein Hunde- oder Katzenfutter** draußen stehen lassen.
-   - Frage: Wie hältst du Füchse vom Garten fern?
-   - ✔ Futterquellen wegnehmen und Kompost abdecken · ✘ Essensreste auslegen · ✘ die Tür offen lassen
-2. **Fuchskot** entfernt man mit Handschuhen oder Schaufel, besonders dort, wo **Kinder spielen**. Gemüsebeete lassen sich mit einem **Zaun** schützen.
-   - Frage: Was tust du mit Fuchskot auf dem Spielplatz im Garten?
-   - ✔ mit Schaufel oder Handschuhen entfernen · ✘ liegen lassen · ✘ mit bloßen Händen wegwerfen
-3. Die **Räude** wird von Milben übertragen. Ein Hund kann sie sich an Füchsen, Fuchsbauen oder sogar an Gras holen, das ein kranker Fuchs berührt hat. Starkes **Kratzen** beim Hund ist ein Zeichen: dann zum Tierarzt. Räude ist gut behandelbar.
-   - Frage: Dein Hund kratzt sich nach dem Waldspaziergang ständig. Was tust du?
-   - ✔ zum Tierarzt gehen, es könnte Räude sein · ✘ abwarten, das geht immer weg · ✘ ihn mit Fuchsfell einreiben
-   
-Quellen: Landkreis Tübingen „Füchse im Wohngebiet“; Stadt Konstanz „Füchse in der Stadt“; Gemeinde Schaan „Fuchs“ (Fuchskot im Spielbereich, Zaun, Maschenweite); t-online „Fuchsräude erkennen: So schützen Sie Ihren Hund“; ESCCAP „Milben beim Hund“.
+1. Der **Fuchsbandwurm** macht beim Menschen eine seltene, aber gefährliche Leberkrankheit. Sie zeigt sich oft erst nach etwa **10 bis 15 Jahren**. **Hunde und Katzen, die Mäuse fangen**, regelmäßig **entwurmen** lassen.
+   - Frage: Wann zeigt sich eine Ansteckung mit dem Fuchsbandwurm oft?
+   - ✔ erst viele Jahre später · ✘ noch am selben Abend · ✘ nach genau einer Woche
+2. Die **Eier** bleiben draußen **monatelang** ansteckend. **Kurzes Aufkochen** tötet sie nicht sicher. Nach Garten- oder Hundepflege **Hände waschen**, Fuchskot mit Handschuhen oder Schaufel entfernen.
+   - Frage: Was gilt für die Eier des Fuchsbandwurms?
+   - ✔ sie sind sehr zäh und halten Monate · ✘ sie sterben nach einer Stunde an der Luft · ✘ sie werden durch kurzes Aufkochen sicher tot
+3. **Räude** kommt von Milben. Ein Hund kann sie sich an Füchsen, Bauen oder berührtem Gras holen. **Starkes Kratzen**: zum Tierarzt. Gegen Füchse am Haus: **Müll schließen, kein Tierfutter** draußen.
+   - Frage: Dein Hund kratzt sich ständig. Was ist richtig?
+   - ✔ zum Tierarzt, es kann Räude sein · ✘ ein paar Wochen abwarten · ✘ ihn mit Essig abreiben
+
+Quellen: RKI-Ratgeber „Echinokokkose“; Landratsamt Böblingen „Fuchsbandwurm“; ESCCAP „Milben beim Hund“; Landkreis Tübingen „Füchse im Wohngebiet“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die Tollwut wurde in Deutschland mit **Impfködern** besiegt, die man für Füchse auslegte. Seit 2008 ist das Land frei von Fuchs-Tollwut. Nur bei **Fledermäusen** kommt Tollwut noch vor.
-   - Frage: Wie wurde die Fuchs-Tollwut besiegt?
-   - ✔ mit Impfködern für Füchse · ✘ indem alle Füchse eingesperrt wurden · ✘ gar nicht, es gibt sie noch überall
-2. Füchse wohnen oft in **Dachsbauen**, manchmal sogar **gemeinsam mit Dachsen** im selben großen Bau.
-   - Frage: Wo wohnen Füchse oft?
-   - ✔ in alten oder bewohnten Dachsbauen · ✘ in Vogelnestern · ✘ in hohlen Bäumen hoch oben
-3. Einen **Dachsbau** erkennt man an tief ausgetretenen **Rinnen** vor den Eingängen und an kleinen **Kotgruben** in der Nähe. Der Dachs polstert seinen Kessel mit Laub und Moos, der Fuchs nicht.
-   - Frage: Woran erkennst du einen Dachsbau?
-   - ✔ ausgetretene Rinnen vor den Eingängen und Kotgruben · ✘ an einem Schild · ✘ an Federn im Eingang
-   
-Quellen: LGL Bayern „Tollwut“ und „Tollwut-Monitoring“ (Fledermaustollwut weiter vorhanden); Schwäbische Zeitung „Schnauze weg vom toten Fuchs“ (Impfköder); NABU „Der Dachs“ (Fuchs und Dachs im selben Bau); Landkreis Esslingen „Faltblatt Dachs“; Kanton Aargau „Merkblatt Dachs“ (Rinnen, Latrinen, Polster).
+1. Alte Warnung: „**Keine Waldbeeren, wegen dem Fuchsbandwurm!**“ Studien finden bei Beeren vom Strauch nur ein **kleines Risiko**. Größer ist es bei **Hundehaltung**. Bodennahes (Erdbeeren, Salat, Pilze) trotzdem **waschen**.
+   - Frage: Was ist vom großen Risiko durch Brombeeren zu halten?
+   - ✔ es wird überschätzt, waschen bleibt sinnvoll · ✘ jede Waldbeere steckt sicher an · ✘ Beeren sind das allergrößte Risiko überhaupt
+2. „Viel Abschießen heißt wenige Füchse“ ist zu einfach: Wo stark gejagt wird, bekommen **80 bis 90 %** der Weibchen Junge, in englischen Städten ohne diesen Druck nur etwa 25 %. **Verluste gleichen Füchse schnell aus.** Luxemburg jagt den Fuchs seit **2015** nicht mehr.
+   - Frage: Wie reagieren Füchse auf starke Bejagung?
+   - ✔ mehr Weibchen bekommen Junge · ✘ sie bekommen keine Welpen mehr · ✘ sie wandern alle für immer ab
+3. Die Fuchs-**Tollwut** wurde mit ausgelegten **Impfködern** besiegt. Deutschland ist seit **2008** frei davon. Bei **Fledermäusen** kommt Tollwut noch vor: nicht anfassen.
+   - Frage: Welches Tier kann in Deutschland noch Tollwut haben?
+   - ✔ die Fledermaus · ✘ der Rotfuchs · ✘ die Hauskatze im Winter
+
+Quellen: Spektrum.de „Lauert der gefährliche Fuchsbandwurm wirklich auf Waldbeeren?“; Umweltministerium Luxemburg „Füchse in Luxemburg“; LGL Bayern „Tollwut“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Füchse **nie füttern**. Gefütterte Füchse werden zutraulich, verlieren die Scheu und kommen sogar in Häuser.
-   - Frage: Warum fütterst du Füchse nicht?
-   - ✔ weil sie sonst zutraulich werden und in Häuser kommen · ✘ weil sie nur Gras fressen · ✘ weil sie sonst schneller rennen
-2. Junge Füchse, die allein vor dem Bau spielen, sind **nicht verlassen**. Die Mutter ist in der Nähe. Man **lässt sie in Ruhe** und nimmt sie nie mit.
-   - Frage: Du siehst junge Füchse allein am Bau. Was tust du?
-   - ✔ Abstand halten und sie in Ruhe lassen · ✘ sie mitnehmen · ✘ sie aus dem Bau locken
-3. Einen **Fuchsbau mit Welpen** stört man nicht. Wer einen Bau im Garten hat, wartet, bis die Jungen groß sind und von selbst weiterziehen, und fragt die **Naturschutzbehörde** oder den Jäger um Rat.
-   - Frage: Im Garten ist ein Fuchsbau mit Jungen. Was ist richtig?
-   - ✔ in Ruhe lassen und Rat bei Fachleuten holen · ✘ den Eingang zuschütten · ✘ Feuerwerk hineinwerfen
-   
-Quellen: Landkreis Tübingen „Füchse im Wohngebiet“ (nicht füttern, zutraulich); Landeshauptstadt Hannover „Jungtiere bei Elterntieren lassen“ (2025); Senatsverwaltung Berlin „Fuchs“; Landkreis Bodensee „Infoblatt Fuchs“.
+1. Ein gesunder Stadtfuchs gehört nicht gefüttert: Er wird **zutraulich** und kommt sogar in Häuser. Darum gilt das auch, wenn er bettelt.
+   - Frage: Was macht Füchse aufdringlich?
+   - ✔ dass Menschen sie füttern · ✘ Füchse hören schlecht · ✘ Füchse mögen Autos
+2. Allein spielende **Welpen** vor dem Bau sind **nicht verlassen**. Bau mit Jungen **nicht stören oder zuschütten**, sondern warten, bis sie weiterziehen, und Jäger oder Naturschutzbehörde um Rat fragen.
+   - Frage: Im Garten wohnt eine Fuchsfamilie. Was tust du?
+   - ✔ Ruhe geben und Fachleute fragen · ✘ den Eingang nachts verschließen · ✘ die Welpen ins Tierheim tragen
+3. Der Fuchs frisst vor allem **Feld- und Wühlmäuse** und hilft so Feldern und **jungen Baumpflanzungen**. Das gibst du weiter, wenn er nur als Hühnerdieb gilt. Hühner sichert ein **geschlossener Stall** in der Nacht.
+   - Frage: Was ist die Hauptbeute des Fuchses?
+   - ✔ Mäuse · ✘ Haushühner · ✘ Rehe
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Landkreis Tübingen „Füchse im Wohngebiet“; Senatsverwaltung Berlin „Fuchs“; Kanton Freiburg „Fuchs“. ⚠ Stallsicherung ist allgemeines Halterwissen.
+
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

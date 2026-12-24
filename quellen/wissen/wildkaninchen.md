@@ -41,55 +41,55 @@ Quellen: Wikipedia „Wildkaninchen“ (Baue in sandigem Boden, Dämmerungsaktiv
 Quellen: Wikipedia „Wildkaninchen“ (Unterschiede zum Hasen); vorhandene Datei `feldhase.md` zum Jungtier.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Kaninchenbaue dienen auch **Vögeln** als Bruthöhlen. Wo sie grasen, bleiben **offene Stellen** für seltene Pflanzen.
-   - Frage: Wem helfen Kaninchenbaue außerdem?
-   - ✔ manchen Vögeln als Bruthöhle · ✘ nur den Fischen im Teich · ✘ niemandem, sie bleiben leer
-2. Zwei Seuchen haben die Bestände stark dezimiert: **Myxomatose** (geschwollene Augen) und **RHD** (rasch tödlich). Für **Menschen** sind beide ungefährlich.
-   - Frage: Sind Myxomatose und RHD für Menschen gefährlich?
-   - ✔ Nein, sie treffen Kaninchen, nicht Menschen. · ✘ Ja, sie führen beim Menschen zu Fieber. · ✘ Ja, schon beim bloßen Ansehen.
-3. Anders ist die **Hasenpest** (Tularämie): Sie kann auf **Menschen** übergehen. Tote Tiere darum **nie mit bloßen Händen** anfassen.
-   - Frage: Warum fasst du tote Kaninchen nicht an?
-   - ✔ Die Hasenpest kann auf Menschen übergehen. · ✘ Sie beißen auch nach dem Tod noch. · ✘ Ihr Fell färbt die Hände dauerhaft.
+1. Eine Kolonie auf dem Land hat bis zu etwa **20 erwachsene Tiere**, ein eigenes **Revier** und eine strenge **Rangordnung** mit je einem führenden Weibchen und Männchen. Ihr Bau reicht bis etwa **3 Meter tief** und hat Ausgänge in mehrere Richtungen.
+   - Frage: Wie ist eine Wildkaninchen-Kolonie geordnet?
+   - ✔ mit fester Rangordnung und eigenem Revier · ✘ als lose Herde ohne festen Ort · ✘ jedes Tier allein in eigenem Revier
+2. Am Geruch von Urin und Kot erkennen sie **Geschlecht, Paarungsbereitschaft und Rang**. Auf dem Land legt die Kolonie **gemeinsame Kotplätze** nahe dem Bau an. Daran erkennst du, dass hier Kaninchen wohnen.
+   - Frage: Was zeigt ein gemeinsamer Kotplatz neben Erdlöchern?
+   - ✔ hier lebt eine Kaninchen-Kolonie · ✘ hier schläft ein einzelner Feldhase · ✘ hier hat ein Dachs sein Winterlager
+3. Bei Gefahr **klopfen** sie mit den Hinterläufen auf den Boden und warnen so die anderen.
+   - Frage: Wie warnt ein Kaninchen die Kolonie?
+   - ✔ durch Klopfen mit den Hinterläufen · ✘ durch lautes Bellen am Bau · ✘ durch Aufstellen der Rückenhaare
 
-Quellen: Wikipedia „Wildkaninchen“ (Myxomatose, RHD, Bruthöhlen, offene Stellen); AGES und Land Niederösterreich „Hasen- und Kaninchenpest“ (Tularämie auf den Menschen übertragbar).
+Quellen: NABU „Wildkaninchen erobern die Stadt“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Hauskaninchen **impft** man gegen Myxomatose und RHD. Frag den **Tierarzt**.
-   - Frage: Wie schützt man eigene Kaninchen vor diesen Seuchen?
-   - ✔ durch Impfen beim Tierarzt · ✘ durch Waschen mit Seifenwasser · ✘ durch Füttern mit Salz
-2. Im Garten hält ein **enger Zaun**, der auch **in die Erde** reicht, Kaninchen vom Gemüse fern.
-   - Frage: Wie schützt du dein Gemüsebeet?
-   - ✔ mit einem engen Zaun, der in die Erde reicht · ✘ mit Gift in den Bauen · ✘ indem du die Baue mit Jungen zuschüttest
-3. Wildkaninchen unterliegen dem **Jagdrecht**. Nur Jäger dürfen sie erlegen oder mit **Frettchen** jagen.
-   - Frage: Wer darf Wildkaninchen fangen?
-   - ✔ nur Jagdberechtigte · ✘ jeder Gartenbesitzer ohne Regeln · ✘ jeder mit einem Käscher
+1. Kaninchen **fressen einen Teil ihres Kots sofort wieder**: den weichen **Blinddarmkot** mit Eiweiß, Bakterien und B-Vitaminen. Das ist **gesund und nötig**. Die harten Kugeln bleiben liegen.
+   - Frage: Dein Kaninchen frisst weichen Kot direkt vom Po. Was ist das?
+   - ✔ ganz normal, so nutzt es die Nahrung zweimal · ✘ ein sicheres Zeichen für Würmer · ✘ ein Zeichen, dass ihm Fleisch fehlt
+2. Die Kaninchenseuche **RHD** reist auch mit **Schuhen, Händen, Futter und Insekten**. Das Virus ist außerhalb des Tieres sehr zäh, und RHD führt oft in **1 bis 3 Tagen** nach der Ansteckung zum Ausbruch. Hauskaninchen schützt nur eine **Impfung** richtig, und sie muss auch die neue Form **RHDV-2** abdecken.
+   - Frage: Schützt es Kaninchen im Stall genug, wenn sie nie ein Wildkaninchen treffen?
+   - ✔ Nein, das Virus kommt auch mit Schuhen und Futter · ✘ Ja, es springt nur beim Beschnuppern über · ✘ Ja, solange der Stall im Freien steht
+3. Wildkaninchen unterliegen dem **Jagdrecht**. Schäden im eigenen Garten erlauben dir nicht, sie selbst zu töten. In **befriedeten Bezirken** (z. B. Haus und Hof) kann die **Jagdbehörde** bestimmte Jagdhandlungen erlauben. ⚠ Die Regeln sind je Bundesland verschieden.
+   - Frage: Kaninchen verwüsten deinen Hausgarten. Was darfst du?
+   - ✔ Zaun bauen und für mehr die Jagdbehörde fragen · ✘ sie selbst mit Fallen fangen · ✘ die Eingänge der Baue mit Jungen zuschütten
 
-Quellen: Bundesjagdgesetz § 2 (Wildkaninchen jagdbar); AGES (Impfung). ⚠ Ausnahmen für Gärten und befriedete Bezirke je nach Bundesland verschieden.
+Quellen: chemie.de-Lexikon „Caecotrophie“; NABU „Wildkaninchen erobern die Stadt“; AGES „Hämorrhagische Krankheit der Kaninchen“; Bayerisches Jagdgesetz Art. 6.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher hielt man sie als **Fleischquelle** in Gehegen. Bis heute ist das Kaninchen ein Tier, das man **mit wenig Platz und Grünfutter** halten kann, wenn man es **artgerecht** tut.
-   - Frage: Worauf kommt es bei der Kaninchenhaltung an?
-   - ✔ auf viel Bewegung, Gesellschaft und Futter · ✘ auf einen winzigen Käfig allein · ✘ auf Brot als einziges Futter
-2. Alte Meinung: **„Kaninchen fressen gern viele Möhren.“** Prüfen: Möhren sind nur ein **Leckerbissen**. Grundlage sind **Heu und Grünzeug**.
+1. Alte Meinung: **„Kaninchen brauchen vor allem Möhren.“** Wild fressen sie **Gräser, Kräuter, Triebe**, sogar Disteln und Brennnesseln. Daran orientiert sich die Haltung: **Heu und Grünzeug**, Möhren nur als Leckerbissen.
    - Frage: Was ist die Grundnahrung für Kaninchen?
-   - ✔ Heu und frisches Grün · ✘ viele Möhren und Zucker · ✘ Brot und Fleisch
-3. In Spanien, ihrer Heimat, waren sie so häufig, dass **Luchse** von ihnen leben. Fehlen die Kaninchen, fehlt dem Luchs das Futter.
-   - Frage: Welches Tier leidet, wenn Kaninchen fehlen?
-   - ✔ der Pardelluchs in Spanien · ✘ der Eisbär am Nordpol · ✘ der Delfin im Meer
+   - ✔ Heu, Gräser und Kräuter · ✘ vor allem Möhren und Obst · ✘ Brot, Körner und Küchenreste
+2. In harten Wintern nagen Wildkaninchen an der **Rinde junger Bäume**. Wer im Garten junge Obstbäume hat, schützt den Stamm rechtzeitig mit **Drahtgitter oder einer Manschette**.
+   - Frage: Wie schützt du junge Obstbäume vor Winterfraß?
+   - ✔ den Stamm mit Gitter oder Manschette umhüllen · ✘ den Stamm mit Salz einreiben · ✘ die unteren Zweige abschneiden
+3. Ein **Hauskaninchen** ist ein Gruppentier wie seine wilden Vorfahren. Ein einzelnes Tier in einer kleinen Kiste, wie früher oft üblich, passt nicht dazu. Es braucht **mindestens einen Artgenossen** und Platz zum Laufen und Graben.
+   - Frage: Was braucht ein Hauskaninchen außer Futter?
+   - ✔ Gesellschaft, Platz und Bewegung · ✘ Ruhe allein in einer engen Kiste · ✘ einen warmen Platz am Ofen
 
-Quellen: Wikipedia „Wildkaninchen“ (Heimat Iberische Halbinsel, Pardelluchs). ⚠ Fütterungsregeln sind allgemeines Tierhalterwissen.
+Quellen: NABU „Wildkaninchen erobern die Stadt“ (Nahrung, Rinde, Kolonie). ⚠ Gitterschutz und Haltungsregeln sind allgemeines Garten- und Tierhalterwissen.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In seiner Heimat gilt das Wildkaninchen weltweit inzwischen als **„gefährdet“**, anderswo ist es Plage. Es kommt auf den **Ort** an.
-   - Frage: Wie steht es um das Wildkaninchen weltweit?
-   - ✔ In seiner Heimat ist es gefährdet. · ✘ Es ist überall gleich häufig. · ✘ Es ist schon überall ausgestorben.
-2. Siehst du viele **tote oder kranke** Kaninchen, melde es **Jäger oder Veterinäramt**.
-   - Frage: Wem meldest du viele tote Kaninchen?
-   - ✔ dem Jäger oder dem Veterinäramt · ✘ der Müllabfuhr ohne Hinweis · ✘ niemandem, das ist normal
-3. Gib weiter: **Nie Haustiere aussetzen** und Jungtiere in Ruhe lassen.
-   - Frage: Welche Regel gibst du weiter?
-   - ✔ keine Haustiere aussetzen, Jungtiere in Ruhe lassen · ✘ Jungtiere immer retten und mitnehmen · ✘ kranke Tiere mit der Hand streicheln
+1. Zwei Seuchen, **Myxomatose** und **RHD**, haben die Bestände stark verkleinert. Weltweit gilt die Art seit 2018 als **„gefährdet“**, obwohl sie anderswo, wohin Menschen sie brachten, eine Plage ist.
+   - Frage: Wie steht es um das Wildkaninchen in seiner Heimat?
+   - ✔ es ist dort gefährdet · ✘ es ist dort eine Plage · ✘ es ist dort erst neu eingeführt
+2. In Spanien und Portugal, seiner Heimat, hängt der seltene **Pardelluchs** vom Kaninchen ab. Verschwindet es, fehlt ihm das Futter.
+   - Frage: Welches Tier hängt besonders vom Wildkaninchen ab?
+   - ✔ der Pardelluchs auf der Iberischen Halbinsel · ✘ der Eisbär in der Arktis · ✘ der Fischotter an der Ostsee
+3. Siehst du mehrere **tote oder sichtbar kranke** Kaninchen, fass sie **nicht an** (auch wegen der **Hasenpest**, die auf Menschen übergeht) und melde es **Jäger oder Veterinäramt**.
+   - Frage: Du findest mehrere tote Kaninchen. Was tust du?
+   - ✔ nicht anfassen und Jäger oder Veterinäramt melden · ✘ einsammeln und im Garten vergraben · ✘ liegen lassen und niemandem davon erzählen
 
-Quellen: Wikipedia „Wildkaninchen“ (Einstufung der IUCN „gefährdet“ seit 2018, Rückgang in Deutschland durch Seuchen).
+Quellen: Wikipedia „Wildkaninchen“ (Einstufung, Pardelluchs, Seuchen); AGES und Land Niederösterreich „Hasen- und Kaninchenpest“.
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

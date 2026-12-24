@@ -41,55 +41,55 @@ Quellen: Berlin „Das Wildschwein“; Wildpark Eekholt „Wildschwein“; Kanto
 Quellen: Deutscher Jagdverband „Fährten und Spuren“; ANL Bayern „Tierspuren“; Kanton Wallis (Altersklassen); Berlin „Das Wildschwein“; Wildpark Eekholt.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wildschweine wälzen sich gern im Schlamm, in der **Suhle**. Das kühlt und hilft gegen Plagegeister wie Zecken. Danach reiben sie sich an einem Baum, dem **Malbaum**, an dem dann Schlamm und Borsten kleben.
-   - Frage: Wozu nehmen Wildschweine ein Schlammbad?
-   - ✔ zum Abkühlen und gegen Plagegeister · ✘ um sich zu verstecken · ✘ um Fische zu fangen
-2. Beim Wühlen **lockern** Wildschweine den Waldboden, und Eicheln und Bucheckern kommen in die Erde. So helfen sie, dass neue Bäume keimen.
-   - Frage: Wie helfen Wildschweine dem Wald?
-   - ✔ Sie lockern den Boden, und Samen kommen in die Erde. · ✘ Sie fällen alte Bäume. · ✘ Gar nicht.
-3. Wildschweine fressen gern Pilze, die tief im Boden wachsen. So nehmen sie noch **radioaktives Cäsium** aus dem Tschernobyl-Unfall auf, vor allem in Süddeutschland. Darum ist ihr Fleisch das am stärksten belastete Wildfleisch. Im Handel darf es höchstens **600 Becquerel pro Kilo** haben, Jäger lassen es messen.
-   - Frage: Warum wird Wildschweinfleisch in manchen Gegenden auf Strahlung gemessen?
-   - ✔ Weil Wildschweine belastete Pilze aus dem Boden fressen. · ✘ Weil Wildschweine leuchten. · ✘ Gar nicht, das ist nie nötig.
+1. Die Rotte führt eine erfahrene **Leitbache**. Sie bestimmt Tagesablauf, Wanderungen und den **Zeitpunkt der Fortpflanzung**. Fehlt sie, vermehren sich die Tiere **ungeordnet**.
+   - Frage: Was passiert, wenn der Rotte die Leitbache fehlt?
+   - ✔ die Vermehrung gerät außer Kontrolle · ✘ die Rotte bekommt nie wieder Junge · ✘ die Keiler übernehmen die Aufzucht
+2. Ein Teil der jungen Bachen (etwa **30 bis 50 %**) kann schon mit **7 bis 10 Monaten** trächtig werden. Sie tragen rund **vier Monate**. Darum wächst ein Bestand sehr schnell.
+   - Frage: Ab wann kann eine junge Bache schon Junge bekommen?
+   - ✔ schon im ersten Lebensjahr · ✘ erst mit etwa fünf Jahren · ✘ erst wenn die Leitbache stirbt
+3. **Mastjahre** (viele Eicheln und Bucheckern), milde Winter und Füttern lassen die Tiere schwerer werden und **mehr Junge** bekommen. Nach einem Mastjahr ist darum mit mehr Wildschweinen zu rechnen.
+   - Frage: Was folgt oft auf ein Jahr mit sehr vielen Eicheln?
+   - ✔ mehr Frischlinge · ✘ weniger Frischlinge · ✘ ein langer Winterschlaf
 
-Quellen: Wikipedia „Wildschwein“ (Suhlen); WSL Waldschutz Schweiz „Wildschwein: Reiben“ (Malbaum nahe Suhlen); Nordkurier „Warum Schwarzwild den Wald gesund hält“; Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit (LGL) „Radiocäsium in Wildpilzen und Wildschweinfleisch“ (2024, 2025).
+Quellen: waldwissen.net „Wildschweinproblem“.
 
-## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Wildschweinfleisch muss vor dem Essen auf **Trichinen** untersucht werden, winzige Würmer im Muskel. Das ist **Pflicht**. Man kauft Wildschwein darum nur beim Jäger oder Händler, der das Fleisch untersuchen ließ.
-   - Frage: Was ist bei Wildschweinfleisch Pflicht?
-   - ✔ die Untersuchung auf Trichinen · ✘ es mindestens ein Jahr einzufrieren · ✘ gar nichts
-2. Wildschweinfleisch wird immer **gut durchgegart**: innen mindestens **70 °C für zwei Minuten**. Rohes Wildfleisch behandelt man so sauber wie rohes Hähnchen.
-   - Frage: Wie gart man Wildschweinfleisch?
-   - ✔ gut durch, innen mindestens 70 °C · ✘ innen rosa und roh · ✘ nur kurz anbraten
-3. Den **Garten schützt** ein stabiler Zaun, mindestens 1,50 m hoch und etwa **40 cm tief eingegraben**, denn Wildschweine drücken Zäune von unten hoch. Dazu Kompost abdecken, Fallobst auflesen und Mülltonnen schließen.
-   - Frage: Warum gräbt man einen Wildschweinzaun in den Boden ein?
-   - ✔ weil Wildschweine Zäune von unten hochdrücken · ✘ damit er schöner aussieht · ✘ damit Rehe darüber springen
+## Stufe 5 · Meister · Nutzen und Helfen
+1. Wildschwein muss amtlich auf **Trichinen** (winzige Würmer im Muskel) untersucht sein. **Räuchern, Pökeln und Trocknen** töten die Larven **nicht sicher**, Durchgaren mit mindestens **70 °C** im Kern schon.
+   - Frage: Macht Räuchern unsicheres Wildschweinfleisch sicher?
+   - ✔ Nein, das tötet Trichinenlarven nicht sicher · ✘ Ja, Rauch tötet alle Würmer · ✘ Ja, wenn vorher kräftig gesalzen wird
+2. Vor allem in **Leber** kann das **Hepatitis-E-Virus** stecken. **Einfrieren tötet es nicht**, kurzes Erhitzen oder Mikrowelle reichen nicht. Leber **vollständig durchgaren**.
+   - Frage: Was schützt vor Hepatitis E aus Wildschweinleber?
+   - ✔ vollständig durchkochen oder durchbraten · ✘ vorher eine Woche einfrieren · ✘ kurz in der Mikrowelle erwärmen
+3. **Hunden nie rohes Wildschwein** geben, auch keine Innereien. Es kann das Virus der **Aujeszkyschen Krankheit** (Pseudowut) tragen. Bei Hunden führt sie mit starkem Juckreiz in Stunden bis Tagen zum **Tod**.
+   - Frage: Warum bekommt dein Hund kein rohes Wildschweinfleisch?
+   - ✔ es kann eine für Hunde tödliche Viruskrankheit tragen · ✘ es ist für Hunde zu fett · ✘ Hunde werden davon nur scheu
 
-Quellen: Bayernportal „Trichinenuntersuchung“; Region Hannover „Merkblatt Trichinenuntersuchung Wildschwein“; BfR „Fragen und Antworten zur Afrikanischen Schweinepest“ (70 °C, zwei Minuten); Berlin „Vermeidung von Wildtieren in Kleingärten“.
+Quellen: LGL Bayern „Trichinellose“ und „Aujeszkysche Krankheit“; BfR „Hepatitis-E-Virus: Übertragung durch Haus- und Wildschweine vermeiden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Wildschweine greifen einfach so an“ stimmt nicht. Gefährlich wird es fast nur, wenn ein Tier **keinen Fluchtweg** sieht, verletzt ist oder eine **Bache ihre Frischlinge** verteidigt. Ein Schnaufen und Blasen ist eine Warnung: sofort zurückziehen.
-   - Frage: Wann wird ein Wildschwein gefährlich?
-   - ✔ wenn es keinen Fluchtweg hat oder eine Bache Junge verteidigt · ✘ immer, sobald es einen Menschen sieht · ✘ nie
-2. Manche meinen, man helfe Wildschweinen mit Futter über den Winter. Doch **Füttern ist verboten**, in Berlin drohen bis zu 5.000 Euro Bußgeld. Gefütterte Tiere **verlieren ihre Scheu** und werden aufdringlich.
-   - Frage: Warum darf man Wildschweine nicht füttern?
-   - ✔ Sie verlieren die Scheu und werden aufdringlich, und es ist verboten. · ✘ Weil sie dann zu dick werden und nicht mehr laufen. · ✘ Man darf sie füttern, es ist erlaubt.
-3. Die **Afrikanische Schweinepest** ist für Menschen **ungefährlich**, auch beim Essen. Für Wild- und Hausschweine ist sie fast immer tödlich. Menschen können das Virus aber **weitertragen**.
-   - Frage: Ist die Afrikanische Schweinepest für Menschen gefährlich?
-   - ✔ Nein, aber Menschen können sie weitertragen. · ✘ Ja, sie ist sehr ansteckend für Menschen. · ✘ Ja, man darf kein Schweinefleisch mehr essen.
+1. „Wildschweine greifen einfach so an“ stimmt nicht. Gefährlich wird es fast nur, wenn ein Tier **keinen Fluchtweg** hat, verletzt ist oder eine **Bache ihre Frischlinge** verteidigt. **Schnaufen und Blasen** ist eine Warnung: ruhig zurückziehen.
+   - Frage: Ein Wildschwein schnauft und bläst. Was tust du?
+   - ✔ ruhig zurückgehen und ihm Platz lassen · ✘ klatschend darauf zugehen · ✘ schnell daran vorbeirennen
+2. Alte Gewohnheit: im Winter füttern, um zu helfen. **Füttern ist verboten** (in Berlin bis zu 5.000 Euro Bußgeld). Gefütterte Tiere **verlieren die Scheu**, und zusätzliches Futter lässt den Bestand wachsen.
+   - Frage: Warum hilft Winterfüttern nicht?
+   - ✔ die Tiere verlieren die Scheu und vermehren sich stärker · ✘ die Tiere verlernen das Laufen · ✘ die Tiere wandern dann alle in den Wald zurück
+3. Den Garten schützt ein stabiler Zaun, mindestens **1,50 m hoch** und etwa **40 cm eingegraben**, denn Wildschweine drücken Zäune **von unten** hoch. Dazu Kompost, Fallobst und Abfall unzugänglich machen.
+   - Frage: Warum gräbt man den Zaun ein?
+   - ✔ Wildschweine heben ihn sonst von unten an · ✘ damit der Wind ihn nicht umwirft · ✘ damit Rehe nicht darunter durchkriechen
 
-Quellen: Wochenblatt-Reporter „Wann Begegnungen gefährlich werden“; Nordkurier „Für ihre Frischlinge wird die Bache zur Furie“; Berlin „Das Wildschwein“ (Landesjagdgesetz); BfR „Afrikanische Schweinepest: Keine Gefahr für den Menschen“.
+Quellen: Berlin, Senatsverwaltung „Das Wildschwein“ und „Vermeidung von Wildtieren in Kleingärten“; Wochenblatt-Reporter „Wann Begegnungen gefährlich werden“; waldwissen.net „Wildschweinproblem“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Essensreste nie im Wald lassen**, vor allem Wurst und Schinken. Das Schweinepest-Virus bleibt in solchen Lebensmitteln **über ein Jahr ansteckend**. Frisst ein Wildschwein den Rest, kann sich die Seuche ausbreiten.
-   - Frage: Warum soll man ein Wurstbrot nicht im Wald liegen lassen?
-   - ✔ Wildschweine könnten sich daran mit der Schweinepest anstecken. · ✘ Weil es dort zu schnell trocknet. · ✘ Das ist egal.
-2. Findest du ein **totes Wildschwein**: nicht anfassen, Hund fernhalten, den Ort genau merken (am besten mit dem Handy) und sofort dem **Veterinäramt** melden, außerhalb der Dienstzeit der Polizei.
-   - Frage: Was tust du, wenn du ein totes Wildschwein findest?
-   - ✔ nicht anfassen, Ort merken und dem Veterinäramt melden · ✘ es wegtragen · ✘ ein Foto machen und weitergehen
-3. Im Wald gehören **Hunde an die Leine**. Das schützt Rehkitze und Frischlinge, und es schützt auch den Hund vor einer wütenden Bache.
-   - Frage: Warum gehört der Hund im Wald an die Leine?
-   - ✔ Das schützt die Wildtiere und den Hund selbst. · ✘ Damit er nicht schmutzig wird. · ✘ Nur, wenn es regnet.
+1. Die **Afrikanische Schweinepest** ist für Menschen ungefährlich, für Schweine fast immer tödlich. Das Virus bleibt in Wurst und Schinken **über ein Jahr** ansteckend. Darum **keine Essensreste** im Wald lassen.
+   - Frage: Warum gehört kein Wurstbrot in den Wald?
+   - ✔ es kann Schweine mit der Seuche anstecken · ✘ es macht Wildschweine blind · ✘ es vergiftet die Eicheln
+2. Findest du ein **totes Wildschwein**: nicht anfassen, Hund fernhalten (**im Wald an die Leine**), Ort mit dem Handy merken und dem **Veterinäramt** melden, außerhalb der Dienstzeit der Polizei.
+   - Frage: Was tust du bei einem toten Wildschwein?
+   - ✔ Abstand halten, Ort merken und melden · ✘ es selbst zur Straße ziehen · ✘ mit Laub zudecken und weitergehen
+3. Das „**Wildschwein-Paradoxon**“: Manche Tiere bleiben stark radioaktiv, weil sie tief liegende **Hirschtrüffeln** fressen. Ein Teil des **Cäsiums** stammt sogar aus Atomwaffentests der 1960er Jahre, nicht nur aus Tschernobyl. Darum wird Wildbret weiter gemessen (Grenzwert **600 Becquerel pro Kilo**).
+   - Frage: Warum sinkt die Belastung von Wildschweinfleisch kaum?
+   - ✔ sie fressen Hirschtrüffeln, die Cäsium spät aufnehmen · ✘ sie trinken nur Regenwasser · ✘ in ihrem Körper zerfällt Cäsium nie
 
-Quellen: Region Hannover „Afrikanische Schweinepest“; Nationalpark Eifel „Merkblatt für Wanderer“; Schleswig-Holstein „FAQ Afrikanische Schweinepest“; LGL Bayern „ASP: Häufige Fragen“; Heidelberg24 „Richtiger Umgang mit Wildschweinen“.
+Quellen: Region Hannover „Afrikanische Schweinepest“; BfR „Afrikanische Schweinepest“; Schleswig-Holstein „FAQ ASP“; TU Wien „Das Wildschwein-Paradoxon: endlich gelöst“ (2023); LGL Bayern „Radiocäsium in Wildpilzen und Wildschweinfleisch“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

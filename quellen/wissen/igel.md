@@ -41,55 +41,55 @@ Quellen: NABU „Unterschlupf für Igel im Winter“; wetter.com „Winterschlaf
 Quellen: gartenjournal.net „Was fressen Igel?“; Utopia „Igel füttern“ (kein Obst, keine Nüsse); Utopia „Zu früh aus dem Winterschlaf erwacht“; Ökotest „Wie kann ich Igeln helfen, die zu früh aufwachen?“; Bundestierärztekammer „Igel im Herbst“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Seit **Oktober 2024** steht der Igel auf der **internationalen Roten Liste** als **„potenziell gefährdet“**. In vielen Ländern ging sein Bestand in zehn Jahren um **16 bis 33 Prozent** zurück.
-   - Frage: Wie steht es um den Igel in Europa?
-   - ✔ Er wird seltener und gilt als potenziell gefährdet. · ✘ Es gibt immer mehr Igel. · ✘ Er ist schon ausgestorben.
-2. Ursachen sind **Straßen**, ausgeräumte Landschaften, aufgeräumte Gärten und weniger **Insekten**, seine Hauptnahrung.
-   - Frage: Warum finden Igel weniger Futter?
-   - ✔ weil es weniger Insekten gibt · ✘ weil Igel wählerisch sind · ✘ weil sie nur Pizza mögen
-3. **Schneckenkorn** und Gift im Garten **vergiften Igel** und ihre Nahrung. Wer Igel will, gärtnert ohne Gift.
-   - Frage: Was schadet Igeln im Garten besonders?
-   - ✔ Schneckenkorn und andere Gifte · ✘ ein Laubhaufen · ✘ eine Hecke
-   
-Quellen: Ökotest „Rote Liste: Igel sind erstmals eine bedrohte Art“; derStandard „Igel erstmals als bedrohte Art auf Roter Liste“ (IUCN, 16–33 %); Universität Hamburg „Wildtier des Jahres 2024 ist bedroht“; Region Hannover „Igelschutz und Mähroboter“ (Schneckenkorn).
+1. Im Winterschlaf sinkt die Körperwärme von etwa **35 °C bis auf 5 °C**, das Herz schlägt statt rund 180 nur etwa **9 Mal** in der Minute, und er atmet nur etwa **4 Mal**.
+   - Frage: Was passiert mit dem Herzschlag im Winterschlaf?
+   - ✔ er sinkt auf wenige Schläge je Minute · ✘ er bleibt wie im Sommer · ✘ er wird doppelt so schnell
+2. Dabei verliert er durchschnittlich **30 %** seines Gewichts. Darum braucht ein Jungigel bis November **mindestens 500 g**, ein erwachsener sollte **800 bis 1000 g** wiegen.
+   - Frage: Wie viel sollte ein Jungigel im November mindestens wiegen?
+   - ✔ etwa 500 Gramm · ✘ etwa 100 Gramm · ✘ etwa 3 Kilogramm
+3. Sein Nest ist ein kompaktes Gebilde aus Laub und Gras, **30 bis 60 cm** breit, oft unter Ästen. Die Jungen (meist 5 bis 7) verlassen es erst nach **3 bis 4 Wochen**.
+   - Frage: Was braucht ein Igel für sein Winternest?
+   - ✔ trockenes Laub, Gras und stützende Äste · ✘ eine Grube mit nassem Sand · ✘ ein Loch hoch im Baumstamm
+
+Quellen: Bayerische Akademie für Naturschutz (ANL), Tiere live „Igel“; Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Braucht ein Igel Futter, gibt man **Katzenfutter mit viel Fleisch** oder **ungewürztes Rührei** und eine Schale **frisches Wasser**.
-   - Frage: Was gibst du einem hungrigen Igel?
-   - ✔ fleischreiches Katzenfutter und frisches Wasser · ✘ Milch und Brot · ✘ Äpfel und Nüsse
-2. Früher sammelte man kleine Igel im Herbst ein und ließ sie im Haus überwintern. Heute raten Fachleute davon ab: **Gesunde Igel bleiben draußen**. Der beste Schutz ist ein **naturnaher Garten**.
-   - Frage: Was tust du mit einem gesunden Igel im Herbst?
-   - ✔ ihn draußen lassen · ✘ ihn ins Haus holen · ✘ ihn in den Keller sperren
-3. Ein **kranker oder verletzter** Igel gehört in fachkundige Hände: **Igelstation oder Tierarzt** anrufen.
-   - Frage: Wen rufst du bei einem verletzten Igel an?
-   - ✔ eine Igelstation oder einen Tierarzt · ✘ die Feuerwehr zum Spielen · ✘ niemanden
-   
-Quellen: Ökotest „Igel füttern: Was dabei unbedingt zu beachten ist“; Utopia „Igel füttern“ (Katzenfutter, Rührei); NABU „Igel im Garten“ (Einsammeln früher üblich); Stadt Bonn „Igel in Not“; Landeshauptstadt München „Wildtiere in Not“.
+1. Hilfe braucht ein Igel, wenn er **kälter als deine Hand** ist, **teilnahmslos** wirkt, **wackelig läuft** oder **stark mit Ungeziefer** befallen ist. Dann **Igelstation oder Tierarzt** anrufen.
+   - Frage: Welches Zeichen zeigt, dass ein Igel Hilfe braucht?
+   - ✔ er ist kälter als deine Hand · ✘ er rollt sich bei Berührung ein · ✘ er läuft nachts schnell davon
+2. Als Notfutter eignet sich **eiweißreiches** Futter, etwa **Katzenfutter mit viel Fleisch** oder Rührei, dazu Wasser. **Keine Milch.** **Dauerfütterung schadet**: Die Tiere verfetten und stecken sich an Futterstellen an.
+   - Frage: Warum fütterst du gesunde Igel nicht das ganze Jahr?
+   - ✔ sie verfetten und stecken sich an Futterstellen an · ✘ sie vergessen dann den Winterschlaf für immer · ✘ sie bekommen davon längere Stacheln
+3. Das Gesetz erlaubt, ein **verletztes, krankes oder hilfloses** Tier zum **Gesundpflegen** aufzunehmen. Sobald es allein zurechtkommt, muss es **sofort wieder frei**. Ein gesunder Igel bleibt draußen.
+   - Frage: Wie lange darfst du einen kranken Igel behalten?
+   - ✔ bis er wieder allein zurechtkommt · ✘ so lange es dir Freude macht · ✘ mindestens ein ganzes Jahr
+
+Quellen: Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023 „Igel im Herbst“; Bund Naturschutz „Welcher Igel braucht Hilfe?“; Bundesnaturschutzgesetz § 45 Abs. 5.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Glaube, Igel mögen **Milch**, hat vielen Igeln geschadet. Ein Irrtum, den man weitersagen sollte.
+1. Der alte Glaube, Igel mögen **Milch**, hat vielen geschadet: Sie vertragen den **Milchzucker** nicht und bekommen schweren Durchfall.
    - Frage: Welcher alte Irrtum schadet Igeln?
-   - ✔ dass Igel Milch mögen · ✘ dass Igel Stacheln haben · ✘ dass Igel nachts unterwegs sind
-2. Ein alter **Laub- und Reisighaufen** in der Gartenecke war früher selbstverständlich. Für den Igel ist er **Tagesversteck und Winterquartier**.
-   - Frage: Warum lässt du im Herbst einen Laubhaufen liegen?
-   - ✔ als Winterquartier für Igel · ✘ damit der Wind ihn verteilt · ✘ um Ratten anzulocken
-3. Igel sind **Gartenhelfer**: Sie fressen Käfer, Raupen und Schnecken. Ein Garten mit Igel braucht weniger Gift.
-   - Frage: Warum ist ein Igel im Garten nützlich?
-   - ✔ Er frisst Schnecken, Raupen und Käfer. · ✘ Er gießt die Blumen. · ✘ Er frisst das Unkraut.
-   
-Quellen: Volksstimme „Milch und rohes Hack sind für Igel tabu“; NABU „Unterschlupf für Igel im Winter“; Region Hannover „Igel und Mähroboter“ (Laub- und Reisighaufen); gartenjournal.net „Was fressen Igel?“.
+   - ✔ dass Milch ihnen guttut · ✘ dass Wasser ihnen guttut · ✘ dass sie nachts unterwegs sind
+2. Früher holte man kleine Igel im Herbst zum **Überwintern ins Haus**. Heute gilt: **gesunde bleiben draußen**. Aufnehmen nur, wenn er krank, verletzt oder zu leicht ist.
+   - Frage: Ein gesunder Igel läuft im Herbst durch den Garten. Was tust du?
+   - ✔ ihn draußen lassen · ✘ ihn im Keller überwintern · ✘ ihn in einen anderen Wald fahren
+3. Ein **Laub- und Reisighaufen** in der Ecke ist **Tagesversteck und Winterquartier**. Vor dem Umsetzen, Mähen oder Verbrennen erst **nachsehen**.
+   - Frage: Was tust du, bevor du einen Reisighaufen verbrennst?
+   - ✔ vorsichtig nachsehen und umschichten · ✘ ihn von unten anzünden · ✘ ihn kräftig mit dem Fuß zusammentreten
+
+Quellen: Volksstimme „Milch und rohes Hack sind für Igel tabu“; NABU „Igel im Garten“; NABU „Unterschlupf für Igel im Winter“; Region Hannover „Igelschutz und Mähroboter“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Mähroboter** verletzen und töten viele Igel. Sie dürfen **nur tagsüber** laufen, etwa **zwischen 10 und 17 Uhr**, nie in der Dämmerung oder nachts.
-   - Frage: Wann darf ein Mähroboter laufen, damit Igel sicher sind?
-   - ✔ nur tagsüber, etwa von 10 bis 17 Uhr · ✘ nachts, dann stört er niemanden · ✘ rund um die Uhr
-2. Igel wandern nachts weit. Eine **kleine Lücke im Zaun** (etwa 13 × 13 cm) verbindet Gärten. Ein **Teich** braucht eine **flache Ausstiegsrampe**, sonst ertrinken Igel.
-   - Frage: Was braucht ein Gartenteich, damit Igel nicht ertrinken?
-   - ✔ eine flache Ausstiegshilfe · ✘ einen hohen Zaun im Wasser · ✘ nichts, Igel schwimmen ewig
-3. Vor dem Mähen, Heckenschneiden oder Laubräumen **erst nachsehen**, ob ein Igel darin schläft. Laub- und Reisighaufen werden **nicht gemäht**.
-   - Frage: Was tust du vor dem Mähen unter Hecken?
-   - ✔ nachsehen, ob dort ein Igel schläft · ✘ einfach losmähen · ✘ mit Wasser hineinspritzen
-   
-Quellen: Landeshauptstadt München „Mähroboter und Wildtiere“ (10 bis 17 Uhr); Region Hannover „Igelschutz und Mähroboter“ (Ausstiegsrampen, Laub- und Reisighaufen aussparen); Ökotest „Hunderte verletzte und tote Igel: Wissenschaftler fordern Crashtests für Mähroboter“; Utopia „Kleintiere in Gefahr: Wie Mähroboter sie gefährden“ (Durchgänge 13 × 13 cm).
+1. Forscher werteten **370 gemeldete Schnittverletzungen** bei Igeln aus: **fast die Hälfte (47 %)** endete tödlich. **Mähroboter** nie in Dämmerung oder Nacht laufen lassen, sondern etwa **10 bis 17 Uhr**.
+   - Frage: Wann darf ein Mähroboter laufen?
+   - ✔ nur am Tag, etwa 10 bis 17 Uhr · ✘ nur nachts, wenn niemand stört · ✘ in der Dämmerung, da ist es kühl
+2. Seit **2024** gilt der Igel weltweit als **„potenziell gefährdet“**. Gift im Garten, auch **Schneckenkorn**, trifft ihn und seine Nahrung, und es fehlen Insekten.
+   - Frage: Wie steht es um den Igel?
+   - ✔ er wird seltener und gilt als potenziell gefährdet · ✘ er ist häufiger als je zuvor · ✘ er ist in Europa schon ausgestorben
+3. Verbinde Gärten: eine **Lücke im Zaun** von etwa **13 × 13 cm**. Ein **Teich** braucht eine **flache Ausstiegsrampe**, sonst ertrinken Igel.
+   - Frage: Was braucht ein Teich, damit Igel nicht ertrinken?
+   - ✔ eine flache Ausstiegshilfe · ✘ steile glatte Ränder · ✘ eine Schicht Laub auf dem Wasser
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Leibniz-IZW und Partner, idw „Mähroboter und Igel“; Landeshauptstadt München „Mähroboter und Wildtiere“; derStandard „Igel erstmals auf Roter Liste“; Region Hannover „Igelschutz und Mähroboter“; Utopia „Kleintiere in Gefahr“.
+
+(Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
