@@ -41,55 +41,55 @@ Quellen: Planet Wissen; NABU „Das Ameisenjahr: Vom Ausschwärmen bis zur Winte
 Quellen: Forstwirtschaft in Deutschland „Die Waldameise“; NABU „Das Ameisenjahr“; Spektrum „Süße Heimarbeit“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Waldameisen heißen „**Gesundheitspolizei des Waldes**“: Sie fressen viele Schädlinge wie Borkenkäfer und Blattwespen-Larven und räumen tote und kranke Tiere weg.
-   - Frage: Warum nennt man Waldameisen die Gesundheitspolizei des Waldes?
-   - ✔ Sie fressen Schädlinge und räumen tote Tiere weg. · ✘ Sie verjagen Wanderer. · ✘ Sie bauen Krankenhäuser.
-2. Die Ameisen schützen Blattläuse und bekommen dafür **Honigtau**. Auch **Bienen** sammeln Honigtau und machen daraus **Waldhonig**, zum Beispiel von Fichten, Tannen und Eichen.
-   - Frage: Woraus machen Bienen Waldhonig?
-   - ✔ aus Honigtau von Blattläusen · ✘ aus Baumharz · ✘ aus Ameisensäure
-3. Über **3.000 Pflanzenarten** lassen ihre Samen von Ameisen verbreiten. Die Samen tragen ein kleines, fettiges **Anhängsel** als Lohn. Die Ameisen tragen sie ins Nest, fressen das Anhängsel und lassen den Samen unversehrt liegen.
-   - Frage: Wie helfen Ameisen vielen Pflanzen?
-   - ✔ Sie tragen ihre Samen weiter. · ✘ Sie gießen sie. · ✘ Sie fressen alle Samen auf.
+1. Ein großes Volk mit rund **einer Million** Ameisen braucht im Jahr etwa **500 kg Honigtau** (süße Ausscheidung von Blattläusen) und rund **30 kg Insekten**. Das sind gegen **10 Millionen** Beutetiere, vor allem Raupen, Fliegen und Pflanzensauger.
+   - Frage: Wovon lebt ein großes Waldameisenvolk dem Gewicht nach vor allem?
+   - ✔ von Honigtau der Blattläuse · ✘ von erbeuteten Raupen und Fliegen · ✘ von Samen und Blättern
+2. Die Aufgaben richten sich nach dem **Alter**: **Junge** Arbeiterinnen bleiben im Nest, pflegen die Brut und bessern den Bau aus. **Ältere** gehen nach draußen: jagen, Läuse melken, Wache halten.
+   - Frage: Welche Arbeiterinnen siehst du draußen auf der Ameisenstraße meist?
+   - ✔ die älteren · ✘ die frisch geschlüpften · ✘ nur die Königinnen
+3. In den Hügel tragen manche Waldameisen Klümpchen aus **Baumharz**, in großen Nestern bis zu **20 kg**. Ohne Harz wuchsen im Versuch **mehr Bakterien und Pilze** im Nest.
+   - Frage: Warum bauen Waldameisen Harz in ihren Hügel ein?
+   - ✔ Es hemmt Bakterien und Pilze im Nest. · ✘ Sie ernähren die Larven damit. · ✘ Es färbt den Hügel zur Tarnung dunkel.
 
-Quellen: Planet Wissen; Forstwirtschaft in Deutschland; Spektrum „Süße Heimarbeit“; Volksstimme (dpa) „Waldhonig: Bienen brauchen Läuse“; Universität Wien / Zobodat (Myrmekochorie, über 3.000 Arten).
+Quellen: waldwissen.net „Waldameisen in der Schweiz“; NABU „Das Ameisenjahr“; Spektrum „Klebrige Sanitäreinrichtung“ (Versuch der Universität Lausanne, 2003, an Formica paralugubris).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Abstand halten**: Wer zu nah an den Hügel kommt, wird schnell angegriffen. Nie in einen Ameisenhaufen stochern oder darauf treten, das zerstört Gänge und Brut.
-   - Frage: Was tust du an einem Ameisenhügel?
-   - ✔ mit Abstand anschauen · ✘ mit einem Stock hineinstochern · ✘ darauf sitzen und picknicken
-2. Bei **Waldarbeit** werden Ameisenhügel **markiert** und umfahren, damit Maschinen sie nicht zerstören. Wer Holz macht, achtet darauf.
-   - Frage: Was tut man bei Waldarbeit mit einem Ameisenhügel?
-   - ✔ ihn markieren und umfahren · ✘ ihn platt fahren · ✘ ihn mit Holz zudecken
-3. Ein **Ameisenbiss** brennt kurz. Abwaschen und kühlen hilft. Nur bei starker, großflächiger Schwellung oder Atemnot ruft man ärztliche Hilfe.
-   - Frage: Was hilft bei einem Ameisenbiss?
-   - ✔ abwaschen und kühlen · ✘ kräftig kratzen · ✘ Salz hineinreiben
+1. Zum Verteidigen **beißt** die Ameise und spritzt **Säure** aus dem Hinterleib auf den Angreifer. Darum **nicht mit dem Gesicht** dicht über den Hügel gehen und nie hineinstochern. Ein Biss wird abgewaschen und gekühlt. Bei großer Schwellung oder Atemnot ärztliche Hilfe, bei Atemnot **112**.
+   - Frage: Warum hältst du dein Gesicht nicht dicht über einen Ameisenhügel?
+   - ✔ Die Ameisen können dich mit Säure bespritzen. · ✘ Die Ameisen fliegen dir in die Haare. · ✘ Der Hügel gibt giftige Sporen ab.
+2. Ein Hügel ist nur das **Dach**: Darunter reicht das Erdnest bis zu **zwei Meter** tief. Wer beim Holzmachen oder mit Maschinen nah heranfährt, zerstört mehr als man sieht. Ein **Pflock** als Markierung hilft.
+   - Frage: Wie weit reicht das Nest der Waldameisen nach unten?
+   - ✔ bis zu etwa zwei Meter in die Erde · ✘ nur so tief, wie der Hügel hoch ist · ✘ etwa zehn Zentimeter in die Laubschicht
+3. Waldameisen helfen sich selbst, wenn man ihnen **Licht** lässt: **Lichte Wälder** mit Lücken im Kronendach und viel Bodenpflanzen fördern sie. Dichte, einförmige Forste lassen sie verschwinden.
+   - Frage: Welcher Wald hilft den Waldameisen?
+   - ✔ ein lichter Wald mit Lücken im Kronendach · ✘ ein dichter, dunkler Fichtenforst · ✘ eine frisch geräumte Kahlfläche ohne Bäume
 
-Quellen: waldwissen.net „Die wichtigsten Grundsätze im Ameisenschutz“; Utopia „Ameisenbiss: Diese Hausmittel helfen“; Land Oberösterreich „Fleißige Staatenbildner“.
+Quellen: NABU „Das Ameisenjahr“; waldwissen.net „Waldameisen in der Schweiz“ (Erdnest, Markieren, lichte Wälder); Spektrum Lexikon „Rote Waldameisen“; Utopia „Ameisenbiss“; wissen.de „Ameisen in allen Lebensräumen“ (Säure spritzen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Förster schützen Waldameisen schon seit Jahrzehnten als **Helfer gegen Schadinsekten**. In der Schweiz stehen sie deshalb seit 1966 unter Schutz.
-   - Frage: Warum schützen Förster die Waldameisen schon lange?
-   - ✔ weil sie Schadinsekten fressen · ✘ weil man aus ihnen Honig macht · ✘ weil sie Bäume fällen
-2. Der **Grünspecht** frisst vor allem Ameisen. Mit seiner sehr langen, klebrigen Zunge holt er sie aus den Gängen. Ohne Ameisen gäbe es keinen Grünspecht.
-   - Frage: Was frisst der Grünspecht am liebsten?
-   - ✔ Ameisen · ✘ Nüsse · ✘ Fische
-3. Man hört, Waldameisen würden **Zecken fernhalten**. Das ist **nicht bewiesen**, Forscher untersuchen es noch. Gegen Zecken helfen lange Kleidung und das Absuchen nach dem Waldbesuch.
-   - Frage: Schützen Waldameisen sicher vor Zecken?
-   - ✔ Nein, das ist nicht bewiesen. · ✘ Ja, in ihrer Nähe gibt es nie Zecken. · ✘ Ja, Ameisensäure auf der Haut hilft immer.
+1. Eine junge Königin der Roten Waldameise kann ein Nest **nicht immer allein** gründen. Sie dringt in ein Volk einer **anderen Ameise** ein, etwa der Grauschwarzen Sklavenameise, tötet deren Königin und lässt ihre eigene Brut von deren Arbeiterinnen aufziehen.
+   - Frage: Wie kann eine junge Waldameisen-Königin ein neues Volk gründen?
+   - ✔ Sie übernimmt das Volk einer anderen Ameisenart. · ✘ Sie legt ihre Eier in ein Vogelnest. · ✘ Sie füttert ihre Larven allein mit Nektar.
+2. Völker mit **vielen Königinnen** bilden **Ableger**: Königinnen ziehen mit Arbeiterinnen aus und bauen in der Nähe ein Tochternest. So entstehen ganze **Kolonien** aus vielen Hügeln, die zusammengehören.
+   - Frage: Was können mehrere Ameisenhügel dicht beieinander sein?
+   - ✔ Tochternester eines Volkes · ✘ lauter verfeindete Ameisenarten · ✘ verlassene Nester vom Vorjahr
+3. Königinnen können **über 20 Jahre** alt werden. Ein Hügel, den man zerstört, kann also ein sehr altes Volk sein. **Männchen** entstehen aus unbefruchteten Eiern und sterben nach der Paarung.
+   - Frage: Wie alt kann eine Königin der Waldameisen werden?
+   - ✔ über 20 Jahre · ✘ genau einen Sommer · ✘ höchstens drei Monate
 
-Quellen: waldwissen.net „Waldameisen in der Schweiz“ (Schutz seit 1966); NABU „Ameisen“ und „Grünspecht“; gartenjournal.net „Ameisen gegen Zecken“ (weitere Forschung nötig).
+Quellen: Spektrum Lexikon „Rote Waldameisen“ (Gründung über Formica fusca, Ableger); waldwissen.net „Waldameisen in der Schweiz“ (Zweignester, Alter); NABU „Das Ameisenjahr“ (unbefruchtete Eier).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die hügelbauenden Waldameisen sind **besonders geschützt**. Man darf sie nicht fangen, töten oder ihre Nester stören oder zerstören. Bundesweit stehen sie auf der **Vorwarnliste**.
-   - Frage: Was gilt für Nester der Roten Waldameise?
-   - ✔ Sie sind geschützt und dürfen nicht gestört werden. · ✘ Man darf sie mitnehmen. · ✘ Man soll sie bekämpfen.
-2. Steht ein Nest im Weg, zum Beispiel bei einem Bau, darf man es **nicht selbst umsiedeln**. Das machen nur ausgebildete **Ameisenheger** mit Genehmigung. Man meldet es der unteren Naturschutzbehörde.
-   - Frage: Wer darf ein Waldameisen-Nest umsiedeln?
-   - ✔ nur ausgebildete Ameisenheger mit Genehmigung · ✘ jeder mit einer Schaufel · ✘ niemand muss gefragt werden
-3. Die **Deutsche Ameisenschutzwarte** bildet Ehrenamtliche zu Ameisenhegern aus. Dort kann man selbst lernen, Nester zu kartieren und zu schützen.
-   - Frage: Wo kann man lernen, Waldameisen zu schützen?
-   - ✔ bei der Deutschen Ameisenschutzwarte · ✘ beim Kammerjäger · ✘ das kann man nicht lernen
+1. „Die Rote Waldameise“ sind **mehrere sehr ähnliche Arten**. Die Große und die Kahlrückige Waldameise trennt man mit der **Lupe** an den **Härchen** an Kopfunterseite und Brust. Es gibt auch Mischvölker.
+   - Frage: Womit unterscheiden Fachleute die beiden häufigsten Waldameisen?
+   - ✔ mit der Lupe an den Härchen · ✘ an der Farbe des Hügels · ✘ an der Länge der Ameisenstraße
+2. Forscher zeigten: Ameisen geben ihre eigene **Ameisensäure** auf das gesammelte Harz. Erst diese **Mischung** hemmt einen gefährlichen Schadpilz viel stärker als Harz allein.
+   - Frage: Was macht das Harz im Nest noch wirksamer gegen Pilze?
+   - ✔ Die Ameisen geben Ameisensäure darauf. · ✘ Die Sonne schmilzt es täglich neu. · ✘ Die Ameisen mischen Erde darunter.
+3. Waldameisen und ihre Nester sind **besonders geschützt**. Ein störendes Nest darf **niemand selbst umsetzen**: Man meldet es der unteren Naturschutzbehörde, ausgebildete **Ameisenheger** siedeln es mit Genehmigung um.
+   - Frage: Ein Ameisennest liegt mitten auf der Baustelle. Was ist richtig?
+   - ✔ der Naturschutzbehörde melden · ✘ das Nest selbst mit der Schaufel versetzen · ✘ das Nest abdecken und darauf weiterbauen
 
-Quellen: Bundesartenschutzverordnung, Anlage 1; Umweltbundesamt „Ameise“; Planet Wissen (Vorwarnliste); Deutsche Ameisenschutzwarte (Umsiedlung nur mit Genehmigung, Ameisenheger); DB InfraGO „Grundsätze Infrastrukturprojekte: Waldameisen“; LANU Sachsen „Lehrgang Ameisenschutz 2026“.
+Quellen: Spektrum Lexikon „Rote Waldameisen“ (Behaarung, Mischnester); Brütsch u. a. 2017, „Wood ants produce a potent antimicrobial agent by applying formic acid on tree-collected resin“; Bundesartenschutzverordnung, Anlage 1; Deutsche Ameisenschutzwarte.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

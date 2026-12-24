@@ -41,55 +41,55 @@ Quellen: NABU „Viele Punkte und ein Harlekin“ (Gärten, Parks, Wiesen; seit 
 Quellen: Julius Kühn-Institut, Nützlingsinfo „Coccinella septempunctata“ (Halsschild schwarz mit hellen Vorderecken); Wikipedia „Asiatischer Marienkäfer“ (Larven schwarz bis blaugrau mit verzweigten Borsten und orangen Zeichnungen; Größe); NABU „Viele Punkte und ein Harlekin“ (Halsschild); Wikipedia „Zweipunkt-Marienkäfer“ (schwarze Form mit roten Flecken, 3,5 bis 5,5 mm).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er bekommt **bis zu drei Generationen** im Jahr, der heimische Siebenpunkt meist nur **eine**. Darum hat er sich so **schnell ausgebreitet**.
-   - Frage: Warum breitete sich der Asiatische Marienkäfer so schnell aus?
-   - ✔ Er bekommt bis zu drei Generationen im Jahr. · ✘ Er kann tausend Kilometer am Tag fliegen. · ✘ Er hat keine Beine und rollt.
-2. Seine **Larven fressen** auch **Eier, Larven und Puppen** anderer Marienkäfer. Außerdem trägt er winzige **Schmarotzer** in sich, die ihm nicht schaden, heimische Marienkäfer aber oft töten. ⚠ Wie stark er heimische Arten verdrängt, ist noch nicht ganz geklärt: Fachleute sehen es als **ernste Gefahr**, ältere Freilandstudien fanden noch keinen klaren Rückgang.
-   - Frage: Wie schadet der Asiatische Marienkäfer heimischen Marienkäfern?
-   - ✔ Seine Larven fressen ihre Brut, und er überträgt Schmarotzer. · ✘ Er sticht sie mit einem Stachel. · ✘ Er nimmt ihnen die Punkte weg.
-3. Er frisst auch **Holunderblattläuse**, die der Siebenpunkt meidet, weil sie Giftstoffe haben. Er ist also ein **starker Blattlausfresser**: bis zu **250 Läuse am Tag**. Darum hat man ihn ursprünglich eingesetzt.
-   - Frage: Warum hat man den Asiatischen Marienkäfer nach Europa geholt?
-   - ✔ weil er sehr viele Blattläuse frisst · ✘ weil er Honig macht · ✘ weil er Zecken frisst
+1. In seinem Blut schwimmen winzige Schmarotzer (**Mikrosporidien**). Ihm selbst schaden sie nicht, den heimischen **Siebenpunkt** töten sie. Vermutlich stecken sich Heimische an, wenn sie seine Eier oder Larven **fressen**.
+   - Frage: Warum ist es für den Siebenpunkt gefährlich, Eier des Asiatischen zu fressen?
+   - ✔ Er kann sich mit tödlichen Schmarotzern anstecken. · ✘ Die Eier haben spitze Stacheln. · ✘ Er wird davon zu schwer zum Fliegen.
+2. Außerdem bildet er einen eigenen **keimtötenden Stoff**, das **Harmonin**. Bei einer Ansteckung stellt er zusätzlich viele weitere Abwehrstoffe her. Seine starke **Abwehr gegen Krankheiten** erklärt mit, warum er sich durchsetzt.
+   - Frage: Was hilft dem Asiatischen Marienkäfer gegen Krankheitserreger?
+   - ✔ ein eigener keimtötender Stoff · ✘ ein besonders dicker Panzer · ✘ dass er nur nachts frisst
+3. Seine Larven sind große Fresser: Eine vertilgt in ihrer etwa **zweiwöchigen** Entwicklung rund **90 bis 370 Blattläuse**. Sind die Läuse knapp, gehen die Käfer an **andere Nahrung**, im Herbst auch an süßes Obst.
+   - Frage: Was tut der Käfer, wenn im Herbst die Blattläuse fehlen?
+   - ✔ Er frisst auch süßes Obst. · ✘ Er fliegt nach Asien zurück. · ✘ Er frisst Holz und Rinde.
 
-Quellen: NABU „Viele Punkte und ein Harlekin“ (bis zu drei Generationen, heimischer nur eine; bis 250 Blattläuse am Tag; Holunderblattläuse; Freilanduntersuchungen bis 2012 ohne Hinweis auf Verdrängung); NABU „Der asiatische Harlekin-Marienkäfer hat Europa erobert“; Wikipedia „Asiatischer Marienkäfer“ (Larven fressen Eier, Larven und Puppen anderer Marienkäfer; Mikrosporidien als Schmarotzer).
+Quellen: Max-Planck-Gesellschaft „Asiatische Marienkäfer nutzen Bio-Waffen gegen ihre europäischen Verwandten“ (2013); AGES Österreich „Asiatischer Marienkäfer“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Käfer **im Haus** nicht mit **Gift** bekämpfen. Im Winter sind sie **starr** und lassen sich leicht **mit Glas und Papier aufsammeln** und draußen in einen **Laubhaufen** setzen. Im Haus fressen sie nichts und vermehren sich nicht.
-   - Frage: Im Winter sitzen Marienkäfer im Haus. Was tust du?
-   - ✔ vorsichtig aufsammeln und draußen in einen Laubhaufen setzen · ✘ mit Insektenspray besprühen · ✘ sie anzünden
-2. Damit sie gar nicht erst hereinkommen, helfen **Fliegengitter** an Fenstern und Lüftungen am besten.
-   - Frage: Was hält Marienkäfer im Herbst am besten aus der Wohnung fern?
-   - ✔ Fliegengitter an den Fenstern · ✘ das Licht die ganze Nacht anlassen · ✘ Zucker auf die Fensterbank streuen
-3. Wer **Wein** oder **Saft** aus eigenen **Trauben** macht, **schüttelt** oder **sieht** die Trauben vor dem Pressen gut **durch**. Schon wenige Käfer in der Presse können den Geschmack nach **Erdnuss, Paprika oder Spargel** verderben.
-   - Frage: Was tust du mit deinen Trauben, bevor du sie presst?
-   - ✔ gut durchsehen und Käfer entfernen · ✘ die Käfer mitpressen, das gibt Süße · ✘ die Trauben in Zuckerwasser legen
+1. Im Herbst frisst er auch an **Obst**: an Trauben, Birnen, Pflaumen und anderen, oft an verletzten Früchten. **Pfirsiche und Himbeeren** greift er sogar **unverletzt** an. Geerntetes Obst vor dem Saften **verlesen**.
+   - Frage: Welche Früchte frisst er auch dann an, wenn sie unverletzt sind?
+   - ✔ Pfirsiche und Himbeeren · ✘ Walnüsse und Haselnüsse · ✘ harte, grüne Quitten
+2. Für **Weißwein** reicht schon etwa **ein Käfer je Kilo Trauben**, um den Geschmack zu verschlechtern, bei Rotwein etwa fünf. Der Fehlton lässt sich **nicht mehr ganz entfernen**. Darum rund **zwei Wochen vor der Lese** nachsehen.
+   - Frage: Wann kümmerst du dich um Marienkäfer in den Trauben?
+   - ✔ vor dem Pressen, schon ab zwei Wochen vor der Lese · ✘ erst wenn der Wein in der Flasche ist · ✘ gar nicht, beim Gären verschwindet der Geschmack
+3. Sitzen **viele Käfer im Haus**, kann man dagegen **allergisch** werden. Darum nicht zerdrücken, sondern **aufsammeln und hinausbringen**, ohne Gift. **Fliegengitter** halten sie im Herbst draußen. Bei Beschwerden zum Arzt.
+   - Frage: Was spricht dafür, viele Käfer im Haus bald hinauszubringen?
+   - ✔ Man kann gegen sie allergisch werden. · ✘ Sie fressen sonst die Holzbalken. · ✘ Sie bauen dort Nester für den Sommer.
 
-Quellen: NABU (über web.de) „Viele Marienkäfer sind jetzt auf Winterquartiersuche“ (in Winterstarre aufsammeln und nach draußen bringen, weder Gewalt noch Gift, Fliegengitter helfen am meisten); NABU „Viele Punkte und ein Harlekin“ (vermehren und ernähren sich im Winter nicht); Ökotest „Marienkäfer in der Wohnung: So helfen Sie den Tieren“; Wikipedia „Asiatischer Marienkäfer“ (Fehlgeschmack im Wein durch IPMP: bitter, Paprika, Erdnussbutter, Spargel); AGES Österreich „Asiatischer Marienkäfer“.
+Quellen: AGES Österreich „Asiatischer Marienkäfer“ (Obst, Schwellenwerte aus US-Versuchen, Kontrolle vor der Lese); Goetz 2008, „Asian ladybugs: a new seasonal indoor allergen“ (PubMed, Untersuchung aus den USA); Umweltbundesamt „Marienkäfer“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher hieß es: **Jeder Marienkäfer** ist ein **Nützling** und **Glücksbringer**. Heute weiß man: Auch ein Blattlausfresser kann **Schaden** machen, wenn er **eingeschleppt** wird und Heimische bedrängt. „Nützlich“ heißt nicht „überall gut“.
-   - Frage: Was lehrt der Asiatische Marienkäfer über eingeführte Nützlinge?
-   - ✔ Ein fremder Helfer kann heimischen Arten schaden. · ✘ Fremde Tiere sind immer besser als heimische. · ✘ Nützlinge können nie Schaden anrichten.
-2. **Mäuse** spucken ihn wieder aus: Seine **gelbe Flüssigkeit** schmeckt **bitter** und riecht stark. Darum hat er bei uns **kaum Feinde**. Das erklärt mit, warum er so häufig wurde.
-   - Frage: Warum hat der Asiatische Marienkäfer bei uns kaum Feinde?
-   - ✔ Seine bittere Abwehrflüssigkeit schreckt Fressfeinde ab. · ✘ Er ist zu schnell für alle Vögel. · ✘ Er lebt nur unter Wasser.
-3. Alter Rat bei vielen Käfern im Haus: **mit dem Staubsauger weg**. Werden sie eingesaugt, sterben die meisten. Wer saugt, sollte sie **lebend** wieder nach **draußen** bringen. Besser ist Aufsammeln mit Glas und Papier.
-   - Frage: Was ist beim Entfernen vieler Marienkäfer im Haus besser als der Staubsauger?
-   - ✔ mit Glas und Papier aufsammeln und draußen freilassen · ✘ sie in den Müll werfen · ✘ sie in der Heizung trocknen
+1. „**Viele Marienkäfer bringen Glück**“, hieß es. Riesige Ansammlungen an sonnigen Hauswänden sind heute meist der **Asiatische**, der ein Winterquartier sucht. Am Haus richtet er **keinen Schaden** an.
+   - Frage: Schaden die vielen Käfer an der Hauswand dem Mauerwerk?
+   - ✔ Nein, sie suchen nur ein Winterquartier. · ✘ Ja, sie fressen den Putz an. · ✘ Ja, sie bohren Löcher in die Fenster.
+2. Man brachte ihn als **lebende Blattlaus-Spritze** in Gewächshäuser. Von dort kam er ins Freie und lässt sich **nicht mehr zurückholen**. Heute zählt er als eingebürgerte Art, die Heimischen schaden kann.
+   - Frage: Was zeigt sein Weg aus dem Gewächshaus?
+   - ✔ Ein ausgesetzter Helfer lässt sich kaum zurückholen. · ✘ Gewächshäuser halten jedes Insekt sicher fest. · ✘ Fremde Arten sterben im ersten Winter.
+3. Ein alter Rat: Die Flecken am **Gewand** eines Marienkäfers zählen, um sein **Alter** zu wissen. Das ist **falsch**. Die Punkte ändern sich im Käferleben nicht mit den Jahren. Beim Asiatischen ist die Zeichnung von Tier zu Tier verschieden.
+   - Frage: Was verraten die Punkte eines Marienkäfers nicht?
+   - ✔ sein Alter · ✘ etwas über seine Art oder Form · ✘ wie sein Muster aussieht
 
-Quellen: NABU „Viele Punkte und ein Harlekin“ (bittere, stark riechende Abwehrflüssigkeit, Mäuse spucken die Tiere aus); Wikipedia „Asiatischer Marienkäfer“ (wenige natürliche Feinde); NABU „Viele Marienkäfer sind jetzt auf Winterquartiersuche“ (aufsaugen und lebend nach draußen bringen, keine Gewalt); Ökotest „Marienkäfer in der Wohnung“ (Staubsauger überleben sie meist nicht).
+Quellen: NABU „Viele Punkte und ein Harlekin“; NABU „Viele Marienkäfer sind jetzt auf Winterquartiersuche“; Umweltbundesamt „Marienkäfer“; wissen.de „Tragen Marienkäfer pro Jahr einen Punkt?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Marienkäfer als Helfer **kauft**, nimmt **heimische Arten** wie den **Zweipunkt-Marienkäfer**, nie den Asiatischen. Der Fall zeigt: **Fremde Tiere** bewusst auszusetzen, kann sich nicht mehr **rückgängig** machen lassen.
-   - Frage: Welche Marienkäfer kaufst du für deinen Garten?
-   - ✔ heimische Arten wie den Zweipunkt · ✘ Asiatische Marienkäfer · ✘ möglichst exotische Arten
-2. Einen Asiatischen Marienkäfer **draußen** muss man **nicht töten**: Er frisst ja ebenfalls Blattläuse. Wichtiger ist ein **naturnaher Garten**, in dem auch **heimische** Marienkäfer genug Futter und Verstecke finden.
-   - Frage: Was hilft den heimischen Marienkäfern am meisten?
-   - ✔ ein naturnaher Garten mit Futter und Verstecken · ✘ jeden Asiatischen Marienkäfer zertreten · ✘ den Garten mit Gift spritzen
-3. Zeige anderen den **hellen Halsschild mit M oder W**. Wer ihn kennt, kann beobachten, wie häufig heimische und eingewanderte Arten im eigenen Garten sind,.
-   - Frage: Welches Merkmal zeigst du anderen, damit sie den Asiatischen Marienkäfer erkennen?
-   - ✔ den hellen Halsschild mit M oder W · ✘ die Farbe der Beine · ✘ die Zahl der Fühler
+1. Die Zahl der **Generationen** hängt von der **Wärme** ab: in Großbritannien **zwei**, in Griechenland **vier**, in Asien bis zu **fünf** im Jahr. Wärmere Sommer können ihn also noch begünstigen.
+   - Frage: Wovon hängt ab, wie viele Generationen er im Jahr schafft?
+   - ✔ von der Wärme · ✘ von der Zahl seiner Punkte · ✘ vom Mondstand im Frühling
+2. Beim Melden und Zählen hilft die **Larve**: Dunkel, mit **verzweigten Dornen** und **orangem** Streifen. Man findet sie vor allem um **Juni** und noch bis **Anfang Oktober** bei Blattlauskolonien.
+   - Frage: Wo und wann suchst du seine Larven?
+   - ✔ bei Blattläusen, vom Frühsommer bis in den Herbst · ✘ im Winter tief in der Erde · ✘ im März im Teich unter Wasserpflanzen
+3. Draußen bringt **Töten einzelner Käfer** wenig, und man trifft leicht **Heimische** in ähnlicher Färbung. Ein vielfältiger Garten **ohne Insektengift** nützt den heimischen Marienkäfern mehr.
+   - Frage: Warum jagt man den Asiatischen im Garten nicht einzeln?
+   - ✔ Es bringt wenig und trifft leicht heimische Arten. · ✘ Er steht unter besonders strengem Schutz. · ✘ Er vermehrt sich sonst gar nicht mehr.
 
-Quellen: Marienkäfer-Datei dieses Spiels und Sächsisches Landesamt „Marienkäfer“ (Zweipunkt als heimische Art für Zuchtsets); NABU „Tierische Helfer für gutes Gedeihen: Nützlinge im Garten“; NABU „Viele Marienkäfer sind jetzt auf Winterquartiersuche“ (naturnahe Gärten, Laubhaufen); NABU „Viele Punkte und ein Harlekin“ (Erkennungsmerkmal Halsschild).
+Quellen: AGES Österreich „Asiatischer Marienkäfer“; NABU „Viele Punkte und ein Harlekin“; Umweltbundesamt „Marienkäfer“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

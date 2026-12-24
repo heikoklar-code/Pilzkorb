@@ -41,55 +41,55 @@ Quellen: Umweltbundesamt „Eichenprozessionsspinner“ (Brennhaare ab dem 3. La
 Quellen: Senatsverwaltung Berlin, Gesundheit „Eichenprozessionsspinner“ (Gespinstmotten unbehaart, harmlos); Stadt Köln „Verwechslung mit den völlig ungefährlichen Gespinstmotten“; Pflanzenschutzamt Berlin (alte Nester behalten jahrelang ihre Wirkung); Umweltbundesamt; Stadt Bremen, Bildung „Eichenprozessionsspinner“ (Falter unscheinbar).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Brennhaare **brechen leicht ab** und werden vom **Wind** viele hundert Meter weit getragen. Man kann also auch ohne Berührung der Raupe Beschwerden bekommen.
-   - Frage: Kann man Beschwerden bekommen, ohne eine Raupe zu berühren?
-   - ✔ Ja, der Wind trägt die Brennhaare weit. · ✘ Nein, nur beim Anfassen. · ✘ Nein, nur wenn man sie isst.
-2. **Warme, trockene Jahre** helfen dem Eichenprozessionsspinner. Mit dem **Klimawandel** breitet er sich in Deutschland stark aus.
-   - Frage: Was begünstigt die Ausbreitung des Eichenprozessionsspinners?
-   - ✔ warme, trockene Jahre · ✘ kalte, nasse Sommer · ✘ viele Spaziergänger
-3. Nur wenige Tiere fressen die behaarten Raupen, zum Beispiel der **Kuckuck**, außerdem **Raupenfliegen** und Wanzen. Sie helfen, können eine Massenvermehrung aber nicht allein aufhalten.
-   - Frage: Welcher Vogel frisst behaarte Raupen wie die des Eichenprozessionsspinners?
-   - ✔ der Kuckuck · ✘ der Graureiher · ✘ die Ente
+1. Die Brennhaare sind höchstens **0,2 mm** lang, haben **Widerhaken** und brechen leicht ab. Eine ausgewachsene Raupe trägt bis zu **700.000** davon. Der **Wind** trägt sie weit, man braucht keine Raupe zu berühren.
+   - Frage: Warum bleiben die Brennhaare in Haut und Kleidung hängen?
+   - ✔ Sie haben Widerhaken. · ✘ Sie sind mit Leim überzogen. · ✘ Sie sind mehrere Zentimeter lang.
+2. Ein Weibchen legt im Sommer rund **150 Eier** auf dünne Zweige oben in der Krone, gern an **sonnigen, frei stehenden** Eichen. Schon im Herbst sitzt die fertige Jungraupe im Ei und **überwintert** dort, selbst bei strengem Frost.
+   - Frage: Wie überwintert der Eichenprozessionsspinner?
+   - ✔ als fertige Jungraupe im Ei · ✘ als Falter in Dachböden · ✘ als große Raupe in der Erde
+3. Ein einmaliger **Kahlfraß** schadet einer Eiche meist wenig, sie treibt neu aus. Werden Eichen **mehrere Jahre hintereinander** kahl gefressen, werden sie schwach, anfällig für den **Eichenprachtkäfer** und können sterben.
+   - Frage: Wann wird der Fraß für eine Eiche gefährlich?
+   - ✔ wenn er sich mehrere Jahre wiederholt · ✘ schon beim ersten angefressenen Blatt · ✘ nie, Raupen fressen nur totes Holz
 
-Quellen: Stiftung Warentest „Eichenprozessionsspinner: Gefahr durch Gifthaare“ (viele hundert Meter); NABU „Hintergrundpapier Eichenprozessionsspinner“ (Kuckuck, Wiedehopf, Bedeutung der Gegenspieler ungeklärt); NABU „Klimakrise begünstigt Ausbreitung“; Pflanzenschutzamt Berlin „Bekämpfung und Gegenspieler“ (Raupenfliegen, Wanzen).
+Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF), Merkblatt 15 „Eichenprozessionsspinner“; Pflanzenschutzamt Berlin „Lebensweise“.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Nach Kontakt: **sofort Kleidung wechseln**, **duschen** und die **Haare waschen**. Die Kleidung bei mindestens **60 °C** waschen und die **Schuhe** säubern, denn anhaftende Haare lösen immer wieder neue Beschwerden aus.
+1. Nach Kontakt: **sofort Kleidung wechseln**, **duschen**, **Haare waschen**, Kleidung bei mindestens **60 °C** waschen und **Schuhe** säubern. Anhaftende Haare lösen sonst immer wieder Beschwerden aus.
    - Frage: Du bist unter einer befallenen Eiche gewesen. Was tust du zu Hause?
-   - ✔ Kleidung wechseln, duschen, Haare waschen, Kleidung heiß waschen · ✘ die Kleidung ausschütteln und weiter tragen · ✘ die juckende Stelle kräftig reiben
-2. Haare im Auge: Augen mit **klarem Wasser ausspülen** und **nicht reiben**. Bei Ausschlag, entzündeten Augen oder Atemnot zum **Arzt** und den Raupenkontakt erwähnen. Bei **Atemnot** sofort **112**. Beschwerden kommen oft erst **Stunden später** oder über Nacht.
-   - Frage: Was tust du bei Atemnot nach Kontakt mit Raupenhaaren?
-   - ✔ sofort die 112 anrufen · ✘ bis zum nächsten Tag abwarten · ✘ einen warmen Tee trinken und weiterwandern
+   - ✔ Kleidung wechseln, duschen, Haare waschen, heiß waschen · ✘ die Kleidung ausschütteln und weiter tragen · ✘ die juckende Stelle kräftig reiben
+2. Die Abwehr des Körpers **verstärkt** sich oft mit jedem Kontakt. Wer früher kaum etwas spürte, kann beim nächsten Mal **stärker** reagieren. Augen mit klarem Wasser spülen, nicht reiben, bei Beschwerden zum Arzt, bei **Atemnot 112**.
+   - Frage: Du hattest schon einmal Ausschlag durch die Raupen. Was gilt beim nächsten Kontakt?
+   - ✔ Die Reaktion kann stärker ausfallen. · ✘ Man ist nun dauerhaft unempfindlich. · ✘ Nur Kinder können erneut reagieren.
 3. Auch **Hunde, Pferde und Rinder** sind gefährdet, vor allem an **Schnauze und Maul**. Hunde unter befallenen Eichen an die **kurze Leine** nehmen und nicht schnüffeln lassen.
    - Frage: Wie schützt du deinen Hund vor dem Eichenprozessionsspinner?
-   - ✔ an befallenen Eichen an die kurze Leine nehmen · ✘ ihn an den Nestern schnüffeln lassen · ✘ gar nicht, Tiere sind geschützt durch ihr Fell
+   - ✔ an befallenen Eichen an die kurze Leine nehmen · ✘ ihn an den Nestern schnüffeln lassen · ✘ gar nicht, sein Fell schützt ihn ganz
 
-Quellen: Bayerisches Landesamt für Gesundheit (LGL) „Prozessionsspinner“ (Kleidung wechseln, duschen, Haare waschen, 60 °C); Stadt Münster „Eichenprozessionsspinner und Gesundheit“; Aponet „Eichenprozessionsspinner: Was tun beim Kontakt?“ (Augen ausspülen, Arzt, Beschwerden oft erst Stunden später); Ökotest „Worauf Spaziergänger und Hundebesitzer achten sollten“; Stiftung Warentest (Hunde, Pferde, Rinder).
+Quellen: Bayerisches Landesamt für Gesundheit (LGL) „Prozessionsspinner“; LWF Merkblatt 15 (Reaktion nimmt bei wiederholtem Kontakt zu); Aponet „Eichenprozessionsspinner: Was tun beim Kontakt?“; Stiftung Warentest (Tiere).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Manche meinen, man könne Nester einfach **abflammen** oder mit dem **Wasserstrahl** abspritzen. Das ist ein **gefährlicher Irrtum**: Dabei werden die Brennhaare stark **aufgewirbelt**. Fachleute **saugen** die Nester mit Schutzanzug ab.
-   - Frage: Warum darf man ein Raupennest nicht einfach abbrennen?
-   - ✔ Die Brennhaare werden dabei aufgewirbelt und verteilt. · ✘ Weil Feuer die Raupen noch größer macht. · ✘ Abbrennen ist der beste Weg.
-2. Wer **Holz macht**, achtet auf befallene Eichen. Die Brennhaare bleiben **jahrelang** wirksam, auch an **Brennholz**, Reisig und Laub darunter. Holz von befallenen Eichen nur mit Schutzkleidung anfassen.
+1. Alte Meinung: „Die **Vögel** räumen das schon weg.“ Das stimmt **kaum**. Nur wenige wie **Kuckuck** und **Pirol** fressen die Raupen ab und zu. **Raupenfliegen** und **Schlupfwespen** wirken stärker, meist aber erst spät.
+   - Frage: Halten Vögel eine Massenvermehrung der Raupen auf?
+   - ✔ Nein, sie spielen dabei kaum eine Rolle. · ✘ Ja, Meisen leeren jedes Nest in Tagen. · ✘ Ja, Spechte fressen alle Eier im Winter.
+2. **Abflammen** oder **Abspritzen** der Nester ist ein **gefährlicher Irrtum**: Dabei wirbeln die Haare auf. Fachleute **saugen** die Nester mit Schutzanzug ab. Selbst **alte Nester** bleiben jahrelang gefährlich.
+   - Frage: Wie entfernen Fachleute die Nester richtig?
+   - ✔ Sie saugen sie mit Schutzausrüstung ab. · ✘ Sie brennen sie mit dem Gasbrenner ab. · ✘ Sie spritzen sie mit dem Wasserstrahl weg.
+3. Wer **Holz macht**, prüft die Eiche vorher auf Nester und Nestreste. Die Haare wirken **jahrelang**, auch an **Brennholz**, Reisig und Laub darunter. Solches Holz nur mit Schutzkleidung anfassen.
    - Frage: Worauf achtest du beim Holzmachen an Eichen?
-   - ✔ ob die Bäume befallen waren, denn die Haare wirken jahrelang · ✘ auf gar nichts, Holz ist immer harmlos · ✘ nur auf die Farbe der Rinde
-3. Ein guter Rat für jede Rast: **Nicht unter Eichen** mit Gespinsten sitzen, picknicken oder spielen, und nichts auf den Boden darunter legen. Dort liegen viele abgebrochene Haare.
-   - Frage: Wo machst du im Juni bei einer Wanderung lieber keine Rast?
-   - ✔ unter Eichen mit Raupennestern · ✘ auf einer offenen Wiese · ✘ an einer Bank am Feldweg
+   - ✔ ob der Baum befallen war · ✘ nur auf die Farbe der Rinde · ✘ ob das Holz im Winter geschlagen wird
 
-Quellen: Pflanzenschutzamt Berlin und Stiftung Warentest (Abbrennen und Abspritzen wirbeln Haare auf); BfR „Sachgerechtes Entfernen von Nestern und Brennhaaren des EPS“ (Absaugen mit Schutzausrüstung); NABU (Absaugen statt Abflammen); t-online „Eichenprozessionsspinner: Was sie so gefährlich macht“ (Brennholz als Risiko); Umweltbundesamt.
+Quellen: LWF Merkblatt 15 (Gegenspieler, Wirkung über Jahre); Umweltbundesamt „Häufig gestellte Fragen Eichenprozessionsspinner“; BfR „Sachgerechtes Entfernen von Nestern und Brennhaaren“; Pflanzenschutzamt Berlin.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Nester **nie selbst entfernen**, auch nicht im eigenen Garten. Das macht eine **Fachfirma**, etwa ein Baumpflege-Betrieb. Befall auf öffentlichem Grund meldet man der Stadt oder Gemeinde. ⚠ Wer zuständig ist und wer die Kosten trägt, ist je nach Ort verschieden.
-   - Frage: Im eigenen Garten hängt ein Nest an einer Eiche. Was tust du?
-   - ✔ eine Fachfirma beauftragen · ✘ es mit Handschuhen selbst abreißen · ✘ es mit dem Gartenschlauch abspritzen
-2. Gift gegen die Raupen wirkt nur in den **ersten Raupenstadien** und trifft auch viele **harmlose Raupen und Schmetterlinge**. Der NABU lehnt Gift im Wald darum ab. Bekämpft wird nur, wo Menschen gefährdet sind.
-   - Frage: Warum spritzt man nicht einfach alle Eichenwälder mit Gift?
-   - ✔ Das Gift trifft auch viele harmlose Schmetterlinge und Raupen. · ✘ Weil Gift zu teuer ist und sonst nichts dagegen spricht. · ✘ Weil die Raupen Gift mögen.
-3. Kindern früh beibringen: **Behaarte Raupen nie anfassen**, auch wenn sie lustig aussehen. Und wer ein Nest sieht, sagt es einem Erwachsenen.
-   - Frage: Was lernen Kinder über behaarte Raupen?
-   - ✔ nie anfassen und einem Erwachsenen Bescheid sagen · ✘ vorsichtig streicheln · ✘ in einer Dose mit nach Hause nehmen
+1. Fachleute sagen den Befall **voraus**: Im **Winter** schneiden sie Zweige aus der Krone und zählen die **Eigelege**. Etwa ein Gelege je Zweig kündigt Kahlfraß im Frühjahr an.
+   - Frage: Wie sagen Fachleute einen starken Befall voraus?
+   - ✔ Sie zählen im Winter Eigelege an Kronenzweigen. · ✘ Sie zählen im Sommer die Vogelnester. · ✘ Sie messen die Dicke der Stämme.
+2. Auch der **Goldafter** hat **Brennhaare**. Seine grauweißen Nester hängen an **Eichen und Obstbäumen**, die Raupen überwintern darin. Also auch ein Gespinst im Obstgarten nicht einfach mit bloßen Händen abreißen.
+   - Frage: Du siehst im Winter ein dichtes graues Raupennest am Apfelbaum. Was kann das sein?
+   - ✔ Goldafter-Raupen mit Brennhaaren · ✘ immer eine harmlose Gespinstmotte · ✘ ein Nest von Waldameisen
+3. Gegen junge Raupen nutzt man ein Mittel aus dem Bakterium **Bacillus thuringiensis**. Es trifft gezielter als breite Insektengifte, aber **auch andere Raupen**. Nester **nie selbst** entfernen: Fachfirma rufen, auf öffentlichem Grund die Gemeinde informieren.
+   - Frage: Welchen Nachteil hat auch das Bakterien-Mittel gegen die Raupen?
+   - ✔ Es trifft auch andere Schmetterlingsraupen. · ✘ Es macht die Brennhaare noch länger. · ✘ Es wirkt nur auf die fertigen Falter.
 
-Quellen: Behörde für Wirtschaft und Innovation Hamburg „Eichenprozessionsspinner“ (nicht selbst entfernen, Eigentümer zuständig); Pflanzenschutzamt Berlin (auch im Privatgarten nur Fachfirmen); Stadt Münster „EPS häufig gefragt“; Umweltbundesamt „Häufig gestellte Fragen Eichenprozessionsspinner“ (chemische Mittel nur im 1. und 2. Larvenstadium); NABU „Keine Gifteinsätze im Wald“; Senatsverwaltung Berlin (auch andere Raupen können gefährlich sein).
+Quellen: LWF Merkblatt 15 (Wintersuche nach Eigelegen); Bayerische Landesanstalt für Landwirtschaft „Raupengespinste“ (Goldafter); Umweltbundesamt „Häufig gestellte Fragen Eichenprozessionsspinner“ (Bacillus thuringiensis); Pflanzenschutzamt Berlin.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

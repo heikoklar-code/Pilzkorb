@@ -41,55 +41,55 @@ Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (Baumhöhlen, Ersatzquart
 Quellen: LAVES Niedersachsen (kein Interesse an Süßigkeiten); NABU „Asiatische Hornisse“ (dunkel, gelbe Beinenden, nur tagaktiv); LWG Bayern „Bestimmungskärtchen Vespa velutina“; WSL Waldschutz Schweiz „Hornisse“ (Ringeln der Rinde, Flieder, Esche).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Hornissen sind starke **Jäger**. Ein großes Volk fängt an einem Tag etwa **ein halbes Kilo Insekten**, darunter Fliegen, Wespen und Mücken, als Futter für die Brut.
-   - Frage: Wie viele Insekten fängt ein großes Hornissenvolk etwa an einem Tag?
-   - ✔ etwa ein halbes Kilo · ✘ nur eine einzige Fliege · ✘ gar keine, sie fressen nur Obst
-2. Die erwachsenen Hornissen selbst trinken vor allem **Baumsaft**, **Nektar** und den Saft von **Fallobst**. Die gefangenen Insekten sind für die Larven.
-   - Frage: Wofür fangen Hornissen Insekten?
-   - ✔ als Futter für ihre Larven · ✘ zum Spielen · ✘ um sie im Nest zu sammeln und zu zählen
-3. Hornissen brauchen **alte Bäume mit Höhlen**. Wo alte, hohle Bäume gefällt werden, verlieren sie ihre Wohnung und weichen an Häuser aus.
-   - Frage: Warum bauen Hornissen ihre Nester oft an Häusern?
-   - ✔ weil alte, hohle Bäume fehlen · ✘ weil sie Menschen mögen · ✘ weil sie im Haus Kuchen finden
+1. Ein Hornissenstaat lebt nur **einen Sommer**. Im Frühjahr baut die Königin **allein** die erste Wabe und füttert die Larven. Erst nach etwa **vier Wochen** helfen die ersten Arbeiterinnen, dann legt sie vor allem Eier.
+   - Frage: Wer baut im Frühjahr die ersten Waben?
+   - ✔ die Königin allein · ✘ die Arbeiterinnen vom Vorjahr · ✘ die Drohnen gemeinsam
+2. Das graubraune Nest ist eine Art **Papier**: Die Hornissen zerkauen **morsches Holz** und mischen es mit **Speichel**. **Totholz** ist also ihr Baustoff.
+   - Frage: Woraus besteht ein Hornissennest?
+   - ✔ aus zerkautem morschem Holz und Speichel · ✘ aus Wachs wie eine Bienenwabe · ✘ aus Lehm und kleinen Steinchen
+3. Eine Arbeiterin lebt nur etwa **drei bis vier Wochen**. Ab **Spätsommer** schlüpfen **junge Königinnen** und **Männchen** (Drohnen). Die Männchen haben **keinen Stachel**. Mit den ersten Frösten ist das Volk tot.
+   - Frage: Welche Hornissen können nicht stechen?
+   - ✔ die Männchen · ✘ die jungen Königinnen · ✘ die älteren Arbeiterinnen
 
-Quellen: BUND Naturschutz über Ökotest „Was tun bei einem Hornissenstich“ (etwa ein halbes Kilo Insekten pro Tag); WSL Waldschutz Schweiz „Hornisse“ (Baumsaft, Nektar); waldwissen.net „Der Hornissenstaat: Vom Totholz zum Eigenheim“; LAVES Niedersachsen (Ersatzquartiere bei fehlenden Baumhöhlen).
+Quellen: LAVES Niedersachsen „Mit Hornissen leben“ und „Wespen und Hornissen: nützlich und schützenswert“; Sächsisches Landesamt „Die Hornisse“; waldwissen.net „Der Hornissenstaat“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein Hornissennest am Haus ist meist kein Problem: **2 bis 4 m Abstand** halten, die **Flugbahn** zum Nest **nicht versperren**, nicht am Nest klopfen oder rütteln.
-   - Frage: Am Gartenhaus hängt ein Hornissennest. Wie verhältst du dich?
-   - ✔ Abstand halten und die Flugbahn frei lassen · ✘ jeden Tag mit dem Besen anstoßen · ✘ das Flugloch zukleben
-2. Abends **Fliegengitter** an die Fenster oder das **Licht aus**, wenn die Fenster offen sind. So fliegen keine Hornissen ins Zimmer.
-   - Frage: Wie hältst du Hornissen abends aus dem Schlafzimmer fern?
-   - ✔ Fliegengitter nutzen oder das Licht ausmachen · ✘ alle Lampen hell anschalten · ✘ Zuckerwasser ans Fenster stellen
-3. Liegt ein Nest wirklich gefährlich, etwa direkt an der Haustür, hilft ein **Hornissenberater** oder die **Untere Naturschutzbehörde**. Umsiedeln darf man nur **mit Genehmigung**.
-   - Frage: Ein Hornissennest hängt direkt über der Haustür. Wen fragst du?
-   - ✔ einen Hornissenberater oder die Naturschutzbehörde · ✘ niemanden, ich zerstöre es selbst · ✘ den Briefträger
+1. Unter einem Nest sammeln sich **Beutereste** und flüssiger **Kot**. Gegen Flecken und Geruch legt man **Folie oder Pappe** darunter, ohne am Nest zu rütteln. So kann das Volk bleiben.
+   - Frage: Unter dem Hornissennest auf dem Dachboden tropft es. Was hilft?
+   - ✔ Folie oder Pappe darunterlegen · ✘ das Flugloch zukleben · ✘ das Nest mit Wasser abspülen
+2. Nahe am Nest **nicht um sich schlagen**, nicht rütteln und die **Flugbahn** nicht versperren. **2 bis 4 m Abstand** halten und bei Unruhe **ruhig zurückgehen**.
+   - Frage: Eine Hornisse umkreist dich nahe am Nest. Was tust du?
+   - ✔ ruhig zurückgehen · ✘ kräftig mit der Jacke schlagen · ✘ stehen bleiben und in das Nest pusten
+3. Eine **Königin im Zimmer** ist scheu. Man öffnet das **Fenster** und geleitet sie behutsam hinaus. Nachts hilft: **Licht aus**, denn Hornissen fliegen zum Licht.
+   - Frage: Im Mai summt eine große Hornisse im Zimmer. Was tust du?
+   - ✔ Fenster öffnen und sie ruhig hinausleiten · ✘ sie erschlagen, bevor sie Eier legt · ✘ alle Lampen anschalten und abwarten
 
-Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (2 bis 4 m, Hornissenberater, Umsiedlung mit Genehmigung); NABU „Tipps zum Umgang mit Wespen und Hornissen“ (Flugbahn freihalten, Fliegengitter); Umweltbundesamt „Hornisse“.
+Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (Folie oder Pappe, Verhalten); LAVES „Wespen und Hornissen“ (Königin hinausleiten, Licht); NABU „Tipps zum Umgang mit Wespen und Hornissen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein alter Spruch sagt: „**Drei Hornissenstiche töten einen Menschen, sieben ein Pferd.**“ Das ist **falsch**. Für einen gesunden Erwachsenen wären erst **Hunderte Stiche** gefährlich. Gefährlich ist ein Stich vor allem für **Allergiker**.
-   - Frage: Stimmt es, dass drei Hornissenstiche einen Menschen töten?
-   - ✔ Nein, gefährlich ist es vor allem für Allergiker. · ✘ Ja, das ist bewiesen. · ✘ Ja, aber nur bei Vollmond.
-2. Hornissen gelten oft als **angriffslustig**. Das stimmt nicht: Sie sind **scheuer als Honigbienen** und fliehen lieber. Wer ruhig bleibt und nicht ans Nest geht, wird kaum gestochen.
-   - Frage: Wie verhalten sich Hornissen meist, wenn man ihnen draußen begegnet?
-   - ✔ Sie sind scheu und fliegen lieber weg. · ✘ Sie verfolgen Menschen kilometerweit. · ✘ Sie greifen jeden sofort an.
-3. Früher wurden Hornissennester oft **ausgeräuchert oder verbrannt**. Das ist **verboten**, weil die Hornisse geschützt ist, und es ist gefährlich, denn Feuer und Rauch am Haus können einen Brand auslösen. Bei Problemen hilft ein Hornissenberater.
-   - Frage: Darf man ein Hornissennest ausräuchern?
-   - ✔ Nein, das ist verboten und gefährlich. · ✘ Ja, das ist der alte, richtige Weg. · ✘ Ja, wenn der Nachbar zustimmt.
+1. „**Drei Stiche töten einen Menschen, sieben ein Pferd**“ ist **falsch**. Das Gift ist nicht stärker als Bienen- oder Wespengift. Lebensgefährlich kann aber schon **ein Stich** bei **Allergie** sein oder im **Mund**: dann **112**.
+   - Frage: Wann ist ein einzelner Hornissenstich lebensgefährlich?
+   - ✔ bei Allergie oder im Mund · ✘ bei jedem gesunden Erwachsenen · ✘ nur bei Stichen in der Nacht
+2. Ein altes Nest muss man **nicht fürchten**: Es wird im nächsten Jahr **nicht wieder bezogen**. Man kann es im **folgenden Frühjahr** entfernen.
+   - Frage: Was passiert im Frühjahr mit dem alten Hornissennest?
+   - ✔ Es bleibt leer und kann entfernt werden. · ✘ Das alte Volk erwacht darin wieder. · ✘ Die Königin vom Vorjahr zieht wieder ein.
+3. In verlassenen Nestern **überwintern andere Insekten**, zum Beispiel **Florfliegen**, deren Larven Blattläuse fressen. Wer das alte Nest erst im Frühjahr wegnimmt, lässt ihnen das Quartier.
+   - Frage: Wem nützt ein verlassenes Hornissennest im Winter?
+   - ✔ Florfliegen als Quartier · ✘ Mäusen als Honigvorrat · ✘ Borkenkäfern als Brutstätte
 
-Quellen: BUND Naturschutz über Ökotest „Was tun bei einem Hornissenstich“ (Mythos, erst 500 bis 1.000 Stiche lebensgefährlich); NABU „Hornissen: Nützlich und friedlich“ (scheuer als Honigbienen); Stadt Wiesbaden „Hornissen“ (Nester nicht beschädigen); Landkreis Stade „Die Hornisse: besser als ihr Ruf“.
+Quellen: NABU „Hornissen: Nützlich und friedlich“; LAVES Niedersachsen „Mit Hornissen leben“ (kein Wiederbezug, Florfliegen); Sächsisches Landesamt „Die Hornisse“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Hornisse ist nach der Bundesartenschutzverordnung **besonders geschützt**. Man darf sie nicht töten, fangen oder stören und ihr Nest nicht zerstören. ⚠ Die Bußgelder sind je nach Bundesland verschieden, meist bis 50.000 €.
-   - Frage: Darf man Hornissen töten?
-   - ✔ Nein, sie sind besonders geschützt. · ✘ Ja, im eigenen Garten immer. · ✘ Ja, wenn man Angst hat.
-2. Wer **alte, hohle Bäume** und **Totholz** stehen lässt, gibt Hornissen eine Wohnung fern vom Haus. Das schützt Mensch und Tier.
-   - Frage: Wie hilfst du Hornissen, damit sie nicht ans Haus ziehen?
-   - ✔ alte, hohle Bäume stehen lassen · ✘ alle alten Bäume fällen · ✘ alle Nistkästen abhängen
-3. Die **Asiatische Hornisse** breitet sich aus und jagt Honigbienen. Funde mit **Foto** an die Meldestelle des Bundeslandes oder über NABU-naturgucker melden, aber **nicht selbst bekämpfen**: Sonst trifft es leicht die geschützte heimische Hornisse. ⚠ Die Meldewege sind je nach Bundesland verschieden.
-   - Frage: Du glaubst, eine Asiatische Hornisse gesehen zu haben. Was tust du?
-   - ✔ mit Foto bei der Meldestelle melden · ✘ jede Hornisse in der Nähe totschlagen · ✘ nichts, das ist egal
+1. Die Hornisse ist **besonders geschützt**: Nicht töten, fangen oder stören, das Nest nicht zerstören und **nie ausräuchern** (auch Brandgefahr). Umsiedeln darf nur, wer eine **Genehmigung** der Naturschutzbehörde hat, meist ein **Hornissenberater**.
+   - Frage: Wer darf ein Hornissennest umsiedeln?
+   - ✔ wer eine Genehmigung der Naturschutzbehörde hat · ✘ jeder, dem das Nest am Haus gehört · ✘ jeder Imker ohne weitere Erlaubnis
+2. Für die **Brut** jagen Hornissen Eiweiß: Fliegen, Raupen, Spinnen und **andere Wespen**. Ein geduldetes Nest hält also manche Plagegeister kurz.
+   - Frage: Welche Lästlinge jagt die Hornisse auch?
+   - ✔ andere Wespen · ✘ Nacktschnecken · ✘ Wühlmäuse
+3. Die eingewanderte **Asiatische Hornisse** (dunkel, **gelbe Beinenden**) mit **Foto** an die Meldestelle des Landes oder bei **NABU-naturgucker** melden. **Nicht selbst bekämpfen**, sonst trifft es leicht die heimische. ⚠ Meldewege je nach Bundesland verschieden.
+   - Frage: Du siehst eine dunkle Hornisse mit gelben Beinenden. Was tust du?
+   - ✔ fotografieren und melden · ✘ selbst mit Spray bekämpfen · ✘ ihr Nest ausräuchern
 
-Quellen: Bundesartenschutzverordnung, Anlage 1 (Vespa crabro, besonders geschützt); Bundesnaturschutzgesetz §§ 44 und 69; Umweltbundesamt „Hornisse“ (bis 50.000 €); NABU „Asiatische Hornisse“ (melden über naturgucker oder Meldestellen der Länder, EU-Liste invasiver Arten seit 2016); Umweltbundesamt „Häufig gestellte Fragen zur Asiatischen Hornisse“.
+Quellen: Bundesartenschutzverordnung, Anlage 1; Stadt Wiesbaden „Hornissen“; LAVES Niedersachsen (Genehmigung, Nahrung der Brut); NABU „Asiatische Hornisse“; Umweltbundesamt „Häufig gestellte Fragen zur Asiatischen Hornisse“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

@@ -41,55 +41,55 @@ Quellen: Wikipedia „Gartenkreuzspinne“ (Lebensraum, Gärten, Obstwiesen, Hec
 Quellen: NABU „Wespenspinne“ (Stabiliment, Netz nah am Boden); utopia.de „Wespenspinne“ (für Menschen ungefährlich); NABU „Nosferatu-Spinne“ (2022, kein Fangnetz, Gift für Menschen nicht gefährlich); Apotheken Umschau „Nosferatu-Spinne: Verhalten nach einem Biss“; Umweltbundesamt „Spinnen“ (Nosferatu seit 2005 in Deutschland, Biss ähnlich einem Wespenstich); NABU „Zum Herbstanfang zieht es Spinnen ins Haus“ (Hauswinkelspinne zwei Zentimeter, frisst Stechmücken und Stubenfliegen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Im Netz fängt sie **Fliegen, Mücken** und sogar **Wespen und Bienen**. Sie beißt die Beute, wickelt sie in Fäden ein und frisst sie später. Alle Spinnen der Welt fressen nach einer Schätzung von 2017 jedes Jahr **400 bis 800 Millionen Tonnen** Insekten und andere Kleintiere.
-   - Frage: Was fängt die Kreuzspinne in ihrem Netz?
-   - ✔ Fliegen, Mücken und andere Insekten · ✘ Samen und Körner · ✘ kleine Vögel
-2. Oft sitzt sie nicht in der Netzmitte, sondern in einem **Versteck** am Rand. Ein **Signalfaden** von der Mitte zu ihr meldet jede Erschütterung. Ein leeres Netz ist also oft noch bewohnt.
-   - Frage: Wie merkt die Spinne im Versteck, dass Beute im Netz zappelt?
-   - ✔ über einen Signalfaden, der die Erschütterung meldet · ✘ sie hört die Beute schreien · ✘ gar nicht, sie schaut alle paar Tage nach
-3. Spinnen sind selbst wichtiges **Futter für Vögel**. Meisen wie die Blaumeise fressen viele Spinnen und Insekten und füttern damit auch ihre Jungen. Wo Spinnen fehlen, fehlt den Vögeln Futter.
-   - Frage: Wem dienen Spinnen als wichtiges Futter?
-   - ✔ Meisen und anderen Singvögeln · ✘ Rehen · ✘ Regenwürmern
+1. Ihr Radnetz baut sie so: **Rahmen**, dann etwa **30 Speichen**, eine **Hilfsspirale** und zuletzt von außen nach innen die **klebrige Fangspirale**. Das dauert **keine halbe Stunde**.
+   - Frage: Welcher Teil des Netzes kommt zuletzt?
+   - ✔ die klebrige Fangspirale · ✘ die Speichen · ✘ der äußere Rahmen
+2. Sie klebt nicht selbst fest, weil nur die **Fangfäden** Klebtropfen tragen. **Speichen** und Mitte sind **leimfrei**. Feine **Klauen und Haare** an den Füßen halten die Berührfläche klein.
+   - Frage: Warum bleibt die Kreuzspinne nicht in ihrem Netz hängen?
+   - ✔ Speichen und Mitte sind ohne Leim. · ✘ Ihr Gift löst jeden Faden auf. · ✘ Sie ist viel zu schwer zum Kleben.
+3. Vor dem Neubau **frisst sie das alte Netz** und verwertet die Seide wieder. Nur die äußeren **Rahmenfäden** bleiben stehen.
+   - Frage: Was macht die Kreuzspinne mit ihrem alten Netz?
+   - ✔ Sie frisst es und nutzt die Seide wieder. · ✘ Sie lässt es hängen und baut daneben. · ✘ Sie vergräbt es unter den Blättern.
 
-Quellen: Wikipedia „Gartenkreuzspinne“ (Beute bis Wespen und Bienen, einwickeln); Nyffeler und Birkhofer 2017, „An estimated 400–800 million tons of prey are annually killed by the global spider community“ (über infranken.de); NABU „Aus dem Leben der Gartenkreuzspinne“ (Signalfaden zum Versteck); Wikipedia „Blaumeise“ (Spinnen in der Nahrung).
+Quellen: NABU „Aus dem Leben der Gartenkreuzspinne“; Universität Hamburg „Warum klebt die Spinne nicht?“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Eine Spinne im Haus fängst du mit **Glas und Pappe**: Glas über die Spinne stülpen, Pappe darunterschieben und sie **draußen** freilassen. Nicht mit Staubsauger, Pantoffel oder Zeitung.
-   - Frage: Wie bringst du eine Spinne aus dem Zimmer?
-   - ✔ mit Glas und Pappe nach draußen tragen · ✘ mit dem Staubsauger einsaugen · ✘ mit dem Pantoffel erschlagen
-2. Eine **Kreuzspinne** gehört nicht ins Haus. Sie ist nicht an Wohnungen angepasst und **stirbt**, wenn die Heizung läuft und die Luft trocken wird. Darum ins Freie bringen, am besten in eine Hecke.
-   - Frage: Was passiert mit einer Kreuzspinne in der geheizten Wohnung?
-   - ✔ Sie stirbt in der trockenen Heizungsluft. · ✘ Sie fühlt sich dort am wohlsten. · ✘ Sie legt sofort Hunderte Eier.
-3. Spinnen bitte **nicht mit Gift** bekämpfen, sie sind **Nützlinge**. Wer sie nicht im Haus will, hängt **Fliegengitter** vor offene Fenster und entfernt Netze mit dem Besen.
-   - Frage: Wie hältst du Spinnen ohne Gift aus dem Haus?
-   - ✔ mit Fliegengittern vor offenen Fenstern · ✘ mit Insektenspray in allen Ecken · ✘ mit offenem Licht die ganze Nacht
-   
-Quellen: Umweltbundesamt „Spinnen“ (Glas und Pappe, nicht bekämpfen, Fliegengitter, Netze absaugen oder abfegen, keine Biozide); NABU „Zum Herbstanfang zieht es Spinnen ins Haus“ (mit Glas nach draußen, keine Pantoffeln, Staubsauger oder Zeitung; Kreuzspinnen sterben bei Heizungsluft).
+1. Trotz **acht Augen** sieht sie schlecht. Sie **zupft an den Speichen** und läuft dorthin, wo die Last hängt. Ein **Signalfaden** meldet ihr das Zappeln bis ins Versteck.
+   - Frage: Wie findet die Kreuzspinne ihre Beute im Netz?
+   - ✔ Sie spürt Zug und Zittern der Fäden. · ✘ Sie sieht sie mit scharfen Augen. · ✘ Sie riecht sie über große Entfernung.
+2. Sie verdaut **außerhalb des Körpers**: Nach dem Einwickeln und dem Giftbiss gibt sie **Verdauungssaft** auf die Beute und saugt den Brei auf. Ein kleines Knäuel Reste fällt ab.
+   - Frage: Wie frisst die Kreuzspinne ihre Beute?
+   - ✔ Sie löst sie mit Saft auf und saugt sie aus. · ✘ Sie zerkaut sie mit kräftigen Zähnen. · ✘ Sie schluckt kleine Fliegen im Ganzen.
+3. Die **Jungspinnen** verlassen ab **Mitte Mai** den Kokon und fressen anfangs vor allem **Blattläuse**, denn ihre Netze halten noch keine Fliegen. Junge Spinnen im Beet darum in Ruhe lassen.
+   - Frage: Was fangen junge Kreuzspinnen zuerst?
+   - ✔ vor allem Blattläuse · ✘ große Wespen · ✘ kleine Regenwürmer
+
+Quellen: NABU „Aus dem Leben der Gartenkreuzspinne“ (Signalfaden, Außenverdauung, Jungspinnen); NABU Artikel „Gartenkreuzspinne“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Im **Altweibersommer** schweben feine **Fäden** durch die Luft und hängen im Gras. Daran reisen **junge Spinnen**, vor allem kleine Baldachinspinnen, mit dem warmen Aufwind zu neuen Plätzen. Die Fäden sind harmlos. Einer Deutung nach erinnerten sie an das graue Haar alter Frauen.
-   - Frage: Was sind die vielen feinen Fäden in der Luft im September?
-   - ✔ Reisefäden junger Spinnen · ✘ Reste von Plastikmüll · ✘ Fäden von Raupen, die giftig sind
-2. Die alte Regel **„Spinnen nicht töten“** stimmt: Spinnen fangen Mücken und Fliegen, übertragen **keine Krankheiten** und sind bei uns **Nützlinge**. Auch das Umweltbundesamt rät davon ab, sie im Haus zu bekämpfen.
-   - Frage: Stimmt die alte Regel, man solle Spinnen nicht töten?
-   - ✔ Ja, sie sind Nützlinge und fangen Mücken und Fliegen. · ✘ Nein, Spinnen übertragen viele Krankheiten. · ✘ Nein, Spinnen fressen unsere Vorräte.
-3. Die Kreuzspinne lebt **zwei Jahre**: Im Herbst legt das Weibchen ihre Eier in einen **Kokon** und stirbt. Die Jungen **überwintern** im Kokon an Zweigen und Stängeln. Wer im Herbst nicht alles abschneidet, rettet die nächste Spinnengeneration.
-   - Frage: Wo verbringen junge Kreuzspinnen ihren ersten Winter?
-   - ✔ im Kokon an Zweigen und Stängeln · ✘ im Bauch der Mutter · ✘ in einem Vogelnest
-   
-Quellen: Wetterdienst.de „Späte Sommerwärme und segelnde Spinnen: Der Altweibersommer“; Lexikon „Linyphiidae“ (Baldachinspinnen reisen an Fäden); Sonntagsblatt „Altweibersommer: Bedeutung und Herkunft“ (Herkunft des Namens nicht ganz geklärt); Umweltbundesamt „Spinnen“ (Nützlinge, keine Gefahr, nicht bekämpfen); Wikipedia „Gartenkreuzspinne“ (Eier im Herbst im Kokon, Weibchen stirbt, Junge überwintern im Kokon); NABU, Artikel zur Gartenkreuzspinne (zweijähriger Lebensrhythmus, Überwinterung im Kokon).
+1. Der alte Rat, im Herbst **alles sauber abzuschneiden**, schadet: Die Eier oder Jungen **überwintern im Kokon** und halten unter **minus 20 Grad** aus. **Stängel und Zweige** bis ins Frühjahr stehen lassen.
+   - Frage: Warum lässt du Stängel über den Winter stehen?
+   - ✔ Dort überwintern die Kokons der Spinnen. · ✘ Dort lagern Spinnen ihre Beutevorräte. · ✘ Die Stängel wärmen die erwachsenen Weibchen.
+2. Die Kreuzspinne lebt **zwei Jahre**. Darum sieht man im Spätsommer **zwei Altersstufen** nebeneinander: große Tiere und kleine aus dem laufenden Jahr.
+   - Frage: Was sind kleine Kreuzspinnen im Spätsommer meist?
+   - ✔ die nächste Altersstufe · ✘ eine andere, giftige Art · ✘ alte, geschrumpfte Weibchen
+3. Damit sie **wachsen**, müssen Spinnen sich **häuten**. Eine leere, durchsichtige „Spinne“ im Netz ist oft nur die **alte Haut**, kein totes Tier.
+   - Frage: Was ist eine leere, durchsichtige Spinnenhülle im Netz?
+   - ✔ die abgestreifte alte Haut · ✘ eine vertrocknete Beutespinne · ✘ ein leerer Eierkokon
+
+Quellen: NABU „Aus dem Leben der Gartenkreuzspinne“ (Kokon, Frost, zwei Jahre); NABU Artikel „Gartenkreuzspinne“ (Häutungen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Spinnen brauchen **Insekten** als Futter. Wo Insektengift gespritzt wird und Blumen fehlen, finden sie nichts zu fressen. Ein **naturnaher Garten** mit Hecken und Stauden hilft Insekten und damit den Spinnen.
-   - Frage: Was hilft den Kreuzspinnen am meisten?
-   - ✔ ein naturnaher Garten mit Hecken, Stauden und Insekten · ✘ jede Woche Insektenspray · ✘ ein Rasen ganz ohne Pflanzen
-2. Viele Menschen haben **Angst vor Spinnen**. Wer Kindern zeigt, wie man eine Spinne ruhig mit Glas und Pappe hinausträgt und ein Netz im Morgentau bestaunt, gibt einen **gelassenen Umgang** weiter.
-   - Frage: Wie gibst du Kindern einen guten Umgang mit Spinnen weiter?
-   - ✔ ruhig vormachen, wie man eine Spinne hinausträgt · ✘ laut schreien und die Spinne erschlagen · ✘ ihnen Spinnen ganz verbieten
-3. Neue Arten wie die **Nosferatu-Spinne** breiten sich aus. Beobachtungen kann man auf Portalen wie **NABU-naturgucker** melden. So erfahren Fachleute, wo welche Spinnen leben.
-   - Frage: Was kannst du tun, wenn du eine Nosferatu-Spinne siehst?
-   - ✔ sie fotografieren und die Beobachtung melden · ✘ sie in den Wald bringen und dort freilassen · ✘ sie mit Gift bekämpfen
-   
-Quellen: Umweltbundesamt „Spinnen“; NABU „Nosferatu-Spinne“ (2022, Ausbreitung); NABU „Admiral im Porträt“ (Beobachtungen bei NABU-naturgucker melden); ZDFheute „Nosferatu-Spinne fast in ganz Deutschland heimisch“; NABU „Zum Herbstanfang zieht es Spinnen ins Haus“.
+1. Das Männchen nähert sich dem Weibchen, indem es **rhythmisch an den Fäden zupft**, manchmal fast eine Stunde. So meldet es: Ich bin keine Beute. Trotzdem wird es mitunter **gefressen**.
+   - Frage: Warum zupft das Männchen rhythmisch am Netz?
+   - ✔ Es zeigt an, dass es keine Beute ist. · ✘ Es will das Netz zum Einsturz bringen. · ✘ Es lockt damit Fliegen für sich an.
+2. Seinen **Samen** trägt das Männchen in den **Tastern** am Kopf. Vor der Partnersuche, etwa ab **August**, füllt es sie über ein winziges **Samennetz**.
+   - Frage: Wo trägt das Spinnenmännchen seinen Samen zur Paarung?
+   - ✔ in den Tastern vorn am Kopf · ✘ in den Spinnwarzen am Hinterleib · ✘ in den Klauen der Hinterbeine
+3. Das Weibchen baut für die Eier eine **Grundplatte** und einen kleinen **Ringwall**, darüber eine lockere und eine **äußere Hülle** mit Halteseilen gegen Wind. Wer solche Gespinste kennt, räumt sie nicht weg.
+   - Frage: Wozu dient das dichte Fadenpaket an einem Ast im Herbst?
+   - ✔ Es schützt die Eier der Spinne. · ✘ Es ist ein Vorrat toter Fliegen. · ✘ Es ist eine Falle für Raupen.
 
-(Alle Stufen geprüft am 23.12.2026.)
+Quellen: NABU „Aus dem Leben der Gartenkreuzspinne“ (Paarung, Taster, Samennetz, Kokon).
+
+(Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)
