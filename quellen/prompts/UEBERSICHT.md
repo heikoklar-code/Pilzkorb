@@ -194,7 +194,7 @@ Raum-Hintergründe für Omas Haus (10 Bilder, 2 je Raum, über die API). Keine A
 Muster Forelle blau: 6 Schritt- und 3 Handgriffbilder (Ausnehmen). Keine Artbilder. Bestellt und abgelegt.
 
 ## Serie 161 (24.12.2026)
-Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsch im Backteig, Salzkruste, Fisch im Blatt, Fischsuppe, Hechtklößchen. Keine Artbilder. Bestellt und abgelegt.
+Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsch im Backteig, Salzkruste, Fisch im Blatt, Fischsuppe, Hechtklößchen. Keine Artbilder. Noch nicht bestellt.
 
 ## Serie 162 (24.12.2026)
 3 Schrittbilder Ringelblumensalbe (Heilkunde-Muster), vom Nutzer freigegeben. Keine Artbilder.
