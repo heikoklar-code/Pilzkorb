@@ -203,7 +203,7 @@ Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsc
 Kochbuch Gruppe B (Fleisch): 26 Schritt-, Bereitlege- und Falsch-Bilder für Hähnchen in Pilzrahm, Rindergulasch, Hackbraten, Schweinebraten, Rehgulasch, Sauerbraten. Keine Artbilder. Noch nicht bestellt.
 
 ## Serie 225 bis 227 (24.12.2026)
-Kochbuch Gruppe C7 (Stufe 4): 42 Bereitlege-, Schritt- und Falsch-Bilder `k4_*` für Haselnusskuchen, Nussplätzchen, Kräuterfladenbrot, Roggenbrot, Kräuterbrot, Zwetschgenkuchen. Keine Artbilder. Prompts geschrieben, noch nicht bestellt. Serie 228 bleibt frei.
+Kochbuch Gruppe C7 (Stufe 4): 42 Bereitlege-, Schritt- und Falsch-Bilder `k4_*` für Haselnusskuchen, Nussplätzchen, Kräuterfladenbrot, Roggenbrot, Kräuterbrot, Zwetschgenkuchen. Keine Artbilder. Bestellt am 24.12. Serie 228 bleibt frei.
 
 ## Serie 229 bis 231 (24.12.2026)
 35 Schritt-, Bereitlege- und Falsch-Bilder für Kochbuch Gruppe C8 (Honigkuchen, Pilzquiche, Pilzstrudel, Apfelstrudel, Dampfnudeln, Eichelbrot). Keine Artbilder. Vom Nutzer freigegeben und bestellt.
