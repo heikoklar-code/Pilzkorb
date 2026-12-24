@@ -35,3 +35,9 @@ Fischsuppe (`fischsuppe`), Hechtklößchen (`hechtkl`). Rezepte in `stufe5.py`.
 5. Jedes Bild ansehen (Messer, Hände, Fischart). Kochangaben vor dem Einbau nachprüfen.
 6. Testen: `python3 quellen/werkstatt/kochbuch/muster/bauen.py SCHLUESSEL ZIEL.html`, im Browser 760x340 und 844x390.
 7. Nichts an `index.html` ändern.
+
+## Gruppe B: Fleisch (vom Nutzer am 24.12.2026 zum Start freigegeben)
+Gerichte B: Hähnchen in Pilzrahm (`huhnpilz`), Rindergulasch mit Pilzen (`rindgulasch`), Hackbraten (`hackbraten`),
+Schweinebraten (`schweinebraten`), Rehgulasch (`rehgulasch`), Sauerbraten (`sauerbraten`). Rezepte in `stufe5.py`.
+Es gilt derselbe Auftrag wie oben für Gruppe A (Punkte 1 bis 7).
+Zusätzlich: Geflügel, Hackfleisch und Wild ganz durchgaren (innen mindestens 70 °C für zwei Minuten).
