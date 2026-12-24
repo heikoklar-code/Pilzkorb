@@ -4,7 +4,7 @@
  "oma": "Das Pflaster vom Wegrand, nur haltbar gemacht.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Pflanzenöl, Bienenwachs",
+  "zutaten": "frische Spitzwegerichblätter, Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, Messer oder Wiegemesser"
  },
  "bilder": {
@@ -93,6 +93,7 @@
   }
  ],
  "zutaten": [
+  "frische Spitzwegerichblätter",
   "Pflanzenöl",
   "Bienenwachs"
  ],
