@@ -287,3 +287,6 @@ Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Kein
 
 ## Serie 291 bis 293 (24.12.2026)
 37 Schritt- und Bereitlegebilder Heilkunde Stufe 3 (`hk3_*`). Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+
+## Serie 300 bis 302 (24.12.2026)
+- Heilkunde Stufe 4: 39 Bilder zum Ansetzen von Ölen und Essigen (`hk_*`), noch nicht bestellt. Keine neuen Arten.

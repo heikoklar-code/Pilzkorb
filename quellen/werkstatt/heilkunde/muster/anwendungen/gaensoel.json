@@ -1,0 +1,145 @@
+{
+ "name": "Gänseblümchenöl",
+ "dauer": "Zwei bis vier Wochen ziehen lassen",
+ "oma": "Die Arnika der kleinen Leute, für blaue Flecken. Offene Wunden lässt du damit in Ruhe.",
+ "lob": "Für die nächsten blauen Knie sind wir gerüstet.",
+ "bereit": {
+  "zutaten": "getrocknete Gänseblümchen, Pflanzenöl",
+  "geraete": "kleines trockenes Glas, Löffel, sauberes Tuch, kleine Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "gaensebluemchenoel",
+  "bereit": "hk_gaensoel_bereit",
+  "s0": "hk_gaensesalbe_trocken",
+  "s1": "hk_gaensoel_ansetzen",
+  "s2": "hk_gaensoel_seihen",
+  "s3": "gaensebluemchenoel",
+  "q_hk_gaensesalbe_trocken": "hk_gaensesalbe_trocken",
+  "q_gaensebluemchen": "gaensebluemchen",
+  "q_hk_gaensoel_seihen": "hk_gaensoel_seihen",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_wunde": "hk_q_wunde"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "getrocknete Gänseblümchen"
+   ],
+   "t": "Die Blüten gründlich trocknen.",
+   "m": "Die gelbe Mitte fühlt sich trocken an.",
+   "w": "Drück ein Köpfchen auf, innen darf nichts feucht sein."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Öl auf die Blüten gießen"
+   ],
+   "t": "Ins Glas füllen, mit Öl bedecken und warm stellen.",
+   "m": "Alle Blüten liegen unter dem Öl.",
+   "w": "Ab und zu schwenken.",
+   "a": "Klatschnasse Blüten schimmeln."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis vier Wochen durch ein Tuch abseihen.",
+   "m": "Das Öl ist klar und gelb.",
+   "w": "Nicht zu fest drücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiges Öl"
+   ],
+   "t": "Abfüllen und beschriften.",
+   "m": "Name und Datum stehen drauf.",
+   "w": "Kühl und dunkel.",
+   "a": "Nicht auf offene Wunden."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Gänseblümchen",
+  "Pflanzenöl"
+ ],
+ "falsch": [
+  "klatschnasse Blüten",
+  "Waschmittel",
+  "Mehl"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Blüten nimmst du?",
+   "o": [
+    {
+     "t": "gut getrocknete",
+     "b": "q_hk_gaensesalbe_trocken",
+     "r": 1
+    },
+    {
+     "t": "frisch aus dem nassen Gras",
+     "b": "q_gaensebluemchen",
+     "n": "Nasse Blüten lassen das Öl schimmeln."
+    }
+   ]
+  },
+  {
+   "f": "Die Wochen sind um. Und jetzt?",
+   "o": [
+    {
+     "t": "durch ein Tuch abseihen",
+     "b": "q_hk_gaensoel_seihen",
+     "r": 1
+    },
+    {
+     "t": "mit Wasser auffüllen",
+     "b": "q_klares_wasser",
+     "n": "Wasser verdirbt das Öl."
+    }
+   ]
+  },
+  {
+   "f": "Wohin damit?",
+   "o": [
+    {
+     "t": "auf den blauen Fleck, Haut heil",
+     "b": "q_hk_q_haut",
+     "r": 1
+    },
+    {
+     "t": "in die offene Schramme",
+     "b": "q_hk_q_wunde",
+     "n": "Offene Wunden lässt du in Ruhe."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was stimmt über die Wirkung?",
+  "o": [
+   {
+    "t": "Ein altes Hausmittel, nicht bewiesen"
+   },
+   {
+    "t": "Es heilt jeden Bruch",
+    "n": "Ein Bruch gehört ins Krankenhaus."
+   },
+   {
+    "t": "Es ersetzt den Arzt",
+    "n": "Nein, das tut es nicht."
+   }
+  ]
+ },
+ "warum": "Erst müssen die Köpfchen ganz trocken sein, dann gibt die Pflanze ihre Stoffe langsam ans Öl ab."
+}

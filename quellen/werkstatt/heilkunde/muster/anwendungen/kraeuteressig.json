@@ -1,0 +1,146 @@
+{
+ "name": "Kräuteressig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Was aus dem Essig herausschaut, schimmelt.",
+ "lob": "Den stell ich sonntags auf den Tisch.",
+ "bereit": {
+  "zutaten": "guter Apfelessig, Thymian, Bärlauch",
+  "geraete": "saubere Flasche mit Korken, Tuch zum Trocknen, Trichter, sauberes Seihtuch, Etikett"
+ },
+ "bilder": {
+  "fertig": "kraeuteressig",
+  "bereit": "hk_kraeuteressig_bereit",
+  "s0": "hk_kraeuteressig_waschen",
+  "s1": "hk_kraeuteressig_ansetzen",
+  "s2": "hk_kraeuteressig_seihen",
+  "s3": "kraeuteressig",
+  "q_hk_kraeuteressig_ansetzen": "hk_kraeuteressig_ansetzen",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_kraeuteressig_waschen": "hk_kraeuteressig_waschen",
+  "q_kraeuteressig": "kraeuteressig",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "Thymian und Bärlauch auf dem Tuch"
+   ],
+   "t": "Die Kräuter prüfen, waschen und gut abtrocknen.",
+   "m": "Kein Wassertropfen hängt mehr daran.",
+   "w": "Jedes Bärlauchblatt einzeln anschauen.",
+   "a": "Im Zweifel den Bärlauch weglassen."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig auf die Kräuter gießen"
+   ],
+   "t": "In die Flasche stecken und mit Essig auffüllen, bis alles bedeckt ist.",
+   "m": "Kein Blatt schaut heraus.",
+   "w": "Mit einem Holzstäbchen nach unten schieben.",
+   "a": "Was herausschaut, schimmelt."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig duftet nach Kräutern.",
+   "w": "Koste einen Tropfen."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Kräuteressig"
+   ],
+   "t": "In die saubere Flasche füllen und beschriften.",
+   "m": "Name und Datum stehen drauf.",
+   "w": "Kühl und dunkel."
+  }
+ ],
+ "zutaten": [
+  "guter Apfelessig",
+  "Thymian",
+  "Bärlauch"
+ ],
+ "falsch": [
+  "Wasser zum Verlängern",
+  "Backpulver",
+  "unbekannte Blätter"
+ ],
+ "fragen": [
+  {
+   "f": "Wie weit gießt du auf?",
+   "o": [
+    {
+     "t": "bis alles bedeckt ist",
+     "b": "q_hk_kraeuteressig_ansetzen",
+     "r": 1
+    },
+    {
+     "t": "nur bis zur Hälfte, Rest Wasser",
+     "b": "q_klares_wasser",
+     "n": "Zu wenig Säure, es verdirbt."
+    }
+   ]
+  },
+  {
+   "f": "Ein Blatt sieht anders aus. Was tust du?",
+   "o": [
+    {
+     "t": "weg damit, wenn ich unsicher bin",
+     "b": "q_hk_kraeuteressig_waschen",
+     "r": 1
+    },
+    {
+     "t": "trotzdem in die Flasche",
+     "b": "q_kraeuteressig",
+     "n": "Giftige Doppelgänger sind lebensgefährlich."
+    }
+   ]
+  },
+  {
+   "f": "Womit füllst du auf?",
+   "o": [
+    {
+     "t": "mit Essig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt sofort."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Oben auf dem Essig schwimmt ein pelziger Fleck. Was tust du?",
+  "o": [
+   {
+    "t": "Alles wegwerfen"
+   },
+   {
+    "t": "Abschöpfen und weiter benutzen",
+    "n": "Der Schimmel sitzt überall."
+   },
+   {
+    "t": "Umrühren",
+    "n": "Dann verteilst du ihn nur."
+   }
+  ]
+ },
+ "warum": "Essig holt den Geschmack langsam aus den Blättern. Heiß und schnell ginge viel davon verloren."
+}

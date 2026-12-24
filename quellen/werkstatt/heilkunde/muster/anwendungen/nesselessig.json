@@ -1,0 +1,148 @@
+{
+ "name": "Brennnessel-Haarwasser",
+ "dauer": "Etwa eine Stunde, das meiste davon zum Abkühlen",
+ "oma": "Deine Uroma hatte Zöpfe bis zum Gürtel und schwor darauf. Augen zu dabei.",
+ "lob": "Jetzt fehlen dir nur noch die Zöpfe.",
+ "bereit": {
+  "zutaten": "junge Brennnesseln, Wasser, Apfelessig",
+  "geraete": "Handschuhe, Schere, Topf, sauberes Tuch, Schüssel, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "nessel_haarwasser",
+  "bereit": "hk_nesselessig_bereit",
+  "s0": "nessel_spitzen",
+  "s1": "hk_nesselessig_kochen",
+  "s2": "hk_nesselessig_seihen",
+  "s3": "nessel_haarwasser",
+  "q_nessel_spitzen": "nessel_spitzen",
+  "q_nessel": "nessel",
+  "q_hk_nesselessig_seihen": "hk_nesselessig_seihen",
+  "q_hk_nesselessig_kochen": "hk_nesselessig_kochen",
+  "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "q_hk_q_sonne": "hk_q_sonne"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "Brennnesselspitzen und Handschuhe"
+   ],
+   "t": "Die Spitzen mit Handschuhen schneiden.",
+   "m": "Die Blätter sind jung und sauber.",
+   "w": "Nur die oberen Blätter, der Rest wächst weiter.",
+   "a": "Ohne Handschuhe brennt es."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Brennnesseln im Topf"
+   ],
+   "t": "Mit Wasser aufkochen und vom Herd ziehen lassen.",
+   "m": "Das Wasser wird dunkelgrün.",
+   "w": "Deckel drauf.",
+   "a": "Heißer Dampf, sei vorsichtig."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch ein Tuch abseihen und ganz abkühlen lassen.",
+   "m": "Es ist nicht mehr warm.",
+   "w": "Koch nur so viel, wie du brauchst.",
+   "a": "Nie heiß auf den Kopf."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiges Haarwasser"
+   ],
+   "t": "Einen Schuss Essig dazu und nach dem Waschen über den Kopf gießen.",
+   "m": "Das Haar fühlt sich glatt an.",
+   "w": "Augen zu dabei.",
+   "a": "Im Kühlschrank aufheben, in zwei Tagen verbrauchen."
+  }
+ ],
+ "zutaten": [
+  "junge Brennnesseln",
+  "Wasser",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Zucker",
+  "Speiseöl",
+  "kochend heiß auf den Kopf"
+ ],
+ "fragen": [
+  {
+   "f": "Wie erntest du?",
+   "o": [
+    {
+     "t": "mit Handschuhen und Schere",
+     "b": "q_nessel_spitzen",
+     "r": 1
+    },
+    {
+     "t": "mit bloßen Händen die ganze Pflanze",
+     "b": "q_nessel",
+     "n": "Das brennt, und die Wurzel brauchst du nicht."
+    }
+   ]
+  },
+  {
+   "f": "Was kommt nach dem Kochen?",
+   "o": [
+    {
+     "t": "abseihen und abkühlen",
+     "b": "q_hk_nesselessig_seihen",
+     "r": 1
+    },
+    {
+     "t": "gleich heiß über den Kopf",
+     "b": "q_hk_nesselessig_kochen",
+     "n": "Du würdest dich verbrühen."
+    }
+   ]
+  },
+  {
+   "f": "Wo bewahrst du den Rest auf?",
+   "o": [
+    {
+     "t": "im Kühlschrank",
+     "b": "q_hk_q_kuehlschrank",
+     "r": 1
+    },
+    {
+     "t": "wochenlang in der Sonne",
+     "b": "q_hk_q_sonne",
+     "n": "Da verdirbt es schnell."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Die Kopfhaut ist wund, und Haare fallen in Büscheln aus. Was tust du?",
+  "o": [
+   {
+    "t": "Zum Arzt gehen"
+   },
+   {
+    "t": "Öfter spülen",
+    "n": "Das hilft dann nicht."
+   },
+   {
+    "t": "Mehr Essig nehmen",
+    "n": "Das brennt nur."
+   }
+  ]
+ },
+ "warum": "Erst muss die Brennnessel im heißen Wasser ziehen, dann muss alles kalt werden, damit du dich nicht verbrühst."
+}

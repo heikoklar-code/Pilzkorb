@@ -1,0 +1,145 @@
+{
+ "name": "Arnikaöl",
+ "dauer": "Zwei bis vier Wochen ziehen lassen",
+ "oma": "Nur außen, nie in den Mund. Wir kaufen die Blüten, die auf der Wiese stehen bleiben.",
+ "lob": "Und die Wiese blüht weiter, so ist es recht.",
+ "bereit": {
+  "zutaten": "getrocknete Arnikablüten aus der Apotheke, Pflanzenöl",
+  "geraete": "trockenes Glas, Löffel, sauberes Tuch, dunkle Flasche, dicker Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "arnikaoel",
+  "bereit": "hk_arnikaoel_bereit",
+  "s0": "hk_arnikaoel_trocken",
+  "s1": "hk_arnikaoel_ansetzen",
+  "s2": "hk_arnikaoel_seihen",
+  "s3": "arnikaoel",
+  "q_hk_arnikaoel_trocken": "hk_arnikaoel_trocken",
+  "q_arnika": "arnika",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_wunde": "hk_q_wunde",
+  "q_arnikaoel": "arnikaoel",
+  "q_hk_arnikaoel_ansetzen": "hk_arnikaoel_ansetzen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "gekaufte Arnikablüten"
+   ],
+   "t": "Die gekauften Blüten ins trockene Glas geben.",
+   "m": "Das Glas ist etwa zur Hälfte lose gefüllt.",
+   "w": "Wasch dir danach die Hände.",
+   "a": "Nie selbst auf der Wiese pflücken."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Öl auf die Blüten gießen"
+   ],
+   "t": "Mit Öl bedecken und dunkel und warm stellen.",
+   "m": "Keine Blüte schaut heraus.",
+   "w": "Ab und zu schwenken."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis vier Wochen durch ein Tuch abseihen.",
+   "m": "Das Öl ist goldgelb ohne Krümel.",
+   "w": "Das Tuch danach nicht mehr für die Küche nehmen."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "Flasche mit Etikett"
+   ],
+   "t": "Abfüllen und groß mit „nur außen“ beschriften.",
+   "m": "Man kann die Warnung von Weitem lesen.",
+   "w": "Hoch ins Regal, weg von Kindern.",
+   "a": "Giftig, wenn man es schluckt."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Arnikablüten aus der Apotheke",
+  "Pflanzenöl"
+ ],
+ "falsch": [
+  "Arnika von der Bergwiese",
+  "Tee daraus kochen",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du Arnika?",
+   "o": [
+    {
+     "t": "aus der Apotheke",
+     "b": "q_hk_arnikaoel_trocken",
+     "r": 1
+    },
+    {
+     "t": "ich grabe sie auf der Wiese aus",
+     "b": "q_arnika",
+     "n": "Arnika ist streng geschützt."
+    }
+   ]
+  },
+  {
+   "f": "Wohin kommt das Öl?",
+   "o": [
+    {
+     "t": "außen auf heile Haut",
+     "b": "q_hk_q_haut",
+     "r": 1
+    },
+    {
+     "t": "auf die offene Wunde",
+     "b": "q_hk_q_wunde",
+     "n": "Nie auf verletzte Haut."
+    }
+   ]
+  },
+  {
+   "f": "Was schreibst du auf die Flasche?",
+   "o": [
+    {
+     "t": "nur außen",
+     "b": "q_arnikaoel",
+     "r": 1
+    },
+    {
+     "t": "nichts, ich merke es mir",
+     "b": "q_hk_arnikaoel_ansetzen",
+     "n": "Andere wissen es dann nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ein Kind hat etwas von dem Öl geschluckt. Was tust du?",
+  "o": [
+   {
+    "t": "Sofort den Giftnotruf oder die 112 anrufen"
+   },
+   {
+    "t": "Abwarten",
+    "n": "Nicht warten, anrufen."
+   },
+   {
+    "t": "Noch Milch mit Öl geben",
+    "n": "Nichts eingeben, anrufen."
+   }
+  ]
+ },
+ "warum": "Die trockenen Blüten saugen sich erst voll Öl und geben dann nach und nach ihre Stoffe ab."
+}

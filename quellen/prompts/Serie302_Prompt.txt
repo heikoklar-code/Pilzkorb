@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Öle und Essige selbst ansetzen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_oxymel_ansetzen.png: Aus einer kleinen Schüssel wird goldener, mit Essig verrührter Honig in ein Schraubglas mit getrocknetem Thymian gegossen
+2. hk_oxymel_seihen.png: Dickflüssiger goldbrauner Sauerhonig wird durch ein Leinentuch, in dem Thymianblättchen liegen, aus einem Glas in eine Glasschüssel gegossen, das Tuch liegt über einem Sieb
+3. hk_nesselessig_bereit.png: Auf einem Holzbrett bereitgelegt: frische junge Brennnesselspitzen, ein Paar Gartenhandschuhe, eine Schere, ein kleiner Topf, ein Leinentuch, eine Schüssel, eine Flasche Apfelessig, eine leere Glasflasche
+4. hk_nesselessig_kochen.png: Ein offener alter Kochtopf mit frischen Brennnesselspitzen in dunkelgrünem, leicht dampfendem Wasser
+5. hk_nesselessig_seihen.png: Dunkelgrüner Sud wird durch ein Leinentuch, in dem gekochte Brennnesselblätter liegen, aus einem Glas in eine Glasschüssel gegossen, das Tuch liegt über einem Sieb
+6. hk_thymianoel_bereit.png: Auf einem Holzbrett bereitgelegt: eine Holzschale mit getrocknetem, gerebeltem Thymian, eine Flasche Pflanzenöl, ein leeres Glas, eine Schüssel, ein Löffel, ein Leinentuch, eine leere Glasflasche
+7. hk_thymianoel_ansetzen.png: Eine Hand gießt goldgelbes Pflanzenöl aus einer Glasflasche in ein offenes Schraubglas, das zur Hälfte mit getrockneten kleinen Thymianblättchen gefüllt ist
+8. hk_thymianoel_seihen.png: Grüngoldenes Öl wird durch ein Leinentuch, in dem Thymianblättchen liegen, aus einem Glas in eine Glasschüssel gegossen, das Tuch liegt über einem Sieb
+9. hk_spitzoel_bereit.png: Auf einem Holzbrett bereitgelegt: frische lange schmale Spitzwegerichblätter mit parallelen Adern, eine Flasche Pflanzenöl, ein Leinentuch, ein leeres Glas, ein Löffel, eine leere Glasflasche
+10. hk_spitzoel_trocken.png: Getrocknete lange schmale Spitzwegerichblätter mit parallelen Adern auf einem Leinentuch, teilweise klein gerieben, nur Spitzwegerich
+11. hk_spitzoel_ansetzen.png: Eine Hand gießt goldgelbes Pflanzenöl aus einer Glasflasche in ein offenes Schraubglas, das zur Hälfte mit klein geriebenen getrockneten grünen Spitzwegerichblättern gefüllt ist
+12. hk_spitzoel_seihen.png: Grünliches Öl wird durch ein Leinentuch, in dem zerkleinerte grüne Blätter liegen, aus einem Glas in eine Glasschüssel gegossen, das Tuch liegt über einem Sieb
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie302_Pilzkorb.zip
