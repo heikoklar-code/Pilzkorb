@@ -24,6 +24,7 @@ Zuletzt geändert: 24.12.2026
 - Paket r41 (alles seit r39, ersetzt r40) am 24.12. an Heiko geliefert, gebaut aus Commit f8099e6. Von Heiko am 24.12. eingespielt: wissenshof.de läuft mit r41.
 - Paket r42 gebaut aus Commit bd5641e (alles seit r41), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Paket r43 gebaut aus Commit 0325efc (alles seit r41, ersetzt r42; rote Punkte an Figur/Gegenstand), am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
+- Paket r44 gebaut aus Commit ab8f275 (alles seit r41, ersetzt r42/r43): Kopfzeile verdeckt nichts mehr, „Weiter“ als Raum-Knopf in der Stube, Hinweis im Haus weg, Zutaten kaufen (Küche und Markt), weichgezeichneter Hintergrund. Am 24.12. an Heiko geschickt, Einspielen noch nicht bestätigt.
 - Entpacken bei all-inkl: Das WebFTP hat kein „Entpacken“. Weg, der ging: `quellen/umzug/entpacken.php` (ZIP-Namen darin anpassen) neben die ZIP hochladen und einmal im Browser öffnen; beides löscht sich selbst.
 - Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
 - Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
