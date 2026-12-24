@@ -41,55 +41,55 @@ Quellen: NABU „Winterblühende heimische Gehölze: Von Hasel bis Seidelbast“
 Quellen: Universität Bayreuth (rote Narben); NABU Hessen „Bestimmungsschlüssel Nüsse“ und NABU Thüringen „Nussjagd-Bestimmungshilfe“; Pro Natura „Wer hat die Nuss benagt?“; Landwirtschaftskammer Schleswig-Holstein „Haselnussbohrer“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Hasel ist eine der **ersten Pollenquellen** für Bienen nach dem Winter. Bienen sammeln an den männlichen Kätzchen.
-   - Frage: Warum ist die Hasel im Spätwinter wichtig für Bienen?
-   - ✔ Sie liefert eine der ersten Pollenquellen. · ✘ Bienen überwintern in den Nüssen. · ✘ Sie ist nicht wichtig.
-2. Die **Haselmaus** frisst im Herbst Haselnüsse, um sich Fett für den Winterschlaf anzufressen. Sie ist nach EU-Recht **streng geschützt**. Haselhecken sind ihr Zuhause.
-   - Frage: Was gilt für die Haselmaus?
-   - ✔ Sie ist streng geschützt. · ✘ Sie ist ein Schädling, den man bekämpfen soll. · ✘ Es gibt sie nicht.
-3. Der **Haselnussbohrer** legt im **Juni** je ein Ei in eine unreife Nuss. Befallene Nüsse sammelt man auf und gibt sie in den **Hausmüll, nicht auf den Kompost**.
-   - Frage: Wohin gehören vom Haselnussbohrer befallene Nüsse?
-   - ✔ in den Hausmüll · ✘ auf den Kompost · ✘ zurück unter den Strauch
+1. Eine Hasel kann sich **nicht mit ihrem eigenen Pollen** befruchten. Sie braucht den Pollen eines **anderen** Haselstrauchs, den der Wind bringt. Wer Nüsse ernten will, braucht also einen **zweiten Strauch** in der Nähe.
+   - Frage: Warum trägt eine einzeln stehende Hasel oft kaum Nüsse?
+   - ✔ weil sie fremden Pollen von einem anderen Strauch braucht · ✘ weil Haseln nur jedes zehnte Jahr Nüsse bilden · ✘ weil ihr die Bienen zum Bestäuben fehlen
+2. Zwischen Blüte und Nuss liegt eine **lange Pause**: Nach der Bestäubung **ruht** die Anlage bis zum Blattaustrieb und länger, erst dann wird befruchtet. **Starker Frost, Trockenheit oder Hitze** in dieser Zeit führen zu **hohlen Nüssen**.
+   - Frage: Wodurch können hohle Haselnüsse entstehen?
+   - ✔ durch Frost, Trockenheit oder Hitze nach der Blüte · ✘ durch zu viele Nachbarsträucher in der Hecke · ✘ durch das Ernten im vergangenen Herbst
+3. Die **Haselmaus** frisst sich im Herbst an Nüssen Fett an. Dann verschläft sie **fünf bis sechs Monate** in der **Laubschicht am Boden**. Sie ist **streng geschützt**. Unter Hecken lässt man darum das Laub liegen.
+   - Frage: Warum lässt du das Laub unter einer Haselhecke liegen?
+   - ✔ weil die Haselmaus darin ihren Winterschlaf halten kann · ✘ weil die Nüsse darin noch nachreifen · ✘ weil Laub den Haselnussbohrer anlockt
    
-Quellen: NABU „Von Hasel bis Seidelbast“ (Bienen an männlichen Kätzchen); Bundesforste Österreich „Leitfaden Haselmaus“ (FFH-Anhang IV, Tötungs- und Störungsverbot); Stadt Köln „Steckbrief Haselmaus“; Landwirtschaftskammer Schleswig-Holstein „Haselnussbohrer“; gartenjournal.net „Haselnussbohrer“.
+Quellen: LWG Bayern, Kulturanleitung Haselnuss (selbstunverträglich, Ruhephase bis 5 Monate, hohle Nüsse); NABU „Haselmaus: Kleiner Bilch ganz groß“ (Winterschlaf in der Laubstreu); Bundesforste Österreich „Leitfaden Haselmaus“ (FFH-Anhang IV).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Haselnüsse trocknet man **in der Schale**, ausgebreitet an einem **warmen, trockenen, luftigen** Ort. So verlieren sie weniger Nährstoffe und schimmeln nicht.
-   - Frage: Wie trocknet man frisch gesammelte Haselnüsse?
-   - ✔ in der Schale, luftig und trocken ausgebreitet · ✘ in einer geschlossenen Plastikdose · ✘ im nassen Keller
+1. Geerntete Nüsse **sofort trocknen**, in der Schale, **luftig ausgebreitet** und nur mäßig warm. Über **40 °C** wird ihr Öl **ranzig**. Zu feucht gelagert, bilden sich **Schimmelgifte**.
+   - Frage: Was passiert, wenn du Haselnüsse zu heiß trocknest?
+   - ✔ Ihr Öl wird ranzig. · ✘ Sie reifen nach und werden süßer. · ✘ Ihre Schale wird essbar weich.
 2. **Kühl, trocken und luftig** gelagert halten ungeschälte Nüsse **bis zu einem Jahr**. Feuchtigkeit lässt Schimmel wachsen.
    - Frage: Wie lange halten ungeschälte, gut gelagerte Haselnüsse?
    - ✔ bis zu einem Jahr · ✘ nur einen Tag · ✘ hundert Jahre
-3. Schimmelgifte entstehen oft erst **bei falscher Lagerung**. Darum die Vorräte **regelmäßig durchsehen** und beschädigte oder verfärbte Nüsse aussortieren.
-   - Frage: Wie schützt du deinen Nussvorrat vor Schimmel?
-   - ✔ trocken lagern und regelmäßig durchsehen · ✘ feucht halten, dann bleiben sie frisch · ✘ nie anschauen
+3. Wer auf **Birkenpollen** allergisch ist, reagiert oft auch auf Haselnuss, meist mit **Kribbeln im Mund**. Es gibt aber auch eine **eigene Haselnussallergie** mit **schweren Reaktionen** bis zum Kreislaufschock. **Rösten oder Backen** macht nur einen Teil der Auslöser unschädlich.
+   - Frage: Macht Rösten Haselnüsse für Allergiker sicher?
+   - ✔ Nein, nur ein Teil der Auslöser wird dabei unschädlich. · ✘ Ja, Hitze zerstört alle Auslöser vollständig. · ✘ Ja, aber nur, wenn man sie mit Schale röstet.
    
-Quellen: gartenjournal.net „Haselnuss Ernte“ (in der Schale trocknen, bis zu ein Jahr); gartenjournal.net „Haselnuss giftig“ (Schimmel bei falscher Lagerung); LGL Bayern „Aflatoxine in Haselnüssen“; Ökotest „Haselnüsse im Test“.
+Quellen: LWG Bayern, Kulturanleitung Haselnuss (trocknen, Luft nicht über 40 °C, Schimmel); gartenjournal.net „Haselnuss Ernte“ (bis zu ein Jahr); LGL Bayern „Allergene: Erdnuss und Haselnuss“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. **Haselholz** ist zäh und biegsam. Man nutzt es bis heute für **Spazierstöcke, Fassreifen** und zum Drechseln.
+1. Aus Haselruten flicht man einen **Flechtzaun** für Beete: Pflöcke **mindestens 30 cm tief** in den Boden, dann **lange, einjährige Triebe** abwechselnd vor und hinter den Pflöcken durchziehen.
+   - Frage: Wie flichtst du einen Zaun aus Haselruten?
+   - ✔ abwechselnd vor und hinter den Pflöcken · ✘ alle Ruten auf derselben Seite der Pflöcke entlang · ✘ die Ruten ohne Pflöcke flach auf die Erde legen
+2. **Haselholz** ist zäh und biegsam. Man nutzt es bis heute für **Spazierstöcke, Fassreifen** und zum Drechseln.
    - Frage: Wofür nutzt man das biegsame Haselholz?
    - ✔ für Spazierstöcke und Fassreifen · ✘ für Fensterscheiben · ✘ für Kochtöpfe
-2. Eine Hasel vermehrt man ganz einfach mit **Stecklingen**: Triebe direkt an Ort und Stelle in den Boden stecken und anwachsen lassen.
+3. Eine Hasel vermehrt man ganz einfach mit **Stecklingen**: Triebe direkt an Ort und Stelle in den Boden stecken und anwachsen lassen.
    - Frage: Wie vermehrt man eine Hasel am einfachsten?
    - ✔ mit Stecklingen direkt in den Boden · ✘ nur im Labor · ✘ durch Eingraben einer Nuss im Sommer in Sand
-3. Wer die Fraßspuren an Nüssen kennt, kann wie ein Fährtenleser lesen, welche Tiere im Wald leben. Aber Vorsicht: Bei einer bayerischen Aktion waren von 294 eingeschickten „Haselmaus-Nüssen“ nur **45 wirklich von der Haselmaus**.
-   - Frage: Wie zuverlässig bestimmen Laien Haselmaus-Fraßspuren?
-   - ✔ oft falsch, darum genau hinschauen · ✘ immer richtig · ✘ man kann sie gar nicht unterscheiden
    
-Quellen: NABU „Von Hasel bis Seidelbast“ (Holz für Fassreifen, Spazierstöcke, Drechseln; Stecklinge); ANL Bayern, Bauer et al. 2025 „Haselmaus-Nussjagd“.
+Quellen: NABU „Eine Beetbegrenzung selbst herstellen“ (Haselruten, Pflöcke); NABU „Von Hasel bis Seidelbast“ (Holz für Fassreifen, Spazierstöcke, Drechseln; Stecklinge).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Beim Sammeln **immer genug Nüsse für die Tiere liegen lassen**. Eichhörnchen, Haselmaus und Eichelhäher brauchen sie für den Winter.
-   - Frage: Warum lässt du Haselnüsse liegen?
-   - ✔ Tiere brauchen sie als Wintervorrat. · ✘ weil sie giftig sind · ✘ weil sie dann schneller nachwachsen
-2. Bei der **„Nussjagd“** des NABU sammeln Menschen angenagte Nüsse und schicken sie ein. So erfahren Forscher, **wo die Haselmaus lebt**. Mitmachen kann jeder.
-   - Frage: Wie kannst du helfen, Haselmäuse zu finden?
-   - ✔ angenagte Nüsse bei der Nussjagd einschicken · ✘ Haselmäuse fangen · ✘ Haselsträucher abschneiden
-3. Eine **Haselhecke** im Garten bringt Nüsse, Futter für Bienen im Spätwinter und Wohnraum für Haselmaus und Vögel. Starken Rückschnitt macht man nur **von Oktober bis Ende Februar**.
-   - Frage: Wann schneidet man eine Haselhecke stark zurück?
-   - ✔ von Oktober bis Ende Februar · ✘ im Mai, mitten in der Brutzeit · ✘ jederzeit
+1. Haselsträucher kann man **verjüngen**: Alle **5 bis 10 Jahre** kürzt man einen alten Hauptast um etwa **zwei Drittel** ein. So wächst neues Fruchtholz, und der Strauch bleibt stehen. Starken Rückschnitt macht man nur **von Oktober bis Ende Februar**.
+   - Frage: Wie verjüngst du eine alte Hasel schonend?
+   - ✔ alle paar Jahre einzelne alte Äste stark einkürzen · ✘ jedes Frühjahr den ganzen Strauch bodennah absägen · ✘ im Mai alle jungen Triebe herausschneiden
+2. Wer eine **Nusshecke** plant, mischt **verschiedene Haseln** und setzt Pollenspender an die Seite, von der meist der **Wind** kommt. Auch **wilde Haseln** in der Nachbarschaft zählen als Pollenspender.
+   - Frage: Wohin pflanzt du in einer Nusshecke die Pollenspender?
+   - ✔ an die Seite, aus der meist der Wind kommt · ✘ an die windstillste Ecke hinter einer Mauer · ✘ möglichst weit weg von allen anderen Haseln
+3. Bei der **Nussjagd** schicken Menschen angenagte Nüsse ein, damit Forscher die **Haselmaus** finden. Fährtenlesen ist schwer: Von 294 eingeschickten „Haselmaus-Nüssen“ einer bayerischen Aktion stammten nur **45** wirklich von ihr. Echt ist ein **rundes Loch mit glattem Rand**.
+   - Frage: Welche Nussschale spricht wirklich für die Haselmaus?
+   - ✔ ein rundes Loch mit glattem Rand · ✘ ein rauer Lochrand mit Zahnspuren quer dazu · ✘ zwei gesprengte Hälften
    
-Quellen: gartenjournal.net „Haselnuss Ernte“ (genug für die Tiere übrig lassen); NABU Hessen „Faltblatt Nussjagd“; ANL Bayern „Haselmaus-Nussjagd“ (2025); NABU „Von Hasel bis Seidelbast“; Bundesnaturschutzgesetz § 39 Abs. 5.
+Quellen: LWG Bayern, Kulturanleitung Haselnuss (Verjüngung alle 5 bis 10 Jahre, Pollenspender in Hauptwindrichtung, Wildhasel); Bundesnaturschutzgesetz § 39 Abs. 5; ANL Bayern, Bauer et al. 2025 „Haselmaus-Nussjagd“; NABU Hessen „Faltblatt Nussjagd“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

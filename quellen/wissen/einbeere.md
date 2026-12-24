@@ -60,11 +60,11 @@ Quellen: Loki Schmidt Stiftung, Pressemitteilung „Blume des Jahres 2022“ (Sc
 2. Bei Verdacht: Beerenreste aus dem Mund holen, **kein Erbrechen** auslösen, keine Milch geben, höchstens ein Glas Wasser oder Tee. Dann **sofort den Giftnotruf** anrufen. Bei Bewusstlosigkeit oder Atemnot gleich die **112**.
    - Frage: Was ist bei Verdacht auf eine Einbeeren-Vergiftung richtig?
    - ✔ Reste aus dem Mund holen und den Giftnotruf anrufen · ✘ Salzwasser geben, damit das Kind erbricht · ✘ nichts sagen und weiter Beeren sammeln
-3. Man nimmt die **ganze Pflanze** oder ein Foto mit **Blattkreuz und Beere** mit zum Arzt. Und man merkt sich, **wie viele** Beeren gegessen wurden. So können Fachleute schnell entscheiden, was zu tun ist.
-   - Frage: Was nimmst du wegen einer Einbeere mit zum Arzt?
-   - ✔ die Pflanze oder ein Foto von Blattkreuz und Beere · ✘ nichts, das ist unwichtig · ✘ einen Heidelbeerzweig
-
-Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durchfall, Kopfschmerz, Schwindel, starke Miosis); BfR-Giftgarten „Schwarze Tollkirsche“ (weite Pupillen); Stadt Graz „Pflanzenfolder 2025“ (Reste aus dem Mund, Pflanzenmaterial aufbewahren, Menge feststellen); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); gesund.bund.de „Erste Hilfe bei Vergiftungen“.
+3. Für den Anruf merkt man sich: **welcher Teil**, **wie viel**, **vor wie langer Zeit**, dazu **Alter und Gewicht** des Kindes. Die Pflanze oder ein Foto mit **Blattkreuz und Beere** nimmt man zum Arzt mit.
+   - Frage: Was wollen Fachleute bei einer Beerenvergiftung sofort wissen?
+   - ✔ Menge, Zeitpunkt, Alter und Gewicht · ✘ Wetter, Wochentag und Uhrzeit des Spaziergangs · ✘ nur den Fundort im Wald
+   
+Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durchfall, Kopfschmerz, Schwindel, starke Miosis); BfR-Giftgarten „Schwarze Tollkirsche“ (weite Pupillen); Stadt Graz „Pflanzenfolder 2025“ (Reste aus dem Mund, Pflanzenmaterial aufbewahren, Menge feststellen); BfR „Giftpflanzen: Wie kann man sich schützen“ (Angaben für den Anruf); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); gesund.bund.de „Erste Hilfe bei Vergiftungen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Glaube sagt: **„Was giftig ist, schmeckt bitter.“** Dann würde man es sofort merken und ausspucken. Prüfen: Das ist ein **gefährlicher Irrtum**. Die giftige Tollkirsche schmeckt sogar **süßlich**. Ob eine Beere giftig ist, erkennt man nicht am Geschmack, sondern nur am **sicheren Bestimmen**.

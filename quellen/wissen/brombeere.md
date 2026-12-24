@@ -41,30 +41,30 @@ Quellen: gartenjournal.net „Brombeerarten“ (Blütezeit, Ranken wurzeln) und 
 Quellen: wissen.de „Himbeere und Brombeere“ (Frucht fest am Blütenboden); Universität Bayreuth, Artenkenntnis „Rubus caesius“; naturadb.de „Rubus caesius“; gartenjournal.net „Brombeeren giftig“ (Tollkirsche, Kleinkinder).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Blüten sind eine **Bienenweide**: Nektar und Pollen haben je 3 von 4 Punkten, **53 Wildbienenarten** besuchen sie.
-   - Frage: Wie viele Wildbienenarten besuchen Brombeerblüten?
-   - ✔ über 50 · ✘ keine · ✘ genau zwei
-2. Brombeergebüsche sind **Kinderstube für Vögel**: Dornige Hecken schützen Nester vor Katzen und Mardern. Der **Neuntöter** und die Dorngrasmücke brüten gern darin.
-   - Frage: Welcher Vogel brütet gern im dornigen Brombeergebüsch?
-   - ✔ der Neuntöter · ✘ der Pinguin · ✘ der Storch auf dem Dach
-3. Alte, **hohle Brombeerruten** dienen Wildbienen als **Brutröhren**. Wer Ruten schneidet, lässt ein paar Stücke stehen.
-   - Frage: Wozu dienen alte, abgeschnittene Brombeerruten?
-   - ✔ Wildbienen nisten darin · ✘ Sie sind Gift für Bienen · ✘ zu nichts
+1. Jede Brombeerrute lebt meist **zwei Jahre**. Im ersten Jahr wächst sie nur in die Länge. Im zweiten treibt sie **kurze Seitentriebe mit Blüten und Früchten**, danach hat sie ausgedient.
+   - Frage: An welchen Ruten wachsen die meisten Brombeeren?
+   - ✔ an den Ruten vom Vorjahr · ✘ nur an ganz frischen Ruten aus diesem Frühling · ✘ an zehn Jahre alten, dicken Stämmen
+2. Bleiben Beeren ganz oder teilweise **rot, hart und sauer**, während daneben alles reift, steckt oft die **Brombeergallmilbe** dahinter, ein winziges Spinnentier. Sie **überwintert an der Pflanze**, auch in vertrockneten Früchten. Darum befallene Früchte und abgetragene Ruten entfernen.
+   - Frage: Was steckt oft hinter Brombeeren, die rot und hart bleiben?
+   - ✔ eine winzige Milbe, die in Knospen und alten Früchten überwintert · ✘ zu viel Sonne, die Beeren werden bald von selbst süß · ✘ eine besondere Sorte, die rot am besten schmeckt
+3. Die Blüten sind eine **Bienenweide**, **53 Wildbienenarten** besuchen sie. In **alten, hohlen Ruten** legen manche Wildbienen ihre Brut ab, und im Dornengestrüpp brüten Vögel wie der **Neuntöter**. Wer aufräumt, lässt darum ein paar Stücke stehen.
+   - Frage: Warum lässt du einige alte Brombeerruten stehen?
+   - ✔ weil Wildbienen darin nisten · ✘ weil nur alte Ruten im nächsten Jahr wieder Früchte tragen · ✘ weil sie die Gallmilbe vertreiben
    
-Quellen: naturadb.de „Rubus fruticosus“ (Nektar 3/4, Pollen 3/4, 53 Wildbienenarten, Ruten als Brutröhren); NABU „Allein unter Freunden – Hecken“; DLR Rheinland-Pfalz „Vogelfreundlich gärtnern“ (Neuntöter, Dorngrasmücke).
+Quellen: LWG Bayern, Gartenakademie „Brombeeren schneiden“ (Fruchtbildung an Kurztrieben vorjähriger Ruten); Landwirtschaftskammer Schleswig-Holstein „Brombeergallmilbe“; naturadb.de „Rubus fruticosus“ (53 Wildbienenarten, Ruten als Brutröhren); DLR Rheinland-Pfalz „Vogelfreundlich gärtnern“ (Neuntöter).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Brombeeren sind **sehr empfindlich**. Man pflückt sie in **flache Gefäße** und isst oder verarbeitet sie am besten **am selben oder nächsten Tag**.
-   - Frage: Wie lange halten frische Brombeeren?
-   - ✔ nur kurz, am besten gleich verarbeiten · ✘ einen Monat bei Zimmerwärme · ✘ ein Jahr im Korb
-2. Die Blätter für Tee sammelt man **zur Blütezeit** und trocknet sie. Getrocknete, **nicht fermentierte** Blätter enthalten mehr Gerbstoffe als fermentierte. Wofür man die Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Wann sammelt man Brombeerblätter für Tee?
-   - ✔ zur Blütezeit · ✘ im Winter, wenn sie braun sind · ✘ nie, sie sind giftig
+1. Gartenbrombeeren schneidet man so: Im Sommer die **Seitentriebe der jungen Ruten** auf etwa **2 Knospen** kürzen. Nach der Ernte die **abgetragenen Ruten bodennah** abschneiden. Von den neuen bleiben nur die **4 bis 5 kräftigsten**.
+   - Frage: Was machst du nach der Ernte mit den Ruten, die getragen haben?
+   - ✔ bodennah abschneiden · ✘ alle stehen lassen, sie tragen nächstes Jahr wieder · ✘ nur die Spitzen ein wenig kürzen
+2. Die eingeschleppte **Kirschessigfliege** legt Eier in reife Beeren. Ob Maden drin sind, zeigt ein Test: Beeren leicht andrücken und **1 bis 2 Stunden in Salzwasser** (10 Prozent) legen. Die **Maden schwimmen oben**. Befallene Früchte gehören **nicht auf den Kompost**.
+   - Frage: Wie prüfst du, ob Maden in den Brombeeren sind?
+   - ✔ in Salzwasser legen, die Maden schwimmen oben · ✘ kurz in die Sonne legen, dann platzen die Beeren · ✘ schütteln und auf das Geräusch achten
 3. Zum **Einfrieren** legt man die Brombeeren **einzeln nebeneinander** auf ein Blech und friert sie etwa zwei bis drei Stunden vor. Erst dann kommen sie in Beutel oder Dosen. So kleben sie nicht zu einem Klumpen zusammen und halten **bis zu einem Jahr**.
    - Frage: Wie friert man Brombeeren ein, damit sie nicht zusammenkleben?
    - ✔ erst einzeln auf einem Blech vorfrieren, dann in Beutel füllen · ✘ nass in eine Tüte drücken und einfrieren · ✘ mit viel Wasser in eine Dose geben
    
-Quellen: Ökotest „Wie lange kann man Brombeeren gut lagern?“; REWE Lexikon „Brombeeren“; Altmeyers (Ernte zur Blütezeit); Altmeyers „Rubi fruticosi folium“; Utopia „Brombeeren einfrieren: Diesen Trick solltest du kennen“ (einzeln auf dem Blech vorfrieren); gartenjournal.net „Brombeeren einfrieren“ (etwa drei Stunden vorfrieren, bis zu 12 Monate haltbar).
+Quellen: LWG Bayern „Brombeeren schneiden“; LfL Bayern, Information „Kirschessigfliege“ (Salzwassertest, Entsorgung); Utopia „Brombeeren einfrieren“; gartenjournal.net „Brombeeren einfrieren“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher machte man aus **fermentierten Brombeerblättern** einen **Ersatz für schwarzen Tee**, ganz ohne Koffein. Schon 1920 wurde dafür ein Verfahren angemeldet.
@@ -80,16 +80,16 @@ Quellen: Ökotest „Wie lange kann man Brombeeren gut lagern?“; REWE Lexikon 
 Quellen: Altmeyers „Rubi fruticosi folium“ (fermentierte Blätter, koffeinfreier Schwarztee-Ersatz); Patent AT87136B (1920, Tee-Ersatz aus Brombeerblättern); Gelbe Seiten „Tee fermentieren – gar nicht so schwer“; Robert Koch-Institut, Ratgeber „Echinokokkose“ (Übertragung über Waldbeeren und Pilze nicht geklärt, vor allem über die Hände); Ökotest „Beeren und Pilze im Wald: Wie gefährlich ist der Fuchsbandwurm wirklich?“ (Waldbeeren bisher nicht als Risikofaktor erkannt, Waschen senkt das Risiko, Erhitzen ab 60 °C, Einfrieren tötet die Eier nicht); AOK „Fuchsbandwurm: Übertragung und Symptome“ (über 60 °C erhitzen); Ärzte Zeitung „Fuchsbandwurm durch Waldbeeren: Gesicherte Daten gibt es nicht“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Brombeergebüsche und Hecken darf man **vom 1. März bis 30. September nicht radikal zurückschneiden**, wegen der Brutzeit. Erlaubt sind nur schonende Pflegeschnitte.
+1. „Die“ Brombeere gibt es eigentlich nicht: Allein in **Europa** sind **über 2000 Arten** beschrieben. Viele bilden **Samen ohne Befruchtung**. Die Nachkommen gleichen dann der Mutter, so bleiben unzählige Kleinarten erhalten. Darum schmecken Sträucher verschieden: **Gute Stellen merken** lohnt sich.
+   - Frage: Warum schmecken Brombeeren von Strauch zu Strauch so verschieden?
+   - ✔ weil es sehr viele Kleinarten gibt · ✘ weil jede Beere am Strauch von einer anderen Art stammt · ✘ weil der Geschmack nur vom Mond abhängt
+2. Die eingeschleppte **Armenische Brombeere** erkennt man an **grauweiß filzigen Blattunterseiten** und kräftigen Stacheln mit **rotem Grund**. Ihre Beeren sind gut, doch sie **überwuchert** andere Pflanzen. Schnittgut **nie in die Natur** oder auf den Kompost werfen, es kann wieder anwurzeln.
+   - Frage: Woran erkennst du die Armenische Brombeere?
+   - ✔ an grauweiß filzigen Blattunterseiten · ✘ an gelben Blüten und glatten Stängeln ohne Stacheln · ✘ an blau bereiften Beeren und feinen Härchen
+3. Brombeergebüsche darf man **vom 1. März bis 30. September nicht stark zurückschneiden** oder roden, wegen der Brutzeit. Erlaubt sind **schonende Pflegeschnitte**. Wer eine **wilde Ecke** in Schach hält statt sie zu entfernen, gibt Vögeln, Igeln und Wildbienen ein Zuhause.
    - Frage: Wann darfst du ein Brombeergebüsch stark zurückschneiden?
-   - ✔ von Oktober bis Ende Februar · ✘ im Mai, wenn die Vögel brüten · ✘ jederzeit
-2. Ein Stück **wilde Brombeerecke** im Garten hilft Vögeln, Igeln und Wildbienen. Man hält sie in Schach, statt sie ganz zu entfernen.
-   - Frage: Was bietet eine wilde Brombeerecke im Garten?
-   - ✔ Schutz und Futter für Vögel, Igel und Wildbienen · ✘ nur Ärger · ✘ Gift für alle Tiere
-3. Beim Pflücken lässt man immer einen Teil der Beeren hängen. **Vögel, Füchse und Mäuse** brauchen sie im Herbst als Futter.
-   - Frage: Warum lässt du beim Pflücken Brombeeren hängen?
-   - ✔ weil Tiere sie im Herbst brauchen · ✘ weil sie giftig sind · ✘ weil sie dann schneller nachwachsen
+   - ✔ von Oktober bis Ende Februar · ✘ von April bis Juni, wenn alles kräftig wächst · ✘ das ganze Jahr, so oft du willst
    
-Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (nach ZDFheute „Hecke schneiden: Wann verboten?“); NABU „Allein unter Freunden – Hecken“ (Früchte und Schutz im dornigen Dickicht); naturadb.de „Rubus fruticosus“.
+Quellen: gartenjournal.net „Brombeerarten“ (über 2000 Arten in Europa, Samen ohne Befruchtung); Stadt Bern, Faltblatt „Armenische Brombeere“ (2025); Bundesnaturschutzgesetz § 39 Abs. 5; NABU „Allein unter Freunden: Hecken“.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

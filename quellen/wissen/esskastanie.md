@@ -67,29 +67,29 @@ Quellen: Wikipedia „Edelkastanie“ (Buchengewächs; Kastanienrindenkrebs 1938
 Quellen: Öko-Test „Maronen rösten: So gelingen Esskastanien im Backofen und in der Pfanne“ (kreuzweise einritzen, sonst platzen; luftig lagern); grillfuerst.de (200 °C, 20 bis 25 Minuten); Wikipedia „Edelkastanie“ (Stärke 23 bis 27 g, Fett 1 bis 2 g je 100 g; Mehl glutenfrei, mit anderem Mehl mischen); gartenjournal.net „Esskastanien roh essen“ (roh schwerer verdaulich); gartenjournal.net „Esskastanien lagern“ und REWE-Lexikon „Esskastanien“ (Kühlschrank bis etwa vier Wochen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In armen Bergtälern war die Esskastanie früher **Grundnahrung**, man nannte sie **„Brotbaum“**. Damit die Früchte den Winter überstehen, **dörrte** man sie, also trocknete man sie langsam. Getrocknet halten sie **monatelang** und lassen sich zu Mehl mahlen.
-   - Frage: Wie machte man Esskastanien früher monatelang haltbar?
-   - ✔ durch Dörren, also langsames Trocknen · ✘ durch Einlegen in Salzwasser · ✘ gar nicht, man aß sie nur frisch
+1. In armen Bergtälern war die Esskastanie **Grundnahrung**, der **„Brotbaum“**. Man **dörrte** die Früchte etwa **einen Monat** auf einem Gitter über schwachem Feuer und wendete sie öfter. So hielten sie über ein Jahr und ließen sich zu Mehl mahlen.
+   - Frage: Wie machte man Esskastanien früher lange haltbar?
+   - ✔ durch langsames Dörren über schwachem Feuer · ✘ durch Einlegen in Essig · ✘ durch Vergraben in nasser Erde
 2. Kastanienholz enthält viele **Gerbstoffe** und fault darum **kaum**, ähnlich wie Eiche. Seit Jahrhunderten macht man daraus **Weinbergpfähle und Zaunpfähle**. So hält ein Pfahl lange **ohne chemischen Holzschutz**.
    - Frage: Warum eignet sich Kastanienholz so gut für Zaunpfähle?
    - ✔ Es enthält viele Gerbstoffe und fault kaum. · ✘ Es ist besonders weich und biegsam. · ✘ Es wächst nach dem Einschlagen weiter.
-3. Viele glauben, **Maronen** seien eine eigene Baumart. Das stimmt nicht: Maronen sind **Zuchtsorten der Esskastanie** mit **größeren** Früchten. Die Rosskastanie hat damit nichts zu tun, auch wenn alle „Kastanie“ heißen.
-   - Frage: Was sind Maronen?
-   - ✔ große Zuchtsorten der Esskastanie · ✘ geröstete Rosskastanien · ✘ eine eigene Baumart aus Amerika
+3. Ein alter Handgriff hilft noch heute: Kastanien **mehrere Tage in kaltes Wasser** legen (etwa 4 bis 10) und **alles abschöpfen, was oben schwimmt**. Das sind oft hohle oder wurmige Früchte. Danach **gut an der Luft trocknen**.
+   - Frage: Was tust du mit Kastanien, die im Wasser oben schwimmen?
+   - ✔ aussortieren, sie sind oft hohl oder wurmig · ✘ zuerst rösten, sie sind die süßesten · ✘ länger unter Wasser drücken, bis sie sinken
 
-Quellen: Wikipedia „Edelkastanie“ („Brotbaum der weisen Voraussicht“; Gerbstoff in Rinde und Holz, Haltbarkeit wie Eiche, Rebpfähle, Zaunpfähle, Niederwald); waldwissen.net „Konservieren von Kastanien“ (Dörren und Gärhaufen als traditionelle Verfahren); t-online „Kastanien, Esskastanien, Maronen: Was ist der Unterschied?“.
+Quellen: Wikipedia „Edelkastanie“ („Brotbaum der weisen Voraussicht“; Gerbstoff in Rinde und Holz, Haltbarkeit wie Eiche, Rebpfähle, Zaunpfähle, Niederwald); waldwissen.net „Konservieren von Kastanien“ (Dörren und Gärhaufen als traditionelle Verfahren); t-online „Kastanien, Esskastanien, Maronen: Was ist der Unterschied?“; FAO, Kapitel zur Lagerung und Verarbeitung von Kastanien (4 bis 10 Tage Wasserbad, Schwimmer entfernen, Dörrhäuser etwa 30 Tage)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Alte Esskastanien werden oft **innen hohl**. Solche Bäume sind **Wohnung** für Spechte, Fledermäuse und Käfer. Alte Kastanienhaine erhält man darum und fällt alte Bäume nicht ohne Not.
-   - Frage: Warum sind alte, hohle Esskastanien wertvoll?
-   - ✔ Sie bieten Spechten, Fledermäusen und Käfern eine Wohnung. · ✘ Gar nicht, hohle Bäume tragen keine Früchte mehr und müssen weg. · ✘ Weil man darin Kastanien lagert.
+1. Den **Rindenkrebs** erkennt man an **orangeroten Pusteln** auf **aufgerissener Rinde**, an abgestorbenen Ästen und vielen **jungen Trieben aus dem Stamm** darunter. Wer das sieht, sagt am besten dem **Forstamt** Bescheid und nimmt kein Holz mit.
+   - Frage: Was deutet bei einer Esskastanie auf Rindenkrebs hin?
+   - ✔ orangerote Pusteln auf aufgerissener Rinde · ✘ weiße Blüten im Juni · ✘ stachelige Hüllen, die im Herbst abfallen
 2. Ein Esskastanienbaum aus einem Samen trägt erst nach etwa **25 bis 35 Jahren** Früchte. Wer heute einen pflanzt, pflanzt für seine **Kinder und Enkel**. In warmen Gegenden ist das ein schönes Erbe.
    - Frage: Wie lange dauert es, bis eine aus einem Samen gezogene Esskastanie Früchte trägt?
    - ✔ etwa 25 bis 35 Jahre · ✘ ein einziges Jahr · ✘ etwa drei Monate
-3. Gib die **Kastanienregel** weiter: **Spitze und Igelhülle: Esskastanie. Rund, glatt, wenige dicke Stacheln: Rosskastanie, nicht essen.** Zeig das Kindern am besten mit beiden Früchten in der Hand.
-   - Frage: Welche Regel gibst du Kindern beim Kastaniensammeln mit?
-   - ✔ Nur Kastanien mit Spitze aus der Igelhülle sind zum Essen. · ✘ Alle braunen Kastanien kann man rösten. · ✘ Je größer die Kastanie, desto essbarer.
+3. Es gibt Hoffnung gegen den Rindenkrebs: Ein **Virus macht den Krebspilz krank** und schwach, dann heilen die Wunden. Fachleute **impfen** befallene Bäume mit solchen Pilzen. Ein vernarbter Krebs bedeutet also nicht, dass der Baum **weg muss**.
+   - Frage: Was hilft Fachleuten gegen den Kastanienrindenkrebs?
+   - ✔ ein Virus, das den Krebspilz schwächt · ✘ ein Anstrich mit Kalk um den ganzen Stamm · ✘ das Gießen mit Salzwasser im Sommer
 
-Quellen: Wikipedia „Edelkastanie“ (alte Bäume häufig hohl; Sämlinge fruchten erst nach etwa 25 bis 35 Jahren); Öko-Test „Maroni oder Rosskastanie“; NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“. ⚠ Die Tierarten in hohlen Kastanien sind allgemeines Wissen über Baumhöhlen und wurden nicht in einer Quelle speziell zur Esskastanie nachgeprüft.
+Quellen: Wikipedia „Edelkastanie“ (alte Bäume häufig hohl; Sämlinge fruchten erst nach etwa 25 bis 35 Jahren); Öko-Test „Maroni oder Rosskastanie“; NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“; waldwissen.net „Der Esskastanienrindenkrebs“ (Symptome, Hypovirus)
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Alle Stufen geprüft am 23.12.2026, Stufen 6 und 7 vertieft am 24.12.2026.)
