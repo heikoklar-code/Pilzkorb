@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Hausmittel aus der Küche. Alles soll handgemacht aussehen, wie in einer alten Küche, keine Markennamen, keine Personen (Hände, Füße oder Körperteile nur, wo genannt, immer Erwachsene, sittsam bekleidet). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk3_zwiebelsirup_bereit.png: Auf einem Holzbrett bereitgelegt: braune Küchenzwiebeln, ein Küchenmesser, ein Schälchen weißer Zucker, ein Glas Honig, ein leeres Schraubglas mit Deckel, ein kleines Sieb und ein Teelöffel
+2. hk3_zwiebel_schichten.png: Ein Schraubglas, offen, darin abwechselnd Schichten aus Zwiebelwürfeln und weißem Zucker, von der Seite gut zu sehen, ein Löffel daneben
+3. hk3_thymiansirup_bereit.png: Auf einem Holzbrett bereitgelegt: ein Bund frischer Thymian, ein Kessel, eine Kanne mit Deckel, ein Sieb, ein Kochtopf, ein Schälchen Zucker und zwei leere saubere Glasflaschen mit Verschluss
+4. hk3_thymian_ziehen.png: Eine durchsichtige Glaskanne mit Deckel, darin Thymianzweige in goldbraunem heißem Wasser, der Deckel liegt fest auf
+5. hk3_sirup_einkochen.png: Ein Emailletopf mit leise kochendem goldbraunem Sirup, ein Holzlöffel wird herausgehoben und der Sirup läuft langsam davon ab
+6. hk3_rettich_bereit.png: Auf einem Holzbrett bereitgelegt: ein großer schwarzer Rettich mit rauer dunkler Haut, eine Gemüsebürste, ein Messer, ein Teelöffel, ein Holzspieß, ein Glas Honig und ein leeres Trinkglas
+7. hk3_rettich_deckel.png: Ein schwarzer Rettich auf einem Brett, oben ist ein Deckel abgeschnitten und liegt daneben, das Messer liegt daneben, das Innere ist weiß
+8. hk3_rettich_aushoehlen.png: Eine Hand höhlt mit einem Löffel eine runde Mulde in die weiße Schnittfläche eines schwarzen Rettichs, die Wand bleibt dick
+9. hk3_rettich_loch.png: Ein ausgehöhlter schwarzer Rettich sitzt auf einem leeren Glas, von unten ragt ein Holzspieß, der gerade ein kleines Loch gebohrt hat, die Hand hält den Rettich sicher fest
+10. hk3_zwiebelsack_bereit.png: Auf einem Holzbrett bereitgelegt: eine Zwiebel, ein Messer, ein dünnes helles Baumwolltuch, eine Schnur, ein kleiner Topf mit Deckel und eine Wollmütze
+11. hk3_sack_daempfen.png: Ein kleines zugebundenes helles Stoffsäckchen liegt auf dem umgedrehten Deckel eines Topfes mit dampfendem Wasser
+12. hk3_sack_pruefen.png: Ein Erwachsener hält ein kleines zugebundenes helles Stoffsäckchen an die Innenseite seines Unterarms, nur Arme und Hände zu sehen
+13. hk3_sack_ohr.png: Ein erwachsener Mensch von der Seite, nur Kopf und Schulter, hält mit der Hand ein kleines helles Stoffsäckchen hinter das Ohr (nicht ins Ohr), trägt ein Stirnband, entspanntes Gesicht
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 13 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie291_Pilzkorb.zip

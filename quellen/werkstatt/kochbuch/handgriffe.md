@@ -152,3 +152,8 @@ Jede Zeile ist eine Handgriff-Karte. Zahl der Karten steht in der Überschrift.
 
 ## Heilkunde Stufe 2 (24.12.2026)
 - Im Mörser andrücken; Aufgießen, zudecken, seihen; Kaltauszug ansetzen; Rinde oder Wurzel abkochen (Karten stecken in `quellen/werkstatt/heilkunde/muster/anwendungen/`)
+
+## Heilkunde Stufe 3 (24.12.2026)
+- Sirup einkochen; heiß in Flaschen füllen; Rettich aushöhlen
+- Säckchen binden; Wickel falten; Wärme am Unterarm prüfen; Kohlblätter walzen
+- Heißes Wasser sicher aufgießen und zugießen; durch ein Tuch seihen; Beutel nähen

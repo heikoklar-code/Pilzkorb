@@ -1,0 +1,172 @@
+{
+ "name": "Kirschkernkissen",
+ "dauer": "Etwa 1 Stunde Arbeit, dazu mehrere Tage Trockenzeit; Wärmen etwa 10 Minuten",
+ "oma": "Aus Abfall wird Wärme.",
+ "lob": "Jetzt hast du ein Kissen, das jeden Winter wieder hilft.",
+ "bereit": {
+  "zutaten": "saubere, trockene Kirschkerne, fester Baumwollstoff, Nadel und Faden",
+  "geraete": "Bürste, Kochtopf, Sieb, Backblech oder Tuch, Schere, Nadel und Faden, Backofen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "kirschen_entsteinen"
+   ],
+   "was": [
+    "Kirschen werden entsteint"
+   ],
+   "t": "Beim Entsteinen die Kerne sammeln und sauber bürsten.",
+   "m": "Kein Fruchtfleisch hängt mehr daran.",
+   "w": "Reste lassen schimmeln."
+  },
+  {
+   "b": [
+    "hk3_kern_kochen"
+   ],
+   "was": [
+    "Kerne im Topf"
+   ],
+   "t": "In Wasser auskochen, abgießen und bei Bedarf wiederholen.",
+   "m": "Das Wasser bleibt klar.",
+   "w": "Etwas Essig darf dazu.",
+   "a": "Vorsicht, heißer Dampf."
+  },
+  {
+   "b": [
+    "hk3_kern_trocknen"
+   ],
+   "was": [
+    "Kerne ausgebreitet"
+   ],
+   "t": "Auf einem Tuch ausbreiten und mehrere Tage trocknen lassen.",
+   "m": "Sie klackern hell, nichts fühlt sich feucht an.",
+   "w": "Ab und zu wenden."
+  },
+  {
+   "b": [
+    "hk3_kern_naehen"
+   ],
+   "was": [
+    "Kissen wird genäht"
+   ],
+   "t": "Einen Stoffbeutel nähen, zwei Drittel füllen, doppelt zunähen.",
+   "m": "Die Naht hält, die Kerne rutschen locker.",
+   "w": "Nur Baumwolle oder Leinen.",
+   "a": "Kein Kunststoffstoff.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "kirschkernkissen"
+   ],
+   "was": [
+    "fertiges Kissen"
+   ],
+   "t": "Kurz im Backofen anwärmen, schütteln und am Unterarm prüfen.",
+   "m": "Angenehm warm, nicht heiß.",
+   "w": "Immer dabeibleiben.",
+   "a": "Vergessene Kissen können brennen."
+  }
+ ],
+ "handgriff": {
+  "name": "Nähen",
+  "titel": "Einen Beutel nähen",
+  "bilder": [
+   [
+    "fingerhut_naehen",
+    "Faden doppelt, Fingerhut an."
+   ],
+   [
+    "hk3_kern_naehen",
+    "Mit kleinen, engen Stichen zunähen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "saubere, trockene Kirschkerne",
+  "fester Baumwollstoff",
+  "Nadel und Faden"
+ ],
+ "falsch": [
+  "Plastikstoff",
+  "nasse Kerne",
+  "Klebeband"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kerne sind gekocht. Was jetzt?",
+   "o": [
+    {
+     "t": "tagelang trocknen",
+     "r": 1,
+     "b": "hk3_kern_trocknen"
+    },
+    {
+     "t": "nass einnähen",
+     "n": "Dann schimmelt es.",
+     "b": "hk3_kern_naehen"
+    }
+   ]
+  },
+  {
+   "f": "Welchen Stoff nimmst du?",
+   "o": [
+    {
+     "t": "feste Baumwolle",
+     "r": 1,
+     "b": "leinenstoff"
+    },
+    {
+     "t": "Plastikfolie",
+     "n": "Die schmilzt in der Wärme.",
+     "b": "g_einschlagen"
+    }
+   ]
+  },
+  {
+   "f": "Das Kissen ist warm. Was tust du?",
+   "o": [
+    {
+     "t": "schütteln und am Arm prüfen",
+     "r": 1,
+     "b": "hk3_sack_pruefen"
+    },
+    {
+     "t": "sofort ins Babybett",
+     "n": "Babys sind davor zu schützen.",
+     "b": "kirschkernkissen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie wärmst du sicher?",
+  "o": [
+   {
+    "t": "kurz und dabeibleiben"
+   },
+   {
+    "t": "über Nacht im Ofen lassen",
+    "n": "Das brennt."
+   },
+   {
+    "t": "auf der offenen Flamme",
+    "n": "Der Stoff fängt Feuer."
+   }
+  ]
+ },
+ "warum": "Das Trocknen kann man nicht beschleunigen, ohne die Kerne zu riskieren. Nur ganz trockene Kerne halten sich jahrelang.",
+ "bilder": {
+  "fertig": "kirschkernkissen",
+  "bereit": "hk3_kirschkern_bereit",
+  "kirschen_entsteinen": "kirschen_entsteinen",
+  "hk3_kern_kochen": "hk3_kern_kochen",
+  "hk3_kern_trocknen": "hk3_kern_trocknen",
+  "hk3_kern_naehen": "hk3_kern_naehen",
+  "kirschkernkissen": "kirschkernkissen",
+  "fingerhut_naehen": "fingerhut_naehen",
+  "leinenstoff": "leinenstoff",
+  "g_einschlagen": "g_einschlagen",
+  "hk3_sack_pruefen": "hk3_sack_pruefen"
+ }
+}

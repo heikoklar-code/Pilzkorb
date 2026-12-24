@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Hausmittel aus der Küche. Alles soll handgemacht aussehen, wie in einer alten Küche, keine Markennamen, keine Personen (Hände, Füße oder Körperteile nur, wo genannt, immer Erwachsene, sittsam bekleidet). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk3_fuss_socken.png: Ein Erwachsener zieht dicke gestrickte Wollsocken über einen sauberen trockenen Fuß, ein Handtuch liegt daneben
+2. hk3_wadenwickel_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schüssel mit klarem Wasser, zwei dünne Leinentücher, zwei Handtücher und ein digitales Fieberthermometer
+3. hk3_wade_fuehlen.png: Eine Hand fühlt behutsam den nackten Fuß eines liegenden Erwachsenen unter einer Decke, nur Fuß und Hand zu sehen
+4. hk3_wade_wickeln.png: Zwei Hände wickeln glatt ein feuchtes helles Leinentuch um den Unterschenkel eines liegenden Erwachsenen, der Fuß bleibt frei
+5. hk3_kirschkern_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale saubere Kirschkerne, ein Stück fester ungefärbter Baumwollstoff, Schere, Nadel, Faden und Fingerhut
+6. hk3_kern_kochen.png: Ein Emailletopf mit Kirschkernen in sprudelndem klarem Wasser, ein Holzlöffel daneben
+7. hk3_kern_trocknen.png: Saubere helle Kirschkerne in einer Lage ausgebreitet auf einem Leinentuch
+8. hk3_kern_naehen.png: Zwei Hände nähen mit Nadel und Faden die offene Seite eines Stoffbeutels zu, der mit Kirschkernen gefüllt ist, einige Kerne sichtbar
+9. hk3_haferbad_bereit.png: Auf einem Holzbrett bereitgelegt: ein lockeres Büschel trockenes goldgelbes Haferstroh, eine Schere, ein großer Topf mit Deckel, ein Leinentuch, ein Sieb und ein Handtuch
+10. hk3_hafer_schneiden.png: Zwei Hände schneiden mit einer Schere goldgelbe Haferstrohhalme in fingerlange Stücke
+11. hk3_hafer_topf.png: Ein großer Emailletopf mit kurzen Haferstrohstücken in goldbraunem dampfendem Wasser, der Deckel liegt daneben
+12. hk3_hafer_eingiessen.png: Zwei Hände mit Topflappen gießen einen braunen Sud durch ein Leinentuch in eine Badewanne mit klarem Wasser, die Strohstücke bleiben im Tuch
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie293_Pilzkorb.zip
