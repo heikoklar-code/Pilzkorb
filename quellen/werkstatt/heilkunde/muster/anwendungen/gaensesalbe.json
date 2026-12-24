@@ -4,7 +4,7 @@
  "oma": "Die Kinderarnika haben wir sie genannt.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "getrocknete Gänseblümchen, Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "zutaten": "getrocknete Gänseblümchen, Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
  },
  "bilder": {
@@ -86,8 +86,7 @@
  "zutaten": [
   "getrocknete Gänseblümchen",
   "Pflanzenöl",
-  "Bienenwachs",
-  "saubere Tiegel"
+  "Bienenwachs"
  ],
  "falsch": [
   "klatschnasse Blüten",

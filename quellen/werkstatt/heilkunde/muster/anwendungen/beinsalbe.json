@@ -4,7 +4,7 @@
  "oma": "Für verknackste Füße. Aber nie in den Mund.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Beinwellwurzel aus dem Garten, Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "zutaten": "Beinwellwurzel aus dem Garten, Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, Bürste, Messer"
  },
  "bilder": {
@@ -99,8 +99,7 @@
  "zutaten": [
   "Beinwellwurzel aus dem Garten",
   "Pflanzenöl",
-  "Bienenwachs",
-  "saubere Tiegel"
+  "Bienenwachs"
  ],
  "falsch": [
   "Fingerhutblätter",

@@ -4,7 +4,7 @@
  "oma": "Immer verdünnt, sonst brennt es.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "getrocknete Ringelblumenblüten, starker Alkohol, ein Schraubglas, eine dunkle Flasche",
+  "zutaten": "getrocknete Ringelblumenblüten, starker Alkohol",
   "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett"
  },
  "bilder": {
@@ -64,9 +64,7 @@
  ],
  "zutaten": [
   "getrocknete Ringelblumenblüten",
-  "starker Alkohol",
-  "ein Schraubglas",
-  "eine dunkle Flasche"
+  "starker Alkohol"
  ],
  "falsch": [
   "Wasser allein",

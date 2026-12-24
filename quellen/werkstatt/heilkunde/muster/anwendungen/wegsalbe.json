@@ -4,7 +4,7 @@
  "oma": "Das Pflaster vom Wegrand, nur haltbar gemacht.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "zutaten": "Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, Messer oder Wiegemesser"
  },
  "bilder": {
@@ -94,8 +94,7 @@
  ],
  "zutaten": [
   "Pflanzenöl",
-  "Bienenwachs",
-  "saubere Tiegel"
+  "Bienenwachs"
  ],
  "falsch": [
   "Blätter vom Straßenrand",

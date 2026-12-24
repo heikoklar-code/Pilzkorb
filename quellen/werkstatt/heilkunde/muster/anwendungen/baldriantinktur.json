@@ -4,7 +4,7 @@
  "oma": "Riecht nach alten Socken und macht ruhig.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "getrocknete Baldrianwurzel, Alkohol, ein Schraubglas, eine dunkle Flasche",
+  "zutaten": "getrocknete Baldrianwurzel, Alkohol",
   "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett, Messer"
  },
  "bilder": {
@@ -79,9 +79,7 @@
  ],
  "zutaten": [
   "getrocknete Baldrianwurzel",
-  "Alkohol",
-  "ein Schraubglas",
-  "eine dunkle Flasche"
+  "Alkohol"
  ],
  "falsch": [
   "Kaffee",

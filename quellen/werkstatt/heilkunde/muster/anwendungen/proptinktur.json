@@ -4,7 +4,7 @@
  "oma": "Ein Tupfer aufs Zahnfleisch, mehr nicht.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Propolis von Opas Bienen, hochprozentiger Alkohol, ein Schraubglas, eine dunkle Flasche",
+  "zutaten": "Propolis von Opas Bienen, hochprozentiger Alkohol",
   "geraete": "sauberes Schraubglas mit Deckel, Trichter, sauberes Tuch oder Filterpapier, dunkle Flasche, Stift und Etikett"
  },
  "bilder": {
@@ -67,9 +67,7 @@
  ],
  "zutaten": [
   "Propolis von Opas Bienen",
-  "hochprozentiger Alkohol",
-  "ein Schraubglas",
-  "eine dunkle Flasche"
+  "hochprozentiger Alkohol"
  ],
  "falsch": [
   "heißes Wasser allein",

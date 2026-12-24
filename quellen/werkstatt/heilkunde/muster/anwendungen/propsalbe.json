@@ -4,7 +4,7 @@
  "oma": "Das Kittharz aus Opas Bienenstock.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Propolis von Opas Bienen, Pflanzenöl, Bienenwachs, saubere Tiegel",
+  "zutaten": "Propolis von Opas Bienen, Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, kleinere Schüssel, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
  },
  "bilder": {
@@ -101,8 +101,7 @@
  "zutaten": [
   "Propolis von Opas Bienen",
   "Pflanzenöl",
-  "Bienenwachs",
-  "saubere Tiegel"
+  "Bienenwachs"
  ],
  "falsch": [
   "auf offener Flamme kochen",

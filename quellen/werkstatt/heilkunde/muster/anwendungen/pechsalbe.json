@@ -4,8 +4,8 @@
  "oma": "Die Holzfäller hatten sie immer dabei.",
  "lob": "Jetzt kannst du das auch für uns machen.",
  "bereit": {
-  "zutaten": "Fichtenharz, Pflanzenöl oder Fett, Bienenwachs, ein alter Topf",
-  "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller"
+  "zutaten": "Fichtenharz, Pflanzenöl oder Fett, Bienenwachs",
+  "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, sauberes Tuch, saubere trockene Tiegel, ein kalter Teller, ein alter Topf"
  },
  "bilder": {
   "fertig": "pechsalbe",
@@ -86,8 +86,7 @@
  "zutaten": [
   "Fichtenharz",
   "Pflanzenöl oder Fett",
-  "Bienenwachs",
-  "ein alter Topf"
+  "Bienenwachs"
  ],
  "falsch": [
   "den Baum anritzen",
