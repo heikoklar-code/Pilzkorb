@@ -38,7 +38,7 @@ Zuletzt geändert: 24.12.2026
 - Recherche läuft in eigenen Strängen, je 5 Arten (Regel in `CLAUDE.md`, Abschnitt „Sparsam arbeiten“).
 - Kochbuch und Heilkunde (`konzept/Besprechung_Kochbuch_Heilkunde.md`, `konzept/Wissensbuecher.md`).
 - Wöchentliche Updates mit weiteren geprüften Fundstücken.
-- Kochbuch-Gruppe C6 liegt in der Werkstatt; 32 Bilder sitzen, 3 Ersatzbilder (Serie 224) warten auf Heikos Freigabe.
+- Kochbuch-Gruppe C6 liegt in der Werkstatt; alle Bilder sind drin, noch nicht im Spiel.
 
 
 - 24.12.2026: Auch die 155 älteren Arten sind in den Stufen 4 bis 7 vertieft (AUFTRAG_Vertiefung2.md). 268 ⚠-Stellen in den Stufen 4 bis 7 aller 195 Arten. Noch nicht neu ins Spiel eingebaut.
