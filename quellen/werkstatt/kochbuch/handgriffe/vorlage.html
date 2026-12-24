@@ -9,7 +9,7 @@ main{background:#fbf1dc;border-radius:18px;width:min(1100px,100%);height:calc(10
 header{display:flex;align-items:center;gap:10px}
 h1{font-size:21px;color:#8a3f14;margin-right:auto}
 .zahl{font-size:13px;color:#8a7358}
-button{font:inherit;color:#8a3f14;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;padding:6px 14px}
+button{font:inherit;color:#8a3f14;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:transparent;padding:6px 14px}
 button:disabled{opacity:.35;cursor:default}
 .reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:8px}
 .schritt{display:flex;flex-direction:column;gap:5px;min-height:0;background:none;border:0;border-radius:14px;padding:4px;text-align:center;color:#3d2a17}
@@ -23,7 +23,8 @@ button:disabled{opacity:.35;cursor:default}
 .kasten{flex:1;border-radius:12px;padding:6px 10px;font-size:14px}
 .achtung{background:#fde3d3}
 #liste{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;align-content:start}
-#liste button{border-radius:12px;text-align:left;font-size:14px}
+#liste button{border-radius:12px;text-align:left;font-size:14px;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+.kopf,.satz,h1{min-width:0;overflow-wrap:anywhere;hyphens:auto}
 #gross{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:14px}
 #gross .text{display:flex;flex-direction:column;justify-content:center;gap:14px;font-size:21px}
 @media (max-height:400px){body{padding:4px}main{height:calc(100dvh - 8px);padding:5px 8px;gap:4px}h1{font-size:16px}button{padding:2px 11px}.schritt{padding:4px;gap:2px;font-size:12px}.satz{font-size:11.5px;line-height:1.15}.kasten{font-size:11.5px;padding:3px 8px;line-height:1.15}.nr{font-size:11px}#liste button{font-size:12.5px;padding:5px 8px}#gross .text{font-size:16px}}
