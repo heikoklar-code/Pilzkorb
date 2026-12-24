@@ -61,3 +61,9 @@
 - Stärke kalt anrühren und binden; Grieß einrieseln lassen; Kräuter anwelken; Zuckersirup kochen
 - Äpfel vierteln und Kerngehäuse entfernen; Apfel ausstechen; Nüsse hacken
 - Dünsten; zerstampfen; im Ofen backen
+
+## Gruppe C6: Stufe 3 (24.12.2026)
+- Barsch schuppen und filetieren; Pilze putzen und schneiden; Zwiebel würfeln; mehlieren und panieren; Parasol-Stiel herausdrehen
+- Speck würfeln und auslassen; mit Essig ablöschen; Kräuter waschen und zupfen
+- Dünnen Teig rühren; im heißen Fett ausbacken (mit Fettbrand-Regel); Nudeln kochen; Kräuter blanchieren und hacken
+- Brötchen einweichen und Hackteig kneten; Frikadellen formen; Gargrad prüfen
