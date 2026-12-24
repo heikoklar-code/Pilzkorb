@@ -14,6 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
+- Beim nächsten Einbau: zwei von Heiko abgenommene Textkorrekturen der Heilkunde Stufe 5 aus `quellen/werkstatt/heilkunde/stufe5.py` (Commit c0abe75: „Abseihen“, Arnikatinktur) nach `quellen/buecher/inhalt.py` übernehmen und `bauen.py` laufen lassen.
 - Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. Noch nicht im Paket. Neue Tiere dort eintragen.
 - Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.
