@@ -41,55 +41,55 @@ Quellen: NABU, Vogelporträt „Wasseramsel“; Wikipedia „Wasseramsel“; Vog
 Quellen: NABU „Drosseln im Vergleich“; NABU, Vogelporträts „Wasseramsel“, „Zaunkönig“ und „Eisvogel“; Wikipedia „Wasseramsel“ und „Eisvogel“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Wasseramsel frisst vor allem **Larven von Köcherfliegen**, Eintags- und Steinfliegen sowie **Flohkrebse** und kleine Schnecken, selten einen kleinen Fisch. Diese Tiere leben nur in **sauberem, sauerstoffreichem** Wasser. Fehlen sie, fehlt auch die Wasseramsel.
-   - Frage: Warum braucht die Wasseramsel einen sauberen Bach?
-   - ✔ Ihre Nahrung, die Larven im Bach, lebt nur in sauberem Wasser. · ✘ Sie trinkt nur Wasser ohne Kalk. · ✘ Sie braucht klares Wasser, um ihr Spiegelbild zu sehen.
-2. Sie taucht meist **5 bis 10 Sekunden** und hält sich mit den Füßen am Grund fest, während sie gegen die Strömung läuft. Ihr **dichtes Gefieder** hält das Wasser ab.
-   - Frage: Wie bleibt die Wasseramsel beim Tauchen am Grund?
-   - ✔ Sie hält sich mit den Füßen fest und läuft gegen die Strömung. · ✘ Sie schluckt Steine, damit sie schwerer wird. · ✘ Sie lässt sich von der Strömung treiben.
-3. In den **1960er Jahren** ging die Wasseramsel stark zurück: Bäche wurden begradigt, verbaut und verschmutzt. Seit Mitte der 1980er Jahre erholt sie sich wieder, weil Bäche **sauberer** wurden und Menschen **Nisthilfen** aufhängten. Heute gilt sie in Deutschland als nicht gefährdet. ⚠ In Hessen steht sie aber auf der Roten Liste.
-   - Frage: Warum hat sich die Wasseramsel seit den 1980er Jahren erholt?
-   - ✔ Die Bäche wurden sauberer, und es gab Nisthilfen. · ✘ Sie hat gelernt, im Meer zu leben. · ✘ Sie wurde aus Norwegen eingeflogen.
+1. Ihre Nahrung sind vor allem **Larven** von Köcher-, Stein- und Kriebelfliegen, dazu **Flohkrebse** und Schnecken. Diese brauchen **sauberes, sauerstoffreiches** Wasser. Ein verschmutzter Bach ernährt keine Wasseramsel.
+   - Frage: Warum braucht sie einen sauberen Bach?
+   - ✔ Ihre Beutetiere leben nur in solchem Wasser. · ✘ Sie trinkt nur Wasser ohne jeden Kalk. · ✘ Sie muss ihr Spiegelbild darin erkennen.
+2. Unter Wasser **verschließen** Häute Nase und Ohren. Kräftige Beine und Krallen halten sie am Grund. Sie bleibt bis zu **30 Sekunden** unten und kommt dabei rund **20 m** weit.
+   - Frage: Was schützt Nase und Ohren beim Tauchen?
+   - ✔ Häute, die sie verschließen · ✘ ein Pfropfen aus frischem Moos · ✘ kleine Steinchen aus dem Bach
+3. Sie **zwinkert** fast **60 Mal pro Minute**, dreimal so oft wie eine Amsel. Bei Streit mit Rivalen noch öfter. Forscher sehen darin ein **Zeichen**, weil der Bach so laut ist.
+   - Frage: Wozu dient das auffällige Zwinkern vermutlich?
+   - ✔ als Zeichen am lauten Bach · ✘ zum Anlocken von Fischen · ✘ zum Trocknen der Federn
 
-Quellen: NABU, Vogelporträt „Wasseramsel“ (Nahrung, Rote Liste 2020); Wikipedia „Wasseramsel“ (Tauchdauer, Bestandsgeschichte); HLNUG Hessen, Maßnahmenblatt „Wasseramsel“.
+Quellen: HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Nahrung, Tauchleistung); Kanton Appenzell Innerrhoden „Die Wasseramsel“; Brumm 2025, Current Biology (Bericht bei spektrum.de)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Spezielle **Nistkästen für Wasseramseln** werden am besten **unter Brücken** aufgehängt, mit sicherem Abstand über dem normalen Wasserstand, aber nicht zu hoch. Das ist sehr erfolgreich. ⚠ Vorher den Eigentümer der Brücke fragen, meist die Gemeinde.
-   - Frage: Wo hängt man einen Nistkasten für die Wasseramsel am besten auf?
-   - ✔ unter einer Brücke, sicher über dem normalen Wasserstand · ✘ an einem Baum mitten im Wald · ✘ direkt auf Höhe der Wasseroberfläche
-2. Wenn eine Brücke **neu gebaut oder erneuert** wird, gehen oft Brutplätze verloren. Hilfe: **Nischen erhalten** oder einen Nistkasten fest einbauen lassen. Sag der Gemeinde Bescheid, wenn du dort Wasseramseln brüten siehst.
-   - Frage: Was hilft der Wasseramsel, wenn ihre Brücke erneuert wird?
-   - ✔ Nischen erhalten oder einen Nistkasten einbauen · ✘ die Brücke ganz glatt verputzen · ✘ das Nest vorher ins Gebüsch werfen
-3. Von **Februar bis Juni** brütet sie. Dann nicht lange **unter Brücken** spielen oder lagern, **Hunde nicht** an den Brutplätzen im Bach toben lassen und mit Boot oder Paddelbrett **Abstand** halten. Immer mehr Freizeit am Bach ist heute eine ihrer größten Gefahren.
-   - Frage: Wie nimmst du in der Brutzeit Rücksicht auf die Wasseramsel?
-   - ✔ nicht lange unter Brücken bleiben und Hunde nicht im Bach toben lassen · ✘ möglichst nah ans Nest gehen und fotografieren · ✘ mit dem Hund unter der Brücke spielen
+1. Ein **Nistkasten** unter einer Brücke ist innen etwa **20 cm breit, 18 cm hoch und 20 cm tief** und vorne offen. Er hängt **sicher über dem Hochwasser**, kühl und schattig. ⚠ Vorher den Eigentümer fragen.
+   - Frage: Wo hängt ein Wasseramsel-Kasten am besten?
+   - ✔ schattig unter einer Brücke, über dem Wasser · ✘ frei an einem Ast mitten in der Sonne · ✘ auf Höhe der Wasserfläche am Ufer
+2. Beim **Brückenneubau** kann man gleich Nischen einbauen: etwa **1,50 m über dem Mittelwasser**, mit einem Styroporwürfel von 20 cm, der nach dem Aushärten des Betons herausgenommen wird. Sag es der Gemeinde.
+   - Frage: Wie entsteht beim Brückenbau einfach eine Nistnische?
+   - ✔ mit einem Würfel als Platzhalter im Beton · ✘ mit einem Nagel, an dem ein Nest hängt · ✘ mit glattem Putz ohne jede Lücke
+3. Von **Februar bis Juni** brütet sie. Dann nicht lange unter Brücken lagern, **Hunde nicht** an Brutplätzen im Bach toben lassen und mit Boot oder Paddelbrett **Abstand** halten. Störungen sind eine echte Gefahr.
+   - Frage: Wie nimmst du in der Brutzeit Rücksicht?
+   - ✔ nicht unter Brutbrücken lagern, Hunde bremsen · ✘ dicht ans Nest gehen und oft fotografieren · ✘ den Kasten öffnen und die Eier zählen
 
-Quellen: Vogelschutzwarte Hessen, Rheinland-Pfalz und Saarland, Artensteckbrief „Wasseramsel“ (Bauform und Höhe); HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Nisthilfen unter Brücken sehr erfolgreich; Brutplätze bei Brückenbau); Wikipedia „Wasseramsel“ (Freizeitnutzung); NABU, Vogelporträt „Wasseramsel“ (Nisthilfen der NABU-Gruppe Bielefeld).
+Quellen: HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Maße, Nischen, Störungen); Bundesnaturschutzgesetz § 44
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurde die Wasseramsel als **Fischräuber verfolgt**. Das war ein **Irrtum**: Sie frisst fast nur **Insektenlarven** und kleine Krebstiere, nur selten einmal einen kleinen Fisch. Heute weiß man: Wo sie lebt, ist der Bach meist voller Leben, auch für die Forellen.
-   - Frage: Warum war die Verfolgung der Wasseramsel als Fischräuber ein Irrtum?
-   - ✔ Sie frisst fast nur Insektenlarven und Kleinkrebse. · ✘ Sie frisst nur große Forellen. · ✘ Sie frisst gar nichts aus dem Bach.
-2. Alte **Bruchsteinmauern**, Mühlen und Wehre hatten viele **Nischen**, in denen Wasseramseln brüteten. Moderne glatte Betonufer haben keine. Wer eine alte Ufermauer erneuert, kann **Nischen offen lassen** oder Nisthilfen einbauen.
-   - Frage: Was kann man tun, wenn eine alte Ufermauer erneuert wird?
-   - ✔ Nischen offen lassen oder Nisthilfen einbauen · ✘ alle Fugen mit Beton schließen · ✘ die Mauer in der Brutzeit abreißen
-3. Nistkästen unter Brücken werden oft von Menschen **beschädigt**. Naturschützer haben gute Erfahrung damit, sie mit **Erde, Rinde und Moos** zu tarnen. So fallen sie weniger auf, und die Wasseramsel nimmt sie trotzdem an.
-   - Frage: Wie schützt man einen Nistkasten unter einer Brücke vor Beschädigung?
-   - ✔ ihn mit Erde, Rinde und Moos tarnen · ✘ ihn leuchtend rot anstreichen · ✘ ein großes Schild daneben hängen
+1. Früher wurde sie als **Fischräuber verfolgt**. Das war ein **Irrtum**: Sie frisst vor allem Insektenlarven und Kleinkrebse, nur selten einen kleinen Fisch.
+   - Frage: Warum war die alte Verfolgung ein Irrtum?
+   - ✔ Sie frisst nur selten einen kleinen Fisch. · ✘ Sie frisst nur große, alte Forellen. · ✘ Sie frisst gar nichts aus dem Bach.
+2. Alte **Mühlen, Wehre und Steinbrücken** hatten viele Nischen. Glatte Betonbauten haben keine. Wer alte Mauern saniert, sollte **Löcher offen lassen** oder Nisthilfen einbauen.
+   - Frage: Was hilft beim Sanieren einer alten Mauer?
+   - ✔ Nischen offen lassen oder Nisthilfen einbauen · ✘ alle Fugen sorgfältig mit Beton schließen · ✘ die Mauer in der Brutzeit neu verputzen
+3. Fachleute lesen ihre **Spuren**: Lieblingssteine sind weiß mit **Kot** bekleckst. So merkst du, dass sie hier lebt, ohne ein Nest zu suchen. Den Kot der Jungen tragen die Eltern übers Wasser fort, damit er das **Nest nicht verrät**.
+   - Frage: Woran erkennst du ihren Stammplatz im Bach?
+   - ✔ an weißen Kotspritzern auf den Steinen · ✘ an abgenagten Zweigen am Ufer · ✘ an großen Federhaufen auf der Wiese
 
-Quellen: Wikipedia „Wasseramsel“ (Verfolgung als vermeintlicher Fischschädling, Nahrung); NABU, Vogelporträt „Wasseramsel“ (Nester in Mauern und Mauerlöchern); EGRETTA 31 (1/2), S. 38 bis 41, Erfahrungen mit Wasseramsel-Nisthilfen (zobodat.at). Als kleine Beigabe: Hermann Löns nannte sie „Knickschen“, wegen ihres Knicksens.
+Quellen: Wikipedia „Wasseramsel“ (Verfolgung); HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Verlust von Nistplätzen); Oberneder 1980, Naturkundliche Beiträge Allgäu 24, S. 45 bis 71 (Kot)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Brutplätze der Wasseramsel an Fachleute melden, zum Beispiel an die örtliche **NABU- oder LBV-Gruppe**. Viele Gruppen betreuen Nistkästen an Bächen und brauchen Hinweise, wo die Vögel brüten. Den Ort aber **nicht öffentlich ins Internet** stellen, damit dort kein Gedränge entsteht.
-   - Frage: Was tust du mit dem Wissen um einen Brutplatz der Wasseramsel?
-   - ✔ ihn Fachleuten melden, aber nicht öffentlich ins Internet stellen · ✘ den Ort in alle Gruppen posten, damit viele kommen · ✘ den Nistkasten mit nach Hause nehmen
-2. Die Wasseramsel zeigt einen **lebendigen Bach** an, weil sie viele Larven braucht. Wer ihr helfen will, schützt den ganzen Bach: kein Müll, kein Gift, keine Gülle ins Wasser, Ufer mit Gehölz erhalten. Verschmutzung sofort der **Wasserbehörde** oder bei toten Fischen der Polizei melden.
-   - Frage: Wem meldest du, dass ein Bach verschmutzt wird?
-   - ✔ der Wasserbehörde oder bei toten Fischen der Polizei · ✘ niemandem, das regelt sich von selbst · ✘ nur dem Nachbarn
-3. **Beobachten statt stören** kann man gut lernen: mit dem **Fernglas** aus einiger Entfernung zusehen, wie sie knickst und taucht. Zeig das Kindern und Enkeln. Wer sie einmal unter Wasser laufen sah, schützt ihren Bach gern.
-   - Frage: Wie beobachtest du eine Wasseramsel richtig?
-   - ✔ mit dem Fernglas aus einiger Entfernung · ✘ indem du sie mit Steinen aufscheuchst · ✘ indem du dich direkt neben das Nest setzt
+1. Ein Paar braucht viel Bach: etwa **4000 Quadratmeter seichtes Wasser**. Je nach Gewässer lebt nur **ein Paar auf 3 bis 9 km**, an sehr guten Bächen auch dichter. Ein verlorenes Revier ersetzt sich nicht leicht.
+   - Frage: Was braucht ein Brutpaar vor allem?
+   - ✔ viel seichtes Wasser auf einem langen Bachstück · ✘ einen einzigen tiefen Teich ohne Strömung · ✘ eine große Wiese mit vielen Obstbäumen
+2. Sie legt meist **4 bis 6 Eier** und brütet rund **16 Tage**. Die Jungen bleiben dann noch **drei Wochen** im Nest. Darum in dieser Zeit am Nest nie nachschauen. ⚠ Die Zeiten schwanken.
+   - Frage: Wie lange ist eine Brut ungefähr besonders empfindlich?
+   - ✔ über fünf Wochen vom Ei bis zum Ausfliegen · ✘ nur den einen Tag, an dem die Jungen schlüpfen · ✘ erst ab dem Herbst, wenn die Jungen groß sind
+3. Sehr kalte Winter mit lange **zugefrorenen Bächen** kosten viele Vögel das Leben. Gibt es **genug Nistplätze**, erholen sich die Bestände wieder. Brutplätze an **Fachleute** melden, nicht öffentlich ins Netz stellen.
+   - Frage: Was hilft dem Bestand nach einem harten Winter?
+   - ✔ genügend gute Nistplätze am Bach · ✘ Brotkrumen auf jedem Uferstein · ✘ ein öffentlicher Aufruf mit Nestkarte
 
-Quellen: NABU, Vogelporträt „Wasseramsel“ (Nisthilfen der NABU-Gruppe Bielefeld); HLNUG Hessen, Maßnahmenblatt „Wasseramsel“; Vogelschutzwarte Hessen, Artensteckbrief „Wasseramsel“ (Gefährdung durch Störungen); LfU Bayern „Fischsterben“. Als kleine Beigabe: Die Wasseramsel ist seit 1963 der Nationalvogel Norwegens und war 2017 Vogel des Jahres in der Schweiz.
+Quellen: HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Reviere, Winter, Bestände); Kanton Appenzell Innerrhoden „Die Wasseramsel“ (Eier, Brut); Oberneder 1980, Naturkundliche Beiträge Allgäu 24
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

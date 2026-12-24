@@ -41,55 +41,55 @@ Quellen: NABU „Sumpfdotterblume im Porträt“.
 Quellen: Allgemeines Bestimmungswissen; Uni Potsdam zum Scharbockskraut. ⚠ Blütenblattzahlen nach Bestimmungswissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie bietet **Insekten** früh im Jahr Nahrung.
-   - Frage: Wem hilft sie im Frühling?
-   - ✔ Insekten · ✘ Fischen · ✘ Bibern als Holz
-2. Ihre Samen **schwimmen** und werden vom Wasser verbreitet.
-   - Frage: Wie verbreiten sich die Samen?
-   - ✔ mit dem Wasser · ✘ mit Feuer · ✘ durch Ameisen allein
-3. Mit dem **Trockenlegen** nasser Wiesen verschwindet sie.
-   - Frage: Was bedroht sie?
-   - ✔ das Entwässern · ✘ viel Regen · ✘ Bienenbesuch
+1. Jede Frucht ist ein kleiner **Balg**, der sich an einer Naht öffnet, mit **7 bis 20 Samen**. Die offenen Bälge wirken wie Becher: Ein **Regentropfen** schleudert die Samen heraus.
+   - Frage: Was schleudert die Samen aus der Frucht?
+   - ✔ ein Regentropfen, der hineinfällt · ✘ eine Biene, die daran rüttelt · ✘ die Hitze der Mittagssonne
+2. Die Samen haben ein **schwammiges Gewebe** voller Luft. So **schwimmen** sie auf dem Bach, bis sie an einer nassen Stelle angespült werden.
+   - Frage: Warum gehen die Samen nicht unter?
+   - ✔ Sie haben ein schwammiges Gewebe mit Luft. · ✘ Sie sind von einer dicken Fettschicht umhüllt. · ✘ Sie haben kleine Flügel wie der Ahorn.
+3. Sie kann sich kaum **selbst befruchten**: Der Pollen muss von einer **anderen Pflanze** kommen. Darum braucht sie Insekten, vor allem **Schwebfliegen**, und mehrere Pflanzen in der Nähe.
+   - Frage: Was braucht sie für gute Samen?
+   - ✔ Pollen von einer anderen Pflanze · ✘ nur ihren eigenen Pollen · ✘ gar keinen Pollen
 
-Quellen: NABU „Sumpfdotterblume im Porträt“. ⚠ Schwimmsamen botanisches Allgemeinwissen.
+Quellen: Wikipedia englisch „Caltha palustris“ (Bälge, Regenausbreitung, Schwimmgewebe, Selbststerilität, Bestäuber); naturadb „Caltha palustris“ (Schwimmkörper, Schwebfliegen)
 
-## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Bei Verzehr drohen **Brennen im Mund**, Übelkeit und Bauchweh. **Giftnotruf** anrufen.
-   - Frage: Was tust du bei Verzehr?
-   - ✔ den Giftnotruf anrufen · ✘ abwarten und essen · ✘ Salzwasser trinken
-2. **Reste aus dem Mund**, etwas **Wasser** trinken, **kein Erbrechen** auslösen.
-   - Frage: Was machst du zuerst?
-   - ✔ Reste entfernen und Wasser geben · ✘ Erbrechen auslösen · ✘ Milch in Mengen
-3. Bei **Hautreizung** gründlich mit Wasser und Seife waschen.
-   - Frage: Was hilft bei gereizter Haut?
-   - ✔ mit Wasser und Seife waschen · ✘ Saft darauf verteilen · ✘ in die Sonne halten
+## Stufe 5 · Meister · Nutzen und Helfen
+1. Gelangt etwas in den Mund: **Reste entfernen**, etwas **Wasser** trinken, **kein Erbrechen** auslösen und den **Giftnotruf** anrufen. Brennen, Übelkeit und Bauchweh sind typische Zeichen.
+   - Frage: Was tust du, wenn ein Kind davon gegessen hat?
+   - ✔ Mund säubern, Wasser geben, Giftnotruf anrufen · ✘ Erbrechen auslösen und dann lange abwarten · ✘ viel Salzwasser geben und ins Bett legen
+2. Der frische Saft kann auf der Haut Rötung und sogar **Blasen** machen. Beim Arbeiten an nassen Gräben **Handschuhe** tragen, bei Kontakt mit **Wasser und Seife** waschen.
+   - Frage: Wie schützt du dich beim Arbeiten zwischen den Pflanzen?
+   - ✔ mit Handschuhen und späterem Waschen · ✘ mit kurzen Ärmeln und bloßen Händen · ✘ mit etwas Saft als Schutz auf der Haut
+3. Am Gartenteich hilft die **wilde Form** den Insekten mehr als **gefüllte** Zuchtsorten, bei denen der Nektar schwer erreichbar ist. Kaufe Pflanzen in der Gärtnerei und grabe **keine** aus der Natur.
+   - Frage: Welche Pflanze hilft den Insekten am Teich am meisten?
+   - ✔ die ungefüllte Wildform aus der Gärtnerei · ✘ eine dicht gefüllte Zuchtsorte · ✘ eine ausgegrabene Pflanze mit Plastikblüten
 
-Quellen: BfR Fragen und Antworten zu Giftpflanzen (Erste Hilfe); Uni Zürich (Protoanemonin).
+Quellen: BfR „Risiko Pflanze: Einschätzung und Hinweise“ (Erste Hilfe); Wikipedia englisch „Caltha palustris“ (Hautblasen); naturadb „Caltha palustris“ (gefüllte Sorten)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher legte man **Knospen** wie **Kapern** ein. Prüfen: Das ist **gefährlich** und heute nicht mehr zu empfehlen.
-   - Frage: Sind eingelegte Knospen empfehlenswert?
-   - ✔ Nein, das kann vergiften. · ✘ Ja, sehr gesund. · ✘ Ja, nur roh.
-2. Früher sagte man **Butterblume**, weil man mit den Blüten **Butter färbte**. Heute **nicht** nachmachen.
-   - Frage: Warum hieß sie Butterblume?
-   - ✔ man färbte damit Butter · ✘ sie schmeckt nach Butter · ✘ sie wächst auf Butter
-3. Alte Regel: **„Kuhweiden mit Dotterblumen sind nasses Land.“** Prüfen: Das stimmt: Sie zeigt **Nässe**.
-   - Frage: Was stimmt an dieser Regel?
-   - ✔ sie zeigt nasse Wiesen an · ✘ sie zeigt Salz an · ✘ sie zeigt Trockenheit an
+1. Früher legte man die **Knospen** wie **Kapern** ein. Davon ist abzuraten: Essig und Salz machen die Pflanze **nicht sicher**, sie gehört nicht auf den Teller.
+   - Frage: Was ist von den alten „Dotterblumen-Kapern“ zu halten?
+   - ✔ Finger weg, sie können vergiften. · ✘ Sie sind durch Essig völlig harmlos. · ✘ Sie sind roh besser als eingelegt.
+2. Ihr Gift **Protoanemonin** verliert beim **Trocknen** die Wirkung. Darum ist ein wenig davon im **Heu** kaum ein Problem, frisch auf der **Weide** kann sie dem Vieh aber schaden.
+   - Frage: Wann ist die Pflanze für das Vieh gefährlicher?
+   - ✔ frisch auf der Weide · ✘ trocken im Heu · ✘ gar nicht, sie ist harmlos
+3. Früher färbte man mit den Blüten die **Butter** gelb, daher der Name „Butterblume“. Das macht man **nicht nach**, denn die ganze Pflanze ist giftig. Viele andere gelbe Blumen heißen auch so: **Namen können täuschen**.
+   - Frage: Warum verlässt du dich nicht auf den Namen „Butterblume“?
+   - ✔ So heißen verschiedene gelbe Pflanzen. · ✘ So heißt nur ein essbarer Salat. · ✘ So heißt jede Blume, die nach Butter riecht.
 
-Quellen: NABU „Die Blume, die die Butter färbt“; Websuche zum Kapernersatz.
+Quellen: Universität Zürich, Giftpflanzendatenbank (Protoanemonin, Trocknung, Tiere); NABU „Die Blume, die die Butter färbt“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Nicht ausgraben** und nicht für Sträuße abreißen. In einigen Bundesländern steht sie auf der **Roten Liste**.
-   - Frage: Wie gehst du mit wilden Sumpfdotterblumen um?
-   - ✔ stehen lassen und nur anschauen · ✘ ausgraben und in den Gartenteich setzen · ✘ große Sträuße davon mitnehmen
-2. **Nasse Wiesen** erhalten und nicht zuschütten.
-   - Frage: Was hilft ihr am meisten?
-   - ✔ nasse Wiesen erhalten · ✘ Gräben ziehen · ✘ alles mähen im April
-3. Kindern zeigen: **Gelb am Wasser, nicht essen.**
-   - Frage: Welche Regel gibst du weiter?
-   - ✔ gelbe Blüten am Wasser nicht essen · ✘ alle gelben Blüten sind Salat · ✘ Wasserpflanzen sind immer essbar
+1. In einigen Bundesländern steht sie auf der **Roten Liste**. Schuld sind das **Trockenlegen** nasser Wiesen, **begradigte Bäche** und das Planieren von Wiesen für mehr Futter.
+   - Frage: Was bringt die Sumpfdotterblume in Gefahr?
+   - ✔ das Trockenlegen nasser Wiesen · ✘ häufiger Regen im Frühjahr · ✘ zu viele Schwebfliegen an den Blüten
+2. Sie hat **flache** Wurzelstöcke, und liegende Stängel **wurzeln an den Knoten** neu. So hält sie sich dort, wo der Boden **dauernd nass** bleibt. Wird der Wasserstand gesenkt, hilft ihr auch kein Stehenlassen.
+   - Frage: Was muss bleiben, damit ein Bestand überlebt?
+   - ✔ der hohe Wasserstand im Boden · ✘ ein jährlich tief gepflügter Boden · ✘ ein Zaun gegen alle Insekten
+3. Wo ein **Bach wieder natürlich** fließen und Wiesen überfluten darf, findet sie neuen Platz, denn sie verträgt tagelange **Überflutung**. Wer solche Vorhaben unterstützt, hilft ihr mehr als mit Pflanzen aus dem Topf.
+   - Frage: Was hilft ihr auf Dauer am meisten?
+   - ✔ Bäche renaturieren und nasse Wiesen erhalten · ✘ Gräben ziehen und Wiesen planieren · ✘ Sträuße pflücken und zu Hause trocknen
 
-Quellen: NABU „Sumpfdotterblume im Porträt“; Schutz der Biotope nach Bundesnaturschutzgesetz § 30 (nasse Wiesen); NABU „Die Blume, die die Butter färbt“ (Rote Liste in einigen Ländern).
+Quellen: NABU „Die Blume, die die Butter färbt“ (Rote Liste, Ursachen, Renaturierung); naturadb „Caltha palustris“ (Wurzeln, Überflutung)
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

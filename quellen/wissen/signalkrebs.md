@@ -41,55 +41,55 @@ Quellen: Wikipedia „Signalkrebs“; Amt der NÖ Landesregierung „Gebietsfrem
 Quellen: Wikipedia „Signalkrebs“; Artsteckbrief Signalkrebs des Anglerverbands Niedersachsen (Tastprobe); Landesamt für Umwelt Rheinland-Pfalz, Bestimmungsschlüssel Flusskrebse; LfU Bayern, Merkblatt „Signalkrebs“; RP Gießen, Flyer „Invasive Krebse“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der Signalkrebs trägt den Erreger der **Krebspest** in sich, **ohne selbst zu erkranken**. Für Edelkrebs und Steinkrebs ist die Krankheit fast immer **tödlich**. Wo Signalkrebse einwandern, verschwinden die heimischen Krebse oft ganz.
-   - Frage: Warum ist der Signalkrebs für den Edelkrebs so gefährlich?
-   - ✔ Er überträgt die Krebspest, ohne selbst daran zu sterben. · ✘ Er frisst nur die Eier der Forelle. · ✘ Er macht das Wasser zu kalt.
-2. Der Signalkrebs ist **größer und angriffslustiger** als heimische Krebse und hat mehr Nachwuchs. Er frisst fast alles: **Insektenlarven, Schnecken**, Pflanzen und Aas. Lebt er in großer Zahl in einem Bach, kann er dort auch **Wasserinsekten, Muscheln und Amphibien** stark zurückdrängen.
-   - Frage: Was kann passieren, wenn sehr viele Signalkrebse in einem Bach leben?
-   - ✔ Wasserinsekten, Muscheln und Amphibien gehen stark zurück. · ✘ Der Bach wird sauberer, weil sie nur Schlamm fressen. · ✘ Es gibt mehr Edelkrebse, weil sie sich gegenseitig helfen.
-3. Gebietsfremde Krebse stehen außerdem **im Verdacht**, einen Pilz zu verbreiten, der **Frösche, Kröten und Molche** befällt (Chytridpilz). ⚠ Das ist noch nicht sicher belegt. Es ist ein weiterer Grund, Krebse nie von einem Gewässer ins andere zu bringen.
-   - Frage: Welche Tiergruppe könnte zusätzlich unter eingeschleppten Krebsen leiden?
-   - ✔ Amphibien wie Frösche, Kröten und Molche · ✘ Greifvögel wie der Bussard · ✘ Bäume am Ufer
+1. Die **Krebspest** ist kein echter Pilz, sondern ein pilzähnlicher **Eipilz**. Seine Sporen **schwimmen** aktiv auf neue Krebse zu. Der Signalkrebs trägt ihn meist, ohne zu erkranken. Edelkrebs und Steinkrebs sterben fast immer.
+   - Frage: Wie gelangt die Krebspest im Wasser zum nächsten Krebs?
+   - ✔ Ihre Sporen schwimmen auf ihn zu. · ✘ Sie fliegt als Staub durch die Luft. · ✘ Sie wird nur durch Scherenkämpfe übertragen.
+2. Die Sporen halten sich an **Stiefeln, Keschern und Booten** mehrere Tage, in Wasser oder feuchtem Schlamm bis zu **16 Tage**. Auch Wasservögel und Fische können sie verschleppen.
+   - Frage: Wie lange kann die Krebspest in feuchtem Schlamm überleben?
+   - ✔ bis zu 16 Tage · ✘ nur wenige Minuten · ✘ über zwanzig Jahre
+3. Kranke Krebse erkennt man am **Verhalten**: Sie laufen **am Tag** herum, kratzen sich oft, lassen die Scheren **schlaff** hängen oder liegen auf dem Rücken. Meist sterben sie in wenigen Tagen.
+   - Frage: Was ist ein Warnzeichen für Krebspest?
+   - ✔ Krebse laufen am Tag mit schlaffen Scheren umher. · ✘ Krebse verstecken sich tagsüber unter Steinen. · ✘ Krebse bauen nachts neue Höhlen am Ufer.
 
-Quellen: Wikipedia „Signalkrebs“; LfU Bayern, Pressemitteilung 32/2025; LfU Rheinland-Pfalz „Flusskrebse in Rheinland-Pfalz“; ZZF und BNA, Flyer „Invasive Arten: Wirbellose“ (Chytrid-Verdacht); Landesamt Sachsen „Flusskrebse: Biologie und Bestimmung“.
+Quellen: Landesamt Sachsen „Krebspest“ 2022 (Erreger, Sporen, Überlebensdauer, Anzeichen); LfU Bayern, Merkblatt „Signalkrebs“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Funde melden** ist die wichtigste Hilfe. Ein Foto mit **Fundort und Datum** an die Fischereifachberatung oder die Naturschutzbehörde zeigt, wohin sich der Signalkrebs schon ausgebreitet hat. So können die letzten Edelkrebs-Bäche rechtzeitig geschützt werden.
-   - Frage: Was gehört zu einer guten Fundmeldung?
-   - ✔ ein Foto mit Fundort und Datum · ✘ der lebende Krebs in einem Eimer · ✘ nur der Satz „Ich habe einen Krebs gesehen“
-2. Um den Bestand **kleiner zu halten**, werden Signalkrebse an manchen Gewässern gezielt **entnommen**, oft mit Reusen. In Niedersachsen ist das ausdrücklich als Maßnahme vorgesehen. ⚠ Wer das darf und wie, regelt das Land und der Erlaubnisschein. Frage vorher den Gewässerpächter oder die Fischereibehörde.
-   - Frage: Wen fragst du, bevor du Signalkrebse mit einer Reuse fangen möchtest?
-   - ✔ den Gewässerpächter oder die Fischereibehörde · ✘ niemanden, weil die Art unerwünscht ist · ✘ den Förster des Nachbarwaldes
-3. Ein Signalkrebs, der legal entnommen wurde, ist ein guter **Speisekrebs**. Er wird **nicht lebend** mitgenommen oder umgesetzt. Getötet werden Krebse in Deutschland nur in **stark sprudelnd kochendem Wasser**, das sie ganz bedeckt (Tierschutz-Schlachtverordnung).
+1. Findest du **tote oder kranke Krebse**, rufe **sofort** die Fischereifachberatung an. Für den Nachweis braucht das Labor ganz frische Tiere, am besten **höchstens 6 Stunden** tot. Nimm sie erst mit, wenn die Stelle es sagt.
+   - Frage: Was tust du zuerst bei einem Krebssterben?
+   - ✔ sofort die Fachstelle anrufen · ✘ die toten Krebse liegen lassen und später melden · ✘ die Krebse in den nächsten Bach umsetzen
+2. Ausrüstung wird so **keimfrei**: reinigen und **2 Tage in der Sonne** trocknen, kurz **auskochen** oder ein geprüftes Desinfektionsmittel nehmen. Kurzes Abspülen reicht nicht.
+   - Frage: Welche Reinigung hilft gegen Krebspest an Ausrüstung?
+   - ✔ gründlich säubern und zwei Tage in der Sonne trocknen · ✘ kurz im nächsten klaren Bach abspülen · ✘ nass in einem dunklen Sack aufbewahren
+3. Ein **erlaubt** gefangener Signalkrebs ist ein guter Speisekrebs. Er wird nie lebend umgesetzt und darf nur in **stark sprudelnd kochendem Wasser** getötet werden, das ihn ganz bedeckt. ⚠ Fang nur mit Fischereirecht oder Erlaubnis.
    - Frage: Wie dürfen Krebse in Deutschland getötet werden?
-   - ✔ in stark sprudelnd kochendem Wasser, das sie ganz bedeckt · ✘ langsam in kaltem Wasser erhitzen · ✘ lebend im Gefrierfach
+   - ✔ in stark sprudelnd kochendem Wasser · ✘ langsam in kaltem Wasser erhitzen · ✘ lebend im Gefrierfach einfrieren
 
-Quellen: NLWKN Niedersachsen, Veröffentlichung zum Umgang mit gebietsfremden Flusskrebsen (intensive Entnahme als Maßnahme); Landesamt Sachsen „Invasive Krebse: Recht“; LfU Rheinland-Pfalz „Flusskrebse in Rheinland-Pfalz“; EU-Verordnung 1143/2014; Tierschutz-Schlachtverordnung § 12 Abs. 11.
+Quellen: Landesamt Sachsen „Krebspest“ 2022 (Probenahme, Desinfektion); Tierschutz-Schlachtverordnung § 12; EU-Verordnung 1143/2014; Landesamt Sachsen „Invasive Krebse: Recht“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Krebse fangen und essen ist eine **alte Tradition**. Früher waren es Edelkrebse. Heute sollen die letzten Edelkrebse geschont werden. Wer die alte Tradition weiterführen will, hält sich an **Zuchtkrebse** oder an **Signalkrebse**, wo ihre Entnahme erlaubt und erwünscht ist. ⚠ Das regeln Land und Erlaubnisschein.
-   - Frage: Wie kann man die alte Tradition des Krebsessens heute naturverträglich weiterführen?
-   - ✔ mit Zuchtkrebsen oder erlaubt entnommenen Signalkrebsen · ✘ mit den letzten Edelkrebsen aus dem Bach · ✘ mit jedem Krebs, den man unter einem Stein findet
-2. Viele glauben: **Wo Krebse leben, ist das Wasser sauber.** Für den empfindlichen Edelkrebs stimmt das oft. Der Signalkrebs aber verträgt **wärmeres, schlammigeres** Wasser. Viele Signalkrebse zeigen also **kein** gesundes Gewässer an.
+1. Krebse essen hat **Tradition**, früher waren es Edelkrebse. Der Gedanke „**wegessen löst das Problem**“ ist aber ein Irrtum: Selbst mit großem Aufwand sinkt meist nur die Zahl, der Bestand bleibt.
+   - Frage: Kann man Signalkrebse einfach wegfischen?
+   - ✔ Meist nicht, sie werden nur etwas weniger. · ✘ Ja, eine Reuse leert den Bach in einer Nacht. · ✘ Ja, wenn man nur die kleinsten herausnimmt.
+2. Früher brachte man Fische und Krebse gern **im Eimer** von einem Gewässer ins andere. Heute ist das beim Signalkrebs **verboten** und gefährlich: Schon das **Wasser** im Eimer kann Krebspest tragen.
+   - Frage: Warum ist das alte Umsetzen im Eimer heute gefährlich?
+   - ✔ Auch das Wasser kann Krebspest verschleppen. · ✘ Der Eimer macht die Krebse zu kalt zum Fressen. · ✘ Krebse vergessen im Eimer, wie man schwimmt.
+3. **Wo Krebse leben, ist das Wasser sauber**: Das gilt oft für den empfindlichen Edelkrebs. Der Signalkrebs verträgt **wärmeres, schlammiges** Wasser. Viele Signalkrebse sind also **kein** Zeichen für einen gesunden Bach.
    - Frage: Zeigen viele Signalkrebse einen gesunden Bach an?
-   - ✔ Nein, er verträgt auch wärmeres und schlammiges Wasser. · ✘ Ja, er lebt nur in ganz reinem Quellwasser. · ✘ Ja, er macht das Wasser sauber.
-3. Früher nahm man gern einen Krebs oder Fisch **lebend im Eimer** mit nach Hause, für den **Gartenteich** oder das Aquarium. Beim Signalkrebs ist das heute **verboten**. Aus einem Gartenteich kann er nachts über Land in den nächsten Bach wandern und die Krebspest mitnehmen.
-   - Frage: Warum gehört ein Signalkrebs nicht in den Gartenteich?
-   - ✔ Das ist verboten, und er kann von dort in den nächsten Bach wandern. · ✘ Weil er im Teich sofort verhungert. · ✘ Weil er dort die Goldfische zählt.
+   - ✔ Nein, er verträgt auch schlammiges, warmes Wasser. · ✘ Ja, er lebt nur in ganz reinem Quellwasser. · ✘ Ja, er filtert das Wasser und macht es klar.
 
-Quellen: LfU Bayern, Merkblatt „Signalkrebs“ und Merkblatt „Edelkrebs“; Wikipedia „Signalkrebs“ (Landwanderung, Lebensraum); Amt der NÖ Landesregierung „Gebietsfremde Krebsarten verdrängen heimische Flusskrebse“; EU-Verordnung 1143/2014.
+Quellen: Chucholl 2018, „Krebssperren“ (Landesfischereiverband Baden-Württemberg, Entnahme meist unwirksam); Landesamt Sachsen „Krebspest“ 2022 (Übertragung mit Wasser); Wikipedia „Signalkrebs“; EU-Verordnung 1143/2014
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Viele Signalkrebse kamen über **Aquarien, Gartenteiche und Besatz** in unsere Gewässer. Wer ein Aquarium oder einen Teich hat, kann helfen: **nie Tiere, Pflanzen oder Wasser** daraus in die Natur geben und das auch Freunden sagen.
-   - Frage: Wie können Aquarien- und Teichbesitzer helfen?
-   - ✔ nie Tiere, Pflanzen oder Wasser in die Natur geben · ✘ übrige Krebse im Bach freilassen · ✘ das Teichwasser im Bach ablassen
-2. Gib die **Hygiene-Regel** an Angler, Paddler und Kinder weiter: Stiefel, Kescher und Boot nach jedem Gewässer **reinigen und ganz trocknen lassen**, bevor es an einen anderen Bach geht. So wandert die Krebspest nicht mit.
-   - Frage: Was sollen Angler und Paddler tun, bevor sie an ein anderes Gewässer gehen?
-   - ✔ Ausrüstung reinigen und ganz trocknen lassen · ✘ die Stiefel im nächsten Bach abspülen · ✘ nasse Kescher im Auto liegen lassen
-3. Signalkrebse dürfen **nie als lebender Köder** oder Futter von einem Gewässer ins andere gebracht werden. Auch wer nur „einen“ Krebs umsetzt, kann einen ganzen Edelkrebs-Bach auslöschen. Dieses Wissen zu teilen schützt die letzten heimischen Krebse.
-   - Frage: Warum ist schon ein einziger umgesetzter Signalkrebs gefährlich?
-   - ✔ Er kann die Krebspest in einen Edelkrebs-Bach bringen. · ✘ Ein einzelner Krebs ist nie gefährlich. · ✘ Er vertreibt nur die Enten.
+1. Edelkrebs und Steinkrebs werden mit **Krebssperren** geschützt: Rohre mit **glattem Edelstahl** oder ein überhängender **Absturz**, die der Signalkrebs nicht hochklettern kann. Am sichersten sind **zwei hintereinander**.
+   - Frage: Wie schützen Fachleute Bäche vor wandernden Signalkrebsen?
+   - ✔ mit glatten Sperren, die er nicht erklettern kann · ✘ mit hellen Lampen, die ihn nachts blenden · ✘ mit Netzen voller Köder mitten im Bach
+2. Wer eine alte **Verrohrung** oder Stufe im Bach beseitigen will, sollte vorher fragen, ob oberhalb **heimische Krebse** leben. Dort kann die Stufe ihre **letzte Schutzmauer** sein.
+   - Frage: Was klärst du, bevor eine Stufe im Bach verschwindet?
+   - ✔ ob sie heimische Krebse vor Eindringlingen schützt · ✘ ob sie im Sommer genug Schatten spendet · ✘ ob man darunter gut mit dem Boot anlegen kann
+3. Der Signalkrebs wird früher **geschlechtsreif** (im 2. Jahr) als der Edelkrebs und wird etwa **7 bis 10 Jahre** alt. Darum wächst sein Bestand schnell, und **frühe Meldungen** mit Foto, Ort und Datum zählen.
+   - Frage: Warum sind frühe Meldungen beim Signalkrebs so wichtig?
+   - ✔ Er vermehrt sich früh, der Bestand wächst schnell. · ✘ Er stirbt nach einem Jahr und ist dann verschwunden. · ✘ Er lässt sich nur im ersten Monat sicher erkennen.
 
-Quellen: ZZF und BNA, Flyer „Invasive Arten: Wirbellose“ (für Tierhalter); EU-Verordnung 1143/2014; Landesamt Sachsen, Flyer „Invasive Krebse“; KEA-BW, Merkblatt „Krebspest“; RP Gießen, Flyer „Invasive Krebse“.
+Quellen: Chucholl 2018, „Krebssperren“ (lfvbw.de); Landesamt Sachsen „Flusskrebse: Biologie und Bestimmung“ (Geschlechtsreife, Alter)
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

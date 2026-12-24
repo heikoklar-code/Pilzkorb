@@ -41,55 +41,55 @@ Quellen: Wikipedia „Notonecta glauca“ (Teiche, Atmung von Luft). ⚠ Flugver
 Quellen: Allgemeines Bestimmungswissen zu Wasserwanzen ⚠.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er atmet **Luft**, keine Kiemen. Ein **Luftvorrat** an den Haaren hält ihn unten.
-   - Frage: Wie atmet er?
-   - ✔ er nimmt Luft mit nach unten · ✘ mit Kiemen wie ein Fisch · ✘ er braucht keine Luft
-2. Er jagt **Insekten**, Larven und auch **Kaulquappen**.
-   - Frage: Was frisst er?
-   - ✔ Insektenlarven und Kaulquappen · ✘ nur Algen · ✘ Nüsse
-3. Er frisst **Mückenlarven** und hilft damit gegen Mücken.
-   - Frage: Wie hilft er im Garten?
-   - ✔ er frisst Mückenlarven · ✘ er bestäubt Blumen · ✘ er düngt die Beete
+1. Er nimmt Luft von oben mit: in **zwei Rinnen am Bauch**, die von dichten Haaren besetzt sind. Die Luft gibt **Auftrieb**, darum liegt er mit dem Bauch nach oben. Kiemen hat er nicht.
+   - Frage: Warum schwimmt er mit dem Bauch nach oben?
+   - ✔ Der Luftvorrat am Bauch trägt ihn so. · ✘ Seine Flügel sind auf dem Rücken zu schwer. · ✘ Er will sich den Bauch in der Sonne wärmen.
+2. Er lauert unter der Oberfläche und **spürt die Wellen**, die ein hineingefallenes Insekt macht. Beutewellen zittern **schneller** (70 bis 140 Mal pro Sekunde) als die seiner eigenen Artgenossen (meist unter 40).
+   - Frage: Woran merkt er, dass Beute auf dem Wasser zappelt?
+   - ✔ an den schnellen Wellen auf der Wasserfläche · ✘ am Geschmack des Wassers ringsherum · ✘ an der Wärme, die die Beute abstrahlt
+3. Gefasste Beute sticht er mit seinem **Saugrüssel** an und spritzt **ätzenden Verdauungssaft** hinein. Dann saugt er sie aus. Darum **brennt** auch sein Stich beim Menschen.
+   - Frage: Wie frisst der Rückenschwimmer seine Beute?
+   - ✔ Er spritzt Saft hinein und saugt sie aus. · ✘ Er beißt Stücke ab und kaut sie klein. · ✘ Er schluckt sie im Ganzen lebend herunter.
 
-Quellen: Wikipedia „Notonecta glauca“ (Luftatmung, Beute Insekten, Fischlaich, Kaulquappen).
+Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood, Faltblatt „Rückenschwimmer“ (Auftrieb, Saugrüssel, Verdauungssaft); Wikipedia „Notonecta glauca“ (Wellenfrequenzen)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **Teich ohne viele Fische** lässt Nützlinge wie ihn leben.
-   - Frage: Welcher Teich hilft Wasserinsekten?
-   - ✔ wenig Fische, viele Pflanzen · ✘ viele Goldfische · ✘ ohne Wasser
-2. **Kinder** fangen Wassertiere nur mit **Becher oder Sieb** und setzen sie bald zurück.
-   - Frage: Wie beobachtest du Wassertiere richtig?
-   - ✔ im Becher ansehen und zurücksetzen · ✘ mit der Hand zerdrücken · ✘ zu Hause in eine Flasche stecken
-3. Nach einem **Stich** Stelle **kühlen** und beobachten. Bei **Atemnot** die **112**.
-   - Frage: Was tust du nach einem Stich?
-   - ✔ kühlen und bei Atemnot 112 rufen · ✘ aufschneiden · ✘ ignorieren trotz Atemnot
+1. Er ist ein **Helfer gegen Stechmücken**: In Versuchen schlüpften mit Rückenschwimmern etwa **20 bis 50 Prozent weniger** Mücken. Ein Teich mit solchen Räubern ist also keine Mückenfalle.
+   - Frage: Was bewirken Rückenschwimmer in einem Teich?
+   - ✔ Es schlüpfen weniger Stechmücken. · ✘ Es schlüpfen viel mehr Stechmücken. · ✘ Die Mücken legen dort Honig ab.
+2. Du musst ihn **nicht einsetzen**: Er ist ein guter **Flieger** und findet neue Teiche selbst, vor allem im Spätsommer und Herbst. Lege den Teich an und **warte ab**.
+   - Frage: Wie kommt er in deinen neuen Gartenteich?
+   - ✔ Er fliegt von selbst hin. · ✘ Man muss ihn im Laden kaufen. · ✘ Er wächst aus dem Teichschlamm.
+3. Nach einem **Stich** die Stelle **kühlen** und beobachten. Bei **Atemnot**, Schwindel oder Schwellung im Gesicht sofort die **112** rufen.
+   - Frage: Was tust du bei Atemnot nach einem Stich?
+   - ✔ sofort die 112 rufen · ✘ die Stelle aufschneiden · ✘ bis morgen abwarten
 
-Quellen: Allgemeine Erste-Hilfe-Regeln zu Insektenstichen ⚠.
+Quellen: Studie zu Notonecta glauca und Stechmückenlarven (PMC5898759); Wikipedia „Gemeiner Rückenschwimmer“ (Flug); allgemeine Erste-Hilfe-Regeln zu Insektenstichen ⚠
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Manche glauben, im Gartenteich sticht **alles von allein**. Prüfen: Er sticht nur **zur Verteidigung**, wenn man ihn fängt oder drückt.
-   - Frage: Wann sticht der Rückenschwimmer?
-   - ✔ wenn man ihn fängt oder drückt · ✘ sobald jemand am Teich sitzt · ✘ jede Nacht auf der Suche nach Blut
-2. Sein Name **Wasserbiene** warnt: **Er sticht**. So merken sich Kinder, nicht hineinzugreifen.
-   - Frage: Woran erinnert der Name Wasserbiene?
-   - ✔ dass er stechen kann · ✘ dass er Honig macht · ✘ dass er in Blüten lebt
-3. Ein alter Weg, einen Teich zu prüfen: **Schau, wer darin lebt.** Viele verschiedene Tiere zeigen ein **lebendiges** Gewässer.
-   - Frage: Was zeigen viele Wassertiere?
-   - ✔ ein lebendiges Gewässer · ✘ ein sicheres Trinkwasser · ✘ ein leeres Gewässer
+1. Der alte Name **„Wasserbiene“** ist eine gute Warnung: Er ist keine Biene, aber er **sticht** wie eine, wenn man ihn greift. Zum Ansehen nimm darum ein **Glas oder Sieb**, nie die Finger.
+   - Frage: Womit fängst du ihn zum Ansehen am besten?
+   - ✔ mit einem Glas oder Sieb · ✘ mit Daumen und Zeigefinger · ✘ mit der hohlen, nassen Hand
+2. Ein einfacher **Beobachtungstrick**: Zittert ein dünner Halm an der Wasserfläche, kommt er oft **sofort angeschwommen**, weil er Beute vermutet. Forscher nutzten dafür einen vibrierenden Draht.
+   - Frage: Wie kannst du ihn zum Näherkommen bringen?
+   - ✔ mit einem zitternden Halm an der Oberfläche · ✘ mit lautem Klatschen neben dem Teich · ✘ mit einem Stein, den du ins Wasser wirfst
+3. Oft heißt es, ein Teich brauche **Fische gegen Mücken**. Das ist nicht nötig: Wo Räuber wie **Molche und Libellenlarven** leben, droht keine Mückenplage. **Goldfische und Karpfen** bringen den Teich sogar durcheinander.
+   - Frage: Braucht ein Gartenteich Goldfische gegen Mücken?
+   - ✔ Nein, Wasserräuber halten die Mücken klein. · ✘ Ja, ohne Goldfische gibt es nur Mücken. · ✘ Ja, denn nur Goldfische fressen Larven.
 
-Quellen: Wikipedia „Backswimmer“ (Stich nur bei grober Behandlung). ⚠ Volksname und Gewässerbeobachtung sind allgemeines Wissen.
+Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); Studie zu Notonecta glauca (PMC5898759); NABU „Einen naturnahen Gartenteich anlegen“ (Mücken, Fische) ⚠ Volksname allgemeines Wissen
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Teiche **ohne Gift** und ohne Chlor erhalten.
-   - Frage: Was gefährdet Wassertiere im Garten?
-   - ✔ Gift und Chlor · ✘ Regen · ✘ Schatten allein
-2. Gartenteiche **nicht komplett** ausräumen, sondern in Etappen pflegen.
-   - Frage: Wie pflegst du einen Teich?
-   - ✔ in Etappen, nicht alles auf einmal · ✘ alles auf einmal ausleeren · ✘ im Winter mit Eis hacken
-3. Gib weiter: **Gucken mit dem Becher, nicht greifen.**
-   - Frage: Welche Regel gibst du weiter?
-   - ✔ mit dem Becher beobachten · ✘ mit der Hand fangen · ✘ alle Tiere mitnehmen
+1. Er findet Wasser am **polarisierten Licht**: Die Wasserfläche spiegelt das Licht in einer bestimmten Schwingrichtung. **Glänzende schwarze Folie** oder dunkle Autos täuschen Wasserinsekten, sie landen dort und können **vertrocknen**.
+   - Frage: Was kann fliegende Wasserinsekten in eine Falle locken?
+   - ✔ glänzend schwarze Folie, die wie Wasser spiegelt · ✘ helle Holzbretter, die nach Harz riechen · ✘ matte Jutesäcke, die am Boden liegen
+2. In Deutschland leben **sechs Arten** von Rückenschwimmern. Beim Gemeinen ist der Hinterleibsrücken **einfarbig dunkel**, beim sehr ähnlichen *Notonecta maculata* hat er **gelbrote Querbinden**. Sicher bestimmen das Fachleute.
+   - Frage: Woran unterscheidet man den Gemeinen von Notonecta maculata?
+   - ✔ am einfarbig dunklen Hinterleibsrücken · ✘ an der Zahl der Beine beim Rudern · ✘ an der Lautstärke seines Summens
+3. Das Weibchen legt von **Februar bis April** etwa **200 Eier** an oder in Wasserpflanzen. Die erwachsenen Tiere **überwintern** im Teich. Räume ihn darum nie ganz aus, sondern pflege ihn **in Etappen**.
+   - Frage: Warum pflegst du einen Teich nur in Etappen?
+   - ✔ Eier in Pflanzen und überwinternde Tiere bleiben erhalten. · ✘ Das Wasser friert dann im Winter gar nicht mehr zu. · ✘ Die Rückenschwimmer brauchen jeden Monat neue Folie.
 
-Quellen: Allgemeine Naturschutzempfehlungen zu Gartenteichen ⚠.
+Quellen: Studie zum polarisierten UV-Licht bei Notonecta (link.springer.com, BF00605390); Studie zur Polarotaxis von Wasserinsekten (arago.elte.hu); Wikipedia „Gemeiner Rückenschwimmer“ (Arten, Eier, Überwinterung); Robin Wood, Faltblatt „Rückenschwimmer“
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -41,55 +41,55 @@ Quellen: Wikipedia „Blauflügel-Prachtlibelle“; NLWKN Niedersachsen, Vollzug
 Quellen: Wikipedia „Blauflügel-Prachtlibelle“ und „Gebänderte Prachtlibelle“; Braunau 14 (2025), S. 95 bis 104 (warmes Flusswasser begünstigt die Gebänderte); Landesamt Oberösterreich, Libellenkundliche Untersuchungen 2018; NLWKN Niedersachsen, Vollzugshinweise „Blauflügel-Prachtlibelle“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Larven brauchen **kühles Wasser**, am besten 13 bis 18 Grad im Sommer. Ab etwa **22 Grad** wird es für sie kritisch, weil warmes Wasser **weniger Sauerstoff** enthält. Bäume am Ufer, die den Bach **beschatten**, halten ihn kühl.
-   - Frage: Warum helfen Bäume am Ufer der Prachtlibelle?
-   - ✔ Ihr Schatten hält das Wasser kühl und sauerstoffreich. · ✘ Die Larven klettern auf die Bäume. · ✘ Die Libellen fressen die Blätter.
-2. Die Larven gelten als **Zeiger für sauberes Wasser**: In der Gewässergüte stehen sie für die **Klasse I bis II**, also gering belastet. Zu viel **Dünger und Abwasser** führen zu Faulschlamm und Algen. Dann verschwindet die Blauflügel-Prachtlibelle.
-   - Frage: Was zeigt es, wenn die Blauflügel-Prachtlibelle an einem Bach lebt?
-   - ✔ Das Wasser ist meist sauber und gering belastet. · ✘ Der Bach ist stark verschmutzt. · ✘ Im Bach gibt es keine Fische.
-3. Die Männchen brauchen aber auch **sonnige Stellen**, an denen sie ihr Revier besetzen. Ein Bach, der ganz zugewachsen ist, ist auch schlecht für sie. Am besten ist ein **Wechsel aus Schatten und Licht**.
-   - Frage: Welcher Bach ist für die Prachtlibelle am besten?
-   - ✔ einer mit Wechsel aus Schatten und sonnigen Stellen · ✘ einer ganz ohne Bäume in praller Sonne · ✘ einer, der völlig von Brennnesseln zugewachsen ist
+1. Die Larven brauchen **kühles Wasser**, am besten **13 bis 18 Grad** im Sommermittel. Über **22 Grad** nehmen viele Schaden und weniger schlüpfen, vor allem weil warmes Wasser **weniger Sauerstoff** enthält. Bäume am Ufer halten den Bach kühl.
+   - Frage: Warum schadet zu warmes Wasser den Larven?
+   - ✔ Es enthält weniger Sauerstoff. · ✘ Es wird zu salzig für sie. · ✘ Es lockt Libellen aus dem Süden an.
+2. Die Larven sind bei **Sauerstoffmangel viel empfindlicher** als die der Gebänderten Prachtlibelle. Deshalb zeigen sie **gering bis mäßig belastetes Wasser** an (Gewässergüte **I bis II**).
+   - Frage: Welche Larve leidet bei Sauerstoffmangel zuerst?
+   - ✔ die der Blauflügel-Prachtlibelle · ✘ die der Gebänderten Prachtlibelle · ✘ keine, beide brauchen kaum Sauerstoff
+3. Die Larve häutet sich **10 bis 12 Mal**. In warmen Bächen ist sie oft nach **einem Winter** fertig, in kühlen erst nach **fast zwei Jahren**. Eine Störung des Bachs trifft darum gleich mehrere Jahrgänge.
+   - Frage: Wie lange kann die Larve in einem kühlen Bach brauchen?
+   - ✔ fast zwei Jahre · ✘ etwa zwei Wochen · ✘ mehr als zehn Jahre
 
-Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Temperatur, Saprobienwert 1,9, Gefährdungsursachen); Stevens und Riedel, Verhandlungen Westdeutscher Entomologentag 2000, S. 51 bis 64 (Rückkehr nach besserer Wasserqualität); NLWKN Niedersachsen, Vollzugshinweise „Blauflügel-Prachtlibelle“.
+Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Temperatur, Sauerstoff, Saprobienwert 1,9, Larvenstadien, Entwicklungsdauer)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **Uferstreifen** von einigen Metern, der nicht gedüngt und nicht gespritzt wird, hält **Gülle und Dünger** vom Bach fern. Das hilft der Prachtlibelle und allen Bachbewohnern. ⚠ Wie breit der Streifen sein muss, regeln Bund und Länder unterschiedlich.
+1. Ein **Uferstreifen** von einigen Metern, der nicht gedüngt und nicht gespritzt wird, hält **Gülle und Dünger** vom Bach fern. ⚠ Wie breit er sein muss, regeln Bund und Länder unterschiedlich.
    - Frage: Was hilft, Gülle vom Bach fernzuhalten?
-   - ✔ ein Uferstreifen ohne Dünger und Spritzmittel · ✘ ein frisch gedüngter Acker bis an das Wasser · ✘ ein Rohr, das den Hof direkt in den Bach entwässert
-2. Wächst der Bach mit **Brennnesseln, Mädesüß oder Springkraut** ganz zu, fehlen der Libelle die Sonnenplätze. Dann hilft es, die Ufer **abschnittsweise** zu mähen, **nie alles auf einmal**. ⚠ Pflege am Gewässer nur mit dem Eigentümer und der Gemeinde absprechen.
-   - Frage: Wie pflegt man einen zugewachsenen Bach für die Prachtlibelle?
-   - ✔ abschnittsweise mähen, nie alles auf einmal · ✘ alles auf einmal bis auf den Boden abmähen · ✘ mit Unkrautgift spritzen
-3. **Wasserpflanzen** im Bach sind Kinderstube: Die Eier stecken in ihren Stängeln, die Larven sitzen darin. Darum Wasserpflanzen **nicht ausreißen** und nicht im Bach herumtrampeln, wo sie wachsen.
-   - Frage: Warum lässt du die Wasserpflanzen im Bach stehen?
-   - ✔ In ihren Stängeln stecken Eier und Larven der Prachtlibelle. · ✘ Weil sie giftig sind. · ✘ Weil sie das Wasser warm machen.
+   - ✔ ein Uferstreifen ohne Dünger und Spritzmittel · ✘ ein gedüngter Acker bis ans Wasser · ✘ ein Rohr vom Hof direkt in den Bach
+2. Die Männchen brauchen **sonnige Sitzplätze**. Ist der Bach ganz zugewachsen, hilft es, Kraut **abschnittsweise** zu mähen und Gehölze **nur teilweise** auszulichten, nie alles auf einmal. ⚠ Nur mit Eigentümer und Gemeinde absprechen.
+   - Frage: Wie pflegt man einen zugewachsenen Bach richtig?
+   - ✔ abschnittsweise mähen und nur teilweise auslichten · ✘ alle Bäume und Kräuter auf einmal entfernen · ✘ das Kraut mit Unkrautgift absprühen
+3. **Wasserpflanzen** sind die Kinderstube: Die etwa **1 mm** großen Eier stecken in ihren Stängeln. Wer sie ausreißt oder im Bach auf ihnen herumtrampelt, vernichtet den Nachwuchs.
+   - Frage: Wo stecken die Eier der Prachtlibelle?
+   - ✔ in den Stängeln von Wasserpflanzen · ✘ lose im Sand am Grund des Bachs · ✘ in der Rinde alter Uferbäume
 
-Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Schutzmaßnahmen: extensiver Uferstreifen, teilweise Entfernung der Randvegetation, Eiablage in Pflanzenstängel); Wasserhaushaltsgesetz § 38 (Gewässerrandstreifen); NLWKN Niedersachsen, Vollzugshinweise „Blauflügel-Prachtlibelle“.
+Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Schutzmaßnahmen, Eiablage, Eigröße); Wasserhaushaltsgesetz § 38 (Gewässerrandstreifen); NLWKN Niedersachsen, Vollzugshinweise „Blauflügel-Prachtlibelle“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Name **„Teufelsnadel“** zeigt einen alten **Irrglauben**: Libellen würden stechen. Das stimmt nicht. Libellen sind sogar **nützlich**, weil sie viele Mücken und andere kleine Insekten fangen.
-   - Frage: Was ist an dem Namen „Teufelsnadel“ falsch?
-   - ✔ Libellen können gar nicht stechen. · ✘ Libellen stechen nur sonntags. · ✘ Nichts, Libellen stechen wirklich gefährlich.
-2. Früher wurden **Wiesen am Bach regelmäßig gemäht** oder beweidet. So blieben **sonnige Stellen** am Ufer offen. Heute liegen viele solcher Wiesen brach, wachsen zu, und die Prachtlibelle verliert ihre Plätze. Die alte Nutzung kann helfen, wenn sie **schonend** und abschnittsweise geschieht.
-   - Frage: Warum half die alte Mahd der Bachwiesen der Prachtlibelle?
-   - ✔ Sie hielt sonnige Stellen am Ufer offen. · ✘ Die Libellen fraßen das gemähte Gras. · ✘ Das Mähen machte das Wasser wärmer als 30 Grad.
-3. Lange Zeit hat man Bäche **begradigt und in Rohre gelegt**. Damit verschwand die Prachtlibelle an vielen Orten. Wo Bäche **sauberer und naturnäher** wurden, ist sie zurückgekehrt, zum Beispiel in Bergisch Gladbach. Es lohnt sich also, Bäche wieder natürlich zu machen.
-   - Frage: Was brachte die Prachtlibelle an manche Bäche zurück?
-   - ✔ saubereres Wasser und naturnähere Bäche · ✘ mehr Betonrohre im Bach · ✘ Libellen aus der Zoohandlung
+1. Früher wurden die **Wiesen am Bach regelmäßig gemäht**. So blieb das Ufer offen und sonnig. Liegen sie heute brach und wachsen zu, verliert die Libelle ihre Plätze. Die **alte Mahd** hilft also noch, wenn sie in Abschnitten geschieht.
+   - Frage: Warum half die alte Mahd der Bachwiesen der Libelle?
+   - ✔ Sie hielt sonnige Stellen am Ufer offen. · ✘ Die Libellen fraßen das frisch gemähte Gras. · ✘ Das Mähen machte das Wasser viel wärmer.
+2. Man hört oft, eine Libelle lebe **nur einen Tag**. Das ist falsch: Die fertige Prachtlibelle lebt etwa **40 bis 50 Tage**, davor ein bis zwei Jahre als Larve im Bach.
+   - Frage: Wie lange lebt die geflügelte Prachtlibelle ungefähr?
+   - ✔ etwa 40 bis 50 Tage · ✘ nur einen einzigen Tag · ✘ ungefähr zehn Jahre
+3. Lange hat man Bäche **begradigt** und verschmutzt, und die Libelle verschwand. Wo das Wasser wieder **sauberer** wurde, kam sie zurück, zum Beispiel in Bergisch Gladbach. Alte Verluste lassen sich also oft **wiedergutmachen**.
+   - Frage: Was brachte die Prachtlibelle an Bäche zurück?
+   - ✔ sauberes Wasser und naturnahe Bäche · ✘ glatte Betonufer und gerade Gräben · ✘ gekaufte Libellen aus der Zoohandlung
 
-Quellen: NABU „Libellen“ („Teufelsnadel“); Wikipedia „Blauflügel-Prachtlibelle“ (Gefährdung durch brachliegende Wiesen ohne Mahd, Kanalisierung und Verbauung); Stevens und Riedel, Verhandlungen Westdeutscher Entomologentag 2000, S. 51 bis 64 (Rückkehr in Bergisch Gladbach).
+Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Mahd, Kanalisierung, Lebensdauer); Stevens und Riedel, Verhandlungen Westdeutscher Entomologentag 2000, S. 51 bis 64 (Rückkehr in Bergisch Gladbach)
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Beobachtungen melden** hilft den Fachleuten. Ein Foto mit **Ort und Datum** zeigt, wo die Blauflügel-Prachtlibelle noch fliegt. Viele Bundesländer haben Arbeitskreise für Libellen und Meldeportale im Internet.
-   - Frage: Was gehört zu einer guten Libellen-Meldung?
-   - ✔ ein Foto mit Ort und Datum · ✘ die gefangene Libelle in einer Dose · ✘ nur der Satz „Ich habe eine Libelle gesehen“
-2. Die Prachtlibelle ist ein **lebendes Messgerät**: Wo sie fliegt, ist der Bach meist kühl und sauber. Verschwindet sie, ist das ein **Warnzeichen**. Dann lohnt es sich zu fragen, was sich am Bach verändert hat, zum Beispiel neue Einleitungen oder gefällte Ufergehölze.
-   - Frage: Was kann es bedeuten, wenn die Prachtlibelle an einem Bach verschwindet?
-   - ✔ Am Bach hat sich etwas verschlechtert. · ✘ Das Wasser ist sauberer geworden. · ✘ Das bedeutet gar nichts.
-3. **Zeigen statt fangen**: Nimm Kinder und Enkel im Juni an einen sonnigen Waldbach mit. Wer die blauen Flügel einmal tanzen sah, erzählt es weiter und schützt den Bach. Fotos ersetzen jede Sammlung.
-   - Frage: Wie gibst du die Freude an Prachtlibellen am besten weiter?
-   - ✔ Kinder mitnehmen, beobachten und fotografieren · ✘ Libellen fangen und aufspießen · ✘ Larven für zu Hause sammeln
+1. Fachleute schauen auch auf das **Hinterleibsende** der Männchen von unten: Bei der Blauflügel-Prachtlibelle leuchtet es **rot**, bei der Gebänderten **gelblich-weiß**. Bei der Balz zeigt das Männchen diese **„Laterne“** dem Weibchen.
+   - Frage: Welche Farbe hat die „Laterne“ der Blauflügel-Prachtlibelle?
+   - ✔ rot · ✘ gelblich-weiß · ✘ leuchtend grün
+2. Viele Libellen haben am Flügelrand einen dunklen Fleck, das **Flügelmal**. Prachtlibellen haben **kein echtes**. Beim Weibchen sieht man nur ein **falsches Flügelmal**: einen hellen Fleck, an dem die Adern dichter stehen.
+   - Frage: Was ist der helle Fleck im Flügel des Weibchens?
+   - ✔ ein falsches Flügelmal mit dichteren Adern · ✘ ein Loch von einem hungrigen Vogel · ✘ ein Ei, das am Flügel kleben blieb
+3. Weibchen wandern bis zu **4 km am Tag**, Männchen bleiben meist im Umkreis von 20 bis 100 m. So können saubere Bäche **neu besiedelt** werden. Darum zählt jeder gute Bachabschnitt als **Trittstein** und eine Meldung mit **Foto, Ort und Datum** hilft.
+   - Frage: Wer besiedelt am ehesten einen neuen Bachabschnitt?
+   - ✔ das Weibchen, weil es weit wandert · ✘ das Männchen, weil es nie stillsitzt · ✘ die Larve, weil sie über Land kriecht
 
-Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Bioindikator, Gefährdung); Stevens und Riedel, Verhandlungen Westdeutscher Entomologentag 2000; Bundesartenschutzverordnung, Anlage 1 (Fangverbot); LUBW Baden-Württemberg „Libellen“.
+Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Hinterleibsunterseite, Balz, Flügelmal, Wanderstrecken); LUBW Baden-Württemberg „Libellen“
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
