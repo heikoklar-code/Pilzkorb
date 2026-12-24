@@ -1,6 +1,6 @@
 # Naturkunde: neue Arten für Stufe 5 bis 7 (Vorschlag)
 
-Vorschlag vom 24.12.2026. Je Stufe 40 Arten (5 pro Gruppe), zusammen 120. Alle haben schon ein Bild und kommen noch nicht in der Naturkunde vor. Nachttiere fehlen absichtlich (Nachtwanderung).
+Von Heiko bestätigt am 24.12.2026. Je Stufe 40 Arten (5 pro Gruppe), zusammen 120. Alle haben schon ein Bild und kommen noch nicht in der Naturkunde vor. Nachttiere fehlen absichtlich (Nachtwanderung).
 
 **Jahreszeiten:** Bisher sind nur 10 Arten mit Angabe im Winter zu sehen (Sommer 70, Herbst 47, Frühling 40). In der neuen Liste: Sommer 39, Herbst 30, Frühling 29, Winter 27, dazu 42 das ganze Jahr. Eine Art kann in mehreren Jahreszeiten zählen.
 
