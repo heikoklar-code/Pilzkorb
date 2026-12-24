@@ -18,38 +18,47 @@ SPIEL = os.path.join(HIER, '..', '..', 'index.html')
 S2 = lambda *n: [x + '@2' for x in n]
 S3 = lambda *n: [x + '@3' for x in n]
 S4 = lambda *n: [x + '@4' for x in n]
+S5 = lambda *n: [x + '@5' for x in n]
 KAT = [
     ('pilze', 'Pilze', ['steinpilz', 'pfifferling', 'maronenroehrling', 'fliegenpilz', 'knollenblaetterpilz']
         + S2('gallenroehrling', 'raukopf', 'semmelstoppelpilz', 'krause_glucke', 'parasol')
         + S3('speisemorchel', 'fruehjahrslorchel', 'schopftintling', 'riesenbovist', 'satansroehrling')
-        + S4('hallimasch', 'schwefelkopf', 'perlpilz', 'pantherpilz', 'birkenpilz')),
+        + S4('hallimasch', 'schwefelkopf', 'perlpilz', 'pantherpilz', 'birkenpilz')
+        + S5('wiesenchampignon', 'weisser_knollenblaetterpilz', 'samtfussruebling', 'austernseitling', 'judasohr')),
     ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']
         + S2('maigloeckchen', 'herbstzeitlose', 'giersch', 'spitzwegerich', 'weisse_taubnessel')
         + S3('aronstab', 'schierling', 'schafgarbe', 'gundermann', 'johanniskraut')
-        + S4('knoblauchsrauke', 'vogelmiere', 'wilde_moehre', 'maedesuess', 'fingerhut')),
+        + S4('knoblauchsrauke', 'vogelmiere', 'wilde_moehre', 'maedesuess', 'fingerhut')
+        + S5('gaensebluemchen', 'scharbockskraut', 'schluesselblume', 'sauerampfer', 'riesenbaerenklau')),
     ('fruechte', 'Früchte des Waldes', ['heidelbeere', 'himbeere', 'brombeere', 'walderdbeere', 'haselnuss']
         + S2('tollkirsche', 'scheinerdbeere', 'holunder', 'hagebutte', 'schlehe')
         + S3('weissdorn', 'pfaffenhuetchen', 'vogelkirsche', 'preiselbeere', 'einbeere')
-        + S4('kornelkirsche', 'johannisbeere', 'esskastanie', 'heckenkirsche', 'seidelbast')),
+        + S4('kornelkirsche', 'johannisbeere', 'esskastanie', 'heckenkirsche', 'seidelbast')
+        + S5('faulbaum', 'roter_holunder', 'zwergholunder', 'liguster', 'efeu')),
     ('tiere', 'Tiere', ['reh', 'wildschwein', 'fuchs', 'eichhoernchen', 'igel']
         + S2('rothirsch', 'dachs', 'feldhase', 'kreuzotter', 'feuersalamander')
         + S3('erdkroete', 'ringelnatter', 'blindschleiche', 'mauswiesel', 'waschbaer')
-        + S4('hermelin', 'damhirsch', 'wildkaninchen', 'waldeidechse', 'schlingnatter')),
+        + S4('hermelin', 'damhirsch', 'wildkaninchen', 'waldeidechse', 'schlingnatter')
+        + S5('wolf', 'baummarder', 'steinmarder', 'maulwurf', 'zauneidechse')),
     ('insekten', 'Insekten und Kleintiere', ['waldameise', 'honigbiene', 'hirschkaefer', 'tagpfauenauge', 'erdhummel']
         + S2('zecke', 'eichenprozessionsspinner', 'wespe', 'hornisse', 'marienkaefer')
         + S3('maikaefer', 'zitronenfalter', 'weinbergschnecke', 'asiatischer_marienkaefer', 'schwebfliege')
-        + S4('regenwurm', 'kreuzspinne', 'ohrwurm', 'totengraeber', 'admiral')),
+        + S4('regenwurm', 'kreuzspinne', 'ohrwurm', 'totengraeber', 'admiral')
+        + S5('buchdrucker', 'cfalter', 'kleinerfuchs', 'mistkaefer', 'spanwegschnecke')),
     ('voegel', 'Vögel', ['amsel', 'kohlmeise', 'buntspecht', 'rotkehlchen', 'kuckuck']
         + S2('buchfink', 'eichelhaeher', 'zaunkoenig', 'ringeltaube', 'schwarzspecht')
         + S3('maeusebussard', 'kleiber', 'zilpzalp', 'singdrossel', 'kolkrabe')
-        + S4('blaumeise', 'gruenspecht', 'gimpel', 'rotmilan', 'sperber')),
+        + S4('blaumeise', 'gruenspecht', 'gimpel', 'rotmilan', 'sperber')
+        + S5('haubenmeise', 'tannenmeise', 'goldhaehnchen', 'elster', 'star')),
     ('baeume', 'Bäume', ['buche', 'eiche', 'fichte', 'birke', 'kiefer']
         + S2('weisstanne', 'hainbuche', 'bergahorn', 'winterlinde', 'eberesche')
         + S3('esche', 'laerche', 'eibe', 'salweide', 'schwarzerle')
-        + S4('feldahorn', 'wildapfel', 'douglasie', 'robinie', 'stechpalme')),
+        + S4('feldahorn', 'wildapfel', 'douglasie', 'robinie', 'stechpalme')
+        + S5('traubeneiche', 'spitzahorn', 'rosskastanie', 'walnuss', 'sommerlinde')),
     ('bach', 'Am Bach', S2('bachforelle', 'aesche', 'groppe', 'flussbarsch', 'edelkrebs')
         + S3('signalkrebs', 'wasseramsel', 'eisvogel', 'prachtlibelle', 'koecherfliege')
-        + S4('biber', 'graureiher', 'bergmolch', 'rueckenschwimmer', 'sumpfdotterblume')),
+        + S4('biber', 'graureiher', 'bergmolch', 'rueckenschwimmer', 'sumpfdotterblume')
+        + S5('hecht', 'rotauge', 'stichling', 'teichmolch', 'fischotter')),
 ]
 # Unter welchen Schlüsseln das Spiel einen Fund dieser Art speichert
 FUND = {'wildschwein': ['wildschwein', 'frischling'], 'buntspecht': ['buntspecht', 'specht']}
