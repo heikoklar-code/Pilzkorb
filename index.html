@@ -1089,7 +1089,7 @@ const wbNeu=()=>{try{const w=wbSt();if(!w.fd){w.fd={};Object.keys(WB.poi).forEac
 const wbOpenSt=()=>Math.min(wbSt().lv+1,7);
 const wbNew=p=>wbFound(p)&&(wbSt().rd[p]||0)<wbOpenSt();
 const wbDotL=()=>Object.keys(WB.poi).some(wbNew);
-const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.know>=wbCost();if(w.cur&&w.cur.ph!=='done'&&w.cur.ph!=='fail'&&w.cur.ph!=='stufe')return true;
+const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.know>=wbCost();if(w.cur&&w.cur.ph!=='done'&&w.cur.ph!=='fail'&&w.cur.ph!=='stufe'&&w.cur.ph!=='runde')return true;
   return WB.kat.some(([id,,ps])=>katOn(id)&&!w.et[id]&&ps.length)};
 const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf">${w.lv?`<img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt="">`:''}<div><b>Dein Titel in der Naturkunde: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
 const wbBookHtml=()=>{const w=wbSt();
@@ -1110,38 +1110,48 @@ const wbBookHtml=()=>{const w=wbSt();
 // Stufen-Quiz in Etappen (eine pro Kategorie). Bestanden ab 80 %, danach Nachprüfung der falschen Antworten.
 const wbPerm=()=>shuffle([0,1,2]);
 const wbItem=c=>c.ph==='nach'?c.bad[0]:c.L[c.n];
-const wbStart=id=>{const w=wbSt(),s=w.lv+1,ps=WB.kat.find(x=>x[0]===id)[2].filter(poiOn),G=[];if(!ps.length)return;
-  // Jede Frage kommt dran. Neue Arten dieser Stufe: Fragen aus Stufe 1 bis s, sonst aus Stufe s.
-  ps.forEach(p=>{const ab=WB.poi[p].ab||1,ss=ab===s&&s>1?[...Array(s).keys()].map(x=>x+1):[s];ss.forEach(t=>[0,1,2].forEach(i=>G.push({p,i,s:t,o:wbPerm()})))});
-  w.cur={kat:id,s,L:shuffle(G),n:0,ok:0,bad:[],ph:'q',pick:null};save()};
+// Jede Etappe läuft in Runden zu WBR Fragen. Geschaffte Fragen bleiben gemerkt (w.dn), bis die Stufe abgeschlossen ist.
+const WBR=15;
+const wbKey=q=>q.p+'|'+q.s+'|'+q.i;
+// Alle Fragen einer Etappe. Neue Arten dieser Stufe: Fragen aus Stufe 1 bis s, sonst aus Stufe s.
+const wbAll=id=>{const s=wbSt().lv+1,G=[];WB.kat.find(x=>x[0]===id)[2].filter(poiOn).forEach(p=>{const ab=WB.poi[p].ab||1,ss=ab===s&&s>1?[...Array(s).keys()].map(x=>x+1):[s];ss.forEach(t=>[0,1,2].forEach(i=>G.push({p,i,s:t})))});return G};
+const wbOffen=id=>{const d=(wbSt().dn||{})[id]||{};return wbAll(id).filter(q=>!d[wbKey(q)])};
+const wbRunden=id=>{const a=wbAll(id).length,o=wbOffen(id).length,n=Math.ceil(a/WBR);return {n,akt:Math.min(n,n-Math.ceil(o/WBR)+1),o}};
+const wbStart=id=>{const w=wbSt(),G=wbOffen(id);if(!G.length)return;
+  const L=shuffle(G).slice(0,WBR).map(q=>({...q,o:wbPerm()}));
+  w.cur={kat:id,s:w.lv+1,L,n:0,ok:0,bad:[],ph:'q',pick:null};save()};
 const wbAnswer=j=>{const c=wbSt().cur,it=wbItem(c),r=it.o[j]===0;c.pick=j;c.r=r;
-  if(c.ph==='q'){if(r)c.ok++;else c.bad.push({p:it.p,i:it.i,o:wbPerm()})}
+  if(c.ph==='q'){if(r)c.ok++;else c.bad.push({p:it.p,i:it.i,s:it.s,o:wbPerm()})}
   if(r)tune([880,1100,1320]);else beep(260,.25,'square',200);save()};
 const wbNext=()=>{const w=wbSt(),c=w.cur;c.pick=null;
   if(c.ph==='q'){c.n++;if(c.n<c.L.length)return save();
     if(c.ok/c.L.length<WBP){c.ph='fail';return save()}
     if(c.bad.length){c.ph='nach';c.bad.forEach(b=>b.o=wbPerm());return save()}}
   else if(c.ph==='nach'){const b=c.bad.shift();if(!c.r){b.o=wbPerm();c.bad.push(b)}if(c.bad.length)return save()}
+  w.dn=w.dn||{};const d=w.dn[c.kat]=w.dn[c.kat]||{};c.L.forEach(q=>d[wbKey({p:q.p,s:q.s||c.s,i:q.i})]=1);
+  if(wbOffen(c.kat).length){c.ph='runde';tune([659,880]);return save()}
   w.et[c.kat]=1;st.score+=2;c.ph='done';
   if(wbReady()){c.ph='bereit';tune([523,659,784,1046])}
   save();hud()};
 const wbReady=()=>WB.kat.filter(([id])=>katOn(id)).every(([id])=>wbSt().et[id]);
-const wbUp=()=>{const w=wbSt(),k=wbCost();if(!wbReady()||st.know<k)return;st.know-=k;w.lv++;w.et={};st.score+=WBS;w.cur={ph:'stufe',kat:''};tune([523,659,784,1046]);save();hud()};
+const wbUp=()=>{const w=wbSt(),k=wbCost();if(!wbReady()||st.know<k)return;st.know-=k;w.lv++;w.et={};w.dn={};st.score+=WBS;w.cur={ph:'stufe',kat:''};tune([523,659,784,1046]);save();hud()};
 const wbQuizHtml=()=>{const w=wbSt(),c=w.cur,head=`<b class="wqh">Stufen-Quiz bei deiner Oma${w.lv<7?` · Stufe ${w.lv+1}: ${wbN(w.lv)}`:''}</b>`;
   if(c&&(c.ph==='q'||c.ph==='nach')){const it=wbItem(c),p=WB.poi[it.p],x=p.s[(it.s||c.s)-1][it.i],kn=WB.kat.find(k=>k[0]===c.kat)[1],done=c.pick!=null;
-    return `<div class="wq wbqz">${head}<p class="hn">Etappe <b>${kn}</b> · ${c.ph==='q'?`Frage ${c.n+1} von ${c.L.length} · ${c.ok} richtig`:`Nachprüfung · noch ${c.bad.length} ${c.bad.length===1?'Frage':'Fragen'}`}</p>`
+    const r=wbRunden(c.kat);
+    return `<div class="wq wbqz">${head}<p class="hn">Etappe <b>${kn}</b> · Runde ${r.akt} von ${r.n} · ${c.ph==='q'?`Frage ${c.n+1} von ${c.L.length} · ${c.ok} richtig`:`Nachprüfung · noch ${c.bad.length} ${c.bad.length===1?'Frage':'Fragen'}`}</p>`
      +`<div class="wbh">${wbImg(it.p)}<p><b>${p.n}:</b> ${x.f}</p></div><div class="wqo">${it.o.map((a,j)=>`<button class="go ${done?(a===0?'ok':j===c.pick?'bad':'alt'):'alt'}" type="button" data-wba="${j}" ${done?'disabled':''}>${x.o[a]}</button>`).join('')}</div>`
      +(done?`<p class="wqr"><b>${c.r?'Richtig!':'Leider nicht.'}</b> ${x.t}${zgB('wb:'+it.p,`s${it.s||c.s}f${it.i+1}`)}</p><button class="go" type="button" data-wbn="1">Weiter</button>`:'')+`</div>`}
   let msg='';if(c){const kn=(WB.kat.find(k=>k[0]===c.kat)||[,''])[1];
-    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Zum Bestehen brauchst du ${Math.ceil(c.L.length*WBP)}. Lies in der Naturkunde unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
+    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Für diese Runde brauchst du ${Math.ceil(c.L.length*WBP)}. Frühere Runden bleiben geschafft. Lies in der Naturkunde unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
+    if(c.ph==='runde'&&katOn(c.kat)&&!w.et[c.kat]){const r=wbRunden(c.kat);msg=`<p class="wqr"><b>Runde geschafft!</b> Noch ${Math.ceil(r.o/WBR)} ${r.o>WBR?'Runden':'Runde'} in der Etappe ${kn}.</p><button class="go" type="button" data-wbet="${c.kat}">Weiter mit Runde ${r.akt}</button>`}
     if(c.ph==='done'||c.ph==='bereit')msg=`<p class="wqr"><b>Etappe ${kn} bestanden! +2 Punkte.</b></p>`;
     if(c.ph==='stufe')msg=`<img class="urk" src="img/motive/${w.lv===4?'walz':'urkunde'}.webp" alt=""><p class="wqr"><img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt=""><b>Herzlichen Glückwunsch, ${ANR()}! Du hast die Stufe ${w.lv} bestanden. Du erhältst den Titel: ${wbN(w.lv-1)}${w.lv===7?' in der':' der'} Naturkunde. Hier ist dein Abzeichen.</b> +${WBS} Punkte. ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
   if(w.lv<7&&wbReady()){const k=wbCost(),ok=st.know>=k;
     return `<div class="wq">${head}${msg}<p><b>Alle Etappen bestanden!</b> ${k?`Jetzt kannst du die Stufe abschließen und Stufe ${w.lv+2} (${WEG[w.lv+1][2]}) in der Naturkunde öffnen. Das kostet <b>${k} Wissen</b>. Du hast ${st.know}.`:'Jetzt kannst du die letzte Stufe abschließen.'}</p>`
      +`<button class="go" type="button" data-wbup="1" ${ok?'':'disabled'}>${k?`Stufe öffnen (${k} Wissen)`:'Abschließen'}</button>${ok?'':`<p class="hint">Dir fehlen noch ${k-st.know} Wissen. Wissen sammelst du im Wald: Arten erkennen, Doppelgänger aussortieren, die Fragen deiner Oma beantworten.</p>`}</div>`}
   if(w.lv>=7)return `<div class="wq">${head}${msg}<p>Du hast alle 7 Stufen bestanden, ${ANR()}. Dein Titel: <b>${wbN(6)} in der Naturkunde</b>. Gib dein Wissen weiter, zum Beispiel unter <b>Erzählen</b>.</p></div>`;
-  return `<div class="wq">${head}${msg}<p>Hier zeigst du mir, was du kannst. Das Quiz hat ${WB.kat.filter(([id])=>katOn(id)).length} Etappen, eine für jede Gruppe. In jeder Etappe frage ich dich nach dem Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}). Du bestehst sie, wenn du 8 von 10 Fragen richtig hast. Was du falsch hattest, frage ich dich danach noch einmal. Hast du alle Etappen bestanden, öffnest du mit deinem Wissen die nächste Stufe${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
-   +WB.kat.filter(([id])=>katOn(id)&&!w.et[id]).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length;return `<div class="stage"><div><b>${n}</b><span>${fn} von ${ps.length} Arten gefunden · ${ps.reduce((a,p)=>a+3*((WB.poi[p].ab||1)===w.lv+1?w.lv+1:1),0)} Fragen</span></div>${w.et[id]?'<span class="done">Bestanden</span>':`<button class="go" type="button" data-wbet="${id}">Etappe starten</button>`}</div>`}).join('')
+  return `<div class="wq">${head}${msg}<p>Hier zeigst du mir, was du kannst. Das Quiz hat ${WB.kat.filter(([id])=>katOn(id)).length} Etappen, eine für jede Gruppe. In jeder Etappe frage ich dich nach dem Wissen der Stufe ${w.lv+1} (${WEG[w.lv][2]}), in Runden zu ${WBR} Fragen. Eine Runde ist geschafft, wenn du ${Math.ceil(WBR*WBP)} davon richtig hast, und bleibt dir dann erhalten. Was du falsch hattest, frage ich dich danach noch einmal. Hast du alle Etappen bestanden, öffnest du mit deinem Wissen die nächste Stufe${wbCost()?` (${wbCost()} Wissen)`:''}.</p>`
+   +WB.kat.filter(([id])=>katOn(id)&&!w.et[id]).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length;return `<div class="stage"><div><b>${n}</b><span>${fn} von ${ps.length} Arten gefunden · ${w.et[id]?'':`Runde ${wbRunden(id).akt} von ${wbRunden(id).n}`}</span></div>${w.et[id]?'<span class="done">Bestanden</span>':`<button class="go" type="button" data-wbet="${id}">Runde starten</button>`}</div>`}).join('')
    +`<p class="hint">Du darfst jede Etappe sofort versuchen, auch wenn du die Arten noch nicht gefunden hast.</p></div>`};
 const wbClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-wbk]'))){wbV=b.dataset.wbk;renderHut();$('hutC').querySelector('.wbb')?.scrollIntoView({block:'start'});save();return true}

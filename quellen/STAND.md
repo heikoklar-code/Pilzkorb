@@ -7,6 +7,7 @@ Zuletzt geändert: 24.12.2026
 ## Fertig
 - Umstellung auf wissenshof.de vorbereitet (all-inkl, SSL, Umzugs-Seite auf `main`, seit 23.12., Commit 9306340). Ab 24.12. 16 Uhr bringt die alte Adresse die Spieler nach 5 Sekunden hinüber, der Spielstand kommt mit.
 - Naturkunde bis Stufe 4, Wissensstufen mit Stufen-Quiz.
+- Stufen-Quiz in Runden zu 15 Fragen (bestanden ab 12), geschaffte Runden bleiben. Noch nicht im Paket für wissenshof.de.
 - Spielstand auf mehreren Geräten über einen persönlichen Code (r39).
 - Verbesserungen Liste 1 (`konzept/Verbesserungen.md`).
 - „Dein Wissen teilen“, Vorlesen, Schriftgröße, Impressum und Datenschutz.
