@@ -3,7 +3,7 @@
  "schluessel": "loeschen",
  "name": "Feuer löschen",
  "merk": "Nichts zischt, nichts raucht, die Asche ist kalt.",
- "achtung": "Nie nur zudecken: Unter Erde kann die Glut stundenlang weiterbrennen.",
+ "achtung": "Gieß aus etwas Abstand, der Dampf ist heiß. Geh erst, wenn alles kalt ist.",
  "bilder": [
   {
    "bild": "hg_loeschen_1",

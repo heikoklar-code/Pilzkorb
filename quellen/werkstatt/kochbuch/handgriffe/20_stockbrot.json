@@ -3,7 +3,7 @@
  "schluessel": "stockbrot",
  "name": "Stockbrot wickeln",
  "merk": "Der Teig sitzt fest und überall gleich dünn.",
- "achtung": "Nimm nur Stöcke von Bäumen, die du sicher kennst, zum Beispiel Hasel. Nie Eibe oder Holunder.",
+ "achtung": "Nimm Hasel, Buche oder Weide. Nie Eibe oder Holunder, die sind giftig.",
  "bilder": [
   {
    "bild": "hg_stockbrot_1",

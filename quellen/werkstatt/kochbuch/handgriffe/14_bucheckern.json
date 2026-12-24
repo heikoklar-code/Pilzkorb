@@ -3,19 +3,19 @@
  "schluessel": "bucheckern",
  "name": "Bucheckern schälen",
  "merk": "Die Kerne sind hell, glatt und duften nussig.",
- "achtung": "Roh sind Bucheckern leicht giftig. Erst nach dem Rösten essen.",
+ "achtung": "Bucheckern sind roh leicht giftig. Erst nach dem Rösten essen. Vorsicht mit dem kochenden Wasser.",
  "bilder": [
   {
    "bild": "hg_bucheckern_1",
-   "titel": "Wasserprobe",
-   "satz": "Lege sie ins Wasser. Hohle schwimmen oben.",
-   "motiv": "Kleine dreikantige rotbraune Bucheckern in einer Schüssel Wasser, einige schwimmen oben, eine Hand fischt sie heraus"
+   "titel": "Überbrühen",
+   "satz": "Übergieße die Bucheckern mit kochendem Wasser.",
+   "motiv": "Eine Hand gießt kochendes Wasser aus einem Kessel über kleine dreikantige rotbraune Bucheckern in einer Schale"
   },
   {
    "bild": "hg_bucheckern_2",
-   "titel": "Brühen",
-   "satz": "Übergieße die guten mit heißem Wasser.",
-   "motiv": "Eine Hand gießt heißes Wasser aus einem Kessel über kleine dreikantige Bucheckern in einer Schale"
+   "titel": "Hohle weg",
+   "satz": "Die hohlen schwimmen oben. Nimm sie weg.",
+   "motiv": "Kleine dreikantige rotbraune Bucheckern in einer Schüssel dampfendem Wasser, einige schwimmen oben, eine Hand schöpft sie mit einem Löffel ab"
   },
   {
    "bild": "hg_bucheckern_3",

@@ -3,7 +3,7 @@
  "schluessel": "kartoffel_schaelen",
  "name": "Kartoffeln schälen",
  "merk": "Keine Schale, keine Augen, nichts Grünes mehr.",
- "achtung": "Grüne Stellen und Keime großzügig wegschneiden, sie sind giftig.",
+ "achtung": "Grüne Stellen und Keime sind giftig. Stark keimende, schrumpelige oder grüne Kartoffeln nicht mehr essen.",
  "bilder": [
   {
    "bild": "hg_kartoffel_schaelen_1",
@@ -26,7 +26,7 @@
   {
    "bild": "hg_kartoffel_schaelen_4",
    "titel": "Grünes weg",
-   "satz": "Schneide Keime und Grünes großzügig weg.",
+   "satz": "Schneide grüne Stellen und Keimansätze großzügig weg.",
    "motiv": "Ein kleines Messer schneidet eine grüne Stelle und kurze Keime großzügig aus einer geschälten Kartoffel"
   }
  ]

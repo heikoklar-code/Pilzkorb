@@ -3,7 +3,7 @@
  "schluessel": "parasol",
  "name": "Parasol-Stiel herausdrehen",
  "merk": "Der Hut ist heil, der Stiel ist ganz draußen.",
- "achtung": "Der Parasol hat gefährliche Doppelgänger. Nur geprüfte Pilze verwenden.",
+ "achtung": "Junge Parasole kann man mit dem tödlich giftigen Knollenblätterpilz verwechseln. Nur geprüfte Pilze verwenden.",
  "bilder": [
   {
    "bild": "hg_parasol_1",

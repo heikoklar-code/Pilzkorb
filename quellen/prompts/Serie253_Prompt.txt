@@ -1,11 +1,11 @@
 Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
 
 1. hg_maronen_1.png: Zwei Hände ritzen mit einem kurzen Messer ein Kreuz in die gewölbte Seite einer Esskastanie mit spitzem Zipfel
-2. hg_maronen_2.png: Eingeritzte Esskastanien liegen in einer Schüssel Wasser, eine Hand legt eine dazu
+2. hg_maronen_2.png: Eingeritzte Esskastanien liegen in einer Schüssel kaltem Wasser, eine Hand legt eine dazu
 3. hg_maronen_3.png: Eine Hand mit Ofenhandschuh schiebt ein Blech mit eingeritzten Esskastanien und einer kleinen Schale Wasser in einen Holzofen
 4. hg_maronen_4.png: Zwei Hände schälen über einem Tuch eine aufgesprungene geröstete Esskastanie, der goldgelbe Kern ist sichtbar
-5. hg_bucheckern_1.png: Kleine dreikantige rotbraune Bucheckern in einer Schüssel Wasser, einige schwimmen oben, eine Hand fischt sie heraus
-6. hg_bucheckern_2.png: Eine Hand gießt heißes Wasser aus einem Kessel über kleine dreikantige Bucheckern in einer Schale
+5. hg_bucheckern_1.png: Eine Hand gießt kochendes Wasser aus einem Kessel über kleine dreikantige rotbraune Bucheckern in einer Schale
+6. hg_bucheckern_2.png: Kleine dreikantige rotbraune Bucheckern in einer Schüssel dampfendem Wasser, einige schwimmen oben, eine Hand schöpft sie mit einem Löffel ab
 7. hg_bucheckern_3.png: Zwei Hände ziehen mit einem kleinen Messer die Schale von einer winzigen dreikantigen Buchecker, der helle dreikantige Kern kommt heraus
 8. hg_bucheckern_4.png: Kleine helle dreikantige Bucheckernkerne rösten ohne Fett in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel
 9. hg_ei_aufschlagen_1.png: Eine Hand klopft ein braunes Ei mit der Längsseite auf das flache Holzbrett, daneben eine leere weiße Tasse
