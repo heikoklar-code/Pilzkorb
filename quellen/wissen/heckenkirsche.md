@@ -41,17 +41,17 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (krautreiche Eichen- und Buchenwäld
 Quellen: Wikipedia „Rote Heckenkirsche“ (weich behaarte, elliptische Blätter, gegenständig, Beeren paarig) und „Schwarze Johannisbeere“ (gelappte Blätter, Trauben); Wikipedia „Kornelkirsche“ (längliche Steinfrucht); Berliner Kurier „Ratgeber: Giftige Beeren“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Blüten werden vor allem von **Hummeln** besucht, zum Beispiel von der Waldhummel. Für sie ist der Strauch im Frühsommer eine Nahrungsquelle. Giftig ist er nur **für uns**, wenn wir die Beeren essen.
-   - Frage: Welche Tiere besuchen die Blüten der Roten Heckenkirsche?
-   - ✔ vor allem Hummeln · ✘ nur Fledermäuse · ✘ gar keine, die Blüten sind für Insekten giftig
-2. Tiere fressen die Beeren und tragen die Samen weiter. Die Samen brauchen **Winterkälte**, um zu keimen. So wächst die Heckenkirsche oft dort, wo man sie **nicht gepflanzt** hat, etwa in Hecken und am Gartenrand.
-   - Frage: Warum taucht die Heckenkirsche manchmal an Stellen auf, wo niemand sie gepflanzt hat?
-   - ✔ weil Tiere die Beeren fressen und die Samen weitertragen · ✘ weil sie im Herbst fliegen kann · ✘ weil sie aus Johannisbeeren entsteht
-3. Rehe und anderes Wild **knabbern sie kaum an**, und sie verträgt sogar **Streusalz**. Darum wird sie gern an **Straßen und in Parks** gepflanzt. Genau dort spielen oft Kinder, deshalb sollte man sie dort kennen.
-   - Frage: Warum findet man die Rote Heckenkirsche oft an Straßen und in Parks?
-   - ✔ weil sie robust ist, Streusalz verträgt und vom Wild kaum gefressen wird · ✘ weil sie nur in Städten überleben kann · ✘ weil sie dort essbare Beeren bildet
+1. **Hummeln** besuchen die Blüten, Tiere fressen die Beeren und tragen die Samen weiter. Die Samen keimen erst nach **Winterkälte**. So taucht der Strauch auch dort auf, wo ihn **niemand gepflanzt** hat, etwa in der Gartenhecke.
+   - Frage: Warum kann eine Heckenkirsche in deiner Gartenhecke auftauchen, ohne gepflanzt zu sein?
+   - ✔ Tiere tragen die Samen dorthin, sie keimen nach dem Winter. · ✘ Sie entsteht aus alten Johannisbeersträuchern. · ✘ Der Wind weht die ganzen Beeren über weite Strecken.
+2. An lichten Waldwegen legt der **Kleine Eisvogel**, ein dunkler Tagfalter, seine Eier auch an die Heckenkirsche. Die Raupe **überwintert am Strauch** in einem **zusammengesponnenen, eingerollten Blatt**. Wer im Winter alles kahl schneidet, entfernt sie mit.
+   - Frage: Wie überwintert die Raupe des Kleinen Eisvogels?
+   - ✔ am Strauch in einem eingerollten, festgesponnenen Blatt · ✘ tief im Boden in einer Höhle unter den Wurzeln · ✘ gar nicht, die Falter fliegen im Herbst nach Süden
+3. Die **Kirschfruchtfliege**, die „Würmer“ in Süßkirschen bringt, nutzt auch **Heckenkirschen** als Wirt. Wo sie viel Schaden macht, sollte man **keine Heckenkirschen neben Kirschbäume pflanzen**.
+   - Frage: Was bedenkst du, wenn du neben einem Süßkirschbaum eine Hecke planst?
+   - ✔ Heckenkirschen können die Kirschfruchtfliege beherbergen. · ✘ Heckenkirschen vertreiben jede Kirschfruchtfliege. · ✘ Heckenkirschen machen die Kirschen daneben giftig.
 
-Quellen: Wikipedia „Rote Heckenkirsche“ (Bestäubung durch Hautflügler wie Waldhummeln; Samen sind Kaltkeimer und gehen oft durch den Darm von Tieren; wird vom Wild nicht verbissen, streusalzverträglich).
+Quellen: Wikipedia „Rote Heckenkirsche“ (Hummeln, Samenverbreitung, Kaltkeimer); BUND Rheinland-Pfalz, Artenporträt „Kleiner Eisvogel“ (2018: Rote Heckenkirsche als Eiablagepflanze, Überwinterung im eingerollten Blatt); AGES „Kirschfruchtfliege“ (Lonicera als Wirt, in Befallsgebieten nicht pflanzen).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Typische Anzeichen sind **Übelkeit, Erbrechen, Bauchschmerzen und Durchfall**. Schuld sind vor allem **Saponine**, also seifenartige Stoffe.
@@ -80,16 +80,16 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwer
 Quellen: gartenjournal.net „Heckenkirsche giftig“ und Berliner Kurier „Ratgeber: Giftige Beeren“ (Bitterstoffe in den Beeren; ⚠ nur in Ratgebern, nicht beim BfR nachgeprüft); BfR-Giftgarten „Schwarze Tollkirsche“ und Apotheken Umschau „Vorsicht, giftige Pflanzen“ (Tollkirsche süßlich); Wikipedia „Rote Heckenkirsche“ (Name aus griechisch Holz und Knochen, sehr hartes Holz); Wikipedia „Kornelkirsche“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Wald und in der Hecke lässt man die Heckenkirsche **stehen**. Sie gehört zur heimischen Natur und füttert Hummeln. Wichtiger als Ausreißen ist, dass **jeder sie erkennt**.
-   - Frage: Was tust du mit einer Roten Heckenkirsche am Waldrand?
-   - ✔ stehen lassen und anderen zeigen, woran man sie erkennt · ✘ ausreißen, weil sie giftig ist · ✘ eine Beere probieren, um sie sich zu merken
-2. Der NABU rät: **Aufklärung ist das beste Mittel** gegen Giftunfälle. Statt jeden giftigen Strauch zu entfernen, zeigt man Kindern früh die Pflanzen und erklärt, welche Früchte tabu sind. Die Heckenkirsche gilt als **schwach giftig** und eignet sich gut, um das zu üben.
-   - Frage: Was hilft laut NABU am besten gegen Giftunfälle mit Pflanzen?
-   - ✔ Kindern die Pflanzen zeigen und erklären · ✘ alle Sträucher im Garten abholzen · ✘ Kindern Beeren grundsätzlich verschweigen
-3. Gib die Merkregel weiter: **Zwei rote Beeren an einem Stiel: nicht essen.** Und allgemein: **Beeren nur essen, wenn ein Erwachsener sie sicher kennt.**
-   - Frage: Welche Merkregel gibst du Kindern zur Heckenkirsche mit?
-   - ✔ Zwei rote Beeren an einem Stiel: nicht essen. · ✘ Rote Beeren sind immer Johannisbeeren. · ✘ Doppelte Beeren sind doppelt lecker.
+1. Auch **im Winter** kann man sie erkennen: Die hellgrauen, behaarten Triebe sind **innen hohl**, und die lang behaarten Knospen sehen aus wie **kleine Pinselchen**.
+   - Frage: Woran erkennst du die Rote Heckenkirsche auch ohne Blätter und Beeren?
+   - ✔ hohle Triebe und behaarte, pinselartige Knospen · ✘ kräftige Stacheln und glatte, klebrige Knospen · ✘ vierkantige grüne Zweige mit Korkleisten
+2. Es gibt eine **essbare Verwandte**: die **Honigbeere** oder Maibeere (Lonicera caerulea, im Handel auch „Haskap“). Ihre Beeren sind **dunkelblau** und reifen schon im **Mai**. Der Name „Heckenkirsche“ allein sagt also nicht, ob eine Art essbar ist. Gegessen wird nur, was sicher als Honigbeere gekauft wurde.
+   - Frage: Welche Verwandte der Roten Heckenkirsche wird als Obst angebaut?
+   - ✔ die dunkelblaue Honigbeere, die schon im Mai reift · ✘ die Rote Heckenkirsche selbst, wenn sie Frost hatte · ✘ die schwarze Tollkirsche, wenn man sie lange kocht
+3. Am Waldrand lässt man die Heckenkirsche **stehen**. Der NABU rät: **Aufklärung** hilft am besten gegen Giftunfälle. Kinder lernen die Regel: **Zwei rote Beeren an einem Stiel: nicht essen.**
+   - Frage: Was tust du mit einer Heckenkirsche, an der Kinder vorbeikommen?
+   - ✔ sie ihnen zeigen und die Merkregel erklären · ✘ sie im ganzen Wald ausreißen, damit keine bleibt · ✘ eine Beere probieren lassen, damit sie den Geschmack kennen
 
-Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Heckenkirsche schwach giftig, Aufklärung statt Ausrotten); Wikipedia „Rote Heckenkirsche“ (Hummeln als Bestäuber); BfR „Risiko Pflanze“ (2005).
+Quellen: Technische Universität München, TUMForst „Lonicera xylosteum“ (hohle, behaarte Triebe, Knospen); Verbraucherzentrale „Haskap: die neue Super-Beere?“ (Honigbeere, Reife im Mai, Warnung vor Rote Heckenkirsche); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

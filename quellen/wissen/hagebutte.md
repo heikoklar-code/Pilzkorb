@@ -43,15 +43,15 @@ Quellen: Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: P
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Hagebutten sind **Winterfutter für Vögel**: Drosseln, Finken und Zeisige fressen sie bis ins Frühjahr. Wer sammelt, lässt darum an jedem Strauch **viele Früchte hängen**.
    - Frage: Warum lässt du an der Hundsrose viele Hagebutten hängen?
-   - ✔ Vögel fressen sie im Winter bis ins Frühjahr. · ✘ Weil sie im Winter giftig werden. · ✘ Weil Hagebutten sonst platzen.
-2. Die **einfachen Blüten** der Wildrosen geben Bienen und anderen Insekten Pollen. **Gefüllte** Gartenrosen haben oft weder Nektar noch Pollen, und ihre Blüten sind zu eng für Insekten. An Wildrosen leben außerdem viele Käfer und Raupen.
-   - Frage: Welche Rosen helfen Insekten am meisten?
-   - ✔ Wildrosen mit einfachen Blüten · ✘ Gartenrosen mit dicht gefüllten Blüten · ✘ Rosen aus Plastik
-3. Die **Kartoffelrose** stammt aus Ostasien. Man pflanzte sie früher zum Festhalten von **Dünen**. Heute **verdrängt** sie dort seltene Pflanzen und gilt in Deutschland als **invasiv**. Ihre Hagebutten darf man gern ernten, pflanzen sollte man sie nicht.
-   - Frage: Warum sollte man die Kartoffelrose nicht pflanzen?
-   - ✔ Sie verdrängt in Dünen seltene heimische Pflanzen. · ✘ Ihre Hagebutten sind tödlich giftig. · ✘ Sie blüht nie.
+   - ✔ Vögel fressen sie im Winter bis ins Frühjahr. · ✘ Weil sie im Winter für uns giftig werden. · ✘ Weil der Strauch sonst im Frühjahr nicht blüht.
+2. Die **einfachen Blüten** der Wildrosen geben Bienen und anderen Insekten Pollen. **Gefüllte** Gartenrosen haben oft weder Nektar noch Pollen. Wer Insekten **und** Hagebutten will, pflanzt **ungefüllte** Rosen und schneidet Verblühtes nicht ab.
+   - Frage: Was tust du, damit eine Rose im Garten Hagebutten trägt?
+   - ✔ eine ungefüllte Sorte wählen und Verblühtes stehen lassen · ✘ eine dicht gefüllte Sorte wählen und oft gießen · ✘ jede verblühte Blüte sofort abschneiden
+3. Die zottigen, grün bis roten Kugeln an Rosenzweigen heißen **Schlafäpfel**. Das sind **Gallen**, also Wucherungen, die die **Rosengallwespe** auslöst. In ihren Kammern **überwintern Larven**. Dem Strauch schadet das kaum, man muss nichts tun.
+   - Frage: Was steckt im Winter in einem Schlafapfel an der Rose?
+   - ✔ Larven der Rosengallwespe, jede in einer eigenen Kammer · ✘ ein Pilz, der den ganzen Strauch bald absterben lässt · ✘ eine besonders große Hagebutte mit sehr vielen Kernen
 
-Quellen: NABU „Hagebuttenreiche Rosen im Naturgarten“ (Vögel nutzen Hagebutten bis ins Frühjahr, Finken, Drosseln, Zeisige); NABU „Heimische Wildrosen für den Naturgarten“; Gartenakademie Rheinland-Pfalz „Rosenbeitrag“ (über 50 Käferarten, Raupen, gefüllte Sorten ohne Nektar); BfN-Schriften 731 (2025) Invasivitätsbewertung, über naturadb.de „Rosa rugosa“; NLWKN Niedersachsen (Verbuschung der Küstendünen durch Kartoffelrose).
+Quellen: NABU „Hagebuttenreiche Rosen im Naturgarten“ (Finken, Drosseln, Zeisige bis ins Frühjahr); Gartenakademie Rheinland-Pfalz „Rosenbeitrag“ (gefüllte Sorten ohne Nektar); Bayerische Gartenakademie, Merkblatt 4171 „Hagebuttenrosen“ (einfache Blüten, Verblühtes stehen lassen); WSL Waldschutz Schweiz „Gemeine Rosengallwespe“ (Galle, Kammern, Überwinterung, geringer Schaden).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. **Entkernen:** Stiel und Kelchrest abschneiden, die Frucht **halbieren** und Kerne und Härchen mit einem kleinen Löffel **herauskratzen**. Danach die Hälften **gut abspülen**. Handschuhe schützen vor den juckenden Härchen.
@@ -80,16 +80,16 @@ Quellen: Utopia „Hagebutten entkernen: So geht es am einfachsten“ (halbieren
 Quellen: Wikipedia „Hagebuttenmark“ (Hägenmark, Hiffenmark, weich werden lassen, durch ein Sieb streichen); DPMA, Beschluss zu „Hiffenmark“ (fränkischer Mundartbegriff); Ökotest „Hagebutten ernten und verarbeiten: Warum der erste Frost von Vorteil ist“ (vor dem Frost mehr Vitamin C, danach süßer); Utopia „Hagebutten entkernen: So geht es am einfachsten“ (Kernlestee: getrocknete Kerne im Mörser zerstoßen, zehn Minuten kochen); Ökotest „Hagebutten ernten und verarbeiten“ (Tee mit Kernen durch ein möglichst feines Sieb).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer Platz hat, pflanzt eine **heimische Wildrose** wie die Hundsrose in die Hecke. Sie bringt Blüten für Insekten, Hagebutten für Mensch und Vogel und dornigen Schutz für Nester. Eine Hundsrose braucht aber **viel Platz**, etwa 10 m².
-   - Frage: Was musst du bedenken, bevor du eine Hundsrose pflanzt?
-   - ✔ Sie braucht viel Platz, etwa 10 Quadratmeter. · ✘ Sie wächst nur im Blumentopf auf der Fensterbank. · ✘ Sie braucht jeden Tag Dünger.
-2. Für Insekten und Vögel sind **ungefüllte Wildformen** wie Hundsrose, Zimtrose oder Essigrose am wertvollsten. Für den Garten kauft man sie in der **Gärtnerei** oder Baumschule, nicht ausgegraben aus der Natur.
-   - Frage: Woher holst du eine Wildrose für den Garten?
-   - ✔ aus der Gärtnerei oder Baumschule · ✘ man gräbt sie an einem Waldrand aus · ✘ man schneidet sie aus einem Naturschutzgebiet
-3. Das Hagebutten-Wissen gibt man am besten beim **gemeinsamen Verarbeiten** weiter: Kinder lernen dabei, die Härchen zu entfernen, und merken sich: **Erst entkernen, dann essen.**
-   - Frage: Welche Regel lernen Kinder beim Verarbeiten von Hagebutten?
-   - ✔ erst entkernen, dann essen · ✘ möglichst viele Kerne mitessen · ✘ Hagebutten nur mit Stiel essen
+1. Die Hagebutte ist eine **Scheinfrucht**: Die rote Hülle ist der **krugförmig gewachsene Blütenboden**. Die harten „Kerne“ darin sind die **eigentlichen Früchte**, kleine Nüsschen. Darum sitzt alles, was man essen will, außen in der Hülle.
+   - Frage: Was sind die harten „Kerne“ in der Hagebutte genau?
+   - ✔ die eigentlichen Früchte, kleine Nüsschen im Blütenboden · ✘ unreife Blütenknospen für das nächste Jahr · ✘ die Eier von Insekten, die darin überwintern
+2. **Hundsrose** oder invasive **Kartoffelrose**? Bei der Hundsrose sind die Stacheln **kräftig und hakig**, die Kelchblätter klappen zurück und **fallen früh ab**. Die Kartoffelrose hat **schlanke, gerade** Stacheln, breitkugelige Früchte mit **lange bleibenden** Kelchblättern und runzlige Blätter. Sie **verdrängt** in Dünen seltene Pflanzen: ernten ja, **pflanzen nein**.
+   - Frage: Welche Merkmale verraten die Kartoffelrose, die man nicht pflanzen sollte?
+   - ✔ gerade Stacheln, runzlige Blätter, bleibende Kelchblätter · ✘ hakige Stacheln, glatte Blätter, früh abfallende Kelchblätter · ✘ keine Stacheln, lange Nadeln, schwarze Früchte
+3. Die Hundsrose hat **Doppelgänger unter den Wildrosen**. Fachleute prüfen die **Blattunterseite** (bei der Hundsrose kahl, bei der Heckenrose Rosa corymbifera behaart), ob die **Kelchblätter** früh abfallen oder bis in den Winter bleiben, und wie eng der **Griffelkanal** ist, das Loch, aus dem die Griffel oben herausschauen.
+   - Frage: Worauf schauen Fachleute, um ähnliche Wildrosen zu trennen?
+   - ✔ Blattunterseite, Kelchblätter und die Öffnung oben an der Frucht · ✘ allein auf die genaue Farbe der reifen Hagebutte · ✘ auf den Geschmack der rohen Kerne und Härchen
 
-Quellen: Gartenakademie Rheinland-Pfalz „Rosenbeitrag“ (Hundsrose für wilde Hecken, braucht etwa zehn Quadratmeter); NABU „Heimische Wildrosen für den Naturgarten“ (Hundsrose, Zimtrose, Essigrose); NABU „Hagebuttenreiche Rosen im Naturgarten“; Bundesnaturschutzgesetz § 39 Absatz 1 (wild lebende Pflanzen nicht ohne vernünftigen Grund entnehmen).
+Quellen: KIT Karlsruhe, Skript „Rosaceae“ (Früchte im krugförmigen Blütenboden); ZHAW Wädenswil, Steckbriefe „Rosa canina“ und „Rosa rugosa“ (Stacheln, Kelchblätter, Blätter, Doppelgänger, Griffelkanal); NLWKN Niedersachsen (Kartoffelrose in Küstendünen).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

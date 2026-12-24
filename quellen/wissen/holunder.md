@@ -41,20 +41,20 @@ Quellen: NABU „Holunder“ und NABU-Merkblatt „Holunderlikör“ (Stickstoff
 Quellen: Utopia „Holunderbeeren: Achtung, Verwechslungsgefahr“ (Attich Staude, bis 1,5 m, komplett giftig, Rispen); gartenjournal.net „Zwergholunder“ und „Falscher Holunder“ (aufrechte Beeren, Geruch, Staude); t-online „Ist Holunder giftig? Vorsicht bei Attich“; Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF), Aktuell 147 „Traubenholunder“ (Mark braun statt weiß); gartenjournal.net „Roter Holunder giftig“ (Kerne nach dem Kochen entfernen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Blüten sind eine wichtige **Nahrung für Bienen** und andere Insekten. Die Beeren fressen viele Vögel, zum Beispiel **Mönchsgrasmücke** und Amsel. Jede Blüte, die man pflückt, wird keine Beere. Darum lässt man an jedem Strauch **viele Dolden hängen**.
-   - Frage: Warum pflückst du nicht alle Holunderblüten eines Strauchs?
-   - ✔ Aus den Blüten werden Beeren, die Vögel im Herbst brauchen. · ✘ Weil sie sonst explodieren. · ✘ Weil Blüten giftiger sind als Beeren.
-2. Vögel verbreiten die Samen mit ihrem Kot. Darum wächst Holunder oft **unter Bäumen und an Zäunen**, auf denen Vögel sitzen. Niemand hat ihn dort gepflanzt.
-   - Frage: Warum wächst Holunder oft unter einem Zaun, auf dem Vögel sitzen?
-   - ✔ Vögel haben die Samen mit ihrem Kot dort abgelegt. · ✘ Der Wind hat ihn dorthin geweht. · ✘ Holunder wächst nur neben Metall.
-3. Holunderbeeren **färben stark**: Haut, Kleidung und Holzbretter werden dunkelrot bis violett. Darum trägt man beim Abstreifen **Gummihandschuhe** und eine alte Schürze.
-   - Frage: Was trägst du beim Abstreifen von Holunderbeeren?
-   - ✔ Gummihandschuhe, weil der Saft stark färbt · ✘ weiße Seidenhandschuhe · ✘ nichts, der Saft ist farblos
+1. Holunderblüten haben **keinen Nektar**, sie bieten nur **Pollen**. Bestäubt werden sie vor allem von **Fliegen und Käfern**. Aus den Blüten, die man stehen lässt, werden Beeren für **viele Dutzend Vogelarten**. Darum lässt man an jedem Strauch viele Dolden hängen.
+   - Frage: Was bieten Holunderblüten den Insekten?
+   - ✔ nur Pollen, denn Nektar haben sie nicht · ✘ sehr viel Nektar, aber keinen Pollen · ✘ nichts, ihr Duft vertreibt alle Insekten
+2. Vögel verbreiten die Samen mit ihrem Kot, darum wächst Holunder oft an Zäunen und unter Bäumen. Er ist auch ein **Zeiger für nährstoffreichen Boden**: Wo er kräftig wuchert, ist der Boden meist gut mit **Stickstoff** versorgt.
+   - Frage: Was verrät ein kräftiger Holunderbusch über den Boden?
+   - ✔ Er ist meist reich an Nährstoffen und Stickstoff. · ✘ Er ist sehr arm und besteht nur aus Sand. · ✘ Er ist salzig wie ein Boden am Meer.
+3. Die dunklen Läuse an den Trieben sind meist **Holunderblattläuse**. Oft werden sie von **Ameisen** besucht. Sie **überwintern als Ei** und gehören zu den häufigsten Gästen des Strauchs. Befallene Dolden pflückt man nicht.
+   - Frage: Wie übersteht die Holunderblattlaus den Winter?
+   - ✔ als Ei · ✘ als große Laus in den Blütendolden · ✘ gar nicht, sie fliegt nach Süden
 
-Quellen: WSL „Schwarzer Holunder“ (wichtige Bienennahrung, Blätter Insektennahrung); NABU Bremen „Holunder“ (Mönchsgrasmücke, Grauschnäpper fressen die Beeren); gartenjournal.net „Holunder“ (Vögel verbreiten Samen); Ökotest „Holunderbeeren pflücken: Hierauf sollten Sie unbedingt achten“ (Handschuhe wegen Flecken).
+Quellen: Botanischer Garten Potsdam, Pflanze des Monats „Sambucus nigra“ (ohne Nektar, Pollenblumen); waldwissen.net „Der Schwarze Holunder aus tierökologischer Sicht“ (Fliegen und Käfer, 62 Vogelarten, Stickstoffzeiger, Holunderblattlaus, Ameisen, Ei); WSL „Schwarzer Holunder“; gartenjournal.net „Holunder“ (Vögel verbreiten Samen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man **schneidet ganze Dolden** mit Schere oder Messer ab. Zu Hause streift man die Beeren **mit einer Gabel** von den Stielen. **Grüne, rote und verdorbene** Beeren und die **Stiele** sortiert man aus, denn sie enthalten mehr Gift.
+1. Man **schneidet ganze Dolden** mit Schere oder Messer ab. Zu Hause streift man die Beeren **mit einer Gabel** von den Stielen. **Grüne, rote und verdorbene** Beeren und die **Stiele** sortiert man aus, denn sie enthalten mehr Gift. Der Saft **färbt stark**, darum Gummihandschuhe und alte Schürze.
    - Frage: Wie löst du Holunderbeeren am besten von den Stielen?
    - ✔ zu Hause mit einer Gabel abstreifen und Stiele aussortieren · ✘ Stiele und Beeren zusammen roh essen · ✘ die ganze Dolde mit Stielen in den Mixer geben
 2. Für **Saft** kocht man die Beeren mit etwas Wasser etwa **15 bis 20 Minuten**, bis sie weich sind, und seiht sie dann ab. Im **Dampfentsafter** dauert es etwa 30 bis 50 Minuten. Aus dem Saft macht man Gelee, Sirup oder Suppe.
@@ -80,16 +80,16 @@ Quellen: Ökotest „Holunderbeeren pflücken“ (ganze Dolden, Gabel, unreife u
 Quellen: test.de „Rezept des Monats“ (Hollerküchle als Rezept mit Tradition); Tagesspiegel „So wird der Holler noch doller“ und Bergwelten „Toller Holler“ (Stiel als Griff); REWE Lexikon „Holunderblüten“ und Apotheken Umschau „Holunder“ (im Norden „Flieder“); Landesportal Schleswig-Holstein „Traditionelle norddeutsche Küche: Suppen“ (Fliederbeersuppe); Utopia „Holunderblütensekt selber machen“ (Plastikflaschen zu drei Vierteln füllen, Glas kann platzen, kühl lagern); t-online „Warum Weinflaschen explodieren können“ (Druck durch Gärung); AGES „Holunderblüten“ und AGRICOLA-Infoblatt (Fällverbot im Volksglauben).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Holunder lässt sich leicht vermehren: Im **Winter** schneidet man etwa **20 cm lange**, bleistiftdicke junge Triebe mit mindestens zwei Knospenpaaren und steckt sie zu **drei Vierteln** in lockere Erde. Im Frühjahr treiben sie aus.
-   - Frage: Wie vermehrst du Holunder ganz einfach?
-   - ✔ im Winter 20 cm lange Triebe in die Erde stecken · ✘ Beeren roh im Wohnzimmer trocknen · ✘ Blätter im Sommer in Wasser legen
-2. Ein Holunder im Garten oder in der Hecke ist eine **Vorratskammer** für Mensch und Tier: Blüten im Frühsommer, Beeren im Herbst, Nahrung für Bienen, Insekten und Vögel. Er wächst schnell.
-   - Frage: Was bringt ein Holunder in der Hecke?
-   - ✔ Blüten und Beeren für uns und Nahrung für viele Tiere · ✘ nur Schatten, sonst nichts · ✘ Gift für alle Vögel
-3. Die wichtigste Regel für Kinder: **Holunderbeeren nie roh vom Strauch naschen**, und vom **Attich** die Finger lassen. Wer Holunder kocht, nimmt die Kinder mit in die Küche und zeigt, warum das Erhitzen wichtig ist.
+1. Den **Roten Holunder** (Traubenholunder) erkennt man auch ohne Früchte am **braunen Mark** im aufgeschnittenen Trieb, der Schwarze hat **weißes** Mark. Wichtig: Beim Roten bleiben die **Kerne** auch nach dem Kochen schädlich. ⚠ Manche Fachstellen halten ihn auch gekocht für ungenießbar.
+   - Frage: Woran unterscheidest du im Winter Schwarzen und Roten Holunder?
+   - ✔ Schwarzer hat weißes Mark, Roter hat braunes Mark. · ✘ Schwarzer hat braunes Mark, Roter hat weißes Mark. · ✘ Beim Roten sind die Zweige innen ganz ohne Mark.
+2. Blüten und Beeren kommen vor allem an **kräftigen Trieben aus dem Vorjahr**. Nach der Ernte nimmt man altes Holz weg und lässt etwa **10 bis 12** junge Triebe stehen. Aus abgeschnittenen, etwa **20 cm** langen, bleistiftdicken Stücken mit zwei Knospenpaaren wachsen im Winter gesteckt neue Sträucher.
+   - Frage: Welche Triebe lässt du beim Holunderschnitt für die nächste Ernte stehen?
+   - ✔ kräftige junge Triebe, die ein Jahr alt sind · ✘ nur die ältesten Äste mit rissiger Rinde · ✘ keine, Holunder blüht nur am alten Stamm
+3. Die wichtigste Regel für Kinder: **Holunderbeeren nie roh vom Strauch naschen**, und vom **Attich** (Zwergholunder) die Finger lassen. Wer Holunder kocht, nimmt die Kinder mit in die Küche und zeigt, warum das Erhitzen wichtig ist.
    - Frage: Welche Holunder-Regel gibst du Kindern mit?
-   - ✔ Beeren nie roh naschen, nur gekocht essen · ✘ Rohe Beeren sind ein gesunder Snack. · ✘ Je grüner die Beere, desto besser.
+   - ✔ Beeren nie roh naschen, nur gekocht essen · ✘ Rohe Beeren sind ein gesunder Snack. · ✘ Je grüner die Beere, desto besser schmeckt sie.
 
-Quellen: gartenjournal.net „Holunder Stecklinge“ und Utopia „Holunder vermehren“ (Steckholz im Winter, 20 cm, zwei Knospenpaare, drei Viertel in die Erde); WSL „Schwarzer Holunder“; NABU „Holunder“ (fehlt in kaum einer Feldhecke); Ökotest „Holunder im eigenen Garten“; infranken.de „Holunderbeeren“ (Kinder empfindlicher).
+Quellen: Universität Mainz, Bestimmungsschlüssel Gehölze (weißes und braunes Mark); Bayerische Landesanstalt für Wald und Forstwirtschaft, Beitrag von Schmidt zum Traubenholunder (lwf.bayern.de, a147) (braunes Mark, auch gekocht nicht genießbar); Ökotest „Sind Holunderbeeren giftig oder essbar?“ (Kerne beim Roten Holunder aussieben); Utopia „Holunder schneiden“ (einjährige Triebe, 10 bis 12, Zeitpunkt); Utopia „Holunder vermehren“; NABU „Holunder“; infranken.de „Holunderbeeren“ (Kinder empfindlicher).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

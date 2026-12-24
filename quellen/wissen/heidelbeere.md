@@ -43,15 +43,15 @@ Quellen: familie.de „Heidelbeere oder Rauschbeere“; Altmeyers Enzyklopädie 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Heidelbeere lebt mit **Wurzelpilzen** zusammen. Sie helfen ihr, auf armem, saurem Boden genug Nährstoffe zu finden. Darum wächst sie nicht in normaler, kalkhaltiger Gartenerde.
    - Frage: Warum wächst die Heidelbeere nicht in normaler Gartenerde?
-   - ✔ Sie braucht sauren Boden und ihre Wurzelpilze. · ✘ Gartenerde ist zu sauer. · ✘ Sie wächst nur im Wasser.
-2. Für das seltene **Auerhuhn** ist die Heidelbeere sehr wichtig. Sie gibt Deckung und Futter, und die Küken finden darin die Insekten, von denen sie in den ersten Tagen leben.
-   - Frage: Für welchen seltenen Waldvogel ist die Heidelbeere besonders wichtig?
-   - ✔ das Auerhuhn · ✘ den Haussperling · ✘ die Möwe
-3. Heidelbeeren sind voller **blauer Farbstoffe** (Anthocyane). Sie machen Flecken, die man **schnell** behandeln muss: frisch mit Wasser und Seife auswaschen. Bei Baumwolle und Leinen hilft ein altes Hausmittel: kochendes Wasser durch den Fleck gießen. Alte, schon gewaschene Flecken gehen kaum noch heraus.
-   - Frage: Was hilft am besten bei einem Heidelbeerfleck?
-   - ✔ schnell mit Wasser und Seife auswaschen · ✘ eine Woche warten, dann geht er von selbst · ✘ mit heißem Spiritus übergießen
+   - ✔ Sie braucht sauren Boden und ihre Wurzelpilze. · ✘ Gartenerde ist für sie viel zu sauer. · ✘ Sie kann nur mit den Wurzeln im Wasser leben.
+2. Ihre **grünen Triebe** sind für Waldtiere wichtiges **Winterfutter**. Für das seltene **Auerhuhn** ist der Strauch besonders wertvoll: Er gibt Deckung, und die Küken finden darin die Insekten, von denen sie in den ersten Tagen leben.
+   - Frage: Wie hilft die Heidelbeere den Küken des Auerhuhns?
+   - ✔ Zwischen den Sträuchern finden sie Deckung und Insekten. · ✘ Die Küken leben dort nur von reifen Beeren. · ✘ Die Küken bauen aus den Zweigen Baumnester.
+3. Der Blütenstaub steckt in **engen Röhrchen** der Staubblätter. **Hummeln** bringen die Blüte mit ihren Flugmuskeln zum **Vibrieren** und schütteln ihn so heraus. Honigbienen können das nicht und stecken stattdessen den Kopf in die Blüte.
+   - Frage: Wie holen Hummeln den Blütenstaub aus der Heidelbeerblüte?
+   - ✔ Sie versetzen die Blüte in Schwingung und schütteln ihn heraus. · ✘ Sie beißen die Blüte unten auf und saugen ihn heraus. · ✘ Sie warten, bis der Wind die Blüte vom Strauch weht.
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; BAFU „Auerhuhn und Waldbewirtschaftung“; Bayerisches Landesamt für Umwelt „Raufußhühner“; Verbraucherzentrale Hamburg „Wie geht der Fleck raus?“; Utopia „Blaubeerflecken entfernen“.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“ (Wurzelpilze, saurer Boden); naturadb.de „Vaccinium myrtillus“ (grüne Triebe als Winterfutter); BAFU „Auerhuhn und Waldbewirtschaftung“; Bayerisches Landesamt für Umwelt „Raufußhühner“; LAVES Niedersachsen „Bestäubungsleitfaden für Kulturheidelbeeren“ (Vibrieren der Hummeln, Röhrchen, Kopf der Honigbiene).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Wildbeeren vor dem Essen **gründlich waschen**. Das senkt das Risiko durch den Fuchsbandwurm, der ohnehin sehr selten ist. Ganz sicher tötet nur **Erhitzen** auf mindestens 60 °C für einige Minuten die Eier. Einfrieren in der Tiefkühltruhe reicht nicht.
@@ -70,26 +70,26 @@ Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bayerisches Landesa
 1. Früher machte man Heidelbeeren **ohne viel Zucker haltbar**: Man füllte sie in Gläser oder Flaschen und kochte sie **im eigenen Saft** im Wasserbad ein. So gab es auch im Winter Früchte. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wie machte man Heidelbeeren früher ohne viel Zucker haltbar?
    - ✔ in Gläsern im eigenen Saft einkochen · ✘ in Salz einlegen · ✘ offen im Keller lagern
-2. In alten Rezepten hat die Heidelbeere viele Namen: **Blaubeere**, **Bickbeere**, **Schwarzbeere** (vor allem in Bayern und Österreich) oder **Heubeere** (in Süddeutschland und der Schweiz). Gemeint ist meist dieselbe Waldbeere. Vorsicht: „Schwarzbeere“ kann auch Brombeeren oder Schwarze Johannisbeeren meinen.
-   - Frage: Was ist mit „Bickbeeren“ in einem alten Rezept gemeint?
-   - ✔ Heidelbeeren · ✘ Preiselbeeren · ✘ Holunderbeeren
+2. Heidelbeeren machen mit ihren **blauen Farbstoffen** hartnäckige Flecken. Ein altes Hausmittel für **Baumwolle und Leinen**: den **frischen** Fleck über eine Schüssel spannen und **kochendes Wasser** hindurchgießen. Alte, schon mitgewaschene Flecken gehen kaum noch heraus.
+   - Frage: Wie bekommst du einen frischen Heidelbeerfleck aus Leinen?
+   - ✔ kochendes Wasser durch den Fleck gießen · ✘ den Fleck eine Woche eintrocknen lassen · ✘ den Stoff mit Rotwein einweichen
 3. Ein alter Handgriff für den Vorrat ist das **Dörren**: Heidelbeeren bei etwa **40 bis 50 °C** viele Stunden trocknen, bis sie fest und schrumpelig sind. Im Backofen klemmt man einen **Holzlöffel in die Tür**, damit die Feuchtigkeit entweichen kann. Erst **ganz trocken** in ein dichtes Glas füllen, sonst schimmeln sie.
    - Frage: Warum klemmt man beim Dörren im Backofen einen Holzlöffel in die Tür?
    - ✔ damit die Feuchtigkeit entweichen kann · ✘ damit die Beeren blauer werden · ✘ damit der Ofen schneller heiß wird
 
-Quellen: Bundeszentrum für Ernährung „Einkochen“; Utopia „Gibt es einen Unterschied zwischen Heidelbeeren und Blaubeeren?“ und infranken.de „Blaubeere, Heidelbeere, Schwarzbeere: Wo liegt der Unterschied?“ (regionale Namen, Schwarzbeere auch für andere dunkle Beeren); gartenjournal.net „Heidelbeeren trocknen“ (40 bis 50 °C, 8 bis 12 Stunden); Stiftung Warentest „Dörrautomaten im Test“ (Holzlöffel in der Backofentür).
+Quellen: Bundeszentrum für Ernährung „Einkochen“; Verbraucherzentrale Hamburg „Wie geht der Fleck raus?“; Utopia „Blaubeerflecken entfernen“; gartenjournal.net „Heidelbeeren trocknen“ (40 bis 50 °C, 8 bis 12 Stunden); Stiftung Warentest „Dörrautomaten im Test“ (Holzlöffel in der Backofentür).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Heidelbeeren im eigenen Garten** wachsen nur in **saurem Boden** (pH-Wert etwa 4 bis 5). Normale Gartenerde ist zu kalkhaltig. Man nimmt **torffreie** Rhododendron- oder Moorbeet-Erde, mulcht mit Rindenstücken und gießt mit **Regenwasser**, denn Leitungswasser enthält oft Kalk. Torffrei ist wichtig, weil für Torf Moore zerstört werden.
-   - Frage: Womit gießt man Heidelbeeren im Garten am besten?
-   - ✔ mit Regenwasser · ✘ mit kalkhaltigem Leitungswasser · ✘ mit Salzwasser
-2. **Wilde Heidelbeeren** aus dem Wald auszugraben ist ohne guten Grund **verboten** und klappt auch selten. Für den Garten kauft man Pflanzen in der Gärtnerei. Garten-Heidelbeeren tragen außerdem viel größere Beeren.
-   - Frage: Woher holt man Heidelbeer-Pflanzen für den Garten?
-   - ✔ aus der Gärtnerei · ✘ man gräbt sie im Wald aus · ✘ man pflückt Zweige im Wald und steckt sie in die Erde
-3. Wer Wildbeeren **verkaufen** will, sammelt **gewerbsmäßig**. Dafür braucht man eine **Genehmigung der unteren Naturschutzbehörde** und die Erlaubnis des Waldbesitzers. Ohne Genehmigung darf man nur kleine Mengen für sich selbst sammeln.
+1. **Im Garten** braucht man **sauren Boden** (pH-Wert etwa 4 bis 5), also **torffreie** Moorbeeterde, Rindenmulch und **Regenwasser**. Torf zerstört Moore. Pflanzen kauft man in der Gärtnerei, denn Wildsträucher ohne guten Grund auszugraben ist **verboten**.
+   - Frage: Wie setzt du Heidelbeeren richtig in den Garten?
+   - ✔ gekaufte Pflanzen in saure, torffreie Erde setzen · ✘ Sträucher im Wald ausgraben und in Kalkboden setzen · ✘ in normale Gartenerde setzen und viel Kalk streuen
+2. Die niedrigen Sträucher brauchen im Winter eine **Schneedecke** als Schutz. In **milden Wintern** verlieren sie ihre Frosthärte, ein späterer Kälteeinbruch schädigt sie dann. In Erwärmungsversuchen gab es **weniger Blüten und Beeren**.
+   - Frage: Warum kann ein milder Winter eine schlechte Beerenernte bringen?
+   - ✔ Die Sträucher verlieren ihre Frosthärte und nehmen Schaden. · ✘ Die Beeren reifen dann schon mitten im Januar. · ✘ Die Wurzeln wachsen dann nach oben aus dem Boden.
+3. Wer Wildbeeren **verkaufen** will, sammelt **gewerbsmäßig**. Dafür braucht man eine **Genehmigung der unteren Naturschutzbehörde** und die Erlaubnis des Waldbesitzers. Ohne das darf man nur kleine Mengen für sich selbst sammeln.
    - Frage: Was braucht man, um gesammelte Wald-Heidelbeeren zu verkaufen?
-   - ✔ eine Genehmigung der Naturschutzbehörde und die Erlaubnis des Waldbesitzers · ✘ nichts, Beeren im Wald gehören allen · ✘ nur einen Korb und einen Marktstand
+   - ✔ die Genehmigung der Naturschutzbehörde und des Waldbesitzers · ✘ gar nichts, denn Beeren im Wald gehören allen · ✘ nur einen Korb, eine Waage und einen Marktstand
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; Ökotest „Heidelbeeren pflanzen“; Bundesnaturschutzgesetz § 39 Absatz 1, 3 und 4.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; Ökotest „Heidelbeeren pflanzen“; Dissertation über Zwergsträucher und Winterklima, core.ac.uk/download/14921523.pdf (Schneedecke, Verlust der Frosthärte, weniger Blüten und Beeren bei Winterwärme); Bundesnaturschutzgesetz § 39 Absatz 1, 3 und 4.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

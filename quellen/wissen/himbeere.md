@@ -41,17 +41,17 @@ Quellen: wissen.de „Himbeere und Brombeere: wild und Kultur“; NABU; LWG Baye
 Quellen: wissen.de; Berliner Kurier „Ratgeber: Giftige Beeren“; gartenjournal.net „Heckenkirsche giftig“, „Himbeeren Maden“; NABU „Mit Giftpflanzen leben lernen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Himbeere ist eine **Pionierpflanze**: Nach Sturm oder Holzeinschlag erobert sie schnell die offenen Flächen. Sie ist auch eine **Zeigerpflanze** für stickstoffreichen Boden.
-   - Frage: Was zeigt ein großer Himbeer-Bestand auf einer Lichtung?
-   - ✔ Hier ist viel Licht und nährstoffreicher Boden. · ✘ Hier wächst bald nichts mehr. · ✘ Der Boden ist sehr arm.
+1. Himbeersamen können **viele Jahre im Boden ruhen**. Erst wenn nach Sturm oder Holzeinschlag **Licht** auf aufgewühlte Erde fällt, keimen sie. Als **Pionierpflanze** kann die Himbeere eine solche Fläche rund ein Jahrzehnt lang beherrschen.
+   - Frage: Warum stehen nach einem Sturmwurf plötzlich überall Himbeeren?
+   - ✔ Im Boden ruhende Samen keimen, sobald Licht und Störung kommen. · ✘ Der Sturm trägt ganze Sträucher von weit her heran. · ✘ Aus den Baumstümpfen wachsen neue Himbeerruten.
 2. Himbeerblüten haben **sehr viel Nektar** und viel Pollen. Fast 50 Wildbienenarten besuchen sie, dazu Honigbienen und Hummeln.
    - Frage: Warum sind Himbeerblüten für Bienen so wichtig?
-   - ✔ Sie haben sehr viel Nektar und Pollen. · ✘ Sie sind besonders groß und rot. · ✘ Gar nicht, Bienen meiden sie.
-3. Die Blätter sind **Raupenfutter für über 50 Schmetterlingsarten**. Ein Himbeer-Dickicht ist also nicht nur Obst, sondern ein kleiner Lebensraum.
-   - Frage: Für wen sind Himbeerblätter Futter?
-   - ✔ für die Raupen vieler Schmetterlingsarten · ✘ für Fische · ✘ für niemanden
+   - ✔ Sie bieten sehr viel Nektar und Pollen. · ✘ Sie sind besonders groß und leuchtend rot. · ✘ Sie sind gar nicht wichtig, Bienen meiden sie.
+3. Die Blätter sind **Raupenfutter für viele Schmetterlingsarten**. Ein Himbeer-Dickicht ist also nicht nur Obst, sondern ein kleiner Lebensraum.
+   - Frage: Was nutzt ein Himbeer-Dickicht außer uns noch?
+   - ✔ den Raupen vieler Schmetterlingsarten als Futter · ✘ vor allem den Fischen als Versteck · ✘ niemandem, die Blätter sind für Tiere giftig
 
-Quellen: wissen.de (Stickstoffzeiger, Kahlschläge); NABU „Himbeeren sind bei Mensch und Tier beliebt“; naturadb „Rubus idaeus“ (Nektarwert 4 von 4, 48 Wildbienenarten).
+Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, LWF aktuell 77 „Sturmwurf und was dann?“ (Samenbank im Boden, Himbeere etwa ein Jahrzehnt vorherrschend); NABU „Himbeeren sind bei Mensch und Tier beliebt“; naturadb.de „Rubus idaeus“ (Nektar, 48 Wildbienenarten, Raupen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Himbeeren bestehen zu etwa 85 % aus Wasser und verderben schnell. Man **wäscht sie erst kurz vor dem Essen**, lagert sie trocken im Kühlschrank und isst sie in **zwei bis drei Tagen**. Schimmlige Beeren sofort heraussuchen.
@@ -80,16 +80,16 @@ Quellen: Utopia „Himbeeren lagern“; Ökotest „Himbeeren lagern“; AOK „
 Quellen: gartenjournal.net „Himbeeren passieren“ (weich kochen, feines Sieb, Kerne bleiben zurück); REWE Küchenlexikon „Passieren“; Utopia „Gelierprobe: So funktioniert sie“; Ökotest „Wie gefährlich ist der Fuchsbandwurm wirklich?“; Stuttgarter Zeitung „Ist Naschen vom Strauch so schlimm?“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Bei **Sommerhimbeeren im Garten** schneidet man nach der Ernte die abgetragenen Ruten **direkt am Boden** ab. Die jungen, einjährigen Ruten bleiben stehen, denn sie tragen im nächsten Jahr.
-   - Frage: Welche Ruten schneidest du bei Sommerhimbeeren nach der Ernte ab?
-   - ✔ die abgetragenen Ruten, direkt am Boden · ✘ die jungen, grünen Ruten · ✘ alle Ruten in Kniehöhe
-2. **Herbsthimbeeren** tragen an den neuen Ruten desselben Jahres. Nach der Ernte schneidet man **alle Ruten bodennah** ab. Sie sind seltener madig. Himbeeren breiten sich mit Wurzeltrieben aus, darum gibt man ihnen ein festes Beet.
-   - Frage: Was macht man nach der Ernte mit allen Ruten der Herbsthimbeere?
-   - ✔ alle bodennah abschneiden · ✘ alle stehen lassen · ✘ nur die Spitzen kürzen
+1. **Braune oder violette Flecken** an den Ruten und aufplatzende Rinde deuten auf die **Rutenkrankheit**, einen Pilz, den die **Rutengallmücke** fördert. Vorbeugen: abgetragene Ruten **bodennah abschneiden und entfernen** und die Reihe **luftig** halten. Sommerhimbeeren tragen im nächsten Jahr an den jungen Ruten, diese bleiben stehen. Herbsthimbeeren schneidet man nach der Ernte ganz ab.
+   - Frage: Deine Himbeerruten haben violette Flecken und platzende Rinde. Was beugt vor?
+   - ✔ alte Ruten entfernen und die Reihe luftig halten · ✘ die alten Ruten als Stütze dicht stehen lassen · ✘ die Pflanzen jeden Abend von oben nass spritzen
+2. Der **Himbeerkäfer** legt von Mai bis Juli Eier an die Blüten. Die fertige Larve geht in den **Boden** und überwintert dort als Puppe. Man **klopft** ab Anfang Mai früh morgens die Käfer in einen Eimer, oder pflanzt **Herbsthimbeeren**: Was nach Ende August reift, ist seltener befallen.
+   - Frage: Welche Himbeeren sind vom Himbeerkäfer seltener befallen?
+   - ✔ Herbsthimbeeren, die ab Ende August reifen · ✘ die frühesten Sommerhimbeeren im Juni · ✘ Himbeeren, unter denen der Käfer im Boden bleibt
 3. Dichte Himbeer- und Brombeer-Gebüsche sind **Brutplätze für Vögel**. Nach dem Naturschutzgesetz darf man Gebüsche vom **1. März bis 30. September** nicht abschneiden oder roden. Erlaubt ist ein schonender Pflegeschnitt.
    - Frage: Wann darf man ein dichtes Gebüsch nicht roden?
-   - ✔ vom 1. März bis 30. September · ✘ nur im Dezember · ✘ nie, man darf es immer
+   - ✔ vom 1. März bis zum 30. September · ✘ nur im Dezember und im Januar · ✘ nie, man darf es das ganze Jahr roden
 
-Quellen: LWG Bayern „Schnitt von Beerenobst: Himbeere“; Ökotest „Himbeeren schneiden“; Utopia „Sommerhimbeeren schneiden“; NABU (Wurzeltriebe, Herbsthimbeeren weniger anfällig); Bundesnaturschutzgesetz § 39 Absatz 5.
+Quellen: Landwirtschaftskammer Schleswig-Holstein „Himbeere: Erkrankungen“ (Rutenkrankheit, Gallmücke, Vorbeugung, Abklopfen); LWG Bayern „Schnitt von Beerenobst: Himbeere“; Royal Horticultural Society „Raspberry beetle“ (Lebenslauf, Herbsthimbeeren); Bundesnaturschutzgesetz § 39 Absatz 5.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)
