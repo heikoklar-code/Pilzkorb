@@ -250,7 +250,7 @@ Kochbuch C4: ein Ersatzbild `k2_gruetze_einruehren` (Stärke rot statt weiß). K
 Kochbuch Gruppe A: 4 Ersatzbilder zu Serie 161 (Flussbarsch statt falscher Fischart, Hechtmasse fein, Pinzette statt Nussknacker). Keine Artbilder. Noch nicht bestellt.
 
 ## Serie 206 (24.12.2026)
-Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnüsse oder Mandeln aus). Noch nicht bestellt.
+Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnüsse oder Mandeln aus). Bestellt am 24.12.
 
 ## Serie 164 bis 166 (24.12.2026)
 34 Schrittbilder Heilkunde Stufe 5 (`hk_*`), wartet auf Freigabe. Keine Artbilder.
