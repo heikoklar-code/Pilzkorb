@@ -41,55 +41,55 @@ Quellen: Wikibooks „Bestimmungsbuch: Maronenröhrling“; gartenjournal.net �
 Quellen: Utopia „Vorsicht: Steinpilze nicht mit diesen Doppelgängern verwechseln“; familie.de „Maronenröhrling: Verwechslungsgefahr“; Zeitschrift für Mykologie 63 (1997) zum Goldschimmel; Gesundheitsamt Frankfurt „Pilze“ (Schimmel und Madenbefall).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Der braune Farbstoff in der **Huthaut** (Norbadion A) bindet **radioaktives Cäsium**. Darum gehört der Maronenröhrling zu den Pilzen, die **besonders viel Cäsium** speichern.
-   - Frage: Warum speichert der Maronenröhrling viel Cäsium?
-   - ✔ weil sein brauner Farbstoff in der Huthaut Cäsium bindet · ✘ weil er besonders groß wird · ✘ weil er in Wasser wächst
-2. Am stärksten belastet sind Pilze in **Süddeutschland**, besonders im **Bayerischen Wald** und am Alpenrand. In anderen Gegenden ist die Belastung meist gering.
-   - Frage: Wo sind Maronen besonders stark mit Cäsium belastet?
-   - ✔ in Süddeutschland, etwa im Bayerischen Wald · ✘ überall gleich · ✘ nur an der Nordsee
-3. Im **Handel** dürfen Pilze höchstens **600 Becquerel** Cäsium pro Kilogramm haben. **Selbst gesammelte** Pilze prüft niemand. Darum gilt dort die Regel: höchstens etwa 250 g Wildpilze pro Woche.
-   - Frage: Wer prüft selbst gesammelte Pilze auf Cäsium?
-   - ✔ niemand, darum maßvoll essen · ✘ der Förster jeden Tag · ✘ der Pilz selbst
-   
-Quellen: Universität Frankfurt, Dissertation Ernst (Norbadion A); LGL Bayern „Radioaktivität in Waldpilzen“; Bundesamt für Strahlenschutz, Pilzbericht (nach Ökotest); BMLUK Österreich „Radionuklide in Pilzen“.
+1. Der braune Farbstoff **Norbadion A** in der **Huthaut** hält **radioaktives Cäsium** fest. Darum gehört der Maronenröhrling zu den Pilzen, die besonders viel davon speichern.
+   - Frage: Wo im Maronenröhrling wird Cäsium besonders festgehalten?
+   - ✔ in der braunen Huthaut · ✘ im weißen Stielfleisch · ✘ nur in den Sporen
+2. Das Cäsium aus dem Unfall von **Tschernobyl 1986** steckt im Wald noch überwiegend in den **obersten 10 cm** des Bodens. Wie viel ein Pilz aufnimmt, hängt davon ab, **wie tief sein Geflecht** im Boden wächst.
+   - Frage: Wovon hängt ab, wie viel Cäsium ein Pilz aufnimmt?
+   - ✔ davon, in welcher Bodentiefe sein Geflecht wächst · ✘ davon, wie breit sein Hut im Herbst wird · ✘ davon, ob es am Tag der Ernte geregnet hat
+3. Cäsium-137 hat eine **Halbwertszeit von etwa 30 Jahren**: Erst nach 30 Jahren ist die Hälfte zerfallen. Darum sind manche Gegenden, besonders der **Bayerische Wald**, bis heute belastet.
+   - Frage: Was bedeutet die Halbwertszeit von 30 Jahren bei Cäsium-137?
+   - ✔ Nach 30 Jahren ist erst die Hälfte zerfallen. · ✘ Nach 30 Jahren ist alles restlos verschwunden. · ✘ Nach 30 Tagen ist die Hälfte aus dem Wald weg.
+
+Quellen: Universität Frankfurt, Dissertation Ernst (Norbadion A); BMLUK Österreich „Radionuklide in Pilzen, Waldböden und Moosen“ (Cäsium überwiegend in 0 bis 10 cm); Bundesamt für Strahlenschutz, Pilzbericht (BfS-70/25: Myzeltiefe, Halbwertszeit etwa 30 Jahre, Bayerischer Wald).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Maronen eignen sich sehr gut zum **Trocknen**: in **etwa 3 mm dünne Scheiben** schneiden und im Dörrgerät oder Backofen bei niedriger Hitze trocknen.
-   - Frage: Wie dick schneidet man Maronen zum Trocknen?
-   - ✔ etwa 3 mm dünn · ✘ 3 cm dick · ✘ gar nicht schneiden
-2. Beim Putzen jeden Pilz **aufschneiden** und auf **Maden und faule Stellen** prüfen. Nur ganz einwandfreie Pilze werden verwendet.
-   - Frage: Was prüfst du beim Putzen von Maronen?
-   - ✔ ob Maden oder faule Stellen drin sind · ✘ ob sie gut riechen, sonst nichts · ✘ nichts, alles kommt in die Pfanne
-3. Dass Maronen beim Schneiden blau werden, ist **kein Zeichen von Gift**.
-   - Frage: Ist das Blauwerden der Marone gefährlich?
-   - ✔ Nein, es ist ein normales Merkmal. · ✘ Ja, blaue Pilze sind immer giftig. · ✘ Ja, dann ist er verdorben.
+1. Wer in belasteten Gegenden sammelt, kann die **Huthaut abziehen**. Das **verringert** das Cäsium, weil es vor allem am braunen Farbstoff dort hängt. Ganz verschwindet es nicht.
+   - Frage: Mit welchem Handgriff verringerst du bei Maronen das Cäsium?
+   - ✔ die braune Huthaut abziehen · ✘ die Röhren kräftig drücken · ✘ den Hut kalt abbrausen
+2. Maronen eignen sich gut zum **Trocknen** in etwa **3 mm dünnen Scheiben**. ⚠ Dabei geht aber nur das Wasser weg, das **Cäsium bleibt**. Eine Handvoll getrocknete zählt wie ein Mehrfaches an frischen.
+   - Frage: Was passiert beim Trocknen mit dem Cäsium in Maronen?
+   - ✔ Es bleibt drin und steckt in viel weniger Gewicht. · ✘ Es verdunstet zusammen mit dem Wasser. · ✘ Die Wärme des Dörrgeräts zerstört es vollständig.
+3. Jeden Pilz beim Putzen **aufschneiden** und auf **Maden und faule Stellen** prüfen. Das **Blauwerden** dabei ist **kein Zeichen von Gift**: Gelbe Farbstoffe werden an der Luft durch **Sauerstoff** blau.
+   - Frage: Warum wird die Marone beim Anschneiden blau?
+   - ✔ weil Sauerstoff aus der Luft gelbe Farbstoffe blau färbt · ✘ weil ein Gift austritt, das Kochen zerstören muss · ✘ weil Fäulnis beginnt und der Pilz verdorben ist
 
-Quellen: Wikibooks „Bestimmungsbuch: Maronenröhrling“ (Trocknen, 3 mm); gartenjournal.net „Maronenröhrling trocknen“; t-online „Maronenröhrling“; familie.de „Maronenröhrling“ (keine giftigen Doppelgänger).
+Quellen: Wikibooks „Bestimmungsbuch: Maronenröhrling“ (Huthaut abziehen verringert Cäsium, Trocknen, Maden); gartenjournal.net „Maronenröhrling trocknen“ (3 mm) und „Steinpilz wird blau“ (gelbe Farbstoffe werden durch Luftsauerstoff blau). ⚠ Dass das Cäsium beim Trocknen im Pilz bleibt, ist eine Schlussfolgerung: Cäsium verdunstet nicht.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone wird blau, der tödliche Knollenblätterpilz nicht. Farbwechsel sagt nichts über Gift.
+1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone wird blau, der tödliche **Knollenblätterpilz** dagegen nicht. Farbwechsel allein sagt nichts über Gift.
    - Frage: Stimmt die Regel „blau werdende Pilze sind giftig“?
-   - ✔ Nein, die essbare Marone wird auch blau. · ✘ Ja, immer. · ✘ Ja, aber nur im Herbst.
-2. Der Pilz hat viele Namen, zum Beispiel **„Braunkappe“**. Darum zählt beim Bestimmen nicht der Name, sondern die **Merkmale**: brauner Hut, gelbe Röhren, Blauwerden, Stiel ohne Netz.
-   - Frage: Welches andere Wort gibt es für den Maronenröhrling?
-   - ✔ Braunkappe · ✘ Fliegenpilz · ✘ Eierschwammerl
-3. In **Österreich** raten die Behörden wegen Cäsium davon ab, Maronen aus stark belasteten Gegenden zu essen. Wer im Süden sammelt, schaut in den jährlichen **Pilzbericht** des Bundesamts für Strahlenschutz.
-   - Frage: Wo steht, welche Pilze in welchen Gegenden belastet sind?
-   - ✔ im Pilzbericht des Bundesamts für Strahlenschutz · ✘ auf dem Pilz selbst · ✘ nirgends
-   
-Quellen: t-online „Maronenröhrling“ (Blauwerden ist Erkennungsmerkmal); gartenjournal.net „Braunkappen“; gesundheit.gv.at „Tschernobyl“ (Maronen weiterhin nicht auf den Teller); Bundesamt für Strahlenschutz „Radioaktive Kontamination von Speisepilzen“ (Pilzbericht).
+   - ✔ Nein, die essbare Marone wird auch blau. · ✘ Ja, jeder blaue Pilz ist giftig. · ✘ Ja, denn ungiftige Pilze ändern nie die Farbe.
+2. Viele meinen, **seit Tschernobyl sei längst alles vorbei**. Falsch: In Messungen in Österreich lagen noch Maronen **über dem Grenzwert** für den Handel, und die Behörde rät, auf sie eher zu verzichten. Die Belastung ist von Gegend zu Gegend sehr ungleich.
+   - Frage: Ist das Cäsium-Problem bei Maronen erledigt?
+   - ✔ Nein, einzelne liegen noch über dem Grenzwert. · ✘ Ja, seit dem Jahr 2000 ist nichts mehr messbar. · ✘ Ja, nur Pilze aus dem Laden sind noch belastet.
+3. Wo welche Pilze wie stark belastet sind, steht im **Pilzbericht des Bundesamts für Strahlenschutz** mit Messwerten aus einzelnen Orten. So kann man die eigene Gegend nachschlagen, statt zu raten.
+   - Frage: Wo kannst du Messwerte für deine Sammelgegend nachschlagen?
+   - ✔ im Pilzbericht des Bundesamts für Strahlenschutz · ✘ im Wetterbericht vom Tag der Ernte · ✘ auf dem Etikett eines Pilzgerichts aus dem Laden
+
+Quellen: Wikibooks und t-online „Maronenröhrling“ (Blauwerden ist Erkennungsmerkmal); BMLUK Österreich „Radionuklide in Pilzen“ (Maronen teils über 600 Bq/kg, eher verzichten); Bundesamt für Strahlenschutz, Pilzbericht.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auch häufige Pilze sammelt man **nur für den eigenen Bedarf**. Manche Kreise nennen als Richtwert **höchstens 2 kg pro Person und Tag**. Gewerbliches Sammeln ist verboten.
-   - Frage: Wie viele Maronen darfst du sammeln?
-   - ✔ nur für den eigenen Bedarf · ✘ so viele, wie ins Auto passen · ✘ zum Verkaufen auf dem Markt
-2. Schneide oder drehe nur Pilze heraus, die du sicher erkennst und mitnimmst. **Alle anderen lässt du stehen**, statt sie umzutreten. Auch sie gehören zum Wald.
-   - Frage: Was tust du mit Pilzen, die du nicht mitnehmen willst?
-   - ✔ stehen lassen · ✘ umtreten · ✘ ausreißen und liegen lassen
-3. Wer einem Anfänger Maronen zeigt, lässt ihn immer **selbst drücken und schneiden**: Blau werden, gelbe Röhren, kein Netz. Eigene Erfahrung prägt sich am besten ein.
-   - Frage: Wie lernt ein Anfänger die Marone am besten kennen?
-   - ✔ selbst drücken und schneiden und die Merkmale prüfen · ✘ nur ein Foto in einer App anschauen · ✘ einfach probieren, wie sie schmeckt
-   
-Quellen: Kreis Euskirchen „Informationen für Pilzsammelnde“ (2023, 2 kg); Kreis Düren „Infos zum Pilzsammeln“ (2021); NABU „Auf geht's in die Pilze“; t-online „Experten warnen vor Pilz-Apps“.
+1. Die Zahlen schwanken stark: Bayern maß 2025 in 28 Maronen im **Mittel 158**, höchstens 456 Becquerel Cäsium-137 je Kilo. Das Bundesamt nennt für 2022 bis 2024 bis zu **1400**, früher im Bayerischen Wald sogar etwa **12 000**.
+   - Frage: Was zeigen die Messwerte bei Maronen?
+   - ✔ Sie schwanken je nach Ort sehr stark. · ✘ Sie sind überall fast genau gleich hoch. · ✘ Sie liegen immer weit über dem Grenzwert.
+2. So rechnen Fachleute: **50 Mahlzeiten** zu 200 g mit stark belasteten Maronen (1400 Becquerel je Kilo) ergeben etwa **0,18 Millisievert** im Jahr. Die natürliche Strahlung in Deutschland liegt bei rund **2,1**.
+   - Frage: Wie groß ist die Dosis aus 50 solchen Maronen-Mahlzeiten im Jahr?
+   - ✔ weniger als ein Zehntel der natürlichen Jahresdosis · ✘ mehr als zehnmal so viel wie die natürliche Jahresdosis · ✘ genau so viel wie die natürliche Jahresdosis
+3. Im **Handel** gilt ein Höchstwert von **600 Becquerel** je Kilo. **Selbst gesammelte** prüft niemand, und verkaufen darf man Gesammeltes ohne Erlaubnis nicht. Darum Wildpilze maßvoll essen, etwa **höchstens 250 g pro Woche**.
+   - Frage: Wer prüft deine selbst gesammelten Maronen auf Cäsium?
+   - ✔ niemand, darum isst du sie nur maßvoll · ✘ der Förster beim Verlassen des Waldes · ✘ das Gesundheitsamt, ganz von selbst
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: LGL Bayern „Radiocäsiumgehalt in Wildpilzen, Untersuchungsergebnisse 2025“; Bundesamt für Strahlenschutz, Pilzbericht (BfS-70/25: 1400 Bq/kg, etwa 12 000 Bq/kg 2002 bis 2004, Rechenbeispiel, 2,1 mSv, Grenzwert 600); Kreis Euskirchen „Informationen für Pilzsammelnde“ (nur Eigenbedarf, gewerbliches Sammeln verboten); LGL Bayern „Radioaktivität in Waldpilzen“.
+
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

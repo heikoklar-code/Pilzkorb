@@ -41,55 +41,55 @@ Quellen: t-online „Riesenschirmling: vom Sommer bis Spätherbst“; leinetal24
 Quellen: Planet Wissen „Giftig oder ungiftig?“ (kleine Exemplare mit festem Ring und glattem Stiel: höchste Vorsicht, Schirmlinge bis tödlich giftig); t-online (kleine Schirmlinge mit Amanitin, festem Ring); Utopia „Parasolpilz sammeln“ (Safranschirmling glatter Stiel, rötet; Gift-Riesenschirmling auf Kompost); DGfM „Giftpilze nach Taxa“ (2026: Garten-Safranschirmling, Magen-Darm-Beschwerden); Wikipedia „Fleischbräunlicher Schirmling“. ⚠ Die Einordnung des Gift-Riesenschirmlings als eigene Art ist unter Fachleuten umstritten. Für den Spieler gilt: rötende Schirmpilze mit glattem Stiel nicht essen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Anders als Steinpilz und Pfifferling lebt der Parasol **nicht mit Bäumen zusammen**. Er ist ein **Zersetzer** und baut abgestorbene Pflanzenreste ab. Darum steht er auch auf Wiesen, weit weg von Bäumen.
-   - Frage: Wovon lebt der Parasol?
-   - ✔ von abgestorbenen Pflanzenresten im Boden · ✘ von Zucker aus lebenden Baumwurzeln · ✘ vom Blut der Tiere
-2. Zersetzer wie der Parasol machen aus toten Pflanzen wieder **fruchtbaren Boden**. Ohne sie würde der Wald in seinem eigenen Laub ersticken.
-   - Frage: Welche Aufgabe haben Zersetzer-Pilze wie der Parasol?
-   - ✔ Sie machen aus toten Pflanzen wieder fruchtbaren Boden. · ✘ Sie fressen lebende Bäume auf. · ✘ Sie haben keine Aufgabe.
-3. **Gedüngte Gärten, Kompost und Straßenränder** sind der Lieblingsplatz der giftigen Doppelgänger. Ein „Parasol“ aus dem Garten oder vom Komposthaufen ist darum **besonders verdächtig**.
-   - Frage: Wo ist ein großer Schirmpilz besonders verdächtig?
-   - ✔ im Garten oder auf dem Komposthaufen · ✘ an einem ruhigen Waldrand · ✘ auf einer Waldlichtung
+1. Der Parasol ist ein **Zersetzer**: Er braucht **keinen Baum** als Partner, sondern baut **abgestorbene Pflanzenreste** ab und macht daraus wieder Boden. Darum steht er auch auf Wiesen.
+   - Frage: Warum kann der Parasol weit weg von Bäumen wachsen?
+   - ✔ weil er von toten Pflanzenresten lebt · ✘ weil er mit Gräsern Zucker tauscht · ✘ weil seine Wurzeln bis zum Wald reichen
+2. Beim **radioaktiven Cäsium** ist er sehr niedrig belastet: In Bayern wurden 2025 im Mittel **2 Becquerel** je Kilo gemessen, beim Maronenröhrling **158**.
+   - Frage: Wie stark ist der Parasol im Vergleich zur Marone mit Cäsium belastet?
+   - ✔ viel schwächer · ✘ ungefähr gleich · ✘ viel stärker
+3. Dafür reichert sein Hut **Schwermetalle** wie **Cadmium, Quecksilber und Blei** an, auch in wenig belasteten Gegenden. Forscher raten darum, Parasolhüte **nicht häufig** zu essen. Gelegentlich gilt als unbedenklich.
+   - Frage: Warum isst man Parasolhüte besser nur gelegentlich?
+   - ✔ weil sie Schwermetalle anreichern · ✘ weil sie viel Cäsium speichern · ✘ weil sie beim Braten Gift bilden
 
-Quellen: Wikipedia „Parasol“ (Folgezersetzer, Lichtungen und Wiesen); Bayerisches Landesamt für Umwelt „Ökologie und Schutz der Pilze“ (Zersetzer); Stadt Wien, Gesundheitsamt (problematische Safranschirmlinge vor allem in Gärten, auf Kompost und an gedüngten Stellen); Utopia „Parasolpilz: Wie du ihn sammelst und richtig zubereitest“.
+Quellen: Wikipedia „Parasol“ (Folgezersetzer, Lichtungen und Wiesen); Bayerisches Landesamt für Umwelt „Ökologie und Schutz der Pilze“; LGL Bayern, Untersuchungsergebnisse Radiocäsium 2025; Falandysz u. a., Studie zu Metallen in Macrolepiota procera (pmc.ncbi.nlm.nih.gov PMC5487902).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Man isst **nur den Hut**. Der Stiel ist **holzig und zäh** und wird abgedreht oder abgeschnitten.
-   - Frage: Welchen Teil des Parasols isst man?
-   - ✔ nur den Hut, der Stiel ist holzig · ✘ nur den Stiel · ✘ den Ring als Leckerbissen
-2. Ein Klassiker ist der **panierte Parasol** wie ein Schnitzel: Hut trocken putzen, nicht waschen, in Stücke teilen, salzen, in Mehl, Ei und Semmelbröseln wenden und **gut durchbraten**.
-   - Frage: Wie bereitet man einen Parasol klassisch zu?
-   - ✔ paniert wie ein Schnitzel und gut durchgebraten · ✘ roh in Scheiben aufs Brot · ✘ in Wasser eingeweicht über Nacht
-3. Die Hüte lassen sich in **Streifen trocknen**. Der Parasol ist sehr weich und verdirbt schnell, darum verarbeitet man ihn **am selben Tag**.
+1. Man brät **nur den Hut**, der Stiel ist **holzig und zäh**. Wegwerfen muss man ihn nicht: **Getrocknet und gemahlen** wird er zu **Pilzpulver** für Suppen und Soßen.
+   - Frage: Was machst du mit den zähen Parasol-Stielen?
+   - ✔ trocknen und zu Pilzpulver mahlen · ✘ roh in den Salat schneiden · ✘ wie Schnitzel panieren und braten
+2. Ein Klassiker ist der **panierte Hut** wie ein Schnitzel. Er muss **gut durchgebraten** sein, mindestens **15 Minuten**, denn roh macht er Magen und Darm Beschwerden.
+   - Frage: Wie lange gart man Parasol mindestens?
+   - ✔ etwa 15 Minuten · ✘ etwa 2 Minuten · ✘ gar nicht
+3. Der zarte Hut **verdirbt schnell**, darum verarbeitet man ihn **am selben Tag**. Für den Vorrat lässt er sich in **Streifen trocknen**.
    - Frage: Wann verarbeitest du gesammelte Parasole?
-   - ✔ am selben Tag, sie verderben schnell · ✘ erst nach einer Woche · ✘ wenn sie schwarz geworden sind
+   - ✔ am selben Tag · ✘ erst nach einer Woche · ✘ wenn sie dunkel geworden sind
 
-Quellen: t-online „Parasolpilz: Tipps zum Sammeln und Zubereiten“ (nur den Hut, Stiel holzig); Berliner Kurier „Riesenschirmpilze im Korb: Daraus lassen sich leckere Schnitzel zubereiten“ (putzen, Stiel entfernen, vierteln, panieren); gartenjournal.net „Parasolpilz einfrieren“; BfR (über Berliner Kurier: Pilze am selben Tag verarbeiten).
+Quellen: t-online „Parasolpilz: Tipps zum Sammeln und Zubereiten“ (nur den Hut); Utopia „Parasolpilz: Wie du ihn sammelst und richtig zubereitest“ (Stiel zu Pilzpulver, 15 Minuten, roh unverträglich); Berliner Kurier „Riesenschirmpilze im Korb“ (panieren, am selben Tag); gartenjournal.net „Parasolpilze trocknen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Ein Schirmpilz mit verschiebbarem Ring ist essbar.“** Das ist **nur die halbe Wahrheit**. Auch beim Parasol prüft man zusätzlich die **Größe** und den **genatterten Stiel**.
-   - Frage: Reicht der verschiebbare Ring allein, um einen Parasol sicher zu erkennen?
-   - ✔ Nein, auch Größe und genatterter Stiel müssen stimmen. · ✘ Ja, der Ring genügt immer. · ✘ Ja, bei allen Schirmpilzen.
-2. Viele Sammler sagen: **„Der Parasol hat keine giftigen Doppelgänger.“** Das ist ein **gefährlicher Irrtum**. Kleine Schirmlinge können tödlich sein, Safranschirmlinge und der Gift-Riesenschirmling machen schweres Bauchweh.
-   - Frage: Was gilt für den Satz „Der Parasol hat keine giftigen Doppelgänger“?
-   - ✔ Er ist falsch, es gibt giftige und sogar tödliche Doppelgänger. · ✘ Er stimmt immer. · ✘ Er stimmt, wenn der Pilz gut riecht.
-3. Ein bekannter Rat: Parasole **nicht waschen**, sondern trocken mit Pinsel oder Tuch putzen. Das stimmt: Der Hut saugt Wasser auf wie ein Schwamm und wird beim Braten matschig.
+1. Eine alte Regel sagt: **„Verschiebbarer Ring heißt essbar.“** Das ist nur die **halbe Wahrheit**. Man prüft zusätzlich **Größe** und **genatterten Stiel**. Kleine Schirmlinge bleiben immer stehen, manche sind **tödlich**.
+   - Frage: Reicht der verschiebbare Ring allein, um einen Parasol zu erkennen?
+   - ✔ Nein, Größe und Natterung müssen auch stimmen. · ✘ Ja, der Ring genügt bei jedem Schirmpilz. · ✘ Ja, wenn der Pilz außerdem gut riecht.
+2. **„Alles, was rötet, ist giftig“** stimmt so nicht: Bei den **Safranschirmlingen** gilt der **Garten-Safranschirmling** als giftig, andere gelten als essbar. Alle haben aber einen **glatten Stiel** und sind **kein Parasol**.
+   - Frage: Ein großer Schirmpilz rötet und hat einen glatten Stiel. Was weißt du?
+   - ✔ Er ist kein Parasol und bleibt stehen. · ✘ Er ist ein besonders reifer Parasol. · ✘ Er ist sicher tödlich giftig.
+3. Ein bekannter Rat: Parasole **nicht waschen**, sondern mit Bürste, Pinsel oder Tuch putzen. Das stimmt: Der Hut **saugt Wasser auf** wie ein Schwamm und wird beim Braten matschig.
    - Frage: Wie putzt man einen Parasol-Hut?
-   - ✔ trocken mit Pinsel oder Tuch · ✘ eine Stunde im Wasser einweichen · ✘ mit Spülmittel abschrubben
+   - ✔ trocken mit Bürste oder Tuch · ✘ eine Stunde im Wasser einweichen · ✘ mit Spülmittel abschrubben
 
-Quellen: Planet Wissen „Giftig oder ungiftig?“; t-online (fester Ring weist auf Doppelgänger hin); Utopia „Parasolpilz sammeln: Hier besteht Verwechslungsgefahr“; Berliner Kurier (Hüte nicht waschen, nur trocken putzen). Beigabe: In Italien heißt der junge Parasol „mazza di tamburo“, Trommelschlegel.
+Quellen: Planet Wissen „Giftig oder ungiftig?“; t-online (fester Ring weist auf Doppelgänger hin); Utopia „Parasolpilz: Wie du ihn sammelst“ (Garten-Safranschirmling giftig, andere Safranschirmlinge essbar, Stiel glatt; nicht waschen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Beim Ernten dreht man den Parasol vorsichtig heraus oder schneidet ihn ab und **lässt junge und sehr alte Pilze stehen**, damit sie Sporen verbreiten können.
-   - Frage: Welche Parasole lässt du stehen?
-   - ✔ ganz junge und sehr alte, damit sie Sporen verbreiten · ✘ keine, man nimmt immer alle · ✘ nur die schönsten
-2. Wer Neulingen den Parasol zeigt, lehrt die **drei Prüfungen**: groß, genattert, Ring verschiebbar. Und die Warnregel dazu: **kleine Schirmlinge nie sammeln**.
-   - Frage: Welche Warnregel gibst du Neulingen beim Parasol mit?
-   - ✔ kleine Schirmlinge nie sammeln · ✘ alle Schirmpilze sind essbar · ✘ je kleiner, desto zarter und sicherer
-3. Ist man unsicher, zeigt man den Fund einem **Pilzsachverständigen**. Bei Verdacht auf eine Vergiftung ruft man **sofort den Giftnotruf oder die 112** und hebt Pilzreste auf.
-   - Frage: Was tust du bei Verdacht auf eine Pilzvergiftung?
-   - ✔ sofort Giftnotruf oder 112 anrufen und Pilzreste aufheben · ✘ abwarten und viel Milch trinken · ✘ den Rest des Gerichts schnell aufessen
+1. Fachleute machen einen **Sporenabdruck**: Hut über Nacht auf Papier legen. Beim Parasol ist das Pulver **weiß bis blass**. Der giftige Doppelgänger **Chlorophyllum molybdites** hinterlässt **grünes** Pulver.
+   - Frage: Welche Farbe im Sporenabdruck spricht gegen einen Parasol?
+   - ✔ grün · ✘ weiß · ✘ blass cremefarben
+2. Die Zeichnung am Stiel hat eine Ursache: Die **Natterung** entsteht, weil die äußere Stielhaut **quer aufreißt**, wenn der Stiel wächst. Ein **großer** Pilz mit durchgehend glattem Stiel passt nicht zum Parasol.
+   - Frage: Wie entsteht die Natterung am Stiel?
+   - ✔ Die äußere Stielhaut reißt beim Wachsen quer auf. · ✘ Schnecken fressen Muster in die Stielhaut. · ✘ Herabfallende Sporen färben den Stiel.
+3. Kleine Schirmlinge wie der **Fleischbräunliche** enthalten **Amatoxine** wie der Knollenblätterpilz. Tückisch: Nach Erbrechen und Durchfall scheint es **besser** zu gehen, dann kommt der **Leberschaden**. Sofort 112 oder Giftnotruf.
+   - Frage: Was ist bei einer Amatoxin-Vergiftung besonders tückisch?
+   - ✔ Nach scheinbarer Besserung kommt der Leberschaden. · ✘ Sie heilt nach dem Erbrechen immer von selbst. · ✘ Sie wirkt nur, wenn man Alkohol dazu trinkt.
 
-Quellen: NABU „Auf geht’s in die Pilze“ (junge und alte Pilze stehen lassen); Planet Wissen; DGfM (Liste der Pilzsachverständigen); BfR „Pilze: Verwechslungen können tödlich enden“ (Pilzreste aufheben, Giftinformationszentrum).
+Quellen: 123pilzsuche.de Pilz-Glossar (Sporenabdruck, Natterung durch Aufreißen der äußeren Stielrinde); Wikipedia „Parasol“ (Sporenpulver weiß bis blass, Chlorophyllum molybdites grüne Sporen); DGfM „Giftpilze nach Taxa“ (2026); DocCheck Flexikon „Amatoxin-Syndrom“ (Besserung, danach Leber- und Nierenschaden).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

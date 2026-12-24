@@ -41,55 +41,55 @@ Quellen: Wikipedia „Krause Glucke“ (Stammgrund und Stümpfe von Nadelbäumen
 Quellen: Utopia „Krause Glucke zubereiten“ und gartenjournal.net (Verwechslung mit giftigen Korallen); Naturpark Sauerland Rothaargebirge, Steckbrief „Ziegenbart“; Zeitschrift für Pilzkunde 1931 (zobodat: Korallen makroskopisch meist nicht sicher bestimmbar, Bauchweh-Koralle); Wikipedia „Krause Glucke“ (Breitblättrige Glucke). ⚠ Die Quellen nennen als Baum der Breitblättrigen Glucke teils Buche und Pappel, teils Eiche. Sicher ist: Laubbaum.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Krause Glucke ist ein **Schwächeparasit**: Sie dringt über verletzte Wurzeln in das Kernholz der Kiefer ein und verursacht dort eine **Braunfäule**. Das Holz am Stammfuß wird morsch.
-   - Frage: Was macht die Krause Glucke mit der Kiefer?
-   - ✔ Sie lässt das Holz am Stammfuß von innen faulen. · ✘ Sie düngt die Kiefer und macht sie stärker. · ✘ Sie schützt die Kiefer vor dem Blitz.
-2. Für Förster ist sie darum ein **unliebsamer Baumschädiger**, für Sammler ein beliebter Speisepilz. Beides stimmt: In der Natur hat jeder Pilz seine Aufgabe.
-   - Frage: Wie sehen Förster die Krause Glucke?
-   - ✔ als Baumschädiger, der das Holz faulen lässt · ✘ als Schutz gegen Borkenkäfer · ✘ als Dünger für junge Bäume
-3. ⚠ Eine Kiefer mit Glucke am Fuß kann **innen morsch** sein. Bei Sturm ist Vorsicht unter solchen Bäumen geboten. Ob ein Baum noch sicher steht, kann nur ein Fachmann beurteilen.
-   - Frage: Was kann eine Krause Glucke am Stammfuß über die Kiefer verraten?
-   - ✔ Das Holz unten im Stamm kann morsch sein. · ✘ Der Baum ist besonders jung und gesund. · ✘ Der Baum trägt bald Äpfel.
+1. Die Krause Glucke ist ein **Schwächeparasit**: Sie dringt durch **Wunden an Wurzeln oder unterem Stamm** in die Kiefer ein und zersetzt dort das **Kernholz**, das innerste Holz des Stammes.
+   - Frage: Wie kommt die Krause Glucke in eine Kiefer?
+   - ✔ durch Wunden an Wurzeln oder unterem Stamm · ✘ durch die Nadeln hoch oben in der Krone · ✘ durch die Zapfen, die vom Baum fallen
+2. Sie erzeugt eine **Braunfäule**: Der Pilz baut den hellen Holzstoff (Zellulose) ab, der braune Holzstoff (**Lignin**) bleibt übrig. Das befallene Holz **riecht ähnlich wie Terpentin**.
+   - Frage: Was bleibt bei der Braunfäule der Krausen Glucke vom Holz übrig?
+   - ✔ vor allem der braune Holzstoff Lignin · ✘ vor allem die helle, feste Zellulose · ✘ gar nichts, der Stamm ist sofort hohl
+3. ⚠ Eine Kiefer mit Glucke am Fuß kann **unten innen morsch** sein, darum bei Sturm nicht darunter stehen. Der Pilz kann auch nach dem Fällen **mehrere Jahre im Stumpf** weiterleben und von dort neue Bäume befallen.
+   - Frage: Was kann die Krause Glucke tun, wenn die Kiefer schon gefällt ist?
+   - ✔ jahrelang im Stumpf leben und neue Bäume befallen · ✘ sofort absterben, weil sie frisches Laub braucht · ✘ den Stumpf wieder zu einem Baum austreiben lassen
 
-Quellen: Wikipedia „Krause Glucke“ (dringt über Wurzelverletzungen ins Kernholz ein, intensive Braunfäule; in Kiefernforsten Ostdeutschlands unliebsamer Baumschädiger und beliebter Speisepilz); Zeitschrift für Pilzkunde 1929 (zobodat: parasitischer Wurzelpilz an älteren Föhren). ⚠ Der Hinweis zur Standsicherheit folgt aus der Braunfäule am Stammfuß, eine eigene Quelle dazu habe ich nicht gefunden.
+Quellen: Wikipedia „Krause Glucke“ (Eindringen über Wurzel- und Stammverletzungen, Braunfäule im Kernholz, Lignin wird nicht abgebaut, Terpentingeruch, mehrere Jahre in Stümpfen, Neuinfektion). ⚠ Der Hinweis zur Standsicherheit folgt aus der Fäule am Stammfuß, eine eigene Quelle dazu habe ich nicht gefunden.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Zwischen den Lappen sitzen oft **Sand, Erde und Kiefernnadeln**. Man schneidet die Glucke in Stücke und putzt sie gründlich, zum Beispiel mit kurzem **Einweichen** in Wasser und Abspülen.
-   - Frage: Was ist die größte Mühe beim Putzen der Krausen Glucke?
-   - ✔ Sand und Nadeln zwischen den Lappen entfernen · ✘ die Röhren abziehen · ✘ den giftigen Ring abschneiden
-2. Kurz in kochendem Wasser **überbrühen** macht sie elastischer, dann **bricht sie beim Putzen weniger**. Danach wird sie gut durchgegart, mindestens 15 Minuten wie alle Wildpilze.
-   - Frage: Warum brüht man die Krause Glucke kurz in kochendem Wasser?
-   - ✔ Sie wird elastischer und bricht beim Putzen weniger. · ✘ Damit sie giftig wird. · ✘ Damit sie wieder wächst.
-3. Sie lässt sich gut **trocknen**, im Dörrgerät bei etwa **40 bis 50 °C**. Zum **Einfrieren** wird sie vorher kurz blanchiert, gut abgetrocknet und dann eingefroren.
-   - Frage: Wie macht man die Krause Glucke haltbar?
-   - ✔ bei 40 bis 50 °C trocknen oder blanchiert einfrieren · ✘ roh und nass monatelang in den Kühlschrank legen · ✘ in der prallen Sonne auf dem Auto trocknen
+1. Zwischen den Lappen sitzen **Sand, Erde und Nadeln**. Bewährt: in **2 bis 3 cm dicke Scheiben** schneiden und wässern, oder kurz in kochendes Wasser tauchen. Das Überbrühen macht sie elastischer, sie **bricht dann weniger**.
+   - Frage: Wie bekommst du eine sandige Krause Glucke sauber, ohne dass sie zerbröselt?
+   - ✔ in Scheiben wässern oder kurz überbrühen · ✘ trocken mit der Drahtbürste abschrubben · ✘ einen Tag lang im Mixer mit Wasser rühren
+2. Sie **bleibt beim Kochen bissfest** und hält sich geschnitten im Kühlschrank länger als viele andere Pilze, nach Angaben etwa **eine Woche**. Vor dem Essen wird sie trotzdem gut durchgegart, **mindestens 15 Minuten**.
+   - Frage: Welche Eigenschaft macht die Krause Glucke in der Küche besonders?
+   - ✔ Sie bleibt bissfest und hält länger als viele Pilze. · ✘ Sie zerfällt sofort zu Brei und dickt so Soßen an. · ✘ Sie kann roh gegessen werden und muss nie in den Topf.
+3. Für den Vorrat lässt sie sich bei etwa **40 bis 50 °C trocknen** oder kurz blanchiert **einfrieren**. Getrocknete Stücke eignen sich gut für **Soßen**.
+   - Frage: Wie machst du eine große Krause Glucke haltbar?
+   - ✔ bei 40 bis 50 °C trocknen oder blanchiert einfrieren · ✘ roh und nass in einer Plastiktüte aufbewahren · ✘ bei 200 °C im Ofen so lange rösten, bis sie schwarz ist
 
-Quellen: gartenjournal.net „Krause Glucke putzen“ und „Krause Glucke trocknen oder einfrieren“; Utopia „Krause Glucke zubereiten: So fällt sie dir nicht auseinander“ (Überbrühen); Stuttgarter Zeitung „Krause Glucke putzen“; Bundeszentrum für Ernährung „Wildpilze“ (gut durchgaren).
+Quellen: Wikipedia „Krause Glucke“ (Scheiben 2 bis 3 cm wässern oder kurz in kochendes Wasser tauchen, bleibt bissfest, hält eine Woche oder länger im Kühlschrank, getrocknet für Soßen); Utopia „Krause Glucke zubereiten“ (Überbrühen); gartenjournal.net „Krause Glucke trocknen oder einfrieren“; Bundeszentrum für Ernährung „Wildpilze“ (mindestens 15 Minuten garen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Sammler nehmen nur **junge, feste und helle** Glucken. Das stimmt: Ältere Glucken können **bitter** schmecken, weiche oder schimmelige bleiben stehen. Nach dem **ersten Frost** wird sie schnell ungenießbar.
+1. Alte Sammler nehmen nur **junge, feste und helle** Glucken. Das stimmt: Ältere können **bitter** schmecken, weiche oder schimmelige bleiben stehen, und nach dem **ersten Frost** wird nicht mehr gesammelt.
    - Frage: Welche Krausen Glucken nimmst du mit?
-   - ✔ junge, feste und helle · ✘ alte, weiche und schimmelige · ✘ nur solche nach starkem Frost
-2. Ein alter Sammler-Rat lautet: **Die Glucke abschneiden und den Grund am Stamm stehen lassen**, dann kommt sie wieder. Richtig daran ist: Sie erscheint oft jahrelang an derselben Kiefer. ⚠ Dass sie im selben Herbst nachwächst, ist nicht belegt. Schonend abschneiden ist aber immer gut.
-   - Frage: Was ist am Rat „abschneiden und den Grund stehen lassen“ sicher richtig?
-   - ✔ Sie erscheint oft jahrelang an derselben Kiefer. · ✘ Sie wächst garantiert in einer Woche nach. · ✘ Der Grund am Stamm ist giftig.
-3. Eine Glucke von mehreren Kilo ist verlockend. Nach altem Grundsatz nimmt man aber **nur so viel, wie man braucht und verarbeiten kann**. Den Rest lässt man stehen oder teilt ihn mit anderen, denn Pilze verderben schnell.
-   - Frage: Was machst du mit einer riesigen Glucke, die du nicht ganz verarbeiten kannst?
-   - ✔ nur so viel nehmen, wie man verarbeiten kann · ✘ alles mitnehmen und den Rest wegwerfen · ✘ in einer Plastiktüte wochenlang lagern
+   - ✔ junge, feste und helle · ✘ alte, weiche und dunkle · ✘ nur durchgefrorene
+2. Ein alter Rat lautet: **Abschneiden und den Grund stehen lassen**, dann kommt sie wieder. Richtig daran: Sie erscheint oft **jahrelang an derselben Stelle**. ⚠ Dass sie im selben Herbst nachwächst, ist nicht belegt.
+   - Frage: Was ist am Rat „abschneiden und den Grund stehen lassen“ belegt?
+   - ✔ Sie erscheint oft jahrelang an derselben Stelle. · ✘ Sie wächst sicher nach einer Woche wieder nach. · ✘ Der stehen gelassene Grund heilt die kranke Kiefer.
+3. Die Glucke wird oft als **Heilpilz** angepriesen. Geprüft: Sie enthält viel **Beta-Glucan** (ein Ballaststoff), doch die Wirkungen stammen fast nur aus **Versuchen an Tieren und Zellen**. Beim Menschen ist das nicht belegt.
+   - Frage: Wie gut ist belegt, dass die Krause Glucke als Heilpilz wirkt?
+   - ✔ kaum: fast nur Versuche an Tieren und Zellen · ✘ sehr gut: viele große Studien an Menschen · ✘ gar nicht geprüft: niemand hat sie je untersucht
 
-Quellen: heidelberg24 „Deutschlands verrücktester Speisepilz hat Saison: Darum lieben alle die Fette Henne“ (junge, feste, helle Pilze; nach dem ersten Frost nicht mehr sammeln; am Strunk abschneiden); selbst.de (ältere Pilze bitter); Wikipedia „Krause Glucke“ (mehrere Jahre an fast gleicher Stelle); NABU „Auf geht’s in die Pilze“ (nur für den eigenen Bedarf, schonend ernten). ⚠ Dass die Glucke nach dem Abschneiden im selben Jahr nachwächst, fand ich in keiner verlässlichen Quelle. Beigabe: Volksnamen sind Fette Henne und, mancherorts, Bärenschädel.
+Quellen: heidelberg24 „Deutschlands verrücktester Speisepilz hat Saison“ (junge, feste, helle Pilze; kein Sammeln nach Frost); selbst.de (ältere Pilze bitter); Wikipedia „Krause Glucke“ (mehrere Jahre an fast gleicher Stelle); Übersichtsarbeit über Sparassis crispa (2013, pmc.ncbi.nlm.nih.gov PMC3613060: Beta-Glucan, Wirkungen vor allem in Tier- und Zellversuchen, klinische Studien fehlen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Beim Ernten schneidet man die Glucke mit dem Messer **dicht am Stamm ab**. Man reißt sie nicht heraus und **verletzt die Rinde und Wurzeln nicht**.
-   - Frage: Wie erntest du eine Krause Glucke?
-   - ✔ mit dem Messer abschneiden, Rinde und Wurzeln nicht verletzen · ✘ mit einer Axt aus dem Stamm schlagen · ✘ mit beiden Händen herausreißen
-2. In **Naturschutzgebieten und Nationalparks** ist Pilzesammeln meist ganz verboten. Auch sonst gilt: nur geringe Mengen für den eigenen Bedarf.
-   - Frage: Darfst du in einem Naturschutzgebiet eine Glucke ernten?
-   - ✔ meist nein, dort ist Sammeln verboten · ✘ ja, dort sogar besonders viele · ✘ ja, wenn man sie verkauft
-3. Wer eine Glucken-Kiefer kennt, kann Kindern dort zeigen, dass Pilze **mit Bäumen leben**, manche als Partner, manche als Schmarotzer. So lernen sie, dass jeder Pilz im Wald eine Aufgabe hat.
-   - Frage: Was kann man Kindern an der Krausen Glucke gut zeigen?
-   - ✔ dass manche Pilze von Bäumen leben und deren Holz zersetzen · ✘ dass alle Pilze auf Steinen wachsen · ✘ dass Pilze Pflanzen mit Blättern sind
+1. Fachleute prüfen auch das **Sporenpulver**, den feinen Staub aus den Vermehrungszellen: Bei der Krausen Glucke ist es **blass gelblich** (cremefarben). Die einzelnen Sporen sind glatt, oval und nur etwa **5 tausendstel Millimeter** lang.
+   - Frage: Welche Farbe hat das Sporenpulver der Krausen Glucke?
+   - ✔ blass gelblich bis cremefarben · ✘ schokoladenbraun bis schwarz · ✘ rosarot bis fleischfarben
+2. Die seltene **Breitblättrige Glucke** hat aufrechtere, breite Lappen, oft mit **Farbzonen** wie Streifen. Unter dem Mikroskop fehlen ihr die kleinen Brücken zwischen den Pilzzellen (**Schnallen**), die die Krause Glucke hat. Sie soll **geschont** werden.
+   - Frage: Was tust du mit einer Glucke mit breiten, gestreiften Lappen?
+   - ✔ stehen lassen, sie ist selten und schonenswert · ✘ mitnehmen, sie ist die häufigere der beiden · ✘ zertreten, denn sie ist tödlich giftig für Bäume
+3. Erntet man, dann mit dem Messer **dicht am Grund**, ohne Rinde und Wurzeln zu verletzen, denn frische Wunden sind Eintrittstore für Pilze. In **Naturschutzgebieten** ist Sammeln meist ganz verboten, sonst gilt: nur für den **eigenen Bedarf**.
+   - Frage: Warum verletzt du beim Ernten Rinde und Wurzeln nicht?
+   - ✔ weil Wunden Eintrittstore für Pilze sind · ✘ weil die Kiefer sonst keine Zapfen trägt · ✘ weil verletzte Rinde die Glucke giftig macht
 
-Quellen: NABU „Auf geht’s in die Pilze“ (abschneiden, Myzel schonen); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); Bundesnaturschutzgesetz § 39 (geringe Mengen für den eigenen Bedarf); Wikipedia „Krause Glucke“.
+Quellen: Wikipedia „Krause Glucke“ (Sporen 5 bis 6 × 4 bis 4,5 µm, glatt, Sporenpulver blass gelblich); Zeitschrift „Boletus“ 19, S. 69 (zobodat: Breitblättrige Glucke, breitere aufrechtere Äste, oft gezont, ohne Schnallen, gefährdet, schonen); NABU „Auf geht’s in die Pilze“ (abschneiden, schonend ernten); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); Bundesnaturschutzgesetz § 39.
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

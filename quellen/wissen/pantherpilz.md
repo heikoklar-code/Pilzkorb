@@ -41,55 +41,55 @@ Quellen: BfR „Risiko Pilze“ (Laub- und Nadelwälder, Sandböden bevorzugt); 
 Quellen: BfR „Risiko Pilze“ (Perlpilz: kein rosa verfärbendes Fleisch beim Pantherpilz, Manschette ungerieft; Pantherpilz: Hutrand gerieft, deutlich abgesetzte Knolle); Wikipedia „Pantherpilz“ („Bergsteigersöckchen“, Flocken bei Regen abgewaschen); quellen/wissen/knollenblaetterpilz.md (Pilz ganz herausdrehen, dort geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Gifte heißen **Ibotensäure** und **Muscimol**. Sie wirken zuerst auf die **Nerven**: Rausch, Unruhe, Verwirrtheit, Halluzinationen und Krämpfe, im schlimmsten Fall **Atemstillstand**.
-   - Frage: Worauf wirkt das Gift des Pantherpilzes zuerst?
-   - ✔ auf die Nerven, mit Rausch, Verwirrtheit und Krämpfen · ✘ nur auf die Haut, mit Ausschlag und starkem Jucken · ✘ nur auf die Zähne, mit Verfärbungen und Zahnschmerzen
-2. Die Beschwerden kommen **schnell**, meist nach **einer halben bis zwei Stunden**. Ein schwer Vergifteter kann **ins Koma** fallen, das bis zu einem Tag dauern kann.
-   - Frage: Wann zeigen sich die Beschwerden nach dem Essen von Pantherpilzen?
-   - ✔ meist nach einer halben bis zwei Stunden · ✘ erst nach zwei Wochen · ✘ nie, er ist harmlos
-3. Der **Giftgehalt schwankt stark**, je nach Standort und Wetter. Man kann also nie wissen, wie viel Gift in einem Pilz steckt.
-   - Frage: Kann man vorher wissen, wie viel Gift ein Pantherpilz enthält?
-   - ✔ Nein, der Giftgehalt schwankt stark. · ✘ Ja, kleine Pilze sind immer harmlos. · ✘ Ja, man sieht es an der Farbe.
+1. Seine zwei Hauptgifte wirken auf die **Nerven** und in entgegengesetzte Richtungen: **Ibotensäure** regt an, **Muscimol** dämpft. Darum wechseln Vergiftete zwischen **Unruhe, Halluzinationen** und tiefer Benommenheit.
+   - Frage: Warum schwanken Vergiftete zwischen Unruhe und Benommenheit?
+   - ✔ weil ein Gift anregt und das andere dämpft · ✘ weil das Gift nur alle zwei Tage wirkt · ✘ weil es nur auf Magen und Darm wirkt
+2. Die Beschwerden beginnen meist nach **30 Minuten bis 2 Stunden**, sind nach **2 bis 3 Stunden** am stärksten und klingen oft nach **10 bis 15 Stunden** ab. Danach kann ein **komaartiger Schlaf** bis 24 Stunden folgen.
+   - Frage: Wann ist die Pantherpilz-Vergiftung meist am stärksten?
+   - ✔ nach etwa 2 bis 3 Stunden · ✘ nach etwa 2 bis 3 Tagen · ✘ nach etwa 2 bis 3 Wochen
+3. Der **Giftgehalt schwankt stark**. Von der Größe oder Farbe eines Pilzes kann man nie auf die Giftmenge schließen. Im schlimmsten Fall drohen **Krämpfe und Atemstillstand**.
+   - Frage: Kann man einem Pantherpilz ansehen, wie viel Gift er enthält?
+   - ✔ Nein, der Giftgehalt schwankt stark. · ✘ Ja, kleine Pilze sind immer harmlos. · ✘ Ja, je heller der Hut, desto weniger Gift.
 
-Quellen: BfR „Risiko Pilze“ (Ibotensäure, Muscimol, stark schwankender Giftgehalt, Latenz 30 Minuten bis zwei Stunden, Pantherina-Syndrom: Rausch, Unruhe, Halluzinationen, Krämpfe bis Atemstillstand); Tox Info Suisse, Merkblatt „Pantherina-Syndrom“ (Koma bis 24 Stunden); Wikipedia „Pantherpilz“ (Symptome nach ein bis zwei Stunden).
+Quellen: Tox Info Suisse, Merkblatt „Pantherina-Syndrom“ (Ibotensäure wirkt auf Glutamat-, Muscimol auf GABA-Rezeptoren; Beginn, Höhepunkt, Dauer, komaartiger Schlaf); BfR „Risiko Pilze“ (schwankender Giftgehalt, Latenz, Krämpfe bis Atemstillstand).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Bei Verdacht auf eine Pantherpilz-Vergiftung: **sofort die 112** oder den **Giftnotruf** anrufen. Die Vergiftung braucht **sofort ärztliche Behandlung**.
-   - Frage: Jemand ist nach einem Pilzessen verwirrt und unruhig. Was tust du?
-   - ✔ sofort die 112 oder den Giftnotruf anrufen · ✘ ihn ausschlafen lassen · ✘ ihm starken Kaffee geben
-2. Vergiftete können **verwirrt** sein, stürzen oder Krämpfe bekommen. Man lässt sie **nie allein**, bis Hilfe da ist.
-   - Frage: Warum lässt du einen Menschen mit Pantherpilz-Vergiftung nicht allein?
-   - ✔ weil er verwirrt sein, stürzen oder Krämpfe bekommen kann · ✘ weil er sonst den Rest aufisst · ✘ gar nicht, er braucht Ruhe allein
-3. **Alle, die mitgegessen haben**, müssen zum Arzt. **Pilzreste, Putzabfälle und Erbrochenes** nimmt man mit, damit Fachleute den Pilz bestimmen können.
-   - Frage: Was nimmst du bei einer Pilzvergiftung mit ins Krankenhaus?
-   - ✔ Pilzreste, Putzabfälle und Erbrochenes · ✘ nichts, das ist eklig · ✘ nur das Kochbuch
+1. Bei Verdacht sofort die **112** oder den **Giftnotruf** anrufen, nicht auf Beschwerden warten. **Alle, die mitgegessen haben**, gehören zum Arzt. Kein Erbrechen selbst auslösen und **keine Milch** geben.
+   - Frage: Was tust du sofort bei Verdacht auf eine Pantherpilz-Vergiftung?
+   - ✔ 112 oder Giftnotruf anrufen, keine Milch geben · ✘ viel Milch geben und erst einmal abwarten · ✘ Salzwasser geben, bis die Person erbricht
+2. Vergiftete können **toben, stürzen oder krampfen**: **nie allein lassen**. Ein **Gegengift gibt es nicht**, Ärzte behandeln die Beschwerden. Aktivkohle geben sie Erregten nicht, weil diese sich leicht **verschlucken**.
+   - Frage: Warum bekommt ein stark erregter Vergifteter keine Aktivkohle aus der Hausapotheke?
+   - ✔ weil er sich dabei leicht verschlucken kann · ✘ weil Kohle das Gift viel stärker macht · ✘ weil Kohle nur bei Fieber wirken kann
+3. **Pilzreste, Putzabfälle und Erbrochenes** mitnehmen, damit Fachleute den Pilz bestimmen. Nach dem Schlaf fehlt Betroffenen oft die **Erinnerung**, darum sollte jemand aufschreiben, **was wann gegessen** wurde.
+   - Frage: Warum schreibt ein Helfer auf, was wann gegessen wurde?
+   - ✔ weil Betroffene sich später oft nicht erinnern · ✘ weil das Gift erst nach Wochen wirken kann · ✘ weil Ärzte sonst gar nicht behandeln dürfen
 
-Quellen: BfR „Risiko Pilze“ (sofortige ärztliche Behandlung, Krämpfe, Atemstillstand); BfR „Pilze: Verwechslungen können tödlich enden“ (2026, Pilzreste aufheben, Giftinformationszentrum); Tox Info Suisse, Merkblatt „Pantherina-Syndrom“ (Delir, Ataxie, Krämpfe).
+Quellen: BfR „Risiko Pilze“ (Arzt oder Giftinformationszentrum, alle Mitesser, Reste aufheben, keine Milch, kein selbst ausgelöstes Erbrechen); Tox Info Suisse, Merkblatt „Pantherina-Syndrom“ (kein Gegenmittel gegen Muscimol, Aktivkohle bei Erregten nicht wegen Verschluckgefahr, Gedächtnislücke).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Manche halten Pantherpilz und Fliegenpilz für ein **Rauschmittel**. Das ist **lebensgefährlich**: Der Giftgehalt schwankt stark, und die Vergiftung kann mit Krämpfen und Atemstillstand enden.
+1. Manche halten Pantherpilz und Fliegenpilz für ein **Rauschmittel**. Das ist **lebensgefährlich**: Die Giftmenge ist unbekannt, und die Vergiftung kann mit Krämpfen und Atemstillstand enden.
    - Frage: Warum ist es lebensgefährlich, Pantherpilze als Rauschmittel zu nehmen?
-   - ✔ Der Giftgehalt schwankt stark, es drohen Krämpfe und Atemstillstand. · ✘ Gar nicht, er ist ein harmloses Naturmittel. · ✘ Nur wenn man ihn roh isst.
-2. Ein alter Glaube sagt, **Trocknen** mache Giftpilze harmlos. Beim Pantherpilz stimmt das nicht: Beim Trocknen wird aus der Ibotensäure sogar das **noch giftigere Muscimol**.
+   - ✔ Die Giftmenge ist unbekannt, es droht Atemstillstand. · ✘ Gar nicht, er ist ein mildes Naturmittel. · ✘ Nur, wenn man dazu keinen Alkohol trinkt.
+2. Ein alter Glaube sagt, **Trocknen** mache Giftpilze harmlos. Beim Pantherpilz falsch: Beim Trocknen wird aus Ibotensäure **Muscimol**, das stark auf die Nerven wirkt.
    - Frage: Wird ein Pantherpilz durch Trocknen harmlos?
-   - ✔ Nein, beim Trocknen entsteht sogar noch giftigeres Muscimol. · ✘ Ja, getrocknet ist er ein Gewürz. · ✘ Ja, nach drei Tagen in der Sonne.
-3. Sein alter Name ist **„Brauner Knollenblätterpilz“**. Der Name warnt richtig: Braune Wulstlinge mit Flocken und Knolle sind **für Anfänger tabu**, wie alle Knollenblätterpilze.
-   - Frage: Was sagt der alte Name „Brauner Knollenblätterpilz“ über den Pantherpilz?
-   - ✔ Er ist gefährlich, für Anfänger tabu wie alle Knollenblätterpilze. · ✘ Er ist ein brauner Speisepilz. · ✘ Er wächst nur auf Knollen im Acker.
+   - ✔ Nein, dabei entsteht das Nervengift Muscimol. · ✘ Ja, getrocknet ist er ein Gewürz. · ✘ Ja, nach drei Tagen an der Sonne.
+3. **„Er riecht angenehm, also ist er gut“** ist ein Irrtum. Pantherpilz und der essbare **Graue Wulstling** riechen beide leicht nach **Rettich**. Am Geruch kann man sie nicht sicher trennen.
+   - Frage: Hilft der Rettichgeruch, den Pantherpilz sicher zu erkennen?
+   - ✔ Nein, auch der Graue Wulstling riecht so. · ✘ Ja, kein anderer Pilz riecht nach Rettich. · ✘ Ja, essbare Wulstlinge riechen immer nach Anis.
 
-Quellen: BfR „Risiko Pilze“ (Name „Knollenblätterpilz, Brauner“, das giftigere Muscimol aus der Ibotensäure entstanden, stark schwankender Giftgehalt); Wikipedia „Pantherpilz“ (Muscimol entsteht bei längerer Trocknung, Koma oder Tod durch Atemlähmung); Tox Info Suisse, Merkblatt „Pantherina-Syndrom“.
+Quellen: BfR „Risiko Pilze“ (schwankender Giftgehalt, Muscimol aus Ibotensäure, rettichartiger Geruch); Wikipedia „Pantherpilz“ (Muscimol entsteht beim Trocknen); Wikipedia „Grauer Wulstling“ (Geruch nach Rübe oder Rettich).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Auch der Pantherpilz ist ein **Partner der Waldbäume**. Giftpilze lässt man **stehen** und zertritt sie nicht.
-   - Frage: Was machst du mit einem Pantherpilz im Wald?
-   - ✔ stehen lassen, er ist Partner der Bäume · ✘ zertreten, damit niemand ihn isst · ✘ mitnehmen und verschenken
-2. Wer Perlpilze sammelt, **warnt andere** vor dem Pantherpilz. Ein Speisepilz wird **immer mit seinem Doppelgänger** erklärt, besonders für Kinder und Gäste.
-   - Frage: Wen warnst du vor dem Pantherpilz?
-   - ✔ alle, die Perlpilze sammeln wollen, auch Kinder und Gäste · ✘ niemanden, das weiß jeder · ✘ nur den Förster
-3. **Handy-Apps** verwechseln Perlpilz und Pantherpilz leicht. Sicher lernt man Wulstlinge nur bei **Pilzwanderungen** mit geprüften Pilzsachverständigen.
-   - Frage: Wie lernt man Perlpilz und Pantherpilz sicher zu unterscheiden?
-   - ✔ bei einer Pilzwanderung mit einem Pilzsachverständigen · ✘ mit einer Handy-App · ✘ durch Probieren kleiner Stücke
+1. Gefährlich ähnlich ist der **Graue Wulstling**: Er hat eine **geriefte** Manschette und graue Töne. Der Pantherpilz hat eine **glatte, tiefer sitzende** Manschette, einen meist **gerieften Hutrand** und eine Knolle mit **wulstigem Rand**.
+   - Frage: Welche Manschette spricht für den Grauen Wulstling und gegen den Pantherpilz?
+   - ✔ eine deutlich geriefte · ✘ eine völlig glatte, tiefe · ✘ gar keine Manschette
+2. Fachleute prüfen die Sporen mit **Jodlösung**. Die Sporen des Pantherpilzes **bleiben ungefärbt**, die von Perlpilz und Grauem Wulstling **färben sich blau** (man nennt das amyloid).
+   - Frage: Wie reagieren die Sporen des Pantherpilzes auf Jodlösung?
+   - ✔ Sie bleiben ungefärbt. · ✘ Sie werden tiefblau. · ✘ Sie werden leuchtend rot.
+3. Das **Sporenpulver** aller drei ist **weiß**. Die Farbe auf dem Papier hilft hier also nicht. Sie trennt nur von Pilzen mit dunklem Sporenpulver, zum Beispiel vom **Champignon**.
+   - Frage: Hilft ein Sporenabdruck, Pantherpilz und Perlpilz zu unterscheiden?
+   - ✔ Nein, beide haben weißes Sporenpulver. · ✘ Ja, der Pantherpilz sport schwarz. · ✘ Ja, der Perlpilz sport dunkelbraun.
 
-Quellen: Wikipedia „Pantherpilz“ (Mykorrhizapartner); heidelberg24 „Pilzexperte warnt“ (Apps unsicher, Perlpilz und Pantherpilz); DGfM (Pilzsachverständige, Lehrwanderungen); quellen/wissen/fliegenpilz.md (dort geprüft).
+Quellen: Wikipedia „Grauer Wulstling“ (geriefte Manschette, Vergleich mit Pantherpilz, Sporen weiß und amyloid); Wikipedia „Pantherpilz“ (Sporen inamyloid, Knollenrand, gerieften Hutrand); Wikipedia „Perlpilz“ (Sporenpulver weiß, amyloid).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

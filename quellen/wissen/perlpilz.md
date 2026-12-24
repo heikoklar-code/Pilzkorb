@@ -41,55 +41,55 @@ Quellen: BfR „Risiko Pilze“ (Vorkommen Juni bis Oktober im Laub- und Nadelwa
 Quellen: BfR „Risiko Pilze“ (Pantherpilz: kein rosa verfärbendes Fleisch, Manschette ungerieft, Hutrand gerieft, deutlich abgesetzte Knolle; Perlpilz: Knolle geht allmählich in den Stiel über); Wikipedia „Pantherpilz“ (Knolle mit abgesetztem Rand, „Bergsteigersöckchen“, rötet nicht); Wikipedia „Perlpilz“ (Verwechslung mit Pantherpilz und Grauem Wulstling).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Roh enthält der Perlpilz **Gifte, die rote Blutkörperchen schädigen**, und Stoffe, die Magen und Darm reizen. Diese Gifte sind **nicht hitzefest**: Gründliches Garen zerstört sie.
+1. Roh enthält der Perlpilz **Hämolysine**, das sind Stoffe, die **rote Blutkörperchen zerstören**, dazu Stoffe gegen Magen und Darm. Sie sind **nicht hitzefest**: Gründliches Garen zerstört sie.
    - Frage: Warum muss der Perlpilz gut gegart werden?
-   - ✔ weil Hitze seine Gifte zerstört, die roh das Blut und den Darm schädigen · ✘ weil er roh zu hart zum Kauen ist · ✘ weil er sonst seine Farbe verliert
-2. Bei Regen werden die Flocken vom Hut **abgewaschen**. Dann fehlt ein wichtiges Merkmal. Ein Wulstling ohne Flocken ist darum **nicht sicher bestimmbar**.
-   - Frage: Was passiert bei Regen mit den Flocken auf dem Hut?
-   - ✔ Sie werden abgewaschen, dann fehlt ein Merkmal. · ✘ Sie werden größer und röter. · ✘ Sie färben sich blau.
-3. Perlpilze sind sehr oft **von Maden befallen**. Die Gänge färben sich weinrot, das hilft beim Erkennen. Stark madige Pilze bleiben aber im Wald.
-   - Frage: Was machst du mit einem stark madigen Perlpilz?
-   - ✔ im Wald stehen lassen · ✘ trotzdem kochen, Maden machen ihn würziger · ✘ in der Tüte nach Hause tragen
+   - ✔ Hitze zerstört seine blut- und darmschädigenden Stoffe. · ✘ Roh ist er zu hart, um ihn zu kauen. · ✘ Erst Hitze gibt ihm die rote Farbe.
+2. Er ist sehr oft **madig**: Die Larven kleiner Pilzmücken hinterlassen **weinrote Gänge**. Das hilft beim Erkennen, stark befallene Pilze bleiben aber im Wald.
+   - Frage: Was verraten die Gänge der Maden im Perlpilz?
+   - ✔ Sie färben sich weinrot und zeigen das Röten. · ✘ Sie färben sich blau und zeigen Gift an. · ✘ Sie bleiben weiß, das ist typisch für ihn.
+3. Bei Regen werden die **Flocken** vom Hut **abgewaschen**. Dann fehlt ein Merkmal, und ein Pantherpilz ohne Flocken sieht noch unscheinbarer aus. Solche Wulstlinge bleiben stehen.
+   - Frage: Was tust du mit einem braunen Wulstling, dem der Regen die Flocken genommen hat?
+   - ✔ stehen lassen, ein Merkmal fehlt · ✘ mitnehmen, ohne Flocken ist er harmlos · ✘ mitnehmen, denn er ist sicher ein Perlpilz
 
-Quellen: Wikipedia „Perlpilz“ (roh hitzeempfindliche Magen-Darm-Gifte und Hämolysine, oft von Maden befallen, Madengänge weinrot); Wikipedia „Pantherpilz“ (Flocken werden bei Regen leicht abgewaschen); quellen/wissen/steinpilz.md (madige Pilze stehen lassen, dort geprüft).
+Quellen: Wikipedia „Perlpilz“ (hitzeempfindliche Magen-Darm-Gifte und Hämolysine, Madengänge weinrot); Wikipedia „Pantherpilz“ (Flocken werden bei Regen abgewaschen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Perlpilze werden nie roh gegessen, auch nicht im Salat. Sie werden **mindestens 15 Minuten** gut **durchgegart**.
+1. Perlpilze werden **nie roh** und nie nur kurz angebraten gegessen. Sie werden **mindestens 15 Minuten** durchgegart, sonst drohen Beschwerden.
    - Frage: Wie lange gart man Perlpilze mindestens?
-   - ✔ mindestens 15 Minuten · ✘ eine Minute · ✘ gar nicht, roh im Salat
-2. Beim Putzen zieht man die **Huthaut ab** und entfernt die **Manschette**. So kommen auch keine Erde und keine Flocken mit ins Essen.
-   - Frage: Was entfernt man beim Putzen eines Perlpilzes?
-   - ✔ die Huthaut und die Manschette · ✘ nur die Lamellen · ✘ gar nichts
-3. Jeder Perlpilz wird **einzeln geprüft**, bevor er zu anderen Pilzen kommt. Ein einziger Pantherpilz im Topf kann eine **schwere Vergiftung** auslösen.
-   - Frage: Warum wird jeder Perlpilz einzeln geprüft?
-   - ✔ weil ein einziger Pantherpilz im Topf schwer vergiften kann · ✘ damit alle gleich groß sind · ✘ weil Perlpilze sonst zusammenkleben
+   - ✔ mindestens 15 Minuten · ✘ etwa 3 Minuten · ✘ gar nicht, roh im Salat
+2. Beim Putzen zieht man die **Huthaut ab** und entfernt die **Manschette**. Aber erst **nach dem Bestimmen**: Huthaut, Flocken und Manschette sind **Erkennungsmerkmale**.
+   - Frage: Wann ziehst du beim Perlpilz die Huthaut ab?
+   - ✔ erst wenn er sicher bestimmt ist · ✘ schon im Wald vor dem Bestimmen · ✘ gar nicht, sie muss mit in den Topf
+3. Wer Pilze prüfen lassen will, bringt sie **ganz**, mit der **Stielbasis**, und ungeputzt mit. Geschnittene Reste kann auch ein Fachmann oft nicht sicher bestimmen. **Ein** Pantherpilz im Topf reicht für eine schwere Vergiftung.
+   - Frage: Wie bringst du Perlpilze zur Pilzberatung?
+   - ✔ ganz mit Stielbasis und ungeputzt · ✘ geschält und in Scheiben geschnitten · ✘ nur die Hüte ohne Haut und Stiel
 
-Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart essbar, Huthaut und Manschette entfernen); BfR „Risiko Pilze“ (Rohgenuss als Salat und zu kurze Garzeit lösen Unverträglichkeit aus; Pantherpilz: schon ein Pilz kann vergiften); Bundeszentrum für Ernährung „Wildpilze“ (mindestens 15 Minuten garen, dort geprüft in steinpilz.md).
+Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart, Huthaut und Manschette entfernen); BfR „Risiko Pilze“ (roh und zu kurz gegart unverträglich; Pilz vollständig zeigen; Pantherpilz: schon ein Pilz kann vergiften); Bundeszentrum für Ernährung „Wildpilze“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Name **„Rötender Wulstling“** ist ein guter Merksatz. Man schaut an **Madengängen, Druckstellen und an der Stielbasis** nach dem Röten. Es kommt **langsam**, darum schaut man genau hin.
+1. Der alte Name **„Rötender Wulstling“** ist ein guter Merksatz. Man prüft **Madengänge, Druckstellen und Stielbasis**. Das Röten kommt **langsam**, darum schaut man genau hin.
    - Frage: Wo siehst du beim Perlpilz das Röten am besten?
-   - ✔ an Madengängen, Druckstellen und an der Stielbasis · ✘ nur an der Hutoberseite nach einer Sekunde · ✘ gar nicht, der Name ist falsch
-2. Manche glauben: **„Ein Pilz mit Ring am Stiel ist essbar.“** Das ist ein **gefährlicher Irrtum**. Der Pantherpilz, der Fliegenpilz und der tödliche Knollenblätterpilz haben alle einen Ring.
+   - ✔ an Madengängen, Druckstellen und Stielbasis · ✘ nur auf den Flocken am Hutrand · ✘ sofort und überall nach einer Sekunde
+2. Manche glauben: **„Ein Pilz mit Ring ist essbar.“** Ein **gefährlicher Irrtum**: Pantherpilz, Fliegenpilz und der tödliche Knollenblätterpilz haben alle einen Ring.
    - Frage: Ist ein Pilz mit Ring am Stiel immer essbar?
-   - ✔ Nein, auch tödliche Wulstlinge haben einen Ring. · ✘ Ja, Giftpilze haben nie einen Ring. · ✘ Ja, wenn der Ring weiß ist.
-3. Weil Perlpilze so **häufig** sind, halten viele sie für einen leichten Pilz für Anfänger. Das ist ein **Irrtum**. Fachleute raten: Perlpilze erst sammeln, wenn man sie **mit einem Pilzsachverständigen** vom Pantherpilz unterscheiden gelernt hat.
-   - Frage: Wann darfst du Perlpilze selbst sammeln?
-   - ✔ erst wenn ich sie mit einem Fachmann vom Pantherpilz unterscheiden gelernt habe · ✘ sofort, denn er ist häufig und darum leicht zu erkennen · ✘ sobald eine Pilz-App auf dem Handy ihn auf einem Foto erkennt
+   - ✔ Nein, auch tödliche Wulstlinge haben einen. · ✘ Ja, Giftpilze haben niemals einen Ring. · ✘ Ja, wenn der Ring weiß ist.
+3. Weil er **häufig** ist, halten viele den Perlpilz für einen **Anfängerpilz**. Das ist er nicht: Erst wer ihn mit einem **Pilzsachverständigen** vom Pantherpilz unterscheiden gelernt hat, sammelt ihn.
+   - Frage: Ist der häufige Perlpilz ein Pilz für Anfänger?
+   - ✔ Nein, zuerst muss man den Pantherpilz sicher trennen. · ✘ Ja, häufige Pilze kann man nicht verwechseln. · ✘ Ja, wenn eine Handy-App ihn erkennt.
 
-Quellen: BfR „Risiko Pilze“ (Rötender Wulstling, rosa bis weinrot färbendes Fleisch; Ring auch bei Pantherpilz, Fliegenpilz und Knollenblätterpilz); Wikipedia „Perlpilz“ (Fleisch rötet langsam, Madengänge weinrot); heidelberg24 „Pilzexperte warnt: Diese Giftpilze werden am häufigsten verwechselt“ (Perlpilz und Pantherpilz, Apps unsicher).
+Quellen: BfR „Risiko Pilze“ (Rötender Wulstling, rosa bis weinrot; Ring auch bei Giftpilzen); Wikipedia „Perlpilz“ (rötet langsam, Madengänge); heidelberg24 „Pilzexperte warnt“ (Verwechslung, Apps unsicher).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer den Perlpilz anderen zeigt, zeigt **immer auch den Pantherpilz**. Ein Speisepilz wird nur zusammen mit seinem giftigen Doppelgänger gelehrt.
-   - Frage: Was zeigst du immer mit, wenn du jemandem den Perlpilz erklärst?
-   - ✔ den giftigen Pantherpilz · ✘ nur das Rezept · ✘ den Fundort, sonst nichts
-2. Bevor du Perlpilze isst, zeigst du deine Funde einem **Pilzsachverständigen**. Eine Liste geprüfter Fachleute gibt es bei der **DGfM**.
-   - Frage: Wer prüft deine ersten Perlpilze?
-   - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App · ✘ der Hund der Nachbarin
-3. Perlpilze, die du nicht brauchst, lässt du **stehen**. Sie sind Partner der Waldbäume und verbreiten ihre Sporen für neue Pilze.
-   - Frage: Was machst du mit Perlpilzen, die du nicht brauchst?
-   - ✔ stehen lassen, sie gehören zum Wald · ✘ umtreten · ✘ alle mitnehmen und wegwerfen
+1. Es gibt eine Form mit **schwefelgelbem Ring** (Varietät annulosulphurea). Sie hat oft einen **gerieften Hutrand** wie der Pantherpilz. Ein Merkmal allein entscheidet also **nie**.
+   - Frage: Was lehrt die Perlpilz-Form mit gelbem Ring und gerieftem Rand?
+   - ✔ Ein einzelnes Merkmal reicht nie zur Entscheidung. · ✘ Ein gelber Ring beweist immer einen Giftpilz. · ✘ Ein geriefter Rand beweist immer den Pantherpilz.
+2. Fachleute prüfen die Sporen mit **Jodlösung**: Beim Perlpilz färben sie sich **blau** (amyloid), beim Pantherpilz **nicht**. Das Sporenpulver ist bei beiden weiß.
+   - Frage: Was passiert mit Perlpilz-Sporen in Jodlösung?
+   - ✔ Sie färben sich blau. · ✘ Sie bleiben farblos. · ✘ Sie werden knallgelb.
+3. Auch der essbare **Graue Wulstling** hat eine **geriefte Manschette**, rötet aber **nicht**, sondern zeigt graue Töne und riecht nach Rübe oder Rettich. Wer die drei nebeneinander lernt, versteht erst, was das **Röten** wert ist.
+   - Frage: Was unterscheidet den Perlpilz vom Grauen Wulstling?
+   - ✔ Der Perlpilz rötet, der Graue Wulstling nicht. · ✘ Nur der Perlpilz hat überhaupt eine Manschette. · ✘ Der Graue Wulstling hat Röhren statt Lamellen.
 
-Quellen: DGfM (Liste der Pilzsachverständigen); quellen/wissen/fliegenpilz.md und knollenblaetterpilz.md (Doppelgänger, Pilzwanderungen, dort geprüft); Wikipedia „Perlpilz“ (Mykorrhizapilz).
+Quellen: Wikipedia „Perlpilz“ (Varietät annulosulphurea mit schwefelgelbem Ring und oft gerieftem Rand, Sporen weiß und amyloid); Wikipedia „Pantherpilz“ (inamyloid); Wikipedia „Grauer Wulstling“ (geriefte Manschette, Geruch, graue Töne).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
