@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_speckloewe_bereit.png: Auf einem Holzbrett und daneben liegen bereit: junge Löwenzahnblätter, ein Stück durchwachsener Speck, eine Zwiebel, ein Fläschchen Essig ohne Etikett, ein Schälchen Salz, ein Messer, eine Schüssel, eine leere gusseiserne Pfanne. Keine Hände
+2. k3_speckloewe_zupfen.png: Zwei Hände zupfen frisch gewaschene junge Löwenzahnblätter in Stücke über einer Schüssel, daneben ein Sieb mit tropfenden Blättern
+3. k3_speckloewe_speck.png: Kleine Speckwürfel braten goldbraun in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel
+4. k3_speckloewe_zwiebel.png: Goldbraune Speckwürfel und glasige Zwiebelwürfel in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel
+5. k3_speckloewe_essig.png: Eine Hand gießt aus einem Fläschchen ohne Etikett Essig in eine Pfanne mit Speck und Zwiebeln, leichter Dampf
+6. k3_speckloewe_drueber.png: Eine Hand gibt mit einem Löffel warme Speck- und Zwiebelwürfel über eine Schüssel voll gezupfter Löwenzahnblätter
+7. k3_hollerkuechle_bereit.png: Auf einem Holzbrett und daneben liegen bereit: frische cremeweiße Holunderblütendolden mit Stiel, eine Schale Mehl, ein Krug Milch, zwei Eier, ein Schälchen Salz, ein Topf Butterschmalz, ein Schälchen Puderzucker, ein kleines Sieb, eine Schüssel, ein Schneebesen, eine leere hohe Pfanne. Keine Hände
+8. k3_hollerkuechle_schuetteln.png: Eine Hand schüttelt eine frische cremeweiße Holunderblütendolde am Stiel kopfüber über einem Küchentuch aus
+9. k3_hollerkuechle_teig.png: Zwei Hände rühren mit einem Schneebesen einen dünnen glatten Pfannkuchenteig in einer Schüssel
+10. k3_hollerkuechle_tauchen.png: Eine Hand taucht eine Holunderblütendolde, am Stiel gehalten, kopfüber in eine Schüssel mit dünnem Teig
+11. k3_hollerkuechle_backen.png: Eine Holunderblütendolde im Teig backt kopfüber in heißem Fett in einer hohen Pfanne, der Stiel zeigt nach oben, eine Hand hält den Stiel weit oben
+12. k3_hollerkuechle_schneiden.png: Zwei Hände schneiden mit einer Küchenschere die Stiele von goldgelb gebackenen Hollerküchle ab
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie222_Pilzkorb.zip

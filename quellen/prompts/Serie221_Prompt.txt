@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_barschpfanne_bereit.png: Auf einem Holzbrett und daneben liegen bereit: zwei ganze frische Flussbarsche mit dunklen Querstreifen und roten Bauchflossen, eine Schale Pfifferlinge, eine Zwiebel, ein Stück Butter, ein Schälchen Mehl, Schälchen mit Salz und Pfeffer, ein schmales Filetmesser, ein Fischschupper, eine leere gusseiserne Pfanne. Keine Hände
+2. k3_barschpfanne_schuppen.png: Zwei Hände schuppen mit einem Fischschupper einen Flussbarsch mit dunklen Querstreifen auf einem Holzbrett vom Schwanz zum Kopf, die stachelige Rückenflosse ist schon abgeschnitten und liegt daneben
+3. k3_barschpfanne_filet.png: Zwei Hände lösen mit einem schmalen Messer das Filet eines Flussbarsches flach entlang der Mittelgräte, die freie Hand liegt flach oben auf dem Fisch, weg von der Klinge
+4. k3_barschpfanne_pilze.png: Ganze goldgelbe Pfifferlinge mit glasigen Zwiebelwürfeln in Butter in einer gusseisernen Pfanne, eine Hand rührt mit einem Holzlöffel
+5. k3_barschpfanne_mehl.png: Eine Hand wendet ein Barschfilet mit Haut in einem flachen Teller mit Mehl
+6. k3_barschpfanne_haut.png: Zwei Barschfilets liegen mit der Hautseite nach unten in einer gusseisernen Pfanne mit schäumender Butter, das Fleisch oben noch leicht glasig. Keine Hände
+7. k3_barschpfanne_wenden.png: Eine Hand wendet mit einem Pfannenwender ein Barschfilet in der Pfanne, die knusprige goldbraune Haut ist jetzt oben
+8. k3_parasolschnitzel_bereit.png: Auf einem Holzbrett und daneben liegen bereit: zwei große aufgeschirmte Parasolpilze mit braunen Schuppen und doppeltem Ring am genatterten Stiel, eine Bürste, ein Teller Mehl, zwei Eier, eine Schüssel, ein Teller Semmelbrösel, ein Fläschchen Öl ohne Etikett, ein Schälchen Salz, eine leere gusseiserne Pfanne. Keine Hände
+9. k3_parasolschnitzel_stiel.png: Zwei Hände drehen den Stiel aus dem großen Hut eines Parasolpilzes, daneben eine Bürste
+10. k3_parasolschnitzel_mehl.png: Eine Hand wendet einen großen ganzen Parasolhut in einem Teller mit Mehl
+11. k3_parasolschnitzel_ei.png: Eine Hand zieht mit einer Gabel einen bemehlten großen Parasolhut durch verquirltes Ei in einem tiefen Teller
+12. k3_parasolschnitzel_broesel.png: Zwei Hände wenden einen großen Parasolhut in Semmelbröseln und drücken sie sanft an
+13. k3_parasolschnitzel_braten.png: Ein goldbraun paniertes Parasol-Schnitzel brät in Öl in einer gusseisernen Pfanne, eine Hand hält den Pfannenwender darunter
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 13 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie221_Pilzkorb.zip

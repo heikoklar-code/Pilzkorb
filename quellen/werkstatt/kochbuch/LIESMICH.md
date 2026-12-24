@@ -76,3 +76,9 @@ Gemeldete Handgriffe: Bucheckern schälen · Maronen einritzen und warm schälen
 Kochangaben geprüft: Holunder 10 bis 20 Minuten über 80 °C, Kerne aussieben (oekotest.de), Waldmeister wenig, angewelkt, Stielenden nicht eintauchen (nabu.de).
 Beim Einbau beachten: Fertigbilder zeigen Dinge, die nicht im Rezept stehen (Holunderbeerensuppe mit Klößchen, Waldmeister in Blüte, Bratapfel mit Walnüssen, Grütze mit Vanillesoße). Apfelmus und Bratapfel nutzen `apfelmus` und `bratapfel`, das Spiel noch `b_wildapfel`.
 Gemeldete Handgriffe: Beeren verlesen und waschen · Beeren mit der Gabel abstreifen · durch ein Sieb streichen · Stärke anrühren und binden · Grieß einrieseln lassen · Kräuter anwelken · Zuckersirup kochen · Äpfel vierteln und Kerngehäuse entfernen · Apfel ausstechen · Nüsse hacken · dünsten · zerstampfen · im Ofen backen.
+
+### Stand Gruppe C6 (24.12.2026)
+6 Gerichte liegen in `muster/gerichte/`. 35 Bilder `k3_*` fehlen: `quellen/prompts/Serie221` bis `223_Prompt.txt` (erst nach Freigabe bestellen, etwa 15 US-Cent).
+Ein Falsch-Bild `k1_ruehrei_bad` kommt aus Serie 205 (Gruppe C2).
+Beim Einbau: als fertiges Gericht `pfifferling_nudeln` und `kraeuter_frikadellen` nehmen (das Spiel zeigt bei beiden noch `pilzpfanne_preisel`).
+Gemeldete Handgriffe: Barsch schuppen und filetieren · Pilze putzen und schneiden · Zwiebel würfeln · mehlieren und panieren · Stiel beim Parasol herausdrehen · Speck würfeln und auslassen · mit Essig ablöschen · Kräuter waschen und zupfen · dünnen Teig rühren · im heißen Fett ausbacken (mit Fettbrand-Regel) · Nudeln kochen · Kräuter blanchieren und hacken · Brötchen einweichen und Hackteig kneten · Frikadellen formen · Gargrad prüfen.

@@ -1,0 +1,166 @@
+{
+ "name": "Barsch mit Pfifferlingen",
+ "dauer": "Etwa 40 Minuten · für zwei",
+ "oma": "Vorsicht, die Rückenflosse vom Barsch sticht. Die schneidest du zuerst ab.",
+ "lob": "Knusprige Haut und goldene Pilze. So mag ich das.",
+ "bereit": {
+  "zutaten": "2 Barsche, Pfifferlinge, Zwiebel, Butter, Mehl, Salz und Pfeffer",
+  "geraete": "Küchenschere, Fischschupper, Filetmesser, Brett, Pinsel, Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "barsch_pfifferling",
+  "bereit": "k3_barschpfanne_bereit",
+  "schuppen": "k3_barschpfanne_schuppen",
+  "filet": "k3_barschpfanne_filet",
+  "putzen": "pilze_putzen",
+  "pilze": "k3_barschpfanne_pilze",
+  "mehl": "k3_barschpfanne_mehl",
+  "haut": "k3_barschpfanne_haut",
+  "wenden": "k3_barschpfanne_wenden",
+  "bad": "k1_ruehrei_bad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schuppen",
+    "filet"
+   ],
+   "was": [
+    "Barsch wird geschuppt",
+    "Filet wird von der Gräte gelöst"
+   ],
+   "t": "Die Rückenflosse abschneiden, den Barsch schuppen und filetieren.",
+   "m": "Die Haut ist glatt, die Filets sind frei von der Mittelgräte.",
+   "w": "Schupp immer vom Schwanz zum Kopf.",
+   "a": "Die Stacheln vom Barsch stechen. Erst die Flosse weg."
+  },
+  {
+   "b": [
+    "putzen"
+   ],
+   "was": [
+    "Pfifferlinge mit Pinsel und Messer"
+   ],
+   "t": "Die Pfifferlinge trocken putzen.",
+   "m": "Erde und Nadeln sind ab.",
+   "w": "Nimm nur Pilze, die eine Pilzberatung geprüft hat.",
+   "a": "Weiche oder matschige Stücke kommen weg."
+  },
+  {
+   "b": [
+    "pilze"
+   ],
+   "was": [
+    "Pfifferlinge mit Zwiebel in der Pfanne"
+   ],
+   "t": "Die Pfifferlinge mit Zwiebel in Butter gut durchbraten und warm stellen.",
+   "m": "Das Wasser ist verkocht, die Ränder sind leicht braun.",
+   "w": "Erst die Pilze, dann hat der Fisch die Pfanne für sich.",
+   "a": "Wildpilze nie roh oder halb gar essen."
+  },
+  {
+   "b": [
+    "mehl",
+    "haut"
+   ],
+   "was": [
+    "Filet wird in Mehl gewendet",
+    "Filet brät auf der Haut"
+   ],
+   "t": "Die Filets salzen, in Mehl wenden und zuerst auf der Hautseite braten.",
+   "m": "Die Haut ist goldbraun und knusprig, oben ist das Fleisch noch etwas glasig.",
+   "w": "Überschüssiges Mehl abklopfen und dann in Ruhe lassen.",
+   "a": "Danach Brett, Messer und Hände gründlich waschen."
+  },
+  {
+   "b": [
+    "wenden"
+   ],
+   "was": [
+    "Filet wird gewendet"
+   ],
+   "t": "Wenden, kurz fertig garen und mit den Pilzen anrichten.",
+   "m": "Das Fleisch ist innen überall weiß und fällt leicht auseinander.",
+   "w": "Nur kurz, sonst wird er trocken.",
+   "a": "Such beim Essen nach Gräten."
+  }
+ ],
+ "zutaten": [
+  "Barsch",
+  "Pfifferlinge",
+  "Zwiebel",
+  "Butter",
+  "Mehl",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Marmelade",
+  "Hefe",
+  "Milchreis"
+ ],
+ "fragen": [
+  {
+   "f": "Der frische Barsch liegt auf dem Brett. Was tust du zuerst?",
+   "o": [
+    {
+     "t": "die stachelige Rückenflosse abschneiden",
+     "r": 1,
+     "b": "schuppen"
+    },
+    {
+     "t": "fest zupacken und losschuppen",
+     "n": "Dabei stichst du dich an den Stacheln."
+    }
+   ]
+  },
+  {
+   "f": "Die Pfifferlinge sind voller Erde. Was tust du?",
+   "o": [
+    {
+     "t": "trocken putzen",
+     "r": 1,
+     "b": "putzen"
+    },
+    {
+     "t": "lange ins Wasser legen",
+     "n": "Sie saugen sich voll und werden matschig.",
+     "b": "bad"
+    }
+   ]
+  },
+  {
+   "f": "Welche Seite kommt zuerst in die Pfanne?",
+   "o": [
+    {
+     "t": "die Hautseite",
+     "r": 1,
+     "b": "haut"
+    },
+    {
+     "t": "die Fleischseite",
+     "n": "Dann wird die Haut nicht knusprig und das Filet zerfällt leichter."
+    },
+    {
+     "t": "egal, Hauptsache ständig rühren",
+     "n": "Dann zerfällt der Fisch."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass der Barsch gar ist?",
+  "o": [
+   {
+    "t": "Er ist innen überall weiß"
+   },
+   {
+    "t": "Er ist innen noch glasig",
+    "n": "Dann braucht er noch."
+   },
+   {
+    "t": "Die Haut ist schwarz",
+    "n": "Dann ist er verbrannt."
+   }
+  ]
+ }
+}

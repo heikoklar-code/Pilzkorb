@@ -1,0 +1,157 @@
+{
+ "name": "Kräuter-Frikadellen",
+ "dauer": "Etwa 45 Minuten · für zwei",
+ "oma": "Hack kommt am selben Tag in die Pfanne und wird ganz durchgebraten.",
+ "lob": "Grün gesprenkelt und saftig. Die packen wir auch kalt fürs Feld ein.",
+ "bereit": {
+  "zutaten": "frisches Hackfleisch, altbackenes Brötchen, Ei, Zwiebel, Brennnesseln, Spitzwegerich, Salz und Pfeffer, Fett zum Braten",
+  "geraete": "Handschuhe, Topf, Sieb, Schüssel, Wiegemesser, Brett, Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "kraeuter_frikadellen",
+  "bereit": "k3_frikadellen_bereit",
+  "broetchen": "k5_hackbraten_broetchen",
+  "blanch": "k3_frikadellen_blanchieren",
+  "hacken": "g_kraeuter_hacken",
+  "kneten": "k3_frikadellen_kneten",
+  "formen": "k3_frikadellen_formen",
+  "braten": "k3_frikadellen_braten",
+  "innen": "k3_frikadellen_innen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "broetchen"
+   ],
+   "was": [
+    "Brötchen wird ausgedrückt"
+   ],
+   "t": "Das Brötchen einweichen und gut ausdrücken.",
+   "m": "Es ist weich und tropft nicht mehr.",
+   "w": "Altes Brot wird nicht weggeworfen."
+  },
+  {
+   "b": [
+    "blanch",
+    "hacken"
+   ],
+   "was": [
+    "Kräuter werden kurz gebrüht",
+    "Kräuter werden fein gehackt"
+   ],
+   "t": "Die Kräuter kurz in kochendem Wasser brühen, ausdrücken und fein hacken.",
+   "m": "Die Blätter sind sattgrün und zusammengefallen, die Nesseln brennen nicht mehr.",
+   "w": "Die Nesseln nur mit Handschuhen anfassen, bis sie gebrüht sind."
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig wird mit Kräutern verknetet"
+   ],
+   "t": "Hack, Brötchen, Ei, Zwiebel, Kräuter, Salz und Pfeffer gut verkneten.",
+   "m": "Die Masse ist gleichmäßig und klebt zusammen.",
+   "w": "Den rohen Teig probiert man nicht.",
+   "a": "Danach Hände, Schüssel und Brett heiß abwaschen."
+  },
+  {
+   "b": [
+    "formen"
+   ],
+   "was": [
+    "Frikadelle wird geformt"
+   ],
+   "t": "Mit nassen Händen Frikadellen formen.",
+   "m": "Alle sind gleich groß und ohne Risse.",
+   "w": "Gleich groß heißt gleich schnell gar."
+  },
+  {
+   "b": [
+    "braten",
+    "innen"
+   ],
+   "was": [
+    "Frikadellen braten in der Pfanne",
+    "durchgebratene Frikadelle aufgeschnitten"
+   ],
+   "t": "Langsam braten, bis sie innen nicht mehr rosa sind.",
+   "m": "Außen braun, innen überall durchgegart, der Saft ist klar. Mit Thermometer: mindestens 70 °C für zwei Minuten.",
+   "w": "Schneid eine auf, dann weißt du es.",
+   "a": "Halb rohes Hackfleisch kann krank machen."
+  }
+ ],
+ "zutaten": [
+  "Hackfleisch",
+  "altbackenes Brötchen",
+  "Ei",
+  "Zwiebel",
+  "Brennnesseln",
+  "Spitzwegerich",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Hackfleisch von letzter Woche",
+  "Zucker",
+  "Vanille"
+ ],
+ "fragen": [
+  {
+   "f": "Du hast frisches Hack gekauft. Wann wird es gebraten?",
+   "o": [
+    {
+     "t": "noch am selben Tag",
+     "r": 1
+    },
+    {
+     "t": "nächste Woche",
+     "n": "Hack verdirbt sehr schnell."
+    }
+   ]
+  },
+  {
+   "f": "Wie kommen die Brennnesseln in den Teig?",
+   "o": [
+    {
+     "t": "gebrüht und fein gehackt",
+     "r": 1,
+     "b": "hacken"
+    },
+    {
+     "t": "als ganze rohe Zweige",
+     "n": "Sie brennen und lassen sich nicht verkneten."
+    }
+   ]
+  },
+  {
+   "f": "Die Frikadelle ist außen braun, innen rosa. Was tust du?",
+   "o": [
+    {
+     "t": "bei kleiner Hitze weiterbraten",
+     "r": 1,
+     "b": "braten"
+    },
+    {
+     "t": "so essen, rosa ist saftig",
+     "n": "Rohes Hack kann Keime haben."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann sind die Frikadellen sicher gar?",
+  "o": [
+   {
+    "t": "Wenn sie innen nicht mehr rosa sind"
+   },
+   {
+    "t": "Wenn sie außen braun sind",
+    "n": "Außen braun sagt nichts über die Mitte."
+   },
+   {
+    "t": "Nach zwei Minuten in der Pfanne",
+    "n": "Das ist viel zu kurz."
+   }
+  ]
+ }
+}

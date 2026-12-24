@@ -1,0 +1,14 @@
+Erstelle 10 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_pfiffnudeln_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ungekochte Bandnudeln, frische Pfifferlinge, eine Zwiebel, ein Stück Butter, ein Kännchen Sahne, Schälchen mit Salz und Pfeffer, ein großer leerer Kochtopf, eine leere gusseiserne Pfanne. Keine Hände
+2. k3_pfiffnudeln_wasser.png: Eine Hand streut Salz in einen großen Topf mit sprudelnd kochendem Wasser, daneben ungekochte Bandnudeln
+3. k3_pfiffnudeln_sahne.png: Eine Hand gießt Sahne aus einem Kännchen in eine gusseiserne Pfanne mit gebratenen Pfifferlingen
+4. k3_pfiffnudeln_schwenken.png: Zwei Hände heben mit Holzgabeln gekochte Bandnudeln unter Pfifferlinge in Sahnesoße in einer gusseisernen Pfanne
+5. k3_frikadellen_bereit.png: Auf einem Holzbrett und daneben liegen bereit: ein Teller rohes Hackfleisch, ein altes Brötchen, ein Ei, eine Zwiebel, frische Brennnesselspitzen, Spitzwegerichblätter, Arbeitshandschuhe, Schälchen mit Salz und Pfeffer, eine Schüssel, eine leere gusseiserne Pfanne. Keine Hände
+6. k3_frikadellen_blanchieren.png: Eine Hand hebt mit einem Schaumlöffel kurz gebrühte sattgrüne Brennnesseln und Spitzwegerichblätter aus einem Topf mit dampfendem Wasser
+7. k3_frikadellen_kneten.png: Zwei Hände verkneten in einer Schüssel rohes Hackfleisch mit fein gehackten grünen Kräutern, Ei und Zwiebelwürfeln
+8. k3_frikadellen_formen.png: Zwei nasse Hände formen eine rohe Hackfleisch-Frikadelle mit grünen Kräuterstückchen, daneben fertig geformte gleich große Frikadellen auf einem Brett, ein Schälchen Wasser
+9. k3_frikadellen_braten.png: Vier Kräuter-Frikadellen braten goldbraun in einer gusseisernen Pfanne, eine Hand wendet eine mit dem Pfannenwender
+10. k3_frikadellen_innen.png: Eine aufgeschnittene Kräuter-Frikadelle auf einem Teller, innen vollständig graubraun durchgegart ohne rosa Stellen, grüne Kräuterstückchen. Keine Hände
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 10 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie223_Pilzkorb.zip

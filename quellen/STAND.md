@@ -31,5 +31,6 @@ Zuletzt geändert: 24.12.2026
 - Recherche läuft in eigenen Strängen, je 5 Arten (Regel in `CLAUDE.md`, Abschnitt „Sparsam arbeiten“).
 - Kochbuch und Heilkunde (`konzept/Besprechung_Kochbuch_Heilkunde.md`, `konzept/Wissensbuecher.md`).
 - Wöchentliche Updates mit weiteren geprüften Fundstücken.
+- Kochbuch-Gruppe C6 liegt in der Werkstatt; 35 Bilder (Serie 221 bis 223) warten auf Heikos Freigabe.
 
 
