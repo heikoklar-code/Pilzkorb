@@ -28,17 +28,17 @@ Quellen: Wikipedia „Gift-Häubling“ (Hut bis 4 cm, honig- bis gelbbraun, ger
 Quellen: Wikipedia „Gift-Häubling“ (August bis Oktober, büschelig; Nadel- und Laubholz; Rindenmulch; vergrabenes Holz). Geprüft am 24.12.2026.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Verwechslungsgefahr besteht mit dem **Gemeinen Stockschwämmchen**. Beide können im **selben Rasen** wachsen. Sicher ist nur der Blick auf **jeden einzelnen** Pilz.
-   - Frage: Mit welchem essbaren Pilz wird er verwechselt?
-   - ✔ mit dem Gemeinen Stockschwämmchen · ✘ mit dem Steinpilz · ✘ mit dem Fliegenpilz
-2. Am **Stiel** hat der Gift-Häubling silbrig-feine **Fasern**, das Stockschwämmchen **abstehende Schüppchen** unterhalb des Rings. ⚠ Ganz zuverlässig ist das nicht.
-   - Frage: Was zeigt der Stiel des Gift-Häublings?
-   - ✔ silbrige Fasern · ✘ ein rotes Netz · ✘ eine Knolle mit Scheide
-3. Er riecht **mehlig, muffig**, das Stockschwämmchen **angenehm pilzig**.
-   - Frage: Wie riecht der Gift-Häubling?
-   - ✔ mehlig und muffig · ✘ nach Anis · ✘ nach Zimt
+1. Der essbare **Samtfußrübling** (Winterpilz) wächst auch auf Holz. Sein **Sporenpulver** ist **weiß**, das des Gift-Häublings **rostbraun**. Den Abdruck macht man, indem man den Hut über Nacht auf Papier legt.
+   - Frage: Welche Farbe hat das Sporenpulver des Gift-Häublings?
+   - ✔ rostbraun · ✘ weiß · ✘ blau
+2. Es gibt weitere kleine Pilze, die ihm ähneln, etwa der **Hallimasch** oder der **Gartenhäubling** (**Conocybe filaris**). Der Gartenhäubling ist **ebenfalls giftig**. Wer solche kleinen braunen Pilze nicht sicher kennt, lässt sie stehen.
+   - Frage: Was tust du bei kleinen braunen Pilzen, die dem Gift-Häubling ähneln könnten?
+   - ✔ stehen lassen · ✘ probieren · ✘ kurz kochen und abwarten
+3. Der seltene **Frühlings-Stockschwamm** (**Kuehneromyces vernalis**) sieht ihm noch ähnlicher. Sicher trennt ihn nur das **Mikroskop**: Seine Sporen sind **glatt mit Keimporus**, die des Gift-Häublings **warzig und runzelig**.
+   - Frage: Was trennt ihn sicher vom Frühlings-Stockschwamm?
+   - ✔ das Mikroskop: warzige gegen glatte Sporen · ✘ nur der Geruch · ✘ nur die Hutfarbe
 
-Quellen: Wikipedia „Gemeines Stockschwämmchen“ (gemischte Rasen); Wikipedia „Gift-Häubling“ (Stiel, Geruch mehlig); Wikipedia (engl.) „Kuehneromyces mutabilis“ (Stielmerkmal nicht zuverlässig); BfR „Risiko Pilze“ (als Verwechslung zum Stockschwämmchen). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Galerina marginata“ (Samtfußrübling mit weißem, Gift-Häubling mit rostbraunem Sporenpulver; Kuehneromyces vernalis; Conocybe filaris mit Amatoxinen; Armillaria als Verwechslung genannt; Sporen warzig). Geprüft am 24.12.2026.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Er ist ein **Zersetzer** von Totholz. Sein Pilzgeflecht sitzt im Holz, nicht im Boden. Darum steht er so oft an Stümpfen, Ästen und im Mulch.
@@ -67,27 +67,27 @@ Quellen: Wikipedia (engl.) „Galerina marginata“ (Zusammenlegung nach ITS-Erb
 Quellen: Tox Info Suisse, Merkblatt „Amanita“ 2024 (Latenz, scheinbare Besserung, Asservate, Tischgenossen mitbehandeln); BfR „Risiko Pilze“ und Pressemitteilung 30.09.2026 (Giftinformationszentrum, Reste aufheben, Mitesser untersuchen, keine Milch). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel: **„Pilze auf Holz sind harmlos.“** Das ist falsch, der Gift-Häubling wächst genau dort.
-   - Frage: Sind Pilze auf Holz harmlos?
-   - ✔ Nein, auch tödlich giftige wachsen auf Holz. · ✘ Ja, immer. · ✘ Ja, auf Laubholz.
-2. **„Kochen macht jeden Pilz sicher.“** Das stimmt nicht: Das Gift dieser Pilze übersteht **Kochen, Braten und Trocknen**.
+1. Sammler kennen die Faustregel der **„kleinen braunen Pilze“**: Sie lassen sie stehen. Gerade weil der Gift-Häubling so unscheinbar aussieht, wird er leicht übersehen oder falsch bestimmt. In einer Auswertung von über 2100 Fällen mit solchen Giften blieb bei etwa **jedem fünften** die Art unbekannt.
+   - Frage: Warum lässt man kleine braune Pilze am Holz stehen?
+   - ✔ Der giftige Doppelgänger sieht unscheinbar aus und wird leicht verwechselt. · ✘ Sie schmecken immer bitter. · ✘ Sie sind immer geschützt.
+2. **„Kochen macht jeden Pilz sicher.“** Das stimmt nicht: Das Gift dieser Pilze übersteht **Kochen und Trocknen** und wird auch nicht im Magen zerlegt.
    - Frage: Macht Kochen den Gift-Häubling ungefährlich?
    - ✔ Nein, sein Gift übersteht Kochen und Trocknen. · ✘ Ja, 20 Minuten reichen. · ✘ Ja, mit Essig.
-3. **Silberlöffel, Zwiebel und Schneckenfraß** sagen nichts über Gift. Auch **mild schmeckende** Pilze können tödlich sein.
-   - Frage: Hilft der Silberlöffel-Test?
-   - ✔ Nein, er zeigt kein Gift an. · ✘ Ja, der Löffel läuft an. · ✘ Ja, die Zwiebel wird blau.
+3. Berichte über Vergiftungen gibt es seit **1912**. In Nordamerika kam es mehrfach vor, dass Sammler ihn mit einem anderen kleinen Pilz verwechselten, den sie suchten. Das zeigt: Wer **gezielt** nach einer kleinen braunen Art sucht, ist besonders gefährdet.
+   - Frage: Wann ist die Verwechslung besonders gefährlich?
+   - ✔ wenn man gezielt nach einer kleinen braunen Art sucht · ✘ nur bei großen Pilzen · ✘ nur im Winter
 
-Quellen: Spektrum Lexikon der Ernährung „Amatoxine“ (nicht durch Kochen oder Trocknen zerstört); Stadt Hannover „Wie erkenne ich Giftpilze?“; Apotheken Umschau (Kochen und Schnecken). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Galerina marginata“ (Vergiftungsberichte seit 1912, Verwechslungen mit Psilocybe stuntzii, Auswertung von über 2100 Amatoxin-Fällen, rund 21 Prozent mit unbekannter Art); Spektrum Lexikon der Ernährung „Amatoxine“ (weder durch Kochen oder Trocknen noch durch Proteasen zerstört). Geprüft am 24.12.2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bei **Pilzvergiftungen mit Todesfolge** stecken in Deutschland meist **Knollenblätterpilze**. Der Gift-Häubling gehört zu denselben Gefahren und wird wegen seines unscheinbaren Aussehens leicht übersehen.
    - Frage: Warum wird der Gift-Häubling leicht übersehen?
    - ✔ Er sieht aus wie viele unscheinbare braune Pilze. · ✘ Er leuchtet im Dunkeln. · ✘ Er wächst nur unter der Erde.
-2. Wer **Pilzgerichte** zubereitet, hebt **Putzreste** auf. Sachverständige können damit die Art bestimmen, und die Ärzte wissen, womit sie es zu tun haben.
-   - Frage: Warum hebt man Putzreste auf?
-   - ✔ Experten können die Art bestimmen. · ✘ Sie kommen in den Kompost. · ✘ Sie sind Dünger.
+2. Unter dem Mikroskop sind die Sporen **warzig und runzelig**, etwa **8 bis 10 mal 5 bis 6** tausendstel Millimeter groß. An den Lamellen sitzen zahlreiche **Randzellen** (Cheilozystiden). Solche Merkmale nutzen Fachleute, wenn das Aussehen nicht reicht.
+   - Frage: Wozu nutzen Fachleute Sporen und Zellen unter dem Mikroskop?
+   - ✔ zur sicheren Trennung ähnlicher Häublinge · ✘ zur Bestimmung des Alters · ✘ zum Schätzen der Giftmenge
 3. Pilz-Apps geben nur **grobe Hinweise**. Das BfR rät, sie nur mit großer Vorsicht zu nutzen und bei Unsicherheit eine **Pilzberatung** (DGfM-Pilzsachverständige) zu fragen.
    - Frage: Wie nutzt man eine Pilz-App?
    - ✔ nur als grobe Hilfe, bei Zweifel Pilzberatung fragen · ✘ als alleinige Sicherheit · ✘ gar nicht beachten
 
-Quellen: BfR Pressemitteilung 30.09.2026 (Knollenblätterpilze für mindestens 80 Prozent der tödlichen Pilzvergiftungen, Apps, Pilzsachverständige); Tox Info Suisse (Asservate). Geprüft am 24.12.2026.
+Quellen: BfR Pressemitteilung 30.09.2026 (Knollenblätterpilze für mindestens 80 Prozent der tödlichen Pilzvergiftungen, Apps, Pilzsachverständige); Wikipedia (engl.) „Galerina marginata“ (Sporen und Zellen). Geprüft am 24.12.2026.

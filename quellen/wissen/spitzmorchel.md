@@ -15,17 +15,17 @@ Kategorie: Pilze · Bild im Spiel: `spitzmorchel` · Frühjahrspilz, roh giftig,
 Quellen: Wikipedia „Spitz-Morchel“ (Hut 3 bis 10 cm, Längs- und Querrippen, grau bis olivbraun, Rippen schwärzlich, hohl, roh giftig); Stadt Wien, Marktamt „Pilzberatung: Spitzmorchel“; DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (Stand 01.05.2026). Geprüft am 24.12.2026.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Sie erscheint von **März bis Mai**. Unter günstigen Bedingungen kommt sie schon **Ende Februar** an Holzlagerplätzen, im Gebirge erst ab **Ende Mai**.
+1. Sie erscheint von **März bis Mai**. Unter günstigen Bedingungen kommt sie schon **Ende Februar** an Holzlagerplätzen.
    - Frage: Wann beginnt die Spitzmorchel zu wachsen?
    - ✔ ab Ende Februar bis Mai · ✘ erst im September · ✘ nur im Hochsommer
-2. Sie wächst in **Auwäldern, Gärten, Parks, Laub- und Nadelwäldern**, oft auf **gestörtem Boden**, an Holzlagerplätzen und **Brandstellen**.
+2. Sie wächst in **Auwäldern, Gärten, Parks, Laub- und Nadelwäldern**, oft auf **gestörtem Boden**, den Menschen aufgegraben oder bewirtschaftet haben.
    - Frage: Wo findet man sie?
-   - ✔ auf gestörtem Boden, in Auwäldern, Parks, an Holzlagerplätzen · ✘ nur auf Kalkfelsen ohne Boden · ✘ nur im Hochmoor
-3. Gern wächst sie auf **Rindenmulch**. Darum ist sie oft in der Nähe von Siedlungen zu finden.
+   - ✔ auf gestörtem Boden, in Auwäldern, Parks, Gärten · ✘ nur auf Kalkfelsen ohne Boden · ✘ nur im Hochmoor
+3. Gern wächst sie auf **Rindenmulch** und in **Hackschnitzelbeeten**. Darum ist sie oft in der Nähe von Siedlungen zu finden.
    - Frage: Auf welchem Boden im Garten wächst sie gern?
    - ✔ auf Rindenmulch · ✘ auf Beton · ✘ auf Sand ohne alles
 
-Quellen: Wikipedia „Spitz-Morchel“ (März bis Mai, Standorte, Rindenmulch); Universität Wien, „Einführung in die Gattung Morchella“ (Ende Februar an Holzlagerplätzen, subalpin nicht vor Ende Mai). Geprüft am 24.12.2026.
+Quellen: Wikipedia „Spitz-Morchel“ (März bis Mai, Standorte, Rindenmulch); Universität Wien, „Einführung in die Gattung Morchella“ (Ende Februar an Holzlagerplätzen); PubMed Central, Übersicht zu schwarzen Morcheln (Mulch und Hackschnitzel in Städten). Geprüft am 24.12.2026.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Speisemorchel** hat einen **rundlichen** Hut mit gleich großen Waben. Bei der Spitzmorchel werden die Waben zur Spitze hin **kleiner**.
@@ -41,7 +41,7 @@ Quellen: Wikipedia „Spitz-Morchel“ (März bis Mai, Standorte, Rindenmulch); 
 Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Waben zur Spitze kleiner); Utopia „Speisemorchel“ (Hut rund gegenüber spitz, Lorchel hirnartig); Wikipedia „Spitz-Morchel“ (Hutrand mit Stiel verwachsen); Wikipedia (engl.) „Verpa bohemica“ (Hut nur oben am Stiel, Stiel watteartig gefüllt); DGfM Giftpilze nach Taxa (Böhmische Verpel: Morchella-Syndrom). Geprüft am 24.12.2026.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Spitzmorchel lebt als **Zersetzer** von abgestorbenem Material. Anders als die Speisemorchel zeigt sie **keine Bindung an die Esche** und verträgt **sauren Boden** besser, zum Beispiel auf Granit.
+1. Die Spitzmorchel lebt als **Zersetzer** von abgestorbenem Material. Anders als die Speisemorchel zeigt sie **keine Bindung an die Esche** und verträgt **sauren Boden** besser.
    - Frage: Was unterscheidet sie in der Lebensweise von der Speisemorchel?
    - ✔ keine Bindung an die Esche, verträgt saureren Boden · ✘ Sie wächst nur auf Kalkboden. · ✘ Sie lebt nur auf Eschen.
 2. **Brandflächen** sind besonders ergiebig: am besten im **zweiten Jahr nach dem Brand**, vor allem in Kiefernwäldern. Meist bleibt es bei **einer Saison**.
@@ -67,22 +67,23 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (mindeste
 Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (20 Minuten); Wikipedia „Spitz-Morchel“ (5 Minuten kochen oder 6 Monate trocknen, begehrt, teuerster heimischer Pilz, meist getrocknet erhältlich); Universität Wien (Kilopreis); BfR Pressemitteilung 30.09.2026 (60 bis 80 °C, fünf Minuten). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte „Giftproben“ mit **Silberlöffel** oder **mitgekochter Zwiebel** sagen nichts. **Schneckenfraß** beweist keine Essbarkeit: Schnecken vertragen Gifte, die Menschen schaden. Bei einem Pilz, der Morcheln ähnelt, hilft nur das genaue Hinsehen auf Hut und Hutrand.
-   - Frage: Beweist Schneckenfraß, dass ein Pilz essbar ist?
-   - ✔ Nein, Schnecken vertragen Gifte, die Menschen schaden. · ✘ Ja, Schnecken fressen nur essbare Pilze. · ✘ Ja, wenn die Zwiebel nicht dunkel wird.
-2. Eine alte Sammlerregel stimmt: Nach **Waldbränden** tauchen Morcheln auf, am meisten im **zweiten Jahr**. Wer eine Brandfläche besucht, sucht dort am Boden, nicht am Holz.
-   - Frage: Wo und wann sucht man nach einem Waldbrand?
-   - ✔ am Boden der Brandfläche im zweiten Jahr · ✘ nur an verkohlten Stämmen sofort · ✘ gar nicht, Feuer tötet sie
-3. Man kann Morcheln inzwischen im Freiland **anbauen**: In **China** wuchsen sie in der Saison 2022/23 auf rund **1200 ha**. In Deutschland scheiterte gewerblicher Anbau bisher oft an den Lohnkosten.
-   - Frage: Wo werden Morcheln im großen Stil angebaut?
-   - ✔ in China auf Feldern · ✘ nirgends · ✘ nur in Höhlen im Harz
+1. Alte Sammler wissen, wo sie früh suchen: an **sickerfeuchten Gräben**, **Böschungen** und an den **Rändern abtauender Schneefelder**.
+   - Frage: Wo suchen erfahrene Sammler früh im Jahr?
+   - ✔ an feuchten Gräben, Böschungen und Schneerändern · ✘ in trockenen Kiefernforsten im August · ✘ auf gemähten Fußballplätzen
+2. Im Gebirge ist die Spitzmorchel am häufigsten im **montanen Fichtenwald** bis zur **Baumgrenze**. Darüber findet man sie noch im Bereich von **Latsche und Zirbe**, aber **nicht vor Ende Mai**.
+   - Frage: Wann kann man im Hochgebirge mit ihr rechnen?
+   - ✔ frühestens ab Ende Mai · ✘ schon im Januar · ✘ nur im Oktober
+3. Auch der **Gesteinsuntergrund** zählt: Die Spitzmorchel wächst auf **Granit** und **Kristallin**, **Grauwacke** gilt als besonders gut. Das passt zur Regel, dass sie nicht auf Kalk und Esche angewiesen ist.
+   - Frage: Auf welchem Untergrund wächst sie auch?
+   - ✔ auf Granit und Kristallin · ✘ nur auf reinem Kalk · ✘ nur auf Sand
+   - ⚠ Die Angaben stammen aus österreichischen Beobachtungen.
 
-Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Brandflächen, nicht an Esche gebunden); Wikipedia „Morcheln“ (Anbau China 2022/23, 1200 ha, Deutschland Lohnkosten); Stadt Hannover „Wie erkenne ich Giftpilze?“ (Silberlöffel, Zwiebel); Apotheken Umschau (Schneckenfraß). Geprüft am 24.12.2026.
+Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (sickerfeuchte Gräben, Böschungen, Schneeränder, montaner Fichtenwald bis Baumgrenze, Latsche und Zirbe, nicht vor Ende Mai, Granit, Kristallin, Grauwacke). Geprüft am 24.12.2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In Deutschland sind **alle Morcheln** nach der **Bundesartenschutzverordnung** geschützt. Erlaubt ist nur das **Sammeln geringer Mengen für den Eigenbedarf**, der Verkauf wilder Morcheln ist verboten.
-   - Frage: Was gilt für selbst gesammelte Morcheln?
-   - ✔ nur wenig für den eigenen Bedarf, kein Verkauf · ✘ so viele man will · ✘ gar nicht anfassen
+1. Die **Böhmische Verpel**, die oft mit Morcheln verwechselt wird, hat in jedem Schlauch **nur zwei Sporen**, die **viel größer** sind als bei der Morchel. Das ist ein sicheres Merkmal für Fachleute unter dem Mikroskop.
+   - Frage: Was zeigt der Blick durch das Mikroskop bei der Verpel?
+   - ✔ nur zwei sehr große Sporen je Schlauch · ✘ acht winzige Sporen · ✘ gar keine Sporen
 2. Der Name „Morchella elata“ geht auf den schwedischen Pilzforscher **Elias Fries** zurück. Heutige Erbgut-Untersuchungen zeigen: Die europäischen und die nordamerikanischen schwarzen Morcheln sind **weitgehend verschieden**. ⚠ Welche Art genau Fries meinte, ist **nicht ganz geklärt**.
    - Frage: Was ist beim Namen Morchella elata unklar?
    - ✔ Welche Art genau gemeint war. · ✘ Gar nichts. · ✘ Ob es Pilze sind.
@@ -90,4 +91,4 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Brandfl�
    - Frage: Wozu legt man beim Morchel-Anbau Nährstoffsäcke aus?
    - ✔ Das Pilzgeflecht im Boden holt sich daraus Nährstoffe. · ✘ Sie halten Schnecken fern. · ✘ Sie geben der Morchel Licht.
 
-Quellen: BArtSchV § 2 Abs. 1 und Anlage 1 (Morchella spp. geschützt, geringe Mengen für den Eigenbedarf); BNatSchG § 44; Wikipedia (engl.) „Morchella elata“ (Fries, 2011er DNA-Untersuchung, Namensunsicherheit); PubMed Central, Studie zu Nährstoffsäcken beim Morchel-Anbau (Dichte, Birnbaumsägemehl). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Verpa bohemica“ (zwei Sporen je Schlauch, viel größer); Wikipedia (engl.) „Morchella elata“ (Fries, 2011er DNA-Untersuchung, Namensunsicherheit); PubMed Central, Studie zu Nährstoffsäcken beim Morchel-Anbau (Dichte, Birnbaumsägemehl). Geprüft am 24.12.2026.

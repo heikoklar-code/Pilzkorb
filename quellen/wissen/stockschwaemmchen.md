@@ -60,24 +60,24 @@ Quellen: Wikipedia (engl.) „Kuehneromyces mutabilis“ (hygrophan, trocknet vo
 2. Zum **Trocknen** nicht waschen, sondern mit dem Pinsel säubern und in gleichmäßige Scheiben schneiden. Getrocknet dient er als **Würzpilz** für Saucen und Suppen.
    - Frage: Wie bereitet man ihn zum Trocknen vor?
    - ✔ nicht waschen, mit dem Pinsel säubern, in Scheiben schneiden · ✘ ein Tag in Wasser einlegen · ✘ ganz im Ofen backen
-3. Er lässt sich auf **frischem Laubholz** selbst ziehen: Stämme von 10 bis 20 cm Dicke, höchstens fünf Monate alt, mit **Dübelbrut** beimpft. Nach **8 bis 12 Monaten** erscheinen die ersten Pilze, danach mehrere Jahre lang.
-   - Frage: Wie lange wächst die Brut im Holz, bevor Pilze kommen?
-   - ✔ etwa 8 bis 12 Monate · ✘ nur eine Woche · ✘ mindestens 20 Jahre
+3. Zum Ernten wartet man, bis der **Hutrand noch leicht eingerollt** ist. Die Pilze werden **abgedreht** oder am Stiel **abgeschnitten**.
+   - Frage: Woran siehst du den richtigen Erntezeitpunkt?
+   - ✔ Der Hutrand ist noch leicht eingerollt. · ✘ Der Hut ist flach und trocken. · ✘ Der Pilz liegt schon am Boden.
 
-Quellen: gartenjournal.net „Stockschwämmchen“ (Hüte, Trocknen) und „Stockschwämmchen züchten“ (Holzart, Alter, Durchwachszeit 8 bis 12 Monate); Wikipedia „Gemeines Stockschwämmchen“ (kultivierbar). Geprüft am 24.12.2026.
+Quellen: gartenjournal.net „Stockschwämmchen“ (Hüte, Trocknen) und „Stockschwämmchen züchten“ (Ernte bei eingerolltem Hutrand). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Holzpilze sind harmlos.“** Das ist ein Irrtum. Gerade am Stumpf des Stockschwämmchens kann der tödliche Gift-Häubling stehen.
-   - Frage: Sind Pilze auf Holz alle essbar?
-   - ✔ Nein, auch tödliche Arten wachsen auf Holz. · ✘ Ja, Holzpilze sind immer sicher. · ✘ Ja, wenn das Holz trocken ist.
-2. Alte „Giftproben“ mit **Silberlöffel** oder **Zwiebel** sagen nichts. **Schneckenfraß** beweist keine Essbarkeit: Schnecken vertragen, was Menschen schadet.
-   - Frage: Beweist Schneckenfraß, dass ein Pilz essbar ist?
-   - ✔ Nein, Schnecken vertragen Gifte, die Menschen schaden. · ✘ Ja, Schnecken meiden Giftpilze. · ✘ Ja, wenn es nur ein Biss ist.
-3. Auch ein Pilz mit **angenehmem Geruch und mildem Geschmack** ist nicht automatisch sicher. Tödliche Pilze schmecken nicht bitter oder scharf. Fachleute prüfen darum die **Merkmale am ganzen Pilz**, nicht den Geschmack.
-   - Frage: Verrät der Geschmack einen gefährlichen Pilz?
-   - ✔ Nein, tödliche Pilze schmecken nicht schlecht. · ✘ Ja, giftige Pilze sind immer bitter. · ✘ Ja, giftige Pilze brennen im Mund.
+1. Das Stockschwämmchen lässt sich **auf Holz ziehen**. Man nimmt **frisch geschlagenes Laubholz**, etwa **1 m lang** und **10 bis 20 cm dick**, höchstens **fünf Monate alt**. Buche und Eiche bringen über mehrere Jahre am meisten. Das Holz darf nicht faulen.
+   - Frage: Welches Holz eignet sich zum Ziehen?
+   - ✔ frisches Laubholz, höchstens fünf Monate alt · ✘ jahrealtes, trockenes Brennholz · ✘ lackierte Bretter
+2. Man bohrt Löcher von etwa **1 cm Durchmesser und 4 cm Tiefe**, setzt **Dübelbrut** ein und verschließt die Löcher mit **Bienenwachs oder Ton**. Bis dahin lagert das Holz **kühl und schattig**.
+   - Frage: Womit verschließt man die Bohrlöcher?
+   - ✔ mit Bienenwachs oder Ton · ✘ mit Schrauben · ✘ gar nicht
+3. Die Brut braucht **8 bis 12 Monate**, um durch das Holz zu wachsen, bei **15 bis 25 °C** an einem **schattigen, feuchten** Platz, frostfrei. Danach trägt der Stamm **mehrere Jahre**.
+   - Frage: Wie lange dauert es bis zu den ersten Pilzen?
+   - ✔ etwa 8 bis 12 Monate · ✘ eine Woche · ✘ mindestens 20 Jahre
 
-Quellen: Stadt Hannover „Wie erkenne ich Giftpilze?“ (Silberlöffel, Zwiebel, Geschmack, Schneckenfraß); Apotheken Umschau „Vorsicht beim Pilzesammeln“; Wikipedia „Gemeines Stockschwämmchen“ (Verwechslung). Geprüft am 24.12.2026.
+Quellen: gartenjournal.net „Stockschwämmchen züchten“ (Holzart und Alter, Maße, Bohrlöcher, Dübelbrut, Wachs oder Ton, Durchwachszeit, Standort, mehrjähriger Ertrag). Geprüft am 24.12.2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das Stockschwämmchen steht auf der **DGfM-Positivliste der Speisepilze**. Dennoch warnen manche Führer vor dem Sammeln, weil die Verwechslung so gefährlich ist. Wer sammelt, lässt **ganze Pilze samt Stiel** von einem Sachverständigen prüfen.
@@ -86,8 +86,8 @@ Quellen: Stadt Hannover „Wie erkenne ich Giftpilze?“ (Silberlöffel, Zwiebel
 2. Es gibt auch ein **Glattstieliges Stockschwämmchen**, das sich von anderen Verwandten nur unter dem Mikroskop sicher trennen lässt. Für Laien bedeutet das: Die letzte Sicherheit gibt nicht das Aussehen allein.
    - Frage: Was bedeutet das Glattstielige Stockschwämmchen für Laien?
    - ✔ Das Aussehen allein reicht nicht für letzte Sicherheit. · ✘ Man erkennt es am Geruch nach Anis. · ✘ Es ist immer giftig.
-3. Die Messungen von **Cäsium** aus dem Reaktorunglück Tschernobyl lagen bei Stockschwämmchen in Bayern **2023 bis 2025** bei 4,6 bis **39 Bq/kg**, weit unter dem Grenzwert von **600 Bq/kg**. ⚠ Einzelne Messstellen, nicht für ganz Deutschland.
-   - Frage: Wie liegen die Messwerte zum Grenzwert?
-   - ✔ weit darunter · ✘ weit darüber · ✘ gleich hoch
+3. Neben dem Gift-Häubling nennt die Fachliteratur weitere ähnliche Holzpilze: **Kuehneromyces lignicola**, **Kuehneromyces marginellus**, **Pholiota angustipes** und **Pholiota terrestris**. Wer Stockschwämmchen sammelt, kennt auch diese Verwandten.
+   - Frage: Was zeigt die Liste ähnlicher Holzpilze?
+   - ✔ Es gibt mehrere Verwandte, die ähnlich aussehen. · ✘ Es gibt keinen ähnlichen Pilz. · ✘ Alle sind giftig.
 
-Quellen: DGfM Positivliste der Speisepilze (Stand 01.05.2026); Wikipedia „Gift-Häubling“ (Glattstieliges Stockschwämmchen nur mikroskopisch); BfS Pilzbericht (Messwerte Bayern); Wikipedia „Gemeines Stockschwämmchen“ (Verbreitung). Geprüft am 24.12.2026.
+Quellen: DGfM Positivliste der Speisepilze (Stand 01.05.2026); Wikipedia „Gift-Häubling“ (Glattstieliges Stockschwämmchen nur mikroskopisch); Wikipedia (engl.) „Kuehneromyces mutabilis“ (ähnliche Holzpilze). Geprüft am 24.12.2026.

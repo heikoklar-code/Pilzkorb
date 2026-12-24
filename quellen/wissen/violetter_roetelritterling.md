@@ -8,11 +8,11 @@ Kategorie: Pilze · Bild im Spiel: `roetelritterling` · Spätherbstpilz, nur gu
 2. Die **Lamellen** sind **graulila**. Der Stiel trägt **weißsilbrige Längsfasern**, das Fleisch ist weich und leicht lila.
    - Frage: Welche Farbe haben die Lamellen?
    - ✔ graulila · ✘ knallgelb · ✘ rosa wie beim Champignon
-3. Er riecht **angenehm würzig und süßlich**. Roh ist er nicht zum Essen gedacht: **Nur gut gegart essen.**
-   - Frage: Darf man ihn roh essen?
-   - ✔ Nein, nur gut gegart. · ✘ Ja, als Salat. · ✘ Ja, wenn er jung ist.
+3. Der Stiel ist **voll**, 5 bis 10 cm lang und unten oft **knollig verdickt**. Der Pilz riecht **angenehm würzig und süßlich**.
+   - Frage: Wie ist der Stiel?
+   - ✔ voll und unten oft verdickt · ✘ hohl wie ein Strohhalm · ✘ mit einer Knolle in einer Scheide
 
-Quellen: Wikipedia „Violetter Rötelritterling“ (Hut 5 bis 15 cm, Lamellen graulila, Stiel weißsilbrige Fasern, Geruch würzig aromatisch); first-nature.com „Lepista nuda“ („must be cooked; never eat them raw“); BfR „Risiko Pilze“ (Rötelritterling essbar, Verwechslung mit Tigerritterling und Lila Dickfuß). Geprüft am 24.12.2026.
+Quellen: Wikipedia „Violetter Rötelritterling“ (Hut 5 bis 15 cm, Lamellen graulila, Stiel weißsilbrige Fasern, Geruch würzig aromatisch); first-nature.com „Lepista nuda“ (Stiel 5 bis 10 cm, voll, oft verdickt); BfR „Risiko Pilze“ (Rötelritterling essbar, Verwechslung mit Tigerritterling und Lila Dickfuß). Geprüft am 24.12.2026.
 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er erscheint spät im Jahr: von **September bis in den Spätherbst**, in milden Wintern sogar bis in den **Dezember**.
@@ -60,30 +60,29 @@ Quellen: Missouri Department of Conservation „Blewit“ (saprotroph, Myzel üb
 2. Manche Menschen **vertragen** ihn auch gegart schlecht. Darum beim ersten Mal nur eine **kleine Portion**. Der süßliche Geschmack wird nicht von allen geschätzt.
    - Frage: Wie probierst du ihn zum ersten Mal?
    - ✔ nur eine kleine Portion · ✘ eine große Pfanne voll · ✘ roh als Test
-3. Das BfR rät, jede Pilzmahlzeit **mindestens 15 Minuten** zu kochen. Gemessene **Cäsium**-Werte lagen in Bayern 2024 bei **0,9 bis 17 Bq/kg**, weit unter dem Grenzwert von **600 Bq/kg**. ⚠ Einzelne Messstellen.
-   - Frage: Wie lange kocht man eine Pilzmahlzeit mindestens?
-   - ✔ mindestens 15 Minuten · ✘ 15 Sekunden · ✘ gar nicht
-   - ⚠ Messwerte nur von einigen Orten in Bayern.
+3. In der Küche passen die Hüte zu **hellem Fleisch, Käse, Reis, Nudeln und Omelett**, immer gründlich gegart. Junge Hüte werden vorher **in der Pfanne gebraten**.
+   - Frage: Wozu passt der Rötelritterling in der Küche?
+   - ✔ zu hellem Fleisch, Käse, Reis und Omelett · ✘ nur roh zu Salat · ✘ nur als Würzpulver
 
-Quellen: first-nature.com „Lepista nuda“ (junge Hüte, gründlich garen, kleine Portion); Missouri Department of Conservation (einige Menschen allergisch, kleine Menge zuerst); BfR „Risiko Pilze“ (15 Minuten kochen); BfS Pilzbericht (Messwerte Bayern 2024). Geprüft am 24.12.2026.
+Quellen: first-nature.com „Lepista nuda“ („must be cooked“, junge Hüte, gründlich garen, kleine Portion, Beilagen); Missouri Department of Conservation (einige Menschen allergisch, kleine Menge zuerst). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Violette Pilze sind giftig.“** Das stimmt nicht: Der Rötelritterling ist essbar. Zugleich gilt: **Farbe allein reicht nie.** Manche sehr giftige Pilze sind blau oder violett.
    - Frage: Sind alle violetten Pilze giftig?
    - ✔ Nein, aber nach der Farbe allein darf man nicht entscheiden. · ✘ Ja, alle. · ✘ Nein, alle sind essbar.
-2. Alte **Giftproben** mit Silberlöffel oder Zwiebel sagen nichts. **Schneckenfraß** beweist keine Essbarkeit: Schnecken vertragen, was Menschen schadet.
-   - Frage: Beweist Schneckenfraß, dass ein Pilz essbar ist?
-   - ✔ Nein, Schnecken vertragen Gifte, die Menschen schaden. · ✘ Ja, Schnecken meiden Giftpilze. · ✘ Ja, bei Pilzen im Garten.
+2. Man kann den Rötelritterling **ziehen**: Bewährt hat sich eine Mischung aus **je 50 Prozent Buchenlaub und Stallmist**, vorher etwa **zwei Wochen kompostiert**. In Nestern im Wurzelbereich von Bäumen gab das **0,8 bis 1,3 kg** in zwei Jahren.
+   - Frage: Was braucht man zum Ziehen?
+   - ✔ eine Mischung aus Laub und Mist als Nährboden · ✘ nur Sand · ✘ nur Wasser
 3. Wer **Stoffe färben** wollte, nutzte Pilze: Zerkleinerte Rötelritterlinge, in einem **Eisentopf** gekocht, färben Stoff oder Papier **grün**. Das ist nur ein Handgriff für den Werkraum, **nicht zum Essen**.
    - Frage: Was färbt Rötelritterling im Eisentopf grün?
    - ✔ Stoff oder Papier · ✘ die Suppe im Topf · ✘ den Boden unter dem Pilz
 
-Quellen: first-nature.com „Lepista nuda“ (Farbe nicht entscheidend, Färben im Eisentopf grün); Stadt Hannover „Wie erkenne ich Giftpilze?“ (Silberlöffel, Zwiebel, Schneckenfraß); Apotheken Umschau. Geprüft am 24.12.2026.
+Quellen: first-nature.com „Lepista nuda“ (Farbe nicht entscheidend, Färben im Eisentopf grün); Gramss, G. (1977): Methoden der Kultur von Lepista nuda, Zeitschrift für Pilzkunde 43 (Substrat, Ertrag). Geprüft am 24.12.2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Er lässt sich **züchten**: Bewährt hat sich eine Mischung aus **je 50 Prozent Buchenlaub und Stallmist**, vorher etwa zwei Wochen kompostiert. Im Versuch gab das rund **2 kg je Quadratmeter**. ⚠ Nur etwa jeder fünfte wild gesammelte Stamm trug in der Kultur Früchte.
-   - Frage: Was braucht man zum Züchten?
-   - ✔ eine Mischung aus Laub und Mist als Nährboden · ✘ nur Sand · ✘ nur Wasser
+1. Der Rötelritterling wurde in **Großbritannien, den Niederlanden und Frankreich** kultiviert. Gezüchtete Pilze schmecken nach Berichten **weniger gut** als wilde. ⚠ Im Versuch trugen nur rund **ein Fünftel** der wild gesammelten Stämme in der Kultur Früchte.
+   - Frage: Wie schmecken gezüchtete Rötelritterlinge laut Berichten?
+   - ✔ weniger gut als wilde · ✘ besser als wilde · ✘ gar nicht
 2. Die Sporen sind **elliptisch, farblos** und etwa **6,5 bis 8,5 tausendstel Millimeter** lang. Fachleute messen sie, um verwandte **Rötelritterlinge** zu trennen, zum Beispiel den **Schmutzigen** und den **Blassblauen Rötelritterling**.
    - Frage: Wozu messen Fachleute die Sporen?
    - ✔ um nah verwandte Arten zu trennen · ✘ um das Alter des Waldes zu zählen · ✘ um den Geschmack zu erraten
@@ -91,4 +90,4 @@ Quellen: first-nature.com „Lepista nuda“ (Farbe nicht entscheidend, Färben 
    - Frage: Was unterscheidet den Schmutzigen vom Violetten Rötelritterling?
    - ✔ Er ist kleiner und wächst eher außerhalb von Wäldern. · ✘ Er ist doppelt so groß. · ✘ Er ist giftig.
 
-Quellen: Gramss, G. (1977): Methoden der Kultur von Lepista nuda, Zeitschrift für Pilzkunde 43 (Substrat, Ertrag, Stämme); Wikipedia „Violetter Rötelritterling“ (Sporenmaße, Verwechslung mit Schmutzigem und Blassblauem Rötelritterling); DGfM Positivliste der Speisepilze. Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Clitocybe nuda“ (Kultur, Geschmack); Gramss 1977 (rund 20 Prozent der Stämme fruchteten); Wikipedia „Violetter Rötelritterling“ (Sporenmaße, Verwechslung mit Schmutzigem und Blassblauem Rötelritterling); DGfM Positivliste der Speisepilze. Geprüft am 24.12.2026.

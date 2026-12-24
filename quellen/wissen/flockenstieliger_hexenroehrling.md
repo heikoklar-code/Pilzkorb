@@ -68,27 +68,27 @@ Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (Mykorrhiza vor allem 
 Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (roh unverträglich, gegart hervorragend); Wikipedia (engl.) „Neoboletus luridiformis“ (roh Erbrechen und Durchfall möglich, Trocknen nicht empfohlen, Einzelfälle auch nach Garen); BfR „Risiko Pilze“ (mindestens 15 Minuten kochen); BfS Pilzbericht (Messstellen Bayern, Grenzwert 600 Bq/kg). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In alten Büchern heißt dieser Pilz **Boletus erythropus**. Heute gilt der Name **Neoboletus erythropus**. Wer ältere Bücher liest, sollte beide Namen kennen, sonst sucht er den falschen Pilz.
+1. In alten Büchern heißt dieser Pilz **Boletus erythropus**. Heute gilt **Neoboletus erythropus**. Der alte Name gilt als ungültig, weil Persoon 1796 damit wohl eine **orangeporige** Art meinte. Wer alte Bücher liest, sollte beide Namen kennen.
    - Frage: Warum lohnt es, beide Namen zu kennen?
    - ✔ Alte Bücher nennen ihn Boletus erythropus. · ✘ Es sind zwei verschiedene Pilze. · ✘ Der alte Name ist ein Warnzeichen für Gift.
-2. Eine alte Regel sagt, **Kochen macht jeden Pilz sicher**. Das stimmt nicht: Beim Netzstieligen Hexenröhrling bleibt trotz Kochen ein Rest Gift, und andere Pilzgifte überstehen die Hitze ganz.
-   - Frage: Macht Kochen jeden Pilz sicher?
-   - ✔ Nein, nicht alle Pilzgifte werden unschädlich. · ✘ Ja, 20 Minuten reichen immer. · ✘ Ja, wenn man Essig dazugibt.
-3. Alte „Giftproben“ mit **Silberlöffel** oder **mitgekochter Zwiebel** sagen nichts. Auch **Schneckenfraß** beweist nichts: Schnecken vertragen Gifte, die für Menschen gefährlich sind.
-   - Frage: Zeigt Schneckenfraß, dass ein Pilz essbar ist?
-   - ✔ Nein, Schnecken vertragen Gifte, die Menschen schaden. · ✘ Ja, Schnecken fressen nur essbare Pilze. · ✘ Ja, wenn sie am Hut sitzen.
+2. Eine alte Regel sagt: **„Was blau anläuft, ist giftig.“** Beim Hexenröhrling stimmt das nicht: Sein Fleisch läuft **stark blau** an, und er ist gegart essbar. Das Blauen allein sagt nichts über Gift.
+   - Frage: Zeigt das Blauen beim Hexenröhrling Gift an?
+   - ✔ Nein, er blaut stark und ist gegart essbar. · ✘ Ja, jeder blauende Pilz ist giftig. · ✘ Ja, aber nur im Herbst.
+3. In manchen Büchern steht, man solle ihn **20 Minuten** kochen. ⚠ Diese Zahl ist **nicht sicher belegt**. Einzelne Menschen reagieren selbst nach dem Garen, darum beim ersten Mal nur wenig essen.
+   - Frage: Wie ist die alte 20-Minuten-Regel einzuordnen?
+   - ✔ Sie steht in manchen Büchern, ist aber nicht sicher belegt. · ✘ Sie ist ein Gesetz. · ✘ Sie gilt nur für Steinpilze.
 
-Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (Synonyme Boletus erythropus, Neoboletus luridiformis); Wikipedia (engl.) „Neoboletus luridiformis“ (alter Name als ungültig, Gelardi, Simonini und Vizzini 2014); BfR „Risiko Pilze“; Apotheken Umschau „Vorsicht beim Pilzesammeln“ (Kochen macht nicht alle Gifte unschädlich, Schnecken); Stadt Hannover „Wie erkenne ich Giftpilze?“ (Silberlöffel, Zwiebel). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Neoboletus luridiformis“ (Boletus erythropus ungültig, Persoon 1796 wohl Suillellus queletii, 20 Minuten laut einigen Büchern, ohne Beleg); Wikipedia „Flockenstieliger Hexen-Röhrling“ (Synonyme); BfR „Risiko Pilze“ (Flockenstieliger essbar, Fleisch blaut stark; 15 Minuten). Geprüft am 24.12.2026.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Unter dem Mikroskop sind die Sporen **spindelförmig** und etwa **12 bis 18 tausendstel Millimeter** lang. Sie färben sich mit Jod-Lösung nicht. Solche Werte nutzen Fachleute, um nah verwandte Hexenröhrlinge sicher zu trennen.
    - Frage: Wozu messen Fachleute die Sporen?
    - ✔ um ähnliche Röhrlinge sicher zu trennen · ✘ um das Alter des Waldes zu bestimmen · ✘ um den Geschmack vorherzusagen
-2. Die Gattung wurde **2014 und 2015** neu geordnet. Der alte Gattungsname **Boletus** wurde auf mehrere Gattungen verteilt, darunter **Neoboletus**. Bücher vor 2014 zeigen darum oft einen anderen Namen.
-   - Frage: Was passierte mit der Gattung Boletus?
-   - ✔ Sie wurde auf mehrere Gattungen verteilt. · ✘ Sie wurde abgeschafft, ohne Ersatz. · ✘ Sie wurde nur umbenannt, nichts sonst.
+2. Ein seltener Verwandter ist **Neoboletus xanthopus**. Er wächst bei **Eichen** und hat **gelblichere Töne**. Fachleute trennen ihn vom Flockenstieligen Hexenröhrling nach Hutfarbe, Stielzeichnung und Röhren.
+   - Frage: Was kennzeichnet den Verwandten Neoboletus xanthopus?
+   - ✔ Er ist seltener, wächst bei Eichen und ist gelblicher. · ✘ Er wächst nur auf Holz. · ✘ Er ist der häufigste Röhrling.
 3. Der Pilz kommt vor allem in **Europa bis Vorderasien** vor. Nachweise gibt es auch in **Nordamerika**, und eine Form wächst in **Nordafrika**.
    - Frage: Wo kommt der Pilz vor?
    - ✔ vor allem in Europa bis Vorderasien · ✘ nur in Deutschland · ✘ nur in Australien
 
-Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (Sporen spindelig 12 bis 18 mal 4,5 bis 6,5 Mikrometer, inamyloid, Verbreitung, Hahn 2015, Vizzini 2014); Wikipedia (engl.) „Neoboletus luridiformis“. Geprüft am 24.12.2026.
+Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (Sporen spindelig 12 bis 18 mal 4,5 bis 6,5 Mikrometer, inamyloid, Neoboletus xanthopus, Verbreitung). Geprüft am 24.12.2026.
