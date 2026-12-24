@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Elster“
 Quellen: NABU „Vogelporträt Elster“; vorhandene Datei `eichelhaeher.md`
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie frisst **fast alles**: Würmer, kleine Tiere, Beeren, Samen, auch **Eier**, Abfälle und Aas.
+1. Sie frisst **fast alles**: Insekten, Würmer, Schnecken, Mäuse, Samen, Früchte, auch **Eier**, Jungvögel, Abfälle und Aas. Im Winter zählen vor allem Samen, Früchte und Reste.
    - Frage: Was frisst die Elster?
-   - ✔ fast alles, auch Würmer und Beeren · ✘ nur Fische · ✘ nur Gras
-2. Sie **versteckt Futter** in kleinen Löchern im Boden und **merkt sich** die Stellen.
-   - Frage: Was zeigt, wie klug sie ist?
-   - ✔ Sie merkt sich ihre Futterverstecke. · ✘ Sie vergisst sofort alles. · ✘ Sie baut Brücken aus Stein.
-3. Ein Paar baut oft **mehrere Nester** und nutzt nur eines. In leeren brüten dann etwa **Turmfalke** und **Waldohreule**.
+   - ✔ fast alles, von Würmern bis Früchten · ✘ ausschließlich Vogeleier · ✘ nur Körner vom Futterhaus
+2. Sie **vergräbt Futter** im Boden und deckt es mit Erde oder Pflanzen zu. Meist holt sie es **innerhalb weniger Tage** wieder, dank gutem **Ortsgedächtnis**.
+   - Frage: Was macht die Elster mit überzähligem Futter?
+   - ✔ Sie vergräbt es und holt es bald wieder. · ✘ Sie hängt es monatelang ins Nest. · ✘ Sie wirft es ins Wasser.
+3. Ein Paar baut oft **mehrere Nester** und brütet nur in **einem**. In die leeren ziehen etwa **Turmfalke** und **Waldohreule** ein, die selbst keine Nester bauen.
    - Frage: Wem helfen leere Elsternnester?
-   - ✔ Turmfalke und Waldohreule · ✘ Forelle und Hecht · ✘ niemandem
+   - ✔ Turmfalke und Waldohreule · ✘ Buntspecht und Kleiber · ✘ Stockente und Blässhuhn
 
-Quellen: NABU „Vogelporträt Elster“; NABU „Elster, Eichelhäher und Rabenkrähe“ (Artenschutz Rabenvögel)
+Quellen: Wikipedia „Elster“; natur-in-nrw.de „Elster“; NABU „Rabenvögel: Vorurteile und Fakten“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Alte **Elsternnester** lässt man stehen, denn andere Vögel ziehen ein.
-   - Frage: Was tust du mit einem leeren Nest im Baum?
-   - ✔ stehen lassen · ✘ sofort herunterholen · ✘ anzünden
-2. Kleine Vögel schützt du im Garten am besten mit **dichten, dornigen Sträuchern** als Versteck.
-   - Frage: Was hilft kleinen Vögeln gegen Nesträuber?
-   - ✔ dichte Sträucher · ✘ eine kahle Rasenfläche · ✘ die Elstern verjagen und Sträucher roden
-3. **Offene Abfälle** und Essensreste locken Elstern an. **Deckel zu** hilft.
-   - Frage: Wie vermeidest du Ärger am Müllplatz?
-   - ✔ Abfälle gut verschließen · ✘ Reste offen hinlegen · ✘ Tonnen offen lassen
+1. Ein leeres Elsternnest im Winter ist kein Müll. Lass es **stehen**: Es kann im Frühjahr die Wohnung für einen **Falken oder eine Eule** werden.
+   - Frage: Was tust du mit einem leeren Elsternnest im Baum?
+   - ✔ stehen lassen als Wohnung für Falke oder Eule · ✘ herunterholen, damit nichts einzieht · ✘ mit Folie zubinden
+2. Elstern räumen auch **Aas** weg, also tote Tiere. Damit sind sie Teil der **Gesundheitspolizei** draußen.
+   - Frage: Welchen Nutzen haben Elstern?
+   - ✔ Sie beseitigen tote Tiere. · ✘ Sie bestäuben die Obstbäume. · ✘ Sie fangen vor allem Wühlmäuse unter der Erde.
+3. Wer kleine Vögel schützen will, pflanzt **dichte, dornige Sträucher**. Dort kommen Nesträuber schwer an die Brut.
+   - Frage: Wie schützt du kleine Vögel am besten vor Nesträubern?
+   - ✔ mit dichten, dornigen Sträuchern · ✘ mit einer kahlen Rasenfläche · ✘ durch Zerstören der Elsternnester
 
-Quellen: NABU „Vogelporträt Elster“ und „Artenschutz Rabenvögel“ (Lebensraumverlust, Nahrung)
+Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; NABU „Vogelporträt Elster“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die „**diebische Elster**“ ist ein **Irrtum**. Dass sie gezielt Glitzerndes stiehlt, ist **nicht nachgewiesen**. In Versuchen war sie davor eher **scheu**.
-   - Frage: Stiehlt die Elster gezielt Schmuck?
-   - ✔ Nein, das ist nicht belegt. · ✘ Ja, jeden Tag. · ✘ Ja, aber nur Gold.
-2. „**Die Elstern sind schuld**, dass es weniger Singvögel gibt“ stimmt **nicht**. Vor allem fehlen **Lebensraum und Insekten**.
-   - Frage: Was ist der Hauptgrund für weniger Singvögel?
-   - ✔ fehlender Lebensraum und fehlende Insekten · ✘ die Elster allein · ✘ zu viele Hecken
-3. „Es gibt **viel zu viele** Elstern“ ist **nicht belegt**. Man sieht sie nur öfter, weil sie **in die Siedlungen** gezogen sind.
-   - Frage: Warum sieht man Elstern heute oft?
-   - ✔ weil sie in die Siedlungen gezogen sind · ✘ weil sie sich täglich verdoppeln · ✘ weil alle anderen Vögel weg sind
+1. Die „**diebische Elster**“ hält keiner Prüfung stand. Forscher boten wilden Elstern glänzende Dinge an: In **64 Versuchen** berührten sie nur **zweimal** eines und ließen es sofort fallen.
+   - Frage: Was zeigte der Versuch mit glänzenden Dingen?
+   - ✔ Die Elstern mieden sie fast immer. · ✘ Die Elstern schleppten alles ins Nest. · ✘ Die Elstern nahmen nur Goldenes mit.
+2. „**Die Elster rottet die Singvögel aus**“ stimmt **nicht**. Sie frisst zwar Eier und Junge, aber zu wenig, um die **Bestände** spürbar zu verringern. Wo man Elstern tötete, gab es dadurch nicht mehr Singvögel.
+   - Frage: Was passiert mit den Singvögeln, wenn man Elstern tötet?
+   - ✔ Es werden dadurch nicht mehr. · ✘ Sie verdoppeln sich sofort. · ✘ Sie verschwinden dann ganz.
+3. „Es werden **immer mehr** Elstern“ täuscht. Sie sind in die **Städte und Dörfer** gezogen, wo wir sie sehen. In der **offenen Feldflur** sind sie dagegen **weniger** geworden.
+   - Frage: Wo sind Elstern weniger geworden?
+   - ✔ in der offenen Feldflur · ✘ in den Städten · ✘ in den Dörfern und Gärten
 
-Quellen: NABU „Vogelporträt Elster“ und „Artenschutz Rabenvögel“; Universität Exeter 2014 (Versuche mit glänzenden Dingen)
+Quellen: Universität Exeter, Pressemitteilung August 2014; NABU „Vogelporträt Elster“ und „Rabenvogeljagd“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In den meisten Bundesländern darf die Elster **nur nach Jagdrecht** bejagt werden. Selbst fangen, töten oder Nester zerstören darfst du **nicht**.
-   - Frage: Darfst du Elstern im Garten selbst töten?
-   - ✔ Nein. · ✘ Ja, jederzeit. · ✘ Ja, wenn sie laut sind.
-2. **Vielfältige Gärten und Feldränder** mit Hecken und Insekten helfen **allen** Vögeln mehr als der Kampf gegen Elstern.
-   - Frage: Was hilft den Singvögeln wirklich?
-   - ✔ Hecken und insektenreiche Flächen · ✘ Elsternnester zerstören · ✘ Rasen jede Woche kurz mähen
-3. Erzähl weiter: Wer **genau hinschaut**, sieht einen **klugen Vogel**, keinen Bösewicht.
-   - Frage: Was gibst du über die Elster weiter?
-   - ✔ Sie ist klug und wird oft zu Unrecht beschuldigt. · ✘ Sie ist gefährlich für Menschen. · ✘ Sie stiehlt jeden Ring.
+1. Die Elster besteht den **Spiegeltest**: Manche Elstern, die im Spiegel einen **roten Fleck** an ihrer Kehle sahen, versuchten ihn dort **wegzukratzen**. Das kannte man vorher vor allem von **Menschenaffen**.
+   - Frage: Was zeigt der Spiegeltest bei der Elster?
+   - ✔ Sie erkennt sich offenbar selbst im Spiegel. · ✘ Sie kann keine Farben sehen. · ✘ Sie erkennt Menschen an der Stimme.
+2. **Jungvögel** erkennst du am **roten Rachen**, am **kürzeren, matteren Schwanz** und oft an **gräulichen Federn** außen an der Schulter.
+   - Frage: Woran erkennst du eine junge Elster?
+   - ✔ am kürzeren, matteren Schwanz und roten Rachen · ✘ an einem ganz weißen Kopf · ✘ an gelben Flügeln
+3. ⚠ Die Elster steht seit **1994** auf der EU-Liste der Arten, die bejagt werden dürfen (Anhang II/2). Ob und **wann** gejagt wird, regelt **jedes Bundesland anders**. Selbst töten darfst du sie **nicht**.
+   - Frage: Wer regelt, ob und wann Elstern bejagt werden?
+   - ✔ jedes Bundesland für sich · ✘ jeder Gartenbesitzer selbst · ✘ die Gemeinde per Aushang am Rathaus
 
-Quellen: NABU „Artenschutz Rabenvögel“; Landesjagdgesetze ⚠; Bundesnaturschutzgesetz § 39
+Quellen: Prior u. a. (2008), PLoS Biology, Zusammenfassung der Ruhr-Universität Bochum; Wikipedia „Elster“; NABU „Rabenvögel: Vorurteile und Fakten“
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Wintergoldhähnchen“; BirdLife Österreich „W
 Quellen: NABU „Vogelporträt Wintergoldhähnchen“; BirdLife Österreich „Wintergoldhähnchen“; NABU-Hinweise zum Hören hoher Vogelstimmen (allgemein) ⚠
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Es frisst **winzige Insekten und Spinnen**, die es **unter Zweigen** und zwischen Nadeln absammelt, oft **kopfüber**.
-   - Frage: Wo findet es seine Nahrung?
-   - ✔ zwischen Nadeln und unter Zweigen · ✘ tief in der Erde · ✘ im Wasser
-2. Im Winter ist es oft in **gemischten Trupps** mit Meisen, Kleibern und Baumläufern unterwegs.
-   - Frage: Was lohnt sich, wenn du Meisen im Winterwald hörst?
-   - ✔ auch auf Goldhähnchen achten · ✘ sofort umkehren · ✘ die Vögel verscheuchen
-3. Ein **Gelege** kann bis zu **12 Eier** haben. Zusammen wiegen sie oft **mehr als das Weibchen** selbst.
-   - Frage: Wie viele Eier sind möglich?
-   - ✔ bis etwa 12 · ✘ höchstens eines · ✘ über 200
+1. Den größten Teil seiner Nahrung machen **Springschwänze** aus. Das sind winzige Tierchen auf der Rinde, die es **auch im Winter** gibt.
+   - Frage: Was frisst das Wintergoldhähnchen am meisten?
+   - ✔ Springschwänze von der Rinde · ✘ Fichtensamen aus den Zapfen · ✘ Regenwürmer aus der Erde
+2. Es muss **jeden Tag mindestens so viel fressen, wie es selbst wiegt**. Darum ist es ständig in Bewegung. Störungen kosten es wertvolle Zeit.
+   - Frage: Wie viel muss ein Goldhähnchen am Tag mindestens fressen?
+   - ✔ so viel, wie es selbst wiegt · ✘ ein Zehntel seines Gewichts · ✘ so viel wie eine Amsel wiegt
+3. Nachts schläft es auf einem Ast **dichter Fichten**, von oben durch Zweige geschützt. Im Winter sitzen dort **mehrere zusammen**, oft eng aneinander.
+   - Frage: Wie verbringen Goldhähnchen oft die Winternacht?
+   - ✔ mehrere dicht beisammen in einer Fichte · ✘ einzeln auf dem Waldboden · ✘ im Schlamm am Teichrand
 
-Quellen: NABU „Vogelporträt Wintergoldhähnchen“; BirdLife Österreich „Wintergoldhähnchen“; Schweizerische Vogelwarte „Tannenmeise“ (Wintertrupps)
+Quellen: Wikipedia „Wintergoldhähnchen“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Am Futterplatz mag es **Fettfutter** und **getrocknete Insekten**.
-   - Frage: Was frisst es am Futterplatz gern?
-   - ✔ Fettfutter und getrocknete Insekten · ✘ Brot · ✘ gesalzene Nüsse
-2. Es traut sich eher an **geschützte** Futterplätze. **Tannenzweige** rund um das Futter helfen.
-   - Frage: Wie machst du den Futterplatz angenehm?
-   - ✔ geschützt, mit Tannenzweigen ringsum · ✘ mitten auf kahlem Pflaster · ✘ neben dem Katzenkorb
-3. **Fichten und andere Nadelbäume** im Garten und Park geben ihm Nahrung und Deckung.
-   - Frage: Welche Bäume helfen ihm?
-   - ✔ Nadelbäume · ✘ Bäume aus Plastik · ✘ nur Obstspaliere
+1. In einem Mischwald reicht **eine einzelne Fichte** zum Brüten meist nicht. Es braucht **Gruppen von mindestens etwa 16 bis 20 Fichten**. Solche Gruppen zu erhalten hilft ihm.
+   - Frage: Was braucht es im Mischwald zum Brüten?
+   - ✔ eine ganze Gruppe von Fichten · ✘ eine einzelne junge Birke · ✘ einen Stapel Brennholz
+2. Am gefährlichsten sind **Spätherbst und Winter**: Nahrungsmangel, Kälte und **Eis auf den Zweigen**, das die Beutetiere einschließt.
+   - Frage: Warum ist Eis auf den Zweigen für das Goldhähnchen gefährlich?
+   - ✔ Es kommt nicht mehr an seine Nahrung. · ✘ Es kann darauf nicht mehr singen. · ✘ Das Eis macht die Fichten für immer kahl.
+3. Am Futterplatz helfen **Talg** (Rinderfett) und **getrocknete Insekten**, geschützt angeboten, zum Beispiel **mit Fichtenzweigen verkleidet**.
+   - Frage: Wie bietest du ihm Futter am besten an?
+   - ✔ Fett und Insekten, mit Fichtenzweigen geschützt · ✘ Körner offen auf kahlem Pflaster · ✘ Brot in einer Schale am Boden
 
-Quellen: NABU „Vogelporträt Wintergoldhähnchen“
+Quellen: BirdLife Österreich „Wintergoldhähnchen“; LBV „Wintergoldhähnchen“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Alle kleinen Vögel ziehen im Winter in den Süden“ ist **falsch**. Selbst der kleinste bleibt oft da und braucht dann Ruhe und Nahrung.
-   - Frage: Ziehen alle kleinen Vögel im Winter weg?
-   - ✔ Nein, viele bleiben. · ✘ Ja, alle. · ✘ Ja, alle unter 20 Gramm.
-2. „Im Winter gibt es **keine Insekten**“ stimmt **nicht**. Das Goldhähnchen findet sie an den Zweigen.
-   - Frage: Findet ein Vogel im Winter noch Insekten?
-   - ✔ Ja, zum Beispiel zwischen Nadeln. · ✘ Nein, es gibt gar keine. · ✘ Nur im Kühlschrank.
-3. „Brot hilft den Vögeln über den Winter“ ist **falsch**. Besser ist **Futter ohne Salz**, für dieses Vögelchen **fein und fettreich**.
-   - Frage: Welches Futter passt?
-   - ✔ feines, fettreiches Futter ohne Salz · ✘ Brotkanten · ✘ Wurstreste
+1. „So ein Winzling kann **nicht weit fliegen**“ ist ein **Irrtum**. Viele Wintergoldhähnchen aus **Skandinavien** überqueren auf dem Weg nach Süden die **Nordsee**.
+   - Frage: Was schaffen viele Goldhähnchen aus Skandinavien?
+   - ✔ Sie überqueren die Nordsee. · ✘ Sie fliegen nie weiter als einen Kilometer. · ✘ Sie wandern zu Fuß nach Süden.
+2. „Ich höre nichts, also ist **keines da**“ ist ein Trugschluss. Viele, besonders ältere Menschen hören die **sehr hohen Töne** nicht. Eine **Tonaufnahme** hilft beim Prüfen.
+   - Frage: Was hilft, wenn du sehr hohe Vogelstimmen schlecht hörst?
+   - ✔ eine Aufnahme machen und prüfen · ✘ lauter rufen · ✘ nur bei Regen suchen
+3. „Am Scheitel sieht man sofort, ob es ein **Männchen** ist“ stimmt **nicht**. Das **Orange** des Männchens ist oft **verdeckt**. Jungvögel haben noch **gar keinen** gelben Scheitel.
+   - Frage: Warum ist das Geschlecht draußen oft nicht sicher zu erkennen?
+   - ✔ Das Orange des Männchens ist oft verdeckt. · ✘ Beide Geschlechter sind immer ohne Scheitel. · ✘ Männchen sind doppelt so groß und darum unsichtbar.
 
-Quellen: NABU „Vogelporträt Wintergoldhähnchen“; NABU-Fütterungshinweise
+Quellen: LBV „Wintergoldhähnchen“; Wikipedia „Wintergoldhähnchen“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das Nest ist in den Zweigen **kaum zu sehen**. Während der **Brutzeit** fällt man dichte Nadelbäume möglichst nicht.
-   - Frage: Wann fällt man eine dichte Fichte besser nicht?
-   - ✔ in der Brutzeit · ✘ im November · ✘ nach dem ersten Frost
-2. **Alte Fichten** mit dichten, hängenden Zweigen sind besonders wertvoll.
-   - Frage: Welche Fichten sind für das Goldhähnchen wertvoll?
-   - ✔ alte mit dichten Zweigen · ✘ frisch abgesägte · ✘ die ohne Nadeln
-3. Zeig anderen, wie man es findet: **hoch hinhören** und in den **Nadelzweigen** nach Bewegung schauen.
-   - Frage: Wie findet man ein Goldhähnchen?
-   - ✔ auf feine, hohe Rufe achten und in die Zweige schauen · ✘ unter Steinen graben · ✘ nachts mit der Lampe ins Nest leuchten
+1. Seine Füße sind für Nadelzweige gebaut: **dicke Schwielen** an den Sohlen und eine **lange, gebogene Hinterkralle**. Beim Sommergoldhähnchen sind die Schwielen **schwächer**.
+   - Frage: Was hilft dem Wintergoldhähnchen, sich im Nadelzweig zu halten?
+   - ✔ dicke Sohlenschwielen und eine lange Hinterkralle · ✘ Schwimmhäute zwischen den Zehen · ✘ Saugnäpfe an den Flügeln
+2. Das kugelige Hängenest hat **drei Schichten**: außen Moos und Flechten, verklebt mit **Gespinsten von Spinnen und Raupen**, dann lockeres Moos, innen **Federn und Haare**. Der Bau dauert etwa **20 Tage**.
+   - Frage: Womit wird die Außenwand des Nestes zusammengehalten?
+   - ✔ mit Gespinsten von Spinnen und Raupen · ✘ mit nassem Lehm · ✘ mit Baumharz aus dem Schnabel
+3. Oft gibt es eine **Schachtelbrut**: Das Weibchen legt schon die **zweiten Eier**, während die ersten Jungen noch nicht flügge sind. Die ersten versorgt dann vor allem das **Männchen**.
+   - Frage: Was bedeutet Schachtelbrut beim Goldhähnchen?
+   - ✔ Die zweite Brut beginnt, bevor die erste flügge ist. · ✘ Die Eier liegen in einer Schachtel aus Rinde. · ✘ Zwei Arten brüten gemeinsam in einem Nest.
 
-Quellen: BirdLife Österreich „Wintergoldhähnchen“; Bundesnaturschutzgesetz § 39 und § 44
+Quellen: Wikipedia „Wintergoldhähnchen“
 
-(Alle Stufen geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -41,55 +41,55 @@ Quellen: NABU „Vogelporträt Haubenmeise“; Wikipedia „Haubenmeise“ (Brut
 Quellen: NABU „Vogelporträt Haubenmeise“ und „Vogelporträt Tannenmeise“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie **hackt ihre Bruthöhle selbst** in morsches Holz. Vor allem das Weibchen arbeitet daran.
-   - Frage: Wie kommt die Haubenmeise zu ihrer Höhle?
-   - ✔ Sie hackt sie selbst in morsches Holz. · ✘ Sie gräbt sie in Sand. · ✘ Sie baut sie aus Lehm ans Haus.
-2. Sie frisst **Insekten und Spinnen**. Im Winter kommen **Samen von Nadelbäumen** dazu.
-   - Frage: Wovon lebt sie im Winter besonders?
-   - ✔ auch von Samen der Nadelbäume · ✘ von Gras · ✘ von Fischen
-3. Paare bleiben meist **lange zusammen**, in einer Art **Dauerehe**.
-   - Frage: Wie leben Haubenmeisen als Paar?
-   - ✔ meist lange zusammen · ✘ jede Woche mit neuem Partner · ✘ immer allein, auch zur Brut
+1. Das Weibchen **meißelt** die Bruthöhle meist **selbst** in morsche Stämme oder Stümpfe. Sie sieht einer kleinen Spechthöhle ähnlich. Fehlt morsches Holz, nimmt es auch eine fertige Höhle.
+   - Frage: Wer baut bei der Haubenmeise meist die Höhle?
+   - ✔ das Weibchen selbst, in morschem Holz · ✘ das Männchen, in frischem, hartem Holz · ✘ immer ein Specht, der sie verschenkt
+2. Ihr Nest besteht aus **Moos, Flechten**, weicher **Tier- und Pflanzenwolle** und **Spinnweben**. Flechten sind die grauen Krusten und Bärte auf alten Ästen.
+   - Frage: Woraus baut die Haubenmeise ihr Nest?
+   - ✔ aus Moos, Flechten, Wolle und Spinnweben · ✘ aus Lehm, Steinen und nassem Schlamm · ✘ aus groben Ästen mit einem Dach darüber
+3. Sie **versteckt Samen und Insekten** im Geäst zwischen Flechten. Das meiste frisst sie schon **nach wenigen Tagen**, nur einen Teil hebt sie länger auf.
+   - Frage: Wann frisst sie die meisten ihrer Vorräte?
+   - ✔ schon nach wenigen Tagen · ✘ erst im übernächsten Jahr · ✘ niemals, sie vergisst alle
 
-Quellen: NABU „Vogelporträt Haubenmeise“; Wikipedia „Haubenmeise“ (Höhlenbau)
+Quellen: BirdLife Österreich „Haubenmeise“; Wikipedia „Haubenmeise“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. **Morsche Stümpfe und Stämme** helfen ihr am meisten, weil sie dort ihre Höhle zimmern kann.
-   - Frage: Was lässt du für sie stehen?
-   - ✔ morsche Stümpfe und Stämme · ✘ blanke Zaunpfähle aus Metall · ✘ leere Blumentöpfe
-2. **Nistkästen** nimmt sie nur **selten** an. Wenn, dann mit Flugloch von **26 bis 28 mm**.
+1. Zur Nahrungssuche bevorzugt sie **Nadelbaumäste voller Flechten**. Solche alten, bewachsenen Kiefern und Fichten lohnt es stehen zu lassen.
+   - Frage: Wo sucht die Haubenmeise bevorzugt ihr Futter?
+   - ✔ auf Nadelbaumästen mit vielen Flechten · ✘ auf frisch gemähten Wiesen · ✘ auf glatten jungen Obstbäumen
+2. **Morsche Stümpfe und Stämme** helfen ihr am meisten. Gewöhnliche Nistkästen nimmt sie **nur ausnahmsweise**. Kästen aus einem **Stück Stamm** mag sie dann offenbar lieber.
+   - Frage: Welche Nisthilfe nimmt sie eher an?
+   - ✔ einen Kasten aus einem Stück Baumstamm · ✘ eine glatte Dose aus Metall · ✘ ein offenes Körbchen aus Draht
+3. Hängst du doch einen Kasten auf, braucht er ein Flugloch von **26 bis 28 mm**. Er gehört dorthin, wo **Nadelbäume** stehen.
    - Frage: Welches Flugloch passt für die Haubenmeise?
-   - ✔ 26 bis 28 mm · ✘ 10 cm · ✘ 5 mm
-3. Ans **Futterhaus** kommt sie selten und ist dort **scheu**. Ruhe und **Nadelbäume** in der Nähe helfen.
-   - Frage: Wie ist die Haubenmeise am Futterhaus?
-   - ✔ selten und scheu · ✘ immer in großen Schwärmen · ✘ so zahm, dass man sie anfasst
+   - ✔ 26 bis 28 mm · ✘ 45 bis 50 mm · ✘ 10 bis 12 mm
 
-Quellen: NABU „Vogelporträt Haubenmeise“ und Nistkasten-Hinweise (Lochgrößen)
+Quellen: BirdLife Österreich „Haubenmeise“; Wikipedia „Haubenmeise“; NABU „Vogelporträt Haubenmeise“ und Nistkasten-Hinweise
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Totes Holz muss weg, damit der Wald **ordentlich** ist“ ist ein **Irrtum**. Morsches Holz ist für viele Tiere Wohnraum.
-   - Frage: Ist ein aufgeräumter Wald ohne Totholz besser für Vögel?
-   - ✔ Nein, Totholz ist wichtiger Wohnraum. · ✘ Ja, immer. · ✘ Ja, nur im Frühling.
-2. **Alte Nester** im Nistkasten mit Flöhen und Milben räumt man ab **September** aus.
-   - Frage: Wann reinigst du einen Nistkasten?
-   - ✔ ab September · ✘ mitten in der Brutzeit · ✘ gar nie, das ist verboten
-3. „Vögel bekommen **Brot und Essensreste**“ ist falsch. Besser sind **Körner und Fett ohne Salz**.
-   - Frage: Was legst du ins Futterhaus?
-   - ✔ Körner und Fett ohne Salz · ✘ salzigen Speck · ✘ Brotreste
+1. „Morsches Holz muss weg, damit der Wald **ordentlich** ist“ ist ein **Irrtum**. Gerade in morschen Stümpfen zimmert die Haubenmeise ihre Kinderstube.
+   - Frage: Was nimmt man ihr, wenn man alle morschen Stümpfe wegräumt?
+   - ✔ den Platz für ihre selbstgebaute Höhle · ✘ ihr einziges Trinkwasser · ✘ ihren Schutz vor dem Regen beim Fliegen
+2. „Meisen kommen alle ans **Futterhaus**. Sehe ich dort keine Haubenmeise, gibt es keine“ stimmt **nicht**. Sie kommt selten und scheu. Sicherer findest du sie mit dem **Ohr**.
+   - Frage: Wie prüfst du am besten, ob Haubenmeisen da sind?
+   - ✔ auf ihren rollenden Ruf im Nadelwald achten · ✘ nur am Futterhaus auf sie warten · ✘ nachts die Nistkästen öffnen
+3. „Haubenmeisen gibt es nur im **tiefen Bergwald**“ ist **falsch**. Auch in **Parks und Gärten** leben sie, wenn dort **genug Nadelbäume** stehen.
+   - Frage: Kann die Haubenmeise im Garten oder Park leben?
+   - ✔ Ja, wenn genug Nadelbäume da sind. · ✘ Nein, nur oberhalb der Baumgrenze. · ✘ Ja, aber nur ganz ohne Nadelbäume.
 
-Quellen: NABU Nistkasten-Hinweise; NABU Fütterungshinweise
+Quellen: NABU „Vogelporträt Haubenmeise“; BirdLife Österreich „Haubenmeise“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein **Nest** wird nicht gestört und nicht ausgeräumt. Alle heimischen Vögel sind **geschützt**.
-   - Frage: Du findest eine bewohnte Höhle. Was tust du?
-   - ✔ Abstand halten und in Ruhe lassen · ✘ hineingreifen und nachzählen · ✘ die Höhle mitnehmen
-2. **Hecken und Gebüsche** werden vom **1. März bis 30. September** nicht radikal geschnitten.
-   - Frage: Wann darf man Hecken nicht auf den Stock setzen?
-   - ✔ vom 1. März bis 30. September · ✘ nur an Sonntagen · ✘ nur im Dezember
-3. Beim Zählen wie der **„Stunde der Gartenvögel“** hilfst du zu sehen, wie es den Vögeln geht.
-   - Frage: Wie hilfst du den Fachleuten?
-   - ✔ Vögel zählen und melden · ✘ Vögel fangen · ✘ Eier einsammeln
+1. Das Weibchen brütet **13 bis 16 Tage** und wird dabei vom **Männchen gefüttert**. Die Jungen bleiben **18 bis 22 Tage** im Nest.
+   - Frage: Wer versorgt das brütende Weibchen?
+   - ✔ das Männchen · ✘ die Jungen vom Vorjahr · ✘ niemand, es hungert bis zum Schlüpfen
+2. Nach dem Ausfliegen sind die Jungen noch nicht selbstständig. Beide Eltern **füttern sie noch etwa drei Wochen** weiter. Ein bettelnder Jungvogel ist also meist **nicht verwaist**.
+   - Frage: Wie lange werden die Jungen nach dem Ausfliegen noch gefüttert?
+   - ✔ etwa drei Wochen · ✘ gar nicht mehr · ✘ ein ganzes Jahr
+3. Es gibt sie fast nur in **Europa**, von Portugal bis zum **Ural**. In Deutschland brüten etwa **330.000 bis 520.000 Paare**, der Bestand gilt als **stabil**.
+   - Frage: Wie steht es um die Haubenmeise in Deutschland?
+   - ✔ Der Bestand gilt als stabil. · ✘ Sie ist hier ausgestorben. · ✘ Sie kommt nur noch im Zoo vor.
 
-Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 und § 44; NABU „Stunde der Gartenvögel“
+Quellen: Wikipedia „Haubenmeise“; NABU „Vogelporträt Haubenmeise“ (Bestand)
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

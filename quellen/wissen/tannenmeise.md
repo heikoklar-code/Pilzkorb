@@ -41,55 +41,55 @@ Quellen: LBV „Tannenmeise“; NABU „Vogelporträt Tannenmeise“; BirdLife �
 Quellen: NABU „Vogelporträt Tannenmeise“
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie **versteckt Samen** zwischen Nadeln und Zweigen und holt sie in **knappen Zeiten** wieder.
-   - Frage: Wozu versteckt die Tannenmeise Samen?
-   - ✔ als Vorrat für knappe Zeiten · ✘ um Bäume zu schmücken · ✘ als Nest für Eier
-2. Im Sommer frisst sie fast nur **Insekten und Spinnen**, im Winter auch **Samen der Nadelbäume**.
-   - Frage: Was frisst sie vor allem im Sommer?
-   - ✔ Insekten und Spinnen · ✘ nur Beeren · ✘ Fische
-3. Im Winter zieht sie oft in **gemischten Trupps** mit anderen Meisen, Kleibern und Goldhähnchen umher.
-   - Frage: Mit wem ist sie im Winter oft unterwegs?
-   - ✔ mit anderen kleinen Waldvögeln · ✘ mit Enten · ✘ mit Eulen
+1. Überzählige Samen **versteckt** sie **zwischen Nadeln und Ästchen** als Vorrat für magere Zeiten.
+   - Frage: Wo legt die Tannenmeise ihren Vorrat an?
+   - ✔ zwischen Nadeln und kleinen Ästen · ✘ in großen Haufen am Bachufer · ✘ in einem Beutel unter dem Nest
+2. Einen Samen **hält sie mit den Füßen fest** und **öffnet ihn mit dem Schnabel**. Die Füße dienen ihr dabei wie ein Schraubstock.
+   - Frage: Wie öffnet die Tannenmeise einen Samen?
+   - ✔ Sie hält ihn mit den Füßen und hackt ihn auf. · ✘ Sie schluckt ihn ganz mit der Schale. · ✘ Sie wirft ihn auf die Straße.
+3. Jungvögel sehen **matter** aus: Der Kopf ist noch **nicht glänzend schwarz**, Wangen und Nackenfleck sind **gelblich**. Das ist keine andere Art.
+   - Frage: Woran erkennst du eine junge Tannenmeise?
+   - ✔ an gelblichen Wangen und gelblichem Nackenfleck · ✘ an einem roten Fleck auf der Brust · ✘ an einer langen blauen Haube
 
-Quellen: LBV „Tannenmeise“; BirdLife Österreich „Tannenmeise“; Schweizerische Vogelwarte „Tannenmeise“
+Quellen: BirdLife Österreich „Tannenmeise“; Wikipedia (englisch) „Coal tit“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Sie brütet in **Höhlen**, oft **tief unten**: in Baumlöchern, Mauerspalten, unter Wurzeln oder sogar in **Mäuselöchern**.
-   - Frage: Wo kann ein Nest der Tannenmeise sein?
-   - ✔ auch dicht am Boden, etwa im Mäuseloch · ✘ nur offen auf der Wiese · ✘ nur auf dem Wasser
-2. Ein **Nistkasten** mit Flugloch von **26 bis 28 mm** kann helfen, vor allem in Gärten nahe am Nadelwald.
-   - Frage: Welches Flugloch passt?
-   - ✔ 26 bis 28 mm · ✘ 10 cm · ✘ 3 mm
-3. Am **Futterhaus** mag sie **fettreiches Futter** und Samen. **Dichte Nadelbäume** geben ihr Schutz.
-   - Frage: Was hilft ihr im Garten?
-   - ✔ fettreiches Futter und dichte Nadelbäume · ✘ salzige Essensreste · ✘ ein kahler Steingarten
+1. Gern nistet sie **ganz unten**, etwa in einem **morschen Baumstumpf** am Boden. **Stümpfe und Wurzelwerk** stehen zu lassen hilft ihr deshalb besonders.
+   - Frage: Was hilft der Tannenmeise bei der Brut besonders?
+   - ✔ morsche Stümpfe am Boden stehen lassen · ✘ alle Stümpfe ausfräsen · ✘ Nester aus Draht an Masten hängen
+2. Sie nistet auch in **Erdlöchern, Mauerspalten** und sogar **Mäuselöchern**. **Nistkästen** (Flugloch **26 bis 28 mm**) nimmt sie nur **vereinzelt** an.
+   - Frage: Wo kann das Nest einer Tannenmeise überall sein?
+   - ✔ auch in einem Mäuseloch am Boden · ✘ nur in Nistkästen · ✘ nur frei in der Baumkrone
+3. In die Höhle baut sie ein dichtes Nest aus **Moos, Haaren und Gras**, weich ausgelegt mit **Kaninchenfell oder Federn**.
+   - Frage: Womit ist ihr Nest innen weich ausgelegt?
+   - ✔ mit Kaninchenfell oder Federn · ✘ mit Lehm und Kieseln · ✘ mit spitzen Dornen
 
-Quellen: NABU „Vogelporträt Tannenmeise“ und Nistkasten-Hinweise; LBV „Tannenmeise“; BirdLife Österreich „Tannenmeise“
+Quellen: Wikipedia (englisch) „Coal tit“; LBV „Tannenmeise“; NABU Nistkasten-Hinweise
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Der Name sagt es: Sie lebt **nur auf Tannen**“ stimmt **nicht**. Sie liebt Nadelbäume allgemein, besonders Fichten.
-   - Frage: Lebt die Tannenmeise nur auf Tannen?
-   - ✔ Nein, auch und vor allem auf Fichten. · ✘ Ja, nur auf Tannen. · ✘ Nein, sie lebt nur im Wasser.
-2. „Brot ist gutes Vogelfutter“ ist **falsch**. Besser sind **Körner und Fett ohne Salz**.
-   - Frage: Was gibst du Meisen im Winter?
-   - ✔ Körner und Fett ohne Salz · ✘ Brot · ✘ Chips
-3. Ein **Nistkasten** wird ab **September** gereinigt: Altes Nest mit Flöhen und Milben raus.
-   - Frage: Wann reinigst du den Nistkasten?
-   - ✔ ab September · ✘ während der Brut · ✘ im Mai
+1. „Weißer Fleck im Nacken, also Tannenmeise“ ist **zu kurz gedacht**. Auch die **Kohlmeise** hat einen Nackenfleck, aber einen **gelblichgrünen**, und dazu die gelbe Brust.
+   - Frage: Welche Meise hat einen gelblichgrünen Nackenfleck?
+   - ✔ die Kohlmeise · ✘ die Tannenmeise · ✘ die Haubenmeise
+2. „Sie heißt Tannenmeise, also lebt sie **nur auf Tannen**“ stimmt **nicht**. Sie ist besonders an **Fichten** gebunden, vor allem an **alte** Bestände.
+   - Frage: An welchen Baum ist die Tannenmeise besonders gebunden?
+   - ✔ an die Fichte · ✘ an die Weide · ✘ an den Apfelbaum
+3. „Eine Höhlenbrüterin braucht **Baumhöhlen**“ ist nur halb wahr. Sie weicht auch auf **Fels- und Erdspalten** aus. Ein Nest in einer Böschung ist also kein verirrtes Nest.
+   - Frage: Wo kann die Tannenmeise auch brüten, wenn keine Baumhöhle da ist?
+   - ✔ in Fels- und Erdspalten · ✘ auf dem offenen Wasser · ✘ in einem Netz aus Gras am Halm
 
-Quellen: NABU „Vogelporträt Tannenmeise“; NABU Fütterungs- und Nistkasten-Hinweise; LBV „Tannenmeise“
+Quellen: LBV „Tannenmeise“; BirdLife Österreich „Tannenmeise“; Wikipedia „Tannenmeise“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Gesunde Nadelwälder** sind ihr Zuhause. Leiden Fichten und Tannen, leidet auch sie.
-   - Frage: Was bedroht den Lebensraum der Tannenmeise?
-   - ✔ das Absterben von Fichten und Tannen · ✘ zu viele alte Bäume · ✘ Vogelzähler
-2. **Alte Bäume mit Höhlen** und Wurzelwerk lässt man stehen.
-   - Frage: Was schützt ihre Brutplätze?
-   - ✔ alte Bäume mit Höhlen stehen lassen · ✘ alle Löcher zuschmieren · ✘ Wurzeln ausgraben
-3. Ein bewohntes **Nest** bleibt in Ruhe. Heimische Vögel sind **gesetzlich geschützt**.
-   - Frage: Darf man ein bewohntes Nest entfernen?
-   - ✔ Nein, es ist geschützt. · ✘ Ja, jederzeit. · ✘ Ja, wenn die Eier klein sind.
+1. Sie brütet etwa **14 Tage**. Danach bleiben die Jungen noch **16 bis 23 Tage** in der Höhle. In guten Jahren folgt eine **zweite Brut**.
+   - Frage: Wie lange wird ein Gelege der Tannenmeise ungefähr bebrütet?
+   - ✔ etwa 14 Tage · ✘ etwa 2 Tage · ✘ etwa 3 Monate
+2. Ein so kleiner Vogel kann erstaunlich alt werden: Das bekannte **Höchstalter** liegt bei **9 Jahren**.
+   - Frage: Wie alt kann eine Tannenmeise höchstens werden, soweit bekannt?
+   - ✔ etwa 9 Jahre · ✘ etwa 1 Jahr · ✘ etwa 40 Jahre
+3. Sie ist häufig, doch Zahlen können sinken: In **Österreich** gilt ihr Bestand als **abnehmend**, obwohl sie noch **nicht gefährdet** ist. Darum lohnt das **Mitzählen**, bevor eine Art selten wird.
+   - Frage: Was gilt für die Tannenmeise in Österreich?
+   - ✔ nicht gefährdet, aber abnehmend · ✘ vom Aussterben bedroht · ✘ dort neu eingewandert und stark zunehmend
 
-Quellen: LBV „Tannenmeise“; Bundesnaturschutzgesetz § 44
+Quellen: BirdLife Österreich „Tannenmeise“
 
-(Alle Stufen geprüft am 24.12.2026.)
+(Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)
