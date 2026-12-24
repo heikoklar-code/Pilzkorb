@@ -58,7 +58,7 @@ Gleiche Schlüssel wie im Spiel. Jeder Strang nutzt nur seine eigenen Serien-Num
 | C8 | 4 | Honigkuchen (`honigkuchen`), Pilzquiche (`quiche`), Pilzstrudel (`pstrudel`), Apfelstrudel (`astrudel`), Dampfnudeln (`dampfnudel`), Eichelbrot (`eichelbrot`) | 229 bis 232 |
 
 ### Stand Gruppe B (24.12.2026)
-6 Gerichte liegen in `muster/gerichte/`. 26 Bilder fehlen: `quellen/prompts/Serie163_Prompt.txt` (erst nach Freigabe bestellen, etwa 10 US-Cent).
+6 Gerichte liegen in `muster/gerichte/`. 26 Bilder fehlen: `quellen/prompts/Serie163_Prompt.txt` (freigegeben und bestellt: Sammelauftrag batch_6b2d4cd546248190903749873b79a789, nicht noch einmal bestellen).
 Kochangaben geprüft: 70 °C für 2 Minuten, eigenes Brett für rohes Fleisch (BfR), Huhn nicht abwaschen (AOK mit BfR/RKI).
 Gemeldete Handgriffe: Fleisch in Stücke schneiden / würfeln · in Portionen anbraten · mit Flüssigkeit ablöschen · Zwiebel schneiden · Pilze putzen und schneiden · Brötchen einweichen und Hackteig kneten · Laib formen · Braten einreiben · begießen · Häute entfernen · Beize ansetzen · Soße binden · Gargrad prüfen (anschneiden, Thermometer, Gabelprobe).
 
