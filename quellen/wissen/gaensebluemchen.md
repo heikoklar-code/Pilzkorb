@@ -67,10 +67,10 @@ Quellen: gartenjournal.net „Gänseblümchen Blütezeit“; naturadb.de „Bell
 Quellen: gesundheit.gv.at „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher sagte man: **Schließen sich die Gänseblümchen am Tag, kommt Regen.** Etwas ist dran, denn bei schlechtem Wetter gehen sie zu. Eine sichere Vorhersage ist es nicht.
-   - Frage: Was stimmt an der alten Wetterregel?
+1. Eine Wetterregel für die Wiese: **Gehen die Gänseblümchen am Tag zu, wird es trüb.** Etwas ist dran, denn bei schlechtem Wetter schließen sie sich. Eine sichere Vorhersage ist es nicht.
+   - Frage: Was stimmt an dieser Wetterregel?
    - ✔ Bei trübem Wetter gehen sie zu, sicher vorhersagen können sie nichts. · ✘ Sie sagen den Regen eine Woche genau voraus. · ✘ Sie gehen nur bei Sonne zu.
-2. Alte Hausfrauen nahmen die ersten Blätter und Blüten im **Frühling** als frisches Grün, wenn der Garten noch leer war. Das geht heute genauso, **in kleinen Mengen**, denn viel auf einmal kann den Magen ärgern.
+2. Die ersten Blätter und Blüten sind **frisches Grün im Frühling**, wenn der Garten noch leer ist. Iss davon **nur kleine Mengen**, denn viel auf einmal kann den Magen ärgern.
    - Frage: Wie viel isst man davon?
    - ✔ kleine Mengen als Zugabe · ✘ jeden Tag eine große Schüssel pur · ✘ nur die Wurzeln, so viele man will
 3. Die Blüten lassen sich **trocknen**: locker ausbreiten, luftig oder bei etwa **50 Grad** im Ofen. So hast du sie auch später noch.
@@ -79,7 +79,7 @@ Quellen: gesundheit.gv.at „Gänseblümchen“; gartenjournal.net „Gänseblü
 
 Wofür man es früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“; t-online „Wetterpflanzen“.
+Quellen: LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“; naturadb.de „Bellis perennis“ (Schließen bei schlechtem Wetter).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Pflücke **nicht alles an einer Stelle** ab. Lass genug Köpfchen für Insekten und für Samen stehen.
