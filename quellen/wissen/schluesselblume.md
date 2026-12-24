@@ -1,5 +1,5 @@
 # Schlüsselblume (Primula veris und Primula elatior)
-Kategorie: Kräuter · Bild im Spiel: `schluesselblume` · Besonders geschützt: nur anschauen, nicht pflücken.
+Kategorie: Kräuter · Bild im Spiel: `schluess` · Besonders geschützt: nur anschauen, nicht pflücken.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Mehrere **gelbe Blüten** hängen zusammen oben an **einem Stängel**. Sie erinnern an einen **Schlüsselbund**.
