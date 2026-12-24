@@ -254,3 +254,6 @@ Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnü
 
 ## Serie 164 bis 166 (24.12.2026)
 34 Schrittbilder Heilkunde Stufe 5 (`hk_*`), freigegeben und bestellt. Keine Artbilder.
+
+## Serie 220 (24.12.2026)
+Kochbuch Gruppe C5: 2 Ersatzbilder `k3_puffer_bereit` und `k3_puffer_setzen`. Keine Artbilder. Bestellt.
