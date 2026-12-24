@@ -272,3 +272,6 @@ Kochbuch Handgriff-Karten: 8 Ersatzbilder zu Serie 251 bis 255 (falsch oder gefÃ
 
 ## Serie 167 (24.12.2026)
 15 Antwortbilder Heilkunde-Quiz (`hk_q_*`), wartet auf Freigabe. Keine neuen Arten.
+
+## Serie 168 (24.12.2026)
+Ersatz fÃ¼r `hk_q_wunde` aus Serie 167 (vom Sicherheitsfilter abgelehnt).

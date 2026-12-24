@@ -1,0 +1,5 @@
+Erstelle 1 Bild für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Antwortbilder für ein Heilkunde-Quiz. Keine Markennamen, keine Personen (Hände und Arme nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_q_wunde.png: ein Unterarm, auf dem ein feiner roter Kratzer zu sehen ist, wie von einer Brombeerranke beim Sammeln, eine Brombeerranke liegt daneben
+
+Benenne die Datei genau wie angegeben. Pack die PNG-Datei in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie168_Pilzkorb.zip
