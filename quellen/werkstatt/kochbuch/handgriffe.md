@@ -148,3 +148,4 @@ Jede Zeile ist eine Handgriff-Karte. Zahl der Karten steht in der Überschrift.
 55. Mehlieren und panieren
 56. Nudeln kochen
 57. Blanchieren (Kräuter, Brennnesseln)
+- Heilkunde Stufe 5, alle 12: Wasserbad; Tinktur ansetzen; durch Filter abseihen; Propolis zerbröseln; Wachstuch tauchen und Wärme prüfen
