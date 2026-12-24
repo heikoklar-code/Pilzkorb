@@ -14,7 +14,7 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- Krause Glucke: nur noch an einer Kiefer, August bis Oktober, im Wald mit Stamm (`glucke_kiefer`). Noch nicht im Paket.
+- Krause Glucke: nur noch an einer Kiefer, August bis November, im Wald mit Stamm (`glucke_kiefer`). Noch nicht im Paket.
 - Angeln: Krebs herausgenommen (Heiko, 24.12.), Brotteig erscheint erst, wenn ein Friedfisch freigeschaltet ist. Edelkrebs ist damit im Wald nirgends zu finden. Noch nicht im Paket.
 - Naturkunde Stufe 5: Artenliste bestätigt (`konzept/Arten_Stufe5bis7.md`). Fakten fertig: 5 von 40 (Pilze), noch nicht in `bauen.py`/`index.html`.
   - Kräuter Stufe 5: Fakten fertig und geprüft (24.12.), noch nicht in `bauen.py`.
