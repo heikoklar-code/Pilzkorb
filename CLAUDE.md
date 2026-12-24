@@ -73,6 +73,12 @@
 - Stufenweise Einführung (22.12.2026): Im Wald nur freigeschaltete POIs der Naturkunde (Start: 35 Basis-POIs; giftige Doppelgänger nur, wenn sie selbst als POI freigeschaltet sind). Neue Gruppen bekommen in `quellen/wissen/bauen.py` die Stufe `ab`. Fische kommen mit Stufe 2. Ruf-Titel bleiben, alte Fertigkeiten sind weg, jedes Buch bekommt eigene Wissenspunkte.
 - Nichts als „kommt bald“ ankündigen: Küche (`KUECHE`), Nachtwanderung (`NACHT_ON`) und morscher Ast (`AST`) erscheinen erst, wenn der Nutzer sie einführt. Küche kommt mit dem Kochbuch.
 
+## Drei Arten von Sitzungen (24.12.2026)
+- **Bauen:** ein Thema, z. B. „Kochbuch“. Es baut immer nur eine Sitzung, damit sich nichts überschreibt.
+- **Ideen:** Wünsche sammeln und besprechen, baut nichts.
+- **Drumherum:** Verein, Werbung, Geld, ändert nichts am Spiel.
+- Wie lange eine Sitzung läuft, bleibt flexibel. Jede Sitzung startet der Nutzer selbst in der App, keine Untersitzungen.
+
 ## Sparsam arbeiten (Nutzungsvolumen, 23.12.2026)
 - Standard-Modell ist **Sonnet**. Opus nur für schwierige Aufgaben und dann in einer eigenen Sitzung.
 - Helfer (Agenten) nur nach Zustimmung des Nutzers. Vorher eine grobe Schätzung nennen (Anzahl Helfer, ungefähre Tokens, ungefährer Anteil an der 5-Stunden-Grenze).
