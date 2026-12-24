@@ -47,11 +47,11 @@ Quellen: NABU „Welches Gehölz blüht wann im Frühling?“ (Schlehe vor, Wei�
 2. Der **Neuntöter**, ein seltener Heckenvogel, spießt Käfer und andere Beute auf **Dornen** auf und legt sich so einen Vorrat an. Findest du aufgespießte Insekten in einer Hecke, war vermutlich er es. Ohne dornige Hecken fehlt ihm sein Vorratslager.
    - Frage: Du findest einen Käfer, der auf einem Weißdorn-Dorn aufgespießt ist. Wer war das vermutlich?
    - ✔ der Neuntöter, er legt sich so Vorräte an · ✘ ein Kind, das gespielt hat · ✘ der Wind
-3. Weißdorn kann am **Feuerbrand** erkranken, einer gefährlichen Krankheit, die auch **Apfel-, Birn- und Quittenbäume** befällt. Befallene Triebe sehen **braun bis schwarz wie verbrannt** aus, die Spitzen krümmen sich oft. ⚠ Ein Pflanzverbot gibt es meist nicht, aber nahe an Obstanlagen raten Fachleute zu **gemischten Hecken** statt reiner Weißdornhecken.
-   - Frage: Wie sehen Triebe mit Feuerbrand aus?
-   - ✔ braun bis schwarz wie verbrannt, oft mit gekrümmten Spitzen · ✘ leuchtend blau · ✘ weiß und flauschig wie Watte
+3. Weißdorn kann am **Feuerbrand** erkranken, einer Bakterienkrankheit, die auch **Apfel, Birne und Quitte** befällt. Triebe werden **braun bis schwarz** und krümmen sich wie ein **Krückstock**. Bei feucht-warmem Wetter treten **klebrige Tropfen** aus. Solche Triebe nicht anfassen und herumtragen.
+   - Frage: Woran erkennst du Feuerbrand an einem Weißdorn?
+   - ✔ braune, krückstockartig gekrümmte Triebe, manchmal mit Schleimtropfen · ✘ weißer, mehliger Belag auf frisch grünen, geraden Trieben · ✘ runde Löcher in den Blättern und angeknabberte Früchte
 
-Quellen: NABU „Hecken aus heimischen Sträuchern“ (163 Insektenarten, 63 Vogelarten fressen die Früchte); BUND Naturschutz Erlangen, Plakat „Hecke“ (bis zu 150 Insektenarten); NABU „Neuntöter“ (spießt Beute auf Dornen); Wikipedia „Eingriffeliger Weißdorn“ (Brutplatz, Neuntöter, Feuerbrand); Landwirtschaftskammer Schleswig-Holstein, Merkblatt „Feuerbrand“; Freistaat Sachsen, Publikation „Feuerbrand“ (Weißdorn hoch anfällig, kein gesetzliches Pflanzverbot, gemischte Hecken empfohlen).
+Quellen: NABU „Hecken aus heimischen Sträuchern“; NABU „Neuntöter“; ISIP, Merkblatt „Feuerbrand“ Baden-Württemberg 2025 (Symptome, Bakterienschleim); Freistaat Sachsen, Publikation „Feuerbrand“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Für **Mus** kocht man die Früchte mit etwas Wasser etwa **10 Minuten weich** und streicht sie dann **durch ein Sieb**. So bleiben die harten Kerne und die Schalen zurück. Weil das Mus mild und etwas mehlig ist, mischt man es gern mit säuerlichen Früchten wie Äpfeln.
@@ -80,16 +80,16 @@ Quellen: gartenjournal.net „Weißdorn“ (Früchte 8 bis 10 Minuten in Wasser 
 Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt 3101 „Veredlungsunterlagen von Obstgehölzen“ (Weißdorn wird heute kaum mehr als Unterlage verwendet; geringe Bodenansprüche, starker Wuchs); ARCHE NOAH „Kurzinfo Veredelung“ (Weißdorn: schwach, Verträglichkeitsprobleme); vorhandene Stufe 4 (Feuerbrand); Wikipedia „Eingriffeliger Weißdorn“ (Notzeiten: Mehl oder Mus, gemahlene Samen als Kaffee-Ersatz, Namen Hagedorn und Mehlbeerbusch); Wikipedia „Echte Mehlbeere“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Weißdorn ist eine der besten Pflanzen für eine **heimische Vogelhecke**. Er verträgt **Schnitt** sehr gut und wird mit der Zeit dicht und undurchdringlich. Am besten mischt man ihn mit Schlehe, Hundsrose und Holunder.
-   - Frage: Warum eignet sich Weißdorn gut für eine Hecke im Garten?
-   - ✔ Er verträgt Schnitt gut und wird dicht, Vögel finden Schutz und Futter. · ✘ Er wächst nur einen Sommer lang. · ✘ Er verträgt keinen Schnitt.
-2. Man kann Weißdorn aus den **Kernen** ziehen, braucht aber Geduld: Die Samen keimen erst nach einer **Kältezeit** und oft erst nach vielen Monaten. Darum sät man sie im **Herbst** draußen in einen Topf und lässt ihn über den Winter stehen. Schneller geht es mit Pflanzen aus der Baumschule.
-   - Frage: Was brauchen Weißdorn-Kerne, damit sie keimen?
-   - ✔ eine Kältezeit, zum Beispiel einen Winter draußen · ✘ kochendes Wasser · ✘ ständige Wärme auf der Heizung
-3. Gibt man das Wissen weiter, zeigt man die **drei Merkmale** zusammen: **Dornen, gelappte Blätter, rote Früchte mit hartem Kern**. Nur wenn alle drei stimmen, ist es Weißdorn. Und man erinnert daran: nur so viel ernten, wie man verarbeiten kann, der Rest gehört den Vögeln im Winter.
-   - Frage: Welche drei Merkmale zeigen zusammen den Weißdorn?
-   - ✔ Dornen, gelappte Blätter und rote Früchte mit hartem Kern · ✘ Stacheln, gefiederte Blätter und schwarze Beeren · ✘ keine Dornen, Nadeln und Zapfen
+1. Die zwei Weißdorn-Arten trennt man auch ohne Frucht: Beim **Eingriffeligen** sind die Blätter **tief**, bis über die Mitte, geteilt, die Blütenstiele **behaart**, die kleinen **Nebenblätter** am Blattgrund haben **1 bis 8 Zähne**. Beim **Zweigriffeligen**: flach gelappt, Stiele **kahl**, bis **15 Zähne**. Mischformen gibt es.
+   - Frage: Tief geteilte Blätter, behaarte Blütenstiele, Nebenblätter mit wenigen Zähnen: Welche Art ist das eher?
+   - ✔ der Eingriffelige Weißdorn · ✘ der Zweigriffelige Weißdorn · ✘ die Schlehe
+2. **Feuerbrand** ist in der EU seit 2019 **kein Quarantäne-Schädling** mehr, Behörden können aber weiter Maßnahmen anordnen. ⚠ Regeln sind je nach Ort verschieden: **Pflanzenschutzdienst fragen**. Werkzeug desinfiziert man mit **70 bis 80 Prozent Alkohol**, mindestens **1 Minute** lang.
+   - Frage: Wie desinfizierst du eine Schere nach einem Feuerbrand-Schnitt?
+   - ✔ mit 70 bis 80 Prozent Alkohol, mindestens eine Minute · ✘ kurz unter kaltem Wasser abspülen · ✘ an einem trockenen Tuch abwischen
+3. Weißdorn aus **Kernen** braucht Geduld: Die Samen haben eine **Keimsperre**. Man sät sie im **Herbst** draußen, damit der **Winter** sie bricht. Selbst beim Zweigriffeligen keimte nach einem Winter nur etwa **40 Prozent**. Also **viele Kerne** säen.
+   - Frage: Was ist beim Säen von Weißdornkernen klug?
+   - ✔ viele Kerne im Herbst draußen säen · ✘ wenige Kerne im Sommer auf der Heizung ziehen · ✘ die Kerne vorher im Ofen rösten
 
-Quellen: NABU „Hecken aus heimischen Sträuchern“ (Weißdorn als heimischer Heckenstrauch, Mischhecke); Wikipedia „Eingriffeliger Weißdorn“ (schnittverträglich, Vogelschutzgehölz); Universität Mainz, Projekt Wildwuchs „Crataegus laevigata“ (Samen brauchen Vorbehandlung); Utopia „Stratifizieren: So kannst du Samen keimfähig machen“ (Kältephase für Gehölzsamen); gartenjournal.net „Weißdorn vermehren“ (Keimung dauert Wochen bis Monate).
+Quellen: Universität Bayreuth, Artenkenntnis „Crataegus laevigata“ (Unterschiede zu monogyna); ISIP, Merkblatt „Feuerbrand“ Baden-Württemberg 2025 (RNQP seit 2019, Anordnungen, 70 bis 80 Prozent Ethanol, 1 Minute); WIPs-De, Steckbrief „Crataegus laevigata“ (Keimruhe, etwa 40 Prozent nach einer Überwinterung).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

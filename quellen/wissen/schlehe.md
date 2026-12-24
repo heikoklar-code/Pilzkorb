@@ -41,30 +41,30 @@ Quellen: Liebherr Lebensmittel-Lexikon „Schlehe“ (sonnig, Weg- und Waldränd
 Quellen: NABU „Welches Gehölz blüht wann im Frühling?“ (Weißdorn blüht nach dem Laubaustrieb, Kirschpflaume ein bis zwei Wochen vor der Schlehe, rote Weißdornfrüchte); BUND Schleswig-Holstein „Weißdorn“ (Blüte Mai bis Juni); naturadb.de „Rhamnus cathartica“ (erbsenförmig, bis zu 4 Steinkerne); naturadb.de „Prunus spinosa“; Altmeyers „Purgier-Kreuzdorn“ (abführend); NABU „Kirschpflaume“ (Nutzpflanzen-Porträt); Utopia „Schwarzdorn: die vogelfreundliche Hecke“ (Blütenstiele, Dornen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Weil sie so früh blüht, ist die Schlehe eine wichtige **Frühjahrsnahrung**: Über **50 Wildbienenarten** holen sich bei ihr Nektar oder Pollen. Auch Falter wie das Tagpfauenauge tanken nach dem Winter an ihren Blüten.
-   - Frage: Warum ist die Schlehe für Wildbienen so wichtig?
-   - ✔ Sie blüht sehr früh, wenn es sonst wenig Nahrung gibt. · ✘ Sie blüht erst im Dezember. · ✘ Bienen fressen ihre Dornen.
+1. Weil sie so früh blüht, ist die Schlehe eine wichtige **Frühjahrsnahrung** für **Wildbienen** und Falter. In jeder Blüte reift zuerst der **weibliche Teil**, erst danach der Staub. So holen die Insekten meist **fremden Blütenstaub** mit.
+   - Frage: Was nützt es, dass bei der Schlehenblüte zuerst der weibliche Teil reif ist?
+   - ✔ Sie wird eher mit fremdem Blütenstaub bestäubt. · ✘ Sie braucht dadurch gar keine Insekten mehr. · ✘ Sie blüht dadurch ein zweites Mal im Herbst.
 2. Auf der Schlehe leben die **Raupen** von sehr vielen Schmetterlingen, nach Angaben des BUND **über 70 Arten**, darunter Segelfalter und Schlehen-Zipfelfalter. Eine Schlehenhecke ist darum eine Kinderstube für Falter.
    - Frage: Was bedeutet eine Schlehenhecke für Schmetterlinge?
    - ✔ Viele Raupen finden dort ihr Futter. · ✘ Schmetterlinge meiden sie wegen der Dornen. · ✘ Gar nichts, Raupen fressen nur Gras.
-3. Der **Neuntöter**, ein seltener Vogel, **spießt seine Beute auf die Dornen** auf, zum Beispiel Käfer und Heuschrecken, als Vorrat. Er braucht dornige Hecken. Die Schlehe bildet außerdem **Wurzelausläufer** und wird so schnell zu einem dichten Gebüsch.
-   - Frage: Wofür nutzt der Neuntöter die Dornen der Schlehe?
-   - ✔ Er spießt dort seine Beute als Vorrat auf. · ✘ Er baut daraus Nester für Fische. · ✘ Er schärft daran seinen Schnabel.
+3. Die flachen Wurzeln treiben weit herum **Wurzelausläufer**, so entsteht ein undurchdringliches Dickicht. Darin spießt der **Neuntöter**, ein Vogel, seine Beute als **Vorrat** auf die Dornen.
+   - Frage: Du findest einen aufgespießten Käfer im Schlehendickicht. Wer war das vermutlich?
+   - ✔ der Neuntöter, er legt sich so Vorräte an · ✘ der Kernbeißer, er knackt damit Kerne auf · ✘ die Amsel, sie trocknet so ihre Federn
 
-Quellen: naturadb.de „Prunus spinosa“ (51 Wildbienenarten, Raupenarten, Wurzelausläufer); BUND Schleswig-Holstein „Schlehe“ (über 70 Falterarten, Segelfalter, Schlehen-Zipfelfalter, Neuntöter spießt Beute auf); naturadb.de „Inachis io“ (Schlehe als Frühjahrsnahrung).
+Quellen: Wikipedia „Schlehdorn“ (vorweiblich, Insektenbestäubung, flache Wurzeln, Ausläufer, Dickichte); naturadb.de „Prunus spinosa“ (Wildbienen, Raupenarten); BUND Schleswig-Holstein „Schlehe“ (über 70 Falterarten, Segelfalter, Schlehen-Zipfelfalter, Neuntöter).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die **Kerne** enthalten **Amygdalin**. Daraus entsteht im Körper giftige **Blausäure**, wenn man Kerne **zerbeißt oder zerkleinert**. Darum: Kerne **nie mitmixen**, sondern die Früchte mit etwas Wasser weich kochen und **durch ein Sieb** streichen. Kinder sind besonders empfindlich.
    - Frage: Was tust du mit den Kernen der Schlehe?
    - ✔ ganz lassen und durch ein Sieb aussortieren · ✘ im Mixer fein mahlen und mitessen · ✘ zerbeißen, weil sie nach Mandel schmecken
-2. Aus Schlehen macht man **Saft, Gelee, Sirup, Mus oder Likör**. Wegen der vielen **Gerbstoffe** schmecken sie herb und kräftig. Man nimmt nur reife, **blauschwarze** Früchte. Wofür man Schlehen früher als Heilmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Welche Schlehen nimmst du zum Verarbeiten?
-   - ✔ nur reife, blauschwarze Früchte · ✘ grüne, harte Früchte · ✘ Früchte mit den Blättern zusammen
+2. Schlehen sind herb durch **Gerbstoffe**. **Frost** baut einen Teil davon ab: Im Saft sinkt der Gehalt von etwa 10 auf **unter 5 Gramm je Liter**. Ganz verschwinden sollen sie nicht, denn sie **prägen den Geschmack**.
+   - Frage: Was passiert durch Frost mit den Gerbstoffen der Schlehe?
+   - ✔ Sie werden etwa halbiert, der Geschmack bleibt kräftig. · ✘ Sie verschwinden ganz, die Schlehe schmeckt wie Zucker. · ✘ Sie nehmen stark zu, die Schlehe wird ungenießbar.
 3. Das **Holz** der Schlehe ist **sehr hart**, aber biegsam. Früher und heute macht man daraus **Wanderstöcke** und Spazierstöcke.
    - Frage: Wofür ist Schlehenholz gut geeignet?
    - ✔ für Wanderstöcke, weil es hart und biegsam ist · ✘ als Brennholz für Streichhölzer · ✘ für Papier
 
-Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Amygdalin, Blausäure beim Zerkleinern, Kerne nach dem Kochen absieben, Kinder); Verbraucherzentrale „Blausäure aus Leinsamen, Mandeln und Co.“; PTAheute „Heimische Heilpflanzen: Schlehe, gerbstoffhaltige Früchte“; Ökotest „Für Kompott, Sirup und Co.: Warum Sie jetzt Schlehen ernten sollten“; gartenjournal.net „Schlehen“ (Holz hart und biegsam, Spazierstöcke).
+Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Amygdalin, Kerne absieben, Kinder); Verbraucherzentrale „Blausäure aus Leinsamen, Mandeln und Co.“; Wikipedia „Schlehdorn“ (Frost, Gerbstoffgehalt im Saft); gartenjournal.net „Schlehen“ (Holz hart und biegsam).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die alte Regel **„Schlehen erst nach dem Frost pflücken“** stimmt im Kern: Kälte macht die Früchte **milder und weicher**. Heute geht es auch mit dem **Gefrierfach**. Aber Achtung: Der Frost macht die **Kerne nicht ungiftig**. Sie bleiben auch danach draußen.
@@ -80,16 +80,16 @@ Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Am
 Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht Wildobst genießbar); Utopia „Gefrierfach-Trick“; gartenjournal.net „Schlehe giftig“ (Kerne bleiben giftig); Bergwelten „Schlehen: die Oliven des Nordens, einfach selbstgemacht“ (mit Thymian, Lorbeer und Meersalz in Wasser einlegen, mindestens 2 Monate ziehen lassen); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“; Landesportal Schleswig-Holstein „Knick“ (immaterielles Kulturerbe); Marius-Böger-Stiftung „Knicks“ über agroforst-info.de (Zaun, Windschutz, Holz, Dornensträucher).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eine **Schlehenhecke** im Garten bringt Früchte, Blüten für Bienen und Schutz für Vögel. Wegen der **Wurzelausläufer** braucht sie aber Platz oder eine **Wurzelsperre**, sonst wächst sie in Beete und Rasen.
-   - Frage: Was brauchst du, damit eine Schlehenhecke nicht in den Rasen wuchert?
-   - ✔ genug Platz oder eine Wurzelsperre · ✘ jeden Tag Wasser · ✘ einen Zaun aus Papier
-2. Schlehenhecken stark zurückschneiden oder **auf den Stock setzen** darf man nur **vom 1. Oktober bis Ende Februar**. Von März bis September sind nur leichte Pflegeschnitte erlaubt, weil Vögel brüten. ⚠ Für Knicks gelten in Schleswig-Holstein eigene Landesregeln.
+1. Im **Winter** kannst du einen heimlichen Falter nachweisen: Der **Nierenfleck-Zipfelfalter** legt **weiße, flache Eier** meist einzeln an **1 bis 3 Jahre alte Triebe**, direkt am Astansatz. Auf dem dunklen Holz sieht man sie gut. Darum eine Schlehenhecke **nicht jedes Jahr komplett** schneiden.
+   - Frage: Wo suchst du im Winter die Eier des Nierenfleck-Zipfelfalters?
+   - ✔ an jungen Schlehentrieben, direkt am Astansatz · ✘ tief im Laub unter dem ältesten Stamm · ✘ im Inneren der abgefallenen Früchte
+2. Es gibt „Schlehen“ mit größeren Früchten: die **Haferschlehe**. Sie hat **breitere Blätter**, die **zugleich mit den Blüten** kommen, **wenige Dornen** und Früchte bis etwa **25 mm**. Sie gilt oft als Kreuzung mit der **Kriechen-Pflaume**. ⚠ Fachleute ordnen sie verschieden ein.
+   - Frage: Woran erkennst du eine Haferschlehe?
+   - ✔ größere Früchte, breite Blätter zur Blütezeit, wenige Dornen · ✘ winzige rote Früchte, nadelförmige Blätter, lange Dornen · ✘ keine Früchte, gefiederte Blätter, Blüte im Hochsommer
+3. Schlehenhecken stark zurückschneiden oder **auf den Stock setzen** darf man nur **vom 1. Oktober bis Ende Februar**. Von März bis September sind nur leichte Pflegeschnitte erlaubt, weil Vögel brüten. ⚠ Für Knicks gelten in Schleswig-Holstein eigene Landesregeln.
    - Frage: Wann darf man eine Schlehenhecke stark zurückschneiden?
    - ✔ vom 1. Oktober bis Ende Februar · ✘ im Mai, wenn die Vögel brüten · ✘ jederzeit, Hecken sind nicht geschützt
-3. Das Wissen über die **Kerne** gibt man unbedingt weiter: Wer Schlehenlikör, Saft oder Mus macht, erklärt Kindern und Gästen, warum die Kerne **nie zerkleinert** werden. Und man lässt an jedem Strauch genug Früchte für die Vögel im Winter.
-   - Frage: Welches Wissen über Schlehen gibst du beim Verarbeiten unbedingt weiter?
-   - ✔ dass die Kerne nie zerkleinert werden dürfen · ✘ dass man die Kerne am besten mitmixt · ✘ dass Schlehen roh am besten schmecken
 
-Quellen: naturadb.de „Prunus spinosa“ (Wurzelausläufer, Wurzelsperre); Bundesnaturschutzgesetz § 39 Absatz 5 (Schnittverbot 1. März bis 30. September, schonende Form- und Pflegeschnitte erlaubt); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“ (Knicken nur Oktober bis Ende Februar); gartenjournal.net „Schlehe giftig“ (Kinder empfindlicher).
+Quellen: BUND Rheinland-Pfalz, Artenporträt „Nierenfleck-Zipfelfalter“ 2020 (Eiablage, Aussehen, Hecken nicht jährlich schneiden); Wikipedia „Schlehdorn“ (Haferschlehe); Bundesnaturschutzgesetz § 39 Absatz 5; Landwirtschaftskammer Schleswig-Holstein „Knickpflege“.
 
-(Alle Stufen geprüft am 22.12.2026. Neue Fakten ohne Heilanwendung geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

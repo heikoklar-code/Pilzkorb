@@ -44,14 +44,14 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Universität Bayreuth, Arten
 1. Die Tollkirsche gehört zu den **Nachtschattengewächsen**. Ihre nahen Verwandten **Stechapfel** und **Bilsenkraut** enthalten ähnliche Gifte und machen die gleichen Anzeichen. Wer die Tollkirsche kennt, erkennt so auch deren Gefahr.
    - Frage: Welche Pflanzen enthalten ähnliche Gifte wie die Tollkirsche?
    - ✔ Stechapfel und Bilsenkraut · ✘ Heidelbeere und Himbeere · ✘ Haselnuss und Buche
-2. **Vögel fressen** die Beeren und verbreiten die Samen mit ihrem Kot. Ihnen schadet das Gift kaum. Für Menschen bleibt die Beere trotzdem sehr giftig.
-   - Frage: Ein Vogel frisst eine Tollkirsche. Was heißt das für dich?
-   - ✔ Nichts, für Menschen bleibt sie sehr giftig. · ✘ Dann ist sie auch für Menschen essbar. · ✘ Dann ist sie nur noch halb so giftig.
-3. Die Tollkirsche liebt **nährstoffreichen, oft kalkhaltigen** Boden. Die Heidelbeere braucht dagegen **sauren** Boden. Am Waldrand können aber beide nah beieinander wachsen. Darauf verlassen darf man sich also nie.
-   - Frage: Kann die Tollkirsche in der Nähe von Heidelbeeren wachsen?
-   - ✔ Ja, zum Beispiel am Waldrand. Darum jede Beere einzeln prüfen. · ✘ Nein, niemals im selben Wald. · ✘ Nur im Winter.
+2. Nicht nur die Beeren sind giftig. In den **Blättern** wurden **0,5 bis 1,5 Prozent** Gift gemessen, in den **Wurzeln** und **Samen** etwa 0,8, in den Früchten etwa 0,65 Prozent. Wer nur die Beeren meidet, ist **nicht** sicher.
+   - Frage: Welcher Teil der Tollkirsche kann noch mehr Gift enthalten als die Frucht?
+   - ✔ das Blatt, auch Wurzel und Samen enthalten mehr · ✘ keiner, außer der Frucht ist alles harmlos · ✘ nur der Stiel, die Blätter sind giftfrei
+3. Die Samen keimen mit **Licht und Kälte**, und die Pflanze hat eine **fleischige Wurzel**, bis etwa 1 m tief. Am Waldrand kann sie **neben Heidelbeeren** stehen. Im Garten mit Kindern oder Tieren gräbt man sie **mit Handschuhen** samt Wurzel aus: Auch für **Hunde und Katzen** ist sie giftig.
+   - Frage: Wie entfernst du eine Tollkirsche aus dem Garten richtig?
+   - ✔ mit Handschuhen und samt der tiefen Wurzel · ✘ mit bloßen Händen nur die Beeren abzupfen · ✘ oben abmähen, dann kommt sie nie wieder
 
-Quellen: onmeda „Nachtschattengewächse: Giftige Tollkirsche“ (Stechapfel, Bilsenkraut, gleiche Alkaloide); DocCheck Flexikon „Nachtschattengewächs“; Veterinärmedizinische Universität Wien „Pflanze des Monats August 2022“ (Samen von Vögeln verbreitet); Berliner Kurier „Giftige Beeren“ (Vögel fressen die Beeren gern); Universität Innsbruck, Artensteckbrief „Atropa bella-donna“ (kalkliebend, Waldschläge).
+Quellen: onmeda „Nachtschattengewächse: Giftige Tollkirsche“; Wikipedia „Schwarze Tollkirsche“ (Giftgehalt je Pflanzenteil, Keimung, Wurzel); Universität Innsbruck, Artensteckbrief „Atropa bella-donna“; OBI-Magazin „Giftige Pflanzen“ (Handschuhe); aroundhome „Giftpflanzen für Haustiere“.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Anzeichen einer Vergiftung kommen **schnell**: rotes, heißes Gesicht, **trockener Mund**, große Unruhe, **Herzrasen**, Verwirrtheit und **sehr weite Pupillen**. Später drohen Krämpfe und Atemlähmung.
@@ -80,16 +80,16 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Symptome, Pflanzenreste entf
 Quellen: PTAheute „Tollkirsche: immer giftig und manchmal heilsam“ (Name, Augentropfen, Hof Ludwigs XIV.); diepta.de PTA 06/2015; onmeda „Nachtschattengewächse“ (Hexensalben, Missbrauch durch Jugendliche nimmt zu); Berliner Kurier „Giftige Beeren“ (Vögel fressen Tollkirschen und Stechpalmenfrüchte).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Wald lässt man die Tollkirsche **stehen**. Sie gehört zur Natur, und Vögel leben von ihr. Wichtiger als Ausreißen ist, dass **jeder sie erkennt**.
-   - Frage: Was tust du mit einer Tollkirsche im Wald?
-   - ✔ stehen lassen und anderen zeigen, wie sie aussieht · ✘ alle Beeren pflücken und mitnehmen · ✘ sie probieren, um sie sich zu merken
-2. Wächst sie im **Garten**, wo kleine Kinder spielen, entfernt man sie. Dabei trägt man **Handschuhe**, weil der Pflanzensaft bei empfindlichen Menschen die Haut reizen kann. Auch für **Hunde und Katzen** ist sie giftig.
-   - Frage: Wie entfernst du eine Tollkirsche aus dem Garten?
-   - ✔ mit Handschuhen, damit der Saft nicht auf die Haut kommt · ✘ mit bloßen Händen und dann die Beeren essen · ✘ gar nicht, Kinder lernen es schon
-3. Die Regel für Kinder heißt: **Beeren nur essen, wenn ein Erwachsener sie sicher kennt.** Dazu zeigt man ihnen die Tollkirsche einmal in echt, aus sicherem Abstand.
-   - Frage: Welche Regel gibst du Kindern mit?
-   - ✔ Beeren nur essen, wenn ein Erwachsener sie sicher kennt · ✘ Alle süßen Beeren sind essbar. · ✘ Probieren ist der beste Test.
+1. Das Gift **blockiert Andockstellen** für den Botenstoff **Acetylcholin**, mit dem der „Ruhenerv“ Befehle gibt. Darum **versiegt der Speichel**, das **Herz rast** und die **Pupillen** werden weit.
+   - Frage: Warum bekommt man bei einer Tollkirschen-Vergiftung Herzrasen und einen trockenen Mund?
+   - ✔ Das Gift blockiert den Botenstoff des Ruhenervs. · ✘ Das Gift saugt alles Wasser aus dem Blut. · ✘ Das Gift verklebt die Speicheldrüsen mit Saft.
+2. Aus demselben Stoff wird **Medizin**: **Atropin** weitet beim Augenarzt die Pupillen und ist selbst ein **Gegengift** bei Vergiftungen mit bestimmten **Insektengiften**. Gegen eine schwere Tollkirschen-Vergiftung gibt es das Gegengift **Physostigmin**, das **nur Ärzte** einsetzen.
+   - Frage: Gibt es bei einer schweren Tollkirschen-Vergiftung ein Gegengift?
+   - ✔ Ja, Physostigmin, aber nur in ärztlicher Hand. · ✘ Ja, warme Milch, die man zu Hause trinkt. · ✘ Nein, Ärzte können dabei gar nichts tun.
+3. Es gibt eine **gelbe Form** der Tollkirsche: **blassgelbe Blüten** und **gelbe Beeren**, weil ihr der dunkle Farbstoff fehlt. „Nicht schwarz“ heißt also **nicht harmlos**: Stern, Blätter und Wuchs verraten sie. Zeig das auch Kindern.
+   - Frage: Du findest eine gelbe Beere auf einem grünen Stern an einer hohen Staude. Was gilt?
+   - ✔ Es kann die gelbe Tollkirsche sein, also nicht essen. · ✘ Es ist keine Tollkirsche, denn die sind immer schwarz. · ✘ Es ist eine unreife Kirsche und bald genießbar.
 
-Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“; OBI-Magazin „Giftige Pflanzen“ und selbst.de „Giftige Pflanzen“ (Hautreizung, Handschuhe, Garten mit Kindern); aroundhome „Giftpflanzen für Haustiere“ (Hund, Katze).
+Quellen: DocCheck Flexikon „Atropin“ (Wirkung, Physostigmin, Gegengift bei Alkylphosphaten); Wikipedia „Schwarze Tollkirsche“ (Augenheilkunde, Varietät lutea).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

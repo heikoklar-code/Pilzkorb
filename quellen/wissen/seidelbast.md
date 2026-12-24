@@ -41,17 +41,17 @@ Quellen: Wikipedia „Echter Seidelbast“ (kalkreiche, nährstoffreiche Laub- u
 Quellen: Wikipedia „Kornelkirsche“ (goldgelbe Blüte vor dem Laub, längliche Steinfrucht) und „Echter Seidelbast“ (Beeren am Zweig); Wikipedia „Schwarze Johannisbeere“ (Trauben, gelappte Blätter); BfR „Risiko Pflanze“ (2005: Seidelbast, Heckenkirsche mit paarweise zusammengewachsenen Beeren, Eibe).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Weil er so früh blüht, ist der Seidelbast eine wichtige Nahrung für **Schmetterlinge, die als Falter überwintern**: **Zitronenfalter, Kleiner Fuchs** und **Tagpfauenauge**. Auch Bienen und Hummeln holen sich dort Nektar.
-   - Frage: Welche Tiere holen sich im Vorfrühling Nektar am Seidelbast?
-   - ✔ früh fliegende Falter wie Zitronenfalter und Tagpfauenauge · ✘ nur Fledermäuse · ✘ gar keine, der Nektar ist für alle Tiere tödlich
-2. **Vögel** wie Rotkehlchen und Drosseln fressen die Beeren und verbreiten die Samen. Sie vertragen das Fruchtfleisch. Für **Menschen** bleibt die Beere trotzdem **sehr giftig**.
+1. Die rosa „Blütenblätter“ sind in Wahrheit der **gefärbte Kelch**, und die Blüten sitzen direkt am **Holz**, über den Narben der Vorjahresblätter. So früh im Jahr nutzen sie vor allem **überwinterte Falter** wie der Zitronenfalter und **Bienen** mit langem Rüssel.
+   - Frage: Wer holt sich im Vorfrühling Nektar am Seidelbast?
+   - ✔ vor allem überwinterte Falter und Bienen · ✘ vor allem Fledermäuse und Nachtschwärmer · ✘ niemand, der Nektar tötet jedes Insekt
+2. **Vögel** wie Rotkehlchen und Drosseln holen die Beeren und **verbreiten die Kerne**. Sie vertragen, was für **Menschen sehr giftig** bleibt.
    - Frage: Ein Rotkehlchen frisst Seidelbastbeeren. Was heißt das für dich?
-   - ✔ nichts, für Menschen bleiben sie sehr giftig · ✘ Dann sind sie auch für Menschen essbar. · ✘ Dann sind sie nur noch halb so giftig.
+   - ✔ nichts, für Menschen bleiben sie sehr giftig · ✘ dann sind sie auch für Menschen essbar · ✘ dann sind sie nur noch halb so giftig
 3. Alle europäischen Seidelbast-Arten sind nach der **Bundesartenschutzverordnung besonders geschützt**. Man darf sie **nicht pflücken, nicht ausgraben** und nicht beschädigen.
    - Frage: Darfst du einen wilden Seidelbast für deinen Garten ausgraben?
    - ✔ Nein, er ist besonders geschützt. · ✘ Ja, giftige Pflanzen darf man immer mitnehmen. · ✘ Ja, wenn man ihn nur halb ausgräbt.
 
-Quellen: Wikipedia „Echter Seidelbast“ (Zitronenfalter, Kleiner Fuchs, Tagpfauenauge, C-Falter, Bienen, Hummeln; Bachstelze, Rotkehlchen und Drosseln verbreiten die Samen); Bundesartenschutzverordnung, Anlage 1 („Daphne spp., Seidelbaste, alle europäischen Arten“, besonders geschützt; gesetze-im-internet.de); Bundesnaturschutzgesetz § 44 Abs. 1 (Zugriffsverbote für besonders geschützte Pflanzen).
+Quellen: Wikipedia „Echter Seidelbast“ (Kelch statt Krone, Blüten am Stamm über Blattnarben, Bestäuber, Verbreitung durch Vögel); Bundesartenschutzverordnung, Anlage 1 („Daphne spp.“, besonders geschützt); Bundesnaturschutzgesetz § 44 Abs. 1.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Wer Teile des Seidelbasts in den Mund nimmt, spürt meist schnell ein **starkes Brennen** in Mund und Rachen. Lippen und Mund können **anschwellen**. Dann folgen **Übelkeit, Erbrechen, Bauchschmerzen und Durchfall**. Bei **Kindern** sind **Krampfanfälle** möglich.
@@ -73,23 +73,23 @@ Quellen: BfR „Risiko Pflanze“ (2005: bei zerbissenen Samen innerhalb 30 Minu
 2. Viele alte Namen des Seidelbasts erzählen vom **Brennen und Würgen im Hals**, so wie der Name **„Kellerhals“**. Diese Warnung stimmt bis heute: Wer nach dem Kontakt mit einer Pflanze ein **Brennen im Mund** spürt, spuckt alles aus und holt Hilfe.
    - Frage: Was tust du, wenn nach dem Kauen auf einem Zweig plötzlich der Mund brennt?
    - ✔ alles ausspucken und Hilfe holen · ✘ weiterkauen, bis das Brennen aufhört · ✘ den Rest herunterschlucken
-3. Nach altem Volksglauben hängte man Seidelbastzweige gegen **Hexen** auf. Das ist **gefährlich**: Zweige im Haus erreichen **Kinder und Haustiere**. Besonders **Pferde, Rinder und Schweine** können sich schwer vergiften. Schnittgut kommt darum **nie auf die Weide** und nie in den Futtertrog.
-   - Frage: Wohin gehört abgeschnittenes Seidelbast-Schnittgut auf keinen Fall?
-   - ✔ auf die Weide oder in das Futter von Tieren · ✘ in die Biotonne · ✘ in einen dichten Müllsack
+3. Nach altem Volksglauben hängte man Seidelbastzweige gegen **Hexen** auf. Das ist **gefährlich**: **Trocknen** macht sie **nicht weniger giftig**. Auch **Pferde, Rinder und Schweine** können sich schwer vergiften, darum kommt Schnittgut **nie auf die Weide** oder ins Futter.
+   - Frage: Wird ein Seidelbastzweig durch Trocknen ungefährlich?
+   - ✔ Nein, er bleibt giftig, auch für Tiere. · ✘ Ja, nach einigen Wochen ist das Gift weg. · ✘ Ja, aber nur für Pferde und Rinder.
 
-Quellen: Wikipedia „Echter Seidelbast“ (früher in der Volksmedizin verwendet, heute nicht mehr in der Phytotherapie; Volksnamen nach brennender, halsbeengender Wirkung; Volksglaube gegen Hexen; Schweine, Rinder und Pferde besonders gefährdet); Pharmazeutische Zeitung 26/1998 (Vergiftungen selten, aber schwer).
+Quellen: Wikipedia „Echter Seidelbast“ (Volksmedizin, Volksnamen, Volksglaube, Trocknen mindert die Giftigkeit nicht, Weidetiere); Pharmazeutische Zeitung 26/1998.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Wald lässt man den Seidelbast **stehen**. Er ist **geschützt**, und Falter und Vögel leben von ihm. Wer ihn sieht, **zeigt ihn anderen aus sicherem Abstand**, damit jeder ihn erkennt.
-   - Frage: Was tust du mit einem blühenden Seidelbast im Wald?
-   - ✔ stehen lassen und anderen zeigen, wie er aussieht · ✘ ausgraben und mitnehmen · ✘ einen Strauß pflücken
-2. Der NABU zählt den Seidelbast zu den **„gefährlichen Vier“** im Garten, zusammen mit Goldregen, Pfaffenhütchen und Stechpalme. An **Spielplätzen, Schulen und Kindergärten** und wo kleine Kinder allein spielen, pflanzt man ihn **nicht**.
-   - Frage: Wo pflanzt man keinen Seidelbast?
-   - ✔ an Spielplätzen, Kindergärten und wo kleine Kinder allein spielen · ✘ in einem Garten ohne kleine Kinder · ✘ in einem großen Park weit weg vom Spielplatz
-3. Wer ihn im Garten haben möchte, kauft ihn in der **Gärtnerei** und holt ihn **nie aus dem Wald**. Kindern gibt man die Regel mit: **Rote Beeren an einem kleinen Strauch nie essen, nur wenn ein Erwachsener sie sicher kennt.**
-   - Frage: Woher bekommst du einen Seidelbast für deinen Garten?
-   - ✔ aus der Gärtnerei, nie aus dem Wald · ✘ aus dem nächsten Buchenwald · ✘ aus einem Naturschutzgebiet
+1. Das Gift der Samen, **Mezerein**, schaltet in den Zellen ein **Signal-Eiweiß** (Proteinkinase C) dauerhaft an. Es gilt als **Tumorförderer**: Allein löst es keinen Krebs aus, kann aber vorgeschädigte Zellen zum Wuchern bringen. Darum **keine Selbstversuche**, auch nicht auf der Haut.
+   - Frage: Was bedeutet „Tumorförderer“ beim Mezerein?
+   - ✔ Es kann vorgeschädigte Zellen zum Wuchern bringen. · ✘ Es löst allein bei jeder Berührung sofort Krebs aus. · ✘ Es schützt die Haut vor Krebs, wenn man es einreibt.
+2. Der seltenere **Lorbeer-Seidelbast** sieht ganz anders aus: **immergrüne, ledrige** Blätter, **gelbgrüne** Blüten in den Blattachseln und **schwarze** Früchte. Auch er ist ein Seidelbast und damit **besonders geschützt**.
+   - Frage: Ein immergrüner Strauch trägt gelbgrüne Blüten und später schwarze Früchte. Was kann er sein?
+   - ✔ ein Lorbeer-Seidelbast, also stehen lassen · ✘ eine Kornelkirsche, also bald reif zum Ernten · ✘ ein Weißdorn, also gut für ein Mus
+3. Ein Seidelbast blüht meist erst **ab dem 4. oder 5. Jahr** und kann Jahrzehnte alt werden. Wer ihn ausgräbt, zerstört Jahre. Für den Garten kommt er **aus der Gärtnerei**, und **nie** an Spielplätze oder Kindergärten: Der NABU zählt ihn zu den **„gefährlichen Vier“**.
+   - Frage: Woher bekommst du einen Seidelbast, und wohin pflanzt du ihn nicht?
+   - ✔ aus der Gärtnerei, und nicht dorthin, wo kleine Kinder spielen · ✘ aus dem Buchenwald, und nicht in kalkreichen Gartenboden · ✘ aus der Gärtnerei, und nicht in die Nähe von Vögeln
 
-Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (die gefährlichen Vier: Goldregen, Pfaffenhütchen, Stechpalme, Seidelbast; nicht an Spielplätzen, Schulen, Kindergärten); Bundesartenschutzverordnung, Anlage 1 (besonders geschützt); Wikipedia „Echter Seidelbast“ (Gartenzierpflanze, Falter, Vögel).
+Quellen: Wikipedia „Mezerein“ (englisch: Proteinkinase C, Förderung in der zweiten Stufe); DocCheck Flexikon „Mezerein“; InfoFlora „Daphne laureola“; Bundesartenschutzverordnung, Anlage 1; Wikipedia „Echter Seidelbast“ (Blühalter, 38 Jahre belegt); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)
