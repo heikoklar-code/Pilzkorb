@@ -129,3 +129,4 @@ Die ersten Karten waren ihm zu leicht gemacht (Handgriffe vermischt, Bilder aus 
 Vom Nutzer am 24.12. freigegeben und bestellt (nicht noch einmal bestellen): 251 batch_6b2d5be845e48190971eaa45286aeee6, 252 batch_6b2d5be9689c819099673171e2f70e64, 253 batch_6b2d5bea4c088190a5c73be2cb114a3c, 254 batch_6b2d5bebbf9c8190947017e84649b87c, 255 batch_6b2d5beccebc81908381463fc0bd9c35. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN. Quellen: `handgriffe/QUELLEN.md`.
 
 Stand: 116 Bilder abgeholt und angesehen. 108 liegen in `motive/`, 8 waren falsch: Ersatz `quellen/prompts/Serie256_Prompt.txt`, am 24.12. freigegeben und bestellt: batch_6b2d619187a48190be31f5bae6dcd6e7 (nicht noch einmal bestellen).
+Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
