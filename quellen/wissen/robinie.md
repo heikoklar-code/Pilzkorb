@@ -51,20 +51,20 @@ Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Goldreg
    - Frage: Was passiert oft, wenn man eine Robinie einfach fällt?
    - ✔ Sie treibt aus Stock und Wurzeln umso stärker aus. · ✘ Sie stirbt sofort ganz ab. · ✘ Sie wandert an einen anderen Ort.
 
-Quellen: Wikipedia „Robinie“ (Leguminose, bindet Luftstickstoff, Trocken- und Magerrasen bedroht; BfN Warnliste, Schweiz Schwarze Liste); LWF Bayern, LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“ (Beschattung und Stickstoffbindung verändern Trockenrasen am stärksten; Ausbreitung durch Wurzelbrut aus bis zu 30 m langen Wurzeln); waldwissen.net „Management der invasiven Robinie“ (Bäume unterirdisch verbunden, Eingriffe fördern Stockausschläge; Wiederherstellung selten erfolgreich).
+Quellen: Wikipedia „Robinie“ (bindet Luftstickstoff, Trocken- und Magerrasen bedroht); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“ (Beschattung, Stickstoff, Wurzelbrut); waldwissen.net „Management der invasiven Robinie“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die Blüten sind sehr **nektarreich**. Für **Imker** ist die Robinie eine wichtige **Bienenweide**. Der helle Honig bleibt lange **flüssig**, weil er viel Fruchtzucker enthält.
-   - Frage: Warum bleibt Robinienhonig so lange flüssig?
-   - ✔ Er enthält viel Fruchtzucker. · ✘ Die Imker mischen Wasser hinein. · ✘ Er wird im Kühlschrank gelagert.
-2. Das Holz ist **sehr hart** und hält im Freien **ohne Holzschutzmittel** sehr lange, länger als Eichenholz. Man nimmt es für **Pfähle, Zäune, Spielgeräte** und Gartenmöbel. Es ist aber **schwer zu bearbeiten**. Für **Pferdeställe** nimmt man es **nicht**, weil Pferde daran knabbern könnten.
-   - Frage: Wofür nimmt man Robinienholz NICHT?
-   - ✔ für Pferdeboxen · ✘ für Zaunpfähle im Garten · ✘ für Spielgeräte im Freien
-3. Schneidest du eine Robinie zurück, gib **Äste, Laub, Rinde und Hülsen** nie **Tieren als Futter**, vor allem nicht **Pferden**. Sie sind **giftig**.
-   - Frage: Was machst du mit dem Schnittgut einer Robinie?
-   - ✔ von Tieren fernhalten · ✘ den Pferden zum Knabbern geben · ✘ als Futter in den Stall legen
+1. Robinien sind eine starke **Bienenweide**: Ein Hektar kann etwa **200 Kilo Honig** im Jahr liefern. Die Blüte dauert aber nur **5 bis 6 Tage**, und **Spätfrost** kann sie verderben. Imker müssen den Zeitpunkt genau treffen.
+   - Frage: Was muss ein Imker über die Robinienblüte wissen?
+   - ✔ Sie dauert nur wenige Tage. · ✘ Sie dauert den ganzen Sommer. · ✘ Sie kommt erst nach dem ersten Frost im Herbst.
+2. Das **Kernholz** der Robinie gehört zu den **haltbarsten heimisch wachsenden Hölzern** (Klasse 1 bis 2). Der helle **Splint** ist nur **1 bis 2 cm** dick. Aber: Die **innersten 7 bis 15 Jahresringe** halten deutlich schlechter. Dünne junge Stämme sind darum schwächere Pfähle.
+   - Frage: Welche Pfähle aus Robinie halten am längsten?
+   - ✔ Kernholz aus dickeren Stämmen · ✘ ganz dünne junge Stämmchen · ✘ nur der helle Splint
+3. Robinienholz **verzieht sich** beim Trocknen stark: **langsam**, überdacht und gestapelt trocknen. Beim Sägen und Schleifen kann der **Staub Hautausschläge** auslösen, darum **Staubschutz** tragen und absaugen. Pferde dürfen weder am Holz noch an der Rinde knabbern.
+   - Frage: Was schützt dich beim Schleifen von Robinienholz?
+   - ✔ Staubschutz tragen und den Staub absaugen · ✘ den Staub mit bloßen Händen wegwischen · ✘ das Holz vorher in der Sonne rösten
 
-Quellen: Wikipedia „Robinie“ (Blüten sehr nektarreich, wichtige Bienenweide; Akazienhonig hell, mild, kristallisiert wegen hohem Fructosegehalt nur sehr langsam; Holz dauerhafter als Eiche, ohne chemische Behandlung im Außenbereich für Spielgeräte und Gartenmöbel, schwer zu bearbeiten; nicht für Pferdeboxen; Rinde, Samen und Blätter giftig, für Pferde gefährlich); waldwissen.net „Management der invasiven Robinie“ (Blüten wertvoll für Insekten und Honig). Ein Hinweis zum Essen der Blüten wurde am 23.12.2026 gestrichen, weil er nur durch Wikipedia und Ratgeber belegt war.
+Quellen: LWF Wissen 84 „Beiträge zur Robinie“ (etwa 200 kg Honig je Hektar, Blüte 5 bis 6 Tage, Spätfrost) und „Das Holz der Robinie“ (Klasse 1 bis 2 nach EN 350, Splint 1 bis 2 cm, juveniles Holz weniger dauerhaft, Trocknen, Staub mit Hautreaktionen); Wikipedia „Robinie“ (nicht für Pferdeboxen, giftig).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Brauch: Robinien wurden gezielt auf **Sandflächen** und nach dem Krieg auf **Trümmerbergen** gepflanzt, weil sie den Boden **festhalten** und **düngen**. Prüfen: Das funktioniert, aber die Robinie bleibt nicht dort. Von solchen Pflanzungen aus hat sie sich auf **Trockenrasen** und **Dünen** ausgebreitet. Wer heute begrünt, nimmt lieber **heimische** Pflanzen.
@@ -77,19 +77,19 @@ Quellen: Wikipedia „Robinie“ (Blüten sehr nektarreich, wichtige Bienenweide
    - Frage: Ist die Robinie auf einem Trockenrasen gut für die Natur?
    - ✔ Nein, sie verdrängt dort seltene Pflanzen und Insekten. · ✘ Ja, jeder Baum ist dort ein Gewinn. · ✘ Ja, sie macht den Trockenrasen noch trockener.
 
-Quellen: Wikipedia „Robinie“ (Aufpflanzungen in Sandgebieten gegen Erosion, Begrünung von Trümmerbergen nach dem Zweiten Weltkrieg, Probleme z. B. auf den Sandhausener Dünen; Holz im Weinbau für Rebpfähle; dauerhafter als Eiche, ohne chemische Behandlung im Außenbereich nutzbar; 1601 von Jean Robin nach Europa gebracht); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“ (Gefährdung von Trocken- und Steppenrasen, licht­liebende Pflanzen und Wirbellose); waldwissen.net „Management der invasiven Robinie“. Als kleine Beigabe: Benannt ist sie nach **Jean Robin**, dem Botaniker der französischen Könige, der sie um 1601 nach Paris brachte.
+Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean Robin 1601); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“; waldwissen.net „Management der invasiven Robinie“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine Robinie loszuwerden ist schwer. Fachleute **ringeln** sie: Sie schälen im Sommer einen breiten Rindenstreifen ab und lassen einen **schmalen Steg** stehen. Der Baum stirbt so langsam und treibt **weniger** aus. Erst Jahre später wird er gefällt. ⚠ Das gehört in die Hand von **Fachleuten** und nur mit Erlaubnis des Eigentümers.
    - Frage: Warum lässt man beim Ringeln einen schmalen Steg Rinde stehen?
    - ✔ Der Baum stirbt langsam und treibt weniger aus. · ✘ Damit er schneller wächst. · ✘ Damit Vögel darauf sitzen können.
-2. Das Wichtigste ist, die Robinie gar nicht erst in **wertvolle Lebensräume** zu bringen. Pflanze sie **nicht** in der Nähe von **Trockenrasen**, Heiden oder Sandflächen. Neue, kleine Vorkommen dort meldest du der **Naturschutzbehörde**.
-   - Frage: Was ist beim Schutz vor der Robinie am wichtigsten?
-   - ✔ sie gar nicht erst in wertvolle Lebensräume bringen · ✘ möglichst viele Samen dort aussäen · ✘ alte Robinien überall fällen, egal wo
-3. Gib das ganze Wissen weiter: Die Robinie ist **giftig bis auf die Blüten**, ein guter **Bienenbaum**, liefert **dauerhaftes Holz**, schadet aber auf **Trockenrasen**. Wer alles weiß, kann sie dort nutzen, wo sie nicht stört, und schützen, was sie bedroht.
-   - Frage: Was stimmt über die Robinie?
-   - ✔ giftig bis auf die Blüten, Bienenbaum, aber auf Trockenrasen schädlich · ✘ ganz ungiftig und überall erwünscht · ✘ wertlos für Bienen und Menschen
+2. Die Samen haben eine **harte Schale** und sammeln sich als **Samenvorrat im Boden**. In einem Versuch keimten nach **20 Jahren** noch **31 Prozent**. Wer eine Fläche von Robinien befreit, muss sie darum **viele Jahre kontrollieren**.
+   - Frage: Warum muss man eine geräumte Robinienfläche lange kontrollieren?
+   - ✔ Die Samen im Boden bleiben jahrelang keimfähig. · ✘ Die Stümpfe blühen noch 100 Jahre. · ✘ Die Blätter verwandeln sich in Samen.
+3. Echtes **Robinienholz** erkennt man mit einer **UV-Lampe**: Das Kernholz **leuchtet gelb**. So kann man prüfen, ob ein angebotenes Holz wirklich Robinie ist.
+   - Frage: Wie prüfst du, ob ein Holz Robinie sein kann?
+   - ✔ Unter UV-Licht leuchtet das Kernholz gelb. · ✘ Es schwimmt immer auf Wasser. · ✘ Es riecht frisch nach Zitrone.
 
-Quellen: Wikipedia „Robinie“ (Ringelung im Sommer, handbreiter Rindenstreifen, schmaler Steg bleibt, Steg im folgenden Frühjahr entfernt, nach zwei Jahren fällen); Land Steiermark, Neobiota „Robinie“ (Teilringeln als wirksame Methode bei Arten mit Wurzelbrut und Stockausschlag); LWF Wissen 84 (Vorrang: Einwanderung in hochwertige Lebensräume verhindern); naturparke.at „Robinie“ (konsequente Entfernung neuer Bestände und Kontrolle über mehrere Jahre). ⚠ Soweit ich weiß, steht die Robinie nicht auf der EU-Liste invasiver Arten (Unionsliste) und hat darum kein EU-weites Pflanzverbot; das habe ich nicht an der Originalliste geprüft. In der freien Natur gilt in jedem Fall die Regel für gebietseigene Gehölze (§ 40 BNatSchG).
+Quellen: Wikipedia „Robinie“ (Ringelung); Land Steiermark, Neobiota „Robinie“; LWF Wissen 84 „Beiträge zur Robinie“ (Samenbank, 31 % nach 20 Jahren) und „Das Holz der Robinie“ (gelbe Fluoreszenz unter UV). Weiter gilt: Robinien nicht in Trockenrasen, Heiden oder auf Sandflächen pflanzen und neue Vorkommen dort der Naturschutzbehörde melden.
 
-(Alle Stufen geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 bleiben wie geprüft. Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

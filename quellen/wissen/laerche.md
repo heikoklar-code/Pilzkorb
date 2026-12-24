@@ -41,17 +41,17 @@ Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“ (Areal Alpen; natürl
 Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“, Tabelle 2 (Unterschiede Europäische und Japanische Lärche: Triebe gelbbraun bzw. rotbraun mit bläulichem Wachsbelag, Nadeln hellgrün bzw. bläulich grün, Zapfenschuppen nicht bzw. nach außen umgebogen); Wikipedia „Japanische Lärche“, „Waldkiefer“; vorhandene Dateien `fichte.md`, `weisstanne.md`, `kiefer.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Unter Lärchen wächst der **Goldröhrling**. Er lebt in einer **Lebensgemeinschaft** mit den Wurzeln der Lärche und kommt **fast nur bei Lärchen** vor. Wer ihn sucht, sucht also Lärchen. Er ist essbar, die **schleimige Huthaut** zieht man ab. Echte Pilze immer von einer Pilzberatung prüfen lassen.
+1. Unter Lärchen wächst der **Goldröhrling**. Er lebt in einer **Lebensgemeinschaft** mit ihren Wurzeln und kommt **fast nur bei Lärchen** vor. Er ist essbar, die **schleimige Huthaut** zieht man ab.
    - Frage: Unter welchem Baum suchst du den Goldröhrling?
    - ✔ unter der Lärche · ✘ unter der Buche · ✘ unter der Schwarzerle
 2. Die Lärche bildet **tiefe Herzwurzeln** und steht darum fest im Sturm. Verliert sie Äste durch **Sturm, Blitz oder Steinschlag**, treibt sie **schneller neue Zweige** als Fichte oder Kiefer.
    - Frage: Was kann die Lärche nach einem Astbruch besonders gut?
    - ✔ schnell neue Zweige treiben · ✘ ihre Nadeln für immer behalten · ✘ gar nichts, sie stirbt sofort
-3. Außerhalb der Alpen, in feuchten und milden Lagen, leidet die Lärche oft unter dem **Lärchenkrebs**, einer Pilzkrankheit. Darum pflanzte man dort gern die **Japanische Lärche**, die weniger anfällig ist. ⚠ Auch Trockenheit im **Klimawandel** setzt der Lärche in den Mittelgebirgen zu.
-   - Frage: Warum pflanzte man oft die Japanische Lärche?
-   - ✔ Sie ist weniger anfällig für den Lärchenkrebs. · ✘ Sie trägt essbare Früchte. · ✘ Sie wächst nur im Schatten.
+3. In den Alpen frisst der **Graue Lärchenwickler**, die Raupe eines kleinen Falters, etwa alle **8 bis 9 Jahre** ganze Wälder braun, vor allem zwischen **1700 und 2000 Metern**. Die Lärchen sterben **fast nie**: Ab Ende Juli treiben sie neu aus. Bitte nicht spritzen oder fällen.
+   - Frage: Ein Bergwald aus Lärchen ist im Juli braun vom Wickler. Was geschieht meist?
+   - ✔ Die Bäume treiben noch im Sommer neu aus. · ✘ Alle Bäume sterben in diesem Jahr. · ✘ Die Nadeln werden wieder grün und kleben sich an.
 
-Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling streng an die Lärche gebundener Mykorrhizapilz) und Aas „Die Europäische Lärche“ (Herzwurzelsystem; Ersatz verlorener Äste schneller als Fichte oder Kiefer); Bayerische Akademie für Naturschutz (ANL) „Ökosysteme entdecken: Pilze“ (Goldröhrling essbar, schleimige Huthaut entfernen); naturadb.de und Universität Münster „Europäische Lärche“ (Lärchenkrebs, Japanische Lärche weniger anfällig); Wikipedia „Europäische Lärche“ (Klimaerwärmung schadet ihr in deutschen Mittelgebirgen).
+Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling streng an die Lärche gebunden) und Aas „Die Europäische Lärche“ (Herzwurzeln, schneller Astersatz); Bayerische Akademie für Naturschutz (ANL) „Ökosysteme entdecken: Pilze“ (essbar, Huthaut entfernen); waldwissen.net „Der Graue Lärchenwickler“ (Zyklus im Schnitt 8,5 Jahre, 1700 bis 2000 m, Neuaustrieb ab Ende Juli, Absterben meist unter 1 %).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Lärche ist das **schwerste und härteste** heimische Nadelholz. Ihr **rötliches Kernholz** hält Wind und Wetter besser aus als jedes andere heimische Nadelholz. Man kann es **ohne chemisches Holzschutzmittel** für Fassaden, Zäune, Terrassen und sogar **Kinderspielgeräte** nutzen.
@@ -64,7 +64,7 @@ Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling st
    - Frage: Was gilt für Lärchenholz im offenen Kamin?
    - ✔ Es kann wegen des Harzes Funken spritzen. · ✘ Es brennt gar nicht. · ✘ Es gibt die längste Glut von allen Hölzern.
 
-Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes einheimisches Nadelholz; Kernholz in Gebrauchsklassen 2 und 3.1 ohne chemischen Holzschutz; Fassaden, Zäune, Terrassen, Kinderspielgeräte; schmaler Splint anfällig für Pilze und Insekten; harzreich); LWF Wissen 69 „Das Holz der Lärche“; proHolz Austria „Holz im Garten“ (im bewitterten Bereich nur Kernholz); 1. Bundes-Immissionsschutzverordnung § 3 (nur trockenes Holz). Funkenflug: Ratgeber-Angaben (t-online „Fichte: Brennholz zum Anheizen“, harzreiches Nadelholz), ⚠ nicht in einer Fachquelle eigens für Lärche gefunden.
+Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes heimisches Nadelholz; Kernholz ohne chemischen Holzschutz; Splint anfällig); LWF Wissen 69 „Das Holz der Lärche“; proHolz Austria „Holz im Garten“; Funkenflug: Ratgeber-Angaben (t-online „Fichte: Brennholz zum Anheizen“), ⚠ nicht in einer Fachquelle eigens für Lärche gefunden.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. In den Bergen deckt man Dächer und Wände seit alters mit **Schindeln**. **Lärche** gehört dafür zu den beliebtesten Hölzern, weil ihr Kernholz Regen und Schnee lange aushält.
@@ -76,20 +76,20 @@ Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes ein
 3. Früher **bohrte man Lärchen an**, um ihr Harz zu gewinnen, zum Beispiel für **Lacke und Kleber**. Heute gilt: Lebende Bäume nicht anbohren oder anritzen und Harz nicht tief abkratzen. Das Harz **verschließt die Wunden** des Baumes und schützt ihn vor Pilzen und Bakterien. Wofür man Lärchenharz früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Warum kratzt man Harz nicht tief von einer lebenden Lärche ab?
    - ✔ Das Harz verschließt die Wunde und schützt den Baum vor Pilzen. · ✘ Weil das Harz an der Luft giftig wird. · ✘ Weil der Baum sonst im Winter grün bleibt.
-   
-Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln, Lärche unter den bevorzugten Holzarten; Kernholz witterungsfest); proHolz Austria „Holz im Garten“ (unbehandeltes Holz vergraut draußen, unabhängig von der Holzart); Wikipedia „Europäische Lärche“ (Harz durch Anbohren der Stämme gewonnen, technische Nutzung für Lacke und Klebmittel); Utopia „Baumharz: Verwendung und wie du es sammeln kannst“ (Harz verschließt Wunden, schützt vor Bakterien und Pilzen, nicht tief abkratzen); Max-Planck-Gesellschaft „Nadelbäume schützen sich mit Wirkstoffen aus zwei Epochen gegen Borkenkäfer“ (Harz wehrt Käfer und Pilze ab).
+
+Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln); proHolz Austria „Holz im Garten“ (Vergrauen); Wikipedia „Europäische Lärche“ (Harz durch Anbohren, Lacke und Klebmittel); Utopia „Baumharz“ (Harz verschließt Wunden, nicht tief abkratzen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wer im **Garten** baut, kann statt mit Holzschutzmitteln mit **heimischem Lärchen-Kernholz** arbeiten. So kommt **kein Gift** in Boden und Grundwasser, und das Holz hat kurze Wege.
-   - Frage: Warum ist Lärchen-Kernholz für den Garten gut für die Natur?
-   - ✔ Es braucht kein Holzschutzmittel. · ✘ Es muss jedes Jahr frisch gestrichen werden. · ✘ Es kommt immer aus den Tropen.
-2. Erkläre anderen: Eine **kahle Lärche im Winter** ist **gesund**. Niemand soll sie deshalb fällen oder für ein Opfer des Borkenkäfers halten. Im **Frühling** treibt sie wieder grün aus.
-   - Frage: Was sagst du jemandem, der eine kahle Lärche im Winter fällen will?
-   - ✔ Sie ist gesund und treibt im Frühling wieder aus. · ✘ Gut so, sie ist tot. · ✘ Erst im Sommer fällen, dann ist sie auch kahl.
-3. Wer Kindern die Lärche zeigt, lässt sie die **weichen Nadelbüschel** anfassen und im Herbst die **goldene Farbe** suchen. Im Winter sucht man gemeinsam die **kleinen aufrechten Zapfen** am kahlen Baum.
-   - Frage: Wie zeigst du Kindern die Lärche im Winter?
-   - ✔ an den kleinen aufrechten Zapfen am kahlen Baum · ✘ an grünen Nadeln · ✘ an roten Beeren
+1. **Lärchenkrebs** erkennst du an Stellen am Zweig oder Stamm, deren **Rindenwülste jedes Jahr wachsen**, so dass sie wie eine **Zielscheibe** aussehen. Darauf sitzen kleine **gelbe Becherchen**, wenige Millimeter groß. Das ist ein Pilz.
+   - Frage: Was verrät den Lärchenkrebs?
+   - ✔ Ringförmige Rindenwülste mit kleinen gelben Becherchen · ✘ Weiße Wattebällchen an den Nadeln · ✘ Große braune Hüte am Stammfuß
+2. Die **Lärchenschütte** ist eine Pilzkrankheit, die man leicht mit dem Herbst verwechselt. Bei einer Form werden die Nadeln **schon im Frühjahr von der Spitze her gelb bis bräunlich**, meist zuerst **unten** im Baum. Eine normale Herbstfärbung kommt erst im Herbst.
+   - Frage: Lärchennadeln werden im Mai unten im Baum von der Spitze her braun. Was ist das eher?
+   - ✔ eine Nadelkrankheit durch einen Pilz · ✘ die normale Herbstfärbung · ✘ ein Zeichen für besonders gesundes Wachstum
+3. In den Jahresringen kann man die **Wickler-Jahre ablesen**: Nach Kahlfraß wächst die Lärche schwach, die Ringe sind **schmal**. Forscher haben so im Wallis den Befall über **1200 Jahre** nachverfolgt.
+   - Frage: Woran erkennen Forscher alte Wickler-Jahre im Holz?
+   - ✔ an besonders schmalen Jahresringen · ✘ an roten Flecken in der Rinde · ✘ an zusätzlichen Zapfen im Holz
 
-Quellen: waldwissen.net „Nutzung der Lärche“ (Kinderspielgeräte, da kein Holzschutzmittel nötig); LWF Wissen 69, Aas „Die Europäische Lärche“ (sommergrün, Zapfen bleiben jahrelang am Baum); SDW „Faltblatt Europäische Lärche“.
+Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Lärchenkrebs Lachnellula willkommii: gelbe Becherchen, Rindenwülste wie Schießscheiben; Meria-Lärchenschütte: ab Frühjahr von der Spitze her, meist von unten nach oben); waldwissen.net „Der Graue Lärchenwickler“ (schmale Jahrringe, 1200 Jahre im Wallis).
 
-(Geprüft am 23.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
+(Stufen 1 bis 3 bleiben wie geprüft. Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

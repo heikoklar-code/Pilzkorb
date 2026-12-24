@@ -44,52 +44,52 @@ Quellen: Wikipedia „Hainbuche“ (Birkengewächse); gartenjournal.net „Buche
 1. In sehr **trockenen Jahren** wächst die Hainbuche oft **besser weiter als die Rotbuche**. Darum gilt sie als heimischer Baum mit **Zukunft im Klimawandel**. ⚠ Die Forschung dazu läuft noch, zum Beispiel am Thünen-Institut.
    - Frage: Warum interessieren sich Förster heute mehr für die Hainbuche?
    - ✔ Sie kommt mit Trockenheit oft besser zurecht als die Rotbuche. · ✘ Sie wächst nur bei Regen. · ✘ Sie ist ein Nadelbaum aus Amerika.
-2. Der **Kernbeißer** ist ein Vogel mit einem sehr kräftigen Schnabel. Von Spätsommer bis zum Frühling knackt er vor allem **Hainbuchen-Nüsschen**, an einem Tag mehrere hundert.
-   - Frage: Welcher Vogel frisst besonders viele Hainbuchen-Nüsschen?
-   - ✔ der Kernbeißer · ✘ der Kuckuck · ✘ die Amsel
+2. Der **Kernbeißer** ist auf Hainbuchen spezialisiert: Er enthülst **3 bis 6 Nüsschen in der Minute** und frisst rund **260 am Tag**. Sein Schnabel knackt sogar Kirschkerne, dafür braucht es eine Kraft von **27 bis 43 Kilo**. Von Ende August bis April kannst du ihn an Hainbuchen suchen.
+   - Frage: Wann und wo suchst du den Kernbeißer am besten?
+   - ✔ von Ende August bis April an Hainbuchen · ✘ nur im Juni an Seerosen · ✘ im Hochsommer auf Kiefernspitzen
 3. Unter alten **Eichen** pflanzte man oft Hainbuchen. Sie halten den **Eichenstamm schattig**, damit er keine Seitentriebe bildet. So bekommt die Eiche **astfreies, wertvolles Holz**.
    - Frage: Warum stehen Hainbuchen oft unter Eichen?
    - ✔ Sie beschatten den Eichenstamm, so wird das Holz besser. · ✘ Sie fressen den Eichen das Wasser weg. · ✘ Sie schützen die Eichen vor Blitzen.
-   
-Quellen: LWF Bayern „Wachstum und Klimasensitivität seltener Baumarten“ (Hainbuche toleranter in sehr trockenen Jahren); Thünen-Institut, Projekt „Hainbuche: vom dienenden Baum zum Hoffnungsträger“; Landwirtschaftskammer Schleswig-Holstein „Klimawandel und Baumsortimente der Zukunft“ (2025); LWF Wissen 12 „Hainbuche und Vogelwelt“ (Kernbeißer, rund 260 Samen am Tag); Universität Göttingen „Hainbuche: Historische Nutzung“ (pflegender Begleiter der Eiche).
+
+Quellen: LWF Bayern „Wachstum und Klimasensitivität seltener Baumarten“ (Hainbuche toleranter in sehr trockenen Jahren); Thünen-Institut, Projekt „Hainbuche: vom dienenden Baum zum Hoffnungsträger“; LWF Wissen 12 „Hainbuche und Vogelwelt“ (3 bis 6 Nüsschen je Minute, rund 260 am Tag, 27 bis 43 kg Beißkraft bei Kirschkernen, Ende August bis März/April); Universität Göttingen „Hainbuche: Historische Nutzung“ (pflegender Begleiter der Eiche).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Hainbuchenholz ist das **schwerste Holz** unserer heimischen Bäume und sehr **hart und zäh**. Daraus macht man **Hobel**, Hobelsohlen und **Werkzeuggriffe**. Früher baute man daraus sogar **Zahnräder** für Mühlen.
-   - Frage: Wofür nutzte man das harte Holz der Hainbuche?
-   - ✔ für Hobel, Werkzeuggriffe und Zahnräder · ✘ für leichte Boote · ✘ für Papier
-2. Als **Brennholz** ist Hainbuche sehr gut: Sie brennt **lange** und gibt etwa **so viel Wärme wie Buche** oder etwas mehr. Sie ist aber **schwer zu spalten** und braucht ⚠ zwei bis drei Jahre zum Trocknen.
-   - Frage: Was ist die Schwierigkeit beim Brennholz aus Hainbuche?
-   - ✔ Es ist schwer zu spalten. · ✘ Es brennt in wenigen Minuten weg. · ✘ Es gibt kaum Wärme.
-3. Die Hainbuche ist eine gute **Heckenpflanze**. Sie verträgt das Schneiden sehr gut und treibt **sogar nach starkem Rückschnitt** bis knapp über den Boden wieder aus.
-   - Frage: Warum eignet sich die Hainbuche so gut für Hecken?
-   - ✔ Sie verträgt Schnitt und treibt immer wieder aus. · ✘ Sie wächst gar nicht mehr nach. · ✘ Sie hat Dornen wie eine Rose.
-   
-Quellen: Universität Göttingen „Hainbuche: Holz und Nutzung“ (Rohdichte 0,83 g/cm³, schwerstes heimisches Holz; Hobel, Beitelhefte); LWF Wissen 12 „Das Holz der Hainbuche“ (Hobel; Zahnräder und Zahnradkämme im Mühlenbau); Stadt Köln „Brennholz“ (Hainbuche rund 2.200 kWh je Raummeter, Buche rund 2.100); topagrar „Brennholz: Muss es immer Buche sein?“ (schwer zu sägen und zu spalten); gartenjournal.net „Hainbuche als Brennholz“ (etwa drei Jahre lagern); Bayerische Gartenakademie via utopia.de „Hecke schneiden“ (Rückschnitt bis etwa 10 cm über dem Boden).
+1. Hainbuchenholz ist mit etwa **0,83 g/cm³** eines der schwersten heimischen Hölzer. Daraus macht man **Hackklötze** für Metzger und Küchen, **Hobel** und **Teile der Klaviermechanik**.
+   - Frage: Wofür eignet sich Hainbuchenholz besonders gut?
+   - ✔ für Hackklötze, Hobel und Klaviermechanik · ✘ für leichte Boote · ✘ für Dachschindeln im Freien
+2. Für **draußen** taugt Hainbuche **nicht**. Ihr Holz gehört zur **schlechtesten Haltbarkeitsklasse (5)** und fault schnell. Ein Zaunpfahl daraus wäre verschwendetes Holz. Außerdem hat sie **keinen dunklen Kern**, der Stamm ist durch und durch hell.
+   - Frage: Warum baust du keinen Zaunpfahl aus Hainbuche?
+   - ✔ Das Holz fault im Freien sehr schnell. · ✘ Das Holz ist zu weich zum Einschlagen. · ✘ Der Pfahl würde im Frühjahr giftig.
+3. Beim Trocknen **schwindet** Hainbuche stärker als Buche, in der Breite am Jahrring entlang rund **11 Prozent**. Darum reißt und verzieht sie sich leicht. Werkstücke erst **langsam und gut trocknen**, dann bearbeiten. Als **Brennholz** ist sie sehr gut, aber **schwer zu spalten**.
+   - Frage: Was passiert leicht, wenn man frische Hainbuche verarbeitet?
+   - ✔ Sie verzieht sich und reißt beim Trocknen stark. · ✘ Sie wird weich wie Lindenholz. · ✘ Sie wächst im Werkstück weiter.
+
+Quellen: LWF Wissen 12 „Das Holz der Hainbuche“ (Rohdichte 0,83 g/cm³, kein Farbkern, Dauerhaftigkeitsklasse 5 nach EN 350-2, Schwindung tangential 11,5 %, mehr als Buche; Hackklötze, Klaviermechanik); Universität Göttingen „Hainbuche: Holz und Nutzung“ (Hobel); topagrar „Brennholz: Muss es immer Buche sein?“ (schwer zu spalten).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher fällte man Hainbuchen im **Niederwald** alle paar Jahrzehnte knapp über dem Boden. Aus dem Stumpf wuchsen **neue Stämme** nach (das heißt **Stockausschlag**). So hatte das Dorf immer wieder **Brennholz**, ohne neu zu pflanzen.
-   - Frage: Was passiert, wenn man eine Hainbuche knapp über dem Boden fällt?
-   - ✔ Aus dem Stumpf wachsen neue Stämme nach. · ✘ Der Baum ist für immer tot. · ✘ Es wächst eine Birke daraus.
+1. Die Hainbuche treibt aus dem Stumpf sehr stark wieder aus. Im **Niederwald** fällte man sie darum alle **15 bis 20 Jahre** und erntete immer neues **Brennholz**, ohne neu zu pflanzen.
+   - Frage: In welchem Abstand schlug man Hainbuchen im Niederwald?
+   - ✔ etwa alle 15 bis 20 Jahre · ✘ jedes Jahr im Mai · ✘ alle 200 Jahre
 2. Alte Holzhauer-Regel: **„Hartes Holz frisch spalten.“** Prüfen: Das stimmt. Frisches Holz lässt sich **leichter spalten** als trockenes. Darum spaltet man Hainbuche möglichst **bald nach dem Fällen**.
    - Frage: Wann spaltet man Hainbuchenholz am besten?
    - ✔ bald nach dem Fällen, solange es frisch ist · ✘ erst nach zehn Jahren Trocknen · ✘ nur bei Frost unter minus 20 Grad
-3. Früher bog und **verflocht** man junge Hainbuchen zu dichten, lebenden **Schutzhecken**, dem **Gebück**. So entsteht ein Zaun, der jedes Jahr dichter wird. Nach dem gleichen Gedanken kann man heute noch eine **lebende Hecke** flechten.
-   - Frage: Was war ein Gebück?
-   - ✔ eine Hecke aus verflochtenen jungen Bäumen · ✘ eine Hütte aus Rinde · ✘ ein Werkzeug zum Holzspalten
-   
-Quellen: Universität Göttingen „Hainbuche: Historische Nutzung“ (Niederwald, Brennholz, Gebück und Landwehr); waldwissen.net „Historische Waldnutzungsformen: Nieder- und Mittelwälder“ (ausschlagfähige Baumarten wie Hainbuche); LVR KuLaDig „Hainbuchen im Siebengebirge“ (Hieb zur Brennholzgewinnung); LWF Bayern, Merkblatt 20 „Scheitholz“ (rasch nach dem Einschlag spalten); topagrar „Brennholz: Muss es immer Buche sein?“ (waldfrisches Holz spaltet leichter). Beigabe: Der alte Name „Hagebuche“ kommt von „Hag“, der Hecke. Daraus stammt auch das Wort „hanebüchen“.
+3. Das **Rheingauer Gebück** war eine Grenzbefestigung aus Bäumen, angelegt **Ende des 11. Jahrhunderts**: Hainbuchen auf Wällen wurden **umgeknickt** und mit **Dornensträuchern verflochten**, stellenweise bis **100 Meter breit**. Nach dem gleichen Handgriff entsteht heute eine **lebende Flechthecke**.
+   - Frage: Wie entstand die lebende Sperre im Gebück?
+   - ✔ Junge Bäume wurden umgeknickt und mit Dornsträuchern verflochten. · ✘ Man stapelte trockene Äste zu einem Zaun. · ✘ Man pflanzte hohe Bäume in weitem Abstand.
+
+Quellen: Universität Göttingen „Hainbuche: Historische Nutzung“ (Niederwald mit 15 bis 20 Jahren Umtrieb; Rheingauer Gebück Ende 11. Jahrhundert, bis 100 m breit, umgeknickt und mit Dornsträuchern verflochten); LWF Bayern, Merkblatt 20 „Scheitholz“ (rasch nach dem Einschlag spalten); topagrar „Brennholz: Muss es immer Buche sein?“ (waldfrisches Holz spaltet leichter). Beigabe: Der alte Name „Hagebuche“ kommt von „Hag“, der Hecke.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Hecken darf man vom **1. März bis 30. September** nicht stark zurückschneiden oder entfernen, weil dann die Vögel brüten. Ein **leichter Formschnitt** ist erlaubt, aber **vorher nach Nestern sehen**. ⚠ Manche Länder und Gemeinden haben strengere Regeln.
    - Frage: Was tust du vor jedem Heckenschnitt im Sommer?
    - ✔ nach Vogelnestern sehen · ✘ die Hecke mit Wasser abspritzen · ✘ nichts, im Sommer ist alles erlaubt
-2. Eine Hecke aus **heimischen Gehölzen** wie Hainbuche gibt Vögeln und Insekten Nahrung und Nistplätze. **Thuja** und **Kirschlorbeer** bieten den meisten Tieren dagegen kaum etwas. Am besten mischt man mehrere heimische Arten.
-   - Frage: Welche Hecke ist besser für Vögel und Insekten?
-   - ✔ eine Hecke aus heimischen Gehölzen wie Hainbuche · ✘ eine Thuja-Hecke · ✘ eine Kirschlorbeer-Hecke
-3. Den Unterschied zur Rotbuche zeigt man am besten **zum Anfassen**: Ein Hainbuchenblatt ist rau gesägt und **wie Wellblech gefaltet**. Ein Buchenblatt ist glatt mit **gewelltem Rand**.
-   - Frage: Woran spürt man beim Anfassen das Hainbuchenblatt?
-   - ✔ am scharf gesägten Rand und den Falten · ✘ an den Stacheln · ✘ am klebrigen Harz
-   
-Quellen: Bundesnaturschutzgesetz § 39 Abs. 5; ZDF heute „Hecke schneiden: Wann es erlaubt und wann verboten ist“; Kreis Mettmann „Merkblatt Heckenschnitt“ (2023); NABU „Hecken aus heimischen Sträuchern“ und „Heimische Gehölze als Sichtschutz und Lebensraum“; t-online „Naturschutzbund über exotische Hecken“ (Thuja ohne Wert für die Artenvielfalt); Ökotest „Heimische Alternativen zum Kirschlorbeer“.
+2. Hainbuchensamen **keimen nicht sofort**. Sät man reife Nüsschen ohne Vorbehandlung, liegen manche **bis zu 3 Jahre** im Boden. Baumschulen mischen sie mit **feuchtem Sand** und halten sie erst **15 Wochen warm**, dann **15 Wochen kalt** (etwa 3 Grad).
+   - Frage: Wie bringst du reife Hainbuchensamen zum Keimen?
+   - ✔ in feuchtem Sand erst warm, dann mehrere Wochen kalt lagern · ✘ trocken auf der Heizung liegen lassen · ✘ sofort im Juli in die pralle Sonne streuen
+3. Man kann die Samen auch **unreif** ernten, Ende August bis Anfang September, bevor die Keimsperre einsetzt, und **sofort säen**. Der richtige Zeitpunkt ist aber **schwer zu treffen**, und grünes Saatgut **lässt sich nicht lagern**.
+   - Frage: Was gilt für grün geerntete Hainbuchensamen?
+   - ✔ Man muss sie sofort säen, sie sind nicht lagerfähig. · ✘ Sie halten trocken mindestens fünf Jahre. · ✘ Sie keimen nur nach einem Waldbrand.
 
-(Alle Stufen geprüft am 22.12.2026.)
+Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (Schnittverbot 1. März bis 30. September; manche Gemeinden strenger); LWF Wissen 12 „Die Hainbuche: Beerntung und Nachzucht“ (Keimhemmung, Überliegen bis 3 Jahre, 15 Wochen warm bei 15 bis 20 °C und 15 Wochen kalt bei 3 °C, Grünernte Ende August bis Anfang September, nicht lagerfähig).
+
+(Stufen 1 bis 3 bleiben wie geprüft. Stufen 4 bis 7 vertieft und geprüft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
