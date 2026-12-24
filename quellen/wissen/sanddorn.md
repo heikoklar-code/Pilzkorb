@@ -28,9 +28,9 @@ Quellen: naturadb.de „Hippophae rhamnoides“ (Wuchs, Blätter, Früchte, Zwei
 Quellen: naturadb.de „Hippophae rhamnoides“ (Verbreitung, Blüte); Sächsische Gartenbau-Infos „Sanddorn Erwerbsanbau“ (Licht, Boden); Brandenburg, „Sanddorn“ Teil 1 (Reife nach Sorte); AOK (Ernte ab Mitte September).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Männliche und weibliche** Blütenstände sehen verschieden aus: männliche sind **kurz und ährenartig**, weibliche stehen in **kurzen Trauben**. Wer pflanzt, braucht **beide**.
-   - Frage: Du willst Früchte ernten. Was pflanzt du?
-   - ✔ weibliche und mindestens eine männliche Pflanze · ✘ drei gleiche weibliche Pflanzen ohne Männchen · ✘ nur eine männliche Pflanze
+1. **Männliche und weibliche** Blütenstände sehen verschieden aus: männliche sind **kurz und ährenartig**, weibliche stehen in **kurzen Trauben**. An der Blüte im Frühling erkennst du also, was vor dir steht.
+   - Frage: Woran erkennst du im Frühling einen männlichen Sanddorn?
+   - ✔ an kurzen, ährenartigen Blütenständen · ✘ an großen weißen Blütenschirmen · ✘ an gelben hängenden Trauben
 2. Die **Berberitze** hat auch Dornen und Beeren, aber **rote, längliche** Früchte in **hängenden Trauben** und **breitere Blätter** mit stachelig gezähntem Rand. Sanddorn ist **orange** und **silbrig** belaubt.
    - Frage: Rote längliche Beeren in hängenden Trauben: Was ist es eher?
    - ✔ eine Berberitze, kein Sanddorn · ✘ ein besonders reifer Sanddorn · ✘ ein Sanddorn im Frühling
@@ -47,9 +47,9 @@ Quellen: gartenjournal.net „Sanddorn Pflege“ (Blütenstände); Sächsische G
 2. Der **Wind** trägt den Pollen. In Anlagen reicht etwa **ein männlicher auf acht weibliche** Sträucher, am besten auf der **windzugewandten** Seite. Zwei männliche Sorten sichern die **passende Blütezeit**.
    - Frage: Wo stehen die männlichen Sträucher in einer Anlage am besten?
    - ✔ auf der Seite, von der der Wind kommt · ✘ tief im Schatten hinter allen Weibchen · ✘ möglichst weit unten im Senkengrund
-3. Die Wurzeln reichen rund **10 m** in die Breite und etwa **3 m** tief. Er verträgt **Frost, Hitze und Salz**, und treibt aus den Wurzeln **Ausläufer**.
-   - Frage: Womit muss man rechnen, wenn man Sanddorn pflanzt?
-   - ✔ mit weit streichenden Wurzeln und Ausläufern · ✘ mit flachen Wurzeln nur direkt am Stamm · ✘ mit großer Frostempfindlichkeit
+3. Die Wurzeln reichen rund **10 m** in die Breite und etwa **3 m** tief. Er verträgt **Frost, Hitze und Salz**.
+   - Frage: Was hält der Sanddorn aus?
+   - ✔ Frost, Hitze und Salz, mit weit reichenden Wurzeln · ✘ nur milde Winter, mit flachen Wurzeln am Stamm · ✘ nur Schatten und dauernd nasse Füße
 
 Quellen: Brandenburg „Sanddorn“ Teil 1 (Wurzelknöllchen, Wind, Verhältnis, Wurzeln); Sächsische Gartenbau-Infos (zwei männliche Sorten, Standort, Ausläufer).
 

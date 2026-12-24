@@ -67,9 +67,9 @@ Quellen: topagrar.com (Nachreifen); Bayerische Gartenakademie 3155 (selbstfrucht
 Quellen: topagrar.com (Lagern, Einfrieren, Sieb); Bayerische Gartenakademie 3155 (Gelee mit Apfel).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die alte Regel „**Erst der Frost macht sie gut**“ stimmt nur **halb**: **Lagern** reicht auch. **Frost beschleunigt** das Weichwerden nur.
-   - Frage: Stimmt es, dass Mispeln nur nach Frost genießbar werden?
-   - ✔ Nein, auch langes Lagern macht sie weich. · ✘ Ja, ohne Frost bleiben sie für immer hart. · ✘ Ja, sonst sind sie giftig.
+1. Eine alte Feinheit sind Mispeln, **in gezuckertem Essig eingelegt**. So wurden sie als **Leckerbissen** geschätzt und hielten sich länger.
+   - Frage: Wie legte man Mispeln als Leckerbissen ein?
+   - ✔ in gezuckertem Essig · ✘ in Salzlake mit Kernen · ✘ in kaltem Öl
 2. Früher gab man Mispeln zum **Apfelwein**: Ihre **Gerbstoffe** klären ihn, weil sie Trübstoffe **ausflocken** lassen.
    - Frage: Wozu gab man früher Mispeln zum Wein?
    - ✔ um ihn durch Gerbstoffe zu klären · ✘ um ihn rot zu färben · ✘ um ihn stärker zu machen
@@ -77,7 +77,7 @@ Quellen: topagrar.com (Lagern, Einfrieren, Sieb); Bayerische Gartenakademie 3155
    - Frage: Wozu nutzte man Mispelblätter?
    - ✔ zum Färben von Wolle in Braun · ✘ zum Süßen von Saft · ✘ zum Dicken von Suppen
 
-Quellen: topagrar.com (Frost beschleunigt); Bayerische Gartenakademie 3155 (Apfelwein); Universität Duisburg-Essen (Klären, Blätter zum Färben).
+Quellen: Bayerische Gartenakademie 3155 (Apfelwein); Universität Duisburg-Essen (Einlegen in Essig, Klären, Blätter zum Färben).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Sie ist anfällig für den **Feuerbrand**, eine Bakterienkrankheit. Zeichen: Triebspitzen **krümmen sich wie ein Hirtenstab**, Blätter werden **braun und bleiben hängen**, bei Feuchtigkeit tritt **Schleim** aus.
