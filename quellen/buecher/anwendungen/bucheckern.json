@@ -1,0 +1,144 @@
+{
+ "name": "Geröstete Bucheckern",
+ "dauer": "Etwa 45 Minuten · eine kleine Schale",
+ "oma": "Roh machen sie Bauchweh, mein Schatz. Geröstet sind sie ein Festessen.",
+ "lob": "Die Schale ist schon leer. Das sagt alles.",
+ "bereit": {
+  "zutaten": "Bucheckern, eine Prise Salz",
+  "geraete": "schwere Pfanne, Holzlöffel, Schüssel, Küchentuch, kleines Messer"
+ },
+ "bilder": {
+  "fertig": "bucheckern_pfanne",
+  "loesen": "bucheckern_schaelen",
+  "roesten": "bucheckern_pfanne",
+  "bereit": "k1_bucheckern_bereit",
+  "schaelen": "k1_bucheckern_schaelen",
+  "abreiben": "k1_bucheckern_abreiben",
+  "schwarz": "k1_bucheckern_schwarz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "loesen"
+   ],
+   "was": [
+    "Nüsschen liegen neben den stacheligen Hüllen"
+   ],
+   "t": "Die Nüsschen aus den stacheligen Hüllen lösen.",
+   "m": "In der Schale liegen nur noch die braunen, dreikantigen Nüsschen.",
+   "w": "Leg sie in Wasser. Die hohlen schwimmen oben, die sortierst du aus."
+  },
+  {
+   "b": [
+    "schaelen"
+   ],
+   "was": [
+    "ein Kern wird aus der braunen Schale geholt"
+   ],
+   "t": "Die dreikantigen Kerne schälen. Mit heißem Wasser überbrüht geht es leichter.",
+   "m": "Der helle Kern kommt heraus.",
+   "w": "Das braucht Geduld. Früher saß man dabei zusammen und erzählte.",
+   "a": "Vorsicht mit dem heißen Wasser und dem Messer.",
+   "hg": [
+    "bucheckern"
+   ]
+  },
+  {
+   "b": [
+    "roesten"
+   ],
+   "was": [
+    "helle Kerne in der Pfanne ohne Fett"
+   ],
+   "t": "In der Pfanne ohne Fett einige Minuten rösten und schwenken.",
+   "m": "Es duftet nussig, und die Kerne sind goldgelb.",
+   "w": "Die Hitze baut den Giftstoff Fagin ab. Roh bitte nicht essen.",
+   "a": "Nicht schwarz werden lassen."
+  },
+  {
+   "b": [
+    "abreiben"
+   ],
+   "was": [
+    "Kerne werden im Tuch gerieben"
+   ],
+   "t": "Die dünne Haut in einem Tuch abreiben und leicht salzen.",
+   "m": "Die Kerne sind glatt und hell.",
+   "w": "Sammle nur so viele, wie du schälen magst. Der Rest gehört den Tieren."
+  }
+ ],
+ "zutaten": [
+  "Bucheckern",
+  "eine Prise Salz"
+ ],
+ "falsch": [
+  "Öl",
+  "Zucker",
+  "Milch"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kerne sind geschält. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "rösten ohne Fett",
+     "r": 1,
+     "b": "roesten"
+    },
+    {
+     "t": "gleich aufessen",
+     "n": "Roh machen sie Bauchweh.",
+     "b": "schaelen"
+    }
+   ]
+  },
+  {
+   "f": "Welche Pfanne ist richtig?",
+   "o": [
+    {
+     "t": "diese",
+     "r": 1,
+     "b": "roesten"
+    },
+    {
+     "t": "diese",
+     "n": "Verbrannt schmecken sie bitter.",
+     "b": "schwarz"
+    }
+   ]
+  },
+  {
+   "f": "Warum werden Bucheckern geröstet?",
+   "o": [
+    {
+     "t": "Damit sie nicht schimmeln",
+     "n": "Darum geht es hier nicht."
+    },
+    {
+     "t": "Weil die Hitze den Giftstoff abbaut",
+     "r": 1
+    },
+    {
+     "t": "Damit sie größer werden",
+     "n": "Größer werden sie nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Darf man Bucheckern roh naschen?",
+  "o": [
+   {
+    "t": "Besser nicht, sie sind leicht giftig"
+   },
+   {
+    "t": "Ja, so viele man will",
+    "n": "Davon gibt es Bauchweh und Kopfweh."
+   },
+   {
+    "t": "Ja, wenn sie frisch sind",
+    "n": "Frisch sind sie auch nicht entgiftet."
+   }
+  ]
+ }
+}

@@ -1,0 +1,843 @@
+[
+ {
+  "nr": 1,
+  "schluessel": "kraeuter_waschen",
+  "name": "Kräuter verlesen und waschen",
+  "merk": "Im Wasser schwimmt nichts Fremdes mehr, am Boden liegt kein Sand.",
+  "achtung": "Nimm nur, was du sicher kennst. Waschen schützt nicht sicher vor dem Fuchsbandwurm, das tut nur Erhitzen.",
+  "bilder": [
+   {
+    "bild": "hg_kraeuter_waschen_1",
+    "titel": "Verlesen",
+    "satz": "Breite alles auf einem Tuch aus und sieh dir jedes Blatt an."
+   },
+   {
+    "bild": "hg_kraeuter_waschen_2",
+    "titel": "Ins Wasser",
+    "satz": "Lege die Blätter in eine große Schüssel mit kaltem Wasser."
+   },
+   {
+    "bild": "hg_kraeuter_waschen_3",
+    "titel": "Herausheben",
+    "satz": "Hebe sie heraus, gieße sie nicht ab. So bleibt der Sand unten."
+   },
+   {
+    "bild": "hg_kraeuter_waschen_4",
+    "titel": "Trocknen",
+    "satz": "Tupfe sie im Tuch vorsichtig trocken."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "schluessel": "brennnessel",
+  "name": "Brennnesseln zähmen",
+  "merk": "Die Blätter brennen nicht mehr.",
+  "achtung": "Erst nach dem Walzen oder Blanchieren ohne Handschuhe anfassen.",
+  "bilder": [
+   {
+    "bild": "hg_brennnessel_1",
+    "titel": "Handschuhe an",
+    "satz": "Fasse Brennnesseln nur mit Handschuhen an."
+   },
+   {
+    "bild": "hg_brennnessel_2",
+    "titel": "Spitzen abzupfen",
+    "satz": "Zupfe die jungen Spitzen ab, die harten Stiele bleiben übrig."
+   },
+   {
+    "bild": "hg_brennnessel_3",
+    "titel": "Im Tuch walzen",
+    "satz": "Wickle die Blätter in ein Tuch und rolle mit dem Nudelholz darüber."
+   },
+   {
+    "bild": "hg_brennnessel_4",
+    "titel": "Oder kurz brühen",
+    "satz": "Oder gieße kochendes Wasser darüber."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "schluessel": "kraeuter_hacken",
+  "name": "Kräuter schneiden und hacken",
+  "merk": "Die Stückchen sind gleich klein, und es duftet kräftig.",
+  "achtung": "Fingerkuppen einrollen, die Klinge läuft an den Knöcheln entlang.",
+  "bilder": [
+   {
+    "bild": "hg_kraeuter_hacken_1",
+    "titel": "Zupfen",
+    "satz": "Zupfe die zarten Blätter von den harten Stielen."
+   },
+   {
+    "bild": "hg_kraeuter_hacken_2",
+    "titel": "Bündeln",
+    "satz": "Drücke die Blätter zu einem festen Häufchen zusammen."
+   },
+   {
+    "bild": "hg_kraeuter_hacken_3",
+    "titel": "Schneiden",
+    "satz": "Schneide das Bündel in schmale Streifen."
+   },
+   {
+    "bild": "hg_kraeuter_hacken_4",
+    "titel": "Wiegen",
+    "satz": "Halte die Messerspitze am Brett und wiege das Messer hin und her."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "schluessel": "beeren_waschen",
+  "name": "Beeren verlesen und waschen",
+  "merk": "Nur heile, reife Beeren ohne Stiele sind übrig.",
+  "achtung": "Iss nur Beeren, die du sicher kennst. Drücke sie nicht.",
+  "bilder": [
+   {
+    "bild": "hg_beeren_waschen_1",
+    "titel": "Verlesen",
+    "satz": "Such Blätter, kleine Tiere und matschige Beeren heraus."
+   },
+   {
+    "bild": "hg_beeren_waschen_2",
+    "titel": "Waschen",
+    "satz": "Tauche sie im Sieb kurz in kaltes Wasser."
+   },
+   {
+    "bild": "hg_beeren_waschen_3",
+    "titel": "Abtropfen",
+    "satz": "Lass sie gut abtropfen."
+   },
+   {
+    "bild": "hg_beeren_waschen_4",
+    "titel": "Stiele zupfen",
+    "satz": "Zupfe erst jetzt Stiele und Kelchblätter ab."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "schluessel": "holunder",
+  "name": "Holunderbeeren abstreifen",
+  "merk": "In der Schüssel liegen nur schwarze Beeren, keine grünen und keine Stiele.",
+  "achtung": "Holunder nie roh essen, auch nicht naschen. Er muss gekocht werden.",
+  "bilder": [
+   {
+    "bild": "hg_holunder_1",
+    "titel": "Dolden waschen",
+    "satz": "Schwenke die ganzen Dolden in kaltem Wasser."
+   },
+   {
+    "bild": "hg_holunder_2",
+    "titel": "Abstreifen",
+    "satz": "Streife die Beeren mit einer Gabel nach unten ab."
+   },
+   {
+    "bild": "hg_holunder_3",
+    "titel": "Grünes raus",
+    "satz": "Nimm grüne und rote Beeren heraus."
+   },
+   {
+    "bild": "hg_holunder_4",
+    "titel": "Stiele weg",
+    "satz": "Auch die kleinen Stiele kommen weg."
+   }
+  ]
+ },
+ {
+  "nr": 6,
+  "schluessel": "pilze_putzen",
+  "name": "Pilze putzen",
+  "merk": "Keine Erde, keine Nadeln, keine Madengänge.",
+  "achtung": "Lass jeden Pilz vorher von einer Pilzberatung prüfen. Nicht im Wasser liegen lassen.",
+  "bilder": [
+   {
+    "bild": "hg_pilze_putzen_1",
+    "titel": "Abbürsten",
+    "satz": "Bürste Erde und Nadeln trocken ab."
+   },
+   {
+    "bild": "hg_pilze_putzen_2",
+    "titel": "Stielende kappen",
+    "satz": "Schneide das erdige Ende knapp ab."
+   },
+   {
+    "bild": "hg_pilze_putzen_3",
+    "titel": "Schlechtes weg",
+    "satz": "Schneide weiche und angefressene Stellen heraus."
+   },
+   {
+    "bild": "hg_pilze_putzen_4",
+    "titel": "Feucht abwischen",
+    "satz": "Was noch klebt, wischst du mit einem feuchten Tuch ab."
+   }
+  ]
+ },
+ {
+  "nr": 7,
+  "schluessel": "pilze_schneiden",
+  "name": "Pilze schneiden",
+  "merk": "Die Scheiben sind gleich dick, innen ist alles fest.",
+  "achtung": "Siehst du Madengänge, schneide großzügig weg. Pilze immer gut durchgaren.",
+  "bilder": [
+   {
+    "bild": "hg_pilze_schneiden_1",
+    "titel": "Halbieren",
+    "satz": "Schneide den Pilz längs von oben nach unten durch."
+   },
+   {
+    "bild": "hg_pilze_schneiden_2",
+    "titel": "Nachsehen",
+    "satz": "Sieh dir die Schnittfläche genau an."
+   },
+   {
+    "bild": "hg_pilze_schneiden_3",
+    "titel": "Flach hinlegen",
+    "satz": "Lege jede Hälfte mit der flachen Seite aufs Brett."
+   },
+   {
+    "bild": "hg_pilze_schneiden_4",
+    "titel": "Scheiben",
+    "satz": "Schneide etwa fingerdünne Scheiben."
+   }
+  ]
+ },
+ {
+  "nr": 8,
+  "schluessel": "parasol",
+  "name": "Parasol-Stiel herausdrehen",
+  "merk": "Der Hut ist heil, der Stiel ist ganz draußen.",
+  "achtung": "Junge Parasole kann man mit dem tödlich giftigen Knollenblätterpilz verwechseln. Nur geprüfte Pilze verwenden.",
+  "bilder": [
+   {
+    "bild": "hg_parasol_1",
+    "titel": "Festhalten",
+    "satz": "Halte den Hut in einer Hand, die Unterseite nach oben."
+   },
+   {
+    "bild": "hg_parasol_2",
+    "titel": "Drehen",
+    "satz": "Fasse den Stiel nah am Hut und drehe ihn."
+   },
+   {
+    "bild": "hg_parasol_3",
+    "titel": "Herausziehen",
+    "satz": "Zieh den Stiel vorsichtig heraus."
+   },
+   {
+    "bild": "hg_parasol_4",
+    "titel": "Hut ausbürsten",
+    "satz": "Bürste die Schuppen und Krümel sanft ab."
+   }
+  ]
+ },
+ {
+  "nr": 9,
+  "schluessel": "zwiebel",
+  "name": "Zwiebel würfeln",
+  "merk": "Die Würfel sind ungefähr gleich groß.",
+  "achtung": "Die flache Seite liegt auf dem Brett, die Fingerkuppen sind eingerollt.",
+  "bilder": [
+   {
+    "bild": "hg_zwiebel_1",
+    "titel": "Halbieren und häuten",
+    "satz": "Halbiere durch die Wurzel und zieh die Haut ab."
+   },
+   {
+    "bild": "hg_zwiebel_2",
+    "titel": "Längs einschneiden",
+    "satz": "Schneide mehrmals längs, die Wurzel bleibt ganz."
+   },
+   {
+    "bild": "hg_zwiebel_3",
+    "titel": "Quer schneiden",
+    "satz": "Schneide quer, die Würfel fallen von selbst ab."
+   },
+   {
+    "bild": "hg_zwiebel_4",
+    "titel": "Fertig",
+    "satz": "Den Wurzelrest nimmst du weg."
+   }
+  ]
+ },
+ {
+  "nr": 10,
+  "schluessel": "kartoffel_schaelen",
+  "name": "Kartoffeln schälen",
+  "merk": "Keine Schale, keine Augen, nichts Grünes mehr.",
+  "achtung": "Grüne Stellen und Keime sind giftig. Stark keimende, schrumpelige oder grüne Kartoffeln nicht mehr essen.",
+  "bilder": [
+   {
+    "bild": "hg_kartoffel_schaelen_1",
+    "titel": "Waschen",
+    "satz": "Bürste die Erde unter Wasser ab."
+   },
+   {
+    "bild": "hg_kartoffel_schaelen_2",
+    "titel": "Schälen",
+    "satz": "Zieh den Sparschäler vom Körper weg."
+   },
+   {
+    "bild": "hg_kartoffel_schaelen_3",
+    "titel": "Augen ausstechen",
+    "satz": "Stich die Augen mit der Spitze heraus."
+   },
+   {
+    "bild": "hg_kartoffel_schaelen_4",
+    "titel": "Grünes weg",
+    "satz": "Schneide grüne Stellen und Keimansätze großzügig weg."
+   }
+  ]
+ },
+ {
+  "nr": 11,
+  "schluessel": "wuerfeln",
+  "name": "Gemüse und Kartoffeln würfeln",
+  "merk": "Die Würfel sind gleich groß und werden zusammen gar.",
+  "achtung": "Runde Stücke zuerst halbieren, damit nichts wegrollt.",
+  "bilder": [
+   {
+    "bild": "hg_wuerfeln_1",
+    "titel": "Halbieren",
+    "satz": "Halbiere die Kartoffel und lege sie flach hin."
+   },
+   {
+    "bild": "hg_wuerfeln_2",
+    "titel": "Scheiben",
+    "satz": "Schneide Scheiben, so dick wie der Würfel werden soll."
+   },
+   {
+    "bild": "hg_wuerfeln_3",
+    "titel": "Stifte",
+    "satz": "Staple die Scheiben und schneide Stifte."
+   },
+   {
+    "bild": "hg_wuerfeln_4",
+    "titel": "Würfel",
+    "satz": "Lege die Stifte zusammen und schneide quer."
+   }
+  ]
+ },
+ {
+  "nr": 12,
+  "schluessel": "hagebutten",
+  "name": "Hagebutten auskratzen",
+  "merk": "Die Schalen sind innen glatt, ohne Kerne und Härchen.",
+  "achtung": "Die Härchen jucken auf der Haut. Zieh dünne Handschuhe an.",
+  "bilder": [
+   {
+    "bild": "hg_hagebutten_1",
+    "titel": "Enden ab",
+    "satz": "Schneide Stiel und Blütenrest ab."
+   },
+   {
+    "bild": "hg_hagebutten_2",
+    "titel": "Halbieren",
+    "satz": "Schneide die Frucht längs durch."
+   },
+   {
+    "bild": "hg_hagebutten_3",
+    "titel": "Auskratzen",
+    "satz": "Hole Kerne und Härchen mit einem kleinen Löffel heraus."
+   },
+   {
+    "bild": "hg_hagebutten_4",
+    "titel": "Ausspülen",
+    "satz": "Spüle die Schalen im Sieb gründlich aus."
+   }
+  ]
+ },
+ {
+  "nr": 13,
+  "schluessel": "maronen",
+  "name": "Maronen rösten und schälen",
+  "merk": "Die Schale ist aufgesprungen, der Kern ist goldgelb und weich.",
+  "achtung": "Nicht verwechseln: Esskastanien haben eine Spitze und stecken in dicht stacheligen Hüllen. Rosskastanien haben nur wenige harte Stacheln und sind nicht essbar.",
+  "bilder": [
+   {
+    "bild": "hg_maronen_1",
+    "titel": "Einritzen",
+    "satz": "Ritze die Schale kreuzweise ein, bis zum Fruchtfleisch."
+   },
+   {
+    "bild": "hg_maronen_2",
+    "titel": "Wässern",
+    "satz": "Etwa eine Stunde in kaltem Wasser, dann lassen sie sich leichter schälen."
+   },
+   {
+    "bild": "hg_maronen_3",
+    "titel": "Rösten",
+    "satz": "Schnitt nach oben, 20 bis 30 Minuten bei 200 Grad, mit einer Schale Wasser."
+   },
+   {
+    "bild": "hg_maronen_4",
+    "titel": "Warm schälen",
+    "satz": "Zieh Schale und braune Haut ab, solange sie warm sind."
+   }
+  ]
+ },
+ {
+  "nr": 14,
+  "schluessel": "bucheckern",
+  "name": "Bucheckern schälen",
+  "merk": "Die Kerne sind hell, glatt und duften nussig.",
+  "achtung": "Bucheckern sind roh leicht giftig. Erst nach dem Rösten essen. Vorsicht mit dem kochenden Wasser.",
+  "bilder": [
+   {
+    "bild": "hg_bucheckern_1",
+    "titel": "Überbrühen",
+    "satz": "Übergieße die Bucheckern mit kochendem Wasser."
+   },
+   {
+    "bild": "hg_bucheckern_2",
+    "titel": "Hohle weg",
+    "satz": "Die hohlen schwimmen oben. Nimm sie weg."
+   },
+   {
+    "bild": "hg_bucheckern_3",
+    "titel": "Schälen",
+    "satz": "Zieh die braune Schale mit einem kleinen Messer ab."
+   },
+   {
+    "bild": "hg_bucheckern_4",
+    "titel": "Rösten",
+    "satz": "Röste die Kerne ohne Fett und reibe dann die Haut im Tuch ab."
+   }
+  ]
+ },
+ {
+  "nr": 15,
+  "schluessel": "ei_aufschlagen",
+  "name": "Ei aufschlagen",
+  "merk": "Das Eigelb liegt heil in der Tasse, ohne Schalenstücke.",
+  "achtung": "Nach dem Anfassen roher Eier und Schalen die Hände waschen.",
+  "bilder": [
+   {
+    "bild": "hg_ei_aufschlagen_1",
+    "titel": "Anklopfen",
+    "satz": "Klopfe das Ei einmal kräftig auf die flache Platte."
+   },
+   {
+    "bild": "hg_ei_aufschlagen_2",
+    "titel": "Daumen ansetzen",
+    "satz": "Setze beide Daumen in den Sprung."
+   },
+   {
+    "bild": "hg_ei_aufschlagen_3",
+    "titel": "Auseinanderziehen",
+    "satz": "Zieh die Hälften auseinander, dicht über der Tasse."
+   },
+   {
+    "bild": "hg_ei_aufschlagen_4",
+    "titel": "Ansehen",
+    "satz": "Sieh nach, ob das Ei gut ist und keine Schale drin liegt."
+   }
+  ]
+ },
+ {
+  "nr": 16,
+  "schluessel": "ei_trennen",
+  "name": "Ei trennen",
+  "merk": "Im Eiweiß ist kein Tropfen Eigelb.",
+  "achtung": "Langsam arbeiten, die Schalenkante ritzt das Eigelb leicht an. Danach Hände waschen.",
+  "bilder": [
+   {
+    "bild": "hg_ei_trennen_1",
+    "titel": "Teilen",
+    "satz": "Brich das angeklopfte Ei aufrecht in zwei Hälften."
+   },
+   {
+    "bild": "hg_ei_trennen_2",
+    "titel": "Hin und her",
+    "satz": "Gib das Eigelb von Schale zu Schale."
+   },
+   {
+    "bild": "hg_ei_trennen_3",
+    "titel": "Ablegen",
+    "satz": "Gib das Eigelb in ein zweites Gefäß."
+   },
+   {
+    "bild": "hg_ei_trennen_4",
+    "titel": "Fertig",
+    "satz": "Eiweiß und Eigelb stehen getrennt."
+   }
+  ]
+ },
+ {
+  "nr": 17,
+  "schluessel": "hefeteig",
+  "name": "Hefeteig kneten und gehen lassen",
+  "merk": "Der Teig ist glatt, klebt kaum noch und ist nach dem Gehen etwa doppelt so groß.",
+  "achtung": "Das Wasser darf nur lauwarm sein, sonst geht die Hefe kaputt.",
+  "bilder": [
+   {
+    "bild": "hg_hefeteig_1",
+    "titel": "Hefe auflösen",
+    "satz": "Rühre die Hefe in lauwarmes Wasser."
+   },
+   {
+    "bild": "hg_hefeteig_2",
+    "titel": "Zum Mehl",
+    "satz": "Gieß sie in eine Mulde im Mehl und verrühre alles."
+   },
+   {
+    "bild": "hg_hefeteig_3",
+    "titel": "Kneten",
+    "satz": "Etwa 10 Minuten: wegdrücken, zurückfalten, drehen."
+   },
+   {
+    "bild": "hg_hefeteig_4",
+    "titel": "Gehen lassen",
+    "satz": "Zugedeckt und warm, etwa eine Stunde."
+   }
+  ]
+ },
+ {
+  "nr": 18,
+  "schluessel": "laib",
+  "name": "Brotlaib formen",
+  "merk": "Der Laib ist rund und straff, ohne offene Risse.",
+  "achtung": "Nicht mehr lange kneten, sonst wird der Laib fest.",
+  "bilder": [
+   {
+    "bild": "hg_laib_1",
+    "titel": "Flach drücken",
+    "satz": "Drücke den Teig sanft flach."
+   },
+   {
+    "bild": "hg_laib_2",
+    "titel": "Falten",
+    "satz": "Schlag die Ränder zur Mitte."
+   },
+   {
+    "bild": "hg_laib_3",
+    "titel": "Straffen",
+    "satz": "Dreh ihn um und zieh ihn rund und straff."
+   },
+   {
+    "bild": "hg_laib_4",
+    "titel": "Ruhen",
+    "satz": "Lass ihn noch einmal zugedeckt ruhen."
+   }
+  ]
+ },
+ {
+  "nr": 19,
+  "schluessel": "kugeln",
+  "name": "Teigkugeln formen",
+  "merk": "Alle Kugeln sind gleich groß und oben glatt.",
+  "achtung": "Lass zwischen den Kugeln Platz, sie gehen noch auf.",
+  "bilder": [
+   {
+    "bild": "hg_kugeln_1",
+    "titel": "Rolle formen",
+    "satz": "Forme den Teig zu einer dicken Rolle."
+   },
+   {
+    "bild": "hg_kugeln_2",
+    "titel": "Abteilen",
+    "satz": "Schneide gleich große Stücke ab."
+   },
+   {
+    "bild": "hg_kugeln_3",
+    "titel": "Rund drehen",
+    "satz": "Dreh jedes Stück unter der hohlen Hand."
+   },
+   {
+    "bild": "hg_kugeln_4",
+    "titel": "Absetzen",
+    "satz": "Setze die Kugeln mit Abstand hin."
+   }
+  ]
+ },
+ {
+  "nr": 20,
+  "schluessel": "stockbrot",
+  "name": "Stockbrot wickeln",
+  "merk": "Der Teig sitzt fest und überall gleich dünn.",
+  "achtung": "Nimm Hasel, Buche oder Weide. Nie Eibe oder Holunder, die sind giftig.",
+  "bilder": [
+   {
+    "bild": "hg_stockbrot_1",
+    "titel": "Stock vorbereiten",
+    "satz": "Schab am Ende die Rinde ab."
+   },
+   {
+    "bild": "hg_stockbrot_2",
+    "titel": "Schlange rollen",
+    "satz": "Rolle den Teig lang und daumendünn."
+   },
+   {
+    "bild": "hg_stockbrot_3",
+    "titel": "Wickeln",
+    "satz": "Wickle ihn spiralförmig um den Stock."
+   },
+   {
+    "bild": "hg_stockbrot_4",
+    "titel": "Festdrücken",
+    "satz": "Drücke Anfang und Ende gut fest."
+   }
+  ]
+ },
+ {
+  "nr": 21,
+  "schluessel": "staerke",
+  "name": "Mit Stärke binden",
+  "merk": "Die Flüssigkeit wird dicklich und glänzt, es gibt keine Klumpen.",
+  "achtung": "Stärke nie trocken in Heißes schütten.",
+  "bilder": [
+   {
+    "bild": "hg_staerke_1",
+    "titel": "Kalt anrühren",
+    "satz": "Rühre die Stärke mit etwas kaltem Saft glatt."
+   },
+   {
+    "bild": "hg_staerke_2",
+    "titel": "Aufkochen",
+    "satz": "Bring den Saft im Topf zum Kochen."
+   },
+   {
+    "bild": "hg_staerke_3",
+    "titel": "Eingießen",
+    "satz": "Gieß die Stärke unter Rühren hinein."
+   },
+   {
+    "bild": "hg_staerke_4",
+    "titel": "Kurz kochen",
+    "satz": "Lass alles kurz aufkochen, bis es dick wird."
+   }
+  ]
+ },
+ {
+  "nr": 22,
+  "schluessel": "griess",
+  "name": "Grieß einrühren",
+  "merk": "Der Brei ist cremig und ohne Klumpen.",
+  "achtung": "Milch brennt schnell an: kleine Hitze und weiterrühren.",
+  "bilder": [
+   {
+    "bild": "hg_griess_1",
+    "titel": "Milch erhitzen",
+    "satz": "Erhitze die Milch, bis sie fast kocht."
+   },
+   {
+    "bild": "hg_griess_2",
+    "titel": "Einrieseln",
+    "satz": "Lass den Grieß langsam einrieseln und rühre dabei."
+   },
+   {
+    "bild": "hg_griess_3",
+    "titel": "Rühren",
+    "satz": "Rühre weiter, bis es dicker wird."
+   },
+   {
+    "bild": "hg_griess_4",
+    "titel": "Quellen",
+    "satz": "Nimm den Topf vom Herd und lass ihn quellen."
+   }
+  ]
+ },
+ {
+  "nr": 23,
+  "schluessel": "stampfen",
+  "name": "Stampfen",
+  "merk": "Alles ist zerdrückt, so fein, wie du es magst.",
+  "achtung": "Topf vom Herd nehmen und auf eine feste Unterlage stellen.",
+  "bilder": [
+   {
+    "bild": "hg_stampfen_1",
+    "titel": "Weich kochen",
+    "satz": "Prüfe mit der Gabel, ob alles weich ist."
+   },
+   {
+    "bild": "hg_stampfen_2",
+    "titel": "Abgießen",
+    "satz": "Gieß das meiste Wasser ab und heb etwas auf."
+   },
+   {
+    "bild": "hg_stampfen_3",
+    "titel": "Stampfen",
+    "satz": "Drücke gerade nach unten."
+   },
+   {
+    "bild": "hg_stampfen_4",
+    "titel": "Lockern",
+    "satz": "Gib etwas Sud dazu und rühre um."
+   }
+  ]
+ },
+ {
+  "nr": 24,
+  "schluessel": "puerieren",
+  "name": "Pürieren",
+  "merk": "Die Suppe ist glatt und ohne Stücke.",
+  "achtung": "Stab erst unter der Oberfläche einschalten. Stecker ziehen, bevor du das Messer säuberst.",
+  "bilder": [
+   {
+    "bild": "hg_puerieren_1",
+    "titel": "Vom Herd",
+    "satz": "Stell den Topf auf eine feste Unterlage."
+   },
+   {
+    "bild": "hg_puerieren_2",
+    "titel": "Eintauchen",
+    "satz": "Tauche den Stab ganz ein, dann erst einschalten."
+   },
+   {
+    "bild": "hg_puerieren_3",
+    "titel": "Bewegen",
+    "satz": "Führe ihn langsam durch den ganzen Topf."
+   },
+   {
+    "bild": "hg_puerieren_4",
+    "titel": "Ausschalten",
+    "satz": "Erst ausschalten, dann herausheben."
+   }
+  ]
+ },
+ {
+  "nr": 25,
+  "schluessel": "feuer",
+  "name": "Feuer machen bis zur Glut",
+  "merk": "Die Holzstücke sind weiß überzogen und glühen rot, ohne hohe Flammen.",
+  "achtung": "Feuer nur an erlaubten Feuerstellen, nie im oder nah am Wald. Immer dabeibleiben.",
+  "bilder": [
+   {
+    "bild": "hg_feuer_1",
+    "titel": "Zunder",
+    "satz": "Lege trockenen Zunder in die Mitte des Steinkreises."
+   },
+   {
+    "bild": "hg_feuer_2",
+    "titel": "Reisig darüber",
+    "satz": "Stelle dünne Ästchen locker darüber."
+   },
+   {
+    "bild": "hg_feuer_3",
+    "titel": "Anzünden",
+    "satz": "Zünde unten an und lege langsam dickeres Holz nach."
+   },
+   {
+    "bild": "hg_feuer_4",
+    "titel": "Glut",
+    "satz": "Lass es herunterbrennen."
+   }
+  ]
+ },
+ {
+  "nr": 26,
+  "schluessel": "loeschen",
+  "name": "Feuer löschen",
+  "merk": "Nichts zischt, nichts raucht, die Asche ist kalt.",
+  "achtung": "Gieß aus etwas Abstand, der Dampf ist heiß. Geh erst, wenn alles kalt ist.",
+  "bilder": [
+   {
+    "bild": "hg_loeschen_1",
+    "titel": "Glut verteilen",
+    "satz": "Zieh die Glut mit einem Stock auseinander."
+   },
+   {
+    "bild": "hg_loeschen_2",
+    "titel": "Wasser darauf",
+    "satz": "Gieß langsam Wasser darüber."
+   },
+   {
+    "bild": "hg_loeschen_3",
+    "titel": "Umrühren",
+    "satz": "Rühre Asche und Wasser durch und gieß noch einmal."
+   },
+   {
+    "bild": "hg_loeschen_4",
+    "titel": "Prüfen",
+    "satz": "Halte die Hand dicht darüber: Spürst du Wärme, gieß weiter."
+   }
+  ]
+ },
+ {
+  "nr": 27,
+  "schluessel": "quark",
+  "name": "Quark glatt rühren",
+  "merk": "Der Quark ist cremig und fällt weich vom Löffel.",
+  "achtung": "Quark kühl halten und bald aufessen.",
+  "bilder": [
+   {
+    "bild": "hg_quark_1",
+    "titel": "In die Schüssel",
+    "satz": "Gib den Quark in eine Schüssel."
+   },
+   {
+    "bild": "hg_quark_2",
+    "titel": "Milch dazu",
+    "satz": "Gib einen Schuss Milch dazu."
+   },
+   {
+    "bild": "hg_quark_3",
+    "titel": "Rühren",
+    "satz": "Rühre kräftig in Kreisen."
+   },
+   {
+    "bild": "hg_quark_4",
+    "titel": "Würzen",
+    "satz": "Würze mit Salz und probiere."
+   }
+  ]
+ },
+ {
+  "nr": 28,
+  "schluessel": "butter",
+  "name": "Kräuterbutter rühren",
+  "merk": "Die Kräuter sind überall gleich verteilt.",
+  "achtung": "Butter nicht in der Sonne oder am Herd schmelzen lassen, nur weich werden.",
+  "bilder": [
+   {
+    "bild": "hg_butter_1",
+    "titel": "Weich werden",
+    "satz": "Die Butter ist weich, wenn der Finger leicht eindrückt."
+   },
+   {
+    "bild": "hg_butter_2",
+    "titel": "Kräuter dazu",
+    "satz": "Gib die gehackten Kräuter dazu."
+   },
+   {
+    "bild": "hg_butter_3",
+    "titel": "Kneten",
+    "satz": "Drücke sie mit der Gabel unter."
+   },
+   {
+    "bild": "hg_butter_4",
+    "titel": "Kühlen",
+    "satz": "Streich sie in ein Schälchen und stell sie kalt."
+   }
+  ]
+ },
+ {
+  "nr": 29,
+  "schluessel": "sosse",
+  "name": "Salatsoße rühren",
+  "merk": "Öl und Essig sind trüb vermischt und setzen sich nicht gleich ab.",
+  "achtung": "Die Soße erst kurz vor dem Essen über den Salat geben, sonst wird er welk.",
+  "bilder": [
+   {
+    "bild": "hg_sosse_1",
+    "titel": "Essig und Salz",
+    "satz": "Löse das Salz zuerst im Essig auf."
+   },
+   {
+    "bild": "hg_sosse_2",
+    "titel": "Honig dazu",
+    "satz": "Ein wenig Honig macht sie mild."
+   },
+   {
+    "bild": "hg_sosse_3",
+    "titel": "Öl dazu",
+    "satz": "Gieß etwa dreimal so viel Öl dazu."
+   },
+   {
+    "bild": "hg_sosse_4",
+    "titel": "Schütteln",
+    "satz": "Deckel drauf und kräftig schütteln."
+   }
+  ]
+ }
+]

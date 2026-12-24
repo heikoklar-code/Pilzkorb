@@ -1,0 +1,166 @@
+{
+ "name": "Stockbrot",
+ "dauer": "Etwa 1 Stunde 30 · für vier Stöcke",
+ "oma": "Über der Glut, nicht in die Flamme! Sonst ist es außen schwarz und innen noch Teig.",
+ "lob": "Außen knusprig, innen weich. So muss das.",
+ "bereit": {
+  "zutaten": "Mehl, Wasser, Hefe, Salz, saubere Stöcke von Hasel oder Weide",
+  "geraete": "Schüssel, Küchentuch, Messer, Feuerstelle, Eimer Wasser"
+ },
+ "bilder": {
+  "fertig": "stockbrot",
+  "kneten": "g_teig_kneten",
+  "ruhen": "g_teig_gehen",
+  "bereit": "k1_stockbrot_bereit",
+  "rollen": "k1_stockbrot_rollen",
+  "wickeln": "k1_stockbrot_wickeln",
+  "drehen": "k1_stockbrot_drehen",
+  "schwarz": "k1_stockbrot_schwarz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teigkugel auf dem Brett"
+   ],
+   "t": "Mehl, Hefe, Salz und Wasser zu Teig kneten.",
+   "m": "Der Teig ist glatt und klebt kaum.",
+   "w": "Das Wasser lauwarm, nicht heiß, sonst stirbt die Hefe.",
+   "hg": [
+    "hefeteig"
+   ]
+  },
+  {
+   "b": [
+    "ruhen"
+   ],
+   "was": [
+    "Teig geht in der Schüssel"
+   ],
+   "t": "Den Teig zugedeckt ruhen lassen, bis er größer ist.",
+   "m": "Er ist etwa doppelt so groß.",
+   "w": "Gib ihm Zeit. In der Wärme geht es schneller."
+  },
+  {
+   "b": [
+    "rollen"
+   ],
+   "was": [
+    "Teig wird zur Schlange gerollt"
+   ],
+   "t": "Zu langen, dünnen Schlangen rollen.",
+   "m": "Sie sind etwa daumendick.",
+   "w": "Dünne Schlangen backen innen durch."
+  },
+  {
+   "b": [
+    "wickeln"
+   ],
+   "was": [
+    "Teigschlange wird um den Stock gewickelt"
+   ],
+   "t": "Um den Stock wickeln und die Enden andrücken.",
+   "m": "Nichts hängt herunter.",
+   "w": "Nimm Hasel oder Weide. Nie Holz, das du nicht kennst, manches ist giftig.",
+   "a": "Eibe, Goldregen, Pfaffenhütchen und Oleander sind giftig.",
+   "hg": [
+    "stockbrot"
+   ]
+  },
+  {
+   "b": [
+    "drehen"
+   ],
+   "was": [
+    "Stockbrot über der Glut"
+   ],
+   "t": "Über der Glut langsam drehen.",
+   "m": "Es ist goldbraun und klingt beim Klopfen hohl.",
+   "w": "Drehen, drehen, drehen. Eile macht schwarz.",
+   "a": "Feuer nur an erlaubten Stellen, Wasser zum Löschen bereit.",
+   "hg": [
+    "feuer",
+    "loeschen"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Mehl",
+  "Wasser",
+  "Hefe",
+  "Salz",
+  "ein sauberer Stock"
+ ],
+ "falsch": [
+  "Zucker und Sahne",
+  "Essig",
+  "nasser Lehm"
+ ],
+ "fragen": [
+  {
+   "f": "Der Teig ist geknetet. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich um den Stock wickeln",
+     "n": "Ohne Ruhe wird das Brot fest.",
+     "b": "wickeln"
+    },
+    {
+     "t": "zugedeckt ruhen lassen",
+     "r": 1,
+     "b": "ruhen"
+    }
+   ]
+  },
+  {
+   "f": "Welches Brot ist richtig gebacken?",
+   "o": [
+    {
+     "t": "dieses",
+     "n": "Es war in der Flamme.",
+     "b": "schwarz"
+    },
+    {
+     "t": "dieses",
+     "r": 1,
+     "b": "fertig"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Stock ist richtig?",
+   "o": [
+    {
+     "t": "Eibe",
+     "n": "Die Eibe ist giftig."
+    },
+    {
+     "t": "irgendein Ast vom Boden",
+     "n": "Du musst wissen, von welchem Baum er ist."
+    },
+    {
+     "t": "Hasel oder Weide",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wo backt Stockbrot am besten?",
+  "o": [
+   {
+    "t": "Über der Glut"
+   },
+   {
+    "t": "Mitten in der Flamme",
+    "n": "Außen schwarz, innen Teig."
+   },
+   {
+    "t": "Im Rauch von nassem Holz",
+    "n": "Das schmeckt bitter und wird nicht gar."
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "name": "Brennnesselsuppe",
+ "dauer": "Etwa 40 Minuten · für vier Teller",
+ "oma": "Im Topf und im Mixer verlieren sie ihr Feuer. Nur beim Pflücken wehren sie sich.",
+ "lob": "Grün wie der Mai. Davon nehme ich noch einen Teller.",
+ "bereit": {
+  "zutaten": "junge Brennnesselspitzen, Zwiebel, Kartoffeln, Butter, Gemüsebrühe, Sahne",
+  "geraete": "Handschuhe, Topf, Messer, Brett, Holzlöffel, Pürierstab"
+ },
+ "bilder": {
+  "fertig": "brennnesselsuppe",
+  "pfluecken": "nessel_spitzen",
+  "zwiebel": "g_zwiebel_wuerfeln",
+  "bereit": "k1_nsuppe_bereit",
+  "duensten": "k1_nsuppe_duensten",
+  "kochen": "k1_nsuppe_kochen",
+  "puerieren": "k1_nsuppe_puerieren"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pfluecken"
+   ],
+   "was": [
+    "Brennnesselspitzen und Handschuhe"
+   ],
+   "t": "Brennnesseln mit Handschuhen pflücken und waschen.",
+   "m": "Du hast nur die zarten oberen Blätter.",
+   "w": "Nur so viel, wie in den Topf kommt. Raupen auf den Blättern bleiben draußen.",
+   "a": "Handschuhe an. Nicht an Straßen oder Hundewegen sammeln.",
+   "hg": [
+    "brennnessel"
+   ]
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Zwiebelwürfel in Butter"
+   ],
+   "t": "Zwiebel würfeln und in Butter andünsten.",
+   "m": "Die Würfel sind glasig, nicht braun.",
+   "w": "Kleine Hitze, sonst wird die Zwiebel bitter.",
+   "hg": [
+    "zwiebel"
+   ]
+  },
+  {
+   "b": [
+    "kochen"
+   ],
+   "was": [
+    "Kartoffelwürfel und Nesseln im Topf"
+   ],
+   "t": "Kartoffelwürfel dazu und mit Brühe weich kochen. Die Brennnesseln kurz mitkochen.",
+   "m": "Die Kartoffel zerfällt am Löffel, die Blätter sind dunkelgrün.",
+   "w": "Die Nesseln kommen zuletzt, dann bleiben sie schön grün.",
+   "a": "Der Topf ist heiß und dampft.",
+   "hg": [
+    "kartoffel_schaelen",
+    "wuerfeln"
+   ]
+  },
+  {
+   "b": [
+    "puerieren"
+   ],
+   "was": [
+    "die Suppe wird püriert"
+   ],
+   "t": "Pürieren und mit Sahne abschmecken.",
+   "m": "Die Suppe ist glatt und sattgrün.",
+   "w": "Erst kosten, dann salzen.",
+   "a": "Den Pürierstab unter der Oberfläche halten, sonst spritzt es heiß.",
+   "hg": [
+    "puerieren"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Brennnesseln",
+  "Zwiebel",
+  "Kartoffeln",
+  "Butter",
+  "Gemüsebrühe",
+  "Sahne"
+ ],
+ "falsch": [
+  "Zucker",
+  "Essig",
+  "Vanille"
+ ],
+ "fragen": [
+  {
+   "f": "Die Zwiebel ist glasig. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich pürieren",
+     "n": "Noch ist nichts weich.",
+     "b": "puerieren"
+    },
+    {
+     "t": "Kartoffeln und Brühe",
+     "r": 1,
+     "b": "kochen"
+    }
+   ]
+  },
+  {
+   "f": "Womit pflückst du?",
+   "o": [
+    {
+     "t": "mit Handschuhen",
+     "r": 1,
+     "b": "pfluecken"
+    },
+    {
+     "t": "mit bloßer Hand",
+     "n": "Dann brennt es den ganzen Abend."
+    }
+   ]
+  },
+  {
+   "f": "Wann kommen die Brennnesseln in den Topf?",
+   "o": [
+    {
+     "t": "gar nicht, nur roh obendrauf",
+     "n": "Roh brennen sie noch."
+    },
+    {
+     "t": "am Schluss, nur kurz",
+     "r": 1
+    },
+    {
+     "t": "ganz am Anfang in die Butter",
+     "n": "Dann werden sie zäh und grau."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Brennnesseln nimmst du?",
+  "o": [
+   {
+    "t": "Die jungen Spitzen"
+   },
+   {
+    "t": "Die dicken Stängel",
+    "n": "Die sind hart und faserig."
+   },
+   {
+    "t": "Welche vom Straßenrand",
+    "n": "Dort kleben Abgase und Hundedreck."
+   }
+  ]
+ }
+}
