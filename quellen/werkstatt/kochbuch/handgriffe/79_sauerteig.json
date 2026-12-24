@@ -1,0 +1,33 @@
+{
+ "nr": 28,
+ "schluessel": "sauerteig",
+ "name": "Sauerteig ansetzen und füttern",
+ "merk": "Er ist gewachsen, hat Blasen und riecht angenehm sauer.",
+ "achtung": "Siehst du Schimmel oder rosa Flecken, wirf alles weg. Das Glas nur lose abdecken.",
+ "bilder": [
+  {
+   "bild": "hg_sauerteig_1",
+   "titel": "Anrühren",
+   "satz": "20 g Roggenmehl mit 40 ml lauwarmem Wasser verrühren.",
+   "motiv": "Zwei Hände verrühren mit einem Holzlöffel Roggenmehl und Wasser in einem großen Einmachglas zu einem Brei"
+  },
+  {
+   "bild": "hg_sauerteig_2",
+   "titel": "Warm stellen",
+   "satz": "Lose zudecken, warm und einen Tag ruhen lassen.",
+   "motiv": "Ein Glas mit grauem Mehlbrei steht am warmen Küchenherd, eine Hand legt locker ein Tuch darüber"
+  },
+  {
+   "bild": "hg_sauerteig_3",
+   "titel": "Jeden Tag füttern",
+   "satz": "Vier Tage lang Mehl und Wasser dazurühren.",
+   "motiv": "Eine Hand gibt einen Löffel Roggenmehl in ein Glas mit blasigem Mehlbrei, daneben ein Krug Wasser"
+  },
+  {
+   "bild": "hg_sauerteig_4",
+   "titel": "Reif",
+   "satz": "Nach etwa fünf Tagen. Ein Löffel davon bleibt für nächstes Mal.",
+   "motiv": "Ein Glas mit deutlich aufgegangenem blasigem Sauerteig mit gewölbter Oberfläche, eine Hand hebt mit einem Löffel etwas heraus"
+  }
+ ]
+}

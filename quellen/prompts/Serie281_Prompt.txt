@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_unterheben_1.png: Eine Hand klopft an ein Mehlsieb, Mehl rieselt auf eine helle cremige Teigmasse in einer Tonschüssel
+2. hg_unterheben_2.png: Ein Holzspatel taucht am Rand der Tonschüssel tief in Teig mit Mehl darauf, die andere Hand hält die Schüssel
+3. hg_unterheben_3.png: Ein Holzspatel klappt eine Portion Teig von unten nach oben über das Mehl, die andere Hand dreht die Schüssel
+4. hg_unterheben_4.png: Glatter luftiger Kuchenteig ohne Mehlreste in der Tonschüssel, eine Hand legt den Holzspatel an den Rand
+5. hg_muerbeteig_1.png: Ein Messer schneidet kalte feste Butter in kleine Würfel, die auf einem Mehlhaufen in einer Tonschüssel liegen
+6. hg_muerbeteig_2.png: Zwei Hände zerreiben mit den Fingerspitzen Butter und Mehl zu groben Streuseln in einer Tonschüssel
+7. hg_muerbeteig_3.png: Zwei Hände drücken krümeligen Teig auf dem Holzbrett zu einer glatten Kugel zusammen
+8. hg_muerbeteig_4.png: Eine flach gedrückte Teigscheibe wird von zwei Händen in ein Tuch eingeschlagen und auf einen Steinteller in einer kühlen Speisekammer gelegt
+9. hg_ausstechen_1.png: Eine Hand streut eine Prise Mehl auf das Holzbrett, daneben eine Kugel Mürbeteig und ein hölzernes Nudelholz
+10. hg_ausstechen_2.png: Zwei Hände rollen mit einem Nudelholz Mürbeteig zu einer gleichmäßig dünnen Platte aus
+11. hg_ausstechen_3.png: Eine Hand drückt eine runde Ausstechform aus Blech in die Teigplatte, daneben schon ausgestochene Kreise dicht an dicht
+12. hg_ausstechen_4.png: Eine Hand hebt mit einer flachen Palette einen ausgestochenen rohen Teigkreis auf ein Backblech mit weiteren rohen Plätzchen
+13. hg_sauerteig_1.png: Zwei Hände verrühren mit einem Holzlöffel Roggenmehl und Wasser in einem großen Einmachglas zu einem Brei
+14. hg_sauerteig_2.png: Ein Glas mit grauem Mehlbrei steht am warmen Küchenherd, eine Hand legt locker ein Tuch darüber
+15. hg_sauerteig_3.png: Eine Hand gibt einen Löffel Roggenmehl in ein Glas mit blasigem Mehlbrei, daneben ein Krug Wasser
+16. hg_sauerteig_4.png: Ein Glas mit deutlich aufgegangenem blasigem Sauerteig mit gewölbter Oberfläche, eine Hand hebt mit einem Löffel etwas heraus
+17. hg_strudel_ziehen_1.png: Eine glatte, leicht glänzende Teigkugel auf einem Teller, eine Hand stülpt eine warme Schüssel darüber
+18. hg_strudel_ziehen_2.png: Zwei Hände rollen Teig mit einem Nudelholz auf einem großen bemehlten karierten Leinentuch aus
+19. hg_strudel_ziehen_3.png: Zwei Handrücken liegen unter einem sehr dünnen Strudelteig und ziehen ihn auseinander, darunter das karierte Tuch, keine Ringe an den Fingern
+20. hg_strudel_ziehen_4.png: Hauchdünn ausgezogener durchscheinender Strudelteig auf dem karierten Tuch, das Muster scheint durch, zwei Finger zupfen den dicken Rand ab
+21. hg_strudel_rollen_1.png: Eine Hand bestreicht dünn ausgezogenen Strudelteig auf einem karierten Tuch mit flüssiger Butter aus einem Schälchen, daneben Semmelbrösel
+22. hg_strudel_rollen_2.png: Zwei Hände legen Apfelscheiben als Streifen an eine lange Seite des Strudelteigs, der mit Bröseln bestreut ist
+23. hg_strudel_rollen_3.png: Zwei Hände heben die Kante eines karierten Tuchs an, dadurch rollt sich der gefüllte Strudel ein
+24. hg_strudel_rollen_4.png: Zwei Hände heben mit dem Tuch eine rohe Strudelrolle auf ein Backblech, die Enden sind zugedrückt
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie281_Pilzkorb.zip

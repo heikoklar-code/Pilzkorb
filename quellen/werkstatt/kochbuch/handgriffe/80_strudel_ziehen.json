@@ -1,0 +1,33 @@
+{
+ "nr": 30,
+ "schluessel": "strudel_ziehen",
+ "name": "Strudelteig ausziehen",
+ "merk": "Du siehst das Muster vom Tuch durch den Teig.",
+ "achtung": "Ringe und Uhr ablegen. Der Teig muss vorher geruht haben, sonst reißt er.",
+ "bilder": [
+  {
+   "bild": "hg_strudel_ziehen_1",
+   "titel": "Ruhen lassen",
+   "satz": "Die geölte Teigkugel eine halbe Stunde zudecken.",
+   "motiv": "Eine glatte, leicht glänzende Teigkugel auf einem Teller, eine Hand stülpt eine warme Schüssel darüber"
+  },
+  {
+   "bild": "hg_strudel_ziehen_2",
+   "titel": "Anrollen",
+   "satz": "Roll ihn auf einem bemehlten Tuch etwas aus.",
+   "motiv": "Zwei Hände rollen Teig mit einem Nudelholz auf einem großen bemehlten karierten Leinentuch aus"
+  },
+  {
+   "bild": "hg_strudel_ziehen_3",
+   "titel": "Über die Handrücken",
+   "satz": "Zieh ihn mit den Handrücken von der Mitte nach außen.",
+   "motiv": "Zwei Handrücken liegen unter einem sehr dünnen Strudelteig und ziehen ihn auseinander, darunter das karierte Tuch, keine Ringe an den Fingern"
+  },
+  {
+   "bild": "hg_strudel_ziehen_4",
+   "titel": "Ränder ab",
+   "satz": "Die dicken Ränder schneidest oder zupfst du ab.",
+   "motiv": "Hauchdünn ausgezogener durchscheinender Strudelteig auf dem karierten Tuch, das Muster scheint durch, zwei Finger zupfen den dicken Rand ab"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 26,
+ "schluessel": "muerbeteig",
+ "name": "Mürbeteig rasch kneten",
+ "merk": "Der Teig ist glatt, fest und klebt nicht.",
+ "achtung": "Nur kurz und mit kühlen Händen. Warme Butter macht den Teig brüchig und schmierig.",
+ "bilder": [
+  {
+   "bild": "hg_muerbeteig_1",
+   "titel": "Kalte Butter",
+   "satz": "Schneide kalte Butter in Stücke aufs Mehl.",
+   "motiv": "Ein Messer schneidet kalte feste Butter in kleine Würfel, die auf einem Mehlhaufen in einer Tonschüssel liegen"
+  },
+  {
+   "bild": "hg_muerbeteig_2",
+   "titel": "Krümeln",
+   "satz": "Zerreib alles mit den Fingerspitzen zu Krümeln.",
+   "motiv": "Zwei Hände zerreiben mit den Fingerspitzen Butter und Mehl zu groben Streuseln in einer Tonschüssel"
+  },
+  {
+   "bild": "hg_muerbeteig_3",
+   "titel": "Zusammendrücken",
+   "satz": "Drück die Krümel rasch zu einer Kugel.",
+   "motiv": "Zwei Hände drücken krümeligen Teig auf dem Holzbrett zu einer glatten Kugel zusammen"
+  },
+  {
+   "bild": "hg_muerbeteig_4",
+   "titel": "Kalt stellen",
+   "satz": "Zugedeckt eine halbe Stunde kühl ruhen lassen.",
+   "motiv": "Eine flach gedrückte Teigscheibe wird von zwei Händen in ein Tuch eingeschlagen und auf einen Steinteller in einer kühlen Speisekammer gelegt"
+  }
+ ]
+}

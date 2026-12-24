@@ -1,0 +1,28 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_backform_1.png: Eine Hand fettet mit einem kleinen Backpinsel eine runde Backform aus Metall mit weicher Butter ein
+2. hg_backform_2.png: Zwei Hände drehen und klopfen eine gefettete runde Backform, die innen mit Mehl bestäubt ist
+3. hg_backform_3.png: Zwei Hände drücken Mürbeteig mit den Fingern gleichmäßig in den Boden einer runden Backform
+4. hg_backform_4.png: Finger drücken den Teigrand an der Wand einer runden Backform gleichmäßig hoch, der Boden ist schon bedeckt
+5. hg_staebchen_1.png: Zwei Hände mit dicken Topflappen ziehen eine Kastenform mit goldbraunem Kuchen aus einem Holzofen
+6. hg_staebchen_2.png: Eine Hand sticht ein dünnes Holzstäbchen in die Mitte eines goldbraunen Kastenkuchens
+7. hg_staebchen_3.png: Nahaufnahme: ein Holzstäbchen mit klebrigem rohem Teig daran, von zwei Fingern gehalten, dahinter der Kuchen
+8. hg_staebchen_4.png: Nahaufnahme: ein sauberes trockenes Holzstäbchen mit zwei kleinen Krümeln, von zwei Fingern gehalten, dahinter der Kuchen
+9. hg_brot_klopfen_1.png: Ein rundes kräftig braun gebackenes Brot auf einem Holzschieber vor einem Holzofen, eine Hand mit Tuch hält den Schieber
+10. hg_brot_klopfen_2.png: Zwei Hände drehen mit einem dicken Küchentuch ein rundes Brot um, die flache Unterseite kommt nach oben
+11. hg_brot_klopfen_3.png: Ein Fingerknöchel klopft auf die helle mehlige Unterseite eines umgedrehten Brotes, die andere Hand hält es mit Tuch
+12. hg_brot_klopfen_4.png: Ein fertiges rundes Brot liegt zum Auskühlen auf einem hölzernen Gitter, eine Hand deckt ein Tuch daneben
+13. hg_anbraten_1.png: Zwei Hände tupfen rohe Rindfleischwürfel mit Küchenpapier trocken
+14. hg_anbraten_2.png: Eine schwere Eisenpfanne mit schimmerndem heißem Fett auf dem Herd, eine Hand hält ein einzelnes Fleischstück an den Rand
+15. hg_anbraten_3.png: Wenige Fleischwürfel liegen mit viel Abstand in einer Eisenpfanne und brutzeln, eine Hand legt mit einer Zange ein Stück hinein
+16. hg_anbraten_4.png: Eine Zange wendet einen dunkelbraun angebratenen Fleischwürfel in der Eisenpfanne, daneben eine Schale mit fertig gebräunten Stücken
+17. hg_bratensosse_1.png: Zwei Hände zerbröseln dunklen Soßenlebkuchen in eine kleine Schüssel
+18. hg_bratensosse_2.png: Eine Hand streut Lebkuchenbrösel in einen Topf mit dunkelbrauner Soße, die andere rührt mit dem Schneebesen
+19. hg_bratensosse_3.png: Dickliche dunkle Bratensoße köchelt leise in einem Topf, ein Holzlöffel wird angehoben und die Soße überzieht ihn
+20. hg_bratensosse_4.png: Eine Hand hält einen kleinen Probierlöffel mit Soße, die andere streut eine Prise Salz in den Topf
+21. hg_paeckchen_1.png: Eine Holzzange taucht ein großes grünes Kohlblatt in einen Topf mit heißem dampfendem Wasser
+22. hg_paeckchen_2.png: Ein Messer schneidet flach die dicke Mittelrippe eines weichen Kohlblatts ab, die haltende Hand liegt hinter der Klinge
+23. hg_paeckchen_3.png: Zwei Hände schlagen große Kohlblätter um eine ganze ausgenommene Forelle
+24. hg_paeckchen_4.png: Zwei Hände binden ein längliches Päckchen aus grünen Kohlblättern mit hellem Küchengarn zusammen, kein Fisch sichtbar
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 24 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie282_Pilzkorb.zip

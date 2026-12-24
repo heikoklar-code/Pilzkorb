@@ -1,0 +1,33 @@
+{
+ "nr": 26,
+ "schluessel": "ausstechen",
+ "name": "Ausrollen und ausstechen",
+ "merk": "Die Teigplatte ist überall gleich dick, die Formen haben klare Ränder.",
+ "achtung": "Wenig Mehl nehmen. Wird der Teig weich, noch einmal kalt stellen.",
+ "bilder": [
+  {
+   "bild": "hg_ausstechen_1",
+   "titel": "Bemehlen",
+   "satz": "Streu wenig Mehl auf Brett und Nudelholz.",
+   "motiv": "Eine Hand streut eine Prise Mehl auf das Holzbrett, daneben eine Kugel Mürbeteig und ein hölzernes Nudelholz"
+  },
+  {
+   "bild": "hg_ausstechen_2",
+   "titel": "Ausrollen",
+   "satz": "Roll von der Mitte nach außen, etwa einen halben Zentimeter dick.",
+   "motiv": "Zwei Hände rollen mit einem Nudelholz Mürbeteig zu einer gleichmäßig dünnen Platte aus"
+  },
+  {
+   "bild": "hg_ausstechen_3",
+   "titel": "Ausstechen",
+   "satz": "Drück die Form dicht neben dicht in den Teig.",
+   "motiv": "Eine Hand drückt eine runde Ausstechform aus Blech in die Teigplatte, daneben schon ausgestochene Kreise dicht an dicht"
+  },
+  {
+   "bild": "hg_ausstechen_4",
+   "titel": "Aufs Blech",
+   "satz": "Heb die Plätzchen mit einem Messer aufs Blech.",
+   "motiv": "Eine Hand hebt mit einer flachen Palette einen ausgestochenen rohen Teigkreis auf ein Backblech mit weiteren rohen Plätzchen"
+  }
+ ]
+}

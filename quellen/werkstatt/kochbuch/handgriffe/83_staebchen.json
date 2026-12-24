@@ -1,0 +1,33 @@
+{
+ "nr": 32,
+ "schluessel": "staebchen",
+ "name": "Stäbchenprobe beim Kuchen",
+ "merk": "Am Holzstäbchen klebt kein flüssiger Teig mehr.",
+ "achtung": "Form und Ofen sind heiß, nimm Topflappen. Bei Hefeteig gilt die Probe nicht.",
+ "bilder": [
+  {
+   "bild": "hg_staebchen_1",
+   "titel": "Herausziehen",
+   "satz": "Zieh den Kuchen mit Topflappen ein Stück heraus.",
+   "motiv": "Zwei Hände mit dicken Topflappen ziehen eine Kastenform mit goldbraunem Kuchen aus einem Holzofen"
+  },
+  {
+   "bild": "hg_staebchen_2",
+   "titel": "Einstechen",
+   "satz": "Stich in der höchsten Stelle bis fast zum Boden.",
+   "motiv": "Eine Hand sticht ein dünnes Holzstäbchen in die Mitte eines goldbraunen Kastenkuchens"
+  },
+  {
+   "bild": "hg_staebchen_3",
+   "titel": "Ansehen",
+   "satz": "Klebt Teig daran, backe etwa zehn Minuten weiter.",
+   "motiv": "Nahaufnahme: ein Holzstäbchen mit klebrigem rohem Teig daran, von zwei Fingern gehalten, dahinter der Kuchen"
+  },
+  {
+   "bild": "hg_staebchen_4",
+   "titel": "Fertig",
+   "satz": "Sauber oder nur ein paar Krümel: Der Kuchen ist durch.",
+   "motiv": "Nahaufnahme: ein sauberes trockenes Holzstäbchen mit zwei kleinen Krümeln, von zwei Fingern gehalten, dahinter der Kuchen"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "nr": 46,
+ "schluessel": "paeckchen",
+ "name": "Fisch ins Blatt wickeln",
+ "merk": "Vom Fisch schaut nichts heraus, das Paket hält beim Anheben.",
+ "achtung": "Nur Blätter, die du sicher kennst. Kohlblätter sind eine gute Wahl.",
+ "bilder": [
+  {
+   "bild": "hg_paeckchen_1",
+   "titel": "Weich machen",
+   "satz": "Kohlblätter kurz in heißes Wasser legen.",
+   "motiv": "Eine Holzzange taucht ein großes grünes Kohlblatt in einen Topf mit heißem dampfendem Wasser"
+  },
+  {
+   "bild": "hg_paeckchen_2",
+   "titel": "Rippe flach",
+   "satz": "Schneide die dicke Mittelrippe flach ab.",
+   "motiv": "Ein Messer schneidet flach die dicke Mittelrippe eines weichen Kohlblatts ab, die haltende Hand liegt hinter der Klinge"
+  },
+  {
+   "bild": "hg_paeckchen_3",
+   "titel": "Einschlagen",
+   "satz": "Fisch darauf, zwei Lagen Blätter darum schlagen.",
+   "motiv": "Zwei Hände schlagen große Kohlblätter um eine ganze ausgenommene Forelle"
+  },
+  {
+   "bild": "hg_paeckchen_4",
+   "titel": "Binden",
+   "satz": "Wickle Küchengarn darum und verknote es.",
+   "motiv": "Zwei Hände binden ein längliches Päckchen aus grünen Kohlblättern mit hellem Küchengarn zusammen, kein Fisch sichtbar"
+  }
+ ]
+}

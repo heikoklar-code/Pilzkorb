@@ -1,0 +1,24 @@
+Erstelle 20 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_glut_garen_1.png: Eine Feuerstelle aus Steinen mit roter Glut und weißer Asche ohne Flammen, eine Hand schiebt die Glut mit einem langen Stock zur Seite
+2. hg_glut_garen_2.png: Eine lange Metallzange legt ein mit Garn gebundenes Kohlblatt-Päckchen an den Rand der Glut
+3. hg_glut_garen_3.png: Eine lange Zange dreht ein außen angebräuntes Kohlblatt-Päckchen am Rand der Glut um
+4. hg_glut_garen_4.png: Zwei Hände öffnen auf dem Holzbrett ein dunkles Kohlblatt-Päckchen mit Messer und Gabel, darin eine Forelle mit weißem gegartem Fleisch
+5. hg_kloesschen_1.png: Eine Hand taucht zwei Esslöffel in eine Tasse mit dampfendem Wasser
+6. hg_kloesschen_2.png: Ein Esslöffel sticht eine Portion helle Fischmasse aus einer Schüssel ab
+7. hg_kloesschen_3.png: Zwei Hände formen mit zwei Esslöffeln ein glattes ovales Klößchen aus heller Fischmasse
+8. hg_kloesschen_4.png: Ein Löffel lässt ein ovales helles Klößchen in einen Topf mit klarer, nur leicht dampfender Brühe gleiten, weitere Klößchen schwimmen oben
+9. hg_einreiben_1.png: Eine Hand mischt mit einem Löffel Salz, grob gemahlenen Pfeffer und Kümmel in einer kleinen Tonschale
+10. hg_einreiben_2.png: Zwei Hände tupfen ein großes rohes Stück Schweinebraten mit Küchenpapier trocken
+11. hg_einreiben_3.png: Zwei Hände reiben Salz und Kümmel kräftig in ein großes rohes Stück Schweinebraten auf dem Holzbrett
+12. hg_einreiben_4.png: Zwei Hände werden mit Seife unter fließendem Wasser an einem alten Spülstein gewaschen
+13. hg_beize_1.png: Eine Hand gibt Zwiebelringe, Möhren, Lorbeerblätter und Nelken in einen emaillierten Topf mit kochender Flüssigkeit
+14. hg_beize_2.png: Ein emaillierter Topf mit Beize und Gemüse steht ohne Deckel zum Abkühlen auf einem Holzbrett, kein Dampf
+15. hg_beize_3.png: Zwei Hände gießen kalte Beize mit Gemüse über ein Stück rohes Rindfleisch in einer Steingutschüssel
+16. hg_beize_4.png: Eine Hand wendet mit einer Gabel ein Stück Fleisch in dunkler Beize in einer Steingutschüssel, daneben der Deckel
+17. hg_honig_butter_1.png: Eine Hand lässt goldenen Honig von einem Holzlöffel auf Butterstücke in einem kleinen Topf laufen
+18. hg_honig_butter_2.png: Ein kleiner Topf mit schmelzender Butter und Honig steht am Rand eines alten Herds, eine Hand zieht ihn von der heißen Mitte weg
+19. hg_honig_butter_3.png: Ein Holzlöffel rührt glatte goldene geschmolzene Butter mit Honig in einem kleinen Topf
+20. hg_honig_butter_4.png: Der kleine Topf mit goldener Masse steht auf einem Holzbrett zum Abkühlen, eine Hand fühlt vorsichtig außen am Topf
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 20 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie283_Pilzkorb.zip

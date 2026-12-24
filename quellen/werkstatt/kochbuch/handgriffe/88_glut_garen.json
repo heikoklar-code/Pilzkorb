@@ -1,0 +1,33 @@
+{
+ "nr": 46,
+ "schluessel": "glut_garen",
+ "name": "Päckchen in der Glut garen",
+ "merk": "Außen dunkel, innen weißes Fleisch, das leicht von der Gräte geht.",
+ "achtung": "Nicht in die Flammen und keine Alufolie. Nimm eine lange Zange.",
+ "bilder": [
+  {
+   "bild": "hg_glut_garen_1",
+   "titel": "Glut abwarten",
+   "satz": "Warte, bis keine Flammen mehr da sind.",
+   "motiv": "Eine Feuerstelle aus Steinen mit roter Glut und weißer Asche ohne Flammen, eine Hand schiebt die Glut mit einem langen Stock zur Seite"
+  },
+  {
+   "bild": "hg_glut_garen_2",
+   "titel": "An den Rand",
+   "satz": "Leg das Päckchen an den Rand der Glut.",
+   "motiv": "Eine lange Metallzange legt ein mit Garn gebundenes Kohlblatt-Päckchen an den Rand der Glut"
+  },
+  {
+   "bild": "hg_glut_garen_3",
+   "titel": "Wenden",
+   "satz": "Nach der halben Zeit drehen. Zusammen 25 bis 30 Minuten.",
+   "motiv": "Eine lange Zange dreht ein außen angebräuntes Kohlblatt-Päckchen am Rand der Glut um"
+  },
+  {
+   "bild": "hg_glut_garen_4",
+   "titel": "Prüfen",
+   "satz": "Öffne es. Ist der Fisch noch glasig, wickle ihn wieder ein.",
+   "motiv": "Zwei Hände öffnen auf dem Holzbrett ein dunkles Kohlblatt-Päckchen mit Messer und Gabel, darin eine Forelle mit weißem gegartem Fleisch"
+  }
+ ]
+}

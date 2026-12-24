@@ -1,0 +1,33 @@
+{
+ "nr": 34,
+ "schluessel": "anbraten",
+ "name": "In Portionen scharf anbraten",
+ "merk": "Die Stücke sind rundum dunkelbraun und lösen sich leicht vom Boden.",
+ "achtung": "Nie Wasser ins heiße Fett. Brennt das Fett, Deckel drauf und Herd aus.",
+ "bilder": [
+  {
+   "bild": "hg_anbraten_1",
+   "titel": "Trocken tupfen",
+   "satz": "Trockenes Fleisch spritzt weniger und bräunt besser.",
+   "motiv": "Zwei Hände tupfen rohe Rindfleischwürfel mit Küchenpapier trocken"
+  },
+  {
+   "bild": "hg_anbraten_2",
+   "titel": "Heiß werden",
+   "satz": "Erst die Pfanne und das Fett richtig heiß werden lassen.",
+   "motiv": "Eine schwere Eisenpfanne mit schimmerndem heißem Fett auf dem Herd, eine Hand hält ein einzelnes Fleischstück an den Rand"
+  },
+  {
+   "bild": "hg_anbraten_3",
+   "titel": "Wenige auf einmal",
+   "satz": "Mit Abstand hineinlegen und erst in Ruhe lassen.",
+   "motiv": "Wenige Fleischwürfel liegen mit viel Abstand in einer Eisenpfanne und brutzeln, eine Hand legt mit einer Zange ein Stück hinein"
+  },
+  {
+   "bild": "hg_anbraten_4",
+   "titel": "Wenden",
+   "satz": "Wenden, wenn sie braun sind, dann die nächste Portion.",
+   "motiv": "Eine Zange wendet einen dunkelbraun angebratenen Fleischwürfel in der Eisenpfanne, daneben eine Schale mit fertig gebräunten Stücken"
+  }
+ ]
+}
