@@ -41,55 +41,55 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel“ (März bis M
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (bienenwabenartig gegen hirnwindungsartig), „Zipfellorchel“ und „Riesenlorchel“ (nicht zu Speisezwecken sammeln, vom Verzehr dringend abgeraten); Wikipedia „Frühjahrs-Giftlorchel“ (Stiel später hohl und gekammert), „Speise-Morchel“ (Giftlorcheln ohne durchgängigen Hohlraum); DGfM „Liste der Giftpilze“ (Böhmische Verpel). Siehe auch `speisemorchel.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Beschwerden kommen **spät**, meist erst **6 bis 24 Stunden** nach dem Essen: Erbrechen und Durchfall, dazu Störungen der Nerven. Auch Leber und Nieren können geschädigt werden.
-   - Frage: Wann zeigen sich die ersten Beschwerden nach einer Lorchel-Mahlzeit?
-   - ✔ meist erst nach 6 bis 24 Stunden · ✘ schon während der Mahlzeit · ✘ erst nach etwa zwei Wochen
-2. Aus dem Pilzgift **Gyromitrin** wird im Magen **Monomethylhydrazin**. Derselbe Stoff diente als **Raketentreibstoff**, und Vergiftungen bei dieser Arbeit halfen, das Lorchelgift zu verstehen.
-   - Frage: Was entsteht aus dem Gift der Lorchel im Magen?
+1. Im Magen wird aus **Gyromitrin** der Stoff **Monomethylhydrazin**. Er diente auch als **Raketentreibstoff**, und Vergiftungen bei dieser Arbeit halfen, das Lorchelgift zu verstehen.
+   - Frage: Was entsteht im Magen aus dem Lorchelgift?
    - ✔ ein Stoff, der auch als Raketentreibstoff diente · ✘ ein Zucker, den der Körper nicht verdauen kann · ✘ ein Bitterstoff, der nur den Appetit verdirbt
-3. Dieser Giftstoff siedet schon bei **87 Grad**, also unter der Temperatur von kochendem Wasser. Er **steigt mit dem Dampf auf**, und auch das Einatmen kann vergiften. Ins Essen gelangt trotz Abkochen oft ein Rest.
+2. Dieser Stoff siedet schon bei **87 Grad** und **steigt mit dem Dampf auf**. Schon das Einatmen beim **Abkochen** kann vergiften, und ein Rest bleibt trotzdem im Pilz.
    - Frage: Warum ist schon das Abkochen von Lorcheln gefährlich?
-   - ✔ weil das Gift mit dem Dampf in die Atemluft gelangt · ✘ weil das Gift beim Kochen den Topf angreift · ✘ weil kochendes Wasser neues Gift im Pilz bildet
+   - ✔ weil das Gift mit dem Dampf eingeatmet werden kann · ✘ weil das Gift den Kochtopf angreift · ✘ weil kochendes Wasser neues Gift im Pilz bildet
+3. Die Beschwerden kommen **spät**, meist erst **6 bis 24 Stunden** nach dem Essen: Erbrechen und Durchfall, dann Störungen der Nerven, auch **Leber und Nieren** können leiden.
+   - Frage: Wann zeigen sich die ersten Beschwerden?
+   - ✔ meist erst nach 6 bis 24 Stunden · ✘ schon während der Mahlzeit · ✘ erst nach etwa zwei Wochen
 
-Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Wikipedia „Frühjahrs-Giftlorchel“ (Monomethylhydrazin, Raketentreibstoff, Siedepunkt 87 °C, Dämpfe).
+Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Wikipedia „Frühjahrs-Giftlorchel“ (Monomethylhydrazin, Raketentreibstoff, Siedepunkt 87 °C).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Bei Verdacht rufst du **sofort den Giftnotruf oder die 112**, auch ohne Beschwerden. Nenne **alle, die gegessen haben**, und auch, **wer beim Kochen dabei war**. Pilzreste und Putzabfälle hebst du zum Bestimmen auf.
+1. Bei Verdacht rufst du **sofort den Giftnotruf oder die 112**, auch ohne Beschwerden. Nenne **alle, die gegessen haben**, und auch, **wer beim Kochen dabei war**. Pilzreste hebst du auf.
    - Frage: Wen nennst du nach einer verdächtigen Lorchel-Mahlzeit?
-   - ✔ alle Mitesser und alle, die beim Kochen dabei waren · ✘ nur die Person, der es am schlechtesten geht · ✘ nur den Koch, weil er die Pilze gesammelt hat
-2. Im Krankenhaus werden die Beschwerden behandelt. Bei schweren Vergiftungen geben Ärzte **Vitamin B6 (Pyridoxin) und Folsäure** in ärztlicher Dosis. Das ist **keine Selbstbehandlung** mit Tabletten aus dem Schrank.
+   - ✔ alle Mitesser und alle, die beim Kochen dabei waren · ✘ nur die Person, der es am schlechtesten geht · ✘ nur den Sammler der Pilze
+2. Bei schweren Vergiftungen geben Ärzte **Vitamin B6 (Pyridoxin) und Folsäure** in ärztlicher Dosis. Das ist **nichts für die Hausapotheke**.
    - Frage: Was geben Ärzte bei schwerer Lorchel-Vergiftung zusätzlich?
    - ✔ Vitamin B6 und Folsäure in ärztlicher Dosis · ✘ viel Milch und starken schwarzen Tee · ✘ Vitamin C aus der Hausapotheke
-3. Wie stark jemand erkrankt, ist **nicht vorhersehbar**: Menschen vertragen das Gift sehr verschieden. Wer früher einmal nichts gemerkt hat, ist **nicht geschützt**. Mehrere Mahlzeiten verlaufen oft schwerer, und das Gift steht im **Verdacht, Krebs zu fördern**.
+3. Wie krank jemand wird, ist **nicht vorhersehbar**. Wer früher nichts gemerkt hat, ist **nicht geschützt**, und **mehrere Mahlzeiten** verlaufen oft schwerer.
    - Frage: Jemand hat früher ohne Folgen Lorcheln gegessen. Was heißt das?
-   - ✔ nichts, die nächste Mahlzeit kann schwer krank machen · ✘ der Körper ist nun an das Gift gewöhnt · ✘ diese Person kann Lorcheln für immer gefahrlos essen
+   - ✔ nichts, die nächste Mahlzeit kann schwer krank machen · ✘ der Körper ist nun an das Gift gewöhnt · ✘ diese Person kann sie für immer gefahrlos essen
 
-Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Pyridoxin und Folsäure bei schweren Symptomen); Wikipedia „Frühjahrs-Giftlorchel“ (Verträglichkeit sehr verschieden, Hinweise auf Krebsgefahr); DGfM „Liste der Giftpilze“; BfR „Pilze: Verwechslungen können tödlich enden“.
+Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Pyridoxin und Folsäure); Wikipedia „Frühjahrs-Giftlorchel“ (Verträglichkeit sehr verschieden); DGfM „Liste der Giftpilze“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher wurde die Lorchel **viel gegessen**, abgekocht oder getrocknet: Um 1900 wurden auf dem Münchner Viktualienmarkt jedes Jahr etwa 1,5 Tonnen verkauft. Heute weiß man: **Weder Abkochen noch Trocknen** schließt eine Vergiftung sicher aus.
-   - Frage: Stimmt es, dass getrocknete oder abgekochte Lorcheln sicher sind?
-   - ✔ Nein, beides schließt eine Vergiftung nicht sicher aus. · ✘ Ja, wenn man sie ein ganzes Jahr trocknet. · ✘ Ja, wenn man das Kochwasser dreimal wechselt.
-2. Der wissenschaftliche Name **„esculenta“ heißt „essbar“**, in Österreich heißt sie auch **„Stockmorchel“**. Beide Namen **täuschen**: Sie ist ein Giftpilz und keine Morchel.
-   - Frage: Was zeigen die Namen „esculenta“ und „Stockmorchel“?
-   - ✔ Namen können täuschen, sie ist ein Giftpilz. · ✘ Sie ist die wertvollste aller Morcheln. · ✘ Nur die am Stock getrocknete ist giftig.
-3. Vorsicht bei **alten oder übersetzten Kochrezepten**: In Finnland stand jahrelang ein Lorchelsalat in einem Kochbuch, bei dem durch die Übersetzung aus „Morchel“ sogar das **Abkochen fehlte**.
+1. Früher war sie ein **Marktpilz**: Am Münchner Viktualienmarkt wurden um 1900 jedes Jahr etwa **1,5 Tonnen** verkauft. Daher stammt ihr Name **„esculenta“**, das heißt „essbar“. Der Name **täuscht**.
+   - Frage: Was bedeutet der wissenschaftliche Name „esculenta“, und stimmt er?
+   - ✔ „essbar“, aber sie ist ein Giftpilz · ✘ „giftig“, und das stimmt · ✘ „Morchel“, und sie ist eine
+2. Vorsicht bei **alten Rezepten**: Ein finnisches Kochbuch sagte durch einen **Übersetzungsfehler** „Morchel“ statt Lorchel, und so fehlte sogar die Vorbehandlung.
    - Frage: Du findest in einem alten Kochbuch ein Lorchelrezept. Was tust du?
    - ✔ nicht nachkochen, das Rezept ist gefährlich · ✘ nachkochen, gedruckte Rezepte sind geprüft · ✘ nachkochen, aber nur die halbe Menge
+3. Auf Reisen aufpassen: In **Finnland** darf sie mit Warnhinweis **frisch verkauft** werden, in Deutschland ist der Handel **verboten**. Ein Angebot auf dem Markt heißt nicht, dass sie sicher ist.
+   - Frage: Im Urlaub werden Lorcheln auf dem Markt angeboten. Was gilt?
+   - ✔ Verkauf beweist nicht, dass sie sicher sind. · ✘ Was verkauft wird, ist immer ungiftig. · ✘ Lorcheln aus dem Ausland haben kein Gift.
 
-Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (1,5 t auf dem Viktualienmarkt, finnisches Kochbuch); BfR „Risiko Pilze“ (Trocknen und wiederholtes Abkochen schließen Vergiftungen nicht sicher aus); Stadt Wien, Marktamt „Frühjahrslorchel, Stockmorchel“.
+Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (Viktualienmarkt, finnisches Kochbuch, Handelsverbot in Deutschland); englische Wikipedia „Gyromitra esculenta“ (Verkauf in Finnland mit Warnhinweis).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Anders als viele Waldpilze ist sie **kein Baumpartner**, sondern lebt von **abgestorbenem Material**. Darum findet man sie bei **Stümpfen, Rinde, Reisig** und sogar auf Holzabfall-Plätzen, gern auf Sandboden.
-   - Frage: Wovon lebt die Frühjahrslorchel?
-   - ✔ von abgestorbenem Material wie Holzresten · ✘ von Zucker aus lebenden Kiefernwurzeln · ✘ von anderen Pilzen, die sie überwuchert
-2. Zur Verwandtschaft gehören weitere Lorcheln wie die **Riesenlorchel**, manche nur **mit dem Mikroskop** zu trennen. Die **Bischofsmütze**, ebenfalls eine Lorchel, erscheint erst im **Herbst**. Lorcheln gibt es also nicht nur im Frühling.
-   - Frage: Kann man auch im Herbst auf eine Lorchel treffen?
-   - ✔ Ja, die Bischofsmütze wächst im Herbst. · ✘ Nein, alle Lorcheln wachsen nur im März. · ✘ Nein, im Herbst werden aus ihnen Morcheln.
-3. ⚠ **In Deutschland ist der Handel mit der Frühjahrslorchel verboten**, die Vorschrift selbst konnte nicht nachgeprüft werden. Wer älteren Sammlern erklärt, warum man sie nicht mehr isst, gibt die Regel **„Wabe ja, Hirn nein“** mit.
-   - Frage: Was gibst du älteren und jungen Sammlern mit?
-   - ✔ Wabe ja, Hirn nein, und Abkochen rettet nicht · ✘ Kleine Lorcheln sind mild, große sind giftig · ✘ Was früher gegessen wurde, ist auch heute sicher
+1. Lange gab man einer **„Helvellasäure“** die Schuld. Erst **Ende der 1960er** wurde das wahre Gift, **Gyromitrin**, gefunden. Erfahrung allein hatte die Gefahr also nicht erklärt.
+   - Frage: Wann wurde das wahre Lorchelgift gefunden?
+   - ✔ erst Ende der 1960er Jahre · ✘ schon im Mittelalter · ✘ noch gar nicht
+2. ⚠ In einem Dorf in den französischen Alpen erkrankten auffällig viele Menschen an der Nervenkrankheit **ALS**, und die Untersuchten hatten Lorcheln gegessen. Ein Zusammenhang ist ein **Verdacht, nicht bewiesen**.
+   - Frage: Was weiß man über Lorcheln und die Nervenkrankheit ALS?
+   - ✔ Es gibt einen Verdacht, aber keinen Beweis. · ✘ Es ist sicher bewiesen. · ✘ Lorcheln heilen diese Krankheit.
+3. Sie hat Verwandte, die man teils **nur unter dem Mikroskop** an den Sporen trennen kann. Die ähnliche **Bischofsmütze** wächst erst im **Herbst**: Lorchelartige gibt es also nicht nur im Frühling.
+   - Frage: Kann man auch im Herbst auf eine lorchelartige Art treffen?
+   - ✔ Ja, die Bischofsmütze wächst im Herbst. · ✘ Nein, alle wachsen nur im März. · ✘ Nein, im Herbst werden daraus Morcheln.
 
-Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (Lebensweise als Saprobiont, verwandte Arten, Bischofsmütze im Herbst, Handelsverbot). ⚠ Das Handelsverbot wurde nicht am Gesetzestext geprüft.
+Quellen: Wikipedia „Frühjahrs-Giftlorchel“ (Helvellasäure, Gyromitrin, Verwandte, Bischofsmütze); Lagrange u. a. 2021, Journal of the Neurological Sciences, und Gavi „A devastating nerve disease stalks a mountain village“ (Verdacht, umstritten).
 
-(Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)
+(Stufen 4 bis 7 ohne Wiederholungen neu geschrieben am 24.12.2026.)
