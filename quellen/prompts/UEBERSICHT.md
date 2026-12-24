@@ -221,7 +221,10 @@ Kochbuch Gruppe C2 (Stufe 1): 24 Bereitlege-, Schritt- und Falsch-Bilder `k1_*` 
 Kochbuch Gruppe C4 (Stufe 2): 42 Bereitlege-, Schritt- und Falsch-Bilder `k2_*` für Holunderbeerensuppe, Rote Waldgrütze, Grießbrei, Walderdbeeren mit Waldmeister, Apfelmus, Bratapfel. Keine Artbilder. Prompts geschrieben, noch nicht bestellt. Serie 216 bleibt frei.
 
 ## Serie 221 bis 223 (24.12.2026)
-Kochbuch Gruppe C6 (Stufe 3): 35 Bereitlege- und Schrittbilder `k3_*` für Barsch mit Pfifferlingen, Parasol-Schnitzel, Löwenzahnsalat mit Speck, Hollerküchle, Pfifferling-Nudeln, Kräuter-Frikadellen. Keine Artbilder. Noch nicht bestellt. Serie 224 bleibt frei.
+Kochbuch Gruppe C6 (Stufe 3): 35 Bereitlege- und Schrittbilder `k3_*` für Barsch mit Pfifferlingen, Parasol-Schnitzel, Löwenzahnsalat mit Speck, Hollerküchle, Pfifferling-Nudeln, Kräuter-Frikadellen. Keine Artbilder. Bestellt und abgeholt am 24.12.
+
+## Serie 224 (24.12.2026)
+Kochbuch Gruppe C6: 3 Ersatzbilder (Barsch filetieren, Parasol in Mehl und Bröseln ohne Stiel). Noch nicht bestellt.
 
 ## Serie 217 bis 219 (24.12.2026)
 Kochbuch Gruppe C5 (Stufe 3): 36 Bereitlege-, Schritt- und Falsch-Bilder `k3_*` für Pilzpfanne mit Bärlauch, Pilz-Bratkartoffeln, Kartoffelpuffer, Heidelbeer-Pfannkuchen, Gebratene Rotaugen, Forelle mit Bärlauchbutter. Keine Artbilder. Am 24.12. bestellt und erhalten. Serie 220 bleibt frei.

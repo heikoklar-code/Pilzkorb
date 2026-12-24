@@ -1,0 +1,7 @@
+Erstelle 3 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein oder Himmel um das Motiv. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Kochschritte in einer Bauernküche. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau, ohne Gesicht. Holzbrett, Töpfe und Pfannen sehen in allen Bildern gleich aus.
+
+1. k3_barschpfanne_filet.png: Zwei Hände filetieren auf einem Holzbrett einen Flussbarsch mit deutlich dunklen Querstreifen auf grünlichem Körper und roten Bauchflossen, ohne Rückenflosse: ein schmales Messer löst das Filet flach entlang der Mittelgräte, die freie Hand liegt flach oben auf dem Fisch, weg von der Klinge
+2. k3_parasolschnitzel_mehl.png: Eine Hand wendet einen großen flachen Parasolhut ohne Stiel in einem Teller mit Mehl, die Lamellenseite zeigt nach oben, in der Mitte nur eine kleine runde Mulde, wo der Stiel herausgedreht wurde
+3. k3_parasolschnitzel_broesel.png: Zwei Hände wenden einen großen flachen, mit Ei benetzten Parasolhut ohne Stiel in Semmelbröseln in einem Teller und drücken sie sanft an, es ragt kein Stiel heraus
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 3 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie224_Pilzkorb.zip
