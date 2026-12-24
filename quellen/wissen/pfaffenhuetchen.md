@@ -41,55 +41,55 @@ Quellen: NABU „Das Pfaffenhütchen im Porträt“ (lichte Laubwälder, Auwäld
 Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (vierkantige Äste, Korkleisten, gegenständige, fein gesägte Blätter, Kapseln mit Arillus); Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“; Wikipedia „Hunds-Rose“, „Eberesche“ und „Eingriffeliger Weißdorn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. **Rotkehlchen** und Drosseln fressen den orangen **Samenmantel** und lassen den Samen fallen oder scheiden ihn aus. Darum heißt der Strauch auch **„Rotkehlchenbrot“**. Für Menschen bleibt er trotzdem sehr giftig.
-   - Frage: Rotkehlchen fressen am Pfaffenhütchen. Was heißt das für dich?
-   - ✔ Nichts, für Menschen bleibt es sehr giftig. · ✘ Dann ist es auch für Menschen essbar. · ✘ Dann ist der Strauch krank.
-2. Im Frühsommer ist das Pfaffenhütchen manchmal ganz in **weiße Gespinste** gehüllt. Das sind Raupen der **Gespinstmotte**. Sie sind **unbehaart und harmlos** für Menschen, anders als der Eichenprozessionsspinner, der fast nur an Eichen lebt. Der Strauch **treibt danach wieder aus**, Spritzen ist nicht nötig.
-   - Frage: Ein Pfaffenhütchen ist ganz in weiße Gespinste gehüllt. Was gilt?
-   - ✔ Das sind harmlose Gespinstmotten, der Strauch erholt sich meist. · ✘ Sofort die Feuerwehr rufen. · ✘ Der Strauch stirbt sicher ab.
-3. Die Gifte wirken auch auf **Tiere**: Sie können **Weidetiere** wie Pferde, Schafe oder Rinder töten. Auch für Hunde und Katzen ist der Strauch giftig. Schnittgut wirft man darum **nie auf eine Weide**.
+1. Vor allem **Fliegen**, daneben Ameisen und Bienen, besuchen die unscheinbaren Blüten. **Drosseln und Rotkehlchen** fressen den orangen **Samenmantel** und verbreiten die Samen. Für Menschen bleibt alles **sehr giftig**.
+   - Frage: Vögel fressen am Pfaffenhütchen. Was heißt das für dich?
+   - ✔ Nichts, für Menschen bleibt es sehr giftig · ✘ Dann ist es auch für Menschen essbar · ✘ Dann ist der Strauch krank und harmlos
+2. Im Frühsommer ist der Strauch manchmal kahlgefressen und in **weiße Gespinste** gehüllt. Das sind Raupen der **Gespinstmotte**. Sie tragen keine Brennhaare. Der Strauch **treibt danach ein zweites Mal aus**, Spritzen ist nicht nötig.
+   - Frage: Ein Pfaffenhütchen ist kahl und voller weißer Gespinste. Was gilt?
+   - ✔ harmlose Gespinstmotten, der Strauch treibt neu aus · ✘ der Strauch ist tot und muss sofort weg · ✘ das sind gefährliche Eichenprozessionsspinner
+3. Die Gifte töten auch **Tiere**, sogar große **Weidetiere**, und schaden Haustieren schon in kleinen Mengen. **Schnittgut** wirft man darum **nie auf eine Weide** oder dorthin, wo Tiere daran knabbern.
    - Frage: Wohin gehört Schnittgut vom Pfaffenhütchen nicht?
-   - ✔ auf eine Weide mit Tieren · ✘ in die Biotonne oder auf den Grünschnitt-Platz · ✘ auf einen Haufen weit weg von Tieren
+   - ✔ auf eine Weide mit Tieren · ✘ in die Biotonne mit Deckel · ✘ zum Grünschnitt-Sammelplatz
 
-Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (Drosseln und Rotkehlchen fressen den Arillus, Rotkehlchenbrot, Gespinstmotte, Strauch treibt wieder aus); NABU „Das Pfaffenhütchen im Porträt“ (Gespinstmotte, treibt erneut aus; Gift kann Weidetiere töten); naturadb.de „Pfaffenhütchen voller Gespinste: Muss ich mir Sorgen machen?“ (keine Brennhaare, harmlos); t-online „Weißer Schleier an Bäumen: Gespinstmotte“ (Eichenprozessionsspinner nur an Eichen); Vetmeduni Wien, Folder „Giftpflanzen“.
+Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (meist weibliche und zwittrige Pflanzen; Ameisen und Fliegen; Drosseln, Rotkehlchen; Keimung nach 3 bis 4 Jahren; Kriechsprosse); NABU „Das Pfaffenhütchen im Porträt“ (Gespinstmotte, treibt erneut aus, Fliegen als Bestäuber); Vetmeduni Wien, Folder „Giftpflanzen“; gartenjournal.net „Pfaffenhütchen giftig“ (Haustiere).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Typische Anzeichen sind **Übelkeit, Erbrechen, Bauchschmerzen und Durchfall**, dazu **Kreislaufprobleme**, Benommenheit und **Fieber**. Bei großen Mengen drohen Herzrhythmus-Störungen und Schäden an Leber und Nieren.
-   - Frage: Welche Anzeichen passen zu einer Pfaffenhütchen-Vergiftung?
-   - ✔ Erbrechen, Bauchschmerzen, Durchfall und Kreislaufprobleme · ✘ Niesen und tränende Augen · ✘ Haarausfall nach einem Jahr
-2. Bei Verdacht: Reste aus dem Mund holen, **kein Erbrechen** auslösen, **keine Milch** und kein Salzwasser geben, höchstens ein Glas Wasser oder Tee. Dann **sofort den Giftnotruf** anrufen. Bei Bewusstlosigkeit, Atemnot oder Kreislaufproblemen gleich die **112**.
-   - Frage: Was ist bei Verdacht auf eine Pfaffenhütchen-Vergiftung richtig?
-   - ✔ Reste aus dem Mund holen und sofort den Giftnotruf anrufen · ✘ Salzwasser geben, damit es erbricht · ✘ ein großes Glas Milch geben und abwarten
-3. Nimm eine **Kapsel oder einen Zweig** mit Früchten mit zum Arzt und merke dir, **wie viele** Samen gegessen wurden und **wann**. Weil die Anzeichen spät kommen, ist die **Uhrzeit** besonders wichtig.
-   - Frage: Was ist beim Anruf wegen Pfaffenhütchen besonders wichtig?
-   - ✔ wie viele Samen und um welche Uhrzeit sie gegessen wurden · ✘ das Wetter am Fundort · ✘ der Name des Waldbesitzers
+1. Die Samen enthalten **Herzgifte** und das Gift **Evonin**. Die Anzeichen kommen oft erst nach **12 bis 18 Stunden**: Erbrechen, Koliken, Durchfall, Fieber, Schock und **Herzrhythmusstörungen**. Darum ruft man **sofort** den Giftnotruf an, auch wenn es noch gut geht.
+   - Frage: Jemand hat Samen gegessen und fühlt sich noch gut. Was tust du?
+   - ✔ sofort den Giftnotruf anrufen · ✘ abwarten, bis ein Tag vorbei ist · ✘ ihn schlafen legen und morgen nachfragen
+2. Bei Verdacht: Reste aus dem Mund holen, **kein Erbrechen** auslösen, **keine Milch**, kein Salzwasser, höchstens ein Glas Wasser oder Tee. Bei Bewusstlosigkeit, Atemnot oder Kreislaufproblemen die **112**. **Aktivkohle** geben Ärzte.
+   - Frage: Was ist bei Verdacht auf eine Vergiftung richtig?
+   - ✔ Reste aus dem Mund holen und Hilfe rufen · ✘ Salzwasser geben, damit er erbricht · ✘ ein großes Glas Milch geben und warten
+3. Nimm eine **Kapsel oder einen Zweig** mit zum Arzt und nenne, **wie viele** Samen gegessen wurden und **wann**. ⚠ Schon bei **30 bis 40 Samen** kann es für Erwachsene lebensgefährlich werden, bei Kindern viel früher.
+   - Frage: Was ist beim Anruf besonders wichtig?
+   - ✔ Zahl der Samen und Uhrzeit · ✘ Wetter und Name des Waldbesitzers · ✘ Farbe der Blätter im Herbst
 
-Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (Bauchschmerzen, Übelkeit, Erbrechen, Durchfall, Herz, Kreislaufkollaps, Benommenheit, Leber, Niere); NABU „Das Pfaffenhütchen im Porträt“ (Kreislaufstörungen, Fieber, Koliken); gesund.bund.de „Erste Hilfe bei Vergiftungen“ (Rettungsdienst bei Bewusstlosigkeit, Atemnot, Kreislaufproblemen; sonst Giftnotruf); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (keine Milch, kein Salzwasser); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pflanzenreste aufbewahren).
+Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“; NABU „Das Pfaffenhütchen im Porträt“ (30 bis 40 Samen für Erwachsene lebensgefährlich, Wirkung nach etwa 12 Stunden); DocCheck Flexikon „Pfaffenhütchen“ (bis 18 Stunden, Herzglykoside, Aktivkohle im Krankenhaus); gesund.bund.de „Erste Hilfe bei Vergiftungen“; apotheken.de „Beerenvergiftung“; Apotheken Umschau „Vorsicht, giftige Pflanzen“; gartenjournal.net „Pfaffenhütchen giftig“ (Kinder empfindlicher).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Schon vor über 100 Jahren wussten Bauern: Am Pfaffenhütchen **überwintern die Eier der Schwarzen Bohnenlaus**. Im Frühling fliegen die Läuse auf **Bohnen**, Rüben und Kartoffeln. Ausreißen muss man den Strauch deshalb nicht: **Marienkäfer** und andere Nützlinge fressen die Läuse.
+1. Am Pfaffenhütchen **überwintern die Eier der Schwarzen Bohnenlaus**. Im Frühling fliegen die Läuse auf **Bohnen, Rüben und Kartoffeln**. Ausreißen muss man den Strauch nicht: **Marienkäfer** und andere Nützlinge fressen die Läuse.
    - Frage: Welche Laus überwintert als Ei am Pfaffenhütchen?
-   - ✔ die Schwarze Bohnenlaus · ✘ die Kopflaus · ✘ die Reblaus
-2. Das Holz ist **hart, zäh und fein**. Früher drechselte man daraus **Spindeln** zum Spinnen, daher der Name **Spindelstrauch**, dazu Stricknadeln und Orgelpfeifen. Aus den Zweigen brannte man feine **Zeichenkohle**. Wer mit dem Holz arbeitet, wäscht sich danach die Hände und lässt Kinder nicht daran lutschen. Wofür man es früher als Heilmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Wofür nutzte man das harte Holz des Pfaffenhütchens früher?
-   - ✔ für Spindeln, Stricknadeln und Zeichenkohle · ✘ als Brennholz für Brot · ✘ als Viehfutter
-3. Manche glauben: **„Was Vögel fressen, kann auch der Mensch essen.“** Das ist ein **gefährlicher Irrtum**. Vögel fressen viele Früchte, die für uns **giftig** sind, zum Beispiel Pfaffenhütchen, Schneeball oder Wilder Wein. Ob etwas essbar ist, zeigt nur die **sichere Bestimmung**. Der Name kommt übrigens vom Birett, einer Kappe katholischer Priester, der die Kapsel ähnelt.
-   - Frage: Vögel fressen die Früchte eines Strauchs. Was sagt dir das?
-   - ✔ nichts darüber, ob sie für Menschen essbar sind · ✘ dass die Früchte sicher essbar sind · ✘ dass man sie nur kurz kochen muss
+   - ✔ die Schwarze Bohnenlaus · ✘ die Blutlaus vom Apfelbaum · ✘ die Reblaus vom Weinberg
+2. Das **zähe, feine Holz** nahm man früher für **Spindeln** (daher „Spindelstrauch“), Stricknadeln, Orgelpfeifen und **Zeichenkohle**. Uhrmacher nutzten es als **Putzholz**. Kinder lässt man nicht daran lutschen, denn auch das Holz gehört zu einer Giftpflanze.
+   - Frage: Woher kommt der Name „Spindelstrauch“?
+   - ✔ Man machte aus dem Holz Spindeln zum Spinnen · ✘ Die Äste drehen sich im Wind wie Räder · ✘ Die Samen sehen aus wie kleine Spindeln
+3. Früher machte man aus den **Samen Pulver gegen Ungeziefer** und Salben gegen Krätze. **Das ahmt niemand nach**: Dieselben Stoffe, die Insekten töten, vergiften auch Menschen.
+   - Frage: Sollte man das alte Insektenpulver aus Pfaffenhütchen nachmachen?
+   - ✔ Nein, das Gift trifft auch Menschen · ✘ Ja, es ist ein mildes Hausmittel · ✘ Ja, wenn man die Samen vorher wäscht
 
-Quellen: NABU „Aus dem Leben unserer Blattläuse“ (Bohnenlaus überwintert an Pfaffenhütchen und Schneeball, befällt im Frühjahr Bohnen, Kartoffeln und Rüben); Entomologie heute 28 (2016) (Pfaffenhütchen wichtigster Winterwirt, Nachweise schon 1911); Wikipedia „Gewöhnlicher Spindelstrauch“ (Holz für Handspindeln, Drechslerei, Zeichenkohle; Name nach dem Birett); NABU „Das Pfaffenhütchen im Porträt“ (Holz für Orgelpfeifen, Stricknadeln, Spindeln, Zeichenkohle); gartenjournal.net „Schneeball Früchte“ und „Wilder Wein Früchte“ (für Menschen giftig, Vögel fressen sie).
+Quellen: NABU „Aus dem Leben unserer Blattläuse“ und „Das Pfaffenhütchen im Porträt“ (Bohnenlaus; Holz für Orgelpfeifen, Schuhnägel, Stricknadeln, Spindeln, Zeichenkohle; Insektenpulver aus Samen); Wikipedia „Gewöhnlicher Spindelstrauch“ (Holz als Putzholz für Uhrmacher; Name nach dem Birett).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Im Wald und in Hecken lässt man das Pfaffenhütchen **stehen**. Es gehört zur heimischen Natur, Insekten besuchen die Blüten, und Vögel leben im Winter von den Samen. Wichtiger als Ausreißen ist, dass **jeder es erkennt**.
-   - Frage: Was tust du mit einem Pfaffenhütchen am Waldrand?
-   - ✔ stehen lassen und anderen zeigen, wie es aussieht · ✘ alle Kapseln pflücken und mitnehmen · ✘ einen Samen probieren, um ihn sich zu merken
-2. Der NABU zählt das Pfaffenhütchen zu den **„gefährlichen Vier“** im Garten, zusammen mit Goldregen, Stechpalme und Seidelbast. An **Spielplätzen, Kindergärten** und in Gärten, wo kleine Kinder allein spielen, pflanzt man es darum **nicht**.
-   - Frage: Wo pflanzt man kein Pfaffenhütchen?
-   - ✔ an Spielplätzen und wo kleine Kinder allein spielen · ✘ an einem Waldrand weit weg von Häusern · ✘ in einer Feldhecke
-3. Die Regel für Kinder heißt: **Bunte Früchte nie essen, nur weil sie hübsch sind.** Man zeigt ihnen die rosaroten Kapseln einmal in echt und erklärt, dass sie **nur für Rotkehlchen** sind. Das Pfaffenhütchen war 2006 **Giftpflanze des Jahres**.
-   - Frage: Welche Regel gibst du Kindern zum Pfaffenhütchen mit?
-   - ✔ Die bunten Kapseln sind nur für Vögel, nie essen. · ✘ Je bunter, desto gesünder. · ✘ Eine Kapsel am Tag ist erlaubt.
+1. Ein Strauch ist oft entweder **zwittrig** (männliche und weibliche Teile in einer Blüte) oder **rein weiblich**. Ein rein weiblicher Strauch braucht Blütenstaub von einem anderen.
+   - Frage: Welche Pflanzen gibt es beim Pfaffenhütchen meist?
+   - ✔ weibliche und zwittrige · ✘ nur männliche Sträucher · ✘ nur Sträucher ohne Blüten
+2. Die Samen keimen oft erst nach **3 bis 4 Jahren Ruhe**. Außerdem breitet sich der Strauch mit **wurzelnden Kriechsprossen** aus. Wer ihn dort entfernt, wo kleine Kinder spielen, schaut **mehrere Jahre** nach neuen Trieben.
+   - Frage: Warum schaust du nach dem Entfernen noch Jahre nach?
+   - ✔ Samen und Kriechsprosse können später neu austreiben · ✘ Die Samen keimen sofort und nur einmal · ✘ Der Strauch kommt nur als Steckling zurück
+3. Der NABU zählt es zu den **„gefährlichen Vier“** im Garten, mit **Goldregen, Stechpalme und Seidelbast**. An **Spielplätzen und Kindergärten** pflanzt man es nicht. In Hecken und am Waldrand darf es stehen.
+   - Frage: Wo gehört das Pfaffenhütchen nicht hin?
+   - ✔ an Spielplätze und Kindergärten · ✘ in eine Feldhecke fern von Häusern · ✘ an einen wilden Waldrand
 
-Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (die gefährlichen Vier: Goldregen, Pfaffenhütchen, Stechpalme, Seidelbast; von Spielplätzen fernhalten); NABU „Das Pfaffenhütchen im Porträt“ (Fliegen bestäuben, Vögel verbreiten die Samen); Wikipedia „Gewöhnlicher Spindelstrauch“ (Giftpflanze des Jahres 2006, Rotkehlchenbrot).
+Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (gynodiözisch; Samenruhe 3 bis 4 Jahre; bewurzelnde Kriechsprosse; Evonin insektizid; Giftpflanze des Jahres 2006); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (die gefährlichen Vier).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

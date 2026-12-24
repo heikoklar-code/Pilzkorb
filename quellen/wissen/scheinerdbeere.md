@@ -41,55 +41,55 @@ Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ 
 Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (Verwechslung mit Fragaria vesca, Unterscheidungsmerkmale); naturadb.de „Potentilla sterilis“ (weiß, März bis Mai); Wikipedia „Potentilla sterilis“ (getrennte Blütenblätter, keine sichtbare Frucht).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Scheinerdbeere ist eine **eingeschleppte Art**, Fachleute sagen Neophyt. Sie kann kleine heimische Pflanzen **überwuchern** und verdrängen. In Deutschland gilt sie als **potenziell invasiv**, steht aber noch auf keiner amtlichen Verbotsliste. ⚠ Wie stark sie schadet, ist noch nicht gut erforscht.
-   - Frage: Warum sehen Naturschützer die Scheinerdbeere kritisch?
-   - ✔ Sie kann kleine heimische Pflanzen überwuchern. · ✘ Sie ist hochgiftig für alle Tiere. · ✘ Sie frisst Insekten.
-2. Ihre Früchte werden von **Vögeln und kleinen Säugetieren** gefressen. So kommen die Samen an neue Orte. Sie bildet in einem Sommer **mehr Samen** als die heimische Walderdbeere.
-   - Frage: Wie gelangen Samen der Scheinerdbeere an neue Orte?
-   - ✔ Vögel und kleine Säugetiere fressen die Früchte und tragen sie fort. · ✘ Sie schwimmen über das Meer. · ✘ Nur der Mensch sät sie aus.
-3. Viele Neophyten kommen über **Gartenabfälle** in den Wald. Wer Rasenschnitt oder ausgerissene Pflanzen am Waldrand abkippt, verbreitet sie. Das ist **verboten** und kann ein hohes Bußgeld kosten. Gartenabfälle gehören in die Biotonne oder auf den Grüngutplatz.
-   - Frage: Wohin gehören ausgerissene Scheinerdbeeren aus dem Garten?
-   - ✔ in die Biotonne oder auf den Grüngutplatz · ✘ an den Waldrand, dort verrotten sie · ✘ in den nächsten Bach
+1. Forscher fanden: Sie bildet **mehr Samen** als die Walderdbeere, und **über 90 von 100** keimen, sogar nach Frost von −18 °C. Vögel und kleine Säugetiere tragen die Samen fort.
+   - Frage: Wie überstehen die Samen der Scheinerdbeere Frost?
+   - ✔ sehr gut, die meisten keimen trotzdem · ✘ gar nicht, Frost tötet alle Samen · ✘ nur, wenn sie im warmen Haus liegen
+2. Ihre Samen keimen **langsamer** als die der Walderdbeere: Sie beginnen erst nach etwa **21 Tagen** (Walderdbeere nach 8). Vermutlich bremst das ihre Ausbreitung in neue Gebiete. Am Ort selbst erobert sie mit **Ausläufern**.
+   - Frage: Womit erobert die Scheinerdbeere vor allem ihren Standort?
+   - ✔ mit langen Ausläufern · ✘ mit Samen, die der Wind weit trägt · ✘ gar nicht, sie bleibt immer allein
+3. In Deutschland gilt sie als **potenziell invasiv**, also als mögliche Verdrängerin, und steht auf einer **Beobachtungsliste**. Kippt man Gartenabfälle in den Wald, verbreitet man sie. Das ist **verboten**.
+   - Frage: Wohin gehören ausgerissene Scheinerdbeeren?
+   - ✔ in die Biotonne oder zum Grüngutplatz · ✘ an den Waldrand zum Verrotten · ✘ in den nächsten Bach
 
-Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (überwuchert kleine Pflanzen); naturadb.de „Duchesnea indica“ (potenziell invasiv, nicht auf offiziellen Listen); Goethe-Universität Frankfurt (2018, mehr Samen als Fragaria, Verbreitung durch Vögel und Kleinsäuger); NABU „Wenn sich Gartenflüchtlinge in Wald und Flur ausbreiten“; Land NRW „Illegales Abladen von Müll im Wald“; waldwissen.net „Illegale Grüngutdeponien im Wald“.
+Quellen: Universität Frankfurt, „Limitieren Samenproduktion, Samenkeimung und Fruchtausbreitung bei Duchesnea indica die Besiedlung neuer Standorte?“ (2018); naturadb.de „Duchesnea indica“ (potenziell invasiv, Beobachtungsliste); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“; NABU „Wenn sich Gartenflüchtlinge in Wald und Flur ausbreiten“; Land NRW „Illegales Abladen von Müll im Wald“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die Früchte sind **essbar, aber fast ohne Geschmack**. Zum Sammeln lohnen sie sich nicht. Wer Wildfrüchte sucht, sammelt lieber echte Walderdbeeren mit **weißer Blüte**.
-   - Frage: Lohnt es sich, Scheinerdbeeren für Marmelade zu sammeln?
-   - ✔ Nein, sie schmecken fade. Walderdbeeren sind viel besser. · ✘ Ja, sie sind süßer als alle anderen Beeren. · ✘ Ja, aber nur roh mit Zucker.
-2. Wer sie im **Garten** loswerden will, reißt sie mit den **Wurzeln** aus, am besten mehrmals, denn oft bleiben Wurzelreste zurück. Pflanzen außerhalb des eigenen Gartens entfernt man nur mit **Erlaubnis des Grundbesitzers**.
-   - Frage: Wie wirst du Scheinerdbeeren im Garten los?
-   - ✔ mehrmals mit den Wurzeln ausreißen · ✘ einmal oben abschneiden, dann ist sie weg · ✘ gar nicht, sie geht im Herbst von selbst
-3. Als **Bodendecker** für schattige Ecken nimmt man besser eine **heimische** Pflanze, zum Beispiel die Walderdbeere. Sie ist bei uns zu Hause, verdrängt nichts und bringt leckere Früchte.
-   - Frage: Was pflanzt du statt Scheinerdbeere als Bodendecker?
-   - ✔ eine heimische Pflanze wie die Walderdbeere · ✘ noch mehr Scheinerdbeeren · ✘ Plastikrasen
+1. Sie ist **essbar, aber fade**, und größere Mengen wirken **abführend**. Zum Sammeln lohnt sie sich nicht. Wer Wildfrüchte will, sucht die **weiß blühende** Walderdbeere.
+   - Frage: Lohnt es sich, Scheinerdbeeren zu sammeln?
+   - ✔ Nein, sie schmecken fade · ✘ Ja, sie sind süßer als alle Beeren · ✘ Ja, für Vorrat in großen Mengen
+2. Im Garten reißt du **jeden bewurzelten Ausläufer mitsamt Wurzeln** aus und kontrollierst **mehrmals**, weil oft Reste bleiben. Außerhalb deines Gartens nur mit Erlaubnis des Besitzers.
+   - Frage: Wie wirst du Scheinerdbeeren los?
+   - ✔ mehrmals mit allen Wurzeln ausreißen · ✘ einmal oben abschneiden · ✘ im Herbst einfach abwarten
+3. Als **Bodendecker** für Schatten nimm die **Walderdbeere**. Sie ist heimisch, verdrängt nichts und bringt aromatische Früchte.
+   - Frage: Was pflanzt du statt Scheinerdbeere?
+   - ✔ die heimische Walderdbeere · ✘ noch mehr Scheinerdbeeren · ✘ Plastikrasen
 
-Quellen: Utopia „Scheinerdbeeren“ (essbar, fade); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (nicht anpflanzen, händisch ausreißen, wiederholen, Zustimmung der Grundeigentümer); gartenjournal.net „Walderdbeeren pflanzen“.
+Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (nicht anpflanzen, ausreißen, wiederholen, Einverständnis); naturadb.de „Duchesnea indica“ (Ausläufer vollständig entfernen); Utopia „Scheinerdbeeren“ (essbar, fade, in Mengen abführend).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Viele glauben: **Die „Erdbeere“ mit gelber Blüte ist giftig.** Das stimmt nicht. Die Scheinerdbeere ist nicht giftig, nur fade. Die Regel ist trotzdem nützlich: **Gelbe Blüte heißt: keine echte Erdbeere.**
+1. Viele glauben, die „Erdbeere“ mit **gelber Blüte** sei **giftig**. Das stimmt nicht, sie ist nur fade. Die nützliche Regel heißt: **Gelbe Blüte, keine echte Erdbeere.**
    - Frage: Ist die „Erdbeere“ mit gelber Blüte giftig?
-   - ✔ Nein, aber es ist keine echte Erdbeere, sie schmeckt fade. · ✘ Ja, sie ist tödlich. · ✘ Ja, aber nur am Abend.
-2. Viele Kinder denken: **„Was rot und süß ist, kann man essen.“** Das ist ein **gefährlicher Irrtum**. Viele giftige Früchte sind rot, zum Beispiel die des Pfaffenhütchens oder des Bittersüßen Nachtschattens. Nur essen, was man **sicher bestimmt** hat.
-   - Frage: Stimmt die Regel „Was rot ist, kann man essen“?
-   - ✔ Nein, viele giftige Früchte sind auch rot. · ✘ Ja, rote Früchte sind nie giftig. · ✘ Ja, wenn sie glänzen.
-3. Ein **Probierbissen** ist keine Bestimmung. Bei der Scheinerdbeere schadet er kaum, bei anderen Pflanzen kann er gefährlich sein. Wer unsicher ist, fragt Fachleute oder lässt die Frucht hängen.
-   - Frage: Ist Probieren eine gute Art, eine Pflanze zu bestimmen?
-   - ✔ Nein, bei giftigen Pflanzen kann schon ein Bissen schaden. · ✘ Ja, der Geschmack verrät alles. · ✘ Ja, wenn man danach Wasser trinkt.
+   - ✔ Nein, sie ist nur keine echte Erdbeere · ✘ Ja, sie ist tödlich · ✘ Ja, aber nur abends
+2. **„Was rot ist, kann man essen“** ist ein gefährlicher Irrtum. Auch Pfaffenhütchen und **Bittersüßer Nachtschatten** sind rot und giftig. Nur essen, was man **sicher bestimmt** hat.
+   - Frage: Stimmt „Was rot ist, kann man essen“?
+   - ✔ Nein, viele giftige Früchte sind rot · ✘ Ja, rote Früchte sind nie giftig · ✘ Ja, wenn sie glänzen
+3. Ein **Probierbissen ist keine Bestimmung**. Bei der Scheinerdbeere schadet er kaum, bei anderen Pflanzen kann schon ein Bissen gefährlich sein.
+   - Frage: Ist Probieren eine gute Art zu bestimmen?
+   - ✔ Nein, bei Giftpflanzen kann ein Bissen schaden · ✘ Ja, der Geschmack verrät alles · ✘ Ja, wenn man Wasser nachtrinkt
 
-Quellen: Utopia „Scheinerdbeeren“ (nicht giftig, fade); familie.de „Diese Beeren sehen aus wie Erdbeeren, sind aber keine“; Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“; DocCheck Flexikon „Bittersüßer Nachtschatten“ (scharlachrote Beeren, giftig); BfR „Giftpflanzen: Wie kann man sich schützen?“ (im Zweifel nicht verzehren).
+Quellen: Utopia „Scheinerdbeeren“; familie.de „Diese Beeren sehen aus wie Erdbeeren, sind aber keine“; BfR „Giftpflanzen: Wie kann man sich schützen?“; DocCheck Flexikon „Bittersüßer Nachtschatten“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Kindern zeigt man **beide Pflanzen nebeneinander**: weiße Blüte und hängende, duftende Frucht bei der Walderdbeere, gelbe Blüte und aufrechte, glänzende Frucht bei der Scheinerdbeere. Wer einmal beide gesehen hat, verwechselt sie kaum noch.
-   - Frage: Wie lernen Kinder den Unterschied am besten?
-   - ✔ indem man ihnen beide Pflanzen nebeneinander zeigt · ✘ indem sie alle roten Früchte probieren · ✘ gar nicht, das ist zu schwer
-2. Wer Scheinerdbeeren **verschenkt oder tauscht**, zum Beispiel als Bodendecker, verbreitet sie weiter. Besser verschenkt man heimische Pflanzen und erklärt, warum.
-   - Frage: Ein Nachbar möchte Ableger deiner Scheinerdbeeren. Was ist klug?
-   - ✔ ihm lieber eine heimische Pflanze wie die Walderdbeere geben · ✘ ihm möglichst viele schenken · ✘ sie heimlich im Wald auspflanzen
-3. Die Scheinerdbeere zeigt eine wichtige Lehre: **Ähnlich heißt nicht gleich.** Bei jeder Wildfrucht prüft man mehrere Merkmale: Blüte, Frucht, Blätter und Wuchsort. Ein Merkmal allein reicht nicht.
-   - Frage: Wie viele Merkmale prüfst du, bevor du eine Wildfrucht isst?
-   - ✔ mehrere, zum Beispiel Blüte, Frucht, Blätter und Wuchsort · ✘ nur die Farbe der Frucht · ✘ gar keins, wenn sie lecker aussieht
+1. Fachleute schauen auch **unter die Blüte**: Die Scheinerdbeere hat einen auffälligen Kranz **großer, deutlich gezähnter Außenkelchblätter** (eine zweite Reihe grüner Blättchen). Bei der Walderdbeere sind diese klein und unauffällig.
+   - Frage: Welches Merkmal unter Blüte und Frucht verrät die Scheinerdbeere?
+   - ✔ große, gezähnte Außenkelchblätter · ✘ ein schwarzer Stern aus Haaren · ✘ ein dicker Stachelkranz
+2. Sie kam **Mitte des 19. Jahrhunderts** als Zierpflanze nach Mitteleuropa und ist in Österreich seit **1918** verwildert. Ein Gartenflüchtling kann also **Jahrzehnte** unauffällig bleiben, bevor er sich breitmacht.
+   - Frage: Wie kam die Scheinerdbeere nach Mitteleuropa?
+   - ✔ als Zierpflanze für Gärten · ✘ mit Zugvögeln über das Meer · ✘ als Ackerpflanze für die Bäcker
+3. Wer Ableger **verschenkt**, verbreitet sie weiter. Besser gibst du eine heimische Pflanze mit und erklärst die Unterschiede: **Blütenfarbe, Fruchtstellung und Außenkelch**. Mehrere Merkmale sind sicherer als eins.
+   - Frage: Ein Nachbar möchte Ableger. Was ist klug?
+   - ✔ lieber eine heimische Pflanze wie die Walderdbeere geben · ✘ möglichst viele Ableger schenken · ✘ sie heimlich im Wald auspflanzen
 
-Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (Anpflanzen unterlassen); NABU „Wenn sich Gartenflüchtlinge in Wald und Flur ausbreiten“; BfR „Giftpflanzen: Wie kann man sich schützen?“.
+Quellen: naturadb.de „Duchesnea indica“ (gezähnte Außenkelchblätter, Blüte, Winterhärte); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (seit Mitte des 19. Jahrhunderts als Zierpflanze, in Österreich seit 1918 verwildert); Universität Frankfurt (2018).
 
-(Alle Stufen geprüft am 22.12.2026.)
+(Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

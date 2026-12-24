@@ -41,55 +41,55 @@ Quellen: Wikipedia „Preiselbeere“ (saure, basenarme Böden, Fichten- und Kie
 Quellen: Wikipedia „Echte Bärentraube“ (immergrüner, niederliegender Spalierstrauch, Matten, Steinfrüchte innen mehlig, Rote Liste Kategorie 2 „stark gefährdet“, durch die Bundesartenschutzverordnung besonders geschützt) und „Preiselbeere“ (Kulturpreiselbeere ist die Großfrüchtige Moosbeere); outdoor-magazin „Preiselbeere“ (Bärentraube: netzartiges Blattbild ohne braune Drüsenpunkte); Universität Graz, Pharmazie „Uvae ursi folium“; Wikipedia „Gewöhnliche Moosbeere“ (Hochmoore).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Wie die Heidelbeere lebt die Preiselbeere mit **Wurzelpilzen** zusammen und braucht **sauren Boden ohne Kalk**. Sie ist also ein **Zeiger** für armen, sauren Boden.
+1. Die Preiselbeere lebt mit **Wurzelpilzen** zusammen, die ihr auf **saurem, armem Boden** helfen. Ihre Wurzeln reichen **bis etwa 1 m** tief. Sie ist also ein **Zeiger** für armen, sauren Boden.
    - Frage: Was zeigt dir eine Fläche voller Preiselbeeren über den Boden?
-   - ✔ Der Boden ist sauer und arm an Nährstoffen. · ✘ Der Boden ist sehr kalkreich. · ✘ Hier wurde gerade stark gedüngt.
-2. Die Preiselbeere verbreitet sich mit **Kriechtrieben** unter dem Moos und durch **Vögel**, die die Beeren fressen. Die Blüten bestäuben **Hummeln und Bienen**. Wer Beeren für die Vögel hängen lässt, hilft also auch der Pflanze selbst.
-   - Frage: Wer bestäubt die Blüten der Preiselbeere?
-   - ✔ Hummeln und Bienen · ✘ der Wind allein, ohne Insekten · ✘ Regenwürmer
-3. Preiselbeeren enthalten von Natur aus **Benzoesäure**, einen Stoff, der **Schimmel und Hefen** bremst. Darum halten Preiselbeeren und Preiselbeer-Kompott **länger** als viele andere Beeren. Ganz ohne Kühlung und Sauberkeit geht es aber nicht: Gegen Bakterien wirkt der Stoff kaum.
+   - ✔ Er ist sauer und arm an Nährstoffen · ✘ Er ist sehr kalkreich und fett · ✘ Er wurde gerade stark gedüngt
+2. Manchmal sind **einzelne Blätter leuchtend rot**. Das ist oft kein Herbstlaub, sondern ein Pilz, die **Preiselbeer-Nacktbasidie** (Exobasidium). Du erkennst ihn an roten Blättern mitten in immergrünem Laub.
+   - Frage: Was bedeuten einzelne leuchtend rote Blätter im Sommer?
+   - ✔ oft ein Pilzbefall durch die Nacktbasidie · ✘ dass die Pflanze gleich Früchte trägt · ✘ dass der Boden zu viel Kalk hat
+3. Die Beeren enthalten von Natur aus **Benzoesäure**, die vor allem **Schimmel und Hefen** bremst. Darum halten sie lange. Gegen Bakterien wirkt sie kaum, Sauberkeit bleibt wichtig.
    - Frage: Warum halten Preiselbeeren länger als viele andere Beeren?
-   - ✔ Sie enthalten von Natur aus Benzoesäure gegen Schimmel. · ✘ Sie sind innen hohl. · ✘ Sie verderben nie, auch nicht offen im Warmen.
+   - ✔ Benzoesäure bremst Schimmel und Hefen · ✘ Ihre Schale ist aus Holz · ✘ Sie enthalten gar kein Wasser
 
-Quellen: Wikipedia „Preiselbeere“ (Mykorrhiza, kalkfeindlich, Kriechtriebe, Hummeln und Bienen, Vögel verbreiten die Samen, Benzoe-, Ascorbin- und Salicylsäure konservierend); Bayerisches Landesamt für Gesundheit (LGL) „Benzoesäure“ (wirkt vor allem gegen Hefen und Schimmelpilze, kaum gegen Bakterien); gesundheit.gv.at „Cranberry“ (Benzoesäure konservierend).
+Quellen: Wikipedia „Preiselbeere“ (Mykorrhiza, Wurzeln bis etwa 1 m, Kriechtriebe, Hummeln und Bienen, Vögel; Benzoesäure; Pilzbefall durch Exobasidium); mycopedia.ch „Exobasidium vaccinii“ (rot verfärbte Blätter); Bayerisches Landesamt für Gesundheit (LGL) „Benzoesäure“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Preiselbeeren lassen sich gut mit dem **Beerenkamm** abstreifen, daher alte Namen wie „Riffelbeere“. Danach muss man sie gut **verlesen**: Blätter, Zweige, unreife weiße Beeren und Steinchen heraussuchen. Vorsichtig kämmen, damit die Zwergsträucher nicht herausgerissen werden.
+1. Mit dem **Beerenkamm** („Riffeln“) streift man sie schnell ab. Danach **verlesen**: Blätter, Zweige und unreife weiße Beeren heraus. Sanft kämmen, damit die Zwergsträucher nicht ausreißen.
    - Frage: Was tust du nach dem Ernten mit dem Beerenkamm?
-   - ✔ die Beeren gründlich verlesen · ✘ alles samt Blättern einkochen · ✘ die Sträucher mit herausreißen
-2. **Preiselbeer-Kompott** kocht man mit Zucker ein paar Minuten, bis die Beeren platzen, und füllt es heiß in saubere Gläser. Es passt zu **Wild**, Kartoffelpuffern und Schnitzel. Wildbeeren vorher **waschen**, wegen des seltenen Fuchsbandwurms ist Kochen am sichersten.
-   - Frage: Wozu isst man Preiselbeer-Kompott traditionell?
-   - ✔ zu Wild und Schnitzel · ✘ nur pur als Getränk · ✘ gar nicht, es ist giftig
-3. In Skandinavien sind **roh gerührte Preiselbeeren** beliebt: Beeren mit Zucker so lange rühren, bis der Zucker sich gelöst hat. Weil sie nicht gekocht werden, bewahrt man sie im **Kühlschrank** auf und isst sie bald. Für den langen Vorrat ist **Einkochen** sicherer.
+   - ✔ die Beeren gründlich verlesen · ✘ alles samt Blättern einkochen · ✘ die Sträucher gleich mit mitnehmen
+2. **Kompott** kocht man mit Zucker, bis die Beeren platzen, und füllt es heiß in saubere Gläser. Es passt zu **Wild und Schnitzel**. Wegen des seltenen **Fuchsbandwurms** ist **Erhitzen** am sichersten, Waschen allein reicht nicht.
+   - Frage: Was tötet Eier des Fuchsbandwurms sicher?
+   - ✔ Erhitzen beim Kochen · ✘ gründliches Abspülen mit kaltem Wasser · ✘ Einfrieren im Kühlschrankfach
+3. **Roh gerührt**, wie in Skandinavien: Beeren mit Zucker rühren, bis er sich löst. Ungekocht kommt das Glas in den **Kühlschrank** und wird bald gegessen. ⚠ Nimm dafür besser Beeren, bei denen der Fuchsbandwurm kein Thema ist, etwa aus dem Garten.
    - Frage: Wie bewahrst du roh gerührte Preiselbeeren auf?
-   - ✔ im Kühlschrank und bald aufessen · ✘ offen in der warmen Küche über Monate · ✘ in der Sonne auf der Fensterbank
+   - ✔ im Kühlschrank und bald aufessen · ✘ monatelang offen in der warmen Küche · ✘ auf der sonnigen Fensterbank
 
-Quellen: Wikipedia „Preiselbeere“ (Name Riffelbeere von der Ernte mit Kämmen, Beilage zu Wild und Wiener Schnitzel, meist als Kompott); Liebherr Lebensmittel-Lexikon „Preiselbeere“ (rårörda lingon, sehr lange haltbar); gartenjournal.net „Preiselbeeren einkochen“; Schmeck den Süden „Kalt gerührte Wild-Preiselbeeren“; Robert Koch-Institut, Ratgeber „Echinokokkose“ (Erhitzen tötet die Eier sicher).
+Quellen: Wikipedia „Preiselbeere“ (Riffelbeere, Kompott zu Wild); gartenjournal.net „Preiselbeeren einkochen“; Liebherr Lebensmittel-Lexikon „Preiselbeere“ und Schmeck den Süden „Kalt gerührte Wild-Preiselbeeren“; Robert Koch-Institut, Ratgeber „Echinokokkose“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Schon im alten **isländischen Gesetzbuch** aus dem 12. Jahrhundert stand: Auf fremdem Grund darf man nur so viele Preiselbeeren ernten, **wie man an Ort und Stelle essen kann**. Die Idee lebt bis heute weiter: Bei uns sind **kleine Mengen für den eigenen Bedarf** erlaubt, für mehr braucht man eine Genehmigung.
+1. Schon das alte **isländische Gesetzbuch Grágás** (12. Jahrhundert) erlaubte auf fremdem Grund nur so viele Beeren, **wie man an Ort und Stelle essen kann**. Bei uns gilt heute: **kleine Mengen für den Eigenbedarf**, für mehr braucht man eine Genehmigung.
    - Frage: Wie viele Wildbeeren darf man bei uns ohne Genehmigung sammeln?
    - ✔ kleine Mengen für den eigenen Bedarf · ✘ so viele, wie in einen Lastwagen passen · ✘ gar keine, jedes Pflücken ist verboten
-2. Ein alter Handgriff ganz **ohne Zucker**: Preiselbeeren lassen sich **trocknen** und halten so **bis ins nächste Jahr**. Sie müssen dafür **ganz trocken** sein und kommen in ein dicht schließendes Gefäß. Feuchte Beeren schimmeln.
-   - Frage: Wie machte man Preiselbeeren auch ohne Zucker lange haltbar?
-   - ✔ Man trocknete sie. · ✘ Man legte sie in Salzwasser in die Sonne. · ✘ Man ließ sie im Korb in der warmen Stube liegen.
-3. Preiselbeeren waren früher wichtige **Wintervorräte**, weil sie dank ihrer eigenen Säure gut halten. Man kochte sie ein oder lagerte sie kühl. So hatte man im Winter **Vitamin C** auf dem Tisch. Den Namen „Kronsbeere“ hört man im Nordwesten bis heute. Wofür man ihre Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
-   - Frage: Warum waren Preiselbeeren früher ein guter Wintervorrat?
-   - ✔ Sie halten dank eigener Säure lange und liefern Vitamin C. · ✘ Sie wachsen nur im Winter. · ✘ Sie werden durch Lagern süß wie Zucker.
+2. Ganz **ohne Zucker** kann man Preiselbeeren **trocknen**. So halten sie **bis ins nächste Jahr**, wenn sie wirklich trocken sind und dicht verschlossen lagern.
+   - Frage: Wie machte man Preiselbeeren ohne Zucker lange haltbar?
+   - ✔ Man trocknete sie gründlich · ✘ Man ließ sie im Korb in der Stube · ✘ Man legte sie in Salzwasser in die Sonne
+3. Das **Abkämmen** war mancherorts verboten, doch ein **schwedisches Gutachten von 1918** hielt es für **unschädlich**, wenn man es richtig macht. Entscheidend ist, die Pflanzen nicht auszureißen.
+   - Frage: Worauf kommt es beim Beerenkamm an?
+   - ✔ die Pflanzen nicht mit herauszureißen · ✘ die Sträucher ganz tief abzuschneiden · ✘ möglichst schnell und kräftig zu ziehen
 
-Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohne Zuckerzusatz bis ins Folgejahr haltbar; Vitamin C, konservierende Säuren; Kronsbeere); Bundesnaturschutzgesetz § 39 Absatz 3 und 4.
+Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohne Zucker haltbar; Kronsbeere; Rechen teils verboten, schwedisches Gutachten 1918); Bundesnaturschutzgesetz § 39 Absatz 3 und 4.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. In **Naturschutzgebieten und Nationalparks** ist das Pflücken oft **verboten** und man bleibt auf den Wegen. ⚠ Die Regeln stehen in der Verordnung jedes Gebiets und sind verschieden. Vor allem **Moore** betritt man nicht, weil sie sehr empfindlich sind und Jahrhunderte zum Wachsen brauchen.
-   - Frage: Was gilt in vielen Naturschutzgebieten für Preiselbeeren?
-   - ✔ Pflücken ist oft verboten, man bleibt auf den Wegen. · ✘ Man darf überall quer durchs Moor laufen. · ✘ Dort darf man besonders viel sammeln.
-2. **Preiselbeeren im Garten** wachsen wie Heidelbeeren nur in **saurem Boden**: in **torffreier** Moorbeet-Erde, mit Rindenmulch, und man gießt mit **Regenwasser**. Man kauft Pflanzen in der Gärtnerei und gräbt keine im Wald aus. Sie sind immergrün und sehen auch im Winter hübsch aus.
+1. Es gibt zwei **Unterarten**: die gewöhnliche und eine **arktische** (minus) mit winzigen Blättern, Trieben nur bis **8 cm** und kräftiger rosa Blüten. Wo beide zusammenwachsen, etwa in Norwegen, entstehen **Mischlinge**.
+   - Frage: Woran erkennt man die arktische Unterart?
+   - ✔ an sehr kleinen Blättern und kurzen Trieben · ✘ an blauen Beeren und Stacheln · ✘ an riesigen Blättern und hohen Stämmen
+2. **Kultursorten** im Garten können bei guten Bedingungen ein **zweites Mal** im **September und Oktober** reifen. Sie brauchen **sauren Boden**, Regenwasser und torffreie Moorbeet-Erde. Grabe keine Pflanzen im Wald aus.
    - Frage: Was braucht eine Preiselbeere im Garten?
-   - ✔ sauren Boden und Regenwasser · ✘ viel Kalk · ✘ salziges Wasser
-3. Wer das Sammeln weitergibt, zeigt **den Blick unter das Blatt**: Punkte heißt Preiselbeere, Adernetz heißt geschützte Bärentraube. Und man erinnert daran: Zwergsträucher wachsen **langsam**. Wer sie mit dem Kamm herausreißt, hat dort viele Jahre keine Beeren mehr.
-   - Frage: Warum kämmt man Preiselbeeren besonders vorsichtig?
-   - ✔ Die Zwergsträucher wachsen langsam und erholen sich schlecht. · ✘ Weil die Beeren sonst blau werden. · ✘ Weil der Kamm sonst rostet.
+   - ✔ sauren Boden und Regenwasser · ✘ viel Kalk im Boden · ✘ salziges Gießwasser
+3. In **Naturschutzgebieten** ist Sammeln oft verboten, man bleibt auf den Wegen. Die Regeln stehen in der Verordnung jedes Gebiets. **Moore** betritt man nicht: Sie brauchen Jahrhunderte zum Wachsen.
+   - Frage: Was gilt in vielen Naturschutzgebieten?
+   - ✔ Pflücken ist oft verboten, man bleibt auf den Wegen · ✘ Man darf überall quer durchs Moor laufen · ✘ Dort darf man besonders viel sammeln
 
-Quellen: NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (nicht in Naturschutzgebieten sammeln, Eigenbedarf); Bundesnaturschutzgesetz § 23 (Naturschutzgebiete) und § 39 Absatz 3; Bundesamt für Naturschutz „Moore“; Wikipedia „Preiselbeere“ (Anbau nur auf sauren Böden, Moorbeetpflanze, Teilung im Hausgarten; Ernte mit Kämmen teils als schädlich angesehen); Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“ (saurer Boden, Regenwasser, torffrei).
+Quellen: Wikipedia „Preiselbeere“ (Unterarten vitis-idaea und minus, Hybriden in Norwegen, zweite Ernte bei Kultursorten); Universität Graz „Uvae ursi folium“ und Wikipedia „Echte Bärentraube“; NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“; Bundesnaturschutzgesetz § 23; Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“.
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

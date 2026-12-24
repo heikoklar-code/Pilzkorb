@@ -41,55 +41,55 @@ Quellen: Wikipedia „Schwarze Johannisbeere“ (Erlenbrüche, feuchte Gebüsche
 Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Wikipedia „Schwarze Heckenkirsche“ (schwarze Doppelbeeren mit blauem Reif, teils giftig, teils ungenießbar, Bergwälder); Wikipedia „Schwarze Johannisbeere“ (Geruch als Unterschied zur Roten Johannisbeere); BfR „Risiko Pflanze“ (2005: Rote Heckenkirsche, Beeren paarweise zusammengewachsen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ein Pilz, der **Säulenrost**, wechselt zwischen der Schwarzen Johannisbeere und **fünfnadeligen Kiefern** wie der **Weymouthskiefer**. Er schadet beiden. Darum pflanzt man Johannisbeeren **nicht direkt neben** solche Kiefern.
-   - Frage: Neben welchen Bäumen pflanzt man Schwarze Johannisbeeren besser nicht?
-   - ✔ neben fünfnadeligen Kiefern wie der Weymouthskiefer · ✘ neben alten Apfelbäumen und Birnbäumen im Obstgarten · ✘ neben Haselsträuchern und Holunder am Gartenzaun
-2. Sieht man im Winter **dick angeschwollene, runde Knospen**, wohnen darin oft Tausende **Gallmilben**. Sie übertragen auch eine Viruskrankheit. Diese **Rundknospen bricht man bis April aus** und entsorgt sie im Hausmüll, nicht auf dem Kompost.
-   - Frage: Was tust du mit dicken, runden Knospen an deiner Johannisbeere im Winter?
-   - ✔ ausbrechen und im Hausmüll entsorgen · ✘ stehen lassen, das sind besonders große Blüten · ✘ auf den Kompost werfen
-3. **Mehltau** ist ein weißer Pilzbelag auf Blättern und Beeren. Wer neu pflanzt, wählt am besten **mehltaufeste Sorten**, etwa „Titania“. Das spart später Spritzmittel.
-   - Frage: Wie beugst du Mehltau an Johannisbeeren am besten vor?
-   - ✔ mit einer mehltaufesten Sorte · ✘ mit täglichem Gießen über die Blätter · ✘ mit möglichst dichtem Pflanzen
+1. Ein Pilz, der **Säulenrost**, wechselt zwischen der Johannisbeere und **fünfnadeligen Kiefern** wie der **Weymouthskiefer**. An den Beeren-Blättern bildet er **Rostpusteln** auf der Unterseite, an der Kiefer **spindelförmige Verdickungen** an Ästen und Stamm. Man pflanzt beide **nicht nah beieinander**.
+   - Frage: Woran verrät sich der Säulenrost an der Johannisbeere?
+   - ✔ an Rostpusteln auf der Blattunterseite · ✘ an weißem Belag auf den Beeren · ✘ an Löchern in den jungen Trieben
+2. Dick angeschwollene **Rundknospen** enthalten oft Tausende **Gallmilben**, jede nur etwa **0,2 mm** groß. Von **März bis April** wandern sie aus und befallen neue Knospen. Darum bricht man Rundknospen **im Winter** aus und vernichtet sie. Ein Mittel auf die schon runde Knospe wirkt nicht.
+   - Frage: Wann entfernst du Rundknospen am besten?
+   - ✔ im Winter, bevor die Milben auswandern · ✘ im Juni, wenn die Beeren schon reifen · ✘ gar nicht, man spritzt die Knospen ein
+3. Die Gallmilbe überträgt ein Virus, die **Brennnesselblättrigkeit**. Kranke Sträucher **verrieseln** oft: Die Trauben bleiben leer oder verkümmern. Wer neu pflanzt, nimmt **milbenfreie Pflanzen** und weniger anfällige Sorten wie „Titania“, die auch gegen **Mehltau** robust ist.
+   - Frage: Was steckt oft hinter Sträuchern, deren Trauben leer bleiben, obwohl sie blühten?
+   - ✔ die von Gallmilben übertragene Brennnesselblättrigkeit · ✘ zu viel Sonne auf den reifen Beeren · ✘ die Wurzeln eines Nachbarbaumes
 
-Quellen: Eidgenössische Forschungsanstalt WSL, Waldschutz Schweiz „Weymouthsföhren-Blasenrost, Säulchenrost der Johannisbeere“; Freistaat Sachsen, Publikation zu Krankheiten der Johannisbeere (Pilz kann auch ohne Kiefer überwintern); Landwirtschaftskammer Schleswig-Holstein „Johannisbeergallmilbe“ (Rundknospen, Tausende Milben); Pflanzenschutzamt Berlin, Gartenbrief 05/23 (Brennnesselblättrigkeit); Landwirtschaftskammer NRW (Rundknospen bis April ausbrechen; über Suchergebnis geprüft); Wikipedia „Schwarze Johannisbeere“ (Sorte Titania mehltauresistent). ⚠ Die Entsorgung im Hausmüll ist eine übliche Gartenregel, die Quellen sagen „vernichten“.
+Quellen: Landwirtschaftskammer Schleswig-Holstein „Johannisbeergallmilbe“; Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Johannis- und Stachelbeeren: Krankheiten und Schädlinge“; Eidgenössische Forschungsanstalt WSL, Waldschutz Schweiz „Weymouthsföhren-Blasenrost, Säulchenrost der Johannisbeere“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Schwarze Johannisbeeren enthalten etwa **180 mg Vitamin C** in 100 g, **mehr als dreimal so viel wie Zitronen**. Schon eine kleine Handvoll deckt einen großen Teil des Tagesbedarfs.
+1. Die Schwarze Johannisbeere trägt vor allem am **ein- und zweijährigen Holz**. Nach der Ernte schneidet man die Äste weg, die **älter als 3 Jahre** sind, und lässt dafür **3 bis 4 kräftige junge Triebe** stehen. So bleibt der Strauch jung und locker.
+   - Frage: Welches Holz trägt bei der Schwarzen Johannisbeere vor allem Früchte?
+   - ✔ ein- und zweijähriges Holz · ✘ nur Holz, das über zehn Jahre alt ist · ✘ nur der dicke Stamm in Bodennähe
+2. In 100 g stecken etwa **180 mg Vitamin C**, **mehr als dreimal so viel wie in Zitronen**. Weil beim Erhitzen wenig davon verloren geht, lohnen sich **Saft, Gelee und Marmelade**. Der französische **Cassis** wird aus diesen Beeren gemacht.
    - Frage: Wie viel Vitamin C haben Schwarze Johannisbeeren im Vergleich zu Zitronen?
-   - ✔ mehr als dreimal so viel · ✘ nur halb so viel · ✘ gar keins
-2. Man macht aus ihnen **Saft, Gelee, Marmelade** und Sirup. Auch der französische **Cassis** ist aus Schwarzen Johannisbeeren. Roh schmecken sie herb, darum verarbeitet man sie meist.
-   - Frage: Was macht man traditionell aus Schwarzen Johannisbeeren?
-   - ✔ Saft, Gelee und Marmelade · ✘ Mehl zum Backen · ✘ Pflanzenöl
-3. Johannisbeeren lassen sich leicht **vermehren**: Im **Winter** schneidet man kräftige, **einjährige Triebe** in etwa **20 cm** lange Stücke mit Knospen oben und unten. Diese **Steckhölzer** steckt man tief in lockere Erde, im Frühjahr treiben sie Wurzeln.
+   - ✔ mehr als dreimal so viel · ✘ etwa nur halb so viel · ✘ ungefähr genau gleich viel
+3. So vermehrst du einen guten Strauch: Im **Winter** schneidest du **einjährige Triebe** in etwa **20 cm** lange Stücke mit Knospen oben und unten und steckst sie tief in lockere Erde. Diese **Steckhölzer** bilden im Frühjahr Wurzeln.
    - Frage: Wie vermehrst du eine Johannisbeere ganz einfach?
-   - ✔ im Winter etwa 20 cm lange Steckhölzer in die Erde stecken · ✘ die Beeren im Sommer auf Asphalt streuen · ✘ einen alten Ast im Wasser kochen
+   - ✔ im Winter Steckhölzer in lockere Erde stecken · ✘ im Sommer die Beeren auf die Erde streuen · ✘ einen alten Ast lange ins Wasser stellen
 
-Quellen: Wikipedia „Schwarze Johannisbeere“ (etwa 180 mg Vitamin C je 100 g; Saft, Gelee, Konfitüre, Crème de Cassis) und „Zitrone“ (etwa 50 mg Vitamin C je 100 g); OBI-Magazin „Johannisbeeren vermehren“ (Steckhölzer im Winter, einjährige Triebe); gartenjournal.net „Johannisbeeren vermehren durch Stecklinge“ (etwa 20 cm, Knospe oben und unten).
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Infoschrift „Schnitt Johannisbeere“; Wikipedia „Schwarze Johannisbeere“ (etwa 180 mg Vitamin C je 100 g) und „Zitrone“; OBI-Magazin „Johannisbeeren vermehren“; gartenjournal.net „Johannisbeeren vermehren durch Stecklinge“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher kochte man Johannisbeeren zu **Saft** ein, um im **Winter** Vitamine zu haben. Das lohnt sich bis heute: Beim Erhitzen geht bei Johannisbeeren **nur wenig Vitamin C** verloren.
-   - Frage: Lohnt es sich, Schwarze Johannisbeeren für den Winter zu Saft einzukochen?
-   - ✔ Ja, beim Erhitzen geht nur wenig Vitamin C verloren. · ✘ Nein, beim Kochen verschwindet alles Vitamin C. · ✘ Nein, eingekochter Saft wird giftig.
-2. Der Name kommt vom **Johannistag am 24. Juni**. Die alte Regel „An Johanni sind die Johannisbeeren reif“ stimmt aber nur für **frühe, meist rote Sorten**. Schwarze Johannisbeeren reifen meist erst **im Juli und August**. Unreife Beeren schmecken sehr sauer.
-   - Frage: Stimmt die Regel „An Johanni (24. Juni) sind Johannisbeeren reif“?
-   - ✔ nur für frühe Sorten, schwarze reifen meist erst im Juli und August · ✘ Ja, alle Johannisbeeren sind genau an diesem Tag reif. · ✘ Nein, sie reifen erst im Winter.
-3. Die würzigen **Blätter** nahm man früher auch frisch zum **Würzen von Suppen**. Wofür man sie als Heilkraut nutzte, erfährst du in der **Heilkunde**.
-   - Frage: Wofür kann man frische Blätter der Schwarzen Johannisbeere in der Küche nutzen?
-   - ✔ zum Würzen, zum Beispiel von Suppen · ✘ als Ersatz für Mehl · ✘ als Salatgrundlage in großen Mengen
+1. Der Name kommt vom **Johannistag am 24. Juni**. Die Regel „An Johanni sind die Johannisbeeren reif“ gilt aber nur für **frühe, meist rote Sorten**. Schwarze reifen meist erst **im Juli und August**.
+   - Frage: Stimmt „An Johanni sind Johannisbeeren reif“ für die schwarzen?
+   - ✔ Nein, sie reifen meist erst im Juli und August · ✘ Ja, genau am 24. Juni sind alle reif · ✘ Nein, sie reifen erst nach dem ersten Frost
+2. Die würzigen **jungen Blätter** nahm man früher frisch zum **Würzen von Suppen**. Sie tragen denselben kräftigen Duft wie der Strauch.
+   - Frage: Wofür nutzt man frische Blätter der Schwarzen Johannisbeere in der Küche?
+   - ✔ zum Würzen, zum Beispiel von Suppen · ✘ als Ersatz für Mehl beim Backen · ✘ als große Salatschüssel statt Kopfsalat
+3. In den **USA** war der Anbau bis in die **1960er Jahre verboten**, weil man den **Säulenrost** fürchtete, der auch Kiefern krank macht. Daran sieht man: Ein Pilz mit zwei Wirten kann ganze Wälder betreffen.
+   - Frage: Warum war der Anbau Schwarzer Johannisbeeren in den USA lange verboten?
+   - ✔ weil sie den Kiefern schadenden Rostpilz weitergeben · ✘ weil ihre Beeren für Menschen giftig sind · ✘ weil sie alle Bienen aus den Wäldern locken
 
-Quellen: Wikipedia „Schwarze Johannisbeere“ (Vitamin C wird beim Erhitzen kaum zerstört; frische Blätter würzen Suppen); aponet.de „Johannisbeeren: Da steckt Gesundheit drin“ (Name vom Johannistag); consumer.bz.it, Verbraucherzentrale Südtirol (frühe Sorten um Johanni, Saison Juli und August; über Suchergebnis geprüft).
+Quellen: Wikipedia „Schwarze Johannisbeere“ (Vitamin C wird beim Erhitzen kaum zerstört; frische Blätter würzen Suppen; Anbau in Mitteleuropa seit etwa dem 16. Jahrhundert; Anbauverbot in den USA); aponet.de „Johannisbeeren: Da steckt Gesundheit drin“ (Name vom Johannistag); consumer.bz.it, Verbraucherzentrale Südtirol.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wilde Schwarze Johannisbeeren brauchen **nasse Auwälder und Erlenbrüche**. Werden solche Wälder **entwässert**, verschwindet sie. Wer feuchte Wälder schützt, schützt auch sie und viele andere Arten.
-   - Frage: Was hilft der wilden Schwarzen Johannisbeere am meisten?
-   - ✔ feuchte Auwälder und Erlenbrüche erhalten · ✘ Bäche begradigen und Wälder entwässern · ✘ den Strauch jedes Jahr ganz abschneiden
-2. Einen guten Strauch gibt man weiter, indem man **Steckhölzer** verschenkt. So bleiben auch **alte Sorten** erhalten, die es im Handel kaum noch gibt. Nimm Steckhölzer nur von **gesunden** Sträuchern ohne Rundknospen.
-   - Frage: Von welchem Strauch nimmst du Steckhölzer zum Verschenken?
-   - ✔ von einem gesunden Strauch ohne Rundknospen · ✘ von einem Strauch voller dicker Rundknospen · ✘ das ist egal
-3. Zeig anderen die **Riechprobe**: Blatt zerreiben, würziger Geruch, Beeren in Trauben. Erst wenn **beides** passt, wird geerntet. So lernt man, Beeren **nie nur nach der Farbe** zu beurteilen.
-   - Frage: Was bringst du anderen beim Johannisbeersammeln bei?
-   - ✔ Blattgeruch und Trauben prüfen, nie nur nach der Farbe gehen · ✘ Alle schwarzen Beeren sind Johannisbeeren. · ✘ Wer unsicher ist, probiert eine Beere.
+1. **Wirklich wild** wächst sie in **Schwarzerlen-Bruchwäldern** und nassen Senken der Auwälder, oft zusammen mit **Schwarzerle, Sumpfdotterblume** und Sumpf-Segge. Steht ein Strauch trocken am Gartenrand oder Graben, ist er meist **verwildert**.
+   - Frage: Welche Begleiter sprechen für ein ursprüngliches Wildvorkommen?
+   - ✔ Schwarzerle und Sumpfdotterblume im nassen Bruchwald · ✘ Kiefer und Heidekraut auf trockenem Sand · ✘ Rosen und Lavendel am sonnigen Gartenzaun
+2. ⚠ Die Wildform kann selten sein: In **Rheinland-Pfalz** steht sie als **gefährdet** auf der Roten Liste, am badischen Oberrhein dagegen nicht. Ursprüngliche und verwilderte Bestände lassen sich oft nicht trennen. Wer eine nasse Wildstelle findet, lässt sie **ungestört** und gräbt nichts aus.
+   - Frage: Was gilt für die wilde Schwarze Johannisbeere in Rheinland-Pfalz?
+   - ✔ Sie steht dort als gefährdet auf der Roten Liste · ✘ Sie ist dort als Schädling zum Ausreißen freigegeben · ✘ Sie kommt dort überhaupt nirgends vor
+3. Welkt ein einzelner Trieb, schneide ihn auf. Ist das **Mark dunkelbraun bis schwarz**, war wohl die Raupe des **Johannisbeerglasflüglers** darin, eines Falters, der von **Mai bis Juli** fliegt. Befallene Triebe schneidet man **im Frühjahr** heraus, solange die Raupe noch drin ist.
+   - Frage: Was verrät ein welker Trieb mit dunklem Mark?
+   - ✔ wahrscheinlich die Raupe des Johannisbeerglasflüglers · ✘ dass der Strauch bald besonders viel trägt · ✘ dass nur die Wurzeln zu nass stehen
 
-Quellen: Wikipedia „Schwarze Johannisbeere“ (Standorte Erlenbruch und Auwald; Sorten); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“; Pflanzenschutzamt Berlin, Gartenbrief 05/23 (nicht neben befallene Pflanzen setzen); Landwirtschaftskammer Schleswig-Holstein „Johannisbeergallmilbe“. ⚠ Der Rückgang durch Entwässerung ist aus dem Standort abgeleitet, eine eigene Quelle zur Gefährdung der Wildform wurde nicht gefunden.
+Quellen: C. Weingart, „Ribes nigrum“, Flora zwischen Landau und Germersheim (POLLICHIA, Stand 2024: Standorte, Begleitpflanzen, Rote Liste Rheinland-Pfalz Kategorie 3, Baden-Württemberg Oberrhein ungefährdet); Wikipedia „Schwarze Johannisbeere“ (Ursprungsgebiet nicht mehr sicher rekonstruierbar); Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Johannis- und Stachelbeeren“ (Johannisbeerglasflügler).
 
-(Alle Stufen geprüft am 23.12.2026.)
+(Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)
