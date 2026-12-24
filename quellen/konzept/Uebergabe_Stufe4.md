@@ -13,4 +13,4 @@ Regeln wie bei Stufe 3 (Vorbild: z. B. `quellen/wissen/salweide.md`), Heilkunde-
 ## Danach
 1. In `bauen.py` die Gruppen mit `S4`/`@4` eintragen (wie S3), `python3 quellen/wissen/bauen.py`.
 2. Prüfen, ob jede Art im Wald erscheinen kann (SP, SURP, KT, BV, FISCH, BAUM). Neue Bäume (feldahorn, wildapfel, douglasie, robinie, stechpalme) brauchen BAUM-Einträge und SVG-Blätter `b_…` (Bilder kommen mit Serie 39).
-3. Test 760x340 und 844x390, VER hochzählen, auf `relaunch` speichern, Test-Artefakt (nur index.html), Umzugspaket neu bauen.
+3. Test 760x340 und 844x390, VER hochzählen, auf `wissenshof` speichern, Test-Artefakt (nur index.html), Umzugspaket neu bauen.

@@ -5,7 +5,7 @@
 
 ## Nach jeder Änderung
 1. Im Browser im Querformat testen (760x340 und 844x390).
-2. Auf `main` speichern.
+2. Auf `wissenshof` speichern.
 3. Das Claude-Artefakt „Pilzkorb“ neu veröffentlichen (https://claude.ai/artifact/VhFdXYQQgdVHo8FmnWfUKK, öffentlich geteilt, nur geänderte Dateien schicken).
 4. Anleitung und Kochbuch mit anpassen.
 5. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
@@ -56,12 +56,15 @@
 - Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
 - Neuer Name (festgelegt 21.12.2026): **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Adresse wissenshof.de bei all-inkl bestellt (Tarif Privat, SSL-Zusatz nötig). Markenregister geprüft: frei. Intern bleiben alle Speicher-Schlüssel `pilzkorb-…` (NICHT ändern, sonst ist der Spielstand weg). Das Claude-Artefakt heißt weiter „Pilzkorb“.
 
-## Relaunch „Bescherung“ am 24.12.2026 um 16:00
-- Bis dahin wird das neue Wissensbuch-Spiel auf dem Zweig `relaunch` gebaut und nur im privaten Test-Artefakt „Pilzkorb Test“ gezeigt (https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X, Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken). `main` und das öffentliche Artefakt bekommen bis dahin nur kleine Korrekturen.
+## Wissenshof: ein Name, ein Arbeitsstand (24.12.2026)
+- Das Projekt heißt **Wissenshof** und läuft bei all-inkl (wissenshof.de). Umstellung am 24.12.2026 um 16:00. Änderungen immer so durchführen, dass es dort weiter funktioniert.
+- Gebaut wird nur auf dem GitHub-Zweig `wissenshof`. Ein neuer Zweig nur, wenn wirklich eine zweite Fassung gebaut werden soll, dann mit eigenem Namen.
+- `main` ist nur die Umzugs-Seite an der alten Adresse: nicht mehr ändern und eingeschaltet lassen, bis die alten Spieler drüben sind (erst danach das Lager auf privat).
+- Test-Artefakt „Pilzkorb Test“: https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X (Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken).
+- Nicht bevormunden: Zeitplan und Umfang entscheidet der Nutzer.
 - Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll (23.12.2026). Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen. Beim Relaunch gilt dasselbe für das öffentliche Artefakt; GitHub hat keine Grenze.
-- Am 24.12. um 15:30 erinnert eine geplante Aufgabe: `relaunch` auf `main` bringen, öffentliches Artefakt neu veröffentlichen, VER hochzählen, Anleitung anpassen.
 - Zum Relaunch gehört auch wissenshof.de (Umzug läuft, 23.12.2026): Paket mit `bash quellen/umzug/paket.sh ZIEL.zip` bauen, dem Nutzer schicken, er entpackt es bei all-inkl. Der Test-Knopf „Bücher öffnen“ steckt nur in `quellen/artefakt_test.py`, nie in `index.html`.
-- WICHTIGSTE VORGABE (23.12.2026): höchstens 3 Klicks für den Spieler (manche sind fast 77). ENTSCHIEDEN: Morgen wird nach wissenshof.de umgezogen. Die alte Adresse (`main`, altes Spiel) bringt Spieler ab 24.12. 16 Uhr nach 5 Sekunden selbst hinüber (Spielstand kommt mit, dann „Spielen“ und „Los geht’s“). Die Einladung ist seit 23.12. auf `main` (Commit 9306340). `relaunch` NICHT nach `main` bringen. Die neue Version liegt im Hauptordner von wissenshof.de.
+- WICHTIGSTE VORGABE (23.12.2026): höchstens 3 Klicks für den Spieler (manche sind fast 77). ENTSCHIEDEN: Morgen wird nach wissenshof.de umgezogen. Die alte Adresse (`main`, altes Spiel) bringt Spieler ab 24.12. 16 Uhr nach 5 Sekunden selbst hinüber (Spielstand kommt mit, dann „Spielen“ und „Los geht’s“). Die Einladung ist seit 23.12. auf `main` (Commit 9306340). Die neue Version liegt im Hauptordner von wissenshof.de.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
 - Monate (22.12.2026): Ein Waldstück = ein Monat, Start im September. 12 eigene Monatskarten (Serie 29/30, Oktober = bisherige Herbstkarte) kommen in `MONIMG` in `index.html`; Fundstellen pro Karte von Hand setzen. Neue POIs/Erweiterungen bekommen später eigene Karten oder Varianten.
 - Wissensbücher (22.12.2026): Das erste heißt **Naturkunde** (früher „Wissensbuch“; intern bleibt `WB`/`st.wb`). Geplant: Kochbuch, Heilkunde, Handwerk, weitere. Pilzkunde, Kräuterwissen und Gewässerkunde gehören zur Naturkunde, Kochkunst zum Kochbuch. Konzept: `quellen/konzept/Wissensbuecher.md`.
