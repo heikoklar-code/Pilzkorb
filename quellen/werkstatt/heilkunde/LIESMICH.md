@@ -25,6 +25,6 @@
 **Wissen und Lernkontrolle (`lernen5.py`):** je Eintrag 3 Merksätze und 3 Fragen (erste Antwort ist richtig, im Spiel mischen). Der Nutzer hat sie noch nicht geprüft. Die bisherige Ansicht in `index.html` fragt nur Zutaten und Schritte ab; Merksätze und Fragen müssen dort neu eingebaut werden.
 
 ## Muster "Ringelblumensalbe" (Fertigkeit lernen wie im Kochbuch: Zuschauen, Mitmachen, Aus dem Kopf)
-`python3 quellen/werkstatt/heilkunde/muster/bauen.py ringelsalbe ZIEL.html` baut eine Probierseite, noch nicht im Spiel. Inhalt: `muster/anwendungen/ringelsalbe.json`. Es fehlen 2 Bilder (`hk_ringelsalbe_bereit`, `hk_tropfprobe`); `g_tuch_seihen` zeigt andere Kräuter. Der Nutzer hat das Muster noch nicht geprüft.
+`python3 quellen/werkstatt/heilkunde/muster/bauen.py ringelsalbe ZIEL.html` baut eine Probierseite, noch nicht im Spiel. Inhalt: `muster/anwendungen/ringelsalbe.json`. Alle Bilder sind da (3 aus Serie 162). Der Nutzer hat das Muster noch nicht geprüft.
 
-Bildauftrag Serie 162 (freigegeben 24.12.): `batch_6b2cf83e71c48190bdab550c5ed3cebe`, alle 10 Minuten nachsehen. Danach WebP 360x360 nach `img/motive/`.
+Bildauftrag Serie 162 (freigegeben 24.12.): `batch_6b2cf83e71c48190bdab550c5ed3cebe`, alle 10 Minuten nachsehen. Erledigt, liegt in `img/motive/`.
