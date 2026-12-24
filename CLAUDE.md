@@ -78,6 +78,7 @@
 - Wie lange eine Sitzung läuft, bleibt flexibel. Jede Sitzung startet der Nutzer selbst in der App, keine Untersitzungen.
 
 ## Sparsam arbeiten (Nutzungsvolumen, 23.12.2026)
+- Recherche (24.12.2026): in eigenen, frischen Strängen, je Strang eine Gruppe mit 5 Arten (nicht je Art). Recherche und Prüfung im selben Strang, Ergebnis als Dateien nach `quellen/wissen/` auf `wissenshof`, nicht durch Gespräche weiterreichen. Ins Spiel baut später ein Strang ein, wenn die Stufe vollständig ist. Der Nutzer startet die Stränge nacheinander.
 - Standard-Modell ist **Sonnet**. Opus nur für schwierige Aufgaben und dann in einer eigenen Sitzung.
 - Helfer (Agenten) nur nach Zustimmung des Nutzers. Vorher eine grobe Schätzung nennen (Anzahl Helfer, ungefähre Tokens, ungefährer Anteil an der 5-Stunden-Grenze).
 - Helfer laufen mit Sonnet, höchstens 2 gleichzeitig.
