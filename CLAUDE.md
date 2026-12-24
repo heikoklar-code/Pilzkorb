@@ -9,12 +9,12 @@
 ## Nach jeder Änderung
 1. Im Browser im Querformat testen (760x340 und 844x390).
 2. Auf `wissenshof` speichern.
-3. Anleitung und Kochbuch mit anpassen.
-4. Die Konstante `VER` in `index.html` hochzählen, damit Handys die neue Version laden.
+3. Kochbuch nur bei Bedarf anpassen.
 
 ## Paket für wissenshof.de (23.12.2026)
 - Nur bauen und schicken, wenn der Nutzer darum bittet, nicht nach jeder Änderung.
-- Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND` (STAND = letzter Commit mit dieser VER, damit nichts fehlt).
+- Nur beim Paket (24.12.2026): Anleitung anpassen und `VER` in `index.html` hochzählen (damit Handys die neue Version laden).
+- Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND`. STAND = der Commit, aus dem das laufende Paket gebaut wurde (beim Paketbau in `quellen/STAND.md` notieren). Fehlt der Eintrag: der erste Commit mit dieser VER, damit nichts fehlt.
 
 - Abgleich mehrerer Geräte (24.12.2026): `spielstand.php` speichert auf wissenshof.de unter einem Code im Ordner `spielstaende/` (nie löschen oder überschreiben). Test mit `php -S`. Änderungen am gespeicherten Inhalt auch im Datenschutz nachführen.
 
