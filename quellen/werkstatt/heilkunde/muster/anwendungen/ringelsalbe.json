@@ -19,7 +19,13 @@
   "schmelzen": "salbe_wasserbad",
   "fuellen": "salbe_abfuellen",
   "tiegel": "salbe_tiegel",
-  "topf": "topf"
+  "topf": "topf",
+  "q_hk_ringel_seihen": "hk_ringel_seihen",
+  "q_g_wasserbad": "g_wasserbad",
+  "q_feuerstelle": "feuerstelle",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln"
  },
  "schritte": [
   {
@@ -123,12 +129,12 @@
    "f": "Die Blüten sind trocken. Was kommt jetzt?",
    "o": [
     {
-     "b": "seihen",
+     "b": "q_hk_ringel_seihen",
      "t": "durch das Tuch gießen",
      "n": "Noch nicht. Erst müssen die Blüten ins warme Öl."
     },
     {
-     "b": "bad",
+     "b": "q_g_wasserbad",
      "t": "in Öl im Wasserbad wärmen",
      "r": 1
     }
@@ -139,15 +145,18 @@
    "o": [
     {
      "t": "im Wasserbad",
-     "r": 1
+     "r": 1,
+     "b": "q_g_wasserbad"
     },
     {
      "t": "kräftig auf der Flamme",
-     "n": "Dann verbrennen Öl und Blüten."
+     "n": "Dann verbrennen Öl und Blüten.",
+     "b": "q_feuerstelle"
     },
     {
      "t": "mit einem Schuss Wasser im Öl",
-     "n": "Wasser im Öl lässt die Salbe verderben."
+     "n": "Wasser im Öl lässt die Salbe verderben.",
+     "b": "q_klares_wasser"
     }
    ]
   },
@@ -156,11 +165,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   }

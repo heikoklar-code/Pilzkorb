@@ -269,3 +269,6 @@ Kochbuch Handgriff-Karten neu gestaltet: 116 Schrittbilder `hg_*` (29 Karten je 
 
 ## Serie 256 (24.12.2026)
 Kochbuch Handgriff-Karten: 8 Ersatzbilder zu Serie 251 bis 255 (falsch oder gefährlich dargestellt). Keine Artbilder. Vom Nutzer am 24.12. freigegeben und bestellt: batch_6b2d619187a48190be31f5bae6dcd6e7 (nicht noch einmal bestellen).
+
+## Serie 167 (24.12.2026)
+15 Antwortbilder Heilkunde-Quiz (`hk_q_*`), wartet auf Freigabe. Keine neuen Arten.

@@ -1,0 +1,19 @@
+Erstelle 15 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Antwortbilder für ein Heilkunde-Quiz. Keine Markennamen, keine Personen (Hände und Arme nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_q_oel.png: eine kleine Glaskanne mit goldgelbem Pflanzenöl, ohne Kräuter darin, aus der ein feiner Strahl in eine helle Keramikschüssel fließt
+2. hk_q_umschlag.png: ein gefalteter feuchter Leinenumschlag, der auf einem unverletzten Unterarm liegt, von einer Hand gehalten
+3. hk_q_wunde.png: ein Unterarm mit einer kleinen, harmlosen Schürfwunde, leicht gerötet, ohne Blutstropfen
+4. hk_q_haut.png: zwei Finger streichen etwas gelbliche Salbe auf einen gesunden, unverletzten Unterarm
+5. hk_q_auto.png: ein alter kleiner dunkelgrüner Personenwagen ohne Markenzeichen und ohne Kennzeichen, von der Seite
+6. hk_q_sonne.png: eine helle Mittagssonne mit kräftigen Strahlen über einem Strohhut
+7. hk_q_schatten.png: eine alte Holzbank unter einem dichten Laubbaum im kühlen Schatten
+8. hk_q_ritzen.png: ein Messer ritzt eine frische Kerbe in die Rinde eines lebenden Fichtenstamms, nur ein Stück Stamm und die Hand
+9. hk_q_asthma.png: ein schlichtes blaues Asthmaspray (Inhalator) ohne Beschriftung
+10. hk_q_notruf.png: eine Hand hält ein schlichtes Mobiltelefon, auf dem Bildschirm groß nur die Zahl 112 (einzige Ausnahme von „ohne Schrift“)
+11. hk_q_verduennt.png: eine braune Tropfflasche ohne Etikett, deren Pipette ein paar Tropfen in ein großes Glas klares Wasser gibt
+12. hk_q_pur.png: eine Pipette aus einer braunen Flasche tropft direkt auf die Haut eines Unterarms
+13. hk_q_kuehlschrank.png: ein offener alter cremefarbener Kühlschrank ohne Markenzeichen, mit einem gefalteten gelben Wachstuch auf dem Fach
+14. hk_q_fieber.png: ein Fieberthermometer und ein feuchter Lappen neben einem weißen Kissen, ohne lesbare Zahlen
+15. hk_q_strasse.png: eine Spitzwegerichpflanze (lange schmale Blätter mit parallelen Adern, kurze braune Ähre), die direkt am Rand einer grauen Asphaltstraße wächst
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 15 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie167_Pilzkorb.zip

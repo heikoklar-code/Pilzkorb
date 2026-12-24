@@ -12,7 +12,13 @@
   "bereit": "hk_arnikatinktur_bereit",
   "pflanze": "arnika",
   "ansetzen": "hk_arnikatinktur_ansetzen",
-  "seihen": "hk_arnikatinktur_seihen"
+  "seihen": "hk_arnikatinktur_seihen",
+  "q_apotheke_regal": "apotheke_regal",
+  "q_blumenwiese": "blumenwiese",
+  "q_pfefferminztee": "pfefferminztee",
+  "q_wadenwickel": "wadenwickel",
+  "q_hk_q_umschlag": "hk_q_umschlag",
+  "q_hk_q_wunde": "hk_q_wunde"
  },
  "schritte": [
   {
@@ -77,11 +83,13 @@
    "o": [
     {
      "t": "aus der Apotheke",
-     "r": 1
+     "r": 1,
+     "b": "q_apotheke_regal"
     },
     {
      "t": "von der Bergwiese",
-     "n": "Arnika ist geschützt."
+     "n": "Arnika ist geschützt.",
+     "b": "q_blumenwiese"
     }
    ]
   },
@@ -90,11 +98,13 @@
    "o": [
     {
      "t": "zum Trinken",
-     "n": "Geschluckt ist sie giftig."
+     "n": "Geschluckt ist sie giftig.",
+     "b": "q_pfefferminztee"
     },
     {
      "t": "nur außen",
-     "r": 1
+     "r": 1,
+     "b": "q_wadenwickel"
     }
    ]
   },
@@ -103,11 +113,13 @@
    "o": [
     {
      "t": "mit viel Wasser verdünnt auf heile Haut",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_umschlag"
     },
     {
      "t": "pur auf die offene Wunde",
-     "n": "Niemals auf offene Haut."
+     "n": "Niemals auf offene Haut.",
+     "b": "q_hk_q_wunde"
     }
    ]
   }

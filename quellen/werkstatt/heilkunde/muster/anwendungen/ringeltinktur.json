@@ -12,7 +12,13 @@
   "bereit": "hk_ringeltinktur_bereit",
   "trocken": "t_ringelblume",
   "ansetzen": "tinktur_ansetzen",
-  "seihen": "hk_ringeltinktur_seihen"
+  "seihen": "hk_ringeltinktur_seihen",
+  "q_z_milch": "z_milch",
+  "q_tinktur_ansetzen": "tinktur_ansetzen",
+  "q_g_tuch_seihen": "g_tuch_seihen",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur"
  },
  "schritte": [
   {
@@ -77,11 +83,13 @@
    "o": [
     {
      "t": "in Milch",
-     "n": "Milch verdirbt."
+     "n": "Milch verdirbt.",
+     "b": "q_z_milch"
     },
     {
      "t": "in starkem Alkohol",
-     "r": 1
+     "r": 1,
+     "b": "q_tinktur_ansetzen"
     }
    ]
   },
@@ -90,11 +98,13 @@
    "o": [
     {
      "t": "durch ein Tuch gießen",
-     "r": 1
+     "r": 1,
+     "b": "q_g_tuch_seihen"
     },
     {
      "t": "Wasser ins Glas geben",
-     "n": "Verdünnt wird erst beim Benutzen."
+     "n": "Verdünnt wird erst beim Benutzen.",
+     "b": "q_klares_wasser"
     }
    ]
   },
@@ -103,11 +113,13 @@
    "o": [
     {
      "t": "mit Wasser verdünnt",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_verduennt"
     },
     {
      "t": "pur auf die Stelle",
-     "n": "Das brennt."
+     "n": "Das brennt.",
+     "b": "q_hk_q_pur"
     }
    ]
   }

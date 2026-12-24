@@ -17,7 +17,14 @@
   "seihen": "hk_beinsalbe_seihen",
   "wachs": "wachs_raspeln",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_beinsalbe_bad": "hk_beinsalbe_bad",
+  "q_wurzeln_waschen": "wurzeln_waschen",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_wunde": "hk_q_wunde",
+  "q_pfefferminztee": "pfefferminztee"
  },
  "schritte": [
   {
@@ -112,11 +119,13 @@
    "o": [
     {
      "t": "gleich ins Öl geben",
-     "n": "Noch nicht, sie ist voller Erde."
+     "n": "Noch nicht, sie ist voller Erde.",
+     "b": "q_hk_beinsalbe_bad"
     },
     {
      "t": "bürsten, trocknen und klein schneiden",
-     "r": 1
+     "r": 1,
+     "b": "q_wurzeln_waschen"
     }
    ]
   },
@@ -125,11 +134,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   },
@@ -138,15 +149,18 @@
    "o": [
     {
      "t": "nur auf heile Haut",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_haut"
     },
     {
      "t": "auf eine offene Wunde",
-     "n": "Auf keinen Fall, die Stoffe schaden der Leber."
+     "n": "Auf keinen Fall, die Stoffe schaden der Leber.",
+     "b": "q_hk_q_wunde"
     },
     {
      "t": "in den Tee",
-     "n": "Beinwell kommt nie in den Mund."
+     "n": "Beinwell kommt nie in den Mund.",
+     "b": "q_pfefferminztee"
     }
    ]
   }

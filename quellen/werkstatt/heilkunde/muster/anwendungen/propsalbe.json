@@ -18,7 +18,13 @@
   "wachs": "wachs_raspeln",
   "probe": "hk_tropfprobe",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_propolis_broeckeln": "hk_propolis_broeckeln",
+  "q_honigglas": "honigglas",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_propolissalbe": "propolissalbe",
+  "q_wasserkanne_wasch": "wasserkanne_wasch"
  },
  "schritte": [
   {
@@ -114,11 +120,13 @@
    "o": [
     {
      "t": "damit es sich zerbröseln lässt",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_propolis_broeckeln"
     },
     {
      "t": "damit es süß wird",
-     "n": "Süß wird es davon nicht."
+     "n": "Süß wird es davon nicht.",
+     "b": "q_honigglas"
     }
    ]
   },
@@ -127,11 +135,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   },
@@ -140,11 +150,13 @@
    "o": [
     {
      "t": "mehr auftragen",
-     "n": "Dann wird es schlimmer."
+     "n": "Dann wird es schlimmer.",
+     "b": "q_propolissalbe"
     },
     {
      "t": "abwaschen und nicht mehr benutzen",
-     "r": 1
+     "r": 1,
+     "b": "q_wasserkanne_wasch"
     }
    ]
   }

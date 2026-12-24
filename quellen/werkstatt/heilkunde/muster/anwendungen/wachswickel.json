@@ -17,7 +17,13 @@
   "schal": "hk_wachswickel_schal",
   "fertig2": "wachswickel",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_salbe_wasserbad": "salbe_wasserbad",
+  "q_feuerstelle": "feuerstelle",
+  "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "q_hk_wachswickel_pruefen": "hk_wachswickel_pruefen",
+  "q_hk_q_fieber": "hk_q_fieber",
+  "q_petroleumlampe": "petroleumlampe"
  },
  "schritte": [
   {
@@ -99,11 +105,13 @@
    "o": [
     {
      "t": "im Wasserbad",
-     "r": 1
+     "r": 1,
+     "b": "q_salbe_wasserbad"
     },
     {
      "t": "auf offener Flamme",
-     "n": "Wachs kann brennen."
+     "n": "Wachs kann brennen.",
+     "b": "q_feuerstelle"
     }
    ]
   },
@@ -112,11 +120,13 @@
    "o": [
     {
      "t": "in den Kühlschrank legen",
-     "n": "Der Wickel soll wärmen."
+     "n": "Der Wickel soll wärmen.",
+     "b": "q_hk_q_kuehlschrank"
     },
     {
      "t": "die Wärme am Handgelenk prüfen",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_wachswickel_pruefen"
     }
    ]
   },
@@ -125,11 +135,13 @@
    "o": [
     {
      "t": "bei Fieber",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_fieber"
     },
     {
      "t": "am Abend",
-     "n": "Abends tut er gerade gut."
+     "n": "Abends tut er gerade gut.",
+     "b": "q_petroleumlampe"
     }
    ]
   }

@@ -16,7 +16,13 @@
   "seihen": "hk_wegsalbe_seihen",
   "wachs": "wachs_raspeln",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_wegsalbe_bad": "hk_wegsalbe_bad",
+  "q_g_kraeuter_hacken": "g_kraeuter_hacken",
+  "q_spitzwegerich": "spitzwegerich",
+  "q_hk_q_strasse": "hk_q_strasse",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln"
  },
  "schritte": [
   {
@@ -108,11 +114,13 @@
    "o": [
     {
      "t": "nass ins Öl geben",
-     "n": "Nasse Blätter verderben die Salbe."
+     "n": "Nasse Blätter verderben die Salbe.",
+     "b": "q_hk_wegsalbe_bad"
     },
     {
      "t": "antrocknen lassen und klein schneiden",
-     "r": 1
+     "r": 1,
+     "b": "q_g_kraeuter_hacken"
     }
    ]
   },
@@ -121,11 +129,13 @@
    "o": [
     {
      "t": "auf sauberen Flächen abseits von Wegen",
-     "r": 1
+     "r": 1,
+     "b": "q_spitzwegerich"
     },
     {
      "t": "direkt am Straßenrand",
-     "n": "Dort sind sie verschmutzt."
+     "n": "Dort sind sie verschmutzt.",
+     "b": "q_hk_q_strasse"
     }
    ]
   },
@@ -134,11 +144,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   }

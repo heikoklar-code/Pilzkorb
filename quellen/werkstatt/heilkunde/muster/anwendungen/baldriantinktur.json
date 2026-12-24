@@ -14,7 +14,13 @@
   "wurzel": "baldrian_wurzel",
   "schneiden": "hk_baldriantinktur_schneiden",
   "ansetzen": "hk_baldriantinktur_ansetzen",
-  "seihen": "hk_baldriantinktur_seihen"
+  "seihen": "hk_baldriantinktur_seihen",
+  "q_baldrian": "baldrian",
+  "q_hk_baldriantinktur_schneiden": "hk_baldriantinktur_schneiden",
+  "q_hk_baldriantinktur_ansetzen": "hk_baldriantinktur_ansetzen",
+  "q_hk_baldriantinktur_seihen": "hk_baldriantinktur_seihen",
+  "q_hk_q_auto": "hk_q_auto",
+  "q_oma_sitzend": "oma_sitzend"
  },
  "schritte": [
   {
@@ -92,11 +98,13 @@
    "o": [
     {
      "t": "die Blüte",
-     "n": "Für die Tinktur nimmt man die Wurzel."
+     "n": "Für die Tinktur nimmt man die Wurzel.",
+     "b": "q_baldrian"
     },
     {
      "t": "die Wurzel",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_baldriantinktur_schneiden"
     }
    ]
   },
@@ -105,11 +113,13 @@
    "o": [
     {
      "t": "mit Alkohol bedecken",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_baldriantinktur_ansetzen"
     },
     {
      "t": "gleich abseihen",
-     "n": "Erst muss sie wochenlang ziehen."
+     "n": "Erst muss sie wochenlang ziehen.",
+     "b": "q_hk_baldriantinktur_seihen"
     }
    ]
   },
@@ -118,11 +128,13 @@
    "o": [
     {
      "t": "Auto fahren",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_auto"
     },
     {
      "t": "ein Buch lesen",
-     "n": "Lesen darfst du."
+     "n": "Lesen darfst du.",
+     "b": "q_oma_sitzend"
     }
    ]
   }

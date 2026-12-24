@@ -16,7 +16,12 @@
   "seihen": "hk_gaensesalbe_seihen",
   "wachs": "wachs_raspeln",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_hk_gaensesalbe_trocken": "hk_gaensesalbe_trocken",
+  "q_gaensebluemchen": "gaensebluemchen",
+  "q_hund_hof": "hund_hof",
+  "q_hk_q_oel": "hk_q_oel"
  },
  "schritte": [
   {
@@ -99,11 +104,13 @@
    "o": [
     {
      "t": "gleich Wachs dazugeben",
-     "n": "Noch nicht, erst trocknen und ins Öl."
+     "n": "Noch nicht, erst trocknen und ins Öl.",
+     "b": "q_wachs_raspeln"
     },
     {
      "t": "gründlich trocknen",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_gaensesalbe_trocken"
     }
    ]
   },
@@ -112,11 +119,13 @@
    "o": [
     {
      "t": "eine ohne Dünger und Hunde",
-     "r": 1
+     "r": 1,
+     "b": "q_gaensebluemchen"
     },
     {
      "t": "der Hundeplatz",
-     "n": "Dort ist es nicht sauber."
+     "n": "Dort ist es nicht sauber.",
+     "b": "q_hund_hof"
     }
    ]
   },
@@ -125,11 +134,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   }

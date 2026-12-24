@@ -16,7 +16,13 @@
   "seihen": "hk_pechsalbe_seihen",
   "wachs": "wachs_raspeln",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_hk_q_ritzen": "hk_q_ritzen",
+  "q_kiefer_harz": "kiefer_harz",
+  "q_salbe_wasserbad": "salbe_wasserbad",
+  "q_feuerstelle": "feuerstelle",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln"
  },
  "schritte": [
   {
@@ -99,11 +105,13 @@
    "o": [
     {
      "t": "den Baum anritzen",
-     "n": "Das verletzt den Baum."
+     "n": "Das verletzt den Baum.",
+     "b": "q_hk_q_ritzen"
     },
     {
      "t": "was er selbst schon abgegeben hat",
-     "r": 1
+     "r": 1,
+     "b": "q_kiefer_harz"
     }
    ]
   },
@@ -112,11 +120,13 @@
    "o": [
     {
      "t": "im Wasserbad",
-     "r": 1
+     "r": 1,
+     "b": "q_salbe_wasserbad"
     },
     {
      "t": "auf offener Flamme",
-     "n": "Harz brennt leicht."
+     "n": "Harz brennt leicht.",
+     "b": "q_feuerstelle"
     }
    ]
   },
@@ -125,11 +135,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   }

@@ -16,7 +16,13 @@
   "bad": "hk_johannissalbe_bad",
   "wachs": "wachs_raspeln",
   "topf": "topf",
-  "schmelzen": "salbe_wasserbad"
+  "schmelzen": "salbe_wasserbad",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_johannissalbe_seihen": "hk_johannissalbe_seihen",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_wachs_raspeln": "wachs_raspeln",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_q_schatten": "hk_q_schatten"
  },
  "schritte": [
   {
@@ -98,11 +104,13 @@
    "o": [
     {
      "t": "Wasser dazugießen",
-     "n": "Wasser gehört nie in die Salbe."
+     "n": "Wasser gehört nie in die Salbe.",
+     "b": "q_klares_wasser"
     },
     {
      "t": "durch ein Tuch gießen",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_johannissalbe_seihen"
     }
    ]
   },
@@ -111,11 +119,13 @@
    "o": [
     {
      "t": "noch mehr Öl dazugeben",
-     "n": "Dann wird sie noch weicher."
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_hk_q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
-     "r": 1
+     "r": 1,
+     "b": "q_wachs_raspeln"
     }
    ]
   },
@@ -124,11 +134,13 @@
    "o": [
     {
      "t": "die pralle Sonne",
-     "r": 1
+     "r": 1,
+     "b": "q_hk_q_sonne"
     },
     {
      "t": "den Schatten",
-     "n": "Im Schatten passiert nichts."
+     "n": "Im Schatten passiert nichts.",
+     "b": "q_hk_q_schatten"
     }
    ]
   }

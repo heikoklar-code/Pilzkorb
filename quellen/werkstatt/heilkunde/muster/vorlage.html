@@ -11,7 +11,7 @@ h1{font-size:20px;color:#8a3f14;margin-right:auto}
 .punkte{font-size:13px;color:#8a7358}
 #inhalt{flex:1;min-height:0;overflow:auto}
 footer{display:flex;gap:10px;justify-content:space-between}
-button{font:inherit;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:#fff;color:#8a3f14;padding:7px 16px}
+button{font:inherit;cursor:pointer;border-radius:999px;border:2px solid #c8632a;background:transparent;color:#8a3f14;padding:7px 16px}
 button.voll{background:#c8632a;color:#fff}
 button:disabled{opacity:.35;cursor:default}
 .zwei{display:grid;grid-template-columns:minmax(0,46%) 1fr;grid-template-rows:minmax(0,1fr);gap:16px;height:100%}
@@ -25,8 +25,9 @@ button:disabled{opacity:.35;cursor:default}
 .achtung{background:#fde3d3;padding:6px 10px}
 .oma{font-style:italic;color:#6b4a28}
 .chips,.wahl{display:flex;flex-wrap:wrap;gap:8px}
-.wahl button{border-radius:14px;width:150px;height:150px;padding:4px;display:grid;place-items:center}
-.wahl img{max-width:100%;max-height:100%}
+.wahl button{border-radius:14px;width:160px;height:180px;padding:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.wahl small{font-size:12px;line-height:1.2}
+.wahl img{width:100%;flex:1;min-height:0;object-fit:contain}
 .wahl .folgt{border:0;font-size:12px}
 .meldung{font-weight:800;color:#8a3f14}
 #karte{position:fixed;inset:8px;background:#fbf1dc;border:3px solid #c8632a;border-radius:18px;padding:10px 16px;display:none;flex-direction:column;gap:8px;z-index:2}
@@ -34,7 +35,7 @@ button:disabled{opacity:.35;cursor:default}
 .reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(var(--n,4),1fr);grid-template-rows:minmax(0,1fr);gap:8px}
 .reihe figure{display:flex;flex-direction:column;min-height:0;font-size:13px;text-align:center}
 .reihe .bild{flex:1}
-@media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:112px;height:112px}button{padding:5px 12px}main{gap:5px;padding:6px 12px;height:calc(100dvh - 8px)}}
+@media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:136px;height:146px}button{padding:5px 12px}main{gap:5px;padding:6px 12px;height:calc(100dvh - 8px)}}
 .dauer{margin:4px 0}.dauer b{display:block}
 </style></head><body>
 <main><header><h1>/*NAME*/</h1><span class="punkte" id="ort"></span></header><div id="inhalt"></div><footer><button id="zurueck">← Zurück</button><button id="weiter" class="voll">Weiter →</button></footer></main>
@@ -54,7 +55,7 @@ function zeige(){
  if(p==='ziel'){ort='Das Ziel';label='Zuschauen →';h=bildtext(img('fertig','das Fertige'),`<p class="satz">Das stellst du heute her.</p><p class="oma">Deine Oma: „${D.oma}“</p><p class="dauer"><b>So lange dauert die Zubereitung:</b> ${D.dauer}</p><p class="dauer"><b>Warum braucht das seine Zeit?</b> ${D.warum}</p>`)}
  else if(p==='bereit'){ort='Bereitlegen';h=bildtext(img('bereit','alle Zutaten und Geräte auf dem Tisch'),`<p class="satz">Leg erst alles bereit.</p><p class="kasten"><b>Zutaten:</b> ${D.bereit.zutaten}</p><p class="kasten"><b>Geräte:</b> ${D.bereit.geraete}</p>`)}
  else if(p[0]==='s'){const i=+p[1],x=S[i];ort=`Zuschauen · Schritt ${i+1} von ${N}`;h=bildtext(x.b.map((b,j)=>img(b,x.was[j])).join(''),`<p class="satz">${x.t}</p><p class="kasten">👀 <b>Woran du es merkst:</b> ${x.m}</p><p class="oma">Deine Oma: „${x.w}“</p>${x.a?`<p class="kasten achtung"><b>Achtung:</b> ${x.a}</p>`:''}${x.hg&&D.handgriff?`<div><button id="griff">✋ So geht das ${D.handgriff.name}</button></div>`:''}`);if(i===N-1)label='Mitmachen →'}
- else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von ${FRAGEN.length}`;weiter=ok;h=`<p class="satz">${q.f}</p><br><div class="wahl">${q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${o.b?img(o.b,o.t):o.t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`;if(+p[1]===FRAGEN.length-1)label='Aus dem Kopf →'}
+ else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von ${FRAGEN.length}`;weiter=ok;h=`<p class="satz">${q.f}</p><br><div class="wahl">${q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${q.o.every(x=>x.b&&B[x.b])?img(o.b,o.t)+`<small>${o.t}</small>`:o.t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`;if(+p[1]===FRAGEN.length-1)label='Aus dem Kopf →'}
  else if(p==='zutaten'){ort='Aus dem Kopf · Zutaten';weiter=z.ok[p];h=`<p class="satz">Was gehört hinein? Tippe alles an.</p><br><div class="chips">${z.opts.map((t,i)=>`<button data-z="${i}" class="${z.sel[i]?'voll':''}">${t}</button>`).join('')}</div><br><div><button id="pruefen" class="voll">Fertig</button></div><p class="meldung">${z.msg}</p>`}
  else if(p==='folge'){ort='Aus dem Kopf · Reihenfolge';weiter=z.n===N;h=`<p class="satz">Tippe die Bilder in der richtigen Reihenfolge an.</p><br><div class="wahl">${z.ordnung.map(i=>`<button data-o="${i}" ${i<z.n?'disabled':''} aria-label="${S[i].t}">${img(S[i].b.at(-1),S[i].was.at(-1))}</button>`).join('')}</div><p class="meldung">${z.n?`${z.n}. ${S[z.n-1].t}`:''}</p><p class="meldung">${z.msg}</p>`}
  else if(p==='merk'){const ok=z.ok[p];ort='Aus dem Kopf · Merkzeichen';weiter=ok;h=`<p class="satz">${MF.f}</p><br><div class="chips">${z.merk.map(i=>`<button data-k="${i}" class="${ok&&!i?'voll':''}">${MF.o[i].t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`}
