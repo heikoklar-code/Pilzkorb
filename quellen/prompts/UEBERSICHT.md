@@ -247,7 +247,7 @@ Drei Ersatzbilder Frühlingssalat mit zwei Beispielfotos des Nutzers als Vorlage
 Kochbuch C4: ein Ersatzbild `k2_gruetze_einruehren` (Stärke rot statt weiß). Keine Artbilder.
 
 ## Serie 242 (24.12.2026)
-Kochbuch Gruppe A: 4 Ersatzbilder zu Serie 161 (Flussbarsch statt falscher Fischart, Hechtmasse fein, Pinzette statt Nussknacker). Keine Artbilder. Noch nicht bestellt.
+Kochbuch Gruppe A: 4 Ersatzbilder zu Serie 161 (Flussbarsch statt falscher Fischart, Hechtmasse fein, Pinzette statt Nussknacker). Keine Artbilder. Bestellt am 24.12.2026, Auftrag batch_6b2d526373b881909165a46b92f28b65 (nicht noch einmal bestellen).
 
 ## Serie 206 (24.12.2026)
 Kochbuch Gruppe C2: 4 Bucheckern-Bilder neu (in Serie 205 sahen sie wie Haselnüsse oder Mandeln aus). Bestellt am 24.12.
