@@ -278,3 +278,6 @@ Ersatz für `hk_q_wunde` aus Serie 167 (vom Sicherheitsfilter abgelehnt).
 
 ## Serie 280 bis 283 (24.12.2026)
 Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+
+## Serie 284 (24.12.2026)
+- Heilkunde Stufe 1: 42 Bilder zum Teekochen, Sammeln und Trocknen (`Serie284_Prompt.txt`), noch nicht bestellt. Neue Art: Zwergholunder (nur Bild).

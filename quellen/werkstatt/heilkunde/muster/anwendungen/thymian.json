@@ -1,0 +1,157 @@
+{
+ "name": "Thymiantee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Der kam auf den Tisch, sobald einer hustete.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Thymianzweige aus dem Garten, Wasser, Honig",
+  "geraete": "Schere, Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel, Honiglöffel"
+ },
+ "bilder": {
+  "fertig": "hk_thymian_tee",
+  "bereit": "hk_thymian_bereit",
+  "aufguss": "hk_thymian_aufguss",
+  "deckel": "tee_deckel",
+  "seihen": "hk_thymian_seihen",
+  "trocken": "t_thymian",
+  "pflanze": "thymian",
+  "q_thymian_biene": "thymian_biene",
+  "q_hk_q_ritzen": "hk_q_ritzen",
+  "q_tee_deckel": "tee_deckel",
+  "q_z_zucker": "z_zucker",
+  "q_honigglas": "honigglas",
+  "q_teekessel_feuer": "teekessel_feuer"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Thymianstrauch in Blüte"
+   ],
+   "t": "Die weichen oberen Zweige schneiden und abspülen.",
+   "m": "Zerrieben riecht es würzig.",
+   "w": "Nicht ins alte Holz schneiden."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "Thymianzweige in der Kanne"
+   ],
+   "t": "Die Zweige in die Kanne legen.",
+   "m": "Winzige Blättchen, starker Duft.",
+   "w": "Trocken geht es genauso gut."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Der Duft steigt in die Nase.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Deckel auf der Tasse"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb gießen. Trinkwarm mit Honig trinken.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "Thymianzweige",
+  "kochendes Wasser",
+  "Honig"
+ ],
+ "falsch": [
+  "Mehl",
+  "Senf",
+  "Öl"
+ ],
+ "fragen": [
+  {
+   "f": "Wo schneidest du?",
+   "o": [
+    {
+     "t": "unten im alten Holz",
+     "n": "Dann wächst er schlecht nach.",
+     "b": "q_hk_q_ritzen"
+    },
+    {
+     "t": "die weichen oberen Triebe",
+     "r": 1,
+     "b": "q_thymian_biene"
+    }
+   ]
+  },
+  {
+   "f": "Warum kommt der Deckel drauf?",
+   "o": [
+    {
+     "t": "Damit der Duft im Tee bleibt",
+     "r": 1,
+     "b": "q_tee_deckel"
+    },
+    {
+     "t": "Damit er süßer wird",
+     "n": "Süß macht nur, was man hineintut.",
+     "b": "q_z_zucker"
+    }
+   ]
+  },
+  {
+   "f": "Wann kommt der Honig hinein?",
+   "o": [
+    {
+     "t": "ins kochende Wasser",
+     "n": "Erst abkühlen lassen.",
+     "b": "q_teekessel_feuer"
+    },
+    {
+     "t": "in den trinkwarmen Tee",
+     "r": 1,
+     "b": "q_honigglas"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Husten mit Atemnot: was tust du?",
+  "o": [
+   {
+    "t": "Zum Arzt, sofort"
+   },
+   {
+    "t": "Noch mehr Tee",
+    "n": "Tee hilft da nicht."
+   },
+   {
+    "t": "Abwarten bis nächste Woche",
+    "n": "Atemnot wartet nicht."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

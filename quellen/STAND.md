@@ -48,3 +48,6 @@ Zuletzt geändert: 24.12.2026
 ## Kochbuch Stufe 1 eingebaut (24.12.2026, noch in keinem Paket)
 - 12 Gerichte mit Zuschauen, Mitmachen, Aus dem Kopf (Daten `quellen/buecher/anwendungen/`), 29 Handgriff-Karten (`quellen/buecher/handgriffe/karten.json`) in der Küche unter „✋ Handgriffe“ und als Knopf beim passenden Schritt. Zuordnung Schritt → Karte hat der Einbau-Strang festgelegt.
 - Beim nächsten Paket: Anleitung ergänzen.
+
+## Heilkunde Stufe 1 (24.12.2026)
+- "Sammeln und Tee", 12 Einträge fertig in `quellen/werkstatt/heilkunde/` (siehe `LIESMICH_Stufe1.md`). 42 Bilder (Serie 284) noch nicht bestellt, noch nicht eingebaut.

@@ -1,0 +1,156 @@
+{
+ "name": "Salbeitee zum Gurgeln",
+ "dauer": "Etwa eine Viertelstunde plus Abkühlen",
+ "oma": "Gurgeln, nicht literweise trinken.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "ein paar Salbeiblätter, Wasser",
+  "geraete": "Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel, Messer und Brettchen"
+ },
+ "bilder": {
+  "fertig": "salbeitee",
+  "bereit": "hk_salbei_bereit",
+  "aufguss": "hk_salbei_aufguss",
+  "deckel": "tee_deckel",
+  "seihen": "hk_salbei_seihen",
+  "trocken": "t_salbei",
+  "pflanze": "salbei",
+  "q_g_gurgeln": "g_gurgeln",
+  "q_emaille_kanne": "emaille_kanne",
+  "q_salbeitee": "salbeitee",
+  "q_teekessel_feuer": "teekessel_feuer",
+  "q_z_milch": "z_milch",
+  "q_g_binden": "g_binden"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Echter Salbei"
+   ],
+   "t": "Ein paar Blätter abspülen.",
+   "m": "Sie sind graugrün, filzig und riechen kräftig.",
+   "w": "Ein paar genügen, der Salbei ist stark."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "geschnittene Salbeiblätter"
+   ],
+   "t": "Grob zerschneiden und in die Kanne geben.",
+   "m": "Es riecht streng und würzig.",
+   "w": "Ein scharfes Messer quetscht nicht."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Der Sud wird gelbgrün.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Deckel auf der Tasse"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Abseihen, abkühlen lassen, bis er angenehm warm ist, gurgeln und ausspucken.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "ein paar Salbeiblätter",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Zucker",
+  "Backpulver",
+  "Zwiebel"
+ ],
+ "fragen": [
+  {
+   "f": "Was machst du mit dem Tee?",
+   "o": [
+    {
+     "t": "kannenweise trinken",
+     "n": "Salbei enthält Thujon, zu viel schadet.",
+     "b": "q_emaille_kanne"
+    },
+    {
+     "t": "gurgeln und ausspucken",
+     "r": 1,
+     "b": "q_g_gurgeln"
+    }
+   ]
+  },
+  {
+   "f": "Wie warm darf er sein?",
+   "o": [
+    {
+     "t": "angenehm lauwarm",
+     "r": 1,
+     "b": "q_salbeitee"
+    },
+    {
+     "t": "kochend heiß",
+     "n": "Du verbrühst dir den Hals.",
+     "b": "q_teekessel_feuer"
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt Salbeitee stehen?",
+   "o": [
+    {
+     "t": "Gärtner",
+     "n": "Gärtnern schadet dabei nicht.",
+     "b": "q_g_binden"
+    },
+    {
+     "t": "Kinder, Schwangere und Stillende",
+     "r": 1,
+     "b": "q_z_milch"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wohin geht es, wenn Fieber dazukommt?",
+  "o": [
+   {
+    "t": "Zum Arzt"
+   },
+   {
+    "t": "Zu mehr Salbei",
+    "n": "Mehr Salbei hilft dann nicht."
+   },
+   {
+    "t": "In die Sonne",
+    "n": "Das macht es nur schlimmer."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}
