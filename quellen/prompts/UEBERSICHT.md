@@ -195,3 +195,6 @@ Muster Forelle blau: 6 Schritt- und 3 Handgriffbilder (Ausnehmen). Keine Artbild
 
 ## Serie 161 (24.12.2026)
 Kochbuch Gruppe A (Fisch): 20 Schritt-, Bereitlege- und Falsch-Bilder für Barsch im Backteig, Salzkruste, Fisch im Blatt, Fischsuppe, Hechtklößchen. Keine Artbilder. Bestellt und abgelegt.
+
+## Serie 162 (24.12.2026)
+3 Schrittbilder Ringelblumensalbe (Heilkunde-Muster), vom Nutzer freigegeben. Keine Artbilder.

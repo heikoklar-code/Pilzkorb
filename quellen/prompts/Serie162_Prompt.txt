@@ -1,0 +1,7 @@
+Erstelle 3 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Ringelblumensalbe herstellen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen. Außer Ringelblumen sind keine anderen Blüten oder Kräuter zu sehen.
+
+1. hk_ringelsalbe_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale mit getrockneten orangefarbenen Ringelblumenblüten, eine Flasche goldgelbes Pflanzenöl, ein Stück gelbes Bienenwachs, eine kleine Schüssel, ein Holzlöffel, ein gefaltetes Leinentuch, leere kleine Glastiegel und ein weißer Teller
+2. hk_tropfprobe.png: Weißer Porzellanteller von schräg oben mit einem einzelnen erstarrenden Tropfen gelber Salbe, darüber ein Holzlöffel
+3. hk_ringel_seihen.png: Glas mit einem Trichter und Leinentuch, darin ölige orangefarbene Ringelblumenblüten, goldgelbes Öl tropft klar in das Glas
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 3 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie162_Pilzkorb.zip
