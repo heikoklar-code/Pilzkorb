@@ -242,3 +242,6 @@ Drei Ersatzbilder Frühlingssalat mit zwei Beispielfotos des Nutzers als Vorlage
 
 ## Serie 216 (24.12.2026)
 Kochbuch C4: ein Ersatzbild `k2_gruetze_einruehren` (Stärke rot statt weiß). Keine Artbilder.
+
+## Serie 242 (24.12.2026)
+Kochbuch Gruppe A: 4 Ersatzbilder zu Serie 161 (Flussbarsch statt falscher Fischart, Hechtmasse fein, Pinzette statt Nussknacker). Keine Artbilder. Noch nicht bestellt.
