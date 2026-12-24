@@ -1,0 +1,26 @@
+# Stand des Projekts Wissenshof
+
+Jede Bau-Sitzung liest diese Datei zuerst und ergänzt sie am Ende. Kurz halten: Erledigtes nach ein paar Wochen streichen. Dauerhafte Regeln gehören in `CLAUDE.md`.
+
+Zuletzt geändert: 24.12.2026
+
+## Fertig
+- Umstellung auf wissenshof.de vorbereitet (all-inkl, SSL, Umzugs-Seite auf `main`, seit 23.12., Commit 9306340). Ab 24.12. 16 Uhr bringt die alte Adresse die Spieler nach 5 Sekunden hinüber, der Spielstand kommt mit.
+- Naturkunde bis Stufe 4, Wissensstufen mit Stufen-Quiz.
+- Spielstand auf mehreren Geräten über einen persönlichen Code (r39).
+- Verbesserungen Liste 1 (`konzept/Verbesserungen.md`).
+- „Dein Wissen teilen“, Vorlesen, Schriftgröße, Impressum und Datenschutz.
+- Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
+
+## Offen
+- wissenshof.de läuft mit r38, im Lager liegt r39: Paket zum Hochladen (nur auf Wunsch).
+- Vorlesestimme klingt nicht gut (z. B. Geschichten von einem Menschen einsprechen lassen).
+- Bilder: Prompt Serie 153 ist fertig (ab 27.12.). Ersatz-Sammelliste 101: 2 von 12.
+- Verein: Satzungs-Entwurf (eigene Sitzung).
+- Zu klären: Wird das öffentliche Claude-Artefakt „Pilzkorb“ nach der Umstellung noch gebraucht?
+- Alten Zweig `relaunch` auf GitHub löschen (macht der Nutzer).
+- Später: GitHub-Lager auf privat, wenn die alten Spieler drüben sind. Evtl. automatisches Hochladen zu all-inkl.
+
+## Als Nächstes
+- Kochbuch und Heilkunde (`konzept/Besprechung_Kochbuch_Heilkunde.md`, `konzept/Wissensbuecher.md`).
+- Wöchentliche Updates mit weiteren geprüften Fundstücken.

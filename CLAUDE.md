@@ -3,6 +3,9 @@
 - Immer auf Deutsch antworten, einfach und ohne Fachwörter erklären (Nutzer ist Anfänger). Eigene Vorschläge sind erwünscht.
 - Das ganze Spiel steckt in `index.html`. Bilder liegen in `img/motive/` (WebP, 360x360, durchsichtig). Anleitung und Kochbuch werden aus `quellen/` erzeugt (siehe `quellen/LIESMICH.md`).
 
+## Stand des Projekts
+- `quellen/STAND.md` (fertig, offen, als Nächstes) zuerst lesen und am Ende ergänzen. In diese Datei hier kommen nur dauerhafte Regeln.
+
 ## Nach jeder Änderung
 1. Im Browser im Querformat testen (760x340 und 844x390).
 2. Auf `wissenshof` speichern.
@@ -37,34 +40,32 @@
 - Ton der Texte (23.12.2026): nicht förmlich und nicht übergenau, sondern warm, wie deine Oma erzählt. Hinweise nur dort, wo wirklich etwas passieren kann, nicht bei jedem Eintrag; das Allgemeine (Arzt) einmal vorne im Buch.
 - Heilkunde ist dem Nutzer sehr wichtig (23.12.2026): Altes Wissen über Heilkräuter weitergeben, auch Tinkturen, Salben und Umschläge und auch bei ungenießbaren oder giftigen Pflanzen. Klar trennen: früher so gemacht · heute bekannt · darauf achten. Keine Heilversprechen (auch ein Arzt gibt keine). Bei stark giftigen Pflanzen keine Anleitung zum Selbermachen. Regeln: `quellen/konzept/Wissensbuecher.md`, Abschnitt Heilkunde. In der Naturkunde keine konkreten Heilanwendungen, nur ein Verweis auf das Buch Heilkunde.
 
-## Datenschutz, Impressum und Umzug (Stand 21.12.2026)
+## Datenschutz und Impressum
 - Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift sind eingetragen).
 - Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine Zählprogramme, keine Werbung, keine externen Dienste.
 - Einsendungen: Pflicht-Häkchen „Wissen dauerhaft im Spiel und in Büchern zum Spiel verwenden“; freiwillig „Name nennen“ und „Aufnahme im Original abspielen“. Jede Einsendung bekommt eine Nummer (W0001 …). Die Liste mit Nummer, Name und E-Mail führt nur der Nutzer privat, nie auf GitHub. Bei Widerruf werden Name und Original-Aufnahme entfernt, das Wissen bleibt.
-- Original-Aufnahmen kommen NIE ins GitHub-Lager und nicht ins Claude-Artefakt, erst nach dem Umzug in einen Ordner `wissen/` beim Webhoster.
-- Umzug (ab 22.12.2026 in Arbeit): all-inkl.com mit wissenshof.de, SSL ist eingerichtet (Umzugspaket: `bash quellen/umzug/paket.sh ZIEL.zip`), danach GitHub-Lager auf privat. An der alten Adresse bleibt die Umzugs-Seite aus `quellen/umzug/` (nimmt den Spielstand mit).
+- Original-Aufnahmen kommen NIE ins GitHub-Lager und nicht ins Claude-Artefakt, sondern nur in einen Ordner `wissen/` beim Webhoster.
 - Künftig nur mit der anonymen GitHub-Adresse speichern (nicht mit der privaten E-Mail).
 
-## Großes Ziel (Stand 21.12.2026)
+## Großes Ziel
 - Aus Pilzkorb soll ein umfangreiches Spiel werden, das altes, aber lebensnotwendiges Wissen bewahrt und weitergibt (Richtung Selbstversorger).
 - Opa ist eingebaut (Serie 16, zeigt sich im Haus bei Vorrat und Erzählen). Er erklärt traditionelles Handwerk, zum Beispiel Holz sammeln, hacken und trocknen.
 - Opa hat auch Bienen (so wie der Vater des Nutzers, ein Imker).
-- Nächster Schwerpunkt: Balancing grundlegend umbauen, langsamer und tiefer lernen. Basis-Set 35 POIs (7 Kategorien × 5), 7 Wissensstufen × 3 Fakten, Stufen-Quiz schaltet Erweiterungen frei. Planung: `quellen/konzept/Plan_Wissensstufen.md` (dazu `Wissen_vertiefen.md`). Erst besprechen, dann umsetzen.
+- Langsam und tief lernen: 7 Wissensstufen × 3 Fakten, das Stufen-Quiz schaltet Erweiterungen frei (`quellen/konzept/Plan_Wissensstufen.md`). Größere Umbauten erst besprechen, dann umsetzen.
 - Zielgruppe: Jugendliche ab 14 und junge Erwachsene, Erwachsene von 35 bis 55, die altes Wissen nachholen wollen, und Großeltern, die ihr Wissen weitergeben sollen.
-- „Dein Wissen teilen“ ist eingebaut (Reiter Erzählen): Text, Diktieren, Sprachaufnahme, Senden über das Teilen-Menü. Alle Spieler dürfen einsenden; jede Einsendung wird vor dem Einbau geprüft. Die Projekt-E-Mail-Adresse steht in der Konstante `TEIL_AN` in `index.html`: deinwissen@smart.ms. Dieselbe Adresse nutzt der Knopf „✉️ Kontakt“ unten im Fundbuch.
-- Vorlesen (🔊) und Schriftgröße (im Fundbuch) sind eingebaut.
+- „Dein Wissen teilen“ (Reiter Erzählen): Alle Spieler dürfen einsenden, jede Einsendung wird vor dem Einbau geprüft. Projekt-E-Mail deinwissen@smart.ms (Konstante `TEIL_AN` in `index.html`, auch für „✉️ Kontakt“).
 - Grundsatz Geld: Das Wissen im Spiel bleibt immer kostenlos. Bezahlt werden darf nur Zusätzliches (gedrucktes Koch- oder Wissensbuch, Unterstützer-Version mit besonderer Grafik, Spenden, Fördergeld). Ideen werden in `quellen/konzept/Ideen_Finanzierung.md` gesammelt; neue Ideen dort ergänzen.
-- Neuer Name (festgelegt 21.12.2026): **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Adresse wissenshof.de bei all-inkl bestellt (Tarif Privat, SSL-Zusatz nötig). Markenregister geprüft: frei. Intern bleiben alle Speicher-Schlüssel `pilzkorb-…` (NICHT ändern, sonst ist der Spielstand weg). Das Claude-Artefakt heißt weiter „Pilzkorb“.
+- Name: **Wissenshof**, Untertitel „Teil 1: Der Pilzkorb“. Alle Speicher-Schlüssel `pilzkorb-…` NICHT ändern, sonst ist der Spielstand weg. Das Claude-Artefakt heißt weiter „Pilzkorb“.
 
 ## Wissenshof: ein Name, ein Arbeitsstand (24.12.2026)
-- Das Projekt heißt **Wissenshof** und läuft bei all-inkl (wissenshof.de). Umstellung am 24.12.2026 um 16:00. Änderungen immer so durchführen, dass es dort weiter funktioniert.
+- Das Projekt läuft bei all-inkl (wissenshof.de). Änderungen immer so durchführen, dass es dort weiter funktioniert.
 - Gebaut wird nur auf dem GitHub-Zweig `wissenshof`. Ein neuer Zweig nur, wenn wirklich eine zweite Fassung gebaut werden soll, dann mit eigenem Namen.
 - `main` ist nur die Umzugs-Seite an der alten Adresse: nicht mehr ändern und eingeschaltet lassen, bis die alten Spieler drüben sind (erst danach das Lager auf privat).
 - Test-Artefakt „Pilzkorb Test“: https://claude.ai/artifact/5v1CD7n83riGJ4Hcain13X (Slug 27cb17f2-d178-44c3-a36c-097adab10e8a, nur geänderte Dateien schicken).
 - Nicht bevormunden: Zeitplan und Umfang entscheidet der Nutzer.
-- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll (23.12.2026). Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen. Beim Relaunch gilt dasselbe für das öffentliche Artefakt; GitHub hat keine Grenze.
-- Zum Relaunch gehört auch wissenshof.de (Umzug läuft, 23.12.2026): Paket mit `bash quellen/umzug/paket.sh ZIEL.zip` bauen, dem Nutzer schicken, er entpackt es bei all-inkl. Der Test-Knopf „Bücher öffnen“ steckt nur in `quellen/artefakt_test.py`, nie in `index.html`.
-- WICHTIGSTE VORGABE (23.12.2026): höchstens 3 Klicks für den Spieler (manche sind fast 77). ENTSCHIEDEN: Morgen wird nach wissenshof.de umgezogen. Die alte Adresse (`main`, altes Spiel) bringt Spieler ab 24.12. 16 Uhr nach 5 Sekunden selbst hinüber (Spielstand kommt mit, dann „Spielen“ und „Los geht’s“). Die Einladung ist seit 23.12. auf `main` (Commit 9306340). Die neue Version liegt im Hauptordner von wissenshof.de.
+- Die Claude-Artefakte nehmen höchstens 512 Dateien, das Test-Artefakt ist voll. Neue Bilder mit `python3 quellen/artefakt_test.py ZIEL.html SERIEN…` in die Seite packen und diese Datei als index.html hochladen (gilt auch für das öffentliche Artefakt).
+- wissenshof.de: Paket dem Nutzer schicken, er entpackt es bei all-inkl in den Hauptordner. Der Test-Knopf „Bücher öffnen“ steckt nur in `quellen/artefakt_test.py`, nie in `index.html`.
+- WICHTIGSTE VORGABE: höchstens 3 Klicks für den Spieler.
 - Gründungsmitglieder: Wer vor dem Relaunch gespielt hat, hat `pilzkorb-gruender` im Speicher (oder einen alten Spielstand `pilzkorb-wald`) und bekommt das Abzeichen „Gründungsmitglied“.
 - Monate (22.12.2026): Ein Waldstück = ein Monat, Start im September. 12 eigene Monatskarten (Serie 29/30, Oktober = bisherige Herbstkarte) kommen in `MONIMG` in `index.html`; Fundstellen pro Karte von Hand setzen. Neue POIs/Erweiterungen bekommen später eigene Karten oder Varianten.
 - Wissensbücher (22.12.2026): Das erste heißt **Naturkunde** (früher „Wissensbuch“; intern bleibt `WB`/`st.wb`). Geplant: Kochbuch, Heilkunde, Handwerk, weitere. Pilzkunde, Kräuterwissen und Gewässerkunde gehören zur Naturkunde, Kochkunst zum Kochbuch. Konzept: `quellen/konzept/Wissensbuecher.md`.
