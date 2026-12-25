@@ -1044,6 +1044,64 @@
   ]
  },
  {
+  "nr": 37,
+  "schluessel": "nuesse_hacken",
+  "name": "Nüsse hacken",
+  "merk": "Die Stücke sind etwa erbsengroß.",
+  "achtung": "Die freie Hand liegt flach auf der Messerspitze, nie neben der Klinge.",
+  "bilder": [
+   {
+    "bild": "hg_nuesse_hacken_1",
+    "titel": "Häufchen",
+    "satz": "Schiebe die Nüsse zu einem kleinen Haufen."
+   },
+   {
+    "bild": "hg_nuesse_hacken_2",
+    "titel": "Anklopfen",
+    "satz": "Schlag die Nüsse in ein Tuch ein und klopf mit dem Nudelholz darauf. Zerbrochene Stücke rollen kaum noch."
+   },
+   {
+    "bild": "hg_nuesse_hacken_3",
+    "titel": "Wiegen",
+    "satz": "Spitze auf dem Brett halten und das Messer wiegen."
+   },
+   {
+    "bild": "hg_nuesse_hacken_4",
+    "titel": "Zusammenschieben",
+    "satz": "Schieb alles mit einem Teigschaber zusammen und hacke noch einmal."
+   }
+  ]
+ },
+ {
+  "nr": 38,
+  "schluessel": "schuppen",
+  "name": "Fisch schuppen",
+  "merk": "Beim Darüberstreichen fühlt sich die Haut glatt an.",
+  "achtung": "Flossen können stechen, vor allem beim Barsch. Fass den Fisch mit einem Tuch.",
+  "bilder": [
+   {
+    "bild": "hg_schuppen_1",
+    "titel": "Nass machen",
+    "satz": "Spüle den ganzen Fisch kurz kalt ab, nasse Schuppen fliegen weniger."
+   },
+   {
+    "bild": "hg_schuppen_2",
+    "titel": "Am Schwanz halten",
+    "satz": "Halte ihn mit einem Tuch fest am Schwanz."
+   },
+   {
+    "bild": "hg_schuppen_3",
+    "titel": "Gegen den Strich",
+    "satz": "Schabe mit dem Messerrücken oder einem stumpfen Tafelmesser vom Schwanz zum Kopf."
+   },
+   {
+    "bild": "hg_schuppen_4",
+    "titel": "Abspülen",
+    "satz": "Spüle die losen Schuppen ab, auch an Bauch und Flossen."
+   }
+  ]
+ },
+ {
   "nr": 39,
   "schluessel": "filetieren",
   "name": "Fisch filetieren",

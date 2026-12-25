@@ -74,3 +74,4 @@ Zuletzt geändert: 24.12.2026
 - Alle 60 Gerichte haben Zuschauen und mitmachen; 86 Handgriff-Karten. Es fehlen „Nüsse hacken“ und „Fisch schuppen“ (je 1 Bild): wenn die da sind, `python3 -B quellen/buecher/kochbuch_holen.py && python3 -B quellen/buecher/bauen.py`.
 - Zuordnung Schritt → Karte steht in `kochbuch_holen.py` (vom Einbau-Strang festgelegt).
 - Beim nächsten Paket: Anleitung anpassen (dort steht noch „in der Kochbuch-Stufe Erste Handgriffe“).
+- 25.12.: die letzten zwei Karten sind drin (88 Karten).

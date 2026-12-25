@@ -27,7 +27,10 @@
    "t": "Die Fische schuppen und ausnehmen.",
    "m": "Die Haut ist glatt, wenn du vom Schwanz zum Kopf streichst.",
    "w": "Unter Wasser fliegen die Schuppen nicht so weit.",
-   "a": "Die Gallenblase nicht verletzen, sonst wird es bitter."
+   "a": "Die Gallenblase nicht verletzen, sonst wird es bitter.",
+   "hg": [
+    "schuppen"
+   ]
   },
   {
    "b": [

@@ -43,7 +43,10 @@
    "t": "Die Nüsse hacken.",
    "m": "Kleine Stückchen, kein Mehl.",
    "w": "Nicht zu fein, sie sollen knacken.",
-   "a": "Finger weg von der Schneide."
+   "a": "Finger weg von der Schneide.",
+   "hg": [
+    "nuesse_hacken"
+   ]
   },
   {
    "b": [
