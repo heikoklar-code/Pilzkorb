@@ -364,3 +364,6 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 
 ## Serie 351 (25.12.2026)
 7 neue Bilder Handgriff-Karten: 4x Strudel einrollen (Tuch immer unter dem Teig), 2x Barsch (Schere richtig angesetzt), 1x Trockenpilze (Karte 60, Paket 2), Wunsch von Heiko. Keine Artbilder. Am 25.12. auf Heikos Anweisung bestellt: batch_6b2e46e1c3888190993f7dab316dc6eb (nicht noch einmal bestellen).
+
+## Serie 352: Heilkunde Zusatz B, Pilze und Bäume (25.12.2026)
+22 Zubereitungsbilder `hk_bporling_*`, `hk_judas_*`, `hk_laerche_*`, `hk_erle_*`, `hk_faulbaum_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
