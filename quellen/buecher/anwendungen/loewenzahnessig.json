@@ -1,0 +1,144 @@
+{
+ "name": "Löwenzahn-Essig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Bitter macht den Magen munter, hieß es bei uns.",
+ "lob": "Bitter und gut. So schmeckt der Frühling.",
+ "bereit": {
+  "zutaten": "Löwenzahn, Apfelessig",
+  "geraete": "Messer, Brett, Schraubglas, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_loewenzahnessig_fertig",
+  "bereit": "hk_loewenzahnessig_bereit",
+  "s0": "loewenzahn_rosette",
+  "s1": "hk_loewenzahnessig_ansetzen",
+  "s2": "hk_loewenzahnessig_seihen",
+  "s3": "hk_loewenzahnessig_fertig",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_loewenzahn": "loewenzahn",
+  "q_hk_q_loewenzahnstrasse": "hk_q_loewenzahnstrasse",
+  "q_hk_q_arzt": "hk_q_arzt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "junger Löwenzahn"
+   ],
+   "t": "Junge Blätter und ein paar Wurzeln sammeln.",
+   "m": "Die Blätter sind frisch und zart.",
+   "w": "Weit weg von Straßen und Hunden."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über den Löwenzahn"
+   ],
+   "t": "Klein schneiden, ins Glas geben und mit Essig bedecken.",
+   "m": "Nichts schaut heraus.",
+   "w": "Ab und zu schütteln.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist grünlich braun.",
+   "w": "Kräftig ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Löwenzahn-Essig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Löwenzahn aufkleben und das Datum von Hand eintragen.",
+   "m": "Er schmeckt sauer und leicht bitter.",
+   "w": "Ein Löffel in ein Glas Wasser.",
+   "a": "Nicht bei Gallensteinen."
+  }
+ ],
+ "zutaten": [
+  "Löwenzahn",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Zucker",
+  "Speiseöl"
+ ],
+ "fragen": [
+  {
+   "f": "Wie nimmst du ihn?",
+   "o": [
+    {
+     "t": "verdünnt in Wasser vor dem Essen",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur ist er zu scharf für den Magen."
+    }
+   ]
+  },
+  {
+   "f": "Wo sammelst du?",
+   "o": [
+    {
+     "t": "auf der sauberen Wiese",
+     "b": "q_loewenzahn",
+     "r": 1
+    },
+    {
+     "t": "am Straßenrand",
+     "b": "q_hk_q_loewenzahnstrasse",
+     "n": "Dort klebt Schmutz von den Autos."
+    }
+   ]
+  },
+  {
+   "f": "Jemand hat Gallensteine. Was tust du?",
+   "o": [
+    {
+     "t": "den Arzt fragen und den Essig lassen",
+     "b": "q_hk_q_arzt",
+     "r": 1
+    },
+    {
+     "t": "ein großes Glas geben",
+     "b": "q_hk_q_pur",
+     "n": "Er regt die Galle an."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ein Kind von sechs Jahren möchte ihn trinken. Was sagst du?",
+  "o": [
+   {
+    "t": "Lieber nicht, erst ab zwölf"
+   },
+   {
+    "t": "Ja, pur",
+    "n": "Pur schon gar nicht."
+   },
+   {
+    "t": "Ja, jeden Tag ein Glas",
+    "n": "Dafür ist er nicht gedacht."
+   }
+  ]
+ },
+ "warum": "Das Bittere regt Speichel und Magensaft an. Darum nimmt man ihn vor dem Essen."
+}

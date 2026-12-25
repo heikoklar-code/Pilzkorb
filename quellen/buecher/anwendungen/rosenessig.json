@@ -1,0 +1,144 @@
+{
+ "name": "Rosenessig",
+ "dauer": "Zwei Wochen ziehen lassen",
+ "oma": "Schon vor über zweihundert Jahren rieb man sich Rosenessig an die Schläfen, wenn der Kopf brummte.",
+ "lob": "So schön rot. Ein Glas wie aus der alten Apotheke.",
+ "bereit": {
+  "zutaten": "duftende Rosenblätter, Apfelessig",
+  "geraete": "Schraubglas, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_rosenessig_fertig",
+  "bereit": "hk_rosenessig_bereit",
+  "s0": "rosenblaetter",
+  "s1": "hk_rosenessig_ansetzen",
+  "s2": "hk_rosenessig_seihen",
+  "s3": "hk_rosenessig_fertig",
+  "q_hk_q_umschlag": "hk_q_umschlag",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch",
+  "q_hk_q_arzt": "hk_q_arzt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "getrocknete Rosenblätter"
+   ],
+   "t": "Ungespritzte Rosenblätter sammeln und im Schatten trocknen.",
+   "m": "Sie duften noch kräftig.",
+   "w": "Die hellen Blattansätze darfst du abzupfen."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über die Rosenblätter"
+   ],
+   "t": "Ins Glas geben und mit Essig bedecken.",
+   "m": "Alle Blätter liegen unter dem Essig.",
+   "w": "Ab und zu schütteln.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist rosenrot.",
+   "w": "Die Blätter darfst du ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Rosenessig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Rose aufkleben und das Datum von Hand eintragen.",
+   "m": "„Verdünnen“ steht auf dem Etikett.",
+   "w": "Ein Löffel auf ein Glas kühles Wasser.",
+   "a": "Nicht in die Augen."
+  }
+ ],
+ "zutaten": [
+  "Rosenblätter",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Speiseöl",
+  "Blumen aus dem Laden"
+ ],
+ "fragen": [
+  {
+   "f": "Wie kommt er auf die Stirn?",
+   "o": [
+    {
+     "t": "auf einem Tuch, verdünnt",
+     "b": "q_hk_q_umschlag",
+     "r": 1
+    },
+    {
+     "t": "pur gegossen",
+     "b": "q_hk_q_pur",
+     "n": "Pur brennt er."
+    }
+   ]
+  },
+  {
+   "f": "Womit bedeckst du die Blätter?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  },
+  {
+   "f": "Das Kopfweh kommt immer wieder. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "b": "q_hk_q_arzt",
+     "r": 1
+    },
+    {
+     "t": "mehr Essig nehmen",
+     "b": "q_hk_q_pur",
+     "n": "Dahinter kann mehr stecken."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Kannst du Rosen aus dem Blumenladen nehmen?",
+  "o": [
+   {
+    "t": "Nein, die sind oft gespritzt"
+   },
+   {
+    "t": "Ja, je schöner desto besser",
+    "n": "Schön heißt nicht unbehandelt."
+   },
+   {
+    "t": "Ja, mit Stiel und Dornen",
+    "n": "Nur die Blätter, und nur ungespritzt."
+   }
+  ]
+ },
+ "warum": "Der Essig nimmt Farbe und Duft aus den Blättern. Das kühle Tuch tut dem Kopf gut."
+}

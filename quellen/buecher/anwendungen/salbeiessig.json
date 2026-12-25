@@ -1,0 +1,145 @@
+{
+ "name": "Salbeiessig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Ein Schuss ins Waschwasser bei schwitziger Haut. Immer verdünnt.",
+ "lob": "Das erfrischt schon beim Riechen.",
+ "bereit": {
+  "zutaten": "Salbeiblätter, Apfelessig",
+  "geraete": "Schraubglas, Messer, Brett, Trichter, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_salbeiessig_fertig",
+  "bereit": "hk_salbeiessig_bereit",
+  "s0": "t_salbei",
+  "s1": "hk_salbeiessig_ansetzen",
+  "s2": "hk_salbeiessig_seihen",
+  "s3": "hk_salbeiessig_fertig",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_salbeiessig": "hk_salbeiessig_fertig",
+  "q_hk_q_wunde": "hk_q_wunde"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "angewelkte Salbeiblätter"
+   ],
+   "t": "Die Blätter anwelken lassen und grob schneiden.",
+   "m": "Sie sind weich und etwas schlapp.",
+   "w": "Vormittags geschnitten duften sie am stärksten."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig auf den Salbei gießen"
+   ],
+   "t": "Ins Glas geben, mit Essig bedecken und ab und zu schütteln.",
+   "m": "Alle Blätter liegen unter dem Essig.",
+   "w": "Ein Deckel aus Kunststoff rostet nicht.",
+   "a": "Metalldeckel rosten am Essig."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist dunkler und duftet nach Salbei.",
+   "w": "Die Blätter darfst du ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Salbeiessig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Salbei aufkleben und das Datum von Hand eintragen. Dazu „verdünnen“.",
+   "m": "Datum und „verdünnen“ stehen auf dem Etikett.",
+   "w": "Ein Schuss auf eine Schüssel Wasser reicht.",
+   "a": "Nicht trinken."
+  }
+ ],
+ "zutaten": [
+  "Salbeiblätter",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Öl und Wasser",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Womit bedeckst du die Blätter?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  },
+  {
+   "f": "Wie kommt er auf die Haut?",
+   "o": [
+    {
+     "t": "verdünnt mit Wasser",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur brennt er."
+    }
+   ]
+  },
+  {
+   "f": "Die Haut ist wund. Was tust du?",
+   "o": [
+    {
+     "t": "den Essig weglassen",
+     "b": "q_salbeiessig",
+     "r": 1
+    },
+    {
+     "t": "den Essig darauf reiben",
+     "b": "q_hk_q_wunde",
+     "n": "Das brennt und reizt."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Jemand will den Salbeiessig trinken. Was sagst du?",
+  "o": [
+   {
+    "t": "Nein, er ist zum Waschen"
+   },
+   {
+    "t": "Ja, ein ganzes Glas",
+    "n": "Das bekommt nicht."
+   },
+   {
+    "t": "Nur in der Schwangerschaft",
+    "n": "Gerade dann nicht."
+   }
+  ]
+ },
+ "warum": "Der Essig braucht Zeit, um Duft und Stoffe aus den festen Blättern zu holen. Schütteln hilft dabei."
+}

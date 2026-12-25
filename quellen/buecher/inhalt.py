@@ -158,6 +158,7 @@ KOCH = [('Erste Handgriffe', [
 
 import hausmittel as HM
 import mischen as MI
+import essige as ES
 HEIL = [('Sammeln und Tee', [
  {'k': 'kamille', 'n': 'Kamillentee', 'img': 'kamillentee', 'bilder': ['kamille', 't_kamille', 'kamillentee'], 'w': {}, 'z': ['getrocknete Kamillenblüten', 'Wasser'], 's': ['Die Blüten in die Kanne geben', 'Mit sprudelnd kochendem Wasser übergießen', 'Zugedeckt ziehen lassen', 'Abseihen und warm trinken'], 'f': ['Salz', 'Essig', 'Zwiebel'], 'o': 'Deckel drauf, sonst fliegt das Beste mit dem Dampf davon.', 't': ['Bei Bauchgrimmen gab es bei uns zuerst einmal Kamillentee. Die Echte Kamille erkennst du daran, dass der gelbe Blütenboden innen hohl ist und die Blüte würzig duftet. Schneid eine der Länge nach durch und schau nach.', 'Etwa ein Teelöffel getrocknete Blüten kommt auf eine Tasse. Kochendes Wasser darüber, Deckel drauf, fünf bis zehn Minuten ziehen lassen. Unter dem Deckel bleiben die Duftstoffe im Tee, die sonst mit dem Dampf entwischen.', 'Man sagt auch heute noch: Bei leichtem Bauchweh und Blähungen darf man ihn trinken. Die Kamille gehört zu den Korbblütlern, wie Ringelblume und Gänseblümchen. Wer eine davon nicht verträgt, lässt sie stehen. Dauert das Bauchweh länger als eine Woche, gehst du zum Arzt.'], 'merk': ['Echte Kamille hat innen einen hohlen Blütenboden und duftet würzig.', 'Beim Ziehen bleibt der Deckel drauf, damit die Duftstoffe im Tee bleiben.', 'Wer Korbblütler nicht verträgt, trinkt keine Kamille.'], 'fragen': [['Woran erkennst du die Echte Kamille?', 'am hohlen Blütenboden und am würzigen Duft', 'an roten Blüten', 'an stacheligen Blättern'], ['Warum kommt ein Deckel auf den Tee?', 'Damit die Duftstoffe nicht mit dem Dampf davonfliegen.', 'Damit er schneller kalt wird.', 'Damit er süßer wird.'], ['Wer sollte Kamille weglassen?', 'wer Korbblütler nicht verträgt', 'wer gern wandert', 'wer Brot mag']]},
  {'k': 'minze', 'n': 'Pfefferminztee', 'img': 'pfefferminztee', 'bilder': ['pfefferminze', 't_pfefferminze', 'pfefferminztee'], 'w': {}, 'z': ['Pfefferminzblätter aus dem Garten', 'Wasser'], 's': ['Ein paar Zweige pflücken und abspülen', 'Die Blätter leicht zerzupfen', 'Mit sprudelnd kochendem Wasser übergießen', 'Zugedeckt ziehen lassen und abseihen'], 'f': ['Sahne', 'Mehl', 'Zwiebel'], 'o': 'Reib ein Blatt zwischen den Fingern, dann weißt du Bescheid.', 't': ['Die Pfefferminze hat einen vierkantigen Stängel, und wenn du ein Blatt reibst, riecht es scharf und kühl. Im Garten wandert sie gern, gib ihr einen eigenen Platz.', 'Die Zweige pflückst du am besten, bevor die Pflanze blüht. Blätter abspülen, leicht zerzupfen, damit der Duft herauskommt, mit kochendem Wasser übergießen und zugedeckt fünf bis zehn Minuten ziehen lassen.', 'Er wird bei Völlegefühl und Blähungen getrunken, das ist auch heute anerkannt, für Erwachsene und Kinder ab vier. Wer öfter Sodbrennen hat, dem kann die Minze es schlimmer machen. Wer Gallensteine hat, fragt vorher den Arzt. Sind die Beschwerden nach zwei Wochen noch da, gehst du hin.'], 'merk': ['Pfefferminze hat einen vierkantigen Stängel und riecht kühl.', 'Sie wird bei Völlegefühl und Blähungen getrunken.', 'Bei Sodbrennen kann sie es schlimmer machen.'], 'fragen': [['Wie fühlt sich der Stängel der Minze an?', 'vierkantig', 'hohl und rund', 'holzig wie ein Ast'], ['Wann trinkt man Pfefferminztee?', 'bei Völlegefühl und Blähungen', 'bei einem Knochenbruch', 'gegen Sonnenbrand'], ['Wer sollte vorsichtig sein?', 'wer oft Sodbrennen oder Gallensteine hat', 'wer viel läuft', 'wer früh aufsteht']]},
@@ -173,44 +174,7 @@ HEIL = [('Sammeln und Tee', [
  {'k': 'blueten', 'n': 'Blüten auf Papier trocknen', 'img': 't_ringelblume', 'bilder': ['ringelblume', 'blueten_papier', 't_ringelblume'], 'w': {}, 'z': ['Ringelblumen oder andere Blüten aus dem Garten', 'sauberes Papier'], 's': ['Offene Blüten am Vormittag pflücken', 'Kleine Tierchen herausschütteln', 'Einzeln nebeneinander auf Papier legen', 'Im Schatten trocknen und ab und zu wenden', 'Trocken und dunkel aufbewahren'], 'f': ['übereinander auftürmen', 'auf dem Heizofen rösten', 'mit Wasser besprühen'], 'o': 'Jede Blüte braucht ihren eigenen Platz.', 't': ['Blüten sind zart, die hängt man nicht auf, die bettet man. Pflück sie am späten Vormittag, wenn sie offen und trocken sind, und lass immer welche stehen, für die Bienen und für die Samen.', 'Schüttle die kleinen Tierchen vorsichtig heraus und leg die Blüten einzeln auf sauberes Papier, an einen schattigen Platz, wo die Luft hinkommt. Ab und zu wendest du sie. Übereinander würden sie schimmeln.', 'Nach drei bis sieben Tagen rascheln sie und fühlen sich wie Papier an. Dann kommen sie in ein dunkles, trockenes Glas oder eine Dose, mit Name und Datum. Nach einem Jahr ersetzt du sie durch neue.'], 'merk': ['Offene Blüten am Vormittag pflücken und welche stehen lassen.', 'Einzeln nebeneinander auf Papier in den Schatten.', 'Trocken, dunkel und höchstens ein Jahr aufheben.'], 'fragen': [['Wie legst du die Blüten hin?', 'einzeln nebeneinander', 'als dicken Haufen', 'in eine Tüte'], ['Warum lässt du welche stehen?', 'für die Bienen und die Samen', 'weil sie giftig werden', 'damit der Garten kahl wird'], ['Wie lange hebst du sie höchstens auf?', 'ein Jahr', 'zehn Jahre', 'einen Tag']]},
 ]), (MI.NAME, MI.STUFE),
  (HM.NAME, HM.STUFE),
- ('Öle und Essige', [
- r('ringeloel', 'Ringelblumenöl', 'ringelblume', {}, ['getrocknete Ringelblumenblüten', 'gutes Pflanzenöl', 'ein trockenes Schraubglas'],
-   ['Die Blüten ganz trocken ins Glas füllen', 'Mit Öl übergießen, bis alles bedeckt ist', 'Warm stellen und ab und zu schwenken', 'Nach einigen Wochen durch ein Tuch abseihen', 'Dunkel und kühl aufbewahren'],
-   ['nasse frische Blüten', 'Wasser dazu', 'in den Salat geben'], 'Zum Einreiben für raue Haut, nicht zum Essen. Ein Tropfen Wasser, und das ganze Glas verdirbt.'),
- r('rotoel', 'Rotöl aus Johanniskraut', 'rotoel', {}, ['blühendes Johanniskraut, angewelkt', 'Olivenöl', 'ein weites Glas'],
-   ['Blüten und Knospen an einem trockenen Tag pflücken', 'Anwelken lassen', 'Leicht zerdrücken und mit Öl bedecken', 'Wochenlang hell stehen lassen, bis es rot wird', 'Abseihen und dunkel lagern'],
-   ['die ganze Pflanze mit Wurzel', 'Wasser', 'Essig und Salz'], 'Rot wie Blut, dabei aus gelben Blüten. Halt ein Blatt gegen das Licht: Lauter helle Pünktchen, und die Knospe färbt dir die Finger rot, dann ist es das richtige. Nach dem Einreiben bleibst du aus der Sonne.'),
- r('lavendeloel', 'Lavendelöl', 'lavendel', {}, ['getrocknete Lavendelblüten', 'Pflanzenöl', 'ein Schraubglas'],
-   ['Die Blüten abstreifen', 'Ins trockene Glas füllen', 'Mit Öl bedecken', 'Warm stehen lassen und schwenken', 'Abseihen und beschriften'],
-   ['Spiritus zum Trinken', 'feuchte Blüten', 'Zucker'], 'Ein paar Tropfen an die Schläfen. Deine Uroma roch immer danach.'),
- r('kamilloel', 'Kamillenöl', 'kamille', {}, ['getrocknete Kamillenblüten', 'Pflanzenöl', 'ein Wasserbad'],
-   ['Blüten und Öl in eine Schüssel geben', 'Im Wasserbad sanft erwärmen', 'Lange warm halten, ohne dass es brutzelt', 'Durch ein Tuch abseihen', 'Dunkel aufbewahren'],
-   ['direkt auf der Herdflamme', 'Wasser ins Öl', 'kochend auf die Haut'], 'Wasserbad, nicht Flamme. Verbranntes Öl stinkt und taugt nichts.'),
- r('gaensoel', 'Gänseblümchenöl', 'gaensebluemchen', {}, ['getrocknete Gänseblümchen', 'Pflanzenöl', 'ein kleines Glas'],
-   ['Blüten von der ungedüngten Wiese pflücken', 'Gründlich trocknen', 'Mit Öl bedecken', 'Zwei bis vier Wochen ziehen lassen', 'Abseihen'],
-   ['klatschnasse Blüten', 'Waschmittel', 'Mehl'], 'Die Arnika der kleinen Leute, für blaue Flecken. Offene Wunden lässt du damit in Ruhe.'),
- r('arnikaoel', 'Arnikaöl', 'arnika', {}, ['getrocknete Arnikablüten aus der Apotheke', 'Pflanzenöl', 'ein Glas'],
-   ['Die gekauften Blüten ins Glas geben', 'Mit Öl bedecken', 'Dunkel und warm ziehen lassen', 'Abseihen', 'Groß mit „nur außen“ beschriften'],
-   ['Arnika auf der Bergwiese ausreißen', 'Tee daraus kochen', 'auf offene Haut streichen'], 'Nur außen, nie in den Mund. Wir kaufen die Blüten, die auf der Wiese stehen bleiben.'),
- r('kraeuteressig', 'Kräuteressig', 'kraeuteroel', {'baer': 1}, ['guter Apfelessig', 'Thymian', 'eine saubere Flasche'],
-   ['Die Kräuter waschen und gut trocknen', 'In die Flasche stecken', 'Mit Essig auffüllen, bis alles bedeckt ist', 'Einige Wochen ziehen lassen', 'Abseihen'],
-   ['mit Wasser verlängern', 'Kräuter herausschauen lassen', 'Backpulver dazu'], 'Was aus dem Essig herausschaut, schimmelt.'),
- r('salbeiessig', 'Salbeiessig', 'essigauszug', {}, ['Salbeiblätter', 'Apfelessig', 'ein Glas'],
-   ['Die Blätter anwelken lassen', 'Grob schneiden', 'Mit Essig bedecken', 'Ziehen lassen und ab und zu schütteln', 'Abseihen und verdünnt benutzen'],
-   ['unverdünnt trinken', 'Milch', 'Öl und Wasser'], 'Ein Schuss ins Waschwasser bei schwitziger Haut. Immer verdünnt.'),
- r('oxymel', 'Sauerhonig', 'honigglas', {}, ['Honig', 'Apfelessig', 'getrockneter Thymian', 'ein Glas'],
-   ['Thymian ins Glas geben', 'Honig und Essig verrühren', 'Darübergießen', 'Ein paar Wochen ziehen lassen und schütteln', 'Abseihen und löffelweise in Wasser nehmen'],
-   ['kochend heiß rühren', 'Salz bis zum Rand', 'für den Säugling'], 'Schon die alten Griechen mischten Honig mit Essig. Für Kinder unter einem Jahr ist er nichts.'),
- r('nesselessig', 'Brennnessel-Haarwasser', 'nessel_tee', {'nessel': 2}, ['Apfelessig', 'Wasser', 'eine Flasche'],
-   ['Brennnesseln mit Handschuhen schneiden', 'Mit Wasser aufkochen und ziehen lassen', 'Abseihen und abkühlen', 'Einen Schuss Essig dazu', 'Nach dem Waschen über den Kopf gießen'],
-   ['heiß auf den Kopf', 'Zucker', 'Speiseöl'], 'Deine Uroma hatte Zöpfe bis zum Gürtel und schwor darauf. Augen zu dabei.'),
- r('thymianoel', 'Thymianöl', 'thymian', {}, ['getrockneter Thymian', 'Pflanzenöl', 'ein Glas'],
-   ['Thymian rebeln', 'Ins trockene Glas geben', 'Mit Öl bedecken', 'Warm ziehen lassen', 'Abseihen und zum Einreiben nehmen'],
-   ['frisch und nass ansetzen', 'als Salatöl aufheben', 'Wasser'], 'Auf Brust und Rücken bei Husten. Bei ganz kleinen Kindern lassen wir es. Und in die Küche kommt es nicht.'),
- r('spitzoel', 'Spitzwegerichöl', 'spitzwegerich', {'spitzwegerich': 3}, ['Pflanzenöl', 'ein Tuch', 'ein Glas'],
-   ['Saubere Blätter pflücken', 'Auf dem Tuch ganz trocknen', 'Klein reiben', 'Mit Öl bedecken und ziehen lassen', 'Abseihen'],
-   ['nasse Blätter ins Öl', 'Blätter vom Straßenrand', 'Zucker'], 'Für die aufgeschürften Stellen drumherum. Erst richtig trocknen, sonst wird das Öl ranzig und trüb.'),
-])]
+ (ES.NAME, ES.STUFE)]
 
 # Stufe 5 des Kochbuchs: m = vom Markt (Preis in Talern, geschätzt), b = Bilder der Arbeitsschritte
 STUFE5 = ('Fisch und Fleisch', [

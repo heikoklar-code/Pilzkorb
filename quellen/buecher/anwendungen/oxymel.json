@@ -1,0 +1,146 @@
+{
+ "name": "Sauerhonig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Schon die alten Griechen mischten Honig mit Essig. Für Kinder unter einem Jahr ist er nichts.",
+ "lob": "Einen Löffel davon, und der Winter kann kommen.",
+ "bereit": {
+  "zutaten": "Honig, Apfelessig, getrockneter Thymian",
+  "geraete": "Schraubglas, Schüssel, Löffel, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_oxymel_fertig",
+  "bereit": "hk_oxymel_bereit",
+  "s0": "t_thymian",
+  "s1": "hk_oxymel_ansetzen",
+  "s2": "hk_oxymel_seihen",
+  "s3": "hk_oxymel_fertig",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch",
+  "q_klares_wasser": "klares_wasser",
+  "q_sauerhonig": "hk_oxymel_fertig",
+  "q_hk_oxymel_ansetzen": "hk_oxymel_ansetzen",
+  "q_topf": "topf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "getrockneter Thymian"
+   ],
+   "t": "Den getrockneten Thymian ins Glas geben.",
+   "m": "Er duftet kräftig.",
+   "w": "Reib ihn kurz zwischen den Fingern."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Honig und Essig darübergießen"
+   ],
+   "t": "Honig mit Essig verrühren, darübergießen und schütteln.",
+   "m": "Der Thymian ist ganz bedeckt.",
+   "w": "Kalt rühren, nicht kochen.",
+   "a": "Honig nicht erhitzen."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Er läuft langsam und dicklich durch.",
+   "w": "Hab Geduld, Honig trödelt."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Sauerhonig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Thymian aufkleben und das Datum von Hand eintragen.",
+   "m": "Auf dem Etikett steht das Datum, im Glas schwimmt nichts.",
+   "w": "Kühl aufbewahren.",
+   "a": "Nie für Kinder unter einem Jahr."
+  }
+ ],
+ "zutaten": [
+  "Honig",
+  "Apfelessig",
+  "getrockneter Thymian"
+ ],
+ "falsch": [
+  "Salz",
+  "kochend heißes Rühren",
+  "Milch"
+ ],
+ "fragen": [
+  {
+   "f": "Was verrührst du mit dem Honig?",
+   "o": [
+    {
+     "t": "Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt im Glas."
+    }
+   ]
+  },
+  {
+   "f": "Wie nimmst du ihn?",
+   "o": [
+    {
+     "t": "ein Löffel in Wasser",
+     "b": "q_klares_wasser",
+     "r": 1
+    },
+    {
+     "t": "die ganze Flasche",
+     "b": "q_sauerhonig",
+     "n": "Ein Löffel reicht."
+    }
+   ]
+  },
+  {
+   "f": "Wie verrührst du Honig und Essig?",
+   "o": [
+    {
+     "t": "kalt im Glas oder in der Schüssel",
+     "b": "q_hk_oxymel_ansetzen",
+     "r": 1
+    },
+    {
+     "t": "kochend auf dem Herd",
+     "b": "q_topf",
+     "n": "Starke Hitze schadet dem Honig."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Jemand bekommt beim Husten schlecht Luft. Was tust du?",
+  "o": [
+   {
+    "t": "Sofort ärztliche Hilfe holen"
+   },
+   {
+    "t": "Mehr Sauerhonig geben",
+    "n": "Das hilft bei Luftnot nicht."
+   },
+   {
+    "t": "Bis morgen warten",
+    "n": "Luftnot kann nicht warten."
+   }
+  ]
+ },
+ "warum": "Der zähe Honig nimmt den Thymian nur langsam an. Erhitzen wäre schade um ihn, also warten wir."
+}

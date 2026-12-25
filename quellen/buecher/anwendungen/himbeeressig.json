@@ -1,0 +1,146 @@
+{
+ "name": "Himbeeressig",
+ "dauer": "Zwei Wochen ziehen lassen",
+ "oma": "Ein Löffel davon ins kalte Wasser, das hat an heißen Tagen und am Krankenbett gutgetan.",
+ "lob": "Rot wie im Sommer. Das Glas Wasser schmeckt gleich besser.",
+ "bereit": {
+  "zutaten": "Himbeeren, Apfelessig, etwas Honig",
+  "geraete": "Schraubglas, Sieb, sauberes Tuch, Schüssel, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_himbeeressig_fertig",
+  "bereit": "hk_himbeeressig_bereit",
+  "s0": "himb",
+  "s1": "hk_himbeeressig_ansetzen",
+  "s2": "hk_himbeeressig_seihen",
+  "s3": "hk_himbeeressig_fertig",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hk_q_fieber": "hk_q_fieber"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "Himbeeren am Strauch"
+   ],
+   "t": "Reife Himbeeren pflücken und verlesen.",
+   "m": "Keine Beere ist matschig oder schimmlig.",
+   "w": "Früh am Tag gepflückt sind sie am festesten."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über die Beeren"
+   ],
+   "t": "Ins Glas geben und mit Essig bedecken.",
+   "m": "Alle Beeren liegen unter dem Essig.",
+   "w": "Ein Deckel aus Kunststoff rostet nicht.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist leuchtend rot.",
+   "w": "Nicht zu fest drücken, sonst wird er trüb."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Himbeeressig"
+   ],
+   "t": "Süßen, in eine saubere Flasche füllen, das Etikett mit Himbeere aufkleben und das Datum von Hand eintragen.",
+   "m": "Er duftet nach Himbeeren.",
+   "w": "Ein Löffel auf ein Glas Wasser.",
+   "a": "Immer verdünnt trinken."
+  }
+ ],
+ "zutaten": [
+  "Himbeeren",
+  "Apfelessig",
+  "Honig"
+ ],
+ "falsch": [
+  "Salz",
+  "Speiseöl",
+  "schimmlige Beeren"
+ ],
+ "fragen": [
+  {
+   "f": "Womit bedeckst du die Beeren?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  },
+  {
+   "f": "Wie trinkst du ihn?",
+   "o": [
+    {
+     "t": "verdünnt im Wasserglas",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur ist er viel zu scharf."
+    }
+   ]
+  },
+  {
+   "f": "Jemand hat hohes Fieber. Was tust du?",
+   "o": [
+    {
+     "t": "den Arzt fragen",
+     "b": "q_hk_q_arzt",
+     "r": 1
+    },
+    {
+     "t": "nur Himbeerwasser geben",
+     "b": "q_hk_q_fieber",
+     "n": "Das reicht bei hohem Fieber nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Darf ein Baby Himbeeressig mit Honig bekommen?",
+  "o": [
+   {
+    "t": "Nein, Honig nie unter einem Jahr"
+   },
+   {
+    "t": "Ja, ganz viel",
+    "n": "Honig kann dem Baby schaden."
+   },
+   {
+    "t": "Ja, pur",
+    "n": "Weder Essig pur noch Honig."
+   }
+  ]
+ },
+ "warum": "Der Essig zieht Farbe und Duft aus den Beeren. Kühl und dunkel bleibt beides am schönsten."
+}

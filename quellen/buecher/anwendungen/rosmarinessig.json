@@ -1,0 +1,145 @@
+{
+ "name": "Rosmarinessig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Morgens ein Schuss davon ins Waschwasser, und man war wach.",
+ "lob": "Da werden sogar Opas Beine wieder munter.",
+ "bereit": {
+  "zutaten": "Rosmarinzweige, Apfelessig",
+  "geraete": "Schraubglas, Schere, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_rosmarinessig_fertig",
+  "bereit": "hk_rosmarinessig_bereit",
+  "s0": "rosmarin",
+  "s1": "hk_rosmarinessig_ansetzen",
+  "s2": "hk_rosmarinessig_seihen",
+  "s3": "hk_rosmarinessig_fertig",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_hk_rosmarinessig_fertig": "hk_rosmarinessig_fertig",
+  "q_hk_q_wunde": "hk_q_wunde",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "Rosmarinzweige"
+   ],
+   "t": "Die Zweige schneiden, waschen und gut trocknen.",
+   "m": "Sie sind ganz trocken.",
+   "w": "Vormittags duftet er am stärksten."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über den Rosmarin"
+   ],
+   "t": "Ins Glas geben und mit Essig bedecken.",
+   "m": "Keine Spitze schaut heraus.",
+   "w": "Ab und zu schütteln.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Er duftet würzig.",
+   "w": "Die Zweige darfst du ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Rosmarinessig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Rosmarin aufkleben und das Datum von Hand eintragen.",
+   "m": "„Verdünnen“ steht auf dem Etikett.",
+   "w": "Ein Schuss auf eine Schüssel Wasser.",
+   "a": "Nicht trinken."
+  }
+ ],
+ "zutaten": [
+  "Rosmarin",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Speiseöl",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Wie kommt er auf die Haut?",
+   "o": [
+    {
+     "t": "verdünnt mit Wasser",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur brennt er."
+    }
+   ]
+  },
+  {
+   "f": "Die Haut ist wund. Was tust du?",
+   "o": [
+    {
+     "t": "den Essig weglassen",
+     "b": "q_hk_rosmarinessig_fertig",
+     "r": 1
+    },
+    {
+     "t": "darauf reiben",
+     "b": "q_hk_q_wunde",
+     "n": "Das brennt und reizt."
+    }
+   ]
+  },
+  {
+   "f": "Womit bedeckst du die Zweige?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Eine werdende Mutter möchte damit baden. Was sagst du?",
+  "o": [
+   {
+    "t": "Lieber lassen, in der Schwangerschaft nicht"
+   },
+   {
+    "t": "Ja, je mehr desto besser",
+    "n": "Gerade dann nicht."
+   },
+   {
+    "t": "Ja, pur auf die Haut",
+    "n": "Pur schon gar nicht."
+   }
+  ]
+ },
+ "warum": "Der Essig holt den Duft aus den harten Nadeln. Das dauert, darum braucht es Wochen."
+}

@@ -1,0 +1,144 @@
+{
+ "name": "Lavendelessig",
+ "dauer": "Zwei bis drei Wochen ziehen lassen",
+ "oma": "Ein kühles Tuch mit Lavendel auf der Stirn, und das Zimmer roch nach Sommer.",
+ "lob": "Das duftet wie im Garten am Zaun.",
+ "bereit": {
+  "zutaten": "getrocknete Lavendelblüten, Apfelessig",
+  "geraete": "Schraubglas, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_lavendelessig_fertig",
+  "bereit": "hk_lavendelessig_bereit",
+  "s0": "t_lavendel",
+  "s1": "hk_lavendelessig_ansetzen",
+  "s2": "hk_lavendelessig_seihen",
+  "s3": "hk_lavendelessig_fertig",
+  "q_hk_q_umschlag": "hk_q_umschlag",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch",
+  "q_hk_q_notruf": "hk_q_notruf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "getrockneter Lavendel"
+   ],
+   "t": "Die Blüten an der Luft trocknen.",
+   "m": "Sie rascheln zwischen den Fingern.",
+   "w": "Im Schatten bleibt die Farbe schön."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über den Lavendel"
+   ],
+   "t": "Ins Glas geben und mit Essig bedecken.",
+   "m": "Alle Blüten liegen unter dem Essig.",
+   "w": "Ab und zu schütteln.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei bis drei Wochen durch ein Tuch abseihen.",
+   "m": "Er ist rötlich violett und duftet.",
+   "w": "Sorgfältig seihen, die Blüten sind klein."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Lavendelessig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Lavendel aufkleben und das Datum von Hand eintragen.",
+   "m": "„Verdünnen“ steht auf dem Etikett.",
+   "w": "Ein Schuss in kühles Wasser reicht.",
+   "a": "Nicht in die Augen."
+  }
+ ],
+ "zutaten": [
+  "Lavendelblüten",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Speiseöl",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Wie machst du den Umschlag?",
+   "o": [
+    {
+     "t": "Tuch in verdünnten Essig",
+     "b": "q_hk_q_umschlag",
+     "r": 1
+    },
+    {
+     "t": "Essig pur in die Augen",
+     "b": "q_hk_q_pur",
+     "n": "Das brennt sehr."
+    }
+   ]
+  },
+  {
+   "f": "Womit bedeckst du die Blüten?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  },
+  {
+   "f": "Das Kopfweh kommt plötzlich und sehr stark. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt oder den Notruf rufen",
+     "b": "q_hk_q_notruf",
+     "r": 1
+    },
+    {
+     "t": "nur ein Tuch auflegen",
+     "b": "q_hk_q_umschlag",
+     "n": "Das kann etwas Ernstes sein."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Der Essig soll in die Augen? Was sagst du?",
+  "o": [
+   {
+    "t": "Nein, die Augen bleiben zu"
+   },
+   {
+    "t": "Ja, das klärt den Blick",
+    "n": "Das brennt und schadet."
+   },
+   {
+    "t": "Ja, aber nur pur",
+    "n": "Pur erst recht nicht."
+   }
+  ]
+ },
+ "warum": "Kühle und Duft tun dem Kopf wohl. Der Essig nimmt den Duft aus den Blüten mit."
+}

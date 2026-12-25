@@ -1,0 +1,146 @@
+{
+ "name": "Apfelessig selbst ansetzen",
+ "dauer": "Etwa zwei Monate",
+ "oma": "Aus Schalen und Gehäusen wird noch etwas Gutes. Bei uns kam nichts auf den Mist, was man brauchen konnte.",
+ "lob": "Aus Resten ist Essig geworden. So war das früher.",
+ "bereit": {
+  "zutaten": "Äpfel oder Apfelreste, Wasser, Zucker",
+  "geraete": "großes Glas, Messer, Brett, Tuch mit Gummiband, Löffel, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_apfelessig_fertig",
+  "bereit": "hk_apfelessig_bereit",
+  "s0": "hk_apfelessig_schneiden",
+  "s1": "hk_apfelessig_ansetzen",
+  "s2": "hk_apfelessig_seihen",
+  "s3": "hk_apfelessig_fertig",
+  "q_z_aepfel": "z_aepfel",
+  "q_hk_q_faulapfel": "hk_q_faulapfel",
+  "q_hk_apfelessig_ansetzen": "hk_apfelessig_ansetzen",
+  "q_hk_apfelessig_fertig": "hk_apfelessig_fertig",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_sonne": "hk_q_sonne"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "geschnittene Äpfel"
+   ],
+   "t": "Die Äpfel waschen und klein schneiden.",
+   "m": "Keine Stelle ist faul.",
+   "w": "Schalen und Gehäuse gehen auch."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Apfelstücke unter Wasser"
+   ],
+   "t": "Ins Glas geben, Zucker und Wasser dazu, Tuch darüber und täglich umrühren.",
+   "m": "Es blubbert und riecht leicht nach Most.",
+   "w": "Das Wasser steht gut über den Stücken.",
+   "a": "Nicht fest verschrauben."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Wenn die Stücke sinken und es sauer riecht, durch ein Tuch abseihen und ruhen lassen.",
+   "m": "Obenauf wächst die Essigmutter.",
+   "w": "Geduld: vier bis sechs Wochen.",
+   "a": "Pelziger Schimmel: alles weg."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Apfelessig"
+   ],
+   "t": "In saubere Flaschen füllen, das Etikett mit Apfel aufkleben und das Datum von Hand eintragen.",
+   "m": "Er schmeckt klar sauer und riecht nach Apfel.",
+   "w": "Kühl und dunkel aufheben."
+  }
+ ],
+ "zutaten": [
+  "Äpfel",
+  "Wasser",
+  "Zucker"
+ ],
+ "falsch": [
+  "Salz",
+  "faule Äpfel",
+  "Speiseöl"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Äpfel nimmst du?",
+   "o": [
+    {
+     "t": "gesunde, ungespritzte Äpfel oder Reste",
+     "b": "q_z_aepfel",
+     "r": 1
+    },
+    {
+     "t": "faule Äpfel vom Boden",
+     "b": "q_hk_q_faulapfel",
+     "n": "Faulstellen bringen Schimmel."
+    }
+   ]
+  },
+  {
+   "f": "Wie deckst du das Glas zu?",
+   "o": [
+    {
+     "t": "mit einem Tuch",
+     "b": "q_hk_apfelessig_ansetzen",
+     "r": 1
+    },
+    {
+     "t": "mit festem Schraubdeckel",
+     "b": "q_hk_apfelessig_fertig",
+     "n": "Ohne Luft wird kein Essig."
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit dem Essig danach?",
+   "o": [
+    {
+     "t": "kühl und dunkel aufheben",
+     "b": "q_hk_q_schatten",
+     "r": 1
+    },
+    {
+     "t": "in die pralle Sonne stellen",
+     "b": "q_hk_q_sonne",
+     "n": "Licht und Wärme tun ihm nicht gut."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Obenauf wächst grüner, pelziger Belag. Was tust du?",
+  "o": [
+   {
+    "t": "Alles wegwerfen"
+   },
+   {
+    "t": "Nur abschöpfen",
+    "n": "Schimmel sitzt auch tiefer."
+   },
+   {
+    "t": "Trinken, das ist die Essigmutter",
+    "n": "Die Essigmutter ist glatt, nie pelzig."
+   }
+  ]
+ },
+ "warum": "Erst macht die Hefe aus dem Zucker Alkohol, dann machen Essigbakterien daraus Essig. Dafür brauchen sie Luft."
+}

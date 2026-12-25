@@ -135,3 +135,6 @@ Zuletzt geändert: 24.12.2026
 ## 25.12.2026 abends
 - Neue Hof- und Wiesenbilder, Nahansichten und vier Motive übernommen (Zweig claude/project-thread-wxjywq 006d59f, von Heiko freigegeben). Noch in keinem Paket.
 - Haustee verlangt keine Brennnessel mehr (Wunsch Heiko).
+
+## Heilkunde Stufe 4 „Essige“ im Spiel (25.12.2026, von Heiko mit „einbauen“)
+- 12 Essige ersetzen „Öle und Essige“ (`quellen/buecher/essige.py`); die 8 Öle sind weg. Wer früher Öle gemacht hat, behält den Fortschritt. Damit sind Heilkunde Stufe 1 bis 5 eingebaut. Noch in keinem Paket.
