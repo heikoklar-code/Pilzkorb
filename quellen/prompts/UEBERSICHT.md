@@ -373,3 +373,5 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 
 ## Serie 360: Hof, Kräuterwiese, Angel-Pose (bestellt 25.12.: batch_6b2e8ca0a03c81909071e073d4c05233, nicht noch einmal bestellen; große Bilder mittlere Qualität)
 14 Bilder Herbst und Kleinteile. Danach 27 Jahreszeiten-Fassungen (Winter, Frühling, Sommer) aus den Herbstbildern. Keine Artbilder.
+
+Serie353 am 25.12. von Heiko freigegeben und bestellt: batch_6b2e975d9b9c8190bce536d222ef2cfb (nicht noch einmal bestellen).

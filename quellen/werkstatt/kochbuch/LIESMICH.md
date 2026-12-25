@@ -172,3 +172,5 @@ Serie351 (7 Bilder) am 25.12. auf Heikos Anweisung bestellt: batch_6b2e46e1c3888
 Serie351 abgeholt, alle 7 gut und eingesetzt. Alle Karten sind bebildert, Heiko kontrolliert mit /mnt/project-files/kochbuch/Handgriff_Karten_alle.html.
 
 Stand 25.12. abends: Heiko hat die Karten geprüft. Alle bis auf 32_apfel, 39_filetieren, 74_rueckenflosse, 81_strudel_rollen an den Einbau-Strang gegeben. Neuer Prompt Serie353 (8 Bilder) liegt bei Heiko zur Kontrolle, bestellen erst nach seinem Ja.
+
+Serie353 (8 Bilder) am 25.12. von Heiko mit "absenden als Sammelauftrag" freigegeben und bestellt: batch_6b2e975d9b9c8190bce536d222ef2cfb (nicht noch einmal bestellen).
