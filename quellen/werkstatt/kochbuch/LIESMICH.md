@@ -148,3 +148,5 @@ Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
 Stand 25.12.: Serie 280 bis 283 abgeholt und angesehen, 79 Bilder in `motive/`, 13 falsch. Ersatz `quellen/prompts/Serie285_Prompt.txt`, erst nach Heikos Freigabe bestellen.
 
 Stand 25.12.: Bildbeschreibungen Paket 2 geschärft (jede Karte beschreibt Gefäß, Lebensmittel und Zustand in allen vier Bildern gleich) und bestellt, zusammen mit `hg_puerieren_1` und `hg_sosse_3` aus Paket 1: batch_6b2dfcc39e5c819096ef12553ec6c352 (142 Bilder, Ordner /mnt/project-files/kochbuch/bilder/Serie260-269, nicht noch einmal bestellen).
+
+Stand 25.12.: Sammelauftrag abgeholt und angesehen, 119 Bilder in `motive/` und `img/motive/`, 23 falsch. Ersatz `quellen/prompts/Serie270_Prompt.txt`, erst nach Heikos Freigabe bestellen. Karten 30 bis 64 noch nicht im Spiel.
