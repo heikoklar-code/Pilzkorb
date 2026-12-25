@@ -16,3 +16,12 @@ Text, Merksätze, Fragen: `zusatz.py`. Durchspielen: `muster/anwendungen/tramete
 - https://www.herbalreality.com/herb/turkey-tail/ (China und Japan, Abkochung, Vorsicht bei Pilzallergie und Autoimmunleiden)
 - https://www.mskcc.org/cancer-care/patient-education/herbs/coriolus-versicolor (dunkler Stuhl und Nägel, Schwangerschaft, Wechselwirkungen)
 - Studienlage: `quellen/wissen/schmetterlingstramete.md`, Stufe 5 und 6
+
+## Vorgaben für die Zusatz-Stränge (25.12.2026, Heiko: „Ja, in eigenen Strängen“)
+Gruppen: A Kräuter und Früchte (14), B Pilze und Bäume (5, die Tramete steht schon), C giftige Arten (8). Namen in `VORGEMERKT.md`, Liste in `/mnt/project-files/heilkunde/Abgleich_Naturkunde_Heilkunde.md`.
+- Vorlage: `zusatz.py` und `muster/anwendungen/tramete.json`; außerdem die „Vorgaben für Stufe 1 bis 4“ in `LIESMICH.md`. Eigene Dateien je Gruppe (`zusatz_a.py` usw.), `index.html` nicht ändern.
+- Keine Öle. Zwiebelsirup und Ähnliches nur, wie Heiko es vorgegeben hat.
+- Altes Wissen fördern, sorgfältig und tief recherchieren (auch Hildegard, `hildegard.md`). Keine überbordenden Warnungen: nur, wo wirklich etwas passieren kann, und dann erklären, wie man es richtig macht. Keine Heilversprechen.
+- Gruppe C: nur erzählender Text, keine Anleitung, kein Durchspielen.
+- Schlüsselblume: wild nicht sammeln.
+- Bilder: vorhandene zuerst; fehlende sammeln, dann eine einzige Bestellung je Gruppe, erst nach Heikos Ja.
