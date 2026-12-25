@@ -153,3 +153,4 @@ Zuletzt geändert: 24.12.2026
 - 25.12.: Ursache für Heikos verlorene Kochbuch-Häkchen: spielstand.php machte aus leeren {} ein [] (Geräte-Abgleich), Einträge darin wurden nicht gespeichert. Behoben in spielstand.php und index.html (heil()). Noch in keinem Paket (R55 nötig, Basis 02ce0ae oder 2df6e5f falls R54 oben).
 - 25.12. (Paket r55, Änderungen seit 02ce0ae): wie r54 plus Schutz gegen altes Fenster und Abgleich-Fehler behoben (spielstand.php). Wenn Heiko bestätigt: ab dem Commit „R55“ packen.
 - 25.12.: R55 läuft auf wissenshof.de (von Heiko bestätigt). Nächstes Paket ab c9d50aa packen.
+- 25.12. (Liste Heiko 21:22): Insektenhotel/Trockenrahmen umgesetzt; Holunderblüten (Mai/Juni, Hecke auf der Wiese) als Zutat der Hollerküchle; „in diesem Wald“; Eier und Milch als echte Zutaten (Lager, Marktstand); Funde auf der Wiese heller unterlegt und größer; Vogelstimmen „sicher im Ohr“ (Strang-Zulieferung). Noch in keinem Paket.
