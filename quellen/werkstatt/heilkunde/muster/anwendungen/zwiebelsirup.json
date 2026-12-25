@@ -1,23 +1,25 @@
 {
  "name": "Zwiebelsirup",
  "dauer": "Etwa 15 Minuten Arbeit, dann 3 bis 4 Stunden ziehen lassen",
- "oma": "Die Zwiebel arbeitet für uns, wir müssen nur warten.",
+ "oma": "Wer hustet, schneidet die Zwiebeln selbst. Das ist schon die halbe Wirkung.",
  "lob": "Jetzt weißt du, was deine Oma an Winterabenden gemacht hat.",
  "bereit": {
-  "zutaten": "Zwiebeln, Zucker oder Honig, ein Schraubglas mit Deckel",
-  "geraete": "Schneidebrett, Messer, Löffel, Schraubglas mit Deckel, kleines Sieb"
+  "zutaten": "vier bis fünf große Zwiebeln, Zucker oder Honig, ein großes Schraubglas (etwa 1 Liter), ein zweites, sauberes Schraubglas für den Saft",
+  "geraete": "Schneidebrett, Messer, Löffel, großes Schraubglas (etwa 1 Liter), Sieb, zweites sauberes Schraubglas"
  },
  "schritte": [
   {
    "b": [
+    "hk3_zwiebel_patient",
     "g_zwiebel_wuerfeln"
    ],
    "was": [
-    "Zwiebel wird gewürfelt"
+    "der Kranke schneidet selbst",
+    "Zwiebelwürfel"
    ],
-   "t": "Die Zwiebeln schälen und in kleine Würfel schneiden.",
+   "t": "Vier bis fünf große Zwiebeln schälen und würfeln, am besten schneidet sie der Kranke selbst.",
    "m": "Die Würfel sind etwa so klein wie Erbsen.",
-   "w": "Je kleiner, desto mehr Saft kommt heraus.",
+   "w": "Die tränenden Augen und die laufende Nase gehören dazu, das ist schon die halbe Wirkung.",
    "a": "Halte die Finger beim Schneiden eingerollt.",
    "hg": 1
   },
@@ -34,7 +36,7 @@
   },
   {
    "b": [
-    "zwiebelsirup"
+    "hk3_sirup_saft"
    ],
    "was": [
     "Saft steht im Glas"
@@ -45,12 +47,12 @@
   },
   {
    "b": [
-    "haarsieb"
+    "hk3_sirup_abgiessen"
    ],
    "was": [
-    "durch ein Sieb gießen"
+    "vom großen Glas durch das Sieb in ein neues Glas"
    ],
-   "t": "Den Saft durch ein Sieb in ein kleines Glas gießen und kühl stellen.",
+   "t": "Das große Glas langsam über das Sieb kippen, der Saft läuft in das neue Schraubglas. Zudrehen und kühl stellen.",
    "m": "Im Glas ist nur Saft, keine Würfel.",
    "w": "In ein, zwei Tagen aufbrauchen. Riecht er vergoren, kommt er weg.",
    "a": "Mit Honig nie für Kinder unter einem Jahr."
@@ -71,9 +73,10 @@
   ]
  },
  "zutaten": [
-  "Zwiebeln",
+  "vier bis fünf große Zwiebeln",
   "Zucker oder Honig",
-  "ein Schraubglas mit Deckel"
+  "ein großes Schraubglas (etwa 1 Liter)",
+  "ein zweites, sauberes Schraubglas für den Saft"
  ],
  "falsch": [
   "Spülmittel",
@@ -107,7 +110,7 @@
     {
      "t": "zudecken und warten",
      "r": 1,
-     "b": "zwiebelsirup"
+     "b": "hk3_zwiebel_schichten"
     },
     {
      "t": "auf dem Herd scharf braten",
@@ -155,17 +158,19 @@
  },
  "warum": "Der Zucker zieht den Saft nur langsam aus den Zwiebelzellen. Nach ein paar Stunden ist genug da. Schneller geht es nicht ohne Kochen.",
  "bilder": {
-  "fertig": "zwiebelsirup",
+  "fertig": "hk3_sirup_fertig",
   "bereit": "hk3_zwiebelsirup_bereit",
+  "hk3_zwiebel_patient": "hk3_zwiebel_patient",
   "g_zwiebel_wuerfeln": "g_zwiebel_wuerfeln",
   "hk3_zwiebel_schichten": "hk3_zwiebel_schichten",
-  "zwiebelsirup": "zwiebelsirup",
-  "haarsieb": "haarsieb",
+  "hk3_sirup_saft": "hk3_sirup_saft",
+  "hk3_sirup_abgiessen": "hk3_sirup_abgiessen",
   "z_zwiebel": "z_zwiebel",
   "honigglas": "honigglas",
   "z_essig": "z_essig",
   "z_salz": "z_salz",
   "g_anbraten": "g_anbraten",
+  "haarsieb": "haarsieb",
   "hk_q_kuehlschrank": "hk_q_kuehlschrank",
   "hk_q_sonne": "hk_q_sonne"
  }

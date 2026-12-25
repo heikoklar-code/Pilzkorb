@@ -24,3 +24,5 @@
 - Haferstroh: https://www.altmeyers.org/de/naturheilkunde/avenae-stramentum-22826
 
 **Ohne eigene Quelle, vorsichtshalber so geschrieben:** Haltbarkeit der Sirupe, Koch- und Ziehzeit beim Haferstroh, Backofen 100 Grad beim Kissen, Milcheiweiß beim Quark, Zuckerkrankheit beim Fußbad und Kartoffelwickel.
+
+**Nach Heikos Durchsicht (25.12.):** Zwiebelsirup-Bilder neu in `Serie321_Prompt.txt` (nicht bestellt, Sammelbestellung; weitere Funde aus der Durchsicht vorher sammeln).

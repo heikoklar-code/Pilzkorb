@@ -343,3 +343,6 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 
 ## Serie 320 (25.12.2026)
 12 fertige Gläser Heilkunde Stufe 4 (`hk_*_fertig`), abgeseiht, mit Etikett und Datumszeile. Keine Artbilder. Vom Nutzer freigegeben, bestellt: batch_6b2e216459548190a2edd3a521b97f7c (nicht noch einmal bestellen).
+
+## Serie 321 (25.12.2026)
+6 Bilder Zwiebelsirup (Heilkunde Stufe 3, einheitliches Schraubglas). Keine Artbilder. Für die Sammelbestellung, noch nicht bestellt.
