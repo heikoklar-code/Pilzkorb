@@ -108,3 +108,4 @@ Zuletzt geändert: 24.12.2026
 
 ## Heilkunde Pilze und Bäume (25.12.2026, noch in keinem Paket)
 - Zusatz B: Birkenporlingsud, Judasohr-Gurgelmilch, Lärchenharzsalbe, Erlenrinden-Gurgelsud, Faulbaumrinden-Tee (`quellen/buecher/pilze_baeume.py`), alle durchgespielt.
+- Nachtrag Wacholderbeere (`zusatz_a2.py`, Bilder Serie354): von Heiko am 25.12. freigegeben („Bilder bestellen und einbauen“), an den Einbau-Strang übergeben.

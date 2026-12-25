@@ -9,7 +9,7 @@
  },
  "bilder": {
   "fertig": "hka_ampfer_suppe",
-  "bereit": "sauerampfer",
+  "bereit": "hka_ampfer_bereit",
   "hka_ampfer_kochen": "hka_ampfer_kochen",
   "q_sauerampfer": "sauerampfer",
   "q_hka_ampfer_kochen": "hka_ampfer_kochen",

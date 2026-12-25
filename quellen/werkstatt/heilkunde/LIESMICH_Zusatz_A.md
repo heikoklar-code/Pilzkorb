@@ -18,7 +18,7 @@ Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, 
 
 ## Nachtrag: Wacholderbeere (25.12.2026, nach Heikos Ja)
 **Fertig geschrieben, noch nicht im Spiel:** `zusatz_a2.py` (Text, Merksätze, Fragen), `muster/anwendungen/wacholderbeere.json` (Durchspielen). Die 14 anderen sind schon eingebaut, nur dieser Eintrag ist neu.
-**Es fehlen 3 Bilder** (für die nächste Sammelbestellung, niedrige Qualität, noch nicht bestellt; vorhanden sind `z_wacholder`, `hk_teekanne_zu`):
+**Bilder sind da** (Serie354, `batch_6b2e9790beec8190b47c62ef778f7483`, alle 4 geprüft, in `img/motive/`; auch hka_ampfer_bereit, jetzt in `sauerampfer.json`). Früher fehlten (für die nächste Sammelbestellung, niedrige Qualität, noch nicht bestellt; vorhanden sind `z_wacholder`, `hk_teekanne_zu`):
 - hka_wacholder_bereit: Holzbrett mit kleiner Schale dunkler Wacholderbeeren, grauem Steinmörser, weißer Porzellan-Teekanne mit Deckel, kleinem Metallsieb, weißer Tasse, Teelöffel und Kupferkessel
 - hka_wacholder_moersern: grauer Steinmörser mit Stößel, darin blauschwarze Wacholderbeeren, angedrückt und aufgebrochen, ganze Beeren noch erkennbar
 - hka_wacholder_seihen: weiße Porzellan-Teekanne gießt durch ein kleines Metallsieb mit angedrückten dunklen Wacholderbeeren blass gelblichen Tee in eine weiße Tasse
