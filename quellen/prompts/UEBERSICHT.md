@@ -333,3 +333,5 @@ Sammelliste Ersatzbilder, bisher `hg_nuesse_hacken_2` (Anklopfen statt Andrücke
 Serie 271, dazu gesammelt (25.12.): `hg_schuppen_3` (Messerrücken statt Schneide). Noch nicht bestellt.
 
 Serie 271, dazu gesammelt (25.12.): `hg_schuppen_4` (Hand am Fischmaul). Noch nicht bestellt.
+
+Serie 271, dazu gesammelt (25.12.): `hg_anwelken_2`, `hg_nuesse_hacken_4`, `hg_filetieren_2`. Zusammen 6 Bilder, noch nicht bestellt.

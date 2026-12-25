@@ -154,3 +154,5 @@ Stand 25.12.: Sammelauftrag abgeholt und angesehen, 119 Bilder in `motive/` und 
 Serie270 (23 Ersatzbilder) am 25.12. von Heiko freigegeben und bestellt: batch_6b2e01bebdfc819091321ceaac25e76b (nicht noch einmal bestellen).
 
 Stand 25.12.: Serie 285 abgeholt und angesehen. Alle 92 Bilder von Paket 3 liegen in `motive/`, die 23 Karten sind vollstaendig. Noch nicht im Spiel (Einbau-Strang).
+
+Stand 25.12.: Serie270 abgeholt und angesehen (22 übernommen). Offen: 6 Ersatzbilder gesammelt in `quellen/prompts/Serie271_Prompt.txt`, nicht bestellt.
