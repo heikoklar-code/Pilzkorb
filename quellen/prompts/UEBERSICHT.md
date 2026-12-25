@@ -277,7 +277,7 @@ Kochbuch Handgriff-Karten: 8 Ersatzbilder zu Serie 251 bis 255 (falsch oder gef√
 Ersatz f√ºr `hk_q_wunde` aus Serie 167 (vom Sicherheitsfilter abgelehnt).
 
 ## Serie 280 bis 283 (24.12.2026)
-Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Keine Artbilder. Am 25.12. freigegeben und bestellt (nicht noch einmal bestellen): Serie280 batch_6b2df6ea70bc819095ba34397e666f79, Serie281 batch_6b2df6eb4a288190b432d76d5c691dfb, Serie282 batch_6b2df6ec2d28819084cd97a793fd36dd, Serie283 batch_6b2df6ed4c848190bdbeff766c08a80c.
 
 ## Serie 284 (24.12.2026)
 - Heilkunde Stufe 1: 42 Bilder zum Teekochen, Sammeln und Trocknen (`Serie284_Prompt.txt`), noch nicht bestellt. Neue Art: Zwergholunder (nur Bild).
