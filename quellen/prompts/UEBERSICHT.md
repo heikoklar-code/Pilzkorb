@@ -342,4 +342,4 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 2 Ersatzbilder `hg_schuppen_3`, `hg_nuesse_hacken_4` (ohne Schneide). Noch nicht bestellt.
 
 ## Serie 320 (25.12.2026)
-12 fertige Gläser Heilkunde Stufe 4 (`hk_*_fertig`), abgeseiht, mit Etikett und Datumszeile. Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+12 fertige Gläser Heilkunde Stufe 4 (`hk_*_fertig`), abgeseiht, mit Etikett und Datumszeile. Keine Artbilder. Vom Nutzer freigegeben, bestellt: batch_6b2e216459548190a2edd3a521b97f7c (nicht noch einmal bestellen).
