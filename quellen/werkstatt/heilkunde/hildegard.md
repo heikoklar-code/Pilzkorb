@@ -2,6 +2,11 @@
 
 Aus deutscher Übersetzung zusammengefasst, nicht gegen das Latein geprüft. Keine Anleitungen für Giftpflanzen.
 
+## Lungenkraut
+- Früher: Kalt und etwas trocken, sonst nicht besonders nützlich. Aber bei geschwollener Lunge, starkem Husten und Atemnot: in Wein kochen und mehrmals nüchtern nehmen. Schafe werden davon gesund und geben viel Milch.
+- Heute bekannt: Volksheilkunde: Tee und Gurgeln bei Husten und Heiserkeit. Eine Wirkung ist nicht belegt (Kommission E).
+- Darauf achten: Kann leberschädliche Stoffe enthalten: nicht über längere Zeit, nicht in Schwangerschaft, Stillzeit, für Kinder und Leberkranke. Atemnot gehört zum Arzt.
+
 ## Brennnessel
 - Früher: Roh nicht zum Essen, gekocht reinigt sie den Magen. Mit Königskerze und anderem gegen Würmer. Salbe aus Saft und Öl gegen Vergesslichkeit. Auch für kranke Pferde.
 - Heute bekannt: EU-Behörde: Blätter traditionell bei leichten Gelenkschmerzen und zum Durchspülen der Harnwege.
