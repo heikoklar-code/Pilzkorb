@@ -4249,13 +4249,27 @@ const hofSvg=()=>{
   // Klickflächen auf dem Hofbild
   s+=fl('wiese',0,110,120,175)+fl('wald',750,45,94,150)+fl('stube',380,134,58,88)+fl('kueche',294,139,52,42)+fl('vorrat',478,192,82,46)+fl('kraeuter',122,135,120,90)+fl('werk',608,142,136,80)+fl('markt',698,162,146,185)+fl('huehner',36,272,182,70)+fl('kompost',270,270,236,112)+(ok('gast')?fl('gast',505,142,42,34):'');
   const zg=nbHand();
+  s+=schild('ziele',600,370,'🔑 Was öffnet sich?');
   if(zg.g>=HANDN)s+=schild('garten',60,262,'Mein Garten')+schild('gaertner',72,64,'Beim Gärtner');
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin');
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
   s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
+// Übersicht: was sich wann öffnet, mit dem eigenen Stand
+const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length,L=[];
+  const z=(ok,was,wie)=>L.push({ok,h:`<p>${ok?'✅':'🔒'} <b>${was}</b><br><small>${wie}</small></p>`});
+  const st_=(n)=>lv>=n?`Naturkunde Stufe ${n} bestanden`:`Naturkunde Stufe ${n} bestehen (bestanden: ${lv})`;
+  z(lv>=1,'Küche und Gaststube',st_(1)+'. Ab dann hast du auch den scharfen Blick im Wald.');
+  const k1=Math.min(bDone('kb',0),BN);
+  z(tabOk('kraeuter'),'Kräuterapotheke mit Heilkunde',`${st_(2)} und ${BN} Gerichte aus Kochbuch Stufe 1 kochen (${k1} von ${BN})`);
+  [['kb','Kochbuch','Gerichte kochen'],['hk','Heilkunde','Anwendungen zubereiten']].forEach(([b,n,tun])=>{if(b==='hk'&&!tabOk('kraeuter'))return;const o=bOpen(b),S=BUCH[b].st;
+    if(o<S.length-1)z(false,`${n} Stufe ${o+2}: ${S[o+1].n}`,`${BN} ${tun} aus Stufe ${o+1} (${bDone(b,o)} von ${BN})`);else z(true,`${n}: alle Stufen`,'Alles offen.')});
+  z(H.g>=HANDN,'Mein Garten und Besuch beim Gärtner',`${HANDN} Handschläge mit dem Gärtner (${Math.min(H.g,HANDN)} von ${HANDN}). Wenn es auf dem Hof klopft, hilf ihm mit etwas aus deinem Lager.`);
+  z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
+  z(vg>=FERN,'Fernglas: Tiere finden',`${FERN} Vögel am Gesang oder Bild erkennen (${Math.min(vg,FERN)} von ${FERN}). Tippe im Wald auf die Noten.`);
+  zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
-const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank()};
+const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='ziele')ziele()};
 const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
   st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;save();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde.`,S.wurm)};
