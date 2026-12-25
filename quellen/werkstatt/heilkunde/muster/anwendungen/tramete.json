@@ -1,0 +1,24 @@
+{
+ "name": "Trametensud",
+ "dauer": "Trocknen ein paar Tage, dann ein bis zwei Stunden köcheln",
+ "warum": "Der Pilz ist zäh wie Leder. Was in ihm steckt, geht nur langsam ins Wasser.",
+ "oma": "Ein zäher Kerl. Er gibt nichts her, wenn man es eilig hat.",
+ "lob": "Geduld hast du bewiesen.",
+ "bereit": {"zutaten": "Schmetterlingstrameten, Wasser", "geraete": "Messer, Bürste, Schere, Topf mit Deckel, Sieb, Kanne, Tasse"},
+ "bilder": {"fertig": "hk_tramete_sud", "bereit": "schmetterlingstramete", "pilz": "schmetterlingstramete", "unten": "hk_tramete_unterseite",
+   "schneiden": "hk_tramete_schneiden", "trocken": "hk_tramete_trocken", "koecheln": "hk_tramete_koecheln", "seihen": "hk_tramete_seihen", "sud": "hk_tramete_sud"},
+ "schritte": [
+  {"b": ["pilz", "unten"], "was": ["bunte Fächer am Stumpf", "Poren auf der Unterseite"], "t": "Frische, saubere Fächer von totem Laubholz schneiden und umdrehen.", "m": "Unten siehst du viele winzige Poren.", "w": "Die glatten Doppelgänger bleiben so im Wald.", "a": "Unten glatt heißt: stehen lassen."},
+  {"b": ["schneiden", "trocken"], "was": ["Fächer werden geschnitten", "getrocknete Streifen"], "t": "Abbürsten, klein schneiden und luftig und warm trocknen.", "m": "Die Streifen sind hart und nirgends mehr feucht.", "w": "So halten sie im Glas bis zum nächsten Winter."},
+  {"b": ["koecheln"], "was": ["Sud köchelt im Topf"], "t": "Etwa 10 Gramm auf einen Liter kaltes Wasser geben und mit Deckel leise köcheln.", "m": "Das Wasser wird braun und riecht nach Wald.", "w": "Erst langes Kochen holt etwas aus dem zähen Pilz."},
+  {"b": ["seihen", "sud"], "was": ["Sud läuft durch ein Sieb", "Tasse mit Sud"], "t": "Durch ein Sieb gießen und warm trinken. Den Rest kühl stellen und bald verbrauchen.", "m": "Der Sud ist klar und hellbraun, ohne Stückchen.", "w": "Er ist ein Hausmittel und keine Behandlung.", "a": "Riecht er sauer oder ist er trüb geworden, kommt er weg."}
+ ],
+ "zutaten": ["Schmetterlingstrameten", "Wasser"],
+ "falsch": ["glatte Schichtpilze", "Öl", "Essig"],
+ "fragen": [
+  {"f": "Du hast einen bunten Fächer. Was prüfst du?", "o": [{"t": "die Unterseite auf Poren", "r": 1, "b": "unten"}, {"t": "nur die Farbe oben", "n": "Die Farbe oben täuscht.", "b": "pilz"}]},
+  {"f": "Wie holst du etwas aus dem zähen Pilz?", "o": [{"t": "lange leise köcheln", "r": 1, "b": "koecheln"}, {"t": "wie einen Braten essen", "n": "Er ist zäh wie Leder.", "b": "schneiden"}]},
+  {"f": "Der Sud ist fertig. Was kommt jetzt?", "o": [{"t": "so lassen, mit Stückchen", "n": "Die zähen Stücke gehören nicht in die Tasse.", "b": "koecheln"}, {"t": "durch ein Sieb gießen", "r": 1, "b": "seihen"}]}
+ ],
+ "merkfrage": {"f": "Ersetzt der Sud den Arzt?", "o": [{"t": "Nein, er ist ein Hausmittel"}, {"t": "Ja, bei Krebs", "n": "Niemals. Die Behandlung geht vor."}, {"t": "Ja, immer", "n": "Kein Hausmittel kann das."}]}
+}
