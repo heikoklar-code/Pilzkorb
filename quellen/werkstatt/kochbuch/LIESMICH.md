@@ -160,3 +160,5 @@ Stand 25.12.: Serie270 abgeholt und angesehen (22 übernommen). Offen: 6 Ersatzb
 Serie271 (14 Bilder) am 25.12. von Heiko mit "bestellen" freigegeben und bestellt: batch_6b2e10f90b20819090e1a14a5cc30322 (nicht noch einmal bestellen).
 
 Stand 25.12.: Serie271 abgeholt, 12 übernommen; 2 Ersatzbilder in `quellen/prompts/Serie272_Prompt.txt`, nicht bestellt.
+
+Serie272 (2 Bilder) am 25.12. von Heiko freigegeben und bestellt: batch_6b2e19ea8e4c81909583d5a523237242 (nicht noch einmal bestellen).
