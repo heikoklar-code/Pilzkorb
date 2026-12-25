@@ -8,12 +8,12 @@
   "geraete": "Handschuhe, Schere, Topf, sauberes Tuch, Schüssel, Flasche, Etikett"
  },
  "bilder": {
-  "fertig": "nessel_haarwasser",
+  "fertig": "hk_nesselessig_fertig",
   "bereit": "hk_nesselessig_bereit",
   "s0": "nessel_spitzen",
   "s1": "hk_nesselessig_kochen",
   "s2": "hk_nesselessig_seihen",
-  "s3": "nessel_haarwasser",
+  "s3": "hk_nesselessig_fertig",
   "q_nessel_spitzen": "nessel_spitzen",
   "q_nessel": "nessel",
   "q_hk_nesselessig_seihen": "hk_nesselessig_seihen",

@@ -8,18 +8,18 @@
   "geraete": "trockenes Glas, Schüssel, Löffel, sauberes Tuch, Flasche, Etikett"
  },
  "bilder": {
-  "fertig": "thymianoel",
+  "fertig": "hk_thymianoel_fertig",
   "bereit": "hk_thymianoel_bereit",
   "s0": "t_thymian",
   "s1": "hk_thymianoel_ansetzen",
   "s2": "hk_thymianoel_seihen",
-  "s3": "thymianoel",
+  "s3": "hk_thymianoel_fertig",
   "q_t_thymian": "t_thymian",
   "q_thymian": "thymian",
   "q_hk_q_oel": "hk_q_oel",
   "q_klares_wasser": "klares_wasser",
   "q_hk_q_haut": "hk_q_haut",
-  "q_thymianoel": "thymianoel"
+  "q_thymianoel": "hk_thymianoel_fertig"
  },
  "schritte": [
   {

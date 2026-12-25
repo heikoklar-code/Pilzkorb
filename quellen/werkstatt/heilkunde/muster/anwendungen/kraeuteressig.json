@@ -8,16 +8,16 @@
   "geraete": "saubere Flasche mit Korken, Tuch zum Trocknen, Trichter, sauberes Seihtuch, Etikett"
  },
  "bilder": {
-  "fertig": "kraeuteressig",
+  "fertig": "hk_kraeuteressig_fertig",
   "bereit": "hk_kraeuteressig_bereit",
   "s0": "hk_kraeuteressig_waschen",
   "s1": "hk_kraeuteressig_ansetzen",
   "s2": "hk_kraeuteressig_seihen",
-  "s3": "kraeuteressig",
+  "s3": "hk_kraeuteressig_fertig",
   "q_hk_kraeuteressig_ansetzen": "hk_kraeuteressig_ansetzen",
   "q_klares_wasser": "klares_wasser",
   "q_hk_kraeuteressig_waschen": "hk_kraeuteressig_waschen",
-  "q_kraeuteressig": "kraeuteressig",
+  "q_kraeuteressig": "hk_kraeuteressig_fertig",
   "q_z_essig": "z_essig",
   "q_z_milch": "z_milch"
  },

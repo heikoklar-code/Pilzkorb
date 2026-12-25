@@ -8,12 +8,12 @@
   "geraete": "Topf mit etwas Wasser, Schüssel, Holzlöffel, sauberes Tuch, saubere trockene Flasche, Stift und Etikett"
  },
  "bilder": {
-  "fertig": "kamillenoel",
+  "fertig": "hk_kamilloel_fertig",
   "bereit": "hk_kamilloel_bereit",
   "s0": "t_kamille",
   "s1": "hk_kamilloel_bad",
   "s2": "hk_kamilloel_seihen",
-  "s3": "kamillenoel",
+  "s3": "hk_kamilloel_fertig",
   "q_hk_kamilloel_bad": "hk_kamilloel_bad",
   "q_feuerstelle": "feuerstelle",
   "q_hk_kamilloel_seihen": "hk_kamilloel_seihen",

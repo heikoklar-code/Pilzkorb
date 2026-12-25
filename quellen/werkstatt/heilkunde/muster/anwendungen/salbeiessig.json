@@ -8,17 +8,17 @@
   "geraete": "Schraubglas, Messer, Brett, Trichter, sauberes Tuch, Flasche, Etikett"
  },
  "bilder": {
-  "fertig": "salbeiessig",
+  "fertig": "hk_salbeiessig_fertig",
   "bereit": "hk_salbeiessig_bereit",
   "s0": "t_salbei",
   "s1": "hk_salbeiessig_ansetzen",
   "s2": "hk_salbeiessig_seihen",
-  "s3": "salbeiessig",
+  "s3": "hk_salbeiessig_fertig",
   "q_z_essig": "z_essig",
   "q_z_milch": "z_milch",
   "q_hk_q_verduennt": "hk_q_verduennt",
   "q_hk_q_pur": "hk_q_pur",
-  "q_salbeiessig": "salbeiessig",
+  "q_salbeiessig": "hk_salbeiessig_fertig",
   "q_hk_q_wunde": "hk_q_wunde"
  },
  "schritte": [

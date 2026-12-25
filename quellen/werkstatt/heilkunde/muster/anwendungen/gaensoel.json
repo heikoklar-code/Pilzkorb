@@ -8,12 +8,12 @@
   "geraete": "kleines trockenes Glas, Löffel, sauberes Tuch, kleine Flasche, Stift und Etikett"
  },
  "bilder": {
-  "fertig": "gaensebluemchenoel",
+  "fertig": "hk_gaensoel_fertig",
   "bereit": "hk_gaensoel_bereit",
   "s0": "hk_gaensesalbe_trocken",
   "s1": "hk_gaensoel_ansetzen",
   "s2": "hk_gaensoel_seihen",
-  "s3": "gaensebluemchenoel",
+  "s3": "hk_gaensoel_fertig",
   "q_hk_gaensesalbe_trocken": "hk_gaensesalbe_trocken",
   "q_gaensebluemchen": "gaensebluemchen",
   "q_hk_gaensoel_seihen": "hk_gaensoel_seihen",

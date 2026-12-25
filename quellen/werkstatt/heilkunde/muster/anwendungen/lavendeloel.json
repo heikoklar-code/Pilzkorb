@@ -8,18 +8,18 @@
   "geraete": "trockenes Schraubglas, Löffel, sauberes Tuch, kleine dunkle Flasche, Stift und Etikett"
  },
  "bilder": {
-  "fertig": "lavendeloel",
+  "fertig": "hk_lavendeloel_fertig",
   "bereit": "hk_lavendeloel_bereit",
   "s0": "t_lavendel",
   "s1": "hk_lavendeloel_ansetzen",
   "s2": "hk_lavendeloel_seihen",
-  "s3": "lavendeloel",
+  "s3": "hk_lavendeloel_fertig",
   "q_hk_q_oel": "hk_q_oel",
   "q_klares_wasser": "klares_wasser",
   "q_hk_lavendeloel_seihen": "hk_lavendeloel_seihen",
   "q_topf": "topf",
   "q_hk_q_haut": "hk_q_haut",
-  "q_lavendeloel": "lavendeloel"
+  "q_lavendeloel": "hk_lavendeloel_fertig"
  },
  "schritte": [
   {

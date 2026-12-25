@@ -8,16 +8,16 @@
   "geraete": "Schraubglas, Schüssel, Löffel, sauberes Tuch, Flasche, Etikett"
  },
  "bilder": {
-  "fertig": "sauerhonig",
+  "fertig": "hk_oxymel_fertig",
   "bereit": "hk_oxymel_bereit",
   "s0": "t_thymian",
   "s1": "hk_oxymel_ansetzen",
   "s2": "hk_oxymel_seihen",
-  "s3": "sauerhonig",
+  "s3": "hk_oxymel_fertig",
   "q_z_essig": "z_essig",
   "q_z_milch": "z_milch",
   "q_klares_wasser": "klares_wasser",
-  "q_sauerhonig": "sauerhonig",
+  "q_sauerhonig": "hk_oxymel_fertig",
   "q_hk_oxymel_ansetzen": "hk_oxymel_ansetzen",
   "q_topf": "topf"
  },

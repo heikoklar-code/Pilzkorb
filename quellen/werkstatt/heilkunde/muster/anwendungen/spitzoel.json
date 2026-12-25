@@ -8,12 +8,12 @@
   "geraete": "Tuch zum Trocknen, Glas, Löffel, sauberes Seihtuch, Flasche, Etikett"
  },
  "bilder": {
-  "fertig": "spitzwegerichoel",
+  "fertig": "hk_spitzoel_fertig",
   "bereit": "hk_spitzoel_bereit",
   "s0": "hk_spitzoel_trocken",
   "s1": "hk_spitzoel_ansetzen",
   "s2": "hk_spitzoel_seihen",
-  "s3": "spitzwegerichoel",
+  "s3": "hk_spitzoel_fertig",
   "q_spitzwegerich": "spitzwegerich",
   "q_hk_q_strasse": "hk_q_strasse",
   "q_hk_spitzoel_trocken": "hk_spitzoel_trocken",

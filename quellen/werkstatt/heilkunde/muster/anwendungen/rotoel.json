@@ -8,15 +8,15 @@
   "geraete": "weites Glas, Holzlöffel, sauberes Tuch, dunkle Flasche, Stift und Etikett"
  },
  "bilder": {
-  "fertig": "rotoel",
+  "fertig": "hk_rotoel_fertig",
   "bereit": "hk_rotoel_bereit",
   "s0": "johanniskraut_rot",
   "s1": "hk_rotoel_ansetzen",
   "s2": "hk_rotoel_seihen",
-  "s3": "rotoel",
+  "s3": "hk_rotoel_fertig",
   "q_johanniskraut_rot": "johanniskraut_rot",
   "q_johanniskraut": "johanniskraut",
-  "q_rotoel": "rotoel",
+  "q_rotoel": "hk_rotoel_fertig",
   "q_hk_rotoel_ansetzen": "hk_rotoel_ansetzen",
   "q_hk_q_schatten": "hk_q_schatten",
   "q_hk_q_sonne": "hk_q_sonne"

@@ -8,16 +8,16 @@
   "geraete": "trockenes Schraubglas, Löffel, Trichter, sauberes Tuch, dunkle Flasche, Stift und Etikett"
  },
  "bilder": {
-  "fertig": "ringelblumenoel",
+  "fertig": "hk_ringeloel_fertig",
   "bereit": "hk_ringeloel_bereit",
   "s0": "t_ringelblume",
   "s1": "hk_ringeloel_ansetzen",
   "s2": "hk_ringeloel_seihen",
-  "s3": "ringelblumenoel",
+  "s3": "hk_ringeloel_fertig",
   "q_hk_q_oel": "hk_q_oel",
   "q_klares_wasser": "klares_wasser",
   "q_hk_ringeloel_seihen": "hk_ringeloel_seihen",
-  "q_ringelblumenoel": "ringelblumenoel",
+  "q_ringelblumenoel": "hk_ringeloel_fertig",
   "q_hk_q_haut": "hk_q_haut",
   "q_hk_q_wunde": "hk_q_wunde"
  },

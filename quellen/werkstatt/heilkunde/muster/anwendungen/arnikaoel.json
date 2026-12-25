@@ -8,17 +8,17 @@
   "geraete": "trockenes Glas, Löffel, sauberes Tuch, dunkle Flasche, dicker Stift und Etikett"
  },
  "bilder": {
-  "fertig": "arnikaoel",
+  "fertig": "hk_arnikaoel_fertig",
   "bereit": "hk_arnikaoel_bereit",
   "s0": "hk_arnikaoel_trocken",
   "s1": "hk_arnikaoel_ansetzen",
   "s2": "hk_arnikaoel_seihen",
-  "s3": "arnikaoel",
+  "s3": "hk_arnikaoel_fertig",
   "q_hk_arnikaoel_trocken": "hk_arnikaoel_trocken",
   "q_arnika": "arnika",
   "q_hk_q_haut": "hk_q_haut",
   "q_hk_q_wunde": "hk_q_wunde",
-  "q_arnikaoel": "arnikaoel",
+  "q_arnikaoel": "hk_arnikaoel_fertig",
   "q_hk_arnikaoel_ansetzen": "hk_arnikaoel_ansetzen"
  },
  "schritte": [
