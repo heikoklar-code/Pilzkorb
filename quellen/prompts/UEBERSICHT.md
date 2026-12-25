@@ -305,3 +305,6 @@ Zwei Ersatzbilder `hg_stockbrot_3` und `_4` (Rinde war noch am Stockende). Kein 
 
 ## Serie 268 (25.12.2026)
 Ein Ersatzbild `hg_puerieren_1` (andere Suppe als in Bild 2 bis 4). Kein Artbild. Wartet auf Freigabe.
+
+## Serie 269 (25.12.2026)
+Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet auf Freigabe.
