@@ -2,32 +2,32 @@
  "nr": 30,
  "schluessel": "strudel_rollen",
  "name": "Strudel mit dem Tuch einrollen",
- "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten.",
+ "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten. Das Tuch ist außen geblieben.",
  "achtung": "Nicht zu viel Füllung und keinen nassen Saft, sonst reißt der Teig.",
  "bilder": [
   {
    "bild": "hg_strudel_rollen_1",
-   "titel": "Bestreichen",
-   "satz": "Butter darauf, dann Brösel.",
-   "motiv": "Eine Hand bestreicht dünn ausgezogenen Strudelteig auf einem karierten Tuch mit flüssiger Butter aus einem Schälchen, daneben Semmelbrösel"
+   "titel": "Butter und Brösel",
+   "satz": "Der Teig liegt auf dem Tuch. Butter darauf, dann Brösel.",
+   "motiv": "Eine Hand bestreicht den hauchdünn ausgezogenen Strudelteig mit flüssiger Butter, daneben ein Schälchen Semmelbrösel; dasselbe große rot-weiß karierte Leinentuch, das flach UNTER dem gesamten Teig liegt und an allen vier Seiten breit darunter hervorschaut"
   },
   {
    "bild": "hg_strudel_rollen_2",
    "titel": "Füllen",
-   "satz": "Die Füllung an eine Seite legen, Rand frei lassen.",
-   "motiv": "Zwei Hände legen Apfelscheiben als Streifen an eine lange Seite des Strudelteigs, der mit Bröseln bestreut ist"
+   "satz": "Füllung an die Seite zu dir, Rand frei. Das Tuch bleibt darunter.",
+   "motiv": "Zwei Hände legen dünne Apfelscheiben als breiten Streifen an die vordere, zur Köchin zeigende lange Seite des mit Bröseln bestreuten hauchdünnen Strudelteigs; dasselbe große rot-weiß karierte Leinentuch, das flach UNTER dem gesamten Teig liegt und an allen vier Seiten breit darunter hervorschaut"
   },
   {
    "bild": "hg_strudel_rollen_3",
-   "titel": "Rollen",
-   "satz": "Heb das Tuch an und lass den Strudel rollen.",
-   "motiv": "Zwei Hände heben die Kante eines karierten Tuchs an, dadurch rollt sich ein mit dünnen Apfelscheiben und Semmelbröseln gefüllter roher Strudel ein; keine Pilze, keine Kräuter"
+   "titel": "Tuch anheben",
+   "satz": "Heb das Tuch an: Der Teig rollt von dir weg, das Tuch bleibt außen.",
+   "motiv": "Ansicht schräg von der Seite, sodass das Ende der Rolle als Spirale aus Teig und Apfelscheiben zu sehen ist: Zwei Hände fassen die vordere Kante eines großen rot-weiß karierten Leinentuchs und heben sie hoch in die Luft; das schräg angehobene Tuch läuft von den Händen hinunter UNTER die Strudelrolle und weiter flach unter dem noch nicht aufgerollten Teig; die Rolle liegt oben auf dem Tuch und rollt von den Händen weg; das Tuch ist vollständig außerhalb der Rolle"
   },
   {
    "bild": "hg_strudel_rollen_4",
    "titel": "Aufs Blech",
-   "satz": "Seiten zudrücken, mit der Naht nach unten aufs Blech.",
-   "motiv": "Zwei Hände heben mit dem Tuch eine rohe Strudelrolle auf ein Backblech, die Enden sind zugedrückt"
+   "satz": "Naht nach unten. Mit dem Tuch hinüberheben und ins Blech rollen.",
+   "motiv": "Zwei Hände halten die Enden eines rot-weiß karierten Leinentuchs wie eine Trage und lassen die darauf liegende rohe Strudelrolle mit zugedrückten Enden auf ein mit Backpapier belegtes Backblech gleiten; das Tuch ist ganz unter der Rolle"
   }
  ]
 }

@@ -361,3 +361,6 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 
 ## Serie 342: Heilkunde Zusatz A, Ersatzbilder (bestellt 25.12.)
 hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_himbeer_tasse, hka_primel_bereit, hka_primel_seihen, hka_primel_tasse.
+
+## Serie 351 (25.12.2026)
+4 neue Bilder Handgriff-Karte Strudel einrollen (Tuch immer unter dem Teig, Wunsch von Heiko). Keine Artbilder. Noch nicht bestellt (sammeln).
