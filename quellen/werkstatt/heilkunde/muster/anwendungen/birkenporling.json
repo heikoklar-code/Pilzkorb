@@ -19,7 +19,8 @@
   "seihen": "hk_bporling_seihen",
   "sud": "hk_bporling_sud",
   "q_modrig": "hk_bporling_modrig",
-  "q_giessen": "hk_salbei_aufguss"
+  "q_bporling_giessen": "hk_bporling_giessen",
+  "q_bporling_stuecke": "hk_bporling_stuecke"
  },
  "schritte": [
   {
@@ -106,7 +107,7 @@
     {
      "t": "kurz heißes Wasser darüber",
      "n": "So kommt nichts heraus.",
-     "b": "q_giessen"
+     "b": "q_bporling_giessen"
     },
     {
      "t": "eine halbe Stunde köcheln",
@@ -121,7 +122,7 @@
     {
      "t": "mit den Stücken trinken",
      "n": "Die Stücke gehören nicht in die Tasse.",
-     "b": "koecheln"
+     "b": "q_bporling_stuecke"
     },
     {
      "t": "durch ein Sieb gießen",

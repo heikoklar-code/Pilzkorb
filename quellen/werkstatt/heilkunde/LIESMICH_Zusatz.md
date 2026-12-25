@@ -3,7 +3,7 @@
 **Trametensud (Schmetterlingstramete)**, Wunsch Heiko 25.12.2026. Noch keiner Stufe zugeordnet; vom Verfahren (Auskochen) passt Stufe 2.
 Text, Merksätze, Fragen: `zusatz.py`. Durchspielen: `muster/anwendungen/tramete.json`.
 
-**Bilder fehlen (noch nicht bestellt, für die nächste Sammelbestellung):**
+**Bilder (Serie 364, 25.12., in `img/motive/`):**
 - hk_tramete_unterseite: ein Fächer der Schmetterlingstramete von unten, cremeweiß mit sehr vielen winzigen Poren, von einer Hand gehalten
 - hk_tramete_schneiden: Schmetterlingstrameten, mit Schere in schmale Streifen geschnitten, auf einem Holzbrett
 - hk_tramete_trocken: getrocknete Streifen der Schmetterlingstramete in einer Holzschale

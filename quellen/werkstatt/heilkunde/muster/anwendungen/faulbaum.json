@@ -18,8 +18,8 @@
   "aufguss": "hk_faulbaum_aufguss",
   "tee": "hk_faulbaum_tee",
   "q_frisch": "hk_faulbaum_schaelen",
-  "q_viel": "hk_faulbaum_loeffel",
-  "q_jahr": "hk_faulbaum_tee"
+  "q_faulbaum_handvoll": "hk_faulbaum_handvoll",
+  "q_faulbaum_jeden_tag": "hk_faulbaum_jeden_tag"
  },
  "schritte": [
   {
@@ -105,7 +105,7 @@
     {
      "t": "eine ganze Handvoll",
      "n": "Das gäbe schlimme Krämpfe.",
-     "b": "q_viel"
+     "b": "q_faulbaum_handvoll"
     },
     {
      "t": "ein Viertel Teelöffel",
@@ -120,7 +120,7 @@
     {
      "t": "jeden Tag das ganze Jahr",
      "n": "Das schadet dem Darm und dem Herzen.",
-     "b": "q_jahr"
+     "b": "q_faulbaum_jeden_tag"
     },
     {
      "t": "abends, höchstens eine Woche lang",
