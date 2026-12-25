@@ -326,3 +326,6 @@ Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet
 
 ## Serie 271 (25.12.2026)
 Sammelliste Ersatzbilder, bisher `hg_nuesse_hacken_2` (Anklopfen statt Andrücken). Kein Artbild. NICHT bestellt, weiter sammeln.
+
+## Serie 299 (25.12.2026)
+5 Ersatzbilder zu Serie 290 (Heilkunde Stufe 2). Noch nicht bestellt, für die nächste Sammelbestellung.

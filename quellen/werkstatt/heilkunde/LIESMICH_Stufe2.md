@@ -24,3 +24,5 @@
 - Melisse, Pfefferminze: https://www.ema.europa.eu/de/documents/herbal-summary/melissa-leaf-summary-public_de.pdf · https://www.altmeyers.org/de/naturheilkunde/menthae-piperitae-folium-20596
 - Gänseblümchen (Wirkung nicht belegt): https://www.apotheken.de/alternativmedizin/heilpflanzen/8348-ganseblumchen
 - Sammeln (Wurzeln und Rinde gehören nicht zum Handstrauß): https://www.bundesumweltministerium.de/themen/naturschutz-artenvielfalt/artenschutz/artenschutz-durch-den-buerger/darf-ich-blumen-pfluecken
+
+**Stand 25.12.:** 49 von 55 Bildern aus Serie 290 sind in `img/motive/`. 5 Ersatzbilder stehen in `Serie299_Prompt.txt` (nicht bestellt, Sammelbestellung).
