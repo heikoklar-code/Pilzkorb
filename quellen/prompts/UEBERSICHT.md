@@ -349,3 +349,9 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 
 ## Serie 322 und 323 (25.12.2026)
 29 Bilder Heilkunde Stufe 3 nach Heikos Durchsicht (einheitliche Gefäße, Abseihen). Keine Artbilder. Zusammen mit Serie 321 eine Bestellung, noch nicht bestellt.
+
+## Serie 340 (25.12.2026)
+36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Noch nicht bestellt.
+
+## Serie 340 (25.12.2026)
+36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Noch nicht bestellt.

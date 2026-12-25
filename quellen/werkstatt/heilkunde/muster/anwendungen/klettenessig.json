@@ -1,0 +1,146 @@
+{
+ "name": "Kletten-Essig",
+ "dauer": "Drei Wochen ziehen lassen",
+ "oma": "Die Kletten, die an deiner Hose hängen, haben unten eine Wurzel, die man früher hoch geschätzt hat.",
+ "lob": "Die Klette kann mehr als an der Hose hängen.",
+ "bereit": {
+  "zutaten": "Klettenwurzel, Apfelessig",
+  "geraete": "Spaten, Bürste, Messer, Brett, Schraubglas, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_klettenessig_fertig",
+  "bereit": "hk_klettenessig_bereit",
+  "s0": "hk_klettenessig_wurzel",
+  "s1": "hk_klettenessig_ansetzen",
+  "s2": "hk_klettenessig_seihen",
+  "s3": "hk_klettenessig_fertig",
+  "q_klette": "klette",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_z_essig": "z_essig",
+  "q_z_milch": "z_milch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "gewaschene Klettenwurzel"
+   ],
+   "t": "Die Wurzel einer jungen Klette ausgraben, bürsten und in Scheiben schneiden.",
+   "m": "Innen ist sie hell und fest.",
+   "w": "Lass ein paar Pflanzen stehen, sie säen sich aus.",
+   "a": "Nur sicher erkannt."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über die Wurzel"
+   ],
+   "t": "Ins Glas geben und mit Essig bedecken.",
+   "m": "Alle Scheiben liegen unter dem Essig.",
+   "w": "Ab und zu schütteln.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach drei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist bräunlich.",
+   "w": "Kräftig ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Kletten-Essig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Klette aufkleben und das Datum von Hand eintragen.",
+   "m": "„Verdünnen“ steht auf dem Etikett.",
+   "w": "Ein Löffel in einen Becher Wasser.",
+   "a": "Nicht in die Augen."
+  }
+ ],
+ "zutaten": [
+  "Klettenwurzel",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "unbekannte Wurzeln",
+  "Speiseöl",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Die Wurzel kommt dir unbekannt vor. Was tust du?",
+   "o": [
+    {
+     "t": "im Boden lassen",
+     "b": "q_klette",
+     "r": 1
+    },
+    {
+     "t": "trotzdem verwenden",
+     "b": "q_hk_q_haut",
+     "n": "Fremde Wurzeln können giftig sein."
+    }
+   ]
+  },
+  {
+   "f": "Wie kommt er auf die Kopfhaut?",
+   "o": [
+    {
+     "t": "verdünnt mit Wasser",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur brennt er."
+    }
+   ]
+  },
+  {
+   "f": "Womit bedeckst du die Scheiben?",
+   "o": [
+    {
+     "t": "mit Apfelessig",
+     "b": "q_z_essig",
+     "r": 1
+    },
+    {
+     "t": "mit Milch",
+     "b": "q_z_milch",
+     "n": "Milch verdirbt."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Die Kopfhaut ist wund und die Haare fallen in Büscheln aus. Was tust du?",
+  "o": [
+   {
+    "t": "Zum Arzt gehen"
+   },
+   {
+    "t": "Öfter einreiben",
+    "n": "Das reizt nur."
+   },
+   {
+    "t": "Pur nehmen",
+    "n": "Das brennt."
+   }
+  ]
+ },
+ "warum": "Im ersten Herbst hat die Pflanze viel in ihre Wurzel gelegt. Darum gräbt man sie dann."
+}

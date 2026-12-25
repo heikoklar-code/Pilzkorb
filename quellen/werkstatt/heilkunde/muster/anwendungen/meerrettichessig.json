@@ -1,0 +1,144 @@
+{
+ "name": "Meerrettich-Essig",
+ "dauer": "Zwei Wochen ziehen lassen",
+ "oma": "Beim Reiben hat dein Opa geweint wie nie. Und die Nase war gleich frei.",
+ "lob": "Scharf! Da geht die Nase auf, schon beim Zuschauen.",
+ "bereit": {
+  "zutaten": "Meerrettichwurzel, Apfelessig",
+  "geraete": "Reibe, Messer, Schraubglas, sauberes Tuch, Flasche, Etikett"
+ },
+ "bilder": {
+  "fertig": "hk_meerrettichessig_fertig",
+  "bereit": "hk_meerrettichessig_bereit",
+  "s0": "meerrettich",
+  "s1": "hk_meerrettichessig_ansetzen",
+  "s2": "hk_meerrettichessig_seihen",
+  "s3": "hk_meerrettichessig_fertig",
+  "q_hk_q_verduennt": "hk_q_verduennt",
+  "q_hk_q_pur": "hk_q_pur",
+  "q_hk_q_kind": "hk_q_kind",
+  "q_hk_q_notruf": "hk_q_notruf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "geriebener Meerrettich"
+   ],
+   "t": "Fenster auf, die Wurzel schälen und reiben.",
+   "m": "Es beißt in der Nase.",
+   "w": "Kurz wegschauen hilft den Augen.",
+   "a": "Nicht dicht darüber beugen."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Essig über den Meerrettich"
+   ],
+   "t": "Sofort ins Glas geben und mit Essig bedecken.",
+   "m": "Alles liegt unter dem Essig.",
+   "w": "Je schneller, desto schärfer bleibt er.",
+   "a": "Kein Metalldeckel."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach zwei Wochen durch ein Tuch abseihen.",
+   "m": "Der Essig ist hell und scharf.",
+   "w": "Fest ausdrücken."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiger Meerrettich-Essig"
+   ],
+   "t": "In eine saubere Flasche füllen, das Etikett mit Meerrettich aufkleben und das Datum von Hand eintragen.",
+   "m": "„Verdünnen“ steht auf dem Etikett.",
+   "w": "Ein Teelöffel auf ein Glas warmes Wasser.",
+   "a": "Nicht für kleine Kinder."
+  }
+ ],
+ "zutaten": [
+  "Meerrettich",
+  "Apfelessig"
+ ],
+ "falsch": [
+  "Milch",
+  "Zucker",
+  "Speiseöl"
+ ],
+ "fragen": [
+  {
+   "f": "Wie nimmst du ihn?",
+   "o": [
+    {
+     "t": "verdünnt in warmem Wasser",
+     "b": "q_hk_q_verduennt",
+     "r": 1
+    },
+    {
+     "t": "pur",
+     "b": "q_hk_q_pur",
+     "n": "Pur brennt er im Magen."
+    }
+   ]
+  },
+  {
+   "f": "Ein Kind von zwei Jahren hat Schnupfen. Was tust du?",
+   "o": [
+    {
+     "t": "keinen Meerrettich geben",
+     "b": "q_hk_q_kind",
+     "r": 1
+    },
+    {
+     "t": "ein paar Löffel einflößen",
+     "b": "q_hk_q_pur",
+     "n": "Er ist viel zu scharf für kleine Kinder."
+    }
+   ]
+  },
+  {
+   "f": "Beim Husten kommt Luftnot dazu. Was tust du?",
+   "o": [
+    {
+     "t": "den Arzt oder Notruf rufen",
+     "b": "q_hk_q_notruf",
+     "r": 1
+    },
+    {
+     "t": "mehr Essig nehmen",
+     "b": "q_hk_q_pur",
+     "n": "Das kann gefährlich werden."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Jemand hat ein Magengeschwür. Was sagst du?",
+  "o": [
+   {
+    "t": "Keinen Meerrettich-Essig"
+   },
+   {
+    "t": "Ein Glas pur hilft",
+    "n": "Das reizt den Magen sehr."
+   },
+   {
+    "t": "Nur nachts nehmen",
+    "n": "Die Tageszeit ändert nichts."
+   }
+  ]
+ },
+ "warum": "Erst beim Reiben entsteht die Schärfe. Darum kommt die Wurzel gleich in den Essig."
+}

@@ -2,10 +2,10 @@
 
 **Entscheidung von Heiko (25.12.):** keine Öle mehr, auch kein Würzöl. Dafür mehr verschiedene Pflanzen. Salben bleiben (Stufe 5).
 
-**Fertig:** 4 Einträge (`kraeuteressig`, `salbeiessig`, `oxymel`, `nesselessig`): `stufe4.py`, `lernen4.py`, `muster/anwendungen/*.json`, alle Bilder da.
+**Fertig:** 12 Einträge in `stufe4.py`, `lernen4.py`, `muster/anwendungen/*.json`. Die 8 neuen Essige hat Heiko am 25.12. abgesegnet (Liste).
 
-**Offen:** 8 neue Einträge mit anderen Pflanzen (Form noch mit Heiko zu klären).
+**Offen:** 36 Bilder für die 8 neuen Essige (`quellen/prompts/Serie340_Prompt.txt`), Bestellung erst nach Heikos Ja.
 
-**Einbauen:** `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py` (die Öle dort fallen weg), erst wenn die 8 neuen Einträge stehen.
+**Einbauen:** `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py` (die Öle dort fallen weg).
 
-**Quellen:** Bärlauch-Verwechslung https://www.bfr.bund.de/presseinformation/baerlauch-verwechslungen-fuehren-haeufig-zu-vergiftungen/ · Thymian https://www.ema.europa.eu/de/medicines/herbal/thymi-herba · Salbei https://www.altmeyers.org/de/naturheilkunde/salbei-echter-16220 · Brennnessel-Haarspülung (nicht belegt) https://www.css.ch/de/privatkunden/meine-gesundheit/gesundheitslexikon/hausmittel/brennnessel-haarspuelung.html
+**Quellen:** Bärlauch-Verwechslung https://www.bfr.bund.de/presseinformation/baerlauch-verwechslungen-fuehren-haeufig-zu-vergiftungen/ · Thymian https://www.ema.europa.eu/de/medicines/herbal/thymi-herba · Salbei https://www.altmeyers.org/de/naturheilkunde/salbei-echter-16220 · Brennnessel-Haarspülung (nicht belegt) https://www.css.ch/de/privatkunden/meine-gesundheit/gesundheitslexikon/hausmittel/brennnessel-haarspuelung.html · Rosmarin, Löwenzahn https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-taraxacum-officinale-fh-wigg-radix_en.pdf https://www.ema.europa.eu/de/medicines/herbal/rosmarini-folium · Meerrettich https://www.altmeyers.org/de/naturheilkunde/armoraciae-rusticanae-radix-21536 · Klette https://www.ptaheute.de/serien/heimische-heilpflanzen/klette-altbekannte-wurzeldroge · Rosenessig https://colonialwilliamsburg.org/learn/living-history/compounding-vinegar-roses · Apfelessig https://www.lecker.de/apfelessig-selber-machen-84207.html
