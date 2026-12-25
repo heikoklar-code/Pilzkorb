@@ -16,7 +16,6 @@
   "hk_bauchtee_fertig": "hk_bauchtee_fertig",
   "moerser": "bauchtee",
   "q_hk_bauchtee_moersern": "hk_bauchtee_moersern",
-  "q_haarsieb": "haarsieb",
   "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
   "q_hk_bauchtee_aufguss": "hk_bauchtee_aufguss",
   "q_hk_q_kind": "hk_q_kind",
@@ -92,9 +91,9 @@
      "r": 1
     },
     {
-     "t": "gleich abseihen",
-     "b": "q_haarsieb",
-     "n": "Erst muss der Duft ins Wasser."
+     "t": "gleich Wasser darübergießen",
+     "b": "q_hk_bauchtee_aufguss",
+     "n": "Erst andrücken, sonst bleibt der Duft in den Früchten."
     }
    ]
   },

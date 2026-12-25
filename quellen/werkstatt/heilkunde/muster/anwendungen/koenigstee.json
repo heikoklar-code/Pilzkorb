@@ -16,10 +16,10 @@
   "hk_koenigstee_seihen": "hk_koenigstee_seihen",
   "q_hk_koenigstee_trocknen": "hk_koenigstee_trocknen",
   "q_koenigskerze": "koenigskerze",
-  "q_haarsieb": "haarsieb",
   "q_hk_koenigstee_seihen": "hk_koenigstee_seihen",
   "q_hk_q_schatten": "hk_q_schatten",
-  "q_hk_q_sonne": "hk_q_sonne"
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_koenigstee_aufguss": "hk_koenigstee_aufguss"
  },
  "schritte": [
   {
@@ -98,9 +98,9 @@
    "f": "Womit seihst du ab?",
    "o": [
     {
-     "t": "mit einem groben Sieb",
-     "b": "q_haarsieb",
-     "n": "Die Härchen rutschen durch."
+     "t": "gar nicht, alles mittrinken",
+     "b": "q_hk_koenigstee_aufguss",
+     "n": "Die Härchen kratzen dann im Hals."
     },
     {
      "t": "mit einem feinen Tuch",
