@@ -375,3 +375,6 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 14 Bilder Herbst und Kleinteile. Danach 27 Jahreszeiten-Fassungen (Winter, Frühling, Sommer) aus den Herbstbildern. Keine Artbilder.
 
 Serie353 am 25.12. von Heiko freigegeben und bestellt: batch_6b2e975d9b9c8190bce536d222ef2cfb (nicht noch einmal bestellen).
+
+## Serie 354 (25.12.2026): Heilkunde, Wacholderbeere (3) und Sauerampfer (1)
+hka_wacholder_bereit, hka_wacholder_moersern, hka_wacholder_seihen, hka_ampfer_bereit
