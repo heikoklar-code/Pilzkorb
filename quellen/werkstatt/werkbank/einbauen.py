@@ -32,7 +32,8 @@ rep(" ['Dürre Äste am Boden. Gutes Holz für das Feuer.','brennholz',['busch',
  "".join(f" ['Trockene Schilfhalme stehen am Wasser.','schilf',['gras','moos','blumen'],{a},{b},['feucht']],\n"*2+f" ['Lange, biegsame Weidenruten.','weide',['gras','moos','blumen','busch'],{a},{b},['feucht','hecke']],\n" for a,b in ((9,11),(0,1)))+"];")
 rep("LEER.forEach(([t,ic])=>{EIC[t]=ic});","LEER.forEach(([t,ic])=>{EIC[t]=ic});\nS.schilf=`<svg viewBox=\"0 0 80 80\">${[18,30,42,54,64].map((x,i)=>`<path d=\"M${x} 76 Q${x+4} 40 ${x+(i%2?10:-6)} 8\" fill=\"none\" stroke=\"#c2a35a\" stroke-width=\"3.5\"/><ellipse cx=\"${x+(i%2?10:-6)}\" cy=\"10\" rx=\"4\" ry=\"9\" fill=\"#8a6a3a\"/>`).join('')}</svg>`;S.weide=`<svg viewBox=\"0 0 80 80\">${MOTIV('weidenruten')}</svg>`;")
 # Wirkung der Bauten
-rep("st.hf=st.lvl;const n=1+Math.floor(R()*3),e=2+Math.floor(R()*3);","st.hf=st.lvl;const n=1+Math.floor(R()*3),e=2+Math.floor(R()*3)+(st.hofbau&&st.hofbau.besen?1:0);")
+rep("frisch().eier+=e;save();beep(700,.1,'triangle');","frisch().eier+=e+(st.hofbau&&st.hofbau.besen?1:0);save();beep(700,.1,'triangle');")
+rep("zeig(`Du holst <b>${e} frische Eier</b>","zeig(`Du holst <b>${e+(st.hofbau&&st.hofbau.besen?1:0)} frische Eier</b>")
 rep("st.saat--;B[i]={p:k,m:st.lvl,d};","st.saat--;B[i]={p:k,m:st.lvl,d:st.hofbau&&st.hofbau.beet&&mon()>=2&&mon()<=4?Math.max(1,d-1):d};")
 rep("B[i]=null;st.score+=3;","B[i]=null;const ig=st.hofbau&&st.hofbau.igel?2:0;st.score+=3+ig;")
 rep("zeig(`${P.ic} <b>${P.n} geerntet, +3 Punkte.</b>","zeig(`${P.ic} <b>${P.n} geerntet, +${3+ig} Punkte.</b>")
