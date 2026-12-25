@@ -29,3 +29,5 @@
 
 ## Bildprüfung 25.12.2026
 Alle Frage- und Schrittbilder einzeln gegen ihren Satz angesehen. Unpassende Antwortbilder ersetzt, teils durch zusammengesetzte Bilder `img/motive/hk_k_*` (gebaut mit `muster/komposit.py`, keine Bestellung). Serie 362 (9 Bilder, von Heiko bestellt, 25.12.) ist eingebaut; bei hk_bauchtee_deckel wurde der fälschlich gemalte Sternanis abgedeckt. PNG-Originale: /mnt/project-files/heilkunde/bilder/Serie362/.
+
+Stand 25.12.2026, 18:31: Heiko hat die Durchspiel-Seiten mit Bildern angesehen: „passt“. Noch nicht ins Spiel eingebaut.
