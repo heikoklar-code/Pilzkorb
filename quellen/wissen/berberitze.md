@@ -44,14 +44,14 @@ Quellen: naturadb.de „Berberis thunbergii“ (Früchte, Vergleich, Vögel); na
 1. Die Berberitze ist **Zwischenwirt** des **Getreideschwarzrosts**: Der Pilz braucht sie, um sich im Frühjahr zu **vermehren**, bevor er auf das Getreide zurückfliegt.
    - Frage: Welche Rolle spielt die Berberitze für den Getreideschwarzrost?
    - ✔ sie ist der Zwischenwirt für seine Vermehrung · ✘ sie vertreibt den Pilz mit ihrem Duft · ✘ sie ist nur ein zufälliger Aufenthaltsort
-2. Auf der **Blattunterseite** bildet der Pilz im Frühjahr kleine **Sporenlager**. Der **Wind** trägt die Sporen bei Feuchtigkeit zum Getreide.
-   - Frage: Wo sitzen die Sporenlager des Rosts an der Berberitze vor allem?
-   - ✔ auf der Unterseite der Blätter · ✘ auf den reifen Beeren · ✘ nur in der Wurzel
+2. Die Blüten bieten **viel Nektar**. **Wildbienen, Hummeln, Fliegen und Käfer** kommen. Ein blühender Strauch ist im **Mai und Juni** ein Treffpunkt für Insekten.
+   - Frage: Was bietet die blühende Berberitze den Insekten?
+   - ✔ viel Nektar für Bienen, Fliegen und Käfer · ✘ nur Pollen, den allein der Wind holt · ✘ nichts, die Blüte ist für Insekten geschlossen
 3. Berührt ein Insekt die **Staubblätter**, klappen sie **blitzschnell nach innen** und pudern es mit Pollen.
    - Frage: Was passiert, wenn eine Biene die Staubblätter berührt?
    - ✔ sie klappen nach innen und bestäuben die Biene · ✘ die Blüte schließt sich für den Winter · ✘ die Blüte spritzt Nektar weg
 
-Quellen: AGES Österreich „Schwarzrost des Getreides“; naturadb.de „Berberis vulgaris“ (Staubblätter).
+Quellen: AGES Österreich „Schwarzrost des Getreides“; naturadb.de „Berberis vulgaris“ (Nektar, Staubblätter); nordischer-shop.at „Berberitze, Sauerdorn“ (Insekten).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Aus den sauren Früchten kocht man **Gelee und Marmelade**. Der Saft diente früher als **Ersatz für Zitrone**.
@@ -70,26 +70,26 @@ Quellen: gartenjournal.net „Berberitze Früchte“; TU Dresden „Berberitze�
 1. Der gelbe Stoff **Berberin** färbt **Wolle und Leder** kräftig. Früher war das sehr gefragt, heute ersetzen es künstliche Farben.
    - Frage: Was färbte man früher mit der Berberitze?
    - ✔ Wolle und Leder gelb · ✘ Stoffe tiefblau · ✘ Holz schwarz
-2. **1815** ordnete Bremen an, Berberitzen näher als rund **200 Schritt** an Äckern **zu entfernen**. Die Bauern hatten sie im **Verdacht**, dem Getreide zu schaden.
-   - Frage: Was verlangte Bremen 1815 von den Besitzern von Berberitzen?
-   - ✔ Sträucher nahe an Äckern zu entfernen · ✘ jedes Jahr eine neue zu pflanzen · ✘ die Beeren an den Staat abzugeben
-3. Die Bauern hatten **recht**: **Anton de Bary** zeigte **um 1865** im Versuch, dass Getreiderost und Berberitzenpilz **derselbe Pilz** sind.
-   - Frage: Was bewies Anton de Bary um 1865?
-   - ✔ Rost am Getreide und an der Berberitze ist derselbe Pilz. · ✘ Berberitzen schaden Getreide überhaupt nicht. · ✘ Der Rost entsteht aus schlechtem Saatgut.
+2. Das **gelbe Holz** war trotz der kleinen Stämme begehrt: **Drechsler** und Tischler nahmen es für **Einlegearbeiten**.
+   - Frage: Wofür nutzten Tischler früher das gelbe Berberitzenholz?
+   - ✔ für Einlegearbeiten und Drechselstücke · ✘ für lange Dachbalken · ✘ für große Fässer
+3. Früher setzte man **Tinkturen aus der Wurzelrinde** an. **Nicht nachmachen:** Wurzel und Rinde enthalten **Berberin** in Mengen, die schaden können. Von Selbstversuchen wird abgeraten.
+   - Frage: Was hältst du vom alten Rezept mit der Wurzelrinde?
+   - ✔ nicht nachmachen, die Wurzelrinde ist giftig · ✘ unbedenklich, weil es alt und bewährt ist · ✘ sicher, wenn man die Rinde gut trocknet
 
-Quellen: TU Dresden „Berberitze“ (Färben); F. Buchenau, „Der Rost des Getreides und die Mahonien“, Abh. Naturw. Verein Bremen 8 (1883), zobodat.at (Verordnung 1815, de Bary).
+Quellen: TU Dresden „Berberitze“ (Färben, Gift der Wurzel und Rinde); Universität Hohenheim, Xylothek „Berberitze“ (Holz); austria-forum.org „Berberitze“ (Wurzelrinde, Warnung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Berberitzen **nicht in Hecken nahe an Getreidefeldern** pflanzen. Fachleute raten: **keine Berberitzen in neuen Windschutzstreifen**.
    - Frage: Wo pflanzt du besser keine wilde Berberitze?
    - ✔ in Hecken direkt neben Getreidefeldern · ✘ in einem Garten in der Stadt ohne Acker nahebei · ✘ an einer sonnigen Böschung weit weg von Feldern
-2. Weit weg von Äckern lohnt sie sich sehr: Ihre Blätter ernähren unter anderem den spezialisierten **Berberitzenspanner** und die bedrohte **Berberitzeneule**, und viele **Vögel** fressen die Früchte.
-   - Frage: Warum lohnt sich eine Berberitze weit weg von Äckern?
+2. Als Naturgehölz lohnt sie sich sehr: Ihre Blätter ernähren unter anderem den spezialisierten **Berberitzenspanner** und die bedrohte **Berberitzeneule**, und viele **Vögel** fressen die Früchte.
+   - Frage: Warum ist eine wilde Berberitze für die Natur wertvoll?
    - ✔ sie nährt seltene Falterraupen und viele Vögel · ✘ sie vertreibt alle Insekten · ✘ sie ersetzt einen Obstgarten
-3. In **England** wurde **2017** wieder Rost an einer Berberitze gefunden, **weniger als einen Meter** neben einem Gerstenfeld. Man muss also **Naturschutz und Ackerbau** zusammen denken.
-   - Frage: Was zeigt der Fund in England von 2017?
-   - ✔ der Rost kann an Berberitzen am Feldrand wiederkehren · ✘ die Berberitze ist heute völlig harmlos · ✘ Gerste kann keinen Rost bekommen
+3. Neue Sträucher ziehst du aus **Ausläufern**, die man abgräbt, oder aus **Samen**: Im **Herbst** säen, sie keimen im **Frühling**.
+   - Frage: Wann säst du Berberitzensamen aus?
+   - ✔ im Herbst, sie keimen dann im Frühling · ✘ im Hochsommer in trockenen Sand · ✘ gar nicht, die Art bildet keine Samen
 
-Quellen: AGES „Schwarzrost“ (Windschutzstreifen); Naturschutzbund Österreich „Berberitze“ (Berberitzeneule); naturadb.de „Berberis vulgaris“ (Spanner, Vögel); Lewis et al. 2018, „Potential for re-emergence of wheat stem rust in the United Kingdom“ (PMC6053080).
+Quellen: AGES „Schwarzrost“ (Windschutzstreifen); Naturschutzbund Österreich „Berberitze“ (Berberitzeneule); naturadb.de „Berberis vulgaris“ (Spanner, Vögel, Ausläufer); Universität Hohenheim, Xylothek „Berberitze“ (Aussaat).
 
 (Alle Stufen geprüft am 24.12.2026. ⚠ Stufe 3.2 beruht auf der allgemeinen Vorsicht; ein einzelnes sicheres Trennmerkmal gegenüber allen Ziersorten wurde nicht belegt.)

@@ -1,0 +1,156 @@
+{
+ "name": "Pfefferminztee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Reib ein Blatt, dann weißt du Bescheid.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Pfefferminzblätter aus dem Garten, Wasser",
+  "geraete": "Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel"
+ },
+ "bilder": {
+  "fertig": "pfefferminztee",
+  "bereit": "hk_minze_bereit",
+  "aufguss": "hk_minze_aufguss",
+  "deckel": "tee_deckel",
+  "seihen": "hk_minze_seihen",
+  "trocken": "t_pfefferminze",
+  "pflanze": "pfefferminze",
+  "q_minze_vierkant": "minze_vierkant",
+  "q_rholu": "rholu",
+  "q_tee_deckel": "tee_deckel",
+  "q_z_zucker": "z_zucker",
+  "q_t_pfefferminze": "t_pfefferminze",
+  "q_z_oel": "z_oel"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Pfefferminze mit vierkantigem Stängel"
+   ],
+   "t": "Ein paar Zweige pflücken und abspülen.",
+   "m": "Der Stängel ist vierkantig, gerieben riecht es kühl.",
+   "w": "Am besten vor der Blüte."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "zerzupfte Blätter"
+   ],
+   "t": "Die Blätter leicht zerzupfen und in die Kanne geben.",
+   "m": "Es riecht sofort kräftiger.",
+   "w": "Zerzupfen, nicht zermatschen."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Die Blätter werden dunkler und es riecht kühl.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Deckel auf der Tasse"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "Pfefferminzblätter",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Sahne",
+  "Mehl",
+  "Zwiebel"
+ ],
+ "fragen": [
+  {
+   "f": "Wie erkennst du die Minze?",
+   "o": [
+    {
+     "t": "rote Beeren",
+     "n": "Das ist ein ganz anderer Strauch.",
+     "b": "q_rholu"
+    },
+    {
+     "t": "vierkantiger Stängel und kühler Geruch",
+     "r": 1,
+     "b": "q_minze_vierkant"
+    }
+   ]
+  },
+  {
+   "f": "Warum kommt der Deckel drauf?",
+   "o": [
+    {
+     "t": "Damit der Duft im Tee bleibt",
+     "r": 1,
+     "b": "q_tee_deckel"
+    },
+    {
+     "t": "Damit er süßer wird",
+     "n": "Süß macht nur, was man hineintut.",
+     "b": "q_z_zucker"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du vor dem Aufgießen?",
+   "o": [
+    {
+     "t": "die Blätter in Öl braten",
+     "n": "In Öl wird kein Tee daraus.",
+     "b": "q_z_oel"
+    },
+    {
+     "t": "die Blätter leicht zerzupfen",
+     "r": 1,
+     "b": "q_t_pfefferminze"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wem kann Pfefferminze schaden?",
+  "o": [
+   {
+    "t": "Wer oft Sodbrennen hat"
+   },
+   {
+    "t": "Wer barfuß geht",
+    "n": "Die Füße haben damit nichts zu tun."
+   },
+   {
+    "t": "Wer gern liest",
+    "n": "Lesen ist ungefährlich."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

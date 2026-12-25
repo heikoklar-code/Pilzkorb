@@ -1,0 +1,170 @@
+{
+ "name": "Rettich-Honig",
+ "dauer": "Etwa 20 Minuten Arbeit, dann über Nacht warten",
+ "oma": "Schau, der Rettich wird zur Schüssel und zum Saftmacher zugleich.",
+ "lob": "Jetzt hast du den schlauesten Honigtopf der Küche gebaut.",
+ "bereit": {
+  "zutaten": "ein schwarzer Rettich, flüssiger Honig, ein Glas, auf dem der Rettich sitzt",
+  "geraete": "Bürste, Messer, Teelöffel, Stricknadel oder Holzspieß, ein Glas"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_rettich_deckel"
+   ],
+   "was": [
+    "Deckel wird abgeschnitten"
+   ],
+   "t": "Den Rettich waschen und oben einen Deckel abschneiden.",
+   "m": "Der Deckel passt wieder oben drauf.",
+   "w": "Die dunkle Haut darf dranbleiben, sie ist gut gebürstet.",
+   "a": "Schneide auf einem festen Brett, der Rettich ist hart.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_rettich_aushoehlen"
+   ],
+   "was": [
+    "Mulde wird ausgehöhlt"
+   ],
+   "t": "Mit einem Löffel eine Mulde in den Rettich höhlen.",
+   "m": "Die Wand ist noch dick genug und hält.",
+   "w": "Etwa ein Drittel aushöhlen."
+  },
+  {
+   "b": [
+    "hk3_rettich_loch"
+   ],
+   "was": [
+    "Loch unten"
+   ],
+   "t": "Unten mit einem Holzspieß ein kleines Loch bis in die Mulde bohren und den Rettich aufs Glas setzen.",
+   "m": "Der Rettich sitzt fest und wackelt nicht.",
+   "w": "Schneide notfalls die Spitze unten etwas gerade.",
+   "a": "Stich vom Körper weg."
+  },
+  {
+   "b": [
+    "rettich_honig"
+   ],
+   "was": [
+    "Honig in der Mulde"
+   ],
+   "t": "Honig einfüllen, Deckel auflegen und über Nacht stehen lassen.",
+   "m": "Im Glas steht Saft.",
+   "w": "Nie für Kinder unter einem Jahr."
+  }
+ ],
+ "handgriff": {
+  "name": "Aushöhlen",
+  "titel": "Den Rettich aushöhlen",
+  "bilder": [
+   [
+    "hk3_rettich_deckel",
+    "Erst oben den Deckel gerade abschneiden."
+   ],
+   [
+    "hk3_rettich_aushoehlen",
+    "Mit dem Löffel kreisend aushöhlen, die Wand stehen lassen."
+   ],
+   [
+    "hk3_rettich_loch",
+    "Unten ein kleines Loch stechen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "ein schwarzer Rettich",
+  "flüssiger Honig",
+  "ein Glas, auf dem der Rettich sitzt"
+ ],
+ "falsch": [
+  "Kochsalz",
+  "heißes Öl",
+  "Schnaps"
+ ],
+ "fragen": [
+  {
+   "f": "Die Mulde ist fertig. Was fehlt, damit Saft ins Glas kommt?",
+   "o": [
+    {
+     "t": "unten ein kleines Loch",
+     "r": 1,
+     "b": "hk3_rettich_loch"
+    },
+    {
+     "t": "den Rettich kochen",
+     "n": "Dann läuft nichts sauber ab.",
+     "b": "abkochtopf"
+    }
+   ]
+  },
+  {
+   "f": "Was füllst du in die Mulde?",
+   "o": [
+    {
+     "t": "Honig",
+     "r": 1,
+     "b": "honigglas"
+    },
+    {
+     "t": "Salz",
+     "n": "Das gibt kein süßes Saftglas.",
+     "b": "z_salz"
+    },
+    {
+     "t": "Öl",
+     "n": "Öl passt nicht dazu.",
+     "b": "z_oel"
+    }
+   ]
+  },
+  {
+   "f": "Wer sollte keinen schwarzen Rettich nehmen?",
+   "o": [
+    {
+     "t": "wer Gallensteine hat",
+     "r": 1,
+     "b": "arztkoffer"
+    },
+    {
+     "t": "wer im Garten arbeitet",
+     "n": "Das spricht nicht dagegen.",
+     "b": "g_umgraben"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum ist Rettich-Honig nichts für Babys?",
+  "o": [
+   {
+    "t": "Honig kann Keime enthalten, die Babys krank machen"
+   },
+   {
+    "t": "Er ist zu kalt",
+    "n": "Die Temperatur ist nicht das Problem."
+   },
+   {
+    "t": "Er ist zu dunkel",
+    "n": "Die Farbe spielt keine Rolle."
+   }
+  ]
+ },
+ "warum": "Der Honig zieht das Wasser nur nach und nach aus dem Rettich, und der Saft muss durch das kleine Loch tropfen. Das geht über Nacht von selbst.",
+ "bilder": {
+  "fertig": "rettich_honig",
+  "bereit": "hk3_rettich_bereit",
+  "hk3_rettich_deckel": "hk3_rettich_deckel",
+  "hk3_rettich_aushoehlen": "hk3_rettich_aushoehlen",
+  "hk3_rettich_loch": "hk3_rettich_loch",
+  "rettich_honig": "rettich_honig",
+  "abkochtopf": "abkochtopf",
+  "honigglas": "honigglas",
+  "z_salz": "z_salz",
+  "z_oel": "z_oel",
+  "arztkoffer": "arztkoffer",
+  "g_umgraben": "g_umgraben"
+ }
+}

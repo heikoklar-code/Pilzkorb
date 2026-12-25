@@ -1,0 +1,160 @@
+{
+ "name": "Wadenwickel",
+ "dauer": "Pro Wickel etwa 10 Minuten, höchstens drei nacheinander",
+ "oma": "Erst fühlen, dann wickeln.",
+ "lob": "Jetzt weißt du, wann ein Wickel hilft und wann nicht.",
+ "bereit": {
+  "zutaten": "Wasser, etwas kühler als der Körper, zwei Leinentücher, zwei Handtücher",
+  "geraete": "Schüssel, zwei dünne Leinentücher, zwei Handtücher, Fieberthermometer"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_wade_fuehlen"
+   ],
+   "was": [
+    "Hand fühlt den Fuß"
+   ],
+   "t": "Zuerst fühlen, ob Füße und Hände warm sind, und Fieber messen.",
+   "m": "Die Füße sind warm, niemand friert.",
+   "w": "Kalte Füße oder Schüttelfrost heißt: kein Wickel."
+  },
+  {
+   "b": [
+    "wadenwickel"
+   ],
+   "was": [
+    "Schüssel und Tücher"
+   ],
+   "t": "Die Tücher in körperwarmes Wasser tauchen und gut auswringen.",
+   "m": "Sie sind feucht, aber nicht tropfend.",
+   "w": "Am Handgelenk prüfen: kaum kühler als du selbst.",
+   "a": "Nie Eiswasser."
+  },
+  {
+   "b": [
+    "hk3_wade_wickeln"
+   ],
+   "was": [
+    "Wickel um die Wade"
+   ],
+   "t": "Glatt um die Unterschenkel wickeln, vom Knöchel bis unters Knie.",
+   "m": "Keine Falten drücken.",
+   "w": "Nicht zu eng.",
+   "a": "Die Füße bleiben frei und warm.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "wickeltuecher"
+   ],
+   "was": [
+    "Handtücher darüber"
+   ],
+   "t": "Locker mit trockenen Handtüchern abdecken, nach etwa 10 Minuten prüfen.",
+   "m": "Die Tücher sind warm geworden.",
+   "w": "Höchstens dreimal, dann Pause.",
+   "a": "Friert der Kranke, sofort abnehmen."
+  }
+ ],
+ "handgriff": {
+  "name": "Wickel falten",
+  "titel": "Den Wickel anlegen",
+  "bilder": [
+   [
+    "g_wickel_falten",
+    "Das Tuch längs falten."
+   ],
+   [
+    "hk3_wade_wickeln",
+    "Glatt und nicht zu fest wickeln."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Wasser, etwas kühler als der Körper",
+  "zwei Leinentücher",
+  "zwei Handtücher"
+ ],
+ "falsch": [
+  "Eiswasser",
+  "Plastikfolie",
+  "Alkohol"
+ ],
+ "fragen": [
+  {
+   "f": "Was prüfst du zuerst?",
+   "o": [
+    {
+     "t": "ob Füße und Hände warm sind",
+     "r": 1,
+     "b": "hk3_wade_fuehlen"
+    },
+    {
+     "t": "ob das Handtuch bunt ist",
+     "n": "Die Farbe hilft nicht.",
+     "b": "wickeltuecher"
+    }
+   ]
+  },
+  {
+   "f": "Welches Wasser nimmst du?",
+   "o": [
+    {
+     "t": "körperwarm, etwas kühler",
+     "r": 1,
+     "b": "wadenwickel"
+    },
+    {
+     "t": "eiskalt aus dem Brunnen",
+     "n": "Kälte lässt frieren.",
+     "b": "eis_bach"
+    }
+   ]
+  },
+  {
+   "f": "Der Kranke friert jetzt. Was tust du?",
+   "o": [
+    {
+     "t": "Wickel abnehmen",
+     "r": 1,
+     "b": "hk_q_fieber"
+    },
+    {
+     "t": "Fenster weit auf",
+     "n": "Wärme braucht er jetzt.",
+     "b": "hk_q_schatten"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann braucht es sofort Hilfe?",
+  "o": [
+   {
+    "t": "wenn jemand verwirrt ist oder schlecht atmet"
+   },
+   {
+    "t": "wenn das Handtuch nass ist",
+    "n": "Das gehört zum Wickel."
+   },
+   {
+    "t": "wenn die Füße warm sind",
+    "n": "Das ist die Voraussetzung."
+   }
+  ]
+ },
+ "warum": "Der Wickel nimmt nur sanft Wärme ab. Schnell und kalt würde der Körper mit Frieren und Zittern dagegenhalten.",
+ "bilder": {
+  "fertig": "wadenwickel",
+  "bereit": "hk3_wadenwickel_bereit",
+  "hk3_wade_fuehlen": "hk3_wade_fuehlen",
+  "wadenwickel": "wadenwickel",
+  "hk3_wade_wickeln": "hk3_wade_wickeln",
+  "wickeltuecher": "wickeltuecher",
+  "g_wickel_falten": "g_wickel_falten",
+  "eis_bach": "eis_bach",
+  "hk_q_fieber": "hk_q_fieber",
+  "hk_q_schatten": "hk_q_schatten"
+ }
+}

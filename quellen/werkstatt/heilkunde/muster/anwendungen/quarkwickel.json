@@ -1,0 +1,157 @@
+{
+ "name": "Quarkwickel",
+ "dauer": "Etwa 10 Minuten Arbeit (nach 30 Minuten Warten), aufgelegt 15 bis 20 Minuten",
+ "oma": "Kühl, weich und geduldig, mehr braucht es nicht.",
+ "lob": "Jetzt kannst du einen dicken Knöchel sanft kühlen.",
+ "bereit": {
+  "zutaten": "Quark, nicht eiskalt, ein Leinen- oder Baumwolltuch, ein Handtuch",
+  "geraete": "Löffel, zwei Tücher (ein dünnes, ein Handtuch)"
+ },
+ "schritte": [
+  {
+   "b": [
+    "z_quark"
+   ],
+   "was": [
+    "Schüssel mit Quark"
+   ],
+   "t": "Den Quark eine halbe Stunde vorher aus dem Kühlschrank nehmen.",
+   "m": "Er fühlt sich kühl an, aber nicht eisig.",
+   "w": "Zu kalt ist unangenehm."
+  },
+  {
+   "b": [
+    "quarkwickel"
+   ],
+   "was": [
+    "Quark auf Tuch"
+   ],
+   "t": "Etwa einen halben Zentimeter dick auf die Mitte des Tuchs streichen.",
+   "m": "Eine gleichmäßige Schicht ohne Löcher.",
+   "w": "Nicht bis an den Rand streichen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "g_wickel_falten"
+   ],
+   "was": [
+    "Tuch wird eingeschlagen"
+   ],
+   "t": "Die Ränder einschlagen, eine dünne Lage Stoff zeigt zur Haut.",
+   "m": "Nichts quillt an den Seiten heraus.",
+   "w": "So bleibt nichts an der Haut kleben."
+  },
+  {
+   "b": [
+    "hk3_quark_knie"
+   ],
+   "was": [
+    "Wickel auf dem Knie"
+   ],
+   "t": "Auf die warme Stelle legen und locker mit dem Handtuch bedecken.",
+   "m": "Es kühlt angenehm.",
+   "w": "Nach 15 bis 20 Minuten abnehmen und die Haut waschen.",
+   "a": "Nicht auf offene Haut."
+  }
+ ],
+ "handgriff": {
+  "name": "Wickel falten",
+  "titel": "Den Wickel falten",
+  "bilder": [
+   [
+    "quarkwickel",
+    "Den Quark nur in die Mitte streichen."
+   ],
+   [
+    "g_wickel_falten",
+    "Alle vier Ränder nach innen klappen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Quark, nicht eiskalt",
+  "ein Leinen- oder Baumwolltuch",
+  "ein Handtuch"
+ ],
+ "falsch": [
+  "Salz",
+  "Essig",
+  "Eiswürfel"
+ ],
+ "fragen": [
+  {
+   "f": "Der Quark kommt direkt aus dem Kühlschrank. Was tust du?",
+   "o": [
+    {
+     "t": "eine halbe Stunde warten",
+     "r": 1,
+     "b": "z_quark"
+    },
+    {
+     "t": "sofort auflegen",
+     "n": "Zu kalt ist nicht angenehm.",
+     "b": "hk_q_kuehlschrank"
+    }
+   ]
+  },
+  {
+   "f": "Wie liegt er auf der Haut?",
+   "o": [
+    {
+     "t": "durch eine Lage Tuch",
+     "r": 1,
+     "b": "g_wickel_falten"
+    },
+    {
+     "t": "Quark direkt in eine Wunde",
+     "n": "Auf offene Haut kommt nichts.",
+     "b": "hk_q_wunde"
+    }
+   ]
+  },
+  {
+   "f": "Wann nimmst du ihn ab?",
+   "o": [
+    {
+     "t": "wenn er warm geworden ist",
+     "r": 1,
+     "b": "quarkwickel"
+    },
+    {
+     "t": "erst morgen früh",
+     "n": "Warmer Quark kühlt nicht mehr.",
+     "b": "hk_q_schatten"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann gehört eine heiße Schwellung zum Arzt?",
+  "o": [
+   {
+    "t": "mit Fieber oder wenn sie schnell schlimmer wird"
+   },
+   {
+    "t": "wenn der Quark weiß ist",
+    "n": "Quark ist immer weiß."
+   },
+   {
+    "t": "wenn das Tuch kariert ist",
+    "n": "Das Muster ist egal."
+   }
+  ]
+ },
+ "warum": "Der Quark gibt Kühle nur langsam ab. Das ist sanfter als ein Eisbeutel, und darum liegt er eine Weile.",
+ "bilder": {
+  "fertig": "hk3_quark_knie",
+  "bereit": "hk3_quarkwickel_bereit",
+  "z_quark": "z_quark",
+  "quarkwickel": "quarkwickel",
+  "g_wickel_falten": "g_wickel_falten",
+  "hk3_quark_knie": "hk3_quark_knie",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_wunde": "hk_q_wunde",
+  "hk_q_schatten": "hk_q_schatten"
+ }
+}

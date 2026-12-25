@@ -1,0 +1,159 @@
+{
+ "name": "Ansteigendes Fußbad",
+ "dauer": "Etwa 15 Minuten im Wasser, danach 30 Minuten ruhen",
+ "oma": "Wärme kommt langsam, dann tut sie gut.",
+ "lob": "Jetzt kannst du kalte Füße wieder warm machen.",
+ "bereit": {
+  "zutaten": "eine Wanne, die bis über die Knöchel reicht, lauwarmes Wasser, ein Kessel heißes Wasser, ein Handtuch und Wollsocken",
+  "geraete": "Fußwanne, Kessel, am besten ein Badethermometer, Handtuch, Wollsocken, Stuhl"
+ },
+ "schritte": [
+  {
+   "b": [
+    "g_fusswanne"
+   ],
+   "was": [
+    "Wanne, Tuch und Socken"
+   ],
+   "t": "Wanne mit etwa 33 Grad warmem Wasser füllen, Tuch und Socken bereitlegen.",
+   "m": "Das Wasser fühlt sich nur lauwarm an.",
+   "w": "Setz dich bequem hin, bevor du die Füße hineinstellst.",
+   "a": "Stelle den Kessel so, dass niemand ihn umstößt.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "fussbad"
+   ],
+   "was": [
+    "Füße im Wasser"
+   ],
+   "t": "Die Füße hineinstellen, bis über die Knöchel im Wasser.",
+   "m": "Du sitzt ruhig und entspannt.",
+   "w": "Kräuter im Wasser sind nicht nötig."
+  },
+  {
+   "b": [
+    "hk3_fuss_zugiessen"
+   ],
+   "was": [
+    "heißes Wasser am Rand"
+   ],
+   "t": "Alle paar Minuten etwas heißes Wasser am Rand zugießen und verrühren.",
+   "m": "Die Wärme steigt, bleibt aber angenehm, höchstens etwa 40 Grad.",
+   "w": "Nach etwa 15 Minuten ist Schluss.",
+   "a": "Nie auf die Haut gießen."
+  },
+  {
+   "b": [
+    "hk3_fuss_socken"
+   ],
+   "was": [
+    "Wollsocken werden angezogen"
+   ],
+   "t": "Abtrocknen, Wollsocken anziehen und eine halbe Stunde ruhen.",
+   "m": "Die Füße bleiben lange warm.",
+   "w": "Auch zwischen den Zehen trocknen."
+  }
+ ],
+ "handgriff": {
+  "name": "Zugießen",
+  "titel": "Heißes Wasser zugießen",
+  "bilder": [
+   [
+    "g_fusswanne",
+    "Das Becken nur halb voll füllen, damit Platz zum Zugießen bleibt."
+   ],
+   [
+    "hk3_fuss_zugiessen",
+    "In kleinen Schlucken am Rand zugießen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "eine Wanne, die bis über die Knöchel reicht",
+  "lauwarmes Wasser",
+  "ein Kessel heißes Wasser",
+  "ein Handtuch und Wollsocken"
+ ],
+ "falsch": [
+  "Eiswürfel",
+  "Waschmittel",
+  "Alkohol"
+ ],
+ "fragen": [
+  {
+   "f": "Womit beginnst du?",
+   "o": [
+    {
+     "t": "mit lauwarmem Wasser",
+     "r": 1,
+     "b": "g_fusswanne"
+    },
+    {
+     "t": "mit fast kochendem Wasser",
+     "n": "Dann verbrennst du dich.",
+     "b": "einkochtopf"
+    }
+   ]
+  },
+  {
+   "f": "Wie machst du es wärmer?",
+   "o": [
+    {
+     "t": "am Rand langsam zugießen",
+     "r": 1,
+     "b": "hk3_fuss_zugiessen"
+    },
+    {
+     "t": "über die Füße schütten",
+     "n": "Das kann verbrühen.",
+     "b": "g_aufgiessen"
+    }
+   ]
+  },
+  {
+   "f": "Du hast Krampfadern. Was tust du?",
+   "o": [
+    {
+     "t": "das Bad lassen",
+     "r": 1,
+     "b": "arztkoffer"
+    },
+    {
+     "t": "extra heiß baden",
+     "n": "Gerade dann schadet Hitze.",
+     "b": "hk3_fuss_zugiessen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange ruhst du danach?",
+  "o": [
+   {
+    "t": "etwa eine halbe Stunde"
+   },
+   {
+    "t": "gar nicht",
+    "n": "Die Ruhe gehört dazu."
+   },
+   {
+    "t": "drei Tage",
+    "n": "So lange muss niemand liegen."
+   }
+  ]
+ },
+ "warum": "Die Haut gewöhnt sich Schritt für Schritt. Wer die Wärme zu schnell steigert, verbrennt sich oder bekommt Kreislaufprobleme.",
+ "bilder": {
+  "fertig": "fussbad",
+  "bereit": "hk3_fussbad_bereit",
+  "g_fusswanne": "g_fusswanne",
+  "fussbad": "fussbad",
+  "hk3_fuss_zugiessen": "hk3_fuss_zugiessen",
+  "hk3_fuss_socken": "hk3_fuss_socken",
+  "einkochtopf": "einkochtopf",
+  "g_aufgiessen": "g_aufgiessen",
+  "arztkoffer": "arztkoffer"
+ }
+}

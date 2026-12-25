@@ -1,0 +1,144 @@
+{
+ "name": "Gänseblümchentee",
+ "dauer": "Eine Viertelstunde",
+ "oma": "Das Blümchen für die Kleinen und die Großen.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Gänseblümchen von einer ungedüngten Wiese, Wasser",
+  "geraete": "kleines Körbchen, Sieb, Tasse mit Deckel, Wasserkessel, Teesieb"
+ },
+ "bilder": {
+  "fertig": "hk_gaensebl_fertig",
+  "bereit": "hk_gaensebl_bereit",
+  "gaensebluemchen": "gaensebluemchen",
+  "hk_gaensebl_waschen": "hk_gaensebl_waschen",
+  "hk_gaensebl_aufguss": "hk_gaensebl_aufguss",
+  "hk_gaensebl_fertig": "hk_gaensebl_fertig",
+  "q_hk_q_strasse": "hk_q_strasse",
+  "q_gaensebluemchen": "gaensebluemchen",
+  "q_hk_gaensebl_waschen": "hk_gaensebl_waschen",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_haut": "hk_q_haut"
+ },
+ "schritte": [
+  {
+   "b": [
+    "gaensebluemchen"
+   ],
+   "was": [
+    "Gänseblümchen auf der Wiese"
+   ],
+   "t": "Offene Blüten am Vormittag auf einer ungedüngten Wiese pflücken.",
+   "m": "Die Blüten sind weit offen und sauber.",
+   "w": "Wo Hunde laufen, pflücken wir nicht."
+  },
+  {
+   "b": [
+    "hk_gaensebl_waschen"
+   ],
+   "was": [
+    "Blüten im Sieb unter Wasser"
+   ],
+   "t": "Die Blüten kurz abspülen.",
+   "m": "Keine Erde und keine Tierchen mehr.",
+   "w": "Kurz, nicht baden."
+  },
+  {
+   "b": [
+    "hk_gaensebl_aufguss"
+   ],
+   "was": [
+    "zugedeckte Tasse mit Blüten"
+   ],
+   "t": "Mit kochendem Wasser übergießen und zugedeckt zehn Minuten ziehen lassen.",
+   "m": "Der Tee ist blassgelb.",
+   "w": "Deckel drauf."
+  },
+  {
+   "b": [
+    "hk_gaensebl_fertig"
+   ],
+   "was": [
+    "Tasse Gänseblümchentee"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Er schmeckt mild und ein wenig nussig.",
+   "w": "Ein altes Hausmittel, kein Wundermittel.",
+   "a": "Wer Kamille nicht verträgt, lässt ihn stehen."
+  }
+ ],
+ "zutaten": [
+  "Gänseblümchen von einer ungedüngten Wiese",
+  "Wasser"
+ ],
+ "falsch": [
+  "Blüten vom Hundeplatz",
+  "Öl",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Wo pflückst du?",
+   "o": [
+    {
+     "t": "am Straßenrand",
+     "b": "q_hk_q_strasse",
+     "n": "Dort sind sie schmutzig."
+    },
+    {
+     "t": "auf der ungedüngten Wiese",
+     "b": "q_gaensebluemchen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was tust du vor dem Aufgießen?",
+   "o": [
+    {
+     "t": "kurz abspülen",
+     "b": "q_hk_gaensebl_waschen",
+     "r": 1
+    },
+    {
+     "t": "in Öl wenden",
+     "b": "q_hk_q_oel",
+     "n": "Öl gehört nicht in den Tee."
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt den Tee stehen?",
+   "o": [
+    {
+     "t": "wer gern auf Bänken sitzt",
+     "b": "q_hk_q_schatten",
+     "n": "Das stört nicht."
+    },
+    {
+     "t": "wer Kamille nicht verträgt",
+     "b": "q_hk_q_haut",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ist die Wirkung bewiesen?",
+  "o": [
+   {
+    "t": "Nein, es ist ein altes Hausmittel"
+   },
+   {
+    "t": "Ja, ganz sicher",
+    "n": "Das hat niemand nachgewiesen."
+   },
+   {
+    "t": "Er ersetzt den Arzt",
+    "n": "Das tut kein Tee."
+   }
+  ]
+ },
+ "warum": "Die kleinen Blüten brauchen zehn Minuten, bis das Wasser nach ihnen schmeckt."
+}

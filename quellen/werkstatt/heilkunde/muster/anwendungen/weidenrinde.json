@@ -1,0 +1,145 @@
+{
+ "name": "Weidenrinde abkochen",
+ "dauer": "Eine halbe Stunde",
+ "oma": "Das Kopfwehmittel von früher. Nur für Große.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Weidenrinde aus dem Kräuterladen, Wasser",
+  "geraete": "Teelöffel, kleiner Topf, Sieb, große Tasse"
+ },
+ "bilder": {
+  "fertig": "hk_weidenrinde_fertig",
+  "bereit": "hk_weidenrinde_bereit",
+  "weidenrinde": "weidenrinde",
+  "hk_weidenrinde_kochen": "hk_weidenrinde_kochen",
+  "hk_weidenrinde_seihen": "hk_weidenrinde_seihen",
+  "hk_weidenrinde_fertig": "hk_weidenrinde_fertig",
+  "q_hk_q_kind": "hk_q_kind",
+  "q_hk_weidenrinde_fertig": "hk_weidenrinde_fertig",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_essen": "hk_q_essen",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_abkochtopf": "abkochtopf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "weidenrinde"
+   ],
+   "was": [
+    "getrocknete Weidenrinde"
+   ],
+   "t": "Zwei Teelöffel zerkleinerte Rinde abmessen.",
+   "m": "Gestrichene Löffel, nicht gehäuft.",
+   "w": "Mehr hilft nicht mehr."
+  },
+  {
+   "b": [
+    "hk_weidenrinde_kochen"
+   ],
+   "was": [
+    "Rinde kocht im Topf"
+   ],
+   "t": "Mit einer großen Tasse Wasser ansetzen und fünfzehn Minuten kochen.",
+   "m": "Der Sud ist rötlich braun.",
+   "w": "Schau ab und zu hinein, damit nichts anbrennt.",
+   "a": "Heißer Topf, pass auf."
+  },
+  {
+   "b": [
+    "hk_weidenrinde_seihen"
+   ],
+   "was": [
+    "Sud läuft durch ein Sieb"
+   ],
+   "t": "Durch ein Sieb gießen.",
+   "m": "Keine Rindenstücke in der Tasse.",
+   "w": "Er ist bitter, das gehört so."
+  },
+  {
+   "b": [
+    "hk_weidenrinde_fertig"
+   ],
+   "was": [
+    "Tasse mit Weidenrindensud"
+   ],
+   "t": "Nach dem Essen trinken, höchstens drei Tassen am Tag.",
+   "m": "Er ist warm, nicht heiß.",
+   "w": "Nur für Große.",
+   "a": "Nichts unter 18, in der Schwangerschaft, bei Aspirin-Unverträglichkeit oder mit Blutverdünnern."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Weidenrinde aus dem Kräuterladen",
+  "Wasser"
+ ],
+ "falsch": [
+  "Honig für das Baby",
+  "Weißwein für die Kinder",
+  "Schmerztabletten dazu"
+ ],
+ "fragen": [
+  {
+   "f": "Wer darf den Sud nicht trinken?",
+   "o": [
+    {
+     "t": "Kinder",
+     "b": "q_hk_q_kind",
+     "r": 1
+    },
+    {
+     "t": "Erwachsene ohne Beschwerden vom Aspirin",
+     "b": "q_hk_weidenrinde_fertig",
+     "n": "Sie dürfen, wenn sonst nichts dagegen spricht."
+    }
+   ]
+  },
+  {
+   "f": "Wann trinkst du ihn?",
+   "o": [
+    {
+     "t": "auf ganz leeren Magen",
+     "b": "q_klares_wasser",
+     "n": "Er kann den Magen reizen."
+    },
+    {
+     "t": "nach dem Essen",
+     "b": "q_hk_q_essen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Das Kopfweh bleibt länger als einen Tag. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "b": "q_hk_q_arzt",
+     "r": 1
+    },
+    {
+     "t": "die doppelte Menge kochen",
+     "b": "q_abkochtopf",
+     "n": "Mehr ist gefährlich."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Womit ist der Wirkstoff der Weide verwandt?",
+  "o": [
+   {
+    "t": "mit dem im Aspirin"
+   },
+   {
+    "t": "mit Vitamin C",
+    "n": "Das ist etwas anderes."
+   },
+   {
+    "t": "mit Zucker",
+    "n": "Er ist sehr bitter."
+   }
+  ]
+ },
+ "warum": "Das Salicin löst sich nur langsam aus der Rinde, darum wird eine Viertelstunde gekocht."
+}

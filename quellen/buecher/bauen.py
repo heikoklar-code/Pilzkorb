@@ -30,6 +30,10 @@ for b in daten.values():
         for x in s['r']:
             assert len(set(x['s'])) == len(x['s']) and not set(x['f']) & set(x['z']), x['k']
             assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', x['img'] + '.webp')), x['img']
+daten['kb']['hg'] = json.load(open(os.path.join(HIER, 'handgriffe', 'karten.json'), encoding='utf-8'))
+for c in daten['kb']['hg']:
+    for q in c['bilder']:
+        assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', q['bild'] + '.webp')), q['bild']
 s = open(pfad, encoding='utf-8').read()
 a, e = s.index('/*BUCH-START*/') + 14, s.index('/*BUCH-END*/')
 s = s[:a] + 'const BUCH=' + json.dumps(daten, ensure_ascii=False, separators=(',', ':')) + ';' + s[e:]

@@ -1,0 +1,172 @@
+{
+ "name": "Zwiebelsirup",
+ "dauer": "Etwa 15 Minuten Arbeit, dann 3 bis 4 Stunden ziehen lassen",
+ "oma": "Die Zwiebel arbeitet für uns, wir müssen nur warten.",
+ "lob": "Jetzt weißt du, was deine Oma an Winterabenden gemacht hat.",
+ "bereit": {
+  "zutaten": "Zwiebeln, Zucker oder Honig, ein Schraubglas mit Deckel",
+  "geraete": "Schneidebrett, Messer, Löffel, Schraubglas mit Deckel, kleines Sieb"
+ },
+ "schritte": [
+  {
+   "b": [
+    "g_zwiebel_wuerfeln"
+   ],
+   "was": [
+    "Zwiebel wird gewürfelt"
+   ],
+   "t": "Die Zwiebeln schälen und in kleine Würfel schneiden.",
+   "m": "Die Würfel sind etwa so klein wie Erbsen.",
+   "w": "Je kleiner, desto mehr Saft kommt heraus.",
+   "a": "Halte die Finger beim Schneiden eingerollt.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_zwiebel_schichten"
+   ],
+   "was": [
+    "Zwiebel und Zucker im Glas"
+   ],
+   "t": "Abwechselnd Zwiebel und Zucker oder Honig ins Glas schichten, ganz oben Zucker.",
+   "m": "Man sieht die Schichten durch das Glas.",
+   "w": "Ein sauberes Glas, damit nichts verdirbt."
+  },
+  {
+   "b": [
+    "zwiebelsirup"
+   ],
+   "was": [
+    "Saft steht im Glas"
+   ],
+   "t": "Deckel drauf und 3 bis 4 Stunden stehen lassen.",
+   "m": "Unten steht klarer, süßer Saft.",
+   "w": "Ab und zu darfst du das Glas sanft schwenken."
+  },
+  {
+   "b": [
+    "g_abseihen"
+   ],
+   "was": [
+    "durch ein Sieb gießen"
+   ],
+   "t": "Den Saft durch ein Sieb in ein kleines Glas gießen und kühl stellen.",
+   "m": "Im Glas ist nur Saft, keine Würfel.",
+   "w": "In ein, zwei Tagen aufbrauchen. Riecht er vergoren, kommt er weg.",
+   "a": "Mit Honig nie für Kinder unter einem Jahr."
+  }
+ ],
+ "handgriff": {
+  "name": "Würfeln",
+  "titel": "Die Zwiebel würfeln",
+  "bilder": [
+   [
+    "z_zwiebel",
+    "Die Zwiebel halbieren und schälen, die Wurzel dranlassen."
+   ],
+   [
+    "g_zwiebel_wuerfeln",
+    "Längs und quer einschneiden, dann fallen kleine Würfel ab."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Zwiebeln",
+  "Zucker oder Honig",
+  "ein Schraubglas mit Deckel"
+ ],
+ "falsch": [
+  "Spülmittel",
+  "Essig",
+  "rohe Pilze"
+ ],
+ "fragen": [
+  {
+   "f": "Die Zwiebeln sind geschnitten. Was kommt ins Glas dazu?",
+   "o": [
+    {
+     "t": "Zucker oder Honig",
+     "r": 1,
+     "b": "honigglas"
+    },
+    {
+     "t": "Essig",
+     "n": "Das wird sauer, kein Sirup.",
+     "b": "z_essig"
+    },
+    {
+     "t": "Salz",
+     "n": "Salz macht daraus keinen Sirup.",
+     "b": "z_salz"
+    }
+   ]
+  },
+  {
+   "f": "Das Glas ist gefüllt. Was jetzt?",
+   "o": [
+    {
+     "t": "zudecken und warten",
+     "r": 1,
+     "b": "zwiebelsirup"
+    },
+    {
+     "t": "auf dem Herd scharf braten",
+     "n": "Dann hast du Röstzwiebeln.",
+     "b": "g_anbraten"
+    },
+    {
+     "t": "sofort wegschütten",
+     "n": "Der Saft kommt erst mit der Zeit.",
+     "b": "g_abseihen"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit dem fertigen Sirup?",
+   "o": [
+    {
+     "t": "in den Kühlschrank",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "in die Sonne ans Fenster",
+     "n": "Dort verdirbt er schnell.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Für wen ist Sirup mit Honig verboten?",
+  "o": [
+   {
+    "t": "für Kinder unter einem Jahr"
+   },
+   {
+    "t": "für alle Erwachsenen",
+    "n": "Erwachsene dürfen ihn nehmen."
+   },
+   {
+    "t": "für Leute mit kalten Füßen",
+    "n": "Kalte Füße sind kein Hindernis."
+   }
+  ]
+ },
+ "warum": "Der Zucker zieht den Saft nur langsam aus den Zwiebelzellen. Nach ein paar Stunden ist genug da. Schneller geht es nicht ohne Kochen.",
+ "bilder": {
+  "fertig": "zwiebelsirup",
+  "bereit": "hk3_zwiebelsirup_bereit",
+  "g_zwiebel_wuerfeln": "g_zwiebel_wuerfeln",
+  "hk3_zwiebel_schichten": "hk3_zwiebel_schichten",
+  "zwiebelsirup": "zwiebelsirup",
+  "g_abseihen": "g_abseihen",
+  "z_zwiebel": "z_zwiebel",
+  "honigglas": "honigglas",
+  "z_essig": "z_essig",
+  "z_salz": "z_salz",
+  "g_anbraten": "g_anbraten",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

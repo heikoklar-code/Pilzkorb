@@ -1,0 +1,156 @@
+{
+ "name": "Melissentee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Riecht nach Zitrone und ist doch keine.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Zitronenmelisse aus dem Garten, Wasser",
+  "geraete": "Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel"
+ },
+ "bilder": {
+  "fertig": "melissentee",
+  "bereit": "hk_melisse_bereit",
+  "aufguss": "hk_melisse_aufguss",
+  "deckel": "tee_deckel",
+  "seihen": "hk_melisse_seihen",
+  "trocken": "t_melisse",
+  "pflanze": "melisse",
+  "q_z_zitrone": "z_zitrone",
+  "q_z_zwiebel": "z_zwiebel",
+  "q_tee_deckel": "tee_deckel",
+  "q_z_zucker": "z_zucker",
+  "q_melissentee": "melissentee",
+  "q_hk_q_fieber": "hk_q_fieber"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Melisse vor der Blüte"
+   ],
+   "t": "Triebe vor der Blüte ernten, am Vormittag, und abspülen.",
+   "m": "Die Blätter riechen gerieben nach Zitrone.",
+   "w": "Schneid oberhalb vom Boden, dann wächst sie nach."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "zerzupfte Melissenblätter"
+   ],
+   "t": "Die Blätter leicht zerzupfen und in die Kanne geben.",
+   "m": "Der Zitronenduft wird stärker.",
+   "w": "Nur heile, grüne Blätter."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Es steigt ein Zitronenduft auf.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Deckel auf der Tasse"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "Zitronenmelisse",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Pfeffer",
+  "Öl",
+  "Senf"
+ ],
+ "fragen": [
+  {
+   "f": "Wonach riecht die Melisse?",
+   "o": [
+    {
+     "t": "nach Zwiebel",
+     "n": "Dann hast du etwas anderes in der Hand.",
+     "b": "q_z_zwiebel"
+    },
+    {
+     "t": "nach Zitrone",
+     "r": 1,
+     "b": "q_z_zitrone"
+    }
+   ]
+  },
+  {
+   "f": "Warum kommt der Deckel drauf?",
+   "o": [
+    {
+     "t": "Damit der Duft im Tee bleibt",
+     "r": 1,
+     "b": "q_tee_deckel"
+    },
+    {
+     "t": "Damit er süßer wird",
+     "n": "Süß macht nur, was man hineintut.",
+     "b": "q_z_zucker"
+    }
+   ]
+  },
+  {
+   "f": "Wann trinkt man ihn?",
+   "o": [
+    {
+     "t": "statt zum Arzt bei hohem Fieber",
+     "n": "Hohes Fieber gehört zum Arzt.",
+     "b": "q_hk_q_fieber"
+    },
+    {
+     "t": "wenn man nicht zur Ruhe kommt",
+     "r": 1,
+     "b": "q_melissentee"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann erntest du die Melisse am besten?",
+  "o": [
+   {
+    "t": "Vor der Blüte"
+   },
+   {
+    "t": "Wenn sie verblüht ist",
+    "n": "Dann duftet sie schwächer."
+   },
+   {
+    "t": "Im Winter",
+    "n": "Da hat sie kaum Blätter."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

@@ -1,0 +1,167 @@
+{
+ "name": "Eichenrinde abkochen",
+ "dauer": "Etwa eine Stunde mit Abkühlen",
+ "oma": "Vom stehenden Baum schält man nichts.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Eichenrinde, Wasser",
+  "geraete": "Topf, Löffel, Sieb, Schüssel, ein altes sauberes Tuch"
+ },
+ "bilder": {
+  "fertig": "hk_eichenrinde_umschlag",
+  "bereit": "hk_eichenrinde_bereit",
+  "eichenrinde_stuecke": "eichenrinde_stuecke",
+  "hk_eichenrinde_kalt": "hk_eichenrinde_kalt",
+  "hk_eichenrinde_kochen": "hk_eichenrinde_kochen",
+  "hk_eichenrinde_seihen": "hk_eichenrinde_seihen",
+  "hk_eichenrinde_umschlag": "hk_eichenrinde_umschlag",
+  "q_hk_q_ritzen": "hk_q_ritzen",
+  "q_eichenrinde_stuecke": "eichenrinde_stuecke",
+  "q_hk_eichenrinde_kochen": "hk_eichenrinde_kochen",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_umschlag": "hk_q_umschlag",
+  "q_hk_q_wunde": "hk_q_wunde"
+ },
+ "schritte": [
+  {
+   "b": [
+    "eichenrinde_stuecke",
+    "hk_eichenrinde_kalt"
+   ],
+   "was": [
+    "Eichenrindenstücke",
+    "Rinde in kaltem Wasser"
+   ],
+   "t": "Zwei Esslöffel Rinde in einen halben Liter kaltes Wasser geben.",
+   "m": "Alle Stücke sind bedeckt.",
+   "w": "Gekaufte Rinde, der Baum bleibt heil."
+  },
+  {
+   "b": [
+    "hk_eichenrinde_kochen"
+   ],
+   "was": [
+    "Rinde köchelt im Topf"
+   ],
+   "t": "Aufkochen und fünfzehn Minuten leise köcheln lassen.",
+   "m": "Der Sud ist dunkelbraun.",
+   "w": "Das riecht wie in der Gerberei.",
+   "a": "Heißer Topf, pass auf.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk_eichenrinde_seihen"
+   ],
+   "was": [
+    "brauner Sud läuft durch ein Sieb"
+   ],
+   "t": "Durch ein Sieb gießen und abkühlen lassen.",
+   "m": "Der Sud ist nur noch lauwarm oder kalt.",
+   "w": "Heiß gehört er nicht auf die Haut."
+  },
+  {
+   "b": [
+    "hk_eichenrinde_umschlag"
+   ],
+   "was": [
+    "getränktes Tuch auf dem Unterarm"
+   ],
+   "t": "Ein Tuch tränken, leicht ausdrücken und auf die gereizte Stelle legen.",
+   "m": "Das Tuch liegt kühl und angenehm.",
+   "w": "Er färbt, nimm ein altes Tuch.",
+   "a": "Nicht auf große offene Wunden. Nach einer Woche ohne Besserung zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Eichenrinde aus dem Kräuterladen",
+  "Wasser"
+ ],
+ "falsch": [
+  "Rinde vom lebenden Baum schälen",
+  "Honig",
+  "Butter"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du die Rinde?",
+   "o": [
+    {
+     "t": "vom stehenden Baum geschält",
+     "b": "q_hk_q_ritzen",
+     "n": "Der Baum kann daran sterben."
+    },
+    {
+     "t": "gekauft im Kräuterladen",
+     "b": "q_eichenrinde_stuecke",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie lange köchelt sie?",
+   "o": [
+    {
+     "t": "fünfzehn Minuten",
+     "b": "q_hk_eichenrinde_kochen",
+     "r": 1
+    },
+    {
+     "t": "gar nicht",
+     "b": "q_klares_wasser",
+     "n": "Die harte Rinde muss kochen."
+    }
+   ]
+  },
+  {
+   "f": "Wohin kommt der Umschlag nicht?",
+   "o": [
+    {
+     "t": "auf eine kleine gereizte Stelle",
+     "b": "q_hk_q_umschlag",
+     "n": "Dafür ist er gedacht."
+    },
+    {
+     "t": "auf große offene Wunden",
+     "b": "q_hk_q_wunde",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Stoffe stecken in der Rinde?",
+  "o": [
+   {
+    "t": "Gerbstoffe"
+   },
+   {
+    "t": "Zucker",
+    "n": "Zucker ist es nicht."
+   },
+   {
+    "t": "Öl",
+    "n": "Öl ist es nicht."
+   }
+  ]
+ },
+ "warum": "Die Rinde muss eine Viertelstunde köcheln, und der Sud muss abkühlen, bevor er auf die Haut darf.",
+ "handgriff": {
+  "name": "Abkochen",
+  "titel": "Hartes abkochen",
+  "bilder": [
+   [
+    "hk_eichenrinde_kalt",
+    "Rinde oder Wurzel in kaltes Wasser geben."
+   ],
+   [
+    "hk_eichenrinde_kochen",
+    "Aufkochen und dann nur noch leise köcheln."
+   ],
+   [
+    "hk_eichenrinde_seihen",
+    "Durch ein Sieb gießen."
+   ]
+  ]
+ }
+}

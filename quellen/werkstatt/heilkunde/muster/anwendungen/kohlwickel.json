@@ -1,0 +1,157 @@
+{
+ "name": "Kohlwickel",
+ "dauer": "Etwa 15 Minuten Arbeit, aufgelegt mindestens 1 Stunde, auch über Nacht",
+ "oma": "Kohl gehört nicht nur in den Topf.",
+ "lob": "Jetzt kannst du deiner Oma beim nächsten dicken Knie helfen.",
+ "bereit": {
+  "zutaten": "Wirsing oder Weißkohl, ein Nudelholz, ein Tuch und eine Binde",
+  "geraete": "Messer, Brett, Nudelholz, Tuch, Mullbinde oder Schal"
+ },
+ "schritte": [
+  {
+   "b": [
+    "wirsing"
+   ],
+   "was": [
+    "ganzer Wirsing"
+   ],
+   "t": "Ein paar äußere, saftige Blätter ablösen und waschen.",
+   "m": "Die Blätter sind sauber und ohne braune Stellen.",
+   "w": "Welke Blätter geben keinen Saft."
+  },
+  {
+   "b": [
+    "hk3_kohl_rippe"
+   ],
+   "was": [
+    "Rippe wird herausgeschnitten"
+   ],
+   "t": "Die dicke Mittelrippe keilförmig herausschneiden.",
+   "m": "Das Blatt liegt flach.",
+   "w": "Die Rippe kommt in die Suppe.",
+   "a": "Schneide auf dem Brett, weg vom Körper.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "kohlwickel"
+   ],
+   "was": [
+    "Blätter werden gewalzt"
+   ],
+   "t": "Mit dem Nudelholz walzen, bis Saft glänzt.",
+   "m": "Die Blätter sind weich und feucht.",
+   "w": "Fest, aber nicht zerreißen."
+  },
+  {
+   "b": [
+    "hk3_kohl_knie"
+   ],
+   "was": [
+    "Kohl auf dem Knie"
+   ],
+   "t": "Die Blätter überlappend aufs Knie legen, Tuch darüber, locker binden.",
+   "m": "Nichts rutscht, das Bein wird nicht abgeschnürt.",
+   "w": "Mindestens eine Stunde, danach die Haut waschen.",
+   "a": "Nicht zu fest binden, nicht auf offene Haut."
+  }
+ ],
+ "handgriff": {
+  "name": "Walzen",
+  "titel": "Kohlblätter walzen",
+  "bilder": [
+   [
+    "hk3_kohl_rippe",
+    "Erst die dicke Rippe herausschneiden."
+   ],
+   [
+    "kohlwickel",
+    "Dann mit dem Nudelholz walzen, bis Saft kommt."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Wirsing oder Weißkohl",
+  "ein Nudelholz",
+  "ein Tuch und eine Binde"
+ ],
+ "falsch": [
+  "Fett zum Braten",
+  "Plastikfolie",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Die Blätter sind gewaschen. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "die dicke Rippe herausschneiden",
+     "r": 1,
+     "b": "hk3_kohl_rippe"
+    },
+    {
+     "t": "die Blätter braten",
+     "n": "Gebraten sind sie Essen, kein Wickel.",
+     "b": "g_anbraten"
+    }
+   ]
+  },
+  {
+   "f": "Wann ist das Blatt bereit?",
+   "o": [
+    {
+     "t": "wenn Saft glänzt",
+     "r": 1,
+     "b": "kohlwickel"
+    },
+    {
+     "t": "wenn es hart ist",
+     "n": "Harte Blätter liegen nicht an.",
+     "b": "wirsing"
+    }
+   ]
+  },
+  {
+   "f": "Die Haut juckt und wird rot. Was tust du?",
+   "o": [
+    {
+     "t": "Wickel abnehmen",
+     "r": 1,
+     "b": "hk_q_haut"
+    },
+    {
+     "t": "noch eine Lage darauflegen",
+     "n": "Erst recht nicht, die Haut wehrt sich.",
+     "b": "hk3_kohl_knie"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann gehört ein Knie zum Arzt?",
+  "o": [
+   {
+    "t": "wenn es heiß und dick ist oder man nicht auftreten kann"
+   },
+   {
+    "t": "wenn der Kohl grün ist",
+    "n": "Grün ist richtig."
+   },
+   {
+    "t": "wenn das Nudelholz alt ist",
+    "n": "Das spielt keine Rolle."
+   }
+  ]
+ },
+ "warum": "Saft und Wärme der Haut brauchen Zeit, um zu wirken, was auch immer dabei hilft. Darum liegt der Wickel mindestens eine Stunde.",
+ "bilder": {
+  "fertig": "kohlwickel",
+  "bereit": "hk3_kohlwickel_bereit",
+  "wirsing": "wirsing",
+  "hk3_kohl_rippe": "hk3_kohl_rippe",
+  "kohlwickel": "kohlwickel",
+  "hk3_kohl_knie": "hk3_kohl_knie",
+  "g_anbraten": "g_anbraten",
+  "hk_q_haut": "hk_q_haut"
+ }
+}

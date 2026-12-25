@@ -1,0 +1,145 @@
+{
+ "name": "Rotöl aus Johanniskraut",
+ "dauer": "Vier bis sechs Wochen im Hellen",
+ "oma": "Rot wie Blut, dabei aus gelben Blüten. Halt ein Blatt gegen das Licht: Lauter helle Pünktchen, und die Knospe färbt dir die Finger rot, dann ist es das richtige. Nach dem Einreiben bleibst du aus der Sonne.",
+ "lob": "So rot war meines nur in guten Jahren.",
+ "bereit": {
+  "zutaten": "blühendes Johanniskraut (Blüten und Knospen), Olivenöl",
+  "geraete": "weites Glas, Holzlöffel, sauberes Tuch, dunkle Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "rotoel",
+  "bereit": "hk_rotoel_bereit",
+  "s0": "johanniskraut_rot",
+  "s1": "hk_rotoel_ansetzen",
+  "s2": "hk_rotoel_seihen",
+  "s3": "rotoel",
+  "q_johanniskraut_rot": "johanniskraut_rot",
+  "q_johanniskraut": "johanniskraut",
+  "q_rotoel": "rotoel",
+  "q_hk_rotoel_ansetzen": "hk_rotoel_ansetzen",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_sonne": "hk_q_sonne"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "Knospe färbt die Finger rot"
+   ],
+   "t": "Blüten und Knospen an einem trockenen Tag pflücken und anwelken lassen.",
+   "m": "Beim Zerreiben werden die Finger rot.",
+   "w": "Lass immer genug für die Bienen stehen."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Blüten mit Öl bedecken"
+   ],
+   "t": "Die Blüten leicht zerdrücken, mit Öl bedecken und hell stellen.",
+   "m": "Alles liegt unter dem Öl.",
+   "w": "Die ersten Tage nur ein Tuch drauf.",
+   "a": "Die ganze Pflanze mit Wurzel kommt nicht hinein."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Rotes Öl abseihen"
+   ],
+   "t": "Wenn das Öl rot ist, durch ein Tuch abseihen.",
+   "m": "Das Öl leuchtet rot.",
+   "w": "Zieh alte Sachen an, das färbt."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiges Rotöl"
+   ],
+   "t": "In eine dunkle Flasche füllen und beschriften.",
+   "m": "Name und Datum stehen drauf.",
+   "w": "Dunkel bleibt es schön rot.",
+   "a": "Danach nicht gleich in die pralle Sonne."
+  }
+ ],
+ "zutaten": [
+  "blühendes Johanniskraut (Blüten und Knospen)",
+  "Olivenöl"
+ ],
+ "falsch": [
+  "die ganze Pflanze mit Wurzel",
+  "Wasser",
+  "Essig und Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Was pflückst du?",
+   "o": [
+    {
+     "t": "Blüten und Knospen",
+     "b": "q_johanniskraut_rot",
+     "r": 1
+    },
+    {
+     "t": "die ganze Pflanze mit Wurzel",
+     "b": "q_johanniskraut",
+     "n": "Die Wurzel bleibt in der Erde."
+    }
+   ]
+  },
+  {
+   "f": "Wann ist das Öl fertig?",
+   "o": [
+    {
+     "t": "wenn es rot ist",
+     "b": "q_rotoel",
+     "r": 1
+    },
+    {
+     "t": "gleich nach dem Übergießen",
+     "b": "q_hk_rotoel_ansetzen",
+     "n": "Die Farbe braucht Wochen."
+    }
+   ]
+  },
+  {
+   "f": "Du hast dich eingerieben. Wohin?",
+   "o": [
+    {
+     "t": "lieber in den Schatten",
+     "b": "q_hk_q_schatten",
+     "r": 1
+    },
+    {
+     "t": "in die pralle Sonne",
+     "b": "q_hk_q_sonne",
+     "n": "Die Haut kann empfindlich werden."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Jemand nimmt täglich Tabletten und will Johanniskraut schlucken. Was sagst du?",
+  "o": [
+   {
+    "t": "Erst den Arzt fragen"
+   },
+   {
+    "t": "Einfach dazu nehmen",
+    "n": "Es kann die Tabletten schwächen."
+   },
+   {
+    "t": "Doppelt so viel nehmen",
+    "n": "Auf keinen Fall."
+   }
+  ]
+ },
+ "warum": "Der rote Farbstoff geht nur langsam ins Öl. Die Farbe zeigt, wann es so weit ist."
+}

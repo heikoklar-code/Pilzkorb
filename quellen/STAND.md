@@ -14,7 +14,6 @@ Zuletzt geändert: 24.12.2026
 - Bilder bis Serie 152 (151: 4 abgelegt, 8 verworfen).
 
 ## Offen
-- Kochbuch Stufe 1 einbauen (Heiko 24.12. „alles starten“): 12 Gerichte mit Zuschauen/Mitmachen/Aus dem Kopf (`quellen/werkstatt/kochbuch/muster/`, Gruppen C1, C2) und 29 Handgriff-Karten. Spieler-Ansicht wie bei Heilkunde Stufe 5 (`muOpen` in index.html).
 - Tiere nach Jahreszeit: Monate in `TMON` (index.html), 24.12. nach Meldung „Kaisermantel im Dezember“. In Paket r45. Neue Tiere dort eintragen.
 - Räume: Schilder sind unsichtbar (auch am Handy, Wunsch von Heiko) und erscheinen beim Zeigen; Tippen auf Figur/Gegenstand öffnet; Begrüßung verschwindet beim Klick daneben (24.12.). In Paket r42.
 - Vorlesen ausgeschaltet (`VORLESEN=0`, Heiko 24.12.), bis das Stimmenproblem gelöst ist. In Paket r42.
@@ -45,3 +44,12 @@ Zuletzt geändert: 24.12.2026
 
 - 24.12.2026: Auch die 155 älteren Arten sind in den Stufen 4 bis 7 vertieft (AUFTRAG_Vertiefung2.md). 268 ⚠-Stellen in den Stufen 4 bis 7 aller 195 Arten. Eingebaut mit Paket r45. Offen in der Naturkunde: Arten für Stufe 6 und 7 (je 40).
 - Kochbuch-Gruppe C5 liegt fertig mit Bildern in der Werkstatt (6 Gerichte), noch nicht ins Spiel eingebaut.
+
+## Kochbuch Stufe 1 eingebaut (24.12.2026, noch in keinem Paket)
+- 12 Gerichte mit Zuschauen, Mitmachen, Aus dem Kopf (Daten `quellen/buecher/anwendungen/`), 29 Handgriff-Karten (`quellen/buecher/handgriffe/karten.json`) in der Küche unter „✋ Handgriffe“ und als Knopf beim passenden Schritt. Zuordnung Schritt → Karte hat der Einbau-Strang festgelegt.
+- Beim nächsten Paket: Anleitung ergänzen.
+
+## Heilkunde Stufe 1 (24.12.2026)
+- "Sammeln und Tee", 12 Einträge fertig in `quellen/werkstatt/heilkunde/` (siehe `LIESMICH_Stufe1.md`). 42 Bilder (Serie 284) noch nicht bestellt, noch nicht eingebaut.
+- Heilkunde Stufe 2 liegt als Entwurf in `quellen/werkstatt/heilkunde/` (LIESMICH_Stufe2.md); Bilder Serie 290 noch nicht bestellt.
+- 24.12.2026: Stufe 6 recherchiert (40 Arten in quellen/wissen, AUFTRAG_Stufe6.md), auf Wiederholungen gegengelesen. Noch nicht in bauen.py und nicht im Spiel.

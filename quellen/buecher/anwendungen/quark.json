@@ -1,0 +1,152 @@
+{
+ "name": "Kräuterquark",
+ "dauer": "Etwa 15 Minuten · für zwei Personen",
+ "oma": "Nimm dir Zeit beim Waschen. Jedes Blatt darf dir einmal in die Augen schauen.",
+ "lob": "So einen Quark stelle ich mir sofort neben die Pellkartoffeln.",
+ "bereit": {
+  "zutaten": "Bärlauch, Quark, Milch, Salz, Pfeffer",
+  "geraete": "Schüssel, Löffel, Messer, Brett, Tuch"
+ },
+ "bilder": {
+  "fertig": "kraeuterquark",
+  "bereit": "k1_quark_bereit",
+  "waschen": "k1_quark_waschen",
+  "schneiden": "k1_quark_schneiden",
+  "ruehren": "k1_quark_ruehren",
+  "heben": "k1_quark_heben",
+  "grob": "k1_quark_grob"
+ },
+ "schritte": [
+  {
+   "b": [
+    "waschen"
+   ],
+   "was": [
+    "Bärlauch wird Blatt für Blatt gewaschen und angesehen"
+   ],
+   "t": "Jedes Blatt einzeln ansehen, waschen und trocken tupfen.",
+   "m": "Jedes Blatt riecht beim Reiben nach Knoblauch und hat einen eigenen Stiel aus dem Boden.",
+   "w": "Gründlich waschen, die Blätter wachsen dicht am Waldboden.",
+   "a": "Maiglöckchen und Herbstzeitlose sehen ähnlich aus und sind sehr giftig. Was du nicht sicher kennst, kommt nicht in die Schüssel.",
+   "hg": [
+    "kraeuter_waschen"
+   ]
+  },
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Bärlauch wird fein geschnitten"
+   ],
+   "t": "Die Blätter fein schneiden.",
+   "m": "Es sind schmale, feine Streifchen, die frisch duften.",
+   "w": "Ein scharfes Messer schneidet, ein stumpfes quetscht.",
+   "hg": [
+    "kraeuter_hacken"
+   ]
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Quark wird mit Milch glatt gerührt"
+   ],
+   "t": "Den Quark mit einem Schuss Milch glatt rühren.",
+   "m": "Er glänzt und hat keine Klümpchen.",
+   "w": "Erst wenig Milch, nachgießen kannst du immer.",
+   "hg": [
+    "quark"
+   ]
+  },
+  {
+   "b": [
+    "heben"
+   ],
+   "was": [
+    "Kräuter, Salz und Pfeffer werden untergerührt"
+   ],
+   "t": "Kräuter, Salz und Pfeffer unterrühren.",
+   "m": "Die grünen Streifchen sind überall gleich verteilt.",
+   "w": "Probier einmal, bevor du nachsalzt."
+  }
+ ],
+ "zutaten": [
+  "Bärlauch",
+  "Quark",
+  "Milch",
+  "Salz",
+  "Pfeffer"
+ ],
+ "falsch": [
+  "Zucker",
+  "Mehl",
+  "Essiggurken"
+ ],
+ "fragen": [
+  {
+   "f": "Der Bärlauch ist gesammelt. Was kommt zuerst?",
+   "o": [
+    {
+     "t": "gleich klein schneiden",
+     "n": "Erst jedes Blatt ansehen und waschen.",
+     "b": "schneiden"
+    },
+    {
+     "t": "ansehen und waschen",
+     "r": 1,
+     "b": "waschen"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Quark ist richtig?",
+   "o": [
+    {
+     "t": "dieser",
+     "n": "Die Blätter sind viel zu grob.",
+     "b": "grob"
+    },
+    {
+     "t": "dieser",
+     "r": 1,
+     "b": "heben"
+    }
+   ]
+  },
+  {
+   "f": "Ein Blatt sieht anders aus als die anderen. Was tust du?",
+   "o": [
+    {
+     "t": "es kommt nicht in die Schüssel",
+     "r": 1
+    },
+    {
+     "t": "klein schneiden, dann fällt es nicht auf",
+     "n": "So etwas kann dich sehr krank machen."
+    },
+    {
+     "t": "kurz kosten",
+     "n": "Niemals kosten, was du nicht sicher kennst."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum reicht der Knoblauchduft allein nicht als Zeichen?",
+  "o": [
+   {
+    "t": "Er bleibt an den Fingern hängen"
+   },
+   {
+    "t": "Bärlauch duftet gar nicht",
+    "n": "Doch, er duftet kräftig."
+   },
+   {
+    "t": "Nur gekocht duftet er",
+    "n": "Er duftet schon frisch."
+   }
+  ]
+ }
+}

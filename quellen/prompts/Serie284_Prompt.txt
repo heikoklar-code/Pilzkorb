@@ -1,0 +1,46 @@
+Erstelle 42 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Kräuter sammeln, trocknen und Tee kochen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_kamille_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale getrocknete Kamillenblüten, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+2. hk_kamille_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin gelb-weiße getrocknete Kamillenblüten, etwas Dampf, keine Hände
+3. hk_kamille_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen aufgeweichte Kamillenblüten, keine Hände
+4. hk_minze_bereit.png: Auf einem Holzbrett bereitgelegt: frische Pfefferminzzweige, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+5. hk_minze_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin zerzupfte Pfefferminzblätter, etwas Dampf, keine Hände
+6. hk_minze_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Pfefferminzblätter, keine Hände
+7. hk_melisse_bereit.png: Auf einem Holzbrett bereitgelegt: frische Zitronenmelissenzweige mit runzeligen hellgrünen Blättern, ohne Blüten, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+8. hk_melisse_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin zerzupfte Zitronenmelissenblätter, etwas Dampf, keine Hände
+9. hk_melisse_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Zitronenmelissenblätter, keine Hände
+10. hk_linde_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale getrocknete Lindenblüten mit hellem Flügelblatt, ein Glas Honig mit Honiglöffel, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+11. hk_linde_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin getrocknete Lindenblüten mit hellem Flügelblatt, etwas Dampf, keine Hände
+12. hk_linde_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Lindenblüten mit Flügelblatt, keine Hände
+13. hk_salbei_bereit.png: Auf einem Holzbrett bereitgelegt: ein paar frische graugrüne Salbeiblätter, ein Messer, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+14. hk_salbei_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin grob geschnittene graugrüne Salbeiblätter, etwas Dampf, keine Hände
+15. hk_salbei_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen geschnittene Salbeiblätter, keine Hände
+16. hk_fenchel_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale Fenchelfrüchte, ein Steinmörser mit Stößel, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+17. hk_fenchel_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin angedrückte Fenchelfrüchte, etwas Dampf, keine Hände
+18. hk_fenchel_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Fenchelfrüchte, keine Hände
+19. hk_nesseltee_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale getrocknete Brennnesselblätter, ein Paar Arbeitshandschuhe, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+20. hk_nesseltee_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin getrocknete Brennnesselblätter, etwas Dampf, keine Hände
+21. hk_nesseltee_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Brennnesselblätter, keine Hände
+22. hk_holubluete_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schale getrocknete cremefarbene Holunderblüten, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+23. hk_holubluete_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin cremefarbene getrocknete Holunderblüten, etwas Dampf, keine Hände
+24. hk_holubluete_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen kleine Holunderblüten, keine Hände
+25. hk_thymian_bereit.png: Auf einem Holzbrett bereitgelegt: frische Thymianzweige, ein Glas Honig mit Honiglöffel, ein Kupferkessel, eine weiße Porzellankanne mit Deckel, ein Metallsieb, eine weiße Tasse und ein Teelöffel
+26. hk_thymian_aufguss.png: Sprudelndes heißes Wasser wird aus einem Kupferkessel in eine weiße Porzellankanne ohne Deckel gegossen, darin ganze Thymianzweige, etwas Dampf, keine Hände
+27. hk_thymian_seihen.png: Hellgoldener Tee wird aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Tasse gegossen, im Sieb liegen Thymianzweige, keine Hände
+28. hk_fenchel_moerser.png: Steinmörser mit Stößel, darin leicht angedrückte, aufgeplatzte, aber noch erkennbare Fenchelfrüchte
+29. hk_holubluete_tee.png: Weiße Tasse mit hellgoldenem Tee, daneben eine kleine weiße Holunderblütendolde
+30. hk_thymian_tee.png: Weiße Tasse mit goldenem Tee, daneben Thymianzweige und ein Honiglöffel
+31. zwergholunder.png: Zwergholunder (Sambucus ebulus), krautige Staude mit grünem weichem Stängel, länglichen gezähnten Fiederblättchen und aufrechtem flachem Blütenschirm mit weißrosa Blüten und dunkelroten Staubbeuteln
+32. hk_wegerich_bereit.png: Ein einzelnes frisches, schmales Spitzwegerichblatt mit kräftigen Längsrippen neben einer Schale Wasser und einem kleinen Handtuch
+33. hk_wegerich_quetschen.png: Zwei Hände rollen und quetschen ein schmales Spitzwegerichblatt zwischen den Fingern, das Blatt ist feucht und dunkelgrün
+34. hk_buendel_bereit.png: Auf einem Holzbrett bereitgelegt: frische Salbei-, Thymian- und Pfefferminzstängel, eine Schere, eine Rolle Schnur, leere Schraubgläser, leere Etiketten und ein Bleistift
+35. hk_buendel_ernten.png: Eine Hand schneidet mit einer Schere frische Salbeistängel über einem Weidenkorb ab
+36. hk_buendel_sortieren.png: Auf einem Holzbrett links frische grüne Kräuterstängel, rechts ein kleines Häufchen welke, gelbe und angefressene Blätter
+37. hk_buendel_binden.png: Zwei Hände binden einen kleinen lockeren Strauß Salbeistängel mit Schnur zusammen
+38. hk_q_regen.png: Nasse grüne Salbeiblätter voller Regentropfen
+39. hk_blueten_bereit.png: Auf einem Holzbrett bereitgelegt: frische offene Ringelblumenblüten in einem kleinen Korb, ein Bogen sauberes Papier, ein dunkles leeres Schraubglas, ein leeres Etikett und ein Bleistift
+40. hk_blueten_pfluecken.png: Eine Hand pflückt eine offene orange Ringelblumenblüte über einem kleinen Weidenkorb
+41. hk_blueten_schuetteln.png: Eine Hand schüttelt eine orange Ringelblumenblüte aus, ein kleiner Käfer fällt heraus
+42. hk_blueten_wenden.png: Eine Hand wendet vorsichtig halb getrocknete Ringelblumenblüten, die einzeln nebeneinander auf Papier liegen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 42 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie284_Pilzkorb.zip

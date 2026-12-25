@@ -1,0 +1,16 @@
+Erstelle 12 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Hausmittel aus der Küche. Alles soll handgemacht aussehen, wie in einer alten Küche, keine Markennamen, keine Personen (Hände, Füße oder Körperteile nur, wo genannt, immer Erwachsene, sittsam bekleidet). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk3_kartwickel_bereit.png: Auf einem Holzbrett bereitgelegt: ein Topf mit ungeschälten Kartoffeln, eine Gabel, zwei helle Leinentücher, ein Handtuch und ein kleines Schneidebrett
+2. hk3_kartoffel_druecken.png: Gekochte Kartoffeln mit Schale liegen in der Mitte eines hellen Leinentuchs, ein kleines Holzbrett drückt sie flach, leichter Dampf
+3. hk3_wickel_unterarm.png: Ein Erwachsener hält die Innenseite seines Unterarms an ein flaches, in helles Leinen gewickeltes Kartoffelpäckchen, nur Arme und Hände zu sehen
+4. hk3_quarkwickel_bereit.png: Auf einem Holzbrett bereitgelegt: eine Schüssel Quark, ein Löffel, ein dünnes Leinentuch, ein Handtuch
+5. hk3_quark_knie.png: Ein nacktes Knie eines Erwachsenen, darauf ein flacher Quarkwickel in hellem Leinentuch, locker mit einem Handtuch bedeckt, nur das Bein zu sehen
+6. hk3_kohlwickel_bereit.png: Auf einem Holzbrett bereitgelegt: ein Wirsingkopf, ein Messer, ein Nudelholz, ein helles Tuch und eine aufgerollte Mullbinde
+7. hk3_kohl_rippe.png: Ein einzelnes großes Wirsingblatt auf einem Brett, mit dem Messer wird die dicke Mittelrippe keilförmig herausgeschnitten
+8. hk3_kohl_knie.png: Ein nacktes Knie eines Erwachsenen, belegt mit überlappenden Wirsingblättern, darüber ein Tuch, das locker mit einer Mullbinde gehalten wird
+9. hk3_inhalieren_bereit.png: Auf einem Küchentisch bereitgelegt: eine große schwere Keramikschüssel, ein Kessel, ein großes Handtuch, ein Schälchen getrocknete Kamillenblüten
+10. hk3_inhal_atmen.png: Ein Erwachsener sitzt am Holztisch und hat den Kopf mit einem großen Handtuch über eine fest auf dem Tisch stehende Schüssel gebeugt, leichter Dampf
+11. hk3_fussbad_bereit.png: Bereitgelegt auf dem Holzboden: eine leere Fußwanne aus Zink, ein Wasserkessel, ein hölzernes Badethermometer, ein Handtuch, ein Paar dicke Wollsocken und ein kleiner Schemel
+12. hk3_fuss_zugiessen.png: Zwei Füße eines Erwachsenen stehen in einer Zinkwanne mit Wasser, eine Hand gießt aus einem Kessel heißes Wasser an den Rand, weit weg von den Füßen
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 12 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie292_Pilzkorb.zip

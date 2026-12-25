@@ -1,0 +1,169 @@
+{
+ "name": "Eibisch kalt ansetzen",
+ "dauer": "Ein bis zwei Stunden",
+ "oma": "Eibisch hat es nicht eilig.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Eibischwurzel, kaltes Wasser",
+  "geraete": "Messer, Glas, Löffel, sauberes Tuch, kleiner Topf, Tasse"
+ },
+ "bilder": {
+  "fertig": "hk_eibisch_fertig",
+  "bereit": "hk_eibisch_bereit",
+  "eibisch_wurzel": "eibisch_wurzel",
+  "hk_eibisch_kalt": "hk_eibisch_kalt",
+  "hk_eibisch_seihen": "hk_eibisch_seihen",
+  "hk_eibisch_fertig": "hk_eibisch_fertig",
+  "q_abkochtopf": "abkochtopf",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_eibisch_kalt": "hk_eibisch_kalt",
+  "q_hk_eibisch_fertig": "hk_eibisch_fertig",
+  "q_einweckglas": "einweckglas"
+ },
+ "schritte": [
+  {
+   "b": [
+    "eibisch_wurzel"
+   ],
+   "was": [
+    "geschälte Eibischwurzel in Stücken"
+   ],
+   "t": "Die Wurzel klein schneiden, einen Teelöffel für eine Tasse.",
+   "m": "Die Stücke sind klein und gleich groß.",
+   "w": "Je kleiner, desto mehr gibt sie her."
+  },
+  {
+   "b": [
+    "hk_eibisch_kalt"
+   ],
+   "was": [
+    "Wurzelstücke in kaltem Wasser"
+   ],
+   "t": "Mit kaltem Wasser übergießen, ein bis zwei Stunden stehen lassen und oft umrühren.",
+   "m": "Das Wasser wird leicht schlüpfrig.",
+   "w": "Geduld, mein Schatz.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk_eibisch_seihen"
+   ],
+   "was": [
+    "Auszug läuft durch ein Tuch"
+   ],
+   "t": "Durch ein sauberes Tuch abseihen.",
+   "m": "Keine Wurzelstücke mehr im Auszug.",
+   "w": "Nicht kräftig auswringen."
+  },
+  {
+   "b": [
+    "hk_eibisch_fertig"
+   ],
+   "was": [
+    "Tasse mit dem Auszug"
+   ],
+   "t": "Kurz erhitzen, abkühlen lassen und lauwarm gleich trinken.",
+   "m": "Er ist angenehm warm und etwas dicklich.",
+   "w": "Nichts bis morgen aufheben.",
+   "a": "Zu Tabletten eine halbe bis ganze Stunde Abstand."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Eibischwurzel",
+  "kaltes Wasser"
+ ],
+ "falsch": [
+  "lange sprudelnd kochen",
+  "in Öl braten",
+  "Zitronenschale"
+ ],
+ "fragen": [
+  {
+   "f": "Womit setzt du die Wurzel an?",
+   "o": [
+    {
+     "t": "mit sprudelndem Wasser",
+     "b": "q_abkochtopf",
+     "n": "Dann wird es Kleister."
+    },
+    {
+     "t": "mit Öl",
+     "b": "q_hk_q_oel",
+     "n": "Schleim löst sich nicht in Öl."
+    },
+    {
+     "t": "mit kaltem Wasser",
+     "b": "q_klares_wasser",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was tust du, solange sie steht?",
+   "o": [
+    {
+     "t": "in die Sonne stellen",
+     "b": "q_hk_q_sonne",
+     "n": "In der Wärme verdirbt es schnell."
+    },
+    {
+     "t": "oft umrühren",
+     "b": "q_hk_eibisch_kalt",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Der Auszug ist fertig. Und dann?",
+   "o": [
+    {
+     "t": "gleich trinken",
+     "b": "q_hk_eibisch_fertig",
+     "r": 1
+    },
+    {
+     "t": "eine Woche aufheben",
+     "b": "q_einweckglas",
+     "n": "Er verdirbt schnell."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum Abstand zu Tabletten?",
+  "o": [
+   {
+    "t": "Der Schleim kann sie festhalten"
+   },
+   {
+    "t": "Die Tabletten werden bitter",
+    "n": "Darum geht es nicht."
+   },
+   {
+    "t": "Der Tee wird kalt",
+    "n": "Darum geht es nicht."
+   }
+  ]
+ },
+ "warum": "Der Schleim löst sich im kalten Wasser nur langsam. Heiß ginge es schneller, aber dann würde es Kleister.",
+ "handgriff": {
+  "name": "Kaltauszug",
+  "titel": "Kalt ansetzen",
+  "bilder": [
+   [
+    "eibisch_wurzel",
+    "Die Wurzel klein schneiden."
+   ],
+   [
+    "hk_eibisch_kalt",
+    "Mit kaltem Wasser bedecken und oft umrühren."
+   ],
+   [
+    "hk_eibisch_seihen",
+    "Durch ein Tuch gießen und kurz erhitzen."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "name": "Heiße Maronen",
+ "dauer": "Etwa 45 Minuten · für zwei",
+ "oma": "Wer das Einritzen vergisst, hört es im Ofen knallen. Und nur die Esskastanie, nie die Rosskastanie!",
+ "lob": "So riecht der Winter. Gib mir auch eine.",
+ "bereit": {
+  "zutaten": "Esskastanien, eine Schale Wasser für den Ofen",
+  "geraete": "Backofen, Blech, kleines Messer, Brett, ofenfeste Schale, Küchentuch"
+ },
+ "bilder": {
+  "fertig": "maronen_heiss",
+  "ritzen": "maronen_einritzen",
+  "bereit": "k1_maronen_bereit",
+  "ofen": "k1_maronen_ofen",
+  "schaelen": "k1_maronen_schaelen",
+  "knall": "k1_maronen_knall"
+ },
+ "schritte": [
+  {
+   "b": [
+    "ritzen"
+   ],
+   "was": [
+    "Kastanien mit Kreuzschnitt auf dem Brett"
+   ],
+   "t": "Den Ofen auf etwa 200 Grad heizen. Jede Kastanie kreuzweise einritzen.",
+   "m": "Jede hat ein Kreuz, das bis zum hellen Fleisch geht.",
+   "w": "So kann der Dampf heraus. Die Rosskastanie ist giftig: Ihre Hülle hat nur wenige, harte Stacheln.",
+   "a": "Die Kastanie gut festhalten, sie rollt leicht unter dem Messer weg.",
+   "hg": [
+    "maronen"
+   ]
+  },
+  {
+   "b": [
+    "ofen"
+   ],
+   "was": [
+    "Blech mit Maronen und eine Schale Wasser"
+   ],
+   "t": "Aufs Blech legen und eine Schale Wasser dazustellen.",
+   "m": "Alle liegen nebeneinander, die Kreuze nach oben.",
+   "w": "Das Wasser hält sie saftig."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Schalen sind aufgesprungen"
+   ],
+   "t": "Etwa 20 bis 30 Minuten rösten, bis die Schalen aufspringen.",
+   "m": "Die Schale ist dunkel, die Kreuze klaffen auf.",
+   "w": "Probier eine. Sie soll weich sein und süß schmecken.",
+   "a": "Blech und Dampf sind sehr heiß."
+  },
+  {
+   "b": [
+    "schaelen"
+   ],
+   "was": [
+    "warme Marone wird geschält"
+   ],
+   "t": "Warm schälen.",
+   "m": "Schale und pelzige Haut gehen gemeinsam ab.",
+   "w": "Kalt klebt die Haut fest. Ein Tuch schützt deine Finger.",
+   "a": "Nicht die Finger verbrennen."
+  }
+ ],
+ "zutaten": [
+  "Esskastanien",
+  "eine Schale Wasser"
+ ],
+ "falsch": [
+  "Rosskastanien",
+  "Mehl",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Der Ofen ist heiß. Was tust du vor dem Backen?",
+   "o": [
+    {
+     "t": "ganz aufs Blech legen",
+     "n": "Dann knallt es im Ofen.",
+     "b": "knall"
+    },
+    {
+     "t": "kreuzweise einritzen",
+     "r": 1,
+     "b": "ritzen"
+    }
+   ]
+  },
+  {
+   "f": "Was stellst du mit in den Ofen?",
+   "o": [
+    {
+     "t": "nichts",
+     "n": "Dann werden sie trocken."
+    },
+    {
+     "t": "eine Schale Wasser",
+     "r": 1
+    },
+    {
+     "t": "eine Schale Öl",
+     "n": "Heißes Öl ist gefährlich und hilft nicht."
+    }
+   ]
+  },
+  {
+   "f": "Wann schälst du?",
+   "o": [
+    {
+     "t": "am nächsten Tag",
+     "n": "Kalt geht die Haut kaum noch ab."
+    },
+    {
+     "t": "solange sie warm sind",
+     "r": 1,
+     "b": "schaelen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Kastanie darf in die Küche?",
+  "o": [
+   {
+    "t": "Nur die Esskastanie"
+   },
+   {
+    "t": "Jede, die glänzt",
+    "n": "Rosskastanien glänzen auch und sind giftig."
+   },
+   {
+    "t": "Die Rosskastanie, gut geröstet",
+    "n": "Auch Rösten macht sie nicht essbar."
+   }
+  ]
+ }
+}

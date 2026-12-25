@@ -1,0 +1,156 @@
+{
+ "name": "Holunderblütentee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Vor dem Holunder zog man früher den Hut.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Holunderblüten, Wasser",
+  "geraete": "Schere, Korb, sauberes Tuch, Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel"
+ },
+ "bilder": {
+  "fertig": "hk_holubluete_tee",
+  "bereit": "hk_holubluete_bereit",
+  "aufguss": "hk_holubluete_aufguss",
+  "deckel": "tee_deckel",
+  "seihen": "hk_holubluete_seihen",
+  "trocken": "holunderblueten_trocken",
+  "pflanze": "holu_bluete",
+  "q_holu_bluete": "holu_bluete",
+  "q_zwergholunder": "zwergholunder",
+  "q_klares_wasser": "klares_wasser",
+  "q_holu": "holu",
+  "q_z_zucker": "z_zucker"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "Holunderdolde am Strauch"
+   ],
+   "t": "An einem sonnigen Tag ein paar Dolden schneiden. Nur vom Strauch mit hartem Holz.",
+   "m": "Der Duft ist süß und der Stamm holzig.",
+   "w": "Die meisten bleiben für die Vögel hängen.",
+   "a": "Weicher, übel riechender oder gefleckter Stängel: stehen lassen, das kann giftig sein."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "getrocknete Holunderblüten"
+   ],
+   "t": "Ausschütteln, nicht waschen. Trocknen, abstreifen und die dicken Stiele wegwerfen.",
+   "m": "Die Blüten sind cremegelb und rascheln.",
+   "w": "Braun und muffig? Weg damit."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser über die Blüten gießen.",
+   "m": "Die Blüten schwimmen oben und duften.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "Deckel auf der Tasse"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen und heiß trinken.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Holunderblüten",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "unreife grüne Beeren",
+  "Salz",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welcher Holunder ist richtig?",
+   "o": [
+    {
+     "t": "die weiche Staude mit strengem Geruch",
+     "n": "Das ist der giftige Zwergholunder.",
+     "b": "q_zwergholunder"
+    },
+    {
+     "t": "der Strauch mit hartem Holz",
+     "r": 1,
+     "b": "q_holu_bluete"
+    }
+   ]
+  },
+  {
+   "f": "Wie reinigst du die Dolden?",
+   "o": [
+    {
+     "t": "kurz ausschütteln",
+     "r": 1,
+     "b": "q_holu_bluete"
+    },
+    {
+     "t": "lange im Wasser waschen",
+     "n": "Dann geht der Blütenstaub verloren.",
+     "b": "q_klares_wasser"
+    }
+   ]
+  },
+  {
+   "f": "Was ist mit den Beeren?",
+   "o": [
+    {
+     "t": "frisch naschen",
+     "n": "Roh machen sie krank.",
+     "b": "q_z_zucker"
+    },
+    {
+     "t": "nie roh essen",
+     "r": 1,
+     "b": "q_holu"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Der Stängel ist hohl und rot gefleckt. Was tust du?",
+  "o": [
+   {
+    "t": "Stehen lassen, das kann Schierling sein"
+   },
+   {
+    "t": "Trotzdem mitnehmen",
+    "n": "Schierling ist tödlich giftig."
+   },
+   {
+    "t": "Eine Blüte kosten",
+    "n": "Niemals."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

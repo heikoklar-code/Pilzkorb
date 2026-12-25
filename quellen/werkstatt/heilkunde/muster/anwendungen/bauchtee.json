@@ -1,0 +1,163 @@
+{
+ "name": "Fenchel-Anis-Kümmel-Tee",
+ "dauer": "Etwa eine Viertelstunde",
+ "oma": "Erst andrücken, dann kommt der Duft.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "Fenchel, Anis und Kümmel zu gleichen Teilen",
+  "geraete": "Mörser mit Stößel, Tasse mit Deckel, Wasserkessel, Teesieb"
+ },
+ "bilder": {
+  "fertig": "hk_bauchtee_fertig",
+  "bereit": "hk_bauchtee_bereit",
+  "bauchtee": "bauchtee",
+  "hk_bauchtee_moersern": "hk_bauchtee_moersern",
+  "hk_bauchtee_aufguss": "hk_bauchtee_aufguss",
+  "hk_bauchtee_fertig": "hk_bauchtee_fertig",
+  "moerser": "moerser",
+  "q_hk_bauchtee_moersern": "hk_bauchtee_moersern",
+  "q_haarsieb": "haarsieb",
+  "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "q_hk_bauchtee_aufguss": "hk_bauchtee_aufguss",
+  "q_hk_q_kind": "hk_q_kind",
+  "q_kraeuterbeet_haus": "kraeuterbeet_haus"
+ },
+ "schritte": [
+  {
+   "b": [
+    "bauchtee"
+   ],
+   "was": [
+    "Fenchel, Anis und Kümmel in Schälchen"
+   ],
+   "t": "Von jeder Sorte gleich viel nehmen und mischen, zusammen ein Teelöffel für eine große Tasse.",
+   "m": "Du erkennst alle drei in der Mischung.",
+   "w": "Gleiche Teile, dann streitet keiner."
+  },
+  {
+   "b": [
+    "hk_bauchtee_moersern"
+   ],
+   "was": [
+    "Früchte im Mörser"
+   ],
+   "t": "Die Früchte im Mörser leicht andrücken.",
+   "m": "Sie sind aufgesprungen und duften stark.",
+   "w": "Drücken, nicht zu Pulver reiben.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk_bauchtee_aufguss"
+   ],
+   "was": [
+    "zugedeckte Tasse"
+   ],
+   "t": "Mit kochendem Wasser übergießen und zugedeckt zehn Minuten ziehen lassen.",
+   "m": "Am Deckel hängen duftende Tropfen.",
+   "w": "Die Tropfen klopfst du zurück in die Tasse.",
+   "a": "Kochendes Wasser, pass auf die Finger auf."
+  },
+  {
+   "b": [
+    "hk_bauchtee_fertig"
+   ],
+   "was": [
+    "Tasse mit klarem gelblichem Tee"
+   ],
+   "t": "Durch das Sieb gießen und warm in kleinen Schlucken trinken.",
+   "m": "Keine Körnchen mehr in der Tasse.",
+   "w": "Langsam trinken, der Bauch mag keine Eile.",
+   "a": "Ab zwölf Jahren. Nicht in Schwangerschaft und Stillzeit."
+  }
+ ],
+ "zutaten": [
+  "Fenchel",
+  "Anis",
+  "Kümmel",
+  "Wasser"
+ ],
+ "falsch": [
+  "Senfkörner",
+  "Pfeffer",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Die Früchte sind gemischt. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "im Mörser andrücken",
+     "b": "q_hk_bauchtee_moersern",
+     "r": 1
+    },
+    {
+     "t": "gleich abseihen",
+     "b": "q_haarsieb",
+     "n": "Erst muss der Duft ins Wasser."
+    }
+   ]
+  },
+  {
+   "f": "Wozu der Deckel?",
+   "o": [
+    {
+     "t": "damit der Tee kalt wird",
+     "b": "q_hk_q_kuehlschrank",
+     "n": "Er soll warm ziehen."
+    },
+    {
+     "t": "damit der Duft in der Tasse bleibt",
+     "b": "q_hk_bauchtee_aufguss",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Für wen ist der Tee nichts?",
+   "o": [
+    {
+     "t": "für kleine Kinder",
+     "b": "q_hk_q_kind",
+     "r": 1
+    },
+    {
+     "t": "für Leute, die im Garten arbeiten",
+     "b": "q_kraeuterbeet_haus",
+     "n": "Für sie spricht nichts dagegen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange trinkt man ihn höchstens jeden Tag?",
+  "o": [
+   {
+    "t": "zwei Wochen"
+   },
+   {
+    "t": "das ganze Jahr",
+    "n": "Fenchel enthält Estragol, davon soll es nicht zu viel sein."
+   },
+   {
+    "t": "ein halbes Jahr",
+    "n": "Das ist viel zu lang."
+   }
+  ]
+ },
+ "warum": "Die harten Früchte brauchen Zeit und Hitze, bis der Duft im Wasser ist.",
+ "handgriff": {
+  "name": "Mörsern",
+  "titel": "Im Mörser andrücken",
+  "bilder": [
+   [
+    "moerser",
+    "Die Früchte in den trockenen Mörser geben."
+   ],
+   [
+    "hk_bauchtee_moersern",
+    "Mit dem Stößel drücken und leicht drehen, nicht zu Pulver stampfen."
+   ]
+  ]
+ }
+}

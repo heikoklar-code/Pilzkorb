@@ -1,0 +1,145 @@
+{
+ "name": "Ringelblumenöl",
+ "dauer": "Drei bis vier Wochen ziehen lassen",
+ "oma": "Zum Einreiben für raue Haut, nicht zum Essen. Ein Tropfen Wasser, und das ganze Glas verdirbt.",
+ "lob": "So eine gelbe Flasche darfst du mir auch schenken.",
+ "bereit": {
+  "zutaten": "getrocknete Ringelblumenblüten, gutes Pflanzenöl",
+  "geraete": "trockenes Schraubglas, Löffel, Trichter, sauberes Tuch, dunkle Flasche, Stift und Etikett"
+ },
+ "bilder": {
+  "fertig": "ringelblumenoel",
+  "bereit": "hk_ringeloel_bereit",
+  "s0": "t_ringelblume",
+  "s1": "hk_ringeloel_ansetzen",
+  "s2": "hk_ringeloel_seihen",
+  "s3": "ringelblumenoel",
+  "q_hk_q_oel": "hk_q_oel",
+  "q_klares_wasser": "klares_wasser",
+  "q_hk_ringeloel_seihen": "hk_ringeloel_seihen",
+  "q_ringelblumenoel": "ringelblumenoel",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_hk_q_wunde": "hk_q_wunde"
+ },
+ "schritte": [
+  {
+   "b": [
+    "s0"
+   ],
+   "was": [
+    "getrocknete Blüten"
+   ],
+   "t": "Die Blüten ganz trocken ins Glas füllen.",
+   "m": "Sie rascheln und kleben nicht.",
+   "w": "Lieber einen Tag länger trocknen."
+  },
+  {
+   "b": [
+    "s1"
+   ],
+   "was": [
+    "Öl auf die Blüten gießen"
+   ],
+   "t": "Öl darübergießen, bis alles bedeckt ist, und das Glas warm stellen.",
+   "m": "Keine Blüte schaut heraus.",
+   "w": "Jeden Tag einmal sanft schwenken.",
+   "a": "Schaut etwas heraus, kann es schimmeln."
+  },
+  {
+   "b": [
+    "s2"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Nach drei bis vier Wochen durch ein Tuch abseihen.",
+   "m": "Das Öl ist goldgelb und läuft ohne Krümel durch.",
+   "w": "Drück die Blüten nur sanft aus."
+  },
+  {
+   "b": [
+    "s3"
+   ],
+   "was": [
+    "fertiges Öl"
+   ],
+   "t": "In eine Flasche füllen, beschriften und kühl und dunkel aufbewahren.",
+   "m": "Die Flasche ist dicht, Name und Datum stehen drauf.",
+   "w": "Riecht es ranzig, kommt es weg.",
+   "a": "Nur für die Haut, nicht zum Essen."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Ringelblumenblüten",
+  "gutes Pflanzenöl"
+ ],
+ "falsch": [
+  "nasse frische Blüten",
+  "Wasser",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Worin ziehen die Blüten?",
+   "o": [
+    {
+     "t": "in Pflanzenöl",
+     "b": "q_hk_q_oel",
+     "r": 1
+    },
+    {
+     "t": "in Wasser",
+     "b": "q_klares_wasser",
+     "n": "In Wasser wird daraus kein Öl, es verdirbt schnell."
+    }
+   ]
+  },
+  {
+   "f": "Die Wochen sind um. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "durch ein Tuch abseihen",
+     "b": "q_hk_ringeloel_seihen",
+     "r": 1
+    },
+    {
+     "t": "die Blüten drin lassen und essen",
+     "b": "q_ringelblumenoel",
+     "n": "Das Öl ist nur für die Haut."
+    }
+   ]
+  },
+  {
+   "f": "Wo kommt das Öl hin?",
+   "o": [
+    {
+     "t": "auf raue, heile Haut",
+     "b": "q_hk_q_haut",
+     "r": 1
+    },
+    {
+     "t": "auf eine tiefe Wunde",
+     "b": "q_hk_q_wunde",
+     "n": "Tiefe Wunden gehören zum Arzt."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was tust du, wenn das Öl ranzig riecht?",
+  "o": [
+   {
+    "t": "Wegwerfen und neu ansetzen"
+   },
+   {
+    "t": "Trotzdem benutzen",
+    "n": "Ranziges Öl reizt die Haut."
+   },
+   {
+    "t": "In den Salat geben",
+    "n": "Es ist nie zum Essen."
+   }
+  ]
+ },
+ "warum": "Das Öl nimmt die Stoffe aus den Blüten nur langsam auf. Wer es schneller will und stark erhitzt, verbrennt das Feine."
+}
