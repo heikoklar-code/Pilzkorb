@@ -166,3 +166,5 @@ Serie272 (2 Bilder) am 25.12. von Heiko freigegeben und bestellt: batch_6b2e19ea
 Stand 25.12.: Serie272 abgeholt, beide gut. Alle Bilder der Karten Paket 2 sind da.
 
 Stand 25.12.: In `Serie351_Prompt.txt` sammelt Heiko Korrekturen (auch Karte 60 aus Paket 2, `hg_trockenpilze_4`). Noch nicht bestellt, nicht doppelt aufnehmen.
+
+Serie351 (7 Bilder) am 25.12. auf Heikos Anweisung bestellt: batch_6b2e46e1c3888190993f7dab316dc6eb (nicht noch einmal bestellen).
