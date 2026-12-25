@@ -337,3 +337,6 @@ Serie 271, dazu gesammelt (25.12.): `hg_schuppen_4` (Hand am Fischmaul). Noch ni
 Serie 271, dazu gesammelt (25.12.): `hg_anwelken_2`, `hg_nuesse_hacken_4`, `hg_filetieren_2`. Zusammen 6 Bilder, noch nicht bestellt.
 
 Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, neue Karte Frischen Fisch erkennen). Noch nicht bestellt.
+
+## Serie 272 (25.12.2026)
+2 Ersatzbilder `hg_schuppen_3`, `hg_nuesse_hacken_4` (ohne Schneide). Noch nicht bestellt.

@@ -158,3 +158,5 @@ Stand 25.12.: Serie 285 abgeholt und angesehen. Alle 92 Bilder von Paket 3 liege
 Stand 25.12.: Serie270 abgeholt und angesehen (22 übernommen). Offen: 6 Ersatzbilder gesammelt in `quellen/prompts/Serie271_Prompt.txt`, nicht bestellt.
 
 Serie271 (14 Bilder) am 25.12. von Heiko mit "bestellen" freigegeben und bestellt: batch_6b2e10f90b20819090e1a14a5cc30322 (nicht noch einmal bestellen).
+
+Stand 25.12.: Serie271 abgeholt, 12 übernommen; 2 Ersatzbilder in `quellen/prompts/Serie272_Prompt.txt`, nicht bestellt.
