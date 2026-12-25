@@ -23,12 +23,12 @@
   "k_hk_k_lein_nacht": "hk_k_lein_nacht",
   "k_hk_k_lein_minute": "hk_k_lein_minute",
   "k_hahn": "hahn",
-  "k_hk_k_lein_glas": "hk_k_lein_glas"
+  "n_hk_leinsamen_glas": "hk_leinsamen_glas"
  },
  "schritte": [
   {
    "b": [
-    "k_hk_k_lein_glas"
+    "n_hk_leinsamen_glas"
    ],
    "was": [
     "ganze Leinsamen"

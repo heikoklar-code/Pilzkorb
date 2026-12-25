@@ -21,12 +21,13 @@
   "q_sanduhr_tee": "trinkflasche_wasser",
   "q_hk_q_arzt": "hk_q_arzt",
   "k_hk_k_warten_woche": "hk_k_warten_woche",
-  "k_hk_odermennig_bereit": "hk_odermennig_bereit"
+  "k_hk_odermennig_bereit": "hk_odermennig_bereit",
+  "n_hk_odermennig_schneiden": "hk_odermennig_schneiden"
  },
  "schritte": [
   {
    "b": [
-    "k_hk_odermennig_bereit"
+    "n_hk_odermennig_schneiden"
    ],
    "was": [
     "blühender Odermennig"

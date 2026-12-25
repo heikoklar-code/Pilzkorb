@@ -21,9 +21,9 @@
   "q_klares_wasser": "klares_wasser",
   "q_hk_q_umschlag": "hk_q_umschlag",
   "q_hk_q_wunde": "hk_q_wunde",
-  "k_hk_k_eiche_schaelen": "hk_k_eiche_schaelen",
   "k_hk_eichenrinde_kalt": "hk_eichenrinde_kalt",
-  "k_hk_q_wunde": "hk_q_wunde"
+  "k_hk_q_wunde": "hk_q_wunde",
+  "n_hk_eichenrinde_schaelen": "hk_eichenrinde_schaelen"
  },
  "schritte": [
   {
@@ -91,7 +91,7 @@
    "o": [
     {
      "t": "vom stehenden Baum geschält",
-     "b": "k_hk_k_eiche_schaelen",
+     "b": "n_hk_eichenrinde_schaelen",
      "n": "Der Baum kann daran sterben."
     },
     {

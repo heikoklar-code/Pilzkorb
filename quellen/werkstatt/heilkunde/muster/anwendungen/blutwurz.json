@@ -23,14 +23,14 @@
   "q_hk_blutwurz_kochen": "hk_blutwurz_kochen",
   "q_hk_q_spucken": "hk_odermennig_gurgeln",
   "q_emaille_kanne": "hk_teekanne_zu",
-  "k_hk_k_blutwurz_stossen": "hk_k_blutwurz_stossen",
   "k_hk_blutwurz_kochen": "hk_blutwurz_kochen",
-  "k_hk_blutwurz_seihen": "hk_blutwurz_seihen"
+  "k_hk_blutwurz_seihen": "hk_blutwurz_seihen",
+  "n_hk_blutwurz_moersern": "hk_blutwurz_moersern"
  },
  "schritte": [
   {
    "b": [
-    "k_hk_k_blutwurz_stossen"
+    "n_hk_blutwurz_moersern"
    ],
    "was": [
     "getrocknete Blutwurzstücke"
@@ -153,7 +153,7 @@
   "titel": "Hartes abkochen",
   "bilder": [
    [
-    "k_hk_k_blutwurz_stossen",
+    "n_hk_blutwurz_moersern",
     "Die Wurzel zerstoßen und dann in kaltes Wasser geben."
    ],
    [

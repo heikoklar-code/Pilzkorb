@@ -24,12 +24,13 @@
   "k_hk_k_melisse_haengt": "hk_k_melisse_haengt",
   "k_hk_k_dose_sonne": "hk_k_dose_sonne",
   "k_hk_k_tasse_tag": "hk_k_tasse_tag",
-  "k_hk_k_dose_kuehlschrank": "hk_k_dose_kuehlschrank"
+  "k_hk_k_dose_kuehlschrank": "hk_k_dose_kuehlschrank",
+  "n_hk_haustee_trockenprobe": "hk_haustee_trockenprobe"
  },
  "schritte": [
   {
    "b": [
-    "kraeuter_rascheln"
+    "n_hk_haustee_trockenprobe"
    ],
    "was": [
     "trockene Kräuter"
