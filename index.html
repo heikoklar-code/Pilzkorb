@@ -224,7 +224,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
 @media(max-height:600px) and (orientation:landscape){#msg{bottom:48px}}
 .rnav .rtab.rweit{margin-left:auto}.rnav{flex-wrap:wrap}
-.wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
+.wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;background:#fff;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
 </style>
 </head>
 <body>
@@ -1155,8 +1155,8 @@ const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.
 const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf">${w.lv?`<img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt="">`:''}<div><b>Dein Titel in der Naturkunde: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
 const wbBookHtml=()=>{const w=wbSt();
   if(wbV&&WB.poi[wbV]){const p=WB.poi[wbV],f=wbFound(wbV),o=wbOpenSt();w.rd[wbV]=Math.max(w.rd[wbV]||0,o);
-    const bk=p.k.find(k=>BV[k]&&AUFN[k]);
-    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh wbhD">${wbImg(wbV)}<div class="wbT2"><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}${bk?`<br><button class="sm hoer" type="button" data-play="${bk}">🔊 Stimme anhören</button><br><small>Aufnahme: ${AUFN[bk]}, xeno-canto.org</small>`:''}</div>${kurzHtml(wbV)}</div>`
+    const bk=p.k.find(k=>AUFN[k]);
+    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh wbhD">${wbImg(wbV)}<div class="wbT2"><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}${bk?`<br><button class="sm hoer" type="button" data-play="${bk}">🔊 Stimme anhören</button><br><small>Aufnahme: ${AUFN[bk]}${AUFN[bk].includes(',')?'':', xeno-canto.org'}</small>`:''}</div>${kurzHtml(wbV)}</div>`
      +detHtml(wbV)+(f?'':`<p class="hint">Im Wald hast du diese Art noch nicht gefunden. Lesen kannst du trotzdem schon.</p>`)
      +p.s.slice(0,o+1).map((L,i)=>{const s=i+1,on=s<=o;
        return `<div class="wbs ${on?'':'locked'}"><b>Stufe ${s} · ${wbN(i)}</b> <span class="hn">· ${WEG[i][2]}</span>`
@@ -2165,7 +2165,10 @@ const SONG={
  buntspecht:()=>{for(let i=0;i<16;i++)nz(i*.05,.03,900,.6)}
 };
 let bAudio=null;
-const AUFN={kuckuck:'Christian Bøggild',buchfink:'JJSUN',kohlmeise:'Gobi',zilpzalp:'Goosehill',amsel:'Christian Bøggild',rotkehlchen:'Walter Wallner',zaunkoenig:'Sunny Tseng',ringeltaube:'David Darrell-Lambert',eichelhaeher:'Walter Wallner',schwarzspecht:'Lars Edenius',waldkauz:'E Adler',buntspecht:'Petter Westberg'};
+const AUFN={kuckuck:'Christian Bøggild',buchfink:'JJSUN',kohlmeise:'Gobi',zilpzalp:'Goosehill',amsel:'Christian Bøggild',rotkehlchen:'Walter Wallner',zaunkoenig:'Sunny Tseng',ringeltaube:'David Darrell-Lambert',eichelhaeher:'Walter Wallner',schwarzspecht:'Lars Edenius',waldkauz:'E Adler',buntspecht:'Petter Westberg',
+  blaumeise:'Jason Grant, CC BY, iNaturalist',elster:'Slaven Kljucanin, CC BY, iNaturalist',gimpel:'Евгений Маринкин, CC BY, iNaturalist',goldhaehnchen:'Heather Alice-Grace Orchard, CC BY, iNaturalist',gruenspecht:'Paul Braun, CC0, iNaturalist',haubenmeise:'castieler, CC BY, iNaturalist',kleiber:'Patrick Hacker, CC BY, iNaturalist',kolkrabe:'Andrejus Gaidamavičius, CC BY, iNaturalist',maeusebussard:'Paul Braun, CC0, iNaturalist',rotmilan:'Tanguy Loïs, CC BY-SA, xeno-canto',singdrossel:'buddyluna, CC0, iNaturalist',sperber:'Sonothèque ADVL, CC0, xeno-canto',star:'Philippe_Grange, CC0, xeno-canto',tannenmeise:'Andrew Skotnicki, CC BY, iNaturalist'};
+// Aufnahmen mit freier Lizenz: Art und Fundstelle für den Dank
+const AUFQ=[['blaumeise','https://www.inaturalist.org/sounds/1954873'],['elster','https://www.inaturalist.org/sounds/2003861'],['gimpel','https://www.inaturalist.org/sounds/1754645'],['goldhaehnchen','https://www.inaturalist.org/sounds/1923729'],['gruenspecht','https://www.inaturalist.org/sounds/2056848'],['haubenmeise','https://www.inaturalist.org/sounds/1717559'],['kleiber','https://www.inaturalist.org/sounds/1942366'],['kolkrabe','https://www.inaturalist.org/sounds/1839447'],['maeusebussard','https://www.inaturalist.org/sounds/1817465'],['rotmilan','https://data.biodiversitydata.nl/xeno-canto/observation/XC895636'],['singdrossel','https://www.inaturalist.org/sounds/1871572'],['sperber','https://data.biodiversitydata.nl/xeno-canto/observation/XC1041153'],['star','https://data.biodiversitydata.nl/xeno-canto/observation/XC1151495'],['tannenmeise','https://www.inaturalist.org/sounds/1802318']];
 const playBird=k=>{try{ac=ac||new AudioContext();ac.resume&&ac.resume()}catch(e){}
   if(bAudio){bAudio.pause();bAudio=null}
   const a=new Audio(`snd/vogel_${k}.mp3`);let fb=false;const syn=()=>{if(fb)return;fb=true;try{SONG[k]()}catch(e){}};
@@ -4023,7 +4026,7 @@ const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
 <p>Verantwortlich für den Inhalt ist die oben genannte Person.</p>
 <p><b>Wichtiger Hinweis:</b> Dies ist ein Spiel. Die Merkmale der Pilze und Pflanzen sind vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen. Für Schäden durch Verzehr übernehmen wir keine Haftung.</p>
 <p><b>Bilder:</b> Die Bilder wurden mit KI erstellt und sind keine Bestimmungshilfe.</p>
-<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung. Die Namen der Aufnehmenden stehen in der Naturkunde bei den Vögeln.</p>`;
+<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stehen unter freien Lizenzen. Die Namen der Aufnehmenden stehen in der Naturkunde bei den Vögeln. Zwölf ältere Aufnahmen stammen von xeno-canto.org (Creative Commons, nicht kommerziell). Die übrigen haben wir gekürzt und in der Lautstärke angeglichen:</p><ul>${AUFQ.map(([k,u])=>`<li>${SURP[k].n}: <a href="${u}" target="_blank" rel="noopener">${AUFN[k]}</a></li>`).join('')}</ul>`;
 const ds=`<h2 id="rDs">Datenschutz</h2>
 <p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung mit Name oder E-Mail, keine Werbung, keine Zählprogramme und keine Cookies.</p>
 <h3>Wer ist verantwortlich?</h3><p>Die Person, die im Impressum genannt ist. Fragen zum Datenschutz an: ${impV(IMP.mail)}</p>

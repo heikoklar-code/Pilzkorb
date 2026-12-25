@@ -99,3 +99,6 @@ Zuletzt geändert: 24.12.2026
 - Gärtner und Bäuerin klopfen (Hof), nach je 5 Handschlägen Besuch. Garten mit vier Beeten; bei der Bäuerin Butter schütteln. Frisches bringt beim Kochen +3 Punkte.
 - Offen: Bilder (`quellen/prompts/Sammelliste_Nachbarschaft.md`), Anleitung beim nächsten Paket. Einrichtung der Gaststube ist im Konzept noch offen.
 - Saatzeiten geprüft mit: obi.at/magazin/garten/beet/gemuesegarten-jahreskalender, oekotest.de (Möhren; Aussaat im September), utopia.de (Ringelblume), gartenjournal.net (Zwiebel-Reife).
+
+## Vogelstimmen (25.12.2026, noch in keinem Paket)
+- 14 neue Stimmen in `snd/`, Namen in `AUFN`, Dank mit Quellen unter „Impressum und Datenschutz“. Beim nächsten Paket den Stimmen-Satz in `quellen/anleitung/anleitung.html` anpassen (nicht mehr alle von xeno-canto und nicht kommerziell).
