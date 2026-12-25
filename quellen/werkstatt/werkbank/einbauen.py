@@ -34,9 +34,15 @@ rep("LEER.forEach(([t,ic])=>{EIC[t]=ic});","LEER.forEach(([t,ic])=>{EIC[t]=ic});
 # Wirkung der Bauten
 rep("frisch().eier+=e;save();beep(700,.1,'triangle');","frisch().eier+=e+(st.hofbau&&st.hofbau.besen?1:0);save();beep(700,.1,'triangle');")
 rep("zeig(`Du holst <b>${e} frische Eier</b>","zeig(`Du holst <b>${e+(st.hofbau&&st.hofbau.besen?1:0)} frische Eier</b>")
-rep("st.saat--;B[i]={p:k,m:st.lvl,d};","st.saat--;B[i]={p:k,m:st.lvl,d:st.hofbau&&st.hofbau.beet&&mon()>=2&&mon()<=4?Math.max(1,d-1):d};")
-rep("B[i]=null;st.score+=3;","B[i]=null;const ig=st.hofbau&&st.hofbau.igel?2:0;st.score+=3+ig;")
-rep("zeig(`${P.ic} <b>${P.n} geerntet, +3 Punkte.</b>","zeig(`${P.ic} <b>${P.n} geerntet, +${3+ig} Punkte.</b>")
+# Garten: Frühbeet (früher reif) und Igel (2 Punkte je Ernte), alte und ausgebaute Fassung
+FB="st.hofbau&&st.hofbau.beet&&mon()>=2&&mon()<=4?Math.max(1,d-1):d"
+if "const b={p:k,m:st.lvl,d},v=G.vor[i]" in s:
+    rep("const b={p:k,m:st.lvl,d},v=G.vor[i]","const b={p:k,m:st.lvl,d:"+FB+"},v=G.vor[i]")
+    rep("const pkt=3+extra.length;","const pkt=3+extra.length+(st.hofbau&&st.hofbau.igel?2:0);")
+else:
+    rep("st.saat--;B[i]={p:k,m:st.lvl,d};","st.saat--;B[i]={p:k,m:st.lvl,d:"+FB+"};")
+    rep("B[i]=null;st.score+=3;","B[i]=null;const ig=st.hofbau&&st.hofbau.igel?2:0;st.score+=3+ig;")
+    rep("zeig(`${P.ic} <b>${P.n} geerntet, +3 Punkte.</b>","zeig(`${P.ic} <b>${P.n} geerntet, +${3+ig} Punkte.</b>")
 rep("const fr=frischNutzen(x);if(fr){save();hud()}","const fr=frischNutzen(x)+(b==='hk'&&st.hofbau&&st.hofbau.rahmen?(st.score+=2,' Sauber getrocknet: <b>+2 Punkte</b>.'):'');if(fr){save();hud()}")
 rep("const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');","const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');\n  gard+=werkMonat();save();")
 rep("+`<details class=\"kauf\"${kaufAuf?' open':''}>","+werkMarkt()\n   +`<details class=\"kauf\"${kaufAuf?' open':''}>")
