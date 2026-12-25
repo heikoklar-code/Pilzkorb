@@ -21,7 +21,7 @@
   },
   {
    "b": [
-    "wadenwickel"
+    "hk3_wade_tauchen"
    ],
    "was": [
     "Schüssel und Tücher"
@@ -46,7 +46,7 @@
   },
   {
    "b": [
-    "wickeltuecher"
+    "hk3_wade_abdecken"
    ],
    "was": [
     "Handtücher darüber"
@@ -149,9 +149,11 @@
   "fertig": "wadenwickel",
   "bereit": "hk3_wadenwickel_bereit",
   "hk3_wade_fuehlen": "hk3_wade_fuehlen",
-  "wadenwickel": "wadenwickel",
+  "hk3_wade_tauchen": "hk3_wade_tauchen",
   "hk3_wade_wickeln": "hk3_wade_wickeln",
+  "hk3_wade_abdecken": "hk3_wade_abdecken",
   "wickeltuecher": "wickeltuecher",
+  "wadenwickel": "wadenwickel",
   "quellwasser_krug": "quellwasser_krug",
   "hk_q_fieber": "hk_q_fieber",
   "eis_bach": "eis_bach"

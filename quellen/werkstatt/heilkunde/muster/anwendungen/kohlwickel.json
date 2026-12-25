@@ -34,7 +34,7 @@
   },
   {
    "b": [
-    "kohlwickel"
+    "hk3_kohl_walzen"
    ],
    "was": [
     "Blätter werden gewalzt"
@@ -65,7 +65,7 @@
     "Erst die dicke Rippe herausschneiden."
    ],
    [
-    "kohlwickel",
+    "hk3_kohl_walzen",
     "Dann mit dem Nudelholz walzen, bis Saft kommt."
    ]
   ]
@@ -102,7 +102,7 @@
     {
      "t": "wenn Saft glänzt",
      "r": 1,
-     "b": "kohlwickel"
+     "b": "hk3_kohl_walzen"
     },
     {
      "t": "wenn es hart ist",
@@ -117,7 +117,7 @@
     {
      "t": "Wickel abnehmen",
      "r": 1,
-     "b": "hk_q_haut"
+     "b": "hk3_kohl_abnehmen"
     },
     {
      "t": "noch eine Lage darauflegen",
@@ -149,9 +149,9 @@
   "bereit": "hk3_kohlwickel_bereit",
   "wirsing": "wirsing",
   "hk3_kohl_rippe": "hk3_kohl_rippe",
-  "kohlwickel": "kohlwickel",
+  "hk3_kohl_walzen": "hk3_kohl_walzen",
   "hk3_kohl_knie": "hk3_kohl_knie",
   "g_anbraten": "g_anbraten",
-  "hk_q_haut": "hk_q_haut"
+  "hk3_kohl_abnehmen": "hk3_kohl_abnehmen"
  }
 }

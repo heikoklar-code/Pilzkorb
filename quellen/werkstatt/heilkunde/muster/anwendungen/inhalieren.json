@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "t_kamille"
+    "hk3_inhal_blueten"
    ],
    "was": [
     "getrocknete Kamillenblüten"
@@ -21,7 +21,7 @@
   },
   {
    "b": [
-    "inhalieren"
+    "hk3_inhal_aufgiessen"
    ],
    "was": [
     "Wasser wird aufgegossen"
@@ -34,7 +34,7 @@
   },
   {
    "b": [
-    "inhalieren"
+    "hk3_inhal_schuessel"
    ],
    "was": [
     "Schüssel mit Handtuch"
@@ -45,7 +45,7 @@
   },
   {
    "b": [
-    "hk3_inhal_atmen"
+    "hk3_inhal_atmen2"
    ],
    "was": [
     "Kopf unter dem Handtuch"
@@ -61,7 +61,7 @@
   "titel": "Heißes Wasser aufgießen",
   "bilder": [
    [
-    "inhalieren",
+    "hk3_inhal_aufgiessen",
     "Langsam vom Körper weg eingießen."
    ],
    [
@@ -88,12 +88,12 @@
     {
      "t": "fest auf den Tisch",
      "r": 1,
-     "b": "inhalieren"
+     "b": "hk3_inhal_schuessel"
     },
     {
      "t": "auf den Schoß",
      "n": "Ein Stoß, und alles verbrüht dich.",
-     "b": "hk3_inhal_atmen"
+     "b": "hk3_inhal_atmen2"
     }
    ]
   },
@@ -103,7 +103,7 @@
     {
      "t": "heiß, aber nicht sprudelnd",
      "r": 1,
-     "b": "inhalieren"
+     "b": "hk3_inhal_aufgiessen"
     },
     {
      "t": "so kochend wie möglich",
@@ -123,7 +123,7 @@
     {
      "t": "ja, allein an der Schüssel",
      "n": "Kinder verbrühen sich zu leicht.",
-     "b": "hk3_inhal_atmen"
+     "b": "hk3_inhal_atmen2"
     }
    ]
   }
@@ -148,9 +148,10 @@
  "bilder": {
   "fertig": "inhalieren",
   "bereit": "hk3_inhalieren_bereit",
-  "t_kamille": "t_kamille",
-  "inhalieren": "inhalieren",
-  "hk3_inhal_atmen": "hk3_inhal_atmen",
+  "hk3_inhal_blueten": "hk3_inhal_blueten",
+  "hk3_inhal_aufgiessen": "hk3_inhal_aufgiessen",
+  "hk3_inhal_schuessel": "hk3_inhal_schuessel",
+  "hk3_inhal_atmen2": "hk3_inhal_atmen2",
   "hk3_inhalieren_bereit": "hk3_inhalieren_bereit",
   "topf": "topf",
   "arztkoffer": "arztkoffer"

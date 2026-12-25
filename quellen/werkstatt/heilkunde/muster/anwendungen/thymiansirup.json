@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "thymian"
+    "hk3_thymian_aufgiessen"
    ],
    "was": [
     "heißes Wasser auf Thymian"
@@ -33,7 +33,7 @@
   },
   {
    "b": [
-    "hk_thymian_seihen"
+    "hk3_thymian_seihen_topf"
    ],
    "was": [
     "durch ein Sieb gießen"
@@ -57,7 +57,7 @@
   },
   {
    "b": [
-    "thymiansirup"
+    "hk3_thymian_abfuellen"
    ],
    "was": [
     "Flasche mit Sirup"
@@ -160,11 +160,12 @@
  "bilder": {
   "fertig": "thymiansirup",
   "bereit": "hk3_thymiansirup_bereit",
-  "thymian": "thymian",
+  "hk3_thymian_aufgiessen": "hk3_thymian_aufgiessen",
   "hk3_thymian_ziehen": "hk3_thymian_ziehen",
-  "hk_thymian_seihen": "hk_thymian_seihen",
+  "hk3_thymian_seihen_topf": "hk3_thymian_seihen_topf",
   "hk3_sirup_einkochen": "hk3_sirup_einkochen",
-  "thymiansirup": "thymiansirup",
+  "hk3_thymian_abfuellen": "hk3_thymian_abfuellen",
+  "thymian": "thymian",
   "z_salz": "z_salz",
   "z_senf": "z_senf",
   "hk_q_kuehlschrank": "hk_q_kuehlschrank",

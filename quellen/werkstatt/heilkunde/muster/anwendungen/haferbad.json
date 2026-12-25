@@ -47,7 +47,7 @@
   },
   {
    "b": [
-    "haferstroh"
+    "hk3_hafer_bad"
    ],
    "was": [
     "Wanne und Stroh"
@@ -104,7 +104,7 @@
     {
      "t": "lauwarm",
      "r": 1,
-     "b": "haferstroh"
+     "b": "hk3_hafer_bad"
     },
     {
      "t": "sehr heiß",
@@ -152,7 +152,7 @@
   "hk3_hafer_schneiden": "hk3_hafer_schneiden",
   "hk3_hafer_topf": "hk3_hafer_topf",
   "hk3_hafer_eingiessen": "hk3_hafer_eingiessen",
-  "haferstroh": "haferstroh",
+  "hk3_hafer_bad": "hk3_hafer_bad",
   "hg_abseihen_1": "hg_abseihen_1",
   "topf": "topf",
   "handtuch_leinen": "handtuch_leinen",

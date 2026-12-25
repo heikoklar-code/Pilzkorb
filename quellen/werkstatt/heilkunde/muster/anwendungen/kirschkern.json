@@ -57,7 +57,7 @@
   },
   {
    "b": [
-    "kirschkernkissen"
+    "hk3_kern_ofen"
    ],
    "was": [
     "Kissen im Backofen"
@@ -129,12 +129,12 @@
     {
      "t": "schütteln und am Arm prüfen",
      "r": 1,
-     "b": "hk3_sack_pruefen"
+     "b": "hk3_kern_pruefen"
     },
     {
      "t": "sofort ins Babybett",
      "n": "Babys sind davor zu schützen.",
-     "b": "kirschkernkissen"
+     "b": "hk3_kern_kissen"
     }
    ]
   }
@@ -157,16 +157,17 @@
  },
  "warum": "Das Trocknen kann man nicht beschleunigen, ohne die Kerne zu riskieren. Nur ganz trockene Kerne halten sich jahrelang.",
  "bilder": {
-  "fertig": "kirschkernkissen",
+  "fertig": "hk3_kern_kissen",
   "bereit": "hk3_kirschkern_bereit",
   "kirschen_entsteinen": "kirschen_entsteinen",
   "hk3_kern_kochen": "hk3_kern_kochen",
   "hk3_kern_trocknen": "hk3_kern_trocknen",
   "hk3_kern_naehen": "hk3_kern_naehen",
-  "kirschkernkissen": "kirschkernkissen",
+  "hk3_kern_ofen": "hk3_kern_ofen",
   "fingerhut_naehen": "fingerhut_naehen",
   "hk3_kirschkern_bereit": "hk3_kirschkern_bereit",
   "leinenstoff": "leinenstoff",
-  "hk3_sack_pruefen": "hk3_sack_pruefen"
+  "hk3_kern_pruefen": "hk3_kern_pruefen",
+  "hk3_kern_kissen": "hk3_kern_kissen"
  }
 }

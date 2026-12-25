@@ -21,15 +21,14 @@
   },
   {
    "b": [
-    "quarkwickel"
+    "hk3_quark_streichen"
    ],
    "was": [
     "Quark auf Tuch"
    ],
    "t": "Etwa einen halben Zentimeter dick auf die Mitte des Tuchs streichen.",
    "m": "Eine gleichmäßige Schicht ohne Löcher.",
-   "w": "Nicht bis an den Rand streichen.",
-   "hg": 1
+   "w": "Nicht bis an den Rand streichen."
   },
   {
    "b": [
@@ -40,7 +39,8 @@
    ],
    "t": "Die Ränder einschlagen, eine dünne Lage Stoff zeigt zur Haut.",
    "m": "Nichts quillt an den Seiten heraus.",
-   "w": "So bleibt nichts an der Haut kleben."
+   "w": "So bleibt nichts an der Haut kleben.",
+   "hg": 1
   },
   {
    "b": [
@@ -147,9 +147,10 @@
   "fertig": "hk3_quark_knie",
   "bereit": "hk3_quarkwickel_bereit",
   "hk3_quarkwickel_bereit": "hk3_quarkwickel_bereit",
-  "quarkwickel": "quarkwickel",
+  "hk3_quark_streichen": "hk3_quark_streichen",
   "g_wickel_falten": "g_wickel_falten",
   "hk3_quark_knie": "hk3_quark_knie",
+  "quarkwickel": "quarkwickel",
   "z_quark": "z_quark",
   "hk_q_wunde": "hk_q_wunde"
  }

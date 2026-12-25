@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "topf"
+    "hk3_kartoffel_kochen"
    ],
    "was": [
     "Kartoffeln kochen"
@@ -47,7 +47,7 @@
   },
   {
    "b": [
-    "kartoffelwickel"
+    "hk3_kartoffel_auflegen"
    ],
    "was": [
     "Wickel auf den Schultern"
@@ -148,9 +148,10 @@
  "bilder": {
   "fertig": "kartoffelwickel",
   "bereit": "hk3_kartwickel_bereit",
-  "topf": "topf",
+  "hk3_kartoffel_kochen": "hk3_kartoffel_kochen",
   "hk3_kartoffel_druecken": "hk3_kartoffel_druecken",
   "hk3_wickel_unterarm": "hk3_wickel_unterarm",
+  "hk3_kartoffel_auflegen": "hk3_kartoffel_auflegen",
   "kartoffelwickel": "kartoffelwickel",
   "z_kartoffeln": "z_kartoffeln",
   "hk_q_fieber": "hk_q_fieber"

@@ -34,7 +34,7 @@
   },
   {
    "b": [
-    "hk3_rettich_loch",
+    "hk3_rettich_bohren",
     "hk3_rettich_aufsetzen"
    ],
    "was": [
@@ -48,7 +48,7 @@
   },
   {
    "b": [
-    "rettich_honig",
+    "hk3_rettich_honig_rein",
     "hk3_rettich_saft"
    ],
    "was": [
@@ -73,7 +73,7 @@
     "Mit dem Löffel kreisend aushöhlen, die Wand stehen lassen."
    ],
    [
-    "hk3_rettich_loch",
+    "hk3_rettich_bohren",
     "Unten ein kleines Loch stechen."
    ]
   ]
@@ -95,7 +95,7 @@
     {
      "t": "unten ein kleines Loch",
      "r": 1,
-     "b": "hk3_rettich_loch"
+     "b": "hk3_rettich_bohren"
     },
     {
      "t": "den Rettich kochen",
@@ -162,9 +162,9 @@
   "bereit": "hk3_rettich_bereit",
   "hk3_rettich_deckel": "hk3_rettich_deckel",
   "hk3_rettich_aushoehlen": "hk3_rettich_aushoehlen",
-  "hk3_rettich_loch": "hk3_rettich_loch",
+  "hk3_rettich_bohren": "hk3_rettich_bohren",
   "hk3_rettich_aufsetzen": "hk3_rettich_aufsetzen",
-  "rettich_honig": "rettich_honig",
+  "hk3_rettich_honig_rein": "hk3_rettich_honig_rein",
   "hk3_rettich_saft": "hk3_rettich_saft",
   "abkochtopf": "abkochtopf",
   "honigglas": "honigglas",

@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "hk3_fussbad_bereit"
+    "hk3_fuss_einfuellen"
    ],
    "was": [
     "Wanne, Tuch und Socken"
@@ -23,7 +23,7 @@
   },
   {
    "b": [
-    "hk3_fuss_zugiessen"
+    "hk3_fuss_hinein"
    ],
    "was": [
     "Füße im Wasser"
@@ -61,7 +61,7 @@
   "titel": "Heißes Wasser zugießen",
   "bilder": [
    [
-    "hk3_fussbad_bereit",
+    "hk3_fuss_einfuellen",
     "Das Becken nur halb voll füllen, damit Platz zum Zugießen bleibt."
    ],
    [
@@ -88,7 +88,7 @@
     {
      "t": "mit lauwarmem Wasser",
      "r": 1,
-     "b": "hk3_fussbad_bereit"
+     "b": "hk3_fuss_einfuellen"
     },
     {
      "t": "mit fast kochendem Wasser",
@@ -148,7 +148,8 @@
  "bilder": {
   "fertig": "hk3_fuss_socken",
   "bereit": "hk3_fussbad_bereit",
-  "hk3_fussbad_bereit": "hk3_fussbad_bereit",
+  "hk3_fuss_einfuellen": "hk3_fuss_einfuellen",
+  "hk3_fuss_hinein": "hk3_fuss_hinein",
   "hk3_fuss_zugiessen": "hk3_fuss_zugiessen",
   "hk3_fuss_socken": "hk3_fuss_socken",
   "topf": "topf",
