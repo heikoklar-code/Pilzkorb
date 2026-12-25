@@ -156,3 +156,5 @@ Serie270 (23 Ersatzbilder) am 25.12. von Heiko freigegeben und bestellt: batch_6
 Stand 25.12.: Serie 285 abgeholt und angesehen. Alle 92 Bilder von Paket 3 liegen in `motive/`, die 23 Karten sind vollstaendig. Noch nicht im Spiel (Einbau-Strang).
 
 Stand 25.12.: Serie270 abgeholt und angesehen (22 übernommen). Offen: 6 Ersatzbilder gesammelt in `quellen/prompts/Serie271_Prompt.txt`, nicht bestellt.
+
+Serie271 (14 Bilder) am 25.12. von Heiko mit "bestellen" freigegeben und bestellt: batch_6b2e10f90b20819090e1a14a5cc30322 (nicht noch einmal bestellen).
