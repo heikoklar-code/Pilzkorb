@@ -9,7 +9,7 @@
   "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, Tuch, Tiegel, ein kalter Teller"
  },
  "bilder": {
-  "fertig": "pechsalbe",
+  "fertig": "hk_laerche_abfuellen",
   "bereit": "hk_laerche_bereit",
   "baum": "b_laerche",
   "harz": "hk_laerche_harz",
@@ -17,7 +17,7 @@
   "seihen": "hk_pechsalbe_seihen",
   "wachs": "wachs_raspeln",
   "schmelzen": "salbe_wasserbad",
-  "abfuellen": "salbe_abfuellen",
+  "abfuellen": "hk_laerche_abfuellen",
   "q_ritzen": "hk_q_ritzen",
   "q_harz": "hk_laerche_harz",
   "q_bad": "salbe_wasserbad",

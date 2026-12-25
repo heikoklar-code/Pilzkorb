@@ -17,9 +17,9 @@
   "koecheln": "hk_judas_koecheln",
   "seihen": "hk_judas_seihen",
   "gurgeln": "hk_judas_gurgeln",
-  "q_trocken": "hk_judas_quellen",
-  "q_uhr": "hk_judas_koecheln",
-  "q_heiss": "hk_judas_koecheln"
+  "q_judas_trocken_essen": "hk_judas_trocken_essen",
+  "q_judas_aufwallen": "hk_judas_aufwallen",
+  "q_judas_heiss": "hk_judas_heiss"
  },
  "schritte": [
   {
@@ -89,7 +89,7 @@
     {
      "t": "trocken essen",
      "n": "Trocken und roh sind sie nichts für den Bauch.",
-     "b": "q_trocken"
+     "b": "q_judas_trocken_essen"
     },
     {
      "t": "in Wasser quellen lassen",
@@ -104,7 +104,7 @@
     {
      "t": "nur einmal kurz aufwallen",
      "n": "Zu kurz gekocht sind sie schwer verdaulich.",
-     "b": "q_uhr"
+     "b": "q_judas_aufwallen"
     },
     {
      "t": "mindestens fünfzehn Minuten",
@@ -119,7 +119,7 @@
     {
      "t": "kochend heiß",
      "n": "Du verbrennst dir den Hals.",
-     "b": "q_heiss"
+     "b": "q_judas_heiss"
     },
     {
      "t": "lauwarm gurgeln und ausspucken",

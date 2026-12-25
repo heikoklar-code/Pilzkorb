@@ -124,3 +124,4 @@ Zuletzt geändert: 24.12.2026
 
 ## Heilkunde Stufe 3 im Spiel (25.12.2026, von Heiko mit „einbauen“)
 - 12 Hausmittel aus der Küche mit Text, Bildern und Durchspielen (`quellen/buecher/hausmittel.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
+- Pilze und Bäume: die nachgebesserten Antwortbilder (9a39b0b) sind übernommen. Die Schmetterlingstramete ist noch nicht eingebaut (kein Auftrag).
