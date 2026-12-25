@@ -2705,6 +2705,7 @@ document.addEventListener('click',e=>{const t=e.target;let b;
   else if(t.closest('.rnav [data-set]'))openSet();
   else if((b=t.closest('#hofP [data-raum],#ortNav [data-raum]')))raumAuf(b.dataset.raum);
   else if((b=t.closest('#hofP [data-hof]')))hofTun(b.dataset.hof);
+  else if((b=t.closest('[data-hofbau]')))hofBauen(b.dataset.hofbau);
   else if((b=t.closest('[data-bau]')))basteln(b.dataset.bau)});
 $('hofP').addEventListener('keydown',e=>{const b=e.target.closest('[data-hof]');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();hofTun(b.dataset.hof)}});
 $('bookClose').addEventListener('click',()=>{$('book').style.display='none'});
@@ -4248,6 +4249,7 @@ const hofSvg=()=>{
   let s=`<svg viewBox="0 0 844 390" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Der Wissenshof"><image href="${hofBild()}" width="844" height="390" preserveAspectRatio="none"/>`;
   // Klickflächen auf dem Hofbild
   s+=fl('wiese',0,110,120,175)+fl('wald',750,45,94,150)+fl('stube',380,134,58,88)+fl('kueche',294,139,52,42)+fl('vorrat',478,192,82,46)+fl('kraeuter',122,135,120,90)+fl('werk',608,142,136,80)+fl('markt',698,162,146,185)+fl('huehner',36,272,182,70)+fl('kompost',270,270,236,112)+(ok('gast')?fl('gast',505,142,42,34):'');
+  Object.entries(HOFBAU).forEach(([k,b])=>{if(st.hofbau&&st.hofbau[k])s+=`<image class="hz" data-hof="werk" href="img/motive/${b.img}.webp" x="${b.o[0]}" y="${b.o[1]}" width="${b.o[2]}" height="${b.o[2]}"/>`});
   const zg=nbHand();
   s+=schild('ziele',600,370,'🔑 Was öffnet sich?');
   if(zg.g>=HANDN)s+=schild('garten',60,262,'Mein Garten')+schild('gaertner',72,64,'Beim Gärtner');
@@ -4280,8 +4282,16 @@ const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage tr
   futter:{n:'Futterzapfen für Vögel',z:2,p:3,w:3,s:['Kokosfett oder Rindertalg mit Sonnenblumenkernen und Haferflocken verkneten.','Die Masse zwischen die Schuppen drücken.','Mit einer Schnur aus Baumwolle oder Jute aufhängen.']},
   kiel:{n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
   kranz:{n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
-const werkbank=()=>{const w=st.werk=st.werk||{};
-  zeig(`<b>Opas Werkbank.</b> Du hast ${st.zapfen||0} Zapfen und ${st.federn||0} Federn.<div class="bauG">`+Object.entries(BAU).map(([k,b])=>{const da=b.z?(st.zapfen||0)>=b.z:(st.federn||0)>=b.f;
+// Opas Bauprojekte: kosten Wissen, werden einmal gebaut und stehen dann auf dem Hof (x, y, Größe)
+const HOFBAU={nist:{n:'Nistkasten',k:30,p:10,img:'nistkasten',o:[20,128,54],s:['Ungehobelte Bretter aus Eiche, Lärche oder Kiefer, etwa 2 cm stark. Kein Holzschutzmittel.','Das Einflugloch bohren: 32 mm für die Kohlmeise, 26 bis 28 mm für die Blaumeise.','Keine Sitzstange anbringen, sie hilft nur den Räubern.','Im Herbst in 2 bis 3 m Höhe aufhängen, halbschattig und nicht zur Wetterseite.','Nach der Brutzeit das alte Nest herausnehmen und den Kasten ausbürsten.']},
+  insekt:{n:'Insektenhotel',k:30,p:10,img:'insektenhotel',o:[196,232,66],s:['Ein trockenes Stück Hartholz ohne Rinde, zum Beispiel Esche oder Buche.','Von der Längsseite her bohren, nicht in die Stirnseite, sonst reißt es. Löcher von 3 bis 8 mm, nicht ganz durch.','Zwischen den Löchern 1 bis 2 cm Platz lassen und die Eingänge glatt schleifen, damit sich keine Biene die Flügel verletzt.','Sonnig und regengeschützt fest anbringen und auch im Winter hängen lassen.']},
+  rahmen:{n:'Trockenrahmen',k:40,p:12,img:'trockenrahmen',o:[566,226,60],s:['Aus vier unbehandelten Holzleisten einen Rahmen bauen.','Sauberes Leinen oder Gaze straff darüber spannen, so kommt von unten Luft heran.','Kräuter locker und nur in einer Lage auflegen.','Luftig, warm und trocken aufstellen, aber nicht in die pralle Sonne.','Fertig sind sie, wenn sie rascheln und zerbröseln. Dann dunkel in ein Glas mit Deckel.']}};
+const hofBauAnleitung=b=>`<ol class="bauS">${b.s.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const hofBauen=k=>{const b=HOFBAU[k];if(!b)return;st.hofbau=st.hofbau||{};const neu=!st.hofbau[k];
+  if(neu){if(st.know<b.k)return;st.know-=b.k;st.hofbau[k]=1;st.score+=b.p;save();hud();tune([523,659,784,1046])}
+  zeig(`<b>${neu?`Fertig: ${b.n}! +${b.p} Punkte.</b> Es steht jetzt auf dem Hof.`:`${b.n}</b>: so habt ihr es gebaut.`}${hofBauAnleitung(b)}`,bildS(b.img),{btn:'Zurück',zu:werkbank})};
+const werkbank=()=>{const w=st.werk=st.werk||{},H=st.hofbau||{};
+  zeig(`<b>Opas Werkbank.</b> Du hast ${st.zapfen||0} Zapfen, ${st.federn||0} Federn und ${st.know} Wissen.<div class="bauG">`+Object.entries(HOFBAU).map(([k,b])=>`<button class="go bau" type="button" data-hofbau="${k}"${H[k]||st.know>=b.k?'':' disabled'}><b>${b.n}</b><span>${H[k]?'✓ steht auf dem Hof':`${b.k} Wissen`}</span></button>`).join('')+Object.entries(BAU).map(([k,b])=>{const da=b.z?(st.zapfen||0)>=b.z:(st.federn||0)>=b.f;
     return `<button class="go bau" type="button" data-bau="${k}"${da?'':' disabled'}><b>${b.n}</b><span>${b.z?`${b.z} Zapfen`:`${b.f} ${b.f===1?'Feder':'Federn'}`}${w[k]?` · ${w[k]}× gebaut`:''}</span></button>`}).join('')+'</div>',S.zapfen,{btn:'Zurück'})};
 const basteln=k=>{const b=BAU[k];if(!b||(b.z?(st.zapfen||0)<b.z:(st.federn||0)<b.f))return;if(b.z)st.zapfen-=b.z;else st.federn-=b.f;st.werk[k]=(st.werk[k]||0)+1;st.score+=b.p;st.know+=b.w;save();hud();tune([660,880,1100]);
   zeig(`<b>Fertig: ${b.n}!</b> +${b.p} Punkte, +${b.w} Wissen.<ol class="bauS">${b.s.map(x=>`<li>${x}</li>`).join('')}</ol>`,b.z?S.zapfen:S.hfeder,{zu:werkbank})};
