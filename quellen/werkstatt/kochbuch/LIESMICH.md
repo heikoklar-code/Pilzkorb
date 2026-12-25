@@ -174,3 +174,5 @@ Serie351 abgeholt, alle 7 gut und eingesetzt. Alle Karten sind bebildert, Heiko 
 Stand 25.12. abends: Heiko hat die Karten geprüft. Alle bis auf 32_apfel, 39_filetieren, 74_rueckenflosse, 81_strudel_rollen an den Einbau-Strang gegeben. Neuer Prompt Serie353 (8 Bilder) liegt bei Heiko zur Kontrolle, bestellen erst nach seinem Ja.
 
 Serie353 (8 Bilder) am 25.12. von Heiko mit "absenden als Sammelauftrag" freigegeben und bestellt: batch_6b2e975d9b9c8190bce536d222ef2cfb (nicht noch einmal bestellen).
+
+Serie353 abgeholt und eingesetzt (25.12.). Rueckenflosse 2 und 3 treffen die Scherenstellung noch nicht. Karten 32, 39, 70, 77 liegen bei Heiko zur Kontrolle, noch nicht an den Einbau gegeben.
