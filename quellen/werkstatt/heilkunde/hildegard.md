@@ -52,10 +52,35 @@ Aus deutscher Übersetzung zusammengefasst, nicht gegen das Latein geprüft. Kei
 - Heute bekannt: Nicht geprüft.
 - Darauf achten: Nichts in die Augen geben.
 
-## Lavendel
-- Früher: Warm und trocken. Sie hält wenig davon für den Menschen, aber er vertreibt Läuse und soll die Augen klären.
+## Lavendel (zwei Kapitel)
+- Früher: Beide warm und trocken. Spik-Lavendel in Wein oder Honigwasser gekocht gegen Enge in der Brust, Leber- und Lungenschmerz, auch für klaren Geist. Vom anderen Lavendel hält sie wenig, er vertreibt Läuse.
 - Heute bekannt: Nicht geprüft.
 - Darauf achten: Nichts in die Augen geben.
+
+## Thymian
+- Früher: Warm und trocken. Bei Geschwüren und Aussatz, aber nur mit anderen Kräutern gemischt, weil er allein zu scharf sei. Salbe mit Salbei gegen Lähmung und Läuse, Bäder.
+- Heute bekannt: Nicht geprüft.
+- Darauf achten: Offene Wunden und Lähmungen gehören zum Arzt.
+
+## Quendel (wilder Thymian)
+- Früher: Warm und gemäßigt. Gekocht gegen kranke Haut, als Salbe mit frischem Fett gegen Schorf, in Brötchen für ein schwaches Gehirn.
+- Heute bekannt: Nicht geprüft.
+- Darauf achten: Hautausschlag, der bleibt, zeigen lassen.
+
+## Linde
+- Früher: Sehr warm. Pulver aus der Wurzel bei Herzbeschwerden, im Sommer frische Blätter auf Augen und Gesicht zum Schlafen.
+- Heute bekannt: Nicht geprüft.
+- Darauf achten: Herzbeschwerden sind ein Notfall: 112.
+
+## Holunder
+- Früher: Mehr warm als kalt, wenig wertvoll. Dampfbad und Trank aus den Blättern gegen Gelbsucht.
+- Heute bekannt: Nicht geprüft.
+- Darauf achten: Blätter sind giftig. Nicht nachmachen.
+
+## Johanniskraut (ihre „Hartenauwe“, Deutung wahrscheinlich)
+- Früher: Kalt. Gut als Viehfutter, für die Heilkunde wenig geeignet, ein wildes, unbeachtetes Kraut.
+- Heute bekannt: Heute ist es als Heilpflanze bekannt. Das stammt nicht von ihr.
+- Darauf achten: Kann mit vielen Medikamenten wechselwirken.
 
 ## Gundelrebe
 - Früher: Bei Kopfleiden als Mus, Trank oder warmer Umschlag.
