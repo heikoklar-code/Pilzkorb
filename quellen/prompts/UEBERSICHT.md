@@ -369,4 +369,4 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 22 Zubereitungsbilder `hk_bporling_*`, `hk_judas_*`, `hk_laerche_*`, `hk_erle_*`, `hk_faulbaum_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
 
 ## Serie 353 (25.12.2026)
-7 Ersatzbilder hg_filetieren_1 bis 4 (Karte 39), hg_strudel_rollen_2 (Teig direkt auf dem Tuch), hg_rueckenflosse_2 und 3 (Schere setzt hinten an). Keine Artbilder. Gesammelt, noch nicht bestellt.
+8 Ersatzbilder hg_apfel_3 (Karte 32), hg_filetieren_1 bis 4 (Karte 39), hg_strudel_rollen_2 (Teig direkt auf dem Tuch), hg_rueckenflosse_2 und 3 (Schere setzt hinten an). Keine Artbilder. Gesammelt, noch nicht bestellt.
