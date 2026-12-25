@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Wissen und Lernkontrolle zu Stufe 3. Je Eintrag 3 Merksätze und 3 Fragen (Frage, richtig, falsch, falsch)."""
 LERNEN = {
- 'zwiebelsirup': (['Zucker oder Honig zieht den Saft aus der Zwiebel.', 'Dass der Sirup den Husten verkürzt, ist nicht bewiesen.', 'Sirup mit Honig nie an Kinder unter einem Jahr.'], [
+ 'zwiebelsirup': (['Der Zucker zieht den Saft aus der Zwiebel.', 'Dass der Sirup den Husten verkürzt, ist nicht bewiesen.', 'Am besten schneidet der Kranke die Zwiebeln selbst.'], [
    ('Warum steht nach ein paar Stunden Saft im Glas?', 'Der Zucker zieht ihn aus der Zwiebel.', 'Die Zwiebel schmilzt.', 'Aus der Luft sammelt sich Wasser.'),
-   ('Wer darf keinen Sirup mit Honig bekommen?', 'Kinder unter einem Jahr', 'Schulkinder', 'Großeltern'),
+   ('Wer schneidet die Zwiebeln am besten?', 'der selbst hustet', 'der Nachbar', 'die Katze'),
    ('Was tust du bei Luftnot?', 'sofort die 112 rufen', 'mehr Sirup löffeln', 'bis morgen warten')]),
  'thymiansirup': (['Zugedeckt ziehen lassen, damit der Duft im Sud bleibt.', 'Thymian wird seit langem bei Husten mit Schleim genommen.', 'Dauert Husten länger als eine Woche, gehört er zum Arzt.'], [
    ('Warum deckst du beim Ziehen zu?', 'damit der Duft nicht mit dem Dampf entweicht', 'damit der Thymian schneller wächst', 'damit es Farbe verliert'),

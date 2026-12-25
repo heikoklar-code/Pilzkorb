@@ -4,7 +4,7 @@
  "oma": "Wer hustet, schneidet die Zwiebeln selbst. Das ist schon die halbe Wirkung.",
  "lob": "Jetzt weißt du, was deine Oma an Winterabenden gemacht hat.",
  "bereit": {
-  "zutaten": "vier bis fünf große Zwiebeln, Zucker oder Honig, ein großes Schraubglas (etwa 1 Liter), ein zweites, sauberes Schraubglas für den Saft",
+  "zutaten": "vier bis fünf große Zwiebeln, Zucker, ein großes Schraubglas (etwa 1 Liter), ein zweites, sauberes Schraubglas für den Saft",
   "geraete": "Schneidebrett, Messer, Löffel, großes Schraubglas (etwa 1 Liter), Sieb, zweites sauberes Schraubglas"
  },
  "schritte": [
@@ -30,7 +30,7 @@
    "was": [
     "Zwiebel und Zucker im Glas"
    ],
-   "t": "Abwechselnd Zwiebel und Zucker oder Honig ins Glas schichten, ganz oben Zucker.",
+   "t": "Abwechselnd Zwiebel und Zucker ins Glas schichten, ganz oben Zucker.",
    "m": "Man sieht die Schichten durch das Glas.",
    "w": "Ein sauberes Glas, damit nichts verdirbt."
   },
@@ -54,8 +54,7 @@
    ],
    "t": "Das große Glas langsam über das Sieb kippen, der Saft läuft in das neue Schraubglas. Zudrehen und kühl stellen.",
    "m": "Im Glas ist nur Saft, keine Würfel.",
-   "w": "In ein, zwei Tagen aufbrauchen. Riecht er vergoren, kommt er weg.",
-   "a": "Mit Honig nie für Kinder unter einem Jahr."
+   "w": "In ein, zwei Tagen aufbrauchen. Riecht er vergoren, kommt er weg."
   }
  ],
  "handgriff": {
@@ -74,7 +73,7 @@
  },
  "zutaten": [
   "vier bis fünf große Zwiebeln",
-  "Zucker oder Honig",
+  "Zucker",
   "ein großes Schraubglas (etwa 1 Liter)",
   "ein zweites, sauberes Schraubglas für den Saft"
  ],
@@ -88,9 +87,9 @@
    "f": "Die Zwiebeln sind geschnitten. Was kommt ins Glas dazu?",
    "o": [
     {
-     "t": "Zucker oder Honig",
+     "t": "Zucker",
      "r": 1,
-     "b": "honigglas"
+     "b": "z_zucker"
     },
     {
      "t": "Essig",
@@ -141,18 +140,18 @@
   }
  ],
  "merkfrage": {
-  "f": "Für wen ist Sirup mit Honig verboten?",
+  "f": "Was holt den Saft aus den Zwiebeln?",
   "o": [
    {
-    "t": "für Kinder unter einem Jahr"
+    "t": "der Zucker"
    },
    {
-    "t": "für alle Erwachsenen",
-    "n": "Erwachsene dürfen ihn nehmen."
+    "t": "das Sieb",
+    "n": "Das Sieb trennt nur die Würfel ab."
    },
    {
-    "t": "für Leute mit kalten Füßen",
-    "n": "Kalte Füße sind kein Hindernis."
+    "t": "der Kühlschrank",
+    "n": "Dort hält sich der fertige Sirup nur besser."
    }
   ]
  },
@@ -166,7 +165,7 @@
   "hk3_sirup_saft": "hk3_sirup_saft",
   "hk3_sirup_abgiessen": "hk3_sirup_abgiessen",
   "z_zwiebel": "z_zwiebel",
-  "honigglas": "honigglas",
+  "z_zucker": "z_zucker",
   "z_essig": "z_essig",
   "z_salz": "z_salz",
   "g_anbraten": "g_anbraten",
