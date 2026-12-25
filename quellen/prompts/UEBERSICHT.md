@@ -317,3 +317,6 @@ Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet
 
 ## Serie 304 (25.12.2026)
 3 Ersatzbilder Heilkunde Stufe 4 (1 Spitzwegerich, 2 Kamille). Keine Artbilder. Vom Nutzer freigegeben, bestellt: batch_6b2dfcb700a08190ae8785f8e990fd71 (nicht noch einmal bestellen).
+
+## Serie 310 (25.12.2026)
+- Heilkunde Stufe 1: saubere Teekanne mit Deckel (`hk_teekanne_zu`), bestellt 25.12.
