@@ -148,3 +148,4 @@ Zuletzt geändert: 24.12.2026
 - 25.12.: Hof-Schild „🔑 Was öffnet sich?“ mit Bedingungen und Stand (Wunsch Heiko). Noch in keinem Paket.
 - 25.12.: Opas Bauprojekte für Wissen an der Werkbank (Nistkasten 45, Insektenhotel 45, Trockenrahmen 60; einmalig, stehen auf dem Hof). Fakten: nabu.de (Nistkästen, Wildbienen-Nisthilfen), oekotest.de (Kräuter trocknen). Noch in keinem Paket; Anleitung beim Paket ergänzen (auch „Was öffnet sich?“).
 - 25.12. (Paket r54, nur Änderungen seit 02ce0ae): „Was öffnet sich?“, Bauprojekte für Wissen (45/45/60).
+  (r54 gebaut aus 2df6e5f. Nach Bestätigung von Heiko ab dort packen.)
