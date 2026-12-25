@@ -379,6 +379,12 @@ Serie353 am 25.12. von Heiko freigegeben und bestellt: batch_6b2e975d9b9c8190bce
 ## Serie 354 (25.12.2026): Heilkunde, Wacholderbeere (3) und Sauerampfer (1)
 hka_wacholder_bereit, hka_wacholder_moersern, hka_wacholder_seihen, hka_ampfer_bereit
 
+## Serie 361: 27 Jahreszeiten-Fassungen zu Serie 360 (bestellt 25.12.: batch_6b2ea00fdf78819097458cec7d633ed4, nicht noch einmal bestellen)
+Winter, Frühling, Sommer für Hof, Wiesenkarte, 7 Nahansichten; aus den Herbstbildern (Vorlage), mittlere Qualität. Keine Artbilder.
+
+## Serie 362 Winterersatz Hof (Nummer doppelt mit Heilkunde; bestellt 25.12.: batch_6b2ea37f54288190a0a03806c60652a4, nicht noch einmal bestellen)
+Ersatz für ws_hecke_winter und hof_winter aus Serie 361. Keine Artbilder.
+
 ## Serie 362 (25.12.2026): Heilkunde Stufe 2, neun Ersatz- und Schrittbilder (von Heiko bestellt)
 hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_odermennig_schneiden, hk_blutwurz_moersern, hk_eichenrinde_schaelen, hk_haustee_trockenprobe, hk_bauchtee_seihen
 
