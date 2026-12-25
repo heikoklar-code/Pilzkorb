@@ -1,0 +1,131 @@
+{
+ "name": "Spitzwegerich auf den Stich",
+ "dauer": "Zwei Minuten, gleich beim Stich",
+ "oma": "Das Pflaster vom Wegrand.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "ein junges, sauberes Spitzwegerichblatt",
+  "geraete": "saubere Hände"
+ },
+ "bilder": {
+  "fertig": "spitzwegerich_stich",
+  "bereit": "hk_wegerich_bereit",
+  "blatt": "spitzwegerich",
+  "quetschen": "hk_wegerich_quetschen",
+  "reiben": "spitzwegerich_stich",
+  "q_spitzwegerich": "spitzwegerich",
+  "q_hk_q_strasse": "hk_q_strasse",
+  "q_hk_wegerich_quetschen": "hk_wegerich_quetschen",
+  "q_z_essig": "z_essig",
+  "q_hk_q_notruf": "hk_q_notruf",
+  "q_spitzwegerich_stich": "spitzwegerich_stich"
+ },
+ "schritte": [
+  {
+   "b": [
+    "blatt"
+   ],
+   "was": [
+    "Spitzwegerich mit schmalen Blättern"
+   ],
+   "t": "Ein junges, sauberes Blatt pflücken, nicht vom Trampelpfad.",
+   "m": "Schmal, mit kräftigen Längsrippen.",
+   "w": "Er wächst fast überall."
+  },
+  {
+   "b": [
+    "quetschen"
+   ],
+   "was": [
+    "Blatt zwischen den Fingern"
+   ],
+   "t": "Zwischen sauberen Fingern rollen und quetschen.",
+   "m": "Es wird feucht und dunkelgrün.",
+   "w": "Ruhig kräftig drücken."
+  },
+  {
+   "b": [
+    "reiben"
+   ],
+   "was": [
+    "Saft auf dem Stich"
+   ],
+   "t": "Den Saft auf den Stich reiben.",
+   "m": "Es kühlt ein wenig.",
+   "w": "Kratz nicht daran.",
+   "a": "Nur auf heile Haut. Gesicht oder Zunge geschwollen, Atemnot, Stich im Mund: 112."
+  }
+ ],
+ "zutaten": [
+  "ein sauberes Blatt"
+ ],
+ "falsch": [
+  "Erde",
+  "Zucker",
+  "Spucke"
+ ],
+ "fragen": [
+  {
+   "f": "Wo pflückst du?",
+   "o": [
+    {
+     "t": "direkt am Straßenrand",
+     "n": "Da liegt Schmutz auf den Blättern.",
+     "b": "q_hk_q_strasse"
+    },
+    {
+     "t": "abseits vom Weg",
+     "r": 1,
+     "b": "q_spitzwegerich"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du mit dem Blatt?",
+   "o": [
+    {
+     "t": "quetschen, bis Saft kommt",
+     "r": 1,
+     "b": "q_hk_wegerich_quetschen"
+    },
+    {
+     "t": "in Essig kochen",
+     "n": "Das dauert, und es hilft nicht.",
+     "b": "q_z_essig"
+    }
+   ]
+  },
+  {
+   "f": "Jemand bekommt nach dem Stich schwer Luft. Was tust du?",
+   "o": [
+    {
+     "t": "noch ein Blatt drauflegen",
+     "n": "Das ist ein Notfall.",
+     "b": "q_spitzwegerich_stich"
+    },
+    {
+     "t": "sofort 112 rufen",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ist die Wirkung beim Stich bewiesen?",
+  "o": [
+   {
+    "t": "Nein, es ist ein altes Hausmittel"
+   },
+   {
+    "t": "Ja, sicher",
+    "n": "Das hat keiner nachgewiesen."
+   },
+   {
+    "t": "Ja, es ersetzt den Arzt",
+    "n": "Nichts ersetzt im Notfall den Arzt."
+   }
+  ]
+ },
+ "warum": "Du brauchst nur so lange, bis beim Quetschen Saft kommt. Der wird sofort benutzt, aufheben kann man ihn nicht."
+}

@@ -1,0 +1,145 @@
+{
+ "name": "Kamillentee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Deckel drauf, sonst fliegt das Beste davon.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Kamillenblüten, Wasser",
+  "geraete": "Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel"
+ },
+ "bilder": {
+  "fertig": "kamillentee",
+  "bereit": "hk_kamille_bereit",
+  "aufguss": "hk_kamille_aufguss",
+  "deckel": "hk_teekanne_zu",
+  "seihen": "hk_kamille_seihen",
+  "trocken": "t_kamille",
+  "pflanze": "kamille",
+  "q_tee_deckel": "hk_teekanne_zu",
+  "q_z_zucker": "z_zucker",
+  "q_kamille_hohl": "kamille_hohl",
+  "q_hundskamille": "hundskamille",
+  "q_teekessel_feuer": "teekessel_feuer",
+  "q_klares_wasser": "klares_wasser"
+ },
+ "schritte": [
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "getrocknete Kamillenblüten"
+   ],
+   "t": "Etwa einen Teelöffel getrocknete Blüten je Tasse in die Kanne geben.",
+   "m": "Die Blüten sind gelb-weiß und duften würzig.",
+   "w": "Lieber eine Kanne weniger als altes, muffiges Kraut."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Die Blüten schwimmen und es duftet sofort.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "geschlossene Teekanne"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen und warm trinken.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Kamillenblüten",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Salz",
+  "Essig",
+  "Zwiebel"
+ ],
+ "fragen": [
+  {
+   "f": "Warum kommt der Deckel drauf?",
+   "o": [
+    {
+     "t": "Damit er süßer wird",
+     "n": "Süß macht nur, was man hineintut.",
+     "b": "q_z_zucker"
+    },
+    {
+     "t": "Damit der Duft im Tee bleibt",
+     "r": 1,
+     "b": "q_tee_deckel"
+    }
+   ]
+  },
+  {
+   "f": "Welche Kamille ist die echte?",
+   "o": [
+    {
+     "t": "die mit hohlem Blütenboden und würzigem Duft",
+     "r": 1,
+     "b": "q_kamille_hohl"
+    },
+    {
+     "t": "die ohne jeden Duft",
+     "n": "Ohne Duft ist es eine andere.",
+     "b": "q_hundskamille"
+    }
+   ]
+  },
+  {
+   "f": "Wie kommt das Wasser auf die Blüten?",
+   "o": [
+    {
+     "t": "kalt aus dem Hahn",
+     "n": "Kalt löst wenig und tötet keine Keime.",
+     "b": "q_klares_wasser"
+    },
+    {
+     "t": "sprudelnd kochend",
+     "r": 1,
+     "b": "q_teekessel_feuer"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wer sollte Kamille weglassen?",
+  "o": [
+   {
+    "t": "Wer Korbblütler nicht verträgt"
+   },
+   {
+    "t": "Wer gern Brot isst",
+    "n": "Brot hat damit nichts zu tun."
+   },
+   {
+    "t": "Wer früh aufsteht",
+    "n": "Die Uhrzeit ist egal."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

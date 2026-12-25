@@ -53,3 +53,7 @@ Zuletzt geändert: 24.12.2026
 - "Sammeln und Tee", 12 Einträge fertig in `quellen/werkstatt/heilkunde/` (siehe `LIESMICH_Stufe1.md`). Alle Bilder (Serie 284) sind da, noch nicht eingebaut.
 - Heilkunde Stufe 2 liegt als Entwurf in `quellen/werkstatt/heilkunde/` (LIESMICH_Stufe2.md); Bilder Serie 290 am 25.12. bestellt.
 - 24.12.2026: Stufe 6 recherchiert (40 Arten in quellen/wissen, AUFTRAG_Stufe6.md), auf Wiederholungen gegengelesen. Noch nicht in bauen.py und nicht im Spiel.
+
+## Heilkunde Stufe 1 eingebaut (25.12.2026, noch in keinem Paket)
+- „Sammeln und Tee“: 12 neue Texte mit Bildern, Merksätzen, Fragen und Durchspielen (aus `quellen/werkstatt/heilkunde/stufe1.py`, `lernen1.py`).
+- Beim nächsten Paket: Anleitung ergänzen.
