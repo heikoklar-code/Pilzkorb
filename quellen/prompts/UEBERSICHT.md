@@ -299,3 +299,6 @@ Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Kein
 
 ## Serie 266 (25.12.2026)
 Ein Ersatzbild `hg_wuerfeln_2` (Kartoffel war ungeschält). Kein Artbild. Wartet auf Freigabe.
+
+## Serie 267 (25.12.2026)
+Zwei Ersatzbilder `hg_stockbrot_3` und `_4` (Rinde war noch am Stockende). Kein Artbild. Wartet auf Freigabe.
