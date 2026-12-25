@@ -369,4 +369,4 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 22 Zubereitungsbilder `hk_bporling_*`, `hk_judas_*`, `hk_laerche_*`, `hk_erle_*`, `hk_faulbaum_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
 
 ## Serie 353 (25.12.2026)
-1 Ersatzbild hg_strudel_rollen_2 (Teig liegt direkt auf dem Tuch, kein Brett). Kein Artbild. Gesammelt, noch nicht bestellt.
+3 Ersatzbilder hg_strudel_rollen_2 (Teig direkt auf dem Tuch), hg_rueckenflosse_2 und 3 (Schere setzt hinten an). Keine Artbilder. Gesammelt, noch nicht bestellt.
