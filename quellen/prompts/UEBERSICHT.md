@@ -381,3 +381,6 @@ hka_wacholder_bereit, hka_wacholder_moersern, hka_wacholder_seihen, hka_ampfer_b
 
 ## Serie 361: 27 Jahreszeiten-Fassungen zu Serie 360 (bestellt 25.12.: batch_6b2ea00fdf78819097458cec7d633ed4, nicht noch einmal bestellen)
 Winter, Frühling, Sommer für Hof, Wiesenkarte, 7 Nahansichten; aus den Herbstbildern (Vorlage), mittlere Qualität. Keine Artbilder.
+
+## Serie 362 (bestellt 25.12.: batch_6b2ea37f54288190a0a03806c60652a4, nicht noch einmal bestellen)
+Ersatz für ws_hecke_winter und hof_winter aus Serie 361. Keine Artbilder.
