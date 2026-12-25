@@ -125,3 +125,9 @@ Zuletzt geändert: 24.12.2026
 ## Heilkunde Stufe 3 im Spiel (25.12.2026, von Heiko mit „einbauen“)
 - 12 Hausmittel aus der Küche mit Text, Bildern und Durchspielen (`quellen/buecher/hausmittel.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
 - Pilze und Bäume: die nachgebesserten Antwortbilder (9a39b0b) sind übernommen. Die Schmetterlingstramete ist noch nicht eingebaut (kein Auftrag).
+
+## Heilkunde Stufe 2 im Spiel (25.12.2026, von Heiko mit „einbauen“)
+- 12 Anwendungen „Mischen und Auskochen“ (`quellen/buecher/mischen.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
+- Aufgefallen: beim Haustee wird weiter eine Brennnessel aus dem Lager verlangt, obwohl sie in der Mischung nicht vorkommt (nicht geändert).
+- 25.12.: Heiko hat mit „ok“ auch Karte 74 (Rückenflosse, Bild 2 mit Pfeil) freigegeben; eingebaut. Damit sind alle 88 Handgriff-Karten auf dem neuesten Stand.
+- 25.12.: Trametensud (Schmetterlingstramete) eingebaut, steht bei „Pilze und Bäume“ (`quellen/buecher/tramete.py`), von Heiko mit „einbauen“. Alle 6 der Gruppe durchgespielt. Noch in keinem Paket.

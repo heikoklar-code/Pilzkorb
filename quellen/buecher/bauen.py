@@ -11,8 +11,10 @@ daten['hk']['st'][4]['i'] = HEIL_EINLEITUNG
 daten['hk']['st'][0]['i'] = HEIL_EINLEITUNG1
 import hausmittel
 daten['hk']['st'][2]['i'] = hausmittel.EINLEITUNG
+import mischen
+daten['hk']['st'][1]['i'] = mischen.EINLEITUNG
 # Wunschbilder: sobald img/motive/<Name>.webp da ist, ersetzt es das Ersatzbild
-WUNSCH = {'kbrot': 'kraeuterbutter', 'quark': 'kraeuterquark', 'pfannkuchen': 'heidelbeer_pfannkuchen', 'hagetee': 'hagebuttentee', 'stockbrot': 'stockbrot', 'kartsuppe': 'kartoffelsuppe', 'linsen': 'linsensuppe', 'maronisuppe': 'maronensuppe', 'apfelmus': 'apfelmus', 'bratapfel': 'bratapfel', 'griess': 'griessbrei', 'bratkart': 'pilz_bratkartoffeln', 'puffer': 'kartoffelpuffer', 'pfiffnudeln': 'pfifferling_nudeln', 'frikadellen': 'kraeuter_frikadellen', 'pstrudel': 'pilz_strudel', 'quiche': 'pilz_quiche', 'hkuchen': 'haselnusskuchen', 'plaetzchen': 'nussplaetzchen', 'fladen': 'fladenbrot', 'sauerteig': 'sauerteig', 'kbrotlaib': 'kraeuterbrot', 'zwetschge': 'zwetschgenkuchen', 'honigkuchen': 'honigkuchen', 'astrudel': 'apfelstrudel', 'dampfnudel': 'dampfnudeln', 'eichelbrot': 'eichelbrot', 'kamille': 'kamillentee', 'minze': 'pfefferminztee', 'melisse': 'melissentee', 'linde': 'lindenbluetentee', 'salbei': 'salbeitee', 'fenchel': 'fencheltee', 'thymian': 'thymian', 'haustee': 'teemischung', 'bauchtee': 'bauchtee', 'brombeerblatt': 'brombeerblatttee', 'leinsamen': 'leinsamen', 'schafgarbe': 'schafgarbentee', 'ringeloel': 'ringelblumenoel', 'rotoel': 'rotoel', 'lavendeloel': 'lavendeloel', 'kamilloel': 'kamillenoel', 'gaensoel': 'gaensebluemchenoel', 'arnikaoel': 'arnikaoel', 'kraeuteressig': 'kraeuteressig', 'salbeiessig': 'salbeiessig', 'oxymel': 'sauerhonig', 'nesselessig': 'nessel_haarwasser', 'thymianoel': 'thymianoel', 'spitzoel': 'spitzwegerichoel'}
+WUNSCH = {'kbrot': 'kraeuterbutter', 'quark': 'kraeuterquark', 'pfannkuchen': 'heidelbeer_pfannkuchen', 'hagetee': 'hagebuttentee', 'stockbrot': 'stockbrot', 'kartsuppe': 'kartoffelsuppe', 'linsen': 'linsensuppe', 'maronisuppe': 'maronensuppe', 'apfelmus': 'apfelmus', 'bratapfel': 'bratapfel', 'griess': 'griessbrei', 'bratkart': 'pilz_bratkartoffeln', 'puffer': 'kartoffelpuffer', 'pfiffnudeln': 'pfifferling_nudeln', 'frikadellen': 'kraeuter_frikadellen', 'pstrudel': 'pilz_strudel', 'quiche': 'pilz_quiche', 'hkuchen': 'haselnusskuchen', 'plaetzchen': 'nussplaetzchen', 'fladen': 'fladenbrot', 'sauerteig': 'sauerteig', 'kbrotlaib': 'kraeuterbrot', 'zwetschge': 'zwetschgenkuchen', 'honigkuchen': 'honigkuchen', 'astrudel': 'apfelstrudel', 'dampfnudel': 'dampfnudeln', 'eichelbrot': 'eichelbrot', 'kamille': 'kamillentee', 'minze': 'pfefferminztee', 'melisse': 'melissentee', 'linde': 'lindenbluetentee', 'salbei': 'salbeitee', 'fenchel': 'fencheltee', 'thymian': 'thymian', 'ringeloel': 'ringelblumenoel', 'rotoel': 'rotoel', 'lavendeloel': 'lavendeloel', 'kamilloel': 'kamillenoel', 'gaensoel': 'gaensebluemchenoel', 'arnikaoel': 'arnikaoel', 'kraeuteressig': 'kraeuteressig', 'salbeiessig': 'salbeiessig', 'oxymel': 'sauerhonig', 'nesselessig': 'nessel_haarwasser', 'thymianoel': 'thymianoel', 'spitzoel': 'spitzwegerichoel'}
 for b in daten.values():
     for s in b['st']:
         for x in s['r']:
@@ -52,6 +54,9 @@ for x in daten['hk']['extra']['r']:
     for n in [*x['bilder'], *x['mu']['bilder'].values()]:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 import pilze_baeume as C
+import tramete as T
+C.STUFE = C.STUFE + T.STUFE
+C.LERNEN = {**C.LERNEN, **T.LERNEN}
 daten['hk']['baum'] = {'n': 'Pilze und Bäume', 'r': [{**x, **C.LERNEN[x['k']]} for x in C.STUFE]}
 for x in daten['hk']['baum']['r']:
     x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))

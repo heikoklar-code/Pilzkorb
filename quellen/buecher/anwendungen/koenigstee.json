@@ -1,0 +1,147 @@
+{
+ "name": "Königskerzenblütentee",
+ "dauer": "Eine Viertelstunde, dazu vorher ein paar Tage zum Trocknen",
+ "oma": "Ohne Tuch kratzen die Härchen.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Königskerzenblüten, Wasser",
+  "geraete": "kleines Körbchen, Tuch zum Trocknen, Tasse mit Deckel, Wasserkessel, feines Leinentuch"
+ },
+ "bilder": {
+  "fertig": "hk_koenigstee_aufguss",
+  "bereit": "hk_koenigstee_bereit",
+  "koenigskerze": "koenigskerze",
+  "hk_koenigstee_trocknen": "hk_koenigstee_trocknen",
+  "hk_koenigstee_aufguss": "hk_koenigstee_aufguss",
+  "hk_koenigstee_seihen": "hk_koenigstee_seihen",
+  "q_hk_koenigstee_trocknen": "hk_koenigstee_trocknen",
+  "q_koenigskerze": "koenigskerze",
+  "q_hk_koenigstee_seihen": "hk_koenigstee_seihen",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_koenigstee_aufguss": "hk_koenigstee_aufguss",
+  "k_hk_k_koenig_dunkel": "hk_k_koenig_dunkel",
+  "k_hk_k_koenig_sonne": "hk_k_koenig_sonne"
+ },
+ "schritte": [
+  {
+   "b": [
+    "koenigskerze"
+   ],
+   "was": [
+    "blühende Königskerze"
+   ],
+   "t": "Nur die offenen gelben Blüten zupfen.",
+   "m": "Im Korb liegen nur Blüten, keine Blätter und Stängel.",
+   "w": "Morgen blühen neue, lass den Stängel stehen."
+  },
+  {
+   "b": [
+    "hk_koenigstee_trocknen"
+   ],
+   "was": [
+    "gelbe Blüten auf einem Tuch"
+   ],
+   "t": "Die Blüten rasch auf einem Tuch im Dunkeln und luftig trocknen.",
+   "m": "Sie rascheln und sind noch gelb.",
+   "w": "Braune Blüten kommen weg."
+  },
+  {
+   "b": [
+    "hk_koenigstee_aufguss"
+   ],
+   "was": [
+    "zugedeckte Tasse mit Blüten"
+   ],
+   "t": "Zwei Teelöffel Blüten mit kochendem Wasser übergießen und zugedeckt zehn bis fünfzehn Minuten ziehen lassen.",
+   "m": "Der Tee ist goldgelb.",
+   "w": "Deckel drauf."
+  },
+  {
+   "b": [
+    "hk_koenigstee_seihen"
+   ],
+   "was": [
+    "Tee läuft durch ein feines Tuch"
+   ],
+   "t": "Durch ein feines Tuch abseihen.",
+   "m": "Kein Härchen und kein Blatt in der Tasse.",
+   "w": "Das Tuch ist wichtig.",
+   "a": "Ab zwölf Jahren. Länger als eine Woche Husten: zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Königskerzenblüten",
+  "Wasser",
+  "ein feines Tuch"
+ ],
+ "falsch": [
+  "die ganze Pflanze mit Wurzel",
+  "ein grobes Nudelsieb",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Was pflückst du?",
+   "o": [
+    {
+     "t": "nur die gelben Blüten",
+     "b": "q_hk_koenigstee_trocknen",
+     "r": 1
+    },
+    {
+     "t": "die ganze Pflanze",
+     "b": "q_koenigskerze",
+     "n": "Dann blüht nichts mehr nach."
+    }
+   ]
+  },
+  {
+   "f": "Womit seihst du ab?",
+   "o": [
+    {
+     "t": "gar nicht, alles mittrinken",
+     "b": "q_hk_koenigstee_aufguss",
+     "n": "Die Härchen kratzen dann im Hals."
+    },
+    {
+     "t": "mit einem feinen Tuch",
+     "b": "q_hk_koenigstee_seihen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie trocknest du die Blüten?",
+   "o": [
+    {
+     "t": "rasch, dunkel und luftig",
+     "b": "k_hk_k_koenig_dunkel",
+     "r": 1
+    },
+    {
+     "t": "tagelang in der Sonne",
+     "b": "k_hk_k_koenig_sonne",
+     "n": "Sie werden braun."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum das feine Tuch?",
+  "o": [
+   {
+    "t": "Die Härchen kratzen im Hals"
+   },
+   {
+    "t": "Damit der Tee süß wird",
+    "n": "Ein Tuch süßt nicht."
+   },
+   {
+    "t": "Damit er heiß bleibt",
+    "n": "Dafür ist der Deckel da."
+   }
+  ]
+ },
+ "warum": "Die zarten Blüten müssen ganz trocken sein und dann zehn bis fünfzehn Minuten ziehen."
+}
