@@ -41,7 +41,10 @@
    ],
    "t": "Die Blätter trocken schleudern.",
    "m": "Sie fühlen sich nicht mehr nass an.",
-   "w": "Auf nassen Blättern rutscht die Soße ab."
+   "w": "Auf nassen Blättern rutscht die Soße ab.",
+   "hg": [
+    "salat_schleudern"
+   ]
   },
   {
    "b": [

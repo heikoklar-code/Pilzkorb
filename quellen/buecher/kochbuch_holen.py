@@ -8,7 +8,7 @@ W = 'quellen/werkstatt/kochbuch'
 ZUORDNUNG = """
 quark 0:kraeuter_waschen 1:kraeuter_hacken 2:quark
 kbrot 1:kraeuter_waschen,kraeuter_hacken 2:butter
-buchsalat 0:kraeuter_waschen 2:sosse
+buchsalat 0:kraeuter_waschen 1:salat_schleudern 2:sosse
 wildsalat 1:kraeuter_waschen 3:sosse
 erdquark 0:beeren_waschen 1:quark
 kompott 0:beeren_waschen 3:staerke

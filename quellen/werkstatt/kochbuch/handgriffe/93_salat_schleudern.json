@@ -1,0 +1,24 @@
+{
+ "nr": 93,
+ "schluessel": "salat_schleudern",
+ "name": "Salat trocken schleudern",
+ "merk": "Auf den Blättern glänzt kein Wasser mehr, und sie sind nicht zerdrückt.",
+ "achtung": "Schleudere draußen oder über der Spüle, mit Platz um dich herum. Halte das Tuch gut zu.",
+ "bilder": [
+  {
+   "bild": "k1_wildsalat_waschen",
+   "titel": "Abtropfen",
+   "satz": "Lass die gewaschenen Blätter erst im Sieb abtropfen."
+  },
+  {
+   "bild": "hg_kraeuter_waschen_4",
+   "titel": "Ins Tuch",
+   "satz": "Lege sie locker auf ein sauberes Küchentuch."
+  },
+  {
+   "bild": "k1_buchsalat_trocknen",
+   "titel": "Schleudern",
+   "satz": "Fasse die vier Ecken zu einem Beutel und schwinge ihn ein paar Mal kräftig."
+  }
+ ]
+}
