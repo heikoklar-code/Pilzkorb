@@ -1,0 +1,174 @@
+{
+ "name": "Thymiansirup",
+ "dauer": "Etwa 1,5 bis 2 Stunden: eine Stunde ziehen, dann einkochen",
+ "oma": "Thymian ist klein, aber er hat es in sich.",
+ "lob": "Das ist ein Vorrat, der nach Sommer riecht.",
+ "bereit": {
+  "zutaten": "Thymian aus dem Garten, Wasser, Zucker, saubere Flaschen mit Verschluss",
+  "geraete": "Kanne oder Topf mit Deckel, Sieb, Kochtopf, Kochlöffel, saubere Flaschen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_thymian_aufgiessen"
+   ],
+   "was": [
+    "heißes Wasser auf Thymian"
+   ],
+   "t": "Die gewaschenen Thymianzweige in eine Kanne geben und mit heißem Wasser übergießen.",
+   "m": "Der Dampf riecht kräftig nach Thymian.",
+   "w": "Etwa eine Handvoll Zweige auf einen halben Liter Wasser.",
+   "a": "Achtung, heiß."
+  },
+  {
+   "b": [
+    "hk3_thymian_ziehen"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Sofort zudecken und eine Stunde ziehen lassen.",
+   "m": "Das Wasser ist goldbraun und duftet.",
+   "w": "Ohne Deckel fliegt der Duft davon."
+  },
+  {
+   "b": [
+    "hk3_thymian_seihen_topf"
+   ],
+   "was": [
+    "durch ein Sieb gießen"
+   ],
+   "t": "Durch ein Sieb in den Kochtopf gießen.",
+   "m": "Kein Blättchen schwimmt mehr im Sud.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk3_sirup_einkochen"
+   ],
+   "was": [
+    "Sirup kocht ein"
+   ],
+   "t": "Zucker dazu (etwa gleich viel wie Sud) und leise kochen, bis es dicklich wird.",
+   "m": "Der Sirup läuft langsam vom Löffel.",
+   "w": "Immer wieder rühren.",
+   "a": "Heißer Zuckersirup verbrennt schlimm. Nicht weggehen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_thymian_abfuellen"
+   ],
+   "was": [
+    "Flasche mit Sirup"
+   ],
+   "t": "Heiß in saubere Flaschen füllen, verschließen, abkühlen lassen und kühl stellen.",
+   "m": "Die Flasche ist klar gefüllt und fest verschlossen.",
+   "w": "Datum draufschreiben."
+  }
+ ],
+ "handgriff": {
+  "name": "Einkochen",
+  "titel": "Sirup einkochen",
+  "bilder": [
+   [
+    "hk3_sirup_einkochen",
+    "Leise kochen lassen, nicht sprudeln wie wild. Mit dem Löffel prüfen: Der Sirup soll langsam ablaufen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Thymian aus dem Garten",
+  "Wasser",
+  "Zucker",
+  "saubere Flaschen mit Verschluss"
+ ],
+ "falsch": [
+  "Senf",
+  "Salz",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Das heiße Wasser ist auf dem Thymian. Was jetzt?",
+   "o": [
+    {
+     "t": "zudecken und ziehen lassen",
+     "r": 1,
+     "b": "hk3_thymian_ziehen"
+    },
+    {
+     "t": "offen stehen lassen",
+     "n": "Dann ist der Duft weg.",
+     "b": "thymian"
+    }
+   ]
+  },
+  {
+   "f": "Womit wird der Sud zum Sirup?",
+   "o": [
+    {
+     "t": "mit Zucker einkochen",
+     "r": 1,
+     "b": "hk3_sirup_einkochen"
+    },
+    {
+     "t": "mit Salz",
+     "n": "Das gibt Salzwasser.",
+     "b": "z_salz"
+    },
+    {
+     "t": "mit Senf",
+     "n": "Das gibt Senf mit Kräutern.",
+     "b": "z_senf"
+    }
+   ]
+  },
+  {
+   "f": "Die Flasche ist voll. Wohin?",
+   "o": [
+    {
+     "t": "kühl stellen",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "neben den Ofen",
+     "n": "Dort verdirbt er schneller.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommt der Sirup weg?",
+  "o": [
+   {
+    "t": "wenn er trüb ist, schäumt oder seltsam riecht"
+   },
+   {
+    "t": "wenn er süß schmeckt",
+    "n": "Süß soll er sein."
+   },
+   {
+    "t": "wenn er dunkel wie Honig ist",
+    "n": "Die Farbe allein ist in Ordnung."
+   }
+  ]
+ },
+ "warum": "Erst muss der Geschmack in das Wasser ziehen, dann muss Wasser verdampfen, bis der Zucker dicklich wird. Beides lässt sich nicht überspringen.",
+ "bilder": {
+  "fertig": "thymiansirup",
+  "bereit": "hk3_thymiansirup_bereit",
+  "hk3_thymian_aufgiessen": "hk3_thymian_aufgiessen",
+  "hk3_thymian_ziehen": "hk3_thymian_ziehen",
+  "hk3_thymian_seihen_topf": "hk3_thymian_seihen_topf",
+  "hk3_sirup_einkochen": "hk3_sirup_einkochen",
+  "hk3_thymian_abfuellen": "hk3_thymian_abfuellen",
+  "thymian": "thymian",
+  "z_salz": "z_salz",
+  "z_senf": "z_senf",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

@@ -21,7 +21,8 @@
   "q_hk_q_kind": "hk_q_kind",
   "q_kraeuterbeet_haus": "kraeuterbeet_haus",
   "k_hk_k_tee_kalt": "hk_k_tee_kalt",
-  "k_hk_k_tasse_deckel": "hk_k_tasse_deckel"
+  "n_hk_bauchtee_deckel": "hk_bauchtee_deckel",
+  "n_hk_bauchtee_seihen": "hk_bauchtee_seihen"
  },
  "schritte": [
   {
@@ -61,7 +62,7 @@
   },
   {
    "b": [
-    "hk_bauchtee_fertig"
+    "n_hk_bauchtee_seihen"
    ],
    "was": [
     "Tasse mit klarem gelblichem Tee"
@@ -109,7 +110,7 @@
     },
     {
      "t": "damit der Duft in der Tasse bleibt",
-     "b": "k_hk_k_tasse_deckel",
+     "b": "n_hk_bauchtee_deckel",
      "r": 1
     }
    ]

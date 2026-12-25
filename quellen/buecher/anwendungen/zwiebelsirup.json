@@ -1,0 +1,176 @@
+{
+ "name": "Zwiebelsirup",
+ "dauer": "Etwa 15 Minuten Arbeit, dann 3 bis 4 Stunden ziehen lassen",
+ "oma": "Wer hustet, schneidet die Zwiebeln selbst. Das ist schon die halbe Wirkung.",
+ "lob": "Jetzt weißt du, was deine Oma an Winterabenden gemacht hat.",
+ "bereit": {
+  "zutaten": "vier bis fünf große Zwiebeln, Zucker, ein großes Schraubglas (etwa 1 Liter), ein zweites, sauberes Schraubglas für den Saft",
+  "geraete": "Schneidebrett, Messer, Löffel, großes Schraubglas (etwa 1 Liter), Sieb, zweites sauberes Schraubglas"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_zwiebel_patient",
+    "g_zwiebel_wuerfeln"
+   ],
+   "was": [
+    "der Kranke schneidet selbst",
+    "Zwiebelwürfel"
+   ],
+   "t": "Vier bis fünf große Zwiebeln schälen und würfeln, am besten schneidet sie der Kranke selbst.",
+   "m": "Die Würfel sind etwa so klein wie Erbsen.",
+   "w": "Die tränenden Augen und die laufende Nase gehören dazu, das ist schon die halbe Wirkung.",
+   "a": "Halte die Finger beim Schneiden eingerollt.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_zwiebel_schichten"
+   ],
+   "was": [
+    "Zwiebel und Zucker im Glas"
+   ],
+   "t": "Abwechselnd Zwiebel und Zucker ins Glas schichten, ganz oben Zucker.",
+   "m": "Man sieht die Schichten durch das Glas.",
+   "w": "Ein sauberes Glas, damit nichts verdirbt."
+  },
+  {
+   "b": [
+    "hk3_sirup_saft"
+   ],
+   "was": [
+    "Saft steht im Glas"
+   ],
+   "t": "Deckel drauf und 3 bis 4 Stunden stehen lassen.",
+   "m": "Unten steht klarer, süßer Saft.",
+   "w": "Ab und zu darfst du das Glas sanft schwenken."
+  },
+  {
+   "b": [
+    "hk3_sirup_abgiessen"
+   ],
+   "was": [
+    "vom großen Glas durch das Sieb in ein neues Glas"
+   ],
+   "t": "Das große Glas langsam über das Sieb kippen, der Saft läuft in das neue Schraubglas. Zudrehen und kühl stellen.",
+   "m": "Im Glas ist nur Saft, keine Würfel.",
+   "w": "In ein, zwei Tagen aufbrauchen. Riecht er vergoren, kommt er weg."
+  }
+ ],
+ "handgriff": {
+  "name": "Würfeln",
+  "titel": "Die Zwiebel würfeln",
+  "bilder": [
+   [
+    "z_zwiebel",
+    "Die Zwiebel halbieren und schälen, die Wurzel dranlassen."
+   ],
+   [
+    "g_zwiebel_wuerfeln",
+    "Längs und quer einschneiden, dann fallen kleine Würfel ab."
+   ]
+  ]
+ },
+ "zutaten": [
+  "vier bis fünf große Zwiebeln",
+  "Zucker",
+  "ein großes Schraubglas (etwa 1 Liter)",
+  "ein zweites, sauberes Schraubglas für den Saft"
+ ],
+ "falsch": [
+  "Spülmittel",
+  "Essig",
+  "rohe Pilze"
+ ],
+ "fragen": [
+  {
+   "f": "Die Zwiebeln sind geschnitten. Was kommt ins Glas dazu?",
+   "o": [
+    {
+     "t": "Zucker",
+     "r": 1,
+     "b": "z_zucker"
+    },
+    {
+     "t": "Essig",
+     "n": "Das wird sauer, kein Sirup.",
+     "b": "z_essig"
+    },
+    {
+     "t": "Salz",
+     "n": "Salz macht daraus keinen Sirup.",
+     "b": "z_salz"
+    }
+   ]
+  },
+  {
+   "f": "Das Glas ist gefüllt. Was jetzt?",
+   "o": [
+    {
+     "t": "zudecken und warten",
+     "r": 1,
+     "b": "hk3_zwiebel_schichten"
+    },
+    {
+     "t": "auf dem Herd scharf braten",
+     "n": "Dann hast du Röstzwiebeln.",
+     "b": "g_anbraten"
+    },
+    {
+     "t": "sofort wegschütten",
+     "n": "Der Saft kommt erst mit der Zeit.",
+     "b": "hg_abseihen_2"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit dem fertigen Sirup?",
+   "o": [
+    {
+     "t": "in den Kühlschrank",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "in die Sonne ans Fenster",
+     "n": "Dort verdirbt er schnell.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was holt den Saft aus den Zwiebeln?",
+  "o": [
+   {
+    "t": "der Zucker"
+   },
+   {
+    "t": "das Sieb",
+    "n": "Das Sieb trennt nur die Würfel ab."
+   },
+   {
+    "t": "der Kühlschrank",
+    "n": "Dort hält sich der fertige Sirup nur besser."
+   }
+  ]
+ },
+ "warum": "Der Zucker zieht den Saft nur langsam aus den Zwiebelzellen. Nach ein paar Stunden ist genug da. Schneller geht es nicht ohne Kochen.",
+ "bilder": {
+  "fertig": "hk3_sirup_fertig",
+  "bereit": "hk3_zwiebelsirup_bereit",
+  "hk3_zwiebel_patient": "hk3_zwiebel_patient",
+  "g_zwiebel_wuerfeln": "g_zwiebel_wuerfeln",
+  "hk3_zwiebel_schichten": "hk3_zwiebel_schichten",
+  "hk3_sirup_saft": "hk3_sirup_saft",
+  "hk3_sirup_abgiessen": "hk3_sirup_abgiessen",
+  "z_zwiebel": "z_zwiebel",
+  "z_zucker": "z_zucker",
+  "z_essig": "z_essig",
+  "z_salz": "z_salz",
+  "g_anbraten": "g_anbraten",
+  "hg_abseihen_2": "hg_abseihen_2",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

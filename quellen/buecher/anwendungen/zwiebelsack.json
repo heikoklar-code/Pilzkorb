@@ -1,0 +1,170 @@
+{
+ "name": "Zwiebelsäckchen",
+ "dauer": "Etwa 15 Minuten; aufgelegt bleibt es, solange es angenehm ist (etwa 20 bis 30 Minuten)",
+ "oma": "Wärme ist hier das Gute. Zu viel Wärme ist das Schlechte.",
+ "lob": "Jetzt weißt du, wie man ein Ohrendrücken sanft begleitet.",
+ "bereit": {
+  "zutaten": "eine Zwiebel, ein dünnes Baumwolltuch, eine Schnur oder ein Stirnband",
+  "geraete": "Messer, Brett, dünnes Tuch, Schnur, Topf mit Deckel, Mütze oder Stirnband"
+ },
+ "schritte": [
+  {
+   "b": [
+    "g_zwiebel_wuerfeln"
+   ],
+   "was": [
+    "Zwiebel wird gehackt"
+   ],
+   "t": "Die Zwiebel fein hacken.",
+   "m": "Die Stücke sind klein und gleichmäßig.",
+   "w": "Je kleiner, desto besser schmiegt sich das Säckchen an.",
+   "a": "Finger beim Schneiden einrollen."
+  },
+  {
+   "b": [
+    "zwiebelsaeckchen"
+   ],
+   "was": [
+    "zugebundenes Säckchen"
+   ],
+   "t": "Ins Tuch geben, zusammenfassen und zubinden.",
+   "m": "Nichts fällt heraus.",
+   "w": "Ein dünnes Tuch lässt die Wärme durch.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_sack_daempfen"
+   ],
+   "was": [
+    "Säckchen auf dem Topfdeckel"
+   ],
+   "t": "Das Säckchen auf einen Topfdeckel über heißem Wasser legen, bis es warm ist.",
+   "m": "Es ist warm, nicht heiß.",
+   "w": "Nicht ins Wasser tauchen.",
+   "a": "Vorsicht vor dem heißen Dampf."
+  },
+  {
+   "b": [
+    "hk3_sack_pruefen"
+   ],
+   "was": [
+    "Prüfen am Unterarm"
+   ],
+   "t": "Die Wärme an der Innenseite des eigenen Unterarms prüfen.",
+   "m": "Du kannst es gut dort liegen lassen.",
+   "w": "Kleine Kinder spüren Hitze stärker als du."
+  },
+  {
+   "b": [
+    "hk3_sack_ohr"
+   ],
+   "was": [
+    "Säckchen hinter dem Ohr"
+   ],
+   "t": "Hinter das Ohr legen und mit Mütze oder Stirnband halten.",
+   "m": "Der Liegende findet es angenehm.",
+   "w": "Wird es kalt oder unangenehm, weg damit.",
+   "a": "Nichts in den Gehörgang stecken."
+  }
+ ],
+ "handgriff": {
+  "name": "Säckchen",
+  "titel": "Ein Säckchen binden",
+  "bilder": [
+   [
+    "hk3_sack_belegen",
+    "Die Mitte des Tuchs belegen."
+   ],
+   [
+    "zwiebelsaeckchen",
+    "Ecken zusammenfassen und fest zubinden."
+   ]
+  ]
+ },
+ "zutaten": [
+  "eine Zwiebel",
+  "ein dünnes Baumwolltuch",
+  "eine Schnur oder ein Stirnband"
+ ],
+ "falsch": [
+  "Zwiebel ins Ohr",
+  "glühend heiß auflegen",
+  "Plastikfolie"
+ ],
+ "fragen": [
+  {
+   "f": "Das Säckchen ist warm. Was jetzt?",
+   "o": [
+    {
+     "t": "am Unterarm prüfen",
+     "r": 1,
+     "b": "hk3_sack_pruefen"
+    },
+    {
+     "t": "sofort ans Ohr",
+     "n": "Erst prüfen, sonst kann es verbrennen.",
+     "b": "hk3_sack_ohr"
+    }
+   ]
+  },
+  {
+   "f": "Wo kommt das Säckchen hin?",
+   "o": [
+    {
+     "t": "hinter das Ohr",
+     "r": 1,
+     "b": "hk3_sack_ohr"
+    },
+    {
+     "t": "ins Ohr hinein",
+     "n": "Ins Ohr kommt nie etwas.",
+     "b": "g_zwiebel_wuerfeln"
+    }
+   ]
+  },
+  {
+   "f": "Ein Kind unter zwei hat Ohrenweh und Fieber. Was tut ihr?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "r": 1,
+     "b": "arztkoffer"
+    },
+    {
+     "t": "drei Tage warten",
+     "n": "Bei so kleinen Kindern wartet ihr nicht.",
+     "b": "zwiebelsaeckchen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was darf ins Ohr?",
+  "o": [
+   {
+    "t": "gar nichts"
+   },
+   {
+    "t": "Zwiebelsaft",
+    "n": "Der kann das verletzte Trommelfell reizen."
+   },
+   {
+    "t": "warmes Öl",
+    "n": "Ohne Arzt kommt nichts hinein."
+   }
+  ]
+ },
+ "warum": "Die Zwiebel soll nur sanft warm werden. Über Dampf dauert das ein paar Minuten, und das ist gut so, denn schnell und heiß wäre gefährlich.",
+ "bilder": {
+  "fertig": "zwiebelsaeckchen",
+  "bereit": "hk3_zwiebelsack_bereit",
+  "g_zwiebel_wuerfeln": "g_zwiebel_wuerfeln",
+  "zwiebelsaeckchen": "zwiebelsaeckchen",
+  "hk3_sack_daempfen": "hk3_sack_daempfen",
+  "hk3_sack_pruefen": "hk3_sack_pruefen",
+  "hk3_sack_ohr": "hk3_sack_ohr",
+  "hk3_sack_belegen": "hk3_sack_belegen",
+  "arztkoffer": "arztkoffer"
+ }
+}

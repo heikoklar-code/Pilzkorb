@@ -1,6 +1,6 @@
 # Vorgemerkt für die Heilkunde
 
-- **Schmetterlingstramete**: Entwurf steht in `zusatz.py` (25.12.2026), 6 Bilder fehlen.
+- **Schmetterlingstramete**: Entwurf steht in `zusatz.py` (25.12.2026), Bilder seit 25.12. da (Serie 364, 365).
 - **Lungenkraut** (Tee und Gurgeln bei Husten und Heiserkeit): Die Naturkunde verweist schon hierher, ein Eintrag fehlt noch (25.12.2026). Recherche: `hildegard.md`. Vorsicht: mögliche Leberstoffe (Pyrrolizidinalkaloide), vor dem Schreiben prüfen.
 
 ## Aus dem Abgleich mit der Naturkunde (25.12.2026)

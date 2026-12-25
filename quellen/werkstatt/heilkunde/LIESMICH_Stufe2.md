@@ -28,4 +28,4 @@
 **Stand 25.12.:** Alle Bilder sind da (Serie 290 und 299). Ganze Stufe zum Ansehen: /mnt/project-files/heilkunde/Heilkunde_Stufe2_Kontrolle.html. Wartet auf Kontrolle durch den Nutzer.
 
 ## Bildprüfung 25.12.2026
-Alle Frage- und Schrittbilder einzeln gegen ihren Satz angesehen. Unpassende Antwortbilder ersetzt, teils durch zusammengesetzte Bilder `img/motive/hk_k_*` (gebaut mit `muster/komposit.py`, keine Bestellung). Offen: eigene Bilder für Haustee Schritt 1 (Trockenprobe), Bauchtee Schritt 4 (Abseihen), Blutwurz Schritt 1 (Zerstoßen).
+Alle Frage- und Schrittbilder einzeln gegen ihren Satz angesehen. Unpassende Antwortbilder ersetzt, teils durch zusammengesetzte Bilder `img/motive/hk_k_*` (gebaut mit `muster/komposit.py`, keine Bestellung). Serie 362 (9 Bilder, von Heiko bestellt, 25.12.) ist eingebaut; bei hk_bauchtee_deckel wurde der fälschlich gemalte Sternanis abgedeckt. PNG-Originale: /mnt/project-files/heilkunde/bilder/Serie362/.

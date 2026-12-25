@@ -382,5 +382,17 @@ hka_wacholder_bereit, hka_wacholder_moersern, hka_wacholder_seihen, hka_ampfer_b
 ## Serie 361: 27 Jahreszeiten-Fassungen zu Serie 360 (bestellt 25.12.: batch_6b2ea00fdf78819097458cec7d633ed4, nicht noch einmal bestellen)
 Winter, Frühling, Sommer für Hof, Wiesenkarte, 7 Nahansichten; aus den Herbstbildern (Vorlage), mittlere Qualität. Keine Artbilder.
 
-## Serie 362 (bestellt 25.12.: batch_6b2ea37f54288190a0a03806c60652a4, nicht noch einmal bestellen)
+## Serie 362 Winterersatz Hof (Nummer doppelt mit Heilkunde; bestellt 25.12.: batch_6b2ea37f54288190a0a03806c60652a4, nicht noch einmal bestellen)
 Ersatz für ws_hecke_winter und hof_winter aus Serie 361. Keine Artbilder.
+
+## Serie 362 (25.12.2026): Heilkunde Stufe 2, neun Ersatz- und Schrittbilder (von Heiko bestellt)
+hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_odermennig_schneiden, hk_blutwurz_moersern, hk_eichenrinde_schaelen, hk_haustee_trockenprobe, hk_bauchtee_seihen
+
+## Serie 363 (25.12.2026)
+1 Ersatzbild hg_rueckenflosse_2 (Barsch ohne Schere, Pfeil zeichnen wir selbst). Kein Artbild. Von Heiko freigegeben und bestellt: batch_6b2ea239c01c819099569c0bcf6df61c (nicht noch einmal bestellen).
+
+## Serie 364: Heilkunde, Schmetterlingstramete (25.12.2026)
+6 Zubereitungsbilder `hk_tramete_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
+
+## Serie 365: Heilkunde, Antwortbilder Pilze und Bäume (25.12.2026)
+9 Antwortbilder `hk_bporling_*`, `hk_judas_*`, `hk_faulbaum_*`, `hk_tramete_*`. Keine Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.

@@ -81,11 +81,7 @@ mit_sonne('hk_k_dose_sonne', 'hk_haustee_fertig')
 mit_sonne('hk_k_brombeer_sonne', 'hk_brombeerblatt_trocknen')
 mit_sonne('hk_k_schafgarbe_sonne', 'hk_schafgarbe_buendel')
 mit_sonne('hk_k_koenig_sonne', 'hk_koenigstee_trocknen')
-# Eibisch-Glas in der Sonne: das Glas aus dem zweiten Schritt
 import json
-eib = json.load(open('quellen/werkstatt/heilkunde/muster/anwendungen/eibisch.json'))
-glas = eib['bilder'][eib['schritte'][1]['b'][0]]
-mit_sonne('hk_k_eibisch_sonne', glas)
 mit_mond('hk_k_koenig_dunkel', 'hk_koenigstee_trocknen')
 
 # Haustee den ganzen Tag ziehen: Tasse mit Sonne und Mond
@@ -119,17 +115,7 @@ setz(b, lad('taschenuhr'), 195, 0, 165)
 d = ImageDraw.Draw(b)
 d.text((300, 190), '1 Min.', font=schrift(32), fill=(70, 45, 25, 255), anchor='mm')
 speichern('hk_k_lein_minute', b)
-b = leer()
-setz(b, lad('klares_wasser'), 0, 40, 310)
-samen = json.load(open('quellen/werkstatt/heilkunde/muster/anwendungen/leinsamen.json'))
-setz(b, lad(samen['bilder'][samen['schritte'][0]['b'][0]]), 160, 170, 200)
-speichern('hk_k_lein_glas', b)
-
 # Kalender
-b = leer()
-setz(b, lad(eib["bilder"]["fertig"]), 0, 70, 280)
-b.alpha_composite(kalender('7', 'Tage'), (206, 4))
-speichern('hk_k_eine_woche', b)
 b = leer()
 setz(b, lad('hk_q_schlucken'), 0, 60, 300)
 b.alpha_composite(kalender('+7', 'Tage'), (210, 0))
@@ -140,14 +126,6 @@ b = leer()
 setz(b, lad('hk_bauchtee_fertig'), 0, 60, 300)
 b.alpha_composite(flocke(), (245, 5))
 speichern('hk_k_tee_kalt', b)
-deckel = maske(lad('hk_haustee_tasse'), [44, 58, 262, 132], oval=True)
-deckel = deckel.crop(deckel.getbbox())
-tasse = lad('hk_bauchtee_fertig')
-b = leer()
-b.alpha_composite(tasse)
-setz(b, deckel, 18, 22, 236)
-speichern('hk_k_tasse_deckel', b)
-
 # Nasse Blaetter im Glas
 blatt = maske(lad('brombeerblatttee'), [268, 190, 312, 182, 355, 232, 352, 290, 300, 345, 252, 300])
 blatt = blatt.crop(blatt.getbbox())
@@ -166,22 +144,6 @@ b = leer()
 b.alpha_composite(rand)
 setz(b, lad(json.load(open('quellen/werkstatt/heilkunde/muster/anwendungen/gaensebl.json'))['bilder'][json.load(open('quellen/werkstatt/heilkunde/muster/anwendungen/gaensebl.json'))['schritte'][0]['b'][0]]), 20, 10, 270)
 speichern('hk_k_gaense_strasse', b)
-
-# Eiche am stehenden Stamm schaelen
-hand = maske(lad('hk_q_ritzen'), [150, 190, 232, 176, 300, 96, S, 66, S, 215, 250, 228, 160, 210])
-b = lad('eiche_rinde')
-d = ImageDraw.Draw(b)
-d.polygon([(130, 120), (160, 112), (196, 186), (170, 196)], fill=(196, 150, 100, 255), outline=(120, 82, 48, 255))
-b.alpha_composite(hand)
-speichern('hk_k_eiche_schaelen', b)
-
-# Blutwurz zerstossen
-blut = json.load(open('quellen/werkstatt/heilkunde/muster/anwendungen/blutwurz.json'))
-schale = lad(blut['bilder'][blut['schritte'][0]['b'][0]])
-b = leer()
-setz(b, lad('g_moersern'), 110, 0, 250)
-setz(b, schale, 0, 150, 220)
-speichern('hk_k_blutwurz_stossen', b)
 
 # Dose im Kuehlschrank (deckt das Tuch im Fach ab)
 b = lad('hk_q_kuehlschrank')

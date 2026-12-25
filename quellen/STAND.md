@@ -120,3 +120,8 @@ Zuletzt geändert: 24.12.2026
 ## Küche neu gestellt (25.12.2026, Wunsch Heiko)
 - Oma steht mit Kräutern am Herd (oma_kraeuter), das Kochbuch steht im Regal; Tisch leer. Noch in keinem Paket.
 - Gute Stube aufgeräumt: Katze und Tee weg, Opa sitzt und erzählt (opa_schnitzt), Naturkunde ist das Buch in Omas Hand, Korb nur auf dem Tisch, wenn es Funde gibt.
+- Die Orts-Knöpfe stehen jetzt überall oben (auch in Wald und Wiese). Auf dem Handy quer steht dort die Punktezeile unten.
+
+## Heilkunde Stufe 3 im Spiel (25.12.2026, von Heiko mit „einbauen“)
+- 12 Hausmittel aus der Küche mit Text, Bildern und Durchspielen (`quellen/buecher/hausmittel.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
+- Pilze und Bäume: die nachgebesserten Antwortbilder (9a39b0b) sind übernommen. Die Schmetterlingstramete ist noch nicht eingebaut (kein Auftrag).

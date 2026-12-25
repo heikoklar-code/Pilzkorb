@@ -22,7 +22,7 @@ STUFE = [
     'Nicht jeder war begeistert. Hildegard von Bingen schrieb vor fast neunhundert Jahren, der Holunderschwamm tauge weder zum Essen noch als Arznei. So verschieden kann man denken. Wir nehmen die alte Gurgelmilch: eine Handvoll frische oder ein paar getrocknete, eingeweichte Ohren auf eine Tasse Milch, gut klein geschnitten, und dann mindestens eine Viertelstunde leise kochen.',
     'Nur gurgeln, nichts davon in die Augen, auch wenn man das früher getan hat. Kleine Kinder, die noch nicht sicher gurgeln können, lassen das aus. Wer keine Milch verträgt, nimmt Wasser. Beim Essen größerer Mengen gilt: Wer Blutverdünner nimmt, spricht vorher mit dem Arzt. Halsweh mit Fieber, Schluckbeschwerden oder Beschwerden länger als drei Tage zeigst du dem Arzt.']),
 
- r('laerchenharz', 'Lärchenharzsalbe', ['b_laerche', 'hk_laerche_harz', 'pechsalbe'], {},
+ r('laerchenharz', 'Lärchenharzsalbe', ['b_laerche', 'hk_laerche_harz', 'hk_laerche_abfuellen'], {},
    ['Lärchenharz, das der Baum selbst abgegeben hat', 'Pflanzenöl', 'Bienenwachs', 'ein alter Topf'],
    ['Heruntergetropftes Harz auflesen', 'Mit Öl im Wasserbad schmelzen', 'Noch warm durch ein Tuch gießen', 'Bienenwachs dazugeben und die Tropfprobe machen', 'In saubere Tiegel füllen'],
    ['den Baum anbohren oder anritzen', 'auf offener Flamme kochen', 'auf große Hautflächen schmieren'],
