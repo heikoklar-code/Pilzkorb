@@ -151,3 +151,4 @@ Zuletzt geändert: 24.12.2026
   (r54 gebaut aus 2df6e5f. Nach Bestätigung von Heiko ab dort packen.)
 - 25.12.: Schutz gegen Überschreiben: Ein älteres Fenster speichert nicht mehr über einen neueren Spielstand (lädt stattdessen neu). Heiko hatte Kochbuch-Fortschritt verloren. Noch in keinem Paket.
 - 25.12.: Ursache für Heikos verlorene Kochbuch-Häkchen: spielstand.php machte aus leeren {} ein [] (Geräte-Abgleich), Einträge darin wurden nicht gespeichert. Behoben in spielstand.php und index.html (heil()). Noch in keinem Paket (R55 nötig, Basis 02ce0ae oder 2df6e5f falls R54 oben).
+- 25.12. (Paket r55, Änderungen seit 02ce0ae): wie r54 plus Schutz gegen altes Fenster und Abgleich-Fehler behoben (spielstand.php). Wenn Heiko bestätigt: ab dem Commit „R55“ packen.
