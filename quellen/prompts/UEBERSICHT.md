@@ -296,3 +296,6 @@ Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Kein
 
 ## Serie 285 (25.12.2026)
 13 Ersatzbilder zu Serie 280 bis 283 (Handgriff-Karten Paket 3). Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+
+## Serie 304 (25.12.2026)
+3 Ersatzbilder Heilkunde Stufe 4 (1 Spitzwegerich, 2 Kamille). Keine Artbilder. Vom Nutzer freigegeben, bestellt: batch_6b2dfcb700a08190ae8785f8e990fd71 (nicht noch einmal bestellen).
