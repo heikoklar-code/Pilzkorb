@@ -2,7 +2,8 @@
 
 23 Karten (Dateien 70_ bis 92_). Die 17 Nummern aus `handgriffe.md` sind teils geteilt, damit jede Karte nur einen Handgriff zeigt (13, 24, 26, 30, 32, 46).
 
-- Eicheln (schälen samt brauner Haut, 1 bis 2 Tage wässern, Wasser wechseln bis klar, trocknen, rösten, mahlen, nie roh): https://www.oekotest.de/essen-trinken/Kann-man-Eicheln-essen-oder-sind-sie-giftig_12170_1.html
+- Eicheln (schälen samt brauner Haut, 3 bis 4 Tage wässern (Wunsch Heiko; 4 Tage auch https://www.gartenjournal.net/eicheln ), Wasser wechseln bis klar, trocknen, rösten, mahlen, nie roh): https://www.oekotest.de/essen-trinken/Kann-man-Eicheln-essen-oder-sind-sie-giftig_12170_1.html
+- Eicheln vortrocknen vor dem Schälen: https://utopia.de/ratgeber/eicheln-sind-giftig-ein-trick-mit-dem-du-sie-dennoch-vielseitig-zubereiten-kannst_159247/ (Abschaben der Haut: Küchenhandwerk, nicht belegt)
 - Sauerteig (20 g Roggenmehl, 40 ml lauwarmes Wasser, etwa 24 Grad, nicht luftdicht, täglich füttern, etwa 5 Tage): https://www.aok.de/pk/magazin/ernaehrung/lebensmittel/sauerteig-verleiht-brot-geschmack-und-lockerheit/ (Schimmel und rosa Flecken: allgemeine Lebensmittelregel, dort nicht genannt)
 - Stäbchenprobe (höchste Stelle, 10 Minuten weiterbacken, nicht bei Hefeteig): https://utopia.de/ratgeber/staebchenprobe-wann-der-kuchen-fertig-ist/
 - Klopfprobe (Unterseite, hohler Klang): https://www.oekotest.de/essen-trinken/Brot-selbst-backen-So-gelingt-es-ganz-leicht-mit-nur-4-Zutaten_11455_1.html
