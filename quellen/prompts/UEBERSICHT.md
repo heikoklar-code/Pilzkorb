@@ -322,4 +322,4 @@ Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet
 23 Ersatzbilder zu den Handgriff-Karten Paket 2. Keine Artbilder. Wartet auf Freigabe.
 
 ## Serie 310 (25.12.2026)
-- Heilkunde Stufe 1: saubere Teekanne mit Deckel (`hk_teekanne_zu`), bestellt 25.12.
+- Heilkunde Stufe 1: saubere Teekanne mit Deckel (`hk_teekanne_zu`), bestellt und abgeholt 25.12.

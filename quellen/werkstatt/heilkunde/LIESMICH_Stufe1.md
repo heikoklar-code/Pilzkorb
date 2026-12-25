@@ -1,8 +1,8 @@
 # Heilkunde Stufe 1 "Sammeln und Tee" (Entwurf, 24.12.2026)
 
-**Fertig:** 12 Einträge: `stufe1.py` (Texte, je 3 Bilder), `lernen1.py` (Merksätze, Fragen), `muster/anwendungen/*.json` (Zuschauen, Mitmachen, Aus dem Kopf). Der Nutzer hat noch nichts geprüft.
+**Fertig:** 12 Einträge: `stufe1.py` (Texte, je 3 Bilder), `lernen1.py` (Merksätze, Fragen), `muster/anwendungen/*.json` (Zuschauen, Mitmachen, Aus dem Kopf). Vom Nutzer angenommen am 25.12.
 
-**Bilder:** Serie 284 (42 Stück) abgeholt und in `img/motive/` (bei `hk_blueten_schuetteln` die herabfallenden Blütenblätter wegretuschiert). Bereit zum Einbau, sobald der Nutzer die Durchspiel-Seiten angesehen hat.
+**Bilder:** Serie 284 (42 Stück) abgeholt und in `img/motive/` (bei `hk_blueten_schuetteln` die herabfallenden Blütenblätter wegretuschiert). Der Nutzer hat die Durchspiel-Seiten am 25.12. mit "passt" angenommen, bereit zum Einbau.
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe1.py` ersetzt den bisherigen Block "Sammeln und Tee" in `quellen/buecher/inhalt.py`, gleiche Schlüssel. `EINLEITUNG` an den Anfang der Stufe.
 
