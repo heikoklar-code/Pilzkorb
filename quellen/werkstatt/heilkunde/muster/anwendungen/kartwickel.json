@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "einkochtopf"
+    "topf"
    ],
    "was": [
     "Kartoffeln kochen"
@@ -148,7 +148,7 @@
  "bilder": {
   "fertig": "kartoffelwickel",
   "bereit": "hk3_kartwickel_bereit",
-  "einkochtopf": "einkochtopf",
+  "topf": "topf",
   "hk3_kartoffel_druecken": "hk3_kartoffel_druecken",
   "hk3_wickel_unterarm": "hk3_wickel_unterarm",
   "kartoffelwickel": "kartoffelwickel",

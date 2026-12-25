@@ -21,7 +21,7 @@
   },
   {
    "b": [
-    "g_aufgiessen"
+    "inhalieren"
    ],
    "was": [
     "Wasser wird aufgegossen"
@@ -61,11 +61,11 @@
   "titel": "Heißes Wasser aufgießen",
   "bilder": [
    [
-    "g_aufgiessen",
+    "inhalieren",
     "Langsam vom Körper weg eingießen."
    ],
    [
-    "inhalieren",
+    "hk3_inhalieren_bereit",
     "Die Schüssel nur halb voll und fest auf dem Tisch."
    ]
   ]
@@ -103,12 +103,12 @@
     {
      "t": "heiß, aber nicht sprudelnd",
      "r": 1,
-     "b": "g_aufgiessen"
+     "b": "inhalieren"
     },
     {
      "t": "so kochend wie möglich",
      "n": "Das verbrüht Haut und Schleimhaut.",
-     "b": "einkochtopf"
+     "b": "topf"
     }
    ]
   },
@@ -149,10 +149,10 @@
   "fertig": "inhalieren",
   "bereit": "hk3_inhalieren_bereit",
   "t_kamille": "t_kamille",
-  "g_aufgiessen": "g_aufgiessen",
   "inhalieren": "inhalieren",
   "hk3_inhal_atmen": "hk3_inhal_atmen",
-  "einkochtopf": "einkochtopf",
+  "hk3_inhalieren_bereit": "hk3_inhalieren_bereit",
+  "topf": "topf",
   "arztkoffer": "arztkoffer"
  }
 }

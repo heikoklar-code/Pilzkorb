@@ -16,7 +16,7 @@ STUFE = [
    ['Wenn bei uns im Winter einer hustete, standen abends Zwiebeln auf dem Tisch, aber nicht zum Essen. Wir schälen sie, schneiden sie in kleine Würfel und schichten sie mit Zucker oder Honig in ein Glas.',
     'Dann kommt der Deckel drauf und wir warten. Der Zucker zieht den Saft aus der Zwiebel, nach ein paar Stunden steht unten ein süßer Sirup. Den seihen wir ab, das heißt, wir gießen ihn durch ein Sieb, damit die Würfel zurückbleiben. Davon nimmt man ab und zu einen Teelöffel.',
     'Ehrlich gesagt: Dass Zwiebelsirup den Husten verkürzt, hat niemand bewiesen. Er ist süß und tut dem Hals gut, mehr versprechen wir nicht. Mit Honig ist er nie etwas für Kinder unter einem Jahr, denn Honig kann Keime enthalten, die ein Baby sehr krank machen. Ein Baby mit Husten gehört immer zum Arzt. Und du selbst auch, wenn Fieber dazukommt oder der Husten länger als eine Woche bleibt. Bei Luftnot rufst du die 112.']),
- r('thymiansirup', 'Thymiansirup', ['thymian', 'g_aufgiessen', 'thymiansirup'], {},
+ r('thymiansirup', 'Thymiansirup', ['thymian', 'hk3_thymian_ziehen', 'thymiansirup'], {},
    ['Thymian aus dem Garten', 'Wasser', 'Zucker', 'saubere Flaschen mit Verschluss'],
    ['Thymian mit heißem Wasser übergießen', 'Zugedeckt eine Stunde ziehen lassen', 'Abseihen, also durch ein Sieb gießen', 'Mit Zucker sirupartig einkochen', 'Heiß in saubere Flaschen füllen und verschließen'],
    ['ohne Deckel tagelang stehen lassen', 'Senf', 'Salz'],

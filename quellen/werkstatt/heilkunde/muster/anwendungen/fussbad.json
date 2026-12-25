@@ -23,7 +23,7 @@
   },
   {
    "b": [
-    "fussbad"
+    "hk3_fuss_zugiessen"
    ],
    "was": [
     "Füße im Wasser"
@@ -93,7 +93,7 @@
     {
      "t": "mit fast kochendem Wasser",
      "n": "Dann verbrennst du dich.",
-     "b": "einkochtopf"
+     "b": "topf"
     }
    ]
   },
@@ -108,7 +108,7 @@
     {
      "t": "über die Füße schütten",
      "n": "Das kann verbrühen.",
-     "b": "g_aufgiessen"
+     "b": "hk3_fuss_zugiessen"
     }
    ]
   },
@@ -146,14 +146,12 @@
  },
  "warum": "Die Haut gewöhnt sich Schritt für Schritt. Wer die Wärme zu schnell steigert, verbrennt sich oder bekommt Kreislaufprobleme.",
  "bilder": {
-  "fertig": "fussbad",
+  "fertig": "hk3_fuss_socken",
   "bereit": "hk3_fussbad_bereit",
   "g_fusswanne": "g_fusswanne",
-  "fussbad": "fussbad",
   "hk3_fuss_zugiessen": "hk3_fuss_zugiessen",
   "hk3_fuss_socken": "hk3_fuss_socken",
-  "einkochtopf": "einkochtopf",
-  "g_aufgiessen": "g_aufgiessen",
+  "topf": "topf",
   "arztkoffer": "arztkoffer"
  }
 }

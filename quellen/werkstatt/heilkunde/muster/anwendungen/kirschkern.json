@@ -114,12 +114,12 @@
     {
      "t": "feste Baumwolle",
      "r": 1,
-     "b": "leinenstoff"
+     "b": "hk3_kirschkern_bereit"
     },
     {
-     "t": "Plastikfolie",
-     "n": "Die schmilzt in der Wärme.",
-     "b": "g_einschlagen"
+     "t": "ein altes, löchriges Tuch",
+     "n": "Dann rieseln die Kerne heraus.",
+     "b": "leinenstoff"
     }
    ]
   },
@@ -165,8 +165,8 @@
   "hk3_kern_naehen": "hk3_kern_naehen",
   "kirschkernkissen": "kirschkernkissen",
   "fingerhut_naehen": "fingerhut_naehen",
+  "hk3_kirschkern_bereit": "hk3_kirschkern_bereit",
   "leinenstoff": "leinenstoff",
-  "g_einschlagen": "g_einschlagen",
   "hk3_sack_pruefen": "hk3_sack_pruefen"
  }
 }

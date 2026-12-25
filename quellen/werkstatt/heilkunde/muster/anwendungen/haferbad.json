@@ -63,7 +63,7 @@
   "titel": "Durch ein Tuch gießen",
   "bilder": [
    [
-    "g_tuch_seihen",
+    "hk3_haferbad_bereit",
     "Ein Tuch über das Gefäß legen."
    ],
    [
@@ -109,7 +109,7 @@
     {
      "t": "sehr heiß",
      "n": "Heißes Wasser trocknet die Haut aus.",
-     "b": "einkochtopf"
+     "b": "topf"
     }
    ]
   },
@@ -153,8 +153,8 @@
   "hk3_hafer_topf": "hk3_hafer_topf",
   "hk3_hafer_eingiessen": "hk3_hafer_eingiessen",
   "haferstroh": "haferstroh",
-  "g_tuch_seihen": "g_tuch_seihen",
-  "einkochtopf": "einkochtopf",
+  "hk3_haferbad_bereit": "hk3_haferbad_bereit",
+  "topf": "topf",
   "handtuch_leinen": "handtuch_leinen",
   "wickeltuecher": "wickeltuecher"
  }

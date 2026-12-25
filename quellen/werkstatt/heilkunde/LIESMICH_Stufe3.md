@@ -2,7 +2,7 @@
 
 **Fertig:** 12 Einträge: `stufe3.py` (Texte, je 3 Bilder), `lernen3.py` (Merksätze, Fragen), `muster/anwendungen/*.json` (Zuschauen, Mitmachen, Aus dem Kopf), alle 12 im Browser durchgespielt. Der Nutzer hat noch nichts geprüft.
 
-**Bilder:** 32 liegen in `img/motive/` (25.12.). Es fehlen 5 Ersatzbilder (4x Kirschkern falsch gemalt, `hk3_quark_knie`), Prompt Serie303, am 25.12. bestellt (nicht noch einmal): `batch_6b2dfcc2eab481909a392fbea029f6a4`. Ursprünglich 37 Bilder `hk3_*`, Prompts Serie291 bis 293. Vom Nutzer am 25.12. freigegeben und bestellt (nicht noch einmal bestellen): 291 `batch_6b2df6d289348190bd49cce603a539ec`, 292 `batch_6b2df6d448808190a8027af2e303e238`, 293 `batch_6b2df6d5a03881908535ae0ce4bea610`.
+**Bilder:** alle 37 `hk3_*` liegen in `img/motive/` (25.12., Serie 291 bis 293 und 303). Nichts mehr zu bestellen. Vorhandene Bilder mit fremden Kräutern, rotem Saft oder Einkochgläsern sind ersetzt.
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe3.py` ersetzt den bisherigen Block "Hausmittel aus der Küche" in `quellen/buecher/inhalt.py`, gleiche Schlüssel. `EINLEITUNG` an den Anfang der Stufe.
 

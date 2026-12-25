@@ -45,7 +45,7 @@
   },
   {
    "b": [
-    "g_abseihen"
+    "haarsieb"
    ],
    "was": [
     "durch ein Sieb gießen"
@@ -117,7 +117,7 @@
     {
      "t": "sofort wegschütten",
      "n": "Der Saft kommt erst mit der Zeit.",
-     "b": "g_abseihen"
+     "b": "haarsieb"
     }
    ]
   },
@@ -160,7 +160,7 @@
   "g_zwiebel_wuerfeln": "g_zwiebel_wuerfeln",
   "hk3_zwiebel_schichten": "hk3_zwiebel_schichten",
   "zwiebelsirup": "zwiebelsirup",
-  "g_abseihen": "g_abseihen",
+  "haarsieb": "haarsieb",
   "z_zwiebel": "z_zwiebel",
   "honigglas": "honigglas",
   "z_essig": "z_essig",

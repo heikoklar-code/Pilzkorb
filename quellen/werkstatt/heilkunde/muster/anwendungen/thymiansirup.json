@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "g_aufgiessen"
+    "thymian"
    ],
    "was": [
     "heißes Wasser auf Thymian"
@@ -33,7 +33,7 @@
   },
   {
    "b": [
-    "g_abseihen"
+    "haarsieb"
    ],
    "was": [
     "durch ein Sieb gießen"
@@ -104,7 +104,7 @@
     {
      "t": "offen stehen lassen",
      "n": "Dann ist der Duft weg.",
-     "b": "g_aufgiessen"
+     "b": "thymian"
     }
    ]
   },
@@ -164,9 +164,9 @@
  "bilder": {
   "fertig": "thymiansirup",
   "bereit": "hk3_thymiansirup_bereit",
-  "g_aufgiessen": "g_aufgiessen",
+  "thymian": "thymian",
   "hk3_thymian_ziehen": "hk3_thymian_ziehen",
-  "g_abseihen": "g_abseihen",
+  "haarsieb": "haarsieb",
   "hk3_sirup_einkochen": "hk3_sirup_einkochen",
   "thymiansirup": "thymiansirup",
   "holzloeffel": "holzloeffel",
