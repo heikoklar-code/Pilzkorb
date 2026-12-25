@@ -54,30 +54,30 @@ Quellen: Bay Nature „How can you tell a true turkey tail from an imposter?“ 
 Quellen: Missouri Department of Conservation „Turkey Tail“; Bay Nature (Farbvielfalt).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Als sogenannter **„Vitalpilz“** wird sie in Kapseln verkauft. Das Wort ist **reine Werbung** und rechtlich nicht geschützt.
-   - Frage: Was sagt das Wort „Vitalpilz“ über ein Produkt aus?
-   - ✔ nichts Geprüftes · ✘ Es ist ein Arzneimittel. · ✘ Es wurde staatlich getestet.
-2. In der EU gilt sie als **neuartiges Lebensmittel**. Als Nahrungsergänzung darf sie **ohne Zulassung nicht** verkauft werden.
-   - Frage: Was braucht sie, um als Nahrungsergänzung verkauft zu werden?
-   - ✔ eine Zulassung · ✘ nur ein Bio-Siegel · ✘ gar nichts
-3. Die Verbraucherzentrale warnt: Solche Pilzprodukte können **Pilzgifte und Schwermetalle** enthalten, und oft ist **nicht drin, was draufsteht**.
-   - Frage: Welches Risiko haben gekaufte Pilzpulver?
-   - ✔ Schadstoffe und falsche Angaben · ✘ Sie schmecken zu süß. · ✘ Sie werden im Regal lebendig.
+1. Aus diesem Pilz stammt **PSK** (Handelsname Krestin). In **Japan** ist es seit Mitte der 1970er Jahre zugelassen, als **Ergänzung** zur Krebsbehandlung, nicht als Ersatz.
+   - Frage: Wofür ist der Pilzstoff PSK in Japan zugelassen?
+   - ✔ als Ergänzung zur Krebsbehandlung · ✘ als Ersatz für jede Operation · ✘ als Gewürz für Suppen
+2. Eine Auswertung von 2007 fasste **8 Studien mit 8009 Magenkrebs-Operierten** zusammen: Wer **zur Chemotherapie noch PSK** bekam, hatte ein um etwa **12 Prozent geringeres Sterberisiko**.
+   - Frage: Was ergab die Auswertung bei operiertem Magenkrebs?
+   - ✔ PSK zur Chemotherapie senkte das Sterberisiko etwas. · ✘ PSK allein ersetzte die Operation. · ✘ PSK verdoppelte das Sterberisiko.
+3. Geforscht wird auch bei **HPV** (Viren, die den Gebärmutterhals verändern können): Ein **Gel** mit dem Pilz zeigte in mehreren Studien Nutzen bei leichten Zellveränderungen.
+   - Frage: In welcher Form wurde der Pilz bei HPV untersucht?
+   - ✔ als Gel zum Auftragen vor Ort · ✘ als gebratenes Pilzgericht · ✘ als Räucherwerk
 
-Quellen: Verbraucherzentrale „Vitalpilze für die Krebstherapie?“ (Stand 16.10.2025).
+Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“, Fassungen für Patienten und Fachleute (Zulassung, Auswertung 2007); Memorial Sloan Kettering Cancer Center, „Coriolus versicolor“; Wikipedia (englisch) „Polysaccharide-K“ (Belege gelten dort als schwach).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In der **chinesischen Heilkunde** hat man sie lange verwendet. ⚠ Alter Gebrauch ist noch **kein Nachweis**, dass es wirkt.
-   - Frage: Was beweist eine lange Tradition?
-   - ✔ noch keine Wirkung · ✘ jede Wirkung sicher · ✘ dass sie ungefährlich ist
-2. Behauptungen, Pilzpulver **heile Krebs**, sind **nicht belegt**. Wer krank ist, lässt **keine Behandlung weg** und sagt der Ärztin, was er einnimmt.
-   - Frage: Jemand will wegen Pilzkapseln seine Therapie absetzen. Was rätst du?
-   - ✔ erst mit der Ärztin oder dem Arzt sprechen · ✘ die Dosis der Kapseln verdoppeln · ✘ heimlich beides weglassen
-3. Extrakte können **Medikamente und Chemotherapie beeinflussen**. Auch „natürlich“ kann also **schaden**.
-   - Frage: Was kann ein Pilzextrakt bewirken?
-   - ✔ Medikamente beeinflussen · ✘ jede Arznei ersetzen · ✘ Gifte sicher aufheben
+1. In der **chinesischen Heilkunde** heißt er **Yun Zhi**, „Wolkenpilz“. Er wird dort lange als **Stärkungsmittel** und bei **Lungenleiden** verwendet.
+   - Frage: Wobei nutzt die chinesische Heilkunde den Pilz seit langem?
+   - ✔ als Stärkungsmittel und bei Lungenleiden · ✘ zum Feuermachen auf Reisen · ✘ als Farbe für Seide
+2. Geprüft wurden **besondere Auszüge** aus gezüchtetem Pilzgeflecht: **PSK** in Japan, **PSP** in China. ⚠ Was für sie gilt, gilt **nicht automatisch** für Tee oder Kapseln, deren Gehalt stark schwankt.
+   - Frage: Gelten die Studienergebnisse auch für jeden Tee aus dem Pilz?
+   - ✔ Nein, geprüft wurden bestimmte Auszüge. · ✘ Ja, jede Zubereitung wirkt gleich. · ✘ Ja, wenn man den Pilz selbst sammelt.
+3. Darauf achten: Bei Krankheit **keine Behandlung weglassen** und dem Arzt sagen, was du nimmst. **Schwangere und Stillende** verzichten. Mehr steht in der **Heilkunde**.
+   - Frage: Was gilt, wenn du krank bist und den Pilz nehmen willst?
+   - ✔ mit dem Arzt sprechen und nichts weglassen · ✘ die Medikamente sofort absetzen · ✘ niemandem davon erzählen
 
-Quellen: Missouri Department of Conservation „Turkey Tail“ (Verwendung in China); Verbraucherzentrale „Vitalpilze für die Krebstherapie?“.
+Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“ (traditioneller Gebrauch bei Lungenleiden); Memorial Sloan Kettering Cancer Center, „Coriolus versicolor“ (Stärkungsmittel, Warnungen); Wikipedia (englisch) „Polysaccharide-K“; Pilzkurse.com „Trametes versicolor“ (Yun Zhi).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Holzabbauende Pilze besiedeln auch **dein Brennholz**, wenn es zu langsam trocknet. Das heißt **Verstocken**: Das Holz verliert viel **Heizkraft**.
