@@ -8,9 +8,9 @@ Texte, Merksätze, Fragen: `zusatz_b.py`. Durchspielen: `muster/anwendungen/{bir
 - Erle: Die Menge (1 Teelöffel je Tasse, 10 Minuten) ist die übliche für gerbstoffreiche Rinden. Eine Angabe eigens für die Erle habe ich nicht gefunden.
 - Faulbaum: Die EU-Monographie begrenzt nach Wirkstoffgehalt (höchstens 30 mg je Tag). Selbst gesammelte Rinde ist nicht messbar, darum Start mit einem Viertel Teelöffel.
 - Lärche: mit Pflanzenöl, ohne Schmalz (Heiko, 25.12.2026).
-- Ersatzbild: `pechsalbe` (fertige Salbe), `hk_eichenrinde_*` und `hk_odermennig_gurgeln` werden bei Lärche und Erle mitbenutzt.
+- Mitbenutzt: `pechsalbe` (fertige Salbe), `hk_eichenrinde_*` und `hk_odermennig_gurgeln` werden bei Lärche und Erle mitbenutzt.
 
-**Fehlende Bilder (nicht bestellt, erst nach Heikos Ja, eine Bestellung)**
+**Bilder Serie 352 (25.12.2026): alle 22 in `img/motive/`; bei `hk_laerche_harz` (Kiefernzweig) und `hk_faulbaum_tee` (fremde Kräuter) retuschiert. Motive:**
 - hk_bporling_schneiden: heller Birkenporling wird auf einem Holzbrett in kleine Würfel geschnitten
 - hk_bporling_trocken: getrocknete helle Würfel vom Birkenporling in einer Holzschale
 - hk_bporling_koecheln: Topf, helle Pilzwürfel köcheln in gelbbraunem Wasser
