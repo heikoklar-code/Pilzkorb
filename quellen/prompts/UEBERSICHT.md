@@ -384,3 +384,6 @@ hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_od
 
 ## Serie 363 (25.12.2026)
 1 Ersatzbild hg_rueckenflosse_2 (Barsch ohne Schere, Pfeil zeichnen wir selbst). Kein Artbild. Von Heiko freigegeben und bestellt: batch_6b2ea239c01c819099569c0bcf6df61c (nicht noch einmal bestellen).
+
+## Serie 364: Heilkunde, Schmetterlingstramete (25.12.2026)
+6 Zubereitungsbilder `hk_tramete_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
