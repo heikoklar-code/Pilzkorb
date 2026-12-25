@@ -156,3 +156,4 @@ Zuletzt geändert: 24.12.2026
 - 25.12. (Liste Heiko 21:22): Insektenhotel/Trockenrahmen umgesetzt; Holunderblüten (Mai/Juni, Hecke auf der Wiese) als Zutat der Hollerküchle; „in diesem Wald“; Eier und Milch als echte Zutaten (Lager, Marktstand); Funde auf der Wiese heller unterlegt und größer; Vogelstimmen „sicher im Ohr“ (Strang-Zulieferung). Noch in keinem Paket.
 - 25.12.: Gärtopf (Sauerkraut, Stufe A aus werkstatt/vorrat) in der Vorratskammer; Weißkohl am Marktstand. Stufe B/C offen. Noch in keinem Paket.
 - 25.12.: Stall (Ziegen, Schafe, Frischkäse, Eier nach Jahreszeit) aus werkstatt/stall eingebaut, nach 5 Handschlägen mit der Bäuerin. Noch in keinem Paket.
+- 25.12.: Streuobstwiese aus werkstatt/obst eingebaut (aus dem eigenen Garten). Früchte am Markt noch nicht verkaufbar. Anleitung beim nächsten Paket ergänzen: Stall, Obst, Gärtopf, Eier/Milch, sicher im Ohr. Noch in keinem Paket.
