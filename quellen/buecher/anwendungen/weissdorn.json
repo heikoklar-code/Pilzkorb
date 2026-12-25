@@ -1,0 +1,137 @@
+{
+ "name": "Weißdorntee fürs Herz",
+ "dauer": "Trocknen ein paar Tage, der Tee eine Viertelstunde, die Geduld einige Wochen",
+ "oma": "Für das Herz braucht man Ruhe und Weißdorn.",
+ "lob": "Du hast Geduld mit dem Herzen gelernt.",
+ "bereit": {
+  "zutaten": "getrocknete Weißdornblüten und -blätter, Wasser",
+  "geraete": "Handschuhe, Teelöffel, Tasse mit Deckel, Sieb"
+ },
+ "bilder": {
+  "fertig": "hka_weissdorn_tasse",
+  "bereit": "hka_weissdorn_bereit",
+  "weissdorn_ernte": "weissdorn_ernte",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_weissdorn_seihen": "hka_weissdorn_seihen",
+  "q_weissdorn": "weissdorn",
+  "q_weissdorn_ernte": "weissdorn_ernte",
+  "q_hka_weissdorn_tasse": "hka_weissdorn_tasse",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hk_q_notruf": "hk_q_notruf",
+  "q_hka_weissdorn_bereit": "hka_weissdorn_bereit"
+ },
+ "schritte": [
+  {
+   "b": [
+    "weissdorn_ernte",
+    "bereit"
+   ],
+   "was": [
+    "Korb mit Blüten",
+    "getrocknete Blüten"
+   ],
+   "t": "Blühende Spitzen sammeln und im Schatten trocknen.",
+   "m": "Die Blätter sind gelappt, die Blüten weiß in Büscheln.",
+   "w": "Der Geruch ist nicht fein, das gehört so.",
+   "a": "Nicht an der Straße sammeln."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Teelöffel mit kochendem Wasser übergießen, zehn Minuten zudecken.",
+   "m": "Er wird hellgelb.",
+   "w": "Setz dich dazu, das Herz mag Ruhe."
+  },
+  {
+   "b": [
+    "hka_weissdorn_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und in Ruhe trinken.",
+   "m": "Er schmeckt mild.",
+   "w": "Bis zu drei Tassen am Tag.",
+   "a": "Schmerz in der Brust oder Luftnot: 112."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Weißdornblätter und -blüten",
+  "Wasser"
+ ],
+ "falsch": [
+  "Zwergmispel",
+  "Kaffee",
+  "Schnaps"
+ ],
+ "fragen": [
+  {
+   "f": "Welcher Strauch ist richtig?",
+   "o": [
+    {
+     "t": "mit Dornen und gelappten Blättern",
+     "r": 1,
+     "b": "q_weissdorn"
+    },
+    {
+     "t": "ohne Dornen mit glatten Blättern aus dem Vorgarten",
+     "n": "Das ist die Zwergmispel, schwach giftig.",
+     "b": "q_weissdorn_ernte"
+    }
+   ]
+  },
+  {
+   "f": "Was kommt vor dem ersten Schluck?",
+   "o": [
+    {
+     "t": "gar nichts, einfach loslegen",
+     "n": "Hinter Herzklopfen kann mehr stecken.",
+     "b": "q_hka_weissdorn_tasse"
+    },
+    {
+     "t": "der Arzt schaut nach dem Herzen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    }
+   ]
+  },
+  {
+   "f": "Opa hat Druck auf der Brust. Was tust du?",
+   "o": [
+    {
+     "t": "sofort 112 rufen",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    },
+    {
+     "t": "ihm Tee kochen",
+     "n": "Das ist ein Notfall.",
+     "b": "q_hka_weissdorn_bereit"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie trinkt man ihn?",
+  "o": [
+   {
+    "t": "in Ruhe und über längere Zeit"
+   },
+   {
+    "t": "einmal ganz viel",
+    "n": "So wirkt er nicht."
+   },
+   {
+    "t": "statt der Herztabletten",
+    "n": "Nie ohne den Arzt."
+   }
+  ]
+ },
+ "warum": "Die Alten tranken ihn über viele Wochen. Er wirkt nicht auf einen Schlag."
+}

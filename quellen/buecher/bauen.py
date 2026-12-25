@@ -40,6 +40,12 @@ daten['hk']['gift'] = {'n': G.NAME, 'i': G.EINLEITUNG, 'r': [{**x, **G.LERNEN[x[
 for x in daten['hk']['gift']['r']:
     for n in x['bilder']:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
+import kraeuter_mehr as A
+daten['hk']['extra'] = {'n': 'Mehr Kräuter und Früchte', 'r': [{**x, **A.LERNEN[x['k']]} for x in A.STUFE]}
+for x in daten['hk']['extra']['r']:
+    x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))
+    for n in [*x['bilder'], *x['mu']['bilder'].values()]:
+        assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 s = open(pfad, encoding='utf-8').read()
 a, e = s.index('/*BUCH-START*/') + 14, s.index('/*BUCH-END*/')
 s = s[:a] + 'const BUCH=' + json.dumps(daten, ensure_ascii=False, separators=(',', ':')) + ';' + s[e:]

@@ -1,0 +1,132 @@
+{
+ "name": "Giersch-Auflage",
+ "dauer": "Zehn Minuten zum Sammeln und Zerdrücken, eine halbe Stunde Auflegen",
+ "oma": "Im Garten schimpfen sie auf ihn. Ich nicht.",
+ "lob": "Aus Unkraut ist ein Hausmittel geworden.",
+ "bereit": {
+  "zutaten": "junge Gierschblätter",
+  "geraete": "Leinentuch, sauberes Wasser"
+ },
+ "bilder": {
+  "fertig": "hka_giersch_knie",
+  "bereit": "giersch_blatt",
+  "giersch_blatt": "giersch_blatt",
+  "hka_giersch_quetschen": "hka_giersch_quetschen",
+  "hka_giersch_knie": "hka_giersch_knie",
+  "q_giersch_blatt": "giersch_blatt",
+  "q_giersch": "giersch",
+  "q_hka_giersch_quetschen": "hka_giersch_quetschen",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hka_giersch_knie": "hka_giersch_knie"
+ },
+ "schritte": [
+  {
+   "b": [
+    "giersch_blatt"
+   ],
+   "was": [
+    "Gierschblatt mit drei mal drei Blättchen"
+   ],
+   "t": "Junge Blätter sammeln und abspülen.",
+   "m": "Drei Äste, je drei Blättchen, der Stiel dreikantig.",
+   "w": "Zähl ruhig nach, das lohnt sich.",
+   "a": "Stiel rund, rot gefleckt oder Geruch nach Maus: stehen lassen."
+  },
+  {
+   "b": [
+    "hka_giersch_quetschen"
+   ],
+   "was": [
+    "Blätter werden zerdrückt"
+   ],
+   "t": "Zwischen den Händen reiben und drücken.",
+   "m": "Die Blätter werden dunkel und feucht.",
+   "w": "Nicht zaghaft."
+  },
+  {
+   "b": [
+    "hka_giersch_knie"
+   ],
+   "was": [
+    "Auflage auf dem Knie"
+   ],
+   "t": "Auflegen, Tuch darum, eine halbe Stunde ruhen.",
+   "m": "Es kühlt angenehm.",
+   "w": "Danach ist das Kraut verbraucht.",
+   "a": "Nur auf heile Haut. Juckt oder brennt es, sofort abnehmen."
+  }
+ ],
+ "zutaten": [
+  "eine Handvoll junge Gierschblätter",
+  "ein sauberes Leinentuch"
+ ],
+ "falsch": [
+  "Blätter mit rot gefleckten Stängeln",
+  "offene Wunden",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Blatt nimmst du?",
+   "o": [
+    {
+     "t": "drei mal drei Blättchen, dreikantiger Stiel",
+     "r": 1,
+     "b": "q_giersch_blatt"
+    },
+    {
+     "t": "ein fein gefiedertes Blatt vom Wegrand",
+     "n": "Das kann ein giftiger Doldenblütler sein.",
+     "b": "q_giersch"
+    }
+   ]
+  },
+  {
+   "f": "Was tust du mit den Blättern?",
+   "o": [
+    {
+     "t": "ganz und trocken auflegen",
+     "n": "Dann kommt kein Saft heraus.",
+     "b": "q_giersch_blatt"
+    },
+    {
+     "t": "zerdrücken, bis Saft kommt",
+     "r": 1,
+     "b": "q_hka_giersch_quetschen"
+    }
+   ]
+  },
+  {
+   "f": "Das Gelenk ist heiß, rot und dick. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "noch mehr Blätter auflegen",
+     "n": "Das kann eine Entzündung sein.",
+     "b": "q_hka_giersch_knie"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ist die Wirkung bewiesen?",
+  "o": [
+   {
+    "t": "Nein, es ist altes Hausmittelwissen"
+   },
+   {
+    "t": "Ja, sicher",
+    "n": "Dazu fehlen gute Untersuchungen."
+   },
+   {
+    "t": "Ja, er heilt Gicht",
+    "n": "Das kann niemand versprechen."
+   }
+  ]
+ },
+ "warum": "Die Blätter geben ihren Saft erst her, wenn man sie kräftig drückt. Dann braucht die Auflage Ruhe."
+}

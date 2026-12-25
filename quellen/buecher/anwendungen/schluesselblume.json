@@ -1,0 +1,136 @@
+{
+ "name": "Schlüsselblumentee bei Husten",
+ "dauer": "Eine Viertelstunde, das Trocknen im Garten ein paar Tage",
+ "oma": "Die wilde bleibt auf der Wiese. Meine stehen im Garten.",
+ "lob": "Du schützt die Wiese und hast trotzdem deinen Tee.",
+ "bereit": {
+  "zutaten": "getrocknete Schlüsselblumenblüten aus Garten oder Apotheke, Wasser",
+  "geraete": "Teelöffel, Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_primel_tasse",
+  "bereit": "hka_primel_bereit",
+  "schluess": "schluess",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_primel_seihen": "hka_primel_seihen",
+  "q_hka_primel_bereit": "hka_primel_bereit",
+  "q_schluess": "schluess",
+  "q_hka_primel_tasse": "hka_primel_tasse",
+  "q_hk_teekanne_zu": "hk_teekanne_zu",
+  "q_hk_q_arzt": "hk_q_arzt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schluess",
+    "bereit"
+   ],
+   "was": [
+    "Schlüsselblume",
+    "getrocknete Blüten"
+   ],
+   "t": "Nur Blüten aus dem Garten oder der Apotheke nehmen.",
+   "m": "Gelbe Blüten wie ein Schlüsselbund.",
+   "w": "Die draußen bleiben, wo sie sind.",
+   "a": "Wilde Schlüsselblumen sind geschützt."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Teelöffel mit kochendem Wasser übergießen, zehn Minuten zudecken.",
+   "m": "Er wird goldgelb.",
+   "w": "Ein wenig Honig darf hinein, wenn er trinkwarm ist."
+  },
+  {
+   "b": [
+    "hka_primel_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Er duftet mild.",
+   "w": "Drei Tassen am Tag genügen.",
+   "a": "Ausschlag oder Übelkeit: aufhören."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Schlüsselblumenblüten aus der Apotheke oder dem eigenen Garten",
+  "Wasser"
+ ],
+ "falsch": [
+  "wilde Schlüsselblumen",
+  "Zimmerprimeln",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Wo holst du die Blüten?",
+   "o": [
+    {
+     "t": "aus der Apotheke oder dem eigenen Garten",
+     "r": 1,
+     "b": "q_hka_primel_bereit"
+    },
+    {
+     "t": "von der Wiese am Waldrand",
+     "n": "Sie ist geschützt.",
+     "b": "q_schluess"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange zieht der Tee?",
+   "o": [
+    {
+     "t": "zwei Stunden kochen",
+     "n": "Die Blüten sind zart.",
+     "b": "q_hka_primel_tasse"
+    },
+    {
+     "t": "zehn Minuten",
+     "r": 1,
+     "b": "q_hk_teekanne_zu"
+    }
+   ]
+  },
+  {
+   "f": "Nach einer Woche ist der Husten noch da. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "einfach weitertrinken",
+     "n": "Dahinter kann mehr stecken.",
+     "b": "q_hka_primel_tasse"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum pflückst du sie nicht wild?",
+  "o": [
+   {
+    "t": "Sie steht unter Schutz"
+   },
+   {
+    "t": "Sie beißt",
+    "n": "Sie tut niemandem etwas."
+   },
+   {
+    "t": "Sie ist aus Plastik",
+    "n": "Nein."
+   }
+  ]
+ },
+ "warum": "Die Blüten sind zart und geben ihre Stoffe nach zehn Minuten her."
+}

@@ -89,3 +89,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Heilkunde Zusatz A: Kräuter und Früchte (25.12.2026, noch nicht im Spiel)
 - 14 Anwendungen mit Text, Merksätzen, Fragen und Durchspielen, vollständig bebildert: `quellen/werkstatt/heilkunde/zusatz_a.py` (`LIESMICH_Zusatz_A.md`). Von Heiko am 25.12. zum Einbau freigegeben („einbauen“), an den Einbau-Strang übergeben.
+
+## Heilkunde Zusatz A (25.12.2026, noch in keinem Paket)
+- „Mehr Kräuter und Früchte“: 14 Einträge mit Durchspielen (`quellen/buecher/kraeuter_mehr.py`). Offen: besseres Bild hka_ampfer_bereit.

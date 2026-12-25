@@ -1,0 +1,129 @@
+{
+ "name": "Dörrheidelbeeren bei Durchfall",
+ "dauer": "Zwanzig Minuten, das Dörren davor einige Stunden",
+ "oma": "Trocken stopfen sie, frisch treiben sie.",
+ "lob": "Das gehört in jede Speisekammer.",
+ "bereit": {
+  "zutaten": "getrocknete Heidelbeeren, Wasser",
+  "geraete": "Topf, Sieb, Kanne, Tasse"
+ },
+ "bilder": {
+  "fertig": "hka_heidel_seihen",
+  "bereit": "hka_heidel_bereit",
+  "hka_heidel_bereit": "hka_heidel_bereit",
+  "q_hka_heidel_bereit": "hka_heidel_bereit",
+  "q_heidel": "heidel",
+  "q_hka_heidel_kochen": "hka_heidel_kochen",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hka_heidel_seihen": "hka_heidel_seihen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "bereit"
+   ],
+   "was": [
+    "getrocknete Beeren"
+   ],
+   "t": "Drei Esslöffel Beeren abmessen und leicht andrücken.",
+   "m": "Sie sind hart, runzlig und ohne Schimmel.",
+   "w": "Ein Glas davon gehört in den Schrank."
+  },
+  {
+   "b": [
+    "hka_heidel_bereit"
+   ],
+   "was": [
+    "Beeren kochen im Topf"
+   ],
+   "t": "Mit kaltem Wasser aufsetzen und zehn Minuten leise kochen.",
+   "m": "Das Wasser wird dunkelviolett.",
+   "w": "Nur leise, sonst läuft es über."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Sud läuft durchs Sieb"
+   ],
+   "t": "Abseihen und in Schlucken über den Tag trinken.",
+   "m": "Er schmeckt herb.",
+   "w": "Dazu reichlich Wasser oder Tee.",
+   "a": "Frische Beeren sind hier falsch."
+  }
+ ],
+ "zutaten": [
+  "drei Esslöffel getrocknete Heidelbeeren",
+  "ein halber Liter Wasser"
+ ],
+ "falsch": [
+  "frische Heidelbeeren",
+  "Milch",
+  "Zucker im Übermaß"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Beeren kommen in den Topf?",
+   "o": [
+    {
+     "t": "getrocknete",
+     "r": 1,
+     "b": "q_hka_heidel_bereit"
+    },
+    {
+     "t": "frisch gepflückte",
+     "n": "Frische können abführend wirken.",
+     "b": "q_heidel"
+    }
+   ]
+  },
+  {
+   "f": "Wie werden sie zubereitet?",
+   "o": [
+    {
+     "t": "kurz mit warmem Wasser abspülen",
+     "n": "Dann bleibt alles in der Beere.",
+     "b": "q_hka_heidel_bereit"
+    },
+    {
+     "t": "zehn Minuten kochen",
+     "r": 1,
+     "b": "q_hka_heidel_kochen"
+    }
+   ]
+  },
+  {
+   "f": "Am vierten Tag ist es noch nicht besser. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "noch eine Woche warten",
+     "n": "Der Körper verliert zu viel Wasser.",
+     "b": "q_hka_heidel_seihen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was gehört immer dazu?",
+  "o": [
+   {
+    "t": "viel trinken"
+   },
+   {
+    "t": "gar nichts trinken",
+    "n": "Gefährlich, der Körper trocknet aus."
+   },
+   {
+    "t": "frisches Obst in Mengen",
+    "n": "Das reizt den Darm."
+   }
+  ]
+ },
+ "warum": "Getrocknete Beeren sind fest. Erst beim Kochen geben sie ihre Gerbstoffe her, das sind die Stoffe, die zusammenziehen."
+}

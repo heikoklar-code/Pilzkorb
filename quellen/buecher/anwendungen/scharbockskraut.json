@@ -1,0 +1,129 @@
+{
+ "name": "Scharbockskraut: das erste Grün",
+ "dauer": "Zehn Minuten im März",
+ "oma": "Ein paar Blättchen, mehr nicht. Und nur vor den gelben Sternen.",
+ "lob": "Du kennst jetzt das erste Grün des Jahres.",
+ "bereit": {
+  "zutaten": "ein paar junge Blätter, Butterbrot",
+  "geraete": "Schale zum Waschen, Messer"
+ },
+ "bilder": {
+  "fertig": "hka_scharbock_brot",
+  "bereit": "hka_scharbock_jung",
+  "hka_scharbock_jung": "hka_scharbock_jung",
+  "q_hka_scharbock_jung": "hka_scharbock_jung",
+  "q_scharbockskraut": "scharbockskraut",
+  "q_wildkraeuter_salat": "wildkraeuter_salat",
+  "q_hka_scharbock_brot": "hka_scharbock_brot"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hka_scharbock_jung"
+   ],
+   "was": [
+    "junge Blätter ohne Blüte"
+   ],
+   "t": "Junge Blätter pflücken, solange keine Blüte offen ist.",
+   "m": "Herzförmig, glänzend, keine gelben Sterne.",
+   "w": "Siehst du eine Blüte, lass alles stehen.",
+   "a": "Nie die Knöllchen mitnehmen."
+  },
+  {
+   "b": [
+    "hka_scharbock_jung"
+   ],
+   "was": [
+    "gewaschene Blätter"
+   ],
+   "t": "Gründlich waschen und abtropfen.",
+   "m": "Keine Erde mehr an den Stielen.",
+   "w": "Nur eine kleine Handvoll."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Butterbrot mit Blättern"
+   ],
+   "t": "Auf das Brot streuen.",
+   "m": "Es schmeckt frisch und mild.",
+   "w": "Ein Brot, das reicht.",
+   "a": "Scharf oder bitter: ausspucken."
+  }
+ ],
+ "zutaten": [
+  "ein paar junge Scharbockskrautblätter",
+  "Butterbrot"
+ ],
+ "falsch": [
+  "blühende Pflanzen",
+  "Wurzeln und Knöllchen",
+  "Blätter in Mengen"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Büschel nimmst du?",
+   "o": [
+    {
+     "t": "ohne Blüten",
+     "r": 1,
+     "b": "q_hka_scharbock_jung"
+    },
+    {
+     "t": "mit offenen gelben Blüten",
+     "n": "Ab der Blüte ist es scharf und ungesund.",
+     "b": "q_scharbockskraut"
+    }
+   ]
+  },
+  {
+   "f": "Wie viel kommt aufs Brot?",
+   "o": [
+    {
+     "t": "eine ganze Schüssel",
+     "n": "Auch junge Blätter nur wenig.",
+     "b": "q_wildkraeuter_salat"
+    },
+    {
+     "t": "ein paar Blättchen",
+     "r": 1,
+     "b": "q_hka_scharbock_brot"
+    }
+   ]
+  },
+  {
+   "f": "Du siehst Knöllchen an den Wurzeln. Was tust du?",
+   "o": [
+    {
+     "t": "in der Erde lassen",
+     "r": 1,
+     "b": "q_scharbockskraut"
+    },
+    {
+     "t": "mitkochen",
+     "n": "Sie sind am schärfsten.",
+     "b": "q_hka_scharbock_jung"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum aß man es früher?",
+  "o": [
+   {
+    "t": "als erstes Grün mit Vitamin C"
+   },
+   {
+    "t": "als Brotersatz",
+    "n": "Dafür ist es viel zu wenig."
+   },
+   {
+    "t": "zum Färben",
+    "n": "Dafür nahm man es nicht."
+   }
+  ]
+ },
+ "warum": "Die Zeit vor der Blüte ist kurz. Wer wartet, ist zu spät."
+}

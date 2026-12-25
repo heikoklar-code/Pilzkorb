@@ -1,0 +1,135 @@
+{
+ "name": "Himbeerblättertee",
+ "dauer": "Trocknen ein paar Tage, der Tee eine Viertelstunde",
+ "oma": "Die Blätter sind genauso gut wie die Beeren.",
+ "lob": "Jetzt kennst du das Frauenkraut.",
+ "bereit": {
+  "zutaten": "getrocknete Himbeerblätter, Wasser",
+  "geraete": "Teelöffel, Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_himbeer_tasse",
+  "bereit": "hka_himbeer_bereit",
+  "himb_rute": "himb_rute",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_himbeer_seihen": "hka_himbeer_seihen",
+  "q_himb_hohl": "himb_hohl",
+  "q_heidel": "heidel",
+  "q_hka_himbeer_bereit": "hka_himbeer_bereit",
+  "q_hk_teekanne_zu": "hk_teekanne_zu",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hka_himbeer_tasse": "hka_himbeer_tasse"
+ },
+ "schritte": [
+  {
+   "b": [
+    "himb_rute",
+    "bereit"
+   ],
+   "was": [
+    "Himbeerrute mit Blättern",
+    "getrocknete Blätter"
+   ],
+   "t": "Junge Blätter pflücken und im Schatten trocknen.",
+   "m": "Unten sind sie weißfilzig, trocken rascheln sie.",
+   "w": "Jede Rute braucht noch Blätter, nimm nicht alle."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Zwei Teelöffel mit kochendem Wasser übergießen und zehn Minuten zudecken.",
+   "m": "Das Wasser wird goldgelb.",
+   "w": "Geduld, er zieht langsam."
+  },
+  {
+   "b": [
+    "hka_himbeer_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und warm trinken oder lauwarm spülen.",
+   "m": "Er schmeckt mild, ein wenig wie schwarzer Tee.",
+   "w": "Drei Tassen am Tag sind genug."
+  }
+ ],
+ "zutaten": [
+  "getrocknete junge Himbeerblätter",
+  "Wasser"
+ ],
+ "falsch": [
+  "unbekannte Blätter",
+  "Essig",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Blatt ist richtig?",
+   "o": [
+    {
+     "t": "gesägt und unten weißfilzig",
+     "r": 1,
+     "b": "q_himb_hohl"
+    },
+    {
+     "t": "glatt und glänzend von einem unbekannten Strauch",
+     "n": "Das ist keine Himbeere.",
+     "b": "q_heidel"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange zieht der Tee?",
+   "o": [
+    {
+     "t": "einen Augenblick",
+     "n": "Dann ist er nur gefärbtes Wasser.",
+     "b": "q_hka_himbeer_bereit"
+    },
+    {
+     "t": "zehn Minuten",
+     "r": 1,
+     "b": "q_hk_teekanne_zu"
+    }
+   ]
+  },
+  {
+   "f": "Die Nachbarin ist im fünften Monat. Was rätst du?",
+   "o": [
+    {
+     "t": "erst die Hebamme fragen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "jeden Tag eine Kanne",
+     "n": "Dafür ist die Sicherheit nicht geprüft.",
+     "b": "q_hka_himbeer_tasse"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was kannst du mit dem lauwarmen Tee noch tun?",
+  "o": [
+   {
+    "t": "den wunden Mund spülen"
+   },
+   {
+    "t": "in die Augen geben",
+    "n": "Nichts in die Augen."
+   },
+   {
+    "t": "ihn zu Öl rühren",
+    "n": "Das ergibt nichts."
+   }
+  ]
+ },
+ "warum": "Die Blätter sind fest und filzig. Zehn Minuten brauchen sie, bis die Gerbstoffe im Wasser sind."
+}

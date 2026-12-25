@@ -1,0 +1,135 @@
+{
+ "name": "Gundermanntee bei Husten",
+ "dauer": "Trocknen ein paar Tage, der Tee ist in zehn Minuten fertig",
+ "oma": "Klein ist er, aber er riecht nach ganzer Kräuterwiese.",
+ "lob": "Den findest du jetzt unter jeder Hecke.",
+ "bereit": {
+  "zutaten": "getrockneter Gundermann, Wasser",
+  "geraete": "Teelöffel, Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_gunder_tasse",
+  "bereit": "hka_gunder_bereit",
+  "gundermann": "gundermann",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_gunder_seihen": "hka_gunder_seihen",
+  "q_gundermann": "gundermann",
+  "q_efeu": "efeu",
+  "q_hka_gunder_bereit": "hka_gunder_bereit",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hka_gunder_tasse": "hka_gunder_tasse"
+ },
+ "schritte": [
+  {
+   "b": [
+    "gundermann"
+   ],
+   "was": [
+    "Gundermann mit blauen Blüten"
+   ],
+   "t": "Blühende Triebspitzen schneiden und im Schatten trocknen.",
+   "m": "Die Blätter rascheln und riechen noch.",
+   "w": "Die Wurzeln bleiben im Boden, so wächst er weiter.",
+   "a": "Nicht mit Efeu verwechseln: Efeu ist ledrig, verholzt und giftig."
+  },
+  {
+   "b": [
+    "bereit",
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "getrockneter Gundermann",
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Teelöffel Kraut mit kochendem Wasser übergießen und zudecken.",
+   "m": "Unter dem Deckel sammelt sich der Duft.",
+   "w": "Fünf Minuten, nicht länger vergessen."
+  },
+  {
+   "b": [
+    "hka_gunder_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Der Tee ist hellgrün und klar.",
+   "w": "Zwei bis drei Tassen am Tag genügen."
+  }
+ ],
+ "zutaten": [
+  "getrockneter Gundermann",
+  "Wasser"
+ ],
+ "falsch": [
+  "eine ganze Handvoll auf eine Tasse",
+  "Efeublätter",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Kraut nimmst du?",
+   "o": [
+    {
+     "t": "Gundermann",
+     "r": 1,
+     "b": "q_gundermann"
+    },
+    {
+     "t": "Efeu vom Baum",
+     "n": "Efeu ist giftig.",
+     "b": "q_efeu"
+    }
+   ]
+  },
+  {
+   "f": "Wie viel kommt in die Tasse?",
+   "o": [
+    {
+     "t": "so viel wie hineinpasst",
+     "n": "Zu viel macht den Bauch unruhig.",
+     "b": "q_gundermann"
+    },
+    {
+     "t": "ein Teelöffel",
+     "r": 1,
+     "b": "q_hka_gunder_bereit"
+    }
+   ]
+  },
+  {
+   "f": "Der Husten hält schon über eine Woche. Was jetzt?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "einfach doppelt so viel trinken",
+     "n": "Mehr hilft hier nicht.",
+     "b": "q_hka_gunder_tasse"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Für wie lange trinkst du den Tee?",
+  "o": [
+   {
+    "t": "nur kurz, bei Beschwerden"
+   },
+   {
+    "t": "jeden Tag das ganze Jahr",
+    "n": "Dafür ist er nicht gedacht."
+   },
+   {
+    "t": "so oft wie Wasser",
+    "n": "Zwei bis drei Tassen reichen."
+   }
+  ]
+ },
+ "warum": "Frisch geschnitten trocknet er in wenigen Tagen. Danach hält er im Glas über den Winter."
+}

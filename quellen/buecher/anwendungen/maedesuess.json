@@ -1,0 +1,137 @@
+{
+ "name": "Mädesüßtee bei Erkältung",
+ "dauer": "Trocknen ein paar Tage, der Tee eine Viertelstunde",
+ "oma": "Der Duft der Wiese in der Tasse.",
+ "lob": "Du kannst jetzt die Bachwiese nutzen.",
+ "bereit": {
+  "zutaten": "getrocknete Mädesüßblüten, Wasser",
+  "geraete": "Teelöffel, Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_maede_tasse",
+  "bereit": "hka_maede_bereit",
+  "maedesuess": "maedesuess",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_maede_seihen": "hka_maede_seihen",
+  "q_maedesuess_bluete": "maedesuess_bluete",
+  "q_schierling": "schierling",
+  "q_hk_q_kind": "hk_q_kind",
+  "q_hka_maede_tasse": "hka_maede_tasse",
+  "q_kamillentee": "kamillentee",
+  "q_hka_maede_bereit": "hka_maede_bereit"
+ },
+ "schritte": [
+  {
+   "b": [
+    "maedesuess",
+    "bereit"
+   ],
+   "was": [
+    "Mädesüß am Bach",
+    "getrocknete Blüten"
+   ],
+   "t": "Blüten pflücken und im Schatten trocknen.",
+   "m": "Die Blätter sind gefiedert, mit winzigen Blättchen dazwischen.",
+   "w": "Lass den Insekten die Hälfte.",
+   "a": "Weiße Dolden sind kein Mädesüß: Bei Mädesüß ist der Blütenstand unregelmäßig."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Teelöffel mit heißem Wasser übergießen, zehn Minuten zudecken.",
+   "m": "Es duftet süß.",
+   "w": "Deckel drauf, sonst geht der Duft."
+  },
+  {
+   "b": [
+    "hka_maede_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Er ist hellgelb und duftet.",
+   "w": "Drei Tassen am Tag genügen.",
+   "a": "Nicht zusammen mit Aspirin oder Blutverdünnern."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Mädesüßblüten",
+  "Wasser"
+ ],
+ "falsch": [
+  "weiße Dolden vom Graben",
+  "Aspirin dazu",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Blüte ist richtig?",
+   "o": [
+    {
+     "t": "fluffig, süß duftend, unregelmäßig",
+     "r": 1,
+     "b": "q_maedesuess_bluete"
+    },
+    {
+     "t": "eine flache Dolde am Graben",
+     "n": "Das kann giftig sein.",
+     "b": "q_schierling"
+    }
+   ]
+  },
+  {
+   "f": "Wer darf den Tee trinken?",
+   "o": [
+    {
+     "t": "ein Kind mit Fieber",
+     "n": "Kinder bekommen keine Aspirin-Verwandten.",
+     "b": "q_hk_q_kind"
+    },
+    {
+     "t": "ein gesunder Erwachsener",
+     "r": 1,
+     "b": "q_hka_maede_tasse"
+    }
+   ]
+  },
+  {
+   "f": "Opa nimmt Blutverdünner. Was bekommt er?",
+   "o": [
+    {
+     "t": "einen anderen Tee",
+     "r": 1,
+     "b": "q_kamillentee"
+    },
+    {
+     "t": "eine große Kanne Mädesüß",
+     "n": "Das kann zu Blutungen führen.",
+     "b": "q_hka_maede_bereit"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum ist Mädesüß etwas Besonderes?",
+  "o": [
+   {
+    "t": "Es enthält einen Stoff wie Aspirin"
+   },
+   {
+    "t": "Es wächst nur in der Wüste",
+    "n": "Es liebt nasse Wiesen."
+   },
+   {
+    "t": "Es ist für jeden gleich gut",
+    "n": "Nein, manche müssen es lassen."
+   }
+  ]
+ },
+ "warum": "Die vielen kleinen Blüten trocknen rasch, brauchen aber Ruhe, damit der Duft bleibt."
+}
