@@ -1,0 +1,146 @@
+{
+ "name": "Haustee mischen",
+ "dauer": "Etwa eine Viertelstunde, wenn die Kräuter schon trocken sind",
+ "oma": "Schreib drauf, was drin ist und wann du es gemacht hast.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Pfefferminze, getrocknete Zitronenmelisse, getrocknete Ringelblumenblüten",
+  "geraete": "große Schüssel, saubere trockene Dose mit Deckel, ein Zettel und ein Stift"
+ },
+ "bilder": {
+  "fertig": "hk_haustee_fertig",
+  "bereit": "hk_haustee_bereit",
+  "kraeuter_rascheln": "hk_haustee_bereit",
+  "hk_haustee_mischen": "hk_haustee_mischen",
+  "hk_haustee_fertig": "hk_haustee_fertig",
+  "q_einweckglas": "einweckglas",
+  "q_kraeuter_trocknen": "hk_q_schatten",
+  "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "q_teedose": "hk_haustee_fertig",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_haustee_tasse": "hk_haustee_tasse",
+  "k_hk_haustee_fertig": "hk_haustee_fertig",
+  "k_hk_k_melisse_haengt": "hk_k_melisse_haengt",
+  "k_hk_k_dose_sonne": "hk_k_dose_sonne",
+  "k_hk_k_tasse_tag": "hk_k_tasse_tag",
+  "k_hk_k_dose_kuehlschrank": "hk_k_dose_kuehlschrank",
+  "n_hk_haustee_trockenprobe": "hk_haustee_trockenprobe"
+ },
+ "schritte": [
+  {
+   "b": [
+    "n_hk_haustee_trockenprobe"
+   ],
+   "was": [
+    "trockene Kräuter"
+   ],
+   "t": "Prüfen, ob Blätter und Blüten ganz trocken sind.",
+   "m": "Sie rascheln und zerbrechen zwischen den Fingern.",
+   "w": "Was noch biegsam ist, muss noch liegen.",
+   "a": "Feuchtes schimmelt in der Dose."
+  },
+  {
+   "b": [
+    "hk_haustee_mischen"
+   ],
+   "was": [
+    "Minze, Melisse und Ringelblume in der Schüssel"
+   ],
+   "t": "Die Blätter grob zerkleinern und zu gleichen Teilen mischen, ein paar gelbe Blüten dazu.",
+   "m": "Überall in der Schüssel sieht es gleich bunt aus.",
+   "w": "Grob, nicht zu Staub, sonst fliegt der Duft davon."
+  },
+  {
+   "b": [
+    "hk_haustee_fertig"
+   ],
+   "was": [
+    "gefüllte dunkle Teedose"
+   ],
+   "t": "In die Dose füllen, verschließen und Inhalt und Datum draufschreiben.",
+   "m": "Die Dose ist zu, und der Zettel klebt daran.",
+   "w": "Dunkel und trocken stellen, nicht über den Herd."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Pfefferminze",
+  "getrocknete Zitronenmelisse",
+  "getrocknete Ringelblumenblüten",
+  "eine saubere Dose"
+ ],
+ "falsch": [
+  "feuchte frische Blätter",
+  "ein helles Glas in der Sonne",
+  "ein unbekanntes Kraut"
+ ],
+ "fragen": [
+  {
+   "f": "Die Melisse ist noch biegsam. Was tust du?",
+   "o": [
+    {
+     "t": "gleich in die Dose füllen",
+     "b": "k_hk_haustee_fertig",
+     "n": "Dann schimmelt die ganze Mischung."
+    },
+    {
+     "t": "erst noch trocknen lassen",
+     "b": "k_hk_k_melisse_haengt",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wohin kommt die Mischung?",
+   "o": [
+    {
+     "t": "in den Kühlschrank",
+     "b": "k_hk_k_dose_kuehlschrank",
+     "n": "Dort wird sie feucht."
+    },
+    {
+     "t": "in eine dunkle Dose",
+     "b": "q_teedose",
+     "r": 1
+    },
+    {
+     "t": "offen in die Sonne",
+     "b": "k_hk_k_dose_sonne",
+     "n": "Licht nimmt Farbe und Duft."
+    }
+   ]
+  },
+  {
+   "f": "Wie lange zieht der Haustee?",
+   "o": [
+    {
+     "t": "den ganzen Tag",
+     "b": "k_hk_k_tasse_tag",
+     "n": "Dann schmeckt er nur noch bitter und fad."
+    },
+    {
+     "t": "zugedeckt fünf bis zehn Minuten",
+     "b": "q_hk_haustee_tasse",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was muss auf die Dose?",
+  "o": [
+   {
+    "t": "Inhalt und Datum"
+   },
+   {
+    "t": "Gar nichts",
+    "n": "Im Winter weiß es keiner mehr."
+   },
+   {
+    "t": "Nur dein Name",
+    "n": "Dann weißt du nicht, was drin ist."
+   }
+  ]
+ },
+ "warum": "Das Trocknen dauert ein bis zwei Wochen. Erst wenn alles raschelt, hält die Mischung den Winter durch."
+}

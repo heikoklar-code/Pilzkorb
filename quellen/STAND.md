@@ -125,3 +125,7 @@ Zuletzt geändert: 24.12.2026
 ## Heilkunde Stufe 3 im Spiel (25.12.2026, von Heiko mit „einbauen“)
 - 12 Hausmittel aus der Küche mit Text, Bildern und Durchspielen (`quellen/buecher/hausmittel.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
 - Pilze und Bäume: die nachgebesserten Antwortbilder (9a39b0b) sind übernommen. Die Schmetterlingstramete ist noch nicht eingebaut (kein Auftrag).
+
+## Heilkunde Stufe 2 im Spiel (25.12.2026, von Heiko mit „einbauen“)
+- 12 Anwendungen „Mischen und Auskochen“ (`quellen/buecher/mischen.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
+- Aufgefallen: beim Haustee wird weiter eine Brennnessel aus dem Lager verlangt, obwohl sie in der Mischung nicht vorkommt (nicht geändert).

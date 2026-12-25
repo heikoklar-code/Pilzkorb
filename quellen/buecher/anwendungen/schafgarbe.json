@@ -1,0 +1,170 @@
+{
+ "name": "Schafgarbentee",
+ "dauer": "Eine Viertelstunde, dazu vorher etwa eine Woche zum Trocknen",
+ "oma": "Schau auf die Blätter, fein wie Federn.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknetes Schafgarbenkraut, Wasser",
+  "geraete": "Schere, Schnur, Tasse mit Deckel, Wasserkessel, Teesieb"
+ },
+ "bilder": {
+  "fertig": "schafgarbentee",
+  "bereit": "hk_schafgarbe_bereit",
+  "schafgarbe": "schafgarbe",
+  "hk_schafgarbe_buendel": "hk_schafgarbe_buendel",
+  "hk_schafgarbe_aufguss": "hk_schafgarbe_aufguss",
+  "hk_schafgarbe_seihen": "hk_schafgarbe_seihen",
+  "teekessel_feuer": "teekessel_feuer",
+  "q_wasserschierling": "wasserschierling",
+  "q_schafgarbe": "schafgarbe",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_haut": "hk_q_haut",
+  "q_trinkflasche_wasser": "trinkflasche_wasser",
+  "k_schierling": "schierling",
+  "k_hk_k_schafgarbe_sonne": "hk_k_schafgarbe_sonne",
+  "k_hk_schafgarbe_buendel": "hk_schafgarbe_buendel",
+  "k_kamille": "kamille",
+  "k_schuhe": "schuhe"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schafgarbe"
+   ],
+   "was": [
+    "blühende Schafgarbe"
+   ],
+   "t": "Nur sammeln, was du sicher erkennst: federfeine Blätter, zäher behaarter Stängel, würziger Geruch.",
+   "m": "Kein Fleck am Stängel, kein übler Geruch.",
+   "w": "Im Zweifel bleibt sie stehen.",
+   "a": "Der giftige Schierling hat rötliche Flecken am glatten Stängel."
+  },
+  {
+   "b": [
+    "hk_schafgarbe_buendel"
+   ],
+   "was": [
+    "Schafgarbe hängt als Bündel zum Trocknen"
+   ],
+   "t": "Kleine Bündel kopfüber in den Schatten hängen.",
+   "m": "Die Blätter zerbröseln zwischen den Fingern.",
+   "w": "Kleine Bündel trocknen besser."
+  },
+  {
+   "b": [
+    "hk_schafgarbe_aufguss"
+   ],
+   "was": [
+    "zugedeckte Tasse mit Schafgarbe"
+   ],
+   "t": "Einen Teelöffel Kraut mit kochendem Wasser übergießen und zugedeckt zehn bis fünfzehn Minuten ziehen lassen.",
+   "m": "Der Tee ist goldgelb.",
+   "w": "Deckel drauf!",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk_schafgarbe_seihen"
+   ],
+   "was": [
+    "Tee läuft durch ein Sieb"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Kein Kraut mehr in der Tasse.",
+   "w": "Er ist herb, das gehört so.",
+   "a": "Ab zwölf Jahren, nicht in Schwangerschaft und Stillzeit."
+  }
+ ],
+ "zutaten": [
+  "getrocknetes Schafgarbenkraut",
+  "Wasser"
+ ],
+ "falsch": [
+  "weiße Dolden mit geflecktem Stängel",
+  "Sahne",
+  "Zucker und Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Pflanze lässt du stehen?",
+   "o": [
+    {
+     "t": "die mit Flecken am glatten Stängel",
+     "b": "k_schierling",
+     "r": 1
+    },
+    {
+     "t": "die mit federfeinen Blättern",
+     "b": "q_schafgarbe",
+     "n": "Das ist die Schafgarbe."
+    }
+   ]
+  },
+  {
+   "f": "Wo trocknet sie?",
+   "o": [
+    {
+     "t": "in der prallen Sonne",
+     "b": "k_hk_k_schafgarbe_sonne",
+     "n": "Dort verliert sie den Duft."
+    },
+    {
+     "t": "im Schatten",
+     "b": "k_hk_schafgarbe_buendel",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt den Tee stehen?",
+   "o": [
+    {
+     "t": "wer Kamille nicht verträgt",
+     "b": "k_kamille",
+     "r": 1
+    },
+    {
+     "t": "wer gern wandert",
+     "b": "k_schuhe",
+     "n": "Wandern stört den Tee nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Du bist beim Sammeln nicht sicher. Was gilt?",
+  "o": [
+   {
+    "t": "stehen lassen"
+   },
+   {
+    "t": "ein Blatt kosten",
+    "n": "Bei giftigen Pflanzen ist das gefährlich."
+   },
+   {
+    "t": "trotzdem trocknen",
+    "n": "Gift bleibt auch getrocknet."
+   }
+  ]
+ },
+ "warum": "Erst trocknet das Kraut, dann braucht das Wasser zehn bis fünfzehn Minuten, um Duft und Bitterstoffe herauszuholen.",
+ "handgriff": {
+  "name": "Aufgießen",
+  "titel": "Aufgießen und zudecken",
+  "bilder": [
+   [
+    "teekessel_feuer",
+    "Das Wasser einmal richtig kochen lassen."
+   ],
+   [
+    "hk_schafgarbe_aufguss",
+    "Über das Kraut gießen und sofort zudecken."
+   ],
+   [
+    "hk_schafgarbe_seihen",
+    "Nach der Ziehzeit durch ein Sieb gießen."
+   ]
+  ]
+ }
+}

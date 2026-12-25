@@ -1,0 +1,148 @@
+{
+ "name": "Odermennig zum Gurgeln",
+ "dauer": "Etwa eine halbe Stunde mit Abkühlen",
+ "oma": "Für raue Stimmen.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrockneter Odermennig, Wasser",
+  "geraete": "Messer, Tasse mit Deckel, Wasserkessel, Teesieb, Glas"
+ },
+ "bilder": {
+  "fertig": "hk_odermennig_gurgeln",
+  "bereit": "hk_odermennig_bereit",
+  "odermennig": "odermennig",
+  "hk_odermennig_aufguss": "hk_odermennig_aufguss",
+  "hk_odermennig_seihen": "hk_odermennig_seihen",
+  "hk_odermennig_gurgeln": "hk_odermennig_gurgeln",
+  "q_abkochtopf": "abkochtopf",
+  "q_hk_odermennig_gurgeln": "hk_odermennig_gurgeln",
+  "q_hk_q_spucken": "hk_odermennig_gurgeln",
+  "q_emaille_kanne": "hk_teekanne_zu",
+  "q_sanduhr_tee": "trinkflasche_wasser",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "k_hk_k_warten_woche": "hk_k_warten_woche",
+  "k_hk_odermennig_bereit": "hk_odermennig_bereit",
+  "n_hk_odermennig_schneiden": "hk_odermennig_schneiden"
+ },
+ "schritte": [
+  {
+   "b": [
+    "n_hk_odermennig_schneiden"
+   ],
+   "was": [
+    "blühender Odermennig"
+   ],
+   "t": "Das getrocknete Kraut klein schneiden.",
+   "m": "Die Stücke sind klein.",
+   "w": "Im Herbst erkennst du ihn an den Häkchen."
+  },
+  {
+   "b": [
+    "hk_odermennig_aufguss"
+   ],
+   "was": [
+    "zugedeckte Tasse mit Kraut"
+   ],
+   "t": "Einen Teelöffel mit kochendem Wasser übergießen und zugedeckt zehn bis fünfzehn Minuten ziehen lassen.",
+   "m": "Das Wasser ist bräunlich gelb.",
+   "w": "Deckel drauf."
+  },
+  {
+   "b": [
+    "hk_odermennig_seihen"
+   ],
+   "was": [
+    "Sud läuft durch ein Sieb ins Glas"
+   ],
+   "t": "Abseihen und auf handwarm abkühlen lassen.",
+   "m": "Der Finger darin fühlt es angenehm warm.",
+   "w": "Heiß tut dem Hals weh.",
+   "a": "Nie heiß gurgeln."
+  },
+  {
+   "b": [
+    "hk_odermennig_gurgeln"
+   ],
+   "was": [
+    "Glas mit Gurgelwasser am Waschbecken"
+   ],
+   "t": "Gurgeln und ausspucken.",
+   "m": "Der Mund fühlt sich zusammengezogen an.",
+   "w": "Zwei- bis viermal am Tag reicht.",
+   "a": "Ab zwölf Jahren, nicht in Schwangerschaft und Stillzeit."
+  }
+ ],
+ "zutaten": [
+  "getrockneter Odermennig",
+  "Wasser"
+ ],
+ "falsch": [
+  "kochend heiß gurgeln",
+  "Öl",
+  "Senf"
+ ],
+ "fragen": [
+  {
+   "f": "Wie warm gurgelst du?",
+   "o": [
+    {
+     "t": "kochend heiß",
+     "b": "q_abkochtopf",
+     "n": "Du verbrennst dir den Hals."
+    },
+    {
+     "t": "handwarm",
+     "b": "q_hk_odermennig_gurgeln",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was tust du nach dem Gurgeln?",
+   "o": [
+    {
+     "t": "ausspucken",
+     "b": "q_hk_q_spucken",
+     "r": 1
+    },
+    {
+     "t": "die ganze Kanne trinken",
+     "b": "q_emaille_kanne",
+     "n": "Es ist zum Gurgeln gedacht."
+    }
+   ]
+  },
+  {
+   "f": "Der Hals ist nach einer Woche noch wund. Was jetzt?",
+   "o": [
+    {
+     "t": "noch eine Woche warten",
+     "b": "k_hk_k_warten_woche",
+     "n": "Das soll jemand ansehen."
+    },
+    {
+     "t": "zum Arzt",
+     "b": "q_hk_q_arzt",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du Odermennig im Herbst?",
+  "o": [
+   {
+    "t": "an Früchten mit Häkchen"
+   },
+   {
+    "t": "an roten Beeren",
+    "n": "Er hat keine Beeren."
+   },
+   {
+    "t": "an großen Nüssen",
+    "n": "Er hat keine Nüsse."
+   }
+  ]
+ },
+ "warum": "Das Kraut zieht zehn bis fünfzehn Minuten, dann muss das Wasser auf handwarm abkühlen."
+}
