@@ -1,0 +1,131 @@
+{
+ "name": "Knoblauchsrauke auf den Stich",
+ "dauer": "Zwei Minuten, gleich beim Stich",
+ "oma": "Riecht nach Knoblauch und hat doch gar keine Zehe.",
+ "lob": "Die Hecke ist jetzt auch eine Apotheke.",
+ "bereit": {
+  "zutaten": "ein junges Blatt",
+  "geraete": "saubere Hände"
+ },
+ "bilder": {
+  "fertig": "hka_rauke_stich",
+  "bereit": "knoblauchsrauke",
+  "knoblauchsrauke": "knoblauchsrauke",
+  "hka_rauke_quetschen": "hka_rauke_quetschen",
+  "hka_rauke_stich": "hka_rauke_stich",
+  "q_knoblauchsrauke": "knoblauchsrauke",
+  "q_scharbockskraut": "scharbockskraut",
+  "q_hka_rauke_quetschen": "hka_rauke_quetschen",
+  "q_hka_rauke_stich": "hka_rauke_stich",
+  "q_hk_q_notruf": "hk_q_notruf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "knoblauchsrauke"
+   ],
+   "was": [
+    "Knoblauchsrauke mit weißen Blüten"
+   ],
+   "t": "Ein junges, sauberes Blatt abseits vom Weg pflücken.",
+   "m": "Herzförmig, grob gezähnt, riecht nach Knoblauch.",
+   "w": "Riecht es nicht, ist sie es nicht.",
+   "a": "Ohne Knoblauchgeruch bleibt es stehen."
+  },
+  {
+   "b": [
+    "hka_rauke_quetschen"
+   ],
+   "was": [
+    "Blatt wird gerieben"
+   ],
+   "t": "Zwischen den Fingern reiben.",
+   "m": "Es wird feucht und riecht kräftig.",
+   "w": "Die Finger riechen nach dem Abendessen."
+  },
+  {
+   "b": [
+    "hka_rauke_stich"
+   ],
+   "was": [
+    "Blatt auf dem Stich"
+   ],
+   "t": "Auflegen und kurz festhalten.",
+   "m": "Es fühlt sich kühl und leicht scharf an.",
+   "w": "Nach ein paar Minuten ist es genug.",
+   "a": "Stich im Mund oder Atemnot: 112."
+  }
+ ],
+ "zutaten": [
+  "frische Blätter der Knoblauchsrauke"
+ ],
+ "falsch": [
+  "Scharbockskraut",
+  "Maiglöckchenblätter",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Pflanze ist es?",
+   "o": [
+    {
+     "t": "die mit Knoblauchgeruch",
+     "r": 1,
+     "b": "q_knoblauchsrauke"
+    },
+    {
+     "t": "Scharbockskraut mit gelben Sternen",
+     "n": "Das ist scharf und in der Blüte giftig.",
+     "b": "q_scharbockskraut"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange bleibt das Blatt liegen?",
+   "o": [
+    {
+     "t": "die ganze Nacht",
+     "n": "Der scharfe Saft reizt die Haut.",
+     "b": "q_hka_rauke_quetschen"
+    },
+    {
+     "t": "ein paar Minuten",
+     "r": 1,
+     "b": "q_hka_rauke_stich"
+    }
+   ]
+  },
+  {
+   "f": "Nach dem Stich wird die Luft knapp. Was tust du?",
+   "o": [
+    {
+     "t": "sofort 112 rufen",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    },
+    {
+     "t": "ein neues Blatt holen",
+     "n": "Das ist ein Notfall.",
+     "b": "q_knoblauchsrauke"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum wird sie frisch benutzt?",
+  "o": [
+   {
+    "t": "Die scharfen Stoffe verfliegen schnell"
+   },
+   {
+    "t": "Weil sie sonst blau wird",
+    "n": "Das passiert nicht."
+   },
+   {
+    "t": "Weil Trocknen verboten ist",
+    "n": "Verboten ist es nicht."
+   }
+  ]
+ },
+ "warum": "Erst beim Reiben werden die scharfen Stoffe frei. Sie verfliegen schnell, darum wird das Blatt sofort benutzt."
+}

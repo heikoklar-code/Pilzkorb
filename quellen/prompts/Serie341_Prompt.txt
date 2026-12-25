@@ -1,0 +1,39 @@
+Erstelle 35 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Kräuter und Früchte. Alles soll handgemacht aussehen, wie in einer alten Küche, keine Markennamen, keine Personen (Hände, Arme oder Beine nur, wo genannt, immer Erwachsene, sittsam bekleidet). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hka_gunder_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrocknetem Gundermann: kleine runde, gekerbte graugrüne Blätter und vierkantige dünne Stängel, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+2. hka_gunder_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar kleine runde gekerbte Gundermannblätter, ein hellgrüner Teestrahl läuft unten aus dem Sieb in die Tasse
+3. hka_gunder_tasse.png: Eine weiße Porzellantasse mit Untertasse mit hellgrünem Tee, daneben ein frischer Gundermannzweig mit runden gekerbten Blättern und kleinen blauvioletten Lippenblüten
+4. hka_giersch_quetschen.png: Zwei Hände eines Erwachsenen zerdrücken frische Gierschblätter (drei mal drei gesägte Blättchen) zwischen den Fingern, die Blätter werden dunkelgrün und feucht
+5. hka_giersch_knie.png: Ein nacktes Knie eines Erwachsenen, darauf zerdrückte dunkelgrüne Blätter in einem hellen Leinentuch, locker umwickelt, nur das Bein zu sehen
+6. hka_miere_quetschen.png: Eine Hand eines Erwachsenen zerdrückt ein Büschel frische Vogelmiere mit kleinen eiförmigen Blättern und kleinen weißen Sternblüten in einer kleinen weißen Schale mit einem hölzernen Stößel
+7. hka_miere_arm.png: Ein Unterarm eines Erwachsenen, auf der Haut eine flache Schicht zerdrückter Vogelmiere, darüber halb ein helles Leinentuch
+8. hka_rauke_quetschen.png: Zwei Hände eines Erwachsenen reiben ein frisches herzförmiges, grob gezähntes Knoblauchsraukenblatt zwischen den Fingern
+9. hka_rauke_stich.png: Ein Unterarm eines Erwachsenen mit einem kleinen roten Mückenstich, eine Hand legt ein zerdrücktes grünes Blatt darauf
+10. hka_ampfer_bereit.png: Auf einem Holzbrett eine Handvoll frische pfeilförmige Sauerampferblätter, eine Zwiebel, ein Stück Butter, ein kleiner Krug Sahne
+11. hka_ampfer_kochen.png: Ein kleiner Topf mit heller Suppe auf dem Herd, eine Hand streut geschnittene Sauerampferblätter hinein
+12. hka_ampfer_suppe.png: Eine irdene Schale mit hellgrüner Sauerampfersuppe mit einem Klecks Sahne, daneben ein Sauerampferblatt
+13. hka_scharbock_jung.png: Ein kleines Büschel junger Scharbockskrautblätter, herzförmig und glänzend wie lackiert, an langen Stielen, ohne jede Blüte und ohne Knospe
+14. hka_scharbock_brot.png: Eine Scheibe Bauernbrot mit Butter, darauf wenige kleine junge glänzende herzförmige Blätter, ohne Blüten
+15. hka_heidel_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrockneten Heidelbeeren: kleine, dunkelblauschwarze, runzlige Beeren, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+16. hka_heidel_kochen.png: Ein kleiner heller Emailletopf, darin getrocknete runzlige Heidelbeeren in dunkelviolettem Wasser, das leise köchelt, leichter Dampf
+17. hka_heidel_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar aufgequollene dunkle Heidelbeeren, ein dunkelvioletter Teestrahl läuft unten aus dem Sieb in die Tasse
+18. hka_himbeer_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrockneten Himbeerblättern: gesägt, oben graugrün, unten weißfilzig, grob zerkleinert, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+19. hka_himbeer_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar gesägte Himbeerblätter mit weißlicher Unterseite, ein goldgelber Teestrahl läuft unten aus dem Sieb in die Tasse
+20. hka_himbeer_tasse.png: Eine weiße Porzellantasse mit Untertasse mit goldgelbem Tee, daneben ein frisches Himbeerblatt aus fünf gesägten Blättchen, unten weißfilzig
+21. hka_weissdorn_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrockneten Weißdornblüten mit gelappten Blättern, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+22. hka_weissdorn_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar kleine weiße Weißdornblüten und gelappte Blätter, ein hellgelber Teestrahl läuft unten aus dem Sieb in die Tasse
+23. hka_weissdorn_tasse.png: Eine weiße Porzellantasse mit Untertasse mit hellgelbem Tee, daneben ein blühender Weißdornzweig mit gelappten Blättern und weißen Blütenbüscheln
+24. hka_maede_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrockneten cremeweißen Mädesüßblüten, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+25. hka_maede_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar kleine cremeweiße Mädesüßblüten, ein hellgelber Teestrahl läuft unten aus dem Sieb in die Tasse
+26. hka_maede_tasse.png: Eine weiße Porzellantasse mit Untertasse mit hellgelbem Tee, daneben ein frischer Mädesüßzweig mit fluffigen cremeweißen Blüten
+27. hka_hirten_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrocknetem Hirtentäschelkraut: dünne Stängel mit kleinen dreieckigen herzförmigen Schötchen und winzigen weißen Blüten, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+28. hka_hirten_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar Stängel mit kleinen dreieckigen Schötchen, ein hellbrauner Teestrahl läuft unten aus dem Sieb in die Tasse
+29. hka_hirten_tasse.png: Eine weiße Porzellantasse mit Untertasse mit hellbraunem Tee, daneben ein frischer Hirtentäschelstängel mit kleinen dreieckigen Schötchen
+30. hka_lunge_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrocknetem Lungenkraut: raue Blätter mit hellen Flecken und kleine rosa und blaue Blüten, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+31. hka_lunge_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar raue gefleckte Blätter und kleine blaue Blüten, ein hellgrüner Teestrahl läuft unten aus dem Sieb in die Tasse
+32. hka_lunge_tasse.png: Eine weiße Porzellantasse mit Untertasse mit hellgrünem Tee, daneben ein frischer Lungenkrautzweig mit weiß gefleckten Blättern und rosa und blauen Blüten
+33. hka_primel_bereit.png: Auf einem Holzbrett eine kleine Holzschale mit getrockneten gelben Schlüsselblumenblüten mit Kelch, daneben ein Teelöffel und eine leere weiße Porzellantasse mit Untertasse
+34. hka_primel_seihen.png: Eine Hand gießt aus einer weißen Porzellankanne durch ein kleines Metallsieb in eine weiße Porzellantasse mit Untertasse; im Sieb liegen deutlich sichtbar kleine gelbe Schlüsselblumenblüten, ein goldgelber Teestrahl läuft unten aus dem Sieb in die Tasse
+35. hka_primel_tasse.png: Eine weiße Porzellantasse mit Untertasse mit goldgelbem Tee, daneben ein Blumentopf mit blühender Schlüsselblume aus der Gärtnerei
+
+Nenne die ZIP-Datei genau: Serie341_Pilzkorb.zip

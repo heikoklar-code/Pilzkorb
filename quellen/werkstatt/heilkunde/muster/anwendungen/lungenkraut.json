@@ -1,0 +1,135 @@
+{
+ "name": "Lungenkrauttee bei Husten",
+ "dauer": "Trocknen ein paar Tage, der Tee eine Viertelstunde",
+ "oma": "Die gefleckten Blätter erinnern mich immer an Husten.",
+ "lob": "Du kennst jetzt auch ein Kraut, das Hildegard nutzte.",
+ "bereit": {
+  "zutaten": "getrocknetes Lungenkraut, Wasser",
+  "geraete": "Teelöffel, Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_lunge_tasse",
+  "bereit": "hka_lunge_bereit",
+  "lungenkraut": "lungenkraut",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_lunge_seihen": "hka_lunge_seihen",
+  "q_lungenkraut": "lungenkraut",
+  "q_beinwell": "beinwell",
+  "q_hka_lunge_bereit": "hka_lunge_bereit",
+  "q_hka_lunge_tasse": "hka_lunge_tasse",
+  "q_hk_q_notruf": "hk_q_notruf"
+ },
+ "schritte": [
+  {
+   "b": [
+    "lungenkraut",
+    "bereit"
+   ],
+   "was": [
+    "Lungenkraut mit zweifarbigen Blüten",
+    "getrocknetes Kraut"
+   ],
+   "t": "Aus dem Garten ernten und im Schatten trocknen.",
+   "m": "Gefleckte, raue Blätter und rosa und blaue Blüten.",
+   "w": "Grab im Wald keine Stauden aus."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Teelöffel mit heißem Wasser übergießen, zehn Minuten zudecken.",
+   "m": "Er wird hellgrün.",
+   "w": "Honig erst, wenn er trinkwarm ist."
+  },
+  {
+   "b": [
+    "hka_lunge_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen, trinken oder gurgeln.",
+   "m": "Er schmeckt mild.",
+   "w": "Für ein paar Tage, nicht für Wochen.",
+   "a": "Husten länger als eine Woche, Fieber oder Atemnot: Arzt."
+  }
+ ],
+ "zutaten": [
+  "getrocknetes Lungenkraut aus dem Garten oder der Apotheke",
+  "Wasser"
+ ],
+ "falsch": [
+  "Beinwellblätter",
+  "Salz",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welches Kraut ist richtig?",
+   "o": [
+    {
+     "t": "gefleckte Blätter und rosa-blaue Blüten",
+     "r": 1,
+     "b": "q_lungenkraut"
+    },
+    {
+     "t": "Beinwell mit hängenden Glöckchen",
+     "n": "Beinwell gehört nicht in die Tasse.",
+     "b": "q_beinwell"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange trinkst du ihn?",
+   "o": [
+    {
+     "t": "den ganzen Winter jeden Tag",
+     "n": "Verwandte Stoffe könnten die Leber belasten.",
+     "b": "q_hka_lunge_bereit"
+    },
+    {
+     "t": "nur ein paar Tage",
+     "r": 1,
+     "b": "q_hka_lunge_tasse"
+    }
+   ]
+  },
+  {
+   "f": "Die Luft wird knapp. Was tust du?",
+   "o": [
+    {
+     "t": "Hilfe holen",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    },
+    {
+     "t": "gurgeln",
+     "n": "Das ist ein Notfall.",
+     "b": "q_lungenkraut"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Beweisen die Flecken, dass es hilft?",
+  "o": [
+   {
+    "t": "Nein, Aussehen ist kein Beweis"
+   },
+   {
+    "t": "Ja, ganz sicher",
+    "n": "Das war nur eine alte Vorstellung."
+   },
+   {
+    "t": "Ja, je mehr Flecken desto besser",
+    "n": "Nein."
+   }
+  ]
+ },
+ "warum": "Die rauen Blätter trocknen langsam. Im Wald bleibt genug stehen, lieber aus dem Garten ernten."
+}

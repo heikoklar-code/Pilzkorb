@@ -1,0 +1,132 @@
+{
+ "name": "Frühlingssuppe mit Sauerampfer",
+ "dauer": "Zwanzig Minuten",
+ "oma": "Sauer macht wach, aber nicht viel davon.",
+ "lob": "Das schmeckt nach Frühling.",
+ "bereit": {
+  "zutaten": "Sauerampfer, Zwiebel, Butter, Sahne, Brühe",
+  "geraete": "Topf, Messer, Brett, Löffel"
+ },
+ "bilder": {
+  "fertig": "hka_ampfer_suppe",
+  "bereit": "hka_ampfer_bereit",
+  "hka_ampfer_kochen": "hka_ampfer_kochen",
+  "q_sauerampfer": "sauerampfer",
+  "q_hka_ampfer_kochen": "hka_ampfer_kochen",
+  "q_z_essig": "z_essig",
+  "q_giersch_spinat": "giersch_spinat",
+  "q_hka_ampfer_suppe": "hka_ampfer_suppe"
+ },
+ "schritte": [
+  {
+   "b": [
+    "bereit"
+   ],
+   "was": [
+    "alle Zutaten auf dem Brett"
+   ],
+   "t": "Junge Blätter waschen und in Streifen schneiden.",
+   "m": "Die Blätter haben unten zwei spitze Zipfel.",
+   "w": "Jedes Blatt kurz ansehen.",
+   "a": "Aronstab hat auch Pfeilblätter, ist aber giftig: unten rundlich, mit Netzadern."
+  },
+  {
+   "b": [
+    "hka_ampfer_kochen"
+   ],
+   "was": [
+    "Suppe im Topf"
+   ],
+   "t": "Zwiebel andünsten, Brühe aufgießen, Blätter und Sahne hinein.",
+   "m": "Die Blätter werden sofort olivgrün.",
+   "w": "Nicht zerkochen."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Schale Suppe"
+   ],
+   "t": "Kurz ziehen lassen und warm essen.",
+   "m": "Sie schmeckt frisch und säuerlich.",
+   "w": "Einen Teller, nicht den ganzen Topf."
+  }
+ ],
+ "zutaten": [
+  "junge Sauerampferblätter",
+  "Zwiebel",
+  "Butter",
+  "Sahne",
+  "Gemüsebrühe"
+ ],
+ "falsch": [
+  "Aronstabblätter",
+  "ein großer Berg Blätter für jeden Tag",
+  "Rhabarberblätter"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Blätter nimmst du?",
+   "o": [
+    {
+     "t": "junge, vor der Blüte",
+     "r": 1,
+     "b": "q_sauerampfer"
+    },
+    {
+     "t": "alte aus dem Spätsommer",
+     "n": "Die sind hart und haben mehr Säure.",
+     "b": "q_hka_ampfer_kochen"
+    }
+   ]
+  },
+  {
+   "f": "Was kommt mit in den Topf?",
+   "o": [
+    {
+     "t": "ein Schuss Essig",
+     "n": "Noch mehr Säure braucht es nicht.",
+     "b": "q_z_essig"
+    },
+    {
+     "t": "ein Schuss Sahne",
+     "r": 1,
+     "b": "q_hka_ampfer_kochen"
+    }
+   ]
+  },
+  {
+   "f": "Opa hat Nierensteine. Was bekommt er?",
+   "o": [
+    {
+     "t": "eine andere Suppe",
+     "r": 1,
+     "b": "q_giersch_spinat"
+    },
+    {
+     "t": "einen doppelten Teller",
+     "n": "Die Säure schadet ihm.",
+     "b": "q_hka_ampfer_suppe"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie oft isst du davon?",
+  "o": [
+   {
+    "t": "ab und zu, in kleinen Mengen"
+   },
+   {
+    "t": "jeden Tag einen großen Teller",
+    "n": "Das ist zu viel Säure."
+   },
+   {
+    "t": "nur im Winter",
+    "n": "Dann wächst er nicht frisch."
+   }
+  ]
+ },
+ "warum": "Die Zwiebel braucht Zeit zum Andünsten, die Blätter nur einen Augenblick."
+}

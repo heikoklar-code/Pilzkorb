@@ -1,0 +1,137 @@
+{
+ "name": "Hirtentäscheltee bei starker Regel",
+ "dauer": "Trocknen ein paar Tage, der Tee zwanzig Minuten",
+ "oma": "Kleine Täschchen, alte Hilfe.",
+ "lob": "Dieses Wissen gaben Frauen weiter.",
+ "bereit": {
+  "zutaten": "getrocknetes Hirtentäschelkraut, Wasser",
+  "geraete": "Esslöffel, große Tasse mit Deckel, Sieb, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_hirten_tasse",
+  "bereit": "hka_hirten_bereit",
+  "hirtentaeschel": "hirtentaeschel",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_hirten_seihen": "hka_hirten_seihen",
+  "q_hirtentaeschel": "hirtentaeschel",
+  "q_giersch": "giersch",
+  "q_hka_hirten_bereit": "hka_hirten_bereit",
+  "q_hk_teekanne_zu": "hk_teekanne_zu",
+  "q_hk_q_notruf": "hk_q_notruf",
+  "q_hka_hirten_tasse": "hka_hirten_tasse"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hirtentaeschel",
+    "bereit"
+   ],
+   "was": [
+    "Kraut mit Schötchen",
+    "getrocknetes Kraut"
+   ],
+   "t": "Blühendes Kraut abseits der Wege sammeln, trocknen, klein schneiden.",
+   "m": "Die Schötchen sind dreieckig wie kleine Taschen.",
+   "w": "Runde Schötchen mit Flügel sind das Hellerkraut.",
+   "a": "Verschimmeltes oder weiß belegtes Kraut wegwerfen."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Einen Esslöffel mit kochendem Wasser übergießen, fünfzehn Minuten ziehen lassen.",
+   "m": "Er wird hellbraun.",
+   "w": "Nimm dir die Zeit."
+  },
+  {
+   "b": [
+    "hka_hirten_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "Tasse mit Tee"
+   ],
+   "t": "Abseihen und warm trinken.",
+   "m": "Er schmeckt krautig.",
+   "w": "Drei Tassen am Tag reichen.",
+   "a": "Nie in der Schwangerschaft."
+  }
+ ],
+ "zutaten": [
+  "getrocknetes Hirtentäschelkraut",
+  "Wasser"
+ ],
+ "falsch": [
+  "unbekannte Kräuter",
+  "Alkohol",
+  "Zucker in Mengen"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Pflanze ist es?",
+   "o": [
+    {
+     "t": "mit dreieckigen Schötchen",
+     "r": 1,
+     "b": "q_hirtentaeschel"
+    },
+    {
+     "t": "mit langen weißen Dolden",
+     "n": "Das ist kein Hirtentäschel.",
+     "b": "q_giersch"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange zieht er?",
+   "o": [
+    {
+     "t": "eine halbe Minute",
+     "n": "Dann bleibt das Beste im Kraut.",
+     "b": "q_hka_hirten_bereit"
+    },
+    {
+     "t": "fünfzehn Minuten",
+     "r": 1,
+     "b": "q_hk_teekanne_zu"
+    }
+   ]
+  },
+  {
+   "f": "Eine Schwangere hat Blutungen. Was tust du?",
+   "o": [
+    {
+     "t": "sofort Arzt oder 112",
+     "r": 1,
+     "b": "q_hk_q_notruf"
+    },
+    {
+     "t": "Tee kochen",
+     "n": "Das ist dringend, und der Tee ist tabu.",
+     "b": "q_hka_hirten_tasse"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wofür ist der Tee gedacht?",
+  "o": [
+   {
+    "t": "bei starker Regel, nach dem Arztbesuch"
+   },
+   {
+    "t": "gegen Husten",
+    "n": "Dafür nimmt man andere Kräuter."
+   },
+   {
+    "t": "für Schwangere",
+    "n": "Niemals."
+   }
+  ]
+ },
+ "warum": "Das Kraut ist zäh, darum zieht es länger als ein Blütentee."
+}

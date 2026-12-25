@@ -1,0 +1,132 @@
+{
+ "name": "Vogelmiere kühlt die Haut",
+ "dauer": "Ein paar Minuten, frisch gemacht",
+ "oma": "Sie ist weich und kühl, wie für heiße Stellen gemacht.",
+ "lob": "Jetzt hast du das ganze Jahr etwas Kühles im Garten.",
+ "bereit": {
+  "zutaten": "frische Vogelmiere",
+  "geraete": "kleine Schale, Stößel, Leinentuch"
+ },
+ "bilder": {
+  "fertig": "hka_miere_arm",
+  "bereit": "vogelmiere_nah",
+  "vogelmiere_nah": "vogelmiere_nah",
+  "hka_miere_quetschen": "hka_miere_quetschen",
+  "hka_miere_arm": "hka_miere_arm",
+  "q_vogelmiere_nah": "vogelmiere_nah",
+  "q_vogelmiere": "vogelmiere",
+  "q_hka_miere_quetschen": "hka_miere_quetschen",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hka_miere_arm": "hka_miere_arm"
+ },
+ "schritte": [
+  {
+   "b": [
+    "vogelmiere_nah"
+   ],
+   "was": [
+    "Vogelmiere mit weißen Sternblüten"
+   ],
+   "t": "Triebe einzeln schneiden, Haarlinie prüfen und abspülen.",
+   "m": "Eine einzige Haarreihe läuft am Stängel entlang.",
+   "w": "Halt den Trieb gegen das Licht.",
+   "a": "Vierkantiger Stängel ohne Haarlinie heißt: liegen lassen."
+  },
+  {
+   "b": [
+    "hka_miere_quetschen"
+   ],
+   "was": [
+    "Vogelmiere wird zerdrückt"
+   ],
+   "t": "In der Schale zerdrücken.",
+   "m": "Es wird nass und grün.",
+   "w": "Gleich benutzen."
+  },
+  {
+   "b": [
+    "hka_miere_arm"
+   ],
+   "was": [
+    "Auflage auf dem Unterarm"
+   ],
+   "t": "Auf die heile Haut legen und ein Tuch darum.",
+   "m": "Die Stelle wird kühler.",
+   "w": "Wird sie warm, mach frische.",
+   "a": "Nur auf heile Haut."
+  }
+ ],
+ "zutaten": [
+  "frische Vogelmiere",
+  "ein Leinentuch"
+ ],
+ "falsch": [
+  "Acker-Gauchheil",
+  "offene tiefe Wunden",
+  "Pfeffer"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Pflanze nimmst du?",
+   "o": [
+    {
+     "t": "mit Haarlinie und weißen Blüten",
+     "r": 1,
+     "b": "q_vogelmiere_nah"
+    },
+    {
+     "t": "mit vierkantigem Stängel und roten Blüten",
+     "n": "Das ist der giftige Gauchheil.",
+     "b": "q_vogelmiere"
+    }
+   ]
+  },
+  {
+   "f": "Frisch oder welk?",
+   "o": [
+    {
+     "t": "eine Woche alt",
+     "n": "Welk kühlt sie nicht mehr.",
+     "b": "q_vogelmiere"
+    },
+    {
+     "t": "frisch, gleich nach dem Schneiden",
+     "r": 1,
+     "b": "q_hka_miere_quetschen"
+    }
+   ]
+  },
+  {
+   "f": "Die Stelle eitert. Was tust du?",
+   "o": [
+    {
+     "t": "dem Arzt zeigen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "dicker auflegen",
+     "n": "Eiter gehört nicht unter Kräuter.",
+     "b": "q_hka_miere_arm"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Ersetzt die Auflage den Arzt?",
+  "o": [
+   {
+    "t": "Nein, sie ist für kleine Stellen"
+   },
+   {
+    "t": "Ja, immer",
+    "n": "Kein Kraut kann das."
+   },
+   {
+    "t": "Ja, bei Wunden",
+    "n": "Tiefe Wunden gehören versorgt."
+   }
+  ]
+ },
+ "warum": "Der Saft steckt in den frischen Trieben. Welk gibt sie nichts mehr her."
+}

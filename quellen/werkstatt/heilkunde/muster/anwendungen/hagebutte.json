@@ -1,0 +1,137 @@
+{
+ "name": "Hagebuttentee",
+ "dauer": "Putzen eine halbe Stunde, Trocknen einige Tage, Ziehen eine Viertelstunde",
+ "oma": "Die roten Früchte sind der Sommer für den Winter.",
+ "lob": "Der Winter kann kommen.",
+ "bereit": {
+  "zutaten": "getrocknete Hagebuttenschalen, Wasser",
+  "geraete": "Handschuhe, Messer, Löffel, Kanne, Sieb"
+ },
+ "bilder": {
+  "fertig": "hagebuttentee",
+  "bereit": "k1_hagetee_bereit",
+  "hg_hagebutten_1": "hg_hagebutten_1",
+  "hg_hagebutten_2": "hg_hagebutten_2",
+  "k1_hagetee_trocknen": "k1_hagetee_trocknen",
+  "k1_hagetee_giessen": "k1_hagetee_giessen",
+  "q_hage": "hage",
+  "q_pfaffenhuetchen": "pfaffenhuetchen",
+  "q_hage_innen": "hage_innen",
+  "q_hg_hagebutten_2": "hg_hagebutten_2",
+  "q_hk_q_arzt": "hk_q_arzt",
+  "q_hagebuttentee": "hagebuttentee"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hg_hagebutten_1",
+    "hg_hagebutten_2"
+   ],
+   "was": [
+    "Stiele und Kelch abschneiden",
+    "Frucht halbieren"
+   ],
+   "t": "Stiel und Krönchen abschneiden, halbieren und die Kerne herauskratzen.",
+   "m": "Innen ist kein Härchen mehr zu sehen.",
+   "w": "Zieh Handschuhe an, sonst juckt es.",
+   "a": "Die Härchen reizen Haut und Hals."
+  },
+  {
+   "b": [
+    "k1_hagetee_trocknen"
+   ],
+   "was": [
+    "Schalen trocknen"
+   ],
+   "t": "Abspülen und bei milder Wärme trocknen.",
+   "m": "Die Schalen sind hart und brechen.",
+   "w": "Nicht zu heiß."
+  },
+  {
+   "b": [
+    "k1_hagetee_giessen",
+    "fertig"
+   ],
+   "was": [
+    "Wasser wird aufgegossen",
+    "Tasse mit rotem Tee"
+   ],
+   "t": "Mit heißem Wasser übergießen, ziehen lassen, abseihen.",
+   "m": "Der Tee leuchtet rot.",
+   "w": "Honig erst, wenn er trinkwarm ist."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Hagebuttenschalen ohne Kerne",
+  "Wasser"
+ ],
+ "falsch": [
+  "Pfaffenhütchen",
+  "Kerne mit Härchen",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Frucht ist eine Hagebutte?",
+   "o": [
+    {
+     "t": "vom stacheligen Rosenstrauch",
+     "r": 1,
+     "b": "q_hage"
+    },
+    {
+     "t": "rosa Kapseln ohne Stacheln",
+     "n": "Das ist das giftige Pfaffenhütchen.",
+     "b": "q_pfaffenhuetchen"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du zuerst?",
+   "o": [
+    {
+     "t": "samt Kernen und Härchen zermahlen",
+     "n": "Die Härchen reizen den Hals.",
+     "b": "q_hage_innen"
+    },
+    {
+     "t": "halbieren und entkernen",
+     "r": 1,
+     "b": "q_hg_hagebutten_2"
+    }
+   ]
+  },
+  {
+   "f": "Die Gelenke schmerzen seit Wochen. Was tust du?",
+   "o": [
+    {
+     "t": "zum Arzt gehen",
+     "r": 1,
+     "b": "q_hk_q_arzt"
+    },
+    {
+     "t": "nur Tee trinken und warten",
+     "n": "Der Tee ersetzt keine Untersuchung.",
+     "b": "q_hagebuttentee"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was kann der Tee?",
+  "o": [
+   {
+    "t": "Er ist ein gutes Getränk mit etwas Vitamin C"
+   },
+   {
+    "t": "Er heilt jede Gelenkkrankheit",
+    "n": "Das kann niemand versprechen."
+   },
+   {
+    "t": "Er ersetzt Obst und Gemüse",
+    "n": "Nein."
+   }
+  ]
+ },
+ "warum": "Die Schalen sind hart. Erst langes Ziehen holt Geschmack und Farbe heraus."
+}

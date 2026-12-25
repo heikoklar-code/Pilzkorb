@@ -1,0 +1,17 @@
+# Heilkunde Zusatz A: 14 Kräuter und Früchte (25.12.2026)
+**Fertig, noch nicht im Spiel:** `zusatz_a.py` (Texte, Merksätze, Fragen), `muster/anwendungen/*.json` (Durchspielen), alle 14 im Browser ohne Fehler geöffnet.
+Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, Heidelbeere, Himbeerblatt, Hagebutte, Weißdorn, Mädesüß, Hirtentäschel, Lungenkraut, Schlüsselblume.
+
+**Bilder:** 35 neue `hka_*`, Prompt `quellen/prompts/Serie341_Prompt.txt`. Noch NICHT bestellt: erst nach Heikos Ja (Sammelauftrag, niedrige Qualität). Hagebutte braucht keine neuen. Danach jedes Bild ansehen (nur die richtige Pflanze).
+
+**Einbauen:** wie `zusatz.py`; `LERNEN` hat dieselbe Form. Die Naturkunde verweist schon hierher.
+
+**Offen / unsicher:** Lungenkraut: Angabe "beim Echten keine Leberstoffe gefunden" stammt aus einer Zusammenfassung (therapeutika.ch), die Originalstudie war nicht abrufbar. Giersch, Vogelmiere, Knoblauchsrauke: nur überliefertes Wissen, keine belegte Wirkung. Teemengen bei Hirtentäschel, Lungenkraut, Hagebutte, Weißdorn sind übliche Hausmittel-Mengen, nicht aus einer Monographie.
+
+**Quellen:**
+- EU-Arzneibehörde: Heidelbeere https://www.ema.europa.eu/de/documents/herbal-summary/dried-bilberry-fruit-summary-public_de.pdf · Himbeerblatt https://www.ema.europa.eu/de/medicines/herbal/rubi-idaei-folium und https://ema.europa.eu/documents/herbal-monograph/final-community-herbal-monograph-rubus-idaeus-l-folium_en.pdf · Weißdorn https://ema.europa.eu/de/documents/herbal-summary/hawthorn-leaf-and-flower-summary-public_de.pdf · Schlüsselblume https://ema.europa.eu/de/documents/herbal-summary/primula-flower-summary-public_de.pdf
+- altmeyers.org: Heidelbeere https://www.altmeyers.org/de/naturheilkunde/myrtilli-fructus-22852 · Mädesüß https://www.altmeyers.org/de/naturheilkunde/spiraeae-ulmariae-flos-23468 · Hirtentäschel https://www.altmeyers.org/de/naturheilkunde/bursae-pastoris-herba-23028 · Gundermann https://www.altmeyers.org/de/naturheilkunde/glechomae-herba-157819 · Giersch https://www.altmeyers.org/de/naturheilkunde/giersch-161006
+- Pfarrer Künzle, "Chrut und Uchrut": https://projekt-gutenberg.org/authors/johann-kuenzle/books/chrut-und-uchrut/chapter/4 (und /5, /6)
+- Hildegard, Physica (deutsch): https://www.imagomundi.biz/wp-content/uploads/2022/02/PNHG71-Naturkunde-Hildegard_von_Bingen.pdf
+- Knoblauchsrauke https://utopia.de/ratgeber/knoblauchsrauke-anwendung-und-wirkung-des-krauts · Sauerampfer https://www.ptaheute.de/serien/heimische-heilpflanzen/sauerampfer-salatgewuerz-und-erkaeltungsmittel · Scharbockskraut https://www.apotheken.de/alternativmedizin/heilpflanzen/12639-scharbockskraut · Lungenkraut https://therapeutika.ch/Pulmonaria+officinalis · Hagebutte https://www.doccheck.com/de/detail/articles/14294-arthrose-heilsame-hagebutte
+- Erkennen und Sammeln: `quellen/wissen/<art>.md`
