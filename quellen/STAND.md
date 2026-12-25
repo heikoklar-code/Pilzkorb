@@ -139,3 +139,6 @@ Zuletzt geändert: 24.12.2026
 ## Heilkunde Stufe 4 „Essige“ im Spiel (25.12.2026, von Heiko mit „einbauen“)
 - 12 Essige ersetzen „Öle und Essige“ (`quellen/buecher/essige.py`); die 8 Öle sind weg. Wer früher Öle gemacht hat, behält den Fortschritt. Damit sind Heilkunde Stufe 1 bis 5 eingebaut. Noch in keinem Paket.
 - Nachbarschaftsbilder (Serie366, 9 Stück) eingebaut: Gaststube, zwei Gärten, fünf Figuren, Handschlag.
+
+## Paket r52 (25.12.2026, abends)
+- `/mnt/project-files/pakete/wissenshof_r52.zip`, alle Änderungen seit f8099e6, VER 2026-12-25r52, Anleitung angepasst. Entpackprobe ohne Fehler.
