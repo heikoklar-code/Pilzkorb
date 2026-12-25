@@ -157,3 +157,4 @@ Zuletzt geändert: 24.12.2026
 - 25.12.: Gärtopf (Sauerkraut, Stufe A aus werkstatt/vorrat) in der Vorratskammer; Weißkohl am Marktstand. Stufe B/C offen. Noch in keinem Paket.
 - 25.12.: Stall (Ziegen, Schafe, Frischkäse, Eier nach Jahreszeit) aus werkstatt/stall eingebaut, nach 5 Handschlägen mit der Bäuerin. Noch in keinem Paket.
 - 25.12.: Streuobstwiese aus werkstatt/obst eingebaut (aus dem eigenen Garten). Früchte am Markt noch nicht verkaufbar. Anleitung beim nächsten Paket ergänzen: Stall, Obst, Gärtopf, Eier/Milch, sicher im Ohr. Noch in keinem Paket.
+- 25.12.: Ausgebauter Garten aus werkstatt/garten eingebaut (18 Gemüse, vier Beete, Handgriffe), Knopf zur Streuobstwiese wieder ergänzt. Anleitungstext beim Paket aus werkstatt/garten/LIESMICH.md. Noch in keinem Paket.
