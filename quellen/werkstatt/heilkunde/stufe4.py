@@ -7,8 +7,12 @@ def r(k, n, bilder, wald, dazu, schritte, falsch, oma, text):
 NAME = 'Öle und Essige'
 EINLEITUNG = ['Diesmal holen wir die Kraft der Pflanzen mit Öl und mit Essig heraus. Das nennt man einen Auszug: Die Pflanze liegt eine Weile darin, und dann wird abgeseiht, also durch ein Tuch gegossen, damit '
  'die Pflanzenteile zurückbleiben.',
- 'Beim Öl gilt: Glas und Pflanzen müssen trocken sein, und das Öl muss alles bedecken. Mach nur kleine Mengen. Unsere Kräuteröle sind für die Haut, nicht zum Essen, denn selbst angesetzt können '
- 'darin unbemerkt gefährliche Keime wachsen. Riecht ein Öl ranzig oder sieht es seltsam aus, kommt es weg.',
+ 'Beim Öl gilt: Glas und Pflanzen müssen trocken sein, und das Öl muss alles bedecken. Mach nur kleine Mengen. Die Öle, die du hier lernst, sind für die Haut. Riecht eines ranzig oder sieht es '
+ 'seltsam aus, kommt es weg.',
+ 'Für die Küche kannst du dir auch ein Würzöl ansetzen, mit Rosmarin, Thymian, Basilikum oder Bärlauch in gutem Speiseöl. Eins musst du dabei wissen: In Öl ohne Luft kann ein Keim wachsen, der ein '
+ 'starkes Nervengift bildet, und man sieht, riecht und schmeckt davon nichts. Sauberes Arbeiten gehört dazu, reicht aber allein nicht. Darum setz nur so viel an, wie du gleich brauchst, stell das '
+ 'Glas in den Kühlschrank und iss das Öl spätestens am nächsten Tag auf, oder erhitze es vor dem Essen richtig durch, bis es so heiß wie kochendes Wasser war. Nichts für den Vorrat und nicht als '
+ 'Geschenk fürs Regal.',
  'Essig ist sauer und hält viel besser. Auch hier muss alles bedeckt sein, und Deckel aus Metall mag er nicht.']
 
 STUFE = [

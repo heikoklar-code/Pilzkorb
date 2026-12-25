@@ -8,7 +8,7 @@
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py`, gleiche Schlüssel und Zutaten. `EINLEITUNG` an den Anfang der Stufe.
 
-**Vorsicht im Text, bewusst so:** Kräuteröle nur für die Haut (BfR rät wegen Botulismus von selbst gemachten Kräuterölen zum Essen ab). Nicht belegte Wirkungen sind so benannt.
+**Würzöle (Wunsch von Heiko 25.12.):** nicht weglassen, sondern aufklären; steht in `EINLEITUNG` (kalt stellen, spätestens am nächsten Tag essen oder auf 100 °C erhitzen, BfR https://www.bfr.bund.de/cm/343/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus.pdf). Die 12 Öle und Essige der Stufe bleiben für ihren genannten Zweck. Nicht belegte Wirkungen sind so benannt.
 
 **Handgriffe (noch ohne Karte):** Glas trocken machen; Öl aufgießen bis bedeckt; Wasserbad; durchs Tuch abseihen; Lavendel abstreifen; Thymian rebeln; Blätter anwelken; Flasche beschriften; Brennnesseln mit Handschuhen schneiden.
 
