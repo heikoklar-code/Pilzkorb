@@ -11,7 +11,7 @@
   "fertig": "nessel_tee",
   "bereit": "hk_nesseltee_bereit",
   "aufguss": "hk_nesseltee_aufguss",
-  "deckel": "tee_deckel",
+  "deckel": "emaille_kanne",
   "seihen": "hk_nesseltee_seihen",
   "trocken": "t_brennnessel",
   "pflanze": "nessel_spitzen",
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Tasse"
+    "Deckel auf der Kanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

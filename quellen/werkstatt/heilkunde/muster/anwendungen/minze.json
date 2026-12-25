@@ -11,13 +11,13 @@
   "fertig": "pfefferminztee",
   "bereit": "hk_minze_bereit",
   "aufguss": "hk_minze_aufguss",
-  "deckel": "tee_deckel",
+  "deckel": "emaille_kanne",
   "seihen": "hk_minze_seihen",
   "trocken": "t_pfefferminze",
   "pflanze": "pfefferminze",
   "q_minze_vierkant": "minze_vierkant",
   "q_rholu": "rholu",
-  "q_tee_deckel": "tee_deckel",
+  "q_tee_deckel": "emaille_kanne",
   "q_z_zucker": "z_zucker",
   "q_t_pfefferminze": "t_pfefferminze",
   "q_z_oel": "z_oel"
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Tasse"
+    "Deckel auf der Kanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",
