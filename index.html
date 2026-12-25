@@ -214,25 +214,32 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 @media(orientation:portrait) and (max-width:760px){#turn:not(.off){display:grid}}
 .anr{flex-wrap:wrap;gap:6px}.anrN .lnk[aria-pressed="true"]{background:#c8642a;color:#fff;text-decoration:none;padding:1px 7px;border-radius:7px}.anrN input{font:inherit;padding:6px 10px;border:2px solid #c8642a;border-radius:10px;max-width:12em;background:#fffdf6}
 @media(prefers-reduced-motion:reduce){.spot .cv,.spot .it{transition:none}.spot.wig .cv,.smell,.fe,.spot .sf,.spot.slime::after{animation:none}}
+.bauG{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.go.bau{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.2}.go.bau span{font-size:12px;font-weight:600}.go.bau[disabled]{background:none;color:#7a6248;border:2px dashed #b9a07c;box-shadow:none}.bauS{margin:6px 0 0;padding-left:20px}
+#book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;background:#6f9a38}#hofP>svg{width:100%;height:100%;display:block}.hz{cursor:pointer}body.hofon #msg{z-index:970;top:50px;bottom:auto}
+#ortNav .rnav{position:absolute;top:auto;bottom:6px;left:52px;right:6px;z-index:890;padding:0;pointer-events:none;flex-wrap:wrap}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
+#stage:has(#scene[style*="block"]) #ortNav{display:none}
+@media(max-height:600px) and (orientation:landscape){#msg{bottom:48px}}
+.rnav .rtab.rweit{margin-left:auto}.rnav{flex-wrap:wrap}
+.wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
 </style>
 </head>
 <body>
 <header>
 <h1>Wissenshof</h1>
 <div class="hud"><span><b id="mo"></b></span><span>Punkte <b id="sc">0</b></span><span>Korb <b id="kb">0</b></span><span>Pilze hier <b id="ph">0</b></span><span>Wissen <b id="wp">0</b></span></div>
-<div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">Fundbuch</button><button class="sm" id="snd" type="button">Ton an</button></div>
+<div class="btns"><button class="sm" id="fsBtn" type="button" aria-label="Vollbild">Vollbild</button><button class="sm" id="bookBtn" type="button">⚙ Einstellungen</button><button class="sm" id="snd" type="button">Ton an</button></div>
 </header>
 <button id="updBar" type="button" hidden>Neue Version da! Hier tippen zum Laden. Dein Spielstand bleibt erhalten.</button><div id="wbT" role="status" aria-live="polite"></div><div id="start"><div><div class="stImg"><img src="img/motive/huette.webp" alt=""><img src="img/motive/me.webp" alt=""></div><h2>Wissenshof</h2><p class="stSub">Teil 1: Der Pilzkorb</p><p id="startTxt">Ein ruhiges Sammelspiel im Wald, mit altem Wissen von deiner Oma und deinem Opa.</p><small id="verTxt"></small><small id="saveInfo"></small><button class="go" id="startBtn" type="button">Spielen</button><div id="startAlt"></div><div class="stRow"><button class="go alt" id="howBtn" type="button">📲 Als App installieren</button></div></div></div>
 <div id="turn"><div><svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="none" stroke="#f2b632" stroke-width="6"/><circle cx="50" cy="80" r="4" fill="#f2b632"/></svg><h2 style="margin:0 0 8px;color:var(--gold);font:800 26px Grandstander,sans-serif">Bitte Handy drehen</h2><p style="margin:0 0 16px">Der Wissenshof wird im Querformat gespielt.<br>Dreh dein Handy einfach zur Seite.</p><button class="sm" id="turnOk" type="button">Trotzdem hochkant spielen</button></div></div>
 <div id="stage">
 <div id="mapBg"></div><svg id="map" role="img" aria-label="Waldkarte"></svg>
 <div id="scene"><div class="bg" id="sceneBg"></div><div id="sceneTitle"></div><div id="sceneSpots"></div><button class="go" id="back" type="button">Zurück zur Karte</button></div>
+<div id="ortNav"></div><div class="panel" id="hofP"></div>
 <div id="msg"><div id="mi"></div><div id="mt"></div></div>
 <div class="panel" id="book"><div class="card">
-<h2>Fundbuch</h2>
-<div class="tabs"><button class="tab" id="tabP" type="button" aria-pressed="true">Pilze</button><button class="tab" id="tabK" type="button" aria-pressed="false">Kräuter und Früchte</button><button class="tab" id="tabB" type="button" aria-pressed="false">Bäume</button><button class="tab" id="tabV" type="button" aria-pressed="false">Vögel</button><button class="tab" id="tabW" type="button" aria-pressed="false" hidden>Fische</button><button class="tab" id="tabT" type="button" aria-pressed="false">Tiere und Schätze</button><button class="tab" id="tabI" type="button" aria-pressed="false">Kleintiere</button><button class="tab" id="tabR" type="button" aria-pressed="false">Rezepte</button><button class="tab" id="tabG" type="button" aria-pressed="false">Geschichten</button><button class="tab" id="tabF" type="button" aria-pressed="false">Fähigkeiten</button></div>
-<p id="bookTxt"></p>
-<div class="grid" id="bookGrid"></div>
+<h2>Einstellungen</h2>
+<p class="setL"><b>So nennt dich deine Oma:</b></p><div id="setAnr"></div>
+<p class="setL"><b>Ton und Bild:</b></p><div class="acts"><button class="go alt" type="button" id="setSnd">Ton an</button><button class="go alt" type="button" id="setFs">Vollbild</button></div>
 <button class="go" id="bookClose" type="button">Zurück</button>
 <a class="sm docBtn" href="anleitung.pdf" target="_blank" rel="noopener">📖 Anleitung</a><a class="sm docBtn" href="mailto:deinwissen@smart.ms?subject=Wissenshof%3A%20Feedback" style="margin-left:8px">✉️ Kontakt</a><button class="sm docBtn" type="button" data-recht="imp" style="margin-left:8px">§ Impressum und Datenschutz</button><button class="sm saveBtn" id="expBtn" type="button">💾 Spielstand sichern</button><button class="sm saveBtn" id="impBtn" type="button">📂 Spielstand laden</button><input type="file" id="impFile" accept=".json,application/json" hidden><button class="sm saveBtn" id="syBtn" type="button" hidden>🔄 Auf mehreren Geräten spielen</button><button class="sm saveBtn" id="fsizeBtn" type="button">🔠 Schrift: normal</button><button class="sm saveBtn" id="stimmeBtn" type="button">🗣 Stimme wechseln</button><button class="sm" id="reset" type="button" style="color:#7a3b12;border-color:#c8642a;margin-left:8px">Neu anfangen</button>
 <small>Nur ein Spiel: Die Merkmale sind stark vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen.</small>
@@ -682,9 +689,9 @@ const T={
  kiefer:{n:'Kiefernhang',cov:['moos','busch','laub'],ic:'<rect x="-3" y="-4" width="6" height="26" fill="#a0522d"/><ellipse cy="-12" rx="22" ry="12" fill="#4f7a5a"/>'},
  totholz:{n:'Umgestürzter Stamm',cov:['moos','laub','stumpf'],ic:'<rect x="-24" y="-6" width="48" height="14" rx="7" fill="#7a5636"/><ellipse cx="24" cy="1" rx="5" ry="7" fill="#d9b483"/>'},
  stumpf:{n:'Alter Baumstumpf',cov:['moos','laub','farn'],ic:'<rect x="-14" y="-6" width="28" height="22" fill="#7a4e2b"/><ellipse cy="-6" rx="14" ry="5" fill="#d9b483"/>'},
- moosfels:{n:'Bemooster Felsen',cov:['moos','moos','farn'],ic:'<path d="M-24 16 Q-22 -14 0 -16 Q22 -14 24 16Z" fill="#8a8f94"/><path d="M-18 -6 Q0 -20 18 -6 Q0 -12 -18 -6Z" fill="#6a9a3a"/>'},
+ moosfels:{n:'Bemooster Felsen',cov:['moos','steine','farn'],ic:'<path d="M-24 16 Q-22 -14 0 -16 Q22 -14 24 16Z" fill="#8a8f94"/><path d="M-18 -6 Q0 -20 18 -6 Q0 -12 -18 -6Z" fill="#6a9a3a"/>'},
  bach:{n:'Am Bachufer',cov:['farn','moos','busch'],ic:'<path d="M-24 -6 q8 -8 16 0 t16 0 t16 0 M-24 8 q8 -8 16 0 t16 0 t16 0" stroke="#3f8fb8" stroke-width="5" fill="none"/>'},
- lichtung:{n:'Sonnige Lichtung',cov:['busch','farn','moos','laub'],ic:'<circle r="10" fill="#f2c94c"/><path d="M0 -22v8M0 14v8M-22 0h8M14 0h8" stroke="#f2c94c" stroke-width="4"/>'},
+ lichtung:{n:'Sonnige Lichtung',cov:['busch','farn','moos','laub','steine'],ic:'<circle r="10" fill="#f2c94c"/><path d="M0 -22v8M0 14v8M-22 0h8M14 0h8" stroke="#f2c94c" stroke-width="4"/>'},
  birken:{n:'Birkenhain',cov:['laub','farn','moos'],ic:'<rect x="-15" y="-24" width="9" height="46" fill="#fff" stroke="#999" stroke-width="2"/><rect x="6" y="-20" width="9" height="42" fill="#fff" stroke="#999" stroke-width="2"/><path d="M-15 -10h9M-15 4h6M6 -6h9M6 8h6" stroke="#222" stroke-width="3"/>'},
  farn:{n:'Farnfeld',cov:['farn','farn','moos','laub'],ic:'<path d="M0 20 Q-4 0 -18 -14 M0 20 Q0 -4 0 -22 M0 20 Q4 0 18 -14" stroke="#3b7a2a" stroke-width="6" fill="none" stroke-linecap="round"/>'}
 };
@@ -737,8 +744,8 @@ const sea=()=>[1,1,2,2,2,3,3,3,0,0,0,1][mon()];
 const MD={"0":{"i":"img/karte-01-januar.jpg","p":[[188,108],[212,148],[220,196],[244,244],[276,276],[324,292],[372,300],[420,300],[460,276],[492,236],[524,204],[564,172],[612,164],[660,180],[692,212],[708,260],[740,292],[788,316],[836,316],[884,292],[924,260],[964,236],[1012,220],[1060,220],[1100,252],[1116,300],[1132,348],[1172,380],[1220,404],[1268,420],[1276,468],[1284,516],[1292,564],[1268,604],[1220,620],[1172,604],[1132,572],[1084,556],[1036,572],[988,588],[940,580],[908,548],[860,524],[812,532],[780,564],[748,596],[700,604],[652,580],[604,564],[556,564],[516,532],[492,492],[444,476],[396,476],[348,476],[300,500],[292,548],[260,580],[236,628],[228,676],[260,716],[300,740],[348,748],[396,748],[444,756],[492,756],[540,748],[588,748],[628,772],[660,812],[684,860],[724,884],[772,876],[804,844],[844,820],[892,812],[940,836],[972,876],[1004,908],[1052,924],[1100,924],[1140,900],[1188,892],[1236,892],[1276,924],[1316,956],[1356,980],[1404,980],[1452,980],[1500,980],[1532,988]],"f":[["moosfels",600,220],["birken",840,140],["altebuche",1260,280],["bach",290,520],["totholz",560,640],["stumpf",570,790],["kiefer",1000,760],["fichten",460,470],["fichten",1300,520]],"g":[["fichten",200,330],["lichtung",760,470],["fichten",1150,840],["kiefer",1420,860],["fichten",330,720],["lichtung",920,210]]},"1":{"i":"img/karte-02-februar.jpg","p":[[124,108],[172,108],[212,132],[204,180],[172,220],[164,268],[180,316],[228,340],[276,348],[324,348],[372,340],[420,340],[468,364],[500,404],[532,436],[580,428],[628,404],[644,356],[684,332],[732,324],[772,348],[820,364],[868,364],[916,364],[956,340],[988,308],[1020,276],[1060,252],[1108,252],[1156,268],[1180,308],[1188,356],[1204,404],[1212,452],[1188,492],[1140,508],[1092,516],[1052,540],[1020,572],[1004,620],[1004,668],[1020,716],[1052,748],[1092,772],[1140,772],[1188,764],[1236,748],[1284,748],[1324,780],[1340,828],[1348,876],[1372,924],[1412,948],[1460,956],[1508,956],[1532,972]],"f":[["altebuche",300,230],["birken",220,640],["moosfels",470,780],["totholz",800,780],["bach",1250,430],["fichten",1120,610],["stumpf",1250,800],["altebuche",900,200],["lichtung",640,560]],"g":[["altebuche",420,420],["altebuche",1000,480],["lichtung",1450,200],["fichten",100,480],["altebuche",650,920],["altebuche",1460,640]]},"2":{"i":"img/karte-03-maerz.jpg","p":[[124,108],[172,92],[212,124],[212,172],[244,212],[292,228],[340,236],[388,236],[436,220],[476,196],[524,180],[572,180],[604,212],[636,252],[644,300],[644,348],[612,388],[572,412],[532,436],[500,468],[492,516],[524,556],[572,556],[620,540],[668,548],[700,580],[740,604],[788,612],[836,596],[876,564],[916,540],[964,532],[1012,556],[1044,588],[1052,636],[1020,676],[980,700],[932,700],[884,692],[836,692],[796,716],[748,724],[708,756],[676,796],[628,820],[580,828],[532,820],[492,796],[476,748],[436,724],[388,716],[348,748],[324,788],[340,836],[380,860],[428,868],[476,884],[516,908],[556,932],[604,940],[652,940],[700,916],[748,924],[796,940],[844,940],[884,916],[916,884],[948,852],[988,828],[1028,804],[1076,788],[1124,788],[1156,820],[1172,868],[1188,916],[1220,948],[1268,964],[1316,964],[1364,948],[1412,940],[1460,940],[1508,956],[1532,972]],"f":[["bach",520,560],["moosfels",410,770],["birken",800,760],["totholz",1020,850],["stumpf",1280,900],["fichten",1200,620],["altebuche",760,440],["lichtung",400,140],["bach",920,640]],"g":[["altebuche",1300,220],["fichten",700,180],["altebuche",200,420],["fichten",1440,600],["altebuche",560,960],["altebuche",1000,300]]},"3":{"i":"img/karte-04-april.jpg","p":[[124,108],[172,108],[212,132],[196,180],[172,220],[140,252],[124,300],[140,348],[172,380],[212,404],[260,412],[308,420],[356,412],[404,412],[444,444],[460,492],[500,516],[548,524],[596,508],[628,468],[660,436],[692,404],[732,380],[780,372],[828,372],[868,404],[876,452],[876,500],[908,540],[956,556],[1004,580],[1028,620],[996,652],[948,660],[900,684],[868,724],[852,772],[828,812],[804,852],[844,876],[892,876],[940,884],[988,892],[1036,892],[1076,860],[1108,820],[1140,788],[1180,764],[1228,756],[1276,756],[1316,788],[1348,828],[1364,876],[1388,916],[1420,948],[1468,964],[1516,972],[1532,980]],"f":[["altebuche",300,260],["birken",520,360],["bach",1060,400],["moosfels",340,650],["stumpf",760,760],["fichten",960,700],["lichtung",1260,820],["farn",500,580],["altebuche",680,240]],"g":[["altebuche",1400,200],["altebuche",150,500],["altebuche",600,900],["lichtung",1100,600],["altebuche",1450,520],["fichten",200,850]]},"4":{"i":"img/karte-05-mai.jpg","p":[[180,116],[220,140],[236,188],[252,236],[284,268],[332,284],[380,300],[428,300],[476,300],[524,300],[556,332],[572,380],[580,428],[588,476],[564,516],[596,548],[644,532],[692,532],[740,556],[780,580],[820,604],[844,644],[860,692],[844,740],[812,772],[796,820],[812,868],[852,900],[900,908],[948,908],[996,908],[1044,884],[1076,852],[1100,804],[1116,756],[1148,724],[1196,700],[1244,700],[1284,724],[1316,756],[1332,804],[1340,852],[1340,900],[1372,940],[1420,956],[1468,956],[1516,956],[1532,964]],"f":[["bach",730,560],["altebuche",420,150],["birken",640,330],["kiefer",1320,420],["fichten",1240,170],["lichtung",960,780],["farn",640,880],["moosfels",1250,740],["totholz",1170,880]],"g":[["bach",330,500],["birken",1120,580],["altebuche",100,700],["fichten",880,250],["altebuche",1450,600],["altebuche",480,700]]},"5":{"i":"img/karte-06-juni.jpg","p":[[124,108],[148,148],[196,148],[236,180],[268,220],[284,268],[316,300],[356,324],[404,332],[444,356],[444,404],[444,452],[404,476],[364,508],[332,540],[308,580],[284,628],[276,676],[292,724],[340,732],[388,716],[436,692],[484,684],[532,684],[580,708],[620,732],[660,756],[708,772],[756,772],[804,764],[852,740],[900,716],[932,684],[964,644],[988,604],[1020,564],[1060,532],[1108,516],[1156,508],[1204,508],[1244,532],[1276,564],[1292,612],[1292,660],[1268,700],[1236,732],[1212,772],[1212,820],[1236,860],[1276,892],[1324,908],[1372,924],[1404,924]],"f":[["birken",230,420],["bach",290,660],["totholz",470,760],["moosfels",790,820],["farn",1040,880],["lichtung",1080,600],["kiefer",870,170],["fichten",1250,170],["altebuche",480,110]],"g":[["lichtung",560,470],["lichtung",940,380],["lichtung",1400,420],["altebuche",1450,720],["birken",140,900],["altebuche",660,280]]},"6":{"i":"img/karte-07-juli.jpg","p":[[124,108],[172,116],[220,140],[220,188],[244,228],[284,260],[332,268],[380,268],[428,252],[460,212],[492,172],[524,140],[564,116],[612,108],[652,140],[668,188],[676,236],[684,284],[716,324],[756,348],[804,356],[852,356],[900,356],[948,356],[996,380],[1020,420],[1004,468],[964,492],[916,508],[868,508],[820,508],[772,508],[724,508],[676,508],[628,524],[580,540],[532,556],[484,580],[444,612],[404,644],[372,676],[356,724],[396,756],[444,764],[492,764],[540,764],[588,772],[636,780],[684,788],[732,788],[764,756],[796,724],[828,684],[868,652],[916,636],[964,636],[996,668],[1028,708],[1052,756],[1076,796],[1116,820],[1164,828],[1204,804],[1252,788],[1300,780],[1348,796],[1388,828],[1412,868],[1444,900],[1492,924],[1532,940]],"f":[["kiefer",360,140],["bach",1200,380],["birken",220,480],["moosfels",570,600],["totholz",490,830],["stumpf",1030,840],["lichtung",1300,780],["kiefer",900,420],["farn",100,880]],"g":[["kiefer",700,520],["fichten",1400,150],["kiefer",760,100],["kiefer",150,700],["kiefer",1010,600],["kiefer",1450,560]]},"7":{"i":"img/karte-08-august.jpg","p":[[124,108],[172,108],[220,124],[228,172],[228,220],[260,260],[300,284],[348,292],[396,292],[444,292],[492,276],[524,244],[556,204],[596,180],[644,180],[692,204],[700,252],[700,300],[732,340],[780,348],[828,348],[868,316],[916,300],[964,308],[996,340],[1020,380],[1020,428],[1004,476],[988,524],[964,572],[916,580],[868,580],[820,572],[772,556],[724,556],[676,564],[636,596],[604,628],[588,676],[612,724],[660,748],[708,756],[748,788],[764,836],[788,884],[820,916],[868,924],[916,932],[964,916],[1004,884],[1044,860],[1092,844],[1140,844],[1180,876],[1212,916],[1252,940],[1300,956],[1348,956],[1396,956],[1444,948],[1492,948],[1532,956]],"f":[["altebuche",380,140],["bach",1000,470],["stumpf",300,400],["stumpf",660,640],["birken",860,700],["totholz",1040,790],["lichtung",1360,770],["fichten",1000,170],["farn",200,620]],"g":[["altebuche",1360,200],["fichten",640,320],["altebuche",1450,480],["farn",400,900],["altebuche",150,950],["farn",800,950]]},"8":{"i":"img/karte-09-september.jpg","p":[[124,108],[172,108],[212,132],[204,180],[204,228],[244,204],[276,172],[316,148],[364,148],[412,148],[452,180],[476,220],[500,260],[500,308],[500,356],[484,404],[452,444],[404,468],[356,468],[308,444],[260,436],[212,436],[180,468],[156,508],[148,556],[148,604],[180,636],[220,660],[268,660],[316,660],[364,676],[404,708],[404,756],[380,796],[340,828],[372,860],[420,852],[460,828],[492,796],[516,748],[524,700],[516,652],[516,604],[540,556],[572,524],[620,508],[668,484],[716,468],[756,444],[788,412],[804,364],[820,316],[860,292],[908,292],[932,332],[940,380],[964,428],[1004,452],[1052,460],[1100,460],[1148,476],[1180,508],[1188,556],[1164,596],[1116,596],[1068,596],[1020,588],[972,588],[932,620],[916,668],[916,716],[940,756],[988,772],[1036,756],[1076,732],[1124,724],[1172,724],[1204,756],[1212,804],[1188,852],[1188,900],[1212,940],[1260,956],[1308,956],[1356,948],[1404,924],[1452,924],[1500,924],[1532,940]],"f":[["altebuche",360,280],["fichten",300,540],["moosfels",310,730],["bach",660,480],["birken",980,160],["totholz",1220,460],["stumpf",1030,640],["farn",1090,820],["lichtung",1360,800]],"g":[["fichten",740,100],["fichten",1300,620],["altebuche",500,880],["fichten",1440,200],["fichten",100,880],["altebuche",820,700]]},"10":{"i":"img/karte-11-november.jpg","p":[[116,108],[164,92],[204,116],[220,164],[244,212],[284,236],[332,244],[380,220],[420,188],[460,164],[508,156],[556,156],[596,180],[620,220],[612,268],[588,308],[572,356],[596,396],[636,420],[668,452],[692,500],[716,548],[740,596],[780,628],[820,652],[868,660],[916,652],[956,628],[1004,628],[1052,652],[1084,684],[1060,724],[1012,724],[964,724],[916,748],[884,780],[860,820],[844,868],[812,900],[836,940],[876,916],[924,908],[972,908],[1020,924],[1068,932],[1116,932],[1156,908],[1188,876],[1236,860],[1284,868],[1324,900],[1364,932],[1412,948],[1460,948],[1508,948],[1532,956]],"f":[["altebuche",760,240],["totholz",400,360],["moosfels",560,450],["bach",680,560],["lichtung",900,590],["totholz",430,770],["stumpf",620,850],["fichten",1040,800],["fichten",160,600]],"g":[["altebuche",1120,540],["fichten",1380,120],["altebuche",1450,800],["altebuche",300,950],["altebuche",1300,350],["altebuche",850,950]]},"11":{"i":"img/karte-12-dezember.jpg","p":[[188,108],[228,132],[236,180],[212,220],[220,268],[252,308],[300,316],[348,300],[396,292],[444,292],[492,308],[540,300],[580,268],[620,236],[668,236],[716,252],[756,276],[804,292],[852,292],[900,292],[948,300],[980,340],[1004,388],[1036,420],[1084,436],[1116,468],[1100,516],[1068,556],[1028,588],[980,604],[932,612],[884,612],[836,604],[796,580],[772,540],[756,492],[716,468],[668,484],[644,524],[636,572],[612,612],[572,644],[524,652],[476,652],[428,660],[380,668],[340,700],[324,748],[348,796],[396,812],[444,804],[484,780],[532,756],[580,756],[620,780],[652,812],[700,828],[748,828],[780,788],[788,740],[828,708],[876,708],[916,732],[932,780],[932,828],[956,868],[996,892],[1044,892],[1084,860],[1116,820],[1156,788],[1204,780],[1244,812],[1252,860],[1268,908],[1308,932],[1356,932],[1404,924],[1452,924],[1500,924],[1532,940]],"f":[["moosfels",840,220],["birken",1100,180],["bach",400,520],["farn",420,740],["stumpf",860,760],["totholz",580,830],["kiefer",880,460],["kiefer",480,160],["lichtung",1040,740]],"g":[["kiefer",1380,200],["kiefer",1300,500],["birken",100,760],["kiefer",1450,780],["kiefer",650,350],["kiefer",200,330]]}};
 // Alte Spielstände ohne mo behalten die Karte der Jahreszeit
 const mapMo=()=>st.map&&st.map.mo!=null?st.map.mo:-1;
-const mapImg=()=>MD[mapMo()]?MD[mapMo()].i:MAPIMG[sea()];
-const useMap=(m=mapMo())=>{const d=MD[m];if(d){PATH=d.p;FIX=d.f.map(([t,x,y])=>({t,x,y}));GEN=d.g.map(([t,x,y])=>({t,x,y}));const e=[...d.p].reverse().find(q=>q[0]<=1450&&q[1]<=990)||d.p[d.p.length-1];START={x:e[0]/MW,y:e[1]/MH}}else{PATH=PATH0;FIX=FIX0;GEN=GEN0;START=START0}};
+const mapImg=()=>st.ort==='wiese'?wieseBild(mon()):MD[mapMo()]?MD[mapMo()].i:MAPIMG[sea()];
+const useMap=(m=mapMo())=>{if(st&&st.ort==='wiese'){PATH=WPATH;FIX=[];GEN=WGEN;START=WSTART;return}const d=MD[m];if(d){PATH=d.p;FIX=d.f.map(([t,x,y])=>({t,x,y}));GEN=d.g.map(([t,x,y])=>({t,x,y}));const e=[...d.p].reverse().find(q=>q[0]<=1450&&q[1]<=990)||d.p[d.p.length-1];START={x:e[0]/MW,y:e[1]/MH}}else{PATH=PATH0;FIX=FIX0;GEN=GEN0;START=START0}};
 // Stufenweise Einführung: Im Wald gibt es nur freigeschaltete POIs der Naturkunde (Doppelgänger nur, wenn sie selbst POI sind)
 const blick=()=>wbSt().lv>=1;// Scharfer Blick ab Naturkunde-Stufe 2
 const poiOn=p=>(WB.poi[p].ab||1)<=wbOpenSt();
@@ -749,7 +756,7 @@ const angelOn=()=>katOn('bach');
 const isM=k=>SP[k]&&!SP[k].poison&&!SP[k].h&&!SP[k].fi&&!SP[k].pr;
 const isH=k=>SP[k]&&SP[k].h;
 const growingH=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return v.h&&!v.twin&&v.s.includes(se)&&P.has(k)})};
-const growing=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&(!v.mo||v.mo.includes(mon()))&&P.has(k)})};
+const growing=se=>{const P=poiK();return Object.keys(SP).filter(k=>{const v=SP[k];return !v.h&&!v.twin&&!v.poison&&!v.prot&&v.s.includes(se)&&inMo(k)&&P.has(k)})};
 const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const streamX=y=>.5+.17*Math.sin(y*6.3+.8);
 
@@ -757,43 +764,45 @@ const streamX=y=>.5+.17*Math.sin(y*6.3+.8);
 // Wissen ist kostbar: pro Art und Waldstück bringen höchstens 2 Stück Wissen
 const WCAP=2,capN=(k,c)=>{if(!st.wk||st.wk.l!==st.lvl)st.wk={l:st.lvl,n:{}};const u=Math.max(0,Math.min(c,WCAP-(st.wk.n[k]||0)));st.wk.n[k]=(st.wk.n[k]||0)+u;return u};
 const genMap=()=>{useMap(mon());
-  const a=area(),se=sea(),places=[],gen=shuffle([...a.gen]);
+  const a=area(),se=sea(),places=[],wi=st.ort==='wiese',gen=shuffle(wi?[...WIESE_T]:[...a.gen]);
   FIX.forEach(f=>places.push({t:f.t,x:f.x/MW,y:f.y/MH,spots:[]}));
-  GEN.slice(0,2+fl('reh')+(st.stage>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:f.t||gen[i%gen.length],x:f.x/MW,y:f.y/MH,spots:[]}));
+  shuffle([...GEN]).slice(0,(wi?5:2)+fl('reh')+(st.stage>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:f.t||gen[i%gen.length],x:(f.x+(R()*2-1)*28)/MW,y:(f.y+(R()*2-1)*24)/MH,spots:[]}));
   // Die Krause Glucke braucht eine Kiefer: hat die Monatskarte keine, wird eine der freien Stellen zur Kiefer
-  if(SP.glucke.mo.includes(mon())&&poiOk('glucke')&&!places.some(p=>p.t==='kiefer')){const g=places.slice(FIX.length);(g.find(p=>p.t==='fichten')||g[0]).t='kiefer'}
+  if(!wi&&SP.glucke.mo.includes(mon())&&poiOk('glucke')&&!places.some(p=>p.t==='kiefer')){const g=places.slice(FIX.length);(g.find(p=>p.t==='fichten')||g[0]).t='kiefer'}
   places.forEach(p=>{p.cov=T[p.t].cov.concat(fl('salamander')&&(p.t==='bach'||p.t==='farn')?['moos']:[])});
   const cap=places.map(p=>p.cov.length);
   const slots=[];places.forEach((p,i)=>{for(let j=0;j<cap[i];j++)slots.push(null)});
   const fill=places.map(()=>[]);
-  const put=(it,pref)=>{let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
+  const put=(it,pref)=>{if(wi)pref=WHAB[it]||null;let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
     if(HAB[it]&&HAB[it].nur){if(c.length)fill[rnd(c)].push(it);return}
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);
     if(isM(it)){const n=i=>fill[i].filter(isM).length,frei=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]),min=Math.min(...frei.map(n)),pas=c.filter(i=>n(i)===min);c=pas.length?pas:frei.filter(i=>n(i)===min)}
     if(c.length)fill[rnd(c)].push(it)};
-  const avail=growing(se),goods=6+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
+  const avail=growing(se).filter(ortOk),goods=6+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
   const rare=avail.filter(k=>SP[k].need);
-  if(avail.length)for(let i=0;i<Math.max(goods,places.length);i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)&&poiOk(t)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
-  if((se===0||se===3)&&poiOk('flieg')){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&poiOk('krempl')&&R()<.5)put('krempl',HAB.krempl.p)}
-  {const pz=Object.keys(SP).filter(k=>SP[k].poison&&!SP[k].h&&k!=='flieg'&&k!=='krempl'&&SP[k].s.includes(se)&&HAB[k]&&poiOk(k));if(pz.length&&R()<.45){const k=rnd(pz);put(k,HAB[k].p)}}
+  if(avail.length)for(let i=0;i<Math.max(goods,places.length);i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)&&poiOk(t)&&inMo(t)&&ortOk(t)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
+  if((se===0||se===3)&&poiOk('flieg')&&inMo('flieg')&&ortOk('flieg')){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&poiOk('krempl')&&R()<.5)put('krempl',HAB.krempl.p)}
+  {const pz=Object.keys(SP).filter(k=>SP[k].poison&&!SP[k].h&&k!=='flieg'&&k!=='krempl'&&SP[k].s.includes(se)&&HAB[k]&&poiOk(k)&&inMo(k)&&ortOk(k));if(pz.length&&R()<.45){const k=rnd(pz);put(k,HAB[k].p)}}
   // POIs, die selbst ein Doppelgänger sind (z. B. Grüner Knollenblätterpilz), wachsen auch ohne ihr Vorbild
-  {const P=poiK();[...P].filter(k=>SP[k]&&SP[k].twin&&!P.has(SP[k].twin)&&SP[k].s.includes(se)&&HAB[k]).forEach(k=>{if(R()<.5)put(k,HAB[k].p)})}
-  const availH=growingH(se),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
-  for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
-  if(st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
-  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
+  {const P=poiK();[...P].filter(k=>SP[k]&&SP[k].twin&&!P.has(SP[k].twin)&&SP[k].s.includes(se)&&HAB[k]&&inMo(k)&&ortOk(k)).forEach(k=>{if(R()<.5)put(k,HAB[k].p)})}
+  const availH=growingH(se).filter(ortOk),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
+  for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t)&&ortOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
+  if(st.ort!=='wiese'&&st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
+  const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&ortOk(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
-  const da=(st.lure||[]).filter(k=>tierZeit(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=da;st.lure=(st.lure||[]).filter(k=>!tierZeit(k));
+  const da=(st.lure||[]).filter(k=>tierZeit(k)&&ortOk(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=da;st.lure=(st.lure||[]).filter(k=>!da.includes(k));
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   if(!surp.includes('kiste')&&(fl('marder')>=2||fl('marder')&&R()<.5))surp.push('kiste');
-  const PREF={frosch:['bach','farn'],salamander:['bach','farn','moosfels'],hoernchen:['altebuche','kiefer','fichten'],specht:['totholz','altebuche','birken'],dachs:['altebuche','kiefer'],frischling:['altebuche','lichtung'],reh:['lichtung','birken'],eule:['fichten','altebuche'],igel:['altebuche','lichtung','farn']};
+  if(!wi&&PK.has('salamander')&&[2,3,4,8,9].includes(mon())&&!surp.includes('salamander')&&R()<.5)surp.push('salamander');
+  const PREF={frosch:['bach','farn'],salamander:['bach','farn','moosfels','totholz','stumpf'],hoernchen:['altebuche','kiefer','fichten'],specht:['totholz','altebuche','birken'],dachs:['altebuche','kiefer'],frischling:['altebuche','lichtung'],reh:['lichtung','birken'],eule:['fichten','altebuche'],igel:['altebuche','lichtung','farn']};
   surp.forEach(k=>put(k,PREF[k]||PREF2[k]||null));
   const STATT=['stein','parasol','bovist','hexen','rotkappe','birken','maron','champ','taeub','flieg'];
   const peekP=(blick()?.6:.35)+(fl('eule')?.15:0);
   places.forEach((p,i)=>{const items=shuffle([...fill[i],...Array(cap[i]-fill[i].length).fill('')]);
+    p.cov=p.cov.slice();items.forEach((it,j)=>{if(REPT.includes(it))p.cov[j]='steine'});p.pos=streu(cap[i],photo(p.t,se)&&PPOS[p.t]);
     p.spots=items.map((it,j)=>{const v=SP[it];let cv=p.cov[j];if(se===1&&(cv==='laub'||cv==='farn'))cv='schnee';
       const bare=it==='trueffel'?false:v&&v.h?!!v.vis:v&&v.tree?R()<.5:isM(it)?R()<(STATT.includes(it)?.35:.2):it==='flieg'?R()<.6:false;
-      return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:rnd(se===0?EMPTY:EMPTY.filter(x=>!/Eichel|Buchecker/.test(x))),leaf:!it&&R()<.2?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t)&&PK.has(b)))||null:null}})});
+      return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:leerFund(bare?'gras':cv,p.t),leaf:!it&&(cv==='laub'||cv==='schnee')&&!bare&&R()<.3?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t)&&PK.has(b)))||null:null}})});
   const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se)&&poiK().has(k))).slice(0,3),birds=[];
   for(const k of bk){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&places.some(o=>dist(o,q)<.11));birds.push({k,x:q.x,y:q.y,done:0})}
   const trees=[];
@@ -803,8 +812,8 @@ const genMap=()=>{useMap(mon());
   const hid=[];places.forEach((p,i)=>p.spots.forEach((s,j)=>{if(isM(s.it)&&s.it!=='trueffel')hid.push([i,j,s.cv&&!s.peek])}));
   const pick=hid.filter(h=>h[2]).length?hid.filter(h=>h[2]):hid;
   st.mark=fl('eule')>=2&&pick.length?rnd(pick).slice(0,2):null;
-  st.gift=null;if(fl('hoernchen')>=2&&avail.length){st.gift=rnd(avail);st.basket.push(st.gift)}
-  st.map={mo:MD[mon()]?mon():-1,places,trees,order,birds,fix:2,angel:mkAngel(places),kt:mkKT(places),stein:mkStein(places)};st.pos={...START};save()};
+  st.gift=null;if(!wi&&fl('hoernchen')>=2&&avail.length){st.gift=rnd(avail);st.basket.push(st.gift)}
+  st.map={mo:wi?mon():MD[mon()]?mon():-1,lvl:st.lvl,places,trees,order,birds,fix:2,angel:wi?null:mkAngel(places),kt:mkKT(places),stein:wi?null:mkStein(places)};st.pos={...START};save()};
 
 // ---------- Karte zeichnen ----------
 const LEAF={0:['#c8642a','#e0a030','#9a8a2a','#b5521d','#d98a2b'],1:['#9a8a7a','#a89888','#8a7a6a'],2:['#7fb446','#8cc152','#a5d06a','#6aa03a'],3:['#4f7d2a','#5f8f36','#3f6b22','#6a9a3a']};
@@ -827,7 +836,7 @@ const drawMap=()=>{useMap();size();const a=area(),se=sea(),M=st.map;
   if(a.eve)s+=`<rect width="${MW}" height="${MH}" fill="#e0805a" opacity=".2" style="mix-blend-mode:multiply"/>`;
   // Hütte
   const hx=X(HUT),hy=Y(HUT);
-  s+=`<g class="pl" data-hut="1" tabindex="0" role="button" aria-label="Haus im Wald"><circle cx="${hx}" cy="${hy}" r="${80*MK}" fill="#fff" opacity="0"/><g transform="translate(${Math.max(hx,96*MK)} ${hy+60*MK}) scale(${MK})"><rect x="-90" y="0" width="180" height="44" rx="22" fill="#fbf1dc" stroke="#7a5030" stroke-width="4"/><text x="0" y="30" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="26" fill="#7a3b12">Haus im Wald</text></g></g>`;
+  s+=`<g class="pl" data-hut="1" tabindex="0" role="button" aria-label="${st.ort==='wiese'?'Zum Hof':'Haus im Wald'}"><circle cx="${hx}" cy="${hy}" r="${80*MK}" fill="#fff" opacity="0"/><g transform="translate(${Math.max(hx,96*MK)} ${hy+60*MK}) scale(${MK})"><rect x="-90" y="0" width="180" height="44" rx="22" fill="#fbf1dc" stroke="#7a5030" stroke-width="4"/><text x="0" y="30" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="26" fill="#7a3b12">${st.ort==='wiese'?'Zum Hof':'Haus im Wald'}</text></g></g>`;
   // Fundstellen als Stecknadeln
   s+=M.places.map((p,i)=>{const done=p.spots.every(q=>q.open),left=p.spots.some(q=>isM(q.it)&&!q.open),my=-74;
     const smell=st.stage>=4&&left?`<g class="smell" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"><path d="M-16 ${my-50} q-8 -12 0 -24 t0 -24"/><path d="M16 ${my-50} q-8 -12 0 -24 t0 -24"/></g>`:'';
@@ -846,7 +855,7 @@ const drawMap=()=>{useMap();size();const a=area(),se=sea(),M=st.map;
   if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${M.angel.used<castsMax()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
-  $('map').innerHTML=s;hud()};
+  $('map').innerHTML=s;navZeig();hud()};
 
 // ---------- Laufen auf der Karte ----------
 const nearP=p=>{let b=0,bd=1e9;PATH.forEach((q,i)=>{const d=Math.hypot(q[0]-p.x*MW,q[1]-p.y*MH);if(d<bd){bd=d;b=i}});return b};
@@ -874,17 +883,17 @@ $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)
   if(g.dataset&&g.dataset.kt!=null){openKT(+g.dataset.kt);return}
   if(g.dataset&&g.dataset.stein){walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);return}
   if(g.dataset&&g.dataset.cy){cyGo(g.dataset.cy);return}
-  if(g.dataset&&g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);
+  if(g.dataset&&g.dataset.hut){if(st.ort==='wiese')showHof();else walk({x:HUT.x+.03,y:HUT.y+.02},openHut)}
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.cy)cyGo(g.dataset.cy);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut)walk({x:HUT.x+.03,y:HUT.y+.02},openHut);else goPlace(+g.dataset.p)});
+  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.cy)cyGo(g.dataset.cy);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut){if(st.ort==='wiese')showHof();else walk({x:HUT.x+.03,y:HUT.y+.02},openHut)}else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
 const PPOS={bach:{3:[[9,86],[24,76],[36,92]],4:[[8,88],[22,76],[36,92],[12,66]],5:[[7,90],[20,76],[34,92],[11,64],[44,82]]}};
-const photo=(t,se)=>SCN[se]?`img/${SCN[se]}/${t}.jpg`:t==='lichtung'&&se!==1?'img/lichtung.jpg':null;
-const sceneSvg=t=>{const a=area(),se=sea(),win=se===1;let g=SE[se].g||a.g;const sky=SE[se].sky&&!a.eve?SE[se].sky:a.sky;
+const photo=(t,se)=>T[t]&&T[t].wiese?null:SCN[se]?`img/${SCN[se]}/${t}.jpg`:t==='lichtung'&&se!==1?'img/lichtung.jpg':null;
+const sceneSvg=t=>{if(T[t].wiese)return wieseSzene(t);const a=area(),se=sea(),win=se===1;let g=SE[se].g||a.g;const sky=SE[se].sky&&!a.eve?SE[se].sky:a.sky;
   const ph=photo(t,se);if(ph)return `<svg viewBox="0 0 800 600" preserveAspectRatio="${t==='bach'?'xMinYMax':'xMidYMid'} slice"><image href="${ph}" x="${t==='bach'?0:-133}" y="0" width="1066" height="600" preserveAspectRatio="xMidYMid slice"/>${SCN[se]?'':se===0?'<rect width="800" height="600" fill="#d9822a" opacity=".16" style="mix-blend-mode:multiply"/>':''}${area().eve?'<rect width="800" height="600" fill="#e0805a" opacity=".15" style="mix-blend-mode:multiply"/>':''}</svg>`;
   if(!win&&t==='kiefer')g=['#b89a62','#8a7044'];if(!win&&t==='fichten')g=['#6b5233','#4a3820'];
   let s=`<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="scS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><linearGradient id="scG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g[0]}"/><stop offset="1" stop-color="${g[1]}"/></linearGradient></defs><rect width="800" height="600" fill="url(#scS)"/>`;
@@ -915,21 +924,22 @@ const sceneSvg=t=>{const a=area(),se=sea(),win=se===1;let g=SE[se].g||a.g;const 
 const openScene=i=>{cur=i;const p=st.map.places[i];$('sceneBg').innerHTML=sceneSvg(p.t);$('sceneTitle').textContent=T[p.t].n;
   $('scene').style.display='block';drawSpots();
   const left=p.spots.filter(q=>!q.open).length;
-  say(left?`<b>${T[p.t].n}.</b> Tipp Laub, Moos und Farn an, um darunter nachzusehen.`:`<b>${T[p.t].n}.</b> Hier hast du schon alles durchsucht.`)};
-const drawSpots=()=>{const p=st.map.places[cur],sc=$('scene'),W=sc.clientWidth,H=sc.clientHeight,z=Math.min(H*.27,W*.27,190),pos=(photo(p.t,sea())&&PPOS[p.t]||POS)[p.spots.length];
+  say(left?`<b>${T[p.t].n}.</b> Tipp die Verstecke an, um darunter nachzusehen.`:`<b>${T[p.t].n}.</b> Hier hast du schon alles durchsucht.`)};
+const drawSpots=()=>{const p=st.map.places[cur],sc=$('scene'),W=sc.clientWidth,H=sc.clientHeight,z=Math.min(H*.27,W*.27,190),pos=p.pos||(photo(p.t,sea())&&PPOS[p.t]||POS)[p.spots.length];
   $('sceneSpots').innerHTML=p.spots.map((s,j)=>{const [px,py]=pos[j],zz=z*(.8+(py-70)/60);
     const cls=['spot',!s.open&&fl('schnecke')>=2&&SP[s.it]&&SP[s.it].twin?'slime':'',s.cv?'':'bare',!s.cv&&!s.open&&['stein','parasol','bovist','hexen','rotkappe','birken','maron','champ','taeub','flieg'].includes(s.it)?'big':'',s.it?'':'nil',s.peek?'peek':'',s.open?'open':'',s.open&&(s.it&&!s.stay||s.weg)?'taken':''].join(' ');
     const mk=st.mark&&st.mark[0]===cur&&st.mark[1]===j&&!s.open?`<span class="sf">${S.feather}</span>`:'';
-    return `<button class="${cls}" type="button" data-s="${j}" style="left:${px/100*W-zz/2}px;top:${py/100*H-zz*.92}px;width:${zz}px;height:${zz}px;z-index:${py}" aria-label="${s.open?'schon nachgesehen':'Hier nachsehen'}">${mk}${s.cv?`<span class="cv">${S[s.cv]}</span>`:''}<span class="it">${s.it?wS(s.it):(s.leaf?`<span style="display:block;width:100%;height:100%;${sea()===0?'filter:sepia(.7) saturate(2.4) hue-rotate(-25deg)':''}">${S['b_'+s.leaf]}</span>`:S[EIC[s.e]]||'')}</span></button>`}).join('')};
+    return `<button class="${cls}" type="button" data-s="${j}" style="left:${px/100*W-zz/2}px;top:${py/100*H-zz*.92}px;width:${zz}px;height:${zz}px;z-index:${py}" aria-label="${s.open?'schon nachgesehen':'Hier nachsehen'}">${mk}${s.cv?`<span class="cv">${S[s.cv]}</span>`:''}<span class="it">${s.it?wS(s.it):(s.leaf?`<span style="display:block;width:100%;height:100%;${laubF(s.leaf)}">${S['b_'+s.leaf]}</span>`:S[EIC[s.e]]||'')}</span></button>`}).join('')};
 const wS=k=>k==='glucke'?`<svg viewBox="0 0 80 80">${MOTIV('glucke_kiefer')}</svg>`:S[k];
 const closeScene=()=>{$('scene').style.display='none';cur=-1;drawMap();
-  const l=leftHere();say(l?`Noch ${l} ${l===1?'Pilz':'Pilze'} in diesem Waldstück. Wohin geht es als Nächstes?`:'Alle Pilze gefunden! Bring deinen Korb nach Hause zu <b>deiner Oma</b>.')};
+  const l=leftHere();say(l?`Noch ${l} ${l===1?'Pilz':'Pilze'} ${ortN()}. Wohin geht es als Nächstes?`:'Alle Pilze gefunden! Bring deinen Korb nach Hause zu <b>deiner Oma</b>.')};
 $('back').addEventListener('click',closeScene);
 $('sceneSpots').addEventListener('click',e=>{const b=e.target.closest('.spot');if(b)reveal(cur,+b.dataset.s)});
 
 const allSpots=()=>st.map.places.flatMap(p=>p.spots);
 const leftHere=()=>allSpots().filter(s=>isM(s.it)&&!s.open).length;
-const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Im Fundbuch gibt es jetzt Wissen „Für Kenner“.':ti===3?' Im Fundbuch gibt es jetzt Wissen „Für Experten“.':''}${GESCH[ti]?` Deine Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie im Fundbuch unter „Geschichten“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
+const salInfo=()=>{const m=mon();return (m>=2&&m<=4?' Im Frühling ist bei mildem Regen Hochbetrieb: Die Weibchen setzen jetzt ihre Larven in kühle Waldbäche.':m>=8&&m<=10?' Im Herbst ist er nach Regen noch einmal viel unterwegs, bevor er Winterruhe hält.':' Am ehesten siehst du ihn nachts und bei Regen.')+' Nur schauen, nicht anfassen. Danach die Schuhe abbürsten, damit die Salamanderpest nicht mitreist. Kranke oder tote Tiere fotografieren und melden.'};
+const hud=()=>{$('sc').textContent=st.score;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Du weißt jetzt so viel wie ein Kenner.':ti===3?' Du weißt jetzt so viel wie ein Experte.':''}${GESCH[ti]?` Deine Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie in der Guten Stube bei „Opa erzählt“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
 const say=(html,icon)=>{$('mi').innerHTML=icon?S[icon]:'';$('mt').innerHTML=html;const m=$('msg');m.classList.remove('hide');clearTimeout(msgT);
   msgT=setTimeout(()=>m.classList.add('hide'),Math.min(8000,2500+m.textContent.length*40))};
@@ -955,9 +965,11 @@ const reveal=(pi,j,chain)=>{const p=st.map.places[pi],s=p.spots[j],b=document.qu
   else if(SURP[it]){const neu=!st.book[it],f0=SK[it]?fl(it):0,fed=(st.lured||[]).includes(it);st.book[it]=(st.book[it]||0)+1;st.fp=st.fp||{};st.fp[it]=(st.fp[it]||0)+(fed?(fl('wildkatze')>=2?5:3):1)+(fl('wildkatze')&&it!=='wildkatze'?1:0);if(fed)st.lured=st.lured.filter(x=>x!==it);st.score+=SURP[it].p||0;
     const f1=SK[it]?fl(it):0,up=f1>f0?SK[it][f1-1]:null;
     tune(up||it==='gold'||it==='kiste'?[660,880,1100,1320]:[660,880,990]);
-        say(SURP[it].t+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu im Fundbuch!</b>':'')+(fed?` Das Tier frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it,{zu:()=>{b.classList.add('taken');if(up)cele(S[it],up.n,`${SURP[it].n}: ${f1===1?'Ihr seid jetzt Freunde!':'Ihr seid jetzt beste Freunde!'} ${'★'.repeat(f1)}`,`Neue Hilfe: ${up.t}`)}})}
-  else if(s.leaf){beep(700,.1,'triangle');say(`Ein ${/fichte|kiefer|laerche|tanne|douglasie/.test(s.leaf)?'Zweig':'Blatt'}! Von welchem Baum ist es?`,null,{zu:()=>openLeaf(s.leaf)})}
-  else{beep(330,.08);b.classList.add('wig');let t=s.e,sammeln=/Eichel|Buchecker/.test(t)||/Regenwurm/.test(t)&&angelOn(),nx=null;
+        say(SURP[it].t+(it==='salamander'?salInfo():'')+(up?` <b>Ihr seid jetzt ${f1===1?'Freunde':'beste Freunde'}! Neue Hilfe: ${up.n}.</b> ${up.t}`:neu?' <b>Neu entdeckt!</b>':'')+(fed?` Das Tier frisst dein Futter: <b>+${fl('wildkatze')>=2?5:3} Freundschaft</b>.`:'')+(!neu&&SK[it]&&f1<2?` Freundschaft: ${st.fp[it]} von ${FR[f1]}.`:''),it,{zu:()=>{b.classList.add('taken');if(up)cele(S[it],up.n,`${SURP[it].n}: ${f1===1?'Ihr seid jetzt Freunde!':'Ihr seid jetzt beste Freunde!'} ${'★'.repeat(f1)}`,`Neue Hilfe: ${up.t}`)}})}
+  else if(s.leaf){beep(700,.1,'triangle');openLeaf(s.leaf)}
+  else{beep(330,.08);b.classList.add('wig');let t=s.e,sammeln=/Eichel|Buchecker|Kiefernzapfen/.test(t)||/Regenwurm/.test(t)&&angelOn(),nx=null;
+    if(/Kiefernzapfen/.test(t)){st.zapfen=(st.zapfen||0)+1;t=`Ein Kiefernzapfen! Du steckst ihn ein (du hast ${st.zapfen}). An Opas Werkbank auf dem Hof wird etwas daraus.`}
+    if(/Eine Feder/.test(t))t='Eine Feder. Anschauen ja, mitnehmen nein: Federn wilder Vögel darf man nicht sammeln. Zum Basteln gibt es Federn von Opas Hühnern auf dem Hof.';
     if(/Eichel/.test(t)){st.basket.push('eichl');t='Eine Eichel! Sie kommt in deinen Korb. Roh ist sie giftig, aber gewässert und geröstet wird daraus Eichelkaffee.'}
     if(/Bucheckern/.test(t)){st.basket.push('bueckr','bueckr');t='Ein paar Bucheckern! Zwei kommen in deinen Korb. Roh sollte man nur wenige essen, geröstet schmecken sie nussig.'}
     if(/Regenwurm/.test(t)&&angelOn()){st.wurm=(st.wurm||0)+1;t='Ein Regenwurm! Du nimmst ihn vorsichtig als Köder für die Angel mit: <b>+1 Wurm</b>.'}
@@ -1139,7 +1151,8 @@ const wbDotQ=()=>{const w=wbSt();if(w.lv>=7)return false;if(wbReady())return st.
 const wbWegHtml=()=>{const w=wbSt();return `<div class="ruf">${w.lv?`<img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt="">`:''}<div><b>Dein Titel in der Naturkunde: ${wbTitel()}</b><span>${w.lv} von 7 Stufen bestanden${w.lv<7?` · als Nächstes: <b>${w.lv+1}. ${wbN(w.lv)}</b> (${WEG[w.lv][2]})`:' · Du hast den ganzen Weg geschafft!'}</span><div class="bar"><i style="width:${w.lv/7*100}%"></i></div></div></div>`};
 const wbBookHtml=()=>{const w=wbSt();
   if(wbV&&WB.poi[wbV]){const p=WB.poi[wbV],f=wbFound(wbV),o=wbOpenSt();w.rd[wbV]=Math.max(w.rd[wbV]||0,o);
-    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh">${wbImg(wbV)}<div><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}</div></div>`
+    const bk=p.k.find(k=>BV[k]&&AUFN[k]);
+    return `<div class="wbb"><button class="go alt" type="button" data-wbback="1">← Zurück zur Naturkunde</button><div class="wbh wbhD">${wbImg(wbV)}<div class="wbT2"><h3>${p.n}</h3>${p.lat?`<i>${p.lat}</i>`:''}${bk?`<br><button class="sm hoer" type="button" data-play="${bk}">🔊 Stimme anhören</button><br><small>Aufnahme: ${AUFN[bk]}, xeno-canto.org</small>`:''}</div>${kurzHtml(wbV)}</div>`
      +detHtml(wbV)+(f?'':`<p class="hint">Im Wald hast du diese Art noch nicht gefunden. Lesen kannst du trotzdem schon.</p>`)
      +p.s.slice(0,o+1).map((L,i)=>{const s=i+1,on=s<=o;
        return `<div class="wbs ${on?'':'locked'}"><b>Stufe ${s} · ${wbN(i)}</b> <span class="hn">· ${WEG[i][2]}</span>`
@@ -1148,10 +1161,10 @@ const wbBookHtml=()=>{const w=wbSt();
      +`<p class="hint">${sprueche(SPR_OMA,1)}</p></div>`}
   const all=Object.keys(WB.poi).filter(poiOn),nf=all.filter(wbFound).length;
   return `<div class="lgrp wbl"><h3><img class="bookic" src="img/motive/wissensbuch.webp" alt=""> Naturkunde <span class="hn">${nf} von ${all.length} Arten gefunden</span></h3>`+wbWegHtml()
-   +`<p class="hint">Für jede Art gibt es <b>7 Stufen</b> mit je 3 Fakten. Stufe 1 kannst du bei allen Arten sofort lesen. Die nächste Stufe wird frei, wenn du bei deiner Oma unter <b>Quiz</b> das Stufen-Quiz bestanden hast und sie mit deinem Wissen öffnest. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst. </p><p class="hint"><b>So nennt dich deine Oma:</b></p>${anrHtml('wb')}`
+   +`<p class="hint">Für jede Art gibt es <b>7 Stufen</b> mit je 3 Fakten. Stufe 1 kannst du bei allen Arten sofort lesen. Die nächste Stufe wird frei, wenn du bei deiner Oma unter <b>Quiz</b> das Stufen-Quiz bestanden hast und sie mit deinem Wissen öffnest. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst. </p>`
    +WB.kat.filter(([id])=>katOn(id)).map(([id,n,ps])=>{ps=ps.filter(poiOn);const fn=ps.filter(wbFound).length,neu=ps.some(wbNew);
      return `<details class="wbk"${neu?' open':''}><summary><b>${n}</b> <span class="hn">${fn} von ${ps.length} gefunden${w.et[id]?' · Etappe bestanden ✓':''}</span>${neu?'<b class="tdot rel" aria-label="neu"></b>':''}</summary><div class="wbg">`
-      +ps.map(p=>{const f=wbFound(p);return `<button class="wbp" type="button" data-wbk="${p}">${wbImg(p)}<span>${WB.poi[p].n}</span><small>${f?'✓ gefunden · ':''}Stufe ${wbOpenSt()} offen</small>${wbNew(p)?'<b class="tdot" aria-label="neu"></b>':''}</button>`}).join('')+'</div></details>'}).join('')+'</div>'};
+      +ps.map(p=>{const f=wbFound(p);return `<button class="wbp" type="button" data-wbk="${p}">${wbImg(p)}<span>${WB.poi[p].n}</span><small>${f?'✓ gefunden · ':''}Stufe ${wbOpenSt()} offen</small>${wbNew(p)?'<b class="tdot" aria-label="neu"></b>':''}</button>`}).join('')+'</div></details>'}).join('')+faehigHtml()+'</div>'};
 // Stufen-Quiz in Etappen (eine pro Kategorie). Bestanden ab 80 %, danach Nachprüfung der falschen Antworten.
 const wbPerm=()=>shuffle([0,1,2]);
 const wbItem=c=>c.ph==='nach'?c.bad[0]:c.L[c.n];
@@ -1187,7 +1200,7 @@ const wbQuizHtml=()=>{const w=wbSt();if(w.cur&&w.cur.L&&w.cur.L.length>WBR){w.cu
      +`<div class="wbh">${wbImg(it.p)}<p><b>${p.n}:</b> ${x.f}</p></div><div class="wqo">${it.o.map((a,j)=>`<button class="go ${done?(a===0?'ok':j===c.pick?'bad':'alt'):'alt'}" type="button" data-wba="${j}" ${done?'disabled':''}>${x.o[a]}</button>`).join('')}</div>`
      +(done?`<p class="wqr"><b>${c.r?'Richtig!':'Leider nicht.'}</b> ${x.t}${zgB('wb:'+it.p,`s${it.s||c.s}f${it.i+1}`)}</p><button class="go" type="button" data-wbn="1">Weiter</button>`:'')+`</div>`}
   let msg='';if(c){const kn=(WB.kat.find(k=>k[0]===c.kat)||[,''])[1];
-    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Für diese Runde brauchst du ${Math.ceil(c.L.length*WBP)}. Frühere Runden bleiben geschafft. Lies in der Naturkunde unter <b>Lernen</b> nach und versuch es dann noch einmal.</p>`;
+    if(c.ph==='fail')msg=`<p class="wqr"><b>Etappe ${kn}: ${c.ok} von ${c.L.length} richtig.</b> Für diese Runde brauchst du ${Math.ceil(c.L.length*WBP)}. Frühere Runden bleiben geschafft. Lies in der Naturkunde in der <b>Naturkunde</b> nach und versuch es dann noch einmal.</p>`;
     if(c.ph==='runde'&&katOn(c.kat)&&!w.et[c.kat]){const r=wbRunden(c.kat);msg=`<p class="wqr"><b>Runde geschafft!</b> Noch ${Math.ceil(r.o/WBR)} ${r.o>WBR?'Runden':'Runde'} in der Etappe ${kn}.</p><button class="go" type="button" data-wbet="${c.kat}">Weiter mit Runde ${r.akt}</button>`}
     if(c.ph==='done'||c.ph==='bereit')msg=`<p class="wqr"><b>Etappe ${kn} bestanden! +2 Punkte.</b></p>`;
     if(c.ph==='stufe')msg=`<img class="urk" src="img/motive/${w.lv===4?'walz':'urkunde'}.webp" alt=""><p class="wqr"><img class="badge" src="img/motive/${BADGE[w.lv-1]}.webp" alt=""><b>Herzlichen Glückwunsch, ${ANR()}! Du hast die Stufe ${w.lv} bestanden. Du erhältst den Titel: ${wbN(w.lv-1)}${w.lv===7?' in der':' der'} Naturkunde. Hier ist dein Abzeichen.</b> +${WBS} Punkte. ${w.lv<7?`In der Naturkunde steht jetzt das Wissen der Stufe ${w.lv+1}: ${WEG[w.lv][2]}.`:'Du kennst jetzt alle 7 Stufen.'}</p>`}
@@ -1279,7 +1292,7 @@ const buchClick=e=>{const t=e.target;let b;
     renderHut();bTop();return true}
   return false};
 const KUECHE=0;// Küche erscheint erst mit dem Kochbuch
-const HT=[['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Lernen','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
+const HT=[['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Naturkunde','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
 // Roter Punkt am Reiter: dort gibt es gerade etwas Neues zu tun
 const nxStage=(L,cur)=>cur<L.length?L[cur]:null;
 const learnGroups=()=>[['Pilzkunde',STAGES,st.stage,'data-learn'],['Kräuterwissen',HSTAGES,st.hstage||0,'data-hlearn'],['Kochkunst',CSTAGES,st.cstage||0,'data-clearn'],...(ANGEL?[['Gewässerkunde',GSTAGES,st.gstage||0,'data-glearn']]:[])];
@@ -1312,7 +1325,7 @@ const RAUM_VON=k=>({kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'m
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
  stube:{n:'Gute Stube',bild:[['oma_sitzend',105,8,262,3],['opa',772,8,285,3],['henkelkorb',300,88,100,5],['wissensbuch',428,92,84,5],['teetasse_honig',540,94,60,5],['hauskatze',672,2,92,5]],
-  s:[['quiz','Quiz bei Oma',48,128,[10,122,165,258],[118,128]],['korb','Korb zeigen',244,308,[244,200,115,150],[336,222]],['lernen','Lernen',398,308,[390,215,80,135],[450,222]],['gesch','Opa erzählt',690,70,[690,70,135,270],[790,116]],['tiere','Tiere am Fenster',150,62,[176,50,130,145],[276,70]]]},
+  s:[['quiz','Quiz bei Oma',48,128,[10,122,165,258],[118,128]],['korb','Korb zeigen',244,308,[244,200,115,150],[336,222]],['lernen','Naturkunde',398,308,[390,215,80,135],[450,222]],['gesch','Opa erzählt',690,70,[690,70,135,270],[790,116]],['tiere','Tiere am Fenster',150,62,[176,50,130,145],[276,70]]]},
  kueche:{n:'Küche',bild:[['oma_kocht',650,138,188],['buch_kochbuch',775,126,78,5],['kraeuterquark',574,128,56,5]],s:[['kueche','Am Herd kochen',52,190,[40,140,235,210],[200,152]],['kueche','Kochbuch',724,272,[724,180,95,135],[800,192]]]},
  vorrat:{n:'Vorratskammer',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['vorrat','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
  kraeuter:{n:'Kräuterapotheke',bild:[['oma_kraeuter',215,6,268,3],['buch_heilkunde',560,126,70,5]],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',484,274,[480,190,130,125],[570,198]]]},
@@ -1322,7 +1335,7 @@ const RAUM_TABS={stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
 const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
-const raumNav=()=>`<div class="rnav">${Object.keys(RAUM).filter(raumOk).map(k=>`<button class="rtab" type="button" data-raum="${k}" aria-pressed="${hr===k}">${RAUM[k].n}${hr!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}${hr==='stube'?`<button class="rtab rweit" id="nextBtn" type="button">Weiter: ${AREAS[(st.lvl+1)%AREAS.length].n}</button>`:''}<button class="rtab rmap" id="hutClose" type="button">Zurück zur Karte</button></div>`;
+const raumNav=()=>navHtml(hr,{id:1});
 const raumFit=()=>{const e=$('raumB');if(e)e.style.transform=`translate(-50%,-50%) scale(${Math.min($('hutC').clientWidth/844,$('hutC').clientHeight/390)})`};
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
 const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
@@ -1331,7 +1344,7 @@ const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
   const txt=talk||(tabT!=='korb'?{lernen:'',quiz:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Kräuterstube. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
-  const fuss=l?`In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
+  const fuss=l?`${st.ort==='wiese'?'Auf der Wiese':'Im Wald'} stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
   $('hutC').style.backgroundImage=htab?`url(img/raeume/${hr}.webp)`:'';
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
     $('hutC').innerHTML=raumNav()+`<img class="rblur" src="img/raeume/${hr}.webp" alt=""><div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<small class="rfuss">${fuss}</small></div>`;
@@ -1933,7 +1946,7 @@ $('hutC').addEventListener('click',e=>{
   save();hud();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});
   if(fin)cele(S.lady,'Kenner der Verwechslungen',`Alle ${VQA().length} Stempel gesammelt`,`Du unterscheidest jetzt auch Tiere, die sich zum Verwechseln ähnlich sehen. Im Wald-Quiz bringt jede richtige Antwort ab jetzt <b>+3 Wissen</b>. <b>+${VQP} Punkte</b>.`)});
 // Insekten auf der Karte und der morsche Ast
-const mkKT=pl=>{const se=sea();if(se===1)return[];const ks=shuffle(Object.keys(KT).filter(k=>(KT[k].g==='i'||!AST)&&(KT[k].s||[0,2,3]).includes(se)&&poiK().has(k))).slice(0,2),out=[];
+const mkKT=pl=>{const se=sea();if(se===1)return[];const ks=shuffle(Object.keys(KT).filter(k=>(KT[k].g==='i'||!AST)&&(KT[k].s||[0,2,3]).includes(se)&&poiK().has(k)&&ortOk(k))).slice(0,2),out=[];
   for(const k of ks){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&pl.some(o=>dist(o,q)<.11));out.push({k,x:q.x,y:q.y,done:0})}return out};
 const AST=0;// Morscher Ast: erscheint erst, wenn seine Tiere eingeführt sind
 const mkStein=pl=>{if(!AST)return null;const c=pl.filter(p=>['totholz','stumpf','moosfels','altebuche'].includes(p.t)),b=c.length?rnd(c):rnd(pl);return{x:Math.max(.05,b.x-.07),y:Math.min(.95,b.y+.03),used:0}};
@@ -1951,7 +1964,7 @@ const openKT=i=>{const b=st.map.kt&&st.map.kt[i];if(!b||b.done)return;kq={t:'ins
 const openStein=()=>{const s=st.map.stein;if(!s||s.used)return;const W=Object.keys(KT).filter(k=>KT[k].g==='b');
   kq={t:'stein',ph:'intro',list:shuffle(W).slice(0,3),i:0,ok:0};renderKQ();$('quizP').style.display='grid'};
 const kqAnswer=g=>{const q=kq,k=q.k,ok=g===k,v=KT[k];if(q.t==='ins')st.map.kt[q.i].done=1;
-  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu im Fundbuch!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${wdu(k)}</p>`}
+  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu entdeckt!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${wdu(k)}</p>`}
   else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. ${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${wdu(k)}</p>`}
   save();hud();renderKQ()};
 const closeKQ=()=>{$('quizP').style.display='none';kq=null;drawMap()};
@@ -1964,7 +1977,7 @@ $('quizC').addEventListener('click',e=>{if(!kq)return;const a=e.target.closest('
 // Beobachtungen an der Angelstelle
 const angelObs=()=>{const se=sea(),ks=['biber','fischotter','graureiher',...(se===3?['prachtlibelle']:[])],k=rnd(ks);
   let neu;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1}
-  if(neu)st.know+=1;save();hud();return `<span class="aobs">${S[k]}<span>Während du wartest: ${(KT[k]||SURP[k]).t.replace(/ \+\d\.$/,'')}${neu?' <b>Neu im Fundbuch! +1 Wissen</b>':''}</span></span>`};
+  if(neu)st.know+=1;save();hud();return `<span class="aobs">${S[k]}<span>Während du wartest: ${(KT[k]||SURP[k]).t.replace(/ \+\d\.$/,'')}${neu?' <b>Neu in den Einstellungen! +1 Wissen</b>':''}</span></span>`};
 const wxHtml=k=>{const x=WX[k];if(!x)return'';const ti=tIdx();
   return (ti>=2?`<span class="wx"><b>Für Kenner:</b> ${x[0]}${zgB(k,'kenner')}</span>`:`<span class="wx lock">🔒 Mehr Wissen ab Titel ${TITLES[2].n}</span>`)+(ti>=3?`<span class="wx"><b>Für Experten:</b> <em>${x[1]}</em>. ${x[2]}${zgB(k,'experte')}</span>`:ti>=2?`<span class="wx lock">🔒 Expertenwissen ab Titel ${TITLES[3].n}</span>`:'')};
 const GAR={pfanne:{b:'Wenden!',t:'Die Pfanne brutzelt. Tippe auf <b>Wenden!</b>, wenn der Zeiger im grünen Feld ist.'},topf:{b:'Umrühren!',t:'Der Topf blubbert. Tippe auf <b>Umrühren!</b>, wenn der Zeiger im grünen Feld ist.'},ofen:{b:'Nachsehen!',t:'Der Ofen ist heiß. Tippe auf <b>Nachsehen!</b>, wenn der Zeiger im grünen Feld ist.'},schale:{b:'Mischen!',t:'Alles kommt in die Schale. Tippe auf <b>Mischen!</b>, wenn der Zeiger im grünen Feld ist.'}};
@@ -2040,7 +2053,7 @@ const openLeaf=k=>{qz={t:'leaf',k,res:null,o:opts(k,Object.keys(BAUM))};renderQu
 const wOf=k=>WIS[k]||(BV[k]&&BV[k].w)||null;
 const wdu=k=>{const w=WIS[k];if(!w)return'';const i=Math.floor(Math.random()*w.length);return w[i]+zgB(k,'w'+(i+1))};
 const wList=(w,k)=>w?`<ul class="wiss">${w.map((x,i)=>`<li>${x}${k?zgB(k,'w'+(i+1)):''}</li>`).join('')}</ul>`:'';
-const renderQuiz=()=>{const q=qz,bird=q.t==='bird',nm=bird?BV:BAUM,img=bird?bImg(q.k):S['b_'+q.k],show=!bird||q.seen||q.res;
+const renderQuiz=()=>{const q=qz,bird=q.t==='bird',nm=bird?BV:BAUM,img=bird?bImg(q.k):`<span style="display:block;width:100%;height:100%;${laubF(q.k)}">${S['b_'+q.k]}</span>`,show=!bird||q.seen||q.res;
   let h=`<h2>${bird?(q.res?BV[q.k].n:'Wer singt da?'):`Von welchem Baum ist ${/fichte|kiefer|laerche|tanne|douglasie/.test(q.k)?'dieser Zweig':'dieses Blatt'}?`}</h2><div class="qimg">${show?img:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#e8dcc0"/><text x="40" y="55" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="44" fill="#7a3b12">?</text></svg>'}</div><div class="qside">`;
   if(q.res)h+=`<div class="bubble">${q.res}${bird?wList(BV[q.k].w):''}</div><div class="acts"><button class="go" type="button" data-q="close">Weiter</button></div>`;
   else{h+=`<div class="qans">${q.o.map(k=>`<button class="go alt" type="button" data-ans="${k}">${nm[k].n}</button>`).join('')}</div>`;
@@ -2313,7 +2326,7 @@ const erzNew=()=>{const e=erzSt();return e.l!==st.lvl&&e.n<erzAll().length};
 let er=null;
 const erzBtnHtml=full=>{const e=erzSt(),A=erzAll();
   if(erzNew()){const x=A[e.n],g=ERZ[x.gi];return `<button class="erzBtn" type="button" data-erz="new"><i>📖</i><span><b>Deine Oma hat eine Geschichte für dich</b>${g.n} · Kapitel ${x.ci+1} von ${g.kap.length}: ${g.kap[x.ci].t}</span></button>`}
-  if(e.n>=A.length)return `<button class="erzBtn" type="button" data-erz="last"><i>📖</i><span><b>Alle Geschichten gelesen</b>Im Fundbuch unter Geschichten kannst du sie jederzeit noch einmal lesen.</span></button>`;
+  if(e.n>=A.length)return `<button class="erzBtn" type="button" data-erz="last"><i>📖</i><span><b>Alle Geschichten gelesen</b>Unter „Opa erzählt“ kannst du sie jederzeit noch einmal lesen.</span></button>`;
   const x=A[e.n-1];return x?`<button class="erzBtn" type="button" data-erz="last"><i>📖</i><span><b>Weiterlesen?</b>Das nächste Kapitel erzählt dir deine Oma im nächsten Waldstück. Hier kannst du das letzte noch einmal lesen.</span></button>`:''};
 const erzPara=t=>t.split(/\n\n+/).map(p=>`<p>${p}</p>`).join('');
 const renderErz=()=>{spkStop();const g=ERZ[er.gi],c=g.kap[er.ci],e=erzSt(),A=erzAll(),idx=A.findIndex(x=>x.gi===er.gi&&x.ci===er.ci);
@@ -2329,7 +2342,7 @@ const renderErz=()=>{spkStop();const g=ERZ[er.gi],c=g.kap[er.ci],e=erzSt(),A=erz
   $('erzC').innerHTML=`<div class="erzHd"><h2>${g.n}</h2><div class="erzDots">${g.kap.map((_,i)=>`<i class="${i<=er.ci?'on':''}"></i>`).join('')}</div></div><div class="erzBody">${img}${body}</div><div class="erzBar"><button class="go alt" type="button" data-en="close">Schließen</button>${spkBtn('#erzC .erzBody',1)}${!last&&!er.quiz&&!canNext?'<span class="erzHint">Wie geht es weiter? Das nächste Kapitel erzählt dir deine Oma im nächsten Waldstück.</span>':''}<div style="display:flex;gap:10px;flex-wrap:wrap">${nav}</div></div>`;
   $('erzC').querySelector('.erzBody').scrollTop=0};
 const openErz=(gi,ci)=>{er={gi,ci,quiz:false};renderErz();$('erzP').style.display='grid';tune([392,523,659])};
-const closeErz=()=>{$('erzP').style.display='none';er=null;if($('hutP').style.display==='grid')renderHut();else if($('book').style.display&&$('book').style.display!=='none'&&tab==='G')renderBook()};
+const closeErz=()=>{$('erzP').style.display='none';er=null;if($('hutP').style.display==='grid')renderHut();};
 $('erzC').addEventListener('click',ev=>{if(!er)return;const g=ERZ[er.gi],e=erzSt();
   const q=ev.target.closest('[data-eq]');if(q&&er.pick==null){er.pick=+q.dataset.eq;if(er.pick===g.q[er.qi].a){er.ok++;st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);save();hud();renderErz();return}
   const b=ev.target.closest('[data-en]');if(!b)return;const w=b.dataset.en;
@@ -2338,18 +2351,18 @@ $('erzC').addEventListener('click',ev=>{if(!er)return;const g=ERZ[er.gi],e=erzSt
   if(w==='next'){er.ci++;renderErz();return}
   if(w==='quiz'){Object.assign(er,{quiz:true,qi:0,pick:null,ok:0});renderErz();return}
   if(w==='qnext'){er.qi++;er.pick=null;renderErz();return}
-  if(w==='qend'){e.q[g.k]=er.ok;save();const ok=er.ok;closeErz();cele(S.lady,g.n,'Geschichte zu Ende gelesen',`Du hast ${ok} von ${g.q.length} Fragen richtig beantwortet und dafür <b>${ok*2} Wissen</b> bekommen. Im Fundbuch unter <b>Geschichten</b> kannst du sie jederzeit noch einmal lesen.`)}});
+  if(w==='qend'){e.q[g.k]=er.ok;save();const ok=er.ok;closeErz();cele(S.lady,g.n,'Geschichte zu Ende gelesen',`Du hast ${ok} von ${g.q.length} Fragen richtig beantwortet und dafür <b>${ok*2} Wissen</b> bekommen. Unter <b>Opa erzählt</b> kannst du sie jederzeit noch einmal lesen.`)}});
 const erzTake=()=>{const e=erzSt(),x=erzAll()[e.n];e.n++;e.l=st.lvl;st.know+=1;save();hud();openErz(x.gi,x.ci)};
 const erzBookHtml=()=>{const e=erzSt(),A=erzAll();
   return `<div class="erzList"><b>Erzählungen deiner Oma</b> · ${e.n} von ${A.length} Kapiteln gelesen<br>${ERZ.map((g,gi)=>{const r=A.filter((x,i)=>x.gi===gi&&i<e.n).length;return `<div>${g.n}: ${r?g.kap.slice(0,r).map((c,ci)=>`<button class="go alt" type="button" data-erzb="${gi}.${ci}">${ci+1}. ${c.t}</button>`).join(''):'<small>noch nicht erzählt</small>'}</div>`}).join('')}<small>Jedes Mal, wenn du in einem neuen Waldstück nach Hause zu deiner Oma kommst, erzählt sie dir ein neues Kapitel.</small></div>`};
 const openHut=()=>{lastRes=check();htab=null;hr='stube';rzu={};wqQ=null;vqQ=null;if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
 const newDem=()=>{st.dem={};[...Object.keys(REC),...Object.keys(SP)].forEach(k=>{st.dem[k]=+(0.8+R()*.55).toFixed(2)})};
-const nextArea=()=>{const before=sea();st.lvl++;genMap();newDem();drawMap();tune([523,659,784]);
+const nextArea=()=>{const before=sea();st.lvl++;st.maps={};genMap();newDem();drawMap();tune([523,659,784]);
   if(fl('hirsch')>=2)st.score+=3;
   let gard='';if(own('garten')){const g=growingH(sea()).filter(k=>!SP[k].prot);if(g.length){const k=rnd(g);st.vorrat[k]=(st.vorrat[k]||0)+1;gard=` Im Kräutergarten ist <b>${SP[k].n}</b> gewachsen.`}}
   const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');
   const gift=st.gift?` Das Eichhörnchen bringt dir etwas für den Korb: <b>${SP[st.gift].n}</b>.`:'';hud();
-  say(gard+(before!==se?`Es ist jetzt <b>${MON[mon()]}</b>, der <b>${SE[se].n}</b> beginnt. Jetzt wachsen: ${names}.`:`${where()} Hier wachsen ${leftHere()} Pilze. Wo würdest du zuerst suchen?`)+gift)};
+  say(gard+(before!==se?`Es ist jetzt <b>${MON[mon()]}</b>, der <b>${SE[se].n}</b> beginnt. Jetzt wachsen: ${names}.`:leftHere()?`${where()} Hier ${leftHere()===1?'wächst 1 Pilz':`wachsen ${leftHere()} Pilze`}. Wo würdest du zuerst suchen?`:`${where()} Pilze findest du gerade keine. Schau nach Holz, Zapfen und Tieren.`)+gift)};
 // ===== Anwendungen durchspielen: Zuschauen, Mitmachen, Aus dem Kopf =====
 let mu=null;
 const muImg=(k,was)=>mu.D.bilder[k]?`<img src="img/motive/${mu.D.bilder[k]}.webp" alt="${was}">`:'';
@@ -2399,11 +2412,12 @@ $('muC').addEventListener('click',e=>{const h=e.target.closest('[data-hg]');if(h
  muZeige()});
 $('hutC').addEventListener('click',e=>{
   if(!htab){const x=$('hutC').querySelector('.rtxt');if(x&&!x.contains(e.target)){x.remove();rzu[hr]=1}}// Klick daneben schließt die Begrüßung
-  if(e.target.closest('#hutClose')){$('hutP').style.display='none';drawMap();return}
-  if(e.target.id==='nextBtn'){$('hutP').style.display='none';nextArea();return}
-  const rm=e.target.closest('[data-raum]');if(rm){hr=rm.dataset.raum;htab=null;wbV=null;bx=null;renderHut();return}
+  if(e.target.closest('.rnav [data-ort],.rnav [data-monat],.rnav [data-set]'))return;
+  const rm=e.target.closest('[data-raum]');if(rm){hr=rm.dataset.raum;if(hr==='stube'&&st.basket.length){lastRes=check();delete rzu.stube}htab=null;wbV=null;bx=null;renderHut();return}
   if(e.target.closest('[data-rback]')){htab=null;wbV=null;bx=null;renderHut();return}
   const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;wbV=null;const nm=ht.getAttribute('aria-label')||ht.textContent,ziel={'Waren kaufen':'.kauf','Ausrüstung kaufen':'.laden'}[nm];if(ziel==='.kauf')kaufAuf=true;renderHut();if(ziel)$('hutC').querySelector(ziel)?.scrollIntoView({block:'start'});return}
+  const pl=e.target.closest('[data-play]');if(pl){playBird(pl.dataset.play);return}
+  const eg=e.target.closest('[data-erzb]');if(eg){const[gi,ci]=eg.dataset.erzb.split('.').map(Number);openErz(gi,ci);return}
   if(wbClick(e)||buchClick(e))return;
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
@@ -2474,13 +2488,13 @@ const castsMax=()=>3+((st.gstage||0)>=3?1:0)+(fl('eisvogel')>=2?1:0);
 const angelLeft=()=>castsMax()-(st.map.angel?st.map.angel.used:0);
 const anClear=()=>{if(an&&an.tm)an.tm.forEach(clearTimeout);if(an)an.tm=[]};
 const anT=(ms,f)=>an.tm.push(setTimeout(f,ms));
-const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="true"><ellipse cx="20" cy="62" rx="18" ry="4" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/><rect x="19" y="8" width="2" height="16" fill="#222"/><ellipse cx="20" cy="40" rx="8" ry="17" fill="#d6332a"/><path d="M12 42 a8 17 0 0 0 16 0z" fill="#fff"/></svg>';
+const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="true"><g fill="none" stroke="#fff" stroke-linecap="round"><ellipse cx="20" cy="56" rx="19" ry="4.5" stroke-width="1.2" opacity=".55"/><ellipse cx="20" cy="56" rx="12" ry="2.8" stroke-width="1" opacity=".8"/></g><ellipse cx="20" cy="69" rx="6" ry="9" fill="#7a2a20" opacity=".3"/><path d="M20 0 V10" stroke="#eee" stroke-width=".8"/><rect x="18.7" y="8" width="2.6" height="18" rx="1.3" fill="#3a2410"/><rect x="18.7" y="8" width="2.6" height="6" rx="1.3" fill="#f2b632"/><path d="M20 22 C30 27 31 40 28 48 Q24 57 20 57 Q16 57 12 48 C9 40 10 27 20 22Z" fill="#e8d3ac" stroke="#5a3416" stroke-width="1.4"/><path d="M20 22 C30 27 31 36 29.4 42 Q20 46 10.6 42 C9 36 10 27 20 22Z" fill="#d6332a" stroke="#5a3416" stroke-width="1.4"/><path d="M10.6 42 Q20 46 29.4 42 L29 46 Q20 50 11 46Z" fill="#fff"/><path d="M14 31 q1 -4 5 -6" stroke="#fff" stroke-width="2" fill="none" opacity=".8" stroke-linecap="round"/><path d="M20 57 v13" stroke="#cfd8df" stroke-width=".8"/></svg>';
 // Köder ohne passenden Fisch in diesem Waldstück wird nicht angezeigt
 const koederOk=kd=>Object.keys(FISCH).some(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(sea()))});
 const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
   const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&(st.gstage||0)>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
 const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
-  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${left>0?`<div class="kdrow">${Object.keys(KOEDER).filter(koederOk).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Waldstück. Welchen Köder nimmst du?`:'Für dieses Waldstück hast du alle Würfe gemacht. Im nächsten Waldstück kannst du wieder angeln.'}</p>${(st.wurm||0)<1?'<p class="hint">Deine Regenwürmer sind alle. Am <b>Kompost auf dem Hof</b> findest du neue.</p>':''}${left>0?`<div class="kdrow">${Object.keys(KOEDER).filter(koederOk).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
   else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${MON[mon()]}</b> (${SE[sea()].n}).${(st.gstage||0)>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
@@ -2518,24 +2532,7 @@ $('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest
 
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
-const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('tab'+x).setAttribute('aria-pressed',tab===x));
-  if(tab==='G'){const ti=tIdx();$('bookTxt').innerHTML=`Mit jedem neuen Ruf-Titel erzählt dir deine Oma ein Stück Waldwissen von früher. Du kennst <b>${Math.min(ti+1,GESCH.length)} von ${GESCH.length}</b> kurzen Geschichten. Dazu kommen die langen Erzählungen deiner Oma.`;
-    $('bookGrid').innerHTML=erzBookHtml()+GESCH.map((g,i)=>i<=ti?`<div class="story">${S.lady}<div><b>${g.n}</b><p>${g.t}</p></div></div>`:`<div class="story no">${S.lady}<div><b>Noch verschlossen</b><p>Diese Geschichte erzählt dir deine Oma ab dem Titel <b>${TITLES[i].n}</b> (${TITLES[i].p} Punkte).</p></div></div>`).join('');return}
-  if(tab==='I'){const ks=Object.keys(KT).filter(poiOk),K=st.kt||{},f=ks.filter(k=>K[k]).length;
-    $('bookTxt').innerHTML=`Du kennst <b>${f} von ${ks.length}</b> Kleintieren. Insekten siehst du auf der Karte, wenn es warm ist.${AST?' Unter dem <b>morschen Ast</b> wohnen die Tiere des Waldbodens. Leg ihn danach immer vorsichtig zurück.':''}`;
-    $('bookGrid').innerHTML=[['i','Insekten und Spinnen'],['b','Am Waldboden']].map(([g,n])=>`<h3 class="bkh">${n}</h3>`+ks.filter(k=>KT[k].g===g).map(k=>{const ok=K[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?KT[k].n:'Noch unbekannt'}</b><i>${ok?wList(WIS[k],k)+wxHtml(k)+` · ${ok}× gesehen${KT[k].prot?' · <b>geschützt</b>':''}`:g==='i'?'Zu sehen: '+seasonsTxt(KT[k]):'Wohnt am Waldboden'}</i></div>`}).join('')).join('');return}
-  if(tab==='W'){const F=st.fische||{},ks=Object.keys(FISCH).filter(k=>poiOk(k)&&(FISCH[k].kd.length||F[k])),f=ks.filter(k=>F[k]).length;
-    $('bookTxt').textContent=`Dein Fischbuch: ${f} von ${ks.length} Arten gefangen. Angeln kannst du an der Angelstelle am Bach. Die Regeln im Spiel sind vereinfacht: In echt gelten je nach Bundesland eigene Regeln, und du brauchst einen Angelschein.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const ok=F[k];return `<div class="${ok?'':'no'}">${S[k]}<b>${ok?SP[k].n:'Noch unbekannt'}</b><i>${ok?SP[k].f+zgB(k,'info')+wList(WIS[k],k)+wxHtml(k)+regel(k)+` · ${ok}× gefangen`:'Köder: '+FISCH[k].kd.map(x=>KOEDER[x].n).join(', ')}</i></div>`}).join('');return}
-  if(tab==='B'){const ks=Object.keys(BAUM).filter(poiOk),f=ks.filter(k=>st.trees[k]).length;
-    $('bookTxt').textContent=`Dein Herbarium: ${f} von ${ks.length} Bäumen erkannt. Blätter und Zweige findest du in leeren Verstecken.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const v=BAUM[k],ok=st.trees[k],pz=Object.keys(TP).filter(m=>TP[m].includes(k)).map(m=>SP[m].n);
-      return `<div class="${ok?'':'no'}">${S['b_'+k]}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+zgB('baum:'+k,'info'):''}${ok&&pz.length?`<br>Partnerpilze: ${pz.join(', ')}`:''}</i></div>`}).join('');return}
-  if(tab==='V'){const ks=Object.keys(BV).filter(poiOk),f=ks.filter(k=>st.birds[k]).length;
-    $('bookTxt').textContent=`Dein Vogelbuch: ${f} von ${ks.length} Vögeln erkannt. Tipp auf der Karte auf die Noten, wenn ein Vogel singt.${f>=FERN?' Du hast ein Fernglas!':` Ab ${FERN} Vögeln bekommst du ein Fernglas.`}`;
-    $('bookGrid').innerHTML=ks.map(k=>{const v=BV[k],ok=st.birds[k];
-      return `<div class="${ok?'':'no'}">${bImg(k)}<b>${ok?v.n:'Noch unbekannt'}</b><i>${ok?v.f+zgB(k,'info')+wList(v.w,k)+wxHtml(k):''}${v.s.map(i=>SE[i].n).join(', ')}${ok?`<br><button class="sm" type="button" data-play="${k}" style="color:#7a3b12;border-color:#c8642a;margin-top:6px">Anhören</button><br><small>Aufnahme: ${AUFN[k]}</small>`:''}</i></div>`}).join('')+`<div class="credit"><b>Danke!</b><i>Die echten Vogelstimmen stammen von <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto.org</a> und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung (BY-NC-SA, BY-NC, BY-NC-ND). Aufgenommen haben sie: ${[...new Set(Object.values(AUFN))].join(', ')}. Für das Spiel wurden kurze Abschnitte ausgeschnitten.</i></div>`;return}
-  if(tab==='F'){const L=[],star=n=>'★'.repeat(n);
+const faehigHtml=()=>{const L=[],star=n=>'★'.repeat(n);
     if(blick())L.push({img:S.lady,n:'Scharfer Blick',t:'Hüte schauen öfter hervor, und du erkennst giftige Doppelgänger schon im Wald.',from:'Naturkunde Stufe 2'});
     Object.keys(SK).forEach(k=>{const f=fl(k);for(let j=0;j<f;j++)L.push({img:S[k],n:SK[k][j].n,t:SK[k][j].t,from:`Von ${SURP[k].n} · ${j?'beste Freunde':'Freunde'} <span class="stars">${star(j+1)}</span>`})});
     if(Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length>=FERN)L.push({img:S.eule,n:'Fernglas',t:'Auf der Karte siehst du Pfoten, wo sich Tiere verstecken.',from:`Für ${FERN} erkannte Vögel`});
@@ -2552,33 +2549,22 @@ const renderBook=()=>{['P','K','B','V','T','I','R','F','W','G'].forEach(x=>$('ta
     if(!blick())soon.push({img:S.lady,n:'Scharfer Blick',t:'Hüte schauen öfter hervor, und du erkennst giftige Doppelgänger schon im Wald.',from:'Öffne in der Naturkunde Stufe 2',soon:1});
     if(!(st.vq&&vqAll()))soon.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Verwechslungsquiz bei deiner Oma: ${st.vq?vqDone():0} von ${VQA().length} Stempeln`,soon:1});
     if(!natOn())soon.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`Noch ${NATN-(st.nat||0)} geschützte ${NATN-(st.nat||0)===1?'Pflanze':'Pflanzen'} stehen lassen`,soon:1});
-    $('bookTxt').innerHTML=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei deiner Oma dazu und freunde dich mit den Tieren im Wald an.';
-    $('bookGrid').innerHTML=L.map(o=>`<div class="fa">${o.img}<b>${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')+soon.map(o=>`<div class="fa soon">${o.img}<b>Bald: ${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('');return}
-  if(tab==='R'){const ks=Object.keys(REC),f=ks.filter(k=>st.cooked[k]).length;
-    $('bookTxt').innerHTML=`Du hast ${f} von ${ks.length} Rezepten gekocht. Gekocht wird im Haus im Wald unter „Küche“. Wie es in echt geht, steht im <a href="kochbuch.pdf" target="_blank">Kochbuch</a>.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const x=REC[k],c=st.cooked[k]||0;return `<div class="${c?'':'no'}">${S.topf}<b>${x.n}</b><i>${(x.lv||0)>(st.cstage||0)?`Ab ${CSTAGES[x.lv-1].n} · `:''}${needTxt(k)}${c?`<br>${x.t} · ${c}× gekocht · Bestes Ergebnis: <span class="stars">${'★'.repeat((st.ckStars||{})[k]||1)}</span>`:''}</i></div>`}).join('');return}
-  if(tab==='P'||tab==='K'){const ks=Object.keys(SP).filter(k=>(tab==='K'?SP[k].h:!SP[k].h&&!SP[k].fi&&!SP[k].pr)&&poiOk(k)),f=ks.filter(k=>st.species[k]).length;
-    $('bookTxt').textContent=tab==='K'?`Du kennst ${f} von ${ks.length} Kräutern und Früchten. Die Schilder zeigen: roh essbar, nur zubereitet essbar, ungenießbar, giftig oder geschützt.`:`Du kennst ${f} von ${ks.length} Pilzarten. Neue Arten trägt deine Oma ein, wenn sie deinen Korb prüft.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const v=SP[k],ok=st.species[k];
-      return `<div class="${ok?'':'no'} ${v.twin||v.poison?'bad':''}">${S[k]}<b>${ok?v.n:'Noch unbekannt'}</b>${ok&&v.h?catTag(v):''}<i>${ok?v.f+zgB(k,'info')+' ':''}Wächst ${HAB[k].t} · ${seasonsTxt(v)}${ok&&TP[k]?` · Partnerbäume: ${TP[k].map(t=>BAUM[t].n).join(', ')}`:''}${ok?wList(WIS[k],k)+wxHtml(k):''}</i></div>`}).join('')}
-  else{const ks=Object.keys(SURP).filter(k=>poiOk(k)||k==='gold'||k==='kiste'&&st.book[k]),f=ks.filter(k=>st.book[k]).length;
-    $('bookTxt').textContent=f===ks.length?'Du hast alle Tiere und Schätze gefunden. Toll!':`Du hast ${f} von ${ks.length} Tieren und Schätzen entdeckt. ${NACHT_ON?'Manche Tiere triffst du nur bei der Nachtwanderung. ':''}Jede Begegnung bringt 1 Freundschaftspunkt, mit ausgelegtem Futter 3. Ab ${FR[0]} seid ihr Freunde, ab ${FR[1]} beste Freunde.`;
-    $('bookGrid').innerHTML=ks.map(k=>{const c=st.book[k]||0,f=SK[k]?fl(k):0;
-      return `<div class="${c?'':'no'}">${S[k]}<b>${c?SURP[k].n:'Noch unbekannt'}</b>${c&&WIS[k]?`<i>${wList(WIS[k],k)}${wxHtml(k)}</i>`:''}${c?`<i>${c}× getroffen${SK[k]?` · Freundschaft ${(st.fp||{})[k]||0} <span class="stars">${'★'.repeat(f)}${'☆'.repeat(2-f)}</span>`:''}</i>`:''}${SK[k]?SK[k].map((x,j)=>`<span class="sk ${f>j?'on':''}">${f>j?'':`Ab ${FR[j]} Freundschaftspunkten: `}<b>${x.n}</b>: ${x.t}</span>`).join(''):''}</div>`}).join('')}};
-$('bookBtn').addEventListener('click',()=>{bookTabs();renderBook();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})});
-$('tabP').addEventListener('click',()=>{tab='P';renderBook()});
-$('tabT').addEventListener('click',()=>{tab='T';renderBook()});
-$('tabI').addEventListener('click',()=>{tab='I';renderBook()});
-$('tabK').addEventListener('click',()=>{tab='K';renderBook()});
-$('tabR').addEventListener('click',()=>{tab='R';renderBook()});
-$('tabF').addEventListener('click',()=>{tab='F';renderBook()});
-$('tabB').addEventListener('click',()=>{tab='B';renderBook()});
-$('tabV').addEventListener('click',()=>{tab='V';renderBook()});
-$('tabW').addEventListener('click',()=>{tab='W';renderBook()});
-$('tabG').addEventListener('click',()=>{tab='G';renderBook()});
-$('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-erzb]');if(!b)return;const [gi,ci]=b.dataset.erzb.split('.').map(Number);openErz(gi,ci)});
-const bookTabs=()=>{$('tabW').hidden=!(ANGEL&&angelOn());$('tabR').hidden=!KUECHE;$('tabI').hidden=!Object.keys(KT).some(poiOk)};
-$('bookGrid').addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)playBird(b.dataset.play)});
+    const txt=L.length?`Du hast schon <b>${L.length} ${L.length===1?'Fähigkeit':'Fähigkeiten'}</b>. Sie helfen dir jedes Mal, wenn du im Wald suchst.${soon.length?' Ganz unten siehst du, was du bald erreichen kannst.':''}`:'Noch keine Fähigkeiten. Lerne bei deiner Oma dazu und freunde dich mit den Tieren im Wald an.';
+    return `<details class="wbk"><summary><b>Deine Fähigkeiten</b></summary><p class="hint">${txt}</p><div class="grid faG">${L.map(o=>`<div class="fa">${o.img}<b>${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')+soon.map(o=>`<div class="fa soon">${o.img}<b>Bald: ${o.n}</b><i>${o.t}<br><span class="from">${o.from}</span></i></div>`).join('')}</div></details>`};
+const renderSet=()=>{$('setAnr').innerHTML=anrHtml('set');$('setSnd').textContent=$('snd').textContent;$('setFs').textContent=$('fsBtn').textContent;$('setFs').hidden=$('fsBtn').style.display==='none'};
+const openSet=()=>{renderSet();$('book').style.display='grid';$('book').firstChild.scrollTop=0;$('bookClose').focus({preventScroll:true})};
+$('bookBtn').addEventListener('click',openSet);
+$('book').addEventListener('click',e=>{const b=e.target.closest('[data-anr]');if(b){anrSet(+b.dataset.anr);renderSet();const n=$('setNm');if(n)n.focus();return}
+  if(e.target.id==='setSnd'){$('snd').click();renderSet()}else if(e.target.id==='setFs'){$('fsBtn').click();setTimeout(renderSet,400)}});
+$('book').addEventListener('input',e=>{if(e.target.id==='setNm'){wbSt().nm=e.target.value.trim();save()}});
+document.addEventListener('click',e=>{const t=e.target;let b;
+  if((b=t.closest('.rnav [data-ort]')))goOrt(b.dataset.ort);
+  else if(t.closest('.rnav [data-monat]'))monat();
+  else if(t.closest('.rnav [data-set]'))openSet();
+  else if((b=t.closest('#hofP [data-raum],#ortNav [data-raum]')))raumAuf(b.dataset.raum);
+  else if((b=t.closest('#hofP [data-hof]')))hofTun(b.dataset.hof);
+  else if((b=t.closest('[data-bau]')))basteln(b.dataset.bau)});
+$('hofP').addEventListener('keydown',e=>{const b=e.target.closest('[data-hof]');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();hofTun(b.dataset.hof)}});
 $('bookClose').addEventListener('click',()=>{$('book').style.display='none'});
 const fsEl=document.documentElement;
 $('fsBtn').addEventListener('click',async()=>{
@@ -2692,7 +2678,7 @@ const nachtAnswer=g=>{const q=nw.q,k=q.k,ok=g===k;nw.done.push(q.i);let neu=fals
   if(ok){nw.ok++;if(KT[k])neu=ktAdd(k);else{neu=!st.book[k];st.book[k]=(st.book[k]||0)+1;st.fp=st.fp||{};st.fp[k]=(st.fp[k]||0)+1;st.score+=SURP[k].p||0}
     st.score+=1;st.know+=1;tune([880,1100,1320])}else beep(260,.25,'square',200);
   const t=(KT[k]||SURP[k]).t.replace(/ \+\d\.$/,'');
-  q.res=(ok?`<b>Richtig! +1 Punkt, +1 Wissen.</b>${neu?' <b>Neu im Fundbuch!</b>':''} `:`<b>Leider nicht.</b> Das ist: <b>${nmOf(k)}</b>. `)+t+`<br><i class="wdu">Wusstest du? ${wdu(k)}</i>`;save();hud();renderNacht()};
+  q.res=(ok?`<b>Richtig! +1 Punkt, +1 Wissen.</b>${neu?' <b>Neu entdeckt!</b>':''} `:`<b>Leider nicht.</b> Das ist: <b>${nmOf(k)}</b>. `)+t+`<br><i class="wdu">Wusstest du? ${wdu(k)}</i>`;save();hud();renderNacht()};
 const nachtEnd=()=>{if(nw.ph==='end')return;nw.ph='end';nw.q=null;if(nw.done.length===nw.ks.length)st.know+=2;save();hud();tune([523,659,784]);renderNacht()};
 const closeNacht=()=>{$('nachtP').style.display='none';const n=nw;nw=null;drawMap();if(n)say(`Die Nachtwanderung ist vorbei. Du hast ${n.ok} ${n.ok===1?'Tier':'Tiere'} der Nacht richtig bestimmt. Gute Nacht, Wald!`)};
 $('nachtC').addEventListener('pointerdown',e=>{if(!nw||nw.ph!=='walk'||nw.q||nw.msg||e.target.closest('button'))return;const t=e.target.closest('[data-nt]');
@@ -2733,7 +2719,7 @@ const tpaSt=()=>cySt('tpa');
 const tpaDone=()=>!!(st.tpa&&st.tpa.n>0);
 const cyShow=id=>{const t=cySt(id),se=sea();if(!poiK().has(CY[id].fin))return false;return t.lvl!==st.lvl&&(CY[id].start.includes(se)||t.ph>0)};
 const mkCy=(pl,id)=>{const c=pl.filter(p=>CY[id].near.includes(p.t)),b=c.length?rnd(c):rnd(pl);return id==='frs'?{x:Math.max(.05,b.x-.07),y:Math.max(.06,b.y-.05)}:{x:Math.min(.95,b.x+.06),y:Math.max(.06,b.y-.05)}};
-const cyMap=M=>Object.keys(CY).map(id=>{const C=CY[id],key='cy_'+id;if(!M[key])M[key]=id==='tpa'&&M.rp?M.rp:mkCy(M.places,id);if(!cyShow(id))return'';const p=M[key],w=C.label.length*10+24;
+const cyMap=M=>st.ort==='wiese'?'':Object.keys(CY).map(id=>{const C=CY[id],key='cy_'+id;if(!M[key])M[key]=id==='tpa'&&M.rp?M.rp:mkCy(M.places,id);if(!cyShow(id))return'';const p=M[key],w=C.label.length*10+24;
   return `<g class="pl" data-cy="${id}" tabindex="0" role="button" aria-label="${C.label}"><g transform="translate(${X(p)} ${Y(p)}) scale(${MK})"><g transform="translate(0 44)"><rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="#fbf1dc" stroke="${C.col}" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="18" fill="${C.tcol}">${C.label}</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="${C.col}" stroke-width="5"/><image href="img/motive/${C.icons[cySt(id).ph]||C.icons[0]}.webp" x="-23" y="-23" width="46" height="46"/></g></g></g>`}).join('');
 const cyGo=id=>{const p=st.map['cy_'+id];walk({x:p.x,y:p.y+.012},()=>openRp(id))};
 let rp=null;
@@ -3862,8 +3848,8 @@ const rlReset=()=>{try{if(!RELAUNCH||localStorage.getItem(RLK))return;const alt=
 const rlInfo=()=>{try{if(!RELAUNCH||localStorage.getItem(RLI))return false;localStorage.setItem(RLI,'1')}catch(e){return false}
   $('zgC').innerHTML=`<h2>🎁 Willkommen im neuen Wissenshof</h2>
 <p>Der Wissenshof hat ein großes Geschenk bekommen: das erste Wissensbuch, die <b>Naturkunde</b>. Für 35 Arten gibt es jetzt je <b>7 Stufen</b> mit sorgfältig geprüftem Wissen, vom <b>Neuling</b> bis zum <b>Hüter des Wissens</b>.</p>
-<p>So geht es: Das Wissen der Stufe 1 kannst du sofort im Haus unter <b>Lernen</b> lesen. Unter <b>Quiz</b> zeigst du deiner Oma im Stufen-Quiz, was du kannst. Mit deinem Wissen öffnest du dann die nächste Stufe. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst.</p>
-${rlNeu?'<p>Mit dieser Version beginnt das Spiel für alle neu.</p>':''}${grIst()?'<p><b>Danke, dass du schon vorher dabei warst!</b> Du bekommst das Abzeichen <b>„Gründungsmitglied“</b>. Du findest es im Fundbuch unter Fähigkeiten.</p>':''}
+<p>So geht es: Das Wissen der Stufe 1 kannst du sofort im Haus in der <b>Naturkunde</b> lesen. Unter <b>Quiz</b> zeigst du deiner Oma im Stufen-Quiz, was du kannst. Mit deinem Wissen öffnest du dann die nächste Stufe. Wissen ist kostbar: Du bekommst es im Wald, wenn du Arten erkennst.</p>
+${rlNeu?'<p>Mit dieser Version beginnt das Spiel für alle neu.</p>':''}${grIst()?'<p><b>Danke, dass du schon vorher dabei warst!</b> Du bekommst das Abzeichen <b>„Gründungsmitglied“</b>. Du findest es in der Naturkunde unter „Deine Fähigkeiten“.</p>':''}
 <p><b>Wie soll deine Oma dich auf deiner Lernreise nennen?</b></p><div id="rlAnr">${anrHtml('rl')}</div><p class="hint">Das kannst du später in der Naturkunde jederzeit ändern.</p>
 <div class="acts rlA"><button class="go" type="button" data-zgx="close">Los geht’s!</button></div>`;
   const box=$('rlAnr');box.onclick=e=>{const b=e.target.closest('[data-anr],[data-wbw]');if(!b)return;e.stopPropagation();if(b.dataset.anr!=null)anrSet(+b.dataset.anr);else{wbSt().w=+b.dataset.wbw;save()}box.innerHTML=anrHtml('rl');const n=$('rlNm');if(n&&b.dataset.anr)n.focus()};
@@ -3883,7 +3869,7 @@ const beschInfo=()=>{if(RELAUNCH||Date.now()>=BESCH.getTime())return false;grMer
 const zgIntro=()=>{try{if(localStorage.getItem(ZGI))return;localStorage.setItem(ZGI,'1')}catch(e){return}
   $('zgC').innerHTML=`<h2>Neu: Der Bleistift</h2><div class="zgIntro"><div class="zgBig">${ZG_SVG}</div><div>
 <p><b>Mach das Spiel mit uns besser!</b> Alles Wissen im Spiel ist sorgfältig nachgeprüft. Trotzdem kann sich ein Fehler einschleichen, oder du weißt etwas, das noch fehlt.</p>
-<p>Dafür gibt es den <b>Bleistift</b>. Du findest ihn <b>neben jedem Wissen</b> im Fundbuch und bei „Wusstest du?“, und <b>unten links auf jedem Bildschirm</b>.</p>
+<p>Dafür gibt es den <b>Bleistift</b>. Du findest ihn <b>neben jedem Wissen</b> in der Naturkunde und bei „Wusstest du?“, und <b>unten links auf jedem Bildschirm</b>.</p>
 <p>Tipp darauf, schreib deinen Hinweis und schick ihn ab. Wir sehen dann gleich, welche Stelle du meinst. Jeder Hinweis wird geprüft, und gute Verbesserungen kommen mit einer der nächsten Versionen ins Spiel.</p></div></div>
 <div class="acts"><button class="go" type="button" data-zgx="close">Verstanden</button></div>`;
   $('zgP').style.display='grid';$('zgC').scrollTop=0};
@@ -3912,15 +3898,15 @@ const rechtHtml=w=>{const imp=`<h2 id="rImp">Impressum</h2>
 <p>Verantwortlich für den Inhalt ist die oben genannte Person.</p>
 <p><b>Wichtiger Hinweis:</b> Dies ist ein Spiel. Die Merkmale der Pilze und Pflanzen sind vereinfacht. Echte Pilze immer von einer Pilzberatung prüfen lassen. Für Schäden durch Verzehr übernehmen wir keine Haftung.</p>
 <p><b>Bilder:</b> Die Bilder wurden mit KI erstellt und sind keine Bestimmungshilfe.</p>
-<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung. Die Namen der Aufnehmenden stehen im Fundbuch bei den Vögeln.</p>`;
+<p><b>Danke:</b> Die Schrift „Grandstander“ steht unter der SIL Open Font License. Die echten Vogelstimmen stammen von xeno-canto.org und stehen unter Creative-Commons-Lizenzen für nicht kommerzielle Nutzung. Die Namen der Aufnehmenden stehen in der Naturkunde bei den Vögeln.</p>`;
 const ds=`<h2 id="rDs">Datenschutz</h2>
 <p>Kurz gesagt: <b>Das Spiel sammelt keine Daten über dich.</b> Es gibt keine Anmeldung mit Name oder E-Mail, keine Werbung, keine Zählprogramme und keine Cookies.</p>
 <h3>Wer ist verantwortlich?</h3><p>Die Person, die im Impressum genannt ist. Fragen zum Datenschutz an: ${impV(IMP.mail)}</p>
-<h3>Was auf deinem Gerät bleibt</h3><p>Dein Spielstand, deine Schriftgröße und der Entwurf einer Einsendung werden nur im Speicher deines Browsers auf deinem Gerät abgelegt. Wir sehen davon nichts. Du kannst alles löschen, indem du die Website-Daten im Browser löschst. Vorher kannst du deinen Spielstand im Fundbuch sichern.</p>
-<h3>Auf mehreren Geräten spielen (nur wenn du willst)</h3><p>Wenn du dir im Fundbuch einen Code erstellst, wird dein Spielstand zusätzlich auf unserem Webspace beim unten genannten Anbieter gespeichert, damit deine Geräte ihn abgleichen können. Gespeichert werden nur Spieldaten (zum Beispiel Punkte, Funde, Waldkarte) unter einer verschlüsselten Form deines Codes, ohne Namen, E-Mail-Adresse oder IP-Adresse. Rechtsgrundlage: Du willst diese Funktion nutzen (Art. 6 Abs. 1 lit. b DSGVO). Mit „Gespeicherten Stand löschen“ entfernst du ihn sofort. Stände, die gut ein Jahr lang nicht benutzt wurden, werden gelöscht, spätestens wenn danach jemand einen neuen Code erstellt.</p>
+<h3>Was auf deinem Gerät bleibt</h3><p>Dein Spielstand, deine Schriftgröße und der Entwurf einer Einsendung werden nur im Speicher deines Browsers auf deinem Gerät abgelegt. Wir sehen davon nichts. Du kannst alles löschen, indem du die Website-Daten im Browser löschst. Vorher kannst du deinen Spielstand in den Einstellungen sichern.</p>
+<h3>Auf mehreren Geräten spielen (nur wenn du willst)</h3><p>Wenn du dir in den Einstellungen einen Code erstellst, wird dein Spielstand zusätzlich auf unserem Webspace beim unten genannten Anbieter gespeichert, damit deine Geräte ihn abgleichen können. Gespeichert werden nur Spieldaten (zum Beispiel Punkte, Funde, Waldkarte) unter einer verschlüsselten Form deines Codes, ohne Namen, E-Mail-Adresse oder IP-Adresse. Rechtsgrundlage: Du willst diese Funktion nutzen (Art. 6 Abs. 1 lit. b DSGVO). Mit „Gespeicherten Stand löschen“ entfernst du ihn sofort. Stände, die gut ein Jahr lang nicht benutzt wurden, werden gelöscht, spätestens wenn danach jemand einen neuen Code erstellt.</p>
 <h3>Wenn du das Spiel aufrufst</h3><p>Das Spiel liegt bei: ${impV(IMP.host)} Wie bei jeder Website erhält der Anbieter dabei technisch nötige Angaben, zum Beispiel deine IP-Adresse, die Uhrzeit und die abgerufene Datei. Das ist nötig, damit das Spiel zu dir kommt und sicher läuft (Art. 6 Abs. 1 lit. f DSGVO). Schrift, Bilder und Töne kommen vom selben Ort, es gibt keine Verbindung zu anderen Anbietern. Nur wenn du selbst einen Link antippst, zum Beispiel zu xeno-canto.org, verlässt du das Spiel.</p>
 <h3>Mikrofon</h3><p>Das Mikrofon wird nur benutzt, wenn du bei „Dein Wissen teilen“ auf „Aufnahme starten“ tippst. Die Aufnahme bleibt auf deinem Gerät, bis du sie selbst verschickst.</p>
-<h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Das gilt genauso für Verbesserungen, die du über den kleinen Bleistift im Fundbuch schickst.</p>
+<h3>Wenn du Wissen einsendest</h3><p>Du verschickst deine Einsendung selbst, zum Beispiel per E-Mail. Wir erhalten dann deine E-Mail-Adresse und was du angibst: Text, Sprachaufnahme, Name, Gegend. ${IMP.mailhost?`Unser E-Mail-Anbieter ist ${IMP.mailhost}. `:''}Wir verwenden das nur, um die Einsendung zu prüfen und ins Spiel zu übernehmen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Das gilt genauso für Verbesserungen, die du über den kleinen Bleistift in den Einstellungen schickst.</p>
 <ul><li><b>Das Wissen selbst</b> übernehmen wir in eigenen Worten dauerhaft ins Spiel. Es enthält dann keine Angaben mehr über dich.</li>
 <li><b>Deinen Namen</b> nennen wir nur, wenn du das angekreuzt hast.</li>
 <li><b>Deine Sprachaufnahme</b> spielen wir nur im Original ab, wenn du das angekreuzt hast. Sonst löschen wir sie nach dem Prüfen, spätestens nach 6 Monaten.</li>
@@ -3938,7 +3924,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&$('rechtP').style.display===
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const LEX='pilzkorb-gesichert';
 const saveInfo=()=>{let t=0;try{t=+localStorage.getItem(LEX)||0}catch(e){}const d=t?Math.floor((Date.now()-t)/864e5):-1;
-  $('saveInfo').textContent=st&&st.score>0&&!$('expBtn').hidden?(d<0?'Tipp: Sichere deinen Spielstand ab und zu im Fundbuch.':d===0?'Spielstand heute gesichert.':`Spielstand zuletzt vor ${d} ${d===1?'Tag':'Tagen'} gesichert.`+(d>=7?' Zeit für eine neue Sicherung im Fundbuch!':'')):''};
+  $('saveInfo').textContent=st&&st.score>0&&!$('expBtn').hidden?(d<0?'Tipp: Sichere deinen Spielstand ab und zu in den Einstellungen.':d===0?'Spielstand heute gesichert.':`Spielstand zuletzt vor ${d} ${d===1?'Tag':'Tagen'} gesichert.`+(d>=7?' Zeit für eine neue Sicherung in den Einstellungen!':'')):''};
 $('expBtn').addEventListener('click',()=>{save();const d=new Date(),n=`pilzkorb-spielstand-${d.toISOString().slice(0,10)}.json`,
   blob=new Blob([JSON.stringify({spiel:'Pilzkorb',datum:d.toISOString(),st})],{type:'application/json'}),a=document.createElement('a');
   a.href=URL.createObjectURL(blob);a.download=n;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
@@ -3996,7 +3982,7 @@ const syKonflikt=async o=>{const j=await syPost({a:'holen',c:o.k});if(j.s!==200)
   $('syHier').onclick=()=>{zgClose();syS({...o,rev:j.rev,h:''});syFrage=false;syAbgleich()};
   $('syDort').onclick=()=>{zgClose();syFrage=false;syNimm(o,j)}};
 const syPanel=(msg='')=>{const o=syL(),m=msg?`<p><b>${msg}</b></p>`:'';
-  if(o){syZeige(`<h2>🔄 Auf mehreren Geräten spielen</h2>${m}<p>Dein Code:</p><p style="font-size:1.3em;text-align:center;user-select:all"><b>${o.c}</b></p><p><b>Schreib ihn auf.</b> Auf dem anderen Gerät öffnest du wissenshof.de, dann das Fundbuch, dann diesen Knopf, und gibst den Code ein. Wer den Code kennt, kann deinen Spielstand sehen und ändern.</p><p class="hint">${syZeit?'Zuletzt abgeglichen um '+new Date(syZeit).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr.':'Der Abgleich läuft von selbst, wenn du online bist.'}</p><div class="acts">${syZu}<button type="button" class="sm" id="syAus">Dieses Gerät trennen</button><button type="button" class="sm" id="syDel">Gespeicherten Stand löschen</button></div>`);
+  if(o){syZeige(`<h2>🔄 Auf mehreren Geräten spielen</h2>${m}<p>Dein Code:</p><p style="font-size:1.3em;text-align:center;user-select:all"><b>${o.c}</b></p><p><b>Schreib ihn auf.</b> Auf dem anderen Gerät öffnest du wissenshof.de, dann die Einstellungen, dann diesen Knopf, und gibst den Code ein. Wer den Code kennt, kann deinen Spielstand sehen und ändern.</p><p class="hint">${syZeit?'Zuletzt abgeglichen um '+new Date(syZeit).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr.':'Der Abgleich läuft von selbst, wenn du online bist.'}</p><div class="acts">${syZu}<button type="button" class="sm" id="syAus">Dieses Gerät trennen</button><button type="button" class="sm" id="syDel">Gespeicherten Stand löschen</button></div>`);
     $('syAus').onclick=()=>{syS(null);syPanel('Dieses Gerät ist getrennt. Der Spielstand bleibt hier erhalten.')};
     let q=0;$('syDel').onclick=async()=>{if(!q){q=1;$('syDel').textContent='Wirklich löschen? Nochmal tippen';return}
       try{const j=await syPost({a:'loeschen',c:o.k});if(j.s!==200&&j.s!==404)throw 0;syS(null);syPanel('Der Stand auf dem Server ist gelöscht. Auf diesem Gerät bleibt er erhalten.')}catch(e){syPanel('Das hat nicht geklappt. Bist du online?')}}}
@@ -4028,6 +4014,187 @@ try{const m=location.hash.match(/^#umzug=(.+)$/);if(m){
     if(d.schrift)localStorage.setItem('pilzkorb-schrift',d.schrift);if(d.teilen)localStorage.setItem('pilzkorb-teilen',d.teilen)}}
 }catch(e){}
 rlReset();
+/*UMBAU-START: Testrunde 25.12.2026 (Monate, Hof, Kräuterwiese, Werkbank, Kurzinfo)*/
+// Monate, in denen ein Pilz wirklich wächst (0 = Januar, von–bis)
+const PM={stein:[5,10],pfiff:[5,9],maron:[8,10],flieg:[7,10],knolle:[6,9],galle:[5,9],raukopf:[7,9],semmel:[6,10],parasol:[6,9],morchel:[3,4],lorchel:[2,4],tintling:[4,10],bovist:[5,9],satans:[6,8],hallim:[6,9],schwefk:[4,11],perl:[5,9],panther:[5,10],birken:[5,9],champ:[5,9],knolle_weiss:[6,9],samt:[9,2],auster:[10,2]};
+const inMo=(k,m=mon())=>{const z=PM[k];if(!z)return !(SP[k]&&SP[k].mo)||SP[k].mo.includes(m);const[a,b]=z;return a<=b?m>=a&&m<=b:m>=a||m<=b};
+
+// ---------- Wald oder Wiese: was wo vorkommt ----------
+const WIESE=new Set(['champ','bovist','tintling','karbolchampignon','loewenzahn','gaensebluemchen','sauerampfer','spitzwegerich','schafgarbe','wilde_moehre','johanniskraut','wiesenschaumkraut','taubn','weissdorn','hage','schlehe','korn','ligu',
+  'hase','wildkaninchen','maulwurf','mauswiesel','zwergmaus','tagpfauenauge','zitronenfalter','aurorafalter','kleinerfuchs','heupferd','schwebfliege','honigbiene','erdhummel','feuerwanze','stinkwanze']);
+const BEIDE=new Set(['parasol','nessel','giersch','holu','schluess','vogelmiere','beinwell','maedesuess','sumpfdotterblume','gundermann','pfaffenhuetchen','vkirsch','vogelb','brom','herbstz','knolle','knolle_weiss',
+  'hermelin','reh','fuchs','igel','rotmilan','maeusebussard','zauneidechse','ringelnatter','blindschl','kroete','star','elster','hauskatze','schnecke','kaefer','siebens','gold','kiste',
+  'admiral','cfalter','wespe','kreuzspinne','regenwurm','ohrwurm','asiatmarienkaefer','maikaefer']);
+const ortN=()=>st.ort==='wiese'?'auf der Wiese':'in diesem Waldstück';
+const ortOk=k=>st.ort==='wiese'?WIESE.has(k)||BEIDE.has(k):!WIESE.has(k);
+const ortWort=k=>WIESE.has(k)?'Wiese':BEIDE.has(k)?'Wald und Wiese':'Wald';
+const WHAB={champ:['weide','blumenwiese'],karbolchampignon:['wegrand','weide'],bovist:['weide','obstwiese'],parasol:['weide','wegrand'],tintling:['wegrand','weide'],herbstz:['feucht'],nessel:['wegrand','hecke'],giersch:['hecke','obstwiese'],
+  hage:['hecke'],schlehe:['hecke'],weissdorn:['hecke'],holu:['hecke'],korn:['hecke'],ligu:['hecke'],pfaffenhuetchen:['hecke'],brom:['hecke'],vogelb:['hecke'],vkirsch:['obstwiese','hecke'],
+  wiesenschaumkraut:['feucht'],maedesuess:['feucht'],beinwell:['feucht'],sumpfdotterblume:['feucht'],loewenzahn:['blumenwiese','weide'],gaensebluemchen:['blumenwiese','weide'],sauerampfer:['blumenwiese'],spitzwegerich:['wegrand','blumenwiese'],
+  schafgarbe:['wegrand','blumenwiese'],wilde_moehre:['wegrand','blumenwiese'],johanniskraut:['wegrand'],taubn:['wegrand','hecke'],gundermann:['hecke','obstwiese'],schluess:['obstwiese','blumenwiese']};
+const REPT=['kreuzotter','zauneidechse','waldeidechse','schlingnatter'];
+const WIESE_T=['blumenwiese','wegrand','hecke','weide','feucht','obstwiese','steinhaufen'];
+Object.assign(T,{
+ blumenwiese:{n:'Blumenwiese',wiese:1,cov:['gras','blumen','gras'],ic:'<g fill="#fff"><circle cx="-10" cy="-6" r="6"/><circle cx="10" cy="2" r="6"/><circle cx="-4" cy="14" r="5"/></g><g fill="#f2b632"><circle cx="-10" cy="-6" r="2.5"/><circle cx="10" cy="2" r="2.5"/><circle cx="-4" cy="14" r="2"/></g>'},
+ wegrand:{n:'Am Feldweg',wiese:1,cov:['gras','steine','gras'],ic:'<path d="M-6 -22 L-22 22 H22 L6 -22Z" fill="#c9a06a"/><path d="M0 -16 v8 M0 -2 v9 M0 13 v8" stroke="#fff3d6" stroke-width="3"/>'},
+ hecke:{n:'Die Hecke',wiese:1,cov:['busch','busch','gras'],ic:'<circle cx="-12" cy="4" r="13" fill="#3e6b25"/><circle cx="12" cy="4" r="13" fill="#3e6b25"/><circle cy="-8" r="15" fill="#4f8430"/><circle cx="6" cy="-6" r="3" fill="#c0263b"/><circle cx="-10" cy="6" r="3" fill="#c0263b"/>'},
+ weide:{n:'Die Kuhweide',wiese:1,cov:['gras','gras','erde'],ic:'<g stroke="#7a4e2b" stroke-width="5" fill="none"><path d="M-18 -14 v32 M18 -14 v32 M-22 -4 h44 M-22 8 h44"/></g>'},
+ feucht:{n:'Feuchte Wiese',wiese:1,cov:['gras','moos','blumen'],ic:'<ellipse cy="8" rx="22" ry="10" fill="#5aa8cf"/><path d="M-10 6 v-24 M0 6 v-18 M10 6 v-26" stroke="#4f8a2e" stroke-width="3"/>'},
+ obstwiese:{n:'Streuobstwiese',wiese:1,cov:['gras','stumpf','laub'],ic:'<rect x="-4" y="0" width="8" height="20" fill="#6b4a2e"/><circle cy="-8" r="18" fill="#6a9a3a"/><g fill="#d7262b"><circle cx="-7" cy="-10" r="4"/><circle cx="8" cy="-4" r="4"/></g>'},
+ steinhaufen:{n:'Der Steinhaufen',wiese:1,cov:['steine','steine','gras'],ic:'<g fill="#8a8f94" stroke="#5f6468" stroke-width="2"><ellipse cx="-10" cy="12" rx="13" ry="9"/><ellipse cx="12" cy="12" rx="13" ry="9"/><ellipse cy="-2" rx="12" ry="9"/></g>'}});
+const cov80=b=>`<svg viewBox="0 0 80 80">${b}</svg>`;
+S.steine=cov80('<ellipse cx="40" cy="72" rx="36" ry="6" fill="#000" opacity=".25"/><g fill="#9aa0a5" stroke="#5f6468" stroke-width="2"><ellipse cx="22" cy="62" rx="18" ry="12"/><ellipse cx="58" cy="62" rx="18" ry="12"/><ellipse cx="40" cy="64" rx="17" ry="11"/><ellipse cx="30" cy="46" rx="17" ry="11"/><ellipse cx="53" cy="45" rx="16" ry="12"/><ellipse cx="42" cy="32" rx="15" ry="10"/></g><path d="M20 58 q8 -5 16 -2 M46 40 q8 -4 13 0" stroke="#d4d8dc" stroke-width="3" fill="none"/>');
+S.gras=cov80(`<ellipse cx="40" cy="74" rx="36" ry="5" fill="#1d2e10" opacity=".3"/>`+Array.from({length:26},(_,i)=>`<path d="M${8+i*2.6} 74 q${(i%5)*3-7} -${24+(i*7)%22} ${(i%3)*7-7} -${34+(i*11)%28}" stroke="${['#5f8a2e','#7fae48','#4f7a22'][i%3]}" stroke-width="4.5" fill="none" stroke-linecap="round"/>`).join(''));
+S.blumen=S.gras.replace('</svg>',[[20,36,'#fff'],[40,24,'#f6d83a'],[60,38,'#e25a8a'],[32,52,'#c9a8e8'],[53,56,'#fff']].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="7" fill="${c}"/><circle cx="${x}" cy="${y}" r="2.5" fill="#c8842a"/>`).join('')+'</svg>');
+S.hfeder=cov80('<path d="M64 12 Q22 20 14 68 Q52 58 64 12Z" fill="#f4ead8" stroke="#8a6239" stroke-width="2.5"/><path d="M62 16 L10 74" stroke="#8a6239" stroke-width="3" stroke-linecap="round"/><path d="M30 50 l-9 -3 M40 38 l-8 -4 M36 52 l11 0 M46 40 l11 -1" stroke="#c9a06a" stroke-width="2"/>');
+S.erde=S.erde||cov80('<path d="M6 74 Q40 40 74 74Z" fill="#6a4a2e"/><g fill="#8a6644"><circle cx="28" cy="66" r="4"/><circle cx="48" cy="58" r="3.5"/><circle cx="54" cy="70" r="3"/></g>');
+
+// ---------- Leere Verstecke: was man findet, passt zum Versteck und zum Monat ----------
+// [Text, Bild, Verstecke, von Monat, bis Monat, nur an diesen Stellen]
+const LEER=[
+ ['Nur raschelndes Laub.','blatt',['laub']],
+ ['Nur feuchtes Moos und dunkle Erde darunter.','erde',['moos']],
+ ['Nur Moos und ein Käferchen.','kaeferle',['moos','stumpf'],3,9],
+ ['Nur trockene Wedel und Erde.','erde',['farn']],
+ ['Nur Gras und feuchte Erde.','erde',['gras','erde','blumen']],
+ ['Nur Zweige und altes Laub.','blatt',['busch']],
+ ['Nur Steine und eine Ritze, in der sich ein Tier verstecken könnte.','erde',['steine']],
+ ['Nur morsches Holz und Rinde.','erde',['stumpf']],
+ ['Nichts, nur Schnee und gefrorener Boden.','erde',['schnee']],
+ ['Ein Kiefernzapfen.','zapfen',['laub','moos','farn','busch','schnee'],0,11,['kiefer','fichten']],
+ ['Hier liegt eine Eichel.','eichel',['laub','gras'],8,10,['altebuche','lichtung','birken','obstwiese','hecke']],
+ ['Ein paar Bucheckern.','buchecker',['laub','moos'],8,10,['altebuche','stumpf']],
+ ['Ein Regenwurm grüßt und verschwindet.','wurm',['laub','erde','gras','steine'],2,10],
+ ['Eine Feder. Hübsch, aber kein Pilz.','feather',['farn','busch','gras','blumen','schnee']],
+ ['Die Erde ist aufgewühlt. Hier hat ein Wildschwein nach Futter gesucht.','wuehle',['erde','farn'],0,11,['altebuche','fichten','kiefer','weide','farn']],
+ ['Ein angeknabberter Pilzstiel. Die feinen Zahnspuren stammen von einer Maus.','knabber',['moos','stumpf','busch'],6,10],
+ ['Unter einem alten Pilz krabbeln winzige Maden. Das sind Larven der Pilzmücke. Madige Pilze lässt man stehen.','maden',['moos','laub'],5,9],
+ ['Ein paar lange, gerade Stöcke. Wie gemacht für Stockbrot.','stock',['busch','stumpf']],
+ ['Dürre Äste am Boden. Gutes Holz für das Feuer.','brennholz',['busch','stumpf','schnee']]];
+LEER.forEach(([t,ic])=>{EIC[t]=ic});
+const leerFund=(cv,t)=>{const m=mon(),L=LEER.filter(([,,c,a=0,b=11,o])=>c.includes(cv||'gras')&&m>=a&&m<=b&&(!o||o.includes(t)));return L.length?rnd(L)[0]:'Nichts, nur feuchte Erde.'};
+EIC['Nichts, nur feuchte Erde.']='erde';
+// Altes Laub bis April, grün von Mai bis August, bunt im Herbst
+const laubF=k=>{if(/fichte|kiefer|tanne|douglasie|eibe|stechpalme/.test(k||''))return'';const m=mon();return m>=4&&m<=7?'':m>=8&&m<=10?'filter:sepia(.7) saturate(2.4) hue-rotate(-25deg)':'filter:sepia(1) saturate(1.1) brightness(.75)'};
+// Verstecke jedes Mal etwas anders verteilen
+const streu=(n,fest)=>{const L=fest?fest[n]:POS[n];if(!L)return null;const dx=fest?2:5,dy=fest?2:6,sp=!fest&&R()<.5;
+  return L.map(([x,y])=>[Math.max(9,Math.min(91,(sp?100-x:x)+(R()*2-1)*dx)),Math.max(66,Math.min(88,y+(R()*2-1)*dy))])};
+
+// ---------- Kräuterwiese: Karte und Nahansicht ----------
+const WPATH=[[60,900],[200,860],[330,790],[420,700],[560,660],[700,680],[830,640],[900,540],[1000,470],[1130,480],[1250,430],[1360,330],[1460,280]],
+ WGEN=[{x:250,y:720},{x:330,y:430},{x:520,y:800},{x:600,y:500},{x:760,y:300},{x:820,y:810},{x:1040,y:660},{x:1110,y:300},{x:1330,y:560},{x:1400,y:800}],
+ WSTART={x:200/MW,y:860/MH};
+const wCache={};
+const saat=n=>()=>{n=(n*9301+49297)%233280;return n/233280};
+const wieseBild=m=>{if(wCache[m])return wCache[m];const r=saat(m*97+11),win=m===11||m<2;
+  const gras=win?'#dfe8ee':['','','#8fa85a','#7fb446','#6fae3c','#62a238','#77a03a','#8a9a3c','#8f9a40','#93883c','#857a44'][m]||'#8fa85a';
+  const P=(n,f)=>Array.from({length:n},f).join('');
+  let s=`<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024"><rect width="1536" height="1024" fill="${gras}"/>`;
+  s+=P(90,()=>`<ellipse cx="${r()*1536|0}" cy="${r()*1024|0}" rx="${40+r()*90|0}" ry="${20+r()*40|0}" fill="${r()<.5?'#fff':'#000'}" opacity="${win?.05:.06}"/>`);
+  // Acker, Feldweg, Bächlein
+  s+=`<path d="M0 0 H560 L470 230 L0 300Z" fill="${win?'#cfd8df':m>=5&&m<=7?'#d9b85a':'#9a7448'}"/>`+P(14,()=>`<path d="M${r()*460|0} 0 l-90 ${180+r()*90|0}" stroke="#000" opacity=".1" stroke-width="7"/>`);
+  s+=`<path d="M${WPATH.map(p=>p.join(' ')).join(' L')}" stroke="${win?'#c3ccd4':'#c9a06a'}" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+  s+=`<path d="M1536 120 C1300 240 1280 380 1180 620 S1080 900 1010 1024" stroke="${win?'#b8d4e4':'#5aa8cf'}" stroke-width="30" fill="none"/>`;
+  // Gras und Blüten
+  if(!win)s+=P(900,()=>{const x=r()*1536|0,y=r()*1024|0;return `<path d="M${x} ${y} q-4 -10 -9 -13 M${x} ${y} q0 -12 2 -16 M${x} ${y} q4 -9 10 -12" stroke="#3f6a22" opacity=".45" stroke-width="3" fill="none"/>`});
+  const BL={2:['#fff','#f6d83a'],3:['#f6d83a','#f6d83a','#fff','#c9a8e8'],4:['#f6d83a','#fff','#e25a8a','#8a6ad8'],5:['#fff','#e25a8a','#8a6ad8','#f6d83a'],6:['#fff','#e25a8a','#d7362b','#4f7ad8'],7:['#fff','#f6d83a','#8a6ad8'],8:['#c9a8e8','#fff'],9:['#c9a8e8']}[m];
+  if(BL)s+=P(m>=3&&m<=6?520:220,()=>`<circle cx="${r()*1536|0}" cy="${r()*1024|0}" r="${4+r()*4|0}" fill="${BL[r()*BL.length|0]}"/>`);
+  // Hecke und Obstbäume
+  const kr=win?null:m===3||m===4?'#f4f6ee':m>=9?'#c8842a':m===2?'#a8a070':'#4f8430';
+  const baum=(x,y,g)=>`<ellipse cx="${x}" cy="${y+g*.9}" rx="${g}" ry="${g*.3}" fill="#000" opacity=".2"/><rect x="${x-g*.1}" y="${y}" width="${g*.2}" height="${g*.9}" fill="#6b4a2e"/>`+(kr?`<circle cx="${x}" cy="${y-g*.2}" r="${g*.75}" fill="${kr}"/>`+(m>=7&&m<=9?P(8,()=>`<circle cx="${x+(r()-.5)*g|0}" cy="${y-g*.2+(r()-.5)*g|0}" r="7" fill="#c0362b"/>`):''):`<path d="M${x} ${y+8} l-${g*.6} -${g*.6} M${x} ${y+4} l${g*.6} -${g*.7} M${x} ${y} v-${g*.9}" stroke="#6b4a2e" stroke-width="${g*.09}" fill="none"/>`);
+  s+=[[900,150,66],[1100,170,56],[300,930,72],[480,950,60],[1420,940,64]].map(b=>baum(...b)).join('');
+  s+=P(22,(_,i)=>`<circle cx="${560+i*26+r()*14|0}" cy="${60+r()*24|0}" r="${26+r()*16|0}" fill="${win?'#8a96a0':m>=9?'#8a6a2a':'#3e6b25'}"/>`);
+  if(win)s+=P(500,()=>`<circle cx="${r()*1536|0}" cy="${r()*1024|0}" r="${2+r()*3|0}" fill="#fff"/>`);
+  return wCache[m]='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s+'</svg>')};
+const wieseSzene=t=>{const m=mon(),se=sea(),win=se===1,r=saat(m*31+t.length*7),sky=SE[se].sky||['#cfe6f2','#eef6e2'],
+  g=win?['#eef3f7','#c9d6e0']:se===0?['#9a9a48','#6f6a30']:se===2?['#8fbf4c','#5a8a2e']:['#86b044','#52762a'];
+  const P=(n,f)=>Array.from({length:n},f).join('');
+  let s=`<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="wsS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><linearGradient id="wsG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g[0]}"/><stop offset="1" stop-color="${g[1]}"/></linearGradient></defs><rect width="800" height="600" fill="url(#wsS)"/>`;
+  s+=`<circle cx="660" cy="90" r="42" fill="#fbe08a" opacity="${win?.6:1}"/><path d="M0 300 Q180 220 360 290 T800 270 V600 H0Z" fill="${win?'#d4e0ea':'#7f9a5a'}"/><path d="M0 345 Q400 310 800 345 V600 H0Z" fill="url(#wsG)"/>`;
+  if(t==='hecke')s+=P(24,(_,i)=>`<circle cx="${i*36+r()*20|0}" cy="${300+r()*60|0}" r="${38+r()*24|0}" fill="${win?'#8a96a0':se===0?'#8a7a2e':'#3e6b25'}"/>`)+(se===0||win?P(60,()=>`<circle cx="${r()*800|0}" cy="${260+r()*130|0}" r="4" fill="#c0263b"/>`):se===2?P(120,()=>`<circle cx="${r()*800|0}" cy="${260+r()*130|0}" r="4" fill="#fff"/>`):'');
+  if(t==='weide')s+=`<g stroke="#7a4e2b" stroke-width="10" fill="none"><path d="M0 330 H800 M0 368 H800"/>${P(9,(_,i)=>`<path d="M${i*100+30} 305 V400"/>`)}</g><g transform="translate(560 260)"><ellipse rx="62" ry="34" fill="#fff"/><ellipse cx="-20" cy="-6" rx="22" ry="16" fill="#3a2a1a"/><path d="M-36 26 v30 M-12 30 v28 M24 30 v28 M44 24 v30" stroke="#3a2a1a" stroke-width="10"/><ellipse cx="66" cy="-18" rx="24" ry="19" fill="#fff"/><ellipse cx="74" cy="-10" rx="14" ry="9" fill="#e8b0a0"/></g>`;
+  if(t==='wegrand')s+=`<path d="M330 345 L120 600 H520 L380 345Z" fill="${win?'#c3ccd4':'#c9a06a'}"/><path d="M356 360 L330 600" stroke="${g[0]}" stroke-width="12" stroke-dasharray="30 22"/>`;
+  if(t==='feucht')s+=`<path d="M0 392 Q200 370 400 398 T800 388 V436 Q600 460 400 438 T0 446Z" fill="${win?'#cfe3ee':'#5aa8cf'}"/>`+P(26,()=>{const x=r()*800|0;return `<path d="M${x} 400 q4 -40 2 -${60+r()*50|0}" stroke="${win?'#a89a7a':'#5f8a2e'}" stroke-width="4" fill="none"/>`});
+  if(t==='obstwiese')s+=[[140,210,90],[400,230,70],[660,190,100]].map(([x,y,q])=>`<rect x="${x-14}" y="${y}" width="28" height="170" fill="#6b4a2e"/>`+(win||m===2?`<path d="M${x} ${y+30} l-${q} -${q} M${x} ${y+20} l${q} -${q*.9} M${x} ${y+10} v-${q*1.2}" stroke="#6b4a2e" stroke-width="12" fill="none"/>`:`<circle cx="${x}" cy="${y-10}" r="${q}" fill="${se===2?'#f4f6ee':se===0?'#b8862e':'#4f8430'}"/>`+(se===3||se===0?P(14,()=>`<circle cx="${x+(r()-.5)*q*1.5|0}" cy="${y-10+(r()-.5)*q*1.3|0}" r="8" fill="#c0362b"/>`):''))).join('');
+  if(t==='steinhaufen')s+=P(34,()=>`<ellipse cx="${250+r()*300|0}" cy="${330+r()*90|0}" rx="${24+r()*28|0}" ry="${16+r()*14|0}" fill="${['#9aa0a5','#8a8f94','#adb2b6'][r()*3|0]}" stroke="#5f6468" stroke-width="3"/>`);
+  if(!win)s+=P(130,()=>{const x=r()*800|0,y=360+r()*240|0;return `<path d="M${x} ${y} q-4 -12 -10 -16 M${x} ${y} q0 -14 2 -20 M${x} ${y} q4 -10 10 -14" stroke="#4f7a22" stroke-width="3" fill="none" stroke-linecap="round"/>`});
+  if(se===2||se===3)s+=P(t==='blumenwiese'?150:40,()=>{const x=r()*800|0,y=370+r()*220|0,c=(se===2?['#fff','#f6d83a','#f6d83a','#c9a8e8']:['#fff','#e25a8a','#8a6ad8','#d7362b'])[r()*4|0];return `<circle cx="${x}" cy="${y}" r="6" fill="${c}"/><circle cx="${x}" cy="${y}" r="2.5" fill="#c8842a"/>`});
+  if(win)s+=P(70,()=>`<circle cx="${r()*800|0}" cy="${r()*600|0}" r="${2+r()*3|0}" fill="#fff" opacity=".85"/>`);
+  return s+'</svg>'};
+
+// ---------- Zwischen Hof, Wald und Wiese wechseln ----------
+const zu=()=>{['hofP','hutP','book','fundP','pickP','quizP','angelP','nachtP','rpP','cookP'].forEach(i=>{const e=$(i);if(e)e.style.display='none'});$('scene').style.display='none';cur=-1;fundZu=null;pk=null;if(an)anClear();an=null;document.body.classList.remove('hofon')};
+const navHtml=(hier,o={})=>{const b=(attr,n,an,extra='')=>`<button class="rtab" type="button" ${attr} aria-pressed="${an}">${n}${extra}</button>`;
+  return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ Monatswechsel: ${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
+const navZeig=()=>{$('ortNav').innerHTML=st.ort==='wiese'?navHtml('wiese'):navHtml('wald')};
+const goOrt=o=>{zu();if(o==='hof'){showHof();return}
+  st.maps=st.maps||{};const alt=st.ort||'wald';
+  if(alt!==o){st.map.pos={...st.pos};st.maps[alt]=st.map;st.ort=o;st.map=st.maps[o]||null}
+  if(!st.map||st.map.lvl!=null&&st.map.lvl!==st.lvl)genMap();else{useMap(mapMo());if(alt!==o)st.pos={...(st.map.pos||START)}}
+  drawMap();save();say(st.ort==='wiese'?`<b>Die Kräuterwiese im ${MON[mon()]}.</b> Tipp eine Stelle an, um dort zu suchen.`:`<b>Der Wald im ${MON[mon()]}.</b> Tipp eine Fundstelle an, um dort zu suchen.`)};
+const monat=()=>{const hof=$('hofP').style.display==='block'||$('hutP').style.display==='grid';zu();nextArea();if(hof)showHof()};
+const raumAuf=k=>{const vonHof=$('hofP').style.display!=='none';if(k==='stube'){openHut();return}zu();wqQ=null;vqQ=null;lastRes=lastRes||[];hr=k;htab=null;wbV=null;bx=null;renderHut();$('hutP').style.display='grid'};
+
+// ---------- Der Hof (Startbild) ----------
+const hofSvg=()=>{const se=sea(),win=se===1,m=mon(),sky=SE[se].sky||['#cfe6f2','#f3ead0'],gr=win?'#e6edf2':se===0?'#8a9440':'#6f9a38',laub=win?null:se===0?'#c8842a':m===3||m===4?'#8fbf4c':'#4f8430',dach=win?'#f4f7fa':'#9a3f22';
+  const schild=(k,x,y,t)=>`<g class="hz" data-hof="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="${t}"><rect x="${-t.length*4.3-10}" y="-14" width="${t.length*8.6+20}" height="28" rx="14" fill="#fbf0da" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">${t}</text></g>`;
+  const fl2=(k,d)=>`<g class="hz" data-hof="${k}">${d}</g>`,ok=k=>raumOk(k);
+  const baum=(x,y,q)=>`<rect x="${x-5}" y="${y}" width="10" height="${q*1.1}" fill="#6b4a2e"/>`+(laub?`<circle cx="${x}" cy="${y-6}" r="${q}" fill="${laub}"/>`:`<path d="M${x} ${y+14} l-${q} -${q} M${x} ${y+8} l${q} -${q} M${x} ${y} v-${q*1.3}" stroke="#6b4a2e" stroke-width="5" fill="none"/>`);
+  let s=`<svg viewBox="0 0 844 390" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Der Wissenshof"><defs><linearGradient id="hfS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient></defs><rect width="844" height="390" fill="url(#hfS)"/><path d="M0 200 Q180 120 360 185 T844 160 V390 H0Z" fill="${win?'#cbd8e2':'#7f9a5a'}"/><path d="M0 232 Q420 205 844 232 V390 H0Z" fill="${gr}"/>`;
+  // Wald rechts
+  s+=fl2('wald',[[690,150],[722,128],[756,146],[790,120],[822,140]].map(([x,y])=>`<path d="M${x} ${y-44} L${x+28} ${y+62} H${x-28}Z" fill="#2f4a32"/>${win?`<path d="M${x} ${y-44} l9 34 h-18z" fill="#fff"/>`:''}`).join('')+`<path d="M740 215 Q700 300 640 390 H730 Q760 300 772 215Z" fill="${win?'#c3ccd4':'#c9a06a'}"/>`);
+  // Wiese links
+  s+=fl2('wiese',`<rect y="200" width="150" height="90" fill="transparent"/>`+(win?'':Array.from({length:30},(_,i)=>`<circle cx="${8+(i*47)%140}" cy="${225+(i*29)%60}" r="3.5" fill="${['#fff','#f6d83a','#e25a8a'][i%3]}"/>`).join(''))+`<g stroke="#7a4e2b" stroke-width="5" fill="none"><path d="M0 268 H60 M100 268 H150 M0 284 H60 M100 284 H150 M20 255 v42 M58 250 v48 M102 250 v48 M140 255 v42"/></g>`)+baum(30,185,30);
+  // Haus: Stube, Küche, Vorratskeller
+  s+=`<rect x="250" y="135" width="250" height="135" fill="#e8d3ac" stroke="#7a5030" stroke-width="3"/><path d="M234 140 L375 52 L516 140Z" fill="${dach}" stroke="#5f2a16" stroke-width="4"/><rect x="440" y="62" width="26" height="46" fill="#8a4a32"/>`+(se===1||se===0?'<g fill="#fff" opacity=".7"><circle cx="455" cy="48" r="9"/><circle cx="465" cy="33" r="12"/><circle cx="480" cy="17" r="14"/></g>':'');
+  s+=`<g stroke="#7a5030" stroke-width="7" fill="none"><path d="M250 185 H500 M290 135 V185 M460 135 V185"/></g>`;
+  s+=fl2('stube',`<rect x="352" y="196" width="50" height="74" rx="24" fill="#7a4a26" stroke="#3a2410" stroke-width="3"/><circle cx="390" cy="236" r="4" fill="#f2b632"/>`);
+  s+=fl2('kueche',`<rect x="268" y="200" width="58" height="46" fill="#ffd87a" stroke="#7a5030" stroke-width="5"/><path d="M297 200 v46 M268 223 h58" stroke="#7a5030" stroke-width="3"/>`);
+  s+=fl2('vorrat',`<path d="M430 270 L438 228 H488 L496 270Z" fill="#8a5a32" stroke="#3a2410" stroke-width="3"/><path d="M463 228 V270" stroke="#3a2410" stroke-width="3"/>`);
+  // Kräuterschuppen, Werkbank, Markt, Hühner, Kompost
+  s+=fl2('kraeuter',`<rect x="166" y="188" width="84" height="82" fill="#c9a06a" stroke="#7a5030" stroke-width="3"/><path d="M158 192 L250 160 V192Z" fill="${dach}"/>`+[182,202,222].map(x=>`<path d="M${x} 196 v14 q-9 12 0 24 q9 -12 0 -24" fill="#5a8a3a" stroke="#3b6a23" stroke-width="2"/>`).join(''));
+  s+=fl2('werk',`<rect x="516" y="196" width="100" height="74" fill="#a8743a" stroke="#5a3416" stroke-width="3"/><path d="M506 200 L566 166 L626 200Z" fill="${dach}"/><path d="M530 250 h72 M540 250 v20 M592 250 v20" stroke="#3a2410" stroke-width="6"/>`);
+  s+=fl2('markt',`<g transform="translate(540 300)"><rect width="110" height="46" fill="#a8672f" stroke="#5a3416" stroke-width="3"/><path d="M-8 -34 H118 L110 -12 H0Z" fill="#c8642a"/><path d="M12 -34 l-4 22 M42 -34 l-3 22 M72 -34 v22 M100 -34 l3 22" stroke="#fbf0da" stroke-width="12"/><path d="M4 -12 V0 M106 -12 V0" stroke="#5a3416" stroke-width="5"/><circle cx="22" cy="-4" r="9" fill="#c0362b"/><circle cx="44" cy="-4" r="9" fill="#e8b23a"/><rect x="62" y="-14" width="16" height="16" fill="#8a2a4a"/><rect x="84" y="-14" width="16" height="16" fill="#d9a02a"/></g>`);
+  const huhn=(x,y,c)=>`<g transform="translate(${x} ${y})"><ellipse rx="17" ry="12" fill="${c}"/><circle cx="14" cy="-12" r="8" fill="${c}"/><path d="M11 -20 q4 -6 8 0" fill="#d7262b"/><path d="M21 -12 l8 3 -8 3z" fill="#f2b632"/><path d="M-4 11 v9 M6 11 v9" stroke="#c8842a" stroke-width="3"/></g>`;
+  s+=fl2('huehner',huhn(232,330,'#fff')+huhn(282,342,'#a8673a')+huhn(196,348,'#3a2a20'));
+  s+=fl2('kompost',`<path d="M360 362 Q400 300 446 362Z" fill="#5a3e26"/><g stroke="#8a6a3a" stroke-width="5" fill="none"><path d="M352 362 V328 M452 362 V328 M352 336 H452"/></g><path d="M388 340 q8 -10 16 0 t16 0" stroke="#e0908a" stroke-width="5" fill="none"/>`);
+  if(win)s+=Array.from({length:80},(_,i)=>`<circle cx="${(i*131)%844}" cy="${(i*89)%390}" r="${1.5+i%3}" fill="#fff" opacity=".8"/>`).join('');
+  s+=schild('stube',377,186,'Gute Stube')+(ok('kueche')?schild('kueche',297,262,'Küche'):'')+(ok('vorrat')?schild('vorrat',464,284,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',196,150,'Kräuter'):'')+schild('werk',566,156,'Werkbank')+(ok('markt')?schild('markt',595,362,'Marktstand'):'')+schild('huehner',236,362,'Hühner')+schild('kompost',404,364,'Kompost')+schild('wald',762,252,'Zum Wald →')+schild('wiese',76,312,'← Zur Wiese');
+  return s+'</svg>'};
+const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.display='block';document.body.classList.add('hofon')};
+const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank()};
+const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
+  st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;save();beep(330,.1);
+  zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde.`,S.wurm)};
+const huehner=()=>{if(st.hf===st.lvl){zeig(`Im Stall liegen heute keine neuen Federn. Du hast ${st.federn||0}.`,S.hfeder);return}
+  st.hf=st.lvl;const n=1+Math.floor(R()*3);st.federn=(st.federn||0)+n;save();beep(700,.1,'triangle');
+  zeig(`Opas Hühner haben Federn verloren: <b>+${n} ${n===1?'Feder':'Federn'}</b>. Zusammen hast du ${st.federn}. An der Werkbank wird etwas daraus.<br><small>Federn wilder Vögel bleiben im Wald liegen, sie darf man nicht sammeln.</small>`,S.hfeder)};
+const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage trocknen, bis sie ganz offen sind.','Bienenwachs im Wasserbad schmelzen, nie direkt auf der Herdplatte.','Die Zapfen eintauchen und auf Papier fest werden lassen.']},
+  futter:{n:'Futterzapfen für Vögel',z:2,p:3,w:3,s:['Kokosfett oder Rindertalg mit Sonnenblumenkernen und Haferflocken verkneten.','Die Masse zwischen die Schuppen drücken.','Mit einer Schnur aus Baumwolle oder Jute aufhängen.']},
+  kiel:{n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
+  kranz:{n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
+const werkbank=()=>{const w=st.werk=st.werk||{};
+  zeig(`<b>Opas Werkbank.</b> Du hast ${st.zapfen||0} Zapfen und ${st.federn||0} Federn.<div class="bauG">`+Object.entries(BAU).map(([k,b])=>{const da=b.z?(st.zapfen||0)>=b.z:(st.federn||0)>=b.f;
+    return `<button class="go bau" type="button" data-bau="${k}"${da?'':' disabled'}><b>${b.n}</b><span>${b.z?`${b.z} Zapfen`:`${b.f} ${b.f===1?'Feder':'Federn'}`}${w[k]?` · ${w[k]}× gebaut`:''}</span></button>`}).join('')+'</div>',S.zapfen,{btn:'Zurück'})};
+const basteln=k=>{const b=BAU[k];if(!b||(b.z?(st.zapfen||0)<b.z:(st.federn||0)<b.f))return;if(b.z)st.zapfen-=b.z;else st.federn-=b.f;st.werk[k]=(st.werk[k]||0)+1;st.score+=b.p;st.know+=b.w;save();hud();tune([660,880,1100]);
+  zeig(`<b>Fertig: ${b.n}!</b> +${b.p} Punkte, +${b.w} Wissen.<ol class="bauS">${b.s.map(x=>`<li>${x}</li>`).join('')}</ol>`,b.z?S.zapfen:S.hfeder,{zu:werkbank})};
+
+// ---------- Kurzinfo neben dem Bild in der Naturkunde ----------
+const PILZK={steinpilz:['Sehr guter Speisepilz','Juni bis November','Laub- und Nadelwald, bei Buchen und Fichten'],pfifferling:['Sehr guter Speisepilz','Juni bis Oktober','im Moos unter Fichten und Buchen'],maronenroehrling:['Guter Speisepilz','September bis November','Nadelwald, unter Fichten und Kiefern'],fliegenpilz:['Giftig','August bis November','unter Birken und Fichten'],knollenblaetterpilz:['Tödlich giftig','Juli bis Oktober','Laubwald, unter Eichen und Buchen'],gallenroehrling:['Ungenießbar (bitter)','Juni bis Oktober','Nadel- und Mischwald'],raukopf:['Tödlich giftig','August bis Oktober','Wald auf saurem Boden'],semmelstoppelpilz:['Guter Speisepilz','Juli bis November','Laub- und Nadelwald'],krause_glucke:['Guter Speisepilz','August bis November','am Fuß von Kiefern'],parasol:['Guter Speisepilz, nur gegart','Juli bis Oktober','Lichtung, Waldrand und Wiese'],speisemorchel:['Sehr guter Speisepilz, nur gegart','April bis Mai','feuchte, helle Stellen, Auwald'],fruehjahrslorchel:['Giftig','März bis Mai','Kiefernwald auf Sand'],schopftintling:['Guter Speisepilz, nur jung','Mai bis November','Wegränder und Wiesen'],riesenbovist:['Essbar, nur innen weiß','Juni bis Oktober','Wiese, Weide, Streuobst'],satansroehrling:['Giftig','Juli bis September','warme Buchenwälder auf Kalk'],hallimasch:['Essbar, nur gut durchgegart','Juli bis Oktober','an Holz und Baumstümpfen'],schwefelkopf:['Giftig','Mai bis Dezember','auf totem Holz'],perlpilz:['Essbar, nur gegart, für Kenner','Juni bis Oktober','Laub- und Nadelwald'],pantherpilz:['Stark giftig','Juni bis November','Laub- und Nadelwald'],birkenpilz:['Guter Speisepilz','Juni bis Oktober','unter Birken'],wiesenchampignon:['Guter Speisepilz','Juni bis Oktober','Wiesen und Weiden'],weisser_knollenblaetterpilz:['Tödlich giftig','Juli bis Oktober','Laub- und Nadelwald'],samtfussruebling:['Guter Speisepilz','Oktober bis März','an Laubholz'],austernseitling:['Guter Speisepilz','November bis März','an Laubholz'],judasohr:['Essbar, gegart','das ganze Jahr','an Holunder und totem Laubholz']};
+const moZahl=a=>a.length>=12?'das ganze Jahr':a.map(i=>MON[i]).join(', ');
+const spanne=([a,b])=>`${MON[a]} bis ${MON[b]}`;
+const JZM=[[11,0,1],[2,3,4],[5,6,7],[8,9,10]],seZ=s=>{if(!s||!s.length)return'';if(s.length>=4)return'das ganze Jahr';return s.map(i=>SE[i].n).join(', ')};
+const kurzHtml=p=>{const k=WB.poi[p].k[0],P=PILZK[p],L=[];
+  if(P){L.push(['',`<span class="kw ${/giftig/i.test(P[0])?'g':/Ungen/.test(P[0])?'u':'e'}">${P[0]}</span>`],['Monate',P[1]],['Wo',P[2]])}
+  else{const v=SP[k],o=BV[k],kt=KT[k],h=HAB[k];
+    if(v&&v.cat)L.push(['',`<span class="kw ${v.cat==='gift'?'g':v.cat==='unge'||v.cat==='schutz'?'u':'e'}">${CAT[v.cat]}</span>`]);
+    if((v&&v.prot)||(kt&&kt.prot))L.push(['','<span class="kw u">Geschützt</span>']);
+    const mo=TMON[k]?spanne([TMON[k][0]-1,TMON[k][1]-1]):v&&v.mo?moZahl(v.mo):seZ((v||o||kt||{}).s);if(mo)L.push(['Zeit',mo]);
+    if(BAUM[k])L.push(['Wo','Wald: '+BAUM[k].p.map(t=>T[t].n).join(', ')]);
+    else if(FISCH[k])L.push(['Wo','im Bach']);
+    else if(v||SURP[k]||kt)L.push(['Wo',ortWort(k)+(h&&ortWort(k)==='Wald'?', '+h.t:'')])}
+  return L.length?`<dl class="kurz">${L.map(([a,b])=>a?`<div><dt>${a}</dt><dd>${b}</dd></div>`:`<div>${b}</div>`).join('')}</dl>`:''};
+/*UMBAU-END*/
 const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
   if(!st){try{const o=JSON.parse(localStorage.getItem('pilzkorb-wald'));
     if(o&&o.v===3&&o.map)st=o;else if(o){st=Object.assign(fresh(),{lvl:o.lvl||0,score:o.score||0,book:o.book||{},species:o.species||{},know:o.know||0,stage:o.stage||0,basket:o.basket||[]});genMap()}}catch(e){}}
@@ -4039,8 +4206,8 @@ const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
   if(!st.map||st.map.fix!==2)genMap();
   st.fische=st.fische||{};if(ANGEL&&(!st.map.angel||!angelOn()))st.map.angel=mkAngel(st.map.places);
   if(st.wurm==null)st.wurm=3;if(!st.map.stein||!AST)st.map.stein=mkStein(st.map.places);if(!st.map.kt)st.map.kt=mkKT(st.map.places);
-  drawMap();ro.observe($('stage'));
-  say(`${where()} Das ist deine Waldkarte. Du kannst sie mit dem Finger verschieben. Tipp eine Fundstelle an, um dort zu suchen. Deine Funde bringst du ins <b>Haus im Wald</b> oben links. Dort schaut deine Oma sie mit der Lupe an.`)};
+  drawMap();ro.observe($('stage'));showHof();
+  say(`<b>${MON[mon()]} auf dem Wissenshof.</b> Gesammelt wird im Wald und auf der Wiese. Deine Funde bringst du in die <b>Gute Stube</b>, dort schaut deine Oma sie mit der Lupe an.`)};
 window.claude?.hot?.snapshot?.(()=>st);
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 }
