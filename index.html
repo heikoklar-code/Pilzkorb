@@ -221,9 +221,10 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 @media(prefers-reduced-motion:reduce){.spot .cv,.spot .it{transition:none}.spot.wig .cv,.smell,.fe,.spot .sf,.spot.slime::after{animation:none}}
 .bauG{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.go.bau{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.2}.go.bau span{font-size:12px;font-weight:600}.go.bau[disabled]{background:none;color:#7a6248;border:2px dashed #b9a07c;box-shadow:none}.bauS{margin:6px 0 0;padding-left:20px}
 #book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;background:#6f9a38}#hofP>svg{width:100%;height:100%;display:block}.hz{cursor:pointer}body.hofon #msg{z-index:970;top:50px;bottom:auto}
-#ortNav .rnav{position:absolute;top:auto;bottom:6px;left:52px;right:6px;z-index:890;padding:0;pointer-events:none;flex-wrap:wrap}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
+#ortNav .rnav{z-index:890;pointer-events:none}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
-@media(max-height:600px) and (orientation:landscape){#msg{bottom:48px}}
+@media(max-height:600px) and (orientation:landscape){body:not(:has(#scene[style*="block"])) header{top:auto;bottom:0;padding-left:54px}body:not(:has(#scene[style*="block"])) #bookBtn{display:none}#msg{bottom:48px}}
+@media(min-height:601px),(orientation:portrait){#stage:not(:has(#scene[style*="block"])) #msg{top:auto;bottom:10px}}
 .rnav .rtab.rweit{margin-left:auto}.rnav{flex-wrap:wrap}
 .wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;background:#fff;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
 </style>
@@ -826,7 +827,7 @@ const FLOOR={0:'#5c4a2c',1:'#e6edf2',2:'#4f6f2e',3:'#3d5a26'};
 let CAM=0,FOLLOW=false,AX='y';
 // Kamera: im Querformat volle Breite (verschieben hoch/runter), hochkant volle Höhe (verschieben links/rechts)
 // Rand oben nur, wenn die Anzeige über der Karte liegt (Handy quer); sonst sieht man dort einen unscharfen Streifen
-const obenFrei=()=>getComputedStyle(document.querySelector('header')).position==='fixed';
+const obenFrei=()=>true; // oben liegt die Leiste mit den Orten über der Karte
 const setCam=v=>{if(!FOLLOW)return;const m=$('map'),oben=obenFrei();
   if(AX==='y'){CAM=Math.max(oben?-70*MK:0,Math.min(MH-VH,v));m.setAttribute('viewBox',`0 ${CAM.toFixed(1)} ${MW} ${VH.toFixed(1)}`)}
   else{CAM=Math.max(0,Math.min(MW-VW,v));m.setAttribute('viewBox',`${CAM.toFixed(1)} ${oben?-40:0} ${VW.toFixed(1)} ${VH.toFixed(1)}`)}};

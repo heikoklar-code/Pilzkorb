@@ -120,3 +120,4 @@ Zuletzt geändert: 24.12.2026
 ## Küche neu gestellt (25.12.2026, Wunsch Heiko)
 - Oma steht mit Kräutern am Herd (oma_kraeuter), das Kochbuch steht im Regal; Tisch leer. Noch in keinem Paket.
 - Gute Stube aufgeräumt: Katze und Tee weg, Opa sitzt und erzählt (opa_schnitzt), Naturkunde ist das Buch in Omas Hand, Korb nur auf dem Tisch, wenn es Funde gibt.
+- Die Orts-Knöpfe stehen jetzt überall oben (auch in Wald und Wiese). Auf dem Handy quer steht dort die Punktezeile unten.
