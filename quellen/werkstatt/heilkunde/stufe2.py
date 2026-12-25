@@ -68,7 +68,7 @@ STUFE = [
    ['Die ersten Gänseblümchen hast du mir als kleines Kind in der Faust gebracht, ganz ohne Stiel. Sie blühen fast das ganze Jahr, sogar zwischen Schneeresten.',
     'Wir pflücken nur auf einer Wiese, auf der nicht gedüngt wird und wo keine Hunde laufen. Kurz abspülen, in die Kanne, heißes Wasser darüber und zudecken. Der Tee schmeckt mild und ein wenig nussig.',
     'Früher trank man ihn bei Husten und für den Magen. Bewiesen ist das nicht, es ist ein altes Hausmittel. Das Gänseblümchen gehört zu den Korbblütlern wie die Kamille. Wer die nicht verträgt, lässt auch diesen Tee.']),
- r('koenigstee', 'Königskerzenblütentee', ['koenigskerze', 'hk_koenigstee_seihen', 'hk_koenigstee_fertig'], {},
+ r('koenigstee', 'Königskerzenblütentee', ['koenigskerze', 'hk_koenigstee_seihen', 'hk_koenigstee_aufguss'], {},
    ['getrocknete Königskerzenblüten', 'Wasser', 'ein feines Tuch'],
    ['Nur die gelben Blüten zupfen', 'Rasch und dunkel trocknen', 'Mit kochendem Wasser übergießen', 'Zehn bis fünfzehn Minuten ziehen lassen', 'Durch das feine Tuch abseihen'],
    ['die ganze Pflanze mit Wurzel', 'ein grobes Nudelsieb', 'Essig'],

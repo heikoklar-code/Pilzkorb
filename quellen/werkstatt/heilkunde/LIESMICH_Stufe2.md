@@ -25,4 +25,4 @@
 - Gänseblümchen (Wirkung nicht belegt): https://www.apotheken.de/alternativmedizin/heilpflanzen/8348-ganseblumchen
 - Sammeln (Wurzeln und Rinde gehören nicht zum Handstrauß): https://www.bundesumweltministerium.de/themen/naturschutz-artenvielfalt/artenschutz/artenschutz-durch-den-buerger/darf-ich-blumen-pfluecken
 
-**Stand 25.12.:** 49 von 55 Bildern aus Serie 290 sind in `img/motive/`. 5 Ersatzbilder stehen in `Serie299_Prompt.txt` (nicht bestellt, Sammelbestellung).
+**Stand 25.12.:** Alle Bilder sind da (Serie 290 und 299). Ganze Stufe zum Ansehen: /mnt/project-files/heilkunde/Heilkunde_Stufe2_Kontrolle.html. Wartet auf Kontrolle durch den Nutzer.
