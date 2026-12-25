@@ -9,9 +9,10 @@ EINLEITUNG = ['Diesmal holen wir die Kraft der Pflanzen mit Öl und mit Essig he
  'die Pflanzenteile zurückbleiben.',
  'Beim Öl gilt: Glas und Pflanzen müssen trocken sein, und das Öl muss alles bedecken. Mach nur kleine Mengen. Die Öle, die du hier lernst, sind für die Haut. Riecht eines ranzig oder sieht es '
  'seltsam aus, kommt es weg.',
- 'Und in der Küche? Ein Würzöl mit Rosmarin, Thymian, Basilikum oder Bärlauch ist schnell gemacht und schmeckt, wie keines aus dem Laden schmeckt. Saubere Flasche, saubere und trockene Kräuter, '
- 'gutes Speiseöl darüber. Setz lieber oft ein kleines Fläschchen an als selten ein großes: Stell es kühl und brauch es heute oder morgen auf. So haben wir das gern, frisch aus der Küche auf den '
- 'Tisch.',
+ 'Und in der Küche? Ein Würzöl mit Rosmarin, Basilikum oder Oregano kannst du dir für den Schrank machen. Der Kniff: Die Kräuter baden vorher im Sauren, das hält die bösen Keime klein. Rühr 15 Gramm '
+ 'Zitronensäure in einen halben Liter warmes Wasser, leg etwa 50 Gramm Kräuter hinein, beschwer sie mit einem Teller, damit nichts herausschaut, und lass sie einen ganzen Tag liegen. Dann gut '
+ 'abtropfen, trocken tupfen und in etwa einen halben Liter gutes Speiseöl geben. Nach einem bis zehn Tagen, wenn es dir schmeckt, nimmst du die Kräuter heraus. Dunkel aufbewahrt steht es im Schrank, '
+ 'kühl bleibt der Duft länger. Thymian, Bärlauch und alles andere ohne Säurebad setzt du frisch an, stellst es kühl und brauchst es in wenigen Tagen auf.',
  'Essig ist sauer und hält viel besser. Auch hier muss alles bedeckt sein, und Deckel aus Metall mag er nicht.']
 
 STUFE = [

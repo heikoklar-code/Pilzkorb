@@ -8,7 +8,7 @@
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py`, gleiche Schlüssel und Zutaten. `EINLEITUNG` an den Anfang der Stufe.
 
-**Würzöle (Wunsch von Heiko 25.12.):** nicht weglassen, sondern aufklären; steht in `EINLEITUNG`, Ton einladend, keine abschreckenden Warnungen; eine Grundregel bleibt: kühl und heute oder morgen aufbrauchen ( BfR https://www.bfr.bund.de/cm/343/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus.pdf). Die 12 Öle und Essige der Stufe bleiben für ihren genannten Zweck. Nicht belegte Wirkungen sind so benannt.
+**Würzöle (Wunsch von Heiko 25.12.):** aufklären statt weglassen, einladend, und länger haltbar als 1 bis 2 Tage. In `EINLEITUNG` steht das Säurebad (3 % Zitronensäure, 24 Stunden), geprüft nur für Rosmarin, Basilikum, Oregano (und Knoblauch): https://objects.lib.uidaho.edu/uiext/uiext33171.pdf · https://extension.psu.edu/how-to-safely-make-infused-oils . Das BfR ist vorsichtiger (nicht auf Vorrat). Die 12 Öle und Essige der Stufe bleiben für ihren genannten Zweck.
 
 **Handgriffe (noch ohne Karte):** Glas trocken machen; Öl aufgießen bis bedeckt; Wasserbad; durchs Tuch abseihen; Lavendel abstreifen; Thymian rebeln; Blätter anwelken; Flasche beschriften; Brennnesseln mit Handschuhen schneiden.
 
