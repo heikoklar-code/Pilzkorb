@@ -139,7 +139,8 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .rblur{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(22px) brightness(.4)}.raum{position:absolute;left:50%;top:50%;width:844px;height:390px;transform-origin:center}.raum>*{position:absolute}.rbg{left:0;top:0;width:844px;height:390px;object-fit:cover}
 .ro{object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.5));pointer-events:none}
 .rs{z-index:7;min-height:40px;background:#fbf0da;border:2px solid #c8642a;border-radius:20px;padding:4px 14px;font:800 15px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45);cursor:pointer}
-.rbrett{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px 0}.rbrett figure{margin:0;display:flex;flex-direction:column;align-items:center;position:relative;text-align:center}.rbrett img{width:64px;height:64px;object-fit:contain;display:block}.rbrett figcaption{align-self:stretch;border-top:8px solid #9a6a3a;padding:3px 4px 0;font-size:12.5px;line-height:1.15;hyphens:auto;min-height:32px}.rbrett small{font-size:11.5px;margin:2px 0 3px}.rbrett .go{font-size:13px;padding:3px 14px;min-height:0;margin:0}.bonAn{background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:5px 9px;font-size:13.5px}
+.rbrett{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px 0}.rbrett figure{margin:0;display:flex;flex-direction:column;align-items:center;position:relative;text-align:center}.rbrett img{width:64px;height:64px;object-fit:contain;display:block}.rbrett figcaption{align-self:stretch;border-top:8px solid #9a6a3a;padding:3px 4px 0;font-size:12.5px;line-height:1.15;hyphens:auto;min-height:32px}.gtisch{display:flex;gap:10px;align-items:flex-start;border-top:6px solid #9a6a3a;padding:8px 0}.gtisch .gg{font-size:30px;line-height:1;width:40px;text-align:center}.gtisch .gi{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:14px}.gtisch img{width:60px;height:60px;object-fit:contain}.gtisch .go{font-size:14px;min-height:36px;padding:0 14px}.gtisch details .go{margin:3px 4px 3px 0}
+.rbrett small{font-size:11.5px;margin:2px 0 3px}.rbrett .go{font-size:13px;padding:3px 14px;min-height:0;margin:0}.bonAn{background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:5px 9px;font-size:13.5px}
 .rbrett figure>b{position:absolute;top:0;right:8px;background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:0 6px;font-size:12px}
 .rhot{z-index:6;background:none;border:0;padding:0;margin:0;cursor:pointer}
 .rs{color:transparent;background:transparent;border-color:transparent;box-shadow:none;transition:background-color .12s}.rhot:hover+.rs,.rs:hover,.rs:focus-visible{color:#3a2410;background:#fbf0da;border-color:#c8642a;box-shadow:0 3px 8px rgba(0,0,0,.45)}
@@ -149,7 +150,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .rnav{position:absolute;left:0;right:0;top:0;z-index:20;display:flex;gap:6px;padding:6px 8px;justify-content:flex-start}
 .rtab{position:relative;min-height:36px;background:#fbf0da;color:#3a2410;border:2px solid #8a5a32;border-radius:12px;padding:2px 11px;font:800 13px Grandstander,sans-serif;cursor:pointer}
 .rtab[aria-pressed="true"]{background:#c8642a;color:#fff;border-color:#fff3d6}.rtab.rmap{margin-left:0}.rtab.rweit{margin-left:auto;background:#c8642a;color:#fff;border-color:#fff3d6}
-@media (max-width:830px){.mwl{display:none}}.rtab:not(.rweit)+.rmap{margin-left:auto}@media (max-width:900px){.rnav{gap:4px;padding:6px 4px}.rtab{font-size:12px;padding:2px 7px}}
+@media (max-width:900px){.mwl{display:none}.rnav .rtab{padding-left:4px;padding-right:4px;min-width:0;font-size:12px}.rnav{gap:2px;padding-left:3px;padding-right:3px}}.rtab:not(.rweit)+.rmap{margin-left:auto}@media (max-width:900px){.rnav{gap:4px;padding:6px 4px}.rtab{font-size:12px;padding:2px 7px}}
 .hcard{position:absolute;left:50%;transform:translateX(-50%);top:48px;bottom:8px;width:min(820px,calc(100% - 104px));overflow:auto;background:#fbf0da;border-radius:18px;padding:8px 16px 12px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
 .rback{min-height:40px;background:#fff;border:2px solid #c8642a;border-radius:12px;padding:2px 12px;font:800 14px Grandstander,sans-serif;color:#7a3b12;cursor:pointer}
 .hcard .htabs{flex:1 1 0}.hcard .hhead{flex-wrap:nowrap}
@@ -1229,7 +1230,7 @@ const BN=10;let bx=null;
 const bSt=b=>{st.buch=st.buch||{};return st.buch[b]=st.buch[b]||{}};
 const bDone=(b,i)=>BUCH[b].st[i].r.filter(x=>bSt(b)[x.k]).length;
 const bOpen=b=>{let i=0;while(i<BUCH[b].st.length-1&&bDone(b,i)>=BN)i++;return i};
-const tabOk=k=>k==='kueche'?wbSt().lv>=1:k==='kraeuter'?wbSt().lv>=2&&bDone('kb',0)>=BN:true;
+const tabOk=k=>k==='kueche'||k==='gast'?wbSt().lv>=1:k==='kraeuter'?wbSt().lv>=2&&bDone('kb',0)>=BN:true;
 const bName=k=>k==='pilz'?'Speisepilze':SP[k].n;
 const bHave=k=>k==='pilz'?pilzN():(st.vorrat[k]||0);
 const bMarkt=x=>Object.values(x.m||{}).reduce((a,b)=>a+b,0);// Taler für das, was vom Markt kommt
@@ -1292,10 +1293,24 @@ const bonAktiv=()=>{const e=st.essen;if(!e||st.lvl>e.u)return null;const B=BONUS
   return {n:B.n,t:B.t(B.v[e.s-1],e.s),from:x.n,bis:r===0?'bis zum Ende dieses Waldstücks':r===1?'bis zum Ende des nächsten Waldstücks':`noch ${r} weitere Waldstücke`}};
 const essen=k=>{const L=lager(),id='kb:'+k;if(!(L[id]>0))return;L[id]--;const art=bonusArt(k);
   st.essen={k,art,s:kbStufe(k),u:st.lvl+(art==='weg'?3:1)};save();tune([523,659,784]);renderHut()};
+// ===== Gaststube: Gerichte aus dem Lager servieren (nicht am Markt) =====
+const GAST=[['Der Wanderer','🎒'],['Die Postbotin','✉️'],['Der alte Förster','🌲']],GPREIS=[5,8,12,16,20];
+const gastSt=()=>{if(!st.gast||st.gast.lvl!==st.lvl){const all=BUCH.kb.st.slice(0,bOpen('kb')+1).flatMap(s=>s.r.map(x=>x.k));st.gast={lvl:st.lvl,w:shuffle(all).slice(0,GAST.length),d:GAST.map(()=>null)};save()}return st.gast};
+// Ein Gericht bringt nie mehr, als seine Zutaten zum Kaufen kosten
+const gastPreis=(k,wunsch)=>{const x=bRec('kb',k),kauf=Object.entries(x.w).reduce((a,[w,c])=>a+c*bCost(w),0)+bMarkt(x),p=Math.round(GPREIS[kbStufe(k)-1]*(wunsch?1.5:1));return kauf?Math.min(p,kauf):p};
+const gastDa=()=>Object.keys(lager()).filter(i=>i.startsWith('kb:')&&lager()[i]>0).map(i=>i.slice(3));
+const servieren=(i,k)=>{const g=gastSt(),L=lager();if(g.d[i]||g.d.some(d=>d&&d.k===k)||!(L['kb:'+k]>0))return;const t=gastPreis(k,k===g.w[i]);L['kb:'+k]--;g.d[i]={k,t};st.taler=(st.taler||0)+t;save();hud();tune([660,880,1100]);renderHut()};
+const gastHtml=()=>{const g=gastSt(),L=gastDa(),frei=L.filter(k=>!g.d.some(d=>d&&d.k===k)),knopf=(i,k,alt)=>`<button class="go${alt?' alt':''}" type="button" data-serv="${i}:${k}">${bRec('kb',k).n}: ${gastPreis(k,k===g.w[i])} Taler</button>`;
+  return `<div class="lgrp gast"><p class="hint">Hier essen deine Gäste. Wer sein Wunschgericht bekommt, zahlt meist mehr. Jedes Gericht kommt nur einmal auf den Tisch. Im nächsten Waldstück kommen neue Wünsche. Du hast <b>${st.taler||0} Taler</b>.</p>`+
+  (L.length?'':'<p>Dein Lager ist noch leer. Koch zuerst etwas in der Küche.</p>')+
+  GAST.map(([n,ic],i)=>{const d=g.d[i],w=bRec('kb',g.w[i]),andere=frei.filter(k=>k!==g.w[i]);
+    return `<div class="gtisch"><div class="gg" aria-hidden="true">${ic}</div><div class="gi"><b>${n}</b>`+(d?`<span>Hat ${bRec('kb',d.k).n} gegessen und ${d.t} Taler dagelassen. ${d.k===g.w[i]?'Genau das Richtige!':'Danke, das war gut.'}</span>`:
+      `<span>Wünscht sich: <b>${w.n}</b>${frei.includes(g.w[i])?'':' (hast du gerade nicht)'}</span>`+(frei.includes(g.w[i])?knopf(i,g.w[i]):'')+(andere.length?`<details><summary>Etwas anderes servieren</summary>${andere.map(k=>knopf(i,k,1)).join('')}</details>`:''))+
+    `</div>${buImg(d?bRec('kb',d.k):w)}</div>`}).join('')+'</div>'};
 // Zutaten verbrauchen, Punkte und Wissen geben, Eintrag abhaken
 const buLohn=(b,k,err)=>{const x=bRec(b,k);Object.entries(x.w).forEach(([w,c])=>{for(let n=0;n<c;n++){const q=w==='pilz'?pilzKeys().sort((a,z)=>st.vorrat[z]-st.vorrat[a])[0]:w;st.vorrat[q]--}});st.taler=(st.taler||0)-bMarkt(x);
   const o=bOpen(b),neu=!bSt(b)[k],hb=haltbar(b,k);if(hb){const L=lager();L[b+':'+k]=(L[b+':'+k]||0)+1}bSt(b)[k]=1;st.score+=neu?5:2;if(neu)st.know+=2;save();hud();tune([523,659,784,1046]);
-  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer, dort kannst du es essen.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
+  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer. Du kannst es selbst essen oder in der Gaststube servieren.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
 const buchClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-hgk]'))){hgOpen(b.dataset.hgk);return true}
   if((b=t.closest('[data-br]'))){const [bb,k]=b.dataset.br.split(':');bx={b:bb,k,ph:'read'};renderHut();bTop();return true}
@@ -1319,7 +1334,9 @@ const buchClick=e=>{const t=e.target;let b;
     renderHut();bTop();return true}
   return false};
 const KUECHE=0;// Küche erscheint erst mit dem Kochbuch
-const HT=[['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Naturkunde','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
+// Gezeichneter Platzhalter, bis es ein gemaltes Bild der Gaststube gibt
+const GASTBG=`url("data:image/svg+xml;charset=utf-8,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 390" preserveAspectRatio="xMidYMid slice"><rect width="844" height="390" fill="#8a5a32"/>'+Array.from({length:14},(_,i)=>`<rect x="${i*62}" width="3" height="300" fill="#5f3a1e"/>`).join('')+'<rect y="290" width="844" height="100" fill="#5f3a1e"/><g fill="#ffd87a" stroke="#3a2410" stroke-width="8"><rect x="14" y="90" width="70" height="110"/><rect x="760" y="90" width="70" height="110"/></g></svg>')}")`;
+const HT=[['gast','Gaststube','🍲'],['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Naturkunde','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
 // Roter Punkt am Reiter: dort gibt es gerade etwas Neues zu tun
 const nxStage=(L,cur)=>cur<L.length?L[cur]:null;
 const learnGroups=()=>[['Pilzkunde',STAGES,st.stage,'data-learn'],['Kräuterwissen',HSTAGES,st.hstage||0,'data-hlearn'],['Kochkunst',CSTAGES,st.cstage||0,'data-clearn'],...(ANGEL?[['Gewässerkunde',GSTAGES,st.gstage||0,'data-glearn']]:[])];
@@ -1329,6 +1346,7 @@ const htDot=k=>{try{
   if(k==='quiz')return (wqLeft()>0&&knownK().length>0)||(VQN-vqSt().n>0&&VQA().some(vqOpen));
   if(k==='kueche')return bDot('kb');if(k==='kraeuter')return bDot('hk');
   if(k==='vorrat')return !!(st.weck&&st.lvl>st.weck.lvl);
+  if(k==='gast'){const g=gastSt(),L=gastDa();return g.w.some((k,i)=>!g.d[i]&&L.includes(k)&&!g.d.some(d=>d&&d.k===k))}
   if(k==='gesch')return erzNew();
   }catch(e){}return false};
 const lernenHtml=()=>wbBookHtml();
@@ -1348,36 +1366,37 @@ const SPR_OMA=['Nimm nur, was du heute auch verarbeitest. Der Wald ist kein Lade
 SPR_OPA=['Lass immer etwas stehen, für die Tiere und für das nächste Jahr.','Wir nehmen nur, was in den Vorrat passt. Was verdirbt, hat der Wald umsonst hergegeben.','Beim Holz ist es genauso: Nur so viel schlagen, wie nachwächst. Die Förster nennen das schon seit über 300 Jahren Nachhaltigkeit.','Bei meinen Bienen lasse ich immer genug Honig im Stock. Sie brauchen ihn selbst für den Winter.','Erst schauen, dann ernten. Und immer so, dass die Natur nicht darunter leidet.'],
 sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
 // ===== Räume in Omas Haus: Gute Stube, Küche, Vorratskammer, Kräuterapotheke, Marktstand (Bühne 844×390) =====
-const RAUM_VON=k=>({kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'markt'})[k]||'stube';
+const RAUM_VON=k=>({gast:'gast',kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'markt'})[k]||'stube';
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
  stube:{n:'Gute Stube',bild:[['oma_sitzend',105,8,262,3],['opa',772,8,285,3],['henkelkorb',300,88,100,5],['wissensbuch',428,92,84,5],['teetasse_honig',540,94,60,5],['hauskatze',672,2,92,5]],
   s:[['quiz','Quiz bei Oma',48,128,[10,122,165,258],[118,128]],['korb','Korb zeigen',244,308,[244,200,115,150],[336,222]],['lernen','Naturkunde',398,308,[390,215,80,135],[450,222]],['gesch','Opa erzählt',690,70,[690,70,135,270],[790,116]],['tiere','Tiere am Fenster',150,62,[176,50,130,145],[276,70]]]},
  kueche:{n:'Küche',bild:[['oma_kocht',650,138,188],['buch_kochbuch',775,126,78,5],['kraeuterquark',574,128,56,5]],s:[['kueche','Am Herd kochen',52,190,[40,140,235,210],[200,152]],['kueche','Kochbuch',724,272,[724,180,95,135],[800,192]]]},
+ gast:{n:'Gaststube',bild:[],s:[]},
  vorrat:{n:'Vorratskammer',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['vorrat','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
  kraeuter:{n:'Kräuterapotheke',bild:[['oma_kraeuter',215,6,268,3],['buch_heilkunde',560,126,70,5]],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',484,274,[480,190,130,125],[570,198]]]},
  markt:{n:'Marktstand',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
   s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
-const RAUM_TABS={stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat'],kraeuter:['kraeuter'],markt:['markt']};
+const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat'],kraeuter:['kraeuter'],markt:['markt']};
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
 const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
 const raumNav=()=>navHtml(hr,{id:1});
 const raumFit=()=>{const e=$('raumB');if(e)e.style.transform=`translate(-50%,-50%) scale(${Math.min($('hutC').clientWidth/844,$('hutC').clientHeight/390)})`};
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
-const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);
+const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);else if(hr==='gast')htab='gast';
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
   const opaT=htab==='vorrat'||htab==='gesch';const tabT=htab||{stube:'korb',kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'markt'}[hr];
-  const txt=talk||(tabT!=='korb'?{lernen:'',quiz:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Kräuterstube. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
+  const txt=talk||(tabT!=='korb'?{lernen:'',quiz:'',gast:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Kräuterstube. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
   const fuss=l?`${st.ort==='wiese'?'Auf der Wiese':'Im Wald'} stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
-  $('hutC').style.backgroundImage=htab?`url(img/raeume/${hr}.webp)`:'';
+  $('hutC').style.backgroundImage=hr==='gast'?GASTBG:htab?`url(img/raeume/${hr}.webp)`:'';
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
     $('hutC').innerHTML=raumNav()+`<img class="rblur" src="img/raeume/${hr}.webp" alt=""><div class="raum" id="raumB"><img class="rbg" src="img/raeume/${hr}.webp" alt="">${R_.bild.map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<small class="rfuss">${fuss}</small></div>`;
     raumFit();return}
-  if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,markt:marktHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
-  $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead"><button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button><h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
+  if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,markt:marktHtml,gast:gastHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
+  $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead">${hr==='gast'?'':`<button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button>`}<h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
    +body
    +`${l?`<small>In diesem Waldstück stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}</div>`};
 const pilzKeys=()=>Object.keys(st.vorrat).filter(k=>isM(k)&&!SP[k].twin&&st.vorrat[k]>0);
@@ -2449,6 +2468,7 @@ $('hutC').addEventListener('click',e=>{
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
   const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Bring mir erst ein paar Funde aus dem Wald, dann frage ich dich.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
+  const sv=e.target.closest('[data-serv]');if(sv){const [i,k]=sv.dataset.serv.split(':');servieren(+i,k);return}
   const es=e.target.closest('[data-ess]');if(es){essen(es.dataset.ess);return}
   const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=wqW()+bon('hell');tune([880,1100,1320])}else beep(260,.25,'square',200);
     wqQ.res=(ok?`<b>Richtig! +${wqW()+bon('hell')} Wissen.</b> `:'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
@@ -4178,6 +4198,7 @@ const hofSvg=()=>{const se=sea(),win=se===1,m=mon(),sky=SE[se].sky||['#cfe6f2','
   s+=`<g stroke="#7a5030" stroke-width="7" fill="none"><path d="M250 185 H500 M290 135 V185 M460 135 V185"/></g>`;
   s+=fl2('stube',`<rect x="352" y="196" width="50" height="74" rx="24" fill="#7a4a26" stroke="#3a2410" stroke-width="3"/><circle cx="390" cy="236" r="4" fill="#f2b632"/>`);
   s+=fl2('kueche',`<rect x="268" y="200" width="58" height="46" fill="#ffd87a" stroke="#7a5030" stroke-width="5"/><path d="M297 200 v46 M268 223 h58" stroke="#7a5030" stroke-width="3"/>`);
+  if(ok('gast'))s+=fl2('gast',`<rect x="422" y="192" width="56" height="30" rx="4" fill="#ffd87a" stroke="#7a5030" stroke-width="5"/><path d="M450 192 v30" stroke="#7a5030" stroke-width="3"/>`);
   s+=fl2('vorrat',`<path d="M430 270 L438 228 H488 L496 270Z" fill="#8a5a32" stroke="#3a2410" stroke-width="3"/><path d="M463 228 V270" stroke="#3a2410" stroke-width="3"/>`);
   // Kräuterschuppen, Werkbank, Markt, Hühner, Kompost
   s+=fl2('kraeuter',`<rect x="166" y="188" width="84" height="82" fill="#c9a06a" stroke="#7a5030" stroke-width="3"/><path d="M158 192 L250 160 V192Z" fill="${dach}"/>`+[182,202,222].map(x=>`<path d="M${x} 196 v14 q-9 12 0 24 q9 -12 0 -24" fill="#5a8a3a" stroke="#3b6a23" stroke-width="2"/>`).join(''));
@@ -4187,7 +4208,7 @@ const hofSvg=()=>{const se=sea(),win=se===1,m=mon(),sky=SE[se].sky||['#cfe6f2','
   s+=fl2('huehner',huhn(232,330,'#fff')+huhn(282,342,'#a8673a')+huhn(196,348,'#3a2a20'));
   s+=fl2('kompost',`<path d="M360 362 Q400 300 446 362Z" fill="#5a3e26"/><g stroke="#8a6a3a" stroke-width="5" fill="none"><path d="M352 362 V328 M452 362 V328 M352 336 H452"/></g><path d="M388 340 q8 -10 16 0 t16 0" stroke="#e0908a" stroke-width="5" fill="none"/>`);
   if(win)s+=Array.from({length:80},(_,i)=>`<circle cx="${(i*131)%844}" cy="${(i*89)%390}" r="${1.5+i%3}" fill="#fff" opacity=".8"/>`).join('');
-  s+=schild('stube',377,186,'Gute Stube')+(ok('kueche')?schild('kueche',297,262,'Küche'):'')+(ok('vorrat')?schild('vorrat',464,284,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',196,150,'Kräuter'):'')+schild('werk',566,156,'Werkbank')+(ok('markt')?schild('markt',595,362,'Marktstand'):'')+schild('huehner',236,362,'Hühner')+schild('kompost',404,364,'Kompost')+schild('wald',762,252,'Zum Wald →')+schild('wiese',76,312,'← Zur Wiese');
+  s+=schild('stube',377,186,'Gute Stube')+(ok('gast')?schild('gast',458,160,'Gaststube'):'')+(ok('kueche')?schild('kueche',297,262,'Küche'):'')+(ok('vorrat')?schild('vorrat',464,284,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',196,150,'Kräuter'):'')+schild('werk',566,156,'Werkbank')+(ok('markt')?schild('markt',595,362,'Marktstand'):'')+schild('huehner',236,362,'Hühner')+schild('kompost',404,364,'Kompost')+schild('wald',762,252,'Zum Wald →')+schild('wiese',76,312,'← Zur Wiese');
   return s+'</svg>'};
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.display='block';document.body.classList.add('hofon')};
 const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank()};
