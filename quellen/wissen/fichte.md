@@ -73,7 +73,7 @@ Quellen: inFranken „Klassischer fränkischer Maiwipfelsirup“; gartenjournal.
 2. **Instrumentenbauer** wählen für die Decke von Geigen und Klavieren **feinringige, ganz gerade** gewachsene Fichte, das **Klangholz**. Enge Ringe machen Fichtenholz auch **schwerer und dichter** als breite.
    - Frage: Welche Fichte sucht ein Geigenbauer?
    - ✔ gerade gewachsen mit feinen, engen Ringen · ✘ schnell gewachsen mit sehr breiten Ringen · ✘ stark gedreht mit vielen großen Ästen
-3. **Drehwuchs** nennt man Stämme, deren Fasern wie eine Schraube verlaufen. Man sieht es an **schrägen Rissen** in trockenem Holz oder Rinde. Stark gedrehtes Holz **verzieht sich** beim Trocknen und taugt schlecht für gerade Balken.
+3. **Drehwuchs** nennt man Stämme, deren Fasern wie eine Schraube verlaufen. Man sieht es an **schrägen Rissen** in trockenem Holz oder Rinde. Stark gedrehtes Holz **verzieht sich** beim Trocknen und taugt schlecht für gerade Balken. Aus dem Harz der Fichte rührte man früher die Pechsalbe für Risse und Splitterstellen. Mehr dazu erfährst du in der Heilkunde.
    - Frage: Was passiert mit stark drehwüchsigem Fichtenholz beim Trocknen?
    - ✔ Es verzieht sich deutlich · ✘ Es wird weich wie ein Schwamm · ✘ Es bleibt völlig gerade und glatt
 

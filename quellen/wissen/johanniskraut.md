@@ -70,7 +70,7 @@ Quellen: gartenjournal.net „Johanniskraut ernten“ (kleine Bündel kopfüber,
 1. „**Was auf der Weide wächst, ist gutes Futter**“ stimmt hier nicht: Fressen **hellhäutige Weidetiere** viel Johanniskraut, können sich ihre hellen Hautstellen in der Sonne **entzünden**.
    - Frage: Was kann viel Johanniskraut bei hellhäutigen Weidetieren auslösen?
    - ✔ Sonnenbrand-artige Entzündungen der Haut · ✘ blaue Zungen nach dem Fressen · ✘ dichteres Winterfell im Sommer
-2. Manche reiben sich **Rotöl**, ein Öl mit Johanniskraut-Blüten, **vor dem Sonnenbad** ein, weil es so schön rot ist. Das ist **falsch**: Der rote Farbstoff macht die Haut lichtempfindlicher.
+2. Manche reiben sich **Rotöl**, ein Öl mit Johanniskraut-Blüten, **vor dem Sonnenbad** ein, weil es so schön rot ist. Das ist **falsch**: Der rote Farbstoff macht die Haut lichtempfindlicher. Wofür man Rotöl und die Salbe daraus nahm, etwa bei rauer Haut und müden Muskeln, erfährst du in der Heilkunde.
    - Frage: Gehört Rotöl vor dem Sonnenbad auf die Haut?
    - ✔ nein, es macht die Haut lichtempfindlicher · ✘ ja, es schützt wie Sonnencreme · ✘ ja, es bräunt ohne jedes Risiko
 3. Die alte Regel „**um Johanni sammeln**“ hat einen Kern: Zur **Vollblüte** steckt besonders viel Wirkstoff in den Spitzen. Der Kalendertag zählt aber weniger als der **Stand der Blüte**.

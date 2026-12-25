@@ -67,7 +67,7 @@ Quellen: waldwissen.net „In und an der Eiche“, „Eichenschäden“ (Ursache
 Quellen: Ökotest „Kann man Eicheln essen?“; Utopia „Eicheln zubereiten“; LWF Bayern Merkblatt 20 „Scheitholz“; LWF Wissen 75 „Das Holz der Eiche: Eigenschaften und Verwendung“ (Rissneigung, schonende Trocknung, Stirnflächen-Schutz).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus **Galläpfeln** machte man jahrhundertelang **Eisengallus-Tinte**. Die Kugeln an den Blättern wachsen durch **Gallwespen** und sind voll **Gerbstoff**. Zerstoßen, ausgezogen und mit **Eisenvitriol** vermischt, entsteht daraus schwarze, sehr haltbare Tinte.
+1. Aus **Galläpfeln** machte man jahrhundertelang **Eisengallus-Tinte**. Die Kugeln an den Blättern wachsen durch **Gallwespen** und sind voll **Gerbstoff**. Zerstoßen, ausgezogen und mit **Eisenvitriol** vermischt, entsteht daraus schwarze, sehr haltbare Tinte. Gerbstoff steckt auch in der Rinde: Wofür man sie als Umschlag für gereizte Haut nahm, erfährst du in der Heilkunde.
    - Frage: Was braucht man neben Galläpfeln für die alte Urkundentinte?
    - ✔ Eisenvitriol, ein Eisensalz · ✘ Kalk, der von der Hauswand stammt · ✘ Essig mit zerstoßenen Eicheln
 2. Alte Meinung: **„Eiche hält ewig.“** Prüfen: Nur das dunkle **Kernholz** ist sehr haltbar, und vor allem **unter Wasser**. In **feuchter Erde** fault auch Eiche, in Versuchen schneller als ihr guter Ruf erwarten lässt. Pfosten hält man darum möglichst **vom Boden weg**.

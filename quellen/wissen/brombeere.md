@@ -67,7 +67,7 @@ Quellen: LWG Bayern, Gartenakademie „Brombeeren schneiden“ (Fruchtbildung an
 Quellen: LWG Bayern „Brombeeren schneiden“; LfL Bayern, Information „Kirschessigfliege“ (Salzwassertest, Entsorgung); Utopia „Brombeeren einfrieren“; gartenjournal.net „Brombeeren einfrieren“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher machte man aus **fermentierten Brombeerblättern** einen **Ersatz für schwarzen Tee**, ganz ohne Koffein. Schon 1920 wurde dafür ein Verfahren angemeldet.
+1. Früher machte man aus **fermentierten Brombeerblättern** einen **Ersatz für schwarzen Tee**, ganz ohne Koffein. Schon 1920 wurde dafür ein Verfahren angemeldet. Als Hausmittel nahm man den Tee aus den Blättern bei leichtem Durchfall und zum Gurgeln. Mehr dazu erfährst du in der Heilkunde.
    - Frage: Was machte man früher aus fermentierten Brombeerblättern?
    - ✔ einen Ersatz für schwarzen Tee · ✘ Schuhsohlen · ✘ Tinte
 2. Beim „Fermentieren“ werden die Blätter **zerkleinert**, leicht feucht in ein Tuch gewickelt und **zwei bis drei Tage warm** gelagert, dann getrocknet. Täglich nachsehen, damit nichts schimmelt.

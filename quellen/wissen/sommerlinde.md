@@ -57,7 +57,7 @@ Quellen: waldwissen.net „Winterlinde und Sommerlinde“; NW-FVA, Porträt „S
 1. Die **Blüten samt Flügelblatt** pflückt man **trocken** und **frisch geöffnet**, nicht nass oder verblüht.
    - Frage: Wann pflückst du Lindenblüten?
    - ✔ bei trockenem Wetter, frisch geöffnet · ✘ gleich nach einem Regenschauer · ✘ erst wenn sie braun geworden sind
-2. Man **trocknet** sie **luftig im Schatten** und hebt sie **dunkel und trocken** in einem Glas oder Beutel auf.
+2. Man **trocknet** sie **luftig im Schatten** und hebt sie **dunkel und trocken** in einem Glas oder Beutel auf. Wofür man den Blütentee nahm, etwa bei Erkältung, erfährst du in der Heilkunde.
    - Frage: Wie trocknen Lindenblüten am besten?
    - ✔ luftig im Schatten · ✘ in der prallen Sonne · ✘ im feuchten Badezimmer
 3. Das weiche Holz lässt sich **in jede Richtung schnitzen**, ist aber **nicht haltbar** und wird gern vom **Nagekäfer** befallen. Es gehört darum nach **drinnen**.
