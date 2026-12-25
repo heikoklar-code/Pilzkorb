@@ -133,14 +133,14 @@
     "satz": "Streife die Beeren mit einer Gabel nach unten ab."
    },
    {
-    "bild": "hg_holunder_3",
-    "titel": "Grünes raus",
-    "satz": "Nimm grüne und rote Beeren heraus."
-   },
-   {
     "bild": "hg_holunder_4",
     "titel": "Stiele weg",
     "satz": "Auch die kleinen Stiele kommen weg."
+   },
+   {
+    "bild": "hg_holunder_3",
+    "titel": "Grünes raus",
+    "satz": "Nimm grüne und rote Beeren heraus."
    }
   ]
  },
