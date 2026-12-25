@@ -86,3 +86,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Heilkunde: Giftpflanzen (25.12.2026, noch in keinem Paket)
 - 8 Lese-Seiten „Giftpflanzen in der alten Heilkunde“ eingebaut (`quellen/buecher/giftpflanzen.py`): kein Zubereiten, mit Merksätzen und Fragen.
+
+## Heilkunde Zusatz A: Kräuter und Früchte (25.12.2026, noch nicht im Spiel)
+- 14 Anwendungen mit Text, Merksätzen, Fragen und Durchspielen, vollständig bebildert: `quellen/werkstatt/heilkunde/zusatz_a.py` (`LIESMICH_Zusatz_A.md`). Von Heiko am 25.12. zum Einbau freigegeben („einbauen“), an den Einbau-Strang übergeben.
