@@ -2,7 +2,7 @@
 
 **Fertig:** 12 Einträge: `stufe1.py` (Texte, je 3 Bilder), `lernen1.py` (Merksätze, Fragen), `muster/anwendungen/*.json` (Zuschauen, Mitmachen, Aus dem Kopf). Der Nutzer hat noch nichts geprüft.
 
-**Fehlt:** 42 Bilder, Prompt `quellen/prompts/Serie284_Prompt.txt`, **noch nicht bestellt** (erst nach dem Ja des Nutzers).
+**Fehlt:** 42 Bilder, Prompt `quellen/prompts/Serie284_Prompt.txt`, bestellt am 25.12. nach Freigabe des Nutzers: `batch_6b2df83907a081909d311c329ce1a48b`, Bilder nach /mnt/project-files/heilkunde/bilder/Serie284/.
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe1.py` ersetzt den bisherigen Block "Sammeln und Tee" in `quellen/buecher/inhalt.py`, gleiche Schlüssel. `EINLEITUNG` an den Anfang der Stufe.
 
