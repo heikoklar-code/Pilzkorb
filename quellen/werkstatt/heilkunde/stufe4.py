@@ -1,68 +1,15 @@
 # -*- coding: utf-8 -*-
-"""Heilkunde Stufe 4 "Öle und Essige" (noch nicht im Spiel). Aufbau wie stufe5.py.
+"""Heilkunde Stufe 4 "Essige" (noch nicht im Spiel). Aufbau wie stufe5.py.
 r(Schlüssel, Name, Bilder[in zeitlicher Reihenfolge, letztes = Hauptbild], Wald-Zutaten, weitere Zutaten, Schritte, falsche Zutaten, kurzer Oma-Satz, Text)"""
 def r(k, n, bilder, wald, dazu, schritte, falsch, oma, text):
     return {'k': k, 'n': n, 'img': bilder[-1], 'bilder': bilder, 'w': wald, 'z': dazu, 's': schritte, 'f': falsch, 'o': oma, 't': text}
 
-NAME = 'Öle und Essige'
-EINLEITUNG = ['Diesmal holen wir die Kraft der Pflanzen mit Öl und mit Essig heraus. Das nennt man einen Auszug: Die Pflanze liegt eine Weile darin, und dann wird abgeseiht, also durch ein Tuch gegossen, damit '
- 'die Pflanzenteile zurückbleiben.',
- 'Beim Öl gilt: Glas und Pflanzen müssen trocken sein, und das Öl muss alles bedecken. Mach nur kleine Mengen. Die Öle, die du hier lernst, sind für die Haut. Riecht eines ranzig oder sieht es '
- 'seltsam aus, kommt es weg.',
- 'Und in der Küche? Ein Würzöl machen wir aus getrockneten Kräutern: Rosmarin, Thymian, Oregano oder Basilikum. Häng die Zweige luftig auf, bis sie rascheln. Gib eine gute Handvoll in eine saubere, '
- 'trockene Flasche und gieß einen halben Liter gutes Speiseöl darüber, bis alles bedeckt ist. Zwei bis drei Wochen darf es ziehen, ab und zu schwenkst du es. Dann durch ein Tuch abseihen und in eine '
- 'saubere Flasche füllen. Im Kühlschrank hält es etwa drei Monate. Riecht es einmal ranzig oder steigen Bläschen auf, kommt es weg.',
- 'Essig ist sauer und hält viel besser. Auch hier muss alles bedeckt sein, und Deckel aus Metall mag er nicht.']
+NAME = 'Essige'
+EINLEITUNG = ['Diesmal holen wir die Kraft der Pflanzen mit Essig heraus. Das nennt man einen Auszug: Die Pflanze liegt eine Weile darin, und dann wird abgeseiht, also durch ein Tuch gegossen, damit die '
+ 'Pflanzenteile zurückbleiben.',
+ 'Essig ist sauer und hält gut. Alles muss bedeckt sein, und Deckel aus Metall mag er nicht.']
 
 STUFE = [
- r('ringeloel', 'Ringelblumenöl', ['ringelblume', 't_ringelblume', 'hk_ringeloel_fertig'], {},
-   ['getrocknete Ringelblumenblüten', 'gutes Pflanzenöl', 'ein trockenes Schraubglas'],
-   ['Die Blüten ganz trocken ins Glas füllen', 'Mit Öl übergießen, bis alles bedeckt ist', 'Warm stellen und ab und zu schwenken', 'Nach einigen Wochen durch ein Tuch abseihen', 'Dunkel und kühl aufbewahren'],
-   ['nasse frische Blüten', 'Wasser dazu', 'in den Salat geben'],
-   'Zum Einreiben für raue Haut, nicht zum Essen. Ein Tropfen Wasser, und das ganze Glas verdirbt.',
-   ['Wenn die Haut an den Händen vom Garten ganz rau war, stand bei uns die gelbe Flasche auf dem Tisch. Die Ringelblumen dafür wachsen neben dem Salat. Wir zupfen die Blüten an einem sonnigen Vormittag und lassen sie auf einem Tuch trocknen, bis sie rascheln.',
-    'Dann kommen sie in ein trockenes Glas, und Öl wird darüber gegossen, bis keine Blüte mehr herausschaut. So etwas nennt man einen Ölauszug: Das Öl zieht Stoffe aus der Pflanze heraus. Warm, aber nicht in der prallen Hitze, steht es drei bis vier Wochen. Zum Schluss gießen wir es durch ein Tuch, das heißt abseihen.',
-    'Auch heute sagt man: Bei gereizter Haut und kleinen Schrammen darf man Ringelblume nehmen, das hat sich lange bewährt. Sie ist mit Kamille und Gänseblümchen verwandt, das sind die Korbblütler. Wer die nicht verträgt, lässt das Öl weg. Für Kinder unter sechs ist es nichts, und gegessen wird es nicht.']),
- r('rotoel', 'Rotöl aus Johanniskraut', ['johanniskraut', 'johanniskraut_rot', 'hk_rotoel_fertig'], {},
-   ['blühendes Johanniskraut, angewelkt', 'Olivenöl', 'ein weites Glas'],
-   ['Blüten und Knospen an einem trockenen Tag pflücken', 'Anwelken lassen', 'Leicht zerdrücken und mit Öl bedecken', 'Wochenlang hell stehen lassen, bis es rot wird', 'Abseihen und dunkel lagern'],
-   ['die ganze Pflanze mit Wurzel', 'Wasser', 'Essig und Salz'],
-   'Rot wie Blut, dabei aus gelben Blüten. Halt ein Blatt gegen das Licht: Lauter helle Pünktchen, und die Knospe färbt dir die Finger rot, dann ist es das richtige. Nach dem Einreiben bleibst du aus der Sonne.',
-   ['Um Johanni herum, Ende Juni, blüht am Wegrand das Johanniskraut, gelb wie kleine Sonnen. Halt ein Blatt gegen das Licht: Du siehst lauter helle Pünktchen. Zerreibst du eine Knospe, werden die Finger rot. Daran erkennst du das echte.',
-    'Wir pflücken Blüten und Knospen an einem trockenen Tag, lassen sie kurz anwelken, also etwas schlapp werden, und drücken sie leicht an. In einem weiten Glas mit Öl stehen sie dann vier bis sechs Wochen im Hellen. Die ersten Tage liegt nur ein Tuch drauf, damit die Feuchtigkeit entweichen kann. Am Ende ist das Öl rot wie Kirschsaft, und wir seihen es durch ein Tuch ab.',
-    'Zum Einreiben rauer Haut und verspannter Muskeln, bei Hexenschuss und blauen Flecken hat es eine lange Tradition. Danach geh lieber nicht gleich in die pralle Sonne, die Haut kann empfindlicher sein. Und Johanniskraut zum Schlucken ist etwas ganz anderes: Es verträgt sich mit vielen Tabletten nicht, auch nicht mit der Pille.']),
- r('lavendeloel', 'Lavendelöl', ['lavendel', 't_lavendel', 'hk_lavendeloel_fertig'], {},
-   ['getrocknete Lavendelblüten', 'Pflanzenöl', 'ein Schraubglas'],
-   ['Die Blüten abstreifen', 'Ins trockene Glas füllen', 'Mit Öl bedecken', 'Warm stehen lassen und schwenken', 'Abseihen und beschriften'],
-   ['Spiritus zum Trinken', 'feuchte Blüten', 'Zucker'],
-   'Ein paar Tropfen an die Schläfen. Deine Uroma roch immer danach.',
-   ['Deine Uroma roch immer ein wenig nach Lavendel. Vor dem Schlafengehen hat sie sich zwei Tropfen von ihrem Öl an die Schläfen getupft, das sind die weichen Stellen neben den Augen.',
-    'Wir schneiden den Lavendel, wenn die ersten Blütchen aufgehen, und hängen die Büschel kopfüber zum Trocknen auf. Dann streifen wir die Blüten ab, füllen sie in ein trockenes Glas und bedecken sie mit Öl. Drei bis vier Wochen steht es warm, dann wird abgeseiht, also durch ein Tuch gegossen.',
-    'Auch für eine Massage am Abend nimmt man es gern. Der Duft tut vielen gut und macht ruhig. Bewiesen ist von unserem selbst gemachten Öl nichts, es ist ein altes Hausmittel. Manche bekommen davon Ausschlag, darum probier erst einen Tupfer am Arm. Und halte es von den Augen fern.']),
- r('kamilloel', 'Kamillenöl', ['kamille', 't_kamille', 'hk_kamilloel_fertig'], {},
-   ['getrocknete Kamillenblüten', 'Pflanzenöl', 'ein Wasserbad'],
-   ['Blüten und Öl in eine Schüssel geben', 'Im Wasserbad sanft erwärmen', 'Lange warm halten, ohne dass es brutzelt', 'Durch ein Tuch abseihen', 'Dunkel aufbewahren'],
-   ['direkt auf der Herdflamme', 'Wasser ins Öl', 'kochend auf die Haut'],
-   'Wasserbad, nicht Flamme. Verbranntes Öl stinkt und taugt nichts.',
-   ['Kamille kennst du als Tee. Für die Haut haben wir ein Öl daraus gemacht, für trockene Stellen an Ellbogen und Schienbein. Die echte Kamille erkennst du am hohlen Blütenboden: Schneidest du das gelbe Köpfchen auf, ist es innen leer.',
-    'Diesmal geht es schneller. Die getrockneten Blüten kommen mit dem Öl in eine Schüssel, und die Schüssel steht in einem Topf mit heißem Wasser. Das heißt Wasserbad: So wird das Öl warm, aber nie so heiß, dass es brutzelt. Etwa zwei Stunden halten wir es warm, dann seihen wir es durch ein Tuch ab.',
-    'Kamille auf gereizter Haut ist auch heute anerkannt, weil man sie schon sehr lange so benutzt. Sie ist ein Korbblütler. Wer die nicht verträgt, lässt das Öl weg. Nicht in die Augen und nicht auf offene Wunden.']),
- r('gaensoel', 'Gänseblümchenöl', ['gaensebluemchen', 'hk_gaensesalbe_trocken', 'hk_gaensoel_fertig'], {},
-   ['getrocknete Gänseblümchen', 'Pflanzenöl', 'ein kleines Glas'],
-   ['Blüten von der ungedüngten Wiese pflücken', 'Gründlich trocknen', 'Mit Öl bedecken', 'Zwei bis vier Wochen ziehen lassen', 'Abseihen'],
-   ['klatschnasse Blüten', 'Waschmittel', 'Mehl'],
-   'Die Arnika der kleinen Leute, für blaue Flecken. Offene Wunden lässt du damit in Ruhe.',
-   ['Wenn einer von uns Kindern mit blauen Knien heimkam, sagte meine Mutter: „Hol die Gänseblümchen.“ Wir nennen das Öl die Arnika der kleinen Leute.',
-    'Die Blüten pflücken wir an einem sonnigen Tag auf einer Wiese, die nicht gedüngt ist und auf der keine Hunde laufen. Auf einem Tuch trocknen sie gründlich, denn in den dicken gelben Köpfchen hält sich die Feuchtigkeit lange. Dann mit Öl bedecken, zwei bis vier Wochen warm stehen lassen und abseihen, also durch ein Tuch gießen.',
-    'Ehrlich gesagt: Bewiesen ist die Wirkung nicht, es ist ein altes Hausmittel. Auch Gänseblümchen sind Korbblütler. Wer von Kamille Ausschlag bekommt, lässt es weg. Auf offene Wunden kommt es nicht, und wenn etwas stark anschwillt oder du es nicht bewegen kannst, gehst du zum Arzt.']),
- r('arnikaoel', 'Arnikaöl', ['arnika', 'hk_arnikaoel_trocken', 'hk_arnikaoel_fertig'], {},
-   ['getrocknete Arnikablüten aus der Apotheke', 'Pflanzenöl', 'ein Glas'],
-   ['Die gekauften Blüten ins Glas geben', 'Mit Öl bedecken', 'Dunkel und warm ziehen lassen', 'Abseihen', 'Groß mit „nur außen“ beschriften'],
-   ['Arnika auf der Bergwiese ausreißen', 'Tee daraus kochen', 'auf offene Haut streichen'],
-   'Nur außen, nie in den Mund. Wir kaufen die Blüten, die auf der Wiese stehen bleiben.',
-   ['Arnika blüht gelb auf mageren Bergwiesen, und dort bleibt sie stehen: Sie ist streng geschützt. Deshalb kaufen wir die getrockneten Blüten in der Apotheke.',
-    'Die Blüten kommen in ein Glas und werden mit Öl bedeckt. Zwei bis vier Wochen stehen sie warm und dunkel, dann wird abgeseiht, also durch ein Tuch gegossen. Auf die Flasche schreiben wir groß „nur außen“, damit niemand sie verwechselt.',
-    'Bei Prellungen, Verstauchungen und schmerzenden Muskeln ist Arnika auch heute anerkannt, weil man sie schon lange so benutzt. Aber sie ist giftig, wenn man sie schluckt. Nur auf heile Haut, nicht für Kinder unter zwölf, und wer Korbblütler nicht verträgt, lässt sie weg. Wird es nach drei, vier Tagen nicht besser, gehst du zum Arzt.']),
  r('kraeuteressig', 'Kräuteressig', ['thymian', 'apfelessig', 'hk_kraeuteressig_fertig'], {'baer': 1},
    ['guter Apfelessig', 'Thymian', 'eine saubere Flasche'],
    ['Die Kräuter waschen und gut trocknen', 'In die Flasche stecken', 'Mit Essig auffüllen, bis alles bedeckt ist', 'Einige Wochen ziehen lassen', 'Abseihen'],
@@ -95,20 +42,4 @@ STUFE = [
    ['Deine Uroma hatte Zöpfe bis zum Gürtel und schwor auf ihr Brennnesselwasser. Jeden Samstag nach dem Waschen wurde es über den Kopf gegossen.',
     'Die jungen Spitzen schneiden wir mit Handschuhen. Sie kommen in den Topf mit Wasser, werden aufgekocht und ziehen dann, bis das Wasser dunkelgrün ist. Abseihen, also durch ein Tuch gießen, ganz abkühlen lassen und einen Schuss Apfelessig dazu.',
     'Das Haar fühlt sich danach glatt an und glänzt, dafür sorgt vor allem der Essig. Dass Brennnessel Haare wachsen lässt, ist nicht bewiesen. Das Wasser hält sich nicht lange: in den Kühlschrank und in zwei Tagen verbrauchen. Augen zu beim Gießen, und bei Ausfall in Büscheln oder wunder Kopfhaut fragst du den Arzt.']),
- r('thymianoel', 'Thymianöl', ['thymian', 't_thymian', 'hk_thymianoel_fertig'], {},
-   ['getrockneter Thymian', 'Pflanzenöl', 'ein Glas'],
-   ['Thymian rebeln', 'Ins trockene Glas geben', 'Mit Öl bedecken', 'Warm ziehen lassen', 'Abseihen und zum Einreiben nehmen'],
-   ['frisch und nass ansetzen', 'als Salatöl aufheben', 'Wasser'],
-   'Auf Brust und Rücken bei Husten. Bei ganz kleinen Kindern lassen wir es. Und in die Küche kommt es nicht.',
-   ['Thymian wächst bei uns am warmen Stein neben der Haustür. Aus dem getrockneten Kraut haben wir ein Öl gemacht und abends bei Husten auf Brust und Rücken gerieben.',
-    'Wir schneiden die Zweige kurz vor der Blüte, trocknen sie und rebeln sie, das heißt: die Blättchen mit den Fingern vom Stiel streifen. Sie kommen in ein trockenes Glas, Öl darüber, zwei bis vier Wochen warm stehen lassen und abseihen, also durch ein Tuch gießen.',
-    'Das Einreiben wärmt und duftet. Bewiesen ist es so nicht, anerkannt ist Thymian vor allem zum Trinken bei Husten. Bei kleinen Kindern lassen wir es, und ins Gesicht kommt es nie. Es ist nur für die Haut, in der Küche nimmst du anderes. Bei Fieber oder Luftnot gehst du zum Arzt.']),
- r('spitzoel', 'Spitzwegerichöl', ['spitzwegerich', 'hk_spitzoel_trocken', 'hk_spitzoel_fertig'], {'spitzwegerich': 3},
-   ['Pflanzenöl', 'ein Tuch', 'ein Glas'],
-   ['Saubere Blätter pflücken', 'Auf dem Tuch ganz trocknen', 'Klein reiben', 'Mit Öl bedecken und ziehen lassen', 'Abseihen'],
-   ['nasse Blätter ins Öl', 'Blätter vom Straßenrand', 'Zucker'],
-   'Für die aufgeschürften Stellen drumherum. Erst richtig trocknen, sonst wird das Öl ranzig und trüb.',
-   ['Den Spitzwegerich kennst du als Pflaster vom Wegrand. Die Blätter sind lang und schmal, mit geraden Adern, die alle nebeneinander laufen. Als Öl haben wir ihn für die wunden Stellen rund um Schrammen und für rissige Haut genommen.',
-    'Wir pflücken saubere Blätter abseits von Wegen und Straßen. Auf einem Tuch müssen sie ganz trocken werden, bis sie zwischen den Fingern knistern. Dann reiben wir sie klein, bedecken sie mit Öl und lassen alles zwei bis vier Wochen ziehen. Danach seihen wir ab, also gießen durch ein Tuch.',
-    'Für gereizte, leicht entzündete Haut wird Spitzwegerich auch heute noch empfohlen. Das Öl kommt neben die Schramme, nicht in die offene Wunde. Nasse Blätter machen es trüb und ranzig, dann wirf es weg.']),
 ]

@@ -48,7 +48,7 @@ STUFE = [
    ['Rotöl aus dem Schrank holen', 'Im Wasserbad sanft wärmen', 'Bienenwachs darin schmelzen', 'In Tiegel füllen und abkühlen lassen'],
    ['frisches Kraut mit Wurzel', 'Wasser', 'Essig'],
    'Die rote Salbe für raue Haut und müde Muskeln.',
-   ['Johanniskraut blüht gelb. Legt man die Blüten und Knospen aber vier bis sechs Wochen in Öl und stellt das Glas ins Helle, wird das Öl rot wie Kirschsaft. Das ist das Rotöl, du kennst es vielleicht schon von den Ölen und Essigen. Aus diesem roten Öl machen wir die Salbe. Deine Urgroßmutter hat damit trockene, rissige Haut und einen verspannten Rücken eingerieben.',
+   ['Johanniskraut blüht gelb. Legt man die Blüten und Knospen aber vier bis sechs Wochen in Öl und stellt das Glas ins Helle, wird das Öl rot wie Kirschsaft. Das nennt man Rotöl. Aus diesem roten Öl machen wir die Salbe. Deine Urgroßmutter hat damit trockene, rissige Haut und einen verspannten Rücken eingerieben.',
     'Ist das Rotöl fertig, gießen wir es durch ein Tuch, wärmen es sanft im Wasserbad, schmelzen Bienenwachs darin und füllen die Salbe in kleine Tiegel.',
     'Zum Einreiben bei kleinen Hautreizungen und Muskelschmerzen gilt es auch heute als brauchbar. Geh danach nicht gleich in die pralle Sonne, die Haut kann empfindlicher sein. Johanniskraut zum Schlucken ist etwas ganz anderes und verträgt sich mit vielen Tabletten nicht, das gibt es nur mit dem Arzt.']),
  r('pechsalbe', 'Pechsalbe', ['kiefer_harz', 'fichtenharz_stuecke', 'pechsalbe'], {},
