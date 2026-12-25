@@ -381,3 +381,6 @@ hka_wacholder_bereit, hka_wacholder_moersern, hka_wacholder_seihen, hka_ampfer_b
 
 ## Serie 362 (25.12.2026): Heilkunde Stufe 2, neun Ersatz- und Schrittbilder (von Heiko bestellt)
 hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_odermennig_schneiden, hk_blutwurz_moersern, hk_eichenrinde_schaelen, hk_haustee_trockenprobe, hk_bauchtee_seihen
+
+## Serie 363 (25.12.2026)
+1 Ersatzbild hg_rueckenflosse_2 (Barsch ohne Schere, Pfeil zeichnen wir selbst). Kein Artbild. Von Heiko freigegeben und bestellt: batch_6b2ea239c01c819099569c0bcf6df61c (nicht noch einmal bestellen).
