@@ -60,3 +60,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Paket r47 (25.12.2026)
 - `pakete/wissenshof_r47.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): Kochbuch Stufe 1, Handgriff-Karten 1–29, Heilkunde Stufe 1, ersetzte Bilder. Anleitung ergänzt.
+
+## Lager und Regal (25.12.2026, noch in keinem Paket)
+- Fertige Gerichte liegen im Lager (Vorratskammer), Salben, Tinkturen, Öle, Essige, Sirup, Teemischung und Getrocknetes im Regal (Kräuterapotheke); `st.lager`, Funktionen `haltbar`/`lager`/`lagerHtml`. Essen, Verkaufen, Verschenken gibt es noch nicht.
