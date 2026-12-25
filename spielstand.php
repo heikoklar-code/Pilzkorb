@@ -9,6 +9,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' || stripos($typ, 'application/json') !
 $roh = file_get_contents('php://input', false, null, 0, 400001);
 if (strlen($roh) > 400000) raus(['f' => 'zu gross'], 413);
 $q = json_decode($roh, true);
+$daten = json_decode($roh); // als Objekt, damit leere {} beim Speichern nicht zu [] werden
+$daten = isset($daten->d) ? $daten->d : null;
 $code = isset($q['c']) && is_string($q['c']) ? $q['c'] : '';
 if (!preg_match('/^[A-Z0-9]{12,40}$/', $code)) raus(['f' => 'code'], 400);
 $a = isset($q['a']) ? $q['a'] : '';
@@ -22,7 +24,7 @@ $KOPF = "<?php exit; ?>\n";
 function schreibe($datei, $KOPF, $d) {
   if (file_put_contents("$datei.neu", $KOPF . json_encode($d)) === false || !rename("$datei.neu", $datei)) raus(['f' => 'schreiben'], 500);
 }
-$alt = is_file($datei) ? json_decode(substr(file_get_contents($datei), strlen($KOPF)), true) : null;
+$alt = is_file($datei) ? json_decode(substr(file_get_contents($datei), strlen($KOPF))) : null;
 
 if ($a === 'neu') {
   if ($alt) raus(['f' => 'vergeben'], 409);
@@ -36,20 +38,20 @@ if ($a === 'neu') {
   if ($heute >= 200 || $n >= 5000) raus(['f' => 'voll'], 429);
   if (!isset($q['d']) || !is_array($q['d'])) raus(['f' => 'daten'], 400);
   file_put_contents($z, $heute + 1);
-  schreibe($datei, $KOPF, ['rev' => 1, 'd' => $q['d']]);
+  schreibe($datei, $KOPF, ['rev' => 1, 'd' => $daten]);
   raus(['rev' => 1]);
 }
 if (!$alt) { flock($sperre, LOCK_UN); sleep(1); raus(['f' => 'unbekannt'], 404); }
 if ($a === 'holen') {
   touch($datei);
-  if (isset($q['rev']) && $q['rev'] === $alt['rev']) raus(['rev' => $alt['rev']]);
+  if (isset($q['rev']) && $q['rev'] === $alt->rev) raus(['rev' => $alt->rev]);
   raus($alt);
 }
 if ($a === 'speichern') {
   if (!isset($q['d']) || !is_array($q['d'])) raus(['f' => 'daten'], 400);
-  if (!isset($q['rev']) || $q['rev'] !== $alt['rev']) raus(['f' => 'neuer', 'rev' => $alt['rev']], 409);
-  schreibe($datei, $KOPF, ['rev' => $alt['rev'] + 1, 'd' => $q['d']]);
-  raus(['rev' => $alt['rev'] + 1]);
+  if (!isset($q['rev']) || $q['rev'] !== $alt->rev) raus(['f' => 'neuer', 'rev' => $alt->rev], 409);
+  schreibe($datei, $KOPF, ['rev' => $alt->rev + 1, 'd' => $daten]);
+  raus(['rev' => $alt->rev + 1]);
 }
 if ($a === 'loeschen') { unlink($datei); raus(['ok' => 1]); }
 raus(['f' => 'unbekannt'], 400);
