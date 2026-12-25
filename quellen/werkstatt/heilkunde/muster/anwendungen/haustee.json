@@ -10,13 +10,13 @@
  "bilder": {
   "fertig": "hk_haustee_fertig",
   "bereit": "hk_haustee_bereit",
-  "kraeuter_rascheln": "kraeuter_rascheln",
+  "kraeuter_rascheln": "hk_haustee_bereit",
   "hk_haustee_mischen": "hk_haustee_mischen",
   "hk_haustee_fertig": "hk_haustee_fertig",
   "q_einweckglas": "einweckglas",
-  "q_kraeuter_trocknen": "kraeuter_trocknen",
+  "q_kraeuter_trocknen": "hk_q_schatten",
   "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
-  "q_teedose": "teedose",
+  "q_teedose": "hk_haustee_fertig",
   "q_hk_q_sonne": "hk_q_sonne",
   "q_hk_q_schatten": "hk_q_schatten",
   "q_hk_haustee_tasse": "hk_haustee_tasse"

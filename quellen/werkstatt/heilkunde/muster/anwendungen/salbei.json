@@ -11,13 +11,13 @@
   "fertig": "salbeitee",
   "bereit": "hk_salbei_bereit",
   "aufguss": "hk_salbei_aufguss",
-  "deckel": "tee_deckel",
+  "deckel": "emaille_kanne",
   "seihen": "hk_salbei_seihen",
   "trocken": "t_salbei",
   "pflanze": "salbei",
-  "q_g_gurgeln": "g_gurgeln",
-  "q_emaille_kanne": "emaille_kanne",
-  "q_salbeitee": "salbeitee",
+  "q_g_gurgeln": "salbeitee",
+  "q_emaille_kanne": "milchkanne",
+  "q_salbeitee": "hk_salbei_seihen",
   "q_teekessel_feuer": "teekessel_feuer",
   "q_z_milch": "z_milch",
   "q_g_binden": "g_binden"
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Tasse"
+    "Deckel auf der Kanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",
