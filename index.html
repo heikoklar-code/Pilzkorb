@@ -221,7 +221,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 @media(prefers-reduced-motion:reduce){.spot .cv,.spot .it{transition:none}.spot.wig .cv,.smell,.fe,.spot .sf,.spot.slime::after{animation:none}}
 .bauG{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.go.bau{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.2}.go.bau span{font-size:12px;font-weight:600}.go.bau[disabled]{background:none;color:#7a6248;border:2px dashed #b9a07c;box-shadow:none}.bauS{margin:6px 0 0;padding-left:20px}
 #book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;overflow:hidden;background:#3a2c1a}#hofP::before{content:'';position:absolute;inset:-40px;background:var(--hof) center/cover;filter:blur(22px) brightness(.5)}#hofP>svg{position:relative;width:100%;height:100%;display:block}.hz{cursor:pointer}body.hofon #msg{z-index:970;top:50px;bottom:auto}
-#ortNav .rnav{z-index:890;pointer-events:none}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
+#ortNav .rnav{z-index:890;pointer-events:none}#ortNav .neuBes{position:absolute;right:8px;top:46px;z-index:890;font-size:12px}@media(min-height:601px),(orientation:portrait){#ortNav .neuBes{top:52px}}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
 @media(max-height:600px) and (orientation:landscape){body:not(:has(#scene[style*="block"])) header{top:auto;bottom:0;padding-left:54px}body:not(:has(#scene[style*="block"])) #bookBtn{display:none}#msg{bottom:48px}}
 @media(min-height:601px),(orientation:portrait){#stage:not(:has(#scene[style*="block"])) #msg{top:auto;bottom:10px}}
@@ -2691,7 +2691,8 @@ $('book').addEventListener('click',e=>{const b=e.target.closest('[data-anr]');if
   if(e.target.id==='setSnd'){$('snd').click();renderSet()}else if(e.target.id==='setFs'){$('fsBtn').click();setTimeout(renderSet,400)}});
 $('book').addEventListener('input',e=>{if(e.target.id==='setNm'){wbSt().nm=e.target.value.trim();save()}});
 document.addEventListener('click',e=>{const t=e.target;let b;
-  if((b=t.closest('.rnav [data-ort]')))goOrt(b.dataset.ort);
+  if(t.closest('[data-neu]'))neuBesuch();
+  else if((b=t.closest('.rnav [data-ort]')))goOrt(b.dataset.ort);
   else if(t.closest('.rnav [data-monat]'))monat();
   else if(t.closest('.rnav [data-set]'))openSet();
   else if((b=t.closest('#hofP [data-raum],#ortNav [data-raum]')))raumAuf(b.dataset.raum);
@@ -4219,7 +4220,10 @@ const WPATH=[[50,875],[95,780],[150,690],[230,610],[330,550],[470,515],[600,470]
 const zu=()=>{['hofP','hutP','book','fundP','pickP','quizP','angelP','nachtP','rpP','cookP'].forEach(i=>{const e=$(i);if(e)e.style.display='none'});$('scene').style.display='none';cur=-1;fundZu=null;pk=null;if(an)anClear();an=null;document.body.classList.remove('hofon')};
 const navHtml=(hier,o={})=>{const b=(attr,n,an,extra='')=>`<button class="rtab" type="button" ${attr} aria-pressed="${an}">${n}${extra}</button>`;
   return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof',hier!=='hof'&&nbOffen()?'<b class="tdot" aria-label="neu"></b>':'')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ <span class="mwl">Monatswechsel: </span>${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
-const navZeig=()=>{$('ortNav').innerHTML=st.ort==='wiese'?navHtml('wiese'):navHtml('wald')};
+const navZeig=()=>{const w=st.ort==='wiese';$('ortNav').innerHTML=navHtml(w?'wiese':'wald')+`<button class="rtab neuBes" type="button" data-neu="1">🔄 ${w?'Wiese':'Wald'} neu besuchen</button>`};
+// Wald oder Wiese im selben Monat noch einmal betreten: neue Funde. Gelocktes Tier bleibt für den nächsten Monat, das Eichhörnchen bringt nichts doppelt.
+const neuBesuch=()=>{const L=st.lure||[],da=st.lured||[],n=st.basket.length;st.lure=[...da];genMap();st.lure=L;st.lured=da;if(st.gift){st.basket.splice(n);st.gift=null}save();drawMap();hud();tune([523,659,784]);
+  say(st.ort==='wiese'?`<b>Zurück auf der Wiese.</b> Hier gibt es wieder etwas zu entdecken.`:`<b>Zurück im Wald.</b> Hier gibt es wieder etwas zu entdecken.`)};
 const goOrt=o=>{zu();if(o==='hof'){showHof();return}
   st.maps=st.maps||{};const alt=st.ort||'wald';
   if(alt!==o){st.map.pos={...st.pos};st.maps[alt]=st.map;st.ort=o;st.map=st.maps[o]||null}

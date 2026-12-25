@@ -142,3 +142,4 @@ Zuletzt geändert: 24.12.2026
 
 ## Paket r52 (25.12.2026, abends)
 - `/mnt/project-files/pakete/wissenshof_r52.zip`, alle Änderungen seit f8099e6, VER 2026-12-25r52, Anleitung angepasst. Entpackprobe ohne Fehler.
+- 25.12.: Knopf „Wald/Wiese neu besuchen“ (gleicher Monat, neue Funde; Korb und Monat bleiben, Wunsch Heiko). Noch in keinem Paket.
