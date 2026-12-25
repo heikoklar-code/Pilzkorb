@@ -131,3 +131,7 @@ Zuletzt geändert: 24.12.2026
 - Aufgefallen: beim Haustee wird weiter eine Brennnessel aus dem Lager verlangt, obwohl sie in der Mischung nicht vorkommt (nicht geändert).
 - 25.12.: Heiko hat mit „ok“ auch Karte 74 (Rückenflosse, Bild 2 mit Pfeil) freigegeben; eingebaut. Damit sind alle 88 Handgriff-Karten auf dem neuesten Stand.
 - 25.12.: Trametensud (Schmetterlingstramete) eingebaut, steht bei „Pilze und Bäume“ (`quellen/buecher/tramete.py`), von Heiko mit „einbauen“. Alle 6 der Gruppe durchgespielt. Noch in keinem Paket.
+
+## 25.12.2026 abends
+- Neue Hof- und Wiesenbilder, Nahansichten und vier Motive übernommen (Zweig claude/project-thread-wxjywq 006d59f, von Heiko freigegeben). Noch in keinem Paket.
+- Haustee verlangt keine Brennnessel mehr (Wunsch Heiko).

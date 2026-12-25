@@ -12,7 +12,7 @@ EINLEITUNG = ['Bisher hast du ein Kraut genommen und heißes Wasser darübergego
  'Abseihen heißt: durch ein Sieb oder Tuch gießen, damit die Pflanzenteile zurückbleiben. Ein Kräutertee ist ein Hausmittel und kein Ersatz für den Arzt. Wird etwas schlimmer oder bleibt es, holt ihr Rat.']
 
 STUFE = [
- r('haustee', 'Haustee mischen', ['hk_haustee_bereit', 'hk_haustee_mischen', 'hk_haustee_fertig'], {'nessel': 1},
+ r('haustee', 'Haustee mischen', ['hk_haustee_bereit', 'hk_haustee_mischen', 'hk_haustee_fertig'], {},
    ['getrocknete Pfefferminze', 'getrocknete Zitronenmelisse', 'getrocknete Ringelblumenblüten', 'eine saubere Dose'],
    ['Prüfen, ob alles raschelnd trocken ist', 'Die Blätter grob zerkleinern', 'Zu gleichen Teilen mischen, ein paar Blüten dazu', 'In eine dunkle Dose füllen und beschriften'],
    ['feuchte frische Blätter', 'ein helles Glas in der Sonne', 'ein unbekanntes Kraut'],
