@@ -139,7 +139,8 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .rblur{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(22px) brightness(.4)}.raum{position:absolute;left:50%;top:50%;width:844px;height:390px;transform-origin:center}.raum>*{position:absolute}.rbg{left:0;top:0;width:844px;height:390px;object-fit:cover}
 .ro{object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.5));pointer-events:none}
 .rs{z-index:7;min-height:40px;background:#fbf0da;border:2px solid #c8642a;border-radius:20px;padding:4px 14px;font:800 15px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45);cursor:pointer}
-.rbrett{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px 0}.rbrett figure{margin:0;display:flex;flex-direction:column;align-items:center;position:relative;text-align:center}.rbrett img{width:64px;height:64px;object-fit:contain;display:block}.rbrett figcaption{align-self:stretch;border-top:8px solid #9a6a3a;padding:3px 4px 0;font-size:12.5px;line-height:1.15;hyphens:auto;min-height:32px}.rbrett figure>b{position:absolute;top:0;right:8px;background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:0 6px;font-size:12px}
+.rbrett{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px 0}.rbrett figure{margin:0;display:flex;flex-direction:column;align-items:center;position:relative;text-align:center}.rbrett img{width:64px;height:64px;object-fit:contain;display:block}.rbrett figcaption{align-self:stretch;border-top:8px solid #9a6a3a;padding:3px 4px 0;font-size:12.5px;line-height:1.15;hyphens:auto;min-height:32px}.rbrett small{font-size:11.5px;margin:2px 0 3px}.rbrett .go{font-size:13px;padding:3px 14px;min-height:0;margin:0}.bonAn{background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:5px 9px;font-size:13.5px}
+.rbrett figure>b{position:absolute;top:0;right:8px;background:#fbf0da;border:2px solid #c8642a;border-radius:10px;padding:0 6px;font-size:12px}
 .rhot{z-index:6;background:none;border:0;padding:0;margin:0;cursor:pointer}
 .rs{color:transparent;background:transparent;border-color:transparent;box-shadow:none;transition:background-color .12s}.rhot:hover+.rs,.rs:hover,.rs:focus-visible{color:#3a2410;background:#fbf0da;border-color:#c8642a;box-shadow:0 3px 8px rgba(0,0,0,.45)}
 .rs .tdot,.rtab .tdot{position:absolute;right:-3px;top:-3px}
@@ -147,7 +148,8 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .rweiter{z-index:8;right:8px;bottom:6px}.rweiter .go{min-height:38px;font-size:15px}.rfuss{z-index:6;left:120px;bottom:8px;width:440px;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;text-align:center}
 .rnav{position:absolute;left:0;right:0;top:0;z-index:20;display:flex;gap:6px;padding:6px 8px;justify-content:flex-start}
 .rtab{position:relative;min-height:36px;background:#fbf0da;color:#3a2410;border:2px solid #8a5a32;border-radius:12px;padding:2px 11px;font:800 13px Grandstander,sans-serif;cursor:pointer}
-.rtab[aria-pressed="true"]{background:#c8642a;color:#fff;border-color:#fff3d6}.rtab.rmap{margin-left:0}.rtab.rweit{margin-left:auto;background:#c8642a;color:#fff;border-color:#fff3d6}.rtab:not(.rweit)+.rmap{margin-left:auto}@media (max-width:900px){.rnav{gap:4px;padding:6px 4px}.rtab{font-size:12px;padding:2px 7px}}
+.rtab[aria-pressed="true"]{background:#c8642a;color:#fff;border-color:#fff3d6}.rtab.rmap{margin-left:0}.rtab.rweit{margin-left:auto;background:#c8642a;color:#fff;border-color:#fff3d6}
+@media (max-width:830px){.mwl{display:none}}.rtab:not(.rweit)+.rmap{margin-left:auto}@media (max-width:900px){.rnav{gap:4px;padding:6px 4px}.rtab{font-size:12px;padding:2px 7px}}
 .hcard{position:absolute;left:50%;transform:translateX(-50%);top:48px;bottom:8px;width:min(820px,calc(100% - 104px));overflow:auto;background:#fbf0da;border-radius:18px;padding:8px 16px 12px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
 .rback{min-height:40px;background:#fff;border:2px solid #c8642a;border-radius:12px;padding:2px 12px;font:800 14px Grandstander,sans-serif;color:#7a3b12;cursor:pointer}
 .hcard .htabs{flex:1 1 0}.hcard .hhead{flex-wrap:nowrap}
@@ -778,18 +780,18 @@ const genMap=()=>{useMap(mon());
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);
     if(isM(it)){const n=i=>fill[i].filter(isM).length,frei=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]),min=Math.min(...frei.map(n)),pas=c.filter(i=>n(i)===min);c=pas.length?pas:frei.filter(i=>n(i)===min)}
     if(c.length)fill[rnd(c)].push(it)};
-  const avail=growing(se).filter(ortOk),goods=6+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
+  const avail=growing(se).filter(ortOk),goods=6+(se===1?bon('warm'):0)+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
   const rare=avail.filter(k=>SP[k].need);
   if(avail.length)for(let i=0;i<Math.max(goods,places.length);i++){let k=(fl('salamander')>=2||st.stage>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)&&poiOk(t)&&inMo(t)&&ortOk(t)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
   if((se===0||se===3)&&poiOk('flieg')&&inMo('flieg')&&ortOk('flieg')){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&poiOk('krempl')&&R()<.5)put('krempl',HAB.krempl.p)}
   {const pz=Object.keys(SP).filter(k=>SP[k].poison&&!SP[k].h&&k!=='flieg'&&k!=='krempl'&&SP[k].s.includes(se)&&HAB[k]&&poiOk(k)&&inMo(k)&&ortOk(k));if(pz.length&&R()<.45){const k=rnd(pz);put(k,HAB[k].p)}}
   // POIs, die selbst ein Doppelgänger sind (z. B. Grüner Knollenblätterpilz), wachsen auch ohne ihr Vorbild
   {const P=poiK();[...P].filter(k=>SP[k]&&SP[k].twin&&!P.has(SP[k].twin)&&SP[k].s.includes(se)&&HAB[k]&&inMo(k)&&ortOk(k)).forEach(k=>{if(R()<.5)put(k,HAB[k].p)})}
-  const availH=growingH(se).filter(ortOk),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0):0;
+  const availH=growingH(se).filter(ortOk),nh=availH.length?4+Math.min(2,st.lvl>>2)+((st.hstage||0)>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0)+bon('augen')+(se===1?bon('warm'):0):0;
   for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t)&&ortOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
   if(st.ort!=='wiese'&&st.stage>=(fl('dachs')?3:5)&&R()<(fl('dachs')>=2?1:.55))put('trueffel',HAB.trueffel.p);
   const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&ortOk(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
-  const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
+  const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+(st.essen&&bon('augen')&&st.essen.s>=3?1:0)+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
   const da=(st.lure||[]).filter(k=>tierZeit(k)&&ortOk(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=da;st.lure=(st.lure||[]).filter(k=>!da.includes(k));
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   if(!surp.includes('kiste')&&(fl('marder')>=2||fl('marder')&&R()<.5))surp.push('kiste');
@@ -1018,8 +1020,8 @@ const check=()=>{if(!st.basket.length)return [];
     if(v.prot&&!v.twin){const u=capN(k,c),w=6*u*(fl('frischling')>=2?2:1)*(natOn()?2:1);st.know+=w;return{k,c,cls:'prot',verdict:`Geschützt${x}, ${wt(w)}`,f:v.f}}
     if(v.h&&!v.twin&&(v.cat==='gift'||v.cat==='unge')){const w=(2+(fl('schnecke')?1:0))*capN(k,c);st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${CAT[v.cat]}. ${wt(w)}`,f:v.f}}
     if(v.twin){const w=(2+(fl('schnecke')?1:0))*capN(k,c);st.know+=w;return{k,c,cls:'bad',verdict:`Aussortiert${x}! ${v.cat?CAT[v.cat]+', '+KEIN[gx(v.twin)]:KEIN[gx(v.twin)].replace(/^k/,'K')} ${SP[v.twin].n}.${v.prot?' Außerdem geschützt!':''} ${wt(w)}`,f:v.f}}
-    let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k]?.p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=st.prov&&st.lvl<=st.prov.u?st.prov.b*c:0,kn=isM(k)?((st.stage>=6?1:0)+(own('messer')?1:0))*c:((st.hstage||0)>=4?c:0)+(fl('kaiserm')?c:0),pts=Math.round((v.p*(c+dbl)+wood+ptn+pv+kn)*(st.stage>=10?1.25:1));
-    const u=capN(k,c),kw=u*(own('buch')?2:1)+(fl('blindschl')>=2?u:0);st.score+=pts;st.know+=kw;st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?' (Gestärkt)':''}${kn?' (Kennerwissen)':''}, ${wt(kw)}`,f:v.f}});
+    let dbl=0;if(fl('kaefer')>=2)for(let j=0;j<c;j++)if(R()<.25)dbl++;const wood=fl('specht')>=2&&HAB[k]?.p.includes('totholz')?c:0,ptn=(TP[k]||[]).some(t=>st.trees[t])?c:0,pv=(bon('stark')+bon('weg'))*c,kn=isM(k)?((st.stage>=6?1:0)+(own('messer')?1:0))*c:((st.hstage||0)>=4?c:0)+(fl('kaiserm')?c:0),pts=Math.round((v.p*(c+dbl)+wood+ptn+pv+kn)*(st.stage>=10?1.25:1));
+    const u=capN(k,c),kw=u*(own('buch')?2:1)+(fl('blindschl')>=2?u:0);st.score+=pts;st.know+=kw;st.vorrat[k]=(st.vorrat[k]||0)+c;return{k,c,cls:'',verdict:`${v.cat==='koch'?'Nur zubereitet essbar':'Essbar'}${x}, +${pts} Punkte${dbl?' (Glückspilz!)':''}${wood?' (Baumdoktor)':''}${ptn?' (Baumpartner)':''}${pv?` (${BONUS[st.essen.art].n})`:''}${kn?' (Kennerwissen)':''}, ${wt(kw)}`,f:v.f}});
   st.basket=[];save();hud();return res};
 
 // ---------- Omas Wald-Quiz ----------
@@ -1265,11 +1267,35 @@ const haltbar=(b,k)=>b==='kb'||['haustee','buendel','blueten','zwiebelsirup','th
 // Was schon vor dem Lager hergestellt wurde, steht einmal darin
 const lager=()=>{if(!st.lager){st.lager={};['kb','hk'].forEach(b=>Object.keys(bSt(b)).forEach(k=>{if(haltbar(b,k))st.lager[b+':'+k]=1}));save()}return st.lager};
 const lagerHtml=b=>{const L=BUCH[b].st.flatMap(s=>s.r).filter(x=>lager()[b+':'+x.k]>0),kb=b==='kb';
-  return `<div class="lgrp regal"><h3>${kb?'Dein Lager: fertige Gerichte':'Dein Regal: Salben, Tinkturen und mehr'}</h3>`+(L.length?`<div class="rbrett">${L.map(x=>`<figure>${buImg(x)}<b>${lager()[b+':'+x.k]}×</b><figcaption>${x.n}</figcaption></figure>`).join('')}</div>`:`<p class="hint">${kb?'Noch leer. Was du kochst, kommt hierher.':'Noch leer. Salben, Tinkturen, Öle, Essige, Sirup und Getrocknetes kommen hierher. Tee und Wickel braucht man gleich.'}</p>`)+'</div>'};
+  const a=kb&&bonAktiv();
+  return `<div class="lgrp regal"><h3>${kb?'Dein Lager: fertige Gerichte':'Dein Regal: Salben, Tinkturen und mehr'}</h3>`+(a?`<p class="bonAn"><b>${a.n}</b> durch ${a.from}, ${a.bis}. ${a.t}</p>`:'')+(kb&&L.length?'<p class="hint">Du kannst ein Gericht selbst essen. Es wirkt immer nur eines, das nächste ersetzt es.</p>':'')+(L.length?`<div class="rbrett">${L.map(x=>`<figure>${buImg(x)}<b>${lager()[b+':'+x.k]}×</b><figcaption>${x.n}</figcaption>${kb?`<small>${BONUS[bonusArt(x.k)].n}</small><button class="go alt" type="button" data-ess="${x.k}" aria-label="${x.n} essen">Essen</button>`:''}</figure>`).join('')}</div>`:`<p class="hint">${kb?'Noch leer. Was du kochst, kommt hierher.':'Noch leer. Salben, Tinkturen, Öle, Essige, Sirup und Getrocknetes kommen hierher. Tee und Wickel braucht man gleich.'}</p>`)+'</div>'};
+// Selbst essen: ein Gericht aus dem Lager gibt einen Bonus. Immer nur einer, das nächste Essen ersetzt ihn.
+// Die Stärke richtet sich nach der Kochbuch-Stufe des Gerichts.
+const BONUS={
+ augen:{n:'Scharfe Augen',v:[1,1,2,2,3],g:'quark buchsalat wildsalat speckloewe',
+  t:(v,s)=>`Ab dem nächsten Waldstück wachsen mehr Kräuter (+${v})${s>=3?', und es zeigt sich ein seltener Fund mehr':''}.`},
+ warm:{n:'Warm ums Herz',v:[1,2,3,4,5],g:'nsuppe kartsuppe neunsuppe pilzsuppe trockensuppe linsen maronisuppe fliedersuppe fischsuppe',
+  t:v=>`Kommst du von Dezember bis Februar in ein neues Waldstück, findest du dort mehr (+${v}).`},
+ stark:{n:'Gestärkt',v:[1,1,2,2,3],g:'ruehrei pfanne bratkart puffer parasolschnitzel pfiffnudeln frikadellen huhnpilz rindgulasch hackbraten schweinebraten rehgulasch sauerbraten',
+  t:v=>`Jeder essbare Fund bringt +${v} ${v>1?'Punkte':'Punkt'} mehr.`},
+ fisch:{n:'Ruhige Hand',v:[1,2,3,4,5],g:'rotaugen forellebutter barschpfanne forelleblau barschteig salzkruste fischblatt hechtkl',
+  t:()=>'Beim Angeln beißen die Fische schneller, und du hast mehr Zeit zum Anschlagen.'},
+ weg:{n:'Wegzehrung',v:[1,1,1,2,2],g:'kbrot stockbrot fladen sauerteig kbrotlaib eichelbrot quiche pstrudel',
+  t:v=>`Jeder essbare Fund bringt +${v} ${v>1?'Punkte':'Punkt'} mehr, drei Waldstücke lang.`},
+ hell:{n:'Heller Kopf',v:[1,1,1,2,2],g:'erdquark kompott bucheckern maronen hagetee gruetze griess maibeeren apfelmus bratapfel pfannkuchen hollerkuechle hkuchen plaetzchen zwetschge honigkuchen astrudel dampfnudel',
+  t:v=>`Jede richtige Antwort im Quiz bei deiner Oma bringt +${v} Wissen extra.`}};
+const bonusArt=k=>Object.keys(BONUS).find(a=>BONUS[a].g.split(' ').includes(k))||'stark';
+const kbStufe=k=>BUCH.kb.st.findIndex(s=>s.r.some(x=>x.k===k))+1;
+// Stärke des gerade wirkenden Bonus der Art a, sonst 0
+const bon=a=>{const e=st.essen;return e&&e.art===a&&st.lvl<=e.u?BONUS[a].v[e.s-1]:0};
+const bonAktiv=()=>{const e=st.essen;if(!e||st.lvl>e.u)return null;const B=BONUS[e.art],x=bRec('kb',e.k),r=e.u-st.lvl;
+  return {n:B.n,t:B.t(B.v[e.s-1],e.s),from:x.n,bis:r===0?'bis zum Ende dieses Waldstücks':r===1?'bis zum Ende des nächsten Waldstücks':`noch ${r} weitere Waldstücke`}};
+const essen=k=>{const L=lager(),id='kb:'+k;if(!(L[id]>0))return;L[id]--;const art=bonusArt(k);
+  st.essen={k,art,s:kbStufe(k),u:st.lvl+(art==='weg'?3:1)};save();tune([523,659,784]);renderHut()};
 // Zutaten verbrauchen, Punkte und Wissen geben, Eintrag abhaken
 const buLohn=(b,k,err)=>{const x=bRec(b,k);Object.entries(x.w).forEach(([w,c])=>{for(let n=0;n<c;n++){const q=w==='pilz'?pilzKeys().sort((a,z)=>st.vorrat[z]-st.vorrat[a])[0]:w;st.vorrat[q]--}});st.taler=(st.taler||0)-bMarkt(x);
   const o=bOpen(b),neu=!bSt(b)[k],hb=haltbar(b,k);if(hb){const L=lager();L[b+':'+k]=(L[b+':'+k]||0)+1}bSt(b)[k]=1;st.score+=neu?5:2;if(neu)st.know+=2;save();hud();tune([523,659,784,1046]);
-  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
+  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer, dort kannst du es essen.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
 const buchClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-hgk]'))){hgOpen(b.dataset.hgk);return true}
   if((b=t.closest('[data-br]'))){const [bb,k]=b.dataset.br.split(':');bx={b:bb,k,ph:'read'};renderHut();bTop();return true}
@@ -1942,8 +1968,8 @@ $('hutC').addEventListener('click',e=>{
   const n=e.target.closest('[data-vqnext]');if(n){const v=vqSt();if(v.n>=VQN){vqQ=null;renderHut();return}vqQ=vqMake();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});return}
   const b=e.target.closest('[data-vq]');if(!b||!vqQ||vqQ.res)return;const v=vqSt(),i=+b.dataset.vq,ok=i===vqQ.a,p=vqQ.p,first=ok&&!v.ok[p.id];
   v.n++;vqQ.pick=i;let fin=false;
-  if(ok){st.know+=3;v.ok[p.id]=1;tune([880,1100,1320]);if(first&&vqAll()){st.score+=VQP;fin=true}}else beep(260,.25,'square',200);
-  vqQ.res=(ok?`<b>Richtig! +3 Wissen${first?', neuer Stempel':''}.</b> `:'<b>Leider nicht.</b> Dieses Paar zeige ich dir bald noch einmal. ')+p.x;
+  if(ok){st.know+=3+bon('hell');v.ok[p.id]=1;tune([880,1100,1320]);if(first&&vqAll()){st.score+=VQP;fin=true}}else beep(260,.25,'square',200);
+  vqQ.res=(ok?`<b>Richtig! +${3+bon('hell')} Wissen${first?', neuer Stempel':''}.</b> `:'<b>Leider nicht.</b> Dieses Paar zeige ich dir bald noch einmal. ')+p.x;
   save();hud();renderHut();$('hutC').querySelector('.vq')?.scrollIntoView({block:'nearest'});
   if(fin)cele(S.lady,'Kenner der Verwechslungen',`Alle ${VQA().length} Stempel gesammelt`,`Du unterscheidest jetzt auch Tiere, die sich zum Verwechseln ähnlich sehen. Im Wald-Quiz bringt jede richtige Antwort ab jetzt <b>+3 Wissen</b>. <b>+${VQP} Punkte</b>.`)});
 // Insekten auf der Karte und der morsche Ast
@@ -2423,8 +2449,9 @@ $('hutC').addEventListener('click',e=>{
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
   const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Bring mir erst ein paar Funde aus dem Wald, dann frage ich dich.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
-  const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=wqW();tune([880,1100,1320])}else beep(260,.25,'square',200);
-    wqQ.res=(ok?`<b>Richtig! +${wqW()} Wissen.</b> `:'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
+  const es=e.target.closest('[data-ess]');if(es){essen(es.dataset.ess);return}
+  const wa=e.target.closest('[data-wq]');if(wa&&wqQ&&!wqQ.res){const i=+wa.dataset.wq,ok=i===wqQ.a;st.wq.n++;wqQ.pick=i;if(ok){st.know+=wqW()+bon('hell');tune([880,1100,1320])}else beep(260,.25,'square',200);
+    wqQ.res=(ok?`<b>Richtig! +${wqW()+bon('hell')} Wissen.</b> `:'<b>Leider nicht.</b> ')+wqQ.x;save();hud();renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
   const ck=e.target.closest('[data-cook]');if(ck){openCook(ck.dataset.cook);return}
   const m=e.target.closest('[data-mg]');if(m){const box=m.closest('.mg'),i=box.querySelector('.mn'),d=m.dataset.mg;i.value=d==='all'?i.max:Math.max(1,Math.min(+i.max,mgN(m)+ +d));mgLabel(box);return}
   const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let n=mgN(sl),pr;
@@ -2505,10 +2532,10 @@ const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:
 const closeAngel=()=>{anClear();an=null;$('angelP').style.display='none';drawMap()};
 const startCast=kd=>{st.map.angel.used++;if(kd==='wurm')st.wurm=Math.max(0,(st.wurm||0)-1);save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
   if(R()<.4)anT(700,()=>{const m=$('amsg');if(m&&an&&an.ph==='wait')m.innerHTML=angelObs()});
-  const sp=(fl('eisvogel')?.6:1)*((st.gstage||0)>=3?.75:1),n=1+Math.floor(R()*3);let t=0;
+  const rh=bon('fisch'),sp=(fl('eisvogel')?.6:1)*((st.gstage||0)>=3?.75:1)*(1-.08*rh),n=1+Math.floor(R()*3);let t=0;
   for(let i=0;i<n;i++){t+=(1200+R()*1800)*sp;anT(t,()=>{const f=$('afloat');if(!f)return;f.classList.remove('wig');void f.getBoundingClientRect();f.classList.add('wig')})}
   t+=(1500+R()*2000)*sp;anT(t,()=>{an.bite=true;const f=$('afloat');if(f){f.classList.remove('wig');f.classList.add('bite')}beep(180,.22,'sine',90);
-    anT(3000,()=>{anClear();an={ph:'res',k:null,tm:[],msg:'Zu spät! Der Fisch hat den Köder abgeknabbert und ist weg. Beim nächsten Mal schneller anschlagen.'};renderAngel()})})};
+    anT(3000+600*rh,()=>{anClear();an={ph:'res',k:null,tm:[],msg:'Zu spät! Der Fisch hat den Köder abgeknabbert und ist weg. Beim nächsten Mal schneller anschlagen.'};renderAngel()})})};
 const hook=()=>{if(!an||an.ph!=='wait')return;
   if(!an.bite){const m=$('amsg');if(m)m.innerHTML='<b>Zu früh!</b> Das war nur der Wind. Warte, bis der Schwimmer richtig abtaucht.';beep(300,.1,'sine');return}
   anClear();const k=pickFish(an.kd),x=FISCH[k],cm=x.cm[0]+Math.floor(R()*(x.cm[1]-x.cm[0]+1));
@@ -2544,7 +2571,7 @@ const faehigHtml=()=>{const L=[],star=n=>'★'.repeat(n);
     if(tpaDone())L.push({img:S.tagpfauenauge,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Verwandlung des Tagpfauenauges ${st.tpa.n}-mal beobachtet`});
     if(st.vq&&vqAll())L.push({img:S.lady,n:'Kenner der Verwechslungen',t:'Im Wald-Quiz bringt jede richtige Antwort +3 Wissen statt +2.',from:`Alle ${VQA().length} Stempel im Verwechslungsquiz`});
     if(natOn())L.push({img:S.schluess||S.trueffel,n:'Naturschützer',t:'Für geschützte Pflanzen, die du stehen lässt, bekommst du doppelt so viel Wissen.',from:`${st.nat} geschützte Funde stehen gelassen`});
-    if(st.prov&&st.lvl<=st.prov.u)L.push({img:S.topf,n:'Gestärkt',t:`Jeder essbare Fund bringt +${st.prov.b} ${st.prov.b>1?'Punkte':'Punkt'} mehr, bis zum Ende des nächsten Waldstücks.`,from:`Durch: ${st.prov.n}`});
+    const ba=bonAktiv();if(ba)L.push({img:S.topf,n:ba.n,t:`${ba.t} Wirkt ${ba.bis}.`,from:`Gegessen: ${ba.from}`});
     const soon=Object.keys(SK).filter(k=>st.book[k]&&fl(k)<2).map(k=>{const f=fl(k),need=FR[f]-((st.fp||{})[k]||0);return{img:S[k],n:SK[k][f].n,t:SK[k][f].t,from:`${SURP[k].n}: noch ${need} Freundschaftspunkte`,soon:1}});
     if(!tpaDone())soon.push({img:S.tpa_raupe,n:'Schmetterlingsfreund',t:'Insekten auf der Karte bringen +1 Wissen mehr.',from:`Beobachte an den Brennnesseln die Verwandlung vom Ei zum Falter: ${tpaSt().ph} von 5 Schritten`,soon:1});
     if(!blick())soon.push({img:S.lady,n:'Scharfer Blick',t:'Hüte schauen öfter hervor, und du erkennst giftige Doppelgänger schon im Wald.',from:'Öffne in der Naturkunde Stufe 2',soon:1});
@@ -4126,7 +4153,7 @@ const wieseSzene=t=>{const m=mon(),se=sea(),win=se===1,r=saat(m*31+t.length*7),s
 // ---------- Zwischen Hof, Wald und Wiese wechseln ----------
 const zu=()=>{['hofP','hutP','book','fundP','pickP','quizP','angelP','nachtP','rpP','cookP'].forEach(i=>{const e=$(i);if(e)e.style.display='none'});$('scene').style.display='none';cur=-1;fundZu=null;pk=null;if(an)anClear();an=null;document.body.classList.remove('hofon')};
 const navHtml=(hier,o={})=>{const b=(attr,n,an,extra='')=>`<button class="rtab" type="button" ${attr} aria-pressed="${an}">${n}${extra}</button>`;
-  return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ Monatswechsel: ${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
+  return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ <span class="mwl">Monatswechsel: </span>${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
 const navZeig=()=>{$('ortNav').innerHTML=st.ort==='wiese'?navHtml('wiese'):navHtml('wald')};
 const goOrt=o=>{zu();if(o==='hof'){showHof();return}
   st.maps=st.maps||{};const alt=st.ort||'wald';
