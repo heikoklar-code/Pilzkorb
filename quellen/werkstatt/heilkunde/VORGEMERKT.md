@@ -6,5 +6,5 @@
 ## Aus dem Abgleich mit der Naturkunde (25.12.2026)
 Die Naturkunde verweist hierher, ein Eintrag fehlt noch. Volle Liste: `/mnt/project-files/heilkunde/Abgleich_Naturkunde_Heilkunde.md`.
 - Kräuter und Früchte: Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, Heidelbeere, Himbeerblätter, Hagebutte, Weißdorn, Mädesüß, Hirtentäschel, Lungenkraut, Schlüsselblume (wild nicht sammeln)
-- Pilze und Bäume: Birkenporling, Judasohr, Lärchenharz, Schwarzerle, Faulbaum (Schmetterlingstramete: Entwurf steht)
+- Pilze und Bäume: alle geschrieben (25.12.2026), siehe `LIESMICH_Zusatz.md` und `LIESMICH_Zusatz_B.md`, noch nicht im Spiel
 - Giftige, nur erzählen, keine Anleitung: Aronstab, Einbeere, Fingerhut, Herbstzeitlose, Maiglöckchen, Schierling, Seidelbast, Zwergholunder

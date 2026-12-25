@@ -1,0 +1,165 @@
+{
+ "name": "Lärchenharzsalbe",
+ "dauer": "Etwa eine Stunde",
+ "warum": "Harz ist hart und schmilzt langsam. Bei zu großer Hitze könnte es anbrennen.",
+ "oma": "Das duftet wie ein Sommertag im Bergwald.",
+ "lob": "Die Salbe ist dir gelungen.",
+ "bereit": {
+  "zutaten": "Lärchenharz, Schweineschmalz, Bienenwachs",
+  "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, Tuch, Tiegel, ein kalter Teller"
+ },
+ "bilder": {
+  "fertig": "pechsalbe",
+  "bereit": "hk_laerche_bereit",
+  "baum": "b_laerche",
+  "harz": "hk_laerche_harz",
+  "bad": "hk_laerche_bad",
+  "seihen": "hk_pechsalbe_seihen",
+  "wachs": "wachs_raspeln",
+  "schmelzen": "salbe_wasserbad",
+  "abfuellen": "salbe_abfuellen",
+  "q_ritzen": "hk_q_ritzen",
+  "q_harz": "hk_laerche_harz",
+  "q_bad": "salbe_wasserbad",
+  "q_feuer": "feuerstelle",
+  "q_wachs": "wachs_raspeln",
+  "q_schmalz": "hk_laerche_schmalz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "baum",
+    "harz"
+   ],
+   "was": [
+    "Lärchenzweig",
+    "Harztropfen am Lärchenstamm"
+   ],
+   "t": "Nur Harz auflesen, das der Baum selbst abgegeben hat.",
+   "m": "Die Stücke sind fest oder zäh und duften nach Wald.",
+   "w": "Wir bohren und ritzen keinen Baum an."
+  },
+  {
+   "b": [
+    "bad"
+   ],
+   "was": [
+    "Harz und Schmalz im Wasserbad"
+   ],
+   "t": "Ein Teil Harz mit zwei bis drei Teilen Schmalz im Wasserbad schmelzen.",
+   "m": "Alles ist flüssig und goldgelb.",
+   "w": "Nimm einen alten Topf, der klebt nachher für immer.",
+   "a": "Harz brennt leicht. Nie auf die offene Flamme."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Durch ein Tuch gießen"
+   ],
+   "t": "Noch warm durch ein Tuch gießen.",
+   "m": "Rinde und Nadeln bleiben im Tuch.",
+   "w": "Kalt geht es nicht mehr durch."
+  },
+  {
+   "b": [
+    "wachs",
+    "schmelzen"
+   ],
+   "was": [
+    "geraspeltes Wachs",
+    "Wachs schmilzt"
+   ],
+   "t": "Bienenwachs dazugeben, schmelzen und einen Tropfen auf den kalten Teller setzen.",
+   "m": "Der Tropfen wird weich-fest. Läuft er, kommt Wachs dazu.",
+   "w": "So triffst du die Festigkeit ohne Waage.",
+   "a": "Geschmolzenes Fett ist heiß. Nimm Topflappen."
+  },
+  {
+   "b": [
+    "abfuellen"
+   ],
+   "was": [
+    "Tiegel werden gefüllt"
+   ],
+   "t": "In saubere, trockene Tiegel füllen, abkühlen lassen, zudecken und beschriften.",
+   "m": "Die Salbe ist matt und goldgelb.",
+   "w": "Deckel erst drauf, wenn sie kalt ist.",
+   "a": "Erst einen Tupfer am Arm probieren und einen Tag warten."
+  }
+ ],
+ "zutaten": [
+  "Lärchenharz",
+  "Schweineschmalz",
+  "Bienenwachs"
+ ],
+ "falsch": [
+  "ein Bohrloch im Baum",
+  "Speiseöl",
+  "Teer"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du das Harz?",
+   "o": [
+    {
+     "t": "den Stamm anritzen",
+     "n": "Das verletzt den Baum.",
+     "b": "q_ritzen"
+    },
+    {
+     "t": "was schon herausgetropft ist",
+     "r": 1,
+     "b": "q_harz"
+    }
+   ]
+  },
+  {
+   "f": "Wie schmilzt du es?",
+   "o": [
+    {
+     "t": "auf offener Flamme",
+     "n": "Harz brennt leicht.",
+     "b": "q_feuer"
+    },
+    {
+     "t": "im Wasserbad",
+     "r": 1,
+     "b": "q_bad"
+    }
+   ]
+  },
+  {
+   "f": "Der Tropfen läuft noch. Was tust du?",
+   "o": [
+    {
+     "t": "mehr Schmalz dazugeben",
+     "n": "Dann wird sie noch weicher.",
+     "b": "q_schmalz"
+    },
+    {
+     "t": "etwas Bienenwachs dazugeben",
+     "r": 1,
+     "b": "q_wachs"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was tust du vor dem ersten Gebrauch?",
+  "o": [
+   {
+    "t": "Einen Tupfer am Arm probieren"
+   },
+   {
+    "t": "Gleich alles eincremen",
+    "n": "Viele Menschen vertragen Harz nicht."
+   },
+   {
+    "t": "Die Salbe kosten",
+    "n": "Sie kommt nicht in den Mund."
+   }
+  ]
+ }
+}

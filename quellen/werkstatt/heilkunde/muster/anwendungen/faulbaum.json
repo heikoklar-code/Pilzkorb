@@ -1,0 +1,149 @@
+{
+ "name": "Faulbaumrinden-Tee",
+ "dauer": "Ein ganzes Jahr lagern, dann eine Viertelstunde",
+ "warum": "Frisch ist die Rinde giftig. Erst beim Lagern verwandeln sich ihre scharfen Stoffe.",
+ "oma": "Der braucht ein Jahr Ruhe. Vorher ist er ein Grobian.",
+ "lob": "Geduld gehabt und Maß gehalten.",
+ "bereit": {
+  "zutaten": "gelagerte Faulbaumrinde, Wasser",
+  "geraete": "Messer, Stoffbeutel, Zettel, Teekessel, Teesieb, Tasse"
+ },
+ "bilder": {
+  "fertig": "hk_faulbaum_tee",
+  "bereit": "hk_faulbaum_lagern",
+  "strauch": "faulbaum",
+  "schaelen": "hk_faulbaum_schaelen",
+  "lagern": "hk_faulbaum_lagern",
+  "loeffel": "hk_faulbaum_loeffel",
+  "aufguss": "hk_faulbaum_aufguss",
+  "tee": "hk_faulbaum_tee",
+  "q_frisch": "hk_faulbaum_schaelen",
+  "q_viel": "hk_faulbaum_loeffel",
+  "q_jahr": "hk_faulbaum_tee"
+ },
+ "schritte": [
+  {
+   "b": [
+    "strauch"
+   ],
+   "was": [
+    "Faulbaum mit Beeren"
+   ],
+   "t": "Den Strauch sicher erkennen: keine Dornen, glatter Blattrand, helle Punkte auf der Rinde.",
+   "m": "Im Sommer hängen rote und schwarze Beeren zugleich daran.",
+   "w": "Die Beeren sind nur zum Anschauen.",
+   "a": "Beeren, Blätter und frische Rinde sind giftig."
+  },
+  {
+   "b": [
+    "schaelen",
+    "lagern"
+   ],
+   "was": [
+    "Rinde wird geschält",
+    "Beutel mit Jahreszahl"
+   ],
+   "t": "Rinde von ohnehin geschnittenen Zweigen schälen, trocknen und mit dem Jahr beschriften.",
+   "m": "Auf dem Zettel steht die Jahreszahl.",
+   "w": "Und dann vergisst du den Beutel ein Jahr lang.",
+   "a": "Mindestens ein ganzes Jahr liegen lassen."
+  },
+  {
+   "b": [
+    "loeffel",
+    "aufguss"
+   ],
+   "was": [
+    "ein Viertel Teelöffel",
+    "kochendes Wasser"
+   ],
+   "t": "Ein Viertel Teelöffel Rinde mit kochendem Wasser übergießen und zehn bis fünfzehn Minuten ziehen lassen.",
+   "m": "Der Tee ist gelbbraun.",
+   "w": "Fang klein an. Niemand weiß, wie stark deine Rinde ist."
+  },
+  {
+   "b": [
+    "tee"
+   ],
+   "was": [
+    "eine Tasse am Abend"
+   ],
+   "t": "Abseihen und abends trinken. Meist reicht ein Mal.",
+   "m": "Die Wirkung kommt erst nach einigen Stunden.",
+   "w": "Das ist kein Tee zum Genießen.",
+   "a": "Nie länger als eine Woche. Nicht für Kinder unter zwölf, Schwangere und Stillende."
+  }
+ ],
+ "zutaten": [
+  "gelagerte Faulbaumrinde",
+  "Wasser"
+ ],
+ "falsch": [
+  "frische Rinde",
+  "Faulbaumbeeren",
+  "Faulbaumblätter"
+ ],
+ "fragen": [
+  {
+   "f": "Du hast frisch geschälte Rinde. Was tust du?",
+   "o": [
+    {
+     "t": "gleich Tee kochen",
+     "n": "Frisch ist sie giftig.",
+     "b": "q_frisch"
+    },
+    {
+     "t": "trocknen und ein Jahr lagern",
+     "r": 1,
+     "b": "lagern"
+    }
+   ]
+  },
+  {
+   "f": "Wie viel Rinde nimmst du zuerst?",
+   "o": [
+    {
+     "t": "eine ganze Handvoll",
+     "n": "Das gäbe schlimme Krämpfe.",
+     "b": "q_viel"
+    },
+    {
+     "t": "ein Viertel Teelöffel",
+     "r": 1,
+     "b": "loeffel"
+    }
+   ]
+  },
+  {
+   "f": "Wann trinkst du den Tee?",
+   "o": [
+    {
+     "t": "jeden Tag das ganze Jahr",
+     "n": "Das schadet dem Darm und dem Herzen.",
+     "b": "q_jahr"
+    },
+    {
+     "t": "abends, höchstens eine Woche lang",
+     "r": 1,
+     "b": "tee"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was darf nie in die Tasse?",
+  "o": [
+   {
+    "t": "Beeren vom Strauch"
+   },
+   {
+    "t": "Gelagerte Rinde",
+    "n": "Die ist genau richtig."
+   },
+   {
+    "t": "Kochendes Wasser",
+    "n": "Damit gießt du auf."
+   }
+  ]
+ }
+}

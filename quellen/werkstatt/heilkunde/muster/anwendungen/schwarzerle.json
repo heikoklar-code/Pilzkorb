@@ -1,0 +1,152 @@
+{
+ "name": "Erlenrinden-Gurgelsud",
+ "dauer": "Trocknen ein paar Tage, dann zwanzig Minuten",
+ "warum": "Rinde ist hart. Die Gerbstoffe gehen erst beim Kochen ins Wasser.",
+ "oma": "Er zieht den Mund zusammen. Daran merkst du die Gerbstoffe.",
+ "lob": "Das Gurgelwasser ist fertig.",
+ "bereit": {
+  "zutaten": "Erlenrinde, Wasser",
+  "geraete": "Messer, Stoffbeutel, Topf mit Deckel, Sieb, Glas"
+ },
+ "bilder": {
+  "fertig": "hk_odermennig_gurgeln",
+  "bereit": "hk_erle_bereit",
+  "baum": "b_schwarzerle",
+  "zweig": "erlenzapfen",
+  "schaelen": "hk_erle_schaelen",
+  "rinde": "hk_erle_rinde",
+  "koecheln": "hk_eichenrinde_kochen",
+  "seihen": "hk_eichenrinde_seihen",
+  "gurgeln": "hk_odermennig_gurgeln",
+  "q_ritzen": "hk_q_ritzen",
+  "q_schluck": "hk_q_schlucken",
+  "q_zweig": "hk_erle_schaelen",
+  "q_ruehren": "hk_eichenrinde_kalt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "baum",
+    "zweig"
+   ],
+   "was": [
+    "Schwarzerle",
+    "Zweig mit Zäpfchen"
+   ],
+   "t": "Die Erle an den runden Blättern und den kleinen Zapfen erkennen.",
+   "m": "Die Blätter sind vorn stumpf oder eingedellt.",
+   "w": "Am Bach musst du nicht lange suchen."
+  },
+  {
+   "b": [
+    "schaelen",
+    "rinde"
+   ],
+   "was": [
+    "Rinde wird vom Zweig geschält",
+    "getrocknete Rinde"
+   ],
+   "t": "Rinde nur von abgeschnittenen Zweigen schälen, klein schneiden, im Schatten trocknen.",
+   "m": "Die Stücke brechen mit einem Knacken.",
+   "w": "Gehölze schneidet man draußen nur von Oktober bis Februar.",
+   "a": "Nie den stehenden Stamm schälen."
+  },
+  {
+   "b": [
+    "koecheln"
+   ],
+   "was": [
+    "Rinde köchelt"
+   ],
+   "t": "Einen Teelöffel Rinde in eine Tasse kaltes Wasser geben, aufkochen und zehn Minuten köcheln.",
+   "m": "Der Sud wird rotbraun.",
+   "w": "Erst kalt ansetzen, dann heizen."
+  },
+  {
+   "b": [
+    "seihen",
+    "gurgeln"
+   ],
+   "was": [
+    "Abseihen",
+    "Glas zum Gurgeln"
+   ],
+   "t": "Abseihen, lauwarm abkühlen lassen, gurgeln und ausspucken.",
+   "m": "Der Mund fühlt sich zusammengezogen an.",
+   "w": "Nimm jeden Tag frischen Sud.",
+   "a": "Nicht schlucken. Halsweh mit Fieber gehört zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "Erlenrinde",
+  "Wasser"
+ ],
+ "falsch": [
+  "Zucker",
+  "Öl",
+  "frische Blätter vom Faulbaum"
+ ],
+ "fragen": [
+  {
+   "f": "Woher nimmst du die Rinde?",
+   "o": [
+    {
+     "t": "ringsum vom Stamm",
+     "n": "Daran stirbt der Baum.",
+     "b": "q_ritzen"
+    },
+    {
+     "t": "von abgeschnittenen Zweigen",
+     "r": 1,
+     "b": "q_zweig"
+    }
+   ]
+  },
+  {
+   "f": "Wie bekommst du die Gerbstoffe heraus?",
+   "o": [
+    {
+     "t": "kalt kurz umrühren",
+     "n": "Die Rinde ist zu hart.",
+     "b": "q_ruehren"
+    },
+    {
+     "t": "zehn Minuten köcheln",
+     "r": 1,
+     "b": "koecheln"
+    }
+   ]
+  },
+  {
+   "f": "Der Sud ist lauwarm. Was tust du?",
+   "o": [
+    {
+     "t": "austrinken",
+     "n": "Er ist nur zum Gurgeln.",
+     "b": "q_schluck"
+    },
+    {
+     "t": "gurgeln und ausspucken",
+     "r": 1,
+     "b": "gurgeln"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann gehst du zum Arzt?",
+  "o": [
+   {
+    "t": "Bei Fieber, starkem Schluckweh oder nach drei Tagen ohne Besserung"
+   },
+   {
+    "t": "Nie, Gurgeln reicht immer",
+    "n": "Das kann es nicht."
+   },
+   {
+    "t": "Erst nach vier Wochen",
+    "n": "Das ist viel zu spät."
+   }
+  ]
+ }
+}
