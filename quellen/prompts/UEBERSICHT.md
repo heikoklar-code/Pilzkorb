@@ -351,10 +351,10 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 29 Bilder Heilkunde Stufe 3 nach Heikos Durchsicht (einheitliche Gefäße, Abseihen). Keine Artbilder. Zusammen mit Serie 321 eine Bestellung, noch nicht bestellt.
 
 ## Serie 340 (25.12.2026)
-36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Noch nicht bestellt.
-
-## Serie 340 (25.12.2026)
-36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Noch nicht bestellt.
+36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Bestellt am 25.12., alle 36 in img/motive/.
 
 ## Serie 341: Heilkunde Zusatz A (bestellt 25.12.)
 35 Zubereitungsbilder `hka_*` zu Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, Heidelbeere, Himbeerblatt, Weißdorn, Mädesüß, Hirtentäschel, Lungenkraut, Schlüsselblume.
+
+## Serie 350 (25.12.2026)
+7 Ersatzbilder Heilkunde Stufe 4 (Essig eingießen: in Serie 340 steckte der Korken beim Gießen in der Flasche). Keine Artbilder. Noch nicht bestellt.
