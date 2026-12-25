@@ -38,3 +38,7 @@ Hühnerfeder, Steinhaufen als Versteck, Gras und Blumen als Versteck.
 - Futterzapfen: https://www.oekotest.de/freizeit-technik/Rotkehlchen-Spatz-und-Meise-lieben-Nussketten-gefuellte-Zapfen-und-Aepfel-am-Stiel_14286_1.html
 - Pilzmonate: aus den geprüften Naturkunde-Texten; bei Steinpilz, Pfifferling, Fliegenpilz, Grünem Knollenblätterpilz,
   Gallenröhrling, Raukopf, Parasol und Judasohr aus Allgemeinwissen, noch nicht einzeln nachgeprüft.
+
+
+## Nachtrag 25.12. abends: echte Bilder statt Platzhalter
+Hof (`img/hof/<jahreszeit>.jpg`), Wiesenkarte (`img/wiese-<jahreszeit>.jpg`), Nahansichten (`img/<jahreszeit>/<ort>.jpg`), Feder, Verstecke, Angel-Pose (`img/motive/`). Die gezeichneten Fassungen (wieseBild, wieseSzene, SVG-Hof) sind entfernt. Fürs Paket: diese neuen Bilddateien mitnehmen. Quellen: Serie 360, 361, 362 (Winterersatz).
