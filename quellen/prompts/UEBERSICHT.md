@@ -314,3 +314,6 @@ Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet
 
 ## Sammelauftrag Serie 260 bis 265, 268, 269 (25.12.2026)
 142 Bilder, vom Nutzer am 25.12. freigegeben und in EINEM Auftrag bestellt: batch_6b2dfcc39e5c819096ef12553ec6c352 (nicht noch einmal bestellen). Serie 266 (batch_6b2dfafbec5081908f0c0db64263c8cc) und 267 (batch_6b2dfb53a23881909c5cd818a1fe0cab) sind ebenfalls bestellt.
+
+## Serie 304 (25.12.2026)
+3 Ersatzbilder Heilkunde Stufe 4 (1 Spitzwegerich, 2 Kamille). Keine Artbilder. Vom Nutzer freigegeben, bestellt: batch_6b2dfcb700a08190ae8785f8e990fd71 (nicht noch einmal bestellen).
