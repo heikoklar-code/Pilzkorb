@@ -83,3 +83,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Testrunde 25.12. eingebaut (noch in keinem Paket)
 - Zweig claude/project-thread-wxjywq in wissenshof gemergt (siehe `quellen/werkstatt/testrunde_2512/LIESMICH.md`). Beim nächsten Paket: Anleitung an die neuen Knöpfe anpassen (Hof, Wald, Wiese, Monatswechsel, Einstellungen).
+
+## Heilkunde: Giftpflanzen (25.12.2026, noch in keinem Paket)
+- 8 Lese-Seiten „Giftpflanzen in der alten Heilkunde“ eingebaut (`quellen/buecher/giftpflanzen.py`): kein Zubereiten, mit Merksätzen und Fragen.

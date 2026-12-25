@@ -35,6 +35,11 @@ daten['kb']['hg'] = json.load(open(os.path.join(HIER, 'handgriffe', 'karten.json
 for c in daten['kb']['hg']:
     for q in c['bilder']:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', q['bild'] + '.webp')), q['bild']
+import giftpflanzen as G
+daten['hk']['gift'] = {'n': G.NAME, 'i': G.EINLEITUNG, 'r': [{**x, **G.LERNEN[x['k']]} for x in G.STUFE]}
+for x in daten['hk']['gift']['r']:
+    for n in x['bilder']:
+        assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 s = open(pfad, encoding='utf-8').read()
 a, e = s.index('/*BUCH-START*/') + 14, s.index('/*BUCH-END*/')
 s = s[:a] + 'const BUCH=' + json.dumps(daten, ensure_ascii=False, separators=(',', ':')) + ';' + s[e:]
