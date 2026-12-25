@@ -387,3 +387,6 @@ hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_od
 
 ## Serie 364: Heilkunde, Schmetterlingstramete (25.12.2026)
 6 Zubereitungsbilder `hk_tramete_*`. Keine neuen Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
+
+## Serie 365: Heilkunde, Antwortbilder Pilze und Bäume (25.12.2026)
+9 Antwortbilder `hk_bporling_*`, `hk_judas_*`, `hk_faulbaum_*`, `hk_tramete_*`. Keine Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
