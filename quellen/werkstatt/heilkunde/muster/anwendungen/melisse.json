@@ -11,13 +11,13 @@
   "fertig": "melissentee",
   "bereit": "hk_melisse_bereit",
   "aufguss": "hk_melisse_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_melisse_seihen",
   "trocken": "t_melisse",
   "pflanze": "melisse",
   "q_z_zitrone": "z_zitrone",
   "q_z_zwiebel": "z_zwiebel",
-  "q_tee_deckel": "emaille_kanne",
+  "q_tee_deckel": "hk_teekanne_zu",
   "q_z_zucker": "z_zucker",
   "q_melissentee": "melissentee",
   "q_hk_q_fieber": "hk_q_fieber"
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

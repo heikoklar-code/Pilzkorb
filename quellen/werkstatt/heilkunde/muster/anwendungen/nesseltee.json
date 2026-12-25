@@ -11,7 +11,7 @@
   "fertig": "nessel_tee",
   "bereit": "hk_nesseltee_bereit",
   "aufguss": "hk_nesseltee_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_nesseltee_seihen",
   "trocken": "t_brennnessel",
   "pflanze": "nessel_spitzen",
@@ -19,7 +19,7 @@
   "q_nessel_haare": "nessel_haare",
   "q_nessel_tee": "nessel_tee",
   "q_melissentee": "melissentee",
-  "q_pflaster_dose": "pflaster_dose",
+  "q_pflaster_dose": "hk_q_fieber",
   "q_g_binden": "g_binden"
  },
  "schritte": [
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

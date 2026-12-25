@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Kräuter sammeln, trocknen und Tee kochen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Personen (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk_teekanne_zu.png: Eine neue, makellos saubere weiße Porzellan-Teekanne mit aufgesetztem Deckel, glänzend, ohne Flecken, ohne Macken, ohne Muster, allein, kein Tee, keine Kräuter, kein Dampf, kein Brett
+
+Benenne die Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack die PNG-Datei in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie310_Pilzkorb.zip

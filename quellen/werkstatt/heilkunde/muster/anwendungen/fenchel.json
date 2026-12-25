@@ -11,14 +11,14 @@
   "fertig": "fencheltee",
   "bereit": "hk_fenchel_bereit",
   "aufguss": "hk_fenchel_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_fenchel_seihen",
   "trocken": "t_fenchel",
   "pflanze": "fenchel_pflanze",
   "moerser": "hk_fenchel_moerser",
   "q_hk_fenchel_moerser": "hk_fenchel_moerser",
   "q_z_butter": "z_butter",
-  "q_tee_deckel": "emaille_kanne",
+  "q_tee_deckel": "hk_teekanne_zu",
   "q_z_zucker": "z_zucker",
   "q_z_milch": "z_milch",
   "q_teetasse_honig": "fencheltee"
@@ -64,7 +64,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",
