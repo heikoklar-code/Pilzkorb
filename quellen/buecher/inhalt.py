@@ -207,7 +207,7 @@ HEIL = [('Sammeln und Tee', [
    ['Die Rinde klein schneiden', 'In Wasser ansetzen', 'Kurz aufkochen', 'Zugedeckt ziehen lassen', 'Abseihen'],
    ['Honig für das Baby', 'Weißwein für die Kinder', 'Spülmittel'], 'Das Kopfwehmittel, lange bevor es Tabletten gab. Nur für Erwachsene, nicht für Schwangere und nicht für den, der Blutverdünner nimmt oder Aspirin nicht verträgt.'),
 ]), ('Hausmittel aus der Küche', [
- r('zwiebelsirup', 'Zwiebelsirup', 'thymiansirup', {}, ['Zwiebeln', 'Zucker oder Honig', 'ein Schraubglas'],
+ r('zwiebelsirup', 'Zwiebelsirup', 'thymiansirup', {}, ['Zwiebeln', 'Zucker', 'ein Schraubglas'],
    ['Zwiebeln fein würfeln', 'Abwechselnd mit Zucker ins Glas schichten', 'Zudecken und einige Stunden stehen lassen', 'Den Saft abseihen', 'Kühl stellen und bald aufbrauchen'],
    ['Spülmittel', 'Essig literweise', 'roher Pilz'], 'Riecht grauslich, schmeckt süß. Mit Honig nie für Kinder unter einem Jahr.'),
  r('thymiansirup', 'Thymiansirup', 'thymiansirup', {}, ['Thymian aus dem Garten', 'Wasser', 'Zucker', 'saubere Flaschen'],

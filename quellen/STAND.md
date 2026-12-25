@@ -92,3 +92,10 @@ Zuletzt geändert: 24.12.2026
 
 ## Heilkunde Zusatz A (25.12.2026, noch in keinem Paket)
 - „Mehr Kräuter und Früchte“: 14 Einträge mit Durchspielen (`quellen/buecher/kraeuter_mehr.py`). Offen: besseres Bild hka_ampfer_bereit.
+
+## Nachbarschaftshilfe (25.12.2026, noch in keinem Paket)
+- Gerichte aus dem Lager selbst essen: sechs Bonus-Arten (`BONUS` in index.html), immer nur einer. „Warm ums Herz“ wirkt nur im Winter (Nachtwanderung ist noch nicht an).
+- Gaststube: drei Gäste je Waldstück mit Wunschgericht, Preise 5/8/12/16/20 Taler je Stufe, nie mehr als die Zutaten zum Kaufen kosten.
+- Gärtner und Bäuerin klopfen (Hof), nach je 5 Handschlägen Besuch. Garten mit vier Beeten; bei der Bäuerin Butter schütteln. Frisches bringt beim Kochen +3 Punkte.
+- Offen: Bilder (`quellen/prompts/Sammelliste_Nachbarschaft.md`), Anleitung beim nächsten Paket. Einrichtung der Gaststube ist im Konzept noch offen.
+- Saatzeiten geprüft mit: obi.at/magazin/garten/beet/gemuesegarten-jahreskalender, oekotest.de (Möhren; Aussaat im September), utopia.de (Ringelblume), gartenjournal.net (Zwiebel-Reife).
