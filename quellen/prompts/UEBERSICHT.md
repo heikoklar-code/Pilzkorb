@@ -286,7 +286,7 @@ Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Kein
 - Heilkunde Stufe 1: 42 Bilder zum Teekochen, Sammeln und Trocknen (`Serie284_Prompt.txt`), abgeholt 25.12.. Neue Art: Zwergholunder (nur Bild).
 
 ## Serie 290 (24.12.2026)
-55 Schritt- und Antwortbilder Heilkunde Stufe 2 (`hk_*`). Keine neuen Arten. Wartet auf Freigabe, noch nicht bestellt.
+55 Schritt- und Antwortbilder Heilkunde Stufe 2 (`hk_*`). Keine neuen Arten. Freigegeben und bestellt am 25.12.: batch_6b2dffac014c8190a1d49ef8b8221bae (nicht noch einmal bestellen).
 
 ## Serie 291 bis 293 (24.12.2026)
 37 Schritt- und Bereitlegebilder Heilkunde Stufe 3 (`hk3_*`). Keine Artbilder. Freigegeben und bestellt am 25.12. (nicht noch einmal bestellen).

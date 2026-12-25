@@ -1,12 +1,12 @@
-Erstelle 55 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Kräutertees mischen, ansetzen und abkochen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Gesichter (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+Erstelle 55 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Die typischen Erkennungsmerkmale sollen deutlich sichtbar sein. Thema dieser Serie: Heilkunde: Kräutertees mischen, ansetzen und abkochen. Alles soll handgemacht aussehen, wie in einer alten Kräuterstube, keine Markennamen, keine Gesichter (Hände nur, wo genannt). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten, auch nicht als Verzierung auf Gefäßen oder Tüchern. Alle Gefäße, Geräte, Becken und Tücher sind sauber und gepflegt, ohne Rost, Ruß, Flecken oder abgeplatzte Stellen.
 
 1. hk_haustee_bereit.png: Auf einem Holzbrett bereitgelegt: ein Häufchen getrocknete Pfefferminzblätter, ein Häufchen getrocknete Zitronenmelisseblätter, eine kleine Schale getrocknete orange Ringelblumenblüten, eine leere große Schüssel, eine leere geschlossene dunkle Blechdose, ein unbeschriebener Zettel und ein Bleistift
 2. hk_haustee_mischen.png: Zwei Hände mischen in einer hellen Schüssel getrocknete Pfefferminzblätter, getrocknete Melisseblätter und orange Ringelblumenblütenblätter
 3. hk_haustee_fertig.png: Eine geöffnete dunkle Blechdose ohne Aufdruck, gefüllt mit getrockneten grünen Minze- und Melisseblättern und orangen Ringelblumenblütenblättern, daneben der Deckel
 4. hk_haustee_tasse.png: eine weiße Steinguttasse ohne Blumenmuster mit hellgrünem Kräutertee, abgedeckt mit einer Untertasse, daneben eine Sanduhr
-5. hk_bauchtee_bereit.png: Auf einem Holzbrett bereitgelegt: drei kleine Schalen mit Fenchelfrüchten, Anisfrüchten und Kümmelfrüchten, ein Steinmörser mit Stößel, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein Wasserkessel und ein Teesieb
+5. hk_bauchtee_bereit.png: Auf einem Holzbrett bereitgelegt: drei kleine Schalen mit Fenchelfrüchten, Anisfrüchten und Kümmelfrüchten, ein Steinmörser mit Stößel, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein sauberer blanker Wasserkessel und ein Teesieb
 6. hk_bauchtee_moersern.png: Eine Hand drückt mit dem Stößel Fenchel-, Anis- und Kümmelfrüchte in einem Steinmörser leicht an
-7. hk_bauchtee_aufguss.png: Heißes Wasser wird aus einem Kessel in eine weiße Steinguttasse ohne Blumenmuster mit angedrückten Fenchel-, Anis- und Kümmelfrüchten gegossen, die Untertasse liegt als Deckel bereit
+7. hk_bauchtee_aufguss.png: Heißes Wasser wird aus einem sauberen blanken Edelstahlkessel in eine weiße Steinguttasse ohne Blumenmuster mit angedrückten Fenchel-, Anis- und Kümmelfrüchten gegossen, die Untertasse liegt als Deckel bereit
 8. hk_bauchtee_fertig.png: eine weiße Steinguttasse ohne Blumenmuster mit klarem blassgelbem Tee, daneben ein kleines Häufchen Fenchel-, Anis- und Kümmelfrüchte
 9. hk_brombeerblatt_bereit.png: Auf einem Holzbrett bereitgelegt: junge Brombeerblätter, ein Paar Gartenhandschuhe, eine kleine Schere, ein flacher Korb, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse und ein Teesieb
 10. hk_brombeerblatt_pfluecken.png: Eine Hand im dicken Gartenhandschuh pflückt ein junges hellgrünes Brombeerblatt von einem stacheligen Brombeerzweig ohne Früchte und ohne Blüten
@@ -17,30 +17,30 @@ Erstelle 55 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Sti
 15. hk_eibisch_seihen.png: Ein leicht trüber blassgelber Auszug wird durch ein Leinentuch mit hellen Wurzelstücken in ein Glas gegossen
 16. hk_eibisch_fertig.png: eine weiße Steinguttasse ohne Blumenmuster mit blassgelbem leicht trübem Wurzelauszug, daneben zwei Stücke helle Eibischwurzel
 17. hk_leinsamen_bereit.png: Auf einem Holzbrett bereitgelegt: eine kleine Schale mit ganzen braunen Leinsamen, ein Esslöffel, ein großes leeres Glas, ein Krug Wasser, ein kleiner Teller, ein kleiner Topf und ein Sieb
-18. hk_leinsamen_quellen.png: Ein Glas mit ganzen braunen Leinsamen, die in Wasser gequollen sind und von klarem dicklichem Schleim umgeben sind, mit einem kleinen Teller halb zugedeckt
+18. hk_leinsamen_quellen.png: Ein Glas mit ganzen braunen Leinsamen, (flache, glänzende, kleine Samen), die in Wasser gequollen sind und von klarem dicklichem Schleim umgeben sind, mit einem kleinen Teller halb zugedeckt
 19. hk_leinsamen_seihen.png: Dicklicher klarer Leinsamenschleim läuft durch ein Metallsieb mit ganzen braunen Leinsamen in ein Glas
 20. hk_leinsamen_fertig.png: Ein kleines Glas mit dicklichem blass bräunlichem Leinsamenschleim, daneben ein Löffel ganze braune Leinsamen
-21. hk_schafgarbe_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknetes Schafgarbenkraut mit weißen Blütenständen und federfein gefiederten Blättern, eine Schere, eine Schnur, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein Wasserkessel und ein Teesieb
+21. hk_schafgarbe_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknetes Schafgarbenkraut mit weißen Blütenständen und federfein gefiederten Blättern, eine Schere, eine Schnur, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein sauberer blanker Wasserkessel und ein Teesieb
 22. hk_schafgarbe_buendel.png: Ein kleines Bündel Schafgarbe (weiße flache Blütenstände, federfein gefiederte Blätter) hängt mit einer Schnur kopfüber an einem Holzstab
 23. hk_schafgarbe_aufguss.png: eine weiße Steinguttasse ohne Blumenmuster mit Schafgarbenkraut in heißem Wasser, eine Hand legt eine Untertasse als Deckel darauf
 24. hk_schafgarbe_seihen.png: Goldgelber Tee wird durch ein Teesieb mit Schafgarbenkraut in eine weiße Steinguttasse ohne Blumenmuster gegossen
-25. hk_gaensebl_bereit.png: Auf einem Holzbrett bereitgelegt: ein kleines Körbchen mit Gänseblümchenblüten, ein Sieb, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein Wasserkessel und ein Teesieb
+25. hk_gaensebl_bereit.png: Auf einem Holzbrett bereitgelegt: ein kleines Körbchen mit Gänseblümchenblüten, ein Sieb, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein sauberer blanker Wasserkessel und ein Teesieb
 26. hk_gaensebl_waschen.png: Gänseblümchenblüten in einem Metallsieb werden unter einem dünnen Wasserstrahl abgespült
-27. hk_gaensebl_aufguss.png: Heißes Wasser wird aus einem Kessel über Gänseblümchenblüten in eine weiße Steinguttasse ohne Blumenmuster gegossen
+27. hk_gaensebl_aufguss.png: Heißes Wasser wird aus einem sauberen blanken Edelstahlkessel über Gänseblümchenblüten in eine weiße Steinguttasse ohne Blumenmuster gegossen
 28. hk_gaensebl_fertig.png: eine weiße Steinguttasse ohne Blumenmuster mit blassgelbem Tee, daneben drei frische Gänseblümchenblüten
-29. hk_koenigstee_bereit.png: Auf einem Holzbrett bereitgelegt: eine kleine Schale mit getrockneten gelben Königskerzenblüten, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein Wasserkessel und ein feines helles Leinentuch
+29. hk_koenigstee_bereit.png: Auf einem Holzbrett bereitgelegt: eine kleine Schale mit getrockneten gelben Königskerzenblüten, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein sauberer blanker Wasserkessel und ein feines helles Leinentuch
 30. hk_koenigstee_trocknen.png: Einzelne gelbe Königskerzenblüten mit fünf Blütenblättern liegen nebeneinander auf einem hellen Leinentuch zum Trocknen
 31. hk_koenigstee_aufguss.png: eine weiße Steinguttasse ohne Blumenmuster mit gelben Königskerzenblüten in heißem Wasser, eine Untertasse halb darauf
 32. hk_koenigstee_seihen.png: Goldgelber Tee wird durch ein feines Leinentuch mit gelben Königskerzenblüten in eine weiße Steinguttasse ohne Blumenmuster gegossen
 33. hk_koenigstee_fertig.png: eine weiße Steinguttasse ohne Blumenmuster mit klarem goldgelbem Tee, daneben einige getrocknete gelbe Königskerzenblüten
-34. hk_odermennig_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknetes Odermennigkraut mit schmalen gelben Blütenähren und gefiederten gezähnten Blättern, ein Messer, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein Wasserkessel, ein Teesieb und ein leeres Trinkglas
-35. hk_odermennig_aufguss.png: Heißes Wasser wird aus einem Kessel über klein geschnittenes getrocknetes Kraut in eine weiße Steinguttasse ohne Blumenmuster gegossen
+34. hk_odermennig_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknetes Odermennigkraut mit schmalen gelben Blütenähren und gefiederten gezähnten Blättern, ein Messer, eine weiße Steinguttasse ohne Blumenmuster, eine Untertasse, ein sauberer blanker Wasserkessel, ein Teesieb und ein leeres Trinkglas
+35. hk_odermennig_aufguss.png: Heißes Wasser wird aus einem sauberen blanken Edelstahlkessel über klein geschnittenes getrocknetes Kraut in eine weiße Steinguttasse ohne Blumenmuster gegossen
 36. hk_odermennig_seihen.png: Gelbbrauner Sud wird durch ein Teesieb mit klein geschnittenem Kraut in ein Trinkglas gegossen
-37. hk_odermennig_gurgeln.png: Ein Trinkglas mit gelbbraunem Gurgelwasser steht am Rand eines alten weißen Waschbeckens
+37. hk_odermennig_gurgeln.png: Ein Trinkglas mit gelbbraunem Gurgelwasser steht am Rand eines sauberen weißen Waschbeckens
 38. hk_blutwurz_bereit.png: Auf einem Holzbrett bereitgelegt: getrocknete Stücke eines knorrigen dunkelbraunen Wurzelstocks mit rötlichen Schnittflächen, ein Steinmörser mit Stößel, ein kleiner Topf, ein Sieb und ein leeres Glas
-39. hk_blutwurz_kochen.png: Ein kleiner Emailletopf von oben schräg gesehen, darin köcheln rotbraune Wurzelstücke in rotbraunem Wasser
+39. hk_blutwurz_kochen.png: Ein kleiner sauberer Edelstahltopf von oben schräg gesehen, darin köcheln rotbraune Wurzelstücke in rotbraunem Wasser
 40. hk_blutwurz_seihen.png: Rotbrauner Sud wird aus einem kleinen Topf durch ein Metallsieb mit Wurzelstücken in ein Glas gegossen
-41. hk_blutwurz_fertig.png: Ein Glas mit klarem rotbraunem Spülwasser am Rand eines alten weißen Waschbeckens
+41. hk_blutwurz_fertig.png: Ein Glas mit klarem rotbraunem Spülwasser am Rand eines sauberen weißen Waschbeckens
 42. hk_eichenrinde_bereit.png: Auf einem Holzbrett bereitgelegt: graubraune Eichenrindenstücke, ein kleiner Topf, ein Holzlöffel, ein Sieb, eine Schüssel und ein altes sauberes Leinentuch
 43. hk_eichenrinde_kalt.png: Ein Topf schräg von oben, darin graubraune Rindenstücke in klarem kaltem Wasser
 44. hk_eichenrinde_kochen.png: Ein Topf schräg von oben, darin köcheln Rindenstücke in dunkelbraunem Sud mit etwas Dampf
@@ -52,7 +52,7 @@ Erstelle 55 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Sti
 50. hk_weidenrinde_fertig.png: eine weiße Steinguttasse ohne Blumenmuster mit rötlichbraunem Sud, daneben zwei Stücke helle Weidenrinde
 51. hk_q_kind.png: Ein Paar kleine rote Kindergummistiefel neben einem Holzbauklotz und einem Stoffteddy
 52. hk_q_schlucken.png: Eine Hand berührt vorsichtig den Hals, nur Hals und Hand im Bild, kein Gesicht
-53. hk_q_spucken.png: Ein altes weißes Waschbecken, in das ein kleiner Schwall gelbliches Wasser ausgespült wurde, ohne Person
+53. hk_q_spucken.png: Ein sauberes weißes Waschbecken, in das ein kleiner Schwall gelbliches Wasser ausgespült wurde, ohne Person
 54. hk_q_arzt.png: Eine alte lederne Arzttasche mit einem Stethoskop
 55. hk_q_essen.png: Ein gedeckter Teller mit Butterbrot und Apfel, daneben Messer und Gabel
 
