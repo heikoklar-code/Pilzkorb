@@ -1820,6 +1820,10 @@ EMPTY.push('Die Erde ist aufgewühlt. Hier hat ein Wildschwein nach Futter gesuc
 // Waldfunde und Vorräte: Bilder statt Zeichnungen
 Object.entries({blatt:'v_laub',zapfen:'kiefer_zapfen',eichel:'eichl',buchecker:'bueckr',wurm:'regenwurm',erde:'erde_gut',feather:'eichelhaeher_feder',kaeferle:'moos_kaefer',wuehle:'wildschwein_wuehle',knabber:'pilzstiel_angeknabbert',maden:'pilz_madig',trpilz:'stein_trocken',pulver:'pilzpulver',glas:'einweckglas',b_salweide:'salweide'}).forEach(([k,f])=>S[k]=MOTIV(f).replace(/^/,'<svg viewBox="0 0 80 80">')+'</svg>');
 Object.assign(EIC,{[EMPTY[EMPTY.length-3]]:'wuehle',[EMPTY[EMPTY.length-2]]:'knabber',[EMPTY[EMPTY.length-1]]:'maden'});
+// Stöcke fürs Stockbrot und dürres Holz fürs Feuer: liegen häufiger da als Feder und Käferchen
+S.stock='<svg viewBox="0 0 80 80"><ellipse cx="40" cy="72" rx="32" ry="4" fill="#000" opacity=".2"/><g fill="none" stroke-linecap="round"><path d="M7 68 L72 30" stroke="#6b4522" stroke-width="7"/><path d="M12 48 L70 66" stroke="#8a5c30" stroke-width="6"/><path d="M50 43 l4 -12 M32 54 l-6 -8" stroke="#6b4522" stroke-width="3"/><path d="M9 66 L68 32" stroke="#a9784a" stroke-width="1.6"/></g></svg>';
+S.brennholz=MOTIV('reisigbuendel').replace(/^/,'<svg viewBox="0 0 80 80">')+'</svg>';
+[['Ein paar lange, gerade Stöcke. Wie gemacht für Stockbrot.','stock'],['Dürre Äste am Boden. Gutes Holz für das Feuer.','brennholz']].forEach(([x,k])=>{EMPTY.push(x,x,x);EIC[x]=k});
 // Spielerin oder Spieler: Das Mädchenbild wird benutzt, sobald es da ist
 {const bub=S.me,img=new Image();let da=false;img.onload=()=>{da=true};img.src='img/motive/me_maedchen.webp';
   Object.defineProperty(S,'me',{get:()=>da&&typeof st==='object'&&st&&st.wb&&st.wb.w?bub.replace('me.webp','me_maedchen.webp'):bub})}

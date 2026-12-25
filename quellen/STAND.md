@@ -66,3 +66,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Paket r48 (25.12.2026)
 - `pakete/wissenshof_r48.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): wie r47, dazu Lager und Regal.
+
+## Stöcke und Brennholz im Wald (25.12.2026, noch in keinem Paket)
+- Zwei neue Funde an leeren Stellen (Stöcke fürs Stockbrot, dürre Äste fürs Feuer), häufiger als Feder und Käferchen. Nur zum Entdecken, nicht gesammelt. Wirkt in neu erzeugten Waldstücken.
