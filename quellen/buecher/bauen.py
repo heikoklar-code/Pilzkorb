@@ -41,6 +41,9 @@ for x in daten['hk']['gift']['r']:
     for n in x['bilder']:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 import kraeuter_mehr as A
+import kraeuter_nachtrag as A2
+A.STUFE = A.STUFE + A2.STUFE
+A.LERNEN = {**A.LERNEN, **A2.LERNEN}
 daten['hk']['extra'] = {'n': 'Mehr Kräuter und Früchte', 'r': [{**x, **A.LERNEN[x['k']]} for x in A.STUFE]}
 for x in daten['hk']['extra']['r']:
     x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))
