@@ -28,3 +28,5 @@
 **Nach Heikos Durchsicht (25.12.):** Zwiebelsirup-Bilder neu in `Serie321_Prompt.txt` (nicht bestellt, Sammelbestellung; weitere Funde aus der Durchsicht vorher sammeln).
 
 **Bildprüfung aller 12 (25.12.):** Serie321, 322, 323 noch nicht bestellt. Quelle der Texte und Bildzuordnung: `quelle3/daten3.py`. `neu~alt` heißt: das neue Bild, sobald es in `img/motive/` liegt. Danach `python3 -B quellen/werkstatt/heilkunde/quelle3/schreib.py`.
+
+**Bestellt (25.12., Ja von Heiko):** Serie321 batch_6b2e2fca4bec8190868b77cc0daa9891 (6), Serie322 batch_6b2e2fcb9b9481908ffca2d18d849123 (15), Serie323 batch_6b2e2fcda20881909dbd34cdf90a1cba (14). PNG nach /mnt/project-files/heilkunde/bilder/SerieNNN.
