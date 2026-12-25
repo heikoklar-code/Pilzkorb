@@ -15,6 +15,11 @@
 @font-face{font-family:'Grandstander';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/grandstander-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.wbdet{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;margin:6px 0}.wbdet figure{flex:0 0 auto;width:118px;margin:0;background:#fff;border:2px solid #e6d6b8;border-radius:12px;padding:4px;text-align:center}.wbdet img{width:108px;height:108px;object-fit:contain}.wbdet figcaption{font-size:.78em;line-height:1.2}.ruf img.badge{width:56px;height:56px;flex:0 0 auto;margin-right:8px}.wqr img.badge{width:44px;height:44px;vertical-align:middle;margin-right:6px}img.bookic{width:28px;height:28px;vertical-align:middle}img.urk{display:block;width:120px;height:120px;margin:6px auto}
 .instHier{background:#fff3d6;border:2px solid #c8642a;border-radius:12px;padding:8px 10px}
 .bchips{flex-wrap:wrap}
+.stG{display:flex;gap:6px;justify-content:center;align-items:stretch;margin-top:6px}
+.stT{display:flex;flex-direction:column;gap:2px;align-items:center;border:2px solid #8a5a32;border-radius:14px;padding:5px;flex:1 1 0;min-width:0;text-align:center}
+.stT img{width:52px;height:52px;flex:none}
+.stT div{display:flex;flex-direction:column;flex:1;align-items:center}
+.stT .go{font-size:13px;padding:6px 10px;margin-top:auto}
 </style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
@@ -1389,7 +1394,7 @@ const gAntwort=j=>{if(!gFrage)return;const [,ok]=gFrage.o[j],richtig=BEET[gFrage
 const besuchG=()=>{const neu=!st.besG;if(neu){st.besG=1;st.saat=(st.saat||0)+3;save()}
   zeig(`<b>Beim Gärtner.</b> „Schau dich um: Jedes Beet hat seine Zeit. Im Spätsommer säe ich Feldsalat und Spinat, im Frühjahr Möhren und Zwiebeln, und im Winter ruht alles. Du kannst jetzt deinen eigenen Garten anlegen.“${neu?' Er drückt dir <b>3 Tütchen Saatgut</b> in die Hand.':''}`,nbBild('🧑‍🌾'),{btn:'In meinen Garten',zu:()=>gartenZeig(),bg:'garten_gaertner'})};
 const besuchB=msg=>{if(nbHand().b<HANDN)return;const fertig=st.butter===st.lvl;
-  zeig(`<b>Bei der Bäuerin.</b> „So machen wir Butter: Sahne in ein Schraubglas, nur halb voll, und kräftig schütteln. Erst wird sie steif, dann trennt sie sich in Butter und Buttermilch.“${msg?`<br><i>${msg}</i>`:''}<div class="nbG">${fertig?'<span class="beet">Die Butter für diesen Monat ist fertig.</span>':'<button class="go" type="button" data-butter="1">Butter schütteln</button>'}</div>`,nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>showHof()})};
+  zeig(`<b>Bei der Bäuerin.</b> „So machen wir Butter: Sahne in ein Schraubglas, nur halb voll, und kräftig schütteln. Erst wird sie steif, dann trennt sie sich in Butter und Buttermilch.“${msg?`<br><i>${msg}</i>`:''}<div class="nbG">${fertig?'<span class="beet">Die Butter für diesen Monat ist fertig.</span>':'<button class="go" type="button" data-butter="1">Butter schütteln</button>'}<button class="go alt" type="button" data-stall="open">In den Stall</button></div>`,nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>showHof()})};
 const butter=()=>{if(st.butter===st.lvl)return;st.butter=st.lvl;frisch().butter++;save();tune([660,880,1100]);besuchB('Du hast ein Stück Butter geschüttelt. Beim Kochen bringt sie dir Punkte extra.')};
 $('fundP').addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-nbg]'))){fundZu=null;nbGeben(b.dataset.nbg)}
@@ -1397,6 +1402,59 @@ $('fundP').addEventListener('click',e=>{const t=e.target;let b;
   else if((b=t.closest('[data-ernte]')))ernten(+b.dataset.ernte);
   else if((b=t.closest('[data-gq]')))gAntwort(+b.dataset.gq);
   else if(t.closest('[data-butter]'))butter()});
+// ===== Stall: Ziegen und Schafe (Mentorin: die Bäuerin) =====
+// Nutzt aus index.html: zeig, nbBild, nbHand, HANDN, st, save, hud, tune, beep, shuffle, mon, MON, frisch, FRISCH, showHof.
+// Ein Monat = ein Waldstück. Wer die Tiere nicht besucht, verliert nichts und kein Tier leidet (die Bäuerin springt ein).
+FRISCH.kaese=['Frischkäse',/Frischkäse|Quark/];
+const STALL_ZAHL=3;            // so viele Ziegen-Monate, dann kommen die Schafe dazu
+const stallSt=()=>st.stall=st.stall||{z:-1,s:-1,k:-1,schur:-99,n:0,wolle:0,mist:0};
+const stallOffen=()=>nbHand().b>=HANDN;
+const milchZeit=m=>m>=2&&m<=10;  // März bis November: nach dem Ablammen; davor Ruhezeit
+const schurZeit=m=>m>=3&&m<=5;   // April bis Juni
+// [Monate oder null, Frage, richtig, falsch, falsch, Erklärung]
+const ZIEGE=[
+ [null,'Warum stehen hier immer zwei Ziegen und nie eine allein?','Ziegen sind Herdentiere und brauchen ihresgleichen','Eine allein frisst zu wenig Heu','Nur zu zweit passen sie in den Stall','Eine Ziege allein fühlt sich verlassen. Zwei sind das Mindeste.'],
+ [null,'Wo ruhen Ziegen am liebsten?','Auf einem trockenen, erhöhten Brett','In der feuchten Ecke am Boden','Draußen im Regen','Ziegen klettern gern. Ein erhöhter Liegeplatz ist für sie das Beste.'],
+ [[3,4,5,6,7,8],'Du bringst den Ziegen etwas Grünes mit. Was passt?','Äste mit Laub, zum Beispiel Hasel oder Weide','Zweige von der Eibe','Kirschlorbeer aus der Hecke','Ziegen lieben Laub. Eibe, Kirschlorbeer und Buchsbaum sind giftig.'],
+ [[2,3,4,5,6,7,8,9,10],'Was machst du vor dem Melken?','Euter säubern und die ersten Strahlen prüfen','Gar nichts, sofort in den Eimer melken','Das Euter mit kaltem Wasser übergießen und nass lassen','Sauberes Euter, die ersten Strahlen ansehen: So bleibt die Milch gut.'],
+ [[2,3,4,5,6,7,8,9,10],'Was machst du mit frischer Ziegenmilch, bevor du sie trinkst?','Abkochen','In die Sonne stellen','Mit Brunnenwasser verdünnen','Rohe Milch kann Keime enthalten. Abkochen macht sie sicher.'],
+ [[11,0,1],'Die Ziegen geben gerade keine Milch. Warum?','Sie erholen sich vor der Geburt der Zicklein','Sie mögen keinen Schnee','Sie haben zu viel Heu gefressen','Eine Ziege gibt erst nach einer Geburt Milch. Vor der nächsten lässt man sie ausruhen.'],
+ [[2,3],'Die Zicklein kommen bald. Wie lange trägt eine Ziege ungefähr?','Etwa fünf Monate','Etwa drei Wochen','Etwa zwei Jahre','Rund 150 Tage, oft werden es Zwillinge.'],
+ [null,'Was brauchen Ziegenklauen?','Regelmäßig schneiden, etwa zwei- bis dreimal im Jahr','Nie etwas, sie fallen ab','Jede Woche Öl','Die Klauen wachsen nach. Beim ersten Mal lässt du es dir zeigen.']];
+const SCHAF=[
+ [[3,4,5],'Wann schert man die Schafe am besten?','Von April bis Juni, vor der großen Hitze','Mitten im Januar','Im November im Regen','Mindestens einmal im Jahr, und danach Schutz vor Kälte, Nässe und praller Sonne.'],
+ [null,'Braucht ein Schaf auch bei Frost Wasser?','Ja, jeden Tag sauberes Wasser','Nein, Schnee reicht immer','Nur im Sommer','Schafe trinken jeden Tag einige Liter, im Sommer noch viel mehr.'],
+ [[5,6,7,8],'Du machst Heu und findest Jakobskreuzkraut. Was tust du?','Aussortieren, es bleibt auch getrocknet giftig','Mit ins Heu, beim Trocknen verliert es das Gift','Als Leckerbissen extra geben','Die gelbe Blume verliert beim Trocknen den bitteren Geschmack, aber nicht das Gift.'],
+ [null,'Was gehört zur Pflege der Schafe?','Klauen ansehen und bei Bedarf schneiden','Wolle täglich waschen','Hörner anmalen','Lahmt ein Schaf, schaut man sofort nach den Klauen.'],
+ [[9,10,11,0,1],'Was braucht der Schafstall im Winter?','Trocken, ohne Zugluft, aber gut gelüftet','Alle Fenster und Ritzen dicht','Nasses Stroh, das wärmt','Trockene Einstreu und frische Luft halten die Schafe gesund.']];
+let stallFrage=null;
+const stallZeig=msg=>{if(!stallOffen())return;const s=stallSt(),m=mon(),schafe=s.n>=STALL_ZAHL;
+  const tier=(bild,titel,text,knopf)=>`<div class="stT"><img src="img/motive/${bild}.webp" alt=""><div><b>${titel}</b><small>${text}</small>${knopf}</div></div>`;
+  const b=(a,t,alt)=>`<button class="go${alt?' alt':''}" type="button" data-stall="${a}">${t}</button>`;
+  zeig(`<b>Der Stall im ${MON[m]}.</b>${msg?`<br><i>${msg}</i>`:''}<div class="stG">`+
+    tier('milchziege','Zwei Ziegen',milchZeit(m)?'Sie geben Milch.':'Ruhezeit vor den Zicklein, keine Milch.',s.z===st.lvl?'<span class="beet">Versorgt</span>':b('z','Versorgen'))+
+    (schafe?tier('schaf','Zwei Schafe',schurZeit(m)&&st.lvl-s.schur>=6?'Zeit für die Schur.':`Wolle: ${s.wolle}`,s.s===st.lvl?'<span class="beet">Versorgt</span>':b('s','Versorgen')):
+      tier('schaf','Schafe',`Kommen nach ${STALL_ZAHL} Monaten Ziegenpflege (${s.n} von ${STALL_ZAHL}).`,''))+
+    (frisch().milch>0&&s.k!==st.lvl?tier('ziegenkaese','Frischkäse',`Aus 1 Milch. Du hast ${frisch().milch}.`,b('k','Zubereiten',1)):'')+'</div>',
+    nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>showHof()})};
+const stallVersorgen=a=>{const s=stallSt(),m=mon();if(s[a]===st.lvl)return;const L=(a==='z'?ZIEGE:SCHAF).filter(q=>!q[0]||q[0].includes(m));
+  const q=L[st.lvl%L.length];stallFrage={a,q,o:shuffle([q[2],q[3],q[4]])};
+  zeig(`<b>Füttern, frisches Wasser, ausmisten.</b><br>Die Bäuerin fragt: „${q[1]}“<div class="nbG">${stallFrage.o.map((t,i)=>`<button class="go alt" type="button" data-stq="${i}">${t}</button>`).join('')}</div>`,nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>stallZeig()})};
+const stallAntwort=i=>{if(!stallFrage)return;const {a,q,o}=stallFrage,ok=o[i]===q[2],s=stallSt(),m=mon();stallFrage=null;s[a]=st.lvl;s.mist++;
+  let ertrag='';
+  if(a==='z'){s.n++;if(milchZeit(m)){const n=ok?3:2;frisch().milch+=n;ertrag=` Du melkst <b>${n} Kannen Milch</b>.`}}
+  else if(schurZeit(m)&&st.lvl-s.schur>=6){s.schur=st.lvl;s.wolle+=2;ertrag=' Die Schafe werden geschoren: <b>+2 Wolle</b>.'}
+  st.wurm=(st.wurm||0)+1;               // der Mist kommt auf den Kompost
+  if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
+  save();hud();
+  stallZeig(`${ok?'Richtig, +2 Wissen.':`Merk dir: <b>${q[2]}</b>.`} ${q[5]}${ertrag} Der Mist wandert auf den Kompost.`)};
+const stallKaese=()=>{const s=stallSt();if(s.k===st.lvl||!(frisch().milch>0))return;s.k=st.lvl;frisch().milch--;frisch().kaese++;save();tune([660,880,1100]);
+  stallZeig('Milch abkochen, etwas abkühlen lassen, Zitronensaft einrühren, die Flocken im Tuch abtropfen lassen: <b>Frischkäse</b>.')};
+// Eier nach Jahreszeit (ersetzt die feste Menge in huehner()): Frühling/Sommer viel, Herbst (Mauser) und Winter wenig
+const eierMenge=m=>m>=2&&m<=7?3+Math.floor(R()*2):1+Math.floor(R()*2);
+$('fundP').addEventListener('click',e=>{const t=e.target;let b;
+  if((b=t.closest('[data-stq]')))stallAntwort(+b.dataset.stq);
+  else if((b=t.closest('[data-stall]'))){const a=b.dataset.stall;if(a==='k')stallKaese();else if(a==='open')stallZeig();else stallVersorgen(a)}});
 // ===== Gaststube: Gerichte aus dem Lager servieren (nicht am Markt) =====
 const GAST=[['Der Wanderer','🎒'],['Die Postbotin','✉️'],['Der alte Förster','🌲']],GPREIS=[5,8,12,16,20];
 const gastSt=()=>{if(!st.gast||st.gast.lvl!==st.lvl){const all=BUCH.kb.st.slice(0,bOpen('kb')+1).flatMap(s=>s.r.map(x=>x.k));st.gast={lvl:st.lvl,w:shuffle(all).slice(0,GAST.length),d:GAST.map(()=>null)};save()}return st.gast};
@@ -4312,7 +4370,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filt
   [['kb','Kochbuch','Gerichte kochen'],['hk','Heilkunde','Anwendungen zubereiten']].forEach(([b,n,tun])=>{if(b==='hk'&&!tabOk('kraeuter'))return;const o=bOpen(b),S=BUCH[b].st;
     if(o<S.length-1)z(false,`${n} Stufe ${o+2}: ${S[o+1].n}`,`${BN} ${tun} aus Stufe ${o+1} (${bDone(b,o)} von ${BN})`);else z(true,`${n}: alle Stufen`,'Alles offen.')});
   z(H.g>=HANDN,'Mein Garten und Besuch beim Gärtner',`${HANDN} Handschläge mit dem Gärtner (${Math.min(H.g,HANDN)} von ${HANDN}). Wenn es auf dem Hof klopft, hilf ihm mit etwas aus deinem Lager.`);
-  z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
+  z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter und Stall',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
   z(vg>=FERN,'Fernglas: Tiere finden',`${FERN} Vögel am Gesang oder Bild erkennen (${Math.min(vg,FERN)} von ${FERN}). Tippe im Wald auf die Noten.`);
   {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Das bringt 3 Wissen, und danach stehen 4 Namen zur Wahl.`)}
   zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
@@ -4322,7 +4380,7 @@ const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem 
   st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;save();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde.`,S.wurm)};
 const huehner=()=>{if(st.hf===st.lvl){zeig(`Die Nester sind für diesen Monat leer. Du hast ${frisch().eier} ${frisch().eier===1?'Ei':'Eier'} und ${st.federn||0} Federn.`,bildS('huehner_eier'));return}
-  st.hf=st.lvl;const n=1+Math.floor(R()*3),e=2+Math.floor(R()*3);st.federn=(st.federn||0)+n;frisch().eier+=e;save();beep(700,.1,'triangle');
+  st.hf=st.lvl;const n=1+Math.floor(R()*3),e=eierMenge(mon());st.federn=(st.federn||0)+n;frisch().eier+=e;save();beep(700,.1,'triangle');
   zeig(`Du holst <b>${e} frische Eier</b> aus den Nestern. Du brauchst sie zum Kochen, übrige kannst du am Marktstand verkaufen.<br>Außerdem liegen da <b>+${n} ${n===1?'Feder':'Federn'}</b> von Opas Hühnern, zusammen hast du ${st.federn}. An der Werkbank wird etwas daraus.<br><small>Federn wilder Vögel bleiben im Wald liegen, sie darf man nicht sammeln.</small>`,bildS('huehner_eier'))};
 const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage trocknen, bis sie ganz offen sind.','Bienenwachs im Wasserbad schmelzen, nie direkt auf der Herdplatte.','Die Zapfen eintauchen und auf Papier fest werden lassen.']},
   futter:{n:'Futterzapfen für Vögel',z:2,p:3,w:3,s:['Kokosfett oder Rindertalg mit Sonnenblumenkernen und Haferflocken verkneten.','Die Masse zwischen die Schuppen drücken.','Mit einer Schnur aus Baumwolle oder Jute aufhängen.']},
@@ -4361,7 +4419,7 @@ const kurzHtml=p=>{const k=WB.poi[p].k[0],P=PILZK[p],L=[];
 // Der Abgleich über den Server hat früher leere Sammlungen {} als [] zurückgegeben. In eine solche Liste
 // geschriebene Einträge (z. B. gekochte Gerichte) wurden nicht gespeichert. Hier wieder geradebiegen.
 const heil=s=>{if(!s)return;const h=(o,L)=>{if(o)L.split(' ').forEach(k=>{if(Array.isArray(o[k])&&!o[k].length)o[k]={}})};
-  h(s,'ohr book species vorrat fp kt birds trees own dishes cooked daheim buch lager frisch werk hofbau vk fische dem maps hand ckStars wb wk vq erz');
+  h(s,'stall ohr book species vorrat fp kt birds trees own dishes cooked daheim buch lager frisch werk hofbau vk fische dem maps hand ckStars wb wk vq erz');
   h(s.buch,'kb hk');h(s.wb,'et rd fd dn');Object.keys((s.wb&&s.wb.dn)||{}).forEach(k=>h(s.wb.dn,k));h(s.wk,'n');h(s.vq,'ok');h(s.erz,'q')};
 const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
   try{sRaw=localStorage.getItem('pilzkorb-wald')}catch(e){}
