@@ -144,3 +144,4 @@ Zuletzt geändert: 24.12.2026
 - `/mnt/project-files/pakete/wissenshof_r52.zip`, alle Änderungen seit f8099e6, VER 2026-12-25r52, Anleitung angepasst. Entpackprobe ohne Fehler.
 - 25.12.: Knopf „Wald/Wiese neu besuchen“ (gleicher Monat, neue Funde; Korb und Monat bleiben, Wunsch Heiko). Noch in keinem Paket.
 - 25.12. (Paket r53, gebaut aus diesem Commit; Umfang weiter seit f8099e6): Eier von Opas Hühnern, Petersilie/Schnittlauch/Dill im Garten, Taler in der Kopfzeile, „Was bringt welches Gericht?“, Handgriff-Karte Salat schleudern (vorhandene Bilder).
+- 25.12.: R53 läuft auf wissenshof.de (von Heiko bestätigt). Nächstes Paket: nur Änderungen seit 02ce0ae packen (`paket.sh ZIEL.zip 02ce0ae`), nicht mehr seit f8099e6.
