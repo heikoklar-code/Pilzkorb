@@ -2,7 +2,7 @@
 **Fertig, noch nicht im Spiel:** `zusatz_a.py` (Texte, Merksätze, Fragen), `muster/anwendungen/*.json` (Durchspielen), alle 14 im Browser ohne Fehler geöffnet.
 Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, Heidelbeere, Himbeerblatt, Hagebutte, Weißdorn, Mädesüß, Hirtentäschel, Lungenkraut, Schlüsselblume.
 
-**Bilder:** 35 neue `hka_*`, Prompt `quellen/prompts/Serie341_Prompt.txt`. Noch NICHT bestellt: erst nach Heikos Ja (Sammelauftrag, niedrige Qualität). Hagebutte braucht keine neuen. Danach jedes Bild ansehen (nur die richtige Pflanze).
+**Bilder:** 35 neue `hka_*`, Prompt `quellen/prompts/Serie341_Prompt.txt`. Bestellt am 25.12. nach Heikos Ja: `batch_6b2e3fe842d08190bac89d0afc39ff81`, Ablage `/mnt/project-files/heilkunde/bilder/Serie341/`. Hagebutte braucht keine neuen. Danach jedes Bild ansehen (nur die richtige Pflanze).
 
 **Einbauen:** wie `zusatz.py`; `LERNEN` hat dieselbe Form. Die Naturkunde verweist schon hierher.
 

@@ -356,5 +356,5 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 ## Serie 340 (25.12.2026)
 36 Bilder Heilkunde Stufe 4 (acht neue Essige: je bereit, ansetzen, seihen, fertig; dazu Apfel schneiden, Klettenwurzel, zwei Antwortbilder). Keine Artbilder. Noch nicht bestellt.
 
-## Serie 341: Heilkunde Zusatz A (noch nicht bestellt)
+## Serie 341: Heilkunde Zusatz A (bestellt 25.12.)
 35 Zubereitungsbilder `hka_*` zu Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, Heidelbeere, Himbeerblatt, Weißdorn, Mädesüß, Hirtentäschel, Lungenkraut, Schlüsselblume.
