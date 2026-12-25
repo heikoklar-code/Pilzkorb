@@ -57,3 +57,6 @@ Zuletzt geändert: 24.12.2026
 ## Heilkunde Stufe 1 eingebaut (25.12.2026, noch in keinem Paket)
 - „Sammeln und Tee“: 12 neue Texte mit Bildern, Merksätzen, Fragen und Durchspielen (aus `quellen/werkstatt/heilkunde/stufe1.py`, `lernen1.py`).
 - Beim nächsten Paket: Anleitung ergänzen.
+
+## Paket r47 (25.12.2026)
+- `pakete/wissenshof_r47.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): Kochbuch Stufe 1, Handgriff-Karten 1–29, Heilkunde Stufe 1, ersetzte Bilder. Anleitung ergänzt.
