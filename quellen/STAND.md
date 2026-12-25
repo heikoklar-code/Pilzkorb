@@ -80,3 +80,6 @@ Zuletzt geändert: 24.12.2026
 - `pakete/wissenshof_r49.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): wie r48, dazu Stöcke/Brennholz und das ganze Kochbuch mit 88 Handgriff-Karten.
 ## Heilkunde Zusatz C: Giftpflanzen (25.12.2026, noch nicht im Spiel)
 - 8 Lesetexte mit Merksätzen und Fragen: `quellen/werkstatt/heilkunde/zusatz_c.py` (`LIESMICH_Zusatz_C.md`). Keine neuen Bilder nötig. Offen: Heiko hat die Texte noch nicht gelesen.
+
+## Testrunde 25.12. eingebaut (noch in keinem Paket)
+- Zweig claude/project-thread-wxjywq in wissenshof gemergt (siehe `quellen/werkstatt/testrunde_2512/LIESMICH.md`). Beim nächsten Paket: Anleitung an die neuen Knöpfe anpassen (Hof, Wald, Wiese, Monatswechsel, Einstellungen).
