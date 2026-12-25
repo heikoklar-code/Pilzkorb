@@ -53,43 +53,42 @@ Quellen: Bay Nature „How can you tell a true turkey tail from an imposter?“ 
 
 Quellen: Missouri Department of Conservation „Turkey Tail“; Bay Nature (Farbvielfalt).
 
-## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Aus diesem Pilz stammt **PSK** (Handelsname Krestin). In **Japan** ist es seit Mitte der 1970er Jahre zugelassen, als **Ergänzung** zur Krebsbehandlung, nicht als Ersatz.
-   - Frage: Wofür ist der Pilzstoff PSK in Japan zugelassen?
-   - ✔ als Ergänzung zur Krebsbehandlung · ✘ als Ersatz für jede Operation · ✘ als Gewürz für Suppen
-2. Eine Auswertung von 2007 fasste **8 Studien mit 8009 Magenkrebs-Operierten** zusammen: Wer **zur Chemotherapie noch PSK** bekam, hatte ein um etwa **12 Prozent geringeres Sterberisiko**.
-   - Frage: Was ergab die Auswertung bei operiertem Magenkrebs?
-   - ✔ PSK zur Chemotherapie senkte das Sterberisiko etwas. · ✘ PSK allein ersetzte die Operation. · ✘ PSK verdoppelte das Sterberisiko.
-3. Geforscht wird auch bei **HPV** (Viren, die den Gebärmutterhals verändern können): Ein **Gel** mit dem Pilz zeigte in mehreren Studien Nutzen bei leichten Zellveränderungen.
-   - Frage: In welcher Form wurde der Pilz bei HPV untersucht?
-   - ✔ als Gel zum Auftragen vor Ort · ✘ als gebratenes Pilzgericht · ✘ als Räucherwerk
-
-Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“, Fassungen für Patienten und Fachleute (Zulassung, Auswertung 2007); Memorial Sloan Kettering Cancer Center, „Coriolus versicolor“; Wikipedia (englisch) „Polysaccharide-K“ (Belege gelten dort als schwach).
-
-## Stufe 6 · Altmeister · Überliefertes
+## Stufe 5 · Meister · Altes Wissen und Forschung
 1. In der **chinesischen Heilkunde** heißt er **Yun Zhi**, „Wolkenpilz“. Er wird dort lange als **Stärkungsmittel** und bei **Lungenleiden** verwendet.
    - Frage: Wobei nutzt die chinesische Heilkunde den Pilz seit langem?
    - ✔ als Stärkungsmittel und bei Lungenleiden · ✘ zum Feuermachen auf Reisen · ✘ als Farbe für Seide
-2. Geprüft wurden **besondere Auszüge** aus gezüchtetem Pilzgeflecht: **PSK** in Japan, **PSP** in China. ⚠ Was für sie gilt, gilt **nicht automatisch** für Tee oder Kapseln, deren Gehalt stark schwankt.
-   - Frage: Gelten die Studienergebnisse auch für jeden Tee aus dem Pilz?
-   - ✔ Nein, geprüft wurden bestimmte Auszüge. · ✘ Ja, jede Zubereitung wirkt gleich. · ✘ Ja, wenn man den Pilz selbst sammelt.
-3. Darauf achten: Bei Krankheit **keine Behandlung weglassen** und dem Arzt sagen, was du nimmst. **Schwangere und Stillende** verzichten. Mehr steht in der **Heilkunde**.
+2. **Japan** hat daraus den Stoff **PSK** gewonnen und **1977** als **Ergänzung** zur Krebsbehandlung zugelassen. 1987 floss dort mehr als **ein Viertel** aller Ausgaben für Krebsmittel in dieses Präparat.
+   - Frage: Wofür ist der Pilzstoff PSK in Japan zugelassen?
+   - ✔ als Ergänzung zur Krebsbehandlung · ✘ als Ersatz für jede Operation · ✘ als Gewürz für Suppen
+3. **China** gewann um **1983** einen verwandten Stoff, **PSP**, und ließ ihn ebenfalls als Ergänzung zur Krebsbehandlung zu. Beide sollen nicht den Tumor selbst angreifen, sondern die **Abwehrzellen** unterstützen.
+   - Frage: Wie sollen PSK und PSP vor allem wirken?
+   - ✔ über Unterstützung der Abwehrzellen · ✘ indem sie den Tumor herausschneiden · ✘ indem sie Fieber auslösen
+
+Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“, Fassungen für Patienten und Fachleute; Memorial Sloan Kettering Cancer Center, „Coriolus versicolor“; Wikipedia (englisch) „Polysaccharide-K“ und „Polysaccharide peptide“; Rethink Mushrooms, „PSK and PSP“ (Zulassungsjahr 1977).
+
+## Stufe 6 · Altmeister · Was Studien bei Krebs zeigen
+1. Bei **operiertem Magenkrebs** fasste eine Auswertung **8 Studien mit 8009 Kranken** zusammen: **PSK zusätzlich zur Chemotherapie** senkte das Sterberisiko um etwa **12 Prozent**.
+   - Frage: Was ergab die Auswertung bei operiertem Magenkrebs?
+   - ✔ PSK zur Chemotherapie senkte das Sterberisiko etwas. · ✘ PSK allein ersetzte die Operation. · ✘ PSK verdoppelte das Sterberisiko.
+2. Bei **Darmkrebs** lebten nach 5 Jahren mit PSK etwa **81 von 100**, ohne etwa **75 von 100**. ⚠ Die unabhängige **Cochrane**-Prüfung nennt die Belege **schwach**, die damaligen Chemotherapien sind meist veraltet.
+   - Frage: Wie sicher ist der Nutzen bei Darmkrebs laut Cochrane?
+   - ✔ Es gibt einen kleinen Vorteil, die Belege sind aber schwach. · ✘ Er ist für jede heutige Behandlung bewiesen. · ✘ Ohne PSK überlebte niemand.
+3. Eine Auswertung von **13 Studien** zu verschiedenen Krebsarten (2012) errechnete mit dem Pilz: von **11** Behandelten lebte nach 5 Jahren **eine Person mehr**.
+   - Frage: Was errechnete die Auswertung von 13 Studien?
+   - ✔ Von 11 Behandelten lebte eine Person mehr. · ✘ Alle 11 wurden vollständig gesund. · ✘ Der Pilz wirkte nur ohne jede Behandlung.
+
+Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“, Fassungen für Patienten und Fachleute (Magenkrebs 2007: Risikoverhältnis 0,88); Cochrane Review CD012053 (2022), 7 Studien, 1569 Menschen mit Darmkrebs; Eliza u. a., 2012, pubmed.ncbi.nlm.nih.gov/22185453.
+
+## Stufe 7 · Hüter des Wissens · Neue Fragen und Grenzen
+1. Forschende prüfen auch die **Abwehr** und den **Darm**: Frauen erholten sich nach Brustkrebs-Bestrahlung schneller bei den Abwehrzellen, und bei Gesunden veränderte PSP die **Darmbakterien**. ⚠ Beide Studien waren sehr klein.
+   - Frage: Was zeigten die kleinen Studien zu Abwehr und Darm?
+   - ✔ erste Hinweise, die noch nicht bewiesen sind · ✘ eine sichere Heilung von Krebs · ✘ dass der Pilz gar nichts verändert
+2. Bei **HPV** (Viren am Gebärmutterhals) hatten mit einem **Pilz-Gel** nach 6 Monaten **85 von 100** wieder einen unauffälligen Abstrich, ohne Behandlung **65**. ⚠ Die Studie bezahlte der Hersteller.
+   - Frage: Was sollte man bei der HPV-Studie mitbedenken?
+   - ✔ Der Hersteller des Gels hat sie bezahlt. · ✘ Sie wurde nur an Pflanzen gemacht. · ✘ Niemand wurde dabei untersucht.
+3. Darauf achten: Geprüft wurden **bestimmte Auszüge**, nicht der selbst gekochte Tee. Bei Krankheit **nichts weglassen** und dem Arzt sagen, was du nimmst. Schwangere und Stillende verzichten. Mehr steht in der **Heilkunde**.
    - Frage: Was gilt, wenn du krank bist und den Pilz nehmen willst?
    - ✔ mit dem Arzt sprechen und nichts weglassen · ✘ die Medikamente sofort absetzen · ✘ niemandem davon erzählen
 
-Quellen: US-Krebsinstitut (NCI), „Medicinal Mushrooms (PDQ)“ (traditioneller Gebrauch bei Lungenleiden); Memorial Sloan Kettering Cancer Center, „Coriolus versicolor“ (Stärkungsmittel, Warnungen); Wikipedia (englisch) „Polysaccharide-K“; Pilzkurse.com „Trametes versicolor“ (Yun Zhi).
+Quellen: US-Krebsinstitut (NCI); Torkelson u. a., 2012 (PMC3369477, 9 Frauen abgeschlossen); Pallav u. a., 2014 (22 Gesunde); PALOMA-Studie, 2021 (PMC7984756, bezahlt von Procare Health); Memorial Sloan Kettering Cancer Center.
 
-## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Holzabbauende Pilze besiedeln auch **dein Brennholz**, wenn es zu langsam trocknet. Das heißt **Verstocken**: Das Holz verliert viel **Heizkraft**.
-   - Frage: Was bedeutet „verstocktes“ Brennholz?
-   - ✔ Pilze haben ihm Energie genommen. · ✘ Es ist besonders hart und gut. · ✘ Es ist steinalt und trocken.
-2. So verhinderst du das: im **Winter schlagen, bald spalten**, sonnig und luftig **auf einer Unterlage** stapeln, nicht in Folie einpacken.
-   - Frage: Wie lagerst du frisches Holz richtig?
-   - ✔ gespalten, luftig und mit Abstand zum Boden · ✘ ungespalten im Keller · ✘ rundum in Plastik gewickelt
-3. Gutes Brennholz hat höchstens **20 Prozent Wasser**. Buche und Fichte schaffen das bei richtiger Lagerung in etwa **einem Jahr**.
-   - Frage: Wie nass darf gutes Brennholz höchstens sein?
-   - ✔ etwa 20 Prozent · ✘ etwa 60 Prozent · ✘ etwa 90 Prozent
-
-Quellen: LWF Bayern, Merkblatt 20 „Scheitholz“ (Verstocken, Lagerung, 20 %). Das Merkblatt spricht allgemein von holzabbauenden Pilzen.
-
-(Recherchiert und geprüft am 25.12.2026.)
