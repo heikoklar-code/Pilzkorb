@@ -67,9 +67,9 @@ Quellen: PubMed, Studie zum Farbwechsel bei Pulmonaria collina (Nektar, Pollen, 
 Quellen: naturadb „Pulmonaria officinalis“ (Schatten, Wurzeldruck, Lichtkeimer, Teilen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der Name stammt aus der alten **Volksheilkunde**: Man nutzte es bei **Husten und Lungenleiden**. ⚠ Ein Tee gegen Erkältung ist **nicht belegt**.
-   - Frage: Was stimmt über den Namen?
-   - ✔ Er erinnert an einen alten Gebrauch bei Husten. · ✘ Es ist ein bewiesenes Lungenmittel. · ✘ Es wächst nur neben Kranken.
+1. Altes Hausmittel bei **Husten und Heiserkeit**: als **Tee** oder zum **Gurgeln**. Hildegard von Bingen nahm es, in **Wein gekocht**, bei kranker Lunge. ⚠ Eine Wirkung ist **nicht belegt**. Mehr steht in der **Heilkunde**.
+   - Frage: Wofür war Lungenkraut ein altes Hausmittel?
+   - ✔ bei Husten und Heiserkeit · ✘ bei Knochenbrüchen · ✘ gegen Sonnenbrand
 2. Oft wird erzählt, die gefleckten Blätter hätten an eine **Lunge** erinnert. ⚠ Solche **Ähnlichkeits-Lehren** sind kein Beweis für eine Wirkung.
    - Frage: Was sagt ein Aussehen über die Heilwirkung?
    - ✔ gar nichts Sicheres · ✘ alles über die Wirkung · ✘ die richtige Dosis
@@ -77,7 +77,7 @@ Quellen: naturadb „Pulmonaria officinalis“ (Schatten, Wurzeldruck, Lichtkeim
    - Frage: Wie nutzt du es vorsichtig in der Küche?
    - ✔ als seltene, kleine Beigabe · ✘ als tägliches Hauptgemüse · ✘ als Vorrat in großen Mengen
 
-Quellen: Spektrum „Lungenkraut“ (Volksheilkunde); naturadb (keine belegte Wirkung); BfR PA (Vorsicht bei Wildkräutern mit PA).
+Quellen: Hildegard von Bingen, Physica I, 29 (deutsche Übersetzung, imagomundi.biz); Spektrum „Lungenkraut“ (Volksheilkunde); naturadb (keine belegte Wirkung); BfR PA (Vorsicht bei Wildkräutern mit PA).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Für Wildbienen ist es wertvoll: Die **Pelzbiene** und viele weitere Arten holen dort früh Nahrung.
