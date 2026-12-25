@@ -323,3 +323,6 @@ Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet
 
 ## Serie 310 (25.12.2026)
 - Heilkunde Stufe 1: saubere Teekanne mit Deckel (`hk_teekanne_zu`), bestellt und abgeholt 25.12.
+
+## Serie 271 (25.12.2026)
+Sammelliste Ersatzbilder, bisher `hg_nuesse_hacken_2` (Anklopfen statt Andrücken). Kein Artbild. NICHT bestellt, weiter sammeln.
