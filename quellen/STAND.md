@@ -75,3 +75,6 @@ Zuletzt geändert: 24.12.2026
 - Zuordnung Schritt → Karte steht in `kochbuch_holen.py` (vom Einbau-Strang festgelegt).
 - Beim nächsten Paket: Anleitung anpassen (dort steht noch „in der Kochbuch-Stufe Erste Handgriffe“).
 - 25.12.: die letzten zwei Karten sind drin (88 Karten).
+
+## Paket r49 (25.12.2026)
+- `pakete/wissenshof_r49.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): wie r48, dazu Stöcke/Brennholz und das ganze Kochbuch mit 88 Handgriff-Karten.
