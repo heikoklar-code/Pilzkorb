@@ -1,0 +1,150 @@
+{
+ "name": "Birkenporlingsud",
+ "dauer": "Trocknen ein paar Tage, dann eine Dreiviertelstunde",
+ "warum": "Der Pilz ist fest wie Kork. Erst beim Köcheln gibt er etwas ins Wasser.",
+ "oma": "Bitter ist er. Verzieh ruhig das Gesicht, das haben alle getan.",
+ "lob": "Tapfer, und gut gemacht.",
+ "bereit": {
+  "zutaten": "Birkenporling, Wasser",
+  "geraete": "Messer, Bürste, Brett, Topf mit Deckel, Sieb, Tasse"
+ },
+ "bilder": {
+  "fertig": "hk_bporling_sud",
+  "bereit": "birkenporling",
+  "pilz": "birkenporling",
+  "baum": "birke_rinde",
+  "schneiden": "hk_bporling_schneiden",
+  "trocken": "hk_bporling_trocken",
+  "koecheln": "hk_bporling_koecheln",
+  "seihen": "hk_bporling_seihen",
+  "sud": "hk_bporling_sud",
+  "q_modrig": "hk_bporling_modrig",
+  "q_giessen": "hk_salbei_aufguss"
+ },
+ "schritte": [
+  {
+   "b": [
+    "baum",
+    "pilz"
+   ],
+   "was": [
+    "Birkenstamm",
+    "junger Birkenporling"
+   ],
+   "t": "Nur junge, feste Pilze von der Birke nehmen.",
+   "m": "Die Unterseite ist weiß, der Pilz riecht frisch.",
+   "w": "Die alten lässt du den Käfern.",
+   "a": "Befallene Birken können brechen. Bleib nicht lange darunter."
+  },
+  {
+   "b": [
+    "schneiden",
+    "trocken"
+   ],
+   "was": [
+    "Pilz wird gewürfelt",
+    "getrocknete Würfel"
+   ],
+   "t": "Abbürsten, klein würfeln und luftig und warm trocknen.",
+   "m": "Die Würfel sind leicht und hart.",
+   "w": "Frisch schneidet er sich viel leichter als trocken."
+  },
+  {
+   "b": [
+    "koecheln"
+   ],
+   "was": [
+    "Sud im Topf"
+   ],
+   "t": "Zwei bis drei Gramm in eine große Tasse voll kaltes Wasser geben, eine halbe Stunde leise köcheln, dann zugedeckt ziehen lassen.",
+   "m": "Das Wasser wird gelbbraun und schmeckt bitter.",
+   "w": "Deckel drauf, sonst ist der Topf leer."
+  },
+  {
+   "b": [
+    "seihen",
+    "sud"
+   ],
+   "was": [
+    "Abseihen",
+    "Tasse mit Sud"
+   ],
+   "t": "Durch ein Sieb gießen und warm trinken, höchstens ein bis zwei Tassen am Tag.",
+   "m": "Der Sud ist klar, ohne Stückchen.",
+   "w": "Nach zwei, drei Wochen ist Pause.",
+   "a": "Nicht in Schwangerschaft und Stillzeit und nicht für Kinder."
+  }
+ ],
+ "zutaten": [
+  "Birkenporling",
+  "Wasser"
+ ],
+ "falsch": [
+  "modrige Pilze",
+  "Öl",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welchen Pilz nimmst du mit?",
+   "o": [
+    {
+     "t": "den weichen, modrigen",
+     "n": "Der gehört den Käfern.",
+     "b": "q_modrig"
+    },
+    {
+     "t": "den jungen mit weißer Unterseite",
+     "r": 1,
+     "b": "pilz"
+    }
+   ]
+  },
+  {
+   "f": "Er ist geschnitten und getrocknet. Was jetzt?",
+   "o": [
+    {
+     "t": "kurz heißes Wasser darüber",
+     "n": "So kommt nichts heraus.",
+     "b": "q_giessen"
+    },
+    {
+     "t": "eine halbe Stunde köcheln",
+     "r": 1,
+     "b": "koecheln"
+    }
+   ]
+  },
+  {
+   "f": "Der Sud hat geköchelt. Und nun?",
+   "o": [
+    {
+     "t": "mit den Stücken trinken",
+     "n": "Die Stücke gehören nicht in die Tasse.",
+     "b": "koecheln"
+    },
+    {
+     "t": "durch ein Sieb gießen",
+     "r": 1,
+     "b": "seihen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie viel trinkst du?",
+  "o": [
+   {
+    "t": "Höchstens ein bis zwei Tassen, mit Pausen"
+   },
+   {
+    "t": "So viel wie möglich",
+    "n": "Mehr hilft nicht mehr."
+   },
+   {
+    "t": "Literweise das ganze Jahr",
+    "n": "Beim Menschen ist er noch nicht untersucht."
+   }
+  ]
+ }
+}

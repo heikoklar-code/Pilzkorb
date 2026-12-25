@@ -1,0 +1,148 @@
+{
+ "name": "Judasohr-Gurgelmilch",
+ "dauer": "Etwa eine halbe Stunde, mit getrockneten Pilzen eine Stunde",
+ "warum": "Der Pilz darf nie roh bleiben. Fünfzehn Minuten Kochen sind das Mindeste.",
+ "oma": "Ein Ohr für den Hals. Der Wald hat schon Witz.",
+ "lob": "Das hätte meine Mutter nicht besser gekocht.",
+ "bereit": {
+  "zutaten": "Judasohren, Milch",
+  "geraete": "Messer, kleiner Topf, Löffel, Sieb, Glas"
+ },
+ "bilder": {
+  "fertig": "hk_judas_gurgeln",
+  "bereit": "judas",
+  "pilz": "judas",
+  "quellen": "hk_judas_quellen",
+  "schneiden": "hk_judas_schneiden",
+  "koecheln": "hk_judas_koecheln",
+  "seihen": "hk_judas_seihen",
+  "gurgeln": "hk_judas_gurgeln",
+  "q_trocken": "hk_judas_quellen",
+  "q_uhr": "hk_judas_koecheln",
+  "q_heiss": "hk_judas_koecheln"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pilz"
+   ],
+   "was": [
+    "Judasohren am Holz"
+   ],
+   "t": "Die Ohren sicher erkennen, abschneiden und putzen.",
+   "m": "Sie sind weich und elastisch, innen glatt, außen samtig.",
+   "w": "Am alten Holunder wirst du meistens fündig."
+  },
+  {
+   "b": [
+    "quellen",
+    "schneiden"
+   ],
+   "was": [
+    "getrocknete Ohren im Wasser",
+    "klein geschnitten"
+   ],
+   "t": "Getrocknete Ohren in Wasser quellen lassen, dann alle klein schneiden.",
+   "m": "Sie sind wieder weich und viel größer.",
+   "w": "Trocken schrumpfen sie auf fast nichts, also nicht zu viele nehmen."
+  },
+  {
+   "b": [
+    "koecheln"
+   ],
+   "was": [
+    "Pilz köchelt in Milch"
+   ],
+   "t": "In einer Tasse Milch mindestens fünfzehn Minuten leise köcheln und rühren.",
+   "m": "Die Milch ist leicht bräunlich.",
+   "w": "Bleib dabei stehen, Milch läuft gern über.",
+   "a": "Heiße Milch kocht schnell über und verbrennt dich."
+  },
+  {
+   "b": [
+    "seihen",
+    "gurgeln"
+   ],
+   "was": [
+    "Abseihen",
+    "Glas zum Gurgeln"
+   ],
+   "t": "Durch ein Sieb gießen, lauwarm abkühlen lassen, gurgeln und ausspucken.",
+   "m": "Du kannst den Finger bequem hineinhalten.",
+   "w": "Jedes Mal frisch kochen.",
+   "a": "Nichts davon in die Augen. Fieber und starkes Schluckweh gehören zum Arzt."
+  }
+ ],
+ "zutaten": [
+  "Judasohren",
+  "Milch"
+ ],
+ "falsch": [
+  "rohe Pilze",
+  "Öl",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Du hast getrocknete Judasohren. Was zuerst?",
+   "o": [
+    {
+     "t": "trocken essen",
+     "n": "Trocken und roh sind sie nichts für den Bauch.",
+     "b": "q_trocken"
+    },
+    {
+     "t": "in Wasser quellen lassen",
+     "r": 1,
+     "b": "quellen"
+    }
+   ]
+  },
+  {
+   "f": "Wie lange köcheln sie?",
+   "o": [
+    {
+     "t": "nur einmal kurz aufwallen",
+     "n": "Zu kurz gekocht sind sie schwer verdaulich.",
+     "b": "q_uhr"
+    },
+    {
+     "t": "mindestens fünfzehn Minuten",
+     "r": 1,
+     "b": "koecheln"
+    }
+   ]
+  },
+  {
+   "f": "Wie benutzt du die Milch?",
+   "o": [
+    {
+     "t": "kochend heiß",
+     "n": "Du verbrennst dir den Hals.",
+     "b": "q_heiss"
+    },
+    {
+     "t": "lauwarm gurgeln und ausspucken",
+     "r": 1,
+     "b": "gurgeln"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wofür ist das nicht?",
+  "o": [
+   {
+    "t": "Für die Augen"
+   },
+   {
+    "t": "Zum Gurgeln",
+    "n": "Dafür ist es gerade gedacht."
+   },
+   {
+    "t": "Zum Ausspucken",
+    "n": "Genau das macht man damit."
+   }
+  ]
+ }
+}

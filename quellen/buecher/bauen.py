@@ -46,6 +46,12 @@ for x in daten['hk']['extra']['r']:
     x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))
     for n in [*x['bilder'], *x['mu']['bilder'].values()]:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
+import pilze_baeume as C
+daten['hk']['baum'] = {'n': 'Pilze und Bäume', 'r': [{**x, **C.LERNEN[x['k']]} for x in C.STUFE]}
+for x in daten['hk']['baum']['r']:
+    x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))
+    for n in [*x['bilder'], *x['mu']['bilder'].values()]:
+        assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 s = open(pfad, encoding='utf-8').read()
 a, e = s.index('/*BUCH-START*/') + 14, s.index('/*BUCH-END*/')
 s = s[:a] + 'const BUCH=' + json.dumps(daten, ensure_ascii=False, separators=(',', ':')) + ';' + s[e:]
