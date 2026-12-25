@@ -17,3 +17,5 @@ Aronstab, Einbeere, Fingerhut, Herbstzeitlose, Maiglöckchen, Schierling, Seidel
 - Seidelbast https://www.milavanilla.lima-city.de/Medpharm%20Publisher%202003/Seidelbast%20Pflanze.pdf (privat gehostete Fachbuchseite, schwächste Quelle) · https://www.apotheken.de/medikamente/lexikon/s0290-seidelbast-daphne-mezereum
 - Zwergholunder https://www.spektrum.de/lexikon/arzneipflanzen-drogen/sambucus-ebulus/12859
 - Erkennen und Gefahren: die jeweiligen Dateien in `quellen/wissen/`.
+
+**Format:** `LERNEN[k]` ist hier `{"merk": …, "fragen": …}` wie in `zusatz.py`, nicht das Paar wie in `lernen5.py`. `vorschau.py` zeigt damit nur einzelne Buchstaben, wenn man es nicht anpasst.
