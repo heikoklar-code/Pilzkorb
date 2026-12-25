@@ -116,3 +116,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Handgriff-Karten (25.12.2026, nach r51)
 - Von Heiko freigegeben und im Spiel: neue Bilder zu 32 (Apfel), 39 (Filetieren), 81 (Strudel einrollen). 74 (Rückenflosse) ist noch nicht freigegeben: in `img/motive/` liegen wieder die bisherigen Bilder, die neuen in `quellen/werkstatt/kochbuch/motive/`.
+
+## Küche neu gestellt (25.12.2026, Wunsch Heiko)
+- Oma steht mit Kräutern am Herd (oma_kraeuter), das Kochbuch steht im Regal; Tisch leer. Noch in keinem Paket.
