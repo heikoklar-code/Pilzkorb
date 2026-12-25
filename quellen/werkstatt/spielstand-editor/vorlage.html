@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wissenshof Spielstand-Editor</title>
+<style>
+body{margin:0;background:#2e2417;color:#2b2013;font:16px/1.45 system-ui,sans-serif}
+main{max-width:900px;margin:0 auto;padding:12px}
+h1{color:#f6e7c4;font-size:1.4em;margin:8px 0}
+.box{background:#f4e8cc;border:3px solid #7a5632;border-radius:12px;padding:12px 16px;margin:12px 0}
+h2{font-size:1.15em;margin:0 0 8px}
+details>summary{cursor:pointer;font-weight:600}
+.box>details>summary{font-size:1.15em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px;margin:8px 0}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:8px}
+input,select,button,textarea{font:inherit;background:#efdfb8;border:2px solid #9b7848;border-radius:8px;padding:4px 8px;color:inherit}
+input[type=number]{width:90px}
+input[type=checkbox]{width:20px;height:20px}
+button{cursor:pointer;background:#d9bd85;margin:3px 4px 3px 0}
+button.go{background:#5c7a30;color:#fff;border-color:#3f5a22;font-weight:600}
+textarea{width:100%;box-sizing:border-box;height:320px;font:13px monospace}
+.tree{margin-left:14px;border-left:2px solid #c9a96f;padding-left:8px}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:2px 0}
+.row input[type=text]{flex:1;min-width:120px}
+#msg{position:sticky;top:0;z-index:2}
+#msg:not(:empty){background:#fff3c4;border:2px solid #9b7848;border-radius:8px;padding:8px;margin:6px 0}
+</style></head><body><main>
+<h1>Wissenshof Spielstand-Editor</h1>
+<div class="box">
+<p>1. Im Spiel: <b>Einstellungen → Spielstand sichern</b>.<br>2. Diese Datei hier öffnen und ändern.<br>3. <b>Speichern</b>, dann im Spiel: <b>Einstellungen → Spielstand laden</b>.</p>
+<p>Alles bleibt auf deinem Gerät, nichts wird verschickt. Deine alte Datei wird nicht verändert.</p>
+<button type="button" class="go" id="open">Spielstand-Datei öffnen</button>
+<input type="file" id="file" accept=".json,application/json" hidden>
+</div>
+<div id="msg" role="status"></div>
+<div id="ed"></div>
+</main>
+<script>
+const N=/*NAMEN*/;
+const $=i=>document.getElementById(i);
+let st=null,info='',monatNeu=false;
+const el=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...k);return e};
+const say=t=>{$('msg').textContent=t};
+const isO=o=>o&&typeof o==='object'&&!Array.isArray(o);
+// wie im Spiel: leere Sammlungen, die als Liste zurückkamen, wieder zu Sammlungen machen
+const heil=s=>{const h=(o,L)=>{if(o)L.split(' ').forEach(k=>{if(Array.isArray(o[k])&&!o[k].length)o[k]={}})};
+  h(s,'book species vorrat fp kt birds trees own dishes cooked daheim buch lager frisch werk hofbau vk fische dem maps hand ckStars wb wk vq erz');
+  h(s.buch,'kb hk');h(s.wb,'et rd fd dn');Object.keys((s.wb&&s.wb.dn)||{}).forEach(k=>h(s.wb.dn,k));h(s.wk,'n');h(s.vq,'ok');h(s.erz,'q')};
+const obj=(k)=>isO(st[k])?st[k]:(st[k]={});
+const sub=(a,b)=>{const o=obj(a);return isO(o[b])?o[b]:(o[b]={})};
+
+const num=(label,get,set,max)=>{const i=el('input',{type:'number',min:0,step:1,value:get()||0});if(max!=null)i.max=max;
+  i.onchange=()=>{let v=Math.max(0,Math.floor(+i.value||0));if(max!=null)v=Math.min(max,v);i.value=v;set(v)};
+  return el('label',{className:'f'},el('span',{textContent:label}),i)};
+const fld=(label,o,k,max)=>num(label,()=>o[k],v=>o[k]=v,max);
+const sel=(label,opts,cur,set)=>{const s=el('select');opts.forEach((t,i)=>s.append(el('option',{value:i,textContent:t})));
+  if(cur>=opts.length)s.append(el('option',{value:cur,textContent:'Wert '+cur}));
+  s.value=cur;s.onchange=()=>set(+s.value);return el('label',{className:'f'},el('span',{textContent:label}),s)};
+const chk=(label,on,set)=>{const i=el('input',{type:'checkbox',checked:on});i.onchange=()=>set(i.checked);return el('label',{className:'f'},el('span',{textContent:label}),i)};
+const btn=(t,f)=>el('button',{type:'button',textContent:t,onclick:f});
+const sec=(id,title,open,...k)=>{const d=el('details',{open:open,id},el('summary',{textContent:title}),...k);return el('div',{className:'box'},d)};
+const grid=(...k)=>el('div',{className:'grid'},...k);
+const names=(table,have)=>[...new Set([...Object.keys(table),...Object.keys(have||{})])].sort((a,b)=>(table[a]||a).localeCompare(table[b]||b,'de'));
+// Anzahl je Eintrag einer Sammlung
+const counts=(table,o)=>grid(...names(table,o).map(k=>fld(table[k]||k,o,k)));
+const block=(title,table,path,allVal)=>{const o=path(),d=el('details',{},el('summary',{textContent:title}));
+  d.append(btn('Alle auf '+allVal,()=>{Object.keys(table).forEach(k=>o[k]=Math.max(o[k]||0,allVal));render();say(title+': alle mindestens '+allVal+'.')}),
+    btn('Alle auf 0',()=>{Object.keys(o).forEach(k=>delete o[k]);render();say(title+': geleert.')}),counts(table,o));d.dataset.k=title;return d};
+
+const MON=N.MON;
+const monat=()=>{const l=st.lvl||0;return MON[(8+l)%12]+' im '+(Math.floor(l/12)+1)+'. Spieljahr'};
+function uebersicht(){
+  const m=el('span',{textContent:monat()});
+  const chg=v=>{st.lvl=v;monatNeu=true;m.textContent=monat()};
+  return sec('s_haupt','Punkte, Geld und Zeit',true,grid(
+    fld('Punkte',st,'score'),fld('Taler',st,'taler'),fld('Wissen',st,'know'),
+    fld('Regenwürmer',st,'wurm'),fld('Zapfen',st,'zapfen'),fld('Federn',st,'federn'),fld('Saatgut',st,'saat'),fld('Faire Fänge',st,'fair'),
+    num('Monat Nr. (0 = erster September)',()=>st.lvl,chg)),el('p',{},'Im Spiel ist dann: ',m))}
+function stufen(){
+  const s=(label,key,list)=>sel(label,['noch keine',...list],st[key]||0,v=>st[key]=v);
+  return sec('s_stufen','Stufen',true,grid(
+    s('Pilzkunde','stage',N.STAGES),s('Kräuterwissen','hstage',N.HSTAGES),s('Kochkunst','cstage',N.CSTAGES),s('Gewässerkunde','gstage',N.GSTAGES),
+    sel('Naturkunde bestanden',[0,1,2,3,4,5,6,7].map(i=>i?'Stufe '+i:'noch keine'),(st.wb&&st.wb.lv)||0,v=>{const w=obj('wb');w.lv=v;w.cur=null})))}
+function vorrat(){
+  return sec('s_vorrat','Vorrat und Küche',false,
+    block('Vorratskammer',N.SP,()=>obj('vorrat'),10),
+    block('Frische Zutaten',N.FRISCH,()=>obj('frisch'),10),
+    block('Gerichte im Lager (Kochbuch)',N.kb,()=>obj('lager'),5),
+    block('Essen daheim',Object.fromEntries(Object.entries(N.kb).map(([k,v])=>[k.split(':')[1],v])),()=>obj('daheim'),5),
+    block('Kochbuch: schon gekocht (Anzahl)',Object.fromEntries(Object.entries(N.kb).filter(([k])=>k.startsWith('kb:')).map(([k,v])=>[k.slice(3),v])),()=>sub('buch','kb'),1))}
+function sachen(){
+  const set=(k,table)=>Object.entries(table).map(([a,n])=>chk(n,!!(st[k]&&st[k][a]),on=>{const o=obj(k);if(on)o[a]=1;else delete o[a]}));
+  return sec('s_sachen','Ausrüstung und Hof',false,el('b',{textContent:'Gekauft'}),grid(...set('own',N.SHOP)),
+    el('b',{textContent:'Auf dem Hof gebaut'}),grid(...set('hofbau',N.HOFBAU)),el('b',{textContent:'Gebastelt (Anzahl)'}),counts(N.BAU,obj('werk')))}
+function funde(){
+  const tiere=el('details',{},el('summary',{textContent:'Waldtiere und Besonderes'}));
+  const paint=()=>grid(...names(N.SURP,st.book).map(k=>num(N.SURP[k]||k,()=>(st.fp||{})[k]||(st.book||{})[k],v=>{const b=obj('book'),f=obj('fp');if(v){b[k]=v;f[k]=v}else{delete b[k];delete f[k]}})));
+  tiere.append(btn('Alle auf 20 (Freund)',()=>{const b=obj('book'),f=obj('fp');Object.keys(N.SURP).forEach(k=>{if(k!=='gold'&&k!=='kiste'){b[k]=Math.max(b[k]||0,20);f[k]=Math.max(f[k]||0,20)}});render();say('Alle Tiere auf 20.')}),
+    btn('Alle auf 0',()=>{st.book={};st.fp={};render();say('Waldtiere geleert.')}),paint());tiere.dataset.k='Waldtiere';
+  return sec('s_funde','Entdecktes (Anzahl der Funde)',false,
+    block('Pilze, Kräuter, Früchte, Fische',N.SP,()=>obj('species'),1),tiere,
+    block('Vögel',N.BV,()=>obj('birds'),1),block('Insekten und Kleintiere',N.KT,()=>obj('kt'),1),block('Bäume',N.BAUM,()=>obj('trees'),1))}
+// jeder Wert, auch wenn er oben nicht vorkommt
+function node(parent,key){
+  const v=parent[key],name=Array.isArray(parent)?'Nr. '+(+key+1):key;
+  const del=btn('✕',()=>{if(!confirm('„'+name+'“ wirklich entfernen?'))return;Array.isArray(parent)?parent.splice(+key,1):delete parent[key];render()});
+  if(v&&typeof v==='object'){const d=el('details',{},el('summary',{textContent:name+' ('+Object.keys(v).length+')'}));
+    let done=false;d.ontoggle=()=>{if(done||!d.open)return;done=true;d.append(kids(v),del)};return d}
+  let i;
+  if(typeof v==='boolean'){i=el('input',{type:'checkbox',checked:v});i.onchange=()=>parent[key]=i.checked}
+  else if(typeof v==='number'){i=el('input',{type:'number',step:'any',value:v});i.onchange=()=>{const n=+i.value;if(i.value!==''&&isFinite(n)){parent[key]=n;if(parent===st&&key==='lvl')monatNeu=true}else i.value=parent[key]}}
+  else{i=el('input',{type:'text',value:v===null?'':v,placeholder:v===null?'leer (null)':''});i.onchange=()=>parent[key]=i.value}
+  return el('div',{className:'row'},el('span',{textContent:name}),i,del)}
+function kids(o){
+  const box=el('div',{className:'tree'},...Object.keys(o).map(k=>node(o,k)));
+  const k=el('input',{type:'text',placeholder:'neuer Name'}),w=el('input',{type:'text',placeholder:'Wert, z. B. 5'});
+  box.append(el('div',{className:'row'},...(Array.isArray(o)?[w]:[k,w]),btn('Hinzufügen',()=>{
+    let v;try{v=JSON.parse(w.value)}catch(e){v=w.value}
+    if(Array.isArray(o))o.push(v);else{if(!k.value.trim()||k.value==='__proto__')return say('Bitte erst einen Namen eintragen.');o[k.value.trim()]=v}
+    const n=kids(o);box.replaceWith(n)})));
+  return box}
+function alles(){return sec('s_alles','Alles: jeden einzelnen Wert ändern',false,el('p',{textContent:'Hier steht der ganze Spielstand. Die Namen sind die aus dem Programm. Falsche Werte können den Stand unbrauchbar machen; die alte Datei bleibt dir als Sicherung.'}),kids(st))}
+function roh(){
+  const t=el('textarea',{spellcheck:false});
+  const d=sec('s_roh','Rohtext (für Fortgeschrittene)',false,t,btn('Rohtext übernehmen',()=>{
+    try{const o=JSON.parse(t.value);pruefe(o);st=o;heil(st);monatNeu=false;render();say('Rohtext übernommen.')}catch(e){say('Nicht übernommen: Der Text ist kein gültiger Spielstand.')}}));
+  d.firstChild.ontoggle=()=>{if(d.firstChild.open)t.value=JSON.stringify(st,null,1)};return d}
+function render(){
+  const offen=new Set([...document.querySelectorAll('#ed details[open]')].map(d=>d.id||d.dataset.k)),erst=!$('ed').firstChild,y=scrollY;
+  $('ed').replaceChildren(uebersicht(),stufen(),vorrat(),sachen(),funde(),alles(),roh(),
+    el('div',{className:'box'},el('button',{type:'button',className:'go',id:'save',textContent:'Geänderten Spielstand speichern',onclick:speichern})));
+  if(!erst)document.querySelectorAll('#ed details').forEach(d=>{d.open=offen.has(d.id||d.dataset.k)});
+  scrollTo(0,y)}
+const pruefe=o=>{if(!o||o.v!==3||!o.map)throw 0};
+const lade=text=>{const o=JSON.parse(text),d=o&&o.st;pruefe(d);st=d;heil(st);monatNeu=false;info=o.datum||'';$('ed').replaceChildren();render()};
+function ergebnis(){
+  const o=JSON.parse(JSON.stringify(st));
+  // neuer Monat: Karten und Marktpreise würfelt das Spiel beim Laden selbst neu
+  if(monatNeu){o.map={};o.maps={};delete o.dem}
+  return JSON.stringify({spiel:'Pilzkorb',datum:new Date().toISOString(),st:o})}
+function speichern(){
+  const n='pilzkorb-spielstand-bearbeitet-'+new Date().toISOString().slice(0,16).replace(/[T:]/g,'-')+'.json';
+  const a=el('a',{href:URL.createObjectURL(new Blob([ergebnis()],{type:'application/json'})),download:n});
+  document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
+  say('Gespeichert als '+n+' (Ordner Downloads). Jetzt im Spiel: Einstellungen → Spielstand laden.')}
+$('open').onclick=()=>$('file').click();
+const nimm=f=>f.text().then(t=>{lade(t);say('Geöffnet: '+f.name+(info?' (gesichert am '+new Date(info).toLocaleString('de-DE')+')':''))})
+  .catch(()=>say('Diese Datei ist kein Spielstand vom Wissenshof. Nimm die Datei, die du mit „Spielstand sichern“ gespeichert hast.'));
+$('file').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)nimm(f)};
+addEventListener('dragover',e=>e.preventDefault());
+addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files[0];if(f)nimm(f)});
+addEventListener('beforeunload',e=>{if(st)e.preventDefault()});
+</script></body></html>
