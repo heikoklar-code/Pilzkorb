@@ -214,13 +214,13 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 @media(orientation:portrait) and (max-width:760px){#turn:not(.off){display:grid}}
 .anr{flex-wrap:wrap;gap:6px}.anrN .lnk[aria-pressed="true"]{background:#c8642a;color:#fff;text-decoration:none;padding:1px 7px;border-radius:7px}.anrN input{font:inherit;padding:6px 10px;border:2px solid #c8642a;border-radius:10px;max-width:12em;background:#fffdf6}
 @media(prefers-reduced-motion:reduce){.spot .cv,.spot .it{transition:none}.spot.wig .cv,.smell,.fe,.spot .sf,.spot.slime::after{animation:none}}
-.bau{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;border-top:1px solid #e6d6b8;padding-top:5px}.bau .go{min-height:32px;font-size:14px;padding:0 14px}.bau .go[disabled]{opacity:.4}.bauS{margin:6px 0 0;padding-left:20px}
+.bauG{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.go.bau{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.2}.go.bau span{font-size:12px;font-weight:600}.go.bau[disabled]{background:none;color:#7a6248;border:2px dashed #b9a07c;box-shadow:none}.bauS{margin:6px 0 0;padding-left:20px}
 #book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;background:#6f9a38}#hofP>svg{width:100%;height:100%;display:block}.hz{cursor:pointer}body.hofon #msg{z-index:970;top:50px;bottom:auto}
 #ortNav .rnav{position:absolute;top:auto;bottom:6px;left:52px;right:6px;z-index:890;padding:0;pointer-events:none;flex-wrap:wrap}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
 @media(max-height:600px) and (orientation:landscape){#msg{bottom:48px}}
 .rnav .rtab.rweit{margin-left:auto}.rnav{flex-wrap:wrap}
-.wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;background:#fffdf6;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
+.wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
 </style>
 </head>
 <body>
@@ -4174,8 +4174,8 @@ const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage tr
   kiel:{n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
   kranz:{n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
 const werkbank=()=>{const w=st.werk=st.werk||{};
-  zeig(`<b>Opas Werkbank.</b> Du hast ${st.zapfen||0} Kiefernzapfen (aus dem Wald) und ${st.federn||0} Federn (von den Hühnern).`+Object.entries(BAU).map(([k,b])=>{const da=b.z?(st.zapfen||0)>=b.z:(st.federn||0)>=b.f;
-    return `<div class="bau"><div><b>${b.n}</b> · ${b.z?`${b.z} Zapfen`:`${b.f} ${b.f===1?'Feder':'Federn'}`}${w[k]?` · ${w[k]}× gebaut`:''}</div><button class="go" type="button" data-bau="${k}"${da?'':' disabled'}>Basteln</button></div>`}).join(''),S.zapfen,{btn:'Zurück'})};
+  zeig(`<b>Opas Werkbank.</b> Du hast ${st.zapfen||0} Zapfen und ${st.federn||0} Federn.<div class="bauG">`+Object.entries(BAU).map(([k,b])=>{const da=b.z?(st.zapfen||0)>=b.z:(st.federn||0)>=b.f;
+    return `<button class="go bau" type="button" data-bau="${k}"${da?'':' disabled'}><b>${b.n}</b><span>${b.z?`${b.z} Zapfen`:`${b.f} ${b.f===1?'Feder':'Federn'}`}${w[k]?` · ${w[k]}× gebaut`:''}</span></button>`}).join('')+'</div>',S.zapfen,{btn:'Zurück'})};
 const basteln=k=>{const b=BAU[k];if(!b||(b.z?(st.zapfen||0)<b.z:(st.federn||0)<b.f))return;if(b.z)st.zapfen-=b.z;else st.federn-=b.f;st.werk[k]=(st.werk[k]||0)+1;st.score+=b.p;st.know+=b.w;save();hud();tune([660,880,1100]);
   zeig(`<b>Fertig: ${b.n}!</b> +${b.p} Punkte, +${b.w} Wissen.<ol class="bauS">${b.s.map(x=>`<li>${x}</li>`).join('')}</ol>`,b.z?S.zapfen:S.hfeder,{zu:werkbank})};
 
