@@ -283,7 +283,7 @@ Kochbuch Handgriff-Karten Paket 2 (Stufe 2 und 3): 140 Schrittbilder `hg_*` (35 
 Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Keine Artbilder. Am 25.12. freigegeben und bestellt (nicht noch einmal bestellen): Serie280 batch_6b2df6ea70bc819095ba34397e666f79, Serie281 batch_6b2df6eb4a288190b432d76d5c691dfb, Serie282 batch_6b2df6ec2d28819084cd97a793fd36dd, Serie283 batch_6b2df6ed4c848190bdbeff766c08a80c.
 
 ## Serie 284 (24.12.2026)
-- Heilkunde Stufe 1: 42 Bilder zum Teekochen, Sammeln und Trocknen (`Serie284_Prompt.txt`), bestellt 25.12.. Neue Art: Zwergholunder (nur Bild).
+- Heilkunde Stufe 1: 42 Bilder zum Teekochen, Sammeln und Trocknen (`Serie284_Prompt.txt`), abgeholt 25.12.. Neue Art: Zwergholunder (nur Bild).
 
 ## Serie 290 (24.12.2026)
 55 Schritt- und Antwortbilder Heilkunde Stufe 2 (`hk_*`). Keine neuen Arten. Wartet auf Freigabe, noch nicht bestellt.
@@ -308,3 +308,6 @@ Ein Ersatzbild `hg_puerieren_1` (andere Suppe als in Bild 2 bis 4). Kein Artbild
 
 ## Serie 269 (25.12.2026)
 Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet auf Freigabe.
+
+## Serie 285 (25.12.2026)
+13 Ersatzbilder zu Serie 280 bis 283 (Handgriff-Karten Paket 3). Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.

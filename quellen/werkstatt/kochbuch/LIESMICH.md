@@ -144,3 +144,5 @@ Serie 256 abgeholt und angesehen: alle 116 Bilder liegen in `motive/`.
 
 ### Stand Handgriff-Karten Paket 3 (24.12.2026)
 23 Karten (Stufe 4 und 5) liegen in `handgriffe/` (70_ bis 92_), Quellen in `handgriffe/QUELLEN_paket3.md`, auf 760x340 und 844x390 geprüft. 92 Bilder beschrieben in `quellen/prompts/Serie280` bis `283_Prompt.txt`, am 25.12. von Heiko freigegeben und bestellt (nicht noch einmal bestellen): Serie280 batch_6b2df6ea70bc819095ba34397e666f79, Serie281 batch_6b2df6eb4a288190b432d76d5c691dfb, Serie282 batch_6b2df6ec2d28819084cd97a793fd36dd, Serie283 batch_6b2df6ed4c848190bdbeff766c08a80c. Abholen nach /mnt/project-files/kochbuch/bilder/SerieNNN.
+
+Stand 25.12.: Serie 280 bis 283 abgeholt und angesehen, 79 Bilder in `motive/`, 13 falsch. Ersatz `quellen/prompts/Serie285_Prompt.txt`, erst nach Heikos Freigabe bestellen.
