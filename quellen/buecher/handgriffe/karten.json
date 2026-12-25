@@ -1735,7 +1735,7 @@
    {
     "bild": "hg_trockenpilze_4",
     "titel": "Sud retten",
-    "satz": "Gieß das Wasser durch ein Tuch, es schmeckt kräftig."
+    "satz": "Gieß nur das Wasser durch ein Tuch, darin bleibt der Sand."
    }
   ]
  },
@@ -1981,12 +1981,12 @@
    {
     "bild": "hg_eicheln_1",
     "titel": "Schälen",
-    "satz": "Knack die Schale und zieh die braune Haut ab."
+    "satz": "1 bis 2 Tage trocknen, dann knacken. Die braune Haut mit dem Messer abschaben."
    },
    {
     "bild": "hg_eicheln_2",
     "titel": "Wässern",
-    "satz": "Ein bis zwei Tage wässern und das Wasser oft wechseln."
+    "satz": "3 bis 4 Tage wässern, täglich frisches Wasser, bis es klar bleibt."
    },
    {
     "bild": "hg_eicheln_3",
@@ -2068,7 +2068,7 @@
    {
     "bild": "hg_unterheben_1",
     "titel": "Mehl sieben",
-    "satz": "Siebe das Mehl über den Teig."
+    "satz": "Sieb das Mehl darüber, so wird es locker und ohne Klümpchen."
    },
    {
     "bild": "hg_unterheben_2",
@@ -2141,7 +2141,7 @@
    {
     "bild": "hg_ausstechen_4",
     "titel": "Aufs Blech",
-    "satz": "Heb die Plätzchen mit einem Messer aufs Blech."
+    "satz": "Heb die Plätzchen mit einem Schaber aufs Blech."
    }
   ]
  },
