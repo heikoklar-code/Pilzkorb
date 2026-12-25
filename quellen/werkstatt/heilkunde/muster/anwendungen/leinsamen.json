@@ -19,12 +19,16 @@
   "q_hk_leinsamen_quellen": "hk_leinsamen_quellen",
   "q_sanduhr_tee": "klares_wasser",
   "q_hk_q_sonne": "hk_q_sonne",
-  "q_hk_q_schlucken": "hk_q_schlucken"
+  "q_hk_q_schlucken": "hk_q_schlucken",
+  "k_hk_k_lein_nacht": "hk_k_lein_nacht",
+  "k_hk_k_lein_minute": "hk_k_lein_minute",
+  "k_hahn": "hahn",
+  "k_hk_k_lein_glas": "hk_k_lein_glas"
  },
  "schritte": [
   {
    "b": [
-    "leinsamen"
+    "k_hk_k_lein_glas"
    ],
    "was": [
     "ganze Leinsamen"
@@ -98,12 +102,12 @@
    "o": [
     {
      "t": "über Nacht",
-     "b": "q_hk_leinsamen_quellen",
+     "b": "k_hk_k_lein_nacht",
      "r": 1
     },
     {
      "t": "eine Minute",
-     "b": "q_sanduhr_tee",
+     "b": "k_hk_k_lein_minute",
      "n": "Dann ist noch kein Schleim da."
     }
    ]
@@ -113,7 +117,7 @@
    "o": [
     {
      "t": "wer früh aufsteht",
-     "b": "q_hk_q_sonne",
+     "b": "k_hahn",
      "n": "Daran liegt es nicht."
     },
     {

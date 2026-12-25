@@ -19,7 +19,9 @@
   "q_hk_koenigstee_seihen": "hk_koenigstee_seihen",
   "q_hk_q_schatten": "hk_q_schatten",
   "q_hk_q_sonne": "hk_q_sonne",
-  "q_hk_koenigstee_aufguss": "hk_koenigstee_aufguss"
+  "q_hk_koenigstee_aufguss": "hk_koenigstee_aufguss",
+  "k_hk_k_koenig_dunkel": "hk_k_koenig_dunkel",
+  "k_hk_k_koenig_sonne": "hk_k_koenig_sonne"
  },
  "schritte": [
   {
@@ -114,12 +116,12 @@
    "o": [
     {
      "t": "rasch, dunkel und luftig",
-     "b": "q_hk_q_schatten",
+     "b": "k_hk_k_koenig_dunkel",
      "r": 1
     },
     {
      "t": "tagelang in der Sonne",
-     "b": "q_hk_q_sonne",
+     "b": "k_hk_k_koenig_sonne",
      "n": "Sie werden braun."
     }
    ]

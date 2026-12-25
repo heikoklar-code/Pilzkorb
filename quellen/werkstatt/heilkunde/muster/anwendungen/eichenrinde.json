@@ -20,7 +20,10 @@
   "q_hk_eichenrinde_kochen": "hk_eichenrinde_kochen",
   "q_klares_wasser": "klares_wasser",
   "q_hk_q_umschlag": "hk_q_umschlag",
-  "q_hk_q_wunde": "hk_q_wunde"
+  "q_hk_q_wunde": "hk_q_wunde",
+  "k_hk_k_eiche_schaelen": "hk_k_eiche_schaelen",
+  "k_hk_eichenrinde_kalt": "hk_eichenrinde_kalt",
+  "k_hk_q_wunde": "hk_q_wunde"
  },
  "schritte": [
   {
@@ -88,7 +91,7 @@
    "o": [
     {
      "t": "vom stehenden Baum geschält",
-     "b": "q_hk_q_ritzen",
+     "b": "k_hk_k_eiche_schaelen",
      "n": "Der Baum kann daran sterben."
     },
     {
@@ -108,7 +111,7 @@
     },
     {
      "t": "gar nicht",
-     "b": "q_klares_wasser",
+     "b": "k_hk_eichenrinde_kalt",
      "n": "Die harte Rinde muss kochen."
     }
    ]
@@ -122,8 +125,8 @@
      "n": "Dafür ist er gedacht."
     },
     {
-     "t": "auf große offene Wunden",
-     "b": "q_hk_q_wunde",
+     "t": "auf offene Wunden",
+     "b": "k_hk_q_wunde",
      "r": 1
     }
    ]

@@ -20,7 +20,9 @@
   "q_hk_q_sonne": "hk_q_sonne",
   "q_hk_eibisch_kalt": "hk_eibisch_kalt",
   "q_hk_eibisch_fertig": "hk_eibisch_fertig",
-  "q_einweckglas": "einweckglas"
+  "q_einweckglas": "einweckglas",
+  "k_hk_k_eibisch_sonne": "hk_k_eibisch_sonne",
+  "k_hk_k_eine_woche": "hk_k_eine_woche"
  },
  "schritte": [
   {
@@ -105,7 +107,7 @@
    "o": [
     {
      "t": "in die Sonne stellen",
-     "b": "q_hk_q_sonne",
+     "b": "k_hk_k_eibisch_sonne",
      "n": "In der Wärme verdirbt es schnell."
     },
     {
@@ -125,7 +127,7 @@
     },
     {
      "t": "eine Woche aufheben",
-     "b": "q_einweckglas",
+     "b": "k_hk_k_eine_woche",
      "n": "Er verdirbt schnell."
     }
    ]

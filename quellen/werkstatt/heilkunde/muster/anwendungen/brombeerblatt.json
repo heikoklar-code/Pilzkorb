@@ -20,7 +20,11 @@
   "q_hk_q_schatten": "hk_q_schatten",
   "q_hk_q_sonne": "hk_q_sonne",
   "q_teekessel_feuer": "teekessel_feuer",
-  "q_hk_q_fieber": "hk_q_fieber"
+  "q_hk_q_fieber": "hk_q_fieber",
+  "k_hk_brombeerblatt_trocknen": "hk_brombeerblatt_trocknen",
+  "k_hk_k_nass_im_glas": "hk_k_nass_im_glas",
+  "k_hk_k_brombeer_sonne": "hk_k_brombeer_sonne",
+  "k_hk_q_arzt": "hk_q_arzt"
  },
  "schritte": [
   {
@@ -84,8 +88,8 @@
    "f": "Was schneidest du weg?",
    "o": [
     {
-     "t": "die Blattspitze allein",
-     "b": "q_hk_brombeerblatt_pfluecken",
+     "t": "nichts, die Blätter bleiben ganz",
+     "b": "k_hk_brombeerblatt_trocknen",
      "n": "Die Stacheln sitzen an der Rippe."
     },
     {
@@ -100,17 +104,17 @@
    "o": [
     {
      "t": "nass in einem Glas",
-     "b": "q_einweckglas",
+     "b": "k_hk_k_nass_im_glas",
      "n": "Dort schimmeln sie."
     },
     {
      "t": "luftig im Schatten",
-     "b": "q_hk_q_schatten",
+     "b": "k_hk_brombeerblatt_trocknen",
      "r": 1
     },
     {
      "t": "in der prallen Sonne",
-     "b": "q_hk_q_sonne",
+     "b": "k_hk_k_brombeer_sonne",
      "n": "Dort bleichen sie aus."
     }
    ]
@@ -125,7 +129,7 @@
     },
     {
      "t": "zum Arzt gehen",
-     "b": "q_hk_q_fieber",
+     "b": "k_hk_q_arzt",
      "r": 1
     }
    ]

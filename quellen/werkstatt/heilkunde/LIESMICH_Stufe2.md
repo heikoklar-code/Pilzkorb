@@ -26,3 +26,6 @@
 - Sammeln (Wurzeln und Rinde gehören nicht zum Handstrauß): https://www.bundesumweltministerium.de/themen/naturschutz-artenvielfalt/artenschutz/artenschutz-durch-den-buerger/darf-ich-blumen-pfluecken
 
 **Stand 25.12.:** Alle Bilder sind da (Serie 290 und 299). Ganze Stufe zum Ansehen: /mnt/project-files/heilkunde/Heilkunde_Stufe2_Kontrolle.html. Wartet auf Kontrolle durch den Nutzer.
+
+## Bildprüfung 25.12.2026
+Alle Frage- und Schrittbilder einzeln gegen ihren Satz angesehen. Unpassende Antwortbilder ersetzt, teils durch zusammengesetzte Bilder `img/motive/hk_k_*` (gebaut mit `muster/komposit.py`, keine Bestellung). Offen: eigene Bilder für Haustee Schritt 1 (Trockenprobe), Bauchtee Schritt 4 (Abseihen), Blutwurz Schritt 1 (Zerstoßen).

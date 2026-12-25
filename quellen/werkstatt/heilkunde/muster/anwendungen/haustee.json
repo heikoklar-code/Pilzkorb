@@ -19,7 +19,12 @@
   "q_teedose": "hk_haustee_fertig",
   "q_hk_q_sonne": "hk_q_sonne",
   "q_hk_q_schatten": "hk_q_schatten",
-  "q_hk_haustee_tasse": "hk_haustee_tasse"
+  "q_hk_haustee_tasse": "hk_haustee_tasse",
+  "k_hk_haustee_fertig": "hk_haustee_fertig",
+  "k_hk_k_melisse_haengt": "hk_k_melisse_haengt",
+  "k_hk_k_dose_sonne": "hk_k_dose_sonne",
+  "k_hk_k_tasse_tag": "hk_k_tasse_tag",
+  "k_hk_k_dose_kuehlschrank": "hk_k_dose_kuehlschrank"
  },
  "schritte": [
   {
@@ -74,12 +79,12 @@
    "o": [
     {
      "t": "gleich in die Dose füllen",
-     "b": "q_einweckglas",
+     "b": "k_hk_haustee_fertig",
      "n": "Dann schimmelt die ganze Mischung."
     },
     {
-     "t": "noch trocknen lassen",
-     "b": "q_kraeuter_trocknen",
+     "t": "erst noch trocknen lassen",
+     "b": "k_hk_k_melisse_haengt",
      "r": 1
     }
    ]
@@ -89,7 +94,7 @@
    "o": [
     {
      "t": "in den Kühlschrank",
-     "b": "q_hk_q_kuehlschrank",
+     "b": "k_hk_k_dose_kuehlschrank",
      "n": "Dort wird sie feucht."
     },
     {
@@ -98,8 +103,8 @@
      "r": 1
     },
     {
-     "t": "in ein Glas in die Sonne",
-     "b": "q_hk_q_sonne",
+     "t": "offen in die Sonne",
+     "b": "k_hk_k_dose_sonne",
      "n": "Licht nimmt Farbe und Duft."
     }
    ]
@@ -109,7 +114,7 @@
    "o": [
     {
      "t": "den ganzen Tag",
-     "b": "q_hk_q_schatten",
+     "b": "k_hk_k_tasse_tag",
      "n": "Dann schmeckt er nur noch bitter und fad."
     },
     {

@@ -20,7 +20,12 @@
   "q_hk_q_sonne": "hk_q_sonne",
   "q_hk_q_schatten": "hk_q_schatten",
   "q_hk_q_haut": "hk_q_haut",
-  "q_trinkflasche_wasser": "trinkflasche_wasser"
+  "q_trinkflasche_wasser": "trinkflasche_wasser",
+  "k_schierling": "schierling",
+  "k_hk_k_schafgarbe_sonne": "hk_k_schafgarbe_sonne",
+  "k_hk_schafgarbe_buendel": "hk_schafgarbe_buendel",
+  "k_kamille": "kamille",
+  "k_schuhe": "schuhe"
  },
  "schritte": [
   {
@@ -86,7 +91,7 @@
    "o": [
     {
      "t": "die mit Flecken am glatten Stängel",
-     "b": "q_wasserschierling",
+     "b": "k_schierling",
      "r": 1
     },
     {
@@ -101,12 +106,12 @@
    "o": [
     {
      "t": "in der prallen Sonne",
-     "b": "q_hk_q_sonne",
+     "b": "k_hk_k_schafgarbe_sonne",
      "n": "Dort verliert sie den Duft."
     },
     {
      "t": "im Schatten",
-     "b": "q_hk_q_schatten",
+     "b": "k_hk_schafgarbe_buendel",
      "r": 1
     }
    ]
@@ -116,12 +121,12 @@
    "o": [
     {
      "t": "wer Kamille nicht verträgt",
-     "b": "q_hk_q_haut",
+     "b": "k_kamille",
      "r": 1
     },
     {
      "t": "wer gern wandert",
-     "b": "q_trinkflasche_wasser",
+     "b": "k_schuhe",
      "n": "Wandern stört den Tee nicht."
     }
    ]

@@ -19,7 +19,9 @@
   "q_klares_wasser": "klares_wasser",
   "q_hk_q_essen": "hk_q_essen",
   "q_hk_q_arzt": "hk_q_arzt",
-  "q_abkochtopf": "abkochtopf"
+  "q_abkochtopf": "abkochtopf",
+  "k_opa": "opa",
+  "k_hahn": "hahn"
  },
  "schritte": [
   {
@@ -88,8 +90,8 @@
      "r": 1
     },
     {
-     "t": "Erwachsene ohne Beschwerden vom Aspirin",
-     "b": "q_hk_weidenrinde_fertig",
+     "t": "Erwachsene, die Aspirin vertragen",
+     "b": "k_opa",
      "n": "Sie dürfen, wenn sonst nichts dagegen spricht."
     }
    ]
@@ -98,8 +100,8 @@
    "f": "Wann trinkst du ihn?",
    "o": [
     {
-     "t": "auf ganz leeren Magen",
-     "b": "q_klares_wasser",
+     "t": "gleich früh, ohne Essen",
+     "b": "k_hahn",
      "n": "Er kann den Magen reizen."
     },
     {

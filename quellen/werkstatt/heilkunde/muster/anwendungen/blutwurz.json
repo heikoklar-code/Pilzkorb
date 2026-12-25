@@ -22,12 +22,15 @@
   "q_klares_wasser": "klares_wasser",
   "q_hk_blutwurz_kochen": "hk_blutwurz_kochen",
   "q_hk_q_spucken": "hk_odermennig_gurgeln",
-  "q_emaille_kanne": "hk_teekanne_zu"
+  "q_emaille_kanne": "hk_teekanne_zu",
+  "k_hk_k_blutwurz_stossen": "hk_k_blutwurz_stossen",
+  "k_hk_blutwurz_kochen": "hk_blutwurz_kochen",
+  "k_hk_blutwurz_seihen": "hk_blutwurz_seihen"
  },
  "schritte": [
   {
    "b": [
-    "t_blutwurz"
+    "k_hk_k_blutwurz_stossen"
    ],
    "was": [
     "getrocknete Blutwurzstücke"
@@ -150,15 +153,15 @@
   "titel": "Hartes abkochen",
   "bilder": [
    [
-    "hk_eichenrinde_kalt",
-    "Rinde oder Wurzel in kaltes Wasser geben."
+    "k_hk_k_blutwurz_stossen",
+    "Die Wurzel zerstoßen und dann in kaltes Wasser geben."
    ],
    [
-    "hk_eichenrinde_kochen",
+    "k_hk_blutwurz_kochen",
     "Aufkochen und dann nur noch leise köcheln."
    ],
    [
-    "hk_eichenrinde_seihen",
+    "k_hk_blutwurz_seihen",
     "Durch ein Sieb gießen."
    ]
   ]

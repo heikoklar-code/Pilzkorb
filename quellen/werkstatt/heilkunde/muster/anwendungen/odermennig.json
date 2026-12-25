@@ -19,12 +19,14 @@
   "q_hk_q_spucken": "hk_odermennig_gurgeln",
   "q_emaille_kanne": "hk_teekanne_zu",
   "q_sanduhr_tee": "trinkflasche_wasser",
-  "q_hk_q_arzt": "hk_q_arzt"
+  "q_hk_q_arzt": "hk_q_arzt",
+  "k_hk_k_warten_woche": "hk_k_warten_woche",
+  "k_hk_odermennig_bereit": "hk_odermennig_bereit"
  },
  "schritte": [
   {
    "b": [
-    "odermennig"
+    "k_hk_odermennig_bereit"
    ],
    "was": [
     "blühender Odermennig"
@@ -114,7 +116,7 @@
    "o": [
     {
      "t": "noch eine Woche warten",
-     "b": "q_sanduhr_tee",
+     "b": "k_hk_k_warten_woche",
      "n": "Das soll jemand ansehen."
     },
     {

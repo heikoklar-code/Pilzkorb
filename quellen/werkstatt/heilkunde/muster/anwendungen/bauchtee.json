@@ -19,7 +19,9 @@
   "q_hk_q_kuehlschrank": "hk_q_kuehlschrank",
   "q_hk_bauchtee_aufguss": "hk_bauchtee_aufguss",
   "q_hk_q_kind": "hk_q_kind",
-  "q_kraeuterbeet_haus": "kraeuterbeet_haus"
+  "q_kraeuterbeet_haus": "kraeuterbeet_haus",
+  "k_hk_k_tee_kalt": "hk_k_tee_kalt",
+  "k_hk_k_tasse_deckel": "hk_k_tasse_deckel"
  },
  "schritte": [
   {
@@ -102,12 +104,12 @@
    "o": [
     {
      "t": "damit der Tee kalt wird",
-     "b": "q_hk_q_kuehlschrank",
+     "b": "k_hk_k_tee_kalt",
      "n": "Er soll warm ziehen."
     },
     {
      "t": "damit der Duft in der Tasse bleibt",
-     "b": "q_hk_bauchtee_aufguss",
+     "b": "k_hk_k_tasse_deckel",
      "r": 1
     }
    ]
