@@ -133,14 +133,14 @@
     "satz": "Streife die Beeren mit einer Gabel nach unten ab."
    },
    {
-    "bild": "hg_holunder_3",
-    "titel": "Grünes raus",
-    "satz": "Nimm grüne und rote Beeren heraus."
-   },
-   {
     "bild": "hg_holunder_4",
     "titel": "Stiele weg",
     "satz": "Auch die kleinen Stiele kommen weg."
+   },
+   {
+    "bild": "hg_holunder_3",
+    "titel": "Grünes raus",
+    "satz": "Nimm grüne und rote Beeren heraus."
    }
   ]
  },
@@ -154,7 +154,7 @@
    {
     "bild": "hg_pilze_putzen_1",
     "titel": "Abbürsten",
-    "satz": "Bürste Erde und Nadeln trocken ab."
+    "satz": "Bürste Erde und Nadeln schon im Wald ab, dann verteilt sich der Dreck nicht im Korb."
    },
    {
     "bild": "hg_pilze_putzen_2",

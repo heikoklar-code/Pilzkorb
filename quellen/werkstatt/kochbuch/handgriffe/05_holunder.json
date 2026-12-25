@@ -18,16 +18,16 @@
    "motiv": "Eine Hand hält eine Holunderdolde über eine Schüssel, die andere streift mit einer Gabel die schwarzen Beeren ab"
   },
   {
-   "bild": "hg_holunder_3",
-   "titel": "Grünes raus",
-   "satz": "Nimm grüne und rote Beeren heraus.",
-   "motiv": "Zwei Finger nehmen kleine grüne und rote Beeren aus einer Schüssel voll schwarzer Holunderbeeren"
-  },
-  {
    "bild": "hg_holunder_4",
    "titel": "Stiele weg",
    "satz": "Auch die kleinen Stiele kommen weg.",
    "motiv": "Schüssel mit sauberen schwarzen Holunderbeeren, daneben ein Häufchen kahler rötlicher Stiele, eine Hand legt einen Stiel dazu"
+  },
+  {
+   "bild": "hg_holunder_3",
+   "titel": "Grünes raus",
+   "satz": "Nimm grüne und rote Beeren heraus.",
+   "motiv": "Zwei Finger nehmen kleine grüne und rote Beeren aus einer Schüssel voll schwarzer Holunderbeeren"
   }
  ]
 }
