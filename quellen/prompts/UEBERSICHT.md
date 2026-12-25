@@ -302,3 +302,6 @@ Ein Ersatzbild `hg_wuerfeln_2` (Kartoffel war ungeschält). Kein Artbild. Wartet
 
 ## Serie 267 (25.12.2026)
 Zwei Ersatzbilder `hg_stockbrot_3` und `_4` (Rinde war noch am Stockende). Kein Artbild. Wartet auf Freigabe.
+
+## Serie 268 (25.12.2026)
+Ein Ersatzbild `hg_puerieren_1` (andere Suppe als in Bild 2 bis 4). Kein Artbild. Wartet auf Freigabe.

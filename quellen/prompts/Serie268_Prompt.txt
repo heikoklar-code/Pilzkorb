@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder für mein Naturspiel „Pilzkorb“, fotorealistisch, natürliche Farben, weiches Tageslicht von links, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden, ohne hellen Schein. Lehrbild für einen Küchen-Handgriff: Blick schräg von oben aus Sicht der Köchin, groß und nah, nur das Nötige, der Handgriff ist eindeutig zu erkennen. Wo Hände zu sehen sind, sind es immer die Hände derselben älteren Frau mit hochgekrempelten Ärmeln einer naturweißen Leinenbluse, ohne Gesicht, richtig mit fünf Fingern. Holzbrett immer dasselbe: rechteckig, helle Buche, abgerundete Ecken.
+
+1. hg_puerieren_1.png: Zwei Hände stellen einen Edelstahl-Kochtopf mit zwei Griffen auf ein Holzbrett. Im Topf noch nicht pürierte grüne Kräutersuppe: grüne Brühe mit weichen Stücken von Kartoffel und grünen Blättern, alles grün und blassgelb, keine Karotten, nichts Oranges. Kein Pürierstab
+
+Benenne die Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack die PNG-Datei in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie268_Pilzkorb.zip
