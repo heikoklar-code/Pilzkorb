@@ -7,7 +7,7 @@ Texte, Merksätze, Fragen: `zusatz_b.py`. Durchspielen: `muster/anwendungen/{bir
 **Beim Einbau beachten**
 - Erle: Die Menge (1 Teelöffel je Tasse, 10 Minuten) ist die übliche für gerbstoffreiche Rinden. Eine Angabe eigens für die Erle habe ich nicht gefunden.
 - Faulbaum: Die EU-Monographie begrenzt nach Wirkstoffgehalt (höchstens 30 mg je Tag). Selbst gesammelte Rinde ist nicht messbar, darum Start mit einem Viertel Teelöffel.
-- Lärche: ohne Öl, mit Schweineschmalz. Die Pechsalbe in Stufe 5 nennt noch „Pflanzenöl oder Fett“.
+- Lärche: mit Pflanzenöl, ohne Schmalz (Heiko, 25.12.2026).
 - Ersatzbild: `pechsalbe` (fertige Salbe), `hk_eichenrinde_*` und `hk_odermennig_gurgeln` werden bei Lärche und Erle mitbenutzt.
 
 **Fehlende Bilder (nicht bestellt, erst nach Heikos Ja, eine Bestellung)**
@@ -23,9 +23,8 @@ Texte, Merksätze, Fragen: `zusatz_b.py`. Durchspielen: `muster/anwendungen/{bir
 - hk_judas_seihen: leicht bräunliche Milch läuft durch ein Sieb in ein Glas
 - hk_judas_gurgeln: Glas mit leicht bräunlicher Milch neben einem Waschbecken
 - hk_laerche_harz: Lärchenstamm mit rötlicher, schuppiger Borke und herausgetropftem Harz
-- hk_laerche_bereit: Schale Harz, Schale Schweineschmalz, Bienenwachs, leere Tiegel
-- hk_laerche_bad: Harz und weißes Schmalz schmelzen im Wasserbad
-- hk_laerche_schmalz: ein Löffel weißes Schweineschmalz über einem Topf
+- hk_laerche_bereit: Schale Harz, Fläschchen Pflanzenöl, Bienenwachs, leere Tiegel
+- hk_laerche_bad: Harz schmilzt in Öl im Wasserbad
 - hk_erle_bereit: getrocknete Erlenrinde in einer Schale, Topf, Sieb, Glas
 - hk_erle_schaelen: dunkle Rinde wird mit dem Messer von einem abgeschnittenen Erlenzweig geschält
 - hk_erle_rinde: getrocknete Stücke dunkler Erlenrinde, innen orangebraun

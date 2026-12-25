@@ -22,12 +22,12 @@ STUFE = [
     'Nur gurgeln, nichts davon in die Augen, auch wenn man das früher getan hat. Kleine Kinder, die noch nicht sicher gurgeln können, lassen das aus. Wer keine Milch verträgt, nimmt Wasser. Beim Essen größerer Mengen gilt: Wer Blutverdünner nimmt, spricht vorher mit dem Arzt. Halsweh mit Fieber, Schluckbeschwerden oder Beschwerden länger als drei Tage zeigst du dem Arzt.']),
 
  r('laerchenharz', 'Lärchenharzsalbe', ['b_laerche', 'hk_laerche_harz', 'pechsalbe'], {},
-   ['Lärchenharz, das der Baum selbst abgegeben hat', 'Schweineschmalz', 'Bienenwachs', 'ein alter Topf'],
-   ['Heruntergetropftes Harz auflesen', 'Mit Schmalz im Wasserbad schmelzen', 'Noch warm durch ein Tuch gießen', 'Bienenwachs dazugeben und die Tropfprobe machen', 'In saubere Tiegel füllen'],
+   ['Lärchenharz, das der Baum selbst abgegeben hat', 'Pflanzenöl', 'Bienenwachs', 'ein alter Topf'],
+   ['Heruntergetropftes Harz auflesen', 'Mit Öl im Wasserbad schmelzen', 'Noch warm durch ein Tuch gießen', 'Bienenwachs dazugeben und die Tropfprobe machen', 'In saubere Tiegel füllen'],
    ['den Baum anbohren oder anritzen', 'auf offener Flamme kochen', 'auf große Hautflächen schmieren'],
    'Das duftet wie ein Sommertag im Bergwald.',
    ['Wenn die Lärche verletzt wird, schickt sie ihr Harz und klebt die Wunde zu. Die Bergbauern haben sich das abgeschaut. Sie strichen Lärchenharz auf Furunkel, Splitterstellen und wunde Haut, und die Schäfer sogar auf die entzündeten Klauen ihrer Schafe. Früher bohrte man dafür dicke alte Lärchen an. Das lassen wir sein und nehmen nur, was von selbst herausgetropft ist.',
-    'Ein Teil Harz und zwei bis drei Teile Schmalz schmelzen langsam im Wasserbad. Das ist ein kleiner Topf, der in einem größeren mit etwas Wasser steht. So wird nichts zu heiß. Dann seihst du alles durch ein Tuch, gibst geraspeltes Bienenwachs dazu und lässt einen Tropfen auf einem kalten Teller fest werden. Ist er zu weich, kommt noch Wachs dazu.',
+    'Ein Teil Harz und zwei bis drei Teile Pflanzenöl schmelzen langsam im Wasserbad. Das ist ein kleiner Topf, der in einem größeren mit etwas Wasser steht. So wird nichts zu heiß. Dann seihst du alles durch ein Tuch, gibst geraspeltes Bienenwachs dazu und lässt einen Tropfen auf einem kalten Teller fest werden. Ist er zu weich, kommt noch Wachs dazu.',
     'Harz ist kräftig, und manche Haut mag es gar nicht. Darum probierst du erst einen Tupfer innen am Arm und wartest einen Tag. Wer gegen Harz, Kolophonium oder Perubalsam allergisch ist, lässt es ganz. Nur auf kleine Stellen, nicht bei kleinen Kindern. Tiefe, heiße oder eitrige Stellen mit Fieber sieht sich der Arzt an.']),
 
  r('schwarzerle', 'Erlenrinden-Gurgelsud', ['b_schwarzerle', 'hk_eichenrinde_kochen', 'hk_odermennig_gurgeln'], {},

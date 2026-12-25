@@ -5,7 +5,7 @@
  "oma": "Das duftet wie ein Sommertag im Bergwald.",
  "lob": "Die Salbe ist dir gelungen.",
  "bereit": {
-  "zutaten": "Lärchenharz, Schweineschmalz, Bienenwachs",
+  "zutaten": "Lärchenharz, Pflanzenöl, Bienenwachs",
   "geraete": "Topf mit etwas Wasser, ein alter kleiner Topf, Löffel, Tuch, Tiegel, ein kalter Teller"
  },
  "bilder": {
@@ -23,7 +23,7 @@
   "q_bad": "salbe_wasserbad",
   "q_feuer": "feuerstelle",
   "q_wachs": "wachs_raspeln",
-  "q_schmalz": "hk_laerche_schmalz"
+  "q_oel": "hk_q_oel"
  },
  "schritte": [
   {
@@ -44,9 +44,9 @@
     "bad"
    ],
    "was": [
-    "Harz und Schmalz im Wasserbad"
+    "Harz und Öl im Wasserbad"
    ],
-   "t": "Ein Teil Harz mit zwei bis drei Teilen Schmalz im Wasserbad schmelzen.",
+   "t": "Ein Teil Harz mit zwei bis drei Teilen Pflanzenöl im Wasserbad schmelzen.",
    "m": "Alles ist flüssig und goldgelb.",
    "w": "Nimm einen alten Topf, der klebt nachher für immer.",
    "a": "Harz brennt leicht. Nie auf die offene Flamme."
@@ -74,7 +74,7 @@
    "t": "Bienenwachs dazugeben, schmelzen und einen Tropfen auf den kalten Teller setzen.",
    "m": "Der Tropfen wird weich-fest. Läuft er, kommt Wachs dazu.",
    "w": "So triffst du die Festigkeit ohne Waage.",
-   "a": "Geschmolzenes Fett ist heiß. Nimm Topflappen."
+   "a": "Geschmolzenes Wachs ist heiß. Nimm Topflappen."
   },
   {
    "b": [
@@ -91,12 +91,12 @@
  ],
  "zutaten": [
   "Lärchenharz",
-  "Schweineschmalz",
+  "Pflanzenöl",
   "Bienenwachs"
  ],
  "falsch": [
   "ein Bohrloch im Baum",
-  "Speiseöl",
+  "Wasser",
   "Teer"
  ],
  "fragen": [
@@ -134,9 +134,9 @@
    "f": "Der Tropfen läuft noch. Was tust du?",
    "o": [
     {
-     "t": "mehr Schmalz dazugeben",
+     "t": "mehr Öl dazugeben",
      "n": "Dann wird sie noch weicher.",
-     "b": "q_schmalz"
+     "b": "q_oel"
     },
     {
      "t": "etwas Bienenwachs dazugeben",
