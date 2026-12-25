@@ -176,3 +176,5 @@ Stand 25.12. abends: Heiko hat die Karten geprüft. Alle bis auf 32_apfel, 39_fi
 Serie353 (8 Bilder) am 25.12. von Heiko mit "absenden als Sammelauftrag" freigegeben und bestellt: batch_6b2e975d9b9c8190bce536d222ef2cfb (nicht noch einmal bestellen).
 
 Serie353 abgeholt und eingesetzt (25.12.). Rueckenflosse 2 und 3 treffen die Scherenstellung noch nicht. Karten 32, 39, 70, 77 liegen bei Heiko zur Kontrolle, noch nicht an den Einbau gegeben.
+
+Serie363 eingesetzt: hg_rueckenflosse_2 mit gezeichnetem Pfeil. Karte 74_rueckenflosse liegt bei Heiko zur Kontrolle.
