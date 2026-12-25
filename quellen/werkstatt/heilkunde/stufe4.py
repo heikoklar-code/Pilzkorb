@@ -9,10 +9,9 @@ EINLEITUNG = ['Diesmal holen wir die Kraft der Pflanzen mit Öl und mit Essig he
  'die Pflanzenteile zurückbleiben.',
  'Beim Öl gilt: Glas und Pflanzen müssen trocken sein, und das Öl muss alles bedecken. Mach nur kleine Mengen. Die Öle, die du hier lernst, sind für die Haut. Riecht eines ranzig oder sieht es '
  'seltsam aus, kommt es weg.',
- 'Für die Küche kannst du dir auch ein Würzöl ansetzen, mit Rosmarin, Thymian, Basilikum oder Bärlauch in gutem Speiseöl. Eins musst du dabei wissen: In Öl ohne Luft kann ein Keim wachsen, der ein '
- 'starkes Nervengift bildet, und man sieht, riecht und schmeckt davon nichts. Sauberes Arbeiten gehört dazu, reicht aber allein nicht. Darum setz nur so viel an, wie du gleich brauchst, stell das '
- 'Glas in den Kühlschrank und iss das Öl spätestens am nächsten Tag auf, oder erhitze es vor dem Essen richtig durch, bis es so heiß wie kochendes Wasser war. Nichts für den Vorrat und nicht als '
- 'Geschenk fürs Regal.',
+ 'Und in der Küche? Ein Würzöl mit Rosmarin, Thymian, Basilikum oder Bärlauch ist schnell gemacht und schmeckt, wie keines aus dem Laden schmeckt. Saubere Flasche, saubere und trockene Kräuter, '
+ 'gutes Speiseöl darüber. Setz lieber oft ein kleines Fläschchen an als selten ein großes: Stell es kühl und brauch es heute oder morgen auf. So haben wir das gern, frisch aus der Küche auf den '
+ 'Tisch.',
  'Essig ist sauer und hält viel besser. Auch hier muss alles bedeckt sein, und Deckel aus Metall mag er nicht.']
 
 STUFE = [
