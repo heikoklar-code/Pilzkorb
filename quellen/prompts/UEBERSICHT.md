@@ -296,3 +296,6 @@ Kochbuch Handgriff-Karten Paket 3 (Stufe 4 und 5): 92 Schrittbilder `hg_*`. Kein
 
 ## Serie 303 (25.12.2026)
 5 Ersatzbilder Heilkunde Stufe 3 (4 Kirschkern, 1 Knie). Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+
+## Serie 266 (25.12.2026)
+Ein Ersatzbild `hg_wuerfeln_2` (Kartoffel war ungeschält). Kein Artbild. Wartet auf Freigabe.
