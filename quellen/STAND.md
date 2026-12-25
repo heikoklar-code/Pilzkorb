@@ -113,3 +113,6 @@ Zuletzt geändert: 24.12.2026
 ## Paket r50 (25.12.2026)
 - Enthält alles bis hier (Grundlage wie bisher f8099e6), dazu Wacholderbeere und Sauerampfer-Bild. Anleitung nachgezogen (Hof, Wiese, Monatswechsel, Einstellungen, Nachbarn, Gaststube, Garten). Nicht enthalten: Essige (Stufe 4, abgenommen, noch kein „einbauen“).
 - **r51 statt r50** (25.12.2026): gleich, aber mit den bisherigen Bildern zu den Handgriff-Karten 32, 39, 74, 81. Die neuen aus Serie353 liegen auf wissenshof in `img/motive/`, sind aber noch nicht von Heiko freigegeben: vor dem nächsten Paket nachfragen.
+
+## Handgriff-Karten (25.12.2026, nach r51)
+- Von Heiko freigegeben und im Spiel: neue Bilder zu 32 (Apfel), 39 (Filetieren), 81 (Strudel einrollen). 74 (Rückenflosse) ist noch nicht freigegeben: in `img/motive/` liegen wieder die bisherigen Bilder, die neuen in `quellen/werkstatt/kochbuch/motive/`.

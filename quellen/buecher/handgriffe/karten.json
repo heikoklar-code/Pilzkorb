@@ -2207,28 +2207,28 @@
   "nr": 30,
   "schluessel": "strudel_rollen",
   "name": "Strudel mit dem Tuch einrollen",
-  "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten.",
+  "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten. Das Tuch ist außen geblieben.",
   "achtung": "Nicht zu viel Füllung und keinen nassen Saft, sonst reißt der Teig.",
   "bilder": [
    {
     "bild": "hg_strudel_rollen_1",
-    "titel": "Bestreichen",
-    "satz": "Butter darauf, dann Brösel."
+    "titel": "Butter und Brösel",
+    "satz": "Der Teig liegt auf dem Tuch. Butter darauf, dann Brösel."
    },
    {
     "bild": "hg_strudel_rollen_2",
     "titel": "Füllen",
-    "satz": "Die Füllung an eine Seite legen, Rand frei lassen."
+    "satz": "Füllung an die Seite zu dir, Rand frei. Das Tuch bleibt darunter."
    },
    {
     "bild": "hg_strudel_rollen_3",
-    "titel": "Rollen",
-    "satz": "Heb das Tuch an und lass den Strudel rollen."
+    "titel": "Tuch anheben",
+    "satz": "Heb das Tuch an: Der Teig rollt von dir weg, das Tuch bleibt außen."
    },
    {
     "bild": "hg_strudel_rollen_4",
     "titel": "Aufs Blech",
-    "satz": "Seiten zudrücken, mit der Naht nach unten aufs Blech."
+    "satz": "Naht nach unten. Mit dem Tuch hinüberheben und ins Blech rollen."
    }
   ]
  },
