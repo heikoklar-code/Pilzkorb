@@ -1,0 +1,161 @@
+{
+ "name": "Holunderbeerensuppe",
+ "dauer": "Etwa 45 Minuten · für vier Personen",
+ "oma": "Fliederbeeren sagt man im Norden. Roh und unreif machen sie dich krank, gekocht machen sie dich warm.",
+ "lob": "Die wärmt bis in die Zehen.",
+ "bereit": {
+  "zutaten": "Holunderbeeren, Wasser, Zucker, Äpfel, Speisestärke",
+  "geraete": "großer Topf, Gabel, Sieb, Löffel, Messer, Brett, Tasse"
+ },
+ "bilder": {
+  "fertig": "fliederbeersuppe",
+  "bereit": "k2_fliedersuppe_bereit",
+  "streifen": "k2_fliedersuppe_streifen",
+  "kochen": "k2_fliedersuppe_kochen",
+  "sieb": "k2_fliedersuppe_sieb",
+  "aepfel": "k2_fliedersuppe_aepfel",
+  "staerke": "k2_fliedersuppe_staerke",
+  "gruen": "k2_fliedersuppe_gruen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "streifen"
+   ],
+   "was": [
+    "reife Beeren werden von den Stielen gestreift"
+   ],
+   "t": "Nur reife, schwarze Beeren mit der Gabel von den Stielen streifen und waschen.",
+   "m": "Die Beeren sind ganz schwarz, keine ist mehr grün oder rot.",
+   "w": "Stiele und grüne Beeren kommen nie mit in den Topf.",
+   "a": "Rohe Holunderbeeren nicht naschen, davon wird dir schlecht.",
+   "hg": [
+    "holunder"
+   ]
+  },
+  {
+   "b": [
+    "kochen"
+   ],
+   "was": [
+    "Beeren kochen kräftig im Topf"
+   ],
+   "t": "Die Beeren mit Wasser mindestens 20 Minuten gründlich kochen.",
+   "m": "Die Beeren sind geplatzt, der Saft ist tief dunkel.",
+   "w": "Erst das Kochen macht sie bekömmlich.",
+   "a": "Heißer Saft spritzt und färbt alles."
+  },
+  {
+   "b": [
+    "sieb"
+   ],
+   "was": [
+    "Beeren werden durch ein Sieb gestrichen"
+   ],
+   "t": "Alles durch ein Sieb streichen.",
+   "m": "Unten kommt glatter Saft an, oben bleiben Kerne und Häute.",
+   "w": "So hast du die Kerne nicht in der Suppe.",
+   "hg": [
+    "durchstreichen"
+   ]
+  },
+  {
+   "b": [
+    "aepfel"
+   ],
+   "was": [
+    "Apfelstücke kochen im Holundersaft"
+   ],
+   "t": "Den Saft mit Zucker und Apfelstücken noch einmal kochen.",
+   "m": "Die Apfelstücke sind weich, behalten aber ihre Form.",
+   "w": "Die Äpfel machen die Suppe mild."
+  },
+  {
+   "b": [
+    "staerke"
+   ],
+   "was": [
+    "kalt angerührte Stärke wird eingerührt"
+   ],
+   "t": "Die Stärke kalt anrühren, in die Suppe rühren und kurz aufkochen.",
+   "m": "Die Suppe wird sämig.",
+   "w": "Stärke immer kalt anrühren, sonst gibt es Klumpen.",
+   "hg": [
+    "staerke"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Holunderbeeren",
+  "Wasser",
+  "Zucker",
+  "Äpfel",
+  "Speisestärke"
+ ],
+ "falsch": [
+  "Salz",
+  "Zwiebel",
+  "Butter"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Dolde nimmst du?",
+   "o": [
+    {
+     "t": "diese",
+     "n": "Unreife Beeren machen krank.",
+     "b": "gruen"
+    },
+    {
+     "t": "diese",
+     "r": 1,
+     "b": "streifen"
+    }
+   ]
+  },
+  {
+   "f": "Die Beeren sind abgestreift. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "gleich essen",
+     "n": "Roh machen sie krank."
+    },
+    {
+     "t": "mit Wasser gründlich kochen",
+     "r": 1,
+     "b": "kochen"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du nach dem Kochen?",
+   "o": [
+    {
+     "t": "durch ein Sieb streichen",
+     "r": 1,
+     "b": "sieb"
+    },
+    {
+     "t": "die Stiele dazugeben",
+     "n": "Stiele gehören nie hinein."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum muss Holunder gekocht werden?",
+  "o": [
+   {
+    "t": "Roh macht er krank, das Kochen baut das Gift ab"
+   },
+   {
+    "t": "Damit er schwarz wird",
+    "n": "Schwarz ist er schon am Strauch."
+   },
+   {
+    "t": "Damit er länger sauer bleibt",
+    "n": "Darum geht es nicht."
+   }
+  ]
+ }
+}

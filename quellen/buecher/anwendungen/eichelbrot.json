@@ -1,0 +1,157 @@
+{
+ "name": "Eichelbrot",
+ "dauer": "Mehrere Tage zum Wässern, dann etwa 3 Stunden · für die Familie",
+ "oma": "In Hungerjahren war das Brot. Das Wässern lässt du nie aus.",
+ "lob": "Das hätte uns damals satt gemacht.",
+ "bereit": {
+  "zutaten": "Eicheln, Weizenmehl, Hefe, Wasser, Salz",
+  "geraete": "Messer, Brett, große Schüssel, Pfanne oder Backblech, Mühle, Backform"
+ },
+ "bilder": {
+  "fertig": "eichelbrot",
+  "bereit": "k5_eichelbrot_bereit",
+  "schaelen": "k5_eichelbrot_schaelen",
+  "kneten": "k5_eichelbrot_kneten",
+  "backen": "k5_eichelbrot_backen",
+  "roh": "k5_eichelbrot_roh",
+  "waessern": "eicheln_waessern",
+  "mehl": "eichelmehl"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schaelen"
+   ],
+   "was": [
+    "Eicheln werden geschält und zerkleinert"
+   ],
+   "t": "Reife, braune Eicheln schälen und zerkleinern.",
+   "m": "Keine harte Schale mehr, faule oder angebohrte Stücke sind aussortiert.",
+   "w": "Braune vom Boden, nie grüne vom Ast.",
+   "a": "Die Schale ist glatt. Halte das Messer vom Finger weg.",
+   "hg": [
+    "eicheln"
+   ]
+  },
+  {
+   "b": [
+    "waessern"
+   ],
+   "was": [
+    "Eichelstücke liegen im Wasser"
+   ],
+   "t": "So oft in frischem Wasser wässern, bis nichts mehr bitter schmeckt. Das dauert mehrere Tage.",
+   "m": "Ein kleines Stück schmeckt nicht mehr bitter und zieht den Mund nicht zusammen.",
+   "w": "Das braune Wasser schütte weg, darin sind die Gerbstoffe.",
+   "hg": [
+    "eicheln"
+   ]
+  },
+  {
+   "b": [
+    "mehl"
+   ],
+   "was": [
+    "geröstete Eicheln werden gemahlen"
+   ],
+   "t": "Trocknen, rösten und mahlen.",
+   "m": "Die Stücke sind ganz trocken und duften nussig.",
+   "w": "Feuchte Eicheln schimmeln. Trockne sie gründlich.",
+   "hg": [
+    "eicheln"
+   ]
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig aus Weizen- und Eichelmehl wird geknetet"
+   ],
+   "t": "Eichelmehl mit Weizenmehl, Hefe, Wasser und Salz kneten, gehen lassen und backen.",
+   "m": "Das Brot klingt hohl, wenn du unten darauf klopfst.",
+   "w": "Mehr Weizen als Eichel, sonst hält das Brot nicht zusammen.",
+   "a": "Das Brot kommt sehr heiß aus dem Ofen.",
+   "hg": [
+    "hefeteig",
+    "laib"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Weizenmehl",
+  "Hefe",
+  "Wasser",
+  "Salz"
+ ],
+ "falsch": [
+  "Zimt",
+  "Sahne",
+  "Zwiebel"
+ ],
+ "fragen": [
+  {
+   "f": "Die Eicheln sind geschält. Was jetzt?",
+   "o": [
+    {
+     "t": "Gleich mahlen",
+     "n": "Roh sind sie bitter und schwer verträglich.",
+     "b": "roh"
+    },
+    {
+     "t": "Wässern",
+     "r": 1,
+     "b": "waessern"
+    }
+   ]
+  },
+  {
+   "f": "Wann ist genug gewässert?",
+   "o": [
+    {
+     "t": "Nach einer Stunde",
+     "n": "Das reicht bei weitem nicht."
+    },
+    {
+     "t": "Wenn nichts mehr bitter schmeckt",
+     "r": 1,
+     "b": "waessern"
+    },
+    {
+     "t": "Wenn die Eicheln oben schwimmen",
+     "n": "Darauf kannst du dich nicht verlassen."
+    }
+   ]
+  },
+  {
+   "f": "Welche Eicheln nimmst du?",
+   "o": [
+    {
+     "t": "grüne vom Ast",
+     "n": "Unreife Eicheln taugen nicht."
+    },
+    {
+     "t": "reife braune, ohne Löcher",
+     "r": 1,
+     "b": "schaelen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was passiert mit dem braunen Wasser?",
+  "o": [
+   {
+    "t": "Wegschütten"
+   },
+   {
+    "t": "Mit in den Teig",
+    "n": "Darin sind die bitteren Gerbstoffe."
+   },
+   {
+    "t": "Als Saft trinken",
+    "n": "Die Gerbstoffe schlagen auf den Magen."
+   }
+  ]
+ }
+}

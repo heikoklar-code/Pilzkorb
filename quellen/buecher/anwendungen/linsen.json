@@ -1,0 +1,164 @@
+{
+ "name": "Linsensuppe",
+ "dauer": "Etwa 1 Stunde · für die Familie",
+ "oma": "Essig erst am Ende, sonst bleiben die Linsen hart wie Kiesel.",
+ "lob": "Davon wird man satt bis morgen früh.",
+ "bereit": {
+  "zutaten": "Linsen, Zwiebel, Möhre, Sellerie, Wasser, Essig, Salz, etwas Butter oder Öl",
+  "geraete": "Sieb, Messer, Brett, Topf mit Deckel, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "linsensuppe",
+  "bereit": "k2_linsen_bereit",
+  "verlesen": "k2_linsen_verlesen",
+  "duensten": "k2_linsen_duensten",
+  "wasser": "k2_linsen_wasser",
+  "kochen": "k2_linsen_kochen",
+  "hart": "k2_linsen_hart"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Linsen werden verlesen und abgespült"
+   ],
+   "t": "Die Linsen verlesen und abspülen.",
+   "m": "Keine Steinchen mehr, das Wasser läuft klar durch das Sieb.",
+   "w": "Ein Steinchen merkst du sonst erst mit dem Zahn.",
+   "hg": [
+    "linsen"
+   ]
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Gemüse dünstet im Topf"
+   ],
+   "t": "Zwiebel, Möhre und Sellerie würfeln und andünsten.",
+   "m": "Es duftet, und die Zwiebel wird glasig.",
+   "w": "Kleine Würfel geben mehr Geschmack.",
+   "hg": [
+    "zwiebel",
+    "wuerfeln",
+    "glasig"
+   ]
+  },
+  {
+   "b": [
+    "wasser"
+   ],
+   "was": [
+    "Linsen und Wasser kommen dazu"
+   ],
+   "t": "Linsen und Wasser dazugeben.",
+   "m": "Das Wasser steht zwei Finger hoch über den Linsen.",
+   "w": "Linsen quellen, gib ihnen Platz.",
+   "a": "Linsen nie roh essen."
+  },
+  {
+   "b": [
+    "kochen"
+   ],
+   "was": [
+    "Linsen köcheln im Topf"
+   ],
+   "t": "Zugedeckt leise weich kochen.",
+   "m": "Eine Linse lässt sich zwischen zwei Fingern leicht zerdrücken.",
+   "w": "Je nach Sorte dauert es 30 bis 60 Minuten.",
+   "a": "Zum Probieren erst abkühlen lassen.",
+   "hg": [
+    "garziehen"
+   ]
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertige Linsensuppe"
+   ],
+   "t": "Erst zum Schluss salzen und mit Essig abschmecken.",
+   "m": "Die Suppe schmeckt kräftig und leicht säuerlich.",
+   "w": "Ein Löffel Essig, dann probieren."
+  }
+ ],
+ "zutaten": [
+  "Linsen",
+  "Zwiebel",
+  "Möhre",
+  "Sellerie",
+  "Wasser",
+  "Essig",
+  "Salz"
+ ],
+ "falsch": [
+  "Sahnequark",
+  "Zimt",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Das Gemüse ist angedünstet. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Essig dazu",
+     "n": "Zu früh. Die Säure lässt die Linsen hart bleiben."
+    },
+    {
+     "b": "wasser",
+     "t": "Linsen und Wasser dazu",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Welche Linsen sind gar?",
+   "o": [
+    {
+     "b": "hart",
+     "t": "noch hart und ganz",
+     "n": "Die brauchen noch Zeit."
+    },
+    {
+     "b": "kochen",
+     "t": "weich und leicht zu zerdrücken",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was tust du vor dem Kochen?",
+   "o": [
+    {
+     "b": "verlesen",
+     "t": "verlesen und abspülen",
+     "r": 1
+    },
+    {
+     "t": "rösten, bis sie schwarz sind",
+     "n": "Verbrannte Linsen schmecken bitter."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommt der Essig dazu?",
+  "o": [
+   {
+    "t": "Ganz am Ende"
+   },
+   {
+    "t": "Gleich am Anfang",
+    "n": "Dann werden die Linsen schlecht weich."
+   },
+   {
+    "t": "Zum Abspülen",
+    "n": "Zum Spülen reicht Wasser."
+   }
+  ]
+ }
+}

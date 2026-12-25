@@ -1,0 +1,171 @@
+{
+ "name": "Fischsuppe",
+ "dauer": "Etwa 1 Stunde · für die Familie",
+ "oma": "Aus dem, was andere wegwerfen, kocht man die beste Brühe. Nur durchs Sieb muss sie.",
+ "lob": "Die Suppe wärmt bis in die Zehen.",
+ "bereit": {
+  "zutaten": "Rotaugen, Barsch, Suppengemüse, Zwiebel, Wasser, Salz, Sauerklee",
+  "geraete": "Fischschupper oder Messerrücken, Messer, Brett, zwei Töpfe, feines Sieb, Löffel"
+ },
+ "bilder": {
+  "fertig": "fischsuppe",
+  "bereit": "k5_fischsuppe_bereit",
+  "schuppen": "k5_fischsuppe_schuppen",
+  "ausloesen": "k5_fischsuppe_ausloesen",
+  "kochen": "k5_fischsuppe_kochen",
+  "sieben": "k5_fischsuppe_sieben",
+  "einlegen": "k5_fischsuppe_einlegen",
+  "sprudeln": "k5_fischsuppe_sprudeln"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schuppen",
+    "ausloesen"
+   ],
+   "was": [
+    "Fisch wird geschuppt",
+    "Fleisch wird ausgelöst"
+   ],
+   "t": "Die Fische schuppen, ausnehmen und das Fleisch auslösen.",
+   "m": "Gegen den Strich gefühlt ist die Haut glatt, keine Schuppe bleibt hängen.",
+   "w": "Vom Schwanz zum Kopf schuppen.",
+   "a": "Der Barsch hat Stacheln an der Rückenflosse. Die zuerst abschneiden.",
+   "hg": [
+    "filetieren"
+   ]
+  },
+  {
+   "b": [
+    "kochen"
+   ],
+   "was": [
+    "Köpfe und Gräten köcheln mit Gemüse"
+   ],
+   "t": "Köpfe ohne Kiemen und Gräten mit Gemüse und Zwiebel etwa 20 bis 30 Minuten leise auskochen.",
+   "m": "Es steigen nur kleine Bläschen auf. Den Schaum schöpfst du ab.",
+   "w": "Die Kiemen raus, sonst wird die Brühe trüb und bitter."
+  },
+  {
+   "b": [
+    "sieben"
+   ],
+   "was": [
+    "Brühe wird durchgesiebt"
+   ],
+   "t": "Die Brühe durch ein feines Sieb gießen.",
+   "m": "Im Topf ist klare Brühe ohne eine einzige Gräte.",
+   "w": "Gieß langsam, die kleinen Gräten sind tückisch.",
+   "a": "Heiß! Vom Körper weg gießen.",
+   "hg": [
+    "abseihen",
+    "abschaeumen"
+   ]
+  },
+  {
+   "b": [
+    "einlegen"
+   ],
+   "was": [
+    "Fischstücke kommen in die Brühe"
+   ],
+   "t": "Die Fischstücke in der Brühe gar ziehen lassen, etwa 5 bis 10 Minuten.",
+   "m": "Die Stücke sind durch und durch weiß.",
+   "w": "Nicht mehr kochen, sonst zerfallen sie.",
+   "hg": [
+    "garziehen"
+   ]
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Suppe mit Sauerklee"
+   ],
+   "t": "Salzen und Sauerklee darüber streuen.",
+   "m": "Probier mit einem Löffel, ob Salz fehlt.",
+   "w": "Den Sauerklee erst ganz am Schluss.",
+   "a": "Sauerklee nur wenig nehmen, er enthält viel Oxalsäure."
+  }
+ ],
+ "zutaten": [
+  "Rotauge",
+  "Barsch",
+  "Suppengemüse",
+  "Zwiebel",
+  "Wasser",
+  "Salz",
+  "Sauerklee"
+ ],
+ "falsch": [
+  "Honig",
+  "Vanille",
+  "Grieß"
+ ],
+ "fragen": [
+  {
+   "f": "Die Brühe ist ausgekocht. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "einlegen",
+     "t": "Fischstücke hineinlegen",
+     "n": "Noch nicht. Erst müssen die Gräten heraus."
+    },
+    {
+     "b": "sieben",
+     "t": "durch ein Sieb gießen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Wie dürfen die Fischstücke ziehen?",
+   "o": [
+    {
+     "b": "sprudeln",
+     "t": "sprudelnd kochend",
+     "n": "Beim Kochen zerfallen die Stücke."
+    },
+    {
+     "b": "einlegen",
+     "t": "ruhig in der Brühe",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Was darf nicht in die Brühe?",
+   "o": [
+    {
+     "t": "die Gräten",
+     "n": "Die geben gerade den Geschmack."
+    },
+    {
+     "t": "die Kiemen",
+     "r": 1
+    },
+    {
+     "t": "die Zwiebel",
+     "n": "Die Zwiebel gehört hinein."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum gießt du die Brühe durch ein Sieb?",
+  "o": [
+   {
+    "t": "Damit keine Gräten in der Suppe bleiben"
+   },
+   {
+    "t": "Damit sie kälter wird",
+    "n": "Zum Kühlen braucht man kein Sieb."
+   },
+   {
+    "t": "Damit sie salziger wird",
+    "n": "Ein Sieb ändert nichts am Salz."
+   }
+  ]
+ }
+}

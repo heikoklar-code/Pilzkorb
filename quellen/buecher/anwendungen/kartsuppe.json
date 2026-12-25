@@ -1,0 +1,175 @@
+{
+ "name": "Kartoffelsuppe mit Kräutern",
+ "dauer": "Etwa 40 Minuten · für die Familie",
+ "oma": "Die Kräuter kommen zuletzt. Kochst du sie mit, ist der Geschmack dahin.",
+ "lob": "Die schmeckt nach Garten und Wiese.",
+ "bereit": {
+  "zutaten": "Kartoffeln, Zwiebel, Möhre, Butter, Gemüsebrühe, Salz, junger Spitzwegerich",
+  "geraete": "Messer, Brett, Topf mit Deckel, Stampfer, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "kartoffelsuppe",
+  "bereit": "k2_kartsuppe_bereit",
+  "wuerfeln": "k2_kartsuppe_wuerfeln",
+  "duensten": "k2_kartsuppe_duensten",
+  "aufgiessen": "k2_kartsuppe_aufgiessen",
+  "stampfen": "k2_kartsuppe_stampfen",
+  "verbrannt": "k2_kartsuppe_verbrannt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "wuerfeln"
+   ],
+   "was": [
+    "Gemüse wird gewürfelt"
+   ],
+   "t": "Kartoffeln, Möhre und Zwiebel würfeln.",
+   "m": "Alle Würfel sind ungefähr gleich groß.",
+   "w": "Gleich große Stücke werden gleichzeitig gar.",
+   "a": "Keime und grüne Stellen an der Kartoffel großzügig wegschneiden. Sehr grüne Knollen wegwerfen.",
+   "hg": [
+    "kartoffel_schaelen",
+    "wuerfeln",
+    "zwiebel"
+   ]
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Zwiebel dünstet in Butter"
+   ],
+   "t": "Die Zwiebel in Butter glasig dünsten.",
+   "m": "Die Zwiebel wird durchsichtig, aber nicht braun.",
+   "w": "Nimm Zeit und kleine Hitze.",
+   "hg": [
+    "glasig"
+   ]
+  },
+  {
+   "b": [
+    "aufgiessen"
+   ],
+   "was": [
+    "Brühe kommt in den Topf"
+   ],
+   "t": "Das Gemüse dazugeben und mit Brühe aufgießen.",
+   "m": "Die Brühe steht gut über dem Gemüse.",
+   "w": "Lieber später nachgießen als eine Wassersuppe kochen.",
+   "a": "Heiß! Vorsichtig gießen.",
+   "hg": [
+    "abloeschen"
+   ]
+  },
+  {
+   "b": [
+    "stampfen"
+   ],
+   "was": [
+    "Suppe wird zerstampft"
+   ],
+   "t": "Weich kochen und etwas zerstampfen.",
+   "m": "Die Gabel geht ohne Mühe durch die Kartoffel.",
+   "w": "Ein paar Stücke darfst du ganz lassen.",
+   "hg": [
+    "stampfen"
+   ]
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "Kräuter in der fertigen Suppe"
+   ],
+   "t": "Den fein geschnittenen Spitzwegerich erst am Ende einrühren und salzen.",
+   "m": "Die Kräuter sind noch frisch und grün.",
+   "w": "Probier erst, dann salze.",
+   "a": "Nur Kräuter nehmen, die du sicher kennst, und vorher gut waschen.",
+   "hg": [
+    "kraeuter_hacken"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Kartoffeln",
+  "Zwiebel",
+  "Möhre",
+  "Butter",
+  "Gemüsebrühe",
+  "Salz",
+  "Spitzwegerich"
+ ],
+ "falsch": [
+  "Zucker",
+  "Hefe",
+  "Zimt"
+ ],
+ "fragen": [
+  {
+   "f": "Das Gemüse ist gewürfelt. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "stampfen",
+     "t": "Suppe zerstampfen",
+     "n": "Noch ist nichts gekocht."
+    },
+    {
+     "b": "duensten",
+     "t": "Zwiebel in Butter dünsten",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Welche Zwiebel ist richtig?",
+   "o": [
+    {
+     "b": "duensten",
+     "t": "glasig und hell",
+     "r": 1
+    },
+    {
+     "b": "verbrannt",
+     "t": "schwarz angebrannt",
+     "n": "Verbrannte Zwiebel schmeckt bitter."
+    }
+   ]
+  },
+  {
+   "f": "Die Kartoffel hat grüne Stellen. Was tust du?",
+   "o": [
+    {
+     "t": "mitkochen, das verschwindet",
+     "n": "Kochen hilft nicht. Der Giftstoff bleibt."
+    },
+    {
+     "t": "großzügig wegschneiden",
+     "r": 1
+    },
+    {
+     "t": "nur abwaschen",
+     "n": "Abwaschen reicht nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommen die Kräuter in die Suppe?",
+  "o": [
+   {
+    "t": "Erst ganz am Ende"
+   },
+   {
+    "t": "Ganz am Anfang",
+    "n": "Dann ist der Geschmack dahin."
+   },
+   {
+    "t": "Zusammen mit der Zwiebel",
+    "n": "In der heißen Butter verbrennen sie."
+   }
+  ]
+ }
+}

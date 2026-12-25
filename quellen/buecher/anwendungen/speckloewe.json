@@ -1,0 +1,161 @@
+{
+ "name": "Löwenzahnsalat mit Speck",
+ "dauer": "Etwa 25 Minuten · für zwei",
+ "oma": "Der warme Speck nimmt ihm das Bittere. So mochte ihn sogar dein Opa.",
+ "lob": "Frühling auf dem Teller. Dein Opa hätte nachgenommen.",
+ "bereit": {
+  "zutaten": "junge Löwenzahnblätter, Speck, Zwiebel, Essig, Salz",
+  "geraete": "Sieb, Schüssel, Messer, Brett, Pfanne, Holzlöffel"
+ },
+ "bilder": {
+  "fertig": "loewenzahn_salat",
+  "bereit": "k3_speckloewe_bereit",
+  "zupfen": "k3_speckloewe_zupfen",
+  "speck": "k3_speckloewe_speck",
+  "zwiebel": "k3_speckloewe_zwiebel",
+  "essig": "k3_speckloewe_essig",
+  "drueber": "k3_speckloewe_drueber"
+ },
+ "schritte": [
+  {
+   "b": [
+    "zupfen"
+   ],
+   "was": [
+    "Blätter werden gewaschen und gezupft"
+   ],
+   "t": "Junge Blätter gründlich waschen und in Stücke zupfen.",
+   "m": "Kein Sand mehr im Sieb.",
+   "w": "Pflück weit weg von Straßen und Hundewiesen.",
+   "a": "Waschen macht sauber, aber nicht alle Keime weg.",
+   "hg": [
+    "kraeuter_waschen"
+   ]
+  },
+  {
+   "b": [
+    "speck"
+   ],
+   "was": [
+    "Speckwürfel braten langsam"
+   ],
+   "t": "Den Speck würfeln und langsam knusprig braten.",
+   "m": "Die Würfel sind goldbraun und haben Fett gelassen.",
+   "w": "Bei kleiner Hitze kommt das Fett heraus.",
+   "hg": [
+    "speck"
+   ]
+  },
+  {
+   "b": [
+    "zwiebel"
+   ],
+   "was": [
+    "Zwiebel brät beim Speck mit"
+   ],
+   "t": "Die Zwiebel kurz mitbraten.",
+   "m": "Die Zwiebel ist glasig.",
+   "w": "Zu dunkel wird sie bitter, und bitter haben wir schon genug.",
+   "hg": [
+    "zwiebel"
+   ]
+  },
+  {
+   "b": [
+    "essig"
+   ],
+   "was": [
+    "Essig kommt in die Pfanne"
+   ],
+   "t": "Die Pfanne vom Herd ziehen und mit Essig ablöschen. Salzen.",
+   "m": "Es zischt, und der Bratsatz löst sich.",
+   "w": "Nur ein guter Schuss.",
+   "a": "Vorsicht, es zischt und spritzt.",
+   "hg": [
+    "abloeschen"
+   ]
+  },
+  {
+   "b": [
+    "drueber"
+   ],
+   "was": [
+    "warmer Speck kommt über den Salat"
+   ],
+   "t": "Warm über den Löwenzahn geben und gleich essen.",
+   "m": "Die Blätter glänzen und fallen leicht zusammen.",
+   "w": "Lange stehen lassen darfst du ihn nicht."
+  }
+ ],
+ "zutaten": [
+  "junge Löwenzahnblätter",
+  "Speck",
+  "Zwiebel",
+  "Essig",
+  "Salz"
+ ],
+ "falsch": [
+  "Sahne und Zucker",
+  "Mehl",
+  "Zimt"
+ ],
+ "fragen": [
+  {
+   "f": "Wo pflückst du den Löwenzahn?",
+   "o": [
+    {
+     "t": "auf einer sauberen Wiese, weit weg von Straße und Hunden",
+     "r": 1
+    },
+    {
+     "t": "am Straßenrand, da wächst er dicht",
+     "n": "Dort kommen Abgase und Hundedreck dazu."
+    }
+   ]
+  },
+  {
+   "f": "Wie brätst du den Speck?",
+   "o": [
+    {
+     "t": "langsam, bis er knusprig ist",
+     "r": 1,
+     "b": "speck"
+    },
+    {
+     "t": "auf größter Hitze",
+     "n": "Außen schwarz, innen bleibt er weich und fettig."
+    }
+   ]
+  },
+  {
+   "f": "Wann kommt der warme Speck über den Salat?",
+   "o": [
+    {
+     "t": "kurz vor dem Essen",
+     "r": 1,
+     "b": "drueber"
+    },
+    {
+     "t": "eine Stunde vorher",
+     "n": "Dann wird der Salat matschig."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was nimmt dem Löwenzahn das Bittere?",
+  "o": [
+   {
+    "t": "Der warme Speck"
+   },
+   {
+    "t": "Viel Zimt",
+    "n": "Zimt gehört nicht hinein."
+   },
+   {
+    "t": "Alte, große Blätter",
+    "n": "Alte Blätter sind noch bitterer."
+   }
+  ]
+ }
+}

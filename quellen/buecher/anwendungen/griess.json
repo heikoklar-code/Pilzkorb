@@ -1,0 +1,156 @@
+{
+ "name": "Grießbrei mit Waldbeeren",
+ "dauer": "Etwa 15 Minuten · für zwei Personen",
+ "oma": "Rühren, rühren, rühren. Milch brennt an, sobald du wegschaust.",
+ "lob": "Nichts angebrannt. Du hast gut aufgepasst.",
+ "bereit": {
+  "zutaten": "Milch, Grieß, Zucker, eine Prise Salz, Heidelbeeren, Brombeeren",
+  "geraete": "Topf, kleiner Topf, Schneebesen, zwei Schalen"
+ },
+ "bilder": {
+  "fertig": "griessbrei",
+  "bereit": "k2_griess_bereit",
+  "milch": "k2_griess_milch",
+  "einrieseln": "k2_griess_einrieseln",
+  "quellen": "k2_griess_quellen",
+  "beeren": "k2_griess_beeren",
+  "anrichten": "k2_griess_anrichten",
+  "angebrannt": "k2_griess_angebrannt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "milch"
+   ],
+   "was": [
+    "Milch mit Zucker und Salz kocht auf"
+   ],
+   "t": "Milch mit Zucker und Salz unter Rühren aufkochen.",
+   "m": "Die Milch steigt am Rand hoch.",
+   "w": "Bleib dabei stehen.",
+   "a": "Milch läuft schnell über."
+  },
+  {
+   "b": [
+    "einrieseln"
+   ],
+   "was": [
+    "Grieß rieselt in die Milch, dabei wird gerührt"
+   ],
+   "t": "Den Grieß langsam einrieseln lassen und dabei rühren.",
+   "m": "Der Brei wird nach kurzer Zeit dicker.",
+   "w": "Langsam streuen, sonst klumpt er.",
+   "hg": [
+    "griess"
+   ]
+  },
+  {
+   "b": [
+    "quellen"
+   ],
+   "was": [
+    "Brei quillt zugedeckt bei kleiner Hitze"
+   ],
+   "t": "Bei kleiner Hitze ausquellen lassen, ab und zu rühren.",
+   "m": "Der Brei ist dick und weich, nicht mehr körnig.",
+   "w": "Kleine Hitze, sonst setzt er an.",
+   "a": "Der Brei blubbert und spritzt heiß."
+  },
+  {
+   "b": [
+    "beeren"
+   ],
+   "was": [
+    "Beeren werden in einem kleinen Topf warm gemacht"
+   ],
+   "t": "Die Beeren kurz warm machen.",
+   "m": "Etwas dunkler Saft tritt aus, die Beeren sind noch ganz.",
+   "w": "Nur warm, nicht zu Mus."
+  },
+  {
+   "b": [
+    "anrichten"
+   ],
+   "was": [
+    "Beeren kommen über den Brei"
+   ],
+   "t": "Den Brei in Schalen füllen und die Beeren darüber geben.",
+   "m": "Oben leuchten die Beeren, darunter dampft der Brei.",
+   "w": "Gleich essen, warm schmeckt er am besten."
+  }
+ ],
+ "zutaten": [
+  "Milch",
+  "Grieß",
+  "Zucker",
+  "eine Prise Salz",
+  "Heidelbeeren",
+  "Brombeeren"
+ ],
+ "falsch": [
+  "Senf",
+  "Brühwürfel",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Milch kocht. Was kommt hinein?",
+   "o": [
+    {
+     "t": "der Grieß, langsam",
+     "r": 1,
+     "b": "einrieseln"
+    },
+    {
+     "t": "die Beeren",
+     "n": "Die kommen erst obendrauf.",
+     "b": "beeren"
+    }
+   ]
+  },
+  {
+   "f": "Du rührst nicht. Was passiert?",
+   "o": [
+    {
+     "t": "er brennt an",
+     "r": 1,
+     "b": "angebrannt"
+    },
+    {
+     "t": "nichts",
+     "n": "Milch und Grieß setzen schnell am Boden an."
+    }
+   ]
+  },
+  {
+   "f": "Wie heiß quillt der Brei?",
+   "o": [
+    {
+     "t": "so heiß wie möglich",
+     "n": "Dann brennt er an."
+    },
+    {
+     "t": "bei kleiner Hitze",
+     "r": 1,
+     "b": "quellen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum rührst du beim Grießbrei ständig?",
+  "o": [
+   {
+    "t": "Damit nichts anbrennt und nichts klumpt"
+   },
+   {
+    "t": "Damit er kalt wird",
+    "n": "Er soll heiß bleiben."
+   },
+   {
+    "t": "Damit die Milch sauer wird",
+    "n": "Sauer soll nichts werden."
+   }
+  ]
+ }
+}

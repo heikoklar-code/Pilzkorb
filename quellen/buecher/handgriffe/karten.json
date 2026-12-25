@@ -839,5 +839,1658 @@
     "satz": "Deckel drauf und kräftig schütteln."
    }
   ]
+ },
+ {
+  "nr": 30,
+  "schluessel": "pellkartoffeln",
+  "name": "Pellkartoffeln pellen und schneiden",
+  "merk": "Die Scheiben sind heil und gleich dick.",
+  "achtung": "Frisch gekocht sind Kartoffeln innen sehr heiß. Grüne Stellen und Keime schneidest du weg.",
+  "bilder": [
+   {
+    "bild": "hg_pellkartoffeln_1",
+    "titel": "Gar stechen",
+    "satz": "Stich mit einem spitzen Messer hinein. Geht es leicht durch, sind sie gar."
+   },
+   {
+    "bild": "hg_pellkartoffeln_2",
+    "titel": "Auskühlen",
+    "satz": "Gieße sie ab und lass sie ganz auskühlen. Dann schneiden sie sich besser."
+   },
+   {
+    "bild": "hg_pellkartoffeln_3",
+    "titel": "Pellen",
+    "satz": "Zieh die Schale mit einem kleinen Messer in Streifen ab."
+   },
+   {
+    "bild": "hg_pellkartoffeln_4",
+    "titel": "In Scheiben",
+    "satz": "Schneide sie in Scheiben, so dick wie dein kleiner Finger breit ist."
+   }
+  ]
+ },
+ {
+  "nr": 31,
+  "schluessel": "reiben",
+  "name": "Kartoffeln reiben und ausdrücken",
+  "merk": "Die Masse im Tuch tropft nicht mehr.",
+  "achtung": "Halte das letzte Stück mit dem Handballen oder lass es übrig, die Reibe ist scharf.",
+  "bilder": [
+   {
+    "bild": "hg_reiben_1",
+    "titel": "Reiben",
+    "satz": "Reibe die geschälten rohen Kartoffeln auf der groben Seite."
+   },
+   {
+    "bild": "hg_reiben_2",
+    "titel": "Ins Tuch",
+    "satz": "Gib die Masse in die Mitte eines sauberen Tuchs."
+   },
+   {
+    "bild": "hg_reiben_3",
+    "titel": "Ausdrücken",
+    "satz": "Dreh das Tuch zu und drücke den Saft fest heraus."
+   },
+   {
+    "bild": "hg_reiben_4",
+    "titel": "Stärke nutzen",
+    "satz": "Lass den Saft kurz stehen, gieß ihn ab und gib die weiße Stärke zurück zur Masse."
+   }
+  ]
+ },
+ {
+  "nr": 32,
+  "schluessel": "apfel",
+  "name": "Äpfel schälen und entkernen",
+  "merk": "Kein Stück Kerngehäuse ist mehr zu sehen.",
+  "achtung": "Schneide immer auf dem Brett, nie auf die Hand zu.",
+  "bilder": [
+   {
+    "bild": "hg_apfel_1",
+    "titel": "Schälen",
+    "satz": "Schäl den Apfel dünn rundherum."
+   },
+   {
+    "bild": "hg_apfel_2",
+    "titel": "Vierteln",
+    "satz": "Stell ihn auf den Boden und teile ihn in vier Teile."
+   },
+   {
+    "bild": "hg_apfel_3",
+    "titel": "Gehäuse weg",
+    "satz": "Leg jedes Viertel hin und schneide das Kerngehäuse flach heraus."
+   },
+   {
+    "bild": "hg_apfel_4",
+    "titel": "In Spalten",
+    "satz": "Schneide die Viertel in gleiche Spalten, dann garen sie gleich schnell."
+   }
+  ]
+ },
+ {
+  "nr": 33,
+  "schluessel": "apfelstechen",
+  "name": "Apfel ausstechen",
+  "merk": "Du kannst durch das Loch hindurchsehen und unten ist ein Boden.",
+  "achtung": "Stich nie auf die Handfläche zu, der Apfel steht auf dem Brett.",
+  "bilder": [
+   {
+    "bild": "hg_apfelstechen_1",
+    "titel": "Waschen",
+    "satz": "Wasch den Apfel und reib ihn trocken. Die Schale bleibt dran."
+   },
+   {
+    "bild": "hg_apfelstechen_2",
+    "titel": "Ansetzen",
+    "satz": "Stell ihn auf das Brett und setz den Ausstecher genau über den Stiel."
+   },
+   {
+    "bild": "hg_apfelstechen_3",
+    "titel": "Drehen",
+    "satz": "Drück und dreh bis kurz über den Boden."
+   },
+   {
+    "bild": "hg_apfelstechen_4",
+    "titel": "Kerne raus",
+    "satz": "Zieh den Ausstecher heraus und hol die Reste mit einem Löffel nach."
+   }
+  ]
+ },
+ {
+  "nr": 34,
+  "schluessel": "speck",
+  "name": "Speck auslassen",
+  "merk": "Die Würfel sind goldbraun und schwimmen in klarem Fett.",
+  "achtung": "Kleine Hitze. Spritzt es, halte den Deckel als Schild bereit.",
+  "bilder": [
+   {
+    "bild": "hg_speck_1",
+    "titel": "Würfeln",
+    "satz": "Schneide den Speck in kleine gleiche Würfel."
+   },
+   {
+    "bild": "hg_speck_2",
+    "titel": "Kalt ansetzen",
+    "satz": "Gib die Würfel in die kalte Pfanne und schalte erst dann ein."
+   },
+   {
+    "bild": "hg_speck_3",
+    "titel": "Langsam braten",
+    "satz": "Rühr oft um, bis das Fett austritt."
+   },
+   {
+    "bild": "hg_speck_4",
+    "titel": "Herausheben",
+    "satz": "Hebe die goldbraunen Würfel heraus. Im Fett kannst du weiterkochen."
+   }
+  ]
+ },
+ {
+  "nr": 35,
+  "schluessel": "nuesse_roesten",
+  "name": "Nüsse rösten und abreiben",
+  "merk": "Sie duften kräftig und die braune Haut löst sich.",
+  "achtung": "Nüsse werden schnell schwarz, bleib dabei. Schimmelige oder bittere wirfst du weg.",
+  "bilder": [
+   {
+    "bild": "hg_nuesse_roesten_1",
+    "titel": "Ansehen",
+    "satz": "Sortiere schwarze, weiche und schimmelige Nüsse aus."
+   },
+   {
+    "bild": "hg_nuesse_roesten_2",
+    "titel": "Rösten",
+    "satz": "Auf ein Blech in einer Lage, bei 175 Grad etwa 10 bis 15 Minuten."
+   },
+   {
+    "bild": "hg_nuesse_roesten_3",
+    "titel": "Ins Tuch",
+    "satz": "Schütte sie noch warm in ein Tuch und schlag es zu."
+   },
+   {
+    "bild": "hg_nuesse_roesten_4",
+    "titel": "Abreiben",
+    "satz": "Reib kräftig, bis die Haut abgeht."
+   }
+  ]
+ },
+ {
+  "nr": 36,
+  "schluessel": "nuesse_mahlen",
+  "name": "Nüsse mahlen",
+  "merk": "Feine lockere Brösel, nichts Schmieriges.",
+  "achtung": "Nie die Finger in die Mühle. Nachschieben nur mit dem Stopfer.",
+  "bilder": [
+   {
+    "bild": "hg_nuesse_mahlen_1",
+    "titel": "Abkühlen",
+    "satz": "Die gerösteten Nüsse müssen ganz kalt sein, sonst schmiert die Mühle."
+   },
+   {
+    "bild": "hg_nuesse_mahlen_2",
+    "titel": "Mühle festmachen",
+    "satz": "Spann die Mühle fest an den Tisch und stell eine Schüssel darunter."
+   },
+   {
+    "bild": "hg_nuesse_mahlen_3",
+    "titel": "Kurbeln",
+    "satz": "Fülle wenige Nüsse ein und kurble gleichmäßig."
+   },
+   {
+    "bild": "hg_nuesse_mahlen_4",
+    "titel": "Locker lassen",
+    "satz": "Drück das Nussmehl nicht zusammen. Verbrauche es bald."
+   }
+  ]
+ },
+ {
+  "nr": 39,
+  "schluessel": "filetieren",
+  "name": "Fisch filetieren",
+  "merk": "An den Gräten bleibt kaum Fleisch hängen.",
+  "achtung": "Scharfes Messer, immer von der haltenden Hand weg schneiden.",
+  "bilder": [
+   {
+    "bild": "hg_filetieren_1",
+    "titel": "Hinter den Kiemen",
+    "satz": "Schneide hinter den Kiemen gerade nach unten bis auf die Mittelgräte."
+   },
+   {
+    "bild": "hg_filetieren_2",
+    "titel": "Am Rücken anschneiden",
+    "satz": "Schneide am Rücken entlang nach hinten, erst nur 1 bis 1,5 cm tief."
+   },
+   {
+    "bild": "hg_filetieren_3",
+    "titel": "Filet herunterziehen",
+    "satz": "Zieh das Filet mit langen Schnitten von den Gräten, das Messer gleitet auf den Gräten."
+   },
+   {
+    "bild": "hg_filetieren_4",
+    "titel": "Zuschneiden",
+    "satz": "Schneide das Filet zurecht und entferne dabei die Rückenflosse."
+   }
+  ]
+ },
+ {
+  "nr": 40,
+  "schluessel": "graeten",
+  "name": "Gräten ziehen",
+  "merk": "Beim Darüberstreichen spürst du keine Spitze mehr.",
+  "achtung": "Eine kleine Gräte kann übrig bleiben. Iss Fisch immer aufmerksam.",
+  "bilder": [
+   {
+    "bild": "hg_graeten_1",
+    "titel": "Tasten",
+    "satz": "Streich mit dem Finger gegen die Richtung der Gräten über das Filet, so spürst du die Spitzen."
+   },
+   {
+    "bild": "hg_graeten_2",
+    "titel": "Fassen",
+    "satz": "Fass jede Spitze mit der Pinzette."
+   },
+   {
+    "bild": "hg_graeten_3",
+    "titel": "Schräg ziehen",
+    "satz": "Zieh in die Richtung, in die die Gräte zeigt."
+   },
+   {
+    "bild": "hg_graeten_4",
+    "titel": "Oder V-Schnitt",
+    "satz": "Oder löse den Grätenstreifen mit zwei schrägen Schnitten heraus, als V."
+   }
+  ]
+ },
+ {
+  "nr": 41,
+  "schluessel": "fisch_gar",
+  "name": "Ist der Fisch gar?",
+  "merk": "Das Fleisch ist nicht mehr glasig und zerfällt leicht mit der Gabel.",
+  "achtung": "Im Zweifel länger garen. Innen mindestens 70 Grad für 2 Minuten.",
+  "bilder": [
+   {
+    "bild": "hg_fisch_gar_1",
+    "titel": "Flosse zupfen",
+    "satz": "Zupf an der Rückenflosse. Geht sie leicht heraus, ist er fast so weit."
+   },
+   {
+    "bild": "hg_fisch_gar_2",
+    "titel": "Aufmachen",
+    "satz": "Schieb an der dicksten Stelle das Fleisch etwas auseinander."
+   },
+   {
+    "bild": "hg_fisch_gar_3",
+    "titel": "Ansehen",
+    "satz": "An der Gräte darf nichts glasig oder rötlich sein."
+   },
+   {
+    "bild": "hg_fisch_gar_4",
+    "titel": "Messen",
+    "satz": "Mit Thermometer: an der dicksten Stelle 70 Grad."
+   }
+  ]
+ },
+ {
+  "nr": 42,
+  "schluessel": "teig_ruehren",
+  "name": "Glatten Teig rühren",
+  "merk": "Der Teig läuft dickflüssig vom Löffel, ohne Klümpchen.",
+  "achtung": "Teig mit rohem Ei nicht naschen und nicht warm stehen lassen.",
+  "bilder": [
+   {
+    "bild": "hg_teig_ruehren_1",
+    "titel": "Mehl und Mulde",
+    "satz": "Gib das Mehl in die Schüssel und drück eine Mulde hinein."
+   },
+   {
+    "bild": "hg_teig_ruehren_2",
+    "titel": "Von innen",
+    "satz": "Ei und etwas Milch in die Mulde, von der Mitte nach außen rühren."
+   },
+   {
+    "bild": "hg_teig_ruehren_3",
+    "titel": "Nach und nach",
+    "satz": "Gib die restliche Milch in kleinen Schlucken dazu."
+   },
+   {
+    "bild": "hg_teig_ruehren_4",
+    "titel": "Ruhen",
+    "satz": "Lass ihn 20 Minuten stehen, dann quillt das Mehl."
+   }
+  ]
+ },
+ {
+  "nr": 43,
+  "schluessel": "glasig",
+  "name": "Zwiebeln glasig dünsten",
+  "merk": "Die Würfel sind weich und durchscheinend, noch nicht braun.",
+  "achtung": "Kleine Hitze. Verbrannte Zwiebeln schmecken bitter.",
+  "bilder": [
+   {
+    "bild": "hg_glasig_1",
+    "titel": "Fett warm",
+    "satz": "Lass etwas Butter im Topf bei mittlerer Hitze schmelzen."
+   },
+   {
+    "bild": "hg_glasig_2",
+    "titel": "Zwiebeln rein",
+    "satz": "Gib die Würfel dazu und rühr sie durch."
+   },
+   {
+    "bild": "hg_glasig_3",
+    "titel": "Kleine Hitze",
+    "satz": "Dreh herunter und rühr ab und zu."
+   },
+   {
+    "bild": "hg_glasig_4",
+    "titel": "Glasig",
+    "satz": "Jetzt sind sie durchscheinend und duften süß."
+   }
+  ]
+ },
+ {
+  "nr": 44,
+  "schluessel": "anwelken",
+  "name": "Waldmeister anwelken",
+  "merk": "Die Blätter sind schlaff und duften nach Heu.",
+  "achtung": "Nur wenig nehmen und vor der Blüte pflücken. Zu viel macht Kopfweh.",
+  "bilder": [
+   {
+    "bild": "hg_anwelken_1",
+    "titel": "Kleines Bündel",
+    "satz": "Ein paar Stängel reichen. Binde sie mit einem Faden zusammen."
+   },
+   {
+    "bild": "hg_anwelken_2",
+    "titel": "Welken lassen",
+    "satz": "Leg es ein paar Stunden oder über Nacht luftig hin."
+   },
+   {
+    "bild": "hg_anwelken_3",
+    "titel": "Kopfüber",
+    "satz": "Häng das Bündel so hinein, dass die Stielenden draußen bleiben."
+   },
+   {
+    "bild": "hg_anwelken_4",
+    "titel": "Herausnehmen",
+    "satz": "Nach etwa einer halben Stunde nimmst du es wieder heraus."
+   }
+  ]
+ },
+ {
+  "nr": 45,
+  "schluessel": "abloeschen",
+  "name": "Ablöschen und aufgießen",
+  "merk": "Der braune Bodensatz hat sich gelöst.",
+  "achtung": "Es zischt und dampft heiß. Hände und Gesicht zurück, nie bei brennendem Fett.",
+  "bilder": [
+   {
+    "bild": "hg_abloeschen_1",
+    "titel": "Bräunen",
+    "satz": "Am Boden hat sich ein brauner Satz gebildet, nicht schwarz."
+   },
+   {
+    "bild": "hg_abloeschen_2",
+    "titel": "Vom Rand",
+    "satz": "Gieß die Flüssigkeit langsam am Rand hinein."
+   },
+   {
+    "bild": "hg_abloeschen_3",
+    "titel": "Lösen",
+    "satz": "Schab mit dem Holzlöffel den Satz vom Boden."
+   },
+   {
+    "bild": "hg_abloeschen_4",
+    "titel": "Aufgießen",
+    "satz": "Füll auf, bis alles knapp bedeckt ist, und lass es aufkochen."
+   }
+  ]
+ },
+ {
+  "nr": 46,
+  "schluessel": "mehlbinden",
+  "name": "Mit Mehl binden",
+  "merk": "Die Soße ist sämig und ohne Klümpchen.",
+  "achtung": "Nach dem Mehl ein paar Minuten kochen, sonst schmeckt es roh.",
+  "bilder": [
+   {
+    "bild": "hg_mehlbinden_1",
+    "titel": "Bestäuben",
+    "satz": "Streu das Mehl dünn über das gebratene Gemüse."
+   },
+   {
+    "bild": "hg_mehlbinden_2",
+    "titel": "Anschwitzen",
+    "satz": "Rühr eine Minute, bis das Mehl das Fett aufgesogen hat."
+   },
+   {
+    "bild": "hg_mehlbinden_3",
+    "titel": "Kalt angießen",
+    "satz": "Gieß kalte Flüssigkeit in kleinen Schlucken zu und rühr kräftig."
+   },
+   {
+    "bild": "hg_mehlbinden_4",
+    "titel": "Köcheln",
+    "satz": "Lass alles 5 Minuten leise kochen und rühr dabei."
+   }
+  ]
+ },
+ {
+  "nr": 47,
+  "schluessel": "garziehen",
+  "name": "Gar ziehen lassen",
+  "merk": "Das Wasser dampft und zittert, es sprudelt nicht.",
+  "achtung": "Sprudelndes Wasser lässt Klößchen und Fisch zerfallen.",
+  "bilder": [
+   {
+    "bild": "hg_garziehen_1",
+    "titel": "Aufkochen",
+    "satz": "Bring Wasser mit Salz erst zum Kochen."
+   },
+   {
+    "bild": "hg_garziehen_2",
+    "titel": "Zurückdrehen",
+    "satz": "Dreh herunter, bis das Sprudeln aufhört."
+   },
+   {
+    "bild": "hg_garziehen_3",
+    "titel": "Einlegen",
+    "satz": "Lass das Gargut sanft mit der Schaumkelle hinein."
+   },
+   {
+    "bild": "hg_garziehen_4",
+    "titel": "Obenauf",
+    "satz": "Klößchen sind meist gar, wenn sie oben schwimmen und kurz gezogen haben."
+   }
+  ]
+ },
+ {
+  "nr": 48,
+  "schluessel": "duensten",
+  "name": "Dünsten",
+  "merk": "Das Gemüse ist weich und behält seine Farbe.",
+  "achtung": "Beim Deckelheben die Öffnung von dir weg, der Dampf ist heiß.",
+  "bilder": [
+   {
+    "bild": "hg_duensten_1",
+    "titel": "Wenig Flüssigkeit",
+    "satz": "Gib nur einen kleinen Schluck Wasser in den Topf."
+   },
+   {
+    "bild": "hg_duensten_2",
+    "titel": "Deckel drauf",
+    "satz": "Leg den Deckel auf, der Dampf gart alles."
+   },
+   {
+    "bild": "hg_duensten_3",
+    "titel": "Leise",
+    "satz": "Kleine Hitze, ab und zu rühren."
+   },
+   {
+    "bild": "hg_duensten_4",
+    "titel": "Probe",
+    "satz": "Geht die Gabel leicht hinein, ist es fertig."
+   }
+  ]
+ },
+ {
+  "nr": 49,
+  "schluessel": "abseihen",
+  "name": "Durch ein Tuch abseihen",
+  "merk": "Unten ist die Flüssigkeit klar, Sand bleibt im Tuch.",
+  "achtung": "Heißes nie freihändig halten. Schüssel fest auf den Tisch.",
+  "bilder": [
+   {
+    "bild": "hg_abseihen_1",
+    "titel": "Sieb und Tuch",
+    "satz": "Leg ein sauberes Tuch in ein Sieb und häng es über eine Schüssel."
+   },
+   {
+    "bild": "hg_abseihen_2",
+    "titel": "Langsam gießen",
+    "satz": "Gieß langsam, den Bodensatz lässt du zurück."
+   },
+   {
+    "bild": "hg_abseihen_3",
+    "titel": "Abtropfen",
+    "satz": "Lass alles in Ruhe durchlaufen."
+   },
+   {
+    "bild": "hg_abseihen_4",
+    "titel": "Klare Brühe",
+    "satz": "Die klare Brühe kommt zurück in den Topf."
+   }
+  ]
+ },
+ {
+  "nr": 50,
+  "schluessel": "abschaeumen",
+  "name": "Abschäumen",
+  "merk": "Die Brühe bleibt klar.",
+  "achtung": "Vorsicht vor heißem Dampf. Nicht umrühren, sonst wird es trüb.",
+  "bilder": [
+   {
+    "bild": "hg_abschaeumen_1",
+    "titel": "Warten",
+    "satz": "Beim Aufkochen steigt grauer Schaum nach oben."
+   },
+   {
+    "bild": "hg_abschaeumen_2",
+    "titel": "Abheben",
+    "satz": "Zieh die Schaumkelle flach unter den Schaum."
+   },
+   {
+    "bild": "hg_abschaeumen_3",
+    "titel": "Abstreifen",
+    "satz": "Streif den Schaum in eine Tasse ab."
+   },
+   {
+    "bild": "hg_abschaeumen_4",
+    "titel": "Leise weiter",
+    "satz": "Dreh herunter, die Brühe soll nur leise ziehen."
+   }
+  ]
+ },
+ {
+  "nr": 51,
+  "schluessel": "durchstreichen",
+  "name": "Durch ein Sieb streichen",
+  "merk": "Im Sieb bleiben nur Kerne und Schalen.",
+  "achtung": "Erst gut durchkochen, rohe Holunderbeeren sind nicht essbar.",
+  "bilder": [
+   {
+    "bild": "hg_durchstreichen_1",
+    "titel": "Weich kochen",
+    "satz": "Die Früchte müssen ganz weich sein."
+   },
+   {
+    "bild": "hg_durchstreichen_2",
+    "titel": "Ins Sieb",
+    "satz": "Schöpf sie nach und nach in ein Sieb über der Schüssel."
+   },
+   {
+    "bild": "hg_durchstreichen_3",
+    "titel": "Streichen",
+    "satz": "Drück mit dem Löffelrücken im Kreis."
+   },
+   {
+    "bild": "hg_durchstreichen_4",
+    "titel": "Unten abnehmen",
+    "satz": "Schab auch außen am Sieb das Mus ab."
+   }
+  ]
+ },
+ {
+  "nr": 52,
+  "schluessel": "ausbacken",
+  "name": "Im heißen Fett ausbacken",
+  "merk": "An einem Holzlöffel steigen feine Bläschen auf, die Stücke werden goldbraun.",
+  "achtung": "Nie unbeaufsichtigt. Nasses spritzt. Raucht das Fett, ist es zu heiß.",
+  "bilder": [
+   {
+    "bild": "hg_ausbacken_1",
+    "titel": "Probe",
+    "satz": "Halte den Holzstiel ins Fett. Steigen Bläschen, ist es heiß genug."
+   },
+   {
+    "bild": "hg_ausbacken_2",
+    "titel": "Vom Körper weg",
+    "satz": "Lass die Stücke flach und von dir weg hineingleiten."
+   },
+   {
+    "bild": "hg_ausbacken_3",
+    "titel": "Wenden",
+    "satz": "Nur wenige auf einmal, nach halber Zeit wenden."
+   },
+   {
+    "bild": "hg_ausbacken_4",
+    "titel": "Abtropfen",
+    "satz": "Heb sie heraus und lass sie auf Küchenpapier abtropfen."
+   }
+  ]
+ },
+ {
+  "nr": 53,
+  "schluessel": "pfannkuchen_wenden",
+  "name": "Pfannkuchen wenden",
+  "merk": "Er ist oben nicht mehr flüssig und lässt sich rütteln.",
+  "achtung": "Nicht hochwerfen, solange du übst. Heißes Fett spritzt.",
+  "bilder": [
+   {
+    "bild": "hg_pfannkuchen_wenden_1",
+    "titel": "Abwarten",
+    "satz": "Warte, bis die Oberseite gestockt ist."
+   },
+   {
+    "bild": "hg_pfannkuchen_wenden_2",
+    "titel": "Lösen",
+    "satz": "Fahr mit dem Wender rund um den Rand."
+   },
+   {
+    "bild": "hg_pfannkuchen_wenden_3",
+    "titel": "Ganz drunter",
+    "satz": "Schieb den Wender bis unter die Mitte."
+   },
+   {
+    "bild": "hg_pfannkuchen_wenden_4",
+    "titel": "Umdrehen",
+    "satz": "Dreh ihn knapp über der Pfanne mit einer ruhigen Bewegung."
+   }
+  ]
+ },
+ {
+  "nr": 54,
+  "schluessel": "fettbrand",
+  "name": "Brennendes Fett löschen",
+  "merk": "Die Flamme ist aus und der Deckel bleibt liegen.",
+  "achtung": "NIEMALS Wasser. Geht es nicht sofort aus: raus, Tür zu, 112 rufen.",
+  "bilder": [
+   {
+    "bild": "hg_fettbrand_1",
+    "titel": "Deckel bereit",
+    "satz": "Leg beim Braten immer einen passenden Deckel daneben."
+   },
+   {
+    "bild": "hg_fettbrand_2",
+    "titel": "Deckel drauf",
+    "satz": "Schieb den Deckel von vorn über die Pfanne, die Hand dahinter geschützt."
+   },
+   {
+    "bild": "hg_fettbrand_3",
+    "titel": "Herd aus",
+    "satz": "Dreh den Herd aus, wenn du gefahrlos herankommst."
+   },
+   {
+    "bild": "hg_fettbrand_4",
+    "titel": "Zu lassen",
+    "satz": "Lass den Deckel lange liegen, sonst flammt es wieder auf."
+   }
+  ]
+ },
+ {
+  "nr": 55,
+  "schluessel": "backofen",
+  "name": "Im Ofen backen",
+  "merk": "Oben goldbraun, ein Holzstäbchen kommt sauber heraus.",
+  "achtung": "Immer mit trockenen Topflappen, nasse leiten die Hitze durch.",
+  "bilder": [
+   {
+    "bild": "hg_backofen_1",
+    "titel": "Vorheizen",
+    "satz": "Heiz den Ofen vor, bevor du etwas hineinschiebst."
+   },
+   {
+    "bild": "hg_backofen_2",
+    "titel": "Mittlere Schiene",
+    "satz": "Stell die Form auf den Rost in der Mitte."
+   },
+   {
+    "bild": "hg_backofen_3",
+    "titel": "Tür zu lassen",
+    "satz": "Lass die Tür am Anfang zu, schau durch die Scheibe."
+   },
+   {
+    "bild": "hg_backofen_4",
+    "titel": "Herausholen",
+    "satz": "Stell die heiße Form auf ein Brett oder einen Untersetzer."
+   }
+  ]
+ },
+ {
+  "nr": 56,
+  "schluessel": "begiessen",
+  "name": "Braten begießen",
+  "merk": "Die Oberfläche glänzt und wird gleichmäßig braun.",
+  "achtung": "Ofentür öffnen, kurz zurücktreten, Form nur mit Topflappen halten.",
+  "bilder": [
+   {
+    "bild": "hg_begiessen_1",
+    "titel": "Herausziehen",
+    "satz": "Zieh den Rost ein Stück heraus."
+   },
+   {
+    "bild": "hg_begiessen_2",
+    "titel": "Schöpfen",
+    "satz": "Nimm Saft vom Boden mit einem großen Löffel."
+   },
+   {
+    "bild": "hg_begiessen_3",
+    "titel": "Übergießen",
+    "satz": "Gieß ihn langsam über den ganzen Braten."
+   },
+   {
+    "bild": "hg_begiessen_4",
+    "titel": "Wieder hinein",
+    "satz": "Schieb ihn zurück und wiederhole es alle 20 Minuten."
+   }
+  ]
+ },
+ {
+  "nr": 57,
+  "schluessel": "fleisch_gar",
+  "name": "Ist das Fleisch gar?",
+  "merk": "Klarer Saft, nichts Rosa bei Geflügel, Hack und Schwein.",
+  "achtung": "Geflügel, Hackfleisch und Wild immer ganz durch: 70 Grad für 2 Minuten.",
+  "bilder": [
+   {
+    "bild": "hg_fleisch_gar_1",
+    "titel": "Dickste Stelle",
+    "satz": "Such die dickste Stelle, dort dauert es am längsten."
+   },
+   {
+    "bild": "hg_fleisch_gar_2",
+    "titel": "Messen",
+    "satz": "Stich das Thermometer bis in die Mitte: 70 Grad."
+   },
+   {
+    "bild": "hg_fleisch_gar_3",
+    "titel": "Anschneiden",
+    "satz": "Ohne Thermometer: schneide hinein und sieh nach."
+   },
+   {
+    "bild": "hg_fleisch_gar_4",
+    "titel": "Saft ansehen",
+    "satz": "Der Saft muss klar sein, nicht rosa."
+   }
+  ]
+ },
+ {
+  "nr": 58,
+  "schluessel": "hackteig",
+  "name": "Hackteig kneten und formen",
+  "merk": "Die Masse hält zusammen und löst sich von der Schüssel.",
+  "achtung": "Rohes Hackfleisch nicht probieren. Danach Hände und Schüssel heiß waschen.",
+  "bilder": [
+   {
+    "bild": "hg_hackteig_1",
+    "titel": "Brötchen",
+    "satz": "Weiche ein altes Brötchen ein und drück es aus."
+   },
+   {
+    "bild": "hg_hackteig_2",
+    "titel": "Kneten",
+    "satz": "Kneten mit Fleisch, Ei, Zwiebel und Gewürzen."
+   },
+   {
+    "bild": "hg_hackteig_3",
+    "titel": "Formen",
+    "satz": "Mit nassen Händen gleich große Kugeln drehen."
+   },
+   {
+    "bild": "hg_hackteig_4",
+    "titel": "Flach drücken",
+    "satz": "Drück sie etwas flach, dann garen sie innen durch."
+   }
+  ]
+ },
+ {
+  "nr": 59,
+  "schluessel": "sirup",
+  "name": "Zuckersirup kochen",
+  "merk": "Die Flüssigkeit ist klar und leicht dicklich.",
+  "achtung": "Heißer Zucker klebt und verbrennt schlimm. Nie mit dem Finger probieren.",
+  "bilder": [
+   {
+    "bild": "hg_sirup_1",
+    "titel": "Abmessen",
+    "satz": "Gib gleich viel Zucker und Wasser in den Topf."
+   },
+   {
+    "bild": "hg_sirup_2",
+    "titel": "Auflösen",
+    "satz": "Erwärme es und rühr, bis keine Körner mehr da sind."
+   },
+   {
+    "bild": "hg_sirup_3",
+    "titel": "Köcheln",
+    "satz": "Lass es ein paar Minuten leise kochen, ohne zu rühren."
+   },
+   {
+    "bild": "hg_sirup_4",
+    "titel": "Abkühlen",
+    "satz": "Stell den Topf beiseite und lass ihn ganz kalt werden."
+   }
+  ]
+ },
+ {
+  "nr": 60,
+  "schluessel": "trockenpilze",
+  "name": "Trockenpilze einweichen",
+  "merk": "Die Pilze sind weich und wieder groß.",
+  "achtung": "Eingeweichte Pilze immer gut durchgaren.",
+  "bilder": [
+   {
+    "bild": "hg_trockenpilze_1",
+    "titel": "Ansehen",
+    "satz": "Prüf die Pilze auf Schimmel und kleine Tiere."
+   },
+   {
+    "bild": "hg_trockenpilze_2",
+    "titel": "Einweichen",
+    "satz": "Übergieße sie mit warmem Wasser, etwa 30 Minuten."
+   },
+   {
+    "bild": "hg_trockenpilze_3",
+    "titel": "Herausheben",
+    "satz": "Heb sie heraus, der Sand bleibt unten."
+   },
+   {
+    "bild": "hg_trockenpilze_4",
+    "titel": "Sud retten",
+    "satz": "Gieß das Wasser durch ein Tuch, es schmeckt kräftig."
+   }
+  ]
+ },
+ {
+  "nr": 61,
+  "schluessel": "linsen",
+  "name": "Linsen verlesen und spülen",
+  "merk": "Kein Steinchen mehr, das Wasser läuft klar.",
+  "achtung": "Ein übersehenes Steinchen kann einen Zahn kosten.",
+  "bilder": [
+   {
+    "bild": "hg_linsen_1",
+    "titel": "Ausbreiten",
+    "satz": "Schütte die Linsen flach auf einen hellen Teller."
+   },
+   {
+    "bild": "hg_linsen_2",
+    "titel": "Verlesen",
+    "satz": "Schieb sie in kleinen Mengen zur Seite und nimm Steinchen heraus."
+   },
+   {
+    "bild": "hg_linsen_3",
+    "titel": "Ins Sieb",
+    "satz": "Gib sie in ein feines Sieb."
+   },
+   {
+    "bild": "hg_linsen_4",
+    "titel": "Abspülen",
+    "satz": "Spüle, bis das Wasser klar bleibt."
+   }
+  ]
+ },
+ {
+  "nr": 62,
+  "schluessel": "panieren",
+  "name": "Mehlieren und panieren",
+  "merk": "Die Kruste sitzt rundum ohne Lücken.",
+  "achtung": "Reste von Mehl, Ei und Bröseln nach rohem Fleisch oder Fisch wegwerfen.",
+  "bilder": [
+   {
+    "bild": "hg_panieren_1",
+    "titel": "Drei Teller",
+    "satz": "Stell Mehl, verquirltes Ei und Brösel nebeneinander."
+   },
+   {
+    "bild": "hg_panieren_2",
+    "titel": "In Mehl",
+    "satz": "Wende das Stück in Mehl und klopf es ab."
+   },
+   {
+    "bild": "hg_panieren_3",
+    "titel": "Durch Ei",
+    "satz": "Zieh es durch das Ei und lass es abtropfen."
+   },
+   {
+    "bild": "hg_panieren_4",
+    "titel": "In Bröseln",
+    "satz": "Drück die Brösel nur sanft an und brate gleich."
+   }
+  ]
+ },
+ {
+  "nr": 63,
+  "schluessel": "nudeln",
+  "name": "Nudeln kochen",
+  "merk": "Innen noch ein wenig fest, außen weich.",
+  "achtung": "Beim Abgießen den Dampf von dir weg.",
+  "bilder": [
+   {
+    "bild": "hg_nudeln_1",
+    "titel": "Viel Wasser",
+    "satz": "Ein Liter Wasser auf 100 Gramm Nudeln, zum Kochen bringen."
+   },
+   {
+    "bild": "hg_nudeln_2",
+    "titel": "Rein und rühren",
+    "satz": "Gib die Nudeln hinein und rühr gleich um."
+   },
+   {
+    "bild": "hg_nudeln_3",
+    "titel": "Probieren",
+    "satz": "Probiere kurz vor der angegebenen Zeit."
+   },
+   {
+    "bild": "hg_nudeln_4",
+    "titel": "Abgießen",
+    "satz": "Gieß ins Sieb in der Spüle, vom Körper weg."
+   }
+  ]
+ },
+ {
+  "nr": 64,
+  "schluessel": "blanchieren",
+  "name": "Blanchieren",
+  "merk": "Die Blätter sind leuchtend grün und zusammengefallen.",
+  "achtung": "Heißes Wasser spritzt. Blätter mit der Kelle hineinlegen.",
+  "bilder": [
+   {
+    "bild": "hg_blanchieren_1",
+    "titel": "Kochen",
+    "satz": "Bring viel Wasser mit etwas Salz zum Kochen."
+   },
+   {
+    "bild": "hg_blanchieren_2",
+    "titel": "Kurz hinein",
+    "satz": "Die Blätter nur etwa eine halbe Minute hineinlegen."
+   },
+   {
+    "bild": "hg_blanchieren_3",
+    "titel": "Abschrecken",
+    "satz": "Heb sie sofort in kaltes Wasser."
+   },
+   {
+    "bild": "hg_blanchieren_4",
+    "titel": "Ausdrücken",
+    "satz": "Drück das Wasser mit den Händen heraus."
+   }
+  ]
+ },
+ {
+  "nr": 65,
+  "schluessel": "fisch_frisch",
+  "name": "Frischen Fisch erkennen",
+  "merk": "Er riecht nach Fisch und Wasser, er stinkt nicht.",
+  "achtung": "Riecht er faulig oder stechend, iss ihn nicht. Frischen Fisch gleich kühlen.",
+  "bilder": [
+   {
+    "bild": "hg_fisch_frisch_1",
+    "titel": "Klare Augen",
+    "satz": "Die Augen sind klar, prall und glänzend."
+   },
+   {
+    "bild": "hg_fisch_frisch_2",
+    "titel": "Druckprobe",
+    "satz": "Drück mit dem Finger ins Fleisch, die Delle geht gleich wieder zurück."
+   },
+   {
+    "bild": "hg_fisch_frisch_3",
+    "titel": "Rote Kiemen",
+    "satz": "Heb den Kiemendeckel an, die Kiemen sind leuchtend rot."
+   },
+   {
+    "bild": "hg_fisch_frisch_4",
+    "titel": "Riechen",
+    "satz": "Er riecht frisch nach Fisch, nicht faulig."
+   }
+  ]
+ },
+ {
+  "nr": 10,
+  "schluessel": "zwetschge",
+  "name": "Zwetschgen entsteinen",
+  "merk": "Die Hälften sind sauber, ohne Stein und ohne Loch.",
+  "achtung": "Sieh in jede Frucht: Braune Gänge und Krümel stammen von Maden, die kommen weg.",
+  "bilder": [
+   {
+    "bild": "hg_zwetschge_1",
+    "titel": "Waschen",
+    "satz": "Wasche die Früchte und tupfe sie trocken."
+   },
+   {
+    "bild": "hg_zwetschge_2",
+    "titel": "Aufschneiden",
+    "satz": "Schneide entlang der Furche rundum bis zum Stein."
+   },
+   {
+    "bild": "hg_zwetschge_3",
+    "titel": "Stein lösen",
+    "satz": "Dreh die Hälften gegeneinander und nimm den Stein heraus."
+   },
+   {
+    "bild": "hg_zwetschge_4",
+    "titel": "Ansehen",
+    "satz": "Prüfe innen jede Hälfte, bevor sie in den Teig kommt."
+   }
+  ]
+ },
+ {
+  "nr": 13,
+  "schluessel": "fleisch_parieren",
+  "name": "Häute und Sehnen entfernen",
+  "merk": "Das Fleisch ist ohne die glänzend weiße Haut.",
+  "achtung": "Rohes Fleisch nicht waschen. Eigenes Brett nehmen und danach Hände, Brett und Messer heiß spülen.",
+  "bilder": [
+   {
+    "bild": "hg_fleisch_parieren_1",
+    "titel": "Trocken tupfen",
+    "satz": "Tupfe das Fleisch mit Küchenpapier trocken."
+   },
+   {
+    "bild": "hg_fleisch_parieren_2",
+    "titel": "Unterfahren",
+    "satz": "Schieb die Messerspitze unter die silbrige Haut."
+   },
+   {
+    "bild": "hg_fleisch_parieren_3",
+    "titel": "Abziehen",
+    "satz": "Zieh die Haut straff und schneide flach von dir weg."
+   },
+   {
+    "bild": "hg_fleisch_parieren_4",
+    "titel": "Fertig",
+    "satz": "Harte Sehnen und dickes Fett kommen auch ab."
+   }
+  ]
+ },
+ {
+  "nr": 13,
+  "schluessel": "fleisch_wuerfeln",
+  "name": "Fleisch würfeln",
+  "merk": "Alle Würfel sind etwa gleich groß, dann garen sie gleich.",
+  "achtung": "Rohes Fleisch nur auf eigenem Brett, danach alles heiß spülen und Hände mit Seife waschen.",
+  "bilder": [
+   {
+    "bild": "hg_fleisch_wuerfeln_1",
+    "titel": "Faser ansehen",
+    "satz": "Sieh, in welche Richtung die Fasern laufen."
+   },
+   {
+    "bild": "hg_fleisch_wuerfeln_2",
+    "titel": "Scheiben",
+    "satz": "Schneide quer zur Faser dicke Scheiben."
+   },
+   {
+    "bild": "hg_fleisch_wuerfeln_3",
+    "titel": "Streifen",
+    "satz": "Teile die Scheiben in dicke Streifen."
+   },
+   {
+    "bild": "hg_fleisch_wuerfeln_4",
+    "titel": "Würfel",
+    "satz": "Schneide die Streifen in Würfel."
+   }
+  ]
+ },
+ {
+  "nr": 17,
+  "schluessel": "eicheln",
+  "name": "Eicheln genießbar machen",
+  "merk": "Das Wasser bleibt klar und die Eichel schmeckt nicht mehr bitter.",
+  "achtung": "Nie roh essen: Eicheln enthalten viel Gerbstoff. Nur heile Eicheln ohne Löcher nehmen.",
+  "bilder": [
+   {
+    "bild": "hg_eicheln_1",
+    "titel": "Schälen",
+    "satz": "Knack die Schale und zieh die braune Haut ab."
+   },
+   {
+    "bild": "hg_eicheln_2",
+    "titel": "Wässern",
+    "satz": "Ein bis zwei Tage wässern und das Wasser oft wechseln."
+   },
+   {
+    "bild": "hg_eicheln_3",
+    "titel": "Trocknen und rösten",
+    "satz": "Gut trocknen, dann kurz in der Pfanne rösten."
+   },
+   {
+    "bild": "hg_eicheln_4",
+    "titel": "Mahlen",
+    "satz": "Mahle sie zu Mehl für Brot oder Gebäck."
+   }
+  ]
+ },
+ {
+  "nr": 20,
+  "schluessel": "rueckenflosse",
+  "name": "Stachelflosse beim Barsch abschneiden",
+  "merk": "Der Rücken ist glatt, keine Spitze steht mehr hoch.",
+  "achtung": "Die Stacheln stechen schmerzhaft. Auch der Kiemendeckel hat eine Spitze.",
+  "bilder": [
+   {
+    "bild": "hg_rueckenflosse_1",
+    "titel": "Sicher fassen",
+    "satz": "Halte den Barsch mit einem Tuch, Flosse angelegt."
+   },
+   {
+    "bild": "hg_rueckenflosse_2",
+    "titel": "Schere ansetzen",
+    "satz": "Setze die Schere hinten an der Flosse an."
+   },
+   {
+    "bild": "hg_rueckenflosse_3",
+    "titel": "Nach vorn schneiden",
+    "satz": "Schneide dicht am Rücken bis zum Kopf."
+   },
+   {
+    "bild": "hg_rueckenflosse_4",
+    "titel": "Wegräumen",
+    "satz": "Wickle die Stacheln ein und wirf sie weg."
+   }
+  ]
+ },
+ {
+  "nr": 24,
+  "schluessel": "schaumig",
+  "name": "Butter und Zucker schaumig rühren",
+  "merk": "Die Masse ist hell, locker und cremig.",
+  "achtung": "Die Butter muss weich sein, aber nicht geschmolzen.",
+  "bilder": [
+   {
+    "bild": "hg_schaumig_1",
+    "titel": "Weich werden",
+    "satz": "Nimm die Butter eine Stunde vorher heraus."
+   },
+   {
+    "bild": "hg_schaumig_2",
+    "titel": "Zusammen",
+    "satz": "Gib Butter und Zucker in eine große Schüssel."
+   },
+   {
+    "bild": "hg_schaumig_3",
+    "titel": "Rühren",
+    "satz": "Rühre kräftig in Kreisen, mehrere Minuten."
+   },
+   {
+    "bild": "hg_schaumig_4",
+    "titel": "Hell und cremig",
+    "satz": "So sieht es richtig aus: fast weiß und luftig."
+   }
+  ]
+ },
+ {
+  "nr": 24,
+  "schluessel": "unterheben",
+  "name": "Mehl locker unterheben",
+  "merk": "Kein trockenes Mehl mehr zu sehen, der Teig ist noch luftig.",
+  "achtung": "Nicht lange rühren, sonst wird der Kuchen fest.",
+  "bilder": [
+   {
+    "bild": "hg_unterheben_1",
+    "titel": "Mehl sieben",
+    "satz": "Siebe das Mehl über den Teig."
+   },
+   {
+    "bild": "hg_unterheben_2",
+    "titel": "Am Rand hinein",
+    "satz": "Fahr mit dem Löffel am Rand bis zum Boden."
+   },
+   {
+    "bild": "hg_unterheben_3",
+    "titel": "Überklappen",
+    "satz": "Hol den Teig hoch, klapp ihn über und dreh die Schüssel."
+   },
+   {
+    "bild": "hg_unterheben_4",
+    "titel": "Rechtzeitig aufhören",
+    "satz": "Hör auf, sobald das Mehl verschwunden ist."
+   }
+  ]
+ },
+ {
+  "nr": 26,
+  "schluessel": "muerbeteig",
+  "name": "Mürbeteig rasch kneten",
+  "merk": "Der Teig ist glatt, fest und klebt nicht.",
+  "achtung": "Nur kurz und mit kühlen Händen. Warme Butter macht den Teig brüchig und schmierig.",
+  "bilder": [
+   {
+    "bild": "hg_muerbeteig_1",
+    "titel": "Kalte Butter",
+    "satz": "Schneide kalte Butter in Stücke aufs Mehl."
+   },
+   {
+    "bild": "hg_muerbeteig_2",
+    "titel": "Krümeln",
+    "satz": "Zerreib alles mit den Fingerspitzen zu Krümeln."
+   },
+   {
+    "bild": "hg_muerbeteig_3",
+    "titel": "Zusammendrücken",
+    "satz": "Drück die Krümel rasch zu einer Kugel."
+   },
+   {
+    "bild": "hg_muerbeteig_4",
+    "titel": "Kalt stellen",
+    "satz": "Zugedeckt eine halbe Stunde kühl ruhen lassen."
+   }
+  ]
+ },
+ {
+  "nr": 26,
+  "schluessel": "ausstechen",
+  "name": "Ausrollen und ausstechen",
+  "merk": "Die Teigplatte ist überall gleich dick, die Formen haben klare Ränder.",
+  "achtung": "Wenig Mehl nehmen. Wird der Teig weich, noch einmal kalt stellen.",
+  "bilder": [
+   {
+    "bild": "hg_ausstechen_1",
+    "titel": "Bemehlen",
+    "satz": "Streu wenig Mehl auf Brett und Nudelholz."
+   },
+   {
+    "bild": "hg_ausstechen_2",
+    "titel": "Ausrollen",
+    "satz": "Roll von der Mitte nach außen, etwa einen halben Zentimeter dick."
+   },
+   {
+    "bild": "hg_ausstechen_3",
+    "titel": "Ausstechen",
+    "satz": "Drück die Form dicht neben dicht in den Teig."
+   },
+   {
+    "bild": "hg_ausstechen_4",
+    "titel": "Aufs Blech",
+    "satz": "Heb die Plätzchen mit einem Messer aufs Blech."
+   }
+  ]
+ },
+ {
+  "nr": 28,
+  "schluessel": "sauerteig",
+  "name": "Sauerteig ansetzen und füttern",
+  "merk": "Er ist gewachsen, hat Blasen und riecht angenehm sauer.",
+  "achtung": "Siehst du Schimmel oder rosa Flecken, wirf alles weg. Das Glas nur lose abdecken.",
+  "bilder": [
+   {
+    "bild": "hg_sauerteig_1",
+    "titel": "Anrühren",
+    "satz": "20 g Roggenmehl mit 40 ml lauwarmem Wasser verrühren."
+   },
+   {
+    "bild": "hg_sauerteig_2",
+    "titel": "Warm stellen",
+    "satz": "Lose zudecken, warm und einen Tag ruhen lassen."
+   },
+   {
+    "bild": "hg_sauerteig_3",
+    "titel": "Jeden Tag füttern",
+    "satz": "Vier Tage lang Mehl und Wasser dazurühren."
+   },
+   {
+    "bild": "hg_sauerteig_4",
+    "titel": "Reif",
+    "satz": "Nach etwa fünf Tagen. Ein Löffel davon bleibt für nächstes Mal."
+   }
+  ]
+ },
+ {
+  "nr": 30,
+  "schluessel": "strudel_ziehen",
+  "name": "Strudelteig ausziehen",
+  "merk": "Du siehst das Muster vom Tuch durch den Teig.",
+  "achtung": "Ringe und Uhr ablegen. Der Teig muss vorher geruht haben, sonst reißt er.",
+  "bilder": [
+   {
+    "bild": "hg_strudel_ziehen_1",
+    "titel": "Ruhen lassen",
+    "satz": "Die geölte Teigkugel eine halbe Stunde zudecken."
+   },
+   {
+    "bild": "hg_strudel_ziehen_2",
+    "titel": "Anrollen",
+    "satz": "Roll ihn auf einem bemehlten Tuch etwas aus."
+   },
+   {
+    "bild": "hg_strudel_ziehen_3",
+    "titel": "Über die Handrücken",
+    "satz": "Zieh ihn mit den Handrücken von der Mitte nach außen."
+   },
+   {
+    "bild": "hg_strudel_ziehen_4",
+    "titel": "Ränder ab",
+    "satz": "Die dicken Ränder schneidest oder zupfst du ab."
+   }
+  ]
+ },
+ {
+  "nr": 30,
+  "schluessel": "strudel_rollen",
+  "name": "Strudel mit dem Tuch einrollen",
+  "merk": "Eine feste Rolle ohne Risse, die Naht liegt unten.",
+  "achtung": "Nicht zu viel Füllung und keinen nassen Saft, sonst reißt der Teig.",
+  "bilder": [
+   {
+    "bild": "hg_strudel_rollen_1",
+    "titel": "Bestreichen",
+    "satz": "Butter darauf, dann Brösel."
+   },
+   {
+    "bild": "hg_strudel_rollen_2",
+    "titel": "Füllen",
+    "satz": "Die Füllung an eine Seite legen, Rand frei lassen."
+   },
+   {
+    "bild": "hg_strudel_rollen_3",
+    "titel": "Rollen",
+    "satz": "Heb das Tuch an und lass den Strudel rollen."
+   },
+   {
+    "bild": "hg_strudel_rollen_4",
+    "titel": "Aufs Blech",
+    "satz": "Seiten zudrücken, mit der Naht nach unten aufs Blech."
+   }
+  ]
+ },
+ {
+  "nr": 31,
+  "schluessel": "backform",
+  "name": "Form fetten und Teig hineindrücken",
+  "merk": "Die Form glänzt überall, der Teigrand ist gleich hoch.",
+  "achtung": "Auch Ecken und Rillen fetten, dort klebt es zuerst.",
+  "bilder": [
+   {
+    "bild": "hg_backform_1",
+    "titel": "Fetten",
+    "satz": "Streich die Form dünn mit weicher Butter aus."
+   },
+   {
+    "bild": "hg_backform_2",
+    "titel": "Ausstreuen",
+    "satz": "Mehl oder Brösel hinein, drehen und ausklopfen."
+   },
+   {
+    "bild": "hg_backform_3",
+    "titel": "Boden",
+    "satz": "Drück den Teig von der Mitte nach außen."
+   },
+   {
+    "bild": "hg_backform_4",
+    "titel": "Rand",
+    "satz": "Zieh ringsum einen gleich hohen Rand hoch."
+   }
+  ]
+ },
+ {
+  "nr": 32,
+  "schluessel": "staebchen",
+  "name": "Stäbchenprobe beim Kuchen",
+  "merk": "Am Holzstäbchen klebt kein flüssiger Teig mehr.",
+  "achtung": "Form und Ofen sind heiß, nimm Topflappen. Bei Hefeteig gilt die Probe nicht.",
+  "bilder": [
+   {
+    "bild": "hg_staebchen_1",
+    "titel": "Herausziehen",
+    "satz": "Zieh den Kuchen mit Topflappen ein Stück heraus."
+   },
+   {
+    "bild": "hg_staebchen_2",
+    "titel": "Einstechen",
+    "satz": "Stich in der höchsten Stelle bis fast zum Boden."
+   },
+   {
+    "bild": "hg_staebchen_3",
+    "titel": "Ansehen",
+    "satz": "Klebt Teig daran, backe etwa zehn Minuten weiter."
+   },
+   {
+    "bild": "hg_staebchen_4",
+    "titel": "Fertig",
+    "satz": "Sauber oder nur ein paar Krümel: Der Kuchen ist durch."
+   }
+  ]
+ },
+ {
+  "nr": 32,
+  "schluessel": "brot_klopfen",
+  "name": "Klopfprobe beim Brot",
+  "merk": "Es klingt hohl, wie beim Klopfen auf Holz.",
+  "achtung": "Das Brot ist sehr heiß. Immer mit Tuch anfassen.",
+  "bilder": [
+   {
+    "bild": "hg_brot_klopfen_1",
+    "titel": "Ansehen",
+    "satz": "Die Kruste ist kräftig braun."
+   },
+   {
+    "bild": "hg_brot_klopfen_2",
+    "titel": "Umdrehen",
+    "satz": "Nimm das Brot mit einem Tuch und dreh es um."
+   },
+   {
+    "bild": "hg_brot_klopfen_3",
+    "titel": "Klopfen",
+    "satz": "Klopf mit dem Fingerknöchel auf die Unterseite."
+   },
+   {
+    "bild": "hg_brot_klopfen_4",
+    "titel": "Auskühlen",
+    "satz": "Klingt es dumpf, muss es noch einmal in den Ofen."
+   }
+  ]
+ },
+ {
+  "nr": 34,
+  "schluessel": "anbraten",
+  "name": "In Portionen scharf anbraten",
+  "merk": "Die Stücke sind rundum dunkelbraun und lösen sich leicht vom Boden.",
+  "achtung": "Nie Wasser ins heiße Fett. Brennt das Fett, Deckel drauf und Herd aus.",
+  "bilder": [
+   {
+    "bild": "hg_anbraten_1",
+    "titel": "Trocken tupfen",
+    "satz": "Trockenes Fleisch spritzt weniger und bräunt besser."
+   },
+   {
+    "bild": "hg_anbraten_2",
+    "titel": "Heiß werden",
+    "satz": "Erst die Pfanne und das Fett richtig heiß werden lassen."
+   },
+   {
+    "bild": "hg_anbraten_3",
+    "titel": "Wenige auf einmal",
+    "satz": "Mit Abstand hineinlegen und erst in Ruhe lassen."
+   },
+   {
+    "bild": "hg_anbraten_4",
+    "titel": "Wenden",
+    "satz": "Wenden, wenn sie braun sind, dann die nächste Portion."
+   }
+  ]
+ },
+ {
+  "nr": 44,
+  "schluessel": "bratensosse",
+  "name": "Bratensoße binden und abschmecken",
+  "merk": "Die Soße läuft langsam und überzieht den Löffel.",
+  "achtung": "Zum Kosten jedes Mal einen sauberen Löffel nehmen. Umrühren, sonst brennt sie an.",
+  "bilder": [
+   {
+    "bild": "hg_bratensosse_1",
+    "titel": "Zerbröseln",
+    "satz": "Zerbrösle den Soßenlebkuchen fein."
+   },
+   {
+    "bild": "hg_bratensosse_2",
+    "titel": "Einrühren",
+    "satz": "Nach und nach in die heiße Soße rühren."
+   },
+   {
+    "bild": "hg_bratensosse_3",
+    "titel": "Köcheln",
+    "satz": "Ein paar Minuten leise köcheln lassen."
+   },
+   {
+    "bild": "hg_bratensosse_4",
+    "titel": "Abschmecken",
+    "satz": "Koste und gib Salz oder etwas Süßes dazu."
+   }
+  ]
+ },
+ {
+  "nr": 46,
+  "schluessel": "paeckchen",
+  "name": "Fisch ins Blatt wickeln",
+  "merk": "Vom Fisch schaut nichts heraus, das Paket hält beim Anheben.",
+  "achtung": "Nur Blätter, die du sicher kennst. Kohlblätter sind eine gute Wahl.",
+  "bilder": [
+   {
+    "bild": "hg_paeckchen_1",
+    "titel": "Weich machen",
+    "satz": "Kohlblätter kurz in heißes Wasser legen."
+   },
+   {
+    "bild": "hg_paeckchen_2",
+    "titel": "Rippe flach",
+    "satz": "Schneide die dicke Mittelrippe flach ab."
+   },
+   {
+    "bild": "hg_paeckchen_3",
+    "titel": "Einschlagen",
+    "satz": "Fisch darauf, zwei Lagen Blätter darum schlagen."
+   },
+   {
+    "bild": "hg_paeckchen_4",
+    "titel": "Binden",
+    "satz": "Wickle Küchengarn darum und verknote es."
+   }
+  ]
+ },
+ {
+  "nr": 46,
+  "schluessel": "glut_garen",
+  "name": "Päckchen in der Glut garen",
+  "merk": "Außen dunkel, innen weißes Fleisch, das leicht von der Gräte geht.",
+  "achtung": "Nicht in die Flammen und keine Alufolie. Nimm eine lange Zange.",
+  "bilder": [
+   {
+    "bild": "hg_glut_garen_1",
+    "titel": "Glut abwarten",
+    "satz": "Warte, bis keine Flammen mehr da sind."
+   },
+   {
+    "bild": "hg_glut_garen_2",
+    "titel": "An den Rand",
+    "satz": "Leg das Päckchen an den Rand der Glut."
+   },
+   {
+    "bild": "hg_glut_garen_3",
+    "titel": "Wenden",
+    "satz": "Nach der halben Zeit drehen. Zusammen 25 bis 30 Minuten."
+   },
+   {
+    "bild": "hg_glut_garen_4",
+    "titel": "Prüfen",
+    "satz": "Öffne es. Ist der Fisch noch glasig, wickle ihn wieder ein."
+   }
+  ]
+ },
+ {
+  "nr": 47,
+  "schluessel": "kloesschen",
+  "name": "Klößchen mit zwei Löffeln abstechen",
+  "merk": "Sie sind gleich groß, schwimmen oben und sind innen fest.",
+  "achtung": "Die Brühe darf nur leise sieden, sonst zerfallen sie.",
+  "bilder": [
+   {
+    "bild": "hg_kloesschen_1",
+    "titel": "Löffel nass",
+    "satz": "Tauch zwei Esslöffel in heißes Wasser."
+   },
+   {
+    "bild": "hg_kloesschen_2",
+    "titel": "Abstechen",
+    "satz": "Nimm mit einem Löffel etwas Masse auf."
+   },
+   {
+    "bild": "hg_kloesschen_3",
+    "titel": "Formen",
+    "satz": "Mit dem zweiten Löffel drehen, bis es glatt ist."
+   },
+   {
+    "bild": "hg_kloesschen_4",
+    "titel": "Gar ziehen",
+    "satz": "In die leise Brühe gleiten lassen, 10 bis 15 Minuten."
+   }
+  ]
+ },
+ {
+  "nr": 49,
+  "schluessel": "einreiben",
+  "name": "Braten einreiben",
+  "merk": "Die Gewürze haften gleichmäßig auf allen Seiten.",
+  "achtung": "Die Gewürzschale vorher füllen. Nicht mit rohen Fleischhänden ins Salzfass greifen.",
+  "bilder": [
+   {
+    "bild": "hg_einreiben_1",
+    "titel": "Mischen",
+    "satz": "Salz, Pfeffer und Kümmel in einer Schale mischen."
+   },
+   {
+    "bild": "hg_einreiben_2",
+    "titel": "Trocken tupfen",
+    "satz": "Tupfe das Fleisch trocken."
+   },
+   {
+    "bild": "hg_einreiben_3",
+    "titel": "Einreiben",
+    "satz": "Reib die Gewürze kräftig auf alle Seiten."
+   },
+   {
+    "bild": "hg_einreiben_4",
+    "titel": "Hände waschen",
+    "satz": "Danach Hände, Brett und Schale mit Spülmittel waschen."
+   }
+  ]
+ },
+ {
+  "nr": 50,
+  "schluessel": "beize",
+  "name": "Beize ansetzen",
+  "merk": "Das Fleisch ist ganz bedeckt und steht kalt.",
+  "achtung": "Nie warme Beize auf rohes Fleisch. Kein Aluminium, die Säure greift es an.",
+  "bilder": [
+   {
+    "bild": "hg_beize_1",
+    "titel": "Aufkochen",
+    "satz": "Essig, Wasser, Gemüse und Gewürze aufkochen."
+   },
+   {
+    "bild": "hg_beize_2",
+    "titel": "Ganz abkühlen",
+    "satz": "Warte, bis die Beize wirklich kalt ist."
+   },
+   {
+    "bild": "hg_beize_3",
+    "titel": "Einlegen",
+    "satz": "Fleisch in eine Steingutschüssel, Beize darüber."
+   },
+   {
+    "bild": "hg_beize_4",
+    "titel": "Kühl und wenden",
+    "satz": "Zugedeckt in den Kühlschrank, jeden Tag wenden, 3 bis 5 Tage."
+   }
+  ]
+ },
+ {
+  "nr": 52,
+  "schluessel": "honig_butter",
+  "name": "Honig und Butter sanft schmelzen",
+  "merk": "Alles ist flüssig und glatt, nichts blubbert.",
+  "achtung": "Heißer Honig klebt und verbrennt die Haut. Lauwarm abkühlen, bevor Eier dazukommen.",
+  "bilder": [
+   {
+    "bild": "hg_honig_butter_1",
+    "titel": "In den Topf",
+    "satz": "Butter und Honig in einen kleinen Topf geben."
+   },
+   {
+    "bild": "hg_honig_butter_2",
+    "titel": "Kleine Hitze",
+    "satz": "Nur sanft erwärmen."
+   },
+   {
+    "bild": "hg_honig_butter_3",
+    "titel": "Rühren",
+    "satz": "Rühren, bis alles glatt ist."
+   },
+   {
+    "bild": "hg_honig_butter_4",
+    "titel": "Abkühlen",
+    "satz": "Vom Herd nehmen, bis du gut hinfassen kannst."
+   }
+  ]
  }
 ]

@@ -1,0 +1,164 @@
+{
+ "name": "Pfifferling-Nudeln",
+ "dauer": "Etwa 30 Minuten · für zwei",
+ "oma": "Pfifferlinge putzt man mit dem Pinsel. Baden tun sie nur, wenn es gar nicht anders geht.",
+ "lob": "Dafür komme ich gern jede Woche zum Essen.",
+ "bereit": {
+  "zutaten": "Nudeln, Pfifferlinge, Zwiebel, Butter, Sahne, Salz und Pfeffer",
+  "geraete": "großer Topf, Sieb, Pinsel, Messer, Brett, Pfanne, Holzlöffel"
+ },
+ "bilder": {
+  "fertig": "pfifferling_nudeln",
+  "bereit": "k3_pfiffnudeln_bereit",
+  "wasser": "k3_pfiffnudeln_wasser",
+  "putzen": "pilze_putzen",
+  "braten": "k3_barschpfanne_pilze",
+  "sahne": "k3_pfiffnudeln_sahne",
+  "schwenken": "k3_pfiffnudeln_schwenken",
+  "bad": "k1_ruehrei_bad"
+ },
+ "schritte": [
+  {
+   "b": [
+    "wasser"
+   ],
+   "was": [
+    "Nudelwasser wird gesalzen"
+   ],
+   "t": "Nudelwasser aufsetzen und salzen. Die Nudeln später darin kochen, wie es auf der Packung steht.",
+   "m": "Das Wasser sprudelt kräftig, bevor die Nudeln hineinkommen.",
+   "w": "Ein großer Topf, dann kleben sie nicht.",
+   "a": "Heißes Wasser und Dampf verbrühen.",
+   "hg": [
+    "nudeln"
+   ]
+  },
+  {
+   "b": [
+    "putzen"
+   ],
+   "was": [
+    "Pfifferlinge mit Pinsel und Messer"
+   ],
+   "t": "Die Pfifferlinge trocken putzen.",
+   "m": "Erde und Nadeln sind ab.",
+   "w": "Nimm nur Pilze, die eine Pilzberatung geprüft hat.",
+   "a": "Weiche oder matschige Stücke kommen weg.",
+   "hg": [
+    "pilze_putzen"
+   ]
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Pfifferlinge mit Zwiebel in der Pfanne"
+   ],
+   "t": "Mit Zwiebel in Butter gut durchbraten.",
+   "m": "Das Wasser ist verkocht, die Ränder sind leicht braun.",
+   "w": "Nicht zu viele auf einmal, sonst kochen sie nur.",
+   "a": "Wildpilze nie roh oder halb gar essen.",
+   "hg": [
+    "zwiebel"
+   ]
+  },
+  {
+   "b": [
+    "sahne"
+   ],
+   "was": [
+    "Sahne kocht in der Pfanne ein"
+   ],
+   "t": "Die Sahne dazugießen und kurz einkochen. Salzen und pfeffern.",
+   "m": "Die Soße bleibt am Löffel hängen.",
+   "w": "Nur kurz, sonst wird sie zu dick."
+  },
+  {
+   "b": [
+    "schwenken"
+   ],
+   "was": [
+    "Nudeln werden in der Pfanne geschwenkt"
+   ],
+   "t": "Die Nudeln abgießen und in der Pfanne schwenken.",
+   "m": "Jede Nudel glänzt von der Soße.",
+   "w": "Heb eine Tasse Nudelwasser auf, falls es zu dick wird."
+  }
+ ],
+ "zutaten": [
+  "Nudeln",
+  "Pfifferlinge",
+  "Zwiebel",
+  "Butter",
+  "Sahne",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Pilze im Wasserbad einweichen",
+  "Zucker",
+  "Grießbrei"
+ ],
+ "fragen": [
+  {
+   "f": "Womit putzt du Pfifferlinge?",
+   "o": [
+    {
+     "t": "mit dem Pinsel und einem kleinen Messer",
+     "r": 1,
+     "b": "putzen"
+    },
+    {
+     "t": "in einer Schüssel Wasser",
+     "n": "Sie saugen sich voll und werden matschig.",
+     "b": "bad"
+    }
+   ]
+  },
+  {
+   "f": "Die Pilze sind sauber und geschnitten. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "mit Zwiebel durchbraten",
+     "r": 1,
+     "b": "braten"
+    },
+    {
+     "t": "gleich Sahne darüber und essen",
+     "n": "Dann bleiben die Pilze halb roh.",
+     "b": "sahne"
+    }
+   ]
+  },
+  {
+   "f": "Wann kommen die Nudeln ins Wasser?",
+   "o": [
+    {
+     "t": "wenn es kräftig sprudelt",
+     "r": 1,
+     "b": "wasser"
+    },
+    {
+     "t": "ins kalte Wasser",
+     "n": "Dann werden sie matschig und kleben."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Pilze kommen in die Pfanne?",
+  "o": [
+   {
+    "t": "Nur geprüfte Speisepilze"
+   },
+   {
+    "t": "Alle, die gelb sind",
+    "n": "Es gibt gelbe Pilze, die nicht essbar sind."
+   },
+   {
+    "t": "Alle, die gut riechen",
+    "n": "Auch giftige Pilze können gut riechen."
+   }
+  ]
+ }
+}

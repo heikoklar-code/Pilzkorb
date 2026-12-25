@@ -1,0 +1,172 @@
+{
+ "name": "Barsch im Backteig",
+ "dauer": "Etwa 40 Minuten · für eine Person",
+ "oma": "Erst die Stacheln weg, dann die Finger zählen. In der Reihenfolge.",
+ "lob": "Knusprig! Den kannst du uns öfter backen.",
+ "bereit": {
+  "zutaten": "2 Barsche, Mehl, Ei, Milch, Salz, Öl",
+  "geraete": "Schere, scharfes Messer, Brett, Schüssel, Schneebesen, schwere Pfanne, Deckel, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "barsch_backteig",
+  "bereit": "k5_barschteig_bereit",
+  "flosse": "k5_barschteig_flosse",
+  "filet": "k5_barschteig_filet",
+  "ruehren": "k5_barschteig_ruehren",
+  "teig": "k5_barschteig_teig",
+  "backen": "k5_barschteig_backen",
+  "kalt": "k5_barschteig_kalt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "flosse"
+   ],
+   "was": [
+    "Rückenflosse wird abgeschnitten"
+   ],
+   "t": "Die stachelige Rückenflosse abschneiden.",
+   "m": "Der Rücken ist glatt, nichts piekst mehr.",
+   "w": "Der Barsch wehrt sich noch in der Küche. Also zuerst die Stacheln.",
+   "a": "Auch am Kiemendeckel sitzt ein spitzer Dorn.",
+   "hg": [
+    "rueckenflosse"
+   ]
+  },
+  {
+   "b": [
+    "filet"
+   ],
+   "was": [
+    "Filet wird von der Gräte geschnitten"
+   ],
+   "t": "Die Barsche filetieren und mit den Fingern nach Gräten tasten.",
+   "m": "Du fühlst beim Darüberstreichen nichts Spitzes mehr.",
+   "w": "Führ das Messer flach an der Mittelgräte entlang.",
+   "a": "Immer von den Fingern weg schneiden.",
+   "hg": [
+    "filetieren",
+    "graeten"
+   ]
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Teig wird gerührt"
+   ],
+   "t": "Aus Mehl, Ei, Milch und Salz einen Teig rühren.",
+   "m": "Der Teig ist glatt und fließt zäh vom Löffel.",
+   "w": "Lass ihn kurz stehen, dann hält er besser.",
+   "hg": [
+    "teig_ruehren"
+   ]
+  },
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "Filet wird durch den Teig gezogen"
+   ],
+   "t": "Die Filets salzen und durch den Teig ziehen.",
+   "m": "Das Filet ist rundum bedeckt.",
+   "w": "Vorher trocken tupfen, sonst rutscht der Teig ab."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Filets brutzeln in der Pfanne"
+   ],
+   "t": "In heißem Öl goldbraun backen, etwa 3 bis 4 Minuten je Seite.",
+   "m": "Ein Tropfen Teig zischt sofort. Fertig sind die Filets, wenn sie goldbraun sind und innen weiß.",
+   "w": "Nicht zu viele auf einmal, sonst wird das Fett kalt.",
+   "a": "Brennendes Fett nie mit Wasser löschen. Deckel drauf und Herd aus.",
+   "hg": [
+    "ausbacken",
+    "fettbrand"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Barsch",
+  "Mehl",
+  "Ei",
+  "Milch",
+  "Salz",
+  "Öl"
+ ],
+ "falsch": [
+  "Zucker",
+  "Kakao",
+  "Essiggurken"
+ ],
+ "fragen": [
+  {
+   "f": "Der frische Barsch liegt vor dir. Was kommt zuerst?",
+   "o": [
+    {
+     "b": "teig",
+     "t": "durch den Teig ziehen",
+     "n": "Noch nicht. Erst müssen die Stacheln weg und die Filets herunter."
+    },
+    {
+     "b": "flosse",
+     "t": "Rückenflosse abschneiden",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "In welcher Pfanne wird der Fisch knusprig?",
+   "o": [
+    {
+     "b": "kalt",
+     "t": "Fett noch kalt",
+     "n": "Im kalten Fett saugt sich der Teig voll und wird weich."
+    },
+    {
+     "b": "backen",
+     "t": "Fett heiß, es zischt",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Warum tastest du die Filets ab?",
+   "o": [
+    {
+     "t": "Ob sie schon warm sind",
+     "n": "Sie sind noch roh, es geht um etwas anderes."
+    },
+    {
+     "t": "Ob noch Gräten darin sind",
+     "r": 1
+    },
+    {
+     "t": "Ob sie genug Salz haben",
+     "n": "Salz kann man nicht fühlen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass das Öl heiß genug ist?",
+  "o": [
+   {
+    "t": "Ein Tropfen Teig zischt sofort"
+   },
+   {
+    "t": "Es qualmt stark",
+    "n": "Dann ist es schon viel zu heiß."
+   },
+   {
+    "t": "Der Teig sinkt still zu Boden",
+    "n": "Dann ist es noch zu kalt."
+   }
+  ]
+ }
+}

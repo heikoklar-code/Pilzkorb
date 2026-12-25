@@ -1,0 +1,167 @@
+{
+ "name": "Zwetschgenkuchen",
+ "dauer": "Etwa 2 Stunden · für ein Blech",
+ "oma": "Dicht an dicht, wie die Leute in der Kirche an Weihnachten.",
+ "lob": "Dafür kommt sogar der Nachbar zum Kaffee.",
+ "bereit": {
+  "zutaten": "Zwetschgen, Mehl, Hefe, Milch, Butter, Zucker, Zimt",
+  "geraete": "Messer, Brett, Schüssel, Tuch, Nudelholz, Backblech"
+ },
+ "bilder": {
+  "fertig": "zwetschgenkuchen",
+  "bereit": "k4_zwetschge_bereit",
+  "kneten": "k4_zwetschge_kneten",
+  "gehen": "k4_zwetschge_gehen",
+  "rollen": "k4_zwetschge_rollen",
+  "belegen": "k4_zwetschge_belegen",
+  "streuen": "k4_zwetschge_streuen",
+  "luecken": "k4_zwetschge_luecken"
+ },
+ "schritte": [
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Hefeteig wird geknetet"
+   ],
+   "t": "Aus Mehl, Hefe, lauwarmer Milch, Butter und Zucker einen Teig kneten.",
+   "m": "Der Teig ist glatt und löst sich von der Schüssel.",
+   "w": "Die Milch nur lauwarm, sonst rührt sich die Hefe nicht mehr.",
+   "hg": [
+    "hefeteig"
+   ]
+  },
+  {
+   "b": [
+    "gehen"
+   ],
+   "was": [
+    "Teig ist aufgegangen"
+   ],
+   "t": "Zugedeckt gehen lassen, bis er sich etwa verdoppelt hat.",
+   "m": "Er ist doppelt so groß und fühlt sich luftig an.",
+   "w": "Nach etwa einer Stunde schau nach, nicht alle fünf Minuten."
+  },
+  {
+   "b": [
+    "rollen"
+   ],
+   "was": [
+    "Teig wird auf dem Blech ausgerollt"
+   ],
+   "t": "Auf das gefettete Blech ausrollen.",
+   "m": "Der Teig ist überall gleich dick.",
+   "w": "Zieht er sich zurück, lass ihn kurz ruhen."
+  },
+  {
+   "b": [
+    "belegen"
+   ],
+   "was": [
+    "Zwetschgen werden dicht aufgesetzt"
+   ],
+   "t": "Die Zwetschgen entsteinen, ansehen und dicht darauf setzen.",
+   "m": "Vom Teig ist kaum noch etwas zu sehen.",
+   "w": "Dicht an dicht, denn beim Backen schrumpfen sie.",
+   "a": "Jede Zwetschge aufschneiden: faule Stellen und Maden raus. Kerne ganz entfernen.",
+   "hg": [
+    "zwetschge"
+   ]
+  },
+  {
+   "b": [
+    "streuen"
+   ],
+   "was": [
+    "Zimtzucker wird auf den Kuchen gestreut"
+   ],
+   "t": "Bei 200 Grad etwa 30 bis 40 Minuten backen und mit Zimtzucker bestreuen.",
+   "m": "Der Teigrand ist goldbraun, die Früchte sind weich.",
+   "w": "Zucker erst danach, so zieht der Kuchen weniger Saft.",
+   "a": "Das Blech ist heiß und schwer.",
+   "hg": [
+    "backofen"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Zwetschgen",
+  "Mehl",
+  "Hefe",
+  "Milch",
+  "Butter",
+  "Zucker",
+  "Zimt"
+ ],
+ "falsch": [
+  "Knoblauch",
+  "Essig",
+  "Kartoffeln mit Schale"
+ ],
+ "fragen": [
+  {
+   "f": "Der Teig liegt auf dem Blech. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Zimtzucker",
+     "n": "Der kommt erst nach dem Backen.",
+     "b": "streuen"
+    },
+    {
+     "t": "die Zwetschgen",
+     "r": 1,
+     "b": "belegen"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Kuchen ist richtig belegt?",
+   "o": [
+    {
+     "t": "dieser",
+     "n": "Zu große Lücken, der Teig wird trocken.",
+     "b": "luecken"
+    },
+    {
+     "t": "dieser",
+     "r": 1,
+     "b": "streuen"
+    }
+   ]
+  },
+  {
+   "f": "Was tust du mit jeder Zwetschge?",
+   "o": [
+    {
+     "t": "aufschneiden, ansehen, entsteinen",
+     "r": 1
+    },
+    {
+     "t": "ganz aufsetzen",
+     "n": "Dann beißt jemand auf den Stein."
+    },
+    {
+     "t": "kochen",
+     "n": "Sie garen im Ofen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum setzt du die Früchte so dicht?",
+  "o": [
+   {
+    "t": "Sie schrumpfen beim Backen"
+   },
+   {
+    "t": "Damit der Teig nicht aufgeht",
+    "n": "Er darf ruhig aufgehen."
+   },
+   {
+    "t": "Damit der Kuchen kalt bleibt",
+    "n": "Im Ofen bleibt nichts kalt."
+   }
+  ]
+ }
+}

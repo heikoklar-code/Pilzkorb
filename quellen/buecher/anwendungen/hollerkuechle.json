@@ -1,0 +1,158 @@
+{
+ "name": "Hollerküchle",
+ "dauer": "Etwa 45 Minuten · für zwei",
+ "oma": "Die Dolden nicht waschen, nur ausschütteln. Sonst ist der ganze Duft fort.",
+ "lob": "So haben sie bei meiner Mutter geschmeckt.",
+ "bereit": {
+  "zutaten": "Holunderblütendolden, Mehl, Milch, Eier, Salz, Fett zum Ausbacken, Puderzucker",
+  "geraete": "Schüssel, Schneebesen, hohe Pfanne mit Deckel, Gabel, Küchenpapier, Schere, Sieb"
+ },
+ "bilder": {
+  "fertig": "hollerkuechle",
+  "bereit": "k3_hollerkuechle_bereit",
+  "schuetteln": "k3_hollerkuechle_schuetteln",
+  "teig": "k3_hollerkuechle_teig",
+  "tauchen": "k3_hollerkuechle_tauchen",
+  "backen": "k3_hollerkuechle_backen",
+  "schneiden": "k3_hollerkuechle_schneiden"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schuetteln"
+   ],
+   "was": [
+    "Dolde wird ausgeschüttelt"
+   ],
+   "t": "Die Dolden ausschütteln, nicht waschen.",
+   "m": "Keine Käfer mehr, der gelbe Blütenstaub ist noch dran.",
+   "w": "Pflück an einem trockenen, sonnigen Tag.",
+   "a": "Sicher sein, dass es Holunder ist: Zwerg-Holunder ist giftig."
+  },
+  {
+   "b": [
+    "teig"
+   ],
+   "was": [
+    "dünner Teig wird gerührt"
+   ],
+   "t": "Aus Mehl, Milch, Eiern und Salz einen dünnen Teig anrühren.",
+   "m": "Er läuft glatt und ohne Klumpen vom Löffel.",
+   "w": "Ist er zu dick, sieht man die Blüten nicht mehr.",
+   "hg": [
+    "teig_ruehren"
+   ]
+  },
+  {
+   "b": [
+    "tauchen"
+   ],
+   "was": [
+    "Dolde wird in den Teig getaucht"
+   ],
+   "t": "Die Dolden am Stiel in den Teig tauchen.",
+   "m": "Die Blüten sind dünn überzogen.",
+   "w": "Lass den Teig kurz abtropfen."
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Küchle backt im heißen Fett"
+   ],
+   "t": "Mit den Blüten nach unten in heißes Fett halten und goldgelb ausbacken.",
+   "m": "Der Teig ist goldgelb und fest.",
+   "w": "Am Holzlöffel steigen Bläschen auf, dann ist das Fett heiß genug.",
+   "a": "Heißes Fett spritzt. Brennt es, Deckel drauf und nie Wasser hinein.",
+   "hg": [
+    "ausbacken",
+    "fettbrand"
+   ]
+  },
+  {
+   "b": [
+    "schneiden"
+   ],
+   "was": [
+    "Stiele werden abgeschnitten"
+   ],
+   "t": "Die Stiele abschneiden und die Küchle mit Puderzucker bestreuen.",
+   "m": "Nur Blüten und Teig liegen auf dem Teller.",
+   "w": "Die dicken Stiele isst man nicht mit."
+  }
+ ],
+ "zutaten": [
+  "Holunderblütendolden",
+  "Mehl",
+  "Milch",
+  "Eier",
+  "Salz",
+  "Fett zum Ausbacken",
+  "Puderzucker"
+ ],
+ "falsch": [
+  "grüne Beeren",
+  "Blätter vom Holunder",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Dolden sind gepflückt. Was tust du?",
+   "o": [
+    {
+     "t": "vorsichtig ausschütteln",
+     "r": 1,
+     "b": "schuetteln"
+    },
+    {
+     "t": "unter fließendem Wasser waschen",
+     "n": "Dann ist der Duft weg."
+    }
+   ]
+  },
+  {
+   "f": "Wie soll der Teig sein?",
+   "o": [
+    {
+     "t": "dünn und glatt",
+     "r": 1,
+     "b": "teig"
+    },
+    {
+     "t": "fest wie Brotteig",
+     "n": "Damit kann man keine Blüten umhüllen."
+    }
+   ]
+  },
+  {
+   "f": "Was kommt vom Holunder nicht mit auf den Teller?",
+   "o": [
+    {
+     "t": "die dicken Stiele, Blätter und unreife Beeren",
+     "r": 1
+    },
+    {
+     "t": "die Blüten",
+     "n": "Die Blüten sind gerade das Gute."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie prüfst du, ob das Fett heiß genug ist?",
+  "o": [
+   {
+    "t": "Am Holzlöffel steigen Bläschen auf"
+   },
+   {
+    "t": "Ein Tropfen Wasser hinein",
+    "n": "Nie Wasser ins heiße Fett, es spritzt gefährlich."
+   },
+   {
+    "t": "Mit dem Finger",
+    "n": "Du verbrennst dich schwer."
+   }
+  ]
+ }
+}

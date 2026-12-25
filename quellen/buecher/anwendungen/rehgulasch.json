@@ -1,0 +1,172 @@
+{
+ "name": "Rehgulasch",
+ "dauer": "Etwa 2 Stunden · für die Familie",
+ "oma": "Wild isst man nie halb roh. Lieber eine Viertelstunde länger im Topf.",
+ "lob": "Ein Festessen. So schmeckt der Wald im Herbst.",
+ "bereit": {
+  "zutaten": "Rehfleisch, Zwiebel, Fett, Mehl, Wacholderbeeren, Lorbeer, Brühe, Salz, Pilze, Preiselbeeren",
+  "geraete": "kleines scharfes Messer, Brett, Schmortopf mit Deckel, Holzlöffel, Pfanne"
+ },
+ "bilder": {
+  "fertig": "rehgulasch_preiselbeeren",
+  "bereit": "k5_rehgulasch_bereit",
+  "zuschneiden": "k5_rehgulasch_zuschneiden",
+  "anbraten": "k5_rehgulasch_anbraten",
+  "bestaeuben": "k5_rehgulasch_bestaeuben",
+  "gewuerze": "k5_rehgulasch_gewuerze",
+  "anrichten": "k5_rehgulasch_anrichten",
+  "halbroh": "k5_rehgulasch_halbroh"
+ },
+ "schritte": [
+  {
+   "b": [
+    "zuschneiden"
+   ],
+   "was": [
+    "Häutchen werden entfernt"
+   ],
+   "t": "Das Fleisch sauber zuschneiden und würfeln.",
+   "m": "Keine silbrigen Häute mehr.",
+   "w": "Die Häute werden beim Kochen zäh. Also weg damit.",
+   "a": "Messer immer von den Fingern weg führen.",
+   "hg": [
+    "fleisch_parieren",
+    "fleisch_wuerfeln"
+   ]
+  },
+  {
+   "b": [
+    "anbraten"
+   ],
+   "was": [
+    "Würfel bräunen im Topf"
+   ],
+   "t": "In Portionen kräftig anbraten.",
+   "m": "Die Würfel sind rundum dunkelbraun.",
+   "w": "Eine Handvoll nach der anderen.",
+   "hg": [
+    "anbraten"
+   ]
+  },
+  {
+   "b": [
+    "bestaeuben"
+   ],
+   "was": [
+    "Mehl wird darübergestäubt"
+   ],
+   "t": "Zwiebel mitbraten und mit Mehl bestäuben.",
+   "m": "Das Mehl ist nicht mehr zu sehen.",
+   "w": "Das Mehl bindet nachher die Soße.",
+   "hg": [
+    "mehlbinden"
+   ]
+  },
+  {
+   "b": [
+    "gewuerze"
+   ],
+   "was": [
+    "Brühe und Gewürze kommen dazu"
+   ],
+   "t": "Brühe und Gewürze dazu und zugedeckt weich schmoren, etwa 1½ Stunden.",
+   "m": "Die Gabel geht leicht hinein.",
+   "w": "Wacholder sparsam, der ist kräftig.",
+   "a": "Wacholderbeeren nur gekauft oder sicher bestimmt. Der giftige Sadebaum sieht ähnlich aus."
+  },
+  {
+   "b": [
+    "anrichten"
+   ],
+   "was": [
+    "Teller mit Pilzen und Preiselbeeren"
+   ],
+   "t": "Pilze anbraten, dazugeben und mit Preiselbeeren anrichten.",
+   "m": "Die Pilze sind goldbraun und durch.",
+   "w": "Die Preiselbeeren obendrauf, nicht mitkochen.",
+   "a": "Nur Pilze nehmen, die eine Pilzberatung geprüft hat."
+  }
+ ],
+ "zutaten": [
+  "Rehfleisch",
+  "Zwiebel",
+  "Fett",
+  "Mehl",
+  "Wacholderbeeren",
+  "Lorbeer",
+  "Brühe",
+  "Salz",
+  "Pilze",
+  "Preiselbeeren"
+ ],
+ "falsch": [
+  "Zitroneneis",
+  "Zucker pfundweise",
+  "Kakaopulver"
+ ],
+ "fragen": [
+  {
+   "f": "Das Fleisch ist angebraten. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Brühe und Gewürze",
+     "n": "Noch nicht. Erst Zwiebel und noch etwas Weißes.",
+     "b": "gewuerze"
+    },
+    {
+     "t": "Zwiebel und Mehl",
+     "r": 1,
+     "b": "bestaeuben"
+    }
+   ]
+  },
+  {
+   "f": "Welches Stück darfst du essen?",
+   "o": [
+    {
+     "t": "innen noch rot",
+     "n": "Wild isst man nie halb roh. Weiterschmoren.",
+     "b": "halbroh"
+    },
+    {
+     "t": "durch und weich",
+     "r": 1,
+     "b": "anrichten"
+    }
+   ]
+  },
+  {
+   "f": "Warum entfernst du die Häutchen?",
+   "o": [
+    {
+     "t": "Weil sie giftig sind",
+     "n": "Giftig sind sie nicht."
+    },
+    {
+     "t": "Weil sie zäh werden",
+     "r": 1
+    },
+    {
+     "t": "Damit es röter aussieht",
+     "n": "Darum geht es nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass das Rehgulasch fertig ist?",
+  "o": [
+   {
+    "t": "Weich und durch, die Gabel geht leicht hinein"
+   },
+   {
+    "t": "Innen noch rosa",
+    "n": "Bei Wild ist das nicht fertig."
+   },
+   {
+    "t": "Die Soße ist braun",
+    "n": "Braun ist sie schon vom Anbraten."
+   }
+  ]
+ }
+}

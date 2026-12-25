@@ -1,0 +1,165 @@
+{
+ "name": "Kartoffelpuffer",
+ "dauer": "Etwa 40 Minuten · für zwei",
+ "oma": "Pass mit dem Fett auf, mein Schatz. Nie Wasser hinein, das spritzt wie verrückt.",
+ "lob": "Außen knusprig, innen weich. Besser geht es nicht.",
+ "bereit": {
+  "zutaten": "rohe Kartoffeln, Zwiebel, Ei, etwas Mehl, Salz, Öl zum Braten",
+  "geraete": "Reibe, Tuch, Schüssel, Löffel, Pfanne, Pfannenwender, Deckel, Teller"
+ },
+ "bilder": {
+  "fertig": "kartoffelpuffer",
+  "bereit": "k3_puffer_bereit",
+  "reiben": "k3_puffer_reiben",
+  "druecken": "k3_puffer_druecken",
+  "ruehren": "k3_puffer_ruehren",
+  "setzen": "k3_puffer_setzen",
+  "abtropfen": "k3_puffer_abtropfen",
+  "schwarz": "k3_puffer_schwarz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "reiben"
+   ],
+   "was": [
+    "Kartoffeln werden gerieben"
+   ],
+   "t": "Die geschälten Kartoffeln und die Zwiebel reiben.",
+   "m": "In der Schüssel liegen feine helle Fäden.",
+   "w": "Die Zwiebel hält die Kartoffeln hell.",
+   "a": "Vorsicht mit den Fingern. Grüne Stellen und Keime vorher großzügig entfernen.",
+   "hg": [
+    "kartoffel_schaelen",
+    "reiben"
+   ]
+  },
+  {
+   "b": [
+    "druecken"
+   ],
+   "was": [
+    "der Saft wird ausgedrückt"
+   ],
+   "t": "Die Masse im Tuch gut ausdrücken.",
+   "m": "Es tropft kaum noch.",
+   "w": "Je trockener, desto knuspriger.",
+   "hg": [
+    "reiben"
+   ]
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Ei und Mehl kommen dazu"
+   ],
+   "t": "Mit Ei, Mehl und Salz verrühren.",
+   "m": "Die Masse hält zusammen.",
+   "w": "Gleich backen, sie wird schnell wieder nass.",
+   "hg": [
+    "ei_aufschlagen"
+   ]
+  },
+  {
+   "b": [
+    "setzen"
+   ],
+   "was": [
+    "flache Häufchen im heißen Fett"
+   ],
+   "t": "Flache Häufchen ins heiße Fett setzen und auf beiden Seiten goldbraun braten.",
+   "m": "Die Ränder sind braun, dann erst wenden.",
+   "w": "Flach, sonst bleiben sie innen roh.",
+   "a": "Nie Wasser ins heiße Fett. Brennt das Fett, Deckel drauf und Herd aus.",
+   "hg": [
+    "fettbrand"
+   ]
+  },
+  {
+   "b": [
+    "abtropfen"
+   ],
+   "was": [
+    "Puffer tropfen auf dem Tuch ab"
+   ],
+   "t": "Auf einem Tuch abtropfen lassen und heiß essen.",
+   "m": "Sie sind goldbraun und knusprig.",
+   "w": "Goldgelb ist gut, dunkelbraun schon zu viel."
+  }
+ ],
+ "zutaten": [
+  "rohe Kartoffeln",
+  "Zwiebel",
+  "Ei",
+  "etwas Mehl",
+  "Salz",
+  "Öl zum Braten"
+ ],
+ "falsch": [
+  "Wasser ins heiße Fett",
+  "Kakao",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Was machst du mit der geriebenen Masse?",
+   "o": [
+    {
+     "t": "noch Wasser zugeben",
+     "n": "Dann zerfallen die Puffer und es spritzt."
+    },
+    {
+     "t": "gut ausdrücken",
+     "r": 1,
+     "b": "druecken"
+    }
+   ]
+  },
+  {
+   "f": "Wie formst du die Puffer?",
+   "o": [
+    {
+     "t": "flach",
+     "r": 1,
+     "b": "setzen"
+    },
+    {
+     "t": "dick und hoch",
+     "n": "Außen schwarz, innen roh.",
+     "b": "schwarz"
+    }
+   ]
+  },
+  {
+   "f": "Das Fett in der Pfanne brennt. Was tust du?",
+   "o": [
+    {
+     "t": "Wasser hineingießen",
+     "n": "Niemals. Das gibt eine große Stichflamme."
+    },
+    {
+     "t": "Deckel drauf, Herd aus",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Womit löschst du brennendes Fett?",
+  "o": [
+   {
+    "t": "Mit dem Deckel"
+   },
+   {
+    "t": "Mit Wasser",
+    "n": "Wasser macht eine Stichflamme."
+   },
+   {
+    "t": "Mit Mehl",
+    "n": "Mehl kann selbst brennen."
+   }
+  ]
+ }
+}

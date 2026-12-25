@@ -1,0 +1,162 @@
+{
+ "name": "Apfelmus",
+ "dauer": "Etwa 30 Minuten · für vier Personen",
+ "oma": "Fallobst ist dafür gerade recht. Die braunen Stellen schneidest du weg.",
+ "lob": "Nichts verschwendet und alles lecker.",
+ "bereit": {
+  "zutaten": "Äpfel, Wasser, Zucker, Zimt",
+  "geraete": "Topf mit Deckel, Messer, Brett, Stampfer, Löffel"
+ },
+ "bilder": {
+  "fertig": "apfelmus",
+  "bereit": "k2_apfelmus_bereit",
+  "vierteln": "k2_apfelmus_vierteln",
+  "kerne": "k2_apfelmus_kerne",
+  "duensten": "k2_apfelmus_duensten",
+  "stampfen": "k2_apfelmus_stampfen",
+  "wuerzen": "k2_apfelmus_wuerzen",
+  "braun": "k2_apfelmus_braun"
+ },
+ "schritte": [
+  {
+   "b": [
+    "vierteln"
+   ],
+   "was": [
+    "Äpfel werden gewaschen und geviertelt"
+   ],
+   "t": "Die Äpfel waschen, braune Stellen wegschneiden und vierteln.",
+   "m": "Nur helles, festes Fruchtfleisch bleibt.",
+   "w": "Faule und schimmelige Äpfel gehören nicht in den Topf.",
+   "a": "Schneide vom Finger weg.",
+   "hg": [
+    "apfel"
+   ]
+  },
+  {
+   "b": [
+    "kerne"
+   ],
+   "was": [
+    "Kerngehäuse wird herausgeschnitten"
+   ],
+   "t": "Das Kerngehäuse herausschneiden.",
+   "m": "Keine Kerne und keine harten Häutchen mehr.",
+   "w": "Ein keilförmiger Schnitt genügt."
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Apfelstücke dünsten im Topf, Deckel daneben"
+   ],
+   "t": "Mit wenig Wasser zugedeckt weich dünsten.",
+   "m": "Die Stücke zerfallen, wenn du mit der Gabel hineinstichst.",
+   "w": "Nur ein Schluck Wasser, die Äpfel geben selbst Saft.",
+   "a": "Beim Deckelheben kommt heißer Dampf.",
+   "hg": [
+    "duensten"
+   ]
+  },
+  {
+   "b": [
+    "stampfen"
+   ],
+   "was": [
+    "Äpfel werden zerstampft"
+   ],
+   "t": "Alles zerstampfen.",
+   "m": "Ein weiches Mus ohne große Stücke.",
+   "w": "Ein paar Stückchen dürfen bleiben.",
+   "hg": [
+    "stampfen"
+   ]
+  },
+  {
+   "b": [
+    "wuerzen"
+   ],
+   "was": [
+    "Zucker und Zimt kommen ans Mus"
+   ],
+   "t": "Mit Zucker und Zimt abschmecken.",
+   "m": "Süß genug, aber noch nach Apfel.",
+   "w": "Erst probieren, dann zuckern.",
+   "a": "Beim Probieren pusten."
+  }
+ ],
+ "zutaten": [
+  "Äpfel",
+  "Wasser",
+  "Zucker",
+  "Zimt"
+ ],
+ "falsch": [
+  "Zwiebel",
+  "Hefe",
+  "Pfeffer"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Äpfel nimmst du?",
+   "o": [
+    {
+     "t": "diese",
+     "n": "Verschimmeltes kommt weg, ganz.",
+     "b": "braun"
+    },
+    {
+     "t": "Fallobst, braune Stellen weg",
+     "r": 1,
+     "b": "vierteln"
+    }
+   ]
+  },
+  {
+   "f": "Wie viel Wasser kommt dazu?",
+   "o": [
+    {
+     "t": "der Topf wird voll",
+     "n": "Dann wird es eine Suppe."
+    },
+    {
+     "t": "nur ein Schluck",
+     "r": 1,
+     "b": "duensten"
+    }
+   ]
+  },
+  {
+   "f": "Die Äpfel sind weich. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "zerstampfen",
+     "r": 1,
+     "b": "stampfen"
+    },
+    {
+     "t": "Kerne herausschneiden",
+     "n": "Das machst du vor dem Kochen.",
+     "b": "kerne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann ist wenig Wasser richtig?",
+  "o": [
+   {
+    "t": "Beim Dünsten, weil die Äpfel selbst Saft abgeben"
+   },
+   {
+    "t": "Nie, Äpfel müssen schwimmen",
+    "n": "Dann wird das Mus wässrig."
+   },
+   {
+    "t": "Nur im Winter",
+    "n": "Das hat mit der Jahreszeit nichts zu tun."
+   }
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "name": "Kräuterbrot",
+ "dauer": "Etwa 3 Stunden · für ein Brot",
+ "oma": "Kochendes Wasser bringt die Hefe um. Lauwarm, wie für ein Kind.",
+ "lob": "Das riecht bis in den Garten.",
+ "bereit": {
+  "zutaten": "Weizenmehl, Hefe, lauwarmes Wasser, Salz, etwas Öl, Bärlauch",
+  "geraete": "große Schüssel, Tuch, Messer, Brett, Backblech"
+ },
+ "bilder": {
+  "fertig": "kraeuterbrot",
+  "bereit": "k4_kbrotlaib_bereit",
+  "hefe": "k4_kbrotlaib_hefe",
+  "kneten": "k4_kbrotlaib_kneten",
+  "gehen": "k4_kbrotlaib_gehen",
+  "formen": "k4_kbrotlaib_formen",
+  "backen": "k4_kbrotlaib_backen",
+  "flach": "k4_kbrotlaib_flach"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hefe"
+   ],
+   "was": [
+    "Hefe wird im Wasser verrührt"
+   ],
+   "t": "Die Hefe in lauwarmem Wasser auflösen.",
+   "m": "Das Wasser fühlt sich am Finger angenehm an, nicht heiß. Die Hefe ist ganz verrührt.",
+   "w": "Kochendes Wasser bringt die Hefe um. Lauwarm, wie für ein Kind."
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig wird lange geknetet"
+   ],
+   "t": "Mit Mehl, Salz und Öl etwa 10 Minuten kneten.",
+   "m": "Der Teig ist glatt, dehnbar und löst sich von den Händen.",
+   "w": "Salz gib ans Mehl, nicht pur auf die Hefe.",
+   "hg": [
+    "hefeteig"
+   ]
+  },
+  {
+   "b": [
+    "gehen"
+   ],
+   "was": [
+    "Teig ist aufgegangen"
+   ],
+   "t": "Zugedeckt gehen lassen, bis sich der Teig verdoppelt, etwa eine Stunde.",
+   "m": "Er ist doppelt so groß, ein Fingerdruck federt langsam zurück.",
+   "w": "Stell ihn warm und ohne Zugluft."
+  },
+  {
+   "b": [
+    "formen"
+   ],
+   "was": [
+    "Bärlauch wird eingeknetet, Laib geformt"
+   ],
+   "t": "Den gehackten Bärlauch unterkneten und einen Laib formen.",
+   "m": "Das Grün ist gleichmäßig verteilt.",
+   "w": "Jedes Blatt einzeln ansehen, ehe es unters Messer kommt.",
+   "a": "Bärlauch kann man mit Maiglöckchen und Herbstzeitlose verwechseln, beide sind sehr giftig. Nur sammeln, was du sicher kennst.",
+   "hg": [
+    "kraeuter_hacken",
+    "laib"
+   ]
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Goldbraunes Brot auf dem Blech"
+   ],
+   "t": "Noch einmal etwa 30 Minuten gehen lassen, dann bei 220 Grad etwa 10 Minuten und bei 200 Grad etwa 30 Minuten backen.",
+   "m": "Die Kruste ist goldbraun, unten klingt es hohl.",
+   "w": "Geduld beim zweiten Gehen macht die Krume locker.",
+   "a": "Blech und Ofen sind heiß.",
+   "hg": [
+    "brot_klopfen"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Weizenmehl",
+  "Hefe",
+  "lauwarmes Wasser",
+  "Salz",
+  "etwas Öl",
+  "Bärlauch"
+ ],
+ "falsch": [
+  "kochendes Wasser",
+  "Senf",
+  "Kakao"
+ ],
+ "fragen": [
+  {
+   "f": "Der Teig ist geknetet. Was braucht er jetzt?",
+   "o": [
+    {
+     "t": "sofort den Ofen",
+     "n": "Ohne Gehzeit wird er fest.",
+     "b": "backen"
+    },
+    {
+     "t": "Zeit zum Gehen",
+     "r": 1,
+     "b": "gehen"
+    }
+   ]
+  },
+  {
+   "f": "Welches Brot hat lebendige Hefe bekommen?",
+   "o": [
+    {
+     "t": "dieses",
+     "r": 1,
+     "b": "backen"
+    },
+    {
+     "t": "dieses",
+     "n": "Zu heißes Wasser oder keine Gehzeit: es bleibt flach und speckig.",
+     "b": "flach"
+    }
+   ]
+  },
+  {
+   "f": "Wie warm ist das Wasser für die Hefe?",
+   "o": [
+    {
+     "t": "kochend",
+     "n": "Dann ist die Hefe tot."
+    },
+    {
+     "t": "eiskalt, damit es schnell geht",
+     "n": "Kalt geht die Hefe nur sehr langsam."
+    },
+    {
+     "t": "lauwarm",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du, dass der Teig genug gegangen ist?",
+  "o": [
+   {
+    "t": "Er ist etwa doppelt so groß"
+   },
+   {
+    "t": "Er ist eingefallen",
+    "n": "Dann stand er zu lange."
+   },
+   {
+    "t": "Er hat eine harte Haut",
+    "n": "Dann war er nicht zugedeckt."
+   }
+  ]
+ }
+}

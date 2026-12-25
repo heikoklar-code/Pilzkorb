@@ -1,0 +1,160 @@
+{
+ "name": "Rote Waldgrütze",
+ "dauer": "Etwa 20 Minuten und Zeit zum Kühlen · für vier Personen",
+ "oma": "Stärke immer kalt anrühren, sonst hast du Klümpchen wie Murmeln.",
+ "lob": "So glatt habe ich sie auch nicht immer hinbekommen.",
+ "bereit": {
+  "zutaten": "Himbeeren, Walderdbeeren, Kirschsaft, Zucker, Speisestärke",
+  "geraete": "Topf, Sieb, Tasse, Schneebesen, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "rote_gruetze",
+  "bereit": "k2_gruetze_bereit",
+  "verlesen": "k2_gruetze_verlesen",
+  "aufkochen": "k2_gruetze_aufkochen",
+  "staerke": "k2_gruetze_staerke",
+  "einruehren": "k2_gruetze_einruehren",
+  "heben": "k2_gruetze_heben",
+  "klumpen": "k2_gruetze_klumpen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Beeren werden vorsichtig verlesen"
+   ],
+   "t": "Die Beeren vorsichtig verlesen und waschen.",
+   "m": "Keine Stiele, keine matschigen Beeren.",
+   "w": "Weiche Beeren drückst du sonst schon vorher kaputt.",
+   "hg": [
+    "beeren_waschen"
+   ]
+  },
+  {
+   "b": [
+    "aufkochen"
+   ],
+   "was": [
+    "Kirschsaft mit Zucker kocht im Topf"
+   ],
+   "t": "Kirschsaft und Zucker aufkochen.",
+   "m": "Der Saft sprudelt, der Zucker ist verschwunden.",
+   "w": "Etwas Saft hebst du kalt auf, für die Stärke."
+  },
+  {
+   "b": [
+    "staerke"
+   ],
+   "was": [
+    "Stärke wird kalt angerührt"
+   ],
+   "t": "Die Stärke in einer Tasse mit etwas kaltem Saft glatt anrühren.",
+   "m": "Keine Klümpchen mehr in der Tasse.",
+   "w": "Kalt, mein Schatz, immer kalt.",
+   "hg": [
+    "staerke"
+   ]
+  },
+  {
+   "b": [
+    "einruehren"
+   ],
+   "was": [
+    "Stärke wird in den kochenden Saft gerührt"
+   ],
+   "t": "Die Stärke in den kochenden Saft rühren und einmal aufwallen lassen.",
+   "m": "Der Saft wird dick und klar.",
+   "w": "Dabei immer rühren.",
+   "a": "Die heiße Grütze blubbert und spritzt.",
+   "hg": [
+    "staerke"
+   ]
+  },
+  {
+   "b": [
+    "heben"
+   ],
+   "was": [
+    "Beeren werden untergehoben"
+   ],
+   "t": "Den Topf vom Herd nehmen, die Beeren unterheben und kühl stellen.",
+   "m": "Die Beeren liegen noch ganz in der dicken roten Grütze.",
+   "w": "Vorsichtig heben, nicht rühren."
+  }
+ ],
+ "zutaten": [
+  "Himbeeren",
+  "Walderdbeeren",
+  "Kirschsaft",
+  "Zucker",
+  "Speisestärke"
+ ],
+ "falsch": [
+  "Brühe",
+  "Zwiebel",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Wohin kommt die Stärke zuerst?",
+   "o": [
+    {
+     "t": "trocken in den heißen Saft",
+     "n": "Dann gibt es Klumpen.",
+     "b": "klumpen"
+    },
+    {
+     "t": "in kalten Saft in der Tasse",
+     "r": 1,
+     "b": "staerke"
+    }
+   ]
+  },
+  {
+   "f": "Der Saft mit Zucker ist heiß genug, wenn er",
+   "o": [
+    {
+     "t": "nur dampft",
+     "n": "Er muss richtig kochen."
+    },
+    {
+     "t": "sprudelnd kocht",
+     "r": 1,
+     "b": "aufkochen"
+    }
+   ]
+  },
+  {
+   "f": "Wann kommen die Beeren dazu?",
+   "o": [
+    {
+     "t": "am Anfang in den Saft",
+     "n": "Dann zerkochen sie."
+    },
+    {
+     "t": "am Ende, neben dem Herd",
+     "r": 1,
+     "b": "heben"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum rührst du die Stärke kalt an?",
+  "o": [
+   {
+    "t": "Damit es keine Klumpen gibt"
+   },
+   {
+    "t": "Damit die Grütze röter wird",
+    "n": "Die Farbe kommt vom Saft und den Beeren."
+   },
+   {
+    "t": "Damit sie süßer wird",
+    "n": "Süß macht der Zucker."
+   }
+  ]
+ }
+}

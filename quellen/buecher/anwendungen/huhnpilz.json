@@ -1,0 +1,171 @@
+{
+ "name": "Hähnchen in Pilzrahm",
+ "dauer": "Etwa 40 Minuten · für eine Person",
+ "oma": "Rosa gibt es beim Huhn nicht. Schneid ein Stück an und schau nach.",
+ "lob": "Saftig und durch. So mag ich mein Huhn.",
+ "bereit": {
+  "zutaten": "1 Stück Hähnchenfleisch, Pilze, Zwiebel, Butter, Sahne, Salz und Pfeffer",
+  "geraete": "scharfes Messer, zwei Bretter, schwere Pfanne, Deckel, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "haehnchen_pilzrahm",
+  "bereit": "k5_huhnpilz_bereit",
+  "putzen": "k5_huhnpilz_putzen",
+  "anbraten": "k5_huhnpilz_anbraten",
+  "pilze": "k5_huhnpilz_pilze",
+  "sahne": "k5_huhnpilz_sahne",
+  "gar": "k5_huhnpilz_gar",
+  "rosa": "k5_huhnpilz_rosa"
+ },
+ "schritte": [
+  {
+   "b": [
+    "putzen"
+   ],
+   "was": [
+    "Pilze werden geputzt und geschnitten"
+   ],
+   "t": "Die Pilze putzen und schneiden.",
+   "m": "Kein Sand und keine Nadeln mehr, die Scheiben sind fest und hell.",
+   "w": "Nimm ein Messer und einen Pinsel. Im Wasser saugen sich die Pilze voll.",
+   "a": "Nur Pilze nehmen, die eine Pilzberatung geprüft hat.",
+   "hg": [
+    "pilze_putzen",
+    "pilze_schneiden"
+   ]
+  },
+  {
+   "b": [
+    "anbraten"
+   ],
+   "was": [
+    "Fleischstücke bräunen in der Pfanne"
+   ],
+   "t": "Das Fleisch in Stücke schneiden und rundum anbraten.",
+   "m": "Die Stücke sind goldbraun und lösen sich vom Pfannenboden.",
+   "w": "Leg sie hinein und lass sie erst einmal in Ruhe.",
+   "a": "Rohes Huhn nicht abwaschen. Die Spritzer verteilen Keime. Brett, Messer und Hände danach heiß mit Spülmittel waschen.",
+   "hg": [
+    "fleisch_wuerfeln",
+    "anbraten"
+   ]
+  },
+  {
+   "b": [
+    "pilze"
+   ],
+   "was": [
+    "Pilze und Zwiebel werden mitgebraten"
+   ],
+   "t": "Zwiebel und Pilze dazugeben und mitbraten.",
+   "m": "Die Zwiebel ist glasig, die Pilze sind weich und leicht braun.",
+   "w": "Die Pilze geben Wasser ab. Warte, bis es verkocht ist."
+  },
+  {
+   "b": [
+    "sahne"
+   ],
+   "was": [
+    "Sahne wird angegossen"
+   ],
+   "t": "Mit Sahne ablöschen.",
+   "m": "Es zischt kurz, und die Soße wird cremig.",
+   "w": "Schabe das Braune vom Boden mit los. Da sitzt der Geschmack.",
+   "hg": [
+    "abloeschen"
+   ]
+  },
+  {
+   "b": [
+    "gar"
+   ],
+   "was": [
+    "ein Stück wird angeschnitten, innen weiß"
+   ],
+   "t": "Sanft schmoren, bis das Fleisch innen ganz weiß ist.",
+   "m": "Am dicksten Stück angeschnitten: innen weiß, der Saft klar, nichts rosa.",
+   "w": "Mit dem Thermometer sind es innen mindestens 70 Grad, zwei Minuten lang.",
+   "hg": [
+    "fleisch_gar"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Hähnchenfleisch",
+  "Pilze",
+  "Zwiebel",
+  "Butter",
+  "Sahne",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Zucker",
+  "Kakao",
+  "Marmelade"
+ ],
+ "fragen": [
+  {
+   "f": "Die Pilze sind geschnitten. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "Sahne angießen",
+     "n": "Noch nicht. Erst muss das Fleisch Farbe bekommen.",
+     "b": "sahne"
+    },
+    {
+     "t": "Fleisch anbraten",
+     "r": 1,
+     "b": "anbraten"
+    }
+   ]
+  },
+  {
+   "f": "Welches Stück darf auf den Teller?",
+   "o": [
+    {
+     "t": "innen rosa",
+     "n": "Rosa Huhn ist nicht gar. Es kann krank machen.",
+     "b": "rosa"
+    },
+    {
+     "t": "innen weiß",
+     "r": 1,
+     "b": "gar"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du nach dem Schneiden mit Brett und Messer?",
+   "o": [
+    {
+     "t": "Gleich die Zwiebel darauf schneiden",
+     "n": "So wandern die Keime vom rohen Huhn weiter."
+    },
+    {
+     "t": "Heiß mit Spülmittel waschen",
+     "r": 1
+    },
+    {
+     "t": "Nur kurz abwischen",
+     "n": "Das reicht nicht."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass das Huhn gar ist?",
+  "o": [
+   {
+    "t": "Innen weiß, der Saft ist klar"
+   },
+   {
+    "t": "Außen ist es braun",
+    "n": "Außen braun kann innen noch roh sein."
+   },
+   {
+    "t": "Die Soße kocht",
+    "n": "Das sagt nichts über das Fleisch."
+   }
+  ]
+ }
+}

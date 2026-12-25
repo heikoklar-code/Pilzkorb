@@ -1,0 +1,161 @@
+{
+ "name": "Walderdbeeren mit Waldmeister",
+ "dauer": "Etwa 30 Minuten, der Waldmeister welkt vorher ein paar Stunden · für vier Personen",
+ "oma": "Ein kleines Sträußchen genügt. Zu viel Waldmeister macht Kopfweh.",
+ "lob": "Das schmeckt nach Mai, ganz genau so.",
+ "bereit": {
+  "zutaten": "Walderdbeeren, Waldmeister, Wasser, Zucker, Zitronensaft",
+  "geraete": "kleiner Topf, Schüssel, Küchengarn, Löffel"
+ },
+ "bilder": {
+  "fertig": "erdbeeren_waldmeister",
+  "bereit": "k2_maibeeren_bereit",
+  "welken": "k2_maibeeren_welken",
+  "sirup": "k2_maibeeren_sirup",
+  "haengen": "k2_maibeeren_haengen",
+  "verlesen": "k2_maibeeren_verlesen",
+  "giessen": "k2_maibeeren_giessen",
+  "bund": "k2_maibeeren_bund"
+ },
+ "schritte": [
+  {
+   "b": [
+    "welken"
+   ],
+   "was": [
+    "kleines Sträußchen Waldmeister welkt auf einem Tuch"
+   ],
+   "t": "Ein kleines Sträußchen Waldmeister vor der Blüte pflücken und anwelken lassen.",
+   "m": "Die Blätter sind schlaff und fangen an zu duften.",
+   "w": "Drei bis fünf Stängel reichen für diese Schüssel.",
+   "a": "Nicht mehr nehmen, zu viel Waldmeister macht Kopfweh.",
+   "hg": [
+    "anwelken"
+   ]
+  },
+  {
+   "b": [
+    "sirup"
+   ],
+   "was": [
+    "Zuckerwasser kocht und kühlt ab"
+   ],
+   "t": "Zucker in Wasser aufkochen und abkühlen lassen.",
+   "m": "Der Sirup ist klar und nicht mehr heiß.",
+   "w": "Warte, bis er kalt ist.",
+   "a": "Kochendes Zuckerwasser ist sehr heiß.",
+   "hg": [
+    "sirup"
+   ]
+  },
+  {
+   "b": [
+    "haengen"
+   ],
+   "was": [
+    "Sträußchen hängt kurz im Sirup"
+   ],
+   "t": "Das Sträußchen kurz in den kalten Sirup hängen, etwa eine halbe Stunde, und wieder herausnehmen.",
+   "m": "Der Sirup duftet nach Waldmeister.",
+   "w": "Die Stielenden bleiben draußen, sonst wird es bitter."
+  },
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Walderdbeeren werden verlesen und gewaschen"
+   ],
+   "t": "Die Erdbeeren verlesen und gründlich waschen.",
+   "m": "Keine Kelche, keine matschigen Beeren.",
+   "w": "Waschen hilft, ganz sicher gegen den Fuchsbandwurm ist nur Kochen.",
+   "hg": [
+    "beeren_waschen"
+   ]
+  },
+  {
+   "b": [
+    "giessen"
+   ],
+   "was": [
+    "Sirup und Zitrone kommen über die Beeren"
+   ],
+   "t": "Sirup und Zitronensaft über die Beeren geben.",
+   "m": "Die Beeren glänzen im Saft.",
+   "w": "Nur so viel, dass sie baden und nicht ertrinken."
+  }
+ ],
+ "zutaten": [
+  "Walderdbeeren",
+  "Waldmeister",
+  "Wasser",
+  "Zucker",
+  "Zitronensaft"
+ ],
+ "falsch": [
+  "Salz",
+  "Mehl",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Welchen Waldmeister nimmst du?",
+   "o": [
+    {
+     "t": "diesen",
+     "n": "Zu viel und schon in Blüte.",
+     "b": "bund"
+    },
+    {
+     "t": "diesen",
+     "r": 1,
+     "b": "welken"
+    }
+   ]
+  },
+  {
+   "f": "Wie kommt der Geschmack in den Sirup?",
+   "o": [
+    {
+     "t": "stundenlang mitkochen",
+     "n": "Viel zu stark, das macht Kopfweh."
+    },
+    {
+     "t": "kurz hineinhängen",
+     "r": 1,
+     "b": "haengen"
+    }
+   ]
+  },
+  {
+   "f": "Wann hängst du das Sträußchen hinein?",
+   "o": [
+    {
+     "t": "in den abgekühlten Sirup",
+     "r": 1,
+     "b": "sirup"
+    },
+    {
+     "t": "in den kochenden Sirup",
+     "n": "Erst abkühlen lassen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum nur ein kleines Sträußchen?",
+  "o": [
+   {
+    "t": "Zu viel Waldmeister macht Kopfweh"
+   },
+   {
+    "t": "Weil er nicht schmeckt",
+    "n": "Er schmeckt sogar sehr stark."
+   },
+   {
+    "t": "Weil der Sirup sonst hart wird",
+    "n": "Hart wird davon nichts."
+   }
+  ]
+ }
+}

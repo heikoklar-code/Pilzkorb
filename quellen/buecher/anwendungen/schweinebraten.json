@@ -1,0 +1,172 @@
+{
+ "name": "Schweinebraten",
+ "dauer": "Etwa 2½ Stunden · für die Familie",
+ "oma": "Ein Braten will Ruhe, vor dem Aufschneiden genauso wie dein Opa nach dem Essen.",
+ "lob": "Saftig geblieben. Opa nimmt schon die zweite Scheibe.",
+ "bereit": {
+  "zutaten": "Schweinefleisch, Zwiebel, Suppengemüse, Kümmel, Wasser, Salz, Pfeffer, Bärlauch",
+  "geraete": "Brett, Messer, Bräter, Schöpflöffel, Backofen"
+ },
+ "bilder": {
+  "fertig": "schweinebraten_kraeuter",
+  "bereit": "k5_schweinebraten_bereit",
+  "einreiben": "k5_schweinebraten_einreiben",
+  "anbraten": "k5_schweinebraten_anbraten",
+  "bett": "k5_schweinebraten_bett",
+  "begiessen": "k5_schweinebraten_begiessen",
+  "aufschneiden": "k5_schweinebraten_aufschneiden",
+  "blass": "k5_schweinebraten_blass"
+ },
+ "schritte": [
+  {
+   "b": [
+    "einreiben"
+   ],
+   "was": [
+    "Fleisch wird eingerieben"
+   ],
+   "t": "Das Fleisch mit Salz, Pfeffer und Kümmel einreiben.",
+   "m": "Die Würze haftet rundum.",
+   "w": "Reib ruhig kräftig, auch an den Seiten.",
+   "hg": [
+    "einreiben"
+   ]
+  },
+  {
+   "b": [
+    "anbraten"
+   ],
+   "was": [
+    "Braten bräunt im Bräter"
+   ],
+   "t": "Rundum anbraten.",
+   "m": "Jede Seite ist goldbraun.",
+   "w": "Dreh ihn mit zwei Löffeln, nicht mit der Gabel hineinstechen.",
+   "a": "Fett spritzt. Vorsichtig wenden.",
+   "hg": [
+    "anbraten"
+   ]
+  },
+  {
+   "b": [
+    "bett"
+   ],
+   "was": [
+    "Braten liegt auf Gemüse"
+   ],
+   "t": "Gemüse und Zwiebel dazulegen und Wasser angießen.",
+   "m": "Der Boden ist bedeckt, der Braten liegt darüber.",
+   "w": "Aus dem Gemüse wird die Soße."
+  },
+  {
+   "b": [
+    "begiessen"
+   ],
+   "was": [
+    "Braten wird begossen"
+   ],
+   "t": "Etwa 2 Stunden bei 180 Grad im Ofen braten und ab und zu begießen.",
+   "m": "Er ist durch, wenn der Saft klar ist. Innen mindestens 70 Grad für zwei Minuten.",
+   "w": "Wird es unten trocken, gieß Wasser nach.",
+   "a": "Der Bräter ist sehr heiß. Trockene, dicke Topflappen nehmen.",
+   "hg": [
+    "begiessen",
+    "backofen"
+   ]
+  },
+  {
+   "b": [
+    "aufschneiden"
+   ],
+   "was": [
+    "Braten wird in Scheiben geschnitten"
+   ],
+   "t": "Kurz ruhen lassen, aufschneiden und die Soße mit gehacktem Bärlauch verfeinern.",
+   "m": "Beim Schneiden bleibt der Saft im Fleisch.",
+   "w": "Zehn Minuten Ruhe.",
+   "a": "Bärlauch nur nehmen, wenn du ihn sicher kennst. Maiglöckchen und Herbstzeitlose sehen ähnlich aus und sind giftig.",
+   "hg": [
+    "bratensosse"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Schweinefleisch",
+  "Zwiebel",
+  "Suppengemüse",
+  "Kümmel",
+  "Wasser",
+  "Salz und Pfeffer",
+  "Bärlauch"
+ ],
+ "falsch": [
+  "Zimt",
+  "Puderzucker",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Der Braten ist eingerieben. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "auf das Gemüse legen",
+     "n": "Erst braucht er rundum Farbe.",
+     "b": "bett"
+    },
+    {
+     "t": "rundum anbraten",
+     "r": 1,
+     "b": "anbraten"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Braten ist gut angebraten?",
+   "o": [
+    {
+     "t": "blass und grau",
+     "n": "Er hat noch keine Farbe. So fehlt der Geschmack.",
+     "b": "blass"
+    },
+    {
+     "t": "goldbraun",
+     "r": 1,
+     "b": "anbraten"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du vor dem Aufschneiden?",
+   "o": [
+    {
+     "t": "Sofort schneiden",
+     "n": "Dann läuft der Saft heraus."
+    },
+    {
+     "t": "Kurz ruhen lassen",
+     "r": 1
+    },
+    {
+     "t": "Mit kaltem Wasser abschrecken",
+     "n": "Das macht ihn nur kalt und nass."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass der Braten durch ist?",
+  "o": [
+   {
+    "t": "Der Saft ist klar, innen nichts roh"
+   },
+   {
+    "t": "Die Kruste ist dunkel",
+    "n": "Die Mitte kann noch roh sein."
+   },
+   {
+    "t": "Das Gemüse ist weich",
+    "n": "Das Gemüse ist viel früher weich."
+   }
+  ]
+ }
+}

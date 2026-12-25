@@ -1,0 +1,166 @@
+{
+ "name": "Parasol-Schnitzel",
+ "dauer": "Etwa 30 Minuten · für zwei",
+ "oma": "Nur die großen, aufgeschirmten mit verschiebbarem Ring. Die kleinen Schirmlinge bleiben stehen, unter denen sind sehr giftige.",
+ "lob": "Außen knusprig, innen saftig. Besser als jedes Wirtshaus.",
+ "bereit": {
+  "zutaten": "2 große Parasolhüte, Mehl, 1 bis 2 Eier, Semmelbrösel, Öl, Salz",
+  "geraete": "Bürste, 3 tiefe Teller, Gabel, Pfanne, Pfannenwender, Küchenpapier"
+ },
+ "bilder": {
+  "fertig": "parasol_schnitzel",
+  "bereit": "k3_parasolschnitzel_bereit",
+  "stiel": "k3_parasolschnitzel_stiel",
+  "mehl": "k3_parasolschnitzel_mehl",
+  "ei": "k3_parasolschnitzel_ei",
+  "broesel": "k3_parasolschnitzel_broesel",
+  "braten": "k3_parasolschnitzel_braten"
+ },
+ "schritte": [
+  {
+   "b": [
+    "stiel"
+   ],
+   "was": [
+    "Stiel wird aus dem Hut gedreht"
+   ],
+   "t": "Die Stiele herausdrehen und die Hüte vorsichtig abbürsten.",
+   "m": "Der Hut ist sauber und noch ganz.",
+   "w": "Lass jeden Pilz vorher von der Pilzberatung prüfen.",
+   "a": "Die zähen Stiele kommen nicht in die Pfanne.",
+   "hg": [
+    "parasol"
+   ]
+  },
+  {
+   "b": [
+    "mehl"
+   ],
+   "was": [
+    "Hut wird in Mehl gewendet"
+   ],
+   "t": "Den Hut in Mehl wenden.",
+   "m": "Er ist rundum dünn weiß.",
+   "w": "Das Mehl hält das Ei fest.",
+   "hg": [
+    "panieren"
+   ]
+  },
+  {
+   "b": [
+    "ei"
+   ],
+   "was": [
+    "Hut wird durch Ei gezogen"
+   ],
+   "t": "Durch das verquirlte Ei ziehen.",
+   "m": "Keine trockene Stelle ist mehr zu sehen.",
+   "w": "Lass das Ei kurz abtropfen.",
+   "a": "Nach dem rohen Ei die Hände waschen.",
+   "hg": [
+    "ei_aufschlagen"
+   ]
+  },
+  {
+   "b": [
+    "broesel"
+   ],
+   "was": [
+    "Hut wird in Bröseln gewendet"
+   ],
+   "t": "In den Bröseln wenden und sanft andrücken.",
+   "m": "Die Brösel sitzen überall und fallen nicht ab.",
+   "w": "Nicht fest quetschen, der Hut bricht leicht."
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Schnitzel brät goldbraun"
+   ],
+   "t": "In heißem Öl auf beiden Seiten gut durchbraten.",
+   "m": "Beide Seiten sind goldbraun, der Pilz ist auch in der Mitte weich.",
+   "w": "Mittlere Hitze, dann wird er gar, ohne zu verbrennen.",
+   "a": "Heißes Fett spritzt. Brennt es, Deckel drauf und nie Wasser hinein.",
+   "hg": [
+    "fettbrand"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Parasolhüte",
+  "Mehl",
+  "Ei",
+  "Semmelbrösel",
+  "Öl",
+  "Salz"
+ ],
+ "falsch": [
+  "Stiele roh dazu",
+  "Zucker",
+  "Milchschaum"
+ ],
+ "fragen": [
+  {
+   "f": "Welcher Pilz darf in den Korb?",
+   "o": [
+    {
+     "t": "der große, aufgeschirmte mit verschiebbarem Ring, von der Beratung geprüft",
+     "r": 1
+    },
+    {
+     "t": "der kleine Schirmling neben dem Weg",
+     "n": "Unter den kleinen Schirmlingen sind tödlich giftige."
+    }
+   ]
+  },
+  {
+   "f": "In welcher Reihenfolge wird paniert?",
+   "o": [
+    {
+     "t": "Mehl, Ei, Brösel",
+     "r": 1,
+     "b": "mehl"
+    },
+    {
+     "t": "Brösel, Ei, Mehl",
+     "n": "Dann hält die Panade nicht."
+    },
+    {
+     "t": "Ei, Brösel, Mehl",
+     "n": "Außen bliebe rohes Mehl."
+    }
+   ]
+  },
+  {
+   "f": "Das Fett in der Pfanne brennt. Was tust du?",
+   "o": [
+    {
+     "t": "Deckel drauf und Herd aus",
+     "r": 1
+    },
+    {
+     "t": "Wasser hineingießen",
+     "n": "Nie! Das gibt eine große Stichflamme."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann ist das Schnitzel fertig?",
+  "o": [
+   {
+    "t": "Wenn es goldbraun und ganz durchgebraten ist"
+   },
+   {
+    "t": "Wenn die Brösel gerade hell sind",
+    "n": "Dann ist der Pilz noch halb roh."
+   },
+   {
+    "t": "Wenn es schwarz wird",
+    "n": "Dann ist es verbrannt."
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "name": "Forelle blau",
+ "dauer": "Etwa 30 Minuten · für eine Person",
+ "oma": "Fass sie sanft an. Die glatte Haut macht sie beim Ziehen erst richtig blau.",
+ "lob": "Jetzt kannst du sie auch für uns kochen.",
+ "bereit": {
+  "zutaten": "1 Forelle, Wasser, Essig, Salz, Butter, Zitrone",
+  "geraete": "langer Topf, Schaumkelle, Messer, Brett, Löffel"
+ },
+ "bilder": {
+  "fertig": "forelle_blau",
+  "bereit": "k5_forelleblau_bereit",
+  "innen": "k5_forelleblau_innen",
+  "sud": "k5_forelleblau_sud2",
+  "rein": "k5_forelleblau_hineinlegen",
+  "ziehen": "k5_forelleblau_ziehenlassen",
+  "sprudeln": "k5_forelleblau_sprudeln",
+  "flosse": "k5_forelleblau_flosse",
+  "raus": "k5_forelleblau_ziehen",
+  "aus1": "h_ausnehmen_schnitt",
+  "aus2": "h_ausnehmen_innereien",
+  "aus3": "h_ausnehmen_niere"
+ },
+ "schritte": [
+  {
+   "b": [
+    "innen"
+   ],
+   "was": [
+    "Forelle innen waschen"
+   ],
+   "t": "Die Forelle ausnehmen und nur innen vorsichtig waschen.",
+   "m": "Innen ist alles sauber, außen ist die Haut noch glitschig.",
+   "w": "Reib die Haut nicht ab. Von ihr kommt das Blau.",
+   "a": "Die Gallenblase nicht verletzen, sonst schmeckt der Fisch bitter.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "sud"
+   ],
+   "was": [
+    "Essig kommt ins heiße Salzwasser"
+   ],
+   "t": "Salzwasser mit Essig erhitzen.",
+   "m": "Es dampft, und am Topfrand steigen die ersten Bläschen auf.",
+   "w": "Nimm so viel Wasser, dass der Fisch ganz darin liegt."
+  },
+  {
+   "b": [
+    "rein"
+   ],
+   "was": [
+    "Forelle gleitet in den Topf"
+   ],
+   "t": "Die Hitze zurücknehmen und die Forelle hineinlegen.",
+   "m": "Das Wasser sprudelt nicht mehr.",
+   "w": "So bleibt der Fisch ganz und saftig.",
+   "a": "Langsam hineingleiten lassen, heißes Wasser spritzt."
+  },
+  {
+   "b": [
+    "ziehen"
+   ],
+   "was": [
+    "ruhiges Wasser, nur kleine Bläschen"
+   ],
+   "t": "Ziehen lassen, nicht kochen. Eine kleine Forelle braucht etwa eine Viertelstunde.",
+   "m": "Das Wasser bewegt sich kaum.",
+   "w": "Sprudelndes Wasser zerreißt den zarten Fisch.",
+   "hg": [
+    "garziehen"
+   ]
+  },
+  {
+   "b": [
+    "flosse",
+    "raus"
+   ],
+   "was": [
+    "Rückenflosse wird gezupft",
+    "Forelle wird herausgehoben"
+   ],
+   "t": "Herausheben, wenn sich die Rückenflosse leicht zupfen lässt. Mit Butter und Zitrone anrichten.",
+   "m": "Die Flosse kommt ohne Kraft heraus, die Augen sind weiß.",
+   "w": "Geht die Flosse noch schwer, braucht der Fisch ein paar Minuten.",
+   "hg": [
+    "fisch_gar"
+   ]
+  }
+ ],
+ "handgriff": {
+  "name": "Ausnehmen",
+  "titel": "Forelle ausnehmen",
+  "bilder": [
+   [
+    "aus1",
+    "Am After ansetzen und flach bis zum Kopf aufschneiden."
+   ],
+   [
+    "aus2",
+    "Innereien und Kiemen fassen und herausziehen."
+   ],
+   [
+    "aus3",
+    "Den dunklen Streifen an der Gräte mit einem Löffel ausschaben."
+   ],
+   [
+    "innen",
+    "Innen mit kaltem Wasser ausspülen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Forelle",
+  "Wasser",
+  "Essig",
+  "Salz",
+  "Butter",
+  "Zitrone"
+ ],
+ "falsch": [
+  "Mehl",
+  "Backpulver",
+  "Honig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Forelle ist vorbereitet. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "rein",
+     "t": "Forelle in den Topf",
+     "n": "Noch nicht. Erst muss das Wasser mit Essig und Salz heiß sein."
+    },
+    {
+     "b": "sud",
+     "t": "Wasser mit Essig erhitzen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "In welchem Topf darf die Forelle liegen?",
+   "o": [
+    {
+     "b": "sprudeln",
+     "t": "sprudelnd kochend",
+     "n": "Hier kocht es. Die Haut reißt, und der Fisch zerfällt."
+    },
+    {
+     "b": "ziehen",
+     "t": "ruhig ziehend",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass sie gar ist?",
+   "o": [
+    {
+     "t": "Sie schwimmt oben",
+     "n": "Darauf kannst du dich nicht verlassen."
+    },
+    {
+     "t": "Die Rückenflosse lässt sich leicht zupfen",
+     "r": 1
+    },
+    {
+     "t": "Das Wasser ist trüb",
+     "n": "Trübes Wasser sagt nichts darüber."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann ist der Sud bereit für den Fisch?",
+  "o": [
+   {
+    "t": "Wenn er dampft und nicht mehr sprudelt"
+   },
+   {
+    "t": "Wenn er kräftig kocht",
+    "n": "Dann platzt die Haut."
+   },
+   {
+    "t": "Wenn er lauwarm ist",
+    "n": "Dann wird der Fisch nicht gar."
+   }
+  ]
+ }
+}

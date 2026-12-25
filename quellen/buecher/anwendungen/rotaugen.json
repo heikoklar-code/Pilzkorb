@@ -1,0 +1,157 @@
+{
+ "name": "Gebratene Rotaugen",
+ "dauer": "Etwa 40 Minuten · für zwei",
+ "oma": "Rotaugen haben viele Gräten. Langsam essen und dabei nicht schwatzen.",
+ "lob": "Kleiner Fisch, großer Genuss. Selbst gefangen schmeckt er doppelt.",
+ "bereit": {
+  "zutaten": "Rotaugen, Mehl, Butter, Zitrone, Salz",
+  "geraete": "Schuppmesser, Messer, Brett, Tuch, Teller, Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "rotaugen_gebraten",
+  "bereit": "k3_rotaugen_bereit",
+  "schuppen": "k3_rotaugen_schuppen",
+  "tupfen": "k3_rotaugen_tupfen",
+  "mehl": "k3_rotaugen_mehl",
+  "braten": "k3_rotaugen_braten",
+  "schwarz": "k3_rotaugen_schwarz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "schuppen"
+   ],
+   "was": [
+    "Schuppen gehen ab"
+   ],
+   "t": "Die Fische schuppen und ausnehmen.",
+   "m": "Die Haut ist glatt, wenn du vom Schwanz zum Kopf streichst.",
+   "w": "Unter Wasser fliegen die Schuppen nicht so weit.",
+   "a": "Die Gallenblase nicht verletzen, sonst wird es bitter."
+  },
+  {
+   "b": [
+    "tupfen"
+   ],
+   "was": [
+    "Fisch wird trocken getupft"
+   ],
+   "t": "Innen und außen waschen und trocken tupfen.",
+   "m": "Die Haut klebt nicht mehr nass an den Fingern.",
+   "w": "Nasser Fisch spritzt und wird nicht knusprig.",
+   "a": "Messer, Brett und Hände danach heiß abwaschen."
+  },
+  {
+   "b": [
+    "mehl"
+   ],
+   "was": [
+    "Fisch wird in Mehl gewendet"
+   ],
+   "t": "Salzen und in Mehl wenden.",
+   "m": "Eine dünne Schicht rundum.",
+   "w": "Abklopfen, sonst verbrennt das lose Mehl.",
+   "hg": [
+    "panieren"
+   ]
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "die Rotaugen braten in Butter"
+   ],
+   "t": "In Butter bei mittlerer Hitze auf beiden Seiten braten.",
+   "m": "Die Haut ist goldbraun, das Fleisch innen weiß und löst sich von der Gräte.",
+   "w": "Nur einmal wenden.",
+   "a": "Ganz durchbraten, Süßwasserfisch nie halb roh essen.",
+   "hg": [
+    "fisch_gar"
+   ]
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "fertig mit Zitrone angerichtet"
+   ],
+   "t": "Mit Zitrone servieren und auf die Gräten achten.",
+   "m": "Die Haut knuspert.",
+   "w": "Ein Stück Brot dazu, falls doch eine Gräte hängt."
+  }
+ ],
+ "zutaten": [
+  "Rotaugen",
+  "Mehl",
+  "Butter",
+  "Zitrone",
+  "Salz"
+ ],
+ "falsch": [
+  "Zucker",
+  "Sahnequark als Panade",
+  "Kakao"
+ ],
+ "fragen": [
+  {
+   "f": "In welche Richtung schuppst du?",
+   "o": [
+    {
+     "t": "vom Kopf zum Schwanz",
+     "n": "So bleiben die Schuppen liegen."
+    },
+    {
+     "t": "vom Schwanz zum Kopf",
+     "r": 1,
+     "b": "schuppen"
+    }
+   ]
+  },
+  {
+   "f": "Wie heiß brätst du?",
+   "o": [
+    {
+     "t": "mittlere Hitze",
+     "r": 1,
+     "b": "braten"
+    },
+    {
+     "t": "größte Hitze",
+     "n": "Außen schwarz, innen noch roh.",
+     "b": "schwarz"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass er gar ist?",
+   "o": [
+    {
+     "t": "Die Haut ist nur warm",
+     "n": "Innen ist er dann noch roh."
+    },
+    {
+     "t": "Das Fleisch ist weiß und löst sich von der Gräte",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Worauf achtest du beim Essen von Rotaugen?",
+  "o": [
+   {
+    "t": "Auf die vielen Gräten"
+   },
+   {
+    "t": "Auf Kerne",
+    "n": "Ein Fisch hat keine Kerne."
+   },
+   {
+    "t": "Auf gar nichts",
+    "n": "Die feinen Gräten können im Hals stecken."
+   }
+  ]
+ }
+}

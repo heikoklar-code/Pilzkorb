@@ -1,0 +1,170 @@
+{
+ "name": "Rindergulasch mit Pilzen",
+ "dauer": "Etwa 2½ Stunden · für die Familie",
+ "oma": "Nicht alles auf einmal in den Topf. Sonst kocht das Fleisch, statt zu braten.",
+ "lob": "Butterzart. Das Warten hat sich gelohnt.",
+ "bereit": {
+  "zutaten": "Rindfleisch, viele Zwiebeln, Fett, Paprikapulver, Wasser, Salz, Pfifferlinge",
+  "geraete": "scharfes Messer, Brett, Schmortopf mit Deckel, Holzlöffel, Pfanne"
+ },
+ "bilder": {
+  "fertig": "rindergulasch_pilze",
+  "bereit": "k5_rindgulasch_bereit",
+  "wuerfeln": "k5_rindgulasch_wuerfeln",
+  "anbraten": "k5_rindgulasch_anbraten",
+  "zwiebeln": "k5_rindgulasch_zwiebeln",
+  "paprika": "k5_rindgulasch_paprika",
+  "schmoren": "k5_rindgulasch_schmoren",
+  "pfiff": "k5_rindgulasch_pfiff",
+  "voll": "k5_rindgulasch_voll"
+ },
+ "schritte": [
+  {
+   "b": [
+    "wuerfeln",
+    "anbraten"
+   ],
+   "was": [
+    "Fleisch wird gewürfelt",
+    "wenige Würfel bräunen kräftig"
+   ],
+   "t": "Das Fleisch würfeln und in Portionen kräftig anbraten.",
+   "m": "Jede Seite ist dunkelbraun, im Topf steht kein Wasser.",
+   "w": "Immer nur eine Handvoll. Dann bleibt der Topf heiß.",
+   "hg": [
+    "fleisch_wuerfeln",
+    "anbraten"
+   ]
+  },
+  {
+   "b": [
+    "zwiebeln"
+   ],
+   "was": [
+    "Zwiebeln bräunen im Topf"
+   ],
+   "t": "Zwiebeln dazugeben und bräunen.",
+   "m": "Die Zwiebeln sind weich und goldbraun.",
+   "w": "Viele Zwiebeln, die machen später die Soße."
+  },
+  {
+   "b": [
+    "paprika"
+   ],
+   "was": [
+    "Paprika wird abgelöscht"
+   ],
+   "t": "Paprika kurz mitrösten und gleich mit Wasser ablöschen.",
+   "m": "Es duftet, die Farbe ist leuchtend rot.",
+   "w": "Nur ein paar Atemzüge lang. Verbrannter Paprika schmeckt bitter.",
+   "hg": [
+    "abloeschen"
+   ]
+  },
+  {
+   "b": [
+    "schmoren"
+   ],
+   "was": [
+    "Gulasch köchelt leise"
+   ],
+   "t": "Lange zugedeckt leise schmoren, etwa 2 Stunden.",
+   "m": "Die Gabel geht ohne Widerstand hinein.",
+   "w": "Nur leise blubbern lassen. Ab und zu rühren und Wasser nachgießen."
+  },
+  {
+   "b": [
+    "pfiff"
+   ],
+   "was": [
+    "gebratene Pfifferlinge kommen dazu"
+   ],
+   "t": "Pfifferlinge anbraten, erst am Schluss dazugeben und abschmecken.",
+   "m": "Die Pilze sind goldgelb und noch bissfest.",
+   "w": "So bleiben sie ganz und behalten ihren Geschmack.",
+   "a": "Nur Pilze nehmen, die eine Pilzberatung geprüft hat.",
+   "hg": [
+    "pilze_putzen"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Rindfleisch",
+  "Zwiebeln",
+  "Fett",
+  "Paprikapulver",
+  "Wasser",
+  "Salz",
+  "Pfifferlinge"
+ ],
+ "falsch": [
+  "Milch",
+  "Backpulver",
+  "Honigwaffeln"
+ ],
+ "fragen": [
+  {
+   "f": "Die Zwiebeln sind braun. Was kommt jetzt?",
+   "o": [
+    {
+     "t": "lange schmoren",
+     "n": "Fast. Erst kommt noch etwas Rotes an die Reihe.",
+     "b": "schmoren"
+    },
+    {
+     "t": "Paprika und Wasser",
+     "r": 1,
+     "b": "paprika"
+    }
+   ]
+  },
+  {
+   "f": "In welchem Topf wird das Fleisch braun?",
+   "o": [
+    {
+     "t": "randvoll mit Fleisch",
+     "n": "Zu voll. Das Fleisch zieht Wasser und wird grau.",
+     "b": "voll"
+    },
+    {
+     "t": "wenige Würfel mit Platz",
+     "r": 1,
+     "b": "anbraten"
+    }
+   ]
+  },
+  {
+   "f": "Wann kommen die Pfifferlinge dazu?",
+   "o": [
+    {
+     "t": "Gleich am Anfang",
+     "n": "Nach zwei Stunden wären sie zäh und klein."
+    },
+    {
+     "t": "Erst am Schluss",
+     "r": 1
+    },
+    {
+     "t": "Roh auf den Teller",
+     "n": "Pfifferlinge müssen gegart werden."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass das Gulasch fertig ist?",
+  "o": [
+   {
+    "t": "Die Gabel geht leicht ins Fleisch"
+   },
+   {
+    "t": "Die Soße ist rot",
+    "n": "Rot ist sie schon am Anfang."
+   },
+   {
+    "t": "Es ist eine halbe Stunde um",
+    "n": "Rind braucht viel länger."
+   }
+  ]
+ }
+}

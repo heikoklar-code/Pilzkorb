@@ -1,0 +1,155 @@
+{
+ "name": "Honigkuchen",
+ "dauer": "Etwa 1 1/2 Stunden, danach ein paar Tage ruhen · für die Familie",
+ "oma": "Honig mag es warm, aber nicht heiß. Und der Kuchen mag Geduld.",
+ "lob": "Der duftet wie in der Weihnachtszeit.",
+ "bereit": {
+  "zutaten": "Honig, Mehl, Eier, Butter, Lebkuchengewürz, Natron",
+  "geraete": "Topf, Schüssel, Kochlöffel, Kastenform, Holzstäbchen"
+ },
+ "bilder": {
+  "fertig": "honigkuchen",
+  "bereit": "k5_honigkuchen_bereit",
+  "waermen": "k5_honigkuchen_waermen",
+  "ruehren": "k5_honigkuchen_ruehren",
+  "form": "k5_honigkuchen_form",
+  "backen": "k5_honigkuchen_backen",
+  "kocht": "k5_honigkuchen_kocht"
+ },
+ "schritte": [
+  {
+   "b": [
+    "waermen"
+   ],
+   "was": [
+    "Honig und Butter schmelzen im Topf"
+   ],
+   "t": "Honig und Butter sanft erwärmen und dann wieder abkühlen lassen.",
+   "m": "Beides ist flüssig, nichts blubbert.",
+   "w": "Kommen die Eier in die heiße Masse, gerinnen sie.",
+   "a": "Heißer Honig klebt und verbrennt die Haut.",
+   "hg": [
+    "honig_butter"
+   ]
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Eier, Gewürz, Mehl und Natron werden untergerührt"
+   ],
+   "t": "Eier, Gewürz, Mehl und Natron unterrühren.",
+   "m": "Der Teig ist glatt, zäh und hat keine Mehlnester.",
+   "w": "Das Natron mische vorher ins Mehl, dann verteilt es sich gut.",
+   "a": "Rohen Teig nicht naschen."
+  },
+  {
+   "b": [
+    "form"
+   ],
+   "was": [
+    "Teig läuft in die Kastenform"
+   ],
+   "t": "Den Teig in die gefettete Form füllen.",
+   "m": "Die Form ist nur gut zur Hälfte bis zwei Drittel voll.",
+   "w": "Er geht noch auf, lass ihm Platz.",
+   "hg": [
+    "backform"
+   ]
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Kuchen wird mit dem Stäbchen geprüft"
+   ],
+   "t": "Bei mäßiger Hitze backen, etwa 160 bis 175 Grad, rund eine Stunde.",
+   "m": "Am Holzstäbchen klebt kein Teig mehr.",
+   "w": "Honig wird schnell dunkel. Lieber sanft und länger.",
+   "a": "Die Form ist heiß. Nimm Topflappen.",
+   "hg": [
+    "staebchen"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Honig",
+  "Mehl",
+  "Eier",
+  "Butter",
+  "Lebkuchengewürz",
+  "Natron"
+ ],
+ "falsch": [
+  "Salzheringe",
+  "Pfefferschoten",
+  "Essiggurken"
+ ],
+ "fragen": [
+  {
+   "f": "Die Butter ist im Honig geschmolzen. Was jetzt?",
+   "o": [
+    {
+     "t": "Sofort die Eier hinein",
+     "n": "Noch zu heiß. Die Eier würden stocken.",
+     "b": "ruehren"
+    },
+    {
+     "t": "Erst abkühlen lassen",
+     "r": 1,
+     "b": "waermen"
+    }
+   ]
+  },
+  {
+   "f": "In welchem Topf ist der Honig richtig?",
+   "o": [
+    {
+     "t": "sprudelnd und dunkel",
+     "n": "Verbrannter Honig schmeckt bitter.",
+     "b": "kocht"
+    },
+    {
+     "t": "flüssig und ruhig",
+     "r": 1,
+     "b": "waermen"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass er gar ist?",
+   "o": [
+    {
+     "t": "Er riecht gut",
+     "n": "Gut riechen tut er schon lange vorher."
+    },
+    {
+     "t": "Am Holzstäbchen klebt nichts",
+     "r": 1
+    },
+    {
+     "t": "Er ist oben braun",
+     "n": "Honigkuchen bräunt früh, innen kann er noch roh sein."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was tust du nach dem Backen?",
+  "o": [
+   {
+    "t": "Ein paar Tage zugedeckt ruhen lassen"
+   },
+   {
+    "t": "Gleich alles aufessen, sonst wird er schlecht",
+    "n": "Er hält sich gut und wird erst mürbe."
+   },
+   {
+    "t": "Ihn an Babys verfüttern",
+    "n": "Honig ist auch gebacken nichts für Kinder unter einem Jahr."
+   }
+  ]
+ }
+}

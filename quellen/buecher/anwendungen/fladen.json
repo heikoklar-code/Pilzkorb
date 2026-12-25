@@ -1,0 +1,164 @@
+{
+ "name": "Kräuterfladenbrot",
+ "dauer": "Etwa 1 Stunde · für vier Fladen",
+ "oma": "Die Nessel brennt nur, solange du höflich bist. Heißes Wasser, und sie ist zahm.",
+ "lob": "Die waren schneller weg als gebacken.",
+ "bereit": {
+  "zutaten": "Mehl, Wasser, etwas Öl, Salz, junge Brennnesselspitzen, Spitzwegerich",
+  "geraete": "Handschuhe, Topf, Schaumkelle, Messer, Brett, Schüssel, Nudelholz, schwere Pfanne"
+ },
+ "bilder": {
+  "fertig": "fladenbrot",
+  "bereit": "k4_fladen_bereit",
+  "blanchieren": "k4_fladen_blanchieren",
+  "kneten": "k4_fladen_kneten",
+  "ruhen": "k4_fladen_ruhen",
+  "rollen": "k4_fladen_rollen",
+  "backen": "k4_fladen_backen",
+  "schwarz": "k4_fladen_schwarz"
+ },
+ "schritte": [
+  {
+   "b": [
+    "blanchieren"
+   ],
+   "was": [
+    "Brennnesseln werden aus dem heißen Wasser gehoben"
+   ],
+   "t": "Die Kräuter kurz in kochendes Wasser geben, ausdrücken und fein hacken.",
+   "m": "Die Blätter sind dunkelgrün und brennen nicht mehr.",
+   "w": "Nimm nur die jungen Spitzen, und nur so viel, wie du brauchst.",
+   "a": "Vor dem Blanchieren Handschuhe tragen. Nicht am Straßenrand oder an Hundewegen sammeln.",
+   "hg": [
+    "blanchieren",
+    "kraeuter_hacken"
+   ]
+  },
+  {
+   "b": [
+    "kneten"
+   ],
+   "was": [
+    "Teig wird geknetet"
+   ],
+   "t": "Mit Mehl, Wasser, Öl und Salz verkneten.",
+   "m": "Der Teig ist glatt und klebt nicht mehr an den Händen.",
+   "w": "Das Wasser gib nach und nach dazu. Zurücknehmen kannst du es nicht."
+  },
+  {
+   "b": [
+    "ruhen"
+   ],
+   "was": [
+    "Teigkugel ruht unter der Schüssel"
+   ],
+   "t": "Den Teig zugedeckt etwa eine halbe Stunde ruhen lassen.",
+   "m": "Er lässt sich leicht ziehen und springt nicht zurück.",
+   "w": "Auch ein Teig braucht seine Mittagsruhe."
+  },
+  {
+   "b": [
+    "rollen"
+   ],
+   "was": [
+    "Fladen wird ausgerollt"
+   ],
+   "t": "In vier Stücke teilen und dünn ausrollen.",
+   "m": "Die Fladen sind gut tellergroß und so dünn wie ein Messerrücken.",
+   "w": "Ein wenig Mehl auf dem Brett, nicht im Übermaß.",
+   "hg": [
+    "kugeln"
+   ]
+  },
+  {
+   "b": [
+    "backen"
+   ],
+   "was": [
+    "Fladen backt in der trockenen Pfanne"
+   ],
+   "t": "In der heißen, trockenen Pfanne beidseitig backen, je 2 bis 3 Minuten.",
+   "m": "Es werfen sich Blasen, und unten zeigen sich braune Flecken.",
+   "w": "So buk man, bevor es Bäcker an jeder Ecke gab.",
+   "a": "Die Pfanne ist sehr heiß, auch der Griff."
+  }
+ ],
+ "zutaten": [
+  "Mehl",
+  "Wasser",
+  "etwas Öl",
+  "Salz",
+  "Brennnesseln",
+  "Spitzwegerich"
+ ],
+ "falsch": [
+  "Puderzucker",
+  "Sahne",
+  "Vanille"
+ ],
+ "fragen": [
+  {
+   "f": "Die Nesseln sind gepflückt. Was kommt zuerst?",
+   "o": [
+    {
+     "t": "kurz ins kochende Wasser",
+     "r": 1,
+     "b": "blanchieren"
+    },
+    {
+     "t": "gleich in den Teig kneten",
+     "n": "Roh brennen sie noch, auch in deinen Händen.",
+     "b": "kneten"
+    }
+   ]
+  },
+  {
+   "f": "Welcher Fladen ist richtig?",
+   "o": [
+    {
+     "t": "dieser",
+     "n": "Zu heiß und zu lange.",
+     "b": "schwarz"
+    },
+    {
+     "t": "dieser",
+     "r": 1,
+     "b": "backen"
+    }
+   ]
+  },
+  {
+   "f": "Was gehört in die Pfanne?",
+   "o": [
+    {
+     "t": "viel Öl zum Schwimmen",
+     "n": "Das wird ein Fettgebäck, kein Fladen."
+    },
+    {
+     "t": "etwas Wasser",
+     "n": "Dann weicht der Fladen auf."
+    },
+    {
+     "t": "nichts, sie bleibt trocken",
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wofür ruht der Teig?",
+  "o": [
+   {
+    "t": "Damit er sich dünn ausrollen lässt"
+   },
+   {
+    "t": "Damit die Kräuter nachwachsen",
+    "n": "Gewachsen wird im Teig nichts mehr."
+   },
+   {
+    "t": "Damit er sauer wird",
+    "n": "Dafür braucht es Sauerteig und Tage."
+   }
+  ]
+ }
+}

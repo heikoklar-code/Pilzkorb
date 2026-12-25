@@ -1,0 +1,169 @@
+{
+ "name": "Maronensuppe",
+ "dauer": "Etwa 1 Stunde · für die Familie",
+ "oma": "Schäl sie heiß, kalt kriegst du die Haut nicht mehr herunter.",
+ "lob": "Süß und warm, wie ein Abend am Ofen.",
+ "bereit": {
+  "zutaten": "Esskastanien, Zwiebel, Butter, Gemüsebrühe, Sahne, Salz",
+  "geraete": "spitzes Messer, Backblech, Geschirrtuch, Topf, Pürierstab, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "k2_maronisuppe_fertig",
+  "bereit": "k2_maronisuppe_bereit",
+  "einritzen": "k2_maronisuppe_einritzen",
+  "schaelen": "k2_maronisuppe_schaelen",
+  "duensten": "k2_maronisuppe_duensten",
+  "kochen": "k2_maronisuppe_kochen",
+  "ross": "k2_maronisuppe_ross"
+ },
+ "schritte": [
+  {
+   "b": [
+    "einritzen"
+   ],
+   "was": [
+    "Kastanien werden kreuzweise eingeritzt"
+   ],
+   "t": "Die Kastanien einritzen und im Ofen rösten, bis die Schale aufspringt.",
+   "m": "Die Schale biegt sich am Schnitt zurück.",
+   "w": "Die flache Seite legst du nach unten, dann hält sie still.",
+   "a": "Nur Esskastanien! Rosskastanien sind giftig. Ohne Einschnitt können Kastanien platzen.",
+   "hg": [
+    "maronen"
+   ]
+  },
+  {
+   "b": [
+    "schaelen"
+   ],
+   "was": [
+    "heiße Kastanien werden geschält"
+   ],
+   "t": "Heiß schälen, auch die braune Haut.",
+   "m": "Die Kastanie ist gelblich und glatt.",
+   "w": "Hol immer nur ein paar heraus, der Rest bleibt warm.",
+   "a": "Finger schützen: ein Tuch nehmen.",
+   "hg": [
+    "maronen"
+   ]
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Zwiebel dünstet in Butter"
+   ],
+   "t": "Die Zwiebel würfeln und in Butter andünsten.",
+   "m": "Die Zwiebel wird glasig.",
+   "w": "Kleine Hitze.",
+   "hg": [
+    "zwiebel",
+    "glasig"
+   ]
+  },
+  {
+   "b": [
+    "kochen"
+   ],
+   "was": [
+    "Kastanien kochen in der Brühe"
+   ],
+   "t": "Die Kastanien in der Brühe weich kochen.",
+   "m": "Die Gabel geht leicht hindurch.",
+   "w": "Etwa 20 Minuten, dann sind sie mürbe."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "pürierte Suppe mit Sahne"
+   ],
+   "t": "Pürieren, Sahne einrühren und salzen.",
+   "m": "Die Suppe ist glatt wie Samt.",
+   "w": "Ist sie zu dick, kommt ein Schluck Brühe dazu.",
+   "a": "Heiße Suppe spritzt beim Pürieren. Den Stab ganz eintauchen.",
+   "hg": [
+    "puerieren"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Esskastanien",
+  "Zwiebel",
+  "Butter",
+  "Gemüsebrühe",
+  "Sahne",
+  "Salz"
+ ],
+ "falsch": [
+  "Rosskastanien",
+  "Essig",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kastanien kommen heiß aus dem Ofen. Was jetzt?",
+   "o": [
+    {
+     "t": "erst ganz kalt werden lassen",
+     "n": "Kalt geht die Haut kaum noch ab."
+    },
+    {
+     "b": "schaelen",
+     "t": "gleich schälen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Welche darfst du essen?",
+   "o": [
+    {
+     "b": "ross",
+     "t": "die Rosskastanie",
+     "n": "Die ist giftig."
+    },
+    {
+     "b": "einritzen",
+     "t": "die Esskastanie",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Warum ritzt du die Schale ein?",
+   "o": [
+    {
+     "t": "damit sie nicht platzt",
+     "r": 1
+    },
+    {
+     "t": "damit sie süß wird",
+     "n": "Die Süße kommt nicht vom Schnitt."
+    },
+    {
+     "t": "damit sie roh bleibt",
+     "n": "Sie soll ja gar werden."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann schälst du Maronen?",
+  "o": [
+   {
+    "t": "Solange sie heiß sind"
+   },
+   {
+    "t": "Am nächsten Tag",
+    "n": "Dann klebt die Haut fest."
+   },
+   {
+    "t": "Gar nicht",
+    "n": "Die Schale isst man nicht."
+   }
+  ]
+ }
+}

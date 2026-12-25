@@ -1,0 +1,172 @@
+{
+ "name": "Neunkräutersuppe",
+ "dauer": "Etwa 45 Minuten · für die Familie",
+ "oma": "Früher gab es die am Gründonnerstag. Neun mussten es sein, fünf tun es auch.",
+ "lob": "Da steckt der ganze Frühling drin.",
+ "bereit": {
+  "zutaten": "Brennnessel, Löwenzahn, Spitzwegerich, Sauerklee und weitere sicher bekannte Kräuter, Zwiebel, Kartoffel, Butter, Gemüsebrühe, Sahne",
+  "geraete": "Handschuhe, Sieb, Messer, Brett, Topf, Pürierstab, Kochlöffel"
+ },
+ "bilder": {
+  "fertig": "neunkraeutersuppe",
+  "bereit": "k2_neunsuppe_bereit",
+  "verlesen": "k2_neunsuppe_verlesen",
+  "duensten": "k2_neunsuppe_duensten",
+  "aufgiessen": "k2_neunsuppe_aufgiessen",
+  "kraeuter": "k2_neunsuppe_kraeuter",
+  "kocht": "k2_neunsuppe_kocht"
+ },
+ "schritte": [
+  {
+   "b": [
+    "verlesen"
+   ],
+   "was": [
+    "Kräuter werden verlesen und gewaschen"
+   ],
+   "t": "Die Kräuter Blatt für Blatt verlesen und gut waschen.",
+   "m": "Kein welkes Blatt, kein Gras und keine Erde ist mehr dabei.",
+   "w": "Jedes Blatt einmal in der Hand, dann rutscht nichts Falsches mit.",
+   "a": "Nur Kräuter nehmen, die du sicher kennst. Für die Brennnessel Handschuhe anziehen.",
+   "hg": [
+    "kraeuter_waschen"
+   ]
+  },
+  {
+   "b": [
+    "duensten"
+   ],
+   "was": [
+    "Zwiebel und Kartoffel dünsten"
+   ],
+   "t": "Zwiebel und Kartoffel würfeln und in Butter andünsten.",
+   "m": "Die Zwiebel wird glasig.",
+   "w": "Die Kartoffel macht die Suppe sämig.",
+   "hg": [
+    "zwiebel",
+    "wuerfeln"
+   ]
+  },
+  {
+   "b": [
+    "aufgiessen"
+   ],
+   "was": [
+    "Brühe kommt in den Topf"
+   ],
+   "t": "Mit Brühe aufgießen und die Kartoffel weich kochen.",
+   "m": "Die Kartoffel lässt sich leicht zerdrücken.",
+   "w": "Erst wenn sie weich ist, kommt das Grün.",
+   "a": "Heiß! Vorsichtig gießen.",
+   "hg": [
+    "abloeschen"
+   ]
+  },
+  {
+   "b": [
+    "kraeuter"
+   ],
+   "was": [
+    "Kräuter ziehen in der Suppe"
+   ],
+   "t": "Die Kräuter dazugeben und nur kurz ziehen lassen.",
+   "m": "Die Blätter fallen zusammen und bleiben grün.",
+   "w": "Lange gekocht werden sie grau und fad."
+  },
+  {
+   "b": [
+    "fertig"
+   ],
+   "was": [
+    "pürierte Suppe mit Sahne"
+   ],
+   "t": "Pürieren und mit Sahne abrunden.",
+   "m": "Die Suppe ist glatt und leuchtend grün.",
+   "w": "Den Pürierstab bis auf den Boden, sonst spritzt es.",
+   "a": "Sauerklee nur wenig nehmen, er enthält viel Oxalsäure.",
+   "hg": [
+    "puerieren"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Brennnessel",
+  "Löwenzahn",
+  "Spitzwegerich",
+  "Sauerklee",
+  "Zwiebel",
+  "Kartoffel",
+  "Butter",
+  "Gemüsebrühe",
+  "Sahne"
+ ],
+ "falsch": [
+  "Essiggurken",
+  "Kakao",
+  "Honig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kartoffel ist weich. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "kraeuter",
+     "t": "die Kräuter",
+     "r": 1
+    },
+    {
+     "b": "kocht",
+     "t": "noch eine Stunde kochen",
+     "n": "Dann bleibt von den Kräutern nichts übrig."
+    }
+   ]
+  },
+  {
+   "f": "Ein Blatt kennst du nicht sicher. Was tust du?",
+   "o": [
+    {
+     "t": "es kommt nur wenig davon hinein",
+     "n": "Auch wenig kann giftig sein."
+    },
+    {
+     "t": "es bleibt draußen",
+     "r": 1
+    },
+    {
+     "t": "es wird lange mitgekocht",
+     "n": "Kochen macht Giftpflanzen nicht sicher."
+    }
+   ]
+  },
+  {
+   "f": "Wie fasst du die Brennnessel an?",
+   "o": [
+    {
+     "b": "verlesen",
+     "t": "mit Handschuhen",
+     "r": 1
+    },
+    {
+     "t": "mit nackten Händen",
+     "n": "Das brennt ordentlich."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum ziehen die Kräuter nur kurz?",
+  "o": [
+   {
+    "t": "Damit sie grün und würzig bleiben"
+   },
+   {
+    "t": "Damit die Suppe kalt bleibt",
+    "n": "Die Suppe ist trotzdem heiß."
+   },
+   {
+    "t": "Weil sie sonst hart werden",
+    "n": "Sie werden nicht hart, sie werden grau und fad."
+   }
+  ]
+ }
+}

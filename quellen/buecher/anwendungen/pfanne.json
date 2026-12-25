@@ -1,0 +1,150 @@
+{
+ "name": "Pilzpfanne mit Bärlauch",
+ "dauer": "Etwa 30 Minuten · für zwei",
+ "oma": "Nicht gleich rühren und nicht zu voll machen. Sonst kochen die Pilze im eigenen Saft.",
+ "lob": "So riecht der Frühling im Wald. Setz dich, ich hole Brot.",
+ "bereit": {
+  "zutaten": "geprüfte Speisepilze, Bärlauch, Zwiebel, Butter, Salz und Pfeffer",
+  "geraete": "Pinsel, Messer, Brett, große Pfanne, Pfannenwender"
+ },
+ "bilder": {
+  "fertig": "pilzpfanne_baerlauch",
+  "putzen": "pilze_putzen",
+  "schneiden": "pilze_schneiden",
+  "braten": "pilze_anbraten",
+  "bereit": "k3_pfanne_bereit",
+  "zwiebel": "k3_pfanne_zwiebel",
+  "baerlauch": "k3_pfanne_baerlauch",
+  "saft": "k3_pfanne_saft"
+ },
+ "schritte": [
+  {
+   "b": [
+    "putzen",
+    "schneiden"
+   ],
+   "was": [
+    "Pilze mit Pinsel und Messer",
+    "Pilzscheiben auf dem Brett"
+   ],
+   "t": "Die Pilze trocken putzen und in gleich dicke Scheiben schneiden.",
+   "m": "Erde und Nadeln sind ab, die Pilze sind fest.",
+   "w": "Nimm nur Pilze, die eine Pilzberatung geprüft hat.",
+   "a": "Weiche oder madige Stücke kommen weg.",
+   "hg": [
+    "pilze_putzen",
+    "pilze_schneiden"
+   ]
+  },
+  {
+   "b": [
+    "braten"
+   ],
+   "was": [
+    "Pilze bräunen in der Pfanne"
+   ],
+   "t": "Die Pfanne richtig heiß werden lassen. Die Pilze nebeneinander hineinlegen und erst wenden, wenn sie unten braun sind.",
+   "m": "Es zischt kräftig, und am Boden steht kein Wasser.",
+   "w": "Lieber zweimal braten als einmal zu voll."
+  },
+  {
+   "b": [
+    "zwiebel"
+   ],
+   "was": [
+    "Zwiebel und Butter kommen dazu"
+   ],
+   "t": "Zwiebel und Butter dazugeben und alles gut durchbraten.",
+   "m": "Die Zwiebel ist glasig, die Pilze sind rundum braun.",
+   "w": "Die Butter kommt erst jetzt, sie verbrennt sonst.",
+   "a": "Waldpilze mindestens eine Viertelstunde braten, halb roh machen sie krank."
+  },
+  {
+   "b": [
+    "baerlauch"
+   ],
+   "was": [
+    "Bärlauch wird untergehoben"
+   ],
+   "t": "Den gewaschenen Bärlauch in Streifen schneiden und ganz am Ende unterheben. Salzen und pfeffern.",
+   "m": "Er ist grün und gerade zusammengefallen.",
+   "w": "Kocht er lange mit, schmeckt er nach nichts.",
+   "a": "Jedes Blatt einzeln ansehen: Maiglöckchen und Herbstzeitlose sind sehr giftig. Auf den Geruch allein ist kein Verlass.",
+   "hg": [
+    "kraeuter_hacken"
+   ]
+  }
+ ],
+ "zutaten": [
+  "geprüfte Speisepilze",
+  "Bärlauch",
+  "Zwiebel",
+  "Butter",
+  "Salz und Pfeffer"
+ ],
+ "falsch": [
+  "Wasser zum Kochen",
+  "Zucker",
+  "Backpulver"
+ ],
+ "fragen": [
+  {
+   "f": "Wie kommen die Pilze in die Pfanne?",
+   "o": [
+    {
+     "t": "alle auf einmal, hoch gehäuft",
+     "n": "Dann ziehen sie Saft und kochen.",
+     "b": "saft"
+    },
+    {
+     "t": "nebeneinander, mit Platz",
+     "r": 1,
+     "b": "braten"
+    }
+   ]
+  },
+  {
+   "f": "Wann wendest du die Pilze?",
+   "o": [
+    {
+     "t": "wenn sie unten braun sind",
+     "r": 1
+    },
+    {
+     "t": "sofort und immerzu",
+     "n": "So werden sie nicht braun."
+    }
+   ]
+  },
+  {
+   "f": "Wann kommt der Bärlauch dazu?",
+   "o": [
+    {
+     "t": "gleich am Anfang",
+     "n": "Er verbrennt und verliert den Geschmack."
+    },
+    {
+     "t": "ganz am Ende",
+     "r": 1,
+     "b": "baerlauch"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du Bärlauch sicher?",
+  "o": [
+   {
+    "t": "Jedes Blatt einzeln prüfen: eigener Stiel, unten matt"
+   },
+   {
+    "t": "Es reicht, wenn die Hand nach Knoblauch riecht",
+    "n": "Nach dem ersten Blatt riecht die Hand immer danach."
+   },
+   {
+    "t": "Alle Blätter im Bund sind gleich",
+    "n": "Ein giftiges Blatt kann dazwischen stecken."
+   }
+  ]
+ }
+}

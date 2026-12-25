@@ -1,0 +1,169 @@
+{
+ "name": "Hechtklößchen",
+ "dauer": "Etwa 1 Stunde · für die Familie",
+ "oma": "Der Hecht hat Gräten wie kleine Gabeln. Deshalb hacken wir ihn ganz fein.",
+ "lob": "Kein Kloß zerfallen. Das gelingt nicht jedem beim ersten Mal.",
+ "bereit": {
+  "zutaten": "1 Hecht, Ei, Sahne, Brühe, Salz, Brennnesseln",
+  "geraete": "Messer, Grätenzange, Brett, Schüssel, zwei Löffel, breiter Topf, Schaumkelle, Handschuhe"
+ },
+ "bilder": {
+  "fertig": "hechtkloesschen",
+  "bereit": "k5_hechtkl_bereit",
+  "graeten": "k5_hechtkl_graeten",
+  "hacken": "k5_hechtkl_hacken",
+  "ruehren": "k5_hechtkl_ruehren",
+  "abstechen": "k5_hechtkl_abstechen",
+  "nessel": "k5_hechtkl_nessel",
+  "sprudeln": "k5_hechtkl_sprudeln"
+ },
+ "schritte": [
+  {
+   "b": [
+    "graeten"
+   ],
+   "was": [
+    "Gräten werden gezogen"
+   ],
+   "t": "Den Hecht filetieren und alle Gräten sorgfältig entfernen.",
+   "m": "Beim Darüberstreichen fühlst du nichts Spitzes mehr.",
+   "w": "Die kleinen Gräten liegen wie ein Ypsilon im Fleisch. Such geduldig.",
+   "hg": [
+    "filetieren",
+    "graeten"
+   ]
+  },
+  {
+   "b": [
+    "hacken"
+   ],
+   "was": [
+    "Fleisch wird fein gehackt"
+   ],
+   "t": "Das Fleisch sehr fein hacken.",
+   "m": "Es gibt keine Stücke mehr, nur eine feine Masse.",
+   "w": "Was du übersehen hast, macht das Messer klein."
+  },
+  {
+   "b": [
+    "ruehren"
+   ],
+   "was": [
+    "Ei und Sahne werden eingerührt"
+   ],
+   "t": "Mit Ei, Sahne und Salz verrühren und kalt stellen.",
+   "m": "Die Masse ist fest genug, dass sie am Löffel bleibt.",
+   "w": "Alles schön kalt halten, dann bindet es besser.",
+   "a": "Rohen Fisch und rohes Ei nicht probieren und nicht warm stehen lassen."
+  },
+  {
+   "b": [
+    "abstechen"
+   ],
+   "was": [
+    "Klößchen werden mit Löffeln geformt"
+   ],
+   "t": "Klößchen abstechen und in der Brühe gar ziehen lassen, etwa 10 bis 15 Minuten.",
+   "m": "Sie steigen nach oben und sind innen durch und durch weiß.",
+   "w": "Mach zuerst einen Probekloß.",
+   "a": "Die Brühe darf nicht sprudeln, sonst zerfallen die Klößchen.",
+   "hg": [
+    "kloesschen",
+    "garziehen"
+   ]
+  },
+  {
+   "b": [
+    "nessel"
+   ],
+   "was": [
+    "Brennnesseln kommen aus dem heißen Wasser"
+   ],
+   "t": "Brennnesseln blanchieren, hacken und als Soße dazugeben.",
+   "m": "Nach dem heißen Wasser sind sie dunkelgrün und brennen nicht mehr.",
+   "w": "Nimm die jungen Spitzen.",
+   "a": "Bis sie im heißen Wasser waren, nur mit Handschuhen anfassen.",
+   "hg": [
+    "blanchieren"
+   ]
+  }
+ ],
+ "zutaten": [
+  "Hecht",
+  "Ei",
+  "Sahne",
+  "Brühe",
+  "Salz",
+  "Brennnesseln"
+ ],
+ "falsch": [
+  "Hefe",
+  "Puderzucker",
+  "Essiggurken"
+ ],
+ "fragen": [
+  {
+   "f": "Die Masse ist gerührt und kalt. Was kommt jetzt?",
+   "o": [
+    {
+     "b": "hacken",
+     "t": "noch einmal hacken",
+     "n": "Fein genug ist sie schon."
+    },
+    {
+     "b": "abstechen",
+     "t": "Klößchen abstechen",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "In welcher Brühe bleiben die Klößchen ganz?",
+   "o": [
+    {
+     "b": "sprudeln",
+     "t": "sprudelnd",
+     "n": "In sprudelnder Brühe zerfallen sie."
+    },
+    {
+     "b": "abstechen",
+     "t": "ruhig ziehend",
+     "r": 1
+    }
+   ]
+  },
+  {
+   "f": "Warum hackst du den Hecht so fein?",
+   "o": [
+    {
+     "t": "Damit kleine Gräten nicht stören",
+     "r": 1
+    },
+    {
+     "t": "Damit er länger haltbar ist",
+     "n": "Gehackter Fisch verdirbt sogar schneller."
+    },
+    {
+     "t": "Damit er keine Sahne braucht",
+     "n": "Die Sahne macht die Klößchen locker."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran merkst du, dass die Klößchen gar sind?",
+  "o": [
+   {
+    "t": "Sie schwimmen oben und sind innen weiß"
+   },
+   {
+    "t": "Sie zerfallen in der Brühe",
+    "n": "Dann war es zu heiß oder die Masse zu weich."
+   },
+   {
+    "t": "Sie sinken auf den Boden",
+    "n": "Am Anfang liegen sie unten, gar sind sie oben."
+   }
+  ]
+ }
+}
