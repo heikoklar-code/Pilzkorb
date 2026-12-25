@@ -365,5 +365,5 @@ hka_rauke_quetschen, hka_ampfer_bereit, hka_ampfer_suppe, hka_gunder_tasse, hka_
 ## Serie 351 (25.12.2026)
 7 neue Bilder Handgriff-Karten: 4x Strudel einrollen (Tuch immer unter dem Teig), 2x Barsch (Schere richtig angesetzt), 1x Trockenpilze (Karte 60, Paket 2), Wunsch von Heiko. Keine Artbilder. Am 25.12. auf Heikos Anweisung bestellt: batch_6b2e46e1c3888190993f7dab316dc6eb (nicht noch einmal bestellen).
 
-## Serie 360: Hof, Kräuterwiese, Angel-Pose (25.12., NICHT bestellt, wartet auf Heikos Ja)
+## Serie 360: Hof, Kräuterwiese, Angel-Pose (bestellt 25.12.: batch_6b2e8ca0a03c81909071e073d4c05233, nicht noch einmal bestellen; große Bilder mittlere Qualität)
 14 Bilder Herbst und Kleinteile. Danach 27 Jahreszeiten-Fassungen (Winter, Frühling, Sommer) aus den Herbstbildern. Keine Artbilder.

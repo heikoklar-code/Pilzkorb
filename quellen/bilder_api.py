@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Erzeugt die Bilder einer SerieNN_Prompt.txt über die OpenAI-API (durchsichtige PNG).
+Große Ansichten (hof_, wiese_, ws_) entstehen im Querformat in mittlerer Qualität (Wunsch 25.12.2026).
 Aufruf (Sammelauftrag, halber Preis, dauert bis zu 24 Stunden, Qualität "low" wie vom Nutzer gewünscht):
   python3 quellen/bilder_api.py ZIELORDNER PROMPTDATEI [name ...]    -> gibt die Auftragsnummer aus
   python3 quellen/bilder_api.py ZIELORDNER --holen batch_...         -> Stand zeigen und fertige Bilder speichern
@@ -28,7 +29,7 @@ with open(f'{ziel}/auftrag.jsonl','w',encoding='utf-8') as f:
     for name,motiv in re.findall(r'^\d+\. (\w+)\.png: (.+)$',text,re.M):
         if nur and name not in nur: continue
         quer=name.startswith(('hof_','wiese_','ws_'))  # Hof, Wiesenkarte, Nahansichten: Querformat mit Hintergrund
-        body=dict(model=MODELL,prompt=f"{stil}\n\nMotiv: {motiv}{extra if name.startswith('knoten') else ''}",size='1536x1024' if quer else '1024x1024',quality='low',background='opaque' if quer else 'transparent',output_format='png')
+        body=dict(model=MODELL,prompt=f"{stil}\n\nMotiv: {motiv}{extra if name.startswith('knoten') else ''}",size='1536x1024' if quer else '1024x1024',quality='medium' if quer else 'low',background='opaque' if quer else 'transparent',output_format='png')
         f.write(json.dumps(dict(custom_id=name,method='POST',url='/v1/images/generations',body=body))+'\n')
 up=curl(API+'files','-F','purpose=batch','-F',f'file=@{ziel}/auftrag.jsonl')
 if 'id' not in up: sys.exit('FEHLER beim Hochladen: '+json.dumps(up)[:400])
