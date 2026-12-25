@@ -63,3 +63,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Lager und Regal (25.12.2026, noch in keinem Paket)
 - Fertige Gerichte liegen im Lager (Vorratskammer), Salben, Tinkturen, Öle, Essige, Sirup, Teemischung und Getrocknetes im Regal (Kräuterapotheke); `st.lager`, Funktionen `haltbar`/`lager`/`lagerHtml`. Essen, Verkaufen, Verschenken gibt es noch nicht.
+
+## Paket r48 (25.12.2026)
+- `pakete/wissenshof_r48.zip` gebaut ab f8099e6 und verschickt (Upload noch nicht bestätigt): wie r47, dazu Lager und Regal.
