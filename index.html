@@ -1435,7 +1435,7 @@ const beetWahl=()=>{const B=beete(),G=gart(),k=gWahl,P=BEET[k],frei=[0,1,2,3].fi
     `<small>Nicht zweimal hintereinander dieselbe Familie in ein Beet. ${P.n}: ${P.fam}.</small>`+
     (k==='moehre'?`<div class="nbG">${gKnopf('mark',gMark?'✓ Radieschen kommen mit':'Radieschen als Markierung mitsäen',!gMark)}</div><small><b>Alter Kniff:</b> Möhren keimen erst nach zwei bis vier Wochen. Radieschen sind schnell da und zeigen dir die Reihe.</small>`:''),nbBild('🌱'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 const setzen=(k,i,mk)=>{const B=beete(),G=gart(),P=BEET[k],d=P.saen[mon()];if(B[i]||d==null||!(st.saat>0))return;st.saat--;
-  const b={p:k,m:st.lvl,d},v=G.vor[i],txt=[`${P.n} in Beet ${i+1}.`];
+  const b={p:k,m:st.lvl,d:st.hofbau&&st.hofbau.beet&&mon()>=2&&mon()<=4?Math.max(1,d-1):d},v=G.vor[i],txt=[`${P.n} in Beet ${i+1}.`];
   if(mk)b.mk=1;
   if(v&&BEET[v].fam===P.fam){b.mued=1;txt.push(`Vorher stand hier dieselbe Familie (${BEET[v].n}). Die Ernte wird kleiner.`)}
   else if(v&&BEET[v].fam==='Hülsenfrüchtler'){b.gut=1;txt.push(`Die Wurzeln von den ${BEET[v].n} haben Stickstoff dagelassen.`)}
@@ -1446,7 +1446,7 @@ const ernten=(i,saatgut)=>{const B=beete(),G=gart(),b=B[i];if(!b||!reif(b))retur
   const extra=[];let menge=P.viel||1;
   if(b.hum){menge++;extra.push('Kompost')}if(b.pf){menge++;extra.push('gute Pflege')}if(b.gut){menge++;extra.push('Fruchtfolge')}
   if(b.mued)menge=Math.max(1,menge-1);if(saatgut){menge=Math.max(1,menge-1);st.saat++}
-  const pkt=3+extra.length;
+  const pkt=3+extra.length+(st.hofbau&&st.hofbau.igel?2:0);
   B[i]=null;G.vor[i]=b.p;G.n[b.p]=(G.n[b.p]||0)+1;st.score+=pkt;frisch()[P.frisch]+=menge;if(b.mk)frisch().radieschen+=1;save();hud();tune([523,659,784]);
   const o=shuffle(P.q[1].map((t,j)=>[t,j===0]));gFrage={o,p:b.p,art:'ernte'};
   zeig(`${P.ic} <b>${P.n} geerntet: Ertrag ${menge}, +${pkt} Punkte.</b>${extra.length?` <small>Mehr Ertrag durch ${extra.join(' und ')}.</small>`:''}${b.mk?' <small>Dazu Radieschen aus der Markierung.</small>':''}${saatgut?' <small>+1 Tütchen eigenes Saatgut.</small>':''}<br>Der Gärtner schaut über den Zaun: „Zeig mal, was aus deinem Beet geworden ist! ${P.q[0]}“<div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
@@ -4711,7 +4711,7 @@ const kurzHtml=p=>{const k=WB.poi[p].k[0],P=PILZK[p],L=[];
 // Der Abgleich über den Server hat früher leere Sammlungen {} als [] zurückgegeben. In eine solche Liste
 // geschriebene Einträge (z. B. gekochte Gerichte) wurden nicht gespeichert. Hier wieder geradebiegen.
 const heil=s=>{if(!s)return;const h=(o,L)=>{if(o)L.split(' ').forEach(k=>{if(Array.isArray(o[k])&&!o[k].length)o[k]={}})};
-  h(s,'gart obst stall ohr book species vorrat fp kt birds trees own dishes cooked daheim buch lager frisch werk hofbau vk fische dem maps hand ckStars wb wk vq erz');
+  h(s,'gart obst stall ohr book species vorrat fp kt birds trees own dishes cooked daheim buch lager frisch werk hofbau mat plan bauten gebaut vk fische dem maps hand ckStars wb wk vq erz');
   h(s.buch,'kb hk');h(s.wb,'et rd fd dn');Object.keys((s.wb&&s.wb.dn)||{}).forEach(k=>h(s.wb.dn,k));h(s.wk,'n');h(s.vq,'ok');h(s.erz,'q')};
 const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
   try{sRaw=localStorage.getItem('pilzkorb-wald')}catch(e){}
