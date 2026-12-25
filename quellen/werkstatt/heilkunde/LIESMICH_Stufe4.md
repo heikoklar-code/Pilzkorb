@@ -2,7 +2,7 @@
 
 **Fertig:** 12 Einträge: `stufe4.py` (Texte, je 3 Bilder), `lernen4.py` (Merksätze, Fragen), `muster/anwendungen/*.json` (Zuschauen, Mitmachen, Aus dem Kopf). Der Nutzer hat noch nichts geprüft.
 
-**Fehlt:** 39 Bilder, Prompts `quellen/prompts/Serie300_Prompt.txt` bis `Serie302_Prompt.txt`, **noch nicht bestellt** (erst nach dem Ja des Nutzers). Nach dem Abholen jedes Bild ansehen (nur die richtige Pflanze).
+**Fehlt:** 39 Bilder, Prompts `quellen/prompts/Serie300_Prompt.txt` bis `Serie302_Prompt.txt`. Vom Nutzer freigegeben und am 25.12. bestellt (nicht noch einmal bestellen): Serie 300 `batch_6b2df6d42cfc8190a804543d93d7162c`, 301 `batch_6b2df6d51aa88190b153fc223811f07d`, 302 `batch_6b2df6d617908190983146088d889cca`. Nach dem Abholen jedes Bild ansehen (nur die richtige Pflanze).
 
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py`, gleiche Schlüssel und Zutaten. `EINLEITUNG` an den Anfang der Stufe.
 
