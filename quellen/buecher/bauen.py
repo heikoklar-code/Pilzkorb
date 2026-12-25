@@ -54,6 +54,9 @@ for x in daten['hk']['extra']['r']:
     for n in [*x['bilder'], *x['mu']['bilder'].values()]:
         assert os.path.exists(os.path.join(HIER, '..', '..', 'img', 'motive', n + '.webp')), n
 import pilze_baeume as C
+import tramete as T
+C.STUFE = C.STUFE + T.STUFE
+C.LERNEN = {**C.LERNEN, **T.LERNEN}
 daten['hk']['baum'] = {'n': 'Pilze und Bäume', 'r': [{**x, **C.LERNEN[x['k']]} for x in C.STUFE]}
 for x in daten['hk']['baum']['r']:
     x['mu'] = json.load(open(os.path.join(HIER, 'anwendungen', x['k'] + '.json'), encoding='utf-8'))

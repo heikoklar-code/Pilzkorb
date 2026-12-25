@@ -130,3 +130,4 @@ Zuletzt geändert: 24.12.2026
 - 12 Anwendungen „Mischen und Auskochen“ (`quellen/buecher/mischen.py`, `anwendungen/`). Alle 12 an beiden Handygrößen durchgespielt. Noch in keinem Paket.
 - Aufgefallen: beim Haustee wird weiter eine Brennnessel aus dem Lager verlangt, obwohl sie in der Mischung nicht vorkommt (nicht geändert).
 - 25.12.: Heiko hat mit „ok“ auch Karte 74 (Rückenflosse, Bild 2 mit Pfeil) freigegeben; eingebaut. Damit sind alle 88 Handgriff-Karten auf dem neuesten Stand.
+- 25.12.: Trametensud (Schmetterlingstramete) eingebaut, steht bei „Pilze und Bäume“ (`quellen/buecher/tramete.py`), von Heiko mit „einbauen“. Alle 6 der Gruppe durchgespielt. Noch in keinem Paket.
