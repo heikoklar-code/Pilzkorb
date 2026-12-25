@@ -331,3 +331,5 @@ Sammelliste Ersatzbilder, bisher `hg_nuesse_hacken_2` (Anklopfen statt Andrücke
 5 Ersatzbilder zu Serie 290 (Heilkunde Stufe 2). Noch nicht bestellt, für die nächste Sammelbestellung.
 
 Serie 271, dazu gesammelt (25.12.): `hg_schuppen_3` (Messerrücken statt Schneide). Noch nicht bestellt.
+
+Serie 271, dazu gesammelt (25.12.): `hg_schuppen_4` (Hand am Fischmaul). Noch nicht bestellt.
