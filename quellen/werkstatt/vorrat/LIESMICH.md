@@ -73,7 +73,9 @@ Milch, Mehl oder Stärke zum Binden, rohe Zwiebeln.
 - REWE Einkochtabelle (Kernobst bis 60 Minuten), Ökotest (Apfelringe)
 
 ## Wünsche an andere Bereiche
-Garten: Weißkohl, Gurken, Bohnen, Möhren, Rote Bete, Kürbis. Werkbank: Krauthobel, Krautstampfer, größerer Gärtopf/Kellerregal.
+Garten (laut Garten-Strang, Ernte in `st.frisch`): weisskohl (Sep-Nov), gurke (Jul-Sep), bohne (Jul-Sep),
+rotebete (Jul-Nov), moehre, zwiebel, kuerbis (Sep-Okt), tomate (Aug-Okt), erbse (Jun-Jul), dill.
+Werkbank: Krauthobel, Krautstampfer, größerer Gärtopf/Kellerregal.
 
 ## Bilder (noch nicht bestellt, erst nach Heikos Ja)
 Etwa 20 kleine: Sauerkraut 4 Schritte + Gärtopf, Einwecken 4 Schritte, Gurken 2, Bohnen 2, Apfelringe 2, fertige Gläser 5.
