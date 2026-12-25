@@ -310,7 +310,7 @@ Ein Ersatzbild `hg_puerieren_1` (andere Suppe als in Bild 2 bis 4). Kein Artbild
 Ein Ersatzbild `hg_sosse_3` (Bügelglas statt Schraubglas). Kein Artbild. Wartet auf Freigabe.
 
 ## Serie 285 (25.12.2026)
-13 Ersatzbilder zu Serie 280 bis 283 (Handgriff-Karten Paket 3). Keine Artbilder. Wartet auf Freigabe, noch nicht bestellt.
+13 Ersatzbilder zu Serie 280 bis 283 (Handgriff-Karten Paket 3). Keine Artbilder. Am 25.12. freigegeben und bestellt: batch_6b2dfe7ceaf8819081f451e44632b47d (nicht noch einmal bestellen).
 
 ## Sammelauftrag Serie 260 bis 265, 268, 269 (25.12.2026)
 142 Bilder, vom Nutzer am 25.12. freigegeben und in EINEM Auftrag bestellt: batch_6b2dfcc39e5c819096ef12553ec6c352 (nicht noch einmal bestellen). Serie 266 (batch_6b2dfafbec5081908f0c0db64263c8cc) und 267 (batch_6b2dfb53a23881909c5cd818a1fe0cab) sind ebenfalls bestellt.
