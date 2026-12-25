@@ -2,32 +2,32 @@
  "nr": 39,
  "schluessel": "filetieren",
  "name": "Fisch filetieren",
- "merk": "Zwei Fleischstücke, an der Mittelgräte bleibt wenig hängen.",
+ "merk": "An den Gräten bleibt kaum Fleisch hängen.",
  "achtung": "Scharfes Messer, immer von der haltenden Hand weg schneiden.",
  "bilder": [
   {
    "bild": "hg_filetieren_1",
-   "titel": "Hinter dem Kopf",
-   "satz": "Schneide hinter der Brustflosse schräg bis auf die Mittelgräte.",
-   "motiv": "Ein ausgenommener Flussbarsch liegt auf dem Holzbrett, eine Hand hält den Kopf, ein schmales Messer setzt hinter der Brustflosse einen schrägen Schnitt. Der Fisch ist immer derselbe etwa 25 cm lange Flussbarsch: grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen. Unterlage: helles Buchen-Holzbrett. Der Bauch ist bereits aufgeschnitten und leer. Schmales Filetiermesser mit Holzgriff, die Klinge zeigt immer von der haltenden Hand weg."
+   "titel": "Hinter den Kiemen",
+   "satz": "Schneide hinter den Kiemen gerade nach unten bis auf die Mittelgräte.",
+   "motiv": "Ein ganzer Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) liegt flach auf der Seite auf einem hellen Buchen-Holzbrett, eine Hand hält den Kopf. Die andere Hand führt ein schmales Filetiermesser: ein senkrechter gerader Schnitt direkt hinter dem Kiemendeckel, quer zum Fisch, vom Rücken gerade nach unten."
   },
   {
    "bild": "hg_filetieren_2",
-   "titel": "Am Rücken entlang",
-   "satz": "Führe das Messer flach auf der Gräte bis zum Schwanz.",
-   "motiv": "Ein Flussbarsch liegt flach auf der Seite auf einem hellen Buchen-Holzbrett, der Rücken mit der stacheligen Rückenflosse zeigt zur Köchin. Ein schmales Filetiermesser fährt waagerecht direkt entlang des RÜCKENS, knapp neben der Rückenflosse, vom Kopf Richtung Schwanz; die Bauchseite bleibt geschlossen und unberührt. Die andere Hand liegt flach oben auf dem Fisch, hinter der Klinge."
+   "titel": "Am Rücken anschneiden",
+   "satz": "Schneide am Rücken entlang nach hinten, erst nur 1 bis 1,5 cm tief.",
+   "motiv": "Ein ganzer Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) liegt flach auf der Seite auf einem hellen Buchen-Holzbrett, der Rücken mit der Rückenflosse zeigt zur Köchin. Ein schmales Filetiermesser ritzt nur flach, etwa einen Zentimeter tief, eine lange gerade Linie direkt neben der Rückenflosse vom Kopf Richtung Schwanz. Der Bauch bleibt unberührt. Die andere Hand liegt flach auf dem Fisch hinter der Klinge."
   },
   {
    "bild": "hg_filetieren_3",
-   "titel": "Zweite Seite",
-   "satz": "Dreh den Fisch um und mach es genauso.",
-   "motiv": "Ein abgelöstes Fischfilet liegt neben dem Fisch, eine Hand hält den gewendeten Fisch, das schmale Messer trennt das zweite Filet ab. Der Fisch ist immer derselbe etwa 25 cm lange Flussbarsch: grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen. Unterlage: helles Buchen-Holzbrett. Der Bauch ist bereits aufgeschnitten und leer. Schmales Filetiermesser mit Holzgriff, die Klinge zeigt immer von der haltenden Hand weg."
+   "titel": "Filet herunterziehen",
+   "satz": "Zieh das Filet mit langen Schnitten von den Gräten, das Messer gleitet auf den Gräten.",
+   "motiv": "Ein Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) liegt auf einem hellen Buchen-Holzbrett; das obere Filet ist vom Rücken her schon halb gelöst und wird von einer Hand aufgeklappt, sodass die Gräten darunter sichtbar sind. Das schmale Filetiermesser liegt flach auf den Gräten und gleitet in einem langen Schnitt Richtung Schwanz, weg von der haltenden Hand."
   },
   {
    "bild": "hg_filetieren_4",
-   "titel": "Bauchgräten",
-   "satz": "Schneide die feinen Bauchgräten flach weg.",
-   "motiv": "Ein einzelnes abgelöstes Flussbarschfilet liegt mit der rosa-weißen Fleischseite oben auf einem hellen Buchen-Holzbrett, ein schmales Filetiermesser schneidet am Bauchrand den dünnen dreieckigen Streifen mit den feinen Bauchgräten flach weg, die Klinge zeigt von der anderen Hand weg, die das Filet am Rand hält. Kein ganzer Fisch, kein Kopf, keine Flossen."
+   "titel": "Zuschneiden",
+   "satz": "Schneide das Filet zurecht und entferne dabei die Rückenflosse.",
+   "motiv": "Ein abgelöstes Flussbarschfilet mit der Haut nach unten auf einem hellen Buchen-Holzbrett; am Rückenrand hängt noch die stachelige Rückenflosse. Ein schmales Messer schneidet den schmalen Randstreifen mit der Rückenflosse ab, die andere Hand hält das Filet am anderen Rand. Kein ganzer Fisch."
   }
  ]
 }

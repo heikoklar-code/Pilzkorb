@@ -1,0 +1,33 @@
+{
+ "nr": 65,
+ "schluessel": "fisch_frisch",
+ "name": "Frischen Fisch erkennen",
+ "merk": "Er riecht nach Fisch und Wasser, er stinkt nicht.",
+ "achtung": "Riecht er faulig oder stechend, iss ihn nicht. Frischen Fisch gleich kühlen.",
+ "bilder": [
+  {
+   "bild": "hg_fisch_frisch_1",
+   "titel": "Klare Augen",
+   "satz": "Die Augen sind klar, prall und glänzend.",
+   "motiv": "Nahaufnahme vom Kopf: das Auge ist klar, gewölbt, glänzend mit tiefschwarzer Pupille, eine Fingerspitze zeigt daneben. Immer derselbe frische ganze Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) auf einem hellen Buchen-Holzbrett."
+  },
+  {
+   "bild": "hg_fisch_frisch_2",
+   "titel": "Druckprobe",
+   "satz": "Drück mit dem Finger ins Fleisch, die Delle geht gleich wieder zurück.",
+   "motiv": "Ein Zeigefinger drückt in die Mitte der Flanke des liegenden Fisches. Immer derselbe frische ganze Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) auf einem hellen Buchen-Holzbrett."
+  },
+  {
+   "bild": "hg_fisch_frisch_3",
+   "titel": "Rote Kiemen",
+   "satz": "Heb den Kiemendeckel an, die Kiemen sind leuchtend rot.",
+   "motiv": "Zwei Finger heben den Kiemendeckel an, darunter leuchtend knallrote, glänzende Kiemen. Immer derselbe frische ganze Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen) auf einem hellen Buchen-Holzbrett."
+  },
+  {
+   "bild": "hg_fisch_frisch_4",
+   "titel": "Riechen",
+   "satz": "Er riecht frisch nach Fisch, nicht faulig.",
+   "motiv": "Zwei Hände halten den ganzen Fisch auf einem weißen Teller etwas angehoben, um daran zu riechen; der Fisch glänzt feucht. Kein Gesicht im Bild. Flussbarsch (grünlich-gelb, dunkle Querstreifen, stachelige Rückenflosse, rote Bauchflossen, Maul geschlossen)."
+  }
+ ]
+}

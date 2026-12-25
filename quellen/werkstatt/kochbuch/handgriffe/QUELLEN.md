@@ -25,3 +25,5 @@ Die übrigen Schritte sind gewöhnliches Küchenhandwerk und nicht einzeln mit Q
 - Nudeln (1 Liter je 100 g, kurz vor der Zeit probieren): https://www.oekotest.de/essen-trinken/Nudeln-kochen-5-Tipps-damit-die-perfekte-Pasta-gelingt_11684_1.html
 
 Die übrigen Schritte (Schneiden, Kneten, Rühren, Schuppen, Filetieren, Blanchieren, Sirup usw.) sind gewöhnliches Küchenhandwerk und nicht einzeln mit Quellen belegt.
+
+Frischer Fisch, Filetieren, Gräten (25.12.2026): Ablauf nach Heikos eigener Beschreibung. Augen, Kiemen, Geruch nachgeprüft: https://www.BFR.bund.de/cm/343/wie-frisch-ist-der-fisch-kennzeichen-von-frischen-fischen.pdf (die Druckprobe steht dort nicht, sie stammt von Heiko).
