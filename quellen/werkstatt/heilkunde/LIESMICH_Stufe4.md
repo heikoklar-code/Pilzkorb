@@ -4,7 +4,7 @@
 
 **Fertig:** 12 Einträge in `stufe4.py`, `lernen4.py`, `muster/anwendungen/*.json`. Die 8 neuen Essige hat Heiko am 25.12. abgesegnet (Liste).
 
-**Bilder:** alle 36 da (Serie 340). **Offen:** 7 Ersatzbilder zum Eingießen (`quellen/prompts/Serie350_Prompt.txt`), Bestellung erst nach Heikos Ja.
+**Bilder:** alle da (Serie 340, 7 Gießbilder ersetzt durch Serie 350).
 
 **Einbauen:** `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py` (die Öle dort fallen weg).
 
