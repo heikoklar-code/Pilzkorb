@@ -1,0 +1,159 @@
+{
+ "name": "Kartoffelwickel",
+ "dauer": "Etwa 25 Minuten kochen, 10 Minuten abkühlen; aufgelegt 30 Minuten bis höchstens 2 Stunden",
+ "oma": "Die Kartoffel ist der geduldigste Ofen, den wir haben.",
+ "lob": "Jetzt kannst du Wärme verschenken, ohne dass einer sich verbrennt.",
+ "bereit": {
+  "zutaten": "gekochte Kartoffeln mit Schale, zwei Tücher, ein Handtuch",
+  "geraete": "Kochtopf, Gabel, zwei Tücher, Handtuch, Schneidebrett zum Flachdrücken"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_kartoffel_kochen"
+   ],
+   "was": [
+    "Kartoffeln kochen"
+   ],
+   "t": "Die Kartoffeln mit Schale in Wasser weich kochen.",
+   "m": "Die Gabel geht leicht hinein.",
+   "w": "Grüne Stellen vorher wegschneiden.",
+   "a": "Das Wasser ist kochend heiß. Gieße es vorsichtig ab."
+  },
+  {
+   "b": [
+    "hk3_kartoffel_druecken"
+   ],
+   "was": [
+    "Kartoffeln im Tuch flach drücken"
+   ],
+   "t": "Heiße Kartoffeln in die Mitte eines Tuchs legen, einschlagen und flach drücken.",
+   "m": "Ein flaches, gleichmäßiges Päckchen ohne Klumpen.",
+   "w": "Nutze ein Brett, nicht die Hände.",
+   "a": "Es dampft, fass nur das Tuch am Rand.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_wickel_unterarm"
+   ],
+   "was": [
+    "Wickel am Unterarm prüfen"
+   ],
+   "t": "Das zweite Tuch herumwickeln, warten und die Wärme am Unterarm prüfen.",
+   "m": "Du hältst es eine ganze Weile ohne Zucken aus.",
+   "w": "Die Geduld schützt vor Verbrennungen.",
+   "a": "Innen kann es noch viel heißer sein als außen."
+  },
+  {
+   "b": [
+    "hk3_kartoffel_auflegen"
+   ],
+   "was": [
+    "Wickel auf den Schultern"
+   ],
+   "t": "Auf die verspannte Stelle legen und mit dem Handtuch zudecken.",
+   "m": "Es fühlt sich wohlig warm an.",
+   "w": "Abnehmen, wenn es kühl wird oder unangenehm ist."
+  }
+ ],
+ "handgriff": {
+  "name": "Flachdrücken",
+  "titel": "Den Wickel falten",
+  "bilder": [
+   [
+    "hk3_kartoffel_druecken",
+    "Die Kartoffeln in die Mitte legen und flach drücken."
+   ],
+   [
+    "kartoffelwickel",
+    "Die Seiten einschlagen, so dass nichts herausrutscht."
+   ]
+  ]
+ },
+ "zutaten": [
+  "gekochte Kartoffeln mit Schale",
+  "zwei Tücher",
+  "ein Handtuch"
+ ],
+ "falsch": [
+  "rohe grüne Kartoffeln",
+  "Eiswürfel",
+  "Wickel direkt aus dem Topf"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kartoffeln sind gedrückt. Was jetzt?",
+   "o": [
+    {
+     "t": "warten und am Unterarm prüfen",
+     "r": 1,
+     "b": "hk3_wickel_unterarm"
+    },
+    {
+     "t": "sofort auf den Hals",
+     "n": "Dann verbrennst du die Haut.",
+     "b": "kartoffelwickel"
+    }
+   ]
+  },
+  {
+   "f": "Womit machst du den Wickel?",
+   "o": [
+    {
+     "t": "mit gekochten Kartoffeln",
+     "r": 1,
+     "b": "hk3_kartoffel_druecken"
+    },
+    {
+     "t": "mit rohen Kartoffeln",
+     "n": "Roh werden sie nicht warm.",
+     "b": "z_kartoffeln"
+    }
+   ]
+  },
+  {
+   "f": "Jemand hat Fieber. Legst du den heißen Wickel auf?",
+   "o": [
+    {
+     "t": "nein",
+     "r": 1,
+     "b": "hk_q_fieber"
+    },
+    {
+     "t": "ja, gleich zwei",
+     "n": "Bei Fieber kommt keine zusätzliche Hitze drauf.",
+     "b": "kartoffelwickel"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was ist das Wichtigste vor dem Auflegen?",
+  "o": [
+   {
+    "t": "die Wärme am Unterarm prüfen"
+   },
+   {
+    "t": "mehr Wasser kochen",
+    "n": "Der Wickel ist schon fertig."
+   },
+   {
+    "t": "ihn mit Folie einpacken",
+    "n": "Folie staut die Hitze."
+   }
+  ]
+ },
+ "warum": "Kartoffeln speichern viel Wärme. Sie brauchen zum Kochen Zeit und zum Abkühlen noch einmal. Genau dieses Warten macht den Wickel sicher.",
+ "bilder": {
+  "fertig": "kartoffelwickel",
+  "bereit": "hk3_kartwickel_bereit",
+  "hk3_kartoffel_kochen": "hk3_kartoffel_kochen",
+  "hk3_kartoffel_druecken": "hk3_kartoffel_druecken",
+  "hk3_wickel_unterarm": "hk3_wickel_unterarm",
+  "hk3_kartoffel_auflegen": "hk3_kartoffel_auflegen",
+  "kartoffelwickel": "kartoffelwickel",
+  "z_kartoffeln": "z_kartoffeln",
+  "hk_q_fieber": "hk_q_fieber"
+ }
+}

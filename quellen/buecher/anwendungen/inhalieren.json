@@ -1,0 +1,159 @@
+{
+ "name": "Dampf einatmen",
+ "dauer": "Etwa 15 Minuten, davon 5 bis 10 Minuten atmen",
+ "oma": "Warm und ruhig, und nie zu heiß.",
+ "lob": "Jetzt kannst du es richtig: fest auf dem Tisch.",
+ "bereit": {
+  "zutaten": "Kamillenblüten, heißes, nicht kochendes Wasser, eine schwere Schüssel, ein großes Handtuch",
+  "geraete": "schwere Schüssel, Kessel, großes Handtuch, Tischunterlage"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_inhal_blueten"
+   ],
+   "was": [
+    "getrocknete Kamillenblüten"
+   ],
+   "t": "Eine Handvoll Kamillenblüten in die Schüssel geben.",
+   "m": "Die Schüssel steht fest und wackelt nicht.",
+   "w": "Die Schüssel muss schwer und standfest sein."
+  },
+  {
+   "b": [
+    "hk3_inhal_aufgiessen"
+   ],
+   "was": [
+    "Wasser wird aufgegossen"
+   ],
+   "t": "Heißes Wasser aufgießen, das nicht mehr sprudelt.",
+   "m": "Es dampft, aber brodelt nicht.",
+   "w": "Höchstens halb voll.",
+   "a": "Gieße langsam und halte Abstand.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_inhal_schuessel"
+   ],
+   "was": [
+    "Schüssel mit Handtuch"
+   ],
+   "t": "Zwei Minuten warten, dann erst näher kommen.",
+   "m": "Der Dampf ist nicht mehr beißend.",
+   "w": "Kurz warten schützt die Haut."
+  },
+  {
+   "b": [
+    "hk3_inhal_atmen2"
+   ],
+   "was": [
+    "Kopf unter dem Handtuch"
+   ],
+   "t": "Mit dem Handtuch über Kopf und Schüssel ruhig durch die Nase atmen.",
+   "m": "Es ist angenehm warm, du kannst gut atmen.",
+   "w": "5 bis 10 Minuten reichen.",
+   "a": "Augen zu. Bei Brennen oder Schwindel sofort aufhören."
+  }
+ ],
+ "handgriff": {
+  "name": "Sicher aufgießen",
+  "titel": "Heißes Wasser aufgießen",
+  "bilder": [
+   [
+    "hk3_inhal_aufgiessen",
+    "Langsam vom Körper weg eingießen."
+   ],
+   [
+    "hk3_inhalieren_bereit",
+    "Die Schüssel nur halb voll und fest auf dem Tisch."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Kamillenblüten",
+  "heißes, nicht kochendes Wasser",
+  "eine schwere Schüssel",
+  "ein großes Handtuch"
+ ],
+ "falsch": [
+  "kochender Topf",
+  "Öl",
+  "Zucker"
+ ],
+ "fragen": [
+  {
+   "f": "Wohin stellst du die Schüssel?",
+   "o": [
+    {
+     "t": "fest auf den Tisch",
+     "r": 1,
+     "b": "hk3_inhal_schuessel"
+    },
+    {
+     "t": "auf den Schoß",
+     "n": "Ein Stoß, und alles verbrüht dich.",
+     "b": "hk3_inhal_atmen2"
+    }
+   ]
+  },
+  {
+   "f": "Wie heiß ist das Wasser?",
+   "o": [
+    {
+     "t": "heiß, aber nicht sprudelnd",
+     "r": 1,
+     "b": "hk3_inhal_aufgiessen"
+    },
+    {
+     "t": "so kochend wie möglich",
+     "n": "Das verbrüht Haut und Schleimhaut.",
+     "b": "topf"
+    }
+   ]
+  },
+  {
+   "f": "Ein Kind hat Schnupfen. Darf es mitmachen?",
+   "o": [
+    {
+     "t": "nein",
+     "r": 1,
+     "b": "arztkoffer"
+    },
+    {
+     "t": "ja, allein an der Schüssel",
+     "n": "Kinder verbrühen sich zu leicht.",
+     "b": "hk3_inhal_atmen2"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was ist wahr?",
+  "o": [
+   {
+    "t": "Dampf kann angenehm sein, heilt aber nicht schneller"
+   },
+   {
+    "t": "Dampf heilt jede Erkältung sofort",
+    "n": "Dafür gibt es keinen Beleg."
+   },
+   {
+    "t": "Dampf ist ganz ohne Risiko",
+    "n": "Verbrühungen sind eine echte Gefahr."
+   }
+  ]
+ },
+ "warum": "Das Wasser muss erst etwas abkühlen, damit der Dampf nicht beißt. Und ruhig atmen kann man nur ohne Hast.",
+ "bilder": {
+  "fertig": "inhalieren",
+  "bereit": "hk3_inhalieren_bereit",
+  "hk3_inhal_blueten": "hk3_inhal_blueten",
+  "hk3_inhal_aufgiessen": "hk3_inhal_aufgiessen",
+  "hk3_inhal_schuessel": "hk3_inhal_schuessel",
+  "hk3_inhal_atmen2": "hk3_inhal_atmen2",
+  "hk3_inhalieren_bereit": "hk3_inhalieren_bereit",
+  "topf": "topf",
+  "arztkoffer": "arztkoffer"
+ }
+}

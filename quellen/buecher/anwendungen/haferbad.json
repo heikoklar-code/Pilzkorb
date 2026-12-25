@@ -1,0 +1,161 @@
+{
+ "name": "Haferstroh-Bad",
+ "dauer": "Etwa 45 Minuten: 5 Minuten schneiden, 20 ziehen, dann 10 bis 15 baden",
+ "oma": "Der Hafer gibt erst dem Pferd, dann uns.",
+ "lob": "Jetzt weißt du, wie man juckende Haut sanft beruhigt.",
+ "bereit": {
+  "zutaten": "etwa 100 Gramm sauberes Haferstroh, ein großer Topf Wasser, die Badewanne",
+  "geraete": "Schere oder Messer, großer Topf mit Deckel, Tuch, Sieb, Badewanne, weiches Handtuch"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk3_hafer_schneiden"
+   ],
+   "was": [
+    "Stroh wird geschnitten"
+   ],
+   "t": "Sauberes Haferstroh in kurze Stücke schneiden.",
+   "m": "Die Stücke sind fingerlang, nichts ist schimmlig.",
+   "w": "Riecht es muffig, lass es.",
+   "a": "Scharfe Halme stechen, Handschuhe helfen."
+  },
+  {
+   "b": [
+    "hk3_hafer_topf"
+   ],
+   "was": [
+    "Stroh im Topf"
+   ],
+   "t": "Mit etwa 3 Litern Wasser aufkochen und zugedeckt 20 Minuten leise ziehen lassen.",
+   "m": "Das Wasser ist goldbraun.",
+   "w": "Deckel drauf.",
+   "a": "Ein voller Topf ist schwer und heiß."
+  },
+  {
+   "b": [
+    "hk3_hafer_eingiessen"
+   ],
+   "was": [
+    "Sud wird in die Wanne geseiht"
+   ],
+   "t": "Durch ein Tuch ins Badewasser gießen.",
+   "m": "Kein Halm landet in der Wanne.",
+   "w": "Nimm Topflappen.",
+   "a": "Zum Gießen lieber zu zweit.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk3_hafer_bad"
+   ],
+   "was": [
+    "Wanne und Stroh"
+   ],
+   "t": "Lauwarm 10 bis 15 Minuten baden und sanft abtupfen.",
+   "m": "Die Haut fühlt sich weich an.",
+   "w": "Nicht rubbeln.",
+   "a": "Die Wanne kann rutschig sein."
+  }
+ ],
+ "handgriff": {
+  "name": "Seihen",
+  "titel": "Durch ein Tuch gießen",
+  "bilder": [
+   [
+    "hg_abseihen_1",
+    "Ein Tuch über das Gefäß legen."
+   ],
+   [
+    "hk3_hafer_eingiessen",
+    "Langsam gießen und das Tuch ausdrücken."
+   ]
+  ]
+ },
+ "zutaten": [
+  "etwa 100 Gramm sauberes Haferstroh",
+  "ein großer Topf Wasser",
+  "die Badewanne"
+ ],
+ "falsch": [
+  "Stroh in den Abfluss",
+  "kochend heiß baden",
+  "Bürste"
+ ],
+ "fragen": [
+  {
+   "f": "Das Stroh hat gezogen. Was jetzt?",
+   "o": [
+    {
+     "t": "durch ein Tuch gießen",
+     "r": 1,
+     "b": "hk3_hafer_eingiessen"
+    },
+    {
+     "t": "alles samt Stroh in die Wanne",
+     "n": "Das Stroh verstopft den Abfluss.",
+     "b": "hk3_hafer_topf"
+    }
+   ]
+  },
+  {
+   "f": "Wie warm soll das Bad sein?",
+   "o": [
+    {
+     "t": "lauwarm",
+     "r": 1,
+     "b": "hk3_hafer_bad"
+    },
+    {
+     "t": "sehr heiß",
+     "n": "Heißes Wasser trocknet die Haut aus.",
+     "b": "topf"
+    }
+   ]
+  },
+  {
+   "f": "Nach dem Bad?",
+   "o": [
+    {
+     "t": "sanft abtupfen",
+     "r": 1,
+     "b": "handtuch_leinen"
+    },
+    {
+     "t": "mit der Bürste schrubben",
+     "n": "Das reizt die Haut.",
+     "b": "wurzelbuerste"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wer badet nicht in Haferstroh?",
+  "o": [
+   {
+    "t": "wer Fieber hat"
+   },
+   {
+    "t": "wer trockene Haut hat",
+    "n": "Gerade dafür ist es gedacht."
+   },
+   {
+    "t": "wer gern Haferbrei isst",
+    "n": "Das spielt keine Rolle."
+   }
+  ]
+ },
+ "warum": "Kurzes Aufgießen holt zu wenig aus dem harten Halm. Erst das Kochen und Ziehen macht die Brühe kräftig.",
+ "bilder": {
+  "fertig": "haferstroh",
+  "bereit": "hk3_haferbad_bereit",
+  "hk3_hafer_schneiden": "hk3_hafer_schneiden",
+  "hk3_hafer_topf": "hk3_hafer_topf",
+  "hk3_hafer_eingiessen": "hk3_hafer_eingiessen",
+  "hk3_hafer_bad": "hk3_hafer_bad",
+  "hg_abseihen_1": "hg_abseihen_1",
+  "topf": "topf",
+  "handtuch_leinen": "handtuch_leinen",
+  "wurzelbuerste": "wurzelbuerste"
+ }
+}
