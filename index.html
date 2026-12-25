@@ -732,7 +732,12 @@ const POS={5:[[11,84],[31,72],[51,85],[71,73],[90,84]],3:[[22,80],[52,72],[80,84
 
 let st,sound=false,ac=null,VW=1000,VH=1000,walkT=null,cur=-1,tab='P',lastRes=null,msgT=0;
 const fresh=()=>({v:3,lvl:0,score:0,book:{},species:{},know:0,stage:0,basket:[],pos:{...START},map:null,hstage:0,vorrat:{},cooked:{},lure:[],trees:{},birds:{},wurm:3});
-const save=()=>{try{localStorage.setItem('pilzkorb-wald',JSON.stringify(st))}catch(e){}};
+// sRaw: Stand, den dieses Fenster zuletzt gelesen oder geschrieben hat. Hat inzwischen ein anderes Fenster
+// gespeichert, wird nicht darüber geschrieben, sondern neu geladen (sonst ginge Fortschritt verloren).
+let sRaw=null;
+const save=()=>{try{const jetzt=localStorage.getItem('pilzkorb-wald');if(sRaw!==null&&jetzt!==null&&jetzt!==sRaw){location.reload();return}
+  const t=JSON.stringify(st);localStorage.setItem('pilzkorb-wald',t);sRaw=t}catch(e){}};
+addEventListener('storage',e=>{if(e.key==='pilzkorb-wald'&&e.newValue&&e.newValue!==sRaw)location.reload()});
 const R=Math.random,rnd=a=>a[Math.floor(R()*a.length)];
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const beep=(f,d,type='sine',f2)=>{if(!sound)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;
@@ -4313,6 +4318,7 @@ const kurzHtml=p=>{const k=WB.poi[p].k[0],P=PILZK[p],L=[];
   return L.length?`<dl class="kurz">${L.map(([a,b])=>a?`<div><dt>${a}</dt><dd>${b}</dd></div>`:`<div>${b}</div>`).join('')}</dl>`:''};
 /*UMBAU-END*/
 const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
+  try{sRaw=localStorage.getItem('pilzkorb-wald')}catch(e){}
   if(!st){try{const o=JSON.parse(localStorage.getItem('pilzkorb-wald'));
     if(o&&o.v===3&&o.map)st=o;else if(o){st=Object.assign(fresh(),{lvl:o.lvl||0,score:o.score||0,book:o.book||{},species:o.species||{},know:o.know||0,stage:o.stage||0,basket:o.basket||[]});genMap()}}catch(e){}}
   if(!st){st=fresh();genMap()}
