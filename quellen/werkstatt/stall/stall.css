@@ -1,0 +1,5 @@
+.stG{display:flex;gap:6px;justify-content:center;align-items:stretch;margin-top:6px}
+.stT{display:flex;flex-direction:column;gap:2px;align-items:center;border:2px solid #8a5a32;border-radius:14px;padding:5px;flex:1 1 0;min-width:0;text-align:center}
+.stT img{width:52px;height:52px;flex:none}
+.stT div{display:flex;flex-direction:column;flex:1;align-items:center}
+.stT .go{font-size:13px;padding:6px 10px;margin-top:auto}
