@@ -102,3 +102,6 @@ Zuletzt geändert: 24.12.2026
 
 ## Vogelstimmen (25.12.2026, noch in keinem Paket)
 - 14 neue Stimmen in `snd/`, Namen in `AUFN`, Dank mit Quellen unter „Impressum und Datenschutz“. Beim nächsten Paket den Stimmen-Satz in `quellen/anleitung/anleitung.html` anpassen (nicht mehr alle von xeno-canto und nicht kommerziell).
+
+## Naturkunde Stufe 7 (25.12.2026)
+- Gruppe 1 (Zunderschwamm, Birkenporling, Schmetterlingstramete, Ziegelroter Risspilz, Mairitterling, Schneeglöckchen, Lungenkraut, Wegwarte) ist von Heiko abgenommen. Eingebaut wird erst, wenn alle Arten der Stufe fertig sind.
