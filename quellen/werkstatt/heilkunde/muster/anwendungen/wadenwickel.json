@@ -62,7 +62,7 @@
   "titel": "Den Wickel anlegen",
   "bilder": [
    [
-    "g_wickel_falten",
+    "wickeltuecher",
     "Das Tuch längs falten."
    ],
    [
@@ -108,7 +108,7 @@
     {
      "t": "eiskalt aus dem Brunnen",
      "n": "Kälte lässt frieren.",
-     "b": "eis_bach"
+     "b": "quellwasser_krug"
     }
    ]
   },
@@ -123,7 +123,7 @@
     {
      "t": "Fenster weit auf",
      "n": "Wärme braucht er jetzt.",
-     "b": "hk_q_schatten"
+     "b": "eis_bach"
     }
    ]
   }
@@ -152,9 +152,8 @@
   "wadenwickel": "wadenwickel",
   "hk3_wade_wickeln": "hk3_wade_wickeln",
   "wickeltuecher": "wickeltuecher",
-  "g_wickel_falten": "g_wickel_falten",
-  "eis_bach": "eis_bach",
+  "quellwasser_krug": "quellwasser_krug",
   "hk_q_fieber": "hk_q_fieber",
-  "hk_q_schatten": "hk_q_schatten"
+  "eis_bach": "eis_bach"
  }
 }

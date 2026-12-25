@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "g_fusswanne"
+    "hk3_fussbad_bereit"
    ],
    "was": [
     "Wanne, Tuch und Socken"
@@ -61,7 +61,7 @@
   "titel": "Heißes Wasser zugießen",
   "bilder": [
    [
-    "g_fusswanne",
+    "hk3_fussbad_bereit",
     "Das Becken nur halb voll füllen, damit Platz zum Zugießen bleibt."
    ],
    [
@@ -88,7 +88,7 @@
     {
      "t": "mit lauwarmem Wasser",
      "r": 1,
-     "b": "g_fusswanne"
+     "b": "hk3_fussbad_bereit"
     },
     {
      "t": "mit fast kochendem Wasser",
@@ -108,7 +108,7 @@
     {
      "t": "über die Füße schütten",
      "n": "Das kann verbrühen.",
-     "b": "hk3_fuss_zugiessen"
+     "b": "abkochtopf"
     }
    ]
   },
@@ -148,10 +148,11 @@
  "bilder": {
   "fertig": "hk3_fuss_socken",
   "bereit": "hk3_fussbad_bereit",
-  "g_fusswanne": "g_fusswanne",
+  "hk3_fussbad_bereit": "hk3_fussbad_bereit",
   "hk3_fuss_zugiessen": "hk3_fuss_zugiessen",
   "hk3_fuss_socken": "hk3_fuss_socken",
   "topf": "topf",
+  "abkochtopf": "abkochtopf",
   "arztkoffer": "arztkoffer"
  }
 }

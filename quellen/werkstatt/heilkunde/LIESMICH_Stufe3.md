@@ -26,3 +26,5 @@
 **Ohne eigene Quelle, vorsichtshalber so geschrieben:** Haltbarkeit der Sirupe, Koch- und Ziehzeit beim Haferstroh, Backofen 100 Grad beim Kissen, Milcheiweiß beim Quark, Zuckerkrankheit beim Fußbad und Kartoffelwickel.
 
 **Nach Heikos Durchsicht (25.12.):** Zwiebelsirup-Bilder neu in `Serie321_Prompt.txt` (nicht bestellt, Sammelbestellung; weitere Funde aus der Durchsicht vorher sammeln).
+
+**Bildprüfung aller 12 (25.12.):** Serie321, 322, 323 noch nicht bestellt. Quelle der Texte und Bildzuordnung: `quelle3/daten3.py`. `neu~alt` heißt: das neue Bild, sobald es in `img/motive/` liegt. Danach `python3 -B quellen/werkstatt/heilkunde/quelle3/schreib.py`.

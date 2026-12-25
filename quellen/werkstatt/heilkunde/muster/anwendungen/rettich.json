@@ -34,10 +34,12 @@
   },
   {
    "b": [
-    "hk3_rettich_loch"
+    "hk3_rettich_loch",
+    "hk3_rettich_aufsetzen"
    ],
    "was": [
-    "Loch unten"
+    "Loch wird unten gebohrt",
+    "Rettich sitzt auf dem Glas"
    ],
    "t": "Unten mit einem Holzspieß ein kleines Loch bis in die Mulde bohren und den Rettich aufs Glas setzen.",
    "m": "Der Rettich sitzt fest und wackelt nicht.",
@@ -46,10 +48,12 @@
   },
   {
    "b": [
-    "rettich_honig"
+    "rettich_honig",
+    "hk3_rettich_saft"
    ],
    "was": [
-    "Honig in der Mulde"
+    "Honig in der Mulde",
+    "Saft steht im Glas"
    ],
    "t": "Honig einfüllen, Deckel auflegen und über Nacht stehen lassen.",
    "m": "Im Glas steht Saft.",
@@ -159,7 +163,9 @@
   "hk3_rettich_deckel": "hk3_rettich_deckel",
   "hk3_rettich_aushoehlen": "hk3_rettich_aushoehlen",
   "hk3_rettich_loch": "hk3_rettich_loch",
+  "hk3_rettich_aufsetzen": "hk3_rettich_aufsetzen",
   "rettich_honig": "rettich_honig",
+  "hk3_rettich_saft": "hk3_rettich_saft",
   "abkochtopf": "abkochtopf",
   "honigglas": "honigglas",
   "z_salz": "z_salz",

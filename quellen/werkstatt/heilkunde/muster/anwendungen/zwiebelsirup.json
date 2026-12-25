@@ -119,7 +119,7 @@
     {
      "t": "sofort wegschütten",
      "n": "Der Saft kommt erst mit der Zeit.",
-     "b": "haarsieb"
+     "b": "hg_abseihen_2"
     }
    ]
   },
@@ -169,7 +169,7 @@
   "z_essig": "z_essig",
   "z_salz": "z_salz",
   "g_anbraten": "g_anbraten",
-  "haarsieb": "haarsieb",
+  "hg_abseihen_2": "hg_abseihen_2",
   "hk_q_kuehlschrank": "hk_q_kuehlschrank",
   "hk_q_sonne": "hk_q_sonne"
  }

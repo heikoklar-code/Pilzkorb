@@ -50,7 +50,7 @@
     "kartoffelwickel"
    ],
    "was": [
-    "fertiger Wickel"
+    "Wickel auf den Schultern"
    ],
    "t": "Auf die verspannte Stelle legen und mit dem Handtuch zudecken.",
    "m": "Es fühlt sich wohlig warm an.",
@@ -66,7 +66,7 @@
     "Die Kartoffeln in die Mitte legen und flach drücken."
    ],
    [
-    "g_wickel_falten",
+    "kartoffelwickel",
     "Die Seiten einschlagen, so dass nichts herausrutscht."
    ]
   ]
@@ -103,12 +103,12 @@
     {
      "t": "mit gekochten Kartoffeln",
      "r": 1,
-     "b": "z_kartoffeln"
+     "b": "hk3_kartoffel_druecken"
     },
     {
-     "t": "mit Eis",
-     "n": "Das ist ein kalter Umschlag, etwas ganz anderes.",
-     "b": "eis_bach"
+     "t": "mit rohen Kartoffeln",
+     "n": "Roh werden sie nicht warm.",
+     "b": "z_kartoffeln"
     }
    ]
   },
@@ -152,9 +152,7 @@
   "hk3_kartoffel_druecken": "hk3_kartoffel_druecken",
   "hk3_wickel_unterarm": "hk3_wickel_unterarm",
   "kartoffelwickel": "kartoffelwickel",
-  "g_wickel_falten": "g_wickel_falten",
   "z_kartoffeln": "z_kartoffeln",
-  "eis_bach": "eis_bach",
   "hk_q_fieber": "hk_q_fieber"
  }
 }

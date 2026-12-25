@@ -63,7 +63,7 @@
   "titel": "Durch ein Tuch gießen",
   "bilder": [
    [
-    "hk3_haferbad_bereit",
+    "hg_abseihen_1",
     "Ein Tuch über das Gefäß legen."
    ],
    [
@@ -124,7 +124,7 @@
     {
      "t": "mit der Bürste schrubben",
      "n": "Das reizt die Haut.",
-     "b": "wickeltuecher"
+     "b": "wurzelbuerste"
     }
    ]
   }
@@ -153,9 +153,9 @@
   "hk3_hafer_topf": "hk3_hafer_topf",
   "hk3_hafer_eingiessen": "hk3_hafer_eingiessen",
   "haferstroh": "haferstroh",
-  "hk3_haferbad_bereit": "hk3_haferbad_bereit",
+  "hg_abseihen_1": "hg_abseihen_1",
   "topf": "topf",
   "handtuch_leinen": "handtuch_leinen",
-  "wickeltuecher": "wickeltuecher"
+  "wurzelbuerste": "wurzelbuerste"
  }
 }

@@ -33,7 +33,7 @@
   },
   {
    "b": [
-    "haarsieb"
+    "hk_thymian_seihen"
    ],
    "was": [
     "durch ein Sieb gießen"
@@ -73,11 +73,7 @@
   "bilder": [
    [
     "hk3_sirup_einkochen",
-    "Leise kochen lassen, nicht sprudeln wie wild."
-   ],
-   [
-    "holzloeffel",
-    "Mit dem Löffel prüfen: Der Sirup soll langsam ablaufen."
+    "Leise kochen lassen, nicht sprudeln wie wild. Mit dem Löffel prüfen: Der Sirup soll langsam ablaufen."
    ]
   ]
  },
@@ -166,10 +162,9 @@
   "bereit": "hk3_thymiansirup_bereit",
   "thymian": "thymian",
   "hk3_thymian_ziehen": "hk3_thymian_ziehen",
-  "haarsieb": "haarsieb",
+  "hk_thymian_seihen": "hk_thymian_seihen",
   "hk3_sirup_einkochen": "hk3_sirup_einkochen",
   "thymiansirup": "thymiansirup",
-  "holzloeffel": "holzloeffel",
   "z_salz": "z_salz",
   "z_senf": "z_senf",
   "hk_q_kuehlschrank": "hk_q_kuehlschrank",

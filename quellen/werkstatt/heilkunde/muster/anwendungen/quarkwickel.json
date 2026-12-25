@@ -10,7 +10,7 @@
  "schritte": [
   {
    "b": [
-    "z_quark"
+    "hk3_quarkwickel_bereit"
    ],
    "was": [
     "Schüssel mit Quark"
@@ -91,7 +91,7 @@
     {
      "t": "sofort auflegen",
      "n": "Zu kalt ist nicht angenehm.",
-     "b": "hk_q_kuehlschrank"
+     "b": "hk3_quark_knie"
     }
    ]
   },
@@ -121,7 +121,7 @@
     {
      "t": "erst morgen früh",
      "n": "Warmer Quark kühlt nicht mehr.",
-     "b": "hk_q_schatten"
+     "b": "hk3_quark_knie"
     }
    ]
   }
@@ -146,12 +146,11 @@
  "bilder": {
   "fertig": "hk3_quark_knie",
   "bereit": "hk3_quarkwickel_bereit",
-  "z_quark": "z_quark",
+  "hk3_quarkwickel_bereit": "hk3_quarkwickel_bereit",
   "quarkwickel": "quarkwickel",
   "g_wickel_falten": "g_wickel_falten",
   "hk3_quark_knie": "hk3_quark_knie",
-  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
-  "hk_q_wunde": "hk_q_wunde",
-  "hk_q_schatten": "hk_q_schatten"
+  "z_quark": "z_quark",
+  "hk_q_wunde": "hk_q_wunde"
  }
 }

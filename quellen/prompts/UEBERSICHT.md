@@ -346,3 +346,6 @@ Serie 271, Stand 25.12.: 14 Bilder gesammelt (dazu Filetieren neu, V-Schnitt, ne
 
 ## Serie 321 (25.12.2026)
 6 Bilder Zwiebelsirup (Heilkunde Stufe 3, einheitliches Schraubglas). Keine Artbilder. Für die Sammelbestellung, noch nicht bestellt.
+
+## Serie 322 und 323 (25.12.2026)
+29 Bilder Heilkunde Stufe 3 nach Heikos Durchsicht (einheitliche Gefäße, Abseihen). Keine Artbilder. Zusammen mit Serie 321 eine Bestellung, noch nicht bestellt.

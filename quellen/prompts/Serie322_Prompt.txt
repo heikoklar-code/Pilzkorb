@@ -1,0 +1,19 @@
+Erstelle 15 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Hausmittel aus der Küche. Alles soll handgemacht aussehen, wie in einer alten Küche, keine Markennamen, keine Personen (Hände, Füße oder Körperteile nur, wo genannt, immer Erwachsene, sittsam bekleidet). Es sind keine anderen Blüten oder Kräuter zu sehen als die genannten.
+
+1. hk3_thymiansirup_bereit.png: Auf einem Holzbrett bereitgelegt: ein Bund frischer Thymian, ein Wasserkessel, eine bauchige durchsichtige Glaskanne mit Glasdeckel (leer), ein Metallsieb, ein cremeweißer Emaille-Kochtopf, ein Schälchen Zucker, eine kleine runde Glasflasche mit Korken (leer), ein Trichter
+2. hk3_thymian_aufgiessen.png: Aus einem Wasserkessel wird dampfendes Wasser in eine bauchige durchsichtige Glaskanne mit Glasdeckel auf frische Thymianzweige gegossen, der Glasdeckel liegt daneben
+3. hk3_thymian_seihen_topf.png: Zwei Hände gießen goldbraunen Thymiansud aus eine bauchige durchsichtige Glaskanne mit Glasdeckel durch ein Metallsieb in einen cremeweißen Emaille-Kochtopf, die Thymianzweige bleiben im Sieb, der Strahl ist deutlich sichtbar
+4. hk3_thymian_abfuellen.png: Heißer goldbrauner Sirup wird aus einer Kelle durch einen Trichter in eine kleine runde Glasflasche mit Korken gefüllt, die Flasche ist halb voll
+5. hk3_rettich_bohren.png: Ein oben ausgehöhlter schwarzer Rettich liegt umgedreht auf einem Holzbrett, eine Hand hält ihn fest, die andere bohrt mit einem Holzspieß von unten ein kleines Loch in die Spitze
+6. hk3_rettich_aufsetzen.png: Ein ausgehöhlter schwarzer Rettich mit offener Mulde sitzt aufrecht und stabil auf dem Rand von: ein gerades durchsichtiges Trinkglas (noch leer)
+7. hk3_rettich_honig_rein.png: Flüssiger Honig läuft von einem Löffel in die Mulde eines schwarzen Rettichs, der auf einem geraden durchsichtigen Trinkglas sitzt
+8. hk3_rettich_saft.png: Ein schwarzer Rettich mit aufgelegtem Deckel sitzt auf einem geraden durchsichtigen Trinkglas, im Glas steht zwei Finger hoch bernsteinfarbener Saft
+9. hk3_zwiebelsack_bereit.png: Auf einem Holzbrett bereitgelegt: eine Zwiebel, ein Küchenmesser, ein dünnes helles Baumwolltuch, eine Schnur, ein kleiner Edelstahltopf mit passendem Deckel, eine Wollmütze
+10. hk3_sack_belegen.png: Ein dünnes helles Baumwolltuch liegt ausgebreitet auf einem Holzbrett, in der Mitte ein Häufchen fein gehackte Zwiebeln, zwei Hände heben die Ecken an
+11. hk3_kartoffel_kochen.png: Ein großer cremeweißer Emailletopf mit dunkelblauem Rand ohne Deckel mit ungeschälten Kartoffeln in sprudelndem Wasser, eine Gabel prüft eine Kartoffel
+12. hk3_kartoffel_auflegen.png: Ein sitzender Erwachsener von hinten, nur Nacken und Schultern, bekleidet mit einem ärmellosen Hemd; auf Nacken und Schultern liegt ein flaches helles Leinenpäckchen mit Kartoffeln, darüber legt eine Hand ein Handtuch
+13. hk3_quark_streichen.png: Eine Hand streicht mit einem Holzlöffel Quark gleichmäßig auf die Mitte eines hellen Leinentuchs, daneben eine weiße Keramikschüssel mit blauem Rand
+14. hk3_kohl_walzen.png: Ein dunkelgrünes krauses Wirsingblatt ohne Mittelrippe liegt auf einem hellen Tuch, zwei Hände rollen mit einem Nudelholz darüber, das Blatt glänzt feucht
+15. hk3_kohl_abnehmen.png: Ein sitzender Erwachsener, seitlich das ganze angewinkelte Bein bis zum nackten Fuß; zwei Hände nehmen Wirsingblätter und Tuch vom Knie ab, die Haut darunter ist leicht gerötet
+
+Benenne jede Datei genau wie angegeben (Kleinbuchstaben, ohne Umlaute). Pack alle 15 PNG-Dateien in eine ZIP-Datei. Nenne die ZIP-Datei genau: Serie322_Pilzkorb.zip

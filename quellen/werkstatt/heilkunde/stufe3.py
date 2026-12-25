@@ -56,7 +56,7 @@ STUFE = [
    ['Wenn ein Knöchel warm und dick wurde oder der Hals weh tat, stellte ich Quark auf den Tisch. Er soll nicht eiskalt sein, darum holen wir ihn eine halbe Stunde vorher aus dem Kühlschrank.',
     'Wir streichen ihn etwa einen halben Zentimeter dick auf die Mitte eines Tuchs und klappen die Ränder ein, so dass zur Haut nur eine Lage zeigt. Darüber kommt ein Handtuch. Nach einer Viertelstunde bis zwanzig Minuten ist er warm und wird gewechselt oder weggenommen. Die Haut waschen wir danach ab.',
     'Quark kühlt angenehm, das spürt jeder. Dass er mehr kann als kühlen, ist nicht sicher bewiesen. Offene Wunden und kaputte Haut bleiben frei. Wer Milcheiweiß nicht verträgt, lässt ihn weg. Ist eine Stelle heiß, rot und wird schnell schlimmer, mit Fieber, oder kannst du das Gelenk nicht bewegen, gehst du zum Arzt.']),
- r('kohlwickel', 'Kohlwickel', ['wirsing', 'nudelholz', 'kohlwickel'], {},
+ r('kohlwickel', 'Kohlwickel', ['wirsing', 'hk3_kohl_rippe', 'hk3_kohl_knie'], {},
    ['Wirsing oder Weißkohl', 'ein Nudelholz', 'ein Tuch und eine Binde'],
    ['Die äußeren Blätter ablösen und waschen', 'Die dicke Mittelrippe herausschneiden', 'Die Blätter walzen, bis Saft kommt', 'Dachziegelartig auf die Stelle legen', 'Mit dem Tuch festbinden und mindestens eine Stunde liegen lassen'],
    ['die Blätter in Fett braten', 'auf offene Wunden legen', 'Plastikfolie fest herumwickeln'],

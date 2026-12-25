@@ -73,7 +73,7 @@
   "titel": "Ein Säckchen binden",
   "bilder": [
    [
-    "g_wickel_falten",
+    "hk3_sack_belegen",
     "Die Mitte des Tuchs belegen."
    ],
    [
@@ -164,7 +164,7 @@
   "hk3_sack_daempfen": "hk3_sack_daempfen",
   "hk3_sack_pruefen": "hk3_sack_pruefen",
   "hk3_sack_ohr": "hk3_sack_ohr",
-  "g_wickel_falten": "g_wickel_falten",
+  "hk3_sack_belegen": "hk3_sack_belegen",
   "arztkoffer": "arztkoffer"
  }
 }
