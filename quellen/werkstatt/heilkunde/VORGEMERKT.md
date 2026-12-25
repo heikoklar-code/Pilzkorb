@@ -9,4 +9,4 @@ Die Naturkunde verweist hierher, ein Eintrag fehlt noch. Volle Liste: `/mnt/proj
 - Pilze und Bäume: alle geschrieben (25.12.2026), siehe `LIESMICH_Zusatz.md` und `LIESMICH_Zusatz_B.md`, noch nicht im Spiel
 - Giftige, nur erzählen, keine Anleitung: Aronstab, Einbeere, Fingerhut, Herbstzeitlose, Maiglöckchen, Schierling, Seidelbast, Zwergholunder
 
-- **Wacholderbeere** (Verdauung, aus Naturkunde Stufe 7): an den Strang „Zusatz: Kräuter und Früchte“ gegeben (25.12.2026).
+- **Wacholderbeere** (Verdauung, aus Naturkunde Stufe 7): geschrieben in `zusatz_a2.py` (25.12.2026), 3 Bilder fehlen, noch nicht im Spiel.

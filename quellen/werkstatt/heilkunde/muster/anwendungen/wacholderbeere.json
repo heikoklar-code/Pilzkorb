@@ -1,0 +1,143 @@
+{
+ "name": "Wacholderbeerentee",
+ "dauer": "Eine Viertelstunde",
+ "oma": "Zum fetten Braten gehört eine Wacholderbeere, und danach vielleicht ein Tässchen.",
+ "lob": "Jetzt weißt du, warum Wacholder ins Sauerkraut gehört.",
+ "bereit": {
+  "zutaten": "getrocknete Wacholderbeeren, Wasser",
+  "geraete": "Teelöffel, Mörser, Teekanne mit Deckel, Sieb, Tasse, Wasserkessel"
+ },
+ "bilder": {
+  "fertig": "hka_wacholder_seihen",
+  "bereit": "hka_wacholder_bereit",
+  "z_wacholder": "z_wacholder",
+  "hka_wacholder_moersern": "hka_wacholder_moersern",
+  "hk_teekanne_zu": "hk_teekanne_zu",
+  "hka_wacholder_seihen": "hka_wacholder_seihen",
+  "q_z_wacholder": "z_wacholder",
+  "q_moerser": "hka_wacholder_moersern",
+  "q_kanne": "hk_teekanne_zu",
+  "q_arzt": "hk_q_arzt"
+ },
+ "schritte": [
+  {
+   "b": [
+    "z_wacholder"
+   ],
+   "was": [
+    "reife, dunkle Beeren"
+   ],
+   "t": "Einen knappen Teelöffel reife, trockene Beeren abmessen.",
+   "m": "Blauschwarz, die grünen bleiben draußen.",
+   "w": "Wenige genügen, sie sind kräftig."
+  },
+  {
+   "b": [
+    "hka_wacholder_moersern"
+   ],
+   "was": [
+    "Beeren im Mörser"
+   ],
+   "t": "Die Beeren im Mörser andrücken, nicht zu Pulver reiben.",
+   "m": "Es duftet würzig nach Harz.",
+   "w": "Erst offen geben sie ihr Öl her."
+  },
+  {
+   "b": [
+    "hk_teekanne_zu"
+   ],
+   "was": [
+    "Kanne mit Deckel"
+   ],
+   "t": "Mit sprudelnd kochendem Wasser übergießen und zehn Minuten zudecken.",
+   "m": "Der Deckel bleibt drauf.",
+   "w": "So zieht der Duft nicht davon."
+  },
+  {
+   "b": [
+    "hka_wacholder_seihen",
+    "fertig"
+   ],
+   "was": [
+    "Tee läuft durchs Sieb",
+    "fertiger Tee"
+   ],
+   "t": "Abseihen und zum Essen trinken.",
+   "m": "Er schmeckt herb und würzig.",
+   "w": "Höchstens drei Tassen am Tag, nach vier Wochen Pause."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Wacholderbeeren",
+  "Wasser"
+ ],
+ "falsch": [
+  "unbekannte Beeren",
+  "eine ganze Schale Beeren",
+  "Öl"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Beeren nimmst du?",
+   "o": [
+    {
+     "t": "dunkle, reife vom Wacholder mit spitzen Nadeln",
+     "b": "q_z_wacholder",
+     "r": 1
+    },
+    {
+     "t": "Beeren von einem Zierstrauch im Garten",
+     "b": "q_z_wacholder",
+     "n": "Manche Zierwacholder sind giftig."
+    }
+   ]
+  },
+  {
+   "f": "Was machst du vor dem Aufgießen?",
+   "o": [
+    {
+     "t": "andrücken",
+     "b": "q_moerser",
+     "r": 1
+    },
+    {
+     "t": "in Zucker wälzen",
+     "b": "q_moerser",
+     "n": "Das braucht es nicht."
+    }
+   ]
+  },
+  {
+   "f": "Die Nachbarin hat kranke Nieren. Was rätst du?",
+   "o": [
+    {
+     "t": "den Tee weglassen und die Ärztin fragen",
+     "b": "q_arzt",
+     "r": 1
+    },
+    {
+     "t": "jeden Tag eine Kanne",
+     "b": "q_kanne",
+     "n": "Das Öl kann die Nieren reizen."
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange darfst du den Tee höchstens am Stück trinken?",
+  "o": [
+   {
+    "t": "vier Wochen"
+   },
+   {
+    "t": "das ganze Jahr",
+    "n": "Das ist zu lang."
+   },
+   {
+    "t": "solange der Vorrat reicht",
+    "n": "Nach vier Wochen ist Pause."
+   }
+  ]
+ },
+ "warum": "Das Öl steckt in der Beere. Angedrückt und zugedeckt geht es ins Wasser und nicht in die Luft."
+}

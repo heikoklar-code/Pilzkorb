@@ -15,3 +15,12 @@ Gundermann, Giersch, Vogelmiere, Knoblauchsrauke, Sauerampfer, Scharbockskraut, 
 - Hildegard, Physica (deutsch): https://www.imagomundi.biz/wp-content/uploads/2022/02/PNHG71-Naturkunde-Hildegard_von_Bingen.pdf
 - Knoblauchsrauke https://utopia.de/ratgeber/knoblauchsrauke-anwendung-und-wirkung-des-krauts · Sauerampfer https://www.ptaheute.de/serien/heimische-heilpflanzen/sauerampfer-salatgewuerz-und-erkaeltungsmittel · Scharbockskraut https://www.apotheken.de/alternativmedizin/heilpflanzen/12639-scharbockskraut · Lungenkraut https://therapeutika.ch/Pulmonaria+officinalis · Hagebutte https://www.doccheck.com/de/detail/articles/14294-arthrose-heilsame-hagebutte
 - Erkennen und Sammeln: `quellen/wissen/<art>.md`
+
+## Nachtrag: Wacholderbeere (25.12.2026, nach Heikos Ja)
+**Fertig geschrieben, noch nicht im Spiel:** `zusatz_a2.py` (Text, Merksätze, Fragen), `muster/anwendungen/wacholderbeere.json` (Durchspielen). Die 14 anderen sind schon eingebaut, nur dieser Eintrag ist neu.
+**Es fehlen 3 Bilder** (für die nächste Sammelbestellung, niedrige Qualität, noch nicht bestellt; vorhanden sind `z_wacholder`, `hk_teekanne_zu`):
+- hka_wacholder_bereit: Holzbrett mit kleiner Schale dunkler Wacholderbeeren, grauem Steinmörser, weißer Porzellan-Teekanne mit Deckel, kleinem Metallsieb, weißer Tasse, Teelöffel und Kupferkessel
+- hka_wacholder_moersern: grauer Steinmörser mit Stößel, darin blauschwarze Wacholderbeeren, angedrückt und aufgebrochen, ganze Beeren noch erkennbar
+- hka_wacholder_seihen: weiße Porzellan-Teekanne gießt durch ein kleines Metallsieb mit angedrückten dunklen Wacholderbeeren blass gelblichen Tee in eine weiße Tasse
+**Quellen:** https://lfl.bayern.de/mam/cms04/wissenstransfer/dateien/w41_wacholder-ein_arzneilich_interessanter_baum.pdf (Verdauung, Kneipp) · https://www.altmeyers.org/de/naturheilkunde/juniperi-fructus-22368 (Tee, Dauer, wer ihn weglässt) · https://www.ptaheute.de/serien/heimische-heilpflanzen/wacholder-mehr-als-ein-gewuerz (Menge, Nieren) · https://www.helsana.ch/de/blog/ernaehrung/heilende-ernaehrung/wacholder.html (Beerenkur) · Hildegard nach `quellen/wissen/wacholderbeere.md`.
+**Unsicher:** Ob Wacholder gesunden Nieren wirklich schadet, ist umstritten; die Vorsicht bei kranken Nieren bleibt.
