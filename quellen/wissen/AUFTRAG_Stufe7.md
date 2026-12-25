@@ -9,6 +9,14 @@ Zusätzlich:
 - Lies deine Gruppe am Ende einmal quer durch, damit sich auch zwischen den 8 Arten nichts wiederholt.
 - Bild: `img/motive/<Schlüssel>.webp` muss zur Art passen (ansehen). Fehlt eines, nur melden, **nichts bestellen**.
 
+## Abgesprochene Regeln aus Gruppe 1 (Heiko, 25.12.2026)
+- **Wirkung tief recherchieren:** Wo eine Art als Heil- oder Vitalpflanze gilt, altes Wissen ernst nehmen (z. B. chinesische und europäische Überlieferung) und daneben die Forschung mit Zahlen. Ehrlich sagen, was belegt ist und was nicht.
+- **Hildegard von Bingen** bei Kräutern und Sträuchern mit prüfen. Die ganze Übersetzung mit `curl` und `pdftotext` lesen: https://www.imagomundi.biz/wp-content/uploads/2022/02/PNHG71-Naturkunde-Hildegard_von_Bingen.pdf (nur Kapitel nennen, die wirklich dastehen; fertige Kräuter: `quellen/werkstatt/heilkunde/hildegard.md`).
+- **Anwendungen:** kurz nennen und auf die **Heilkunde** verweisen, keine Anleitung in der Naturkunde. Am Ende melden, welche Anwendungen in der Heilkunde noch fehlen.
+- **Warnhinweise** nur dort, wo wirklich etwas passieren kann, kurz und sachlich.
+- Stufen 1 bis 7 ohne Wiederholungen, jede Stufe höherwertig.
+- Zum Schluss ein PDF mit Bildern nach `/mnt/project-files/naturkunde/Stufe7_GruppeN.pdf` zur Abnahme.
+
 ## Gruppen (nacheinander, die nächste erst nach Heikos Abnahme)
 | Nr. | Dateien |
 |---|---|
