@@ -4,6 +4,8 @@
 
 **Bilder:** alle 39 liegen in `img/motive/` (geprüft 25.12., 3 davon durch Serie 304 ersetzt).
 
+**Offen (Hinweis von Heiko 25.12.):** Die fertigen Gläser zeigen noch ganze Pflanzen. Neu: `Serie320_Prompt.txt` (`hk_*_fertig`), noch nicht bestellt. Danach in `stufe4.py` (drittes Bild) und `muster/anwendungen/*.json` (`fertig`, `s3`) eintragen; die alten Motive bleiben für andere Stellen.
+
 **Einbauen (nach den Bildern):** wie Stufe 5 (`LIESMICH.md`). `stufe4.py` ersetzt den Block "Öle und Essige" in `quellen/buecher/inhalt.py`, gleiche Schlüssel und Zutaten. `EINLEITUNG` an den Anfang der Stufe.
 
 **Vorsicht im Text, bewusst so:** Kräuteröle nur für die Haut (BfR rät wegen Botulismus von selbst gemachten Kräuterölen zum Essen ab). Nicht belegte Wirkungen sind so benannt.
