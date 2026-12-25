@@ -11,11 +11,11 @@
   "fertig": "kamillentee",
   "bereit": "hk_kamille_bereit",
   "aufguss": "hk_kamille_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_kamille_seihen",
   "trocken": "t_kamille",
   "pflanze": "kamille",
-  "q_tee_deckel": "emaille_kanne",
+  "q_tee_deckel": "hk_teekanne_zu",
   "q_z_zucker": "z_zucker",
   "q_kamille_hohl": "kamille_hohl",
   "q_hundskamille": "hundskamille",
@@ -51,7 +51,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

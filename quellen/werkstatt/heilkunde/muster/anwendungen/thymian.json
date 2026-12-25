@@ -11,13 +11,13 @@
   "fertig": "hk_thymian_tee",
   "bereit": "hk_thymian_bereit",
   "aufguss": "hk_thymian_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_thymian_seihen",
   "trocken": "t_thymian",
   "pflanze": "thymian",
   "q_thymian_biene": "thymian_biene",
   "q_hk_q_ritzen": "hk_q_ritzen",
-  "q_tee_deckel": "emaille_kanne",
+  "q_tee_deckel": "hk_teekanne_zu",
   "q_z_zucker": "z_zucker",
   "q_honigglas": "honigglas",
   "q_teekessel_feuer": "teekessel_feuer"
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

@@ -11,7 +11,7 @@
   "fertig": "hk_holubluete_tee",
   "bereit": "hk_holubluete_bereit",
   "aufguss": "hk_holubluete_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_holubluete_seihen",
   "trocken": "holunderblueten_trocken",
   "pflanze": "holu_bluete",
@@ -62,7 +62,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",

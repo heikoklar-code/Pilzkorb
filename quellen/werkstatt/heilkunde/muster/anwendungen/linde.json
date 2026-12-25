@@ -11,7 +11,7 @@
   "fertig": "lindenbluetentee",
   "bereit": "hk_linde_bereit",
   "aufguss": "hk_linde_aufguss",
-  "deckel": "emaille_kanne",
+  "deckel": "hk_teekanne_zu",
   "seihen": "hk_linde_seihen",
   "trocken": "lindenblueten_trocken",
   "pflanze": "linde_bluete",
@@ -51,7 +51,7 @@
     "deckel"
    ],
    "was": [
-    "Deckel auf der Kanne"
+    "geschlossene Teekanne"
    ],
    "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
    "m": "Das Wasser nimmt Farbe an und duftet.",
