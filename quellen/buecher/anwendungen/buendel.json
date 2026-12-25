@@ -1,0 +1,157 @@
+{
+ "name": "Kräuter zum Strauß binden und trocknen",
+ "dauer": "Zehn Minuten binden, dann etwa eine Woche trocknen, manchmal zwei",
+ "oma": "Wenn es raschelt wie altes Laub, ist es gut.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "frische Kräuter vom trockenen Vormittag",
+  "geraete": "Schere, Korb, Schnur, Schraubgläser, Etiketten und Stift"
+ },
+ "bilder": {
+  "fertig": "g_beschriften",
+  "bereit": "hk_buendel_bereit",
+  "ernten": "hk_buendel_ernten",
+  "sortieren": "hk_buendel_sortieren",
+  "binden": "hk_buendel_binden",
+  "haengen": "kraeuterbuendel",
+  "glas": "g_beschriften",
+  "q_hk_buendel_ernten": "hk_buendel_ernten",
+  "q_hk_q_regen": "hk_q_regen",
+  "q_kraeuter_trocknen": "kraeuter_trocknen",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_g_beschriften": "g_beschriften",
+  "q_hk_buendel_binden": "hk_buendel_binden"
+ },
+ "schritte": [
+  {
+   "b": [
+    "ernten"
+   ],
+   "was": [
+    "Ernten am trockenen Vormittag"
+   ],
+   "t": "An einem trockenen Vormittag ernten, wenn der Tau weg ist.",
+   "m": "Die Blätter fühlen sich trocken an.",
+   "w": "Lass genug stehen."
+  },
+  {
+   "b": [
+    "sortieren"
+   ],
+   "was": [
+    "Welke Teile aussortieren"
+   ],
+   "t": "Welke, fleckige und angefressene Teile weglegen.",
+   "m": "Übrig bleibt nur Heiles.",
+   "w": "Das Aussortierte kommt auf den Kompost."
+  },
+  {
+   "b": [
+    "binden"
+   ],
+   "was": [
+    "Kleinen Strauß binden"
+   ],
+   "t": "Fünf bis acht Stängel mit der Schnur zusammenbinden.",
+   "m": "Der Strauß ist locker, man kann durchschauen.",
+   "w": "Lieber zwei kleine als einen dicken."
+  },
+  {
+   "b": [
+    "haengen"
+   ],
+   "was": [
+    "Sträuße kopfüber im Schatten"
+   ],
+   "t": "Kopfüber an einen schattigen, luftigen Platz hängen.",
+   "m": "Nach etwa einer Woche rascheln sie.",
+   "w": "Nicht über den Herd, da wird es feucht."
+  },
+  {
+   "b": [
+    "glas"
+   ],
+   "was": [
+    "Beschriftete Gläser"
+   ],
+   "t": "Abstreifen, in trockene Gläser füllen, Name und Datum drauf, dunkel stellen.",
+   "m": "Nichts beschlägt im Glas.",
+   "w": "Höchstens ein Jahr, dann ist neue Ernte.",
+   "a": "Schimmelt oder müffelt etwas: alles wegwerfen."
+  }
+ ],
+ "zutaten": [
+  "frische trockene Kräuter",
+  "eine Schnur",
+  "saubere Gläser"
+ ],
+ "falsch": [
+  "eine Plastiktüte",
+  "Wasser zum Besprühen",
+  "pralle Sonne"
+ ],
+ "fragen": [
+  {
+   "f": "Wann erntest du?",
+   "o": [
+    {
+     "t": "gleich nach dem Regen",
+     "n": "Nasses schimmelt.",
+     "b": "q_hk_q_regen"
+    },
+    {
+     "t": "am trockenen Vormittag",
+     "r": 1,
+     "b": "q_hk_buendel_ernten"
+    }
+   ]
+  },
+  {
+   "f": "Wohin hängst du die Sträuße?",
+   "o": [
+    {
+     "t": "in den Schatten, wo Luft hinkommt",
+     "r": 1,
+     "b": "q_kraeuter_trocknen"
+    },
+    {
+     "t": "in die pralle Sonne",
+     "n": "Die Sonne nimmt Duft und Farbe.",
+     "b": "q_hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Wann darf es ins Glas?",
+   "o": [
+    {
+     "t": "wenn es noch biegsam ist",
+     "n": "Biegsam heißt noch feucht.",
+     "b": "q_hk_buendel_binden"
+    },
+    {
+     "t": "wenn es zwischen den Fingern bröselt",
+     "r": 1,
+     "b": "q_g_beschriften"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was schreibst du aufs Glas?",
+  "o": [
+   {
+    "t": "Name und Datum"
+   },
+   {
+    "t": "Nur den Preis",
+    "n": "Dann weißt du nicht, was drin ist."
+   },
+   {
+    "t": "Gar nichts",
+    "n": "Im Winter sieht alles gleich aus."
+   }
+  ]
+ },
+ "warum": "Das Wasser muss langsam aus Blättern und Stängeln heraus. Ohne Sonne bleiben Duft und Farbe, und was noch feucht ist, schimmelt im Glas."
+}

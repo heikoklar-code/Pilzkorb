@@ -1,0 +1,154 @@
+{
+ "name": "Blüten auf Papier trocknen",
+ "dauer": "Drei bis sieben Tage",
+ "oma": "Jede Blüte braucht ihren eigenen Platz.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "offene Ringelblumenblüten oder andere Blüten aus dem Garten",
+  "geraete": "Korb, sauberes Papier, dunkles Glas oder Dose, Etikett und Stift"
+ },
+ "bilder": {
+  "fertig": "t_ringelblume",
+  "bereit": "hk_blueten_bereit",
+  "pfluecken": "hk_blueten_pfluecken",
+  "schuetteln": "hk_blueten_schuetteln",
+  "legen": "blueten_papier",
+  "wenden": "hk_blueten_wenden",
+  "glas": "t_ringelblume",
+  "q_blueten_papier": "blueten_papier",
+  "q_t_ringelblume": "t_ringelblume",
+  "q_hk_q_schatten": "hk_q_schatten",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_hk_blueten_pfluecken": "hk_blueten_pfluecken"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pfluecken"
+   ],
+   "was": [
+    "Offene Ringelblumen pflücken"
+   ],
+   "t": "Offene Blüten am späten Vormittag pflücken.",
+   "m": "Sie sind trocken und ganz aufgeblüht.",
+   "w": "Ein paar bleiben für Bienen und Samen."
+  },
+  {
+   "b": [
+    "schuetteln"
+   ],
+   "was": [
+    "Blüte ausschütteln"
+   ],
+   "t": "Kleine Tierchen vorsichtig herausschütteln.",
+   "m": "Nichts krabbelt mehr.",
+   "w": "Die dürfen wieder in den Garten."
+  },
+  {
+   "b": [
+    "legen"
+   ],
+   "was": [
+    "Blüten einzeln auf Papier"
+   ],
+   "t": "Einzeln nebeneinander auf sauberes Papier legen.",
+   "m": "Keine liegt auf der anderen.",
+   "w": "Jede braucht ihren Platz."
+  },
+  {
+   "b": [
+    "wenden"
+   ],
+   "was": [
+    "Blüten im Schatten wenden"
+   ],
+   "t": "Im Schatten liegen lassen und ab und zu wenden.",
+   "m": "Nach ein paar Tagen rascheln sie wie Papier.",
+   "w": "Luft ja, Sonne nein."
+  },
+  {
+   "b": [
+    "glas"
+   ],
+   "was": [
+    "Getrocknete Blüten"
+   ],
+   "t": "In ein dunkles, trockenes Glas oder eine Dose füllen und beschriften.",
+   "m": "Die Farbe ist noch kräftig.",
+   "w": "Nach einem Jahr kommen neue."
+  }
+ ],
+ "zutaten": [
+  "offene Blüten",
+  "sauberes Papier"
+ ],
+ "falsch": [
+  "Wasser",
+  "ein Heizofen",
+  "ein großer Haufen"
+ ],
+ "fragen": [
+  {
+   "f": "Wie legst du die Blüten hin?",
+   "o": [
+    {
+     "t": "als dicken Haufen",
+     "n": "Im Haufen schimmelt es.",
+     "b": "q_t_ringelblume"
+    },
+    {
+     "t": "einzeln nebeneinander",
+     "r": 1,
+     "b": "q_blueten_papier"
+    }
+   ]
+  },
+  {
+   "f": "Wo trocknen sie?",
+   "o": [
+    {
+     "t": "im Schatten",
+     "r": 1,
+     "b": "q_hk_q_schatten"
+    },
+    {
+     "t": "in der prallen Sonne",
+     "n": "Die Sonne nimmt Farbe und Kraft.",
+     "b": "q_hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Woran merkst du, dass sie fertig sind?",
+   "o": [
+    {
+     "t": "sie sind noch weich",
+     "n": "Weich heißt noch feucht.",
+     "b": "q_hk_blueten_pfluecken"
+    },
+    {
+     "t": "sie rascheln wie Papier",
+     "r": 1,
+     "b": "q_t_ringelblume"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange hebst du sie höchstens auf?",
+  "o": [
+   {
+    "t": "Ein Jahr"
+   },
+   {
+    "t": "Zehn Jahre",
+    "n": "Dann ist nichts Gutes mehr drin."
+   },
+   {
+    "t": "Einen Tag",
+    "n": "So schnell verderben sie trocken nicht."
+   }
+  ]
+ },
+ "warum": "Blüten sind saftig. Sie brauchen ein paar Tage an der Luft, bis das Wasser heraus ist. Mit Sonne oder Ofenhitze geht Gutes verloren."
+}

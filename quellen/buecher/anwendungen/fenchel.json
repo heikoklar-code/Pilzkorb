@@ -1,0 +1,158 @@
+{
+ "name": "Fencheltee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Erst andrücken, dann kommt der Duft.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Fenchelfrüchte, Wasser",
+  "geraete": "Mörser mit Stößel, Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel"
+ },
+ "bilder": {
+  "fertig": "fencheltee",
+  "bereit": "hk_fenchel_bereit",
+  "aufguss": "hk_fenchel_aufguss",
+  "deckel": "hk_teekanne_zu",
+  "seihen": "hk_fenchel_seihen",
+  "trocken": "t_fenchel",
+  "pflanze": "fenchel_pflanze",
+  "moerser": "hk_fenchel_moerser",
+  "q_hk_fenchel_moerser": "hk_fenchel_moerser",
+  "q_z_butter": "z_butter",
+  "q_tee_deckel": "hk_teekanne_zu",
+  "q_z_zucker": "z_zucker",
+  "q_z_milch": "z_milch",
+  "q_teetasse_honig": "fencheltee"
+ },
+ "schritte": [
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "Fenchelfrüchte"
+   ],
+   "t": "Etwa einen Teelöffel Fenchelfrüchte je Tasse abmessen.",
+   "m": "Sie sind grünlich-braun und gerippt.",
+   "w": "Kauf sie, wild sammelst du keine Dolden.",
+   "a": "Unter den wilden Doldenblütlern gibt es tödlich giftige."
+  },
+  {
+   "b": [
+    "moerser"
+   ],
+   "was": [
+    "angedrückte Fenchelfrüchte"
+   ],
+   "t": "Im Mörser nur leicht andrücken und in die Kanne geben.",
+   "m": "Die Früchte platzen auf und duften süßlich.",
+   "w": "Kein Pulver machen."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Es riecht süß nach Fenchel.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "geschlossene Teekanne"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Fenchelfrüchte",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Butter",
+  "Essig",
+  "Mehl"
+ ],
+ "fragen": [
+  {
+   "f": "Was tust du vor dem Aufgießen?",
+   "o": [
+    {
+     "t": "in Butter braten",
+     "n": "Gebraten wird das kein Tee.",
+     "b": "q_z_butter"
+    },
+    {
+     "t": "leicht andrücken",
+     "r": 1,
+     "b": "q_hk_fenchel_moerser"
+    }
+   ]
+  },
+  {
+   "f": "Warum kommt der Deckel drauf?",
+   "o": [
+    {
+     "t": "Damit der Duft im Tee bleibt",
+     "r": 1,
+     "b": "q_tee_deckel"
+    },
+    {
+     "t": "Damit er süßer wird",
+     "n": "Süß macht nur, was man hineintut.",
+     "b": "q_z_zucker"
+    }
+   ]
+  },
+  {
+   "f": "Wer trinkt ihn nicht?",
+   "o": [
+    {
+     "t": "Großväter",
+     "n": "Erwachsene dürfen ihn ab und zu trinken.",
+     "b": "q_teetasse_honig"
+    },
+    {
+     "t": "Kinder unter vier Jahren",
+     "r": 1,
+     "b": "q_z_milch"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange trinkst du ihn höchstens jeden Tag?",
+  "o": [
+   {
+    "t": "Zwei Wochen"
+   },
+   {
+    "t": "Ein Jahr",
+    "n": "So lange auf keinen Fall."
+   },
+   {
+    "t": "So lange man will",
+    "n": "Estragol kann in größeren Mengen schaden."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

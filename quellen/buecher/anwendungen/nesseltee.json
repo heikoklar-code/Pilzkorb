@@ -1,0 +1,156 @@
+{
+ "name": "Brennnesseltee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Handschuhe an, dann beißt sie nicht.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "junge Brennnesselspitzen, Wasser",
+  "geraete": "Handschuhe, Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel, sauberes Tuch zum Trocknen"
+ },
+ "bilder": {
+  "fertig": "nessel_tee",
+  "bereit": "hk_nesseltee_bereit",
+  "aufguss": "hk_nesseltee_aufguss",
+  "deckel": "hk_teekanne_zu",
+  "seihen": "hk_nesseltee_seihen",
+  "trocken": "t_brennnessel",
+  "pflanze": "nessel_spitzen",
+  "q_nessel_spitzen": "nessel_spitzen",
+  "q_nessel_haare": "nessel_haare",
+  "q_nessel_tee": "nessel_tee",
+  "q_melissentee": "melissentee",
+  "q_pflaster_dose": "hk_q_fieber",
+  "q_g_binden": "g_binden"
+ },
+ "schritte": [
+  {
+   "b": [
+    "pflanze"
+   ],
+   "was": [
+    "junge Spitzen und Handschuhe"
+   ],
+   "t": "Mit Handschuhen die jungen Spitzen pflücken, weit weg von Straße und Hundeweg.",
+   "m": "Die Blätter sind hellgrün und zart.",
+   "w": "Nimm von vielen Pflanzen nur ein bisschen."
+  },
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "getrocknete Brennnesselblätter"
+   ],
+   "t": "Locker im Schatten trocknen. Ein bis zwei Teelöffel je Tasse in die Kanne.",
+   "m": "Sie rascheln und brennen nicht mehr.",
+   "w": "Trocken hält sie bis zum nächsten Frühjahr."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Das Wasser wird grünlich und riecht nach Wiese.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "geschlossene Teekanne"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb in die Tasse gießen und im Lauf des Tages reichlich dazu trinken.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "junge Brennnesselspitzen",
+  "kochendes Wasser"
+ ],
+ "falsch": [
+  "Sahne",
+  "Pfeffer",
+  "Hefe"
+ ],
+ "fragen": [
+  {
+   "f": "Womit pflückst du?",
+   "o": [
+    {
+     "t": "mit bloßen Händen oben am Blatt",
+     "n": "Die Brennhaare stechen.",
+     "b": "q_nessel_haare"
+    },
+    {
+     "t": "mit Handschuhen",
+     "r": 1,
+     "b": "q_nessel_spitzen"
+    }
+   ]
+  },
+  {
+   "f": "Was macht der Tee?",
+   "o": [
+    {
+     "t": "Er treibt das Wasser",
+     "r": 1,
+     "b": "q_nessel_tee"
+    },
+    {
+     "t": "Er macht schläfrig wie Melisse",
+     "n": "Dafür nimmt man ihn nicht.",
+     "b": "q_melissentee"
+    }
+   ]
+  },
+  {
+   "f": "Wer lässt die Kur?",
+   "o": [
+    {
+     "t": "wer einen Garten hat",
+     "n": "Gärtner dürfen.",
+     "b": "q_g_binden"
+    },
+    {
+     "t": "wer ein krankes Herz oder kranke Nieren hat",
+     "r": 1,
+     "b": "q_pflaster_dose"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wie lange geht eine Kur höchstens?",
+  "o": [
+   {
+    "t": "Zwei bis vier Wochen"
+   },
+   {
+    "t": "Das ganze Jahr",
+    "n": "Viel zu lang."
+   },
+   {
+    "t": "Bis die Dose leer ist",
+    "n": "Die Dose bestimmt das nicht."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}

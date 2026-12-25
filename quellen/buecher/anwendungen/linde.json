@@ -1,0 +1,146 @@
+{
+ "name": "Lindenblütentee",
+ "dauer": "Etwa eine Viertelstunde, davon fünf bis zehn Minuten ziehen",
+ "oma": "Lindenblüten, und dann ab ins Bett.",
+ "lob": "Jetzt kannst du das auch für uns machen.",
+ "bereit": {
+  "zutaten": "getrocknete Lindenblüten, Wasser, Honig",
+  "geraete": "Wasserkessel, Kanne oder große Tasse mit Deckel, Teesieb, Teelöffel, Honiglöffel"
+ },
+ "bilder": {
+  "fertig": "lindenbluetentee",
+  "bereit": "hk_linde_bereit",
+  "aufguss": "hk_linde_aufguss",
+  "deckel": "hk_teekanne_zu",
+  "seihen": "hk_linde_seihen",
+  "trocken": "lindenblueten_trocken",
+  "pflanze": "linde_bluete",
+  "q_linde_bluete": "linde_bluete",
+  "q_hk_q_ritzen": "hk_q_ritzen",
+  "q_lindenblueten_trocken": "lindenblueten_trocken",
+  "q_hk_q_sonne": "hk_q_sonne",
+  "q_honigglas": "honigglas",
+  "q_teekessel_feuer": "teekessel_feuer"
+ },
+ "schritte": [
+  {
+   "b": [
+    "trocken"
+   ],
+   "was": [
+    "getrocknete Lindenblüten mit Flügelblatt"
+   ],
+   "t": "Die getrockneten Blüten samt Flügelblatt in die Kanne geben.",
+   "m": "Sie rascheln und duften nach Honig.",
+   "w": "Im Juni gesammelt, im Winter getrunken."
+  },
+  {
+   "b": [
+    "aufguss"
+   ],
+   "was": [
+    "kochendes Wasser auf das Kraut"
+   ],
+   "t": "Sprudelnd kochendes Wasser darübergießen.",
+   "m": "Die Blüten saugen sich voll und duften.",
+   "w": "Sprudelnd muss es sein, lauwarm reicht nicht.",
+   "a": "Vorsicht, heiß: Verbrühungsgefahr."
+  },
+  {
+   "b": [
+    "deckel"
+   ],
+   "was": [
+    "geschlossene Teekanne"
+   ],
+   "t": "Deckel drauf und fünf bis zehn Minuten ziehen lassen.",
+   "m": "Das Wasser nimmt Farbe an und duftet.",
+   "w": "Guck nicht dauernd nach."
+  },
+  {
+   "b": [
+    "seihen"
+   ],
+   "was": [
+    "Abseihen"
+   ],
+   "t": "Durch das Sieb gießen. Wenn der Tee trinkwarm ist, Honig einrühren.",
+   "m": "Die Blätter bleiben im Sieb, der Tee ist klar.",
+   "w": "Das Sieb gleich ausklopfen, auf den Kompost damit."
+  }
+ ],
+ "zutaten": [
+  "getrocknete Lindenblüten",
+  "kochendes Wasser",
+  "Honig"
+ ],
+ "falsch": [
+  "Essig",
+  "Salz",
+  "Knoblauch"
+ ],
+ "fragen": [
+  {
+   "f": "Was pflückst du mit den Blüten?",
+   "o": [
+    {
+     "t": "die Rinde",
+     "n": "Vom Baum schält man nichts.",
+     "b": "q_hk_q_ritzen"
+    },
+    {
+     "t": "das helle Flügelblatt",
+     "r": 1,
+     "b": "q_linde_bluete"
+    }
+   ]
+  },
+  {
+   "f": "Wie trocknest du die Blüten?",
+   "o": [
+    {
+     "t": "im Schatten, einzeln auf einem Tuch",
+     "r": 1,
+     "b": "q_lindenblueten_trocken"
+    },
+    {
+     "t": "in der prallen Sonne",
+     "n": "Die Sonne nimmt Duft und Farbe.",
+     "b": "q_hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Wann kommt der Honig hinein?",
+   "o": [
+    {
+     "t": "ins kochende Wasser",
+     "n": "Erst abkühlen lassen.",
+     "b": "q_teekessel_feuer"
+    },
+    {
+     "t": "in den trinkwarmen Tee",
+     "r": 1,
+     "b": "q_honigglas"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wer bekommt nie Honig?",
+  "o": [
+   {
+    "t": "Kinder unter einem Jahr"
+   },
+   {
+    "t": "Erwachsene",
+    "n": "Die dürfen."
+   },
+   {
+    "t": "Großeltern",
+    "n": "Die dürfen auch."
+   }
+  ]
+ },
+ "warum": "Der Deckel hält die Duftstoffe im Tee, und das Kraut gibt seine Stoffe erst nach einigen Minuten ab. Weniger als fünf Minuten sind zu kurz."
+}
