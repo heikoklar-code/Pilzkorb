@@ -5,7 +5,7 @@
  "lob": "Die Dose stellen wir gleich auf den Tisch.",
  "bereit": {
   "zutaten": "Eibischwurzel, kaltes Wasser, Gummi arabicum (30 g), Puderzucker",
-  "geraete": "Messer, Glas, feines Sieb, Schale, Löffel, Nudelholz, kleiner Ausstecher, Gitter, Blechdose"
+  "geraete": "Messer, Glas, sauberes Tuch, Schale, Löffel, Nudelholz, kleiner Ausstecher, Gitter, Blechdose"
  },
  "schritte": [
   {
@@ -24,9 +24,9 @@
     "hk_eibisch_seihen"
    ],
    "was": [
-    "durch ein Sieb gießen"
+    "durch ein Tuch gießen"
    ],
-   "t": "Nach zwei Stunden durch ein feines Sieb gießen.",
+   "t": "Nach zwei Stunden durch ein sauberes Tuch gießen.",
    "m": "Das Wasser ist leicht schlüpfrig.",
    "w": "Oft umrühren hilft."
   },
@@ -123,9 +123,9 @@
      "b": "hk7_trocknen"
     },
     {
-     "t": "gleich feucht in die Dose",
-     "n": "Feucht schimmelt es.",
-     "b": "einweckglas"
+     "t": "feucht in den Kühlschrank",
+     "n": "Dort trocknen sie nicht durch.",
+     "b": "hk_q_kuehlschrank"
     }
    ]
   },
@@ -184,7 +184,7 @@
   "hk7_eibischpastille_dose": "hk7_eibischpastille_dose",
   "hk_eibisch_kalt": "hk_eibisch_kalt",
   "abkochtopf": "abkochtopf",
-  "einweckglas": "einweckglas",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
   "hk_q_sonne": "hk_q_sonne"
  }
 }

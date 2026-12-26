@@ -58,17 +58,17 @@ for x in alle:
         zut = ['Eibischwurzel', 'kaltes Wasser', 'Gummi arabicum (30 g)', 'Puderzucker']
         sch = [
          schritt('eibisch_wurzel', 'Eibischwurzel', '20 g Wurzel klein schneiden und mit 100 ml kaltem Wasser ansetzen.', 'Kleine, helle Stücke liegen im Wasser.', 'Kalt, nicht warm.'),
-         schritt('hk_eibisch_seihen', 'durch ein Sieb gießen', 'Nach zwei Stunden durch ein feines Sieb gießen.', 'Das Wasser ist leicht schlüpfrig.', 'Oft umrühren hilft.'),
+         schritt('hk_eibisch_seihen', 'durch ein Tuch gießen', 'Nach zwei Stunden durch ein sauberes Tuch gießen.', 'Das Wasser ist leicht schlüpfrig.', 'Oft umrühren hilft.'),
          schritt(N('hk7_gummi_loesen', 'Schale mit hellem Gummi-arabicum-Pulver, das in den Eibischauszug eingerührt wird'), 'Gummi arabicum einrühren', '40 ml vom Auszug mit 30 g Gummi arabicum verrühren und über Nacht quellen lassen.', 'Ein zäher, klarer Brei ohne Klümpchen.', 'Geduld, das löst sich langsam.'),
          schritt(N('hk7_teig_kneten', 'Hände kneten einen hellen Pastillenteig mit Puderzucker'), 'Teig kneten', 'So viel Puderzucker einkneten, bis ein fester Teig entsteht.', 'Er klebt nicht mehr an den Fingern.', 'Saubere Hände, mein Kind.', hg=1),
          schritt(N('hk7_ausstechen', 'ausgerollter Teig, kleine runde Pastillen werden ausgestochen'), 'ausrollen und ausstechen', 'Fingerdünn ausrollen und kleine Kreise ausstechen.', 'Alle sind etwa gleich dick.', 'Gleich dick trocknet gleich schnell.'),
          schritt(N('hk7_trocknen', 'Pastillen trocknen auf Backpapier auf einem Gitter'), 'Pastillen trocknen', 'Zwei bis drei Tage luftig trocknen und zwischendurch wenden.', 'Außen trocken und fest.', 'Nicht in den heißen Ofen.'),
          schritt(N(f'hk7_{k}_dose', 'offene Blechdose mit hellen Eibisch-Pastillen zwischen Papier, leeres Etikett vorn'), 'Dose mit Etikett', 'Mit Papier dazwischen in die Dose, Etikett mit Name und Datum.', 'Nichts ist feucht.', 'In zwei Wochen aufbrauchen.')]
         fr = [{'f': 'Die Wurzel ist geschnitten. Was jetzt?', 'o': [o('kalt ansetzen', 'hk_eibisch_kalt', 1), o('aufkochen', 'abkochtopf', n='Hitze mag der Schleim nicht.')]},
-              {'f': 'Der Teig ist ausgestochen. Was jetzt?', 'o': [o('luftig trocknen', 'hk7_trocknen', 1), o('gleich feucht in die Dose', 'einweckglas', n='Feucht schimmelt es.')]},
+              {'f': 'Der Teig ist ausgestochen. Was jetzt?', 'o': [o('luftig trocknen', 'hk7_trocknen', 1), o('feucht in den Kühlschrank', 'hk_q_kuehlschrank', n='Dort trocknen sie nicht durch.')]},
               {'f': 'Wohin mit der Dose?', 'o': [o('trocken in den Schrank', f'hk7_{k}_dose', 1), o('in die pralle Sonne', 'hk_q_sonne', n='Dort wird alles weich.')]}]
         griff = {'name': 'Kneten', 'titel': 'Pastillenteig kneten', 'bilder': [['hk7_teig_kneten', 'Immer wenig Puderzucker dazu, kneten, wieder ein wenig, bis nichts mehr klebt.']]}
-        paket(x, sch, zut, ['Salz', 'Essig', 'Mehl'], fr, 'Messer, Glas, feines Sieb, Schale, Löffel, Nudelholz, kleiner Ausstecher, Gitter, Blechdose', 'Drei bis vier Tage: 2 Stunden ziehen, über Nacht quellen, 2 bis 3 Tage trocknen',
+        paket(x, sch, zut, ['Salz', 'Essig', 'Mehl'], fr, 'Messer, Glas, sauberes Tuch, Schale, Löffel, Nudelholz, kleiner Ausstecher, Gitter, Blechdose', 'Drei bis vier Tage: 2 Stunden ziehen, über Nacht quellen, 2 bis 3 Tage trocknen',
               'Der Schleim geht nur langsam ins kalte Wasser, das Gummi muss quellen und die Pastille muss ganz durchtrocknen, sonst schimmelt sie.', griff)
     else:
         if k == 'honigbonbon':
@@ -87,8 +87,8 @@ for x in alle:
                 vor.append(schritt(N('hk7_anis_moersern', 'Mörser mit angequetschten kleinen Anis- und Fenchelfrüchten (kein Sternanis)'), 'Körner anquetschen', 'Die Körner im Mörser anquetschen.', 'Es duftet kräftig.', 'Nur quetschen, kein Pulver.'))
             if k == 'hagebonbon':
                 vor.append(schritt(N('hk7_hagebutte_weichen', 'getrocknete rote Hagebuttenschalen ohne Kerne in einer Schüssel Wasser'), 'Schalen einweichen', 'Die Schalen über Nacht einweichen.', 'Sie sind weich und prall.', 'Ohne Kerne und Härchen.'))
-            sud_t = {'fichtenbonbon': 'Die Spitzen 15 Minuten köcheln und über Nacht zugedeckt ziehen lassen.',
-                     'hagebonbon': 'Am nächsten Tag 10 Minuten leise köcheln.',
+            sud_t = {'fichtenbonbon': 'Die Spitzen im Topf 15 Minuten leise köcheln, dann in einer Schüssel über Nacht zugedeckt ziehen lassen.',
+                     'hagebonbon': 'Am nächsten Tag im Topf 10 Minuten leise köcheln und in eine Schüssel umfüllen.',
                      'holubonbon': 'Die Blüten abzupfen, mit heißem Wasser übergießen, 15 Minuten zugedeckt ziehen lassen.',
                      'anisfenchel': 'Mit kochendem Wasser übergießen, 15 Minuten zugedeckt ziehen lassen.'}.get(k, 'Mit heißem Wasser übergießen, 10 Minuten zugedeckt ziehen lassen.')
             vor += [schritt(N(f'hk7_{k}_sud', f"{x['zutat']} werden in einer Kanne oder im Topf zum starken Sud angesetzt"), 'Sud ansetzen', sud_t, 'Der Sud ist kräftig gefärbt und duftet.', x['menge'][0].upper() + x['menge'][1:] + '.'),
@@ -99,8 +99,8 @@ for x in alle:
             sch.insert(len(sch) - 1, schritt(N(f'hk7_{k}_einruehren', f"fein zerriebene trockene Blätter ({x['zutat']}) werden in den Zuckertopf neben dem Herd gerührt"), 'Blätter einrühren', f"Den Topf vom Herd nehmen und {x['nach']} einrühren.", 'Es duftet sofort.', 'Kurz und flink rühren.'))
         sch += schluss(k, x['n'])
         erste = sch[0]
-        fr = [{'f': 'Der Zucker kocht. Woher weißt du, dass er fertig ist?', 'o': [o('Wasserprobe: der Tropfen knackt', 'hk7_wasserprobe', 1), o('mit dem Finger probieren', 'hk_q_wunde', n='Nie! Das gibt schlimme Brandwunden.')]},
-              {'f': 'Die Tropfen sind kalt. Was jetzt?', 'o': [o('in Puderzucker wenden', 'hk7_stauben', 1), o('übereinander auf den Ofen', 'hk_q_sonne', n='Dann schmilzt alles zusammen.')]},
+        fr = [{'f': 'Der Zucker kocht. Woher weißt du, dass er fertig ist?', 'o': [o('Wasserprobe: der Tropfen knackt', 'hk7_wasserprobe', 1), o('er blubbert, also ist er fertig', 'hk7_zucker_wasser', n='Am Blubbern allein siehst du es nicht.')]},
+              {'f': 'Die Tropfen sind kalt. Was jetzt?', 'o': [o('in Puderzucker wenden', 'hk7_stauben', 1), o('in die pralle Sonne legen', 'hk_q_sonne', n='Dann schmilzt alles zusammen.')]},
               {'f': 'Wohin mit den Bonbons?', 'o': [o('trocken in die Dose', f'hk7_{k}_dose', 1), FALSCH_Q[1]]}]
         paket(x, sch, zut, ['Salz', 'Essig', 'Senf'], fr, 'hoher schwerer Topf, Holzlöffel, Küchenthermometer, Sieb, Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose',
               {'fichtenbonbon': 'Zwei Tage: der Sud zieht über Nacht, das Kochen dauert etwa 45 Minuten', 'hagebonbon': 'Zwei Tage: über Nacht einweichen, dann etwa 1 Stunde'}.get(k, 'Etwa 1 Stunde und 1 Stunde zum Auskühlen'),

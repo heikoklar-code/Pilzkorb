@@ -15,7 +15,7 @@ o = ['<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="vie
 o.append('<section><h2>Zuerst die Grundtechnik</h2>' + ''.join(f'<h3>{e(a)}</h3><p>{e(b)}</p>' for a, b in TECHNIK) + '</section>')
 for i, x in enumerate(STUFE, 1):
     merk, fragen = LERNEN[x['k']]
-    h = f"<section><h2>{i}. {e(x['n'])}</h2>{img(pflanze[x['k']])}<p><i>Oma: „{e(x['o'])}“</i></p>" + ''.join(f'<p>{e(t)}</p>' for t in x['t'])
+    h = f"<section><h2>{i}. {e(x['n'])}</h2>{img(x['img'])}<p><i>Oma: „{e(x['o'])}“</i></p>" + ''.join(f'<p>{e(t)}</p>' for t in x['t'])
     h += '<h3>Das merkst du dir</h3><ul>' + ''.join(f'<li>{e(m)}</li>' for m in merk) + '</ul><h3>Kannst du es schon?</h3>'
     for j, (q, *a) in enumerate(fragen):
         d = (i + j) % 3

@@ -15,7 +15,7 @@
    "was": [
     "Sud ansetzen"
    ],
-   "t": "Die Spitzen 15 Minuten köcheln und über Nacht zugedeckt ziehen lassen.",
+   "t": "Die Spitzen im Topf 15 Minuten leise köcheln, dann in einer Schüssel über Nacht zugedeckt ziehen lassen.",
    "m": "Der Sud ist kräftig gefärbt und duftet.",
    "w": "Zwei Handvoll Spitzen auf 200 ml Wasser."
   },
@@ -110,9 +110,9 @@
      "b": "hk7_wasserprobe"
     },
     {
-     "t": "mit dem Finger probieren",
-     "n": "Nie! Das gibt schlimme Brandwunden.",
-     "b": "hk_q_wunde"
+     "t": "er blubbert, also ist er fertig",
+     "n": "Am Blubbern allein siehst du es nicht.",
+     "b": "hk7_zucker_wasser"
     }
    ]
   },
@@ -125,7 +125,7 @@
      "b": "hk7_stauben"
     },
     {
-     "t": "übereinander auf den Ofen",
+     "t": "in die pralle Sonne legen",
      "n": "Dann schmilzt alles zusammen.",
      "b": "hk_q_sonne"
     }
@@ -184,7 +184,7 @@
   "hk7_tropfen": "hk7_tropfen",
   "hk7_stauben": "hk7_stauben",
   "hk7_fichtenbonbon_dose": "hk7_fichtenbonbon_dose",
-  "hk_q_wunde": "hk_q_wunde",
+  "hk7_zucker_wasser": "hk7_zucker_wasser",
   "hk_q_sonne": "hk_q_sonne",
   "hk_q_kuehlschrank": "hk_q_kuehlschrank"
  }

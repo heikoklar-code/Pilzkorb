@@ -1,4 +1,4 @@
-# Neue Bilder Heilkunde Stufe 7 (57), noch nicht bestellt
+# Bilder Heilkunde Stufe 7 (57), bestellt als Serie 387
 Die Schrift auf den Dosen setzt ein Skript darauf (nicht vom Bildprogramm).
 
 - hk7_salbeibonbon_sud: Salbeiblätter werden in einer Kanne oder im Topf zum starken Sud angesetzt
