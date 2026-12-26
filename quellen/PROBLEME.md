@@ -70,7 +70,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Ein neues Paket mit angepasster Anleitung bestellen (im Einbau-Strang „paket“ schreiben)
   - b) Erst die Punkte 1 bis 5 beheben, dann ein Paket **(Empfehlung)**
-- Stand: eingebaut, noch in keinem Paket
+- Stand: entschieden: 8b
 
 ### 9. Für manches gibt es noch kein Bild
 - Das merkst du: Statt eines Bildes siehst du eine einfache Zeichnung, etwa bei Spinat, Buschbohne und Roter Bete oder bei den Bauschritten der Werkbank.
@@ -96,7 +96,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Die offenen Fragen aller Stränge gesammelt auf „Wartet auf dich“ nachtragen **(Empfehlung)**
   - b) Jeden Strang einzeln durchgehen
-- Stand: offen
+- Stand: entschieden: 11a
 
 ### 12. Stränge standen wegen des Nutzungslimits
 - Das merkst du: Am 25.12. abends haben Stränge bis zu 50 Minuten pausiert.
@@ -104,7 +104,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Höchstens 3 bis 4 Stränge gleichzeitig starten **(Empfehlung)**
   - b) Mehr Nutzungsguthaben freischalten
-- Stand: offen
+- Stand: entschieden: 12a
 
 ### 13. Von hier ist wissenshof.de nicht erreichbar
 - Das merkst du: Wir können nicht selbst nachsehen, welche Version online läuft. Einmal wurde dadurch ein Paket viel zu groß.
