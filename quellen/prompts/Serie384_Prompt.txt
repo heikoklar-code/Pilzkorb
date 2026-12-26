@@ -1,0 +1,17 @@
+Erstelle 13 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden, ohne Wand. Die Vorlage zeigt den fertigen Gegenstand oder sein Holz: gleiches Holz, gleiche Farbe, gleiche Form und Größe, gleicher Blickwinkel. Hände sind erlaubt, keine Gesichter.
+
+1. werk_hobel_2.png (Vorlage: krauthobel): Nur das lange Buchenbrett der Vorlage ohne Leisten, Klinge und Kasten. Zwei Hände stemmen mit einem Stechbeitel mit Holzgriff und einem Holzhammer eine schräg quer zum Brett liegende rechteckige Öffnung in die Mitte.
+2. werk_hobel_3.png (Vorlage: krauthobel): Das Buchenbrett der Vorlage mit der schrägen Öffnung quer in der Mitte, ohne Leisten und ohne Kasten. Zwei Hände legen die kurze rechteckige Stahlklinge der Vorlage schräg quer über die Öffnung, vor der Schneide bleibt ein schmaler Spalt.
+3. werk_hobel_4.png (Vorlage: krauthobel): Das Buchenbrett der Vorlage mit der Stahlklinge schräg quer über der Öffnung, ohne Leisten und ohne Kasten. Eine Hand dreht mit einem Schraubendreher mit Holzgriff eine Schraube am Ende der Klinge fest.
+4. werk_hobel_5.png (Vorlage: krauthobel): Der Krauthobel der Vorlage ohne den Kasten. Zwei Hände schrauben die zweite seitliche Führungsleiste an die Längskante, die erste Leiste sitzt schon gegenüber, die Klinge liegt schräg quer in der Mitte.
+5. werk_stampfer_2.png (Vorlage: mat_rundholz): Das runde Stück Buchenholz der Vorlage mit derselben glatten silbergrauen Rinde liegt auf einem hölzernen Sägebock, zwei Hände sägen mit einer Handsäge ein Ende ab, daneben liegt ein Zollstock.
+6. werk_stampfer_3.png (Vorlage: mat_rundholz): Das Stück Buchenholz der Vorlage, jetzt entrindet und noch überall gleich dick wie ein gerader Zylinder. Eine Hand zeichnet mit einem Zimmermannsbleistift rundherum eine Linie, die ein Drittel als Kopf abteilt.
+7. werk_stampfer_4.png (Vorlage: krautstampfer): Der Krautstampfer der Vorlage mit zylindrischem Kopf, der Griff ist noch etwas dick und kantig. Zwei Hände schnitzen mit einem Schnitzmesser den Griff dünner, einige Holzspäne liegen daneben.
+8. werk_regal_1.png (Vorlage: vorratsregal): Zwei Hände sägen mit einer Handsäge ein Brett aus dem gleichen braunen Holz wie das Regal der Vorlage zu, daneben liegen weitere gleich breite Bretter und ein Zollstock.
+9. werk_regal_2.png (Vorlage: vorratsregal): Zwei Hände bohren mit einem Handbohrer mit Kurbel ein kleines Loch nahe am Ende eines Brettes aus dem gleichen braunen Holz wie das Regal der Vorlage.
+10. werk_regal_3.png (Vorlage: vorratsregal): Das Regal der Vorlage halb zusammengebaut und leer: beide Seitenwände stehen, zwei Böden sind drin, zwei Hände schrauben den dritten Boden dazwischen.
+11. werk_regal_4.png (Vorlage: vorratsregal): Das leere Regal der Vorlage von hinten gesehen, offene Rückseite, zwei Hände schrauben eine schräge schmale Holzleiste quer darüber.
+12. werk_regal_5.png (Vorlage: vorratsregal): Das Regal der Vorlage, vollständig leer, gleicher Blickwinkel. Eine Hand hält eine hölzerne Wasserwaage auf einen Boden.
+13. werk_regal_6.png (Vorlage: vorratsregal): Das Regal der Vorlage, vollständig leer, gleicher Blickwinkel. Eine Hand schraubt oben seitlich einen kleinen Metallwinkel fest, mit dem das Regal an der Wand hält. Die Wand ist nicht zu sehen.
+
+Nenne die ZIP-Datei genau: Serie384_Pilzkorb.zip

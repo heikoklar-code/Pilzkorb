@@ -416,3 +416,6 @@ Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die g
 
 ## Serie 383 (26.12.2026): Futterhaus ohne Silo, Schritte 1 bis 4
 4 Bilder `werk_futter_1` bis `_4` mit Vorlage `vogelhaus_futter`. Keine Artbilder. Noch nicht bestellt, wartet auf Heikos Ja.
+
+## Serie 384 (26.12.2026): neue Schrittbilder Krauthobel, Krautstampfer, Kellerregal
+13 Bilder mit Vorlage, weil die Folgen aus Serie 382 nicht zusammenpassten. Keine Artbilder. Noch nicht bestellt, wartet auf Heikos Ja.
