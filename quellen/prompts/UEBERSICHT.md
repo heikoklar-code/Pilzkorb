@@ -402,3 +402,6 @@ hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_od
 
 ## Serie 368 (26.12.2026): 3 Ersatzbilder zu Serie 367
 ei_s_fuellen, ei_s_deckel, ei_bohnen. Keine Artbilder. Von Heiko am 26.12. per Karte freigegeben. Auftrag batch_6b2f7080474481908c25bc195c055752.
+
+## Serie 369 (26.12.2026): Werkbank, Baumaterial, zwei Gemüse
+57 Bilder `werk_*` (48 Bauschritte), `mat_*` (6), `spinat`, `buschbohne`, `fruehbeet`. Keine Artbilder. Von Heiko am 26.12. per Karte freigegeben, Sammelauftrag. Auftrag batch_6b2f709cc35c819082ac813690017868 (nicht noch einmal bestellen).
