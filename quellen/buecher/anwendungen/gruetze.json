@@ -101,44 +101,45 @@
    "f": "Wohin kommt die Stärke zuerst?",
    "o": [
     {
-     "t": "trocken in den heißen Saft",
-     "n": "Dann gibt es Klumpen.",
-     "b": "klumpen"
+     "b": "klumpen",
+     "t": "trocken in den heißen Saft"
     },
     {
+     "b": "staerke",
      "t": "in kalten Saft in der Tasse",
-     "r": 1,
-     "b": "staerke"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Kirschsaft mit Zucker soll mit Stärke andicken, ohne Klumpen.",
+   "lb": "aufkochen"
   },
   {
-   "f": "Der Saft mit Zucker ist heiß genug, wenn er",
+   "f": "Wann gießt du sie hinein?",
    "o": [
     {
-     "t": "nur dampft",
-     "n": "Er muss richtig kochen."
+     "t": "wenn der Saft nur leicht dampft"
     },
     {
-     "t": "sprudelnd kocht",
-     "r": 1,
-     "b": "aufkochen"
+     "t": "wenn er sprudelnd kocht",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Stärke ist angerührt. Der Saft im Topf muss jetzt heiß genug sein.",
+   "lb": "staerke"
   },
   {
-   "f": "Wann kommen die Beeren dazu?",
+   "f": "Wann kommen sie dazu?",
    "o": [
     {
-     "t": "am Anfang in den Saft",
-     "n": "Dann zerkochen sie."
+     "t": "am Anfang in den Saft"
     },
     {
      "t": "am Ende, neben dem Herd",
-     "r": 1,
-     "b": "heben"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Saft ist angedickt. Die frischen Beeren sollen ganz bleiben.",
+   "lb": "einruehren"
   }
  ],
  "merkfrage": {

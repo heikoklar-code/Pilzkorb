@@ -85,51 +85,53 @@
  ],
  "fragen": [
   {
-   "f": "Du kommst mit dem Korb herein. Was zuerst?",
+   "f": "Was tust du zuerst?",
    "o": [
     {
-     "t": "alles klein zupfen",
-     "n": "Erst verlesen, sonst findest du Falsches nicht mehr.",
-     "b": "zupfen"
+     "b": "zupfen",
+     "t": "alles klein zupfen"
     },
     {
-     "t": "Blatt für Blatt verlesen",
-     "r": 1,
-     "b": "verlesen"
+     "b": "verlesen",
+     "t": "Blatt für Blatt ansehen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du kommst mit einem Korb voller Wildkräuter in die Küche.",
+   "lb": "waschen"
   },
   {
-   "f": "Welche Schüssel passt für den Anfang?",
+   "f": "Wie mischst du?",
    "o": [
     {
-     "t": "diese",
-     "n": "Fast nur Wildes schmeckt sehr herb.",
-     "b": "viel"
+     "b": "viel",
+     "t": "eine ganze Schüssel nur Wildkräuter"
     },
     {
-     "t": "diese",
-     "r": 1,
-     "b": "mischen"
+     "b": "mischen",
+     "t": "wenig Wildkräuter unter Kopfsalat",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du machst zum ersten Mal Wildsalat. Wildkräuter schmecken kräftig und bitter.",
+   "lb": "zupfen"
   },
   {
    "f": "Wo sammelst du nicht?",
    "o": [
     {
      "t": "am Straßenrand und an Hundewegen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "auf der ungedüngten Wiese hinter dem Haus",
-     "n": "Dort kannst du gut sammeln."
+     "t": "auf der ungedüngten Wiese hinterm Haus"
     },
     {
-     "t": "im eigenen Garten",
-     "n": "Dort kannst du gut sammeln."
+     "t": "im eigenen Garten"
     }
-   ]
+   ],
+   "lage": "Du willst neue Kräuter holen.",
+   "lb": "verlesen"
   }
  ],
  "merkfrage": {

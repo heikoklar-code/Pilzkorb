@@ -107,50 +107,52 @@
  ],
  "fragen": [
   {
-   "f": "Die Kartoffel ist weich. Was kommt jetzt?",
+   "f": "Was tust du?",
    "o": [
     {
      "b": "kraeuter",
-     "t": "die Kräuter",
-     "r": 1
+     "t": "Kräuter dazu, nur kurz ziehen lassen",
+     "r": true
     },
     {
      "b": "kocht",
-     "t": "noch eine Stunde kochen",
-     "n": "Dann bleibt von den Kräutern nichts übrig."
+     "t": "Kräuter dazu und eine Stunde kochen"
     }
-   ]
+   ],
+   "lage": "Die Kartoffelwürfel sind in der Brühe weich gekocht. Die Kräuter liegen gewaschen bereit.",
+   "lb": "aufgiessen"
   },
   {
-   "f": "Ein Blatt kennst du nicht sicher. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
-     "t": "es kommt nur wenig davon hinein",
-     "n": "Auch wenig kann giftig sein."
+     "t": "es kommt nur wenig davon hinein"
     },
     {
      "t": "es bleibt draußen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "es wird lange mitgekocht",
-     "n": "Kochen macht Giftpflanzen nicht sicher."
+     "t": "es wird lange mitgekocht"
     }
-   ]
+   ],
+   "lage": "Beim Verlesen findest du ein Blatt, das du nicht sicher kennst.",
+   "lb": "verlesen"
   },
   {
-   "f": "Wie fasst du die Brennnessel an?",
+   "f": "Wie fasst du sie an?",
    "o": [
     {
      "b": "verlesen",
      "t": "mit Handschuhen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "mit nackten Händen",
-     "n": "Das brennt ordentlich."
+     "t": "mit nackten Händen"
     }
-   ]
+   ],
+   "lage": "Eine der neun Kräuter ist die Brennnessel.",
+   "lb": "bereit"
   }
  ],
  "merkfrage": {

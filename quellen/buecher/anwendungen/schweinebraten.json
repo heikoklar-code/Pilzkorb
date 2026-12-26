@@ -106,51 +106,50 @@
  ],
  "fragen": [
   {
-   "f": "Der Braten ist eingerieben. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "auf das Gemüse legen",
-     "n": "Erst braucht er rundum Farbe.",
-     "b": "bett"
+     "b": "bett",
+     "t": "gleich auf das Gemüse legen"
     },
     {
+     "b": "anbraten",
      "t": "rundum anbraten",
-     "r": 1,
-     "b": "anbraten"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Fleisch ist mit Salz, Pfeffer und Kümmel eingerieben.",
+   "lb": "einreiben"
   },
   {
-   "f": "Welcher Braten ist gut angebraten?",
+   "f": "Wie sieht es danach aus?",
    "o": [
     {
-     "t": "blass und grau",
-     "n": "Er hat noch keine Farbe. So fehlt der Geschmack.",
-     "b": "blass"
+     "b": "blass",
+     "t": "blass und grau"
     },
     {
+     "b": "anbraten",
      "t": "goldbraun",
-     "r": 1,
-     "b": "anbraten"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Beim Anbraten soll das Fleisch Geschmack bekommen.",
+   "lb": "einreiben"
   },
   {
    "f": "Was machst du vor dem Aufschneiden?",
    "o": [
     {
-     "t": "Sofort schneiden",
-     "n": "Dann läuft der Saft heraus."
+     "t": "sofort aufschneiden"
     },
     {
-     "t": "Kurz ruhen lassen",
-     "r": 1
-    },
-    {
-     "t": "Mit kaltem Wasser abschrecken",
-     "n": "Das macht ihn nur kalt und nass."
+     "t": "kurz ruhen lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Braten kommt heiß aus dem Ofen. Sein Saft soll im Fleisch bleiben.",
+   "lb": "begiessen"
   }
  ],
  "merkfrage": {

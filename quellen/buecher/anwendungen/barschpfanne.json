@@ -114,7 +114,7 @@
  ],
  "fragen": [
   {
-   "f": "Der frische Barsch liegt auf dem Brett. Was tust du zuerst?",
+   "f": "Was tust du zuerst?",
    "o": [
     {
      "t": "die stachelige Rückenflosse abschneiden",
@@ -125,10 +125,12 @@
      "t": "fest zupacken und losschuppen",
      "n": "Dabei stichst du dich an den Stacheln."
     }
-   ]
+   ],
+   "lage": "Ein frischer Barsch liegt auf dem Brett. Seine Rückenflosse hat spitze Stacheln.",
+   "lb": "filet"
   },
   {
-   "f": "Die Pfifferlinge sind voller Erde. Was tust du?",
+   "f": "Wie machst du sie sauber?",
    "o": [
     {
      "t": "trocken putzen",
@@ -140,25 +142,24 @@
      "n": "Sie saugen sich voll und werden matschig.",
      "b": "bad"
     }
-   ]
+   ],
+   "lage": "Die Pfifferlinge kommen aus dem Wald und haben noch Erde und Nadeln an sich.",
+   "lb": "bereit"
   },
   {
-   "f": "Welche Seite kommt zuerst in die Pfanne?",
+   "f": "Welche Seite legst du zuerst hinein?",
    "o": [
     {
+     "b": "haut",
      "t": "die Hautseite",
-     "r": 1,
-     "b": "haut"
+     "r": true
     },
     {
-     "t": "die Fleischseite",
-     "n": "Dann wird die Haut nicht knusprig und das Filet zerfällt leichter."
-    },
-    {
-     "t": "egal, Hauptsache ständig rühren",
-     "n": "Dann zerfällt der Fisch."
+     "t": "die Fleischseite"
     }
-   ]
+   ],
+   "lage": "Die Filets sind gesalzen und in Mehl gewendet. Die Butter in der Pfanne ist heiß.",
+   "lb": "mehl"
   }
  ],
  "merkfrage": {

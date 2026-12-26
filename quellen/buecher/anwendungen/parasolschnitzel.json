@@ -103,48 +103,50 @@
  ],
  "fragen": [
   {
-   "f": "Welcher Pilz darf in den Korb?",
+   "f": "Welcher darf in den Korb?",
    "o": [
     {
-     "t": "der große, aufgeschirmte mit verschiebbarem Ring, von der Beratung geprüft",
-     "r": 1
+     "t": "der große mit verschiebbarem Ring, von der Beratung geprüft",
+     "r": true
     },
     {
-     "t": "der kleine Schirmling neben dem Weg",
-     "n": "Unter den kleinen Schirmlingen sind tödlich giftige."
+     "t": "der kleine Schirmling neben dem Weg"
     }
-   ]
+   ],
+   "lage": "Am Waldrand stehen Schirmpilze. Kleine Schirmlinge können sehr giftig sein.",
+   "lb": "bereit"
   },
   {
-   "f": "In welcher Reihenfolge wird paniert?",
+   "f": "In welcher Reihenfolge panierst du?",
    "o": [
     {
+     "b": "mehl",
      "t": "Mehl, Ei, Brösel",
-     "r": 1,
-     "b": "mehl"
+     "r": true
     },
     {
-     "t": "Brösel, Ei, Mehl",
-     "n": "Dann hält die Panade nicht."
+     "t": "Brösel, Ei, Mehl"
     },
     {
-     "t": "Ei, Brösel, Mehl",
-     "n": "Außen bliebe rohes Mehl."
+     "t": "Ei, Brösel, Mehl"
     }
-   ]
+   ],
+   "lage": "Der Hut ist geputzt. Daneben stehen Mehl, Ei und Brösel.",
+   "lb": "stiel"
   },
   {
-   "f": "Das Fett in der Pfanne brennt. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "Deckel drauf und Herd aus",
-     "r": 1
+     "r": true
     },
     {
-     "t": "Wasser hineingießen",
-     "n": "Nie! Das gibt eine große Stichflamme."
+     "t": "Wasser hineingießen"
     }
-   ]
+   ],
+   "lage": "Beim Braten fängt das Öl in der Pfanne Feuer.",
+   "lb": "braten"
   }
  ],
  "merkfrage": {

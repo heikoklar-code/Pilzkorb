@@ -187,3 +187,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R59 (26.12.): gebaut aus Commit 4192b57 gegen R58 (4052778). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R59 läuft.
 - 26.12.: Schrittbilder Futterhaus 1 bis 4 und Krautstampfer eingebaut (nach R59, noch in keinem Paket).
 - Paket R60 (26.12.): gebaut aus Commit 4061fc0 gegen R58 (4052778; R59 lief beim Bauen noch nicht). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R60 läuft.
+- 26.12.: Kochbuch Mitmachen neu eingebaut (Situation, Bild, klare Antworten) (nach R60, noch in keinem Paket).

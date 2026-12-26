@@ -105,51 +105,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Pilze sind voller Erde. Was tust du?",
+   "f": "Wie machst du sie sauber?",
    "o": [
     {
+     "b": "putzen",
      "t": "trocken putzen",
-     "r": 1,
-     "b": "putzen"
+     "r": true
     },
     {
-     "t": "lange ins Wasser legen",
-     "n": "Sie saugen sich voll und werden matschig.",
-     "b": "bad"
+     "b": "bad",
+     "t": "lange ins Wasser legen"
     }
-   ]
+   ],
+   "lage": "Die Pilze haben noch Erde an sich.",
+   "lb": "bereit"
   },
   {
-   "f": "Die Pilze sind geschnitten. Was kommt jetzt?",
+   "f": "Was kommt zuerst?",
    "o": [
     {
-     "t": "gleich mit Ei übergießen",
-     "n": "Dann bleiben die Pilze halb roh.",
-     "b": "stocken"
+     "b": "stocken",
+     "t": "gleich alles mit Ei übergießen"
     },
     {
-     "t": "gut durchbraten",
-     "r": 1,
-     "b": "braten"
+     "b": "braten",
+     "t": "die Pilze gut durchbraten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Pilze sind geschnitten, die Eier verquirlt.",
+   "lb": "schneiden"
   },
   {
    "f": "Wann ist das Rührei fertig?",
    "o": [
     {
      "t": "wenn nichts mehr flüssig ist",
-     "r": 1
+     "r": true
     },
     {
-     "t": "wenn oben noch rohes Ei steht",
-     "n": "Rohes Ei kann Keime haben."
+     "t": "wenn oben noch rohes Ei steht"
     },
     {
-     "t": "wenn es braun und hart ist",
-     "n": "Dann ist es trocken."
+     "t": "wenn es braun und hart ist"
     }
-   ]
+   ],
+   "lage": "Das Ei stockt in der Pfanne über den Pilzen.",
+   "lb": "stocken"
   }
  ],
  "merkfrage": {

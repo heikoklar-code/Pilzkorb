@@ -90,51 +90,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Hagebutten sind halbiert. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
+     "b": "kratzen",
      "t": "Kerne und Härchen herauskratzen",
-     "r": 1,
-     "b": "kratzen"
+     "r": true
     },
     {
-     "t": "gleich aufgießen",
-     "n": "Dann schwimmen die Härchen im Tee.",
-     "b": "giessen"
+     "b": "giessen",
+     "t": "gleich mit heißem Wasser übergießen"
     }
-   ]
+   ],
+   "lage": "Die Hagebutten sind halbiert. Innen sitzen Kerne und kratzige Härchen.",
+   "lb": "halb"
   },
   {
-   "f": "Welche Hälfte darf in den Tee?",
+   "f": "Welche Hälfte darf zum Trocknen?",
    "o": [
     {
-     "t": "diese",
-     "r": 1,
-     "b": "kratzen"
+     "b": "kratzen",
+     "t": "die ausgekratzte",
+     "r": true
     },
     {
-     "t": "diese",
-     "n": "Da sind noch die Härchen drin.",
-     "b": "halb"
+     "b": "halb",
+     "t": "die mit Kernen und Härchen"
     }
-   ]
+   ],
+   "lage": "Die Härchen kratzen im Hals und dürfen nicht in den Tee.",
+   "lb": "bereit"
   },
   {
-   "f": "Wann sind die Schalen trocken genug?",
+   "f": "Wann sind sie trocken genug?",
    "o": [
     {
-     "t": "wenn sie sich noch biegen",
-     "n": "Dann ist noch Wasser drin."
-    },
-    {
-     "t": "nach einer Stunde an der Luft",
-     "n": "So schnell geht das nicht."
+     "t": "wenn sie sich noch biegen"
     },
     {
      "t": "wenn sie hart sind und brechen",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Schalen trocknen seit Tagen. Feucht verstaut würden sie schimmeln.",
+   "lb": "trocknen"
   }
  ],
  "merkfrage": {

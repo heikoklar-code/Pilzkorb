@@ -103,51 +103,53 @@
  ],
  "fragen": [
   {
-   "f": "Der Teig ist geknetet. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich ausstechen",
-     "n": "Warmer Teig klebt und zerläuft.",
-     "b": "stechen"
+     "b": "stechen",
+     "t": "gleich ausrollen und ausstechen"
     },
     {
-     "t": "kalt stellen",
-     "r": 1,
-     "b": "kalt"
+     "b": "kalt",
+     "t": "erst kalt stellen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Teig ist rasch geknetet und durch die warmen Hände weich geworden.",
+   "lb": "kneten"
   },
   {
-   "f": "Welches Blech ist gelungen?",
+   "f": "Auf welchem hatten die Plätzchen kalten Teig?",
    "o": [
     {
-     "t": "dieses",
-     "r": 1,
-     "b": "backen"
+     "b": "backen",
+     "t": "die Formen sind scharf geblieben",
+     "r": true
     },
     {
-     "t": "dieses",
-     "n": "Der Teig war zu warm, alles ist zerlaufen.",
-     "b": "zerlaufen"
+     "b": "zerlaufen",
+     "t": "alles ist ineinander gelaufen"
     }
-   ]
+   ],
+   "lage": "Zwei Bleche kommen aus dem Ofen.",
+   "lb": "stechen"
   },
   {
    "f": "Wann holst du sie heraus?",
    "o": [
     {
-     "t": "wenn sie dunkelbraun sind",
-     "n": "Dann schmecken sie bitter."
+     "t": "wenn sie dunkelbraun sind"
     },
     {
      "t": "wenn der Rand goldgelb ist",
-     "r": 1
+     "r": true
     },
     {
-     "t": "wenn sie im Ofen hart sind",
-     "n": "Dann sind sie viel zu lange drin."
+     "t": "wenn sie im Ofen hart sind"
     }
-   ]
+   ],
+   "lage": "Die Plätzchen backen im Ofen.",
+   "lb": "stechen"
   }
  ],
  "merkfrage": {

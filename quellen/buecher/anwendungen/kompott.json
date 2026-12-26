@@ -99,45 +99,48 @@
    "f": "Wie kommt die Stärke in den Topf?",
    "o": [
     {
-     "t": "trocken hineinschütten",
-     "n": "Dann gibt es Klumpen."
+     "t": "trocken hineinschütten"
     },
     {
+     "b": "staerke",
      "t": "erst in kaltem Wasser anrühren",
-     "r": 1,
-     "b": "staerke"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Kompott soll mit Stärke angedickt werden, ohne Klumpen.",
+   "lb": "verlesen"
   },
   {
-   "f": "Welches Kompott ist richtig?",
+   "f": "Welche kommen ins kochende Zuckerwasser?",
    "o": [
     {
-     "t": "dieses",
-     "n": "Alles zu Mus gekocht.",
-     "b": "mus"
+     "b": "heben",
+     "t": "die Himbeeren"
     },
     {
-     "t": "dieses",
-     "r": 1,
-     "b": "heben"
-    }
-   ]
-  },
-  {
-   "f": "Das Zuckerwasser kocht. Was kommt hinein?",
-   "o": [
-    {
-     "t": "die Himbeeren",
-     "n": "Die kommen ganz zuletzt.",
-     "b": "heben"
-    },
-    {
+     "b": "koecheln",
      "t": "Heidelbeeren und Brombeeren",
-     "r": 1,
-     "b": "koecheln"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Heidelbeeren und Brombeeren halten Hitze aus, Himbeeren zerfallen schnell.",
+   "lb": "aufkochen"
+  },
+  {
+   "f": "Wie soll es am Ende aussehen?",
+   "o": [
+    {
+     "b": "mus",
+     "t": "alles zu Mus verkocht"
+    },
+    {
+     "b": "heben",
+     "t": "ganze Beeren im dicken Saft",
+     "r": true
+    }
+   ],
+   "lage": "Das Kompott ist angedickt. Jetzt fehlen nur noch die Himbeeren.",
+   "lb": "staerke"
   }
  ],
  "merkfrage": {

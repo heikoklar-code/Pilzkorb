@@ -78,50 +78,49 @@
  ],
  "fragen": [
   {
-   "f": "Der Ofen ist heiß. Was tust du vor dem Backen?",
+   "f": "Was tust du vorher?",
    "o": [
     {
-     "t": "ganz aufs Blech legen",
-     "n": "Dann knallt es im Ofen.",
-     "b": "knall"
+     "b": "knall",
+     "t": "ganz aufs Blech legen"
     },
     {
+     "b": "ritzen",
      "t": "kreuzweise einritzen",
-     "r": 1,
-     "b": "ritzen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Ofen ist heiß und die Kastanien liegen bereit. Unter der Schale staut sich beim Rösten Dampf.",
+   "lb": "bereit"
   },
   {
    "f": "Was stellst du mit in den Ofen?",
    "o": [
     {
-     "t": "nichts",
-     "n": "Dann werden sie trocken."
+     "t": "nichts"
     },
     {
      "t": "eine Schale Wasser",
-     "r": 1
-    },
-    {
-     "t": "eine Schale Öl",
-     "n": "Heißes Öl ist gefährlich und hilft nicht."
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Kastanien liegen eingeritzt auf dem Blech. Sie sollen nicht austrocknen.",
+   "lb": "ofen"
   },
   {
-   "f": "Wann schälst du?",
+   "f": "Wann schälst du sie?",
    "o": [
     {
-     "t": "am nächsten Tag",
-     "n": "Kalt geht die Haut kaum noch ab."
+     "t": "am nächsten Tag"
     },
     {
+     "b": "schaelen",
      "t": "solange sie warm sind",
-     "r": 1,
-     "b": "schaelen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Schalen sind aufgesprungen, die Kastanien kommen aus dem Ofen.",
+   "lb": "fertig"
   }
  ],
  "merkfrage": {

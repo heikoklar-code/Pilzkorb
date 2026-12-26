@@ -109,37 +109,39 @@
  ],
  "fragen": [
   {
-   "f": "Das Gemüse ist gewürfelt. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "b": "stampfen",
-     "t": "Suppe zerstampfen",
-     "n": "Noch ist nichts gekocht."
+     "t": "die Suppe zerstampfen"
     },
     {
      "b": "duensten",
-     "t": "Zwiebel in Butter dünsten",
-     "r": 1
+     "t": "die Zwiebel in Butter dünsten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Kartoffeln, Möhre und Zwiebel sind gewürfelt.",
+   "lb": "wuerfeln"
   },
   {
-   "f": "Welche Zwiebel ist richtig?",
+   "f": "Wie soll sie aussehen, bevor das Gemüse dazukommt?",
    "o": [
     {
      "b": "duensten",
      "t": "glasig und hell",
-     "r": 1
+     "r": true
     },
     {
      "b": "verbrannt",
-     "t": "schwarz angebrannt",
-     "n": "Verbrannte Zwiebel schmeckt bitter."
+     "t": "schwarz angebrannt"
     }
-   ]
+   ],
+   "lage": "Die Zwiebel wird in der Butter angedünstet.",
+   "lb": "wuerfeln"
   },
   {
-   "f": "Die Kartoffel hat grüne Stellen. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "mitkochen, das verschwindet",
@@ -153,7 +155,9 @@
      "t": "nur abwaschen",
      "n": "Abwaschen reicht nicht."
     }
-   ]
+   ],
+   "lage": "Beim Schneiden hat eine Kartoffel grüne Stellen.",
+   "lb": "wuerfeln"
   }
  ],
  "merkfrage": {

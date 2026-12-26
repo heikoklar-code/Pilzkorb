@@ -103,22 +103,23 @@
  ],
  "fragen": [
   {
-   "f": "Welche Kartoffeln nimmst du?",
+   "f": "Welche werden knusprig?",
    "o": [
     {
-     "t": "frisch gekochte, noch heiße",
-     "n": "Sie zerfallen in der Pfanne.",
-     "b": "matsch"
+     "b": "matsch",
+     "t": "frisch gekochte, noch heiße"
     },
     {
+     "b": "scheiben",
      "t": "gekochte vom Vortag",
-     "r": 1,
-     "b": "scheiben"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Für Bratkartoffeln brauchst du gekochte Kartoffeln.",
+   "lb": "bereit"
   },
   {
-   "f": "Was tust du mit grünen Stellen?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "großzügig wegschneiden",
@@ -128,7 +129,9 @@
      "t": "mitbraten, die Hitze macht das gut",
      "n": "Das Gift geht beim Braten nicht weg."
     }
-   ]
+   ],
+   "lage": "Beim Schneiden siehst du an einer Kartoffel eine grüne Stelle.",
+   "lb": "scheiben"
   },
   {
    "f": "Wann salzt du?",
@@ -142,7 +145,9 @@
      "r": 1,
      "b": "mischen"
     }
-   ]
+   ],
+   "lage": "Die Kartoffeln, Pilze und Zwiebel brutzeln in den Pfannen.",
+   "lb": "braten"
   }
  ],
  "merkfrage": {

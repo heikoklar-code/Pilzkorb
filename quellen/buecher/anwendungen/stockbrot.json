@@ -100,37 +100,39 @@
  ],
  "fragen": [
   {
-   "f": "Der Teig ist geknetet. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich um den Stock wickeln",
-     "n": "Ohne Ruhe wird das Brot fest.",
-     "b": "wickeln"
+     "b": "wickeln",
+     "t": "gleich um den Stock wickeln"
     },
     {
+     "b": "ruhen",
      "t": "zugedeckt ruhen lassen",
-     "r": 1,
-     "b": "ruhen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Teig ist geknetet und noch fest.",
+   "lb": "kneten"
   },
   {
-   "f": "Welches Brot ist richtig gebacken?",
+   "f": "Wie soll es am Ende aussehen?",
    "o": [
     {
-     "t": "dieses",
-     "n": "Es war in der Flamme.",
-     "b": "schwarz"
+     "b": "schwarz",
+     "t": "schwarz verkohlt"
     },
     {
-     "t": "dieses",
-     "r": 1,
-     "b": "fertig"
+     "b": "fertig",
+     "t": "goldbraun rundum",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Brot dreht sich über der Glut.",
+   "lb": "wickeln"
   },
   {
-   "f": "Welcher Stock ist richtig?",
+   "f": "Welchen nimmst du?",
    "o": [
     {
      "t": "Eibe",
@@ -144,7 +146,9 @@
      "t": "Hasel oder Weide",
      "r": 1
     }
-   ]
+   ],
+   "lage": "Die Teigschlange ist gerollt. Jetzt brauchst du einen Stock. Manche Gehölze sind giftig.",
+   "lb": "rollen"
   }
  ],
  "merkfrage": {

@@ -105,51 +105,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Pilze sind geschnitten. Was kommt jetzt?",
+   "f": "Was kommt jetzt in die Pfanne?",
    "o": [
     {
-     "t": "Sahne angießen",
-     "n": "Noch nicht. Erst muss das Fleisch Farbe bekommen.",
-     "b": "sahne"
+     "b": "sahne",
+     "t": "gleich die Sahne"
     },
     {
-     "t": "Fleisch anbraten",
-     "r": 1,
-     "b": "anbraten"
+     "b": "anbraten",
+     "t": "das Fleisch zum Anbraten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Pilze sind geputzt und geschnitten. Das Hühnerfleisch ist noch roh.",
+   "lb": "putzen"
   },
   {
-   "f": "Welches Stück darf auf den Teller?",
+   "f": "Welches darf auf den Teller?",
    "o": [
     {
-     "t": "innen rosa",
-     "n": "Rosa Huhn ist nicht gar. Es kann krank machen.",
-     "b": "rosa"
+     "b": "rosa",
+     "t": "innen noch rosa"
     },
     {
-     "t": "innen weiß",
-     "r": 1,
-     "b": "gar"
+     "b": "gar",
+     "t": "innen ganz weiß",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Alles hat in der Sahne geschmort. Du schneidest ein Stück Huhn durch.",
+   "lb": "sahne"
   },
   {
-   "f": "Was machst du nach dem Schneiden mit Brett und Messer?",
+   "f": "Was machst du damit?",
    "o": [
     {
-     "t": "Gleich die Zwiebel darauf schneiden",
-     "n": "So wandern die Keime vom rohen Huhn weiter."
+     "t": "gleich die Zwiebel darauf schneiden"
     },
     {
-     "t": "Heiß mit Spülmittel waschen",
-     "r": 1
+     "t": "heiß mit Spülmittel waschen",
+     "r": true
     },
     {
-     "t": "Nur kurz abwischen",
-     "n": "Das reicht nicht."
+     "t": "nur kurz abwischen"
     }
-   ]
+   ],
+   "lage": "Das rohe Huhn ist geschnitten. Brett und Messer brauchst du gleich wieder.",
+   "lb": "anbraten"
   }
  ],
  "merkfrage": {

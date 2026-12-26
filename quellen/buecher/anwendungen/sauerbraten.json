@@ -109,51 +109,51 @@
  ],
  "fragen": [
   {
-   "f": "Die Beize hat gekocht. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich anbraten",
-     "n": "Noch nicht. Das Fleisch war noch gar nicht in der Beize.",
-     "b": "anbraten"
+     "b": "anbraten",
+     "t": "das Fleisch gleich anbraten"
     },
     {
-     "t": "abkühlen und Fleisch einlegen",
-     "r": 1,
-     "b": "einlegen"
+     "b": "einlegen",
+     "t": "abkühlen lassen, dann das Fleisch einlegen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Beize aus Essig, Wasser und Gewürzen hat gekocht und dampft noch.",
+   "lb": "beize"
   },
   {
-   "f": "Wo steht der Topf richtig?",
+   "f": "Wo steht der Topf so lange?",
    "o": [
     {
-     "t": "offen auf der warmen Fensterbank",
-     "n": "Rohes Fleisch verdirbt in der Wärme, auch in Essig.",
-     "b": "warm"
+     "b": "warm",
+     "t": "offen auf der warmen Fensterbank"
     },
     {
+     "b": "einlegen",
      "t": "zugedeckt und kühl",
-     "r": 1,
-     "b": "einlegen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Fleisch bleibt 3 bis 5 Tage in der Beize.",
+   "lb": "bereit"
   },
   {
-   "f": "Womit wird die Soße gebunden?",
+   "f": "Womit bindest du sie?",
    "o": [
     {
-     "t": "Mit Gurkensaft",
-     "n": "Der macht sie nur dünner."
+     "t": "mit Sahne"
     },
     {
-     "t": "Mit Lebkuchen",
-     "r": 1
-    },
-    {
-     "t": "Mit Backpulver",
-     "n": "Das schäumt und schmeckt seifig."
+     "b": "binden",
+     "t": "mit Lebkuchen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Braten ist gar, die Soße noch dünn.",
+   "lb": "schmoren"
   }
  ],
  "merkfrage": {

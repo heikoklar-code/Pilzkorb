@@ -93,50 +93,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Zwiebel ist glasig. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich pürieren",
-     "n": "Noch ist nichts weich.",
-     "b": "puerieren"
+     "b": "puerieren",
+     "t": "gleich pürieren"
     },
     {
-     "t": "Kartoffeln und Brühe",
-     "r": 1,
-     "b": "kochen"
+     "b": "kochen",
+     "t": "Kartoffelwürfel und Brühe",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Zwiebel ist in der Butter glasig.",
+   "lb": "duensten"
   },
   {
    "f": "Womit pflückst du?",
    "o": [
     {
+     "b": "pfluecken",
      "t": "mit Handschuhen",
-     "r": 1,
-     "b": "pfluecken"
+     "r": true
     },
     {
-     "t": "mit bloßer Hand",
-     "n": "Dann brennt es den ganzen Abend."
+     "t": "mit bloßer Hand"
     }
-   ]
+   ],
+   "lage": "Du gehst Brennnesseln für die Suppe holen.",
+   "lb": "bereit"
   },
   {
-   "f": "Wann kommen die Brennnesseln in den Topf?",
+   "f": "Wann kommen sie in den Topf?",
    "o": [
     {
-     "t": "gar nicht, nur roh obendrauf",
-     "n": "Roh brennen sie noch."
+     "t": "gar nicht, nur roh obendrauf"
     },
     {
+     "b": "kochen",
      "t": "am Schluss, nur kurz",
-     "r": 1
+     "r": true
     },
     {
-     "t": "ganz am Anfang in die Butter",
-     "n": "Dann werden sie zäh und grau."
+     "t": "ganz am Anfang in die Butter"
     }
-   ]
+   ],
+   "lage": "Die Brennnesseln sollen grün und kräftig bleiben.",
+   "lb": "duensten"
   }
  ],
  "merkfrage": {

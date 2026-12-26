@@ -86,51 +86,53 @@
  ],
  "fragen": [
   {
-   "f": "Der Bärlauch ist gesammelt. Was kommt zuerst?",
+   "f": "Was kommt zuerst?",
    "o": [
     {
-     "t": "gleich klein schneiden",
-     "n": "Erst jedes Blatt ansehen und waschen.",
-     "b": "schneiden"
+     "b": "schneiden",
+     "t": "alles gleich klein schneiden"
     },
     {
-     "t": "ansehen und waschen",
-     "r": 1,
-     "b": "waschen"
+     "b": "waschen",
+     "t": "jedes Blatt ansehen und waschen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du hast Bärlauch gesammelt. Dazwischen kann ein giftiges Blatt geraten sein.",
+   "lb": "bereit"
   },
   {
-   "f": "Welcher Quark ist richtig?",
+   "f": "Wie kommt der Bärlauch in den Quark?",
    "o": [
     {
-     "t": "dieser",
-     "n": "Die Blätter sind viel zu grob.",
-     "b": "grob"
+     "b": "grob",
+     "t": "in ganzen Blättern hineingesteckt"
     },
     {
-     "t": "dieser",
-     "r": 1,
-     "b": "heben"
+     "b": "heben",
+     "t": "fein geschnitten untergerührt",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Blätter sind fein geschnitten, der Quark ist glatt gerührt.",
+   "lb": "schneiden"
   },
   {
-   "f": "Ein Blatt sieht anders aus als die anderen. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "es kommt nicht in die Schüssel",
-     "r": 1
+     "r": true
     },
     {
-     "t": "klein schneiden, dann fällt es nicht auf",
-     "n": "So etwas kann dich sehr krank machen."
+     "t": "klein schneiden, dann fällt es nicht auf"
     },
     {
-     "t": "kurz kosten",
-     "n": "Niemals kosten, was du nicht sicher kennst."
+     "t": "kurz kosten"
     }
-   ]
+   ],
+   "lage": "Ein Blatt sieht anders aus als die anderen.",
+   "lb": "waschen"
   }
  ],
  "merkfrage": {

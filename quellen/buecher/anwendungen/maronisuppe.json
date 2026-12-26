@@ -104,50 +104,49 @@
  ],
  "fragen": [
   {
-   "f": "Die Kastanien kommen heiß aus dem Ofen. Was jetzt?",
+   "f": "Was jetzt?",
    "o": [
     {
-     "t": "erst ganz kalt werden lassen",
-     "n": "Kalt geht die Haut kaum noch ab."
+     "t": "erst ganz kalt werden lassen"
     },
     {
      "b": "schaelen",
-     "t": "gleich schälen",
-     "r": 1
+     "t": "gleich schälen, solange sie warm sind",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Kastanien kommen heiß und aufgesprungen aus dem Ofen.",
+   "lb": "einritzen"
   },
   {
    "f": "Welche darfst du essen?",
    "o": [
     {
      "b": "ross",
-     "t": "die Rosskastanie",
-     "n": "Die ist giftig."
+     "t": "die Rosskastanie"
     },
     {
      "b": "einritzen",
      "t": "die Esskastanie",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Im Herbst liegen zweierlei Kastanien am Boden.",
+   "lb": "schaelen"
   },
   {
-   "f": "Warum ritzt du die Schale ein?",
+   "f": "Wozu?",
    "o": [
     {
-     "t": "damit sie nicht platzt",
-     "r": 1
+     "t": "damit sie im Ofen nicht platzt",
+     "r": true
     },
     {
-     "t": "damit sie süß wird",
-     "n": "Die Süße kommt nicht vom Schnitt."
-    },
-    {
-     "t": "damit sie roh bleibt",
-     "n": "Sie soll ja gar werden."
+     "t": "damit sie süß wird"
     }
-   ]
+   ],
+   "lage": "Du ritzt jede Kastanie mit dem Messer ein.",
+   "lb": "einritzen"
   }
  ],
  "merkfrage": {

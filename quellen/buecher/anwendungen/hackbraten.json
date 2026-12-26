@@ -105,51 +105,50 @@
  ],
  "fragen": [
   {
-   "f": "Das Brötchen ist ausgedrückt. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "Laib formen",
-     "n": "Noch nicht. Die Pilze fehlen und geknetet ist auch nichts.",
-     "b": "formen"
+     "b": "formen",
+     "t": "gleich den Laib formen"
     },
     {
+     "b": "pilze",
      "t": "Pilze und Zwiebel anbraten",
-     "r": 1,
-     "b": "pilze"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Brötchen ist eingeweicht und ausgedrückt. Die Pilze sind noch roh.",
+   "lb": "broetchen"
   },
   {
    "f": "Welcher Braten ist fertig?",
    "o": [
     {
-     "t": "in der Mitte rosa",
-     "n": "Er ist innen noch roh. Zurück in den Ofen.",
-     "b": "roh"
+     "b": "roh",
+     "t": "in der Mitte noch rosa"
     },
     {
-     "t": "bis innen durch",
-     "r": 1,
-     "b": "gar"
+     "b": "gar",
+     "t": "bis innen durchgebraten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Laib war eine Stunde im Ofen. Du schneidest ihn an.",
+   "lb": "formen"
   },
   {
-   "f": "Wann verarbeitest du gekauftes Hack?",
+   "f": "Wann verarbeitest du es?",
    "o": [
     {
-     "t": "Irgendwann in der Woche",
-     "n": "Hack verdirbt sehr schnell."
+     "t": "irgendwann in der Woche"
     },
     {
-     "t": "Noch am selben Tag",
-     "r": 1
-    },
-    {
-     "t": "Nach drei Tagen auf dem Küchentisch",
-     "n": "Das ist gefährlich."
+     "t": "noch am selben Tag",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Für den Braten hast du frisches Hackfleisch gekauft.",
+   "lb": "kneten"
   }
  ],
  "merkfrage": {

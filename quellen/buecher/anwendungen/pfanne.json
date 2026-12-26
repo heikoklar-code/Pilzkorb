@@ -89,46 +89,49 @@
  ],
  "fragen": [
   {
-   "f": "Wie kommen die Pilze in die Pfanne?",
+   "f": "Wie legst du sie hinein?",
    "o": [
     {
-     "t": "alle auf einmal, hoch gehäuft",
-     "n": "Dann ziehen sie Saft und kochen.",
-     "b": "saft"
+     "b": "saft",
+     "t": "alle auf einmal, hoch gehäuft"
     },
     {
+     "b": "braten",
      "t": "nebeneinander, mit Platz",
-     "r": 1,
-     "b": "braten"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Pilze sind in Scheiben geschnitten, die Pfanne ist richtig heiß.",
+   "lb": "schneiden"
   },
   {
-   "f": "Wann wendest du die Pilze?",
+   "f": "Wann wendest du sie?",
    "o": [
     {
      "t": "wenn sie unten braun sind",
-     "r": 1
+     "r": true
     },
     {
-     "t": "sofort und immerzu",
-     "n": "So werden sie nicht braun."
+     "t": "sofort und immerzu"
     }
-   ]
+   ],
+   "lage": "Die Pilzscheiben liegen in der heißen Pfanne und sollen braun werden.",
+   "lb": "braten"
   },
   {
-   "f": "Wann kommt der Bärlauch dazu?",
+   "f": "Wann kommt er dazu?",
    "o": [
     {
-     "t": "gleich am Anfang",
-     "n": "Er verbrennt und verliert den Geschmack."
+     "t": "gleich mit den Zwiebeln"
     },
     {
+     "b": "baerlauch",
      "t": "ganz am Ende",
-     "r": 1,
-     "b": "baerlauch"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Zwiebel und Pilze braten. Der frische Bärlauch liegt noch auf dem Brett.",
+   "lb": "zwiebel"
   }
  ],
  "merkfrage": {

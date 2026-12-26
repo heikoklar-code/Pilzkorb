@@ -106,7 +106,7 @@
  ],
  "fragen": [
   {
-   "f": "Der frische Barsch liegt vor dir. Was kommt zuerst?",
+   "f": "Was kommt zuerst?",
    "o": [
     {
      "b": "teig",
@@ -118,10 +118,12 @@
      "t": "Rückenflosse abschneiden",
      "r": 1
     }
-   ]
+   ],
+   "lage": "Ein frischer Barsch liegt vor dir und soll in Teig gebacken werden.",
+   "lb": "filet"
   },
   {
-   "f": "In welcher Pfanne wird der Fisch knusprig?",
+   "f": "Welche Pfanne macht den Fisch knusprig?",
    "o": [
     {
      "b": "kalt",
@@ -133,24 +135,23 @@
      "t": "Fett heiß, es zischt",
      "r": 1
     }
-   ]
+   ],
+   "lage": "Die Filets sind durch den Teig gezogen. Jetzt kommen sie ins Öl.",
+   "lb": "teig"
   },
   {
-   "f": "Warum tastest du die Filets ab?",
+   "f": "Wozu tastest du sie mit den Fingern ab?",
    "o": [
     {
-     "t": "Ob sie schon warm sind",
-     "n": "Sie sind noch roh, es geht um etwas anderes."
+     "t": "ob noch Gräten darin sind",
+     "r": true
     },
     {
-     "t": "Ob noch Gräten darin sind",
-     "r": 1
-    },
-    {
-     "t": "Ob sie genug Salz haben",
-     "n": "Salz kann man nicht fühlen."
+     "t": "ob noch Schuppen daran sind"
     }
-   ]
+   ],
+   "lage": "Die Filets sind vom Barsch abgelöst.",
+   "lb": "filet"
   }
  ],
  "merkfrage": {

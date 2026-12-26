@@ -106,19 +106,20 @@
  ],
  "fragen": [
   {
-   "f": "Die Blätter sind noch steif. Was machst du?",
+   "f": "Was machst du?",
    "o": [
     {
      "b": "wickeln",
-     "t": "trotzdem wickeln",
-     "n": "Steife Blätter brechen beim Wickeln."
+     "t": "trotzdem wickeln"
     },
     {
      "b": "blaetter",
-     "t": "kurz in heißes Wasser",
-     "r": 1
+     "t": "die Blätter kurz in heißes Wasser legen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Forelle ist gefüllt. Die Kohlblätter sind noch steif und würden brechen.",
+   "lb": "fuellen"
   },
   {
    "f": "Womit wickelst du den Fisch ein?",
@@ -133,24 +134,23 @@
      "t": "Kohlblätter",
      "r": 1
     }
-   ]
+   ],
+   "lage": "Der Fisch soll eingepackt an die Glut, ohne anzubrennen.",
+   "lb": "fuellen"
   },
   {
    "f": "Wohin kommt das Paket?",
    "o": [
     {
-     "t": "mitten in die Flammen",
-     "n": "Dort verbrennt es außen und bleibt innen roh."
+     "t": "mitten in die Flammen"
     },
     {
      "t": "an den Rand der Glut",
-     "r": 1
-    },
-    {
-     "t": "in kaltes Wasser",
-     "n": "So wird nichts gar."
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Päckchen ist fest gebunden. Vor dir brennt das Feuer herunter.",
+   "lb": "wickeln"
   }
  ],
  "merkfrage": {

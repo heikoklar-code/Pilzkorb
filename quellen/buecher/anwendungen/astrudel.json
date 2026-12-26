@@ -92,51 +92,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Äpfel sind gemischt. Was jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "Alles auf den gefalteten Teig",
-     "n": "Erst muss der Teig dünn ausgezogen sein.",
-     "b": "dick"
+     "b": "dick",
+     "t": "die Äpfel auf den dicken Teig"
     },
     {
-     "t": "Teig dünn ausziehen",
-     "r": 1,
-     "b": "ziehen"
+     "b": "ziehen",
+     "t": "den Teig dünn ausziehen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Äpfel sind geschnitten und mit Zucker, Zimt, Rosinen und Nüssen gemischt. Der Teig liegt noch als Klumpen bereit.",
+   "lb": "schneiden"
   },
   {
-   "f": "Welcher Teig ist richtig?",
+   "f": "Wie dünn soll er werden?",
    "o": [
     {
-     "t": "dick wie ein Brett",
-     "n": "Dick bleibt er innen teigig.",
-     "b": "dick"
+     "b": "dick",
+     "t": "dick wie ein Brett"
     },
     {
+     "b": "ziehen",
      "t": "so dünn, dass man durchsieht",
-     "r": 1,
-     "b": "ziehen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du ziehst den Strudelteig auf dem Tuch mit den Händen auseinander.",
+   "lb": "schneiden"
   },
   {
-   "f": "Was streust du unter die Äpfel?",
+   "f": "Was streust du zuerst auf den Teig?",
    "o": [
-    {
-     "t": "Salz",
-     "n": "Salz zieht noch mehr Saft."
-    },
     {
      "t": "Semmelbrösel",
-     "r": 1
+     "r": true
     },
     {
-     "t": "nichts",
-     "n": "Dann weicht der Saft den Boden durch."
+     "t": "Mehl"
     }
-   ]
+   ],
+   "lage": "Der Teig ist ausgezogen und gebuttert. Die Äpfel sind saftig, der Boden soll nicht durchweichen.",
+   "lb": "ziehen"
   }
  ],
  "merkfrage": {

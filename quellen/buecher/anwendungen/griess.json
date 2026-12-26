@@ -94,47 +94,49 @@
  ],
  "fragen": [
   {
-   "f": "Die Milch kocht. Was kommt hinein?",
+   "f": "Was rührst du jetzt hinein?",
    "o": [
     {
-     "t": "der Grieß, langsam",
-     "r": 1,
-     "b": "einrieseln"
+     "b": "einrieseln",
+     "t": "den Grieß, ganz langsam",
+     "r": true
     },
     {
-     "t": "die Beeren",
-     "n": "Die kommen erst obendrauf.",
-     "b": "beeren"
+     "b": "beeren",
+     "t": "die Beeren"
     }
-   ]
+   ],
+   "lage": "Die Milch mit Zucker kocht und steigt im Topf hoch.",
+   "lb": "milch"
   },
   {
-   "f": "Du rührst nicht. Was passiert?",
+   "f": "Was passiert, wenn du nicht rührst?",
    "o": [
     {
-     "t": "er brennt an",
-     "r": 1,
-     "b": "angebrannt"
+     "t": "er brennt unten an",
+     "r": true
     },
     {
-     "t": "nichts",
-     "n": "Milch und Grieß setzen schnell am Boden an."
+     "t": "er wird von selbst flüssiger"
     }
-   ]
+   ],
+   "lage": "Der Grieß ist in der Milch und der Topf steht noch auf dem Herd.",
+   "lb": "einrieseln"
   },
   {
-   "f": "Wie heiß quillt der Brei?",
+   "f": "Wie heiß?",
    "o": [
     {
-     "t": "so heiß wie möglich",
-     "n": "Dann brennt er an."
+     "t": "so heiß wie möglich"
     },
     {
+     "b": "quellen",
      "t": "bei kleiner Hitze",
-     "r": 1,
-     "b": "quellen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Alles ist eingerührt. Jetzt soll der Grieß ausquellen.",
+   "lb": "einrieseln"
   }
  ],
  "merkfrage": {

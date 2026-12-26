@@ -101,51 +101,50 @@
  ],
  "fragen": [
   {
-   "f": "Der Teig liegt auf dem Blech. Was kommt jetzt?",
+   "f": "Was kommt jetzt darauf?",
    "o": [
     {
-     "t": "Zimtzucker",
-     "n": "Der kommt erst nach dem Backen.",
-     "b": "streuen"
+     "b": "streuen",
+     "t": "gleich Zimtzucker"
     },
     {
+     "b": "belegen",
      "t": "die Zwetschgen",
-     "r": 1,
-     "b": "belegen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Hefeteig liegt ausgerollt auf dem Blech.",
+   "lb": "rollen"
   },
   {
-   "f": "Welcher Kuchen ist richtig belegt?",
+   "f": "Wie setzt du sie auf den Teig?",
    "o": [
     {
-     "t": "dieser",
-     "n": "Zu große Lücken, der Teig wird trocken.",
-     "b": "luecken"
+     "b": "luecken",
+     "t": "mit großen Lücken"
     },
     {
-     "t": "dieser",
-     "r": 1,
-     "b": "streuen"
+     "b": "belegen",
+     "t": "dicht an dicht",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Zwetschgen sind entsteint.",
+   "lb": "rollen"
   },
   {
-   "f": "Was tust du mit jeder Zwetschge?",
+   "f": "Was tust du mit ihr?",
    "o": [
     {
      "t": "aufschneiden, ansehen, entsteinen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "ganz aufsetzen",
-     "n": "Dann beißt jemand auf den Stein."
-    },
-    {
-     "t": "kochen",
-     "n": "Sie garen im Ofen."
+     "t": "ganz aufsetzen"
     }
-   ]
+   ],
+   "lage": "Vor dem Belegen nimmst du jede Zwetschge in die Hand. Manchmal sitzt eine Made darin.",
+   "lb": "belegen"
   }
  ],
  "merkfrage": {

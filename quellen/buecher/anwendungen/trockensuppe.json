@@ -100,50 +100,48 @@
  ],
  "fragen": [
   {
-   "f": "Die Pilze sind weich. Was kommt jetzt?",
+   "f": "Was tust du damit?",
    "o": [
     {
      "b": "wegschuetten",
-     "t": "Wasser wegschütten",
-     "n": "Dann geht der ganze Geschmack in den Ausguss."
+     "t": "wegschütten"
     },
     {
      "b": "seihen",
-     "t": "Wasser durch ein Tuch gießen",
-     "r": 1
+     "t": "durch ein Tuch gießen und aufheben",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die getrockneten Pilze sind weich. Das braune Wasser schmeckt kräftig, unten liegt aber Sand.",
+   "lb": "einweichen"
   },
   {
-   "f": "Wozu das Tuch?",
+   "f": "Wozu dient das Tuch?",
    "o": [
     {
      "t": "um Sand zurückzuhalten",
-     "r": 1
+     "r": true
     },
     {
-     "t": "um die Farbe zu entfernen",
-     "n": "Die braune Farbe darf bleiben."
-    },
-    {
-     "t": "um das Wasser zu kühlen",
-     "n": "Dafür braucht man kein Tuch."
+     "t": "um die Farbe zu entfernen"
     }
-   ]
+   ],
+   "lage": "Du gießt das Einweichwasser durch ein Tuch.",
+   "lb": "seihen"
   },
   {
    "f": "Wann ist die Suppe fertig?",
    "o": [
     {
-     "b": "dazu",
      "t": "wenn die Graupen weich sind",
-     "r": 1
+     "r": true
     },
     {
-     "t": "sobald sie einmal aufkocht",
-     "n": "Dann sind die Graupen noch hart."
+     "t": "sobald sie einmal aufkocht"
     }
-   ]
+   ],
+   "lage": "Pilze, Graupen und Wasser kochen im Topf.",
+   "lb": "dazu"
   }
  ],
  "merkfrage": {
