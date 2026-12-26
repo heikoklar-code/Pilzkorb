@@ -823,7 +823,10 @@ const genMap=()=>{useMap(mon());
   const cap=places.map(p=>p.cov.length);
   const slots=[];places.forEach((p,i)=>{for(let j=0;j<cap[i];j++)slots.push(null)});
   const fill=places.map(()=>[]);
-  const put=(it,pref)=>{if(wi)pref=WHAB[it]||null;let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
+  // Höchstens 1, selten 2 Gallenröhrlinge je Wald: weitere werden zum Steinpilz
+  let gl=R()<.25?2:1;
+  const put=(it,pref)=>{if(it==='galle'){if(gl>0)gl--;else if(poiOk('stein')&&inMo('stein')&&ortOk('stein')){it='stein';pref=HAB.stein.p}else return}
+    if(wi)pref=WHAB[it]||null;let c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]&&(!pref||pref.includes(places[i].t)));
     if(HAB[it]&&HAB[it].nur){if(c.length)fill[rnd(c)].push(it);return}
     if(!c.length)c=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]);
     if(isM(it)){const n=i=>fill[i].filter(isM).length,frei=places.map((p,i)=>i).filter(i=>fill[i].length<cap[i]),min=Math.min(...frei.map(n)),pas=c.filter(i=>n(i)===min);c=pas.length?pas:frei.filter(i=>n(i)===min)}
