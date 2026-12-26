@@ -4,7 +4,7 @@
  "oma": "Kalte Hände, kalter Teig. Halt die Finger ruhig unters Wasser.",
  "lob": "Die verstecke ich vor Opa.",
  "bereit": {
-  "zutaten": "Haselnüsse, Butter, Zucker, Mehl, ein Ei, eine Prise Salz",
+  "zutaten": "100 g Haselnüsse, 125 g Butter, 80 g Zucker, 200 g Mehl, 1 Ei, eine Prise Salz",
   "geraete": "Nussmühle, Schüssel, Nudelholz, Ausstecher, Backblech"
  },
  "bilder": {
@@ -131,7 +131,7 @@
      "t": "alles ist ineinander gelaufen"
     }
    ],
-   "lage": "Zwei Bleche kommen aus dem Ofen.",
+   "lage": "Du stichst Plätzchen aus. Beim Backen zeigt sich, ob der Teig kalt war.",
    "lb": "stechen"
   },
   {
@@ -148,7 +148,7 @@
      "t": "wenn sie im Ofen hart sind"
     }
    ],
-   "lage": "Die Plätzchen backen im Ofen.",
+   "lage": "Die ausgestochenen Plätzchen kommen in den Ofen.",
    "lb": "stechen"
   }
  ],

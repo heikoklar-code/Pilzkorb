@@ -4,7 +4,7 @@
  "oma": "Kochendes Wasser bringt die Hefe um. Lauwarm, wie für ein Kind.",
  "lob": "Das riecht bis in den Garten.",
  "bereit": {
-  "zutaten": "Weizenmehl, Hefe, lauwarmes Wasser, Salz, etwas Öl, Bärlauch",
+  "zutaten": "500 g Weizenmehl, 20 g Hefe, 320 ml lauwarmes Wasser, 2 Teelöffel Salz, 2 Esslöffel Öl, 1 Handvoll Bärlauch",
   "geraete": "große Schüssel, Tuch, Messer, Brett, Backblech"
  },
  "bilder": {
@@ -129,8 +129,8 @@
      "t": "das flache, feste"
     }
    ],
-   "lage": "Zwei Brote kommen aus dem Ofen.",
-   "lb": "gehen"
+   "lage": "Du hast Brote geformt und gebacken. Zwei sehen ganz verschieden aus.",
+   "lb": "formen"
   },
   {
    "f": "Wie warm ist das Wasser?",

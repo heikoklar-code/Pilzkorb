@@ -4,7 +4,7 @@
  "oma": "Schäl sie heiß, kalt kriegst du die Haut nicht mehr herunter.",
  "lob": "Süß und warm, wie ein Abend am Ofen.",
  "bereit": {
-  "zutaten": "Esskastanien, Zwiebel, Butter, Gemüsebrühe, Sahne, Salz",
+  "zutaten": "500 g Esskastanien, 1 Zwiebel, 30 g Butter, 1 Liter Gemüsebrühe, 100 ml Sahne, Salz",
   "geraete": "spitzes Messer, Backblech, Geschirrtuch, Topf, Pürierstab, Kochlöffel"
  },
  "bilder": {
@@ -116,7 +116,7 @@
     }
    ],
    "lage": "Die Kastanien kommen heiß und aufgesprungen aus dem Ofen.",
-   "lb": "einritzen"
+   "lb": "bereit"
   },
   {
    "f": "Welche darfst du essen?",
@@ -132,7 +132,7 @@
     }
    ],
    "lage": "Im Herbst liegen zweierlei Kastanien am Boden.",
-   "lb": "schaelen"
+   "lb": "bereit"
   },
   {
    "f": "Wozu?",

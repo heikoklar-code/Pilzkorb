@@ -189,3 +189,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R60 (26.12.): gebaut aus Commit 4061fc0 gegen R58 (4052778; R59 lief beim Bauen noch nicht). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R60 läuft.
 - 26.12.: Kochbuch Mitmachen neu eingebaut (Situation, Bild, klare Antworten) (nach R60, noch in keinem Paket).
 - 26.12.: Forelle blau mit Mengen für den Sud eingebaut (nach R60, noch in keinem Paket).
+- 26.12.: Kochbuch-Nachkontrolle (Mengen, Korrekturen) ins Spiel eingebaut (nach R60, noch in keinem Paket).

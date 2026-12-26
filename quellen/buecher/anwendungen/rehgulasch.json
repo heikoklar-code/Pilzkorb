@@ -4,7 +4,7 @@
  "oma": "Wild isst man nie halb roh. Lieber eine Viertelstunde länger im Topf.",
  "lob": "Ein Festessen. So schmeckt der Wald im Herbst.",
  "bereit": {
-  "zutaten": "Rehfleisch, Zwiebel, Fett, Mehl, Wacholderbeeren, Lorbeer, Brühe, Salz, Pilze, Preiselbeeren",
+  "zutaten": "800 g Rehfleisch, 2 Zwiebeln, 3 Esslöffel Fett, 2 Esslöffel Mehl, 6 Wacholderbeeren, 2 Lorbeerblätter, 1/2 Liter Brühe, Salz, 200 g Pilze, 3 Esslöffel Preiselbeeren",
   "geraete": "kleines scharfes Messer, Brett, Schmortopf mit Deckel, Holzlöffel, Pfanne"
  },
  "bilder": {
@@ -41,7 +41,7 @@
    "was": [
     "Würfel bräunen im Topf"
    ],
-   "t": "In Portionen kräftig anbraten.",
+   "t": "In Portionen in heißem Fett kräftig anbraten.",
    "m": "Die Würfel sind rundum dunkelbraun.",
    "w": "Eine Handvoll nach der anderen.",
    "hg": [
@@ -69,7 +69,7 @@
    "was": [
     "Brühe und Gewürze kommen dazu"
    ],
-   "t": "Brühe und Gewürze dazu und zugedeckt weich schmoren, etwa 1½ Stunden.",
+   "t": "Brühe, Salz und Gewürze dazu und zugedeckt weich schmoren, etwa 1½ Stunden.",
    "m": "Die Gabel geht leicht hinein.",
    "w": "Wacholder sparsam, der ist kräftig.",
    "a": "Wacholderbeeren nur gekauft oder sicher bestimmt. Der giftige Sadebaum sieht ähnlich aus."

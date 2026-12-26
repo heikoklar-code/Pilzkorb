@@ -4,7 +4,7 @@
  "oma": "Durch den Teig musst du die Zeitung lesen können, hat meine Mutter gesagt.",
  "lob": "Meine Mutter hätte genickt.",
  "bereit": {
-  "zutaten": "Strudelteig, Äpfel, Rosinen, Zimt, Zucker, Butter, Semmelbrösel, Haselnüsse",
+  "zutaten": "1 Strudelteig (etwa 300 g), 1 kg Äpfel, 50 g Rosinen, 1 Teelöffel Zimt, 80 g Zucker, 80 g Butter, 50 g Semmelbrösel, 50 g Haselnüsse",
   "geraete": "Messer, Brett, Schüssel, sauberes Küchentuch, Pinsel, Backblech"
  },
  "bilder": {
@@ -120,7 +120,7 @@
      "r": true
     }
    ],
-   "lage": "Du ziehst den Strudelteig auf dem Tuch mit den Händen auseinander.",
+   "lage": "Die Äpfel sind geschnitten. Jetzt kommt der Strudelteig auf das Tuch.",
    "lb": "schneiden"
   },
   {

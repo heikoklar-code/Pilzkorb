@@ -4,7 +4,7 @@
  "oma": "Wer den Deckel hebt, hat Pfannkuchen. Hör lieber hin.",
  "lob": "Weich oben, braun unten. So gehört das.",
  "bereit": {
-  "zutaten": "Mehl, Hefe, Milch, Butter, Zucker, eine Prise Salz, Holunderbeeren",
+  "zutaten": "500 g Mehl, 25 g Hefe, 1/4 Liter Milch für den Teig und 1/8 Liter für den Topf, 80 g Butter, 50 g Zucker, eine Prise Salz, 500 g Holunderbeeren",
   "geraete": "Schüssel, Tuch, hoher Topf oder Pfanne mit dicht schließendem Deckel, kleiner Topf"
  },
  "bilder": {
@@ -99,7 +99,7 @@
      "r": true
     }
    ],
-   "lage": "Die Teigkugeln sind geformt und liegen auf dem Brett.",
+   "lage": "Aus diesem Teig hast du Kugeln geformt. Sie liegen auf dem Brett.",
    "lb": "teig"
   },
   {

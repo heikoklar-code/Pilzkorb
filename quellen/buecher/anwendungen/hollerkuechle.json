@@ -4,7 +4,7 @@
  "oma": "Die Dolden nicht waschen, nur ausschütteln. Sonst ist der ganze Duft fort.",
  "lob": "So haben sie bei meiner Mutter geschmeckt.",
  "bereit": {
-  "zutaten": "Holunderblütendolden, Mehl, Milch, Eier, Salz, Fett zum Ausbacken, Puderzucker",
+  "zutaten": "8 Holunderblütendolden, 150 g Mehl, 1/4 Liter Milch, 2 Eier, eine Prise Salz, Fett zum Ausbacken, Puderzucker",
   "geraete": "Schüssel, Schneebesen, hohe Pfanne mit Deckel, Gabel, Küchenpapier, Schere, Sieb"
  },
  "bilder": {
@@ -130,7 +130,7 @@
    "f": "Was vom Holunder isst man nicht mit?",
    "o": [
     {
-     "t": "dicke Stiele, Blätter, unreife Beeren",
+     "t": "die dicken Stiele und Blätter",
      "r": true
     },
     {

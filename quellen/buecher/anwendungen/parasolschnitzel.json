@@ -4,7 +4,7 @@
  "oma": "Nur die großen, aufgeschirmten mit verschiebbarem Ring. Die kleinen Schirmlinge bleiben stehen, unter denen sind sehr giftige.",
  "lob": "Außen knusprig, innen saftig. Besser als jedes Wirtshaus.",
  "bereit": {
-  "zutaten": "2 große Parasolhüte, Mehl, 1 bis 2 Eier, Semmelbrösel, Öl, Salz",
+  "zutaten": "2 große Parasolhüte, 4 Esslöffel Mehl, 1 bis 2 Eier, 6 Esslöffel Semmelbrösel, Öl zum Braten, Salz",
   "geraete": "Bürste, 3 tiefe Teller, Gabel, Pfanne, Pfannenwender, Küchenpapier"
  },
  "bilder": {
@@ -79,7 +79,7 @@
    "was": [
     "Schnitzel brät goldbraun"
    ],
-   "t": "In heißem Öl auf beiden Seiten gut durchbraten.",
+   "t": "In heißem Öl auf beiden Seiten gut durchbraten und salzen.",
    "m": "Beide Seiten sind goldbraun, der Pilz ist auch in der Mitte weich.",
    "w": "Mittlere Hitze, dann wird er gar, ohne zu verbrennen.",
    "a": "Heißes Fett spritzt. Brennt es, Deckel drauf und nie Wasser hinein.",

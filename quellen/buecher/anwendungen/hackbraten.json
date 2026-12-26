@@ -4,7 +4,7 @@
  "oma": "Hack kommt noch am selben Tag in den Ofen. Aufheben tut man den fertigen Braten, nicht das rohe Fleisch.",
  "lob": "Außen knusprig, innen durch. Der reicht sogar für morgen aufs Brot.",
  "bereit": {
-  "zutaten": "Hackfleisch, Pilze, altbackenes Brötchen, Ei, Zwiebel, Senf, Salz und Pfeffer",
+  "zutaten": "750 g Hackfleisch, 250 g Pilze, 1 altbackenes Brötchen, 1 Ei, 1 Zwiebel, 1 Esslöffel Senf, 1 1/2 Teelöffel Salz, Pfeffer",
   "geraete": "Schüssel, Messer, Brett, Pfanne, Bräter, Backofen"
  },
  "bilder": {
@@ -51,7 +51,7 @@
    "was": [
     "Teig wird geknetet"
    ],
-   "t": "Alles mit dem Hackfleisch gut verkneten.",
+   "t": "Alles mit Hackfleisch, Ei, Senf, Salz und Pfeffer gut verkneten.",
    "m": "Die Masse ist gleichmäßig und klebt zusammen.",
    "w": "Ei, Senf, Salz und Pfeffer nicht vergessen.",
    "a": "Rohes Hack nicht kosten. Hände danach gründlich waschen.",
@@ -133,7 +133,7 @@
      "r": true
     }
    ],
-   "lage": "Der Laib war eine Stunde im Ofen. Du schneidest ihn an.",
+   "lage": "Den geformten Laib hast du eine Stunde im Ofen gebraten. Du schneidest ihn an.",
    "lb": "formen"
   },
   {

@@ -4,7 +4,7 @@
  "oma": "Aus dem, was andere wegwerfen, kocht man die beste Brühe. Nur durchs Sieb muss sie.",
  "lob": "Die Suppe wärmt bis in die Zehen.",
  "bereit": {
-  "zutaten": "Rotaugen, Barsch, Suppengemüse, Zwiebel, Wasser, Salz, Sauerklee",
+  "zutaten": "800 g Rotaugen und Barsch, 1 Bund Suppengemüse, 1 Zwiebel, 1 1/2 Liter Wasser, 2 Teelöffel Salz, eine kleine Handvoll Sauerklee",
   "geraete": "Fischschupper oder Messerrücken, Messer, Brett, zwei Töpfe, feines Sieb, Löffel"
  },
  "bilder": {
@@ -43,7 +43,7 @@
    "was": [
     "Köpfe und Gräten köcheln mit Gemüse"
    ],
-   "t": "Köpfe ohne Kiemen und Gräten mit Gemüse und Zwiebel etwa 20 bis 30 Minuten leise auskochen.",
+   "t": "Die Köpfe ohne Kiemen und die Gräten mit Gemüse und Zwiebel etwa 20 bis 30 Minuten leise auskochen.",
    "m": "Es steigen nur kleine Bläschen auf. Den Schaum schöpfst du ab.",
    "w": "Die Kiemen raus, sonst wird die Brühe trüb und bitter."
   },

@@ -4,7 +4,7 @@
  "oma": "Nicht alles auf einmal in den Topf. Sonst kocht das Fleisch, statt zu braten.",
  "lob": "Butterzart. Das Warten hat sich gelohnt.",
  "bereit": {
-  "zutaten": "Rindfleisch, viele Zwiebeln, Fett, Paprikapulver, Wasser, Salz, Pfifferlinge",
+  "zutaten": "800 g Rindfleisch, 600 g Zwiebeln, 3 Esslöffel Fett, 2 Esslöffel Paprikapulver, 1/2 Liter Wasser, Salz, 250 g Pfifferlinge",
   "geraete": "scharfes Messer, Brett, Schmortopf mit Deckel, Holzlöffel, Pfanne"
  },
  "bilder": {
@@ -28,7 +28,7 @@
     "Fleisch wird gewürfelt",
     "wenige Würfel bräunen kräftig"
    ],
-   "t": "Das Fleisch würfeln und in Portionen kräftig anbraten.",
+   "t": "Das Fleisch würfeln und in Portionen in heißem Fett kräftig anbraten.",
    "m": "Jede Seite ist dunkelbraun, im Topf steht kein Wasser.",
    "w": "Immer nur eine Handvoll. Dann bleibt der Topf heiß.",
    "hg": [
@@ -79,7 +79,7 @@
    "was": [
     "gebratene Pfifferlinge kommen dazu"
    ],
-   "t": "Pfifferlinge anbraten, erst am Schluss dazugeben und abschmecken.",
+   "t": "Pfifferlinge anbraten, erst am Schluss dazugeben und mit Salz abschmecken.",
    "m": "Die Pilze sind goldgelb und noch bissfest.",
    "w": "So bleiben sie ganz und behalten ihren Geschmack.",
    "a": "Nur Pilze nehmen, die eine Pilzberatung geprüft hat.",

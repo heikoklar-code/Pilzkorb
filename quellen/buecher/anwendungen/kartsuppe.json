@@ -4,7 +4,7 @@
  "oma": "Die Kräuter kommen zuletzt. Kochst du sie mit, ist der Geschmack dahin.",
  "lob": "Die schmeckt nach Garten und Wiese.",
  "bereit": {
-  "zutaten": "Kartoffeln, Zwiebel, Möhre, Butter, Gemüsebrühe, Salz, junger Spitzwegerich",
+  "zutaten": "800 g Kartoffeln, 1 Zwiebel, 2 Möhren, 30 g Butter, 1 1/4 Liter Gemüsebrühe, Salz, 1 Handvoll junger Spitzwegerich",
   "geraete": "Messer, Brett, Topf mit Deckel, Stampfer, Kochlöffel"
  },
  "bilder": {
@@ -137,7 +137,7 @@
      "t": "schwarz angebrannt"
     }
    ],
-   "lage": "Die Zwiebel wird in der Butter angedünstet.",
+   "lage": "Die gewürfelte Zwiebel kommt in die Butter.",
    "lb": "wuerfeln"
   },
   {

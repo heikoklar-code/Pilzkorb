@@ -4,7 +4,7 @@
  "oma": "Rühr mit Geduld. Ein Kuchen merkt, ob du es eilig hast.",
  "lob": "So einen bringst du uns am Sonntag mit.",
  "bereit": {
-  "zutaten": "Haselnüsse, Butter, Zucker, Eier, Mehl, Backpulver, Milch",
+  "zutaten": "200 g Haselnüsse, 200 g Butter, 180 g Zucker, 4 Eier, 200 g Mehl, 2 Teelöffel Backpulver, 100 ml Milch",
   "geraete": "Backblech, Küchentuch, Nussmühle, Schüssel, Rührlöffel oder Mixer, Kastenform, Holzstäbchen"
  },
  "bilder": {
@@ -139,7 +139,7 @@
      "r": true
     }
    ],
-   "lage": "Der Kuchen ist im Ofen gewesen. Außen sieht er schon braun aus.",
+   "lage": "Den fertig gerührten Teig hast du gebacken. Außen ist der Kuchen schon braun.",
    "lb": "heben"
   },
   {

@@ -4,7 +4,7 @@
  "oma": "Essig erst am Ende, sonst bleiben die Linsen hart wie Kiesel.",
  "lob": "Davon wird man satt bis morgen früh.",
  "bereit": {
-  "zutaten": "Linsen, Zwiebel, Möhre, Sellerie, Wasser, Essig, Salz, etwas Butter oder Öl",
+  "zutaten": "300 g Linsen, 1 Zwiebel, 2 Möhren, 1 Stück Sellerie, 1 1/2 Liter Wasser, 2 Esslöffel Essig, 2 Teelöffel Salz, 2 Esslöffel Butter oder Öl",
   "geraete": "Sieb, Messer, Brett, Topf mit Deckel, Kochlöffel"
  },
  "bilder": {
@@ -38,7 +38,7 @@
    "was": [
     "Gemüse dünstet im Topf"
    ],
-   "t": "Zwiebel, Möhre und Sellerie würfeln und andünsten.",
+   "t": "Zwiebel, Möhre und Sellerie würfeln und in Butter oder Öl andünsten.",
    "m": "Es duftet, und die Zwiebel wird glasig.",
    "w": "Kleine Würfel geben mehr Geschmack.",
    "hg": [
