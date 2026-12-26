@@ -180,3 +180,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Wünsche von Gästen und Nachbarn nur noch passend zu Monat und offenen Rezepten; Erntemonate für Zutaten (nach R57, noch in keinem Paket). Beim Paket in die Anleitung.
 - 26.12.: Stöcke-Bild (Serie381) und Opas Bienenstand A bis D eingebaut (nach R57, noch in keinem Paket). Beim Paket in die Anleitung.
 - 26.12.: Altes Handwerk und Meisterstück eingebaut (Heikos Karte „Ja, einbauen“; nach R57, noch in keinem Paket). Beim Paket in Anleitung und Plakat.
+- Paket R58 (26.12.): gebaut aus Commit 4052778 gegen R57 (ecf70e2), mit Anleitung und Plakat. Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R58 läuft.
