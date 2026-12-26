@@ -176,3 +176,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Werkbank zweite Runde eingebaut (neue Hofplätze, Krauthobel, Krautstampfer, Kellerregal). Noch in keinem Paket; in die Anleitung beim nächsten Paket.
 - Paket R57 (26.12.): gebaut aus Commit ecf70e2 gegen R56 (6024672). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R57 läuft.
 - 26.12.: Zutaten der offenen Gerichte wachsen in Wald und Wiese (nach R57, noch in keinem Paket). Beim nächsten Paket in die Anleitung.
+- 26.12.: Wünsche von Gästen und Nachbarn nur noch passend zu Monat und offenen Rezepten; Erntemonate für Zutaten (nach R57, noch in keinem Paket). Beim Paket in die Anleitung.
