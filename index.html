@@ -862,6 +862,10 @@ const genMap=()=>{useMap(mon());
       return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:leerFund(bare?'gras':cv,p.t),leaf:!it&&(cv==='laub'||cv==='schnee')&&!bare&&R()<.3?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t)&&PK.has(b)))||null:null}})});
   const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se)&&poiK().has(k)&&vOrt(k))).slice(0,3),birds=[];
   for(const k of bk){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&places.some(o=>dist(o,q)<.11));birds.push({k,x:q.x,y:q.y,done:0})}
+  // Bäume: in jedem Wald liegt Laub von 3 Arten, noch nicht erkannte zuerst
+  if(!wi){places.forEach(p=>p.spots.forEach(s=>s.leaf=null));
+    const da=Object.keys(BAUM).filter(b=>PK.has(b)&&places.some(p=>BAUM[b].p.includes(p.t))),reihe=shuffle(da).sort((x,y)=>(st.trees[x]?1:0)-(st.trees[y]?1:0));let n=0;
+    for(const b of reihe){if(n>=3)break;let c=[];places.forEach(p=>{if(BAUM[b].p.includes(p.t))p.spots.forEach(s=>{if(!s.it&&!s.leaf)c.push(s)})});if(c.length){rnd(c).leaf=b;n++}}}
   const trees=[];
   // Weg
   const left=places.map((p,i)=>i),order=[];let at=START;
