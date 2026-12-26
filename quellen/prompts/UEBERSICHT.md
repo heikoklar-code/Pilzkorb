@@ -405,3 +405,6 @@ ei_s_fuellen, ei_s_deckel, ei_bohnen. Keine Artbilder. Von Heiko am 26.12. per K
 
 ## Serie 369 (26.12.2026): Werkbank, Baumaterial, zwei Gemüse
 57 Bilder `werk_*` (48 Bauschritte), `mat_*` (6), `spinat`, `buschbohne`, `fruehbeet`. Keine Artbilder. Von Heiko am 26.12. per Karte freigegeben, Sammelauftrag. Auftrag batch_6b2f709cc35c819082ac813690017868 (nicht noch einmal bestellen).
+
+## Serie 380 (26.12.2026): Bienenstand, Paket A
+ws_bienenstand (mittel, quer) und 7 Lektionsbilder `im_*`. Keine Artbilder. Von Heiko am 26.12. freigegeben („bitte Bilder bestellen, wenn die vorhandenen nicht wirklich zu 100% passen“). Sammelauftrag.
