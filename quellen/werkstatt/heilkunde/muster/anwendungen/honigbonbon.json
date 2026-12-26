@@ -1,0 +1,191 @@
+{
+ "name": "Honigbonbons",
+ "dauer": "Etwa 1 Stunde und 1 Stunde zum Auskühlen",
+ "oma": "Honig vom Opa, das war das Beste.",
+ "lob": "Die Dose stellen wir gleich auf den Tisch.",
+ "bereit": {
+  "zutaten": "Zucker (150 g), Honig (60 g), Wasser (50 ml), Zitronensaft (1 Teelöffel), Puderzucker",
+  "geraete": "hoher schwerer Topf, Holzlöffel, Küchenthermometer, Sieb, Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk7_zucker_wasser"
+   ],
+   "was": [
+    "Zucker und Wasser"
+   ],
+   "t": "Zucker, Wasser und Zitrone bis etwa 130 Grad kochen.",
+   "m": "Große, helle Blasen.",
+   "w": "Kleine Hitze."
+  },
+  {
+   "b": [
+    "hk7_honig_rein"
+   ],
+   "was": [
+    "Honig einrühren"
+   ],
+   "t": "Den Honig einrühren.",
+   "m": "Es schäumt kurz auf und duftet.",
+   "w": "Honig brennt schnell an."
+  },
+  {
+   "b": [
+    "hk7_zucker_kochen"
+   ],
+   "was": [
+    "Zucker kocht im Topf"
+   ],
+   "t": "Alles leise kochen, bis etwa 150 Grad.",
+   "m": "Die Blasen werden klein und zäh, die Masse goldgelb.",
+   "w": "Jetzt nicht mehr weggehen.",
+   "a": "Kochender Zucker verbrennt schlimm."
+  },
+  {
+   "b": [
+    "hk7_wasserprobe"
+   ],
+   "was": [
+    "Wasserprobe"
+   ],
+   "t": "Einen Tropfen in kaltes Wasser fallen lassen.",
+   "m": "Er wird hart und bricht mit einem Knacks.",
+   "w": "Klebt er noch, kochst du weiter.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk7_tropfen"
+   ],
+   "was": [
+    "Tropfen auf Backpapier"
+   ],
+   "t": "Vom Herd nehmen und mit zwei Löffeln kleine Tropfen setzen.",
+   "m": "Die Tropfen bleiben rund und werden fest.",
+   "w": "Flink sein, aber ruhig."
+  },
+  {
+   "b": [
+    "hk7_stauben"
+   ],
+   "was": [
+    "Bonbons in Puderzucker"
+   ],
+   "t": "Ganz auskühlen lassen und in Puderzucker wenden.",
+   "m": "Nichts klebt mehr aneinander.",
+   "w": "Warm in die Dose, das gibt einen Klumpen."
+  },
+  {
+   "b": [
+    "hk7_honigbonbon_dose"
+   ],
+   "was": [
+    "Dose mit Etikett"
+   ],
+   "t": "In die Dose füllen, Deckel zu, Etikett mit Name und Datum.",
+   "m": "Die Dose ist trocken und fest verschlossen.",
+   "w": "Kühl und trocken, nicht in den Kühlschrank."
+  }
+ ],
+ "zutaten": [
+  "Zucker (150 g)",
+  "Honig (60 g)",
+  "Wasser (50 ml)",
+  "Zitronensaft (1 Teelöffel)",
+  "Puderzucker"
+ ],
+ "falsch": [
+  "Salz",
+  "Essig",
+  "Senf"
+ ],
+ "fragen": [
+  {
+   "f": "Der Zucker kocht. Woher weißt du, dass er fertig ist?",
+   "o": [
+    {
+     "t": "Wasserprobe: der Tropfen knackt",
+     "r": 1,
+     "b": "hk7_wasserprobe"
+    },
+    {
+     "t": "mit dem Finger probieren",
+     "n": "Nie! Das gibt schlimme Brandwunden.",
+     "b": "hk_q_wunde"
+    }
+   ]
+  },
+  {
+   "f": "Die Tropfen sind kalt. Was jetzt?",
+   "o": [
+    {
+     "t": "in Puderzucker wenden",
+     "r": 1,
+     "b": "hk7_stauben"
+    },
+    {
+     "t": "übereinander auf den Ofen",
+     "n": "Dann schmilzt alles zusammen.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit den Bonbons?",
+   "o": [
+    {
+     "t": "trocken in die Dose",
+     "r": 1,
+     "b": "hk7_honigbonbon_dose"
+    },
+    {
+     "t": "in den Kühlschrank stellen",
+     "n": "Dort ziehen sie Wasser und kleben.",
+     "b": "hk_q_kuehlschrank"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommen die Bonbons weg?",
+  "o": [
+   {
+    "t": "wenn sie fleckig sind oder muffig riechen"
+   },
+   {
+    "t": "wenn sie süß schmecken",
+    "n": "Süß sollen sie sein."
+   },
+   {
+    "t": "wenn Puderzucker daran ist",
+    "n": "Der schützt vor dem Kleben."
+   }
+  ]
+ },
+ "warum": "Erst muss fast alles Wasser verdampfen, sonst bleibt das Bonbon klebrig. Und warm darf es nicht in die Dose.",
+ "handgriff": {
+  "name": "Wasserprobe",
+  "titel": "Ist der Zucker fertig?",
+  "bilder": [
+   [
+    "hk7_wasserprobe",
+    "Tropfen ins kalte Wasser, kurz warten, dann biegen. Bricht er mit einem Knacks, ist er fertig. Lässt er sich kneten, kocht es weiter."
+   ]
+  ]
+ },
+ "bilder": {
+  "fertig": "hk7_honigbonbon_dose",
+  "bereit": "hk7_honigbonbon_bereit",
+  "hk7_zucker_wasser": "hk7_zucker_wasser",
+  "hk7_honig_rein": "hk7_honig_rein",
+  "hk7_zucker_kochen": "hk7_zucker_kochen",
+  "hk7_wasserprobe": "hk7_wasserprobe",
+  "hk7_tropfen": "hk7_tropfen",
+  "hk7_stauben": "hk7_stauben",
+  "hk7_honigbonbon_dose": "hk7_honigbonbon_dose",
+  "hk_q_wunde": "hk_q_wunde",
+  "hk_q_sonne": "hk_q_sonne",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank"
+ }
+}

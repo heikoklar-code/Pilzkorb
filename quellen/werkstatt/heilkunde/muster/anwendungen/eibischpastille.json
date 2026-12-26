@@ -1,0 +1,190 @@
+{
+ "name": "Eibisch-Pastillen",
+ "dauer": "Drei bis vier Tage: 2 Stunden ziehen, über Nacht quellen, 2 bis 3 Tage trocknen",
+ "oma": "Weich und mild, die mochten sogar die Empfindlichen.",
+ "lob": "Die Dose stellen wir gleich auf den Tisch.",
+ "bereit": {
+  "zutaten": "Eibischwurzel, kaltes Wasser, Gummi arabicum (30 g), Puderzucker",
+  "geraete": "Messer, Glas, feines Sieb, Schale, Löffel, Nudelholz, kleiner Ausstecher, Gitter, Blechdose"
+ },
+ "schritte": [
+  {
+   "b": [
+    "eibisch_wurzel"
+   ],
+   "was": [
+    "Eibischwurzel"
+   ],
+   "t": "20 g Wurzel klein schneiden und mit 100 ml kaltem Wasser ansetzen.",
+   "m": "Kleine, helle Stücke liegen im Wasser.",
+   "w": "Kalt, nicht warm."
+  },
+  {
+   "b": [
+    "hk_eibisch_seihen"
+   ],
+   "was": [
+    "durch ein Sieb gießen"
+   ],
+   "t": "Nach zwei Stunden durch ein feines Sieb gießen.",
+   "m": "Das Wasser ist leicht schlüpfrig.",
+   "w": "Oft umrühren hilft."
+  },
+  {
+   "b": [
+    "hk7_gummi_loesen"
+   ],
+   "was": [
+    "Gummi arabicum einrühren"
+   ],
+   "t": "40 ml vom Auszug mit 30 g Gummi arabicum verrühren und über Nacht quellen lassen.",
+   "m": "Ein zäher, klarer Brei ohne Klümpchen.",
+   "w": "Geduld, das löst sich langsam."
+  },
+  {
+   "b": [
+    "hk7_teig_kneten"
+   ],
+   "was": [
+    "Teig kneten"
+   ],
+   "t": "So viel Puderzucker einkneten, bis ein fester Teig entsteht.",
+   "m": "Er klebt nicht mehr an den Fingern.",
+   "w": "Saubere Hände, mein Kind.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk7_ausstechen"
+   ],
+   "was": [
+    "ausrollen und ausstechen"
+   ],
+   "t": "Fingerdünn ausrollen und kleine Kreise ausstechen.",
+   "m": "Alle sind etwa gleich dick.",
+   "w": "Gleich dick trocknet gleich schnell."
+  },
+  {
+   "b": [
+    "hk7_trocknen"
+   ],
+   "was": [
+    "Pastillen trocknen"
+   ],
+   "t": "Zwei bis drei Tage luftig trocknen und zwischendurch wenden.",
+   "m": "Außen trocken und fest.",
+   "w": "Nicht in den heißen Ofen."
+  },
+  {
+   "b": [
+    "hk7_eibischpastille_dose"
+   ],
+   "was": [
+    "Dose mit Etikett"
+   ],
+   "t": "Mit Papier dazwischen in die Dose, Etikett mit Name und Datum.",
+   "m": "Nichts ist feucht.",
+   "w": "In zwei Wochen aufbrauchen."
+  }
+ ],
+ "zutaten": [
+  "Eibischwurzel",
+  "kaltes Wasser",
+  "Gummi arabicum (30 g)",
+  "Puderzucker"
+ ],
+ "falsch": [
+  "Salz",
+  "Essig",
+  "Mehl"
+ ],
+ "fragen": [
+  {
+   "f": "Die Wurzel ist geschnitten. Was jetzt?",
+   "o": [
+    {
+     "t": "kalt ansetzen",
+     "r": 1,
+     "b": "hk_eibisch_kalt"
+    },
+    {
+     "t": "aufkochen",
+     "n": "Hitze mag der Schleim nicht.",
+     "b": "abkochtopf"
+    }
+   ]
+  },
+  {
+   "f": "Der Teig ist ausgestochen. Was jetzt?",
+   "o": [
+    {
+     "t": "luftig trocknen",
+     "r": 1,
+     "b": "hk7_trocknen"
+    },
+    {
+     "t": "gleich feucht in die Dose",
+     "n": "Feucht schimmelt es.",
+     "b": "einweckglas"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit der Dose?",
+   "o": [
+    {
+     "t": "trocken in den Schrank",
+     "r": 1,
+     "b": "hk7_eibischpastille_dose"
+    },
+    {
+     "t": "in die pralle Sonne",
+     "n": "Dort wird alles weich.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommen die Bonbons weg?",
+  "o": [
+   {
+    "t": "wenn sie fleckig sind oder muffig riechen"
+   },
+   {
+    "t": "wenn sie süß schmecken",
+    "n": "Süß sollen sie sein."
+   },
+   {
+    "t": "wenn Puderzucker daran ist",
+    "n": "Der schützt vor dem Kleben."
+   }
+  ]
+ },
+ "warum": "Der Schleim geht nur langsam ins kalte Wasser, das Gummi muss quellen und die Pastille muss ganz durchtrocknen, sonst schimmelt sie.",
+ "handgriff": {
+  "name": "Kneten",
+  "titel": "Pastillenteig kneten",
+  "bilder": [
+   [
+    "hk7_teig_kneten",
+    "Immer wenig Puderzucker dazu, kneten, wieder ein wenig, bis nichts mehr klebt."
+   ]
+  ]
+ },
+ "bilder": {
+  "fertig": "hk7_eibischpastille_dose",
+  "bereit": "hk7_eibischpastille_bereit",
+  "eibisch_wurzel": "eibisch_wurzel",
+  "hk_eibisch_seihen": "hk_eibisch_seihen",
+  "hk7_gummi_loesen": "hk7_gummi_loesen",
+  "hk7_teig_kneten": "hk7_teig_kneten",
+  "hk7_ausstechen": "hk7_ausstechen",
+  "hk7_trocknen": "hk7_trocknen",
+  "hk7_eibischpastille_dose": "hk7_eibischpastille_dose",
+  "hk_eibisch_kalt": "hk_eibisch_kalt",
+  "abkochtopf": "abkochtopf",
+  "einweckglas": "einweckglas",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

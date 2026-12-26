@@ -1,0 +1,60 @@
+# Neue Bilder Heilkunde Stufe 7 (57), noch nicht bestellt
+Die Schrift auf den Dosen setzt ein Skript darauf (nicht vom Bildprogramm).
+
+- hk7_salbeibonbon_sud: Salbeiblätter werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_salbeibonbon_seihen: Sud mit Salbeiblätter wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_zucker_kochen: schwerer hoher Topf, goldgelber Zucker mit kleinen zähen Blasen, Zuckerthermometer auf 150 Grad
+- hk7_wasserprobe: Teelöffel tropft heißen Zucker in ein Glas kaltes Wasser, harter Faden
+- hk7_tropfen: zwei Teelöffel setzen runde Zuckertropfen auf Backpapier
+- hk7_stauben: erkaltete Bonbons werden in Puderzucker gewendet
+- hk7_salbeibonbon_dose: offene Blechdose mit Salbeibonbons, leeres Etikett vorn
+- hk7_salbeibonbon_bereit: Zutaten und Geräte für Salbeibonbons auf dem Küchentisch
+- hk7_wegbonbon_sud: Spitzwegerichblätter werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_wegbonbon_seihen: Sud mit Spitzwegerichblätter wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_wegbonbon_dose: offene Blechdose mit Spitzwegerichbonbons, leeres Etikett vorn
+- hk7_wegbonbon_bereit: Zutaten und Geräte für Spitzwegerichbonbons auf dem Küchentisch
+- hk7_thymianbonbon_sud: Thymian werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_thymianbonbon_seihen: Sud mit Thymian wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_thymianbonbon_dose: offene Blechdose mit Thymianbonbons, leeres Etikett vorn
+- hk7_thymianbonbon_bereit: Zutaten und Geräte für Thymianbonbons auf dem Küchentisch
+- hk7_minzbonbon_sud: Pfefferminzblätter werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_minzbonbon_seihen: Sud mit Pfefferminzblätter wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_minzbonbon_einruehren: fein zerriebene trockene Blätter (Pfefferminzblätter) werden in den Zuckertopf neben dem Herd gerührt
+- hk7_minzbonbon_dose: offene Blechdose mit Pfefferminzbonbons, leeres Etikett vorn
+- hk7_minzbonbon_bereit: Zutaten und Geräte für Pfefferminzbonbons auf dem Küchentisch
+- hk7_fichtenbonbon_sud: junge Fichtenspitzen werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_fichtenbonbon_seihen: Sud mit junge Fichtenspitzen wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_fichtenbonbon_dose: offene Blechdose mit Fichtenspitzenbonbons, leeres Etikett vorn
+- hk7_fichtenbonbon_bereit: Zutaten und Geräte für Fichtenspitzenbonbons auf dem Küchentisch
+- hk7_gummi_loesen: Schale mit hellem Gummi-arabicum-Pulver, das in den Eibischauszug eingerührt wird
+- hk7_teig_kneten: Hände kneten einen hellen Pastillenteig mit Puderzucker
+- hk7_ausstechen: ausgerollter Teig, kleine runde Pastillen werden ausgestochen
+- hk7_trocknen: Pastillen trocknen auf Backpapier auf einem Gitter
+- hk7_eibischpastille_dose: offene Blechdose mit hellen Eibisch-Pastillen zwischen Papier, leeres Etikett vorn
+- hk7_eibischpastille_bereit: Zutaten und Geräte für Eibisch-Pastillen auf dem Küchentisch
+- hk7_anis_moersern: Mörser mit angequetschten kleinen Anis- und Fenchelfrüchten (kein Sternanis)
+- hk7_anisfenchel_sud: Anis und Fenchel werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_anisfenchel_seihen: Sud mit Anis und Fenchel wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_anisfenchel_dose: offene Blechdose mit Anis-Fenchel-Bonbons, leeres Etikett vorn
+- hk7_anisfenchel_bereit: Zutaten und Geräte für Anis-Fenchel-Bonbons auf dem Küchentisch
+- hk7_zucker_wasser: Zucker und Wasser im hohen Topf
+- hk7_honig_rein: Honig läuft vom Löffel in den Zuckertopf
+- hk7_honigbonbon_dose: offene Blechdose mit Honigbonbons, leeres Etikett vorn
+- hk7_honigbonbon_bereit: Zutaten und Geräte für Honigbonbons auf dem Küchentisch
+- hk7_malz_topf: Zucker, Wasser und dunkler Malzextrakt im großen Topf
+- hk7_malzbonbon_dose: offene Blechdose mit Malzbonbons, leeres Etikett vorn
+- hk7_malzbonbon_bereit: Zutaten und Geräte für Malzbonbons auf dem Küchentisch
+- hk7_melissebonbon_sud: Zitronenmelisse werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_melissebonbon_seihen: Sud mit Zitronenmelisse wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_melissebonbon_einruehren: fein zerriebene trockene Blätter (Zitronenmelisse) werden in den Zuckertopf neben dem Herd gerührt
+- hk7_melissebonbon_dose: offene Blechdose mit Melissenbonbons, leeres Etikett vorn
+- hk7_melissebonbon_bereit: Zutaten und Geräte für Melissenbonbons auf dem Küchentisch
+- hk7_holubonbon_sud: Holunderblüten werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_holubonbon_seihen: Sud mit Holunderblüten wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_holubonbon_dose: offene Blechdose mit Holunderblütenbonbons, leeres Etikett vorn
+- hk7_holubonbon_bereit: Zutaten und Geräte für Holunderblütenbonbons auf dem Küchentisch
+- hk7_hagebutte_weichen: getrocknete rote Hagebuttenschalen ohne Kerne in einer Schüssel Wasser
+- hk7_hagebonbon_sud: getrocknete Hagebuttenschalen werden in einer Kanne oder im Topf zum starken Sud angesetzt
+- hk7_hagebonbon_seihen: Sud mit getrocknete Hagebuttenschalen wird durch ein feines Sieb in den hohen Topf gegossen
+- hk7_hagebonbon_dose: offene Blechdose mit Hagebuttenbonbons, leeres Etikett vorn
+- hk7_hagebonbon_bereit: Zutaten und Geräte für Hagebuttenbonbons auf dem Küchentisch
