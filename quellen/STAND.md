@@ -168,3 +168,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: werkstatt/vorrat (Einkochen, Gärglas, Dörren) eingebaut; Bilder Serie367 liefert der Fermentier-Strang. Anleitung beim Paket ergänzen. Noch in keinem Paket.
 - Paket R56 (26.12., Problemliste 8b): gebaut aus Commit 6024672 gegen R55 (c9d50aa). Nächstes Paket gegen 6024672, sobald Heiko meldet, dass R56 läuft.
 - 26.12.: Nachprüfung Recht (Signalkrebs, Schneeglöckchen, Dachs) in quellen/wissen; noch nicht ins Spiel gebaut (bauen.py).
+- 26.12.: Obstwiese Fassung 2 eingebaut (nach R56, noch in keinem Paket). Anleitung beim nächsten Paket ergänzen.
