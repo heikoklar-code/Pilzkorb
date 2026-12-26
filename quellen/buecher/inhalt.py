@@ -75,7 +75,7 @@ KOCH = [('Erste Handgriffe', [
    ['Den Waldmeister vor der Blüte pflücken und anwelken lassen', 'Zucker in Wasser aufkochen und abkühlen lassen', 'Das Sträußchen kurz hineinhängen und wieder herausnehmen', 'Die Erdbeeren verlesen', 'Sirup und Zitrone über die Beeren geben'],
    ['ein ganzes Bündel stundenlang mitkochen', 'Salz', 'Mehl'], 'Ein kleines Sträußchen genügt. Zu viel Waldmeister macht Kopfweh.'),
  r('apfelmus', 'Apfelmus', 'b_wildapfel', {}, ['Äpfel', 'ein Schluck Wasser', 'etwas Zucker', 'Zimt'],
-   ['Äpfel waschen und vierteln', 'Kerngehäuse herausschneiden', 'Mit wenig Wasser zugedeckt weich dünsten', 'Zerstampfen', 'Mit Zucker und Zimt abschmecken'],
+   ['Äpfel waschen und vierteln', 'Kerngehäuse herausschneiden', 'Mit wenig Wasser zugedeckt weich dünsten', 'Zerstampfen', 'Mit Zucker und Zimt abschmecken', 'Heiß in saubere Gläser füllen und verschließen', 'Etwa 30 Minuten bei 90 Grad einkochen', 'Abkühlen lassen und die Deckel prüfen'],
    ['Zwiebel', 'Hefe', 'Pfeffer'], 'Fallobst ist dafür gerade recht. Die braunen Stellen schneidest du weg.'),
  r('bratapfel', 'Bratapfel', 'b_wildapfel', {'hasel': 2}, ['Äpfel', 'Butter', 'Honig', 'Rosinen', 'Zimt'],
    ['Die Äpfel waschen und das Kerngehäuse ausstechen', 'Nüsse hacken', 'Mit Honig, Rosinen und Zimt mischen', 'Die Äpfel füllen und Butter obendrauf', 'Im Ofen backen, bis die Schale platzt'],

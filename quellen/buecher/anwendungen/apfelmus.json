@@ -1,11 +1,11 @@
 {
  "name": "Apfelmus",
- "dauer": "Etwa 30 Minuten · für vier Personen",
+ "dauer": "Etwa 1 1/2 Stunden · für 3 Gläser zu je 1/4 Liter",
  "oma": "Fallobst ist dafür gerade recht. Die braunen Stellen schneidest du weg.",
  "lob": "Nichts verschwendet und alles lecker.",
  "bereit": {
   "zutaten": "1 kg Äpfel, 1/8 Liter Wasser, 2 bis 3 Esslöffel Zucker, 1/2 Teelöffel Zimt",
-  "geraete": "Topf mit Deckel, Messer, Brett, Stampfer, Löffel"
+  "geraete": "Topf mit Deckel, Messer, Brett, Stampfer, Löffel, Schöpfkelle, 3 Einweckgläser mit Gummiring und Klammern, Einkochtopf, Küchentuch"
  },
  "bilder": {
   "fertig": "apfelmus",
@@ -15,7 +15,10 @@
   "duensten": "k2_apfelmus_duensten",
   "stampfen": "k2_apfelmus_stampfen",
   "wuerzen": "k2_apfelmus_wuerzen",
-  "braun": "k2_apfelmus_braun"
+  "braun": "k2_apfelmus_braun",
+  "fuellen": "k2_apfelmus_fuellen",
+  "einkochen": "k2_apfelmus_einkochen",
+  "abkuehlen": "k2_apfelmus_abkuehlen"
  },
  "schritte": [
   {
@@ -84,6 +87,41 @@
    "m": "Süß genug, aber noch nach Apfel.",
    "w": "Erst probieren, dann zuckern.",
    "a": "Beim Probieren pusten."
+  },
+  {
+   "b": [
+    "fuellen"
+   ],
+   "was": [
+    "Apfelmus wird ins Glas gefüllt"
+   ],
+   "t": "Das Mus heiß in saubere Gläser füllen, Gummiring, Deckel und Klammern darauf.",
+   "m": "Oben bleiben etwa 2 cm frei, der Glasrand ist sauber.",
+   "w": "Ein Rest am Rand, und der Deckel hält nicht dicht.",
+   "a": "Mus und Gläser sind sehr heiß."
+  },
+  {
+   "b": [
+    "einkochen"
+   ],
+   "was": [
+    "Gläser stehen im heißen Wasserbad"
+   ],
+   "t": "Die Gläser in den Einkochtopf stellen und etwa 30 Minuten bei 90 Grad einkochen.",
+   "m": "Die Gläser stehen zu drei Vierteln im Wasser.",
+   "w": "Heiße Gläser gehören in heißes Wasser, nicht in kaltes. Sonst springt das Glas.",
+   "a": "Vorsicht, heißes Wasser und Dampf."
+  },
+  {
+   "b": [
+    "abkuehlen"
+   ],
+   "was": [
+    "Gläser kühlen auf dem Tuch ab"
+   ],
+   "t": "Herausnehmen, auf dem Tuch abkühlen lassen, dann die Klammern abnehmen und die Deckel prüfen.",
+   "m": "Jeder Deckel sitzt fest, auch wenn du vorsichtig daran hebst.",
+   "w": "Geht ein Deckel auf, iss dieses Glas zuerst. Die anderen halten kühl und dunkel etwa ein Jahr."
   }
  ],
  "zutaten": [
