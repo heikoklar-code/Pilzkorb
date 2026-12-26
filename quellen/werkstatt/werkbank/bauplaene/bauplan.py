@@ -25,7 +25,7 @@ def stab(p,q,r,n=8):
 FARBE={'holz':(222,190,140),'holz2':(198,162,114),'dunkel':(160,122,84),'loch':(70,45,25),'keil':(196,160,110),'dach0':(186,146,100),'dach1':(170,130,88),'stock':(140,100,60),'schnur':(90,70,45),'stamm':(120,88,58),'korn':(196,150,60),
  'stoff':(232,222,196),'metall':(150,154,160),'halm':(206,176,112),'stein':(176,170,158),'schotter':(150,146,136),'laub':(166,112,52),'stroh':(224,192,112),'glas':(196,220,226),'erde':(104,76,52),'blatt':(96,130,60),'weide':(176,128,72)}
 NEU={k:tuple(int(a*.3+b*.7) for a,b in zip(v,(240,140,40))) for k,v in FARBE.items()}
-for _k in ('loch','stamm','korn','erde'): NEU[_k]=FARBE[_k]
+for _k in ('loch','stamm','korn','erde','blatt'): NEU[_k]=FARBE[_k]
 # ---------- Zeichner mit Tiefenpuffer
 def render(upto,neu,punkte=(),az=-38,el=24,W=1500,H=1150,nur=None,fit=None,weg=()):
     a,e=math.radians(az),math.radians(el)
