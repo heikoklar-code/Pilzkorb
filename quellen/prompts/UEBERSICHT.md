@@ -398,4 +398,4 @@ hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_od
 9 Antwortbilder `hk_bporling_*`, `hk_judas_*`, `hk_faulbaum_*`, `hk_tramete_*`. Keine Artbilder. Von Heiko am 25.12. freigegeben und als Sammelauftrag bestellt.
 
 ## Serie 367 (26.12.2026): Einwecken, Gärglas, Apfelringe
-20 Bilder `ei_*` (12 Gläser, 8 Handgriffe). Keine Artbilder. Von Heiko am 26.12. bestellt, als Sammelauftrag.
+20 Bilder `ei_*` (12 Gläser, 8 Handgriffe). Keine Artbilder. Von Heiko am 26.12. bestellt, als Sammelauftrag. Auftrag batch_6b2f6708634c81908e35b81bb5081959 (nicht noch einmal bestellen).
