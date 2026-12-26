@@ -59,7 +59,7 @@ const IMK_ARB={1:['Gewicht prüfen','Der Kasten ist leicht. Was tust du?',['Futt
 const imkVolk=()=>imkSt().volk;
 const imkArbeit=()=>{const v=imkVolk();return v&&v.getan!==st.lvl?IMK_ARB[mon()]:null};
 // Gläser Honig: 2 im Juni, 1 im Juli, dazu bis zu 2 für Pflege, je 1 für Futter und Milbenbehandlung im letzten Jahr
-const imkErnte=()=>{const v=imkVolk(),j=mon()===5,n=(j?2:1)+(j?Math.min(2,v.pflege||0):0)+(j&&v.futter?1:0)+(j&&v.milbe?1:0);if(j){v.pflege=0;v.futter=0;v.milbe=0}return n};
+const imkErnte=()=>{const v=imkVolk(),j=mon()===5,n=(j?2:1)+(j&&st.hofbau&&st.hofbau.bi_traenke?1:0)+(j&&st.hofbau&&st.hofbau.bi_beute?1:0)+(j?Math.min(2,v.pflege||0):0)+(j&&v.futter?1:0)+(j&&v.milbe?1:0);if(j){v.pflege=0;v.futter=0;v.milbe=0}return n};
 const imkVolkHtml=()=>{if(!imkFertig(2))return '';const v=imkVolk();
   if(!v)return '<div class="nbG"><button class="go" type="button" data-imk="volk">Dein eigenes Volk holen</button></div>';
   const a=imkArbeit(),F=frisch();return `<p><b>Dein Volk.</b> Honig: ${F.honig} · Wachs: ${F.wachs}</p>`+(a?`<div class="nbG"><button class="go" type="button" data-imk="w">${a[0]}</button></div>`:`<p class="hint">${v.getan===st.lvl?'Für diesen Monat ist alles getan.':'Dein Volk braucht jetzt Ruhe.'}</p>`)};
@@ -67,7 +67,7 @@ let imkA=null;
 const imkArbeitZeig=()=>{const a=imkArbeit();if(!a)return imkZeig();
   zeig(`<div class="imk"><b>${a[0]}</b><p><b>${a[1]}</b>${imkA.msg?' <i>'+imkA.msg+'</i>':''}</p><div class="nbG">${imkA.o.map(([t],j)=>`<button class="go alt" type="button" data-imk="x:${j}">${t}</button>`).join('')}</div></div>`,imkBild('opa_imker',100),{btn:'Zurück',zu:imkZeig,bg:'bienenstand'})};
 const imkArbeitFertig=()=>{const a=imkArbeit(),v=imkVolk(),F=frisch();if(!a)return;let t='Gut gemacht.',bild='bienenbeute';
-  if(a[3]==='ernte'){const n=imkErnte();F.honig+=n;F.wachs++;t=`<b>${n} ${n>1?'Gläser':'Glas'} Honig</b> und <b>ein Stück Wachs</b>. Den Honig findest du in deinem Lager.`+vkFirst('imk_honig','Am Ende bleibt das Entdeckelungswachs übrig. Es ist das feinste Wachs vom ganzen Volk.');bild='honigglas'}
+  if(a[3]==='ernte'){const n=imkErnte();const w=st.hofbau&&st.hofbau.bi_sonne?2:1;F.honig+=n;F.wachs+=w;t=`<b>${n} ${n>1?'Gläser':'Glas'} Honig</b> und <b>${w>1?'2 Stücke':'ein Stück'} Wachs</b>. Den Honig findest du in deinem Lager.`+vkFirst('imk_honig','Am Ende bleibt das Entdeckelungswachs übrig. Es ist das feinste Wachs vom ganzen Volk.');bild='honigglas'}
   else if(a[3]==='pflege')v.pflege=(v.pflege||0)+1;else v[a[3]]=1;
   v.getan=st.lvl;st.score+=5;save();hud();tune([523,659,784,1046]);
   zeig(`<div class="imk">${t} +5 Punkte.</div>`,imkBild(bild,100),{btn:'Weiter',zu:imkZeig,bg:'bienenstand'})};
@@ -80,12 +80,14 @@ const imkOpen=()=>{let s=0;while(s<IMK.length-1&&imkFertig(s))s++;return s};
 let imkQ=null;// offene Lektion {s,i,o,msg}
 const imkBild=(n,h)=>`<img src="img/motive/${n}.webp" alt="" style="height:${h}px;max-width:100%;object-fit:contain">`;
 const imkZeig=()=>{if(!imkOffen())return;const top=imkOpen();imkQ=null;imkA=null;
-  zeig(`<div class="imk"><b>Opas Bienenstand.</b><br>„Jetzt im ${MON[mon()]}: ${IMK_JAHR[mon()]}“`+imkVolkHtml()+IMK.slice(0,top+1).map((L,s)=>`<details${s===top?' open':''}><summary><b>Stufe ${s+1}: ${IMK_ST[s]}</b>${imkFertig(s)?' ✓':''}</summary><div class="bauG">${L.map(([t],i)=>`<button class="go bau" type="button" data-imk="l:${s}:${i}">${imkSt().ok[s+'.'+i]?'✓ ':''}${t}</button>`).join('')}</div></details>`).join('')+'</div>',
+  zeig(`<div class="imk"><b>Opas Bienenstand.</b><br>„Jetzt im ${MON[mon()]}: ${IMK_JAHR[mon()]}“`+imkVolkHtml()+IMK.slice(0,top+1).map((L,s)=>`<details${s===top?' open':''}><summary><b>Stufe ${s+1}: ${IMK_ST[s]}</b>${imkFertig(s)?' ✓':''}</summary><div class="bauG">${L.map(([t],i)=>`<button class="go bau" type="button" data-imk="l:${s}:${i}">${imkSt().ok[s+'.'+i]?'✓ ':''}${t}</button>`).join('')}</div>${imkHgKnoepfe(s)}</details>`).join('')+'</div>',
     imkBild('opa_imker',120),{btn:'Zurück',bg:'bienenstand'})};
 const imkLektion=()=>{const q=imkQ,[t,text,bild,frage]=IMK[q.s][q.i];
   zeig(`<div class="imk"><b>${t}</b><br>${text}<p><b>${frage}</b>${q.msg?' <i>'+q.msg+'</i>':''}</p><div class="nbG">${q.o.map(([a],j)=>`<button class="go alt" type="button" data-imk="a:${j}">${a}</button>`).join('')}</div></div>`,
     imkBild(bild,100),{btn:'Zurück',zu:imkZeig,bg:'bienenstand'})};
 const imkTun=c=>{const [a,x,y]=c.split(':');
+  if(a==='h'||a==='hw'||a==='ho'||a==='hf')return imkHgTun(a,x);
+  if(a==='n')return imkNbAntwort(x);
   if(a==='volk'){if(!imkFertig(2)||imkVolk())return;imkSt().volk={seit:st.lvl};if(st.obst)st.obst.bienen=1;st.know+=2;save();hud();tune([523,659,784,1046]);
     zeig('<div class="imk">„Hier, ein junges Volk von meinen Bienen. Jetzt ist es deins.“<br>Jeden Monat gibt es etwas zu tun. Vergisst du es, stirbt niemand, du erntest nur weniger.<br><small>Deine Obstbäume tragen nun eine Frucht mehr. +2 Wissen.</small></div>',imkBild('beute_offen',100),{btn:'Weiter',zu:imkZeig,bg:'bienenstand'});return}
   if(a==='w'){const k=imkArbeit();if(!k)return;imkA={msg:'',o:shuffle(k[2].map((t,j)=>[t,j===0]))};imkArbeitZeig();return}
