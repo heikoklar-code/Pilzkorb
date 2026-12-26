@@ -200,3 +200,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Wiedersehen-Texte Gruppe 2 (5 Tiere) eingebaut.
 - 26.12.: Wiedersehen-Texte Gruppe 3 (5 Tiere) eingebaut.
 - 26.12.: Wiedersehen-Texte Gruppe 4 eingebaut.
+- 26.12.: Wiedersehen-Texte Gruppe 5 eingebaut; alle 48 Krabbeltiere haben jetzt Fakten.
