@@ -29,3 +29,6 @@ Einbau wie bisher: `python3 -I quellen/werkstatt/imkern/einbauen.py` (baut A bis
 - Bilder: je Handgriff vorerst ein vorhandenes Motiv, die Baupläne zeigen die Zeichnung. Alles Fehlende steht in `Bilderliste.md` (nichts bestellt).
 - Geprüft mit Playwright in 760x340 und 844x390: 15 Handgriffe, 7 Pläne gebaut, Ernte, Schwarm, Tausch, keine Fehler.
 - Fakten: LWG Bayern (Gemülldiagnose/Schadschwellen, Wachsgewinnung, Kerzen 78–83 °C, Zandermaß 420×220, Beute 22–28 mm), Ökotest (Tränke). Strohkorb ohne Maße (keine geprüfte Quelle). Die übrigen Handgriff-Schritte sind allgemeines Imkerwissen, nicht einzeln belegt.
+
+## Bilder Serie 380 sind da (26.12.2026)
+7× `img/motive/im_*.webp` und `img/raeume/bienenstand.webp`, alle angesehen. Bei im_seitlich stand der Imker vor dem Flugloch: auf die andere Seite gespiegelt. Damit kann A bis D eingebaut werden. Offen (nicht bestellt): siehe Bilderliste.md.
