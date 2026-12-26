@@ -15,6 +15,12 @@ PARTS=[]   # (Schritt, Art, Flächen)
 def add(step,f,kind='holz'): PARTS.append((step,kind,f))
 def rund(axis,cu,cv,r,a,b,n=14):
     return prism(axis,[(cu+r*math.cos(t),cv+r*math.sin(t)) for t in np.linspace(0,2*math.pi,n+1)[:-1]],a,b)
+def profil(punkte,n=16,step=1,kind='holz'):
+    '''Drehkörper um die x-Achse: punkte = [(x, Radius), ...]'''
+    for (x0,r0),(x1,r1) in zip(punkte,punkte[1:]):
+        ring=lambda x,r:[(x,r*math.cos(t),r*math.sin(t)) for t in np.linspace(0,2*math.pi,n+1)[:-1]]
+        A,B=ring(x0,r0),ring(x1,r1)
+        add(step,[A,B]+[[A[i],A[(i+1)%n],B[(i+1)%n],B[i]] for i in range(n)],kind)
 def stab(p,q,r,n=8):
     """runder Stab von Punkt p nach Punkt q"""
     p=np.array(p,float); q=np.array(q,float); d=(q-p)/np.linalg.norm(q-p)
@@ -195,7 +201,7 @@ def baue(P):
             kw=dict(upto=i,neu=st.get('neu',(i,)),nur=st.get('nur'),weg=st.get('weg',()),az=-38,el=24,W=1400,H=1000,punkte=st.get('schrauben',[])); kw.update(st.get('blick',{}))
             b=bild(render(**kw),st.get('breite','88%'))
         k=st.get('teile','')
-        if not st.get('svg'): k+=(' Orange = neu in diesem Schritt.' if any(p_[0]==i for p_ in PARTS) else '')+(' Rote Pfeile zeigen, von wo geschraubt wird (hinten liegende sind nicht zu sehen).' if st.get('schrauben') else '')
+        if not st.get('svg'): k+=(' Orange = neu in diesem Schritt.' if st.get('neu',(i,)) and any(p_[0]==i for p_ in PARTS) else '')+(' Rote Pfeile zeigen, von wo geschraubt wird (hinten liegende sind nicht zu sehen).' if st.get('schrauben') else '')
         H.append(f'<section><h2>Schritt {i}: {st["titel"]}</h2><p class="k">{k}</p>{b}<ol>'+''.join(f'<li>{t}</li>' for t in st['text'])+'</ol></section>')
     ziel=sys.argv[1]; html=ziel.split('/')[-1][:-4]; html=f'/tmp/{html}.html'
     open(html,'w').write(''.join(H))
