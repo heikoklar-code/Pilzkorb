@@ -1,0 +1,27 @@
+Erstelle 23 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Alles ist sauber, gepflegt und handgemacht wie auf einem alten Bauernhof. Hände sind erlaubt, keine Gesichter.
+
+1. mat_klinge.png: Eine einzelne flache, rechteckige Hobelklinge aus blankem, geschmiedetem Stahl mit einer scharfen, angeschliffenen Längskante und zwei Schraubenlöchern.
+2. mat_rundholz.png: Ein einzelnes rundes Stück trockenes Buchenholz mit glatter silbergrauer Rinde, etwa so lang wie ein Unterarm und so dick wie eine Faust.
+3. krauthobel.png: Ein alter Krauthobel: ein langes flaches Brett aus Buchenholz mit zwei seitlichen Führungsleisten, in der Mitte eine schräg liegende Stahlklinge über einem schmalen Spalt, darauf ein kleiner offener Holzkasten als Schlitten für den Kohlkopf.
+4. krautstampfer.png: Ein Krautstampfer aus einem einzigen Stück hellem Buchenholz: ein dicker zylindrischer Kopf mit flacher Unterseite und ein dünnerer runder Griff, unlackiert.
+5. werk_insekt_5.png: Zwei Hände schleifen mit Schleifpapier ein Stück Laubholz, in dessen Seite viele winzige runde Löcher gebohrt sind, jedes nur bleistiftdünn, die Löcher mit deutlichem Abstand zueinander.
+6. werk_hobel_1.png: Zwei Hände schleifen mit Schleifpapier um einen Holzklotz ein langes flaches Brett aus Buchenholz glatt.
+7. werk_hobel_2.png: Zwei Hände sägen mit einer feinen Handsäge eine schräge rechteckige Öffnung in die Mitte eines langen flachen Buchenbretts, die Öffnung liegt quer zum Brett.
+8. werk_hobel_3.png: Zwei Hände legen eine flache Stahlklinge schräg in die rechteckige Öffnung eines langen flachen Buchenbretts, vor der scharfen Kante bleibt ein schmaler Spalt.
+9. werk_hobel_4.png: Eine Hand schraubt mit einem Schraubendreher mit Holzgriff eine flache Stahlklinge fest, die schräg in der Mitte eines langen flachen Buchenbretts liegt.
+10. werk_hobel_5.png: Zwei Hände schrauben eine schmale Holzleiste an die Längskante eines langen flachen Buchenbretts mit schräger Stahlklinge in der Mitte, die andere Leiste sitzt schon an der gegenüberliegenden Längskante.
+11. werk_hobel_6.png: Ein kleiner offener viereckiger Holzkasten ohne Boden sitzt als Schlitten auf einem Krauthobel aus Buchenholz mit schräger Stahlklinge und zwei Führungsleisten, eine Hand setzt einen halben Weißkohlkopf in den Kasten.
+12. werk_stampfer_1.png: Zwei Hände halten ein trockenes, gerades, rundes Stück Buchenholz mit glatter silbergrauer Rinde und prüfen es, auf den Schnittflächen sind die Jahresringe zu sehen.
+13. werk_stampfer_2.png: Zwei Hände sägen mit einer Handsäge ein rundes Stück Buchenholz auf einem Sägebock auf die richtige Länge ab, daneben liegt ein Zollstock.
+14. werk_stampfer_3.png: Eine Hand zeichnet mit einem Zimmermannsbleistift rund um ein entrindetes Stück helles Buchenholz eine Linie an, die den dickeren Kopf vom längeren Griff trennt.
+15. werk_stampfer_4.png: Zwei Hände schnitzen mit einem Schnitzmesser den Griff eines Stücks helles Buchenholz dünner, der Kopf bleibt dick, Holzspäne liegen daneben.
+16. werk_stampfer_5.png: Zwei Hände glätten mit Schleifpapier einen Krautstampfer aus hellem Buchenholz mit dickem Kopf und dünnerem Griff, eine Holzraspel liegt daneben.
+17. werk_stampfer_6.png: Aus einem Wasserkessel wird dampfendes Wasser über einen Krautstampfer aus hellem Buchenholz mit dickem Kopf und dünnerem Griff gegossen, der schräg in einer flachen Schüssel liegt.
+18. werk_regal_1.png: Zwei Hände sägen mit einer Handsäge ein langes helles Holzbrett zu, daneben liegen weitere gleich breite Bretter und ein Zollstock.
+19. werk_regal_2.png: Zwei Hände bohren mit einem alten Handbohrer mit Kurbel ein kleines Loch nahe am Ende eines hellen Holzbretts.
+20. werk_regal_3.png: Zwei Hände schrauben mit einem Schraubendreher einen waagerechten Regalboden zwischen zwei senkrechte Seitenbretter eines offenen Holzregals.
+21. werk_regal_4.png: Ein leeres offenes Holzregal von hinten, zwei Hände schrauben eine schräge schmale Holzleiste quer über die Rückseite.
+22. werk_regal_5.png: Ein leeres offenes Holzregal steht aufrecht, eine Hand hält eine hölzerne Wasserwaage auf einen Regalboden.
+23. werk_regal_6.png: Eine Hand schraubt die obere Kante eines leeren offenen Holzregals mit einem kleinen Metallwinkel an einer weiß gekalkten Wand fest.
+
+Nenne die ZIP-Datei genau: Serie382_Pilzkorb.zip
