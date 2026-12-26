@@ -431,3 +431,6 @@ Auftrag batch_6b2fea80125481908c175557ee6577fd (nicht noch einmal bestellen).
 ## Serie 388 (26.12.2026): Naturkunde, Muster Bilder je Stufe (Auerhuhn)
 7 Bilder `nk_auerhuhn_1` bis `_7`, eines je Wissensstufe. Von Heiko am 26.12. freigegeben („Muster für das Auerhuhn mit 7 Bildern“). Sammelauftrag über die API, noch nicht im Spiel.
 Auftrag batch_6b2fec3251c08190b6d9cea92833b9fd (nicht noch einmal bestellen).
+
+## Serie 389 (26.12.2026): Heilkunde Stufe 6, 15 Bilder neu
+Ersatz für aussortierte Bilder aus Serie 386. Keine Artbilder. Von Heiko am 26.12. freigegeben. Sammelauftrag über die API.
