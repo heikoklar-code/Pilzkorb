@@ -60,7 +60,7 @@ Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (meist weibliche und zwitt
 2. Bei Verdacht: Reste aus dem Mund holen, **kein Erbrechen** auslösen, **keine Milch**, kein Salzwasser, höchstens ein Glas Wasser oder Tee. Bei Bewusstlosigkeit, Atemnot oder Kreislaufproblemen die **112**. **Aktivkohle** geben Ärzte.
    - Frage: Was ist bei Verdacht auf eine Vergiftung richtig?
    - ✔ Reste aus dem Mund holen und Hilfe rufen · ✘ Salzwasser geben, damit er erbricht · ✘ ein großes Glas Milch geben und warten
-3. Nimm eine **Kapsel oder einen Zweig** mit zum Arzt und nenne, **wie viele** Samen gegessen wurden und **wann**. ⚠ Schon bei **30 bis 40 Samen** kann es für Erwachsene lebensgefährlich werden, bei Kindern viel früher.
+3. Nimm eine **Kapsel oder einen Zweig** mit zum Arzt und nenne, **wie viele** Samen gegessen wurden und **wann**. Schon bei **30 bis 40 Samen** kann es für Erwachsene lebensgefährlich werden, bei Kindern viel früher.
    - Frage: Was ist beim Anruf besonders wichtig?
    - ✔ Zahl der Samen und Uhrzeit · ✘ Wetter und Name des Waldbesitzers · ✘ Farbe der Blätter im Herbst
 

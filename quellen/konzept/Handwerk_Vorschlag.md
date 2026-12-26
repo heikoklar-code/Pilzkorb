@@ -1,4 +1,4 @@
-# Alte Handwerkstechniken – Vorschlag (25.12.2026, noch nicht entschieden)
+# Alte Handwerkstechniken – Vorschlag (25.12.2026, Stand 26.12.)
 
 Lange Fassung mit Handgriffen und Quellen: https://claude.ai/artifact/Skmj2dLeN7s9DDG9YuvweA
 Nur Vorschlag. Einbau nur über den Einbau-Strang, keine Bilder bestellt.
@@ -12,4 +12,10 @@ Nur Vorschlag. Einbau nur über den Einbau-Strang, keine Bilder bestellt.
 **Sammelregeln fürs Spiel:** Gehölze außerhalb des Waldes und Röhricht nicht 1.3.–30.9. schneiden
 (§ 39 BNatSchG); Reisig im Wald nur mit Erlaubnis des Waldbesitzers.
 
-**Offen (Heiko):** Passen die fünf? Meisterstück ja/nein? Schäferin, Schreiner, Müller als Nachbarn jetzt oder später?
+**Entschieden (Heiko, 26.12.):** die fünf passen; Meisterstück (schönere Fassung) ja und weiter ausbauen;
+Schäferin, Schreiner, Müller als Lehrmeister ja.
+
+**Meisterstück (Ausbau, Details in der langen Fassung):** drittes Mal fehlerfrei → schönere Fassung mit Name und
+echter Wirkung, keine Wissenspunkte. Danach möglich: Verschenken, Weitergeben, Handwerkermarkt, Meisterwand.
+
+**Offen:** welche dieser Teile? Bauvorlage jetzt vorbereiten?

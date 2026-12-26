@@ -67,7 +67,7 @@ Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; Wikipedia �
 Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“; Veterinärmedizinische Universität Wien, „Erste Hilfe bei Hunden“ (2023); ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Ratschläge: Gift **aussaugen**, Wunde **einschneiden**, **abbinden**, **Schnaps** trinken. **Alles falsch**: Es hilft nicht oder schadet. ⚠ Einzelne ärztliche Quellen nennen ein lockeres Abbinden. Im Zweifel berät der **Giftnotruf** rund um die Uhr.
+1. Alte Ratschläge: Gift **aussaugen**, Wunde **einschneiden**, **abbinden**, **Schnaps** trinken. **Alles falsch**: Es hilft nicht oder schadet. Auch **locker abbinden** gehört nicht dazu. Das gebissene Bein oder den Arm **ruhig halten**, Ringe und Uhr abnehmen und bei Atemnot, Schwellung im Gesicht oder Ohnmacht die **112** rufen. Sonst berät der **Giftnotruf** rund um die Uhr, und ein Arzt schaut sich jeden Biss an.
    - Frage: Welcher alte Rat hilft nach einem Kreuzotterbiss wirklich?
    - ✔ keiner davon: ruhig halten und Hilfe rufen · ✘ das Gift kräftig aussaugen · ✘ die Wunde aufschneiden
 2. „**Höllenotter**“ und „**Kupferotter**“ hielt man früher für eigene Schlangen. Es sind **Kreuzottern** in Schwarz oder Kupferrot, **ohne sichtbares Zickzack** bei der schwarzen. Sie sind genauso giftig. In manchen Gegenden ist mehr als die Hälfte schwarz.

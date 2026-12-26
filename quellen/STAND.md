@@ -158,3 +158,18 @@ Zuletzt geändert: 24.12.2026
 - 25.12.: Stall (Ziegen, Schafe, Frischkäse, Eier nach Jahreszeit) aus werkstatt/stall eingebaut, nach 5 Handschlägen mit der Bäuerin. Noch in keinem Paket.
 - 25.12.: Streuobstwiese aus werkstatt/obst eingebaut (aus dem eigenen Garten). Früchte am Markt noch nicht verkaufbar. Anleitung beim nächsten Paket ergänzen: Stall, Obst, Gärtopf, Eier/Milch, sicher im Ohr. Noch in keinem Paket.
 - 25.12.: Ausgebauter Garten aus werkstatt/garten eingebaut (18 Gemüse, vier Beete, Handgriffe), Knopf zur Streuobstwiese wieder ergänzt. Anleitungstext beim Paket aus werkstatt/garten/LIESMICH.md. Noch in keinem Paket.
+- 25.12.: Werkbank mit 8 Bauplänen aus werkstatt/werkbank eingebaut. Anleitung beim Paket ergänzen (Werkbank, Material, Verkaufen). Noch in keinem Paket.
+
+## Problemliste (26.12.2026)
+- Alle bekannten Probleme mit Lösungen stehen in `quellen/PROBLEME.md`. Neue Probleme dort ergänzen.
+- 26.12.: Aus der Problemliste eingebaut: 2a, 3a, 5a, 7a (Naturkunde Stufe 6, Einträge der neuen Arten in index.html), Nachprüfung Gesundheit (Wissen und Heilkunde). Noch in keinem Paket. Beim Paket Anleitung ergänzen.
+  Fehlende Bilder (9a, noch NICHT bestellt, wartet auf Heikos Ja): Gaststube groß (1), Spinat, Buschbohne (2), Frühbeet (1), Schilfbund, Bretter, Draht, Schnur, Leinen, altes Fenster (6), Bauschritte der Werkbank (48). Material Reisig, Weidenruten, Stroh: vorhandene Bilder, noch nicht angeschlossen.
+- 26.12.: Problem 1a und 4a: Trüffel und fünf Tiere ins Wissensbuch (Stufe 3). Noch in keinem Paket.
+- 26.12.: werkstatt/vorrat (Einkochen, Gärglas, Dörren) eingebaut; Bilder Serie367 liefert der Fermentier-Strang. Anleitung beim Paket ergänzen. Noch in keinem Paket.
+- Paket R56 (26.12., Problemliste 8b): gebaut aus Commit 6024672 gegen R55 (c9d50aa). Nächstes Paket gegen 6024672, sobald Heiko meldet, dass R56 läuft.
+- 26.12.: Nachprüfung Recht (Signalkrebs, Schneeglöckchen, Dachs) in quellen/wissen; noch nicht ins Spiel gebaut (bauen.py).
+- 26.12.: Obstwiese Fassung 2 eingebaut (nach R56, noch in keinem Paket). Anleitung beim nächsten Paket ergänzen.
+- 26.12.: Nach R56: Bilder Serie369 (Werkbank, Material, Gemüse; insekt_5 auf Ersatzliste, Sitzstange in nist_5 wegretuschiert) und Garten Stufe 2 mit Marktverkauf eingebaut. Noch in keinem Paket.
+- 26.12.: Wissenstausch mit Gärtner und Bäuerin eingebaut (8 Kniffe, Nachbarschaftsheft unter „Was öffnet sich?“). Anleitung beim nächsten Paket ergänzen. Weitere Vogel-Boni und Gartenhelfer noch offen.
+- 26.12.: Wissenstausch ohne +1 Wissen; Vogelfrage ab 15 sicheren Stimmen eingebaut (noch nicht erreichbar, PROBLEME.md Nr. 14).
+- 26.12.: Vogelstimmen ausgebaut: 26 Vögel im Quiz (9 neue nur Wald, 5 nur Wiese); kein Wissen mehr bei "sicher im Ohr"; Gartenhelfer (5/10/20 sichere Stimmen = 1/2/3) mit Schädlingen im Beet; ab 25 Vogelführung in der Gaststube (15 Taler). Noch in keinem Paket; beim nächsten Paket in die Anleitung.

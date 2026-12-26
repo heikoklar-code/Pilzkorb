@@ -1,33 +1,31 @@
-# Streuobstwiese: Obstbäume und Haselnuss (25.12.2026)
+# Streuobstwiese: Obstbäume und Haselnuss (Stand 26.12.2026)
 
 Fertiger Baustein, getestet auf dem Stand R55 (760×340 und 844×390, keine Fehler). Noch NICHT im Spiel.
 
 ## Einbau (Einbau-Strang)
-`python3 -I quellen/werkstatt/obst/einbauen.py index.html`, danach wie gewohnt testen und `VER` hochzählen.
-Das Skript setzt `obst.js` vor die Gaststube, hängt im Garten den Knopf „Zur Streuobstwiese“ an und
-ergänzt in `nbGeben` die Jungpflanze als zusätzliche Gabe (die Saatgut-Zeile bleibt).
-Bricht es mit „Stelle nicht eindeutig gefunden“ ab, hat ein anderer Strang dieselbe Stelle geändert: dann von Hand setzen.
-Anleitung mit anpassen.
+Fassung 1 ist schon im Spiel. **Fassung 2** (26.12.) ersetzt nur den Obst-Block:
+`python3 -I quellen/werkstatt/obst/einbauen2.py index.html`, dann testen und `VER` hochzählen, Anleitung anpassen.
+Das Skript bricht ab, wenn der eingebaute Block verändert wurde. Alte Spielstände mit 8 Plätzen laufen weiter.
+(`einbauen.py` ist nur für einen Stand ganz ohne Obstwiese.) Getestet auf Stand dd1b947, 760×340 und 844×390, keine Fehler.
 
 ## Was drin ist
-- Erreichbar aus dem eigenen Garten (also nach 5 Handschlägen mit dem Gärtner). 8 Plätze.
-- Apfel, Birne, Süßkirsche, Sauerkirsche, Zwetschge, Quitte, Hasel. 2 Jungbäume zum Start, danach je 1 pro Hilfe für den Gärtner.
-- Pflanzen: Oktober, November, März, April. Erste Ernte frühestens 9 Monate später (`OBST_WARTE`).
-- Apfel, Birne, Süßkirsche, Hasel: erst Ertrag, wenn zwei davon stehen.
-- Pflege: Stamm schützen, Gießen im ersten Sommer, Schnitt zur richtigen Zeit. Gepflegt = 1 Frucht mehr.
-- Ertrag 2 bis 5 je Baum und Jahr, +3 Punkte, danach eine Frage (richtig: +2 Wissen).
-- Früchte liegen in `st.frisch` (bringen beim Kochen Punkte extra), Haselnüsse in `st.vorrat.hasel` (Haselnusskuchen, Markt).
-- Schnitt gibt `st.reisig` und bei der Hasel `st.ruten`: Material für Werkbank und Handwerk (noch ohne Verwendung).
-
-## Abgestimmt
-- Garten-Strang: Beete, `st.saat`, `st.hum`, `st.gart` gehören ihm; Obst und `st.obst` hierher.
+- Obstwiese (8 Plätze) und Hecke (4 Plätze), erreichbar aus dem eigenen Garten. 2 Jungbäume zum Start, danach je 1 pro Hilfe für den Gärtner.
+- Wiese: Apfel, Birne, Süßkirsche, Sauerkirsche, Zwetschge, Quitte, Hasel. Hecke: Hasel, Walnuss, Holunder, Schlehe, Hagebutte.
+- Pflanzen: Oktober, November, März, April. Erste Ernte frühestens 9 Monate später (`OBST_WARTE`, von Heiko bestätigt).
+- Pflege: Stamm schützen/Mulchen, Gießen, Schnitt, Leimring im Oktober. Heckenschnitt nur Oktober bis Februar.
+- 11 Krankheiten und Schädlinge (`OKRANK`): erst erkennen, dann richtig handeln (+3 Wissen). Höchstens eine neue je Monat.
+- Fallobst (Aug. bis Okt.): zurechtschneiden (3 Äpfel) oder Saft (Verkauf 6 Taler).
+- Obstkeller: Äpfel, Birnen, Quitten einlagern, monatlich durchsehen, im Winter Extra-Punkte. 3 Monate nicht nachgesehen: halber Verlust.
+- Veredeln: Reiser im Dez./Jan. schneiden, im Feb./März veredeln (Apfel, Birne). Der Baum braucht dann keinen Partner.
+- Bienen (März bis Mai holen): 1 Frucht mehr, außer Hasel und Walnuss (Windbestäubung). Merker `st.obst.bienen`.
+- Früchte in `st.frisch` (apfel, birne, kirsche, sauerkirsche, zwetschge, quitte, walnuss) oder `st.vorrat` (hasel, holu, schlehe, hage).
+- Schnitt gibt `st.reisig` und bei der Hasel `st.ruten` (noch ohne Verwendung).
 
 ## Noch nicht drin
-- Verkauf der frischen Früchte am Markt (sollte so gelöst werden wie bei Milch und Eiern).
-- Bilder (nicht bestellt): Streuobstwiese als großes Bild; je Art ein kleines Baumbild; Jungbaum mit Pfahl; Haselstrauch.
-- Walnuss, Wildobst, Veredeln, Lagern und Haltbarmachen (Vorschlag im Dokument).
+- Verkauf der frischen Früchte am Markt (wie bei Milch und Eiern lösen).
+- Bilder (nicht bestellt): Obstwiese und Hecke als große Bilder, je Art ein Baumbild, Obstkeller, Krankheitsbilder.
 
-## Quellen (nachgesehen am 25.12.2026)
+## Quellen (nachgesehen am 25. und 26.12.2026)
 - LWG Bayern, Kulturanleitung Haselnuss: https://lwg.bayern.de/mam/cms06/gartenbau/dateien/lwg_kulturanleitung_haselnuss.pdf
 - LfL Bayern, Pflanzanleitung Streuobstbäume: https://www.lfl.bayern.de/mam/cms07/iab/dateien/foerder-merkblatt_pflanzanleitung-streuobstbaeume.pdf
 - Gartenbauvereine MV, Obstanbau im Hausgarten (Befruchtung): https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf
@@ -36,3 +34,10 @@ Anleitung mit anpassen.
 - Gartenakademie RLP, Hauszwetsche: https://www.gartenakademie.rlp.de/Internet/Obstsort.nsf/186a46766c669b864125680e0057538d/282470c2f8c6f8d44125681f00354a9a?OpenDocument=
 - Schattenmorelle selbstfruchtbar: https://www.pflanzen-fuer-unsere-gaerten.ch/de-ch/artikel/1469/prunus-cerasus-schattenmorelle-
 - Pflückreife, Lagern: https://www.stadtgruppe-frankfurt.de/gartentipps/nr-24-obsternte-aepfel-birnen-quitten-pflaumen-und-zwetschen-tafeltrauben/
+- LfL Bayern, Feuerbrand: https://www.lfl.bayern.de/ips/kleingarten/035205/
+- LWG, Schadsymptome Obst: https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_schadsymptome_obst.pdf
+- LWG, Pflanzenschutz im Garten: https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/pflanzenschutzbroschuere.pdf
+- LWG, Walnuss: https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3191-echte_walnuss.pdf
+- LWG, Veredelungstechniken: https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3102-veredlungstechniken.pdf
+- LGL Bayern, Patulin (Schimmelgift in faulem Obst): https://www.lgl.bayern.de/lebensmittel/chemie/schimmelpilzgifte/patulin/
+- Heckenschnitt, Schlehe, Holunder, Hagebutte: wie im Wissensbuch (dort geprüft)

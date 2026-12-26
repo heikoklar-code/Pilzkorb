@@ -50,3 +50,4 @@ Stand: 12 von 12. Die 12 oben stehen in `Serie151_Prompt.txt` (nicht mehr änder
 | 3 | stockbrot_stoecke.png | Waldfund (25.12., Heiko: „fehlt noch ein vernünftiges Bild“) | gezeichnete Grafik `S.stock` in `index.html` | Drei lange, gerade, frisch geschnittene Haselstöcke, daumendick, mit Rinde, ein Ende angespitzt und geschält, locker nebeneinander |
 
 Stand: 3 von 12.
+| 4 | werk_insekt_5.png | 369 | Bohrlöcher viel zu groß (für Wildbienen falsch) | Zwei Hände schleifen mit Schleifpapier viele KLEINE Bohrlöcher (2 bis 9 mm, bleistiftdünn) in einem Stück Laubholz glatt |

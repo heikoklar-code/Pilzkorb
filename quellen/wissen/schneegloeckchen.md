@@ -83,13 +83,13 @@ Quellen: DocCheck Flexikon „Schneeglöckchen“ (Zwiebel, Zeichen, Vorgehen); 
 1. Es ist **besonders geschützt**: Wild wachsende Pflanzen darfst du **nicht pflücken und nicht ausgraben**. Die Handstraußregel gilt hier **nicht**.
    - Frage: Darfst du im Wald einen kleinen Strauß Schneeglöckchen pflücken?
    - ✔ Nein, sie sind geschützt. · ✘ Ja, eine Handvoll ist frei. · ✘ Ja, aber nur am Sonntag.
-2. Ein Verstoß kann ein **hohes Bußgeld** bringen, je nach Land bis zu **50 000 Euro**. ⚠ Höhe je nach Bundesland.
+2. Ein Verstoß kann ein **hohes Bußgeld** bringen, nach dem Bundesnaturschutzgesetz bis zu **50 000 Euro**.
    - Frage: Was droht beim Ausgraben wilder Schneeglöckchen?
    - ✔ ein hohes Bußgeld · ✘ nichts, es wächst nach · ✘ nur ein Hinweis
 3. Den Beständen schaden auch **Nadelbäume, die man an ihre Plätze pflanzt**, denn dann ändern sich Licht und Boden. Wer Wald hat, **lässt den Nadelanteil nicht wachsen**.
    - Frage: Was gefährdet wilde Schneeglöckchenplätze?
    - ✔ neu gepflanzte Nadelbäume · ✘ Laubbäume ohne Blätter · ✘ Ameisen im Frühling
 
-Quellen: LUBW Baden-Württemberg, Artsteckbrief (besonders geschützt, Gefährdung durch Nadelholz, Ausgraben, Pflücken); Utopia „Schneeglöckchen pflücken“ (Verbot, Bußgeld, Handstraußregel).
+Quellen: LUBW Baden-Württemberg, Artsteckbrief (besonders geschützt, Gefährdung durch Nadelholz, Ausgraben, Pflücken); Utopia „Schneeglöckchen pflücken“ (Verbot, Bußgeld, Handstraußregel); Bundesnaturschutzgesetz § 69.
 
 (Recherchiert und geprüft am 25.12.2026.)

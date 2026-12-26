@@ -47,11 +47,11 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (giftige Doppel
 2. Der Schopftintling lebt von **abgestorbenen Pflanzenresten** im Boden und braucht keinen Baum. Darum kann man ihn **züchten**: Im Handel gibt es Pilzbrut, mit der man ihn im Garten oder Rasen ansiedeln kann.
    - Frage: Warum kann man den Schopftintling im Garten züchten?
    - ✔ weil er keinen Baumpartner braucht, sondern von Pflanzenresten lebt · ✘ weil er nur in Blumentöpfen wächst · ✘ Man kann ihn gar nicht züchten.
-3. Er enthält nur **sehr wenig** von dem Stoff, der den Faltentintling mit Alkohol giftig macht: etwa **ein Fünftel** davon. Die DGfM führt ihn ohne Warnung in der Liste der Speisepilze. ⚠ Wer empfindlich ist oder bei der Bestimmung unsicher, verzichtet zur Pilzmahlzeit trotzdem auf Alkohol.
+3. Vom Stoff, der den Faltentintling zusammen mit Alkohol giftig macht, hat er **höchstens sehr wenig**, manche Fachleute finden **gar nichts**. Die DGfM führt ihn ohne Warnung als Speisepilz. Wer empfindlich ist oder bei der Bestimmung unsicher, verzichtet zur Pilzmahlzeit trotzdem auf Alkohol.
    - Frage: Was gilt beim Schopftintling für Alkohol?
    - ✔ Er gilt als verträglich, wer unsicher ist, verzichtet trotzdem. · ✘ Er ist mit Alkohol tödlich. · ✘ Man muss eine Woche lang verzichten.
 
-Quellen: Wikipedia „Schopf-Tintling“ (Autolyse zur Sporenverbreitung, kultivierbar mit Körnerbrut, etwa ein Fünftel des Coprin-Gehalts des Faltentintlings); Tom Volk, „Fungus of the Month“ Mai 2004 (Sporen reifen von unten nach oben, Selbstverdauung der Lamellen); Stadt Wien, Marktamt (nicht lagerfähig, zerfließt nach wenigen Stunden); DGfM „Positivliste der Speisepilze“. ⚠ Die Angaben zum Coprin im Schopftintling sind in der Fachwelt nicht ganz einheitlich.
+Quellen: Wikipedia „Schopf-Tintling“ (Autolyse zur Sporenverbreitung, kultivierbar mit Körnerbrut); Zeitschrift für Mykologie 60 (1994), S. 423 bis 430 (zobodat: kleine, meist unbedenkliche Mengen Coprin); Tom Volk, „Fungus of the Month“ Mai 2004 (Sporen reifen von unten nach oben, Selbstverdauung der Lamellen); Stadt Wien, Marktamt (nicht lagerfähig, zerfließt nach wenigen Stunden); DGfM „Positivliste der Speisepilze“. Die Angaben zum Coprin sind in der Fachwelt nicht ganz einheitlich. Nachgeprüft am 26.12.2026.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Schopftintlinge sind **nicht lagerfähig**. Man erntet nur so viele, wie man **noch am selben Tag** kocht, und bereitet sie **gleich nach dem Sammeln** zu.

@@ -54,8 +54,8 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Waben zu
 Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (mindestens drei Arten, DNA, Brandflächen zweites Jahr, Kiefernwälder, nicht an Esche gebunden, säuretoleranter); Wikipedia (engl.) „Morchella elata“ (Namensverwirrung). Geprüft am 24.12.2026.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Frische Spitzmorcheln mindestens **5 Minuten kochen** oder **mindestens 6 Monate trocknen**. Die DGfM nennt für Morcheln insgesamt höchstens **100 g pro Portion** und **20 Minuten Erhitzen**. ⚠ Die Quellen nennen unterschiedliche Zeiten, im Zweifel gilt die längere.
-   - Frage: Wie lange gart man Morcheln mindestens, wenn die DGfM-Liste gilt?
+1. Spitzmorcheln immer **mindestens 20 Minuten** garen, höchstens etwa **100 g frische** pro Portion. **Getrocknete** gelten als **roh**: erst einweichen, dann genauso lange garen.
+   - Frage: Wie lange gart man Morcheln mindestens?
    - ✔ 20 Minuten · ✘ 20 Sekunden · ✘ gar nicht, nur anwärmen
 2. Die Spitzmorchel gilt als **begehrter Speisepilz**, geschmacklich noch über der Speisemorchel, und als der **teuerste heimische Wildpilz**. Frisch kosten Morcheln etwa **30 bis 60 Euro** je Kilo. Darum wird sie im Handel meist **getrocknet** verkauft.
    - Frage: Warum wird die Spitzmorchel meist getrocknet verkauft?
@@ -64,7 +64,7 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (mindeste
    - Frage: Warum gart man Wildpilze auch wegen des Fuchsbandwurms?
    - ✔ Hitze über 60 °C tötet die Eier nach etwa fünf Minuten. · ✘ Kälte tötet sie schneller. · ✘ Waschen genügt immer.
 
-Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (20 Minuten); Wikipedia „Spitz-Morchel“ (5 Minuten kochen oder 6 Monate trocknen, begehrt, teuerster heimischer Pilz, meist getrocknet erhältlich); Universität Wien (Kilopreis); BfR Pressemitteilung 30.09.2026 (60 bis 80 °C, fünf Minuten). Geprüft am 24.12.2026.
+Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (20 Minuten); VAPKO „Vorsicht beim Genuss von Morcheln“ (20 Minuten, 100 g, getrocknete einweichen und kochen); Wikipedia „Spitz-Morchel“ (begehrt, teuerster heimischer Pilz, meist getrocknet erhältlich); Universität Wien (Kilopreis); BfR Pressemitteilung 30.09.2026 (60 bis 80 °C, fünf Minuten). Geprüft am 24.12.2026.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Sammler wissen, wo sie früh suchen: an **sickerfeuchten Gräben**, **Böschungen** und an den **Rändern abtauender Schneefelder**.

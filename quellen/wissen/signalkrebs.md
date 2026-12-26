@@ -8,7 +8,7 @@ Kategorie: Am Bach · Bild im Spiel: `signalkrebs` · Eingewandert aus Nordameri
 2. Der Signalkrebs steht auf der **EU-Liste invasiver Arten** (Verordnung 1143/2014). Er darf **nicht ausgesetzt**, nicht gehalten, nicht gezüchtet und **nicht lebend weitergegeben** oder an einen anderen Ort gebracht werden.
    - Frage: Was ist mit einem lebenden Signalkrebs verboten?
    - ✔ ihn auszusetzen, zu halten oder lebend weiterzugeben · ✘ ihn im Bach zu fotografieren · ✘ ihn einer Fachstelle zu melden
-3. Krebse fangen darf nur, wer das **Fischereirecht** hat oder einen Erlaubnisschein dafür. Das gilt auch für den Signalkrebs. ⚠ Wie und womit man ihn fangen darf, regelt jedes Bundesland anders. In Sachsen zum Beispiel nur mit Krebsreusen durch den Fischereiberechtigten, in Rheinland-Pfalz braucht man dafür eine Genehmigung der Fischereibehörde.
+3. Krebse fangen darf nur, wer das **Fischereirecht** hat oder einen Erlaubnisschein dafür. Das gilt auch für den Signalkrebs. ⚠ Wie und womit man ihn fangen darf, regelt jedes Bundesland anders. In Sachsen und Rheinland-Pfalz zum Beispiel darf ihn nur der Fischereiberechtigte selbst fangen (Inhaber oder Pächter des Fischereirechts), in Sachsen mit Krebsreusen.
    - Frage: Wer darf Signalkrebse aus dem Bach holen?
    - ✔ nur wer das Fischereirecht oder eine Erlaubnis dafür hat · ✘ jeder Spaziergänger, weil die Art unerwünscht ist · ✘ nur Kinder unter zwölf Jahren
 

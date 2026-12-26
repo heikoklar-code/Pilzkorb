@@ -1,0 +1,61 @@
+Erstelle 57 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Alles ist sauber, gepflegt und handgemacht wie auf einem alten Bauernhof. Hände sind erlaubt, keine Gesichter.
+
+1. spinat.png: Eine frische Spinatpflanze mit einem Büschel dunkelgrüner, löffelförmiger Blätter und kleiner Wurzel.
+2. buschbohne.png: Eine niedrige, buschige Bohnenpflanze ohne Stange, mit herzförmigen Blättern und vielen hängenden grünen Bohnenhülsen.
+3. fruehbeet.png: Ein Frühbeet aus Holzbrettern, hinten höher als vorn, mit einem alten Holzfenster mit Glasscheiben als schräger Deckel, leicht angehoben, darunter junge grüne Pflänzchen in dunkler Erde.
+4. mat_schilf.png: Ein mit Schnur gebundenes Bund trockener gelbbrauner Schilfrohrhalme, einige mit fedrigen Rispen.
+5. mat_bretter.png: Ein kleiner Stapel heller Holzbretter und Leisten.
+6. mat_draht.png: Eine Rolle dünner grauer Bindedraht.
+7. mat_schnur.png: Ein Knäuel brauner Hanfschnur.
+8. mat_leinen.png: Ein gefaltetes Tuch aus ungebleichtem hellem Leinen.
+9. mat_fenster.png: Ein altes hölzernes Sprossenfenster mit abgeblätterter weißer Farbe und heilen Glasscheiben, ausgebaut, leicht schräg stehend.
+10. werk_igel_1.png: Ein kleiner schattiger Platz im Gras unter den unteren Zweigen eines Strauchs, mit freigeräumter Erde, daneben ein paar dicke Äste.
+11. werk_igel_2.png: Eine niedrige Höhle aus dicken, trockenen Ästen auf dem Boden mit einem kleinen Eingang, noch ohne Laub.
+12. werk_igel_3.png: Zwei Hände legen trockenes gelbes Stroh in eine niedrige Höhle aus dicken Ästen.
+13. werk_igel_4.png: Zwei Hände schichten dünnes trockenes Reisig über eine niedrige Höhle aus dicken Ästen.
+14. werk_igel_5.png: Ein Reisighaufen, auf den eine dicke Schicht braunes Herbstlaub gehäuft wird, der kleine Eingang unten bleibt frei.
+15. werk_igel_6.png: Ein fertiger flacher Haufen aus Reisig und Herbstlaub mit ein paar Zweigen obenauf und kleinem Eingang unten.
+16. werk_insekt_1.png: Ein leerer hölzerner Kasten mit spitzem Dach aus hellen Brettern, noch ohne Füllung, daneben eine Handsäge.
+17. werk_insekt_2.png: Zwei Hände schneiden mit einer Gartenschere trockene Schilfhalme kurz hinter einem Halmknoten ab.
+18. werk_insekt_3.png: Zwei Hände stecken kurze Schilfhalme dicht in einen hölzernen Kasten mit Dach, die offenen Enden zeigen nach vorn.
+19. werk_insekt_4.png: Ein Handbohrer bohrt runde Löcher von der Rindenseite in ein Stück Laubholz mit Rinde.
+20. werk_insekt_5.png: Zwei Hände schleifen mit Schleifpapier die runden Bohrlöcher in einem Holzstück glatt, etwas Bohrmehl liegt daneben.
+21. werk_insekt_6.png: Ein fertiges Insektenhotel aus Holz mit Dach, gefüllt mit Schilfhalmen und gebohrtem Holz, fest an einem Pfosten angebracht, sonnig.
+22. werk_nist_1.png: Helle Holzbretter mit angezeichneten Bleistiftlinien, daneben eine Handsäge und ein Zollstock.
+23. werk_nist_2.png: Ein Handbohrer bohrt ein rundes Einflugloch in ein helles Holzbrett.
+24. werk_nist_3.png: Zwei Hände schrauben Boden und Seitenwände eines kleinen Nistkastens an ein langes Rückwandbrett.
+25. werk_nist_4.png: Ein halbfertiger hölzerner Nistkasten, dessen Vorderwand mit rundem Loch nach oben aufgeklappt ist, ohne Sitzstange.
+26. werk_nist_5.png: Zwei Hände schrauben ein schräges Holzdach auf einen kleinen Nistkasten.
+27. werk_nist_6.png: Ein fertiger Nistkasten aus Holz mit rundem Loch und ohne Sitzstange, hängt an einem Baumstamm.
+28. werk_futter_1.png: Ein flaches Holzbrett als Futterhaus-Boden mit niedrigem Rand aus Leisten ringsum.
+29. werk_futter_2.png: Zwei Hände schrauben zwei hölzerne Pfosten auf einen Futterhaus-Boden mit niedrigem Rand.
+30. werk_futter_3.png: Zwischen zwei Holzpfosten werden zwei durchsichtige Scheiben als schmales Futtersilo eingeschoben, unten bleibt ein kleiner Spalt.
+31. werk_futter_4.png: Zwei Hände schrauben ein Holzdach mit breitem Überstand auf ein kleines Futterhaus mit Silo.
+32. werk_futter_5.png: Ein hölzernes Futterhaus mit Dach und Silo hängt frei an einer Schnur an einem Ast.
+33. werk_futter_6.png: Eine Hand füllt Sonnenblumenkerne und Körner von oben in das Silo eines sauberen hölzernen Futterhauses.
+34. werk_rahmen_1.png: Vier helle Holzleisten, gerade gesägt, daneben eine Handsäge.
+35. werk_rahmen_2.png: Zwei Hände schrauben vier Holzleisten zu einem rechteckigen Rahmen zusammen.
+36. werk_rahmen_3.png: Zwei Hände spannen helles Leinen straff über einen Holzrahmen und befestigen es mit einem Handtacker.
+37. werk_rahmen_4.png: Ein umgedrehter Holzrahmen mit Leinenbespannung, an dessen Ecken vier kleine Holzfüße geschraubt werden.
+38. werk_rahmen_5.png: Zwei Hände legen frische grüne Kräuter locker in einer Lage auf einen Holzrahmen mit Leinen.
+39. werk_rahmen_6.png: Ein Trockenrahmen aus Holz und Leinen auf kleinen Füßen mit getrockneten Kräutern, im Schatten.
+40. werk_besen_1.png: Ein Messer schält die Rinde von einem geraden Haselstock und spitzt ein Ende an.
+41. werk_besen_2.png: Eine Gartenschere schneidet dünnes trockenes Birkenreisig auf gleiche Länge.
+42. werk_besen_3.png: Ein Bündel Reisig wird mit einem Spanngurt fest zusammengezogen und mit Draht umwickelt.
+43. werk_besen_4.png: Ein dickes Reisigbündel, das an zwei Stellen fest mit Draht gebunden ist, daneben eine Zange.
+44. werk_besen_5.png: Eine Gartenschere kürzt die Spitzen eines gebundenen Reisigbündels gleichmäßig.
+45. werk_besen_6.png: Zwei Hände stoßen den angespitzten Haselstiel in den Kopf eines Reisigbesens.
+46. werk_korb_1.png: Lange Weidenruten liegen zum Einweichen in einer Holzwanne mit Wasser.
+47. werk_korb_2.png: Ein Kreuz aus vier gespaltenen Weidenruten, durch die vier andere Ruten gesteckt sind, als Beginn eines Korbbodens.
+48. werk_korb_3.png: Zwei Hände flechten einen runden flachen Korbboden aus Weidenruten.
+49. werk_korb_4.png: Ein runder Korbboden, in den lange Weidenruten seitlich gesteckt und nach oben gebogen sind.
+50. werk_korb_5.png: Zwei Hände flechten die Seitenwand eines Weidenkorbs Reihe um Reihe zwischen aufrechten Ruten.
+51. werk_korb_6.png: Ein fertiger geflochtener Weidenkorb mit geschlossenem Rand und Henkel.
+52. werk_beet_1.png: Ein sonniges leeres Gartenstück mit dunkler Erde neben einer warmen Hauswand, ein Spaten steckt darin.
+53. werk_beet_2.png: Holzbretter werden zugesägt, ein Seitenbrett schräg, daneben eine Handsäge.
+54. werk_beet_3.png: Zwei Hände schrauben einen offenen Holzkasten ohne Boden zusammen, hinten höher als vorn.
+55. werk_beet_4.png: Ein offener schräger Holzkasten steht im Garten, eine Schaufel füllt dunkle Erde hinein.
+56. werk_beet_5.png: Zwei Hände legen ein altes Holzfenster als schrägen Deckel auf einen Holzkasten voller Erde.
+57. werk_beet_6.png: Ein Frühbeet aus Holz, dessen Fensterdeckel mit einem kleinen Holzklotz zum Lüften hochgestellt ist, darunter junge Pflanzen.
+
+Nenne die ZIP-Datei genau: Serie369_Pilzkorb.zip
