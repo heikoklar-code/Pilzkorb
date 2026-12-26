@@ -94,51 +94,51 @@
  ],
  "fragen": [
   {
-   "f": "Die Zwiebeln sind braun. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "lange schmoren",
-     "n": "Fast. Erst kommt noch etwas Rotes an die Reihe.",
-     "b": "schmoren"
+     "b": "schmoren",
+     "t": "gleich zwei Stunden schmoren"
     },
     {
-     "t": "Paprika und Wasser",
-     "r": 1,
-     "b": "paprika"
+     "b": "paprika",
+     "t": "Paprika kurz mitrösten und Wasser dazu",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Fleisch und Zwiebeln sind braun. Am Topfboden darf nichts anbrennen.",
+   "lb": "zwiebeln"
   },
   {
-   "f": "In welchem Topf wird das Fleisch braun?",
+   "f": "Welcher Topf ist der richtige?",
    "o": [
     {
-     "t": "randvoll mit Fleisch",
-     "n": "Zu voll. Das Fleisch zieht Wasser und wird grau.",
-     "b": "voll"
+     "b": "voll",
+     "t": "randvoll mit Fleisch"
     },
     {
+     "b": "anbraten",
      "t": "wenige Würfel mit Platz",
-     "r": 1,
-     "b": "anbraten"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Fleisch ist gewürfelt und soll rundum braun werden.",
+   "lb": "wuerfeln"
   },
   {
-   "f": "Wann kommen die Pfifferlinge dazu?",
+   "f": "Wann kommen sie dazu?",
    "o": [
     {
-     "t": "Gleich am Anfang",
-     "n": "Nach zwei Stunden wären sie zäh und klein."
+     "t": "gleich am Anfang"
     },
     {
-     "t": "Erst am Schluss",
-     "r": 1
-    },
-    {
-     "t": "Roh auf den Teller",
-     "n": "Pfifferlinge müssen gegart werden."
+     "b": "pfiff",
+     "t": "erst am Schluss, angebraten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Gulasch schmort, die Pfifferlinge sind noch nicht drin.",
+   "lb": "schmoren"
   }
  ],
  "merkfrage": {

@@ -96,51 +96,50 @@
  ],
  "fragen": [
   {
-   "f": "Das Fleisch ist angebraten. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "Brühe und Gewürze",
-     "n": "Noch nicht. Erst Zwiebel und noch etwas Weißes.",
-     "b": "gewuerze"
+     "b": "gewuerze",
+     "t": "gleich Brühe und Gewürze"
     },
     {
-     "t": "Zwiebel und Mehl",
-     "r": 1,
-     "b": "bestaeuben"
+     "b": "bestaeuben",
+     "t": "Zwiebel mitbraten und Mehl darüber",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Fleischwürfel sind kräftig angebraten.",
+   "lb": "anbraten"
   },
   {
-   "f": "Welches Stück darfst du essen?",
+   "f": "Welches darfst du essen?",
    "o": [
     {
-     "t": "innen noch rot",
-     "n": "Wild isst man nie halb roh. Weiterschmoren.",
-     "b": "halbroh"
+     "b": "halbroh",
+     "t": "innen noch rot"
     },
     {
+     "b": "anrichten",
      "t": "durch und weich",
-     "r": 1,
-     "b": "anrichten"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Das Gulasch hat geschmort. Du holst ein Stück heraus.",
+   "lb": "gewuerze"
   },
   {
-   "f": "Warum entfernst du die Häutchen?",
+   "f": "Warum schneidest du sie ab?",
    "o": [
     {
-     "t": "Weil sie giftig sind",
-     "n": "Giftig sind sie nicht."
+     "t": "weil sie giftig sind"
     },
     {
-     "t": "Weil sie zäh werden",
-     "r": 1
-    },
-    {
-     "t": "Damit es röter aussieht",
-     "n": "Darum geht es nicht."
+     "t": "weil sie zäh bleiben",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Am rohen Rehfleisch sitzen silbrige Häutchen.",
+   "lb": "zuschneiden"
   }
  ],
  "merkfrage": {

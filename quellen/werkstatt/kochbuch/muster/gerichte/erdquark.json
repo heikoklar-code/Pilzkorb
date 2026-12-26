@@ -76,37 +76,39 @@
  ],
  "fragen": [
   {
-   "f": "Die Beeren sind verlesen. Was machst du mit dem Quark?",
+   "f": "Was tust du mit dem Quark?",
    "o": [
     {
-     "t": "die Beeren trocken obendrauf legen",
-     "n": "Erst wird der Quark angerührt.",
-     "b": "obendrauf"
+     "b": "obendrauf",
+     "t": "die Beeren einfach darauf legen"
     },
     {
+     "b": "ruehren",
      "t": "mit Milch und Honig glatt rühren",
-     "r": 1,
-     "b": "ruehren"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Walderdbeeren sind verlesen und gewaschen. Der Quark steht noch fest in der Schüssel.",
+   "lb": "verlesen"
   },
   {
-   "f": "Welcher Quark ist gelungen?",
+   "f": "Wie soll der Quark am Ende aussehen?",
    "o": [
     {
-     "t": "dieser",
-     "n": "Alles zermatscht, keine Beere mehr zu sehen.",
-     "b": "brei"
+     "b": "brei",
+     "t": "alle Beeren zu Brei gemust"
     },
     {
-     "t": "dieser",
-     "r": 1,
-     "b": "obendrauf"
+     "b": "obendrauf",
+     "t": "heller Quark, ganze Beeren obendrauf",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Ein paar Beeren sind zerdrückt, die schönsten hast du aufgehoben.",
+   "lb": "druecken"
   },
   {
-   "f": "Was bringt das Waschen gegen den Fuchsbandwurm?",
+   "f": "Was bringt das Waschen?",
    "o": [
     {
      "t": "Es senkt das Risiko, aber nicht auf null",
@@ -120,7 +122,9 @@
      "t": "Gar nichts, Einfrieren hilft besser",
      "n": "Einfrieren in der Küche tötet die Eier nicht."
     }
-   ]
+   ],
+   "lage": "Am Fuchsbandwurm kann man krank werden, deshalb wäschst du die Waldbeeren.",
+   "lb": "verlesen"
   }
  ],
  "merkfrage": {

@@ -178,3 +178,9 @@ Serie353 (8 Bilder) am 25.12. von Heiko mit "absenden als Sammelauftrag" freigeg
 Serie353 abgeholt und eingesetzt (25.12.). Rueckenflosse 2 und 3 treffen die Scherenstellung noch nicht. Karten 32, 39, 70, 77 liegen bei Heiko zur Kontrolle, noch nicht an den Einbau gegeben.
 
 Serie363 eingesetzt: hg_rueckenflosse_2 mit gezeichnetem Pfeil. Karte 74_rueckenflosse liegt bei Heiko zur Kontrolle.
+
+## Mitmachen: Aufbau jeder Frage (seit 26.12., von Heiko so bestätigt)
+- `lage`: ein bis zwei Sätze, was gerade passiert ist. `lb`: Bild dazu (Schlüssel aus `bilder`). Das Bild darf die Antwort nicht verraten, sonst `bereit` nehmen.
+- Antwortbilder nur, wenn **alle** Antworten eines haben (mit Text darunter), sonst lauter Textknöpfe ohne leere Kacheln.
+- Keine sinnlosen Füll-Antworten; lieber nur zwei Antworten. Nicht "dieser/diese" als Antworttext.
+- Im Spiel nötig (index.html): `lage` und `lb` anzeigen, Antworttext auch im Kochbuch unter den Bildern, Textliste wie in `muster/vorlage.html`.

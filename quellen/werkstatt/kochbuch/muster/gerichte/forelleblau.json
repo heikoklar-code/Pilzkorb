@@ -120,34 +120,36 @@
  ],
  "fragen": [
   {
-   "f": "Die Forelle ist vorbereitet. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "b": "rein",
-     "t": "Forelle in den Topf",
-     "n": "Noch nicht. Erst muss das Wasser mit Essig und Salz heiß sein."
+     "t": "die Forelle in den Topf legen"
     },
     {
      "b": "sud",
      "t": "Wasser mit Essig erhitzen",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Forelle ist ausgenommen und innen gewaschen. Auf dem Herd steht der leere Fischtopf.",
+   "lb": "innen"
   },
   {
-   "f": "In welchem Topf darf die Forelle liegen?",
+   "f": "Wie darf das Wasser sein?",
    "o": [
     {
      "b": "sprudeln",
-     "t": "sprudelnd kochend",
-     "n": "Hier kocht es. Die Haut reißt, und der Fisch zerfällt."
+     "t": "sprudelnd kochend"
     },
     {
      "b": "ziehen",
      "t": "ruhig ziehend",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Sud ist heiß und die Forelle soll blau werden, ohne zu zerfallen.",
+   "lb": "sud"
   },
   {
    "f": "Woran merkst du, dass sie gar ist?",
@@ -164,7 +166,9 @@
      "t": "Das Wasser ist trüb",
      "n": "Trübes Wasser sagt nichts darüber."
     }
-   ]
+   ],
+   "lage": "Die Forelle liegt seit etwa einer Viertelstunde im Sud.",
+   "lb": "ziehen"
   }
  ],
  "merkfrage": {

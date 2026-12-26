@@ -80,51 +80,53 @@
  ],
  "fragen": [
   {
-   "f": "Der Teig ist geknetet. Was jetzt?",
+   "f": "Was tust du?",
    "o": [
     {
-     "t": "Sofort backen mit allem",
-     "n": "Erst braucht er Kälte, und die Pilze müssen gebraten werden.",
-     "b": "guss"
+     "b": "guss",
+     "t": "sofort alles zusammen backen"
     },
     {
-     "t": "Kalt stellen und Pilze braten",
-     "r": 1,
-     "b": "braten"
+     "b": "braten",
+     "t": "Teig kalt stellen und Pilze braten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Mürbeteig ist geknetet. Die Pilze sind noch roh.",
+   "lb": "kneten"
   },
   {
-   "f": "Welche Pilze kommen auf den Teig?",
+   "f": "Welche nimmst du?",
    "o": [
     {
-     "t": "roh geschnitten",
-     "n": "Rohe Pilze wässern, und viele sind roh giftig.",
-     "b": "roh"
+     "b": "roh",
+     "t": "roh geschnittene"
     },
     {
-     "t": "gut durchgebraten",
-     "r": 1,
-     "b": "braten"
+     "b": "braten",
+     "t": "gut durchgebratene",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Teig liegt in der Form. Jetzt kommen die Pilze darauf.",
+   "lb": "form"
   },
   {
    "f": "Woran merkst du, dass sie fertig ist?",
    "o": [
     {
-     "t": "Der Rand ist braun",
-     "n": "Die Mitte kann noch flüssig sein."
+     "t": "der Rand ist braun"
     },
     {
-     "t": "Die Mitte wackelt nicht mehr",
-     "r": 1
+     "t": "die Mitte wackelt nicht mehr",
+     "r": true
     },
     {
-     "t": "Der Käse ist weich",
-     "n": "Weich ist er schon nach wenigen Minuten."
+     "t": "der Käse ist weich"
     }
-   ]
+   ],
+   "lage": "Die Quiche mit dem Eierguss backt im Ofen.",
+   "lb": "guss"
   }
  ],
  "merkfrage": {

@@ -91,45 +91,47 @@
  ],
  "fragen": [
   {
-   "f": "Die Dolden sind gepflückt. Was tust du?",
+   "f": "Wie machst du sie sauber?",
    "o": [
     {
      "t": "vorsichtig ausschütteln",
-     "r": 1,
-     "b": "schuetteln"
+     "r": true
     },
     {
-     "t": "unter fließendem Wasser waschen",
-     "n": "Dann ist der Duft weg."
+     "t": "unter fließendem Wasser waschen"
     }
-   ]
+   ],
+   "lage": "Du hast Holunderblüten gepflückt. Darin sitzen kleine Käfer. Der Blütenstaub gibt den Geschmack.",
+   "lb": "tauchen"
   },
   {
    "f": "Wie soll der Teig sein?",
    "o": [
     {
+     "b": "teig",
      "t": "dünn und glatt",
-     "r": 1,
-     "b": "teig"
+     "r": true
     },
     {
-     "t": "fest wie Brotteig",
-     "n": "Damit kann man keine Blüten umhüllen."
+     "t": "fest wie Brotteig"
     }
-   ]
+   ],
+   "lage": "Die Dolden sollen in den Teig getaucht und knusprig werden.",
+   "lb": "tauchen"
   },
   {
-   "f": "Was kommt vom Holunder nicht mit auf den Teller?",
+   "f": "Was vom Holunder isst man nicht mit?",
    "o": [
     {
-     "t": "die dicken Stiele, Blätter und unreife Beeren",
-     "r": 1
+     "t": "dicke Stiele, Blätter, unreife Beeren",
+     "r": true
     },
     {
-     "t": "die Blüten",
-     "n": "Die Blüten sind gerade das Gute."
+     "t": "die Blüten"
     }
-   ]
+   ],
+   "lage": "Die Küchle sind gebacken und kommen gleich auf den Teller.",
+   "lb": "schneiden"
   }
  ],
  "merkfrage": {

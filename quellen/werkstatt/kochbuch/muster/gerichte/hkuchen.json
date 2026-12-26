@@ -93,7 +93,7 @@
  ],
  "fragen": [
   {
-   "f": "Die Nüsse sind gemahlen. Was rührst du zuerst?",
+   "f": "Was rührst du zuerst zusammen?",
    "o": [
     {
      "t": "Butter und Zucker",
@@ -105,39 +105,39 @@
      "n": "Mehl und Nüsse kommen erst zum Schluss.",
      "b": "heben"
     }
-   ]
+   ],
+   "lage": "Die Nüsse sind geröstet, abgerieben und gemahlen.",
+   "lb": "roesten"
   },
   {
-   "f": "Welcher Kuchen war lang genug im Ofen?",
+   "f": "Welcher war lange genug drin?",
    "o": [
     {
-     "t": "dieser",
-     "n": "Innen ist er noch roh.",
-     "b": "speckig"
+     "b": "speckig",
+     "t": "innen noch klebrig und speckig"
     },
     {
-     "t": "dieser",
-     "r": 1,
-     "b": "probe"
+     "b": "probe",
+     "t": "am Holzstäbchen klebt nichts mehr",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Kuchen ist im Ofen gewesen. Außen sieht er schon braun aus.",
+   "lb": "heben"
   },
   {
-   "f": "Wie kommen die Eier dazu?",
+   "f": "Wie gibst du sie dazu?",
    "o": [
     {
-     "t": "alle auf einmal",
-     "n": "Dann mischt sich der Teig schlecht."
-    },
-    {
-     "t": "erst nach dem Mehl",
-     "n": "Mehl kommt zuletzt."
+     "t": "alle auf einmal"
     },
     {
      "t": "eines nach dem anderen",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Butter und Zucker sind schaumig. Jetzt kommen die Eier.",
+   "lb": "ruehren"
   }
  ],
  "merkfrage": {

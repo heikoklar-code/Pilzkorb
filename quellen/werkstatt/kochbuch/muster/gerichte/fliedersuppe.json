@@ -90,36 +90,37 @@
  ],
  "fragen": [
   {
-   "f": "Welche Dolde nimmst du?",
+   "f": "Welche pflückst du?",
    "o": [
     {
-     "t": "diese",
-     "n": "Unreife Beeren machen krank.",
-     "b": "gruen"
+     "b": "gruen",
+     "t": "die grünen"
     },
     {
-     "t": "diese",
-     "r": 1,
-     "b": "streifen"
+     "b": "streifen",
+     "t": "die reifen schwarzen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Am Holunderstrauch hängen Dolden. Manche sind noch grün, manche ganz schwarz.",
+   "lb": "bereit"
   },
   {
-   "f": "Die Beeren sind abgestreift. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich essen",
-     "n": "Roh machen sie krank."
+     "t": "gleich so essen"
     },
     {
      "t": "mit Wasser gründlich kochen",
-     "r": 1,
-     "b": "kochen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die schwarzen Beeren sind abgestreift. Roh bekommen sie nicht gut.",
+   "lb": "streifen"
   },
   {
-   "f": "Was machst du nach dem Kochen?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "durch ein Sieb streichen",
@@ -130,7 +131,9 @@
      "t": "die Stiele dazugeben",
      "n": "Stiele gehören nie hinein."
     }
-   ]
+   ],
+   "lage": "Die Beeren haben 20 Minuten gekocht. In der Suppe schwimmen noch Kerne und Häute.",
+   "lb": "kochen"
   }
  ],
  "merkfrage": {

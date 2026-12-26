@@ -78,40 +78,37 @@
  ],
  "fragen": [
   {
-   "f": "Die Eicheln sind geschält. Was jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "Gleich mahlen",
-     "n": "Roh sind sie bitter und schwer verträglich.",
-     "b": "roh"
+     "b": "roh",
+     "t": "gleich mahlen"
     },
     {
-     "t": "Wässern",
-     "r": 1,
-     "b": "waessern"
+     "b": "waessern",
+     "t": "in frisches Wasser legen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Eicheln sind geschält. Sie schmecken noch sehr bitter.",
+   "lb": "schaelen"
   },
   {
    "f": "Wann ist genug gewässert?",
    "o": [
     {
-     "t": "Nach einer Stunde",
-     "n": "Das reicht bei weitem nicht."
+     "t": "nach einer Stunde"
     },
     {
-     "t": "Wenn nichts mehr bitter schmeckt",
-     "r": 1,
-     "b": "waessern"
-    },
-    {
-     "t": "Wenn die Eicheln oben schwimmen",
-     "n": "Darauf kannst du dich nicht verlassen."
+     "t": "wenn nichts mehr bitter schmeckt",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Eicheln liegen im Wasser und du wechselst es jeden Tag.",
+   "lb": "waessern"
   },
   {
-   "f": "Welche Eicheln nimmst du?",
+   "f": "Welche nimmst du?",
    "o": [
     {
      "t": "grüne vom Ast",
@@ -122,7 +119,9 @@
      "r": 1,
      "b": "schaelen"
     }
-   ]
+   ],
+   "lage": "Im Herbst sammelst du Eicheln unter dem Baum.",
+   "lb": "bereit"
   }
  ],
  "merkfrage": {

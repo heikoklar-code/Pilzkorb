@@ -78,47 +78,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Pilze sind fertig gebraten. Was jetzt?",
+   "f": "Was tust du?",
    "o": [
     {
-     "t": "Heiß auf den Teig",
-     "n": "Dann wird der Teig weich und reißt.",
-     "b": "heiss"
+     "b": "heiss",
+     "t": "heiß auf den Teig geben"
     },
     {
-     "t": "Abkühlen lassen",
-     "r": 1,
-     "b": "braten"
+     "b": "braten",
+     "t": "erst abkühlen lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Pilze sind durchgebraten und dampfen noch. Der Teig würde durch die Hitze reißen.",
+   "lb": "bereit"
   },
   {
    "f": "Was kommt unter die Füllung?",
    "o": [
     {
-     "t": "ein Schluck Wasser",
-     "n": "Dann wird der Boden matschig."
+     "t": "ein Löffel Mehl"
     },
     {
-     "t": "Butter und Semmelbrösel",
-     "r": 1,
-     "b": "teig"
+     "b": "teig",
+     "t": "flüssige Butter und Semmelbrösel",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Teig ist auf dem Tuch ausgebreitet. Die Füllung ist saftig.",
+   "lb": "braten"
   },
   {
    "f": "Wie rollst du ein?",
    "o": [
     {
-     "t": "mit den Fingern am Teig ziehen",
-     "n": "Der dünne Teig reißt."
+     "t": "mit den Fingern am Teig ziehen"
     },
     {
-     "t": "das Tuch anheben",
-     "r": 1,
-     "b": "rollen"
+     "b": "rollen",
+     "t": "das Tuch langsam anheben",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Füllung liegt an einer Seite. Der dünne Teig reißt leicht.",
+   "lb": "teig"
   }
  ],
  "merkfrage": {

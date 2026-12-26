@@ -93,44 +93,46 @@
    "f": "Welchen Waldmeister nimmst du?",
    "o": [
     {
-     "t": "diesen",
-     "n": "Zu viel und schon in Blüte.",
-     "b": "bund"
+     "b": "bund",
+     "t": "den blühenden Strauß"
     },
     {
-     "t": "diesen",
-     "r": 1,
-     "b": "welken"
+     "b": "welken",
+     "t": "vor der Blüte gepflückt und angewelkt",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du willst den Erdbeeren Waldmeistergeschmack geben. Frisch gepflückt duftet er kaum.",
+   "lb": "bereit"
   },
   {
-   "f": "Wie kommt der Geschmack in den Sirup?",
+   "f": "Wie bekommt er den Geschmack?",
    "o": [
     {
-     "t": "stundenlang mitkochen",
-     "n": "Viel zu stark, das macht Kopfweh."
+     "t": "den Waldmeister stundenlang mitkochen"
     },
     {
-     "t": "kurz hineinhängen",
-     "r": 1,
-     "b": "haengen"
+     "b": "haengen",
+     "t": "das Sträußchen kurz hineinhängen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Zuckersirup steht bereit. Er soll nach Waldmeister schmecken.",
+   "lb": "sirup"
   },
   {
    "f": "Wann hängst du das Sträußchen hinein?",
    "o": [
     {
-     "t": "in den abgekühlten Sirup",
-     "r": 1,
-     "b": "sirup"
+     "t": "wenn er abgekühlt ist",
+     "r": true
     },
     {
-     "t": "in den kochenden Sirup",
-     "n": "Erst abkühlen lassen."
+     "t": "während er noch kocht"
     }
-   ]
+   ],
+   "lage": "Der Sirup wurde gerade aufgekocht.",
+   "lb": "sirup"
   }
  ],
  "merkfrage": {

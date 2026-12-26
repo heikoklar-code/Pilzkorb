@@ -91,51 +91,53 @@
  ],
  "fragen": [
   {
-   "f": "Der Teig ist geknetet. Was braucht er jetzt?",
+   "f": "Was braucht er jetzt?",
    "o": [
     {
-     "t": "sofort den Ofen",
-     "n": "Ohne Gehzeit wird er fest.",
-     "b": "backen"
+     "b": "backen",
+     "t": "sofort den heißen Ofen"
     },
     {
-     "t": "Zeit zum Gehen",
-     "r": 1,
-     "b": "gehen"
+     "b": "gehen",
+     "t": "Zeit zum Aufgehen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Teig ist zehn Minuten geknetet und noch klein und fest.",
+   "lb": "kneten"
   },
   {
-   "f": "Welches Brot hat lebendige Hefe bekommen?",
+   "f": "In welchem war die Hefe lebendig?",
    "o": [
     {
-     "t": "dieses",
-     "r": 1,
-     "b": "backen"
+     "b": "backen",
+     "t": "das hohe, lockere",
+     "r": true
     },
     {
-     "t": "dieses",
-     "n": "Zu heißes Wasser oder keine Gehzeit: es bleibt flach und speckig.",
-     "b": "flach"
+     "b": "flach",
+     "t": "das flache, feste"
     }
-   ]
+   ],
+   "lage": "Zwei Brote kommen aus dem Ofen.",
+   "lb": "gehen"
   },
   {
-   "f": "Wie warm ist das Wasser für die Hefe?",
+   "f": "Wie warm ist das Wasser?",
    "o": [
     {
-     "t": "kochend",
-     "n": "Dann ist die Hefe tot."
+     "t": "kochend heiß"
     },
     {
-     "t": "eiskalt, damit es schnell geht",
-     "n": "Kalt geht die Hefe nur sehr langsam."
+     "t": "eiskalt"
     },
     {
      "t": "lauwarm",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Hefe soll im Wasser aufwachen.",
+   "lb": "hefe"
   }
  ],
  "merkfrage": {

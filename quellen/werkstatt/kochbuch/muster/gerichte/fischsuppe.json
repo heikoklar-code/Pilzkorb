@@ -95,51 +95,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Brühe ist ausgekocht. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "b": "einlegen",
-     "t": "Fischstücke hineinlegen",
-     "n": "Noch nicht. Erst müssen die Gräten heraus."
+     "t": "die Fischstücke hineinlegen"
     },
     {
      "b": "sieben",
-     "t": "durch ein Sieb gießen",
-     "r": 1
+     "t": "die Brühe durch ein Sieb gießen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Köpfe, Gräten und Gemüse haben leise eine Brühe ergeben. Darin schwimmen noch viele kleine Stücke.",
+   "lb": "kochen"
   },
   {
-   "f": "Wie dürfen die Fischstücke ziehen?",
+   "f": "Wie gart es, ohne zu zerfallen?",
    "o": [
     {
      "b": "sprudeln",
-     "t": "sprudelnd kochend",
-     "n": "Beim Kochen zerfallen die Stücke."
+     "t": "sprudelnd kochend"
     },
     {
      "b": "einlegen",
-     "t": "ruhig in der Brühe",
-     "r": 1
+     "t": "ruhig in der Brühe ziehend",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die klare Brühe ist zurück im Topf. Jetzt kommt das Fischfleisch dazu.",
+   "lb": "sieben"
   },
   {
-   "f": "Was darf nicht in die Brühe?",
+   "f": "Was darf nicht mit in den Topf?",
    "o": [
     {
-     "t": "die Gräten",
-     "n": "Die geben gerade den Geschmack."
+     "t": "die Gräten"
     },
     {
      "t": "die Kiemen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "die Zwiebel",
-     "n": "Die Zwiebel gehört hinein."
+     "t": "die Zwiebel"
     }
-   ]
+   ],
+   "lage": "Das Fleisch ist ausgelöst. Aus den Resten kochst du die Brühe.",
+   "lb": "ausloesen"
   }
  ],
  "merkfrage": {

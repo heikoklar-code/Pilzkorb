@@ -91,51 +91,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Nesseln sind gepflückt. Was kommt zuerst?",
+   "f": "Was kommt zuerst?",
    "o": [
     {
+     "b": "blanchieren",
      "t": "kurz ins kochende Wasser",
-     "r": 1,
-     "b": "blanchieren"
+     "r": true
     },
     {
-     "t": "gleich in den Teig kneten",
-     "n": "Roh brennen sie noch, auch in deinen Händen.",
-     "b": "kneten"
+     "b": "kneten",
+     "t": "gleich in den Teig kneten"
     }
-   ]
+   ],
+   "lage": "Du hast Brennnesseln für die Fladen gepflückt. Sie brennen noch.",
+   "lb": "bereit"
   },
   {
-   "f": "Welcher Fladen ist richtig?",
+   "f": "Wie soll er aus der Pfanne kommen?",
    "o": [
     {
-     "t": "dieser",
-     "n": "Zu heiß und zu lange.",
-     "b": "schwarz"
+     "b": "schwarz",
+     "t": "schwarz verbrannt"
     },
     {
-     "t": "dieser",
-     "r": 1,
-     "b": "backen"
+     "b": "backen",
+     "t": "hell mit braunen Tupfen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Fladen ist dünn ausgerollt und kommt in die heiße Pfanne.",
+   "lb": "rollen"
   },
   {
-   "f": "Was gehört in die Pfanne?",
+   "f": "Was gehört vorher hinein?",
    "o": [
     {
-     "t": "viel Öl zum Schwimmen",
-     "n": "Das wird ein Fettgebäck, kein Fladen."
+     "t": "viel Öl zum Schwimmen"
     },
     {
-     "t": "etwas Wasser",
-     "n": "Dann weicht der Fladen auf."
+     "t": "etwas Wasser"
     },
     {
      "t": "nichts, sie bleibt trocken",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Pfanne wird heiß, gleich kommt der erste Fladen.",
+   "lb": "rollen"
   }
  ],
  "merkfrage": {

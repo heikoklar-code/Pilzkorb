@@ -78,39 +78,37 @@
  ],
  "fragen": [
   {
-   "f": "Wann kommt die Soße darüber?",
+   "f": "Wann gießt du die Soße darüber?",
    "o": [
     {
-     "t": "gleich nach dem Waschen",
-     "n": "Dann fällt der Salat zusammen.",
-     "b": "welk"
+     "b": "welk",
+     "t": "jetzt gleich, dann zieht sie ein"
     },
     {
+     "b": "giessen",
      "t": "erst kurz vor dem Essen",
-     "r": 1,
-     "b": "giessen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die jungen Buchenblätter sind gewaschen, die Soße ist angerührt. Gegessen wird in einer Stunde.",
+   "lb": "sosse"
   },
   {
-   "f": "Welche Buchenblätter pflückst du?",
+   "f": "Welche Blätter nimmst du?",
    "o": [
     {
      "t": "weiche, hellgrüne",
-     "r": 1
+     "r": true
     },
     {
-     "t": "große, dunkelgrüne",
-     "n": "Die sind zäh wie Leder."
-    },
-    {
-     "t": "braune vom Boden",
-     "n": "Die sind vom letzten Jahr."
+     "t": "große, dunkelgrüne"
     }
-   ]
+   ],
+   "lage": "Im Mai stehst du unter einer Buche und willst Blätter für Salat pflücken.",
+   "lb": "bereit"
   },
   {
-   "f": "Die Blätter sind gewaschen. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "t": "trocken schleudern",
@@ -122,7 +120,9 @@
      "n": "Erst müssen sie trocken sein.",
      "b": "giessen"
     }
-   ]
+   ],
+   "lage": "Die Blätter sind gewaschen und noch tropfnass.",
+   "lb": "waschen"
   }
  ],
  "merkfrage": {

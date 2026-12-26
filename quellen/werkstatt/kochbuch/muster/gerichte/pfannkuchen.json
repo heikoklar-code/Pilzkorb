@@ -79,46 +79,49 @@
  ],
  "fragen": [
   {
-   "f": "Was tust du mit dem Teig vor dem Backen?",
+   "f": "Was tust du vor dem Backen?",
    "o": [
     {
-     "t": "sofort in die Pfanne",
-     "n": "Er reißt leichter."
+     "t": "sofort in die Pfanne gießen"
     },
     {
-     "t": "kurz ruhen lassen",
-     "r": 1,
-     "b": "teig"
+     "b": "teig",
+     "t": "den Teig kurz ruhen lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Mehl, Milch, Eier und Salz sind glatt gerührt.",
+   "lb": "bereit"
   },
   {
    "f": "Wann wendest du?",
    "o": [
     {
+     "b": "wenden",
      "t": "wenn die Unterseite goldig ist",
-     "r": 1,
-     "b": "wenden"
+     "r": true
     },
     {
-     "t": "solange er oben noch ganz flüssig ist",
-     "n": "Dann zerreißt er.",
-     "b": "riss"
+     "b": "riss",
+     "t": "solange er oben noch ganz flüssig ist"
     }
-   ]
+   ],
+   "lage": "Der Teig mit den Beeren backt in der Pfanne.",
+   "lb": "beeren"
   },
   {
-   "f": "Die Butter wird schwarz. Was war falsch?",
+   "f": "Was war falsch?",
    "o": [
     {
-     "t": "zu wenig Salz",
-     "n": "Salz hat damit nichts zu tun."
+     "t": "zu wenig Mehl im Teig"
     },
     {
      "t": "die Pfanne war zu heiß",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Butter in der Pfanne ist plötzlich dunkel und riecht verbrannt.",
+   "lb": "butter"
   }
  ],
  "merkfrage": {

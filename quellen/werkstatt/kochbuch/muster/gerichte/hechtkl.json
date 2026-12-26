@@ -92,51 +92,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Masse ist gerührt und kalt. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "b": "hacken",
-     "t": "noch einmal hacken",
-     "n": "Fein genug ist sie schon."
+     "t": "noch einmal hacken"
     },
     {
      "b": "abstechen",
      "t": "Klößchen abstechen",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Hechtmasse ist mit Ei und Sahne verrührt und gut gekühlt.",
+   "lb": "ruehren"
   },
   {
-   "f": "In welcher Brühe bleiben die Klößchen ganz?",
+   "f": "Wie bleiben sie ganz?",
    "o": [
     {
      "b": "sprudeln",
-     "t": "sprudelnd",
-     "n": "In sprudelnder Brühe zerfallen sie."
+     "t": "in sprudelnd kochender Brühe"
     },
     {
      "b": "abstechen",
-     "t": "ruhig ziehend",
-     "r": 1
+     "t": "in ruhig ziehender Brühe",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Klößchen kommen in die heiße Brühe.",
+   "lb": "ruehren"
   },
   {
-   "f": "Warum hackst du den Hecht so fein?",
+   "f": "Warum hackst du das Fleisch so fein?",
    "o": [
     {
-     "t": "Damit kleine Gräten nicht stören",
-     "r": 1
+     "t": "damit übrige kleine Gräten nicht stören",
+     "r": true
     },
     {
-     "t": "Damit er länger haltbar ist",
-     "n": "Gehackter Fisch verdirbt sogar schneller."
-    },
-    {
-     "t": "Damit er keine Sahne braucht",
-     "n": "Die Sahne macht die Klößchen locker."
+     "t": "damit es länger haltbar ist"
     }
-   ]
+   ],
+   "lage": "Der Hecht hat viele feine Gräten.",
+   "lb": "graeten"
   }
  ],
  "merkfrage": {

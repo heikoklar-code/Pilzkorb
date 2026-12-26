@@ -97,45 +97,47 @@
  ],
  "fragen": [
   {
-   "f": "Du hast frisches Hack gekauft. Wann wird es gebraten?",
+   "f": "Bis wann muss es gebraten sein?",
    "o": [
     {
      "t": "noch am selben Tag",
-     "r": 1
+     "r": true
     },
     {
-     "t": "nächste Woche",
-     "n": "Hack verdirbt sehr schnell."
+     "t": "irgendwann nächste Woche"
     }
-   ]
+   ],
+   "lage": "Du hast frisches Hackfleisch gekauft.",
+   "lb": "kneten"
   },
   {
-   "f": "Wie kommen die Brennnesseln in den Teig?",
+   "f": "Wie kommen sie ins Hackfleisch?",
    "o": [
     {
-     "t": "gebrüht und fein gehackt",
-     "r": 1,
-     "b": "hacken"
+     "b": "hacken",
+     "t": "fein gehackt",
+     "r": true
     },
     {
-     "t": "als ganze rohe Zweige",
-     "n": "Sie brennen und lassen sich nicht verkneten."
+     "t": "als ganze Zweige"
     }
-   ]
+   ],
+   "lage": "Die Brennnesseln sind gebrüht und ausgedrückt.",
+   "lb": "blanch"
   },
   {
-   "f": "Die Frikadelle ist außen braun, innen rosa. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
      "t": "bei kleiner Hitze weiterbraten",
-     "r": 1,
-     "b": "braten"
+     "r": true
     },
     {
-     "t": "so essen, rosa ist saftig",
-     "n": "Rohes Hack kann Keime haben."
+     "t": "so essen, rosa ist saftig"
     }
-   ]
+   ],
+   "lage": "Du schneidest eine Frikadelle an: außen braun, innen noch rosa.",
+   "lb": "braten"
   }
  ],
  "merkfrage": {

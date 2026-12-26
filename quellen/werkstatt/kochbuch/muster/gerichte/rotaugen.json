@@ -93,43 +93,46 @@
    "f": "In welche Richtung schuppst du?",
    "o": [
     {
-     "t": "vom Kopf zum Schwanz",
-     "n": "So bleiben die Schuppen liegen."
+     "t": "vom Kopf zum Schwanz"
     },
     {
+     "b": "schuppen",
      "t": "vom Schwanz zum Kopf",
-     "r": 1,
-     "b": "schuppen"
+     "r": true
     }
-   ]
+   ],
+   "lage": "Vor dir liegt ein Rotauge, die Schuppen sind noch dran.",
+   "lb": "tupfen"
   },
   {
    "f": "Wie heiß brätst du?",
    "o": [
     {
+     "b": "braten",
      "t": "mittlere Hitze",
-     "r": 1,
-     "b": "braten"
+     "r": true
     },
     {
-     "t": "größte Hitze",
-     "n": "Außen schwarz, innen noch roh.",
-     "b": "schwarz"
+     "b": "schwarz",
+     "t": "größte Hitze"
     }
-   ]
+   ],
+   "lage": "Die Fische sind in Mehl gewendet, gleich kommen sie in die Butter.",
+   "lb": "mehl"
   },
   {
    "f": "Woran merkst du, dass er gar ist?",
    "o": [
     {
-     "t": "Die Haut ist nur warm",
-     "n": "Innen ist er dann noch roh."
+     "t": "die Haut ist warm"
     },
     {
-     "t": "Das Fleisch ist weiß und löst sich von der Gräte",
-     "r": 1
+     "t": "das Fleisch ist weiß und löst sich von der Gräte",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Fisch brät schon eine Weile. Du hebst das Fleisch leicht an.",
+   "lb": "braten"
   }
  ],
  "merkfrage": {

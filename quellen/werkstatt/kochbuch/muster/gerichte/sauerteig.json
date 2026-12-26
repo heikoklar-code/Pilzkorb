@@ -90,53 +90,51 @@
  ],
  "fragen": [
   {
-   "f": "Welches Glas darf ins Brot?",
+   "f": "Welcher Ansatz darf ins Brot?",
    "o": [
     {
-     "t": "dieses",
-     "r": 1,
-     "b": "blasen"
+     "b": "blasen",
+     "t": "der mit den Blasen",
+     "r": true
     },
     {
-     "t": "dieses",
-     "n": "Schimmel. Alles wegwerfen, auch wenn nur eine Stelle befallen ist.",
-     "b": "schimmel"
+     "b": "schimmel",
+     "t": "der mit den Flecken"
     }
-   ]
+   ],
+   "lage": "Nach einigen Tagen stehen zwei Gläser da. Eines riecht sauer und wirft Blasen, eines hat bunte Flecken.",
+   "lb": "ruehren"
   },
   {
-   "f": "Der Sauerteig ist reif. Was tust du, bevor das Salz kommt?",
+   "f": "Was tust du, bevor das Salz hineinkommt?",
    "o": [
     {
-     "t": "alles verbacken",
-     "n": "Dann fängst du nächstes Mal wieder bei null an."
+     "t": "alles verbacken"
     },
     {
-     "t": "einen Löffel aufheben",
-     "r": 1
-    },
-    {
-     "t": "ihn aufkochen",
-     "n": "Hitze tötet, was den Teig treibt."
+     "t": "einen Löffel davon aufheben",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Der Sauerteig ist reif. Du willst auch nächste Woche wieder backen.",
+   "lb": "blasen"
   },
   {
-   "f": "Wie backst du Roggenbrot?",
+   "f": "Wie backst du ihn?",
    "o": [
     {
-     "t": "die ganze Zeit ganz sanft",
-     "n": "Ohne Anfangshitze läuft es breit und bekommt keine Kruste."
+     "t": "die ganze Zeit ganz sanft"
     },
     {
      "t": "heiß anbacken, dann milder",
-     "r": 1
+     "r": true
     },
     {
-     "t": "erst mild, dann immer heißer",
-     "n": "Genau andersherum."
+     "t": "erst mild, dann immer heißer"
     }
-   ]
+   ],
+   "lage": "Der Roggenlaib ist aufgegangen und kommt in den Ofen.",
+   "lb": "gehen"
   }
  ],
  "merkfrage": {

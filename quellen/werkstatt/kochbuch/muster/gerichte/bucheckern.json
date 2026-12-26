@@ -75,51 +75,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Kerne sind geschält. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
+     "b": "roesten",
      "t": "rösten ohne Fett",
-     "r": 1,
-     "b": "roesten"
+     "r": true
     },
     {
-     "t": "gleich aufessen",
-     "n": "Roh machen sie Bauchweh.",
-     "b": "schaelen"
+     "b": "schaelen",
+     "t": "gleich aufessen"
     }
-   ]
+   ],
+   "lage": "Die kleinen dreikantigen Kerne sind geschält. Roh machen sie Bauchweh.",
+   "lb": "bereit"
   },
   {
-   "f": "Welche Pfanne ist richtig?",
+   "f": "Wie weit röstest du sie?",
    "o": [
     {
-     "t": "diese",
-     "r": 1,
-     "b": "roesten"
+     "b": "roesten",
+     "t": "goldbraun",
+     "r": true
     },
     {
-     "t": "diese",
-     "n": "Verbrannt schmecken sie bitter.",
-     "b": "schwarz"
+     "b": "schwarz",
+     "t": "bis sie schwarz sind"
     }
-   ]
+   ],
+   "lage": "Die Kerne liegen in der trockenen Pfanne und du schwenkst sie.",
+   "lb": "schaelen"
   },
   {
-   "f": "Warum werden Bucheckern geröstet?",
+   "f": "Warum müssen sie geröstet werden?",
    "o": [
     {
-     "t": "Damit sie nicht schimmeln",
-     "n": "Darum geht es hier nicht."
+     "t": "damit sie nicht schimmeln"
     },
     {
-     "t": "Weil die Hitze den Giftstoff abbaut",
-     "r": 1
-    },
-    {
-     "t": "Damit sie größer werden",
-     "n": "Größer werden sie nicht."
+     "t": "weil die Hitze den Giftstoff abbaut",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du hast eine Schale voll Bucheckern gesammelt.",
+   "lb": "loesen"
   }
  ],
  "merkfrage": {

@@ -97,46 +97,46 @@
  ],
  "fragen": [
   {
-   "f": "Was machst du zuerst?",
+   "f": "Womit fängst du an?",
    "o": [
     {
-     "t": "den Fisch auf den Tisch stellen",
-     "n": "Er ist ja noch roh."
+     "t": "mit der Forelle in der Pfanne"
     },
     {
-     "t": "die Bärlauchbutter",
-     "r": 1,
-     "b": "kneten"
+     "t": "mit der Bärlauchbutter",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du willst Forelle mit Bärlauchbutter machen. Die Butter soll bis zum Essen kalt und fest werden.",
+   "lb": "innen"
   },
   {
-   "f": "Woran merkst du, dass die Forelle gar ist?",
+   "f": "Woran merkst du, dass sie innen gar ist?",
    "o": [
     {
-     "t": "Die Rückenflosse lässt sich leicht zupfen",
-     "r": 1,
-     "b": "flosse"
+     "t": "die Rückenflosse lässt sich leicht zupfen",
+     "r": true
     },
     {
-     "t": "Die Haut ist braun",
-     "n": "Außen braun sagt nichts über innen."
+     "t": "die Haut ist braun"
     }
-   ]
+   ],
+   "lage": "Die Forelle brät in der Pfanne und ist außen schon braun.",
+   "lb": "braten"
   },
   {
-   "f": "Wohin kommt die Bärlauchbutter?",
+   "f": "Wohin kommt sie?",
    "o": [
     {
-     "t": "von Anfang an in die Pfanne",
-     "n": "Sie wird braun und verliert den Geschmack."
+     "t": "von Anfang an in die Pfanne"
     },
     {
-     "t": "auf den fertigen heißen Fisch",
-     "r": 1,
-     "b": "drauf"
+     "t": "auf den heißen Fisch auf dem Teller",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Forelle ist gar. Die kalte Bärlauchbutter wartet noch.",
+   "lb": "flosse"
   }
  ],
  "merkfrage": {

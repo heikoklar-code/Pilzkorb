@@ -94,51 +94,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Forelle ist gefüllt. Was kommt jetzt?",
-   "o": [
-    {
-     "b": "ofen",
-     "t": "in den Ofen",
-     "n": "Noch nicht. Erst kommt die Salzhaube darum."
-    },
-    {
-     "b": "einpacken",
-     "t": "in Salz einpacken",
-     "r": 1
-    }
-   ]
-  },
-  {
-   "f": "Welche Forelle ist richtig eingepackt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
      "b": "luecke",
-     "t": "mit Lücken",
-     "n": "Durch die Lücken trocknet der Fisch aus."
+     "t": "so in den Ofen"
     },
     {
      "b": "einpacken",
-     "t": "rundum bedeckt",
-     "r": 1
+     "t": "ganz in Salz einpacken",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Forelle ist gefüllt. Auf dem Blech liegt die feuchte Salzmasse.",
+   "lb": "fuellen"
   },
   {
-   "f": "Wozu kommt Eiweiß ins Salz?",
+   "f": "Wie sieht er richtig aus?",
    "o": [
     {
-     "t": "Damit der Fisch süß wird",
-     "n": "Eiweiß macht nichts süß."
+     "b": "luecke",
+     "t": "mit Lücken im Salz"
     },
     {
-     "t": "Damit das Salz eine feste Kruste wird",
-     "r": 1
-    },
-    {
-     "t": "Damit die Haut blau wird",
-     "n": "Blau wird die Forelle mit Essigwasser, nicht hier."
+     "b": "ofen",
+     "t": "rundum bedeckt",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Du hast den Fisch mit Salz bedeckt. Durch Lücken würde der Saft entweichen.",
+   "lb": "masse"
+  },
+  {
+   "f": "Wozu dient das Eiweiß?",
+   "o": [
+    {
+     "t": "damit der Fisch süß wird"
+    },
+    {
+     "t": "damit das Salz eine feste Kruste wird",
+     "r": true
+    }
+   ],
+   "lage": "Salz allein hält nicht zusammen, deshalb rührst du Eiweiß hinein.",
+   "lb": "masse"
   }
  ],
  "merkfrage": {

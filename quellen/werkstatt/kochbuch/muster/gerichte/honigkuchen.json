@@ -80,51 +80,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Butter ist im Honig geschmolzen. Was jetzt?",
+   "f": "Was tust du?",
    "o": [
     {
-     "t": "Sofort die Eier hinein",
-     "n": "Noch zu heiß. Die Eier würden stocken.",
-     "b": "ruehren"
+     "b": "ruehren",
+     "t": "sofort die Eier hinein"
     },
     {
-     "t": "Erst abkühlen lassen",
-     "r": 1,
-     "b": "waermen"
+     "b": "waermen",
+     "t": "erst abkühlen lassen, sonst stocken sie",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Butter ist im warmen Honig geschmolzen. Als Nächstes kommen die Eier.",
+   "lb": "bereit"
   },
   {
-   "f": "In welchem Topf ist der Honig richtig?",
+   "f": "Wie heiß machst du den Honig?",
    "o": [
     {
-     "t": "sprudelnd und dunkel",
-     "n": "Verbrannter Honig schmeckt bitter.",
-     "b": "kocht"
+     "b": "kocht",
+     "t": "sprudelnd, bis er dunkel ist"
     },
     {
-     "t": "flüssig und ruhig",
-     "r": 1,
-     "b": "waermen"
+     "b": "waermen",
+     "t": "sanft, bis er flüssig ist",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Honig und Butter stehen im Topf auf dem Herd.",
+   "lb": "bereit"
   },
   {
    "f": "Woran merkst du, dass er gar ist?",
    "o": [
     {
-     "t": "Er riecht gut",
-     "n": "Gut riechen tut er schon lange vorher."
+     "t": "er riecht gut"
     },
     {
-     "t": "Am Holzstäbchen klebt nichts",
-     "r": 1
+     "t": "am Holzstäbchen klebt nichts",
+     "r": true
     },
     {
-     "t": "Er ist oben braun",
-     "n": "Honigkuchen bräunt früh, innen kann er noch roh sein."
+     "t": "er ist oben braun"
     }
-   ]
+   ],
+   "lage": "Der Kuchen ist seit etwa einer Stunde im Ofen.",
+   "lb": "form"
   }
  ],
  "merkfrage": {

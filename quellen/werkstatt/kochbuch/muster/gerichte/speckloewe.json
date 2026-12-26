@@ -89,45 +89,48 @@
  ],
  "fragen": [
   {
-   "f": "Wo pflückst du den Löwenzahn?",
+   "f": "Wo pflückst du?",
    "o": [
     {
-     "t": "auf einer sauberen Wiese, weit weg von Straße und Hunden",
-     "r": 1
+     "t": "auf sauberer Wiese, weit weg von Straße und Hunden",
+     "r": true
     },
     {
-     "t": "am Straßenrand, da wächst er dicht",
-     "n": "Dort kommen Abgase und Hundedreck dazu."
+     "t": "am Straßenrand, da wächst er dicht"
     }
-   ]
+   ],
+   "lage": "Du gehst jungen Löwenzahn für den Salat holen.",
+   "lb": "zupfen"
   },
   {
-   "f": "Wie brätst du den Speck?",
+   "f": "Wie brätst du ihn?",
    "o": [
     {
+     "b": "speck",
      "t": "langsam, bis er knusprig ist",
-     "r": 1,
-     "b": "speck"
+     "r": true
     },
     {
-     "t": "auf größter Hitze",
-     "n": "Außen schwarz, innen bleibt er weich und fettig."
+     "t": "auf größter Hitze"
     }
-   ]
+   ],
+   "lage": "Der Salat ist gezupft. Jetzt kommt der gewürfelte Speck in die Pfanne.",
+   "lb": "zupfen"
   },
   {
-   "f": "Wann kommt der warme Speck über den Salat?",
+   "f": "Wann kommt er über den Löwenzahn?",
    "o": [
     {
+     "b": "drueber",
      "t": "kurz vor dem Essen",
-     "r": 1,
-     "b": "drueber"
+     "r": true
     },
     {
-     "t": "eine Stunde vorher",
-     "n": "Dann wird der Salat matschig."
+     "t": "eine Stunde vorher"
     }
-   ]
+   ],
+   "lage": "Der Speck ist mit Essig abgelöscht und noch warm.",
+   "lb": "essig"
   }
  ],
  "merkfrage": {

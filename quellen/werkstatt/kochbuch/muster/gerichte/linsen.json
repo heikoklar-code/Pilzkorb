@@ -91,33 +91,35 @@
  ],
  "fragen": [
   {
-   "f": "Das Gemüse ist angedünstet. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "Essig dazu",
-     "n": "Zu früh. Die Säure lässt die Linsen hart bleiben."
+     "t": "der Essig"
     },
     {
      "b": "wasser",
-     "t": "Linsen und Wasser dazu",
-     "r": 1
+     "t": "Linsen und Wasser",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Zwiebel, Möhre und Sellerie sind angedünstet. Die Linsen sind noch roh.",
+   "lb": "duensten"
   },
   {
-   "f": "Welche Linsen sind gar?",
+   "f": "Wann sind sie gar?",
    "o": [
     {
      "b": "hart",
-     "t": "noch hart und ganz",
-     "n": "Die brauchen noch Zeit."
+     "t": "wenn sie noch hart und ganz sind"
     },
     {
      "b": "kochen",
-     "t": "weich und leicht zu zerdrücken",
-     "r": 1
+     "t": "wenn sie weich sind und sich zerdrücken lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Linsen haben lange leise gekocht. Du probierst einen Löffel.",
+   "lb": "wasser"
   },
   {
    "f": "Was tust du vor dem Kochen?",
@@ -125,13 +127,14 @@
     {
      "b": "verlesen",
      "t": "verlesen und abspülen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "rösten, bis sie schwarz sind",
-     "n": "Verbrannte Linsen schmecken bitter."
+     "t": "rösten, bis sie schwarz sind"
     }
-   ]
+   ],
+   "lage": "Trockene Linsen kommen aus dem Sack. Manchmal sind Steinchen dabei.",
+   "lb": "bereit"
   }
  ],
  "merkfrage": {

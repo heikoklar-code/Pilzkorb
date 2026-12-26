@@ -92,48 +92,51 @@
  ],
  "fragen": [
   {
-   "f": "Womit putzt du Pfifferlinge?",
+   "f": "Wie putzt du sie?",
    "o": [
     {
-     "t": "mit dem Pinsel und einem kleinen Messer",
-     "r": 1,
-     "b": "putzen"
+     "b": "putzen",
+     "t": "mit Pinsel und kleinem Messer",
+     "r": true
     },
     {
-     "t": "in einer Schüssel Wasser",
-     "n": "Sie saugen sich voll und werden matschig.",
-     "b": "bad"
+     "b": "bad",
+     "t": "in einer Schüssel Wasser"
     }
-   ]
+   ],
+   "lage": "Die Pfifferlinge haben Sand und Nadeln an sich.",
+   "lb": "bereit"
   },
   {
-   "f": "Die Pilze sind sauber und geschnitten. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "mit Zwiebel durchbraten",
-     "r": 1,
-     "b": "braten"
+     "b": "braten",
+     "t": "mit Zwiebel in Butter durchbraten",
+     "r": true
     },
     {
-     "t": "gleich Sahne darüber und essen",
-     "n": "Dann bleiben die Pilze halb roh.",
-     "b": "sahne"
+     "b": "sahne",
+     "t": "gleich Sahne darüber und essen"
     }
-   ]
+   ],
+   "lage": "Die Pilze sind sauber und geschnitten.",
+   "lb": "putzen"
   },
   {
-   "f": "Wann kommen die Nudeln ins Wasser?",
+   "f": "Wann kommen sie ins Wasser?",
    "o": [
     {
+     "b": "wasser",
      "t": "wenn es kräftig sprudelt",
-     "r": 1,
-     "b": "wasser"
+     "r": true
     },
     {
-     "t": "ins kalte Wasser",
-     "n": "Dann werden sie matschig und kleben."
+     "t": "schon ins kalte Wasser"
     }
-   ]
+   ],
+   "lage": "Damit die Nudeln richtig werden, brauchst du den richtigen Moment.",
+   "lb": "schwenken"
   }
  ],
  "merkfrage": {

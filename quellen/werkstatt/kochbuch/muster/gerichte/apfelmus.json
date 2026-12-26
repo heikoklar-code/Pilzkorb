@@ -90,19 +90,20 @@
  ],
  "fragen": [
   {
-   "f": "Welche Äpfel nimmst du?",
+   "f": "Welche Äpfel kommen in den Topf?",
    "o": [
     {
-     "t": "diese",
-     "n": "Verschimmeltes kommt weg, ganz.",
-     "b": "braun"
+     "b": "braun",
+     "t": "die faulen, so wie sie sind"
     },
     {
-     "t": "Fallobst, braune Stellen weg",
-     "r": 1,
-     "b": "vierteln"
+     "b": "vierteln",
+     "t": "Fallobst, braune Stellen weggeschnitten",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Unter dem Baum liegen Äpfel. Manche haben braune Stellen, manche sind schon faul und schimmelig.",
+   "lb": "bereit"
   },
   {
    "f": "Wie viel Wasser kommt dazu?",
@@ -116,10 +117,12 @@
      "r": 1,
      "b": "duensten"
     }
-   ]
+   ],
+   "lage": "Die Äpfel sind geviertelt und entkernt. Jetzt sollen sie im Topf weich werden.",
+   "lb": "vierteln"
   },
   {
-   "f": "Die Äpfel sind weich. Was kommt jetzt?",
+   "f": "Was tust du jetzt?",
    "o": [
     {
      "t": "zerstampfen",
@@ -131,7 +134,9 @@
      "n": "Das machst du vor dem Kochen.",
      "b": "kerne"
     }
-   ]
+   ],
+   "lage": "Die Apfelstücke sind weich gedünstet. Daraus soll nun Mus werden.",
+   "lb": "duensten"
   }
  ],
  "merkfrage": {

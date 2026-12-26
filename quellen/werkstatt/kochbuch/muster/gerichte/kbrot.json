@@ -75,51 +75,53 @@
  ],
  "fragen": [
   {
-   "f": "Die Butter ist noch steinhart. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
+     "b": "butter",
      "t": "warten, bis sie weich ist",
-     "r": 1,
-     "b": "butter"
+     "r": true
     },
     {
-     "t": "die Blätter mit Gewalt hineindrücken",
-     "n": "Sie bricht in Brocken, nichts verteilt sich.",
-     "b": "hart"
+     "b": "hart",
+     "t": "die Blätter mit Gewalt hineindrücken"
     }
-   ]
+   ],
+   "lage": "Du willst Kräuterbutter machen, aber die Butter kommt steinhart aus dem Kühlschrank.",
+   "lb": "bereit"
   },
   {
-   "f": "Welche Blätter nimmst du?",
+   "f": "Welche Blätter schmecken am zartesten?",
    "o": [
     {
      "t": "die kleinen, jungen",
-     "r": 1
+     "r": true
     },
     {
-     "t": "die großen, alten",
-     "n": "Die schmecken bitter."
+     "t": "die großen, alten"
     },
     {
-     "t": "die welken",
-     "n": "Welkes gehört nicht aufs Brot."
+     "t": "die welken"
     }
-   ]
+   ],
+   "lage": "Du pflückst Kräuter für die Butter.",
+   "lb": "hacken"
   },
   {
-   "f": "Die Butter ist weich, die Blätter sind gewaschen. Was kommt jetzt?",
+   "f": "Was kommt jetzt?",
    "o": [
     {
-     "t": "gleich aufs Brot",
-     "n": "Erst die Kräuter in die Butter.",
-     "b": "streichen"
+     "b": "streichen",
+     "t": "die ganzen Blätter aufs Butterbrot"
     },
     {
-     "t": "die Blätter hacken",
-     "r": 1,
-     "b": "hacken"
+     "b": "hacken",
+     "t": "die Blätter fein hacken",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Butter ist weich, die Blätter sind gewaschen und trocken.",
+   "lb": "butter"
   }
  ],
  "merkfrage": {

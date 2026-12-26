@@ -78,51 +78,50 @@
  ],
  "fragen": [
   {
-   "f": "Die Kugeln sind geformt. Was jetzt?",
+   "f": "Was tust du mit ihnen?",
    "o": [
     {
-     "t": "Gleich in den Topf",
-     "n": "Erst sollen sie noch einmal gehen.",
-     "b": "topf"
+     "b": "topf",
+     "t": "gleich in den Topf setzen"
     },
     {
-     "t": "Zugedeckt ruhen lassen",
-     "r": 1,
-     "b": "formen"
+     "b": "formen",
+     "t": "zugedeckt ruhen lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Teigkugeln sind geformt und liegen auf dem Brett.",
+   "lb": "teig"
   },
   {
-   "f": "Welcher Topf ist richtig?",
+   "f": "Was tust du mit dem Deckel?",
    "o": [
     {
-     "t": "Deckel ab, um zu schauen",
-     "n": "Der Dampf entweicht, die Nudeln fallen zusammen.",
-     "b": "offen"
+     "b": "offen",
+     "t": "abheben und nachschauen"
     },
     {
-     "t": "Deckel bleibt zu",
-     "r": 1,
-     "b": "deckel"
+     "b": "deckel",
+     "t": "die ganze Zeit zu lassen",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Dampfnudeln sitzen in Milch und Butter im Topf und garen 20 bis 30 Minuten.",
+   "lb": "topf"
   },
   {
    "f": "Woran merkst du, dass sie fertig sind?",
    "o": [
     {
-     "t": "Nach einem Blick in den Topf",
-     "n": "Genau den sollst du nicht tun."
+     "t": "es knistert leise im Topf",
+     "r": true
     },
     {
-     "t": "Es knistert leise",
-     "r": 1
-    },
-    {
-     "t": "Die Küche wird warm",
-     "n": "Das sagt nichts."
+     "t": "ich hebe kurz den Deckel ab"
     }
-   ]
+   ],
+   "lage": "Der Deckel ist zu, du darfst nicht hineinschauen.",
+   "lb": "deckel"
   }
  ],
  "merkfrage": {

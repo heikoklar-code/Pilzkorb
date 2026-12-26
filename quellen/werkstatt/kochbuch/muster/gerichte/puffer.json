@@ -91,46 +91,49 @@
  ],
  "fragen": [
   {
-   "f": "Was machst du mit der geriebenen Masse?",
+   "f": "Was machst du mit der Masse?",
    "o": [
     {
-     "t": "noch Wasser zugeben",
-     "n": "Dann zerfallen die Puffer und es spritzt."
+     "t": "noch Wasser zugeben"
     },
     {
-     "t": "gut ausdrücken",
-     "r": 1,
-     "b": "druecken"
+     "b": "druecken",
+     "t": "im Tuch gut ausdrücken",
+     "r": true
     }
-   ]
+   ],
+   "lage": "Die Kartoffeln sind gerieben und stehen im eigenen Saft.",
+   "lb": "reiben"
   },
   {
-   "f": "Wie formst du die Puffer?",
+   "f": "Wie setzt du die Puffer hinein?",
    "o": [
     {
+     "b": "setzen",
      "t": "flach",
-     "r": 1,
-     "b": "setzen"
+     "r": true
     },
     {
-     "t": "dick und hoch",
-     "n": "Außen schwarz, innen roh.",
-     "b": "schwarz"
+     "b": "schwarz",
+     "t": "dick und hoch"
     }
-   ]
+   ],
+   "lage": "Der Teig ist gerührt, das Fett in der Pfanne ist heiß.",
+   "lb": "ruehren"
   },
   {
-   "f": "Das Fett in der Pfanne brennt. Was tust du?",
+   "f": "Was tust du?",
    "o": [
     {
-     "t": "Wasser hineingießen",
-     "n": "Niemals. Das gibt eine große Stichflamme."
+     "t": "Wasser hineingießen"
     },
     {
      "t": "Deckel drauf, Herd aus",
-     "r": 1
+     "r": true
     }
-   ]
+   ],
+   "lage": "Beim Braten fängt das Fett in der Pfanne Feuer.",
+   "lb": "setzen"
   }
  ],
  "merkfrage": {
