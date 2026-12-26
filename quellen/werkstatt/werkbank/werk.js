@@ -1,8 +1,8 @@
 // ---------- Opas Werkbank: Baupläne, Material, Bauen wie beim Kochen, Verkaufen ----------
 // Material: was man sammelt (Reisig, Schilf, Weide, Zapfen, Federn) und was man für Taler holt
-const MAT={reisig:{n:'Reisig',e:'Bündel',wo:'im Wald bei den dürren Ästen'},schilf:{n:'Schilfrohr',e:'Bund',wo:'auf der feuchten Wiese, Oktober bis Februar'},
-  weide:{n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar'},
-  bretter:{n:'Bretter und Leisten',e:'Stück',t:4},draht:{n:'Draht',e:'Rolle',t:2},schnur:{n:'Schnur',e:'Knäuel',t:2},leinen:{n:'Leinen',e:'Tuch',t:4},stroh:{n:'Stroh',e:'Bund',t:2},fenster:{n:'Altes Fenster',e:'Stück',t:10}};
+const MAT={reisig:{img:'reisigbuendel',n:'Reisig',e:'Bündel',wo:'im Wald bei den dürren Ästen'},schilf:{img:'mat_schilf',n:'Schilfrohr',e:'Bund',wo:'auf der feuchten Wiese, Oktober bis Februar'},
+  weide:{img:'weidenruten',n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar'},
+  bretter:{img:'mat_bretter',n:'Bretter und Leisten',e:'Stück',t:4},draht:{img:'mat_draht',n:'Draht',e:'Rolle',t:2},schnur:{img:'mat_schnur',n:'Schnur',e:'Knäuel',t:2},leinen:{img:'mat_leinen',n:'Leinen',e:'Tuch',t:4},stroh:{img:'strohbuendel',n:'Stroh',e:'Bund',t:2},klinge:{n:'Hobelklinge vom Schmied',e:'Stück',t:6},rundholz:{n:'Buchenholz',e:'Stück',t:3},fenster:{img:'mat_fenster',n:'Altes Fenster',e:'Stück',t:10}};
 const matSt=()=>st.mat=st.mat||{};
 const matDa=k=>matSt()[k]||0;
 const matZu=k=>{const n=st.hofbau&&st.hofbau.korb?2:1;matSt()[k]=matDa(k)+n;return n};
@@ -48,13 +48,23 @@ const ZEICH={
     zR(60,122,14,82,'#c9a06a')+zR(250,96,14,108,'#c9a06a')+zP('M52 122 L268 88 L270 100 L54 134 Z','#dbeef2')+zR(74,176,176,28,'#6a4a2e')+[0,1,2,3,4,5].map(i=>zL(96+i*28,176,96+i*28,160,'#4f8a2e',3)+zC(96+i*28,158,4,'#6aa84f')).join('')+zL(20,204,320,204,'#5a3a1e',2)+
     zM(44,122,44,204,'vorn 25')+zM(286,96,286,204,'hinten 40')+zM(60,222,264,222,'100 lang, 80 tief')+zT(36,66,'Süden','start',12,'#8a3b12')+zP('M96 62 L126 82','none',2)+zP('M126 82 L116 80 M126 82 L122 72','none',2)+zT(236,66,'Fenster als Deckel','middle',11)+zT(170,243,'Bei Sonne einen Holzklotz unterlegen und lüften','middle',10.5)};
 
+Object.assign(ZEICH,{
+  hobel:()=>zT(170,42,'von oben','middle',11)+zR(30,86,280,70,'#c9a06a')+zR(30,76,280,12,'#a9743f')+zR(30,154,280,12,'#a9743f')+zP('M150 90 L172 90 L196 152 L174 152 Z','#8a8f94')+zP('M140 90 L150 90 L174 152 L164 152 Z','#3a2410')+
+    zR(208,92,62,58,'#e3c48a',8)+zC(239,121,16,'#a9743f')+zM(30,196,310,196,'60')+zM(20,76,20,166,'18')+zT(160,66,'Klinge schräg, Spalt 2 mm','middle',11)+zT(239,182,'Halter schützt die Finger','middle',10.5)+zT(170,232,'Brett aus Buche, 2 cm stark, Leisten als Führung','middle',11),
+  stampfer:()=>zT(170,42,'von der Seite','middle',11)+zP('M60 108 Q46 108 46 122 Q46 136 60 136 L190 134 L204 146 L292 150 Q304 121 292 92 L204 96 L190 110 Z','#c9a06a')+
+    zL(214,110,284,108,'#a9743f',1)+zL(214,134,284,136,'#a9743f',1)+zM(46,184,298,184,'40 im Ganzen')+zM(46,82,190,82,'Griff, 3,5 dick')+zM(316,92,316,150,'8')+zT(170,218,'Aus einem Stück trockener Buche, ohne Lack','middle',11),
+  regal:()=>zT(110,42,'von vorn','middle',11)+zT(266,42,'darauf achten','middle',11)+zR(48,56,12,168,'#a9743f')+zR(168,56,12,168,'#a9743f')+[64,106,148,190].map(y=>zR(60,y+24,108,8,'#c9a06a')+[0,1,2].map(i=>zR(70+i*32,y+2,22,22,'#dbeef2',5)).join('')).join('')+
+    zM(48,238,180,238,'90')+zM(32,56,32,224,'150')+zM(196,96,196,138,'35')+zT(268,80,'30 tief','middle',11)+zT(268,110,'an der Wand','middle',11)+zT(268,126,'festschrauben','middle',11)+zT(268,156,'Schweres','middle',11)+zT(268,172,'nach unten','middle',11)+zT(268,202,'kühl und dunkel','middle',11)});
+const hobelBild=()=>zP('M6 46 L62 20 L74 32 L18 60 Z','#c9a06a')+zP('M34 34 L42 30 L48 44 L40 48 Z','#8a8f94');
+const stampferBild=()=>zP('M10 58 L44 36 L40 26 L64 12 Q78 24 70 40 L50 46 L44 40 L14 64 Z','#c9a06a');
+
 // Die Baupläne. w = Wissen für den Plan, mat = Material, wz = Werkzeug, hof = Platz auf dem Hof [x,y,Größe], t = Verkaufspreis
 const PLAN={
-  igel:{g:'tier',n:'Reisighaufen für den Igel',img:'totholz_haufen',w:30,p:8,t:14,hof:[194,236,62],mat:{reisig:5,stroh:1},wz:['Handschuhe','Gartenschere'],falsch:['Draht','Holzschutzmittel'],
+  igel:{g:'tier',n:'Reisighaufen für den Igel',img:'totholz_haufen',w:30,p:8,t:14,ort:'wiese',mat:{reisig:5,stroh:1},wz:['Handschuhe','Gartenschere'],falsch:['Draht','Holzschutzmittel'],
     nutz:'Ein Igel zieht ein und frisst Schnecken. Jede Ernte im Garten bringt 2 Punkte mehr.',
     s:['Einen schattigen, ruhigen Platz aussuchen','Aus dicken Ästen eine Höhle mit Eingang legen','Trockenes Stroh in die Höhle geben','Dünnes Reisig darüber schichten','Mit einer dicken Schicht Laub abdecken','Obenauf ein paar Zweige legen, damit nichts wegweht'],
     merk:['Bis zum Herbst muss der Haufen stehen.','Von November bis April wird nicht nachgesehen und nichts umgesetzt.','Der Eingang ist klein, etwa 10 mal 10 cm, damit Katzen draußen bleiben.']},
-  insekt:{g:'tier',n:'Insektenhotel',img:'insektenhotel',w:45,p:10,t:22,hof:[251,138,40],mat:{schilf:2,bretter:1,draht:1},wz:['Säge','Gartenschere','Handbohrer','Schleifpapier'],falsch:['Glasröhrchen','Holzschutzmittel'],
+  insekt:{g:'tier',n:'Insektenhotel',img:'insektenhotel_dunkel',w:45,p:10,t:22,hof:[251,138,40],mat:{schilf:2,bretter:1,draht:1},wz:['Säge','Gartenschere','Handbohrer','Schleifpapier'],falsch:['Glasröhrchen','Holzschutzmittel'],
     nutz:'Wildbienen ziehen ein. Von März bis August bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Aus Brettern einen Kasten mit Dach bauen','Schilfhalme hinter dem Knoten auf 10 bis 20 cm schneiden','Halme ohne Splitter fest in den Kasten stecken','In ein Stück Esche oder Buche Löcher von der Rindenseite her bohren','Bohrmehl ausklopfen und die Eingänge glatt schleifen','Sonnig und regengeschützt fest anbringen'],
     merk:['Nur Halme, die vorn offen und hinten zu sind, werden gern bewohnt.','Splitter verletzen die Flügel der Bienen.','Es bleibt auch im Winter draußen, in den Halmen schläft der Nachwuchs.','Schilf darf man nur von Oktober bis Februar schneiden, und nur ein kleines Stück vom Bestand.']},
@@ -62,11 +72,11 @@ const PLAN={
     nutz:'Meisen brüten darin. Von April bis Juli bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Die Bretter nach Plan anzeichnen und sägen','Das Einflugloch bohren und vier kleine Löcher in den Boden','Boden und Seitenwände an die Rückwand schrauben','Vorderwand so befestigen, dass man sie öffnen kann','Das Dach aufschrauben','Im Herbst in 2 bis 3 m Höhe aufhängen, Loch nach Osten'],
     merk:['32 mm für die Kohlmeise, 26 bis 28 mm für die Blaumeise.','Keine Sitzstange: Sie hilft nur den Räubern.','Nach der Brutzeit das alte Nest herausnehmen.']},
-  futter:{g:'tier',n:'Futterhaus mit Silo',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[104,104,44],mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
+  futter:{g:'tier',n:'Futterhaus mit Silo',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[199,222,54],pfahl:1,mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
     nutz:'Im Winter kommen Vögel. Von November bis Februar bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Den Boden mit einem niedrigen Rand bauen','Zwei Pfosten auf den Boden schrauben','Die Scheiben für das Silo einsetzen, unten 2 cm Spalt lassen','Ein Dach mit Überstand aufschrauben','Frei aufhängen, wo keine Katze lauern kann','Körner einfüllen und das Haus sauber halten'],
     merk:['Im Silo bleibt das Futter trocken und sauber.','Brot und Salziges gehören nicht ins Futterhaus.','Liegen kranke oder tote Vögel da, hört man mit dem Füttern auf und reinigt alles.']},
-  rahmen:{g:'hof',n:'Trockenrahmen',img:'trockenrahmen',w:60,p:12,t:24,hof:[164,166,44],mat:{bretter:2,leinen:1},wz:['Säge','Schrauben und Schraubendreher','Tacker'],falsch:['Plastikfolie','Lack'],
+  rahmen:{g:'hof',n:'Trockenrahmen',img:'trockenrahmen',w:60,p:12,t:24,hof:[0,-52,50],tf:'translate(150 226) skewX(14) skewY(10) scale(.62 1)',mat:{bretter:2,leinen:1},wz:['Säge','Schrauben und Schraubendreher','Tacker'],falsch:['Plastikfolie','Lack'],
     nutz:'Deine Kräuter trocknen sauber. Jede Anwendung in der Heilkunde bringt 2 Punkte mehr.',
     s:['Vier Leisten auf Länge sägen','Die Leisten zu einem Rahmen verschrauben','Leinen straff darüber spannen und festtackern','Vier kleine Füße unter die Ecken schrauben','Kräuter locker in einer Lage auflegen','Luftig und schattig aufstellen, bis die Kräuter rascheln'],
     merk:['Luft von unten lässt nichts schimmeln.','Pralle Sonne nimmt Farbe und Duft.','Trockene Kräuter kommen dunkel in ein Glas mit Deckel.']},
@@ -78,12 +88,24 @@ const PLAN={
     nutz:'Du trägst mehr heim: Jeder Fund an Reisig, Schilf und Weide zählt doppelt.',
     s:['Die Ruten einweichen, bis sie sich ums Handgelenk biegen lassen','Vier Ruten spalten und vier andere durchstecken','Den Boden rund flechten, bis er 22 cm misst','Die Seitenstaken in den Boden stecken und hochbiegen','Die Wand Reihe um Reihe flechten','Den Rand abschließen und den Henkel einsetzen'],
     merk:['Weiden schneidet man von Oktober bis Februar, wenn der Saft ruht.','Trockene Ruten mit Rinde brauchen 7 bis 10 Tage im Wasser.','Jeder Baum treibt neu aus, wenn man sauber und knapp über dem Kopf schneidet.']},
-  beet:{g:'hof',n:'Frühbeet',img:null,w:75,p:16,t:36,hof:[598,268,76],mat:{bretter:3,fenster:1},wz:['Säge','Schrauben und Schraubendreher','Spaten'],falsch:['Spanplatte','Teerpappe'],
+  hobel:{g:'vorrat',n:'Krauthobel',img:null,icon:'hobelBild',ob:1,ort:'vorrat',w:45,p:10,t:24,mat:{bretter:2,klinge:1},wz:['Säge','Stechbeitel','Schrauben und Schraubendreher','Schleifpapier'],falsch:['Spanplatte','Lack'],
+    nutz:'Der Kohl wird fein und gleichmäßig. Jeder Topf Sauerkraut gibt eine Portion mehr.',
+    s:['Ein Brett aus Buche glatt schleifen','In die Mitte eine schräge Öffnung sägen','Die Klinge schräg einsetzen, sodass ein schmaler Spalt bleibt','Die Klinge festschrauben','Zwei Leisten als Führung aufschrauben','Einen Halter für den Kohlkopf bauen'],
+    merk:['Der Halter schützt die Finger, gerade beim letzten Rest.','Je schmaler der Spalt, desto feiner das Kraut.','Nach dem Hobeln trocken wischen, sonst rostet die Klinge und das Holz quillt.']},
+  stampfer:{g:'vorrat',n:'Krautstampfer',img:null,icon:'stampferBild',ob:1,ort:'vorrat',w:30,p:8,t:14,mat:{rundholz:1},wz:['Säge','Schnitzmesser','Raspel','Schleifpapier'],falsch:['Lack','Leim'],
+    nutz:'Der Saft steht sicher. Ein Fehler beim Ansetzen kostet keine Portion.',
+    s:['Ein trockenes Stück Buche aussuchen','Auf 40 cm absägen','Kopf und Griff anzeichnen','Den Griff dünner schnitzen','Alles mit Raspel und Schleifpapier glätten','Mit heißem Wasser abspülen und gut trocknen lassen'],
+    merk:['Buche ist hart und gibt keinen Geschmack ab.','Ohne Lack, denn der Kopf steht im Kraut.','Gestampft wird, bis der Saft über dem Kraut steht.']},
+  regal:{g:'vorrat',n:'Kellerregal',img:'vorratsregal',ob:1,ort:'vorrat',w:60,p:14,t:40,mat:{bretter:5},wz:['Säge','Schrauben und Schraubendreher','Handbohrer','Wasserwaage'],falsch:['Spanplatte','Wäscheleine'],
+    nutz:'Mehr Platz: Du kannst drei Töpfe Sauerkraut gleichzeitig ansetzen statt zwei.',
+    s:['Die Bretter für Seiten und Böden zusägen','Die Schraubenlöcher vorbohren','Die Böden zwischen die Seitenwände schrauben','Hinten eine schräge Leiste gegen das Wackeln anschrauben','Aufstellen und mit der Wasserwaage ausrichten','Oben an der Wand festschrauben'],
+    merk:['Vorräte mögen es kühl, dunkel und trocken.','Auf jedes Glas gehört das Datum.','Schwere Töpfe stehen unten.']},
+  beet:{g:'hof',n:'Frühbeet',img:'fruehbeet',ort:'garten',w:75,p:16,t:36,mat:{bretter:3,fenster:1},wz:['Säge','Schrauben und Schraubendreher','Spaten'],falsch:['Spanplatte','Teerpappe'],
     nutz:'Die Saat ist geschützt. Was du von März bis Mai säst, ist einen Monat früher reif.',
     s:['Einen sonnigen Platz nach Süden aussuchen','Die Bretter zusägen, hinten höher als vorn','Den Kasten zusammenschrauben','Den Kasten aufstellen und gute Erde einfüllen','Das alte Fenster als Deckel auflegen','An sonnigen Tagen einen Klotz unterlegen und lüften'],
     merk:['Die Schräge lässt den Regen ablaufen und das Licht herein.','Unter Glas wird es auch bei kühler Luft schnell heiß.','Spanplatten quellen in der Nässe auf und zerfallen.']}};
-const PGRUPPE={tier:'Für die Tiere',hof:'Für Hof und Garten'};
-const planBild=(k,kl='wbi')=>PLAN[k].img?`<img class="${kl}" src="img/motive/${PLAN[k].img}.webp" alt="">`:`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${fruehbeetBild()}</svg>`;
+const PGRUPPE={tier:'Für die Tiere',hof:'Für Hof und Garten',vorrat:'Für die Vorratskammer'};
+const planBild=(k,kl='wbi')=>PLAN[k].img?`<img class="${kl}" src="img/motive/${PLAN[k].img}.webp" alt="">`:`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${PLAN[k].icon==='hobelBild'?hobelBild():PLAN[k].icon==='stampferBild'?stampferBild():fruehbeetBild()}</svg>`;
 const fruehbeetBild=()=>zP('M8 40 L68 28 L72 58 L12 66 Z','#c9a06a')+zP('M8 40 L58 18 L68 28 L18 50 Z','#dbeef2')+zL(33,29,43,39)+zL(20,56,66,48,'#8a5a32',2);
 // Die Kleinigkeiten ohne eigenen Bauplan
 const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage trocknen, bis sie ganz offen sind.','Bienenwachs im Wasserbad schmelzen, nie direkt auf der Herdplatte.','Die Zapfen eintauchen und auf Papier fest werden lassen.']},
@@ -92,26 +114,43 @@ const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage tr
   kiel:{n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
   kranz:{n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
 
+// Wo die Bauten stehen: auf dem Hof, auf der Wiese, im Garten oder in der Vorratskammer
+const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
+const ortText=p=>ORT[p.ort||'hof'];
+const werkHof=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof)return'';const [x,y,w]=p.hof;
+  const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
+  // Futterhaus: auf einen Stamm gesetzt, gut von der Stube aus zu sehen
+  return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><path d="M${x+w/2-4} ${y+w-8} h8 l1 42 h-10 Z" fill="#5d4128" stroke="#33200f" stroke-width="1.5"/><path d="M${x+w/2-12} ${y+w-7} L${x+w/2} ${y+w+7} L${x+w/2+12} ${y+w-7}" fill="none" stroke="#4a3220" stroke-width="3"/>`+b:b}).join('');
+const werkWiese=()=>st.ort==='wiese'&&st.hofbau&&st.hofbau.igel?`<g pointer-events="none" transform="translate(${X({x:1150/MW,y:900/MH})} ${Y({x:1150/MW,y:900/MH})}) scale(${MK})"><ellipse cy="38" rx="62" ry="13" fill="#000" opacity=".25"/><image href="img/motive/totholz_haufen.webp" x="-75" y="-90" width="150" height="150"/></g>`:'';
+const gartenBeetBild=()=>st.hofbau&&st.hofbau.beet?`<img src="img/motive/fruehbeet.webp" alt="Dein Frühbeet" style="float:right;width:72px;height:72px;object-fit:contain">`:'';
+// Vorratskammer: was die Bauten beim Sauerkraut bringen
+const topfMax=()=>st.hofbau&&st.hofbau.regal?3:2;
+const topfPortionen=f=>Math.max(2,4-Math.max(0,f-(st.hofbau&&st.hofbau.stampfer?1:0)))+(st.hofbau&&st.hofbau.hobel?1:0);
+const planGesperrt=k=>PLAN[k].ort==='garten'&&nbHand().g<HANDN&&!(st.hofbau||{})[k];
 const planHat=k=>!!((st.plan||{})[k]||(st.hofbau||{})[k]);
 const matKosten=(k,n)=>MAT[k].t?MAT[k].t*n:0;
 const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
+const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
+// Zu diesem Schritt gibt es (noch) kein passendes Bild
+const SCHRITT_FEHLT=['insekt_5'];
+const schrittBild=(k,i,ersatz)=>i<0||PLAN[k].ob||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;
   if(!wk){const vk=(st.bauten||{});
-    h=kopf('Opas Werkbank','zu')+`<p class="hint">Erst erwirbst du mit deinem Wissen einen Bauplan, dann sammelst du das Material und baust. Das erste Stück bleibt auf dem Hof, weitere kannst du verkaufen.</p>`+
-    Object.entries(PGRUPPE).map(([g,n])=>`<h3>${n}</h3><div class="wgrid">${Object.entries(PLAN).filter(([,p])=>p.g===g).map(([k,p])=>`<button class="wbp" type="button" data-w="p:${k}">${planBild(k)}<span>${p.n}</span><small>${(st.hofbau||{})[k]?'✓ steht auf dem Hof'+(vk[k]?` · ${vk[k]} übrig`:''):planHat(k)?(planGeht(k)?'Material ist da':'Material fehlt'):p.w+' Wissen für den Plan'}</small></button>`).join('')}</div>`).join('')+
+    h=kopf('Opas Werkbank','zu')+`<p class="hint">Erst erwirbst du mit deinem Wissen einen Bauplan, dann sammelst du das Material und baust. Das erste Stück bleibt bei dir, weitere kannst du verkaufen.</p>`+
+    Object.entries(PGRUPPE).map(([g,n])=>`<h3>${n}</h3><div class="wgrid">${Object.entries(PLAN).filter(([,p])=>p.g===g).map(([k,p])=>`<button class="wbp" type="button" data-w="p:${k}">${planBild(k)}<span>${p.n}</span><small>${(st.hofbau||{})[k]?'✓ '+ortText(p)+(vk[k]?` · ${vk[k]} übrig`:''):planHat(k)?(planGeht(k)?'Material ist da':'Material fehlt'):p.w+' Wissen für den Plan'}</small></button>`).join('')}</div>`).join('')+
     `<h3>Kleinigkeiten</h3><p class="hint">Du hast ${st.zapfen||0} Zapfen, ${st.federn||0} Federn und ${matDa('reisig')} Bündel Reisig.</p><div class="bauG">${Object.entries(BAU).map(([k,b])=>`<button class="go bau" type="button" data-bau="${k}"${bauDa(b)?'':' disabled'}><b>${b.n}</b><span>${b.z?b.z+' Zapfen':b.r?b.r+' Bündel Reisig':b.f+(b.f===1?' Feder':' Federn')}${(st.werk||{})[k]?` · ${st.werk[k]}× gebaut`:''}</span></button>`).join('')}</div>`+
-    `<h3>Material</h3><ul class="wiss">${Object.entries(MAT).map(([k,m])=>`<li>${m.n}: <b>${matDa(k)}</b> ${m.t?`<button class="go alt klein" type="button" data-w="hol:${k}"${(st.taler||0)<m.t?' disabled':''}>1 holen: ${m.t} Taler</button>`:`<span class="hn">(${m.wo})</span>`}</li>`).join('')}</ul>`}
+    `<h3>Material</h3><ul class="wiss">${Object.entries(MAT).map(([k,m])=>`<li>${matBild(m)}${m.n}: <b>${matDa(k)}</b> ${m.t?`<button class="go alt klein" type="button" data-w="hol:${k}"${(st.taler||0)<m.t?' disabled':''}>1 holen: ${m.t} Taler</button>`:`<span class="hn">(${m.wo})</span>`}</li>`).join('')}</ul>`}
   else{const k=wk.k,p=PLAN[k],blatt=zBlatt(p.n,ZEICH[k]());
     if(wk.ph==='plan'){const hat=planHat(k);
-      if(!hat)h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p>${p.nutz}</p><p>Der Bauplan zeigt dir Maße, Material, Werkzeug und jeden Arbeitsschritt.</p><button class="go" type="button" data-w="kauf"${st.know<p.w?' disabled':''}>Bauplan erwerben: ${p.w} Wissen</button>${st.know<p.w?`<p class="hint">Dir fehlen noch ${p.w-st.know} Wissen. Das bekommst du im Quiz und beim Erkennen.</p>`:''}</div></div>`;
-      else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${blatt}</div><div><b>Material</b><ul class="wmat">${Object.entries(p.mat).map(([m,n])=>`<li class="${matDa(m)>=n?'da':'fehlt'}">${n} × ${MAT[m].n} <span class="hn">du hast ${matDa(m)}</span>${matDa(m)<n?(MAT[m].t?` <button class="go alt klein" type="button" data-w="hol:${m}"${(st.taler||0)<MAT[m].t?' disabled':''}>holen: ${MAT[m].t} Taler</button>`:`<br><span class="hn">${MAT[m].wo}</span>`):''}</li>`).join('')}</ul>`+
+      if(!hat)h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p>${p.nutz}</p><p>Der Bauplan zeigt dir Maße, Material, Werkzeug und jeden Arbeitsschritt.</p><button class="go" type="button" data-w="kauf"${st.know<p.w||planGesperrt(k)?' disabled':''}>Bauplan erwerben: ${p.w} Wissen</button>${planGesperrt(k)?'<p class="hint">Dafür brauchst du zuerst deinen eigenen Garten.</p>':''}${st.know<p.w?`<p class="hint">Dir fehlen noch ${p.w-st.know} Wissen. Das bekommst du im Quiz und beim Erkennen.</p>`:''}</div></div>`;
+      else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${blatt}</div><div><b>Material</b><ul class="wmat">${Object.entries(p.mat).map(([m,n])=>`<li class="${matDa(m)>=n?'da':'fehlt'}">${matBild(MAT[m])}${n} × ${MAT[m].n} <span class="hn">du hast ${matDa(m)}</span>${matDa(m)<n?(MAT[m].t?` <button class="go alt klein" type="button" data-w="hol:${m}"${(st.taler||0)<MAT[m].t?' disabled':''}>holen: ${MAT[m].t} Taler</button>`:`<br><span class="hn">${MAT[m].wo}</span>`):''}</li>`).join('')}</ul>`+
         `<p><b>Werkzeug:</b> ${p.wz.join(', ')}</p><button class="go" type="button" data-w="bau"${planGeht(k)?'':' disabled'}>${(st.gebaut||{})[k]?'Noch eines bauen':'Zuschauen und bauen'}</button>${(st.bauten||{})[k]?`<p>Du hast ${st.bauten[k]} zum Verkaufen. ${verkaufKnopf(k)}</p>`:''}</div></div>`+
         `<div class="blern"><b>So geht es</b><ol class="bauS">${p.s.map(x=>`<li>${x}</li>`).join('')}</ol><b>Das merkst du dir</b><ul class="wiss">${p.merk.map(x=>`<li>${x}</li>`).join('')}</ul><p class="hint">${p.nutz}</p></div>`}
-    else if(wk.ph==='sehen')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${blatt}</div><div><p><b>Schau zu. Schritt ${wk.n+1} von ${p.s.length}</b></p><p class="bubble">${p.s[wk.n]}.</p><button class="go" type="button" data-w="weiter">${wk.n+1<p.s.length?'Weiter':'Jetzt selbst'}</button></div></div>`;
+    else if(wk.ph==='sehen')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n,blatt)}</div><div><p><b>Schau zu. Schritt ${wk.n+1} von ${p.s.length}</b></p><p class="bubble">${p.s[wk.n]}.</p><button class="go" type="button" data-w="weiter">${wk.n+1<p.s.length?'Weiter':'Jetzt selbst'}</button></div></div>`;
     else if(wk.ph==='zeug')h=kopf(p.n,'p:'+k)+`<div class="wbb"><p><b>Was legst du dir auf die Werkbank?</b> Tippe alles an, was du brauchst, und dann auf „Fertig“.</p><div class="acts bchips">${wk.opts.map((o,i)=>`<button class="go${wk.sel[i]?'':' alt'}" type="button" data-w="w:${i}" aria-pressed="${!!wk.sel[i]}">${o}</button>`).join('')}</div>${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<button class="go" type="button" data-w="pruef">Fertig</button></div>`;
-    else if(wk.ph==='ord')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${blatt}</div><div><p><b>In welcher Reihenfolge?</b> Tippe den jeweils nächsten Schritt an.</p>${wk.n?`<p class="hn">${wk.n} von ${p.s.length} geschafft</p>`:''}${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<div class="wqo">${wk.ord.filter(i=>i>=wk.n).map(i=>`<button class="go alt" type="button" data-w="o:${i}">${p.s[i]}</button>`).join('')}</div></div></div>`;
+    else if(wk.ph==='ord')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n-1,blatt)}</div><div><p><b>In welcher Reihenfolge?</b> Tippe den jeweils nächsten Schritt an.</p>${wk.n?`<p class="hn">${wk.n} von ${p.s.length} geschafft</p>`:''}${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<div class="wqo">${wk.ord.filter(i=>i>=wk.n).map(i=>`<button class="go alt" type="button" data-w="o:${i}">${p.s[i]}</button>`).join('')}</div></div></div>`;
     else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p class="wqr"><b>${wk.msg}</b></p><button class="go" type="button" data-w="liste">Zur Werkbank</button></div></div>`}
   c.innerHTML=h};
 const werkbank=()=>{st.werk=st.werk||{};$('werkP').style.display='grid';wk=null;werkZeig();$('werkC').scrollTop=0};
@@ -119,7 +158,7 @@ const planBauen=()=>{const k=wk.k,p=PLAN[k];if(!planGeht(k))return;Object.entrie
   st.gebaut=st.gebaut||{};st.hofbau=st.hofbau||{};const erst=!st.hofbau[k];st.gebaut[k]=(st.gebaut[k]||0)+1;
   if(erst){st.hofbau[k]=1;st.score+=p.p}else{st.bauten=st.bauten||{};st.bauten[k]=(st.bauten[k]||0)+1;st.score+=3}
   save();hud();tune([523,659,784,1046]);
-  wk={k,ph:'fertig',msg:`${wk.err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! ${erst?`+${p.p} Punkte. ${p.n} steht jetzt auf dem Hof. ${p.nutz}`:`+3 Punkte. Das Stück liegt bereit zum Verkaufen.`}`};
+  wk={k,ph:'fertig',msg:`${wk.err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! ${erst?`+${p.p} Punkte. ${p.n} ${ortText(p).replace(' ',' jetzt ')}. ${p.nutz}`:`+3 Punkte. Das Stück liegt bereit zum Verkaufen.`}`};
   const h=$('hofP');if(h.style.display==='block')h.innerHTML=navHtml('hof')+hofSvg()};
 // Verkaufen: im Dorf finden zwei Stücke im Monat einen Käufer
 const verkaufFrei=()=>!st.vkw||st.vkw.lvl!==st.lvl?2:2-st.vkw.n;
@@ -134,7 +173,7 @@ $('werkP').addEventListener('click',e=>{let b;
   if(a==='liste')wk=null;
   else if(a==='p'){wk={k:v,ph:'plan'}}
   else if(a==='hol'){const m=MAT[v];if((st.taler||0)<m.t)return;st.taler-=m.t;matSt()[v]=matDa(v)+1;save();hud();tune([660,880]);const y=$('werkC').scrollTop;werkZeig();$('werkC').scrollTop=y;return}
-  else if(a==='kauf'){const p=PLAN[wk.k];if(planHat(wk.k)||st.know<p.w)return;st.know-=p.w;st.plan=st.plan||{};st.plan[wk.k]=1;save();hud();tune([660,880,1100])}
+  else if(a==='kauf'){const p=PLAN[wk.k];if(planHat(wk.k)||planGesperrt(wk.k)||st.know<p.w)return;st.know-=p.w;st.plan=st.plan||{};st.plan[wk.k]=1;save();hud();tune([660,880,1100])}
   else if(a==='bau'){const p=PLAN[wk.k];if(!planGeht(wk.k))return;
     // Wer es schon einmal gebaut hat, baut aus dem Kopf
     wk=(st.gebaut||{})[wk.k]?{k:wk.k,ph:'ord',n:0,err:0,ord:shuffle(p.s.map((_,i)=>i))}:{k:wk.k,ph:'sehen',n:0}}
