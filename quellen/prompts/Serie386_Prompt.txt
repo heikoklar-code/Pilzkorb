@@ -1,0 +1,77 @@
+Erstelle 73 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Thema dieser Serie: Heilkunde, Säfte. Alles ist sauber, gepflegt und handgemacht wie in einer alten Küche, mit schlichtem Geschirr ohne Markennamen. Personen und Körperteile kommen nur vor, wenn das Motiv sie nennt: immer Erwachsene, ordentlich bekleidet, mit natürlichen Händen mit fünf Fingern.
+
+1. hk6_lagern.png: Ein Holzregal in einer dunklen Vorratskammer mit verschlossenen schlanken Saftflaschen mit Bügelverschluss und leeren Papieretiketten
+2. hk6_saftgrund_bereit.png: Küchentisch: ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, leere Flaschen mit Bügelverschluss, Metalltrichter, Tuch, eine Schüssel reifer Beeren
+3. hk6_auskochen.png: Mehrere leere schlanke Glasflaschen mit Bügelverschluss liegen in einem großen Topf mit sprudelnd kochendem Wasser
+4. hk6_dampf_aufbau.png: Ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, zerlegt nebeneinander: unterer Wassertopf, in den aus einem Krug Wasser gegossen wird, Saftauffang mit Schlauch, gelochter Fruchtkorb, Deckel
+5. hk6_dampf_herd.png: Ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, zusammengesetzt auf einem Küchenherd, Dampf steigt auf, Klemme am Schlauch geschlossen
+6. hk6_abfuellen_heiss.png: Dunkelroter Saft läuft aus einem roten Schlauch in eine schlanke Glasflasche mit weißem Bügelverschluss, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme
+7. hk6_holunder_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit tief dunkelrotem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben eine Dolde schwarzer Holunderbeeren
+8. hk6_holunder_bereit.png: Küchentisch: reife schwarze Holunderdolden in einer Schüssel, ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, eine schlanke Glasflasche mit weißem Bügelverschluss, eine Schale Zucker, Krug Wasser
+9. hk6_holunder_vor.png: Zwei Hände schneiden mit einer Küchenschere grüne unreife Beeren aus einer Dolde reifer schwarzer Holunderbeeren
+10. hk6_holunder_waschen.png: Hände in dünnen Handschuhen schwenken schwarze Holunderdolden in einer Schüssel mit klarem Wasser
+11. hk6_holunder_abfuellen.png: Tief dunkelroter Saft läuft aus einem roten Schlauch in eine schlanke Glasflasche mit weißem Bügelverschluss, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme
+12. hk6_sanddorn_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit dickem leuchtend orangem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Sanddornzweig
+13. hk6_sanddorn_bereit.png: Küchentisch: Sanddornzweige mit orangen Beeren und schmalen silbergrünen Blättern, Gartenschere, Handschuhe, Schüssel, feines Sieb, eine schlanke Glasflasche mit weißem Bügelverschluss
+14. hk6_sanddorn_schneiden.png: Eine Hand im Lederhandschuh schneidet mit der Gartenschere einen Sanddornzweig mit orangen Beeren am Strauch ab
+15. hk6_sanddorn_schuetteln.png: Zwei Hände schütteln einen gefrorenen, bereiften Sanddornzweig, orange Beeren fallen in eine weiße Schüssel
+16. hk6_sanddorn_passieren.png: Ein Holzlöffel streicht orange Sanddornbeeren durch ein feines Metallsieb über einer weißen Schüssel, unten dicker oranger Saft
+17. hk6_schlehe_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit rubinrotem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Schlehenzweig mit blauen Früchten
+18. hk6_schlehe_bereit.png: Küchentisch: blau bereifte Schlehen in einer Schüssel, großer Topf mit Deckel, Wasserkessel, Sieb, eine schlanke Glasflasche mit weißem Bügelverschluss, Schale Zucker
+19. hk6_schlehe_sammeln.png: Eine Hand im Lederhandschuh pflückt blau bereifte Schlehen von einem dornigen Zweig mit Raureif, kaum Blätter
+20. hk6_schlehe_giessen.png: Aus einem Wasserkessel wird dampfendes Wasser über ganze blaue Schlehen in einem weißen Emailletopf gegossen
+21. hk6_schlehe_seihen.png: Roter Saft wird aus einem weißen Emailletopf durch ein Metallsieb mit ganzen blauen Schlehen in einen zweiten Topf gegossen
+22. hk6_johannis_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit fast schwarzem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben eine Rispe schwarzer Johannisbeeren
+23. hk6_johannis_bereit.png: Küchentisch: schwarze Johannisbeeren mit Rispen in einer Schüssel, ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, eine schlanke Glasflasche mit weißem Bügelverschluss, Schale Zucker
+24. hk6_johannis_frucht.png: Eine Hand pflückt eine Rispe reifer schwarzer Johannisbeeren vom Strauch mit dreilappigen Blättern
+25. hk6_johannis_vor.png: Schwarze Johannisbeeren an Rispen werden in einem Metallsieb unter fließendem Wasser gewaschen
+26. hk6_johannis_abfuellen.png: Fast schwarzer Saft läuft aus einem roten Schlauch in eine schlanke Glasflasche mit weißem Bügelverschluss, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme
+27. hk6_heidelsaft_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit tiefblauem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Zweiglein Waldheidelbeeren
+28. hk6_heidelsaft_bereit.png: Küchentisch: Waldheidelbeeren in einem Körbchen, ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, eine schlanke Glasflasche mit weißem Bügelverschluss, Schale Zucker
+29. hk6_heidelsaft_sammeln.png: Eine Hand pflückt einzelne blaue Waldheidelbeeren von niedrigen Sträuchlein im Wald, ohne Gerät
+30. hk6_heidelsaft_vor.png: Blaue Waldheidelbeeren werden in einem Metallsieb unter fließendem Wasser gewaschen
+31. hk6_heidelsaft_abfuellen.png: Tiefblauer Saft läuft aus einem roten Schlauch in eine schlanke Glasflasche mit weißem Bügelverschluss, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme
+32. hk6_heidelsaft_trocken.png: Ein Häufchen getrockneter, runzliger dunkler Heidelbeeren in einer kleinen Holzschale
+33. hk6_quitte_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit goldgelbem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben eine gelbe Quitte
+34. hk6_quitte_bereit.png: Küchentisch: gelbe Quitten mit grauem Flaum, Tuch, Messer, Holzbrett, ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme, eine schlanke Glasflasche mit weißem Bügelverschluss
+35. hk6_quitte_vor.png: Zwei Hände reiben mit einem trockenen Tuch den grauen Flaum von einer gelben Quitte, halb blank
+36. hk6_quitte_schneiden.png: Eine gelbe Quitte wird auf einem Holzbrett mit einem festen Messer in grobe Würfel geschnitten, Finger weit weg von der Klinge
+37. hk6_quitte_abfuellen.png: Goldgelber Saft läuft aus einem roten Schlauch in eine schlanke Glasflasche mit weißem Bügelverschluss, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme
+38. hk6_nesselsaft_fertig.png: Eine kleine Flasche aus klarem Glas mit Schraubdeckel, gefüllt und verschlossen mit dunkelgrünem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Brennnesseltrieb
+39. hk6_nesselsaft_bereit.png: Küchentisch: junge Brennnesselspitzen, dicke Handschuhe, Holzbrett, Messer, ein heller Steinmörser mit Holzstößel, ein sauberes weißes Leinentuch über einer weißen Porzellanschale, eine kleine Flasche aus klarem Glas mit Schraubdeckel
+40. hk6_nesselsaft_ernten.png: Eine Hand im dicken Handschuh schneidet die hellgrüne Spitze einer jungen Brennnessel ohne Blüten ab
+41. hk6_nesselsaft_waschen.png: Zwei Hände in Handschuhen waschen junge Brennnesselblätter in einer Schüssel Wasser
+42. hk6_nesselsaft_stampfen.png: Gehackte Brennnesselblätter werden in ein heller Steinmörser mit Holzstößel zu grünem Brei gestampft
+43. hk6_nesselsaft_pressen.png: Zwei Hände drehen ein Leinentuch mit grünem Brennnesselbrei fest zu, grüner Saft tropft in eine weiße Porzellanschale
+44. hk6_loewensaft_fertig.png: Eine kleine Flasche aus klarem Glas mit Schraubdeckel, gefüllt und verschlossen mit trübem olivgrünem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein gezähntes Löwenzahnblatt
+45. hk6_loewensaft_bereit.png: Küchentisch: junge Löwenzahnpflanzen mit Pfahlwurzel und gezähnten Blättern, ohne Blüten, Bürste, Messer, ein heller Steinmörser mit Holzstößel, ein sauberes weißes Leinentuch über einer weißen Porzellanschale, eine kleine Flasche aus klarem Glas mit Schraubdeckel
+46. hk6_loewensaft_stechen.png: Eine Hand sticht mit einem Messer eine junge Löwenzahnpflanze samt Wurzel aus einer Wiese, gezähnte Blätter, keine Blüte
+47. hk6_loewensaft_waschen.png: Zwei Hände bürsten eine Löwenzahnwurzel mit Blättern in einer Schüssel Wasser sauber
+48. hk6_loewensaft_stampfen.png: Gehackte Löwenzahnblätter und Wurzelstücke werden in ein heller Steinmörser mit Holzstößel zu grünem Brei gestampft
+49. hk6_loewensaft_pressen.png: Zwei Hände drehen ein Leinentuch mit grünem Pflanzenbrei fest zu, trüber grüner Saft tropft in eine weiße Porzellanschale
+50. hk6_wegsaft_fertig.png: Eine kleine Flasche aus klarem Glas mit Schraubdeckel, gefüllt und verschlossen mit bräunlich grünem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein schmales Spitzwegerichblatt
+51. hk6_wegsaft_bereit.png: Küchentisch: lange schmale Spitzwegerichblätter mit parallelen Adern, Holzbrett, Messer, ein heller Steinmörser mit Holzstößel, ein sauberes weißes Leinentuch über einer weißen Porzellanschale, eine kleine Flasche aus klarem Glas mit Schraubdeckel
+52. hk6_wegsaft_pflueken.png: Eine Hand pflückt ein langes schmales lanzettförmiges Spitzwegerichblatt mit fünf parallelen Adern, daneben braune walzenförmige Ähren auf langen Stielen
+53. hk6_wegsaft_waschen.png: Lange schmale Spitzwegerichblätter mit parallelen Adern werden in einer Schüssel Wasser gewaschen
+54. hk6_wegsaft_stampfen.png: Geschnittene schmale Spitzwegerichblätter werden in ein heller Steinmörser mit Holzstößel zu Brei gestampft
+55. hk6_wegsaft_pressen.png: Zwei Hände drehen ein Leinentuch mit dunkelgrünem Blätterbrei fest zu, bräunlich grüner Saft tropft in eine weiße Porzellanschale
+56. hk6_birke_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit wasserklarem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein kahler Birkenzweig mit Kätzchen
+57. hk6_birke_bereit.png: Auf einem Holzklotz: Handbohrer mit dünnem Bohrer, kurzes sauberes Röhrchen, leere Glasflasche, kleine Dose Baumwachs
+58. hk6_birke_baum.png: Eine gesunde Birke mit dickem weißem Stamm im Vorfrühling, kahle Zweige mit geschlossenen Knospen, eine Hand misst den Stamm
+59. hk6_birke_bohren.png: Zwei Hände bohren mit einem Handbohrer leicht schräg nach oben ein kleines Loch in einen dicken weißen Birkenstamm
+60. hk6_birke_tropfen.png: Aus einem kleinen Röhrchen in einem weißen Birkenstamm tropft klares Wasser in eine angebundene Glasflasche
+61. hk6_birke_wachs.png: Ein Finger verschließt ein kleines Loch in einem weißen Birkenstamm mit gelblichem Baumwachs
+62. hk6_krautsaft_fertig.png: Eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit trübem hellgelbem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Schälchen Sauerkraut
+63. hk6_krautsaft_bereit.png: Küchentisch: ein Weißkohlkopf, Schale Salz, Krauthobel aus Holz, Krautstampfer aus Holz, graublauer Steinguttopf
+64. hk6_krautsaft_hobeln.png: Weißkohl wird auf einem Holz-Krauthobel in feine Streifen gehobelt, die Hand hält den Kohl mit Abstand zur Klinge
+65. hk6_krautsaft_stampfen.png: Ein Holzstampfer stampft gesalzenes Weißkraut in einem graublauen Steinguttopf, Saft steht darüber
+66. hk6_krautsaft_topf.png: Ein graublauer Steinguttopf, Weißkraut ganz unter Saft, darauf ein Kohlblatt und zwei saubere Flusssteine
+67. hk6_kartoffel_fertig.png: Eine kleine Flasche aus klarem Glas mit Schraubdeckel, gefüllt und verschlossen mit trübem hellbeigem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben eine geschälte Kartoffel
+68. hk6_kartoffel_bereit.png: Küchentisch: frische gelbe Kartoffeln, Schälmesser, Reibe, ein sauberes weißes Leinentuch über einer weißen Porzellanschale, eine kleine Flasche aus klarem Glas mit Schraubdeckel
+69. hk6_kartoffel_schaelen.png: Zwei Hände schälen eine gelbe Kartoffel dick mit einem Küchenmesser, das Fleisch überall hell
+70. hk6_kartoffel_reiben.png: Eine geschälte Kartoffel wird auf einer Metallreibe in eine Schüssel gerieben, Finger mit Abstand
+71. hk6_kartoffel_stampfen.png: Geriebene Kartoffel wird in ein heller Steinmörser mit Holzstößel zu feinem nassem Brei gestampft
+72. hk6_kartoffel_pressen.png: Zwei Hände drehen ein Leinentuch mit Kartoffelbrei fest zu, trüber heller Saft tropft in eine weiße Porzellanschale
+73. hk6_kartoffel_weg.png: Eine Hand gießt braun gewordenen Saft aus einer weißen Porzellanschale in ein Spülbecken
+
+Nenne die ZIP-Datei genau: Serie386_Pilzkorb.zip

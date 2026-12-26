@@ -5,10 +5,10 @@ FL = 'eine schlanke Glasflasche mit weißem Bügelverschluss'
 ST = 'ein dreiteiliger Dampfentsafter aus Edelstahl mit Glasdeckel und rotem Ablaufschlauch mit Klemme'
 MO = 'ein heller Steinmörser mit Holzstößel'
 TU = 'ein sauberes weißes Leinentuch über einer weißen Porzellanschale'
-KL = 'eine kleine braune Glasflasche mit Schraubdeckel'
+KL = 'eine kleine Flasche aus klarem Glas mit Schraubdeckel'
 ET = ', vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift'
 def fertig(farbe, dazu): return f'{FL}, verschlossen, gefüllt mit {farbe} Saft{ET}, daneben {dazu}'
-def voll(farbe): return f'{farbe} Saft läuft aus einem roten Schlauch in {FL}, offen, auf einem feuchten Tuch, dahinter {ST}'
+def voll(farbe): return f'{farbe} Saft läuft aus einem roten Schlauch in {FL}, der Bügelverschluss offen zur Seite geklappt, auf einem feuchten Tuch, dahinter {ST}'
 def klein(farbe, dazu): return f'{KL}, gefüllt und verschlossen mit {farbe} Saft{ET}, daneben {dazu}'
 M = {
  'hk6_auskochen': f'mehrere leere schlanke Glasflaschen mit Bügelverschluss liegen in einem großen Topf mit sprudelnd kochendem Wasser',

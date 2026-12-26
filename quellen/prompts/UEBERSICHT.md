@@ -419,3 +419,6 @@ Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die g
 
 ## Serie 384 (26.12.2026): neue Schrittbilder Krauthobel, Krautstampfer, Kellerregal
 13 Bilder mit Vorlage, weil die Folgen aus Serie 382 nicht zusammenpassten. Keine Artbilder. Von Heiko am 26.12. freigegeben („ja“ auf die 17-Bilder-Frage). Auftrag batch_6b2fd967d0288190b4593b42b6c7288e (nicht noch einmal bestellen).
+
+## Serie 386 (26.12.2026): Heilkunde Stufe 6, Säfte
+73 Bilder `hk6_*` (Zutaten, Handgriffe, fertige Flaschen mit leerem Etikett). Keine Artbilder. Von Heiko am 26.12. freigegeben („ja“ auf „73 Bilder, etwa 26 US-Cent“). Sammelauftrag über die API.
