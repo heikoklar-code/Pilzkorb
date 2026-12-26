@@ -413,3 +413,6 @@ Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die g
 
 ## Serie 382 (26.12.2026): Werkbank, drei Vorrats-Baupläne
 23 Bilder: `werk_hobel_*`, `werk_stampfer_*`, `werk_regal_*`, `krauthobel`, `krautstampfer`, `mat_klinge`, `mat_rundholz`, `werk_insekt_5`. Keine Artbilder. Von Heiko am 26.12. freigegeben („bilder ja“), Sammelauftrag. Auftrag batch_6b2fbd5c17fc819090622673f5303d70 (nicht noch einmal bestellen).
+
+## Serie 383 (26.12.2026): Futterhaus ohne Silo, Schritte 1 bis 4
+4 Bilder `werk_futter_1` bis `_4` mit Vorlage `vogelhaus_futter`. Keine Artbilder. Noch nicht bestellt, wartet auf Heikos Ja.

@@ -1,0 +1,8 @@
+Erstelle 4 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Die Vorlage zeigt das fertige Futterhaus. Jedes Bild zeigt genau dieses Futterhaus in einem früheren Baustand: gleiches verwittertes Eichenholz, gleiche Form und Größe, gleicher Blickwinkel schräg von vorn links, gleicher Platz im Bild. Keine Körner, keine Hände.
+
+1. werk_futter_1.png (Vorlage: vogelhaus_futter): Nur die flache viereckige Futterschale der Vorlage: ein Holzboden mit niedrigem umlaufendem Rand und überstehenden verzapften Ecken. Sie ist leer, darauf stehen keine Pfosten und es gibt kein Dach.
+2. werk_futter_2.png (Vorlage: vogelhaus_futter): Die leere Futterschale der Vorlage mit vier senkrechten eckigen Pfosten in den vier Ecken. Die Pfosten enden oben frei, ohne Querleisten, ohne Streben und ohne Dach.
+3. werk_futter_3.png (Vorlage: vogelhaus_futter): Die leere Futterschale der Vorlage mit vier Pfosten, oben durch waagerechte Leisten verbunden und mit schrägen Streben abgestützt. Es gibt noch kein Dach und keine Sparren.
+4. werk_futter_4.png (Vorlage: vogelhaus_futter): Die leere Futterschale der Vorlage mit vier Pfosten, Querleisten und Streben, darüber die nackten schrägen Dachsparren eines spitzen Satteldachs mit Firstbalken. Es liegen noch keine Dachbrettchen darauf.
+
+Nenne die ZIP-Datei genau: Serie383_Pilzkorb.zip
