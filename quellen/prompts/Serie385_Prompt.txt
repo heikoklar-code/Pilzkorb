@@ -1,0 +1,7 @@
+Erstelle 3 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Alles ist sauber, gepflegt und handgemacht wie in einer alten Bauernküche. Hände gehören immer Erwachsenen und sind natürlich mit fünf Fingern.
+
+1. k2_apfelmus_fuellen.png: Zwei Hände füllen mit einer Schöpfkelle hellgelbes, stückiges Apfelmus in ein klares rundes, bauchiges Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, das Glas offen, Deckel und Gummiring liegen daneben, oben im Glas bleiben zwei Zentimeter frei, der Glasrand ist sauber
+2. k2_apfelmus_einkochen.png: Ein großer dunkelblauer Emaille-Einkochtopf, darin drei geschlossene Gläser mit hellgelbem Apfelmus, jedes Glas: ein klares rundes, bauchiges Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, die Gläser stehen in heißem, dampfendem Wasser
+3. k2_apfelmus_abkuehlen.png: Drei geschlossene Gläser mit hellgelbem Apfelmus auf einem rot-weiß gestreiften Leinentuch, jedes Glas: ein klares rundes, bauchiges Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern
+
+Nenne die ZIP-Datei genau: Serie385_Pilzkorb.zip
