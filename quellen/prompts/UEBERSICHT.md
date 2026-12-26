@@ -433,4 +433,4 @@ Auftrag batch_6b2fea80125481908c175557ee6577fd (nicht noch einmal bestellen).
 Auftrag batch_6b2fec3251c08190b6d9cea92833b9fd (nicht noch einmal bestellen).
 
 ## Serie 389 (26.12.2026): Heilkunde Stufe 6, 15 Bilder neu
-Ersatz für aussortierte Bilder aus Serie 386. Keine Artbilder. Von Heiko am 26.12. freigegeben. Sammelauftrag über die API.
+Ersatz für aussortierte Bilder aus Serie 386. Keine Artbilder. Von Heiko am 26.12. freigegeben. Sammelauftrag über die API. Auftrag batch_6b2fec9ee5c081909c84e792f642fcd4 (nicht noch einmal bestellen).

@@ -1,7 +1,7 @@
 # Heilkunde Stufe 6 "Säfte" (Entwurf, 26.12.2026)
 
 **Fertig:** Grundtechnik am Anfang (`saftgrund`) und 12 Säfte: Texte, Merksätze, Fragen, 13 Durchspiel-Seiten.
-**Bilder:** Serie 386 (26.12.) geliefert und angesehen: 58 von 73 liegen in `img/motive/` (`hk6_*`), Etiketten selbst beschriftet. 15 aussortiert (leere Flasche beim Bereitlegen, Kulturheidelbeeren statt Waldheidelbeeren, Löwenzahn mit Blüten, abgesägter Birkenstamm, falsches Blatt im Krauttopf); neue Motive in `quelle6/motive6.py` (`NEU`), erst nach Heikos Ja bestellen. Bis dahin steht dort "Bild folgt".
+**Bilder:** Serie 386 (26.12.) geliefert und angesehen: 58 von 73 liegen in `img/motive/` (`hk6_*`), Etiketten selbst beschriftet. 15 aussortiert (leere Flasche beim Bereitlegen, Kulturheidelbeeren statt Waldheidelbeeren, Löwenzahn mit Blüten, abgesägter Birkenstamm, falsches Blatt im Krauttopf); neue Motive in `quelle6/motive6.py` (`NEU`), bestellt als Serie 389 (batch_6b2fec9ee5c081909c84e792f642fcd4, nicht noch einmal bestellen). Bis dahin steht dort "Bild folgt".
 Reihenfolge: saftgrund, holunder, sanddorn, schlehe, johannis, heidelsaft, quitte, nesselsaft, loewensaft, wegsaft, birke, krautsaft, kartoffel.
 Nichts in index.html. Heiko hat die Texte noch nicht geprüft.
 
