@@ -108,20 +108,20 @@
    "lb": "anbraten"
   },
   {
-   "f": "Welche Suppe ist beim Angießen gelungen?",
+   "f": "Wie gießt du die Brühe an?",
    "o": [
     {
      "b": "klumpen",
-     "t": "mit Mehlklumpen",
-     "n": "Die Brühe kam zu schnell und ohne Rühren."
+     "t": "alles auf einmal, ohne zu rühren",
+     "n": "So bilden sich Mehlklumpen. Die Brühe kam zu schnell und ohne Rühren."
     },
     {
      "b": "aufgiessen",
-     "t": "glatt gerührt",
+     "t": "nach und nach, dabei rühren",
      "r": 1
     }
    ],
-   "lage": "Das Mehl ist über den Pilzen verrührt. Nun kommt die Brühe dazu.",
+   "lage": "Das Mehl ist über den Pilzen verrührt. Jetzt kommt die Brühe dazu, und die Suppe soll glatt werden.",
    "lb": "mehl"
   },
   {
