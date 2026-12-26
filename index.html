@@ -5027,7 +5027,7 @@ const huehner=()=>{if(st.hf===st.lvl){zeig(`Die Nester sind für diesen Monat le
 // Material: was man sammelt (Reisig, Schilf, Weide, Zapfen, Federn) und was man für Taler holt
 const MAT={reisig:{img:'reisigbuendel',n:'Reisig',e:'Bündel',wo:'im Wald bei den dürren Ästen'},schilf:{img:'mat_schilf',n:'Schilfrohr',e:'Bund',wo:'auf der feuchten Wiese, Oktober bis Februar'},
   weide:{img:'weidenruten',n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar'},
-  bretter:{img:'mat_bretter',n:'Bretter und Leisten',e:'Stück',t:4},draht:{img:'mat_draht',n:'Draht',e:'Rolle',t:2},schnur:{img:'mat_schnur',n:'Schnur',e:'Knäuel',t:2},leinen:{img:'mat_leinen',n:'Leinen',e:'Tuch',t:4},stroh:{img:'strohbuendel',n:'Stroh',e:'Bund',t:2},klinge:{n:'Hobelklinge vom Schmied',e:'Stück',t:6},rundholz:{n:'Buchenholz',e:'Stück',t:3},fenster:{img:'mat_fenster',n:'Altes Fenster',e:'Stück',t:10}};
+  bretter:{img:'mat_bretter',n:'Bretter und Leisten',e:'Stück',t:4},draht:{img:'mat_draht',n:'Draht',e:'Rolle',t:2},schnur:{img:'mat_schnur',n:'Schnur',e:'Knäuel',t:2},leinen:{img:'mat_leinen',n:'Leinen',e:'Tuch',t:4},stroh:{img:'strohbuendel',n:'Stroh',e:'Bund',t:2},klinge:{img:'mat_klinge',n:'Hobelklinge vom Schmied',e:'Stück',t:6},rundholz:{img:'mat_rundholz',n:'Buchenholz',e:'Stück',t:3},fenster:{img:'mat_fenster',n:'Altes Fenster',e:'Stück',t:10}};
 const matSt=()=>st.mat=st.mat||{};
 const matDa=k=>k==='bwachs'?frisch().wachs:matSt()[k]||0;
 const matZu=k=>{const n=st.hofbau&&st.hofbau.korb?(hwM('korb')?3:2):1;matSt()[k]=matDa(k)+n;return n};
@@ -5114,11 +5114,11 @@ const PLAN={
     nutz:'Du trägst mehr heim: Jeder Fund an Reisig, Schilf und Weide zählt doppelt.',
     s:['Die Ruten einweichen, bis sie sich ums Handgelenk biegen lassen','Vier Ruten spalten und vier andere durchstecken','Den Boden rund flechten, bis er 22 cm misst','Die Seitenstaken in den Boden stecken und hochbiegen','Die Wand Reihe um Reihe flechten','Den Rand abschließen und den Henkel einsetzen'],
     merk:['Weiden schneidet man von Oktober bis Februar, wenn der Saft ruht.','Trockene Ruten mit Rinde brauchen 7 bis 10 Tage im Wasser.','Jeder Baum treibt neu aus, wenn man sauber und knapp über dem Kopf schneidet.']},
-  hobel:{g:'vorrat',n:'Krauthobel',img:null,icon:'hobelBild',ob:1,ort:'vorrat',w:45,p:10,t:24,mat:{bretter:2,klinge:1},wz:['Säge','Stechbeitel','Schrauben und Schraubendreher','Schleifpapier'],falsch:['Spanplatte','Lack'],
+  hobel:{g:'vorrat',n:'Krauthobel',img:'krauthobel',ob:1,ort:'vorrat',w:45,p:10,t:24,mat:{bretter:2,klinge:1},wz:['Säge','Stechbeitel','Schrauben und Schraubendreher','Schleifpapier'],falsch:['Spanplatte','Lack'],
     nutz:'Der Kohl wird fein und gleichmäßig. Jeder Topf Sauerkraut gibt eine Portion mehr.',
     s:['Ein Brett aus Buche glatt schleifen','In die Mitte eine schräge Öffnung sägen','Die Klinge schräg einsetzen, sodass ein schmaler Spalt bleibt','Die Klinge festschrauben','Zwei Leisten als Führung aufschrauben','Einen Halter für den Kohlkopf bauen'],
     merk:['Der Halter schützt die Finger, gerade beim letzten Rest.','Je schmaler der Spalt, desto feiner das Kraut.','Nach dem Hobeln trocken wischen, sonst rostet die Klinge und das Holz quillt.']},
-  stampfer:{g:'vorrat',n:'Krautstampfer',img:null,icon:'stampferBild',ob:1,ort:'vorrat',w:30,p:8,t:14,mat:{rundholz:1},wz:['Säge','Schnitzmesser','Raspel','Schleifpapier'],falsch:['Lack','Leim'],
+  stampfer:{g:'vorrat',n:'Krautstampfer',img:'krautstampfer',ob:1,ort:'vorrat',w:30,p:8,t:14,mat:{rundholz:1},wz:['Säge','Schnitzmesser','Raspel','Schleifpapier'],falsch:['Lack','Leim'],
     nutz:'Der Saft steht sicher. Ein Fehler beim Ansetzen kostet keine Portion.',
     s:['Ein trockenes Stück Buche aussuchen','Auf 40 cm absägen','Kopf und Griff anzeichnen','Den Griff dünner schnitzen','Alles mit Raspel und Schleifpapier glätten','Mit heißem Wasser abspülen und gut trocknen lassen'],
     merk:['Buche ist hart und gibt keinen Geschmack ab.','Ohne Lack, denn der Kopf steht im Kraut.','Gestampft wird, bis der Saft über dem Kraut steht.']},
@@ -5159,7 +5159,7 @@ const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
 const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
 // Zu diesem Schritt gibt es (noch) kein passendes Bild
-const SCHRITT_FEHLT=['futter_1','futter_2','futter_3','futter_4','insekt_5'];
+const SCHRITT_FEHLT=['futter_1','futter_2','futter_3','futter_4'];
 const schrittBild=(k,i,ersatz)=>i<0||PLAN[k].ob||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;
