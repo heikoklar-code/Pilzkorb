@@ -27,13 +27,15 @@ button:disabled{opacity:.35;cursor:default}
 .wahl button{border-radius:14px;width:150px;height:150px;padding:4px;display:grid;place-items:center}
 .wahl img{max-width:100%;max-height:100%}
 .wahl .folgt{border:0;font-size:12px}
+.lage{color:#6b4a28}
+.wahl.klein button{width:140px;height:140px;grid-template-rows:minmax(0,1fr) auto}.wahl.klein img{width:100%;height:100%;object-fit:contain;min-height:0}.wahl small{font-size:13px;line-height:1.15}
 .meldung{font-weight:800;color:#8a3f14}
 #karte{position:fixed;inset:8px;background:#fbf1dc;border:3px solid #c8632a;border-radius:18px;padding:10px 16px;display:none;flex-direction:column;gap:8px;z-index:2}
 #karte.auf{display:flex}
 .reihe{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:minmax(0,1fr);gap:8px}
 .reihe figure{display:flex;flex-direction:column;min-height:0;font-size:13px;text-align:center}
 .reihe .bild{flex:1}
-@media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:112px;height:112px}button{padding:5px 12px}main{gap:5px;padding:6px 12px;height:calc(100dvh - 8px)}}
+@media (max-height:400px){body{font-size:14px;padding:4px}h1{font-size:17px}.satz{font-size:16px}.kasten{font-size:12.5px}.wahl button{width:112px;height:112px}.wahl.klein button{width:118px;height:118px}.wahl small{font-size:11.5px}button{padding:5px 12px}main{gap:5px;padding:6px 12px;height:calc(100dvh - 8px)}}
 </style></head><body>
 <main><header><h1>/*NAME*/</h1><span class="punkte" id="ort"></span></header><div id="inhalt"></div><footer><button id="zurueck">← Zurück</button><button id="weiter" class="voll">Weiter →</button></footer></main>
 <div id="karte"></div>
@@ -52,7 +54,7 @@ function zeige(){
  if(p==='ziel'){ort='Das Ziel';label='Zuschauen →';h=bildtext(img('fertig','fertiges Gericht'),`<p class="satz">Das kochst du heute.</p><p class="oma">Deine Oma: „${D.oma}“</p><p class="kasten">${D.dauer}</p>`)}
  else if(p==='bereit'){ort='Bereitlegen';h=bildtext(img('bereit','alle Zutaten und Geräte auf dem Tisch'),`<p class="satz">Leg erst alles bereit.</p><p class="kasten"><b>Zutaten:</b> ${D.bereit.zutaten}</p><p class="kasten"><b>Geräte:</b> ${D.bereit.geraete}</p>`)}
  else if(p[0]==='s'){const i=+p[1],x=S[i];ort=`Zuschauen · Schritt ${i+1} von ${N}`;h=bildtext(x.b.map((b,j)=>img(b,x.was[j])).join(''),`<p class="satz">${x.t}</p><p class="kasten">👀 <b>Woran du es merkst:</b> ${x.m}</p><p class="oma">Deine Oma: „${x.w}“</p>${x.a?`<p class="kasten achtung"><b>Achtung:</b> ${x.a}</p>`:''}${x.hg&&D.handgriff?`<div><button id="griff">✋ So geht das ${D.handgriff.name}</button></div>`:''}`);if(i===N-1)label='Mitmachen →'}
- else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von ${FRAGEN.length}`;weiter=ok;h=`<p class="satz">${q.f}</p><br><div class="wahl">${q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${o.b?img(o.b,o.t):o.t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`;if(+p[1]===FRAGEN.length-1)label='Aus dem Kopf →'}
+ else if(p[0]==='m'&&p!=='merk'){const q=FRAGEN[+p[1]],ok=z.ok[p];ort=`Mitmachen · ${+p[1]+1} von ${FRAGEN.length}`;weiter=ok;const k=q.o.map((o,i)=>`<button data-m="${i}" class="${ok&&o.r?'voll':''}">${o.b?img(o.b,o.t)+(q.lage?`<small>${o.t}</small>`:''):o.t}</button>`).join('');h=q.lage?bildtext(img(q.lb,q.lage),`<p class="lage">${q.lage}</p><p class="satz">${q.f}</p><div class="wahl klein">${k}</div><p class="meldung">${z.msg}</p>`):`<p class="satz">${q.f}</p><br><div class="wahl">${k}</div><br><p class="meldung">${z.msg}</p>`;if(+p[1]===FRAGEN.length-1)label='Aus dem Kopf →'}
  else if(p==='zutaten'){ort='Aus dem Kopf · Zutaten';weiter=z.ok[p];h=`<p class="satz">Was gehört hinein? Tippe alles an.</p><br><div class="chips">${z.opts.map((t,i)=>`<button data-z="${i}" class="${z.sel[i]?'voll':''}">${t}</button>`).join('')}</div><br><div><button id="pruefen" class="voll">Fertig</button></div><p class="meldung">${z.msg}</p>`}
  else if(p==='folge'){ort='Aus dem Kopf · Reihenfolge';weiter=z.n===N;h=`<p class="satz">Tippe die Bilder in der richtigen Reihenfolge an.</p><br><div class="wahl">${z.ordnung.map(i=>`<button data-o="${i}" ${i<z.n?'disabled':''} aria-label="${S[i].t}">${img(S[i].b.at(-1),S[i].was.at(-1))}</button>`).join('')}</div><p class="meldung">${z.n?`${z.n}. ${S[z.n-1].t}`:''}</p><p class="meldung">${z.msg}</p>`}
  else if(p==='merk'){const ok=z.ok[p];ort='Aus dem Kopf · Merkzeichen';weiter=ok;h=`<p class="satz">${MF.f}</p><br><div class="chips">${z.merk.map(i=>`<button data-k="${i}" class="${ok&&!i?'voll':''}">${MF.o[i].t}</button>`).join('')}</div><br><p class="meldung">${z.msg}</p>`}

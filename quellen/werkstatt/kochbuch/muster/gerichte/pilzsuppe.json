@@ -92,7 +92,7 @@
  ],
  "fragen": [
   {
-   "f": "Die Pilze sind angebraten. Was kommt jetzt?",
+   "f": "Was kommt als Nächstes in den Topf?",
    "o": [
     {
      "b": "mehl",
@@ -100,13 +100,15 @@
      "r": 1
     },
     {
-     "t": "gleich servieren",
+     "t": "gleich auf den Teller",
      "n": "Die Pilze sind noch nicht durchgekocht."
     }
-   ]
+   ],
+   "lage": "Im Topf brutzeln Zwiebel und Pilze in der Butter. Daraus soll jetzt eine sämige Suppe werden.",
+   "lb": "anbraten"
   },
   {
-   "f": "Welche Suppe ist gelungen?",
+   "f": "Welche Suppe ist beim Angießen gelungen?",
    "o": [
     {
      "b": "klumpen",
@@ -118,10 +120,12 @@
      "t": "glatt gerührt",
      "r": 1
     }
-   ]
+   ],
+   "lage": "Das Mehl ist über den Pilzen verrührt. Nun kommt die Brühe dazu.",
+   "lb": "mehl"
   },
   {
-   "f": "Wie lange werden Wildpilze mindestens gegart?",
+   "f": "Wie lange müssen die Wildpilze mindestens kochen?",
    "o": [
     {
      "t": "2 Minuten",
@@ -135,7 +139,9 @@
      "t": "gar nicht, Sauerklee reicht",
      "n": "Rohe Wildpilze können krank machen."
     }
-   ]
+   ],
+   "lage": "Die Brühe ist eingerührt, jetzt köchelt die Suppe auf dem Herd.",
+   "lb": "aufgiessen"
   }
  ],
  "merkfrage": {
