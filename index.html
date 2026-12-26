@@ -235,7 +235,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 @media(prefers-reduced-motion:reduce){.spot .cv,.spot .it{transition:none}.spot.wig .cv,.smell,.fe,.spot .sf,.spot.slime::after{animation:none}}
 #fundC:has(.imk){width:min(100%,720px);font-size:14px;line-height:1.3}#fundC:has(.imk) .celeImg{flex:0 0 100px;width:100px;min-width:0;align-self:flex-start}.imk p{margin:4px 0}.imk .bauG .go{min-height:34px}.imk .nbG .go{padding:5px 12px;font-size:13px}.imk summary{margin:3px 0}.imk details:not([open]){display:inline-block;margin-right:14px}
 .bauG{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.go.bau{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.2}.go.bau span{font-size:12px;font-weight:600}.go.bau[disabled]{background:none;color:#7a6248;border:2px dashed #b9a07c;box-shadow:none}.bauS{margin:6px 0 0;padding-left:20px}#werkP{z-index:1380;padding:6px}#werkC{width:min(100%,800px);padding:10px 14px 52px}.wkopf{display:flex;align-items:center;gap:10px;margin-bottom:6px}.wkopf h2{flex:1;margin:0;font-size:20px}.wkopf span{font-weight:800;font-size:14px}.wkopf .go{min-height:36px;font-size:14px;padding:0 12px}#werkC h3{margin:10px 0 4px}.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}#werkC .wbp svg.wbi{display:block;margin:0 auto}.wzwei{display:flex;gap:12px;align-items:flex-start}.wzwei>div{flex:1;min-width:0}.wzwei>.wbild{flex:1.25}.plan{width:100%;height:auto;display:block;max-height:calc(100vh - 90px)}.wgross{width:100%;max-height:200px;object-fit:contain;display:block}.wmat{list-style:none;padding:0;margin:4px 0}.wmat li{margin:3px 0}.wmat li.da::before{content:'✓ ';color:#3f7a2a;font-weight:800}.wmat li.fehlt::before{content:'○ ';color:#b5521d;font-weight:800}.rs.hwknopf{color:#3a2410;background:#fbf0da;border-color:#8a5a32}.wbp.meister{box-shadow:0 0 0 3px #e0ac2a}.wbp em{font-style:normal;float:right}.hwm{background:#fff3c4;border-radius:10px;padding:6px 10px}.hwand{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}.hwand figure{margin:0;padding:8px;text-align:center;background:#f6ecca;border:4px solid #8a5a32;border-radius:8px}.hwand figure>*:first-child{width:70px;height:70px;object-fit:contain}.go.klein{min-height:30px;font-size:13px;padding:0 10px}#werkC .wiss li{margin:2px 0}@media(orientation:portrait){.wzwei{flex-direction:column}.wzwei>div{width:100%}}
-#book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;overflow:hidden;background:#3a2c1a}#hofP::before{content:'';position:absolute;inset:-40px;background:var(--hof) center/cover;filter:blur(22px) brightness(.5)}#hofP>svg{position:relative;width:100%;height:100%;display:block}.hz{cursor:pointer}body.hofon #msg{z-index:970;top:50px;bottom:auto}
+#book{z-index:1450}#hofP{display:none;position:absolute;inset:0;z-index:960;padding:0;overflow:hidden;background:#3a2c1a}#hofP::before{content:'';position:absolute;inset:-40px;background:var(--hof) center/cover;filter:blur(22px) brightness(.5)}#hofP>svg{position:relative;width:100%;height:100%;display:block}.hz{cursor:pointer}#hofP{touch-action:none}.hs .sl{opacity:0;transition:opacity .12s}.hs.da .sl,.hs:focus-visible .sl{opacity:1}.hs.da .pkt,.hs:focus-visible .pkt{transform:translate(var(--dx),-12px)}body.hofon #msg{z-index:970;top:50px;bottom:auto}
 #ortNav .rnav{z-index:890;pointer-events:none}#ortNav .neuBes{position:absolute;right:8px;top:46px;z-index:890;font-size:12px}@media(min-height:601px),(orientation:portrait){#ortNav .neuBes{top:52px}}#ortNav .rtab{pointer-events:auto}#scene~#ortNav{display:block}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
 @media(max-height:600px) and (orientation:landscape){body:not(:has(#scene[style*="block"])) header{top:auto;bottom:0;padding-left:54px}body:not(:has(#scene[style*="block"])) #bookBtn{display:none}#msg{bottom:48px}}
@@ -5038,7 +5038,10 @@ const imkNbAntwort=r=>{const n=nbSt();if(!n.imk||n.fertig)return;const S=imkSt()
   const F=frisch();if(!(F.honig>0))return;F.honig--;F.butter++;S.bl=st.lvl;nbHand().b++;n.fertig=true;save();hud();tune([523,659,784,1046]);
   zeig(`🤝 <b>Handschlag!</b> „So mag ich das, ${ANR()}. Honig gegen Butter.“ Du hast jetzt <b>Butter</b> zum Kochen.`,nbBild('🤝'),{btn:'Schön',zu:()=>showHof()})};
 const hofSvg=()=>{
-  const schild=(k,x,y,t)=>`<g class="hz" data-hof="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="${t}"><rect x="${-t.length*4.3-10}" y="-14" width="${t.length*8.6+20}" height="28" rx="14" fill="#fbf0da" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">${t}</text></g>`;
+  // Schilder sind verdeckt, bis man mit der Maus oder dem Finger darüberfährt; ein roter Punkt heißt: hier ist etwas zu tun.
+  // fest=true: an dieser Stelle zeigt das Bild nichts, darum bleibt das Schild sichtbar.
+  const zuTun=k=>k==='huehner'?st.hf!==st.lvl:k==='kompost'?st.kp!==st.lvl:k==='garten'?gartenWartet():k==='klopf'?true:!!RAUM[k]&&raumDot(k);
+  const schild=(k,x,y,t,fest)=>{const w=t.length*8.6+20;return `<g class="hz${fest?'':' hs'}" data-hof="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="${t}${zuTun(k)?', hier ist etwas zu tun':''}"><g class="sl"><rect x="${-w/2}" y="-14" width="${w}" height="28" rx="14" fill="#fbf0da" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">${t}</text></g>${zuTun(k)?`<circle class="pkt" r="7.5" fill="#d6332a" stroke="#fff" stroke-width="2.5" style="--dx:${w/2-4}px"/>`:''}</g>`};
   const fl=(k,x,y,w,h)=>`<rect class="hz" data-hof="${k}" x="${x}" y="${y}" width="${w}" height="${h}" fill="transparent"/>`,ok=k=>raumOk(k);
   let s=`<svg viewBox="0 0 844 390" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Der Wissenshof"><image href="${hofBild()}" width="844" height="390" preserveAspectRatio="none"/>`;
   // Klickflächen auf dem Hofbild
@@ -5046,9 +5049,9 @@ const hofSvg=()=>{
   s+=werkHof();
   const zg=nbHand();
   if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="592" y="218" width="74" height="74"/>`+schild('imker',629,298,'🐝 Bienen');
-  s+=schild('ziele',600,370,'🔑 Was öffnet sich?');
-  if(zg.g>=HANDN)s+=schild('garten',72,262,gartenWartet()?'❗ Mein Garten':'Mein Garten')+schild('gaertner',72,64,'Beim Gärtner');
-  if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin');
+  s+=schild('ziele',600,370,'🔑 Was öffnet sich?',true);
+  if(zg.g>=HANDN)s+=schild('garten',72,262,'Mein Garten',true)+schild('gaertner',72,64,'Beim Gärtner',true);
+  if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
   s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
@@ -5069,12 +5072,19 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filt
   if(Object.values(kniffe()).some(x=>x>0))L.push({ok:true,h:`<p>📒 <b>Nachbarschaftsheft</b><br><small>${['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>')}</small></p>`});
   zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
+// Schild zur Stelle unter Maus oder Finger zeigen
+const hofZeige=el=>{const h=$('hofP'),z=el&&el.closest&&el.closest('[data-hof]'),k=z&&z.dataset.hof;h.querySelectorAll('.hs').forEach(g=>g.classList.toggle('da',g.dataset.hof===k))};
+$('hofP').addEventListener('pointerover',e=>hofZeige(e.target));
+$('hofP').addEventListener('pointerleave',()=>hofZeige(null));
+$('hofP').addEventListener('touchmove',e=>{const t=e.touches[0];hofZeige(document.elementFromPoint(t.clientX,t.clientY))},{passive:true});
+$('hofP').addEventListener('touchend',()=>setTimeout(()=>hofZeige(null),900),{passive:true});
+const hofNeu=()=>{const h=$('hofP');if(h.style.display==='block')h.innerHTML=navHtml('hof')+hofSvg()};
 const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig();else if(k==='ziele')ziele()};
 const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
-  st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;st.hum=Math.min(6,(st.hum||0)+1);save();beep(330,.1);
+  st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;st.hum=Math.min(6,(st.hum||0)+1);save();hofNeu();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde: <b>+1 Schaufel Kompost</b> für deine Beete.`,S.wurm)};
 const huehner=()=>{if(st.hf===st.lvl){zeig(`Die Nester sind für diesen Monat leer. Du hast ${frisch().eier} ${frisch().eier===1?'Ei':'Eier'} und ${st.federn||0} Federn.`,bildS('huehner_eier'));return}
-  st.hf=st.lvl;const n=1+Math.floor(R()*3),e=eierMenge(mon());st.federn=(st.federn||0)+n;frisch().eier+=e+hwEier();save();beep(700,.1,'triangle');
+  st.hf=st.lvl;const n=1+Math.floor(R()*3),e=eierMenge(mon());st.federn=(st.federn||0)+n;frisch().eier+=e+hwEier();save();hofNeu();beep(700,.1,'triangle');
   zeig(`Du holst <b>${e+hwEier()} frische Eier</b> aus den Nestern. Du brauchst sie zum Kochen, übrige kannst du am Marktstand verkaufen.<br>Außerdem liegen da <b>+${n} ${n===1?'Feder':'Federn'}</b> von Opas Hühnern, zusammen hast du ${st.federn}. An der Werkbank wird etwas daraus.<br><small>Federn wilder Vögel bleiben im Wald liegen, sie darf man nicht sammeln.</small>`,bildS('huehner_eier'))};
 /*WERK-START*/
 // ---------- Opas Werkbank: Baupläne, Material, Bauen wie beim Kochen, Verkaufen ----------
