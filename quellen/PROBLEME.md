@@ -114,16 +114,9 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - b) Du nennst nach jedem Hochladen die Versionsnummer
 - Stand: erledigt
 
-### 14. Die Frage „Wer singt da in meinem Garten?“ kann noch nie kommen
-- Das merkst du: Die Nachbarn fragen nie nach einer Vogelstimme.
-- Ursache: Die Frage kommt ab 15 sicheren Stimmen. Am Gesang erkennen kann man im Spiel aber nur 12 Vögel.
-- Lösungen:
-  - a) Die Grenze auf 8 senken **(Empfehlung)**
-  - b) Weitere Vögel mit vorhandener Aufnahme ins Stimmen-Quiz im Wald aufnehmen (es liegen 26 Aufnahmen vor)
-  - c) So lassen, bis b) einmal gemacht ist
-- Stand: offen
-
 ## Erledigt
+
+- 14. Vogelfrage kam nie (nur 12 Stimmen): erledigt, jetzt 26 Vögel im Stimmen-Quiz (26.12.).
 
 - Spielstand ging beim Abgleich zwischen Geräten oder durch ein altes Fenster verloren (behoben, seit R55 online).
 - Pakete waren 60 MB groß (behoben: nur noch das Neue wird eingepackt).

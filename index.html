@@ -422,6 +422,7 @@ S.me='<svg viewBox="-5 0 76 100"><image href="img/motive/me.webp" x="-17" y="0" 
 'laub moos farn busch stumpf schnee'.split(' ').forEach(k=>S[k]=`<svg viewBox="0 0 80 80"><image href="img/motive/v_${k}.webp" width="80" height="80"/></svg>`);
 'buche eiche ahorn birke linde hainbuche esche eberesche fichte kiefer laerche tanne feldahorn wildapfel douglasie robinie stechpalme schwarzerle'.split(' ').forEach(k=>S['b_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/b_${k}.webp" width="80" height="80"/></svg>`);
 'kuckuck buchfink kohlmeise zilpzalp amsel rotkehlchen zaunkoenig ringeltaube eichelhaeher schwarzspecht waldkauz buntspecht'.split(' ').forEach(k=>S['v_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/vogel_${k}.webp" width="80" height="80"/></svg>`);
+["blaumeise", "tannenmeise", "haubenmeise", "kleiber", "goldhaehnchen", "gimpel", "kolkrabe", "sperber", "singdrossel", "star", "elster", "gruenspecht", "maeusebussard", "rotmilan"].forEach(k=>S['v_'+k]=`<svg viewBox="0 0 80 80"><image href="img/motive/${k==='star'||k==='elster'?'vogel_'+k:k}.webp" width="80" height="80"/></svg>`);
 S.lady='<svg viewBox="0 0 100 100"><image href="img/motive/lady.webp" width="100" height="100"/></svg>';
 const SP={
  stein:{n:'Steinpilz',p:3,s:[3,0],f:'Steinpilze haben unter dem Hut weiße bis gelbliche Röhren, wie ein feiner Schwamm, und ein helles Netz am Stiel.'},
@@ -593,8 +594,25 @@ const BV={
  eichelhaeher:{n:'Eichelhäher',s:[0,1,2,3],f:'Der Eichelhäher rätscht laut und warnt so den ganzen Wald. Er versteckt Eicheln als Vorrat.',w:['Etwa 34 cm groß, mit leuchtend blau gestreiften Flügelfedern.', 'Frisst Eicheln, Bucheckern, Nüsse und Insekten.', 'Er versteckt im Herbst Tausende Eicheln. Die vergessenen wachsen zu neuen Eichen heran.']},
  schwarzspecht:{n:'Schwarzspecht',s:[0,1,2,3],f:'Der Schwarzspecht ist unser größter Specht. Er ruft „krrü krrü“ und trägt eine rote Kappe.',w:['Etwa 45 cm groß, ganz schwarz mit roter Kappe.', 'Frisst vor allem Ameisen und Käferlarven aus dem Holz.', 'Seine großen Baumhöhlen ziehen später Eulen, Tauben und Fledermäuse ein.']},
  waldkauz:{n:'Waldkauz',s:[0,1,2,3],f:'Der Waldkauz ruft nachts „huu … hu-huhuu“.',w:['Etwa 40 cm groß, mit großem rundem Kopf und dunklen Augen.', 'Frisst vor allem Mäuse, die er nachts fängt.', 'Dank weicher Federn fliegt er fast lautlos. Den Kopf kann er weit nach hinten drehen.']},
- buntspecht:{n:'Buntspecht',s:[0,1,2,3],f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.',w:['Etwa 23 cm groß, schwarz-weiß mit roten Federn unter dem Schwanz.', 'Frisst Insekten aus dem Holz, im Winter Samen aus Zapfen.', 'Er klemmt Zapfen in Spalten und hackt sie dort auf. So eine Stelle heißt Spechtschmiede.']}
+ buntspecht:{n:'Buntspecht',s:[0,1,2,3],f:'Der Buntspecht trommelt mit dem Schnabel kurze, schnelle Wirbel an hohle Stämme.',w:['Etwa 23 cm groß, schwarz-weiß mit roten Federn unter dem Schwanz.', 'Frisst Insekten aus dem Holz, im Winter Samen aus Zapfen.', 'Er klemmt Zapfen in Spalten und hackt sie dort auf. So eine Stelle heißt Spechtschmiede.']},
+ blaumeise:{n:"Blaumeise",s:[0, 1, 2, 3],f:"Die Blaumeise beginnt mit hohem „tii-tii“ und endet mit einem Triller.",w:["Blaue Kappe und gelbe Brust: unsere einzige blaue Meise.", "Sie ist sehr klein und klettert oft kopfüber an dünnen Zweigen.", "Sie brütet in Baumhöhlen und Nistkästen."]},
+ tannenmeise:{n:"Tannenmeise",s:[0, 1, 2, 3],f:"Die Tannenmeise singt heller, sanfter und schneller als die Kohlmeise.",w:["Die kleinste unserer Meisen, mit weißem Fleck im Nacken.", "Sie lebt vor allem im Nadelwald.", "Für den Winter versteckt sie Samen."]},
+ haubenmeise:{n:"Haubenmeise",s:[0, 1, 2, 3],f:"Die Haubenmeise ruft rollend „dürr-dürr“. Oft hört man sie, bevor man sie sieht.",w:["Ihr Zeichen ist die spitze, schwarz-weiße Haube.", "Sie lebt fast nur im Nadelwald.", "Ihre Höhle hackt sie oft selbst in morsches Holz."]},
+ kleiber:{n:"Kleiber",s:[0, 1, 2, 3],f:"Der Kleiber ruft laut „twett twett“, oft zwei- oder dreimal hintereinander.",w:["Er kann kopfüber den Stamm hinunterlaufen.", "Zu große Höhleneingänge klebt er mit Lehm kleiner. Daher sein Name.", "Nüsse klemmt er in Ritzen und hackt sie dort auf."]},
+ goldhaehnchen:{n:"Wintergoldhähnchen",s:[0, 1, 2, 3],f:"Das Wintergoldhähnchen ruft sehr hoch und fein „sri-sri-sri“.",w:["Unser kleinster Vogel, leichter als eine 2-Euro-Münze.", "Auf dem Kopf trägt es einen gelben Streifen.", "Es lebt am liebsten in Fichten."]},
+ gimpel:{n:"Gimpel",s:[0, 1, 2, 3],f:"Der Gimpel ruft weich und pfeifend „düüh“.",w:["Das Männchen hat eine leuchtend rote Brust.", "Er heißt auch Dompfaff.", "Er frisst gern Knospen und Samen."]},
+ kolkrabe:{n:"Kolkrabe",s:[0, 1, 2, 3],f:"Der Kolkrabe ruft tief und rau „korrp“ oder „klong“.",w:["Unser größter Rabenvogel, so groß wie ein Mäusebussard.", "Er ist schwarz mit blauem Glanz und keilförmigem Schwanz.", "Paare bleiben oft ein Leben lang zusammen."]},
+ sperber:{n:"Sperber",s:[0, 1, 2, 3],f:"Der Sperber ruft in einer schnellen, keckernden Reihe „kek-kek-kek“.",w:["Ein kleiner Greifvogel, der Singvögel jagt.", "Er fliegt blitzschnell durch Hecken und Gärten.", "Er ist streng geschützt."]},
+ singdrossel:{n:"Singdrossel",s:[2, 3, 0],f:"Die Singdrossel singt laut und wiederholt jedes Motiv zwei- bis viermal.",w:["Braun, mit dunklen Pfeilflecken auf der hellen Brust.", "Sie knackt Schneckenhäuser auf einem Stein, der Drosselschmiede.", "Im März kommt sie aus dem Süden zurück."]},
+ star:{n:"Star",s:[2, 3, 0],f:"Der Star pfeift, schnalzt und knarrt und ahmt andere Stimmen nach.",w:["Schwarz glänzend, im Winter mit vielen hellen Punkten.", "Im Herbst sammeln sich Stare in großen Schwärmen.", "Er brütet in Höhlen und Nistkästen."]},
+ elster:{n:"Elster",s:[0, 1, 2, 3],f:"Die Elster schackert laut und hart.",w:["Schwarz-weiß mit sehr langem Schwanz.", "Ihr Nest aus Zweigen hat oft ein Dach.", "Sie rottet die Singvögel nicht aus."]},
+ gruenspecht:{n:"Grünspecht",s:[0, 1, 2, 3],f:"Der Grünspecht lacht laut „klü-klü-klü“.",w:["Grün mit roter Kappe.", "Er sucht am Boden nach Ameisen.", "Mit seiner langen, klebrigen Zunge holt er sie aus den Gängen."]},
+ maeusebussard:{n:"Mäusebussard",s:[0, 1, 2, 3],f:"Der Mäusebussard ruft fallend „hiäääh“, fast wie eine Katze.",w:["Unser häufigster großer Greifvogel.", "Er kreist oft lange hoch am Himmel.", "Er frisst vor allem Mäuse."]},
+ rotmilan:{n:"Rotmilan",s:[2, 3, 0],f:"Der Rotmilan pfeift hoch und gezogen, oft mit kurzen Trillern dahinter.",w:["Du erkennst ihn am tief gegabelten Schwanz.", "Er segelt niedrig über Feldern und Wiesen.", "Mehr als die Hälfte aller Rotmilane der Welt brütet in Deutschland."]}
 };
+// Neue Stimmen: diese nur auf der Wiese, die anderen neuen nur im Wald (die ersten 12 an beiden Orten)
+const VWIESE=['star','elster','gruenspecht','maeusebussard','rotmilan'],VWALD=['blaumeise','tannenmeise','haubenmeise','kleiber','goldhaehnchen','gimpel','kolkrabe','sperber','singdrossel'];
+const vOrt=k=>st.ort==='wiese'?!VWALD.includes(k):!VWIESE.includes(k);
 const bImg=k=>S[BV[k].img||'v_'+k];
 const FERN=5;
 const HSTAGES=[
@@ -831,7 +849,7 @@ const genMap=()=>{useMap(mon());
     p.spots=items.map((it,j)=>{const v=SP[it];let cv=p.cov[j];if(se===1&&(cv==='laub'||cv==='farn'))cv='schnee';
       const bare=it==='trueffel'?false:v&&v.h?!!v.vis:v&&v.tree?R()<.5:isM(it)?R()<(STATT.includes(it)?.35:.2):it==='flieg'?R()<.6:false;
       return{it,cv:bare?null:cv,peek:!bare&&isM(it)&&it!=='trueffel'&&(R()<peekP||v.tree&&fl('hoernchen')||fl('specht')&&(p.t==='totholz'||p.t==='stumpf')||fl('hase')&&p.t==='lichtung'||fl('blindschl')&&cv==='moos'&&R()<.6||fl('kroete')&&(p.t==='bach'||p.t==='farn')&&R()<.6||fl('ameise')&&(p.t==='fichten'||p.t==='kiefer')&&R()<.6)?1:0,open:0,e:leerFund(bare?'gras':cv,p.t),leaf:!it&&(cv==='laub'||cv==='schnee')&&!bare&&R()<.3?rnd(Object.keys(BAUM).filter(b=>BAUM[b].p.includes(p.t)&&PK.has(b)))||null:null}})});
-  const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se)&&poiK().has(k))).slice(0,3),birds=[];
+  const bk=shuffle(Object.keys(BV).filter(k=>BV[k].s.includes(se)&&poiK().has(k)&&vOrt(k))).slice(0,3),birds=[];
   for(const k of bk){let q,tr=0;do{q={x:.06+R()*.88,y:.1+R()*.82};tr++}while(tr<200&&places.some(o=>dist(o,q)<.11));birds.push({k,x:q.x,y:q.y,done:0})}
   const trees=[];
   // Weg
@@ -1435,17 +1453,49 @@ const reif=b=>!!b&&b.m+b.d<=st.lvl;
 const pflegeJetzt=()=>{const G=gart(),m=mon();if(G.pm===st.lvl||!beete().some(b=>b&&!reif(b)))return null;
   if(m===7&&G.pj%2)return 'hacken';if(m===6&&G.pj%2)return 'mulchen';return PFM[m]||null};
 const keimJetzt=()=>mon()<=2&&gart().keim!==Math.floor((8+st.lvl)/12);
-const gartenWartet=()=>nbHand().g>=HANDN&&(beete().some(reif)||!!pflegeJetzt()||keimJetzt()||lehreBereit());
+const gartenWartet=()=>nbHand().g>=HANDN&&(beete().some(reif)||pestOffen()>=0||!!pflegeJetzt()||keimJetzt()||lehreBereit());
 let gFrage=null,gWahl=null;
 const gKnopf=(a,t,alt)=>`<button class="go${alt?' alt':''}" type="button" data-g="${a}">${t}</button>`;
 const gBild=P=>P.img?`<img src="img/motive/${P.img}.webp" alt="" onerror="this.outerHTML='<i>${P.ic}</i>'">`:`<i>${P.ic}</i>`;
-const gartenZeig=msg=>{if(nbHand().g<HANDN)return;const B=beete(),G=gart(),m=mon(),geht=Object.keys(BEET).filter(k=>BEET[k].saen[m]!=null),frei=B.indexOf(null),pf=pflegeJetzt();
+const gartenZeig=msg=>{if(nbHand().g<HANDN)return;pestNeu();const pi=pestOffen(),B=beete(),G=gart(),m=mon(),geht=Object.keys(BEET).filter(k=>BEET[k].saen[m]!=null),frei=B.indexOf(null),pf=pflegeJetzt();
   gWahl=null;
   const beetHtml=B.map((b,i)=>{if(!b)return `<span class="beet leer">Beet ${i+1}<br>leer</span>`;const P=BEET[b.p],r=b.m+b.d-st.lvl;
     return r>0?`<span class="beet">${gBild(P)}<b>${P.n}</b>noch ${r} ${r===1?'Monat':'Monate'}</span>`:`<button class="beet reif" type="button" data-ernte="${i}">${gBild(P)}<b>${P.n}</b>ernten</button>`}).join('');
-  const tun=(pf?gKnopf('pflege',`${PFLEGE[pf].ic} Im Beet ist etwas zu tun`):'')+(keimJetzt()?gKnopf('keim','🫙 Altes Saatgut prüfen'):'')+gKnopf('buch','📖 Gartenbuch',1);
+  const tun=(pi>=0?`<button class="go" type="button" data-h="pest">${PEST[B[pi].pest.k][0]} ${PEST[B[pi].pest.k][1]} in Beet ${pi+1}</button>`:'')+(helfPlatz()?`<button class="go alt" type="button" data-h="zeig">🐦 Gartenhelfer</button>`:'')+(pf?gKnopf('pflege',`${PFLEGE[pf].ic} Im Beet ist etwas zu tun`):'')+(keimJetzt()?gKnopf('keim','🫙 Altes Saatgut prüfen'):'')+gKnopf('buch','📖 Gartenbuch',1);
   zeig(`<b>Dein Garten im ${MON[m]}.</b> Saatgut: ${st.saat} · Kompost: ${st.hum}${msg?`<br><i>${msg}</i>`:''}<div class="gBeete">${beetHtml}</div><div class="nbG">${tun}<button class="go${lehreBereit()?'':' alt'}" type="button" data-l="zeig">🎓 Lehre beim Gärtner</button><button class="go alt" type="button" data-owiese="1">🌳 Streuobstwiese</button></div>`+
     (frei<0?'<small>Alle Beete sind belegt.</small>':!geht.length?`<small>Im ${MON[m]} ruht der Garten. Säen kannst du wieder später im Jahr.</small>`:st.saat<1?'<small>Du hast kein Saatgut mehr. Der Gärtner bringt welches mit, wenn du ihm hilfst.</small>':`<small>Das kannst du jetzt säen oder pflanzen:</small><div class="nbG">${geht.map(k=>`<button class="go alt" type="button" data-saen="${k}">${BEET[k].ic} ${BEET[k].n}</button>`).join('')}</div>`),nbBild('🌱'),{btn:'Zurück',zu:()=>showHof(),bg:'garten_eigen'})};
+// Vögel als Gartenhelfer: nur sicher bekannte Stimmen. Ab 5 sicheren Stimmen einer, ab 10 zwei, ab 20 drei.
+const HELF_AB=[5,10,20];
+const HELF={
+  kohlmeise:{was:'ein Nistkasten mit 32 mm Flugloch',tut:'holt Raupen und Blattläuse',gegen:['raupen','laeuse'],geht:()=>(st.hofbau||{}).nist,fehlt:'Bau zuerst den Nistkasten in Opas Werkstatt.'},
+  blaumeise:{was:'ein Nistkasten mit 26 bis 28 mm Flugloch',tut:'holt kleine Insekten und Larven',gegen:['laeuse'],geht:()=>(st.hofbau||{}).nist,fehlt:'Bau zuerst den Nistkasten in Opas Werkstatt.'},
+  singdrossel:{was:'dichte Nadelgehölze zum Brüten und ein flacher Stein',tut:'knackt Gehäuseschnecken am Stein, der Drosselschmiede',gegen:['schnecken']},
+  rotkehlchen:{was:'eine dichte Hecke oder Efeu an der Mauer',tut:'frisst Insekten, Würmer und Schnecken am Boden',gegen:['schnecken','kaefer']},
+  zaunkoenig:{was:'ein Reisighaufen (3 Bündel Reisig)',tut:'sucht Spinnen, Käfer und Asseln',gegen:['kaefer'],reisig:3,geht:()=>matDa('reisig')>=3,fehlt:'Dafür brauchst du 3 Bündel Reisig aus dem Wald.'}};
+const PEST={raupen:['🐛','Raupen'],laeuse:['🪲','Blattläuse'],schnecken:['🐌','Gehäuseschnecken'],kaefer:['🪳','Käfer und Asseln']};
+const sicherN=()=>Object.keys(st.ohr||{}).filter(k=>ohrSicher(k)&&BV[k]).length;
+const helfPlatz=()=>{const n=sicherN();return HELF_AB.filter(x=>n>=x).length};
+const helfer=()=>{const G=gart();return G.helfer=G.helfer||[]};
+const helferGegen=k=>helfer().find(v=>HELF[v].gegen.includes(k));
+// Höchstens ein neuer Schädling je Monat, in etwa jedem dritten Monat, erst mit Platz für Helfer
+const pestNeu=()=>{const G=gart();if(!helfPlatz()||G.sm===st.lvl)return;G.sm=st.lvl;const L=beete().filter(b=>b&&!reif(b)&&!b.pest);if(L.length&&Math.random()<.35){rnd(L).pest={k:rnd(Object.keys(PEST))}}save()};
+const pestOffen=()=>beete().findIndex(b=>b&&b.pest&&!b.pest.g);
+const hOpt={btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'};
+let hFr=null;
+const pestFrage=()=>{const i=pestOffen();if(i<0)return;const k=beete()[i].pest.k,richtig=rnd(Object.keys(HELF).filter(v=>HELF[v].gegen.includes(k)));
+  hFr={i,o:shuffle([richtig,...shuffle(Object.keys(HELF).filter(v=>!HELF[v].gegen.includes(k))).slice(0,2)])};
+  zeig(`${PEST[k][0]} <b>${PEST[k][1]} in Beet ${i+1}!</b><br>Der Gärtner fragt: „Welcher Vogel hilft dagegen?“<div class="nbG">${hFr.o.map(v=>`<button class="go alt" type="button" data-h="a-${v}">${BV[v].n}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),hOpt)};
+const pestAntwort=v=>{if(!hFr)return;const b=beete()[hFr.i],k=b&&b.pest&&b.pest.k;hFr=null;if(!k)return;const ok=HELF[v].gegen.includes(k),wer=helferGegen(k);b.pest.g=1;if(wer)delete b.pest;save();
+  if(ok)tune([880,1100,1320]);else beep(260,.25,'square',200);
+  const wahr=Object.keys(HELF).filter(x=>HELF[x].gegen.includes(k)).map(x=>BV[x].n).join(' oder ');
+  zeig((ok?'<b>Richtig.</b> ':`<b>Nicht ganz.</b> Dagegen hilft: ${wahr}. `)+(wer?`Dein Helfer ist schon da: <b>${BV[wer].n}</b> kümmert sich darum.`:`Bei dir wohnt noch kein passender Helfer. Die Ernte aus diesem Beet wird etwas kleiner.`),nbBild(wer?'🐦':'🧑‍🌾'),hOpt)};
+const helfZeig=msg=>{const H=helfer(),frei=helfPlatz()-H.length,sicher=Object.keys(HELF).filter(v=>ohrSicher(v));
+  zeig(`<b>Deine Gartenhelfer</b> · ${H.length} von ${helfPlatz()}${msg?`<br><i>${msg}</i>`:''}<div class="gBuch">${Object.entries(HELF).map(([v,h])=>{const da=H.includes(v),kenn=sicher.includes(v);
+    return `<p><b>${BV[v].n}</b>${da?' · wohnt bei dir':''}<br><small>${h.tut}. Dafür: ${h.was}.</small><br>`+(da?`<button class="go alt" type="button" data-h="weg-${v}">Weiterziehen lassen</button>`:!kenn?'<small>Erst wenn du die Stimme sicher kennst.</small>':h.geht&&!h.geht()?`<small>${h.fehlt}</small>`:frei>0?`<button class="go" type="button" data-h="neu-${v}">Ansiedeln</button>`:'<small>Kein Platz frei.</small>')+'</p>'}).join('')}</div>`,nbBild('🐦'),hOpt)};
+const helfNeu=v=>{const h=HELF[v],H=helfer();if(!h||H.includes(v)||H.length>=helfPlatz()||!ohrSicher(v)||(h.geht&&!h.geht()))return;if(h.reisig)matSt().reisig-=h.reisig;H.push(v);
+  beete().forEach(b=>{if(b&&b.pest&&h.gegen.includes(b.pest.k))delete b.pest});save();tune([523,659,784]);helfZeig(`${BV[v].n} zieht ein.`)};
+$('fundP').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;const [a,v]=b.dataset.h.split('-');
+  if(a==='zeig')helfZeig();else if(a==='pest')pestFrage();else if(a==='a')pestAntwort(v);else if(a==='neu')helfNeu(v);else if(a==='weg'){const H=helfer(),i=H.indexOf(v);if(i>=0){H.splice(i,1);save();helfZeig()}}});
 // Säen: erst Beet wählen (Fruchtfolge), bei Möhren auch die Markiersaat
 const saen=k=>{const B=beete(),G=gart(),P=BEET[k],d=P.saen[mon()];if(d==null||!(st.saat>0))return;const frei=B.map((x,i)=>i).filter(i=>!B[i]);if(!frei.length)return;
   if(frei.length===1&&k!=='moehre')return setzen(k,frei[0],false);
@@ -1466,11 +1516,12 @@ const ernten=(i,saatgut)=>{const B=beete(),G=gart(),b=B[i];if(!b||!reif(b))retur
   if(P.fam==='Hülsenfrüchtler'&&saatgut==null){zeig(`<b>Die ${P.n} sind reif.</b><br>Willst du Saatgut gewinnen? Dafür bleiben ein paar Hülsen hängen, bis sie braun sind und rascheln.<div class="nbG">${gKnopf('ernt-'+i+'-0','Alles ernten')}${gKnopf('ernt-'+i+'-1','Ein paar Hülsen ausreifen lassen',1)}</div><small>Das klappt nur mit samenfesten Sorten, nicht mit „F1“.</small>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'});return}
   const extra=[];let menge=P.viel||1;
   if(b.hum){menge++;extra.push('Kompost')}if(b.pf){menge++;extra.push('gute Pflege')}if(b.gut){menge++;extra.push('Fruchtfolge')}
-  if(b.mued)menge=Math.max(1,menge-1);if(saatgut){menge=Math.max(1,menge-1);st.saat++;lehreSaat(b.p)}
+  if(b.mued)menge=Math.max(1,menge-1);
+  let tier='';if(b.pest){const w=helferGegen(b.pest.k);if(w)tier=` <small>${BV[w].n} hat die ${PEST[b.pest.k][1]} geholt.</small>`;else{menge=Math.max(1,menge-1);tier=` <small>Die ${PEST[b.pest.k][1]} haben mitgegessen.</small>`}}if(saatgut){menge=Math.max(1,menge-1);st.saat++;lehreSaat(b.p)}
   const pkt=3+extra.length+(st.hofbau&&st.hofbau.igel?2:0);
   lehreErnte(b);B[i]=null;G.vor[i]=b.p;G.n[b.p]=(G.n[b.p]||0)+1;st.score+=pkt;frisch()[P.frisch]+=menge;if(b.mk)frisch().radieschen+=1;save();hud();tune([523,659,784]);
   const o=shuffle(P.q[1].map((t,j)=>[t,j===0]));gFrage={o,p:b.p,art:'ernte'};
-  zeig(`${P.ic} <b>${P.n} geerntet: Ertrag ${menge}, +${pkt} Punkte.</b>${extra.length?` <small>Mehr Ertrag durch ${extra.join(' und ')}.</small>`:''}${b.mk?' <small>Dazu Radieschen aus der Markierung.</small>':''}${saatgut?' <small>+1 Tütchen eigenes Saatgut.</small>':''}<br>Der Gärtner schaut über den Zaun: „Zeig mal, was aus deinem Beet geworden ist! ${P.q[0]}“<div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
+  zeig(`${P.ic} <b>${P.n} geerntet: Ertrag ${menge}, +${pkt} Punkte.</b>${extra.length?` <small>Mehr Ertrag durch ${extra.join(' und ')}.</small>`:''}${tier}${b.mk?' <small>Dazu Radieschen aus der Markierung.</small>':''}${saatgut?' <small>+1 Tütchen eigenes Saatgut.</small>':''}<br>Der Gärtner schaut über den Zaun: „Zeig mal, was aus deinem Beet geworden ist! ${P.q[0]}“<div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 const gPflege=()=>{const k=pflegeJetzt();if(!k)return;const P=PFLEGE[k],o=shuffle(P.a.map((t,j)=>[t,j===0]));gFrage={o,p:k,art:'pflege'};
   zeig(`${P.ic} <b>${P.t}</b><div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 const gKeim=()=>{if(!keimJetzt())return;const o=shuffle([['Ein paar Samen auf feuchtes Küchenpapier legen, warm stellen und zählen, was keimt',true],['Sie eine Nacht ins Eisfach legen',false],['Nur ansehen, braune Samen sind gut',false]]);gFrage={o,p:'keim',art:'keim'};
@@ -1781,9 +1832,13 @@ const gastSt=()=>{if(!st.gast||st.gast.lvl!==st.lvl){const all=BUCH.kb.st.slice(
 const gastPreis=(k,wunsch)=>{const x=bRec('kb',k),kauf=Object.entries(x.w).reduce((a,[w,c])=>a+c*bCost(w),0)+bMarkt(x),p=Math.round(GPREIS[kbStufe(k)-1]*(wunsch?1.5:1));return (kauf?Math.min(p,kauf):p)+(own('topf')?2:0)};
 const gastDa=()=>Object.keys(lager()).filter(i=>i.startsWith('kb:')&&lager()[i]>0).map(i=>i.slice(3));
 const servieren=(i,k)=>{const g=gastSt(),L=lager();if(g.d[i]||g.d.some(d=>d&&d.k===k)||!(L['kb:'+k]>0))return;const t=gastPreis(k,k===g.w[i]);L['kb:'+k]--;g.d[i]={k,t};st.taler=(st.taler||0)+t;save();hud();tune([660,880,1100]);renderHut()};
+// Vogelführung: ab 25 sicheren Stimmen einmal im Monat, bringt Taler, kein Wissen
+const VF_AB=25,VF_TALER=15;
+const fuehren=()=>{if(sicherN()<VF_AB||st.vf===st.lvl)return;st.vf=st.lvl;st.taler=(st.taler||0)+VF_TALER;save();hud();tune([880,1100,1320]);renderHut()};
+const vfHtml=()=>sicherN()<VF_AB?'':`<div class="gtisch"><div class="gg" aria-hidden="true">🐦</div><div class="gi"><b>Vogelführung am Morgen</b>`+(st.vf===st.lvl?`<span>Deine Gäste haben gestaunt, wie du jede Stimme erkennst, und ${VF_TALER} Taler dagelassen. Im nächsten Monat führst du wieder.</span>`:`<span>Deine Gäste möchten mit dir in den Wald und die Vogelstimmen kennenlernen.</span><button class="go" type="button" data-vf="1">Führung machen: ${VF_TALER} Taler</button>`)+'</div></div>';
 const gastHtml=()=>{const g=gastSt(),L=gastDa(),frei=L.filter(k=>!g.d.some(d=>d&&d.k===k)),knopf=(i,k,alt)=>`<button class="go${alt?' alt':''}" type="button" data-serv="${i}:${k}">${bRec('kb',k).n}: ${gastPreis(k,k===g.w[i])} Taler</button>`;
   return `<div class="lgrp gast"><p class="hint">Hier essen deine Gäste. Wer sein Wunschgericht bekommt, zahlt meist mehr. Jedes Gericht kommt nur einmal auf den Tisch. Im nächsten Monat kommen neue Wünsche. Du hast <b>${st.taler||0} Taler</b>.</p>`+
-  (L.length?'':'<p>Dein Lager ist noch leer. Koch zuerst etwas in der Küche.</p>')+
+  (L.length?'':'<p>Dein Lager ist noch leer. Koch zuerst etwas in der Küche.</p>')+vfHtml()+
   GAST.map(([n,ic],i)=>{const d=g.d[i],w=bRec('kb',g.w[i]),andere=frei.filter(k=>k!==g.w[i]);
     return `<div class="gtisch"><div class="gg" aria-hidden="true"><img src="img/motive/${NBI[ic]}.webp" alt=""></div><div class="gi"><b>${n}</b>`+(d?`<span>Hat ${bRec('kb',d.k).n} gegessen und ${d.t} Taler dagelassen. ${d.k===g.w[i]?'Genau das Richtige!':'Danke, das war gut.'}</span>`:
       `<span>Wünscht sich: <b>${w.n}</b>${frei.includes(g.w[i])?'':' (hast du gerade nicht)'}</span>`+(frei.includes(g.w[i])?knopf(i,g.w[i]):'')+(andere.length?`<details><summary>Etwas anderes servieren</summary>${andere.map(k=>knopf(i,k,1)).join('')}</details>`:''))+
@@ -2669,7 +2724,7 @@ const renderQuiz=()=>{const q=qz,bird=q.t==='bird',nm=bird?BV:BAUM,img=bird?bImg
   $('quizC').innerHTML=h.replace('<div class="qimg">','<div class="qwrap"><div class="qimg">')+'</div></div>'};
 const answer=k=>{const q=qz,bird=q.t==='bird',ok=k===q.k;
   if(bird){const b=st.map.birds[q.i];b.done=1;const v=BV[q.k];
-    if(ok){const pts=q.seen?1:3,neu=!st.birds[q.k];st.birds[q.k]=(st.birds[q.k]||0)+1;let sicher='';if(!q.seen){st.ohr=st.ohr||{};st.ohr[q.k]=(st.ohr[q.k]||0)+1;if(st.ohr[q.k]===OHR){st.know+=3;sicher=' <b>Diese Stimme kennst du jetzt sicher! +3 Wissen.</b>'}}st.score+=pts;st.know+=1+(fl('langohr')>=2?1:0);tune([880,1100,1320]);
+    if(ok){const pts=q.seen?1:3,neu=!st.birds[q.k];st.birds[q.k]=(st.birds[q.k]||0)+1;let sicher='';if(!q.seen){st.ohr=st.ohr||{};st.ohr[q.k]=(st.ohr[q.k]||0)+1;if(st.ohr[q.k]===OHR){sicher=' <b>Diese Stimme kennst du jetzt sicher!</b>'}}st.score+=pts;st.know+=1+(fl('langohr')>=2?1:0);tune([880,1100,1320]);
       const nf=Object.keys(st.birds).filter(x=>st.birds[x]>0).length;
       q.res=`Richtig: <b>${v.n}</b>! ${v.f} +${pts} Punkte, +1 Wissen.${neu?' <b>Neu im Vogelbuch!</b>':''}${neu&&nf===FERN?' <b>Du kennst jetzt '+FERN+' Vögel und bekommst ein Fernglas!</b> Auf der Karte siehst du jetzt Pfoten, wo sich Tiere verstecken.':''}`+sicher}
     else{beep(260,.25,'square',200);q.res=`Leider nicht. Das war: <b>${v.n}</b>. ${v.f}`}}
@@ -3031,6 +3086,7 @@ $('hutC').addEventListener('click',e=>{
   if(e.target.closest('[data-teilen]')){teilOpen();return}
   const eb=e.target.closest('[data-erz]');if(eb){if(eb.dataset.erz==='new'&&erzNew())erzTake();else{const A=erzAll(),x=A[Math.max(0,Math.min(erzSt().n,A.length)-1)];openErz(x.gi,x.ci)}return}
   const wn=e.target.closest('[data-wqnext]');if(wn){if(wqLeft()<=0){wqQ=null;renderHut();return}const q=wqMake();if(!q){wqQ=null;renderHut('Bring mir erst ein paar Funde aus dem Wald, dann frage ich dich.');return}wqQ=q;renderHut();$('hutC').querySelector('.wq')?.scrollIntoView({block:'nearest'});return}
+  if(e.target.closest('[data-vf]')){fuehren();return}
   const sv=e.target.closest('[data-serv]');if(sv){const [i,k]=sv.dataset.serv.split(':');servieren(+i,k);return}
   const es=e.target.closest('[data-ess]');if(es){essen(es.dataset.ess);return}
   const wv=e.target.closest('[data-werkvk]');if(wv&&!wv.closest('#werkP')){const k=wv.dataset.werkvk;if(werkVerkauf(k))renderHut(`Verkauft: <b>${PLAN[k].n}</b> für <b>${PLAN[k].t} Taler</b>.`);return}
@@ -4778,7 +4834,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filt
   z(H.g>=HANDN,'Mein Garten und Besuch beim Gärtner',`${HANDN} Handschläge mit dem Gärtner (${Math.min(H.g,HANDN)} von ${HANDN}). Wenn es auf dem Hof klopft, hilf ihm mit etwas aus deinem Lager.`);
   z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter und Stall',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
   z(vg>=FERN,'Fernglas: Tiere finden',`${FERN} Vögel am Gesang oder Bild erkennen (${Math.min(vg,FERN)} von ${FERN}). Tippe im Wald auf die Noten.`);
-  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Das bringt 3 Wissen, und danach stehen 4 Namen zur Wahl. Ab ${NB_VOGEL} sicheren Stimmen fragt dich ein Nachbar, wer in seinem Garten singt.`)}
+  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Danach stehen 4 Namen zur Wahl. Ab ${VF_AB} sicheren Stimmen führst du Gäste aus der Gaststube durch den Wald. Ab ${HELF_AB[0]} sicheren Stimmen kannst du im Garten einen Vogel als Helfer ansiedeln, ab ${HELF_AB[1]} zwei, ab ${HELF_AB[2]} drei. Ab ${NB_VOGEL} sicheren Stimmen fragt dich ein Nachbar, wer in seinem Garten singt.`)}
   if(Object.values(kniffe()).some(x=>x>0))L.push({ok:true,h:`<p>📒 <b>Nachbarschaftsheft</b><br><small>${['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>')}</small></p>`});
   zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
