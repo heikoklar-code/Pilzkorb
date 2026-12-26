@@ -207,3 +207,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Bäume: in jedem Wald Laub von 3 Arten, noch nicht erkannte zuerst (Wunsch Heiko), nach R61, noch in keinem Paket.
 - 26.12.: Hof: Schilder verdeckt (erscheinen bei Maus/Finger), roter Punkt wenn etwas zu tun ist; sichtbar bleiben Mein Garten, Gärtner, Bäuerin, Was öffnet sich (Wunsch Heiko), nach R61, noch in keinem Paket. Beim Paket in die Anleitung.
 - Paket R62 (26.12.): gebaut aus Commit f4946b7 gegen R61 (0884587; auf wissenshof.de lief R61). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R62 läuft.
+- 26.12. (nach Paket R62, noch in keinem Paket): Schild „Was öffnet sich?“ entfernt; oben neben den Talern Knopf „🏆 Errungenschaften“ mit großer Übersicht (erreicht und jeweils nächste Stufe), Vogelstimmen dort verständlich. Beim nächsten Paket Anleitung anpassen (nennt noch „Was öffnet sich?“).

@@ -240,7 +240,9 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 #stage:has(#scene[style*="block"]) #ortNav{display:none}
 @media(max-height:600px) and (orientation:landscape){body:not(:has(#scene[style*="block"])) header{top:auto;bottom:0;padding-left:54px}body:not(:has(#scene[style*="block"])) #bookBtn{display:none}#msg{bottom:48px}}
 @media(min-height:601px),(orientation:portrait){#stage:not(:has(#scene[style*="block"])) #msg{top:auto;bottom:10px}}
-.rnav .rtab.rweit{margin-left:auto}.rnav{flex-wrap:wrap}
+.rnav{flex-wrap:wrap}.rtaler{margin-left:auto;align-self:center;background:#fbf0da;border:2px solid #c8642a;border-radius:14px;padding:3px 9px;font:800 12px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;pointer-events:auto}
+.rtaler i{display:none;font-style:normal}@media (max-width:900px){.rtaler i{display:inline}}@media (max-width:800px){.rnav{gap:2px}.rnav{padding-left:2px;padding-right:2px}.rnav .rtab{padding:2px 2px;font-size:11px;border-width:1.5px}.rtaler{font-size:11px;padding:3px 3px;border-width:1.5px}}
+#erP{z-index:3000}#erC{width:min(100%,980px);max-height:100%;overflow:auto;text-align:left;box-sizing:border-box}.erKopf{display:flex;gap:10px;align-items:center;flex-wrap:wrap;position:sticky;top:-18px;background:var(--cream);padding:6px 0;z-index:2}.erKopf h2{margin:0;font-size:20px}.erKopf span{font-size:13px;font-weight:700;margin-left:auto}#erC h3{margin:12px 0 6px}.erG{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}.erK{background:#fff8e8;border:2px solid #e0c48f;border-radius:14px;padding:8px 10px;font-size:13px;line-height:1.35}.erK.fertig{border-color:#4f7d2a}.erK h4{margin:0 0 4px;font-size:15px}.erK p{margin:3px 0}.erHat{font-weight:700}.erWie{font-size:12px}.erAbz{display:flex;gap:8px;flex-wrap:wrap}.erAbz figure{margin:0;text-align:center;font-size:11px;width:70px}.erAbz img{width:52px;height:52px;object-fit:contain}
 .wbhD{flex-wrap:wrap;align-items:flex-start}.wbhD>.wbi{width:120px;height:120px}.wbT2{min-width:120px}.kurz{flex:1;min-width:210px;margin:0;padding:8px 12px;border:2px solid #c8a77a;border-radius:12px;text-align:left;font-size:15px}.kurz div{display:flex;gap:8px;padding:2px 0}.kurz dt{font-weight:800;min-width:4.6em}.kurz dd{margin:0}.kw{font-weight:800;padding:1px 9px;border-radius:999px;color:#fff}.kw.e{background:#3f7a2a}.kw.g{background:#b3261e}.kw.u{background:#8a6239}.sm.hoer{color:#7a3b12;background:#fff;border-color:#c8642a;margin-top:6px}.setL{margin:10px 0 4px}
 </style>
 </head>
@@ -267,6 +269,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 </div></div>
 <div class="panel" id="quizP"><div class="card" id="quizC"></div></div>
 <div class="panel" id="angelP"><div class="card" id="angelC"></div></div>
+<div class="panel" id="erP"><div class="card" id="erC"></div></div>
 <div class="panel" id="nachtP"><div class="card" id="nachtC"></div></div>
 <div class="panel" id="rpP"><div class="card" id="rpC"></div></div>
 <div class="panel" id="werkP"><div class="card" id="werkC"></div></div>
@@ -1001,7 +1004,7 @@ $('sceneSpots').addEventListener('click',e=>{const b=e.target.closest('.spot');i
 const allSpots=()=>st.map.places.flatMap(p=>p.spots);
 const leftHere=()=>allSpots().filter(s=>isM(s.it)&&!s.open).length;
 const salInfo=()=>{const m=mon();return (m>=2&&m<=4?' Im Frühling ist bei mildem Regen Hochbetrieb: Die Weibchen setzen jetzt ihre Larven in kühle Waldbäche.':m>=8&&m<=10?' Im Herbst ist er nach Regen noch einmal viel unterwegs, bevor er Winterruhe hält.':' Am ehesten siehst du ihn nachts und bei Regen.')+' Nur schauen, nicht anfassen. Danach die Schuhe abbürsten, damit die Salamanderpest nicht mitreist. Kranke oder tote Tiere fotografieren und melden.'};
-const hud=()=>{$('sc').textContent=st.score;$('tl').textContent=st.taler||0;{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Du weißt jetzt so viel wie ein Kenner.':ti===3?' Du weißt jetzt so viel wie ein Experte.':''}${GESCH[ti]?` Deine Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie in der Guten Stube bei „Opa erzählt“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
+const hud=()=>{$('sc').textContent=st.score;$('tl').textContent=st.taler||0;document.querySelectorAll('.rtaler b').forEach(x=>x.textContent=st.taler||0);{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Du weißt jetzt so viel wie ein Kenner.':ti===3?' Du weißt jetzt so viel wie ein Experte.':''}${GESCH[ti]?` Deine Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie in der Guten Stube bei „Opa erzählt“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
 const say=(html,icon)=>{$('mi').innerHTML=icon?S[icon]:'';$('mt').innerHTML=html;const m=$('msg');m.classList.remove('hide');clearTimeout(msgT);
   msgT=setTimeout(()=>m.classList.add('hide'),Math.min(8000,2500+m.textContent.length*40))};
@@ -3142,7 +3145,7 @@ $('muC').addEventListener('click',e=>{const h=e.target.closest('[data-hg]');if(h
  muZeige()});
 $('hutC').addEventListener('click',e=>{
   if(!htab){const x=$('hutC').querySelector('.rtxt');if(x&&!x.contains(e.target)){x.remove();rzu[hr]=1}}// Klick daneben schließt die Begrüßung
-  if(e.target.closest('.rnav [data-ort],.rnav [data-monat],.rnav [data-set]'))return;
+  if(e.target.closest('.rnav [data-ort],.rnav [data-monat],.rnav [data-set],.rnav [data-er]'))return;
   const rm=e.target.closest('[data-raum]');if(rm){hr=rm.dataset.raum;if(hr==='stube'&&st.basket.length){lastRes=check();delete rzu.stube}htab=null;wbV=null;bx=null;renderHut();return}
   if(e.target.closest('[data-rback]')){htab=null;wbV=null;bx=null;renderHut();return}
   const ht=e.target.closest('[data-htab]');if(ht){htab=ht.dataset.htab;wbV=null;const nm=ht.getAttribute('aria-label')||ht.textContent,ziel={'Waren kaufen':'.kauf','Ausrüstung kaufen':'.laden'}[nm];if(ziel==='.kauf')kaufAuf=true;renderHut();if(ziel)$('hutC').querySelector(ziel)?.scrollIntoView({block:'start'});return}
@@ -4869,9 +4872,9 @@ const WPATH=[[50,875],[95,780],[150,690],[230,610],[330,550],[470,515],[600,470]
  WSTART={x:140/MW,y:710/MH};
 
 // ---------- Zwischen Hof, Wald und Wiese wechseln ----------
-const zu=()=>{['hofP','hutP','book','fundP','pickP','quizP','angelP','nachtP','rpP','cookP','werkP'].forEach(i=>{const e=$(i);if(e)e.style.display='none'});$('scene').style.display='none';cur=-1;fundZu=null;pk=null;if(an)anClear();an=null;document.body.classList.remove('hofon')};
+const zu=()=>{['hofP','hutP','book','fundP','pickP','quizP','angelP','erP','nachtP','rpP','cookP','werkP'].forEach(i=>{const e=$(i);if(e)e.style.display='none'});$('scene').style.display='none';cur=-1;fundZu=null;pk=null;if(an)anClear();an=null;document.body.classList.remove('hofon')};
 const navHtml=(hier,o={})=>{const b=(attr,n,an,extra='')=>`<button class="rtab" type="button" ${attr} aria-pressed="${an}">${n}${extra}</button>`;
-  return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof',hier!=='hof'&&nbOffen()?'<b class="tdot" aria-label="neu"></b>':'')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ <span class="mwl">Monatswechsel: </span>${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
+  return `<div class="rnav">${b('data-ort="hof"','Hof',hier==='hof',hier!=='hof'&&nbOffen()?'<b class="tdot" aria-label="neu"></b>':'')}${Object.keys(RAUM).filter(raumOk).map(k=>b(`data-raum="${k}"`,RAUM[k].n,hier===k,hier!==k&&raumDot(k)?'<b class="tdot" aria-label="neu"></b>':'')).join('')}<button class="rtab" type="button" data-ort="wald"${o.id?' id="hutClose"':''} aria-pressed="${hier==='wald'}">Wald</button>${b('data-ort="wiese"','Wiese',hier==='wiese')}<span class="rtaler" aria-label="Taler"><span class="mwl">Taler </span><i aria-hidden="true">🪙</i> <b>${st.taler||0}</b></span><button class="rtab" type="button" data-er="1" aria-label="Errungenschaften">🏆<span class="mwl"> Errungenschaften</span></button><button class="rtab rweit" type="button" data-monat="1"${o.id?' id="nextBtn"':''}>▶ <span class="mwl">Monatswechsel: </span>${MON[(mon()+1)%12]}</button><button class="rtab" type="button" data-set="1" aria-label="Einstellungen">⚙</button></div>`};
 const navZeig=()=>{const w=st.ort==='wiese';$('ortNav').innerHTML=navHtml(w?'wiese':'wald')+`<button class="rtab neuBes" type="button" data-neu="1">🔄 ${w?'Wiese':'Wald'} neu besuchen</button>`};
 // Wald oder Wiese im selben Monat noch einmal betreten: neue Funde. Gelocktes Tier bleibt für den nächsten Monat, das Eichhörnchen bringt nichts doppelt.
 const neuBesuch=()=>{const L=st.lure||[],da=st.lured||[],n=st.basket.length;st.lure=[...da];genMap();st.lure=L;st.lured=da;if(st.gift){st.basket.splice(n);st.gift=null}save();drawMap();hud();tune([523,659,784]);
@@ -5049,28 +5052,42 @@ const hofSvg=()=>{
   s+=werkHof();
   const zg=nbHand();
   if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="592" y="218" width="74" height="74"/>`+schild('imker',629,298,'🐝 Bienen');
-  s+=schild('ziele',600,370,'🔑 Was öffnet sich?',true);
   if(zg.g>=HANDN)s+=schild('garten',72,262,'Mein Garten',true)+schild('gaertner',72,64,'Beim Gärtner',true);
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
   s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
-// Übersicht: was sich wann öffnet, mit dem eigenen Stand
-const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length,L=[];
-  const z=(ok,was,wie)=>L.push({ok,h:`<p>${ok?'✅':'🔒'} <b>${was}</b><br><small>${wie}</small></p>`});
-  const st_=(n)=>lv>=n?`Naturkunde Stufe ${n} bestanden`:`Naturkunde Stufe ${n} bestehen (bestanden: ${lv})`;
-  z(lv>=1,'Küche und Gaststube',st_(1)+'. Ab dann hast du auch den scharfen Blick im Wald.');
-  const k1=Math.min(bDone('kb',0),BN);
-  z(tabOk('kraeuter'),'Kräuterapotheke mit Heilkunde',`${st_(2)} und ${BN} Gerichte aus Kochbuch Stufe 1 kochen (${k1} von ${BN})`);
-  [['kb','Kochbuch','Gerichte kochen'],['hk','Heilkunde','Anwendungen zubereiten']].forEach(([b,n,tun])=>{if(b==='hk'&&!tabOk('kraeuter'))return;const o=bOpen(b),S=BUCH[b].st;
-    if(o<S.length-1)z(false,`${n} Stufe ${o+2}: ${S[o+1].n}`,`${BN} ${tun} aus Stufe ${o+1} (${bDone(b,o)} von ${BN})`);else z(true,`${n}: alle Stufen`,'Alles offen.')});
-  z(H.g>=HANDN,'Opas Bienenstand',`Öffnet sich mit deinem Garten. Lerne dort Stufe 1 bis 3, dann bekommst du ein eigenes Volk.`);
-  z(H.g>=HANDN,'Mein Garten und Besuch beim Gärtner',`${HANDN} Handschläge mit dem Gärtner (${Math.min(H.g,HANDN)} von ${HANDN}). Wenn es auf dem Hof klopft, hilf ihm mit etwas aus deinem Lager.`);
-  z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter und Stall',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
-  z(vg>=FERN,'Fernglas: Tiere finden',`${FERN} Vögel am Gesang oder Bild erkennen (${Math.min(vg,FERN)} von ${FERN}). Tippe im Wald auf die Noten.`);
-  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Danach stehen 4 Namen zur Wahl. Ab ${VF_AB} sicheren Stimmen führst du Gäste aus der Gaststube durch den Wald. Ab ${HELF_AB[0]} sicheren Stimmen kannst du im Garten einen Vogel als Helfer ansiedeln, ab ${HELF_AB[1]} zwei, ab ${HELF_AB[2]} drei. Ab ${NB_VOGEL} sicheren Stimmen fragt dich ein Nachbar, wer in seinem Garten singt.`)}
-  if(Object.values(kniffe()).some(x=>x>0))L.push({ok:true,h:`<p>📒 <b>Nachbarschaftsheft</b><br><small>${['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>')}</small></p>`});
-  zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
+// Errungenschaften: was erreicht ist, und je Bereich die Bedingung für das Nächste
+const erKarte=(titel,hat,naechst,wie,a,b)=>`<article class="erK${naechst?'':' fertig'}"><h4>${titel}</h4><p class="erHat">${hat?'✅ '+hat:'Noch nichts erreicht.'}</p>${naechst?`<p><b>Als Nächstes:</b> ${naechst}</p><p class="erWie">${wie}</p>${b?`<div class="bar" role="img" aria-label="${a} von ${b}"><i style="width:${Math.round(100*Math.min(a,b)/b)}%"></i></div><small>${Math.min(a,b)} von ${b}</small>`:''}`:'<p class="erWie">Alles geschafft!</p>'}</article>`;
+const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
+  const kats=WB.kat.filter(([id])=>katOn(id)),et=kats.filter(([id])=>wbSt().et[id]).length;
+  W.push(K('📚 Naturkunde',lv?`Stufe ${lv} bestanden: ${wbN(lv-1)}`:'',lv<7?`Stufe ${lv+1}`:'',`Bestehe bei deiner Oma im Quiz alle ${kats.length} Gruppen${wbCost()?` und bezahle dann ${wbCost()} Wissen (du hast ${st.know})`:''}.`,et,kats.length));
+  const ti=tIdx(),T2=TITLES[ti+1];
+  W.push(K('🎖️ Dein Ruf',TITLES[ti].n,T2?T2.n:'',T2?`Sammle ${T2.p} Punkte.`:'',st.score,T2&&T2.p));
+  const buch=(bk,titel,tun,zu,wie,a,b)=>{if(zu){W.push(K(titel,'',zu,wie,a,b));return}const o=bOpen(bk),S=BUCH[bk].st,n=bDone(bk,o),ende=o>=S.length-1&&n>=BN;
+    W.push(K(titel,o||n>=BN?`Stufe ${ende?o+1:o} geschafft`:'',ende?'':o<S.length-1?`Stufe ${o+2}: ${S[o+1].n}`:`Stufe ${o+1} abschließen`,`${BN} ${tun} aus Stufe ${o+1}: ${S[o].n}.`,n,BN))};
+  buch('kb','🍲 Kochbuch','Gerichte kochen',tabOk('kueche')?'':'Küche und Gaststube',`Bestehe Stufe 1 der Naturkunde.`,lv,1);
+  buch('hk','🌿 Heilkunde','Anwendungen zubereiten',tabOk('kraeuter')?'':'Kräuterapotheke',`Bestehe Stufe 2 der Naturkunde und koche ${BN} Gerichte aus Stufe 1 des Kochbuchs.`,(lv>=2?1:0)+(bDone('kb',0)>=BN?1:0),2);
+  const G=H.g>=HANDN,B=H.b>=HANDN,hand=w=>`Wenn es auf dem Hof klopft, hilf ${w} mit etwas aus deinem Lager. Jede richtige Hilfe ist ein Handschlag.`;
+  F.push(K('🌱 Gärtner und Garten',G?'Eigener Garten, Besuch beim Gärtner, Streuobstwiese':'',G?'':'Dein eigener Garten',hand('dem Gärtner'),H.g,HANDN));
+  if(!B)F.push(K('🐐 Bäuerin und Stall','','Butter und Stall bei der Bäuerin',hand('der Bäuerin'),H.b,HANDN));
+  else{const n=stallSt().n,z=n<STALL_ZAHL?[STALL_ZAHL,'Schafe']:n<KANIN_AB?[KANIN_AB,'Kaninchen']:null;
+    F.push(K('🐐 Bäuerin und Stall',n>=KANIN_AB?'Ziegen, Schafe und Kaninchen':n>=STALL_ZAHL?'Ziegen und Schafe':'Ziegen und Butter',z?z[1]:'',z?`Versorge die Ziegen in ${z[0]} Monaten.`:'',n,z&&z[0]))}
+  {const N=Object.keys(IMK).length;let i=0;if(G)while(i<N&&imkFertig(i))i++;
+    F.push(K('🐝 Opas Bienen',i?`Stufe ${i} gelernt`:'',i<N?(G?`Stufe ${i+1}${i===2?', danach dein eigenes Volk':''}`:'Opas Bienenstand'):'',G?'Lerne am Bienenstand auf dem Hof.':'Öffnet sich mit deinem eigenen Garten.',G?i:0,G?N:0))}
+  {const P=Object.keys(PLAN),n=P.filter(k=>(st.hofbau||{})[k]).length;F.push(K('🪚 Opas Werkbank',n?`${n} ${n===1?'Bauwerk':'Bauwerke'} gebaut`:'',n<P.length?'Das nächste Bauwerk':'','Erwirb mit Wissen einen Bauplan, sammle das Material und baue.',n,P.length))}
+  {const n=hwAnzahl();F.push(K('✨ Meisterstücke',n?`${n} Meisterstück${n===1?'':'e'}`:'',n<5?'Handwerkermarkt im Herbst':'','Baue ein Stück mindestens dreimal. Gelingt es dabei ohne Fehler, ist es ein Meisterstück. Du brauchst 5.',n,5))}
+  {const vg=Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length;D.push(K('🔭 Fernglas',vg>=FERN?'Du findest Tiere mit dem Fernglas':'',vg>=FERN?'':'Fernglas',`Erkenne ${FERN} Vögel, am Gesang oder am Bild. Tippe im Wald auf die Noten ♪.`,vg,FERN))}
+  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length,STUF=[[HELF_AB[0],'Ein Vogel als Helfer im Garten'],[HELF_AB[1],'Zwei Vogel-Helfer im Garten'],[NB_VOGEL,'Ein Nachbar fragt dich, wer in seinem Garten singt'],[HELF_AB[2],'Drei Vogel-Helfer im Garten'],[VF_AB,'Du führst Gäste durch den Wald und bekommst Taler']].sort((x,y)=>x[0]-y[0]),nx=STUF.find(x=>x[0]>n),da=STUF.filter(x=>x[0]<=n);
+    D.push(K('🐦 Vogelstimmen',n?`${n} ${n===1?'Stimme':'Stimmen'} sicher im Ohr${da.length?' · '+da[da.length-1][1]:''}`:'',nx?nx[1]:'',nx?`Dafür brauchst du ${nx[0]} sichere Stimmen. Eine Stimme ist sicher, wenn du den Vogel ${OHR}-mal nur am Gesang erkannt hast, also ohne „Vogel ansehen“ zu tippen.`:'',n,nx&&nx[0]))}
+  {const T=Object.keys(SK),a=T.filter(k=>fl(k)>=1).length,b=T.filter(k=>fl(k)>=2).length;D.push(K('🦊 Tierfreunde',a?`${a} ${a===1?'Freund':'Freunde'}, davon ${b} ${b===1?'bester Freund':'beste Freunde'}`:'',b<T.length?'Ein neuer Freund':'',`Begegne einem Tier ${FR[0]}-mal, dann ist es dein Freund und hilft dir. Ab ${FR[1]}-mal ist es dein bester Freund.`))}
+  D.push(K('🛡️ Naturschützer',natOn()?'Naturschützer':'',natOn()?'':'Naturschützer',`Lass ${NATN} geschützte Funde stehen.`,st.nat||0,NATN));
+  const heft=['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>');
+  const teil=(t,L)=>`<h3>${t}</h3><div class="erG">${L.join('')}</div>`;
+  $('erC').innerHTML=`<div class="erKopf"><h2>🏆 Errungenschaften</h2><span>${st.score} Punkte · ${st.know} Wissen · ${st.taler||0} Taler</span><button class="go alt" type="button" data-erzu="1">Schließen</button></div>${lv?`<div class="erAbz">${BADGE.slice(0,lv).map((x,i)=>`<figure><img src="img/motive/${x}.webp" alt=""><figcaption>${wbN(i)}</figcaption></figure>`).join('')}</div>`:''}`+
+    teil('Wissen und Können',W)+teil('Hof und Nachbarn',F)+teil('Draußen in der Natur',D)+(heft?`<h3>📒 Nachbarschaftsheft</h3><p class="erWie">${heft}</p>`:'');
+  $('erP').style.display='grid';$('erC').scrollTop=0};
+document.addEventListener('click',e=>{if(e.target.closest('[data-er]'))ziele();else if(e.target.closest('[data-erzu]'))$('erP').style.display='none'});
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
 // Schild zur Stelle unter Maus oder Finger zeigen
 const hofZeige=el=>{const h=$('hofP'),z=el&&el.closest&&el.closest('[data-hof]'),k=z&&z.dataset.hof;h.querySelectorAll('.hs').forEach(g=>g.classList.toggle('da',g.dataset.hof===k))};
@@ -5079,7 +5096,7 @@ $('hofP').addEventListener('pointerleave',()=>hofZeige(null));
 $('hofP').addEventListener('touchmove',e=>{const t=e.touches[0];hofZeige(document.elementFromPoint(t.clientX,t.clientY))},{passive:true});
 $('hofP').addEventListener('touchend',()=>setTimeout(()=>hofZeige(null),900),{passive:true});
 const hofNeu=()=>{const h=$('hofP');if(h.style.display==='block')h.innerHTML=navHtml('hof')+hofSvg()};
-const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig();else if(k==='ziele')ziele()};
+const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig()};
 const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
   st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;st.hum=Math.min(6,(st.hum||0)+1);save();hofNeu();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde: <b>+1 Schaufel Kompost</b> für deine Beete.`,S.wurm)};
