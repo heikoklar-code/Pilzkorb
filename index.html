@@ -4991,7 +4991,7 @@ const hofSvg=()=>{
   s+=fl('wiese',0,110,120,175)+fl('wald',750,45,94,150)+fl('stube',380,134,58,88)+fl('kueche',294,139,52,42)+fl('vorrat',478,192,82,46)+fl('kraeuter',122,135,120,90)+fl('werk',608,142,136,80)+fl('markt',698,162,146,185)+fl('huehner',36,272,182,70)+fl('kompost',270,270,236,112)+(ok('gast')?fl('gast',505,142,42,34):'');
   s+=werkHof();
   const zg=nbHand();
-  if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="196" y="200" width="74" height="74"/>`+schild('imker',233,280,'🐝 Bienen');
+  if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="592" y="218" width="74" height="74"/>`+schild('imker',629,298,'🐝 Bienen');
   s+=schild('ziele',600,370,'🔑 Was öffnet sich?');
   if(zg.g>=HANDN)s+=schild('garten',72,262,gartenWartet()?'❗ Mein Garten':'Mein Garten')+schild('gaertner',72,64,'Beim Gärtner');
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin');
@@ -5145,7 +5145,7 @@ const ortText=p=>ORT[p.ort||'hof'];
 const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof)return'';const [x,y,w]=p.hof;
   const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
   // Futterhaus: auf einen Stamm gesetzt, gut von der Stube aus zu sehen
-  return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><path d="M${x+w/2-4} ${y+w-8} h8 l1 42 h-10 Z" fill="#5d4128" stroke="#33200f" stroke-width="1.5"/><path d="M${x+w/2-12} ${y+w-7} L${x+w/2} ${y+w+7} L${x+w/2+12} ${y+w-7}" fill="none" stroke="#4a3220" stroke-width="3"/>`+b:b}).join('');
+  return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><image href="img/motive/futterstamm.webp" x="${x+w/2-24}" y="${y+w-10}" width="48" height="48"/>`+b:b}).join('');
 const werkWiese=()=>st.ort==='wiese'&&st.hofbau&&st.hofbau.igel?`<g pointer-events="none" transform="translate(${X({x:1150/MW,y:900/MH})} ${Y({x:1150/MW,y:900/MH})}) scale(${MK})"><ellipse cy="38" rx="62" ry="13" fill="#000" opacity=".25"/><image href="img/motive/totholz_haufen.webp" x="-75" y="-90" width="150" height="150"/></g>`:'';
 const gartenBeetBild=()=>st.hofbau&&st.hofbau.beet?`<img src="img/motive/fruehbeet.webp" alt="Dein Frühbeet" style="float:right;width:72px;height:72px;object-fit:contain">`:'';
 // Vorratskammer: was die Bauten beim Sauerkraut bringen

@@ -125,6 +125,14 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösung: Erntemonate je Zutat (quellen/werkstatt/zutaten/einbau2.py).
 - Stand: entschieden (Wunsch 26.12.: Zutaten passend zum Monat), an den Einbau-Strang gegeben
 
+### 18. Die Trockenmauer auf dem Hof wirkt gezeichnet
+- Das merkst du: Die gebaute Mauer sieht nicht echt aus und liegt beim Knopf „Was öffnet sich?“.
+- Ursache: Für die Mauer gibt es noch kein Foto-Bild.
+- Lösungen:
+  - a) Ein Foto-Bild bestellen und die Mauer etwas höher setzen **(Empfehlung)**
+  - b) So lassen
+- Stand: offen
+
 ## Erledigt
 
 - 17. Futterhaus: Bauschritt geändert in „Hoch aufhängen oder auf einen Stamm setzen, sicher vor Katzen“ (26.12.).
