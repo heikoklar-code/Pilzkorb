@@ -202,3 +202,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Wiedersehen-Texte Gruppe 4 eingebaut.
 - 26.12.: Wiedersehen-Texte Gruppe 5 eingebaut; alle 48 Krabbeltiere haben jetzt Fakten.
 - 26.12.: Meisenknödel-Halter an Opas Werkbank; alle 22 Baupläne als PDF (Ordner bauplaene/, in paket.sh) beim jeweiligen Projekt verlinkt; Schritte bei Weidenkorb, Kellerregal, Schwarmkiste angeglichen. Offen: Maße der gezeichneten Pläne im Spiel weichen teils von den PDFs ab; gemalte Schrittbilder (6 Stück) passen zu den 6 Kurzschritten. Nach R61, noch in keinem Paket. Beim Paket in Anleitung und Plakat.
+- 26.12.: Maße der gezeichneten Pläne an die PDFs angeglichen, neues Igelhaufen-PDF.

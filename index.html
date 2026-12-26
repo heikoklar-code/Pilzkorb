@@ -5092,42 +5092,42 @@ const zM=(x1,y1,x2,y2,t)=>{const v=x1===x2,B='#1f567a';
 const zBlatt=(n,inhalt)=>`<svg class="plan" viewBox="0 0 340 250" role="img" aria-label="Bauplan ${n}"><rect width="340" height="250" rx="10" fill="#f6ecca"/><rect x="5" y="5" width="330" height="240" rx="7" fill="none" stroke="#8a5a32" stroke-width="1.5"/>${zT(14,22,'Bauplan: '+n,'start',13,'#8a3b12')}${inhalt}</svg>`;
 const ZEICH={
   nist:()=>zT(80,42,'von vorn','middle',11)+zT(245,42,'von der Seite','middle',11)+
-    zP('M40 72 L120 72 L120 200 L40 200 Z')+zP('M30 72 L80 52 L130 72 Z','#b98a52')+zC(80,104,11)+zM(40,216,120,216,'13')+zM(24,72,24,200,'25')+zM(140,104,140,200,'17 oder mehr')+zT(80,132,'Loch 3,2 cm')+
-    zP('M200 78 L262 66 L262 210 L200 200 Z')+zP('M188 76 L276 58 L278 68 L190 86 Z','#b98a52')+zL(262,66,262,214,'#5a3a1e',5)+zM(200,226,262,226,'17')+zM(292,66,292,210,'28')+zM(180,86,180,200,'25')+zT(170,243,'Bretter 2 cm stark, Boden 13 × 13 mit vier kleinen Löchern','middle',10.5),
+    zP('M40 72 L120 72 L120 200 L40 200 Z')+zP('M30 72 L80 52 L130 72 Z','#b98a52')+zC(80,104,11)+zM(40,216,120,216,'13,8')+zM(24,72,24,200,'25')+zM(140,104,140,200,'17 oder mehr')+zT(80,132,'Loch 3,2 cm')+
+    zP('M200 78 L262 66 L262 210 L200 200 Z')+zP('M188 76 L276 58 L278 68 L190 86 Z','#b98a52')+zL(262,66,262,214,'#5a3a1e',5)+zM(200,226,262,226,'15,8')+zM(292,66,292,210,'28')+zM(180,86,180,200,'25')+zT(170,243,'Bretter 1,8 cm stark, Boden 14 × 14 mit vier kleinen Löchern','middle',10.5),
   insekt:()=>zT(92,42,'von vorn','middle',11)+zT(258,42,'Schnitt durch einen Halm','middle',11)+
     zP('M22 92 L92 54 L162 92 Z','#b98a52')+zR(32,92,120,118,'#c9a06a')+zR(40,100,104,50,'#e8d3a0')+[0,1,2,3,4,5,6].map(i=>zC(48+i*15,112,5)+zC(55+i*14,128,4)+zC(48+i*15,141,3)).join('')+
-    zR(40,156,104,46,'#a9743f')+[0,1,2,3,4].map(i=>zC(52+i*20,170,2+i*.6)+zC(62+i*19,188,3)).join('')+zM(32,226,152,226,'30')+zM(14,92,14,210,'30')+
+    zR(40,156,104,46,'#a9743f')+[0,1,2,3,4].map(i=>zC(52+i*20,170,2+i*.6)+zC(62+i*19,188,3)).join('')+zM(32,226,152,226,'36')+zM(14,92,14,210,'36')+
     zR(196,86,122,22,'#e8d3a0',10)+zL(302,86,302,108,'#5a3a1e',5)+zT(250,101,'hohl','middle',10)+zM(196,126,318,126,'10 bis 20')+zT(302,78,'Knoten hinten','end',10.5)+zT(196,78,'offen','start',10.5)+
-    zT(258,158,'Halme: 3 bis 9 mm weit','middle',11)+zT(258,176,'Hartholz: 3 bis 8 mm','middle',11)+zT(258,194,'Abstand: 1 bis 2 cm','middle',11)+zT(258,212,'Kasten 18 tief, hinten zu','middle',11),
+    zT(258,158,'Halme: 3 bis 9 mm weit','middle',11)+zT(258,176,'Hartholz: 3 bis 8 mm','middle',11)+zT(258,194,'Abstand: 1 bis 2 cm','middle',11)+zT(258,212,'Seiten 18 tief, Dach 25','middle',11),
   rahmen:()=>zT(100,42,'von oben','middle',11)+zT(266,42,'von der Seite','middle',11)+
-    zR(30,62,150,110,'#c9a06a')+zR(42,74,126,86,'#f4efe0')+[1,2,3,4,5,6,7].map(i=>zL(42+i*16,74,42+i*16,160,'#cbbf9f',.7)).join('')+[1,2,3,4].map(i=>zL(42,74+i*17,168,74+i*17,'#cbbf9f',.7)).join('')+zT(105,120,'Leinen straff')+zM(30,192,180,192,'60')+zM(18,62,18,172,'40')+
-    zR(212,106,110,16,'#c9a06a')+zL(218,104,316,104,'#e8e0c8',3)+zR(216,122,14,34,'#a9743f')+zR(304,122,14,34,'#a9743f')+zM(332,122,332,156,'5')+zT(266,96,'Kräuter in einer Lage','middle',10.5)+zT(266,180,'Luft kommt von unten','middle',10.5)+zT(170,232,'4 Leisten, 3 × 5 cm, unbehandelt, die Ecken verschraubt','middle',11),
+    zR(30,62,150,110,'#c9a06a')+zR(42,74,126,86,'#f4efe0')+[1,2,3,4,5,6,7].map(i=>zL(42+i*16,74,42+i*16,160,'#cbbf9f',.7)).join('')+[1,2,3,4].map(i=>zL(42,74+i*17,168,74+i*17,'#cbbf9f',.7)).join('')+zT(105,120,'Leinen straff')+zM(30,192,180,192,'70')+zM(18,62,18,172,'50')+
+    zR(212,106,110,16,'#c9a06a')+zL(218,104,316,104,'#e8e0c8',3)+zR(216,122,14,34,'#a9743f')+zR(304,122,14,34,'#a9743f')+zM(332,122,332,156,'19')+zT(266,96,'Kräuter in einer Lage','middle',10.5)+zT(266,180,'Luft kommt von unten','middle',10.5)+zT(170,232,'4 Leisten 2 × 4 cm, 4 Füße 4 × 4 cm und 19 lang','middle',11),
   igel:()=>zT(170,42,'Schnitt durch den Haufen','middle',11)+
     zP('M24 204 Q40 70 170 62 Q300 70 316 204 Z','#b0793a')+zP('M58 204 Q74 106 170 100 Q266 106 282 204 Z','#8c6a3c')+zP('M96 204 Q108 144 170 140 Q232 144 244 204 Z','#f0d9a0')+
     zL(100,148,240,150,'#4a2f16',7)+zL(112,160,150,128,'#4a2f16',5)+zL(228,162,192,128,'#4a2f16',5)+zL(70,126,130,96,'#6b4522',2.5)+zL(214,98,272,132,'#6b4522',2.5)+zL(150,88,198,80,'#6b4522',2.5)+
-    zT(170,180,'Höhle mit Stroh','middle',11)+zT(170,118,'dicke Äste','middle',11,'#fff')+zT(170,78,'Laub und Reisig','middle',11,'#fff')+zR(34,184,28,20,'#3a2410')+zM(34,178,62,178,'10 × 10')+zM(24,222,316,222,'etwa 150 breit')+zM(330,62,330,204,'etwa 80')+zT(170,243,'schattig, ruhig, Eingang weg vom Wetter','middle',10.5),
+    zT(170,180,'Höhle mit Stroh','middle',11)+zT(170,118,'dicke Äste','middle',11,'#fff')+zT(170,78,'Laub und Reisig','middle',11,'#fff')+zR(34,184,28,20,'#3a2410')+zM(34,178,62,178,'10 × 10')+zM(24,222,316,222,'etwa 120 breit')+zM(330,62,330,204,'etwa 60')+zT(170,243,'schattig, ruhig, Eingang weg vom Wetter','middle',10.5),
   futter:()=>zT(110,42,'von vorn','middle',11)+zT(266,42,'darauf achten','middle',11)+
     zP('M28 100 L112 52 L196 100 L188 110 L112 68 L36 110 Z','#b98a52')+zR(104,48,16,8)+zR(58,98,10,82)+zR(156,98,10,82)+zR(58,112,108,8)+zL(68,140,88,120,'#6b4522',6)+zL(156,140,136,120,'#6b4522',6)+
     zR(44,180,136,18)+[0,1,2,3,4,5,6,7,8,9,10].map(i=>zC(60+i*10,178-(i%2)*3,3,'#d8a03c')).join('')+
-    zM(44,214,180,214,'35')+zM(194,180,194,198,'4')+zM(36,82,36,180,'25')+
-    zT(266,70,'Boden 35 × 30','middle',11)+zT(266,90,'Rand 4 hoch','middle',11)+zT(266,118,'Dach steht über,','middle',11)+zT(266,134,'Futter bleibt trocken','middle',11)+zT(266,162,'Kleine Löcher im','middle',11)+zT(266,178,'Boden lassen Wasser ab','middle',11),
+    zM(44,214,180,214,'40')+zM(194,180,194,198,'3,2')+zM(36,82,36,180,'25')+
+    zT(266,70,'Boden 40 × 30','middle',11)+zT(266,90,'Rand innen 3,2','middle',11)+zT(266,118,'Dach steht über,','middle',11)+zT(266,134,'Futter bleibt trocken','middle',11)+zT(266,162,'Kleine Löcher im','middle',11)+zT(266,178,'Boden lassen Wasser ab','middle',11),
   besen:()=>zL(30,120,230,120,'#a9743f',9)+zP('M180 108 L314 82 L320 160 L180 132 Z','#8c6a3c')+[0,1,2,3,4,5,6].map(i=>zL(186,112+i*3,316,86+i*11.5,'#4a2f16',1.1)).join('')+zL(196,104,196,137,'#8a8f94',4)+zL(222,99,222,142,'#8a8f94',4)+
-    zM(30,66,320,66,'150 im Ganzen')+zM(30,150,180,150,'Stiel aus Hasel, 3 dick')+zM(184,186,320,186,'Reiser 50 bis 60')+zT(209,88,'Draht 2,5 mm','middle',11)+zT(170,222,'Birken- oder Haselreisig, im Herbst oder Winter geschnitten','middle',11),
+    zM(30,66,320,66,'140 im Ganzen')+zM(30,150,180,150,'Stiel aus Hasel, 3 dick')+zM(184,186,320,186,'Reiser 50 bis 60')+zT(209,88,'Draht 1 mm','middle',11)+zT(170,222,'Birken- oder Haselreisig, im Herbst oder Winter geschnitten','middle',11),
   korb:()=>zT(86,42,'Boden von oben','middle',11)+zT(252,42,'Korb von der Seite','middle',11)+
     zC(86,126,66,'#e3c48a')+[0,1,2,3].map(i=>zL(20,117+i*6,152,117+i*6,'#6b4522',3.5)+zL(77+i*6,60,77+i*6,192,'#6b4522',3.5)).join('')+[22,34,46].map(r=>`<circle cx="86" cy="126" r="${r}" fill="none" stroke="#8a5a32" stroke-width="3"/>`).join('')+zM(20,212,152,212,'22')+
-    zP('M196 96 L308 96 L292 184 L212 184 Z')+[0,1,2,3,4,5].map(i=>zL(201+i*2,108+i*13,303-i*2,108+i*13,'#8a5a32',3)).join('')+[0,1,2,3,4,5,6,7].map(i=>zL(204+i*14,80,215+i*11,184,'#4a2f16',2)).join('')+zP('M200 96 Q252 40 304 96','none',4)+zM(322,96,322,184,'15')+
-    zT(252,204,'17 Staken: ungerade Zahl','middle',11)+zT(170,232,'Boden: 4 Ruten durch 4 gespaltene Ruten stecken','middle',11),
+    zP('M196 96 L308 96 L292 184 L212 184 Z')+[0,1,2,3,4,5].map(i=>zL(201+i*2,108+i*13,303-i*2,108+i*13,'#8a5a32',3)).join('')+[0,1,2,3,4,5,6,7].map(i=>zL(204+i*14,80,215+i*11,184,'#4a2f16',2)).join('')+zP('M200 96 Q252 40 304 96','none',4)+zM(322,96,322,184,'18')+
+    zT(252,204,'31 Staken, oben 28 weit','middle',11)+zT(170,232,'Boden: 4 Stöcke durch 4 gespaltene stecken','middle',11),
   beet:()=>zT(170,42,'Schnitt von der Seite','middle',11)+
     zR(60,122,14,82,'#c9a06a')+zR(250,96,14,108,'#c9a06a')+zP('M52 122 L268 88 L270 100 L54 134 Z','#dbeef2')+zR(74,176,176,28,'#6a4a2e')+[0,1,2,3,4,5].map(i=>zL(96+i*28,176,96+i*28,160,'#4f8a2e',3)+zC(96+i*28,158,4,'#6aa84f')).join('')+zL(20,204,320,204,'#5a3a1e',2)+
-    zM(44,122,44,204,'vorn 25')+zM(286,96,286,204,'hinten 40')+zM(60,222,264,222,'100 lang, 80 tief')+zT(36,66,'Süden','start',12,'#8a3b12')+zP('M96 62 L126 82','none',2)+zP('M126 82 L116 80 M126 82 L122 72','none',2)+zT(236,66,'Fenster als Deckel','middle',11)+zT(170,243,'Bei Sonne einen Holzklotz unterlegen und lüften','middle',10.5)};
+    zM(44,122,44,204,'vorn 20')+zM(286,96,286,204,'hinten 30')+zM(60,222,264,222,'98 lang, 78 tief')+zT(36,66,'Süden','start',12,'#8a3b12')+zP('M96 62 L126 82','none',2)+zP('M126 82 L116 80 M126 82 L122 72','none',2)+zT(236,66,'Fenster als Deckel','middle',11)+zT(170,243,'Bei Sonne einen Holzklotz unterlegen und lüften','middle',10.5)};
 
 Object.assign(ZEICH,{
   hobel:()=>zT(170,42,'von oben','middle',11)+zR(30,86,280,70,'#c9a06a')+zR(30,76,280,12,'#a9743f')+zR(30,154,280,12,'#a9743f')+zP('M150 90 L172 90 L196 152 L174 152 Z','#8a8f94')+zP('M140 90 L150 90 L174 152 L164 152 Z','#3a2410')+
-    zR(208,92,62,58,'#e3c48a',8)+zC(239,121,16,'#a9743f')+zM(30,196,310,196,'60')+zM(20,76,20,166,'18')+zT(160,66,'Klinge schräg, Spalt 2 mm','middle',11)+zT(239,182,'Halter schützt die Finger','middle',10.5)+zT(170,232,'Brett aus Buche, 2 cm stark, Leisten als Führung','middle',11),
+    zR(208,92,62,58,'#e3c48a',8)+zC(239,121,16,'#a9743f')+zM(30,196,310,196,'70')+zM(20,76,20,166,'22')+zT(160,66,'Klinge schräg, Spalt 2 mm','middle',11)+zT(239,182,'Halter schützt die Finger','middle',10.5)+zT(170,232,'Brett aus Buche, 2,7 cm stark, Leisten als Führung','middle',11),
   stampfer:()=>zT(170,42,'von der Seite','middle',11)+zP('M60 108 Q46 108 46 122 Q46 136 60 136 L190 134 L204 146 L292 150 Q304 121 292 92 L204 96 L190 110 Z','#c9a06a')+
-    zL(214,110,284,108,'#a9743f',1)+zL(214,134,284,136,'#a9743f',1)+zM(46,184,298,184,'40 im Ganzen')+zM(46,82,190,82,'Griff, 3,5 dick')+zM(316,92,316,150,'8')+zT(170,218,'Aus einem Stück trockener Buche, ohne Lack','middle',11),
+    zL(214,110,284,108,'#a9743f',1)+zL(214,134,284,136,'#a9743f',1)+zM(46,184,298,184,'40 im Ganzen')+zM(46,82,190,82,'Griff, 4 dick')+zM(316,92,316,150,'8')+zT(170,218,'Aus einem Stück trockener Buche, ohne Lack','middle',11),
   regal:()=>zT(110,42,'von vorn','middle',11)+zT(266,42,'darauf achten','middle',11)+zR(48,56,12,168,'#a9743f')+zR(168,56,12,168,'#a9743f')+[64,106,148,190].map(y=>zR(60,y+24,108,8,'#c9a06a')+[0,1,2].map(i=>zR(70+i*32,y+2,22,22,'#dbeef2',5)).join('')).join('')+
-    zM(48,238,180,238,'90')+zM(32,56,32,224,'150')+zM(196,96,196,138,'35')+zT(268,80,'30 tief','middle',11)+zT(268,110,'an der Wand','middle',11)+zT(268,126,'festschrauben','middle',11)+zT(268,156,'Schweres','middle',11)+zT(268,172,'nach unten','middle',11)+zT(268,202,'kühl und dunkel','middle',11)});
+    zM(48,238,180,238,'80')+zM(32,56,32,224,'140')+zM(196,96,196,138,'etwa 40')+zT(268,80,'30 tief','middle',11)+zT(268,110,'an der Wand','middle',11)+zT(268,126,'festschrauben','middle',11)+zT(268,156,'Schweres','middle',11)+zT(268,172,'nach unten','middle',11)+zT(268,202,'kühl und dunkel','middle',11)});
 const hobelBild=()=>zP('M6 46 L62 20 L74 32 L18 60 Z','#c9a06a')+zP('M34 34 L42 30 L48 44 L40 48 Z','#8a8f94');
 const stampferBild=()=>zP('M10 58 L44 36 L40 26 L64 12 Q78 24 70 40 L50 46 L44 40 L14 64 Z','#c9a06a');
 
@@ -5312,8 +5312,8 @@ Object.assign(ZEICH,{
     zR(218,62,80,80,'#c9a06a')+zC(258,102,4)+zM(218,160,298,160,'16')+zM(312,62,312,142,'16')+zT(258,190,'Loch für die Schnur','middle',10.5)+zT(170,236,'Alle Maße in cm · Knödel ohne Netz','middle',10.5),
   schnur:()=>zT(170,50,'Aus zwei Faserbündeln wird eine Schnur','middle',11)+
     [0,1,2,3,4,5,6,7].map(i=>zL(30+i*34,110,64+i*34,140,'#7d6a34',7)+zL(30+i*34,140,64+i*34,110,'#b7a46a',7)).join('')+zM(30,175,302,175,'so lang du willst')+zT(170,205,'Jedes Bündel rechts drehen, beide links zusammenlegen','middle',10.5),
-  loeffel:()=>zT(100,44,'von oben','middle',11)+zP('M40 80 Q96 62 110 100 Q96 138 40 120 Q24 100 40 80 Z','#d8b47a')+zP('M108 92 L300 94 L300 108 L108 108 Z','#d8b47a')+`<ellipse cx="66" cy="100" rx="30" ry="18" fill="#a9743f"/>`+zM(30,160,300,160,'30')+zM(20,76,20,124,'7')+zT(170,200,'Das Mark in der Mitte des Holzes muss weg','middle',11)+zT(170,222,'Maserung läuft der Länge nach','middle',11),
-  mauer:()=>zT(170,42,'Schnitt durch die Mauer','middle',11)+zP('M70 200 L250 200 L250 224 L70 224 Z','#cfc9b8')+[0,1,2,3].map(i=>zR(92+i*6,176-i*32,70,30,'#bdb7a8',6)+zR(166+i*6,176-i*32,52,30,'#a8a296',6)).join('')+zP('M230 80 L262 80 L262 200 L230 200 Z','#cfc9b8')+zM(60,200,60,224,'20')+zM(284,80,284,200,'50 bis 70')+zT(110,70,'10° geneigt','middle',11)+zT(170,243,'unten Schotter, hinten Schotter, keine Erde, kein Mörtel','middle',10.5)});
+  loeffel:()=>zT(100,44,'von oben','middle',11)+zP('M40 80 Q96 62 110 100 Q96 138 40 120 Q24 100 40 80 Z','#d8b47a')+zP('M108 92 L300 94 L300 108 L108 108 Z','#d8b47a')+`<ellipse cx="66" cy="100" rx="30" ry="18" fill="#a9743f"/>`+zM(30,160,300,160,'30')+zM(20,76,20,124,'6')+zT(170,200,'Das Mark in der Mitte des Holzes muss weg','middle',11)+zT(170,222,'Maserung läuft der Länge nach','middle',11),
+  mauer:()=>zT(170,42,'Schnitt durch die Mauer','middle',11)+zP('M70 200 L250 200 L250 224 L70 224 Z','#cfc9b8')+[0,1,2,3].map(i=>zR(92+i*6,176-i*32,70,30,'#bdb7a8',6)+zR(166+i*6,176-i*32,52,30,'#a8a296',6)).join('')+zP('M230 80 L262 80 L262 200 L230 200 Z','#cfc9b8')+zM(60,200,60,224,'14')+zM(284,80,284,200,'60')+zT(110,70,'10° geneigt','middle',11)+zT(170,243,'unten Schotter, hinten Schotter, keine Erde, kein Mörtel','middle',10.5)});
 FRISCH.thymian=['Thymian',/Thymian/];
 
 // Meisterstück: ab dem dritten Stück, wenn kein Fehler dabei war
