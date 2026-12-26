@@ -114,6 +114,20 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - b) Du nennst nach jedem Hochladen die Versionsnummer
 - Stand: erledigt
 
+### 15. In Wald und Wiese fehlen die Zutaten für die Gerichte
+- Das merkst du: Im Juni findet man vor allem Laub, Reisig und Käfer, die Zutaten fast nie.
+- Ursache: Der Zufall wählt aus sehr vielen Arten. Bucheckern und Eicheln wuchsen gar nicht.
+- Lösung: Zutaten der offenen Rezepte wachsen sicher (quellen/werkstatt/zutaten/).
+- Stand: entschieden (Wunsch 26.12.), an den Einbau-Strang gegeben
+
+### 16. Brombeeren und Himbeeren gibt es schon im Juni
+- Das merkst du: Sie wachsen im Spiel ab Juni, reif sind sie draußen erst ab Juli.
+- Ursache: Das Spiel kennt nur Jahreszeiten, keine Monate, für diese Beeren.
+- Lösungen:
+  - a) Erst ab Juli wachsen lassen **(Empfehlung)**
+  - b) So lassen
+- Stand: offen
+
 ## Erledigt
 
 - 14. Vogelfrage kam nie (nur 12 Stimmen): erledigt, jetzt 26 Vögel im Stimmen-Quiz (26.12.).
