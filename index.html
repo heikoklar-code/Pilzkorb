@@ -5060,9 +5060,10 @@ const ZEICH={
     zL(100,148,240,150,'#4a2f16',7)+zL(112,160,150,128,'#4a2f16',5)+zL(228,162,192,128,'#4a2f16',5)+zL(70,126,130,96,'#6b4522',2.5)+zL(214,98,272,132,'#6b4522',2.5)+zL(150,88,198,80,'#6b4522',2.5)+
     zT(170,180,'Höhle mit Stroh','middle',11)+zT(170,118,'dicke Äste','middle',11,'#fff')+zT(170,78,'Laub und Reisig','middle',11,'#fff')+zR(34,184,28,20,'#3a2410')+zM(34,178,62,178,'10 × 10')+zM(24,222,316,222,'etwa 150 breit')+zM(330,62,330,204,'etwa 80')+zT(170,243,'schattig, ruhig, Eingang weg vom Wetter','middle',10.5),
   futter:()=>zT(110,42,'von vorn','middle',11)+zT(266,42,'darauf achten','middle',11)+
-    zP('M34 86 L112 46 L190 86 L182 96 L112 62 L42 96 Z','#b98a52')+zR(60,86,10,108)+zR(154,86,10,108)+zR(82,90,60,90,'#dbeef2')+[0,1,2,3,4,5,6,7,8].map(i=>zC(90+(i%3)*22,140+Math.floor(i/3)*12,3,'#d8a03c')).join('')+zR(44,194,136,14)+
-    zM(44,226,180,226,'30')+zM(150,180,150,194,'2')+zM(34,96,34,194,'25')+zT(112,82,'Silo','middle',10.5)+
-    zT(266,70,'Boden 30 × 25','middle',11)+zT(266,90,'mit Rand, 2 hoch','middle',11)+zT(266,118,'Dach steht über,','middle',11)+zT(266,134,'Futter bleibt trocken','middle',11)+zT(266,162,'Vögel stehen nicht','middle',11)+zT(266,178,'im Futter','middle',11)+zT(266,212,'Plexiglas vorn und hinten','middle',10.5),
+    zP('M28 100 L112 52 L196 100 L188 110 L112 68 L36 110 Z','#b98a52')+zR(104,48,16,8)+zR(58,98,10,82)+zR(156,98,10,82)+zR(58,112,108,8)+zL(68,140,88,120,'#6b4522',6)+zL(156,140,136,120,'#6b4522',6)+
+    zR(44,180,136,18)+[0,1,2,3,4,5,6,7,8,9,10].map(i=>zC(60+i*10,178-(i%2)*3,3,'#d8a03c')).join('')+
+    zM(44,214,180,214,'35')+zM(194,180,194,198,'4')+zM(36,82,36,180,'25')+
+    zT(266,70,'Boden 35 × 30','middle',11)+zT(266,90,'Rand 4 hoch','middle',11)+zT(266,118,'Dach steht über,','middle',11)+zT(266,134,'Futter bleibt trocken','middle',11)+zT(266,162,'Kleine Löcher im','middle',11)+zT(266,178,'Boden lassen Wasser ab','middle',11),
   besen:()=>zL(30,120,230,120,'#a9743f',9)+zP('M180 108 L314 82 L320 160 L180 132 Z','#8c6a3c')+[0,1,2,3,4,5,6].map(i=>zL(186,112+i*3,316,86+i*11.5,'#4a2f16',1.1)).join('')+zL(196,104,196,137,'#8a8f94',4)+zL(222,99,222,142,'#8a8f94',4)+
     zM(30,66,320,66,'150 im Ganzen')+zM(30,150,180,150,'Stiel aus Hasel, 3 dick')+zM(184,186,320,186,'Reiser 50 bis 60')+zT(209,88,'Draht 2,5 mm','middle',11)+zT(170,222,'Birken- oder Haselreisig, im Herbst oder Winter geschnitten','middle',11),
   korb:()=>zT(86,42,'Boden von oben','middle',11)+zT(252,42,'Korb von der Seite','middle',11)+
@@ -5097,10 +5098,10 @@ const PLAN={
     nutz:'Meisen brüten darin. Von April bis Juli bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Die Bretter nach Plan anzeichnen und sägen','Das Einflugloch bohren und vier kleine Löcher in den Boden','Boden und Seitenwände an die Rückwand schrauben','Vorderwand so befestigen, dass man sie öffnen kann','Das Dach aufschrauben','Im Herbst in 2 bis 3 m Höhe aufhängen, Loch nach Osten'],
     merk:['32 mm für die Kohlmeise, 26 bis 28 mm für die Blaumeise.','Keine Sitzstange: Sie hilft nur den Räubern.','Nach der Brutzeit das alte Nest herausnehmen.']},
-  futter:{g:'tier',n:'Futterhaus mit Silo',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[199,222,54],pfahl:1,mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
+  futter:{g:'tier',n:'Futterhaus',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[199,222,54],pfahl:1,mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
     nutz:'Im Winter kommen Vögel. Von November bis Februar bringt dir das Zuschauen jeden Monat 2 Wissen.',
-    s:['Den Boden mit einem niedrigen Rand bauen','Zwei Pfosten auf den Boden schrauben','Die Scheiben für das Silo einsetzen, unten 2 cm Spalt lassen','Ein Dach mit Überstand aufschrauben','Hoch aufhängen oder auf einen Stamm setzen, sicher vor Katzen','Körner einfüllen und das Haus sauber halten'],
-    merk:['Im Silo bleibt das Futter trocken und sauber.','Brot und Salziges gehören nicht ins Futterhaus.','Liegen kranke oder tote Vögel da, hört man mit dem Füttern auf und reinigt alles.']},
+    s:['Die Futterschale bauen: ein Boden mit niedrigem Rand und kleinen Ablauflöchern','In jede Ecke der Schale einen Pfosten festschrauben','Die Pfosten oben mit Leisten verbinden und schräg abstützen','Die Sparren für das spitze Dach aufsetzen','Das Dach von unten nach oben mit Brettchen decken und die Firststange festbinden','Auf einen Stamm schrauben, sicher vor Katzen, und Körner einfüllen'],
+    merk:['Das weite Dach hält das Futter trocken. Fülle lieber wenig und öfter nach.','Brot und Salziges gehören nicht ins Futterhaus.','Liegen kranke oder tote Vögel da, hört man mit dem Füttern auf und reinigt alles.']},
   rahmen:{g:'hof',n:'Trockenrahmen',img:'trockenrahmen',w:60,p:12,t:24,hof:[0,-52,50],tf:'translate(150 226) skewX(14) skewY(10) scale(.62 1)',mat:{bretter:2,leinen:1},wz:['Säge','Schrauben und Schraubendreher','Tacker'],falsch:['Plastikfolie','Lack'],
     nutz:'Deine Kräuter trocknen sauber. Jede Anwendung in der Heilkunde bringt 2 Punkte mehr.',
     s:['Vier Leisten auf Länge sägen','Die Leisten zu einem Rahmen verschrauben','Leinen straff darüber spannen und festtackern','Vier kleine Füße unter die Ecken schrauben','Kräuter locker in einer Lage auflegen','Luftig und schattig aufstellen, bis die Kräuter rascheln'],
@@ -5158,7 +5159,7 @@ const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
 const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
 // Zu diesem Schritt gibt es (noch) kein passendes Bild
-const SCHRITT_FEHLT=['insekt_5'];
+const SCHRITT_FEHLT=['futter_1','futter_2','futter_3','futter_4','insekt_5'];
 const schrittBild=(k,i,ersatz)=>i<0||PLAN[k].ob||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;

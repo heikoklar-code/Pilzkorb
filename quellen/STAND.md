@@ -182,3 +182,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Altes Handwerk und Meisterstück eingebaut (Heikos Karte „Ja, einbauen“; nach R57, noch in keinem Paket). Beim Paket in Anleitung und Plakat.
 - Paket R58 (26.12.): gebaut aus Commit 4052778 gegen R57 (ecf70e2), mit Anleitung und Plakat. Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R58 läuft.
 - 26.12.: Futterhaus steht auf einem Foto-Stamm, der Bienenstand rückte nach rechts (nach R58, noch in keinem Paket).
+- 26.12.: Futterhaus ohne Silo eingebaut (neue Schritte, Bild 5 und 6; Bild 1 bis 4 fehlen noch, Serie 383) (nach R58, noch in keinem Paket).
