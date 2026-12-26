@@ -114,7 +114,7 @@ dampf('johannis','Schwarzer Johannisbeersaft',{},['schwarze Johannisbeeren','Was
 dampf('heidelsaft','Heidelbeersaft',{'heidel':2},['Heidelbeeren','Wasser','nach Wunsch Zucker','saubere Flaschen'],'heidel',
  S('hk6_heidelsaft_sammeln','Heidelbeeren mit der Hand pflücken','Die reifen Beeren mit der Hand pflücken, ohne Kamm, damit die Sträuchlein heil bleiben.','Blau bereift, die Finger werden dunkel.','Nimm nur, was du verbrauchst.'),
  S('hk6_heidelsaft_vor','Heidelbeeren waschen','Gründlich waschen und Blättchen herauslesen.','Nur Beeren im Sieb.'),
- 'Etwa 1,5 Stunden: verlesen, 40 Minuten entsaften, abfüllen','tiefblauer','Saft ist fein, aber bei Durchfall greif zu den getrockneten.','Blaue Zunge inklusive.',
+ 'Etwa 1,5 Stunden: verlesen, 40 Minuten entsaften, abfüllen','dunkelvioletter','Saft ist fein, aber bei Durchfall greif zu den getrockneten.','Blaue Zunge inklusive.',
  ['Im Juli ging es mit Körbchen in den Wald, und am Abend hatten alle blaue Münder. Ein Teil der Beeren wurde zu Saft.',
   'Waldbeeren wäschst du gründlich. Beim Dämpfen wird es weit über 60 Grad heiß, das macht auch Eier vom Fuchsbandwurm unschädlich, falls welche daran wären. Einfrieren allein tut das nicht.',
   'Gut zu wissen, damit du nicht durcheinanderkommst: Gegen leichten Durchfall und wunde Stellen im Mund sind die getrockneten Beeren anerkannt, für Erwachsene und Kinder ab zwölf. Frische Beeren und Saft wirken nicht so. Viel davon kann den Darm sogar lockern.'],

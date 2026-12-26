@@ -85,3 +85,25 @@ M = {
  'hk6_kartoffel_weg': 'eine Hand gießt braun gewordenen Saft aus einer weißen Porzellanschale in ein Spülbecken',
  'hk6_kartoffel_fertig': klein('trübem hellbeigem', 'eine geschälte Kartoffel'),
 }
+
+# Zweiter Versuch für die 15 aussortierten Bilder der Serie386 (noch nicht bestellt, erst nach Heikos Ja)
+DT = 'ein Dampfentsafter aus drei gestapelten Edelstahltöpfen mit Edelstahlgriffen, flachem Boden, Glasdeckel mit Metallknopf und rotem Ablaufschlauch mit Klemme'
+LEER = 'eine vollkommen leere, saubere schlanke Glasflasche mit weißem Bügelverschluss'
+WH = 'wilde Waldheidelbeeren (Vaccinium myrtillus): sehr kleine, einzeln stehende, fast schwarzblaue runde Beeren an niedrigen grünen kantigen Stängeln mit kleinen hellgrünen, spitzen, fein gesägten Blättern'
+NEU = {
+ 'hk6_saftgrund_bereit': f'Küchentisch: {DT}, mehrere leere Flaschen mit Bügelverschluss, Metalltrichter, Tuch, eine Schüssel reifer Beeren',
+ 'hk6_sanddorn_bereit': f'Küchentisch: Sanddornzweige mit orangen Beeren und schmalen silbergrünen Blättern, Gartenschere, Handschuhe, leere Schüssel, feines Sieb, {LEER}',
+ 'hk6_johannis_bereit': f'Küchentisch: schwarze Johannisbeeren mit Rispen in einer Schüssel, {DT}, {LEER}, Schale Zucker',
+ 'hk6_quitte_bereit': f'Küchentisch: ganze gelbe Quitten mit grauem Flaum, trockenes Tuch, Messer, leeres Holzbrett, {DT}, {LEER}',
+ 'hk6_heidelsaft_bereit': f'Küchentisch: ein Körbchen voll {WH}, {DT}, {LEER}, Schale Zucker',
+ 'hk6_heidelsaft_sammeln': f'eine Hand pflückt im Wald einzelne Beeren; {WH}',
+ 'hk6_heidelsaft_vor': 'sehr kleine, fast schwarzblaue wilde Waldheidelbeeren, erbsengroß und kleiner, mit dunklen Saftflecken, werden in einem Metallsieb unter fließendem Wasser gewaschen',
+ 'hk6_heidelsaft_trocken': 'eine kleine Holzschale mit getrockneten wilden Waldheidelbeeren: winzige, runzlige, schwarze Kügelchen, klein wie Pfefferkörner',
+ 'hk6_heidelsaft_abfuellen': f'sehr dunkler violettroter Saft läuft aus dem roten Schlauch in eine schlanke Glasflasche mit offen zur Seite geklapptem Bügelverschluss auf einem Tuch, dahinter {DT}',
+ 'hk6_heidelsaft_fertig': f'eine schlanke Glasflasche mit weißem Bügelverschluss, verschlossen, gefüllt mit sehr dunklem violettrotem Saft, vorn ein leeres cremefarbenes Papieretikett ohne jede Schrift, daneben ein Zweiglein; {WH}',
+ 'hk6_loewensaft_waschen': 'zwei Hände bürsten in einer Schüssel Wasser eine junge Löwenzahnpflanze mit Wurzel und gezähnten Blättern sauber, nur Blätter und Wurzel, keine Blüten und keine Knospen',
+ 'hk6_loewensaft_stampfen': 'gehackte grüne Löwenzahnblätter und Wurzelstücke werden in einem hellen Steinmörser mit Holzstößel zu grünem Brei gestampft, nur Blätter und Wurzeln, keine Blüten',
+ 'hk6_birke_bohren': 'zwei Hände bohren mit einem Handbohrer in einen lebenden, stehenden Birkenstamm etwa kniehoch, leicht schräg nach oben; unten Waldboden mit Moos, der Stamm läuft oben aus dem Bild heraus und ist nirgends abgesägt',
+ 'hk6_birke_wachs': 'ein Finger verschließt mit gelblichem Baumwachs ein kleines Loch in einem lebenden, stehenden Birkenstamm; unten Waldboden mit Moos, der Stamm läuft oben aus dem Bild heraus und ist nirgends abgesägt',
+ 'hk6_krautsaft_topf': 'ein graublauer Steinguttopf von schräg oben, fein gehobeltes Weißkraut ganz unter trübem Saft, darauf ein großes glattes blassgrünes Weißkohlblatt mit dicker heller Mittelrippe und zwei saubere graue Flusssteine',
+}

@@ -1,14 +1,14 @@
 # Heilkunde Stufe 6 "Säfte" (Entwurf, 26.12.2026)
 
 **Fertig:** Grundtechnik am Anfang (`saftgrund`) und 12 Säfte: Texte, Merksätze, Fragen, 13 Durchspiel-Seiten.
-**Bilder:** 73 bestellt am 26.12. (Serie 386, batch_6b2fe8ff7fbc8190a61333e7a686b13d, nicht noch einmal bestellen), Ablage `/mnt/project-files/heilkunde/bilder/Serie386/`. Bis sie eingebaut sind, steht "Bild folgt".
+**Bilder:** Serie 386 (26.12.) geliefert und angesehen: 58 von 73 liegen in `img/motive/` (`hk6_*`), Etiketten selbst beschriftet. 15 aussortiert (leere Flasche beim Bereitlegen, Kulturheidelbeeren statt Waldheidelbeeren, Löwenzahn mit Blüten, abgesägter Birkenstamm, falsches Blatt im Krauttopf); neue Motive in `quelle6/motive6.py` (`NEU`), erst nach Heikos Ja bestellen. Bis dahin steht dort "Bild folgt".
 Reihenfolge: saftgrund, holunder, sanddorn, schlehe, johannis, heidelsaft, quitte, nesselsaft, loewensaft, wegsaft, birke, krautsaft, kartoffel.
 Nichts in index.html. Heiko hat die Texte noch nicht geprüft.
 
 **Ändern:** nur `quelle6/daten6.py` und `quelle6/fragen6.py`, dann `python3 -B quellen/werkstatt/heilkunde/quelle6/schreib6.py`.
 Ansehen: `python3 -B quellen/werkstatt/heilkunde/muster/bauen.py SCHLÜSSEL ZIEL.html`.
 
-**Etikett:** Die Flaschen werden mit leerem Etikett bestellt. Den Namen danach selbst ins Bild schreiben (Schrift aus `fonts/`), damit er richtig geschrieben ist.
+**Etikett:** Die Namen sind nachträglich ins Bild geschrieben (Grandstander). Bei Neubestellungen wieder so machen.
 
 **Quellen:**
 - Dampfentsafter, Abfüllen: https://www.lidl.de/c/anleitung-dampfentsafter-richtig-nutzen/s10005522 · https://www.nabu.de/aktiv-werden/tipps-und-anleitungen/ernaehrung/fluessiges-obst-selbstgemacht
