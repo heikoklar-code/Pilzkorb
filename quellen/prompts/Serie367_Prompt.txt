@@ -1,0 +1,24 @@
+Erstelle 20 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Alles ist sauber, gepflegt und handgemacht wie in einer alten Bauernküche. Hände gehören immer Erwachsenen und sind natürlich mit fünf Fingern.
+
+1. ei_kirschen.png: Fertig eingemachte dunkelrote süße Kirschen ohne Stiele in klarem Saft, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+2. ei_sauerkirschen.png: Fertig eingemachte leuchtend hellrote Sauerkirschen ohne Stiele in rotem Saft, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+3. ei_zwetschgen.png: Fertig eingemachte halbierte blauviolette Zwetschgen mit gelblichem Fruchtfleisch in rötlichem Saft, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+4. ei_apfelmus.png: Hellgelbes feines Apfelmus bis kurz unter den Rand, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+5. ei_birnen.png: Geschälte, halbierte, entkernte helle Birnen in klarem Saft, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+6. ei_quitten.png: Goldgelbe geschälte Quittenspalten in hellrosa Saft, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+7. ei_bohnen.png: Grüne Stangen- und Buschbohnen in Stücken, in klarem Salzwasser, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+8. ei_rotebete.png: Dunkelrote Rote-Bete-Scheiben in dunkelrotem Sud, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+9. ei_kuerbis.png: Orange Kürbiswürfel in klarem Sud, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+10. ei_sauregurken.png: Kleine ganze Einlegegurken mit Dilldolden und gelben Senfkörnern in leicht trübem Salzwasser, in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, geschlossen
+11. ei_saurebohnen.png: Lange grüne Bohnen, olivgrün vergoren, in leicht trübem Salzwasser, in: ein hohes klares Glas mit weitem Hals, ohne Deckel, mit einem kleinen runden Glasgewicht oben
+12. ei_sauremoehren.png: Aufrecht dicht stehende Möhrenstifte in leicht trübem Salzwasser, in: ein hohes klares Glas mit weitem Hals, ohne Deckel, mit einem kleinen runden Glasgewicht oben
+13. ei_s_fuellen.png: Zwei Hände füllen mit einem hölzernen Löffel entsteinte dunkelrote Kirschen in: ein klares rundes Einweckglas mit flachem Glasdeckel, orangefarbenem Gummiring und zwei Metallklammern, der Deckel liegt daneben
+14. ei_s_kessel.png: Ein großer dunkelblauer emaillierter Einkochtopf von schräg oben ohne Deckel, darin im heißen Wasser drei gleiche geschlossene Einweckgläser mit Kirschen, leichter Dampf
+15. ei_s_abkuehlen.png: Drei gleiche geschlossene Einweckgläser mit Kirschen, Glasdeckel, orangefarbenem Gummiring und Metallklammern, stehen zum Abkühlen auf einem weißen Leinentuch mit roten Streifen
+16. ei_s_deckel.png: Eine Hand hebt ein gefülltes Einweckglas mit Kirschen nur am flachen Glasdeckel an, ohne Metallklammern, der Deckel sitzt fest mit orangefarbenem Gummiring
+17. ei_s_lake.png: Eine Hand gießt aus einem weißen Emaillekrug klares Salzwasser über Möhrenstifte in: ein hohes klares Glas mit weitem Hals, ohne Deckel
+18. ei_s_beschweren.png: Zwei Finger legen ein rundes Glasgewicht auf grüne Bohnen unter Salzwasser in: ein hohes klares Glas mit weitem Hals, ohne Deckel
+19. ei_s_salzen.png: Eine Hand streut grobes weißes Salz in eine braune Tonschüssel voll fein gehobeltem Weißkohl
+20. ei_s_stampfen.png: Zwei Hände drücken mit einem hölzernen Krautstampfer fein gehobelten Weißkohl in einen grauen Steinguttopf, etwas Saft steht am Rand
+
+Nenne die ZIP-Datei genau: Serie367_Pilzkorb.zip
