@@ -439,3 +439,8 @@ Ersatz für aussortierte Bilder aus Serie 386. Keine Artbilder. Von Heiko am 26.
 ## Serie 391 (26.12.2026): Naturkunde Muster Auerhuhn, Bild 2 und 4 neu
 2 Bilder `nk_auerhuhn_2`, `_4`, Ersatz aus Serie 388. Von Heiko am 26.12. freigegeben („ja“ auf 2 Bilder). Sammelauftrag über die API.
 Auftrag batch_6b2ff02d02308190a44bda24cb510709 (nicht noch einmal bestellen).
+
+
+## Serie 392 (26.12.2026): Naturkunde Bilder je Stufe, Etappe 1 (5 Start-Pilze)
+35 Bilder `nk_<art>_1..7` für steinpilz, pfifferling, maronenroehrling, fliegenpilz, knollenblaetterpilz. Von Heiko am 26.12. freigegeben („A“ auf „35 Bilder, etwa 15 bis 25 US-Cent“). Sammelauftrag über die API.
+Auftrag batch_6b2ff46bbef88190a66ee668408663d7 (nicht noch einmal bestellen).
