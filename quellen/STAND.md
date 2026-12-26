@@ -199,3 +199,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Wiedersehen-Texte Gruppe 1 (5 Käfer) eingebaut (quellen/wissen/wiedersehen/bauen.py).
 - 26.12.: Wiedersehen-Texte Gruppe 2 (5 Tiere) eingebaut.
 - 26.12.: Wiedersehen-Texte Gruppe 3 (5 Tiere) eingebaut.
+- 26.12.: Wiedersehen-Texte Gruppe 4 eingebaut.
