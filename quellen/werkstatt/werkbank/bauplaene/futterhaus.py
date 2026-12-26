@@ -22,33 +22,33 @@ for s in (-1,1):
 for sx in (-1,1):
     for sy in (-1,1): add(2,box(*sorted((sx*160,sx*200)),*sorted((sy*110,sy*150)),18,268))
 for s in (-1,1):
-    add(3,box(-200,200,*sorted((s*110,s*150)),268,288))
-    add(3,box(*sorted((s*160,s*200)),-110,110,268,288))
+    add(2,box(-200,200,*sorted((s*110,s*150)),268,288))
+    add(4,box(*sorted((s*160,s*200)),-110,110,268,288))
 for sx in (-1,1):
     for sy in (-1,1):
-        add(4,prism('y',[(sx*160,162),(sx*54,268),(sx*110.6,268),(sx*160,218.6)],*sorted((sy*130,sy*150))))
+        add(2,prism('y',[(sx*160,162),(sx*54,268),(sx*110.6,268),(sx*160,218.6)],*sorted((sy*130,sy*150))))
 for s in (-1,1):
     xa,xb=sorted((s*160,s*200))
     add(5,prism('x',[(-170,288),(170,288),(150,308),(-150,308)],xa,xb))
-    for t in (-1,1): add(5,prism('x',[(0,458),(t*210,248),(t*224.14,262.14),(0,486.28)],xa,xb))
-    add(5,prism('x',[(0,486.28),(-50,436.28),(50,436.28)],*sorted((s*150,s*160))),'keil')
+    for t in (-1,1): add(6,prism('x',[(0,458),(t*210,248),(t*224.14,262.14),(0,486.28)],xa,xb))
+    add(6,prism('x',[(0,486.28),(-50,436.28),(50,436.28)],*sorted((s*200,s*210))),'keil')
 R=math.sqrt(.5)
 def roofpt(t,s,o):  # s = Abstand vom First entlang der Dachschräge, o = Abstand nach außen
     return (t*(s*R+o*R), 486.28-s*R+o*R)
 for t in (-1,1):
-    add(6,prism('x',[roofpt(t,300,0),roofpt(t,320,0),roofpt(t,320,10),roofpt(t,300,10)],-260,260))
+    add(7,prism('x',[roofpt(t,300,0),roofpt(t,320,0),roofpt(t,320,10),roofpt(t,300,10)],-260,260))
     for k,(su,sl) in enumerate([(240,320),(180,260),(120,200),(60,140),(-6 if t<0 else 0,80)]):
-        add(6,prism('x',[roofpt(t,su,0),roofpt(t,sl,10),roofpt(t,sl,20),roofpt(t,su,10)],-260,260),'dach%d'%(k%2))
-add(7,prism('x',[(15*math.cos(a),508+15*math.sin(a)) for a in np.linspace(0,2*math.pi,15)[:-1]],-262,262),'stock')
+        add(7,prism('x',[roofpt(t,su,0),roofpt(t,sl,10),roofpt(t,sl,20),roofpt(t,su,10)],-260,260),'dach%d'%(k%2))
+add(8,prism('x',[(15*math.cos(a),508+15*math.sin(a)) for a in np.linspace(0,2*math.pi,15)[:-1]],-262,262),'stock')
 for cx in (-130,0,130):
-    add(7,prism('x',[(17*math.cos(a),508+17*math.sin(a)) for a in np.linspace(0,2*math.pi,15)[:-1]],cx-4,cx+4),'schnur')
-    for t in (-1,1): add(7,prism('x',[(t*9,494),(t*24,481),(t*29,485),(t*14,500)],cx-3,cx+3),'schnur')
-add(8,prism('z',[(95*math.cos(a),75*math.sin(a)) for a in np.linspace(0,2*math.pi,25)[:-1]],-330,0),'stamm')
+    add(8,prism('x',[(17*math.cos(a),508+17*math.sin(a)) for a in np.linspace(0,2*math.pi,15)[:-1]],cx-4,cx+4),'schnur')
+    for t in (-1,1): add(8,prism('x',[(t*9,494),(t*24,481),(t*29,485),(t*14,500)],cx-3,cx+3),'schnur')
+add(9,prism('z',[(95*math.cos(a),75*math.sin(a)) for a in np.linspace(0,2*math.pi,25)[:-1]],-330,0),'stamm')
 rng=np.random.default_rng(3)
 for i in range(260):
     cx,cy=rng.uniform(-185,185),rng.uniform(-135,135)
     if abs(cx)>150 and abs(cy)>100: continue
-    add(8,prism('z',[(cx+5*math.cos(a),cy+3.5*math.sin(a)) for a in (0,1.57,3.14,4.71)],18,23),'korn')
+    add(9,prism('z',[(cx+5*math.cos(a),cy+3.5*math.sin(a)) for a in (0,1.57,3.14,4.71)],18,23),'korn')
 FARBE={'holz':(222,190,140),'loch':(70,45,25),'keil':(196,160,110),'dach0':(186,146,100),'dach1':(170,130,88),'stock':(140,100,60),'schnur':(90,70,45),'stamm':(120,88,58),'korn':(196,150,60)}
 NEU={'holz':(240,156,70),'loch':(70,45,25),'keil':(214,120,45),'dach0':(232,140,60),'dach1':(214,120,45),'stock':(214,110,35),'schnur':(150,60,20),'stamm':(120,88,58),'korn':(214,160,50)}
 # ---------- Zeichner mit Tiefenpuffer
@@ -94,10 +94,15 @@ def render(upto,neu,punkte=(),az=-38,el=24,W=1500,H=1150,nur=None,fit=None,below
         edge[:H-dy,:W-dx]|=ids[:H-dy,:W-dx]!=ids[dy:,dx:]
     col[edge]=(55,38,22)
     img=Image.fromarray(col); d=ImageDraw.Draw(img)
-    for q in punkte:
-        X,Y,Z=pr(np.array(q,float))
-        if Z>zb[max(int(Y)-12,0):int(Y)+13,max(int(X)-12,0):int(X)+13].max()+5: continue
-        d.ellipse((X-9,Y-9,X+9,Y+9),outline=(200,0,0),width=4); d.ellipse((X-2,Y-2,X+2,Y+2),fill=(200,0,0))
+    for q,n in punkte:
+        q=np.array(q,float); n=np.array(n,float); n/=np.linalg.norm(n)
+        if n@fw>.3: continue   # Schraube von der abgewandten Seite
+        X,Y,Z=pr(q); X2,Y2,_=pr(q+n*75)
+        L=math.hypot(X2-X,Y2-Y)
+        if L<12: continue
+        ux,uy=(X2-X)/L,(Y2-Y)/L
+        d.line((X+ux*10,Y+uy*10,X2,Y2),fill=(190,0,0),width=5)
+        d.polygon([(X,Y),(X+ux*18-uy*9,Y+uy*18+ux*9),(X+ux*18+uy*9,Y+uy*18-ux*9)],fill=(190,0,0))
     b=io.BytesIO(); img.save(b,'PNG'); return 'data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
 # ---------- 2D-Zeichnungen mit Maßen
 class Svg:
@@ -209,40 +214,87 @@ def zuschnitt():
     return g.out()
 # ---------- Seiten
 def punkte(step):
-    P=[]
-    S=(-1,1)
-    if step==1: P=[(x,s*170,9) for s in S for x in (-150,0,150)]+[(s*220,y,9) for s in S for y in (-90,90)]
-    if step==2: P=[(sx*170,sy*170,28) for sx in S for sy in S]+[(sx*220,sy*120,40) for sx in S for sy in S]
-    if step==3: P=[(sx*x,sy*130,288) for sx in S for sy in S for x in (170,190)]+[(sx*180,sy*150,278) for sx in S for sy in S]
-    if step==4: P=[(sx*131,sy*150,191) for sx in S for sy in S]+[(sx*82,sy*150,240) for sx in S for sy in S]
-    if step==5: P=[(sx*200,sy*165,292) for sx in S for sy in S]+[(sx*180,sy*60,308) for sx in S for sy in S]
-    if step==6: P=[(sx*180,*roofpt(sy,s-12,19)) for sx in S for sy in (-1,) for s in (320,260,200,140,80)]
-    if step==8: P=[(x,y,19) for x in (-40,40) for y in (-30,30)]
+    P=[]; S=(-1,1); X=lambda s:(s,0,0); Y=lambda s:(0,s,0); Z=(0,0,1)
+    if step==1: P=[((x,s*170,9),Y(s)) for s in S for x in (-150,0,150)]+[((s*220,y,9),X(s)) for s in S for y in (-90,90)]
+    if step==2:
+        for t in S:
+            P+=[((sx*x,t*130,288),Z) for sx in S for x in (170,190)]
+            P+=[((sx*200,t*140,190),X(sx)) for sx in S]+[((sx*82,t*140,288),Z) for sx in S]
+    if step==3: P=[((sx*170,sy*170,28),Y(sy)) for sx in S for sy in S]+[((sx*220,sy*120,40),X(sx)) for sx in S for sy in S]+[((sx*180,sy*130,0),(0,0,-1)) for sx in S for sy in S]
+    if step==4: P=[((sx*180,sy*150,278),Y(sy)) for sx in S for sy in S]
+    if step==5: P=[((sx*180,sy*60,308),Z) for sx in S for sy in S]
+    if step==6: P=[((sx*210,y,z),X(sx)) for sx in S for y,z in ((-28,446),(-13,460),(13,460),(28,446))]+[((sx*180,sy*174,312),(0,sy,1)) for sx in S for sy in S]
+    if step==7: P=[((sx*180,*roofpt(sy,s-12,20 if s!=312 else 20)),(0,sy,1)) for sx in S for sy in S for s in (312,260,200,140,80)]
+    if step==9: P=[((x,y,18),Z) for x in (-40,40) for y in (-30,30)]
     return P
+def drin(pt,faces):
+    cen=np.mean([v for f in faces for v in f],axis=0)
+    for f in faces:
+        A=np.array(f,float); n=np.zeros(3)
+        for i in range(len(A)): n+=np.cross(A[i],A[(i+1)%len(A)])
+        n/=np.linalg.norm(n)
+        if n@(A.mean(0)-cen)<0: n=-n
+        if n@(pt-A.mean(0))>-.2: return False
+    return True
+def pruefe(laenge=230):
+    """Hinter jedem Schraubenkopf müssen 230 mm frei sein (Schraube und Schraubendreher)."""
+    schlecht=[]
+    for step in range(1,10):
+        da=[p for p in PARTS if p[0]<=step and p[1] not in('korn','loch')]
+        if step==2: da=[p for p in da if p[0]==2]
+        for q,n in punkte(step):
+            q=np.array(q,float); n=np.array(n,float); n/=np.linalg.norm(n)
+            for t in range(4,laenge,4):
+                treffer=[(p[0],p[1]) for p in da if drin(q+n*t,p[2])]
+                if step==7: treffer=[h for h in treffer if h[0]!=7]
+                if treffer: schlecht.append((step,tuple(q),t,treffer[0])); break
+    return schlecht
+def wand():
+    g=Svg(700,520,1.2,350,440)
+    g.rect(-200,268,200,288,fill='#e9d0a3')
+    for sx in (-1,1):
+        g.rect(min(sx*160,sx*200),18,max(sx*160,sx*200),268)
+        g.poly([(sx*160,162),(sx*54,268),(sx*110.6,268),(sx*160,218.6)],fill='#e4c795')
+    def pfeil(u1,v1,u2,v2,t,tx,ty,anchor='middle'):
+        (a,b),(c,d)=g.p(u1,v1),g.p(u2,v2)
+        g.e.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{d:.1f}" stroke="#b00" stroke-width="3" marker-end="url(#r)"/>')
+        if t: g.text(tx,ty,t,anchor,12)
+    for sx in (-1,1):
+        for x in (170,190): pfeil(sx*x,335,sx*x,291,'',0,0)
+        pfeil(sx*82,335,sx*82,291,'',0,0); pfeil(sx*252,190,sx*203,190,'',0,0)
+    g.text(-180,344,'2 × 4 × 50'); g.text(180,344,'2 × 4 × 50'); g.text(-82,344,'4 × 40'); g.text(82,344,'4 × 40')
+    g.text(-232,200,'4 × 60'); g.text(232,200,'4 × 60')
+    g.mass((-200,18),(200,18),-16,'400'); g.text(0,250,'D'); g.text(-180,90,'C'); g.text(180,90,'C'); g.text(-118,215,'F'); g.text(118,215,'F')
+    out=g.out()
+    return out.replace('<defs>','<defs><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#b00"/></marker>')
 SCHRITTE=[
  ('Die Futterschale bauen','Teile: Bodenbrett, A, B. Schrauben: 10 Stück 4 × 45.',
   ['Auf dem Bodenbrett (400 × 300) die 6 Lochpunkte nach der Draufsicht anzeichnen und mit 8 mm durchbohren. Ein Restholz unterlegen, dann reißt das Holz unten nicht aus.',
    'Eine lange Randleiste A an die lange Kante halten. Sie steht an beiden Enden 20 mm über. Unterkante Leiste und Unterkante Boden sind bündig.',
-   'Mit 3 mm vorbohren (durch Leiste in die Brettkante), Loch oben kurz ansenken, 3 Schrauben eindrehen. Dann die zweite Leiste A gegenüber.',
+   'Mit 3 mm vorbohren (durch Leiste in die Brettkante), Loch ansenken, 3 Schrauben eindrehen. Dann die zweite Leiste A gegenüber.',
    'Die kurzen Leisten B passen genau dazwischen. Je 2 Schrauben. Innen ist der Rand jetzt 32 mm hoch.']),
- ('Die vier Pfosten einsetzen','Teile: 4 × C. Schrauben: 4 Stück 5 × 60 (von unten), 8 Stück 4 × 45 (durch den Rand).',
-  ['Jeden Pfosten innen in eine Ecke stellen, er berührt zwei Randleisten. Auf dem Boden den Umriss nachfahren und die Mitte des Quadrats mit 5 mm durch den Boden bohren.',
-   'Pfosten wieder hinstellen, Boden auf die Seite legen, mit 3,5 mm in den Pfosten weiterbohren und von unten 1 Schraube 5 × 60 eindrehen. Kopf versenken.',
-   'Mit dem Winkel prüfen, dass der Pfosten senkrecht steht. Dann von außen durch den Rand: auf der langen Seite 28 mm, auf der kurzen 40 mm über der Unterkante, damit sich die Schrauben innen nicht treffen.']),
- ('Den oberen Rahmen aufsetzen','Teile: 2 × D, 2 × E. Schrauben: 8 Stück 4 × 50, 4 Stück 5 × 70.',
-  ['Eine Leiste D flach auf zwei Pfosten einer langen Seite legen, Enden bündig mit den Pfosten. Je Pfosten 2 Löcher bohren (10 mm links und rechts der Mitte), ansenken, 4 × 50 eindrehen. Ebenso die andere Seite.',
-   'Die kurzen Leisten E flach zwischen die beiden D schieben, außen bündig. Durch die 40 mm breite Leiste D in die Stirnseite von E (quer zur Faser) mit 3,5 mm vorbohren und je Ende 1 Schraube 5 × 70 eindrehen.',
-   'Beide Diagonalen über die Ecken messen. Sind sie gleich lang, steht der Rahmen rechtwinklig.']),
- ('Die vier Streben einbauen','Teile: 4 × F. Schrauben: 8 Stück 4 × 45.',
-  ['Jede Strebe in eine Ecke zwischen Pfosten und Rahmen D halten, außen bündig. Die lange Kante zeigt nach unten zur Mitte. Unten am Pfosten endet sie 106 mm unter dem Rahmen.',
-   'Zuerst waagerecht durch die Strebe in den Pfosten, dann senkrecht von unten in den Rahmen. Immer mit 3 mm vorbohren: Schräg angesetzt rutscht der Bohrer sonst weg. Erst senkrecht zum Holz kurz anbohren, dann in die Richtung kippen.']),
- ('Zwei Giebel bauen und aufsetzen','Teile: 2 × G, 4 × H, 2 × I. Schrauben: 8 Stück 4 × 35, 8 Stück 3 × 25.',
-  ['Flach auf dem Tisch arbeiten. Querholz G (der untere Balken des Giebels) mit der längeren Seite nach unten hinlegen. Zwei Sparren H so anlegen, dass sie auf den schrägen Enden von G aufliegen und sich oben mit den 45°-Schnitten berühren.',
-   'Das Firstdreieck I oben auf beide Sparren legen, Spitze bündig, mit 4 Schrauben 3 × 25 festschrauben (2 je Sparren).',
-   'Jeden Sparren mit 1 Schraube 4 × 35 schräg in das Ende von G schrauben (vorbohren).',
-   'Beide Giebel bündig auf die Enden des Rahmens stellen, das Dreieck zeigt nach innen. Je Giebel 2 Schrauben 4 × 35 von oben durch G in die Leiste E darunter, je etwa 60 mm links und rechts der Mitte.']),
+ ('Zwei Seitenwände auf dem Tisch bauen','Teile je Wand: 2 × C, 1 × D, 2 × F. Schrauben je Wand: 4 Stück 4 × 50, 2 Stück 4 × 40, 2 Stück 4 × 60.',
+  ['Zwei Pfosten C flach auf den Tisch legen, außen 400 mm breit. Die Leiste D (die 40 mm breite Fläche zeigt zu den Pfosten) oben auflegen, Enden bündig. Winkel prüfen.',
+   'Durch D in jeden Pfosten 2 Schrauben 4 × 50 eindrehen (10 mm links und rechts der Mitte, mit 3 mm vorbohren).',
+   'Die Streben F in die Ecken legen, die lange Kante zeigt nach unten zur Mitte. Am Pfosten endet die Strebe 106 mm unter D.',
+   'Jede Strebe von außen festschrauben: eine Schraube 4 × 40 von oben durch D (82 mm von der Mitte), eine Schraube 4 × 60 seitlich durch den Pfosten (172 mm über dem unteren Pfostenende). Alles liegt frei auf dem Tisch.']),
+ ('Die Wände in die Schale stellen','Teile: die zwei fertigen Wände. Schrauben: 8 Stück 4 × 45 (durch den Rand), 4 Stück 5 × 60 (von unten).',
+  ['Eine Wand innen an eine lange Randleiste stellen, die Pfosten sitzen genau in den Ecken. Mit dem Winkel senkrecht ausrichten, jemand hält sie.',
+   'Von außen durch den Rand in die Pfosten schrauben: auf der langen Seite 28 mm, auf der kurzen 40 mm über der Unterkante, damit sich die Schrauben innen nicht treffen. Ebenso die zweite Wand.',
+   'Alles auf die Seite legen und von unten durch den Boden in jeden Pfosten 1 Schraube 5 × 60 eindrehen (Boden 5 mm, Pfosten 3,5 mm vorbohren, Kopf versenken).']),
+ ('Die Wände oben verbinden','Teile: 2 × E. Schrauben: 4 Stück 5 × 70.',
+  ['Die kurzen Leisten E flach zwischen die beiden Leisten D schieben, außen bündig mit den Pfosten.',
+   'Von außen durch D in die Stirnseite von E (quer zur Faser) mit 3,5 mm vorbohren und je Ende 1 Schraube 5 × 70 eindrehen.',
+   'Beide Diagonalen über die Ecken messen. Sind sie gleich lang, steht alles rechtwinklig.']),
+ ('Die Querhölzer des Daches auflegen','Teile: 2 × G. Schrauben: 4 Stück 4 × 35.',
+  ['Querholz G bündig auf ein Ende des Rahmens legen, die längere Seite unten. Es steht vorn und hinten 20 mm über.',
+   'Von oben 2 Schrauben durch G in die Leiste E darunter, je etwa 60 mm links und rechts der Mitte. Jetzt ist oben noch alles offen.']),
+ ('Die Sparren aufsetzen','Teile: 4 × H, 2 × I. Schrauben: 8 Stück 3 × 25, 4 Stück 4 × 35.',
+  ['Auf dem Tisch: zwei Sparren H flach hinlegen, oben berühren sich die 45°-Schnitte. Das Firstdreieck I auflegen, Spitze bündig, mit 4 Schrauben 3 × 25 festschrauben. So entsteht ein Dachwinkel. Zweimal bauen.',
+   'Den Dachwinkel so auf G setzen, dass die Sparren auf den schrägen Enden aufliegen. Das Firstdreieck zeigt nach außen.',
+   'Von außen schräg durch jeden Sparren in das Ende von G je 1 Schraube 4 × 35 eindrehen (mit 3 mm vorbohren).']),
  ('Das Dach decken','Teile: 2 × K, 10 × J. Schrauben: 4 Stück 3 × 25, 20 Stück 3 × 35.',
-  ['Traufleiste K (die Leiste an der unteren Dachkante) unten auf die Sparren schrauben, bündig mit dem Sparrenende plus 3 mm. Sie hebt das erste Brettchen an, damit alle gleich schräg liegen.',
+  ['Traufleiste K (die Leiste an der unteren Dachkante) unten auf die Sparren schrauben, sie steht 3 mm über das Sparrenende. Sie hebt das erste Brettchen an, damit alle gleich schräg liegen.',
    'Das erste Brettchen unten auflegen, es steht an beiden Enden 60 mm über die Sparren. Nahe der Unterkante je Sparren 1 Schraube 3 × 35 (vorbohren, sonst spaltet das dünne Holz).',
    'Jedes weitere Brettchen überdeckt das untere um 20 mm: Von der Oberkante des unteren 20 mm abmessen und eine Linie ziehen.',
    'Erst eine Dachseite, dann die andere. Am First lässt du das letzte Brettchen der Wetterseite etwa 6 mm überstehen.']),
@@ -251,7 +303,7 @@ SCHRITTE=[
    'Ein 50 cm langes Stück Schnur von innen durch ein Loch nach oben, über den Stab, durch das Loch gegenüber wieder nach innen. Straff ziehen und innen mit einem doppelten Knoten sichern.']),
  ('Aufstellen und füttern','Schrauben: 4 Stück 5 × 70.',
   ['Einen Stamm oder Pfahl von etwa 1,50 m fest setzen, frei stehend, so dass sich keine Katze unbemerkt anschleichen oder von oben hinaufspringen kann. Nicht dicht vor ein Fenster (Vögel fliegen gegen die Scheibe).',
-   'Die Oberseite gerade sägen. 4 Löcher durch den Boden bohren, Futterhaus aufsetzen, mit 5 × 70 festschrauben.',
+   'Die Oberseite gerade sägen. 4 Löcher durch die Mitte des Bodens bohren, Futterhaus aufsetzen, von der offenen langen Seite hineinfassen und mit 5 × 70 festschrauben.',
    'Lieber wenig und öfter füttern. Feuchtes oder verdorbenes Futter entfernen, Schale sauber halten. Liegen kranke oder tote Vögel da: Füttern einstellen und alles gründlich reinigen.']),
 ]
 def seiten():
@@ -273,8 +325,8 @@ table{border-collapse:collapse;width:100%;font-size:10.5pt}td,th{border:1px soli
 <tr><td>L Firststab</td><td>1</td><td>525 lang, 30 dick</td><td>gerader trockener Haselstock</td></tr></table>
 <h3>Schrauben (Edelstahl, Holzschrauben mit Senkkopf)</h3><table><tr><th>Größe</th><th>gebraucht</th><th>kaufen</th><th>wofür</th></tr>
 <tr><td>3 × 25</td><td>12</td><td>20</td><td>Firstdreiecke, Traufleisten</td></tr><tr><td>3 × 35</td><td>20</td><td>25</td><td>Dachbrettchen</td></tr>
-<tr><td>4 × 35</td><td>8</td><td>10</td><td>Giebel</td></tr><tr><td>4 × 45</td><td>26</td><td>30</td><td>Rand, Pfosten, Streben</td></tr>
-<tr><td>4 × 50</td><td>8</td><td>10</td><td>Rahmen auf den Pfosten</td></tr><tr><td>5 × 60</td><td>4</td><td>5</td><td>Pfosten von unten</td></tr><tr><td>5 × 70</td><td>8</td><td>10</td><td>Rahmen kurz, Befestigung auf dem Stamm</td></tr></table>
+<tr><td>4 × 35</td><td>8</td><td>10</td><td>Querhölzer und Sparren</td></tr><tr><td>4 × 40</td><td>4</td><td>5</td><td>Streben von oben</td></tr><tr><td>4 × 45</td><td>18</td><td>20</td><td>Rand und Pfosten</td></tr><tr><td>4 × 60</td><td>4</td><td>5</td><td>Streben durch den Pfosten</td></tr>
+<tr><td>4 × 50</td><td>8</td><td>10</td><td>Leiste D auf den Pfosten</td></tr><tr><td>5 × 60</td><td>4</td><td>5</td><td>Pfosten von unten</td></tr><tr><td>5 × 70</td><td>8</td><td>10</td><td>Rahmen kurz, Befestigung auf dem Stamm</td></tr></table>
 <h3>Außerdem</h3><p>1,5 m Hanfschnur · Schleifpapier Körnung 80 und 120</p>
 <h3>Werkzeug</h3><p>Zollstock, Bleistift, Anschlagwinkel · Feinsäge oder Fuchsschwanz und eine Gehrungslade für die 45°-Schnitte · Akkuschrauber oder Handbohrer und Schraubendreher · Holzbohrer 2, 3, 3,5, 4, 5 und 8 mm · Senker · 2 Schraubzwingen</p></section>''')
     H.append('''<section><h2>Handgriffe, die du immer wieder brauchst</h2>
@@ -288,13 +340,15 @@ table{border-collapse:collapse;width:100%;font-size:10.5pt}td,th{border:1px soli
     H.append(f'<section><h2>Zeichnung 3: Ansicht auf den Giebel</h2>{seite()}<p class="k">Die Dachbrettchen liegen wie Dachziegel übereinander. Unten hebt die Traufleiste K das erste Brettchen an. Der Sparren liegt mit seiner Unterseite genau auf dem schrägen Ende des Querholzes G.</p></section>')
     H.append(f'<section><h2>Zuschnitt: alle Teile</h2><div style="width:82%;margin:0 auto">{zuschnitt()}</div><p class="k">Die Teile sind nicht alle im selben Maßstab gezeichnet, es gilt immer die Zahl.</p></section>')
     for i,(titel,teile,pkt) in enumerate(SCHRITTE,1):
-        el,az=(24,-38)
-        kw=dict(az=az,el=el,W=1400,H=1000,punkte=punkte(i))
-        if i==5: kw.update(az=-52)
-        if i==8: kw.update(el=18)
-        bild=render(i,(i,),**kw)
-        H.append(f'<section><h2>Schritt {i}: {titel}</h2><p class="k">{teile} Orange = neu in diesem Schritt, rote Ringe = hier sitzen Schrauben (hinten liegende sind nicht zu sehen).</p><img src="{bild}" style="width:88%;margin:0 auto"><ol>'+''.join(f'<li>{t}</li>' for t in pkt)+'</ol></section>')
+        kw=dict(az=-38,el=24,W=1400,H=1000,punkte=punkte(i))
+        if i in(5,6): kw.update(az=-52)
+        if i==9: kw.update(el=18)
+        if i==2: bild=None
+        else: bild=render(i,(2,) if i==3 else (i,),**kw)
+        H.append(f'<section><h2>Schritt {i}: {titel}</h2><p class="k">{teile} Orange = neu in diesem Schritt. Rote Pfeile zeigen, von wo geschraubt wird (hinten liegende sind nicht zu sehen).</p>{f'<img src="{bild}" style="width:88%;margin:0 auto">' if bild else '<div style="width:92%;margin:0 auto">'+wand()+'</div>'}<ol>'+''.join(f'<li>{t}</li>' for t in pkt)+'</ol></section>')
     return ''.join(H)
+f=pruefe(); print('Schrauben ohne Platz:',f or 'keine')
+assert not f
 ziel=sys.argv[1]; html=ziel[:-4]+'.html' if False else '/tmp/futterhaus_plan.html'
 open(html,'w').write(seiten())
 subprocess.run(['node','-e',f"const{{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch(),p=await b.newPage();await p.goto('file://{html}');await p.pdf({{path:'{ziel}',preferCSSPageSize:true,printBackground:true}});await b.close()}})()"],check=True)
