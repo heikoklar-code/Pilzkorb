@@ -12,4 +12,4 @@ Format quer (bis A1), Bilder und Schrift aus dem Spiel, ohne ChatGPT. Entwurf vo
 3. `render.js` muss „alles passt“ melden. Danach das Bild selbst ansehen (nichts verdeckt, Pfeile stimmen).
 4. PDF und Bild zusammen mit dem Paket schicken.
 
-Stand des Inhalts: Bau-Stand vom 26.12.2026 morgens. Später Eingebautes (z. B. Bienen) fehlt noch.
+Stand des Inhalts: Paket R58 (26.12.2026).

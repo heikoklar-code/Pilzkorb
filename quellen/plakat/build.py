@@ -66,14 +66,14 @@ def node(x, y, w, h, pic, title, cond, text, cls=''):
     a(box(x, y, w, h, f'{img(pic,86) if pic else ""}<div><h3>{title}</h3>{lock(cond) if cond else ""}<p>{text}</p></div>', 'node ' + cls))
 
 # Spalte A: Start
-node(40, 500, 370, 150, 'stein', f'{pin(1)} Wald und Wiese', '', 'Pilze, Kräuter, Früchte, Tiere, Vögel, Bäume. Von Anfang an 35 Arten. Essbares nehmen, Geschütztes stehen lassen.', 'start')
+node(40, 500, 370, 150, 'stein', f'{pin(1)} Wald und Wiese', '', 'Von Anfang an 35 Arten, dazu die Zutaten deiner Gerichte. Essbares nehmen, Geschütztes stehen lassen.', 'start')
 node(40, 668, 370, 140, 'wissensbuch', 'Naturkunde', '', 'Omas Wissensbuch mit 7 Stufen (unten). Jede Stufe öffnet Neues.', 'key')
 node(40, 826, 370, 148, 'fisch_forelle', f'{pin(2)} Angeln am Bach', 'Stufe 1', '3 Würfe im Monat. Köder: Wurm, Brotteig, Fliege. Würmer aus dem Kompost.')
 node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und Federn. Kompost: Würmer und Erde für die Beete. Jeden Monat einmal.', 'start')
 
 # Spalte B: Küche und Heilkunde
 node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Buchstufen, je 12 Gerichte: Erste Handgriffe, Kochen und Dünsten, Pfanne, Backen, Fisch und Fleisch. <b>10 öffnen die nächste.</b>')
-node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20, das Wunschgericht oft mehr.')
+node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20. Wünsche passen zum Monat.')
 node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 5 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben und Tinkturen. 10 von 12 öffnen die nächste.')
 node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorratskammer', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
 
@@ -85,6 +85,8 @@ node(950, 1006, 380, 136, 'kartoffelsuppe', 'Frische Zutaten', '', f'Vom Hof und
 node(1390, 500, 380, 150, 'nb_baeuerin', 'Die Bäuerin klopft', 'Küche offen', f'Hilf ihr: {HS}, Milch und Eier.')
 node(1390, 668, 380, 150, 'ziege_weiss', f'{pin(9)} Stall und Butter', '5× Bäuerin', 'Zwei Ziegen: Milch von März bis November, Frischkäse. Butter schütteln.')
 node(1390, 836, 380, 150, 'schaf', 'Schafe', '3 Ziegen-Monate', 'Zwei Schafe kommen dazu. Schur von April bis Juni.')
+
+node(1390, 1006, 380, 136, 'opa_imker', f'{pin(12)} Opas Bienen', 'eigener Garten', '7 Stufen, 15 Handgriffe, eigenes Volk: Honig und Wachs.')
 
 # Pfeile Zusammenhänge
 arrow('M225 652 L225 662', '#2f6d8a')
@@ -112,10 +114,10 @@ def at(n, gx, gy):
     ox = (844 * s - hw) / 2
     gx = max(24, min(820, gx))
     a(f'<b class="pin big" style="left:{hx+gx*s-ox-20}px;top:{hy+gy*s-20}px">{n}</b>')
-at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300)
+at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300); at(12, 233, 236)
 a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald.</div>')
 
-node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank', '', f'Baupläne kosten {WI}, dazu Material. Gebautes hilft dem Hof oder lässt sich verkaufen. Aus Zapfen und Federn entstehen Kleinigkeiten.', 'start')
+node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst.', 'start')
 node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Marktstand', '', f'Verkaufen und einkaufen. Besserer Ruf = mehr {TA}', 'start')
 
 # ---------- 7 Stufen ----------
@@ -159,18 +161,20 @@ panel(678, 420, 'Ausrüstung am Markt',
       '<table>' + ''.join(f'<tr><td>{n}</td><td class="r">{t}</td><td>{w}</td></tr>' for n, t, w in [
           ('Wanderschuhe', 40, '1 Fundstelle mehr'), ('Kupfertopf', 70, '+2 Taler je Gast'), ('Pilzmesser', 90, '+1 Punkt je Pilz'),
           ('Marktstand', 120, 'Preise +⅕'), ('Bestimmungsbuch', 150, '+1 Wissen je Fund'), ('Kräutergarten', 260, 'Vorrat jeden Monat')]) + '</table>')
-panel(1116, 430, 'Baupläne der Werkbank',
-      '<table>' + ''.join(f'<tr><td>{n}</td><td class="r">{k}</td><td>{w}</td></tr>' for n, k, w in [
-          ('Igelhaufen', 30, 'Ernte +2 Punkte'), ('Reisigbesen', 30, '1 Ei mehr'), ('Insektenhotel', 45, 'Wissen, Mär–Aug'), ('Nistkasten', 45, 'Wissen, Apr–Jul'),
-          ('Futterhaus', 45, 'Wissen, Nov–Feb'), ('Trockenrahmen', 60, 'Heilkunde +2 P.'), ('Weidenkorb', 60, 'doppelt Material'), ('Frühbeet', 75, 'früher reif')]) + '</table>')
+panel(1116, 430, 'Baupläne (Preis in Wissen)',
+      '<p class="sm"><b>Tiere:</b> Igelhaufen 30, Insektenhotel, Nistkasten, Futterhaus 45.</p>'
+      '<p class="sm"><b>Hof, Garten:</b> Besen 30, Trockenrahmen, Korb 60, Frühbeet 75.</p>'
+      '<p class="sm"><b>Vorrat:</b> Stampfer 30, Hobel 45, Kellerregal 60.</p>'
+      '<p class="sm"><b>Handwerk:</b> Nesselschnur 25, Löffel 35, Mauer 55.</p>'
+      '<p class="sm"><b>Bienen:</b> 7 Pläne von 15 bis 50.</p>')
 panel(1564, 380, 'Selbst essen hilft',
       '<table>' + ''.join(f'<tr><td><b>{n}</b></td><td>{w}</td></tr>' for n, w in [
           ('Scharfe Augen', 'mehr Kräuter'), ('Warm ums Herz', 'mehr Funde im Winter'), ('Gestärkt', 'Punkte extra'),
           ('Ruhige Hand', 'leichter angeln'), ('Wegzehrung', '3 Monate Punkte'), ('Heller Kopf', 'Wissen im Quiz')]) + '</table><p class="sm">Immer nur ein Gericht wirkt.</p>')
 panel(1962, 398, 'Ruf, Quiz, Abzeichen',
       '<p class="sm"><b>Ruf:</b> Waldneuling, Sammelprofi 80, Waldkenner 200, Pilzexperte 400, Meister 700, Waldlegende 1100 Punkte.</p>'
-      '<p class="sm"><b>Quiz:</b> Wald-Quiz, Verwechslungen, Vogelstimmen. <b>Erzählen:</b> Geschichten, Opa, Wissen teilen.</p>'
-      '<p class="sm"><b>Fernglas:</b> 5 Vögel erkennen. <b>Naturschützer:</b> 3× Geschütztes stehen lassen. <b>Schmetterlingsfreund:</b> Ei bis Falter.</p>')
+      '<p class="sm"><b>Quiz:</b> Wald-Quiz, Verwechslungen, Vogelstimmen. <b>Sicher im Ohr:</b> ab 5 Stimmen Gartenhelfer.</p>'
+      '<p class="sm"><b>Abzeichen:</b> Fernglas, Naturschützer, Schmetterlingsfreund.</p>')
 
 # ---------- Seite ----------
 svg = f'<svg class="arrows" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
