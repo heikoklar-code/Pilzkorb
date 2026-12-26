@@ -18,4 +18,4 @@ Schäferin, Schreiner, Müller als Lehrmeister ja.
 **Meisterstück (Ausbau, Details in der langen Fassung):** drittes Mal fehlerfrei → schönere Fassung mit Name und
 echter Wirkung, keine Wissenspunkte. Danach möglich: Verschenken, Weitergeben, Handwerkermarkt, Meisterwand.
 
-**Offen:** welche dieser Teile? Bauvorlage jetzt vorbereiten?
+**26.12.:** alle vier Teile gewünscht; Bauvorlage liegt in `quellen/werkstatt/handwerk/`.
