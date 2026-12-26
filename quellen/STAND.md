@@ -206,3 +206,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Höchstens 1, selten 2 Gallenröhrlinge je Wald (Wunsch Heiko), nach R61, noch in keinem Paket.
 - 26.12.: Bäume: in jedem Wald Laub von 3 Arten, noch nicht erkannte zuerst (Wunsch Heiko), nach R61, noch in keinem Paket.
 - 26.12.: Hof: Schilder verdeckt (erscheinen bei Maus/Finger), roter Punkt wenn etwas zu tun ist; sichtbar bleiben Mein Garten, Gärtner, Bäuerin, Was öffnet sich (Wunsch Heiko), nach R61, noch in keinem Paket. Beim Paket in die Anleitung.
+- Paket R62 (26.12.): gebaut aus Commit f4946b7 gegen R61 (0884587; auf wissenshof.de lief R61). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R62 läuft.
