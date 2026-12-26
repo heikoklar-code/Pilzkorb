@@ -9,7 +9,8 @@ add(1,box(-800,800,-700,800,-30,0),'erde')
 for lage,z in enumerate((50,145)):
     for x in (-275,275): ast(2,(x,-275,z),(x,320,z),48)
     ast(2,(-225,275,z),(225,275,z),46)
-    ast(2,(-320,-240,z),(-60,-240,z),46); ast(2,(60,-240,z),(320,-240,z),46)
+    if lage==0: ast(2,(-320,-240,z),(-50,-240,z),46); ast(2,(50,-240,z),(320,-240,z),46)
+    else: ast(2,(-320,-240,z),(320,-240,z),46)
 for i in range(8): x=-280+i*80; ast(2,(x,-330,222),(x+rng.uniform(-15,15),340,222),36,'stock')
 for i in range(150):
     a,b=rng.uniform(-190,190),rng.uniform(-170,210); w=rng.uniform(0,6.28)
@@ -41,10 +42,10 @@ ALLE=('holz','weide','metall','stamm','stock','erde','laub','halm')
 def grundriss():
     g=Svg(700,620,.5,350,330)
     for x in (-275,275): g.rect(x-48,-275,x+48,320,fill='#8a6a44')
-    g.rect(-225,229,225,321,fill='#8a6a44'); g.rect(-320,-286,-60,-194,fill='#8a6a44'); g.rect(60,-286,320,-194,fill='#8a6a44')
+    g.rect(-225,229,225,321,fill='#8a6a44'); g.rect(-320,-286,-50,-194,fill='#8a6a44'); g.rect(50,-286,320,-194,fill='#8a6a44')
     g.rect(-227,-194,227,229,fill='#efe0b8')
     g.text(0,20,'Schlafplatz mit Stroh','middle',13,bold=True); g.text(0,-360,'Eingang, nach Süden oder Osten','middle',13)
-    g.mass((-227,100),(227,100),0,'innen 450'); g.mass((-60,-286),(60,-286),-14,'Eingang 120'); g.mass((-323,-286),(-323,321),20,'600'); g.mass((-323,321),(323,321),24,'650')
+    g.mass((-227,100),(227,100),0,'innen 450'); g.mass((-50,-286),(50,-286),-14,'Eingang 100'); g.mass((-323,-286),(-323,321),20,'600'); g.mass((-323,321),(323,321),24,'650')
     return g.out()
 def schnitt():
     g=Svg(700,420,.5,350,340)
@@ -67,7 +68,7 @@ baue(dict(
   'Keinen Draht, keine Netze, kein Holzschutzmittel. Einen alten Laub- oder Reisighaufen vor dem Umsetzen vorsichtig prüfen, dort kann schon jemand wohnen.',
   'Igel stehen unter Naturschutz: Man fängt sie nicht und bringt sie nicht in den Haufen.'],
  titelbild=dict(upto=6,**b,W=1400,H=900), ohne_passung=ALLE,
- holz=[['Dicke Äste','10','9 bis 10 cm dick: 4 × 60 cm, 2 × 45 cm, 4 × 26 cm','Baumschnitt'],['Dachknüppel','8','6 bis 8 cm dick, 65 cm lang','Baumschnitt'],['Reisig','1 Schubkarre','dünne Zweige','Heckenschnitt'],['Stroh','1 Ballenteil','trocken','Bauer, Baumarkt'],['Laub','3 bis 4 Säcke','trocken','Garten']],
+ holz=[['Dicke Äste','9','9 bis 10 cm dick: 4 × 60 cm, 2 × 45 cm, 2 × 27 cm, 1 × 65 cm','Baumschnitt'],['Dachknüppel','8','6 bis 8 cm dick, 65 cm lang','Baumschnitt'],['Reisig','1 Schubkarre','dünne Zweige','Heckenschnitt'],['Stroh','1 Ballenteil','trocken','Bauer, Baumarkt'],['Laub','3 bis 4 Säcke','trocken','Garten']],
  werkzeug='Säge · Gartenschere · Arbeitshandschuhe · Rechen · nach Bedarf ein altes Brett als zusätzlichen Regenschutz unter dem Laub',
  handgriffe=['Stapeln','Sicher sägen'],
  eigene={'Stapeln':'Jeder Ast muss satt aufliegen, wackelt nichts, sonst kann er auf den Igel rutschen. Krumme Stücke so drehen, dass sie liegen bleiben.',
@@ -75,7 +76,7 @@ baue(dict(
  zeichnungen=[[('Die Höhle von oben (untere Lage)',grundriss(),'85%')],[('Der ganze Haufen im Schnitt',schnitt(),'100%')]],
  schritte=[
   schritt('Den Platz aussuchen','Ein ruhiger Ort.',['Schattig und ruhig, am besten an einer Hecke, weit weg von Straße, Rasenmäher und Hund.','Der Boden darf nicht nass werden (keine Senke). Laub dort grob wegrechen.','Am Zaun eine Lücke von 13 × 13 cm lassen: Igel wandern jede Nacht durch viele Gärten.'],blick=b,nur=(1,),neu=()),
-  schritt('Die Höhle bauen','10 dicke Äste, 8 Knüppel.',['Zwei lange Äste links und rechts legen, hinten einen quer, vorn zwei kurze mit 12 cm Lücke: der Eingang.','Darauf eine zweite Lage genauso. So wird die Höhle innen etwa 19 cm hoch.','Die Knüppel dicht nebeneinander als Dach darüberlegen.'],blick=dict(az=-30,el=42),nur=(1,2)),
+  schritt('Die Höhle bauen','9 dicke Äste, 8 Knüppel.',['Zwei lange Äste links und rechts legen, hinten einen quer, vorn zwei kurze mit 10 cm Lücke: der Eingang.','Darauf die zweite Lage, vorn aber mit einem durchgehenden Ast über der Lücke. So ist der Eingang etwa 10 × 10 cm groß und die Höhle innen etwa 19 cm hoch.','Die Knüppel dicht nebeneinander als Dach darüberlegen.'],blick=dict(az=-30,el=42),nur=(1,2)),
   schritt('Weiches Nestmaterial','Stroh und Laub.',['Durch den Eingang eine gute Handvoll trockenes Stroh und Laub locker hineingeben, nicht stopfen. Den Rest baut der Igel selbst.'],blick=dict(az=0,el=72),nur=(1,2,3),weg=('stock',)),
   schritt('Reisig darüber schichten','1 Schubkarre Reisig.',['Dünne Zweige dachziegelartig über die Höhle legen, bis etwa 50 cm Höhe. Sie halten Hunde ab und halten die Blätter fest.','Den Eingang frei lassen.'],blick=b,nur=(1,2,4)),
   schritt('Mit Laub abdecken','3 bis 4 Säcke Laub.',['10 bis 15 cm Laub rundum verteilen. Es isoliert wie eine Decke und leitet Regen ab.','Vor dem Eingang einen kleinen Gang offen lassen.'],blick=b,nur=(1,2,4,5)),
