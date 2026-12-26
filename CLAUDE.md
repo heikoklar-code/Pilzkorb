@@ -16,6 +16,7 @@
 - Nur beim Paket (24.12.2026): Anleitung anpassen und `VER` in `index.html` hochzählen (damit Handys die neue Version laden). Die Nummer in `VER` (…r45) ist die Nummer des ZIP-Pakets (`wissenshof_r45.zip`) und steht auf der Startseite („Version R45 vom …“, Wunsch 24.12.2026): beide immer gleich halten.
 - Beim Paket auch das Plakat „Wissenshof auf einen Blick“ aktualisieren (`quellen/plakat/`), so wie die Anleitung (Wunsch 26.12.2026).
 - Vorher nachsehen, welche Version läuft (`curl -s https://wissenshof.de/index.html | grep -o "const VER='[^']*'"`), und nur die Änderungen seit dieser Version packen: `bash quellen/umzug/paket.sh ZIEL.zip STAND`. STAND = der Commit, aus dem das laufende Paket gebaut wurde (beim Paketbau in `quellen/STAND.md` notieren). Fehlt der Eintrag: der erste Commit mit dieser VER, damit nichts fehlt.
+- Bei jedem Paket auch das Plakat aktualisieren, so wie die Anleitung (Wunsch 26.12.2026): `quellen/plakat/LIESMICH.md`.
 
 - Abgleich mehrerer Geräte (24.12.2026): `spielstand.php` speichert auf wissenshof.de unter einem Code im Ordner `spielstaende/` (nie löschen oder überschreiben). Test mit `php -S`. Änderungen am gespeicherten Inhalt auch im Datenschutz nachführen.
 
