@@ -4,7 +4,7 @@
  "oma": "Fass sie sanft an. Die glatte Haut macht sie beim Ziehen erst richtig blau.",
  "lob": "Jetzt kannst du sie auch für uns kochen.",
  "bereit": {
-  "zutaten": "1 Forelle, Wasser, Essig, Salz, Butter, Zitrone",
+  "zutaten": "1 Forelle, 2 Liter Wasser, 1/4 Liter Essig, 2 Esslöffel Salz, Butter, Zitrone",
   "geraete": "langer Topf, Schaumkelle, Messer, Brett, Löffel"
  },
  "bilder": {
@@ -42,7 +42,7 @@
    "was": [
     "Essig kommt ins heiße Salzwasser"
    ],
-   "t": "Salzwasser mit Essig erhitzen.",
+   "t": "2 Liter Wasser mit 1/4 Liter Essig und 2 Esslöffeln Salz erhitzen.",
    "m": "Es dampft, und am Topfrand steigen die ersten Bläschen auf.",
    "w": "Nimm so viel Wasser, dass der Fisch ganz darin liegt."
   },
