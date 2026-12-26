@@ -434,3 +434,8 @@ Auftrag batch_6b2fec3251c08190b6d9cea92833b9fd (nicht noch einmal bestellen).
 
 ## Serie 389 (26.12.2026): Heilkunde Stufe 6, 15 Bilder neu
 Ersatz für aussortierte Bilder aus Serie 386. Keine Artbilder. Von Heiko am 26.12. freigegeben. Sammelauftrag über die API. Auftrag batch_6b2fec9ee5c081909c84e792f642fcd4 (nicht noch einmal bestellen).
+
+
+## Serie 391 (26.12.2026): Naturkunde Muster Auerhuhn, Bild 2 und 4 neu
+2 Bilder `nk_auerhuhn_2`, `_4`, Ersatz aus Serie 388. Von Heiko am 26.12. freigegeben („ja“ auf 2 Bilder). Sammelauftrag über die API.
+Auftrag batch_6b2ff02d02308190a44bda24cb510709 (nicht noch einmal bestellen).
