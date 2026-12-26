@@ -11,11 +11,11 @@
   "fertig": "rote_gruetze",
   "bereit": "k2_gruetze_bereit",
   "verlesen": "k2_gruetze_verlesen",
-  "aufkochen": "k2_gruetze_aufkochen",
+  "aufkochen": "k2_gruetze_aufkochen_v2",
   "staerke": "k2_gruetze_staerke",
   "einruehren": "k2_gruetze_einruehren",
   "heben": "k2_gruetze_heben",
-  "klumpen": "k2_gruetze_klumpen"
+  "klumpen": "k2_gruetze_klumpen_v2"
  },
  "schritte": [
   {

@@ -8,14 +8,14 @@
   "geraete": "Ofenform, Ausstecher, Messer, Brett, Schüssel, Löffel, Topflappen"
  },
  "bilder": {
-  "fertig": "bratapfel",
-  "bereit": "k2_bratapfel_bereit",
-  "ausstechen": "k2_bratapfel_ausstechen",
+  "fertig": "bratapfel_v2",
+  "bereit": "k2_bratapfel_bereit_v2",
+  "ausstechen": "k2_bratapfel_ausstechen_v2",
   "hacken": "k2_bratapfel_hacken",
   "mischen": "k2_bratapfel_mischen",
-  "fuellen": "k2_bratapfel_fuellen",
-  "backen": "k2_bratapfel_backen",
-  "verbrannt": "k2_bratapfel_verbrannt"
+  "fuellen": "k2_bratapfel_fuellen_v2",
+  "backen": "k2_bratapfel_backen_v2",
+  "verbrannt": "k2_bratapfel_verbrannt_v2"
  },
  "schritte": [
   {
