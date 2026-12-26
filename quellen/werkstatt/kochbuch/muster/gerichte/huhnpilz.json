@@ -4,7 +4,7 @@
  "oma": "Rosa gibt es beim Huhn nicht. Schneid ein Stück an und schau nach.",
  "lob": "Saftig und durch. So mag ich mein Huhn.",
  "bereit": {
-  "zutaten": "1 Stück Hähnchenfleisch, Pilze, Zwiebel, Butter, Sahne, Salz und Pfeffer",
+  "zutaten": "200 g Hähnchenfleisch, 200 g Pilze, 1 Zwiebel, 20 g Butter, 100 ml Sahne, Salz und Pfeffer",
   "geraete": "scharfes Messer, zwei Bretter, schwere Pfanne, Deckel, Pfannenwender"
  },
  "bilder": {
@@ -37,7 +37,7 @@
    "was": [
     "Fleischstücke bräunen in der Pfanne"
    ],
-   "t": "Das Fleisch in Stücke schneiden und rundum anbraten.",
+   "t": "Das Fleisch in Stücke schneiden und in Butter rundum anbraten.",
    "m": "Die Stücke sind goldbraun und lösen sich vom Pfannenboden.",
    "w": "Leg sie hinein und lass sie erst einmal in Ruhe.",
    "a": "Rohes Huhn nicht abwaschen. Die Spritzer verteilen Keime. Brett, Messer und Hände danach heiß mit Spülmittel waschen."
@@ -71,7 +71,7 @@
    "was": [
     "ein Stück wird angeschnitten, innen weiß"
    ],
-   "t": "Sanft schmoren, bis das Fleisch innen ganz weiß ist.",
+   "t": "Sanft schmoren, bis das Fleisch innen ganz weiß ist. Mit Salz und Pfeffer abschmecken.",
    "m": "Am dicksten Stück angeschnitten: innen weiß, der Saft klar, nichts rosa.",
    "w": "Mit dem Thermometer sind es innen mindestens 70 Grad, zwei Minuten lang."
   }
@@ -136,7 +136,7 @@
      "t": "nur kurz abwischen"
     }
    ],
-   "lage": "Das rohe Huhn ist geschnitten. Brett und Messer brauchst du gleich wieder.",
+   "lage": "Das Huhn brät in der Pfanne. Roh geschnitten hast du es mit Brett und Messer.",
    "lb": "anbraten"
   }
  ],

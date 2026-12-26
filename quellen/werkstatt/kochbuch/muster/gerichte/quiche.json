@@ -4,7 +4,7 @@
  "oma": "Nur Pilze, die geprüft sind. Und erst in die Pfanne, dann in den Kuchen.",
  "lob": "Der Boden ist knusprig. Besser kann ich es auch nicht.",
  "bereit": {
-  "zutaten": "Mehl, Butter, Eier, Sahne, Käse, Zwiebel, Salz, geprüfte Pilze",
+  "zutaten": "200 g Mehl, 100 g Butter, 3 Eier, 200 ml Sahne, 100 g Käse, 1 Zwiebel, Salz, 400 g geprüfte Pilze",
   "geraete": "Schüssel, Messer, Brett, Pfanne, runde Backform"
  },
  "bilder": {
@@ -60,7 +60,7 @@
    ],
    "t": "Eier, Sahne und Käse verrühren, darüber gießen und backen, etwa 200 Grad, 35 bis 45 Minuten.",
    "m": "Die Mitte wackelt nicht mehr und ist goldgelb.",
-   "w": "Probier das Salz am Guss erst, wenn der Käse drin ist, aber vor den Eiern.",
+   "w": "Salz den Guss vorsichtig, der Käse bringt schon Salz mit.",
    "a": "Heiße Form nur mit Topflappen anfassen."
   }
  ],

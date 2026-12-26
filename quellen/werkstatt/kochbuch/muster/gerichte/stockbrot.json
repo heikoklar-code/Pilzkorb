@@ -4,7 +4,7 @@
  "oma": "Über der Glut, nicht in die Flamme! Sonst ist es außen schwarz und innen noch Teig.",
  "lob": "Außen knusprig, innen weich. So muss das.",
  "bereit": {
-  "zutaten": "Mehl, Wasser, Hefe, Salz, saubere Stöcke von Hasel oder Weide",
+  "zutaten": "500 g Mehl, 300 ml Wasser, 20 g Hefe, 2 Teelöffel Salz, saubere Stöcke von Hasel oder Weide",
   "geraete": "Schüssel, Küchentuch, Messer, Feuerstelle, Eimer Wasser"
  },
  "bilder": {
@@ -118,7 +118,7 @@
      "r": true
     }
    ],
-   "lage": "Das Brot dreht sich über der Glut.",
+   "lage": "Der Teig ist um den Stock gewickelt und kommt über die Glut.",
    "lb": "wickeln"
   },
   {

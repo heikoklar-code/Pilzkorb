@@ -4,7 +4,7 @@
  "oma": "Der Hecht hat Gräten wie kleine Gabeln. Deshalb hacken wir ihn ganz fein.",
  "lob": "Kein Kloß zerfallen. Das gelingt nicht jedem beim ersten Mal.",
  "bereit": {
-  "zutaten": "1 Hecht, Ei, Sahne, Brühe, Salz, Brennnesseln",
+  "zutaten": "1 Hecht (etwa 500 g Fleisch), 1 Ei, 100 ml Sahne, 1 1/2 Liter Brühe, 1 Teelöffel Salz, 2 Handvoll Brennnesseln",
   "geraete": "Messer, Grätenzange, Brett, Schüssel, zwei Löffel, breiter Topf, Schaumkelle, Handschuhe"
  },
  "bilder": {
@@ -120,7 +120,7 @@
      "r": true
     }
    ],
-   "lage": "Die Klößchen kommen in die heiße Brühe.",
+   "lage": "Aus dieser Masse stichst du Klößchen ab und gibst sie in die heiße Brühe.",
    "lb": "ruehren"
   },
   {

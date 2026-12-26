@@ -4,7 +4,7 @@
  "oma": "Keine Sorge, so salzig wie es aussieht, wird er nicht. Die Haut hält das Salz draußen.",
  "lob": "Saftig und nicht versalzen. So muss das.",
  "bereit": {
-  "zutaten": "1 Forelle, grobes Salz, 2 Eiweiß, Zitrone, Sauerklee",
+  "zutaten": "1 Forelle, 1 kg grobes Salz, 2 Eiweiß, 1/2 Zitrone, eine kleine Handvoll Sauerklee",
   "geraete": "Messer, Brett, Küchentuch, Schüssel, Backblech, Holzlöffel, Topflappen"
  },
  "bilder": {
@@ -122,7 +122,7 @@
      "r": true
     }
    ],
-   "lage": "Du hast den Fisch mit Salz bedeckt. Durch Lücken würde der Saft entweichen.",
+   "lage": "Jetzt packst du den Fisch in diese Salzmasse. Durch Lücken würde der Saft entweichen.",
    "lb": "masse"
   },
   {

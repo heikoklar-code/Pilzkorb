@@ -4,7 +4,7 @@
  "oma": "Der braucht Tage. Wer Hunger hat, fängt am Sonntag an, nicht am Sonntagmittag.",
  "lob": "Mürbe und würzig. Jetzt hast du Geduld gelernt.",
  "bereit": {
-  "zutaten": "Rindfleisch, Essig, Wasser, Zwiebel, Suppengemüse, Lorbeer, Nelken, Salz, Lebkuchen, Preiselbeeren",
+  "zutaten": "1,2 kg Rindfleisch, 400 ml Essig, 600 ml Wasser, 2 Zwiebeln, 1 Bund Suppengemüse, 2 Lorbeerblätter, 4 Nelken, 2 Teelöffel Salz, 80 g Lebkuchen, Preiselbeeren",
   "geraete": "Topf, Steinguttopf mit Deckel, Tuch, Schmortopf, Sieb"
  },
  "bilder": {
@@ -26,7 +26,7 @@
    "was": [
     "Beize mit Gemüse kocht im Topf"
    ],
-   "t": "Essig, Wasser, Gemüse und Gewürze aufkochen und ganz abkühlen lassen.",
+   "t": "Essig, Wasser, Zwiebeln, Gemüse, Salz und Gewürze aufkochen und ganz abkühlen lassen.",
    "m": "Der Topf ist außen kalt.",
    "w": "Warme Beize am rohen Fleisch ist ein Fest für Keime."
   },

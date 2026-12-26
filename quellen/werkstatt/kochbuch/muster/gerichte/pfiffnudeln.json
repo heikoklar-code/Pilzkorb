@@ -4,7 +4,7 @@
  "oma": "Pfifferlinge putzt man mit dem Pinsel. Baden tun sie nur, wenn es gar nicht anders geht.",
  "lob": "Dafür komme ich gern jede Woche zum Essen.",
  "bereit": {
-  "zutaten": "Nudeln, Pfifferlinge, Zwiebel, Butter, Sahne, Salz und Pfeffer",
+  "zutaten": "250 g Nudeln, 300 g Pfifferlinge, 1 Zwiebel, 30 g Butter, 150 ml Sahne, Salz und Pfeffer",
   "geraete": "großer Topf, Sieb, Pinsel, Messer, Brett, Pfanne, Holzlöffel"
  },
  "bilder": {
@@ -136,7 +136,7 @@
     }
    ],
    "lage": "Damit die Nudeln richtig werden, brauchst du den richtigen Moment.",
-   "lb": "schwenken"
+   "lb": "bereit"
   }
  ],
  "merkfrage": {
