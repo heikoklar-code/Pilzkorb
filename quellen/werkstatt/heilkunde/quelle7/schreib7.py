@@ -115,7 +115,8 @@ with open(os.path.join(W, 'lernen7.py'), 'w', encoding='utf-8') as f:
     f.write('# -*- coding: utf-8 -*-\n"""Je Eintrag 3 Merksätze und 3 Fragen (Frage, richtig, falsch, falsch). Erzeugt von quelle7/schreib7.py."""\n')
     f.write('LERNEN = ' + pprint.pformat({x['k']: (x['merk'], x['fragen']) for x in stufe}, width=160, sort_dicts=False) + '\n')
 fehlt = {k: v for k, v in neu.items() if not vorhanden(k)}
-with open(os.path.join(H, 'Bilderliste.md'), 'w', encoding='utf-8') as f:
+if fehlt: 
+  with open(os.path.join(H, 'Bilderliste.md'), 'w', encoding='utf-8') as f:
     f.write(f'# Neue Bilder Heilkunde Stufe 7 ({len(fehlt)}), noch nicht bestellt\nDie Schrift auf den Dosen setzt ein Skript darauf (nicht vom Bildprogramm).\n\n' + ''.join(f'- {k}: {v}\n' for k, v in fehlt.items()))
 alt = set()
 import glob
