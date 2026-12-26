@@ -1,7 +1,7 @@
 # Heilkunde Stufe 6 "Säfte" (Entwurf, 26.12.2026)
 
 **Fertig:** Grundtechnik am Anfang (`saftgrund`) und 12 Säfte: Texte, Merksätze, Fragen, 13 Durchspiel-Seiten.
-**Fehlt:** 73 Bilder (Motive in `quelle6/motive6.py`, noch nichts bestellt; erst nach Heikos Ja). Bis dahin steht "Bild folgt".
+**Bilder:** 73 bestellt am 26.12. (Serie 386, batch_6b2fe8ff7fbc8190a61333e7a686b13d, nicht noch einmal bestellen), Ablage `/mnt/project-files/heilkunde/bilder/Serie386/`. Bis sie eingebaut sind, steht "Bild folgt".
 Reihenfolge: saftgrund, holunder, sanddorn, schlehe, johannis, heidelsaft, quitte, nesselsaft, loewensaft, wegsaft, birke, krautsaft, kartoffel.
 Nichts in index.html. Heiko hat die Texte noch nicht geprüft.
 
