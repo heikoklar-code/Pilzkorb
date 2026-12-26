@@ -425,3 +425,4 @@ Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die g
 
 ## Serie 387 (26.12.2026): Heilkunde Stufe 7, Bonbons
 57 Bilder `hk7_*` (Zutaten, Handgriffe, Dosen mit leerem Etikett). Keine Artbilder. Von Heiko am 26.12. freigegeben („bilder bestellen“ auf „57 Stück, etwa 20 US-Cent“). Sammelauftrag über die API.
+Auftrag batch_6b2fea80125481908c175557ee6577fd (nicht noch einmal bestellen).
