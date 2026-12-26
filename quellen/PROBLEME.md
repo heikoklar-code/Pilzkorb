@@ -11,7 +11,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - a) Trüffel als geschützte Art ins Wissensbuch aufnehmen, er liegt ab Naturkunde-Stufe 3 im Wald **(Empfehlung)**
   - b) Nur die Bedingung auf Naturkunde-Stufe 3 umstellen, ohne neue Texte
   - c) So lassen
-- Stand: entschieden (a), wartet auf die Recherche-Texte
+- Stand: eingebaut, noch in keinem Paket (ab Naturkunde-Stufe 3 im Wald)
 
 ### 2. Vier alte Wissensgebiete sind nicht mehr lernbar
 - Das merkst du: Pilzkunde, Kräuterwissen, Kochkunst und Gewässerkunde haben keine Lern-Knöpfe. Darum fehlen ihre Vorteile, zum Beispiel Mindestmaß und Schonzeit beim Angeln, ein zusätzlicher Wurf oder höhere Marktpreise.
@@ -37,7 +37,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - a) Alle sechs mit geprüften Texten ins Wissensbuch aufnehmen **(Empfehlung)**
   - b) Sie wieder auftauchen lassen, Texte später
   - c) Die sechs Freundschaften ausblenden
-- Stand: entschieden (a), wartet auf die Recherche-Texte
+- Stand: eingebaut, noch in keinem Paket (fünf ab Naturkunde-Stufe 3, Wildkatze ab Stufe 6)
 
 ### 5. Drei giftige Beeren tauchen nie auf
 - Das merkst du: Seidelbast, Liguster und Efeubeeren stehen im Wissensbuch, man begegnet ihnen aber nicht. Gerade diese sollte man kennen.

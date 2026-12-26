@@ -26,7 +26,8 @@ KAT = [
         + S3('speisemorchel', 'fruehjahrslorchel', 'schopftintling', 'riesenbovist', 'satansroehrling')
         + S4('hallimasch', 'schwefelkopf', 'perlpilz', 'pantherpilz', 'birkenpilz')
         + S5('wiesenchampignon', 'weisser_knollenblaetterpilz', 'samtfussruebling', 'austernseitling', 'judasohr')
-        + S6('flockenstieliger_hexenroehrling', 'stockschwaemmchen', 'gifthaeubling', 'spitzmorchel', 'violetter_roetelritterling')),
+        + S6('flockenstieliger_hexenroehrling', 'stockschwaemmchen', 'gifthaeubling', 'spitzmorchel', 'violetter_roetelritterling')
+        + S3('trueffel')),
     ('kraeuter', 'Kräuter', ['baerlauch', 'brennnessel', 'sauerklee', 'waldmeister', 'loewenzahn']
         + S2('maigloeckchen', 'herbstzeitlose', 'giersch', 'spitzwegerich', 'weisse_taubnessel')
         + S3('aronstab', 'schierling', 'schafgarbe', 'gundermann', 'johanniskraut')
@@ -44,19 +45,22 @@ KAT = [
         + S3('erdkroete', 'ringelnatter', 'blindschleiche', 'mauswiesel', 'waschbaer')
         + S4('hermelin', 'damhirsch', 'wildkaninchen', 'waldeidechse', 'schlingnatter')
         + S5('wolf', 'baummarder', 'steinmarder', 'maulwurf', 'zauneidechse')
-        + S6('wildkatze', 'iltis', 'mufflon', 'roetelmaus', 'springfrosch')),
+        + S6('wildkatze', 'iltis', 'mufflon', 'roetelmaus', 'springfrosch')
+        + S3('grasfrosch', 'siebenschlaefer', 'braunes_langohr')),
     ('insekten', 'Insekten und Kleintiere', ['waldameise', 'honigbiene', 'hirschkaefer', 'tagpfauenauge', 'erdhummel']
         + S2('zecke', 'eichenprozessionsspinner', 'wespe', 'hornisse', 'marienkaefer')
         + S3('maikaefer', 'zitronenfalter', 'weinbergschnecke', 'asiatischer_marienkaefer', 'schwebfliege')
         + S4('regenwurm', 'kreuzspinne', 'ohrwurm', 'totengraeber', 'admiral')
         + S5('buchdrucker', 'cfalter', 'kleinerfuchs', 'mistkaefer', 'spanwegschnecke')
-        + S6('heupferd', 'holzbiene', 'trauermantel', 'florfliege', 'feuerwanze')),
+        + S6('heupferd', 'holzbiene', 'trauermantel', 'florfliege', 'feuerwanze')
+        + S3('kaisermantel')),
     ('voegel', 'Vögel', ['amsel', 'kohlmeise', 'buntspecht', 'rotkehlchen', 'kuckuck']
         + S2('buchfink', 'eichelhaeher', 'zaunkoenig', 'ringeltaube', 'schwarzspecht')
         + S3('maeusebussard', 'kleiber', 'zilpzalp', 'singdrossel', 'kolkrabe')
         + S4('blaumeise', 'gruenspecht', 'gimpel', 'rotmilan', 'sperber')
         + S5('haubenmeise', 'tannenmeise', 'goldhaehnchen', 'elster', 'star')
-        + S6('erlenzeisig', 'kernbeisser', 'bergfink', 'turmfalke', 'goldammer')),
+        + S6('erlenzeisig', 'kernbeisser', 'bergfink', 'turmfalke', 'goldammer')
+        + S3('waldkauz')),
     ('baeume', 'Bäume', ['buche', 'eiche', 'fichte', 'birke', 'kiefer']
         + S2('weisstanne', 'hainbuche', 'bergahorn', 'winterlinde', 'eberesche')
         + S3('esche', 'laerche', 'eibe', 'salweide', 'schwarzerle')
