@@ -125,12 +125,9 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösung: Erntemonate je Zutat (quellen/werkstatt/zutaten/einbau2.py).
 - Stand: entschieden (Wunsch 26.12.: Zutaten passend zum Monat), an den Einbau-Strang gegeben
 
-### 17. Futterhaus: Bauschritt sagt „aufhängen“, auf dem Hof steht es auf einem Stamm
-- Das merkst du: Im Plan heißt der 5. Schritt „Frei aufhängen, wo keine Katze lauern kann“, gezeichnet ist es auf dem Hof auf einem Stamm.
-- Lösung (Heiko 26.12.: Aufhängen und Stamm sind beide richtig, hoch genug und katzensicher muss es sein): Schritt ändern in „Hoch aufhängen oder auf einen Stamm setzen, sicher vor Katzen“.
-- Stand: entschieden, an den Einbau-Strang gegeben
-
 ## Erledigt
+
+- 17. Futterhaus: Bauschritt geändert in „Hoch aufhängen oder auf einen Stamm setzen, sicher vor Katzen“ (26.12.).
 
 - 14. Vogelfrage kam nie (nur 12 Stimmen): erledigt, jetzt 26 Vögel im Stimmen-Quiz (26.12.).
 
