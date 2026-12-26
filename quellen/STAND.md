@@ -171,3 +171,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Obstwiese Fassung 2 eingebaut (nach R56, noch in keinem Paket). Anleitung beim nächsten Paket ergänzen.
 - 26.12.: Nach R56: Bilder Serie369 (Werkbank, Material, Gemüse; insekt_5 auf Ersatzliste, Sitzstange in nist_5 wegretuschiert) und Garten Stufe 2 mit Marktverkauf eingebaut. Noch in keinem Paket.
 - 26.12.: Wissenstausch mit Gärtner und Bäuerin eingebaut (8 Kniffe, Nachbarschaftsheft unter „Was öffnet sich?“). Anleitung beim nächsten Paket ergänzen. Weitere Vogel-Boni und Gartenhelfer noch offen.
+- 26.12.: Wissenstausch ohne +1 Wissen; Vogelfrage ab 15 sicheren Stimmen eingebaut (noch nicht erreichbar, PROBLEME.md Nr. 14).

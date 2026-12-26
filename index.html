@@ -1354,9 +1354,12 @@ const KNIFF={g:['Gieß früh am Morgen. Abends bleiben die Blätter lange nass, 
   b:['Wasch Eier nicht vor dem Lagern. Eine dünne Schutzschicht auf der Schale hält Keime ab.','Leg das Ei ins Wasser: Liegt es, ist es frisch. Steht es, ist es älter. Schwimmt es, wirf es weg.','Knete frische Butter in eiskaltem Wasser, bis es fast klar bleibt. So hält sie länger.','Vor dem Melken erst ein paar Strahlen mit der Hand abmelken. So siehst du früh, ob die Milch in Ordnung ist.']};
 const kniffe=()=>{st.kniff=st.kniff||{};st.kniff.g=st.kniff.g||0;st.kniff.b=st.kniff.b||0;return st.kniff};
 const alleKniffe=w=>kniffe()[w]>=KNIFF[w].length;
+const NB_VOGEL=15;
 const nbFrage=()=>{const P=Object.keys(WB.poi).filter(poiOn),F=P.filter(p=>WB.poi[p].k.some(k=>(st.book||{})[k]||(st.species||{})[k])),p=rnd(F.length?F:P),i=Math.floor(R()*3);return{p,i,o:shuffle([0,1,2])}};
 const nbSt=()=>{if(!st.nb||st.nb.lvl!==st.lvl){const alt=st.nb||{},wahl=st.lvl%2?['b','g']:['g','b'];let neu={lvl:st.lvl,wer:null};
-  st.nbn=(st.nbn||0)+1;if(st.nbn%2===0){const w=wahl.find(w=>!alleKniffe(w));if(w){st.nb={lvl:st.lvl,wer:w,frage:nbFrage(),fertig:false};save();return st.nb}}
+  st.nbn=(st.nbn||0)+1;if(st.nbn%2===0){
+    // Ab 15 sicheren Stimmen fragt jedes zweite Mal ein Nachbar nach einem Vogel aus seinem Garten
+    const sv=Object.keys(st.ohr||{}).filter(k=>ohrSicher(k)&&BV[k]);if(sv.length>=NB_VOGEL&&st.nbn%4===0){const v=rnd(sv);st.nb={lvl:st.lvl,wer:wahl[0],frage:{v,o:[v,...shuffle(Object.keys(BV).filter(x=>x!==v)).slice(0,3)],r:shuffle([0,1,2,3])},fertig:false};save();return st.nb}const w=wahl.find(w=>!alleKniffe(w));if(w){st.nb={lvl:st.lvl,wer:w,frage:nbFrage(),fertig:false};save();return st.nb}}
   for(const w of wahl){const L=NB[w].w.map((x,i)=>i).filter(i=>NB[w].w[i][1].some(nbKann));if(!L.length)continue;
     const M=L.filter(i=>!(alt.wer===w&&alt.i===i));neu={lvl:st.lvl,wer:w,i:rnd(M.length?M:L),fertig:false};break}
   if(!neu.wer){return neu}st.nb=neu;save()}return st.nb};
@@ -1364,6 +1367,7 @@ const nbOffen=()=>{try{const n=nbSt();return !!(n.wer&&!n.fertig)}catch(e){retur
 const NBI={'🧑‍🌾':'nb_gaertner','👩‍🌾':'nb_baeuerin','🤝':'nb_handschlag','🎒':'nb_wanderer','✉️':'nb_postbotin','🌲':'nb_foerster'};
 const nbBild=ic=>`<div class="nbIc" aria-hidden="true">${NBI[ic]?`<img src="img/motive/${NBI[ic]}.webp" alt="">`:ic}</div>`;
 const nbZeig=(msg)=>{const n=nbSt();if(!n.wer)return;const P=NB[n.wer],h=nbHand()[n.wer];
+  if(n.frage&&n.frage.v){const F=n.frage;zeig(`<b>Es klopft. ${P.n} hat eine Frage.</b> <span class="nbH">🤝 ${Math.min(h,HANDN)} von ${HANDN}</span><br>„Wer singt da in meinem Garten?“<div class="nbG"><button class="go" type="button" data-nbs="${F.v}">🔊 Anhören</button>${F.r.map(j=>`<button class="go alt" type="button" data-nbq="${j}">${BV[F.o[j]].n}</button>`).join('')}</div>`,nbBild(P.ic),{btn:'Später'});playBird(F.v);return}
   if(n.frage){const q=WB.poi[n.frage.p],f=q.s[0][n.frage.i];zeig(`<b>Es klopft. ${P.n} hat eine Frage.</b> <span class="nbH">🤝 ${Math.min(h,HANDN)} von ${HANDN}</span><br>„Du kennst dich doch aus. Es geht um <b>${q.n}</b>: ${f.f}“<div class="nbG">${n.frage.o.map(j=>`<button class="go alt" type="button" data-nbq="${j}">${f.o[j]}</button>`).join('')}</div>`,nbBild(P.ic),{btn:'Später'});return}
   const [text,,]=P.w[n.i];
   const da=Object.keys(lager()).filter(id=>lager()[id]>0&&bRec(...id.split(':')));
@@ -1371,8 +1375,8 @@ const nbZeig=(msg)=>{const n=nbSt();if(!n.wer)return;const P=NB[n.wer],h=nbHand(
     (da.length?`<div class="nbG">${da.map(id=>{const [b,k]=id.split(':');return `<button class="go alt" type="button" data-nbg="${id}">${bRec(b,k).n}</button>`}).join('')}</div>`:'<br><small>Dein Lager und dein Regal sind noch leer. Koch oder misch etwas, dann gib es hier ab.</small>'),nbBild(P.ic),{btn:'Später'})};
 const nbAntwort=j=>{const n=nbSt();if(!n.wer||!n.frage||n.fertig)return;const w=n.wer,P=NB[w];n.fertig=true;
   if(j!==0){save();beep(260,.25,'square',200);zeig(`„Hm, da bin ich mir nicht so sicher. Ich frage dich ein andermal wieder.“`,nbBild(P.ic),{btn:'Ist gut',zu:()=>showHof()});return}
-  const H=nbHand(),K=kniffe(),t=KNIFF[w][K[w]];H[w]++;K[w]++;st.know+=1;save();hud();tune([523,659,784,1046]);
-  zeig(`🤝 <b>Handschlag!</b> „Danke, ${ANR()}, jetzt weiß ich es.“ <b>+1 Wissen</b>: Wer lehrt, lernt doppelt.<br>„Dafür zeige ich dir einen Kniff: <i>${t}</i>“`+(alleKniffe(w)?`<br><small>${w==='g'?'Alle Kniffe vom Gärtner beisammen: Er bringt jetzt ein Tütchen Saatgut mehr mit.':'Alle Kniffe von der Bäuerin beisammen: Sie bringt jetzt ein Ei mehr mit.'}</small>`:'')+(H[w]===HANDN?`<br><b>${P.n} lädt dich ein:</b> „Komm mich mal besuchen!“ Du findest den Besuch jetzt auf dem Hof.`:''),nbBild('🤝'),{btn:'Schön',zu:()=>showHof()})};
+  const H=nbHand(),K=kniffe(),t=KNIFF[w][K[w]];H[w]++;if(t)K[w]++;save();hud();tune([523,659,784,1046]);
+  zeig(`🤝 <b>Handschlag!</b> „Danke, ${ANR()}, jetzt weiß ich es.“`+(t?`<br>„Dafür zeige ich dir einen Kniff: <i>${t}</i>“`:'')+(t&&alleKniffe(w)?`<br><small>${w==='g'?'Alle Kniffe vom Gärtner beisammen: Er bringt jetzt ein Tütchen Saatgut mehr mit.':'Alle Kniffe von der Bäuerin beisammen: Sie bringt jetzt ein Ei mehr mit.'}</small>`:'')+(H[w]===HANDN?`<br><b>${P.n} lädt dich ein:</b> „Komm mich mal besuchen!“ Du findest den Besuch jetzt auf dem Hof.`:''),nbBild('🤝'),{btn:'Schön',zu:()=>showHof()})};
 const nbGeben=id=>{const n=nbSt();if(!n.wer||n.frage||n.fertig||!(lager()[id]>0))return;const P=NB[n.wer],[,ok,rat]=P.w[n.i];
   if(!ok.includes(id)){beep(260,.25,'square',200);nbZeig('„Das hilft mir gerade nicht. Überleg nochmal.“');return}
   lager()[id]--;n.fertig=true;const H=nbHand();H[n.wer]++;
@@ -1538,6 +1542,7 @@ const besuchB=msg=>{if(nbHand().b<HANDN)return;const fertig=st.butter===st.lvl;
   zeig(`<b>Bei der Bäuerin.</b> „So machen wir Butter: Sahne in ein Schraubglas, nur halb voll, und kräftig schütteln. Erst wird sie steif, dann trennt sie sich in Butter und Buttermilch.“${msg?`<br><i>${msg}</i>`:''}<div class="nbG">${fertig?'<span class="beet">Die Butter für diesen Monat ist fertig.</span>':'<button class="go" type="button" data-butter="1">Butter schütteln</button>'}<button class="go alt" type="button" data-stall="open">In den Stall</button></div>`,nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>showHof()})};
 const butter=()=>{if(st.butter===st.lvl)return;st.butter=st.lvl;frisch().butter++;save();tune([660,880,1100]);besuchB('Du hast ein Stück Butter geschüttelt. Beim Kochen bringt sie dir Punkte extra.')};
 $('fundP').addEventListener('click',e=>{const t=e.target;let b;
+  if((b=t.closest('[data-nbs]'))){playBird(b.dataset.nbs);return}
   if((b=t.closest('[data-nbq]'))){fundZu=null;nbAntwort(+b.dataset.nbq);return}
   if((b=t.closest('[data-nbg]'))){fundZu=null;nbGeben(b.dataset.nbg)}
   else if((b=t.closest('[data-saen]')))saen(b.dataset.saen);
@@ -4773,7 +4778,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),vg=Object.keys(st.birds||{}).filt
   z(H.g>=HANDN,'Mein Garten und Besuch beim Gärtner',`${HANDN} Handschläge mit dem Gärtner (${Math.min(H.g,HANDN)} von ${HANDN}). Wenn es auf dem Hof klopft, hilf ihm mit etwas aus deinem Lager.`);
   z(H.b>=HANDN,'Besuch bei der Bäuerin mit Butter und Stall',`${HANDN} Handschläge mit der Bäuerin (${Math.min(H.b,HANDN)} von ${HANDN})`);
   z(vg>=FERN,'Fernglas: Tiere finden',`${FERN} Vögel am Gesang oder Bild erkennen (${Math.min(vg,FERN)} von ${FERN}). Tippe im Wald auf die Noten.`);
-  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Das bringt 3 Wissen, und danach stehen 4 Namen zur Wahl.`)}
+  {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length;z(n>0,'Vogelstimmen sicher im Ohr',`Sicher: ${n} ${n===1?'Stimme':'Stimmen'}. Erkenne einen Vogel ${OHR}-mal nur am Gesang, ohne ihn anzusehen. Das bringt 3 Wissen, und danach stehen 4 Namen zur Wahl. Ab ${NB_VOGEL} sicheren Stimmen fragt dich ein Nachbar, wer in seinem Garten singt.`)}
   if(Object.values(kniffe()).some(x=>x>0))L.push({ok:true,h:`<p>📒 <b>Nachbarschaftsheft</b><br><small>${['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>')}</small></p>`});
   zeig(`<b>Was du erreichen kannst</b><div class="ziele">${L.filter(x=>!x.ok).concat(L.filter(x=>x.ok)).map(x=>x.h).join('')}</div>`,nbBild('🔑'),{btn:'Zurück',zu:()=>showHof()})};
 const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
