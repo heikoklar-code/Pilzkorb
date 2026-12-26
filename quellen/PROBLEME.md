@@ -86,7 +86,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Gruppe für Gruppe nachprüfen lassen, zuerst alles, was Gesundheit und Sicherheit betrifft **(Empfehlung)**
   - b) Erst beim nächsten Buchdruck prüfen
-- Stand: entschieden: 10a. Gesundheit und Sicherheit (`quellen/pruefung/Nachpruefung_Gesundheit.md`, eingebaut) sowie Jagd, Schonzeiten und Verbote (`Nachpruefung_Recht.md`, noch nicht im Spiel) geprüft am 26.12. Natur und Überliefertes durchgesehen (`Nachpruefung_Natur.md`, Stichprobe, nichts zu ändern). Maße der Baupläne offen.
+- Stand: entschieden: 10a. Gesundheit und Sicherheit (`quellen/pruefung/Nachpruefung_Gesundheit.md`, eingebaut) sowie Jagd, Schonzeiten und Verbote (`Nachpruefung_Recht.md`, noch nicht im Spiel) geprüft am 26.12. Natur und Überliefertes durchgesehen (`Nachpruefung_Natur.md`, Stichprobe, nichts zu ändern). Maße der Baupläne durchgesehen (`Nachpruefung_Bauplaene.md`, nichts zu ändern; 8 davon bleiben Richtwerte). Damit ist 10a erledigt.
 
 ## Beim Arbeiten
 
@@ -124,6 +124,11 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Das merkst du: Sie wachsen im Spiel ab Juni, reif sind sie draußen erst ab Juli.
 - Lösung: Erntemonate je Zutat (quellen/werkstatt/zutaten/einbau2.py).
 - Stand: entschieden (Wunsch 26.12.: Zutaten passend zum Monat), an den Einbau-Strang gegeben
+
+### 17. Futterhaus: Bauschritt sagt „aufhängen“, auf dem Hof steht es auf einem Stamm
+- Das merkst du: Im Plan heißt der 5. Schritt „Frei aufhängen, wo keine Katze lauern kann“, gezeichnet ist es auf dem Hof auf einem Stamm.
+- Lösung: Schritt ändern in „Frei auf einen Stamm setzen, wo keine Katze lauern kann“.
+- Stand: offen
 
 ## Erledigt
 
