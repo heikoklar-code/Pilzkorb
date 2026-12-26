@@ -166,3 +166,4 @@ Zuletzt geändert: 24.12.2026
   Fehlende Bilder (9a, noch NICHT bestellt, wartet auf Heikos Ja): Gaststube groß (1), Spinat, Buschbohne (2), Frühbeet (1), Schilfbund, Bretter, Draht, Schnur, Leinen, altes Fenster (6), Bauschritte der Werkbank (48). Material Reisig, Weidenruten, Stroh: vorhandene Bilder, noch nicht angeschlossen.
 - 26.12.: Problem 1a und 4a: Trüffel und fünf Tiere ins Wissensbuch (Stufe 3). Noch in keinem Paket.
 - 26.12.: werkstatt/vorrat (Einkochen, Gärglas, Dörren) eingebaut; Bilder Serie367 liefert der Fermentier-Strang. Anleitung beim Paket ergänzen. Noch in keinem Paket.
+- Paket R56 (26.12., Problemliste 8b): gebaut aus Commit 6024672 gegen R55 (c9d50aa). Nächstes Paket gegen 6024672, sobald Heiko meldet, dass R56 läuft.

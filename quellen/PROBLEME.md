@@ -70,7 +70,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Ein neues Paket mit angepasster Anleitung bestellen (im Einbau-Strang „paket“ schreiben)
   - b) Erst die Punkte 1 bis 5 beheben, dann ein Paket **(Empfehlung)**
-- Stand: entschieden: 8b
+- Stand: Paket R56 gebaut, wartet aufs Hochladen
 
 ### 9. Für manches gibt es noch kein Bild
 - Das merkst du: Statt eines Bildes siehst du eine einfache Zeichnung, etwa bei Spinat, Buschbohne und Roter Bete oder bei den Bauschritten der Werkbank.
