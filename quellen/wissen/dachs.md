@@ -83,13 +83,13 @@ Quellen: Bayerische LWG, „Der Dachs“ (Polster lüften, Begasung in den 1970e
 1. Eine **Dachsburg** kann **Jahrzehnte bis Jahrhunderte** alt sein. In England wurde ein Bau mit **50 Kammern, 178 Eingängen und 879 Metern Gängen** beschrieben. Ein alter Bau ist darum **nicht ersetzbar**.
    - Frage: Wie alt und groß kann ein Dachsbau werden?
    - ✔ sehr alt, mit vielen Kammern und hunderten Metern Gängen · ✘ höchstens ein Jahr, dann wird er zugeschüttet · ✘ klein, mit nur einer Kammer direkt unter dem Laub
-2. ⚠ Die **Bundesjagdzeit** ist **1. August bis 31. Oktober**, die Länder weichen ab: Berlin und Bremen schonen ihn ganz, Mecklenburg-Vorpommern bejagt ihn länger. In den **Setz- und Aufzuchtzeiten** dürfen nötige **Elterntiere nicht** erlegt werden (§ 22 Absatz 4 Bundesjagdgesetz).
+2. ⚠ Die **Bundesjagdzeit** ist **1. August bis 31. Oktober**, die Länder weichen ab: Berlin und Bremen schonen ihn ganz, Bayern, Hessen und Mecklenburg-Vorpommern bejagen ihn länger (Stand 2026). In den **Setz- und Aufzuchtzeiten** dürfen nötige **Elterntiere nicht** erlegt werden (§ 22 Absatz 4 Bundesjagdgesetz).
    - Frage: Was gilt für Elterntiere in der Aufzuchtzeit?
    - ✔ sie dürfen nicht erlegt werden, solange die Jungen sie brauchen · ✘ sie dürfen immer bejagt werden, wenn sie Schaden machen · ✘ sie sind nur an Sonn- und Feiertagen geschützt
 3. Nach einem **Unfall** mit Dachs: Stelle sichern, nicht anfassen, **Polizei oder Jäger** rufen. Tote Tiere am Straßenrand kannst du im **Tierfundkataster** melden. Fachleute sehen so, wo Querungen nötig sind.
    - Frage: Wozu meldet man überfahrene Dachse im Tierfundkataster?
    - ✔ um Gefahrenstellen an Straßen zu finden · ✘ um eine Prämie für den Fund zu bekommen · ✘ um das Fell abholen zu dürfen
 
-Quellen: Wikipedia „Europäischer Dachs“ (Baue, Beispiel aus England); gesetze-im-internet.de, JagdzeitV § 1 und BJagdG § 22 Abs. 4; Bayerische LWG „Der Dachs“ (Länderabweichungen); ADAC „Wildunfall“; Deutscher Jagdverband „Tierfundkataster“.
+Quellen: Wikipedia „Europäischer Dachs“ (Baue, Beispiel aus England); gesetze-im-internet.de, JagdzeitV § 1 und BJagdG § 22 Abs. 4; Bayerische LWG „Der Dachs“ (Länderabweichungen); Bayerisches Wirtschaftsministerium, Faktenblatt Jagdreform 2026; Hessische Jagdverordnung, Änderung 2026; ADAC „Wildunfall“; Deutscher Jagdverband „Tierfundkataster“.
 
 (Stufen 1 bis 3 wie zuvor geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)
