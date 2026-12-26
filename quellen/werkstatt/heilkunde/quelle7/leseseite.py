@@ -9,7 +9,7 @@ pflanze = {x['k']: x['bild'] for x in R + [EIBISCH]}
 def img(n):
     p = os.path.join(W, '..', '..', '..', 'img', 'motive', n + '.webp')
     return '<img alt="" src="data:image/webp;base64,%s">' % base64.b64encode(open(p, 'rb').read()).decode() if os.path.exists(p) else ''
-o = ['<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heilkunde Stufe 7: Bonbons</title>',
+o = ['<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heilkunde Stufe 7: Bonbons</title><meta name="claude:search" content="Lesefassung der Heilkunde Stufe 7: Kräuterbonbons und Pastillen selber machen, mit Grundtechnik, zwölf Rezepten, Merksätzen und antippbaren Quizfragen.">',
  '<style>body{background:#f4ecd8;color:#3a2c1a;font:18px/1.55 Georgia,serif;max-width:40em;margin:0 auto;padding:1em}h1,h2{line-height:1.2;color:#8a3f14}h3{font-size:1em;margin-bottom:.2em}section{border:2px solid #c8a878;border-radius:14px;padding:.2em 1.1em 1em;margin:1.4em 0}img{width:150px;max-width:40%;float:right}button{display:block;width:100%;text-align:left;font:inherit;margin:.3em 0;padding:.4em .8em;border:2px solid #c9b48a;border-radius:10px;background:none;color:inherit;cursor:pointer}button.ja{border-color:#4f8a2f;background:#dcebc8}button.nein{border-color:#b4452a;background:#f2c4b8}a{color:#8a3f14}</style></head><body>',
  f'<h1>Heilkunde, Stufe 7: {e(NAME)}</h1>'] + [f'<p>{e(t)}</p>' for t in EINLEITUNG]
 o.append('<section><h2>Zuerst die Grundtechnik</h2>' + ''.join(f'<h3>{e(a)}</h3><p>{e(b)}</p>' for a, b in TECHNIK) + '</section>')
