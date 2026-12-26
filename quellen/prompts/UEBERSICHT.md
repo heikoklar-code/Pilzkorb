@@ -422,3 +422,6 @@ Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die g
 
 ## Serie 386 (26.12.2026): Heilkunde Stufe 6, Säfte
 73 Bilder `hk6_*` (Zutaten, Handgriffe, fertige Flaschen mit leerem Etikett). Keine Artbilder. Von Heiko am 26.12. freigegeben („ja“ auf „73 Bilder, etwa 26 US-Cent“). Sammelauftrag über die API. Auftrag batch_6b2fe8ff7fbc8190a61333e7a686b13d (nicht noch einmal bestellen).
+
+## Serie 387 (26.12.2026): Heilkunde Stufe 7, Bonbons
+57 Bilder `hk7_*` (Zutaten, Handgriffe, Dosen mit leerem Etikett). Keine Artbilder. Von Heiko am 26.12. freigegeben („bilder bestellen“ auf „57 Stück, etwa 20 US-Cent“). Sammelauftrag über die API.
