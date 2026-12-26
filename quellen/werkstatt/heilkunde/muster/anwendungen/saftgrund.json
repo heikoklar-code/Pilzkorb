@@ -1,0 +1,174 @@
+{
+ "name": "Saft machen und lagern",
+ "dauer": "Etwa 1,5 bis 2 Stunden: vorbereiten, 30 bis 90 Minuten entsaften, abfüllen",
+ "oma": "Erst alles sauber, dann der Saft. So hat es bei uns nie gegoren.",
+ "lob": "Jetzt kannst du jede Flasche füllen, die der Garten hergibt.",
+ "bereit": {
+  "zutaten": "reife, gesunde Früchte, Wasser, saubere Flaschen mit Verschluss",
+  "geraete": "Dampfentsafter, großer Topf zum Auskochen, Trichter, Tuch, Etiketten"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_auskochen"
+   ],
+   "was": [
+    "Flaschen im kochenden Wasser"
+   ],
+   "t": "Flaschen und Verschlüsse heiß spülen und zehn Minuten in kochendem Wasser auskochen.",
+   "m": "Die Flaschen sind klar und riechen nach nichts.",
+   "w": "Was nicht sauber ist, fängt an zu gären.",
+   "a": "Kaltes Glas in kochendes Wasser kann springen: kalt aufsetzen und zusammen heiß werden lassen.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_dampf_aufbau"
+   ],
+   "was": [
+    "Wasser im unteren Topf"
+   ],
+   "t": "Unten Wasser einfüllen, so viel wie die Anleitung deines Geräts sagt. Saftauffang und Fruchtsieb daraufsetzen.",
+   "m": "Der Schlauch hängt am Saftauffang und ist abgeklemmt.",
+   "w": "Ohne Klemme läuft der Saft auf den Herd."
+  },
+  {
+   "b": [
+    "hk6_dampf_herd"
+   ],
+   "was": [
+    "Entsafter auf dem Herd"
+   ],
+   "t": "Früchte ins Sieb, Deckel darauf, Wasser zum Kochen bringen und je nach Frucht 30 bis 90 Minuten dämpfen.",
+   "m": "Im Auffang steht der Saft, die Früchte im Sieb fallen zusammen.",
+   "w": "Schau nach, ob unten noch Wasser ist.",
+   "a": "Dampf und Saft sind sehr heiß. Kinder bleiben weg."
+  },
+  {
+   "b": [
+    "hk6_abfuellen_heiss"
+   ],
+   "was": [
+    "Saft läuft in die Flasche"
+   ],
+   "t": "Die heißen Flaschen auf ein feuchtes Tuch stellen, den Saft durch den Schlauch bis knapp unter den Rand füllen und sofort verschließen.",
+   "m": "Die Flasche ist fast voll, der Verschluss sitzt fest.",
+   "w": "Beim Abkühlen zieht sich der Deckel an.",
+   "a": "Flaschen nur mit Tuch anfassen."
+  },
+  {
+   "b": [
+    "hk6_lagern"
+   ],
+   "was": [
+    "Flaschen im dunklen Regal"
+   ],
+   "t": "Abkühlen lassen, Name und Datum auf das Etikett schreiben und kühl und dunkel stellen.",
+   "m": "Kein Deckel wölbt sich, nichts schäumt.",
+   "w": "Die älteste Flasche kommt zuerst dran."
+  }
+ ],
+ "handgriff": {
+  "name": "Heiß abfüllen",
+  "titel": "Heiß abfüllen",
+  "bilder": [
+   [
+    "hk6_auskochen",
+    "Flaschen auskochen."
+   ],
+   [
+    "hk6_abfuellen_heiss",
+    "Heiß bis knapp unter den Rand füllen."
+   ],
+   [
+    "hk6_lagern",
+    "Verschlossen abkühlen, beschriften, dunkel lagern."
+   ]
+  ]
+ },
+ "zutaten": [
+  "reife, gesunde Früchte",
+  "Wasser",
+  "saubere Flaschen mit Verschluss"
+ ],
+ "falsch": [
+  "faule Früchte",
+  "Spülmittel in die Flasche",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Die Flaschen sind gespült. Was jetzt?",
+   "o": [
+    {
+     "t": "zehn Minuten auskochen",
+     "r": 1,
+     "b": "hk6_auskochen"
+    },
+    {
+     "t": "gleich kalt befüllen",
+     "n": "Dann gären Reste mit.",
+     "b": "hk6_lagern"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit der vollen, kalten Flasche?",
+   "o": [
+    {
+     "t": "kühl und dunkel",
+     "r": 1,
+     "b": "hk6_lagern"
+    },
+    {
+     "t": "in die Sonne",
+     "n": "Licht und Wärme verderben den Saft.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Du hast eine Flasche geöffnet. Wohin?",
+   "o": [
+    {
+     "t": "in den Kühlschrank",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "neben den Herd",
+     "n": "Dort verdirbt er in kurzer Zeit.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann kommt eine Flasche weg?",
+  "o": [
+   {
+    "t": "wenn der Deckel gewölbt ist, es schäumt oder gärig riecht"
+   },
+   {
+    "t": "wenn der Saft dunkel ist",
+    "n": "Dunkel darf er sein."
+   },
+   {
+    "t": "wenn sie ein halbes Jahr alt ist",
+    "n": "Gut verschlossen hält er länger."
+   }
+  ]
+ },
+ "warum": "Der Dampf braucht Zeit, bis die Fruchtwände aufplatzen und der Saft abtropft.",
+ "bilder": {
+  "fertig": "hk6_lagern",
+  "bereit": "hk6_saftgrund_bereit",
+  "hk6_auskochen": "hk6_auskochen",
+  "hk6_dampf_aufbau": "hk6_dampf_aufbau",
+  "hk6_dampf_herd": "hk6_dampf_herd",
+  "hk6_abfuellen_heiss": "hk6_abfuellen_heiss",
+  "hk6_lagern": "hk6_lagern",
+  "hk_q_sonne": "hk_q_sonne",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank"
+ }
+}

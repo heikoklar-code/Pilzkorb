@@ -1,0 +1,166 @@
+{
+ "name": "Löwenzahnsaft",
+ "dauer": "Etwa 30 Minuten, dann gleich trinken oder einfrieren",
+ "oma": "Bitter im Mund, gut im Bauch.",
+ "lob": "Du hast Bitteres nicht gescheut.",
+ "bereit": {
+  "zutaten": "junger Löwenzahn mit Wurzel, Wasser",
+  "geraete": "Brett, Messer, Mörser, sauberes Leinentuch, Schale, kleine saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_loewensaft_stechen"
+   ],
+   "was": [
+    "Löwenzahn mit dem Messer stechen"
+   ],
+   "t": "Mit einem Messer die Pflanze samt einem Stück Wurzel stechen.",
+   "m": "Junge Blätter, noch keine Blüte.",
+   "w": "Nimm von jeder Wiese nur ein paar."
+  },
+  {
+   "b": [
+    "hk6_loewensaft_waschen"
+   ],
+   "was": [
+    "Blätter und Wurzeln waschen"
+   ],
+   "t": "Die Erde gründlich abbürsten und alles waschen.",
+   "m": "Die Wurzel ist sauber und hell.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk6_loewensaft_stampfen"
+   ],
+   "was": [
+    "Zerkleinern im Mörser"
+   ],
+   "t": "Klein schneiden und im Mörser zu Brei stampfen, mit ein bis zwei Löffeln sauberem Wasser.",
+   "m": "Der Brei ist saftig und grün.",
+   "w": "Geduld, erst der Brei gibt Saft.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_loewensaft_pressen"
+   ],
+   "was": [
+    "durch das Tuch drücken"
+   ],
+   "t": "Den Brei in das Leinentuch schlagen und über der Schale kräftig ausdrehen.",
+   "m": "Im Tuch bleibt nur trockenes Mark.",
+   "w": "Dreh, bis nichts mehr tropft."
+  },
+  {
+   "b": [
+    "hk6_loewensaft_fertig"
+   ],
+   "was": [
+    "kleine Flasche mit Etikett"
+   ],
+   "t": "In die kleine Flasche füllen, Name und Datum darauf, sofort trinken oder in den Kühlschrank.",
+   "m": "Eine kleine Flasche genügt.",
+   "w": "Frisch ist er am besten."
+  }
+ ],
+ "handgriff": {
+  "name": "Auspressen",
+  "titel": "Durch das Tuch pressen",
+  "bilder": [
+   [
+    "hk6_loewensaft_stampfen",
+    "Zu Brei stampfen."
+   ],
+   [
+    "hk6_loewensaft_pressen",
+    "Im Tuch über der Schale ausdrehen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "junger Löwenzahn mit Wurzel",
+  "Wasser"
+ ],
+ "falsch": [
+  "Blumen vom Straßenrand",
+  "Zucker",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Wo sammelst du?",
+   "o": [
+    {
+     "t": "auf einer sauberen Wiese",
+     "r": 1,
+     "b": "hk6_loewensaft_stechen"
+    },
+    {
+     "t": "an der Straße",
+     "n": "Dort liegt Schmutz auf den Blättern.",
+     "b": "hk_q_loewenzahnstrasse"
+    }
+   ]
+  },
+  {
+   "f": "Wann nimmst du den Saft?",
+   "o": [
+    {
+     "t": "vor dem Essen",
+     "r": 1,
+     "b": "hk6_loewensaft_fertig"
+    },
+    {
+     "t": "vor dem Schlafen ins Auge",
+     "n": "Saft gehört nie ins Auge.",
+     "b": "hk_q_arzt"
+    }
+   ]
+  },
+  {
+   "f": "Du hast Gallensteine. Was tust du?",
+   "o": [
+    {
+     "t": "erst den Arzt fragen",
+     "r": 1,
+     "b": "hk_q_arzt"
+    },
+    {
+     "t": "doppelt so viel trinken",
+     "n": "Die Galle zieht sich zusammen, das kann wehtun.",
+     "b": "hk6_loewensaft_fertig"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was macht der bittere Geschmack?",
+  "o": [
+   {
+    "t": "er regt die Verdauung an"
+   },
+   {
+    "t": "er macht müde",
+    "n": "Nein."
+   },
+   {
+    "t": "er stillt Durst",
+    "n": "Dafür ist Wasser da."
+   }
+  ]
+ },
+ "warum": "Ein Presssaft ist frisch am besten. Die Zeit geht ins Waschen, Zerkleinern und kräftige Ausdrücken.",
+ "bilder": {
+  "fertig": "hk6_loewensaft_fertig",
+  "bereit": "hk6_loewensaft_bereit",
+  "hk6_loewensaft_stechen": "hk6_loewensaft_stechen",
+  "hk6_loewensaft_waschen": "hk6_loewensaft_waschen",
+  "hk6_loewensaft_stampfen": "hk6_loewensaft_stampfen",
+  "hk6_loewensaft_pressen": "hk6_loewensaft_pressen",
+  "hk6_loewensaft_fertig": "hk6_loewensaft_fertig",
+  "hk_q_loewenzahnstrasse": "hk_q_loewenzahnstrasse",
+  "hk_q_arzt": "hk_q_arzt"
+ }
+}

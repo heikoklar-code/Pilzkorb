@@ -1,0 +1,174 @@
+{
+ "name": "Schwarzer Johannisbeersaft",
+ "dauer": "Etwa 1,5 Stunden: waschen, 45 Minuten entsaften, abfüllen",
+ "oma": "Ein Glas heißer Johannisbeersaft, und der Hals dankt es.",
+ "lob": "Der Sommer ist in der Flasche.",
+ "bereit": {
+  "zutaten": "schwarze Johannisbeeren, Wasser, nach Wunsch Zucker, saubere Flaschen",
+  "geraete": "Dampfentsafter, ausgekochte Flaschen, Tuch, Etikett"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_johannis_frucht"
+   ],
+   "was": [
+    "Rispen vom Strauch pflücken"
+   ],
+   "t": "Im Juli die reifen schwarzen Beeren mit ihren Rispen pflücken.",
+   "m": "Die Beeren sind tiefschwarz und geben leicht nach.",
+   "w": "Die Rispen dürfen mit hinein."
+  },
+  {
+   "b": [
+    "hk6_johannis_vor"
+   ],
+   "was": [
+    "Beeren waschen"
+   ],
+   "t": "Kurz waschen, Blätter und faule Beeren herauslesen.",
+   "m": "Nur gesunde Beeren liegen im Sieb.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk6_dampf_herd"
+   ],
+   "was": [
+    "Entsafter auf dem Herd"
+   ],
+   "t": "Unten Wasser, oben die Früchte ins Sieb, Deckel darauf und dämpfen, bis die Früchte zusammengefallen sind.",
+   "m": "Im Auffang steht fast schwarzer Saft.",
+   "w": "Schau nach, ob unten noch Wasser ist.",
+   "a": "Dampf und Saft sind sehr heiß.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_johannis_abfuellen"
+   ],
+   "was": [
+    "Schwarzer Johannisbeersaft läuft in die Flasche"
+   ],
+   "t": "Den heißen Saft in die ausgekochte Flasche füllen und sofort verschließen.",
+   "m": "Die Flasche ist voll bis knapp unter den Rand.",
+   "w": "Mit dem Tuch anfassen."
+  },
+  {
+   "b": [
+    "hk6_johannis_fertig"
+   ],
+   "was": [
+    "Saftflasche mit Etikett"
+   ],
+   "t": "Abkühlen lassen, Etikett mit Name und Datum aufkleben, kühl und dunkel stellen.",
+   "m": "Da steht deine Flasche: Schwarzer Johannisbeersaft.",
+   "w": "So findest du sie im Winter wieder."
+  }
+ ],
+ "handgriff": {
+  "name": "Entsaften",
+  "titel": "Mit Dampf entsaften",
+  "bilder": [
+   [
+    "hk6_dampf_aufbau",
+    "Unten Wasser, dann Auffang und Sieb."
+   ],
+   [
+    "hk6_dampf_herd",
+    "Dämpfen und das Wasser im Blick behalten."
+   ],
+   [
+    "hk6_abfuellen_heiss",
+    "Heiß abfüllen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "schwarze Johannisbeeren",
+  "Wasser",
+  "nach Wunsch Zucker",
+  "saubere Flaschen"
+ ],
+ "falsch": [
+  "unreife Beeren",
+  "Salz",
+  "Essig"
+ ],
+ "fragen": [
+  {
+   "f": "Wann sind die Beeren reif?",
+   "o": [
+    {
+     "t": "wenn sie tiefschwarz sind",
+     "r": 1,
+     "b": "hk6_johannis_frucht"
+    },
+    {
+     "t": "wenn sie noch grün sind",
+     "n": "Dann sind sie sauer und saftarm.",
+     "b": "johannisbeere_rot"
+    }
+   ]
+  },
+  {
+   "f": "Was liest du vor dem Entsaften heraus?",
+   "o": [
+    {
+     "t": "Blätter und faule Beeren",
+     "r": 1,
+     "b": "hk6_johannis_vor"
+    },
+    {
+     "t": "alle Kerne",
+     "n": "Die bleiben im Sieb von selbst zurück.",
+     "b": "hk6_dampf_herd"
+    }
+   ]
+  },
+  {
+   "f": "Wie trinkst du ihn bei Halsweh?",
+   "o": [
+    {
+     "t": "warm mit Wasser verdünnt",
+     "r": 1,
+     "b": "hk6_johannis_fertig"
+    },
+    {
+     "t": "kochend heiß",
+     "n": "Das verbrennt den Hals.",
+     "b": "hk6_dampf_herd"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was steckt reichlich in der schwarzen Johannisbeere?",
+  "o": [
+   {
+    "t": "Vitamin C"
+   },
+   {
+    "t": "Alkohol",
+    "n": "Nein, keiner."
+   },
+   {
+    "t": "Fett",
+    "n": "Kaum etwas."
+   }
+  ]
+ },
+ "warum": "Der Dampf braucht Zeit, bis die Früchte aufplatzen und allen Saft hergeben.",
+ "bilder": {
+  "fertig": "hk6_johannis_fertig",
+  "bereit": "hk6_johannis_bereit",
+  "hk6_johannis_frucht": "hk6_johannis_frucht",
+  "hk6_johannis_vor": "hk6_johannis_vor",
+  "hk6_dampf_herd": "hk6_dampf_herd",
+  "hk6_johannis_abfuellen": "hk6_johannis_abfuellen",
+  "hk6_johannis_fertig": "hk6_johannis_fertig",
+  "hk6_dampf_aufbau": "hk6_dampf_aufbau",
+  "hk6_abfuellen_heiss": "hk6_abfuellen_heiss",
+  "johannisbeere_rot": "johannisbeere_rot"
+ }
+}

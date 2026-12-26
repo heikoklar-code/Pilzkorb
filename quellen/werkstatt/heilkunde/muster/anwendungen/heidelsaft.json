@@ -1,0 +1,176 @@
+{
+ "name": "Heidelbeersaft",
+ "dauer": "Etwa 1,5 Stunden: verlesen, 40 Minuten entsaften, abfüllen",
+ "oma": "Saft ist fein, aber bei Durchfall greif zu den getrockneten.",
+ "lob": "Blaue Zunge inklusive.",
+ "bereit": {
+  "zutaten": "Heidelbeeren, Wasser, nach Wunsch Zucker, saubere Flaschen",
+  "geraete": "Dampfentsafter, ausgekochte Flaschen, Tuch, Etikett"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_heidelsaft_sammeln"
+   ],
+   "was": [
+    "Heidelbeeren mit der Hand pflücken"
+   ],
+   "t": "Die reifen Beeren mit der Hand pflücken, ohne Kamm, damit die Sträuchlein heil bleiben.",
+   "m": "Blau bereift, die Finger werden dunkel.",
+   "w": "Nimm nur, was du verbrauchst."
+  },
+  {
+   "b": [
+    "hk6_heidelsaft_vor"
+   ],
+   "was": [
+    "Heidelbeeren waschen"
+   ],
+   "t": "Gründlich waschen und Blättchen herauslesen.",
+   "m": "Nur Beeren im Sieb.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk6_dampf_herd"
+   ],
+   "was": [
+    "Entsafter auf dem Herd"
+   ],
+   "t": "Unten Wasser, oben die Früchte ins Sieb, Deckel darauf und dämpfen, bis die Früchte zusammengefallen sind.",
+   "m": "Im Auffang steht tiefblauer Saft.",
+   "w": "Schau nach, ob unten noch Wasser ist.",
+   "a": "Dampf und Saft sind sehr heiß.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_heidelsaft_abfuellen"
+   ],
+   "was": [
+    "Heidelbeersaft läuft in die Flasche"
+   ],
+   "t": "Den heißen Saft in die ausgekochte Flasche füllen und sofort verschließen.",
+   "m": "Die Flasche ist voll bis knapp unter den Rand.",
+   "w": "Mit dem Tuch anfassen."
+  },
+  {
+   "b": [
+    "hk6_heidelsaft_fertig"
+   ],
+   "was": [
+    "Saftflasche mit Etikett"
+   ],
+   "t": "Abkühlen lassen, Etikett mit Name und Datum aufkleben, kühl und dunkel stellen.",
+   "m": "Da steht deine Flasche: Heidelbeersaft.",
+   "w": "So findest du sie im Winter wieder."
+  }
+ ],
+ "handgriff": {
+  "name": "Entsaften",
+  "titel": "Mit Dampf entsaften",
+  "bilder": [
+   [
+    "hk6_dampf_aufbau",
+    "Unten Wasser, dann Auffang und Sieb."
+   ],
+   [
+    "hk6_dampf_herd",
+    "Dämpfen und das Wasser im Blick behalten."
+   ],
+   [
+    "hk6_abfuellen_heiss",
+    "Heiß abfüllen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Heidelbeeren",
+  "Wasser",
+  "nach Wunsch Zucker",
+  "saubere Flaschen"
+ ],
+ "falsch": [
+  "unreife Beeren",
+  "Blätter",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Womit pflückst du?",
+   "o": [
+    {
+     "t": "mit der Hand",
+     "r": 1,
+     "b": "hk6_heidelsaft_sammeln"
+    },
+    {
+     "t": "die Sträucher ausreißen",
+     "n": "Dann wächst dort nichts mehr.",
+     "b": "heidel_bluete"
+    }
+   ]
+  },
+  {
+   "f": "Was macht das Dämpfen nebenbei?",
+   "o": [
+    {
+     "t": "die Hitze macht Bandwurmeier unschädlich",
+     "r": 1,
+     "b": "hk6_dampf_herd"
+    },
+    {
+     "t": "nichts, Einfrieren reicht",
+     "n": "Das Gefrierfach tötet sie nicht.",
+     "b": "hk_q_kuehlschrank"
+    }
+   ]
+  },
+  {
+   "f": "Was hilft anerkannt bei leichtem Durchfall?",
+   "o": [
+    {
+     "t": "getrocknete Heidelbeeren",
+     "r": 1,
+     "b": "hk6_heidelsaft_trocken"
+    },
+    {
+     "t": "viel frischer Saft",
+     "n": "Der lockert den Darm eher.",
+     "b": "hk6_heidelsaft_fertig"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welche Heidelbeeren helfen bei leichtem Durchfall?",
+  "o": [
+   {
+    "t": "getrocknete"
+   },
+   {
+    "t": "frische",
+    "n": "Die lockern eher."
+   },
+   {
+    "t": "gezuckerte",
+    "n": "Zucker hilft dabei nicht."
+   }
+  ]
+ },
+ "warum": "Der Dampf braucht Zeit, bis die Früchte aufplatzen und allen Saft hergeben.",
+ "bilder": {
+  "fertig": "hk6_heidelsaft_fertig",
+  "bereit": "hk6_heidelsaft_bereit",
+  "hk6_heidelsaft_sammeln": "hk6_heidelsaft_sammeln",
+  "hk6_heidelsaft_vor": "hk6_heidelsaft_vor",
+  "hk6_dampf_herd": "hk6_dampf_herd",
+  "hk6_heidelsaft_abfuellen": "hk6_heidelsaft_abfuellen",
+  "hk6_heidelsaft_fertig": "hk6_heidelsaft_fertig",
+  "hk6_dampf_aufbau": "hk6_dampf_aufbau",
+  "hk6_abfuellen_heiss": "hk6_abfuellen_heiss",
+  "heidel_bluete": "heidel_bluete",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk6_heidelsaft_trocken": "hk6_heidelsaft_trocken"
+ }
+}

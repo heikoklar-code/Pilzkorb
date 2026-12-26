@@ -1,0 +1,175 @@
+{
+ "name": "Holundersaft",
+ "dauer": "Etwa 2 Stunden: sortieren, 45 bis 60 Minuten entsaften, abfüllen",
+ "oma": "Roh macht er Bauchweh, gekocht wärmt er durch den Winter.",
+ "lob": "Das ist der Winterschatz vom Hollerbusch.",
+ "bereit": {
+  "zutaten": "reife schwarze Holunderbeeren, Wasser, nach Wunsch Zucker, saubere Flaschen",
+  "geraete": "Dampfentsafter, ausgekochte Flaschen, Tuch, Etikett"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_holunder_vor"
+   ],
+   "was": [
+    "Dolden mit reifen Beeren sortieren"
+   ],
+   "t": "Nur ganz reife, schwarze Dolden nehmen. Grüne und rote Beeren und dicke Stiele herausschneiden.",
+   "m": "Alle Beeren glänzen dunkel.",
+   "w": "Was grün ist, bleibt draußen."
+  },
+  {
+   "b": [
+    "hk6_holunder_waschen"
+   ],
+   "was": [
+    "Dolden im Wasser waschen"
+   ],
+   "t": "Die Dolden kurz und vorsichtig im Wasser schwenken und abtropfen lassen.",
+   "m": "Keine Tierchen und kein Staub mehr.",
+   "w": "Zieh Handschuhe an, der Saft färbt."
+  },
+  {
+   "b": [
+    "hk6_dampf_herd"
+   ],
+   "was": [
+    "Entsafter auf dem Herd"
+   ],
+   "t": "Unten Wasser, oben die Früchte ins Sieb, Deckel darauf und dämpfen, bis die Früchte zusammengefallen sind.",
+   "m": "Im Auffang steht dunkelroter Saft.",
+   "w": "Schau nach, ob unten noch Wasser ist.",
+   "a": "Dampf und Saft sind sehr heiß.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_holunder_abfuellen"
+   ],
+   "was": [
+    "Holundersaft läuft in die Flasche"
+   ],
+   "t": "Den heißen Saft in die ausgekochte Flasche füllen und sofort verschließen.",
+   "m": "Die Flasche ist voll bis knapp unter den Rand.",
+   "w": "Mit dem Tuch anfassen."
+  },
+  {
+   "b": [
+    "hk6_holunder_fertig"
+   ],
+   "was": [
+    "Saftflasche mit Etikett"
+   ],
+   "t": "Abkühlen lassen, Etikett mit Name und Datum aufkleben, kühl und dunkel stellen.",
+   "m": "Da steht deine Flasche: Holundersaft.",
+   "w": "So findest du sie im Winter wieder."
+  }
+ ],
+ "handgriff": {
+  "name": "Entsaften",
+  "titel": "Mit Dampf entsaften",
+  "bilder": [
+   [
+    "hk6_dampf_aufbau",
+    "Unten Wasser, dann Auffang und Sieb."
+   ],
+   [
+    "hk6_dampf_herd",
+    "Dämpfen und das Wasser im Blick behalten."
+   ],
+   [
+    "hk6_abfuellen_heiss",
+    "Heiß abfüllen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "reife schwarze Holunderbeeren",
+  "Wasser",
+  "nach Wunsch Zucker",
+  "saubere Flaschen"
+ ],
+ "falsch": [
+  "rohe Beeren",
+  "grüne Beeren",
+  "Blätter"
+ ],
+ "fragen": [
+  {
+   "f": "Die Dolde hat noch grüne Beeren. Was tust du?",
+   "o": [
+    {
+     "t": "herausschneiden",
+     "r": 1,
+     "b": "hk6_holunder_vor"
+    },
+    {
+     "t": "mitentsaften",
+     "n": "Die unreifen haben am meisten von dem Stoff.",
+     "b": "hk6_dampf_herd"
+    }
+   ]
+  },
+  {
+   "f": "Darfst du den Saft roh aus den Beeren trinken?",
+   "o": [
+    {
+     "t": "nein, erst erhitzen",
+     "r": 1,
+     "b": "hk6_dampf_herd"
+    },
+    {
+     "t": "ja, frisch ist am besten",
+     "n": "Roh macht er übel.",
+     "b": "hk6_holunder_waschen"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit der vollen Flasche?",
+   "o": [
+    {
+     "t": "kühl und dunkel",
+     "r": 1,
+     "b": "hk6_lagern"
+    },
+    {
+     "t": "ans Fenster",
+     "n": "Licht nimmt ihm Farbe und Kraft.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Woran erkennst du reifen Holunder?",
+  "o": [
+   {
+    "t": "die Beeren sind glänzend schwarz"
+   },
+   {
+    "t": "die Beeren sind grün",
+    "n": "Dann ist er unreif."
+   },
+   {
+    "t": "die Dolde ist weiß",
+    "n": "Das ist die Blüte."
+   }
+  ]
+ },
+ "warum": "Der Dampf braucht Zeit, bis die Früchte aufplatzen und allen Saft hergeben.",
+ "bilder": {
+  "fertig": "hk6_holunder_fertig",
+  "bereit": "hk6_holunder_bereit",
+  "hk6_holunder_vor": "hk6_holunder_vor",
+  "hk6_holunder_waschen": "hk6_holunder_waschen",
+  "hk6_dampf_herd": "hk6_dampf_herd",
+  "hk6_holunder_abfuellen": "hk6_holunder_abfuellen",
+  "hk6_holunder_fertig": "hk6_holunder_fertig",
+  "hk6_dampf_aufbau": "hk6_dampf_aufbau",
+  "hk6_abfuellen_heiss": "hk6_abfuellen_heiss",
+  "hk6_lagern": "hk6_lagern",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

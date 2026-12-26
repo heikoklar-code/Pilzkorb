@@ -1,0 +1,155 @@
+{
+ "name": "Sauerkrautsaft",
+ "dauer": "Vier bis sechs Wochen, die Arbeit selbst etwa eine Stunde",
+ "oma": "Ein Gläschen am Morgen, und der Bauch meldet sich.",
+ "lob": "Lebendiger Saft aus dem eigenen Topf.",
+ "bereit": {
+  "zutaten": "Weißkohl, Salz",
+  "geraete": "Krauthobel, Krautstampfer, Steinguttopf, Gewichtssteine, saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_krautsaft_hobeln"
+   ],
+   "was": [
+    "Kohl fein hobeln"
+   ],
+   "t": "Die äußeren Blätter entfernen und den Kohl fein hobeln.",
+   "m": "Feine, lange Streifen.",
+   "w": "Hände weg von der Klinge, das letzte Stück bleibt übrig.",
+   "a": "Krauthobel schneiden tief."
+  },
+  {
+   "b": [
+    "hk6_krautsaft_stampfen"
+   ],
+   "was": [
+    "Kraut mit Salz stampfen"
+   ],
+   "t": "Salz darüber und stampfen, bis der Saft steht.",
+   "m": "Das Kraut glänzt und quietscht.",
+   "w": "Ohne Saft kein Kraut.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_krautsaft_topf"
+   ],
+   "was": [
+    "Kraut unter Saft beschweren"
+   ],
+   "t": "In den Topf drücken, ein Blatt und Steine darauf, bis alles bedeckt ist. Deckel locker darauf.",
+   "m": "Es blubbert nach ein paar Tagen.",
+   "w": "Was oben herausschaut, schimmelt."
+  },
+  {
+   "b": [
+    "hk6_krautsaft_fertig"
+   ],
+   "was": [
+    "Flasche mit Etikett"
+   ],
+   "t": "Nach einigen Wochen den Saft in eine Flasche gießen, Etikett darauf, kühl stellen und bald trinken.",
+   "m": "Er riecht frisch sauer und ist trüb.",
+   "w": "Trüb ist richtig."
+  }
+ ],
+ "handgriff": {
+  "name": "Stampfen",
+  "titel": "Kraut einstampfen",
+  "bilder": [
+   [
+    "hk6_krautsaft_stampfen",
+    "Stampfen, bis der Saft steht."
+   ],
+   [
+    "hk6_krautsaft_topf",
+    "Alles unter den Saft drücken."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Weißkohl",
+  "Salz"
+ ],
+ "falsch": [
+  "Essig",
+  "Zucker",
+  "kochendes Wasser"
+ ],
+ "fragen": [
+  {
+   "f": "Was muss im Topf sein?",
+   "o": [
+    {
+     "t": "alles unter dem Saft",
+     "r": 1,
+     "b": "hk6_krautsaft_topf"
+    },
+    {
+     "t": "obenauf ganz trocken",
+     "n": "Dann schimmelt es.",
+     "b": "hk6_krautsaft_hobeln"
+    }
+   ]
+  },
+  {
+   "f": "Erhitzt du den Saft?",
+   "o": [
+    {
+     "t": "nein, roh lassen",
+     "r": 1,
+     "b": "hk6_krautsaft_fertig"
+    },
+    {
+     "t": "ja, aufkochen",
+     "n": "Dann sind die Bakterien tot.",
+     "b": "hk6_dampf_herd"
+    }
+   ]
+  },
+  {
+   "f": "Wie viel zum Anfang?",
+   "o": [
+    {
+     "t": "ein kleines Glas",
+     "r": 1,
+     "b": "hk6_krautsaft_fertig"
+    },
+    {
+     "t": "eine ganze Kanne",
+     "n": "Davon bekommst du Durchfall.",
+     "b": "sauerkraut_topf"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was macht das Kraut sauer und haltbar?",
+  "o": [
+   {
+    "t": "Milchsäurebakterien"
+   },
+   {
+    "t": "Essig aus der Flasche",
+    "n": "Den braucht es nicht."
+   },
+   {
+    "t": "die Sonne",
+    "n": "Im Dunkeln geht es besser."
+   }
+  ]
+ },
+ "warum": "Die Milchsäurebakterien brauchen Wochen, bis das Kraut sauer und haltbar ist.",
+ "bilder": {
+  "fertig": "hk6_krautsaft_fertig",
+  "bereit": "hk6_krautsaft_bereit",
+  "hk6_krautsaft_hobeln": "hk6_krautsaft_hobeln",
+  "hk6_krautsaft_stampfen": "hk6_krautsaft_stampfen",
+  "hk6_krautsaft_topf": "hk6_krautsaft_topf",
+  "hk6_krautsaft_fertig": "hk6_krautsaft_fertig",
+  "hk6_dampf_herd": "hk6_dampf_herd",
+  "sauerkraut_topf": "sauerkraut_topf"
+ }
+}

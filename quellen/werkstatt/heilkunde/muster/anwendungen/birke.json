@@ -1,0 +1,167 @@
+{
+ "name": "Birkensaft",
+ "dauer": "Anbohren etwa 15 Minuten, dann ein paar Stunden tropfen lassen",
+ "oma": "Der Baum gibt dir von seinem Frühling. Nimm wenig und sag Danke.",
+ "lob": "Du hast genommen und den Baum versorgt.",
+ "bereit": {
+  "zutaten": "eine eigene kräftige Birke, saubere Flasche, Baumwachs",
+  "geraete": "Handbohrer 8 mm, kleines Röhrchen, Flasche, Baumwachs"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_birke_baum"
+   ],
+   "was": [
+    "kräftige Birke aussuchen"
+   ],
+   "t": "Eine gesunde Birke mit dickem Stamm wählen, an einem milden Tag vor dem Blattaustrieb.",
+   "m": "Die Knospen sind noch geschlossen.",
+   "w": "Ein dünner Baum verträgt das nicht."
+  },
+  {
+   "b": [
+    "hk6_birke_bohren"
+   ],
+   "was": [
+    "mit dem Handbohrer anbohren"
+   ],
+   "t": "Etwa einen halben Meter über dem Boden leicht schräg nach oben bohren, rund fünf Zentimeter tief.",
+   "m": "Bald tropft klares Wasser.",
+   "w": "Ein Loch, nicht mehr.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_birke_tropfen"
+   ],
+   "was": [
+    "Röhrchen und Flasche am Stamm"
+   ],
+   "t": "Ein sauberes Röhrchen einsetzen und die Flasche darunter befestigen. Nach ein paar Stunden abnehmen.",
+   "m": "Der Saft ist klar wie Wasser.",
+   "w": "Nimm nur, was du in drei Tagen trinkst."
+  },
+  {
+   "b": [
+    "hk6_birke_wachs"
+   ],
+   "was": [
+    "Loch mit Baumwachs schließen"
+   ],
+   "t": "Röhrchen heraus und das Loch mit Baumwachs verschließen.",
+   "m": "Nichts läuft mehr heraus.",
+   "w": "Kein Moos, kein Nagel."
+  },
+  {
+   "b": [
+    "hk6_birke_fertig"
+   ],
+   "was": [
+    "Flasche mit Etikett"
+   ],
+   "t": "Durch ein sauberes Tuch in die Flasche füllen, Name und Datum darauf, in den Kühlschrank.",
+   "m": "Klar und kühl.",
+   "w": ""
+  }
+ ],
+ "handgriff": {
+  "name": "Anzapfen",
+  "titel": "Schonend anzapfen",
+  "bilder": [
+   [
+    "hk6_birke_bohren",
+    "Ein kleines Loch, schräg nach oben."
+   ],
+   [
+    "hk6_birke_wachs",
+    "Danach verschließen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "eine eigene kräftige Birke",
+  "saubere Flasche",
+  "Baumwachs"
+ ],
+ "falsch": [
+  "fremder Baum ohne Erlaubnis",
+  "junge dünne Birke",
+  "Axt"
+ ],
+ "fragen": [
+  {
+   "f": "Welche Birke nimmst du?",
+   "o": [
+    {
+     "t": "die eigene, kräftige",
+     "r": 1,
+     "b": "hk6_birke_baum"
+    },
+    {
+     "t": "die junge im Stadtpark",
+     "n": "Fremd und zu dünn.",
+     "b": "b_birke"
+    }
+   ]
+  },
+  {
+   "f": "Was tust du, wenn du genug hast?",
+   "o": [
+    {
+     "t": "das Loch mit Baumwachs schließen",
+     "r": 1,
+     "b": "hk6_birke_wachs"
+    },
+    {
+     "t": "einfach weiterlaufen lassen",
+     "n": "Der Baum verliert dann viel Saft.",
+     "b": "hk6_birke_tropfen"
+    }
+   ]
+  },
+  {
+   "f": "Wer soll Birkensaft nicht trinken?",
+   "o": [
+    {
+     "t": "wer gegen Birkenpollen allergisch ist",
+     "r": 1,
+     "b": "birke_kaetzchen"
+    },
+    {
+     "t": "wer Durst hat",
+     "n": "Durst ist kein Hindernis.",
+     "b": "hk6_birke_fertig"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wann fließt der Birkensaft?",
+  "o": [
+   {
+    "t": "im Vorfrühling, bevor die Blätter kommen"
+   },
+   {
+    "t": "im Hochsommer",
+    "n": "Dann steigt kaum Saft."
+   },
+   {
+    "t": "mitten im Winter bei Frost",
+    "n": "Dann steht alles still."
+   }
+  ]
+ },
+ "warum": "Der Saft steigt langsam. Wer ungeduldig ein zweites Loch bohrt, schadet dem Baum.",
+ "bilder": {
+  "fertig": "hk6_birke_fertig",
+  "bereit": "hk6_birke_bereit",
+  "hk6_birke_baum": "hk6_birke_baum",
+  "hk6_birke_bohren": "hk6_birke_bohren",
+  "hk6_birke_tropfen": "hk6_birke_tropfen",
+  "hk6_birke_wachs": "hk6_birke_wachs",
+  "hk6_birke_fertig": "hk6_birke_fertig",
+  "b_birke": "b_birke",
+  "birke_kaetzchen": "birke_kaetzchen"
+ }
+}
