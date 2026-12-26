@@ -906,7 +906,7 @@ const drawMap=()=>{useMap();size();const a=area(),se=sea(),M=st.map;
   s+=(M.kt||[]).map((b,i)=>b.done?'':`<g class="pl" data-kt="${i}" tabindex="0" role="button" aria-label="Ein kleines Tier"><g transform="translate(${X(b)} ${Y(b)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#5a8a2a" stroke-width="5"/><image href="img/motive/${b.k}.webp" x="-22" y="-22" width="44" height="44"/></g></g></g>`).join('');
   s+=cyMap(M);
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
-  if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${M.angel.used<castsMax()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
+  if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${kannAngeln()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
   s+=werkWiese();
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
@@ -2190,12 +2190,13 @@ if(K3){
 
 // ===== Angeln (eingeschaltet, sobald die Bilder da sind) =====
 const ANGEL=true;
-const KOEDER={wurm:{n:'Wurm',t:'Darauf beißen viele Fische.'},teig:{n:'Brotteig',t:'Lockt Friedfische.'},fliege:{n:'Fliege',t:'Für Forelle und Äsche.'}};
+const KOEDER={wurm:{n:'Wurm',t:'Für Raubfische und Fische am Grund.'},teig:{n:'Brotteig',t:'Lockt große Rotaugen.'},fliege:{n:'Fliege',t:'Der beste Köder: große Forellen und Äschen.'}};
+const FLIEGE_TALER=10;
 const FISCH={
- forelle:{a:'die',cm:[18,40],mm:25,sch:[0,1],kd:['wurm','fliege'],w:3},
+ forelle:{a:'die',cm:[18,40],mm:25,sch:[0,1],kd:['wurm','fliege'],w:3,kw:{wurm:1}},
  aesche:{a:'die',cm:[20,45],mm:30,sch:[2],kd:['fliege'],w:2,r:1},
  groppe:{a:'die',cm:[8,14],prot:1,kd:['wurm'],w:2},
- rotauge:{a:'das',cm:[12,30],kd:['teig','wurm'],w:5},
+ rotauge:{a:'das',cm:[12,30],kd:['teig','wurm'],w:5,kw:{wurm:2}},
  barsch:{a:'der',cm:[12,35],kd:['wurm'],w:4},
  hecht:{a:'der',cm:[35,90],mm:50,sch:[2],kd:['wurm'],w:1,r:1},
  aal:{a:'der',cm:[40,80],prot:1,kd:['wurm'],w:1,r:1,se:[3,0]},
@@ -2204,7 +2205,7 @@ const FISCH={
 const GSTAGES=[
  {n:'Gewässerkunde I',c:10,t:'Du kannst mit der Fliege angeln. Darauf beißen Forelle und Äsche.'},
  {n:'Fischregeln',c:22,t:'Bei jedem Fang siehst du Mindestmaß und Schonzeit des Fisches.'},
- {n:'Geduldiger Angler',c:40,t:'In jedem Monat hast du einen Wurf mehr, und Fische beißen schneller.'},
+ {n:'Geduldiger Angler',c:40,t:'Jeden Monat hast du eine Angelfliege mehr, und Fische beißen schneller.'},
  {n:'Fischkenner',c:65,t:'Seltene Fische beißen öfter, und Fisch bringt am Markt ein Viertel mehr.'}
 ];
 // Langsamer und tiefer lernen (Relaunch): die bisherigen Stufen kosten anderthalbmal so viel Wissen
@@ -2231,7 +2232,7 @@ if(ANGEL){
  krebs:['Er läuft vorwärts, flüchtet aber blitzschnell rückwärts.','Er ist nachts aktiv und versteckt sich tagsüber unter Steinen.','Eine eingeschleppte Krankheit, die Krebspest, hat ihn bei uns fast ausgerottet.'],
  eisvogel:['Er stürzt sich kopfüber ins Wasser, um kleine Fische zu fangen.','Sein Blau entsteht durch Licht, das sich in den Federn bricht.','Er brütet in einer selbst gegrabenen Röhre in steilen Uferwänden.']});
  Object.assign(SURP,{eisvogel:{n:'Eisvogel',t:'Ein <b>Eisvogel</b> schießt wie ein blauer Blitz über den Bach.'}});
- Object.assign(SK,{eisvogel:[{n:'Fischblick',t:'Beim Angeln beißen die Fische schneller.'},{n:'Angelglück',t:'In jedem Monat hast du einen Wurf mehr.'}]});
+ Object.assign(SK,{eisvogel:[{n:'Fischblick',t:'Beim Angeln beißen die Fische schneller.'},{n:'Angelglück',t:'Jeden Monat hast du eine Angelfliege mehr.'}]});
  Object.assign(PREF2,{eisvogel:['bach']});
  Object.assign(LURE,{eisvogel:'rotauge'});
  Object.assign(REC,{
@@ -3212,25 +3213,33 @@ const vkDo=a=>{let m='';
 let an=null;
 const regel=k=>{const x=FISCH[k];if(x.prot)return k==='aal'?'Stark gefährdet: immer zurücksetzen':'Geschützt: immer zurücksetzen';
   const a=[];if(x.mm)a.push(`Mindestmaß ${x.mm} cm`);if(x.sch&&x.sch.length)a.push(`Schonzeit im ${x.sch.map(i=>SE[i].n).join(' und ')}`);return a.length?a.join(' · '):'Kein Mindestmaß, keine Schonzeit'};
-const castsMax=()=>3+(sG()>=3?1:0)+(fl('eisvogel')>=2?1:0);
-const angelLeft=()=>castsMax()-(st.map.angel?st.map.angel.used:0);
+const fliegeMax=()=>3+(sG()>=3?1:0)+(fl('eisvogel')>=2?1:0);          // freie Fliegen je Monat
+const fliegeFrei=()=>Math.max(0,fliegeMax()-(st.kfl&&st.kfl.l===st.lvl?st.kfl.n:0));
+const fliegen=()=>fliegeFrei()+(st.kfn||0);                              // dazu die gekauften
+const koederDa=k=>k==='wurm'?(st.wurm||0)>0:k==='fliege'?fliegen()>0:true;
+const koederFrei=k=>!(KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g);
+const kannAngeln=()=>Object.keys(KOEDER).some(k=>koederOk(k)&&koederFrei(k)&&koederDa(k));
+// Wissen gibt es je Fisch und Monat nur einmal, sonst wüchse es ohne Ende
+const fischWissen=(k,art)=>{if(!st.kfw||st.kfw.l!==st.lvl)st.kfw={l:st.lvl};if(st.kfw[art+k])return false;st.kfw[art+k]=1;return true};
 const anClear=()=>{if(an&&an.tm)an.tm.forEach(clearTimeout);if(an)an.tm=[]};
 const anT=(ms,f)=>an.tm.push(setTimeout(f,ms));
 const FLOAT='<svg class="float" id="afloat" viewBox="0 0 40 80" aria-hidden="true"><g fill="none" stroke="#fff" stroke-linecap="round"><ellipse cx="20" cy="56" rx="19" ry="4.5" stroke-width="1.2" opacity=".55"/><ellipse cx="20" cy="56" rx="12" ry="2.8" stroke-width="1" opacity=".8"/></g><path d="M20 0 V8" stroke="#eee" stroke-width=".8"/><clipPath id="apo"><rect width="40" height="56"/></clipPath><image href="img/motive/angel_pose.webp" x="12" y="6" width="16" height="66" opacity=".3"/><image href="img/motive/angel_pose.webp" x="12" y="6" width="16" height="66" clip-path="url(#apo)"/></svg>';
 // Köder ohne passenden Fisch in diesem Monat wird nicht angezeigt
 const koederOk=kd=>Object.keys(FISCH).some(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(sea()))});
 const pickFish=kd=>{const se=sea(),pool=Object.keys(FISCH).filter(k=>{const x=FISCH[k];return poiOk(k)&&x.kd.includes(kd)&&(!x.se||x.se.includes(se))});
-  const W=pool.map(k=>FISCH[k].w*(FISCH[k].r&&sG()>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
-const renderAngel=()=>{const a=an,left=angelLeft(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
-  if(a.ph==='bait')h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>${left>0?`Du hast noch <b>${left} ${left===1?'Wurf':'Würfe'}</b> in diesem Monat. Welchen Köder nimmst du?`:'Für diesen Monat hast du alle Würfe gemacht. Im nächsten Monat kannst du wieder angeln.'}</p>${(st.wurm||0)<1?'<p class="hint">Deine Regenwürmer sind alle. Am <b>Kompost auf dem Hof</b> findest du neue.</p>':''}${left>0?`<div class="kdrow">${Object.keys(KOEDER).filter(koederOk).map(k=>{const lk=KOEDER[k].g&&(st.gstage||0)<KOEDER[k].g,nw=k==='wurm'&&(st.wurm||0)<1;return `<button class="kd" type="button" data-kd="${k}" ${lk||nw?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:''}</b><small>${lk?'Ab Gewässerkunde I':nw?'Keine Würmer mehr. Du findest sie in leeren Verstecken.':KOEDER[k].t}</small></span></button>`}).join('')}</div>`:`<button class="go" type="button" data-a="close">Zurück in den Wald</button>`}</div>`;
+  const W=pool.map(k=>((FISCH[k].kw||{})[kd]||FISCH[k].w)*(FISCH[k].r&&sG()>=4?2:1)),sum=W.reduce((a,b)=>a+b,0);let r=R()*sum;for(let i=0;i<pool.length;i++){r-=W[i];if(r<0)return pool[i]}return pool[0]};
+const renderAngel=()=>{const a=an,left=kannAngeln(),X_='<button class="aX" type="button" data-a="close" aria-label="Zurück in den Wald">✕</button>';let h='';
+  if(a.ph==='bait'){const KD=Object.keys(KOEDER).filter(koederOk),fk=KD.includes('fliege')&&koederFrei('fliege')&&!fliegen();
+   h=`<div class="abox"><h2>Angelstelle am Bach</h2><p>Welchen Köder nimmst du?</p>${(st.wurm||0)<1?'<p class="hint">Deine Regenwürmer sind alle. Am <b>Kompost auf dem Hof</b> findest du neue.</p>':''}<div class="kdrow">${KD.map(k=>{const lk=!koederFrei(k),leer=!lk&&!koederDa(k);return `<button class="kd" type="button" data-kd="${k}" ${lk||leer?'disabled':''}>${S['kd_'+k]||''}<span><b>${KOEDER[k].n}${k==='wurm'?` (${st.wurm||0})`:k==='fliege'&&!lk?` (${fliegen()})`:''}</b><small>${lk?'Ab Gewässerkunde I':leer?(k==='wurm'?'Keine Würmer mehr.':'Für diesen Monat verbraucht.'):KOEDER[k].t}</small></span></button>`}).join('')}</div>${fk?`<button class="go alt" type="button" data-a="fly" ${(st.taler||0)<FLIEGE_TALER?'disabled':''}>Eine Fliege kaufen: ${FLIEGE_TALER} Taler</button>`:''}</div>`}
   else if(a.ph==='wait')h=`<div class="awater" data-a="hook">${FLOAT}</div><div class="abox small"><p id="amsg">${a.msg||'Warte geduldig. Wackelt der Schwimmer nur ein bisschen, ist das der Wind. Taucht er ganz ab, tippst du auf <b>Anschlagen!</b>'}</p><button class="go" type="button" data-a="hook">Anschlagen!</button></div>`;
   else if(a.ph==='quiz')h=`<div class="abox"><div class="afish">${S[a.k]}<div><h2>Was hast du am Haken?</h2><div class="wqo">${a.o.map(k=>`<button class="go alt" type="button" data-af="${k}">${SP[k].n}</button>`).join('')}</div></div></div></div>`;
   else if(a.ph==='decide')h=`<div class="abox"><div class="afish">${S[a.k]}<div><p>${a.msg}</p><p>Länge: <b>${a.cm} cm</b>. Jetzt ist <b>${MON[mon()]}</b> (${SE[sea()].n}).${sG()>=2?`<br><small>Regel: ${regel(a.k)}</small>`:''}</p><div class="wqo"><button class="go" type="button" data-ad="take">Mitnehmen</button><button class="go alt" type="button" data-ad="free">Zurücksetzen</button></div></div></div></div>`;
-  else h=`<div class="abox"><div class="afish">${a.k?S[a.k]:''}<div><p>${a.msg}</p>${a.k&&WIS[a.k]?`<p class="wdu">Wusstest du? ${wdu(a.k)}</p>`:''}<div class="wqo">${left>0?'<button class="go" type="button" data-a="again">Nochmal auswerfen</button>':''}<button class="go alt" type="button" data-a="close">Zurück in den Wald</button></div></div></div></div>`;
+  else h=`<div class="abox"><div class="afish">${a.k?S[a.k]:''}<div><p>${a.msg}</p>${a.k&&WIS[a.k]?`<p class="wdu">Wusstest du? ${wdu(a.k)}</p>`:''}<div class="wqo">${left?'<button class="go" type="button" data-a="again">Nochmal auswerfen</button>':''}<button class="go alt" type="button" data-a="close">Zurück in den Wald</button></div></div></div></div>`;
   $('angelC').innerHTML=X_+h};
 const openAngel=()=>{if(!ANGEL||!st.map.angel)return;anClear();an={ph:'bait',tm:[]};renderAngel();$('angelP').style.display='grid'};
 const closeAngel=()=>{anClear();an=null;$('angelP').style.display='none';drawMap()};
-const startCast=kd=>{st.map.angel.used++;if(kd==='wurm')st.wurm=Math.max(0,(st.wurm||0)-1);save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
+const startCast=kd=>{if(kd==='wurm')st.wurm=Math.max(0,(st.wurm||0)-1);
+  if(kd==='fliege'){if(fliegeFrei()){const n=st.kfl&&st.kfl.l===st.lvl?st.kfl.n:0;st.kfl={l:st.lvl,n:n+1}}else st.kfn--}save();an={ph:'wait',kd,tm:[],bite:false};renderAngel();beep(520,.12,'sine',300);
   if(R()<.4)anT(700,()=>{const m=$('amsg');if(m&&an&&an.ph==='wait')m.innerHTML=angelObs()});
   const rh=bon('fisch'),sp=(fl('eisvogel')?.6:1)*(sG()>=3?.75:1)*(1-.08*rh),n=1+Math.floor(R()*3);let t=0;
   for(let i=0;i<n;i++){t+=(1200+R()*1800)*sp;anT(t,()=>{const f=$('afloat');if(!f)return;f.classList.remove('wig');void f.getBoundingClientRect();f.classList.add('wig')})}
@@ -3238,25 +3247,26 @@ const startCast=kd=>{st.map.angel.used++;if(kd==='wurm')st.wurm=Math.max(0,(st.w
     anT(3000+600*rh,()=>{anClear();an={ph:'res',k:null,tm:[],msg:'Zu spät! Der Fisch hat den Köder abgeknabbert und ist weg. Beim nächsten Mal schneller anschlagen.'};renderAngel()})})};
 const hook=()=>{if(!an||an.ph!=='wait')return;
   if(!an.bite){const m=$('amsg');if(m)m.innerHTML='<b>Zu früh!</b> Das war nur der Wind. Warte, bis der Schwimmer richtig abtaucht.';beep(300,.1,'sine');return}
-  anClear();const k=pickFish(an.kd),x=FISCH[k],cm=x.cm[0]+Math.floor(R()*(x.cm[1]-x.cm[0]+1));
+  anClear();const k=pickFish(an.kd),x=FISCH[k],lo=an.kd==='wurm'?x.cm[0]:Math.round((x.cm[0]+x.cm[1])/2),cm=lo+Math.floor(R()*(x.cm[1]-lo+1));
   tune([523,659,784]);an={ph:'quiz',k,cm,tm:[],o:opts(k,Object.keys(FISCH).filter(poiOk))};renderAngel()};
 const anQuiz=g=>{const k=an.k,ok=g===k,neu=!(st.fische||{})[k];st.fische=st.fische||{};st.fische[k]=(st.fische[k]||0)+1;
-  if(ok){st.know+=2;st.score+=1;tune([880,1100,1320])}else beep(260,.25,'square',200);
-  an.msg=(ok?`Richtig, ${FISCH[k].a==='der'?'ein':FISCH[k].a==='das'?'ein':'eine'} <b>${SP[k].n}</b>! +1 Punkt, +2 Wissen.`:`Leider nicht. Das ist ${FISCH[k].a==='die'?'eine':'ein'} <b>${SP[k].n}</b>.`)+(neu?' <b>Neu im Fischbuch!</b>':'');
+  const wi=ok&&fischWissen(k,'q');
+  if(ok){if(wi)st.know+=2;st.score+=1;tune([880,1100,1320])}else beep(260,.25,'square',200);
+  an.msg=(ok?`Richtig, ${FISCH[k].a==='der'?'ein':FISCH[k].a==='das'?'ein':'eine'} <b>${SP[k].n}</b>! +1 Punkt${wi?', +2 Wissen':''}.`:`Leider nicht. Das ist ${FISCH[k].a==='die'?'eine':'ein'} <b>${SP[k].n}</b>.`)+(neu?' <b>Neu im Fischbuch!</b>':'');
   an.ph='decide';save();hud();renderAngel()};
 const anDecide=take=>{const k=an.k,x=FISCH[k],se=sea(),nm=SP[k].n,akk=x.a==='der'?'den':x.a;
   const why=x.prot?(k==='aal'?'Der Aal ist stark gefährdet.':`${x.a[0].toUpperCase()+x.a.slice(1)} ${nm} ist geschützt.`):(x.sch||[]).includes(se)?`Im ${SE[se].n} ist für ${akk} ${nm} Schonzeit.`:x.mm&&an.cm<x.mm?`Mit ${an.cm} cm ist der Fisch kleiner als das Mindestmaß von ${x.mm} cm.`:'';
   let m;
   if(take&&!why){st.vorrat[k]=(st.vorrat[k]||0)+1;st.score+=SP[k].p;tune([660,880,1100]);m=`Du nimmst ${akk} ${nm} mit: +${SP[k].p} Punkte. Dein Fang liegt jetzt im Vorrat. Du kannst ihn am Markt verkaufen.`}
   else if(take){beep(220,.3,'square',150);m=`<b>Halt!</b> ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück ins Wasser.`}
-  else if(why){st.score+=2;st.know+=1;st.fair=(st.fair||0)+1;tune([660,880,1100]);m=`Richtig so! ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück. +2 Punkte, +1 Wissen.`}
+  else if(why){const wi=fischWissen(k,'f');st.score+=2;if(wi)st.know+=1;st.fair=(st.fair||0)+1;tune([660,880,1100]);m=`Richtig so! ${why} Du setzt ${k==='krebs'?'den Krebs':'den Fisch'} vorsichtig zurück. +2 Punkte${wi?', +1 Wissen':''}.`}
   else m=`Du lässt den Fisch wieder schwimmen. Das ist erlaubt, aber diesen hättest du mitnehmen dürfen (${regel(k)}).`;
   an.ph='res';an.msg=m;save();hud();renderAngel()};
-$('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest('[data-kd]');if(kd&&!kd.disabled&&an.ph==='bait'&&angelLeft()>0){startCast(kd.dataset.kd);return}
+$('angelC').addEventListener('click',e=>{if(!an)return;const kd=e.target.closest('[data-kd]');if(kd&&!kd.disabled&&an.ph==='bait'&&koederDa(kd.dataset.kd)){startCast(kd.dataset.kd);return}
   const f=e.target.closest('[data-af]');if(f&&an.ph==='quiz'){anQuiz(f.dataset.af);return}
   const d=e.target.closest('[data-ad]');if(d&&an.ph==='decide'){anDecide(d.dataset.ad==='take');return}
   const c=e.target.closest('[data-a]');if(!c)return;const w=c.dataset.a;
-  if(w==='hook')hook();else if(w==='close')closeAngel();else if(w==='again'){anClear();an={ph:'bait',tm:[]};renderAngel()}});
+  if(w==='hook')hook();else if(w==='close')closeAngel();else if(w==='fly'&&an.ph==='bait'&&(st.taler||0)>=FLIEGE_TALER){st.taler-=FLIEGE_TALER;st.kfn=(st.kfn||0)+1;save();hud();tune([660,880]);renderAngel()}else if(w==='again'){anClear();an={ph:'bait',tm:[]};renderAngel()}});
 
 // ---------- Fundbuch ----------
 const seasonsTxt=v=>v.s.map(i=>SE[i].n).join(', ');
