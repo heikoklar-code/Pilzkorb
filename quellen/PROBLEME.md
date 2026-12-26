@@ -122,11 +122,8 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 
 ### 16. Brombeeren und Himbeeren gibt es schon im Juni
 - Das merkst du: Sie wachsen im Spiel ab Juni, reif sind sie draußen erst ab Juli.
-- Ursache: Das Spiel kennt nur Jahreszeiten, keine Monate, für diese Beeren.
-- Lösungen:
-  - a) Erst ab Juli wachsen lassen **(Empfehlung)**
-  - b) So lassen
-- Stand: offen
+- Lösung: Erntemonate je Zutat (quellen/werkstatt/zutaten/einbau2.py).
+- Stand: entschieden (Wunsch 26.12.: Zutaten passend zum Monat), an den Einbau-Strang gegeben
 
 ## Erledigt
 
