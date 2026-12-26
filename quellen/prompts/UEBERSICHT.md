@@ -408,3 +408,5 @@ ei_s_fuellen, ei_s_deckel, ei_bohnen. Keine Artbilder. Von Heiko am 26.12. per K
 
 ## Serie 380 (26.12.2026): Bienenstand, Paket A
 ws_bienenstand (mittel, quer) und 7 Lektionsbilder `im_*`. Keine Artbilder. Von Heiko am 26.12. freigegeben („bitte Bilder bestellen, wenn die vorhandenen nicht wirklich zu 100% passen“). Sammelauftrag.
+
+Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die gefundenen Stöcke fürs Stockbrot. Kein Artbild.
