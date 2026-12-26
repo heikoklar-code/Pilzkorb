@@ -31,14 +31,14 @@ Quellen: 123pilzsuche.de „Austernseitling“
 1. Der **Ohrförmige Seitling** ist weiß, hat **keinen Stiel** und wächst an **Nadelholz**.
    - Frage: Woran erkennt man den Ohrförmigen Seitling?
    - ✔ weiß, ohne Stiel, an Nadelholz · ✘ braun mit Ring, an Buche · ✘ rot mit Flocken
-2. ⚠ Er soll in Japan **Todesfälle** verursacht haben, vor allem bei Menschen mit kranken Nieren. Man isst ihn nicht.
+2. 2004 sind in Japan Menschen mit **kranken Nieren** nach dem Essen schwer am Gehirn erkrankt, einige sind **gestorben**. Man isst ihn nicht.
    - Frage: Was gilt für den Ohrförmigen Seitling?
    - ✔ nicht essen · ✘ roh besonders gut · ✘ nur im Winter essen
 3. **Helle Austernseitlinge** können ihm ähnlich sehen. Ein weißer Seitling ohne Stiel bleibt stehen.
    - Frage: Was tust du mit einem weißen Seitling ohne Stiel?
    - ✔ stehen lassen · ✘ mitnehmen · ✘ roh probieren
 
-Quellen: 123pilzsuche.de „Austernseitling“; 123pilzsuche.de „Ohrförmiger Seitling“
+Quellen: 123pilzsuche.de „Austernseitling“; 123pilzsuche.de „Ohrförmiger Seitling“; PubMed 15954908 (32 Erkrankte mit Nierenleiden, 9 Todesfälle), nachgeprüft am 26.12.2026
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Er ist ein **Weißfäule-Pilz**: Er kann sogar **Lignin** abbauen, den harten Stoff, der Holz fest macht. Zurück bleibt helles, mürbes Holz.

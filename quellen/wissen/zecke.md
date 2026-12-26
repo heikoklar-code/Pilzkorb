@@ -86,7 +86,7 @@ Quellen: Bayerisches Landesamt für Gesundheit (LGL) und AOK „Zecken entfernen
 2. **FSME** beginnt meist **7 bis 14 Tage** nach dem Stich wie eine Grippe. Nach einer **beschwerdefreien Pause** kann eine Hirn- oder Hirnhautentzündung folgen. Ein Mittel gegen das Virus gibt es **nicht**. Wer im Risikogebiet draußen ist, sollte sich **impfen lassen**. Die Impfung braucht drei Dosen und je nach Alter und Impfstoff alle **3 bis 5 Jahre** eine Auffrischung.
    - Frage: Nach einem grippeartigen Infekt ging es dir ein paar Tage gut, jetzt kommen Fieber und starke Kopfschmerzen. Du hattest eine Zecke. Was ist richtig?
    - ✔ sofort zum Arzt, das passt zum zweiphasigen Verlauf der FSME · ✘ abwarten, die Pause beweist, dass es harmlos ist · ✘ noch heute Reste der Zecke mit der Nadel suchen
-3. Das Robert Koch-Institut legt jedes Jahr **FSME-Risikogebiete** fest, 2026 sind es **185 Kreise**, vor allem im Süden. FSME kann selten auch durch **rohe Milch** von Ziegen, Schafen oder sehr selten Kühen übertragen werden: **abkochen**. ⚠ Die Karte vor Ausflügen neu ansehen.
+3. Das Robert Koch-Institut legt jedes Jahr **FSME-Risikogebiete** fest, 2026 sind es **185 Kreise**, vor allem im Süden. FSME kann selten auch durch **rohe Milch** von Ziegen, Schafen oder sehr selten Kühen übertragen werden: **abkochen**. Die Karte vor Ausflügen neu ansehen.
    - Frage: Wie kann man sich außer durch Zecken noch selten mit FSME anstecken?
    - ✔ durch rohe Milch, vor allem von Ziegen und Schafen · ✘ durch die Berührung eines erkrankten Menschen · ✘ durch Wasser aus einem Waldbach
 

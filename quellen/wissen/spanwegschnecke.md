@@ -31,7 +31,7 @@ Quellen: Umweltbundesamt „Nacktschnecken umweltfreundlich abwehren“; Natur i
 1. Ihre Eier sind **weiß** und klein wie Stecknadelköpfe. Die Eier des **Tigerschnegels** sind **durchsichtig**.
    - Frage: Welche Farbe haben die Eier der Spanischen Wegschnecke?
    - ✔ weiß · ✘ durchsichtig wie Glas · ✘ schwarz
-2. Der **Tigerschnegel** ist bis 15 Zentimeter lang und gemustert. Er ist ein **Nützling** und frisst Schneckeneier und junge Schnecken.
+2. Der **Tigerschnegel** ist bis 20 Zentimeter lang und gemustert. Er ist ein **Nützling** und frisst Schneckeneier und junge Schnecken.
    - Frage: Was tust du mit einem Tigerschnegel im Garten?
    - ✔ in Ruhe lassen, er hilft · ✘ sofort vernichten · ✘ in die Bierfalle legen
 3. Die **Weinbergschnecke** hat ein Haus und ist geschützt. Man lässt sie in Frieden.

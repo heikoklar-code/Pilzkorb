@@ -86,7 +86,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Gruppe für Gruppe nachprüfen lassen, zuerst alles, was Gesundheit und Sicherheit betrifft **(Empfehlung)**
   - b) Erst beim nächsten Buchdruck prüfen
-- Stand: entschieden: 10a
+- Stand: entschieden: 10a. Gruppe Gesundheit und Sicherheit geprüft am 26.12. (`quellen/pruefung/Nachpruefung_Gesundheit.md`), noch nicht im Spiel. Recht, Natur und Baupläne offen.
 
 ## Beim Arbeiten
 
