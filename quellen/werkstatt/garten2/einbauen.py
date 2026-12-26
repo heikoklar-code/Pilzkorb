@@ -28,7 +28,7 @@ eins('data-hofw="verk:${k}" ${frisch()[h.f]>0?\'\':\'disabled\'}>Verkaufen: ${h.
      'data-hofw="verk:${k}" ${frisch()[h.f]>0?\'\':\'disabled\'}>Verkaufen: ${h.verk} Taler</button>${h.alle&&frisch()[h.f]>1?`<button class="go" type="button" data-hofw="alle:${k}">Alle: ${h.verk*frisch()[h.f]} Taler</button>`:\'\'}')
 eins("}else{if(!(F[h.f]>0))return;F[h.f]--;st.taler=(st.taler||0)+h.verk}", "}else{if(!(F[h.f]>0))return;const n=a==='alle'?F[h.f]:1;F[h.f]-=n;st.taler=(st.taler||0)+n*h.verk}")
 eins('<figure><img src="img/motive/${h.img}.webp" alt="">', '<figure><img src="img/motive/${h.img}.webp" alt="" onerror="this.style.visibility=\'hidden\'">')
-eins('Weißkohl gibt es am Marktstand,', 'Gemüse kommt aus deinem Garten, Weißkohl auch vom Marktstand,')
+s = s.replace('Weißkohl gibt es am Marktstand.', 'Gemüse kommt aus deinem Garten, Weißkohl auch vom Marktstand.')
 a = '// Besuche\nconst besuchG'
 eins(a, (hier/'lehre.js').read_text(encoding='utf-8') + a)
 eins('.gBuch p{margin:6px 0}', '.gBuch p{margin:6px 0}.lz{margin:4px 0}.gBeete{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}')
