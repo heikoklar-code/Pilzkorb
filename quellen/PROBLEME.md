@@ -112,7 +112,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) wissenshof.de in den Einstellungen der Arbeitsumgebung freigeben **(Empfehlung)**
   - b) Du nennst nach jedem Hochladen die Versionsnummer
-- Stand: entschieden: 13a
+- Stand: erledigt
 
 ## Erledigt
 
