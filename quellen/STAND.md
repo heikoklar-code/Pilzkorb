@@ -165,3 +165,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Aus der Problemliste eingebaut: 2a, 3a, 5a, 7a (Naturkunde Stufe 6, Einträge der neuen Arten in index.html), Nachprüfung Gesundheit (Wissen und Heilkunde). Noch in keinem Paket. Beim Paket Anleitung ergänzen.
   Fehlende Bilder (9a, noch NICHT bestellt, wartet auf Heikos Ja): Gaststube groß (1), Spinat, Buschbohne (2), Frühbeet (1), Schilfbund, Bretter, Draht, Schnur, Leinen, altes Fenster (6), Bauschritte der Werkbank (48). Material Reisig, Weidenruten, Stroh: vorhandene Bilder, noch nicht angeschlossen.
 - 26.12.: Problem 1a und 4a: Trüffel und fünf Tiere ins Wissensbuch (Stufe 3). Noch in keinem Paket.
+- 26.12.: werkstatt/vorrat (Einkochen, Gärglas, Dörren) eingebaut; Bilder Serie367 liefert der Fermentier-Strang. Anleitung beim Paket ergänzen. Noch in keinem Paket.
