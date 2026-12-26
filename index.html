@@ -19,6 +19,7 @@
 .stT{display:flex;flex-direction:column;gap:2px;align-items:center;border:2px solid #8a5a32;border-radius:14px;padding:5px;flex:1 1 0;min-width:0;text-align:center}
 .stT img{width:52px;height:52px;flex:none}
 .stT div{display:flex;flex-direction:column;flex:1;align-items:center}
+.stT b{font-size:13px;line-height:1.1}.stT small{line-height:1.15}.stT img{width:44px;height:44px}
 .stT .go{font-size:13px;padding:6px 10px;margin-top:auto}
 </style>
 <style>
@@ -1636,6 +1637,15 @@ const SCHAF=[
  [[5,6,7,8],'Du machst Heu und findest Jakobskreuzkraut. Was tust du?','Aussortieren, es bleibt auch getrocknet giftig','Mit ins Heu, beim Trocknen verliert es das Gift','Als Leckerbissen extra geben','Die gelbe Blume verliert beim Trocknen den bitteren Geschmack, aber nicht das Gift.'],
  [null,'Was gehört zur Pflege der Schafe?','Klauen ansehen und bei Bedarf schneiden','Wolle täglich waschen','Hörner anmalen','Lahmt ein Schaf, schaut man sofort nach den Klauen.'],
  [[9,10,11,0,1],'Was braucht der Schafstall im Winter?','Trocken, ohne Zugluft, aber gut gelüftet','Alle Fenster und Ritzen dicht','Nasses Stroh, das wärmt','Trockene Einstreu und frische Luft halten die Schafe gesund.']];
+const KANIN_AB=6;              // so viele Ziegen-Monate, dann kommen die Kaninchen dazu
+const KANIN=[
+ [null,'Warum leben hier immer zwei Kaninchen?','Kaninchen brauchen Gesellschaft','Eines allein wird zu dick','Zwei halten den Stall sauber','Kaninchen leben nicht gern allein. Zwei sind das Mindeste.'],
+ [null,'Was muss immer in der Raufe sein?','Heu','Brot','Zucker','Heu gibt es immer, jeden Tag frisches.'],
+ [[2,3,4],'Endlich wächst frisches Grün. Wie fütterst du es?','Langsam mehr, Tag für Tag','Gleich einen ganzen Berg','Nur ganz nass und gefroren','Der Bauch muss sich langsam umgewöhnen.'],
+ [null,'Warum ist Kauen für Kaninchen so wichtig?','Die Zähne wachsen das ganze Leben lang','Sonst werden die Ohren krumm','Damit das Fell glänzt','Heu und Grünes nutzen die Zähne ab. Schau sie regelmäßig an.'],
+ [[5,6,7],'Es wird heiß. Was brauchen die Kaninchen?','Schatten, viel Schatten','Einen Platz in der prallen Sonne','Eine warme Decke','Kaninchen vertragen Hitze schlecht. Mindestens die Hälfte liegt im Schatten.'],
+ [null,'Wie hebst du ein Kaninchen hoch?','Eine Hand unter die Brust, eine unter das Becken','An den Ohren','Am Nackenfell','So fühlt es sich sicher und verletzt sich nicht.'],
+ [null,'Was schützt Kaninchen vor zwei gefährlichen Seuchen?','Impfen gegen RHD und Myxomatose','Ein Glöckchen am Hals','Jede Woche baden','Die Impfung ist auch für Kaninchen draußen wie drinnen empfohlen.']];
 let stallFrage=null;
 const stallZeig=msg=>{if(!stallOffen())return;const s=stallSt(),m=mon(),schafe=s.n>=STALL_ZAHL;
   const tier=(bild,titel,text,knopf)=>`<div class="stT"><img src="img/motive/${bild}.webp" alt=""><div><b>${titel}</b><small>${text}</small>${knopf}</div></div>`;
@@ -1644,15 +1654,17 @@ const stallZeig=msg=>{if(!stallOffen())return;const s=stallSt(),m=mon(),schafe=s
     tier('milchziege','Zwei Ziegen',milchZeit(m)?'Sie geben Milch.':'Ruhezeit vor den Zicklein, keine Milch.',s.z===st.lvl?'<span class="beet">Versorgt</span>':b('z','Versorgen'))+
     (schafe?tier('schaf','Zwei Schafe',schurZeit(m)&&st.lvl-s.schur>=6?'Zeit für die Schur.':`Wolle: ${s.wolle}`,s.s===st.lvl?'<span class="beet">Versorgt</span>':b('s','Versorgen')):
       tier('schaf','Schafe',`Kommen nach ${STALL_ZAHL} Monaten Ziegenpflege (${s.n} von ${STALL_ZAHL}).`,''))+
+    (s.n>=KANIN_AB?tier('kaninchen_haus','Zwei Kaninchen','Mist zum Düngen.',s.h===st.lvl?'<span class="beet">Versorgt</span>':b('h','Versorgen')):
+      tier('kaninchen_haus','Kaninchen',`Kommen nach ${KANIN_AB} Monaten Ziegenpflege (${s.n} von ${KANIN_AB}).`,''))+
     (frisch().milch>0&&s.k!==st.lvl?tier('ziegenkaese','Frischkäse',`Aus 1 Milch. Du hast ${frisch().milch}.`,b('k','Zubereiten',1)):'')+'</div>',
     nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>showHof()})};
-const stallVersorgen=a=>{const s=stallSt(),m=mon();if(s[a]===st.lvl)return;const L=(a==='z'?ZIEGE:SCHAF).filter(q=>!q[0]||q[0].includes(m));
+const stallVersorgen=a=>{const s=stallSt(),m=mon();if(s[a]===st.lvl)return;const L=({z:ZIEGE,s:SCHAF,h:KANIN})[a].filter(q=>!q[0]||q[0].includes(m));
   const q=L[st.lvl%L.length];stallFrage={a,q,o:shuffle([q[2],q[3],q[4]])};
   zeig(`<b>Füttern, frisches Wasser, ausmisten.</b><br>Die Bäuerin fragt: „${q[1]}“<div class="nbG">${stallFrage.o.map((t,i)=>`<button class="go alt" type="button" data-stq="${i}">${t}</button>`).join('')}</div>`,nbBild('👩‍🌾'),{btn:'Zurück',zu:()=>stallZeig()})};
 const stallAntwort=i=>{if(!stallFrage)return;const {a,q,o}=stallFrage,ok=o[i]===q[2],s=stallSt(),m=mon();stallFrage=null;s[a]=st.lvl;s.mist++;
   let ertrag='';
   if(a==='z'){s.n++;if(milchZeit(m)){const n=ok?3:2;frisch().milch+=n;ertrag=` Du melkst <b>${n} Kannen Milch</b>.`}}
-  else if(schurZeit(m)&&st.lvl-s.schur>=6){s.schur=st.lvl;s.wolle+=2;ertrag=' Die Schafe werden geschoren: <b>+2 Wolle</b>.'}
+  else if(a==='s'&&schurZeit(m)&&st.lvl-s.schur>=6){s.schur=st.lvl;s.wolle+=2;ertrag=' Die Schafe werden geschoren: <b>+2 Wolle</b>.'}
   st.wurm=(st.wurm||0)+1;               // der Mist kommt auf den Kompost
   if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
   save();hud();

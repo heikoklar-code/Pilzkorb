@@ -190,3 +190,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Kochbuch Mitmachen neu eingebaut (Situation, Bild, klare Antworten) (nach R60, noch in keinem Paket).
 - 26.12.: Forelle blau mit Mengen für den Sud eingebaut (nach R60, noch in keinem Paket).
 - 26.12.: Kochbuch-Nachkontrolle (Mengen, Korrekturen) ins Spiel eingebaut (nach R60, noch in keinem Paket).
+- 26.12.: Kaninchen im Stall eingebaut (nach R60, noch in keinem Paket). Beim Paket in Anleitung und Plakat.
