@@ -4,5 +4,5 @@ Gruppe 1: nashornkaefer, rosenkaefer, leuchtkaefer, junikaefer, goldlaufkaefer (
 Gruppe 2: mondvogel, schillerfalter, aurorafalter, stinkwanze, schnake (26.12.2026).
 Gruppe 3: engerling, ameisenloewe, ameisenjungfer, wolfsspinne, weberknecht (26.12.2026).
 Gruppe 4: tigerschnegel, wegschnecke, baenderschnecke, kellerassel, rollassel (26.12.2026).
-Gruppe 4: tigerschnegel, wegschnecke, baenderschnecke, kellerassel, rollassel (26.12.2026).
+Gruppe 5: tausendfuesser, steinlaeufer (26.12.2026). Damit sind alle Gruppen fertig.
 Ins Spiel: `python3 quellen/wissen/wiedersehen/bauen.py` (macht nur der Einbau).
