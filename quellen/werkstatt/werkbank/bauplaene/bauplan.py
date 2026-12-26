@@ -182,7 +182,7 @@ def baue(P):
     H=['<!doctype html><meta charset="utf-8">',CSS]
     tb=dict(upto=99,neu=(),az=-38,el=22,W=1400,H=1100); tb.update(P.get('titelbild',{}))
     H.append(f"<section><h1>{P['titel']}</h1><p>{P['einleitung']}</p>{bild(render(**tb),'78%')}"+''.join(f'<p class="k">{t}</p>' for t in P['hinweise'])+'</section>')
-    M="<section><h2>Materialliste</h2><h3>Holz und Werkstoffe</h3>"+tabelle(['Teil','Stück','Maße (mm)','Einkaufen'],P['holz'])
+    M="<section><h2>Materialliste</h2><h3>"+P.get('matkopf','Holz und Werkstoffe')+"</h3>"+tabelle(['Teil','Stück','Maße (mm)','Einkaufen'],P['holz'])
     if P.get('schrauben'): M+='<h3>Schrauben (Edelstahl, Holzschrauben mit Senkkopf)</h3>'+tabelle(['Größe','gebraucht','kaufen','wofür'],P['schrauben'])
     if P.get('ausserdem'): M+=f"<h3>Außerdem</h3><p>{P['ausserdem']}</p>"
     H.append(M+f"<h3>Werkzeug</h3><p>{P['werkzeug']}</p></section>")
