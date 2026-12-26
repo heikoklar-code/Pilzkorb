@@ -19,3 +19,9 @@ Nur vorhandene Bilder (milchziege, schaf, ziegenkaese, nb_baeuerin). Keine Beste
 - Neu: `FRISCH.kaese` (Frischkäse) und `st.stall` im Spielstand.
 - Wolle wird nur gezählt (`st.stall.wolle`); Verwendung kommt mit dem Handwerk.
 - Geprüft: Ertrag, Schur, Frischkäse, Eiermenge im Browser, keine Fehler. Nicht geprüft: Zusammenspiel mit dem neuen Milch-Lager.
+
+## Nachtrag 26.12.: Kaninchen
+- `python3 quellen/werkstatt/stall/kaninchen.py index.html index.html` (Stall ist schon eingebaut; das Skript ergänzt Karte, 7 Fragen und kleinere Schrift in den Karten).
+- Kaninchen kommen nach 6 Monaten Ziegenpflege, bringen Mist (Würmer) und Wissen; geschlachtet wird nichts.
+- Geprüft bei 760x340 und 844x390 ohne Fehler. Fakten: TVT-Merkblatt 157 https://www.landkreis-passau.de/media/10279/tvt-mb_157_heimtiere-kaninchen_092019.pdf
+- Stall-Innenbild steht in `quellen/prompts/Sammelliste_Nachbarschaft.md` (3b), noch nicht bestellt.
