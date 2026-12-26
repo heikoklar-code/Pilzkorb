@@ -127,8 +127,8 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 
 ### 17. Futterhaus: Bauschritt sagt „aufhängen“, auf dem Hof steht es auf einem Stamm
 - Das merkst du: Im Plan heißt der 5. Schritt „Frei aufhängen, wo keine Katze lauern kann“, gezeichnet ist es auf dem Hof auf einem Stamm.
-- Lösung: Schritt ändern in „Frei auf einen Stamm setzen, wo keine Katze lauern kann“.
-- Stand: offen
+- Lösung (Heiko 26.12.: Aufhängen und Stamm sind beide richtig, hoch genug und katzensicher muss es sein): Schritt ändern in „Hoch aufhängen oder auf einen Stamm setzen, sicher vor Katzen“.
+- Stand: entschieden, an den Einbau-Strang gegeben
 
 ## Erledigt
 
