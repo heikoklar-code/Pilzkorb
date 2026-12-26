@@ -194,3 +194,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Kaninchen im Stall eingebaut (nach R60, noch in keinem Paket). Beim Paket in Anleitung und Plakat.
 - 26.12.: Apfelmus wird eingekocht (8 Schritte, 3 Bilder) eingebaut (nach R60, noch in keinem Paket).
 - Paket R61 (26.12.): gebaut aus Commit 0884587 gegen R58 (4052778; auf wissenshof.de lief noch R58). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R61 läuft.
+- 26.12.: Fortschritt bei den Krabbeltieren eingebaut (neuer Fakt je Wiedersehen, schwerere Frage, vertraute Tiere helfen) (nach R61, noch in keinem Paket). Beim Paket in die Anleitung. Fakten für 22 Tiere ohne Buchtexte kommen aus der Recherche (dort bisher die 3 Sätze aus WIS).

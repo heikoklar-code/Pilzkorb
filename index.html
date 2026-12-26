@@ -21,6 +21,7 @@
 .stT div{display:flex;flex-direction:column;flex:1;align-items:center}
 .stT b{font-size:13px;line-height:1.1}.stT small{line-height:1.15}.stT img{width:44px;height:44px}
 .stT .go{font-size:13px;padding:6px 10px;margin-top:auto}
+@media (max-height:400px){#quizC .bubble{font-size:14px;line-height:1.25}#quizC .bubble .wdu,#quizC .bubble .kwarn{font-size:13px;line-height:1.22;margin:3px 0}}
 </style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
@@ -1496,10 +1497,10 @@ let hFr=null;
 const pestFrage=()=>{const i=pestOffen();if(i<0)return;const k=beete()[i].pest.k,richtig=rnd(Object.keys(HELF).filter(v=>HELF[v].gegen.includes(k)));
   hFr={i,o:shuffle([richtig,...shuffle(Object.keys(HELF).filter(v=>!HELF[v].gegen.includes(k))).slice(0,2)])};
   zeig(`${PEST[k][0]} <b>${PEST[k][1]} in Beet ${i+1}!</b><br>Der Gärtner fragt: „Welcher Vogel hilft dagegen?“<div class="nbG">${hFr.o.map(v=>`<button class="go alt" type="button" data-h="a-${v}">${BV[v].n}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),hOpt)};
-const pestAntwort=v=>{if(!hFr)return;const b=beete()[hFr.i],k=b&&b.pest&&b.pest.k;hFr=null;if(!k)return;const ok=HELF[v].gegen.includes(k),wer=helferGegen(k);b.pest.g=1;if(wer)delete b.pest;save();
+const pestAntwort=v=>{if(!hFr)return;const b=beete()[hFr.i],k=b&&b.pest&&b.pest.k;hFr=null;if(!k)return;const ok=HELF[v].gegen.includes(k),wer=helferGegen(k),tr=ktHilft(k);b.pest.g=1;if(wer||tr)delete b.pest;save();
   if(ok)tune([880,1100,1320]);else beep(260,.25,'square',200);
   const wahr=Object.keys(HELF).filter(x=>HELF[x].gegen.includes(k)).map(x=>BV[x].n).join(' oder ');
-  zeig((ok?'<b>Richtig.</b> ':`<b>Nicht ganz.</b> Dagegen hilft: ${wahr}. `)+(wer?`Dein Helfer ist schon da: <b>${BV[wer].n}</b> kümmert sich darum.`:`Bei dir wohnt noch kein passender Helfer. Die Ernte aus diesem Beet wird etwas kleiner.`),nbBild(wer?'🐦':'🧑‍🌾'),hOpt)};
+  zeig((ok?'<b>Richtig.</b> ':`<b>Nicht ganz.</b> Dagegen hilft: ${wahr}. `)+(wer?`Dein Helfer ist schon da: <b>${BV[wer].n}</b> kümmert sich darum.`:tr?`${tr} kümmern sich schon darum.`:`Bei dir wohnt noch kein passender Helfer. Die Ernte aus diesem Beet wird etwas kleiner.`),nbBild(wer?'🐦':'🧑‍🌾'),hOpt)};
 const helfZeig=msg=>{const H=helfer(),frei=helfPlatz()-H.length,sicher=Object.keys(HELF).filter(v=>ohrSicher(v));
   zeig(`<b>Deine Gartenhelfer</b> · ${H.length} von ${helfPlatz()}${msg?`<br><i>${msg}</i>`:''}<div class="gBuch">${Object.entries(HELF).map(([v,h])=>{const da=H.includes(v),kenn=sicher.includes(v);
     return `<p><b>${BV[v].n}</b>${da?' · wohnt bei dir':''}<br><small>${h.tut}. Dafür: ${h.was}.</small><br>`+(da?`<button class="go alt" type="button" data-h="weg-${v}">Weiterziehen lassen</button>`:!kenn?'<small>Erst wenn du die Stimme sicher kennst.</small>':h.geht&&!h.geht()?`<small>${h.fehlt}</small>`:frei>0?`<button class="go" type="button" data-h="neu-${v}">Ansiedeln</button>`:'<small>Kein Platz frei.</small>')+'</p>'}).join('')}</div>`,nbBild('🐦'),hOpt)};
@@ -1529,8 +1530,8 @@ const ernten=(i,saatgut)=>{const B=beete(),G=gart(),b=B[i];if(!b||!reif(b))retur
   if(b.hum){menge++;extra.push('Kompost')}if(b.pf){menge++;extra.push('gute Pflege')}if(b.gut){menge++;extra.push('Fruchtfolge')}
   if(st.imk&&st.imk.volk&&(b.p==='gurke'||b.p==='kuerbis')){menge++;extra.push('Bestäubung')}
   if(b.mued)menge=Math.max(1,menge-1);
-  let tier='';if(b.pest){const w=helferGegen(b.pest.k);if(w)tier=` <small>${BV[w].n} hat die ${PEST[b.pest.k][1]} geholt.</small>`;else{menge=Math.max(1,menge-1);tier=` <small>Die ${PEST[b.pest.k][1]} haben mitgegessen.</small>`}}if(saatgut){menge=Math.max(1,menge-1);st.saat++;lehreSaat(b.p)}
-  const pkt=3+extra.length+hwErnte();
+  let tier='';if(b.pest){const w=helferGegen(b.pest.k),tr=ktHilft(b.pest.k);if(w)tier=` <small>${BV[w].n} hat die ${PEST[b.pest.k][1]} geholt.</small>`;else if(tr)tier=` <small>${tr} haben die ${PEST[b.pest.k][1]} geholt.</small>`;else{menge=Math.max(1,menge-1);tier=` <small>Die ${PEST[b.pest.k][1]} haben mitgegessen.</small>`}}if(saatgut){menge=Math.max(1,menge-1);st.saat++;lehreSaat(b.p)}
+  const sn=ktVertraut('tigerschnegel')?1:0,pkt=3+extra.length+hwErnte()+sn;
   lehreErnte(b);B[i]=null;G.vor[i]=b.p;G.n[b.p]=(G.n[b.p]||0)+1;st.score+=pkt;frisch()[P.frisch]+=menge;if(b.mk)frisch().radieschen+=1;save();hud();tune([523,659,784]);
   const o=shuffle(P.q[1].map((t,j)=>[t,j===0]));gFrage={o,p:b.p,art:'ernte'};
   zeig(`${P.ic} <b>${P.n} geerntet: Ertrag ${menge}, +${pkt} Punkte.</b>${extra.length?` <small>Mehr Ertrag durch ${extra.join(' und ')}.</small>`:''}${tier}${b.mk?' <small>Dazu Radieschen aus der Markierung.</small>':''}${saatgut?' <small>+1 Tütchen eigenes Saatgut.</small>':''}<br>Der Gärtner schaut über den Zaun: „Zeig mal, was aus deinem Beet geworden ist! ${P.q[0]}“<div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
@@ -1798,7 +1799,7 @@ const obstKrank=i=>{const b=obstSt().b[i];if(!b||!b.k)return;const K=OKRANK[b.k]
    if(gut){b.pfl=1;st.know+=3;tune([880,1100,1320]);obstSagen('<b>Gut gemacht, +3 Wissen.</b> Der Baum erholt sich.','🧑‍🌾')}
    else{b.schaden=1;beep(260,.25,'square',200);obstSagen(`„Besser so: <b>${richtig}</b>.“ Diesmal trägt der Baum etwas weniger.`,'🧑‍🌾')}})})};
 const obstErnten=i=>{const S0=obstSt(),b=S0.b[i];if(!b||!obstReif(b))return;const O=OBST[b.a],alt=st.lvl-b.m;
- const n=Math.max(1,Math.min(6,2+(b.pfl?1:0)+(alt>=24?1:0)+(alt>=36?1:0)+(S0.bienen&&!O.wind?1:0)+(b.v?1:0)-(b.k||b.schaden?1:0)));
+ const n=Math.max(1,Math.min(6,2+(b.pfl?1:0)+(alt>=24?1:0)+(alt>=36?1:0)+(S0.bienen&&!O.wind?1:0)+(ktObst()&&!O.wind?1:0)+(b.v?1:0)-(b.k||b.schaden?1:0)));
  b.ernte=st.lvl;b.pfl=0;delete b.k;delete b.schaden;st.score+=3;if(O.vorrat)st.vorrat[O.vorrat]=(st.vorrat[O.vorrat]||0)+n;else frisch()[O.frisch]+=n;save();hud();tune([523,659,784]);
  obstFrage(`${O.ic} <b>${n} × ${O.f} geerntet, +3 Punkte.</b>`,`Der Gärtner fragt: „${O.q[0]}“`,O.q[1],(ok,richtig)=>{if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
   obstSagen(ok?'<b>Richtig, +2 Wissen.</b>':`„Nicht ganz. Merk dir: <b>${richtig}</b>.“`,'🧑‍🌾')})};
@@ -2643,25 +2644,47 @@ const AST=0;// Morscher Ast: erscheint erst, wenn seine Tiere eingeführt sind
 const mkStein=pl=>{if(!AST)return null;const c=pl.filter(p=>['totholz','stumpf','moosfels','altebuche'].includes(p.t)),b=c.length?rnd(c):rnd(pl);return{x:Math.max(.05,b.x-.07),y:Math.min(.95,b.y+.03),used:0}};
 let kq=null;
 const ktAdd=k=>{st.kt=st.kt||{};const neu=!st.kt[k];st.kt[k]=(st.kt[k]||0)+1;return neu};
+// Fortschritt (Heiko 26.12.2026): jedes Wiedersehen ein neuer Fakt, ab 3 Begegnungen schwerere Fragen, vertraute Tiere helfen
+const KT_VERTRAUT=3;
+const ktVertraut=k=>((st.kt||{})[k]||0)>=KT_VERTRAUT;
+const ktFakten=k=>{const p=Object.values(WB.poi).find(v=>v.k.includes(k));return p?p.s.flat():(WIS[k]||[]).map((t,i)=>({t:t+zgB(k,'w'+(i+1))}))};
+const ktNeu=k=>{st.ktf=st.ktf||{};const L=ktFakten(k),i=st.ktf[k]||0;if(i>=L.length)return null;st.ktf[k]=i+1;return L[i]};
+// Buchfrage zu einem früher gezeigten Fakt, die noch nicht richtig beantwortet ist
+const ktSchwer=k=>{const L=ktFakten(k),n=((st.ktf||{})[k]||0)-1,ok=(st.ktq||{})[k]||[];const c=L.map((f,i)=>i).filter(i=>i<n&&L[i].f&&!ok.includes(i));
+  if(!c.length)return null;const i=rnd(c);return{i,f:L[i].f,x:L[i].t,o:shuffle(L[i].o.map((t,j)=>[t,j===0]))}};
+const KT_AEHNLICH=[['wespe','honigbiene','schwebfliege','hornisse','erdhummel','holzbiene'],['tagpfauenauge','kleinerfuchs','cfalter','admiral','trauermantel','schillerfalter'],['zitronenfalter','aurorafalter'],['kellerassel','rollassel'],['wolfsspinne','weberknecht','kreuzspinne','zecke'],['nashornkaefer','maikaefer','junikaefer','rosenkaefer','mistkaefer','goldlaufkaefer','totengraeber'],['wegschnecke','tigerschnegel','spanwegschnecke','baenderschnecke'],['tausendfuesser','steinlaeufer'],['feuerwanze','stinkwanze','asiatmarienkaefer']];
+// Vertraute Tiere helfen
+const ktHilft=p=>p!=='laeuse'?'':ktVertraut('schwebfliege')?'Die Larven der Schwebfliege':((st.book||{}).kaefer||0)>=KT_VERTRAUT?'Die Marienkäfer':'';
+const KT_HILFE={schwebfliege:'Ihre Larven fressen Blattläuse: Sie schützt jetzt deine Beete.',tigerschnegel:'Er räumt in deinem Garten auf: Jede Ernte bringt 1 Punkt mehr.',erdhummel:'Sie bestäubt deine Obstbäume: Kernobst, Steinobst und Beeren tragen 1 Frucht mehr.',honigbiene:'Sie bestäubt deine Obstbäume: Kernobst, Steinobst und Beeren tragen 1 Frucht mehr.'};
+const ktObst=()=>ktVertraut('erdhummel')||ktVertraut('honigbiene');
 const renderKQ=()=>{const q=kq;let h;
   if(q.t==='stein'&&q.ph==='intro')h=`<h2>Unter dem morschen Ast</h2><div class="qwrap"><div class="qimg">${S.b_buche||''}</div><div class="qside"><div class="bubble">Unter morschem Holz ist es dunkel und feucht. Hier wohnen viele kleine Tiere, die aus totem Holz und Laub neue Erde machen. Willst du den Ast <b>vorsichtig</b> anheben?</div><div class="acts"><button class="go" type="button" data-kq="lift">Vorsichtig anheben</button><button class="go alt" type="button" data-kq="close">Lieber nicht</button></div></div></div>`;
   else if(q.t==='stein'&&q.ph==='end')h=`<h2>Fertig beobachtet</h2><div class="qwrap"><div class="qimg">${S[q.list[q.list.length-1]]}</div><div class="qside"><div class="bubble">Du hast ${q.ok} von ${q.list.length} Tieren erkannt. Jetzt legst du den Ast wieder genau so hin, wie er lag. So bleibt es darunter dunkel und feucht, und die Tiere trocknen nicht aus.</div><div class="acts"><button class="go" type="button" data-kq="back">Ast vorsichtig zurücklegen</button></div></div></div>`;
+  else if(q.ph==='schwer'){const F=q.sf;h=`<h2>${KT[q.k].n}: eine schwerere Frage</h2><div class="qwrap"><div class="qimg">${S[q.k]}</div><div class="qside"><div class="bubble">${F.f}</div><div class="qans">${F.o.map(([t],j)=>`<button class="go alt" type="button" data-kqs="${j}">${t}</button>`).join('')}</div></div></div>`}
   else{const k=q.k,ins=KT[k].g==='i';
-    h=`<h2>${q.res?KT[k].n:q.t==='stein'?`Tier ${q.i+1} von ${q.list.length}: Wer ist das?`:ins?'Wer krabbelt oder fliegt da?':'Wer ist das?'}</h2><div class="qwrap"><div class="qimg">${S[k]}</div><div class="qside">`+(q.res?`<div class="bubble">${q.res}</div><div class="acts"><button class="go" type="button" data-kq="next">${q.t==='stein'&&q.i<q.list.length-1?'Nächstes Tier':'Weiter'}</button></div>`
+    h=`<h2>${q.res?KT[k].n:q.t==='stein'?`Tier ${q.i+1} von ${q.list.length}: Wer ist das?`:ins?'Wer krabbelt oder fliegt da?':'Wer ist das?'}</h2><div class="qwrap"><div class="qimg">${S[k]}</div><div class="qside">`+(q.res?`<div class="bubble">${q.res}</div><div class="acts">${q.sf?'<button class="go alt" type="button" data-kq="schwer">Schwerere Frage</button>':''}<button class="go" type="button" data-kq="next">${q.t==='stein'&&q.i<q.list.length-1?'Nächstes Tier':'Weiter'}</button></div>`
       :`<div class="qans">${q.o.map(x=>`<button class="go alt" type="button" data-kqa="${x}">${KT[x].n}</button>`).join('')}</div><small>Schau genau hin: Beine, Fühler, Farben und Form verraten es dir.</small>`)+`</div></div>`}
   $('quizC').innerHTML=h};
-const kqAsk=k=>{const pool=Object.keys(KT).filter(x=>x!==k&&KT[x].g===KT[k].g);kq.k=k;kq.res=null;kq.o=shuffle([k,...shuffle(pool).slice(0,2)])};
+const kqAsk=k=>{let pool=shuffle(Object.keys(KT).filter(x=>x!==k&&KT[x].g===KT[k].g));
+  if(ktVertraut(k)){const a=shuffle((KT_AEHNLICH.find(g=>g.includes(k))||[]).filter(x=>x!==k&&KT[x]));pool=[...a,...pool.filter(x=>!a.includes(x))]}
+  kq.k=k;kq.res=null;kq.sf=null;kq.ph='q';kq.o=shuffle([k,...pool.slice(0,2)])};
 const openKT=i=>{const b=st.map.kt&&st.map.kt[i];if(!b||b.done)return;kq={t:'ins',i};kqAsk(b.k);renderKQ();$('quizP').style.display='grid';beep(700,.06,'triangle')};
 const openStein=()=>{const s=st.map.stein;if(!s||s.used)return;const W=Object.keys(KT).filter(k=>KT[k].g==='b');
   kq={t:'stein',ph:'intro',list:shuffle(W).slice(0,3),i:0,ok:0};renderKQ();$('quizP').style.display='grid'};
 const kqAnswer=g=>{const q=kq,k=q.k,ok=g===k,v=KT[k];if(q.t==='ins')st.map.kt[q.i].done=1;
-  if(ok){const neu=ktAdd(k),wb=q.t==='ins'&&tpaDone()?2:1;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.res=`Richtig! ${v.t} +1 Punkt, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}.${neu?' <b>Neu entdeckt!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${wdu(k)}</p>`}
+  if(ok){const neu=ktAdd(k),f=ktNeu(k),wb=neu||f?(q.t==='ins'&&tpaDone()?2:1):0;q.ok=(q.ok||0)+1;st.score+=1;st.know+=wb;tune([880,1100,1320]);q.sf=ktVertraut(k)?ktSchwer(k):null;
+    q.res=`Richtig! +1 Punkt${wb?`, +${wb} Wissen${wb>1?' (Schmetterlingsfreund)':''}`:''}.${neu?' <b>Neu entdeckt!</b>':''}${v.prot?' <b>Geschützt:</b> nur anschauen.':''}${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">${f?`<b>Neu für dich:</b> ${f.t}`:`${v.t}<br><small>Alles über dieses Tier hast du schon gehört.</small>`}</p>${st.kt[k]===KT_VERTRAUT?`<p class="wdu">🤝 <b>${v.n}: Jetzt kennst du dich aus.</b> ${KT_HILFE[k]||'Ab jetzt wird es etwas kniffliger.'}</p>`:''}`}
   else{beep(260,.25,'square',200);q.res=`Leider nicht. Das ist: <b>${v.n}</b>. ${v.warn?`<p class="kwarn">⚠️ ${v.warn}</p>`:''}<p class="wdu">Wusstest du? ${wdu(k)}</p>`}
   save();hud();renderKQ()};
 const closeKQ=()=>{$('quizP').style.display='none';kq=null;drawMap()};
 $('quizC').addEventListener('click',e=>{if(!kq)return;const a=e.target.closest('[data-kqa]');if(a&&!kq.res){kqAnswer(a.dataset.kqa);return}
+  const x=e.target.closest('[data-kqs]');if(x&&kq.ph==='schwer'){const F=kq.sf,ok=F.o[+x.dataset.kqs][1];kq.ph='q';kq.sf=null;
+    if(ok){st.ktq=st.ktq||{};(st.ktq[kq.k]=st.ktq[kq.k]||[]).push(F.i);st.know+=1;tune([880,1100,1320]);kq.res=`<b>Richtig! +1 Wissen.</b><p class="wdu">${F.x}</p>`}
+    else{beep(260,.25,'square',200);kq.res=`<b>Nicht ganz.</b> Richtig ist: ${F.o.find(o=>o[1])[0]}<p class="wdu">${F.x}</p>`}
+    save();hud();renderKQ();return}
   const c=e.target.closest('[data-kq]');if(!c)return;const w=c.dataset.kq;
   if(w==='close'){closeKQ();return}
+  if(w==='schwer'&&kq.sf){kq.ph='schwer';renderKQ();return}
   if(w==='lift'){st.map.stein.used=1;save();kq.ph='q';kqAsk(kq.list[0]);beep(330,.15,'sine',220);renderKQ();return}
   if(w==='next'){if(kq.t==='stein'&&kq.i<kq.list.length-1){kq.i++;kqAsk(kq.list[kq.i]);renderKQ()}else if(kq.t==='stein'){kq.ph='end';renderKQ()}else closeKQ();return}
   if(w==='back'){st.score+=1;st.know+=1;st.ast=(st.ast||0)+1;save();hud();closeKQ();tune([660,880,1100]);const wn=1+Math.floor(R()*2);st.wurm=(st.wurm||0)+wn;save();say(`Danke! Du hast den Ast vorsichtig zurückgelegt: <b>+1 Punkt, +1 Wissen</b>. Darunter bleibt das Zuhause der Tiere dunkel und feucht. Am Rand hast du noch <b>${wn} ${wn===1?'Regenwurm':'Regenwürmer'}</b> als Köder für die Angel gefunden.`)}});
