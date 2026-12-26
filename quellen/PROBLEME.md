@@ -11,7 +11,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - a) Trüffel als geschützte Art ins Wissensbuch aufnehmen, er liegt ab Naturkunde-Stufe 3 im Wald **(Empfehlung)**
   - b) Nur die Bedingung auf Naturkunde-Stufe 3 umstellen, ohne neue Texte
   - c) So lassen
-- Stand: entschieden: 1a
+- Stand: entschieden (a), wartet auf die Recherche-Texte
 
 ### 2. Vier alte Wissensgebiete sind nicht mehr lernbar
 - Das merkst du: Pilzkunde, Kräuterwissen, Kochkunst und Gewässerkunde haben keine Lern-Knöpfe. Darum fehlen ihre Vorteile, zum Beispiel Mindestmaß und Schonzeit beim Angeln, ein zusätzlicher Wurf oder höhere Marktpreise.
@@ -20,7 +20,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - a) Die nützlichen Vorteile an die Stufen von Naturkunde und Kochbuch hängen **(Empfehlung)**
   - b) Die alten Lern-Knöpfe zurückholen
   - c) Die alten Vorteile ganz streichen
-- Stand: entschieden: 2a
+- Stand: eingebaut, noch in keinem Paket (Vorteile hängen an den Stufen; früher Gelerntes bleibt)
 
 ### 3. Der Kupfertopf bewirkt nichts
 - Das merkst du: Du zahlst 70 Taler und nichts wird besser.
@@ -28,7 +28,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Neue Wirkung: Gerichte aus dem Kupfertopf bringen in der Gaststube etwas mehr Taler **(Empfehlung)**
   - b) Aus dem Laden nehmen und Käufern die 70 Taler zurückgeben
-- Stand: entschieden: 3a
+- Stand: eingebaut, noch in keinem Paket (2 Taler mehr je Gericht in der Gaststube)
 
 ### 4. Sechs Tierfreundschaften sind nicht erreichbar
 - Das merkst du: Waldkauz, Frosch, Siebenschläfer, Braunes Langohr, Kaisermantel und Wildkatze begegnen dir nie im Wald, also gibt es ihre Vorteile nicht.
@@ -37,14 +37,14 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
   - a) Alle sechs mit geprüften Texten ins Wissensbuch aufnehmen **(Empfehlung)**
   - b) Sie wieder auftauchen lassen, Texte später
   - c) Die sechs Freundschaften ausblenden
-- Stand: entschieden: 4a
+- Stand: entschieden (a), wartet auf die Recherche-Texte
 
 ### 5. Drei giftige Beeren tauchen nie auf
 - Das merkst du: Seidelbast, Liguster und Efeubeeren stehen im Wissensbuch, man begegnet ihnen aber nicht. Gerade diese sollte man kennen.
 - Ursache: Jede wächst nur als Doppelgänger neben einer essbaren Frucht. Seit es die Wiese gibt, liegt die eine im Wald und die andere auf der Wiese.
 - Lösungen:
   - a) Die drei auch ohne ihren Partner wachsen lassen **(Empfehlung)**
-- Stand: entschieden: 5a
+- Stand: eingebaut, noch in keinem Paket
 
 ### 6. Rund 120 Arten kommen nie vor
 - Das merkst du: Viele Pilze, Tiere und Pflanzen, die das Spiel kennt, begegnen dir nie, zum Beispiel Rotkappe, Uhu oder Luchs.
@@ -60,7 +60,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Stufe 6 jetzt einbauen **(Empfehlung)**
   - b) Warten, bis Stufe 7 auch fertig ist
-- Stand: entschieden: 7a
+- Stand: eingebaut, noch in keinem Paket (40 Arten; der Aal kommt nur beim Angeln)
 
 ## Unvollständig
 
@@ -78,7 +78,7 @@ Stand 26.12.2026. Neue Probleme hier ergänzen: nächste freie Nummer, Nummern n
 - Lösungen:
   - a) Alle fehlenden Bilder sammeln, dir Anzahl und Kosten nennen und dann einmal bestellen **(Empfehlung)**
   - b) Bei Zeichnungen bleiben
-- Stand: entschieden: 9a
+- Stand: entschieden (a), Liste und Kosten genannt, wartet auf Heikos Ja
 
 ### 10. Ein Teil des Wissens ist noch nicht gegengeprüft
 - Das merkst du: Einzelne Angaben könnten ungenau sein. Beispiel: Die Länge von Wegschnecke (15 cm) und Tigerschnegel (20 cm) passt noch nicht zusammen.

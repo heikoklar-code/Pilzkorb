@@ -162,3 +162,5 @@ Zuletzt geändert: 24.12.2026
 
 ## Problemliste (26.12.2026)
 - Alle bekannten Probleme mit Lösungen stehen in `quellen/PROBLEME.md`. Neue Probleme dort ergänzen.
+- 26.12.: Aus der Problemliste eingebaut: 2a, 3a, 5a, 7a (Naturkunde Stufe 6, Einträge der neuen Arten in index.html), Nachprüfung Gesundheit (Wissen und Heilkunde). Noch in keinem Paket. Beim Paket Anleitung ergänzen.
+  Fehlende Bilder (9a, noch NICHT bestellt, wartet auf Heikos Ja): Gaststube groß (1), Spinat, Buschbohne (2), Frühbeet (1), Schilfbund, Bretter, Draht, Schnur, Leinen, altes Fenster (6), Bauschritte der Werkbank (48). Material Reisig, Weidenruten, Stroh: vorhandene Bilder, noch nicht angeschlossen.
