@@ -149,7 +149,7 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .ro{object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.5));pointer-events:none}
 .rs{z-index:7;min-height:40px;background:#fbf0da;border:2px solid #c8642a;border-radius:20px;padding:4px 14px;font:800 15px Grandstander,sans-serif;color:#3a2410;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45);cursor:pointer}
 .gBeete{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}.gBeete .beet{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:74px;padding:4px 2px;border:2px solid #8a5a32;border-radius:12px;background:transparent;font:inherit;font-size:12px;line-height:1.2;text-align:center;color:inherit}.gBeete .beet img{width:40px;height:40px;object-fit:contain}.gBeete .beet i{font-style:normal;font-size:30px;line-height:40px}.gBeete .beet.leer{border-style:dashed;justify-content:center}.gBeete button.reif{cursor:pointer;box-shadow:0 0 0 3px #e8a13a inset}
-.nbG .go small{display:block;font-weight:400;font-size:11px}.gBuch p{margin:6px 0}
+.nbG .go small{display:block;font-weight:400;font-size:11px}.gBuch p{margin:6px 0}.lz{margin:4px 0}.gBeete{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}
 #fundC:has(.gBeete),#fundC:has([data-g^="setz"]){width:min(100%,760px)}#fundC:has(.gBeete) .celeImg{flex:0 0 56px;width:56px;min-width:0}#fundC:has(.gBeete) .nbG{gap:5px;margin:5px 0}#fundC:has(.gBeete) .nbG .go{font-size:13px;padding:5px 10px}
 .wmb{width:28px;height:28px;object-fit:contain;vertical-align:middle;margin-right:6px}
 .rbrett{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px 0}.rbrett figure{margin:0;display:flex;flex-direction:column;align-items:center;position:relative;text-align:center}.rbrett img{width:64px;height:64px;object-fit:contain;display:block}.rbrett figcaption{align-self:stretch;border-top:8px solid #9a6a3a;padding:3px 4px 0;font-size:12.5px;line-height:1.15;hyphens:auto;min-height:32px}.nbIc{font-size:52px;line-height:1.1;text-align:center}#fundC .ckRow:has(.nbIc) .celeImg{flex:0 0 72px;width:72px;min-width:0;align-self:flex-start}.nbH{white-space:nowrap}.nbG{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.nbG .go{font-size:13.5px;min-height:32px;padding:1px 10px}.beete .beet,.beete .go,.nbG .beet{min-width:47%;box-sizing:border-box}.beet{border:2px dashed #9a6a3a;border-radius:12px;padding:6px 8px;font-size:13.5px}
@@ -1130,7 +1130,7 @@ const cookHtml0=()=>`<p>Dein Vorrat: ${vorratTxt()}${st.prov&&st.lvl<=st.prov.u?
 const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].length),rk=Object.keys(st.vorrat).filter(k=>st.vorrat[k]>0&&SP[k]&&!SP[k].twin);
   return rufHtml()+`<p>Verkaufe, was du ${KUECHE?'gekocht und ':''}gesammelt hast. Mit den Talern kaufst du Ausrüstung. Je besser dein Ruf, desto mehr zahlen die Leute. Was gerade <span class="dem up">gefragt</span> ist, bringt mehr. Die Nachfrage ändert sich in jedem Monat.</p>`
    +(!KUECHE&&!dk.length?'':'<h3>Selbst gekocht</h3>'+(dk.length?dk.map(k=>`<div class="stage"><div><b>${REC[k].n}</b><span>${D[k].length}× im Lager · ${'★'.repeat(Math.max(...D[k]))}${demTag(k)}</span></div>${mg(D[k].length,`<button class="go" type="button" data-sell="d:${k}" data-sum="1">Verkaufen: ${priceOf(k,1)} Taler</button>`)}</div>`).join(''):'<p>Noch nichts im Lager. Was du in der Küche kochst, kannst du hier verkaufen.</p>'))
-   +`<h3>Vom Hof</h3>`+Object.entries(HOFW).filter(([k,h])=>!h.selbst||frisch()[h.f]>0).map(([k,h])=>`<div class="stage"><div><b>${h.n}</b><span>${frisch()[h.f]||0}× im Lager</span></div><button class="go" type="button" data-hofw="kauf:${k}" ${(st.taler||0)<h.kauf?'disabled':''} ${h.kauf?'':'hidden'}>Kaufen: ${h.kauf} Taler</button><button class="go alt" type="button" data-hofw="verk:${k}" ${frisch()[h.f]>0?'':'disabled'}>Verkaufen: ${h.verk} Taler</button></div>`).join('')
+   +`<h3>Vom Hof</h3>`+Object.entries(HOFW).filter(([k,h])=>!h.selbst||frisch()[h.f]>0).map(([k,h])=>`<div class="stage"><div><b>${h.n}</b><span>${frisch()[h.f]||0}× im Lager</span></div><button class="go" type="button" data-hofw="kauf:${k}" ${(st.taler||0)<h.kauf?'disabled':''} ${h.kauf?'':'hidden'}>Kaufen: ${h.kauf} Taler</button><button class="go alt" type="button" data-hofw="verk:${k}" ${frisch()[h.f]>0?'':'disabled'}>Verkaufen: ${h.verk} Taler</button>${h.alle&&frisch()[h.f]>1?`<button class="go" type="button" data-hofw="alle:${k}">Alle: ${h.verk*frisch()[h.f]} Taler</button>`:''}</div>`).join('')
    +`<h3>Aus dem Vorrat verkaufen</h3>`+(rk.length?rk.map(k=>`<div class="stage"><div><b>${SP[k].n}</b><span>${st.vorrat[k]}× im Vorrat${demTag(k)}</span></div>${mg(st.vorrat[k],`<button class="go" type="button" data-sell="r:${k}" data-sum="1">Verkaufen: ${priceOf(k,0)} Taler</button>`)}</div>`).join(''):'<p>Dein Vorrat ist leer.</p>')
    +werkMarkt()
    +`<details class="kauf"${kaufAuf?' open':''}><summary>Waren kaufen</summary><p class="hint">Der Händler verlangt viel mehr, als er selbst zahlt. Selber sammeln lohnt sich immer.${bZutaten().length?' Ganz oben stehen die Zutaten für deine Rezepte.':''}</p>`
@@ -1382,7 +1382,7 @@ const frischTxt=()=>{const F=frisch(),L=Object.keys(FRISCH).filter(k=>F[k]>0&&!O
 // z = Nährstoffhunger (3 stark, 2 mittel, 1 schwach), fam = Pflanzenfamilie (für die Fruchtfolge)
 const BEET={
   feldsalat:{n:'Feldsalat',ic:'🥬',img:'feldsalat',frisch:'feldsalat',z:1,fam:'Baldriangewächse',saen:{6:4,7:3,8:2},q:['Wann säst du Feldsalat für die Ernte im Winter?',['Im Spätsommer','Mitten im Januar','Im April']]},
-  spinat:{n:'Spinat',ic:'🌿',img:'spinat',frisch:'spinat',z:2,fam:'Fuchsschwanzgewächse',saen:{2:2,3:2,4:2,7:2,8:2},q:['Wann kann man Spinat säen?',['Im Frühjahr und im Spätsommer','Nur im Winter','Nur im Juni']]},
+  spinat:{n:'Spinat',ic:'🌿',img:'spinat',img:'spinat',frisch:'spinat',z:2,fam:'Fuchsschwanzgewächse',saen:{2:2,3:2,4:2,7:2,8:2},q:['Wann kann man Spinat säen?',['Im Frühjahr und im Spätsommer','Nur im Winter','Nur im Juni']]},
   radieschen:{n:'Radieschen',ic:'🔴',img:'radieschen',frisch:'radieschen',z:1,fam:'Kreuzblütler',saen:{2:1,3:1,4:1,5:1,6:1,7:1,8:1},q:['Wie lange brauchen Radieschen etwa bis zur Ernte?',['Vier bis sechs Wochen','Ein halbes Jahr','Zwei Jahre']]},
   moehre:{n:'Möhren',ic:'🥕',img:'z_moehren',frisch:'moehre',z:2,fam:'Doldenblütler',saen:{2:3,3:3,4:3,5:3},q:['Warum mischt man die winzigen Möhrensamen gern mit Sand?',['Damit sie sich gleichmäßig verteilen','Damit sie nicht keimen','Damit die Möhren salzig werden']]},
   zwiebel:{n:'Steckzwiebeln',ic:'🧅',img:'zwiebel_beet',frisch:'zwiebel',z:1,fam:'Lauchgewächse',saen:{2:5,3:5,9:8},q:['Woran siehst du, dass die Zwiebeln reif sind?',['Das Laub wird gelb und knickt von selbst um','Sie blühen weiß','Das Laub ist kräftig grün']]},
@@ -1392,7 +1392,7 @@ const BEET={
   dill:{n:'Dill',ic:'🌾',img:'dill',frisch:'dill',viel:3,z:1,fam:'Doldenblütler',saen:{3:2,4:2,5:2,6:2},q:['Wo säst du Dill am besten?',['Gleich ins Beet, er mag das Umpflanzen nicht','Im dunklen Keller','Im Wasser']]},
   ringelblume:{n:'Ringelblumen',ic:'🌼',img:'ringelblumenbeet',frisch:'ringelblume',z:1,fam:'Korbblütler',saen:{3:2,4:2,5:2},q:['Wann erntest du Ringelblumenblüten am besten?',['Bei trockenem Wetter','Bei strömendem Regen','Nachts bei Frost']]},
   erbse:{n:'Zuckererbsen',ic:'🫛',img:'erbsen',frisch:'erbse',z:1,fam:'Hülsenfrüchtler',saen:{2:3,3:3,4:3,5:3},q:['Was haben Erbsen mit dem Boden gemeinsam vor?',['Knöllchen an ihren Wurzeln sammeln Stickstoff aus der Luft','Sie machen den Boden sauer wie Essig','Sie vertreiben jeden Regenwurm']]},
-  buschbohne:{n:'Buschbohnen',ic:'🫘',img:'buschbohne',frisch:'bohne',z:1,fam:'Hülsenfrüchtler',saen:{4:2,5:2,6:2},q:['Darf man grüne Bohnen roh essen?',['Nein, erst gut durchgekocht','Ja, am besten eine ganze Schale','Nur die ganz kleinen']]},
+  buschbohne:{n:'Buschbohnen',ic:'🫘',img:'buschbohne',img:'buschbohne',frisch:'bohne',z:1,fam:'Hülsenfrüchtler',saen:{4:2,5:2,6:2},q:['Darf man grüne Bohnen roh essen?',['Nein, erst gut durchgekocht','Ja, am besten eine ganze Schale','Nur die ganz kleinen']]},
   stangenbohne:{n:'Stangenbohnen',ic:'🫘',img:'stangenbohnen',frisch:'bohne',viel:2,z:2,fam:'Hülsenfrüchtler',saen:{4:3,5:3,6:3},q:['Was brauchen Stangenbohnen?',['Eine Stange zum Hochklettern','Einen dunklen Schrank','Stehendes Wasser']]},
   tomate:{n:'Tomaten',ic:'🍅',img:'tomate_strauch',frisch:'tomate',viel:2,z:3,fam:'Nachtschattengewächse',saen:{4:3,5:3},q:['Wie gießt du Tomaten?',['Unten an die Erde, die Blätter bleiben trocken','Kräftig von oben über die Blätter','Nur mit Salzwasser']]},
   gurke:{n:'Gurken',ic:'🥒',img:'gurke_ranke',frisch:'gurke',viel:2,z:3,fam:'Kürbisgewächse',saen:{4:2,5:2},q:['Wann dürfen Gurken ins Freie?',['Erst ab Mitte Mai, sie mögen keinen Frost','Schon im Februar','Am liebsten im Schnee']]},
@@ -1412,29 +1412,29 @@ const PFLEGE={
   schnecken:{ic:'🐌',t:'Nach dem Regen kommen die Schnecken. Was hilft auf Dauer?',a:['Morgens gießen und Kröten, Amseln und Laufkäfern ein Zuhause geben','Bierfallen aufstellen','Abends das ganze Beet nass machen'],m:'Trockene Abende mögen Schnecken nicht. Bierfallen locken auch die vom Nachbarn an.'},
   eisheilige:{ic:'❄️',t:'Der Mai ist da. Wann dürfen Tomaten, Gurken und Bohnen ins Freie?',a:['Nach den Eisheiligen, ab Mitte Mai','Schon Anfang April','Jederzeit, Frost macht ihnen nichts'],m:'Bis Mitte Mai kann es noch Nachtfrost geben.'}};
 const PFM={3:'jaeten',4:'eisheilige',5:'jaeten',6:'giessen',7:'mulchen',8:'schnecken',9:'schnecken'};
-const beete=()=>st.beet=st.beet||[null,null,null,null];
+const beete=()=>{const B=st.beet=st.beet||[null,null,null,null];if(st.gart&&st.gart.lj>2&&B.length<5)B.push(null);return B};
 const gart=()=>{st.gart=st.gart||{};st.gart.vor=st.gart.vor||[null,null,null,null];st.gart.n=st.gart.n||{};if(st.saat==null)st.saat=0;if(st.hum==null)st.hum=0;return st.gart};
 const reif=b=>!!b&&b.m+b.d<=st.lvl;
 const pflegeJetzt=()=>{const G=gart(),m=mon();if(G.pm===st.lvl||!beete().some(b=>b&&!reif(b)))return null;
   if(m===7&&G.pj%2)return 'hacken';if(m===6&&G.pj%2)return 'mulchen';return PFM[m]||null};
 const keimJetzt=()=>mon()<=2&&gart().keim!==Math.floor((8+st.lvl)/12);
-const gartenWartet=()=>nbHand().g>=HANDN&&(beete().some(reif)||!!pflegeJetzt()||keimJetzt());
+const gartenWartet=()=>nbHand().g>=HANDN&&(beete().some(reif)||!!pflegeJetzt()||keimJetzt()||lehreBereit());
 let gFrage=null,gWahl=null;
 const gKnopf=(a,t,alt)=>`<button class="go${alt?' alt':''}" type="button" data-g="${a}">${t}</button>`;
-const gBild=P=>P.img?`<img src="img/motive/${P.img}.webp" alt="">`:`<i>${P.ic}</i>`;
+const gBild=P=>P.img?`<img src="img/motive/${P.img}.webp" alt="" onerror="this.outerHTML='<i>${P.ic}</i>'">`:`<i>${P.ic}</i>`;
 const gartenZeig=msg=>{if(nbHand().g<HANDN)return;const B=beete(),G=gart(),m=mon(),geht=Object.keys(BEET).filter(k=>BEET[k].saen[m]!=null),frei=B.indexOf(null),pf=pflegeJetzt();
   gWahl=null;
   const beetHtml=B.map((b,i)=>{if(!b)return `<span class="beet leer">Beet ${i+1}<br>leer</span>`;const P=BEET[b.p],r=b.m+b.d-st.lvl;
     return r>0?`<span class="beet">${gBild(P)}<b>${P.n}</b>noch ${r} ${r===1?'Monat':'Monate'}</span>`:`<button class="beet reif" type="button" data-ernte="${i}">${gBild(P)}<b>${P.n}</b>ernten</button>`}).join('');
   const tun=(pf?gKnopf('pflege',`${PFLEGE[pf].ic} Im Beet ist etwas zu tun`):'')+(keimJetzt()?gKnopf('keim','🫙 Altes Saatgut prüfen'):'')+gKnopf('buch','📖 Gartenbuch',1);
-  zeig(`<b>Dein Garten im ${MON[m]}.</b> Saatgut: ${st.saat} · Kompost: ${st.hum}${msg?`<br><i>${msg}</i>`:''}<div class="gBeete">${beetHtml}</div><div class="nbG">${tun}<button class="go alt" type="button" data-owiese="1">🌳 Streuobstwiese</button></div>`+
+  zeig(`<b>Dein Garten im ${MON[m]}.</b> Saatgut: ${st.saat} · Kompost: ${st.hum}${msg?`<br><i>${msg}</i>`:''}<div class="gBeete">${beetHtml}</div><div class="nbG">${tun}<button class="go${lehreBereit()?'':' alt'}" type="button" data-l="zeig">🎓 Lehre beim Gärtner</button><button class="go alt" type="button" data-owiese="1">🌳 Streuobstwiese</button></div>`+
     (frei<0?'<small>Alle Beete sind belegt.</small>':!geht.length?`<small>Im ${MON[m]} ruht der Garten. Säen kannst du wieder später im Jahr.</small>`:st.saat<1?'<small>Du hast kein Saatgut mehr. Der Gärtner bringt welches mit, wenn du ihm hilfst.</small>':`<small>Das kannst du jetzt säen oder pflanzen:</small><div class="nbG">${geht.map(k=>`<button class="go alt" type="button" data-saen="${k}">${BEET[k].ic} ${BEET[k].n}</button>`).join('')}</div>`),nbBild('🌱'),{btn:'Zurück',zu:()=>showHof(),bg:'garten_eigen'})};
 // Säen: erst Beet wählen (Fruchtfolge), bei Möhren auch die Markiersaat
-const saen=k=>{const B=beete(),G=gart(),P=BEET[k],d=P.saen[mon()];if(d==null||!(st.saat>0))return;const frei=[0,1,2,3].filter(i=>!B[i]);if(!frei.length)return;
+const saen=k=>{const B=beete(),G=gart(),P=BEET[k],d=P.saen[mon()];if(d==null||!(st.saat>0))return;const frei=B.map((x,i)=>i).filter(i=>!B[i]);if(!frei.length)return;
   if(frei.length===1&&k!=='moehre')return setzen(k,frei[0],false);
   gWahl=k;gMark=false;beetWahl()};
 let gMark=false;
-const beetWahl=()=>{const B=beete(),G=gart(),k=gWahl,P=BEET[k],frei=[0,1,2,3].filter(i=>!B[i]);
+const beetWahl=()=>{const B=beete(),G=gart(),k=gWahl,P=BEET[k],frei=B.map((x,i)=>i).filter(i=>!B[i]);
   zeig(`<b>${P.n}: in welches Beet?</b><div class="nbG">${frei.map(i=>{const v=G.vor[i];return gKnopf(`setz-${i}`,`Beet ${i+1}<small>${v?`vorher: ${BEET[v].n}`:'noch frisch'}</small>`,1)}).join('')}</div>`+
     `<small>Nicht zweimal hintereinander dieselbe Familie in ein Beet. ${P.n}: ${P.fam}.</small>`+
     (k==='moehre'?`<div class="nbG">${gKnopf('mark',gMark?'✓ Radieschen kommen mit':'Radieschen als Markierung mitsäen',!gMark)}</div><small><b>Alter Kniff:</b> Möhren keimen erst nach zwei bis vier Wochen. Radieschen sind schnell da und zeigen dir die Reihe.</small>`:''),nbBild('🌱'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
@@ -1444,14 +1444,14 @@ const setzen=(k,i,mk)=>{const B=beete(),G=gart(),P=BEET[k],d=P.saen[mon()];if(B[
   if(v&&BEET[v].fam===P.fam){b.mued=1;txt.push(`Vorher stand hier dieselbe Familie (${BEET[v].n}). Die Ernte wird kleiner.`)}
   else if(v&&BEET[v].fam==='Hülsenfrüchtler'){b.gut=1;txt.push(`Die Wurzeln von den ${BEET[v].n} haben Stickstoff dagelassen.`)}
   if(P.z===3){if(st.hum>0){st.hum--;b.hum=1;txt.push('Eine Schaufel Kompost kommt dazu.')}else txt.push(`${P.n} hat großen Hunger. Grab den Komposthaufen am Hof um, dann hast du nächstes Mal Kompost.`)}
-  B[i]=b;save();beep(440,.1);gartenZeig(txt.join(' '))};
+  lehreSetzen(b,k,txt);B[i]=b;save();beep(440,.1);gartenZeig(txt.join(' '))};
 const ernten=(i,saatgut)=>{const B=beete(),G=gart(),b=B[i];if(!b||!reif(b))return;const P=BEET[b.p];
   if(P.fam==='Hülsenfrüchtler'&&saatgut==null){zeig(`<b>Die ${P.n} sind reif.</b><br>Willst du Saatgut gewinnen? Dafür bleiben ein paar Hülsen hängen, bis sie braun sind und rascheln.<div class="nbG">${gKnopf('ernt-'+i+'-0','Alles ernten')}${gKnopf('ernt-'+i+'-1','Ein paar Hülsen ausreifen lassen',1)}</div><small>Das klappt nur mit samenfesten Sorten, nicht mit „F1“.</small>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'});return}
   const extra=[];let menge=P.viel||1;
   if(b.hum){menge++;extra.push('Kompost')}if(b.pf){menge++;extra.push('gute Pflege')}if(b.gut){menge++;extra.push('Fruchtfolge')}
-  if(b.mued)menge=Math.max(1,menge-1);if(saatgut){menge=Math.max(1,menge-1);st.saat++}
+  if(b.mued)menge=Math.max(1,menge-1);if(saatgut){menge=Math.max(1,menge-1);st.saat++;lehreSaat(b.p)}
   const pkt=3+extra.length+(st.hofbau&&st.hofbau.igel?2:0);
-  B[i]=null;G.vor[i]=b.p;G.n[b.p]=(G.n[b.p]||0)+1;st.score+=pkt;frisch()[P.frisch]+=menge;if(b.mk)frisch().radieschen+=1;save();hud();tune([523,659,784]);
+  lehreErnte(b);B[i]=null;G.vor[i]=b.p;G.n[b.p]=(G.n[b.p]||0)+1;st.score+=pkt;frisch()[P.frisch]+=menge;if(b.mk)frisch().radieschen+=1;save();hud();tune([523,659,784]);
   const o=shuffle(P.q[1].map((t,j)=>[t,j===0]));gFrage={o,p:b.p,art:'ernte'};
   zeig(`${P.ic} <b>${P.n} geerntet: Ertrag ${menge}, +${pkt} Punkte.</b>${extra.length?` <small>Mehr Ertrag durch ${extra.join(' und ')}.</small>`:''}${b.mk?' <small>Dazu Radieschen aus der Markierung.</small>':''}${saatgut?' <small>+1 Tütchen eigenes Saatgut.</small>':''}<br>Der Gärtner schaut über den Zaun: „Zeig mal, was aus deinem Beet geworden ist! ${P.q[0]}“<div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 const gPflege=()=>{const k=pflegeJetzt();if(!k)return;const P=PFLEGE[k],o=shuffle(P.a.map((t,j)=>[t,j===0]));gFrage={o,p:k,art:'pflege'};
@@ -1460,7 +1460,7 @@ const gKeim=()=>{if(!keimJetzt())return;const o=shuffle([['Ein paar Samen auf fe
   zeig(`🫙 <b>Du findest ein altes Samentütchen. Wie prüfst du, ob die Samen noch keimen?</b><div class="nbG">${o.map(([t],j)=>`<button class="go alt" type="button" data-gq="${j}">${t}</button>`).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 const gAntwort=j=>{if(!gFrage)return;const F=gFrage,[,ok]=F.o[j],richtig=F.o.find(x=>x[1])[0],G=gart();gFrage=null;
   let dazu='';
-  if(F.art==='pflege'){G.pm=st.lvl;G.pj=(G.pj||0)+1;if(ok){beete().forEach(b=>{if(b&&!reif(b))b.pf=1});dazu=' Deine Pflanzen danken es dir mit mehr Ertrag.'}dazu=`<br><small>${PFLEGE[F.p].m}</small>`+dazu}
+  if(F.art==='pflege'){G.pm=st.lvl;G.pj=(G.pj||0)+1;if(ok){G.ok=(G.ok||0)+1;beete().forEach(b=>{if(b&&!reif(b))b.pf=1});dazu=' Deine Pflanzen danken es dir mit mehr Ertrag.'}dazu=`<br><small>${PFLEGE[F.p].m}</small>`+dazu}
   if(F.art==='keim'){G.keim=Math.floor((8+st.lvl)/12);if(ok){st.saat++;dazu='<br><small>Mehr als die Hälfte keimt: Das Tütchen kannst du noch säen. +1 Saatgut.</small>'}}
   if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);save();hud();
   zeig((ok?'<b>Richtig, +2 Wissen.</b> „Du hast einen grünen Daumen!“':`„Nicht ganz. Merk dir: <b>${richtig}</b>.“`)+dazu,nbBild('🧑‍🌾'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
@@ -1468,6 +1468,56 @@ const gBuch=()=>{const G=gart(),mk=['Jan','Feb','März','Apr','Mai','Juni','Juli
   zeig(`<b>Dein Gartenbuch</b><div class="gBuch">${Object.entries(BEET).map(([k,P])=>`<p><b>${P.ic} ${P.n}</b>${G.n[k]?` · ${G.n[k]}× geerntet`:''}<br><small>Säen oder pflanzen: ${Object.keys(P.saen).map(m=>mk[m]).join(', ')} · ${P.fam} · ${Z[P.z]}</small></p>`).join('')}</div>`,nbBild('🌱'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 $('fundP').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const [a,i,x]=b.dataset.g.split('-');
   if(a==='pflege')gPflege();else if(a==='keim')gKeim();else if(a==='buch')gBuch();else if(a==='mark'&&gWahl){gMark=!gMark;beetWahl()}else if(a==='setz'&&gWahl)setzen(gWahl,+i,gWahl==='moehre'&&gMark);else if(a==='ernt')ernten(+i,x==='1')});
+// ===== Garten Stufe 2: Lehre beim Gärtner (drei Lehrjahre) und Gemüse am Marktstand =====
+// Gemüse und Kräuter aus dem Garten: am Marktstand verkaufen (kein Kaufen), im Vorrat mit Bild
+[['feldsalat','Feldsalat','feldsalat',1],['spinat','Spinat','spinat',1],['radieschen','Radieschen','radieschen',1],['moehre','Möhren','z_moehren',1],['zwiebel','Zwiebeln','z_zwiebel',1],['kartoffel','Kartoffeln','z_kartoffeln',1],['petersilie','Petersilie','petersilie',1],['schnittlauch','Schnittlauch','schnittlauch',1],['dill','Dill','dill',1],['ringelblume','Ringelblumen','ringelblumenbeet',1],['erbse','Erbsen','erbsen',2],['bohne','Bohnen','stangenbohnen',2],['tomate','Tomaten','tomate_strauch',2],['gurke','Gurken','gurke_ranke',2],['kuerbis','Kürbis','kuerbis',4],['rotebete','Rote Bete','rote_bete',2]]
+  .forEach(([f,n,img,verk])=>{HOFW['gm_'+f]={n,ein:n,f,kauf:0,verk,img,selbst:1,alle:1}});
+// Lehrjahre: erst die Aufgaben, dann drei Fragen beim Gärtner. Erste Antwort ist die richtige.
+const LEHRE=[
+ {n:'Säen und Pflegen',lohn:'4 Tütchen Saatgut und 10 Wissen',q:[
+  ['Wie tief säst du Kürbis- oder Bohnenkerne?',['Etwa doppelt so tief, wie der Kern groß ist','Eine Handlänge tief','Obenauf, ohne Erde'],'Große Kerne wollen bedeckt sein, aber nicht vergraben.'],
+  ['Basilikum und Kresse sind Lichtkeimer. Was heißt das beim Säen?',['Nur andrücken und kaum Erde darüber','Tief in die Erde stecken','Erst im Keller keimen lassen'],'Lichtkeimer brauchen Helligkeit zum Keimen.'],
+  ['Deine Radieschen stehen viel zu dicht. Was tust du?',['Einige herausziehen, damit die anderen Platz haben','Alle stehen lassen','Die Blätter abschneiden'],'Das heißt vereinzeln. Ohne Platz bilden sich keine Knollen.']]},
+ {n:'Boden und Fruchtfolge',lohn:'ein fünftes Beet',q:[
+  ['Wie lange wartest du, bis Kohl wieder ins selbe Beet darf?',['Vier Jahre','Vier Wochen','Gar nicht, Kohl liebt seinen Platz'],'So lange Pause schützt vor Krankheiten, die im Boden warten.'],
+  ['Warum säst du vor Kohl keinen Senf als Gründüngung?',['Senf gehört zur selben Familie und kann die Kohlhernie weitergeben','Senf macht den Kohl scharf','Senf wächst nur im Winter'],'Beide sind Kreuzblütler und teilen sich Krankheiten.'],
+  ['Eine Kohlpflanze hat dicke Knoten an der Wurzel. Wohin damit?',['Mit der ganzen Wurzel ausgraben, nicht auf den Kompost','Kleinhacken und untergraben','Auf den Kompost, der macht alles gut'],'Das ist die Kohlhernie. Ihre Sporen überdauern viele Jahre.']]},
+ {n:'Saatgut und Vorrat',lohn:'der Abschluss deiner Lehre und ein Handschlag',q:[
+  ['Solltest du Kerne aus dem eigenen Kürbis wieder säen?',['Lieber nicht: Bienen können Zierkürbis eingekreuzt haben','Ja, die werden immer süßer','Ja, wenn sie groß sind'],'Gekauftes Saatgut ist beim Kürbis der sichere Weg.'],
+  ['Ein selbst gezogener Kürbis schmeckt bitter. Was tust du?',['Ausspucken und alles wegwerfen, Kochen hilft nicht','Lange kochen, dann ist es gut','Mit Zucker überdecken'],'Bitter ist beim Kürbis ein Warnzeichen für ein Gift.'],
+  ['Wie bewahrst du eigene Bohnenkerne auf?',['Trocken, kühl und dunkel, mit Namen und Jahr beschriftet','Feucht in einer Plastiktüte','Auf der sonnigen Fensterbank'],'Feuchte Kerne schimmeln, Wärme nimmt ihnen die Keimkraft.']]}];
+const lj=()=>{const G=gart();if(!G.lj){G.lj=1;G.ok=G.ok||0}return G.lj};
+const lehrZiele=()=>{const G=gart(),n=lj();
+  if(n===1)return [[`Fünf verschiedene Sorten ernten`,Object.keys(G.n).length,5],['Drei Handgriffe im Beet richtig machen',G.ok||0,3]];
+  if(n===2)return [['Ein Jahr lang nie dieselbe Familie nacheinander ins Beet (Monate)',st.lvl-G.j2,12],['Sechs Ernten in diesem Jahr',(G.ern||0)-G.e2,6],['Zwei davon mit Kompost',(G.kn||0)-G.k2,2]];
+  if(n===3)return [['Bei Erbsen oder Bohnen eigenes Saatgut gewinnen',G.ges||0,1],['Aus dem eigenen Saatgut ernten',G.ee||0,1]];
+  return []};
+const lehreBereit=()=>{if(nbHand().g<HANDN||lj()>3)return false;return gart().pr!==st.lvl&&lehrZiele().every(z=>z[1]>=z[2])};
+const lehreSetzen=(b,k,txt)=>{const G=gart();if(G.eig&&G.eig[k]>0){G.eig[k]--;b.eig=1;txt.push('Das ist dein eigenes Saatgut.')}
+  if(b.mued&&lj()===2){G.j2=st.lvl;G.e2=G.ern||0;G.k2=G.kn||0;txt.push('Dein Fruchtfolge-Jahr beim Gärtner beginnt neu.')}};
+const lehreSaat=k=>{const G=gart();G.eig=G.eig||{};G.eig[k]=(G.eig[k]||0)+1;if(lj()===3)G.ges=1};
+const lehreErnte=b=>{const G=gart();G.ern=(G.ern||0)+1;if(b.hum)G.kn=(G.kn||0)+1;if(b.eig&&lj()===3&&G.ges)G.ee=1};
+let lFr=null;
+const lKnopf=(a,t,alt)=>`<button class="go${alt?' alt':''}" type="button" data-l="${a}">${t}</button>`;
+const lehreZeig=()=>{const n=lj(),o={btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'};
+  if(n>3)return zeig('<b>Deine Lehre ist abgeschlossen.</b><br>„Jetzt kannst du es selbst weitergeben“, sagt der Gärtner.',nbBild('🧑‍🌾'),o);
+  const L=LEHRE[n-1],Z=lehrZiele();
+  zeig(`<b>${n}. Lehrjahr: ${L.n}</b>${Z.map(([t,h,s])=>`<p class="lz">${h>=s?'✅':'⬜'} ${t}: ${Math.max(0,Math.min(h,s))} von ${s}</p>`).join('')}<small>Danach stellt dir der Gärtner drei Fragen. Dein Lohn: ${L.lohn}.</small>`+
+    (lehreBereit()?`<div class="nbG">${lKnopf('start','Die drei Fragen beantworten')}</div>`:gart().pr===st.lvl?'<br><small>Im nächsten Monat fragt er wieder.</small>':''),nbBild('🧑‍🌾'),o)};
+const lehreFrage=()=>{const n=lj(),[t,a]=LEHRE[n-1].q[lFr.i];lFr.o=shuffle(a.map((x,j)=>[x,j===0]));
+  zeig(`<small>${n}. Lehrjahr, Frage ${lFr.i+1} von 3</small><br><b>${t}</b><div class="nbG">${lFr.o.map(([x],j)=>lKnopf('a'+j,x,1)).join('')}</div>`,nbBild('🧑‍🌾'),{btn:'Abbrechen',zu:()=>gartenZeig(),bg:'garten_eigen'})};
+const lehreAntwort=j=>{if(!lFr||!lFr.o)return;const n=lj(),[,a,m]=LEHRE[n-1].q[lFr.i],ok=lFr.o[j][1];lFr.o=null;if(ok){lFr.r++;tune([880,1100,1320])}else beep(260,.25,'square',200);
+  zeig((ok?'<b>Richtig.</b> ':`<b>Nicht ganz.</b> Richtig ist: ${a[0]}. `)+m+`<div class="nbG">${lKnopf('weiter','Weiter')}</div>`,nbBild('🧑‍🌾'),{btn:'Abbrechen',zu:()=>gartenZeig(),bg:'garten_eigen'})};
+const lehreWeiter=()=>{if(!lFr)return;if(++lFr.i<3)return lehreFrage();
+  const G=gart(),n=lj(),r=lFr.r,o={btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'};lFr=null;
+  if(r<3){G.pr=st.lvl;save();return zeig(`<b>${r} von 3 richtig.</b><br>„Schlaf eine Nacht darüber. Im nächsten Monat frage ich wieder.“`,nbBild('🧑‍🌾'),o)}
+  G.lj=n+1;let lohn='';
+  if(n===1){st.saat+=4;st.know+=10;G.j2=st.lvl;G.e2=G.ern||0;G.k2=G.kn||0;lohn='Du bekommst <b>4 Tütchen Saatgut</b> und <b>10 Wissen</b>. Das zweite Lehrjahr beginnt.'}
+  if(n===2){beete();lohn='Der Gärtner steckt dir ein <b>fünftes Beet</b> ab. Das dritte Lehrjahr beginnt.'}
+  if(n===3){const H=nbHand();H.g++;st.score+=30;lohn='Du gibst ihm ein Tütchen von deinem eigenen Saatgut. 🤝 <b>Handschlag!</b> „Ausgelernt“, sagt er. +30 Punkte.'}
+  save();hud();tune([523,659,784,1046]);zeig(`<b>Alle drei richtig!</b><br>${lohn}`,nbBild('🤝'),o)};
+$('fundP').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const a=b.dataset.l;
+  if(a==='zeig')lehreZeig();else if(a==='start'&&lehreBereit()){lFr={i:0,r:0};lehreFrage()}else if(a==='weiter')lehreWeiter();else if(a[0]==='a')lehreAntwort(+a.slice(1))});
 // Besuche
 const besuchG=()=>{const neu=!st.besG;if(neu){st.besG=1;st.saat=(st.saat||0)+3;save()}
   zeig(`<b>Beim Gärtner.</b> „Schau dich um: Jedes Beet hat seine Zeit. Im Spätsommer säe ich Feldsalat und Spinat, im Frühjahr Möhren und Zwiebeln, und im Winter ruht alles. Du kannst jetzt deinen eigenen Garten anlegen.“${neu?' Er drückt dir <b>3 Tütchen Saatgut</b> in die Hand.':''}`,nbBild('🧑‍🌾'),{btn:'In meinen Garten',zu:()=>gartenZeig(),bg:'garten_gaertner'})};
@@ -1769,7 +1819,7 @@ const lernenAlt=()=>wbBookHtml()+(wbV?'':`<h3>Deine Fertigkeiten</h3><p>Du hast 
      +(g?`<div class="stage"><div><b>Als Nächstes: ${cur+1}. ${g.n}</b><span>${g.t}</span></div><button class="go" type="button" ${attr}="${cur}" ${st.know<g.c?'disabled':''}>Lernen (${g.c})</button></div>`:'<p class="hint">Alles gelernt!</p>')
      +`<details><summary>Alle ${L.length} Stufen ansehen</summary>${stageRows(L,cur,attr)}</details></div>`}).join(''));
 const quizHtml=()=>wbQuizHtml()+wqHtml()+vqHtml();
-const hofwHtml=()=>`<div class="lgrp regal"><h3>Vom Hof</h3><div class="rbrett">${Object.values(HOFW).filter(h=>!h.selbst||frisch()[h.f]>0).map(h=>`<figure><img src="img/motive/${h.img}.webp" alt=""><b>${frisch()[h.f]||0}×</b><figcaption>${h.n}</figcaption></figure>`).join('')}</div><p class="hint">Eier holst du bei den Hühnern, Milch bringt die Bäuerin, Weißkohl gibt es am Marktstand. Sauerkraut machst du selbst im Gärtopf.</p></div>`;
+const hofwHtml=()=>`<div class="lgrp regal"><h3>Vom Hof</h3><div class="rbrett">${Object.values(HOFW).filter(h=>!h.selbst||frisch()[h.f]>0).map(h=>`<figure><img src="img/motive/${h.img}.webp" alt="" onerror="this.style.visibility='hidden'"><b>${frisch()[h.f]||0}×</b><figcaption>${h.n}</figcaption></figure>`).join('')}</div><p class="hint">Eier holst du bei den Hühnern, Milch bringt die Bäuerin, Gemüse kommt aus deinem Garten, Weißkohl auch vom Marktstand. Sauerkraut machst du selbst im Gärtopf.</p></div>`;
 // Gärtopf: Sauerkraut ansetzen, jeden Monat nachsehen, nach 2 Monaten abfüllen. Vorlage: quellen/werkstatt/vorrat/
 const KSCHRITT=['Äußere Blätter abnehmen, eines aufheben','Den Kohl fein hobeln','Wiegen und je Kilo etwa 20 Gramm Salz dazugeben','Stampfen, bis Saft steht','In den Topf drücken, nur zu vier Fünfteln voll','Kohlblatt und Gewicht darauf, alles unter den Saft','Eine Woche warm, zwei Wochen kühler, dann kalt stellen'];
 const LAGE=[['Alles sieht gut aus, es blubbert leise.','In Ruhe lassen',['Unterrühren','Alles wegwerfen']],['Auf dem Saft liegt ein dünner weißer Film.','Sauber abnehmen, es ist meist Kahmhefe',['Alles wegwerfen','Unterrühren']],['Das Kraut schaut aus dem Saft heraus.','Niederdrücken und beschweren',['So lassen','Trocken abdecken']],['Die Wasserrinne am Deckel ist leer.','Abgekochtes Wasser nachfüllen',['So lassen','Den Deckel weglassen']]];
@@ -2971,7 +3021,7 @@ $('hutC').addEventListener('click',e=>{
   const m=e.target.closest('[data-mg]');if(m){const box=m.closest('.mg'),i=box.querySelector('.mn'),d=m.dataset.mg;i.value=d==='all'?i.max:Math.max(1,Math.min(+i.max,mgN(m)+ +d));mgLabel(box);return}
   const eib=e.target.closest('[data-ei]');if(eib){eiTun(eib.dataset.ei);return}
   const kb=e.target.closest('[data-kr]');if(kb){krTun(kb.dataset.kr);return}
-  const hw=e.target.closest('[data-hofw]');if(hw){const [a,k]=hw.dataset.hofw.split(':'),h=HOFW[k],F=frisch();if(a==='kauf'){if(!h.kauf||(st.taler||0)<h.kauf)return;st.taler-=h.kauf;F[h.f]=(F[h.f]||0)+1}else{if(!(F[h.f]>0))return;F[h.f]--;st.taler=(st.taler||0)+h.verk}save();hud();tune([660,880]);renderHut();return}
+  const hw=e.target.closest('[data-hofw]');if(hw){const [a,k]=hw.dataset.hofw.split(':'),h=HOFW[k],F=frisch();if(a==='kauf'){if(!h.kauf||(st.taler||0)<h.kauf)return;st.taler-=h.kauf;F[h.f]=(F[h.f]||0)+1}else{if(!(F[h.f]>0))return;const n=a==='alle'?F[h.f]:1;F[h.f]-=n;st.taler=(st.taler||0)+n*h.verk}save();hud();tune([660,880]);renderHut();return}
   const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let n=mgN(sl),pr;
     if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;n=Math.min(n,D.length);pr=sellSum(k,1,n);D.sort((a,b)=>a-b).splice(D.length-n,n)}else{n=Math.min(n,st.vorrat[k]||0);if(!(n>0))return;pr=sellSum(k,0,n);st.vorrat[k]-=n}
     st.taler=(st.taler||0)+pr;save();tune([880,1100]);renderHut(`Verkauft: <b>${n}× ${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}

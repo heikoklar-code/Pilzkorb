@@ -169,3 +169,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R56 (26.12., Problemliste 8b): gebaut aus Commit 6024672 gegen R55 (c9d50aa). Nächstes Paket gegen 6024672, sobald Heiko meldet, dass R56 läuft.
 - 26.12.: Nachprüfung Recht (Signalkrebs, Schneeglöckchen, Dachs) in quellen/wissen; noch nicht ins Spiel gebaut (bauen.py).
 - 26.12.: Obstwiese Fassung 2 eingebaut (nach R56, noch in keinem Paket). Anleitung beim nächsten Paket ergänzen.
+- 26.12.: Nach R56: Bilder Serie369 (Werkbank, Material, Gemüse; insekt_5 auf Ersatzliste, Sitzstange in nist_5 wegretuschiert) und Garten Stufe 2 mit Marktverkauf eingebaut. Noch in keinem Paket.
