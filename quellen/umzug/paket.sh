@@ -9,9 +9,9 @@ cd "$(dirname "$0")/../.."
 ZIEL="$(realpath -m "${1:-/tmp/wissenshof_upload.zip}")"
 rm -f "$ZIEL"
 if [ -n "$2" ]; then
-  git diff --name-only --diff-filter=d "$2" -- index.html spielstand.php manifest.webmanifest sw.js icon-192.png icon-512.png anleitung.pdf kochbuch.pdf img snd fonts | zip -q "$ZIEL" -@
+  git diff --name-only --diff-filter=d "$2" -- index.html spielstand.php manifest.webmanifest sw.js icon-192.png icon-512.png anleitung.pdf kochbuch.pdf bauplaene img snd fonts | zip -q "$ZIEL" -@
 else
-  zip -qr "$ZIEL" index.html spielstand.php manifest.webmanifest sw.js icon-192.png icon-512.png anleitung.pdf kochbuch.pdf img snd fonts -x "*.DS_Store"
+  zip -qr "$ZIEL" index.html spielstand.php manifest.webmanifest sw.js icon-192.png icon-512.png anleitung.pdf kochbuch.pdf bauplaene img snd fonts -x "*.DS_Store"
 fi
 T=$(mktemp -d); cp quellen/umzug/htaccess.txt "$T/.htaccess"; (cd "$T" && zip -q "$ZIEL" .htaccess); rm -rf "$T"
 echo "Fertig: $ZIEL ($(du -h "$ZIEL" | cut -f1))"
