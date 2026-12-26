@@ -412,4 +412,4 @@ ws_bienenstand (mittel, quer) und 7 Lektionsbilder `im_*`. Keine Artbilder. Von 
 Serie381 (26.12., API, von Heiko mit „ja“ freigegeben): `stoecke.png`, die gefundenen Stöcke fürs Stockbrot. Kein Artbild.
 
 ## Serie 382 (26.12.2026): Werkbank, drei Vorrats-Baupläne
-23 Bilder: `werk_hobel_*`, `werk_stampfer_*`, `werk_regal_*`, `krauthobel`, `krautstampfer`, `mat_klinge`, `mat_rundholz`, `werk_insekt_5`. Keine Artbilder. Von Heiko am 26.12. freigegeben („bilder ja“), Sammelauftrag.
+23 Bilder: `werk_hobel_*`, `werk_stampfer_*`, `werk_regal_*`, `krauthobel`, `krautstampfer`, `mat_klinge`, `mat_rundholz`, `werk_insekt_5`. Keine Artbilder. Von Heiko am 26.12. freigegeben („bilder ja“), Sammelauftrag. Auftrag batch_6b2fbd5c17fc819090622673f5303d70 (nicht noch einmal bestellen).
