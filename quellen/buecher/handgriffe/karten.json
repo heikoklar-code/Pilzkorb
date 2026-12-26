@@ -931,7 +931,7 @@
   "nr": 33,
   "schluessel": "apfelstechen",
   "name": "Apfel ausstechen",
-  "merk": "Du kannst durch das Loch hindurchsehen und unten ist ein Boden.",
+  "merk": "Für den Bratapfel bleibt unten ein Boden stehen. Für Apfelringe stichst du ganz durch.",
   "achtung": "Stich nie auf die Handfläche zu, der Apfel steht auf dem Brett.",
   "bilder": [
    {
@@ -950,7 +950,7 @@
     "satz": "Drück und dreh bis kurz über den Boden."
    },
    {
-    "bild": "hg_apfelstechen_4",
+    "bild": "hg_apfelstechen_4b",
     "titel": "Kerne raus",
     "satz": "Zieh den Ausstecher heraus und hol die Reste mit einem Löffel nach."
    }
