@@ -1,0 +1,7 @@
+Erstelle 3 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das Motiv soll das Bild gut ausfüllen. Alles ist sauber und handgemacht wie in einer alten Bauernküche. Hände gehören immer Erwachsenen und sind natürlich mit fünf Fingern.
+
+1. ei_s_fuellen.png: Zwei Hände füllen mit einem hölzernen Löffel entsteinte dunkelrote Kirschen ohne Stiele in: ein rundes Einweckglas ganz aus klarem Glas mit losem flachem Glasdeckel, ohne Scharnier, ohne Drahtbügel; das Glas ist oben offen, der lose Glasdeckel und ein flacher orangefarbener Gummiring liegen getrennt daneben auf dem Tisch
+2. ei_s_deckel.png: Eine Hand hebt ein mit entsteinten dunkelroten Kirschen ohne Stiele gefülltes Glas allein am Deckel hoch, das Glas schwebt frei in der Luft: ein rundes Einweckglas ganz aus klarem Glas mit losem flachem Glasdeckel, ohne Scharnier, ohne Drahtbügel, dazwischen ein orangefarbener Gummiring, keine Metallklammern
+3. ei_bohnen.png: Grüne Bohnenstücke in klarem Salzwasser in: ein rundes Einweckglas ganz aus klarem Glas mit losem flachem Glasdeckel, ohne Scharnier, ohne Drahtbügel, dazwischen ein orangefarbener Gummiring, geschlossen und mit zwei kleinen flachen Metallklammern festgehalten, die links und rechts einzeln über den Deckelrand greifen
+
+Nenne die ZIP-Datei genau: Serie368_Pilzkorb.zip

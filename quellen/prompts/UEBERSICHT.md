@@ -399,3 +399,6 @@ hk_bauchtee_deckel, hk_eibisch_sonne, hk_eibisch_woche, hk_leinsamen_glas, hk_od
 
 ## Serie 367 (26.12.2026): Einwecken, Gärglas, Apfelringe
 20 Bilder `ei_*` (12 Gläser, 8 Handgriffe). Keine Artbilder. Von Heiko am 26.12. bestellt, als Sammelauftrag. Auftrag batch_6b2f6708634c81908e35b81bb5081959 (nicht noch einmal bestellen).
+
+## Serie 368 (26.12.2026): 3 Ersatzbilder zu Serie 367
+ei_s_fuellen, ei_s_deckel, ei_bohnen. Keine Artbilder. Von Heiko am 26.12. per Karte freigegeben. Auftrag batch_6b2f7080474481908c25bc195c055752.
