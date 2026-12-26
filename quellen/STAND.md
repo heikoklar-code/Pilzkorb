@@ -185,3 +185,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Futterhaus ohne Silo eingebaut (neue Schritte, Bild 5 und 6; Bild 1 bis 4 fehlen noch, Serie 383) (nach R58, noch in keinem Paket).
 - 26.12.: Fotos Serie 382 eingebaut (Krauthobel, Krautstampfer, Hobelklinge, Buchenholz, Insektenhotel Schritt 5) (nach R58, noch in keinem Paket).
 - Paket R59 (26.12.): gebaut aus Commit 4192b57 gegen R58 (4052778). Nächstes Paket gegen diesen Commit, sobald Heiko meldet, dass R59 läuft.
+- 26.12.: Schrittbilder Futterhaus 1 bis 4 und Krautstampfer eingebaut (nach R59, noch in keinem Paket).

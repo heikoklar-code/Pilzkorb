@@ -5118,7 +5118,7 @@ const PLAN={
     nutz:'Der Kohl wird fein und gleichmäßig. Jeder Topf Sauerkraut gibt eine Portion mehr.',
     s:['Ein Brett aus Buche glatt schleifen','In die Mitte eine schräge Öffnung sägen','Die Klinge schräg einsetzen, sodass ein schmaler Spalt bleibt','Die Klinge festschrauben','Zwei Leisten als Führung aufschrauben','Einen Halter für den Kohlkopf bauen'],
     merk:['Der Halter schützt die Finger, gerade beim letzten Rest.','Je schmaler der Spalt, desto feiner das Kraut.','Nach dem Hobeln trocken wischen, sonst rostet die Klinge und das Holz quillt.']},
-  stampfer:{g:'vorrat',n:'Krautstampfer',img:'krautstampfer',ob:1,ort:'vorrat',w:30,p:8,t:14,mat:{rundholz:1},wz:['Säge','Schnitzmesser','Raspel','Schleifpapier'],falsch:['Lack','Leim'],
+  stampfer:{g:'vorrat',n:'Krautstampfer',img:'krautstampfer',ort:'vorrat',w:30,p:8,t:14,mat:{rundholz:1},wz:['Säge','Schnitzmesser','Raspel','Schleifpapier'],falsch:['Lack','Leim'],
     nutz:'Der Saft steht sicher. Ein Fehler beim Ansetzen kostet keine Portion.',
     s:['Ein trockenes Stück Buche aussuchen','Auf 40 cm absägen','Kopf und Griff anzeichnen','Den Griff dünner schnitzen','Alles mit Raspel und Schleifpapier glätten','Mit heißem Wasser abspülen und gut trocknen lassen'],
     merk:['Buche ist hart und gibt keinen Geschmack ab.','Ohne Lack, denn der Kopf steht im Kraut.','Gestampft wird, bis der Saft über dem Kraut steht.']},
@@ -5159,7 +5159,7 @@ const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
 const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
 // Zu diesem Schritt gibt es (noch) kein passendes Bild
-const SCHRITT_FEHLT=['futter_1','futter_2','futter_3','futter_4'];
+const SCHRITT_FEHLT=[];
 const schrittBild=(k,i,ersatz)=>i<0||PLAN[k].ob||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;
