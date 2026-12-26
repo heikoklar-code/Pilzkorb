@@ -44,3 +44,9 @@ Schrittbilder der ersten 8 Pläne sind da (nur `insekt_5` fehlt). Für die 3 neu
 - Weiden einweichen: https://korbsalix.at/wissenswertes/anleitung-weiden-einweichen/
 - Frühbeet: https://www.plantura.garden/gartenpraxis/tipps-und-tricks/fruehbeet-selber-bauen
 - Die Maße von Trockenrahmen, Futterhaus, Igelhaufen, Korb und Frühbeet sind Richtwerte, nicht aus einer Bauanleitung.
+
+## Baupläne zum Nachbauen (26.12.2026)
+
+Im Ordner `bauplaene/` liegt zu jedem Bauprojekt ein PDF (Material, Zeichnungen, Handgriffe, Schritte).
+Neu erzeugen: `NODE_PATH=$(npm root -g) python3 NAME.py ZIEL.pdf` (gemeinsame Teile: `bauplan.py`; Futterhaus hat ein eigenes Skript).
+Das Spiel ist davon nicht geändert.
