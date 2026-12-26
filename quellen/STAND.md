@@ -173,3 +173,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Wissenstausch mit Gärtner und Bäuerin eingebaut (8 Kniffe, Nachbarschaftsheft unter „Was öffnet sich?“). Anleitung beim nächsten Paket ergänzen. Weitere Vogel-Boni und Gartenhelfer noch offen.
 - 26.12.: Wissenstausch ohne +1 Wissen; Vogelfrage ab 15 sicheren Stimmen eingebaut (noch nicht erreichbar, PROBLEME.md Nr. 14).
 - 26.12.: Vogelstimmen ausgebaut: 26 Vögel im Quiz (9 neue nur Wald, 5 nur Wiese); kein Wissen mehr bei "sicher im Ohr"; Gartenhelfer (5/10/20 sichere Stimmen = 1/2/3) mit Schädlingen im Beet; ab 25 Vogelführung in der Gaststube (15 Taler). Noch in keinem Paket; beim nächsten Paket in die Anleitung.
+- 26.12.: Werkbank zweite Runde eingebaut (neue Hofplätze, Krauthobel, Krautstampfer, Kellerregal). Noch in keinem Paket; in die Anleitung beim nächsten Paket.
