@@ -68,7 +68,7 @@ def node(x, y, w, h, pic, title, cond, text, cls=''):
 # Spalte A: Start
 node(40, 500, 370, 150, 'stein', f'{pin(1)} Wald und Wiese', '', 'Von Anfang an 35 Arten, dazu die Zutaten deiner Gerichte. Essbares nehmen, Geschütztes stehen lassen.', 'start')
 node(40, 668, 370, 140, 'wissensbuch', 'Naturkunde', '', 'Omas Wissensbuch mit 7 Stufen (unten). Jede Stufe öffnet Neues.', 'key')
-node(40, 826, 370, 148, 'fisch_forelle', f'{pin(2)} Angeln am Bach', 'Stufe 1', '3 Würfe im Monat. Köder: Wurm, Brotteig, Fliege. Würmer aus dem Kompost.')
+node(40, 826, 370, 148, 'fisch_forelle', f'{pin(2)} Angeln am Bach', 'Stufe 1', 'Wurm und Brotteig, dazu 3 Fliegen im Monat. Würmer aus dem Kompost.')
 node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und Federn. Kompost: Würmer und Erde für die Beete. Jeden Monat einmal.', 'start')
 
 # Spalte B: Küche und Heilkunde
@@ -125,7 +125,7 @@ a('<h2 style="left:40px;top:1162px">Dein Weg: 7 Stufen Naturkunde</h2>')
 a('<div class="note" style="left:668px;top:1174px">Für jede Stufe: alle Gruppen im Quiz bei Oma bestehen (mindestens 80 %) und mit Wissen abschließen. Stufe 1 lesen kannst du sofort.</div>')
 stufen = [
     ('stufe1_neuling', 'Neuling', 40, ['Küche, Gaststube, Angeln', 'Doppelgänger im Wald erkennen', 'Mindestmaß beim Angeln', '+40 Arten']),
-    ('stufe2_lehrling', 'Lehrling', 80, ['Kräuterapotheke', 'Nase für Pilze in der Nähe', '1 Wurf mehr beim Angeln', '+46 Arten, z. B. Trüffel']),
+    ('stufe2_lehrling', 'Lehrling', 80, ['Kräuterapotheke', 'Nase für Pilze in der Nähe', '1 Angelfliege mehr', '+46 Arten, z. B. Trüffel']),
     ('stufe3_geselle', 'Geselle', 130, ['Pilz, Kraut, Frucht: +1 Punkt', 'seltene Fische öfter', 'Fisch bringt mehr Taler', '+40 Arten']),
     ('stufe4_wandergeselle', 'Wandergeselle', 190, ['1 Fundstelle mehr', '1 Kraut mehr im Monat', '+40 Arten']),
     ('stufe5_meister', 'Meister', 260, ['seltene Pilze öfter', '¼ mehr Punkte bei Oma', '+40 Arten, z. B. Wildkatze']),
