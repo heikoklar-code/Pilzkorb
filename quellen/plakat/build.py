@@ -84,7 +84,7 @@ node(950, 836, 380, 150, 'obstpresse', 'Streuobstwiese', 'eigener Garten', 'Obst
 node(950, 1006, 380, 136, 'kartoffelsuppe', 'Frische Zutaten', '', f'Vom Hof und aus dem Garten: beim Kochen 3 {PU} je Sorte extra.', 'soft')
 node(1390, 500, 380, 150, 'nb_baeuerin', 'Die Bäuerin klopft', 'Küche offen', f'Hilf ihr: {HS}, Milch und Eier.')
 node(1390, 668, 380, 150, 'ziege_weiss', f'{pin(9)} Stall und Butter', '5× Bäuerin', 'Zwei Ziegen: Milch von März bis November, Frischkäse. Butter schütteln.')
-node(1390, 836, 380, 150, 'schaf', 'Schafe', '3 Ziegen-Monate', 'Zwei Schafe kommen dazu. Schur von April bis Juni.')
+node(1390, 836, 380, 150, 'schaf', 'Schafe', '3 Ziegen-Monate', 'Schur von April bis Juni. Ab 6 Ziegen-Monaten auch zwei Kaninchen.')
 
 node(1390, 1006, 380, 136, 'opa_imker', f'{pin(12)} Opas Bienen', 'eigener Garten', '7 Stufen, 15 Handgriffe, eigenes Volk: Honig und Wachs.')
 
