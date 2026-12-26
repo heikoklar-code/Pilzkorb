@@ -179,3 +179,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Zutaten der offenen Gerichte wachsen in Wald und Wiese (nach R57, noch in keinem Paket). Beim nächsten Paket in die Anleitung.
 - 26.12.: Wünsche von Gästen und Nachbarn nur noch passend zu Monat und offenen Rezepten; Erntemonate für Zutaten (nach R57, noch in keinem Paket). Beim Paket in die Anleitung.
 - 26.12.: Stöcke-Bild (Serie381) und Opas Bienenstand A bis D eingebaut (nach R57, noch in keinem Paket). Beim Paket in die Anleitung.
+- 26.12.: Altes Handwerk und Meisterstück eingebaut (Heikos Karte „Ja, einbauen“; nach R57, noch in keinem Paket). Beim Paket in Anleitung und Plakat.
