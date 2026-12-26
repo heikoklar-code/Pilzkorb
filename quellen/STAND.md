@@ -197,3 +197,4 @@ Zuletzt geändert: 24.12.2026
 - 26.12.: Fortschritt bei den Krabbeltieren eingebaut (neuer Fakt je Wiedersehen, schwerere Frage, vertraute Tiere helfen) (nach R61, noch in keinem Paket). Beim Paket in die Anleitung. Fakten für 22 Tiere ohne Buchtexte kommen aus der Recherche (dort bisher die 3 Sätze aus WIS).
 - 26.12.: Angeln umgestellt (nach R61, noch in keinem Paket): kein Wurflimit; Wurm solange Würmer da sind, Brotteig immer, Fliege 3 je Monat (Stufe 3 und Eisvogel je +1), danach 10 Taler; jeder Köder fängt andere Fische; Wissen je Fisch nur einmal im Monat. Beim Paket Anleitung und Plakat (build.py Zeile Angeln und '1 Wurf mehr') anpassen.
 - 26.12.: Wiedersehen-Texte Gruppe 1 (5 Käfer) eingebaut (quellen/wissen/wiedersehen/bauen.py).
+- 26.12.: Wiedersehen-Texte Gruppe 2 (5 Tiere) eingebaut.
