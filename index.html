@@ -808,10 +808,12 @@ const streamX=y=>.5+.17*Math.sin(y*6.3+.8);
 // ---------- Waldstück erzeugen ----------
 // Wissen ist kostbar: pro Art und Waldstück bringen höchstens 2 Stück Wissen
 const WCAP=2,capN=(k,c)=>{if(!st.wk||st.wk.l!==st.lvl)st.wk={l:st.lvl,n:{}};const u=Math.max(0,Math.min(c,WCAP-(st.wk.n[k]||0)));st.wk.n[k]=(st.wk.n[k]||0)+u;return u};
+// Was die offenen Rezepte aus Wald und Wiese brauchen (nur passend zur Jahreszeit und zum Ort): so viele Stücke wie das Gericht, mindestens 2
+const zutatenHier=se=>{const Z={};['kb','hk'].filter(b=>tabOk(b==='kb'?'kueche':'kraeuter')).forEach(b=>BUCH[b].st.slice(0,bOpen(b)+1).forEach(S0=>S0.r.forEach(x=>Object.entries(x.w).forEach(([k,c])=>{if(SP[k]&&HAB[k]&&SP[k].s.includes(se)&&ortOk(k)&&inMo(k))Z[k]=Math.max(Z[k]||2,c)}))));return Z};
 const genMap=()=>{useMap(mon());
   const a=area(),se=sea(),places=[],wi=st.ort==='wiese',gen=shuffle(wi?[...WIESE_T]:[...a.gen]);
   FIX.forEach(f=>places.push({t:f.t,x:f.x/MW,y:f.y/MH,spots:[]}));
-  shuffle([...GEN]).slice(0,(wi?5:2)+fl('reh')+(sP()>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:f.t||gen[i%gen.length],x:(f.x+(R()*2-1)*28)/MW,y:(f.y+(R()*2-1)*24)/MH,spots:[]}));
+  shuffle([...GEN]).slice(0,(wi?7:2)+fl('reh')+(sP()>=7?1:0)+(own('schuhe')?1:0)).forEach((f,i)=>places.push({t:f.t||gen[i%gen.length],x:(f.x+(R()*2-1)*28)/MW,y:(f.y+(R()*2-1)*24)/MH,spots:[]}));
   // Die Krause Glucke braucht eine Kiefer: hat die Monatskarte keine, wird eine der freien Stellen zur Kiefer
   if(!wi&&SP.glucke.mo.includes(mon())&&poiOk('glucke')&&!places.some(p=>p.t==='kiefer')){const g=places.slice(FIX.length);(g.find(p=>p.t==='fichten')||g[0]).t='kiefer'}
   places.forEach(p=>{p.cov=T[p.t].cov.concat(fl('salamander')&&(p.t==='bach'||p.t==='farn')?['moos']:[])});
@@ -825,14 +827,17 @@ const genMap=()=>{useMap(mon());
     if(c.length)fill[rnd(c)].push(it)};
   const avail=growing(se).filter(ortOk),goods=6+(se===1?bon('warm'):0)+Math.min(4,st.lvl)+fl('frosch')+(own('laterne')&&(se===0||se===1)?1:0)+(fl('siebens')>=2&&se===1?1:0)+(fl('kroete')>=2&&se===2?1:0);
   const rare=avail.filter(k=>SP[k].need);
-  if(avail.length)for(let i=0;i<Math.max(goods,places.length);i++){let k=(fl('salamander')>=2||sP()>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)&&poiOk(t)&&inMo(t)&&ortOk(t)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
+  // Zuerst die Zutaten der freigeschalteten Gerichte, damit sie immer einen Platz bekommen
+  Object.entries(zutatenHier(se)).forEach(([k,c])=>{for(let i=0;i<c;i++)put(k,HAB[k].p)});
+  const frei=()=>cap.reduce((a,c,i)=>a+c-fill[i].length,0);
+  if(avail.length)for(let i=0;i<Math.max(goods,places.length)&&frei()>5;i++){let k=(fl('salamander')>=2||sP()>=9)&&rare.length&&R()<.4?rnd(rare):rnd(avail);const tws=Object.keys(SP).filter(t=>(SP[t].twin===k||SP[t].tw2===k)&&SP[t].s.includes(se)&&poiOk(t)&&inMo(t)&&ortOk(t)),tw=tws.length?rnd(tws):null;if(tw&&R()<.3)k=tw;put(k,HAB[k].p)}
   if((se===0||se===3)&&poiOk('flieg')&&inMo('flieg')&&ortOk('flieg')){put('flieg',HAB.flieg.p);put('flieg',HAB.flieg.p);if(SP.krempl&&poiOk('krempl')&&R()<.5)put('krempl',HAB.krempl.p)}
   {const pz=Object.keys(SP).filter(k=>SP[k].poison&&!SP[k].h&&k!=='flieg'&&k!=='krempl'&&SP[k].s.includes(se)&&HAB[k]&&poiOk(k)&&inMo(k)&&ortOk(k));if(pz.length&&R()<.45){const k=rnd(pz);put(k,HAB[k].p)}}
   // POIs, die selbst ein Doppelgänger sind (z. B. Grüner Knollenblätterpilz), wachsen auch ohne ihr Vorbild
   {const P=poiK();[...P].filter(k=>SP[k]&&SP[k].twin&&(!P.has(SP[k].twin)||!ortOk(SP[k].twin))&&SP[k].s.includes(se)&&HAB[k]&&inMo(k)&&ortOk(k)).forEach(k=>{if(R()<.5)put(k,HAB[k].p)})}
   const availH=growingH(se).filter(ortOk),nh=availH.length?4+Math.min(2,st.lvl>>2)+(sH()>=6?1:0)+(fl('hase')>=2?1:0)+(fl('kaiserm')>=2&&se===3?1:0)+bon('augen')+(se===1?bon('warm'):0):0;
   if(wi&&(mon()===4||mon()===5)&&poiOk('holu')){put('hblute');put('hblute')}
-  for(let i=0;i<nh;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t)&&ortOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
+  for(let i=0;i<nh&&frei()>5;i++){let k=rnd(availH);const tw=Object.keys(SP).filter(t=>SP[t].twin===k&&SP[t].s.includes(se)&&poiOk(t)&&ortOk(t));if(tw.length&&R()<.45)k=rnd(tw);put(k,HAB[k].p)}
   if(st.ort!=='wiese'&&(poiOk('trueffel')||st.stage>=5)&&R()<(fl('dachs')>=2?1:fl('dachs')?.8:.55))put('trueffel',HAB.trueffel.p);
   const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&ortOk(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+(st.essen&&bon('augen')&&st.essen.s>=3?1:0)+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
