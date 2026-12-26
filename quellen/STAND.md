@@ -159,3 +159,6 @@ Zuletzt geändert: 24.12.2026
 - 25.12.: Streuobstwiese aus werkstatt/obst eingebaut (aus dem eigenen Garten). Früchte am Markt noch nicht verkaufbar. Anleitung beim nächsten Paket ergänzen: Stall, Obst, Gärtopf, Eier/Milch, sicher im Ohr. Noch in keinem Paket.
 - 25.12.: Ausgebauter Garten aus werkstatt/garten eingebaut (18 Gemüse, vier Beete, Handgriffe), Knopf zur Streuobstwiese wieder ergänzt. Anleitungstext beim Paket aus werkstatt/garten/LIESMICH.md. Noch in keinem Paket.
 - 25.12.: Werkbank mit 8 Bauplänen aus werkstatt/werkbank eingebaut. Anleitung beim Paket ergänzen (Werkbank, Material, Verkaufen). Noch in keinem Paket.
+
+## Problemliste (26.12.2026)
+- Alle bekannten Probleme mit Lösungen stehen in `quellen/PROBLEME.md`. Neue Probleme dort ergänzen.
