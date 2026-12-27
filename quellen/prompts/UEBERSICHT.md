@@ -480,3 +480,8 @@ Von Heiko freigegeben, bestellt: batch_6b30ccfccc008190a3fdeca0f00869e5. Abgehol
 ## Serie 405 (27.12.2026): Naturkunde, nk_pfifferling_3 neu (Echter gegen Falschen Pfifferling)
 Unterschied war nicht zu erkennen (Heiko). Von Heiko am 27.12. freigegeben („ja“, etwa 0,4 Cent).
 Auftrag batch_6b31057966d48190b3da9904f926b273 (nicht noch einmal bestellen).
+
+
+## Serie 406 (27.12.2026): Naturkunde, nk_fliegenpilz_3 (Perlpilz ohne Scheide) und nk_maronenroehrling_4 (Stumpf) neu
+Von Heiko am 27.12. freigegeben („ja natürlich“, zusammen etwa 0,8 Cent).
+Auftrag batch_6b3107e246d4819087ff40842b1c73b0 (nicht noch einmal bestellen).
