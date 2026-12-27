@@ -1,0 +1,51 @@
+Erstelle 48 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das fertige Stück der Vorlage gibt Holz, Farbe, Form und Größe vor. Gezeigt wird ein Schritt beim Bauen: nur Hände eines Erwachsenen mit dem nötigen Werkzeug (keine Gesichter, keine Personen), wie bei einer Bildanleitung.
+
+1. werk_hobel_1.png (Vorlage: krauthobel): Hände schleifen mit einem Schleifklotz ein langes glattes Brett aus Buchenholz.
+2. werk_hobel_2.png (Vorlage: krauthobel): Hände sägen in die Mitte des Bretts eine schräge rechteckige Öffnung.
+3. werk_hobel_3.png (Vorlage: krauthobel): Hände legen eine lange stählerne Klinge schräg über die Öffnung, ein schmaler Spalt bleibt frei.
+4. werk_hobel_4.png (Vorlage: krauthobel): Hände schrauben die Klinge mit einem Schraubendreher an beiden Enden fest.
+5. werk_hobel_5.png (Vorlage: krauthobel): Hände schrauben zwei schmale Leisten als Führung an die Längsseiten des Hobelbretts mit Klinge.
+6. werk_hobel_6.png (Vorlage: krauthobel): Hände leimen und schrauben einen kleinen offenen quadratischen Holzkasten ohne Boden zusammen, den Kohlhalter.
+7. werk_regal_1.png (Vorlage: vorratsregal): Hände sägen lange Bretter für die Seiten und Böden eines Regals zu, das Regal ist noch nicht zusammengebaut.
+8. werk_regal_2.png (Vorlage: vorratsregal): Hände schrauben kurze Tragleisten quer auf eine flach liegende Seitenwand.
+9. werk_regal_3.png (Vorlage: vorratsregal): Hände schrauben leere Regalböden zwischen die zwei Seitenwände, das Gestell liegt auf der Seite.
+10. werk_regal_4.png (Vorlage: vorratsregal): Hände schrauben hinten eine schräge Leiste über die Rückseite des leeren Regals.
+11. werk_regal_5.png (Vorlage: vorratsregal): Hände halten eine Wasserwaage auf einen Boden des aufrecht stehenden leeren Regals.
+12. werk_regal_6.png (Vorlage: vorratsregal): Hände schrauben das leere Regal oben mit einem Winkel an eine helle Wand.
+13. werk_bi_traenke_1.png (Vorlage: bienentraenke): Eine sonnige windstille Ecke mit bunten blühenden Wiesenblumen, davor eine Hand, die auf den freien ebenen Platz zeigt.
+14. werk_bi_traenke_2.png (Vorlage: bienentraenke): Hände stellen die leere flache Tonschale waagrecht auf den ebenen Boden.
+15. werk_bi_traenke_3.png (Vorlage: bienentraenke): Hände legen Steine in die leere Schale.
+16. werk_bi_traenke_4.png (Vorlage: bienentraenke): Hände legen grünes Moos und kleine Zweige als Landeplatz an den Rand der Schale mit Steinen.
+17. werk_bi_traenke_5.png (Vorlage: bienentraenke): Hände gießen aus einer Kanne frisches Wasser in die Schale mit Steinen und Moos.
+18. werk_bi_traenke_6.png (Vorlage: bienentraenke): Hände waschen die leere Tonschale mit einer Bürste und klarem Wasser ohne Schaum aus.
+19. werk_bi_rahmen_1.png (Vorlage: mittelwand): Vier schmale Holzleisten eines Wabenrähmchens liegen geordnet bereit: ein längerer Oberträger, ein Unterträger, zwei Seitenteile, noch nicht zusammengebaut, ohne Wachs, daneben eine Hand.
+20. werk_bi_rahmen_2.png (Vorlage: mittelwand): Hände bestreichen die Endflächen der Rähmchenleisten dünn mit hellem Leim aus einem Pinsel.
+21. werk_bi_rahmen_3.png (Vorlage: mittelwand): Hände stecken die vier Leisten zu einem leeren rechtwinkligen Rahmen zusammen und halten einen Winkel daran.
+22. werk_bi_rahmen_4.png (Vorlage: mittelwand): Hände schlagen mit einem kleinen Hammer einen dünnen Nagel leicht schräg in eine Ecke des leeren Rahmens.
+23. werk_bi_rahmen_5.png (Vorlage: mittelwand): Hände stechen mit einer Ahle kleine Löcher in ein Seitenteil des leeren Rahmens und ziehen dünnen Draht hindurch.
+24. werk_bi_rahmen_6.png (Vorlage: mittelwand): Hände spannen mit einer kleinen Zange den quer durch den leeren Rahmen laufenden Draht straff.
+25. werk_bi_kiste_1.png (Vorlage: schwarmkiste): Hände zeichnen mit Bleistift und Zollstock Maße auf ein Brett, daneben eine Säge.
+26. werk_bi_kiste_2.png (Vorlage: schwarmkiste): Hände schrauben vier Bretter zu einem offenen Kasten ohne Boden und Deckel zusammen.
+27. werk_bi_kiste_3.png (Vorlage: schwarmkiste): Hände schrauben ein Bodenbrett an den Holzkasten.
+28. werk_bi_kiste_4.png (Vorlage: schwarmkiste): Hände befestigen ein feines Metall-Lochgitter über einer ausgesägten rechteckigen Öffnung im Deckelbrett.
+29. werk_bi_kiste_5.png (Vorlage: schwarmkiste): Hände schrauben zwei kleine Scharniere an Deckel und Kasten.
+30. werk_bi_kiste_6.png (Vorlage: schwarmkiste): Hände schließen den Deckel der fertigen Kiste, ein prüfender Blick auf die Ritze entlang des Randes.
+31. werk_bi_beute_1.png (Vorlage: bienenbeute): Hände sägen ein dickes helles Fichtenbrett zu.
+32. werk_bi_beute_2.png (Vorlage: bienenbeute): Hände leimen und schrauben vier dicke Bretter zu einem offenen Kasten ohne Boden zusammen.
+33. werk_bi_beute_3.png (Vorlage: bienenbeute): Hände halten ein Maßband schräg von Ecke zu Ecke über den offenen Holzkasten.
+34. werk_bi_beute_4.png (Vorlage: bienenbeute): Hände befestigen ein Bodenbrett mit einem breiten flachen Flugloch unter dem Holzkasten.
+35. werk_bi_beute_5.png (Vorlage: bienenbeute): Hände setzen den flachen Deckel mit Blechdach passend auf den Holzkasten.
+36. werk_bi_beute_6.png (Vorlage: bienenbeute): Hände streichen mit einem Pinsel die Außenwand des Holzkastens mit matter hellgrüner Farbe.
+37. werk_bi_tuch_1.png (Vorlage: bienenwachstuch): Hände waschen ein helles Stück Baumwollstoff in einer Schüssel mit Wasser, der Stoff ist noch ohne Wachs.
+38. werk_bi_tuch_2.png (Vorlage: bienenwachstuch): Hände schneiden den bunt bedruckten Stoff mit einer Schere zu einem Quadrat.
+39. werk_bi_tuch_3.png (Vorlage: bienenwachstuch): Hände legen den bedruckten Stoff ohne Wachs auf ein Backblech mit Backpapier.
+40. werk_bi_tuch_4.png (Vorlage: bienenwachstuch): Hände streuen geraspelte gelbe Bienenwachsflocken gleichmäßig über den Stoff auf dem Backblech.
+41. werk_bi_tuch_5.png (Vorlage: bienenwachstuch): Hände streichen mit einem breiten Pinsel das geschmolzene Wachs auf dem Stoff glatt.
+42. werk_bi_tuch_6.png (Vorlage: bienenwachstuch): Hände hängen das fertige gelbliche Wachstuch mit zwei Holzklammern an eine Schnur.
+43. werk_bi_korb_1.png (Vorlage: bienenkorb_stroh): Hände besprühen ein Bündel goldenes Stroh leicht mit Wasser.
+44. werk_bi_korb_2.png (Vorlage: bienenkorb_stroh): Hände drehen aus Stroh einen dicken runden Wulst.
+45. werk_bi_korb_3.png (Vorlage: bienenkorb_stroh): Hände legen den Strohwulst flach zu einer Schnecke, der Anfang eines Korbs.
+46. werk_bi_korb_4.png (Vorlage: bienenkorb_stroh): Hände binden mit einem flachen Weidenstreifen und einer Ahle eine neue Runde Strohwulst an die vorige.
+47. werk_bi_korb_5.png (Vorlage: bienenkorb_stroh): Hände formen den halb fertigen Strohkorb nach oben zur runden Kuppel.
+48. werk_bi_korb_6.png (Vorlage: bienenkorb_stroh): Hände schneiden mit einem Messer unten am fertigen Strohkorb ein kleines halbrundes Flugloch frei.
+Nenne die ZIP-Datei genau: Serie401_Pilzkorb.zip

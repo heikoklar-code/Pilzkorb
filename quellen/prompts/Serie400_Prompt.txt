@@ -1,0 +1,19 @@
+Erstelle 16 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden.
+
+1. wk_knoedel.png: Ein selbst gebauter Meisenknödel-Halter: oben ein kleines quadratisches Holzbrett als Dach, an einer Schnur mit Öse aufgehängt, darunter eine Spirale aus dickem Draht, in der übereinander vier Meisenknödel ohne Netz stecken.
+2. wk_schnur.png: Ein Knäuel und ein kleiner Strang selbst gedrehter Brennnesselschnur: graugrüne bis beigebraune Pflanzenfaser, zweifach verdreht, leicht unregelmäßig.
+3. wk_loeffel.png: Ein handgeschnitzter Kochlöffel aus hellem Birkenholz mit feinen Schnitzspuren und ovaler Mulde.
+4. wk_mauer.png: Ein kurzes, kniehohes Stück Trockenmauer aus graubraunen Feldsteinen ohne Mörtel, leicht nach hinten geneigt, oben flache Decksteine, ein paar kleine Pflanzen in den Fugen.
+5. mat_nessel.png: Ein Bündel frisch geschnittener langer Brennnesselstängel, Blätter abgestreift, grün mit leicht rötlichem Ton, mit einem Halm zusammengebunden.
+6. mat_gruenholz.png: Ein kurzes rundes Stück frisches Birkenholz mit weißer Rinde und schwarzen Querstrichen, an den Schnittflächen hell und feucht.
+7. mat_steine.png: Ein kleiner Haufen unbehauener graubrauner Feldsteine, faust- bis kopfgroß.
+8. mat_schotter.png: Ein kleiner Haufen grauer Schotter: viele kleine scharfkantige gebrochene Steinchen.
+9. mat_gitter.png: Ein rechteckiges Stück feines Lochgitter aus verzinktem Metall, flach, mit kleinen runden Löchern in engen Reihen.
+10. mat_blech.png: Eine flache rechteckige Tafel dünnes blankes Blech mit leicht matter Oberfläche und glatten Kanten.
+11. sonnenschmelzer.png: Ein Sonnenwachsschmelzer: ein flacher Holzkasten auf zwei schrägen Stützen, zur Sonne geneigt, mit einem alten weißen Sprossenfenster als Glasdeckel, darunter eine schräge Blechfläche mit gelbem Bienenwachs und unten eine kleine Metallschale.
+12. wk_anz.png: Drei Zapfen-Anzünder: offene Kiefernzapfen, teils in gelbem Bienenwachs getaucht, das zwischen den Schuppen fest geworden ist.
+13. wk_futterzapfen.png: Ein Futterzapfen für Vögel: ein großer Kiefernzapfen, zwischen den Schuppen weißliches Fett mit Sonnenblumenkernen und Haferflocken, an einer Schnur aus Jute aufgehängt.
+14. wk_holz.png: Ein Bündel Anzündholz: trockene dünne Reisigstöcke von etwa 20 cm Länge, mit Bast zusammengebunden.
+15. wk_kiel.png: Eine Schreibfeder aus einer großen Gänsefeder, der Kiel unten schräg angeschnitten und längs eingeschnitten, daneben ein kleines Tintenfass aus Glas.
+16. wk_kranz.png: Ein Federkranz für die Tür: ein Ring aus verdrehten Weidenruten mit festgebundenen braunen, grauen und weißen Vogelfedern.
+Nenne die ZIP-Datei genau: Serie400_Pilzkorb.zip
