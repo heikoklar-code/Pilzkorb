@@ -1,0 +1,26 @@
+Erstelle 24 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: naturgetreu wie in einem guten Bestimmungsbuch, fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv, ganz zu sehen und mittig, das Bild gut ausfüllend, ohne Schrift, ohne Pfeile, ohne Rahmen, ohne Schatten auf dem Boden. Alle Arten so, wie sie in Deutschland vorkommen.
+
+1. ob_apfel.png: Ein ganzer Apfelbaum als Halbstamm, kurzer Stamm, breite runde Krone, grünes Laub und viele rot-gelbe Äpfel
+2. ob_birne.png: Ein ganzer Birnbaum, schlanke hohe Krone, die oben spitz zuläuft, glänzendes Laub und gelbgrüne Birnen
+3. ob_kirsche.png: Ein ganzer Süßkirschenbaum mit rötlichbraunem, quergestreiftem Stamm, lockerer Krone und vielen dunkelroten Kirschen an langen Stielen
+4. ob_sauerkirsche.png: Ein ganzer kleiner Sauerkirschbaum mit rundlicher Krone, dünnen hängenden Zweigen, kleinen dunkelgrünen Blättern und vielen hellroten Sauerkirschen
+5. ob_zwetschge.png: Ein ganzer Zwetschgenbaum mit ovaler Krone und vielen länglichen, dunkelblauen, hell bereiften Zwetschgen
+6. ob_quitte.png: Ein ganzer kleiner, breiter Quittenbaum mit großen rundovalen Blättern und großen gelben, flaumigen Quitten
+7. ob_hasel.png: Ein ganzer Haselstrauch mit vielen Stämmchen aus dem Boden, rundlichen gesägten Blättern und Haselnüssen in fransigen grünen Hüllen
+8. ob_walnuss.png: Ein ganzer Walnussbaum mit hellgrauem Stamm, sehr breiter Krone, gefiederten Blättern und runden grünen Nüssen
+9. ob_holunder.png: Ein ganzer Strauch Schwarzer Holunder mit gefiederten Blättern und großen, flachen, überhängenden Dolden schwarzer Beeren an roten Stielchen
+10. ob_schlehe.png: Ein ganzer dichter Schlehenstrauch mit dunklen dornigen Zweigen, kleinen Blättern und vielen kleinen blauschwarzen, bereiften Schlehen
+11. ob_hagebutte.png: Ein ganzer Strauch der Hundsrose mit überhängenden, stacheligen Ruten, gefiederten kleinen Blättern und vielen länglichen leuchtend roten Hagebutten
+12. ob_jungbaum.png: Ein frisch gepflanzter junger Obstbaum mit wenigen Ästen, daneben ein Holzpfahl mit Kokosstrick in Achterschlinge, um den Stamm ein Drahtgitter, unten eine runde Scheibe lockere Erde
+13. ob_k_feuerbrand.png: Nahaufnahme eines Birnenzweigs mit Feuerbrand: die Triebspitze ist wie ein Haken nach unten gekrümmt, die Blätter daran braunschwarz und welk, aber noch am Zweig hängend; die übrigen Blätter gesund grün
+14. ob_k_schorf.png: Nahaufnahme eines Apfels mit zwei Blättern am Zweig, darauf mehrere rundliche, dunkle, schwarzgrüne, samtige Schorfflecken, einige auf der Apfelschale korkig
+15. ob_k_mehltau.png: Nahaufnahme einer Apfeltriebspitze, deren junge, leicht eingerollte Blätter mit einem weißen, mehligen Belag überzogen sind
+16. ob_k_spitzen.png: Nahaufnahme eines Sauerkirschzweigs mit Spitzendürre: die Zweigspitze vertrocknet, braune welke Blüten und Blätter bleiben daran hängen, weiter unten gesunde grüne Blätter
+17. ob_k_faeule.png: Nahaufnahme eines Apfels am Zweig mit großer brauner Faulstelle, darauf viele kleine hellbeige Pusteln in deutlichen konzentrischen Ringen
+18. ob_k_krebs.png: Nahaufnahme eines dicken Apfelastes mit Obstbaumkrebs: eine eingesunkene offene Wunde mit dunklem Holz, umgeben von wulstig aufgeworfener Rinde
+19. ob_k_rost.png: Nahaufnahme mehrerer grüner Birnenblätter mit leuchtend orangeroten runden Flecken des Birnengitterrosts
+20. ob_k_wickler.png: Ein aufgeschnittener Apfel: ein Fraßgang von der Schale bis zum Kerngehäuse, gefüllt mit braunen Kotkrümeln, darin eine kleine blassrosa Made mit braunem Kopf; außen am Bohrloch braune Krümel
+21. ob_k_spanner.png: Nahaufnahme junger Apfelblätter mit vielen Fraßlöchern und darauf eine kleine hellgrüne Spannerraupe, die ihren Körper zu einer Schlaufe hochbiegt
+22. ob_k_fliege.png: Zwei dunkelrote Süßkirschen, eine davon aufgeschnitten, darin neben dem Kern eine kleine weiße Made ohne Beine; eine Kirschfrucht hat eine weiche, eingesunkene Stelle
+23. ob_k_bohrer.png: Drei Haselnüsse nebeneinander, zwei davon vorzeitig braun mit je einem kleinen, kreisrunden Loch in der Schale, daneben ein brauner Haselnussbohrer-Käfer mit sehr langem, dünnem, gebogenem Rüssel
+24. ob_keller.png: Eine alte hölzerne Obststiege, in der heile Äpfel mit Stiel einzeln nebeneinander auf Holzwolle liegen, ohne sich zu berühren
