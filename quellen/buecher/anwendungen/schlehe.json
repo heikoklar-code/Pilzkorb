@@ -1,0 +1,151 @@
+{
+ "name": "Schlehensaft",
+ "dauer": "Drei bis vier Tage, jeden Tag nur ein paar Minuten",
+ "oma": "Lass den Frost für dich arbeiten, und zerquetsch mir die Kerne nicht.",
+ "lob": "Geduld gehabt, und dafür Saft wie Rubin.",
+ "bereit": {
+  "zutaten": "Schlehen nach dem Frost, Wasser, etwas Zucker",
+  "geraete": "großer Topf mit Deckel, Sieb, ausgekochte Flaschen"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_schlehe_sammeln"
+   ],
+   "was": [
+    "Schlehen im Reif sammeln"
+   ],
+   "t": "Mit Handschuhen nach dem ersten Frost sammeln und waschen. Den Vögeln bleibt der größte Teil.",
+   "m": "Die Früchte sind blau bereift und etwas weich.",
+   "w": "Die Dornen stechen böse."
+  },
+  {
+   "b": [
+    "hk6_schlehe_giessen"
+   ],
+   "was": [
+    "kochendes Wasser auf Schlehen"
+   ],
+   "t": "Die ganzen Früchte in den Topf geben, mit kochendem Wasser bedecken, zudecken und einen Tag stehen lassen.",
+   "m": "Das Wasser wird rot.",
+   "w": "Nicht rühren und nicht drücken.",
+   "a": "Kochendes Wasser verbrüht."
+  },
+  {
+   "b": [
+    "hk6_schlehe_seihen"
+   ],
+   "was": [
+    "Saft durch das Sieb gießen"
+   ],
+   "t": "Den Saft abseihen, aufkochen und wieder über die Früchte gießen. Das drei- bis viermal.",
+   "m": "Jeden Tag wird der Saft dunkler.",
+   "w": "",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_schlehe_fertig"
+   ],
+   "was": [
+    "Saftflasche mit Etikett"
+   ],
+   "t": "Am Ende mit Zucker nach Geschmack aufkochen, heiß in Flaschen füllen, verschließen, Etikett darauf.",
+   "m": "Dunkelrot und klar.",
+   "w": ""
+  }
+ ],
+ "handgriff": {
+  "name": "Abseihen",
+  "titel": "Abseihen ohne zu drücken",
+  "bilder": [
+   [
+    "hk6_schlehe_seihen",
+    "Locker durchs Sieb gießen, nichts zerquetschen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Schlehen nach dem Frost",
+  "Wasser",
+  "etwas Zucker"
+ ],
+ "falsch": [
+  "Schlehen zerstampfen",
+  "Salz",
+  "unreife grüne Früchte"
+ ],
+ "fragen": [
+  {
+   "f": "Wann sammelst du Schlehen?",
+   "o": [
+    {
+     "t": "nach dem ersten Frost",
+     "r": 1,
+     "b": "hk6_schlehe_sammeln"
+    },
+    {
+     "t": "wenn sie noch grün sind",
+     "n": "Dann sind sie ungenießbar.",
+     "b": "schlehe_bluete"
+    }
+   ]
+  },
+  {
+   "f": "Was machst du mit den Früchten im Topf?",
+   "o": [
+    {
+     "t": "ganz lassen und übergießen",
+     "r": 1,
+     "b": "hk6_schlehe_giessen"
+    },
+    {
+     "t": "zerstampfen",
+     "n": "Dann kommt der Stoff aus den Kernen heraus.",
+     "b": "hk6_schlehe_seihen"
+    }
+   ]
+  },
+  {
+   "f": "Wie oft wird übergossen?",
+   "o": [
+    {
+     "t": "drei- bis viermal, je einen Tag",
+     "r": 1,
+     "b": "hk6_schlehe_seihen"
+    },
+    {
+     "t": "einmal fünf Minuten",
+     "n": "Dann bleibt der Saft dünn.",
+     "b": "hk6_schlehe_giessen"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Warum gurgelte man mit Schlehensaft?",
+  "o": [
+   {
+    "t": "seine Gerbstoffe ziehen die Schleimhaut zusammen"
+   },
+   {
+    "t": "weil er nach nichts schmeckt",
+    "n": "Er schmeckt kräftig herb."
+   },
+   {
+    "t": "weil er Fieber heilt",
+    "n": "Das tut er nicht."
+   }
+  ]
+ },
+ "warum": "Das heiße Wasser holt jeden Tag ein wenig mehr Farbe und Geschmack aus den ganzen Früchten.",
+ "bilder": {
+  "fertig": "hk6_schlehe_fertig",
+  "bereit": "hk6_schlehe_bereit",
+  "hk6_schlehe_sammeln": "hk6_schlehe_sammeln",
+  "hk6_schlehe_giessen": "hk6_schlehe_giessen",
+  "hk6_schlehe_seihen": "hk6_schlehe_seihen",
+  "hk6_schlehe_fertig": "hk6_schlehe_fertig",
+  "schlehe_bluete": "schlehe_bluete"
+ }
+}

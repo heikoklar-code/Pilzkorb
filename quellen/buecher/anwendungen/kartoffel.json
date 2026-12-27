@@ -1,0 +1,167 @@
+{
+ "name": "Kartoffelsaft",
+ "dauer": "Etwa 30 Minuten, dann gleich trinken oder einfrieren",
+ "oma": "Die Knolle kann mehr als nur satt machen, wenn man sauber arbeitet.",
+ "lob": "Sauber geschält ist halb gewonnen.",
+ "bereit": {
+  "zutaten": "frische Kartoffeln ohne grüne Stellen, Wasser",
+  "geraete": "Brett, Messer, Mörser, sauberes Leinentuch, Schale, kleine saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_kartoffel_schaelen"
+   ],
+   "was": [
+    "Kartoffel dick schälen"
+   ],
+   "t": "Dick schälen und alle Augen ausschneiden. Grüne oder keimende Knollen kommen weg.",
+   "m": "Die Kartoffel ist überall hell.",
+   "w": "Vom Grünen nichts hineinnehmen."
+  },
+  {
+   "b": [
+    "hk6_kartoffel_reiben"
+   ],
+   "was": [
+    "Kartoffel reiben"
+   ],
+   "t": "Auf der Reibe fein reiben.",
+   "m": "Ein nasser, feiner Brei.",
+   "w": "Pass auf die Finger auf."
+  },
+  {
+   "b": [
+    "hk6_kartoffel_stampfen"
+   ],
+   "was": [
+    "Zerkleinern im Mörser"
+   ],
+   "t": "Klein schneiden und im Mörser zu Brei stampfen, mit ein bis zwei Löffeln sauberem Wasser.",
+   "m": "Der Brei ist fein und nass.",
+   "w": "Geduld, erst der Brei gibt Saft.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_kartoffel_pressen"
+   ],
+   "was": [
+    "durch das Tuch drücken"
+   ],
+   "t": "Den Brei in das Leinentuch schlagen und über der Schale kräftig ausdrehen.",
+   "m": "Im Tuch bleibt nur trockenes Mark.",
+   "w": "Dreh, bis nichts mehr tropft."
+  },
+  {
+   "b": [
+    "hk6_kartoffel_fertig"
+   ],
+   "was": [
+    "kleine Flasche mit Etikett"
+   ],
+   "t": "In die kleine Flasche füllen, Name und Datum darauf, sofort trinken oder in den Kühlschrank.",
+   "m": "Eine kleine Flasche genügt.",
+   "w": "Frisch ist er am besten."
+  }
+ ],
+ "handgriff": {
+  "name": "Auspressen",
+  "titel": "Durch das Tuch pressen",
+  "bilder": [
+   [
+    "hk6_kartoffel_stampfen",
+    "Zu Brei stampfen."
+   ],
+   [
+    "hk6_kartoffel_pressen",
+    "Im Tuch über der Schale ausdrehen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "frische Kartoffeln ohne grüne Stellen",
+  "Wasser"
+ ],
+ "falsch": [
+  "grüne Kartoffeln",
+  "Keime",
+  "Schalen"
+ ],
+ "fragen": [
+  {
+   "f": "Die Kartoffel hat grüne Stellen. Was tust du?",
+   "o": [
+    {
+     "t": "nicht für Saft nehmen",
+     "r": 1,
+     "b": "hk6_kartoffel_schaelen"
+    },
+    {
+     "t": "mitreiben",
+     "n": "Darin steckt Solanin.",
+     "b": "kartoffel_ernte"
+    }
+   ]
+  },
+  {
+   "f": "Der Saft schmeckt bitter. Was jetzt?",
+   "o": [
+    {
+     "t": "wegschütten",
+     "r": 1,
+     "b": "hk6_kartoffel_weg"
+    },
+    {
+     "t": "trotzdem trinken",
+     "n": "Bitter ist das Warnzeichen.",
+     "b": "hk6_kartoffel_fertig"
+    }
+   ]
+  },
+  {
+   "f": "Wann trinkst du ihn?",
+   "o": [
+    {
+     "t": "gleich nach dem Pressen",
+     "r": 1,
+     "b": "hk6_kartoffel_fertig"
+    },
+    {
+     "t": "nächste Woche",
+     "n": "Er wird braun und verdirbt.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Welcher giftige Stoff sitzt in grünen Stellen und Keimen?",
+  "o": [
+   {
+    "t": "Solanin"
+   },
+   {
+    "t": "Vitamin C",
+    "n": "Das ist kein Gift."
+   },
+   {
+    "t": "Stärke",
+    "n": "Die ist harmlos."
+   }
+  ]
+ },
+ "warum": "Ein Presssaft ist frisch am besten. Die Zeit geht ins Waschen, Zerkleinern und kräftige Ausdrücken.",
+ "bilder": {
+  "fertig": "hk6_kartoffel_fertig",
+  "bereit": "hk6_kartoffel_bereit",
+  "hk6_kartoffel_schaelen": "hk6_kartoffel_schaelen",
+  "hk6_kartoffel_reiben": "hk6_kartoffel_reiben",
+  "hk6_kartoffel_stampfen": "hk6_kartoffel_stampfen",
+  "hk6_kartoffel_pressen": "hk6_kartoffel_pressen",
+  "hk6_kartoffel_fertig": "hk6_kartoffel_fertig",
+  "kartoffel_ernte": "kartoffel_ernte",
+  "hk6_kartoffel_weg": "hk6_kartoffel_weg",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

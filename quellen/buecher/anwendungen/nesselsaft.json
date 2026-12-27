@@ -1,0 +1,168 @@
+{
+ "name": "Brennnesselsaft",
+ "dauer": "Etwa 30 Minuten, dann gleich trinken oder einfrieren",
+ "oma": "Frühjahrsputz für den Körper, hat meine Mutter gesagt.",
+ "lob": "Grüner geht es nicht.",
+ "bereit": {
+  "zutaten": "junge Brennnesselspitzen, Wasser",
+  "geraete": "Brett, Messer, Mörser, sauberes Leinentuch, Schale, kleine saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_nesselsaft_ernten"
+   ],
+   "was": [
+    "junge Spitzen mit Handschuh ernten"
+   ],
+   "t": "Nur die oberen jungen Blätter, weit weg von Straßen und Hundewegen.",
+   "m": "Die Blätter sind hellgrün, noch ohne Blüten.",
+   "w": "Lass Nesseln für die Raupen stehen."
+  },
+  {
+   "b": [
+    "hk6_nesselsaft_waschen"
+   ],
+   "was": [
+    "Blätter waschen"
+   ],
+   "t": "Mit Handschuhen waschen und abtropfen lassen.",
+   "m": "Kein Sand mehr in der Schüssel.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk6_nesselsaft_stampfen"
+   ],
+   "was": [
+    "Zerkleinern im Mörser"
+   ],
+   "t": "Klein schneiden und im Mörser zu Brei stampfen, mit ein bis zwei Löffeln sauberem Wasser.",
+   "m": "Der Brei ist saftig und grün.",
+   "w": "Geduld, erst der Brei gibt Saft.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_nesselsaft_pressen"
+   ],
+   "was": [
+    "durch das Tuch drücken"
+   ],
+   "t": "Den Brei in das Leinentuch schlagen und über der Schale kräftig ausdrehen.",
+   "m": "Im Tuch bleibt nur trockenes Mark.",
+   "w": "Dreh, bis nichts mehr tropft."
+  },
+  {
+   "b": [
+    "hk6_nesselsaft_fertig"
+   ],
+   "was": [
+    "kleine Flasche mit Etikett"
+   ],
+   "t": "In die kleine Flasche füllen, Name und Datum darauf, sofort trinken oder in den Kühlschrank.",
+   "m": "Eine kleine Flasche genügt.",
+   "w": "Frisch ist er am besten."
+  }
+ ],
+ "handgriff": {
+  "name": "Auspressen",
+  "titel": "Durch das Tuch pressen",
+  "bilder": [
+   [
+    "hk6_nesselsaft_stampfen",
+    "Zu Brei stampfen."
+   ],
+   [
+    "hk6_nesselsaft_pressen",
+    "Im Tuch über der Schale ausdrehen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "junge Brennnesselspitzen",
+  "Wasser"
+ ],
+ "falsch": [
+  "alte Blätter mit Samen",
+  "Zucker",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Wann erntest du?",
+   "o": [
+    {
+     "t": "im Frühling die jungen Spitzen",
+     "r": 1,
+     "b": "hk6_nesselsaft_ernten"
+    },
+    {
+     "t": "im Herbst die harten Stängel",
+     "n": "Die sind zäh und ohne Saft.",
+     "b": "nesselfasern"
+    }
+   ]
+  },
+  {
+   "f": "Wie hebst du ihn auf?",
+   "o": [
+    {
+     "t": "kurz kühl oder eingefroren",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "monatelang im Regal",
+     "n": "Frischer Saft verdirbt dort schnell.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  },
+  {
+   "f": "Wer soll ihn nicht trinken?",
+   "o": [
+    {
+     "t": "wer wegen Herz oder Niere wenig trinken soll",
+     "r": 1,
+     "b": "hk_q_arzt"
+    },
+    {
+     "t": "wer Gärtner ist",
+     "n": "Gärtner dürfen.",
+     "b": "hk6_nesselsaft_ernten"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wozu nimmt man Brennnesselsaft seit alter Zeit?",
+  "o": [
+   {
+    "t": "zum Durchspülen der Harnwege"
+   },
+   {
+    "t": "gegen Knochenbrüche",
+    "n": "Die heilt er nicht."
+   },
+   {
+    "t": "zum Einschlafen",
+    "n": "Dafür ist er nicht bekannt."
+   }
+  ]
+ },
+ "warum": "Ein Presssaft ist frisch am besten. Die Zeit geht ins Waschen, Zerkleinern und kräftige Ausdrücken.",
+ "bilder": {
+  "fertig": "hk6_nesselsaft_fertig",
+  "bereit": "hk6_nesselsaft_bereit",
+  "hk6_nesselsaft_ernten": "hk6_nesselsaft_ernten",
+  "hk6_nesselsaft_waschen": "hk6_nesselsaft_waschen",
+  "hk6_nesselsaft_stampfen": "hk6_nesselsaft_stampfen",
+  "hk6_nesselsaft_pressen": "hk6_nesselsaft_pressen",
+  "hk6_nesselsaft_fertig": "hk6_nesselsaft_fertig",
+  "nesselfasern": "nesselfasern",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_sonne": "hk_q_sonne",
+  "hk_q_arzt": "hk_q_arzt"
+ }
+}

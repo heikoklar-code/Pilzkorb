@@ -1,0 +1,152 @@
+{
+ "name": "Sanddornsaft",
+ "dauer": "Über Nacht einfrieren, am Morgen etwa 45 Minuten",
+ "oma": "Sauer ist er, dass es dir das Gesicht zusammenzieht. Aber im Februar dankst du ihm.",
+ "lob": "So viel Sommer in so kleinen Beeren.",
+ "bereit": {
+  "zutaten": "Sanddornzweige aus dem eigenen Garten, ein wenig Wasser, nach Wunsch Honig",
+  "geraete": "Gartenschere, Handschuhe, Gefrierfach, Schüssel, feines Sieb, saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_sanddorn_schneiden"
+   ],
+   "was": [
+    "Zweige mit der Schere schneiden"
+   ],
+   "t": "Mit Handschuhen die fruchttragenden Zweige abschneiden. Nur so viele, wie du verarbeiten kannst.",
+   "m": "Die Beeren sind kräftig orange.",
+   "w": "Lass dem Strauch genug."
+  },
+  {
+   "b": [
+    "hk6_sanddorn_schuetteln"
+   ],
+   "was": [
+    "gefrorene Beeren abschütteln"
+   ],
+   "t": "Die Zweige über Nacht einfrieren und die Beeren über einer Schüssel abschütteln.",
+   "m": "Die Beeren fallen wie Perlen herunter.",
+   "w": "So bleiben die Finger heil."
+  },
+  {
+   "b": [
+    "hk6_sanddorn_passieren"
+   ],
+   "was": [
+    "Beeren durch das Sieb streichen"
+   ],
+   "t": "Die Beeren antauen lassen, zerdrücken, etwas Wasser dazu und durch ein feines Sieb streichen.",
+   "m": "Kerne und Schalen bleiben im Sieb.",
+   "w": "",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_sanddorn_fertig"
+   ],
+   "was": [
+    "Saftflasche mit Etikett"
+   ],
+   "t": "In eine saubere Flasche füllen, Etikett mit Name und Datum, ab in den Kühlschrank.",
+   "m": "Der Saft ist dick und leuchtend orange.",
+   "w": "Schütteln vor dem Trinken."
+  }
+ ],
+ "handgriff": {
+  "name": "Passieren",
+  "titel": "Durch das Sieb streichen",
+  "bilder": [
+   [
+    "hk6_sanddorn_passieren",
+    "Zerdrückte Beeren mit dem Löffel durch das Sieb streichen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "Sanddornzweige aus dem eigenen Garten",
+  "ein wenig Wasser",
+  "nach Wunsch Honig"
+ ],
+ "falsch": [
+  "Salz",
+  "Essig",
+  "fremde Sträucher ohne Erlaubnis"
+ ],
+ "fragen": [
+  {
+   "f": "Wie bekommst du die Beeren vom Zweig?",
+   "o": [
+    {
+     "t": "einfrieren und abschütteln",
+     "r": 1,
+     "b": "hk6_sanddorn_schuetteln"
+    },
+    {
+     "t": "einzeln zerren",
+     "n": "Dann platzen sie in der Hand.",
+     "b": "hk6_sanddorn_schneiden"
+    }
+   ]
+  },
+  {
+   "f": "Der Strauch steht wild am Dünenweg. Was tust du?",
+   "o": [
+    {
+     "t": "stehen lassen, nur mit Erlaubnis",
+     "r": 1,
+     "b": "sanddorn"
+    },
+    {
+     "t": "Zweige mitnehmen",
+     "n": "Wild ist er oft geschützt.",
+     "b": "hk6_sanddorn_schneiden"
+    }
+   ]
+  },
+  {
+   "f": "Wohin mit dem rohen Saft?",
+   "o": [
+    {
+     "t": "in den Kühlschrank",
+     "r": 1,
+     "b": "hk_q_kuehlschrank"
+    },
+    {
+     "t": "ins warme Regal",
+     "n": "Roher Saft verdirbt dort schnell.",
+     "b": "hk_q_sonne"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Was bleibt beim kalten Saft am besten erhalten?",
+  "o": [
+   {
+    "t": "das Vitamin C"
+   },
+   {
+    "t": "die Dornen",
+    "n": "Die bleiben draußen."
+   },
+   {
+    "t": "die Kerne",
+    "n": "Die bleiben im Sieb."
+   }
+  ]
+ },
+ "warum": "Erst die Kälte macht die Beeren fest, sodass sie vom Zweig fallen, ohne zu platzen.",
+ "bilder": {
+  "fertig": "hk6_sanddorn_fertig",
+  "bereit": "hk6_sanddorn_bereit",
+  "hk6_sanddorn_schneiden": "hk6_sanddorn_schneiden",
+  "hk6_sanddorn_schuetteln": "hk6_sanddorn_schuetteln",
+  "hk6_sanddorn_passieren": "hk6_sanddorn_passieren",
+  "hk6_sanddorn_fertig": "hk6_sanddorn_fertig",
+  "sanddorn": "sanddorn",
+  "hk_q_kuehlschrank": "hk_q_kuehlschrank",
+  "hk_q_sonne": "hk_q_sonne"
+ }
+}

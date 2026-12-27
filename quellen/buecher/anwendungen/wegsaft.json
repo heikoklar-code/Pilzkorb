@@ -1,0 +1,168 @@
+{
+ "name": "Spitzwegerich-Presssaft",
+ "dauer": "Etwa 30 Minuten, dann gleich trinken oder einfrieren",
+ "oma": "Der Wegerich wächst, wo man ihn braucht: am Weg.",
+ "lob": "Ein Husten weniger zu fürchten.",
+ "bereit": {
+  "zutaten": "junge Spitzwegerichblätter, Wasser",
+  "geraete": "Brett, Messer, Mörser, sauberes Leinentuch, Schale, kleine saubere Flasche"
+ },
+ "schritte": [
+  {
+   "b": [
+    "hk6_wegsaft_pflueken"
+   ],
+   "was": [
+    "schmale Blätter pflücken"
+   ],
+   "t": "Nur Blätter mit den parallelen Adern, sauber und ohne braune Flecken.",
+   "m": "Beim Zerreißen ziehen sich die Adern wie Fäden.",
+   "w": "Kennst du die Pflanze nicht sicher, lass sie stehen."
+  },
+  {
+   "b": [
+    "hk6_wegsaft_waschen"
+   ],
+   "was": [
+    "Blätter waschen"
+   ],
+   "t": "Kurz waschen und gut abtropfen lassen.",
+   "m": "Kein Staub mehr an den Blättern.",
+   "w": ""
+  },
+  {
+   "b": [
+    "hk6_wegsaft_stampfen"
+   ],
+   "was": [
+    "Zerkleinern im Mörser"
+   ],
+   "t": "Klein schneiden und im Mörser zu Brei stampfen, mit ein bis zwei Löffeln sauberem Wasser.",
+   "m": "Der Brei ist saftig und grün.",
+   "w": "Geduld, erst der Brei gibt Saft.",
+   "hg": 1
+  },
+  {
+   "b": [
+    "hk6_wegsaft_pressen"
+   ],
+   "was": [
+    "durch das Tuch drücken"
+   ],
+   "t": "Den Brei in das Leinentuch schlagen und über der Schale kräftig ausdrehen.",
+   "m": "Im Tuch bleibt nur trockenes Mark.",
+   "w": "Dreh, bis nichts mehr tropft."
+  },
+  {
+   "b": [
+    "hk6_wegsaft_fertig"
+   ],
+   "was": [
+    "kleine Flasche mit Etikett"
+   ],
+   "t": "In die kleine Flasche füllen, Name und Datum darauf, sofort trinken oder in den Kühlschrank.",
+   "m": "Eine kleine Flasche genügt.",
+   "w": "Frisch ist er am besten."
+  }
+ ],
+ "handgriff": {
+  "name": "Auspressen",
+  "titel": "Durch das Tuch pressen",
+  "bilder": [
+   [
+    "hk6_wegsaft_stampfen",
+    "Zu Brei stampfen."
+   ],
+   [
+    "hk6_wegsaft_pressen",
+    "Im Tuch über der Schale ausdrehen."
+   ]
+  ]
+ },
+ "zutaten": [
+  "junge Spitzwegerichblätter",
+  "Wasser"
+ ],
+ "falsch": [
+  "breite fremde Blätter",
+  "Zucker",
+  "Salz"
+ ],
+ "fragen": [
+  {
+   "f": "Woran erkennst du Spitzwegerich?",
+   "o": [
+    {
+     "t": "lange schmale Blätter mit parallelen Adern",
+     "r": 1,
+     "b": "spitzwegerich"
+    },
+    {
+     "t": "runde Blätter mit Netz-Adern",
+     "n": "Das ist eine andere Pflanze.",
+     "b": "breitwegerich"
+    }
+   ]
+  },
+  {
+   "f": "Der Saft wird braun und riecht komisch. Was jetzt?",
+   "o": [
+    {
+     "t": "wegschütten und neu pressen",
+     "r": 1,
+     "b": "hk6_wegsaft_pressen"
+    },
+    {
+     "t": "trotzdem trinken",
+     "n": "Frischsaft verdirbt schnell.",
+     "b": "hk_q_arzt"
+    }
+   ]
+  },
+  {
+   "f": "Für wen ist er nicht gedacht?",
+   "o": [
+    {
+     "t": "für Kinder unter vier Jahren",
+     "r": 1,
+     "b": "hk_q_kind"
+    },
+    {
+     "t": "für Großeltern",
+     "n": "Die dürfen.",
+     "b": "hk6_wegsaft_fertig"
+    }
+   ]
+  }
+ ],
+ "merkfrage": {
+  "f": "Wogegen nahm man Spitzwegerichsaft?",
+  "o": [
+   {
+    "t": "gegen Reizhusten und gereizten Hals"
+   },
+   {
+    "t": "gegen Zahnlücken",
+    "n": "Nein."
+   },
+   {
+    "t": "gegen Sonnenbrand im Mund",
+    "n": "Nein."
+   }
+  ]
+ },
+ "warum": "Ein Presssaft ist frisch am besten. Die Zeit geht ins Waschen, Zerkleinern und kräftige Ausdrücken.",
+ "bilder": {
+  "fertig": "hk6_wegsaft_fertig",
+  "bereit": "hk6_wegsaft_bereit",
+  "hk6_wegsaft_pflueken": "hk6_wegsaft_pflueken",
+  "hk6_wegsaft_waschen": "hk6_wegsaft_waschen",
+  "hk6_wegsaft_stampfen": "hk6_wegsaft_stampfen",
+  "hk6_wegsaft_pressen": "hk6_wegsaft_pressen",
+  "hk6_wegsaft_fertig": "hk6_wegsaft_fertig",
+  "spitzwegerich": "spitzwegerich",
+  "breitwegerich": "breitwegerich",
+  "hk_q_arzt": "hk_q_arzt",
+  "hk_q_kind": "hk_q_kind"
+ }
+}
