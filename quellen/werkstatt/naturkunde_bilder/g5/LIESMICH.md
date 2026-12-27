@@ -3,7 +3,8 @@
 Noch nicht abgenommen, noch nicht im Spiel. Dateiname = nk_<art>_<stufe>.webp (360x360, durchsichtig).
 Fakten: quellen/wissen/<art>.md. Zeichen hinter Namen wie in ../LIESMICH.md.
 
-Vollständig: 56 Bilder (10 davon aus Serie 408 neu). nk_moorfrosch_6 ist das vorhandene Bild img/motive/moorfrosch.webp
+Vollständig: 56 Bilder (10 davon aus Serie 408 neu).
+nk_moorfrosch_3 ist zusammengesetzt: links der Frosch aus Serie 407, rechts aus Serie 408. nk_moorfrosch_6 ist das vorhandene Bild img/motive/moorfrosch.webp
 (die gemalten rufenden Frösche hatten offenes Maul oder eine große Schallblase).
 
 ## Bildunterschriften
