@@ -1317,7 +1317,7 @@ const bZut=x=>[...Object.keys(x.w).map(bName),...Object.keys(x.m||{}),...x.z];
 const bDot=b=>BUCH[b].st[bOpen(b)].r.some(x=>!bSt(b)[x.k]&&bCan(x));
 const bWort=b=>b==='kb'?['Rezept','Selbst kochen','gekocht']:['Anwendung','Selbst zubereiten','gelernt'];
 // Der Teller wird schöner, je öfter man das Gericht kocht: Stufe 1 bis 4x, dann ab 5, 10, 15 und 20x (Stufe 2 ist das Grundbild)
-const TELLER_FEHLT=['sauerteig_s1','sauerteig_s5'];
+const TELLER_FEHLT=[];
 const teller=x=>{const n=bRec('kb',x.k)===x&&bSt('kb')[x.k]?bOft('kb',x.k):0,t=n<5?1:n<10?2:n<15?3:n<20?4:5,b=`${x.img}_s${t}`;return !n||t===2||TELLER_FEHLT.includes(b)?x.img:b};
 const buImg=x=>`<img class="wbi" src="img/motive/${teller(x)}.webp" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
 // Merksätze und Fragen zum Selbstprüfen (nur bei Einträgen, die welche haben)
@@ -5255,7 +5255,7 @@ const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
 const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
 // Zu diesem Schritt gibt es (noch) kein passendes Bild
-const SCHRITT_FEHLT=['hobel_2','hobel_3','hobel_4','bi_tuch_4','bi_tuch_5','loeffel_2','knoedel_3'];
+const SCHRITT_FEHLT=[];
 const schrittBild=(k,i,ersatz)=>i<0||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;

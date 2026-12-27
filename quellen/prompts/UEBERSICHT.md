@@ -474,4 +474,4 @@ Von Heiko freigegeben, bestellt: batch_6b30a34ddaec81908d38627ee883dbf2.
 Serie 400-403 abgeholt und eingebaut (27.12.). Ohne Bild wegen Fehlern: werk_hobel_2-4, werk_bi_tuch_4-5, werk_loeffel_2, werk_knoedel_3, sauerteig_s1, sauerteig_s5. 403: batch_6b30a6c77328819089353a6063ab69b2 (30 Bauschritte).
 
 ## Serie 404 (27.12.2026): 9 fehlerhafte Bilder neu (Hobel 2-4, Wachstuch 4-5, Löffel 2, Knödel 3, Sauerteig s1/s5)
-Von Heiko freigegeben, bestellt: batch_6b30ccfccc008190a3fdeca0f00869e5.
+Von Heiko freigegeben, bestellt: batch_6b30ccfccc008190a3fdeca0f00869e5. Abgeholt und eingebaut (27.12., nach Paket R65).
