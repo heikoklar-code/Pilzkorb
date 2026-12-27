@@ -457,3 +457,6 @@ Auftrag batch_6b3068d2d3e48190a5f06375ceaff439 (nicht noch einmal bestellen).
 `ameise` neu mit dem heutigen Bild als Vorlage (Spieler-Hinweis). Von Heiko am 27.12. freigegeben. Sammelauftrag über die API.
 Auftrag batch_6b3086ff205081909da7654060bc1aad (nicht noch einmal bestellen).
 Von Heiko am 27.12. abgenommen („Passt“). Neues Bild: `quellen/werkstatt/serie397/ameise.webp`, an den Einbau-Strang gegeben.
+
+## Serie 398 (27.12.2026): 6 Musterbilder schönere Teller (kraeuterquark, kartoffelsuppe, zwetschgenkuchen je _t2, _t3)
+Von Heiko freigegeben (Muster), bestellt: batch_6b309b2977308190b5245e1f84c0f89f. Erst ansehen lassen, dann über die übrigen 57 Gerichte entscheiden.
