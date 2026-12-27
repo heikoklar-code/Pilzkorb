@@ -475,3 +475,8 @@ Serie 400-403 abgeholt und eingebaut (27.12.). Ohne Bild wegen Fehlern: werk_hob
 
 ## Serie 404 (27.12.2026): 9 fehlerhafte Bilder neu (Hobel 2-4, Wachstuch 4-5, Löffel 2, Knödel 3, Sauerteig s1/s5)
 Von Heiko freigegeben, bestellt: batch_6b30ccfccc008190a3fdeca0f00869e5. Abgeholt und eingebaut (27.12., nach Paket R65).
+
+
+## Serie 405 (27.12.2026): Naturkunde, nk_pfifferling_3 neu (Echter gegen Falschen Pfifferling)
+Unterschied war nicht zu erkennen (Heiko). Von Heiko am 27.12. freigegeben („ja“, etwa 0,4 Cent).
+Auftrag batch_6b31057966d48190b3da9904f926b273 (nicht noch einmal bestellen).
