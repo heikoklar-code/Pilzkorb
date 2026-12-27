@@ -215,3 +215,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R64 (27.12.): gebaut aus Commit dd86918 gegen R63 (90a0c77; auf wissenshof.de lief R63). Nächstes Paket gegen diesen Commit, sobald R64 läuft.
 
 - Paket R65 (27.12.): gebaut aus Commit 46efa9d gegen R64 (dd86918; auf wissenshof.de lief R64). Nächstes Paket gegen diesen Commit, sobald R65 läuft.
+- 27.12.: Heilkunde Stufe 7 (Bonbons) ins Spiel eingebaut (quellen/buecher/bonbons.py); noch in keinem Paket.
