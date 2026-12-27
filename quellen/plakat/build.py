@@ -74,7 +74,7 @@ node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und 
 # Spalte B: Küche und Heilkunde
 node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Buchstufen, je 12 Gerichte: Erste Handgriffe, Kochen und Dünsten, Pfanne, Backen, Fisch und Fleisch. <b>10 öffnen die nächste.</b>')
 node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20. Wünsche passen zum Monat.')
-node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 5 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben und Tinkturen. 10 von 12 öffnen die nächste.')
+node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 6 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben und Tinkturen, Säfte. 10 öffnen die nächste.')
 node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorratskammer', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
 
 # Spalte C: Nachbarn
@@ -174,7 +174,7 @@ panel(1564, 380, 'Selbst essen hilft',
 panel(1962, 398, 'Ruf, Quiz, Abzeichen',
       '<p class="sm"><b>Ruf:</b> Waldneuling, Sammelprofi 80, Waldkenner 200, Pilzexperte 400, Meister 700, Waldlegende 1100 Punkte.</p>'
       '<p class="sm"><b>Quiz:</b> Wald-Quiz, Verwechslungen, Vogelstimmen. <b>Sicher im Ohr:</b> ab 5 Stimmen Gartenhelfer.</p>'
-      '<p class="sm"><b>Abzeichen:</b> Fernglas, Naturschützer, Schmetterlingsfreund.</p>')
+      '<p class="sm"><b>Abzeichen:</b> Fernglas, Naturschützer, Schmetterlingsfreund. <b>Übersicht:</b> 🏆 oben neben den Talern.</p>')
 
 # ---------- Seite ----------
 svg = f'<svg class="arrows" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
