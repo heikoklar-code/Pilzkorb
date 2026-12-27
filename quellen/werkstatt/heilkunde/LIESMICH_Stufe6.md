@@ -3,7 +3,9 @@
 **Fertig:** Grundtechnik am Anfang (`saftgrund`) und 12 Säfte: Texte, Merksätze, Fragen, 13 Durchspiel-Seiten.
 **Bilder:** alle da (Serie 386 und 389, in `img/motive/` als `hk6_*`), jedes angesehen, Etiketten selbst beschriftet.
 Reihenfolge: saftgrund, holunder, sanddorn, schlehe, johannis, heidelsaft, quitte, nesselsaft, loewensaft, wegsaft, birke, krautsaft, kartoffel.
-Nichts in index.html. Heiko hat die Texte noch nicht geprüft.
+**Stand 27.12.:** Heiko hat „Einbauen“ geschrieben.
+
+**Einbauen:** wie Stufe 5 (`LIESMICH.md`): `stufe6.py` mit `EINLEITUNG` als Stufe 6 "Säfte" an die Heilkunde, Merksätze und Fragen aus `lernen6.py`, Durchspiel-Seiten `muster/anwendungen/<Schlüssel>.json` (`saftgrund` zuerst).
 
 **Ändern:** nur `quelle6/daten6.py` und `quelle6/fragen6.py`, dann `python3 -B quellen/werkstatt/heilkunde/quelle6/schreib6.py`.
 Ansehen: `python3 -B quellen/werkstatt/heilkunde/muster/bauen.py SCHLÜSSEL ZIEL.html`.
