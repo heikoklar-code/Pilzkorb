@@ -41,3 +41,8 @@ Das Skript bricht ab, wenn der eingebaute Block verändert wurde. Alte Spielstä
 - LWG, Veredelungstechniken: https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3102-veredlungstechniken.pdf
 - LGL Bayern, Patulin (Schimmelgift in faulem Obst): https://www.lgl.bayern.de/lebensmittel/chemie/schimmelpilzgifte/patulin/
 - Heckenschnitt, Schlehe, Holunder, Hagebutte: wie im Wissensbuch (dort geprüft)
+
+## Fassung 3 (27.12.): Bilder und Hintergründe
+Einsetzen: `python3 -I quellen/werkstatt/obst/einbauen3.py index.html` (setzt Fassung 2 voraus).
+Bringt die gemalte Obstwiese/Hecke je Jahreszeit als Hintergrund und die Bilder `img/motive/ob_*.webp` (Serie 409, ins Paket mitnehmen).
+Getestet bei 760x340 und 844x390 ohne Fehler. Bei `ob_hagebutte` wurden die mitgemalten Blüten wegretuschiert.
