@@ -31,14 +31,14 @@ Quellen: waldwissen.net „Eine feine Gesellschaft“ (Fichte und Birke als Part
 1. Der **Kaiserling** sieht ähnlich aus und ist essbar, kommt aber vor allem in **Südeuropa** vor. Er hat **gelbe Lamellen**, einen gelben Stiel und eine große, lose **weiße Scheide**. Bei uns ist er selten und **streng geschützt**.
    - Frage: Woran erkennt man den Kaiserling?
    - ✔ an gelben Lamellen und gelbem Stiel · ✘ an weißen Lamellen und weißem Stiel · ✘ an blauen Röhren
-2. Der **Pantherpilz** ist braun mit weißen Flocken und noch **giftiger** als der Fliegenpilz. Er sieht dem essbaren **Perlpilz** zum Verwechseln ähnlich. Anfänger lassen beide stehen.
-   - Frage: Was tun Anfänger mit braunen Pilzen mit weißen Flocken?
-   - ✔ stehen lassen, es könnte der giftige Pantherpilz sein · ✘ sammeln, sie sind alle essbar · ✘ nur die großen nehmen
-3. Fliegenpilz, Pantherpilz und Knollenblätterpilz sind **Wulstlinge**: weiße Lamellen, Ring und Knolle am Fuß. Diese Gruppe enthält die gefährlichsten Giftpilze. Ein Pilz mit **weißen Lamellen und Knolle** kommt nie zu den Speisepilzen.
+2. Der essbare **Perlpilz** bleibt oft aus Unkenntnis stehen. Er **rötet** an Fraßstellen, seine Manschette ist oben **gerieft**, die Knolle geht **ohne Rand und ohne Scheide** in den Stiel über. Der giftige **Pantherpilz** rötet nie und hat einen **scharfen Knollenrand**. Mehr steht beim **Perlpilz**.
+   - Frage: Woran unterscheidest du Perlpilz und Pantherpilz sicher?
+   - ✔ Nur der Perlpilz rötet, und seine Manschette ist gerieft. · ✘ Nur der Perlpilz steckt unten in einer weiten häutigen Scheide wie in einem Sack. · ✘ nur an der Größe
+3. Fliegenpilz, Pantherpilz und Knollenblätterpilz sind **Wulstlinge**: weiße Lamellen, Ring und Knolle am Fuß. Zu dieser Gruppe gehören die gefährlichsten Giftpilze. Ein Pilz mit **weißen Lamellen und Knolle** kommt bei Anfängern **nie in den Korb**.
    - Frage: Was haben Fliegenpilz und Knollenblätterpilz gemeinsam?
    - ✔ weiße Lamellen und eine Knolle am Fuß · ✘ blaue Röhren · ✘ Leisten wie der Pfifferling
    
-Quellen: selbst.de „Giftiger Fliegenpilz“ (Kaiserling: gelbe Lamellen und Stiel); Bund Naturschutz Dingolfing-Landau, Liste nach DGfM (Kaiserling geschützt); DocCheck Flexikon „Pantherpilz“; heidelberg24 „Pilzexperte warnt“ (Perlpilz und Pantherpilz); Landkreis Zwickau „Wulstlinge“.
+Quellen: selbst.de „Giftiger Fliegenpilz“ (Kaiserling: gelbe Lamellen und Stiel); Bund Naturschutz Dingolfing-Landau, Liste nach DGfM (Kaiserling geschützt); DocCheck Flexikon „Pantherpilz“; heidelberg24 „Pilzexperte warnt“ (Perlpilz und Pantherpilz); quellen/wissen/perlpilz.md (Röten, geriefte Manschette, Knolle ohne Rand); Landkreis Zwickau „Wulstlinge“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Wie der Steinpilz ist er ein **Baumpartner**: Er hilft **Birken** und Nadelbäumen, Wasser und Nährstoffe aufzunehmen, und bekommt dafür Zucker.
