@@ -466,4 +466,7 @@ Von Heiko freigegeben, bestellt: batch_6b309f408d108190becad02f91922421.
 
 ## Serie 400/401 (27.12.2026): fehlende Werkbank-Bilder (Heiko: „Alle, mit Bienen“, 94 Bilder)
 400: 16 Einzelbilder, batch_6b30a3222edc8190b6b54142ad21684c. 401: 48 Bauschritte mit Vorlage (Hobel, Regal, 6 Bienenpläne), batch_6b30a324d40c8190a42af2bb6e82f3ad.
-402 (folgt nach 400): 30 Bauschritte für Knödelhalter, Nesselschnur, Kochlöffel, Trockenmauer, Sonnenwachsschmelzer, mit den 400er Bildern als Vorlage.
+403 (folgt nach 400): 30 Bauschritte für Knödelhalter, Nesselschnur, Kochlöffel, Trockenmauer, Sonnenwachsschmelzer, mit den 400er Bildern als Vorlage.
+
+## Serie 402 (27.12.2026): Teller in 5 Stufen für die übrigen 57 Gerichte (228) und zwetschgenkuchen_s3 neu
+Von Heiko freigegeben, bestellt: batch_6b30a34ddaec81908d38627ee883dbf2.
