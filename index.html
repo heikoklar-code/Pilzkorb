@@ -1773,13 +1773,20 @@ const obstKrankNeu=()=>{const S0=obstSt();if(S0.km===st.lvl)return;S0.km=st.lvl;
  const L=[];S0.b.forEach(b=>{if(b&&!b.k&&st.lvl-b.m>=2)Object.keys(OKRANK).forEach(k=>{const K=OKRANK[k];if(K.b.includes(b.a)&&K.m.includes(mon())&&!(k==='spanner'&&!obstSeit(b.ring,8)))L.push([b,k])})});
  if(L.length&&R()<.4){const [b,k]=rnd(L);b.k=k}save()};
 let oFrage=null,oPlatz=-1,oTeil=0;
-const obstZu={btn:'Zum Garten',zu:()=>gartenZeig(),bg:'garten_eigen'};
-const obstBack={btn:'Zurück',zu:()=>obstZeig(),bg:'garten_eigen'};
+const obstZ=(html,bild,o)=>{zeig(html,bild,o);$('fundP').style.backgroundImage=`url(img/${SCN[sea()]}/${oTeil?'hecke':'obstwiese'}.jpg)`};
+// Bilder: Namen mit "ob_" sind Obstbilder, alles andere wie bisher
+const obBild=x=>x.startsWith('ob_')?`<div class="nbIc" aria-hidden="true"><img src="img/motive/${x}.webp" alt=""></div>`:nbBild(x);
+const OBIMG={hage:'ob_hagebutte'},obName=a=>OBIMG[a]||'ob_'+a;
+const obMini=b=>`<img class="obK" src="img/motive/${st.lvl-b.m<3?'ob_jungbaum':obName(b.a)}.webp" alt="">`;
+// Auf welcher Art das Krankheitsbild aufgenommen ist
+const OKBILD={feuerbrand:['birne','an der Birne'],schorf:['apfel','am Apfel'],mehltau:['apfel','am Apfel'],spitzen:['sauerkirsche','an der Sauerkirsche'],faeule:['apfel','am Apfel'],krebs:['apfel','am Apfel'],rost:['birne','an der Birne'],wickler:['apfel','am Apfel'],spanner:['apfel','am Apfel'],fliege:['kirsche','an der Süßkirsche'],bohrer:['hasel','an der Hasel']};
+const obstZu={btn:'Zum Garten',zu:()=>gartenZeig()};
+const obstBack={btn:'Zurück',zu:()=>obstZeig()};
 const obstKnopf=(a,t,alt=1)=>`<button class="go${alt?' alt':''}" type="button" data-o="${a}">${t}</button>`;
 // Frage stellen: die erste Antwort ist richtig, angezeigt wird gemischt
 const obstFrage=(kopf,q,ant,fertig,bild='🧑‍🌾')=>{const o=shuffle(ant.map((t,j)=>[t,j===0]));oFrage={o,richtig:ant[0],fertig};
- zeig(`${kopf?kopf+'<br>':''}${q}<style>.obstF>*{font-size:13px!important;min-height:30px!important;padding:2px 10px!important;line-height:1.2}</style><div class="nbG obstF">${o.map(([t],j)=>`<button class="go alt" type="button" data-oq="${j}">${t}</button>`).join('')}</div>`,nbBild(bild),obstBack)};
-const obstSagen=(t,bild='🌳')=>{save();hud();zeig(t,nbBild(bild),obstBack)};
+ obstZ(`${kopf?kopf+'<br>':''}${q}<style>.obstF>*{font-size:13px!important;min-height:30px!important;padding:2px 10px!important;line-height:1.2}</style><div class="nbG obstF">${o.map(([t],j)=>`<button class="go alt" type="button" data-oq="${j}">${t}</button>`).join('')}</div>`,obBild(bild),obstBack)};
+const obstSagen=(t,bild='🌳')=>{save();hud();obstZ(t,obBild(bild),obstBack)};
 const obstLagerAnz=()=>Object.values(obstSt().lager).reduce((a,x)=>a+x,0);
 const obstFallBaum=()=>[7,8,9].includes(mon())&&obstSt().fm!==st.lvl&&obstSt().b.some(b=>b&&['apfel','birne','zwetschge'].includes(b.a)&&st.lvl-b.m>=OBST_WARTE&&obstZwei(b));
 const obstZeig=msg=>{if(nbHand().g<HANDN)return;const S0=obstSt(),m=mon();
@@ -1788,21 +1795,21 @@ const obstZeig=msg=>{if(nbHand().g<HANDN)return;const S0=obstSt(),m=mon();
  const feld=i=>{const b=S0.b[i];
    if(!b)return S0.gut>0&&OBST_PFLANZ.includes(m)?obstKnopf('platz:'+i,'＋ Pflanzen'):'<span class="beet leer">frei</span>';
    const O=OBST[b.a],p=obstPflege(b);
-   if(obstReif(b))return obstKnopf('ernte:'+i,`${O.ic} ${O.f} ernten`,0);
-   if(b.k)return obstKnopf('krank:'+i,`🔍 ${O.n}: nachsehen`,0);
-   if(p)return obstKnopf('pflege:'+i,`${O.ic} ${O.n}: ${p[1]}`);
+   if(obstReif(b))return obstKnopf('ernte:'+i,`${obMini(b)}${O.f} ernten`,0);
+   if(b.k)return obstKnopf('krank:'+i,`${obMini(b)}${O.n}: 🔍 nachsehen`,0);
+   if(p)return obstKnopf('pflege:'+i,`${obMini(b)}${O.n}: ${p[1]}`);
    const r=b.m+OBST_WARTE-st.lvl;
-   return `<span class="beet">${O.ic} ${O.n}: ${!obstZwei(b)?'braucht Partner':r>0?'wächst an':'trägt im '+MON[O.ernte[0]]}</span>`};
+   return `<span class="beet">${obMini(b)}${O.n}: ${!obstZwei(b)?'braucht Partner':r>0?'wächst an':'trägt im '+MON[O.ernte[0]]}</span>`};
  const tun=[obstKnopf('teil',oTeil?'🍎 Zur Wiese':'🌿 Zur Hecke')];
  if(obstFallBaum())tun.push(obstKnopf('fall','🍂 Fallobst',0));
  if([8,9,10].includes(m)&&['apfel','birne','quitte'].some(k=>frisch()[k]>0)||obstLagerAnz()||S0.saft)tun.push(obstKnopf('keller','🧺 Obstkeller'));
  if([11,0,1].includes(m)&&S0.rm!==st.lvl&&(obstAnz('apfel')||obstAnz('birne')))tun.push(obstKnopf('reiser','✂️ Reiser schneiden'));
  if(!S0.bienen&&[2,3,4].includes(m)&&S0.b.some(b=>b))tun.push(obstKnopf('bienen','🐝 Bienen holen'));
  const ids=oTeil?[8,9,10,11]:[0,1,2,3,4,5,6,7];
- zeig(`<b>${oTeil?'Deine Hecke':'Deine Obstwiese'} im ${MON[m]}.</b> Jungpflanzen: ${S0.gut}${S0.bienen?' · 🐝':''}${msg?`<br><i>${msg}</i>`:''}<style>.obstG>*{min-width:0!important;min-height:44px!important;box-sizing:border-box;font-size:12.5px!important;padding:3px 4px!important;line-height:1.25}.obstT>*{font-size:12.5px!important;min-height:32px!important;padding:1px 8px!important}</style><div class="nbG obstG" style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">${ids.map(feld).join('')}</div><div class="nbG obstT">${tun.join('')}</div>`+
-  (!OBST_PFLANZ.includes(m)?'<small>Gepflanzt wird im Herbst und im zeitigen Frühjahr.</small>':S0.gut<1?'<small>Neue Jungpflanzen bringt der Gärtner mit, wenn du ihm hilfst.</small>':''),nbBild(oTeil?'🌿':'🌳'),obstZu)};
+ obstZ(`<b>${oTeil?'Deine Hecke':'Deine Obstwiese'} im ${MON[m]}.</b> Jungpflanzen: ${S0.gut}${S0.bienen?' · 🐝':''}${msg?`<br><i>${msg}</i>`:''}<style>#fundP .celeImg:has(.obWeg){display:none}#fundP .bubble:has(.obstG){padding-top:5px!important;padding-bottom:5px!important;margin-bottom:0!important}#fundP .nbG.obstG,#fundP .nbG.obstT{margin:4px 0!important}#fundP .card:has(.obWeg) .go[data-fund]{min-height:36px!important;padding-top:4px!important;padding-bottom:4px!important}.obstG>*{min-width:0!important;min-height:44px!important;box-sizing:border-box;font-size:12.5px!important;padding:3px 4px!important;line-height:1.25}.obK{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:3px}.obstT>*{font-size:12.5px!important;min-height:32px!important;padding:1px 8px!important}</style><div class="nbG obstG" style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">${ids.map(feld).join('')}</div><div class="nbG obstT">${tun.join('')}</div>`+
+  (!OBST_PFLANZ.includes(m)?'<small>Gepflanzt wird im Herbst und im zeitigen Frühjahr.</small>':S0.gut<1?'<small>Neue Jungpflanzen bringt der Gärtner mit, wenn du ihm hilfst.</small>':''),'<i class="obWeg"></i>',obstZu)};
 const obstWahl=i=>{oPlatz=i;const hecke=i>7,L=Object.keys(OBST).filter(k=>hecke?OBST[k].hecke:!OBST[k].hecke||OBST[k].auch);
- zeig(`<b>Was pflanzt du?</b><div class="nbG obstW">${L.map(k=>obstKnopf('pflanz:'+k,`${OBST[k].ic} ${OBST[k].n}${obstAnz(k)?' ('+obstAnz(k)+')':''}`)).join('')}</div><small>${hecke?'Eine Hecke mit heimischen Sträuchern füttert Vögel und Insekten. Von der Hasel pflanzt du am besten zwei.':'Apfel, Birne, Süßkirsche und Hasel tragen erst richtig, wenn eine zweite Sorte in der Nähe blüht. Pflanz davon immer zwei.'}</small>`,nbBild('🌱'),obstBack)};
+ obstZ(`<b>Was pflanzt du?</b><style>.obK{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:3px}</style><div class="nbG obstW">${L.map(k=>obstKnopf('pflanz:'+k,`<img class="obK" src="img/motive/${obName(k)}.webp" alt="">${OBST[k].n}${obstAnz(k)?' ('+obstAnz(k)+')':''}`)).join('')}</div><small>${hecke?'Eine Hecke mit heimischen Sträuchern füttert Vögel und Insekten. Von der Hasel pflanzt du am besten zwei.':'Apfel, Birne, Süßkirsche und Hasel tragen erst richtig, wenn eine zweite Sorte in der Nähe blüht. Pflanz davon immer zwei.'}</small>`,obBild('ob_jungbaum'),obstBack)};
 const obstPflanzen=k=>{const S0=obstSt();if(oPlatz<0||S0.b[oPlatz]||S0.gut<1||!OBST_PFLANZ.includes(mon())||!OBST[k])return;S0.gut--;S0.b[oPlatz]={a:k,m:st.lvl};oPlatz=-1;save();beep(440,.1);
  obstZeig(`${OBST[k].n} gepflanzt. ${OBST[k].hecke?'Gleich angießen und mit Laub mulchen.':'Der Knubbel unten am Stamm, die Veredelungsstelle, bleibt über der Erde. Gleich angießen!'}`)};
 const obstPflegen=i=>{const b=obstSt().b[i];if(!b)return;const p=obstPflege(b);if(!p)return;const O=OBST[b.a];let t;
@@ -1816,23 +1823,23 @@ const obstPflegen=i=>{const b=obstSt().b[i];if(!b)return;const p=obstPflege(b);i
  else{b.schnitt=st.lvl;b.pfl=1;st.reisig=(st.reisig||0)+2;t=O.hecke?'Du nimmst alte Triebe bodennah heraus, damit junge nachkommen. Geschnitten wird nur von Oktober bis Februar, dann brütet kein Vogel darin. <b>+2 Reisig</b>.':b.a==='walnuss'?'Die Walnuss schneidet man wenig und im Sommer, dann blutet sie kaum. <b>+2 Reisig</b>.':'Du nimmst heraus, was nach innen wächst oder sich kreuzt, damit Licht und Luft in die Krone kommen. <b>+2 Reisig</b>.';
   if(b.a==='hasel'){st.ruten=(st.ruten||0)+3;t=t.replace('<b>+2 Reisig</b>','<b>+2 Reisig und +3 Haselruten</b>')}}
  save();beep(330,.1);obstZeig(t)};
-const obstKrank=i=>{const b=obstSt().b[i];if(!b||!b.k)return;const K=OKRANK[b.k],andere=shuffle(Object.keys(OKRANK).filter(k=>k!==b.k&&OKRANK[k].b.includes(b.a)).concat(shuffle(Object.keys(OKRANK).filter(k=>k!==b.k&&!OKRANK[k].b.includes(b.a))))).slice(0,2);
- obstFrage(`<b>${OBST[b.a].n}:</b> ${K.z}`,'Was ist das?',[K.n,...andere.map(k=>OKRANK[k].n)],(ok)=>{
-  if(!ok){beep(260,.25,'square',200);return obstSagen('„Schau noch einmal genau hin.“ Der Baum wartet auf der Wiese.','🧑‍🌾')}
+const obstKrank=i=>{const b=obstSt().b[i];if(!b||!b.k)return;const K=OKRANK[b.k],bk='ob_k_'+b.k,wo=OKBILD[b.k][0]===b.a?'':` <small>(Das Bild zeigt es ${OKBILD[b.k][1]}.)</small>`,andere=shuffle(Object.keys(OKRANK).filter(k=>k!==b.k&&OKRANK[k].b.includes(b.a)).concat(shuffle(Object.keys(OKRANK).filter(k=>k!==b.k&&!OKRANK[k].b.includes(b.a))))).slice(0,2);
+ obstFrage(`<b>${OBST[b.a].n}:</b> ${K.z}${wo}`,'Was ist das?',[K.n,...andere.map(k=>OKRANK[k].n)],(ok)=>{
+  if(!ok){beep(260,.25,'square',200);return obstSagen('„Schau noch einmal genau hin.“ Der Baum wartet auf der Wiese.',bk)}
   obstFrage(`<b>Richtig, ${K.n}.</b>`,'Was tust du?',K.t,(gut,richtig)=>{delete b.k;
    if(gut){b.pfl=1;st.know+=3;tune([880,1100,1320]);obstSagen('<b>Gut gemacht, +3 Wissen.</b> Der Baum erholt sich.','🧑‍🌾')}
-   else{b.schaden=1;beep(260,.25,'square',200);obstSagen(`„Besser so: <b>${richtig}</b>.“ Diesmal trägt der Baum etwas weniger.`,'🧑‍🌾')}})})};
+   else{b.schaden=1;beep(260,.25,'square',200);obstSagen(`„Besser so: <b>${richtig}</b>.“ Diesmal trägt der Baum etwas weniger.`,'🧑‍🌾')}},bk)},bk)};
 const obstErnten=i=>{const S0=obstSt(),b=S0.b[i];if(!b||!obstReif(b))return;const O=OBST[b.a],alt=st.lvl-b.m;
  const n=Math.max(1,Math.min(6,2+(b.pfl?1:0)+(alt>=24?1:0)+(alt>=36?1:0)+(S0.bienen&&!O.wind?1:0)+(ktObst()&&!O.wind?1:0)+(b.v?1:0)-(b.k||b.schaden?1:0)));
  b.ernte=st.lvl;b.pfl=0;delete b.k;delete b.schaden;st.score+=3;if(O.vorrat)st.vorrat[O.vorrat]=(st.vorrat[O.vorrat]||0)+n;else frisch()[O.frisch]+=n;save();hud();tune([523,659,784]);
  obstFrage(`${O.ic} <b>${n} × ${O.f} geerntet, +3 Punkte.</b>`,`Der Gärtner fragt: „${O.q[0]}“`,O.q[1],(ok,richtig)=>{if(ok){st.know+=2;tune([880,1100,1320])}else beep(260,.25,'square',200);
-  obstSagen(ok?'<b>Richtig, +2 Wissen.</b>':`„Nicht ganz. Merk dir: <b>${richtig}</b>.“`,'🧑‍🌾')})};
+  obstSagen(ok?'<b>Richtig, +2 Wissen.</b>':`„Nicht ganz. Merk dir: <b>${richtig}</b>.“`,'🧑‍🌾')},obName(b.a))};
 // Fallobst
 const obstFall=()=>{if(!obstFallBaum())return;const S0=obstSt();
  obstFrage('<b>Unter den Bäumen liegt Fallobst.</b> Manches ist nur angestoßen, manches faul.','Wohin mit den faulen?',
   ['Ganz wegwerfen, nicht in Saft oder Mus','Die faule Stelle mitpressen, das merkt man nicht','Liegen lassen, das düngt'],(ok,richtig)=>{
   if(ok){st.know+=1;tune([880,1100])}else beep(260,.25,'square',200);S0.fm=st.lvl;save();hud();
-  zeig(`${ok?'<b>Richtig, +1 Wissen.</b>':`Merk dir: <b>${richtig}</b>.`} Die angestoßenen verarbeitest du heute noch.<div class="nbG">${obstKnopf('mus','🔪 Zurechtschneiden (+3 Äpfel)',0)}${obstKnopf('saft','🧃 Saft pressen (+1 Flasche)',0)}</div>`,nbBild('🍂'),obstBack);S0.fallDa=1})};
+  obstZ(`${ok?'<b>Richtig, +1 Wissen.</b>':`Merk dir: <b>${richtig}</b>.`} Die angestoßenen verarbeitest du heute noch.<div class="nbG">${obstKnopf('mus','🔪 Zurechtschneiden (+3 Äpfel)',0)}${obstKnopf('saft','🧃 Saft pressen (+1 Flasche)',0)}</div>`,nbBild('🍂'),obstBack);S0.fallDa=1})};
 const obstVerwerten=was=>{const S0=obstSt();if(!S0.fallDa)return;S0.fallDa=0;beep(440,.1);
  if(was==='mus'){frisch().apfel+=3;save();obstZeig('Du schneidest die braunen Stellen weg. 3 Äpfel für Küche und Vorrat.')}
  else{S0.saft=(S0.saft||0)+1;save();obstZeig('Eine Flasche Saft. Du findest sie im Obstkeller.')}};
@@ -1846,12 +1853,12 @@ const obstKeller=msg=>{const S0=obstSt(),m=mon(),F=frisch(),L=S0.lager;
  if(obstLagerAnz()&&S0.dm!==st.lvl)T.push(obstKnopf('durch','👀 Durchsehen',0));
  if(obstLagerAnz())T.push(obstKnopf('raus','📤 Alles holen'));
  if(S0.saft)T.push(obstKnopf('verk','💰 1 Flasche Saft verkaufen (6 Taler)'));
- zeig(`<b>Dein Obstkeller.</b> Im Lager: ${was}. Saft: ${S0.saft||0}${msg?`<br><i>${msg}</i>`:''}<div class="nbG">${T.join('')}</div><small>Von Dezember bis April bringt Lagerobst beim Herausholen Punkte extra.</small>`,nbBild('🧺'),obstBack)};
+ obstZ(`<b>Dein Obstkeller.</b> Im Lager: ${was}. Saft: ${S0.saft||0}${msg?`<br><i>${msg}</i>`:''}<div class="nbG">${T.join('')}</div><small>Von Dezember bis April bringt Lagerobst beim Herausholen Punkte extra.</small>`,obBild('ob_keller'),obstBack)};
 const obstEin=()=>{obstFrage('<b>Einlagern.</b>','Welche Früchte kommen ins Lager?',['Nur heile, trockene, mit Stiel','Auch angestoßene, die reifen nach','Alle frisch gewaschen und noch nass'],(ok,r1)=>{
   if(!ok){beep(260,.25,'square',200);return obstKeller(`Merk dir: ${r1}. Versuch es noch einmal.`)}
   obstFrage('<b>Richtig.</b>','Wohin damit?',['Kühl und luftig, nicht neben die Kartoffeln','Warm neben den Ofen','Dicht an dicht mit den Kartoffeln in dieselbe Kiste'],(gut,r2)=>{
    if(!gut){beep(260,.25,'square',200);return obstKeller(`Merk dir: ${r2}. Versuch es noch einmal.`)}
-   const S0=obstSt(),F=frisch();['apfel','birne','quitte'].forEach(k=>{if(F[k]>0){S0.lager[k]=(S0.lager[k]||0)+F[k];F[k]=0}});S0.lm=S0.dm=st.lvl;st.know+=1;save();hud();tune([880,1100]);obstKeller('Eingelagert, +1 Wissen.')},'🧺')},'🧺')};
+   const S0=obstSt(),F=frisch();['apfel','birne','quitte'].forEach(k=>{if(F[k]>0){S0.lager[k]=(S0.lager[k]||0)+F[k];F[k]=0}});S0.lm=S0.dm=st.lvl;st.know+=1;save();hud();tune([880,1100]);obstKeller('Eingelagert, +1 Wissen.')},'ob_keller')},'ob_keller')};
 const obstDurch=()=>{const S0=obstSt();if(S0.dm===st.lvl)return;S0.dm=S0.lm=st.lvl;const L=Object.keys(S0.lager).filter(k=>S0.lager[k]>0);let t='Alles noch heil.';
  if(L.length&&R()<.4){const k=rnd(L);S0.lager[k]--;t=`Du sortierst eine faule Frucht aus (${OBST[k].n}), bevor sie die anderen ansteckt.`}st.score+=1;save();hud();obstKeller(t+' +1 Punkt.')};
 const obstRaus=()=>{const S0=obstSt(),F=frisch(),n=obstLagerAnz();if(!n)return;Object.keys(S0.lager).forEach(k=>{F[k]+=S0.lager[k];S0.lager[k]=0});
