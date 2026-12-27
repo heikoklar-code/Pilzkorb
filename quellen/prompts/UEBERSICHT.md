@@ -489,3 +489,7 @@ Auftrag batch_6b3107e246d4819087ff40842b1c73b0 (nicht noch einmal bestellen).
 ## Serie 407 (27.12.2026): Naturkunde Stufe 7, Gruppe 5, ein Bild je Stufe (56)
 Von Heiko am 27.12. freigegeben („ja“, 56 Bilder, etwa 25 US-Cent).
 Auftrag batch_6b310a88c5e48190886994f24d004978 (nicht noch einmal bestellen).
+
+## Serie 408 (27.12.2026): Naturkunde Stufe 7, Gruppe 5, 10 Stufenbilder neu
+Von Heiko am 27.12. freigegeben (per Karte, etwa 4 US-Cent).
+Auftrag batch_6b3117c001b081909d46a29af8019d42 (nicht noch einmal bestellen).
