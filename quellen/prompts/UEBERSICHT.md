@@ -447,3 +447,8 @@ Auftrag batch_6b2ff46bbef88190a66ee668408663d7 (nicht noch einmal bestellen).
 
 ## Serie 394 (27.12.2026): Heilkunde Stufe 7, 16 Bilder neu
 Bereitlege-Bilder, Anis-Fenchel-Sud, dunkler Zucker für Malz. Keine Artbilder. Von Heiko am 27.12. freigegeben („16 neu ja“). Auftrag batch_6b30684cae4c8190b782a6e02cd69f5a (nicht noch einmal bestellen).
+
+
+## Serie 396 (27.12.2026): 5 neue Bilder für Naturkunde Etappe 1
+ersetzt aus Serie 392: nk_steinpilz_3, nk_steinpilz_7, nk_maronenroehrling_3, nk_maronenroehrling_5, nk_knollenblaetterpilz_7. Von Heiko am 27.12. freigegeben („Ja“, rund 2 Cent). Sammelauftrag über die API.
+Auftrag batch_6b3068d2d3e48190a5f06375ceaff439 (nicht noch einmal bestellen).
