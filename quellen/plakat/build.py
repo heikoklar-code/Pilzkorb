@@ -72,7 +72,7 @@ node(40, 826, 370, 148, 'fisch_forelle', f'{pin(2)} Angeln am Bach', 'Stufe 1', 
 node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und Federn. Kompost: Würmer und Erde für die Beete. Jeden Monat einmal.', 'start')
 
 # Spalte B: Küche und Heilkunde
-node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Buchstufen, je 12 Gerichte: Erste Handgriffe, Kochen und Dünsten, Pfanne, Backen, Fisch und Fleisch. <b>10 öffnen die nächste.</b>')
+node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Stufen, je 12 Gerichte. <b>10 öffnen die nächste.</b> Auch „Selbst kochen“.')
 node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20. Wünsche passen zum Monat.')
 node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 6 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben und Tinkturen, Säfte. 10 öffnen die nächste.')
 node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorratskammer', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
