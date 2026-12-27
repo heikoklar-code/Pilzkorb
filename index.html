@@ -1330,7 +1330,7 @@ const buchHtml=b=>{const B=BUCH[b],W=bWort(b);
     if(x.nur_lesen)return `<div class="wbb">${top}<p class="wqr">Deine Oma: „${x.o}“</p>${x.t.map(a=>`<p>${a}</p>`).join('')}<div class="bsteps">${x.bilder.map(n=>`<img src="img/motive/${n}.webp" alt="" loading="lazy">`).join('')}</div>${lernBlock(x)}</div>`;
     const ok=bCan(x);
     return `<div class="wbb">${top}<p class="wqr">Deine Oma: „${x.o}“</p>${x.t?x.t.map(a=>`<p>${a}</p>`).join(''):''}${x.bilder?`<div class="bsteps">${x.bilder.map(n=>`<img src="img/motive/${n}.webp" alt="" loading="lazy">`).join('')}</div>`:''}<b>Das brauchst du</b><ul class="wiss">${Object.entries(x.w).map(([k,c])=>`<li>${c} × ${bName(k)} <span class="hn">(aus dem Wald, du hast ${bHave(k)})</span>${bHave(k)<c?` <button class="go alt" type="button" data-bk="${k}" ${(st.taler||0)<bCost(k)?'disabled':''}>1 kaufen: ${bCost(k)} Taler</button>`:''}</li>`).join('')}${Object.entries(x.m||{}).map(([n,c])=>`<li>${n} <span class="hn">(vom Markt: ${c} Taler, du hast ${st.taler||0})</span></li>`).join('')}${x.z.map(t=>`<li>${t}</li>`).join('')}</ul>${x.b?`<div class="bsteps">${x.b.map(n=>`<img src="img/motive/${n}.webp" alt="" loading="lazy">`).join('')}<img src="img/motive/${x.img}.webp" alt="Fertig"></div>`:''}<b>So geht es</b><ol>${x.s.map(t=>`<li>${t}</li>`).join('')}</ol>`
-      +`<button class="go" type="button" data-bz="start" ${ok?'':'disabled'}>${x.mu?'Zuschauen und mitmachen':W[1]}</button><p class="hint">${ok?(x.mu?'Erst schaust du zu, dann machst du mit, und am Ende kannst du es aus dem Kopf.':'Präge dir Zutaten und Schritte ein. Danach machst du es aus dem Kopf.'):'Dir fehlt noch etwas. Sammle es im Wald oder kaufe es mit deinen Talern. Für Zutaten vom Markt brauchst du genug Taler.'}</p>${lernBlock(x)}</div>`}
+      +(x.mu&&bSt(b)[x.k]?`<p><b>${bOft(b,x.k)}× gelungen.</b></p><button class="go" type="button" data-bz="selbst" ${ok?'':'disabled'}>${b==='kb'?'Selbst kochen':'Selbst machen'}</button> `:'')+`<button class="go${x.mu&&bSt(b)[x.k]?' alt':''}" type="button" data-bz="start" ${ok?'':'disabled'}>${x.mu?'Zuschauen und mitmachen':W[1]}</button><p class="hint">${ok?(x.mu&&bSt(b)[x.k]?'Du kennst es schon: Du kannst es gleich aus dem Kopf machen.':x.mu?'Erst schaust du zu, dann machst du mit, und am Ende kannst du es aus dem Kopf.':'Präge dir Zutaten und Schritte ein. Danach machst du es aus dem Kopf.'):'Dir fehlt noch etwas. Sammle es im Wald oder kaufe es mit deinen Talern. Für Zutaten vom Markt brauchst du genug Taler.'}</p>${lernBlock(x)}</div>`}
   const o=bOpen(b),n=bDone(b,o);
   return (b==='hk'?lagerHtml('hk'):boniHtml())+`<div class="lgrp wbl"><h3>${B.n} <span class="hn">Stufe ${o+1}: ${B.st[o].n}</span></h3><p>${n} von ${B.st[o].r.length} ${W[2]}. ${n<BN?`Mit ${BN} hast du die Stufe geschafft.`:'<b>Stufe geschafft!</b>'}</p><div class="bar"><i style="width:${Math.min(100,n/BN*100)}%"></i></div>`
    +`<p class="hint">${b==='kb'?'Lies ein Rezept, besorge die Zutaten aus dem Wald und koch es dann aus dem Kopf nach.':'So hat man es früher gemacht. Geht es dir schlecht oder wird es nicht besser, gehst du zum Arzt oder in die Apotheke, so halten wir es auch.'}</p>`
@@ -1887,9 +1887,11 @@ const gastHtml=()=>{const g=gastSt(),L=gastDa(),frei=L.filter(k=>!g.d.some(d=>d&
     return `<div class="gtisch"><div class="gg" aria-hidden="true"><img src="img/motive/${NBI[ic]}.webp" alt=""></div><div class="gi"><b>${n}</b>`+(d?`<span>Hat ${bRec('kb',d.k).n} gegessen und ${d.t} Taler dagelassen. ${d.k===g.w[i]?'Genau das Richtige!':'Danke, das war gut.'}</span>`:
       (w?`<span>Wünscht sich: <b>${w.n}</b>${frei.includes(g.w[i])?'':' (hast du gerade nicht)'}</span>`:'<span>Hat keinen besonderen Wunsch und nimmt gern, was du hast.</span>')+(frei.includes(g.w[i])?knopf(i,g.w[i]):'')+(andere.length?`<details><summary>${w?'Etwas anderes':'Etwas'} servieren</summary>${andere.map(k=>knopf(i,k,1)).join('')}</details>`:''))+
     `</div>${d||w?buImg(d?bRec('kb',d.k):w):''}</div>`}).join('')+'</div>'};
+// Wie oft etwas gelungen ist (vor der Zählung Gekochtes gilt als einmal)
+const bOft=(b,k)=>(st.oft||{})[b+':'+k]||(bSt(b)[k]?1:0);
 // Zutaten verbrauchen, Punkte und Wissen geben, Eintrag abhaken
 const buLohn=(b,k,err)=>{const x=bRec(b,k);Object.entries(x.w).forEach(([w,c])=>{if(HOFW[w]){frisch()[HOFW[w].f]-=c;return}for(let n=0;n<c;n++){const q=w==='pilz'?pilzKeys().sort((a,z)=>st.vorrat[z]-st.vorrat[a])[0]:w;st.vorrat[q]--}});st.taler=(st.taler||0)-bMarkt(x);
-  const o=bOpen(b),neu=!bSt(b)[k],hb=haltbar(b,k);if(hb){const L=lager();L[b+':'+k]=(L[b+':'+k]||0)+1}bSt(b)[k]=1;st.score+=neu?5:2;if(neu)st.know+=2;save();hud();tune([523,659,784,1046]);
+  const o=bOpen(b),neu=!bSt(b)[k],hb=haltbar(b,k);(st.oft=st.oft||{})[b+':'+k]=bOft(b,k)+1;if(hb){const L=lager();L[b+':'+k]=(L[b+':'+k]||0)+1}bSt(b)[k]=1;st.score+=neu?5:2;if(neu)st.know+=2;save();hud();tune([523,659,784,1046]);
   const fr=frischNutzen(x)+(b==='hk'&&st.hofbau&&st.hofbau.rahmen?(st.score+=hwM('rahmen')?3:2,` Sauber getrocknet: <b>+${hwM('rahmen')?3:2} Punkte</b>.`):'')+(b==='kb'&&st.hofbau&&st.hofbau.loeffel?(st.score+=1,' Mit deinem Löffel gerührt: <b>+1 Punkt</b>.'):'');if(fr){save();hud()}
   return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${fr}${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer. Du kannst es selbst essen oder in der Gaststube servieren.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
 const buchClick=e=>{const t=e.target;let b;
@@ -1900,6 +1902,7 @@ const buchClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-bl]'))){const [n,j]=b.dataset.bl.split(':').map(Number);if(bx.lk.p[n]==null){bx.lk.p[n]=j;if(j===0)tune([880,1100]);else beep(260,.25,'square',200);renderHut()}return true}
   if((b=t.closest('[data-bz]'))){const a=b.dataset.bz;
     if(a==='back'){bx=null;renderHut();bTop();return true}
+    if(a==='selbst'){if(bCan(x)&&x.mu)muOpen(bx.b,bx.k,true);return true}
     if(a==='start'){if(!bCan(x))return true;if(x.mu){muOpen(bx.b,bx.k);return true}bx={b:bx.b,k:bx.k,ph:'zut',opts:shuffle([...bZut(x),...x.f]),sel:{},err:0};renderHut();bTop();return true}
     if(a==='check'){const soll=new Set(bZut(x)),ok=bx.opts.every((q,i)=>!!bx.sel[i]===soll.has(q));
       if(ok){bx.ph='ord';bx.n=0;bx.msg='';bx.ord=shuffle(x.s.map((_,i)=>i));tune([880,1100])}else{bx.err++;const zu=bx.opts.filter((q,i)=>bx.sel[i]&&!soll.has(q)).length,feh=bx.opts.filter((q,i)=>!bx.sel[i]&&soll.has(q)).length;bx.msg=`Noch nicht ganz: ${zu?`${zu} zu viel`:''}${zu&&feh?', ':''}${feh?`${feh} fehlt noch`:''}.`;beep(260,.25,'square',200)}
@@ -3100,7 +3103,7 @@ let mu=null;
 const muImg=(k,was)=>mu.D.bilder[k]?`<img src="img/motive/${mu.D.bilder[k]}.webp" alt="${was}">`:'';
 const muBildtext=(b,t)=>`<div class="muzwei"><div class="mubild">${b}</div><div class="mutext">${t}</div></div>`;
 const muNeu=()=>{const D=mu.D,m=a=>shuffle([...a]);mu.z={fehler:0,sel:{},opts:m([...D.zutaten,...D.falsch]),ordnung:m(D.schritte.map((_,i)=>i)),merk:m(D.merkfrage.o.map((_,i)=>i)),n:0,ok:{},msg:'',lohn:''}};
-const muOpen=(b,k)=>{const x=bRec(b,k),D=x.mu;mu={b,k,D,s:0,seiten:['ziel','bereit',...D.schritte.map((_,i)=>'s'+i),...D.fragen.map((_,i)=>'m'+i),'zutaten','folge','merk','ende','echt']};
+const muOpen=(b,k,selbst)=>{const x=bRec(b,k),D=x.mu;mu={b,k,D,s:0,selbst,seiten:selbst?['zutaten','folge','merk','ende','echt']:['ziel','bereit',...D.schritte.map((_,i)=>'s'+i),...D.fragen.map((_,i)=>'m'+i),'zutaten','folge','merk','ende','echt']};
   muNeu();$('muC').innerHTML=`<header><h1>${D.name}</h1><span class="muOrt" id="muOrt"></span><button id="muAus" type="button" aria-label="Schließen">✕</button></header><div id="muInhalt"></div><footer><button id="muZurueck" type="button">← Zurück</button><button id="muWeiter" type="button" class="voll">Weiter →</button></footer><div id="muKarte"></div>`;
   $('muP').style.display='grid';muZeige()};
 const muZeige=()=>{const D=mu.D,z=mu.z,S_=D.schritte,N=S_.length,p=mu.seiten[mu.s];let h='',ort='',weiter=true,label='Weiter →';
@@ -3136,7 +3139,7 @@ $('muC').addEventListener('click',e=>{const h=e.target.closest('[data-hg]');if(h
  if(b.id==='muZurueck')return muGehe(mu.s-1);
  if(b.id==='muGriff'){const G=D.handgriff.bilder;$('muKarte').innerHTML=`<header><h1>Handgriff: ${D.handgriff.titel}</h1><button id="muGriffZu" type="button" class="voll">Zurück zur Anwendung</button></header><div class="mureihe" style="--n:${G.length}">${G.map(([k,t],i)=>`<figure><div class="mubild">${muImg(k,t)}</div><figcaption>${i+1}. ${t}</figcaption></figure>`).join('')}</div>`;$('muKarte').classList.add('auf');return}
  if(b.id==='muGriffZu'){$('muKarte').classList.remove('auf');return}
- if(b.id==='muNochmal'){muNeu();return muGehe(2)}
+ if(b.id==='muNochmal'){if(mu.selbst){muOpen(mu.b,mu.k);return muGehe(2)}muNeu();return muGehe(2)}
  if(d.m!==undefined){const o=D.fragen[+p.slice(1)].o[+d.m];if(z.ok[p])return;if(o.r){z.ok[p]=1;z.msg='Richtig.';tune([880])}else z.msg=o.n}
  else if(d.z!==undefined){if(z.ok[p])return;z.sel[d.z]=!z.sel[d.z]}
  else if(b.id==='muPruefen'){if(z.ok[p])return;const zu=z.opts.filter((t,i)=>z.sel[i]&&!D.zutaten.includes(t)).length,fehlt=z.opts.filter((t,i)=>!z.sel[i]&&D.zutaten.includes(t)).length;if(zu||fehlt){z.fehler++;z.msg=`Noch nicht ganz: ${zu} zu viel, ${fehlt} fehlt noch.`;beep(260,.25,'square',200)}else{z.ok[p]=1;z.msg='Alles richtig.';tune([880,1100])}}
