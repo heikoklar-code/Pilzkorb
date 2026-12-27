@@ -1370,19 +1370,19 @@ const essen=k=>{const L=lager(),id='kb:'+k;if(!(L[id]>0))return;L[id]--;const ar
   st.essen={k,art,s:kbStufe(k),u:st.lvl+(art==='weg'?3:1)+(hwM('loeffel')?1:0)};save();tune([523,659,784]);renderHut()};
 // ===== Nachbarschaftshilfe: Gärtner und Bäuerin =====
 const NB={g:{n:'Der Gärtner',ic:'🧑‍🌾',w:[
-  ['Mich hat eine Mücke gestochen, die Haut ist ganz gereizt. Hast du eine Salbe für mich?',['hk:wegsalbe']],
-  ['Vom Umgraben sind meine Hände ganz rau. Was hast du da?',['hk:ringelsalbe']],
-  ['Mich plagt seit gestern ein Husten. Hast du einen Saft?',['hk:zwiebelsirup','hk:thymiansirup'],'Wird der Husten nach einer Woche nicht besser oder bekommst du schlecht Luft: ab zum Arzt.'],
-  ['Zeit für eine Pause! Ein Butterbrot mit frischen Kräutern, das wäre was.',['kb:kbrot']],
-  ['Heute gibt es Nachtisch. Hast du etwas Süßes aus Waldbeeren?',['kb:kompott']],
-  ['Am Abend etwas Warmes aus der Kanne täte gut. Was hast du getrocknet und gemischt?',['hk:haustee']]]},
+  ['Mich hat eine Mücke gestochen, die Haut ist ganz gereizt. Hast du Spitzwegerichsalbe für mich?',['hk:wegsalbe']],
+  ['Vom Umgraben sind meine Hände ganz rau. Hast du Ringelblumensalbe für mich?',['hk:ringelsalbe']],
+  ['Mich plagt seit gestern ein Husten. Hast du Zwiebelsirup oder Thymiansirup?',['hk:zwiebelsirup','hk:thymiansirup'],'Wird der Husten nach einer Woche nicht besser oder bekommst du schlecht Luft: ab zum Arzt.'],
+  ['Zeit für eine Pause! Ein Kräuterbutterbrot, das wäre was.',['kb:kbrot']],
+  ['Heute gibt es Nachtisch. Hast du Waldbeeren-Kompott?',['kb:kompott']],
+  ['Am Abend eine Kanne Tee täte gut. Hast du deinen gemischten Haustee für mich?',['hk:haustee']]]},
  b:{n:'Die Bäuerin',ic:'👩‍🌾',w:[
-  ['Vom Melken sind meine Hände ganz rissig. Hast du etwas dafür?',['hk:ringelsalbe']],
-  ['Ich bin im Stall umgeknickt und habe mir den Knöchel verdreht. Die Haut ist heil. Was hilft da?',['hk:beinsalbe'],'Wird er dick oder kannst du nicht auftreten: ab zum Arzt.'],
-  ['Der Husten lässt mich nicht los. Hast du einen Saft?',['hk:thymiansirup','hk:zwiebelsirup'],'Wird der Husten nach einer Woche nicht besser oder bekommst du schlecht Luft: ab zum Arzt.'],
-  ['Nach der Stallarbeit brauche ich einen warmen Teller, gern mit Kartoffeln.',['kb:kartsuppe']],
-  ['Am Sonntag kommt Besuch. Ein Kuchen mit Zwetschgen wäre schön.',['kb:zwetschge']],
-  ['Am Abend etwas Warmes aus der Kanne täte gut. Was hast du getrocknet und gemischt?',['hk:haustee']]]}};
+  ['Vom Melken sind meine Hände ganz rissig. Hast du Ringelblumensalbe für mich?',['hk:ringelsalbe']],
+  ['Ich bin im Stall umgeknickt und habe mir den Knöchel verdreht. Die Haut ist heil. Hast du Beinwellsalbe?',['hk:beinsalbe'],'Wird er dick oder kannst du nicht auftreten: ab zum Arzt.'],
+  ['Der Husten lässt mich nicht los. Hast du Thymiansirup oder Zwiebelsirup?',['hk:thymiansirup','hk:zwiebelsirup'],'Wird der Husten nach einer Woche nicht besser oder bekommst du schlecht Luft: ab zum Arzt.'],
+  ['Nach der Stallarbeit hätte ich gern einen Teller Kartoffelsuppe mit Kräutern.',['kb:kartsuppe']],
+  ['Am Sonntag kommt Besuch. Ein Zwetschgenkuchen wäre schön.',['kb:zwetschge']],
+  ['Am Abend eine Kanne Tee täte gut. Hast du deinen gemischten Haustee für mich?',['hk:haustee']]]}};
 const HANDN=5;
 const nbHand=()=>st.hand=st.hand||{g:0,b:0};
 // Ein Wunsch kommt nur, wenn man das Passende im Koch- oder Heilkundebuch schon zubereiten kann oder vorrätig hat
