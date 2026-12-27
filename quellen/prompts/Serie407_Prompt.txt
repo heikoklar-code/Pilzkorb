@@ -1,0 +1,65 @@
+Erstelle 56 einzelne Bilder für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: naturgetreu wie in einem guten Bestimmungsbuch, fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, eine Szene pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Pfeile, ohne Rahmen. Die Szene soll das Bild gut ausfüllen. Alle Arten so, wie sie in Deutschland vorkommen.
+
+1. nk_speierling_1.png: Ein Zweig des Speierlings (Sorbus domestica) mit gefiederten Blättern aus vielen schmalen, gesägten Blättchen und mehreren 2 bis 3 cm großen, gelbroten, birnenförmigen Früchten
+2. nk_speierling_2.png: Ein freistehender alter Speierling mit breiter Krone auf einer sonnigen Wiese mit hellen Kalksteinen, kleine gelbrote Früchte im Laub
+3. nk_speierling_3.png: Nahansicht zweier Zweigspitzen nebeneinander mit je einer Winterknospe ohne Laub: links eine grünbraune, völlig kahle, klebrig glänzende Knospe, rechts eine dunkle, dicht graufilzig behaarte Knospe
+4. nk_speierling_4.png: Ein junger Speierling-Baum mit gefiederten Blättern, rundum geschützt von einem Drahtkorb mit Holzpfählen, auf einer Lichtung am Waldrand
+5. nk_speierling_5.png: Ein Holzbrett mit weichen, braun gewordenen reifen Speierlingen, daneben ein Glas mit hellbraunem Fruchtmus und ein Holzlöffel
+6. nk_speierling_6.png: Ein alter Klostergarten: eine niedrige Steinmauer, davor ein junger Obstbaum mit gefiederten Blättern und kleinen gelbroten Birnchen, ein Weidenkorb mit Früchten daneben, keine Menschen
+7. nk_speierling_7.png: Zwei Hände veredeln einen jungen Obstbaum: ein schmaler Zweig wird mit schrägem Schnitt auf den Stamm eines kleinen Sämlings gesetzt und mit Bast umwickelt
+
+8. nk_mehlbeere_1.png: Ein Zweig der Echten Mehlbeere (Sorbus aria) mit ungeteilten, eiförmigen, gesägten Blättern, ein Blatt umgedreht mit weißfilziger Unterseite, dazu ein Büschel kleiner orangeroter Äpfelchen
+9. nk_mehlbeere_2.png: Eine Echte Mehlbeere mit silbrig schimmerndem Laub und cremeweißen Blütenbüscheln an einem sonnigen, steinigen Kalkhang im Gebirge
+10. nk_mehlbeere_3.png: Zwei Blätter nebeneinander: links ein ungeteiltes eiförmiges Mehlbeerblatt mit gesägtem Rand, rechts ein gefiedertes Vogelbeerblatt mit vielen schmalen Blättchen
+11. nk_mehlbeere_4.png: Eine Singdrossel sitzt in einem Mehlbeerzweig und hält eine kleine orangerote Frucht im Schnabel
+12. nk_mehlbeere_5.png: Ein Glas rote Marmelade, daneben eine Schale mit kleinen orangeroten Mehlbeeren und zwei säuerliche Äpfel auf einem Holztisch
+13. nk_mehlbeere_6.png: Eine Steinschale mit getrockneten, braunroten Mehlbeeren und grobem hellbraunem Mehl daraus, daneben ein rundes dunkles Bauernbrot auf einem Holzbrett
+14. nk_mehlbeere_7.png: Eine knorrige, alte Echte Mehlbeere mit mehreren Stämmen auf einer kurz gemähten Bergwiese, ringsum abgeschnittenes Gebüsch, der Baum ist stehen geblieben
+
+15. nk_wildbirne_1.png: Ein dorniger Zweig der Wildbirne (Pyrus pyraster) mit kleinen rundlichen Blättern und mehreren kleinen, rundlichen, gelbgrünen bis bräunlichen Holzbirnen ohne rote Backe
+16. nk_wildbirne_2.png: Eine Wildbirne in weißer Blüte an einem sonnigen Waldrand mit Hecke, lichte Eichen dahinter
+17. nk_wildbirne_3.png: Links ein Zweig mit kleinen rundlichen kahlen Blättern und kleiner runder Holzbirne, rechts daneben ein Zweig mit großen länglichen Blättern und einer großen gelben Gartenbirne
+18. nk_wildbirne_4.png: Ein alter Birnbaum am Waldrand, aus seinen flachen Wurzeln sprießen ringsum junge Triebe, ein Reh frisst am Boden eine kleine Birne
+19. nk_wildbirne_5.png: Eine flache Holzkiste mit nachgereiften, braun und weich gewordenen kleinen Holzbirnen auf Stroh
+20. nk_wildbirne_6.png: Kleine halbierte Birnen und ganze Holzbirnen zum Dörren auf einem Holzrost neben einem warmen Kachelofen
+21. nk_wildbirne_7.png: Ein Förster in grüner Jacke steht mit Klemmbrett vor einer alten Wildbirne mit würfelig rissiger Rinde und kleinen Früchten
+
+22. nk_kammmolch_1.png: Ein Nördlicher Kammmolch (Triturus cristatus) von schräg unten, dunkelbraun bis schwärzlich, mit gelborangem Bauch und unregelmäßigen schwarzen Flecken
+23. nk_kammmolch_2.png: Ein sonniger Weiher mit dichten Unterwasserpflanzen und offener Wasserfläche, am Ufer ein Steinhaufen und ein liegender morscher Ast
+24. nk_kammmolch_3.png: Unter Wasser: eine große Kammmolch-Larve mit äußeren büschelförmigen Kiemen, vier kleinen Beinen, breitem, schwarz geflecktem Schwanzsaum und goldenem Ring im Auge
+25. nk_kammmolch_4.png: Unter Wasser: ein Fisch schwimmt auf eine frei im Wasser schwebende Molchlarve mit Kiemenbüscheln zu, Wasserpflanzen am Rand
+26. nk_kammmolch_5.png: Ein niedriger grüner Amphibienzaun am Rand einer Landstraße mit eingegrabenen Eimern, eine Person mit Warnweste schaut in einen Eimer
+27. nk_kammmolch_6.png: Ein alter Stapel Holzscheite mit Moos neben einem Teichufer, in einer Lücke schaut ein dunkler Molch hervor, zwei Hände heben behutsam ein Scheit an
+28. nk_kammmolch_7.png: Zwei Kammmolch-Bäuche nebeneinander von unten, gelborange, mit deutlich unterschiedlichen Mustern aus schwarzen Flecken
+
+29. nk_moorfrosch_1.png: Ein blaues Moorfrosch-Männchen (Rana arvalis) mit spitzer Schnauze im flachen Wasser neben einem braunen Weibchen mit hellem Rückenstreifen
+30. nk_moorfrosch_2.png: Ein nasses Moor mit Wasserflächen, Büscheln aus Wollgras und einigen kahlen Birken im Vorfrühling
+31. nk_moorfrosch_3.png: Zwei Froschköpfe nebeneinander im Seitenprofil: links ein brauner Moorfrosch mit spitzer Schnauze, rechts ein brauner Grasfrosch mit stumpfer, runder Schnauze
+32. nk_moorfrosch_4.png: Mehrere runde Laichballen mit dunklen Eiern mit hellem Fleck im flachen, sonnigen Wasser zwischen Grashalmen
+33. nk_moorfrosch_5.png: Ein kleiner brauner Frosch sitzt geschützt in hohem Gras einer Nasswiese, dahinter steht ein Balkenmäher mit hoch eingestelltem Schneidbalken still
+34. nk_moorfrosch_6.png: Ein blaues Moorfrosch-Männchen ruft im Wasser, kleine Luftblasen und Wellenringe um es herum, ohne äußere Schallblasen
+35. nk_moorfrosch_7.png: Eine Person mit Gummistiefeln und Notizbuch kniet am trockenen Ufer und blickt auf Froschlaich im flachen Wasser, ohne ihn zu berühren
+
+36. nk_gelbbauchunke_1.png: Zwei Gelbbauchunken (Bombina variegata) nebeneinander: eine von oben, graubraun und warzig, eine auf dem Rücken mit gelbem Bauch und blauschwarzen Flecken
+37. nk_gelbbauchunke_2.png: Eine lehmige, mit Regenwasser gefüllte Fahrspur auf einem Waldweg, darin treibt eine kleine Unke mit ausgestreckten Beinen
+38. nk_gelbbauchunke_3.png: Sehr nahe Ansicht des Kopfes einer Gelbbauchunke von vorn, mit deutlich herzförmigen Pupillen
+39. nk_gelbbauchunke_4.png: Unter Wasser: ein kleines lockeres Grüppchen Unkeneier an einem Grashalm in einer flachen Pfütze
+40. nk_gelbbauchunke_5.png: Zwei Personen mit Spaten legen auf feuchtem Lehmboden eine flache, sonnige Mulde an, in der sich Wasser sammelt
+41. nk_gelbbauchunke_6.png: Eine Gelbbauchunke im Unkenreflex: Rücken hohl durchgebogen, Beine nach oben gedreht, die gelben Fußsohlen und Bauchseiten sichtbar
+42. nk_gelbbauchunke_7.png: Drei kleine flache Tümpel dicht nebeneinander in einer Kiesgrube, an einem sitzt eine junge Unke
+
+43. nk_sonnentau_1.png: Eine flache Rosette des Rundblättrigen Sonnentaus (Drosera rotundifolia) mit runden Blättern an langen Stielen, rote Drüsenhaare mit glänzenden Tröpfchen
+44. nk_sonnentau_2.png: Sonnentau-Rosetten auf nassen grünroten Torfmoospolstern, mit aufrechten Blütenstängeln und kleinen weißen Blüten
+45. nk_sonnentau_3.png: Links eine Pflanze Rundblättriger Sonnentau mit runden Blättern flach am Boden, rechts eine Pflanze Langblättriger Sonnentau (Drosera anglica) mit schmalen länglichen Blättern auf aufrechten Stielen
+46. nk_sonnentau_4.png: Sehr nahe Ansicht eines Sonnentaublattes, dessen klebrige Härchen sich über eine kleine Mücke biegen
+47. nk_sonnentau_5.png: Ein kleines braunes Apothekerglas mit getrocknetem Sonnentaukraut und eine alte Mörserschale auf einem Holzregal, das Glas ohne Etikett
+48. nk_sonnentau_6.png: Ein Sonnentau in einem Tontopf mit Moos, der in einem Untersetzer mit Wasser auf einer sonnigen Fensterbank steht
+49. nk_sonnentau_7.png: Eine Person mit Arbeitshandschuhen schneidet mit einer Astschere junge Birken auf einer Moorfläche zurück
+
+50. nk_torfmoos_1.png: Sehr nahe Ansicht eines weichen Torfmoospolsters mit sternförmigen Köpfchen in Hellgrün, Gelb und Rot
+51. nk_torfmoos_2.png: Ein Holzbohlensteg führt durch ein Hochmoor mit großen bunten Torfmoospolstern
+52. nk_torfmoos_3.png: Ein Finger drückt sanft in ein nasses Torfmoospolster, klares Wasser tritt ringsum aus
+53. nk_torfmoos_4.png: Aufgeschnittenes Moorprofil als Bodenblock: oben lebendes buntes Torfmoos, darunter hellbrauner und ganz unten dunkelbrauner Torf
+54. nk_torfmoos_5.png: Ein Balkonkasten mit krümeliger brauner torffreier Blumenerde aus Kompost und Holzfasern, daneben eine kleine Gartenschaufel und junge Pflanzen
+55. nk_torfmoos_6.png: Ein Stoffkissen aus heller Gaze, gefüllt mit getrocknetem Torfmoos, daneben ein lockeres Häufchen trockenes Moos und eine alte Verbandrolle
+56. nk_torfmoos_7.png: Ein wiedervernässtes Moor mit einem kleinen Holzdamm in einem Graben, dahinter steht das Wasser hoch
