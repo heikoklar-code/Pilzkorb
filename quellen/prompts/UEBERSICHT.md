@@ -444,3 +444,6 @@ Auftrag batch_6b2ff02d02308190a44bda24cb510709 (nicht noch einmal bestellen).
 ## Serie 392 (26.12.2026): Naturkunde Bilder je Stufe, Etappe 1 (5 Start-Pilze)
 35 Bilder `nk_<art>_1..7` für steinpilz, pfifferling, maronenroehrling, fliegenpilz, knollenblaetterpilz. Von Heiko am 26.12. freigegeben („A“ auf „35 Bilder, etwa 15 bis 25 US-Cent“). Sammelauftrag über die API.
 Auftrag batch_6b2ff46bbef88190a66ee668408663d7 (nicht noch einmal bestellen).
+
+## Serie 394 (27.12.2026): Heilkunde Stufe 7, 16 Bilder neu
+Bereitlege-Bilder, Anis-Fenchel-Sud, dunkler Zucker für Malz. Keine Artbilder. Von Heiko am 27.12. freigegeben („16 neu ja“). Auftrag batch_6b30684cae4c8190b782a6e02cd69f5a (nicht noch einmal bestellen).
