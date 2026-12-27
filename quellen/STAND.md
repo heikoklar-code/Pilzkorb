@@ -211,3 +211,5 @@ Zuletzt geändert: 24.12.2026
 - 27.12. (noch in keinem Paket): Heilkunde Stufe 6 „Säfte“ eingebaut (Grundtechnik + 12 Säfte, `quellen/buecher/saefte.py`); ins Regal nur Säfte, die sich halten. Dazu Bratapfel/Waldgrütze/Apfelstecher-Karte neu. Stufe 7 ist nicht eingebaut.
 
 - Paket R63 (27.12.): gebaut aus Commit 90a0c77 gegen R61 (0884587; auf wissenshof.de lief R61, R62 war nicht installiert). Nächstes Paket gegen diesen Commit, sobald R63 läuft.
+
+- Paket R64 (27.12.): gebaut aus Commit dd86918 gegen R63 (90a0c77; auf wissenshof.de lief R63). Nächstes Paket gegen diesen Commit, sobald R64 läuft.
