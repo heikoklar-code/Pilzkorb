@@ -487,4 +487,5 @@ Von Heiko am 27.12. freigegeben („ja natürlich“, zusammen etwa 0,8 Cent).
 Auftrag batch_6b3107e246d4819087ff40842b1c73b0 (nicht noch einmal bestellen).
 
 ## Serie 407 (27.12.2026): Naturkunde Stufe 7, Gruppe 5, ein Bild je Stufe (56)
-Prompt geschrieben, NOCH NICHT bestellt (wartet auf Ja: 56 Bilder, etwa 25 US-Cent).
+Von Heiko am 27.12. freigegeben („ja“, 56 Bilder, etwa 25 US-Cent).
+Auftrag batch_6b310a88c5e48190886994f24d004978 (nicht noch einmal bestellen).
