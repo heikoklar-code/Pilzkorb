@@ -69,7 +69,7 @@ Quellen: openagrar.de, Fachbeitrag zu Bucheckern als Futter (Oxalsäure, Saponin
 ## Stufe 6 · Altmeister · Überliefertes
 1. Brennholz muss gut trocknen: Buche spaltet man, stapelt sie **luftig und vor Regen geschützt** und lässt sie **ein bis zwei Jahre** liegen. Ziel sind **höchstens 20 % Wassergehalt**. Feuchtes Holz qualmt und verrußt den Ofen.
    - Frage: Wie trocknet man Buchenholz zum Heizen richtig?
-   - ✔ gespalten, luftig und vor Regen geschützt · ✘ ungespalten unter einer dichten Plane · ✘ in runden Klötzen direkt auf nasser Erde
+   - ✔ gespalten, luftig und vor Regen geschützt · ✘ ungespalten, dicht unter einer Plane eingepackt · ✘ in runden Klötzen direkt auf nasser Erde
 2. Aus **Buchenasche** und Wasser machte man früher **Aschenlauge** zum Waschen und Putzen. Sie ist **ätzend**: nur mit Handschuhen und Schutzbrille arbeiten.
    - Frage: Was ist bei Lauge aus Buchenasche wichtig?
    - ✔ Sie ist ätzend, man schützt Hände und Augen. · ✘ Sie ist mild und als Getränk gedacht. · ✘ Sie reinigt nur, wenn Zucker darin ist.

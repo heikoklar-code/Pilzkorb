@@ -46,7 +46,7 @@ Quellen: quellen/wissen/sumpfdotterblume.md und baerlauch.md (dort geprüft); NA
    - ✔ Sie fallen ab und treiben im nächsten Frühjahr aus. · ✘ Sie öffnen sich und streuen Samen in den Wind. · ✘ Sie verholzen und wachsen zu kleinen Sträuchern.
 2. Trotz vieler Insektenbesuche bildet es bei uns **kaum Samen**. Es vermehrt sich fast nur über Knöllchen. Mit **Gartenerde** oder Pflanzgut verschleppt man es darum leicht.
    - Frage: Wodurch verschleppt man es leicht?
-   - ✔ mit Erde, in der Knöllchen stecken · ✘ mit Blüten in der Blumenvase · ✘ mit trockenen Blättern im Buch
+   - ✔ mit Erde, in der Knöllchen stecken · ✘ mit Blüten in der Blumenvase · ✘ mit gepressten, trockenen Blättern in Büchern
 3. Es nutzt die **kurze Zeit mit Licht**, bevor die Bäume Laub tragen. Danach zieht es sich zurück und wartet in seinen **Speicherknollen** auf das nächste Jahr.
    - Frage: Warum ist es so früh im Jahr dran?
    - ✔ Vor dem Laubaustrieb fällt Licht auf den Boden. · ✘ Es braucht die Sommerhitze für seine Blüten. · ✘ Im Herbst fressen Vögel alle seine Blätter.
@@ -90,7 +90,7 @@ Quellen: Spektrum Lexikon der Biologie „Scharbockskraut“; Botanischer Garten
    - ✔ ob Brutknöllchen in den Blattachseln sitzen · ✘ wie laut die Stängel beim Brechen knacken · ✘ ob die Blätter im Winter Haare bekommen
 3. Die Blüten stehen etwa von **9 bis 17 Uhr** offen, je nach Temperatur. Zum Ansehen und Fotografieren gehst du also **tagsüber** hin.
    - Frage: Wann gehst du zum Bestimmen der Blüten?
-   - ✔ tagsüber zwischen Vormittag und Nachmittag · ✘ frühmorgens noch vor Sonnenaufgang · ✘ spät am Abend nach Einbruch der Nacht
+   - ✔ tagsüber zwischen Vormittag und Nachmittag · ✘ frühmorgens noch vor Sonnenaufgang · ✘ spät am Abend, nach Einbruch der Dunkelheit draußen
 
 Quellen: Wikipedia „Scharbockskraut“; Drenckhahn u. a., Arbeit zur Gattung Ficaria (Universität Würzburg).
 

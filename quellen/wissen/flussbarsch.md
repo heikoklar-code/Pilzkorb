@@ -10,7 +10,7 @@ Kategorie: Am Bach · Bild im Spiel: `fisch_barsch` · Vorsicht: spitze Stacheln
    - ✔ Rückenflosse von vorn nach hinten anlegen und fest greifen · ✘ von hinten gegen die Stacheln greifen · ✘ ihn am Kiemendeckel hochheben
 3. Auch für den Barsch braucht man **Fischereischein und Erlaubnisschein**. ⚠ Schonzeit und Mindestmaß regelt jedes Land selbst. Beispiel Bayern: keine Schonzeit, kein Mindestmaß. Trotzdem kann der Erlaubnisschein eigene, strengere Regeln festlegen.
    - Frage: Wo stehen die Regeln, die an deinem Gewässer für den Barsch gelten?
-   - ✔ in der Landesverordnung und im Erlaubnisschein · ✘ Für Barsche gibt es nirgends Regeln. · ✘ nur im Kochbuch
+   - ✔ in der Landesverordnung und im Erlaubnisschein · ✘ Für Barsche gibt es an keinem Gewässer irgendwelche Regeln. · ✘ nur im Kochbuch
 
 Quellen: Kanton Solothurn „Fischarten erkennen“; Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Deutscher Angelfischerverband (DAFV), Fisch des Jahres 2023; Anlage zu § 11 AVBayFiG (Nr. 2.56 Flussbarsch) und § 11 AVBayFiG.
 
@@ -36,7 +36,7 @@ Quellen: Kanton Solothurn „Fischarten erkennen“; Anglerverband Niedersachsen
    - ✔ schlanker Körper, glasige Augen und lange Fangzähne · ✘ rote Flossen und ein runder Körper · ✘ gar keine Flossen
 3. Der Flussbarsch hat **zwei getrennte Rückenflossen**: Die vordere hat **spitze Stacheln**, die hintere ist **weich**. Das hilft beim Bestimmen und beim sicheren Anfassen.
    - Frage: Wie sehen die Rückenflossen des Flussbarsches aus?
-   - ✔ zwei getrennte, die vordere mit spitzen Stacheln · ✘ eine einzige weiche Flosse · ✘ gar keine Rückenflosse
+   - ✔ zwei getrennte, die vordere mit spitzen Stacheln · ✘ eine einzige lange, weiche Flosse ohne jede Stacheln · ✘ gar keine Rückenflosse
 
 Quellen: Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Anglerboard „Der Kaulbarsch“; BfN, Merkmale Donaukaulbarsch; Kanton Solothurn „Fischarten erkennen“.
 
@@ -56,7 +56,7 @@ Quellen: DAFV, Broschüre „Der Flussbarsch, Fisch des Jahres 2023“ (Umstellu
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein Barsch, den man behalten darf, wird **sofort betäubt**, mit einem Schlag auf den Kopf, und dann **ausgeblutet**, zum Beispiel mit einem Schnitt durch die Kiemen. Erst danach wird er ausgenommen.
    - Frage: In welcher Reihenfolge behandelt man einen gefangenen Barsch?
-   - ✔ betäuben, ausbluten, dann ausnehmen · ✘ ausnehmen, dann betäuben · ✘ erst nach Stunden betäuben
+   - ✔ betäuben, ausbluten, dann ausnehmen · ✘ ausnehmen, dann betäuben · ✘ erst an Land lassen und nach Stunden betäuben
 2. Die Schwimmblase des Barsches hat **keine Verbindung zum Darm**. Wird er schnell aus großer Tiefe geholt, kann sie sich nicht rasch ausgleichen (**Trommelsucht**): hervorquellende Augen, aufgeblähter Bauch. Im Winter darum **nicht tiefer als etwa 10 Meter** gezielt auf Barsch angeln. ⚠ Was mit einem verletzten Fisch erlaubt ist, regeln Landesrecht und Erlaubnisschein.
    - Frage: Warum soll man im Winter nicht gezielt in großer Tiefe auf Barsche angeln?
    - ✔ Beim Hochholen wird die Schwimmblase geschädigt. · ✘ Die Barsche sind dort unten immer giftig. · ✘ Die Stacheln werden in der Tiefe länger.
@@ -82,7 +82,7 @@ Quellen: Stuttgarter Zeitung „Warum im Max-Eyth-See Christbäume versenkt werd
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Weniger Barsche heißt **nicht** automatisch schlechteres Wasser. Am **Bodensee** gingen die Barschfänge von 1997 bis 2014 um etwa **60 %** zurück, nachdem weniger **Phosphor** (ein Nährstoff) ins Wasser kam. Sauberes, nährstoffarmes Wasser trägt weniger Fisch.
    - Frage: Warum fingen die Fischer am Bodensee viel weniger Barsche?
-   - ✔ Es kamen weniger Nährstoffe in den See. · ✘ Es wurde viel mehr Gülle eingeleitet. · ✘ Alle Barsche zogen ins Meer hinaus.
+   - ✔ Es kamen weniger Nährstoffe in den See. · ✘ Es wurde viel mehr Gülle als früher in den See geleitet. · ✘ Alle Barsche zogen ins Meer hinaus.
 2. Barsche können bis zu **22 Jahre** alt werden, freilebend bis **60 cm** und knapp **5 kg**. Meist sind sie aber nur 20 bis 35 cm. Die Weibchen werden oft später reif als die Männchen, erst im **2. bis 4. Jahr**. Wachstum hängt an **Futter und Wärme**, darum verrät die Länge allein das Alter nicht.
    - Frage: Warum verrät die Länge eines Barsches sein Alter nicht sicher?
    - ✔ Das Wachstum hängt stark von Futter und Wassertemperatur ab. · ✘ Alle Barsche sind spätestens nach einem Jahr ausgewachsen. · ✘ Barsche schrumpfen jeden Winter wieder auf Anfangsgröße.

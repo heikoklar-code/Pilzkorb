@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `mispel` · Altes Obst, heute f
    - ✔ Nein, sie ist noch hart und bitter. · ✘ Ja, sie ist am besten ganz hart. · ✘ Ja, wenn man sie kurz wäscht.
 3. Die **Kerne** nicht mitessen und nicht zerbeißen. Sie enthalten Stoffe, aus denen **Blausäure** entstehen kann.
    - Frage: Was machst du mit den Kernen der Mispel?
-   - ✔ nicht mitessen und nicht zerbeißen · ✘ zermahlen und ins Mus rühren · ✘ als Nüsse knabbern
+   - ✔ nicht mitessen und nicht zerbeißen · ✘ fein zermahlen und mit in das süße Mus rühren · ✘ als Nüsse knabbern
 
 Quellen: Universität Duisburg-Essen, „Pflanze des Monats: Echte Mispel“; naturadb.de „Mespilus germanica“ (Frucht, Kerne).
 
@@ -88,7 +88,7 @@ Quellen: Bayerische Gartenakademie 3155 (Apfelwein); Universität Duisburg-Essen
    - ✔ weit ins Gesunde schneiden und Werkzeug desinfizieren · ✘ die Triebe auf den Kompost werfen · ✘ gar nichts, es heilt von selbst
 3. Mispeln können **70 bis 300 Jahre** alt werden. Ein junger Baum ist also auch ein **Geschenk an die Enkel**. Kurze **Fruchtspieße** beim Auslichten **stehen lassen**.
    - Frage: Was schonst du beim Auslichten im Winter?
-   - ✔ die kurzen Seitentriebe mit den Fruchtspießen · ✘ die toten, kranken Äste · ✘ alle nach innen wachsenden Zweige
+   - ✔ die kurzen Seitentriebe mit den Fruchtspießen · ✘ die toten, kranken Äste · ✘ alle Zweige, die quer nach innen in die Krone wachsen
 
 Quellen: Sächsisches Merkblatt „Feuerbrand“ (Symptome, Rückschnitt, Meldung); Bezirksamt Charlottenburg-Wilmersdorf, Steckbrief „Echte Mispel“ (Alter); topagrar.com (Fruchtsporne).
 

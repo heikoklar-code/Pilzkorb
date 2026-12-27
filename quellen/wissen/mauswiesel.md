@@ -56,7 +56,7 @@ Quellen: waldwissen.net „Das Mauswiesel im Kanton Luzern“; Wikipedia „Maus
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. **Gift** und **Begasen** gegen Wühlmäuse schaden auch dem Wiesel: Es jagt in denselben Gängen und kann vergiftete Mäuse fressen.
    - Frage: Warum ist Mäusegift auch für Mauswiesel gefährlich?
-   - ✔ weil sie in den Gängen jagen und vergiftete Mäuse fressen · ✘ weil sie das Gift lieber mögen als Mäuse · ✘ gar nicht, Wiesel sind dagegen geschützt
+   - ✔ weil sie in den Gängen jagen und vergiftete Mäuse fressen · ✘ weil sie den Geschmack der Giftköder viel lieber mögen als Mäuse · ✘ gar nicht, Wiesel sind dagegen geschützt
 2. **Mausefallen** können auch Wiesel töten, denn sie passen in jeden Gang. Wer Fallen nutzt, stellt sie nie offen auf, kontrolliert sie oft und verzichtet besser darauf, wenn im Garten Wiesel leben. ⚠
    - Frage: Worauf achtest du bei Wühlmausfallen?
    - ✔ Sie können auch Wiesel treffen, also nie offen und oft kontrollieren. · ✘ Man stellt sie offen auf den Rasen. · ✘ Man sieht wochenlang nicht nach.
@@ -75,7 +75,7 @@ Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 und Nr. 64; Kanton Solothurn,
    - ✔ den Stall mit engem Gitter sichern · ✘ alle Wiesel in der Gegend fangen · ✘ Gift um den Stall streuen
 3. Obstbauern fördern heute wieder **natürliche Mäusejäger**, statt nur Gift zu legen. Das Wiesel erreicht Mäuse dort, wo keine Katze hinkommt: **in ihren Gängen**.
    - Frage: Was kann das Mauswiesel, was eine Katze nicht kann?
-   - ✔ Mäuse bis in ihre Gänge verfolgen · ✘ fliegen · ✘ Mäuse mit Gift lähmen
+   - ✔ Mäuse bis in ihre Gänge verfolgen · ✘ fliegen · ✘ Mäuse aus der Entfernung mit einem Giftbiss lähmen
 
 Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; Wikipedia „Mauswiesel“; Wallierhof Solothurn „Mäusebekämpfung in Obstanlagen“; bioaktuell.ch 8/2019 „Mäuse“
 

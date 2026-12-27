@@ -33,7 +33,7 @@ Quellen: t-online „Riesenschirmling: vom Sommer bis Spätherbst“; leinetal24
    - ✔ Einige enthalten dasselbe Gift wie der Knollenblätterpilz. · ✘ Sie stechen wie Brennnesseln. · ✘ Sie sind nur bitter, sonst harmlos.
 2. Die drei Prüfungen für den Parasol: **groß**, **Stiel genattert**, **Ring verschiebbar**. Ist der Pilz klein, der Stiel glatt oder der Ring fest, ist **höchste Vorsicht** geboten.
    - Frage: Welche drei Merkmale prüfst du beim Parasol?
-   - ✔ groß, genatterter Stiel, verschiebbarer Ring · ✘ rot, glatter Stiel, fester Ring · ✘ klein, Röhren, kein Ring
+   - ✔ groß, genatterter Stiel, verschiebbarer Ring · ✘ rote Huthaut, glatter Stiel und ein fest angewachsener Ring · ✘ klein, Röhren, kein Ring
 3. Die **Safranschirmlinge** und der **Gift-Riesenschirmling** sind auch groß. Sie haben aber einen **glatten Stiel ohne Natterung**, und ihr Fleisch **läuft beim Anschneiden rötlich an**. Der Gift-Riesenschirmling wächst vor allem in **Gärten und auf Kompost** und macht starkes Bauchweh.
    - Frage: Ein großer Schirmpilz auf dem Komposthaufen hat einen glatten Stiel und rötet beim Anschneiden. Was tust du?
    - ✔ stehen lassen, es kann ein Gift-Riesenschirmling sein · ✘ mitnehmen, alle großen Schirmpilze sind Parasole · ✘ roh probieren, ob er bitter ist

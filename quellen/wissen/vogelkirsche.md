@@ -7,7 +7,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `vkirsch` · Fruchtfleisch essb
    - ✔ an der glänzend rotbraunen Rinde mit Querstreifen · ✘ an weißer Rinde mit schwarzen Flecken · ✘ an Nadeln, die im Winter grün bleiben
 2. Ein sicheres Merkmal sitzt am Blatt: Oben am **Blattstiel** sitzen meist **zwei kleine rote Knubbel**. Das sind Drüsen mit Zuckersaft für Ameisen. Die Blätter sind länglich, spitz und am Rand **gesägt**.
    - Frage: Was findest du oben am Blattstiel der Vogelkirsche?
-   - ✔ zwei kleine rote Drüsen · ✘ einen spitzen Dorn · ✘ eine kleine Beere
+   - ✔ zwei kleine rote Drüsen · ✘ einen kurzen spitzen Dorn · ✘ eine kleine Beere
 3. Die kleinen Kirschen sind **essbar**. Der **Kern** darin enthält aber **Amygdalin**, aus dem beim Zerbeißen **Blausäure** entsteht. Ein ganz **verschluckter** Kern ist meist harmlos und wird wieder ausgeschieden. **Zerbissene Kerne** sind gefährlich, für Kinder schon in kleinerer Menge.
    - Frage: Was gilt für den Kern einer Kirsche?
    - ✔ nicht zerbeißen, ganz verschluckt ist er meist harmlos · ✘ gut zerkauen, er ist das Gesündeste · ✘ Kerne zu Mehl mahlen und backen
@@ -23,7 +23,7 @@ Quellen: Wikipedia „Vogelkirsche“ (15 bis 20 m, Querstreifen, Ringelborke, z
    - ✔ im April und Mai, zusammen mit den Blättern · ✘ im Oktober · ✘ im Januar unter Schnee
 3. Die Kirschen sind **im Juni und Juli** reif, dann **dunkelrot bis schwarz**. Sie hängen meist **hoch oben** im Baum, und die Vögel sind schnell. Oft findet man nur die Früchte an tief hängenden Ästen oder am Waldrand.
    - Frage: Wann sind die Früchte der Vogelkirsche reif?
-   - ✔ im Juni und Juli · ✘ im März · ✘ im Dezember
+   - ✔ im Juni und Juli · ✘ im März · ✘ erst spät im Dezember
 
 Quellen: Wikipedia „Vogelkirsche“ (Eichen-Hainbuchen- und Buchenwälder, wärmeliebend, nährstoffreiche Lehmböden, Wurzelsprosse; Blüte April bis Mai mit den Blättern, bis zu einer Million Blüten; Reife Juni bis Juli, dunkelrot bis schwarz).
 

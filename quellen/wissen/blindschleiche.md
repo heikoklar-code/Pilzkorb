@@ -20,7 +20,7 @@ Quellen: NABU „Blindschleiche“ (Echse, bis etwa 50 cm, Farben, beißt kaum, 
    - ✔ am Waldrand, unter Laub und Steinen oder im Kompost · ✘ nur im Hochgebirge · ✘ mitten in tiefen Seen
 2. Sie ist vor allem **am Morgen und am Abend** unterwegs. Bei **feuchtem, mildem Wetter**, zum Beispiel **nach einem Regen**, sieht man sie auch zu anderen Tageszeiten. Dann jagt sie Schnecken und Würmer.
    - Frage: Wann siehst du eine Blindschleiche am ehesten?
-   - ✔ morgens, abends und nach einem warmen Regen · ✘ nur in heißen, trockenen Mittagsstunden · ✘ nur im Winter auf Schnee
+   - ✔ morgens, abends und nach einem warmen Regen · ✘ nur in den heißesten, trockensten Stunden am Mittag · ✘ nur im Winter auf Schnee
 3. Den Winter verbringt sie in **frostfreien Löchern**, oft mit **5 bis 30 anderen** zusammen. Anfang **April** kommt sie heraus. Die Jungen kommen **Mitte Juli bis Ende August** zur Welt, meist **8 bis 12**. Sie durchstoßen sofort ihre dünne Eihülle.
    - Frage: Wie kommen junge Blindschleichen zur Welt?
    - ✔ fast fertig, sie durchstoßen gleich nach der Geburt eine dünne Eihülle · ✘ aus harten Eiern, die monatelang im Sand liegen · ✘ als Kaulquappen im Teich
@@ -59,7 +59,7 @@ Quellen: DGHT, Broschüre „Die Blindschleiche, Reptil des Jahres 2017“ (Kör
    - ✔ weil es ihr schadet und ihr Futter vernichtet · ✘ weil sie davon zu schnell wachsen würde · ✘ weil es die Verstecke unter Steinen verklebt
 2. Auch **Kanten und Schächte** sind Fallen: **Bordsteine über etwa 15 cm** können Blindschleichen nicht überwinden. Deck **Kellerschächte** mit feinem Gitter ab und lege an steile Kanten ein Brett als Aufstieg.
    - Frage: Was wird für Blindschleichen zur Falle?
-   - ✔ hohe Bordsteine und offene Kellerschächte · ✘ flache Trittsteine im Rasen · ✘ lockere Laubhaufen am Zaun
+   - ✔ hohe Bordsteine und offene Kellerschächte · ✘ flache Trittsteine, die einzeln im Rasen liegen · ✘ lockere Laubhaufen am Zaun
 3. **Vor dem Mähen** und vor dem Umsetzen von Kompost **hinsehen**, denn sie liegt tief im Gras und im warmen Kompost. **Mähroboter** nur **tagsüber** fahren lassen. Eine **Katze** im Haus braucht es, dass die Blindschleiche viele dichte Verstecke hat.
    - Frage: Was tust du, bevor du den Komposthaufen umsetzt?
    - ✔ nachsehen, weil Blindschleichen darin ruhen können · ✘ den Haufen kräftig mit der Gabel durchstechen · ✘ den Haufen mit kochendem Wasser übergießen

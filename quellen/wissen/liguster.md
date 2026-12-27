@@ -20,7 +20,7 @@ Quellen: DocCheck Flexikon „Gewöhnlicher Liguster“ (Gift, Beeren am höchst
    - ✔ an Waldrändern, in sonnigen Gebüschen und Hecken · ✘ unter Wasser · ✘ nur im Hochgebirge auf Eis
 2. Er **blüht im Juni und Juli** weiß und duftet stark.
    - Frage: Wann blüht der Liguster?
-   - ✔ im Juni und Juli · ✘ im Januar · ✘ im Oktober
+   - ✔ im Juni und Juli · ✘ im Januar bei Frost · ✘ im Oktober
 3. Die schwarzen Beeren bilden sich im **Spätsommer** und hängen oft bis in den **Winter**.
    - Frage: Wann sieht man schwarze Ligusterbeeren?
    - ✔ vom Spätsommer bis in den Winter · ✘ nur im Frühling · ✘ nur eine Woche im Mai

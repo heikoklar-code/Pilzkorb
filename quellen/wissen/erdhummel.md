@@ -23,7 +23,7 @@ Quellen: Stadt Köln „Hummeln“ (Größen, weiße Endsegmente); NABU „Die E
    - ✔ in der Erde, gern in alten Mäusenestern · ✘ hoch im Baum · ✘ im Bach
 3. Ein Hummelvolk lebt **nur ein Jahr**. Im Herbst sterben alle Hummeln, **nur die jungen Königinnen** überwintern in der Erde. Ein Erdhummelvolk kann bis zu **600 Tiere** groß werden.
    - Frage: Wer überlebt den Winter im Hummelvolk?
-   - ✔ nur die jungen Königinnen · ✘ das ganze Volk · ✘ nur die Männchen
+   - ✔ nur die jungen Königinnen · ✘ das ganze große Volk gemeinsam · ✘ nur die Männchen
    
 Quellen: Spektrum „Hummeln auf Abwegen“ (bis 600 Tiere, Mäusenester); gartenjournal.net „Erdhummel“ (ab etwa 2 °C); Universität Bonn „Imker kommen auf die Hummel“ (2007, nur Königinnen überwintern); NABU „Hummeln“.
 
@@ -85,7 +85,7 @@ Quellen: Utopia „Tote Hummeln unter Linden“; gartenjournal.net „Hummeln“
    - ✔ Sie lässt ihre Brut von fremden Hummeln versorgen. · ✘ Sie baut riesige Nester in Baumkronen. · ✘ Sie sammelt den größten Pollenvorrat.
 2. Selbst Fachleute können **Dunkle Erdhummel** und ihre nahen Verwandten am Aussehen **nicht sicher trennen**. Gewissheit gibt nur eine **Erbgut-Untersuchung**. Ehrlich melden heißt: „Erdhummel“.
    - Frage: Wie meldest du eine Erdhummel, wenn du unsicher bist?
-   - ✔ nur als „Erdhummel“ ohne genaue Art · ✘ immer als Dunkle Erdhummel · ✘ immer als die seltenste Art
+   - ✔ nur als „Erdhummel“ ohne genaue Art · ✘ immer als Dunkle Erdhummel · ✘ immer als die seltenste Art, die in Frage kommt
 3. Hummeln sind **besonders geschützt**. Ein Nest **nicht selbst entfernen oder umsiedeln**: Dafür braucht es eine Erlaubnis der Naturschutzbehörde. Meist lohnt Warten, denn es ist nach **einem Sommer** leer.
    - Frage: Im Garten ist ein Hummelnest. Was gilt?
    - ✔ Nicht selbst entfernen, es ist geschützt. · ✘ Man darf es mit Wasser fluten. · ✘ Man muss es sofort ausgraben.

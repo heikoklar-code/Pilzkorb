@@ -30,7 +30,7 @@ Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (Baumhöhlen, Ersatzquart
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Hornisse oder Wespe? Die Hornisse ist **viel größer** und an Kopf und Brust **rotbraun**. Sie geht **nicht an Kuchen und Limo**. Wer am Kaffeetisch lästig wird, ist eine Deutsche oder Gemeine Wespe.
    - Frage: Wer kommt im Sommer an deinen Kuchen?
-   - ✔ die Deutsche oder Gemeine Wespe · ✘ die Hornisse · ✘ der Hirschkäfer
+   - ✔ die Deutsche oder Gemeine Wespe · ✘ die große Hornisse aus der Baumhöhle · ✘ der Hirschkäfer
 2. Die eingewanderte **Asiatische Hornisse** ist **dunkler**, fast schwarz, mit gelben Ringen und **gelben Beinenden**. Sie fliegt **nur am Tag**. Eine Hornisse an der Lampe in der Nacht ist meist unsere heimische Art.
    - Frage: Woran erkennst du die Asiatische Hornisse?
    - ✔ dunkler Körper und gelbe Beinenden · ✘ ganz rotbraun und viel größer · ✘ sie leuchtet im Dunkeln

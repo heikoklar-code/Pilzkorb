@@ -17,7 +17,7 @@ Quellen: NABU „Biene, Wespe oder Schwebfliege?“; Apotheken Umschau „Was be
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Deutsche Wespe baut ihr Nest meist **in der Erde**, zum Beispiel in alten **Mäuse- oder Maulwurfsbauten**, manchmal auch in Hohlräumen am Haus. Das Nest ist aus **grauem Papier**, das die Wespen aus Holzfasern kauen.
    - Frage: Wo baut die Deutsche Wespe ihr Nest am häufigsten?
-   - ✔ in Erdhöhlen wie alten Mäusebauten · ✘ offen auf Grashalmen · ✘ unter Wasser im Teich
+   - ✔ in Erdhöhlen wie alten Mäusebauten · ✘ offen aufgehängt zwischen hohen Grashalmen · ✘ unter Wasser im Teich
 2. Am lästigsten sind Wespen im **Spätsommer**, im August und September. Dann sind die Völker am größten, und die Arbeiterinnen suchen **Süßes** wie Kuchen, Obst und Saft.
    - Frage: Wann kommen Wespen besonders gern an den Kaffeetisch?
    - ✔ im Spätsommer, im August und September · ✘ im Januar · ✘ nur im März

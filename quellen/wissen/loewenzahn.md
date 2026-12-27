@@ -33,7 +33,7 @@ Quellen: gartenjournal.net „Löwenzahn-Verwechslung“ (Blütezeit) und „Lö
    - ✔ verzweigter Stängel mit mehreren Blüten · ✘ nur eine Blüte pro Stängel · ✘ blaue Blüten
 2. **Habichtskräuter** haben ebenfalls **mehrere Blüten** an einem Stängel und meist **stärker behaarte** Blätter.
    - Frage: Was haben Habichtskräuter, was der Löwenzahn nicht hat?
-   - ✔ mehrere Blüten an einem Stängel · ✘ eine Pusteblume · ✘ gelbe Blüten
+   - ✔ mehrere Blüten an einem Stängel · ✘ eine Pusteblume · ✘ gelbe Blüten, die aus vielen Zungen bestehen
 3. Den **Milchsaft** haben auch viele seiner Verwandten. Er ist darum **kein sicheres Merkmal**. Sicherer ist die Kombination: Rosette, gezähnte Blätter, ein unverzweigter Stängel mit einer Blüte.
    - Frage: Ist der Milchsaft ein sicheres Merkmal für Löwenzahn?
    - ✔ Nein, viele ähnliche Pflanzen haben ihn auch. · ✘ Ja, nur Löwenzahn hat Milchsaft. · ✘ Ja, er ist immer rot.
@@ -59,7 +59,7 @@ Quellen: naturadb.de „Taraxacum officinale“ (über 100 Wildbienenarten); Uni
    - ✔ kurz in kaltes Wasser legen · ✘ in der Sonne welken lassen · ✘ mit Zucker einreiben
 2. Aus den **geöffneten Blüten** kocht man **Löwenzahnsirup**, oft „Löwenzahnhonig“ genannt, mit Zucker und Zitrone. Er ist eine Alternative zu Bienenhonig.
    - Frage: Woraus kocht man Löwenzahnsirup?
-   - ✔ aus den gelben Blüten · ✘ aus der Pusteblume · ✘ aus der Wurzel
+   - ✔ aus den gelben Blüten · ✘ aus der Pusteblume · ✘ aus der langen, kräftigen Pfahlwurzel
 3. Auch die noch **geschlossenen Knospen** kann man nutzen: **Sauer eingelegt** ersetzen sie **Kapern**.
    - Frage: Was kann man aus Löwenzahnknospen machen?
    - ✔ sie sauer einlegen wie Kapern · ✘ sie zu Mehl mahlen · ✘ sie als Kaffee rösten
@@ -81,7 +81,7 @@ Quellen: gesundheit.gv.at „Löwenzahn“ (Ersatzkaffee); LfL Bayern „Wildkr�
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Viele Löwenzahn-Pflanzen bilden Samen **ohne Befruchtung** (Fachwort: **Apomixis**). Die Samen sind **genaue Kopien** der Mutter. So entstehen viele **Kleinarten**, und Fachleute bestimmen oft nur die Gruppe.
    - Frage: Was sind die Samen bei dieser Vermehrung?
-   - ✔ genaue Kopien der Mutterpflanze · ✘ Mischungen aus zwei Eltern · ✘ leere Hüllen ohne Keimling
+   - ✔ genaue Kopien der Mutterpflanze · ✘ Mischungen aus den Erbanlagen zweier Eltern · ✘ leere Hüllen ohne Keimling
 2. Aus **Stücken der tiefen Pfahlwurzel** kann eine neue Pflanze wachsen. Wer Löwenzahn im Beet entfernen will, muss die **ganze Wurzel** herausholen, nicht nur abreißen.
    - Frage: Warum wächst abgerissener Löwenzahn oft wieder?
    - ✔ Aus Wurzelstücken treibt er neu aus. · ✘ Er hat Samen im Stängel. · ✘ Der Milchsaft klebt ihn zusammen.

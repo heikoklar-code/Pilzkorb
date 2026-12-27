@@ -127,7 +127,7 @@ LERNEN = {
              ['Wer trinkt ihn besser nicht?', 'Schwangere und Stillende', 'Erwachsene mit Schnupfen', 'Gärtner']]},
  'giersch': {
   'merk': ['Giersch hieß früher Zipperleinskraut, denn man legte ihn bei Gicht auf.', 'Er wird zerdrückt, bis Saft kommt, und auf heile Haut gelegt.', 'Sammeln nur, wenn du ihn ganz sicher kennst.'],
-  'fragen': [['Warum heißt Giersch auch Zipperleinskraut?', 'weil man ihn bei Gicht auflegte', 'weil er zippt', 'weil er im Zelt wächst'],
+  'fragen': [['Warum heißt Giersch auch Zipperleinskraut?', 'weil man ihn bei Gicht auflegte', 'weil er zippt', 'weil er nur im Schatten hinter Zelten wächst'],
              ['Wohin kommt die Auflage?', 'auf heile Haut', 'in eine offene Wunde', 'ins Auge'],
              ['Woran erkennst du Giersch sicher?', 'dreikantiger Stiel und drei mal drei Blättchen', 'nur an der weißen Blüte', 'an roten Flecken']]},
  'vogelmiere': {
@@ -139,12 +139,12 @@ LERNEN = {
   'merk': ['Knoblauchsrauke riecht beim Reiben nach Knoblauch.', 'Man legte sie früher auf Stiche und Wunden.', 'Der Saft ist scharf, darum nur kurz und nur auf heile Haut.'],
   'fragen': [['Woran erkennst du sie sofort?', 'am Knoblauchgeruch beim Reiben', 'an blauen Glocken', 'an Dornen'],
              ['Wie legst du sie auf?', 'zerrieben auf heile Haut', 'als ganzen Stängel in die Wunde', 'gekocht und heiß'],
-             ['Es brennt. Was tust du?', 'abnehmen und abwaschen', 'aushalten', 'mehr auflegen']]},
+             ['Es brennt. Was tust du?', 'abnehmen und abwaschen', 'tapfer aushalten und weiter wirken lassen', 'mehr auflegen']]},
  'sauerampfer': {
   'merk': ['Sauerampfer gehörte zur Frühjahrskur nach dem Winter.', 'Junge Blätter vor der Blüte sind die besten.', 'Bei Nierensteinen lässt man ihn weg.'],
   'fragen': [['Was ist eine Frühjahrskur?', 'ein paar Wochen junges Grün nach dem Winter', 'eine Fahrt ans Meer', 'eine Salbe'],
-             ['Wozu kommt Sahne in die Suppe?', 'sie bindet einen Teil der Säure', 'damit er giftig wird', 'nur für die Farbe'],
-             ['Wer lässt ihn weg?', 'Menschen mit Nierensteinen', 'Menschen mit Brille', 'Imker']]},
+             ['Wozu kommt Sahne in die Suppe?', 'sie bindet einen Teil der Säure', 'damit die Suppe davon giftig wird', 'nur für die Farbe'],
+             ['Wer lässt ihn weg?', 'Menschen mit Nierensteinen', 'Menschen, die eine Brille tragen', 'Imker']]},
  'scharbockskraut': {
   'merk': ['Scharbock heißt Skorbut, die Krankheit ohne Vitamin C.', 'Nur junge Blätter vor der Blüte, nur ein paar.', 'Ab der Blüte lässt man es stehen.'],
   'fragen': [['Was bedeutet Scharbock?', 'Skorbut', 'Schaden am Bock', 'Sturm'],
@@ -157,12 +157,12 @@ LERNEN = {
              ['Nach wie vielen Tagen zum Arzt?', 'nach drei', 'nach dreißig', 'nie']]},
  'himbeerblatt': {
   'merk': ['Himbeerblätter sind ein altes Frauenkraut bei Regelschmerzen.', 'Zehn Minuten zugedeckt ziehen lassen.', 'In der Schwangerschaft erst mit Hebamme oder Arzt sprechen.'],
-  'fragen': [['Wobei tranken ihn die Frauen?', 'bei Regelschmerzen', 'bei Zahnbruch', 'bei Sonnenbrand'],
+  'fragen': [['Wobei tranken ihn die Frauen?', 'bei Regelschmerzen', 'bei einem abgebrochenen Zahn', 'bei Sonnenbrand'],
              ['Wie lange zieht er?', 'zehn Minuten', 'zehn Sekunden', 'über Nacht im Ofen'],
              ['Jemand ist schwanger. Was gilt?', 'erst Hebamme oder Arzt fragen', 'kannenweise trinken', 'kalt trinken']]},
  'hagebutte': {
   'merk': ['Hagebutten haben sehr viel Vitamin C.', 'Kerne und Härchen werden gründlich entfernt.', 'Bei den Gelenken zeigen Studien nur etwas für besondere Auszüge, nicht für den Tee.'],
-  'fragen': [['Was steckt reichlich in Hagebutten?', 'Vitamin C', 'Alkohol', 'Salz'],
+  'fragen': [['Was steckt reichlich in Hagebutten?', 'Vitamin C', 'viel Alkohol', 'Salz'],
              ['Was muss heraus?', 'Kerne und Härchen', 'die Schale', 'die Farbe'],
              ['Wie trocknet man sie?', 'bei milder Wärme', 'im Backofen auf höchster Stufe', 'in Wasser']]},
  'weissdorn': {
@@ -172,13 +172,13 @@ LERNEN = {
              ['Plötzlich Schmerzen in der Brust. Was tust du?', '112 rufen', 'Tee kochen', 'schlafen gehen']]},
  'maedesuess': {
   'merk': ['Mädesüß enthält einen Verwandten des Aspirins.', 'Man brühte es bei Erkältung und Gliederweh.', 'Wer Aspirin nicht verträgt oder Blutverdünner nimmt, lässt es weg.'],
-  'fragen': [['Womit ist ein Stoff darin verwandt?', 'mit Aspirin', 'mit Zucker', 'mit Kaffee'],
+  'fragen': [['Womit ist ein Stoff darin verwandt?', 'mit Aspirin', 'mit Haushaltszucker', 'mit Kaffee'],
              ['Wer lässt es weg?', 'wer Aspirin nicht verträgt', 'wer gern wandert', 'wer viel schläft'],
-             ['Wie lange zieht der Tee?', 'zehn Minuten', 'zwei Tage', 'gar nicht']]},
+             ['Wie lange zieht der Tee?', 'zehn Minuten', 'zwei ganze Tage lang', 'gar nicht']]},
  'hirtentaeschel': {
   'merk': ['Hirtentäschel ist ein altes Kraut zum Blutstillen.', 'Fünfzehn Minuten ziehen lassen.', 'In der Schwangerschaft nie, und ungewohnte Blutungen gehören zum Arzt.'],
   'fragen': [['Woher kommt der Name?', 'die Schötchen sehen wie Hirtentaschen aus', 'Hirten tragen ihn in der Tasche', 'er wächst nur beim Schäfer'],
-             ['Wer trinkt ihn nie?', 'Schwangere', 'Lehrer', 'Gärtner'],
+             ['Wer trinkt ihn nie?', 'Schwangere', 'Lehrerinnen und Lehrer', 'Gärtner'],
              ['Eine Blutung ist ganz ungewohnt. Was zuerst?', 'zum Arzt', 'Tee trinken', 'abwarten']]},
  'lungenkraut': {
   'merk': ['Lungenkraut ist ein altes Hausmittel bei Husten und Heiserkeit.', 'Gefleckte Blätter allein beweisen keine Wirkung.', 'Nicht wochenlang und nicht für Schwangere oder Kinder.'],
@@ -188,6 +188,6 @@ LERNEN = {
  'schluesselblume': {
   'merk': ['Wilde Schlüsselblumen sind geschützt und bleiben stehen.', 'Die Blüten sind ein Schleimlöser bei Husten.', 'Wer Primeln nicht verträgt, trinkt ihn nicht.'],
   'fragen': [['Woher kommen die Blüten?', 'aus dem Garten oder der Apotheke', 'von der Waldwiese', 'aus dem Naturschutzgebiet'],
-             ['Wobei hilft der Tee?', 'bei Husten mit Schleim', 'bei Knochenbruch', 'bei Zahnschmerz'],
-             ['Wer lässt ihn weg?', 'wer Primeln nicht verträgt', 'wer gern singt', 'wer Brot backt']]},
+             ['Wobei hilft der Tee?', 'bei Husten mit Schleim', 'bei einem Knochenbruch am Bein', 'bei Zahnschmerz'],
+             ['Wer lässt ihn weg?', 'wer Primeln nicht verträgt', 'wer gern und viel beim Arbeiten singt', 'wer Brot backt']]},
 }

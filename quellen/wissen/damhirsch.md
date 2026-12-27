@@ -36,7 +36,7 @@ Quellen: Wikipedia „Damhirsch“ (Lebensraum, Brunft Anfang Oktober bis Mitte 
    - ✔ einen langen Schwanz, der oft in Bewegung ist · ✘ ein Fell mit gelben Längsstreifen · ✘ Stoßzähne wie das Wildschwein
 3. Am Hinterteil trägt er eine **helle Fläche mit schwarzem Rand** (den **Spiegel**). Das Reh hat einen rein hellen Spiegel.
    - Frage: Woran erkennst du das Damwild von hinten?
-   - ✔ heller Spiegel mit schwarzem Rand · ✘ leuchtend roter Fleck ohne Rand · ✘ gar kein heller Fleck
+   - ✔ heller Spiegel mit schwarzem Rand · ✘ ein leuchtend roter Fleck ohne jeden Rand · ✘ gar kein heller Fleck
 
 Quellen: Wikipedia „Damhirsch“ (Spiegel mit schwarzem Rand, langer Wedel, Unterschiede zum Rothirsch).
 
@@ -72,7 +72,7 @@ Quellen: Wikipedia „Damhirsch“ (Gewichtsverlust, Brunftkuhlen, Sehen, Rieche
    - ✔ nein, das Geweih wird jedes Jahr neu und hängt am Futter · ✘ ja, jedes Ende steht für genau ein Jahr · ✘ ja, weil das Geweih nie abgeworfen wird
 2. Wenn Damwild mit **steifen Beinen** auf der Stelle **hochfedert** („Prellsprünge“), mit hörbarem Aufschlag, ist etwas los: Es kann **Alarm** sein, bei Kälbern auch Spiel. Siehst du das, hat man dich vielleicht **bemerkt**: Dann ruhig stehen bleiben oder zurückgehen.
    - Frage: Was können hohe Sprünge auf der Stelle beim Damwild bedeuten?
-   - ✔ Alarm: etwas hat das Rudel aufmerksam gemacht · ✘ Das Rudel schläft gleich ein. · ✘ Die Tiere wollen Menschen angreifen.
+   - ✔ Alarm: etwas hat das Rudel aufmerksam gemacht · ✘ Das ganze Rudel legt sich gleich zum Schlafen hin. · ✘ Die Tiere wollen Menschen angreifen.
 3. **Abwurfstangen** darfst du **nicht einfach mitnehmen**: Sie gehören nach **§ 1 Absatz 5 Bundesjagdgesetz** dem **Jagdausübungsberechtigten**. Auch Fallwild steht ihm zu. Frag nach.
    - Frage: Du findest eine Geweihstange im Wald. Was gilt?
    - ✔ sie gehört dem Jagdberechtigten, also nachfragen · ✘ sie gehört immer dem, der sie findet · ✘ sie gehört dem nächsten Grundschulkind

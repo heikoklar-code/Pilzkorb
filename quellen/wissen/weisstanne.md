@@ -46,7 +46,7 @@ Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; Waldpädagogik 
    - ✔ Sie verträgt Trockenheit und Sturm besser als die Fichte. · ✘ Sie wächst doppelt so schnell wie jeder andere Baum. · ✘ Rehe fressen sie nie.
 2. Kleine **Rindenläuse** saugen an Tannen und geben süßen **Honigtau** ab. Daraus machen Bienen den dunklen **Tannenhonig**. Er ist selten: Im Schwarzwald gibt es ihn nur etwa alle **zwei bis drei Jahre**.
    - Frage: Woraus machen Bienen Tannenhonig?
-   - ✔ aus Honigtau, den Läuse an der Tanne abgeben · ✘ aus den Blüten der Tanne · ✘ aus Tannenharz
+   - ✔ aus Honigtau, den Läuse an der Tanne abgeben · ✘ aus dem Nektar der großen, bunten Tannenblüten · ✘ aus Tannenharz
 3. Die **Tannenmistel** wächst **nur** auf der Weißtanne, Vögel tragen ihre Samen weiter. In trockenen Sommern **verbraucht** sie weiter viel Wasser und **schwächt** den Baum noch mehr. Viele Misteln sind darum ein Warnzeichen.
    - Frage: Warum ist viel Mistel für eine Tanne im Dürresommer schlecht?
    - ✔ Sie verbraucht weiter Wasser und verstärkt den Trockenstress. · ✘ Sie nimmt der Tanne alle Zapfen weg. · ✘ Sie vergiftet den Boden.

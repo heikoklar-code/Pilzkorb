@@ -21,6 +21,6 @@ STUFE = [{'k': 'tramete',
         'aus der eigenen Küche ist nicht dasselbe und ersetzt keine Behandlung. Wer eine Krebsbehandlung hat oder Mittel nimmt, die die Abwehr dämpfen, spricht vorher mit dem Arzt. Schwangere, '
         'Stillende und Menschen mit Pilzallergie lassen ihn weg. Dunkler Stuhl oder dunklere Fingernägel können vorkommen.']}]
 LERNEN = {'tramete': {'merk': ['Die echte Schmetterlingstramete hat unten winzige Poren.', 'Ihren Sud kocht man ein bis zwei Stunden, kurz aufgießen reicht nicht.', 'Er ersetzt keine Behandlung beim Arzt.'],
-             'fragen': [['Wie sieht die Unterseite der Schmetterlingstramete aus?', 'voller winziger Poren', 'ganz glatt', 'mit Lamellen'],
-                        ['Wie lange köchelt der Sud?', 'ein bis zwei Stunden', 'eine Minute', 'gar nicht'],
+             'fragen': [['Wie sieht die Unterseite der Schmetterlingstramete aus?', 'voller winziger Poren', 'ganz glatt', 'mit langen, dünnen Lamellen'],
+                        ['Wie lange köchelt der Sud?', 'ein bis zwei Stunden', 'nur eine einzige Minute', 'gar nicht'],
                         ['Jemand ist gerade in Krebsbehandlung. Was gilt?', 'erst mit dem Arzt sprechen', 'die Behandlung abbrechen', 'doppelt so viel trinken']]}}

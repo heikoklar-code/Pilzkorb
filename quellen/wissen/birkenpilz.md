@@ -4,7 +4,7 @@ Kategorie: Pilze · Bild im Spiel: `birken`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Birkenpilz ist ein **Röhrling**: Unter dem Hut hat er **Röhren** wie ein Schwamm, keine Lamellen. Der Hut ist **graubraun bis braun**, bei Regen oft schmierig.
    - Frage: Was hat der Birkenpilz unter dem Hut?
-   - ✔ Röhren wie ein Schwamm · ✘ weiße Lamellen · ✘ kleine Stacheln
+   - ✔ Röhren wie ein Schwamm · ✘ dicht stehende weiße Lamellen · ✘ kleine Stacheln
 2. Sein Erkennungszeichen ist der **schlanke, weißliche Stiel** mit **schwarzgrauen Schuppen**, wie mit grobem Bleistift getupft. Darum heißen er und seine Verwandten **Raufußröhrlinge**.
    - Frage: Woran erkennst du den Birkenpilz am Stiel?
    - ✔ weißlicher Stiel mit schwarzgrauen Schuppen · ✘ dicker Stiel mit hellem Netz · ✘ gelber Stiel mit Ring
@@ -46,7 +46,7 @@ Quellen: quellen/wissen/steinpilz.md und gallenroehrling.md (Netz, rosa Röhren,
    - ✔ weil er mit der Birke Mineralstoffe gegen Zucker tauscht · ✘ weil er sich nur von gefallener Birkenrinde ernährt · ✘ weil seine Sporen nur im Schatten weißer Stämme keimen
 2. Unter dem Namen Birkenpilz laufen **mehrere nah verwandte Arten**, zum Beispiel der **Moor-Birkenpilz** und der **Grobschuppige Birkenpilz**. Auch die **Birken-Rotkappe** lebt nur mit Birken.
    - Frage: Was verbirgt sich hinter dem Namen „Birkenpilz“?
-   - ✔ mehrere nah verwandte Arten, die an Birken leben · ✘ eine einzige Art, die überall gleich aussieht · ✘ junge Steinpilze, die unter Birken stehen
+   - ✔ mehrere nah verwandte Arten, die an Birken leben · ✘ eine einzige Art, die überall gleich aussieht · ✘ junge Steinpilze, die nur zufällig unter Birken stehen
 3. Wie viel **radioaktives Cäsium** aus Tschernobyl ein Pilz aufnimmt, hängt davon ab, **in welcher Bodenschicht** sein Geflecht wächst. Selbst an nahen Fundorten schwanken die Werte stark. Am höchsten sind sie in Teilen Süddeutschlands. Rat: nicht mehr als **200 bis 250 g Wildpilze pro Woche**.
    - Frage: Wovon hängt die Cäsium-Belastung eines Pilzes vor allem ab?
    - ✔ von der Art, der Bodenschicht ihres Geflechts und dem Fundort · ✘ von der Farbe seines Hutes und der Länge seines Stiels · ✘ nur davon, ob es beim Sammeln gerade geregnet hat
@@ -69,7 +69,7 @@ Quellen: BfR „Risiko Pilze“ (mindestens 15 Minuten, Röhren vom Hut leicht l
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Pilze, die sich verfärben, sind giftig.“** Das stimmt **nicht**. Der Birkenpilz wird beim Kochen schwarz und ist essbar. Der tödliche Knollenblätterpilz verfärbt sich gar nicht.
    - Frage: Stimmt es, dass Pilze, die sich verfärben, giftig sind?
-   - ✔ Nein, die Farbe sagt nichts über Gift. · ✘ Ja, jede Verfärbung zeigt Gift. · ✘ Ja, aber nur beim Kochen.
+   - ✔ Nein, die Farbe sagt nichts über Gift. · ✘ Ja, jede Verfärbung zeigt an, dass Gift darin ist. · ✘ Ja, aber nur beim Kochen.
 2. Ebenso falsch ist: **„Alle Röhrlinge sind essbar.“** Der Satansröhrling ist giftig, der Gallenröhrling ungenießbar bitter. Auch bei Röhrlingen bestimmt man **jede Art einzeln**.
    - Frage: Sind alle Röhrlinge essbar?
    - ✔ Nein, es gibt giftige und sehr bittere Röhrlinge. · ✘ Ja, Röhrlinge sind immer essbar. · ✘ Ja, wenn sie unter Birken wachsen.

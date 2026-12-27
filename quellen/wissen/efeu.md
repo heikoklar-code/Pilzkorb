@@ -7,7 +7,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `efeu` · Giftig: die Beeren ni
    - ✔ blauschwarz, in Kugeln an einer Kletterpflanze · ✘ rot, einzeln an einer Wiesenpflanze · ✘ gelb und groß wie Birnen
 2. Efeu ist **giftig**. Schon **wenige Beeren** können **Erbrechen, Durchfall, Brennen im Hals** oder Krämpfe auslösen.
    - Frage: Was können schon wenige Efeubeeren auslösen?
-   - ✔ Erbrechen, Durchfall und Brennen im Hals · ✘ gar nichts · ✘ Heißhunger auf Kuchen
+   - ✔ Erbrechen, Durchfall und Brennen im Hals · ✘ gar nichts, die Beeren sind für Menschen völlig harmlos · ✘ Heißhunger auf Kuchen
 3. Bei Verzehr gleich den **Giftnotruf** oder die **112** anrufen. **Kein Erbrechen auslösen**, keine Milch.
    - Frage: Was tust du, wenn jemand Efeubeeren gegessen hat?
    - ✔ Giftnotruf anrufen, kein Erbrechen auslösen · ✘ viel Milch geben · ✘ bis morgen warten
@@ -36,7 +36,7 @@ Quellen: waldwissen.net „Efeu, der immergrüne Kletterer“; NABU „Herbstlic
    - ✔ Efeu klettert ohne Dornen, die Schlehe ist ein Dornstrauch. · ✘ Schlehen klettern an Mauern. · ✘ Beide haben Stacheln.
 3. Efeu blüht erst, wenn die Pflanze **mehrere Jahre alt** ist, meist nach **8 bis 10 Jahren**. Junger Efeu hat also noch keine Beeren.
    - Frage: Warum hat junger Efeu keine Beeren?
-   - ✔ Er blüht erst nach vielen Jahren. · ✘ Er ist ein anderes Kraut. · ✘ Er blüht nur nachts.
+   - ✔ Er blüht erst nach vielen Jahren. · ✘ Er ist in Wahrheit ein ganz anderes Kraut. · ✘ Er blüht nur nachts.
 
 Quellen: waldwissen.net „Efeu“; Utopia „Ist Efeu giftig?“.
 

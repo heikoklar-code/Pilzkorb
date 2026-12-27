@@ -17,7 +17,7 @@ Quellen: NABU „Zilpzalp“ (Vogelporträt: Gesang, Größe, Färbung, Überaug
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er ist einer der **ersten Rückkehrer** im Frühling: Ab **Ende Februar und im März** kommt er zurück. Im Herbst zieht er von **Mitte August bis Oktober** weg, vor allem in den **Mittelmeerraum**. Immer mehr bleiben auch im Winter in Deutschland, vor allem im Westen.
    - Frage: Wann kommt der Zilpzalp im Frühling zurück?
-   - ✔ schon ab Ende Februar und im März · ✘ erst im Juli · ✘ gar nicht, er lebt nur in Afrika
+   - ✔ schon ab Ende Februar und im März · ✘ erst mitten im Juli, wenn die Jungen anderer Vögel fliegen · ✘ gar nicht, er lebt nur in Afrika
 2. Er lebt in **lichten Wäldern, Parks und wilden Gärten** mit vielen Büschen und hohem Kraut. Gern hat er feuchte Wälder mit Erlen. Einen aufgeräumten Buchenwald ohne Unterwuchs meidet er.
    - Frage: Wo lebt der Zilpzalp gern?
    - ✔ in lichten Wäldern und wilden Gärten mit Büschen und hohem Kraut · ✘ in ganz kahlen Buchenwäldern ohne Büsche · ✘ auf dem offenen Acker
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Zilpzalp“; NABU „Zilpzalp“.
    - ✔ damit sie keine Nester am Boden und Jungtiere stören · ✘ damit sie nicht nass werden · ✘ weil Hunde im Frühling nicht laufen dürfen
 3. **Kein Gift gegen Blattläuse** spritzen, wo Vögel brüten. Der Zilpzalp und seine Jungen brauchen genau diese kleinen Insekten. Gift nimmt ihnen das Futter.
    - Frage: Warum schadet Gift gegen Blattläuse dem Zilpzalp?
-   - ✔ weil es ihm und seinen Jungen das Futter nimmt · ✘ weil er Gift gern trinkt · ✘ gar nicht, er frisst nur Samen
+   - ✔ weil es ihm und seinen Jungen das Futter nimmt · ✘ weil er Gift gern trinkt · ✘ gar nicht, weil er sich nur von Samen und Beeren ernährt
 
 Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; quellen/wissen/amsel.md; ERGO-Ratgeber und Landeshauptstadt Hannover „Anleinpflicht während der Brut- und Setzzeit 2026“.
 
@@ -72,7 +72,7 @@ Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; quellen/wissen/amsel.md;
    - ✔ um Vögel auch ohne Sehen sicher zu erkennen · ✘ damit die Vögel näherkommen · ✘ um Vögel zu fangen
 2. Der Zilpzalp gilt als **Frühlingsbote**: Wenn er singt, ist der Winter fast vorbei und die Brutzeit beginnt. Das passt zur alten und heute gesetzlichen Regel: **Ab 1. März** keine Hecken und Gebüsche mehr stark schneiden oder roden.
    - Frage: Der Zilpzalp singt wieder. Was solltest du jetzt nicht mehr tun?
-   - ✔ Hecken und Gebüsch stark zurückschneiden · ✘ Vögel beobachten · ✘ im Garten spazieren gehen
+   - ✔ Hecken und Gebüsch stark zurückschneiden · ✘ Vögel beobachten · ✘ bei schönem Wetter im Garten spazieren gehen
 3. Alter Irrtum: Ein Nest **am Boden** sei „falsch gebaut“ und müsse **höher gesetzt** werden. Das stimmt **nicht**: Der Zilpzalp baut immer so. Also: **nicht anfassen**, Abstand halten und die Stelle in Ruhe lassen.
    - Frage: Du findest ein kugeliges Vogelnest dicht am Boden. Was tust du?
    - ✔ nicht anfassen und die Stelle in Ruhe lassen · ✘ es höher in einen Baum setzen · ✘ es mit nach Hause nehmen

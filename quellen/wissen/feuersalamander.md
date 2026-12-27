@@ -20,7 +20,7 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 �
    - ✔ unter Totholz, Wurzeln und in Felsspalten · ✘ hoch oben in den Baumkronen · ✘ mitten auf sonnigen Wiesen
 2. Seine Haut trocknet leicht aus. Darum ist er vor allem **nachts und bei Regen** unterwegs, meist erst ab etwa **8 °C**. Etwa von **Ende Oktober bis Ende Februar** hält er **Winterruhe** in frostfreien Verstecken im Boden.
    - Frage: Wann siehst du einen Feuersalamander am ehesten?
-   - ✔ in einer milden, regnerischen Nacht · ✘ an einem heißen, trockenen Mittag · ✘ im Januar auf dem Schnee
+   - ✔ in einer milden, regnerischen Nacht · ✘ an einem heißen, trockenen Sommermittag · ✘ im Januar auf dem Schnee
 3. Der Feuersalamander legt **keinen Laich**. Das Weibchen setzt **fertig entwickelte Larven** von **Februar bis Mai** in **kühle Quellbäche**, Quelltümpel oder sogar Brunnen. Die Larven brauchen **sauberes Wasser ohne Raubfische**.
    - Frage: Wie bekommt der Feuersalamander Nachwuchs?
    - ✔ Das Weibchen setzt lebende Larven in kühle Quellbäche. · ✘ Er legt Laichschnüre in große Teiche. · ✘ Die Jungen schlüpfen aus Eiern im Laub.
@@ -30,7 +30,7 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 �
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. **Feuersalamander-Larven** erkennt man an einem **gelben Fleck am Ansatz jedes Beines**. Molchlarven sehen ähnlich aus, haben diese Flecken aber nicht.
    - Frage: Woran erkennst du eine Feuersalamander-Larve im Bach?
-   - ✔ an einem gelben Fleck am Ansatz jedes Beines · ✘ an roten Punkten auf dem Kopf · ✘ an einem Panzer auf dem Rücken
+   - ✔ an einem gelben Fleck am Ansatz jedes Beines · ✘ an roten Punkten auf dem Kopf · ✘ an einem harten kleinen Panzer auf ihrem Rücken
 2. **Molche** leben zur Paarungszeit im Wasser und haben einen **seitlich flachen Ruderschwanz**. Der Feuersalamander lebt an Land, paart sich an Land und hat einen **runden Schwanz**.
    - Frage: Woran unterscheidest du einen erwachsenen Feuersalamander von einem Molch?
    - ✔ Der Salamander hat einen runden Schwanz, der Molch einen flachen Ruderschwanz. · ✘ Der Salamander hat Flügel. · ✘ Der Molch ist immer gelb gefleckt.
@@ -46,7 +46,7 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 (g
    - ✔ Es kann den Samen mehrere Jahre im Körper speichern. · ✘ Es wechselt im Winter das Geschlecht. · ✘ Die Larven entstehen von allein im Bachwasser.
 2. Die **Salamanderpest** (Pilz **Bsal**, mit dem Tierhandel aus Asien eingeschleppt) zerfrisst die Haut: runde, **schwarz umrandete** Wunden und Geschwüre. Am Anfang sieht man oft **nichts**, der Tod folgt meist nach **12 bis 18 Tagen**. Sicher nachweisen kann man ihn nur im Labor mit einem **Hautabstrich**.
    - Frage: Warum reicht ein Blick nicht, um einen Salamander für gesund zu erklären?
-   - ✔ Am Anfang sind oft noch keine Wunden zu sehen. · ✘ Kranke Salamander werden unsichtbar. · ✘ Die Pest befällt nur die Zunge.
+   - ✔ Am Anfang sind oft noch keine Wunden zu sehen. · ✘ Kranke Salamander werden schon am ersten Tag fast unsichtbar. · ✘ Die Pest befällt nur die Zunge.
 3. **Frösche und Kröten** können den Pilz wohl auf der Haut tragen, **ohne krank zu werden**. Außerdem bildet er **Dauersporen**, die lange in Boden und Wasser überleben. Darum ist er nach einem Ausbruch kaum wieder loszuwerden.
    - Frage: Warum ist die Salamanderpest so schwer wieder loszuwerden?
    - ✔ Frösche können sie unbemerkt tragen, und Dauersporen überleben lange. · ✘ Sie lebt nur in der Luft und fliegt immer weiter. · ✘ Sie wird jedes Jahr neu eingeschleppt, weil der Pilz sofort stirbt.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Feuersalamander“; AGES Österreich „Chytridiomykose: I
    - ✔ Schlamm abbürsten, dann mit 70-prozentigem Alkohol desinfizieren · ✘ kurz im nächsten Bach abspülen · ✘ nass in den Kofferraum stellen
 3. Das Fleckenmuster ist so **einmalig wie ein Fingerabdruck**. Ein Foto **von oben** auf den Rücken zeigt Fachleuten, ob es dasselbe Tier wie früher ist. So lässt sich verfolgen, wer überlebt, **ohne das Tier zu fangen**.
    - Frage: Wozu ist ein Foto vom Rücken eines Feuersalamanders gut?
-   - ✔ Man erkennt das einzelne Tier am Muster wieder. · ✘ Man liest daraus ab, ob er giftig ist. · ✘ Man kann damit die Wassertemperatur messen.
+   - ✔ Man erkennt das einzelne Tier am Muster wieder. · ✘ Man liest daraus ab, ob er giftig ist. · ✘ Man kann damit die Temperatur des Bachwassers ziemlich genau messen.
 
 Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desinfektionsanleitung“ (2024); NABU „Salamanderpest“ (Hygiene); AGES Österreich „Chytridiomykose“; DGHT, Broschüre „Feuersalamander 2016“
 
@@ -75,7 +75,7 @@ Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desi
    - ✔ Weil sich Feuersalamander gern in feuchtem Holz verstecken. · ✘ Weil Salamander Holz zum Brennen bringen. · ✘ Weil Salamander das Holz schneller trocknen.
 3. **„Regenwetter ist Salamanderwetter.“** Das stimmt: In milden, nassen Nächten sind besonders viele auf **Waldwegen und Straßen** unterwegs. Dann geht und fährt man dort **langsam** und schaut auf den Boden.
    - Frage: Wann musst du auf Waldwegen besonders auf Feuersalamander achten?
-   - ✔ in milden, regnerischen Nächten · ✘ an trockenen Sommermittagen · ✘ bei starkem Frost
+   - ✔ in milden, regnerischen Nächten · ✘ an trockenen, heißen Sommermittagen · ✘ bei starkem Frost
 
 Quellen: DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58; Bayerisches Landesamt für Umwelt „Feuersalamander“; studyflix „Feuersalamander“
 
@@ -85,7 +85,7 @@ Quellen: DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt f
    - ✔ Sie zählen Larven auf einer festen Bachstrecke, mehrmals im Jahr. · ✘ Sie fangen alle erwachsenen Tiere im Wald ein. · ✘ Sie zählen die Rufe in der Nacht.
 2. Die Larven brauchen **Bäche ohne ausgesetzte Fische**, sie fressen Bachflohkrebse und Insektenlarven. Wird das Futter knapp und sind es viele, **fressen Larven sogar einander**. Also: **keine Fische** in Quellbäche und Waldtümpel setzen, Quellen nicht in Rohre fassen, Totholz liegen lassen.
    - Frage: Was schadet den Salamanderlarven besonders?
-   - ✔ Fische, die jemand in den Quellbach setzt · ✘ Totholz am Ufer · ✘ Bachflohkrebse im Wasser
+   - ✔ Fische, die jemand in den Quellbach setzt · ✘ Totholz am Ufer · ✘ viele Bachflohkrebse, die unter den Steinen leben
 3. Salamander und Molche **nie mitnehmen oder umsetzen**, auch nicht in den eigenen Garten: Jedes versetzte Tier kann die Salamanderpest in ein neues Gebiet tragen. Ein Tier kann über **20 Jahre** alt werden und bleibt seinem Versteck und seinem Bach treu.
    - Frage: Warum setzt man Feuersalamander nicht in ein anderes Gebiet um?
    - ✔ Er kann die Pest verschleppen und gehört an seinen angestammten Platz. · ✘ Er wird dort sofort unsichtbar. · ✘ Er stirbt nach einem Tag an Heimweh.

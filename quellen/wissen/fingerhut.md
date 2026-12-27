@@ -20,7 +20,7 @@ Quellen: BfR „Giftgarten: Roter Fingerhut“ (zweijährig, runzlige Blattroset
    - ✔ auf Lichtungen, Kahlschlägen und an Waldwegen · ✘ nur im Wasser von Teichen · ✘ nur auf kahlen Felsen am Meer
 2. Er blüht etwa von **Juni bis August**, im **zweiten Jahr**.
    - Frage: Wann blüht er?
-   - ✔ im Sommer des zweiten Jahres · ✘ im Winter des ersten Jahres · ✘ jeden Frühling ab März
+   - ✔ im Sommer des zweiten Jahres · ✘ im Winter des ersten Jahres · ✘ jedes Jahr wieder schon ab Anfang März
 3. Nach Stürmen oder Holzernte kann er **in großer Zahl** auftauchen, denn seine winzigen Samen **warten lange im Boden** auf Licht.
    - Frage: Warum ist er nach Holzfällungen oft plötzlich da?
    - ✔ Seine Samen warteten im Boden auf Licht. · ✘ Förster pflanzen ihn dort als Futter. · ✘ Er wandert mit seinen Wurzeln herbei.
@@ -43,7 +43,7 @@ Quellen: BfR Fragen und Antworten zu Giftpflanzen (Verwechslung Beinwell und Fin
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Ein Stängel trägt **50 bis 100 Blüten**. Die dunklen, weiß umrandeten **Flecken** und die Haare innen leiten **Hummeln** und andere Bienen hinein, sie bestäuben ihn.
    - Frage: Wer bestäubt den Fingerhut vor allem?
-   - ✔ Hummeln und andere Bienen · ✘ Fledermäuse in der Nacht · ✘ Schnecken nach Regen
+   - ✔ Hummeln und andere Bienen · ✘ Fledermäuse, die in warmen Nächten fliegen · ✘ Schnecken nach Regen
 2. Aus Stoffen des Fingerhuts wurden **Herzmittel** gemacht. Die richtige Menge liegt **sehr nah an der giftigen**, darum dosiert das nur die Medizin.
    - Frage: Warum macht man daraus nie selbst ein Mittel?
    - ✔ Heil- und Giftmenge liegen sehr dicht beieinander. · ✘ Die Pflanze verliert sofort jede Wirkung. · ✘ Es ist nur an Sonntagen wirksam.
@@ -62,7 +62,7 @@ Quellen: NABU „Der Rote Fingerhut im Porträt“; BfR „Roter Fingerhut“; P
    - ✔ Giftnotruf anrufen und zum Arzt gehen · ✘ abwarten, bis es schlimm wird · ✘ Salzwasser zum Erbrechen geben
 3. **Kein Erbrechen auslösen.** Reste aus dem Mund holen, etwas **Wasser** geben und ein Stück der **Pflanze mitnehmen**.
    - Frage: Was machst du bis zur Hilfe richtig?
-   - ✔ Mundreste entfernen und Wasser geben · ✘ Finger in den Hals stecken · ✘ viel warme Milch trinken lassen
+   - ✔ Mundreste entfernen und Wasser geben · ✘ Finger in den Hals stecken · ✘ gleich reichlich warme Milch zu trinken geben
 
 Quellen: BfR „Roter Fingerhut“ (Symptome, immer Giftinformationszentrum und Arzt); BfR und Apotheken Umschau (kein Erbrechen auslösen, Wasser).
 

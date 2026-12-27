@@ -23,7 +23,7 @@ Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
    - ✔ von Juni bis Oktober, vor allem nach Regen · ✘ im Januar bei Frost · ✘ nur im März
 3. Oft stehen die Pilze in **Kreisen**, den sogenannten Hexenringen.
    - Frage: Wie stehen Wiesenchampignons oft?
-   - ✔ in Kreisen, sogenannten Hexenringen · ✘ immer einzeln im Moor · ✘ nur in Höhlen
+   - ✔ in Kreisen, sogenannten Hexenringen · ✘ immer einzeln im Moor · ✘ nur in feuchten Höhlen und alten Kellern
 
 Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
 
@@ -82,7 +82,7 @@ Quellen: pilze.ch „Agaricus“; Wikipedia „Zucht-Champignon“; 123pilzsuche
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute teilen Champignons nach der **Verfärbung** ein: **Rötende** und **gilbende** Arten. Der Wiesenchampignon verfärbt sich kaum, höchstens **schwach rötlich** in der Stielspitze.
    - Frage: Wie verfärbt sich das Fleisch des Wiesenchampignons?
-   - ✔ kaum, höchstens schwach rötlich · ✘ sofort kräftig chromgelb · ✘ tiefblau wie manche Röhrlinge
+   - ✔ kaum, höchstens schwach rötlich · ✘ sofort und kräftig chromgelb, besonders unten am Fuß · ✘ tiefblau wie manche Röhrlinge
 2. Zwei feine Merkmale: Sein **Sporenpulver ist purpurbraun**, und die **Stielbasis ist nie knollig**, sondern eher etwas schmaler.
    - Frage: Welche zwei Merkmale passen zum Wiesenchampignon?
    - ✔ purpurbraunes Sporenpulver, keine Knolle · ✘ weißes Sporenpulver, dicke Knolle · ✘ gelbes Sporenpulver, häutige Scheide

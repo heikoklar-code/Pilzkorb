@@ -10,7 +10,7 @@ Kategorie: Vögel · Bild im Spiel: `kolkrabe`
    - ✔ am keilförmigen, spitz zulaufenden Schwanz · ✘ an einem tief gegabelten Schwanz · ✘ an weißen Flügelspitzen
 3. Sein Ruf ist **tief, rau und gurgelnd**, etwa **„korrp“** oder **„klong“**. Er klingt ganz anders als das helle „krah“ der Krähe. Wer den tiefen Ruf hört, weiß: Hier ist ein Rabe, auch wenn man ihn nicht sieht.
    - Frage: Wie klingt der Ruf des Kolkraben?
-   - ✔ tief und gurgelnd, etwa „korrp“ · ✘ hell und hoch wie „zilp zalp“ · ✘ wie ein Katzen-Miauen
+   - ✔ tief und gurgelnd, etwa „korrp“ · ✘ hell und hoch wie „zilp zalp“, immer wieder · ✘ wie ein Katzen-Miauen
 
 Quellen: NABU „Kolkrabe“ (Vogelporträt: 54 bis 67 cm, Spannweite 115 bis 130 cm, etwa so groß wie ein Mäusebussard, schwarz mit Metallschimmer, Rufe „groog“ und „korrp“); NABU „Rabenvögel im Vergleich“ (größter Rabenvogel und größter Singvogel, schwerer Schnabel, tiefe Rufe); Wikipedia „Kolkrabe“ (großer Schnabel, struppige Kehlfedern, keilförmiger Schwanz im Flug, Name „Kolk“ nach dem Ruf).
 
@@ -43,7 +43,7 @@ Quellen: NABU „Rabenvögel im Vergleich“ (Rabenkrähe ganz schwarz, Saatkrä
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Er frisst fast alles, vor allem **Aas**: tote Rehe, Wildschweine und Fallwild. Damit ist er eine **Gesundheitspolizei** des Waldes. Rabenvögel **rotten** andere Vögel **nicht aus**, ihr Bestand wächst nur, soweit Futter und Brutplätze reichen.
    - Frage: Was stimmt über den Kolkraben?
-   - ✔ Er räumt Aas weg und rottet keine Vögel aus. · ✘ Er vermehrt sich ohne jede Grenze. · ✘ Er frisst nur lebende Vögel.
+   - ✔ Er räumt Aas weg und rottet keine Vögel aus. · ✘ Er vermehrt sich ohne jede Grenze. · ✘ Er frisst ausschließlich lebende, gesunde Vögel.
 2. Er ist **sehr klug**: Er versteckt Futter, merkt sich die Verstecke und kann Laute anderer Tiere nachahmen. Kolkraben wissen, wer sie gesehen hat, wenn sie etwas verstecken.
    - Frage: Was macht der Kolkrabe mit Futter, das er gerade nicht braucht?
    - ✔ Er versteckt es und merkt sich das Versteck. · ✘ Er wirft es in einen Bach. · ✘ Er schenkt es den Krähen.
@@ -62,7 +62,7 @@ Quellen: NABU „Kolkrabe“ (Nahrung: Früchte, Getreide, kleine Wirbeltiere, I
    - ✔ gute Herdenpflege und Nachgeburten schnell wegräumen · ✘ Giftköder auslegen · ✘ die Raben abschießen
 3. Der größte Feind des Raben ist heute **illegale Verfolgung**: Abschuss und **Gift**. Findest du einen toten Raben neben einem Köder: **nichts anfassen**, Fotos machen und die **Polizei** rufen.
    - Frage: Du findest einen toten Raben neben einem verdächtigen Fleischköder. Was tust du?
-   - ✔ nichts anfassen, Fotos machen und die Polizei rufen · ✘ den Köder an einen anderen Ort legen · ✘ den Raben für den Garten mitnehmen
+   - ✔ nichts anfassen, Fotos machen und die Polizei rufen · ✘ den Köder vorsichtig nehmen und an einen abgelegenen Ort bringen · ✘ den Raben für den Garten mitnehmen
 
 Quellen: NABU „Rabenvögel: Vorurteile und Fakten“ (Kolkrabe jagdrechtlich mit ganzjähriger Schonzeit; Rabenkrähe, Elster und Eichelhäher nach Landesrecht jagdbar; Lämmer: oft tote oder schwache Tiere, schlechte Tierpflege als Ursache); Wikipedia „Kolkrabe“ (Brandenburger Studie: Vorwürfe meist nicht belegt oder übertrieben, Nachgeburten und Kadaver als Lockmittel, Herdenmanagement); NABU „Kolkrabe“ (Gefahren: illegale Jagd und Vergiftung); Bayerisches Landesamt für Umwelt „Illegale Greifvogelverfolgung“ (Fundsituation nicht verändern, Polizei); quellen/wissen/maeusebussard.md.
 

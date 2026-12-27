@@ -20,7 +20,7 @@ Quellen: Wikipedia „Gartenkreuzspinne“ (Kreuzzeichnung, wechselnde Grundfarb
    - ✔ in Gärten, Obstwiesen und Hecken · ✘ nur in Höhlen · ✘ nur unter Wasser
 2. Am besten sieht man sie im **Spätsommer und Herbst**, etwa **Juli bis September**. Dann sind die Weibchen ausgewachsen und die Netze am größten.
    - Frage: Wann siehst du die meisten großen Kreuzspinnen?
-   - ✔ im Spätsommer und Herbst · ✘ im Januar bei Schnee · ✘ nur im März
+   - ✔ im Spätsommer und Herbst · ✘ im Januar, wenn Schnee liegt · ✘ nur im März
 3. Das Netz ist **20 bis 50 cm** groß. Sie baut es oft **frühmorgens** neu, etwa alle ein bis zwei Tage. Am Morgen glitzert **Tau** darin, dann siehst du die Netze am besten.
    - Frage: Wann siehst du Spinnennetze am besten?
    - ✔ am Morgen, wenn Tau darin glitzert · ✘ in der Mittagssonne · ✘ nur nachts im Dunkeln

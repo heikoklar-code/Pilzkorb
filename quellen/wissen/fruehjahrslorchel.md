@@ -17,7 +17,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel, Stockmorchel�
 ## Stufe 2 · Lehrling · Wo und wann
 1. Sie wächst von **März bis Mai**, oft **einige Wochen vor den Morcheln**. Wer im zeitigen Frühjahr „Morcheln“ findet, prüft besonders genau.
    - Frage: Wann wächst die Frühjahrslorchel?
-   - ✔ im März bis Mai, oft schon vor den Morcheln · ✘ nur im Oktober · ✘ nur im Hochsommer
+   - ✔ im März bis Mai, oft schon vor den Morcheln · ✘ nur im Oktober, wenn die ersten Nachtfröste kommen · ✘ nur im Hochsommer
 2. Typisch sind **sandige Kiefernwälder**, Kahlschläge, junge Schonungen und Stellen mit **Holzabfällen**. Seltener steht sie im Laubwald.
    - Frage: Wo wächst die Frühjahrslorchel besonders gern?
    - ✔ in sandigen Kiefernwäldern und auf Holzabfällen · ✘ nur auf nassen Wiesen im Gebirge · ✘ nur an alten Eichen in Parks
@@ -49,7 +49,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (bienenwabenarti
    - ✔ weil das Gift mit dem Dampf eingeatmet werden kann · ✘ weil das Gift den Kochtopf angreift · ✘ weil kochendes Wasser neues Gift im Pilz bildet
 3. Die Beschwerden kommen **spät**, meist erst **6 bis 24 Stunden** nach dem Essen: Erbrechen und Durchfall, dann Störungen der Nerven, auch **Leber und Nieren** können leiden.
    - Frage: Wann zeigen sich die ersten Beschwerden?
-   - ✔ meist erst nach 6 bis 24 Stunden · ✘ schon während der Mahlzeit · ✘ erst nach etwa zwei Wochen
+   - ✔ meist erst nach 6 bis 24 Stunden · ✘ sofort, noch während man am Tisch beim Essen sitzt · ✘ erst nach etwa zwei Wochen
 
 Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Wikipedia „Frühjahrs-Giftlorchel“ (Monomethylhydrazin, Raketentreibstoff, Siedepunkt 87 °C).
 
@@ -59,7 +59,7 @@ Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Wikipedia „Frühj
    - ✔ alle Mitesser und alle, die beim Kochen dabei waren · ✘ nur die Person, der es am schlechtesten geht · ✘ nur den Sammler der Pilze
 2. Bei schweren Vergiftungen geben Ärzte **Vitamin B6 (Pyridoxin) und Folsäure** in ärztlicher Dosis. Das ist **nichts für die Hausapotheke**.
    - Frage: Was geben Ärzte bei schwerer Lorchel-Vergiftung zusätzlich?
-   - ✔ Vitamin B6 und Folsäure in ärztlicher Dosis · ✘ viel Milch und starken schwarzen Tee · ✘ Vitamin C aus der Hausapotheke
+   - ✔ Vitamin B6 und Folsäure in ärztlicher Dosis · ✘ viel warme Milch und starken schwarzen Tee mit Zucker · ✘ Vitamin C aus der Hausapotheke
 3. Wie krank jemand wird, ist **nicht vorhersehbar**. Wer früher nichts gemerkt hat, ist **nicht geschützt**, und **mehrere Mahlzeiten** verlaufen oft schwerer.
    - Frage: Jemand hat früher ohne Folgen Lorcheln gegessen. Was heißt das?
    - ✔ nichts, die nächste Mahlzeit kann schwer krank machen · ✘ der Körper ist nun an das Gift gewöhnt · ✘ diese Person kann sie für immer gefahrlos essen
@@ -69,7 +69,7 @@ Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Pyridoxin und Fols�
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher war sie ein **Marktpilz**: Am Münchner Viktualienmarkt wurden um 1900 jedes Jahr etwa **1,5 Tonnen** verkauft. Daher stammt ihr Name **„esculenta“**, das heißt „essbar“. Der Name **täuscht**.
    - Frage: Was bedeutet der wissenschaftliche Name „esculenta“, und stimmt er?
-   - ✔ „essbar“, aber sie ist ein Giftpilz · ✘ „giftig“, und das stimmt · ✘ „Morchel“, und sie ist eine
+   - ✔ „essbar“, aber sie ist ein Giftpilz · ✘ „giftig“, und das stimmt · ✘ „Morchel“, und sie ist tatsächlich eine echte Morchel
 2. Vorsicht bei **alten Rezepten**: Ein finnisches Kochbuch sagte durch einen **Übersetzungsfehler** „Morchel“ statt Lorchel, und so fehlte sogar die Vorbehandlung.
    - Frage: Du findest in einem alten Kochbuch ein Lorchelrezept. Was tust du?
    - ✔ nicht nachkochen, das Rezept ist gefährlich · ✘ nachkochen, gedruckte Rezepte sind geprüft · ✘ nachkochen, aber nur die halbe Menge

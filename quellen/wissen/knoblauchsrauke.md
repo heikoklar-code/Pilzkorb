@@ -4,7 +4,7 @@ Kategorie: Kräuter · Bild im Spiel: `knoblauchsrauke`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Zerreibt man ein Blatt der Knoblauchsrauke, **riecht es nach Knoblauch**. Ein ganzes Blatt riecht kaum: Der Duft entsteht erst, wenn die Zellen **verletzt** werden.
    - Frage: Wann riecht die Knoblauchsrauke nach Knoblauch?
-   - ✔ erst wenn man ein Blatt zerreibt oder kaut · ✘ nur nachts, wenn sie blüht · ✘ gar nie, nur der Name ist so
+   - ✔ erst wenn man ein Blatt zerreibt oder kaut · ✘ nur nachts, solange ihre Blüten weit offen sind · ✘ gar nie, nur der Name ist so
 2. Die unteren Blätter sind **nierenförmig**, die oberen **herzförmig**, beide am Rand **gekerbt**. Im Frühling trägt sie kleine **weiße Blüten mit vier Blütenblättern** in Form eines Kreuzes.
    - Frage: Welche Blüten hat die Knoblauchsrauke?
    - ✔ kleine weiße Blüten mit vier Blütenblättern wie ein Kreuz · ✘ große gelbe Blüten wie der Löwenzahn · ✘ blau-violette Lippenblüten
@@ -17,7 +17,7 @@ Quellen: LfL Bayern, Jutta Kotzi „Essbare Wildkräuter: Knoblauchsrauke“ (20
 ## Stufe 2 · Lehrling · Wo und wann
 1. Sie wächst im **Halbschatten** an **Waldrändern, Hecken**, Gebüschen und Mauern, auf **nährstoffreichem** Boden. Oft steht sie in großen Gruppen.
    - Frage: Wo findest du die Knoblauchsrauke?
-   - ✔ im Halbschatten an Waldrändern und Hecken · ✘ in der prallen Sonne auf Sanddünen · ✘ nur im Wasser von Teichen
+   - ✔ im Halbschatten an Waldrändern und Hecken · ✘ in der prallen Sonne auf trockenen Sanddünen am Meer · ✘ nur im Wasser von Teichen
 2. Sie ist **zweijährig**: Im ersten Jahr bildet sie nur eine **Rosette** aus nierenförmigen Blättern. Erst im zweiten Jahr wächst ein bis **ein Meter** hoher Stängel mit Blüten.
    - Frage: Wie sieht die Knoblauchsrauke im ersten Jahr aus?
    - ✔ nur eine Rosette aus nierenförmigen Blättern · ✘ schon ein Meter hoch mit Schoten · ✘ wie ein kleiner Strauch mit Dornen
@@ -88,7 +88,7 @@ Quellen: Wikipedia „Knoblauchsrauke“ (ältestes heimisches Gewürz, Mittelal
    - ✔ Sie verdrängt dort eingeschleppt andere Pflanzen. · ✘ Sie erfriert dort sofort. · ✘ Sie ist dort schon überall ausgestorben.
 3. Dort suchen Forschende gezielt nach **Rüsselkäfern** aus Europa, die nur an ihr fressen, um sie zu bremsen. Bei uns halten solche Mitbewohner sie im Zaum, darum ist sie hier **kein Problem**.
    - Frage: Warum ist sie bei uns weniger ein Problem als in Amerika?
-   - ✔ Hier gibt es Insekten, die von ihr leben. · ✘ Hier wächst sie nur im Garten. · ✘ Hier bildet sie keine Samen.
+   - ✔ Hier gibt es Insekten, die von ihr leben. · ✘ Hier wächst sie nur in Gärten und niemals im Freien. · ✘ Hier bildet sie keine Samen.
 
 Quellen: invasive.org „Garlic Mustard“ (zweijährig, Selbstbestäubung, bis etwa 7900 Samen, Rüsselkäfer als Gegenspieler geprüft); Wikipedia „Knoblauchsrauke“ (in Nordamerika invasiv, Mykorrhizapilze).
 

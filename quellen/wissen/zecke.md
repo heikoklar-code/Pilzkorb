@@ -23,7 +23,7 @@ Quellen: Umweltbundesamt „Schildzecken“ und „Ohne Zecken durch den Sommer�
    - ✔ vor allem von März bis Oktober, in milden Wintern auch länger · ✘ nur im Hochsommer bei über 30 °C · ✘ nur im Winter bei Schnee
 3. Der Holzbock lebt nicht nur im Wald. Er kommt auch an **Waldrändern, Wiesen, in Parks und Gärten** vor. Auch nach der Gartenarbeit lohnt das Absuchen.
    - Frage: Gibt es Zecken auch im Garten?
-   - ✔ Ja, auch in Gärten und Parks. · ✘ Nein, nur tief im Wald. · ✘ Nein, nur im Ausland.
+   - ✔ Ja, auch in Gärten und Parks. · ✘ Nein, nur tief drinnen im Wald. · ✘ Nein, nur im Ausland.
 
 Quellen: Umweltbundesamt „Schildzecken“ (ab 4 °C aktiv, Farne, Gräser, Büsche, Falllaub, Gärten und Parks); NABU „Zecken“ (fallen nicht von Bäumen); Pharmazeutische Zeitung „Das Stichrisiko reduzieren“ (bis 1,5 m); Stuttgarter Zeitung und Ökotest zur Zeckensaison (etwa 7 °C, März bis Oktober).
 
@@ -62,14 +62,14 @@ Quellen: Robert Koch-Institut, Ratgeber Lyme-Borreliose (Anteil infizierter Nymp
    - ✔ an einer schmerzlosen Rötung, die sich langsam ausbreitet · ✘ an einem winzigen roten Punkt gleich nach dem Stich · ✘ an einer stark juckenden Blase, die bald aufplatzt
 3. **Helle, lange Kleidung** und Socken über den Hosenbeinen schützen. Zecken überstehen oft die **normale Wäsche**. Sicherer sind **sehr heißes Waschen** oder der **Wäschetrockner**.
    - Frage: Was tust du mit der Kleidung nach dem Ausflug ins hohe Gras?
-   - ✔ heiß waschen oder in den Trockner geben · ✘ über Nacht ins Schlafzimmer hängen · ✘ kalt ausspülen und wieder anziehen
+   - ✔ heiß waschen oder in den Trockner geben · ✘ über Nacht ins Schlafzimmer hängen · ✘ nur kurz kalt ausspülen und gleich wieder anziehen
 
 Quellen: Bayerisches LGL „Wie wird eine Zecke richtig entfernt?“; RKI-Ratgeber Lyme-Borreliose (Wanderröte); Umweltbundesamt „Schildzecken“ (Kleidung); NABU „Die zehn kuriosesten Fakten über Zecken“ (Waschmaschine, Trockner).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Rat sagt: Zecken mit **Öl, Klebstoff, Nagellack oder Alkohol** betäuben. Das ist ein **gefährlicher Irrtum**. Die Zecke kann dabei mehr Erreger in die Wunde abgeben. Lieber sofort mit der Pinzette entfernen.
    - Frage: Soll man eine Zecke vor dem Entfernen mit Öl beträufeln?
-   - ✔ Nein, dabei kann sie mehr Erreger abgeben. · ✘ Ja, dann fällt sie sofort ab. · ✘ Ja, Öl tötet alle Erreger.
+   - ✔ Nein, dabei kann sie mehr Erreger abgeben. · ✘ Ja, dann erstickt sie und fällt sofort von selbst ab. · ✘ Ja, Öl tötet alle Erreger.
 2. Oft hört man: Eine Zecke muss man **herausdrehen**, und zwar in eine bestimmte Richtung. Das ist **nicht nötig**: Gerade herausziehen genügt. Ein leichtes Drehen schadet aber auch nicht. Wichtig ist nur, **schnell** zu handeln und nicht zu quetschen.
    - Frage: Muss man eine Zecke unbedingt links herum herausdrehen?
    - ✔ Nein, wichtig ist schnell und ohne Quetschen. · ✘ Ja, sonst explodiert sie. · ✘ Ja, rechts herum ist verboten.
@@ -88,7 +88,7 @@ Quellen: Bayerisches Landesamt für Gesundheit (LGL) und AOK „Zecken entfernen
    - ✔ sofort zum Arzt, das passt zum zweiphasigen Verlauf der FSME · ✘ abwarten, die Pause beweist, dass es harmlos ist · ✘ noch heute Reste der Zecke mit der Nadel suchen
 3. Das Robert Koch-Institut legt jedes Jahr **FSME-Risikogebiete** fest, 2026 sind es **185 Kreise**, vor allem im Süden. FSME kann selten auch durch **rohe Milch** von Ziegen, Schafen oder sehr selten Kühen übertragen werden: **abkochen**. Die Karte vor Ausflügen neu ansehen.
    - Frage: Wie kann man sich außer durch Zecken noch selten mit FSME anstecken?
-   - ✔ durch rohe Milch, vor allem von Ziegen und Schafen · ✘ durch die Berührung eines erkrankten Menschen · ✘ durch Wasser aus einem Waldbach
+   - ✔ durch rohe Milch, vor allem von Ziegen und Schafen · ✘ durch die Berührung eines Menschen, der gerade an FSME erkrankt ist · ✘ durch Wasser aus einem Waldbach
 
 Quellen: RKI-Ratgeber Lyme-Borreliose (Serologie, Antibiotika, keine Zeckenuntersuchung, Neuroborreliose); RKI / STIKO, FSME-Impfempfehlung; RKI-Ratgeber FSME 2022 (Inkubation, zwei Phasen, keine ursächliche Therapie, Impfung, Rohmilch); RKI, Epidemiologisches Bulletin 9/2026 (185 Kreise).
 

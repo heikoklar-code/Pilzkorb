@@ -4,7 +4,7 @@ Kategorie: Kräuter · Bild im Spiel: `gaensebluemchen`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Blätter sind **wie kleine Löffel** geformt und liegen in einem Kreis **flach am Boden**. Diesen Kreis nennt man Rosette.
    - Frage: Wie liegen die Blätter des Gänseblümchens?
-   - ✔ flach am Boden in einem Kreis · ✘ hoch oben am Stängel · ✘ wie Fäden im Wasser
+   - ✔ flach am Boden in einem Kreis · ✘ hoch oben, verteilt am ganzen Stängel · ✘ wie Fäden im Wasser
 2. Jeder Stiel ist **ohne Blätter** und trägt **nur ein Köpfchen**. Er wird nur etwa eine Hand breit hoch oder wenig mehr.
    - Frage: Was trägt ein Stiel des Gänseblümchens?
    - ✔ ein einziges Köpfchen und keine Blätter · ✘ viele Köpfchen und viele Blätter · ✘ eine rote Beere
@@ -23,14 +23,14 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gänseblümchen“ (Jutta Kotzi); g
    - ✔ fast das ganze Jahr, vom Frühling bis in den Herbst und manchmal im Winter · ✘ nur eine Woche im Mai · ✘ nur im August
 3. Bei **Regen** und in der **Nacht** macht es sein Köpfchen **zu**. Pflücke darum, wenn es trocken ist und die Blüten offen sind.
    - Frage: Wann schließt das Gänseblümchen sein Köpfchen?
-   - ✔ bei Regen und in der Nacht · ✘ mittags bei Sonne · ✘ nie
+   - ✔ bei Regen und in der Nacht · ✘ immer mittags, wenn die Sonne am höchsten steht · ✘ nie
 
 Quellen: LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen Blütezeit“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Margerite** sieht aus wie ein großer Bruder. Sie wird bis zu **1 Meter** hoch und hat **Blätter am Stängel**.
    - Frage: Woran erkennst du die Margerite?
-   - ✔ viel größer, mit Blättern am Stängel · ✘ winzig und ohne Stiel · ✘ sie hat rote Beeren
+   - ✔ viel größer, mit Blättern am Stängel · ✘ noch kleiner und ganz ohne eigenen Stängel · ✘ sie hat rote Beeren
 2. Die **Kamille** hat **fein zerteilte Blätter**, ist verzweigt und **duftet stark**.
    - Frage: Was hat die Kamille, aber das Gänseblümchen nicht?
    - ✔ fein zerteilte Blätter und starken Duft · ✘ eine Rosette aus Löffelblättern · ✘ nur einen blattlosen Stiel

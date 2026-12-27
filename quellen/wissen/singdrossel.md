@@ -4,7 +4,7 @@ Kategorie: Vögel · Bild im Spiel: `singdrossel`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Singdrossel ist **etwas kleiner als die Amsel** (20 bis 22 cm). Ihr Rücken ist **einfarbig braun**, die helle Brust hat viele **dunkle, pfeilspitzenförmige Flecken** auf gelblichem Grund. Männchen und Weibchen sehen gleich aus.
    - Frage: Woran erkennst du die Singdrossel?
-   - ✔ braun mit heller, dicht dunkel gefleckter Brust · ✘ ganz schwarz mit gelbem Schnabel · ✘ blaugrau mit orangem Bauch
+   - ✔ braun mit heller, dicht dunkel gefleckter Brust · ✘ ganz schwarz mit gelbem Schnabel · ✘ blaugrau auf dem Rücken mit einfarbig orangem Bauch
 2. Ihr Gesang ist laut und abwechslungsreich: Sie singt kurze Motive und **wiederholt jedes zwei- bis viermal**. Sie baut sogar Geräusche aus der Umgebung ein.
    - Frage: Woran erkennst du den Gesang der Singdrossel?
    - ✔ Jedes kurze Motiv wird zwei- bis viermal wiederholt. · ✘ Sie singt nur ein einziges „zilp zalp“. · ✘ Sie trommelt auf Holz.
@@ -20,7 +20,7 @@ Quellen: NABU „Singdrossel“ (Vogelporträt: Oberseite braun, keilförmige Fl
    - ✔ in schattigen, feuchten Wäldern und Gärten mit dichtem Gebüsch · ✘ in trockenen, kahlen Steinwüsten · ✘ nur am Meeresstrand
 2. Sie ist meist **Zugvogel**: Im Herbst zieht sie nach **Südwesteuropa und Nordafrika**, im **März** ist sie zurück. Im Frühling singt sie oft von einer **hohen Baumspitze** in der Dämmerung.
    - Frage: Wo verbringen viele unserer Singdrosseln den Winter?
-   - ✔ in Südwesteuropa und Nordafrika · ✘ im Nest unter dem Schnee · ✘ in Skandinavien
+   - ✔ in Südwesteuropa und Nordafrika · ✘ im Nest unter dem Schnee · ✘ oben in den verschneiten Wäldern Skandinaviens
 3. Sie brütet meist **zweimal** von **April bis Juli**. Ihr Nest ist innen **nicht weich gepolstert**, sondern **glatt und hart**: Sie **verputzt es mit zerkautem, morschem Holz** und Speichel, manchmal mit Lehm. Darin liegen **himmelblaue Eier** mit schwarzen Pünktchen.
    - Frage: Was ist am Nest der Singdrossel besonders?
    - ✔ Es ist innen glatt und hart mit zerkautem Holz verputzt. · ✘ Es ist mit Federn weich ausgepolstert. · ✘ Sie baut gar kein Nest.
@@ -43,7 +43,7 @@ Quellen: NABU „Misteldrossel“ (26 bis 29 cm, größte europäische Drossel, 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Singdrossel frisst **Regenwürmer, Insekten und Schnecken**, im Herbst und Winter auch **Beeren**. Besonders geschickt ist sie mit **Gehäuseschnecken**, zum Beispiel Bänderschnecken.
    - Frage: Was frisst die Singdrossel besonders gern?
-   - ✔ Regenwürmer, Insekten und Schnecken · ✘ nur harte Körner · ✘ Fische
+   - ✔ Regenwürmer, Insekten und Schnecken · ✘ vor allem harte Körner, Nüsse und Kerne · ✘ Fische
 2. Sie trägt die Schnecke zu einem **Stein** und **schlägt das Haus darauf auf**. Einen solchen Platz mit vielen zerbrochenen Schneckenhäusern nennt man **„Drosselschmiede“**. Sie benutzt den Stein wie ein Werkzeug, immer wieder.
    - Frage: Was ist eine Drosselschmiede?
    - ✔ ein Stein, an dem die Drossel Schneckenhäuser aufschlägt · ✘ das Nest der Drossel · ✘ eine Werkstatt, in der Vogelkäfige gebaut werden
@@ -62,7 +62,7 @@ Quellen: NABU „Singdrossel“; Spektrum „Eulbergs tönende Tierwelt“ (Bän
    - ✔ Den Stein liegen lassen, eine Drossel nutzt ihn. · ✘ Den Stein wegwerfen, er ist schmutzig. · ✘ Schneckenkorn daneben streuen.
 3. Wildvögel darf man **nicht fangen und nicht im Käfig halten**. Für die Singdrossel ist das wichtig, weil sie im Süden Europas noch stark bejagt wird. Bei uns ist sie, wie alle heimischen Singvögel, **besonders geschützt**.
    - Frage: Darf man eine Singdrossel fangen und im Käfig halten?
-   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, wenn sie schön singt. · ✘ Ja, im Winter.
+   - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, wenn sie schön singt. · ✘ Ja, aber nur im Winter, wenn das Futter knapp ist.
 
 Quellen: NABU „Singdrossel“ (Nester in Nadelgehölzen, Jagd in Südeuropa); quellen/wissen/amsel.md; Bundesnaturschutzgesetz § 7 und § 44; EU-Vogelschutzrichtlinie 2009/147/EG.
 

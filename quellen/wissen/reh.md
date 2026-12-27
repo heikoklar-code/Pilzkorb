@@ -20,7 +20,7 @@ Quellen: Deutsche Wildtier Stiftung (deutschewildtierstiftung.de) „Reh“; Wik
    - ✔ wo Wald, Hecken und Felder aneinandergrenzen · ✘ mitten im dunkelsten Wald · ✘ im Hochgebirge über den Wolken
 2. Rehe sind vor allem **in der Morgen- und Abenddämmerung** unterwegs. Genau dann passieren die meisten Wildunfälle. Wer in der Dämmerung an Wald und Feldern entlangfährt, fährt langsamer und bremsbereit.
    - Frage: Wann sind Rehe am häufigsten unterwegs?
-   - ✔ in der Morgen- und Abenddämmerung · ✘ mittags in der Sonne · ✘ nur um Mitternacht
+   - ✔ in der Morgen- und Abenddämmerung · ✘ mittags in der Sonne · ✘ nur um Mitternacht in völliger Dunkelheit
 3. Die Kitze kommen **im Mai und Juni** zur Welt, oft als Zwillinge. Die Ricke legt sie gern ins hohe Gras von Wiesen. Das ist genau die Zeit der ersten Mahd. Bei Gefahr fliehen junge Kitze nicht, sondern **ducken sich**.
    - Frage: Wann kommen die Rehkitze zur Welt?
    - ✔ im Mai und Juni, genau zur ersten Mahd · ✘ im Dezember · ✘ im September
@@ -43,7 +43,7 @@ Quellen: Wikipedia „Reh“, „Rothirsch“, „Damhirsch“; Bang/Dahlström:
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Nur der Bock trägt ein **Gehörn**. Er **wirft es im Herbst ab**, das neue wächst **im Winter** unter einer pelzigen Haut (**Bast**), die er im Frühjahr an Bäumchen abreibt (**Fegen**). Eine gefundene Stange darfst du ohne Erlaubnis des Jägers **nicht mitnehmen**, das kann Wilderei sein.
    - Frage: Darfst du eine abgeworfene Stange aus dem Wald mitnehmen?
-   - ✔ Nein, nicht ohne Erlaubnis des Jagdberechtigten. · ✘ Ja, sie gehört immer dem Finder. · ✘ Ja, aber nur im Winter.
+   - ✔ Nein, nicht ohne Erlaubnis des Jagdberechtigten. · ✘ Ja, sie gehört immer demjenigen, der sie zuerst findet. · ✘ Ja, aber nur im Winter.
 2. Paarung ist im **Hochsommer**, doch der Keim **ruht** und entwickelt sich erst ab **Dezember** weiter. So kommen die Kitze im **Mai und Juni** zur Welt, wenn es das beste Futter gibt.
    - Frage: Warum kommen Kitze erst im Mai oder Juni, obwohl die Paarung im Sommer ist?
    - ✔ Der Keim ruht und entwickelt sich erst ab Dezember weiter. · ✘ Rehe sind über zwei Jahre trächtig. · ✘ Die Kitze schlafen bis Mai im Ei.

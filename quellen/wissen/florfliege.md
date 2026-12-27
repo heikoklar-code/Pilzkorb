@@ -59,7 +59,7 @@ Quellen: LfL, „Die Florfliege“ und Merkblatt „Natürliche Feinde“; NABU,
    - ✔ mit Weizenstroh, ab Anfang September · ✘ mit nassem Laub, ab Mai · ✘ mit Sand, ab Februar
 2. Die Öffnung zeigt **weg von der Hauptwindrichtung**. **Zugluft** treibt die Tiere wieder hinaus.
    - Frage: Wohin soll die Öffnung des Kastens zeigen?
-   - ✔ weg von der Hauptwindrichtung · ✘ genau in den Wind · ✘ nach unten in eine Pfütze
+   - ✔ weg von der Hauptwindrichtung · ✘ genau in den Wind, damit er gut durchzieht · ✘ nach unten in eine Pfütze
 3. In der **geheizten Wohnung** überstehen sie den Winter nicht. Setz sie vorsichtig in einen **kühlen Raum** oder nach draußen.
    - Frage: Warum gehört eine Florfliege im Winter nicht in die warme Stube?
    - ✔ Dort überlebt sie den Winter nicht. · ✘ Sie legt dort Tausende Eier. · ✘ Sie zerfrisst dann die Vorhänge.
@@ -88,7 +88,7 @@ Quellen: BUND Lemgo, „Florfliegen-Winterquartier“ (Versuchsergebnisse); LfL,
    - ✔ durch Zittersignale über die Unterlage · ✘ durch lautes Zirpen mit den Beinen · ✘ durch bunte Lichtblitze
 3. Forscher fanden an diesen „**Liedern**“, dass hinter „der“ Florfliege **viele Arten** stecken, die gleich aussehen. Fachleute trennen sie also am **Gesang**.
    - Frage: Woran trennen Forscher viele gleich aussehende Florfliegenarten?
-   - ✔ an ihren Schwingungsliedern · ✘ an der Zahl der Beine · ✘ an der Farbe der Eier
+   - ✔ an ihren Schwingungsliedern · ✘ an der Zahl ihrer Beine und Fühler · ✘ an der Farbe der Eier
 
 Quellen: Wikipedia (englisch) „Chrysopidae“ (Hörorgane, Fledermäuse); NABU, „Gemeine Florfliege“; Natural History Museum London, „Cryptic diversity in green lacewings“.
 

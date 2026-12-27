@@ -4,7 +4,7 @@ Kategorie: Vögel · Bild im Spiel: `vogel_rotkehlchen`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Das Rotkehlchen ist klein und rundlich, oben **olivbraun**, mit **orangeroter Kehle und Brust**. Männchen und Weibchen sehen **gleich** aus.
    - Frage: Woran erkennst du das Rotkehlchen?
-   - ✔ an der orangeroten Kehle und Brust · ✘ an einem roten Schwanz · ✘ an einer schwarzen Kappe
+   - ✔ an der orangeroten Kehle und Brust · ✘ an einem roten Schwanz · ✘ an einer schwarzen Kappe und weißen Wangen
 2. Es singt **fast das ganze Jahr**, auch im **Winter**. Auch die **Weibchen** singen und verteidigen im Winter ein **eigenes Revier**.
    - Frage: Warum singt das Rotkehlchen sogar im Winter?
    - ✔ um sein Winterrevier zu verteidigen · ✘ weil es friert · ✘ weil es Weihnachtslieder kennt

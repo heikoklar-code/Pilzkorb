@@ -69,7 +69,7 @@ Quellen: Wikipedia „Gemeiner Gallenröhrling“ (Druckstellen, Rosafärbung be
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Was bitter ist, ist giftig, was mild ist, ist essbar.“** Das stimmt nicht. Der bittere Gallenröhrling ist nicht giftig, und der tödliche Knollenblätterpilz schmeckt mild.
    - Frage: Was gilt für die Regel „bitter ist giftig, mild ist essbar“?
-   - ✔ Sie stimmt nicht, der Geschmack verrät kein Gift. · ✘ Sie stimmt immer. · ✘ Sie stimmt bei allen Lamellenpilzen.
+   - ✔ Sie stimmt nicht, der Geschmack verrät kein Gift. · ✘ Sie stimmt immer. · ✘ Sie stimmt, solange man nur Lamellenpilze damit probiert.
 2. Erfahrene Pilzkenner prüfen einen verdächtigen Röhrling manchmal mit einer **Kostprobe**: ein winziges Stück roh auf die Zungenspitze legen und **wieder ausspucken**. Schon wenig schmeckt sehr bitter. Für Anfänger ist das nichts, denn bei unbekannten Pilzen kann schon eine Kostprobe schaden.
    - Frage: Was gilt für die Kostprobe beim Röhrling?
    - ✔ nur für Kenner, winziges Stück, sofort ausspucken · ✘ einen ganzen Pilz roh essen und abwarten · ✘ bei jedem unbekannten Pilz eine gute Idee

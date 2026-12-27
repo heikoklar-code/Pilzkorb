@@ -7,7 +7,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `zwerg` · Giftig: nichts davon
    - ✔ alle Teile, die Samen am meisten · ✘ nur die Wurzel · ✘ nichts, er ist ein Zwerg-Obst
 2. **Kochen hilft nicht**: Auch eingekocht bleibt er giftig.
    - Frage: Kann man Zwergholunder durch Kochen essbar machen?
-   - ✔ Nein, er bleibt giftig. · ✘ Ja, nach fünf Minuten. · ✘ Ja, mit viel Zucker.
+   - ✔ Nein, er bleibt giftig. · ✘ Ja, nach fünf Minuten Kochen. · ✘ Ja, mit viel Zucker.
 3. Nach dem Essen drohen **Erbrechen, Durchfall**, Kreislauf- und Sehstörungen. Es sind auch Todesfälle bekannt.
    - Frage: Was kann nach dem Verzehr passieren?
    - ✔ Erbrechen, Durchfall, Kreislauf- und Sehstörungen · ✘ nur ein bunter Mund · ✘ gar nichts
@@ -20,7 +20,7 @@ Quellen: gartenjournal.net „Zwergholunder“; Universität Wien, Botanischer G
    - ✔ an Waldrändern, Lichtungen und Böschungen · ✘ nur in Moorwasser · ✘ nur auf Baumstämmen
 2. Er **blüht von Juni bis August**. Die schwarzen Früchte reifen danach zum **Herbst**, also gerade in der Holunderzeit.
    - Frage: Wann blüht der Zwergholunder?
-   - ✔ von Juni bis August · ✘ im Februar · ✘ im November
+   - ✔ von Juni bis August · ✘ im Februar, vor dem Laub · ✘ im November
 3. Er hat **unterirdische Ausläufer** und wächst deshalb oft in **ganzen Gruppen** dicht beieinander.
    - Frage: Warum steht Zwergholunder oft in Gruppen?
    - ✔ Er breitet sich mit Ausläufern unter der Erde aus. · ✘ Die Förster pflanzen ihn so. · ✘ Er kann laufen.
@@ -59,7 +59,7 @@ Quellen: Wikipedia „Zwerg-Holunder“ (Rhizom, Standort, Zeigerwerte, Bestäub
    - ✔ Holz, hängende Früchte, weißes Mark · ✘ nur die schwarze Farbe der Beeren · ✘ ob Wespen auf den Beeren sitzen
 2. Im Garten setzt man ihm eine **Rhizomsperre** (eine feste Wand im Boden). Sonst wandern die Ausläufer in die Beete.
    - Frage: Womit stoppt man die Ausläufer?
-   - ✔ mit einer Sperre im Boden · ✘ mit viel Dünger · ✘ mit häufigem Gießen
+   - ✔ mit einer Sperre im Boden · ✘ mit viel Dünger · ✘ mit häufigem, kräftigem Gießen
 3. **Nur Dolden vom sicher erkannten Strauch** in den Korb. Nichts von unbekannten Stauden dazumischen, denn beim Saftkochen merkt man die Verwechslung **nicht mehr**.
    - Frage: Warum muss man die Pflanze schon beim Ernten sicher erkennen?
    - ✔ Im Saft merkt man die Verwechslung nicht mehr. · ✘ Die Beeren sind sonst zu klein. · ✘ Der Korb färbt sonst ab.

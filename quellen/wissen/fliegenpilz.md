@@ -46,7 +46,7 @@ Quellen: selbst.de „Giftiger Fliegenpilz“ (Kaiserling: gelbe Lamellen und St
    - ✔ Er hilft Bäumen, Wasser und Nährstoffe aufzunehmen. · ✘ Er vertreibt alle schädlichen Tiere. · ✘ Er verwandelt gesunde Bäume in Erde.
 2. Besonders viel Gift sitzt in der **gelben Schicht direkt unter der roten Huthaut**, weniger im Stiel. Aber **alle Teile** sind giftig.
    - Frage: Wo sitzt besonders viel Gift?
-   - ✔ direkt unter der roten Huthaut · ✘ nur in den weißen Flocken · ✘ nur in der Stielknolle
+   - ✔ direkt unter der roten Huthaut · ✘ nur in den weißen Flocken · ✘ nur unten in der knolligen Verdickung am Stiel
 3. Beim **Trocknen und Erhitzen** wird ein Teil eines Giftstoffs (Ibotensäure) zu **Muscimol**, das noch stärker wirkt. Vorsicht auch vor **„Fliegenpilz-Gummis“**: Das Bundesinstitut für Risikobewertung warnt, besonders Kinder sind gefährdet.
    - Frage: Macht Trocknen oder Kochen den Fliegenpilz harmlos?
    - ✔ Nein, ein Teil des Gifts wird dabei sogar stärker. · ✘ Ja, Trocknen zerstört alles Gift. · ✘ Ja, nach zehn Minuten Kochen.

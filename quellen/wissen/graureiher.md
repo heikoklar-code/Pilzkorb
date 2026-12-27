@@ -23,7 +23,7 @@ Quellen: NABU „Vogelporträt Graureiher“ (Größe, Gefieder, Flug). ⚠ Schn
    - ✔ in Kolonien auf hohen Bäumen · ✘ allein in Erdlöchern · ✘ im Schnee
 3. Die meisten bleiben **das ganze Jahr**, manche ziehen.
    - Frage: Ist er im Winter zu sehen?
-   - ✔ ja, viele bleiben · ✘ nein, nie · ✘ nur an einem Tag
+   - ✔ ja, viele bleiben · ✘ nein, alle ziehen fort · ✘ nur an einem Tag
 
 Quellen: NABU „Vogelporträt Graureiher“.
 
@@ -85,7 +85,7 @@ Quellen: LWL Westfalen, Beitrag „Der Graureiher“ (Verfolgung, Brutpaarzahlen
    - ✔ Ihr fettiges Pulver schützt das Gefieder vor Nässe. · ✘ Ihr giftiges Pulver betäubt die Fische im Wasser. · ✘ Ihre hellen Federn leuchten den Fischen nachts.
 2. Fachleute zählen jedes Jahr in den Kolonien die **besetzten Nester**, in Westfalen seit über 50 Jahren. So merkt man früh, ob der Bestand sinkt. In Deutschland brüten etwa **22.000 bis 24.000 Paare**. Kennst du eine Kolonie, melde sie einer Vogelschutzgruppe.
    - Frage: Was zählen Fachleute, um die Entwicklung der Graureiher zu verfolgen?
-   - ✔ die besetzten Nester in den Brutkolonien · ✘ die Federn, die unter den Bäumen liegen · ✘ die Fische, die in den Teichen fehlen
+   - ✔ die besetzten Nester in den Brutkolonien · ✘ die Federn, die unter den Bäumen liegen · ✘ die Fische, die den Teichbesitzern seit dem Herbst fehlen
 3. Brutkolonien von **Februar bis Ende Juli** nicht stören, auch nicht mit Waldarbeit oder Freizeit unter den Horstbäumen, und **alte Bäume** erhalten. Lass auch nie **Angelschnur** liegen: Sie führt bei Reihern zu Unfällen.
    - Frage: Was hilft den Graureihern besonders?
    - ✔ Kolonien in der Brutzeit meiden und Angelschnur mitnehmen · ✘ im April unter den Horstbäumen zelten und Feuer machen · ✘ alte Bäume am Wasser fällen, damit es heller wird

@@ -36,7 +36,7 @@ Quellen: Wikipedia „Douglasie“ (Heimat westliches Nordamerika; erste Pflanze
    - ✔ Er liegt ganz am Boden, denn Tannenzapfen zerfallen am Baum. · ✘ Er ist braun. · ✘ Er liegt unter einem Nadelbaum.
 3. Der **Duft** nach Orange hilft, ist aber **allein kein sicheres** Merkmal. Bestimme die Douglasie immer mit **mehreren** Merkmalen: weiche Nadeln, spitze Knospen und vor allem die **Zapfen mit den Mäuseschwänzchen**.
    - Frage: Reicht der Orangenduft allein, um eine Douglasie zu bestimmen?
-   - ✔ Nein, man prüft mehrere Merkmale, vor allem den Zapfen. · ✘ Ja, der Duft ist immer eindeutig. · ✘ Ja, nur die Douglasie duftet überhaupt.
+   - ✔ Nein, man prüft mehrere Merkmale, vor allem den Zapfen. · ✘ Ja, der Orangenduft ist immer eindeutig und reicht ganz allein. · ✘ Ja, nur die Douglasie duftet überhaupt.
 
 Quellen: Wikipedia „Douglasie“ (anders als bei Fichten sitzen die Nadeln unmittelbar auf dem Zweig; anders als bei Tannen ist der Nadelgrund nicht verdickt); LWL Westfalen Regional „Douglasie“ (Fichtennadeln stechender auf holzigen Höckern; Weißtanne mit aufrechten, am Baum zerfallenden Zapfen; Geruch allein unsicher); vorhandene Dateien `fichte.md` und `weisstanne.md` (Tannennadeln mit zwei weißen Wachsstreifen); SDW, Faltblatt „Die Douglasie“ (zwei weiße Streifen auch bei der Douglasie).
 
@@ -49,7 +49,7 @@ Quellen: Wikipedia „Douglasie“ (anders als bei Fichten sitzen die Nadeln unm
    - ✔ in der Nähe seltener Lebensräume wie offener Felsen · ✘ in einem Mischwald auf frischem Boden · ✘ auf einer Fläche, wo vorher Fichten standen
 3. Im **Winter** leben auf Douglasien nur **wenige Insekten**. Überwinternde Vögel finden dort wenig Futter. Auch darum mischt man **Laubbäume** dazu.
    - Frage: Warum finden Vögel in reinen Douglasienwäldern im Winter wenig?
-   - ✔ Auf den Bäumen überwintern nur wenige Insekten. · ✘ Die Nadeln vertreiben Vögel durch Gift. · ✘ Die Zapfen haben niemals Samen.
+   - ✔ Auf den Bäumen überwintern nur wenige Insekten. · ✘ Ihre Nadeln vertreiben die Vögel mit einem giftigen Dunst. · ✘ Die Zapfen haben niemals Samen.
 
 Quellen: LWF Aktuell 138 „Douglasie: Wurzelschäden verstärken Trockenstress“; Wikipedia „Douglasie“ (BfN-Einstufung, 300 m, Widerspruch der Forstwirtschaft); SDW, Faltblatt „Die Douglasie“ (Insektenarmut im Winter, Mischung).
 
@@ -82,7 +82,7 @@ Quellen: SDW, Faltblatt „Die Douglasie“ („Das Märchen vom Douglasienzapfe
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die beste Pflanzzeit für junge Douglasien ist in Bayern nach Forschern **Mitte September bis Mitte Oktober**: Dann wachsen die Wurzeln noch weiter. Man pflanzt nur in **feuchte, warme Erde** (über 8 Grad) und setzt die Wurzeln gerade hinein.
    - Frage: Wann pflanzt man junge Douglasien am besten?
-   - ✔ Mitte September bis Mitte Oktober · ✘ mitten im trockenen Juli · ✘ bei Frost Ende Januar
+   - ✔ Mitte September bis Mitte Oktober · ✘ mitten im trockenen, heißen Juli bei Sonne · ✘ bei Frost Ende Januar
 2. Fachleute prüfen die **Herkunft** des Saatguts, weil man sie dem jungen Baum **nicht sicher ansieht**. Dafür gibt es auch **Gentests**. Ein alter Versuch brachte mit der besten Küstenherkunft mehr als **doppelt so viel Holz** wie mit der besten grauen.
    - Frage: Warum reicht beim Saatgut der Blick auf das Aussehen nicht?
    - ✔ Die Herkunft lässt sich äußerlich nicht sicher erkennen. · ✘ Alle Douglasien stammen vom selben Baum ab. · ✘ Samen verändern ihre Herkunft beim Lagern.

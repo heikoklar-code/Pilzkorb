@@ -10,7 +10,7 @@ Kategorie: Kräuter · Bild im Spiel: `baer`
    - ✔ Die Finger riechen bald selbst nach Knoblauch. · ✘ Bärlauch riecht nur nachts. · ✘ Giftige Pflanzen riechen auch nach Knoblauch.
 3. Er hat gefährliche Doppelgänger: **Maiglöckchen, Herbstzeitlose und Aronstab**. Sie sind sehr giftig. Im Zweifel nicht essen.
    - Frage: Welche giftige Pflanze sieht dem Bärlauch ähnlich?
-   - ✔ das Maiglöckchen · ✘ der Löwenzahn · ✘ die Brennnessel
+   - ✔ das Maiglöckchen · ✘ den Löwenzahn mit gelber Blüte · ✘ die Brennnessel
 
 Quellen: Bundesinstitut für Risikobewertung (BfR) „Verwechslungsgefahr bei Bärlauch“ und „Geruchstest mit Tücken“; SRF „Der Bärlauch und seine giftigen Doppelgänger“.
 
@@ -20,7 +20,7 @@ Quellen: Bundesinstitut für Risikobewertung (BfR) „Verwechslungsgefahr bei B�
    - ✔ in feuchten, schattigen Laubwäldern · ✘ auf trockenen Sandböden · ✘ auf Äckern
 2. Die Blätter sammelt man **von März bis April**, am besten vor der Blüte. Junge Blätter sind am mildesten. Im April und Mai blüht er mit weißen Sternen.
    - Frage: Wann sammelt man Bärlauch-Blätter?
-   - ✔ im März und April, vor der Blüte · ✘ im August · ✘ im Dezember
+   - ✔ im März und April, vor der Blüte · ✘ erst im August, wenn er längst verblüht und vergilbt ist · ✘ im Dezember
 3. Er ist ein **Frühblüher**: Er nutzt das Licht im Frühling, bevor die Bäume Blätter haben. Zur gleichen Zeit und oft an denselben Stellen treiben aber auch Maiglöckchen und Herbstzeitlose aus. Der Standort allein schützt also nicht vor Verwechslung.
    - Frage: Schützt der Standort vor einer Verwechslung?
    - ✔ Nein, die Doppelgänger wachsen oft zur gleichen Zeit am selben Ort. · ✘ Ja, im Wald wächst nur Bärlauch. · ✘ Ja, Maiglöckchen wachsen nur im Garten.
@@ -36,7 +36,7 @@ Quellen: Wikipedia „Bärlauch“; AGES „Bärlauch“; gartenjournal.net „H
    - ✔ ein dickes Büschel ohne Stiel, fest und geruchlos · ✘ einzeln an langen Stielen · ✘ rund wie Münzen
 3. **Aronstab:** Seine Blätter sind pfeilförmig und haben netzartige Adern. Beim Bärlauch laufen die Adern gerade nebeneinander.
    - Frage: Woran erkennt man den Aronstab?
-   - ✔ pfeilförmige Blätter mit netzartigen Adern · ✘ Adern laufen gerade nebeneinander · ✘ Knoblauchgeruch
+   - ✔ pfeilförmige Blätter mit netzartigen Adern · ✘ glatte Adern, die alle gerade nebeneinander bis zur Spitze laufen · ✘ Knoblauchgeruch
 
 Quellen: BfR; AGES; Giftinformationszentrum Nord; Wikipedia „Maiglöckchen“, „Herbstzeitlose“, „Gefleckter Aronstab“.
 

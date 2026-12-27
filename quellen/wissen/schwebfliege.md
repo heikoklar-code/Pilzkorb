@@ -33,7 +33,7 @@ Quellen: Wikipedia „Hainschwebfliege“ (Flugzeit März bis Oktober, Doldenbl�
    - ✔ keine Taille, kurze Fühler und sehr große Augen · ✘ es hat gelbe Streifen · ✘ es fliegt zu Blüten
 2. Die **Mistbiene** ist auch eine Schwebfliege. Sie sieht aus wie eine **Honigbiene**, ist aber eine **Fliege** mit zwei Flügeln und sticht nicht. Ihre Larve, die **Rattenschwanzlarve**, lebt in **Jauche** und Schlammpfützen und atmet durch ein langes Rohr.
    - Frage: Ein Tier sieht aus wie eine Honigbiene, hat aber nur zwei Flügel. Was ist es?
-   - ✔ die Mistbiene, eine Schwebfliege · ✘ eine Bienenkönigin · ✘ eine Hornisse
+   - ✔ die Mistbiene, eine Schwebfliege · ✘ eine Bienenkönigin, die gerade ausfliegt · ✘ eine Hornisse
 3. Die **Larven** der Hainschwebfliege sehen aus wie kleine, **weißlich durchscheinende Maden ohne Beine**. Sie sitzen mitten in **Blattlaus-Kolonien**. Sie sind **keine Schädlinge**, sondern fressen die Läuse. Bitte **leben lassen**.
    - Frage: Zwischen Blattläusen kriechen kleine, durchscheinende Maden ohne Beine. Was tust du?
    - ✔ sie leben lassen, es sind Schwebfliegen-Larven, die Läuse fressen · ✘ sie zerdrücken, sie fressen die Pflanze · ✘ den Strauch sofort spritzen
@@ -43,7 +43,7 @@ Quellen: NABU „Biene, Wespe oder Schwebfliege?“; Wikipedia „Mistbiene“ (
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Eine einzige **Larve** frisst in nur **1 bis 2 Wochen** **mehrere hundert Blattläuse**, nach Angaben des Julius Kühn-Instituts **400 bis 700**. Damit gehören Schwebfliegen zu den **wichtigsten Blattlausfeinden**.
    - Frage: Wie viele Blattläuse frisst eine Schwebfliegen-Larve?
-   - ✔ mehrere hundert in ein bis zwei Wochen · ✘ höchstens fünf · ✘ keine, sie frisst Blätter
+   - ✔ mehrere hundert in ein bis zwei Wochen · ✘ höchstens fünf · ✘ gar keine, sie frisst nur an den Blättern der Pflanzen
 2. Die **erwachsene** Fliege frisst **Nektar und Pollen** und **bestäubt** dabei Blüten, auch **Erdbeeren** und **Raps**. Nach den Bienen gelten Schwebfliegen als die **zweitwichtigsten Bestäuber** auf den Feldern.
    - Frage: Welche Rolle spielen erwachsene Schwebfliegen für Obst und Feld?
    - ✔ Sie bestäuben Blüten, nach den Bienen am wichtigsten. · ✘ Sie fressen die Früchte an. · ✘ Sie verbreiten Pilzkrankheiten.
@@ -69,7 +69,7 @@ Quellen: Sächsisches Landesamt „Nützlinge: Schwebfliegen“ (Eier 1 mm, wei�
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Regel: **„Was gelb-schwarz ist, sticht.“** Das ist **halb richtig**. Wespen und Bienen stechen, aber die vielen **Schwebfliegen** sind **harmlos**. Wer sie kennt, muss nicht nach jedem gelb-schwarzen Tier schlagen.
    - Frage: Stimmt die alte Regel „Was gelb-schwarz ist, sticht“?
-   - ✔ Nur halb, Schwebfliegen sind gelb-schwarz und harmlos. · ✘ Ja, immer. · ✘ Nein, gelb-schwarze Tiere stechen nie.
+   - ✔ Nur halb, Schwebfliegen sind gelb-schwarz und harmlos. · ✘ Ja, immer. · ✘ Nein, gelb-schwarz gestreifte Tiere können niemals jemanden stechen.
 2. Ein alter Gärtnerbrauch ist, **Dill** und andere Kräuter zwischen das **Gemüse** zu säen und auch mal **blühen** zu lassen. Das hat einen wahren Kern: Ihre flachen Blüten locken **Nützlinge** wie Schwebfliegen an, deren Larven Blattläuse fressen.
    - Frage: Warum lohnt sich blühender Dill zwischen dem Gemüse?
    - ✔ Er lockt Schwebfliegen an, deren Larven Blattläuse fressen. · ✘ Er macht das Gemüse größer. · ✘ Er vertreibt alle Insekten.

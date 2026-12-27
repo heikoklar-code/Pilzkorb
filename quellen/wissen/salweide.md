@@ -7,7 +7,7 @@ Kategorie: Bäume · Bild im Spiel: `salweide` · Wichtige erste Bienennahrung i
    - ✔ an dicken, silbrig-weichen Kätzchen vor den Blättern · ✘ an roten Beeren in Büscheln · ✘ an weißen Blütenschirmen im Laub
 2. Die Blätter sind **breit-oval**, oben dunkelgrün, unten **grau und filzig**. Die Spitze ist oft **leicht gedreht**. Viele andere Weiden haben dagegen **lange, schmale** Blätter.
    - Frage: Wie sehen die Blätter der Salweide aus?
-   - ✔ breit-oval, unten grau und filzig · ✘ lang und schmal wie eine Nadel · ✘ gefiedert mit vielen Blättchen
+   - ✔ breit-oval, unten grau und filzig · ✘ lang und schmal wie eine Nadel · ✘ gefiedert, mit vielen kleinen Blättchen
 3. Die Kätzchen sind im Frühjahr oft die **erste Nahrung** für Bienen, Hummeln und Schmetterlinge nach dem Winter. Darum: **Kätzchen am Baum lassen** und nicht für die Vase abschneiden.
    - Frage: Warum lässt du die Palmkätzchen am Baum?
    - ✔ Sie sind im Frühjahr die erste Nahrung für Bienen. · ✘ Sie sind giftig beim Anfassen. · ✘ Sie verwelken sonst nie.

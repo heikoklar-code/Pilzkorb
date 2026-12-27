@@ -59,7 +59,7 @@ Quellen: NABU Thüringen, „Die Feuerwanze“; Hortipendium; NABU, „Die faszi
    - ✔ mit Glas und Pappe nach draußen setzen · ✘ mit Insektenspray einsprühen · ✘ mit der Hand zerdrücken
 2. **Fliegengitter** an Kellerfenstern und Lichtschächten halten sie vorbeugend draußen.
    - Frage: Wie hältst du Feuerwanzen am besten aus dem Keller?
-   - ✔ mit Gittern an Fenstern und Schächten · ✘ mit Essig auf dem Rasen · ✘ mit Licht in der Nacht
+   - ✔ mit Gittern an Fenstern und Schächten · ✘ mit Essig auf dem Rasen · ✘ mit hellem Licht, das die ganze Nacht brennt
 3. Zeig Kindern, wie man sie **beobachtet statt zertritt**: Sie zeigen gut, wie Insekten **wachsen**, weil junge und alte Tiere oft nebeneinander sitzen.
    - Frage: Warum eignen sich Feuerwanzen gut zum Beobachten?
    - ✔ Junge und alte Tiere sitzen oft nebeneinander. · ✘ Sie leben nur eine Stunde. · ✘ Sie sind unsichtbar.

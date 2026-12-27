@@ -49,7 +49,7 @@ Quellen: LWF Wissen 85 (zweihäusig, Blattformen); vorhandene Datei `eibe.md`.
    - ✔ Der neue Austrieb hat mehr Stachelblätter. · ✘ Sie bildet nur noch Nadeln. · ✘ Sie verliert für immer alle Stacheln.
 3. Helle Gänge und Flecken im Blatt stammen oft von der winzigen **Ilex-Minierfliege**. Ihre Larve lebt und überwintert **im Blatt**. **Blaumeisen** picken die Gänge auf und holen sich die Larven, in einer Untersuchung 25 bis 50 von 100.
    - Frage: Wer lebt in den Fraßgängen im Stechpalmenblatt?
-   - ✔ die Larve der Ilex-Minierfliege · ✘ eine junge Kreuzspinne · ✘ der Borkenkäfer der Fichte
+   - ✔ die Larve der Ilex-Minierfliege · ✘ eine junge Kreuzspinne · ✘ der Borkenkäfer, der sonst in Fichten lebt
 
 Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“: Schmidt „Die Stechpalme aus tierischer Sicht“ (Früchte August/September bis April/Mai, Fraß im Hoch- und Spätwinter, Misteldrossel, Ilex-Minierfliege, Blaumeise) und Aas „Stechpalme: Verbreitung, Morphologie, Ökologie“ (Stacheln als Fraßschutz, Neuaustrieb nach Verbiss stachliger).
 
@@ -62,7 +62,7 @@ Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“: Schmidt „Die Stechpalme
    - ✔ was, wann und wie viel gegessen wurde und wie schwer das Kind ist · ✘ welche Farbe die Haustür hat · ✘ wie alt der Strauch ist
 3. Typisch sind **Übelkeit, Erbrechen und Bauchweh**, bei größeren Mengen auch Durchfall, Kreislaufprobleme oder **Schläfrigkeit**, dann **112**. Auch **Hunde, Katzen, Kaninchen und Pferde** reagieren empfindlich: **Tierarzt** anrufen.
    - Frage: Dein Hund hat viele Stechpalmenbeeren gefressen. Was tust du?
-   - ✔ den Tierarzt anrufen, Hunde reagieren empfindlich · ✘ nichts, für Tiere sind die Beeren harmlos · ✘ ihm Salzwasser einflößen
+   - ✔ den Tierarzt anrufen, Hunde reagieren empfindlich · ✘ nichts, für Hunde und andere Tiere sind die Beeren harmlos · ✘ ihm Salzwasser einflößen
 
 Quellen: Giftzentrale Bonn, Ratgeber „Vergiftungsunfälle bei Kindern“ (Flüssigkeit in kleinen Schlucken, keine Milch, kein Erbrechen, kein Salzwasser, Fragen beim Anruf, Notruf 0228 19240); gartenjournal.net „Stechpalme: giftig“ (Giftstoffe, Beschwerden, empfindliche Haustiere).
 

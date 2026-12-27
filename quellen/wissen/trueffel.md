@@ -33,7 +33,7 @@ Quellen: LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); Wikipedia (en
    - ✔ dieselbe Art, im Sommer heller und milder · ✘ zwei nicht verwandte Pilze · ✘ die Sommerform ist glatt und knallrot
 2. Eine echte Trüffel ist innen **marmoriert**. Der giftige **Kartoffelbovist** ist innen gleichmäßig dunkel, ohne Adern.
    - Frage: Woran erkennst du im Schnitt, dass es keine Trüffel ist?
-   - ✔ innen gleichmäßig dunkel ohne Adern · ✘ innen von hellen Adern durchzogen · ✘ außen mit kleinen Warzen besetzt
+   - ✔ innen gleichmäßig dunkel ohne Adern · ✘ innen von hellen Adern durchzogen · ✘ außen ganz mit kleinen, harten Warzen besetzt
 3. Reife Trüffeln **duften kräftig**, sind **fest** und knistern leise, wenn man über die Haut reibt. Überreife sind **gummiartig** und riechen leicht nach Alkohol.
    - Frage: Was spricht für eine überreife Trüffel?
    - ✔ gummiartig und leicht nach Alkohol riechend · ✘ fest und kräftig duftend · ✘ ein leises Knistern beim Reiben
@@ -49,7 +49,7 @@ Quellen: LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); Wikipedia (en
    - ✔ Tiere graben sie aus und verbreiten die Sporen · ✘ damit Schnecken sie über der Erde finden · ✘ um andere Pilze vom Baum fernzuhalten
 3. Viele Knollen werden **nie gefunden** und zerfallen im Boden. Fraßspuren an einer Trüffel zeigen oft, dass sie **reif** ist.
    - Frage: Was verraten Fraßspuren an einer Trüffel oft?
-   - ✔ dass die Knolle reif geworden ist · ✘ dass sie dadurch giftig wurde · ✘ dass sie noch Jahre wachsen muss
+   - ✔ dass die Knolle reif geworden ist · ✘ dass sie dadurch giftig wurde · ✘ dass die Knolle noch mehrere Jahre weiterwachsen muss
 
 Quellen: WSL (Schweiz), „Genetic Expo: Truffles“; LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026).
 

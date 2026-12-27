@@ -17,7 +17,7 @@ Quellen: Utopia „Hase oder Kaninchen? Das ist der Unterschied“; Naturschutzb
 ## Stufe 2 · Lehrling · Wo und wann
 1. Der Feldhase lebt in **offener Landschaft**: Felder, Wiesen, Hecken und Waldränder. Tagsüber ruht er in einer **flachen Mulde** im Boden, der **Sasse**. Er verlässt sich auf seine Tarnung und springt oft **erst im letzten Moment** auf.
    - Frage: Wo ruht der Feldhase tagsüber?
-   - ✔ in einer flachen Mulde im Feld, der Sasse · ✘ in einem tiefen Bau unter der Erde · ✘ in einer Baumhöhle
+   - ✔ in einer flachen Mulde im Feld, der Sasse · ✘ in einem tiefen Bau unter der Erde · ✘ in einer geräumigen Baumhöhle hoch über dem Boden
 2. Von **Januar bis März** sieht man oft mehrere Hasen zusammen auf den Feldern. Das ist die Paarungszeit, die **Rammelzeit**. Wenn sich zwei Hasen aufrichten und **„boxen“**, wehrt meist die **Häsin** einen aufdringlichen Rammler ab.
    - Frage: Zwei Hasen stehen im März aufrecht und boxen. Was passiert da?
    - ✔ Die Häsin wehrt einen aufdringlichen Rammler ab. · ✘ Zwei Hasen streiten um eine Möhre. · ✘ Die Hasen wärmen sich auf.
@@ -30,7 +30,7 @@ Quellen: Deutsche Wildtier Stiftung „Feldhase“ (bis zu vier Würfe im Jahr);
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Das **Wildkaninchen** ist **deutlich kleiner**, hat **kürzere Ohren ohne schwarze Spitze** und kürzere Hinterbeine. Kaninchen leben **gesellig in Kolonien** und graben **Baue** unter der Erde. Der Hase ist ein **Einzelgänger** und lebt oberirdisch.
    - Frage: Wer lebt in Kolonien in einem Bau unter der Erde?
-   - ✔ das Wildkaninchen · ✘ der Feldhase · ✘ beide gleich
+   - ✔ das Wildkaninchen · ✘ der braune Feldhase · ✘ beide gleich
 2. Auch die **Jungen** sind ganz verschieden: Junghasen kommen **mit Fell und offenen Augen** zur Welt und liegen allein in einer Mulde. Junge Kaninchen sind **nackt und blind** und bleiben im Bau. Ein kleines, **behaartes Häschen** allein im Gras ist also ein Junghase, und der liegt dort mit Absicht.
    - Frage: Wie kommen junge Feldhasen zur Welt?
    - ✔ mit Fell und offenen Augen · ✘ nackt und blind · ✘ in einem Ei
@@ -49,7 +49,7 @@ Quellen: Utopia „Hase oder Kaninchen? Das ist der Unterschied“; Naturschutzb
    - ✔ noch während der Trächtigkeit erneut befruchtet werden · ✘ Eier im Gras ausbrüten · ✘ ihre Jungen in einem Beutel tragen
 3. Hasen fressen einen Teil ihres **eigenen weichen Kots** aus dem Blinddarm noch einmal. So holen sie **Nährstoffe und Vitamine** zum zweiten Mal heraus. Das ist **normal und gesund**.
    - Frage: Du siehst einen Hasen eigenen Kot fressen. Was bedeutet das?
-   - ✔ normal: er holt so noch Nährstoffe heraus · ✘ er ist krank und muss zum Tierarzt · ✘ er hat im Winter nichts zu trinken
+   - ✔ normal: er holt so noch Nährstoffe heraus · ✘ er ist schwer krank und muss dringend zum Tierarzt · ✘ er hat im Winter nichts zu trinken
 
 Quellen: Rote-Liste-Zentrum, Steckbrief „Feldhase“; NABU „Die intensive Landwirtschaft bedroht unseren heimischen Feldhasen“; waldwissen.net „Hasenhochzeit“ (Superfötation, Würfe); Wikipedia „Feldhase“ (Blinddarmkot).
 
@@ -82,7 +82,7 @@ Quellen: Deutsche Wildtier Stiftung, Pressemitteilung 30.03.2026 (Kräuter, Sinn
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute zählen Hasen **nachts mit dem Scheinwerfer** auf festen Strecken, **zweimal im Jahr** (Frühjahr und Herbst). Das Ergebnis ist **Hasen pro 100 Hektar**. Bei Nebel, Regen oder Vollmond wird **nicht** gezählt.
    - Frage: Wie zählen Fachleute die Hasen?
-   - ✔ nachts mit Scheinwerfer auf festen Strecken · ✘ mittags zu Fuß in dichtem Wald · ✘ nur an Vollmondnächten mit Fernglas
+   - ✔ nachts mit Scheinwerfer auf festen Strecken · ✘ mittags zu Fuß in dichtem Wald · ✘ nur in Vollmondnächten, mit dem Fernglas von einem Hochsitz aus
 2. Seit **2023** bedroht auch die **Myxomatose**, eine bisher vor allem vom Kaninchen bekannte Viruskrankheit, die Feldhasen. Sie endet meist **tödlich**. Fällt dir ein krankes oder totes Tier auf, **nicht anfassen** und dem **Jäger oder Veterinäramt** melden.
    - Frage: Was tust du bei auffällig kranken oder toten Hasen?
    - ✔ nicht anfassen und Jäger oder Veterinäramt melden · ✘ sie mit nach Hause nehmen und pflegen · ✘ sie im Garten vergraben

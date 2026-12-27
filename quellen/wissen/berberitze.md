@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `berberitze` · Nur die reifen 
    - ✔ länglich, leuchtend rot und in Trauben · ✘ kugelig, schwarz und einzeln · ✘ flach, braun und an kurzen Stielen
 3. **Nur die reifen Früchte** isst man. **Wurzel, Rinde und Blätter** sind **giftig**. Schwangere und Kinder sollten die Beeren **nicht essen**.
    - Frage: Welcher Teil der Berberitze ist essbar?
-   - ✔ nur die reifen roten Früchte · ✘ die gelbe Innenrinde · ✘ die jungen Blätter
+   - ✔ nur die reifen roten Früchte · ✘ die leuchtend gelbe Innenrinde · ✘ die jungen Blätter
 
 Quellen: SDW-Steckbrief „Berberitze“ (RP Freiburg); Naturschutzbund Österreich „Berberitze“ (Früchte, Farbe, Gift); TU Dresden „Pflanze der Woche: Berberitze“; gartenjournal.net „Berberitze Früchte“.
 
@@ -20,7 +20,7 @@ Quellen: SDW-Steckbrief „Berberitze“ (RP Freiburg); Naturschutzbund Österre
    - ✔ in trockenen Hecken auf kalkreichem Boden · ✘ im nassen Erlenbruch · ✘ im Moor mitten im Fichtenwald
 2. Im **Mai und Juni** hängen **gelbe, stark duftende** Blütentrauben unter den Dornen.
    - Frage: Wie blüht die Berberitze?
-   - ✔ in gelben, duftenden, hängenden Trauben · ✘ in roten Kätzchen vor dem Laub · ✘ in großen weißen Schirmen
+   - ✔ in gelben, duftenden, hängenden Trauben · ✘ in roten Kätzchen vor dem Laub · ✘ in großen, flachen, weißen Schirmen wie beim Holunder
 3. Die Früchte reifen im **Herbst** und bleiben oft an den **kahlen Zweigen** bis in den **Winter**. Du kannst also **später** nachernten.
    - Frage: Was fällt an reifen Berberitzen im Spätherbst auf?
    - ✔ sie bleiben oft lange an den kahlen Zweigen · ✘ sie fallen sofort beim ersten Frost ab · ✘ sie werden vor dem Winter schwarz
@@ -69,7 +69,7 @@ Quellen: gartenjournal.net „Berberitze Früchte“; TU Dresden „Berberitze�
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der gelbe Stoff **Berberin** färbt **Wolle und Leder** kräftig. Früher war das sehr gefragt, heute ersetzen es künstliche Farben.
    - Frage: Was färbte man früher mit der Berberitze?
-   - ✔ Wolle und Leder gelb · ✘ Stoffe tiefblau · ✘ Holz schwarz
+   - ✔ Wolle und Leder gelb · ✘ Stoffe tief dunkelblau · ✘ Holz schwarz
 2. Das **gelbe Holz** war trotz der kleinen Stämme begehrt: **Drechsler** und Tischler nahmen es für **Einlegearbeiten**.
    - Frage: Wofür nutzten Tischler früher das gelbe Berberitzenholz?
    - ✔ für Einlegearbeiten und Drechselstücke · ✘ für lange Dachbalken · ✘ für große Fässer

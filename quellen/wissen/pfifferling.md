@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `pfiff`
    - ✔ dicke, gegabelte Leisten, die am Stiel herablaufen · ✘ einen Schwamm aus Röhren · ✘ dünne Lamellen, die man leicht abziehen kann
 2. Schneidet man ihn auf, ist das **Fleisch innen weißlich** mit gelbem Rand und fest. Er riecht leicht **fruchtig**, ein bisschen nach Aprikose.
    - Frage: Wie sieht ein Pfifferling innen aus?
-   - ✔ weißlich mit gelbem Rand und fest · ✘ durchgehend orange und weich · ✘ blau
+   - ✔ weißlich mit gelbem Rand und fest · ✘ durchgehend orange, weich und matschig · ✘ blau
 3. Pfifferlinge **nie roh essen**. Sie sind roh schwer verdaulich. Man brät sie gut durch.
    - Frage: Darf man Pfifferlinge roh essen?
    - ✔ Nein, roh sind sie schwer verdaulich. · ✘ Ja, roh sind sie am gesündesten. · ✘ Ja, im Salat
@@ -20,7 +20,7 @@ Quellen: t-online „So erkennen Sie den echten Pfifferling im Wald“; Technike
    - ✔ im Moos unter Fichten, Kiefern und Buchen · ✘ auf gedüngten Wiesen · ✘ an Hauswänden
 2. Ihre Zeit reicht vom **Frühsommer bis in den Herbst**. Sie erscheinen oft schon im Sommer, früher als viele andere Speisepilze, besonders nach warmem Regen.
    - Frage: Wann beginnt die Pfifferlingszeit?
-   - ✔ schon im Frühsommer · ✘ erst im Dezember · ✘ im Februar
+   - ✔ schon im Frühsommer · ✘ erst nach dem ersten Frost · ✘ im Februar
 3. Pfifferlinge kann man **nicht züchten** wie Champignons, weil sie lebende Waldbäume als Partner brauchen. Die Pfifferlinge im Laden sind darum **wild gesammelt**, meist in Osteuropa.
    - Frage: Warum gibt es keine Pfifferlinge aus der Zucht?
    - ✔ weil sie lebende Waldbäume als Partner brauchen · ✘ weil sie zu klein sind · ✘ weil es verboten ist, Pilze zu züchten
@@ -36,14 +36,14 @@ Quellen: Verbraucherzentrale NRW „Pfifferlinge: Frische und Qualität beim Kau
    - ✔ weil der giftige Orangefuchsige Raukopf echte Lamellen hat · ✘ weil die Leisten am besten schmecken · ✘ das ist nicht wichtig
 3. Auch der giftige **Ölbaumpilz** ist kräftig orange und hat **echte Lamellen**. Er ist bei uns sehr selten. Die Leisten-Regel schützt also gleich vor mehreren giftigen Doppelgängern.
    - Frage: Welche Regel schützt vor mehreren orangen Doppelgängern des Pfifferlings?
-   - ✔ Nur Pilze mit Leisten statt Lamellen nehmen. · ✘ Nur sehr große Pilze nehmen. · ✘ Nur Pilze nehmen, die gut riechen.
+   - ✔ Nur Pilze mit Leisten statt Lamellen nehmen. · ✘ Nur sehr große Pilze mit dicken, festen Stielen nehmen. · ✘ Nur Pilze nehmen, die gut riechen.
 
 Quellen: t-online „Echter Pfifferling“; Planet Wissen „Giftig oder ungiftig?“; Techniker Krankenkasse (Schleierlinge); gartenjournal.net „Pfifferlinge giftig“ (Ölbaumpilz); DocCheck Flexikon „Cortinarius orellanus“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Pfifferling lebt in **Partnerschaft mit Bäumen**. Bei uns ist die **Fichte** der häufigste Partner, danach die **Rotbuche**, dazu Eiche, Kiefer und Tanne. Der Baum liefert Zucker, das Pilzgeflecht im Boden liefert Wasser und Nährstoffe. Wo der Wald verschwindet, verschwindet auch der Pfifferling.
    - Frage: Welcher Baum ist bei uns der häufigste Partner des Pfifferlings?
-   - ✔ die Fichte, danach die Rotbuche · ✘ nur die Birke · ✘ Obstbäume im Garten
+   - ✔ die Fichte, danach die Rotbuche · ✘ nur die Birke · ✘ Obstbäume wie Apfel und Birne im Garten
 2. Der Pfifferling ist **langsam**: Er wächst nur etwa **2 bis 5 cm im Monat** und bleibt im Schnitt rund **44 Tage** stehen, manchmal mehr als 90. Darum lohnt es sich, **ganz junge Exemplare stehen zu lassen**. In ein bis zwei Wochen sind sie deutlich größer.
    - Frage: Warum lässt du ganz kleine Pfifferlinge stehen?
    - ✔ Sie wachsen nur langsam und sind bald größer und ergiebiger. · ✘ Sie sind giftig, solange sie klein sind. · ✘ Sie wachsen über Nacht auf Tellergröße.

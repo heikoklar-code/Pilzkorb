@@ -23,7 +23,7 @@ Quellen: Wikipedia „Echtes Johanniskraut“ (durchscheinende Öldrüsen, zweik
    - ✔ vom Johannistag am 24. Juni, wenn es zu blühen beginnt · ✘ von einem Bäcker namens Johann · ✘ vom Neujahrstag
 3. Es ist **ausdauernd**: Aus derselben Wurzel treibt es jedes Jahr neu aus. Darum erntet man nur die **oberen, blühenden Triebspitzen** und lässt die Pflanze stehen.
    - Frage: Welche Teile erntet man beim Johanniskraut?
-   - ✔ nur die oberen, blühenden Triebspitzen · ✘ die ganze Pflanze mit Wurzel · ✘ nur die Wurzel im Herbst
+   - ✔ nur die oberen, blühenden Triebspitzen · ✘ die ganze Pflanze mitsamt Stängelgrund und Wurzel · ✘ nur die Wurzel im Herbst
 
 Quellen: Wikipedia „Echtes Johanniskraut“ (Standorte, Blüte Juni bis August, Johannistag, ausdauernde Staude); LfL Bayern „Artenreiches Grünland erkennen und bewerten“ (Blüte Juni bis August); LfL Bayern „Schaugarten der Heil- und Gewürzpflanzen“ (Ernte des blühenden Krauts).
 
@@ -36,7 +36,7 @@ Quellen: Wikipedia „Echtes Johanniskraut“ (Standorte, Blüte Juni bis August
    - ✔ helle Punkte im Blatt und roter Saft in den Blüten · ✘ Knoblauchduft und weiße Blüten · ✘ Dornen am Stängel und blaue Beeren
 3. Im **Heu** ist der Unterschied schwer zu sehen. Wer Tiere hält, lernt beide Pflanzen **schon auf der Wiese** zu erkennen, bevor gemäht wird.
    - Frage: Wann unterscheidet man Johanniskraut und Jakobskreuzkraut am leichtesten?
-   - ✔ frisch auf der Wiese, bevor gemäht wird · ✘ im getrockneten Heu · ✘ im Winter unter dem Schnee
+   - ✔ frisch auf der Wiese, bevor gemäht wird · ✘ im getrockneten Heu · ✘ im tiefen Winter, wenn Schnee darauf liegt
 
 Quellen: topagrar „Achtung Verwechslungsgefahr: So erkennen Sie Jakobskreuzkraut“ (fünf gegen 13 bis 16 Blütenblätter, aufrecht gegen buschig); gartenjournal.net „Johanniskraut Verwechslung“ und „Jakobskreuzkraut im Heu erkennen“; Wikipedia „Echtes Johanniskraut“ (Verwechslung mit Jakobskreuzkraut); Apotheken Umschau „So giftig ist Jakobskreuzkraut“.
 
@@ -62,7 +62,7 @@ Quellen: Universität Bayreuth, Steckbrief „Hypericum perforatum“ (zweikanti
    - ✔ vorher Arzt oder Apotheke fragen, die Pille kann unsicher werden · ✘ Tee ist immer harmlos, egal wie viel · ✘ Johanniskraut macht die Pille sicherer
 3. Johanniskraut lässt sich leicht im **eigenen Garten** ziehen. Es braucht nur einen **sonnigen, mageren** Platz und kaum Pflege. Dann muss man es nicht wild sammeln, und **Wildbienen und Schwebfliegen** finden an den Blüten Pollen.
    - Frage: Was spricht dafür, Johanniskraut im eigenen Garten zu ziehen?
-   - ✔ Man muss es nicht wild sammeln, und Wildbienen finden Pollen. · ✘ Es braucht viel Dünger und tägliches Gießen. · ✘ Es wächst nur im tiefen Schatten unter Fichten.
+   - ✔ Man muss es nicht wild sammeln, und Wildbienen finden Pollen. · ✘ Es braucht sehr viel Dünger und muss täglich kräftig gegossen werden. · ✘ Es wächst nur im tiefen Schatten unter Fichten.
 
 Quellen: gartenjournal.net „Johanniskraut ernten“ (kleine Bündel kopfüber, luftig, keine Sonne, unter 40 °C); Landwirtschaftskammer Salzburg „Speisekammer aus dem Garten: Kräuter ernten und trocknen“ (luftdicht und lichtundurchlässig aufbewahren); naturadb.de „Hypericum perforatum“ (Pollenquelle für Wildbienen, anspruchslos im Garten); Apotheken Umschau „Faktencheck: Johanniskraut und Verhütungspille“ (Hyperforin in Arzneimitteln, Tees und Nahrungsergänzung; zusätzlich verhüten bis einige Wochen nach dem Absetzen); BfArM Bescheid Johanniskraut (hormonelle Verhütung); Verbraucherzentrale „Was Nahrungsergänzung verschweigt“.
 

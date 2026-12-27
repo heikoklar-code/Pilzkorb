@@ -36,7 +36,7 @@ Quellen: NABU „Die Wiesenschlüsselblume im Porträt“; FloraWeb.
    - ✔ hellgelbe, größere Blüten, kaum Duft · ✘ dunkelorange, winzige Blüten · ✘ rote Glocken
 3. Die Primeln aus dem **Blumenladen** sind gezüchtet und oft bunt. Manche Zimmerprimeln können die **Haut reizen**. Sie ersetzen die wilde Schlüsselblume nicht.
    - Frage: Was kann bei manchen Zimmerprimeln passieren?
-   - ✔ Die Haut kann gereizt werden. · ✘ Sie fangen Mäuse. · ✘ Sie blühen nur im Dunkeln.
+   - ✔ Die Haut kann gereizt werden. · ✘ Sie können nachts Stechmücken fangen. · ✘ Sie blühen nur im Dunkeln.
 
 Quellen: NABU Pflanzenporträt „Wiesenschlüsselblume“ (Vergleich beider Arten); Botanischer Garten Hamburg, Newsletter Grüne Schule Nr. 3; gartenjournal.net „Schlüsselblume essbar“ (Hautreizung).
 

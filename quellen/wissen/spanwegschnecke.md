@@ -7,7 +7,7 @@ Kategorie: Insekten und Kleintiere · Bild im Spiel: `spanwegschnecke`
    - ✔ ohne Haus, braun bis ziegelrot · ✘ mit großem gestreiften Haus · ✘ grün mit Flügeln
 2. Vorne an der Seite hat sie ein **Atemloch**, das sich öffnet und schließt.
    - Frage: Was ist das Loch an ihrer Seite?
-   - ✔ ihr Atemloch · ✘ eine Wunde · ✘ ein Stachel
+   - ✔ ihr Atemloch · ✘ eine alte Wunde · ✘ ein Stachel
 3. ⚠ Rote Tiere kann man **kaum von der gefährdeten Roten Wegschnecke unterscheiden**. Bist du unsicher, lass das Tier in Ruhe, außer in deinem Gemüsebeet.
    - Frage: Ist jede rote Nacktschnecke sicher die Spanische?
    - ✔ Nein, es gibt ähnliche heimische Arten. · ✘ Ja, alle roten sind gleich. · ✘ Ja, rote Schnecken gibt es nur eine.

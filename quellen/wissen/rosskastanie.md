@@ -10,7 +10,7 @@ Kategorie: Bäume · Bild im Spiel: `b_rosskastanie` · Nicht essbar. Nicht verw
    - ✔ glatt, rund, heller Fleck, keine Spitze · ✘ Spitze mit Härchen · ✘ grüne Schale mit vielen feinen Nadeln
 3. Rosskastanien sind **leicht giftig**. Hat ein **Kind** davon gegessen: Mund leeren und den **Giftnotruf** anrufen.
    - Frage: Ein Kind hat Rosskastanie gegessen. Was tust du?
-   - ✔ Mund leeren, Giftnotruf anrufen · ✘ abwarten, sie sind gesund · ✘ noch mehr geben
+   - ✔ Mund leeren, Giftnotruf anrufen · ✘ abwarten, sie sind gut verträglich · ✘ noch mehr geben
 
 Quellen: Wikipedia „Gewöhnliche Rosskastanie“; vorhandene Datei `esskastanie.md` (Öko-Test, Informationszentrale gegen Vergiftungen Bonn).
 

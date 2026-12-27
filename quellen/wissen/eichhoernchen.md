@@ -56,7 +56,7 @@ Quellen: NABU „Das Eichhörnchen im Porträt“.
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Ein junges Eichhörnchen, das **auf dich zuläuft**, dir nachläuft oder an dir hochklettert, braucht fast sicher **Hilfe**. Ein ruhig sitzendes erst **aus der Ferne beobachten**.
    - Frage: Ein Jungtier klettert an deinem Bein hoch. Was bedeutet das?
-   - ✔ es sucht Hilfe und braucht sie wohl · ✘ es will nur spielen · ✘ es verteidigt seinen Baum
+   - ✔ es sucht Hilfe und braucht sie wohl · ✘ es will nur spielen und hat große Langeweile · ✘ es verteidigt seinen Baum
 2. Siehst du an einem verletzten Tier **Fliegeneier oder Maden**, zählt jede Stunde. Mit **Handtuch** in eine belüftete, weich ausgelegte Kiste, **warm** halten und eine **Notstation oder Tierarzt** anrufen.
    - Frage: Du siehst Fliegeneier im Fell. Was tust du?
    - ✔ sofort in eine warme Kiste und Fachleute anrufen · ✘ im Gras liegen lassen, das gibt sich · ✘ mit kaltem Wasser abduschen
@@ -85,7 +85,7 @@ Quellen: Pro Natura „Wer hat die Nuss benagt?“; NABU „Das Eichhörnchen im
    - ✔ es verdrängt sie und überträgt ein tödliches Virus · ✘ es frisst vor allem junge Eichhörnchen · ✘ es paart sich mit ihnen und färbt sie grau
 2. Erkennen: Das Grauhörnchen hat **keine Haarbüschel an den Ohren**, einen **weißen Rand am Schwanz** und ist schwerer (etwa 400 bis 700 g statt rund 300 g). **Nie fremde Tiere aussetzen.**
    - Frage: Woran erkennst du ein Grauhörnchen?
-   - ✔ keine Ohrpinsel und weißer Schwanzrand · ✘ lange Ohrpinsel und roter Schwanz · ✘ schwarzer Rücken mit gelbem Bauch
+   - ✔ keine Ohrpinsel und weißer Schwanzrand · ✘ lange Ohrpinsel und ein buschiger roter Schwanz · ✘ schwarzer Rücken mit gelbem Bauch
 3. Das Eichhörnchen ist **besonders geschützt**: nicht fangen, halten oder Kobel zerstören. Am meisten helfen **Nussbäume, Haselsträucher und alte Bäume**, im heißen Sommer eine **flache Wasserschale**.
    - Frage: Was hilft auf Dauer am meisten?
    - ✔ Nussbäume, Haselsträucher und alte Bäume · ✘ ein Eichhörnchen im Käfig pflegen · ✘ den Garten regelmäßig kahl schneiden

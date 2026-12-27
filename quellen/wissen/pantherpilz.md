@@ -59,7 +59,7 @@ Quellen: Tox Info Suisse, Merkblatt „Pantherina-Syndrom“ (Ibotensäure wirkt
    - ✔ 112 oder Giftnotruf anrufen, keine Milch geben · ✘ viel Milch geben und erst einmal abwarten · ✘ Salzwasser geben, bis die Person erbricht
 2. Vergiftete können **toben, stürzen oder krampfen**: **nie allein lassen**. Ein **Gegengift gibt es nicht**, Ärzte behandeln die Beschwerden. Aktivkohle geben sie Erregten nicht, weil diese sich leicht **verschlucken**.
    - Frage: Warum bekommt ein stark erregter Vergifteter keine Aktivkohle aus der Hausapotheke?
-   - ✔ weil er sich dabei leicht verschlucken kann · ✘ weil Kohle das Gift viel stärker macht · ✘ weil Kohle nur bei Fieber wirken kann
+   - ✔ weil er sich dabei leicht verschlucken kann · ✘ weil Kohle das Gift viel stärker macht · ✘ weil Kohle nur wirkt, wenn man gleichzeitig hohes Fieber hat
 3. **Pilzreste, Putzabfälle und Erbrochenes** mitnehmen, damit Fachleute den Pilz bestimmen. Nach dem Schlaf fehlt Betroffenen oft die **Erinnerung**, darum sollte jemand aufschreiben, **was wann gegessen** wurde.
    - Frage: Warum schreibt ein Helfer auf, was wann gegessen wurde?
    - ✔ weil Betroffene sich später oft nicht erinnern · ✘ weil das Gift erst nach Wochen wirken kann · ✘ weil Ärzte sonst gar nicht behandeln dürfen

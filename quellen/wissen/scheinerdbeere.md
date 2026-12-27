@@ -17,7 +17,7 @@ Quellen: Utopia „Sieht aus wie eine Erdbeere: Was es mit Scheinerdbeeren auf s
 ## Stufe 2 · Lehrling · Wo und wann
 1. Sie stammt aus **Asien** und kam **Mitte des 19. Jahrhunderts** als Zierpflanze nach Mitteleuropa. Heute wächst sie verwildert in **Parks, Gärten, Rasen**, an Wegen, Hecken und **Waldrändern**, meist in der Nähe von Siedlungen.
    - Frage: Woher stammt die Indische Scheinerdbeere?
-   - ✔ aus Asien, sie kam als Zierpflanze zu uns · ✘ aus dem Meer · ✘ aus dem tiefen Urwald Afrikas
+   - ✔ aus Asien, sie kam als Zierpflanze zu uns · ✘ aus dem Meer · ✘ aus dem tiefen Regenwald im Inneren Afrikas
 2. Sie blüht etwa **von Mai bis September**. Früchte trägt sie viel länger als die Walderdbeere: **vom Frühsommer bis zum ersten Frost**.
    - Frage: Du findest im Oktober noch rote „Erdbeeren“ mit gelben Blüten daneben. Was ist das wahrscheinlich?
    - ✔ die Scheinerdbeere, sie fruchtet bis zum ersten Frost · ✘ eine besonders späte Walderdbeere · ✘ eine Tollkirsche
@@ -72,7 +72,7 @@ Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ 
    - ✔ Nein, sie ist nur keine echte Erdbeere · ✘ Ja, sie ist tödlich · ✘ Ja, aber nur abends
 2. **„Was rot ist, kann man essen“** ist ein gefährlicher Irrtum. Auch Pfaffenhütchen und **Bittersüßer Nachtschatten** sind rot und giftig. Nur essen, was man **sicher bestimmt** hat.
    - Frage: Stimmt „Was rot ist, kann man essen“?
-   - ✔ Nein, viele giftige Früchte sind rot · ✘ Ja, rote Früchte sind nie giftig · ✘ Ja, wenn sie glänzen
+   - ✔ Nein, viele giftige Früchte sind rot · ✘ Ja, rote Früchte sind bei uns niemals giftig · ✘ Ja, wenn sie glänzen
 3. Ein **Probierbissen ist keine Bestimmung**. Bei der Scheinerdbeere schadet er kaum, bei anderen Pflanzen kann schon ein Bissen gefährlich sein.
    - Frage: Ist Probieren eine gute Art zu bestimmen?
    - ✔ Nein, bei Giftpflanzen kann ein Bissen schaden · ✘ Ja, der Geschmack verrät alles · ✘ Ja, wenn man Wasser nachtrinkt

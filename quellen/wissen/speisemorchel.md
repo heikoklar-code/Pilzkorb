@@ -17,7 +17,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (wabenartig, hoh
 ## Stufe 2 · Lehrling · Wo und wann
 1. Morcheln sind **Frühjahrspilze**. Die Hauptzeit ist **April bis Mitte Mai**. Im Herbst sucht man sie vergeblich.
    - Frage: Wann wachsen Speisemorcheln?
-   - ✔ im Frühling, vor allem im April und Mai · ✘ im Spätherbst nach dem ersten Frost · ✘ im Hochsommer bei großer Hitze
+   - ✔ im Frühling, vor allem im April und Mai · ✘ im Spätherbst, gleich nach dem ersten Nachtfrost · ✘ im Hochsommer bei großer Hitze
 2. Sie wachsen gern in **Auwäldern**, unter **Eschen**, an Bachufern und unter alten **Obstbäumen**, am liebsten auf kalkhaltigem, feuchtem Boden.
    - Frage: Wo sucht man Speisemorcheln am besten?
    - ✔ in Auwäldern, unter Eschen und unter alten Obstbäumen · ✘ im trockenen Fichtenwald auf saurem Boden · ✘ auf frisch gepflügten Äckern
@@ -62,7 +62,7 @@ Quellen: Scienceblog.at „Das ganze Jahr ist Morchelzeit“ (Sklerotien als Nä
    - ✔ den Giftnotruf anrufen und die Morcheln nennen · ✘ nichts, das kann nicht mehr vom Essen kommen · ✘ noch eine kleine Portion zum Ausgleich essen
 3. In Waben und Hohlraum sitzen oft **Sand und kleine Tiere**. **Längs halbiert** lassen sie sich säubern und prüfen. Zum **Trocknen** fädelt man sie auf und hängt sie luftig auf.
    - Frage: Warum halbiert man Morcheln der Länge nach?
-   - ✔ zum Säubern und zum Prüfen des Hohlraums · ✘ damit sie roh essbar werden · ✘ damit das Gift ausläuft
+   - ✔ zum Säubern und zum Prüfen des Hohlraums · ✘ damit sie danach auch roh gegessen werden können · ✘ damit das Gift ausläuft
 
 Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (100 g, 20 Minuten); Tox Info Suisse, Merkblatt „Morcheln“ (getrocknete und tiefgefrorene gelten als roh); Santé publique France (späte Nervenbeschwerden); Studie der französischen Giftzentralen 2010 bis 2020 (auch Zuchtmorcheln); Wikipedia „Speise-Morchel“ (Trocknen).
 
@@ -82,7 +82,7 @@ Quellen: Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“; Pilzkurse.com „Di
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Sporen reifen in den **Gruben**, nicht auf den Rippen. Sie liegen in winzigen **Schläuchen**, je **acht Stück** in einem. Darum nennt man Morcheln **Schlauchpilze**.
    - Frage: Wo und wie bildet die Morchel ihre Sporen?
-   - ✔ in den Gruben, je acht in einem Schlauch · ✘ auf Lamellen unter dem Hut · ✘ in Röhren an der Unterseite
+   - ✔ in den Gruben, je acht in einem Schlauch · ✘ auf Lamellen unter dem Hut · ✘ in feinen Röhren auf der Unterseite des Hutes, wie beim Steinpilz
 2. Hinter „der Morchel“ stecken viele Arten. Erbgut-Untersuchungen unterscheiden weltweit **über 70**, davon rund **25 in Europa**. Grob gibt es **gelbe**, **schwarze** und **weiße** Verwandtschaftsgruppen.
    - Frage: Was zeigen Erbgut-Untersuchungen über Morcheln?
    - ✔ Es gibt viele Arten in mehreren Gruppen. · ✘ Weltweit gibt es nur eine einzige Art. · ✘ Morcheln sind in Wahrheit Flechten.

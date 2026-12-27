@@ -23,7 +23,7 @@ Quellen: LfU Bayern, Merkblatt „Edelkrebs“; Landesamt für Umwelt Rheinland-
    - ✔ Sie könnten an der Krebspest erkrankt sein. · ✘ Sie sonnen sich nur gern. · ✘ Sie suchen einen Weg ins Meer.
 3. Die Paarung ist im **Herbst**. Das Weibchen trägt die Eier dann **unter dem Hinterleib** den ganzen Winter mit sich, bis im **Frühsommer** die Jungen schlüpfen. Darum sind die Weibchen so lange geschont.
    - Frage: Wo bleiben die Eier des Edelkrebses über den Winter?
-   - ✔ unter dem Hinterleib des Weibchens · ✘ in einem Nest am Ufer · ✘ frei im Wasser treibend
+   - ✔ unter dem Hinterleib des Weibchens · ✘ in einem sorgfältig gebauten Nest aus Zweigen am Ufer · ✘ frei im Wasser treibend
 
 Quellen: LfU Bayern, Merkblatt „Edelkrebs“; BfN, Natura-2000-Steckbrief Edelkrebs; Landesamt für Landwirtschaft Sachsen „Flusskrebse: Biologie und Bestimmung“; Landesamt Sachsen, Vortrag „Krebspest“ (2022).
 
@@ -33,7 +33,7 @@ Quellen: LfU Bayern, Merkblatt „Edelkrebs“; BfN, Natura-2000-Steckbrief Edel
    - ✔ am weißen bis türkisen Fleck am Scherengelenk · ✘ an der roten Scherenunterseite · ✘ daran, dass er keine Scheren hat
 2. Der **Kamberkrebs**, ebenfalls aus Nordamerika, ist kleiner. Seine **Scherenspitzen sind orange** mit einem dunklen Ring davor. Auch er trägt die Krebspest.
    - Frage: Woran erkennst du den Kamberkrebs?
-   - ✔ an orangen Scherenspitzen mit dunklem Ring · ✘ an einem weißen Fleck auf dem Rücken · ✘ an seiner Größe, er ist der größte Krebs
+   - ✔ an orangen Scherenspitzen mit dunklem Ring · ✘ an einem großen weißen Fleck mitten auf dem Rücken · ✘ an seiner Größe, er ist der größte Krebs
 3. Bist du unsicher, mache ein **Foto von oben und von den Scheren** und schicke es an die **Fischereifachberatung** oder das Landesamt für Umwelt. Viele Ämter haben **Bestimmungsschlüssel** zum Herunterladen. Ein falsch bestimmter Krebs kann großen Schaden anrichten.
    - Frage: Was tust du, wenn du einen Krebs nicht sicher bestimmen kannst?
    - ✔ Fotos machen und einer Fachstelle schicken · ✘ ihn einfach in einen anderen Bach setzen · ✘ raten und weitergehen
@@ -46,7 +46,7 @@ Quellen: Landesamt für Umwelt Rheinland-Pfalz, Bestimmungsschlüssel Flusskrebs
    - ✔ Sie übertragen die Krebspest, ohne selbst daran zu sterben. · ✘ Sie fressen nur seine Scheren. · ✘ Sie machen das Wasser salzig.
 2. Die Sporen der Krebspest überleben **im Wasser und an nassen Stiefeln, Keschern und Booten** und mit Fischen aus befallenen Gewässern. So trägt sie oft der **Mensch** von Bach zu Bach, ohne es zu merken.
    - Frage: Wie wird die Krebspest oft von einem Bach in den nächsten gebracht?
-   - ✔ mit nassen Stiefeln, Keschern und Fischen · ✘ nur mit dem Wind · ✘ durch das Sonnenlicht
+   - ✔ mit nassen Stiefeln, Keschern und Fischen · ✘ nur durch den Wind, der die Sporen fortträgt · ✘ durch das Sonnenlicht
 3. Der Signalkrebs ist außerdem **größer, angriffslustiger** und vermehrt sich schneller. Selbst ohne Krebspest verdrängt er den Edelkrebs. Weitere Gefahren sind **Schlamm** im Bachgrund und **Schadstoffe** im Wasser.
    - Frage: Was macht der Signalkrebs außer der Krankheit noch?
    - ✔ Er verdrängt den Edelkrebs, weil er größer und stärker ist. · ✘ Er hilft dem Edelkrebs beim Höhlenbau. · ✘ Er frisst nur Algen und stört niemanden.
@@ -62,7 +62,7 @@ Quellen: LfU Bayern, Merkblatt „Signalkrebs“ und Pressemitteilung 32/2025; H
    - ✔ Mit dem Wasser kann die Krebspest übertragen werden. · ✘ Weil das Wasser dort zu kalt ist. · ✘ Das ist kein Problem.
 3. Signalkrebs und Kamberkrebs stehen auf der **EU-Liste invasiver Arten**. Man darf sie **nicht aussetzen**, nicht halten und nicht lebend weitergeben. ⚠ Was mit einem gefangenen Signalkrebs geschehen soll, regeln Land und Erlaubnisschein. Oft soll er entnommen werden.
    - Frage: Was ist mit lebenden Signalkrebsen verboten?
-   - ✔ sie auszusetzen oder lebend weiterzugeben · ✘ sie zu fotografieren · ✘ sie einer Fachstelle zu melden
+   - ✔ sie auszusetzen oder lebend weiterzugeben · ✘ sie zu fotografieren · ✘ sie einer Fachstelle mit genauem Fundort zu melden
 
 Quellen: Landesamt für Landwirtschaft Sachsen, Flyer „Invasive Krebse“ (Trocknen über 48 h); KEA-BW, Merkblatt „Krebspest“ (24 h bei mindestens 25 °C); Kanton Thurgau, Merkblatt „Verhinderung der Krebspestverbreitung“ (Filzsohlen); EU-Verordnung 1143/2014 über invasive Arten; RP Gießen, Flyer „Invasive Krebse“.
 
@@ -75,7 +75,7 @@ Quellen: Landesamt für Landwirtschaft Sachsen, Flyer „Invasive Krebse“ (Tro
    - ✔ Krebse aus einer Zucht oder entnommene Signalkrebse · ✘ die letzten Edelkrebse aus dem Bach · ✘ jeder Krebs, den man findet
 3. Krebse dürfen in Deutschland nur in **stark kochendem Wasser** getötet werden, das sie **ganz bedeckt** und nach dem Hineingeben **weiter sprudelnd kocht**. Lauwarmes Wasser langsam erhitzen ist Tierquälerei. So steht es in der Tierschutz-Schlachtverordnung.
    - Frage: Wie dürfen Krebse in Deutschland getötet werden?
-   - ✔ in stark kochendem Wasser, das sie ganz bedeckt · ✘ in kaltem Wasser, das langsam warm wird · ✘ im Kühlschrank auf Eis
+   - ✔ in stark kochendem Wasser, das sie ganz bedeckt · ✘ in kaltem Wasser, das man dann ganz langsam erwärmt · ✘ im Kühlschrank auf Eis
 
 Quellen: LfU Bayern, Merkblatt „Signalkrebs“; Bundesamt für Lebensmittelsicherheit und Veterinärwesen (Schweiz) „Krebspest“; Eidg. Forschungsanstalt WSL, Factsheet „Krebspest“ (Auf der Maur 2022); Tierschutz-Schlachtverordnung § 12 Abs. 11; LMTVet Bremen, Info 25 „Hummer“.
 

@@ -33,7 +33,7 @@ Quellen: Wikipedia „Schwarze Johannisbeere“ (Erlenbrüche, feuchte Gebüsche
    - ✔ Johannisbeeren hängen in Trauben, Tollkirschen sitzen einzeln auf einem Stern. · ✘ Beide hängen in Trauben. · ✘ Tollkirschen riechen würzig wie Johannisbeerblätter.
 2. Die **Schwarze Heckenkirsche** aus Bergwäldern hat schwarze, blau bereifte Beeren, die immer **zu zweit** an einem Stiel sitzen. Sie gelten als **giftig oder ungenießbar**. Johannisbeeren sitzen zu vielen an einer Traube.
    - Frage: Schwarze Beeren sitzen immer zu zweit an einem Stiel. Was ist es eher?
-   - ✔ die Schwarze Heckenkirsche, nicht essen · ✘ eine besonders große Johannisbeere · ✘ eine Heidelbeere
+   - ✔ die Schwarze Heckenkirsche, nicht essen · ✘ eine besonders große und süße Schwarze Johannisbeere · ✘ eine Heidelbeere
 3. **Rote Johannisbeeren** hängen ebenfalls in Trauben, ihre Blätter riechen aber **nicht**. Gefährlich ist die **Rote Heckenkirsche**: Ihre roten Beeren sitzen **zu zweit verwachsen** und nicht in Trauben.
    - Frage: Woran erkennst du, dass rote Beeren keine Johannisbeeren sind?
    - ✔ Sie sitzen zu zweit verwachsen statt in einer Traube. · ✘ Sie sind rot. · ✘ Sie wachsen an einem Strauch.

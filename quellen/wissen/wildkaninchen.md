@@ -56,7 +56,7 @@ Quellen: NABU „Wildkaninchen erobern die Stadt“.
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Kaninchen **fressen einen Teil ihres Kots sofort wieder**: den weichen **Blinddarmkot** mit Eiweiß, Bakterien und B-Vitaminen. Das ist **gesund und nötig**. Die harten Kugeln bleiben liegen.
    - Frage: Dein Kaninchen frisst weichen Kot direkt vom Po. Was ist das?
-   - ✔ ganz normal, so nutzt es die Nahrung zweimal · ✘ ein sicheres Zeichen für Würmer · ✘ ein Zeichen, dass ihm Fleisch fehlt
+   - ✔ ganz normal, so nutzt es die Nahrung zweimal · ✘ ein sicheres Zeichen für Würmer · ✘ ein Zeichen, dass ihm unbedingt Fleisch im Futter fehlt
 2. Die Kaninchenseuche **RHD** reist auch mit **Schuhen, Händen, Futter und Insekten**. Das Virus ist außerhalb des Tieres sehr zäh, und RHD führt oft in **1 bis 3 Tagen** nach der Ansteckung zum Ausbruch. Hauskaninchen schützt nur eine **Impfung** richtig, und sie muss auch die neue Form **RHDV-2** abdecken.
    - Frage: Schützt es Kaninchen im Stall genug, wenn sie nie ein Wildkaninchen treffen?
    - ✔ Nein, das Virus kommt auch mit Schuhen und Futter · ✘ Ja, es springt nur beim Beschnuppern über · ✘ Ja, solange der Stall im Freien steht

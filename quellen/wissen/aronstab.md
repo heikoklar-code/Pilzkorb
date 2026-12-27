@@ -20,7 +20,7 @@ Quellen: Tox Info Suisse „Aronstab (Arum maculatum)“ (alle Teile giftig, Oxa
    - ✔ in feuchten, schattigen Laubwäldern, oft beim Bärlauch · ✘ nur auf trockenen Sandböden · ✘ nur im Wasser von Teichen
 2. Im **April und Mai** blüht er mit einer seltsamen Blüte: Ein grünlich-weißes **Hüllblatt wie eine Tüte** umgibt einen braunvioletten **Kolben**. Danach welken die Blätter.
    - Frage: Wie sieht die Blüte des Aronstabs aus?
-   - ✔ ein tütenförmiges Hüllblatt um einen braunen Kolben · ✘ weiße Sterne in einer runden Dolde · ✘ kleine blaue Glöckchen an einem Stängel
+   - ✔ ein tütenförmiges Hüllblatt um einen braunen Kolben · ✘ weiße Sterne in einer runden Dolde · ✘ kleine blaue Glöckchen, die in einer Reihe an einem Stängel hängen
 3. Im **Spätsommer** steht nur noch ein Stängel mit dicht gedrängten, **leuchtend roten Beeren** da, ganz ohne Blätter. Diese Beeren locken vor allem **kleine Kinder**.
    - Frage: Was zeigt der Aronstab im Spätsommer?
    - ✔ einen Stängel mit leuchtend roten Beeren ohne Blätter · ✘ große Blätter mit Knoblauchduft · ✘ lila Blüten ohne Blätter
@@ -62,7 +62,7 @@ Quellen: Tox Info Suisse „Aronstab“; familie.de „Ist der Aronstab giftig?�
    - ✔ bei starker Schwellung im Hals oder Atemnot · ✘ nie, Aronstab ist ganz harmlos · ✘ erst wenn am nächsten Tag Fieber kommt
 3. Hat man Saft auf die **Haut** bekommen, die Stelle gründlich mit viel **lauwarmem Wasser** abspülen. Spritzer im **Auge** sofort 10 bis 15 Minuten mit klarem Wasser ausspülen.
    - Frage: Was tust du, wenn Aronstab-Saft ins Auge kommt?
-   - ✔ sofort lange mit klarem Wasser ausspülen · ✘ das Auge kräftig reiben · ✘ nichts tun, das vergeht von selbst
+   - ✔ sofort lange mit klarem Wasser ausspülen · ✘ das Auge kräftig mit einem Tuch trocken reiben · ✘ nichts tun, das vergeht von selbst
 
 Quellen: Tox Info Suisse „Aronstab“ (Reste entfernen, Mund spülen, kein Erbrechen; Haut und Augen 10 bis 15 Minuten spülen; größere Mengen melden); BfR „Giftpflanzen: Wie kann man sich schützen“ (kein Erbrechen, keine Milch, kein Salzwasser, Pflanzenteile mitnehmen).
 
@@ -85,7 +85,7 @@ Quellen: Wikipedia (englisch) „Arum maculatum“ (Stärke für Kleidung, Vöge
    - ✔ erst bestäuben, dann Pollen aufladen, dann freilassen · ✘ erst Pollen abwerfen, dann verdauen, dann blühen · ✘ erst Beeren bilden, dann Mücken anlocken
 2. Der Aronstab ist ein **Zeiger** für frischen, nährstoffreichen, tiefgründigen Lehmboden, besonders in **Auwäldern** und feuchten Buchenwäldern. Seine Nachbarn sind Buschwindröschen und Lerchensporn. Wo du ihn siehst, prüfst du Bärlauch **Blatt für Blatt**, nie büschelweise.
    - Frage: Was verrät ein Aronstab über den Standort?
-   - ✔ frischen, nährstoffreichen und tiefen Boden · ✘ trockenen, mageren und flachen Sandboden · ✘ sauren Torfboden mit stehendem Wasser
+   - ✔ frischen, nährstoffreichen und tiefen Boden · ✘ trockenen, mageren und flachgründigen Sandboden · ✘ sauren Torfboden mit stehendem Wasser
 3. Die Knolle überdauert im Boden, die Blätter **verschwinden im Sommer**. Dann verraten nur noch die **Beerenstängel** die Stelle. Wer im Frühjahr Bärlauch sammeln will, merkt sich solche Plätze und zeigt sie auch anderen.
    - Frage: Wozu merkt man sich im Sommer die Beerenstängel?
    - ✔ um im Frühling dort besonders genau zu prüfen · ✘ um dort im Herbst die Knollen zu ernten · ✘ um dort die Beeren zum Trocknen zu holen

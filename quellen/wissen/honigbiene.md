@@ -82,7 +82,7 @@ Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau (Rauch); Humboldt-U
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die größte Gefahr ist die **Varroamilbe** aus Asien. Imker müssen jedes Jahr gegen sie behandeln. Wer selbst imkern will, lernt das im **Imkerverein** und **meldet seine Völker beim Veterinäramt**.
    - Frage: Was muss man tun, bevor man Bienen hält?
-   - ✔ die Völker beim Veterinäramt melden · ✘ sie beim Fundbüro eintragen · ✘ eine Jagdprüfung ablegen
+   - ✔ die Völker beim Veterinäramt melden · ✘ sie beim Fundbüro eintragen · ✘ eine Jagdprüfung bei der Behörde ablegen
 2. **Leere Honiggläser ausspülen**, bevor sie in den Altglascontainer kommen. Besonders Importhonig kann Sporen der **Amerikanischen Faulbrut** enthalten. Bienen naschen die Reste und stecken ihr Volk an. Die Seuche ist **anzeigepflichtig**.
    - Frage: Warum spült man leere Honiggläser aus?
    - ✔ Reste können eine Bienenseuche verbreiten. · ✘ Sonst zerspringt das Glas im Container. · ✘ Honig macht Altglas unbrauchbar.

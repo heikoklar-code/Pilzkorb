@@ -23,7 +23,7 @@ Quellen: Deutsche Gesellschaft für Mykologie (DGfM); NABU „Auf geht’s in di
    - ✔ Spätsommer und Herbst, einige Tage nach kräftigem Regen · ✘ im Winter bei Frost · ✘ in trockenen Hitzewochen
 3. Das Pilzgeflecht lebt viele Jahre im Boden. Darum wachsen Steinpilze **oft jedes Jahr an denselben Stellen**. Es lohnt sich, gute Plätze zu merken.
    - Frage: Warum lohnt es sich, gute Steinpilz-Plätze zu merken?
-   - ✔ Sie wachsen oft jedes Jahr an denselben Stellen. · ✘ Sie wachsen dort nie wieder. · ✘ Man muss die Plätze dem Förster melden.
+   - ✔ Sie wachsen oft jedes Jahr an denselben Stellen. · ✘ Sie wachsen dort nie wieder. · ✘ Man darf sie nur mit Erlaubnis des Försters noch einmal aufsuchen.
 
 Quellen: DGfM; NABU; gartenjournal.net „Pilze ernten“.
 

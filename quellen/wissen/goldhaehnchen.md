@@ -85,7 +85,7 @@ Quellen: LBV „Wintergoldhähnchen“; Wikipedia „Wintergoldhähnchen“
    - ✔ dicke Sohlenschwielen und eine lange Hinterkralle · ✘ Schwimmhäute zwischen den Zehen · ✘ Saugnäpfe an den Flügeln
 2. Das kugelige Hängenest hat **drei Schichten**: außen Moos und Flechten, verklebt mit **Gespinsten von Spinnen und Raupen**, dann lockeres Moos, innen **Federn und Haare**. Der Bau dauert etwa **20 Tage**.
    - Frage: Womit wird die Außenwand des Nestes zusammengehalten?
-   - ✔ mit Gespinsten von Spinnen und Raupen · ✘ mit nassem Lehm · ✘ mit Baumharz aus dem Schnabel
+   - ✔ mit Gespinsten von Spinnen und Raupen · ✘ mit nassem Lehm · ✘ mit Baumharz, das es im Schnabel heranträgt
 3. Oft gibt es eine **Schachtelbrut**: Das Weibchen legt schon die **zweiten Eier**, während die ersten Jungen noch nicht flügge sind. Die ersten versorgt dann vor allem das **Männchen**.
    - Frage: Was bedeutet Schachtelbrut beim Goldhähnchen?
    - ✔ Die zweite Brut beginnt, bevor die erste flügge ist. · ✘ Die Eier liegen in einer Schachtel aus Rinde. · ✘ Zwei Arten brüten gemeinsam in einem Nest.

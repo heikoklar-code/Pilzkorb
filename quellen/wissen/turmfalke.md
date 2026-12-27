@@ -23,7 +23,7 @@ Quellen: NABU „Vogelporträt Turmfalke“ (Größe, Rütteln, Geschlechter); L
    - ✔ in Mauernischen oder alten Krähennestern · ✘ in selbst gegrabenen Erdhöhlen · ✘ in einem Kugelnest im Gras
 3. Er ist **das ganze Jahr** zu sehen. Ruft er aufgeregt **„ti, ti, ti“**, bist du oft zu **nah am Nest**: Geh ein Stück zurück.
    - Frage: Ein Falke ruft über dir aufgeregt „ti, ti, ti“. Was tust du?
-   - ✔ Abstand zum Brutplatz nehmen · ✘ nach dem Nest klettern · ✘ mit Futter näher locken
+   - ✔ Abstand zum Brutplatz nehmen · ✘ vorsichtig auf den Baum zum Nest klettern · ✘ mit Futter näher locken
 
 Quellen: LBV „Turmfalke“ (Lebensraum, Nistplätze, Störungsruf); NABU „Vogelporträt Turmfalke“ (ganzjährig).
 
@@ -56,7 +56,7 @@ Quellen: Wikipedia „Turmfalke“ (Rütteltechnik, Nahrungsbedarf); LBV „Turm
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Wo passende **Nischen fehlen**, hilft ein **Turmfalkenkasten**: innen mindestens **60 x 35 x 35 cm**, Einflugöffnung mindestens **16 x 16 cm**, davor eine Sitzleiste.
    - Frage: Wie groß muss die Einflugöffnung mindestens sein?
-   - ✔ etwa 16 mal 16 cm · ✘ nur 3 mal 3 cm · ✘ rund 1 mal 1 m
+   - ✔ etwa 16 mal 16 cm · ✘ nur 3 mal 3 cm · ✘ rund 1 mal 1 Meter groß
 2. Hänge ihn **möglichst hoch** an Scheune, Halle oder Turm, nach **Süden oder Osten** und vom Wetter abgewandt, am besten im **Herbst**. Das Holz **ohne Holzschutzmittel** verwenden.
    - Frage: Wohin zeigt die Öffnung am besten?
    - ✔ nach Süden oder Osten, weg vom Wetter · ✘ nach Westen in den Schlagregen · ✘ nach unten zum Erdboden

@@ -30,7 +30,7 @@ Quellen: NABU „Kohlmeise“; t-online „Kohlmeise: Brutzeit und Jungvogelaufz
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Blaumeise** ist kleiner, hat eine **blaue Kappe**, blaue Flügel und mehr Weiß im Gesicht. Ihr Bauch ist auch gelb, aber ohne breiten schwarzen Streifen.
    - Frage: Woran erkennt man die Blaumeise?
-   - ✔ kleiner, mit blauer Kappe und blauen Flügeln · ✘ größer, mit schwarzem Kopf · ✘ ganz rot
+   - ✔ kleiner, mit blauer Kappe und blauen Flügeln · ✘ größer, mit schwarzem Kopf und schwarzem Bauchstreifen · ✘ ganz rot
 2. Die **Tannenmeise** hat zwar auch einen schwarzen Kopf mit weißen Wangen, aber **keinen gelben Bauch** und einen **weißen Fleck im Nacken**. Sie lebt gern in Nadelwäldern.
    - Frage: Woran unterscheidest du die Tannenmeise von der Kohlmeise?
    - ✔ kein gelber Bauch und ein weißer Nackenfleck · ✘ sie hat einen roten Kopf · ✘ es gibt keinen Unterschied
@@ -46,7 +46,7 @@ Quellen: NABU „Meisen im Vergleich“; NABU Vogelporträts „Kohlmeise“, �
    - ✔ heimische Sträucher ohne Insektengift · ✘ kurzen Rasen ohne Sträucher · ✘ viel Brot am Futterhaus
 2. Kohlmeisen fressen sogar Raupen des **Eichenprozessionsspinners**, deren Haare für Menschen gefährlich sind. Sie siedeln sich aber nur an, wo es auch anderes Futter gibt.
    - Frage: Welche gefährlichen Raupen fressen Kohlmeisen auch?
-   - ✔ Raupen des Eichenprozessionsspinners · ✘ Kreuzottern · ✘ gar keine
+   - ✔ Raupen des Eichenprozessionsspinners · ✘ Kreuzottern · ✘ gar keine, sie fressen ausschließlich Samen und Körner
 3. In jungen Wäldern und aufgeräumten Gärten gibt es kaum **alte Bäume mit Höhlen**. Nistkästen ersetzen diese fehlenden Wohnungen. Darum helfen sie Höhlenbrütern so sehr.
    - Frage: Warum helfen Nistkästen der Kohlmeise?
    - ✔ weil es zu wenige alte Bäume mit Höhlen gibt · ✘ weil sie im Kasten Futter findet · ✘ weil sie im Kasten Winterschlaf hält
@@ -72,7 +72,7 @@ Quellen: NABU „Bauanleitung Nistkasten für Höhlenbrüter“; Stiftung Warent
    - ✔ Es quillt im Magen auf und verdirbt schnell. · ✘ Weil Vögel kein Brot mögen. · ✘ Brot ist das beste Vogelfutter.
 2. Am Futterplatz können sich Krankheiten ausbreiten. Darum das Futterhaus **regelmäßig mit heißem Wasser** reinigen, das Futter trocken halten und bei **kranken Vögeln sofort aufhören** zu füttern.
    - Frage: Was tust du, wenn am Futterhaus kranke Vögel auftauchen?
-   - ✔ sofort mit dem Füttern aufhören · ✘ noch mehr Futter geben · ✘ die kranken Vögel einfangen
+   - ✔ sofort mit dem Füttern aufhören · ✘ sofort noch viel mehr Futter nachlegen · ✘ die kranken Vögel einfangen
 3. Einen **Nistkasten selbst bauen** ist ein altes, einfaches Handwerk: unbehandeltes, ungehobeltes Holz, etwa 2 cm dick, ein schräges Dach und ein Boden mit kleinen Löchern, damit Wasser abläuft. Innen bleibt das Holz rau, damit die Jungen herausklettern können.
    - Frage: Warum bleibt das Holz im Nistkasten innen rau?
    - ✔ damit die Jungvögel herausklettern können · ✘ damit er schöner aussieht · ✘ damit Katzen hineinkönnen
@@ -85,7 +85,7 @@ Quellen: NABU „Vogelfütterung“ und „Tipps zur Vogelfütterung“; test.de
    - ✔ Die Meisen lernten ihn voneinander. · ✘ Jede war damit geboren. · ✘ Menschen brachten ihn ihnen bei.
 2. In harten Wintern wird sie zum **Jäger**: In einer ungarischen Höhle suchten Kohlmeisen **winterschlafende Fledermäuse** und fraßen sie. Lag Futter am Eingang, jagte fast keine mehr.
    - Frage: Was taten hungrige Kohlmeisen in der ungarischen Höhle?
-   - ✔ Sie fraßen schlafende Fledermäuse. · ✘ Sie hielten selbst Winterschlaf. · ✘ Sie bauten dort Nester.
+   - ✔ Sie fraßen schlafende Fledermäuse. · ✘ Sie hielten dort gemeinsam Winterschlaf. · ✘ Sie bauten dort Nester.
 3. **Brütende Vögel** nicht stören und den Kasten dann **nicht öffnen**, Nester sind gesetzlich geschützt. Hänge Kasten und Futter so auf, dass sich **Katzen nicht anschleichen** können.
    - Frage: Darfst du im Mai in den besetzten Kasten schauen?
    - ✔ Nein, die Brut darf man nicht stören. · ✘ Ja, jeden Tag einmal. · ✘ Ja, um die Eier zu zählen.

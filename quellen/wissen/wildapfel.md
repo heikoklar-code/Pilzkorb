@@ -36,7 +36,7 @@ Quellen: LWF Wissen 73, Aas (Licht- bis Halbschattbaumart, konkurrenzschwach; Vo
    - ✔ Viele sind verwilderte Gartenäpfel oder Mischlinge. · ✘ Weil im Wald keine Äpfel wachsen können. · ✘ Weil Wildäpfel immer Birnen tragen.
 3. Die **Wildbirne** trägt kleine **Birnen** und oft echte **Dornen**. Beim Wildapfel wirken manche kurzen Zweige nur **dornig**, weil sie bei wenig Licht **spitz** auslaufen. Das sind **keine echten Dornen**. Am sichersten verrät die **Frucht**, was du vor dir hast: Apfel oder Birne.
    - Frage: Hat der Wildapfel echte Dornen?
-   - ✔ Nein, nur spitz auslaufende kurze Zweige. · ✘ Ja, lange Dornen an jedem Blatt. · ✘ Ja, er ist der dornigste Baum im Wald.
+   - ✔ Nein, nur spitz auslaufende kurze Zweige. · ✘ Ja, lange scharfe Dornen an jedem einzelnen Blatt. · ✘ Ja, er ist der dornigste Baum im Wald.
 
 Quellen: LWF Wissen 73, Aas (Tabelle 1: Blütenbecher und Kelchblätter beim Wildapfel kahl, beim Kulturapfel dicht behaart; mehrere Merkmale verwenden; Hybridisierung und Introgression, auch molekulare Marker nicht immer eindeutig; Wildbirne mit markanten Sprossdornen, beim Wildapfel keine echten Dornen, sondern spitz zulaufende Kurztriebe); LfULG Sachsen „Der Wildapfel“ (eindeutige Bestimmung oft nur mit genetischer Analyse).
 
@@ -49,7 +49,7 @@ Quellen: LWF Wissen 73, Aas (Tabelle 1: Blütenbecher und Kelchblätter beim Wil
    - ✔ Ihr Blütenstaub kreuzt sich ein, so entstehen Mischlinge. · ✘ Sie fressen ihm die Blätter weg. · ✘ Sie stechen ihn mit Dornen.
 3. Die meisten Vorkommen in Deutschland sind **winzig**, oft nur **5 bis 10 Bäume**. Bei etwa **vier von fünf** Vorkommen wächst **kein Nachwuchs** von selbst nach. Die Bestände werden **immer älter**.
    - Frage: Was ist das größte Problem vieler Wildapfel-Vorkommen?
-   - ✔ Sie sind sehr klein und haben keinen Nachwuchs. · ✘ Es wachsen zu viele junge Bäume. · ✘ Die Bäume tragen nie Blüten.
+   - ✔ Sie sind sehr klein und haben keinen Nachwuchs. · ✘ Es wachsen viel zu viele junge Wildapfelbäume dicht nach. · ✘ Die Bäume tragen nie Blüten.
 
 Quellen: LWF Wissen 73, Aas (Gartenapfel aus Zentralasien, Beitrag des Wildapfels, selbstunverträglich, Pollen von Kulturäpfeln) und „Verbreitung, Genetik und Erhaltungsstrategien des Wildapfels“ (47 Prozent der Vorkommen mit 5 bis 10 Bäumen, bei rund 80 Prozent keine natürliche Verjüngung, Bestände überaltert).
 
@@ -72,7 +72,7 @@ Quellen: LWF Wissen 73, Aas (roh kaum genießbar, gedörrt oder gekocht schmackh
    - ✔ Eher nicht, wahrscheinlich ein verwilderter Gartenapfel. · ✘ Ja, alle Apfelbäume im Wald sind Wildäpfel. · ✘ Ja, Wildäpfel sind immer die süßesten.
 2. Alter Handgriff: Äpfel **dörren**. Früher schnitt man Äpfel in Scheiben oder Ringe und trocknete sie langsam am Ofen. So hielten sie den **ganzen Winter**. Prüfen: Das funktioniert auch heute gut, die Scheiben müssen aber **ganz trocken** sein, sonst **schimmeln** sie. Mehr dazu im **Kochbuch**.
    - Frage: Worauf kommt es beim Dörren von Apfelscheiben an?
-   - ✔ Sie müssen ganz trocken werden, sonst schimmeln sie. · ✘ Sie sollen noch nass in die Dose. · ✘ Man dörrt sie in kaltem Wasser.
+   - ✔ Sie müssen ganz trocken werden, sonst schimmeln sie. · ✘ Sie sollen noch feucht in eine fest verschlossene Dose. · ✘ Man dörrt sie in kaltem Wasser.
 3. Alte Regel: **„Ein Apfel ist ein Apfel.“** Prüfen: Für den Naturschutz gilt das nicht. Der Wildapfel ist eine **eigene, heimische Art** mit eigenem Erbgut. Wer ihn mit Gartenäpfeln vermischt, verliert ein Stück **Natur, das nicht zurückkommt**.
    - Frage: Warum ist es wichtig, echte Wildäpfel zu erhalten?
    - ✔ Sie sind eine eigene heimische Art mit eigenem Erbgut. · ✘ Weil sie größere Äpfel tragen als Gartenäpfel. · ✘ Das ist nicht wichtig, es gibt genug Apfelsorten.

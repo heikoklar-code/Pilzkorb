@@ -43,7 +43,7 @@ Quellen: NABU „Vogelporträt Tannenmeise“
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Überzählige Samen **versteckt** sie **zwischen Nadeln und Ästchen** als Vorrat für magere Zeiten.
    - Frage: Wo legt die Tannenmeise ihren Vorrat an?
-   - ✔ zwischen Nadeln und kleinen Ästen · ✘ in großen Haufen am Bachufer · ✘ in einem Beutel unter dem Nest
+   - ✔ zwischen Nadeln und kleinen Ästen · ✘ in großen Haufen am Bachufer · ✘ in einem kleinen Beutel unter dem Nest
 2. Einen Samen **hält sie mit den Füßen fest** und **öffnet ihn mit dem Schnabel**. Die Füße dienen ihr dabei wie ein Schraubstock.
    - Frage: Wie öffnet die Tannenmeise einen Samen?
    - ✔ Sie hält ihn mit den Füßen und hackt ihn auf. · ✘ Sie schluckt ihn ganz mit der Schale. · ✘ Sie wirft ihn auf die Straße.
@@ -62,7 +62,7 @@ Quellen: BirdLife Österreich „Tannenmeise“; Wikipedia (englisch) „Coal ti
    - ✔ auch in einem Mäuseloch am Boden · ✘ nur in Nistkästen · ✘ nur frei in der Baumkrone
 3. In die Höhle baut sie ein dichtes Nest aus **Moos, Haaren und Gras**, weich ausgelegt mit **Kaninchenfell oder Federn**.
    - Frage: Womit ist ihr Nest innen weich ausgelegt?
-   - ✔ mit Kaninchenfell oder Federn · ✘ mit Lehm und Kieseln · ✘ mit spitzen Dornen
+   - ✔ mit Kaninchenfell oder Federn · ✘ mit nassem Lehm und runden Kieseln · ✘ mit spitzen Dornen
 
 Quellen: Wikipedia (englisch) „Coal tit“; LBV „Tannenmeise“; NABU Nistkasten-Hinweise
 

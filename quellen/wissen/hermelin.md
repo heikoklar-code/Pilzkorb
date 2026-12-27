@@ -7,7 +7,7 @@ Kategorie: Tiere · Bild im Spiel: `hermelin` · Auch **Großes Wiesel** genannt
    - ✔ oben braun, unten weiß, mit schwarzer Schwanzspitze · ✘ ganz schwarz mit buschigem Schwanz · ✘ grau mit geringeltem Schwanz
 2. Im Winter wird das Fell oft **ganz weiß**, die Schwanzspitze bleibt **schwarz**. Das geschieht vor allem in **kalten und hohen** Gegenden. In milden Gegenden bleibt es teils braun oder wird nur **fleckig**. Auslöser ist die **Tageslänge**.
    - Frage: Wie sieht ein Hermelin im Winter oft aus?
-   - ✔ weiß mit schwarzer Schwanzspitze · ✘ weiß mit weißer Schwanzspitze · ✘ leuchtend rot
+   - ✔ weiß mit schwarzer Schwanzspitze · ✘ weiß mit einer weißen Schwanzspitze · ✘ leuchtend rot
 3. Das Hermelin ist ein **wildes Raubtier** mit spitzen Zähnen. **Nicht anfassen**, nicht verfolgen und nicht in die Enge treiben. Aus Abstand und ganz still kann man es aber gut beobachten.
    - Frage: Ein Hermelin huscht vor dir über den Weg. Was tust du?
    - ✔ stehen bleiben und es still aus Abstand beobachten · ✘ hinterherrennen, um es zu fangen · ✘ es mit Futter in die Hand locken
@@ -17,7 +17,7 @@ Quellen: Deutsche Wildtier Stiftung „Hermelin“ (Marderkörper, schwarze Haar
 ## Stufe 2 · Lehrling · Wo und wann
 1. Das Hermelin lebt gern in **Wiesen, Weiden, Hecken** und **Feldfluren**, an **Waldrändern** und in offenen Wäldern, oft in der **Nähe von Wasser**. Große, geschlossene Wälder meidet es. Es kann sogar gut **schwimmen**.
    - Frage: Wo triffst du ein Hermelin am ehesten?
-   - ✔ an Hecken und Wiesen, gern in der Nähe von Wasser · ✘ mitten in einem großen, dunklen Wald · ✘ nur hoch in den Baumkronen
+   - ✔ an Hecken und Wiesen, gern in der Nähe von Wasser · ✘ mitten im Inneren eines großen, dunklen Fichtenwaldes · ✘ nur hoch in den Baumkronen
 2. Das Hermelin ist oft **in der Dämmerung und nachts** unterwegs, jagt aber auch **am Tag**, besonders **im Winter** und wenn Weibchen **Junge** versorgen. Am Tag siehst du es am ehesten an **Hecken, Steinhaufen und Wiesenrändern**, oft nur für einen Augenblick. ⚠ Die Quellen beschreiben die Tageszeiten verschieden.
    - Frage: Wann hast du die besten Chancen, ein Hermelin am Tag zu sehen?
    - ✔ im Winter und in der Dämmerung an Hecken und Wiesenrändern · ✘ nur mittags im Hochsommer auf dem Acker · ✘ gar nicht, es hält einen Winterschlaf
@@ -49,7 +49,7 @@ Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 (schwarze Schwanzspitze als s
    - ✔ Die Hermeline vermehrten sich und drückten die Lemminge wieder herunter. · ✘ Die Lemminge stürzten sich absichtlich ins Meer. · ✘ Die Hermeline wanderten alle ab.
 3. Ein Hermelin nutzt im Jahr oft ein großes Gebiet, **bis zu 200 Hektar** (etwa 280 Fußballfelder). Dort braucht es viele **gedeckte Wege**. Selbst wird es von Greifvögeln, Eulen und Füchsen gejagt. In Südostbayern fand man bis 2015 **über 80 % weniger** überfahrene Hermeline als 1980, ein Zeichen für Rückgang.
    - Frage: Warum reicht ein einzelner Garten dem Hermelin nicht?
-   - ✔ Es braucht ein großes Gebiet mit vielen gedeckten Wegen. · ✘ Es zieht jeden Tag nach Süden. · ✘ Es kann nur auf gemähtem Rasen leben.
+   - ✔ Es braucht ein großes Gebiet mit vielen gedeckten Wegen. · ✘ Es zieht jeden Tag nach Süden. · ✘ Es kann nur auf kurz gemähtem Rasen leben, und den gibt es selten.
 
 Quellen: Wikipedia „Hermelin“; waldwissen.net „Das Hermelin im Kanton Luzern“; Spektrum der Wissenschaft „Das Wiesel war's“; Deutsche Wildtier Stiftung „Hermelin“
 
@@ -62,14 +62,14 @@ Quellen: Wikipedia „Hermelin“; waldwissen.net „Das Hermelin im Kanton Luze
    - ✔ unten dicke Äste mit Hohlräumen, darüber dünneres Material, an einer Hecke · ✘ nur etwas Laub auf den Rasen streuen · ✘ alles fest zusammenpressen, damit nichts hineinkommt
 3. Ein Haufen allein nützt wenig. Erst **Hecken, Raine und Altgrasstreifen** verbinden die Verstecke zu Wegen. Beim Mähen lässt man darum an den Rändern **Streifen stehen**.
    - Frage: Was hilft dem Hermelin beim Mähen einer Wiese?
-   - ✔ Altgrasstreifen als Verbindung stehen lassen · ✘ alles bis zum Boden kurz mähen · ✘ die Hecke gleich mit abmähen
+   - ✔ Altgrasstreifen als Verbindung stehen lassen · ✘ alles bis zum Boden kurz mähen · ✘ die Hecke am Rand gleich gründlich mit abmähen
 
 Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; Kanton Aargau, „Umwelt Aargau“ Nr. 83 und Nr. 64; zobodat, Naturschutz Bunt 2020/1; Deutsche Wildtier Stiftung „Hermelin“
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher hieß es, Hermeline **saugen ihrer Beute das Blut aus**. Das ist ein **Irrtum**: Sie töten mit einem **Biss in den Nacken** und schleppen die Beute oft ins Versteck.
    - Frage: Was ist dran an der Geschichte, dass Hermeline Blut saugen?
-   - ✔ Das ist ein Irrtum, sie töten mit einem Nackenbiss. · ✘ Das stimmt, sie leben nur von Blut. · ✘ Das stimmt, aber nur im Winter.
+   - ✔ Das ist ein Irrtum, sie töten mit einem Nackenbiss. · ✘ Das stimmt, sie leben nur von Blut. · ✘ Das stimmt, aber nur im Winter, wenn es kaum noch Mäuse gibt.
 2. Ein **früh weißes Hermelin** soll einen harten Winter ankündigen? Nein: Den Fellwechsel löst die **Tageslänge** aus, nicht das kommende Wetter. Die weißen Felle mit schwarzen Spitzen waren übrigens der Stoff für **Königsmäntel**.
    - Frage: Sagt ein weißes Hermelin im Herbst einen harten Winter voraus?
    - ✔ Nein, der Fellwechsel richtet sich nach der Tageslänge. · ✘ Ja, es spürt den Schnee Wochen vorher. · ✘ Ja, aber nur bei Vollmond.

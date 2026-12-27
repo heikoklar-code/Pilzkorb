@@ -10,14 +10,14 @@ Kategorie: Insekten · Bild im Spiel: `cfalter`
    - ✔ unten auf dem Hinterflügel · ✘ oben auf dem Kopf · ✘ auf den Fühlern
 3. Mit geschlossenen Flügeln sieht er aus wie ein **trockenes Blatt**. Er ist harmlos.
    - Frage: Wie sieht er mit geschlossenen Flügeln aus?
-   - ✔ wie ein trockenes Blatt · ✘ wie eine Blüte · ✘ wie eine Wespe
+   - ✔ wie ein trockenes Blatt · ✘ wie eine bunte, offene Blüte · ✘ wie eine Wespe
 
 Quellen: BUND Rheinland-Pfalz, Artenporträt „C-Falter“.
 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er lebt an **Waldrändern, Waldwegen, Bächen**, in Parks und Gärten, gern wo Bäume, Büsche und Wasser sind.
    - Frage: Wo trifft man den C-Falter oft?
-   - ✔ an Waldrändern und in Gärten · ✘ nur auf Gletschern · ✘ nur in Wohnungen
+   - ✔ an Waldrändern und in Gärten · ✘ nur hoch oben auf den Gletschern · ✘ nur in Wohnungen
 2. Schon **ab Februar oder März** sonnt er sich an warmen Tagen auf den Wegen. Die Falter des Sommers sieht man bis in den **Oktober**.
    - Frage: Wann kann man ihn zum ersten Mal sehen?
    - ✔ schon an warmen Tagen im Februar oder März · ✘ erst im August · ✘ erst zu Weihnachten

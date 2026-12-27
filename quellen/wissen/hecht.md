@@ -7,7 +7,7 @@ Kategorie: Am Bach · Bild im Spiel: `fisch_hecht` · Schonzeit und Mindestmaß 
    - ✔ langer Körper und entenschnabelartiges Maul · ✘ runder Körper mit Bartfäden am Maul · ✘ hoher Körper mit winzigem Maul
 2. **Rücken- und Afterflosse sitzen weit hinten**, kurz vor dem Schwanz. So kann er aus dem Stand blitzschnell losschießen.
    - Frage: Wo sitzt die Rückenflosse beim Hecht?
-   - ✔ weit hinten kurz vor dem Schwanz · ✘ direkt hinter dem Kopf · ✘ er hat keine
+   - ✔ weit hinten kurz vor dem Schwanz · ✘ gleich direkt hinter dem breiten Kopf · ✘ er hat keine
 3. Im Maul sitzen **mehrere hundert spitze Zähne**, die nach hinten zeigen. **Nie ins Maul greifen**, auch nicht beim toten Fisch.
    - Frage: Warum greifst du nicht ins Hechtmaul?
    - ✔ viele spitze, nach hinten gerichtete Zähne · ✘ er spritzt Gift aus den Zähnen · ✘ seine Zunge gibt Stromschläge

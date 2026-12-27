@@ -30,7 +30,7 @@ Quellen: LfL Bayern „Die Birke: Symbol des Neubeginns“ (Pionierbaum); LWF Ba
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Hänge-Birke** hat **hängende** Zweige und dreieckige, doppelt gesägte Blätter. Die **Moor-Birke** hat eher **aufrechte**, behaarte junge Zweige und rundlichere Blätter.
    - Frage: Welche Birke hat hängende Zweige?
-   - ✔ die Hänge-Birke · ✘ die Moor-Birke · ✘ keine
+   - ✔ die Hänge-Birke · ✘ die Moor-Birke im Sumpf · ✘ keine
 2. Bei **alten Birken** ist die Rinde **unten am Stamm** dunkel, dick und tief rissig. Weiß bleibt sie nur weiter oben. Ein alter Baum mit dunklem Fuß kann also trotzdem eine Birke sein.
    - Frage: Wie sieht die Rinde einer alten Birke unten am Stamm aus?
    - ✔ dunkel und tief rissig · ✘ immer schneeweiß · ✘ grün und glatt

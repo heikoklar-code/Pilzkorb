@@ -33,7 +33,7 @@ Quellen: PisciPage (pivi.de) „Rotauge“; Wikipedia „Rotauge“
    - ✔ Maul nach oben, goldgelbe Augen · ✘ rote Augen und Maul nach unten · ✘ Bartfäden und Stacheln
 2. Beim Rotauge beginnt die **Rückenflosse etwa über den Bauchflossen**. Bei der Rotfeder sitzt sie **deutlich weiter hinten**.
    - Frage: Wo beginnt die Rückenflosse beim Rotauge?
-   - ✔ etwa über den Bauchflossen · ✘ direkt am Schwanz · ✘ vor den Augen
+   - ✔ etwa über den Bauchflossen · ✘ ganz hinten, direkt am Schwanz · ✘ vor den Augen
 3. ⚠ Zur Laichzeit bekommen die Männchen **kleine harte Höckerchen** (Laichausschlag) an Kopf und Körper. Das ist **keine Krankheit**.
    - Frage: Was sind die Höckerchen im Frühjahr?
    - ✔ normaler Laichschmuck der Männchen · ✘ ein Zeichen für verdorbenen Fisch · ✘ aufgeklebte Eier
@@ -72,7 +72,7 @@ Quellen: Wikipedia „Rotauge“; Tierschutz-Schlachtverordnung § 12; FIZ fisch
    - ✔ vorher braten oder tieffrieren · ✘ nichts, Essig reicht allein · ✘ den Fisch warm stehen lassen
 2. „**Weißfische raus, dann sind die Algen weg**“ stimmt nur eine Zeit lang. An einem bayerischen See half das Abfischen zwei Jahre gut. Dauerhaft hilft nur, **weniger Dünger und Nährstoffe** ins Wasser zu lassen.
    - Frage: Was hilft auf Dauer gegen Algenblüten?
-   - ✔ weniger Nährstoffe im Wasser · ✘ jedes Jahr Gift in den See · ✘ mehr Futter für die Fische
+   - ✔ weniger Nährstoffe im Wasser · ✘ jedes Jahr Gift in den See streuen · ✘ mehr Futter für die Fische
 3. „**Rotaugen aussetzen hilft dem Bestand**“ ist oft ein Irrtum. In einem Schweizer Stausee wurden jahrelang über tausend Stück eingesetzt. Später stammten nur **8 von 100** untersuchten Fischen davon.
    - Frage: Was zeigte eine Untersuchung zum Aussetzen von Rotaugen?
    - ✔ nur wenige Fische stammten vom Besatz · ✘ fast alle Fische stammten vom Besatz · ✘ der Besatz vertrieb alle Hechte

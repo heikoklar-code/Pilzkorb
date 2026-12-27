@@ -20,7 +20,7 @@ Quellen: NABU, Vogelporträt „Wasseramsel“; Wikipedia „Wasseramsel“; Bun
    - ✔ an ihrem Bach oder weiter unten am offenen Wasser · ✘ in Afrika, wohin sie im Herbst zieht · ✘ in Höhlen tief unter der Erde, wo sie schläft
 2. Die Wasseramsel brütet **sehr früh**: Die ersten Eier legt sie oft schon **ab Mitte Februar**, bis in den Juni. Meist gibt es **zwei Bruten** im Jahr. Rücksicht am Bach ist also schon im späten Winter nötig.
    - Frage: Ab wann kann die Wasseramsel schon brüten?
-   - ✔ ab Mitte Februar · ✘ erst ab August · ✘ nur im Dezember
+   - ✔ ab Mitte Februar · ✘ erst spät ab August · ✘ nur im Dezember
 3. Ihr kugeliges **Nest aus Moos** baut sie ganz nah am Wasser: **unter Brücken**, in Nischen von Mauern und Wehren, in Uferböschungen, manchmal sogar **hinter einem kleinen Wasserfall**. Sie kehrt gern an denselben Brutplatz zurück.
    - Frage: Wo baut die Wasseramsel gern ihr Nest?
    - ✔ unter Brücken und in Mauernischen direkt am Wasser · ✘ hoch oben in einer Fichtenkrone · ✘ in einem Erdloch mitten auf dem Acker
@@ -33,7 +33,7 @@ Quellen: NABU, Vogelporträt „Wasseramsel“; Wikipedia „Wasseramsel“; Vog
    - ✔ Sie hat einen weißen Latz und sucht ihr Futter im Bach. · ✘ Sie ist ganz schwarz mit gelbem Schnabel. · ✘ Sie hat einen roten Bauch und frisst Körner.
 2. Der **Zaunkönig** sieht mit seinem kurzen, oft hochgestellten Schwanz ähnlich rundlich aus. Er ist aber **viel kleiner**, braun gemustert und hat **keinen weißen Latz**. Er huscht durchs Gebüsch und taucht nie.
    - Frage: Woran erkennst du den Zaunkönig neben der Wasseramsel?
-   - ✔ Er ist viel kleiner und hat keinen weißen Latz. · ✘ Er hat einen weißen Latz und taucht. · ✘ Er ist doppelt so groß wie die Wasseramsel.
+   - ✔ Er ist viel kleiner und hat keinen weißen Latz. · ✘ Er hat ebenfalls einen weißen Latz und taucht im Bach. · ✘ Er ist doppelt so groß wie die Wasseramsel.
 3. Auch der **Eisvogel** fliegt dicht über dem Bach. Er ist aber **leuchtend blau und orange** und jagt anders: Er stürzt sich von einem Ast **kopfüber ins Wasser**. Die Wasseramsel dagegen **läuft und taucht** vom Stein aus und bleibt länger unter Wasser.
    - Frage: Wie jagt der Eisvogel im Unterschied zur Wasseramsel?
    - ✔ Er stürzt sich von einem Ast kopfüber ins Wasser. · ✘ Er läuft wie die Wasseramsel am Grund entlang. · ✘ Er jagt nur Mücken in der Luft.
@@ -59,7 +59,7 @@ Quellen: HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Nahrung, Tauchleistung
    - ✔ schattig unter einer Brücke, über dem Wasser · ✘ frei an einem Ast mitten in der Sonne · ✘ auf Höhe der Wasserfläche am Ufer
 2. Beim **Brückenneubau** kann man gleich Nischen einbauen: etwa **1,50 m über dem Mittelwasser**, mit einem Styroporwürfel von 20 cm, der nach dem Aushärten des Betons herausgenommen wird. Sag es der Gemeinde.
    - Frage: Wie entsteht beim Brückenbau einfach eine Nistnische?
-   - ✔ mit einem Würfel als Platzhalter im Beton · ✘ mit einem Nagel, an dem ein Nest hängt · ✘ mit glattem Putz ohne jede Lücke
+   - ✔ mit einem Würfel als Platzhalter im Beton · ✘ mit einem Nagel, an dem ein Nest hängt · ✘ mit glattem Putz, der jede Lücke in der Brücke schließt
 3. Von **Februar bis Juni** brütet sie. Dann nicht lange unter Brücken lagern, **Hunde nicht** an Brutplätzen im Bach toben lassen und mit Boot oder Paddelbrett **Abstand** halten. Störungen sind eine echte Gefahr.
    - Frage: Wie nimmst du in der Brutzeit Rücksicht?
    - ✔ nicht unter Brutbrücken lagern, Hunde bremsen · ✘ dicht ans Nest gehen und oft fotografieren · ✘ den Kasten öffnen und die Eier zählen
@@ -75,7 +75,7 @@ Quellen: HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Maße, Nischen, Störu
    - ✔ Nischen offen lassen oder Nisthilfen einbauen · ✘ alle Fugen sorgfältig mit Beton schließen · ✘ die Mauer in der Brutzeit neu verputzen
 3. Fachleute lesen ihre **Spuren**: Lieblingssteine sind weiß mit **Kot** bekleckst. So merkst du, dass sie hier lebt, ohne ein Nest zu suchen. Den Kot der Jungen tragen die Eltern übers Wasser fort, damit er das **Nest nicht verrät**.
    - Frage: Woran erkennst du ihren Stammplatz im Bach?
-   - ✔ an weißen Kotspritzern auf den Steinen · ✘ an abgenagten Zweigen am Ufer · ✘ an großen Federhaufen auf der Wiese
+   - ✔ an weißen Kotspritzern auf den Steinen · ✘ an frisch abgenagten Zweigen dicht am Ufer · ✘ an großen Federhaufen auf der Wiese
 
 Quellen: Wikipedia „Wasseramsel“ (Verfolgung); HLNUG Hessen, Maßnahmenblatt „Wasseramsel“ (Verlust von Nistplätzen); Oberneder 1980, Naturkundliche Beiträge Allgäu 24, S. 45 bis 71 (Kot)
 

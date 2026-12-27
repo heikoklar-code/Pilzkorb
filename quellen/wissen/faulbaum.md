@@ -20,7 +20,7 @@ Quellen: gartenjournal.net „Faulbaum giftig“; SDW-Steckbrief „Faulbaum“ 
    - ✔ an feuchten Stellen, Moorrändern und Ufern · ✘ auf trockenen Sanddünen ohne Wasser · ✘ nur im Hochgebirge auf Fels
 2. Er **blüht lange**, ab Mai und oft bis in den August. Die Blüten sind **klein, grünlich-weiß** und unauffällig.
    - Frage: Wie sehen die Blüten des Faulbaums aus?
-   - ✔ klein und grünlich-weiß · ✘ groß und leuchtend rot · ✘ blaue Glocken
+   - ✔ klein und grünlich-weiß · ✘ groß, leuchtend rot und becherförmig · ✘ blaue Glocken
 3. Früchte findet man etwa **von Juli bis September**, oft zusammen mit neuen Blüten am selben Zweig.
    - Frage: Was sieht man im Sommer oft am selben Zweig?
    - ✔ Blüten und Früchte gleichzeitig · ✘ Schnee und Blüten · ✘ Zapfen und Nüsse
@@ -46,7 +46,7 @@ Quellen: SDW-Steckbrief „Faulbaum“; BayCEER „Frangula alnus“; NaturaDB �
    - ✔ Zitronenfalter, Faulbaum-Bläuling, Brombeer-Zipfelfalter · ✘ Tagpfauenauge, Admiral, Kleiner Fuchs · ✘ Totenkopfschwärmer, Ligusterschwärmer, Weinschwärmer
 2. Er blüht von Mai oft **bis in den August**. So finden Bienen, Hummeln, kleine Schlupfwespen und Käfer auch dann Nahrung, wenn andere Sträucher **längst verblüht** sind.
    - Frage: Warum ist der Faulbaum im Hochsommer für Insekten wichtig?
-   - ✔ Er blüht noch, wenn viele Sträucher fertig sind. · ✘ Er bietet ihnen dann warme Höhlen zum Schlafen. · ✘ Seine alten Blätter tropfen süßen Saft.
+   - ✔ Er blüht noch, wenn viele Sträucher fertig sind. · ✘ Er bietet ihnen dann warme, hohle Zweige als Schlafplatz an. · ✘ Seine alten Blätter tropfen süßen Saft.
 3. Die Früchte reifen nach und nach und fallen erst zwischen **September und Dezember** ab. **Drosseln und Fasane** tragen die Samen fort, unter dem Strauch wächst zusätzlich reichlich Nachwuchs.
    - Frage: Wie verbreitet sich der Faulbaum?
    - ✔ Vögel tragen die Samen fort, viele keimen auch darunter. · ✘ Der Wind trägt die Samen an kleinen Flügeln davon. · ✘ Die Früchte platzen und schleudern die Samen weg.
@@ -82,7 +82,7 @@ Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Mo
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Kenner zählen die **Blattadern**: Von der Mittelader gehen meist **7 bis 9 Paare** ab, der Rand bleibt glatt.
    - Frage: Wie viele Paare Seitenadern hat ein Faulbaumblatt meist?
-   - ✔ etwa 7 bis 9 · ✘ nur 1 bis 2 · ✘ über 30
+   - ✔ etwa 7 bis 9 · ✘ nur 1 bis 2 · ✘ meist über 30 Paare
 2. Die Raupen des **Faulbaum-Bläulings** leben oft mit **Ameisen** zusammen: Sie geben einen **zuckrigen Saft** ab, die Ameisen schützen sie dafür vor Feinden.
    - Frage: Was bekommen Ameisen von den Bläulings-Raupen?
    - ✔ zuckrigen Saft, und sie schützen die Raupen dafür · ✘ frische Blattstücke für ihren Pilzgarten · ✘ die Eier der Raupen als Futter

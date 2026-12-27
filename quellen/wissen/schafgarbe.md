@@ -62,7 +62,7 @@ Quellen: Apotheken Umschau „Gemeine Schafgarbe“ und EMA „Millefolii herba�
    - ✔ junge Blätter und Blüten mit Salz zerreiben und trocknen lassen · ✘ die Wurzeln lange in Wasser kochen · ✘ die Blüten wochenlang in Milch einlegen
 3. Als **Würze** kann man Schafgarbe trocknen: kleine Sträuße binden und **kopfüber** an einen luftigen, schattigen Ort hängen. Fertig ist sie, wenn Blätter und Stängel beim Anfassen **zerbröseln**. Dann **luftdicht und dunkel** aufbewahren, sonst verliert sie ihr Aroma.
    - Frage: Woran merkst du, dass getrocknete Schafgarbe fertig ist?
-   - ✔ Blätter und Stängel zerbröseln beim Anfassen. · ✘ Sie ist noch weich und biegsam. · ✘ Sie riecht leicht nach Schimmel.
+   - ✔ Blätter und Stängel zerbröseln beim Anfassen. · ✘ Sie ist noch weich und lässt sich leicht biegen. · ✘ Sie riecht leicht nach Schimmel.
 
 Quellen: LfL Bayern „Essbare Wildkräuter: Schafgarbe“ (Kotzi, 2022: Würzkraut für Butter, Quark, Salat, Suppen, Brot); Verbraucherinitiative Rheinland-Pfalz „Kochbus: Wildkräuter-Blütensalz“ (umdenken.rlp.de: Kräuter und Blüten mit Salz im Mörser zerreiben, auf einem Teller trocknen); Utopia „Kräuter trocknen: Das solltest du wissen“ (Sträuße kopfüber aufhängen, luftdicht und dunkel lagern); gartenjournal.net „Schafgarbe trocknen“ (fertig, wenn Stängel und Blätter zerbröseln).
 

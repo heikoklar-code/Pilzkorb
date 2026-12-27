@@ -17,7 +17,7 @@ Quellen: NABU „Ringeltaube“ (Vogelporträt, 38 bis 43 cm, großer weißer Ha
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Ringeltaube war ursprünglich ein **Waldvogel**. Seit den 1970er und 1980er Jahren lebt sie auch in **Städten, Parks und Gärten**. In Deutschland gibt es fast 4 Millionen Brutpaare.
    - Frage: Wo lebt die Ringeltaube heute?
-   - ✔ in Wald, Feld, Dorf und Stadt · ✘ nur in Höhlen im Gebirge · ✘ nur auf Inseln im Meer
+   - ✔ in Wald, Feld, Dorf und Stadt · ✘ nur in Höhlen im Gebirge · ✘ heute nur noch auf kleinen Inseln im Meer
 2. Ihr Nest ist ein **flaches, lockeres Gerüst aus Zweigen** in Nadelbäumen oder dichten Laubbäumen. Darin liegen fast immer **zwei weiße Eier**. Sie brütet **von März bis Oktober**, manchmal sogar bis in den Winter.
    - Frage: Wie lange im Jahr kann man brütende Ringeltauben finden?
    - ✔ von März bis in den Oktober, manchmal länger · ✘ nur im Mai · ✘ nur im Winter
@@ -56,7 +56,7 @@ Quellen: DocCheck Flexikon „Kropfmilch“; natur-in-nrw.de „Ringeltaube“ (
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Saat und junge Pflanzen schützt ein **Netz oder Vlies**, **straff und mit Abstand** gespannt und engmaschig, damit sich kein Vogel verfängt. **Klebepasten** sind gefährlich: Kleine Vögel bleiben darin kleben.
    - Frage: Wie schützt du junge Erbsen und Kohl vor Tauben?
-   - ✔ mit einem straffen, engmaschigen Netz · ✘ mit Klebepaste auf den Beetkanten · ✘ mit vergifteten Körnern am Rand
+   - ✔ mit einem straffen, engmaschigen Netz · ✘ mit Klebepaste auf den Beetkanten · ✘ mit vergifteten Körnern, am Beetrand ausgelegt
 2. Tauben tragen oft **Trichomonaden**, winzige Erreger, die für **Finken** meist tödlich sind. Liegt an der Sommerfutterstelle **mehr als ein kranker oder toter Vogel**: **Füttern bis zum Winter einstellen und alle Tränken wegnehmen**.
    - Frage: Du findest im Sommer zwei tote Grünfinken am Futterplatz. Was tust du?
    - ✔ Füttern einstellen und Tränken wegnehmen · ✘ mehr Futter und Wasser hinstellen · ✘ nur das Wasser etwas öfter nachfüllen

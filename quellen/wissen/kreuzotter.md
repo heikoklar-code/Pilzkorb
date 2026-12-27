@@ -7,7 +7,7 @@ Kategorie: Tiere · Bild im Spiel: `kreuzotter` · Giftschlange: Jedes Wissen hi
    - ✔ Zickzackband auf dem Rücken und senkrechte Schlitzpupillen · ✘ gelbe Halbmonde am Hinterkopf · ✘ runde Pupillen und glatte, glänzende Schuppen
 2. Ihr **Biss ist giftig**, für gesunde Erwachsene aber **selten lebensgefährlich**. **Kinder, ältere und kranke Menschen** können schwer erkranken. Darum muss **jeder Biss ärztlich abgeklärt** werden, auch wenn es anfangs harmlos aussieht. Schwere Beschwerden können **erst Stunden später** kommen.
    - Frage: Musst du nach einem Kreuzotterbiss zum Arzt, wenn es kaum weh tut?
-   - ✔ Ja, jeder Biss muss ärztlich abgeklärt werden. · ✘ Nein, ohne Schmerzen ist alles gut. · ✘ Nur wenn es am nächsten Tag noch weh tut.
+   - ✔ Ja, jeder Biss muss ärztlich abgeklärt werden. · ✘ Nein, solange es nicht wehtut und nicht anschwillt, ist alles gut. · ✘ Nur wenn es am nächsten Tag noch weh tut.
 3. Nach einem Biss: **Ruhe bewahren**, den Gebissenen **hinsetzen oder hinlegen**, den gebissenen Arm oder das Bein **ruhig halten**. **Ringe, Uhren und Armbänder abnehmen**, bevor es anschwillt. Dann den **Notruf 112** wählen oder einen **Giftnotruf** anrufen.
    - Frage: Was tust du sofort nach einem Kreuzotterbiss?
    - ✔ ruhig bleiben, das Glied ruhig halten, Ringe abnehmen und Hilfe rufen · ✘ schnell nach Hause rennen · ✘ die Bissstelle kräftig reiben
@@ -20,7 +20,7 @@ Quellen: NABU „Die Kreuzotter im Porträt“; BUND Naturschutz, Bestimmungssch
    - ✔ in Mooren, Heiden und auf sonnigen Waldlichtungen · ✘ in Flüssen und Seen · ✘ in dunklen Höhlen
 2. Ende **März** verlässt sie ihr Winterquartier. **Morgens** sucht sie sonnige Plätze und wärmt sich auf etwa **30 °C** auf. Ab **Mitte Oktober** zieht sie sich in frostfreie Verstecke zurück, etwa Erdspalten oder morsche Baumstümpfe.
    - Frage: Wann liegt die Kreuzotter besonders oft in der Sonne?
-   - ✔ morgens, um sich aufzuwärmen · ✘ nur um Mitternacht · ✘ nur im Dezember
+   - ✔ morgens, um sich aufzuwärmen · ✘ nur um Mitternacht, wenn es kühl ist · ✘ nur im Dezember
 3. Die Kreuzotter legt **keine Eier**, sie bringt **lebende Junge** zur Welt. Das geschieht zwischen **August und Anfang Oktober**. Die Jungen sind etwa **bleistiftdick und 15 cm lang**.
    - Frage: Wie kommen junge Kreuzottern zur Welt?
    - ✔ lebend, zwischen August und Anfang Oktober · ✘ aus Eiern im Mai · ✘ im Winter unter dem Schnee
@@ -33,7 +33,7 @@ Quellen: Rote-Liste-Zentrum, Steckbrief „Kreuzotter“ (Verbreitungsschwerpunk
    - ✔ an runden Pupillen und Flecken in Reihen statt Zickzackband · ✘ an senkrechten Schlitzpupillen · ✘ an einem leuchtend roten Bauch
 2. Die Schlingnatter trägt im Nacken oft ein dunkles, **herz- oder hufeisenförmiges „Krönchen“**. Ihre Schuppen sind **glatt** und glänzen, darum heißt sie auch **Glattnatter**. Die Kreuzotter hat raue, gekielte Schuppen. Auch die harmlose Schlingnatter **beißt**, wenn man sie packt.
    - Frage: Warum heißt die Schlingnatter auch Glattnatter?
-   - ✔ wegen ihrer glatten, glänzenden Schuppen · ✘ weil sie nur auf glattem Asphalt lebt · ✘ weil sie keine Zähne hat
+   - ✔ wegen ihrer glatten, glänzenden Schuppen · ✘ weil sie am liebsten auf glattem, warmem Asphalt lebt · ✘ weil sie keine Zähne hat
 3. Die **Farbe täuscht**: Es gibt ganz **schwarze Kreuzottern**, früher **„Höllenotter“** genannt. Bei ihnen sieht man das Zickzackband nicht. Darum gilt: Eine Schlange, die man nicht **sicher** kennt, wird wie eine Giftschlange behandelt. **Abstand halten.**
    - Frage: Du siehst eine ganz schwarze Schlange im Moor. Was gilt?
    - ✔ Sie kann eine Kreuzotter sein, also Abstand halten. · ✘ Schwarze Schlangen sind nie giftig. · ✘ Sie ist sicher eine Blindschleiche.
@@ -43,7 +43,7 @@ Quellen: BUND Naturschutz, Bestimmungsschlüssel Schlangen; Bundesamt für Natur
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Jungen wachsen **im Mutterleib** in dünnen Eihäuten heran und kommen im **August oder September** lebend zur Welt. In Mitteleuropa bekommt ein Weibchen meist nur **jedes zweite Jahr** Nachwuchs. Darum wiegt jedes getötete Weibchen schwer.
    - Frage: Wie oft bekommt ein Kreuzotter-Weibchen bei uns meist Junge?
-   - ✔ nur etwa jedes zweite Jahr · ✘ jeden Monat · ✘ dreimal im Sommer
+   - ✔ nur etwa jedes zweite Jahr · ✘ jeden Monat einmal den ganzen Sommer lang · ✘ dreimal im Sommer
 2. Sie ist ein **Lauerjäger**: beißen, loslassen, warten und der geschwächten Beute **hinterherzüngeln**, vor allem Mäuse, Frösche und Eidechsen. Beim **Verteidigungsbiss** gibt sie oft nur **wenig oder gar kein Gift** ab. Trotzdem muss jeder Biss zum Arzt, denn man sieht es nicht sofort.
    - Frage: Ein Biss tut kaum weh. Heißt das, es ist kein Gift in der Wunde?
    - ✔ Nicht sicher, darum muss jeder Biss ärztlich abgeklärt werden. · ✘ Ja, dann ist nie Gift in der Wunde. · ✘ Ja, wenn die Schlange klein war.
@@ -56,7 +56,7 @@ Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; Wikipedia �
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Nach einem Biss hilft es dem Arzt, wenn du die **Uhrzeit** und den Verlauf der Beschwerden **aufschreibst**. Ringe und Uhr ab, Glied ruhig halten. Bei Atemnot, Schwellung von Zunge oder Hals, Schwindel: sofort **112**. Ein **Gegengift** gibt es, der Arzt entscheidet je nach Schwere.
    - Frage: Was hilft dem Arzt nach einem Schlangenbiss besonders?
-   - ✔ die notierte Uhrzeit und der Verlauf der Beschwerden · ✘ eine abgebundene Bissstelle · ✘ eine getötete Schlange in der Tasche
+   - ✔ die notierte Uhrzeit und der Verlauf der Beschwerden · ✘ eine abgebundene Bissstelle · ✘ die getötete Schlange, die man in einer Tasche ins Krankenhaus mitbringt
 2. Im Kreuzottergebiet: **hohe Schuhe, lange Hosen**, nicht blind in Stein- und Holzhaufen greifen. Siehst du eine, **stehen bleiben** und **langsam zurückgehen**, aus etwa **zwei Metern** kann man sie ansehen. Wird der **Hund** gebissen (meist Schnauze oder Pfote): ruhig halten, wenn möglich **tragen**, sofort zum Tierarzt.
    - Frage: Dein Hund wurde von einer Kreuzotter gebissen. Was tust du?
    - ✔ ihn ruhig halten, wenn möglich tragen und sofort zum Tierarzt · ✘ ihn rennen lassen, damit das Gift abgebaut wird · ✘ abwarten, ob die Schwellung weggeht
@@ -69,7 +69,7 @@ Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Ratschläge: Gift **aussaugen**, Wunde **einschneiden**, **abbinden**, **Schnaps** trinken. **Alles falsch**: Es hilft nicht oder schadet. Auch **locker abbinden** gehört nicht dazu. Das gebissene Bein oder den Arm **ruhig halten**, Ringe und Uhr abnehmen und bei Atemnot, Schwellung im Gesicht oder Ohnmacht die **112** rufen. Sonst berät der **Giftnotruf** rund um die Uhr, und ein Arzt schaut sich jeden Biss an.
    - Frage: Welcher alte Rat hilft nach einem Kreuzotterbiss wirklich?
-   - ✔ keiner davon: ruhig halten und Hilfe rufen · ✘ das Gift kräftig aussaugen · ✘ die Wunde aufschneiden
+   - ✔ keiner davon: ruhig halten und Hilfe rufen · ✘ das Gift sofort kräftig mit dem Mund aussaugen · ✘ die Wunde aufschneiden
 2. „**Höllenotter**“ und „**Kupferotter**“ hielt man früher für eigene Schlangen. Es sind **Kreuzottern** in Schwarz oder Kupferrot, **ohne sichtbares Zickzack** bei der schwarzen. Sie sind genauso giftig. In manchen Gegenden ist mehr als die Hälfte schwarz.
    - Frage: Was ist eine „Höllenotter“?
    - ✔ eine ganz schwarze Kreuzotter, bei der man das Zickzack kaum sieht · ✘ eine harmlose Blindschleiche · ✘ eine eingeschleppte Tropenschlange
@@ -82,7 +82,7 @@ Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die kleinen **Schuppen auf dem Kopf** sind bei jeder Kreuzotter anders angeordnet, wie ein **Fingerabdruck**. Fachleute erkennen so einzelne Tiere auf Fotos wieder. Die **Ringelnatter** hat dagegen **neun große** Kopfschilde.
    - Frage: Woran erkennen Fachleute eine einzelne Kreuzotter wieder?
-   - ✔ an der Anordnung der Kopfschuppen · ✘ an der Länge der Zunge · ✘ an einem angeklebten Halsband
+   - ✔ an der Anordnung der Kopfschuppen · ✘ an der Länge der Zunge · ✘ an einem winzigen Halsband, das man ihr anlegt
 2. Schutzprogramme schaffen **lichte Wälder**, halten Wegränder und Waldwiesen offen und bauen **Winterquartiere** aus Wurzelstöcken und Steinhaufen an Südhängen. Im Fichtelgebirge wuchs so ein Bestand von **9 auf 30** Tiere.
    - Frage: Was hilft einer Kreuzotter-Population nachweislich?
    - ✔ offene, sonnige Flächen und Winterquartiere aus Wurzeln und Steinen · ✘ dicht gepflanzte, dunkle Fichten · ✘ aufgeräumte Wege ohne Steine und Holz

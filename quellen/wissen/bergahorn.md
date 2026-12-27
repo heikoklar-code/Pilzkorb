@@ -46,7 +46,7 @@ Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ 
    - ✔ Der Pilz steckt schon im Holz und bricht bei Hitzestress aus. · ✘ Er fällt nur im Winter mit dem Schnee auf die Rinde. · ✘ Er entsteht, wenn der Baum zu viel Wasser bekommt.
 2. Frühe Zeichen sind **Welke**, viele **tote Äste** in der Krone, neue Triebe direkt am Stamm und **blasig aufgewölbte Rinde**. Später platzt die Rinde ab, darunter liegt **schwarzbrauner Sporenstaub**. Ihn atmet man nicht ein: **Abstand halten**.
    - Frage: Was ist ein frühes Zeichen, bevor schwarzer Staub zu sehen ist?
-   - ✔ blasig aufgewölbte Rinde und tote Äste in der Krone · ✘ besonders große und glänzende Blätter im Sommer · ✘ weiße Blüten direkt unten am Stamm
+   - ✔ blasig aufgewölbte Rinde und tote Äste in der Krone · ✘ besonders große, glänzend grüne Blätter mitten im Sommer · ✘ weiße Blüten direkt unten am Stamm
 3. **Schwarze, runde Flecken** auf den Blättern, oft mit gelbem Rand, stammen vom **Teerflecken-Pilz**. Er sieht auffällig aus, **schadet dem Baum aber kaum** und hat mit der Rußrinde nichts zu tun.
    - Frage: Was bedeuten runde, schwarze Flecken auf Ahornblättern?
    - ✔ ein auffälliger, aber für den Baum harmloser Blattpilz · ✘ das erste sichere Zeichen der Rußrindenkrankheit · ✘ der Baum muss deshalb sofort gefällt werden
@@ -69,7 +69,7 @@ Quellen: LWF Wissen 62 „Das Holz des Bergahorns: Eigenschaften und Verwendung�
 ## Stufe 6 · Altmeister · Überliefertes
 1. In Notzeiten zapfte man im Frühjahr **Ahornsaft** und kochte ihn zu Sirup und Zucker ein. Für **ein Kilo Zucker** brauchte man etwa **100 Liter Saft**. Angezapft werden nur eigene Bäume oder mit Erlaubnis.
    - Frage: Wie viel Ahornsaft brauchte man ungefähr für ein Kilo Zucker?
-   - ✔ etwa 100 Liter · ✘ etwa 2 Liter · ✘ etwa 10 Liter
+   - ✔ etwa 100 Liter · ✘ etwa 2 Liter Saft · ✘ etwa 10 Liter
 2. In den Alpen **rechte man im Herbst das Ahornlaub** zusammen. Es diente als **Einstreu** im Stall und im Berner Oberland sogar als Füllung für **Bettsäcke**, also als Matratze.
    - Frage: Wofür nutzte man in den Alpen das zusammengerechte Ahornlaub?
    - ✔ als Stallstreu und als Füllung für Matratzen · ✘ als Gemüse für den Wintervorrat · ✘ als Dichtung für hölzerne Fässer
@@ -85,7 +85,7 @@ Quellen: LWF Wissen 62 „Der Bergahorn in Volksglauben und Geschichte“ (Saft,
    - ✔ Nein, der Giftgehalt lässt sich nur im Labor messen. · ✘ Ja, Bäume mit Teerflecken sind sicher harmlos. · ✘ Ja, alte Bäume bilden gar kein Gift mehr.
 2. Die **Weidekrankheit** der Pferde endet oft tödlich, in schweren Ausbrüchen bei bis zu **80 %**. Besonders aufpassen heißt es bei **nasskaltem Wetter und Frost** im Herbst und Frühjahr. Dann **zufüttern**, die Weidezeit begrenzen und bei Verdacht sofort den Tierarzt holen.
    - Frage: Wann ist besondere Vorsicht vor der Weidekrankheit nötig?
-   - ✔ bei kaltem Wetter und Frost im Herbst und Frühjahr · ✘ nur an heißen Tagen mitten im Hochsommer · ✘ nur bei trockenem Schnee im tiefen Januar
+   - ✔ bei kaltem Wetter und Frost im Herbst und Frühjahr · ✘ nur an den ganz heißen, trockenen Tagen mitten im Hochsommer · ✘ nur bei trockenem Schnee im tiefen Januar
 3. Bergahorne können rund **500 Jahre** alt werden. Auf ihrer Rinde wachsen viele **Flechten und Moose**, auf alter, rissiger Rinde andere als auf junger. Wer alte Ahorne **stehen lässt**, bewahrt damit auch diese Mitbewohner.
    - Frage: Warum sind alte Bergahorne für Flechten und Moose wichtig?
    - ✔ Ihre rissige Rinde bietet anderen Arten Platz als junge Rinde. · ✘ Ihre Rinde ist so glatt, dass nichts darauf wächst. · ✘ Sie geben Flechten nachts eigenes Licht zum Wachsen.

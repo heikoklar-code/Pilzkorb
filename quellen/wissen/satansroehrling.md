@@ -17,7 +17,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Poren erst gelb, d
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst im **Sommer bis Frühherbst**, etwa von **Juli bis September**, also zur selben Zeit wie Steinpilze.
    - Frage: Wann wächst der Satansröhrling?
-   - ✔ im Sommer bis Frühherbst, zur Steinpilzzeit · ✘ nur im Winter bei Frost · ✘ nur im März
+   - ✔ im Sommer bis Frühherbst, zur Steinpilzzeit · ✘ nur im Winter, bei strengem Dauerfrost unter Buchen · ✘ nur im März
 2. Er braucht **Kalkboden** und **Wärme**. Man findet ihn in **Laubwäldern** unter **Buchen, Eichen und Haseln**, an warmen Hängen und Waldrändern. Auf saurem Sandboden fehlt er meist.
    - Frage: Wo wächst der Satansröhrling?
    - ✔ in warmen Laubwäldern auf Kalkboden unter Buchen, Eichen oder Haseln · ✘ im Moor unter Fichten · ✘ auf Rasen in der Stadt
@@ -82,7 +82,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht bla
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Satansröhrling ist **gefährdet**: Die DGfM nannte ihn bei der Wahl zum **Pilz des Jahres 1999** „stark gefährdet“, in einzelnen Bundesländern sogar „vom Aussterben bedroht“. Hauptgrund ist der **Umbau von Buchenwäldern in Nadelholzforste**. **Das Sammeln spielt keine Rolle**, denn niemand isst ihn. Wer ihn findet, lässt ihn stehen und fotografiert ihn höchstens.
    - Frage: Warum ist der Satansröhrling gefährdet?
-   - ✔ weil Buchenwälder zu Nadelforsten umgebaut werden · ✘ weil alle ihn essen · ✘ weil Rehe ihn fressen
+   - ✔ weil Buchenwälder zu Nadelforsten umgebaut werden · ✘ weil alle ihn essen · ✘ weil Rehe und Wildschweine ihn fast überall auffressen
 2. Der **Falsche Satansröhrling** (Weinroter Satansröhrling) sieht dem Satansröhrling jung sehr ähnlich. Unterscheiden kann man sie vor allem am **Geruch** (der Falsche riecht würzig angenehm nach **Liebstöckel oder Sellerie**) und am **Sporenpulver** (olivbraun, mit anderen Sporen). Der Wissenschaftler **Lenz** beschrieb den Satansröhrling schon **1831**. Seit **2014** steht er in einer eigenen Gattung (Purpur-Röhrlinge, *Rubroboletus*).
    - Frage: Woran erkennst du den Falschen Satansröhrling?
    - ✔ am würzigen Geruch nach Liebstöckel oder Sellerie · ✘ an gelben Lamellen · ✘ an einem schwarzen Hut

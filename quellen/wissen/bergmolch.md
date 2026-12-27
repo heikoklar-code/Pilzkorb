@@ -36,7 +36,7 @@ Quellen: NABU „Der Bergmolch“ (Verbreitung, Laichzeit, Landtracht) und Websu
    - ✔ an der Haut ohne Schuppen · ✘ an den Federn · ✘ an der Zahl der Augen
 3. Der **Teichmolch** hat einen **gefleckten Bauch** und gefleckte Kehle. Beim Bergmolch ist der Bauch **ungefleckt**.
    - Frage: Welcher Molch hat einen gefleckten Bauch?
-   - ✔ der Teichmolch · ✘ der Bergmolch · ✘ keiner
+   - ✔ der Teichmolch · ✘ allein der Bergmolch, sonst keiner von allen · ✘ keiner
 
 Quellen: NABU „Der Bergmolch“ und „Teichmolch“; vorhandene Datei `feuersalamander.md`.
 
@@ -59,7 +59,7 @@ Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkbla
    - ✔ fischfrei mit Pflanzen und flachem Ufer · ✘ tief und voller Goldfische · ✘ mit Chlor gereinigt
 2. Tiere **nicht aussetzen** oder umsiedeln: Er findet selbst ein passendes Gewässer.
    - Frage: Darfst du Molche in deinen Teich holen?
-   - ✔ Nein, sie kommen von selbst. · ✘ Ja, so viele wie möglich. · ✘ Ja, im Eimer aus dem Wald.
+   - ✔ Nein, sie kommen von selbst. · ✘ Ja, so viele wie möglich. · ✘ Ja, im Eimer aus einem Waldtümpel.
 3. **Laub und Totholz** am Teich geben Verstecke und Winterplätze.
    - Frage: Was hilft ihm am Teich?
    - ✔ Laub und Totholz liegen lassen · ✘ alles kahl räumen · ✘ den Rand betonieren

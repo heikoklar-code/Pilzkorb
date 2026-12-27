@@ -7,7 +7,7 @@ Kategorie: Bäume · Bild im Spiel: `b_schwarzpappel`
    - ✔ dunkel und tief kreuzweise gefurcht · ✘ weiß und papierdünn · ✘ grün und spiegelglatt
 2. Am Stamm sitzen oft **dicke Knollen** und Büschel junger Triebe.
    - Frage: Was findet man oft am Stamm der Schwarzpappel?
-   - ✔ Knollen und büschelige Triebe · ✘ lange Dornen · ✘ holzige Zapfen
+   - ✔ Knollen und büschelige Triebe · ✘ lange Dornen · ✘ sehr viele kleine, holzige Zapfen
 3. Die Blätter sind **rautenförmig bis dreieckig** mit langer Spitze. Stiel und Blattrand sind **nicht behaart**.
    - Frage: Wie ist das Blatt der Schwarzpappel?
    - ✔ rautenförmig mit langer Spitze und unbehaart · ✘ nierenförmig und dick filzig · ✘ fünflappig wie eine Hand

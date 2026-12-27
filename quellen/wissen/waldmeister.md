@@ -33,7 +33,7 @@ Quellen: Spektrum Lexikon „Waldmeister“; dewiki „Waldmeister“ (Waldmeist
    - ✔ geruchlos und mit klebrigen Widerhäkchen · ✘ es duftet stark nach Vanille · ✘ es hat rote Blüten
 2. Auch **Wiesen- und Wald-Labkraut** sehen ähnlich aus. Gewissheit bringt die **Reibeprobe**: Nur Waldmeister verströmt beim Zerreiben seinen typischen Duft.
    - Frage: Wie prüfst du, ob du wirklich Waldmeister hast?
-   - ✔ ein Blatt zerreiben und am Duft riechen · ✘ an der Farbe der Wurzel · ✘ gar nicht, alle Labkräuter sind gleich
+   - ✔ ein Blatt zerreiben und am Duft riechen · ✘ an der Farbe der Wurzel · ✘ gar nicht nötig, alle Labkräuter darf man gleich verwenden
 3. Weil der Duft erst beim Welken entsteht, lässt man ein Stück **kurz anwelken** und riecht dann noch einmal. Ganz frisch kann auch echter Waldmeister fast geruchlos sein.
    - Frage: Warum riecht frischer Waldmeister oft kaum?
    - ✔ weil der Duft erst beim Welken aus einer Vorstufe entsteht · ✘ weil er dann giftig ist · ✘ weil er nur nachts riecht

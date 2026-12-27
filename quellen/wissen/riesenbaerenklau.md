@@ -20,7 +20,7 @@ Quellen: Wikipedia „Riesen-Bärenklau“; Pflanzenschutzdienst Niedersachsen �
    - ✔ an Ufern, Wegrändern und Brachen · ✘ nur auf Berggipfeln im Eis · ✘ nur in Höhlen
 2. Er blüht im **Juni und Juli**.
    - Frage: Wann blüht er?
-   - ✔ im Sommer, Juni und Juli · ✘ im Januar · ✘ nur im März
+   - ✔ im Sommer, Juni und Juli · ✘ mitten im Januar, wenn Schnee liegt · ✘ nur im März
 3. Die Verbrennung merkst du **nicht sofort**. Die Haut kann nach etwa 15 Minuten reagieren oder erst **ein bis zwei Tage** später.
    - Frage: Wann zeigt sich die Wirkung?
    - ✔ oft erst später, bis zu zwei Tage danach · ✘ immer in der ersten Sekunde · ✘ erst nach einem Jahr
@@ -33,7 +33,7 @@ Quellen: Wikipedia „Riesen-Bärenklau“; Apotheken Umschau; Pflanzenschutzdie
    - ✔ kleiner, ohne Purpurflecken, aber auch mit Vorsicht · ✘ größer und völlig harmlos in der Sonne · ✘ er ist ein Baum
 2. Auch die **Engelwurz** kann ähnlich aussehen. Große weiße Schirme allein beweisen nichts. Im Zweifel **Abstand halten**.
    - Frage: Was tust du bei einer großen weißen Doldenpflanze, die du nicht kennst?
-   - ✔ Abstand halten und nicht anfassen · ✘ den Stängel abbrechen und prüfen · ✘ die Blüten in den Mund nehmen
+   - ✔ Abstand halten und nicht anfassen · ✘ den Stängel abbrechen und prüfen · ✘ eine Blüte abzupfen und vorsichtig kosten
 3. Ein **Foto aus der Ferne** ist erlaubt. Zum Bestimmen fasst man **nichts** an und bricht nichts ab.
    - Frage: Wie bestimmst du ihn sicher für dich?
    - ✔ aus der Ferne ansehen oder fotografieren · ✘ ein Blatt abreißen und reiben · ✘ am Saft riechen
@@ -72,7 +72,7 @@ Quellen: Apotheken Umschau „Riesenbärenklau“; ADAC „Bärenklau“; garten
    - ✔ Sie heilt langsam und kann Spuren lassen. · ✘ Sie ist nach einer Stunde verschwunden. · ✘ Sie hinterlässt niemals Spuren.
 2. „Die hohlen Stängel sind gutes **Spielzeug**, als Blasrohr oder Fernrohr.“ **Gefährlich!** Der Saft trifft dabei Mund und Augen. Sag das allen Kindern.
    - Frage: Dürfen Kinder die hohlen Stängel als Blasrohr nehmen?
-   - ✔ Nein, der Saft trifft Mund und Augen. · ✘ Ja, sobald die Blüten gelb werden. · ✘ Ja, im Sommer sogar besonders gut.
+   - ✔ Nein, der Saft trifft Mund und Augen. · ✘ Ja, sobald die Blüten gelb werden. · ✘ Ja, im Hochsommer sind sie sogar besonders gut dafür.
 3. „Einfach **abmähen**, dann ist er weg.“ **Stimmt nicht.** Er treibt wieder aus. Mähen wirkt nur, wenn man es **mehr als fünfmal im Jahr** tut, und das über Jahre.
    - Frage: Reicht einmal Abmähen?
    - ✔ Nein, nur häufiges Mähen über Jahre wirkt. · ✘ Ja, danach kommt er nie wieder. · ✘ Ja, wenn man erst spät am Abend mäht.

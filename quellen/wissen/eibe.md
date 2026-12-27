@@ -36,7 +36,7 @@ Quellen: Wikipedia „Europäische Eibe“ (schattenverträglichste Baumart Euro
    - ✔ ein weicher Zweig ohne weiße Streifen und ohne Zapfen · ✘ ein stechender Fichtenzweig mit hängendem Zapfen · ✘ ein Tannenzweig mit zwei weißen Streifen
 3. Im Garten gibt es viele **Eiben-Sorten**: als schmale **Säulen**, flache **Kissen**, mit **gelben Nadeln** oder sogar mit **gelben statt roten** Samenmänteln. **Alle** sind giftig wie die wilde Eibe.
    - Frage: Was gilt für eine Gartensorte der Eibe mit gelben Nadeln?
-   - ✔ Sie ist genauso giftig wie die wilde Eibe. · ✘ Gelbe Sorten sind ungiftig. · ✘ Nur die wilde Eibe im Wald ist giftig.
+   - ✔ Sie ist genauso giftig wie die wilde Eibe. · ✘ Gelbnadelige Sorten sind gezüchtet und ungiftig. · ✘ Nur die wilde Eibe im Wald ist giftig.
 
 Quellen: SDW „Faltblatt Weißtanne“ (zwei weiße Wachsstreifen, aufrechte Zapfen); BfR „Giftpflanzen im Garten: Europäische Eibe“; Wikipedia „Europäische Eibe“ (Gartensorten 'Fastigiata', 'Repandens', 'Fastigiata Aurea', 'Fructo-luteo' mit gelben Samenmänteln); vorhandene Dateien `weisstanne.md` und `fichte.md`.
 
@@ -59,7 +59,7 @@ Quellen: LWF Bayern, LWF Wissen 10 „Eibenfrüchte als Vogelnahrung“ (Drossel
    - ✔ Reste aus dem Mund holen, Wasser geben, Giftnotruf anrufen · ✘ das Kind sofort mit dem Finger zum Erbrechen bringen · ✘ Salzwasser trinken lassen und eine Stunde abwarten
 2. **Pferde** sind besonders gefährdet: Schon **100 bis 200 Gramm** Nadeln können ein Pferd töten, manchmal in **wenigen Minuten**. Auch **Rinder und Schafe** sterben daran. Bei Rindern zeigen sich die Zeichen manchmal erst **Tage später**. Eiben gehören nicht an **Weidezäune** und Ausläufe.
    - Frage: Eine Kuh hat vor Stunden an einer Eibe gefressen und wirkt gesund. Was gilt?
-   - ✔ Trotzdem sofort den Tierarzt rufen · ✘ Jetzt kann nichts mehr passieren · ✘ Sie braucht nur viel frisches Heu
+   - ✔ Trotzdem sofort den Tierarzt rufen · ✘ Jetzt kann nichts mehr passieren · ✘ Sie braucht jetzt nur reichlich frisches Heu und Wasser
 3. **Trocknen oder Kochen** macht das Gift **nicht** unschädlich. Welker Heckenschnitt und braune Nadeln sind also genauso gefährlich wie frische. Schnittgut **nie verfüttern** und nie auf Weiden oder an Wegränder kippen. ⚠ Wie man es entsorgt, sagt der örtliche Entsorger.
    - Frage: Der Eibenschnitt vom letzten Monat ist völlig vertrocknet. Ist er harmlos?
    - ✔ Nein, das Gift bleibt auch getrocknet wirksam · ✘ Ja, beim Trocknen zerfällt das Gift · ✘ Ja, sobald die Nadeln braun geworden sind

@@ -46,7 +46,7 @@ Quellen: Schutzgemeinschaft Deutscher Wald, Faltblatt „Bergulme“.
    - ✔ Die Wasserleitungen werden verstopft. · ✘ Die Rinde wird zu Stein. · ✘ Die Wurzeln fressen die Blätter.
 2. Den Pilz tragen **Ulmensplintkäfer** von Baum zu Baum, wenn sie in den Kronen an jungen Zweigen fressen. Über **verwachsene Wurzeln** geht er auch zum Nachbarn.
    - Frage: Wer trägt den Pilz des Ulmensterbens von Baum zu Baum?
-   - ✔ Ulmensplintkäfer · ✘ Honigbienen · ✘ Eichhörnchen
+   - ✔ Ulmensplintkäfer · ✘ Honigbienen beim Sammeln · ✘ Eichhörnchen
 3. Der **Ulmen-Zipfelfalter** kann nur dort leben, wo **blühfähige Ulmen** stehen. Er gilt in Deutschland als **gefährdet**.
    - Frage: Was braucht der Ulmen-Zipfelfalter unbedingt?
    - ✔ Ulmen, die blühen können · ✘ eine Wiese ohne Bäume · ✘ junge Fichtenschonungen
@@ -75,7 +75,7 @@ Quellen: Schutzgemeinschaft Deutscher Wald, Faltblatt „Bergulme“; Universit�
    - ✔ Das Kernholz hält auch nass sehr lange. · ✘ Das Holz wird im Wasser zu Metall. · ✘ Das Holz ist innen schon hohl.
 3. Der **Bast** unter der Rinde ist fein und biegsam. Man machte daraus **Bindematerial, Seile** und **Bienenkörbe**. Rinde schält man nur von **gefällten** Ulmen.
    - Frage: Was fertigte man aus Ulmenbast?
-   - ✔ Seile und Bienenkörbe · ✘ Glas und Spiegel · ✘ Messer und Nägel
+   - ✔ Seile und Bienenkörbe · ✘ Fensterglas und Spiegel · ✘ Messer und Nägel
 
 Quellen: Universität Göttingen, „Ulme: Holzeigenschaften und Holzverwendung“.
 
@@ -88,7 +88,7 @@ Quellen: Universität Göttingen, „Ulme: Holzeigenschaften und Holzverwendung�
    - ✔ mit mindestens 70-prozentigem Alkohol desinfizieren · ✘ nur das Sägemehl abklopfen · ✘ mit Gartenerde einreiben
 3. Pflanze Ulmen nur in **kleinen Gruppen, weit auseinander** (bei der Bergulme über 500 Meter) und nicht als lange Reihe. So springt die Krankheit schwerer über.
    - Frage: Wie pflanzt man Ulmen, um das Ulmensterben zu bremsen?
-   - ✔ in kleinen, weit verstreuten Gruppen · ✘ als dichte Allee Baum an Baum · ✘ alle in einem großen reinen Bestand
+   - ✔ in kleinen, weit verstreuten Gruppen · ✘ als dichte lange Allee, Baum direkt an Baum · ✘ alle in einem großen reinen Bestand
 
 Quellen: waldwissen.net „Umgang mit dem Ulmensterben“; LWF Bayern, AFZ-Beitrag Müller-Kroehling zu Ulmen.
 

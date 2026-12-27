@@ -20,7 +20,7 @@ Quellen: Koordinationsstelle für Muschelschutz (TU München), Merkblatt „Gro�
    - ✔ in stehendem oder träge fließendem · ✘ in reißenden Gebirgsbächen · ✘ im offenen Meer
 2. Am liebsten hat sie **sandigen bis schlammigen Grund**, in den sie sich eingraben kann. Auf blankem Fels suchst du vergeblich.
    - Frage: Welchen Untergrund braucht die Teichmuschel?
-   - ✔ Sand oder Schlamm zum Eingraben · ✘ nackten Fels · ✘ Betonplatten
+   - ✔ Sand oder Schlamm zum Eingraben · ✘ nackten, glatten Fels ganz ohne Sand · ✘ Betonplatten
 3. Gut zu sehen sind Muscheln, wenn ein Teich **abgelassen** wird oder ein Gewässer in der **Dürre sinkt**. Genau dann sind sie auch **in größter Gefahr**.
    - Frage: Wann liegen Muscheln sichtbar und zugleich in Gefahr?
    - ✔ wenn das Wasser abgelassen wird oder sinkt · ✘ wenn das Wasser zufriert und klar ist · ✘ wenn es im Frühling leicht regnet
@@ -30,7 +30,7 @@ Quellen: Koordinationsstelle für Muschelschutz, Merkblätter „Große Teichmus
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. **Flussmuscheln** wie die Malermuschel haben eine **dicke Schale** und innen **Schlosszähne**, die ineinandergreifen. Teichmuscheln haben **keine Zähne**.
    - Frage: Was findest du in der Schale einer Flussmuschel, nicht aber bei der Teichmuschel?
-   - ✔ ineinandergreifende Schlosszähne · ✘ eine eingerollte Spirale · ✘ einen Deckel aus Horn
+   - ✔ ineinandergreifende Schlosszähne · ✘ eine eng eingerollte Spirale wie bei Schnecken · ✘ einen Deckel aus Horn
 2. Die eingeschleppte **Chinesische Teichmuschel** ist eher **rundlich, dickwandiger**, oft rötlich-braun. Die Falten am Wirbel stehen weiter auseinander und höher.
    - Frage: Welches Merkmal passt zur Chinesischen Teichmuschel?
    - ✔ rundlich, dickwandig und oft rötlich-braun · ✘ schmal wie eine Zunge und winzig · ✘ dreieckig und gestreift wie ein Zebra
@@ -49,7 +49,7 @@ Quellen: Bestimmungsschlüssel Großmuscheln in Bayern (Koordinationsstelle für
    - ✔ Fische, an die sie sich heften · ✘ Vogelfedern zum Schlafen · ✘ trockenen Sand zum Schlüpfen
 3. Der kleine Fisch **Bitterling** legt seine Eier in die **Kiemen** der Muschel. Die Muschel schützt die Brut, der Bitterling trägt Muschellarven fort.
    - Frage: Wo legt der Bitterling seine Eier ab?
-   - ✔ in die Kiemen einer Muschel · ✘ in ein Nest aus Blättern · ✘ in ein Loch am Ufer
+   - ✔ in die Kiemen einer Muschel · ✘ in ein Nest aus alten Blättern · ✘ in ein Loch am Ufer
 
 Quellen: Koordinationsstelle für Muschelschutz, Merkblatt „Gemeine Teichmuschel“; NABU „Der Bitterling: Nie ohne Muschel“.
 

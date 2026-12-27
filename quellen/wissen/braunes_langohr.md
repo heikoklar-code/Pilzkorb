@@ -20,7 +20,7 @@ Quellen: Hessen-Forst, Artensteckbrief „Braunes Langohr“ (2006, hlnug.de); N
    - ✔ in Wäldern, Gärten und Obstwiesen · ✘ nur hoch über dem offenen Meer · ✘ nur in Städten ohne Bäume
 2. Im **Sommer** wohnt es in Baumhöhlen, Spechtlöchern, Kästen und auf **Dachböden**.
    - Frage: Wo schläft es im Sommer am Tag?
-   - ✔ in Baumhöhlen und auf Dachböden · ✘ in Erdlöchern im Acker · ✘ auf freien Ästen in der Sonne
+   - ✔ in Baumhöhlen und auf Dachböden · ✘ in selbst gegrabenen Löchern im Acker · ✘ auf freien Ästen in der Sonne
 3. Etwa **von Ende November bis Anfang März** hält es Winterschlaf in **kühlen, feuchten Kellern, Stollen oder Höhlen**.
    - Frage: Wo überwintert es häufig?
    - ✔ in kühlen, feuchten Kellern und Höhlen · ✘ in warmen Heizungsräumen · ✘ in verlassenen Vogelnestern
@@ -33,7 +33,7 @@ Quellen: NABU, „Langohrfledermäuse: Flugkünstler mit Flüstersonar“; Hesse
    - ✔ ja, die großen Ohren liegen unter den Flügeln · ✘ nein, Langohren tragen sie immer aufrecht · ✘ nein, ihre Ohren fallen im Winter ab
 2. Das seltene **Graue Langohr** ist grauer und wohnt eher in **Gebäuden**. Das Braune gilt als **Waldfledermaus**.
    - Frage: Welches Langohr ist vor allem eine Waldfledermaus?
-   - ✔ das Braune Langohr · ✘ das Graue Langohr · ✘ keines von beiden
+   - ✔ das Braune Langohr · ✘ das Graue Langohr aus den Dörfern · ✘ keines von beiden
 3. Am **Ruf** allein kann man die beiden Langohren **nicht sicher** trennen, auch nicht mit einem Ortungsgerät.
    - Frage: Reicht ein Fledermausdetektor, um die zwei Langohren zu trennen?
    - ✔ nein, dafür reicht der Ruf nicht · ✘ ja, immer auf Anhieb · ✘ ja, wenn es Vollmond ist
@@ -49,7 +49,7 @@ Quellen: LUNG Mecklenburg-Vorpommern, Artensteckbrief „Braunes Langohr“; Hes
    - ✔ auf der Stelle flattern und vom Blatt sammeln · ✘ tief tauchen und Fische greifen · ✘ stundenlang ohne Flügelschlag gleiten
 3. Unter festen **Fraßplätzen** liegen abgebissene **Schmetterlingsflügel**. Sie verraten, dass ein Langohr hier speist.
    - Frage: Was verrät einen Fraßplatz des Langohrs?
-   - ✔ Häufchen von Falterflügeln · ✘ Haufen leerer Nussschalen · ✘ abgenagte Rinde
+   - ✔ Häufchen von Falterflügeln · ✘ Haufen leerer Nussschalen am Stamm · ✘ abgenagte Rinde
 
 Quellen: NABU, „Langohrfledermäuse: Flugkünstler mit Flüstersonar“; Hessen-Forst, Artensteckbrief „Braunes Langohr“ (2006, hlnug.de).
 

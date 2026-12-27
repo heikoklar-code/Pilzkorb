@@ -17,7 +17,7 @@ Quellen: Wikipedia „Robinie“ (gefiederte Blätter; Nebenblattdornen bis 3 cm
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Robinie stammt aus dem **Osten Nordamerikas**. Sie kam schon Anfang des **17. Jahrhunderts** nach Europa, erst als **Zierbaum**, später als Holz- und Bienenbaum. Heute wächst sie an **Bahndämmen, Straßen, Waldrändern** und auf **Brachen**.
    - Frage: Wo findest du heute oft Robinien?
-   - ✔ an Bahndämmen, Straßen und auf Brachen · ✘ nur in den Alpen über 2000 m · ✘ nur mitten in Mooren
+   - ✔ an Bahndämmen, Straßen und auf Brachen · ✘ nur hoch in den Alpen, weit über 2000 Metern · ✘ nur mitten in Mooren
 2. Sie liebt **Wärme** und **trockene, lockere** Böden. Auf **sandigen und trockenen** Flächen breitet sie sich besonders schnell aus. Im Schatten dichter Wälder kommt sie schlecht voran.
    - Frage: Wo breitet sich die Robinie besonders schnell aus?
    - ✔ auf warmen, trockenen, sandigen Flächen · ✘ im dunklen, nassen Fichtenwald · ✘ im Wasser von Bächen
@@ -49,7 +49,7 @@ Quellen: NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Goldreg
    - ✔ Sie düngt und beschattet den Boden, seltene Pflanzen verschwinden. · ✘ Sie macht den Boden zu nass für alle Pflanzen. · ✘ Sie frisst die seltenen Blumen auf.
 3. Die Robinie bildet **Wurzelausläufer**: Aus den flachen Wurzeln treiben **viele neue Bäume**. Fällt man einen Baum, treibt er aus **Stock und Wurzeln** umso stärker aus. Ein Bestand ist oft **unterirdisch verbunden**.
    - Frage: Was passiert oft, wenn man eine Robinie einfach fällt?
-   - ✔ Sie treibt aus Stock und Wurzeln umso stärker aus. · ✘ Sie stirbt sofort ganz ab. · ✘ Sie wandert an einen anderen Ort.
+   - ✔ Sie treibt aus Stock und Wurzeln umso stärker aus. · ✘ Sie stirbt sofort mitsamt allen Wurzeln vollständig ab. · ✘ Sie wandert an einen anderen Ort.
 
 Quellen: Wikipedia „Robinie“ (bindet Luftstickstoff, Trocken- und Magerrasen bedroht); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“ (Beschattung, Stickstoff, Wurzelbrut); waldwissen.net „Management der invasiven Robinie“.
 
@@ -72,7 +72,7 @@ Quellen: LWF Wissen 84 „Beiträge zur Robinie“ (etwa 200 kg Honig je Hektar,
    - ✔ Die Robinie hat sich von dort auf wertvolle Trockenrasen ausgebreitet. · ✘ Die Robinie ist dort sofort erfroren. · ✘ Der Sand ist davon giftig geworden.
 2. Alter Handgriff: Im **Weinbau** nahm man Robinienholz für die **Rebpfähle**, die jahrelang im Boden stecken. Prüfen: Das stimmt. Robinienholz hält im Freien sehr lange, auch **ohne Gift** zum Streichen. So spart man **Holzschutzmittel**.
    - Frage: Warum ist ein Robinienpfahl im Garten eine gute Wahl?
-   - ✔ Er hält lange, auch ohne Holzschutzmittel. · ✘ Er fault nach einem Winter. · ✘ Er wächst wieder an und blüht.
+   - ✔ Er hält lange, auch ohne Holzschutzmittel. · ✘ Er fault schon nach einem einzigen Winter weg. · ✘ Er wächst wieder an und blüht.
 3. Alte Meinung: **„Ein Baum mehr ist immer gut für die Natur.“** Prüfen: Auf **Trockenrasen**, Sandflächen und Felsen stimmt das nicht. Dort verdrängt die Robinie **seltene Pflanzen und Insekten**. Man pflanzt sie dort nicht und lässt Fachleute bestehende Bäume entfernen.
    - Frage: Ist die Robinie auf einem Trockenrasen gut für die Natur?
    - ✔ Nein, sie verdrängt dort seltene Pflanzen und Insekten. · ✘ Ja, jeder Baum ist dort ein Gewinn. · ✘ Ja, sie macht den Trockenrasen noch trockener.
@@ -88,7 +88,7 @@ Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean R
    - ✔ Die Samen im Boden bleiben jahrelang keimfähig. · ✘ Die Stümpfe blühen noch 100 Jahre. · ✘ Die Blätter verwandeln sich in Samen.
 3. Echtes **Robinienholz** erkennt man mit einer **UV-Lampe**: Das Kernholz **leuchtet gelb**. So kann man prüfen, ob ein angebotenes Holz wirklich Robinie ist.
    - Frage: Wie prüfst du, ob ein Holz Robinie sein kann?
-   - ✔ Unter UV-Licht leuchtet das Kernholz gelb. · ✘ Es schwimmt immer auf Wasser. · ✘ Es riecht frisch nach Zitrone.
+   - ✔ Unter UV-Licht leuchtet das Kernholz gelb. · ✘ Es schwimmt auch nach Wochen immer auf dem Wasser. · ✘ Es riecht frisch nach Zitrone.
 
 Quellen: Wikipedia „Robinie“ (Ringelung); Land Steiermark, Neobiota „Robinie“; LWF Wissen 84 „Beiträge zur Robinie“ (Samenbank, 31 % nach 20 Jahren) und „Das Holz der Robinie“ (gelbe Fluoreszenz unter UV). Weiter gilt: Robinien nicht in Trockenrasen, Heiden oder auf Sandflächen pflanzen und neue Vorkommen dort der Naturschutzbehörde melden.
 

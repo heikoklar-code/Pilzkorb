@@ -7,7 +7,7 @@ Kategorie: Insekten und Kleintiere · Bild im Spiel: `zitronenfalter`
    - ✔ gelbe oder blassgrüne Flügel mit spitzen Ecken und orangem Punkt · ✘ rotbraune Flügel mit großen Augenflecken · ✘ weiße Flügel mit schwarzen Spitzen
 2. Er sitzt fast immer mit **zusammengeklappten Flügeln**. Dann sieht er aus wie ein **gelbgrünes Blatt** und ist gut getarnt.
    - Frage: Wie sitzt ein Zitronenfalter meistens?
-   - ✔ mit zusammengeklappten Flügeln, wie ein Blatt · ✘ mit weit ausgebreiteten Flügeln · ✘ kopfüber an der Wand
+   - ✔ mit zusammengeklappten Flügeln, wie ein Blatt · ✘ mit weit ausgebreiteten Flügeln · ✘ meist kopfüber an einer warmen, sonnigen Hauswand
 3. Der Zitronenfalter ist für Menschen **völlig harmlos**. Seine Raupen fressen nur am **Faulbaum** und am **Kreuzdorn**, nicht an Gemüse oder Obst. Er ist **kein Schädling**.
    - Frage: Schadet der Zitronenfalter deinem Gemüsegarten?
    - ✔ Nein, seine Raupen fressen nur Faulbaum und Kreuzdorn. · ✘ Ja, er frisst Kohl. · ✘ Ja, er sticht beim Ernten.
@@ -20,7 +20,7 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Männchen gelb, 
    - ✔ an sonnigen Tagen ab März, manchmal schon im Februar · ✘ erst im August · ✘ nur im Dezember
 2. Er lebt an **Waldrändern**, in **lichten Wäldern**, **Hecken** und **Gärten**. Man sieht ihn **tagsüber bei Sonne**. Im Hochsommer macht die neue Generation eine **Sommerpause** im Versteck und fliegt im Herbst wieder.
    - Frage: Warum sieht man im Hochsommer manchmal kaum Zitronenfalter?
-   - ✔ Sie machen in der größten Hitze eine Sommerpause. · ✘ Sie sind alle nach Afrika geflogen. · ✘ Sie fliegen dann nur nachts.
+   - ✔ Sie machen in der größten Hitze eine Sommerpause. · ✘ Sie sind im Juni alle gemeinsam nach Afrika geflogen. · ✘ Sie fliegen dann nur nachts.
 3. Der Zitronenfalter **überwintert als Falter**, fast **ohne Schutz**: zwischen **Efeu**, unter **Brombeer-** oder **Stechpalmenblättern**, in **Grasbüscheln**. Er übersteht dort etwa **minus 20 °C**.
    - Frage: Wo verbringt der Zitronenfalter den Winter?
    - ✔ fast ungeschützt in Efeu, Brombeeren oder Grasbüscheln · ✘ als Raupe tief in der Erde · ✘ in einem Bienenstock
@@ -30,7 +30,7 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Flugzeit ab Mär
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Das blasse **Weibchen** wird leicht mit einem **Kohlweißling** verwechselt. Unterschied: Der Zitronenfalter hat **spitze Flügelecken** und **keine schwarzen Flecken**. Kohlweißlinge fliegen außerdem noch nicht im März.
    - Frage: Ein blasser, fast weißer Falter mit spitzen Flügelecken fliegt im März. Was ist es wohl?
-   - ✔ ein Zitronenfalter-Weibchen · ✘ ein Kohlweißling · ✘ ein Tagpfauenauge
+   - ✔ ein Zitronenfalter-Weibchen · ✘ ein Großer Kohlweißling vom Vorjahr · ✘ ein Tagpfauenauge
 2. Andere gelbe Falter wie die **Gelblinge** sind deutlich **kleiner** und haben **runde Flügel** mit dunklen Rändern oder Flecken. Der Zitronenfalter ist mit etwa **5 bis 6 cm** Flügelspannweite größer.
    - Frage: Woran unterscheidest du den Zitronenfalter von anderen gelben Faltern?
    - ✔ Er ist größer und hat spitze Flügelecken. · ✘ Er hat blaue Punkte. · ✘ Er ist viel kleiner als alle anderen.
@@ -88,7 +88,7 @@ Quellen: naturadb.de „Rhamnus frangula“ (Name vom fauligen Geruch der frisch
    - ✔ erst im nächsten Frühling nach dem Überwintern · ✘ gleich nach dem Schlüpfen im Juli · ✘ während der Winterstarre im Efeu
 3. Seine Raupen leben nur an **Faulbaum und Kreuzdorn**. Wo Hecken und Waldränder **ausgeräumt** werden, verschwinden mit den Sträuchern auch die Raupen. Darum diese beiden beim Schneiden **erkennen und stehen lassen**.
    - Frage: Wovon hängt es am stärksten ab, ob Zitronenfalter in einer Gegend leben können?
-   - ✔ ob dort Faulbaum oder Kreuzdorn wachsen · ✘ ob es dort viele Kohlfelder gibt · ✘ ob im Winter Vogelfutter aushängt
+   - ✔ ob dort Faulbaum oder Kreuzdorn wachsen · ✘ ob es dort viele Kohlfelder gibt · ✘ ob dort im Winter genügend Vogelfutter ausgehängt wird
 
 Quellen: Bayerische LWF, LWF aktuell 146 „Zitronenfalter“ (Raupe an der Mittelrippe, Gürtelpuppe, Jahreslauf, Eiablage April bis Mai); waldwissen.net (Paarungsflüge, Raupenpflanzen); NABU (heimische Sträucher).
 

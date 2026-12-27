@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `schwefk` · Giftpilz: Jedes Wissen hier dien
    - ✔ Man bekommt heftiges Erbrechen und Durchfall. · ✘ Nichts, er ist ein guter Speisepilz. · ✘ Man wird nur etwas müde.
 2. Sein Hut ist **schwefelgelb**, in der Mitte orangebraun. Die Lamellen sind erst gelb, dann **gelbgrün** und später **graugrün bis schwärzlich**. Auch das Fleisch ist gelb.
    - Frage: Welche Farbe haben die Lamellen des Grünblättrigen Schwefelkopfs?
-   - ✔ gelbgrün, später graugrün bis schwärzlich · ✘ rein weiß · ✘ rosa wie beim Champignon
+   - ✔ gelbgrün, später graugrün bis schwärzlich · ✘ rein weiß · ✘ rosa, später schokoladenbraun wie beim Champignon
 3. Er schmeckt **sehr bitter**. Probieren ist trotzdem keine Methode für Anfänger: Man bestimmt Pilze an ihren **Merkmalen**, nicht mit dem Mund.
    - Frage: Wie bestimmt ein Anfänger Pilze?
    - ✔ an ihren Merkmalen, nicht durch Probieren · ✘ durch ein kleines Stück im Mund · ✘ am Geruch der Hände
@@ -20,7 +20,7 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Grünbl
    - ✔ in Büscheln an morschen Baumstümpfen, auch auf vergrabenem Holz · ✘ nur einzeln auf sandigen Wiesen · ✘ nur an lebenden Obstbäumen
 2. Man findet ihn **fast das ganze Jahr**, meist von Mai bis Dezember, bei mildem Wetter auch im Winter. Er gehört zu den **häufigsten Pilzen** in unseren Wäldern.
    - Frage: Wann findet man den Grünblättrigen Schwefelkopf?
-   - ✔ fast das ganze Jahr, sogar in milden Wintern · ✘ nur an drei Tagen im September · ✘ nur im Frühling nach der Schneeschmelze
+   - ✔ fast das ganze Jahr, sogar in milden Wintern · ✘ nur an drei Tagen im September · ✘ nur im Frühling, gleich nach der Schneeschmelze an Bächen
 3. Er wächst oft am **selben Stumpf** oder ganz nah bei essbaren Holzpilzen wie Hallimasch oder Stockschwämmchen. Darum gehört **jeder einzelne Pilz** angeschaut.
    - Frage: Warum schaust du dir an einem Stumpf jeden Pilz einzeln an?
    - ✔ weil Schwefelköpfe dicht neben Speisepilzen wachsen können · ✘ weil an einem Stumpf immer nur eine Art wächst · ✘ weil man die Pilze zählen muss
@@ -82,7 +82,7 @@ Quellen: BfR „Risiko Pilze“ (Name „Bitterer Schwefelkopf“, Büschel auf 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Kenner unterscheiden drei Schwefelköpfe: Der **Grünblättrige** hat gelbgrüne Lamellen. Der **Ziegelrote** hat einen kräftig ziegelroten Hut. Der essbare **Rauchblättrige** hat graue Lamellen, weißes Fleisch und wächst fast nur an Nadelholz.
    - Frage: Welcher Schwefelkopf wächst fast nur an Nadelholz?
-   - ✔ der Rauchblättrige · ✘ der Grünblättrige · ✘ der Ziegelrote
+   - ✔ der Rauchblättrige · ✘ der Grünblättrige Schwefelkopf · ✘ der Ziegelrote
 2. Bei der Bestimmung schaut man auf die **Stielspitze und die Lamellen**: Grünliche oder neongelbe Töne sprechen gegen den essbaren Rauchblättrigen.
    - Frage: Was spricht gegen den essbaren Rauchblättrigen Schwefelkopf?
    - ✔ grünliche oder neongelbe Töne an Stielspitze und Lamellen · ✘ rauchgraue Lamellen und weißes Fleisch · ✘ ein milder Geschmack

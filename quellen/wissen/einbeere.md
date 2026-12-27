@@ -20,7 +20,7 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (10 bis 30 cm, vier Blätter im
    - ✔ im Schatten feuchter Laubwälder, zum Beispiel in Auwäldern · ✘ auf trockenen, sonnigen Sanddünen · ✘ auf gedüngten Äckern
 2. Sie blüht **im Mai und Juni** mit einer **grünen**, unscheinbaren Blüte mit dünnen Fäden. Die Beere reift **von Juli bis September**, also **genau zur Heidelbeerzeit**.
    - Frage: Wann ist die Beere der Einbeere reif?
-   - ✔ von Juli bis September, zur Heidelbeerzeit · ✘ nur im Februar · ✘ gar nicht, sie bildet keine Beere
+   - ✔ von Juli bis September, zur Heidelbeerzeit · ✘ erst im Februar, wenn der letzte Schnee gerade taut · ✘ gar nicht, sie bildet keine Beere
 3. Unter der Erde kriecht ein **Wurzelstock**, aus dem viele Stängel wachsen. Darum stehen Einbeeren oft **in Gruppen**. Wer eine findet, schaut sich darum genau um: Meist sind noch mehr in der Nähe.
    - Frage: Warum stehen Einbeeren oft in Gruppen?
    - ✔ Viele Stängel wachsen aus einem kriechenden Wurzelstock. · ✘ Kinder pflanzen sie gern in Reihen. · ✘ Der Wind sät sie immer an dieselbe Stelle.
@@ -49,7 +49,7 @@ Quellen: Wikipedia „Heidelbeere“ und „Vierblättrige Einbeere“ (selten f
    - ✔ für Fische, Krebse und Insekten, auch für Hunde · ✘ für gar keine Tiere · ✘ nur für Elefanten
 3. Tiere fressen die Beeren und verbreiten die Samen mit ihrem Kot. Auch hier gilt: Was ein Tier frisst, ist für Menschen nicht automatisch essbar. Einbeeren und Heidelbeeren wachsen manchmal **im selben Wald**, vor allem dort, wo feuchte Laubwaldstellen an lichte Heidelbeerflächen grenzen.
    - Frage: Ein Tier hat eine Einbeere gefressen. Was heißt das für dich?
-   - ✔ Nichts, für Menschen bleibt sie giftig. · ✘ Dann ist sie auch für Menschen essbar. · ✘ Dann ist sie nur noch halb so giftig.
+   - ✔ Nichts, für Menschen bleibt sie giftig. · ✘ Dann ist sie auch für Menschen unbedenklich essbar. · ✘ Dann ist sie nur noch halb so giftig.
 
 Quellen: Loki Schmidt Stiftung, Pressemitteilung „Blume des Jahres 2022“ (Schutz naturnaher, historisch alter Wälder); Utopia „Die Einbeere ist Blume des Jahres 2022“ (braucht lange, um neue Standorte zu besiedeln); Wikipedia „Vierblättrige Einbeere“ (Saponine schlecht resorbierbar, sehr giftig für Krebse, Insekten und Fische, bei Hunden Lähmungen; Verdauungsausbreitung durch Tiere); Berliner Kurier „Giftige Beeren“ (Vögel fressen auch Giftbeeren).
 
@@ -75,7 +75,7 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durc
    - ✔ Man sieht jede Beere, und der Strauch bleibt heil. · ✘ Mit der Hand bekommt man mehr unreife Beeren. · ✘ Der Kamm ist nur für Einbeeren erlaubt.
 3. Alte Namen wie **„Teufelsbeere“, „Wolfsbeere“** oder „Fuchsauge“ zeigen, dass die Menschen früher genau wussten: Diese Beere ist **gefährlich**. Solche Namen in alten Büchern sind ein **Warnzeichen**. Wer eine Pflanze unter so einem Namen findet, isst sie nicht. Wofür man sie früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Was zeigt ein alter Name wie „Teufelsbeere“?
-   - ✔ eine Warnung, dass die Beere gefährlich ist · ✘ dass die Beere besonders süß ist · ✘ dass die Beere nur nachts wächst
+   - ✔ eine Warnung, dass die Beere gefährlich ist · ✘ dass die Beere besonders süß und verführerisch ist · ✘ dass die Beere nur nachts wächst
 
 Quellen: Wikipedia „Vierblättrige Einbeere“ (Trivialnamen Teufelsbeere, Wolfsbeere, Fuchsauge); BfR-Giftgarten „Schwarze Tollkirsche“ (süßliche Beeren, die Kirschen ähneln); BfR „Giftpflanzen: Wie kann man sich schützen“ (nur sammeln, wenn die eigene Pflanzenkenntnis sicher reicht); Utopia „Heidelbeeren pflücken: Diese Tipps solltest du beachten“ (Beerenkamm beschädigt Sträucher, unreife Beeren müssen aussortiert werden); gartenjournal.net „Heidelbeeren sammeln“ (Kamm reißt unreife Beeren und Blätter ab, besser mit der Hand).
 
@@ -85,7 +85,7 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (Trivialnamen Teufelsbeere, Wol
    - ✔ stehen lassen und anderen zeigen, wie sie aussieht · ✘ ausgraben und im Garten pflanzen · ✘ die Beere probieren, um sie sich zu merken
 2. Alte, feuchte Laubwälder mit Einbeeren schützt man am besten, indem man **auf den Wegen bleibt** und den Boden nicht zertrampelt. Wer im Wald arbeitet oder mitreden darf, setzt sich dafür ein, dass solche **alten Waldstücke** erhalten bleiben.
    - Frage: Wie hilfst du einem alten Laubwald mit Einbeeren?
-   - ✔ auf den Wegen bleiben und den Boden schonen · ✘ quer durch den Wald fahren · ✘ alle Einbeeren ausreißen
+   - ✔ auf den Wegen bleiben und den Boden schonen · ✘ quer durch den Bestand gehen und den Boden auflockern · ✘ alle Einbeeren ausreißen
 3. Beim **Heidelbeersammeln mit Kindern** zeigt man ihnen die Einbeere vorher einmal in echt. Die Regel lautet: **Eine Beere allein auf vier Blättern? Finger weg!** Und: **Beeren nur essen, wenn ein Erwachsener sie sicher kennt.**
    - Frage: Welche Regel gibst du Kindern zur Einbeere mit?
    - ✔ Eine Beere allein auf vier Blättern: Finger weg! · ✘ Eine einzelne Beere darf man immer probieren. · ✘ Alle blauen Beeren sind Heidelbeeren.

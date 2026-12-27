@@ -56,7 +56,7 @@ Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); wald
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Wegen ihres dichten Wurzelwerks pflanzt man sie, um **rutschende Hänge, Wildbäche und Kiesgruben** zu befestigen.
    - Frage: Wofür pflanzt man Grauerlen gezielt?
-   - ✔ um Hänge und Schotter zu befestigen · ✘ um Moore trockenzulegen · ✘ um Salz aus dem Meer zu ziehen
+   - ✔ um Hänge und Schotter zu befestigen · ✘ um nasse Moore damit dauerhaft trockenzulegen · ✘ um Salz aus dem Meer zu ziehen
 2. Im **kleinen Garten** wird sie lästig: Die Ausläufer kommen auch im Rasen hoch. Sie passt besser an **große Ufer und Böschungen**.
    - Frage: Warum ist die Grauerle für kleine Gärten schlecht geeignet?
    - ✔ Sie breitet sich mit Ausläufern aus. · ✘ Sie braucht jeden Tag Salz. · ✘ Sie wird 80 Meter hoch.
@@ -85,7 +85,7 @@ Quellen: almwirtschaft.com „Alpine Erlenlaubheugewinnung“ (2002); Bayerische
    - ✔ sie sind gefährdet und europäisch geschützt · ✘ sie sind überall im Überfluss vorhanden · ✘ sie dürfen beliebig gerodet werden
 2. Am besten hilft man dem Auwald, wenn der Fluss wieder **überschwemmen** und Kies umlagern darf.
    - Frage: Was braucht ein Grauerlen-Auwald vor allem?
-   - ✔ einen Fluss, der wieder überschwemmen darf · ✘ eine hohe Betonmauer am Ufer · ✘ künstliche Bewässerung mit Schläuchen
+   - ✔ einen Fluss, der wieder überschwemmen darf · ✘ eine hohe Mauer aus Beton, die das Ufer sichert · ✘ künstliche Bewässerung mit Schläuchen
 3. **Altes und totes Holz** soll dort liegen und stehen bleiben, und eingeschleppte Pflanzen, die sich stark ausbreiten, werden **zurückgedrängt**.
    - Frage: Was gehört zur Pflege eines Auwaldes?
    - ✔ Totholz belassen und eingeschleppte Wucherpflanzen bekämpfen · ✘ jedes tote Holz sofort verbrennen · ✘ fremde Zierpflanzen ansäen

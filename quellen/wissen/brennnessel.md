@@ -23,7 +23,7 @@ Quellen: Gesundheitsportal Österreich „Brennnessel“; NABU „Die Brennnesse
    - ✔ die jungen Triebspitzen mit den obersten Blättern · ✘ die alten, unteren Blätter · ✘ die Wurzeln im Winter
 3. **Nicht an Straßen und gedüngten Feldern** sammeln, dort können die Pflanzen Schadstoffe und Dünger aufnehmen. Besser sind Garten, naturbelassene Wiesen und Waldränder.
    - Frage: Wo sammelst du Brennnesseln lieber nicht?
-   - ✔ an stark befahrenen Straßen und gedüngten Äckern · ✘ am Waldrand · ✘ im eigenen Garten
+   - ✔ an stark befahrenen Straßen und gedüngten Äckern · ✘ am Waldrand · ✘ im eigenen, ungedüngten Garten weit hinter dem Haus oder Schuppen
 
 Quellen: Gesundheitsportal Österreich; Ökotest „Wie gesund sind Brennnesseln?“; gartenjournal.net „Brennnessel essen“; naturadb „Urtica dioica“.
 
@@ -36,7 +36,7 @@ Quellen: Gesundheitsportal Österreich; Ökotest „Wie gesund sind Brennnesseln
    - ✔ nur die weiblichen, mit hängenden Samenständen · ✘ nur die männlichen · ✘ alle gleich
 3. Die **Kleine Brennnessel** wird meist nur kniehoch, ist einjährig, wächst eher auf Äckern und offenen Stellen und **soll stärker brennen**. Sie ist ebenfalls essbar.
    - Frage: Was gilt für die Kleine Brennnessel?
-   - ✔ Sie ist kleiner und soll stärker brennen. · ✘ Sie brennt gar nicht. · ✘ Sie ist giftig.
+   - ✔ Sie ist kleiner und soll stärker brennen. · ✘ Sie hat gar keine Brennhaare und brennt nie. · ✘ Sie ist giftig.
 
 Quellen: LfL Bayern „Wildkräuter: Taubnessel“ und „Wildkräuter: Brennnessel“ (Jutta Kotzi); gartenjournal.net „Taubnessel und Brennnessel“, „Brennnessel männlich und weiblich“; NABU „Große Brennnessel“; Naturblick (Museum für Naturkunde Berlin) „Urtica urens“.
 
@@ -49,7 +49,7 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ und „Wildkräuter: Brennnes
    - ✔ Nesseln im Halbschatten und in der Sonne stehen lassen · ✘ alle Nesseln an einer dunklen Mauer sammeln · ✘ die Nesseln vor jedem Frühjahr mit Kalk bestreuen
 3. Die Brennnessel ist eine **Zeigerpflanze**: Wo viele stehen, ist der Boden reich an Stickstoff, oft durch Mist, Kompost oder Dünger. Auf magerem Boden fehlt sie ganz.
    - Frage: Was zeigt ein großer Brennnessel-Bestand an?
-   - ✔ Der Boden ist reich an Stickstoff. · ✘ Der Boden ist sehr mager. · ✘ Hier gibt es Gold.
+   - ✔ Der Boden ist reich an Stickstoff. · ✘ Der Boden ist sehr mager und ausgelaugt. · ✘ Hier gibt es Gold.
 
 Quellen: Spektrum, Lexikon der Biologie „Brennessel“ (Bau der Brennhaare); Fachartikel zu Brennhaaren (PMC7918447: Ameisensäure widerlegt); NABU „Die Brennnessel im Porträt“ und Tagfalter-Porträts; Raumberg-Gumpenstein „Zeigerpflanzen im Wirtschaftsgrünland“.
 

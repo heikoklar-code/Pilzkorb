@@ -4,7 +4,7 @@ Kategorie: Tiere · Bild im Spiel: `kroete` · Nachts unterwegs, tagsüber verst
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Erdkröte hat eine **braune Haut voller Warzen**, einen breiten Kopf, **waagerechte Pupillen** und **kupfer- bis goldfarbene Augen**. Weibchen werden bis etwa 11 bis 12 cm groß, Männchen bleiben kleiner. Sie ist eine der größten Amphibien in Deutschland.
    - Frage: Woran erkennst du eine Erdkröte?
-   - ✔ warzige braune Haut und kupferfarbene Augen · ✘ glatte grüne Haut und rote Augen · ✘ schwarze Haut mit gelben Flecken
+   - ✔ warzige braune Haut und kupferfarbene Augen · ✘ ganz glatte, grasgrüne Haut und leuchtend rote Augen · ✘ schwarze Haut mit gelben Flecken
 2. Hinter den Augen sitzen große **Ohrdrüsen**. Bei Stress geben sie ein **Schutzsekret** ab. Auf der Haut ist es für Menschen harmlos, in **Augen und Mund** reizt es aber. Wer eine Kröte getragen hat, **wäscht sich danach die Hände**.
    - Frage: Du hast eine Erdkröte über die Straße getragen. Was tust du danach?
    - ✔ die Hände waschen und vorher nicht die Augen reiben · ✘ nichts, Kröten sind völlig ungiftig · ✘ die Hände ablecken, damit nichts bleibt
@@ -43,7 +43,7 @@ Quellen: NABU „Grasfrosch“ (Laichballen mit 700 bis 3.000 Eiern, ein Ballen 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Erdkröten sind **standorttreu**: Viele wandern Jahr für Jahr zum **selben Laichgewässer**. Darum hilft es wenig, sie woanders auszusetzen. Liegt eine **Straße** dazwischen, sterben dort viele Tiere.
    - Frage: Warum bringt es wenig, wandernde Kröten in einen fremden Teich zu setzen?
-   - ✔ sie hängen an ihrem angestammten Laichgewässer · ✘ sie können in fremdem Wasser nicht schwimmen · ✘ sie legen nur in Pfützen auf Straßen ab
+   - ✔ sie hängen an ihrem angestammten Laichgewässer · ✘ sie können in fremdem Wasser nicht schwimmen · ✘ sie legen ihre Eier nur in flachen Pfützen auf Straßen ab
 2. Ein vorbeirasendes Auto kann Kröten durch den **Luftsog** verletzen, auch ohne sie zu treffen. **Tempo 30** in Krötennächten rettet viele. Das gilt auch für E-Bikes und Motorräder.
    - Frage: Warum fährst du in Krötennächten höchstens Tempo 30?
    - ✔ schnelle Fahrzeuge können Kröten schon durch den Sog töten · ✘ Kröten springen sonst gern auf die Motorhaube · ✘ bei Tempo 30 halten die Kröten sofort an
@@ -69,7 +69,7 @@ Quellen: NABU „Aktion Krötenwanderung“; NABU „Ersatz-Laichgewässer“; W
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Glaube: „**Kröten machen Warzen**.“ **Falsch**: Warzen beim Menschen kommen von **Viren**. Die Warzen der Kröte sind **Drüsen** mit Schutzsekret. Nach dem Anfassen Hände waschen und nicht die Augen reiben.
    - Frage: Kann man sich an Kröten Warzen holen?
-   - ✔ nein, Warzen kommen von Viren · ✘ ja, bei jeder Berührung · ✘ ja, aber nur beim Weibchen
+   - ✔ nein, Warzen kommen von Viren · ✘ ja, bei jeder Berührung mit den bloßen Händen · ✘ ja, aber nur beim Weibchen
 2. Die alte Bezeichnung „**Krötenwetter**“ meint milde, regnerische Nächte. Dann wandern sie. Kommt Frost zurück, **graben sie sich ein**. Helfen darfst du ihnen nur **über die Straße**: Sie sind **besonders geschützt**, also nicht mitnehmen und nicht halten.
    - Frage: Was tust du bei „Krötenwetter“ im Frühling?
    - ✔ mit wandernden Kröten rechnen und sie nur über die Straße tragen · ✘ sie einsammeln und im Glas halten · ✘ sie in einen fremden Gartenteich setzen
@@ -88,7 +88,7 @@ Quellen: NABU „Die Erdkröte“ (Drüsen, Schutz); Wikipedia „Erdkröte“ (
    - ✔ den Befall durch eine auf Kröten spezialisierte Fliege · ✘ eine ansteckende Krankheit für Menschen · ✘ dass die Kröte bald ihre Haut wechselt
 3. Ihre Kaulquappen sind für viele Fressfeinde **ungenießbar**, darum gelingt die Fortpflanzung oft sogar in **Fischteichen**. Die Haut wird ab und zu **abgestreift und gefressen**. Alt wird eine Erdkröte draußen wohl **bis zu 10 oder 12 Jahre**.
    - Frage: Warum schaffen Erdkröten den Nachwuchs oft auch in Fischteichen?
-   - ✔ weil ihre Larven vielen Fischen nicht schmecken · ✘ weil Kaulquappen an Land leben · ✘ weil sie erst im Winter schlüpfen
+   - ✔ weil ihre Larven vielen Fischen nicht schmecken · ✘ weil ihre Kaulquappen die ganze Zeit an Land leben · ✘ weil sie erst im Winter schlüpfen
 
 Quellen: Wikipedia „Erdkröte“ (Brunstschwielen, Befreiungsruf, Krötengoldfliege, ungenießbare Larven, Häutung, Alter).
 

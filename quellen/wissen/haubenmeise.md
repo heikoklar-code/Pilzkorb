@@ -20,7 +20,7 @@ Quellen: NABU „Vogelporträt Haubenmeise“; Wikipedia „Haubenmeise“ (Gewi
    - ✔ bei Fichten und Kiefern · ✘ auf freiem Acker · ✘ im Schilf am See
 2. Sie bleibt **das ganze Jahr** bei uns und meist in ihrem Revier.
    - Frage: Wann kannst du die Haubenmeise sehen?
-   - ✔ das ganze Jahr · ✘ nur im Sommer · ✘ nur im Winter
+   - ✔ das ganze Jahr · ✘ nur im Hochsommer · ✘ nur im Winter
 3. Gebrütet wird etwa von **März bis Juni**. Das Weibchen legt **4 bis 8** gefleckte Eier.
    - Frage: Wann brütet die Haubenmeise?
    - ✔ etwa März bis Juni · ✘ im November · ✘ mitten im Januar

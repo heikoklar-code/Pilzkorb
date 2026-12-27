@@ -72,7 +72,7 @@ Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmin
    - ✔ Er wird in den Boden eingearbeitet. · ✘ Er bleibt für immer oben liegen. · ✘ Er verwandelt sich in Steine.
 2. Der Mistkäfer kann **zirpen**. Hält man ihn behutsam in der Hand nahe ans **Ohr**, hört man seinen Protest. Er erzeugt ihn durch **Reiben** von Körperteilen. Danach setzt man ihn zurück.
    - Frage: Wie macht der Mistkäfer seine Zirptöne?
-   - ✔ durch Reiben von Körperteilen · ✘ durch Pfeifen mit dem Mund · ✘ durch Schlagen auf den Boden
+   - ✔ durch Reiben von Körperteilen · ✘ durch Pfeifen mit dem Mundwerkzeug · ✘ durch Schlagen auf den Boden
 3. Wer Weidetiere hält, gibt **Wurmmittel** nicht auf Verdacht an alle. Eine **Kotprobe** zeigt, welche Tiere es brauchen. Reste im Mist schaden Dungkäfern.
    - Frage: Was klärt man vor einer Wurmkur?
    - ✔ mit einer Kotprobe, welche Tiere sie brauchen · ✘ mit dem Kalender, welcher Mond gerade ist · ✘ mit einer Waage, wie schwer der Mist ist

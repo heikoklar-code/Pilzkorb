@@ -17,7 +17,7 @@ Quellen: NABU „Kleiber“ (Vogelporträt: Größe, Farben, meißelförmiger Sc
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er lebt in **Laub- und Mischwäldern mit alten Bäumen**, besonders mit Eichen und Buchen, aber auch in Parks, großen Gärten, Alleen, Friedhöfen und auf Obstwiesen.
    - Frage: Wo findest du den Kleiber am ehesten?
-   - ✔ in Wäldern und Parks mit alten Bäumen · ✘ auf dem offenen Acker ohne Bäume · ✘ im Schilf am See
+   - ✔ in Wäldern und Parks mit alten Bäumen · ✘ draußen auf dem offenen Acker ganz ohne Bäume · ✘ im Schilf am See
 2. Er bleibt das **ganze Jahr bei uns** und kommt im **Winter ans Futterhaus**. Er nimmt gern Sonnenblumenkerne und Nüsse, trägt sie weg und **klemmt sie in Rindenspalten**, um sie aufzuhacken oder als Vorrat zu verstecken.
    - Frage: Was macht der Kleiber oft mit einem Kern vom Futterhaus?
    - ✔ Er klemmt ihn in eine Rindenspalte und hackt ihn auf oder versteckt ihn. · ✘ Er vergräbt ihn tief im Teich. · ✘ Er wirft ihn sofort weg.
@@ -46,7 +46,7 @@ Quellen: NABU „Gartenbaumläufer“ (dunkelbraun mit weißen Flecken, langer l
    - ✔ damit nur er selbst hineinpasst und größere Tiere draußen bleiben · ✘ damit es drinnen dunkel ist · ✘ weil er Lehm frisst
 2. Für einen Nistkasten braucht er rund **200 Gramm Lehm**. Pro Flug trägt er nur etwa **1,5 Gramm**. Er fliegt also **viele hundert Mal**. Dafür braucht er **feuchte Lehmstellen** in der Nähe, zum Beispiel Pfützen auf Waldwegen.
    - Frage: Was braucht der Kleiber in der Nähe seiner Bruthöhle?
-   - ✔ feuchten Lehm, zum Beispiel an Pfützen · ✘ einen Sandkasten mit trockenem Sand · ✘ einen Teich mit Fischen
+   - ✔ feuchten Lehm, zum Beispiel an Pfützen · ✘ einen großen Haufen mit ganz trockenem Sand · ✘ einen Teich mit Fischen
 3. Der Kleiber selbst **zimmert keine Höhlen**. Er ist auf **Spechthöhlen und alte, morsche Bäume** angewiesen. Wo es Spechte und alte Bäume gibt, gibt es auch Kleiber.
    - Frage: Warum braucht der Kleiber den Specht?
    - ✔ weil er selbst keine Höhlen zimmert und Spechthöhlen nutzt · ✘ weil der Specht ihn füttert · ✘ gar nicht, er brütet am Boden
@@ -75,7 +75,7 @@ Quellen: NABU „Nistkästen selber bauen“ und Bauanleitung Höhlenbrüter-Nis
    - ✔ von einem alten Handwerker, der Lehmwände baute · ✘ von einem Bäcker · ✘ von einem Fischer
 3. Findest du in einer **Rindenspalte** eine eingeklemmte **Haselnuss oder Eichel** mit einem Loch, war oft ein Kleiber hier. Andere Spuren: Ein **Eichhörnchen** sprengt die Haselnuss in zwei Hälften, Haselmaus und Waldmaus nagen ein **rundes Loch**.
    - Frage: Eine Nuss steckt in einer Rindenspalte und ist aufgehackt. Wer war es oft?
-   - ✔ ein Kleiber · ✘ ein Fuchs · ✘ ein Reh
+   - ✔ ein Kleiber · ✘ ein hungriger Fuchs · ✘ ein Reh
 
 Quellen: Wikipedia „Kleiber (Art)“ (auch Spechtmeise, eigene Familie Kleiber, Nüsse in Rindenspalten); NABU „Kleiber“ (Name vom mittelhochdeutschen Handwerker, der Lehmwände baut); quellen/wissen/haselnuss.md und eichhoernchen.md (Fraßspuren an Haselnüssen, dort geprüft); waldwissen.net „Der Kleiber, Verbreiter von Eiben und Laubbäumen“.
 

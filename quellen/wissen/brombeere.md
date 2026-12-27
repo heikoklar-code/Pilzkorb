@@ -10,7 +10,7 @@ Kategorie: Früchte · Bild im Spiel: `brom`
    - ✔ tiefschwarz, ohne rote Stellen, löst sich leicht · ✘ hellrot und hart · ✘ grün
 3. Wegen der Stacheln pflückt man mit **langen Ärmeln und festen Hosen**. Unreife Beeren lässt man hängen: Sie werden nach dem Pflücken **nicht mehr süß**.
    - Frage: Werden unreife Brombeeren nach dem Pflücken noch süß?
-   - ✔ Nein, sie reifen nicht nach. · ✘ Ja, über Nacht. · ✘ Ja, im Kühlschrank.
+   - ✔ Nein, sie reifen nicht nach. · ✘ Ja, über Nacht auf der Fensterbank. · ✘ Ja, im Kühlschrank.
    
 Quellen: gartenjournal.net „Brombeerarten“ und „Brombeeren Stacheln“; wissen.de „Himbeere und Brombeere“; gartenjournal.net „Brombeeren Reifezeit“; t-online „Brombeeren: Erntezeit richtig abpassen“.
 
@@ -20,7 +20,7 @@ Quellen: gartenjournal.net „Brombeerarten“ und „Brombeeren Stacheln“; wi
    - ✔ an Waldrändern, Lichtungen und Hecken · ✘ im tiefen, dunklen Fichtenwald · ✘ im Wasser
 2. Sie blühen von **Mai bis August** weiß bis zartrosa. Die Beeren reifen etwa **von Juli bis in den Oktober**, oft gleichzeitig Blüten, rote und schwarze Beeren an einem Strauch.
    - Frage: Wann reifen Brombeeren?
-   - ✔ etwa von Juli bis Oktober · ✘ im Februar · ✘ nur einen Tag im Jahr
+   - ✔ etwa von Juli bis Oktober · ✘ mitten im Februar bei Schneefall · ✘ nur einen Tag im Jahr
 3. Berühren die langen Ranken den Boden, **schlagen sie dort Wurzeln**. So entstehen schnell dichte, undurchdringliche Gebüsche.
    - Frage: Warum breiten sich Brombeeren so schnell aus?
    - ✔ Ihre Ranken wurzeln, wo sie den Boden berühren. · ✘ Sie fliegen mit dem Wind. · ✘ Sie wachsen nur aus Samen im Labor.
@@ -30,7 +30,7 @@ Quellen: gartenjournal.net „Brombeerarten“ (Blütezeit, Ranken wurzeln) und 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Bei der Brombeere bleibt beim Pflücken der weiße **Zapfen in der Beere**, sie ist innen **nicht hohl**. Bei der Himbeere bleibt der Zapfen am Strauch.
    - Frage: Was bleibt beim Pflücken der Brombeere in der Frucht?
-   - ✔ der Zapfen, sie ist nicht hohl · ✘ nichts, sie ist hohl · ✘ ein Kern wie bei der Kirsche
+   - ✔ der Zapfen, sie ist nicht hohl · ✘ nichts, sie ist hohl · ✘ ein harter Kern wie bei einer Sauerkirsche
 2. Die **Kratzbeere** ist eine nahe Verwandte: schwächer, mit **sehr feinen Stacheln** und **weiß-bläulich bereiften** Stängeln und Blättern. Ihre Beeren sind ebenfalls **essbar**, etwa für Kompott und Marmelade.
    - Frage: Ist die bläulich bereifte Kratzbeere essbar?
    - ✔ Ja, sie ist eine essbare Verwandte. · ✘ Nein, sie ist tödlich giftig. · ✘ Sie ist ein Pilz.

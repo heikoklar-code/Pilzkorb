@@ -59,7 +59,7 @@ Quellen: Wikipedia (englisch) „Dytiscus“ und „Dytiscus marginalis“.
    - ✔ dulden, sie gehören zum Gleichgewicht · ✘ mit Gift aus dem Teich entfernen · ✘ alle herausfangen und wegwerfen
 2. Ein Teich mit **natürlichem, erdigem Ufer** hilft ihm: Ohne Erde zum Eingraben kann sich die Larve **nicht verpuppen**.
    - Frage: Was braucht ein Teich, damit sich Gelbrandkäfer dort vermehren können?
-   - ✔ ein weiches Ufer zum Eingraben · ✘ einen glatten Rand aus Metall · ✘ starke Beleuchtung bei Nacht
+   - ✔ ein weiches Ufer zum Eingraben · ✘ einen senkrechten glatten Rand aus Metall · ✘ starke Beleuchtung bei Nacht
 3. Findest du einen Käfer auf **nasser Straße oder einem Glasdach**, setze ihn mit einem Gefäß an ein **Gewässer in der Nähe**.
    - Frage: Ein Gelbrandkäfer krabbelt auf der nassen Straße. Was hilft ihm?
    - ✔ mit einem Gefäß ans nächste Gewässer bringen · ✘ mit Wasser begießen und liegen lassen · ✘ in den Kühlschrank legen

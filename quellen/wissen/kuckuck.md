@@ -4,7 +4,7 @@ Kategorie: Vögel · Bild im Spiel: `vogel_kuckuck`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Kuckuck ist **grau** mit **quergestreiftem Bauch**, langem Schwanz und spitzen Flügeln. Im Flug wird er oft für einen **Sperber** gehalten.
    - Frage: Mit welchem Vogel wird der fliegende Kuckuck oft verwechselt?
-   - ✔ mit dem Sperber · ✘ mit der Ente · ✘ mit dem Storch
+   - ✔ mit dem Sperber · ✘ mit der Ente · ✘ mit dem Weißstorch
 2. Den berühmten Ruf **„Ku-kuck“** ruft das **Männchen**. Danach hat der Vogel seinen Namen.
    - Frage: Woher hat der Kuckuck seinen Namen?
    - ✔ von seinem Ruf „Ku-kuck“ · ✘ von einer Uhr · ✘ von seiner Farbe
@@ -43,7 +43,7 @@ Quellen: NABU „Vogel des Jahres 2008: Kuckuck“ (Wirtsvögel, über 100 Arten
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der frisch geschlüpfte Jungkuckuck **schiebt die Eier und Geschwister** des Wirts über den Nestrand. Eine empfindliche **Mulde auf seinem Rücken** löst das aus.
    - Frage: Was tut der junge Kuckuck mit den anderen Eiern im Nest?
-   - ✔ Er schiebt sie aus dem Nest. · ✘ Er brütet sie aus. · ✘ Er versteckt sie.
+   - ✔ Er schiebt sie aus dem Nest. · ✘ Er brütet sie selbst mit aus und wärmt sie. · ✘ Er versteckt sie.
 2. Er hat einen **Vorsprung**: Sein Ei wird schon **im Bauch der Mutter angebrütet**. So schlüpft er ungefähr einen Tag früher, als man bei einem solchen Ei erwarten würde.
    - Frage: Warum schlüpft der junge Kuckuck so früh?
    - ✔ Sein Ei ist schon im Bauch der Mutter angebrütet. · ✘ Die Mutter setzt sich jede Nacht darauf. · ✘ Die Schale ist besonders dünn und warm.

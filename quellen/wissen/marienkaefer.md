@@ -4,7 +4,7 @@ Kategorie: Insekten und Kleintiere · Bild im Spiel: `kaefer`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Siebenpunkt hat **rote Flügeldecken** mit **sieben schwarzen Punkten**. Kopf und Halsschild sind **schwarz**. Er ist etwa 5 bis 8 mm groß.
    - Frage: Wie sieht der Siebenpunkt-Marienkäfer aus?
-   - ✔ rot mit sieben schwarzen Punkten · ✘ gelb mit schwarzen Streifen · ✘ grün mit roten Punkten
+   - ✔ rot mit sieben schwarzen Punkten · ✘ gelb mit breiten schwarzen Streifen am ganzen Körper · ✘ grün mit roten Punkten
 2. Marienkäfer sind für Menschen **harmlos**. Bei Gefahr geben sie eine **gelbe, übel riechende Flüssigkeit** aus den Beinen ab. Für unsere Haut ist sie unbedenklich, Feinde wie Ameisen schreckt sie ab.
    - Frage: Was bedeutet die gelbe Flüssigkeit, die ein Marienkäfer abgibt?
    - ✔ Damit wehrt er Feinde ab, für Menschen ist sie harmlos. · ✘ Er ist krank und stirbt gleich. · ✘ Das ist Honig, den man essen kann.
@@ -36,14 +36,14 @@ Quellen: Umweltbundesamt „Marienkäfer“ (Überwinterung in Gruppen in Laub, 
    - ✔ am hellen Halsschild mit schwarzem M oder W · ✘ an genau sieben Punkten · ✘ daran, dass er blau ist
 3. Nicht alle Marienkäfer fressen Läuse. Der **Vierundzwanzigpunkt** oder Luzerne-Marienkäfer frisst **Pflanzen** und kann vereinzelt Schäden machen. Die meisten heimischen Arten sind aber Nützlinge.
    - Frage: Sind alle Marienkäfer Blattlausfresser?
-   - ✔ Nein, wenige Arten fressen Pflanzen. · ✘ Ja, ausnahmslos alle. · ✘ Nein, alle fressen nur Holz.
+   - ✔ Nein, wenige Arten fressen Pflanzen. · ✘ Ja, ausnahmslos alle. · ✘ Nein, alle fressen ausschließlich morsches Holz.
 
 Quellen: NABU „Asiatischer Marienkäfer (Harmonia axyridis): Viele Punkte und ein Harlekin“ (Halsschild mit M oder W, variable Färbung, meist 19 Punkte); NABU „Marienkäferlarven“ (Aussehen, zwei orange Flecken beim Siebenpunkt); AGES Österreich „Asiatischer Marienkäfer“; Umweltbundesamt „Marienkäfer“ (Vierundzwanzigpunkt).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Aus dem Ei wird eine Larve mit meist **vier Stadien**, dann eine **Puppe** am Blatt und erst dann der Käfer. Frisch geschlüpft ist er **blass gelblich**: Die roten Flügel und Punkte erscheinen erst **nach einigen Stunden**.
    - Frage: Du siehst einen blassgelben Marienkäfer neben einer leeren Puppenhülle. Was ist los?
-   - ✔ Er ist frisch geschlüpft und färbt sich noch aus. · ✘ Er ist krank und verliert seine Farbe. · ✘ Er ist eine eigene Art, die immer gelb bleibt.
+   - ✔ Er ist frisch geschlüpft und färbt sich noch aus. · ✘ Er ist krank und verliert seine Farbe. · ✘ Er gehört zu einer eigenen Art, die ihr ganzes Leben lang blassgelb bleibt.
 2. Der Asiatische Marienkäfer trägt in seinem Blut **winzige Schmarotzer** (Mikrosporidien), die ihm selbst nichts tun. Spritzten Forscher sie **Siebenpunkten** ein, starben diese. So könnte er eine **biologische Waffe** gegen heimische Arten haben. ⚠ Wie viel das draußen ausmacht, ist nicht geklärt.
    - Frage: Was fanden Forscher im Blut des Asiatischen Marienkäfers?
    - ✔ Schmarotzer, die ihm nicht schaden, heimische Käfer aber töten können · ✘ ein Gift, das Menschen beim Anfassen krank macht · ✘ Zucker, mit dem er Ameisen anlockt

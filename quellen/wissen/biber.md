@@ -33,7 +33,7 @@ Quellen: NABU „Der Biber, ein Multitalent im Ökosystem“ (Lebensraum, Bau un
    - ✔ an weißen Barthaaren und rundem Schwanz · ✘ an einer flachen Kelle · ✘ an roten Federn
 2. Die **Bisamratte** ist viel **kleiner**, ihr Schwanz ist **seitlich platt**.
    - Frage: Welches Tier ist viel kleiner als der Biber?
-   - ✔ die Bisamratte · ✘ der Elch · ✘ der Hirsch
+   - ✔ die Bisamratte · ✘ der große, schwere Elch · ✘ der Hirsch
 3. **Nur beim Biber** ragt oft wenig mehr als Kopf aus dem Wasser, groß und kräftig. Ein **Kellenschlag** auf das Wasser ist sein Warnsignal.
    - Frage: Was bedeutet ein lautes Klatschen am Abend?
    - ✔ der Biber warnt mit der Kelle · ✘ ein Fisch ruft um Hilfe · ✘ ein Frosch singt

@@ -20,7 +20,7 @@ Quellen: ZHAW Wädenswil, Steckbrief Wildrosen „Rosa canina“ (Stacheln hakig
    - ✔ in Hecken, an Waldrändern und Wegrändern · ✘ im dunkelsten Fichtenwald · ✘ auf dem Grund eines Sees
 2. Sie blüht etwa **von Ende Mai bis Juli**. Die Hagebutten reifen ab dem **Spätsommer** und lassen sich etwa **von September bis Dezember** ernten. Viele bleiben bis tief in den Winter am Strauch.
    - Frage: Wann kann man Hagebutten ernten?
-   - ✔ etwa von September bis Dezember · ✘ nur im April · ✘ im Juni, gleich nach der Blüte
+   - ✔ etwa von September bis Dezember · ✘ nur im April · ✘ im Juni, gleich nach der Blüte, wenn sie grün sind
 3. Reife Hagebutten sind **kräftig rot** und geben auf leichten Druck **etwas nach**, sind aber nicht matschig. Harte, orange Früchte sind noch unreif, matschige überreif. Man schneidet sie mit einer **Schere** ab, weil sie fest am Strauch hängen.
    - Frage: Woran erkennst du eine reife Hagebutte?
    - ✔ kräftig rot und gibt auf leichten Druck etwas nach · ✘ grün und steinhart · ✘ braun und matschig
@@ -30,7 +30,7 @@ Quellen: ZHAW Wädenswil „Rosa canina“ (Blüte, Hagebutten bleiben bis Winte
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Das **Pfaffenhütchen** trägt im Herbst auffällige **rosarote Kapseln**, aus denen **orange Samen** heraushängen. Es ist ein Strauch **ohne Stacheln**. Es ist **sehr giftig**, die Anzeichen kommen oft erst nach vielen Stunden.
    - Frage: Welcher giftige Strauch hat rosarote Kapseln mit orangen Samen?
-   - ✔ das Pfaffenhütchen · ✘ die Hundsrose · ✘ der Holunder
+   - ✔ das Pfaffenhütchen · ✘ die Hundsrose · ✘ der Schwarze Holunder
 2. Der **Bittersüße Nachtschatten** ist eine **kletternde** Pflanze mit **violetten Blüten** und **scharlachroten, eiförmigen Beeren**, die in Gruppen hängen. Er wächst gern feucht und klettert auch in Hecken. Er ist **giftig**, vor allem für Kinder.
    - Frage: Welche giftige Pflanze trägt rote Beeren und klettert mit violetten Blüten in Hecken?
    - ✔ der Bittersüße Nachtschatten · ✘ die Hundsrose · ✘ die Walderdbeere

@@ -30,7 +30,7 @@ Quellen: NABU „Vogelporträt Goldammer“ (Lebensraum, Winter, Zuzug); LBV „
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Erlenzeisig** ist auch gelblich, aber **viel kleiner**, mit schwarzer Kappe beim Männchen und gern **hoch in Erlen**.
    - Frage: Winziger gelbgrüner Vogel in der Erle: Wer ist es eher?
-   - ✔ ein Erlenzeisig · ✘ eine Goldammer · ✘ eine Amsel
+   - ✔ ein Erlenzeisig · ✘ eine Goldammer · ✘ eine junge, noch kleine Amsel
 2. Der **Girlitz** ist ebenfalls klein, hat einen **ganz kurzen Schnabel** und **keinen rotbraunen Bürzel**.
    - Frage: Was unterscheidet die Goldammer sicher vom Girlitz?
    - ✔ ihr rotbrauner Bürzel und ihre Größe · ✘ ihre schwarzen Beine · ✘ ihr Gesang nur im Winter
@@ -49,7 +49,7 @@ Quellen: NABU „Vogelporträt Goldammer“ (Verwechslung mit Girlitz und Erlenz
    - ✔ oft zwei- bis dreimal · ✘ nur alle drei Jahre · ✘ genau einmal im März
 3. Im Winter frisst sie **Samen**, zur Brutzeit braucht sie auch **Insekten und Spinnen**. Darum braucht sie beides: **Wildkräuter** und wenig Gift.
    - Frage: Was braucht sie zur Brutzeit zusätzlich zu Samen?
-   - ✔ Insekten und Spinnen · ✘ Fische und Muscheln · ✘ Baumharz und Rinde
+   - ✔ Insekten und Spinnen · ✘ kleine Fische und Muscheln · ✘ Baumharz und Rinde
 
 Quellen: NABU „Vogelporträt Goldammer“ (Nest, Nahrung); Wikipedia „Goldammer“ (Nestlage, zwei bis drei Bruten); LBV „Goldammer“ (frühes Mähen, Pestizide).
 

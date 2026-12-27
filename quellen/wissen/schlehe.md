@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `schlehe`
    - ✔ klein, blauschwarz mit hellem Reif und einem Kern · ✘ groß, rot und glänzend mit vielen Kernen · ✘ gelb und weich wie eine Banane
 3. Dornenstiche sehen harmlos aus, können sich aber **entzünden**. An Dornen können auch **Tetanus-Erreger** sitzen. Darum pflückt man mit **dornenfesten Handschuhen**, entfernt abgebrochene Dornen sofort und achtet auf einen gültigen **Tetanus-Impfschutz** (Auffrischung etwa alle 10 Jahre).
    - Frage: Warum ist bei der Schlehenernte ein gültiger Tetanus-Impfschutz wichtig?
-   - ✔ An Dornen können Tetanus-Erreger sitzen. · ✘ Weil Schlehen selbst ansteckend sind. · ✘ Gar nicht, Dornen sind immer sauber.
+   - ✔ An Dornen können Tetanus-Erreger sitzen. · ✘ Weil Schlehen selbst ansteckend sind. · ✘ Gar nicht, Dornen in der freien Natur sind immer sauber.
 
 Quellen: Universität Bayreuth, Artenkenntnis „Prunus spinosa“; Schutzgemeinschaft Deutscher Wald, Steckbrief „Schwarzdorn“ (über Regierungspräsidium Freiburg); yumda Lexikon „Schlehdorn“ (Früchte knapp kirschgroß, schwarzblau, bereift, Kurztriebe); R+V Infocenter „Dornen-Verletzung“ (Tetanus, dornenfeste Handschuhe); Robert Koch-Institut, STIKO-Empfehlungen (Tetanus-Auffrischung alle 10 Jahre).
 
@@ -33,7 +33,7 @@ Quellen: Liebherr Lebensmittel-Lexikon „Schlehe“ (sonnig, Weg- und Waldränd
    - ✔ Die Schlehe blüht vor den Blättern, der Weißdorn erst danach. · ✘ Der Weißdorn blüht blau. · ✘ Es gibt keinen Unterschied.
 2. Der **Purgier-Kreuzdorn** hat auch Dornen und schwarze Früchte. Seine Früchte sind aber nur **erbsengroß**, **glänzend ohne Reif** und haben **bis zu vier Kerne**. Er wirkt **stark abführend** und ist giftig.
    - Frage: Wie viele Kerne hat eine Schlehe, wie viele der Kreuzdorn?
-   - ✔ die Schlehe einen, der Kreuzdorn bis zu vier · ✘ beide genau einen · ✘ die Schlehe hundert, der Kreuzdorn keinen
+   - ✔ die Schlehe einen, der Kreuzdorn bis zu vier · ✘ beide genau einen · ✘ die Schlehe viele kleine, der Kreuzdorn gar keinen einzigen
 3. Die **Kirschpflaume** blüht ähnlich weiß, oft **ein bis zwei Wochen früher**. Ihre Blüten sitzen an **längeren Stielen**, die der Schlehe fast ohne Stiel. Sie hat **viel weniger Dornen**. Ihre Früchte sind größer, **gelb oder rot** und essbar. Wer Dornen, Reif und einen einzigen Kern prüft, hat sicher eine Schlehe.
    - Frage: Welche drei Merkmale zeigen dir sicher eine Schlehe?
    - ✔ Dornenstrauch, blauschwarze bereifte Frucht, ein Kern · ✘ glatte Zweige, rote Frucht, viele Kerne · ✘ Kletterpflanze, gelbe Frucht, keine Kerne

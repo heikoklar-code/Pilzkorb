@@ -56,7 +56,7 @@ Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; HLNUG Hess
 ## Stufe 5 · Meister · Schützen und Helfen
 1. **Steine im Bach liegen lassen**, besonders von Februar bis Mai. Unter vielen Steinen kleben dann Eier, und das Männchen bewacht sie. Wer einen Stein zum Schauen anhebt, legt ihn **vorsichtig genau so zurück**.
    - Frage: Was tust du, wenn du im Frühling einen Stein im Bach angehoben hast?
-   - ✔ ihn vorsichtig genau so zurücklegen · ✘ ihn ans Ufer werfen · ✘ ihn mit nach Hause nehmen
+   - ✔ ihn vorsichtig genau so zurücklegen · ✘ ihn möglichst weit ans trockene Ufer werfen · ✘ ihn mit nach Hause nehmen
 2. Statt hoher Abstürze baut man heute **raue Rampen** aus vielen Steinen, über die das Wasser flach herabfließt. Auch schwache Schwimmer wie die Groppe kommen dort hinauf. ⚠ Umbauten am Bach brauchen immer eine Genehmigung der Wasserbehörde.
    - Frage: Wie kann man einen Absturz im Bach für die Groppe passierbar machen?
    - ✔ ihn durch eine flache, raue Steinrampe ersetzen · ✘ ihn noch höher bauen · ✘ ein glattes Rohr einbauen

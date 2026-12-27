@@ -17,7 +17,7 @@ Quellen: Wikipedia „Gift-Häubling“ (Hut bis 4 cm, honig- bis gelbbraun, ger
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst von **August bis Oktober**, meist in **Büscheln**, manchmal einzeln.
    - Frage: Wann erscheint der Gift-Häubling vor allem?
-   - ✔ von August bis Oktober · ✘ nur im März · ✘ nur im tiefen Winter
+   - ✔ von August bis Oktober · ✘ nur im März, kurz nach der Schneeschmelze · ✘ nur im tiefen Winter
 2. Er wächst auf **totem Holz**: meist an **Nadelholz**, in tieferen Lagen ebenso oft an **Laubholz**. Darum ist der Name „Nadelholzhäubling“ irreführend.
    - Frage: Wächst er nur an Nadelholz?
    - ✔ Nein, in tieferen Lagen oft auch an Laubholz. · ✘ Ja, nur an Fichten. · ✘ Nein, nur an lebenden Bäumen.
@@ -72,7 +72,7 @@ Quellen: Tox Info Suisse, Merkblatt „Amanita“ 2024 (Latenz, scheinbare Besse
    - ✔ Der giftige Doppelgänger sieht unscheinbar aus und wird leicht verwechselt. · ✘ Sie schmecken immer bitter. · ✘ Sie sind immer geschützt.
 2. **„Kochen macht jeden Pilz sicher.“** Das stimmt nicht: Das Gift dieser Pilze übersteht **Kochen und Trocknen** und wird auch nicht im Magen zerlegt.
    - Frage: Macht Kochen den Gift-Häubling ungefährlich?
-   - ✔ Nein, sein Gift übersteht Kochen und Trocknen. · ✘ Ja, 20 Minuten reichen. · ✘ Ja, mit Essig.
+   - ✔ Nein, sein Gift übersteht Kochen und Trocknen. · ✘ Ja, wenn man ihn mindestens 20 Minuten lang kocht. · ✘ Ja, mit Essig.
 3. Berichte über Vergiftungen gibt es seit **1912**. In Nordamerika kam es mehrfach vor, dass Sammler ihn mit einem anderen kleinen Pilz verwechselten, den sie suchten. Das zeigt: Wer **gezielt** nach einer kleinen braunen Art sucht, ist besonders gefährdet.
    - Frage: Wann ist die Verwechslung besonders gefährlich?
    - ✔ wenn man gezielt nach einer kleinen braunen Art sucht · ✘ nur bei großen Pilzen · ✘ nur im Winter
@@ -85,7 +85,7 @@ Quellen: Wikipedia (engl.) „Galerina marginata“ (Vergiftungsberichte seit 19
    - ✔ Er sieht aus wie viele unscheinbare braune Pilze. · ✘ Er leuchtet im Dunkeln. · ✘ Er wächst nur unter der Erde.
 2. Unter dem Mikroskop sind die Sporen **warzig und runzelig**, etwa **8 bis 10 mal 5 bis 6** tausendstel Millimeter groß. An den Lamellen sitzen zahlreiche **Randzellen** (Cheilozystiden). Solche Merkmale nutzen Fachleute, wenn das Aussehen nicht reicht.
    - Frage: Wozu nutzen Fachleute Sporen und Zellen unter dem Mikroskop?
-   - ✔ zur sicheren Trennung ähnlicher Häublinge · ✘ zur Bestimmung des Alters · ✘ zum Schätzen der Giftmenge
+   - ✔ zur sicheren Trennung ähnlicher Häublinge · ✘ zur Bestimmung des Alters · ✘ um abzuschätzen, wie viel Gift ein Pilz genau enthält
 3. Pilz-Apps geben nur **grobe Hinweise**. Das BfR rät, sie nur mit großer Vorsicht zu nutzen und bei Unsicherheit eine **Pilzberatung** (DGfM-Pilzsachverständige) zu fragen.
    - Frage: Wie nutzt man eine Pilz-App?
    - ✔ nur als grobe Hilfe, bei Zweifel Pilzberatung fragen · ✘ als alleinige Sicherheit · ✘ gar nicht beachten

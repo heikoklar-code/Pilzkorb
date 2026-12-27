@@ -23,7 +23,7 @@ Quellen: NABU „Der Dachs: Schwarz maskierter Regenwurm-Jäger“; Senatsverwal
    - ✔ Er hält Winterruhe und kommt an milden Tagen heraus. · ✘ Er schläft durchgehend bis Mai. · ✘ Er zieht in den Süden.
 3. Die **Jungen** kommen **zwischen Januar und März** im Bau zur Welt, meist zwei, höchstens fünf. Im Frühjahr und Sommer verlassen sie mit der Mutter den Bau. Darum ist ein Bau **vom Winter bis zum Sommer** besonders empfindlich.
    - Frage: Wann kommen junge Dachse zur Welt?
-   - ✔ zwischen Januar und März im Bau · ✘ im Oktober im Laub · ✘ im Juli auf einer Wiese
+   - ✔ zwischen Januar und März im Bau · ✘ im Oktober, draußen im trockenen Laub · ✘ im Juli auf einer Wiese
 
 Quellen: NABU „Der Dachs“ (Baue bis 5 m tief, Junge im Februar oder März, meist zwei, höchstens fünf); Nationalpark Berchtesgaden „Der Dachs“ (Winterruhe, Winterspeck); Gemeinde Silvaplana, Kurzporträt „Dachs“ (Setzzeit Mitte Januar bis Anfang März); Hochschule Luzern, Abschlussarbeit „Die Marder in der Schweiz: Der Dachs“ (mehrere Familiengruppen in einem Bau); SRF „Dachs wird zum Städter“.
 
@@ -46,7 +46,7 @@ Quellen: Senatsverwaltung Berlin „Der Waschbär“; Umweltverwaltung Luxemburg
    - ✔ die Keimlinge ruhen monatelang, bevor sie weiterwachsen · ✘ die Jungen kommen schon zwei Wochen nach der Paarung · ✘ das Männchen brütet die Jungen in einem Nest aus
 2. Dachse leben oft in **Familiengruppen** (Clans) mit einem festen Revier. Mit einer **Duftdrüse unter dem Schwanz** „**stempeln**“ sie Grenzen, Gegenstände beim Bau und sich gegenseitig. So erkennen sie, wer dazugehört.
    - Frage: Womit markiert der Dachs sein Revier?
-   - ✔ mit Duft aus einer Drüse unter dem Schwanz · ✘ mit lautem Rufen auf hohen Bäumen · ✘ mit Kratzspuren in frischem Schnee
+   - ✔ mit Duft aus einer Drüse unter dem Schwanz · ✘ mit lautem Rufen auf hohen Bäumen · ✘ mit tiefen Kratzspuren an den Stämmen rund um den Bau
 3. In der **Winterruhe** frisst er kaum oder nichts und lebt vom **Fett**, das er sich im Herbst angefressen hat. Störungen im Winter kosten diese Reserve. Darum im Winter **nicht am Bau graben oder lärmen**.
    - Frage: Warum stört man einen Dachsbau im Winter nicht?
    - ✔ Der Dachs zehrt von seinem Fett und braucht Ruhe. · ✘ Der Dachs schläft sonst nie wieder ein. · ✘ Der Dachs bekommt dann sofort Junge.
@@ -69,7 +69,7 @@ Quellen: SRF Kassensturz „Dachs macht meinen Rasen zum Acker“ (Zaun, kein Pa
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Spruch: „**Schmutzig wie ein Dachs**.“ **Falsch**: Er trägt **Gras, Moos und Laub** in den Kessel, legt es sogar zum **Lüften und Sonnen** hinaus und benutzt **Kotgruben außerhalb**. An diesen frischen Polstern erkennt man einen bewohnten Bau.
    - Frage: Woran erkennst du, dass ein Dachsbau bewohnt ist?
-   - ✔ an frischem Polstergras und Kotgruben in der Nähe · ✘ an verschmutzten Essensresten im Eingang · ✘ an Federn, die an den Zweigen darüber hängen
+   - ✔ an frischem Polstergras und Kotgruben in der Nähe · ✘ an verschmutzten Essensresten im Eingang · ✘ an vielen Federn, die in den Zweigen über dem Eingang hängen
 2. Eine **Lehre aus der Geschichte**: Um die Tollwut zu bekämpfen, wurden bis in die 1970er Jahre **Fuchsbaue begast**. Weil Dachse oft mit drin lebten, starben sehr viele. **Erst danach erholten sie sich.** Heute weiß man: In Erdbauen lebt oft mehr als eine Art.
    - Frage: Warum gingen die Dachse bis in die 1970er stark zurück?
    - ✔ weil Fuchsbaue begast wurden, in denen auch Dachse lebten · ✘ weil es plötzlich keine Regenwürmer mehr gab · ✘ weil alle Dachse in die Städte abgewandert waren

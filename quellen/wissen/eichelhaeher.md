@@ -10,7 +10,7 @@ Kategorie: Vögel · Bild im Spiel: `vogel_eichelhaeher`
    - ✔ Er warnt vor einer Gefahr, zum Beispiel vor dir oder einem Fuchs. · ✘ Er singt sein schönstes Liebeslied. · ✘ Er ruft zum Futter.
 3. Fliegt er davon, leuchtet sein **weißer Bürzel** (Rücken über dem Schwanz) über dem **schwarzen Schwanz**. Auch die weißen und blauen Flecken im Flügel fallen dann auf.
    - Frage: Was leuchtet weiß, wenn ein Eichelhäher wegfliegt?
-   - ✔ der Bürzel über dem schwarzen Schwanz · ✘ der ganze Bauch · ✘ der Schnabel
+   - ✔ der Bürzel über dem schwarzen Schwanz · ✘ der ganze Bauch bis hin zum gelben Schnabel · ✘ der Schnabel
 
 Quellen: NABU „Eichelhäher“ (Vogelporträt, Größe, warnt laut vor Gefahren); waldwissen.net „Der Eichelhäher“ (weißer Bürzel, schwarzer Schwanz, Bartstreif); natur-in-nrw.de „Eichelhäher“; Bezirksamt Friedrichshain-Kreuzberg „Tier des Monats: der Eichelhäher“ (rätschendes „Krschäääh“); Umweltbildungsblatt Haiming (Polizist des Waldes wegen des Warnrufs).
 
@@ -49,7 +49,7 @@ Quellen: Naturschutzbund Österreich „Der Eichelhäher“ (ahmt den Mäusebuss
    - ✔ Er pflanzt kostenlos Eichen und macht den Wald gemischter. · ✘ Er frisst alle Eicheln, damit keine Eichen wachsen. · ✘ Er vertreibt die Rehe aus dem Wald.
 3. Er versteckt nicht nur Eicheln, sondern auch **Bucheckern, Haselnüsse** und andere Baumsamen. Aus den vergessenen Verstecken wachsen auch **Buchen und Haselsträucher**. Der Häher hilft so vielen Baumarten, neue Plätze zu erobern.
    - Frage: Welchen Bäumen hilft der Eichelhäher außer der Eiche?
-   - ✔ auch Buche und Hasel, deren Samen er versteckt · ✘ nur Fichten, deren Zapfen er vergräbt · ✘ keinem, er versteckt nur Eicheln
+   - ✔ auch Buche und Hasel, deren Samen er versteckt · ✘ nur den Fichten, deren Zapfen er im Boden vergräbt · ✘ keinem, er versteckt nur Eicheln
 
 Quellen: waldwissen.net „Markwart, der vorlaute Eichenpflanzer“ (Mischbestände zum Nulltarif, autochthones Saatgut, Hochrechnung Schweden 2006: etwa 166 bis 762 Euro je Häher und Jahr); quellen/wissen/eiche.md; NABU „Eichelhäher“ (Ausbreitung der Eichenwälder; versteckt Eicheln, Bucheckern und andere Baumsamen, aus vergessenen Verstecken wachsen Bäume); quellen/wissen/haselnuss.md.
 

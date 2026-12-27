@@ -88,7 +88,7 @@ Quellen: Slow Food „Erfurt Klinge Watercress“; thueringen-entdecken.de „Br
    - ✔ nur Triebe abschneiden und genug stehen lassen · ✘ die Pflanzen mit allen Wurzeln herausziehen · ✘ den ganzen Bestand bis auf den Grund abräumen
 3. Die Erfurter Kultur verschwand fast, als **Quellen schwächer** wurden und Klingen **zugeschüttet** wurden. Dann baute eine Familie eine Klinge wieder auf. **Quellen schützen** heißt auch Wissen bewahren.
    - Frage: Warum ging der Kresseanbau in Erfurt stark zurück?
-   - ✔ weniger Quellwasser und zugeschüttete Gräben · ✘ ein Gesetz verbot das Essen von Kresse · ✘ Hummeln bestäubten die Pflanzen nicht mehr
+   - ✔ weniger Quellwasser und zugeschüttete Gräben · ✘ ein Gesetz verbot damals allen das Essen von Brunnenkresse · ✘ Hummeln bestäubten die Pflanzen nicht mehr
 
 Quellen: University Hohenheim, Sorteninformation Brunnenkresse (Topfkultur); gartenjournal.net „Brunnenkresse“ (Ernte); Veröffentlichungen Naturkundemuseum Erfurt 26 (Quellschüttung, verfüllte Klingen); thueringen-entdecken.de (Wiederaufbau).
 

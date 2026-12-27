@@ -17,7 +17,7 @@ Quellen: NABU „Zaunkönig“ (Vogelporträt, etwa 10 cm, unter 12 Gramm, Schw�
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er lebt im **dichten Unterholz**: Gestrüpp, Hecken, Wurzeln, Holzhaufen und **Bachufer** in Wald und Garten. Meist ist er **nah am Boden** unterwegs. Er bleibt bei uns das ganze Jahr.
    - Frage: Wo suchst du den Zaunkönig?
-   - ✔ im dichten Gestrüpp nah am Boden · ✘ hoch oben in den Baumkronen · ✘ auf offenen, kahlen Feldern
+   - ✔ im dichten Gestrüpp nah am Boden · ✘ hoch oben in den Kronen alter Bäume · ✘ auf offenen, kahlen Feldern
 2. Das **Männchen** baut gleich mehrere **kugelige Nester** aus Moos, Laub und Halmen mit einem **Eingang an der Seite**, manchmal bis zu zwölf. Das **Weibchen** wählt eines aus und polstert es mit Federn und Moos.
    - Frage: Wer sucht beim Zaunkönig das Nest aus?
    - ✔ das Weibchen, unter mehreren Nestern des Männchens · ✘ das Männchen ganz allein · ✘ der Kuckuck
@@ -46,7 +46,7 @@ Quellen: NABU „Wintergoldhähnchen“ (kleinster Vogel Europas, 5 bis 6 Gramm,
    - ✔ Viele kuscheln sich zusammen in eine Höhle oder einen Nistkasten. · ✘ Er hält Winterschlaf unter der Erde. · ✘ Er fliegt jede Nacht nach Afrika.
 2. Er frisst **Insekten und Spinnen**, auch im Winter. Mit dem dünnen Schnabel holt er sie aus **Ritzen, Laub und vom Rand von Gewässern**. Körner frisst er kaum, darum hilft ihm ein Futterhaus wenig.
    - Frage: Wovon lebt der Zaunkönig im Winter?
-   - ✔ von Insekten und Spinnen aus Ritzen und Laub · ✘ von Sonnenblumenkernen aus dem Futterhaus · ✘ von Fischen
+   - ✔ von Insekten und Spinnen aus Ritzen und Laub · ✘ von Sonnenblumenkernen aus dem Futterhaus · ✘ von kleinen Fischen, die er unter dem Eis hervorholt
 3. In der Brutzeit hat ein gutes Revier mit viel Futter manchmal **mehrere Weibchen** mit Nestern. Darum ist **dichtes, unaufgeräumtes Gestrüpp** so wichtig: Je mehr Verstecke und Insekten, desto mehr Bruten.
    - Frage: Was macht ein Revier für Zaunkönige besonders gut?
    - ✔ viel dichtes Gestrüpp mit Verstecken und Insekten · ✘ kurz gemähter Rasen · ✘ glatte Mauern ohne Ritzen
@@ -59,7 +59,7 @@ Quellen: web.de „Zaunkönige im Winter“ (nach NABU); Wikipedia „Zaunkönig
    - ✔ mit einem Reisig- oder Totholzhaufen in einer ruhigen Ecke · ✘ mit einem Futterhaus voller Körner · ✘ mit einem ganz aufgeräumten Garten
 2. **Dichte, dornige heimische Sträucher** wie Weißdorn und Wildrosen bieten Deckung direkt über dem Boden. Dort ist er vor Katzen und Greifvögeln sicher.
    - Frage: Welche Hecke ist gut für den Zaunkönig?
-   - ✔ eine dichte Hecke aus heimischen, dornigen Sträuchern · ✘ eine lockere Reihe aus Kunststoffpflanzen · ✘ gar keine Hecke
+   - ✔ eine dichte Hecke aus heimischen, dornigen Sträuchern · ✘ eine lockere Reihe aus immergrünen Kunststoffpflanzen am Zaun · ✘ gar keine Hecke
 3. Das **Laub unter den Büschen** und die **Stängel** im Staudenbeet bleiben über Herbst und Winter liegen und stehen. Darin überwintern Insekten, die der Zaunkönig im Winter braucht.
    - Frage: Warum lässt man im Herbst Laub unter den Büschen liegen?
    - ✔ Darin überwintern Insekten, die der Zaunkönig frisst. · ✘ Damit es schneller schimmelt. · ✘ Weil Zaunkönige Laub essen.
@@ -75,7 +75,7 @@ Quellen: PH St. Gallen „Totholzhaufen“; naturadb „Zaunkönig“; NABU „V
    - ✔ Nein, Laub, Stängel und Reisig helfen ihm durch den Winter. · ✘ Ja, er liebt kahle Beete. · ✘ Ja, dann findet er mehr Körner.
 3. Der alte **Holzstapel** am Haus ist ein beliebter Brutplatz. Wer im Frühling und Sommer Holz holt, nimmt es **von einer Seite** und schaut vorher, ob ein Nest darin steckt. Besetzte Nester bleiben in Ruhe, bis die Jungen ausgeflogen sind. Die Sage vom Zaunkönig, der als „König der Vögel“ im Gefieder des Adlers mitflog, erzählen die Brüder Grimm.
    - Frage: Du holst im Mai Holz vom Stapel. Worauf achtest du?
-   - ✔ vorher nach Nestern schauen und Nester in Ruhe lassen · ✘ den ganzen Stapel schnell umwerfen · ✘ ein Nest einfach beiseitelegen
+   - ✔ vorher nach Nestern schauen und Nester in Ruhe lassen · ✘ den ganzen Stapel schnell umwerfen · ✘ ein Nest einfach behutsam nehmen und ein Stück weiter abstellen
 
 Quellen: NABU „Osterfeuer nicht unbedacht entzünden“; LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44; Brüder Grimm „Der Zaunkönig“.
 

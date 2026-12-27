@@ -10,14 +10,14 @@ Kategorie: Pilze · Bild im Spiel: `tintling`
    - ✔ Er zerfließt zu schwarzer, tintenartiger Flüssigkeit. · ✘ Er wird hart wie Holz. · ✘ Er färbt sich leuchtend grün.
 3. Essbar sind nur **junge Pilze mit ganz weißen Lamellen**. Sind die Lamellen schon rosa oder schwarz, bleibt der Pilz stehen.
    - Frage: Welche Schopftintlinge darf man essen?
-   - ✔ nur junge mit ganz weißen Lamellen · ✘ nur alte mit schwarzen Lamellen · ✘ alle, auch die zerfließenden
+   - ✔ nur junge mit ganz weißen Lamellen · ✘ nur alte, deren Lamellen schon schwarz sind · ✘ alle, auch die zerfließenden
 
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (Hut walzenförmig, geschuppt, Lamellen weiß, rosa, schwarz zerfließend, Ring); Wikipedia „Schopf-Tintling“ (Spargelpilz, jung mit weißen Lamellen guter Speisepilz); DGfM „Positivliste der Speisepilze“ (Stand 01.05.2026).
 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst vom **Frühsommer bis in den Spätherbst**, besonders häufig im **September**, oft in **großen Gruppen**.
    - Frage: Wann findet man Schopftintlinge?
-   - ✔ vom Frühsommer bis in den Spätherbst · ✘ nur im Januar bei Schnee · ✘ nur an einem Tag im Mai
+   - ✔ vom Frühsommer bis in den Spätherbst · ✘ nur im Januar, wenn eine dünne Schneedecke liegt · ✘ nur an einem Tag im Mai
 2. Man findet ihn auf **Wiesen, Rasen, in Parks und Gärten, an Waldwegen und Waldrändern**, gern auf **nährstoffreichem, gedüngtem Boden**. Er braucht keinen Baum als Partner.
    - Frage: Wo wächst der Schopftintling am liebsten?
    - ✔ auf nährstoffreichen Wiesen, Rasen und an Wegrändern · ✘ nur hoch oben an Baumstämmen · ✘ nur im Wasser von Teichen
@@ -36,14 +36,14 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (Frühsommer bi
    - ✔ 3 Tage vorher und 3 Tage nachher keinen Alkohol · ✘ Ein Glas Wein zum Essen macht nichts. · ✘ Alkohol macht ihn bekömmlicher.
 3. Der giftige **Spechttintling** hat später **weiße Flocken auf dunkelbraunem Grund**, wie das Gefieder eines Spechts. **Ganz jung ist er weiß** und ähnelt dann dem jungen Schopftintling. Er wächst aber vor allem **im Buchenwald**, nicht auf Wiesen, und riecht oft unangenehm nach **Mottenpulver**.
    - Frage: Du findest einen jungen, weißen „Schopftintling“ im Buchenwald, der nach Mottenpulver riecht. Was kann das sein?
-   - ✔ der giftige Spechttintling, nicht essen · ✘ ein besonders guter Schopftintling · ✘ ein Champignon, der bald rosa wird
+   - ✔ der giftige Spechttintling, nicht essen · ✘ ein besonders guter Schopftintling · ✘ ein Champignon, dessen Lamellen erst später rosa werden
 
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (giftige Doppelgänger Faltentintling, Spechttintling) und „Faltentintling, Grauer Faltentintling“ (aschgrau, längsfaltig, Coprin, Beschwerden mit Alkohol, 3 Tage vorher und nachher kein Alkohol); DGfM „Liste der Giftpilze“ (Spechttintling, Faltentintling: Acetaldehyd-Syndrom); Wikipedia „Specht-Tintling“ (jung weiß und dem Schopf-Tintling ähnlich, Buchenwälder, Geruch nach Mottenpulver).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Das Zerfließen ist **Absicht der Natur**: Die Sporen reifen von **unten nach oben** an den Lamellen. Ist eine Schicht fertig, **verdaut sie sich selbst** und rollt sich auf. So liegen die nächsten Sporen frei. Für dich heißt das: Der Pilz verdirbt **schon nach wenigen Stunden**.
    - Frage: Warum musst du einen Schopftintling sehr schnell verarbeiten?
-   - ✔ weil er schon nach wenigen Stunden schwarz zerfließt · ✘ weil er sonst im Kühlschrank Wurzeln schlägt · ✘ weil er sonst zu süß wird
+   - ✔ weil er schon nach wenigen Stunden schwarz zerfließt · ✘ weil er sonst im Kühlschrank weiterwächst und dabei zäh wie Leder wird · ✘ weil er sonst zu süß wird
 2. Der Schopftintling lebt von **abgestorbenen Pflanzenresten** im Boden und braucht keinen Baum. Darum kann man ihn **züchten**: Im Handel gibt es Pilzbrut, mit der man ihn im Garten oder Rasen ansiedeln kann.
    - Frage: Warum kann man den Schopftintling im Garten züchten?
    - ✔ weil er keinen Baumpartner braucht, sondern von Pflanzenresten lebt · ✘ weil er nur in Blumentöpfen wächst · ✘ Man kann ihn gar nicht züchten.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Schopf-Tintling“ (Autolyse zur Sporenverbreitung, kultiv
    - ✔ gut durch, mindestens etwa 15 Minuten · ✘ gar nicht, roh sind sie am besten · ✘ nur zehn Sekunden
 3. Beim Putzen schaut man ins **Fleisch**: Jung ist es weiß, später wird es **rötlich** und zerfließt schwarz. Ist es schon rötlich oder dunkel, ist der Pilz zu alt und kommt auf den Kompost, nicht in die Pfanne.
    - Frage: Ein Schopftintling ist innen schon dunkel geworden. Was tust du?
-   - ✔ nicht mehr essen, ab auf den Kompost · ✘ besonders lange braten · ✘ mit viel Salz essen
+   - ✔ nicht mehr essen, ab auf den Kompost · ✘ besonders lange und scharf in der Pfanne braten · ✘ mit viel Salz essen
 
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Schopftintling“ (rasch zubereiten, nicht lagerfähig; Fleisch weiß, später rötend, im Alter schwarz zerfließend); Wikipedia „Schopf-Tintling“ (nur junge mit weißen Lamellen essbar, zarte Konsistenz, mildes Aroma, schnell verzehren); Bundeszentrum für Ernährung „Wildpilze“ und BfR (Wildpilze gut durchgaren). ⚠ Die Küchentipps zu Suppen und Rührei sind Erfahrungswerte, keine Quellenangabe.
 
@@ -82,7 +82,7 @@ Quellen: DGfM „Liste der Giftpilze“ und „Liste der Pilze mit uneinheitlich
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Schopftintling ist ein **Fänger**: Sein Pilzgeflecht im Boden bildet kleine **Fangorgane mit Dornen**, die ein Gift ausscheiden und **Fadenwürmer (Nematoden)** lähmen. Danach wachsen Pilzfäden in die Würmer und verdauen sie **innerhalb weniger Tage**. So bekommt er zusätzlich Stickstoff, den er auf nährstoffarmen Böden gut brauchen kann.
    - Frage: Was fängt das Pilzgeflecht des Schopftintlings?
-   - ✔ Fadenwürmer im Boden · ✘ Bienen · ✘ kleine Fische
+   - ✔ Fadenwürmer im Boden · ✘ Honigbienen und Hummeln · ✘ kleine Fische
 2. Er ist ein enger **Verwandter der Champignons** (Familie der Champignonverwandten). Früher stellte man **alle Tintlinge** in eine Gattung. DNA-Untersuchungen zeigten, dass viele gar nicht verwandt sind, und teilten sie auf. In der Gattung **Coprinus** blieben nur **drei** Arten, darunter der Schopftintling. Der **Graue Faltentintling** wurde in eine andere Gattung verschoben.
    - Frage: Was zeigten die DNA-Untersuchungen bei den Tintlingen?
    - ✔ Viele Tintlinge sind nicht eng verwandt und wurden aufgeteilt. · ✘ Alle Tintlinge sind Zwillinge. · ✘ Sie sind mit den Röhrlingen verwandt.

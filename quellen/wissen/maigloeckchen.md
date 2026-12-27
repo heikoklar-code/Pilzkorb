@@ -23,7 +23,7 @@ Quellen: BfR-Giftgarten „Maiglöckchen“; aponet.de „Maiglöckchen“; NABU
    - ✔ im Frühling, wenn beide gleichzeitig austreiben · ✘ im Winter unter dem Schnee · ✘ nie, sie wachsen nie zusammen
 3. Ab **Juli** reifen **leuchtend rote Beeren**. Sie locken kleine Kinder an. Schon mehrere Beeren können Übelkeit und Erbrechen auslösen.
    - Frage: Warum sind Maiglöckchen im Sommer für Kinder gefährlich?
-   - ✔ wegen der leuchtend roten, giftigen Beeren · ✘ weil die Blätter dann stechen · ✘ weil sie dann nach Erdbeeren riechen
+   - ✔ wegen der leuchtend roten, giftigen Beeren · ✘ weil die Blätter dann wie Brennnesseln zu stechen beginnen · ✘ weil sie dann nach Erdbeeren riechen
 
 Quellen: BfR-Giftgarten „Maiglöckchen“ (Blüte Mai bis Juni, rote Beeren ab Juli); aponet.de „Maiglöckchen“ (Wälder und Gebüsche); t-online (waagerechte Wurzeln statt Zwiebel); BfR „Verwechslungsgefahr bei Bärlauch“.
 
@@ -62,7 +62,7 @@ Quellen: BfR-Giftgarten „Maiglöckchen“; DocCheck Flexikon „Maiglöckchen�
    - ✔ Nein, das entscheidet nur der Arzt. · ✘ Ja, immer mit viel Salzwasser. · ✘ Ja, mit dem Finger im Hals.
 3. Beim Giftnotruf fragt man nach dem **Alter**, der **Menge**, der **Zeit** seit dem Essen und den Beschwerden. Darum die Pflanze oder ein **Foto** davon bereithalten.
    - Frage: Was hältst du beim Anruf beim Giftnotruf bereit?
-   - ✔ die Pflanze oder ein Foto davon · ✘ ein Kochbuch · ✘ gar nichts
+   - ✔ die Pflanze oder ein Foto davon · ✘ ein Kochbuch mit einem Foto vom Bärlauchgericht · ✘ gar nichts
 
 Quellen: BfR-Giftgarten „Maiglöckchen“ (Erste Hilfe); Informationszentrale gegen Vergiftungen (kein Erbrechen auslösen, über gartenjournal.net); Apotheken Umschau „Vorsicht: Giftige Pflanzen aus dem Garten“ (Fragen beim Giftnotruf, Foto).
 

@@ -17,7 +17,7 @@ Quellen: LWF Bayern „Trauben- oder Stieleiche – wer ist wer?“; Ökotest �
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die **Stieleiche** wächst gern auf **feuchteren** Böden, zum Beispiel in Auen. Die **Traubeneiche** steht eher auf **trockeneren** Hängen.
    - Frage: Wo wächst die Stieleiche gern?
-   - ✔ auf feuchteren Böden · ✘ nur im Hochgebirge · ✘ im Wasser
+   - ✔ auf feuchteren Böden · ✘ nur im Hochgebirge auf Fels · ✘ im Wasser
 2. Die Eicheln reifen im **Herbst, September und Oktober**. Nicht jedes Jahr gibt es gleich viele: In manchen Jahren tragen die Eichen sehr viel, das heißt **Mastjahr**.
    - Frage: Was ist ein Mastjahr?
    - ✔ ein Jahr, in dem Bäume besonders viele Früchte tragen · ✘ ein Jahr ohne Regen · ✘ ein Jahr, in dem Bäume gefällt werden
@@ -59,7 +59,7 @@ Quellen: waldwissen.net „In und an der Eiche“, „Eichenschäden“ (Ursache
    - ✔ Das Wasser bleibt klar und sie sind nicht mehr bitter · ✘ Die Eicheln sind außen schwarz geworden · ✘ Das Wasser ist dunkelbraun und riecht kräftig
 2. **Eichen-Brennholz** trocknet langsam. Gespalten braucht es **mindestens zwei bis drei Jahre**, bis die Restfeuchte unter **20 %** liegt. Vorher qualmt und glimmt es nur und verrußt den Kamin.
    - Frage: Wann ist Eichenholz reif für den Ofen?
-   - ✔ nach zwei bis drei Jahren Trocknen · ✘ gleich nach dem Spalten im Herbst · ✘ nach ein paar Wochen in der Sonne
+   - ✔ nach zwei bis drei Jahren Trocknen · ✘ gleich nach dem Spalten noch im Herbst · ✘ nach ein paar Wochen in der Sonne
 3. Eichenholz neigt beim Trocknen zum **Reißen und Verziehen**. Bohlen trocknet man darum **sehr langsam** und schattig. Die **Stirnseiten**, also die Schnittflächen an den Enden, streicht man ein, weil dort das Wasser am schnellsten entweicht.
    - Frage: Wie verhinderst du Risse an frischen Eichenbohlen?
    - ✔ Enden einstreichen und langsam im Schatten trocknen · ✘ in die pralle Sonne legen und oft wenden · ✘ gleich neben dem heißen Ofen stapeln

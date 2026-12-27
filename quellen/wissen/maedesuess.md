@@ -10,7 +10,7 @@ Kategorie: Kräuter · Bild im Spiel: `maedesuess` · Duftet süß. Vorsicht bei
    - ✔ Zwischen großen Blättchen sitzen ganz kleine. · ✘ Jedes Blatt ist rund wie eine Münze. · ✘ Die Blätter sind schmal wie Grashalme.
 3. Mädesüß enthält Stoffe, die mit **Aspirin** verwandt sind (Salicylate). Wer Aspirin **nicht verträgt**, isst und trinkt nichts davon.
    - Frage: Wer sollte Mädesüß meiden?
-   - ✔ Menschen, die Aspirin nicht vertragen · ✘ Menschen mit roten Haaren · ✘ alle, die gern barfuß laufen
+   - ✔ Menschen, die Aspirin nicht vertragen · ✘ Menschen mit roten Haaren und sehr heller Haut · ✘ alle, die gern barfuß laufen
 
 Quellen: LfL Bayern „Essbare Wildkräuter: Mädesüß“ (Höhe, gefiederte Blätter mit kleinen Zwischenblättchen, weißfilzige Unterseite, Salicylsäure darin entdeckt); Warnhinweis zu Salicylaten nach Kommission E und Apotheken-Quellen aus der Websuche.
 
@@ -59,7 +59,7 @@ Quellen: naturadb.de „Filipendula ulmaria“ (Wildbienen, Raupen, Nüsschen bl
    - ✔ Blüten für den Sirup, nur junge Blätter für den Salat · ✘ Wurzeln für den Sirup, alte Blätter für den Salat · ✘ dürre Stängel für den Sirup, Früchte für den Salat
 2. Ein Teil des Geruchs entsteht **erst beim Zerreiben oder Befeuchten**: Dann wird ein **Abkömmling der Salicylsäure** frei, der in der heilen Pflanze kaum vorhanden ist. Darum beim Bestimmen ein Blatt zerreiben und riechen.
    - Frage: Wann wird der arzneiartige Duftstoff richtig frei?
-   - ✔ wenn man die Pflanze zerreibt oder befeuchtet · ✘ nur wenn man die Pflanze tiefgefriert · ✘ nur nachts bei Vollmond
+   - ✔ wenn man die Pflanze zerreibt oder befeuchtet · ✘ nur wenn man die ganze Pflanze vorher tiefgefriert · ✘ nur nachts bei Vollmond
 3. Pflücke an einem **trockenen Tag** nur einzelne Blütenstände, schüttle **Insekten** vorsichtig ab und lass Teile mit **orangen Rostflecken** weg. Wie man die Blüten verarbeitet, erfährst du im **Kochbuch**.
    - Frage: Wie erntest du Mädesüßblüten?
    - ✔ wenige gesunde Blütenstände an einem trockenen Tag · ✘ alle Pflanzen samt Wurzel nach dem Regen · ✘ nur die Stiele mit den orangen Schwellungen

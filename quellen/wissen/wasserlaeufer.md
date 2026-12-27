@@ -30,7 +30,7 @@ Quellen: Gusenleitner, „Tier des Monats: Wasserläufer“ 2006; Spektrum, Lexi
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Rückenschwimmer** hängt **mit dem Bauch nach oben unter** der Oberfläche. Er kann **schmerzhaft stechen**, also nicht in die Hand nehmen.
    - Frage: Welches Wassertier schwimmt rücklings unter der Oberfläche und kann stechen?
-   - ✔ der Rückenschwimmer · ✘ der Wasserläufer · ✘ die Teichmuschel
+   - ✔ der Rückenschwimmer · ✘ der Wasserläufer auf der Oberfläche · ✘ die Teichmuschel
 2. Winzige „**Mini-Wasserläufer**“ sind oft die **Jungtiere**. Sie laufen schon auf dem Wasser, häuten sich fünfmal und haben **kein Puppenstadium**.
    - Frage: Was sind sehr kleine, flügellose Wasserläufer meist?
    - ✔ Jungtiere, die sich noch häuten · ✘ Puppen kurz vor dem Schlüpfen · ✘ ausgewachsene Wasserspinnen
@@ -49,7 +49,7 @@ Quellen: Bodensee-Stiftung, Steckbrief „Wanzen“ (Rückenschwimmer); Gusenlei
    - ✔ an den Wellen, die er mit den Beinen spürt · ✘ am Geruch in der Luft · ✘ an einem Ruf der Beute
 3. Wellen sind auch seine **Sprache**: Männchen halten damit Rivalen fern und werben um Weibchen.
    - Frage: Wozu erzeugen Wasserläufer selbst kleine Wellen?
-   - ✔ zum Vertreiben von Rivalen und zum Werben · ✘ um das Wasser zu reinigen · ✘ um Vögel zu vertreiben
+   - ✔ zum Vertreiben von Rivalen und zum Werben · ✘ um das Wasser rund um sich herum zu reinigen · ✘ um Vögel zu vertreiben
 
 Quellen: Spektrum, Lexikon der Biologie „Wasserläufer“; UW-Milwaukee Field Station „Water Strider Revisited“ (Wellensignale).
 

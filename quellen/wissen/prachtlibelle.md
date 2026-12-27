@@ -62,7 +62,7 @@ Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Temperatur, Sauerstoff, Sapr
    - ✔ abschnittsweise mähen und nur teilweise auslichten · ✘ alle Bäume und Kräuter auf einmal entfernen · ✘ das Kraut mit Unkrautgift absprühen
 3. **Wasserpflanzen** sind die Kinderstube: Die etwa **1 mm** großen Eier stecken in ihren Stängeln. Wer sie ausreißt oder im Bach auf ihnen herumtrampelt, vernichtet den Nachwuchs.
    - Frage: Wo stecken die Eier der Prachtlibelle?
-   - ✔ in den Stängeln von Wasserpflanzen · ✘ lose im Sand am Grund des Bachs · ✘ in der Rinde alter Uferbäume
+   - ✔ in den Stängeln von Wasserpflanzen · ✘ lose im Sand ganz unten am Grund des Bachs · ✘ in der Rinde alter Uferbäume
 
 Quellen: Wikipedia „Blauflügel-Prachtlibelle“ (Schutzmaßnahmen, Eiablage, Eigröße); Wasserhaushaltsgesetz § 38 (Gewässerrandstreifen); NLWKN Niedersachsen, Vollzugshinweise „Blauflügel-Prachtlibelle“
 

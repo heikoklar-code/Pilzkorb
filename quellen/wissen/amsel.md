@@ -43,7 +43,7 @@ Quellen: NABU „Drosseln im Vergleich“ und „Gartenvögel im Vergleich“; W
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Amsel hat **zwei verschiedene Warnungen**. Ein scharfes, schnelles **„tix, tix“** ruft andere Vögel herbei, um zum Beispiel eine **Katze oder Elster** gemeinsam zu bedrängen. Ein hohes, dünnes **„ssiih“** warnt meist vor Gefahr **aus der Luft**.
    - Frage: Eine Amsel ruft hoch und dünn „ssiih“. Wo ist die Gefahr meist?
-   - ✔ in der Luft, zum Beispiel ein Greifvogel · ✘ im Boden, zum Beispiel ein Maulwurf · ✘ im Wasser, zum Beispiel ein Hecht
+   - ✔ in der Luft, zum Beispiel ein Greifvogel · ✘ am Boden, zum Beispiel ein Maulwurf, der unter ihr gräbt · ✘ im Wasser, zum Beispiel ein Hecht
 2. Ihr Gesang ist **teils angeboren, teils gelernt**. Viele Teile übernimmt ein junges Männchen vom **Vater und von Nachbarn**, manches ahmt es von anderen Vögeln nach. Darum singt nicht jede Amsel gleich.
    - Frage: Warum klingt nicht jede Amsel gleich?
    - ✔ Sie lernt Teile des Liedes von anderen und ahmt nach. · ✘ Ihr Lied ist bei allen starr angeboren. · ✘ Nur die Weibchen erfinden neue Lieder.
@@ -62,7 +62,7 @@ Quellen: Austria-Forum „Amsel“ (Rufe „tix“ und „ssiih“, gemeinsames 
    - ✔ aus der Ferne beobachten, es ist oft ein Sonnenbad · ✘ sofort fangen und in eine Kiste setzen · ✘ ihr Wasser in den Schnabel träufeln
 3. **Hecken und liegen gelassenes Laub** helfen ihr: In der Hecke brütet sie, unter dem Laub findet sie Würmer und Insekten. Wer eine **Katze** hat, lässt sie in der Zeit der Jungvögel besonders **morgens im Haus**.
    - Frage: Was hilft Amseln in der Brutzeit am meisten?
-   - ✔ Hecken, Laub und die Katze morgens im Haus · ✘ kurzer Rasen ohne Büsche und viel Kies · ✘ ein Glöckchen an jedem Strauch im Garten
+   - ✔ Hecken, Laub und die Katze morgens im Haus · ✘ ganz kurz gemähter Rasen ohne Büsche und viel heller Kies · ✘ ein Glöckchen an jedem Strauch im Garten
 
 Quellen: NABU „Vögel füttern“; LBV (lbv.de); Austria-Forum „Amsel“ (Sonnenbad mit gespreiztem Schwanz und ausgebreiteten Flügeln).
 

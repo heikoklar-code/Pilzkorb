@@ -30,7 +30,7 @@ Quellen: gartenjournal.net „Walderdbeeren Standort“; Universität Bayreuth, 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Indische Scheinerdbeere** sieht ähnlich aus, blüht aber **gelb**. Ihre Früchte **zeigen nach oben** und sind von großen, nach vorne stehenden Kelchblättern umgeben.
    - Frage: Woran erkennst du die Scheinerdbeere?
-   - ✔ gelbe Blüten und Früchte, die nach oben zeigen · ✘ weiße Blüten und hängende Früchte · ✘ blaue Früchte
+   - ✔ gelbe Blüten und Früchte, die nach oben zeigen · ✘ weiße Blüten und kleine Früchte, die nach unten hängen · ✘ blaue Früchte
 2. Die Scheinerdbeere schmeckt **fade bis bitter**. Sie ist **nicht giftig**, wirkt in größeren Mengen aber abführend.
    - Frage: Ist die Scheinerdbeere giftig?
    - ✔ Nein, aber sie schmeckt fade und wirkt in Mengen abführend. · ✘ Ja, tödlich. · ✘ Sie ist besonders süß.

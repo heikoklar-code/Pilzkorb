@@ -59,7 +59,7 @@ Quellen: LWF Aktuell 147 „Traubenholunder“; waldwissen.net „Der Traubenhol
    - ✔ alle Kerne entfernen und gut erhitzen · ✘ die Kerne mahlen und mitkochen · ✘ die Beeren roh pressen
 2. Gegenüber dem Schwarzen Holunder hat er viel **weniger Zucker** (etwa 6 statt 17 Prozent) und viel **mehr Fett** (etwa 23 statt 3 Prozent). Ein gleichwertiger **Ersatz** ist er also nicht.
    - Frage: Wie unterscheiden sich die Früchte von denen des Schwarzen Holunders?
-   - ✔ viel weniger Zucker, viel mehr Fett · ✘ viel mehr Zucker, gar kein Fett · ✘ genau gleich in Zucker und Fett
+   - ✔ viel weniger Zucker, viel mehr Fett · ✘ viel mehr Zucker und dafür gar kein Fett darin · ✘ genau gleich in Zucker und Fett
 3. Waldbesitzer **nutzen ihn als Helfer**: Nach einem Sturm muss man ihn nicht roden. Er bereitet den Boden für den **nächsten Wald** vor.
    - Frage: Was tut ein kluger Waldbesitzer mit ihm nach einem Sturm?
    - ✔ ihn als Helfer für den neuen Wald stehen lassen · ✘ ihn sofort restlos ausreißen · ✘ ihn mit Kalk kräftig düngen

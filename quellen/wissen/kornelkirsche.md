@@ -36,7 +36,7 @@ Quellen: Wikipedia „Kornelkirsche“ (wärmeliebend, kalkhaltige Böden, Waldr
    - ✔ Kornelkirsche: gelbe Blüten und längliche Früchte, Seidelbast: rosa Blüten und runde Beeren · ✘ Beide blühen gelb, man kann sie nicht unterscheiden. · ✘ Der Seidelbast ist ein großer Baum mit Kirschen.
 3. Die **Rote Heckenkirsche** hat glasig rote Beeren, die immer **zu zweit verwachsen** an einem Stiel sitzen. Sie ist giftig. Darum prüft man am Waldrand **jede rote Frucht einzeln** und isst nur, was man **sicher** kennt.
    - Frage: Rote Beeren hängen immer zu zweit verwachsen an einem Stiel. Was ist das?
-   - ✔ die giftige Rote Heckenkirsche · ✘ eine unreife Kornelkirsche · ✘ eine Hagebutte
+   - ✔ die giftige Rote Heckenkirsche · ✘ eine unreife Kornelkirsche, die noch nachreift · ✘ eine Hagebutte
 
 Quellen: Wikipedia „Kornelkirsche“ (Verwechslung mit Rotem Hartriegel) und „Roter Hartriegel“; gartenjournal.net „Roter Hartriegel giftig“ (roh ungenießbar, Magen-Darm-Beschwerden; Quellen uneins, ob schwach giftig); BfR, Broschüre „Risiko Pflanze“ (2005: Seidelbast +++, Heckenkirsche +, Beeren paarweise zusammengewachsen); Wikipedia „Echter Seidelbast“.
 
@@ -49,7 +49,7 @@ Quellen: Wikipedia „Kornelkirsche“ (Verwechslung mit Rotem Hartriegel) und �
    - ✔ eine zweite Sorte oder Wildpflanze in die Nähe pflanzen · ✘ den Strauch jedes Jahr bis zum Boden kürzen · ✘ die Blüten im Februar mit Tüchern abdecken
 3. Die Früchte ernähren **Vögel** wie **Kernbeißer, Gimpel, Kleiber und Eichelhäher**, dazu **Haselmaus und Siebenschläfer**. Manche davon knacken die harten Kerne. Ein Teil der Ernte am Boden ist also kein Verlust.
    - Frage: Welche Gäste fressen Kornelkirschen?
-   - ✔ Vögel wie der Kernbeißer und die Haselmaus · ✘ nur Fische und Frösche am nahen Bach · ✘ kein Tier, weil die Früchte giftig sind
+   - ✔ Vögel wie der Kernbeißer und die Haselmaus · ✘ nur Fische und Frösche am nahen Bach · ✘ gar keine Tiere, weil die reifen Früchte sehr giftig sind
 
 Quellen: Wikipedia „Kornelkirsche“ (Blüte, Hüllblätter, Nektar und Pollen, Befruchtersorte, Tiere als Fruchtfresser); Universität Potsdam, Botanischer Garten „Pflanze des Monats: Cornus mas“.
 
@@ -85,7 +85,7 @@ Quellen: Wikipedia „Kornelkirsche“ (unreife Früchte wie Oliven eingelegt; K
    - ✔ Bei der Kornelkirsche treten nur die Hauptadern deutlich hervor · ✘ Die Kornelkirsche hat Blätter mit spitzen Stacheln · ✘ Der Hartriegel hat gar keine Blattadern
 2. Sträucher werden etwa **100 Jahre** alt, in Sachsen-Anhalt gibt es einen auf etwa **250 Jahre** geschätzten. Die Samen brauchen **ein bis zwei Winter**, bis sie keimen. Ein alter wilder Strauch ist darum nicht schnell ersetzt: **nicht ausgraben**, sondern stehen lassen.
    - Frage: Warum ersetzt sich ein alter Kornelkirschenstrauch nur langsam?
-   - ✔ Die Samen keimen erst nach ein bis zwei Wintern · ✘ Er wird höchstens zehn Jahre alt · ✘ Seine Samen keimen nur im heißen Wüstensand
+   - ✔ Die Samen keimen erst nach ein bis zwei Wintern · ✘ Er wird höchstens zehn Jahre alt · ✘ Seine Samen keimen nur in heißem Wüstensand bei großer Trockenheit
 3. Ob die Kornelkirsche in Deutschland **ursprünglich wild** ist oder von den **Römern** mitgebracht wurde, ist unter Fachleuten umstritten. In **Nordrhein-Westfalen** steht sie auf der Roten Liste, wild wächst sie dort nur an wenigen Stellen wie der Eifel.
    - Frage: Was ist über die Herkunft der Kornelkirsche bei uns bekannt?
    - ✔ Es ist umstritten, ob sie ursprünglich wild war · ✘ Sie kam erst im 20. Jahrhundert aus Amerika · ✘ Sie wuchs sicher überall in jedem Wald

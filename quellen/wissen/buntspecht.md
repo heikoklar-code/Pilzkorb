@@ -62,7 +62,7 @@ Quellen: LBV „Wer klopft denn da?“ (Zunge 4 cm, Höhlenbau zwei bis drei Woc
    - ✔ warten, bis sie leer ist, dann reparieren · ✘ sofort zuspachteln · ✘ den Specht fangen
 3. Zum Vergrämen helfen am ehesten **bewegliche Dinge** wie Girlanden oder Windspiele. **Attrappen** wie Plastik-Eulen wirken oft nur kurz, weil die Vögel sich daran gewöhnen.
    - Frage: Warum hilft eine Plastik-Eule oft nicht lange gegen Spechte?
-   - ✔ weil die Spechte sich daran gewöhnen · ✘ weil Spechte Eulen mögen · ✘ weil sie zu klein ist
+   - ✔ weil die Spechte sich daran gewöhnen · ✘ weil Spechte Eulen mögen und ihre Nähe suchen · ✘ weil sie zu klein ist
    
 Quellen: LBV „Buntspecht-Broschüre“ (Schutz der Niststätten an Gebäuden); test.de „Fassadendämmung: Wie Sie Specht-Löcher am Gebäude verhindern“ (Feuchtigkeit, Reparatur nach Entfernen des Nistmaterials); BirdLife Österreich „Spechtschäden an Gebäuden“ (Girlanden, Windspiele, Gewöhnung an Attrappen); Utopia „Specht hackt an der Hauswand: Was tun?“.
 

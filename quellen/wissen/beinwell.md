@@ -10,7 +10,7 @@ Kategorie: Kräuter · Bild im Spiel: `beinwell`
    - ✔ hängende Glöckchen in eingerollten Büscheln · ✘ aufrechte gelbe Sterne in flachen Dolden · ✘ große weiße Teller, einzeln an jedem Stiel
 3. Beinwell enthält **Pyrrolizidinalkaloide**. Diese Stoffe können die **Leber schädigen**. Er ist deshalb **kein Gemüse** für den Teller.
    - Frage: Warum gehört Beinwell nicht auf den Speiseplan?
-   - ✔ seine Alkaloide können die Leber schädigen · ✘ seine Borsten lösen immer Fieber aus · ✘ er schmeckt erst nach dem ersten Frost
+   - ✔ seine Alkaloide können die Leber schädigen · ✘ seine Borsten lösen beim Essen immer hohes Fieber aus · ✘ er schmeckt erst nach dem ersten Frost
 
 Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Merkmale, Blüte); gartenjournal.net „Beinwell Verwechslung“ (Blätter laufen herab); BfR „Fragen und Antworten zu Pyrrolizidinalkaloiden in Lebensmitteln“ (Leberschäden, Raublattgewächse).
 

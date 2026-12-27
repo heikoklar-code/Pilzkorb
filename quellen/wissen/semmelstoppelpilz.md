@@ -46,7 +46,7 @@ Quellen: Wikipedia „Hydnum repandum“ (Hydnum rufescens kleiner, tiefer orang
    - ✔ Er braucht lebende Waldbäume als Partner. · ✘ Er braucht dafür salziges Wasser. · ✘ Er wächst nur bei Vollmond.
 2. Er speichert viel **radioaktives Cäsium**. In Messungen von 2024 und 2025 lagen die Werte meist bei **200 bis 1300 Becquerel pro Kilo**, der Steinpilz bei 30 bis 210. Im Handel wären höchstens 600 erlaubt. ⚠ Die Gegend macht viel aus.
    - Frage: Wie steht der Semmelstoppelpilz beim Cäsium im Vergleich zum Steinpilz da?
-   - ✔ meist deutlich höher belastet · ✘ immer völlig unbelastet · ✘ viel niedriger belastet
+   - ✔ meist deutlich höher belastet · ✘ immer völlig unbelastet · ✘ deutlich niedriger belastet als dieser
 3. Für selbst gesammelte Pilze gilt **kein Grenzwert**. Das Bundesamt für Strahlenschutz rät: nicht mehr als etwa **250 g Wildpilze pro Woche**. Wer in belasteten Gegenden sammelt, wählt lieber öfter schwach belastete Arten.
    - Frage: Gilt für selbst gesammelte Pilze ein Grenzwert wie im Handel?
    - ✔ Nein, man muss selbst auf die Menge achten. · ✘ Ja, der Förster prüft jeden Korb. · ✘ Ja, deshalb sind sie nie belastet.

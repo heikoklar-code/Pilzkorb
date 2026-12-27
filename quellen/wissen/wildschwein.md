@@ -17,7 +17,7 @@ Quellen: Berlin, Senatsverwaltung „Das Wildschwein“; Kanton Wallis „Infobl
 ## Stufe 2 · Lehrling · Wo und wann
 1. Wildschweine sind vor allem **in der Dämmerung und nachts** unterwegs. Tagsüber ruhen sie in dichten Gebüschen und jungen Wäldern.
    - Frage: Wann sind Wildschweine meist unterwegs?
-   - ✔ in der Dämmerung und nachts · ✘ nur mittags in der Sonne · ✘ nie, sie schlafen immer
+   - ✔ in der Dämmerung und nachts · ✘ nur mittags, wenn die Sonne hoch steht · ✘ nie, sie schlafen immer
 2. Die meisten Frischlinge kommen **von März bis Mai** zur Welt. In dieser Zeit verteidigt die Bache ihre Jungen besonders. Darum gehören **Hunde im Wald immer an die Leine**.
    - Frage: Warum ist im Frühling besondere Vorsicht bei Wildschweinen nötig?
    - ✔ Die Bachen haben Frischlinge und verteidigen sie. · ✘ Dann sind Wildschweine besonders müde. · ✘ Im Frühling gibt es keine Wildschweine.
@@ -59,7 +59,7 @@ Quellen: waldwissen.net „Wildschweinproblem“.
    - ✔ Nein, das tötet Trichinenlarven nicht sicher · ✘ Ja, Rauch tötet alle Würmer · ✘ Ja, wenn vorher kräftig gesalzen wird
 2. Vor allem in **Leber** kann das **Hepatitis-E-Virus** stecken. **Einfrieren tötet es nicht**, kurzes Erhitzen oder Mikrowelle reichen nicht. Leber **vollständig durchgaren**.
    - Frage: Was schützt vor Hepatitis E aus Wildschweinleber?
-   - ✔ vollständig durchkochen oder durchbraten · ✘ vorher eine Woche einfrieren · ✘ kurz in der Mikrowelle erwärmen
+   - ✔ vollständig durchkochen oder durchbraten · ✘ vorher eine Woche einfrieren · ✘ kurz in der Mikrowelle einmal richtig heiß werden lassen
 3. **Hunden nie rohes Wildschwein** geben, auch keine Innereien. Es kann das Virus der **Aujeszkyschen Krankheit** (Pseudowut) tragen. Bei Hunden führt sie mit starkem Juckreiz in Stunden bis Tagen zum **Tod**.
    - Frage: Warum bekommt dein Hund kein rohes Wildschweinfleisch?
    - ✔ es kann eine für Hunde tödliche Viruskrankheit tragen · ✘ es ist für Hunde zu fett · ✘ Hunde werden davon nur scheu
@@ -69,7 +69,7 @@ Quellen: LGL Bayern „Trichinellose“ und „Aujeszkysche Krankheit“; BfR �
 ## Stufe 6 · Altmeister · Überliefertes
 1. „Wildschweine greifen einfach so an“ stimmt nicht. Gefährlich wird es fast nur, wenn ein Tier **keinen Fluchtweg** hat, verletzt ist oder eine **Bache ihre Frischlinge** verteidigt. **Schnaufen und Blasen** ist eine Warnung: ruhig zurückziehen.
    - Frage: Ein Wildschwein schnauft und bläst. Was tust du?
-   - ✔ ruhig zurückgehen und ihm Platz lassen · ✘ klatschend darauf zugehen · ✘ schnell daran vorbeirennen
+   - ✔ ruhig zurückgehen und ihm Platz lassen · ✘ laut klatschend und rufend darauf zugehen · ✘ schnell daran vorbeirennen
 2. Alte Gewohnheit: im Winter füttern, um zu helfen. **Füttern ist verboten** (in Berlin bis zu 5.000 Euro Bußgeld). Gefütterte Tiere **verlieren die Scheu**, und zusätzliches Futter lässt den Bestand wachsen.
    - Frage: Warum hilft Winterfüttern nicht?
    - ✔ die Tiere verlieren die Scheu und vermehren sich stärker · ✘ die Tiere verlernen das Laufen · ✘ die Tiere wandern dann alle in den Wald zurück
@@ -85,7 +85,7 @@ Quellen: Berlin, Senatsverwaltung „Das Wildschwein“ und „Vermeidung von Wi
    - ✔ es kann Schweine mit der Seuche anstecken · ✘ es macht Wildschweine blind · ✘ es vergiftet die Eicheln
 2. Findest du ein **totes Wildschwein**: nicht anfassen, Hund fernhalten (**im Wald an die Leine**), Ort mit dem Handy merken und dem **Veterinäramt** melden, außerhalb der Dienstzeit der Polizei.
    - Frage: Was tust du bei einem toten Wildschwein?
-   - ✔ Abstand halten, Ort merken und melden · ✘ es selbst zur Straße ziehen · ✘ mit Laub zudecken und weitergehen
+   - ✔ Abstand halten, Ort merken und melden · ✘ es selbst an den Straßenrand ziehen und liegen lassen · ✘ mit Laub zudecken und weitergehen
 3. Das „**Wildschwein-Paradoxon**“: Manche Tiere bleiben stark radioaktiv, weil sie tief liegende **Hirschtrüffeln** fressen. Ein Teil des **Cäsiums** stammt sogar aus Atomwaffentests der 1960er Jahre, nicht nur aus Tschernobyl. Darum wird Wildbret weiter gemessen (Grenzwert **600 Becquerel pro Kilo**).
    - Frage: Warum sinkt die Belastung von Wildschweinfleisch kaum?
    - ✔ sie fressen Hirschtrüffeln, die Cäsium spät aufnehmen · ✘ sie trinken nur Regenwasser · ✘ in ihrem Körper zerfällt Cäsium nie

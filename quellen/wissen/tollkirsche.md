@@ -17,7 +17,7 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Staude, Kahlschläge, Beeren
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Tollkirsche wächst auf **Lichtungen, Kahlschlägen**, an Waldrändern und Waldwegen, also dort, wo nach Sturm oder Holzernte plötzlich **viel Licht** auf den Boden fällt.
    - Frage: Wo wächst die Tollkirsche besonders oft?
-   - ✔ auf Lichtungen und Kahlschlägen im Wald · ✘ nur im tiefen Wasser von Seen · ✘ nur hoch oben auf Felsen
+   - ✔ auf Lichtungen und Kahlschlägen im Wald · ✘ nur im tiefen Wasser von Seen · ✘ nur hoch oben auf kahlen, windigen Felsen
 2. Sie blüht etwa **von Juni bis August** mit **braunvioletten Glocken**. Die Beeren reifen **von Juli bis Oktober**. Oft hängen gleichzeitig Blüten, grüne und schwarze Beeren an einer Pflanze.
    - Frage: Wann reifen die Beeren der Tollkirsche?
    - ✔ etwa von Juli bis Oktober, zur Zeit der Heidelbeeren und Brombeeren · ✘ nur im Februar unter dem Schnee · ✘ nur einen einzigen Tag im Mai
@@ -33,7 +33,7 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Kahlschläge, Wegränder, Bl
    - ✔ unten am Stiel, die Heidelbeere hat oben ein Krönchen · ✘ oben, genau wie die Heidelbeere · ✘ sie hat gar keinen Stern
 2. Die **Brombeere** besteht aus vielen kleinen Kügelchen und wächst an **stacheligen Ranken**. Die Tollkirsche hat **keine Stacheln** und glatte, runde Einzelbeeren. Echte **Kirschen** hängen an Bäumen und haben einen harten Kern.
    - Frage: Welche Pflanze hat glatte, runde, schwarze Einzelbeeren und keine Stacheln?
-   - ✔ die Tollkirsche · ✘ die Brombeere · ✘ die Himbeere
+   - ✔ die Tollkirsche · ✘ die stachelige Brombeere · ✘ die Himbeere
 3. Die Blätter der Tollkirsche sind eiförmig, spitz und **ganzrandig**, also ohne Zähne. Oft stehen sie **paarweise**: ein großes und ein kleines Blatt nebeneinander.
    - Frage: Was fällt an den Blättern der Tollkirsche oft auf?
    - ✔ Ein großes und ein kleines Blatt stehen als Paar zusammen. · ✘ Sie sind tief gelappt wie Eichenblätter. · ✘ Sie sind dünn wie Nadeln.
@@ -43,7 +43,7 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Universität Bayreuth, Arten
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Tollkirsche gehört zu den **Nachtschattengewächsen**. Ihre nahen Verwandten **Stechapfel** und **Bilsenkraut** enthalten ähnliche Gifte und machen die gleichen Anzeichen. Wer die Tollkirsche kennt, erkennt so auch deren Gefahr.
    - Frage: Welche Pflanzen enthalten ähnliche Gifte wie die Tollkirsche?
-   - ✔ Stechapfel und Bilsenkraut · ✘ Heidelbeere und Himbeere · ✘ Haselnuss und Buche
+   - ✔ Stechapfel und Bilsenkraut · ✘ Heidelbeeren und Himbeeren im Wald · ✘ Haselnuss und Buche
 2. Nicht nur die Beeren sind giftig. In den **Blättern** wurden **0,5 bis 1,5 Prozent** Gift gemessen, in den **Wurzeln** und **Samen** etwa 0,8, in den Früchten etwa 0,65 Prozent. Wer nur die Beeren meidet, ist **nicht** sicher.
    - Frage: Welcher Teil der Tollkirsche kann noch mehr Gift enthalten als die Frucht?
    - ✔ das Blatt, auch Wurzel und Samen enthalten mehr · ✘ keiner, außer der Frucht ist alles harmlos · ✘ nur der Stiel, die Blätter sind giftfrei
@@ -62,14 +62,14 @@ Quellen: onmeda „Nachtschattengewächse: Giftige Tollkirsche“; Wikipedia „
    - ✔ Reste aus dem Mund holen und sofort den Giftnotruf anrufen · ✘ Salzwasser geben, damit es erbricht · ✘ viel Milch trinken lassen und abwarten
 3. Nimm eine **Beere oder einen Zweig** der Pflanze mit zum Arzt. So können Fachleute schnell sehen, welches Gift es ist. Auch bei **nur einer Beere** ruft man an.
    - Frage: Was nimmst du mit, wenn du wegen einer Beere zum Arzt fährst?
-   - ✔ eine Beere oder einen Zweig der Pflanze · ✘ nichts, das ist unwichtig · ✘ ein Foto vom Waldweg
+   - ✔ eine Beere oder einen Zweig der Pflanze · ✘ nichts, das ist unwichtig · ✘ nur ein Foto vom Waldweg, auf dem man stand
 
 Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Symptome, Pflanzenreste entfernen, Giftinformationszentrum); PTAheute „Tollkirsche“ (Hauptsymptome); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas, Giftnotrufnummern); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (kein Salzwasser, keine Milch); giftnotruf.de.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der Name **„Belladonna“** heißt „schöne Frau“. Früher tropften sich Frauen den Saft in die Augen, weil **große Pupillen** als schön galten. Manche sahen danach kaum noch etwas. Darum sind weite Pupillen bis heute ein Warnzeichen für diese Vergiftung.
    - Frage: Was bewirkt das Gift der Tollkirsche an den Augen?
-   - ✔ Es macht die Pupillen sehr weit. · ✘ Es macht die Augen schärfer. · ✘ Es färbt die Augen blau.
+   - ✔ Es macht die Pupillen sehr weit. · ✘ Es macht die Augen für Stunden schärfer. · ✘ Es färbt die Augen blau.
 2. Früher kam die Tollkirsche in **„Hexensalben“**. Heute probieren manche Jugendliche sie als **Rauschmittel**. Das ist lebensgefährlich: Wie viel Gift eine Beere oder ein Blatt enthält, kann niemand abschätzen.
    - Frage: Warum ist die Tollkirsche als Rauschmittel lebensgefährlich?
    - ✔ Niemand kann abschätzen, wie viel Gift darin steckt. · ✘ Sie wirkt gar nicht, ist also harmlos. · ✘ Sie macht nur müde.

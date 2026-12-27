@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `himb`
    - ✔ Der weiße Zapfen bleibt an der Pflanze. · ✘ Ein Wurm hat sie ausgefressen. · ✘ Sie ist noch nicht reif.
 3. Reife Himbeeren lösen sich **ganz leicht**. Man pflückt sie vorsichtig mit zwei Fingern und legt sie in ein **flaches Gefäß**, denn sie sind sehr druckempfindlich. Wer an der Beere ziehen muss, nimmt eine unreife.
    - Frage: Woran merkst du beim Pflücken, dass eine Himbeere reif ist?
-   - ✔ Sie löst sich ganz leicht vom Zapfen. · ✘ Man muss kräftig ziehen. · ✘ Sie ist noch hellgrün.
+   - ✔ Sie löst sich ganz leicht vom Zapfen. · ✘ Man muss sehr kräftig ziehen, bis sie abreißt. · ✘ Sie ist noch hellgrün.
 
 Quellen: NABU „Himbeeren sind bei Mensch und Tier beliebt“; wissen.de „Himbeere und Brombeere“; Ökotest „Himbeeren lagern“; gartenjournal.net „Himbeeren pflücken“.
 

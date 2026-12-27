@@ -10,7 +10,7 @@ Kategorie: Kräuter · Bild im Spiel: `schierl` · Giftpflanze: Jedes Wissen hie
    - ✔ rund, hohl, bläulich bereift und unten rotbraun gefleckt · ✘ dreikantig, grün und ohne Flecken · ✘ vierkantig und dicht behaart
 3. Zerrieben **riecht er nach Mäuseharn**, also unangenehm muffig. Wer eine weiße Dolde nicht sicher kennt, fasst sie nicht an und isst nichts davon.
    - Frage: Wie riecht der Gefleckte Schierling zerrieben?
-   - ✔ unangenehm nach Mäuseharn · ✘ frisch nach Petersilie · ✘ süß nach Honig
+   - ✔ unangenehm nach Mäuseharn · ✘ frisch und angenehm nach Petersilie · ✘ süß nach Honig
 
 Quellen: Wikipedia „Gefleckter Schierling“ (Coniin in allen Teilen, am meisten in unreifen Früchten, Stängel, Geruch, Höhe 0,5 bis 2,5 m); AGES Österreich „Gefleckter Schierling“ (hohl, bereift, rot gefleckt); BfR „Giftpflanzen: Wie kann man sich schützen“ (sehr giftig, tödlicher Doppelgänger).
 
@@ -43,7 +43,7 @@ Quellen: BfR „Giftpflanzen“ (Schierling als Doppelgänger des Wiesenkerbels)
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Das Gift **Coniin** besetzt die Stellen, an denen **Nerven den Muskeln Befehle geben**. Erst brennen Mund und Hals, dann kommen Übelkeit, Sehstörungen und eine **von unten aufsteigende Lähmung**. Der Tod kommt durch **Atemlähmung**, bei **klarem Bewusstsein**.
    - Frage: Woran stirbt man bei einer Schierling-Vergiftung?
-   - ✔ an Atemlähmung, bei klarem Bewusstsein · ✘ an einem Sonnenbrand · ✘ an einer Erkältung
+   - ✔ an Atemlähmung, bei klarem Bewusstsein · ✘ an einem Sonnenbrand · ✘ an einer schweren Erkältung mit hohem Fieber
 2. Das Gift kann auch **durch die Haut** eindringen, und beschädigte Pflanzenteile machen auf nackter Haut Rötung und **Blasen**. Darum fasst man Schierling **nie ohne Handschuhe** an.
    - Frage: Warum reißt man Schierling nicht mit bloßen Händen aus?
    - ✔ weil sein Saft die Haut reizt und eindringen kann · ✘ weil er Dornen hat · ✘ weil er sonst sofort wieder wächst

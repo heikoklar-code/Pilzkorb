@@ -33,7 +33,7 @@ Quellen: Waldnaturschutz-Informationssystem der FVA Baden-Württemberg, „Traue
    - ✔ schwarz mit rostroten Flecken auf dem Rücken · ✘ grün und völlig glatt · ✘ weiß mit blauen Streifen
 2. Ihre Raupen leben **auf Bäumen und Sträuchern** (Weide, Birke), **nicht auf Brennnesseln** wie beim Tagpfauenauge.
    - Frage: Auf welchen Pflanzen findest du Trauermantel-Raupen?
-   - ✔ auf Weiden und Birken · ✘ auf Brennnesseln · ✘ auf Kohl und Raps
+   - ✔ auf Weiden und Birken · ✘ auf Brennnesseln · ✘ auf Kohlpflanzen und im Rapsfeld
 3. Die **Flügelunterseite** ist **fast schwarz** mit hellem Saum. Mit zugeklappten Flügeln wirkt der Falter darum wie **dunkle Rinde**.
    - Frage: Warum übersieht man einen ruhenden Trauermantel leicht?
    - ✔ Seine Unterseite ist dunkel wie Rinde. · ✘ Seine Unterseite ist leuchtend rot. · ✘ Er ist dann durchsichtig.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Trauermantel“; natur-in-nrw.de; NABU NRW; Waldnaturschut
    - ✔ ein lichter, feuchter Wald mit Weichhölzern · ✘ ein gleichaltriger, dunkler Fichtenforst · ✘ ein Wald ohne jeden Waldrand
 3. **Sichtungen mit Foto melden** (etwa bei NABU-naturgucker). Besonders wertvoll sind **Raupenfunde**, weil man über seine Vermehrung in manchen Gegenden fast nichts weiß.
    - Frage: Was ist für die Forschung besonders wertvoll?
-   - ✔ ein gemeldeter Raupenfund mit Foto · ✘ ein gefangener Falter im Glas · ✘ ein gesammelter Flügel im Album
+   - ✔ ein gemeldeter Raupenfund mit Foto · ✘ ein gefangener Falter, den man in einem Glas aufhebt · ✘ ein gesammelter Flügel im Album
 
 Quellen: Waldnaturschutz-Informationssystem der FVA, „Trauermantel“ (Maßnahmen); NABU Schleswig-Holstein.
 

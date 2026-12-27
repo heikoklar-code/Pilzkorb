@@ -7,7 +7,7 @@ Kategorie: Tiere · Bild im Spiel: `maulwurf` · Der Tunnelgräber unter Wiese u
    - ✔ schwarzes Samtfell, walzenförmig · ✘ rotes Fell und lange Ohren · ✘ Stacheln am Rücken
 2. Seine **Vorderpfoten sind breite Grabschaufeln** mit fünf Fingern.
    - Frage: Womit gräbt der Maulwurf?
-   - ✔ mit seinen breiten Grabhänden · ✘ mit dem Schwanz · ✘ mit den Ohren
+   - ✔ mit seinen breiten Grabhänden · ✘ mit dem Schwanz · ✘ mit den beiden kleinen, spitzen Ohren
 3. Er ist **besonders geschützt**: **nicht fangen und nicht töten**, auch nicht mit Gift oder Gas.
    - Frage: Darfst du einen Maulwurf im Garten töten?
    - ✔ Nein, er ist besonders geschützt. · ✘ Ja, mit einer Falle. · ✘ Ja, wenn er den Rasen stört.
@@ -23,7 +23,7 @@ Quellen: NABU-Info „Maulwürfe“ (Aussehen, Größe, Grabhände, Schutz); Bun
    - ✔ Er sucht tiefer im Boden nach Futter. · ✘ Er schläft bis Mai. · ✘ Er zieht nach Afrika.
 3. Paarung ist im **März und April**. Etwa einen Monat später kommen **4 bis 5 Junge** in einer Nestkammer zur Welt.
    - Frage: Wann ist beim Maulwurf Paarungszeit?
-   - ✔ im März und April · ✘ im Oktober · ✘ im Januar
+   - ✔ im März und April · ✘ im Oktober und November · ✘ im Januar
 
 Quellen: NABU-Info „Maulwürfe“.
 
@@ -49,7 +49,7 @@ Quellen: NABU-Info „Maulwürfe“ (Hügel, Wühlmaus, Nahrung).
    - ✔ Sein Blut kann besonders viel Sauerstoff tragen. · ✘ Er atmet durch die Haut seiner Pfoten. · ✘ Er hält stundenlang den Atem an.
 3. Sein Fell hat **keinen Strich**. Es lässt sich in jede Richtung legen, darum kann er in engen Gängen **vorwärts und rückwärts** laufen.
    - Frage: Warum kann der Maulwurf gut rückwärts durch enge Gänge laufen?
-   - ✔ Sein Fell hat keine feste Wuchsrichtung. · ✘ Er hat Augen am Hinterteil. · ✘ Seine Gänge sind sehr breit.
+   - ✔ Sein Fell hat keine feste Wuchsrichtung. · ✘ Er hat Augen am Hinterteil. · ✘ Seine Gänge sind so breit, dass er darin bequem wenden kann.
 
 Quellen: NABU „Beim Maulwurf zu Besuch“ (Vorrat, Blut, Fell); Wikipedia „Europäischer Maulwurf“ (Vorratsmenge).
 

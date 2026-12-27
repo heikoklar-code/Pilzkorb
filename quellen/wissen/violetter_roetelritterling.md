@@ -23,7 +23,7 @@ Quellen: Wikipedia „Violetter Rötelritterling“ (Hut 5 bis 15 cm, Lamellen g
    - ✔ in Wäldern, auf Wiesen, in Gärten, auf Humus · ✘ nur auf nacktem Fels · ✘ nur in Mooren
 3. Oft steht er **zahlreich** in **Reihen oder großen Hexenringen**.
    - Frage: Wie stehen die Pilze oft?
-   - ✔ in Reihen oder Ringen · ✘ immer einzeln · ✘ nur in Höhlen
+   - ✔ in Reihen oder Ringen · ✘ immer nur einzeln und weit verstreut · ✘ nur in Höhlen
 
 Quellen: Wikipedia „Violetter Rötelritterling“ (September bis Spätherbst, Wälder, Wiesen, Gärten, Humus, Hexenringe); first-nature.com „Lepista nuda“ (Komposthaufen, August bis Dezember). Geprüft am 24.12.2026.
 
@@ -33,7 +33,7 @@ Quellen: Wikipedia „Violetter Rötelritterling“ (September bis Spätherbst, 
    - ✔ am süßlichen Geruch und am Sporenpulver · ✘ am roten Stiel · ✘ an der Wuchsform allein
 2. Das **Sporenpulver** (Hut über Nacht auf Papier legen) ist beim Rötelritterling **hell fleischrötlich**, bei Schleierlingen **dunkler rostbraun**. Dazu haben Schleierlinge einen **spinnwebartigen Schleier**.
    - Frage: Welche Farbe hat das Sporenpulver des Rötelritterlings?
-   - ✔ hell fleischrötlich · ✘ rostbraun · ✘ schwarz
+   - ✔ hell fleischrötlich · ✘ kräftig rostbraun wie Zimt · ✘ schwarz
 3. Die **Lamellen** lassen sich beim Rötelritterling **seitlich leicht vom Hutfleisch lösen**. Bei Schleierlingen geht das nicht.
    - Frage: Was kannst du mit den Lamellen prüfen?
    - ✔ Sie lassen sich leicht ablösen. · ✘ Sie sind fest verwachsen. · ✘ Sie fließen wie Gelee.
@@ -43,7 +43,7 @@ Quellen: Wikipedia „Violetter Rötelritterling“ (Verwechslung mit Schleierli
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Rötelritterling ist ein **Zersetzer** von **Laub und Pflanzenresten** (Saprobiont). Er lebt nicht von Baumwurzeln, sondern vom Streu auf dem Boden und gibt dessen Stoffe wieder an den Boden zurück.
    - Frage: Wovon lebt er?
-   - ✔ von zerfallendem Laub und Streu · ✘ von Baumwurzeln lebender Bäume · ✘ von Licht
+   - ✔ von zerfallendem Laub und Streu · ✘ von Baumwurzeln lebender Bäume · ✘ von Sonnenlicht wie eine grüne Pflanze
 2. Das **Pilzgeflecht** im Boden kann **Jahrzehnte** leben und mehrere Pilzschübe pro Saison bilden. Darum kehren die Ringe am selben Platz wieder.
    - Frage: Warum erscheinen die Hexenringe jedes Jahr am selben Ort?
    - ✔ Das Pilzgeflecht im Boden lebt lange. · ✘ Die Pilze wandern jedes Jahr. · ✘ Sie wachsen aus Samen wie Blumen.
@@ -59,7 +59,7 @@ Quellen: Missouri Department of Conservation „Blewit“ (saprotroph, Myzel üb
    - ✔ Er kann Magenbeschwerden verursachen. · ✘ Er wird dann besonders gesund. · ✘ Nichts, er ist roh genauso gut.
 2. Manche Menschen **vertragen** ihn auch gegart schlecht. Darum beim ersten Mal nur eine **kleine Portion**. Der süßliche Geschmack wird nicht von allen geschätzt.
    - Frage: Wie probierst du ihn zum ersten Mal?
-   - ✔ nur eine kleine Portion · ✘ eine große Pfanne voll · ✘ roh als Test
+   - ✔ nur eine kleine Portion · ✘ gleich eine große Pfanne voll · ✘ roh als Test
 3. In der Küche passen die Hüte zu **hellem Fleisch, Käse, Reis, Nudeln und Omelett**, immer gründlich gegart. Junge Hüte werden vorher **in der Pfanne gebraten**.
    - Frage: Wozu passt der Rötelritterling in der Küche?
    - ✔ zu hellem Fleisch, Käse, Reis und Omelett · ✘ nur roh zu Salat · ✘ nur als Würzpulver

@@ -4,7 +4,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `kast` · Auch Edelkastanie gen
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Esskastanie ist ein großer Baum. Ihre Blätter sind **lang und schmal** (etwa 12 bis 20 cm) und haben am Rand **Zähne mit kleinen Stachelspitzen**. Jedes Blatt sitzt **einzeln** am Zweig.
    - Frage: Wie sehen die Blätter der Esskastanie aus?
-   - ✔ lang und schmal, mit stachelspitzigen Zähnen am Rand · ✘ wie eine Hand aus fünf bis sieben Fingern · ✘ rund und glatt wie eine Münze
+   - ✔ lang und schmal, mit stachelspitzigen Zähnen am Rand · ✘ wie eine Hand, mit fünf bis sieben Fingern an einem gemeinsamen Stiel · ✘ rund und glatt wie eine Münze
 2. Die Früchte stecken in einer grünen Hülle mit **sehr vielen, dichten, spitzen Stacheln**, fast wie ein Igel. Darin liegen meist **ein bis drei** glänzend braune Nüsse, die oben in einer **Spitze mit Härchen** enden.
    - Frage: Woran erkennst du die Frucht der Esskastanie?
    - ✔ an einer Hülle voller dichter, spitzer Stacheln und Nüssen mit einer Spitze · ✘ an einer Hülle mit wenigen dicken Stacheln und runden Nüssen · ✘ an roten Beeren in Trauben
@@ -17,7 +17,7 @@ Quellen: Wikipedia „Edelkastanie“ (Blätter 12 bis 20 cm, gesägt mit Granne
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Esskastanie braucht **Wärme** und verträgt **keinen späten Frost**. In Deutschland wächst sie vor allem in der **Pfalz**, an **Nahe, Saar und Mosel** und am **Oberrhein**, oft in der Nähe von **Weinbergen**. Weiter nördlich reifen die Früchte nur unregelmäßig.
    - Frage: Wo wachsen in Deutschland die meisten Esskastanien?
-   - ✔ in warmen Gegenden wie der Pfalz und am Oberrhein · ✘ an der Küste in den Salzwiesen · ✘ hoch oben in den Alpen über der Baumgrenze
+   - ✔ in warmen Gegenden wie der Pfalz und am Oberrhein · ✘ an der Küste in den Salzwiesen · ✘ hoch oben in den Alpen, weit über der Baumgrenze im Fels
 2. Geerntet wird **von Ende September bis in den Oktober**, je nach Gegend bis Mitte November. Die reifen Früchte **fallen mit der Hülle** vom Baum. Man sammelt sie **vom Boden** auf, statt am Baum zu schütteln.
    - Frage: Wann und wie erntest du Esskastanien?
    - ✔ im Herbst, die heruntergefallenen Früchte vom Boden aufsammeln · ✘ im Frühling, grün vom Baum reißen · ✘ im Sommer, mit einer Leiter die Blüten pflücken
@@ -30,7 +30,7 @@ Quellen: Wikipedia „Edelkastanie“ (Hauptvorkommen Pfalz, Nahe, Saar, Mosel, 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Rosskastanie** hat **runde, glatte** Früchte **ohne Spitze** mit einem großen hellen Fleck. Ihre Hülle trägt nur **wenige, dicke Stacheln**. Die Esskastanie hat eine **Spitze** und steckt in einer Hülle mit **dichten, feinen Stacheln**.
    - Frage: Eine Kastanie ist rund, glatt und hat keine Spitze. Was ist sie?
-   - ✔ eine Rosskastanie, nicht zum Essen · ✘ eine besonders reife Esskastanie · ✘ eine Marone
+   - ✔ eine Rosskastanie, nicht zum Essen · ✘ eine besonders reife und süße Esskastanie · ✘ eine Marone
 2. Auch die **Blätter** verraten den Baum: Die Rosskastanie hat **gefingerte Blätter**, fünf bis sieben Teilblätter wie eine **Hand**. Die Esskastanie hat **einzelne**, lange, gezähnte Blätter. Unter welchem Baum du sammelst, siehst du also auch im Herbst.
    - Frage: Unter einem Baum mit handförmigen Blättern liegen Kastanien. Was gilt?
    - ✔ Das ist eine Rosskastanie, die Früchte isst man nicht. · ✘ Das ist eine Esskastanie, sie hat immer Handblätter. · ✘ Die Blätter sagen nichts über die Früchte.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Edelkastanie“ (Buchengewächs; Kastanienrindenkrebs 1938
    - ✔ gekocht oder geröstet, weil sie roh schwer verdaulich sind · ✘ roh in großen Mengen, dann sind sie am gesündesten · ✘ gar nicht, sie sind giftig
 3. Frische Esskastanien halten im **Kühlschrank** etwa **bis zu vier Wochen**. Sie brauchen **Luft**, also lieber in ein Netz oder einen durchlöcherten Beutel als in eine geschlossene Plastiktüte. Für länger kann man sie **einfrieren** oder **trocknen**.
    - Frage: Wie lagerst du frische Esskastanien?
-   - ✔ kühl und luftig, zum Beispiel im Netz im Kühlschrank · ✘ warm in einer fest verschlossenen Plastiktüte · ✘ in der prallen Sonne auf der Fensterbank
+   - ✔ kühl und luftig, zum Beispiel im Netz im Kühlschrank · ✘ warm in einer fest verschlossenen Plastiktüte neben dem Ofen · ✘ in der prallen Sonne auf der Fensterbank
 
 Quellen: Öko-Test „Maronen rösten: So gelingen Esskastanien im Backofen und in der Pfanne“ (kreuzweise einritzen, sonst platzen; luftig lagern); grillfuerst.de (200 °C, 20 bis 25 Minuten); Wikipedia „Edelkastanie“ (Stärke 23 bis 27 g, Fett 1 bis 2 g je 100 g; Mehl glutenfrei, mit anderem Mehl mischen); gartenjournal.net „Esskastanien roh essen“ (roh schwerer verdaulich); gartenjournal.net „Esskastanien lagern“ und REWE-Lexikon „Esskastanien“ (Kühlschrank bis etwa vier Wochen).
 

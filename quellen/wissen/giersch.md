@@ -20,7 +20,7 @@ Quellen: gartenjournal.net „Giersch-Verwechslung“ (Dreierregel, dreikantiger
    - ✔ an Hecken, Waldrändern und im Garten unter Sträuchern · ✘ nur auf trockenem Sand · ✘ nur im Wasser
 2. Die besten Blätter erntet man **von März bis Mai**, solange sie **jung, hellgrün und glänzend** sind und noch nicht ganz entfaltet. Später werden sie herb und zäh.
    - Frage: Wann sind Giersch-Blätter am zartesten?
-   - ✔ im Frühling, wenn sie jung und hellgrün sind · ✘ im Hochsommer, wenn sie dunkel sind · ✘ im Winter unter dem Schnee
+   - ✔ im Frühling, wenn sie jung und hellgrün sind · ✘ im Hochsommer, wenn sie groß und dunkelgrün sind · ✘ im Winter unter dem Schnee
 3. Er blüht etwa **von Mai bis Juli** mit **weißen Dolden**. Mit der Blüte endet die beste Erntezeit. Schneidet man ihn ab, treibt er **neue, junge Blätter** nach, die man wieder ernten kann.
    - Frage: Wie bekommt man auch im Sommer junge Giersch-Blätter?
    - ✔ die Pflanzen abschneiden, dann treiben neue Blätter nach · ✘ gar nicht, Giersch wächst nur einmal · ✘ die Blüten essen statt der Blätter
@@ -33,7 +33,7 @@ Quellen: Ernährungs Umschau 5/2013 „Bekannte Wildkräuter“ (Standort, Ernte
    - ✔ rotbraun gefleckter, bereifter Stängel und Geruch nach Mäusen · ✘ dreikantiger grüner Stiel und Möhrenduft · ✘ gelbe Blüten wie beim Löwenzahn
 2. Die **Hundspetersilie** ist eine der giftigsten Doldenblütler. Ihre Blätter sind **fein gefiedert**, glänzen und riechen **unangenehm**. Der Giersch hat breite Blättchen im Muster drei mal drei.
    - Frage: Wie unterscheidet sich die Hundspetersilie vom Giersch?
-   - ✔ fein gefiederte, glänzende Blätter mit unangenehmem Geruch · ✘ sie hat genau dieselben Blätter · ✘ sie riecht stärker nach Petersilie
+   - ✔ fein gefiederte, glänzende Blätter mit unangenehmem Geruch · ✘ sie hat genau dieselben Blätter und unterscheidet sich nur in der Wurzel · ✘ sie riecht stärker nach Petersilie
 3. Eine Regel allein reicht nie. Auch der **Hecken-Kälberkropf** hat rote Flecken und verdickte Knoten am Stängel. Wer unsicher ist, sammelt Giersch **nur im eigenen Garten**, wo er ihn jedes Jahr wiedererkennt, und meidet alle anderen Doldenblütler.
    - Frage: Was ist für Anfänger am sichersten?
    - ✔ Giersch nur dort sammeln, wo man ihn sicher kennt, etwa im Garten · ✘ jede weiße Dolde am Wegrand mitnehmen · ✘ nur auf die Blütenfarbe achten
@@ -69,7 +69,7 @@ Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, V
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein bekannter Gärtnerrat: Auf einer Fläche voller Giersch ein Jahr lang **Kartoffeln** anbauen. Ihr dichtes Laub nimmt ihm **Licht und Nährstoffe**. Prüfen: Das **schwächt** den Giersch, ganz weg ist er aber nur, wenn man beim Ernten auch die **Wurzelstücke** ausliest.
    - Frage: Warum helfen Kartoffeln gegen Giersch?
-   - ✔ Ihr dichtes Laub nimmt ihm Licht und Nährstoffe. · ✘ Sie geben ein Gift in den Boden ab. · ✘ Giersch mag den Geruch von Kartoffeln nicht.
+   - ✔ Ihr dichtes Laub nimmt ihm Licht und Nährstoffe. · ✘ Sie geben über die Wurzeln ein Gift in den Boden ab. · ✘ Giersch mag den Geruch von Kartoffeln nicht.
 2. Gegen Giersch helfen **Essig, Salz oder kochendes Wasser** kaum. Sie töten nur die Blätter, die Wurzeln bleiben, und Salz und Essig schaden dem Boden.
    - Frage: Hilft Salz gegen Giersch im Garten?
    - ✔ Nein, es tötet die Wurzeln nicht und schadet dem Boden. · ✘ Ja, eine Handvoll und er ist für immer weg. · ✘ Ja, Salz düngt den Garten zusätzlich.

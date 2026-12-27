@@ -17,7 +17,7 @@ Quellen: Naturschutzbund Österreich „Strauch des Jahres: Gemeiner Schneeball�
 ## Stufe 2 · Lehrling · Wo und wann
 1. Du findest ihn in **Auwäldern, an Bachufern, in Gebüschen und an Waldrändern**. Er mag **feuchte, nährstoffreiche Lehm- und Tonböden** und hält sogar kurze **Überschwemmungen** aus.
    - Frage: An welchem Ort suchst du den Gemeinen Schneeball am ehesten?
-   - ✔ an einem Bachufer mit feuchtem Lehmboden · ✘ auf einer heißen, trockenen Felskuppe · ✘ in einer reinen Sanddüne am Meer
+   - ✔ an einem Bachufer mit feuchtem Lehmboden · ✘ auf einer heißen, trockenen Felskuppe in voller Sonne · ✘ in einer reinen Sanddüne am Meer
 2. Von **Mai bis in den Frühsommer** trägt er **flache, weiße Blütenschirme**. Außen herum steht ein **Kranz aus deutlich größeren Blüten**.
    - Frage: Wie sehen die Blütenstände des Gemeinen Schneeballs aus?
    - ✔ flache Schirme mit einem Kranz großer Blüten außen · ✘ lange gelbe Kätzchen, die vor dem Laub hängen · ✘ einzelne große rosa Blüten an kahlen Zweigen
@@ -49,7 +49,7 @@ Quellen: Universität Bayreuth (BayCEER) „Viburnum opulus“ (Drüsen, Untersc
    - ✔ als Notvorrat, wenn im Winter anderes Futter fehlt · ✘ als erste Frühlingsnahrung im März · ✘ als Nistmaterial für den Höhlenbau
 3. **Löchrig zerfressene Blätter** im Mai stammen oft vom **Schneeballblattkäfer**. Er legt seine Eier von Sommer bis Herbst in **selbst genagte Löcher** an den Spitzen junger Triebe. Es gibt nur **eine Generation im Jahr**, und der Strauch **treibt wieder aus**.
    - Frage: Wo überwintern die Eier des Schneeballblattkäfers?
-   - ✔ in genagten Löchern an den Spitzen junger Triebe · ✘ in den roten Früchten am Strauch · ✘ tief in den Wurzeln des Nachbarbaums
+   - ✔ in genagten Löchern an den Spitzen junger Triebe · ✘ in den roten Früchten, die den Winter über am Strauch hängen · ✘ tief in den Wurzeln des Nachbarbaums
 
 Quellen: Universität Bayreuth (BayCEER) (sterile Randblüten); Naturschutzbund Österreich „Gemeiner Schneeball“ (Lockblüten, Vögel nach Frost); gartenjournal.net „Schneeball Früchte“ (Drosseln, Amseln, Samenverbreitung); WSL Waldschutz Schweiz „Schneeballblattkäfer“.
 
@@ -59,7 +59,7 @@ Quellen: Universität Bayreuth (BayCEER) (sterile Randblüten); Naturschutzbund 
    - ✔ Reste entfernen, Wasser geben, Giftnotruf anrufen · ✘ Milch trinken lassen und abwarten · ✘ sofort Salzwasser geben, damit es erbricht
 2. Er bildet **viele Ausläufer** und hält Überflutung aus. Darum pflanzt man ihn gern zum **Befestigen von Böschungen** und an **Teichrändern** in Wildhecken.
    - Frage: Wofür eignet sich der Gemeine Schneeball an nassen Stellen?
-   - ✔ zum Befestigen von Böschungen und Ufern · ✘ als Dünger für Gemüsebeete · ✘ zum Trockenlegen von Sümpfen
+   - ✔ zum Befestigen von Böschungen und Ufern · ✘ als reiche Düngung für die Gemüsebeete im Garten · ✘ zum Trockenlegen von Sümpfen
 3. Du kannst ihn aus **halbweichen Trieben als Steckling** ziehen. Er verträgt **Schnitt** gut: Ein **Verjüngungsschnitt** bringt neue Blütentriebe.
    - Frage: Wie vermehrst du einen Schneeball ohne Samen?
    - ✔ mit Stecklingen aus halbweichen Trieben · ✘ mit eingepflanzten Blütenblättern · ✘ mit Stücken der alten Borke
@@ -75,7 +75,7 @@ Quellen: BfR „Risiko Pflanze“ (Erste Hilfe bei Pflanzenvergiftungen); Naturs
    - ✔ nichts, Holunderrezepte gelten nicht für den Schneeball · ✘ man kann ihn wie Holundersaft kochen · ✘ seine Blüten ersetzen Holunderblüten
 3. ⚠ Nicht nur die Früchte, auch **Blätter und Rinde** gelten als giftig. Wer **Pferde** hält, sollte den Strauch **nicht in Reichweite** der Weide stehen lassen.
    - Frage: Was bedenkst du, wenn du Pferde hältst?
-   - ✔ den Schneeball nicht in Reichweite der Weide lassen · ✘ die Rinde als Zusatzfutter anbieten · ✘ die Blätter vor dem Füttern nur waschen
+   - ✔ den Schneeball nicht in Reichweite der Weide lassen · ✘ die frische Rinde als Zusatzfutter im Winter anbieten · ✘ die Blätter vor dem Füttern nur waschen
 
 Quellen: gartenjournal.net „Schneeball Früchte“ (regionale Verarbeitung, Warnung, Blätter und Rinde, Pferde); Naturschutzbund Österreich „Gemeiner Schneeball“ (Name Wasserholler, Überflutung).
 

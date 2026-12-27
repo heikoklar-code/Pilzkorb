@@ -36,7 +36,7 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Standor
    - ✔ Der Günsel hat eine Blütenkerze an der Spitze. · ✘ Der Günsel riecht nach Knoblauch. · ✘ Der Günsel hat gelbe Blüten.
 3. Die sicherste Probe ist das **Zusammenspiel**: kriechender, **vierkantiger** Stängel, gekerbte Blätter **zu zweit gegenüber** und der kräftige **würzige Duft**. Fehlt eines davon, lieber stehen lassen.
    - Frage: Was ist beim Gundermann am sichersten?
-   - ✔ mehrere Merkmale zusammen prüfen · ✘ nur auf die Blattfarbe achten · ✘ ein Blatt kauen und abwarten
+   - ✔ mehrere Merkmale zusammen prüfen · ✘ nur auf die Blattfarbe achten · ✘ ein ganzes Blatt kauen und eine Stunde abwarten
 
 Quellen: gartenjournal.net „Gundermann Verwechslung“ und „Efeu oder Gundermann“ (derbe, immergrüne Efeublätter; Günsel mit kerzenförmigem Blütenstand, Stängel endet mit Blüten); LfL Bayern „Gundermann“ (Kotzi); Wikipedia „Gundermann“ (vierkantig, kreuzgegenständig).
 
@@ -62,7 +62,7 @@ Quellen: naturadb.de „Glechoma hederacea“ (Anhängsel an den Teilfrüchten, 
    - ✔ gedünstet wie Spinat, gemischt mit milderen Kräutern · ✘ roh in großen Mengen ohne andere Zutaten · ✘ stundenlang gekocht wie Bohnen
 3. Man **schneidet die jungen Triebspitzen** ab und lässt die Ausläufer mit ihren Wurzeln im Boden. So wächst der Gundermann weiter, und die Insekten finden auch morgen noch Blüten.
    - Frage: Wie erntet man Gundermann schonend?
-   - ✔ nur die jungen Triebspitzen abschneiden · ✘ alle Ausläufer mit Wurzeln ausreißen · ✘ die ganze Fläche umgraben
+   - ✔ nur die jungen Triebspitzen abschneiden · ✘ alle Ausläufer mitsamt den Wurzeln herausreißen · ✘ die ganze Fläche umgraben
 
 Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Würzkraut für pikante und süße Speisen und Getränke, Blätter und Blüten in geringen Mengen); NABU „Gundermann“ (wie Spinat, Pfannengemüse, Blüten im Salat); Wikipedia „Gundermann“ (Ausläufer).
 
@@ -75,7 +75,7 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Würzkr
    - ✔ im Frühling, etwa am Gründonnerstag · ✘ zur Weinlese im Herbst · ✘ nur am Johannistag im Juni
 3. Manche halten rote **Knubbel** auf den Blättern für Krankheit oder Beeren. Es sind **Gallen**: Eine winzige **Gallwespe** hat ein Ei ins Blatt gelegt, und das Blatt baut der Larve ein Häuschen. Solche Blätter lässt man stehen.
    - Frage: Was steckt in einem roten Knubbel auf dem Gundermann?
-   - ✔ die Larve einer Gallwespe · ✘ der Samen der Pflanze · ✘ ein Rostpilz-Speicher
+   - ✔ die Larve einer Gallwespe · ✘ ein Samen, der gerade an der Pflanze reift · ✘ ein Rostpilz-Speicher
 
 Quellen: Wikipedia englisch „Glechoma hederacea“ (Ale vor dem Hopfen, Name alehoof); Wikipedia „Gundermann“ (Gründonnerstag, Gallwespe); NABU „Gundermann“ (rote Pusteln durch Gallwespe).
 

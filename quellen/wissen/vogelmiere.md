@@ -10,14 +10,14 @@ Kategorie: Kräuter · Bild im Spiel: `vogelmiere`
    - ✔ klein und weiß, mit fünf tief gespaltenen Blütenblättern · ✘ groß und orangerot · ✘ blau wie Vergissmeinnicht
 3. Ein ähnliches Kraut am selben Platz ist der giftige **Acker-Gauchheil**. Darum prüft man **jeden Trieb** auf die Haarlinie, bevor er in den Korb kommt.
    - Frage: Was prüfst du an jedem Trieb, bevor du Vogelmiere sammelst?
-   - ✔ ob die einzelne Haarlinie am Stängel da ist · ✘ ob er nach Knoblauch riecht · ✘ ob Ameisen daran laufen
+   - ✔ ob die einzelne Haarlinie am Stängel da ist · ✘ ob er beim Zerreiben deutlich nach Knoblauch riecht · ✘ ob Ameisen daran laufen
 
 Quellen: LfL Bayern, Jutta Kotzi „Essbare Wildkräuter: Vogelmiere“ (2022: Blätter frischgrün, eiförmig, zugespitzt, gegenständig, Stängel einreihig behaart, fünf tief gespaltene weiße Kronblätter); Wikipedia „Vogelmiere“ (Haarlinie als Erkennungsmerkmal, niederliegende Teppiche); t-online „Acker-Gauchheil: So bestimmen Sie die Giftpflanze richtig“ (Verwechslung mit Vogelmiere).
 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Sie wächst in **Gärten, Beeten, auf Äckern**, an Wegen und Ufern, überall auf **nährstoffreichem** Boden. Viel Vogelmiere zeigt: Der Boden hat **viel Stickstoff**.
    - Frage: Was zeigt dir viel Vogelmiere im Beet?
-   - ✔ dass der Boden viel Stickstoff hat · ✘ dass der Boden sehr salzig ist · ✘ dass dort nie Regen fällt
+   - ✔ dass der Boden viel Stickstoff hat · ✘ dass der Boden sehr salzig und ausgelaugt ist · ✘ dass dort nie Regen fällt
 2. Sie kann **das ganze Jahr** wachsen und blühen, auch im **Winter**, wenn es mild ist. So hat man selbst in der kalten Zeit frisches Grün.
    - Frage: Wann kannst du Vogelmiere ernten?
    - ✔ fast das ganze Jahr, auch in milden Wintern · ✘ nur an einem Tag im Juni · ✘ nur im Hochsommer bei großer Hitze
@@ -49,7 +49,7 @@ Quellen: Wikipedia „Acker-Gauchheil“ (scharf vierkantiger Stängel, Blätter
    - ✔ Ameisen und Menschen mit Erde an den Schuhen · ✘ nur der Wind mit kleinen Schirmchen · ✘ Fische im Bach
 3. Auf Vogelmiere können **Blattläuse** leben, die Viren auf **Gurken** übertragen. Neben Gurken und im Gewächshaus jätet man sie darum lieber.
    - Frage: Wo jätest du Vogelmiere lieber?
-   - ✔ neben Gurken und im Gewächshaus · ✘ nirgends, sie schadet nie · ✘ nur auf dem Rasen
+   - ✔ neben Gurken und im Gewächshaus · ✘ nirgends, weil sie keiner Pflanze je schadet · ✘ nur auf dem Rasen
 
 Quellen: Wikipedia „Vogelmiere“ (Bodenschutz, Selbstausstreuung, Ameisen, Ausbreitung durch Menschen, Blattläuse und Gurkenmosaikvirus).
 

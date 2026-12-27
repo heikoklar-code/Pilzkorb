@@ -4,7 +4,7 @@ Kategorie: Vögel · Bild im Spiel: `kernbeisser` · unser größter Fink, scheu
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Sein Zeichen ist ein **riesiger, kegelförmiger Schnabel** an einem **dicken Kopf** mit kräftigem Nacken. Er ist unser **größter Fink**, etwa **17 bis 18 cm**.
    - Frage: Woran erkennst du den Kernbeißer zuerst?
-   - ✔ am sehr dicken Schnabel und großen Kopf · ✘ an einem dünnen, gebogenen Schnabel · ✘ an einem langen, gegabelten Schwanz
+   - ✔ am sehr dicken Schnabel und großen Kopf · ✘ an einem dünnen, lang nach unten gebogenen Schnabel · ✘ an einem langen, gegabelten Schwanz
 2. Er ist **rotbraun und zimtfarben**, hat ein **graues Nackenband** und einen **schwarzen Kehlfleck**.
    - Frage: Welche Zeichen trägt er an Hals und Kehle?
    - ✔ graues Nackenband und schwarzer Kehlfleck · ✘ weißer Halsring und rote Kehle · ✘ gelbe Kehle und blauer Nacken

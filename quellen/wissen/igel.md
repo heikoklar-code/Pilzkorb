@@ -10,14 +10,14 @@ Kategorie: Säugetiere · Bild im Spiel: `igel`
    - ✔ Er ist wahrscheinlich krank und braucht Hilfe. · ✘ Er sonnt sich gern. · ✘ Er schläft, alles ist gut.
 3. **Niemals Milch!** Igel vertragen keinen Milchzucker. Sie bekommen starken **Durchfall** und können daran sterben.
    - Frage: Warum gibst du einem Igel keine Milch?
-   - ✔ Er bekommt davon schweren Durchfall. · ✘ Weil Milch zu teuer ist. · ✘ Doch, Milch ist ideal.
+   - ✔ Er bekommt davon schweren Durchfall. · ✘ Weil Milch zu teuer ist. · ✘ Doch, Kuhmilch ist für ihn sogar das beste Futter.
    
 Quellen: NABU „Igel im Garten“; Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023 „Igel im Herbst“ (Tagaktivität im Frühherbst, Warnzeichen); Utopia „Igel füttern: Das darfst du ihnen auf keinen Fall geben“; Stuttgarter Zeitung „Igel nie mit Milch füttern“.
 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Igel leben an **Waldrändern, in Hecken** und in **naturnahen Gärten**. Am Tag verstecken sie sich in **Laub- und Reisighaufen**.
    - Frage: Wo schläft ein Igel am Tag?
-   - ✔ in Laub- und Reisighaufen · ✘ auf einem Ast · ✘ im Teich
+   - ✔ in Laub- und Reisighaufen · ✘ offen auf einem niedrigen Ast · ✘ im Teich
 2. Igel halten **Winterschlaf**, etwa von **Mitte November bis März**. Den Beginn bestimmt die **Temperatur**, nicht der Kalender.
    - Frage: Wann halten Igel Winterschlaf?
    - ✔ etwa von November bis März, je nach Kälte · ✘ im Hochsommer · ✘ gar nicht
@@ -30,7 +30,7 @@ Quellen: NABU „Unterschlupf für Igel im Winter“; wetter.com „Winterschlaf
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der Igel ist ein **Insektenfresser**: Er frisst vor allem **Käfer, Raupen, Würmer** und Schnecken. **Obst** und **Nüsse** gehören nicht auf seinen Speiseplan.
    - Frage: Was frisst ein Igel in der Natur?
-   - ✔ vor allem Käfer, Raupen und Würmer · ✘ Äpfel und Nüsse · ✘ Gras
+   - ✔ vor allem Käfer, Raupen und Würmer · ✘ vor allem reife Äpfel, Birnen und Nüsse · ✘ Gras
 2. Ein Igel, der **vor Ende März** schon unterwegs ist, ist oft **zu früh aufgewacht**. Er findet kaum Futter. Dann hilft kurz eine Futterstelle.
    - Frage: Ein Igel läuft Anfang März durch den Schnee. Was ist los?
    - ✔ Er ist wahrscheinlich zu früh aus dem Winterschlaf erwacht. · ✘ Er ist auf Urlaub. · ✘ Igel schlafen nie.

@@ -33,7 +33,7 @@ Quellen: Deutsche Wildtier Stiftung „Fischotter“
    - ✔ am Schwanz: beim Biber flach, beim Otter rund · ✘ an der Augenfarbe · ✘ der Otter hat Hörner
 2. **Nutria** und **Bisam** sind **Nagetiere** und fressen vor allem Pflanzen. Die Nutria hat auffällige **weiße Tasthaare** und nur hinten Schwimmhäute. ⚠
    - Frage: Was frisst der Fischotter, im Gegensatz zu Nutria und Bisam?
-   - ✔ vor allem Fisch und andere Tiere · ✘ nur Gras · ✘ nur Rinde
+   - ✔ vor allem Fisch und andere Tiere · ✘ nur Gras, Wurzeln und Blätter vom Ufer · ✘ nur Rinde
 3. Sein **Trittsiegel** ist etwa **7 cm lang**, breit und fast quadratisch, manchmal mit sichtbaren Schwimmhäuten. Oft sieht man eine **Schleifspur vom Schwanz**.
    - Frage: Woran erkennst du seine Spur?
    - ✔ breite Abdrücke mit Schleifspur des Schwanzes · ✘ zwei schmale Hufe · ✘ nur ein kleiner Punkt

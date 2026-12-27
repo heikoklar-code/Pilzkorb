@@ -33,7 +33,7 @@ Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; 
    - ✔ Champignons haben rosa bis braune Lamellen, er hat weiße. · ✘ Am Geschmack. · ✘ Gar nicht möglich.
 2. Verwechslung droht mit dem **Schafchampignon**. Darum zählt immer die Lamellenfarbe und die Stielbasis.
    - Frage: Welche Art kann mit ihm verwechselt werden?
-   - ✔ der Schafchampignon · ✘ der Steinpilz · ✘ der Pfifferling
+   - ✔ der Schafchampignon · ✘ der Fichtensteinpilz mit seinen Röhren · ✘ der Pfifferling
 3. Sein Geruch ist **süßlich, rettichartig** und unangenehm. Auf den Geruch allein darf man sich nicht verlassen.
    - Frage: Wie riecht er?
    - ✔ süßlich und rettichartig · ✘ nach frischem Brot · ✘ nach Erdbeeren
@@ -46,7 +46,7 @@ Quellen: Giftinformationszentrale Bonn (GIZ) „Weißer Knollenblätterpilz“; 
    - ✔ Die Zellen können keine neuen Eiweiße mehr bauen. · ✘ Es betäubt nur die Zunge. · ✘ Es macht die Zähne locker.
 2. Meist bleibt man **6 bis 15 Stunden** ohne Beschwerden, selten bis 24. Je **kürzer** diese Ruhe ist, desto **schwerer** verläuft die Vergiftung meist.
    - Frage: Was bedeutet eine kurze beschwerdefreie Zeit?
-   - ✔ Die Vergiftung verläuft eher schwerer. · ✘ Die Menge war harmlos. · ✘ Man hat die Gefahr schon hinter sich.
+   - ✔ Die Vergiftung verläuft eher schwerer. · ✘ Die Menge war harmlos. · ✘ Man hat die Gefahr damit schon sicher hinter sich gebracht.
 3. Nach heftigem Brechdurchfall scheint es etwa **24 bis 48 Stunden** nach dem Essen **besser** zu werden. Das täuscht: Jetzt können **Leber und Nieren versagen**.
    - Frage: Was bedeutet die Besserung am zweiten Tag?
    - ✔ Sie kann täuschen, das Organversagen folgt. · ✘ Das Gift ist vollständig abgebaut. · ✘ Es war nur ein verdorbener Magen.

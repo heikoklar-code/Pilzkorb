@@ -4,7 +4,7 @@ Kategorie: Am Bach · Bild im Spiel: `fisch_forelle` · Angeln nur mit Fischerei
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Bachforelle hat an den Seiten **rote und schwarze Punkte**, die roten oft mit hellem Rand. Zwischen Rückenflosse und Schwanz sitzt eine kleine **Fettflosse** ohne Strahlen. Sie ist das Kennzeichen der Lachsfische.
    - Frage: Woran erkennst du die Bachforelle am leichtesten?
-   - ✔ an den roten Punkten an den Seiten · ✘ an den blauen Streifen am Bauch · ✘ an den langen Bartfäden am Maul
+   - ✔ an den roten Punkten an den Seiten · ✘ an den blauen Längsstreifen unten am Bauch · ✘ an den langen Bartfäden am Maul
 2. Wer angeln will, braucht in Deutschland zwei Papiere: den **Fischereischein** (nach einer Prüfung) und einen **Erlaubnisschein** für genau dieses Gewässer. Wer ohne Erlaubnis angelt, begeht **Fischwilderei** und macht sich strafbar.
    - Frage: Was brauchst du, um an einem Bach Forellen zu angeln?
    - ✔ Fischereischein und Erlaubnisschein für das Gewässer · ✘ nur eine Angel und gutes Wetter · ✘ eine Erlaubnis vom Förster
@@ -23,7 +23,7 @@ Quellen: NABU „Die Bachforelle im Porträt“; Merkblatt Bayern „Fischereire
    - ✔ hinter Steinen und unter Wurzeln, mit dem Kopf zur Strömung · ✘ mitten im Bach an der Wasseroberfläche · ✘ im Schlamm vergraben
 3. Die Forelle laicht im **Spätherbst und Winter** (etwa Oktober bis Januar). Das Weibchen schlägt mit dem Schwanz eine Grube in den Kies und legt dort die Eier ab. Die Eier entwickeln sich **wochenlang im Kies**.
    - Frage: Wann legt die Bachforelle ihre Eier ab?
-   - ✔ im Spätherbst und Winter · ✘ im Hochsommer · ✘ an Ostern
+   - ✔ im Spätherbst und Winter · ✘ mitten im warmen Hochsommer · ✘ an Ostern
 
 Quellen: NABU „Die Bachforelle im Porträt“; Landesanstalt für Umwelt Baden-Württemberg / KEA-BW „Steckbrief Bachforelle“; NABU „Die Forellen sind Fische des Jahres 2013“.
 
@@ -33,7 +33,7 @@ Quellen: NABU „Die Bachforelle im Porträt“; Landesanstalt für Umwelt Baden
    - ✔ Sie hat ein rosa Seitenband und Punkte auf der Schwanzflosse. · ✘ Sie hat gar keine Punkte am Körper. · ✘ Sie hat einen roten Bart am Maul.
 2. Die **Äsche** lebt oft im selben Fluss. Sie hat eine **große, fahnenartige Rückenflosse**, ein kleines Maul und keine roten Punkte. Für Äschen gelten andere Schonzeiten und Mindestmaße, darum muss man die beiden sicher auseinanderhalten.
    - Frage: Woran erkennst du die Äsche neben der Forelle?
-   - ✔ an der großen, fahnenartigen Rückenflosse · ✘ an den roten Punkten · ✘ an den Stacheln am Kopf
+   - ✔ an der großen, fahnenartigen Rückenflosse · ✘ an den roten Punkten · ✘ an den vielen kleinen Stacheln oben auf dem Kopf
 3. Die Farbe der Bachforelle ist **je nach Gewässer sehr verschieden**: über hellem Kies eher hell, in dunklen Moorbächen fast schwarz. Darum nie nur nach der Farbe bestimmen, sondern **mehrere Merkmale** prüfen: Punkte, Fettflosse, Schwanzflosse.
    - Frage: Warum bestimmt man eine Forelle nicht nur nach ihrer Farbe?
    - ✔ Die Farbe wechselt stark je nach Gewässer. · ✘ Forellen sind immer gleich gefärbt. · ✘ Die Farbe sieht man unter Wasser nie.
@@ -49,7 +49,7 @@ Quellen: NABU „Die Forellen sind Fische des Jahres 2013“; Kanton Solothurn �
    - ✔ Er verstopft die Lücken, die Eier bekommen keinen Sauerstoff. · ✘ Er drückt die Eier zusammen, bis die Schale zerbricht. · ✘ Er lockt Würmer an, die alle Eier sofort auffressen.
 3. Zum Laichen wandern Forellen **bachaufwärts**, doch Wehre, Abstürze und Rohre versperren oft den Weg. In Deutschland wurden rund **55 000 solcher Querbauwerke** gezählt. **Fischtreppen** und **Umgehungsbäche** öffnen den Weg wieder.
    - Frage: Wozu baut man an einem Wehr eine Fischtreppe?
-   - ✔ damit Fische wieder bachaufwärts wandern können · ✘ damit das Wasser dort schneller abfließen kann · ✘ damit Angler die Fische dort leichter fangen
+   - ✔ damit Fische wieder bachaufwärts wandern können · ✘ damit das Wasser dort schneller abfließen kann · ✘ damit Angler die Fische an dieser Stelle leichter fangen können
 
 Quellen: Wasserhaushaltsgesetz § 34 und § 38; TU München, Pressemitteilung zu Kieslaichern und Feinsediment (2004); Umweltbundesamt „Gewässerdurchgängigkeit“; Antwort der Bundesregierung an den Bundestag (Querbauwerke).
 

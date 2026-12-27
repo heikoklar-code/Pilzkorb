@@ -7,7 +7,7 @@ Kategorie: Vögel · Bild im Spiel: `maeusebussard`
    - ✔ an einem hellen Band quer über der Brust · ✘ an einem tief gegabelten Schwanz · ✘ an einem roten Kopf
 2. Sein Ruf ist ein lautes, fallendes **„hiäääh“**, fast wie das **Miauen einer Katze**. Man hört es oft, wenn er hoch am Himmel kreist.
    - Frage: Wie klingt der Ruf des Mäusebussards?
-   - ✔ wie ein lang gezogenes Katzen-Miauen · ✘ wie ein tiefes Hundebellen · ✘ wie ein schnelles Trommeln
+   - ✔ wie ein lang gezogenes Katzen-Miauen · ✘ wie ein tiefes, kurzes Hundebellen am Waldrand · ✘ wie ein schnelles Trommeln
 3. Greifvögel haben **scharfe Krallen und einen Hakenschnabel**. Einen verletzten Bussard fasst man **nie mit bloßen Händen** an. Besser: eine Jacke oder Decke überwerfen, mit dicken Handschuhen in einen Karton mit Luftlöchern setzen und eine **Wildvogel- oder Greifvogelstation** anrufen.
    - Frage: Wie hilfst du einem verletzten Bussard am sichersten?
    - ✔ mit Decke und dicken Handschuhen in einen Karton setzen und eine Station anrufen · ✘ mit bloßen Händen hochnehmen und streicheln · ✘ ihm Wasser in den Schnabel gießen
@@ -23,14 +23,14 @@ Quellen: NABU „Mäusebussard“ (Vogelporträt: Größe, Färbung, helle Querb
    - ✔ hoch in Bäumen am Waldrand oder im Feldgehölz · ✘ am Boden mitten im Acker · ✘ in einer Höhle im Bach
 3. Bei uns ist er meist **Standvogel**, also das ganze Jahr da. Die Eier (2 bis 3) liegen ab **Mitte März bis April** im Horst. Im **Winter frisst er viel Aas**, zum Beispiel überfahrene Tiere an der Straße.
    - Frage: Was frisst der Mäusebussard im Winter oft?
-   - ✔ viel Aas, zum Beispiel überfahrene Tiere · ✘ nur Beeren und Nüsse · ✘ gar nichts, er hält Winterschlaf
+   - ✔ viel Aas, zum Beispiel überfahrene Tiere · ✘ nur Beeren und Nüsse · ✘ gar nichts, denn er hält die ganze Zeit Winterschlaf
 
 Quellen: NABU „Mäusebussard“ (Sitzwarte, Brutplätze, Nest in hohen Bäumen, Standvogel, im Winter viel Aas); Deutsche Wildtier Stiftung, Ratgeber Greifvögel („Der große braune Vogel, der an der Autobahn auf einem Pfahl sitzt“, Nest auf Einzelbäumen und am Gehölzrand, nutzen oft dasselbe Nest); Wikipedia „Mäusebussard“ (Legebeginn ab Mitte März, 2 bis 3 Eier, Straßenverkehrsopfer als Nahrung).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Rotmilan** ist etwas größer, **rostrot** mit hellgrauem Kopf und hat einen **tief gegabelten Schwanz**. Der Mäusebussard hat einen kurzen, **runden, gefächerten Schwanz**.
    - Frage: Woran erkennst du den Rotmilan im Flug sofort?
-   - ✔ am tief gegabelten Schwanz · ✘ am kurzen, runden Schwanz · ✘ an seinem Katzen-Miauen
+   - ✔ am tief gegabelten Schwanz · ✘ am kurzen, rund gefächerten Schwanz · ✘ an seinem Katzen-Miauen
 2. Der **Wespenbussard** sieht ähnlich aus, hat aber einen **kleinen, taubenartigen Kopf** und einen längeren Schwanz mit **wenigen breiten dunklen Binden**. Der Mäusebussard hat einen größeren Kopf und viele **feine, dichte Querbänder** am Schwanz. Der Wespenbussard kommt erst im Mai aus Afrika und gräbt **Wespennester** aus.
    - Frage: Woran unterscheidest du den Wespenbussard vom Mäusebussard?
    - ✔ kleiner, taubenartiger Kopf und wenige breite Schwanzbinden · ✘ ganz roter Bauch und gelbe Füße · ✘ er ist doppelt so groß wie ein Adler
@@ -69,7 +69,7 @@ Quellen: Bundesjagdgesetz § 2 und Bundesjagdzeitenverordnung (keine Jagdzeit); 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Bauernkniff, heute noch empfohlen: **Sitzstangen** auf Feld und Wiese, etwa **3 m hoch**, stabil und mit Querholz. Von dort jagen Bussarde Mäuse. **Nicht neben Straßen oder Bahnlinien** aufstellen.
    - Frage: Wo stellt man eine Sitzstange besser nicht auf?
-   - ✔ direkt neben Straßen oder Bahnlinien · ✘ mitten auf einer großen Wiese · ✘ am Feldrand mit freiem Blick
+   - ✔ direkt neben Straßen oder Bahnlinien · ✘ mitten auf einer großen Wiese mit freiem Blick · ✘ am Feldrand mit freiem Blick
 2. Die alte Meinung, der Bussard sei ein **Hühnerdieb** und Feind des Niederwilds, ist meist **falsch**. Er frisst vor allem **Wühlmäuse**, dazu Aas, Frösche und Regenwürmer, nur gelegentlich Vögel.
    - Frage: Was frisst der Mäusebussard vor allem?
    - ✔ Wühlmäuse und andere kleine Säugetiere · ✘ ausgewachsene Hühner vom Hof · ✘ Körner und Beeren vom Feld

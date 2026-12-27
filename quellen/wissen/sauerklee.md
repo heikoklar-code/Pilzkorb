@@ -20,7 +20,7 @@ Quellen: Universität Bayreuth, Artenkenntnis „Oxalis acetosella“; Spektrum 
    - ✔ im schattigen Wald, oft auf alten Baumstümpfen · ✘ in der prallen Sonne auf Äckern · ✘ im Wasser
 2. Er blüht von **April bis Mai**. Die Blüten sind **weiß mit feinen violetten Adern** und sitzen einzeln an langen Stielen.
    - Frage: Wie sehen die Blüten des Wald-Sauerklees aus?
-   - ✔ weiß mit violetten Adern · ✘ gelb wie Löwenzahn · ✘ rote Kugeln
+   - ✔ weiß mit violetten Adern · ✘ leuchtend gelb wie beim Löwenzahn · ✘ rote Kugeln
 3. Er ist **mehrjährig** und wächst aus einem **kriechenden Wurzelstock**. Darum bildet er oft dichte Teppiche.
    - Frage: Warum bildet Sauerklee oft dichte Teppiche?
    - ✔ weil er aus einem kriechenden Wurzelstock wächst · ✘ weil jemand ihn sät · ✘ weil er auf Bäume klettert
@@ -33,7 +33,7 @@ Quellen: Universität Bayreuth, Artenkenntnis; Friedrich Verlag „Spannende Ent
    - ✔ Weißklee hat kugelige Blütenköpfchen, Sauerklee einzelne Schalenblüten. · ✘ Sauerklee hat Kugelblüten. · ✘ Es gibt keinen Unterschied.
 2. Das giftige **Buschwindröschen** wächst zur selben Zeit an denselben Stellen und blüht auch weiß. Seine Blätter sind aber **tief zerschlitzt**, nicht dreiteilig-herzförmig. Im Zweifel nichts pflücken.
    - Frage: Welche giftige Pflanze wächst oft neben dem Sauerklee?
-   - ✔ das Buschwindröschen · ✘ die Brombeere · ✘ der Löwenzahn
+   - ✔ das Buschwindröschen · ✘ die stachelige Brombeere · ✘ der Löwenzahn
 3. Der **Glücksklee**, den man zu Silvester verschenkt, ist auch ein Sauerklee, aber aus Mexiko und mit **vier** Blättchen. Ein Vierblättriges im Wald ist also eher ein seltener Zufall beim echten Klee.
    - Frage: Zu welcher Pflanzengruppe gehört der Glücksklee aus dem Blumenladen?
    - ✔ zu den Sauerkleegewächsen · ✘ zu den Pilzen · ✘ zum Weißklee
@@ -56,7 +56,7 @@ Quellen: gartenjournal.net „Klee im Wald“ (Falten bei Sonne und nachts, Gele
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein paar Blätter geben **Salat, Quark oder Kräuterbutter** eine frische, saure Note. Als Würze reicht eine Handvoll für die ganze Familie.
    - Frage: Wofür nimmt man Sauerklee in der Küche?
-   - ✔ als saure Würze für Salat oder Quark · ✘ als Hauptgericht · ✘ als Brotteig
+   - ✔ als saure Würze für Salat oder Quark · ✘ als Hauptgericht, in großen Mengen wie Spinat · ✘ als Brotteig
 2. **Blanchiert** man die Blätter (kurz in kochendes Wasser) und gießt das Wasser weg, sinkt der Gehalt an Oxalsäure.
    - Frage: Wie kann man die Oxalsäure im Sauerklee verringern?
    - ✔ kurz blanchieren und das Wasser weggießen · ✘ in der Sonne trocknen · ✘ mit Zucker bestreuen
@@ -69,7 +69,7 @@ Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (B
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die **Oxalsäure** hat ihren Namen vom Sauerklee: Auf Latein heißt er **Oxalis**, von griechisch „oxys“ = sauer.
    - Frage: Nach welcher Pflanze ist die Oxalsäure benannt?
-   - ✔ nach dem Sauerklee (Oxalis) · ✘ nach der Eiche · ✘ nach dem Ochsen
+   - ✔ nach dem Sauerklee (Oxalis) · ✘ nach der Eiche · ✘ nach dem Ochsen, der ihn besonders gern fraß
 2. Wanderer kauten früher gern ein Blatt Sauerklee gegen den Durst. Das ist in Ordnung, solange es **bei ein paar Blättern** bleibt.
    - Frage: Was gilt für Sauerklee als Erfrischung beim Wandern?
    - ✔ ein paar Blätter sind in Ordnung, nicht mehr · ✘ man kann ihn statt Wasser essen · ✘ er ist immer giftig
@@ -85,7 +85,7 @@ Quellen: Spektrum Lexikon „Sauerklee“ (Name von der Oxalsäure); Schwäbisch
    - ✔ Er schleudert sie selbst bis etwa einen Meter weit. · ✘ Der Wind trägt sie mit Schirmchen kilometerweit. · ✘ Sie fallen erst, wenn die Pflanze verfault ist.
 2. Er hat **zwei Arten von Blüten**: die weißen offenen im Frühling für Insekten und später **unscheinbare geschlossene**, die sich **selbst bestäuben**. Diese bringen oft sogar mehr Samen. So sät er sich auch unter dichtem Laubdach aus.
    - Frage: Was leisten die geschlossenen Blüten des Sauerklees?
-   - ✔ Sie bestäuben sich selbst und bilden Samen. · ✘ Sie speichern nur Wasser für den Sommer. · ✘ Sie sind kranke Blüten ohne jeden Nutzen.
+   - ✔ Sie bestäuben sich selbst und bilden Samen. · ✘ Sie speichern nur Wasser für trockene Sommerwochen. · ✘ Sie sind kranke Blüten ohne jeden Nutzen.
 3. Weitergeben heißt: nur **einzelne Blätter** aus großen Beständen pflücken, nichts mit Wurzelstock ausreißen, in **Naturschutzgebieten** nichts nehmen. Kindern gibt man **ein Blatt** zum Probieren und sagt dazu: **nur wenig**.
    - Frage: Was erklärst du Kindern beim Sauerklee?
    - ✔ Ein Blatt schmeckt gut, viele sind nicht gesund. · ✘ Sie dürfen so viel essen, wie sie wollen. · ✘ Er ist schon beim Anfassen tödlich.

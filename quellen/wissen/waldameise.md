@@ -7,7 +7,7 @@ Kategorie: Insekten · Bild im Spiel: `ameise`
    - ✔ Kopf und Brust rotbraun, Hinterleib schwarz · ✘ ganz grün · ✘ gelb mit schwarzen Streifen
 2. Sie baut große **Hügel aus Nadeln und kleinen Zweigen**, oft über einem alten Baumstumpf. Unter der Kuppel liegt ein Nest tief in der Erde. In einem Hügel leben **200.000 bis zwei Millionen** Ameisen.
    - Frage: Woraus baut die Rote Waldameise ihren Hügel?
-   - ✔ aus Nadeln und kleinen Zweigen · ✘ aus Lehm wie eine Schwalbe · ✘ aus Papier wie eine Wespe
+   - ✔ aus Nadeln und kleinen Zweigen · ✘ aus Lehm wie eine Schwalbe · ✘ aus zerkautem Holz wie eine Wespe
 3. Sie hat **keinen Stachel**. Sie wehrt sich, indem sie **beißt und Ameisensäure spritzt**. Das brennt, ist bei uns aber harmlos. Schwillt eine Stelle großflächig an, kann es eine Allergie sein: dann zum Arzt.
    - Frage: Wie wehrt sich die Rote Waldameise?
    - ✔ Sie beißt und spritzt Ameisensäure. · ✘ Sie sticht mit einem Giftstachel. · ✘ Sie wehrt sich gar nicht.
@@ -23,14 +23,14 @@ Quellen: Planet Wissen „Rote Waldameise“; Spektrum Lexikon der Biologie „R
    - ✔ Sie wärmen sich in der Sonne und tragen die Wärme ins Nest. · ✘ Sie wollen umziehen. · ✘ Sie warten auf Regen.
 3. Der Hügel ist ein **Wärmespeicher**: Von April bis Herbst ist es darin meist 20 bis 30 °C warm. Im Winter ruhen die Ameisen tief unten im Erdnest.
    - Frage: Wo verbringen Waldameisen den Winter?
-   - ✔ tief unten im Erdnest unter dem Hügel · ✘ in Häusern · ✘ sie fliegen in den Süden
+   - ✔ tief unten im Erdnest unter dem Hügel · ✘ in Häusern · ✘ sie fliegen gemeinsam in den warmen Süden
 
 Quellen: Planet Wissen; NABU „Das Ameisenjahr: Vom Ausschwärmen bis zur Winterruhe“; waldwissen.net „Waldameisen in der Schweiz“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. In Deutschland gibt es rund **120 Ameisenarten**. Die großen Nadelhügel bauen nur die **hügelbauenden Waldameisen**. Die kleinen Ameisen im Garten unter Steinen gehören zu anderen Arten.
    - Frage: Welche Ameisen bauen große Hügel aus Nadeln?
-   - ✔ die hügelbauenden Waldameisen · ✘ alle Gartenameisen · ✘ nur Termiten
+   - ✔ die hügelbauenden Waldameisen · ✘ alle Ameisen, die im Garten leben · ✘ nur Termiten
 2. Ameisen **mit Flügeln** sind keine neue Art. Es sind junge **Königinnen und Männchen**, die zum Hochzeitsflug ausschwärmen. Danach werfen die Königinnen ihre Flügel ab.
    - Frage: Was sind Ameisen mit Flügeln?
    - ✔ junge Königinnen und Männchen beim Hochzeitsflug · ✘ eine gefährliche fremde Art · ✘ kranke Ameisen

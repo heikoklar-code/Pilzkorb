@@ -20,7 +20,7 @@ Quellen: naturadb.de „Hippophae rhamnoides“ (Wuchs, Blätter, Früchte, Zwei
    - ✔ in voller Sonne auf lockerem Boden · ✘ im tiefen Schatten unter Fichten · ✘ in dauernd nassem, schwerem Lehm
 2. Wild heimisch ist er in Deutschland nur an **wenigen Küstenabschnitten**. Anderswo ist er oft **gepflanzt**. ⚠ An Küsten liegen viele Flächen im **Naturschutz**: Erst Schilder prüfen.
    - Frage: Wo wächst Sanddorn in Deutschland wirklich wild?
-   - ✔ nur an wenigen Küstenabschnitten · ✘ in allen Wäldern des Landes · ✘ vor allem in Hochmooren
+   - ✔ nur an wenigen Küstenabschnitten · ✘ in allen größeren Wäldern des ganzen Landes · ✘ vor allem in Hochmooren
 3. Er blüht **März bis Mai** noch **vor den Blättern**. Die Früchte reifen je nach Sorte ab **Ende Juli bis Oktober**, typisch ab **Mitte September**, wenn sie orange sind.
    - Frage: Wann sind die meisten Sanddornfrüchte erntereif?
    - ✔ ab etwa Mitte September, wenn sie orange sind · ✘ im März noch vor den Blättern · ✘ erst im nächsten Sommer
@@ -33,7 +33,7 @@ Quellen: naturadb.de „Hippophae rhamnoides“ (Verbreitung, Blüte); Sächsisc
    - ✔ an kurzen, ährenartigen Blütenständen · ✘ an großen weißen Blütenschirmen · ✘ an gelben hängenden Trauben
 2. Die **Berberitze** hat auch Dornen und Beeren, aber **rote, längliche** Früchte in **hängenden Trauben** und **breitere Blätter** mit stachelig gezähntem Rand. Sanddorn ist **orange** und **silbrig** belaubt.
    - Frage: Rote längliche Beeren in hängenden Trauben: Was ist es eher?
-   - ✔ eine Berberitze, kein Sanddorn · ✘ ein besonders reifer Sanddorn · ✘ ein Sanddorn im Frühling
+   - ✔ eine Berberitze, kein Sanddorn · ✘ ein überreifer Sanddorn, der länglich wird · ✘ ein Sanddorn im Frühling
 3. Überreife Früchte **verblassen** in der Farbe und verlieren **Geschmack**. Ein kräftiges Orange zeigt den **richtigen Zeitpunkt**.
    - Frage: Woran merkst du, dass du zu spät erntest?
    - ✔ die Farbe verblasst und der Geschmack lässt nach · ✘ die Beeren werden plötzlich schwarz und süß · ✘ die Blätter färben sich blau

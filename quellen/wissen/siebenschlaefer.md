@@ -49,7 +49,7 @@ Quellen: Hessen, Bilch-Leitfaden (Wildtierhilfe Odenwald); waldwissen.net, „Sc
    - ✔ es gibt wenig oder keinen Nachwuchs · ✘ er bekommt doppelt so viele Junge · ✘ er bleibt den ganzen Winter wach
 3. Seine Feinde sind **Baummarder** und **Waldkauz**, im Winter wühlen **Wildschweine** nach den Schläfern.
    - Frage: Wer gehört zu seinen Feinden?
-   - ✔ Baummarder und Waldkauz · ✘ Reh und Feldhase · ✘ Frosch und Kröte
+   - ✔ Baummarder und Waldkauz · ✘ Reh und Feldhase · ✘ Grasfrosch, Erdkröte und Molch
 
 Quellen: NABU, Porträt „Siebenschläfer“; Hessen, Bilch-Leitfaden (Wildtierhilfe Odenwald); waldwissen.net, „Schäden durch Siebenschläfer“.
 

@@ -72,7 +72,7 @@ Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes hei
    - ✔ Ihr Kernholz hält Regen und Schnee lange aus. · ✘ Sie brennt besonders schlecht. · ✘ Sie wiegt fast nichts.
 2. Alte Regel: **„Lärche braucht keinen Anstrich.“** Prüfen: Für das **Kernholz** stimmt das, es hält auch unbehandelt lange. Es wird mit der Zeit aber **silbergrau**. Das ist **kein Fäulnis-Zeichen**, sondern normal bei jedem Holz draußen.
    - Frage: Was bedeutet es, wenn unbehandeltes Lärchenholz draußen silbergrau wird?
-   - ✔ Das ist normal und kein Zeichen von Fäulnis. · ✘ Das Holz ist verfault und muss weg. · ✘ Das Holz wurde vergiftet.
+   - ✔ Das ist normal und kein Zeichen von Fäulnis. · ✘ Das Holz ist bereits verfault und muss rasch weg. · ✘ Das Holz wurde vergiftet.
 3. Früher **bohrte man Lärchen an**, um ihr Harz zu gewinnen, zum Beispiel für **Lacke und Kleber**. Heute gilt: Lebende Bäume nicht anbohren oder anritzen und Harz nicht tief abkratzen. Das Harz **verschließt die Wunden** des Baumes und schützt ihn vor Pilzen und Bakterien. Wofür man Lärchenharz früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Warum kratzt man Harz nicht tief von einer lebenden Lärche ab?
    - ✔ Das Harz verschließt die Wunde und schützt den Baum vor Pilzen. · ✘ Weil das Harz an der Luft giftig wird. · ✘ Weil der Baum sonst im Winter grün bleibt.

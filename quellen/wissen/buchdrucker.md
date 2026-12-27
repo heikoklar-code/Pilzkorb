@@ -17,7 +17,7 @@ Quellen: LfL Bayern Merkblatt 14 „Borkenkäfer“; waldwissen.net „Biologie 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er fliegt ab etwa **April bis September**, sobald es wärmer als rund **16,5 °C** ist.
    - Frage: Wann schwärmt der Buchdrucker aus?
-   - ✔ an warmen Tagen ab April · ✘ nur bei Schnee · ✘ nur in Neumondnächten
+   - ✔ an warmen Tagen ab April · ✘ nur an kalten Tagen, wenn Schnee liegt · ✘ nur in Neumondnächten
 2. Gefährdet sind vor allem **sonnige Waldränder**, alte Befallsstellen vom Vorjahr und Fichten neben **liegendem Fichtenholz**.
    - Frage: Wo sucht man zuerst nach Befall?
    - ✔ an sonnigen Rändern und bei liegendem Holz · ✘ tief im nassen Moor · ✘ an jungen Obstbäumen im Garten

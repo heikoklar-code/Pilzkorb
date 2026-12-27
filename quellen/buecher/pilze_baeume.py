@@ -54,16 +54,16 @@ LERNEN = {
  'birkenporling': {
   'merk': ['Den Birkenporling findest du nur an Birken.', 'Für den Sud nimmt man junge, feste Pilze mit weißer Unterseite und kocht sie eine halbe Stunde.', 'Beim Menschen ist er noch nicht untersucht, darum in Maßen.'],
   'fragen': [['Welche Pilze nimmst du?', 'junge, feste mit weißer Unterseite', 'alte, weiche', 'egal welche'],
-             ['Wie bereitest du den Sud?', 'eine halbe Stunde leise köcheln', 'kurz heißes Wasser darüber', 'roh essen'],
-             ['Wer lässt ihn weg?', 'Schwangere und Kinder', 'alle Erwachsenen', 'niemand']]},
+             ['Wie bereitest du den Sud?', 'eine halbe Stunde leise köcheln', 'nur kurz heißes Wasser darüber gießen', 'roh essen'],
+             ['Wer lässt ihn weg?', 'Schwangere und Kinder', 'alle Erwachsenen', 'gar niemand, er ist für alle gut']]},
  'judasohr': {
   'merk': ['Judasohren wachsen vor allem am Holunder.', 'Sie werden immer mindestens eine Viertelstunde gekocht.', 'Die Gurgelmilch wird ausgespuckt, und nichts kommt in die Augen.'],
   'fragen': [['Wo findest du Judasohren am häufigsten?', 'am Holunder', 'an der Fichte', 'auf der Wiese'],
-             ['Wie lange köcheln sie mindestens?', 'fünfzehn Minuten', 'eine Minute', 'gar nicht'],
+             ['Wie lange köcheln sie mindestens?', 'fünfzehn Minuten', 'nur eine ganz kurze Minute', 'gar nicht'],
              ['Was machst du mit der Gurgelmilch?', 'gurgeln und ausspucken', 'in die Augen träufeln', 'ungekocht trinken']]},
  'laerchenharz': {
   'merk': ['Gesammelt wird nur Harz, das der Baum selbst abgegeben hat.', 'Harz schmilzt nur im Wasserbad.', 'Vor dem ersten Mal gibt es die Probe am Arm.'],
-  'fragen': [['Woher nimmst du das Harz?', 'was schon herausgetropft ist', 'aus einem Bohrloch', 'vom angeritzten Stamm'],
+  'fragen': [['Woher nimmst du das Harz?', 'was schon herausgetropft ist', 'aus einem tief gebohrten Loch im Stamm', 'vom angeritzten Stamm'],
              ['Wie schmilzt du es?', 'im Wasserbad', 'auf offener Flamme', 'im Backofen bei voller Hitze'],
              ['Was tust du vor dem ersten Gebrauch?', 'einen Tupfer am Arm probieren', 'gleich alles eincremen', 'kosten']]},
  'schwarzerle': {

@@ -69,7 +69,7 @@ Quellen: NABU, Bauanleitung Waldkauzkasten; Bundschuh 16 (2013), Beobachtungen z
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher galt er als **Totenvogel**: „Ku witt“ hörte man als „**Komm mit**“. Käuze wurden deshalb verfolgt und an Türen genagelt. Der Ruf ist nur Vogelsprache.
    - Frage: Was bedeutet der Ruf „Ku witt“ wirklich?
-   - ✔ so verständigen sich die Käuze · ✘ er kündigt einen Todesfall an · ✘ er warnt vor einem Unwetter
+   - ✔ so verständigen sich die Käuze · ✘ er kündigt einen Todesfall an · ✘ er warnt vor einem schweren Unwetter
 2. Erklärt wird der Glaube so: Bei **Nachtwachen** an Krankenbetten brannte Licht. Es lockte Nachtfalter an und damit auch den Kauz ans Fenster.
    - Frage: Warum saß der Kauz oft am Fenster von Kranken?
    - ✔ das Licht lockte Beute an das Haus · ✘ er spürte den nahen Tod · ✘ er suchte im Haus nach Wärme

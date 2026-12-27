@@ -49,7 +49,7 @@ Quellen: ANL Bayern „Gewässer entdecken“ (Wasserassel); Spektrum, Lexikon d
    - ✔ Fischen und der Wasseramsel · ✘ Rehen und Wildschweinen · ✘ Honigbienen und Hummeln
 3. Das Männchen hält das Weibchen **fest**, bis es sich häutet. Die Eier reifen in einer **Bruttasche**. Es schlüpfen gleich **fertige kleine Krebse**, keine Larven.
    - Frage: Was schlüpft aus den Eiern des Bachflohkrebses?
-   - ✔ fertige winzige Flohkrebse · ✘ wurmförmige Maden · ✘ geflügelte Insekten
+   - ✔ fertige winzige Flohkrebse · ✘ wurmförmige Maden · ✘ kleine Insekten, die schon Flügel haben
 
 Quellen: Wikipedia „Gewöhnlicher Flohkrebs“ (Laubwahl, Pilzbewuchs, Paarung); BUND Mecklenburg-Vorpommern „In einem Bächlein helle“ (Wasseramsel); Umweltinstitut Vorarlberg 2023 (Fischnahrung); Spektrum, Lexikon der Biologie „Flohkrebse“ (kein Larvenstadium).
 
@@ -59,7 +59,7 @@ Quellen: Wikipedia „Gewöhnlicher Flohkrebs“ (Laubwahl, Pilzbewuchs, Paarung
    - ✔ Uferbäume stehen lassen oder heimische pflanzen · ✘ das Ufer kahl mähen und Laub ausräumen · ✘ den Bach breit und flach in die Sonne legen
 2. Ein **bewachsener Uferstreifen** fängt ab, was vom Acker in den Bach gespült wird. In **80 Prozent** der untersuchten Bäche der Agrarlandschaft lagen Pflanzenschutzmittel über den Grenzwerten.
    - Frage: Wozu dient ein bewachsener Streifen zwischen Acker und Bach?
-   - ✔ Er hält Spritzmittel vom Wasser zurück. · ✘ Er wärmt den Bach im Sommer an. · ✘ Er lockt die Krebse aufs Feld.
+   - ✔ Er hält Spritzmittel vom Wasser zurück. · ✘ Er wärmt den Bach im Sommer zusätzlich an. · ✘ Er lockt die Krebse aufs Feld.
 3. Nach dem Paddeln, Angeln oder Keschern **Ausrüstung reinigen und ganz trocknen lassen**. So reist der Höckerflohkrebs nicht ins nächste Gewässer und verdrängt dort die heimischen Krebse.
    - Frage: Was machst du, bevor du mit dem Boot in ein anderes Gewässer gehst?
    - ✔ alles reinigen und vollständig trocknen · ✘ das Wasser im Boot mitnehmen · ✘ ein paar Krebse als Futter einpacken
@@ -72,7 +72,7 @@ Quellen: Umweltinstitut Vorarlberg 2023 (Hitze, Niedrigwasser); Umweltbundesamt,
    - ✔ Das Wasser hat genug Sauerstoff. · ✘ Das Wasser ist voller Abwasser. · ✘ Der Bach trocknet bald aus.
 2. Ein Blick für Bachkenner: Liegen im Wasser **Blatt-Gerippe**, bei denen nur die Adern übrig sind, waren wahrscheinlich **Flohkrebse** am Werk.
    - Frage: Worauf deuten Blatt-Gerippe im Bach hin?
-   - ✔ auf fressende Flohkrebse · ✘ auf ein Gift im Wasser · ✘ auf einen Fischadler
+   - ✔ auf fressende Flohkrebse · ✘ auf ein starkes Gift im Wasser · ✘ auf einen Fischadler
 3. Flohkrebse sind **keine reinen Laubfresser**. Sie jagen auch Insektenlarven, fressen Aas und sogar **Artgenossen**. Darum setzt man Wildfänge nicht einfach zu anderen Tieren ins Aquarium.
    - Frage: Was fressen Flohkrebse außer Laub noch?
    - ✔ auch kleine Tiere, Aas und Artgenossen · ✘ ausschließlich kleine Steine · ✘ nur Blütenpollen

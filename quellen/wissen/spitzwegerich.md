@@ -7,7 +7,7 @@ Kategorie: Kräuter · Bild im Spiel: `spitzwegerich`
    - ✔ drei bis sieben kräftige Adern gerade nebeneinander der Länge nach · ✘ wie ein feines Netz in alle Richtungen · ✘ man sieht gar keine Adern
 2. Aus der Mitte wachsen **blattlose Stängel** mit einer kleinen, dunkelbraunen **Ähre**. Wenn sie blüht, trägt sie einen Kranz aus **weißen Staubbeuteln** wie ein kleiner Heiligenschein.
    - Frage: Woran erkennt man den blühenden Spitzwegerich?
-   - ✔ an einer braunen Ähre mit einem Kranz weißer Staubbeutel · ✘ an großen gelben Blütenköpfen · ✘ an roten Beeren
+   - ✔ an einer braunen Ähre mit einem Kranz weißer Staubbeutel · ✘ an einem großen gelben Blütenkopf, der sich abends schließt · ✘ an roten Beeren
 3. Giftige Pflanzen mit Blattrosette, wie der junge **Fingerhut**, haben **netzartige Adern** und behaarte, runzlige Blätter. Darum immer auf die geraden Längsadern achten.
    - Frage: Woran unterscheidest du den Spitzwegerich von einer jungen Fingerhut-Rosette?
    - ✔ Spitzwegerich hat gerade Längsadern, Fingerhut netzartige · ✘ Fingerhut hat dieselben geraden Adern · ✘ an der Farbe der Erde
@@ -46,7 +46,7 @@ Quellen: gesundheit.gv.at „Spitzwegerich“ (Fasern, quer schneiden); gartenjo
    - ✔ für die Raupen gefährdeter Scheckenfalter · ✘ für Fische im Teich · ✘ für niemanden, er ist Unkraut
 2. Seine Blüten sind vor allem auf den **Wind** eingestellt, Insekten holen aber auch Blütenstaub. In jeder Blüte erscheint **erst die Narbe** (der weibliche Teil), dann kommen die Staubbeutel. So bestäubt sich eine Blüte nicht gleich selbst.
    - Frage: Was erscheint in einer Wegerich-Blüte zuerst?
-   - ✔ die Narbe, also der weibliche Teil · ✘ die Staubbeutel · ✘ die reifen Samen
+   - ✔ die Narbe, also der weibliche Teil · ✘ die Staubbeutel, also der männliche Teil · ✘ die reifen Samen
 3. Die reifen **Samen** werden bei **Nässe klebrig**. Sie haften an **Schuhen, Pfoten und Rädern** und werden so entlang der Wege verteilt.
    - Frage: Wie kommt der Spitzwegerich an neue Wegränder?
    - ✔ Seine Samen kleben bei Nässe an Schuhen und Pfoten. · ✘ Seine Samen fliegen an kleinen Schirmchen. · ✘ Vögel graben ihn aus und pflanzen ihn neu ein.
@@ -85,7 +85,7 @@ Quellen: yumda Lexikon „Spitzwegerich“ und Hornbach-Pflanzendatenblatt (Notz
    - ✔ Er bremst die Bildung von Nitrat, das ausgewaschen werden kann. · ✘ Er macht den Boden salzig. · ✘ Er holt Nitrat aus dem Grundwasser nach oben in die Blüten.
 2. Seine Wurzel reicht bis etwa **60 cm** tief. In Wiesen mit **flach und tief** wurzelnden Arten wird der Boden dichter durchwurzelt, das hilft in trockenen Jahren.
    - Frage: Wie tief kann die Wurzel des Spitzwegerichs reichen?
-   - ✔ bis etwa 60 Zentimeter · ✘ nur 2 Zentimeter · ✘ mehr als 20 Meter
+   - ✔ bis etwa 60 Zentimeter · ✘ nur 2 Zentimeter · ✘ mehr als 20 Meter, tiefer als bei jedem Baum
 3. Im Garten muss der Rasen nicht wegerichfrei sein. Wer **seltener mäht** oder eine Ecke stehen lässt, schenkt Raupen und Insekten Futter und hat selbst frischen Wegerich.
    - Frage: Wie förderst du Spitzwegerich im Garten?
    - ✔ seltener mähen oder eine Ecke stehen lassen · ✘ jede Woche ganz kurz mähen · ✘ Unkrautvernichter spritzen

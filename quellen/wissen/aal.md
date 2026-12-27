@@ -20,7 +20,7 @@ Quellen: Deutscher Angelfischerverband, Faltblatt „Fisch des Jahres 2025: Aal�
    - ✔ viele Jahre in Flüssen, Seen und Küstengewässern · ✘ nur wenige Tage im Süßwasser, sonst im Eis · ✘ ausschließlich in kalten Quellen im Hochgebirge
 2. Der Aal ist **nachtaktiv**. Tagsüber **versteckt** er sich, nachts sucht er Nahrung und verlässt sich dabei vor allem auf seinen **Geruchssinn**.
    - Frage: Wann und wie sucht der Aal sein Futter?
-   - ✔ nachts und vor allem mit der Nase · ✘ mittags und nur mit den Augen · ✘ im Winter und nur mit dem Gehör
+   - ✔ nachts und vor allem mit der Nase · ✘ mittags und allein mit seinen Augen · ✘ im Winter und nur mit dem Gehör
 3. **Freizeitangeln auf Aal ist im Meer und in Brackgewässern verboten**, etwa an Nord- und Ostsee. Im Binnenland gelten Regeln des Bundeslandes. ⚠ Vor dem Angeln dort Schonzeit und Mindestmaß nachlesen.
    - Frage: Darf ein Freizeitangler an der Ostsee einen Aal fangen?
    - ✔ Nein, im Meer ist das Angeln auf Aal verboten. · ✘ Ja, so viele er will. · ✘ Ja, aber nur am Wochenende.
@@ -82,7 +82,7 @@ Quellen: Spektrum, Lexikon der Biologie „Aale“ (Aristoteles; Eier nicht gefu
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Wasserkraftturbinen** töten viele abwandernde Blankaale, je nach Anlage etwa **5 bis 50 Prozent**. Liegen mehrere Werke hintereinander, addieren sich die Verluste.
    - Frage: Warum sind viele Kraftwerke hintereinander so gefährlich?
-   - ✔ Die Verluste an jedem Werk addieren sich. · ✘ Die Aale werden dort jedes Mal kleiner. · ✘ Die Aale verlernen dabei das Schwimmen.
+   - ✔ Die Verluste an jedem Werk addieren sich. · ✘ Die Aale werden bei jedem Werk ein Stück kleiner. · ✘ Die Aale verlernen dabei das Schwimmen.
 2. Beim **Aaltaxi** fangen Fischer abwandernde Blankaale vor den Kraftwerken und bringen sie **im Becken zur Küste**. An der Weser waren es 2017 bis 2019 rund **12.000 Aale**. Es ist eine Notlösung, bis die Flüsse durchgängig sind.
    - Frage: Was macht das Aaltaxi?
    - ✔ Es bringt Aale an den Kraftwerken vorbei zur Küste. · ✘ Es liefert Räucheraal an Geschäfte. · ✘ Es setzt Aale in Gartenteiche.

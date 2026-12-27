@@ -75,7 +75,7 @@ Quellen: Umweltbundesamt „Ohrwürmer“ und LBV-Handreichung „Ohrwurmtopf“
    - ✔ Er ist dem Gang eines anderen Schädlings gefolgt. · ✘ Er hat den ganzen Apfel ausgehöhlt. · ✘ Er hat dort seine Eier abgelegt.
 3. Der **umgedrehte Blumentopf mit Holzwolle** ist ein alter Gärtnerkniff. Er wirkt nur, wenn man ihn pflegt: Die Füllung alle **ein bis zwei Jahre erneuern**.
    - Frage: Wie oft erneuert man die Füllung im Ohrwurmtopf?
-   - ✔ alle ein bis zwei Jahre · ✘ jeden Tag · ✘ nie, sie hält ewig
+   - ✔ alle ein bis zwei Jahre · ✘ jeden Tag · ✘ nie, das Holzwolle-Nest hält für immer
 
 Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen)
 

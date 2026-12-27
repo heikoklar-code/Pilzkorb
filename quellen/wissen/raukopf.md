@@ -17,7 +17,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Orangefuchsiger Raukopf“ (Merkm
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst vom **Sommer bis in den Spätherbst**, meist im **Laubwald**, gern unter **Eichen und Buchen**. Das ist auch die Zeit der Pfifferlinge.
    - Frage: Wann wächst der Orangefuchsige Raukopf?
-   - ✔ vom Sommer bis in den Spätherbst · ✘ nur im Winter bei Schnee · ✘ nur im März
+   - ✔ vom Sommer bis in den Spätherbst · ✘ nur im Winter bei Schnee · ✘ nur im zeitigen Frühjahr vor dem Laubaustrieb
 2. Er steht manchmal **zwischen Pfifferlingen**. Darum prüft man beim Pfifferlingsammeln **jeden einzelnen Pilz** und rafft nicht alles Orange auf einmal in den Korb.
    - Frage: Warum prüft man beim Pfifferlingsammeln jeden Pilz einzeln?
    - ✔ weil der Raukopf manchmal zwischen Pfifferlingen wächst · ✘ weil Pfifferlinge sonst traurig sind · ✘ weil es das Gesetz verlangt
@@ -49,7 +49,7 @@ Quellen: Planet Wissen „Giftig oder ungiftig?“; Techniker Krankenkasse „F�
    - ✔ starker Durst, Schmerzen in der Nierengegend, wenig Urin · ✘ sofort Juckreiz an den Händen · ✘ nur ein Schnupfen
 3. Das Gift ist **hitzefest**. Kochen, Braten und Trocknen machen den Pilz nicht harmlos. Ein **Gegengift gibt es nicht**.
    - Frage: Wird der Raukopf durch Kochen oder Trocknen ungefährlich?
-   - ✔ Nein, das Gift bleibt erhalten. · ✘ Ja, nach langem Kochen. · ✘ Ja, getrocknet ist er harmlos.
+   - ✔ Nein, das Gift bleibt erhalten. · ✘ Ja, nach langem Kochen. · ✘ Ja, wenn man ihn vorher an der Luft getrocknet hat.
 
 Quellen: Tox Info Suisse, Merkblatt „Orellanus“ (2 bis 17 Tage); Stadt Wien, Marktamt (Tage bis 3 Wochen, Durst, Kopfschmerzen, Nierenschmerzen, Magen-Darm-Beschwerden fehlen meist); DocCheck Flexikon „Orellanus-Syndrom“ (meist 3 bis 14 Tage, hitzestabil, kein Gegengift). ⚠ Die Quellen nennen leicht verschiedene Zeiten. Sicher ist: Es dauert Tage, manchmal Wochen.
 
@@ -59,7 +59,7 @@ Quellen: Tox Info Suisse, Merkblatt „Orellanus“ (2 bis 17 Tage); Stadt Wien,
    - ✔ dass ich vor einigen Tagen Wildpilze gegessen habe · ✘ nichts, das ist zu lange her · ✘ nur, dass ich Durst habe
 2. Bei Verdacht ruft man **sofort den Giftnotruf oder die 112** an, auch wenn es einem noch gut geht. Je früher die Nieren überwacht werden, desto besser. Pilzreste und Putzabfälle hebt man auf, damit Fachleute den Pilz bestimmen können.
    - Frage: Was hebst du nach einer verdächtigen Pilzmahlzeit auf?
-   - ✔ Pilzreste und Putzabfälle für die Bestimmung · ✘ gar nichts, alles sofort wegwerfen · ✘ nur das Rezept
+   - ✔ Pilzreste und Putzabfälle für die Bestimmung · ✘ gar nichts, alles sofort wegwerfen · ✘ nur das Rezept und die Liste der übrigen Zutaten
 3. Die Vergiftung ist sehr ernst: Etwa **die Hälfte** derer, deren Nieren ganz versagen, erholt sich nicht und braucht **dauerhaft Blutwäsche** (Dialyse) oder eine neue Niere. Darum gilt für alle orangebraunen Lamellenpilze: **im Zweifel stehen lassen.**
    - Frage: Was kann nach einer schweren Raukopf-Vergiftung bleiben?
    - ✔ ein dauerhafter Nierenschaden mit Blutwäsche · ✘ nichts, es heilt immer von allein · ✘ nur ein leichter Husten
@@ -72,7 +72,7 @@ Quellen: Stadt Wien, Marktamt; Giftinformationszentren der Länder; BfR „Pilze
    - ✔ Nein, manche Gifte wirken erst nach Tagen. · ✘ Ja, Gift wirkt immer sofort. · ✘ Ja, wenn man gut geschlafen hat.
 2. Auch **Milch trinken** oder **Erbrechen auslösen** hilft hier nicht und kann schaden. Wenn die Beschwerden kommen, ist das Gift längst in den Nieren. Richtig ist nur ärztliche Hilfe.
    - Frage: Hilft Milch bei einer Raukopf-Vergiftung?
-   - ✔ Nein, nur ärztliche Hilfe hilft. · ✘ Ja, Milch schützt die Nieren. · ✘ Ja, zusammen mit Salzwasser.
+   - ✔ Nein, nur ärztliche Hilfe hilft. · ✘ Ja, Milch schützt die Nieren. · ✘ Ja, wenn man reichlich davon mit etwas Salzwasser trinkt.
 3. Man glaubt oft, **getrocknete Pilze** seien entgiftet. Das stimmt nicht: Das Raukopf-Gift bleibt auch im getrockneten Pilz. Getrocknete Pilzmischungen unbekannter Herkunft sind darum riskant.
    - Frage: Ist ein getrockneter Raukopf ungefährlich?
    - ✔ Nein, das Gift bleibt beim Trocknen erhalten. · ✘ Ja, Trocknen zerstört das Gift. · ✘ Ja, wenn er ein Jahr gelagert wurde.

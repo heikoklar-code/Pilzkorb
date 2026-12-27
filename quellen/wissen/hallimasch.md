@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `hallim` · Nur gut gegart essbar, roh giftig
    - ✔ in dichten Büscheln auf Holz und an Baumstümpfen · ✘ einzeln mitten auf der Wiese · ✘ nur unter Birken im Moos
 2. Am Stiel sitzt ein **weißer, häutiger Ring**. Die Lamellen sind jung **weißlich** und werden später bräunlich und fleckig. Das Sporenpulver ist **weiß**.
    - Frage: Welche Farbe haben die Lamellen eines jungen Hallimaschs?
-   - ✔ weißlich, später bräunlich und fleckig · ✘ leuchtend gelbgrün · ✘ schwarz wie Tinte
+   - ✔ weißlich, später bräunlich und fleckig · ✘ leuchtend gelbgrün · ✘ tiefschwarz wie Tinte und dabei zerfließend
 3. Der Hallimasch ist **roh giftig**. Roh oder zu kurz gegart macht er Erbrechen und Durchfall. Er darf **nur gut durchgegart** gegessen werden.
    - Frage: Darf man Hallimasch roh probieren?
    - ✔ Nein, roh ist er giftig, nur gut gegart essbar. · ✘ Ja, roh schmeckt er am besten. · ✘ Ja, wenn er ganz jung ist.
@@ -20,7 +20,7 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Hallima
    - ✔ auf Laub- und Nadelholz, an Stümpfen und auch an lebenden Bäumen · ✘ nur auf frisch gesägten Brettern · ✘ nur auf Holz im Wasser
 2. Die Hauptzeit ist der **Herbst**. Ab Juli zeigen sich erste Pilze, oft erst im **September und Oktober** erscheinen sie **in Massen**.
    - Frage: Wann erscheint der Hallimasch in großen Mengen?
-   - ✔ meist im September und Oktober · ✘ im Februar bei Frost · ✘ nur im Mai
+   - ✔ meist im September und Oktober · ✘ nur im Februar, mitten im strengen Frost · ✘ nur im Mai
 3. Weil er so **massenhaft** auf einmal kommt, ist die Versuchung groß, zu viel zu nehmen. Man erntet nur so viel, wie man **am selben Tag** putzen und kochen kann.
    - Frage: Wie viel Hallimasch nimmst du mit, wenn ein ganzer Stumpf voll ist?
    - ✔ nur so viel, wie ich am selben Tag verarbeiten kann · ✘ alles, was am Stumpf wächst · ✘ so viel, wie in drei Tüten passt
@@ -36,7 +36,7 @@ Quellen: BfR „Risiko Pilze“ (Vorkommen ab Juli, oft erst im September in Mas
    - ✔ Er enthält dasselbe tödliche Gift wie der Knollenblätterpilz. · ✘ Er macht nur einen bitteren Geschmack. · ✘ Er ist nur für Hunde giftig.
 3. Ein guter Prüfschritt ist die **Sporenpulver-Probe**: Den Hut über Nacht mit den Lamellen nach unten auf **weißes und dunkles Papier** legen. Hallimasch gibt **weißes** Pulver. Braunes oder violettbraunes Pulver heißt: **Das ist kein Hallimasch.**
    - Frage: Dein „Hallimasch“ macht braunes Sporenpulver. Was bedeutet das?
-   - ✔ Es ist kein Hallimasch, nicht essen. · ✘ Er ist besonders reif und gut. · ✘ Das Papier war schmutzig.
+   - ✔ Es ist kein Hallimasch, nicht essen. · ✘ Er ist besonders reif und darum sehr würzig. · ✘ Das Papier war schmutzig.
 
 Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf: Lamellen gelb, gelbgrün, graugrün, bitter, nur manschettenartiger Hautrest; Nadelholzhäubling: Gift wie Grüner Knollenblätterpilz, Lamellen zimtbraun, auf morschem Holz); Wikipedia „Grünblättriger Schwefelkopf“ (Sporen dunkel violettbraun); Wikipedia „Honiggelber Hallimasch“ (Sporenpulver weißlich).
 
@@ -46,7 +46,7 @@ Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf: Lamellen gelb, g
    - ✔ durch Trockenheit oder Stress geschwächte · ✘ besonders kräftige und gesunde · ✘ nur solche mit sehr glatter Rinde
 2. Im Boden bildet er **schwarze, wurzelähnliche Schnüre**, die bis zu **3 Meter im Jahr** wachsen und in Wurzeln von Nachbarbäumen eindringen. Ein Hallimasch in den USA bedeckt rund **9 Quadratkilometer**.
    - Frage: Wie erreicht der Hallimasch den Nachbarbaum?
-   - ✔ mit schwarzen Schnüren durch den Boden · ✘ nur mit Sporen, die der Wind trägt · ✘ über Käfer, die seine Hüte fressen
+   - ✔ mit schwarzen Schnüren durch den Boden · ✘ nur mit Sporen, die der Wind trägt · ✘ über Käfer, die seine Hüte fressen und weitertragen
 3. Er zersetzt das Holz an Wurzeln und Stammfuß. Ein befallener Baum kann bei Wind **umstürzen oder brechen**. Darunter rastet man nicht.
    - Frage: Warum rastest du nicht unter einem befallenen Baum?
    - ✔ Er kann seinen Halt verlieren und umstürzen. · ✘ Seine Blätter tropfen dann giftigen Saft. · ✘ Die Pilze werfen nachts heiße Sporen ab.
@@ -69,7 +69,7 @@ Quellen: BfR „Risiko Pilze“ (abbrühen, Brühwasser entsorgen); Wikipedia �
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Annahme lautet: **„Pilze, die auf Holz wachsen, sind harmlos.“** Das ist ein **gefährlicher Irrtum**. Auf Holz wachsen auch der giftige Schwefelkopf und der tödliche Nadelholzhäubling.
    - Frage: Stimmt es, dass Pilze vom Holz immer harmlos sind?
-   - ✔ Nein, auch tödliche Pilze wachsen auf Holz. · ✘ Ja, Holzpilze sind alle essbar. · ✘ Ja, wenn das Holz von einer Buche ist.
+   - ✔ Nein, auch tödliche Pilze wachsen auf Holz. · ✘ Ja, Holzpilze sind alle essbar. · ✘ Ja, sofern das Holz von einer gesunden Buche stammt.
 2. Manche sagen: **„Ein Büschelpilz mit Ring am Stiel ist Hallimasch.“** Das reicht **nicht**. Auch der tödliche Nadelholzhäubling hat einen **häutigen Ring**. Erst alle Merkmale zusammen, mit Schuppen, Lamellenfarbe und weißem Sporenpulver, sind sicher.
    - Frage: Reicht der Ring am Stiel, um Hallimasch zu erkennen?
    - ✔ Nein, auch der tödliche Nadelholzhäubling hat einen Ring. · ✘ Ja, nur Hallimasch hat einen Ring. · ✘ Ja, wenn der Ring weiß ist.

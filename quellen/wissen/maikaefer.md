@@ -72,7 +72,7 @@ Quellen: AGES Österreich „Maikäfer (Engerlinge)“ (Netze, Bodenbearbeitung 
    - ✔ durch Einsammeln, oft gegen Geld pro Kilo · ✘ durch Ausräuchern mit Pfeffer · ✘ durch Abschneiden aller Bäume
 2. Die Käfer wurden zu **Hühnerfutter** und Tiermehl verarbeitet, und es gab **Maikäfersuppe**. Das gehört heute zur **Geschichte**: In einer Zeit mit wenig Futter nutzte man, was in Massen da war.
    - Frage: Wofür nutzte man gesammelte Maikäfer früher vor allem?
-   - ✔ als Hühnerfutter und Tiermehl · ✘ als Brennstoff im Ofen · ✘ als Dünger für Rosen
+   - ✔ als Hühnerfutter und Tiermehl · ✘ als billigen Brennstoff für den Ofen · ✘ als Dünger für Rosen
 3. In den 1950er bis 1970er Jahren spritzte man Gifte wie **DDT** sogar aus Flugzeugen. Danach glaubte man, die Maikäfer seien fast **ausgestorben**. Seit den 1980er Jahren sind sie zurück. Die Lehre daraus: Großes Gift trifft **alle Insekten**, nicht nur die Schädlinge.
    - Frage: Was hat man aus der Maikäfer-Bekämpfung mit DDT gelernt?
    - ✔ Solches Gift trifft nicht nur Schädlinge, sondern alle Insekten. · ✘ DDT ist harmlos für die Natur. · ✘ Maikäfer kann man nur mit Gift loswerden.
@@ -85,7 +85,7 @@ Quellen: Wikipedia „Feldmaikäfer“ (1938 Schleswig-Holstein 5 Pfennig je kg;
    - ✔ Sie graben vor dem Flugjahr Probelöcher und zählen Engerlinge. · ✘ Sie zählen im Winter die Vogelnester. · ✘ Sie messen, wie laut die Käfer im Juni summen.
 2. Frisch geschlüpfte Maikäfer fliegen in der Dämmerung auf den **höchsten dunklen Baum-Umriss** in der Umgebung zu. Darum sind frei stehende Bäume und **Waldränder** oft zuerst kahl gefressen.
    - Frage: Wonach richten sich Maikäfer beim ersten Flug?
-   - ✔ nach dem höchsten dunklen Baum-Umriss · ✘ nach dem Geruch von Löwenzahnblüten · ✘ nach dem Klang von fließendem Wasser
+   - ✔ nach dem höchsten dunklen Baum-Umriss · ✘ nach dem Geruch von Löwenzahnblüten · ✘ nach dem leisen Klang von fließendem Wasser im Tal
 3. Wie viele Maikäfer es gibt, hängt auch vom **Wasser im Boden** ab: **Überschwemmungen** und hohes Grundwasser töten viele Engerlinge. **Sinkt das Grundwasser** oder wird der Wald lichter, nehmen sie zu.
    - Frage: Was bremst Engerlinge auf natürliche Weise?
    - ✔ Überschwemmungen und hohes Grundwasser · ✘ ein sinkender Grundwasserspiegel · ✘ lichte, sonnige Waldbestände

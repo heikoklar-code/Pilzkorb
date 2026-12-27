@@ -10,7 +10,7 @@ Kategorie: Tiere · Bild im Spiel: `waschbaer` · Eingewanderte Art aus Nordamer
    - ✔ weil darin Eier eines gefährlichen Spulwurms sein können · ✘ weil er giftige Dornen enthält · ✘ weil er sofort Feuer fängt
 3. Waschbären sind **Wildtiere**, auch wenn sie niedlich aussehen. Nicht anfassen, nicht in die Enge treiben, und **nie füttern**. Ein gefütterter Waschbär verliert die Scheu und kommt immer wieder zu Haus und Garten.
    - Frage: Ein Waschbär bettelt auf der Terrasse. Was tust du?
-   - ✔ ihn nicht füttern und kein Futter draußen lassen · ✘ ihm Katzenfutter hinstellen · ✘ ihn streicheln, damit er zahm wird
+   - ✔ ihn nicht füttern und kein Futter draußen lassen · ✘ ihm Katzenfutter hinstellen · ✘ ihn vorsichtig streicheln, damit er mit der Zeit ganz zahm wird
 
 Quellen: NABU „Eingebürgerter Nachbar auf dem Vormarsch: Der Waschbär“ (geringelter Schwanz, Gesichtsmaske, buckelig, kein Futter draußen lassen); Wikipedia „Waschbär“ (Maske, Ohren, Ringe; Spulwurm: Studie 2025 mit 146 Tieren, rund zwei Drittel befallen; Kleinkinder besonders gefährdet); Deutsches Ärzteblatt „Waschbärspulwurm breitet sich in Europa immer weiter aus“ (2025, Goethe-Universität Frankfurt: Eier jahrelang haltbar, Kleinkinder, schwere Hirnschäden möglich); senckenberg/idw-online.de „ZOWIAC-Studie“ (66,4 % befallen).
 
@@ -20,7 +20,7 @@ Quellen: NABU „Eingebürgerter Nachbar auf dem Vormarsch: Der Waschbär“ (ge
    - ✔ Menschen setzten ihn aus, und Tiere entkamen aus Pelzfarmen. · ✘ Er ist von selbst über das Meer geschwommen. · ✘ Er lebt schon seit der Eiszeit hier.
 2. Er ist vor allem **nachts und in der Dämmerung** unterwegs. Den Tag verschläft er in **Baumhöhlen**, alten Fuchsbauten oder auf **Dachböden**. Am liebsten lebt er in Wäldern nahe am **Wasser**, aber auch in **Parks und Städten**.
    - Frage: Wo schläft ein Waschbär am Tag?
-   - ✔ in Baumhöhlen, alten Bauen oder auf Dachböden · ✘ offen auf einer Wiese in der Sonne · ✘ im Wasser unter einem Stein
+   - ✔ in Baumhöhlen, alten Bauen oder auf Dachböden · ✘ offen mitten auf einer Wiese in der prallen Sonne · ✘ im Wasser unter einem Stein
 3. Er frisst fast **alles**: Würmer, Insekten, Schnecken, **Frösche, Fische und Krebse**, Vogeleier, Obst und Nüsse. Besonders gern nimmt er, was der Mensch ihm anbietet: **Müll, Kompost und Haustierfutter**.
    - Frage: Was lockt Waschbären in Siedlungen?
    - ✔ offene Mülltonnen, Kompost mit Essensresten und Tierfutter · ✘ kurz gemähter Rasen · ✘ laute Musik
@@ -36,7 +36,7 @@ Quellen: Wikipedia „Waschbär“ (Edersee 12.04.1934, Wolfshagen bei Strausber
    - ✔ fünf lange Finger wie eine kleine Kinderhand · ✘ vier runde Ballen wie bei der Katze · ✘ zwei spitze Hufhälften
 3. **Waschbärkot** ist dunkel, wurstförmig, ähnlich wie bei einem kleinen Hund, und enthält oft **Reste von Beeren, Kernen und Samen**. Waschbären setzen ihn immer wieder an **denselben Stellen** ab, an sogenannten **Latrinen**, oft erhöht, zum Beispiel auf Dachböden, Holzstapeln oder Mauern.
    - Frage: Du findest auf dem Dachboden immer an derselben Stelle Kot mit Kirschkernen. Was ist es wahrscheinlich?
-   - ✔ eine Waschbärlatrine, also nicht anfassen · ✘ Mäusekot, der harmlos ist · ✘ Vogelkot vom Spatz
+   - ✔ eine Waschbärlatrine, also nicht anfassen · ✘ Mäusekot, der völlig harmlos ist und einfach weggefegt wird · ✘ Vogelkot vom Spatz
 
 Quellen: dachs.md im Spiel (Senatsverwaltung Berlin „Der Waschbär“, Umweltverwaltung Luxemburg; Quermaske und Ringelschwanz gegenüber Dachs); Wikipedia „Waschbär“ (fünf freie Finger); Universität Hamburg, „Verstehen und entdecken: Spuren“ (2023) und selbst.de „Waschbär im Garten?“ (Trittsiegel wie Kinderhand, fünf Zehen); gartenjournal.net „Waschbärkot“ (Aussehen, Nahrungsreste, erhöhte Stellen); Deutsches Ärzteblatt 2025 (Latrinen).
 
@@ -49,7 +49,7 @@ Quellen: dachs.md im Spiel (Senatsverwaltung Berlin „Der Waschbär“, Umweltv
    - ✔ weil er mit seinen feinen Pfoten geschickt Verschlüsse öffnet · ✘ weil er Plastik schmelzen kann · ✘ weil er mit dem Schwanz Schlösser knackt
 3. Er kann **kopfüber** von Bäumen klettern, weil er die **Hinterpfoten nach hinten drehen** kann. Ein glatter Stamm oder ein kurzer Zaun hält ihn kaum auf. Sicher sind **Blechmanschetten** und abgeschnittene Äste.
    - Frage: Warum kommt ein Waschbär so leicht vom Dach herunter?
-   - ✔ er kann seine Hinterpfoten drehen und kopfüber klettern · ✘ er hat Flughäute an den Seiten · ✘ er springt mehrere Meter weit
+   - ✔ er kann seine Hinterpfoten drehen und kopfüber klettern · ✘ er hat Flughäute an den Seiten · ✘ er springt aus dem Stand mehrere Meter weit bis in den nächsten Baum
 
 Quellen: Wikipedia „Waschbär“ (Fortpflanzung, Tastsinn, Klettern); NABU „Der Waschbär“ (Blechmanschetten, Äste).
 
@@ -59,7 +59,7 @@ Quellen: Wikipedia „Waschbär“ (Fortpflanzung, Tastsinn, Klettern); NABU „
    - ✔ Futter wegräumen und Zugänge zum Dach versperren · ✘ eine Schale Futter am Gartenrand · ✘ nachts das Licht im Keller anlassen
 2. **Kot entfernen:** Handschuhe und **FFP2-Maske** tragen, den Kot anfeuchten, damit nichts staubt, dicht verpackt in den **Restmüll**, nie in Kompost oder Biotonne. Danach Hände gründlich waschen. Große Latrinen entfernt ein **Fachbetrieb**.
    - Frage: Wohin kommt entfernter Waschbärkot?
-   - ✔ dicht verpackt in den Restmüll · ✘ als Dünger auf den Kompost · ✘ in die Biotonne
+   - ✔ dicht verpackt in den Restmüll · ✘ als wertvoller Dünger auf den Kompost · ✘ in die Biotonne
 3. **Chlor** und gewöhnliche Desinfektionsmittel töten die Spulwurmeier **nicht**. Wirksam ist **Hitze**: über 62 °C, am einfachsten **kochendes Wasser** oder heißer Dampf auf Stellen und Geräten, die das vertragen.
    - Frage: Womit machst du verschmutzte Stellen sicher?
    - ✔ mit großer Hitze wie kochendem Wasser · ✘ mit kaltem Wasser und etwas Chlor · ✘ mit Essig und Sonnenlicht
@@ -72,7 +72,7 @@ Quellen: NABU „Der Waschbär“ (Haus und Garten); Apotheken Umschau und utopi
    - ✔ weil die Eier erst nach Wochen ansteckend werden und dann sehr lange bleiben · ✘ weil der Kot nach einem Tag harmlos wird · ✘ weil sonst sofort ein Wurm herauskriecht
 2. Ein einziges Spulwurmweibchen kann am Tag weit über **100.000 Eier** abgeben. Schon eine kleine Kotstelle kann also sehr stark verseucht sein. Kleine Kinder, die **Erde in den Mund** nehmen, sind besonders gefährdet.
    - Frage: Wer ist durch den Waschbärspulwurm besonders gefährdet?
-   - ✔ kleine Kinder, die Erde in den Mund nehmen · ✘ Erwachsene beim Fernsehen · ✘ Menschen, die Pilze kochen
+   - ✔ kleine Kinder, die Erde in den Mund nehmen · ✘ Erwachsene, die abends lange draußen auf der Terrasse sitzen · ✘ Menschen, die Pilze kochen
 3. Früher setzte man Tiere aus, um die Natur oder die Jagd zu **bereichern**, 1934 auch Waschbären am **Edersee**. Heute ist klar: **Nie ein Tier aussetzen**, und ein gefundenes Waschbärjunges darf man weder **behalten noch freilassen**. Frag die Naturschutzbehörde oder den Jäger.
    - Frage: Du findest ein verwaistes Waschbärjunges. Was tust du?
    - ✔ nicht mitnehmen und Behörde oder Jäger fragen · ✘ aufziehen und später im Wald freilassen · ✘ als Haustier anmelden

@@ -36,7 +36,7 @@ Quellen: Wikipedia „Gemeines Stockschwämmchen“ (Mai bis November, ganzjähr
    - ✔ Schüppchen beim Stockschwämmchen, silbrige Fasern beim Gift-Häubling · ✘ Das Stockschwämmchen hat ein Netz. · ✘ Es gibt keinen Unterschied.
 3. Der **Geruch** hilft: Das Stockschwämmchen riecht angenehm nach Pilz, der Gift-Häubling **mehlig, muffig**.
    - Frage: Wie riecht der Gift-Häubling?
-   - ✔ mehlig und muffig · ✘ nach Anis · ✘ nach Knoblauch
+   - ✔ mehlig und muffig · ✘ frisch und deutlich nach Anis · ✘ nach Knoblauch
 
 Quellen: Wikipedia „Gemeines Stockschwämmchen“ (Verwechslung, gemischte Rasen, jeden Pilz einzeln bestimmen); Wikipedia „Gift-Häubling“ (Stiel silbrig-faserig, Geruch mehlig); Wikipedia (engl.) „Kuehneromyces mutabilis“ (Stielmerkmal nicht zuverlässig). Geprüft am 24.12.2026.
 
@@ -56,7 +56,7 @@ Quellen: Wikipedia (engl.) „Kuehneromyces mutabilis“ (hygrophan, trocknet vo
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. In der Küche nimmt man nur die **Hüte**, denn die Stiele sind **zäh**. Die Hüte passen in Suppe, Pfanne und Sauce.
    - Frage: Welchen Teil verwendet man?
-   - ✔ die Hüte, nicht die zähen Stiele · ✘ nur die Stiele · ✘ nur die Lamellen
+   - ✔ die Hüte, nicht die zähen Stiele · ✘ nur die Stiele · ✘ nur die Lamellen und die feine Huthaut
 2. Zum **Trocknen** nicht waschen, sondern mit dem Pinsel säubern und in gleichmäßige Scheiben schneiden. Getrocknet dient er als **Würzpilz** für Saucen und Suppen.
    - Frage: Wie bereitet man ihn zum Trocknen vor?
    - ✔ nicht waschen, mit dem Pinsel säubern, in Scheiben schneiden · ✘ ein Tag in Wasser einlegen · ✘ ganz im Ofen backen
@@ -75,7 +75,7 @@ Quellen: gartenjournal.net „Stockschwämmchen“ (Hüte, Trocknen) und „Stoc
    - ✔ mit Bienenwachs oder Ton · ✘ mit Schrauben · ✘ gar nicht
 3. Die Brut braucht **8 bis 12 Monate**, um durch das Holz zu wachsen, bei **15 bis 25 °C** an einem **schattigen, feuchten** Platz, frostfrei. Danach trägt der Stamm **mehrere Jahre**.
    - Frage: Wie lange dauert es bis zu den ersten Pilzen?
-   - ✔ etwa 8 bis 12 Monate · ✘ eine Woche · ✘ mindestens 20 Jahre
+   - ✔ etwa 8 bis 12 Monate · ✘ eine Woche · ✘ mindestens 20 Jahre, so wie bei Trüffeln
 
 Quellen: gartenjournal.net „Stockschwämmchen züchten“ (Holzart und Alter, Maße, Bohrlöcher, Dübelbrut, Wachs oder Ton, Durchwachszeit, Standort, mehrjähriger Ertrag). Geprüft am 24.12.2026.
 

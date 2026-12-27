@@ -4,7 +4,7 @@ Kategorie: Insekten · Bild im Spiel: `kaiserm` · Ein großer orangefarbener Wa
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Kaisermantel ist ein **großer Falter**, etwa **5,5 bis 6,5 cm** breit. Oben ist er **orange** mit **schwarzen Flecken**.
    - Frage: Woran erkennst du den Kaisermantel von oben?
-   - ✔ orange mit schwarzen Flecken · ✘ weiß mit schwarzen Spitzen · ✘ schwarzbraun mit rotem Band
+   - ✔ orange mit schwarzen Flecken · ✘ weiß mit auffällig schwarzen Spitzen · ✘ schwarzbraun mit rotem Band
 2. Die Unterseite der Hinterflügel ist **grünlich** mit **silbrigen Streifen**. Darum heißt er auch **Silberstrich**.
    - Frage: Warum nennt man den Kaisermantel auch Silberstrich?
    - ✔ wegen der silbrigen Streifen unten · ✘ wegen seiner silbernen Fühler · ✘ weil seine Raupe silbern glänzt
@@ -30,7 +30,7 @@ Quellen: NABU „Der Kaisermantel im Porträt“; BUND Rheinland-Pfalz, Artenpor
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Große Perlmutterfalter** ist oben sehr ähnlich. Unten trägt er aber silberne **Punkte**, der Kaisermantel silberne **Streifen**.
    - Frage: Wie trennst du Kaisermantel und Großen Perlmutterfalter?
-   - ✔ unten Streifen statt Punkte · ✘ der eine ist oben blau · ✘ nur einer hat sechs Beine
+   - ✔ unten Streifen statt Punkte · ✘ der eine ist oben leuchtend blau · ✘ nur einer hat sechs Beine
 2. Das **Männchen** hat oben auf den Vorderflügeln **dunkle, dicke Striche** entlang der Adern. Das sind **Duftschuppen**. Dem Weibchen fehlen sie.
    - Frage: Woran erkennst du ein Männchen?
    - ✔ an dunklen Strichen auf den Vorderflügeln · ✘ an einem weißen Fleck auf der Stirn · ✘ an ganz fehlenden schwarzen Flecken

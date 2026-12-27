@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `bovist`
    - ✔ eine große, weiße Kugel ohne Stiel mit glatter Haut · ✘ ein brauner Hut mit Röhren und dickem Stiel · ✘ eine kleine gelbe Trompete mit Leisten
 2. Essbar ist er nur, solange er **innen reinweiß und gleichmäßig fest** ist. Wird das Innere **gelblich, olivgrün oder braun**, ist er zu alt und bleibt stehen.
    - Frage: Wann ist ein Riesenbovist essbar?
-   - ✔ nur solange er innen reinweiß und fest ist · ✘ wenn er innen olivbraun und pulverig ist · ✘ immer, egal wie er innen aussieht
+   - ✔ nur solange er innen reinweiß und fest ist · ✘ wenn er innen schon olivbraun ist und beim Drücken stäubt · ✘ immer, egal wie er innen aussieht
 3. **Jeden Bovist der Länge nach durchschneiden**, bevor er in den Korb kommt. Nur so sieht man, ob er innen gleichmäßig weiß ist und keine versteckte Pilzform enthält.
    - Frage: Was tust du mit jedem runden, weißen Pilz, bevor er in den Korb kommt?
    - ✔ der Länge nach durchschneiden und das Innere prüfen · ✘ schütteln, ob er rasselt · ✘ einfach mitnehmen, runde Pilze sind immer Boviste
@@ -17,7 +17,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Riesenbovist“ (10 bis 50 cm, gl
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst von **Juni bis Oktober** auf **Wiesen und Weiden**, in **Parks**, an **Waldrändern** und besonders gern auf **alten Streuobstwiesen**.
    - Frage: Wo findet man Riesenboviste?
-   - ✔ auf Wiesen, Weiden, Streuobstwiesen und an Waldrändern · ✘ tief im dunklen Fichtenwald auf Nadeln · ✘ an Baumstämmen hoch über dem Boden
+   - ✔ auf Wiesen, Weiden, Streuobstwiesen und an Waldrändern · ✘ tief im dunklen Fichtenwald, auf einer dicken Schicht alter Nadeln · ✘ an Baumstämmen hoch über dem Boden
 2. Oft wachsen mehrere im **Kreis**, einem sogenannten **Hexenring**. Das Pilzgeflecht im Boden wächst jedes Jahr ein Stück nach außen. Darum lohnt es sich, gute Wiesen zu merken.
    - Frage: Warum findet man Riesenboviste oft in einem Kreis?
    - ✔ weil das Pilzgeflecht im Boden ringförmig nach außen wächst · ✘ weil Kinder sie dort im Kreis gepflanzt haben · ✘ weil Hexen sie dort hingestellt haben
@@ -30,7 +30,7 @@ Quellen: Wikipedia „Riesenbovist“ (Juni bis Oktober, Wiesen, Weiden, lichte 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Junge **Knollenblätterpilze** stecken noch in einer weißen Hülle wie ein **Ei** und sehen dann aus wie ein kleiner Bovist. Schneidet man sie auf, sieht man innen schon **Hut, Lamellen und Stiel**. Ein Bovist ist innen **gleichmäßig weiß, ohne jede Form**.
    - Frage: Du schneidest einen kleinen, weißen „Bovist“ auf und siehst innen die Form eines Pilzes. Was ist das?
-   - ✔ vielleicht ein junger Knollenblätterpilz, nicht essen · ✘ ein besonders reifer Riesenbovist · ✘ ein Bovist mit Wurm, den man herausschneidet
+   - ✔ vielleicht ein junger Knollenblätterpilz, nicht essen · ✘ ein besonders reifer Riesenbovist · ✘ ein Bovist, in dem ein Wurm sitzt, den man einfach herausschneidet
 2. Der giftige **Kartoffelbovist** sieht aus wie eine **Kartoffel**: gelb- bis rotbraun, **warzig oder rissig gefeldert**, mit dicker, harter Schale. Innen ist er **schon jung dunkel**, grau bis schwarzviolett. Er macht heftige Magen-Darm-Beschwerden, oft schon nach einer halben Stunde.
    - Frage: Woran erkennst du den giftigen Kartoffelbovist beim Aufschneiden?
    - ✔ Er ist innen schon jung dunkel, grau bis schwarzviolett. · ✘ Er ist innen reinweiß wie Mozzarella. · ✘ Er ist innen hohl und voller Wasser.
@@ -46,7 +46,7 @@ Quellen: Wikipedia „Riesenbovist“ (Verwechslung mit jungen Wulstlingen: im S
    - ✔ stehen lassen, er verbreitet seine Sporen · ✘ zertreten, damit kein Staub entsteht · ✘ mitnehmen und trocken essen
 2. Reife Boviste **riechen unangenehm nach Harn**. Riecht ein Riesenbovist schon so, ist er zu alt für die Küche, auch wenn er von außen noch hell aussieht. Die Haut färbt sich dabei von weiß über grünlichgelb bis **olivbraun**.
    - Frage: Ein Riesenbovist ist außen hell, riecht aber nach Harn. Was bedeutet das?
-   - ✔ Er ist schon zu alt zum Essen. · ✘ Er ist besonders würzig. · ✘ Er ist gerade richtig reif.
+   - ✔ Er ist schon zu alt zum Essen. · ✘ Er ist besonders würzig. · ✘ Er ist gerade richtig reif für die Pfanne.
 3. Er kann **riesig** werden: meist 10 bis 50 cm, als Rekord werden **150 cm** und **über 23 kg** genannt. In einem Hexenring von über 10 m Durchmesser wurden **27 Fruchtkörper zu je 1,5 bis 5 kg** gezählt. Hier passt der Sammel-Grundsatz: **Nur so viel nehmen, wie man braucht und gleich verarbeiten kann.**
    - Frage: In einem Hexenring stehen zehn Riesenboviste. Wie viele nimmst du mit?
    - ✔ nur so viele, wie ich gleich verarbeiten kann, oft reicht einer · ✘ alle, damit niemand anderes sie bekommt · ✘ so viele, wie ins Auto passen
@@ -82,7 +82,7 @@ Quellen: Wikipedia „Riesenbovist“ (schwelende Exemplare in der Imkerei, Zund
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Riesenbovist ist **kein „Bauchpilz“ im alten Sinn**, sondern DNA-Untersuchungen stellen ihn in die **Champignonverwandtschaft**, also eng zu den **Champignons**. Früher fasste man alle Pilze, die ihre Sporen im Inneren bilden, als „Bauchpilze“ zusammen. Die Fachwelt hält diese Gruppe heute nicht mehr für sinnvoll.
    - Frage: Mit wem ist der Riesenbovist näher verwandt?
-   - ✔ mit den Champignons · ✘ mit den Morcheln · ✘ mit den Röhrlingen
+   - ✔ mit den Champignons · ✘ mit den Speisemorcheln · ✘ mit den Röhrlingen
 2. **Die Sporen werden nicht abgeschossen.** Die Haut reißt auf, und das Sporenpulver wird vom Wind oder von Tieren und Regen verteilt. Löst sich der Bovist vom Pilzgeflecht im Boden, kann ihn der Wind sogar **rollen** und die Sporen weit streuen.
    - Frage: Wie verbreitet der Riesenbovist seine Sporen?
    - ✔ Die Haut reißt auf, Wind und Wetter verteilen den Sporenstaub. · ✘ Er schießt sie mit einem Knall ab. · ✘ Er braucht dafür Ameisen.

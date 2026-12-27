@@ -59,7 +59,7 @@ Quellen: NABU „Die Waldeidechse im Porträt“; DGHT, Faltblatt Reptil des Jah
    - ✔ es speichert Wärme und bietet Verstecke · ✘ es liefert ihnen süßen Saft · ✘ es kühlt sie im Frühling
 2. Vom **Spätsommer bis in den Herbst** sonnen sich trächtige Weibchen besonders oft, in nasskalten Jahren noch im Oktober. Räum **Holz- und Steinhaufen** dann nicht ab, sondern lieber gar nicht.
    - Frage: Wann ist ein sonniger Holzstapel für trächtige Weibchen besonders wichtig?
-   - ✔ im Spätsommer und Herbst · ✘ nur im tiefsten Winter · ✘ nur in Vollmondnächten
+   - ✔ im Spätsommer und Herbst · ✘ nur mitten im tiefsten Winter · ✘ nur in Vollmondnächten
 3. Im Wald helfen ihr **breite, sonnige Wegränder**, Lichtungen und Holzschläge, die wieder **Licht auf den Boden** lassen, dazu erhaltene **Moore**. Zuwachsende und aufgeforstete Flächen verliert sie.
    - Frage: Was hilft der Waldeidechse im Wald?
    - ✔ breite, sonnige Ränder und Lichtungen · ✘ dichte Fichtenreihen ohne Licht · ✘ entwässerte Moore

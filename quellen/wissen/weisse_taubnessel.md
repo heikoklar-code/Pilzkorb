@@ -20,7 +20,7 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Jutta Kotzi); gartenjournal.
    - ✔ an Hecken, Waldrändern und Zäunen auf nährstoffreichem Boden · ✘ nur auf trockenen Sanddünen · ✘ nur im Moor
 2. Sie blüht sehr lange, etwa **von April bis Oktober**. Die **jungen Triebe und Blätter** erntet man am besten im Frühling, die **Blüten** den ganzen Sommer über.
    - Frage: Wann blüht die Weiße Taubnessel?
-   - ✔ etwa von April bis Oktober · ✘ nur im Januar · ✘ nur eine Woche im Mai
+   - ✔ etwa von April bis Oktober · ✘ nur im Januar · ✘ nur eine einzige Woche mitten im Mai
 3. Wie die Brennnessel ist sie eine **Zeigerpflanze** für Böden mit viel **Stickstoff**. Wo sie wächst, war oft früher ein Hof, ein Misthaufen oder ein Garten.
    - Frage: Was zeigt die Weiße Taubnessel über den Boden?
    - ✔ Er ist reich an Stickstoff. · ✘ Er ist ganz nährstoffarm. · ✘ Er ist salzig wie am Meer.

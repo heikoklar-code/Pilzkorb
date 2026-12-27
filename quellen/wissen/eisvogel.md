@@ -23,7 +23,7 @@ Quellen: NABU, Vogelporträt „Eisvogel“; Wikipedia „Eisvogel“; Bundesnat
    - ✔ in eine senkrechte, unbewachsene Lehm- oder Sandwand · ✘ in einen hohlen Baum hoch über dem Wald · ✘ in den Kies mitten im Bach
 3. Die Brutzeit beginnt ab **Ende März oder April**. Meist zieht er **zwei Bruten**, manchmal drei hintereinander auf, mit je 6 bis 7 Eiern. Oft brütet das Weibchen schon das nächste Gelege, während das Männchen noch die ersten Jungen füttert.
    - Frage: Wie viele Bruten zieht ein Eisvogelpaar meist im Jahr auf?
-   - ✔ meist zwei, manchmal drei · ✘ nur eine alle drei Jahre · ✘ zehn oder mehr
+   - ✔ meist zwei, manchmal drei · ✘ nur eine alle drei bis vier Jahre · ✘ zehn oder mehr
 
 Quellen: NABU, Vogelporträt „Eisvogel“ (Schachtelbrut, Lebensraum); waldwissen.net „Botschafter für klare Flüsse“ (Ansitzhöhe, Röhrenlänge, Brutwand); Wikipedia „Eisvogel“ (Wurzelteller, Brutzeit, Anzahl der Bruten).
 

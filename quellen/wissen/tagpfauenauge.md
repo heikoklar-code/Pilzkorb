@@ -20,7 +20,7 @@ Quellen: NABU „Tagpfauenauge“; gartenjournal.net „Schwarze Raupen auf Bren
    - ✔ an Waldrändern, Wiesen und in Gärten · ✘ nur im tiefen Nadelwald · ✘ nur am Meer
 2. Es **überwintert als Falter**, nicht als Raupe oder Puppe. Darum gehört es zu den **ersten Schmetterlingen** im Frühling.
    - Frage: Wie überwintert das Tagpfauenauge?
-   - ✔ als erwachsener Falter · ✘ als Ei im Boden · ✘ es fliegt nach Afrika
+   - ✔ als erwachsener Falter · ✘ als winziges Ei tief im Boden · ✘ es fliegt nach Afrika
 3. Zum Überwintern sucht es **kühle, frostfreie, geschützte** Orte: Höhlen, hohle Bäume, aber auch **Keller, Garagen und Schuppen**.
    - Frage: Wo überwintert ein Tagpfauenauge gern?
    - ✔ an kühlen, frostfreien Orten wie Kellern und Schuppen · ✘ im warmen Wohnzimmer · ✘ im Schnee
@@ -33,7 +33,7 @@ Quellen: NABU „Tagpfauenauge“; naturadb.de „Wie überwintern Schmetterling
    - ✔ Der Kleine Fuchs hat keine großen Augenflecken. · ✘ Der Kleine Fuchs ist grün. · ✘ Es gibt keinen Unterschied.
 2. Junge Raupen leben **gesellig** in einem gemeinsamen **Gespinst** an der Brennnessel. Erst später verteilen sie sich und verpuppen sich an trockenen Stängeln.
    - Frage: Wie leben junge Tagpfauenaugen-Raupen?
-   - ✔ in Gruppen in einem Gespinst · ✘ jede allein im Boden · ✘ im Wasser
+   - ✔ in Gruppen in einem Gespinst · ✘ jede für sich allein in einer Höhle im Boden · ✘ im Wasser
 3. Bei Gefahr klappt der Falter blitzschnell die Flügel auf. Die **Augenflecken** erschrecken Vögel, als blicke sie ein großes Tier an.
    - Frage: Wozu dienen die Augenflecken?
    - ✔ um Fressfeinde zu erschrecken · ✘ zum Sehen · ✘ zum Wärmen
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Tagpfauenauge“ (Eiablage, Raupen, Schlupfwespen, Zischen
    - ✔ ein kühler, leicht feuchter Keller · ✘ ein trockener, warmer Dachboden · ✘ ein beheiztes Treppenhaus
 3. Im Frühjahr braucht der Falter rasch Nektar. **Weidenkätzchen, Huflattich und Schlehe** blühen früh genug.
    - Frage: Was hilft dem Tagpfauenauge im Vorfrühling?
-   - ✔ Weiden und Schlehen stehen lassen · ✘ Herbstastern pflanzen · ✘ den Huflattich ausstechen
+   - ✔ Weiden und Schlehen stehen lassen · ✘ viele späte Herbstastern in den Garten pflanzen · ✘ den Huflattich ausstechen
 
 Quellen: NABU „Hausgäste auf Zeit“; Wikipedia „Tagpfauenauge“ (feuchte Quartiere, Dachböden); naturadb.de „Inachis io“ (Frühblüher).
 
@@ -82,7 +82,7 @@ Quellen: Stuttgarter Zeitung „Tiere in Feld und Weinberg“ (Raupen nur an Gro
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Tote Raupen heißen nicht immer Gift. **Raupenfliegen** und **Schlupfwespen** leben von ihnen. Sie gehören zum natürlichen Gleichgewicht: **nicht bekämpfen**.
    - Frage: Wer lebt von Tagpfauenaugen in der Natur?
-   - ✔ Raupenfliegen und Schlupfwespen · ✘ Honigbienen und Hummeln · ✘ Ameisenlöwen und Wasserläufer
+   - ✔ Raupenfliegen und Schlupfwespen · ✘ Honigbienen und Hummeln · ✘ Ameisenlöwen und räuberische Wasserläufer
 2. Es gibt meist **zwei Generationen** im Jahr, also Raupen vom Frühsommer bis in den Spätsommer. **Vor dem Mähen nachsehen** und Brennnesseln nur **stückweise** schneiden.
    - Frage: Wie mäht man Brennnesseln falterfreundlich?
    - ✔ vorher nachsehen und nur ein Stück mähen · ✘ im Sommer alle auf einmal · ✘ jede Woche kurz halten

@@ -4,7 +4,7 @@ Kategorie: Bäume · Bild im Spiel: `b_eberesche` · roh nur in kleinen Mengen, 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Blätter sind **gefiedert**: An einem Stiel sitzen meist **9 bis 19 schmale, gesägte Blättchen**. Im Mai und Juni trägt der Baum **weiße Blütenschirme**, im Spätsommer leuchtend **rote Früchte** in dichten Büscheln.
    - Frage: Woran erkennst du eine Eberesche?
-   - ✔ gefiederte Blätter und rote Früchte in Büscheln · ✘ herzförmige Blätter und Nüsschen mit Flügel · ✘ Nadeln und aufrechte Zapfen
+   - ✔ gefiederte Blätter und rote Früchte in Büscheln · ✘ herzförmige Blätter und Nüsschen mit einem Flügelblatt · ✘ Nadeln und aufrechte Zapfen
 2. Viele glauben, **Vogelbeeren sind giftig**. Das ist **so nicht richtig**. **Roh** enthalten sie **Parasorbinsäure**. In größeren Mengen macht sie **Bauchweh, Übelkeit oder Durchfall**. **Gekocht** wird daraus harmlose Sorbinsäure, und die Beeren sind **essbar**.
    - Frage: Was stimmt über Vogelbeeren?
    - ✔ Roh machen viele Bauchweh, gekocht sind sie essbar. · ✘ Schon eine Beere ist tödlich. · ✘ Roh kann man beliebig viele essen.
@@ -85,7 +85,7 @@ Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“; LWF Wiss
    - ✔ Fruchtfleisch entfernen und über den Winter feucht kühl lagern · ✘ ganze Beeren trocknen und im Juli aussäen · ✘ Samen kurz kochen und sofort in Töpfe legen
 2. Die süße Mährische Eberesche wird meist auf **junge wilde Ebereschen** **veredelt**: Ein Trieb der süßen Sorte wird mit dem wilden Stämmchen verbunden. Aus Samen bekommt man die Sorte **nicht zuverlässig**.
    - Frage: Wie vermehrt man die süße Mährische Eberesche meist?
-   - ✔ durch Veredeln auf eine junge wilde Eberesche · ✘ durch Aussäen beliebiger wilder Vogelbeeren · ✘ durch Einpflanzen eines abgefallenen Blattes
+   - ✔ durch Veredeln auf eine junge wilde Eberesche · ✘ durch einfaches Aussäen beliebiger wilder Vogelbeeren · ✘ durch Einpflanzen eines abgefallenen Blattes
 3. Die Eberesche kann **Feuerbrand** bekommen, eine gefährliche Bakterienkrankheit, die auch **Apfel und Birne** trifft. Blüten und Triebe welken und werden braunschwarz, die Spitzen biegen sich **hakenförmig**. Bei Verdacht den **Pflanzenschutzdienst** fragen und nichts herumtragen.
    - Frage: Welches Zeichen passt zu Feuerbrand?
    - ✔ braunschwarze, hakenförmig gebogene Triebspitzen · ✘ leuchtend gelbe Blätter im späten Oktober · ✘ viele rote Beeren auf kahlen Zweigen

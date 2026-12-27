@@ -4,7 +4,7 @@ Kategorie: Insekten · Bild im Spiel: `kleinerfuchs`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Kleine Fuchs ist **orange** mit schwarzen und gelben Flecken am Vorderrand und hat einen Rand mit **blauen Halbmonden**.
    - Frage: Was hat der Kleine Fuchs am Flügelrand?
-   - ✔ blaue Halbmonde · ✘ grüne Streifen · ✘ rote Augen
+   - ✔ blaue Halbmonde · ✘ grüne Längsstreifen · ✘ rote Augen
 2. Seine Flügel sind ausgebreitet **4 bis 5 Zentimeter** breit. An der Flügelspitze sitzt ein **weißer Fleck**.
    - Frage: Wie breit ist er mit offenen Flügeln?
    - ✔ etwa 4 bis 5 Zentimeter · ✘ etwa 1 Zentimeter · ✘ etwa 20 Zentimeter
@@ -17,7 +17,7 @@ Quellen: BUND Rheinland-Pfalz, Artenporträt „Kleiner Fuchs“; NABU Insektenp
 ## Stufe 2 · Lehrling · Wo und wann
 1. Man sieht ihn oft schon an **warmen Tagen im Februar** und bis in den **Oktober**.
    - Frage: Wann kann man den Kleinen Fuchs sehen?
-   - ✔ vom Spätwinter bis in den Herbst · ✘ nur im Juli · ✘ nur nachts im Winter
+   - ✔ vom Spätwinter bis in den Herbst · ✘ nur in ein paar warmen Wochen mitten im Juli · ✘ nur nachts im Winter
 2. Er **überwintert als Falter** an dunklen, trockenen Plätzen wie Keller, Schuppen oder Garage.
    - Frage: Wo verbringt er den Winter?
    - ✔ als Falter im Keller oder Schuppen · ✘ im Fluss · ✘ als Ei im Schnee

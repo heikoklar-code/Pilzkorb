@@ -23,7 +23,7 @@ Quellen: 123pilzsuche.de „Austernseitling“
    - ✔ auf Buche, Eiche und anderem Laubholz · ✘ nur auf Kiefer · ✘ nur auf Plastik
 3. Die Büschel sitzen bis zu **10 Meter hoch** am Stamm.
    - Frage: Wo sucht man auch?
-   - ✔ oben am Stamm · ✘ nur im Moos · ✘ im Bach
+   - ✔ oben am Stamm · ✘ nur unten im feuchten Moos · ✘ im Bach
 
 Quellen: 123pilzsuche.de „Austernseitling“
 
@@ -56,7 +56,7 @@ Quellen: Spektrum, Kompaktlexikon der Biologie „Austernseitling“; Lee u. a.,
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Wilde Austernseitlinge enthalten Stoffe, die **rote Blutkörperchen zerstören**. Erhitzen macht sie unschädlich. Wie jedes Wildpilzgericht gart man sie **mindestens 15 Minuten**.
    - Frage: Was zerstört die blutschädigenden Stoffe?
-   - ✔ gründliches Erhitzen · ✘ kurzes Waschen · ✘ Salz auf dem Hut
+   - ✔ gründliches Erhitzen · ✘ kurzes Waschen · ✘ eine dicke Prise Salz auf dem Hut
 2. Er wird nur **kurz abgerieben** oder abgespült, **nie eingeweicht**: Sonst verliert er Aroma.
    - Frage: Wie putzt man Austernseitlinge?
    - ✔ abreiben, nicht einweichen · ✘ eine Nacht wässern · ✘ in Seifenwasser waschen
@@ -75,7 +75,7 @@ Quellen: Apotheken Umschau „Austernpilze“; BfR, Presseinformation „Pilze: 
    - ✔ gelber Stiel, Lamellen enden abrupt · ✘ roter Stiel mit Knolle · ✘ Röhren statt Lamellen
 3. „Ein Zuchtpilz darf roh, also auch der wilde“ ist **falsch**. Für **wilde** Austernseitlinge gilt: **immer durchgaren**.
    - Frage: Gilt für wilde Austernseitlinge dasselbe wie für gezüchtete?
-   - ✔ Nein, wilde immer durchgaren. · ✘ Ja, alle roh essen. · ✘ Ja, roh sind wilde besser.
+   - ✔ Nein, wilde immer durchgaren. · ✘ Ja, alle roh essen. · ✘ Ja, roh sind die wilden sogar bekömmlicher.
 
 Quellen: mycopedia.ch „Gelbstieliger Muschelseitling“; Apotheken Umschau „Austernpilze“
 

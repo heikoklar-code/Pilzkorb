@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `hecken` · Giftpflanze: Jedes 
    - ✔ Sie sind giftig, schon mehrere Beeren machen Magen-Darm-Beschwerden. · ✘ Sie sind völlig harmlos und schmecken süß. · ✘ Nur die Wurzel ist giftig, die Beeren nicht.
 3. Die glänzenden Beeren sehen **Johannisbeeren** ähnlich. Darum greifen gerade **Kinder** schnell zu. Erkläre ihnen vorher: **Zwei rote Beeren an einem Stiel: Finger weg.**
    - Frage: Warum ist die Rote Heckenkirsche für Kinder verlockend?
-   - ✔ weil ihre roten Beeren an Johannisbeeren erinnern · ✘ weil sie nach Schokolade riecht · ✘ weil sie im Winter leuchtet
+   - ✔ weil ihre roten Beeren an Johannisbeeren erinnern · ✘ weil sie nach Schokolade riecht · ✘ weil sie im Winter leuchtet und dann besonders süß schmeckt
 
 Quellen: BfR, Broschüre „Risiko Pflanze: Einschätzung und Hinweise“ (2005: Gemeine Heckenkirsche, Giftigkeit +, bis 2 m, Beeren paarweise zusammengewachsen, giftig sind Beeren und Blätter, bei mehreren Beeren Magen-Darm-Beschwerden); Wikipedia „Rote Heckenkirsche“ (1 bis 2 m, Fruchtknoten am Grund verwachsen); gartenjournal.net „Heckenkirsche giftig“ (Ähnlichkeit mit roten Johannisbeeren, Kinder); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (schwach giftig).
 
@@ -46,7 +46,7 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (weich behaarte, elliptische Blätte
    - ✔ Tiere tragen die Samen dorthin, sie keimen nach dem Winter. · ✘ Sie entsteht aus alten Johannisbeersträuchern. · ✘ Der Wind weht die ganzen Beeren über weite Strecken.
 2. An lichten Waldwegen legt der **Kleine Eisvogel**, ein dunkler Tagfalter, seine Eier auch an die Heckenkirsche. Die Raupe **überwintert am Strauch** in einem **zusammengesponnenen, eingerollten Blatt**. Wer im Winter alles kahl schneidet, entfernt sie mit.
    - Frage: Wie überwintert die Raupe des Kleinen Eisvogels?
-   - ✔ am Strauch in einem eingerollten, festgesponnenen Blatt · ✘ tief im Boden in einer Höhle unter den Wurzeln · ✘ gar nicht, die Falter fliegen im Herbst nach Süden
+   - ✔ am Strauch in einem eingerollten, festgesponnenen Blatt · ✘ tief im Boden in einer kleinen Höhle unter den Wurzeln des Strauchs · ✘ gar nicht, die Falter fliegen im Herbst nach Süden
 3. Die **Kirschfruchtfliege**, die „Würmer“ in Süßkirschen bringt, nutzt auch **Heckenkirschen** als Wirt. Wo sie viel Schaden macht, sollte man **keine Heckenkirschen neben Kirschbäume pflanzen**.
    - Frage: Was bedenkst du, wenn du neben einem Süßkirschbaum eine Hecke planst?
    - ✔ Heckenkirschen können die Kirschfruchtfliege beherbergen. · ✘ Heckenkirschen vertreiben jede Kirschfruchtfliege. · ✘ Heckenkirschen machen die Kirschen daneben giftig.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (Hummeln, Samenverbreitung, Kaltkeim
    - ✔ Reste aus dem Mund holen, Wasser geben und den Giftnotruf anrufen · ✘ Salzwasser geben, damit es erbricht · ✘ ein großes Glas Milch geben und nichts weiter tun
 3. Für den Anruf merkst du dir: **wie viele** Beeren, **wann** und **wer** (Alter, Gewicht). Nimm einen **Zweig mit Beeren** mit, falls du zum Arzt musst. So erkennen Fachleute sofort, welche Pflanze es war.
    - Frage: Was ist für den Giftnotruf wichtig?
-   - ✔ wie viele Beeren, wann und wer sie gegessen hat · ✘ wie das Wetter war · ✘ wie die Straße am Fundort heißt
+   - ✔ wie viele Beeren, wann und wer sie gegessen hat · ✘ wie das Wetter war · ✘ wie die Straße am Fundort heißt und wie weit sie vom Haus entfernt ist
 
 Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwerden ab etwa fünf Beeren); BfR „Risiko Pflanze“ (2005: bei 1 bis 3 Beeren Flüssigkeit, bei Symptomen Arztvorstellung); gartenjournal.net „Heckenkirsche giftig“ (Übelkeit, Erbrechen, Bauchschmerzen, Durchfall); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (keine Milch, kein Salzwasser); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pflanzenreste sichern). ⚠ Die Menge, ab der Beschwerden kommen, wird verschieden angegeben (etwa 5 bis 30 Beeren). Darum bei jeder Menge den Giftnotruf fragen.
 
@@ -72,7 +72,7 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwer
    - ✔ Ein Irrtum: Auch sehr giftige Beeren wie die Tollkirsche schmecken süßlich. · ✘ Sie stimmt immer, darum darf man süße Beeren essen. · ✘ Sie stimmt, aber nur für reife Beeren im Hochsommer.
 2. Auch die **Farbe** verrät nichts: Es gibt **rote essbare** Beeren wie die Johannisbeere und **rote giftige** wie die Heckenkirsche, **dunkle essbare** wie die Heidelbeere und **dunkle giftige** wie die Tollkirsche. Man muss jede Art **an ihren Merkmalen** erkennen.
    - Frage: Kann man an der Farbe einer Beere erkennen, ob sie giftig ist?
-   - ✔ Nein, es gibt rote und dunkle Beeren, die essbar oder giftig sind. · ✘ Ja, alle roten Beeren sind giftig. · ✘ Ja, alle dunklen Beeren sind essbar.
+   - ✔ Nein, es gibt rote und dunkle Beeren, die essbar oder giftig sind. · ✘ Ja, alle roten Beeren sind giftig und alle dunklen darf man bedenkenlos essen. · ✘ Ja, alle dunklen Beeren sind essbar.
 3. Alte Namen führen leicht in die Irre: **Heckenkirsche** und **Tollkirsche** sind giftig, die **Kornelkirsche** ist essbar, und **keine** davon ist eine echte Kirsche. Der Name sagt also **nichts** über die Essbarkeit. Der wissenschaftliche Name „xylosteum“ heißt übrigens „Holz wie Knochen“, weil ihr Holz sehr hart ist.
    - Frage: Was lernst du aus dem Namen „Heckenkirsche“?
    - ✔ Ein Name mit „Kirsche“ sagt nichts darüber, ob man die Frucht essen kann. · ✘ Alles mit „Kirsche“ im Namen ist essbar. · ✘ Alles mit „Kirsche“ im Namen ist tödlich.

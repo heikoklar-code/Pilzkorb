@@ -56,7 +56,7 @@ Quellen: Wikipedia „Rothirsch“ (Rudel, Leittier, Platzhirsch, Wiederkäuer);
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. In einem Feldversuch reichte schon **eine Person pro Woche**, damit Rotwild mindestens **300 bis 500 Meter** Abstand zu dieser Gegend hielt. Wer querfeldein geht, nimmt den Tieren also viel mehr Raum, als man sieht.
    - Frage: Was bewirkt schon ein Mensch pro Woche abseits der Wege?
-   - ✔ die Hirsche meiden die Gegend in weitem Umkreis · ✘ die Hirsche werden rasch zahm · ✘ die Hirsche merken davon gar nichts
+   - ✔ die Hirsche meiden die Gegend in weitem Umkreis · ✘ die Hirsche werden rasch zahm · ✘ die Hirsche merken davon überhaupt nichts und bleiben an Ort und Stelle
 2. Im Winter senkt der Rothirsch **Herzschlag und Körpertemperatur** und spart so Kraft. Jede Flucht vor Hunden oder Skifahrern kostet Reserven. Darum auf den **Wegen bleiben** und **Ruhezonen** achten.
    - Frage: Warum bleibst du im Winter auf den Wegen?
    - ✔ weil jede Flucht den Hirsch Kraft zum Überleben kostet · ✘ weil Hirsche im Winter angreifen · ✘ weil die Wege dann wärmer sind
@@ -69,7 +69,7 @@ Quellen: NABU „Der Rothirsch ist Wildtier des Jahres 2026“ (Feldversuch Hoff
 ## Stufe 6 · Altmeister · Überliefertes
 1. Am Geweih liest man nur grob das Alter. Ein junger **Spießer** trägt zwei unverzweigte Stangen, später kommen Enden und **Kronen** dazu. Die **Zahl der Enden** ist aber kein sicheres Maß: Futter und Gesundheit zählen mit.
    - Frage: Was ist ein Spießer?
-   - ✔ ein junger Hirsch mit unverzweigten Stangen · ✘ ein uralter Hirsch mit Krone · ✘ eine Hirschkuh mit Geweih
+   - ✔ ein junger Hirsch mit unverzweigten Stangen · ✘ ein uralter Hirsch mit Krone · ✘ eine Hirschkuh, der ein kleines Geweih gewachsen ist
 2. Eine gefundene **Abwurfstange** darfst du nicht einfach mitnehmen: Sie steht in der Regel dem **Jagdberechtigten** des Gebiets zu. Wer im späten Winter querfeldein danach sucht, scheucht außerdem das geschwächte Wild auf.
    - Frage: Du findest im März eine Geweihstange. Was gilt?
    - ✔ nur mit Erlaubnis des Jagdberechtigten mitnehmen · ✘ sie gehört immer dem Finder · ✘ man muss sie im Wald vergraben
@@ -82,7 +82,7 @@ Quellen: Wikipedia „Rothirsch“ (Spießer, Geweihentwicklung, Endenzahl); Bun
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Nur noch etwa **28 Prozent** seines ursprünglichen Lebensraums in Deutschland sind dem Rothirsch geblieben. Er war eigentlich ein Tier **offener Landschaften** und wurde durch Jagd, Siedlung und Straßen in die Wälder gedrängt.
    - Frage: Wo lebte der Rothirsch ursprünglich gern?
-   - ✔ in offenen Landschaften mit Gras und Kräutern · ✘ nur in dichten Nadelwäldern · ✘ nur im Hochgebirge über den Bäumen
+   - ✔ in offenen Landschaften mit Gras und Kräutern · ✘ nur in dichten Nadelwäldern · ✘ nur im Hochgebirge, weit oberhalb der letzten Bäume
 2. Es gibt rund **140 amtliche Rotwildbezirke**. Ein Hirsch, der in ein **rotwildfreies Gebiet** wandert, muss damit rechnen, geschossen zu werden. Gerade junge Hirsche auf Wanderschaft bringen aber **neues Erbgut** in andere Bestände.
    - Frage: Warum sind rotwildfreie Gebiete ein Problem?
    - ✔ weil sie den Austausch zwischen den Beständen behindern · ✘ weil dort das Gras giftig ist · ✘ weil Hirsche dort nicht röhren dürfen

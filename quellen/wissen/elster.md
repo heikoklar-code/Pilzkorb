@@ -7,7 +7,7 @@ Kategorie: Vögel · Bild im Spiel: `vogel_elster` · Schwarz-weiß, klug und of
    - ✔ schwarz-weiß mit langem Schwanz · ✘ ganz braun mit kurzem Schwanz · ✘ rot mit Haube
 2. Das Schwarze **schillert** im Licht **blau oder grün**.
    - Frage: Wie sieht ihr dunkles Gefieder in der Sonne aus?
-   - ✔ Es schillert blau oder grün. · ✘ Es wird rosa. · ✘ Es bleibt stumpf grau.
+   - ✔ Es schillert blau oder grün. · ✘ Es wird rosa. · ✘ Es bleibt überall stumpf und grau.
 3. Sie ist **40 bis 51 cm** lang, davon ist oft **die Hälfte Schwanz**. Damit ist sie etwas kleiner als eine Krähe.
    - Frage: Wie groß ist die Elster ungefähr?
    - ✔ etwas kleiner als eine Krähe · ✘ so klein wie eine Meise · ✘ so groß wie ein Storch
@@ -49,7 +49,7 @@ Quellen: NABU „Vogelporträt Elster“; vorhandene Datei `eichelhaeher.md`
    - ✔ Sie vergräbt es und holt es bald wieder. · ✘ Sie hängt es monatelang ins Nest. · ✘ Sie wirft es ins Wasser.
 3. Ein Paar baut oft **mehrere Nester** und brütet nur in **einem**. In die leeren ziehen etwa **Turmfalke** und **Waldohreule** ein, die selbst keine Nester bauen.
    - Frage: Wem helfen leere Elsternnester?
-   - ✔ Turmfalke und Waldohreule · ✘ Buntspecht und Kleiber · ✘ Stockente und Blässhuhn
+   - ✔ Turmfalke und Waldohreule · ✘ Buntspecht und Kleiber im Wald · ✘ Stockente und Blässhuhn
 
 Quellen: Wikipedia „Elster“; natur-in-nrw.de „Elster“; NABU „Rabenvögel: Vorurteile und Fakten“
 

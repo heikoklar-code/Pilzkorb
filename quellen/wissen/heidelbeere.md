@@ -23,7 +23,7 @@ Quellen: Wikipedia „Heidelbeere“, „Schwarze Tollkirsche“; Techniker Kran
    - ✔ hängen lassen, sie reifen nach dem Pflücken nicht nach · ✘ pflücken, sie werden zu Hause blau · ✘ pflücken, rote sind die süßesten
 3. Viele Beeren gibt es nur, wo **Licht** auf den Boden fällt. Im dunklen, dichten Fichtenwald blüht die Heidelbeere kaum. Gute Stellen sind lichte Kiefernwälder, Waldränder und Lichtungen.
    - Frage: Wo findest du die meisten Heidelbeeren?
-   - ✔ in lichten Wäldern und an Waldrändern · ✘ im dunkelsten Fichtenwald · ✘ auf frisch gedüngten Feldern
+   - ✔ in lichten Wäldern und an Waldrändern · ✘ im dunkelsten, dicht gepflanzten Fichtenwald · ✘ auf frisch gedüngten Feldern
 
 Quellen: Wikipedia „Heidelbeere“; Bundesamt für Umwelt (Schweiz) „Auerhuhn und Waldbewirtschaftung“; NABU „Heidelbeeren“.
 
@@ -36,14 +36,14 @@ Quellen: Wikipedia „Heidelbeere“; Bundesamt für Umwelt (Schweiz) „Auerhuh
    - ✔ eine einzelne Beere über vier Blättern im Kreuz · ✘ viele Beeren an einem kleinen Strauch · ✘ rote Beeren in Dolden
 3. **Garten-Heidelbeeren** aus dem Laden sind innen hell und färben kaum. Sie stammen aus Nordamerika und werden auf Sträuchern bis 2 m Höhe gezogen. Wilde Waldheidelbeeren enthalten viel mehr blauen Farbstoff.
    - Frage: Wie sind Heidelbeeren aus dem Laden meist innen?
-   - ✔ hell, denn es sind Garten-Heidelbeeren · ✘ dunkelblau wie wilde · ✘ rot
+   - ✔ hell, denn es sind Garten-Heidelbeeren · ✘ durch und durch dunkelblau, genau wie die wilden · ✘ rot
 
 Quellen: familie.de „Heidelbeere oder Rauschbeere“; Altmeyers Enzyklopädie und DocCheck Flexikon „Einbeere“; Nordkurier „Verwechslungsgefahr“; Wikipedia „Amerikanische Heidelbeere“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Heidelbeere lebt mit **Wurzelpilzen** zusammen. Sie helfen ihr, auf armem, saurem Boden genug Nährstoffe zu finden. Darum wächst sie nicht in normaler, kalkhaltiger Gartenerde.
    - Frage: Warum wächst die Heidelbeere nicht in normaler Gartenerde?
-   - ✔ Sie braucht sauren Boden und ihre Wurzelpilze. · ✘ Gartenerde ist für sie viel zu sauer. · ✘ Sie kann nur mit den Wurzeln im Wasser leben.
+   - ✔ Sie braucht sauren Boden und ihre Wurzelpilze. · ✘ Gartenerde ist für sie viel zu sauer. · ✘ Sie kann nur gedeihen, wenn ihre Wurzeln ständig im Wasser stehen.
 2. Ihre **grünen Triebe** sind für Waldtiere wichtiges **Winterfutter**. Für das seltene **Auerhuhn** ist der Strauch besonders wertvoll: Er gibt Deckung, und die Küken finden darin die Insekten, von denen sie in den ersten Tagen leben.
    - Frage: Wie hilft die Heidelbeere den Küken des Auerhuhns?
    - ✔ Zwischen den Sträuchern finden sie Deckung und Insekten. · ✘ Die Küken leben dort nur von reifen Beeren. · ✘ Die Küken bauen aus den Zweigen Baumnester.

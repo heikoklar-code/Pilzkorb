@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `wildstachelbeere` · Stammform
    - ✔ einzeln oder zu zweit bis dritt · ✘ in langen dichten Trauben · ✘ in breiten flachen Schirmen
 3. Sie sind **essbar**. Beim Pflücken **Handschuhe** tragen, die Stacheln sind spitz.
    - Frage: Was brauchst du zum Pflücken?
-   - ✔ Handschuhe gegen die Stacheln · ✘ eine Atemmaske · ✘ eine Axt
+   - ✔ Handschuhe gegen die Stacheln · ✘ eine dicht sitzende Atemmaske gegen Staub · ✘ eine Axt
 
 Quellen: naturadb.de „Ribes uva-crispa“; Info Flora, Flora-Helvetica-Daten zu Ribes uva-crispa (zenodo.org); gartenjournal.net „Stachelbeeren ernten“.
 
@@ -33,7 +33,7 @@ Quellen: naturadb.de (Standort, Schatten); Info Flora (Blüte April); gartenjour
    - ✔ Stacheln und Beeren einzeln statt in Trauben · ✘ die Stachelbeere hat keine Blätter · ✘ die Johannisbeere hat nur gelbe Früchte
 2. Die **Berberitze** sticht auch. Ihre Früchte sind aber **lang, rot** und in **Trauben**, ihre Dornen oft **dreiteilig**.
    - Frage: Stachliger Strauch mit langen roten Beeren in Trauben: Was ist es?
-   - ✔ eine Berberitze, keine Stachelbeere · ✘ eine reife Stachelbeere · ✘ eine wilde Johannisbeere
+   - ✔ eine Berberitze, keine Stachelbeere · ✘ eine reife Stachelbeere · ✘ eine wilde Johannisbeere mit langen Früchten
 3. Verwilderte **Gartensorten** haben meist **größere** Früchte, bis **3 cm**, als die wilde Form.
    - Frage: Was spricht für eine verwilderte Gartenstachelbeere?
    - ✔ auffallend große Früchte bis drei Zentimeter · ✘ völlig fehlende Stacheln · ✘ Früchte wie kleine Erbsen in Büscheln
@@ -75,7 +75,7 @@ Quellen: gartenjournal.net „Stachelbeeren ernten“ und „Stachelbeeren einko
    - ✔ sie wurde wohl in Klostergärten gezogen · ✘ sie wächst nur auf Friedhöfen · ✘ Mönche färbten damit Kutten
 3. Manche Sträucher stehen als **Stämmchen**, auf eine andere Art **veredelt**. Das ist **bequem zum Ernten**, sie leben aber oft **kürzer**.
    - Frage: Was ist der Nachteil eines Stachelbeer-Stämmchens?
-   - ✔ es lebt oft kürzer als ein Strauch · ✘ es trägt nur jedes zehnte Jahr · ✘ seine Beeren sind giftig
+   - ✔ es lebt oft kürzer als ein Strauch · ✘ es trägt nur ungefähr jedes zehnte Jahr · ✘ seine Beeren sind giftig
 
 Quellen: utopia.de „Stachelbeeren vermehren“ (Absenker); NABU „Aus dem Wald in den Garten“ (Klosterbeere, Stämmchen).
 
@@ -85,7 +85,7 @@ Quellen: utopia.de „Stachelbeeren vermehren“ (Absenker); NABU „Aus dem Wal
    - ✔ befallene Triebspitzen abschneiden und robuste Sorten wählen · ✘ die Spitzen als Dünger liegen lassen · ✘ den Strauch mit Stickstoff kräftig düngen
 2. Ab **Ende April** legt die **Gelbe Stachelbeerblattwespe** Eier in Reihen an die **Blattrippen unten**. Die grünlichen Larven fressen den Strauch oft **kahl**. Eier und Nester **absammeln**.
    - Frage: Wo suchst du im April die Eier der Blattwespe?
-   - ✔ in Reihen an den Rippen der Blattunterseite · ✘ in den reifen Früchten · ✘ tief in der Rinde
+   - ✔ in Reihen an den Rippen der Blattunterseite · ✘ in den reifen Früchten · ✘ tief in den Ritzen der Rinde ganz unten am Stamm
 3. Der **Stachelbeerspanner** ist eine **gefährdete** Falterart: Flügel **weiß mit schwarzen Flecken** und gelben Bändern, Raupe weiß mit **orangem Streifen**. Diese Raupe **nicht töten**.
    - Frage: Du findest eine weiße Raupe mit orangem Streifen. Was tust du?
    - ✔ sie schonen, der Stachelbeerspanner ist gefährdet · ✘ sofort zerdrücken wie jeden Schädling · ✘ den ganzen Strauch spritzen

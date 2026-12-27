@@ -7,7 +7,7 @@ Kategorie: Bäume · Bild im Spiel: `b_traubeneiche` · Zweite häufige Eiche ne
    - ✔ Ihre Eicheln sitzen in Gruppen wie eine Traube. · ✘ Ihre Früchte schmecken wie Weintrauben. · ✘ Sie wächst nur in Weinbergen.
 2. Ihr Blatt hat **runde Lappen** und einen **deutlichen, gelblichen Stiel** von 1 bis 2 cm. Am Stielansatz läuft es **keilförmig** zu.
    - Frage: Was verrät das Blatt der Traubeneiche?
-   - ✔ runde Lappen und ein deutlicher Stiel · ✘ spitze Zähne und Milchsaft · ✘ fünf Finger wie eine Hand
+   - ✔ runde Lappen und ein deutlicher Stiel · ✘ spitze Zähne am Rand und weißer Milchsaft · ✘ fünf Finger wie eine Hand
 3. **Rohe Eicheln** isst man nicht. Ihre vielen **Gerbstoffe** machen Bauchweh und Übelkeit.
    - Frage: Darf man Eicheln der Traubeneiche roh essen?
    - ✔ Nein, die Gerbstoffe machen Bauchweh. · ✘ Ja, sie sind süß wie Nüsse. · ✘ Ja, wenn sie braun sind.
@@ -20,7 +20,7 @@ Quellen: SDW Faltblatt „Eiche“; waldwissen.net „Traubeneiche und Stieleich
    - ✔ an warmen, trockenen Hängen · ✘ im nassen Auwald · ✘ mitten im Moor
 2. Sie blüht etwa **zwei Wochen nach der Stieleiche**, im April oder Mai. Ihre Eicheln reifen im **September und Oktober**.
    - Frage: Wann sind die Eicheln reif?
-   - ✔ im September und Oktober · ✘ im Mai · ✘ im Januar
+   - ✔ im September und Oktober · ✘ im Mai · ✘ erst mitten im tiefen Januar
 3. Ihr braunes Laub bleibt oft **über den Winter am Baum** und fällt erst im Frühjahr. Darum heißt sie auch **Wintereiche**.
    - Frage: Warum heißt die Traubeneiche auch Wintereiche?
    - ✔ Das dürre Laub bleibt oft im Winter hängen. · ✘ Sie blüht im Winter. · ✘ Sie bleibt immer grün.

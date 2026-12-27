@@ -4,7 +4,7 @@ Kategorie: Insekten und Kleintiere · Bild im Spiel: `regenwurm` · Gilt für de
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. In Deutschland leben über **40 Arten** Regenwürmer. Der bekannteste ist der **Tauwurm**: **12 bis 30 cm** lang, vorne **rötlich**, hinten **blasser**. Er ist kein Insekt, sondern ein **Ringelwurm** aus vielen Ringen.
    - Frage: Woran erkennst du den Tauwurm?
-   - ✔ 12 bis 30 cm lang, vorne rötlich, hinten blasser · ✘ 2 cm lang, grün und behaart · ✘ gelb mit schwarzen Streifen und Beinen
+   - ✔ 12 bis 30 cm lang, vorne rötlich, hinten blasser · ✘ 2 cm lang, leuchtend grün und dicht mit Haaren besetzt · ✘ gelb mit schwarzen Streifen und Beinen
 2. Erwachsene Würmer haben einen hellen, dicken **Gürtel** nahe dem Vorderende. Daran erkennst du, wo **vorne** ist und dass der Wurm erwachsen ist. Regenwürmer sind **Zwitter**: Jeder ist Männchen und Weibchen zugleich.
    - Frage: Was zeigt der dicke, helle Gürtel am Regenwurm?
    - ✔ Der Wurm ist erwachsen, und vorne ist nah am Gürtel. · ✘ Der Wurm ist krank. · ✘ Dort wurde er einmal durchgeschnitten.

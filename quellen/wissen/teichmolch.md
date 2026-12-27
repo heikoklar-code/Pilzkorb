@@ -17,7 +17,7 @@ Quellen: NABU „Der Teichmolch“; NABU „Bestimmungshilfe Molche“
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er ist die **häufigste Molchart** in Deutschland und lebt in **Tümpeln, Teichen und langsamen Gräben**, gern sonnig und voller Pflanzen.
    - Frage: Wo findest du ihn zur Laichzeit?
-   - ✔ in sonnigen Teichen mit Pflanzen · ✘ in schnellen Bergbächen · ✘ in Salzwasser
+   - ✔ in sonnigen Teichen mit Pflanzen · ✘ in schnellen, kalten und steinigen Bergbächen · ✘ in Salzwasser
 2. **Ab Februar** wandert er nach dem Frost zum Wasser. Er laicht vor allem **von März bis Mai**.
    - Frage: Wann ist er im Teich?
    - ✔ vom Spätwinter bis in den Frühling · ✘ nur im Dezember · ✘ nur im Oktober
@@ -30,7 +30,7 @@ Quellen: NABU „Der Teichmolch“; NABU Leipzig „Garten-Teich-Molche“
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Der **Bergmolch** hat einen **leuchtend orangen, ungefleckten Bauch**.
    - Frage: Wie erkennst du den Bergmolch?
-   - ✔ oranger Bauch ohne Flecken · ✘ weißer Bauch mit Streifen · ✘ grüner Bauch
+   - ✔ oranger Bauch ohne Flecken · ✘ weißer Bauch mit dunklen Streifen · ✘ grüner Bauch
 2. Der **Kammmolch** ist **größer (12 bis 18 cm)**, fast schwarz, mit orangem Bauch und **großen schwarzen Flecken**.
    - Frage: Woran erkennst du den Kammmolch?
    - ✔ groß, dunkel, orange mit schwarzen Flecken · ✘ klein und hellgrün · ✘ mit Saugnäpfen am Kopf
@@ -49,7 +49,7 @@ Quellen: NABU „Bestimmungshilfe Molche“
    - ✔ es faltet ein Wasserblatt darum · ✘ es vergräbt es tief im Schlamm · ✘ es trägt es auf dem Rücken mit
 3. Die Larven schlüpfen nur **6 bis 8 mm** lang und atmen mit **Kiemenbüscheln** außen am Kopf. Nach etwa 6 bis 12 Wochen, oft im August, werden sie zu kleinen Landmolchen.
    - Frage: Wann verlassen die meisten jungen Molche den Teich?
-   - ✔ im Spätsommer, oft im August · ✘ mitten im Winter bei Eis · ✘ erst nach etwa fünf Jahren
+   - ✔ im Spätsommer, oft im August · ✘ mitten im Winter bei Eis · ✘ erst nach etwa fünf Jahren im Wasser
 
 Quellen: DGHT „Der Teichmolch“ (2010)
 

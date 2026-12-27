@@ -10,7 +10,7 @@ Kategorie: Bäume · Bild im Spiel: `b_linde`
    - ✔ an einem länglichen, hellen Hochblatt · ✘ direkt am Stamm · ✘ an einer stacheligen Hülle
 3. Im Sommer tropft unter Linden oft **klebriger Saft**. Das ist **Honigtau** von Blattläusen, kein Gift. Er schadet dem Autolack erst, wenn darauf Pilze wachsen. Darum ein Auto unter Linden **bald abwaschen**.
    - Frage: Was ist der klebrige Saft, der im Sommer von Linden tropft?
-   - ✔ Honigtau von Blattläusen · ✘ giftiges Harz der Linde · ✘ Regen mit Blütenstaub
+   - ✔ Honigtau von Blattläusen · ✘ giftiges Harz aus der Rinde der Linde · ✘ Regen mit Blütenstaub
    
 Quellen: SDW-Steckbrief „Linde“ (RP Freiburg); Universität Göttingen „Winterlinde: Morphologie der Knospen, Blätter und jungen Triebe“ und „Morphologie der Blüten und Früchte“; LWF Wissen 78 „Winterlinde: Verwandtschaft, Morphologie und Ökologie“; web.de „Klebriger Honigtau: Drohen Lackschäden am Auto?“; AUTO BILD „Honigtau vom Auto entfernen“.
 
@@ -72,7 +72,7 @@ Quellen: Utopia „Lindenblütentee“; gartenjournal.net „Lindenblüten trock
    - ✔ Rindenstreifen lange in Wasser einlegen · ✘ die Rinde im Ofen verbrennen · ✘ die Rinde mit Salz einreiben
 2. **Junge Lindenblätter** im Frühling sind mild und **essbar**. Man isst sie als Salat oder kocht sie wie Spinat. Früher waren sie ein **Notgemüse**.
    - Frage: Welche Teile der Linde isst man im Frühling als Salat?
-   - ✔ die jungen, zarten Blätter · ✘ die harte Rinde · ✘ die alten Herbstblätter
+   - ✔ die jungen, zarten Blätter · ✘ die harte Rinde · ✘ die alten braunen Blätter im Herbst
 3. Früher schnitt man im **Spätsommer** belaubte Zweige von Linden, Eschen und anderen Bäumen, trocknete sie und hatte **Laubheu** als **Winterfutter** für Ziegen und Schafe. Das nennt man **Schneiteln**. Wer heute Ziegen hält, gibt ihnen Zweige nur von **eigenen Bäumen** und nur von Arten, die sicher **ungiftig** sind.
    - Frage: Was ist Laubheu?
    - ✔ getrocknete belaubte Zweige als Winterfutter für Tiere · ✘ Gras, das man im Laubwald mäht · ✘ Herbstlaub zum Abdecken der Beete
@@ -88,7 +88,7 @@ Quellen: Universität Heidelberg (Propylaeum) „Textilien aus Lindenbast“ (Ri
    - ✔ Sie verhungern, weil sonst kaum noch etwas blüht. · ✘ Der Nektar der Silberlinde ist giftig. · ✘ Die weißen Blätter blenden sie.
 3. Viele sehr alte **Dorflinden** sind **Naturdenkmal**. Man darf sie **nicht beschädigen** oder ohne Genehmigung verändern. Junge Linden aus Samen brauchen Geduld: Die Nüsschen keimen oft erst im **zweiten Jahr** oder später.
    - Frage: Du säst Lindennüsschen aus und im ersten Frühling kommt nichts. Warum?
-   - ✔ Sie keimen oft erst im zweiten Jahr oder später. · ✘ Lindennüsschen können nie keimen. · ✘ Sie brauchen Salzwasser zum Keimen.
+   - ✔ Sie keimen oft erst im zweiten Jahr oder später. · ✘ Lindennüsschen aus der Natur können überhaupt nie keimen. · ✘ Sie brauchen Salzwasser zum Keimen.
 
 Quellen: gartenjournal.net „Birke und Naturschutz“ (keine Rinde von lebenden Bäumen); Bundeswaldgesetz; LWF Wissen 78 „Linden als Bienenweide“ (Hummeln verhungern, Gift widerlegt) und „Verwandtschaft, Morphologie und Ökologie“ (Keimhemmung); Bundesnaturschutzgesetz § 28.
 

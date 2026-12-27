@@ -17,7 +17,7 @@ Quellen: Umweltbundesamt „Eichenprozessionsspinner“ (Brennhaare nicht sichtb
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Raupen schlüpfen im **April und Mai**. Ab dem **dritten Raupenstadium**, meist ab **Mai**, bilden sie Brennhaare. Am gefährlichsten ist die Zeit von **Ende Mai bis Anfang Juli**.
    - Frage: Wann ist die Gefahr durch Brennhaare am größten?
-   - ✔ von Ende Mai bis Anfang Juli · ✘ im Januar bei Frost · ✘ nur an einem Tag im Oktober
+   - ✔ von Ende Mai bis Anfang Juli · ✘ im Januar, wenn strenger Frost herrscht · ✘ nur an einem Tag im Oktober
 2. Sie spinnen **Nester am Stamm** und in **Astgabeln** von Eichen, oft an **sonnigen** Waldrändern, in Alleen, Parks und auf Schulhöfen mit Eichen.
    - Frage: Wo findest du die Nester des Eichenprozessionsspinners?
    - ✔ am Stamm und in Astgabeln von Eichen · ✘ im Boden unter Steinen · ✘ in Fichtenzapfen

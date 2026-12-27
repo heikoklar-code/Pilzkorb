@@ -30,7 +30,7 @@ Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“ (zweijährig, Hochso
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Nach der Blüte rollt sich die Dolde **wie ein Vogelnest** zusammen. Unter der Dolde sitzen **gefiederte Hüllblätter**.
    - Frage: Was macht die Dolde nach der Blüte?
-   - ✔ Sie rollt sich wie ein Vogelnest zusammen. · ✘ Sie fällt komplett als Ganzes herunter. · ✘ Sie wird zu einer großen roten Beere.
+   - ✔ Sie rollt sich wie ein Vogelnest zusammen. · ✘ Sie fällt nach dem Verblühen als Ganzes vom Stängel. · ✘ Sie wird zu einer großen roten Beere.
 2. Der **Gefleckte Schierling** hat einen **kahlen, hohlen** Stängel mit **rotbraunen Flecken** und riecht nach **Mäuseharn**. Er ist tödlich giftig.
    - Frage: Woran erkennst du den Schierling?
    - ✔ kahler, rot gefleckter Stängel und Mäusegeruch · ✘ behaarter Stängel und Duft nach Möhre · ✘ gelbe Blüten und vierkantiger Stängel
@@ -72,7 +72,7 @@ Quellen: NABU „Wilde Möhre“ (einjährige Wurzeln, holzig und scharf); Bunde
    - ✔ Nein, man prüft zusätzlich Stängel und Blüte. · ✘ Ja, die Nase irrt sich nie. · ✘ Ja, wenn man dreimal daran riecht.
 2. Möhren mit **weißer Wurzel** gab es, bevor die **orange** Sorte etwa im 18. Jahrhundert gezüchtet wurde. Farbe ist also kein Zeichen für die Art.
    - Frage: Seit wann gibt es die bekannten orangen Möhren?
-   - ✔ etwa seit dem 18. Jahrhundert · ✘ schon seit der Steinzeit · ✘ erst seit dem Jahr 2000
+   - ✔ etwa seit dem 18. Jahrhundert · ✘ schon seit der Steinzeit · ✘ erst seit ungefähr dem Jahr 2000
 3. Kinder basteln aus hohlen Stängeln gern **Pfeifen oder Trinkhalme**. Bei Doldenpflanzen ist das lebensgefährlich: Der **Gefleckte Schierling** hat einen hohlen Stängel, und sein Gift kann **sogar durch die Haut** aufgenommen werden.
    - Frage: Was gilt für hohle Stängel von Doldenpflanzen?
    - ✔ nie in den Mund nehmen und nicht damit spielen · ✘ als Trinkhalm immer sicher · ✘ nur gefährlich, wenn man sie kocht
@@ -85,7 +85,7 @@ Quellen: NABU „Wilde Möhre“ (orange Sorten, weiße Wurzel); AGES Österreic
    - ✔ weniger Befall durch eine Gallmücke, aber nicht mehr Bestäuber · ✘ doppelt so viele Bienen · ✘ dass sie giftig für alle Insekten ist
 2. Die giftige **Hundspetersilie** verrät sich durch lange, **nach unten hängende Hüllblättchen** unter den kleinen Teildolden und eine **glänzende Blattunterseite**. Sie riecht eher unangenehm.
    - Frage: Woran erkennst du die Hundspetersilie?
-   - ✔ hängende Hüllblättchen und glänzende Blattunterseite · ✘ eine dunkle Mittelblüte und Möhrengeruch · ✘ gelbe Blüten und runde Blätter
+   - ✔ hängende Hüllblättchen und glänzende Blattunterseite · ✘ eine dunkle Blüte in der Mitte und kräftigen Möhrengeruch · ✘ gelbe Blüten und runde Blätter
 3. Hat jemand eine verdächtige Pflanze gegessen: Reste aus dem Mund holen und den **Giftnotruf** anrufen. **Kein Erbrechen auslösen**, kein Salzwasser, keine Milch. Ein Stück der Pflanze oder ein Foto aufheben.
    - Frage: Was tust du bei Verdacht auf eine Vergiftung durch eine Doldenpflanze?
    - ✔ Reste aus dem Mund holen, Giftnotruf anrufen, kein Erbrechen auslösen · ✘ Salzwasser trinken, bis man erbricht · ✘ abwarten, ob am nächsten Tag etwas passiert

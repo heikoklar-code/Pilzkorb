@@ -7,7 +7,7 @@ Kategorie: Bäume · Bild im Spiel: `b_schwarzerle` · Bild kommt mit Serie 36.
    - ✔ rundlich, vorn stumpf oder eingebuchtet, jung klebrig · ✘ lang und schmal mit grauem Filz · ✘ gefiedert mit vielen Blättchen
 2. Die Schwarzerle ist ein **Laubbaum mit kleinen Zapfen**. Die verholzten **Erlenzäpfchen** sind nur etwa 1 bis 2 cm groß und hängen **den ganzen Winter** am Baum. Alte Bäume haben eine **dunkle, rissige Rinde**.
    - Frage: Welcher Laubbaum trägt kleine, holzige Zapfen?
-   - ✔ die Schwarzerle · ✘ die Buche · ✘ die Esche
+   - ✔ die Schwarzerle · ✘ die glattrindige Hainbuche · ✘ die Esche
 3. Die Erle blüht **sehr früh**, oft schon im **Februar und März**. Ihr Blütenstaub fliegt mit dem Wind und ist ein häufiger Auslöser von **Heuschnupfen**. Wer Pollen-Allergie hat, achtet schon im Spätwinter auf den **Pollenflug-Bericht**.
    - Frage: Wann fliegt der Blütenstaub der Erle?
    - ✔ schon im Februar und März · ✘ erst im August · ✘ nur im Dezember
@@ -72,7 +72,7 @@ Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und V
    - ✔ Sie treibt aus dem Stumpf wieder aus. · ✘ Sie stirbt für immer ab. · ✘ Sie wird zu einer Weide.
 2. Mit der dunklen **Rinde** der Erle hat man früher **Leder gefärbt**. Zusammen mit **Eisen**, etwa Eisenspänen, ergab Erlenrinde eine **schwarze Farbe** für Wolle und Stoffe. Rinde nimmt man dafür nur von **gefällten Bäumen oder abgeschnittenen Ästen**, nie vom Stamm eines lebenden Baumes. Wofür man Rinde und Blätter früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Was ergab Erlenrinde zusammen mit Eisen?
-   - ✔ eine schwarze Farbe zum Färben · ✘ einen süßen Sirup · ✘ einen festen Kleber für Holz
+   - ✔ eine schwarze Farbe zum Färben · ✘ einen dicken, süßen Sirup für die Küche · ✘ einen festen Kleber für Holz
 3. Weil sich frisch geschnittenes Erlenholz **rot wie Blut** färbt, galt die Erle früher als **Hexen- und Teufelsbaum**, der Unglück bringt. Prüfen: Die Farbe kommt nur von Stoffen im Holz, die an der **Luft** reagieren. Das Holz ist **ganz normal** zu gebrauchen.
    - Frage: Warum färbt sich frisches Erlenholz rot?
    - ✔ Stoffe im Holz reagieren mit der Luft. · ✘ Der Baum blutet wie ein Tier. · ✘ Das Holz ist verhext.
@@ -88,7 +88,7 @@ Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald
    - ✔ sehr nasser Torfboden mit eigenen Arten, die fast nur dort leben · ✘ trockener Sandboden mit vielen Buchen · ✘ eine Wiese, die jedes Jahr gemäht wird
 3. Wo der **Biber** wohnt, nagt er gern Erlen um. Das ist meist kein Ende: Sie **treibt aus dem Stumpf wieder aus**, und an neuen Biberteichen siedeln bald **junge Erlen**. Biber sind **streng geschützt** und werden nicht gestört.
    - Frage: Ein Biber hat eine Erle umgenagt. Was passiert mit der Erle?
-   - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer und die Art verschwindet. · ✘ Sie wächst nie wieder an diesem Bach.
+   - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer ab, und die Erle verschwindet vom Bach. · ✘ Sie wächst nie wieder an diesem Bach.
 
 Quellen: LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“; LWF Wissen 42 „Die Rolle der Schwarzerle in den Pflanzengesellschaften Mitteleuropas“ (Erlenbruch auf Torf, Grundwasser nah an der Oberfläche, eigene Artenausstattung, Stockausschlag nach Biberfraß, Besiedlung neuer Biberstandorte); Bundesnaturschutzgesetz § 7 und § 44.
 

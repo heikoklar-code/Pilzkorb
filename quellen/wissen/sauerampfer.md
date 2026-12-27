@@ -17,7 +17,7 @@ Quellen: naturadb.de „Rumex acetosa“; ptaheute.de „Sauerampfer“; gartenj
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er wächst auf **Wiesen, Weiden und an Wegrändern**, gern auf frischem bis feuchtem Boden.
    - Frage: Wo suchst du Sauerampfer?
-   - ✔ auf Wiesen und an Wegrändern · ✘ in trockenen Höhlen · ✘ auf nackten Felsen
+   - ✔ auf Wiesen und an Wegrändern · ✘ in trockenen, dunklen Felshöhlen · ✘ auf nackten Felsen
 2. Die Blätter erntest du etwa von **April bis Juni**. Am besten sind die **jungen**, vor der Blüte.
    - Frage: Wann sind die Blätter am besten?
    - ✔ jung im Frühling, vor der Blüte · ✘ erst im Spätherbst · ✘ im Januar unter Eis
@@ -56,7 +56,7 @@ Quellen: naturadb.de „Rumex acetosa“.
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Junge Blätter passen in **Salat, Suppe, Soße** oder zum Ei. Die berühmte **Frankfurter Grüne Soße** enthält ihn.
    - Frage: Wofür nimmt man Sauerampfer in der Küche?
-   - ✔ für Salat, Suppe und Soße · ✘ zum Binden von Marmelade · ✘ als Ersatz für Mehl
+   - ✔ für Salat, Suppe und Soße · ✘ zum Binden von Marmelade · ✘ als Ersatz für Mehl in hellem Brotteig
 2. **Kurz in kochendes Wasser** und das Wasser **wegschütten** senkt die Oxalsäure. **Milch oder Sahne** binden mit ihrem Kalzium einen weiteren Teil.
    - Frage: Wie senkst du die Oxalsäure?
    - ✔ blanchieren, Wasser weg und Sahne dazu · ✘ roh essen und viel Essig darüber · ✘ lange liegen lassen und salzen

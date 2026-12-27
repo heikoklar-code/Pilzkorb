@@ -75,14 +75,14 @@ Quellen: NABU-Hintergrund „Misteln in Streuobstbeständen“ (Schnitt, Zeitpun
    - ✔ eine Genehmigung der Naturschutzbehörde · ✘ gar nichts, Misteln sind immer frei · ✘ nur einen Angelschein der Gemeinde
 3. Ein alter Kniff: Der Zweig **braucht keine Vase**. **Draußen oder kühl aufgehängt** bleibt er besonders lange frisch.
    - Frage: Wie hält ein Mistelzweig lange frisch?
-   - ✔ kühl und frei aufgehängt · ✘ in warmem Zuckerwasser · ✘ neben dem heißen Ofen
+   - ✔ kühl und frei aufgehängt · ✘ in warmem Zuckerwasser auf der Fensterbank · ✘ neben dem heißen Ofen
 
 Quellen: Bundesnaturschutzgesetz § 39 Abs. 3 und 4; Öko-Test „Mistelzweig“ (BUND Hessen, Haltbarkeit).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Manche seltenen **Wanzenarten** leben nur auf der Laubholzmistel. Darum muss **nicht jede Mistel weg**.
    - Frage: Warum darf im Obstgarten auch mal eine Mistel bleiben?
-   - ✔ seltene Insekten sind auf sie angewiesen · ✘ sie düngt den Apfelbaum mit Stickstoff · ✘ sie schützt die Äpfel sicher vor Frost
+   - ✔ seltene Insekten sind auf sie angewiesen · ✘ sie düngt den Apfelbaum über ihre Wurzeln mit Stickstoff · ✘ sie schützt die Äpfel sicher vor Frost
 2. Starker Befall kann einen **Apfelbaum töten** und Äste brechen lassen. In **Streuobstwiesen** früh und regelmäßig schneiden.
    - Frage: Was droht einem stark vermistelten Apfelbaum?
    - ✔ er kümmert, Äste brechen und er kann sterben · ✘ er trägt danach doppelt so viele Äpfel · ✘ er bekommt im Winter wieder grünes Laub

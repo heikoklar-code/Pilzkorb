@@ -20,7 +20,7 @@ Quellen: NABU „Vogelporträt Sperber“.
    - ✔ in alten Nadelbäumen am Waldrand · ✘ auf Sandbänken · ✘ im Schilf
 2. Er ist auch bei **Futterhäusern** zu sehen, weil dort viele Vögel sind.
    - Frage: Warum kommt er zum Futterhaus?
-   - ✔ weil dort seine Beute sitzt · ✘ weil er Körner frisst · ✘ weil er dort schläft
+   - ✔ weil dort seine Beute sitzt · ✘ weil er Körner frisst · ✘ weil er dort einen Schlafplatz sucht
 3. Ein Teil der **Jungvögel** zieht im Winter nach **Frankreich oder Spanien**.
    - Frage: Wohin ziehen viele junge Sperber?
    - ✔ nach Südwesten, etwa Spanien · ✘ an den Nordpol · ✘ nach Australien

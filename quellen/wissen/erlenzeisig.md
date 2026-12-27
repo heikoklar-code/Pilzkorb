@@ -10,7 +10,7 @@ Kategorie: Vögel · Bild im Spiel: `erlenzeisig` · kleiner, geselliger Fink, v
    - ✔ an schwarzer Kappe und schwarzem Kinn · ✘ an roter Brust und grauem Nacken · ✘ an weißem Kopf mit braunen Streifen
 3. Die dunklen Flügel tragen **breite gelbe Binden**. Sie leuchten besonders im **Flug**.
    - Frage: Was fällt am fliegenden Erlenzeisig auf?
-   - ✔ breite gelbe Binden auf den Flügeln · ✘ ein großer weißer Fleck am Kopf · ✘ rote Federn unter den Flügeln
+   - ✔ breite gelbe Binden auf den Flügeln · ✘ ein großer weißer Fleck mitten auf dem Kopf · ✘ rote Federn unter den Flügeln
 
 Quellen: NABU „Vogelporträt Erlenzeisig“ (Größe, Färbung, Kappe, Flügelbinden); BirdLife Österreich „Erlenzeisig“ (Kinn, Weibchen).
 
@@ -49,7 +49,7 @@ Quellen: BirdLife Österreich „Erlenzeisig“ (Verwechslung mit Grünling und 
    - ✔ Die Männchen singen schon sehr früh im Jahr. · ✘ Alle Zeisige ziehen sofort nach Afrika. · ✘ Die Zeisige brüten erst im Herbst.
 3. In manchen Wintern kommen **ungewöhnlich viele aus dem Norden**. Das hängt davon ab, wie gut dort die **Brut** war und ob die **Nahrung** reicht.
    - Frage: Wovon hängt ein starker Zeisig-Einflug ab?
-   - ✔ vom Bruterfolg und der Nahrung im Norden · ✘ nur vom Mondstand im Herbst · ✘ von der Zahl der Futterhäuser bei uns
+   - ✔ vom Bruterfolg und der Nahrung im Norden · ✘ nur von der Stellung des Mondes und dem Wetter im Herbst · ✘ von der Zahl der Futterhäuser bei uns
 
 Quellen: Schweizerische Vogelwarte Sempach „Erlenzeisig“ (unsteter Vogel, Fichtensamen, früher Gesang); BirdLife Österreich „Erlenzeisig“ (Einflüge aus dem Norden).
 
@@ -62,7 +62,7 @@ Quellen: Schweizerische Vogelwarte Sempach „Erlenzeisig“ (unsteter Vogel, Fi
    - ✔ Zeisige finden dort Samen als Nahrung. · ✘ Zeisige graben dort ihre Nisthöhlen. · ✘ Sie hält alle anderen Vögel fern.
 3. Die **Jungen** bekommen vor allem **kleine Insekten** wie Blattläuse und Raupen. Ein Garten **ohne Insektengift** nützt also auch diesem Samenfresser.
    - Frage: Womit füttert der Erlenzeisig seine Jungen?
-   - ✔ mit kleinen Insekten wie Blattläusen · ✘ mit zerstoßenen Eicheln · ✘ mit den Beeren der Mistel
+   - ✔ mit kleinen Insekten wie Blattläusen · ✘ mit fein zerstoßenen Eicheln vom Waldboden · ✘ mit den Beeren der Mistel
 
 Quellen: BirdLife Österreich „Erlenzeisig“ (Hilfe, Wildkräutersamen, Jungenfutter); Wikipedia „Erlenzeisig“ (Blattläuse, Raupen).
 
@@ -75,7 +75,7 @@ Quellen: BirdLife Österreich „Erlenzeisig“ (Hilfe, Wildkräutersamen, Junge
    - ✔ dass draußen die Baumsamen knapp sind · ✘ dass in drei Tagen Regen kommt · ✘ dass der Winter schon vorbei ist
 3. Er heißt nach der **Erle**, doch wer nur an Erlensamen denkt, verpasst ihn im Frühling: Dann nimmt er auch **Knospen, Triebe und Weidenpollen**. Blühende Weiden lohnen also einen Blick.
    - Frage: Was frisst der Erlenzeisig im Frühjahr zusätzlich?
-   - ✔ Knospen, Triebe und Weidenpollen · ✘ nur Fallobst vom Vorjahr · ✘ Frösche und Kaulquappen
+   - ✔ Knospen, Triebe und Weidenpollen · ✘ nur Fallobst vom Vorjahr · ✘ kleine Frösche und Kaulquappen aus Tümpeln
 
 Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, „Die Erle in Sage und Legende“ (Blendstein); Wikipedia „Erlenzeisig“ (Nest hoch oben); British Trust for Ornithology, Pressemitteilung „Green gauge“ 2013 (Samenmangel und Gartenbesuche); BirdLife Österreich „Erlenzeisig“ (Frühjahrsnahrung).
 
@@ -85,7 +85,7 @@ Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, „Die Erle in Sag
    - ✔ Das Weibchen brütet knapp zwei Wochen. · ✘ Beide brüten sechs Wochen lang. · ✘ Das Männchen brütet allein drei Tage.
 2. Durch **Beringung** weiß man: Die meisten Zeisige leben nur **wenige Jahre**, einzelne über **acht**. Findest du einen toten Vogel mit **Ring**, melde die Nummer einer **Vogelwarte**.
    - Frage: Was tust du mit dem Ring eines toten Zeisigs?
-   - ✔ die Nummer an eine Vogelwarte melden · ✘ den Ring als Andenken behalten · ✘ ihn an ein anderes Tier stecken
+   - ✔ die Nummer an eine Vogelwarte melden · ✘ den Ring als schönes Andenken behalten · ✘ ihn an ein anderes Tier stecken
 3. Bei Zählungen lohnt ein **zweiter Blick**: Weil Zeisige so unstet sind, ist der **Bestandstrend** in Deutschland **noch unbekannt**. Jede genaue Meldung hilft, zum Beispiel bei der „Stunde der Wintervögel“.
    - Frage: Warum sind genaue Meldungen beim Erlenzeisig wertvoll?
    - ✔ Man weiß noch nicht, wie sich sein Bestand entwickelt. · ✘ Er ist in Deutschland fast ausgerottet. · ✘ Er darf nur mit Meldung gefüttert werden.

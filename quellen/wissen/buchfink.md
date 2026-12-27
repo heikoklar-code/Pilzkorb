@@ -88,7 +88,7 @@ Quellen: Journal of Ornithology 2024, Artikel 10.1007/s10336-024-02153-4 (kein Z
    - ✔ bei den Vogelzählungen mitmachen und melden · ✘ Buchfinken fangen und zählen · ✘ Nester ausnehmen und zählen
 3. Die Brut läuft auf festen Fristen: **4 bis 6 Eier**, das Weibchen brütet **13 bis 14 Tage**, nach etwa **zwei Wochen** verlassen die Jungen das Nest und werden noch weitergefüttert. Von März bis September gilt: Hecken **nicht stark schneiden**, vor jedem Schnitt nach Nestern schauen.
    - Frage: Wie lange brütet das Buchfinkenweibchen ungefähr?
-   - ✔ etwa 13 bis 14 Tage · ✘ nur 3 Tage · ✘ mehr als 6 Wochen
+   - ✔ etwa 13 bis 14 Tage · ✘ nur 3 Tage · ✘ mehr als 6 Wochen lang
 
 Quellen: Amrhein (2021), Ornis „Vogeldialekte“; NABU „Buchfink“ und „Stunde der Gartenvögel“ (Trend beim Buchfink minus 2,9 Prozent); Austria-Forum „Buchfink“ (Gelege, Brutdauer, Nestlingszeit); Bundesnaturschutzgesetz § 39 Absatz 5 und § 44.
 

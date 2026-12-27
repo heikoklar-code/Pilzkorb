@@ -69,7 +69,7 @@ Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der Name **„Edelmarder“** stammt vom früher sehr begehrten **Winterpelz**. Die starke Pelzjagd hat ihn mancherorts **selten** gemacht.
    - Frage: Was hat den Baummarder früher mancherorts selten gemacht?
-   - ✔ die Jagd nach seinem wertvollen Pelz · ✘ der Bau von Nistkästen · ✘ das Sammeln von Pilzen
+   - ✔ die Jagd nach seinem wertvollen Pelz · ✘ das Aufhängen von Nistkästen in den Wäldern · ✘ das Sammeln von Pilzen
 2. Alter Spruch: **„Marder trinken nur das Blut.“** Falsch. Er **frisst** seine Beute und dazu viele Früchte.
    - Frage: Was stimmt über die Nahrung des Marders?
    - ✔ Er frisst die Beute selbst und auch Früchte. · ✘ Er trinkt ausschließlich Blut. · ✘ Er lebt nur von Baumrinde.

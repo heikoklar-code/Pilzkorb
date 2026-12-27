@@ -7,7 +7,7 @@ Kategorie: Vögel · Bild im Spiel: `rotmilan` · Greifvogel mit Gabelschwanz. D
    - ✔ am gegabelten Schwanz und rostroten Gefieder · ✘ am runden Schwanz und weißen Körper · ✘ an einem schwarzen Federschopf
 2. Er ist **groß**: Spannweite etwa **150 bis 180 cm**. Er **segelt** oft lange ohne Flügelschlag.
    - Frage: Wie groß ist seine Spannweite?
-   - ✔ etwa 150 bis 180 cm · ✘ etwa 30 cm · ✘ etwa 4 Meter
+   - ✔ etwa 150 bis 180 cm · ✘ etwa 30 cm · ✘ etwa 4 Meter und mehr
 3. Unter den Flügeln siehst du **weiße Flecken** („Fenster“) und der Kopf ist **gräulich**.
    - Frage: Was sieht man im Flug von unten?
    - ✔ helle Fenster am Flügel · ✘ leuchtend blaue Flügel · ✘ keine Federn

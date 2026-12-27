@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `perl` · Nur gut gegart essbar und nur für 
    - ✔ zu den Wulstlingen, wie Fliegenpilz und Knollenblätterpilz · ✘ zu den Röhrlingen, wie der Steinpilz · ✘ zu den Pfifferlingen
 2. Sein sicherstes Zeichen ist das **Röten**: Fleisch, Druckstellen und **Madengänge** färben sich langsam **rosa bis weinrot**. Sein alter Name ist darum „Rötender Wulstling“.
    - Frage: Was passiert mit dem Fleisch des Perlpilzes, wenn es verletzt wird?
-   - ✔ Es färbt sich langsam rosa bis weinrot. · ✘ Es wird sofort tiefblau. · ✘ Es bleibt immer reinweiß.
+   - ✔ Es färbt sich langsam rosa bis weinrot. · ✘ Es wird innerhalb weniger Sekunden tiefblau. · ✘ Es bleibt immer reinweiß.
 3. Er ist **roh giftig** und nur **gut gegart** essbar. Weil er dem giftigen **Pantherpilz** sehr ähnlich sieht, lassen **Anfänger beide stehen**.
    - Frage: Was macht ein Anfänger mit einem Perlpilz?
    - ✔ stehen lassen, er sieht dem giftigen Pantherpilz ähnlich · ✘ roh probieren · ✘ mitnehmen, alle braunen Pilze sind essbar
@@ -20,7 +20,7 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Perlpil
    - ✔ in Laub- und Nadelwäldern, auch in Parks und Gärten · ✘ nur auf sonnigen Kuhweiden und feuchten Wiesen · ✘ nur auf totem Holz und alten Baumstümpfen
 2. Er erscheint von **Juni bis Oktober**, also schon früh im Sommer. Genau in dieser Zeit wächst auch der Pantherpilz.
    - Frage: Wann findet man Perlpilze?
-   - ✔ von Juni bis Oktober · ✘ nur im Dezember · ✘ nur im März
+   - ✔ von Juni bis Oktober · ✘ nur im Dezember bei Frost · ✘ nur im März
 3. Er lebt als **Partner von Bäumen**, mit denen er Nährstoffe tauscht. Darum steht er im Wald und nicht auf offener Wiese ohne Bäume.
    - Frage: Warum wächst der Perlpilz in der Nähe von Bäumen?
    - ✔ weil er als Partner mit Bäumen Nährstoffe tauscht · ✘ weil er Schatten zum Trocknen braucht · ✘ weil er auf der Rinde klettert
@@ -69,7 +69,7 @@ Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart, Huthaut und Manschette e
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der alte Name **„Rötender Wulstling“** ist ein guter Merksatz. Man prüft **Madengänge, Druckstellen und Stielbasis**. Das Röten kommt **langsam**, darum schaut man genau hin.
    - Frage: Wo siehst du beim Perlpilz das Röten am besten?
-   - ✔ an Madengängen, Druckstellen und Stielbasis · ✘ nur auf den Flocken am Hutrand · ✘ sofort und überall nach einer Sekunde
+   - ✔ an Madengängen, Druckstellen und Stielbasis · ✘ nur auf den grauen Flocken ganz außen am Rand des Hutes · ✘ sofort und überall nach einer Sekunde
 2. Manche glauben: **„Ein Pilz mit Ring ist essbar.“** Ein **gefährlicher Irrtum**: Pantherpilz, Fliegenpilz und der tödliche Knollenblätterpilz haben alle einen Ring.
    - Frage: Ist ein Pilz mit Ring am Stiel immer essbar?
    - ✔ Nein, auch tödliche Wulstlinge haben einen. · ✘ Ja, Giftpilze haben niemals einen Ring. · ✘ Ja, wenn der Ring weiß ist.

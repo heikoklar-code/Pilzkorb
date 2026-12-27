@@ -10,7 +10,7 @@ Kategorie: Insekten und Kleintiere · Bild im Spiel: `asiatmarienkaefer` · Auch
    - ✔ am hellen Halsschild mit schwarzem M oder W · ✘ an genau sieben Punkten · ✘ an seinen blauen Flügeln
 3. Er kann **zwicken**, das tut aber **kaum weh** und ist **harmlos**. Bei Gefahr gibt er eine **gelbe, stark riechende** Flüssigkeit ab. Danach einfach die **Hände waschen**.
    - Frage: Ein Asiatischer Marienkäfer zwickt dich. Ist das gefährlich?
-   - ✔ Nein, es tut kaum weh und ist harmlos. · ✘ Ja, er ist giftig wie eine Spinne. · ✘ Ja, man muss sofort ins Krankenhaus.
+   - ✔ Nein, es tut kaum weh und ist harmlos. · ✘ Ja, er ist giftig wie eine Spinne. · ✘ Ja, man muss damit sofort ins Krankenhaus fahren.
 
 Quellen: NABU „Asiatischer Marienkäfer (Harmonia axyridis): Viele Punkte und ein Harlekin“ (Halsschild mit M oder W, meist 19 Flecken, orange ohne Flecken bis schwarz mit roten Flecken, gelbe riechende Abwehrflüssigkeit); Wikipedia „Asiatischer Marienkäfer“ (6 bis 8 mm, 0 bis 19 Punkte); NABU (über web.de und Nordkurier) „Viele Marienkäfer sind jetzt auf Winterquartiersuche“ (können zubeißen, kaum schmerzhaft).
 

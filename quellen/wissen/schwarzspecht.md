@@ -62,7 +62,7 @@ Quellen: waldwissen.net „Schwarzspecht“ (über 60 Folgenutzer, Weißfäule, 
    - ✔ Darin findet der Schwarzspecht seine Ameisen. · ✘ Damit der Wald ordentlich aussieht. · ✘ Weil man sie nicht wegtragen kann.
 3. Bäume mit Höhlen und **toten Ästen** können **brechen**. Bei **Sturm** und kurz danach meidet man den Wald, denn Äste und ganze Bäume können herabstürzen. Höhlenbäume bleiben trotzdem stehen, wo sie keine Wege und Häuser gefährden.
    - Frage: Was tust du, wenn Sturm angesagt ist?
-   - ✔ den Wald meiden, auch kurz nach dem Sturm · ✘ unter einem Höhlenbaum Schutz suchen · ✘ schnell noch tote Äste sammeln
+   - ✔ den Wald meiden, auch kurz nach dem Sturm · ✘ unter einem alten Höhlenbaum mit dickem Stamm Schutz suchen · ✘ schnell noch tote Äste sammeln
 
 Quellen: waldwissen.net „Schwarzspecht“ (Fällung aus Versehen, Markieren); Stadt Jena „Hinweise zum Artenschutz: Schutz von Höhlenbäumen“ (§ 44 BNatSchG); quellen/wissen/waldameise.md; Land Baden-Württemberg „Bei stürmischen Wetterlagen Wälder meiden“.
 

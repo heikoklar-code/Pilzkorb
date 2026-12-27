@@ -4,7 +4,7 @@ Kategorie: Tiere · Bild im Spiel: `ringelnatter` · Ungiftig und harmlos. Im We
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Typisch sind zwei **gelbe, scharf umrandete Halbmonde am Hinterkopf**, dazu **runde Pupillen**. Der Rücken ist meist grau mit dunklen Flecken. Erwachsene Tiere sind meist **80 bis 120 cm** lang.
    - Frage: Woran erkennst du eine Ringelnatter?
-   - ✔ an zwei gelben Halbmonden am Hinterkopf und runden Pupillen · ✘ an einem Zickzackband und Schlitzpupillen · ✘ an Beinen und beweglichen Augenlidern
+   - ✔ an zwei gelben Halbmonden am Hinterkopf und runden Pupillen · ✘ an einem dunklen Zickzackband auf dem Rücken und senkrechten Schlitzpupillen · ✘ an Beinen und beweglichen Augenlidern
 2. Die Ringelnatter ist **ungiftig** und für Menschen **völlig ungefährlich**. Trotzdem **nicht anfassen**: Sie ist geschützt, und sie wehrt sich mit einer **stinkenden Flüssigkeit**.
    - Frage: Ist die Ringelnatter für Menschen gefährlich?
    - ✔ Nein, sie ist ungiftig, aber man lässt sie trotzdem in Ruhe. · ✘ Ja, ihr Biss ist tödlich. · ✘ Ja, ihr Atem ist giftig.
@@ -17,7 +17,7 @@ Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Halbm
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Ringelnatter lebt vor allem **an und um Gewässer**: an langsam fließenden Bächen, **Seen, Teichen, Sümpfen und Feuchtwiesen**. Sie schwimmt gut. Man sieht sie **am Tag**, oft morgens beim Sonnen am Ufer.
    - Frage: Wo triffst du eine Ringelnatter am ehesten?
-   - ✔ an Teichen, Seen und Feuchtwiesen · ✘ in trockenen Fichtenwäldern · ✘ nur in Höhlen
+   - ✔ an Teichen, Seen und Feuchtwiesen · ✘ in trockenen, dunklen Fichtenwäldern · ✘ nur in Höhlen
 2. Im **März oder April** kommt sie aus dem Winterquartier, im **September oder Oktober** zieht sie sich zurück. Oft überwintern viele Tiere zusammen, zum Beispiel an **Waldrändern** oder in **Komposthaufen**.
    - Frage: Wann ist die Ringelnatter unterwegs?
    - ✔ etwa von März oder April bis September oder Oktober · ✘ nur im Winter · ✘ das ganze Jahr, auch bei Schnee
@@ -36,7 +36,7 @@ Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Leben
    - ✔ nicht sicher erkennbar, also Abstand halten · ✘ ohne Halbmonde ist sie sicher harmlos · ✘ dunkle Schlangen sind immer Ringelnattern
 3. Die **Barren-Ringelnatter** im Westen und Südwesten hat an den Seiten **dunkle Querbalken** („Barren“), und ihre Halbmonde sind oft weniger deutlich. ⚠ Wer eine Natter melden will, gibt am besten **Foto und Fundort** an, die Fachleute bestimmen dann die Art.
    - Frage: Woher hat die Barren-Ringelnatter ihren Namen?
-   - ✔ von dunklen Querbalken an den Körperseiten · ✘ weil sie in Bars lebt · ✘ weil sie Goldbarren bewacht
+   - ✔ von dunklen Querbalken an den Körperseiten · ✘ weil sie in Bars lebt · ✘ weil sie ihre Eier gern neben vergrabenen Goldbarren ablegt
 
 Quellen: NABU „Scheue Froschjägerin“ (Halbmonde, runde Pupillen); kreuzotter.md im Spiel (Schlitzpupillen, Zickzackband, schwarze Kreuzottern; NABU, BUND Naturschutz); Wikipedia „Barren-Ringelnatter“ (Querbalken, Halbmonde schwach oder fehlend, dunkle Tiere fast ohne Halbmonde; Kindler u. a. 2017).
 

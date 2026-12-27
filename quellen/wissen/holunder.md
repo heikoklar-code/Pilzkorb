@@ -4,7 +4,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `holu` · Roh giftig: Beeren nu
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Schwarze Holunder ist ein **Strauch oder kleiner Baum** mit Holz, meist 2 bis 7 m hoch. Seine Blätter sind **gefiedert**: 5 bis 7 gesägte Blättchen an einem Stiel. Im Frühsommer trägt er große, flache, **weiße Blütenschirme**, die stark duften.
    - Frage: Wie sehen die Blätter des Schwarzen Holunders aus?
-   - ✔ gefiedert, mit 5 bis 7 gesägten Blättchen · ✘ wie lange, dünne Nadeln · ✘ rund und ganz glatt wie eine Münze
+   - ✔ gefiedert, mit 5 bis 7 gesägten Blättchen · ✘ wie lange, dünne Nadeln · ✘ rund und ganz glattrandig, so klein wie eine Münze
 2. Die **Beeren**, die **Blätter**, die Rinde und vor allem **unreife Beeren** enthalten **Sambunigrin**, ein schwaches Gift. Roh gegessen machen größere Mengen **Übelkeit, Erbrechen, Durchfall** und Bauchkrämpfe. Kinder trifft es schneller und stärker.
    - Frage: Was passiert, wenn man viele rohe Holunderbeeren isst?
    - ✔ Man bekommt Übelkeit, Erbrechen und Durchfall. · ✘ Gar nichts, roh sind sie am gesündesten. · ✘ Man wird sofort müde und schläft ein.
@@ -62,7 +62,7 @@ Quellen: Botanischer Garten Potsdam, Pflanze des Monats „Sambucus nigra“ (oh
    - ✔ etwa 15 bis 20 Minuten, bis sie weich sind · ✘ nur einmal kurz aufkochen lassen · ✘ gar nicht, man presst sie roh aus
 3. **Holunderblüten** schüttelt man nur **aus**, damit Insekten herausfallen. **Nicht waschen**, sonst geht der Blütenstaub mit dem Duft verloren. Man legt sie locker in einen **Korb**, nicht in eine Plastiktüte, und verarbeitet sie am **gleichen Tag**.
    - Frage: Wie säuberst du Holunderblüten?
-   - ✔ vorsichtig ausschütteln, nicht waschen · ✘ lange unter heißem Wasser abspülen · ✘ mit Spülmittel einweichen
+   - ✔ vorsichtig ausschütteln, nicht waschen · ✘ sehr lange unter heißem, fließendem Wasser abspülen · ✘ mit Spülmittel einweichen
 
 Quellen: Ökotest „Holunderbeeren pflücken“ (ganze Dolden, Gabel, unreife und verdorbene aussortieren); infranken.de „Holunderbeeren“ (grüne und rötliche Früchte enthalten mehr Sambunigrin); topagrar Wochenblatt „Leckeres aus violetten Beeren“ (20 Minuten kochen, 45 Minuten Dampfentsafter); gartenjournal.net „Holunder entsaften mit dem Dampfentsafter“ (30 bis 50 Minuten); Utopia „Aufpassen bei Holunder: nicht waschen, nicht verwechseln“; gartenjournal.net „Holunder sammeln“ (ausschütteln, Korb).
 

@@ -30,7 +30,7 @@ Quellen: Wikipedia „Spitz-Morchel“ (März bis Mai, Standorte, Rindenmulch); 
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Speisemorchel** hat einen **rundlichen** Hut mit gleich großen Waben. Bei der Spitzmorchel werden die Waben zur Spitze hin **kleiner**.
    - Frage: Woran siehst du die Spitzmorchel gegenüber der Speisemorchel?
-   - ✔ spitzer Hut, Waben zur Spitze kleiner · ✘ runder Hut mit gleichen Waben · ✘ flacher Hut mit Lamellen
+   - ✔ spitzer Hut, Waben zur Spitze kleiner · ✘ runder Hut mit gleichen Waben · ✘ flacher Hut mit weit herablaufenden Lamellen
 2. Die giftige **Frühjahrslorchel** hat einen **gehirnartig gewundenen** Hut statt Rippen und Waben. Sie ist stark bis tödlich giftig.
    - Frage: Was zeigt den Unterschied zur Frühjahrslorchel?
    - ✔ Die Lorchel hat einen Hut wie ein Gehirn. · ✘ Die Lorchel hat Rippen und Waben. · ✘ Es gibt keinen Unterschied.
@@ -46,7 +46,7 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Waben zu
    - ✔ keine Bindung an die Esche, verträgt saureren Boden · ✘ Sie wächst nur auf Kalkboden. · ✘ Sie lebt nur auf Eschen.
 2. **Brandflächen** sind besonders ergiebig: am besten im **zweiten Jahr nach dem Brand**, vor allem in Kiefernwäldern. Meist bleibt es bei **einer Saison**.
    - Frage: Wann lohnt sich eine Brandfläche?
-   - ✔ im zweiten Jahr nach dem Brand · ✘ am Tag nach dem Brand · ✘ erst nach 50 Jahren
+   - ✔ im zweiten Jahr nach dem Brand · ✘ gleich am ersten Tag nach dem Brand im Wald · ✘ erst nach 50 Jahren
 3. Der Name **Morchella elata** wird für mehrere nah verwandte Arten benutzt. In Mitteleuropa gibt es mindestens **drei eigenständige Arten**, die sich nur per **Erbgut-Vergleich** sicher trennen lassen.
    - Frage: Was zeigt die Forschung zur Spitzmorchel?
    - ✔ Hinter dem Namen stecken mehrere Arten. · ✘ Es ist genau eine Art. · ✘ Es sind alles Giftpilze.
@@ -72,7 +72,7 @@ Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (20
    - ✔ an feuchten Gräben, Böschungen und Schneerändern · ✘ in trockenen Kiefernforsten im August · ✘ auf gemähten Fußballplätzen
 2. Im Gebirge ist die Spitzmorchel am häufigsten im **montanen Fichtenwald** bis zur **Baumgrenze**. Darüber findet man sie noch im Bereich von **Latsche und Zirbe**, aber **nicht vor Ende Mai**.
    - Frage: Wann kann man im Hochgebirge mit ihr rechnen?
-   - ✔ frühestens ab Ende Mai · ✘ schon im Januar · ✘ nur im Oktober
+   - ✔ frühestens ab Ende Mai · ✘ schon mitten im Januar unter dem Schnee · ✘ nur im Oktober
 3. Auch der **Gesteinsuntergrund** zählt: Die Spitzmorchel wächst auf **Granit** und **Kristallin**, **Grauwacke** gilt als besonders gut. Das passt zur Regel, dass sie nicht auf Kalk und Esche angewiesen ist.
    - Frage: Auf welchem Untergrund wächst sie auch?
    - ✔ auf Granit und Kristallin · ✘ nur auf reinem Kalk · ✘ nur auf Sand
@@ -86,7 +86,7 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (sickerfe
    - ✔ nur zwei sehr große Sporen je Schlauch · ✘ acht winzige Sporen · ✘ gar keine Sporen
 2. Der Name „Morchella elata“ geht auf den schwedischen Pilzforscher **Elias Fries** zurück. Heutige Erbgut-Untersuchungen zeigen: Die europäischen und die nordamerikanischen schwarzen Morcheln sind **weitgehend verschieden**. ⚠ Welche Art genau Fries meinte, ist **nicht ganz geklärt**.
    - Frage: Was ist beim Namen Morchella elata unklar?
-   - ✔ Welche Art genau gemeint war. · ✘ Gar nichts. · ✘ Ob es Pilze sind.
+   - ✔ Welche Art genau gemeint war. · ✘ Gar nichts. · ✘ Ob es sich dabei überhaupt um Pilze handelt.
 3. Beim Anbau legt man **Nährstoffsäcke** mit Weizen, Maiskolben und Spelzen auf die Beete. Pilzgeflecht im Boden nimmt die Nährstoffe daraus auf. In einer Studie brachten **6 Säcke je Quadratmeter** den besten Ertrag (rund 328 g je m²), und **Birnbaumsägemehl** statt Maiskolben steigerte ihn auf etwa das Doppelte.
    - Frage: Wozu legt man beim Morchel-Anbau Nährstoffsäcke aus?
    - ✔ Das Pilzgeflecht im Boden holt sich daraus Nährstoffe. · ✘ Sie halten Schnecken fern. · ✘ Sie geben der Morchel Licht.

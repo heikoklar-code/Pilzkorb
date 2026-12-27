@@ -4,7 +4,7 @@ Kategorie: Am Bach · Bild im Spiel: `signalkrebs` · Eingewandert aus Nordameri
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Der Signalkrebs hat am Gelenk der Scheren einen **weißen bis türkisen Fleck**, wie ein kleines Signal. Sein Panzer fühlt sich **glatt** an, und die Unterseite der Scheren ist **rot**. Er wird bis etwa **16 cm** lang und ist braun bis oliv gefärbt.
    - Frage: Woran erkennst du einen Signalkrebs am besten?
-   - ✔ am weißen bis türkisen Fleck am Scherengelenk · ✘ an seinen kurzen gelben Fühlern · ✘ an den blauen Punkten auf dem Schwanz
+   - ✔ am weißen bis türkisen Fleck am Scherengelenk · ✘ an seinen kurzen gelben Fühlern · ✘ an kräftig blauen Punkten entlang des ganzen Schwanzes
 2. Der Signalkrebs steht auf der **EU-Liste invasiver Arten** (Verordnung 1143/2014). Er darf **nicht ausgesetzt**, nicht gehalten, nicht gezüchtet und **nicht lebend weitergegeben** oder an einen anderen Ort gebracht werden.
    - Frage: Was ist mit einem lebenden Signalkrebs verboten?
    - ✔ ihn auszusetzen, zu halten oder lebend weiterzugeben · ✘ ihn im Bach zu fotografieren · ✘ ihn einer Fachstelle zu melden

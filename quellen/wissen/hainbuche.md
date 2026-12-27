@@ -46,7 +46,7 @@ Quellen: Wikipedia „Hainbuche“ (Birkengewächse); gartenjournal.net „Buche
    - ✔ Sie kommt mit Trockenheit oft besser zurecht als die Rotbuche. · ✘ Sie wächst nur bei Regen. · ✘ Sie ist ein Nadelbaum aus Amerika.
 2. Der **Kernbeißer** ist auf Hainbuchen spezialisiert: Er enthülst **3 bis 6 Nüsschen in der Minute** und frisst rund **260 am Tag**. Sein Schnabel knackt sogar Kirschkerne, dafür braucht es eine Kraft von **27 bis 43 Kilo**. Von Ende August bis April kannst du ihn an Hainbuchen suchen.
    - Frage: Wann und wo suchst du den Kernbeißer am besten?
-   - ✔ von Ende August bis April an Hainbuchen · ✘ nur im Juni an Seerosen · ✘ im Hochsommer auf Kiefernspitzen
+   - ✔ von Ende August bis April an Hainbuchen · ✘ nur im Juni an ruhigen Teichen voller Seerosen · ✘ im Hochsommer auf Kiefernspitzen
 3. Unter alten **Eichen** pflanzte man oft Hainbuchen. Sie halten den **Eichenstamm schattig**, damit er keine Seitentriebe bildet. So bekommt die Eiche **astfreies, wertvolles Holz**.
    - Frage: Warum stehen Hainbuchen oft unter Eichen?
    - ✔ Sie beschatten den Eichenstamm, so wird das Holz besser. · ✘ Sie fressen den Eichen das Wasser weg. · ✘ Sie schützen die Eichen vor Blitzen.
@@ -69,7 +69,7 @@ Quellen: LWF Wissen 12 „Das Holz der Hainbuche“ (Rohdichte 0,83 g/cm³, kein
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die Hainbuche treibt aus dem Stumpf sehr stark wieder aus. Im **Niederwald** fällte man sie darum alle **15 bis 20 Jahre** und erntete immer neues **Brennholz**, ohne neu zu pflanzen.
    - Frage: In welchem Abstand schlug man Hainbuchen im Niederwald?
-   - ✔ etwa alle 15 bis 20 Jahre · ✘ jedes Jahr im Mai · ✘ alle 200 Jahre
+   - ✔ etwa alle 15 bis 20 Jahre · ✘ jedes Jahr im Mai · ✘ nur etwa alle zweihundert Jahre
 2. Alte Holzhauer-Regel: **„Hartes Holz frisch spalten.“** Prüfen: Das stimmt. Frisches Holz lässt sich **leichter spalten** als trockenes. Darum spaltet man Hainbuche möglichst **bald nach dem Fällen**.
    - Frage: Wann spaltet man Hainbuchenholz am besten?
    - ✔ bald nach dem Fällen, solange es frisch ist · ✘ erst nach zehn Jahren Trocknen · ✘ nur bei Frost unter minus 20 Grad

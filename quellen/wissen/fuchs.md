@@ -30,7 +30,7 @@ Quellen: NABU „Keine Scheu vor Menschen in der Stadt“; Senatsverwaltung Berl
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Im Trab setzt der Fuchs die Hinterpfote genau in den Abdruck der Vorderpfote. Seine Spur sieht aus **wie an einer Schnur aufgereiht**. Jäger sagen: Der Fuchs **„schnürt“**.
    - Frage: Wie sieht eine Fuchsspur im Schnee aus?
-   - ✔ wie an einer Schnur aufgereiht · ✘ immer paarweise nebeneinander · ✘ im Zickzack mit Schleifspur
+   - ✔ wie an einer Schnur aufgereiht · ✘ immer paarweise eng nebeneinander · ✘ im Zickzack mit Schleifspur
 2. Ein Fuchs-Pfotenabdruck ist **länglich-oval**, etwa 5 cm lang. Die beiden mittleren Zehen liegen **weit vorn**, dazwischen bleibt viel Platz. Hundespuren sind meist **runder**, mit deutlichen Krallen.
    - Frage: Wie ist ein Fuchs-Pfotenabdruck geformt?
    - ✔ länglich-oval mit weit vorn liegenden Mittelzehen · ✘ kreisrund wie eine Münze · ✘ mit fünf langen Fingern

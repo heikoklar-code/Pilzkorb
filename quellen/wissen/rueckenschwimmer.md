@@ -85,7 +85,7 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); 
    - ✔ glänzend schwarze Folie, die wie Wasser spiegelt · ✘ helle Holzbretter, die nach Harz riechen · ✘ matte Jutesäcke, die am Boden liegen
 2. In Deutschland leben **sechs Arten** von Rückenschwimmern. Beim Gemeinen ist der Hinterleibsrücken **einfarbig dunkel**, beim sehr ähnlichen *Notonecta maculata* hat er **gelbrote Querbinden**. Sicher bestimmen das Fachleute.
    - Frage: Woran unterscheidet man den Gemeinen von Notonecta maculata?
-   - ✔ am einfarbig dunklen Hinterleibsrücken · ✘ an der Zahl der Beine beim Rudern · ✘ an der Lautstärke seines Summens
+   - ✔ am einfarbig dunklen Hinterleibsrücken · ✘ an der Zahl der Beine, mit denen sie rudern · ✘ an der Lautstärke seines Summens
 3. Das Weibchen legt von **Februar bis April** etwa **200 Eier** an oder in Wasserpflanzen. Die erwachsenen Tiere **überwintern** im Teich. Räume ihn darum nie ganz aus, sondern pflege ihn **in Etappen**.
    - Frage: Warum pflegst du einen Teich nur in Etappen?
    - ✔ Eier in Pflanzen und überwinternde Tiere bleiben erhalten. · ✘ Das Wasser friert dann im Winter gar nicht mehr zu. · ✘ Die Rückenschwimmer brauchen jeden Monat neue Folie.

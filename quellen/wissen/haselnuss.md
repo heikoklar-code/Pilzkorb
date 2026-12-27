@@ -4,7 +4,7 @@ Kategorie: Früchte · Bild im Spiel: `hasel`
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Hasel ist ein **Strauch mit vielen geraden Trieben**. Im Spätwinter hängen an ihr gelbe **Kätzchen** bis 10 cm lang. Im Herbst reifen die Nüsse in einer grünen, **fransigen Hülle**.
    - Frage: Was hängt im Spätwinter gelb am Haselstrauch?
-   - ✔ die männlichen Kätzchen · ✘ reife Nüsse · ✘ Eiszapfen
+   - ✔ die männlichen Kätzchen · ✘ die reifen braunen Nüsse vom Vorjahr · ✘ Eiszapfen
 2. **Reif** sind Haselnüsse, wenn die Schale **braun** ist und sie **von selbst** herunterfallen. Man sammelt sie vom Boden auf.
    - Frage: Woran erkennst du reife Haselnüsse?
    - ✔ braune Schale, sie fallen von selbst · ✘ grüne Schale, fest am Zweig · ✘ weiße Schale
@@ -33,7 +33,7 @@ Quellen: NABU „Winterblühende heimische Gehölze: Von Hasel bis Seidelbast“
    - ✔ winzige Knospen mit roten Fäden · ✘ große gelbe Kätzchen · ✘ blaue Glocken
 2. An Fraßspuren erkennst du, wer die Nuss gefressen hat: **Eichhörnchen sprengen** die Nuss in zwei Hälften. Die **Haselmaus** nagt ein **rundes Loch mit glattem Rand**. **Waldmäuse** hinterlassen einen **rauen** Lochrand mit Zahnspuren quer zum Rand.
    - Frage: Wer hat eine Nuss in zwei Hälften gesprengt?
-   - ✔ das Eichhörnchen · ✘ die Haselmaus · ✘ der Wind
+   - ✔ das Eichhörnchen · ✘ die kleine Haselmaus · ✘ der Wind
 3. Ein **kleines, kreisrundes Loch** in einer sonst heilen Nuss stammt vom **Haselnussbohrer**, einem Rüsselkäfer. Seine Larve frisst die Nuss leer und bohrt sich dann hinaus.
    - Frage: Was bedeutet ein winziges rundes Loch in einer hohlen Nuss?
    - ✔ Eine Käferlarve hat sie leer gefressen und verlassen. · ✘ Die Nuss ist besonders reif. · ✘ Ein Vogel hat sie gepickt.
@@ -46,7 +46,7 @@ Quellen: Universität Bayreuth (rote Narben); NABU Hessen „Bestimmungsschlüss
    - ✔ weil sie fremden Pollen von einem anderen Strauch braucht · ✘ weil Haseln nur jedes zehnte Jahr Nüsse bilden · ✘ weil ihr die Bienen zum Bestäuben fehlen
 2. Zwischen Blüte und Nuss liegt eine **lange Pause**: Nach der Bestäubung **ruht** die Anlage bis zum Blattaustrieb und länger, erst dann wird befruchtet. **Starker Frost, Trockenheit oder Hitze** in dieser Zeit führen zu **hohlen Nüssen**.
    - Frage: Wodurch können hohle Haselnüsse entstehen?
-   - ✔ durch Frost, Trockenheit oder Hitze nach der Blüte · ✘ durch zu viele Nachbarsträucher in der Hecke · ✘ durch das Ernten im vergangenen Herbst
+   - ✔ durch Frost, Trockenheit oder Hitze nach der Blüte · ✘ durch zu viele eng gepflanzte Nachbarsträucher in derselben Hecke · ✘ durch das Ernten im vergangenen Herbst
 3. Die **Haselmaus** frisst sich im Herbst an Nüssen Fett an. Dann verschläft sie **fünf bis sechs Monate** in der **Laubschicht am Boden**. Sie ist **streng geschützt**. Unter Hecken lässt man darum das Laub liegen.
    - Frage: Warum lässt du das Laub unter einer Haselhecke liegen?
    - ✔ weil die Haselmaus darin ihren Winterschlaf halten kann · ✘ weil die Nüsse darin noch nachreifen · ✘ weil Laub den Haselnussbohrer anlockt

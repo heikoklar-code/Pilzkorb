@@ -69,7 +69,7 @@ Quellen: NABU Empfehlungen zu Nistkästen; NABU „Blaumeisensterben durch Sutto
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alter Brauch: **Vögeln Brot hinlegen.** Besser nicht: Brot quillt und ist salzig. Nimm **Körner, Fett und Nüsse** ohne Salz.
    - Frage: Was gibst du Vögeln im Winter?
-   - ✔ ungesalzene Körner und Fett · ✘ Brot und salzige Chips · ✘ Reste aus der Bratpfanne
+   - ✔ ungesalzene Körner und Fett · ✘ trockenes Brot und salzige Chips · ✘ Reste aus der Bratpfanne
 2. Oft gehört: „Ein angefasster Jungvogel wird **verstoßen**, weil er nach Mensch riecht.“ Das **stimmt nicht**. Vögel stören sich nicht am Menschengeruch. Man darf einen Jungvogel also aus der Gefahr in einen Busch setzen.
    - Frage: Darfst du einen Jungvogel von der Straße in den Busch setzen?
    - ✔ Ja, die Eltern stört der Menschengeruch nicht. · ✘ Nein, dann füttern die Eltern nie wieder. · ✘ Nur mit dem Schnabel voller Brot.
@@ -85,7 +85,7 @@ Quellen: NABU-Fütterungshinweise; NABU „Jungvogel gefunden“ (Menschengeruch
    - ✔ Sie sehen auch UV-Licht, das die Kappe zurückwirft. · ✘ Sie können die Federn zählen. · ✘ Die Weibchen sind bei Nacht rot.
 2. Auf **Korsika** tragen Blaumeisen frische **Duftkräuter** ins Nest, zum Beispiel wilden Lavendel. Forscher fanden dann **weniger Bakterien** auf den Nestlingen, und die Jungen entwickelten sich besser.
    - Frage: Was bewirken Duftkräuter im Nest der Blaumeisen auf Korsika?
-   - ✔ weniger Bakterien auf den Nestlingen · ✘ sie ersetzen das Futter der Jungen · ✘ sie machen die Eier größer
+   - ✔ weniger Bakterien auf den Nestlingen · ✘ sie ersetzen den Jungen vollständig das Futter · ✘ sie machen die Eier größer
 3. Das **Alter** kann man sehen: Junge Blaumeisen haben am Kopf noch **blassgelbe** Stellen, wo die Alten **weiß** sind. So bleibt es bis in den Herbst.
    - Frage: Woran erkennst du im Sommer eine junge Blaumeise?
    - ✔ blassgelbe statt weiße Stellen am Kopf · ✘ ganz schwarzer Kopf ohne Weiß · ✘ roter Schnabel und rote Füße

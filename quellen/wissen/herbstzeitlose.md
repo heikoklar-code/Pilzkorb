@@ -59,7 +59,7 @@ Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger
    - ✔ Ende April bis Anfang Mai, mehrere Jahre lang · ✘ im Oktober durch Abpflücken der Blüten · ✘ einmal im Winter unter dem Schnee
 2. Auf der ganzen Fläche hilft ein **früher Schnitt** Ende April bis Anfang Mai, wenn die Blätter etwa **25 cm** lang sind und die Kapseln getroffen werden. Ein erster Schnitt erst **Mitte Juli** hat in einem Versuch **nichts** gebracht.
    - Frage: Welcher Mähzeitpunkt drängt die Herbstzeitlose zurück?
-   - ✔ ein früher Schnitt um Anfang Mai · ✘ ein erster Schnitt Mitte Juli · ✘ ein Schnitt im Januar
+   - ✔ ein früher Schnitt um Anfang Mai · ✘ ein erster Schnitt Mitte Juli · ✘ ein Schnitt im Januar, mitten in der Winterruhe
 3. Das Gift bleibt im **Heu** und in der **Silage** erhalten, nur der bittere Geschmack verschwindet. Darum wird die Wiese **vor der Ernte** kontrolliert, verdächtiges Heu kann man **untersuchen lassen**.
    - Frage: Was schützt Rinder und Pferde?
    - ✔ die Wiese vor der Heuernte kontrollieren · ✘ das Heu extra lange trocknen · ✘ das Heu zu Silage machen
@@ -82,7 +82,7 @@ Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Veterinärmedizinis
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Jedes Jahr wird die Pflanze **neu gebaut**: Die alte **Mutterknolle** ernährt Blätter und Kapsel, im Mai und Juni entsteht eine **Tochterknolle**, etwas tiefer. Die Knollen sitzen mindestens **15 bis 20 cm** tief, darum erreicht sie das Walzen kaum.
    - Frage: Warum schadet das Walzen der Wiese der Herbstzeitlose wenig?
-   - ✔ Die Knollen sitzen sehr tief im Boden. · ✘ Ihre Blätter sind aus Holz. · ✘ Sie wächst nur auf Steinen.
+   - ✔ Die Knollen sitzen sehr tief im Boden. · ✘ Ihre Blätter sind aus Holz. · ✘ Sie wächst nur dort, wo Steine unter der Wiese liegen.
 2. Die **Samen** reifen früh, die Blätter sind beim ersten Schnitt im Juni oft schon welk. Im Boden bleiben Samen nicht ewig: Nach **drei Jahren** waren in Versuchen nur noch etwa **1 bis 5 %** keimfähig. Wer das Aussamen jahrelang verhindert, erschöpft den Vorrat.
    - Frage: Was bringt es, mehrere Jahre kein Aussamen zuzulassen?
    - ✔ Der Samenvorrat im Boden geht stark zurück. · ✘ Die Knolle wird dadurch ungiftig. · ✘ Gar nichts, die Samen leben hundert Jahre.

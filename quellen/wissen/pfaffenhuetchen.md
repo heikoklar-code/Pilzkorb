@@ -36,7 +36,7 @@ Quellen: NABU „Das Pfaffenhütchen im Porträt“ (lichte Laubwälder, Auwäld
    - ✔ grün und vierkantig, manchmal mit Korkleisten · ✘ rund und voller Dornen · ✘ weiß und weich wie Watte
 3. Die **Eberesche** trägt rote Früchte in **großen Dolden** und hat **gefiederte** Blätter. Der **Weißdorn** hat Dornen und gelappte Blätter. Das Pfaffenhütchen hat ungeteilte Blätter und nur wenige Kapseln an langen Stielen.
    - Frage: Welcher Strauch hat ungeteilte, fein gesägte Blätter und rosarote Kapseln?
-   - ✔ das Pfaffenhütchen · ✘ die Eberesche · ✘ der Weißdorn
+   - ✔ das Pfaffenhütchen · ✘ die Eberesche · ✘ der Weißdorn mit seinen Dornen
 
 Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (vierkantige Äste, Korkleisten, gegenständige, fein gesägte Blätter, Kapseln mit Arillus); Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“; Wikipedia „Hunds-Rose“, „Eberesche“ und „Eingriffeliger Weißdorn“.
 

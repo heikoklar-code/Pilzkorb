@@ -84,7 +84,7 @@
    "f": "Was pflückst du mit den Blüten?",
    "o": [
     {
-     "t": "die Rinde",
+     "t": "die raue Rinde vom dicken Stamm",
      "n": "Vom Baum schält man nichts.",
      "b": "q_hk_q_ritzen"
     },

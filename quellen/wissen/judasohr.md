@@ -17,7 +17,7 @@ Quellen: DGfM „Pilz des Jahres 2017: Judasohr“
 ## Stufe 2 · Lehrling · Wo und wann
 1. Es wächst vor allem auf altem oder geschwächtem **Schwarzem Holunder**.
    - Frage: Auf welchem Strauch findet man es am häufigsten?
-   - ✔ Schwarzer Holunder · ✘ Heidelbeere · ✘ Fichte
+   - ✔ Schwarzer Holunder · ✘ Heidelbeersträucher am Boden · ✘ Fichte
 2. Man findet es **das ganze Jahr**, am besten in milden, feuchten Wintermonaten.
    - Frage: Wann fällt es besonders auf?
    - ✔ in feuchten, frostfreien Wintermonaten · ✘ nur im Juli · ✘ nur bei Schnee im März

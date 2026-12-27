@@ -49,7 +49,7 @@ Quellen: NABU „Vogelporträt Grünspecht“ (Verwechslung Grauspecht, Geschlec
    - ✔ lange Winter mit hohem Schnee · ✘ warme, sonnige Herbsttage · ✘ ein Sommerregen
 3. Er nutzt oft **alte Spechthöhlen** oder hackt selbst in **weiches, morsches Holz**. Ist das Holz zu hart, gibt er auf. Darum sind **alte Obstbäume** wertvoll.
    - Frage: Wo legt er selbst eine Höhle an?
-   - ✔ in weichem, morschem Holz · ✘ in hartem, gesundem Holz · ✘ in einer Steinmauer
+   - ✔ in weichem, morschem Holz · ✘ in ganz hartem, gesundem Holz · ✘ in einer Steinmauer
 
 Quellen: NABU „Vogelporträt Grünspecht“; Wikipedia „Grünspecht“ (Zunge, Ameisen, Schnee, Höhlenbau).
 

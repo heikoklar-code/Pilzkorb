@@ -89,6 +89,6 @@ Quellen: Wikipedia (engl.) „Neoboletus luridiformis“ (Boletus erythropus ung
    - ✔ Er ist seltener, wächst bei Eichen und ist gelblicher. · ✘ Er wächst nur auf Holz. · ✘ Er ist der häufigste Röhrling.
 3. Der Pilz kommt vor allem in **Europa bis Vorderasien** vor. Nachweise gibt es auch in **Nordamerika**, und eine Form wächst in **Nordafrika**.
    - Frage: Wo kommt der Pilz vor?
-   - ✔ vor allem in Europa bis Vorderasien · ✘ nur in Deutschland · ✘ nur in Australien
+   - ✔ vor allem in Europa bis Vorderasien · ✘ nur in Deutschland · ✘ nur auf den Inseln rund um Australien herum
 
 Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (Sporen spindelig 12 bis 18 mal 4,5 bis 6,5 Mikrometer, inamyloid, Neoboletus xanthopus, Verbreitung). Geprüft am 24.12.2026.

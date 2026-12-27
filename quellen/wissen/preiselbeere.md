@@ -17,7 +17,7 @@ Quellen: Wikipedia „Preiselbeere“ (Zwergstrauch 10 bis 40 cm, immergrün, le
 ## Stufe 2 · Lehrling · Wo und wann
 1. Die Preiselbeere wächst auf **saurem, nährstoffarmem** Boden: in **Kiefern- und Fichtenwäldern**, in Heiden, Mooren und im **Gebirge**. Oft steht sie direkt neben der Heidelbeere. Auf Kalkboden fehlt sie.
    - Frage: Auf welchem Boden wächst die Preiselbeere?
-   - ✔ auf saurem, nährstoffarmem Boden · ✘ auf frisch gedüngten Wiesen · ✘ auf reinem Kalkfels
+   - ✔ auf saurem, nährstoffarmem Boden · ✘ auf frisch und kräftig gedüngten Wiesen · ✘ auf reinem Kalkfels
 2. Sie blüht **von Ende Mai bis August** mit kleinen **weißen bis rosa Glöckchen**. Die Beeren reifen **ab Ende August bis in den September**, später als die Heidelbeere. Sie sind erst ganz reif, wenn sie **rundum rot** sind.
    - Frage: Wann sind Preiselbeeren reif?
    - ✔ ab Ende August bis in den September, wenn sie rundum rot sind · ✘ schon im April · ✘ nur im Januar unter dem Schnee
@@ -43,7 +43,7 @@ Quellen: Wikipedia „Echte Bärentraube“ (immergrüner, niederliegender Spali
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Preiselbeere lebt mit **Wurzelpilzen** zusammen, die ihr auf **saurem, armem Boden** helfen. Ihre Wurzeln reichen **bis etwa 1 m** tief. Sie ist also ein **Zeiger** für armen, sauren Boden.
    - Frage: Was zeigt dir eine Fläche voller Preiselbeeren über den Boden?
-   - ✔ Er ist sauer und arm an Nährstoffen · ✘ Er ist sehr kalkreich und fett · ✘ Er wurde gerade stark gedüngt
+   - ✔ Er ist sauer und arm an Nährstoffen · ✘ Er ist sehr kalkreich und voller Nährstoffe · ✘ Er wurde gerade stark gedüngt
 2. Manchmal sind **einzelne Blätter leuchtend rot**. Das ist oft kein Herbstlaub, sondern ein Pilz, die **Preiselbeer-Nacktbasidie** (Exobasidium). Du erkennst ihn an roten Blättern mitten in immergrünem Laub.
    - Frage: Was bedeuten einzelne leuchtend rote Blätter im Sommer?
    - ✔ oft ein Pilzbefall durch die Nacktbasidie · ✘ dass die Pflanze gleich Früchte trägt · ✘ dass der Boden zu viel Kalk hat
@@ -85,7 +85,7 @@ Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohn
    - ✔ an sehr kleinen Blättern und kurzen Trieben · ✘ an blauen Beeren und Stacheln · ✘ an riesigen Blättern und hohen Stämmen
 2. **Kultursorten** im Garten können bei guten Bedingungen ein **zweites Mal** im **September und Oktober** reifen. Sie brauchen **sauren Boden**, Regenwasser und torffreie Moorbeet-Erde. Grabe keine Pflanzen im Wald aus.
    - Frage: Was braucht eine Preiselbeere im Garten?
-   - ✔ sauren Boden und Regenwasser · ✘ viel Kalk im Boden · ✘ salziges Gießwasser
+   - ✔ sauren Boden und Regenwasser · ✘ viel Kalk und reichlich Dünger im Boden · ✘ salziges Gießwasser
 3. In **Naturschutzgebieten** ist Sammeln oft verboten, man bleibt auf den Wegen. Die Regeln stehen in der Verordnung jedes Gebiets. **Moore** betritt man nicht: Sie brauchen Jahrhunderte zum Wachsen.
    - Frage: Was gilt in vielen Naturschutzgebieten?
    - ✔ Pflücken ist oft verboten, man bleibt auf den Wegen · ✘ Man darf überall quer durchs Moor laufen · ✘ Dort darf man besonders viel sammeln

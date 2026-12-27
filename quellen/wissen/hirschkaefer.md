@@ -30,7 +30,7 @@ Quellen: NABU „Der Hirschkäfer im Porträt“ (Mitte Juni bis Ende Juli, schw
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Larve** ist weiß-beige, **C-förmig** gekrümmt und hat vorn sechs Beinchen. Sie lebt **drei bis acht Jahre** in morschem Holz unter der Erde.
    - Frage: Wie lange lebt die Hirschkäfer-Larve?
-   - ✔ drei bis acht Jahre · ✘ nur einen Sommer · ✘ fünfzig Jahre
+   - ✔ drei bis acht Jahre · ✘ nur einen Sommer · ✘ mindestens fünfzig Jahre
 2. Viele Käferlarven sehen ähnlich aus. **Sicher bestimmen** können Laien sie kaum, Fachleute brauchen dazu Fotos von **Kopf und Hinterende**. Darum gilt: Große C-förmige Larven im morschen Holz **in Ruhe lassen**.
    - Frage: Du findest große weiße Larven in einem morschen Baumstumpf. Was tust du?
    - ✔ in Ruhe lassen, es könnten Hirschkäfer sein · ✘ alle als Schädlinge vernichten · ✘ an die Hühner verfüttern
@@ -56,7 +56,7 @@ Quellen: LWF Bayern, Merkblatt 61 „Hirschkäfer erkennen und schützen“ (wal
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Eichenstümpfe **nicht roden**. Und gelagertes **Eichenholz** innerhalb von **zwei Jahren** abfahren: Sonst legen Weibchen dort Eier, und die Larven gehen beim Abtransport verloren.
    - Frage: Warum soll ein Eichenholzstapel nicht jahrelang liegen und dann verschwinden?
-   - ✔ weil darin abgelegte Larven dann verloren gehen · ✘ weil Eichenholz für Käfer giftig wird · ✘ weil Käfer den Stapel zum Überfliegen brauchen
+   - ✔ weil darin abgelegte Larven dann verloren gehen · ✘ weil Eichenholz für Käfer giftig wird · ✘ weil die Käfer den hohen Stapel als Startplatz zum Fliegen brauchen
 2. Ein **Hirschkäfermeiler** hilft: Eichenstämme ab **20 cm Dicke**, 50 bis 80 cm lang, stehend in eine **30 bis 50 cm tiefe Grube**. Sonniger Platz nahe alter Eichen.
    - Frage: Wie baut man einen Hirschkäfermeiler?
    - ✔ Eichenstämme stehend halb in die Erde setzen, sonnig · ✘ Fichtenbretter flach in den Schatten stapeln · ✘ frische Zweige in einen Teich legen
@@ -72,7 +72,7 @@ Quellen: LWF Bayern, Merkblatt 61 (Eichenholz binnen zwei Jahren abfahren, Meile
    - ✔ weil der Baumsaft gärt und berauscht · ✘ weil sie immer blind sind · ✘ weil das Geweih nachts abfällt
 2. Liegen **Köpfe mit Geweih** am Weg, war das meist **kein Mensch**: Vögel fressen den weichen Hinterleib und lassen harte Reste liegen. Solche Funde sind **gute Nachweise** zum Melden.
    - Frage: Du findest nur den Kopf eines Hirschkäfers. Was tust du?
-   - ✔ fotografieren und den Fund melden · ✘ einen Tierquäler anzeigen · ✘ den Kopf als Schmuck verkaufen
+   - ✔ fotografieren und den Fund melden · ✘ sofort einen Tierquäler bei der Polizei anzeigen · ✘ den Kopf als Schmuck verkaufen
 3. „**Aufgeräumt** ist der Wald gesund“: Für den Hirschkäfer falsch. Als man Stümpfe rodete und Eichenwälder verschwanden, verschwand er vielerorts mit.
    - Frage: Welche alte Gewohnheit schadet dem Hirschkäfer?
    - ✔ Stümpfe und morsches Holz restlos wegräumen · ✘ alte Eichen lange stehen lassen · ✘ Fallholz am Boden liegen lassen

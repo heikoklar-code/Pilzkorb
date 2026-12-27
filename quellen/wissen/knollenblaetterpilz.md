@@ -69,7 +69,7 @@ Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Faustregel 4 bis 6 Stunden, M
 ## Stufe 6 · Altmeister · Überliefertes
 1. Überlebende berichten, dass der Knollenblätterpilz **mild und gut schmeckt**. Der Geschmack warnt also nicht: Tödliche Pilze schmecken weder bitter noch scharf.
    - Frage: Wie schmeckt der Grüne Knollenblätterpilz?
-   - ✔ mild, der Geschmack warnt nicht · ✘ sehr bitter · ✘ brennend scharf
+   - ✔ mild, der Geschmack warnt nicht · ✘ sehr bitter, man spuckt ihn sofort aus · ✘ brennend scharf
 2. Alte Hausmittel wie **Milch trinken** oder Erbrechen mit **Salzwasser** auslösen helfen nicht und können sogar schaden. Richtig ist nur: sofort ärztliche Hilfe.
    - Frage: Hilft Milch trinken bei einer Pilzvergiftung?
    - ✔ Nein, nur sofortige ärztliche Hilfe hilft. · ✘ Ja, Milch bindet das Gift. · ✘ Ja, zusammen mit Salzwasser.
@@ -85,7 +85,7 @@ Quellen: DGfM und Giftnotruf München (über Berliner Kurier); Ökotest „Was S
    - ✔ Nadelholz-Gifthäubling und viele kleine Giftschirmlinge · ✘ Steinpilz und Maronenröhrling nach Regenwetter · ✘ alle Pilze, die auf der Wiese im Kreis wachsen
 2. Im Krankenhaus lässt sich das Gift **im Urin nachweisen**, ab etwa 6 Stunden nach dem Essen. Das Gegenmittel **Silibinin** aus der Mariendistel kommt **als Infusion**, ohne auf den Test zu warten. In schweren Fällen rettet nur eine **neue Leber**. Mariendistel-Präparate zu Hause ersetzen das nicht.
    - Frage: Was gilt für die Behandlung?
-   - ✔ Infusion im Krankenhaus, sofort bei Verdacht · ✘ Mariendisteltee zu Hause reicht aus · ✘ Man beginnt erst, wenn die Leber versagt
+   - ✔ Infusion im Krankenhaus, sofort bei Verdacht · ✘ Mariendisteltee und Bettruhe zu Hause reichen völlig aus · ✘ Man beginnt erst, wenn die Leber versagt
 3. Menschen, die erst kurz hier leben, kennen ihn oft nicht, weil er in ihrer Heimat kaum vorkommt. **Wer Bescheid weiß, warnt Nachbarn und Gäste**, und erklärt: Unbekannte Pilze kommen **getrennt** von den Speisepilzen.
    - Frage: Wie schützt du neue Nachbarn am besten?
    - ✔ vor ihm warnen und Unbekanntes getrennt sammeln lassen · ✘ ihnen raten, nach Geruch und Geschmack zu gehen · ✘ ihnen nur die Pilze zeigen, die weiß sind

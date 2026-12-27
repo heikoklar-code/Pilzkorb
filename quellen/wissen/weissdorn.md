@@ -46,7 +46,7 @@ Quellen: NABU „Welches Gehölz blüht wann im Frühling?“ (Schlehe vor, Wei�
    - ✔ Die dichten, dornigen Zweige schützen ihre Nester. · ✘ Weil er im Winter warm wird. · ✘ Weil dort keine Insekten leben.
 2. Der **Neuntöter**, ein seltener Heckenvogel, spießt Käfer und andere Beute auf **Dornen** auf und legt sich so einen Vorrat an. Findest du aufgespießte Insekten in einer Hecke, war vermutlich er es. Ohne dornige Hecken fehlt ihm sein Vorratslager.
    - Frage: Du findest einen Käfer, der auf einem Weißdorn-Dorn aufgespießt ist. Wer war das vermutlich?
-   - ✔ der Neuntöter, er legt sich so Vorräte an · ✘ ein Kind, das gespielt hat · ✘ der Wind
+   - ✔ der Neuntöter, er legt sich so Vorräte an · ✘ ein Kind, das beim Spielen den Käfer aufgesteckt hat · ✘ der Wind
 3. Weißdorn kann am **Feuerbrand** erkranken, einer Bakterienkrankheit, die auch **Apfel, Birne und Quitte** befällt. Triebe werden **braun bis schwarz** und krümmen sich wie ein **Krückstock**. Bei feucht-warmem Wetter treten **klebrige Tropfen** aus. Solche Triebe nicht anfassen und herumtragen.
    - Frage: Woran erkennst du Feuerbrand an einem Weißdorn?
    - ✔ braune, krückstockartig gekrümmte Triebe, manchmal mit Schleimtropfen · ✘ weißer, mehliger Belag auf frisch grünen, geraden Trieben · ✘ runde Löcher in den Blättern und angeknabberte Früchte
@@ -56,7 +56,7 @@ Quellen: NABU „Hecken aus heimischen Sträuchern“; NABU „Neuntöter“; IS
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Für **Mus** kocht man die Früchte mit etwas Wasser etwa **10 Minuten weich** und streicht sie dann **durch ein Sieb**. So bleiben die harten Kerne und die Schalen zurück. Weil das Mus mild und etwas mehlig ist, mischt man es gern mit säuerlichen Früchten wie Äpfeln.
    - Frage: Wie trennst du beim Weißdorn-Mus die Kerne ab?
-   - ✔ Früchte weich kochen und durch ein Sieb streichen · ✘ jeden Kern einzeln mit der Pinzette ziehen · ✘ gar nicht, die Kerne werden beim Kochen weich
+   - ✔ Früchte weich kochen und durch ein Sieb streichen · ✘ jeden Kern einzeln mit der Pinzette ziehen · ✘ gar nicht, die Kerne werden beim langen Kochen weich und essbar
 2. Was beim **Heckenschnitt** anfällt, muss nicht in die Tonne. Locker am Gartenrand aufgeschichtet, wird daraus eine **Totholzhecke** (Benjeshecke). Darin finden **Igel, Erdkröten und Käfer** Unterschlupf. Stark zurückschneiden darf man eine Hecke nur **von Oktober bis Februar**.
    - Frage: Was machst du mit dem Schnittgut einer Weißdornhecke?
    - ✔ es locker als Totholzhecke am Gartenrand aufschichten · ✘ es mitten im Sommer im Garten verbrennen · ✘ es in den nächsten Bach werfen

@@ -43,7 +43,7 @@ Quellen: NABU „Vogelporträt Star“; Museum für Naturkunde Berlin „Naturbl
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Er **zirkelt**: Er sticht den geschlossenen Schnabel in den Boden und **sperrt ihn dort auf**. So öffnet sich ein Loch und er sieht die versteckte Beute. Dafür hat er besonders **starke Muskeln zum Öffnen** des Schnabels.
    - Frage: Was heißt Zirkeln beim Star?
-   - ✔ den Schnabel im Boden aufsperren · ✘ im Kreis um das Nest fliegen · ✘ mit den Füßen im Sand scharren
+   - ✔ den Schnabel im Boden aufsperren · ✘ laut rufend im Kreis um das Nest fliegen · ✘ mit den Füßen im Sand scharren
 2. Seine weißen Punkte sind nur die **Spitzen frischer Federn**. Bis zum Frühjahr **nutzen sie sich ab**. So wird er zur Brutzeit glänzend dunkel, **ohne neue Federn**.
    - Frage: Wie verliert der Star bis zum Frühjahr seine Punkte?
    - ✔ Die hellen Federspitzen nutzen sich ab. · ✘ Er wirft alle Federn im März ab. · ✘ Er färbt sie mit Erde.

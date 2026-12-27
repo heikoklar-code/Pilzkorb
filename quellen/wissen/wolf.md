@@ -10,7 +10,7 @@ Kategorie: Tiere · Bild im Spiel: `wolf` · Der größte Vertreter der Hundefam
    - ✔ stehen bleiben und dich laut bemerkbar machen · ✘ wegrennen · ✘ ihm Futter zuwerfen
 3. Im Wolfsgebiet bleibt der **Hund an der Leine** und **nah bei dir**. Das ist sein bester Schutz.
    - Frage: Wie schützt du deinen Hund im Wolfsgebiet?
-   - ✔ ihn angeleint nah bei dir halten · ✘ ihn weit vorlaufen lassen · ✘ ihn zum Wolf schicken
+   - ✔ ihn angeleint nah bei dir halten · ✘ ihn weit vorlaufen lassen · ✘ ihn zum Wolf laufen lassen, damit sie sich beschnuppern
 
 Quellen: DBBW „Portrait des europäischen Grauwolfes“ (Fell, Schwanz); DBBW „FAQ“ (Verhalten, Hunde).
 

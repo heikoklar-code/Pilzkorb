@@ -7,7 +7,7 @@ Kategorie: Pilze · Bild im Spiel: `maron`
    - ✔ kastanienbraun, nach Regen schmierig glänzend · ✘ rot mit weißen Punkten · ✘ dottergelb mit Leisten
 2. Drückt man auf die Röhren, **färben sie sich in Sekunden blaugrün**. Auch die Schnittfläche am Stiel wird blau. Das ist sein wichtigstes Erkennungszeichen.
    - Frage: Was passiert, wenn du auf die Röhren des Maronenröhrlings drückst?
-   - ✔ Sie werden blaugrün. · ✘ Sie werden rot. · ✘ Nichts.
+   - ✔ Sie werden blaugrün. · ✘ Sie werden sofort leuchtend rot. · ✘ Nichts.
 3. Sein Stiel ist bräunlich und **längsfaserig, ohne Netz**. Wie alle Wildpilze isst man ihn **nie roh**.
    - Frage: Was hat der Stiel des Maronenröhrlings nicht?
    - ✔ ein Netz wie der Steinpilz · ✘ eine Farbe · ✘ Fasern
@@ -56,7 +56,7 @@ Quellen: Universität Frankfurt, Dissertation Ernst (Norbadion A); BMLUK Österr
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Wer in belasteten Gegenden sammelt, kann die **Huthaut abziehen**. Das **verringert** das Cäsium, weil es vor allem am braunen Farbstoff dort hängt. Ganz verschwindet es nicht.
    - Frage: Mit welchem Handgriff verringerst du bei Maronen das Cäsium?
-   - ✔ die braune Huthaut abziehen · ✘ die Röhren kräftig drücken · ✘ den Hut kalt abbrausen
+   - ✔ die braune Huthaut abziehen · ✘ die Röhren kräftig drücken · ✘ den Hut kurz und kalt unter Wasser abbrausen
 2. Maronen eignen sich gut zum **Trocknen** in etwa **3 mm dünnen Scheiben**. ⚠ Dabei geht aber nur das Wasser weg, das **Cäsium bleibt**. Eine Handvoll getrocknete zählt wie ein Mehrfaches an frischen.
    - Frage: Was passiert beim Trocknen mit dem Cäsium in Maronen?
    - ✔ Es bleibt drin und steckt in viel weniger Gewicht. · ✘ Es verdunstet zusammen mit dem Wasser. · ✘ Die Wärme des Dörrgeräts zerstört es vollständig.

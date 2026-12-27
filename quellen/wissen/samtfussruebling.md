@@ -17,7 +17,7 @@ Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina ve
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er ist ein **Winterpilz**: Er bildet seine Büschel meist von **Oktober bis März**.
    - Frage: Wann findest du ihn?
-   - ✔ von Oktober bis März · ✘ nur im Juli · ✘ nur im Mai
+   - ✔ von Oktober bis März · ✘ nur im Juli und August · ✘ nur im Mai
 2. Er wächst **büschelig auf Laubholz**, oft an Baumstümpfen.
    - Frage: Worauf wächst er?
    - ✔ auf Laubholz und Stümpfen · ✘ auf offenem Sandboden · ✘ nur auf Wiesen

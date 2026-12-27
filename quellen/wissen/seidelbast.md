@@ -10,7 +10,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `seidel` · Sehr giftig und **b
    - ✔ sehr giftig, schon wenige Beeren können ein Kind lebensgefährlich vergiften · ✘ harmlos, nur die Blüten sind giftig · ✘ Erst ein ganzer Eimer macht Bauchweh.
 3. Schon der **Saft der Rinde** kann auf der Haut **Rötungen und Blasen** machen. Darum **nicht anfassen**, keine Zweige abbrechen und keine Blüten pflücken. Er ist außerdem **geschützt**.
    - Frage: Warum brichst du keinen blühenden Seidelbastzweig für die Vase ab?
-   - ✔ weil der Saft die Haut verletzen kann und er geschützt ist · ✘ weil die Blüten in der Vase nicht duften · ✘ weil er sonst schneller wächst
+   - ✔ weil der Saft die Haut verletzen kann und er geschützt ist · ✘ weil die Blüten in der Vase nicht duften und sofort alle Blätter abfallen · ✘ weil er sonst schneller wächst
 
 Quellen: BfR, Broschüre „Risiko Pflanze: Einschätzung und Hinweise“ (2005: Seidelbast +++, bis 120 cm, rosarote Blüten dicht am Zweig vor den Blättern im März bis April, giftig vor allem Rinde, Samen, Blatt, Blüte, starke Haut- und Schleimhautreizung bis zur Blasenbildung); Wikipedia „Echter Seidelbast“ (40 bis 125 cm, duftende Blüten, Daphnetoxin in der Rinde, Mezerein in den Samen, Hautblasen, 10 bis 12 Beeren für Erwachsene, 4 bis 5 für Kinder tödlich); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (alle Pflanzenteile giftig).
 
@@ -30,7 +30,7 @@ Quellen: Wikipedia „Echter Seidelbast“ (kalkreiche, nährstoffreiche Laub- u
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Die **Kornelkirsche** blüht zur selben Zeit, aber **goldgelb** und wird ein **großer Strauch oder Baum**. Ihre Früchte sind **länglich** mit hartem Kern und hängen an Stielen. Der Seidelbast blüht **rosa**, bleibt **klein**, und seine Beeren sind **rund** und sitzen am Zweig.
    - Frage: Ein kleiner Strauch blüht im März rosa direkt am kahlen Zweig. Was ist er?
-   - ✔ wahrscheinlich ein Seidelbast, also nicht anfassen · ✘ eine Kornelkirsche · ✘ eine Schwarze Johannisbeere
+   - ✔ wahrscheinlich ein Seidelbast, also nicht anfassen · ✘ wahrscheinlich eine Kornelkirsche, deren rosa Früchte man essen darf · ✘ eine Schwarze Johannisbeere
 2. **Rote Johannisbeeren** hängen **zu vielen in einer Traube** an einem langen Stiel und wachsen an Sträuchern mit gelappten Blättern. Seidelbastbeeren sitzen **ohne lange Stiele** direkt am Zweig.
    - Frage: Wie unterscheidest du Seidelbastbeeren von Roten Johannisbeeren?
    - ✔ Seidelbastbeeren sitzen direkt am Zweig, Johannisbeeren hängen in Trauben. · ✘ Seidelbastbeeren hängen in langen Trauben. · ✘ Beide sehen genau gleich aus und sind essbar.
@@ -62,7 +62,7 @@ Quellen: Wikipedia „Echter Seidelbast“ (Kelch statt Krone, Blüten am Stamm 
    - ✔ ausspucken lassen, Wasser geben und sofort ärztliche Hilfe holen · ✘ abwarten, ob es wehtut · ✘ Salzwasser geben, damit es erbricht
 3. Kam **Saft auf die Haut**, wäscht man die Stelle gründlich mit **Wasser und Seife**. Kam etwas ins **Auge**, spült man es lange mit Wasser aus und geht zum Arzt. Bei der Gartenarbeit trägt man **Handschuhe**.
    - Frage: Du hast Seidelbastsaft an der Hand. Was tust du?
-   - ✔ gründlich mit Wasser und Seife abwaschen · ✘ die Hand ablecken · ✘ die Stelle kräftig in die Augen reiben
+   - ✔ gründlich mit Wasser und Seife abwaschen · ✘ die Hand ablecken · ✘ die Stelle mit den Fingern verreiben und an der Luft trocknen lassen
 
 Quellen: BfR „Risiko Pflanze“ (2005: bei zerbissenen Samen innerhalb 30 Minuten starke Haut- und Schleimhautreizung bis zur Blasenbildung, Magen-Darm-Beschwerden, bei Kindern Krampfanfälle; Hinweise: ausspucken, Flüssigkeit, sofort Arztvorstellung); Wikipedia „Echter Seidelbast“ (Brennen in Mund und Rachen, Schwellungen); BfR, Fragen und Antworten „Giftpflanzen: Wie kann man sich schützen“ (Pflanzenreste entfernen, keine Milch, kein Salzwasser, ein bis zwei Gläser Wasser oder Tee, Giftnotruf); Land Steiermark, Pflanzenfolder 2025 (Bindehautentzündung nach Augenkontakt). ⚠ Das Abwaschen mit Wasser und Seife ist die allgemeine Erste Hilfe bei reizenden Pflanzensäften, nicht in einer Quelle speziell für Seidelbast nachgeprüft.
 

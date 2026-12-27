@@ -30,7 +30,7 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 ## Stufe 3 · Geselle · Sicher unterscheiden
 1. Neben der **Bachforelle** erkennst du die Äsche an der **Fahne**, am **kleinen Maul** und an den **fehlenden roten Punkten**. Die Forelle hat ein großes Maul mit Zähnen. Eine frisch gefangene Äsche riecht leicht nach Thymian, daher ihr lateinischer Name.
    - Frage: Was hat die Bachforelle, was der Äsche fehlt?
-   - ✔ rote Punkte und ein großes Maul · ✘ eine Fettflosse · ✘ eine Schwanzflosse
+   - ✔ rote Punkte und ein großes Maul · ✘ eine Fettflosse · ✘ eine große, kräftige Schwanzflosse zum Schwimmen
 2. Die Äsche hat **viel größere Schuppen** als die Forelle. Bei der Forelle sind sie so klein, dass man sie kaum sieht.
    - Frage: Wie unterscheiden sich die Schuppen von Äsche und Forelle?
    - ✔ Die Äsche hat deutlich größere Schuppen. · ✘ Die Äsche hat gar keine Schuppen. · ✘ Beide haben gleich große Schuppen.
@@ -43,7 +43,7 @@ Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Äsche gehört zu den ersten Fischen, die verschwinden, wenn sich ein Fluss verschlechtert. Darum gilt sie als **Zeigerart**: Ein Fluss, in dem sich Äschen noch **selbst vermehren**, ist meist in gutem Zustand.
    - Frage: Was zeigt es, wenn sich Äschen in einem Fluss selbst vermehren?
-   - ✔ Der Fluss ist meist noch in gutem Zustand. · ✘ Das Wasser ist stark mit Dünger belastet. · ✘ Der Fluss wird in Kürze austrocknen.
+   - ✔ Der Fluss ist meist noch in gutem Zustand. · ✘ Das Wasser ist sehr stark mit Dünger belastet. · ✘ Der Fluss wird in Kürze austrocknen.
 2. Zwei Gefahren für die Eier: **feiner Schlamm**, der die Kieslücken verstopft, und **Schwall** von Wasserkraftwerken. Dabei steigt und fällt der Wasserstand schnell, Eier und Larven werden fortgespült oder fallen trocken.
    - Frage: Warum schadet ein schnell wechselnder Wasserstand der Äsche?
    - ✔ Eier und Larven werden fortgespült oder fallen trocken. · ✘ Das Wasser wird dabei salzig und brennt in den Kiemen. · ✘ Die Eltern finden ihre eigenen Eier nicht mehr wieder.
