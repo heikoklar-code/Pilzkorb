@@ -1,6 +1,6 @@
 # Naturkunde Stufe 7, Gruppe 5: ein Bild je Stufe (Serie 407)
 
-Noch nicht abgenommen, noch nicht im Spiel. Dateiname = nk_<art>_<stufe>.webp (360x360, durchsichtig).
+Von Heiko am 27.12.2026 abgenommen ("Passt"). Noch nicht im Spiel. Dateiname = nk_<art>_<stufe>.webp (360x360, durchsichtig).
 Fakten: quellen/wissen/<art>.md. Zeichen hinter Namen wie in ../LIESMICH.md.
 
 Vollständig: 56 Bilder (10 davon aus Serie 408 neu).

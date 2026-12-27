@@ -106,7 +106,7 @@ Zuletzt geändert: 24.12.2026
 ## Naturkunde Stufe 7 (25.12.2026)
 - Gruppe 1 (Zunderschwamm, Birkenporling, Schmetterlingstramete, Ziegelroter Risspilz, Mairitterling, Schneeglöckchen, Lungenkraut, Wegwarte) ist von Heiko abgenommen. Eingebaut wird erst, wenn alle Arten der Stufe fertig sind.
 - Gruppe 3 (Gämse, Schneehase, Waldspitzmaus, Äskulapnatter, Rosenkäfer, Gottesanbeterin, Wespenspinne, Tigerschnegel) ist am 26.12. von Heiko abgenommen. Noch nicht eingebaut.
-- Gruppe 5 (Speierling, Mehlbeere, Wildbirne, Kammmolch, Moorfrosch, Gelbbauchunke, Sonnentau, Torfmoos): recherchiert am 26.12., liegt zur Abnahme bei Heiko. Noch nicht eingebaut. Stufenbilder (Serie 407, 408) liegen vollständig (56) in quellen/werkstatt/naturkunde_bilder/g5/.
+- Gruppe 5 (Speierling, Mehlbeere, Wildbirne, Kammmolch, Moorfrosch, Gelbbauchunke, Sonnentau, Torfmoos): recherchiert am 26.12., am 27.12. von Heiko abgenommen ("Passt"). Noch nicht eingebaut. Stufenbilder (Serie 407, 408) liegen vollständig (56) in quellen/werkstatt/naturkunde_bilder/g5/.
 
 ## Heilkunde Pilze und Bäume (25.12.2026, noch in keinem Paket)
 - Zusatz B: Birkenporlingsud, Judasohr-Gurgelmilch, Lärchenharzsalbe, Erlenrinden-Gurgelsud, Faulbaumrinden-Tee (`quellen/buecher/pilze_baeume.py`), alle durchgespielt.
