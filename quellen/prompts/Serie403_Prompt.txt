@@ -1,0 +1,33 @@
+Erstelle 30 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, ein Motiv pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Etiketten, ohne Rahmen, ohne Schatten auf dem Boden. Das fertige Stück der Vorlage gibt Holz, Farbe, Form und Größe vor. Gezeigt wird ein Schritt beim Bauen: nur Hände eines Erwachsenen mit dem nötigen Werkzeug (keine Gesichter, keine Personen), wie bei einer Bildanleitung.
+
+1. werk_knoedel_1.png (Vorlage: wk_knoedel): Hände sägen ein kleines quadratisches Brett als Dach zu, daneben ein Handbohrer, noch ohne Draht und ohne Knödel.
+2. werk_knoedel_2.png (Vorlage: wk_knoedel): Hände knoten eine Öse an das Ende einer Juteschnur.
+3. werk_knoedel_3.png (Vorlage: wk_knoedel): Hände ziehen die Schnur von unten durch eine runde Holzscheibe und das Dachbrett.
+4. werk_knoedel_4.png (Vorlage: wk_knoedel): Hände wickeln dicken Draht um ein Rohr zu einer Spirale.
+5. werk_knoedel_5.png (Vorlage: wk_knoedel): Hände biegen mit einer Zange an der leeren Drahtspirale unten eng zu und oben eine Öse.
+6. werk_knoedel_6.png (Vorlage: wk_knoedel): Hände setzen Meisenknödel ohne Netz in die Drahtspirale und hängen sie unter das Dach.
+7. werk_schnur_1.png (Vorlage: wk_schnur): Hände in Arbeitshandschuhen streifen an einem langen grünen Brennnesselstängel die Blätter von oben nach unten ab.
+8. werk_schnur_2.png (Vorlage: wk_schnur): Hände legen ein Bündel kahler Brennnesselstängel in einen Eimer mit Wasser.
+9. werk_schnur_3.png (Vorlage: wk_schnur): Hände legen abgespülte bräunliche Stängel zum Trocknen auf Gras.
+10. werk_schnur_4.png (Vorlage: wk_schnur): Hände klopfen trockene Stängel mit einem runden Klopfholz weich.
+11. werk_schnur_5.png (Vorlage: wk_schnur): Hände ziehen lange Pflanzenfasern vom holzigen Kern eines Stängels ab.
+12. werk_schnur_6.png (Vorlage: wk_schnur): Hände verdrehen zwei Faserbündel gegeneinander zu einer Schnur.
+13. werk_loeffel_1.png (Vorlage: wk_loeffel): Hände spalten ein kurzes Stück frisches Birkenholz mit einem Beil der Länge nach.
+14. werk_loeffel_2.png (Vorlage: wk_loeffel): Hände hauen mit einem Beil die Kernseite eines halben Birkenholzstücks glatt.
+15. werk_loeffel_3.png (Vorlage: wk_loeffel): Hände zeichnen mit Bleistift den Umriss eines Löffels auf das flache Holzstück.
+16. werk_loeffel_4.png (Vorlage: wk_loeffel): Hände heben mit einem gebogenen Löffelmesser die Mulde eines groben Holzlöffels aus.
+17. werk_loeffel_5.png (Vorlage: wk_loeffel): Hände schnitzen mit einem Schnitzmesser Stiel und Unterseite des Holzlöffels sauber.
+18. werk_loeffel_6.png (Vorlage: wk_loeffel): Hände reiben den fertigen Holzlöffel mit einem Tuch und Öl ein, daneben ein kleines Ölfläschchen.
+19. werk_mauer_1.png (Vorlage: wk_mauer): Hände heben mit einem Spaten einen flachen rechteckigen Graben in brauner Erde aus.
+20. werk_mauer_2.png (Vorlage: wk_mauer): Hände füllen grauen Schotter in den flachen Graben.
+21. werk_mauer_3.png (Vorlage: wk_mauer): Hände setzen große graubraune Feldsteine als unterste Reihe in den Graben.
+22. werk_mauer_4.png (Vorlage: wk_mauer): Hände legen einen Stein so auf, dass er auf zwei unteren Steinen liegt, eine halb hohe Trockenmauer.
+23. werk_mauer_5.png (Vorlage: wk_mauer): Hände füllen hinter der leicht geneigten Trockenmauer Schotter ein.
+24. werk_mauer_6.png (Vorlage: wk_mauer): Hände legen flache Decksteine oben auf die Trockenmauer.
+25. werk_bi_sonne_1.png (Vorlage: sonnenschmelzer): Hände schrauben Bretter zu einem flachen dichten Holzkasten ohne Deckel zusammen.
+26. werk_bi_sonne_2.png (Vorlage: sonnenschmelzer): Hände legen eine schräge Fläche aus blankem Blech in den flachen Holzkasten.
+27. werk_bi_sonne_3.png (Vorlage: sonnenschmelzer): Hände stellen unten in den Kasten mit Blech eine flache Schale aus Edelstahl.
+28. werk_bi_sonne_4.png (Vorlage: sonnenschmelzer): Hände gießen Wasser in die Metallschale, bis sie zu einem Drittel voll ist.
+29. werk_bi_sonne_5.png (Vorlage: sonnenschmelzer): Hände legen ein altes weißes Sprossenfenster als Deckel auf den Holzkasten.
+30. werk_bi_sonne_6.png (Vorlage: sonnenschmelzer): Hände drehen den geschlossenen Wachsschmelzer schräg zur Sonne.
+Nenne die ZIP-Datei genau: Serie403_Pilzkorb.zip

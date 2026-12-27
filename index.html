@@ -1316,7 +1316,10 @@ const bRec=(b,k)=>[...BUCH[b].st,...['extra','baum','gift'].map(g=>BUCH[b][g]).f
 const bZut=x=>[...Object.keys(x.w).map(bName),...Object.keys(x.m||{}),...x.z];
 const bDot=b=>BUCH[b].st[bOpen(b)].r.some(x=>!bSt(b)[x.k]&&bCan(x));
 const bWort=b=>b==='kb'?['Rezept','Selbst kochen','gekocht']:['Anwendung','Selbst zubereiten','gelernt'];
-const buImg=x=>`<img class="wbi" src="img/motive/${x.img}.webp" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+// Der Teller wird schöner, je öfter man das Gericht kocht: Stufe 1 bis 4x, dann ab 5, 10, 15 und 20x (Stufe 2 ist das Grundbild)
+const TELLER_FEHLT=['sauerteig_s1','sauerteig_s5'];
+const teller=x=>{const n=bRec('kb',x.k)===x&&bSt('kb')[x.k]?bOft('kb',x.k):0,t=n<5?1:n<10?2:n<15?3:n<20?4:5,b=`${x.img}_s${t}`;return !n||t===2||TELLER_FEHLT.includes(b)?x.img:b};
+const buImg=x=>`<img class="wbi" src="img/motive/${teller(x)}.webp" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
 // Merksätze und Fragen zum Selbstprüfen (nur bei Einträgen, die welche haben)
 const lernBlock=x=>{if(!x.merk)return'';
   if(!bx.lk)bx.lk={o:x.fragen.map(()=>shuffle([0,1,2])),p:{}};
@@ -3102,6 +3105,7 @@ const nextArea=()=>{const before=sea();st.lvl++;st.maps={};genMap();newDem();dra
   say(gard+(before!==se?`Es ist jetzt <b>${MON[mon()]}</b>, der <b>${SE[se].n}</b> beginnt.${names?` Jetzt wachsen: ${names}.`:' Pilze findest du gerade keine.'}`:leftHere()?`${where()} Hier ${leftHere()===1?'wächst 1 Pilz':`wachsen ${leftHere()} Pilze`}. Wo würdest du zuerst suchen?`:`${where()} Pilze findest du gerade keine. Schau nach Holz, Zapfen und Tieren.`)+gift)};
 // ===== Anwendungen durchspielen: Zuschauen, Mitmachen, Aus dem Kopf =====
 let mu=null;
+const muTeller=()=>mu.b==='kb'?`<img src="img/motive/${teller(bRec('kb',mu.k))}.webp" alt="das Fertige">`:muImg('fertig','das Fertige');
 const muImg=(k,was)=>mu.D.bilder[k]?`<img src="img/motive/${mu.D.bilder[k]}.webp" alt="${was}">`:'';
 const muBildtext=(b,t)=>`<div class="muzwei"><div class="mubild">${b}</div><div class="mutext">${t}</div></div>`;
 const muNeu=()=>{const D=mu.D,m=a=>shuffle([...a]);mu.z={fehler:0,sel:{},opts:m([...D.zutaten,...D.falsch]),ordnung:m(D.schritte.map((_,i)=>i)),merk:m(D.merkfrage.o.map((_,i)=>i)),n:0,ok:{},msg:'',lohn:''}};
@@ -3117,8 +3121,8 @@ const muZeige=()=>{const D=mu.D,z=mu.z,S_=D.schritte,N=S_.length,p=mu.seiten[mu.
  else if(p==='folge'){ort='Aus dem Kopf · Reihenfolge';weiter=z.n===N;h=`<p class="musatz">Tippe die Bilder in der richtigen Reihenfolge an.</p><br><div class="muwahl${N>6?' viele':''}">${z.ordnung.map(i=>`<button type="button" data-o="${i}" ${i<z.n?'disabled':''} aria-label="${S_[i].t}">${muImg(S_[i].b.at(-1),S_[i].was.at(-1))}</button>`).join('')}</div><p class="mumeld">${z.n?`${z.n}. ${S_[z.n-1].t}`:''}</p><p class="mumeld">${z.msg}</p>`}
  else if(p==='merk'){const ok=z.ok[p];ort='Aus dem Kopf · Merkzeichen';weiter=ok;h=`<p class="musatz">${D.merkfrage.f}</p><br><div class="muchips">${z.merk.map(i=>`<button type="button" data-k="${i}" class="${ok&&!i?'voll':''}">${D.merkfrage.o[i].t}</button>`).join('')}</div><br><p class="mumeld">${z.msg}</p>`}
  else if(p==='ende'){const gut=z.fehler<=2;ort='Ergebnis';weiter=gut;label=mu.b==='kb'?'Zu Hause kochen →':'Zu Hause machen →';if(gut&&!z.lohn)z.lohn=buLohn(mu.b,mu.k,z.fehler);
-   h=muBildtext(muImg('fertig','das Fertige'),gut?`<p class="musatz">Bestanden! ${z.fehler?`Mit ${z.fehler} Fehler${z.fehler>1?'n':''}.`:'Ohne einen Fehler.'}</p><p class="muoma">Deine Oma: „${D.lob}“</p><p class="mumeld">${z.lohn}</p>`:`<p class="musatz">Fast! Es waren ${z.fehler} Fehler.</p><p>Schau noch einmal zu und versuch es wieder.</p><div><button id="muNochmal" type="button" class="voll">Noch einmal zuschauen</button></div>`)}
- else{ort=mu.b==='kb'?'In echt kochen':'In echt herstellen';weiter=false;h=muBildtext(muImg('fertig','das Fertige'),`<p class="musatz">So steht es in deinem ${mu.b==='kb'?'Kochbuch':'Kräuterbuch'}.</p><ol style="padding-left:20px${N>6?';columns:2;column-gap:28px;font-size:12.5px;line-height:1.2':''}">${S_.map(x=>`<li>${x.t}</li>`).join('')}</ol><label class="mukasten"><input type="checkbox" id="muDaheim" ${(st.daheim||{})[mu.k]?'checked':''}> Ich habe es zu Hause ${mu.b==='kb'?'gekocht':'gemacht'}</label><div><button id="muFertig" type="button" class="voll">Fertig</button></div>`)}
+   h=muBildtext(muTeller(),gut?`<p class="musatz">Bestanden! ${z.fehler?`Mit ${z.fehler} Fehler${z.fehler>1?'n':''}.`:'Ohne einen Fehler.'}</p><p class="muoma">Deine Oma: „${D.lob}“</p><p class="mumeld">${z.lohn}</p>`:`<p class="musatz">Fast! Es waren ${z.fehler} Fehler.</p><p>Schau noch einmal zu und versuch es wieder.</p><div><button id="muNochmal" type="button" class="voll">Noch einmal zuschauen</button></div>`)}
+ else{ort=mu.b==='kb'?'In echt kochen':'In echt herstellen';weiter=false;h=muBildtext(muTeller(),`<p class="musatz">So steht es in deinem ${mu.b==='kb'?'Kochbuch':'Kräuterbuch'}.</p><ol style="padding-left:20px${N>6?';columns:2;column-gap:28px;font-size:12.5px;line-height:1.2':''}">${S_.map(x=>`<li>${x.t}</li>`).join('')}</ol><label class="mukasten"><input type="checkbox" id="muDaheim" ${(st.daheim||{})[mu.k]?'checked':''}> Ich habe es zu Hause ${mu.b==='kb'?'gekocht':'gemacht'}</label><div><button id="muFertig" type="button" class="voll">Fertig</button></div>`)}
  if(p==='echt'&&N>6)h=h.replace('class="muzwei"','class="muzwei schmal"');
  $('muInhalt').innerHTML=h;$('muOrt').textContent=ort;$('muWeiter').textContent=label;$('muWeiter').disabled=!weiter;$('muZurueck').disabled=!mu.s};
 // Handgriff-Karten: vier Schritte, Antippen zeigt den Schritt groß
@@ -5221,14 +5225,15 @@ const PLAN={
     s:['Einen sonnigen Platz nach Süden aussuchen','Die Bretter zusägen, hinten höher als vorn','Den Kasten zusammenschrauben','Den Kasten aufstellen und gute Erde einfüllen','Das alte Fenster als Deckel auflegen','An sonnigen Tagen einen Klotz unterlegen und lüften'],
     merk:['Die Schräge lässt den Regen ablaufen und das Licht herein.','Unter Glas wird es auch bei kühler Luft schnell heiß.','Spanplatten quellen in der Nässe auf und zerfallen.']}};
 const PGRUPPE={tier:'Für die Tiere',hof:'Für Hof und Garten',vorrat:'Für die Vorratskammer'};
-const planBild=(k,kl='wbi')=>HWBILD[k]?`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${HWBILD[k]()}</svg>`:PLAN[k].img?`<img class="${kl}" src="img/motive/${PLAN[k].img}.webp" alt="">`:`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${PLAN[k].icon==='hobelBild'?hobelBild():PLAN[k].icon==='stampferBild'?stampferBild():fruehbeetBild()}</svg>`;
+const PBILD={knoedel:'wk_knoedel',schnur:'wk_schnur',loeffel:'wk_loeffel',mauer:'wk_mauer',bi_sonne:'sonnenschmelzer'};
+const planBild=(k,kl='wbi')=>PBILD[k]&&!hwM(k)?`<img class="${kl}" src="img/motive/${PBILD[k]}.webp" alt="">`:HWBILD[k]?`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${HWBILD[k]()}</svg>`:PLAN[k].img?`<img class="${kl}" src="img/motive/${PLAN[k].img}.webp" alt="">`:`<svg class="${kl}" viewBox="0 0 80 80" aria-hidden="true">${PLAN[k].icon==='hobelBild'?hobelBild():PLAN[k].icon==='stampferBild'?stampferBild():fruehbeetBild()}</svg>`;
 const fruehbeetBild=()=>zP('M8 40 L68 28 L72 58 L12 66 Z','#c9a06a')+zP('M8 40 L58 18 L68 28 L18 50 Z','#dbeef2')+zL(33,29,43,39)+zL(20,56,66,48,'#8a5a32',2);
 // Die Kleinigkeiten ohne eigenen Bauplan
-const BAU={anz:{n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage trocknen, bis sie ganz offen sind.','Bienenwachs im Wasserbad schmelzen, nie direkt auf der Herdplatte.','Die Zapfen eintauchen und auf Papier fest werden lassen.']},
-  futter:{n:'Futterzapfen für Vögel',z:2,p:3,w:3,s:['Kokosfett oder Rindertalg mit Sonnenblumenkernen und Haferflocken verkneten.','Die Masse zwischen die Schuppen drücken.','Mit einer Schnur aus Baumwolle oder Jute aufhängen.']},
-  holz:{n:'Anzündholz im Bund',r:1,p:2,w:1,s:['Trockenes Reisig auf etwa 20 cm brechen.','Zu fingerdicken Bündeln zusammenlegen und mit Bast binden.','Luftig lagern, bis es beim Brechen knackt.']},
-  kiel:{n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
-  kranz:{n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
+const BAU={anz:{img:'wk_anz',n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein paar Tage trocknen, bis sie ganz offen sind.','Bienenwachs im Wasserbad schmelzen, nie direkt auf der Herdplatte.','Die Zapfen eintauchen und auf Papier fest werden lassen.']},
+  futter:{img:'wk_futterzapfen',n:'Futterzapfen für Vögel',z:2,p:3,w:3,s:['Kokosfett oder Rindertalg mit Sonnenblumenkernen und Haferflocken verkneten.','Die Masse zwischen die Schuppen drücken.','Mit einer Schnur aus Baumwolle oder Jute aufhängen.']},
+  holz:{img:'wk_holz',n:'Anzündholz im Bund',r:1,p:2,w:1,s:['Trockenes Reisig auf etwa 20 cm brechen.','Zu fingerdicken Bündeln zusammenlegen und mit Bast binden.','Luftig lagern, bis es beim Brechen knackt.']},
+  kiel:{img:'wk_kiel',n:'Schreibfeder',f:1,p:2,w:2,s:['Eine große Feder trocknen lassen und den Kiel säubern.','Den Kiel unten schräg anschneiden, mit deiner Oma zusammen.','Die Spitze ein kleines Stück längs einschneiden und in Tinte tauchen.']},
+  kranz:{img:'wk_kranz',n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
 
 // Wo die Bauten stehen: auf dem Hof, auf der Wiese, im Garten oder in der Vorratskammer
 const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
@@ -5250,14 +5255,14 @@ const planGeht=k=>Object.entries(PLAN[k].mat).every(([m,n])=>matDa(m)>=n);
 let wk=null;// was gerade an der Werkbank offen ist
 const matBild=m=>!m.img?'':`<img class="wmb" src="img/motive/${m.img}.webp" alt="">`;
 // Zu diesem Schritt gibt es (noch) kein passendes Bild
-const SCHRITT_FEHLT=[];
-const schrittBild=(k,i,ersatz)=>i<0||PLAN[k].ob||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
+const SCHRITT_FEHLT=['hobel_2','hobel_3','hobel_4','bi_tuch_4','bi_tuch_5','loeffel_2','knoedel_3'];
+const schrittBild=(k,i,ersatz)=>i<0||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;
   if(!wk){const vk=(st.bauten||{});
     h=kopf('Opas Werkbank','zu')+`<p class="hint">Erst erwirbst du mit deinem Wissen einen Bauplan, dann sammelst du das Material und baust. Das erste Stück bleibt bei dir, weitere kannst du verkaufen.</p>`+
     Object.entries(PGRUPPE).filter(([g])=>Object.values(PLAN).some(p=>p.g===g&&(!p.ab||imkFertig(p.ab-1)))).map(([g,n])=>`<h3>${n}</h3><div class="wgrid">${Object.entries(PLAN).filter(([,p])=>p.g===g&&(!p.ab||imkFertig(p.ab-1))).map(([k,p])=>`<button class="wbp" type="button" data-w="p:${k}">${planBild(k)}<span>${p.n}</span><small>${(st.hofbau||{})[k]?'✓ '+ortText(p)+(vk[k]?` · ${vk[k]} übrig`:''):planHat(k)?(planGeht(k)?'Material ist da':'Material fehlt'):p.w+' Wissen für den Plan'}</small></button>`).join('')}</div>`).join('')+
-    `<h3>Kleinigkeiten</h3><p class="hint">Du hast ${st.zapfen||0} Zapfen, ${st.federn||0} Federn und ${matDa('reisig')} Bündel Reisig.</p><div class="bauG">${Object.entries(BAU).map(([k,b])=>`<button class="go bau" type="button" data-bau="${k}"${bauDa(b)?'':' disabled'}><b>${b.n}</b><span>${b.z?b.z+' Zapfen':b.r?b.r+' Bündel Reisig':b.f+(b.f===1?' Feder':' Federn')}${(st.werk||{})[k]?` · ${st.werk[k]}× gebaut`:''}</span></button>`).join('')}</div>`+
+    `<h3>Kleinigkeiten</h3><p class="hint">Du hast ${st.zapfen||0} Zapfen, ${st.federn||0} Federn und ${matDa('reisig')} Bündel Reisig.</p><div class="bauG">${Object.entries(BAU).map(([k,b])=>`<button class="go bau" type="button" data-bau="${k}"${bauDa(b)?'':' disabled'}><img class="wmb" src="img/motive/${b.img}.webp" alt=""><b>${b.n}</b><span>${b.z?b.z+' Zapfen':b.r?b.r+' Bündel Reisig':b.f+(b.f===1?' Feder':' Federn')}${(st.werk||{})[k]?` · ${st.werk[k]}× gebaut`:''}</span></button>`).join('')}</div>`+
     `<h3>Material</h3><ul class="wiss">${Object.entries(MAT).filter(([k])=>imkOffen()||!['schale','gitter','blech','docht','bwachs'].includes(k)).map(([k,m])=>`<li>${matBild(m)}${m.n}: <b>${matDa(k)}</b> ${m.t?`<button class="go alt klein" type="button" data-w="hol:${k}"${(st.taler||0)<m.t?' disabled':''}>1 holen: ${m.t} Taler</button>`:`<span class="hn">(${m.wo})</span>`}</li>`).join('')}</ul>`}
   else if(wk.wand)h=hwWandHtml();
   else{const k=wk.k,p=PLAN[k],blatt=zBlatt(p.n,ZEICH[k]());
@@ -5319,10 +5324,10 @@ const werkMonat0=()=>{const H=st.hofbau||{},m=mon(),L=[];
 /*HAND-START*/
 // ---------- Altes Handwerk: drei neue Pläne, Meisterstück, Verschenken, Weitergeben, Markt, Meisterwand ----------
 Object.assign(MAT,{
-  nessel:{n:'Brennnesselstängel',e:'Bündel',wo:'im Wald und auf der Wiese, August bis Oktober'},
-  gruenholz:{n:'Frisches Birkenholz',e:'Stück',t:2},
-  steine:{n:'Feldsteine',e:'Karre',t:2},
-  schotter:{n:'Schotter',e:'Sack',t:1}});
+  nessel:{img:'mat_nessel',n:'Brennnesselstängel',e:'Bündel',wo:'im Wald und auf der Wiese, August bis Oktober'},
+  gruenholz:{img:'mat_gruenholz',n:'Frisches Birkenholz',e:'Stück',t:2},
+  steine:{img:'mat_steine',n:'Feldsteine',e:'Karre',t:2},
+  schotter:{img:'mat_schotter',n:'Schotter',e:'Sack',t:1}});
 PGRUPPE.hand='Altes Handwerk';
 ORT.kueche='hängt in der Küche';ORT.zeug='liegt in Opas Werkstatt';
 S.schilfnessel=`<svg viewBox="0 0 80 80">${[22,34,46,58].map((x,i)=>`<path d="M${x} 74 Q${x+(i%2?6:-4)} 40 ${x+(i%2?2:8)} 8" fill="none" stroke="#7f9a3a" stroke-width="4" stroke-linecap="round"/>`).join('')}<path d="M16 56 h50" stroke="#c9a06a" stroke-width="5" stroke-linecap="round"/></svg>`;
@@ -5434,7 +5439,7 @@ const werkMonat=()=>{let t=werkMonat0();const m=mon(),H=st.hofbau||{};
   return t};
 /*HAND-END*/
 /*IMKPLAN: Baupläne für die Bienen auf Opas Werkbank (quellen/werkstatt/imkern/bienenplaene.js)*/
-Object.assign(MAT,{schale:{n:'Tonschale',e:'Stück',t:2,img:'holzschale'},gitter:{n:'Lochgitter',e:'Stück',t:3,img:'mat_draht'},blech:{n:'Blech',e:'Stück',t:3,img:'mat_draht'},docht:{n:'Baumwolldocht',e:'Rolle',t:2,img:'mat_schnur'},bwachs:{n:'Bienenwachs',e:'Stück',wo:'bei der Honigernte von deinem Volk',img:'wachsbloecke'}});
+Object.assign(MAT,{schale:{n:'Tonschale',e:'Stück',t:2,img:'holzschale'},gitter:{n:'Lochgitter',e:'Stück',t:3,img:'mat_gitter'},blech:{n:'Blech',e:'Stück',t:3,img:'mat_blech'},docht:{n:'Baumwolldocht',e:'Rolle',t:2,img:'mat_schnur'},bwachs:{n:'Bienenwachs',e:'Stück',wo:'bei der Honigernte von deinem Volk',img:'wachsbloecke'}});
 PGRUPPE.bienen='Für die Bienen';ORT.stand='liegt bereit';
 const zBs=(l,t)=>t.map((x,i)=>zT(170,80+i*22,x,'middle',l)).join('');
 Object.assign(ZEICH,{

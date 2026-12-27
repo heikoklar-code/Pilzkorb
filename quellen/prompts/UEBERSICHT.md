@@ -470,3 +470,5 @@ Von Heiko freigegeben, bestellt: batch_6b309f408d108190becad02f91922421.
 
 ## Serie 402 (27.12.2026): Teller in 5 Stufen für die übrigen 57 Gerichte (228) und zwetschgenkuchen_s3 neu
 Von Heiko freigegeben, bestellt: batch_6b30a34ddaec81908d38627ee883dbf2.
+
+Serie 400-403 abgeholt und eingebaut (27.12.). Ohne Bild wegen Fehlern: werk_hobel_2-4, werk_bi_tuch_4-5, werk_loeffel_2, werk_knoedel_3, sauerteig_s1, sauerteig_s5. 403: batch_6b30a6c77328819089353a6063ab69b2 (30 Bauschritte).
