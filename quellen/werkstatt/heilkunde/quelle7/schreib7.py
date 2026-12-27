@@ -95,14 +95,20 @@ for x in alle:
                     schritt(N(f'hk7_{k}_seihen', f"Sud mit {x['zutat']} wird durch ein feines Sieb in den hohen Topf gegossen"), 'abseihen', 'Durch ein feines Sieb gießen, 100 ml abmessen, Zucker und Zitrone dazu.', 'Nichts Grünes oder Körniges schwimmt mehr.', 'Gut ausdrücken.')]
             kurz = 'Sud und Zucker'
         sch = vor + kochschritte(kurz)
+        if k == 'malzbonbon':  # dunkler Zucker (Serie 394)
+            sch[1]['b'] = [N('hk7_malz_kochen', 'dunkelbrauner Malzzucker kocht im Topf')]
+            sch[1]['m'] = 'Die Blasen werden klein und zäh, die Masse dunkelbraun.'
+            sch[-1]['b'] = [N('hk7_malz_tropfen', 'dunkle Malztropfen auf Backpapier')]
         if x.get('nach'):
             sch.insert(len(sch) - 1, schritt(N(f'hk7_{k}_einruehren', f"fein zerriebene trockene Blätter ({x['zutat']}) werden in den Zuckertopf neben dem Herd gerührt"), 'Blätter einrühren', f"Den Topf vom Herd nehmen und {x['nach']} einrühren.", 'Es duftet sofort.', 'Kurz und flink rühren.'))
         sch += schluss(k, x['n'])
+        if k == 'malzbonbon':
+            sch[-2]['b'] = [N('hk7_malz_stauben', 'dunkle Malzbonbons in Puderzucker')]
         erste = sch[0]
         fr = [{'f': 'Der Zucker kocht. Woher weißt du, dass er fertig ist?', 'o': [o('Wasserprobe: der Tropfen knackt', 'hk7_wasserprobe', 1), o('er blubbert, also ist er fertig', 'hk7_zucker_wasser', n='Am Blubbern allein siehst du es nicht.')]},
-              {'f': 'Die Tropfen sind kalt. Was jetzt?', 'o': [o('in Puderzucker wenden', 'hk7_stauben', 1), o('in die pralle Sonne legen', 'hk_q_sonne', n='Dann schmilzt alles zusammen.')]},
+              {'f': 'Die Tropfen sind kalt. Was jetzt?', 'o': [o('in Puderzucker wenden', 'hk7_malz_stauben' if k == 'malzbonbon' else 'hk7_stauben', 1), o('in die pralle Sonne legen', 'hk_q_sonne', n='Dann schmilzt alles zusammen.')]},
               {'f': 'Wohin mit den Bonbons?', 'o': [o('trocken in die Dose', f'hk7_{k}_dose', 1), FALSCH_Q[1]]}]
-        paket(x, sch, zut, ['Salz', 'Essig', 'Senf'], fr, 'hoher schwerer Topf, Holzlöffel, Küchenthermometer, Sieb, Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose',
+        paket(x, sch, zut, ['Salz', 'Essig', 'Senf'], fr, ('hoher schwerer Topf, Holzlöffel, Küchenthermometer, ' + ('' if k in ('honigbonbon', 'malzbonbon') else 'Sieb, ') + 'Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose'),
               {'fichtenbonbon': 'Zwei Tage: der Sud zieht über Nacht, das Kochen dauert etwa 45 Minuten', 'hagebonbon': 'Zwei Tage: über Nacht einweichen, dann etwa 1 Stunde'}.get(k, 'Etwa 1 Stunde und 1 Stunde zum Auskühlen'),
               'Erst muss fast alles Wasser verdampfen, sonst bleibt das Bonbon klebrig. Und warm darf es nicht in die Dose.', HANDGRIFF())
     stufe.append(x)

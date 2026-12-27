@@ -5,7 +5,7 @@
  "lob": "Die Dose stellen wir gleich auf den Tisch.",
  "bereit": {
   "zutaten": "Zucker (150 g), Gerstenmalzextrakt (80 g), Wasser (40 ml), Puderzucker",
-  "geraete": "hoher schwerer Topf, Holzlöffel, Küchenthermometer, Sieb, Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose"
+  "geraete": "hoher schwerer Topf, Holzlöffel, Küchenthermometer, Glas mit kaltem Wasser, zwei Teelöffel, Backpapier, Blechdose"
  },
  "schritte": [
   {
@@ -21,13 +21,13 @@
   },
   {
    "b": [
-    "hk7_zucker_kochen"
+    "hk7_malz_kochen"
    ],
    "was": [
     "Zucker kocht im Topf"
    ],
    "t": "Die Masse leise kochen, bis etwa 150 Grad.",
-   "m": "Die Blasen werden klein und zäh, die Masse goldgelb.",
+   "m": "Die Blasen werden klein und zäh, die Masse dunkelbraun.",
    "w": "Jetzt nicht mehr weggehen.",
    "a": "Kochender Zucker verbrennt schlimm."
   },
@@ -45,7 +45,7 @@
   },
   {
    "b": [
-    "hk7_tropfen"
+    "hk7_malz_tropfen"
    ],
    "was": [
     "Tropfen auf Backpapier"
@@ -56,7 +56,7 @@
   },
   {
    "b": [
-    "hk7_stauben"
+    "hk7_malz_stauben"
    ],
    "was": [
     "Bonbons in Puderzucker"
@@ -110,7 +110,7 @@
     {
      "t": "in Puderzucker wenden",
      "r": 1,
-     "b": "hk7_stauben"
+     "b": "hk7_malz_stauben"
     },
     {
      "t": "in die pralle Sonne legen",
@@ -166,10 +166,10 @@
   "fertig": "hk7_malzbonbon_dose",
   "bereit": "hk7_malzbonbon_bereit",
   "hk7_malz_topf": "hk7_malz_topf",
-  "hk7_zucker_kochen": "hk7_zucker_kochen",
+  "hk7_malz_kochen": "hk7_malz_kochen",
   "hk7_wasserprobe": "hk7_wasserprobe",
-  "hk7_tropfen": "hk7_tropfen",
-  "hk7_stauben": "hk7_stauben",
+  "hk7_malz_tropfen": "hk7_malz_tropfen",
+  "hk7_malz_stauben": "hk7_malz_stauben",
   "hk7_malzbonbon_dose": "hk7_malzbonbon_dose",
   "hk7_zucker_wasser": "hk7_zucker_wasser",
   "hk_q_sonne": "hk_q_sonne",
