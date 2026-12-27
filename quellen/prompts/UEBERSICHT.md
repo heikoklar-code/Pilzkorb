@@ -460,3 +460,6 @@ Von Heiko am 27.12. abgenommen („Passt“). Neues Bild: `quellen/werkstatt/ser
 
 ## Serie 398 (27.12.2026): 6 Musterbilder schönere Teller (kraeuterquark, kartoffelsuppe, zwetschgenkuchen je _t2, _t3)
 Von Heiko freigegeben (Muster), bestellt: batch_6b309b2977308190b5245e1f84c0f89f. Erst ansehen lassen, dann über die übrigen 57 Gerichte entscheiden.
+
+## Serie 399 (27.12.2026): 12 Muster Teller in 5 Stufen (3 Gerichte je s1, s3, s4, s5; heutiges Bild = Stufe 2)
+Von Heiko freigegeben, bestellt: batch_6b309f408d108190becad02f91922421.
