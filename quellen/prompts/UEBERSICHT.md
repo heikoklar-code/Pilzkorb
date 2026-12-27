@@ -452,3 +452,7 @@ Bereitlege-Bilder, Anis-Fenchel-Sud, dunkler Zucker für Malz. Keine Artbilder. 
 ## Serie 396 (27.12.2026): 5 neue Bilder für Naturkunde Etappe 1
 ersetzt aus Serie 392: nk_steinpilz_3, nk_steinpilz_7, nk_maronenroehrling_3, nk_maronenroehrling_5, nk_knollenblaetterpilz_7. Von Heiko am 27.12. freigegeben („Ja“, rund 2 Cent). Sammelauftrag über die API.
 Auftrag batch_6b3068d2d3e48190a5f06375ceaff439 (nicht noch einmal bestellen).
+
+## Serie 397 (27.12.2026): 1 Bild, Rote Waldameise mit Tannennadel im Maul
+`ameise` neu mit dem heutigen Bild als Vorlage (Spieler-Hinweis). Von Heiko am 27.12. freigegeben. Sammelauftrag über die API, noch nicht abgenommen, nicht im Spiel.
+Auftrag batch_6b3086ff205081909da7654060bc1aad (nicht noch einmal bestellen).

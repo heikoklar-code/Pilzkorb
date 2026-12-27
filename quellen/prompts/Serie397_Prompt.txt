@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder im gleichen Stil wie die Vorlage (feine naturkundliche Aquarell-Zeichnung), durchsichtiger Hintergrund, keine Schrift, kein Rahmen.
+
+1. ameise.png (Vorlage: ameise): Ändere nur eines: Die Rote Waldameise trägt in ihren Kiefern (Mandibeln) eine einzelne trockene Tannennadel. Die Nadel ist flach, schmal, gerade, grünbraun, etwa so lang wie Kopf und Brust zusammen, und liegt quer im Maul, von beiden Kiefern sichtbar umschlossen, so dass sie vorn und hinten ein Stück herausschaut. Alles andere bleibt genau gleich: Ameise, Körperhaltung, sechs Beine, Fühler, Farben, Nadelhaufen, Bildausschnitt und Größe. Kein weißer Hintergrund, der Hintergrund ist durchsichtig.
+
+Nenne die ZIP-Datei genau: Serie397_Pilzkorb.zip
