@@ -17,7 +17,7 @@ Quellen: NABU „Der Moorfrosch“; DGHT-Broschüre „Moorfrosch“ (2025).
 ## Stufe 2 · Lehrling · Wo und wann
 1. Er lebt in **Niedermooren, Bruchwäldern, Nasswiesen** und Auen, vor allem im **Norden und Osten** Deutschlands.
    - Frage: Wo lebt der Moorfrosch vor allem?
-   - ✔ in nassen Mooren im Norden und Osten · ✘ auf trockenen Bergkuppen · ✘ in Großstädten
+   - ✔ in nassen Mooren im Norden und Osten · ✘ auf trockenen, steinigen Kuppen hoher Berge · ✘ in Großstädten
 2. Sein Rufen hörst du, sobald es tagsüber etwa **10 bis 12 °C** hat, bei Sonne und auch nachts.
    - Frage: Ab wann ruft er?
    - ✔ ab milden Tagen um 10 °C · ✘ erst im Hochsommer · ✘ nur bei Frost
@@ -33,7 +33,7 @@ Quellen: DGHT-Broschüre „Moorfrosch“; NABU „Der Moorfrosch“.
    - ✔ spitzere Schnauze und kleiner · ✘ längerer Schwanz · ✘ rote Augen
 2. An der Hinterpfote hat er neben der ersten Zehe einen **großen, harten Höcker**. Fachleute nutzen ihn zur Bestimmung.
    - Frage: Welches Merkmal prüfen Fachleute an der Pfote?
-   - ✔ den Höcker an der Ferse · ✘ die Zahl der Krallen · ✘ die Saugnäpfe
+   - ✔ den Höcker an der Ferse · ✘ die genaue Zahl der Krallen an jedem Zeh · ✘ die Saugnäpfe
 3. Der **Springfrosch** hat **sehr lange Beine** und ein großes Trommelfell dicht am Auge.
    - Frage: Woran erkennst du den Springfrosch?
    - ✔ lange Beine und großes Ohrfeld am Auge · ✘ grüne Haut mit Warzen · ✘ gelber Bauch mit schwarzen Flecken
@@ -56,7 +56,7 @@ Quellen: NABU „Der Moorfrosch“; DGHT-Broschüre „Moorfrosch“.
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Bei **Mähwerken** mit Kreisel oder Trommel kommen viele Frösche um. Wer Nasswiesen pflegt, kann mit dem **Naturschutz** schonendes Mähen absprechen.
    - Frage: Was schont Frösche auf der Nasswiese?
-   - ✔ schonendes, abgesprochenes Mähen · ✘ öfter und tiefer mähen · ✘ die Wiese trockenlegen
+   - ✔ schonendes, abgesprochenes Mähen · ✘ öfter und tiefer mähen · ✘ die Wiese vorher mit Gräben trockenlegen
 2. Gräben, die das Land **entwässern**, lassen Laichgewässer früh **austrocknen**. Ihr Anstauen hilft.
    - Frage: Was hilft gegen austrocknende Laichplätze?
    - ✔ das Wasser im Gelände halten · ✘ neue Gräben ziehen · ✘ im Mai alles abpumpen
@@ -72,7 +72,7 @@ Quellen: DGHT-Broschüre „Moorfrosch“; NABU „Der Moorfrosch“.
    - ✔ leise gurrend und blubbernd · ✘ wie eine Sirene · ✘ wie ein Schwein
 2. Alte Vorstellung: **„Blaue Frösche sind Exoten aus den Tropen.“** Prüfen: Falsch. Es sind heimische Männchen im **Hochzeitskleid**.
    - Frage: Was bedeutet ein blauer Frosch im März?
-   - ✔ ein heimisches Männchen zur Laichzeit · ✘ ein ausgesetztes Tropentier · ✘ ein krankes Tier
+   - ✔ ein heimisches Männchen zur Laichzeit · ✘ ein aus dem Terrarium ausgesetztes Tropentier · ✘ ein krankes Tier
 3. Die Blaufärbung entsteht durch **Flüssigkeit unter der Haut**. Bei **warmem, sonnigem** Wetter leuchten sie kräftiger.
    - Frage: Wann sind die Männchen am blausten?
    - ✔ an warmen, sonnigen Tagen · ✘ an kalten Regentagen · ✘ nachts im Winter

@@ -23,7 +23,7 @@ Quellen: NABU „Die Gelbbauchunke“; natur-in-nrw „Gelbbauchunke“.
    - ✔ im Mai und Juni · ✘ im Januar · ✘ im Oktober
 3. Im Wasser treibt sie gern mit **ausgestreckten Beinen** an der Oberfläche.
    - Frage: Wie liegt sie oft im Wasser?
-   - ✔ flach treibend mit ausgestreckten Beinen · ✘ senkrecht wie ein Ast · ✘ eingegraben im Schlamm bis zum Hals
+   - ✔ flach treibend mit ausgestreckten Beinen · ✘ senkrecht und steif wie ein abgebrochener Ast im Teich · ✘ eingegraben im Schlamm bis zum Hals
 
 Quellen: waldwissen.net „Gelbbauchunken in Fahrspuren“; natur-in-nrw „Gelbbauchunke“; NABU „Die Gelbbauchunke“.
 
@@ -59,7 +59,7 @@ Quellen: waldwissen.net „Gelbbauchunken in Fahrspuren“; LUBW, Steckbrief Gel
    - ✔ solange Laich oder Kaulquappen drin sind · ✘ man schüttet sie sofort zu · ✘ man fährt mehrmals hindurch
 2. Wächst ein Tümpel **zu** oder wird er **beschattet**, verschwindet die Unke. Gelegentlich **ausbaggern und freischneiden** hilft, am besten mit dem Naturschutz abgesprochen.
    - Frage: Was hilft einem verlandenden Tümpel?
-   - ✔ ausräumen und wieder Sonne hineinlassen · ✘ dicht bepflanzen · ✘ Fische einsetzen
+   - ✔ ausräumen und wieder Sonne hineinlassen · ✘ rundherum dicht mit hohen Sträuchern bepflanzen · ✘ Fische einsetzen
 3. Du kannst auf feuchtem Grund **flache Mulden** anlegen, wenn der Besitzer und die Behörde einverstanden sind.
    - Frage: Wen fragst du vor einem neuen Tümpel?
    - ✔ Grundbesitzer und Naturschutzbehörde · ✘ niemanden · ✘ nur den Nachbarn
@@ -85,7 +85,7 @@ Quellen: natur-in-nrw „Gelbbauchunke“; Spektrum, Lexikon der Biologie „Unk
    - ✔ sie kann nach schlechten Jahren neu laichen · ✘ sie braucht nie Wasser · ✘ sie bekommt Junge auch ohne Partner
 2. **Junge Unken** wandern bis zu **4 km** und besiedeln neue Stellen. Eine **Kette kleiner Tümpel** hilft ihnen dabei.
    - Frage: Was hilft den Jungtieren beim Ausbreiten?
-   - ✔ mehrere Tümpel nahe beieinander · ✘ eine Mauer um jeden Tümpel · ✘ viel Asphalt
+   - ✔ mehrere Tümpel nahe beieinander · ✘ eine hohe Mauer rund um jeden einzelnen Tümpel · ✘ viel Asphalt
 3. In Deutschland ist sie **stark gefährdet**. Auch kleine Gruppen mit weniger als **20 Tieren** sind wertvoll.
    - Frage: Ist eine kleine Gruppe wichtig?
    - ✔ ja, jedes Vorkommen zählt · ✘ nein, erst ab 1000 Tieren · ✘ nur wenn man sie mitnimmt

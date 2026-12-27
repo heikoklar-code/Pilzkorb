@@ -4,7 +4,7 @@ Kategorie: Bäume · Bild im Spiel: `b_mehlbeere` · Baum mit weißfilziger Blat
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
 1. Die Blätter sind **eiförmig**, 6 bis 12 cm, oben dunkelgrün. Unten sind sie **weißfilzig**. Bläst der Wind, leuchtet der Baum silbrig.
    - Frage: Was fällt an den Blättern der Mehlbeere auf?
-   - ✔ die weiße, filzige Unterseite · ✘ lange rote Dornen · ✘ nadelförmige Spitzen
+   - ✔ die weiße, filzige Unterseite · ✘ lange rote Dornen an den Rändern der Blätter · ✘ nadelförmige Spitzen
 2. Die Früchte sind **etwa 1 cm** groß, **orange bis scharlachrot** und sitzen in Büscheln. Es sind kleine **Äpfelchen**.
    - Frage: Wie sehen die Früchte aus?
    - ✔ kleine orangerote Äpfelchen in Büscheln · ✘ blaue Beeren einzeln am Zweig · ✘ braune Nüsse in Hüllen
@@ -17,7 +17,7 @@ Quellen: SDW Faltblatt „Mehlbeere“; Staatsbetrieb Sachsenforst, „Baum des 
 ## Stufe 2 · Lehrling · Wo und wann
 1. Sie braucht **Licht** und mag **kalkhaltige**, durchlässige Böden. Du findest sie an **Waldrändern**, auf **Trockenrasen** und an **Geröllhängen**.
    - Frage: Wo suchst du die Mehlbeere?
-   - ✔ an sonnigen Rändern und Hängen auf Kalk · ✘ in nassen Schilfgürteln · ✘ im dunklen Fichtendickicht
+   - ✔ an sonnigen Rändern und Hängen auf Kalk · ✘ in nassen Schilfgürteln am Ufer großer Seen · ✘ im dunklen Fichtendickicht
 2. In den **Bayerischen Alpen** steigt sie bis etwa **1600 m**. In **Ostdeutschland** fehlt sie weitgehend.
    - Frage: Was weißt du über ihr Vorkommen?
    - ✔ sie wächst hoch ins Gebirge, fehlt aber im Osten · ✘ sie lebt nur an der Küste · ✘ sie wächst nur im Flachland
@@ -33,7 +33,7 @@ Quellen: SDW Faltblatt „Mehlbeere“; Staatsbetrieb Sachsenforst, „Baum des 
    - ✔ Mehlbeere ungeteilte, Vogelbeere gefiederte Blätter · ✘ nur an der Fruchtfarbe · ✘ gar nicht, sie sind gleich
 2. Junge Triebe und Blätter sind im Frühling **silbergrau filzig**, als wären sie mit Mehl bestäubt. Die Elsbeere ist dagegen unten **grün**.
    - Frage: Woran erkennst du sie schon im Frühling?
-   - ✔ an den silbrig behaarten Trieben · ✘ an glänzend roten Knospen · ✘ an gelben Blüten vor dem Laub
+   - ✔ an den silbrig behaarten Trieben · ✘ an glänzend roten, klebrigen Knospen am Zweig · ✘ an gelben Blüten vor dem Laub
 3. Die **Schwedische Mehlbeere** steht oft an Straßen. Sie ist eine **Kreuzung** und hat leicht **gelappte** Blätter.
    - Frage: Was ist die Schwedische Mehlbeere?
    - ✔ eine Kreuzung mit leicht gelappten Blättern · ✘ eine Birnensorte · ✘ der gleiche Baum ohne jeden Unterschied
@@ -49,7 +49,7 @@ Quellen: SDW Faltblatt „Mehlbeere“; LfU Bayern, Merkblatt „Mehlbeeren“.
    - ✔ sie wurzelt tief und erträgt Trockenheit · ✘ sie wächst nur auf nassen Wiesen · ✘ sie hat flache Wurzeln wie Fichten
 3. Mehlbeeren **kreuzen sich** mit verwandten Arten. In Bayern gibt es so **seltene eigene Mehlbeer-Arten**, die nur an wenigen Orten wachsen.
    - Frage: Warum sind manche Mehlbeer-Arten besonders kostbar?
-   - ✔ sie kommen nur an wenigen Orten vor · ✘ sie tragen goldene Früchte · ✘ sie wurden aus Amerika eingeführt
+   - ✔ sie kommen nur an wenigen Orten vor · ✘ sie tragen als einzige goldgelbe Früchte im Winter · ✘ sie wurden aus Amerika eingeführt
 
 Quellen: LWF Bayern, Wissen 88 (O. Schmidt) „Mehlbeere“; SDW Faltblatt „Mehlbeere“; LfU Bayern, Merkblatt „Mehlbeeren“.
 

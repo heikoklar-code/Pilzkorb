@@ -56,7 +56,7 @@ Quellen: waldwissen.net „Waldbauliche Überlegungen zum Speierling“; SDW Fal
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die Früchte werden mit der Reife **teigig**. Daraus macht man **Mus**, die Grundlage für Marmelade, Süßspeisen und Eis. Auch zu **Brand und Likör** werden sie verarbeitet.
    - Frage: Was macht man aus reifen Speierlingen?
-   - ✔ Mus, Marmelade oder Brand · ✘ Salatöl · ✘ Mehl für Brot
+   - ✔ Mus, Marmelade oder Brand · ✘ Salatöl · ✘ Mehl, das man zum Brotbacken nimmt
 2. Für haltbaren, klaren **Apfelwein** gibt man wenig Saft **unreifer** Speierlinge zum Apfelsaft: nur etwa **0,5 bis 2 %**.
    - Frage: Wie viel Speierlingssaft kommt in den Apfelwein?
    - ✔ nur etwa 0,5 bis 2 % · ✘ etwa die Hälfte · ✘ mindestens 30 %
@@ -69,7 +69,7 @@ Quellen: Pomologen-Verein, Artikel „Der Speierling“ (OGV Kronberg); SDW Falt
 ## Stufe 6 · Altmeister · Überliefertes
 1. **Karl der Große** schrieb um **792** in einer Gutsordnung vor, Speierlinge zu pflanzen. Auf den Höfen galt er als nützlicher Baum.
    - Frage: Was zeigt die alte Gutsordnung?
-   - ✔ der Speierling war als Obstbaum geschätzt · ✘ er war damals verboten · ✘ er kam erst im 20. Jahrhundert auf
+   - ✔ der Speierling war als Obstbaum geschätzt · ✘ er durfte nur in den Wäldern des Königs stehen · ✘ er kam erst im 20. Jahrhundert auf
 2. **Hildegard von Bingen** schrieb über den „Spirbaum“: Die Früchte könne man essen, **ohne Nutzen und ohne Schaden**. Rinde und Blätter taugten kaum als Arznei.
    - Frage: Was sagt Hildegard über die Früchte?
    - ✔ sie schaden nicht, nützen aber auch nicht besonders · ✘ sie sind tödlich giftig · ✘ sie heilen jede Krankheit

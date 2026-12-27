@@ -62,7 +62,7 @@ Quellen: LWF Bayern, „Beiträge zur Wildbirne“.
    - ✔ nur als Beimischung zu anderem Obst · ✘ als alleinigen Tafelsaft · ✘ gar nicht, der Most wird blau
 3. Ihr Holz ist **hart und fein**, schwerer als Buche. Man macht daraus **Möbel, Blockflöten** und **Messgeräte**. Beim Trocknen reißt es leicht.
    - Frage: Was musst du beim Trocknen des Birnenholzes bedenken?
-   - ✔ es reißt und verzieht sich leicht · ✘ es wird weich wie Balsa · ✘ es beginnt zu rosten
+   - ✔ es reißt und verzieht sich leicht · ✘ es wird weich wie Balsa · ✘ es bekommt an der Luft rostige Flecken wie Eisen
 
 Quellen: SDW „Die Wildbirne“; LWF Bayern, „Beiträge zur Wildbirne“.
 
@@ -72,7 +72,7 @@ Quellen: SDW „Die Wildbirne“; LWF Bayern, „Beiträge zur Wildbirne“.
    - ✔ der herbe Geschmack verliert sich · ✘ sie wird bitterer · ✘ sie bekommt Gift
 2. Aus dem Saft kochte man früher **Sirup als Zuckerersatz**. Daneben diente er als Hausmittel, mehr dazu in der **Heilkunde**.
    - Frage: Wozu diente der eingekochte Birnensaft?
-   - ✔ als Ersatz für Zucker · ✘ als Lampenöl · ✘ als Leim für Schuhe
+   - ✔ als Ersatz für Zucker · ✘ als Lampenöl · ✘ als zäher Leim, um Schuhsohlen zu kleben
 3. **Hildegard von Bingen** riet: Birnen **nicht roh im Übermaß** essen, lieber **gekocht**. Prüfen: Bei harten, herben Früchten ist das ein kluger Rat.
    - Frage: Wie sollte man Birnen nach Hildegard essen?
    - ✔ lieber gekocht als roh in Mengen · ✘ nur unreif vom Baum · ✘ gar nicht

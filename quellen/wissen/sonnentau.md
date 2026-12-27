@@ -36,7 +36,7 @@ Quellen: Bundesamt für Umwelt Schweiz (admin.ch), Artblatt Sonnentau; Apotheken
    - ✔ in nassen Senken im Moor · ✘ auf trockenen Mauern · ✘ in Gemüsebeeten
 3. Von weitem sehen die Rosetten wie **rötliche Flecken im Moos** aus. Schau nah hin, erst dann erkennst du die Tropfen.
    - Frage: Wie findest du ihn?
-   - ✔ genau auf rötliche Rosetten im Moos schauen · ✘ nach großen gelben Blüten suchen · ✘ am Geruch nach Aas
+   - ✔ genau auf rötliche Rosetten im Moos schauen · ✘ von weitem nach großen gelben Blüten über dem Moos suchen · ✘ am Geruch nach Aas
 
 Quellen: Spektrum, Lexikon der Biologie „Sonnentau“; InfoFlora „Drosera anglica“.
 
@@ -85,7 +85,7 @@ Quellen: Apotheken Umschau „Sonnentau“; Altmeyers „Sonnentau“.
    - ✔ das Moor wieder nass machen · ✘ Gräben ziehen · ✘ das Moor düngen
 2. Wo **Büsche** ins Moor wachsen, schneiden Naturschützer sie zurück. Bei solchen **Pflegeeinsätzen** kannst du mithelfen.
    - Frage: Wie kannst du selbst mit anpacken?
-   - ✔ beim Entbuschen im Moor mithelfen · ✘ Sträucher ins Moor pflanzen · ✘ Sonnentau düngen
+   - ✔ beim Entbuschen im Moor mithelfen · ✘ junge Sträucher und Bäume ins Moor pflanzen · ✘ Sonnentau düngen
 3. Sonnentau ist ein **Zeiger**: Wo viele wachsen, ist das Moor noch **mager und nass**.
    - Frage: Was zeigen viele Sonnentaupflanzen an?
    - ✔ ein noch gesundes, nährstoffarmes Moor · ✘ einen gedüngten Acker · ✘ trockenen Boden

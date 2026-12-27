@@ -43,7 +43,7 @@ Quellen: BfN, Merkblatt Triturus cristatus; NABU „Der Kammmolch“.
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Larven schwimmen gern **frei im Wasser**. Darum werden sie von **eingesetzten Fischen** besonders leicht gefressen.
    - Frage: Warum sind Fische für ihn so gefährlich?
-   - ✔ die Larven schwimmen offen im Wasser · ✘ Fische trinken den Teich leer · ✘ Fische fressen nur die Kämme
+   - ✔ die Larven schwimmen offen im Wasser · ✘ die Fische wühlen den Teich auf, bis er austrocknet · ✘ Fische fressen nur die Kämme
 2. Die meisten bleiben **einige hundert Meter** um den Teich, manche wandern **über 1000 m**. Teich und Umgebung gehören zusammen.
    - Frage: Was muss man neben dem Teich schützen?
    - ✔ auch die Landlebensräume ringsum · ✘ nur das Wasser selbst · ✘ gar nichts
@@ -82,7 +82,7 @@ Quellen: NABU „Der Kammmolch“; LfU Bayern, FFH-Arten Amphibien.
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Jeder hat **sein eigenes Bauchmuster**. Fachleute erkennen an **Fotos** einzelne Tiere wieder.
    - Frage: Wie kann man einzelne Molche wiedererkennen?
-   - ✔ am Fleckenmuster des Bauches · ✘ an der Schwanzfarbe allein · ✘ gar nicht
+   - ✔ am Fleckenmuster des Bauches · ✘ nur an der Länge und Farbe ihres Schwanzes · ✘ gar nicht
 2. Er steht in **Anhang II** der europäischen Naturschutz-Richtlinie. Deshalb werden für ihn eigene **Schutzgebiete** ausgewiesen.
    - Frage: Was folgt aus Anhang II?
    - ✔ es gibt Schutzgebiete für ihn · ✘ er darf gejagt werden · ✘ er gilt als häufig

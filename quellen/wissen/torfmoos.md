@@ -49,7 +49,7 @@ Quellen: Spektrum, Lexikon der Biologie „Torfmoose“; HLNUG, Steckbrief Torfm
    - ✔ etwa einen Millimeter im Jahr · ✘ einen Meter im Jahr · ✘ in einer Woche
 3. Im Torf steckt viel **Kohlenstoff**. Trockengelegte Moore geben ihn als **CO₂** wieder ab.
    - Frage: Was geschieht, wenn man ein Moor trockenlegt?
-   - ✔ der Torf setzt CO₂ frei · ✘ die Luft wird sauberer · ✘ der Torf wird zu Stein
+   - ✔ der Torf setzt CO₂ frei · ✘ der Boden filtert dann die Luft besser · ✘ der Torf wird zu Stein
 
 Quellen: Spektrum, Lexikon der Biologie „Torfmoose“; NABU „Moore“; NABU „Moose“.
 
