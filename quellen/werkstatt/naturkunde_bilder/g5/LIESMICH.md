@@ -3,7 +3,8 @@
 Noch nicht abgenommen, noch nicht im Spiel. Dateiname = nk_<art>_<stufe>.webp (360x360, durchsichtig).
 Fakten: quellen/wissen/<art>.md. Zeichen hinter Namen wie in ../LIESMICH.md.
 
-Noch fehlend (Bild war falsch, Neubestellung offen): speierling_5, mehlbeere_2, mehlbeere_4, wildbirne_5, wildbirne_6, moorfrosch_3, moorfrosch_5, moorfrosch_6, gelbbauchunke_2, sonnentau_6.
+Vollständig: 56 Bilder (10 davon aus Serie 408 neu). nk_moorfrosch_6 ist das vorhandene Bild img/motive/moorfrosch.webp
+(die gemalten rufenden Frösche hatten offenes Maul oder eine große Schallblase).
 
 ## Bildunterschriften
 - nk_speierling_1: Zweig mit gefiederten Blättern und reifen Speierlingen
@@ -52,3 +53,13 @@ Noch fehlend (Bild war falsch, Neubestellung offen): speierling_5, mehlbeere_2, 
 - nk_torfmoos_5: Balkonkasten mit torffreier Erde
 - nk_torfmoos_6: Getrocknetes Torfmoos, Kissen und Verband
 - nk_torfmoos_7: Kleiner Damm hält das Wasser im Moor
+- nk_speierling_5: Reife, weiche Speierlinge und Mus daraus
+- nk_mehlbeere_2: Blühende Mehlbeere an einem Kalkhang
+- nk_mehlbeere_4: Singdrossel mit einer Mehlbeere im Schnabel
+- nk_wildbirne_5: Nachgereifte Holzbirnen auf Stroh
+- nk_wildbirne_6: Holzbirnen zum Dörren am Kachelofen
+- nk_moorfrosch_3: Links: Moorfrosch (spitze Schnauze) · Rechts: Grasfrosch (stumpfe Schnauze)
+- nk_moorfrosch_5: Balkenmäher mit angehobenem Messerbalken, der Frosch bleibt heil
+- nk_moorfrosch_6: Blaues Männchen zur Laichzeit
+- nk_gelbbauchunke_2: Unke in einer nassen Fahrspur
+- nk_sonnentau_6: Rundblättriger Sonnentau im Topf mit Wasser
