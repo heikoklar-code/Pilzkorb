@@ -505,3 +505,7 @@ Auftrag batch_6b31dbfee1e8819095cfc70bef39ec07 (nicht noch einmal bestellen).
 ## Serie 411 und 412 (28.12.2026): Bastelstube Filzen, 27 kleine Bilder (Dateien fz_*) und 1 Raum (r_bastelstube, mittlere Qualität)
 Von Heiko am 28.12. freigegeben („1. ja“, 28 von 30 genannten Bildern, Rohwolle und Handkarden gibt es schon).
 Aufträge batch_6b32448b7e148190bf03cfd419ba6f3d (411) und batch_6b32448c3c988190a01b7d85dd9af14f (412) (nicht noch einmal bestellen). Ablage: Projektdateien bastelstube/bilder/
+
+## Serie 413 (28.12.2026): Bastelstube Filzen, 6 Bilder neu (fz_h1, h2, h5, k2, k4, s2)
+Von Heiko am 28.12. freigegeben („ja“, 6 Bilder, etwa 3 US-Cent).
+Auftrag batch_6b3246d3c76c81909885dd19d6ca02af (nicht noch einmal bestellen).
