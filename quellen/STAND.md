@@ -222,3 +222,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Paket R66 aus Commit d4cecc1 gegen R65 (46efa9d) gebaut: Heilkunde Stufe 7, Pilz-Zeichen, Lager-Erklärung, Obstwiese, Besucherzähler, beste Freunde, gute Nachbarn. Nächstes Paket gegen d4cecc1, sobald R66 läuft.
 - 28.12.: Freiwillige Einführung für neue Spieler eingebaut (nach R66, noch in keinem Paket). Anleitung beim Paket ergänzen.
 - 28.12.: Paket R67 aus Commit ed7268e gegen R66 (d4cecc1) gebaut: Einführung für neue Spieler. Nächstes Paket gegen ed7268e, sobald R67 läuft.
+- 28.12.: Textfenster in den gemalten Räumen: ohne Scrollen, kleinere Schrift (nach R67, noch in keinem Paket).
