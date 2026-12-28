@@ -1,6 +1,6 @@
 # Einführung für neue Spieler (Entwurf, 28.12.2026)
 
-Noch NICHT im Spiel. Erst Heikos Abnahme, dann baut der Einbau-Strang ein.
+Eingebaut am 28.12.2026 (von Heiko abgenommen).
 
 - Code: `einfuehrung.js` (am Ende des Skript-Blocks von `index.html` einfügen).
 - Start-Knopf: aus `if(!rlInfo()&&!beschInfo()&&st&&st.score>0)zgIntro()` wird
