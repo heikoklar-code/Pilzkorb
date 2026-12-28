@@ -245,15 +245,29 @@ small{display:block;font-size:13px;opacity:.75;margin-top:8px}
 .hMo{background:none;border:0;padding:0;font:inherit;color:inherit;pointer-events:none}.hMo span,#hNav,.hBr{display:none}
 @media(min-height:601px){
  .rnav{visibility:hidden}
- #hNav{display:flex;flex-wrap:wrap;flex:1 1 0;gap:6px}.hBr{display:block;flex-basis:100%;height:0}
- .hMo{pointer-events:auto;cursor:pointer;background:#c8642a;color:#fff;border:2px solid #fff3d6;border-radius:12px;padding:2px 11px;font:800 14px Grandstander,sans-serif}.hMo b{color:#fff}.hMo span{display:inline}
+ /* Obere Leiste: links der Titel, oben Orte und Knöpfe, darunter Monat und Werte in einem Band */
+ header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;padding:8px 14px;align-items:center}
+ header h1{grid-column:1;grid-row:1/3;font-size:clamp(26px,2.4vw,38px)}
+ #hNav{display:flex;flex-wrap:wrap;gap:6px;grid-column:2;grid-row:1}.hBr{display:none}
+ header .btns{grid-column:3;grid-row:1;justify-content:flex-end;align-items:center;gap:6px}
+ header .hud{grid-column:2/4;grid-row:2;align-items:center;gap:2px 18px;font-size:15px;background:rgba(0,0,0,.25);border-radius:12px;padding:3px 3px}
+ header .hud>span:last-of-type{margin-right:auto}
+ #hNav .rtab,header .sm,.hMo,.hErg{min-height:34px;height:34px;border-radius:10px;font:800 14px Grandstander,sans-serif}
+ #hNav .rtab{padding:0 12px}header .sm{padding:0 12px;border-width:2px}
+ .hMo{pointer-events:auto;cursor:pointer;background:#c8642a;color:#fff;border:2px solid #fff3d6;padding:0 12px}.hMo b{color:#fff}.hMo span{display:inline}
+ .hErg{height:30px;min-height:30px}.hMo{height:30px;min-height:30px}
+ .besH br{display:none}.besH br+*{margin-left:2px}header .besH{font-size:12px;margin-right:6px}
 }
+@media(min-height:800px) and (min-width:1600px){
+ header h1{font-size:46px}#hNav,header .btns{gap:8px}
+ header #hNav .rtab,header .btns .sm{height:42px;min-height:42px;font-size:17px;padding:0 18px;border-radius:12px}
+ header .hud{font-size:18px;gap:2px 30px;padding:4px}header .hud .hMo,header .hud .hErg{height:36px;min-height:36px;font-size:17px;padding:0 16px}header .btns .besH{font-size:15px}
+}
+@media(min-height:601px) and (max-width:1150px){#hNav .rtab{padding:0 8px;font-size:13px}.hErg span{display:none}header .hud{gap:2px 10px}}
 .besH{align-self:center;font:700 10px/1.05 Grandstander,sans-serif;color:var(--cream);text-align:right;white-space:nowrap}.besH b{color:var(--gold)}
 .hErg{pointer-events:auto;cursor:pointer;background:#fbf0da;color:#3a2410;border:2px solid #c8642a;border-radius:10px;padding:1px 9px;font:800 13px Grandstander,sans-serif}
 /* Große Bildschirme: Taler und Errungenschaften stehen oben in der Kopfzeile. Handy quer: Auf Hof und in den Räumen gibt es keine Kopfzeile, dort bleiben sie in der Leiste. */
 @media(min-height:601px),(orientation:portrait){.rnav .rtaler,.rnav [data-er]{display:none}}
-@media(min-height:601px) and (max-width:1500px){header{padding-left:12px;padding-right:12px;column-gap:8px}.hud{font-size:15px;column-gap:9px}header .btns{gap:6px}header .sm{font-size:14px;padding:0 10px}}
-@media(max-width:1150px){.hErg span{display:none}}
 @media(max-height:600px) and (orientation:landscape){.hErg{display:none}#ortNav .rtaler{display:none}.besH{font-size:9px;line-height:1.05;background:rgba(31,51,22,.78);border-radius:10px;padding:1px 5px;pointer-events:auto}}
 @media(max-height:600px) and (max-width:800px) and (orientation:landscape){header .hud{font-size:12px;gap:2px 6px;padding:3px 7px}header .btns{gap:4px}header .sm{padding:0 7px;font-size:12px}}
 .rtaler i{display:none;font-style:normal}@media (max-width:900px){.rtaler i{display:inline}}@media (max-width:800px){.rnav{gap:2px}.rnav{padding-left:2px;padding-right:2px}.rnav .rtab{padding:2px 2px;font-size:11px;border-width:1.5px}.rtaler{font-size:11px;padding:3px 3px;border-width:1.5px}}
@@ -1034,7 +1048,7 @@ const hDruck=sel=>{const n=hQuelle(),b=n&&n.querySelector(sel);if(!b)return;
 document.querySelector('header').addEventListener('click',e=>{const m=e.target.closest('.hMo'),b=e.target.closest('#hNav button');
   if(m){e.stopPropagation();hDruck('[data-monat]')}else if(b){e.stopPropagation();hDruck(b.dataset.raum?`[data-raum="${b.dataset.raum}"]`:`[data-ort="${b.dataset.ort}"]`)}});
 {let w=0;new MutationObserver(()=>{if(!w){w=1;requestAnimationFrame(()=>{w=0;hBau()})}}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['style','aria-pressed','hidden']})}
-const besZeig=()=>{if(!BES)return;const e=$('besH'),z=n=>n.toLocaleString('de-DE');e.innerHTML=`👥 Besucher<br>heute <b>${z(BES.heute)}</b><br>gesamt <b>${z(BES.gesamt)}</b>`;e.hidden=false};
+const besZeig=()=>{if(!BES)return;const e=$('besH'),z=n=>n.toLocaleString('de-DE');e.innerHTML=`👥 Besucher<br> heute <b>${z(BES.heute)}</b><br> · gesamt <b>${z(BES.gesamt)}</b>`;e.hidden=false};
 if(/(^|\.)wissenshof\.de$/.test(location.hostname))fetch('zaehler.php',{method:'POST',cache:'no-store'}).then(r=>r.json()).then(j=>{if(!(j.gesamt>0))return;BES=j;besZeig()}).catch(()=>{});
 const hud=()=>{$('sc').textContent=st.score;$('tl').textContent=st.taler||0;document.querySelectorAll('.rtaler b').forEach(x=>x.textContent=st.taler||0);{const ti=tIdx();if(st.title==null)st.title=ti;else if(ti>st.title){st.title=ti;const T2=TITLES[ti];setTimeout(()=>cele(S.me,T2.n,'Neuer Titel für deinen guten Ruf!',`Du hast ${T2.p} Punkte erreicht. Die Leute am Markt kennen dich jetzt: Deine Waren sind ${Math.round((T2.m-1)*100)} % mehr wert.${ti===2?' Du weißt jetzt so viel wie ein Kenner.':ti===3?' Du weißt jetzt so viel wie ein Experte.':''}${GESCH[ti]?` Deine Oma erzählt dir eine neue Geschichte: „${GESCH[ti].n}“. Du findest sie in der Guten Stube bei „Opa erzählt“.`:''}`),600)}}$('kb').textContent=st.basket.length;$('wp').textContent=st.know;$('mo').textContent=MON[mon()];wbNeu();
   if(st.map){const all=allSpots().filter(s=>isM(s.it)).length;$('ph').textContent=`${all-leftHere()} von ${all}`}};
@@ -2099,7 +2113,7 @@ let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
 const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
 const raumNav=()=>navHtml(hr,{id:1});
-const raumFit=()=>{const e=$('raumB');if(e)e.style.transform=`translate(-50%,-50%) scale(${Math.min($('hutC').clientWidth/844,$('hutC').clientHeight/390)})`};
+const raumFit=()=>{const e=$('raumB');if(!e)return;const w=$('hutC').clientWidth,h=$('hutC').clientHeight,m=Math.min(w/844,h/390);e.style.transform=`translate(-50%,-50%) scale(${h&&fastPasst(w/h)?w/844+','+h/390:m})`};
 // Gute Stube: vor dem Fenster dieselbe Jahreszeit wie im Spiel (stube.webp = Winter), von Mai bis September ist der Kamin kalt
 const raumBild=r=>{const j=r==='stube'&&['','','fruehling','fruehling','fruehling-kalt','sommer','sommer','sommer','herbst-kalt','herbst','herbst',''][mon()];return`img/raeume/${r}${j?'-'+j:''}.webp`};
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
@@ -5179,7 +5193,11 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
     teil('Wissen und Können',W)+teil('Hof und Nachbarn',F)+teil('Draußen in der Natur',D)+(heft?`<h3>📒 Nachbarschaftsheft</h3><p class="erWie">${heft}</p>`:'');
   $('erP').style.display='grid';$('erC').scrollTop=0};
 document.addEventListener('click',e=>{if(e.target.closest('[data-er]'))ziele();else if(e.target.closest('[data-erzu]'))$('erP').style.display='none'});
-const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon')};
+// Passt das Format fast, wird das Bild leicht angepasst, damit kein leerer Streifen bleibt
+const fastPasst=r=>r>1.9&&r<2.45;
+const hofFit=()=>{const p=$('hofP'),g=p.querySelector(':scope>svg');if(g&&p.clientHeight)g.setAttribute('preserveAspectRatio',fastPasst(p.clientWidth/p.clientHeight)?'none':'xMidYMid meet')};
+addEventListener('resize',hofFit);new ResizeObserver(hofFit).observe($('hofP'));
+const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon');hofFit()};
 // Schild zur Stelle unter Maus oder Finger zeigen
 const hofZeige=el=>{const h=$('hofP'),z=el&&el.closest&&el.closest('[data-hof]'),k=z&&z.dataset.hof;h.querySelectorAll('.hs').forEach(g=>g.classList.toggle('da',g.dataset.hof===k))};
 $('hofP').addEventListener('pointerover',e=>hofZeige(e.target));
