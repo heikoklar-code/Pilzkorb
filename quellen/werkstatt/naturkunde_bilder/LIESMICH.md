@@ -26,3 +26,21 @@ Von Heiko am 27.12.2026 abgenommen ("ansonsten passt es dann"). Noch nicht im Sp
 - nk_fliegenpilz_7: Links: Königsfliegenpilz · Rechts: Parasol
 - nk_knollenblaetterpilz_3: Links: Wiesenchampignon (rosa Lamellen) · Rechts: Grüner Knollenblätterpilz (weiße Lamellen)
 - nk_knollenblaetterpilz_6: Links: junger Knollenblätterpilz · Rechts: junger Bovist
+
+## Etappe 2 (Gallenröhrling, Raukopf, Semmelstoppelpilz, Krause Glucke, Parasol)
+Von Heiko am 28.12.2026 abgenommen ("1 passt"). Noch nicht im Spiel. 35 Bilder in `etappe2/nk_<art>_<stufe>.webp`, Zeichen und Einbau wie oben. Vorschau: `/mnt/project-files/naturkunde/Bilder_Etappe2_Pilze.pdf`. Die Röhren des Gallenröhrlings (Stufe 1 bis 6) sind nachgefärbt, nicht die Rohbilder aus Serie416 verwenden.
+
+Bildunterschriften:
+- nk_gallenroehrling_1: Links: jung, Röhren noch hell · Mitte und rechts: älter, Röhren altrosa
+- nk_gallenroehrling_4: Links: älter, Röhren altrosa · Rechts: jung, Röhren noch hell
+- nk_gallenroehrling_2: Links: Gallenröhrling · Rechts: Steinpilz
+- nk_gallenroehrling_3: Links: Steinpilz · Mitte: Gallenröhrling · Rechts: Maronenröhrling
+- nk_gallenroehrling_6: Links: Gallenröhrling · Rechts: Grüner Knollenblätterpilz
+- nk_raukopf_2: Ein Raukopf mitten zwischen Pfifferlingen
+- nk_raukopf_3: Links: Echter Pfifferling (Leisten) · Rechts: Raukopf (Lamellen)
+- nk_semmelstoppelpilz_3: Links: Semmelstoppelpilz (Stacheln) · Rechts: Pfifferling (Leisten)
+- nk_semmelstoppelpilz_6: Weißer Stoppelpilz (gefährdet, bleibt stehen)
+- nk_semmelstoppelpilz_7: Links: Semmelstoppelpilz · Rechts: Genabelter Stoppelpilz
+- nk_krause_glucke_3: Links: Krause Glucke · Rechts: Koralle (Ziegenbart)
+- nk_krause_glucke_6: Links: junge Glucke · Rechts: alte Glucke
+- nk_parasol_3: Links: Parasol · Rechts: Garten-Safranschirmling
