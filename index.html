@@ -5156,7 +5156,7 @@ const hofSvg=()=>{
   const zg=nbHand();
   if(zg.g>=HANDN)s+=schild('garten',72,262,'Mein Garten',true)+schild('gaertner',72,64,'Beim Gärtner',true);
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
-  const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="500" y="282" width="66" height="66"/>`+schild('freund',533,362,SURP[bf].n);
+  const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="786" y="112" width="34" height="34"/>`+schild('freund',803,160,SURP[bf].n);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
   s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
@@ -5288,7 +5288,7 @@ const PLAN={
     nutz:'Meisen brüten darin. Von April bis Juli bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Die Bretter nach Plan anzeichnen und sägen','Das Einflugloch bohren und vier kleine Löcher in den Boden','Boden und Seitenwände an die Rückwand schrauben','Vorderwand so befestigen, dass man sie öffnen kann','Das Dach aufschrauben','Im Herbst in 2 bis 3 m Höhe aufhängen, Loch nach Osten'],
     merk:['32 mm für die Kohlmeise, 26 bis 28 mm für die Blaumeise.','Keine Sitzstange: Sie hilft nur den Räubern.','Nach der Brutzeit das alte Nest herausnehmen.']},
-  futter:{g:'tier',n:'Futterhaus',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[199,222,54],pfahl:1,mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
+  futter:{g:'tier',n:'Futterhaus',img:'vogelhaus_futter',w:45,p:10,t:22,hof:[540,232,52],pfahl:1,mat:{bretter:2,schnur:1},wz:['Säge','Schrauben und Schraubendreher'],falsch:['Fettfarbe innen','Brotreste'],
     nutz:'Im Winter kommen Vögel. Von November bis Februar bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Die Futterschale bauen: ein Boden mit niedrigem Rand und kleinen Ablauflöchern','In jede Ecke der Schale einen Pfosten festschrauben','Die Pfosten oben mit Leisten verbinden und schräg abstützen','Die Sparren für das spitze Dach aufsetzen','Das Dach von unten nach oben mit Brettchen decken und die Firststange festbinden','Auf einen Stamm schrauben, sicher vor Katzen, und Körner einfüllen'],
     merk:['Das weite Dach hält das Futter trocken. Fülle lieber wenig und öfter nach.','Brot und Salziges gehören nicht ins Futterhaus.','Liegen kranke oder tote Vögel da, hört man mit dem Füttern auf und reinigt alles.']},

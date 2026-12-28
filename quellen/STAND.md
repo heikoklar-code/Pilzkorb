@@ -234,3 +234,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Trockenmauer vom Hof auf die Wiese, mit gemaltem Bild wk_mauer statt Zeichnung. Nach R69, noch in keinem Paket.
 - Paket R70 (28.12.) aus 89047a4 gegen 70f0a68 (R69 lief): Orte, Monatswechsel, Errungenschaften und Besucherzähler in der Kopfzeile, Haltbarmachen als eigener Dialog, Trockenmauer auf der Wiese, Anleitung angepasst. Nächstes Paket gegen 89047a4, sobald R70 läuft.
 - 28.12.: Obere Leiste neu (Titel über zwei Zeilen, Orte und Knöpfe oben, Monat und Werte als Band darunter; auf großen Bildschirmen größer). Hof und Räume: kein leerer Streifen mehr (hofFit/raumFit passen das Format leicht an). Nach R70, noch in keinem Paket.
+- 28.12.: Hof-Sofortkorrektur: Futterhaus neben den Kompost (hof [540,232,52]), Tierbesuch klein am Waldrand (786,112). Nach R70, noch in keinem Paket.
