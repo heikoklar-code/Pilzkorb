@@ -229,3 +229,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R68 (28.12.) aus 41da174 gegen ed7268e: Textfenster in der Stube, Meisenknödel-Halter am Schuppen, Bienenstand auf der Wiese, gefüttertes Tier geht nicht mehr verloren. Nächstes Paket gegen 41da174, sobald R68 läuft.
 - 28.12.: Parasol-Bild (img/motive/parasol.webp) hatte zwei Ringe, jetzt ein einzelner Ring (nach R68, noch in keinem Paket).
 - Paket R69 (28.12.) aus 70f0a68 gegen ed7268e (R67 lief noch): wie R68, dazu Parasol-Bild mit nur einem Ring. Ersetzt R68. Nächstes Paket gegen 70f0a68, sobald R69 läuft.
+- 28.12.: Große Bildschirme: Orte, Monatswechsel (in der Monatsanzeige), Errungenschaften und Besucherzähler oben in der Kopfzeile; Leiste im Bild unsichtbar. Handy quer wie bisher, ohne doppelte Taler. Nach R69, noch in keinem Paket. Beim Paket Anleitung ("oben neben den Talern") und Bilder prüfen.
