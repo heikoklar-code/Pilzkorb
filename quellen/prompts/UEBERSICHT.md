@@ -522,3 +522,7 @@ Auftrag batch_6b3295e1ca88819089970d9694b76161 (nicht noch einmal bestellen).
 ## Serie 416 (28.12.2026): Naturkunde Etappe 2, ein Bild je Stufe
 35 Bilder `nk_<art>_1..7` für gallenroehrling, raukopf, semmelstoppelpilz, krause_glucke, parasol. Von Heiko am 28.12. freigegeben („A“).
 Auftrag batch_6b32988ceeec819096b3f2e1a1b2cd73 (nicht noch einmal bestellen).
+
+## Serie 417 (28.12.2026): Bastelstube Filzen, fz_h2 Rand geändert (Vorlage: Serie 415)
+Prompt vorher gezeigt und von Heiko freigegeben („abschicken“, etwa 0,6 US-Cent).
+Auftrag batch_6b3298dc3f208190a21bd19025481500 (nicht noch einmal bestellen).
