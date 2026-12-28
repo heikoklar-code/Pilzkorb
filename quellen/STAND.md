@@ -219,3 +219,4 @@ Zuletzt geändert: 24.12.2026
 - 27.12.: Obstwiese Fassung 3 ins Spiel eingebaut (Hintergründe, ob_*-Bilder); noch in keinem Paket.
 - 28.12.: Besucherzähler oben in der Leiste (zaehler.php, Datenschutz-Text angepasst, in paket.sh aufgenommen); noch in keinem Paket. Anleitung beim Paket ergänzen.
 - 28.12.: Beste Freunde (Besuch, Erzählen) und Gute Nachbarn ab 15 Handschlägen eingebaut; noch in keinem Paket. Anleitung beim Paket ergänzen.
+- 28.12.: Paket R66 aus Commit d4cecc1 gegen R65 (46efa9d) gebaut: Heilkunde Stufe 7, Pilz-Zeichen, Lager-Erklärung, Obstwiese, Besucherzähler, beste Freunde, gute Nachbarn. Nächstes Paket gegen d4cecc1, sobald R66 läuft.
