@@ -218,3 +218,4 @@ Zuletzt geändert: 24.12.2026
 - 27.12.: Heilkunde Stufe 7 (Bonbons) ins Spiel eingebaut (quellen/buecher/bonbons.py); noch in keinem Paket.
 - 27.12.: Obstwiese Fassung 3 ins Spiel eingebaut (Hintergründe, ob_*-Bilder); noch in keinem Paket.
 - 28.12.: Besucherzähler oben in der Leiste (zaehler.php, Datenschutz-Text angepasst, in paket.sh aufgenommen); noch in keinem Paket. Anleitung beim Paket ergänzen.
+- 28.12.: Beste Freunde (Besuch, Erzählen) und Gute Nachbarn ab 15 Handschlägen eingebaut; noch in keinem Paket. Anleitung beim Paket ergänzen.

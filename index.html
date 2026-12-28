@@ -1503,7 +1503,7 @@ const gartenZeig=msg=>{if(nbHand().g<HANDN)return;pestNeu();const pi=pestOffen()
   gWahl=null;
   const beetHtml=B.map((b,i)=>{if(!b)return `<span class="beet leer">Beet ${i+1}<br>leer</span>`;const P=BEET[b.p],r=b.m+b.d-st.lvl;
     return r>0?`<span class="beet">${gBild(P)}<b>${P.n}</b>noch ${r} ${r===1?'Monat':'Monate'}</span>`:`<button class="beet reif" type="button" data-ernte="${i}">${gBild(P)}<b>${P.n}</b>ernten</button>`}).join('');
-  const tun=(pi>=0?`<button class="go" type="button" data-h="pest">${PEST[B[pi].pest.k][0]} ${PEST[B[pi].pest.k][1]} in Beet ${pi+1}</button>`:'')+(helfPlatz()?`<button class="go alt" type="button" data-h="zeig">🐦 Gartenhelfer</button>`:'')+(pf?gKnopf('pflege',`${PFLEGE[pf].ic} Im Beet ist etwas zu tun`):'')+(keimJetzt()?gKnopf('keim','🫙 Altes Saatgut prüfen'):'')+gKnopf('buch','📖 Gartenbuch',1);
+  const tun=(pi>=0&&gutNb('g')&&G.gn!==st.lvl?gKnopf('gut','🧑‍🌾 Der Gärtner vertreibt sie'):'')+(pi>=0?`<button class="go" type="button" data-h="pest">${PEST[B[pi].pest.k][0]} ${PEST[B[pi].pest.k][1]} in Beet ${pi+1}</button>`:'')+(helfPlatz()?`<button class="go alt" type="button" data-h="zeig">🐦 Gartenhelfer</button>`:'')+(pf?gKnopf('pflege',`${PFLEGE[pf].ic} Im Beet ist etwas zu tun`):'')+(keimJetzt()?gKnopf('keim','🫙 Altes Saatgut prüfen'):'')+gKnopf('buch','📖 Gartenbuch',1);
   zeig(`${gartenBeetBild()}<b>Dein Garten im ${MON[m]}.</b> Saatgut: ${st.saat} · Kompost: ${st.hum}${msg?`<br><i>${msg}</i>`:''}<div class="gBeete">${beetHtml}</div><div class="nbG">${tun}<button class="go${lehreBereit()?'':' alt'}" type="button" data-l="zeig">🎓 Lehre beim Gärtner</button><button class="go alt" type="button" data-owiese="1">🌳 Streuobstwiese</button></div>`+
     (frei<0?'<small>Alle Beete sind belegt.</small>':!geht.length?`<small>Im ${MON[m]} ruht der Garten. Säen kannst du wieder später im Jahr.</small>`:st.saat<1?'<small>Du hast kein Saatgut mehr. Der Gärtner bringt welches mit, wenn du ihm hilfst.</small>':`<small>Das kannst du jetzt säen oder pflanzen:</small><div class="nbG">${geht.map(k=>`<button class="go alt" type="button" data-saen="${k}">${BEET[k].ic} ${BEET[k].n}</button>`).join('')}</div>`),nbBild('🌱'),{btn:'Zurück',zu:()=>showHof(),bg:'garten_eigen'})};
 // Vögel als Gartenhelfer: nur sicher bekannte Stimmen. Ab 5 sicheren Stimmen einer, ab 10 zwei, ab 20 drei.
@@ -1578,7 +1578,7 @@ const gAntwort=j=>{if(!gFrage)return;const F=gFrage,[,ok]=F.o[j],richtig=F.o.fin
 const gBuch=()=>{const G=gart(),mk=['Jan','Feb','März','Apr','Mai','Juni','Juli','Aug','Sep','Okt','Nov','Dez'],Z={1:'wenig Hunger',2:'mittlerer Hunger',3:'großer Hunger'};
   zeig(`<b>Dein Gartenbuch</b><div class="gBuch">${Object.entries(BEET).map(([k,P])=>`<p><b>${P.ic} ${P.n}</b>${G.n[k]?` · ${G.n[k]}× geerntet`:''}<br><small>Säen oder pflanzen: ${Object.keys(P.saen).map(m=>mk[m]).join(', ')} · ${P.fam} · ${Z[P.z]}</small></p>`).join('')}</div>`,nbBild('🌱'),{btn:'Zurück',zu:()=>gartenZeig(),bg:'garten_eigen'})};
 $('fundP').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const [a,i,x]=b.dataset.g.split('-');
-  if(a==='pflege')gPflege();else if(a==='keim')gKeim();else if(a==='buch')gBuch();else if(a==='mark'&&gWahl){gMark=!gMark;beetWahl()}else if(a==='setz'&&gWahl)setzen(gWahl,+i,gWahl==='moehre'&&gMark);else if(a==='ernt')ernten(+i,x==='1')});
+  if(a==='gut')gutGarten();else if(a==='pflege')gPflege();else if(a==='keim')gKeim();else if(a==='buch')gBuch();else if(a==='mark'&&gWahl){gMark=!gMark;beetWahl()}else if(a==='setz'&&gWahl)setzen(gWahl,+i,gWahl==='moehre'&&gMark);else if(a==='ernt')ernten(+i,x==='1')});
 // ===== Garten Stufe 2: Lehre beim Gärtner (drei Lehrjahre) und Gemüse am Marktstand =====
 // Gemüse und Kräuter aus dem Garten: am Marktstand verkaufen (kein Kaufen), im Vorrat mit Bild
 [['feldsalat','Feldsalat','feldsalat',1],['spinat','Spinat','spinat',1],['radieschen','Radieschen','radieschen',1],['moehre','Möhren','z_moehren',1],['zwiebel','Zwiebeln','z_zwiebel',1],['kartoffel','Kartoffeln','z_kartoffeln',1],['petersilie','Petersilie','petersilie',1],['schnittlauch','Schnittlauch','schnittlauch',1],['dill','Dill','dill',1],['ringelblume','Ringelblumen','ringelblumenbeet',1],['erbse','Erbsen','erbsen',2],['bohne','Bohnen','stangenbohnen',2],['tomate','Tomaten','tomate_strauch',2],['gurke','Gurken','gurke_ranke',2],['kuerbis','Kürbis','kuerbis',4],['rotebete','Rote Bete','rote_bete',2]]
@@ -1682,7 +1682,7 @@ const stallZeig=msg=>{if(!stallOffen())return;const s=stallSt(),m=mon(),schafe=s
   const tier=(bild,titel,text,knopf)=>`<div class="stT"><img src="img/motive/${bild}.webp" alt=""><div><b>${titel}</b><small>${text}</small>${knopf}</div></div>`;
   const b=(a,t,alt)=>`<button class="go${alt?' alt':''}" type="button" data-stall="${a}">${t}</button>`;
   zeig(`<b>Der Stall im ${MON[m]}.</b>${msg?`<br><i>${msg}</i>`:''}<div class="stG">`+
-    tier('milchziege','Zwei Ziegen',milchZeit(m)?'Sie geben Milch.':'Ruhezeit vor den Zicklein, keine Milch.',s.z===st.lvl?'<span class="beet">Versorgt</span>':b('z','Versorgen'))+
+    tier('milchziege','Zwei Ziegen',milchZeit(m)?'Sie geben Milch.':'Ruhezeit vor den Zicklein, keine Milch.',s.z===st.lvl?'<span class="beet">Versorgt</span>':b('z','Versorgen')+(gutNb('b')&&s.gn!==st.lvl?b('gut','👩‍🌾 Die Bäuerin hilft',1):''))+
     (schafe?tier('schaf','Zwei Schafe',schurZeit(m)&&st.lvl-s.schur>=6?'Zeit für die Schur.':`Wolle: ${s.wolle}`,s.s===st.lvl?'<span class="beet">Versorgt</span>':b('s','Versorgen')):
       tier('schaf','Schafe',`Kommen nach ${STALL_ZAHL} Monaten Ziegenpflege (${s.n} von ${STALL_ZAHL}).`,''))+
     (s.n>=KANIN_AB?tier('kaninchen_haus','Zwei Kaninchen','Mist zum Düngen.',s.h===st.lvl?'<span class="beet">Versorgt</span>':b('h','Versorgen')):
@@ -1706,7 +1706,7 @@ const stallKaese=()=>{const s=stallSt();if(s.k===st.lvl||!(frisch().milch>0))ret
 const eierMenge=m=>m>=2&&m<=7?3+Math.floor(R()*2):1+Math.floor(R()*2);
 $('fundP').addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-stq]')))stallAntwort(+b.dataset.stq);
-  else if((b=t.closest('[data-stall]'))){const a=b.dataset.stall;if(a==='k')stallKaese();else if(a==='open')stallZeig();else stallVersorgen(a)}});
+  else if((b=t.closest('[data-stall]'))){const a=b.dataset.stall;if(a==='k')stallKaese();else if(a==='gut')gutStall();else if(a==='open')stallZeig();else stallVersorgen(a)}});
 // ===== Streuobstwiese: Obstbäume und Haselnuss (Werkstatt "obst", Fassung 2) =====
 // Zeit wie im Garten: ein Waldstück = ein Monat (st.lvl, mon()). Monate: 0 = Januar.
 const OBST_WARTE=9; // Monate vom Pflanzen bis zur ersten Ernte (gerafft, änderbar)
@@ -5074,6 +5074,28 @@ const imkNbAntwort=r=>{const n=nbSt();if(!n.imk||n.fertig)return;const S=imkSt()
     zeig(`🤝 <b>Handschlag!</b> Du kehrst den Schwarm in die Kiste und stellst ihn kühl. „Danke, ${ANR()}!“ Dafür bekommst du <b>2 Tütchen Saatgut</b>.`,imkBild('schwarmkiste',100),{btn:'Schön',zu:()=>showHof()});return}
   const F=frisch();if(!(F.honig>0))return;F.honig--;F.butter++;S.bl=st.lvl;nbHand().b++;n.fertig=true;save();hud();tune([523,659,784,1046]);
   zeig(`🤝 <b>Handschlag!</b> „So mag ich das, ${ANR()}. Honig gegen Butter.“ Du hast jetzt <b>Butter</b> zum Kochen.`,nbBild('🤝'),{btn:'Schön',zu:()=>showHof()})};
+// ===== Beste Freunde auf dem Hof und Gute Nachbarn (quellen/konzept/Freunde.md) =====
+const GUT_AB=15;                                   // so viele Handschläge: ein guter Nachbar
+const gutNb=w=>nbHand()[w]>=GUT_AB;
+const besteF=()=>Object.keys(SK).filter(k=>fl(k)>=2);
+// Zu Besuch kommt nur, wer in diesem Monat unterwegs ist: der gewählte Freund, sonst der nächste
+const besuchF=()=>{const L=besteF().filter(k=>tierZeit(k));return L.includes(st.besuch)?st.besuch:L[0]||null};
+const fBild=k=>(String(S[k]).match(/href="([^"]+)"/)||[])[1];
+// Erzählt wird aus der Naturkunde, zuerst das, was man dort noch nicht freigeschaltet hat
+const fWissen=k=>{const P=Object.keys(WB.poi).find(x=>WB.poi[x].k.includes(k));return P?WB.poi[P].s.flat():[]};
+const freundZeig=()=>{const k=besuchF();if(!k)return;const L=fWissen(k);let t=SURP[k].t;
+  if(L.length){st.erz=st.erz||{};const n=st.erz[k]||0;t=L[(wbOpenSt()*3+n)%L.length].t;st.erz[k]=n+1;save()}
+  const andere=besteF().filter(x=>x!==k&&tierZeit(x));
+  zeig(`<b>Dein bester Freund ist da: ${SURP[k].n}.</b><br>${SURP[k].n} erzählt dir von sich:<br>„${t}“`+
+    (andere.length?`<br><small>Wer soll dich besuchen?</small><div class="nbG">${andere.map(x=>`<button class="go alt" type="button" data-frw="${x}">${SURP[x].n}</button>`).join('')}</div>`:''),
+    `<div class="nbIc" aria-hidden="true"><img src="${fBild(k)}" alt=""></div>`,{btn:'Zurück',zu:()=>showHof()})};
+$('fundP').addEventListener('click',e=>{const b=e.target.closest('[data-frw]');if(b){st.besuch=b.dataset.frw;save();freundZeig()}});
+// Gute Nachbarn helfen einmal im Spielmonat
+const gutGarten=()=>{const i=pestOffen(),G=gart();if(i<0||!gutNb('g')||G.gn===st.lvl)return;const b=beete()[i],was=PEST[b.pest.k][1];G.gn=st.lvl;delete b.pest;save();tune([660,880]);
+  gartenZeig(`Dein guter Nachbar, der Gärtner, hat die ${was} aus Beet ${i+1} vertrieben.`)};
+const gutStall=()=>{const s=stallSt(),m=mon();if(!gutNb('b')||s.gn===st.lvl||s.z===st.lvl)return;s.gn=s.z=st.lvl;s.n++;s.mist++;st.wurm=(st.wurm||0)+1;
+  let t='Deine gute Nachbarin, die Bäuerin, hat die Ziegen versorgt. Der Monat zählt.';if(milchZeit(m)){frisch().milch+=2;t+=' Sie bringt dir <b>2 Kannen Milch</b>.'}
+  save();hud();tune([660,880]);stallZeig(t)};
 const hofSvg=()=>{
   // Schilder sind verdeckt, bis man mit der Maus oder dem Finger darüberfährt; ein roter Punkt heißt: hier ist etwas zu tun.
   // fest=true: an dieser Stelle zeigt das Bild nichts, darum bleibt das Schild sichtbar.
@@ -5088,6 +5110,7 @@ const hofSvg=()=>{
   if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="592" y="218" width="74" height="74"/>`+schild('imker',629,298,'🐝 Bienen');
   if(zg.g>=HANDN)s+=schild('garten',72,262,'Mein Garten',true)+schild('gaertner',72,64,'Beim Gärtner',true);
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
+  const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="500" y="282" width="66" height="66"/>`+schild('freund',533,362,SURP[bf].n);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
   s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
@@ -5116,6 +5139,8 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
     D.push(K('🐦 Vogelstimmen',n?`${n} ${n===1?'Stimme':'Stimmen'} sicher im Ohr${da.length?' · '+da[da.length-1][1]:''}`:'',nx?nx[1]:'',nx?`Dafür brauchst du ${nx[0]} sichere Stimmen. Eine Stimme ist sicher, wenn du den Vogel ${OHR}-mal nur am Gesang erkannt hast, also ohne „Vogel ansehen“ zu tippen.`:'',n,nx&&nx[0]))}
   {const T=Object.keys(SK),a=T.filter(k=>fl(k)>=1).length,b=T.filter(k=>fl(k)>=2).length;D.push(K('🦊 Tierfreunde',a?`${a} ${a===1?'Freund':'Freunde'}, davon ${b} ${b===1?'bester Freund':'beste Freunde'}`:'',b<T.length?'Ein neuer Freund':'',`Begegne einem Tier ${FR[0]}-mal, dann ist es dein Freund und hilft dir. Ab ${FR[1]}-mal ist es dein bester Freund.`))}
   D.push(K('🛡️ Naturschützer',natOn()?'Naturschützer':'',natOn()?'':'Naturschützer',`Lass ${NATN} geschützte Funde stehen.`,st.nat||0,NATN));
+  {const gn=['g','b'].filter(gutNb),h=Math.min(Math.max(H.g,H.b),GUT_AB);F.push(K('🤝 Gute Nachbarn',gn.map(w=>w==='g'?'Der Gärtner vertreibt einmal im Monat Schädlinge aus dem Beet.':'Die Bäuerin versorgt einmal im Monat die Ziegen.').join(' '),gn.length<2?'Ein guter Nachbar hilft dir von selbst':'',`${GUT_AB} Handschläge mit demselben Nachbarn.`,gn.length<1?h:Math.min(H[gn[0]==='g'?'b':'g'],GUT_AB),GUT_AB));
+   const bf=besteF();F.push(K('🐾 Besuch auf dem Hof',bf.length?`Beste Freunde: ${bf.map(k=>SURP[k].n).join(', ')}. Tippe den Besuch auf dem Hof an, dann erzählt er.`:'',bf.length?'':'Ein bester Freund besucht dich',`Werde mit einem Tier beste Freunde (${FR[1]} Freundschafts-Punkte).`))}
   const heft=['g','b'].map(w=>KNIFF[w].slice(0,kniffe()[w]).map(t=>`${NB[w].ic} ${t}`).join('<br>')).filter(Boolean).join('<br>');
   const teil=(t,L)=>`<h3>${t}</h3><div class="erG">${L.join('')}</div>`;
   $('erC').innerHTML=`<div class="erKopf"><h2>🏆 Errungenschaften</h2><span>${st.score} Punkte · ${st.know} Wissen · ${st.taler||0} Taler</span><button class="go alt" type="button" data-erzu="1">Schließen</button></div>${lv?`<div class="erAbz">${BADGE.slice(0,lv).map((x,i)=>`<figure><img src="img/motive/${x}.webp" alt=""><figcaption>${wbN(i)}</figcaption></figure>`).join('')}</div>`:''}`+
@@ -5130,7 +5155,7 @@ $('hofP').addEventListener('pointerleave',()=>hofZeige(null));
 $('hofP').addEventListener('touchmove',e=>{const t=e.touches[0];hofZeige(document.elementFromPoint(t.clientX,t.clientY))},{passive:true});
 $('hofP').addEventListener('touchend',()=>setTimeout(()=>hofZeige(null),900),{passive:true});
 const hofNeu=()=>{const h=$('hofP');if(h.style.display==='block')h.innerHTML=navHtml('hof')+hofSvg()};
-const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig()};
+const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig();else if(k==='freund')freundZeig()};
 const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
   st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;st.hum=Math.min(6,(st.hum||0)+1);save();hofNeu();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde: <b>+1 Schaufel Kompost</b> für deine Beete.`,S.wurm)};

@@ -1,6 +1,6 @@
 # Tierfreunde und gute Nachbarn (beschlossen 28.12.2026)
 
-Stand: beschlossen, noch nicht gebaut. Keine neuen Bilder nötig (Tierbilder sind da).
+Stand: Besuch, Erzählen und Gute Nachbarn sind eingebaut (28.12.2026). „Serie retten“ fehlt noch (kommt mit der Serie). Keine neuen Bilder nötig.
 
 ## Heute (Stand d1cbb19)
 - 23 Tiere. Freund ab 6, bester Freund ab 20 Freundschafts-Punkten (gefüttert zählt eine Begegnung 3).
