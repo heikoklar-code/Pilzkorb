@@ -14,4 +14,4 @@ Filzen, Spinnen, Färben, Weben, Häkeln, Stricken. Wolle von den Schafen (`stal
 
 **Etappen:** 1. Filzen, 2. sechs Baupläne, 3. Spinnen/Färben, 4. Weben/Häkeln/Stricken, 5. Rest.
 
-Offen: Heikos Entscheidung zu Umfang, Start und Raum.
+Entschieden (Heiko, 28.12.): Filzen zuerst, eigener gemalter Raum, alle Baupläne. Ausarbeitung Filzen: Bastelstube_Filzen.md.
