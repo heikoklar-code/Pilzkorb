@@ -509,3 +509,7 @@ Aufträge batch_6b32448b7e148190bf03cfd419ba6f3d (411) und batch_6b32448c3c98819
 ## Serie 413 (28.12.2026): Bastelstube Filzen, 6 Bilder neu (fz_h1, h2, h5, k2, k4, s2)
 Von Heiko am 28.12. freigegeben („ja“, 6 Bilder, etwa 3 US-Cent).
 Auftrag batch_6b3246d3c76c81909885dd19d6ca02af (nicht noch einmal bestellen).
+
+## Serie 414 (28.12.2026): Bastelstube Filzen, 2 Bilder neu (fz_h1, fz_h2)
+Von Heiko am 28.12. freigegeben („bitte korrekte Bilder bestellen“, 2 Bilder, etwa 1 US-Cent).
+Auftrag batch_6b324b3e55f881908cf95c373508934b (nicht noch einmal bestellen).
