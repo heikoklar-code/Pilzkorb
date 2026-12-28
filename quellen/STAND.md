@@ -225,3 +225,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Textfenster in den gemalten Räumen: ohne Scrollen, kleinere Schrift (nach R67, noch in keinem Paket).
 - 28.12.: Meisenknödel-Halter hängt am Tor zur Wiese mit dem gemalten Bild wk_knoedel (nach R67, noch in keinem Paket).
 - 28.12.: Opas Bienenstand samt Bienen-Bauten vom Hof auf die Wiese verlegt (nach R67, noch in keinem Paket). Beim Paket Anleitung und Plakat (Nr. 12 auf dem Hofbild) anpassen.
+- 28.12.: Fehler behoben: Gefüttertes Tier ging verloren, wenn man nach dem Monatswechsel erst auf die Wiese ging oder es im Monat nicht fand. Jetzt wartet es, bis man es trifft (noch in keinem Paket).

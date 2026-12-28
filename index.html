@@ -853,7 +853,7 @@ const genMap=()=>{useMap(mon());
   if(st.ort!=='wiese'&&(poiOk('trueffel')||st.stage>=5)&&R()<(fl('dachs')>=2?1:fl('dachs')?.8:.55))put('trueffel',HAB.trueffel.p);
   const rareOk=k=>(k!=='wildkatze'&&k!=='luchs'||R()<.3)&&(k!=='kreuzotter'||R()<.5)&&tierZeit(k)&&ortOk(k)&&!SURP[k].nacht&&(!SURP[k].rar||R()<SURP[k].rar);const PK=poiK(),unseen=Object.keys(SURP).filter(k=>!st.book[k]&&k!=='gold'&&PK.has(k)&&rareOk(k)),pool=shuffle(Object.keys(SURP).filter(k=>k!=='gold'&&PK.has(k)&&rareOk(k)));
   const surp=shuffle(unseen).slice(0,fl('fuchs')>=2?2:1);while(surp.length<4+(st.essen&&bon('augen')&&st.essen.s>=3?1:0)+fl('fuchs')+(fl('hirsch')?1:0)&&pool.length){const k=pool.pop();if(!surp.includes(k))surp.push(k)}
-  const da=(st.lure||[]).filter(k=>tierZeit(k)&&ortOk(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=da;st.lure=(st.lure||[]).filter(k=>!da.includes(k));
+  const da=(st.lure||[]).filter(k=>tierZeit(k)&&ortOk(k));da.forEach(k=>{if(!surp.includes(k))surp.unshift(k)});st.lured=[...new Set([...(st.lured||[]),...da])];st.lure=(st.lure||[]).filter(k=>!da.includes(k));
   if(R()<.2+st.lvl*.03+(fl('kaefer')?.15:0))surp.push('gold');
   if(!surp.includes('kiste')&&(fl('marder')>=2||fl('marder')&&R()<.5))surp.push('kiste');
   if(!wi&&PK.has('salamander')&&[2,3,4,8,9].includes(mon())&&!surp.includes('salamander')&&R()<.5)surp.push('salamander');
@@ -3122,7 +3122,9 @@ const erzBookHtml=()=>{const e=erzSt(),A=erzAll();
   return `<div class="erzList"><b>Erzählungen deiner Oma</b> · ${e.n} von ${A.length} Kapiteln gelesen<br>${ERZ.map((g,gi)=>{const r=A.filter((x,i)=>x.gi===gi&&i<e.n).length;return `<div>${g.n}: ${r?g.kap.slice(0,r).map((c,ci)=>`<button class="go alt" type="button" data-erzb="${gi}.${ci}">${ci+1}. ${c.t}</button>`).join(''):'<small>noch nicht erzählt</small>'}</div>`}).join('')}<small>Jedes Mal, wenn du in einem neuen Monat nach Hause zu deiner Oma kommst, erzählt sie dir ein neues Kapitel.</small></div>`};
 const openHut=()=>{lastRes=check();htab=null;hr='stube';rzu={};wqQ=null;vqQ=null;if(lastRes.length)tune([523,659,784,1046]);renderHut();$('hutP').style.display='grid';$('hutClose').focus({preventScroll:true})};
 const newDem=()=>{st.dem={};[...Object.keys(REC),...Object.keys(SP)].forEach(k=>{st.dem[k]=+(0.8+R()*.55).toFixed(2)})};
-const nextArea=()=>{const before=sea();st.lvl++;st.maps={};genMap();newDem();drawMap();tune([523,659,784]);
+const nextArea=()=>{const before=sea();st.lvl++;st.maps={};
+  // Gefüttertes Tier noch nicht getroffen: Es wartet weiter, das Futter geht nicht verloren
+  st.lure=[...new Set([...(st.lure||[]),...(st.lured||[])])];st.lured=[];genMap();newDem();drawMap();tune([523,659,784]);
   if(fl('hirsch')>=2)st.score+=3;
   let gard='';if(own('garten')){const g=growingH(sea()).filter(k=>!SP[k].prot);if(g.length){const k=rnd(g);st.vorrat[k]=(st.vorrat[k]||0)+1;gard=` Im Kräutergarten ist <b>${SP[k].n}</b> gewachsen.`}}
   const se=sea(),names=growing(se).map(k=>SP[k].n).join(', ');
