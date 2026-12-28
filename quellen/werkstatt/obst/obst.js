@@ -38,7 +38,7 @@ const OKRANK={
   t:['Die befallenen Spitzen bis ins gesunde Holz abschneiden','Kräftig mit Stickstoff düngen','Alles dranlassen']},
  spitzen:{n:'Spitzendürre (Monilia)',b:['kirsche','sauerkirsche'],m:[3,4,5],z:'Nach der Blüte vertrocknen ganze Zweigspitzen, die braunen Blüten bleiben hängen.',
   t:['Kranke Triebe bis ins gesunde Holz zurückschneiden','Die trockenen Spitzen bis zum nächsten Jahr lassen','Mehr gießen, sie haben nur Durst']},
- faeule:{n:'Fruchtfäule (Monilia)',b:['apfel','birne','zwetschge','kirsche','sauerkirsche'],m:[5,6,7,8],z:'Früchte faulen braun, mit hellen Pusteln in Ringen.',
+ faeule:{n:'Fruchtfäule (Monilia)',b:['apfel','birne','zwetschge','kirsche','sauerkirsche'],m:[5,6,7,8],z:'Früchte faulen braun, mit hellen Pusteln, oft in Ringen.',
   t:['Faule und eingetrocknete Früchte absammeln, nicht kompostieren','Die eingetrockneten Früchte am Baum lassen','Die faulen Stellen mit einkochen']},
  krebs:{n:'Obstbaumkrebs',b:['apfel','birne'],m:[2,3,4,8],z:'Am Ast ist eine eingesunkene, offene Wunde mit wulstigem Rand.',
   t:['Bis ins gesunde Holz herausschneiden und das Werkzeug säubern','Die Wunde mit feuchter Erde zustopfen','Bei Regen ein bisschen daran ritzen']},
