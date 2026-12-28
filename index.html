@@ -5243,7 +5243,7 @@ const PLAN={
     nutz:'Im Winter kommen Vögel. Von November bis Februar bringt dir das Zuschauen jeden Monat 2 Wissen.',
     s:['Die Futterschale bauen: ein Boden mit niedrigem Rand und kleinen Ablauflöchern','In jede Ecke der Schale einen Pfosten festschrauben','Die Pfosten oben mit Leisten verbinden und schräg abstützen','Die Sparren für das spitze Dach aufsetzen','Das Dach von unten nach oben mit Brettchen decken und die Firststange festbinden','Auf einen Stamm schrauben, sicher vor Katzen, und Körner einfüllen'],
     merk:['Das weite Dach hält das Futter trocken. Fülle lieber wenig und öfter nach.','Brot und Salziges gehören nicht ins Futterhaus.','Liegen kranke oder tote Vögel da, hört man mit dem Füttern auf und reinigt alles.']},
-  knoedel:{g:'tier',n:'Meisenknödel-Halter',ob:1,w:25,p:6,t:12,hof:[78,152,28],mat:{bretter:1,draht:1,schnur:1},wz:['Säge','Handbohrer','Zange'],falsch:['Plastiknetz','Leim'],
+  knoedel:{g:'tier',n:'Meisenknödel-Halter',ob:1,w:25,p:6,t:12,hof:[14,151,28],mat:{bretter:1,draht:1,schnur:1},wz:['Säge','Handbohrer','Zange'],falsch:['Plastiknetz','Leim'],
     nutz:'Im Winter turnen die Meisen an deinem Hof.',
     s:['Ein Brett als Dach zusägen und in der Mitte durchbohren','Am Ende der Schnur eine Öse knoten','Die Schnur von unten durch eine Scheibe und das Dach ziehen','Den Draht um ein Rohr zur Spirale wickeln','Unten eng zudrehen und oben eine Öse biegen','Knödel ohne Netz einsetzen und die Spirale einhängen'],
     merk:['Knödel nie im Netz: Die Vögel verheddern sich mit den Füßen.','Hoch und frei hängen, damit keine Katze herankommt.','Näher als 1 m oder weiter als 3 m vom Fenster.']},
@@ -5291,7 +5291,7 @@ const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in 
 const ortText=p=>ORT[p.ort||'hof'];
 const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof)return'';const [x,y,w]=p.hof;
   // Meisenknödel-Halter: hängt am Pfosten beim Tor zur Wiese
-  if(!p.img&&k==='knoedel')return `<g class="hz" data-hof="werk"><rect x="${x-10}" y="${y-8}" width="48" height="48" fill="transparent"/><path d="M${x+33} ${y+38} V${y+3} Q${x+33} ${y} ${x+30} ${y} L${x+w/2-1} ${y+.5}" fill="none" stroke="#4a321c" stroke-width="2.6" stroke-linecap="round"/><path d="M${x+33} ${y+10} L${x+26} ${y+.5}" stroke="#4a321c" stroke-width="1.8"/><image href="img/motive/wk_knoedel.webp" x="${x}" y="${y}" width="${w}" height="${w}"/></g>`;
+  if(!p.img&&k==='knoedel')return `<g class="hz" data-hof="werk"><rect x="${x-10}" y="${y-8}" width="48" height="48" fill="transparent"/><path d="M${x+34} ${y+40} V${y+3} Q${x+34} ${y} ${x+31} ${y} L${x+w/2-1} ${y+.5}" fill="none" stroke="#4a321c" stroke-width="2.6" stroke-linecap="round"/><path d="M${x+34} ${y+10} L${x+27} ${y+.5}" stroke="#4a321c" stroke-width="1.8"/><image href="img/motive/wk_knoedel.webp" x="${x}" y="${y}" width="${w}" height="${w}"/></g>`;
   const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
   // Futterhaus: auf einen Stamm gesetzt, gut von der Stube aus zu sehen
   return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><image href="img/motive/futterstamm.webp" x="${x+w/2-24}" y="${y+w-10}" width="48" height="48"/>`+b:b}).join('');
