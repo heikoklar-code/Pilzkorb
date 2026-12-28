@@ -227,4 +227,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Opas Bienenstand samt Bienen-Bauten vom Hof auf die Wiese verlegt (nach R67, noch in keinem Paket). Beim Paket Anleitung und Plakat (Nr. 12 auf dem Hofbild) anpassen.
 - 28.12.: Fehler behoben: Gefüttertes Tier ging verloren, wenn man nach dem Monatswechsel erst auf die Wiese ging oder es im Monat nicht fand. Jetzt wartet es, bis man es trifft (noch in keinem Paket).
 - Paket R68 (28.12.) aus 41da174 gegen ed7268e: Textfenster in der Stube, Meisenknödel-Halter am Schuppen, Bienenstand auf der Wiese, gefüttertes Tier geht nicht mehr verloren. Nächstes Paket gegen 41da174, sobald R68 läuft.
-- 28.12.: Parasol-Bild (img/motive/parasol.webp) hatte zwei Ringe, jetzt ein dicker Ring mit doppeltem Rand (nach R68, noch in keinem Paket).
+- 28.12.: Parasol-Bild (img/motive/parasol.webp) hatte zwei Ringe, jetzt ein einzelner Ring (nach R68, noch in keinem Paket).
