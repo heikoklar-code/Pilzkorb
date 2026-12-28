@@ -497,3 +497,7 @@ Auftrag batch_6b3117c001b081909d46a29af8019d42 (nicht noch einmal bestellen).
 ## Serie 409 (27.12.2026): Obstwiese, 24 kleine Bilder (Dateien ob_*)
 Von Heiko am 27.12. freigegeben („Beides ja“, 24 Bilder, rund 10 US-Cent).
 Auftrag batch_6b3164c4b0f88190b1cb963dac5e81e6 (nicht noch einmal bestellen).
+
+## Serie 410 (28.12.2026): Obstwiese, ob_k_faeule und ob_k_fliege neu
+Von Heiko am 28.12. freigegeben („Neu“, 2 Bilder, unter 1 US-Cent).
+Auftrag batch_6b31dbfee1e8819095cfc70bef39ec07 (nicht noch einmal bestellen).
