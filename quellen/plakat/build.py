@@ -86,7 +86,7 @@ node(1390, 500, 380, 150, 'nb_baeuerin', 'Die Bäuerin klopft', 'Küche offen', 
 node(1390, 668, 380, 150, 'ziege_weiss', f'{pin(9)} Stall und Butter', '5× Bäuerin', 'Zwei Ziegen: Milch von März bis November, Frischkäse. Butter schütteln.')
 node(1390, 836, 380, 150, 'schaf', 'Schafe', '3 Ziegen-Monate', 'Schur von April bis Juni. Ab 6 Ziegen-Monaten auch zwei Kaninchen.')
 
-node(1390, 1006, 380, 136, 'opa_imker', f'{pin(12)} Opas Bienen', 'eigener Garten', '7 Stufen, 15 Handgriffe, eigenes Volk: Honig und Wachs.')
+node(1390, 1006, 380, 136, 'opa_imker', f'{pin(12)} Opas Bienen', 'eigener Garten', 'Auf der Wiese. 7 Stufen, 15 Handgriffe, eigenes Volk: Honig und Wachs.')
 
 # Pfeile Zusammenhänge
 arrow('M225 652 L225 662', '#2f6d8a')
@@ -114,8 +114,8 @@ def at(n, gx, gy):
     ox = (844 * s - hw) / 2
     gx = max(24, min(820, gx))
     a(f'<b class="pin big" style="left:{hx+gx*s-ox-20}px;top:{hy+gy*s-20}px">{n}</b>')
-at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300); at(12, 629, 246)
-a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald.</div>')
+at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300)
+a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald, 12 (Bienen) auf der Wiese.</div>')
 
 node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst.', 'start')
 node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Marktstand', '', f'Verkaufen und einkaufen. Besserer Ruf = mehr {TA}', 'start')
