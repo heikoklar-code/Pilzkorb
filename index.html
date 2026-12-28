@@ -933,7 +933,7 @@ const drawMap=()=>{useMap();size();const a=area(),se=sea(),M=st.map;
   s+=cyMap(M);
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
   if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${kannAngeln()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
-  s+=werkWiese()+bienenWiese();
+  s+=mauerWiese()+werkWiese()+bienenWiese();
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
   $('map').innerHTML=s;navZeig();hud()};
@@ -3396,7 +3396,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-28r69';$('verTxt').textContent='Version R'+VER.split('r')[1]+' vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);// R = Nummer des ZIP-Pakets
+const VER='2026-12-28r70';$('verTxt').textContent='Version R'+VER.split('r')[1]+' vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);// R = Nummer des ZIP-Pakets
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
@@ -5320,12 +5320,13 @@ const BAU={anz:{img:'wk_anz',n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein
 // Wo die Bauten stehen: auf dem Hof, auf der Wiese, im Garten oder in der Vorratskammer
 const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
 const ortText=p=>ORT[p.ort||'hof'];
-const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof||k.startsWith('bi_'))return'';const [x,y,w]=p.hof;
+const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof||k==='mauer'||k.startsWith('bi_'))return'';const [x,y,w]=p.hof;
   // Meisenknödel-Halter: hängt neben dem Tor zur Wiese unter dem Schuppendach
   if(!p.img&&k==='knoedel')return `<g class="hz" data-hof="werk"><rect x="${x-10}" y="${y-6}" width="48" height="44" fill="transparent"/><path d="M${x+w/2} ${y-6} V${y+1}" stroke="#4a321c" stroke-width="1"/><image href="img/motive/wk_knoedel.webp" x="${x}" y="${y}" width="${w}" height="${w}"/></g>`;
   const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
   // Futterhaus: auf einen Stamm gesetzt, gut von der Stube aus zu sehen
   return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><image href="img/motive/futterstamm.webp" x="${x+w/2-24}" y="${y+w-10}" width="48" height="48"/>`+b:b}).join('');
+const mauerWiese=()=>st.ort==='wiese'&&st.hofbau&&st.hofbau.mauer?`<g pointer-events="none" transform="translate(${X({x:1000/MW,y:690/MH})} ${Y({x:1000/MW,y:690/MH})}) scale(${MK})"><ellipse cy="52" rx="86" ry="12" fill="#000" opacity=".25"/><image href="img/motive/wk_mauer.webp" x="-95" y="-112" width="190" height="190"/>${hwM('mauer')?'<text x="60" y="-52" font-size="30" fill="#ffd54a" stroke="#6b4a10" stroke-width="4" paint-order="stroke">★</text>':''}</g>`:'';
 const werkWiese=()=>st.ort==='wiese'&&st.hofbau&&st.hofbau.igel?`<g pointer-events="none" transform="translate(${X({x:1150/MW,y:900/MH})} ${Y({x:1150/MW,y:900/MH})}) scale(${MK})"><ellipse cy="38" rx="62" ry="13" fill="#000" opacity=".25"/><image href="img/motive/totholz_haufen.webp" x="-75" y="-90" width="150" height="150"/></g>`:'';
 // Opas Bienenstand steht auf der Wiese, mit den selbst gebauten Sachen daneben (Kartenpunkte 1536x1024)
 const IMKORT={x:470,y:850},BIENORT={bi_traenke:[-135,30],bi_beute:[95,0],bi_korb:[175,45]};
@@ -5438,7 +5439,7 @@ const HWBILD={
   schnur:()=>`<ellipse cx="40" cy="44" rx="26" ry="22" fill="#b7a46a" stroke="#5a3a1e" stroke-width="2"/>`+[-14,-6,2,10].map(d=>`<path d="M16 ${44+d} Q40 ${30+d} 64 ${46+d}" fill="none" stroke="#7d6a34" stroke-width="2"/>`).join('')+`<path d="M62 56 q10 10 4 18" fill="none" stroke="#7d6a34" stroke-width="3"/>`,
   loeffel:()=>zP('M46 10 Q66 10 66 28 Q66 40 52 40 L22 72 L14 64 L44 34 Q32 18 46 10 Z','#d8b47a',2)+`<ellipse cx="51" cy="24" rx="9" ry="10" fill="#a9743f"/>`,
   knoedel:()=>zL(40,2,40,20,'#8a6a3a',2.5)+zR(16,18,48,8,'#a9743f')+zL(40,26,40,32,'#8a6a3a',2.5)+[40,54,68].map(y=>`<circle cx="40" cy="${y-2}" r="7.5" fill="#d9b56b" stroke="#5a3a1e" stroke-width="1.2"/>`).join('')+[33,40,47,54,61,68,75].map(y=>`<ellipse cx="40" cy="${y}" rx="11" ry="3.2" fill="none" stroke="#5d6368" stroke-width="1.6"/>`).join(''),
-  mauer:()=>[[6,56,24],[32,56,20],[54,56,20],[10,40,20],[32,40,26],[60,40,12],[16,24,22],[40,24,20]].map(([x,y,w],i)=>zR(x,y,w,15,i%2?'#a8a296':'#bdb7a8',5)).join('')};
+  mauer:()=>`<image href="img/motive/wk_mauer.webp" width="80" height="80"/>`};
 Object.assign(ZEICH,{
   knoedel:()=>zT(88,42,'von vorn','middle',11)+zT(258,42,'Dach von oben','middle',11)+
     zL(88,50,88,74,'#8a6a3a',3)+zR(48,74,80,11,'#a9743f')+zL(88,85,88,98,'#8a6a3a',3)+[118,146,174].map(y=>zC(88,y,13,'#d9b56b')).join('')+[100,116,132,148,164,180,194].map(y=>`<ellipse cx="88" cy="${y}" rx="20" ry="5" fill="none" stroke="#5d6368" stroke-width="2"/>`).join('')+
@@ -5515,8 +5516,7 @@ const hwStube=()=>{const r=$('raumB');if(!r||hr!=='stube'||!hwAnzahl())return;
 $('hutC').addEventListener('click',e=>{if(!e.target.closest('[data-hwstube]'))return;st.werk=st.werk||{};wk={wand:1,von:'stube'};$('werkP').style.display='grid';werkZeig();$('werkC').scrollTop=0});
 
 // Auf dem Hof: goldene Sterne an den Meisterstücken, die Mauer und der Markt
-const hwMauerHof=()=>{if(!(st.hofbau&&st.hofbau.mauer))return'';const [x,y,w]=PLAN.mauer.hof;return `<svg class="hz" data-hof="werk" x="${x}" y="${y}" width="${w}" height="${w}" viewBox="0 0 80 80" overflow="visible">${HWBILD.mauer()}</svg>`};
-const werkHof=()=>hwMauerHof()+werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&!k.startsWith('bi_')&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
+const werkHof=()=>werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&k!=='mauer'&&!k.startsWith('bi_')&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
     return `<text pointer-events="none" x="${x+w-4}" y="${y+14}" font-size="18" fill="#ffd54a" stroke="#6b4a10" stroke-width="3" paint-order="stroke">★</text>`}).join('')+
   (hwMarktOffen()?'<g class="hz" data-hof="hwm" transform="translate(560 190)" tabindex="0" role="button" aria-label="Handwerkermarkt"><rect x="-88" y="-14" width="176" height="28" rx="14" fill="#ffe08a" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">❗ Handwerkermarkt</text></g>':'');
 $('hofP').addEventListener('click',e=>{if(e.target.closest('[data-hof="hwm"]'))hwMarkt()});

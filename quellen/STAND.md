@@ -231,3 +231,5 @@ Zuletzt geändert: 24.12.2026
 - Paket R69 (28.12.) aus 70f0a68 gegen ed7268e (R67 lief noch): wie R68, dazu Parasol-Bild mit nur einem Ring. Ersetzt R68. Nächstes Paket gegen 70f0a68, sobald R69 läuft.
 - 28.12.: Große Bildschirme: Orte, Monatswechsel (in der Monatsanzeige), Errungenschaften und Besucherzähler oben in der Kopfzeile; Leiste im Bild unsichtbar. Handy quer wie bisher, ohne doppelte Taler. Nach R69, noch in keinem Paket. Beim Paket Anleitung ("oben neben den Talern") und Bilder prüfen.
 - 28.12.: Vorratskammer: "Haltbar machen" ist ein eigener Dialog (htab haltbar), "Vorrat" zeigt nur den Bestand; laufende Arbeit steht allein da, Sauerkraut mit Abbrechen. Nach R69, noch in keinem Paket.
+- 28.12.: Trockenmauer vom Hof auf die Wiese, mit gemaltem Bild wk_mauer statt Zeichnung. Nach R69, noch in keinem Paket.
+- Paket R70 (28.12.) aus 89047a4 gegen 70f0a68 (R69 lief): Orte, Monatswechsel, Errungenschaften und Besucherzähler in der Kopfzeile, Haltbarmachen als eigener Dialog, Trockenmauer auf der Wiese, Anleitung angepasst. Nächstes Paket gegen 89047a4, sobald R70 läuft.

@@ -527,3 +527,8 @@ Auftrag batch_6b32988ceeec819096b3f2e1a1b2cd73 (nicht noch einmal bestellen).
 Prompt vorher gezeigt und von Heiko freigegeben („abschicken“, etwa 0,6 US-Cent).
 Auftrag batch_6b3298dc3f208190a21bd19025481500 (nicht noch einmal bestellen).
 Alle Filz-Bilder fertig: die gültigen 28 liegen in den Projektdateien bastelstube/bilder/fertig/ (ersetzt die älteren Fassungen aus 411, 413 und 414).
+
+
+## Serie 418 (28.12.2026): Naturkunde Etappe 3, ein Bild je Stufe
+35 Bilder `nk_<art>_1..7` für baerlauch, brennnessel, sauerklee, waldmeister, loewenzahn. Von Heiko am 28.12. freigegeben („2 ja“).
+Auftrag batch_6b329edac99881909dc1740a7a1aac2f (nicht noch einmal bestellen).
