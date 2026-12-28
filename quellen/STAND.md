@@ -224,3 +224,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Paket R67 aus Commit ed7268e gegen R66 (d4cecc1) gebaut: Einführung für neue Spieler. Nächstes Paket gegen ed7268e, sobald R67 läuft.
 - 28.12.: Textfenster in den gemalten Räumen: ohne Scrollen, kleinere Schrift (nach R67, noch in keinem Paket).
 - 28.12.: Meisenknödel-Halter hängt am Tor zur Wiese mit dem gemalten Bild wk_knoedel (nach R67, noch in keinem Paket).
+- 28.12.: Opas Bienenstand samt Bienen-Bauten vom Hof auf die Wiese verlegt (nach R67, noch in keinem Paket). Beim Paket Anleitung und Plakat (Nr. 12 auf dem Hofbild) anpassen.

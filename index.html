@@ -920,7 +920,7 @@ const drawMap=()=>{useMap();size();const a=area(),se=sea(),M=st.map;
   s+=cyMap(M);
   if(M.stein&&!M.stein.used)s+=`<g class="pl" data-stein="1" tabindex="0" role="button" aria-label="Morscher Ast"><g transform="translate(${X(M.stein)} ${Y(M.stein)}) scale(${MK})"><g class="fe"><circle r="27" fill="#fbf1dc" stroke="#7a4a1e" stroke-width="5"/><rect x="-19" y="-7" width="38" height="14" rx="7" fill="#8a5a2e"/><ellipse cx="17" cy="0" rx="5" ry="7" fill="#c9a06a"/><circle cx="-6" cy="-1" r="2" fill="#5a3a1e"/><path d="M-12 10 q4 5 8 0" stroke="#5a3a1e" stroke-width="2" fill="none"/></g></g></g>`;
   if(ANGEL&&M.angel)s+=`<g class="pl" data-angel="1" tabindex="0" role="button" aria-label="Angelstelle" opacity="${kannAngeln()?1:.6}"><g transform="translate(${X(M.angel)} ${Y(M.angel)}) scale(${MK})"><g transform="translate(0 44)"><rect x="-50" y="-15" width="100" height="30" rx="15" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="3"/><text y="7" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="19" fill="#2f6d8a">Angeln</text></g><g class="fe"><circle r="28" fill="#fbf1dc" stroke="#2f6d8a" stroke-width="5"/><path d="M-15 0 q13 -13 26 0 q-13 13 -26 0z" fill="#2f6d8a"/><path d="M10 0 l10 -8 v16z" fill="#2f6d8a"/><circle cx="-7" cy="-2" r="2.4" fill="#fbf1dc"/></g></g></g>`;
-  s+=werkWiese();
+  s+=werkWiese()+bienenWiese();
   // Figur
   s+=`<g id="fig" transform="translate(${X(st.pos)} ${Y(st.pos)}) scale(${MK})"><ellipse cy="4" rx="26" ry="8" fill="#000" opacity=".3"/><g transform="translate(-38 -96)">${S.me.replace('<svg viewBox="-5 0 76 100">','<svg width="76" height="100" viewBox="-5 0 76 100" overflow="visible">')}</g></g>`;
   $('map').innerHTML=s;navZeig();hud()};
@@ -951,11 +951,12 @@ $('map').addEventListener('click',e=>{if(dragged){dragged=false;return}if(walkT)
   if(g.dataset&&g.dataset.kt!=null){openKT(+g.dataset.kt);return}
   if(g.dataset&&g.dataset.stein){walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);return}
   if(g.dataset&&g.dataset.cy){cyGo(g.dataset.cy);return}
+  if(g.dataset&&g.dataset.bienen){zuBienen();return}
   if(g.dataset&&g.dataset.hut){if(st.ort==='wiese')showHof();else walk({x:HUT.x+.03,y:HUT.y+.02},openHut)}
   else if(g.dataset&&g.dataset.p!=null)goPlace(+g.dataset.p);
   else if(g.pt)walk(g.pt)});
 $('map').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('.pl');if(!g)return;e.preventDefault();
-  if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.cy)cyGo(g.dataset.cy);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut){if(st.ort==='wiese')showHof();else walk({x:HUT.x+.03,y:HUT.y+.02},openHut)}else goPlace(+g.dataset.p)});
+  if(g.dataset.bienen)zuBienen();else if(g.dataset.kt!=null)openKT(+g.dataset.kt);else if(g.dataset.cy)cyGo(g.dataset.cy);else if(g.dataset.stein)walk({x:st.map.stein.x,y:st.map.stein.y+.012},openStein);else if(g.dataset.bird!=null)openBird(+g.dataset.bird);else if(g.dataset.angel)walk({x:st.map.angel.x,y:st.map.angel.y+.012},openAngel);else if(g.dataset.hut){if(st.ort==='wiese')showHof();else walk({x:HUT.x+.03,y:HUT.y+.02},openHut)}else goPlace(+g.dataset.p)});
 
 // ---------- Nahansicht ----------
 const SCN={0:'herbst',1:'winter',2:'fruehling',3:'sommer'};
@@ -5108,7 +5109,6 @@ const hofSvg=()=>{
   s+=fl('wiese',0,110,120,175)+fl('wald',750,45,94,150)+fl('stube',380,134,58,88)+fl('kueche',294,139,52,42)+fl('vorrat',478,192,82,46)+fl('kraeuter',122,135,120,90)+fl('werk',608,142,136,80)+fl('markt',698,162,146,185)+fl('huehner',36,272,182,70)+fl('kompost',270,270,236,112)+(ok('gast')?fl('gast',505,142,42,34):'');
   s+=werkHof();
   const zg=nbHand();
-  if(imkOffen())s+=`<image class="hz" data-hof="imker" href="img/motive/ort_bienenhaus.webp" x="592" y="218" width="74" height="74"/>`+schild('imker',629,298,'🐝 Bienen');
   if(zg.g>=HANDN)s+=schild('garten',72,262,'Mein Garten',true)+schild('gaertner',72,64,'Beim Gärtner',true);
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
   const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="500" y="282" width="66" height="66"/>`+schild('freund',533,362,SURP[bf].n);
@@ -5132,7 +5132,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
   else{const n=stallSt().n,z=n<STALL_ZAHL?[STALL_ZAHL,'Schafe']:n<KANIN_AB?[KANIN_AB,'Kaninchen']:null;
     F.push(K('🐐 Bäuerin und Stall',n>=KANIN_AB?'Ziegen, Schafe und Kaninchen':n>=STALL_ZAHL?'Ziegen und Schafe':'Ziegen und Butter',z?z[1]:'',z?`Versorge die Ziegen in ${z[0]} Monaten.`:'',n,z&&z[0]))}
   {const N=Object.keys(IMK).length;let i=0;if(G)while(i<N&&imkFertig(i))i++;
-    F.push(K('🐝 Opas Bienen',i?`Stufe ${i} gelernt`:'',i<N?(G?`Stufe ${i+1}${i===2?', danach dein eigenes Volk':''}`:'Opas Bienenstand'):'',G?'Lerne am Bienenstand auf dem Hof.':'Öffnet sich mit deinem eigenen Garten.',G?i:0,G?N:0))}
+    F.push(K('🐝 Opas Bienen',i?`Stufe ${i} gelernt`:'',i<N?(G?`Stufe ${i+1}${i===2?', danach dein eigenes Volk':''}`:'Opas Bienenstand'):'',G?'Lerne am Bienenstand auf der Wiese.':'Öffnet sich mit deinem eigenen Garten.',G?i:0,G?N:0))}
   {const P=Object.keys(PLAN),n=P.filter(k=>(st.hofbau||{})[k]).length;F.push(K('🪚 Opas Werkbank',n?`${n} ${n===1?'Bauwerk':'Bauwerke'} gebaut`:'',n<P.length?'Das nächste Bauwerk':'','Erwirb mit Wissen einen Bauplan, sammle das Material und baue.',n,P.length))}
   {const n=hwAnzahl();F.push(K('✨ Meisterstücke',n?`${n} Meisterstück${n===1?'':'e'}`:'',n<5?'Handwerkermarkt im Herbst':'','Baue ein Stück mindestens dreimal. Gelingt es dabei ohne Fehler, ist es ein Meisterstück. Du brauchst 5.',n,5))}
   {const vg=Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length;D.push(K('🔭 Fernglas',vg>=FERN?'Du findest Tiere mit dem Fernglas':'',vg>=FERN?'':'Fernglas',`Erkenne ${FERN} Vögel, am Gesang oder am Bild. Tippe im Wald auf die Noten ♪.`,vg,FERN))}
@@ -5289,13 +5289,20 @@ const BAU={anz:{img:'wk_anz',n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein
 // Wo die Bauten stehen: auf dem Hof, auf der Wiese, im Garten oder in der Vorratskammer
 const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
 const ortText=p=>ORT[p.ort||'hof'];
-const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof)return'';const [x,y,w]=p.hof;
+const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof||k.startsWith('bi_'))return'';const [x,y,w]=p.hof;
   // Meisenknödel-Halter: hängt neben dem Tor zur Wiese unter dem Schuppendach
   if(!p.img&&k==='knoedel')return `<g class="hz" data-hof="werk"><rect x="${x-10}" y="${y-6}" width="48" height="44" fill="transparent"/><path d="M${x+w/2} ${y-6} V${y+1}" stroke="#4a321c" stroke-width="1"/><image href="img/motive/wk_knoedel.webp" x="${x}" y="${y}" width="${w}" height="${w}"/></g>`;
   const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
   // Futterhaus: auf einen Stamm gesetzt, gut von der Stube aus zu sehen
   return p.pfahl?`<ellipse cx="${x+w/2}" cy="${y+w+34}" rx="17" ry="4" fill="#000" opacity=".3"/><image href="img/motive/futterstamm.webp" x="${x+w/2-24}" y="${y+w-10}" width="48" height="48"/>`+b:b}).join('');
 const werkWiese=()=>st.ort==='wiese'&&st.hofbau&&st.hofbau.igel?`<g pointer-events="none" transform="translate(${X({x:1150/MW,y:900/MH})} ${Y({x:1150/MW,y:900/MH})}) scale(${MK})"><ellipse cy="38" rx="62" ry="13" fill="#000" opacity=".25"/><image href="img/motive/totholz_haufen.webp" x="-75" y="-90" width="150" height="150"/></g>`:'';
+// Opas Bienenstand steht auf der Wiese, mit den selbst gebauten Sachen daneben (Kartenpunkte 1536x1024)
+const IMKORT={x:470,y:850},BIENORT={bi_traenke:[-135,30],bi_beute:[95,0],bi_korb:[175,45]};
+const bienenWiese=()=>{if(st.ort!=='wiese'||!imkOffen())return'';const B=st.hofbau||{};
+  return `<g class="pl" data-bienen="1" tabindex="0" role="button" aria-label="Opas Bienenstand" transform="translate(${IMKORT.x} ${IMKORT.y}) scale(${MK})"><ellipse cy="52" rx="66" ry="13" fill="#000" opacity=".25"/><image href="img/motive/ort_bienenhaus.webp" x="-72" y="-82" width="144" height="144"/>`+
+    Object.entries(BIENORT).filter(([k])=>B[k]&&PLAN[k]&&PLAN[k].img).map(([k,[x,y]])=>`<image href="img/motive/${PLAN[k].img}.webp" x="${x-32}" y="${y-18}" width="64" height="64"/>`+((st.meister||{})[k]?`<text x="${x+24}" y="${y-8}" font-size="26" fill="#ffd54a" stroke="#6b4a10" stroke-width="4" paint-order="stroke">★</text>`:'')).join('')+
+    `<g transform="translate(0 78)"><rect x="-56" y="-15" width="112" height="30" rx="15" fill="#fbf1dc" stroke="#8a5a32" stroke-width="3"/><text y="6" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="18" fill="#3a2410">🐝 Bienen</text></g></g>`};
+const zuBienen=()=>walk({x:IMKORT.x/MW,y:(IMKORT.y+80)/MH},imkZeig);
 const gartenBeetBild=()=>st.hofbau&&st.hofbau.beet?`<img src="img/motive/fruehbeet.webp" alt="Dein Frühbeet" style="float:right;width:72px;height:72px;object-fit:contain">`:'';
 // Vorratskammer: was die Bauten beim Sauerkraut bringen
 const topfMax=()=>st.hofbau&&st.hofbau.regal?(hwM('regal')?4:3):2;
@@ -5478,7 +5485,7 @@ $('hutC').addEventListener('click',e=>{if(!e.target.closest('[data-hwstube]'))re
 
 // Auf dem Hof: goldene Sterne an den Meisterstücken, die Mauer und der Markt
 const hwMauerHof=()=>{if(!(st.hofbau&&st.hofbau.mauer))return'';const [x,y,w]=PLAN.mauer.hof;return `<svg class="hz" data-hof="werk" x="${x}" y="${y}" width="${w}" height="${w}" viewBox="0 0 80 80" overflow="visible">${HWBILD.mauer()}</svg>`};
-const werkHof=()=>hwMauerHof()+werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
+const werkHof=()=>hwMauerHof()+werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&!k.startsWith('bi_')&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
     return `<text pointer-events="none" x="${x+w-4}" y="${y+14}" font-size="18" fill="#ffd54a" stroke="#6b4a10" stroke-width="3" paint-order="stroke">★</text>`}).join('')+
   (hwMarktOffen()?'<g class="hz" data-hof="hwm" transform="translate(560 190)" tabindex="0" role="button" aria-label="Handwerkermarkt"><rect x="-88" y="-14" width="176" height="28" rx="14" fill="#ffe08a" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">❗ Handwerkermarkt</text></g>':'');
 $('hofP').addEventListener('click',e=>{if(e.target.closest('[data-hof="hwm"]'))hwMarkt()});
