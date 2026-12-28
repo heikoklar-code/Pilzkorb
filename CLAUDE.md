@@ -43,7 +43,7 @@
 
 ## Datenschutz und Impressum
 - Impressum und Datenschutz: Seite im Spiel (Knopf „§ Impressum und Datenschutz“ im Fundbuch). Angaben stehen in der Konstante `IMP` in `index.html` (Name und Anschrift sind eingetragen).
-- Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine Zählprogramme, keine Werbung, keine externen Dienste.
+- Das Spiel lädt nichts von fremden Anbietern (Schrift liegt in `fonts/`). So soll es bleiben: keine fremden Zählprogramme, keine Werbung, keine externen Dienste. Eigener Aufrufzähler `zaehler.php` (Wunsch 28.12.2026): zählt nur auf wissenshof.de, speichert nur Zahlen im Ordner `zaehler/` (nie löschen oder überschreiben), keine IP, nichts auf dem Gerät.
 - Einsendungen: Pflicht-Häkchen „Wissen dauerhaft im Spiel und in Büchern zum Spiel verwenden“; freiwillig „Name nennen“ und „Aufnahme im Original abspielen“. Jede Einsendung bekommt eine Nummer (W0001 …). Die Liste mit Nummer, Name und E-Mail führt nur der Nutzer privat, nie auf GitHub. Bei Widerruf werden Name und Original-Aufnahme entfernt, das Wissen bleibt.
 - Original-Aufnahmen kommen NIE ins GitHub-Lager, sondern nur in einen Ordner `wissen/` beim Webhoster.
 - Künftig nur mit der anonymen GitHub-Adresse speichern (nicht mit der privaten E-Mail).

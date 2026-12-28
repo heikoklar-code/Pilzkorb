@@ -217,3 +217,4 @@ Zuletzt geändert: 24.12.2026
 - Paket R65 (27.12.): gebaut aus Commit 46efa9d gegen R64 (dd86918; auf wissenshof.de lief R64). Nächstes Paket gegen diesen Commit, sobald R65 läuft.
 - 27.12.: Heilkunde Stufe 7 (Bonbons) ins Spiel eingebaut (quellen/buecher/bonbons.py); noch in keinem Paket.
 - 27.12.: Obstwiese Fassung 3 ins Spiel eingebaut (Hintergründe, ob_*-Bilder); noch in keinem Paket.
+- 28.12.: Besucherzähler oben in der Leiste (zaehler.php, Datenschutz-Text angepasst, in paket.sh aufgenommen); noch in keinem Paket. Anleitung beim Paket ergänzen.
