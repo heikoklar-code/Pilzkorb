@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Plakat "Der Wissenshof auf einen Blick". Aufruf: python3 build.py SPIELORDNER ZIEL.html
-# Bilder und Schrift kommen aus dem Spielordner. Zahlen: Stand wissenshof, 26.12.2026.
+# Bilder und Schrift kommen aus dem Spielordner. Zahlen: Stand wissenshof, 28.12.2026.
 import sys, pathlib
 
 GAME = pathlib.Path(sys.argv[1]).resolve().as_uri()
@@ -74,15 +74,15 @@ node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und 
 # Spalte B: Küche und Heilkunde
 node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Stufen, je 12 Gerichte. <b>10 öffnen die nächste.</b> Übung: schönere Teller.')
 node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20. Wünsche passen zum Monat.')
-node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 6 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben und Tinkturen, Säfte. 10 öffnen die nächste.')
+node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 7 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben, Säfte, Bonbons. 10 öffnen die nächste.')
 node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorratskammer', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
 
 # Spalte C: Nachbarn
-node(950, 500, 380, 150, 'nb_gaertner', 'Der Gärtner klopft', 'Küche offen', f'Gib ihm, was er braucht: {HS} und Saatgut.')
+node(950, 500, 380, 150, 'nb_gaertner', 'Der Gärtner klopft', 'Küche offen', f'Gib ihm, was er braucht: {HS} und Saatgut. Ab 15: guter Nachbar.')
 node(950, 668, 380, 150, 'garten', f'{pin(8)} Eigener Garten', '5× Gärtner', f'18 Gemüse und Kräuter, 4 Beete. Säen, pflegen, ernten. {PU} {WI}')
 node(950, 836, 380, 150, 'obstpresse', 'Streuobstwiese', 'eigener Garten', 'Obstbäume und Haselnuss. Pflanzen im Herbst oder Frühjahr, Ernte nach 9 Monaten.')
 node(950, 1006, 380, 136, 'kartoffelsuppe', 'Frische Zutaten', '', f'Vom Hof und aus dem Garten: beim Kochen 3 {PU} je Sorte extra.', 'soft')
-node(1390, 500, 380, 150, 'nb_baeuerin', 'Die Bäuerin klopft', 'Küche offen', f'Hilf ihr: {HS}, Milch und Eier.')
+node(1390, 500, 380, 150, 'nb_baeuerin', 'Die Bäuerin klopft', 'Küche offen', f'Hilf ihr: {HS}, Milch und Eier. Ab 15: gute Nachbarin.')
 node(1390, 668, 380, 150, 'ziege_weiss', f'{pin(9)} Stall und Butter', '5× Bäuerin', 'Zwei Ziegen: Milch von März bis November, Frischkäse. Butter schütteln.')
 node(1390, 836, 380, 150, 'schaf', 'Schafe', '3 Ziegen-Monate', 'Schur von April bis Juni. Ab 6 Ziegen-Monaten auch zwei Kaninchen.')
 
@@ -155,7 +155,7 @@ for n, s in ti:
     grp.setdefault(s, []).append(n)
 namen = {'0': 'ab Start', '1': 'nach Stufe 1', '2': 'nach Stufe 2', '4': 'nach Stufe 4', '5': 'nach Stufe 5'}
 panel(40, 620, '23 Tierfreundschaften',
-      '<p>Begegnen = 1 Punkt, Futter auslegen = 3. Ab 6 Freunde, ab 20 beste Freunde, jedes Mal mit neuer Hilfe.</p>'
+      '<p>Begegnen = 1 Punkt, Futter auslegen = 3. Ab 6 Freunde, ab 20 beste Freunde, jedes Mal mit neuer Hilfe. Ein bester Freund besucht den Hof.</p>'
       + ''.join(f'<p class="sm"><b>{namen[s]}:</b> {", ".join(v)}</p>' for s, v in grp.items()))
 panel(678, 420, 'Ausrüstung am Markt',
       '<table>' + ''.join(f'<tr><td>{n}</td><td class="r">{t}</td><td>{w}</td></tr>' for n, t, w in [
