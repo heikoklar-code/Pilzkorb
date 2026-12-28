@@ -501,3 +501,6 @@ Auftrag batch_6b3164c4b0f88190b1cb963dac5e81e6 (nicht noch einmal bestellen).
 ## Serie 410 (28.12.2026): Obstwiese, ob_k_faeule und ob_k_fliege neu
 Von Heiko am 28.12. freigegeben („Neu“, 2 Bilder, unter 1 US-Cent).
 Auftrag batch_6b31dbfee1e8819095cfc70bef39ec07 (nicht noch einmal bestellen).
+
+## Serie 411 und 412 (28.12.2026): Bastelstube Filzen, 27 kleine Bilder (Dateien fz_*) und 1 Raum (r_bastelstube, mittlere Qualität)
+Von Heiko am 28.12. freigegeben („1. ja“, 28 von 30 genannten Bildern, Rohwolle und Handkarden gibt es schon).

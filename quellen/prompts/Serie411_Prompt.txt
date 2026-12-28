@@ -1,0 +1,31 @@
+Erstelle 27 einzelne Bilder für mein Naturspiel „Wissenshof“, im gleichen Stil wie bisher: naturgetreu wie in einem guten Handarbeitsbuch, fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, alles ganz zu sehen und mittig, das Bild gut ausfüllend, ohne Schrift, ohne Pfeile, ohne Rahmen, ohne Gesichter. Sauberes Gerät. Hände sind die Hände einer erwachsenen Person mit hochgekrempelten Leinenärmeln.
+
+1. fz_g1.png: Zwei Hände legen lockere, noch leicht schmutzige naturweiße Schafwolle in eine große runde Zinkwanne mit klarem warmem Wasser, die Wolle wird sanft untergetaucht, nicht gerieben
+2. fz_g2.png: Saubere feuchte naturweiße Schafwolle locker ausgebreitet zum Trocknen auf einem Holzrahmen mit feinem Gitter
+3. fz_g3.png: Zwei Hände kämmen naturweiße Schafwolle zwischen zwei rechteckigen hölzernen Handkarden mit Stiel und vielen feinen Drahthäkchen
+4. fz_g4.png: Eine Hand gibt mit einem Holzlöffel weiche gelblich-braune Schmierseife in eine weiße Emailleschüssel mit warmem Wasser
+5. fz_m_vlies.png: Ein fertig gekämmtes lockeres Vlies aus naturweiße Schafwolle, alle Fasern liegen in einer Richtung, als flache weiche Lage
+6. fz_m_schmierseife.png: Ein offenes Schraubglas mit weicher gelblich-brauner Schmierseife, daneben ein kleiner Holzlöffel
+7. fz_s1.png: Zwei Hände wickeln ein rechteckiges Stück feste cremeweiße Seife in dünne Lagen naturweiße Schafwolle, die Fasern liegen kreuzweise, ein Teil der Seife ist noch zu sehen
+8. fz_s2.png: Eine Hand besprüht mit einer Glas-Sprühflasche ein rechteckiges Stück feste cremeweiße Seife, die vollständig in lockere naturweiße Schafwolle gewickelt ist, darunter ein gefaltetes Leinenhandtuch
+9. fz_s3.png: Zwei nasse seifige Hände streichen ganz sanft über ein rechteckiges Päckchen aus nasser naturweiße Schafwolle (darin ein Stück Seife), wenig feiner Schaum
+10. fz_s4.png: Zwei Hände reiben kräftig ein rechteckiges Päckchen aus naturweiße Schafwolle mit Seife darin, viel weißer Schaum, der Filz beginnt glatt zu werden
+11. fz_s5.png: Zwei Hände halten ein rechteckiges Stück Seife, das rundum in festen glatten naturweißen Filz eingehüllt ist, der Filz liegt eng an
+12. fz_s6.png: Eine eingefilzte Seife, naturweiß und glatt, liegt zum Trocknen auf einem gefalteten karierten Leinenhandtuch
+13. fz_s_fertig.png: Eine fertige Filzseife: rechteckiges Seifenstück rundum in festem naturweißem Filz mit einem schmalen braunen Wollstreifen als Muster, trocken
+14. fz_k1.png: Zwei Hände legen auf klare Noppenfolie mit kleinen runden Luftnoppen dünne Büschel naturweiße Schafwolle kreuzweise in mehreren Lagen zu einem großen Kreis aus, unter dem Kreis schaut am Rand dunkelgraue Wolle hervor
+15. fz_k2.png: Zwei Hände decken ein dünnes weißes Tuch über einen großen nassen Kreis aus Wolle auf klare Noppenfolie mit kleinen runden Luftnoppen, daneben eine weiße Emailleschüssel mit Seifenwasser
+16. fz_k3.png: Zwei flache Hände reiben sanft auf einem dünnen nassen weißen Tuch, unter dem ein großer runder Wollkreis auf klare Noppenfolie mit kleinen runden Luftnoppen liegt, etwas Schaum
+17. fz_k4.png: Zwei Hände rollen mit einem hölzernen Nudelholz als Kern die klare Noppenfolie mit kleinen runden Luftnoppen samt nassem rundem Filz zu einer Rolle auf
+18. fz_k5.png: Zwei Hände kneten und ziehen eine runde dicke hellgraue Filzscheibe in Form, nass, auf einem Handtuch
+19. fz_k6.png: Eine runde hellgraue Filzscheibe liegt flach zum Trocknen auf einem Holzrahmen mit feinem Gitter, daneben ein kleines Glasfläschchen mit klarem Essig
+20. fz_k_fertig.png: Ein fertiges rundes Sitzkissen aus dickem hellgrauem Filz mit dunkelgrauem Rand, leicht schräg von oben
+21. fz_h1.png: Eine Hand zeichnet mit einem Stift um eine große Schablone aus dünner fester blauer Folie in Fußform, deutlich größer als der daneben stehende nackte Fuß-Umriss auf Packpapier
+22. fz_h2.png: Zwei Hände legen nasse hellgraue Wollbüschel rundum um eine flache blaue Folienschablone in breiter Fußform, auf klare Noppenfolie mit kleinen runden Luftnoppen
+23. fz_h3.png: Zwei Hände schlagen am Rand einer flachen Fußform die überstehenden hellgrauen nassen Wollfasern sauber um, die Form ist ganz mit Wolle bedeckt, auf klare Noppenfolie mit kleinen runden Luftnoppen
+24. fz_h4.png: Zwei Hände rollen eine feste Rolle aus Noppenfolie in einem Handtuch auf dem Tisch, an einem Ende schaut hellgrauer Filz heraus
+25. fz_h5.png: Eine Hand schneidet mit einer Schere einen Einschlupf in einen flachen nassen hellgrauen Filzrohling in breiter Fußform, aus dem Schnitt schaut blaue Folie heraus
+26. fz_h6.png: Zwei Hände formen auf einem Handtuch einen nassen hellgrauer Filzhausschuh über der Ferse rund und fest
+27. fz_h_fertig.png: Ein Paar fertige hellgrauer Filzhausschuhe nebeneinander, dick, ohne Nähte, leicht schräg von oben
+
+Nenne die ZIP-Datei genau: Serie411_Pilzkorb.zip

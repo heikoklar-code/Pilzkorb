@@ -1,0 +1,5 @@
+Erstelle 1 einzelne Bilder für mein Naturspiel „Wissenshof“: Hintergrund für einen Raum in Omas altem Bauernhaus, fotorealistisch, natürliche warme Farben, gemütliches Licht, breites Querformat, Blick geradeaus auf Augenhöhe, das Bild ganz ausgefüllt. Keine Menschen, keine Tiere, keine Schrift, keine Rahmen, keine Markennamen. Der oberste Streifen bleibt ruhig (dort liegen später Knöpfe). Der Raum gehört sichtbar zum selben Haus: alte Holzbalken, verputzte Wände, Dielenboden.
+
+1. r_bastelstube.png: Alte Bastelstube für Handarbeiten: links ein Regal mit Körben voller naturfarbener und pflanzengefärbter Wolle, ein hölzernes Spinnrad, in der Mitte ein Fenster, rechts ein langer stabiler Arbeitstisch mit freier Tischplatte, darauf nur eine Schüssel und zwei Handkarden, an der Wand ein kleiner Webrahmen; hinter dem Tisch freier Platz für eine Figur
+
+Nenne die ZIP-Datei genau: Serie412_Pilzkorb.zip
