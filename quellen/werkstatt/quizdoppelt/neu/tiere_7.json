@@ -1,0 +1,214 @@
+[
+ {
+  "art": "waldkauz",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Der Waldkauz kann alt werden: Ein beringter Vogel wurde über **18 Jahre** alt. Ein Kauz kann dir also jahrelang treu vor dem Fenster rufen.",
+  "frage": "Wie alt wurde ein beringter Kauz draußen?",
+  "antworten": [
+   "über 18 Jahre",
+   "knapp zwei Wochen",
+   "mehr als 500 Jahre"
+  ],
+  "quellen": "Wikipedia „Waldkauz“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Gewölle von **Eulen** enthalten viele **gut erhaltene Knochen**. In Gewöllen von **Greifvögeln** sind kaum welche, ihr Magensaft löst sie auf. Daraus kann man lesen, was gejagt wurde: in **warmem Wasser** einweichen, mit der Pinzette die Schädel lösen, danach **Hände waschen**."
+  }
+ },
+ {
+  "art": "gruenspecht",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Grünspechte werden **sieben bis zehn Jahre** alt. Ein alter Baum mit Höhle kann ihm so lange dienen.",
+  "frage": "Wie alt werden Grünspechte?",
+  "antworten": [
+   "sieben bis zehn Jahre",
+   "nur einen Sommer lang",
+   "über hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Grünspecht“"
+ },
+ {
+  "art": "gimpel",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Draußen wird ein Gimpel höchstens **sechs bis acht Jahre** alt. In Gefangenschaft sind bis zu 17 möglich.",
+  "frage": "Wie alt wird ein Gimpel draußen höchstens?",
+  "antworten": [
+   "sechs bis acht Jahre",
+   "nur einen Monat",
+   "weit über hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Gimpel (Art)“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Sein häufigster Ruf ist ein weiches, **pfeifendes „düüh“**. Sein **wilder Gesang** ist leise, mit pfeifenden, knarrenden und krächzenden Lauten."
+  }
+ },
+ {
+  "art": "rotmilan",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Ein Rotmilan kann fast **30 Jahre** alt werden. Ein geschützter Horstbaum hilft deshalb über lange Zeit.",
+  "frage": "Wie alt kann ein Rotmilan werden?",
+  "antworten": [
+   "fast 30 Jahre",
+   "kaum drei Monate",
+   "hundert Jahre und mehr"
+  ],
+  "quellen": "Wikipedia „Rotmilan“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Der Rotmilan hat einen **tief gegabelten Schwanz** und ein **rostrotes** Gefieder. Er hieß früher **„Gabelweihe“**, ist aber **keine** Weihe, sondern ein Milan."
+  }
+ },
+ {
+  "art": "haubenmeise",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Im Frühling und Sommer jagt sie vor allem **Spinnen und Insekten**, ab dem Spätsommer mehr **Samen** von Nadelbäumen.",
+  "frage": "Was frisst sie ab dem Spätsommer zusätzlich?",
+  "antworten": [
+   "Samen von Nadelbäumen",
+   "Äpfel vom Obstbaum",
+   "nur Fische aus dem Bach"
+  ],
+  "quellen": "Wikipedia „Haubenmeise“"
+ },
+ {
+  "art": "haubenmeise",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Haubenmeisen führen eine **Dauerehe**: Ein Paar bleibt zusammen. Siehst du eine, ist die zweite oft nicht weit.",
+  "frage": "Wie leben Haubenmeisen-Paare?",
+  "antworten": [
+   "sie bleiben dauerhaft zusammen",
+   "sie wechseln jede Woche den Partner",
+   "sie leben in Riesenschwärmen ohne Paare"
+  ],
+  "quellen": "NABU „Haubenmeise“ (Vogelporträt)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Ihr Ruf klingt **rollend**, etwa wie „**dürr-dürr**“. Oft hört man sie, bevor man sie sieht. Sie kommt nur **selten** ans Futterhaus; am sichersten findest du sie mit dem **Ohr**."
+  }
+ },
+ {
+  "art": "haubenmeise",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Ihr **Gesang** besteht aus verschiedenen **spitzen Tönen**. Lerne ihn, dann findest du sie im Nadelwald auch ohne Sicht.",
+  "frage": "Wie klingt ihr Gesang?",
+  "antworten": [
+   "aus verschiedenen spitzen Tönen",
+   "wie ein tiefes Brummen",
+   "wie das Bellen eines Hundes"
+  ],
+  "quellen": "NABU „Haubenmeise“ (Vogelporträt)"
+ },
+ {
+  "art": "tannenmeise",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Ihr Gesang klingt wie ein schnelles, leises **„wize-wize-wize“**, die Rufe dünn wie **„si-si“**.",
+  "frage": "Wie klingt ihr Gesang?",
+  "antworten": [
+   "wie „wize-wize-wize“",
+   "wie „kuckuck“",
+   "wie ein tiefes „huhuuu“"
+  ],
+  "quellen": "Wikipedia „Tannenmeise“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Sie hat einen **schwarzen Kopf**, **weiße Wangen** und einen **weißen Fleck im Nacken**. Auch die **Kohlmeise** hat einen Nackenfleck, aber **gelblichgrün**, und sie hat die gelbe Brust."
+  }
+ },
+ {
+  "art": "tannenmeise",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die Tannenmeise ist im Westen Europas auch in **Gärten** eingezogen. Schau also auch bei dir zu Hause nach.",
+  "frage": "Wo kann sie in Westeuropa auch leben?",
+  "antworten": [
+   "in Gärten",
+   "tief in Wasserfällen",
+   "nur auf Schiffen"
+  ],
+  "quellen": "Wikipedia „Tannenmeise“"
+ },
+ {
+  "art": "tannenmeise",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Nach **strengen Wintern** ohne Fichtensamen sind die Bestände oft am niedrigsten. Ein magerer Winter trifft sie also hart.",
+  "frage": "Wann sind ihre Bestände oft am niedrigsten?",
+  "antworten": [
+   "nach strengen Wintern ohne Fichtensamen",
+   "nach jedem warmen Sommer",
+   "wenn die Äpfel reif sind"
+  ],
+  "quellen": "Wikipedia „Tannenmeise“"
+ },
+ {
+  "art": "goldhaehnchen",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Draußen werden Wintergoldhähnchen nur bis etwa **4 Jahre** alt. Nadelholz im Winter ist darum für sie jeden Tag entscheidend.",
+  "frage": "Wie alt kann es werden?",
+  "antworten": [
+   "etwa 4 Jahre",
+   "über 40 Jahre",
+   "nur wenige Stunden"
+  ],
+  "quellen": "Wikipedia „Wintergoldhähnchen“"
+ },
+ {
+  "art": "goldhaehnchen",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "In Deutschland brüten etwa **eine Million Paare** Wintergoldhähnchen. Wer Fichten erhält, erhält ihnen den Lebensraum.",
+  "frage": "Wie viele Paare brüten bei uns etwa?",
+  "antworten": [
+   "etwa eine Million",
+   "nur zehn Paare",
+   "mehr als eine Milliarde"
+  ],
+  "quellen": "Wikipedia „Wintergoldhähnchen“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Das **Nest** ist ein kleiner, **hängender Napf** in dichten Nadelzweigen. Es wird meist **zweimal im Jahr** gebrütet. Das Hängenest hat **drei Schichten**: außen Moos und Flechten mit Spinnengespinst, dann lockeres Moos, innen Federn und Haare."
+  }
+ },
+ {
+  "art": "elster",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Eine Elster kann bis **16 Jahre** alt werden, draußen wird sie im Schnitt nur etwa **zweieinhalb Jahre** alt.",
+  "frage": "Wie alt wird eine Elster draußen im Schnitt?",
+  "antworten": [
+   "etwa zweieinhalb Jahre",
+   "fünfzig Jahre",
+   "nur eine Woche"
+  ],
+  "quellen": "Wikipedia „Elster“"
+ },
+ {
+  "art": "star",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Am Berliner Dom schlafen im Sommer bis zu **40.000 Stare** gemeinsam. Wer das sieht, erlebt ein Naturschauspiel mitten in der Stadt.",
+  "frage": "Wie viele Stare schlafen dort bis zu gemeinsam?",
+  "antworten": [
+   "bis zu 40.000",
+   "nur zwei Paare",
+   "eine Milliarde"
+  ],
+  "quellen": "Wikipedia „Star (Art)“"
+ }
+]

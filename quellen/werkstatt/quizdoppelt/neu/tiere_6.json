@@ -29,12 +29,12 @@
   "art": "rotkehlchen",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Eine alte Legende erzählt, das Rotkehlchen habe einen Dorn aus **Jesu Dornenkrone** gezogen und so seine rote Brust bekommen.",
-  "frage": "Woher soll die rote Brust der Legende nach kommen?",
+  "fakt": "Schon etwa **eine Stunde vor Sonnenaufgang** singt das Rotkehlchen, vor allem in der **Dämmerung**. Wer früh aufsteht, hört es am besten.",
+  "frage": "Wann beginnt das Rotkehlchen oft zu singen?",
   "antworten": [
-   "von einem Blutstropfen beim Dorn",
-   "vom Fressen reifer Kirschen",
-   "vom Sonnenbrand im Sommer"
+   "etwa eine Stunde vor Sonnenaufgang",
+   "erst um die Mittagszeit",
+   "nur um Mitternacht"
   ],
   "quellen": "Wikipedia „Rotkehlchen“"
  },
@@ -60,12 +60,12 @@
   "art": "kuckuck",
   "stufe": 6,
   "nr": 1,
-  "fakt": "„**Greif in die Tasche**, wenn du den ersten Kuckuck hörst!“ Ein alter Brauch: So viel Geld, wie du dann hast, sollst du das ganze Jahr behalten.",
-  "frage": "Was soll man beim ersten Kuckucksruf tun?",
+  "fakt": "Ein Weibchen legt im Durchschnitt **9 Eier**, höchstens bis 25, und zwar **einzeln** in fremde Nester.",
+  "frage": "Wie viele Eier legt ein Weibchen im Schnitt?",
   "antworten": [
-   "in die Tasche greifen",
-   "sofort ins Haus laufen",
-   "dreimal laut mitrufen und klatschen"
+   "etwa neun",
+   "genau eins im ganzen Leben",
+   "über fünfhundert"
   ],
   "quellen": "Wikipedia „Kuckuck“"
  },
@@ -73,12 +73,12 @@
   "art": "kuckuck",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Alte Verse fragen den Kuckuck: „**Wie viel’ Jahre leb’ ich noch?**“ Jeder Ruf sollte ein Jahr bedeuten. Ein Spiel, keine Vorhersage.",
-  "frage": "Wofür sollte jeder Kuckucksruf stehen?",
+  "fakt": "In Deutschland brüten nur noch etwa **42.000 bis 69.000** Paare. Höre genau hin und merk dir, wo du ihn noch rufen hörst.",
+  "frage": "Wie viele Paare brüten etwa noch bei uns?",
   "antworten": [
-   "für ein Lebensjahr",
-   "für einen Regentag",
-   "für ein Kind im nächsten Haus"
+   "42.000 bis 69.000",
+   "über zwanzig Millionen",
+   "kein einziges mehr"
   ],
   "quellen": "Wikipedia „Kuckuck“",
   "erweitert": {
@@ -104,12 +104,12 @@
   "art": "zaunkoenig",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Eine alte Fabel erzählt: Der Zaunkönig versteckte sich im Gefieder des Adlers und flog am Ende **höher**. So wurde der Kleinste **König**.",
-  "frage": "Wie wurde der Zaunkönig in der Fabel König?",
+  "fakt": "Auch im **Winter** singt der Zaunkönig, dann aber **leise und spärlich**.",
+  "frage": "Wie singt der Zaunkönig im Winter?",
   "antworten": [
-   "er versteckte sich im Adler und flog höher",
-   "er besiegte den Adler mit dem Schnabel",
-   "er gewann ein Wettsingen mit der Nachtigall"
+   "leise und spärlich",
+   "lauter als jeder andere Vogel",
+   "er schweigt für immer"
   ],
   "quellen": "Wikipedia „Zaunkönig“"
  },
@@ -117,12 +117,12 @@
   "art": "zaunkoenig",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Man nennt ihn auch **Schneekönig**, weil er selbst im Winter singt. Draußen lebt er im Schnitt aber nur **drei bis vier Jahre**.",
-  "frage": "Warum heißt er auch Schneekönig?",
+  "fakt": "Draußen lebt ein Zaunkönig im Schnitt nur **drei bis vier Jahre**. Jede Brut zählt also.",
+  "frage": "Wie alt wird ein Zaunkönig im Schnitt?",
   "antworten": [
-   "er singt auch im Winter",
-   "er baut Nester aus Schnee",
-   "er frisst nur Eiszapfen"
+   "drei bis vier Jahre",
+   "zwanzig bis dreißig",
+   "nur ein paar Stunden"
   ],
   "quellen": "Wikipedia „Zaunkönig“",
   "erweitert": {
@@ -148,12 +148,12 @@
   "art": "kleiber",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Er wird auch **„Spechtmeise“** genannt, weil er an Specht und Meise erinnert. Ein gutes Bild, um ihn Kindern zu zeigen.",
-  "frage": "An welche zwei Vögel erinnert der Kleiber?",
+  "fakt": "In Deutschland brüten rund **730.000 bis 950.000** Kleiber-Paare. Den „Kletterer kopfunter“ kannst du also fast in jedem alten Wald sehen.",
+  "frage": "Wie viele Kleiber-Paare brüten etwa bei uns?",
   "antworten": [
-   "an Specht und Meise",
-   "an Adler und Schwan",
-   "an Kuckuck und Taube"
+   "730.000 bis 950.000",
+   "nur ein paar Dutzend",
+   "mehr als zehn Milliarden"
   ],
   "quellen": "Wikipedia „Kleiber (Art)“",
   "erweitert": {
@@ -246,12 +246,12 @@
   "art": "singdrossel",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Eine beringte Singdrossel wurde **18 Jahre** und 6 Monate alt. Die meisten erleben viel weniger.",
-  "frage": "Wie alt wurde eine beringte Singdrossel?",
+  "fakt": "Ihr Balzgesang ist oft nur dann gut zu hören, wenn du **direkt unter dem Baum** stehst, auf dem das Männchen singt.",
+  "frage": "Wann hörst du ihren Balzgesang oft am besten?",
   "antworten": [
-   "über 18 Jahre",
-   "höchstens drei Wochen",
-   "mehr als hundert Jahre"
+   "direkt unter ihrem Baum",
+   "nur aus einem Kilometer Entfernung",
+   "ausschließlich mitten in der Nacht"
   ],
   "quellen": "Wikipedia „Singdrossel“"
  },
@@ -259,12 +259,12 @@
   "art": "kolkrabe",
   "stufe": 7,
   "nr": 2,
-  "fakt": "In der nordischen Sage hat der Gott Odin zwei Raben: **Hugin und Munin**, „Gedanke“ und „Erinnerung“. So kann man von ihrem klugen Kopf erzählen.",
-  "frage": "Wessen Begleiter waren Hugin und Munin?",
+  "fakt": "Beringte Kolkraben wurden draußen **21 und 23 Jahre** alt. Ein Paar kann also über viele Jahre denselben Horst nutzen.",
+  "frage": "Wie alt wurden beringte Raben draußen?",
   "antworten": [
-   "Odins",
-   "Zwerg Nases",
-   "des Nikolaus"
+   "über 20 Jahre",
+   "höchstens zwei Monate",
+   "mehr als 200 Jahre"
   ],
   "quellen": "Wikipedia „Kolkrabe“"
  }

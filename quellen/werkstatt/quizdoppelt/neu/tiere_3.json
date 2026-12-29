@@ -119,12 +119,12 @@
   "art": "hirschkaefer",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Früher hieß er **„Feuerschröter“**: Man glaubte, er trage glühende Kohlen oder ziehe den Blitz an. Wer das als Aberglauben weitererzählt, nimmt dem Käfer den Schrecken.",
-  "frage": "Was glaubte man früher vom Hirschkäfer?",
+  "fakt": "Die Larve verpuppt sich in einer **faustgroßen Kammer** etwa **20 cm** tief im Boden. Grab alte Stümpfe also nicht aus.",
+  "frage": "Wie tief liegt die Puppenkammer etwa?",
   "antworten": [
-   "er trage Kohlen oder ziehe Blitze an",
-   "er bringe den ersten Schnee",
-   "er lege goldene Eier ins Haus"
+   "etwa 20 cm",
+   "über 20 Meter",
+   "direkt oben auf dem Laub"
   ],
   "quellen": "Wikipedia „Hirschkäfer“"
  },

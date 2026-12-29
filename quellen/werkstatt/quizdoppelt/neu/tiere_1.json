@@ -241,12 +241,12 @@
   "art": "feuersalamander",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Alchemisten hielten die Fasern des Minerals **Asbest** für das Haar feuerfester Salamander. Heute weiß man: Asbest macht **krank**. Alte Asbestplatten nie selbst sägen oder brechen.",
-  "frage": "Wofür hielten Alchemisten die Asbestfasern?",
+  "fakt": "Alchemisten hielten **Asbest**-Fasern für das Haar feuerfester Salamander. Heute weiß man: Asbest macht **krank**. Alte Platten nie selbst sägen oder brechen.",
+  "frage": "Was tust du mit alten Asbestplatten?",
   "antworten": [
-   "für das Haar feuerfester Salamander",
-   "für Fäden aus dem Netz der Kreuzspinne",
-   "für getrocknete Halme vom Schilfrohr"
+   "nie selbst sägen oder brechen",
+   "mit dem Winkelschleifer kürzen",
+   "zu Feuerholz für den Ofen stapeln"
   ],
   "quellen": "Spektrum der Wissenschaft „Asbest: Aufstieg und Fall eines Wunderwerkstoffs“",
   "erweitert": {
@@ -272,12 +272,12 @@
   "art": "erdkroete",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Im Mittelalter galt die Kröte als **hässlichstes Tier**, konnte den **Teufel** verkörpern, aber auch ein schützender **Hausgeist** sein. Heute wissen wir: Sie ist ein Nützling.",
-  "frage": "Als was konnte die Kröte früher gelten?",
+  "fakt": "Den Winter verbringt die Erdkröte in selbst gegrabenen **Erdhöhlen** in Winterstarre. Grab im Winter nicht in ihrem Versteck.",
+  "frage": "Wo verbringt sie den Winter?",
   "antworten": [
-   "als schützender Hausgeist",
-   "als Zugvogel, der den Frühling bringt",
-   "als Heilmittel, das man roh essen muss"
+   "in selbst gegrabenen Erdhöhlen",
+   "in den Baumwipfeln",
+   "im Nest einer Amsel"
   ],
   "quellen": "Wikipedia „Erdkröte“",
   "erweitert": {
@@ -308,12 +308,12 @@
   "art": "ringelnatter",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Früher duldete man die Ringelnatter gern als **„Hausschlange“**. Diese Haltung zu bewahren heißt: ihr am Hof wieder Platz lassen.",
-  "frage": "Wie sah man die Ringelnatter früher oft?",
+  "fakt": "Früher duldete man die Ringelnatter gern als „Hausschlange“. Mach es wie damals: Lass ihr am Hof **Platz**, etwa einen ruhigen Haufen aus Kompost und Laub.",
+  "frage": "Wie hilfst du ihr am Haus?",
   "antworten": [
-   "als harmlose Hausschlange, die man duldete",
-   "als Drachen, den man jagen musste",
-   "als Speise für Festtage"
+   "ihr ruhigen Platz am Kompost lassen",
+   "sie jeden Abend mit Milch füttern",
+   "sie in einer Kiste im Keller halten"
   ],
   "quellen": "Wikipedia „Ringelnatter“",
   "erweitert": {

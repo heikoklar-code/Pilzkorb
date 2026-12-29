@@ -21,12 +21,12 @@
   "art": "buchdrucker",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Den Namen hat er von den **Fraßgängen** unter der Rinde: Sie sehen aus wie **Schrift**. Wer die Rinde eines kranken Baums löst, kann „lesen“.",
+  "fakt": "Die **Fraßgänge** unter der Rinde sehen aus wie eine **Schrift**, darum der Name. Löst sich Rinde, kannst du sie „lesen“.",
   "frage": "Wonach sieht sein Fraßbild aus?",
   "antworten": [
    "wie eine Schrift",
    "wie ein gemaltes Gesicht",
-   "wie der Abdruck eines Vogelfußes"
+   "wie ein Abdruck eines Vogelfußes"
   ],
   "quellen": "Wikipedia „Buchdrucker (Käfer)“",
   "erweitert": {
@@ -96,12 +96,12 @@
   "art": "mistkaefer",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Die alten Ägypter verehrten einen verwandten Mistkäfer, den **Skarabäus**, als Zeichen für **Sonne und Wiedergeburt**.",
-  "frage": "Wofür stand der Skarabäus bei den Ägyptern?",
+  "fakt": "Ein verwandter **Pillendreher** rollt Dung zu **Kugeln**; die alten Ägypter verehrten ihn als Skarabäus.",
+  "frage": "Was tut ein Pillendreher mit Dung?",
   "antworten": [
-   "für Sonne und Wiedergeburt",
-   "für Reichtum an Fischen im Nil",
-   "für Regen und Schnee im Winter"
+   "er rollt ihn zu Kugeln",
+   "er baut daraus Nester in Bäumen",
+   "er trägt ihn in Seen"
   ],
   "quellen": "Wikipedia „Skarabäus“",
   "erweitert": {
