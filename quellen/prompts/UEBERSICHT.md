@@ -589,3 +589,6 @@ Auftrag batch_6b33866c6b7c8190ba0e82f9ca6531e1 (nicht noch einmal bestellen).
 ## Serie 450 (29.12.2026): 35 Vogelbilder zu den Stufen (Amsel, Kohlmeise, Buntspecht, Rotkehlchen, Kuckuck)
 Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
 Auftrag batch_6b33874a674481908830c3f15a5f422b (nicht noch einmal bestellen).
+
+## Serie 451 (29.12.2026): 2 Raumbilder Gaststube mit fünf Gästen, neuer Versuch
+Von Heiko am 29.12. freigegeben, rund 9 US-Cent. Auftrag batch_6b338a053fb8819094e6b47200264ca4 (nicht noch einmal bestellen).
