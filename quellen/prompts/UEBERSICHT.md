@@ -545,3 +545,7 @@ Auftrag batch_6b333274d8f08190b8a464720026c908 (nicht noch einmal bestellen).
 ## Serie 428 (29.12.2026): 2 Waldmeister neu (5, 7) und 35 Bilder Früchte (Heidelbeere, Himbeere, Brombeere, Walderdbeere, Haselnuss, je Stufe 1)
 Von Heiko am 29.12. freigegeben („1ja 2passt 3 ja“), rund 15 US-Cent.
 Auftrag batch_6b3335c548688190a812e54756ac0148 (nicht noch einmal bestellen).
+
+## Serie 430 (29.12.2026): 1 Bild neu, Himbeere Stufe 1 (leerer Fruchtzapfen)
+Von Heiko am 29.12. freigegeben („Stufe 1 neu zeichnen lassen“), rund 0,4 US-Cent.
+Auftrag batch_6b336889f3e88190b64045fd1272fa5b (nicht noch einmal bestellen).
