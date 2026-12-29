@@ -238,3 +238,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Neue Raumbilder (Serie 425, Vorschlag A, eingemalte Oma) für Stube, Küche, Apotheke eingebaut, im Spiel bei 760/844/1910 geprüft. Nach R70, noch in keinem Paket.
 - 29.12.: Kürzere Ortsnamen: Stube, Vorrat, Markt (nach R70, noch in keinem Paket). Beim Paket Anleitung und Plakat anpassen.
 - 29.12.: Neue Ruf-Stufen (10 Titel, quellen/konzept/Ruf_Stufen.md) eingebaut (nach R70, noch in keinem Paket). Beim Paket in der Anleitung die Titel-Tabelle anpassen.
+- 29.12.: Fenster schließen beim Tippen daneben, Zurück-Knöpfe zum Schließen ausgeblendet (Schritt-zurück im Fenster und ✕ bei Angeln/Anleitung bleiben). Nach R70, noch in keinem Paket; beim Paket Anleitung prüfen.
