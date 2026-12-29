@@ -1,0 +1,5 @@
+Erstelle 1 einzelnes Bild für mein Naturspiel „Pilzkorb“, im gleichen Stil wie bisher: naturgetreu wie in einem guten Pflanzenbestimmungsbuch, fotorealistisch, natürliche Farben, weiches Tageslicht, durchsichtiger Hintergrund (PNG), quadratisch, eine Szene pro Bild, ganz zu sehen und mittig, ohne Schrift, ohne Rahmen. Die Szene soll das Bild gut ausfüllen. Nur die genannten Pflanzen- und Tierarten, keine anderen Blätter und Blüten. Personen kommen nur vor, wenn das Motiv sie nennt: Erwachsene mit natürlichen Händen mit fünf Fingern. Tiere anatomisch richtig; Größen stimmen wie in echt.
+
+1. nk_wildschwein_6.png: Ein erwachsenes Wildschwein mit nassem, schlammverkrustetem borstigem Fell steht seitlich an einem rauen Kiefernstamm und reibt kräftig seine Flanke daran, beide berühren sich deutlich. Der Stamm ist bis in Höhe des Schweinerückens dick mit hellgrauem eingetrocknetem Schlamm verschmiert und die Rinde dort abgescheuert und glatt gerieben, darüber ist die Rinde normal. Am Fuß des Baums eine flache schlammige Pfütze. Nur ein Schwein.
+
+Nenne die ZIP-Datei genau: Serie456_Pilzkorb.zip

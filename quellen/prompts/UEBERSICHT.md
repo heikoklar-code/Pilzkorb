@@ -606,3 +606,7 @@ Von Heiko am 29.12. freigegeben. Auftrag batch_6b3394816128819082251c25e87aa6da 
 ## Serie 455 (29.12.2026): 35 Baumbilder (Buche, Eiche, Fichte, Birke, Kiefer) und 4 Ersatzbilder (Buntspecht 6, Kuckuck 4, Reh 4, Tagpfauenauge 5)
 Von Heiko am 29.12. freigegeben, rund 16 US-Cent.
 Auftrag batch_6b339a64d15481909649e392fe34d938 (nicht noch einmal bestellen).
+
+## Serie 456 (29.12.2026): 1 Naturkunde-Bild neu (Wildschwein 6)
+Von Heiko am 29.12. freigegeben, rund 0,4 US-Cent.
+Auftrag batch_6b339bb210748190b455f691c6e193c4 (nicht noch einmal bestellen).
