@@ -2100,13 +2100,13 @@ sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
 const RAUM_VON=k=>({gast:'gast',kueche:'kueche',vorrat:'vorrat',haltbar:'vorrat',kraeuter:'kraeuter',markt:'markt'})[k]||'stube';
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
- stube:{n:'Gute Stube',bild:[['henkelkorb',300,88,100,5]],
+ stube:{n:'Stube',bild:[['henkelkorb',300,88,100,5]],
   s:[['quiz','Quiz bei Oma',40,132,[55,134,110,64],[136,140]],['korb','Korb zeigen',244,308,[244,200,115,150],[336,222]],['lernen','Naturkunde',150,262,[110,198,90,55],[182,208]],['gesch','Opa erzählt',668,108,[662,140,135,230],[766,148]],['tiere','Tiere am Fenster',150,62,[176,50,130,145],[276,70]]]},
  kueche:{n:'Küche',bild:[],s:[['kueche','Am Herd kochen',34,190,[10,140,160,210],[140,152]],['kueche','Kochbuch',318,70,[276,82,48,46],[318,90]]]},
  gast:{n:'Gaststube',bild:[],s:[]},
- vorrat:{n:'Vorratskammer',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['haltbar','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
+ vorrat:{n:'Vorrat',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['haltbar','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
  kraeuter:{n:'Kräuterapotheke',bild:[],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',500,274,[505,215,125,65],[604,236]]]},
- markt:{n:'Marktstand',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
+ markt:{n:'Markt',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
   s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
 const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat','haltbar'],kraeuter:['kraeuter'],markt:['markt']};
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
@@ -5158,7 +5158,7 @@ const hofSvg=()=>{
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
   const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="786" y="112" width="34" height="34"/>`+schild('freund',803,160,SURP[bf].n);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
-  s+=schild('stube',409,146,'Gute Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Marktstand'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
+  s+=schild('stube',409,146,'Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Markt'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
 // Errungenschaften: was erreicht ist, und je Bereich die Bedingung für das Nächste
 const erKarte=(titel,hat,naechst,wie,a,b)=>`<article class="erK${naechst?'':' fertig'}"><h4>${titel}</h4><p class="erHat">${hat?'✅ '+hat:'Noch nichts erreicht.'}</p>${naechst?`<p><b>Als Nächstes:</b> ${naechst}</p><p class="erWie">${wie}</p>${b?`<div class="bar" role="img" aria-label="${a} von ${b}"><i style="width:${Math.round(100*Math.min(a,b)/b)}%"></i></div><small>${Math.min(a,b)} von ${b}</small>`:''}`:'<p class="erWie">Alles geschafft!</p>'}</article>`;
@@ -5611,7 +5611,7 @@ const boot=d=>{st=!rlNeu&&d&&d.v===3&&d.map?d:null;
   st.fische=st.fische||{};if(ANGEL&&(!st.map.angel||!angelOn()))st.map.angel=mkAngel(st.map.places);
   if(st.wurm==null)st.wurm=3;if(!st.map.stein||!AST)st.map.stein=mkStein(st.map.places);if(!st.map.kt)st.map.kt=mkKT(st.map.places);
   drawMap();ro.observe($('stage'));showHof();
-  say(`<b>${MON[mon()]} auf dem Wissenshof.</b> Gesammelt wird im Wald und auf der Wiese. Deine Funde bringst du in die <b>Gute Stube</b>, dort schaut deine Oma sie mit der Lupe an.`)};
+  say(`<b>${MON[mon()]} auf dem Wissenshof.</b> Gesammelt wird im Wald und auf der Wiese. Deine Funde bringst du in die <b>Stube</b>, dort schaut deine Oma sie mit der Lupe an.`)};
 window.claude?.hot?.snapshot?.(()=>st);
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 
@@ -5636,8 +5636,8 @@ pzAlle(document.body);pzWacht.observe(document.body,{childList:true,characterDat
 const EINF='pilzkorb-einf';
 const EINF_S=[
  {z:['[data-ort="wald"]','[data-ort="wiese"]'],h:'Sammeln',t:'Im <b>Wald</b> und auf der <b>Wiese</b> findest du Pilze, Kräuter und Früchte. Tipp dort eine Stelle an. Nimm nur so viel, wie du brauchst.'},
- {z:['[data-raum="stube"]'],h:'Bei Oma und Opa',t:'Bring deine Funde in die <b>Gute Stube</b>. Oma prüft sie mit der Lupe. Dort liest du die Naturkunde und machst ihr Quiz. Echte Pilze lässt du immer von einer Pilzberatung prüfen.'},
- {z:['[data-raum="vorrat"]','[data-raum="markt"]'],h:'Vorrat und Markt',t:'In der <b>Vorratskammer</b> liegt, was du für den Winter haltbar machst. Am <b>Marktstand</b> verkaufst und kaufst du für Taler.'},
+ {z:['[data-raum="stube"]'],h:'Bei Oma und Opa',t:'Bring deine Funde in die <b>Stube</b>. Oma prüft sie mit der Lupe. Dort liest du die Naturkunde und machst ihr Quiz. Echte Pilze lässt du immer von einer Pilzberatung prüfen.'},
+ {z:['[data-raum="vorrat"]','[data-raum="markt"]'],h:'Vorrat und Markt',t:'Im <b>Vorrat</b> liegt, was du für den Winter haltbar machst. Am <b>Markt</b> verkaufst und kaufst du für Taler.'},
  {z:['[data-monat]','[data-er]'],h:'Das Jahr läuft weiter',t:'Mit <b>▶</b> geht es in den nächsten Monat, dann wächst Neues. Unter <b>🏆</b> siehst du, was du schon erreicht hast.'},
  {z:[],h:'Los geht’s',t:'Ein <b>roter Punkt</b> zeigt dir, wo gerade etwas zu tun ist. Fang am besten im Wald an. Viel Freude auf dem Wissenshof!'}];
 document.head.insertAdjacentHTML('beforeend',`<style>
