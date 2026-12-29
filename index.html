@@ -26,6 +26,7 @@
 #bookClose,.rback,[data-erzu],[data-en="close"],[data-tl="close"],.go.alt[data-zgx="close"],[data-recht="zu"],[data-w="zu"],[data-ck="close"],.abox [data-a="close"]{display:none!important}
 #book,#quizP,#werkP,#erP,#erzP,#teilP,#zgP,#rechtP,#cookP,#celeP,#instP,#fundP,#pickP,#rpP{padding-left:44px;padding-right:44px}
 .offz{display:block;font-size:15px;line-height:1.35}
+#fundC:has(.offz){width:min(100%,800px)}#fundC:has(.offz) .celeImg{flex:0 0 52%;width:52%;height:auto;min-width:0;cursor:default}
 </style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
@@ -5688,10 +5689,10 @@ let unten=null;
 document.addEventListener('pointerdown',e=>{unten=e.target},true);
 document.addEventListener('click',e=>{const t=e.target,p=t===unten&&grund(t);unten=null;if(p)ZU[p.id](p)});}
 
-// Beim ersten Betreten der Offizin erklärt ein Fenster den Namen (OFFIZIN_BILD: Bild aus dem Mittelalter, falls vorhanden)
-const OFFIZIN_BILD='';
+// Beim ersten Betreten der Offizin erklärt ein Fenster den Namen
+const OFFIZIN_BILD='img/raeume/offizin_alt.webp';
 const offizinZeig=()=>zeig('<span class="offz"><b>Willkommen in der Offizin!</b><br>So hieß früher der Arbeits- und Verkaufsraum der Apotheke, vom lateinischen <i>officina</i>, Werkstatt. Kaiser Friedrich II. trennte um 1240 in Sizilien die Berufe: Der Arzt verordnet, der Apotheker bereitet zu.</span>',
-  OFFIZIN_BILD?`<img src="${OFFIZIN_BILD}" alt="Apotheke im Mittelalter" style="width:100%;height:100%;object-fit:contain">`:S.schafgarbe||'🌿',{btn:'Eintreten'});
+  OFFIZIN_BILD?`<img src="${OFFIZIN_BILD}" alt="Apotheke im Mittelalter" style="width:100%;border-radius:10px">`:S.schafgarbe||'🌿',{btn:'Eintreten'});
 }
 </script>
 </body>
