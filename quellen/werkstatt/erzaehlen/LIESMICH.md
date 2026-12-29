@@ -15,3 +15,5 @@ Einbau:
 - Bilder: je Kapitel img/geschichten/<k>_<nr>.webp (32 Stück), erst nach Ja zu Anzahl und Kosten bestellen.
 
 Quellen (nachgesehen 29.12.2026): austria-forum.org (Köhler), dewiki.de/Lexikon/Zeidlerei, lfl.bayern.de a76 (Carlowitz), schwarzwald-tourismus.info und planet-wissen.de (Flößerei), ak-brandenburg.de (Eis), dhm.de (1816), mv.helsinki.fi Kodicek 1969 (Cook), en.wikipedia.org (Hildegard), ktn.lko.at und lwg.bayern.de (Bienen im Winter), infranken.de (Winterholz), meinbezirk.at (Spinnstube).
+
+Bilder (Serie 447, 29.12.): bilder/<k>_<nr>.webp, noch nicht von Heiko gesehen. Fehlerhaft: koehler_1 (Meiler raucht schon, Kapitel 2 baut ihn erst), eis_1 (Spaten statt Axt), sauerkraut_2 (moderne Kochmütze), hildegard_2 (gotisches Fenster), hildegard_3 (Burgruine). Nach Heikos Ja nach img/geschichten/.
