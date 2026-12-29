@@ -1,0 +1,232 @@
+[
+ {
+  "art": "bachforelle",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Eine Bachforelle kann bis **18 Jahre** alt werden. Ein großer alter Fisch ist also schnell weg und lange nicht ersetzt.",
+  "frage": "Wie alt kann sie werden?",
+  "antworten": [
+   "bis etwa 18 Jahre",
+   "nur einen Sommer",
+   "über 500 Jahre"
+  ],
+  "quellen": "Wikipedia „Bachforelle“"
+ },
+ {
+  "art": "edelkrebs",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Ein Edelkrebs wird **15 bis 20 Jahre** alt. Jeder große Krebs ist also ein alter Bewohner.",
+  "frage": "Wie alt wird ein Edelkrebs?",
+  "antworten": [
+   "15 bis 20 Jahre",
+   "nur drei Wochen",
+   "mehr als 300 Jahre"
+  ],
+  "quellen": "Wikipedia „Edelkrebs“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "**Nie Krebse aussetzen** und nie von einem Gewässer in ein anderes bringen, auch keine aus dem Aquarium oder Gartenteich. Viele Krebse aus dem Handel stammen aus Amerika und tragen die **Krebspest**, die für den Edelkrebs tödlich ist. Auch **Wasser, Pflanzen** und Reste aus dem Köderfisch-Eimer bringst du nicht von einem Gewässer ins andere."
+  }
+ },
+ {
+  "art": "edelkrebs",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Im ersten Jahr **häutet** er sich **7 bis 10 Mal**, später viel seltener. So wächst er.",
+  "frage": "Wie oft häutet er sich im ersten Jahr?",
+  "antworten": [
+   "7 bis 10 Mal",
+   "nie im ganzen Leben",
+   "über 500 Mal"
+  ],
+  "quellen": "Wikipedia „Edelkrebs“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Der Edelkrebs ist **nachtaktiv**. Tagsüber bleibt er versteckt. Siehst du Krebse, die **am Tag umherlaufen, taumeln oder tot** im Wasser liegen, kann das die Krebspest sein. Dann den Fund der **Fischereifachberatung** oder dem Veterinäramt melden. Sicher ist nur ein **Labortest an frischen Tieren**; die Sporen überleben im feuchten Schlamm bis zu **16 Tage**."
+  }
+ },
+ {
+  "art": "signalkrebs",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Signalkrebs-**Männchen** sind mit etwa **16 cm** größer als die Weibchen (etwa 12 cm).",
+  "frage": "Wer ist größer, Männchen oder Weibchen?",
+  "antworten": [
+   "die Männchen",
+   "die Weibchen",
+   "beide sind immer genau gleich groß"
+  ],
+  "quellen": "Wikipedia „Signalkrebs“"
+ },
+ {
+  "art": "signalkrebs",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Junge Signalkrebse werden erst **im Frühsommer** selbstständig. Bis dahin trägt die Mutter sie.",
+  "frage": "Wann werden die Jungen selbstständig?",
+  "antworten": [
+   "im Frühsommer",
+   "mitten im Januar",
+   "erst nach zehn Jahren"
+  ],
+  "quellen": "Wikipedia „Signalkrebs“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Der Signalkrebs steht auf der **EU-Liste invasiver Arten** (Verordnung 1143/2014). Er darf **nicht ausgesetzt**, nicht gehalten, nicht gezüchtet und **nicht lebend weitergegeben** oder an einen anderen Ort gebracht werden. Fangen darfst du sie nur mit **Erlaubnis**; getötet wird nur in **sprudelnd kochendem Wasser**."
+  }
+ },
+ {
+  "art": "signalkrebs",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Männchen werden bis zu **200 g** schwer, Weibchen etwa 80 g.",
+  "frage": "Wie schwer wird ein Männchen höchstens?",
+  "antworten": [
+   "etwa 200 Gramm",
+   "etwa 5 Kilo",
+   "kaum ein Gramm"
+  ],
+  "quellen": "Wikipedia „Signalkrebs“"
+ },
+ {
+  "art": "eisvogel",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Unverdauliches wie Fischgräten würgt er nach **ein bis zwei Stunden** als **Gewölle** wieder aus. Unter seinem Sitzplatz findet man sie.",
+  "frage": "Was würgt der Eisvogel wieder aus?",
+  "antworten": [
+   "Gräten als Gewölle",
+   "kleine Steine als Nestbau",
+   "ganze lebende Fische am Abend"
+  ],
+  "quellen": "Wikipedia „Eisvogel“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Seine **Brutröhre** gräbt er selbst, etwa **50 bis 90 cm** tief, in eine **senkrechte, unbewachsene Wand** aus Lehm oder Sand. Solche **Steilwände** entstehen an natürlichen Bächen an der Außenseite von Kurven, wo das Hochwasser das Ufer abträgt. Manchmal brütet er auch im **Wurzelteller** eines umgestürzten Baumes. Die Wand muss mindestens **50 cm** hoch sein und liegt am **Prallufer**, der Außenseite der Kurve."
+  }
+ },
+ {
+  "art": "eisvogel",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Er fängt nur **kleine Fische** bis etwa **9 cm**, schmale bis 12 cm.",
+  "frage": "Wie große Fische fängt er höchstens etwa?",
+  "antworten": [
+   "bis etwa 9 bis 12 cm",
+   "bis über einen Meter",
+   "nur Fischeier"
+  ],
+  "quellen": "Wikipedia „Eisvogel“"
+ },
+ {
+  "art": "biber",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die flache **Kelle** ist nicht nur Ruder: Sie speichert auch **Fett** als Vorrat.",
+  "frage": "Wozu dient die Kelle neben dem Steuern?",
+  "antworten": [
+   "als Fettdepot",
+   "als Schaufel für Fische",
+   "als Ohr"
+  ],
+  "quellen": "Wikipedia „Europäischer Biber“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Ein neuer Biberteich bringt **mehr Leben**: In einer Untersuchung **verdoppelte** sich die Zahl der Fischarten. Der Biber selbst frisst nur Pflanzen. Er frisst **nur Pflanzen**, im Winter vor allem Rinde weicher Hölzer wie Weiden."
+  }
+ },
+ {
+  "art": "graureiher",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Ein beringter Graureiher wurde **35 Jahre** alt. Ein Reiher am Teich kann also über viele Jahre wiederkommen.",
+  "frage": "Wie alt wurde ein beringter Reiher?",
+  "antworten": [
+   "35 Jahre",
+   "nur ein halbes Jahr",
+   "über 300 Jahre"
+  ],
+  "quellen": "Wikipedia „Graureiher“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Ein Graureiher braucht am Tag etwa **350 bis 500 Gramm** Nahrung. Er jagt vor allem im **flachen Wasser bis 60 cm Tiefe**. Im Herbst und Winter fängt er auch **Mäuse** auf Wiesen und Feldern. Ein Gartenteich mit **steilen Rändern** und Verstecken schützt die Fische."
+  }
+ },
+ {
+  "art": "graureiher",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "In der Reiherkolonie geht es **laut und streitlustig** zu. Ein Lärm in den Baumkronen verrät oft, wo sie brüten.",
+  "frage": "Wie ist es in einer Reiherkolonie?",
+  "antworten": [
+   "laut und streitlustig",
+   "völlig still wie in der Kirche",
+   "nur ein einziger Vogel wohnt dort"
+  ],
+  "quellen": "Wikipedia „Graureiher“"
+ },
+ {
+  "art": "teichmolch",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "In Gefangenschaft wird ein Teichmolch bis **28 Jahre** alt. Draußen meist viel weniger.",
+  "frage": "Wie alt wurde er in Gefangenschaft?",
+  "antworten": [
+   "bis 28 Jahre",
+   "höchstens zwei Tage",
+   "über 200 Jahre"
+  ],
+  "quellen": "Wikipedia „Teichmolch“"
+ },
+ {
+  "art": "rueckenschwimmer",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Er überwintert als **erwachsenes Tier**. Im Winterteich sind also schon Bewohner.",
+  "frage": "Als was überwintert er?",
+  "antworten": [
+   "als erwachsenes Tier",
+   "nur als Ei im Vogelnest",
+   "als Raupe im Laub"
+  ],
+  "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
+ },
+ {
+  "art": "rueckenschwimmer",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Den **Luftvorrat** trägt er am Hinterleib mit sich. Darum schwimmt er auf dem Rücken.",
+  "frage": "Warum schwimmt er auf dem Rücken?",
+  "antworten": [
+   "wegen der Luft am Hinterleib",
+   "weil er schläft",
+   "weil er die Sonne nicht sehen will"
+  ],
+  "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
+ },
+ {
+  "art": "sumpfdotterblume",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Oft blüht sie im Sommer und Herbst **ein zweites Mal**, etwas schwächer. So haben Insekten länger etwas davon.",
+  "frage": "Was macht sie manchmal im Herbst?",
+  "antworten": [
+   "sie blüht ein zweites Mal",
+   "sie wird zum Baum",
+   "sie trägt rote Beeren"
+  ],
+  "quellen": "Wikipedia „Sumpfdotterblume“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Der Saft kann die **Haut reizen**. Beim Anfassen **Hände waschen**. Frischer Saft kann sogar **Blasen** machen: An nassen Gräben **Handschuhe** tragen."
+  }
+ }
+]
