@@ -245,3 +245,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Serie429 (Offizin-Bild, img/raeume/offizin_alt.webp) eingebaut; nach R71, noch in keinem Paket.
 - 29.12.: 28 doppelte Quizfragen ersetzt (quellen/werkstatt/quizdoppelt/); offene Fälle stehen dort. Noch in keinem Paket.
 - 29.12.: Bastelstube mit Filzen eingebaut (Raum img/raeume/bastel.webp, PLAN fz_s, fz_k, fz_h, Wolle auch von den Schafen). Preise/Nutzen aus dem Konzept. Nach R71, noch in keinem Paket; beim Paket Anleitung und Plakat ergänzen.
+- 29.12.: Paket R72 aus 071544a gegen 132e8b3 (R71 lief laut curl). Enthält: Leiste in einer Zeile, Offizin, 28 Quizfragen und neue Quiz-Fakten, Bastelstube, Weidenruten am Markt (4 Taler). Nächstes Paket gegen 071544a, sobald R72 läuft.
