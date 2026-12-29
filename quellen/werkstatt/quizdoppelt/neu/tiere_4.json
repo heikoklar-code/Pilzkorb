@@ -1,0 +1,225 @@
+[
+ {
+  "art": "eichenprozessionsspinner",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die Natur hat eigene Helfer: Ein großer Käfer, der **Puppenräuber**, jagt solche Raupen. Auch darum lohnt es, Käfer im Wald zu schonen.",
+  "frage": "Welcher Käfer jagt die Raupen?",
+  "antworten": [
+   "der Puppenräuber",
+   "der Mistkäfer beim Dung",
+   "der Maikäfer auf den Buchenblättern"
+  ],
+  "quellen": "Wikipedia „Eichen-Prozessionsspinner“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "**Alte Nester** bleiben **jahrelang gefährlich**. Darin stecken Häutungsreste mit Brennhaaren. Also auch im Herbst und Winter ein Nest nicht berühren. Die Nester **nicht abflammen oder abspritzen**, sonst wirbeln die Haare auf. Fachleute **saugen** sie mit Schutzanzug ab."
+  }
+ },
+ {
+  "art": "eichenprozessionsspinner",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Die Falter fliegen von **Juli bis September**, am meisten im **August**. Danach liegen die Eier schon für das nächste Frühjahr auf den Zweigen.",
+  "frage": "Wann fliegen die meisten Falter?",
+  "antworten": [
+   "im August",
+   "mitten im Januar",
+   "nur an Ostern"
+  ],
+  "quellen": "Wikipedia „Eichen-Prozessionsspinner“"
+ },
+ {
+  "art": "wespe",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Die Deutsche Wespe nagt **verwittertes Holz** von Pfosten und Zäunen und baut daraus ihr **graues** Nest. Wer dort graue Fraßspuren sieht, weiß: Wespen sind am Bauen.",
+  "frage": "Woraus baut die Deutsche Wespe ihr Nest?",
+  "antworten": [
+   "aus verwittertem Holz",
+   "aus lauter kleinen Kieselsteinen",
+   "aus Spinnennetzen und Sand"
+  ],
+  "quellen": "Wikipedia „Deutsche Wespe“"
+ },
+ {
+  "art": "hornisse",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Erwachsene Hornissen trinken **süße Säfte**, nur die Larven bekommen **Fleisch**. Darum siehst du sie oft an verletzter Rinde beim Baumsaft.",
+  "frage": "Wovon ernähren sich erwachsene Hornissen?",
+  "antworten": [
+   "von süßen Säften",
+   "nur von rohem Fleisch",
+   "von Gras und trockenem Heu vom Feld"
+  ],
+  "quellen": "Wikipedia „Hornisse“"
+ },
+ {
+  "art": "zitronenfalter",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Den Zitronenfalter triffst du auch **hoch in den Bergen**, je nach Wärme bis etwa **2800 Meter**.",
+  "frage": "Wie hoch kann er in den Bergen vorkommen?",
+  "antworten": [
+   "bis etwa 2800 Meter",
+   "höchstens 20 Meter über dem Tal",
+   "über 8000 Meter"
+  ],
+  "quellen": "Wikipedia „Zitronenfalter“"
+ },
+ {
+  "art": "zitronenfalter",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Im **April** legt das Weibchen die Eier **einzeln oder zu zweit** an die **Knospen** von Faulbaum und Kreuzdorn. Schneide solche Sträucher dann nicht zurück.",
+  "frage": "Wohin legt das Weibchen die Eier?",
+  "antworten": [
+   "an die Knospen von Faulbaum oder Kreuzdorn",
+   "in den Sand am Ufer eines Bachs",
+   "auf die Blätter von Kohl und Salat"
+  ],
+  "quellen": "Wikipedia „Zitronenfalter“"
+ },
+ {
+  "art": "zitronenfalter",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Beobachte die Balz: Lässt sich das Weibchen **auf den Boden** nieder, kommt es zur **Paarung**. Erzähl das weiter, statt die Falter zu fangen.",
+  "frage": "Was tut das Weibchen vor der Paarung?",
+  "antworten": [
+   "es lässt sich auf den Boden nieder",
+   "es fliegt bis in die höchste Baumkrone",
+   "es taucht in einen Teich"
+  ],
+  "quellen": "NABU „Zitronenfalter: Frühlingsbote mit eingebautem Frostschutz“"
+ },
+ {
+  "art": "weinbergschnecke",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Draußen kann eine Weinbergschnecke etwa **acht Jahre** alt werden. Wer eine aufsammelt, nimmt einem alten Tier viele Jahre.",
+  "frage": "Wie alt wird sie draußen etwa?",
+  "antworten": [
+   "acht Jahre",
+   "nur eine Woche",
+   "zweihundert Jahre"
+  ],
+  "quellen": "Wikipedia „Weinbergschnecke“"
+ },
+ {
+  "art": "weinbergschnecke",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Sie raspelt ihr Futter mit einer **Zunge** voller Zähnchen, rund **40.000** Stück.",
+  "frage": "Womit zerkleinert die Schnecke ihr Futter?",
+  "antworten": [
+   "mit einer Raspelzunge voller Zähnchen",
+   "mit einem harten Schnabel wie ein Vogel",
+   "mit zwei großen Zangen"
+  ],
+  "quellen": "Wikipedia „Weinbergschnecke“"
+ },
+ {
+  "art": "asiatischer_marienkaefer",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "„Marienkäfer fressen nur Läuse“ stimmt nicht: Die Larven des Asiatischen fressen auch **Eier, Larven und Puppen** anderer Marienkäfer.",
+  "frage": "Was fressen seine Larven außer Läusen?",
+  "antworten": [
+   "Eier und Larven anderer Marienkäfer",
+   "nur reife Erdbeeren im Beet",
+   "Holz alter Gartenzäune"
+  ],
+  "quellen": "Wikipedia „Asiatischer Marienkäfer“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "An milden **Herbsttagen** sammeln sich oft **tausende** an **sonnigen Hauswänden**. Sie suchen einen Platz für den Winter, gern in **Mauerritzen** oder unter dem **Dach**. Am Haus selbst richtet er dabei **keinen Schaden** an."
+  }
+ },
+ {
+  "art": "asiatischer_marienkaefer",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Im Winterquartier **frisst und vermehrt** er sich nicht. Er sucht nur einen geschützten Platz und wartet auf das Frühjahr.",
+  "frage": "Was tut er während der Überwinterung?",
+  "antworten": [
+   "nichts fressen und nicht vermehren",
+   "jeden Tag Blattläuse jagen",
+   "neue Eier in die Gardinen legen"
+  ],
+  "quellen": "Wikipedia „Asiatischer Marienkäfer“"
+ },
+ {
+  "art": "schwebfliege",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Ihre Flügel schlagen **bis zu 300 Mal in der Sekunde**, so bleibt sie in der Luft stehen.",
+  "frage": "Wie oft schlagen ihre Flügel pro Sekunde?",
+  "antworten": [
+   "bis zu 300 Mal",
+   "etwa dreimal in der Minute",
+   "gar nicht, sie gleitet nur"
+  ],
+  "quellen": "Wikipedia „Schwebfliegen“"
+ },
+ {
+  "art": "schwebfliege",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Manche Larven leben im Wasser oder in feuchtem Schlamm und atmen durch ein **ausziehbares Rohr**: die **Rattenschwanzlarve**. Kein Grund, sie zu töten.",
+  "frage": "Womit atmet die Rattenschwanzlarve?",
+  "antworten": [
+   "durch ein ausziehbares Atemrohr",
+   "mit zwei großen Lungen wie wir",
+   "durch ihre Fühler"
+  ],
+  "quellen": "Wikipedia „Schwebfliegen“"
+ },
+ {
+  "art": "kaisermantel",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Zu seinen liebsten Blüten gehören auch **Skabiosen**. Wer welche sät, hat im Sommer einen Grund zum Warten.",
+  "frage": "Welche Blüte mag er außerdem gern?",
+  "antworten": [
+   "die Skabiose",
+   "die Tulpe im Blumentopf",
+   "die Sonnenblume auf dem Feld"
+  ],
+  "quellen": "NABU „Silberstrich und Veilchenfan“"
+ },
+ {
+  "art": "regenwurm",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Jedes Körperglied trägt **kurze Borsten**, mit denen sich der Wurm im Gang festhält. Darum lässt er sich schwer herausziehen.",
+  "frage": "Womit hält sich der Wurm im Gang fest?",
+  "antworten": [
+   "mit kurzen Borsten",
+   "mit Saugnäpfen wie ein Krake",
+   "mit kleinen Haken aus Eisen"
+  ],
+  "quellen": "Wikipedia „Regenwürmer“; Folgerung zum Herausziehen allgemein bekannt ⚠"
+ },
+ {
+  "art": "ohrwurm",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Der Ohrwurm ist ein **Allesfresser**: auch Samen, Pflanzenteile und **abgestorbenes Material** stehen auf seinem Plan.",
+  "frage": "Was für ein Esser ist der Ohrwurm?",
+  "antworten": [
+   "ein Allesfresser",
+   "er frisst nur Honig",
+   "er frisst gar nichts und lebt von der Luft"
+  ],
+  "quellen": "Wikipedia „Gemeiner Ohrwurm“",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 1,
+   "text": "Ein **Ohrwurmtopf** ist ein **Tontopf** mit Holzwolle, mit der Öffnung nach unten in den Baum gehängt. Er muss **Ast oder Stamm berühren**, sonst finden die Tiere nicht hinein. **Kein Plastik**, das wird zu heiß. Die Holzwolle alle **ein bis zwei Jahre** erneuern."
+  }
+ }
+]
