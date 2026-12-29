@@ -28,9 +28,9 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief Äsche“; BfN, Natura-2000-Steckbrief Äsche.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Eine ausgewachsene Äsche wird etwa **einen halben Meter** lang und bis zu **1,5 kg** schwer.
-   - Frage: Wie lang wird eine ausgewachsene Äsche etwa?
-   - ✔ etwa einen halben Meter · ✘ nur so lang wie ein Fingernagel · ✘ so lang wie ein Ruderboot
+1. Bei Gefahr sucht die Äsche, anders als die Bachforelle, **keine Deckung unter Steinen**. Ein Fisch, der frei in der Strömung stehen bleibt, ist darum oft eine Äsche.
+   - Frage: Wie verhält sich die Äsche bei Gefahr?
+   - ✔ sie sucht kein Versteck unter Steinen · ✘ sie vergräbt sich sofort tief im Kies · ✘ sie springt ans Ufer und stellt sich tot
 2. Die Äsche hat **viel größere Schuppen** als die Forelle. Bei der Forelle sind sie so klein, dass man sie kaum sieht.
    - Frage: Wie unterscheiden sich die Schuppen von Äsche und Forelle?
    - ✔ Die Äsche hat deutlich größere Schuppen. · ✘ Die Äsche hat gar keine Schuppen. · ✘ Beide haben gleich große Schuppen.
@@ -38,7 +38,7 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
    - Frage: Woran erkennt man ein Äschen-Männchen?
    - ✔ an der größeren, nach hinten ausgezogenen Fahne · ✘ an einem roten Bauch · ✘ an einem Bart am Maul
 
-Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Äsche“ (Name); NABU „Empfindlicher Kieslaicher in klaren Bächen“.
+Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Äsche“ (Name); NABU „Empfindlicher Kieslaicher in klaren Bächen“; Wikipedia „Europäische Äsche“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Äsche gehört zu den ersten Fischen, die verschwinden, wenn sich ein Fluss verschlechtert. Darum gilt sie als **Zeigerart**: Ein Fluss, in dem sich Äschen noch **selbst vermehren**, ist meist in gutem Zustand.
@@ -67,9 +67,9 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 Quellen: Anlage zu § 11 AVBayFiG und § 11 AVBayFiG (Regeln im Erlaubnisschein); BfR „Fangen Sie sich nichts ein: Verbrauchertipps im Umgang mit Fisch“; BfR-Merkblatt „Wie frisch ist der Fisch?“; Tierschutz-Schlachtverordnung § 12. ⚠ Das Schuppen ist allgemeines Küchenwissen, eine eigene Behördenquelle dazu habe ich nicht gefunden; Wikipedia „Europäische Äsche“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher nutzte man das Fett der Äsche als **„Äschenschmalz“**.
-   - Frage: Wozu diente früher das Äschenschmalz?
-   - ✔ es war das Fett der Äsche, das man nutzte · ✘ ein Brot aus Fischmehl · ✘ ein Netz aus Sehnen
+1. „Ein Bestand erholt sich schnell“ stimmt bei der Äsche nicht: Sie **wächst langsam**. Jede entnommene fehlt darum lange.
+   - Frage: Warum fehlt eine entnommene Äsche lange?
+   - ✔ weil Äschen langsam wachsen · ✘ weil sie nur alle hundert Jahre laicht · ✘ weil sie im Winter ins Meer wandert
 2. Früher füllte man Flüsse oft mit Äschen aus **weit entfernten Zuchten** auf. Die Äschen jedes Flussgebiets sind aber an ihr Wasser angepasst, darum soll Besatz nur mit Fischen **aus demselben Flussgebiet** und nur durch den Fischereiberechtigten geschehen.
    - Frage: Mit welchen Äschen sollte man einen Fluss besetzen?
    - ✔ mit Äschen aus demselben Flussgebiet · ✘ mit den größten Äschen aus fernen Zuchten · ✘ mit Äschen aus möglichst vielen Ländern

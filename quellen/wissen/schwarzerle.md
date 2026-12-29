@@ -83,9 +83,9 @@ Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald
 1. Die Erlenzäpfchen bleiben über den Winter am Baum. **Erlenzeisig und Stieglitz** holen sich daraus die Samen.
    - Frage: Welche Vögel finden im Winter Futter an der Erle?
    - ✔ Erlenzeisig und Stieglitz · ✘ Seeadler und Uhu · ✘ Storch und Kranich
-2. Die Schwarzerle wird meist **bis 30 Meter** hoch, selten 40, und lebt nur etwa **120 Jahre**.
-   - Frage: Wie alt wird die Schwarzerle höchstens etwa?
-   - ✔ etwa 120 Jahre · ✘ über 1000 Jahre · ✘ fünf Jahre
+2. Ein Eipilz lässt Erlen am Ufer sterben. Er dringt über **Wunden am Stammfuß** und die Wurzeln ein. Darum dort **nichts verletzen**, etwa beim Mähen.
+   - Frage: Worauf achtest du bei Erlen besonders?
+   - ✔ Stammfuß und Wurzeln nicht verletzen · ✘ jede Erle im Sommer kräftig kalken · ✘ Laub darunter jeden Tag verbrennen
 3. Wo der **Biber** wohnt, nagt er gern Erlen um. Das ist meist kein Ende: Sie **treibt aus dem Stumpf wieder aus**, und an neuen Biberteichen siedeln bald **junge Erlen**. Biber sind **streng geschützt** und werden nicht gestört.
    - Frage: Ein Biber hat eine Erle umgenagt. Was passiert mit der Erle?
    - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer ab, und die Erle verschwindet vom Bach. · ✘ Sie wächst nie wieder an diesem Bach.

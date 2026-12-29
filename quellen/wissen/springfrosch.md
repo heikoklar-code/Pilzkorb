@@ -67,9 +67,9 @@ Quellen: BfN, Merkblatt „Springfrosch“ (Rana dalmatina); NABU, Artenporträt
 Quellen: LfL Bayern, Merkblatt „Springfrosch“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Sein Name stimmt: Mit den langen Hinterbeinen macht er Sätze von **ein bis zwei Metern**.
-   - Frage: Wie weit kann der Springfrosch springen?
-   - ✔ ein bis zwei Meter · ✘ höchstens drei Zentimeter · ✘ über zwanzig Meter
+1. Eine große Gefahr ist der **Verkehr**: Auf dem Weg zum Laichtümpel muss er oft über Straßen. Fahr an Waldteichen im Frühling abends **langsam**.
+   - Frage: Was hilft ihm im Frühling an Waldteichen?
+   - ✔ abends langsam fahren · ✘ ihn weit weg in die Stadt tragen · ✘ nachts mit Fernlicht anhalten
 2. „Ein Tümpel, der **austrocknet**, taugt nichts.“ **Nicht immer**: Fällt er gelegentlich im Winter trocken, hält das **Fische** fern.
    - Frage: Wann kann Austrocknen nützen?
    - ✔ gelegentlich im Winter, gegen Fische · ✘ jedes Jahr im April zur Laichzeit · ✘ immer dann, wenn die Larven schwimmen

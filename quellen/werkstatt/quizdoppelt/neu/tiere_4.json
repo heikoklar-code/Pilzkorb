@@ -60,14 +60,14 @@
   "art": "zitronenfalter",
   "stufe": 5,
   "nr": 3,
-  "fakt": "Den Zitronenfalter triffst du auch **hoch in den Bergen**, je nach Wärme bis etwa **2800 Meter**.",
-  "frage": "Wie hoch kann er in den Bergen vorkommen?",
+  "fakt": "Willst du ihn füttern, lass **Wiesen-Flockenblume, Disteln und Klee** blühen und setz **Schlüsselblumen** für das Frühjahr. Dort saugt er Nektar.",
+  "frage": "Welche Blüten helfen dem Zitronenfalter?",
   "antworten": [
-   "bis etwa 2800 Meter",
-   "höchstens 20 Meter über dem Tal",
-   "über 8000 Meter"
+   "Flockenblume, Disteln und Klee",
+   "nur gefüllte Zierrosen ohne Nektar",
+   "Moos und Farn im Schatten"
   ],
-  "quellen": "Wikipedia „Zitronenfalter“"
+  "quellen": "naturadb.de „Zitronenfalter“ (Blütenbesuch)"
  },
  {
   "art": "zitronenfalter",
@@ -156,12 +156,12 @@
   "art": "schwebfliege",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Die Hainschwebfliege trägt auf dem Hinterleib **breite schwarze Binden** im Wechsel mit **schmalen Linien**, ein bisschen wie ein Schnurrbart.",
-  "frage": "Woran erkennst du die Hainschwebfliege?",
+  "fakt": "Gehen die Läuse aus, fressen die Larven der Hainschwebfliege auch **Larven von Blattwespen**. Sie helfen dir also nicht nur gegen Läuse.",
+  "frage": "Was fressen die Larven, wenn die Läuse fehlen?",
   "antworten": [
-   "an breiten Binden und schmalen Linien",
-   "an einem einzigen großen roten Punkt",
-   "an einem ganz schwarzen Hinterleib"
+   "Larven von Blattwespen",
+   "die Wurzeln vom Gemüse",
+   "reife Erdbeeren im Beet"
   ],
   "quellen": "Wikipedia „Hainschwebfliege“"
  },

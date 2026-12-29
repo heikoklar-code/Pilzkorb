@@ -73,9 +73,9 @@ Quellen: NABU Bauanleitungen „Starenkasten“
 2. „Stare legen grüne Kräuter ins Nest **gegen Ungeziefer**“ ist nicht sicher belegt. In einer Untersuchung half das Grün den Jungen **nicht**. Vermutlich wirbt das Männchen damit **um ein Weibchen**.
    - Frage: Wozu dient das Grün im Starennest vermutlich?
    - ✔ zum Werben um ein Weibchen · ✘ als Futter für die Jungen · ✘ als Dach gegen Regen
-3. Am Berliner Dom schlafen im Sommer bis zu **40.000 Stare** gemeinsam. Wer das sieht, erlebt ein Naturschauspiel mitten in der Stadt.
-   - Frage: Wie viele Stare schlafen dort bis zu gemeinsam?
-   - ✔ bis zu 40.000 · ✘ nur zwei Paare · ✘ eine Milliarde
+3. Früher hielten sich viele ärmere Familien **Stare in der Stube**: Sie lernten **Melodien nachpfeifen** und sogar Wörter. Heute bleiben Wildvögel draußen.
+   - Frage: Was lernten Stare in der Stube?
+   - ✔ Melodien nachpfeifen · ✘ Mäuse im Keller fangen · ✘ Eier für die Küche legen
 
 Quellen: NABU „Vogelporträt Star“; LBV „Star“; US Geological Survey, „Ectoparasitism and the role of green nesting material in the European starling“; Wikipedia „Star“; Wikipedia „Star (Art)“.
 

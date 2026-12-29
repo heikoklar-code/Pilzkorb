@@ -70,9 +70,9 @@ Quellen: NABU „Nistkästen selber bauen“ und Bauanleitung Höhlenbrüter-Nis
 1. Alte Meinung: Wer Samen wegträgt, **raubt** dem Wald etwas. Geprüft: Aus **vergessenen Verstecken** keimen neue Bäume. So pflanzt der Kleiber **Buchen, Hainbuchen und sogar Eiben** in Felsspalten und Mauerfugen.
    - Frage: Was geschieht mit vergessenen Vorräten des Kleibers?
    - ✔ Aus ihnen können neue Bäume keimen. · ✘ Sie verfaulen immer ohne Nutzen. · ✘ Sie vergiften den Waldboden.
-2. In Deutschland brüten rund **730.000 bis 950.000** Kleiber-Paare. Den „Kletterer kopfunter“ kannst du also fast in jedem alten Wald sehen.
-   - Frage: Wie viele Kleiber-Paare brüten etwa bei uns?
-   - ✔ 730.000 bis 950.000 · ✘ nur ein paar Dutzend · ✘ mehr als zehn Milliarden
+2. Hör genau hin: Bei der Futtersuche ruft er ein feines **„sit“**, bei Aufregung ein lautes **„twett“** in kurzen Serien. So merkst du, ob ihn etwas stört.
+   - Frage: Welcher Ruf zeigt Aufregung?
+   - ✔ das laute „twett“ in Serien · ✘ ein langes, tiefes Heulen · ✘ er ist dann immer ganz still
 3. Findest du in einer **Rindenspalte** eine eingeklemmte **Haselnuss oder Eichel** mit einem Loch, war oft ein Kleiber hier. Andere Spuren: Ein **Eichhörnchen** sprengt die Haselnuss in zwei Hälften, Haselmaus und Waldmaus nagen ein **rundes Loch**.
    - Frage: Eine Nuss steckt in einer Rindenspalte und ist aufgehackt. Wer war es oft?
    - ✔ ein Kleiber · ✘ ein hungriger Fuchs · ✘ ein Reh

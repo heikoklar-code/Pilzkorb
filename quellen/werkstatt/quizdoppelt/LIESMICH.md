@@ -29,3 +29,9 @@ Nicht mitgezählt: Fragen, die ein Merkmal zum Unterscheiden von einem Doppelgä
 - Für den Einbau: alle `neu/*.json` in `quellen/wissen/<art>.md` übernehmen (späteren Fakt samt Frage und Quelle ersetzen, `erweitert.text` in den früheren Fakt), dann `python3 quellen/wissen/bauen.py`. Mehrere Einträge mit gleichem `erweitert` haben denselben Text.
 - Geprüft: jeder Platz aus `fundliste.txt` genau einmal, kein ersetzter Platz wird erweitert, keine widersprüchlichen Erweiterungen; 279 von 338 Fragen haben eine längere falsche Antwort.
 - Am 29.12. ins Spiel übernommen (quellen/wissen und index.html), noch in keinem Paket.
+
+## Nachgebessert am 29.12.: 74 schwache Fakten ersetzt
+`schwach.json` nennt die 74 Plätze (Art, Stufe, Nummer). In `neu/*.json` stehen dort jetzt neue Fakten mit Frage, Antworten und Quelle.
+- Für den Einbau: nur diese 74 Plätze noch einmal nach `quellen/wissen/<art>.md` übernehmen (Fakt, Frage, Antworten, Quelle), dann `python3 quellen/wissen/bauen.py`.
+- `erweitert` ist schon eingebaut, nicht noch einmal anwenden.
+- Stufenbilder dieser Plätze prüfen: Sie zeigen vielleicht noch den alten Fakt.

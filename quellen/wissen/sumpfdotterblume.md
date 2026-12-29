@@ -67,9 +67,9 @@ Quellen: Wikipedia englisch „Caltha palustris“ (Bälge, Regenausbreitung, Sc
 Quellen: BfR „Risiko Pflanze: Einschätzung und Hinweise“ (Erste Hilfe); Wikipedia englisch „Caltha palustris“ (Hautblasen); naturadb „Caltha palustris“ (gefüllte Sorten); Wikipedia „Sumpfdotterblume“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ihre Stängel sind **hohl und kahl**. Sie wird 15 bis 60 cm hoch.
-   - Frage: Wie ist der Stängel gebaut?
-   - ✔ hohl und ohne Haare · ✘ hart wie Holz · ✘ dicht behaart und voller Dornen
+1. Alter Brauch: An **Walpurgis** streute man die Blüten vor die **Stalltür**, gegen Hexen. Heute lässt man sie besser in der Wiese stehen.
+   - Frage: Wohin streute man sie an Walpurgis?
+   - ✔ vor die Stalltür · ✘ in die Suppe am Abend · ✘ auf den First vom Dach
 2. Ihr Gift **Protoanemonin** verliert beim **Trocknen** die Wirkung. Darum ist ein wenig davon im **Heu** kaum ein Problem, frisch auf der **Weide** kann sie dem Vieh aber schaden.
    - Frage: Wann ist die Pflanze für das Vieh gefährlicher?
    - ✔ frisch auf der Weide · ✘ trocken im Heu · ✘ gar nicht, sie ist harmlos

@@ -73,9 +73,9 @@ Quellen: LWF Wissen 84 „Beiträge zur Robinie“ (etwa 200 kg Honig je Hektar,
 2. Robinienhonig (im Handel „Akazienhonig“) **kristallisiert nur langsam**, weil er viel Fruchtzucker enthält.
    - Frage: Was ist am Robinienhonig besonders?
    - ✔ er bleibt lange flüssig · ✘ er ist immer hart wie Stein · ✘ er schmeckt bitter nach Rinde
-3. Freistehend wird die Robinie **12 bis 20**, im Wald 20 bis 30 Meter hoch.
-   - Frage: Wie hoch wird sie freistehend?
-   - ✔ 12 bis 20 Meter · ✘ höchstens 1 Meter · ✘ über 150 Meter
+3. Aus Robinienholz machte man **Pfähle für den Weinberg**, weil es lange hält.
+   - Frage: Wofür nutzten Winzer das Holz?
+   - ✔ für Pfähle im Weinberg · ✘ als Korken für Flaschen · ✘ als Futter für die Reben
 
 Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean Robin 1601); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“; waldwissen.net „Management der invasiven Robinie“; Wikipedia „Gewöhnliche Robinie“.
 

@@ -31,9 +31,9 @@ Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“ (Areal Alpen; natürl
 1. Oft wird die **Japanische Lärche** gepflanzt. Ihre **Zapfenschuppen** sind am Rand **nach außen umgebogen**, so dass der Zapfen wie eine kleine **Rosette** aussieht. Junge Triebe sind **rotbraun**, oft bläulich bereift, die Nadeln **bläulich grün**. Bei der Europäischen Lärche sind die Triebe **gelbbraun** und die Zapfenschuppen gerade.
    - Frage: Woran erkennst du die Zapfen der Japanischen Lärche?
    - ✔ Die Schuppen sind nach außen umgebogen wie eine Rosette. · ✘ Sie hängen lang nach unten. · ✘ Sie zerfallen am Baum.
-2. Verletzte Wurzeln der Lärche **verharzen schnell**. Darum fault ihre Wurzel selten.
-   - Frage: Was passiert bei Wurzelverletzungen?
-   - ✔ sie verharzen schnell · ✘ sie fallen ab und wachsen neu als Blätter · ✘ der ganze Baum wird weiß
+2. Die häufig gepflanzte **Japanische Lärche** erkennst du auch an ihren **rötlichen jungen Trieben**. Die Europäische hat keine.
+   - Frage: Welche Triebe hat die Japanische Lärche?
+   - ✔ rötliche · ✘ leuchtend blaue mit Stacheln · ✘ gar keine, sie treibt nie aus
 3. Bei der **Waldkiefer** stehen immer **zwei lange Nadeln** zusammen in einer Scheide. Die Lärche hat dagegen **viele kurze, weiche** Nadeln in einem Büschel.
    - Frage: Wie viele Nadeln stehen bei der Waldkiefer zusammen?
    - ✔ zwei · ✘ zwanzig bis vierzig · ✘ eine
@@ -67,12 +67,12 @@ Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling st
 Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes heimisches Nadelholz; Kernholz ohne chemischen Holzschutz; Splint anfällig); LWF Wissen 69 „Das Holz der Lärche“; proHolz Austria „Holz im Garten“; Funkenflug: Ratgeber-Angaben (t-online „Fichte: Brennholz zum Anheizen“), ⚠ nicht in einer Fachquelle eigens für Lärche gefunden.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine Lärche kann **bis etwa 600 Jahre** alt werden, ein in der Schweiz gefällter Baum hatte 686 Ringe.
-   - Frage: Wie alt kann eine Lärche werden?
-   - ✔ etwa 600 Jahre · ✘ höchstens zehn · ✘ über 100 000
-2. Die höchsten Lärchen werden **über 50 Meter** hoch.
-   - Frage: Wie hoch können Lärchen werden?
-   - ✔ über 50 Meter · ✘ nicht höher als ein Zaun · ✘ über 1000 Meter
+1. Viele lichte **Lärchenwälder der Alpen** sind durch **Weidewirtschaft** entstanden: Man räumte Fichten und Zirben für das Vieh heraus.
+   - Frage: Wie entstanden viele Lärchenwälder der Alpen?
+   - ✔ durch die Viehweide · ✘ durch einen großen Meeresspiegel · ✘ weil man nur Eichen pflanzte
+2. Aus Lärchenharz gewann man **Lärchenterpentin**. Es kam früher in **Salben und Pflaster**, etwa bei Furunkeln. Mehr dazu in der Heilkunde.
+   - Frage: Wohin kam das Lärchenterpentin früher?
+   - ✔ in Salben und Pflaster · ✘ in den Brotteig als Treibmittel · ✘ in Trinkbrunnen gegen Frost
 3. Früher **bohrte man Lärchen an**, um ihr Harz zu gewinnen, zum Beispiel für **Lacke und Kleber**. Heute gilt: Lebende Bäume nicht anbohren oder anritzen und Harz nicht tief abkratzen. Das Harz **verschließt die Wunden** des Baumes und schützt ihn vor Pilzen und Bakterien. Wofür man Lärchenharz früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Warum kratzt man Harz nicht tief von einer lebenden Lärche ab?
    - ✔ Das Harz verschließt die Wunde und schützt den Baum vor Pilzen. · ✘ Weil das Harz an der Luft giftig wird. · ✘ Weil der Baum sonst im Winter grün bleibt.

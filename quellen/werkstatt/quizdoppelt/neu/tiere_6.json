@@ -117,12 +117,12 @@
   "art": "zaunkoenig",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Draußen lebt ein Zaunkönig im Schnitt nur **drei bis vier Jahre**. Jede Brut zählt also.",
-  "frage": "Wie alt wird ein Zaunkönig im Schnitt?",
+  "fakt": "Er singt sogar **mitten im Winter**, nur leiser und seltener. Darum nannte man ihn früher auch **Schneekönig**.",
+  "frage": "Wann kannst du ihn sogar singen hören?",
   "antworten": [
-   "drei bis vier Jahre",
-   "zwanzig bis dreißig",
-   "nur ein paar Stunden"
+   "auch mitten im Winter",
+   "nur in der ersten Maiwoche",
+   "nur nachts bei Vollmond"
   ],
   "quellen": "Wikipedia „Zaunkönig“",
   "erweitert": {

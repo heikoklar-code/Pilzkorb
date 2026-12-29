@@ -70,9 +70,9 @@ Quellen: gartenjournal.net „Sauerampfer essen“; Utopia „Oxalsäure“; ök
 1. Nach dem Winter war er früher ein begehrtes **frisches Grün** mit **Vitamin C**, als es kaum frisches Gemüse gab.
    - Frage: Warum war er früher im Frühling begehrt?
    - ✔ als frisches Grün mit Vitamin C · ✘ als Ersatz für teures Salz · ✘ weil er das Herdfeuer anfachte
-2. Schon **Ägypter, Griechen und Römer** aßen Sauerampfer, um **fettreiche Festmahle** auszugleichen.
-   - Frage: Wozu aßen die Römer Sauerampfer beim Festmahl?
-   - ✔ als Ausgleich zu fettem Essen · ✘ um danach schneller einschlafen zu können · ✘ als Salz für den Wein
+2. Im **Mittelalter** galt er als Mittel gegen **Fieber**, und Seefahrer kannten ihn gegen **Skorbut**, die Mangelkrankheit ohne Vitamin C.
+   - Frage: Wogegen kannten Seefahrer den Sauerampfer?
+   - ✔ gegen Skorbut · ✘ gegen Seekrankheit bei Sturm · ✘ gegen Sonnenbrand an Deck
 3. Haltbar machst du ihn besser durch **Einfrieren** als durch Trocknen. Beim Trocknen geht viel vom Geschmack verloren.
    - Frage: Wie hält er sich am besten?
    - ✔ eingefroren · ✘ in der Sonne getrocknet · ✘ offen auf der Fensterbank

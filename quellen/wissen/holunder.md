@@ -80,9 +80,9 @@ Quellen: Ökotest „Holunderbeeren pflücken“ (ganze Dolden, Gabel, unreife u
 Quellen: test.de „Rezept des Monats“ (Hollerküchle als Rezept mit Tradition); Tagesspiegel „So wird der Holler noch doller“ und Bergwelten „Toller Holler“ (Stiel als Griff); REWE Lexikon „Holunderblüten“ und Apotheken Umschau „Holunder“ (im Norden „Flieder“); Landesportal Schleswig-Holstein „Traditionelle norddeutsche Küche: Suppen“ (Fliederbeersuppe); Utopia „Holunderblütensekt selber machen“ (Plastikflaschen zu drei Vierteln füllen, Glas kann platzen, kühl lagern); t-online „Warum Weinflaschen explodieren können“ (Druck durch Gärung); AGES „Holunderblüten“ und AGRICOLA-Infoblatt (Fällverbot im Volksglauben).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein Schwarzer Holunder kann etwa **100 Jahre** alt werden. Ein Strauch am Haus begleitet also mehrere Generationen.
-   - Frage: Wie alt kann ein Schwarzer Holunder werden?
-   - ✔ etwa 100 Jahre · ✘ nur ein einziges Jahr · ✘ etwa 2000 Jahre wie ein Mammutbaum
+1. „**Vor dem Holunder den Hut ziehen**“, sagte man früher: Er galt als Schutz für Haus und Hof, und ihn umzuhauen sollte Unglück bringen.
+   - Frage: Was sagte man früher über den Holunder?
+   - ✔ man soll den Hut vor ihm ziehen · ✘ man soll ihn jedes Jahr fällen · ✘ man soll ihn nie ansehen
 2. Blüten und Beeren kommen vor allem an **kräftigen Trieben aus dem Vorjahr**. Nach der Ernte nimmt man altes Holz weg und lässt etwa **10 bis 12** junge Triebe stehen. Aus abgeschnittenen, etwa **20 cm** langen, bleistiftdicken Stücken mit zwei Knospenpaaren wachsen im Winter gesteckt neue Sträucher.
    - Frage: Welche Triebe lässt du beim Holunderschnitt für die nächste Ernte stehen?
    - ✔ kräftige junge Triebe, die ein Jahr alt sind · ✘ nur die ältesten Äste mit rissiger Rinde · ✘ keine, Holunder blüht nur am alten Stamm

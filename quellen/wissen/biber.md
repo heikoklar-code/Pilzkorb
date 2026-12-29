@@ -70,9 +70,9 @@ Quellen: Praxisfibel zum Biber (BOKU Wien); LWF Bayern, Merkblatt „Biber“ (a
 1. Früher jagte man ihn wegen **Pelz**, **Bibergeil** (Duftdrüsensaft, als Arznei gehandelt) und als **Fastenspeise**, weil man ihn wegen des Schuppenschwanzes zum Fisch erklärte. So war er in weiten Teilen Europas **ausgerottet**.
    - Frage: Warum durfte man den Biber früher in der Fastenzeit essen?
    - ✔ Man zählte ihn wegen des Schuppenschwanzes zu den Fischen. · ✘ Man hielt ihn wegen seiner Größe für einen Vogel. · ✘ Er galt als Pflanze, weil er nur Rinde frisst.
-2. Die flache **Kelle** ist nicht nur Ruder: Sie speichert auch **Fett** als Vorrat.
-   - Frage: Wozu dient die Kelle neben dem Steuern?
-   - ✔ als Fettdepot · ✘ als Schaufel für Fische · ✘ als Ohr
+2. Biber nutzen **Wasserstraßen**, auf denen sie ihr Holz schwimmend transportieren. Solche Rinnen am Ufer verraten ein Revier.
+   - Frage: Wozu dienen Biber-Wasserstraßen?
+   - ✔ um Holz schwimmend zu befördern · ✘ um Fische in Netze zu treiben · ✘ um im Winter Schlittschuh zu laufen
 3. Er hält **keinen Winterschlaf**. Im Herbst legt er darum oft ein **Nahrungsfloß** aus Ästen im Wasser an, das er auch bei Eis erreicht. Wer so einen Asthaufen am Bau sieht, hat ein besetztes Revier vor sich.
    - Frage: Wozu dient der Asthaufen, den der Biber im Herbst im Wasser anlegt?
    - ✔ als Futtervorrat für den Winter · ✘ als Falle für vorbeischwimmende Fische · ✘ als Brücke für die Jungen ans Ufer

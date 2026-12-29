@@ -80,12 +80,12 @@ Quellen: LWF Wissen 34, „Das Holz der Esche: Eigenschaften und Verwendung“ (
 Quellen: Wikipedia „Gemeine Esche“ und „Schneiteln“; LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Rückschnitt sinnlos, jährliche Neuinfektion); LWF Wissen 34 „Das Holz der Esche“ (Biegen nach dem Dämpfen, Braunkern ohne Einfluss auf die Festigkeit).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eine Esche kann etwa **250 bis 300 Jahre** alt werden. Solche alten Bäume sind als Saatgutspender besonders wertvoll.
-   - Frage: Wie alt kann eine Esche werden?
-   - ✔ 250 bis 300 Jahre · ✘ nur drei Jahre · ✘ zehntausend Jahre
-2. Die Esche zählt zu den höchsten Laubbäumen bei uns: **über 40 Meter**.
-   - Frage: Wie hoch kann eine Esche werden?
-   - ✔ über 40 Meter · ✘ kaum 2 Meter · ✘ höher als 500 Meter
+1. Wer Eschen aussät, braucht Geduld: Die Samen ruhen etwa **zwei Winter**, bevor sie keimen.
+   - Frage: Wie lange ruhen Eschensamen meist?
+   - ✔ etwa zwei Winter · ✘ nur eine Nacht · ✘ mindestens hundert Jahre
+2. In der nordischen Sage ist der **Weltenbaum Yggdrasil** eine Esche. Das ist eine schöne Geschichte zum Weitererzählen.
+   - Frage: Welcher Baum ist in der Sage der Weltenbaum?
+   - ✔ eine Esche · ✘ eine Kiefer am Meer · ✘ ein Apfelbaum im Garten
 3. Aus dem Osten breitet sich zusätzlich der **Asiatische Eschenprachtkäfer** in Europa aus. ⚠ Wer an Eschen ungewöhnliche Fraßgänge unter der Rinde oder einen unbekannten grün schimmernden Käfer sieht, meldet das dem **Pflanzenschutzdienst** oder Forstamt.
    - Frage: Was tust du bei Verdacht auf einen fremden Eschen-Schädling?
    - ✔ dem Pflanzenschutzdienst melden · ✘ das Holz schnell weit wegfahren · ✘ bis zum nächsten Jahr abwarten

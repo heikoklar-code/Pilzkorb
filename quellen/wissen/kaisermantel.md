@@ -86,10 +86,10 @@ Quellen: Landesanstalt für Umwelt Baden-Württemberg (LUBW), Liste der geschüt
 2. Beim **Tagfalter-Monitoring** geht man von **April bis September** einmal pro Woche **dieselbe Strecke** ab, zwischen 10 und 17 Uhr, und zählt alle Falter. Jeder kann mitmachen (UFZ).
    - Frage: Warum geht man beim Zählen immer dieselbe Strecke?
    - ✔ damit die Jahre vergleichbar sind · ✘ damit die Falter sich daran gewöhnen · ✘ damit man nicht nass werden kann
-3. Zu seinen liebsten Blüten gehören auch **Skabiosen**. Wer welche sät, hat im Sommer einen Grund zum Warten.
-   - Frage: Welche Blüte mag er außerdem gern?
-   - ✔ die Skabiose · ✘ die Tulpe im Blumentopf · ✘ die Sonnenblume auf dem Feld
+3. Ihm hilft ein **lichter Mischwald** mit Blüten an Wegen und Lichtungen. In dicht gepflanzten, dunklen Fichtenforsten fehlen ihm Veilchen und Futter.
+   - Frage: Welcher Wald hilft ihm am meisten?
+   - ✔ ein lichter Mischwald · ✘ ein dichter, dunkler Fichtenforst · ✘ ein Kahlschlag ganz ohne Pflanzen
 
-Quellen: naturadb.de (Rote Liste: ungefährdet); Naturpark Sauerland-Rothaargebirge, „Kaisermantel“ (Bestand nimmt ab); UFZ, Tagfalter-Monitoring Deutschland; NABU „Der Kaisermantel im Porträt“; NABU „Silberstrich und Veilchenfan“.
+Quellen: naturadb.de (Rote Liste: ungefährdet); Naturpark Sauerland-Rothaargebirge, „Kaisermantel“ (Bestand nimmt ab); UFZ, Tagfalter-Monitoring Deutschland; NABU „Der Kaisermantel im Porträt“; NABU „Silberstrich und Veilchenfan“; BUND „Der Kaisermantel ist der Schmetterling des Jahres 2022“.
 
 (Geprüft am 26.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

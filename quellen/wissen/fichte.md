@@ -34,9 +34,9 @@ Quellen: Deutscher Alpenverein „Die Fichte“; LWF Bayern „Die Fichte: Verwa
 2. **Tannenzapfen** stehen **aufrecht** auf den Zweigen und **zerfallen am Baum**. Zurück bleibt nur eine Spindel. Darum findet man fast nie ganze Tannenzapfen am Boden.
    - Frage: Wie stehen Tannenzapfen am Baum?
    - ✔ aufrecht, sie zerfallen am Baum · ✘ hängend, sie fallen ganz herunter · ✘ gar nicht, Tannen haben keine Zapfen
-3. Eine Fichte kann **bis etwa 600 Jahre** alt werden. In Forsten wird sie aber meist viel früher geerntet.
-   - Frage: Wie alt kann eine Fichte werden?
-   - ✔ bis etwa 600 Jahre · ✘ höchstens fünf Jahre · ✘ über eine Million Jahre
+3. Rolle eine Nadel zwischen den Fingern: Die **Fichtennadel ist vierkantig** und spitz und sitzt auf einem kleinen braunen Stielchen. Darum fühlen sich kahle Zweige rau an.
+   - Frage: Wie fühlt sich eine Fichtennadel beim Rollen an?
+   - ✔ vierkantig und spitz · ✘ ganz flach und weich · ✘ rund wie ein Schlauch und klebrig
    
 Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; obi.at „Tanne und Fichte unterscheiden“; Waldpädagogik Sachsen „Fichte und Tanne“; gartenjournal.net „Fichte essen“ (Eibe als Verwechslungsgefahr); Wikipedia „Gemeine Fichte“; Erntealter in Forsten allgemein bekannt ⚠.
 

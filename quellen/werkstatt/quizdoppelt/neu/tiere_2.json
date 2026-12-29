@@ -78,12 +78,12 @@
   "art": "wildkaninchen",
   "stufe": 3,
   "nr": 2,
-  "fakt": "Wildkaninchen werden **höchstens neun Jahre** alt. Die meisten sterben lange vorher.",
-  "frage": "Wie alt wird ein Wildkaninchen höchstens?",
+  "fakt": "Die Zucht der **Hauskaninchen** begann wohl in **französischen Klöstern**, im ersten Jahrtausend. Ihre wilden Vorfahren sind die Kaninchen.",
+  "frage": "Wo begann wohl die Kaninchenzucht?",
   "antworten": [
-   "neun Jahre",
-   "genau einen Sommer",
-   "mehr als fünfzig Jahre"
+   "in französischen Klöstern",
+   "auf den Schiffen der Wikinger",
+   "in den Bergwerken Englands"
   ],
   "quellen": "Wikipedia „Wildkaninchen“",
   "erweitert": {
@@ -96,12 +96,12 @@
   "art": "waldeidechse",
   "stufe": 7,
   "nr": 1,
-  "fakt": "In Siedlungsnähe holen **freilaufende Katzen** viele Eidechsen. Gib ihnen **Verstecke** aus Steinen, in die keine Pfote passt.",
-  "frage": "Wer holt nahe bei Häusern viele Eidechsen?",
+  "fakt": "**Gift gegen Insekten** nimmt ihr die Beute und schadet den Beständen. Am Waldrand und im Garten daneben lässt du es darum weg.",
+  "frage": "Warum verzichtest du dort auf Insektengift?",
   "antworten": [
-   "freilaufende Katzen",
-   "Regenwürmer aus dem Beet",
-   "Honigbienen aus dem Stock"
+   "es nimmt ihr die Beute",
+   "es färbt ihre Schuppen blau",
+   "es lässt die Sonne schwächer scheinen"
   ],
   "quellen": "Wikipedia „Waldeidechse“",
   "erweitert": {

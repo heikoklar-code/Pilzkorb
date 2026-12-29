@@ -54,9 +54,9 @@ Quellen: vorhandene Datei `haselnuss.md` (Hasel blüht ab Januar oder Februar, K
 Quellen: LWF Bayern „Zur tierökologischen Bedeutung der Salweide“ (fast 60 Wildbienenarten, 10 nur an Weiden; 37 Falterarten; Laub verbessert den Humus); Naturschutzzentrum Erzgebirge „Steckbrief Großer Schillerfalter“ (Überwinterung der Raupe auf den Zweigen, Verpuppung Mai oder Juni).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die Rinde der Salweide nutzt man in der **Gerberei**.
-   - Frage: Wofür wird die Rinde genutzt?
-   - ✔ in der Gerberei · ✘ als Zuckerersatz · ✘ zur Herstellung von Glas
+1. **Imker** pflanzen die Salweide gern an ihre Bienenstände. Willst du Bienen im Frühling helfen, ist sie eine der besten Wahlen für eine freie Gartenecke.
+   - Frage: Wer pflanzt die Salweide gern neben sich?
+   - ✔ Imker an ihre Bienenstände · ✘ Bäcker neben ihre Backöfen · ✘ Fischer mitten in den Teich
 2. Im eigenen **Garten** schneidet man die Salweide **erst nach der Blüte**, damit die Bienen ihr Futter haben. Vorher schaut man nach **Vogelnestern**. Nester darf man nie zerstören.
    - Frage: Wann schneidest du eine Salweide im eigenen Garten?
    - ✔ nach der Blüte, und nur ohne Vogelnest · ✘ mitten in der Blüte im März · ✘ wenn gerade Vögel darin brüten
@@ -70,9 +70,9 @@ Quellen: LWF Wissen „Keine Bienen ohne Weiden, keine Weiden ohne Bienen“; Wi
 1. Ein alter Weg, das Jahr zu lesen, ist der **Naturkalender** (phänologischer Kalender). Darin zeigt die erste Blüte der Salweide, zusammen mit Hasel und Schneeglöckchen, den **Vorfrühling** an. Erst wenn die **Forsythie** blüht, beginnt der Erstfrühling. So sieht man, wie weit das Jahr in der eigenen Gegend ist, auch wenn es sich von Jahr zu Jahr verschiebt. Wofür man ihre Rinde früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Welche Jahreszeit zeigt die erste Blüte der Salweide im Naturkalender an?
    - ✔ den Vorfrühling · ✘ den Hochsommer · ✘ den Spätherbst
-2. Eine Salweide wird im Schnitt nur etwa **60 Jahre** alt. Sie ist ein Baum, der schnell kommt und wieder geht.
-   - Frage: Wie alt wird eine Salweide im Schnitt?
-   - ✔ etwa 60 Jahre · ✘ über 3000 Jahre · ✘ nur ein paar Tage
+2. Alter Brauch: Am **Palmsonntag** (mancherorts am Gründonnerstag) holt man **Palmkätzchen-Zweige** ins Haus. Nimm nur wenig und aus dem eigenen Garten.
+   - Frage: An welchem Tag holt man die Palmkätzchen?
+   - ✔ am Palmsonntag · ✘ am Heiligabend nach dem Essen · ✘ am ersten Tag der Sommerferien
 3. Alte Regel: **„Weiden wachsen aus jedem Stecken.“** Prüfen: Bei vielen Weiden stimmt das. Bei der **Salweide** aber **gerade nicht**: Ihre Stecklinge **bewurzeln sich schlecht**. Wer Salweiden pflanzen will, kauft junge Pflanzen oder zieht sie aus **Samen**.
    - Frage: Wächst die Salweide gut aus einem gesteckten Zweig?
    - ✔ Nein, ihre Stecklinge bewurzeln sich schlecht. · ✘ Ja, besser als jede andere Weide. · ✘ Ja, aber nur im Winter auf Schnee.

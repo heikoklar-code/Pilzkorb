@@ -57,9 +57,9 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood
 1. Er ist ein **Helfer gegen Stechmücken**: In Versuchen schlüpften mit Rückenschwimmern etwa **20 bis 50 Prozent weniger** Mücken. Ein Teich mit solchen Räubern ist also keine Mückenfalle.
    - Frage: Was bewirken Rückenschwimmer in einem Teich?
    - ✔ Es schlüpfen weniger Stechmücken. · ✘ Es schlüpfen viel mehr Stechmücken. · ✘ Die Mücken legen dort Honig ab.
-2. Die alten Tiere sterben **bis Mai**. Ab **Ende Juli** ist die neue Generation erwachsen.
-   - Frage: Wann ist die neue Generation erwachsen?
-   - ✔ ab etwa Ende Juli · ✘ schon mitten im Januar · ✘ erst nach über zehn Jahren
+2. Er lebt sogar in **trüben, sehr nährstoffreichen** Tümpeln. Sein Vorkommen ist also **kein Zeichen** für sauberes Wasser.
+   - Frage: Was sagt sein Vorkommen über das Wasser?
+   - ✔ nichts Sicheres, er lebt auch in trübem · ✘ dass es immer Trinkwasser ist · ✘ dass darin nichts anderes lebt
 3. Nach einem **Stich** die Stelle **kühlen** und beobachten. Bei **Atemnot**, Schwindel oder Schwellung im Gesicht sofort die **112** rufen.
    - Frage: Was tust du bei Atemnot nach einem Stich?
    - ✔ sofort die 112 rufen · ✘ die Stelle aufschneiden · ✘ bis morgen abwarten
@@ -67,17 +67,17 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood
 Quellen: Studie zu Notonecta glauca und Stechmückenlarven (PMC5898759); Wikipedia „Gemeiner Rückenschwimmer“ (Flug); allgemeine Erste-Hilfe-Regeln zu Insektenstichen ⚠
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Er ist in Mitteleuropa der **häufigste** seiner Gattung. **Saure Moortümpel** meidet er aber eher.
-   - Frage: Welches Wasser meidet er eher?
-   - ✔ saure Moortümpel · ✘ jeden normalen Gartenteich · ✘ alle stehenden Gewässer
-2. Er erbeutet nicht nur Insekten, sondern auch **Kaulquappen**.
-   - Frage: Welche größere Beute packt er auch?
-   - ✔ Kaulquappen · ✘ Frösche so groß wie er selbst im Flug · ✘ Wasserpflanzen
+1. Sitzt an warmen Tagen einer **an Land**, ist er nicht unbedingt in Not: Manchmal **trocknet er seine Flügel**, bevor er losfliegt.
+   - Frage: Warum sitzt er manchmal an Land in der Sonne?
+   - ✔ um seine Flügel zu trocknen · ✘ um dort seine Eier auszubrüten · ✘ weil er nicht mehr schwimmen kann
+2. Winzige Rückenschwimmer sind **Jungtiere**, keine andere Art: Sie häuten sich **fünfmal** und sehen den Großen immer ähnlicher.
+   - Frage: Was sind die ganz kleinen Rückenschwimmer?
+   - ✔ Jungtiere, die noch wachsen · ✘ eine Zwergart, die nie größer wird · ✘ Mückenlarven, die nur so aussehen
 3. Oft heißt es, ein Teich brauche **Fische gegen Mücken**. Das ist nicht nötig: Wo Räuber wie **Molche und Libellenlarven** leben, droht keine Mückenplage. **Goldfische und Karpfen** bringen den Teich sogar durcheinander.
    - Frage: Braucht ein Gartenteich Goldfische gegen Mücken?
    - ✔ Nein, Wasserräuber halten die Mücken klein. · ✘ Ja, ohne Goldfische gibt es nur Mücken. · ✘ Ja, denn nur Goldfische fressen Larven.
 
-Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); Studie zu Notonecta glauca (PMC5898759); NABU „Einen naturnahen Gartenteich anlegen“ (Mücken, Fische) ⚠ Volksname allgemeines Wissen; Wikipedia „Gemeiner Rückenschwimmer“.
+Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); Studie zu Notonecta glauca (PMC5898759); NABU „Einen naturnahen Gartenteich anlegen“ (Mücken, Fische) ⚠ Volksname allgemeines Wissen; Wikipedia „Gemeiner Rückenschwimmer“; ROBIN WOOD „Rückenschwimmer“ (Arbeitsblatt).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Er findet Wasser am **polarisierten Licht**: Die Wasserfläche spiegelt das Licht in einer bestimmten Schwingrichtung. **Glänzende schwarze Folie** oder dunkle Autos täuschen Wasserinsekten, sie landen dort und können **vertrocknen**.

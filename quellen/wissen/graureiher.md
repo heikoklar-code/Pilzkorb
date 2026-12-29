@@ -54,9 +54,9 @@ Quellen: NABU „Vogelporträt Graureiher“ (Flugbild gegenüber Kranich und St
 Quellen: Staatliche Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Nahrungsmenge, Wassertiefe, Brut- und Nestlingszeit, Wintersterblichkeit); LWL Westfalen, Beitrag „Der Graureiher“ (Bestandseinbrüche nach strengen Wintern).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein beringter Graureiher wurde **35 Jahre** alt. Ein Reiher am Teich kann also über viele Jahre wiederkommen.
-   - Frage: Wie alt wurde ein beringter Reiher?
-   - ✔ 35 Jahre · ✘ nur ein halbes Jahr · ✘ über 300 Jahre
+1. Auf eine **Vogelscheuche** fällt er nicht lange herein: Er merkt bald, dass sie harmlos ist. An größeren Teichen helfen besser **Drähte**, die am Ufer gespannt sind.
+   - Frage: Was hilft an größeren Teichen besser als eine Vogelscheuche?
+   - ✔ gespannte Drähte am Ufer · ✘ laute Musik am ganzen Tag · ✘ Futter am Rand auslegen
 2. Ein **Netz** über dem Teich spannt man **straff und gut sichtbar**, damit sich weder Reiher noch Frösche, Igel oder Vögel **verfangen**. Regelmäßig nachsehen.
    - Frage: Worauf achtest du bei einem Teichnetz?
    - ✔ straff, gut sichtbar und regelmäßig kontrolliert · ✘ locker, fast unsichtbar und nie angefasst · ✘ mit Stacheldraht am Rand und unter Strom
@@ -70,14 +70,14 @@ Quellen: Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Wassertiefe)
 1. Der alte Name **Fischreiher** zeigt die alte Feindschaft. In den 1940er und 1950er Jahren wurden Reiher geschossen und Gelege zerstört. In Westfalen gab es 1964 nur noch **218 Brutpaare**. Nach ganzjähriger Schonung ab 1975 waren es 1994 fast **1.700**.
    - Frage: Was half dem Graureiher in Westfalen, sich zu erholen?
    - ✔ die ganzjährige Schonung · ✘ das Aussetzen von Zootieren · ✘ das Füttern mit Brot
-2. In der Reiherkolonie geht es **laut und streitlustig** zu. Ein Lärm in den Baumkronen verrät oft, wo sie brüten.
-   - Frage: Wie ist es in einer Reiherkolonie?
-   - ✔ laut und streitlustig · ✘ völlig still wie in der Kirche · ✘ nur ein einziger Vogel wohnt dort
+2. Früher war die **Reiherbeize** ein Fürstenvergnügen: Man jagte Reiher mit **abgerichteten Falken**. Heute schaut man ihm lieber nur zu.
+   - Frage: Womit jagten Fürsten früher Reiher?
+   - ✔ mit abgerichteten Falken · ✘ mit zahmen Ottern an der Leine · ✘ mit Netzen voller Frösche
 3. „Geschützte Art heißt: Die Zahl wächst immer weiter“ ist ein **Irrtum**. In Westfalen pendelte sie sich nach der Erholung ein, und nach den strengen Wintern 2008/09 und 2009/10 fiel sie wieder deutlich. Bestände **schwanken mit Wintern und Futter**.
    - Frage: Was zeigen die Zählungen nach der Erholung des Reihers?
    - ✔ Der Bestand schwankt und wächst nicht endlos. · ✘ Der Bestand verdoppelt sich jedes Jahr neu. · ✘ Der Bestand bleibt auf die Zahl genau gleich.
 
-Quellen: LWL Westfalen, Beitrag „Der Graureiher“ (Verfolgung, Brutpaarzahlen, Schonzeit, spätere Entwicklung); Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Mäusejagd, Entfernung der Kolonien); Wikipedia „Graureiher“.
+Quellen: LWL Westfalen, Beitrag „Der Graureiher“ (Verfolgung, Brutpaarzahlen, Schonzeit, spätere Entwicklung); Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Mäusejagd, Entfernung der Kolonien); Wikipedia „Graureiher“; Vogelkundliche Hefte Edertal 4 (zobodat.at).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Reiher hat **Puderdunen**: besondere Federn, die ständig nachwachsen und zu einem **fettigen Pulver** zerfallen. Es hilft gegen Nässe und Schmutz. So bleibt das Gefieder trotz Fischfang in gutem Zustand.

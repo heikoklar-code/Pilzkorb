@@ -52,12 +52,12 @@
   "art": "signalkrebs",
   "stufe": 3,
   "nr": 1,
-  "fakt": "Anders als Edelkrebs und Steinkrebs ist er **gegen die Krebspest widerstandsfähig** und kann sie weitertragen, auch wenn er **gesund aussieht**.",
-  "frage": "Ist ein gesund aussehender Signalkrebs harmlos?",
+  "fakt": "Er wird **größer** als der heimische **Steinkrebs** und ist **angriffslustiger**. Sicher ist die Größe allein nicht, frag dann die Fischereifachberatung.",
+  "frage": "Wie ist er im Vergleich zum Steinkrebs?",
   "antworten": [
-   "nein, er kann die Krebspest tragen",
-   "ja, sonst würde er krank aussehen",
-   "ja, er heilt andere Krebse sogar"
+   "größer und angriffslustiger",
+   "viel kleiner und sehr scheu",
+   "gleich groß, aber ohne Scheren"
   ],
   "quellen": "Wikipedia „Signalkrebs“"
  },
@@ -202,14 +202,14 @@
   "art": "rueckenschwimmer",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Er ist in Mitteleuropa der **häufigste** seiner Gattung. **Saure Moortümpel** meidet er aber eher.",
-  "frage": "Welches Wasser meidet er eher?",
+  "fakt": "Sitzt an warmen Tagen einer **an Land**, ist er nicht unbedingt in Not: Manchmal **trocknet er seine Flügel**, bevor er losfliegt.",
+  "frage": "Warum sitzt er manchmal an Land in der Sonne?",
   "antworten": [
-   "saure Moortümpel",
-   "jeden normalen Gartenteich",
-   "alle stehenden Gewässer"
+   "um seine Flügel zu trocknen",
+   "um dort seine Eier auszubrüten",
+   "weil er nicht mehr schwimmen kann"
   ],
-  "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
+  "quellen": "ROBIN WOOD „Rückenschwimmer“ (Arbeitsblatt)"
  },
  {
   "art": "sumpfdotterblume",

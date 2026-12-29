@@ -80,9 +80,9 @@ Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bayerisches Landesa
 Quellen: Bundeszentrum für Ernährung „Einkochen“; Verbraucherzentrale Hamburg „Wie geht der Fleck raus?“; Utopia „Blaubeerflecken entfernen“; gartenjournal.net „Heidelbeeren trocknen“ (40 bis 50 °C, 8 bis 12 Stunden); Stiftung Warentest „Dörrautomaten im Test“ (Holzlöffel in der Backofentür).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein Heidelbeerstrauch kann bis etwa **30 Jahre** alt werden. Über **Ausläufer** breitet er sich aus, und im Spätsommer färbt sich das Laub **tiefrot**.
-   - Frage: Wie alt kann ein Heidelbeerstrauch werden?
-   - ✔ etwa 30 Jahre · ✘ höchstens einen einzigen Sommer · ✘ über tausend Jahre
+1. **Getrocknete** Heidelbeeren sind ein altes Hausmittel gegen **Durchfall**; frische in größeren Mengen wirken dagegen abführend. Mehr dazu in der Heilkunde.
+   - Frage: Welche Heidelbeeren gelten als Mittel gegen Durchfall?
+   - ✔ die getrockneten · ✘ die unreifen grünen · ✘ große Mengen frischer Beeren
 2. Die niedrigen Sträucher brauchen im Winter eine **Schneedecke** als Schutz. In **milden Wintern** verlieren sie ihre Frosthärte, ein späterer Kälteeinbruch schädigt sie dann. In Erwärmungsversuchen gab es **weniger Blüten und Beeren**.
    - Frage: Warum kann ein milder Winter eine schlechte Beerenernte bringen?
    - ✔ Die Sträucher verlieren ihre Frosthärte und nehmen Schaden. · ✘ Die Beeren reifen dann schon mitten im Januar. · ✘ Die Wurzeln wachsen dann nach oben aus dem Boden.

@@ -67,9 +67,9 @@ Quellen: AGES „Kastanienminiermotte“; Pflanzenschutzamt Berlin, Merkblatt �
 Quellen: Utopia „Waschmittel aus Kastanien selber machen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Aus den Samen gewinnt man **Saponine**, Seifenstoffe für Kosmetik und Farben.
-   - Frage: Was gewinnt man aus den Samen?
-   - ✔ Saponine für Kosmetik und Farben · ✘ süßes Mehl für Brot · ✘ Öl zum Braten von Fisch
+1. Die Osmanen gaben die Samen ihren **Pferden** als Futter und Medizin. Für uns Menschen sind sie **nicht** zum Essen.
+   - Frage: Wem gaben die Osmanen die Samen?
+   - ✔ ihren Pferden · ✘ den Kindern als Nachtisch · ✘ den Bäckern für Brot
 2. Das weiche Holz lässt sich gut bearbeiten, ist aber **draußen nicht haltbar**. Früher machte man daraus **Küchentische**, kleine Hausgeräte und verdeckte Möbelteile.
    - Frage: Wofür taugt Rosskastanienholz nicht?
    - ✔ für Pfähle und Bauten im Freien · ✘ für verdeckte Teile in Möbeln · ✘ für kleine Geräte im Haushalt
@@ -86,9 +86,9 @@ Quellen: LWF Wissen 48 „Beiträge zur Rosskastanie“ (Holz, Wildäsung); vorh
 2. Ein **Bakterium** (Pseudomonas) lässt Rinde absterben, oft mit **Saftfluss**. Danach ziehen rasch Holzpilze wie **Austernseitling** und **Samtfußrübling** ein. Der Baum kann **brechen**: melden!
    - Frage: Was bedeuten Austernseitlinge an einer kranken Stadtkastanie?
    - ✔ Das Holz fault, Bruchgefahr droht. · ✘ Der Baum ist besonders gesund. · ✘ Die Miniermotte wird nun vertrieben.
-3. Eine Rosskastanie kann **bis 300 Jahre** alt werden. Ein junger Baum braucht also viel Geduld.
-   - Frage: Wie alt kann sie werden?
-   - ✔ bis 300 Jahre · ✘ nur zehn Tage · ✘ über 100 000 Jahre
+3. Gib es weiter: Aus Kastanien und Zahnstochern werden **Kastanienmännchen**. Kleine Kinder lässt man dabei nicht allein, denn die Samen gehören **nicht in den Mund**.
+   - Frage: Was sollte man beim Basteln mit kleinen Kindern tun?
+   - ✔ dabeibleiben, nichts kommt in den Mund · ✘ die Samen vorher zum Kosten geben · ✘ sie allein basteln lassen und weggehen
 
 Quellen: Europäischer Waldbaumatlas (JRC) „Aesculus hippocastanum“; Pflanzenschutzamt Berlin, Merkblätter „Pseudomonas an Kastanien“ und „Kastanienminiermotte“; Wikipedia „Gewöhnliche Rosskastanie“.
 

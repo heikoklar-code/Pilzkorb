@@ -73,11 +73,11 @@ Quellen: Umweltbundesamt „Ohrwürmer“ und LBV-Handreichung „Ohrwurmtopf“
 2. Findet man einen Ohrwurm in einem **angefressenen Apfel**, hält man ihn leicht für den Täter. Meist ist das ein **Irrtum**: Er ist nur **den Gängen anderer Schädlinge** gefolgt und versteckt sich dort.
    - Frage: Ein Ohrwurm sitzt in einem angefressenen Apfel. Was ist meist passiert?
    - ✔ Er ist dem Gang eines anderen Schädlings gefolgt. · ✘ Er hat den ganzen Apfel ausgehöhlt. · ✘ Er hat dort seine Eier abgelegt.
-3. Der Ohrwurm ist ein **Allesfresser**: auch Samen, Pflanzenteile und **abgestorbenes Material** stehen auf seinem Plan.
-   - Frage: Was für ein Esser ist der Ohrwurm?
-   - ✔ ein Allesfresser · ✘ er frisst nur Honig · ✘ er frisst gar nichts und lebt von der Luft
+3. Von der **Antike bis in die Neuzeit** gab man **gemahlene Ohrwürmer** als Arznei gegen Ohrleiden. Das half nicht wirklich und macht man nicht nach.
+   - Frage: Wogegen nahm man früher gemahlene Ohrwürmer?
+   - ✔ gegen Ohrleiden · ✘ gegen Zahnschmerzen beim Vieh · ✘ als Gewürz für Brot
 
-Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen); Wikipedia „Gemeiner Ohrwurm“.
+Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen); Wikipedia „Gemeiner Ohrwurm“; Wikipedia „Ohrwürmer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ohrwürmer verraten sich gegenseitig ihre Verstecke: Ein **Duftstoff in ihrem Kot** lockt andere an, Männchen, Weibchen und Junge. Darum sitzen oft **viele zusammen** im selben Schlupfwinkel.
