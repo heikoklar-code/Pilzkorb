@@ -2,12 +2,12 @@
 
 Konzept: quellen/konzept/Erzaehlen_Oma_Opa.md. Heiko: "1a, 2a, alle, alle, und gerne noch mehr".
 
-Fertig (noch nicht von Heiko gelesen, noch nicht im Spiel, keine Bilder):
+Von Heiko abgenommen (29.12.: lange „gut“, kurze nach dem Verlängern „passt“), noch nicht im Spiel; Bilder als Serie 447 bestellt:
 - opa.js: Köhler, Zeidler, Carlowitz (enkel), Flößer; eis.js: Eisernte. oma.js: Jahr ohne Sommer, Sauerkraut, Hildegard.
 - kurz.js: 4 kurze Stücke für die Ruf-Titel 7 bis 10.
 - `node bauen.js ziel.html` prüft und baut die Leseseite.
 
-Einbau (nach Heikos Ja):
+Einbau:
 - Lange Geschichten an ERZ anhängen, Reihenfolge abwechselnd Opa/Oma; Ötzi = opa; kaffee, knolli, pilznetz = oma.
 - Knopf "Erzählen" statt "Opa erzählt"; Texte, Bild und Name nach dem Feld wer. Überall "deine Oma"/"dein Opa".
 - GESCH: Feuer aus dem Baumpilz, Bucheckern, Vorräte = opa; die anderen drei = oma.
