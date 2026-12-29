@@ -77,3 +77,7 @@ Bildunterschriften:
 ## Etappe 6: Insekten (29.12.2026)
 32 von 35 Bildern von Heiko abgenommen, in `etappe6/` (`nk_<art>_<stufe>.webp`). Noch offen (neu bestellt, Serie 448): waldameise_6, hirschkaefer_7, tagpfauenauge_5.
 Unterschriften: in `etappe6/pdf_bauen.py` (Konstante `C`).
+
+## Etappe 5: Tiere, Etappe 7: Vögel, Nachtrag Insekten (29.12.2026, von Heiko abgenommen)
+Bilder in `etappe5/` (33), `etappe7/` (33) und `etappe6/` (jetzt 34). Unterschriften: `pdf_bauen.py` im Ordner (Konstante `C`).
+Noch offen (Serie 455 bestellt): reh_4, buntspecht_6, kuckuck_4, tagpfauenauge_5. wildschwein_6 passt nicht zu den neuen Fakten.
