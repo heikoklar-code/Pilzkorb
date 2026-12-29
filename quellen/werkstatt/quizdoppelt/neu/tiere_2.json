@@ -1,0 +1,149 @@
+[
+ {
+  "art": "mauswiesel",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Ein Mauswiesel wird draußen **höchstens drei bis fünf Jahre** alt, viele sterben schon im ersten. Damit ein Bestand bleibt, braucht er jedes Jahr **Junge** und gute Verstecke.",
+  "frage": "Wie alt wird ein Mauswiesel draußen höchstens?",
+  "antworten": [
+   "drei bis fünf Jahre",
+   "nur wenige Tage nach der Geburt",
+   "über hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Mauswiesel“"
+ },
+ {
+  "art": "waschbaer",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Dass der Waschbär sein Futter **aus Sauberkeit wäscht**, ist wohl ein Irrtum. Vermutlich spult er dabei nur eine angeborene Bewegung ab.",
+  "frage": "Warum „wäscht“ der Waschbär sein Futter wohl?",
+  "antworten": [
+   "wohl als angeborene Bewegung ohne Zweck",
+   "weil er Schmutz wie ein Mensch eklig findet",
+   "um es für den Winter einzusalzen"
+  ],
+  "quellen": "Wikipedia „Waschbär“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Ein großer Teil der Waschbären in Deutschland trägt den **Waschbärspulwurm** im Darm. Seine Eier sind im **Kot** und bleiben dort **jahrelang** ansteckend. Verschluckt ein Mensch sie, kann das sehr selten schwere Schäden im **Gehirn** auslösen, vor allem bei **kleinen Kindern**. Darum Waschbärkot **nie mit bloßen Händen** anfassen. Ansteckend sind die Eier erst nach etwa **2 bis 4 Wochen** im Boden, darum Kot **früh** wegräumen."
+  }
+ },
+ {
+  "art": "hermelin",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Beim Jagen stellt sich das Hermelin oft auf die Hinterbeine und macht **„Männchen“**, um sich umzusehen. So kannst du es gut entdecken.",
+  "frage": "Was macht das Hermelin beim Jagen oft?",
+  "antworten": [
+   "es stellt sich auf die Hinterbeine",
+   "es legt sich tot auf den Rücken",
+   "es klettert bis in die Spitzen der höchsten Tannen"
+  ],
+  "quellen": "Wikipedia „Hermelin“"
+ },
+ {
+  "art": "hermelin",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Ein Hermelin wird im Durchschnitt nur **ein bis zwei Jahre** alt. Ein zerstörtes Versteck trifft also schnell die ganze Familie.",
+  "frage": "Wie alt wird ein Hermelin im Schnitt?",
+  "antworten": [
+   "ein bis zwei Jahre",
+   "fünfzehn bis zwanzig Jahre",
+   "keine drei Stunden"
+  ],
+  "quellen": "Wikipedia „Hermelin“"
+ },
+ {
+  "art": "damhirsch",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Der **Geruch** eines Menschen fällt Damwild bis auf **400 Meter** auf. Wer beobachten will, stellt sich darum **gegen den Wind**.",
+  "frage": "Wie stellst du dich zum Damwild am besten?",
+  "antworten": [
+   "gegen den Wind",
+   "mit dem Wind im Rücken",
+   "auf freier Fläche, wild mit den Armen winkend"
+  ],
+  "quellen": "Wikipedia „Damhirsch“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Das **Geweih** erzählt grob das Alter: Im ersten Geweihjahr trägt der Hirsch nur **Spieße**, dann kommen Enden, ab etwa dem dritten Geweih beginnt eine **kleine Schaufel** („Löffler“), später sind es **Schaufler**. ⚠ Futter und Veranlagung verschieben das. Die Zahl der Enden ist aber **kein** Lebensjahr, sie hängt auch von Futter, Gesundheit und Veranlagung ab."
+  }
+ },
+ {
+  "art": "wildkaninchen",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Wildkaninchen werden **höchstens neun Jahre** alt. Die meisten sterben lange vorher.",
+  "frage": "Wie alt wird ein Wildkaninchen höchstens?",
+  "antworten": [
+   "neun Jahre",
+   "genau einen Sommer",
+   "mehr als fünfzig Jahre"
+  ],
+  "quellen": "Wikipedia „Wildkaninchen“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "In Mitteleuropa bekommen sie von **Februar bis Juli** Junge, oft **mehrere Würfe** im Jahr. Die Jungen sind **nackt und blind**. Ganz anders als beim Hasen: Junge Kaninchen liegen **nackt im Bau**, Junghasen liegen mit Fell und offenen Augen **offen auf dem Feld**."
+  }
+ },
+ {
+  "art": "waldeidechse",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Sie dringt **weiter nach Norden** vor als jedes andere Reptil, bis zum **70. Breitengrad** in Norwegen.",
+  "frage": "Wie weit nach Norden kommt die Waldeidechse?",
+  "antworten": [
+   "weiter als jedes andere Reptil",
+   "nur bis zum Mittelmeer",
+   "sie lebt ausschließlich in tropischen Regenwäldern"
+  ],
+  "quellen": "Wikipedia „Waldeidechse“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Sie ist **harmlos und ohne Gift**. Man fängt sie nicht: Sie ist **besonders geschützt**. Auch ihre **Verstecke** darfst du nicht zerstören."
+  }
+ },
+ {
+  "art": "schlingnatter",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Größere Beute **umschlingt** sie eng und erwürgt sie, daher ihr Name. Ein Gift braucht sie dafür nicht.",
+  "frage": "Wie überwältigt die Schlingnatter große Beute?",
+  "antworten": [
+   "sie umschlingt und erwürgt sie",
+   "sie lähmt sie mit einem starken Gift",
+   "sie zieht sie zum Ertränken in den Bach"
+  ],
+  "quellen": "Wikipedia „Schlingnatter“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sie ist **ungiftig**. Trotzdem **nicht anfassen**: Sie beißt, wenn man sie packt, und ist **streng geschützt**. Auch ihre **Verstecke** darf man nicht zerstören."
+  }
+ },
+ {
+  "art": "wolf",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Das **Heulen** hält das Rudel zusammen und zeigt das Revier an. Andere Wölfe hören es bis etwa **11 km** weit. Ein Heulen allein heißt nicht, dass ein Wolf nah bei dir ist.",
+  "frage": "Wie weit ist Wolfsgeheul zu hören?",
+  "antworten": [
+   "bis etwa 11 Kilometer",
+   "nur ein paar Schritte",
+   "rund um die ganze Erde"
+  ],
+  "quellen": "Wikipedia „Wolf“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Der Wolf **„schnürt“**: Im Trab treten die Hinterpfoten in die Abdrücke der Vorderpfoten, die Spur läuft lange **gerade wie an einer Schnur**. Ein **einzelner Abdruck** ist von einem Hund kaum zu unterscheiden. Zum Melden **fotografiere** die Spur mit etwas zum **Größenvergleich**; ein Wolf läuft weit geradeaus, ein Hund in Schleifen."
+  }
+ }
+]
