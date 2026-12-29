@@ -65,12 +65,12 @@
   "art": "weisstanne",
   "stufe": 3,
   "nr": 1,
-  "fakt": "Tannennadeln bleiben lange am Zweig, etwa **8 bis 12 Jahre**, bevor sie abfallen.",
-  "frage": "Wie lange hält eine Tannennadel etwa?",
+  "fakt": "Die Knospen der Weißtanne sind **stumpf eiförmig**, hellbraun und **ohne Harz**.",
+  "frage": "Wie sehen die Knospen der Weißtanne aus?",
   "antworten": [
-   "8 bis 12 Jahre",
-   "nur eine Woche",
-   "hundert Jahre"
+   "stumpf, hellbraun und ohne Harz",
+   "leuchtend rot und lang wie ein Finger",
+   "schwarz, spitz und mit langen Dornen besetzt"
   ],
   "quellen": "Wikipedia „Weiß-Tanne“",
   "erweitert": {
@@ -390,12 +390,12 @@
   "art": "schwarzerle",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Erlenholz hält **unter Wasser** sehr lange. Teile von **Venedig** und Alt-Amsterdam stehen auf Erlenstämmen.",
-  "frage": "Was steht zum Teil auf Erlenstämmen?",
+  "fakt": "Die Erlenzäpfchen bleiben über den Winter am Baum. **Erlenzeisig und Stieglitz** holen sich daraus die Samen.",
+  "frage": "Welche Vögel finden im Winter Futter an der Erle?",
   "antworten": [
-   "Venedig",
-   "die Pyramiden",
-   "der Eiffelturm"
+   "Erlenzeisig und Stieglitz",
+   "Seeadler und Uhu",
+   "Storch und Kranich"
   ],
   "quellen": "Wikipedia „Schwarz-Erle“",
   "erweitert": {
@@ -457,12 +457,12 @@
   "art": "wildapfel",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Der Wildapfel bleibt oft ein **großer Strauch** von 3 bis 5 Metern, höchstens etwa 10 bis 15 m.",
-  "frage": "Wie groß ist er oft?",
+  "fakt": "Holzäpfel wurden schon **in der Jungsteinzeit** genutzt. Im 17. Jahrhundert gab man sie geschnitten ins **Holzapfelbier**.",
+  "frage": "Wohin kamen die Äpfel im 17. Jahrhundert?",
   "antworten": [
-   "ein Strauch von 3 bis 5 Metern",
-   "ein Riese von 80 Metern",
-   "nur fingerhoch"
+   "ins Holzapfelbier",
+   "in die Tinte der Mönche",
+   "als Dachschindeln auf die Häuser"
   ],
   "quellen": "Wikipedia „Holzapfel“",
   "erweitert": {
@@ -488,12 +488,12 @@
   "art": "wildapfel",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Die Früchte sind klein, meist **nur 2 bis 4 cm**. Wer so kleine, harte Äpfel findet, sollte sie dem **Forstamt** melden.",
-  "frage": "Wie groß sind die Früchte meist?",
+  "fakt": "Auf der **Schwäbischen Alb** gibt man ein wenig von den herben Früchten als **Würze in feine Apfelsäfte**.",
+  "frage": "Wozu nimmt man die herben Früchte dort?",
   "antworten": [
-   "2 bis 4 Zentimeter",
-   "so groß wie ein Kürbis",
-   "kleiner als ein Sandkorn"
+   "als Würze für Apfelsaft",
+   "als süßen Brotaufstrich ohne Kochen",
+   "als Farbe für die Haustüren"
   ],
   "quellen": "Wikipedia „Holzapfel“",
   "erweitert": {

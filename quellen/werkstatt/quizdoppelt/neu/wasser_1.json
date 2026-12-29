@@ -176,12 +176,12 @@
   "art": "teichmolch",
   "stufe": 6,
   "nr": 2,
-  "fakt": "In Gefangenschaft wird ein Teichmolch bis **28 Jahre** alt. Draußen meist viel weniger.",
-  "frage": "Wie alt wurde er in Gefangenschaft?",
+  "fakt": "Im Wasser frisst der Teichmolch auch **Froschlaich, Kaulquappen** und sogar Eier und Larven **der eigenen Art**.",
+  "frage": "Was frisst er im Wasser auch?",
   "antworten": [
-   "bis 28 Jahre",
-   "höchstens zwei Tage",
-   "über 200 Jahre"
+   "Froschlaich und sogar eigene Eier",
+   "nur Seerosenblätter und Algen",
+   "ausschließlich Brotkrumen"
   ],
   "quellen": "Wikipedia „Teichmolch“"
  },
