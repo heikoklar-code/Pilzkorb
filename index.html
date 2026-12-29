@@ -27,6 +27,7 @@
 #book,#quizP,#werkP,#erP,#erzP,#teilP,#zgP,#rechtP,#cookP,#celeP,#instP,#fundP,#pickP,#rpP{padding-left:44px;padding-right:44px}
 .offz{display:block;font-size:15px;line-height:1.35}
 #fundC:has(.offz){width:min(100%,800px)}#fundC:has(.offz) .celeImg{flex:0 0 52%;width:52%;height:auto;min-width:0;cursor:default}
+.bastTop{margin:0 0 6px}.bastTop .bubble{font-size:14px;line-height:1.3;padding:6px 10px;margin:0}.bastTop .go{min-height:32px;padding:0 12px;font-size:13px;margin-left:6px}.bastTop img{height:70px!important;width:60px!important;flex:none}
 </style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
@@ -1990,7 +1991,7 @@ const buchClick=e=>{const t=e.target;let b;
 const KUECHE=0;// Küche erscheint erst mit dem Kochbuch
 // Gezeichneter Platzhalter, bis es ein gemaltes Bild der Gaststube gibt
 const GASTBG='url(img/raeume/gaststube.webp)';
-const HT=[['gast','Gaststube','🍲'],['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Naturkunde','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['haltbar','Haltbar machen','<img src="img/motive/abkochtopf.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
+const HT=[['gast','Gaststube','🍲'],['korb','Korb','<img src="img/motive/henkelkorb.webp" alt="">'],['lernen','Naturkunde','<img src="img/motive/wissensbuch.webp" alt="">'],['quiz','Quiz','<img src="img/motive/oma_sitzend.webp" alt="">'],['kueche','Küche','<img src="img/motive/abkochtopf.webp" alt="">'],['kraeuter','Kräuter','<img src="img/motive/kraeuter_glas.webp" alt="">'],['vorrat','Vorrat','<img src="img/motive/einweckglas.webp" alt="">'],['haltbar','Haltbar machen','<img src="img/motive/abkochtopf.webp" alt="">'],['bastel','Filzen','<img src="img/motive/fz_s_fertig.webp" alt="">'],['markt','Markt','<img src="img/motive/geldbeutel.webp" alt="">'],['tiere','Tiere','<img src="img/motive/igel.webp" alt="">'],['gesch','Erzählen','<img src="img/motive/kraeuterbuch_alt.webp" alt="">']];
 // Roter Punkt am Reiter: dort gibt es gerade etwas Neues zu tun
 const nxStage=(L,cur)=>cur<L.length?L[cur]:null;
 const learnGroups=()=>[['Pilzkunde',STAGES,st.stage,'data-learn'],['Kräuterwissen',HSTAGES,st.hstage||0,'data-hlearn'],['Kochkunst',CSTAGES,st.cstage||0,'data-clearn'],...(ANGEL?[['Gewässerkunde',GSTAGES,st.gstage||0,'data-glearn']]:[])];
@@ -1998,6 +1999,7 @@ const htDot=k=>{try{
   if(k==='lernen')return wbDotL();if(k==='quiz'&&wbDotQ())return true;
   if(k==='lernenAlt')return learnGroups().some(([n,L,c])=>{const g=nxStage(L,c);return g&&st.know>=g.c});
   if(k==='quiz')return (wqLeft()>0&&knownK().length>0)||(VQN-vqSt().n>0&&VQA().some(vqOpen));
+  if(k==='bastel')return bastelDot();
   if(k==='kueche')return bDot('kb');if(k==='kraeuter')return bDot('hk');
   if(k==='haltbar')return !!(st.weck&&st.lvl>st.weck.lvl)||(st.einm||[]).some(x=>st.lvl>x.m);
   if(k==='gast'){const g=gastSt(),L=gastDa();return g.w.some((k,i)=>!g.d[i]&&L.includes(k)&&!g.d.some(d=>d&&d.k===k))}
@@ -2100,7 +2102,7 @@ const SPR_OMA=['Nimm nur, was du heute auch verarbeitest. Der Wald ist kein Lade
 SPR_OPA=['Lass immer etwas stehen, für die Tiere und für das nächste Jahr.','Wir nehmen nur, was in den Vorrat passt. Was verdirbt, hat der Wald umsonst hergegeben.','Beim Holz ist es genauso: Nur so viel schlagen, wie nachwächst. Die Förster nennen das schon seit über 300 Jahren Nachhaltigkeit.','Bei meinen Bienen lasse ich immer genug Honig im Stock. Sie brauchen ihn selbst für den Winter.','Erst schauen, dann ernten. Und immer so, dass die Natur nicht darunter leidet.'],
 sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
 // ===== Räume in Omas Haus: Gute Stube, Küche, Vorratskammer, Offizin, Marktstand (Bühne 844×390) =====
-const RAUM_VON=k=>({gast:'gast',kueche:'kueche',vorrat:'vorrat',haltbar:'vorrat',kraeuter:'kraeuter',markt:'markt'})[k]||'stube';
+const RAUM_VON=k=>({gast:'gast',kueche:'kueche',vorrat:'vorrat',haltbar:'vorrat',kraeuter:'kraeuter',bastel:'bastel',markt:'markt'})[k]||'stube';
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
  stube:{n:'Stube',bild:[['henkelkorb',300,88,100,5]],
@@ -2109,9 +2111,10 @@ const RAUM={
  gast:{n:'Gaststube',bild:[],s:[]},
  vorrat:{n:'Vorrat',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['haltbar','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
  kraeuter:{n:'Offizin',bild:[],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',500,274,[505,215,125,65],[604,236]]]},
+ bastel:{n:'Bastelstube',bild:[['schaeferin',520,26,270]],s:[['bastel','Filzen am Tisch',600,236,[560,170,230,150],[770,186]],['bastel','Die Schäferin fragen',424,78,[455,80,130,270],[574,100]]]},
  markt:{n:'Markt',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
   s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
-const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat','haltbar'],kraeuter:['kraeuter'],markt:['markt']};
+const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat','haltbar'],kraeuter:['kraeuter'],bastel:['bastel'],markt:['markt']};
 let hr='stube',rzu={};// rzu: in welchem Raum die Begrüßung weggeklickt ist
 const raumOk=k=>RAUM_TABS[k].some(tabOk);
 const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
@@ -2122,16 +2125,16 @@ const raumBild=r=>{const j=r==='stube'&&['','','fruehling','fruehling','fruehlin
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
 const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);else if(hr==='gast')htab='gast';
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
-  const opaT=htab==='vorrat'||htab==='gesch'||htab==='haltbar'&&!haltLaeuft();const tabT=htab||{stube:'korb',kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'markt'}[hr];
-  const txt=talk||(tabT==='haltbar'&&haltLaeuft()?'':tabT!=='korb'?{lernen:'',quiz:'',gast:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Offizin. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Hier liegt alles, was wir für den Winter haben.',haltbar:'Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
+  const opaT=htab==='vorrat'||htab==='gesch'||htab==='haltbar'&&!haltLaeuft();const tabT=htab||{stube:'korb',kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',bastel:'bastel',markt:'markt'}[hr];
+  const txt=talk||(tabT==='haltbar'&&haltLaeuft()?'':tabT!=='korb'?{lernen:'',quiz:'',gast:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Offizin. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Hier liegt alles, was wir für den Winter haben.',haltbar:'Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',bastel:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
   const fuss=l?`${st.ort==='wiese'?'Auf der Wiese':'Im Wald'} stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
   $('hutC').style.backgroundImage=hr==='gast'?GASTBG:htab?`url(${raumBild(hr)})`:'';
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
     $('hutC').innerHTML=raumNav()+`<img class="rblur" src="${raumBild(hr)}" alt=""><div class="raum" id="raumB"><img class="rbg" src="${raumBild(hr)}" alt="">${R_.bild.filter(b=>b[0]!=='henkelkorb'||res.length).map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])&&(s[0]!=='korb'||res.length)).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${hr==='stube'&&erzNew()?`<div class="rtxt">${txt&&!rzu[hr]?`<span>${txt}</span> `:''}<span>Ich habe eine neue Geschichte für dich, ${ANR()}.</span><br><button class="go" type="button" data-erz="new">📖 Geschichte hören</button></div>`:txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<small class="rfuss">${fuss}</small></div>`;
-    hwStube();raumFit();if(hr==='kraeuter'&&!st.offizin){st.offizin=1;save();offizinZeig()}return}
-  if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,haltbar:haltHtml,markt:marktHtml,gast:gastHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
+    hwStube();filzStube();raumFit();if(hr==='kraeuter'&&!st.offizin){st.offizin=1;save();offizinZeig()}return}
+  if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,haltbar:haltHtml,markt:marktHtml,bastel:bastelHtml,gast:gastHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead">${hr==='gast'?'':`<button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button>`}<h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
    +body
    +`${l?`<small>In diesem Monat stecken noch ${l} ${l===1?'Pilz':'Pilze'}. Du kannst trotzdem weitergehen.</small>`:''}</div>`};
@@ -5181,7 +5184,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
     F.push(K('🐐 Bäuerin und Stall',n>=KANIN_AB?'Ziegen, Schafe und Kaninchen':n>=STALL_ZAHL?'Ziegen und Schafe':'Ziegen und Butter',z?z[1]:'',z?`Versorge die Ziegen in ${z[0]} Monaten.`:'',n,z&&z[0]))}
   {const N=Object.keys(IMK).length;let i=0;if(G)while(i<N&&imkFertig(i))i++;
     F.push(K('🐝 Opas Bienen',i?`Stufe ${i} gelernt`:'',i<N?(G?`Stufe ${i+1}${i===2?', danach dein eigenes Volk':''}`:'Opas Bienenstand'):'',G?'Lerne am Bienenstand auf der Wiese.':'Öffnet sich mit deinem eigenen Garten.',G?i:0,G?N:0))}
-  {const P=Object.keys(PLAN),n=P.filter(k=>(st.hofbau||{})[k]).length;F.push(K('🪚 Opas Werkbank',n?`${n} ${n===1?'Bauwerk':'Bauwerke'} gebaut`:'',n<P.length?'Das nächste Bauwerk':'','Erwirb mit Wissen einen Bauplan, sammle das Material und baue.',n,P.length))}
+  {const P=Object.keys(PLAN).filter(k=>PLAN[k].g!=='bastel'),n=P.filter(k=>(st.hofbau||{})[k]).length;F.push(K('🪚 Opas Werkbank',n?`${n} ${n===1?'Bauwerk':'Bauwerke'} gebaut`:'',n<P.length?'Das nächste Bauwerk':'','Erwirb mit Wissen einen Bauplan, sammle das Material und baue.',n,P.length))}
   {const n=hwAnzahl();F.push(K('✨ Meisterstücke',n?`${n} Meisterstück${n===1?'':'e'}`:'',n<5?'Handwerkermarkt im Herbst':'','Baue ein Stück mindestens dreimal. Gelingt es dabei ohne Fehler, ist es ein Meisterstück. Du brauchst 5.',n,5))}
   {const vg=Object.keys(st.birds||{}).filter(k=>st.birds[k]>0).length;D.push(K('🔭 Fernglas',vg>=FERN?'Du findest Tiere mit dem Fernglas':'',vg>=FERN?'':'Fernglas',`Erkenne ${FERN} Vögel, am Gesang oder am Bild. Tippe im Wald auf die Noten ♪.`,vg,FERN))}
   {const n=Object.keys(st.ohr||{}).filter(ohrSicher).length,STUF=[[HELF_AB[0],'Ein Vogel als Helfer im Garten'],[HELF_AB[1],'Zwei Vogel-Helfer im Garten'],[NB_VOGEL,'Ein Nachbar fragt dich, wer in seinem Garten singt'],[HELF_AB[2],'Drei Vogel-Helfer im Garten'],[VF_AB,'Du führst Gäste durch den Wald und bekommst Taler']].sort((x,y)=>x[0]-y[0]),nx=STUF.find(x=>x[0]>n),da=STUF.filter(x=>x[0]<=n);
@@ -5222,7 +5225,7 @@ const MAT={reisig:{img:'reisigbuendel',n:'Reisig',e:'Bündel',wo:'im Wald bei de
   weide:{img:'weidenruten',n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar'},
   bretter:{img:'mat_bretter',n:'Bretter und Leisten',e:'Stück',t:4},draht:{img:'mat_draht',n:'Draht',e:'Rolle',t:2},schnur:{img:'mat_schnur',n:'Schnur',e:'Knäuel',t:2},leinen:{img:'mat_leinen',n:'Leinen',e:'Tuch',t:4},stroh:{img:'strohbuendel',n:'Stroh',e:'Bund',t:2},klinge:{img:'mat_klinge',n:'Hobelklinge vom Schmied',e:'Stück',t:6},rundholz:{img:'mat_rundholz',n:'Buchenholz',e:'Stück',t:3},fenster:{img:'mat_fenster',n:'Altes Fenster',e:'Stück',t:10}};
 const matSt=()=>st.mat=st.mat||{};
-const matDa=k=>k==='bwachs'?frisch().wachs:matSt()[k]||0;
+const matDa=k=>k==='bwachs'?frisch().wachs:k==='wolle'?(matSt().wolle||0)+(stallSt().wolle||0):matSt()[k]||0;
 const matZu=k=>{const n=st.hofbau&&st.hofbau.korb?(hwM('korb')?3:2):1;matSt()[k]=matDa(k)+n;return n};
 
 // Zeichnungen: Baupläne mit Maßen, alles in cm
@@ -5371,11 +5374,12 @@ const SCHRITT_FEHLT=[];
 const schrittBild=(k,i,ersatz)=>i<0||SCHRITT_FEHLT.includes(`${k}_${i+1}`)?ersatz:`<img class="wgross" src="img/motive/werk_${k}_${i+1}.webp" alt="">`;
 const werkZeig=()=>{const c=$('werkC');let h='';
   const kopf=(t,zur)=>`<div class="wkopf"><button class="go alt" type="button" data-w="${zur}">← Zurück</button><h2>${t}</h2><span>${st.know} Wissen · ${st.taler||0} Taler</span></div>`;
-  if(!wk){const vk=(st.bauten||{});
+  if(wk&&wk.ph==='grund'){const [bild,titel,text]=GRUND[wk.n];h=kopf('Grundtechnik: Filzen','liste')+`<div class="wzwei"><div class="wbild"><img class="wgross" src="img/motive/${bild}.webp" alt=""></div><div><p><b>${wk.n+1} von ${GRUND.length}: ${titel}</b></p><p class="bubble">${text}</p><button class="go" type="button" data-w="grund">${wk.n+1<GRUND.length?'Weiter':wk.k?'Jetzt zum Stück':'Verstanden'}</button></div></div>`}
+  else if(!wk){const vk=(st.bauten||{});
     h=kopf('Opas Werkbank','zu')+`<p class="hint">Erst erwirbst du mit deinem Wissen einen Bauplan, dann sammelst du das Material und baust. Das erste Stück bleibt bei dir, weitere kannst du verkaufen.</p>`+
     Object.entries(PGRUPPE).filter(([g])=>Object.values(PLAN).some(p=>p.g===g&&(!p.ab||imkFertig(p.ab-1)))).map(([g,n])=>`<h3>${n}</h3><div class="wgrid">${Object.entries(PLAN).filter(([,p])=>p.g===g&&(!p.ab||imkFertig(p.ab-1))).map(([k,p])=>`<button class="wbp" type="button" data-w="p:${k}">${planBild(k)}<span>${p.n}</span><small>${(st.hofbau||{})[k]?'✓ '+ortText(p)+(vk[k]?` · ${vk[k]} übrig`:''):planHat(k)?(planGeht(k)?'Material ist da':'Material fehlt'):p.w+' Wissen für den Plan'}</small></button>`).join('')}</div>`).join('')+
     `<h3>Kleinigkeiten</h3><p class="hint">Du hast ${st.zapfen||0} Zapfen, ${st.federn||0} Federn und ${matDa('reisig')} Bündel Reisig.</p><div class="bauG">${Object.entries(BAU).map(([k,b])=>`<button class="go bau" type="button" data-bau="${k}"${bauDa(b)?'':' disabled'}><img class="wmb" src="img/motive/${b.img}.webp" alt=""><b>${b.n}</b><span>${b.z?b.z+' Zapfen':b.r?b.r+' Bündel Reisig':b.f+(b.f===1?' Feder':' Federn')}${(st.werk||{})[k]?` · ${st.werk[k]}× gebaut`:''}</span></button>`).join('')}</div>`+
-    `<h3>Material</h3><ul class="wiss">${Object.entries(MAT).filter(([k])=>imkOffen()||!['schale','gitter','blech','docht','bwachs'].includes(k)).map(([k,m])=>`<li>${matBild(m)}${m.n}: <b>${matDa(k)}</b> ${m.t?`<button class="go alt klein" type="button" data-w="hol:${k}"${(st.taler||0)<m.t?' disabled':''}>1 holen: ${m.t} Taler</button>`:`<span class="hn">(${m.wo})</span>`}</li>`).join('')}</ul>`}
+    `<h3>Material</h3><ul class="wiss">${Object.entries(MAT).filter(([k])=>!BASTMAT.includes(k)&&(imkOffen()||!['schale','gitter','blech','docht','bwachs'].includes(k))).map(([k,m])=>`<li>${matBild(m)}${m.n}: <b>${matDa(k)}</b> ${m.t?`<button class="go alt klein" type="button" data-w="hol:${k}"${(st.taler||0)<m.t?' disabled':''}>1 holen: ${m.t} Taler</button>`:`<span class="hn">(${m.wo})</span>`}</li>`).join('')}</ul>`}
   else if(wk.wand)h=hwWandHtml();
   else{const k=wk.k,p=PLAN[k],blatt=zBlatt(p.n,ZEICH[k]());
     if(wk.ph==='plan'){const hat=planHat(k);
@@ -5386,13 +5390,13 @@ const werkZeig=()=>{const c=$('werkC');let h='';
     else if(wk.ph==='sehen')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n,blatt)}</div><div><p><b>Schau zu. Schritt ${wk.n+1} von ${p.s.length}</b></p><p class="bubble">${p.s[wk.n]}.</p><button class="go" type="button" data-w="weiter">${wk.n+1<p.s.length?'Weiter':'Jetzt selbst'}</button></div></div>`;
     else if(wk.ph==='zeug')h=kopf(p.n,'p:'+k)+`<div class="wbb"><p><b>Was legst du dir auf die Werkbank?</b> Tippe alles an, was du brauchst, und dann auf „Fertig“.</p><div class="acts bchips">${wk.opts.map((o,i)=>`<button class="go${wk.sel[i]?'':' alt'}" type="button" data-w="w:${i}" aria-pressed="${!!wk.sel[i]}">${o}</button>`).join('')}</div>${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<button class="go" type="button" data-w="pruef">Fertig</button></div>`;
     else if(wk.ph==='ord')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n-1,blatt)}</div><div><p><b>In welcher Reihenfolge?</b> Tippe den jeweils nächsten Schritt an.</p>${wk.n?`<p class="hn">${wk.n} von ${p.s.length} geschafft</p>`:''}${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<div class="wqo">${wk.ord.filter(i=>i>=wk.n).map(i=>`<button class="go alt" type="button" data-w="o:${i}">${p.s[i]}</button>`).join('')}</div></div></div>`;
-    else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p class="wqr"><b>${wk.msg}</b></p><button class="go" type="button" data-w="liste">Zur Werkbank</button></div></div>`}
+    else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p class="wqr"><b>${wk.msg}</b></p><button class="go" type="button" data-w="liste">${p.g==='bastel'?'Zur Bastelstube':'Zur Werkbank'}</button></div></div>`}
   c.innerHTML=h;hwNachZeig()};
 const werkbank=()=>{st.werk=st.werk||{};$('werkP').style.display='grid';wk=null;werkZeig();$('werkC').scrollTop=0};
 // Ausführlicher Bauplan zum Nachbauen (PDF im Ordner bauplaene/)
 const PDFNAME={igel:'Igelhaufen',insekt:'Insektenhotel',nist:'Nistkasten',futter:'Futterhaus',knoedel:'Meisenknoedelhalter',rahmen:'Trockenrahmen',besen:'Reisigbesen',korb:'Weidenkorb',hobel:'Krauthobel',stampfer:'Krautstampfer',regal:'Kellerregal',beet:'Fruehbeet',schnur:'Nesselschnur',loeffel:'Kochloeffel',mauer:'Trockenmauer',bi_traenke:'Bienentraenke',bi_rahmen:'Raehmchen',bi_kiste:'Schwarmkiste',bi_beute:'Bienenbeute',bi_sonne:'Wachsschmelzer',bi_tuch:'Wachstuch',bi_korb:'Strohkorb'};
 const planPdf=k=>PDFNAME[k]?`<p><a class="go alt klein" style="display:inline-block;text-decoration:none" href="bauplaene/Bauplan_${PDFNAME[k]}.pdf" target="_blank" rel="noopener">📄 Bauplan zum Nachbauen (PDF)</a></p>`:'';
-const planBauen=()=>{const k=wk.k,p=PLAN[k];if(wk.lehr){hwGelehrt();return}if(!planGeht(k))return;Object.entries(p.mat).forEach(([m,n])=>{if(m==='bwachs')frisch().wachs-=n;else matSt()[m]-=n});
+const planBauen=()=>{const k=wk.k,p=PLAN[k];if(wk.lehr){hwGelehrt();return}if(!planGeht(k))return;Object.entries(p.mat).forEach(([m,n])=>{if(m==='bwachs')frisch().wachs-=n;else if(m==='wolle'){const a=Math.min(n,matSt().wolle||0);matSt().wolle=(matSt().wolle||0)-a;stallSt().wolle-=n-a}else matSt()[m]-=n});
   st.gebaut=st.gebaut||{};st.hofbau=st.hofbau||{};const erst=!st.hofbau[k];st.gebaut[k]=(st.gebaut[k]||0)+1;
   if(erst){st.hofbau[k]=1;st.score+=p.p}else{st.bauten=st.bauten||{};st.bauten[k]=(st.bauten[k]||0)+1;st.score+=3}
   save();hud();tune([523,659,784,1046]);
@@ -5409,13 +5413,15 @@ $('werkP').addEventListener('click',e=>{let b;
   if((b=e.target.closest('[data-bau]'))){$('werkP').style.display='none';basteln(b.dataset.bau);return}
   if(!(b=e.target.closest('[data-w]')))return;const [a,v]=b.dataset.w.split(':');
   if(a==='zu'){$('werkP').style.display='none';if($('hofP').style.display==='block')showHof();return}
+  if(a==='liste'&&wk&&(wk.ph==='grund'||wk.k&&PLAN[wk.k].g==='bastel'&&['plan','fertig'].includes(wk.ph))){$('werkP').style.display='none';wk=null;renderHut();return}
+  if(a==='grund'){if(wk.n+1<GRUND.length)wk.n++;else{st.filzGrund=1;save();if(!wk.k){$('werkP').style.display='none';wk=null;renderHut();return}wk={k:wk.k,ph:'sehen',n:0}}werkZeig();$('werkC').scrollTop=0;return}
   if(a==='liste')wk=null;
   else if(a==='p'){wk={k:v,ph:'plan'}}
   else if(a==='hol'){const m=MAT[v];if((st.taler||0)<m.t)return;st.taler-=m.t;matSt()[v]=matDa(v)+1;save();hud();tune([660,880]);const y=$('werkC').scrollTop;werkZeig();$('werkC').scrollTop=y;return}
   else if(a==='kauf'){const p=PLAN[wk.k];if(planHat(wk.k)||planGesperrt(wk.k)||st.know<p.w)return;st.know-=p.w;st.plan=st.plan||{};st.plan[wk.k]=1;save();hud();tune([660,880,1100])}
   else if(a==='bau'){const p=PLAN[wk.k];if(!planGeht(wk.k))return;
     // Wer es schon einmal gebaut hat, baut aus dem Kopf
-    wk=(st.gebaut||{})[wk.k]?{k:wk.k,ph:'ord',n:0,err:0,ord:shuffle(p.s.map((_,i)=>i))}:{k:wk.k,ph:'sehen',n:0}}
+    wk=p.g==='bastel'&&!st.filzGrund?{k:wk.k,ph:'grund',n:0}:(st.gebaut||{})[wk.k]?{k:wk.k,ph:'ord',n:0,err:0,ord:shuffle(p.s.map((_,i)=>i))}:{k:wk.k,ph:'sehen',n:0}}
   else if(a==='weiter'){const p=PLAN[wk.k];if(wk.n+1<p.s.length)wk.n++;else{const soll=[...Object.keys(p.mat).map(m=>MAT[m].n),...p.wz];wk={k:wk.k,ph:'zeug',soll,opts:shuffle([...soll,...p.falsch]),sel:{},err:0}}}
   else if(a==='w'){wk.sel[v]=!wk.sel[v];wk.msg=''}
   else if(a==='pruef'){const zuviel=wk.opts.filter((o,i)=>wk.sel[i]&&!wk.soll.includes(o)),fehlt=wk.soll.filter(o=>!wk.sel[wk.opts.indexOf(o)]);
@@ -5682,7 +5688,7 @@ const ZU={book:p=>knopf(p,'#bookClose'),instP:p=>knopf(p,'#instClose'),celeP:p=>
   quizP:()=>{if(kq)closeKQ();else if(qz)closeQuiz()},erzP:()=>closeErz(),erP:p=>p.style.display='none',rpP:()=>{if(rp)closeRp()},
   teilP:p=>knopf(p,'[data-tl="close"]'),zgP:()=>zgClose(),rechtP:()=>rechtClose(),cookP:p=>knopf(p,'[data-ck="close"]'),
   angelP:()=>{if(an&&!['wait','quiz','decide'].includes(an.ph))closeAngel()},muP:p=>knopf(p,'#muAus,#muGriffZu'),
-  pickP:p=>{pk=null;p.style.display='none'},werkP:p=>{p.style.display='none';if($('hofP').style.display==='block')showHof()},
+  pickP:p=>{pk=null;p.style.display='none'},werkP:p=>{p.style.display='none';if($('hofP').style.display==='block')showHof();else if($('hutP').style.display==='grid')renderHut()},
   hutP:p=>knopf(p,'[data-rback]')};
 const grund=t=>t.id==='hutC'?$('hutP'):ZU[t.id]?t:null;
 let unten=null;
@@ -5693,6 +5699,41 @@ document.addEventListener('click',e=>{const t=e.target,p=t===unten&&grund(t);unt
 const OFFIZIN_BILD='img/raeume/offizin_alt.webp';
 const offizinZeig=()=>zeig('<span class="offz"><b>Willkommen in der Offizin!</b><br>So hieß früher der Arbeits- und Verkaufsraum der Apotheke, vom lateinischen <i>officina</i>, Werkstatt. Kaiser Friedrich II. trennte um 1240 in Sizilien die Berufe: Der Arzt verordnet, der Apotheker bereitet zu.</span>',
   OFFIZIN_BILD?`<img src="${OFFIZIN_BILD}" alt="Apotheke im Mittelalter" style="width:100%;border-radius:10px">`:S.schafgarbe||'🌿',{btn:'Eintreten'});
+
+// ---------- Bastelstube: Filzen (Blaupausen wie an der Werkbank, die Schäferin erklärt) ----------
+const BASTMAT=['wolle','seife','schmierseife'];
+Object.assign(MAT,{wolle:{img:'schafwolle_roh',n:'Schafwolle',e:'Knäuel',t:4},seife:{img:'kernseife',n:'Feste Seife',e:'Stück',t:2},schmierseife:{img:'mat_schmierseife',n:'Schmierseife',e:'Glas',t:2}});
+ORT.bastel='liegt in der Bastelstube';ORT.bank='liegt in der Stube auf der Bank';ORT.ofen='stehen im Winter in der Stube am Ofen';
+const GRUND=[['fz_g1','Rohwolle waschen','Grobes herauszupfen. Die Wolle 20 bis 30 Minuten in 40 bis 45 °C warmes Wasser mit mildem Wollwaschmittel legen, nicht rühren, nicht reiben. Zwei- bis dreimal gleich warm spülen.'],
+  ['fz_g2','Trocknen','Sanft ausdrücken, nicht wringen, und flach im Schatten trocknen.'],
+  ['fz_g3','Kämmen','Wenig trockene Wolle auf eine Handkarde legen und mit der zweiten 4 bis 6 Mal darüberstreichen, bis die Fasern gleich liegen.'],
+  ['fz_g4','Seifenlauge und Schrumpfprobe','1 Esslöffel Schmierseife in 1 Liter warmem Wasser auflösen. Dann ein Stück von 15 × 15 cm in vier Lagen filzen: Wird es 11 cm groß, ist der Faktor 15 : 11 = 1,36. So viel größer muss jede Schablone sein.']];
+Object.assign(PLAN,{
+  fz_s:{g:'bastel',n:'Filzseife',img:'fz_s_fertig',ort:'bastel',w:20,p:6,t:8,lehrt:'Die Schäferin',mat:{wolle:1,seife:1},wz:['Sprühflasche','Handtuch'],falsch:['Stricknadeln','Kochtopf'],
+    nutz:'Waschlappen und Seife in einem. Die erste bleibt bei dir, weitere kannst du verschenken oder verkaufen.',
+    s:['Die Seife in dünne Wollschichten wickeln, einmal längs, einmal quer, die Ecken gut bedecken','Mit möglichst warmem Wasser vorsichtig besprühen','Erst ganz sanft über alle Seiten streichen','Sobald die Wolle greift, kräftiger reiben','Weiterreiben, bis der Filz fest und dicht anliegt','Klar abspülen, mit dem Handtuch abtupfen und auf der Heizung trocknen'],
+    merk:['Am Anfang sanft, sonst verrutscht die Wolle.','Wärme, Seife und Reiben lassen die Fasern ineinandergreifen.']},
+  fz_k:{g:'bastel',n:'Sitzkissen',img:'fz_k_fertig',ort:'bank',w:35,p:10,t:16,lehrt:'Die Schäferin',mat:{wolle:2,schmierseife:1},wz:['Noppenfolie','Dünnes Tuch','Nudelholz','Handtuch'],falsch:['Leim','Nadel und Faden'],
+    nutz:'Fertig wird es 36 bis 40 cm groß, ausgelegt wird es etwa 50 bis 55 cm.',
+    s:['Auf der Folie 4 bis 6 dünne Lagen kreuzweise auslegen, unten dunkle, oben helle Wolle','Mit warmer Seifenlauge ganz durchfeuchten und mit dem Tuch abdecken','Sanft reiben, bis die Lagen zusammenhalten','Mit dem Nudelholz einrollen und rollen, öfter drehen','Mit den Händen kneten und in Form ziehen, bis es fest ist','Ausspülen, ins letzte Wasser einen Schuss Essig geben und flach trocknen'],
+    merk:['Nach jeder Runde drehen, sonst läuft das Kissen nur in eine Richtung ein.','Essig nimmt den Seifenrest.']},
+  fz_h:{g:'bastel',n:'Filzhausschuhe',img:'fz_h_fertig',ort:'ofen',w:55,p:16,t:28,lehrt:'Die Schäferin',mat:{wolle:4,schmierseife:1},wz:['Schablone aus fester Folie','Noppenfolie','Handtuch','Schere'],falsch:['Schusterleim','Wäschetrockner'],
+    nutz:'Warme Füße im Winter. In echt brauchst du 8 bis 15 Stunden Arbeit und 2 bis 5 Tage zum Trocknen.',
+    s:['Den Fuß umzeichnen und die Schablone um den Faktor aus der Probe vergrößern','Wolle beidseitig in quer liegenden Lagen um die Schablone legen, Ferse und Spitze dicker, jede Seite anfeuchten','Sanft reiben und die Ränder sauber umschlagen, bis alles zusammenhält','In Folie und Handtuch wickeln und kräftig rollen, immer wieder drehen','Den Einschlupf aufschneiden, die Schablone herausnehmen und den Schuh am Fuß in Form walken','Auswaschen, formen und mehrere Tage trocknen lassen'],
+    merk:['Ohne Schrumpfprobe passt der Schuh nicht: 26 cm Fuß × 1,36 ergibt etwa 35 cm Schablone.','Filzsohlen sind auf glattem Boden rutschig, eine Ledersohle hilft.']}});
+Object.assign(HWM,{fz_s:'So gleichmäßig wie bei der Schäferin.',fz_k:'Fest und rund, wie vom Handwerkermarkt.',fz_h:'Die passen wie angegossen.'});
+Object.assign(ZEICH,{
+  fz_s:()=>zT(170,42,'Wolle um die Seife','middle',11)+zR(70,80,200,100,'#efe6d0',24)+zR(110,104,120,52,'#f8f1d8',12)+zT(170,135,'Seife','middle',12)+[0,1,2,3,4,5,6].map(i=>zL(84+i*29,84,84+i*29,100,'#b8ab8a',2)).join('')+zT(170,215,'erst längs, dann quer wickeln, die Ecken gut bedecken','middle',11),
+  fz_k:()=>zT(170,42,'Auslegen auf der Folie','middle',11)+zC(170,126,74,'#d9d3c4')+zC(170,126,54,'#efe9da')+zM(96,218,244,218,'50 bis 55 ausgelegt')+zM(272,72,272,180,'fertig 36 bis 40')+zT(30,100,'4 bis 6','start',11)+zT(30,116,'Lagen,','start',11)+zT(30,132,'kreuzweise','start',11),
+  fz_h:()=>zT(170,42,'Schablone','middle',11)+zP('M60 110 Q62 76 120 78 L230 70 Q296 70 296 122 Q296 176 230 176 L120 168 Q60 168 60 134 Z','#efe6d0')+zM(60,200,296,200,'Fuß × 1,36, bei 26 cm etwa 35')+zT(170,128,'Ferse und Spitze dicker','middle',11)+zT(170,232,'Die Zahl 1,36 kommt aus deiner eigenen Schrumpfprobe','middle',10.5)});
+const bastelDot=()=>Object.keys(PLAN).some(k=>PLAN[k].g==='bastel'&&planHat(k)&&planGeht(k)&&!(st.gebaut||{})[k]);
+const bastelHtml=()=>`<div class="hutTop bastTop"><img src="img/motive/schaeferin.webp" alt="Die Schäferin" style="width:90px;height:90px;object-fit:contain"><div class="bubble">Filzen geht nur mit Wolle, warmem Wasser, Seife und Geduld. Kauf dir bei deinem Wissen eine Blaupause, dann zeige ich dir jeden Handgriff. <button class="go alt" type="button" data-bast="grund">Grundtechnik ansehen</button></div></div>`+
+  `<div class="wgrid">${Object.entries(PLAN).filter(([,p])=>p.g==='bastel').map(([k,p])=>`<button class="wbp${hwM(k)?' meister':''}" type="button" data-bast="${k}">${hwM(k)?'<em>✨</em>':''}${planBild(k)}<span>${p.n}</span><small>${(st.hofbau||{})[k]?'✓ '+ortText(p)+((st.bauten||{})[k]?` · ${st.bauten[k]} übrig`:''):planHat(k)?(planGeht(k)?'Material ist da':'Material fehlt'):p.w+' Wissen für die Blaupause'}</small></button>`).join('')}</div>`+
+  `<p class="hint" style="font-size:13px">Wolle: <b>${matDa('wolle')}</b> (deine Schafe geben 2 je Schur, die Schäferin verkauft 1 für 4 Taler) · Feste Seife: <b>${matDa('seife')}</b> · Schmierseife: <b>${matDa('schmierseife')}</b></p>`;
+$('hutC').addEventListener('click',e=>{const b=e.target.closest('[data-bast]');if(!b)return;const k=b.dataset.bast;st.werk=st.werk||{};wk=k==='grund'?{ph:'grund',n:0}:{k,ph:'plan'};$('werkP').style.display='grid';werkZeig();$('werkC').scrollTop=0});
+// In der Stube: das Sitzkissen auf der Bank, im Winter die Hausschuhe am Ofen
+const filzStube=()=>{const e=$('raumB');if(!e||hr!=='stube')return;const H=st.hofbau||{},m=mon();
+  e.querySelector('.rbg').insertAdjacentHTML('afterend',(H.fz_k?rBild('fz_k_liegt',806,88,64):'')+(H.fz_h&&(m>=10||m<=1)?rBild('fz_h_fertig',612,14,62):''))};
 }
 </script>
 </body>
