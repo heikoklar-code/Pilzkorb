@@ -108,7 +108,12 @@
    "mitnehmen, weil Abgase die Pilze besonders würzig machen",
    "nur waschen, dann ist alles Schädliche weg"
   ],
-  "quellen": "quellen/wissen/parasol.md Stufe 4, dort geprüft; NABU „Auf geht’s in die Pilze“ (Straßenränder als Fundort)"
+  "quellen": "quellen/wissen/parasol.md Stufe 4, dort geprüft; NABU „Auf geht’s in die Pilze“ (Straßenränder als Fundort)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Die **Safranschirmlinge** und der **Gift-Riesenschirmling** sind auch groß. Sie haben aber einen **glatten Stiel ohne Natterung**, und ihr Fleisch **läuft beim Anschneiden rötlich an**. Der Gift-Riesenschirmling wächst vor allem in **Gärten und auf Kompost** und macht starkes Bauchweh. Unter den Safranschirmlingen gilt der **Garten-Safranschirmling** als giftig. Darum stimmt „alles, was rötet, ist giftig“ so nicht, Parasole sind sie aber alle nicht."
+  }
  },
  {
   "art": "parasol",

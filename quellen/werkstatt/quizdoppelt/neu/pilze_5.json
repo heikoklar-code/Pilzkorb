@@ -1,0 +1,327 @@
+[
+ {
+  "art": "perlpilz",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Für den Vorrat kurz **blanchieren** und **einfrieren**, haltbar etwa **3 bis 4 Monate**. Gefroren direkt in die Pfanne und dort **voll durchgaren**.",
+  "frage": "Wie kommt der eingefrorene Perlpilz in die Pfanne?",
+  "antworten": [
+   "gefroren, ohne ihn vorher aufzutauen",
+   "erst einen Tag auf der Heizung auftauen lassen",
+   "gar nicht, man isst ihn halb gefroren"
+  ],
+  "quellen": "test.de „Wildpilze sammeln und zubereiten“"
+ },
+ {
+  "art": "perlpilz",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Es gibt sogar eine **rein weiße** Form des Perlpilzes. Weiße Wulstlinge sind für Anfänger tabu, denn so sehen auch **tödliche Knollenblätterpilze** aus.",
+  "frage": "Du findest einen weißen Wulstling. Was tust du?",
+  "antworten": [
+   "stehen lassen",
+   "mitnehmen, weiße Formen sind immer Perlpilze",
+   "roh kosten, um es herauszufinden"
+  ],
+  "quellen": "Wikipedia „Perlpilz“ (weiße Variante)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein sicherstes Zeichen ist das **Röten**: Fleisch, Druckstellen und **Madengänge** färben sich langsam **rosa bis weinrot**. Sein alter Name ist darum „Rötender Wulstling“. Ein guter Merksatz dafür ist sein alter Name. Man prüft **Madengänge, Druckstellen und Stielbasis**, und zwar mit Geduld: Das Röten kommt langsam."
+  }
+ },
+ {
+  "art": "perlpilz",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Er schmeckt erst **süßlich**, dann **leicht kratzend**. Zum Bestimmen **kostet man ihn trotzdem nie**: Roh ist er giftig, und der Pantherpilz sieht ihm ähnlich.",
+  "frage": "Darfst du den Perlpilz zur Probe roh kosten?",
+  "antworten": [
+   "nein, nie",
+   "ja, wenn er süßlich riecht und jung ist",
+   "ja, ein ganzer Hut ist die beste Probe"
+  ],
+  "quellen": "Wikipedia „Perlpilz“"
+ },
+ {
+  "art": "pantherpilz",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Schau dir die **Flocken** an: Beim **Grauen Wulstling** liegen größere, **flache** Reste auf dem Hut, beim Pantherpilz sitzen kleine, reinweiße Flöckchen.",
+  "frage": "Wie sehen die Hutreste beim Grauen Wulstling aus?",
+  "antworten": [
+   "größer und flach anliegend",
+   "winzige rote Stacheln, dicht an dicht",
+   "er hat grundsätzlich überhaupt keine"
+  ],
+  "quellen": "Wikipedia „Pantherpilz“ (Verwechslung)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein Hut ist **braun** mit vielen **reinweißen Flocken**. Lamellen und Stiel sind **weiß**, der Ring am Stiel ist **glatt**, und unten sitzt eine **Knolle mit abgesetztem Rand**. Seine Manschette ist **glatt**, der Hutrand oft **gerieft**. Sein Fleisch **rötet nie**, anders als beim Perlpilz. Seine Manschette sitzt **tiefer** als beim Grauen Wulstling, und die Knolle hat einen **wulstigen Rand**."
+  }
+ },
+ {
+  "art": "pantherpilz",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Auch der **Narzissengelbe Wulstling** kann ihm ähneln. Für dich heißt das: Nicht nach der **Hutfarbe** allein gehen, braune und gelbliche Wulstlinge bleiben stehen.",
+  "frage": "Welcher weitere Wulstling kann dem Pantherpilz ähneln?",
+  "antworten": [
+   "der Narzissengelbe Wulstling",
+   "der Pfifferling mit seinen dicken Leisten",
+   "der Flockenstielige Hexenröhrling"
+  ],
+  "quellen": "Wikipedia „Pantherpilz“ (Verwechslung)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein Hut ist **braun** mit vielen **reinweißen Flocken**. Lamellen und Stiel sind **weiß**, der Ring am Stiel ist **glatt**, und unten sitzt eine **Knolle mit abgesetztem Rand**. Seine Manschette ist **glatt**, der Hutrand oft **gerieft**. Sein Fleisch **rötet nie**, anders als beim Perlpilz. Seine Manschette sitzt **tiefer** als beim Grauen Wulstling, und die Knolle hat einen **wulstigen Rand**."
+  }
+ },
+ {
+  "art": "pantherpilz",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Er wächst im Wald, in den auch dein **Hund** läuft. Hat er einen Pilz gefressen, **sofort zum Tierarzt**, nicht erst auf Anzeichen warten.",
+  "frage": "Dein Hund hat im Wald einen Pilz gefressen. Was tust du?",
+  "antworten": [
+   "sofort zum Tierarzt",
+   "abwarten, ob er in einigen Stunden krank wird",
+   "ihm Milch zu trinken geben"
+  ],
+  "quellen": "quellen/wissen/fliegenpilz.md Stufe 5, dort geprüft (easy-dogs „Pilzvergiftung beim Hund“)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein Hut ist **braun** mit vielen **reinweißen Flocken**. Lamellen und Stiel sind **weiß**, der Ring am Stiel ist **glatt**, und unten sitzt eine **Knolle mit abgesetztem Rand**. Seine Manschette ist **glatt**, der Hutrand oft **gerieft**. Sein Fleisch **rötet nie**, anders als beim Perlpilz. Seine Manschette sitzt **tiefer** als beim Grauen Wulstling, und die Knolle hat einen **wulstigen Rand**."
+  }
+ },
+ {
+  "art": "wiesenchampignon",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Früher stand er auf vielen Wiesen. Heute **nimmt er ab**, vor allem weil die Standorte **überdüngt** werden.",
+  "frage": "Warum wird der Wiesenchampignon seltener?",
+  "antworten": [
+   "weil Wiesen überdüngt werden",
+   "weil er sich nur im Winter zeigen kann",
+   "weil Kühe jeden einzelnen Pilz sofort auffressen"
+  ],
+  "quellen": "Wikipedia „Wiesen-Champignon“ (Rückgang)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Der giftige **Karbol-Champignon** riecht nach Karbol oder Tinte. Kratzt man die Stielbasis an, wird sie **sofort chromgelb**. Aber nicht jedes Gelb ist Gift: **Anisegerlinge** gilben auch, riechen jedoch nach Anis."
+  }
+ },
+ {
+  "art": "wiesenchampignon",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Traditionell findet man ihn auf **Pferdekoppeln und Weiden**, gern entlang von **Trampelpfaden**, wo der Boden etwas mehr Nährstoffe bekommt.",
+  "frage": "Wo lohnt sich die Suche auf einer Weide besonders?",
+  "antworten": [
+   "entlang der Trampelpfade",
+   "auf dem dicht gemähten Fußballfeld aus Kunstrasen",
+   "im tiefen Schatten unter Fichten"
+  ],
+  "quellen": "Wikipedia „Wiesen-Champignon“ (Lebensraum)"
+ },
+ {
+  "art": "samtfussruebling",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Auch das **Stockschwämmchen** wird mit ihm verwechselt. Der Unterschied: Der Samtfuß hat unten einen **dunklen, samtigen Stiel ohne Ring**.",
+  "frage": "Woran erkennst du den Samtfußrübling am Stiel?",
+  "antworten": [
+   "dunkel, samtig und ohne Ring",
+   "mit deutlichem Netz und dicker Knolle unten",
+   "glatt, weiß und mit breitem Ring"
+  ],
+  "quellen": "Wikipedia „Gemeiner Samtfußrübling“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Der Stiel ist unten **dunkelbraun und samtig** und hat **keinen Ring**. Dieser Stiel ist sein **deutlichstes Merkmal**."
+  }
+ },
+ {
+  "art": "samtfussruebling",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "In **China** züchtete man ihn schon **um 800 bis 900**: Man rieb reife Pilze auf frische Baumstümpfe und erntete später dort.",
+  "frage": "Wie säte man den Pilz früher in China aus?",
+  "antworten": [
+   "reife Pilze auf frische Stümpfe reiben",
+   "die Pilze in einem Topf mit Sand vergraben und gießen",
+   "Samen aus einer Apotheke in die Erde stecken"
+  ],
+  "quellen": "Wikipedia „Gemeiner Samtfußrübling“ (Geschichte)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Der tödliche **Gift-Häubling** wächst auch auf Holz. Er hat einen **Ring**, braune Lamellen und rostbraunen Sporenstaub. Er liebt Nadelholz, kommt aber auch auf **Laubholz** und auf **vergrabenem Holz** vor und kann in milden Wochen noch auftauchen. „Im Winter gibt es keine Giftpilze“ ist also falsch. Die beste eigene Probe ist der **Sporenabdruck** über Nacht auf Papier: beim Samtfuß **weiß**, beim Gift-Häubling **rostbraun**. Er ersetzt keine Pilzberatung."
+  }
+ },
+ {
+  "art": "samtfussruebling",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Er gilt mancherorts als **Heilpilz**. Eine Heilwirkung ist aber **nicht belegt**: Iss ihn, weil er schmeckt.",
+  "frage": "Was gilt für den Ruf des Samtfußrüblings als Heilpilz?",
+  "antworten": [
+   "nicht belegt",
+   "in jeder Klinik als Medizin verordnet",
+   "er heilt jede Erkältung über Nacht"
+  ],
+  "quellen": "Wikipedia „Gemeiner Samtfußrübling“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Der tödliche **Gift-Häubling** wächst auch auf Holz. Er hat einen **Ring**, braune Lamellen und rostbraunen Sporenstaub. Er liebt Nadelholz, kommt aber auch auf **Laubholz** und auf **vergrabenem Holz** vor und kann in milden Wochen noch auftauchen. „Im Winter gibt es keine Giftpilze“ ist also falsch. Die beste eigene Probe ist der **Sporenabdruck** über Nacht auf Papier: beim Samtfuß **weiß**, beim Gift-Häubling **rostbraun**. Er ersetzt keine Pilzberatung."
+  }
+ },
+ {
+  "art": "samtfussruebling",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Reste vom Pilzgericht darfst du heute **aufwärmen**, wenn du sie **schnell abkühlst**, höchstens einen Tag kühlst und auf mindestens **70 °C** erhitzt.",
+  "frage": "Was gilt für Reste eines Samtfuß-Gerichts?",
+  "antworten": [
+   "schnell kühlen, dann gut durcherhitzen",
+   "über Nacht auf dem warmen Herd stehen lassen",
+   "immer wegwerfen, weil sie giftig werden"
+  ],
+  "quellen": "quellen/wissen/steinpilz.md Stufe 6, dort geprüft (AOK „Pilze aufwärmen“)"
+ },
+ {
+  "art": "judasohr",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Das Judasohr ist **frostbeständig**: Im Winter kann man es sogar **unter dem Schnee** finden und ernten.",
+  "frage": "Was kannst du mit Judasohren im Winter tun?",
+  "antworten": [
+   "sie auch bei Schnee ernten",
+   "erst im Juli wieder suchen, denn Frost zerstört sie",
+   "sie im Schnee nur anschauen, weil sie dann giftig sind"
+  ],
+  "quellen": "Wikipedia „Judasohr“ (frostbeständig)"
+ },
+ {
+  "art": "judasohr",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "In der **chinesischen Medizin** wurde es für den Blutfluss verwendet. Ob das beim Menschen wirkt, ist **nicht belegt**; mehr dazu in der **Heilkunde**.",
+  "frage": "Was weiß man über die alte chinesische Anwendung?",
+  "antworten": [
+   "Die Wirkung ist nicht belegt.",
+   "Sie ist bei jedem Menschen sicher nachgewiesen.",
+   "Sie ersetzt alle Medikamente vom Arzt."
+  ],
+  "quellen": "Wikipedia „Judasohr“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Auch auf **Ahorn und Buche** kann es wachsen. Auch auf **Esche, Ulme** oder **Walnuss**, selten sogar an Nadelholz, kann es sitzen."
+  }
+ },
+ {
+  "art": "flockenstieliger_hexenroehrling",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Eine alte Meinung: **„Was Tiere anknabbern, ist gut.“** Schnecken, Maden und Wild fressen aber auch an Pilzen, die für Menschen gefährlich sind.",
+  "frage": "Ein rotporiger Röhrling ist angeknabbert. Was heißt das?",
+  "antworten": [
+   "Das sagt nichts über seine Verträglichkeit.",
+   "Er ist nun von Tieren geprüft und sicher essbar.",
+   "Er ist sicher der giftige Satansröhrling."
+  ],
+  "quellen": "gesundheit.gv.at „Pilzvergiftung vorbeugen“"
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Gegenüber dem essbaren **Stockschwämmchen** zählt der Stiel: Das Stockschwämmchen hat **deutliche Schüppchen unter dem Ring**. Fehlen sie, ist höchste Vorsicht geboten.",
+  "frage": "Was hat das Stockschwämmchen am Stiel, der Gift-Häubling nicht?",
+  "antworten": [
+   "deutliche Schüppchen unter dem Ring",
+   "ein grobes, dunkles Netz bis zum Boden",
+   "eine häutige Scheide wie ein Sack"
+  ],
+  "quellen": "gartenjournal.net „Stockschwämmchen“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Er ist **tödlich giftig**. Wer ihn nicht ganz sicher kennt, sammelt **keine kleinen braunen Pilze an Holz**. Auch der **Gartenhäubling** (Conocybe filaris) ist giftig. In einer Auswertung von über **2100 Fällen** mit solchen Giften blieb bei etwa **jedem fünften** die Art unbekannt."
+  }
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Seine Umgebung kann ihn verraten, sein Geruch auch: Er riecht **muffig nach faulem Holz oder Mehl**. Verlass dich aber nie allein auf die Nase.",
+  "frage": "Wonach riecht der Gift-Häubling?",
+  "antworten": [
+   "muffig nach faulem Holz oder Mehl",
+   "stark nach frischen Zitronen und Minze",
+   "nach gar nichts, er ist völlig geruchlos"
+  ],
+  "quellen": "gartenjournal.net „Stockschwämmchen“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Er wächst auf **totem Holz**: meist an **Nadelholz**, in tieferen Lagen ebenso oft an **Laubholz**. Darum ist der Name „Nadelholzhäubling“ irreführend. Als **Zersetzer** sitzt sein Geflecht im Holz, nicht im Boden."
+  }
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Früher wie heute gilt: **Fraßspuren beweisen nichts.** Auch Schnecken, Maden und Wild fressen an Pilzen, die für Menschen tödlich sein können.",
+  "frage": "Ein kleiner brauner Pilz am Stumpf ist angefressen. Was sagt das?",
+  "antworten": [
+   "nichts über seine Gefährlichkeit",
+   "dass er von Tieren getestet und damit sicher ist",
+   "dass er ein Stockschwämmchen sein muss"
+  ],
+  "quellen": "gesundheit.gv.at „Pilzvergiftung vorbeugen“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Er ist **tödlich giftig**. Wer ihn nicht ganz sicher kennt, sammelt **keine kleinen braunen Pilze an Holz**. Auch der **Gartenhäubling** (Conocybe filaris) ist giftig. In einer Auswertung von über **2100 Fällen** mit solchen Giften blieb bei etwa **jedem fünften** die Art unbekannt."
+  }
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Wachsen solche Büschel im **Rindenmulch**, wo **Kinder** spielen, entferne sie und wasch dir danach die Hände.",
+  "frage": "Kleine braune Pilze im Mulch neben dem Sandkasten: Was tust du?",
+  "antworten": [
+   "entfernen und Hände waschen",
+   "stehen lassen, im Garten ist nichts giftig",
+   "den Kindern zeigen, wie man sie probiert"
+  ],
+  "quellen": "quellen/wissen/fliegenpilz.md Stufe 7 (Vorgehen bei Kindern, dort geprüft); quellen/wissen/gifthaeubling.md Stufe 2"
+ },
+ {
+  "art": "spitzmorchel",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Morcheln sind **besonders geschützt**: Sammeln nur in **geringen Mengen für den eigenen Bedarf**, **verkaufen ist verboten**.",
+  "frage": "Was darfst du mit selbst gesammelten Spitzmorcheln?",
+  "antworten": [
+   "nur wenig für dich selbst verwenden",
+   "sie körbeweise auf dem Wochenmarkt verkaufen",
+   "so viele nehmen, wie du tragen kannst"
+  ],
+  "quellen": "Wikipedia „Speise-Morchel“; quellen/wissen/speisemorchel.md Stufe 7 (dort geprüft)",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Der Name **Morchella elata** wird für mehrere nah verwandte Arten benutzt. In Mitteleuropa gibt es mindestens **drei eigenständige Arten**, die sich nur per **Erbgut-Vergleich** sicher trennen lassen. Der Name geht auf den schwedischen Pilzforscher **Elias Fries** zurück."
+  }
+ }
+]

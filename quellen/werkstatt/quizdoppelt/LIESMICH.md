@@ -22,3 +22,8 @@ Nicht mitgezählt: Fragen, die ein Merkmal zum Unterscheiden von einem Doppelgä
 - `fundliste.txt`: 338 spätere Fakten innerhalb derselben Art (167 kürzbar, 171 brauchen einen neuen Fakt). Ersetzt die Liste der 10 offenen Fälle oben.
 - `zweiarten.txt`: Doppelungen zwischen zwei Arten. Nur die 372 ähnlichsten Paare gelesen, es kann weitere geben.
 - Offen: Heiko entscheidet, ob Erste-Hilfe- und Schutz-Sätze je Art stehen bleiben. Neue Fakten sind noch nicht geschrieben, am Spiel ist nichts geändert (außer den 28 Ersatzfragen).
+
+## Entscheidung Heiko 29.12.2026 und Stand
+„Erweitern statt kürzen“: Was beim späteren Fakt neu war, wandert in den früheren; der spätere Platz bekommt einen ganz neuen Fakt. Doppelungen zwischen zwei Arten bleiben.
+- `neu/pilze.json`, `neu/pilze_2.json` bis `pilze_5.json`: Pilze fertig (71 von 71). Felder: art, stufe, nr, fakt, frage, antworten (erste richtig), quellen, erweitert (früherer Fakt, neuer ganzer Text; Frage dort bleibt).
+- Noch offen: Kräuter und Früchte (97), Tiere/Insekten/Vögel (101), Bäume und Am Bach (69). Noch nichts davon ist im Spiel.
