@@ -581,3 +581,7 @@ Auftrag batch_6b3383e69a7c81909166c193ced8a28e (nicht noch einmal bestellen). Ab
 ## Serie 448 (29.12.2026): 5 Naturkunde-Bilder neu (Reh 4, Eichhörnchen 6, Waldameise 6, Hirschkäfer 7, Tagpfauenauge 5)
 Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
 Auftrag batch_6b338642155c819090ea26624a403355 (nicht noch einmal bestellen).
+
+## Serie 449 (29.12.2026): 5 Ersatzbilder zu den Erzählungen (koehler_1, eis_1, sauerkraut_2, hildegard_2, hildegard_3)
+Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
+Auftrag batch_6b33866c6b7c8190ba0e82f9ca6531e1 (nicht noch einmal bestellen).
