@@ -599,3 +599,6 @@ Von Heiko am 29.12. freigegeben (danach bei gutem Ergebnis alle 300, grob 2 US-D
 ## Serie 453 (29.12.2026): 3 Stufenbilder neu zu geänderten Fakten (nk_heidelbeere_7, nk_parasol_6, nk_raukopf_6)
 Von Heiko am 29.12. freigegeben, rund 1 bis 2 US-Cent.
 Auftrag batch_6b33937fea108190b9449b47b786c3b1 (nicht noch einmal bestellen).
+
+## Serie 454 (29.12.2026): 295 Gerichte zum Gast gedreht (Gaststube)
+Von Heiko am 29.12. freigegeben. Auftrag batch_6b3394816128819082251c25e87aa6da (nicht noch einmal bestellen).
