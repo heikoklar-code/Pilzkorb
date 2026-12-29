@@ -65,12 +65,12 @@
   "art": "signalkrebs",
   "stufe": 5,
   "nr": 3,
-  "fakt": "Junge Signalkrebse werden erst **im Frühsommer** selbstständig. Bis dahin trägt die Mutter sie.",
-  "frage": "Wann werden die Jungen selbstständig?",
+  "fakt": "Der Signalkrebs ist ein **Allesfresser**: Er frisst Wasserinsekten-Larven, Schnecken und Muscheln, Pflanzen und Laub.",
+  "frage": "Was frisst der Signalkrebs?",
   "antworten": [
-   "im Frühsommer",
-   "mitten im Januar",
-   "erst nach zehn Jahren"
+   "fast alles, Tiere und Pflanzen",
+   "nur frisches Brot",
+   "ausschließlich Sand vom Grund"
   ],
   "quellen": "Wikipedia „Signalkrebs“",
   "erweitert": {
@@ -114,12 +114,12 @@
   "art": "eisvogel",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Er fängt nur **kleine Fische** bis etwa **9 cm**, schmale bis 12 cm.",
-  "frage": "Wie große Fische fängt er höchstens etwa?",
+  "fakt": "Bei der Balz bringt das Männchen dem Weibchen **kleine Fische als Geschenk** und verbeugt sich dabei.",
+  "frage": "Was schenkt das Männchen bei der Balz?",
   "antworten": [
-   "bis etwa 9 bis 12 cm",
-   "bis über einen Meter",
-   "nur Fischeier"
+   "kleine Fische",
+   "bunte Blütenblätter vom Ufer",
+   "glänzende Steine aus dem Bach"
   ],
   "quellen": "Wikipedia „Eisvogel“"
  },
@@ -189,12 +189,12 @@
   "art": "rueckenschwimmer",
   "stufe": 5,
   "nr": 2,
-  "fakt": "Er überwintert als **erwachsenes Tier**. Im Winterteich sind also schon Bewohner.",
-  "frage": "Als was überwintert er?",
+  "fakt": "Die alten Tiere sterben **bis Mai**. Ab **Ende Juli** ist die neue Generation erwachsen.",
+  "frage": "Wann ist die neue Generation erwachsen?",
   "antworten": [
-   "als erwachsenes Tier",
-   "nur als Ei im Vogelnest",
-   "als Raupe im Laub"
+   "ab etwa Ende Juli",
+   "schon mitten im Januar",
+   "erst nach über zehn Jahren"
   ],
   "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
  },
@@ -202,12 +202,12 @@
   "art": "rueckenschwimmer",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Den **Luftvorrat** trägt er am Hinterleib mit sich. Darum schwimmt er auf dem Rücken.",
-  "frage": "Warum schwimmt er auf dem Rücken?",
+  "fakt": "Er ist in Mitteleuropa der **häufigste** seiner Gattung. **Saure Moortümpel** meidet er aber eher.",
+  "frage": "Welches Wasser meidet er eher?",
   "antworten": [
-   "wegen der Luft am Hinterleib",
-   "weil er schläft",
-   "weil er die Sonne nicht sehen will"
+   "saure Moortümpel",
+   "jeden normalen Gartenteich",
+   "alle stehenden Gewässer"
   ],
   "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
  },
