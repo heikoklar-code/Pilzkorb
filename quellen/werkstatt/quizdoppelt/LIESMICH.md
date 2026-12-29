@@ -17,3 +17,8 @@ rotkehlchen 6.2 (2.3), vogelkirsche 6.2 (1.3), cfalter 6.3 (1.3), fliegenpilz 6.
 Gefunden wurde das mit einem Ähnlichkeits-Vergleich der Texte. Er übersieht Wiederholungen in anderem
 Wortlaut (z. B. tannenmeise 6.2 zu 2.1). Vollständig geht es nur, wenn alle 5061 Fragen gelesen werden.
 Nicht mitgezählt: Fragen, die ein Merkmal zum Unterscheiden von einem Doppelgänger noch einmal brauchen.
+
+## Stand 29.12.2026 nach dem vollständigen Lesen
+- `fundliste.txt`: 338 spätere Fakten innerhalb derselben Art (167 kürzbar, 171 brauchen einen neuen Fakt). Ersetzt die Liste der 10 offenen Fälle oben.
+- `zweiarten.txt`: Doppelungen zwischen zwei Arten. Nur die 372 ähnlichsten Paare gelesen, es kann weitere geben.
+- Offen: Heiko entscheidet, ob Erste-Hilfe- und Schutz-Sätze je Art stehen bleiben. Neue Fakten sind noch nicht geschrieben, am Spiel ist nichts geändert (außer den 28 Ersatzfragen).

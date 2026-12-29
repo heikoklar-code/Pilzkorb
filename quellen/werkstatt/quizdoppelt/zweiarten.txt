@@ -1,0 +1,134 @@
+# Doppelungen zwischen zwei Arten (nur aehnlichste Paare gelesen). V=Verwechslung von beiden Seiten, W=gleiches Wissen, S=Erste-Hilfe-Satz, G=Schutz-Satz
+V wespe 3.3=honigbiene 3.3
+V sommerlinde 3.2=winterlinde 3.2
+V sumpfdotterblume 3.3=scharbockskraut 3.2
+V sumpfdotterblume 3.1=scharbockskraut 3.1
+V turmfalke 3.3=rotmilan 1.1
+V waschbaer 3.1=dachs 3.1
+V hermelin 3.1=mauswiesel 3.1
+V hermelin 3.2=mauswiesel 1.3
+V hermelin 3.3=mauswiesel 3.3
+V knoblauchsrauke 1.3=baerlauch 1.2
+V maigloeckchen 3.3=knoblauchsrauke 1.3
+V maigloeckchen 1.2=baerlauch 3.1
+V herbstzeitlose 1.2=baerlauch 3.2
+V aronstab 3.1=baerlauch 3.3
+V riesenbovist 3.1=knollenblaetterpilz 3.3
+V weisser_knollenblaetterpilz 6.3=riesenbovist 3.1
+V riesenbovist 6.3=trueffel 3.2
+V elster 3.2=eichelhaeher 3.2
+V weissdorn 3.1=schlehe 3.1
+V walderdbeere 3.2=scheinerdbeere 1.3
+V traubeneiche 3.1=eiche 3.1
+V traubeneiche 3.2=eiche 3.2
+V weisstanne 3.1=fichte 3.1
+V weisstanne 1.3=fichte 1.3
+V weisstanne 1.2=fichte 3.2
+V douglasie 1.3=fichte 1.3
+V feldahorn 3.3=bergahorn 3.3
+V spitzahorn 3.2=feldahorn 3.2
+V spitzahorn 1.2=bergahorn 3.1
+V hainbuche 3.1=buche 3.1
+V rosskastanie 3.1=esskastanie 3.1
+V rosskastanie 3.2=esskastanie 4.1
+V walnuss 3.3=rosskastanie 1.1
+V raukopf 3.1=pfifferling 1.1
+V birkenpilz 3.1=steinpilz 3.1
+V maronenroehrling 3.1=steinpilz 1.2
+V maronenroehrling 3.2=steinpilz 3.1
+V pantherpilz 3.1=perlpilz 3.1
+V pantherpilz 3.2=perlpilz 3.2
+V pantherpilz 7.2=perlpilz 7.2
+V eisvogel 3.3=wasseramsel 3.3
+V bergfink 1.1=buchfink 3.1
+V rotkehlchen 3.3=gimpel 1.1
+V kohlmeise 3.2=tannenmeise 1.1
+V kohlmeise 3.1=blaumeise 1.1
+V blaumeise 3.1=kohlmeise 1.1
+V tannenmeise 3.2=haubenmeise 3.1
+V star 3.1=amsel 3.1
+V star 3.2=amsel 3.1
+V singdrossel 3.2=amsel 3.2
+V schierling 3.2=wilde_moehre 3.1
+V schierling 3.1=giersch 3.1
+V wilde_moehre 3.2=giersch 3.1
+V teichmolch 3.1=bergmolch 3.3
+V bergmolch 3.2=zauneidechse 3.3
+V waldeidechse 3.1=zauneidechse 3.1
+V damhirsch 3.1=reh 3.2
+V schlingnatter 3.1=kreuzotter 3.1
+V einbeere 3.2=heidelbeere 1.3
+V vogelkirsche 3.1=heidelbeere 1.3
+V seidelbast 3.1=kornelkirsche 3.2
+V heckenkirsche 3.2=himbeere 3.2
+V pfaffenhuetchen 1.1=hagebutte 3.1
+V tagpfauenauge 3.1=kleinerfuchs 1.1
+V hornisse 3.1=wespe 3.2
+V erdhummel 3.3=honigbiene 3.2
+V wildkaninchen 3.1=feldhase 1.1
+V zwergholunder 1.1=holunder 3.1
+V roter_holunder 3.1=holunder 3.3
+V asiatischer_marienkaefer 1.1=marienkaefer 3.2
+V asiatischer_marienkaefer 3.1=marienkaefer 1.1
+W teichmolch 4.2=bergmolch 4.2
+W teichmolch 7.2=bergmolch 7.1
+W signalkrebs 3.3=edelkrebs 3.2
+W signalkrebs 4.1=edelkrebs 4.1
+W signalkrebs 4.2=edelkrebs 4.2
+W signalkrebs 4.3=edelkrebs 7.2
+W signalkrebs 5.2=edelkrebs 5.1
+W signalkrebs 7.1=edelkrebs 7.1
+W steinmarder 7.2=baummarder 7.1
+W spitzmorchel 5.1=speisemorchel 5.1
+W spitzmorchel 3.2=speisemorchel 3.1
+W fruehjahrslorchel 3.1=speisemorchel 3.1
+W brombeere 5.3=himbeere 5.2
+W preiselbeere 5.1=heidelbeere 5.3
+W walderdbeere 5.1=heidelbeere 5.1
+W birkenpilz 3.3=satansroehrling 1.3
+W steinpilz 3.2=satansroehrling 1.3
+W satansroehrling 6.1=maronenroehrling 6.1
+W maronenroehrling 3.3=steinpilz 5.1
+W fichte 7.1=buchdrucker 5.1
+W kolkrabe 5.3=maeusebussard 5.2
+W admiral 6.2=tagpfauenauge 5.1
+W kleinerfuchs 5.1=tagpfauenauge 5.1
+W gemeiner_schneeball 7.3=liguster 5.2
+W stechpalme 6.2=roter_holunder 6.2
+S knollenblaetterpilz 6.2
+S satansroehrling 5.2
+S raukopf 6.2
+S schwefelkopf 5.2
+S weisser_knollenblaetterpilz 5.1
+S pantherpilz 5.1
+S gifthaeubling 5.2
+S fliegenpilz 5.2
+S tollkirsche 5.2
+S einbeere 5.2
+S heckenkirsche 5.2
+S seidelbast 5.2
+S pfaffenhuetchen 5.2
+S gemeiner_schneeball 5.1
+S aronstab 5.1
+S maigloeckchen 5.1
+S eibe 5.1
+S efeu 1.3
+S wilde_moehre 7.3
+S schierling 5.2
+S sumpfdotterblume 5.1
+S stechpalme 5.1
+S fingerhut 5.3
+S buschwindroeschen 5.2
+G grasfrosch 1.3
+G maulwurf 1.3
+G siebenschlaefer 1.3
+G hirschkaefer 7.1
+G trauermantel 7.1
+G springfrosch 1.3
+G zauneidechse 1.3
+G prachtlibelle 1.3
+G teichmuschel 1.2
+G weinbergschnecke 1.2
+G waldeidechse 7.1
+G kreuzotter 7.3
+G kaisermantel 6.1
