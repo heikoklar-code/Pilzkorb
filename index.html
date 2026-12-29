@@ -5155,7 +5155,23 @@ const gutGarten=()=>{const i=pestOffen(),G=gart();if(i<0||!gutNb('g')||G.gn===st
 const gutStall=()=>{const s=stallSt(),m=mon();if(!gutNb('b')||s.gn===st.lvl||s.z===st.lvl)return;s.gn=s.z=st.lvl;s.n++;s.mist++;st.wurm=(st.wurm||0)+1;
   let t='Deine gute Nachbarin, die Bäuerin, hat die Ziegen versorgt. Der Monat zählt.';if(milchZeit(m)){frisch().milch+=2;t+=' Sie bringt dir <b>2 Kannen Milch</b>.'}
   save();hud();tune([660,880]);stallZeig(t)};
+// ---------- Tierecke: zweites Hofbild für die Tierhilfen ----------
+// Plätze: Mitte x/y und Breite im 844x390-Bild
+const ECKE={nist:[82,146,74],knoedel:[280,138,72],insekt:[632,209,71],futter:[396,233,71]};
+let hofEcke=false;
+const eckeBild=()=>`img/hof/tierecke_${['herbst','winter','fruehling','sommer'][sea()]}.jpg`;
+const eckeZeig=()=>{showHof();hofEcke=true;hofNeu();$('hofP').style.setProperty('--hof',`url(${eckeBild()})`)};
+const eckeSvg=()=>{const da=Object.keys(ECKE).filter(k=>(st.hofbau||{})[k]);
+  const schild=(k,x,y,t)=>{const w=t.length*8.6+20;return `<g class="hz" data-hof="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="${t}"><g class="sl"><rect x="${-w/2}" y="-14" width="${w}" height="28" rx="14" fill="#fbf0da" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">${t}</text></g></g>`};
+  const bild=(n,x,y,w)=>`<image href="img/motive/${n}.webp" x="${x-w/2}" y="${y-w/2}" width="${w}" height="${w}"/>`;
+  let s=`<svg viewBox="0 0 844 390" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Die Tierecke"><image href="${eckeBild()}" width="844" height="390" preserveAspectRatio="none"/>`;
+  for(const k of da){const [x,y,w]=ECKE[k],p=PLAN[k];
+    const zu=k==='knoedel'?`<path d="M${x} 90 V${y-w/2+3}" stroke="#4a321c" stroke-width="1.8"/>`:k==='futter'?`<ellipse cx="${x}" cy="311" rx="26" ry="5" fill="#000" opacity=".35"/>`+bild('futterstamm',x,282,66):'';
+    s+=`<g class="hz" data-hof="werk" aria-label="${p.n}">${zu}${bild(k==='knoedel'?'wk_knoedel':p.img,x,y,w)}${hwM(k)?`<text x="${x+w/2-6}" y="${y-w/2+14}" font-size="18" fill="#ffd54a" stroke="#6b4a10" stroke-width="3" paint-order="stroke">★</text>`:''}</g>`}
+  if(!da.length)s+=schild('werk',422,352,'Noch leer: Baupläne für Tiere gibt es an der Werkbank');
+  return s+schild('hof',140,362,'← Zum Hof')+'</svg>'};
 const hofSvg=()=>{
+  if(hofEcke)return eckeSvg();
   // Schilder sind verdeckt, bis man mit der Maus oder dem Finger darüberfährt; ein roter Punkt heißt: hier ist etwas zu tun.
   // fest=true: an dieser Stelle zeigt das Bild nichts, darum bleibt das Schild sichtbar.
   const zuTun=k=>k==='huehner'?st.hf!==st.lvl:k==='kompost'?st.kp!==st.lvl:k==='garten'?gartenWartet():k==='klopf'?true:!!RAUM[k]&&raumDot(k);
@@ -5170,7 +5186,7 @@ const hofSvg=()=>{
   if(zg.b>=HANDN)s+=schild('bauerin',72,98,'Bei der Bäuerin',true);
   const bf=besuchF();if(bf)s+=`<image class="hz" data-hof="freund" href="${fBild(bf)}" x="786" y="112" width="34" height="34"/>`+schild('freund',803,160,SURP[bf].n);
   if(nbOffen())s+=schild('klopf',409,104,'✊ Es klopft!');
-  s+=schild('stube',409,146,'Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Markt'):'')+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
+  s+=schild('stube',409,146,'Stube')+(ok('gast')?schild('gast',530,152,'Gaststube'):'')+(ok('kueche')?schild('kueche',312,196,'Küche'):'')+(ok('vorrat')?schild('vorrat',519,234,'Vorrat'):'')+(ok('kraeuter')?schild('kraeuter',181,138,'Kräuter'):'')+schild('werk',674,148,'Werkbank')+(ok('markt')?schild('markt',765,328,'Markt'):'')+schild('ecke',172,248,'Tierecke',true)+schild('huehner',128,352,'Hühner')+schild('kompost',388,370,'Kompost')+schild('wiese',52,208,'Wiese')+schild('wald',792,96,'Wald');
   return s+'</svg>'};
 // Errungenschaften: was erreicht ist, und je Bereich die Bedingung für das Nächste
 const erKarte=(titel,hat,naechst,wie,a,b)=>`<article class="erK${naechst?'':' fertig'}"><h4>${titel}</h4><p class="erHat">${hat?'✅ '+hat:'Noch nichts erreicht.'}</p>${naechst?`<p><b>Als Nächstes:</b> ${naechst}</p><p class="erWie">${wie}</p>${b?`<div class="bar" role="img" aria-label="${a} von ${b}"><i style="width:${Math.round(100*Math.min(a,b)/b)}%"></i></div><small>${Math.min(a,b)} von ${b}</small>`:''}`:'<p class="erWie">Alles geschafft!</p>'}</article>`;
@@ -5209,7 +5225,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-er]'))ziele();e
 const fastPasst=r=>r>1.9&&r<2.45;
 const hofFit=()=>{const p=$('hofP'),g=p.querySelector(':scope>svg');if(g&&p.clientHeight)g.setAttribute('preserveAspectRatio',fastPasst(p.clientWidth/p.clientHeight)?'none':'xMidYMid meet')};
 addEventListener('resize',hofFit);new ResizeObserver(hofFit).observe($('hofP'));
-const showHof=()=>{zu();$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon');hofFit()};
+const showHof=()=>{zu();hofEcke=false;$('hofP').innerHTML=navHtml('hof')+hofSvg();$('hofP').style.setProperty('--hof',`url(${hofBild()})`);$('hofP').style.display='block';document.body.classList.add('hofon');hofFit()};
 // Schild zur Stelle unter Maus oder Finger zeigen
 const hofZeige=el=>{const h=$('hofP'),z=el&&el.closest&&el.closest('[data-hof]'),k=z&&z.dataset.hof;h.querySelectorAll('.hs').forEach(g=>g.classList.toggle('da',g.dataset.hof===k))};
 $('hofP').addEventListener('pointerover',e=>hofZeige(e.target));
@@ -5217,7 +5233,7 @@ $('hofP').addEventListener('pointerleave',()=>hofZeige(null));
 $('hofP').addEventListener('touchmove',e=>{const t=e.touches[0];hofZeige(document.elementFromPoint(t.clientX,t.clientY))},{passive:true});
 $('hofP').addEventListener('touchend',()=>setTimeout(()=>hofZeige(null),900),{passive:true});
 const hofNeu=()=>{const h=$('hofP');if(h.style.display==='block')h.innerHTML=navHtml('hof')+hofSvg()};
-const hofTun=k=>{if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig();else if(k==='freund')freundZeig()};
+const hofTun=k=>{if(k==='ecke')eckeZeig();else if(k==='hof')showHof();else if(k==='wald'||k==='wiese')goOrt(k);else if(RAUM[k])raumAuf(k);else if(k==='klopf')nbZeig();else if(k==='garten')gartenZeig();else if(k==='gaertner')besuchG();else if(k==='bauerin')besuchB();else if(k==='huehner')huehner();else if(k==='kompost')kompost();else if(k==='werk')werkbank();else if(k==='imker')imkZeig();else if(k==='freund')freundZeig()};
 const kompost=()=>{if(st.kp===st.lvl){zeig('Den Komposthaufen hast du in diesem Monat schon umgegraben. Lass den Würmern ihre Ruhe.',S.wurm);return}
   st.kp=st.lvl;const n=3+Math.floor(R()*3);st.wurm=(st.wurm||0)+n;st.hum=Math.min(6,(st.hum||0)+1);save();hofNeu();beep(330,.1);
   zeig(`Du gräbst vorsichtig im Kompost: <b>+${n} Regenwürmer</b> als Köder. Zusammen hast du ${st.wurm}. Die anderen machen weiter gute Erde: <b>+1 Schaufel Kompost</b> für deine Beete.`,S.wurm)};
@@ -5348,9 +5364,9 @@ const BAU={anz:{img:'wk_anz',n:'Zapfen-Anzünder',z:3,p:4,w:2,s:['Die Zapfen ein
   kranz:{img:'wk_kranz',n:'Federkranz für die Tür',f:6,p:6,w:3,s:['Aus biegsamen Weidenruten einen Ring drehen.','Die Federn mit Bindfaden festbinden.','An die Tür hängen.']}};
 
 // Wo die Bauten stehen: auf dem Hof, auf der Wiese, im Garten oder in der Vorratskammer
-const ORT={hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
-const ortText=p=>ORT[p.ort||'hof'];
-const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof||k==='mauer'||k.startsWith('bi_'))return'';const [x,y,w]=p.hof;
+const ORT={ecke:'steht in der Tierecke',hof:'steht auf dem Hof',wiese:'liegt auf der Wiese',garten:'steht in deinem Garten',vorrat:'steht in der Vorratskammer'};
+const ortText=p=>ORT[Object.keys(ECKE).some(k=>PLAN[k]===p)?'ecke':p.ort||'hof'];
+const werkHof0=()=>Object.entries(PLAN).map(([k,p])=>{if(!(st.hofbau&&st.hofbau[k])||!p.hof||ECKE[k]||k==='mauer'||k.startsWith('bi_'))return'';const [x,y,w]=p.hof;
   // Meisenknödel-Halter: hängt neben dem Tor zur Wiese unter dem Schuppendach
   if(!p.img&&k==='knoedel')return `<g class="hz" data-hof="werk"><rect x="${x-10}" y="${y-6}" width="48" height="44" fill="transparent"/><path d="M${x+w/2} ${y-6} V${y+1}" stroke="#4a321c" stroke-width="1"/><image href="img/motive/wk_knoedel.webp" x="${x}" y="${y}" width="${w}" height="${w}"/></g>`;
   const b=p.img?`<image class="hz" data-hof="werk" href="img/motive/${p.img}.webp" x="${x}" y="${y}" width="${w}" height="${w}"${p.tf?` transform="${p.tf}"`:''}/>`:'';
@@ -5549,7 +5565,7 @@ const hwStube=()=>{const r=$('raumB');if(!r||hr!=='stube'||!hwAnzahl())return;
 $('hutC').addEventListener('click',e=>{if(!e.target.closest('[data-hwstube]'))return;st.werk=st.werk||{};wk={wand:1,von:'stube'};$('werkP').style.display='grid';werkZeig();$('werkC').scrollTop=0});
 
 // Auf dem Hof: goldene Sterne an den Meisterstücken, die Mauer und der Markt
-const werkHof=()=>werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&k!=='mauer'&&!k.startsWith('bi_')&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
+const werkHof=()=>werkHof0()+Object.keys(st.meister||{}).filter(k=>PLAN[k]&&PLAN[k].hof&&!ECKE[k]&&k!=='mauer'&&!k.startsWith('bi_')&&(st.hofbau||{})[k]).map(k=>{const [x,y,w]=PLAN[k].hof;
     return `<text pointer-events="none" x="${x+w-4}" y="${y+14}" font-size="18" fill="#ffd54a" stroke="#6b4a10" stroke-width="3" paint-order="stroke">★</text>`}).join('')+
   (hwMarktOffen()?'<g class="hz" data-hof="hwm" transform="translate(560 190)" tabindex="0" role="button" aria-label="Handwerkermarkt"><rect x="-88" y="-14" width="176" height="28" rx="14" fill="#ffe08a" stroke="#8a5a32" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="800" font-size="14" fill="#3a2410">❗ Handwerkermarkt</text></g>':'');
 $('hofP').addEventListener('click',e=>{if(e.target.closest('[data-hof="hwm"]'))hwMarkt()});
