@@ -182,14 +182,14 @@
   "art": "kaisermantel",
   "stufe": 7,
   "nr": 3,
-  "fakt": "Zu seinen liebsten Blüten gehören auch **Skabiosen**. Wer welche sät, hat im Sommer einen Grund zum Warten.",
-  "frage": "Welche Blüte mag er außerdem gern?",
+  "fakt": "Ihm hilft ein **lichter Mischwald** mit Blüten an Wegen und Lichtungen. In dicht gepflanzten, dunklen Fichtenforsten fehlen ihm Veilchen und Futter.",
+  "frage": "Welcher Wald hilft ihm am meisten?",
   "antworten": [
-   "die Skabiose",
-   "die Tulpe im Blumentopf",
-   "die Sonnenblume auf dem Feld"
+   "ein lichter Mischwald",
+   "ein dichter, dunkler Fichtenforst",
+   "ein Kahlschlag ganz ohne Pflanzen"
   ],
-  "quellen": "NABU „Silberstrich und Veilchenfan“"
+  "quellen": "BUND „Der Kaisermantel ist der Schmetterling des Jahres 2022“"
  },
  {
   "art": "regenwurm",
@@ -208,14 +208,14 @@
   "art": "ohrwurm",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Der Ohrwurm ist ein **Allesfresser**: auch Samen, Pflanzenteile und **abgestorbenes Material** stehen auf seinem Plan.",
-  "frage": "Was für ein Esser ist der Ohrwurm?",
+  "fakt": "Von der **Antike bis in die Neuzeit** gab man **gemahlene Ohrwürmer** als Arznei gegen Ohrleiden. Das half nicht wirklich und macht man nicht nach.",
+  "frage": "Wogegen nahm man früher gemahlene Ohrwürmer?",
   "antworten": [
-   "ein Allesfresser",
-   "er frisst nur Honig",
-   "er frisst gar nichts und lebt von der Luft"
+   "gegen Ohrleiden",
+   "gegen Zahnschmerzen beim Vieh",
+   "als Gewürz für Brot"
   ],
-  "quellen": "Wikipedia „Gemeiner Ohrwurm“",
+  "quellen": "Wikipedia „Ohrwürmer“",
   "erweitert": {
    "stufe": 5,
    "nr": 1,

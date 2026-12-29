@@ -3,14 +3,14 @@
   "art": "aesche",
   "stufe": 3,
   "nr": 1,
-  "fakt": "Eine ausgewachsene Äsche wird etwa **einen halben Meter** lang und bis zu **1,5 kg** schwer.",
-  "frage": "Wie lang wird eine ausgewachsene Äsche etwa?",
+  "fakt": "Bei Gefahr sucht die Äsche, anders als die Bachforelle, **keine Deckung unter Steinen**. Ein Fisch, der frei in der Strömung stehen bleibt, ist darum oft eine Äsche.",
+  "frage": "Wie verhält sich die Äsche bei Gefahr?",
   "antworten": [
-   "etwa einen halben Meter",
-   "nur so lang wie ein Fingernagel",
-   "so lang wie ein Ruderboot"
+   "sie sucht kein Versteck unter Steinen",
+   "sie vergräbt sich sofort tief im Kies",
+   "sie springt ans Ufer und stellt sich tot"
   ],
-  "quellen": "NABU „Empfindlicher Kieslaicher in klaren Bächen“",
+  "quellen": "Wikipedia „Europäische Äsche“",
   "erweitert": {
    "stufe": 1,
    "nr": 1,
@@ -39,12 +39,12 @@
   "art": "aesche",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Früher nutzte man das Fett der Äsche als **„Äschenschmalz“**.",
-  "frage": "Wozu diente früher das Äschenschmalz?",
+  "fakt": "„Ein Bestand erholt sich schnell“ stimmt bei der Äsche nicht: Sie **wächst langsam**. Jede entnommene fehlt darum lange.",
+  "frage": "Warum fehlt eine entnommene Äsche lange?",
   "antworten": [
-   "es war das Fett der Äsche, das man nutzte",
-   "ein Brot aus Fischmehl",
-   "ein Netz aus Sehnen"
+   "weil Äschen langsam wachsen",
+   "weil sie nur alle hundert Jahre laicht",
+   "weil sie im Winter ins Meer wandert"
   ],
   "quellen": "Wikipedia „Europäische Äsche“",
   "erweitert": {
@@ -88,12 +88,12 @@
   "art": "flussbarsch",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Barschfleisch ist **mager** und hat **wenig Gräten**. Darum ist er vielerorts ein geschätzter Speisefisch.",
-  "frage": "Wie ist das Fleisch vom Barsch?",
+  "fakt": "Im **Winter** zieht sich der erwachsene Barsch in **tiefere, ruhige Stellen** zurück und bewegt sich weniger. Im Sommer findest du ihn eher an Pflanzen und Totholz.",
+  "frage": "Wo steht der Barsch im Winter?",
   "antworten": [
-   "mager und grätenarm",
-   "sehr fett und voller Gräten",
-   "ungenießbar"
+   "in tieferen, ruhigen Stellen",
+   "dicht unter der Eisdecke am Ufer",
+   "oben im Schilf in der Sonne"
   ],
   "quellen": "Wikipedia „Flussbarsch“"
  },
@@ -119,14 +119,14 @@
   "art": "bergmolch",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Ein Bergmolch kann **über 25 Jahre** alt werden. ⚠ Draußen erreichen das wohl nur wenige.",
-  "frage": "Wie alt kann er werden?",
+  "fakt": "Das alte Kinderspiel „Molche im Glas“ ist verboten: Er und seine **Eier und Larven** dürfen **nicht gefangen** werden.",
+  "frage": "Was darfst du mit seinen Larven tun?",
   "antworten": [
-   "über 25 Jahre",
-   "höchstens ein paar Wochen",
-   "mehrere hundert Jahre"
+   "nichts, sie bleiben im Gewässer",
+   "im Glas auf die Fensterbank stellen",
+   "in den nächsten Dorfbrunnen umsetzen"
   ],
-  "quellen": "LARS e.V. „Lebenserwartung heimischer Amphibien“",
+  "quellen": "Wikipedia „Bergmolch“",
   "erweitert": {
    "stufe": 5,
    "nr": 3,
@@ -173,12 +173,12 @@
   "art": "bachflohkrebs",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Wo es ihnen gut geht, leben **mehrere tausend** Bachflohkrebse auf **einem Quadratmeter**.",
-  "frage": "Wie viele können auf einem Quadratmeter leben?",
+  "fakt": "**Spritzmittel und schlecht geklärte Abwässer** töten Flohkrebse. Reste von Farbe oder Gift gehören darum nie in Gully oder Bach.",
+  "frage": "Was tötet Flohkrebse?",
   "antworten": [
-   "mehrere tausend",
-   "höchstens zwei",
-   "keiner, sie leben immer einzeln"
+   "Spritzmittel und schmutzige Abwässer",
+   "Falllaub von Erlen am Ufer",
+   "große Steine im Bachbett"
   ],
   "quellen": "Wikipedia „Bachflohkrebs“",
   "erweitert": {
@@ -209,12 +209,12 @@
   "art": "gelbrandkaefer",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Ein Gelbrandkäfer kann etwa **fünf Jahre** alt werden. Ein Teich ist für ihn also ein Zuhause auf Jahre.",
-  "frage": "Wie alt kann er werden?",
+  "fakt": "Seine **Larve hängt zum Atmen an der Wasseroberfläche**. So kannst du sie im Teich vom Rand aus entdecken, ohne sie zu fangen.",
+  "frage": "Wo atmet die Larve?",
   "antworten": [
-   "etwa fünf Jahre",
-   "nur einen einzigen Tag",
-   "rund hundert Jahre"
+   "an der Wasseroberfläche",
+   "tief im Schlamm ohne Luft",
+   "nur außerhalb des Teichs im Gras"
   ],
   "quellen": "SWR Kindernetz „Gelbrandkäfer“",
   "erweitert": {

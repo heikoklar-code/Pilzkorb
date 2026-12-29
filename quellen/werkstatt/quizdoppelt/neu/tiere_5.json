@@ -3,12 +3,12 @@
   "art": "admiral",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Seine Flügel spannen **55 bis 65 Millimeter**, etwa so breit wie eine halbe Hand.",
-  "frage": "Wie groß ist seine Flügelspannweite?",
+  "fakt": "Seine Raupen entwickeln sich auch **im Winter**. Lass an warmen Stellen darum eine Ecke **Brennnesseln** über den Winter stehen.",
+  "frage": "Warum lässt man Brennnesseln im Winter stehen?",
   "antworten": [
-   "etwa 55 bis 65 Millimeter",
-   "kaum 5 Millimeter",
-   "über einen halben Meter"
+   "weil darauf Raupen heranwachsen",
+   "weil die Blätter dann am besten schmecken",
+   "weil sie sonst im Frühling nicht brennen"
   ],
   "quellen": "Wikipedia „Admiral (Schmetterling)“",
   "erweitert": {
@@ -65,12 +65,12 @@
   "art": "kleinerfuchs",
   "stufe": 5,
   "nr": 2,
-  "fakt": "Den Kleinen Fuchs findest du auch **hoch in den Bergen**, meist bis etwa **3000 Meter**.",
-  "frage": "Bis in welche Höhe kommt er vor?",
+  "fakt": "Weibchen legen am liebsten an **frisch austreibende** Brennnesseln. Mähst du im Frühsommer **einen Teil** der Nesseln ab, wächst neues, gutes Futter nach.",
+  "frage": "Was bringt das Mähen eines Teils der Nesseln?",
   "antworten": [
-   "bis etwa 3000 Meter",
-   "nur bis 50 Meter",
-   "höher als 9000 Meter"
+   "frischen Austrieb zur Eiablage",
+   "dass die Nesseln für immer verschwinden",
+   "Blüten im tiefsten Winter"
   ],
   "quellen": "Wikipedia „Kleiner Fuchs“"
  },
@@ -78,12 +78,12 @@
   "art": "kleinerfuchs",
   "stufe": 6,
   "nr": 2,
-  "fakt": "In warmen Gegenden fliegt er in **zwei bis drei Generationen** im Jahr. Brennnesseln sind also länger als Kinderstube gefragt.",
-  "frage": "Wie viele Generationen sind in warmen Gegenden möglich?",
+  "fakt": "Die Raupen fressen fast nur an der **Großen Brennnessel**. Sie zu kennen und stehen zu lassen, ist darum wichtig.",
+  "frage": "An welcher Pflanze fressen die Raupen fast nur?",
   "antworten": [
-   "zwei bis drei",
-   "genau eine in zehn Jahren",
-   "über zwanzig"
+   "an der Großen Brennnessel",
+   "an jeder Sorte Gartenrosen",
+   "an Fichtennadeln im Wald"
   ],
   "quellen": "Wikipedia „Kleiner Fuchs“",
   "erweitert": {
@@ -96,14 +96,14 @@
   "art": "mistkaefer",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Ein verwandter **Pillendreher** rollt Dung zu **Kugeln**; die alten Ägypter verehrten ihn als Skarabäus.",
-  "frage": "Was tut ein Pillendreher mit Dung?",
+  "fakt": "Er lebt nicht nur von Kot: Manchmal leckt er auch **Baumsäfte**. Sitzt er an einem verletzten Stamm, ist das kein Zufall.",
+  "frage": "Was leckt er manchmal am Stamm?",
   "antworten": [
-   "er rollt ihn zu Kugeln",
-   "er baut daraus Nester in Bäumen",
-   "er trägt ihn in Seen"
+   "Baumsäfte",
+   "trockene Rindenstücke",
+   "alte Vogelfedern"
   ],
-  "quellen": "Wikipedia „Skarabäus“",
+  "quellen": "Wikipedia „Waldmistkäfer“",
   "erweitert": {
    "stufe": 4,
    "nr": 3,

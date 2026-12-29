@@ -60,12 +60,12 @@
   "art": "kuckuck",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Ein Weibchen legt im Durchschnitt **9 Eier**, höchstens bis 25, und zwar **einzeln** in fremde Nester.",
-  "frage": "Wie viele Eier legt ein Weibchen im Schnitt?",
+  "fakt": "Alter Brauch: Wer den **ersten Kuckuck** des Jahres hört, greift in die Tasche. Mit dem Geld, das man dann dabeihat, soll das Jahr gut werden.",
+  "frage": "Was tat man beim ersten Kuckucksruf?",
   "antworten": [
-   "etwa neun",
-   "genau eins im ganzen Leben",
-   "über fünfhundert"
+   "in die Tasche greifen",
+   "dreimal um das Haus laufen",
+   "alle Fenster fest zumachen"
   ],
   "quellen": "Wikipedia „Kuckuck“"
  },
@@ -73,12 +73,12 @@
   "art": "kuckuck",
   "stufe": 6,
   "nr": 2,
-  "fakt": "In Deutschland brüten nur noch etwa **42.000 bis 69.000** Paare. Höre genau hin und merk dir, wo du ihn noch rufen hörst.",
-  "frage": "Wie viele Paare brüten etwa noch bei uns?",
+  "fakt": "Alter Glaube: Die **Zahl der Rufe** verrate, wie viele Jahre man noch lebt. Das ist Aberglaube: Der Ruf gilt anderen Kuckucken.",
+  "frage": "Was verrät die Zahl der Rufe wirklich?",
   "antworten": [
-   "42.000 bis 69.000",
-   "über zwanzig Millionen",
-   "kein einziges mehr"
+   "nichts über dein Lebensalter",
+   "wie alt der Kuckuck ist",
+   "wie viele Eier im Nest liegen"
   ],
   "quellen": "Wikipedia „Kuckuck“",
   "erweitert": {
@@ -148,12 +148,12 @@
   "art": "kleiber",
   "stufe": 6,
   "nr": 2,
-  "fakt": "In Deutschland brüten rund **730.000 bis 950.000** Kleiber-Paare. Den „Kletterer kopfunter“ kannst du also fast in jedem alten Wald sehen.",
-  "frage": "Wie viele Kleiber-Paare brüten etwa bei uns?",
+  "fakt": "Hör genau hin: Bei der Futtersuche ruft er ein feines **„sit“**, bei Aufregung ein lautes **„twett“** in kurzen Serien. So merkst du, ob ihn etwas stört.",
+  "frage": "Welcher Ruf zeigt Aufregung?",
   "antworten": [
-   "730.000 bis 950.000",
-   "nur ein paar Dutzend",
-   "mehr als zehn Milliarden"
+   "das laute „twett“ in Serien",
+   "ein langes, tiefes Heulen",
+   "er ist dann immer ganz still"
   ],
   "quellen": "Wikipedia „Kleiber (Art)“",
   "erweitert": {
@@ -259,12 +259,12 @@
   "art": "kolkrabe",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Beringte Kolkraben wurden draußen **21 und 23 Jahre** alt. Ein Paar kann also über viele Jahre denselben Horst nutzen.",
-  "frage": "Wie alt wurden beringte Raben draußen?",
+  "fakt": "In der nordischen Sage sitzen dem Gott **Odin** zwei Raben auf den Schultern: **Hugin und Munin**. Eine schöne Geschichte zum Weitererzählen.",
+  "frage": "Wie heißen Odins zwei Raben?",
   "antworten": [
-   "über 20 Jahre",
-   "höchstens zwei Monate",
-   "mehr als 200 Jahre"
+   "Hugin und Munin",
+   "Max und Moritz",
+   "Hinz und Kunz"
   ],
   "quellen": "Wikipedia „Kolkrabe“"
  }

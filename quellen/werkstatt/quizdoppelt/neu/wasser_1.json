@@ -3,12 +3,12 @@
   "art": "bachforelle",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Eine Bachforelle kann bis **18 Jahre** alt werden. Ein großer alter Fisch ist also schnell weg und lange nicht ersetzt.",
-  "frage": "Wie alt kann sie werden?",
+  "fakt": "An den meisten Gewässern sind **Naturköder** verpönt: Der Fisch schluckt sie tief und lässt sich kaum **heil zurücksetzen**.",
+  "frage": "Warum sind Naturköder oft verpönt?",
   "antworten": [
-   "bis etwa 18 Jahre",
-   "nur einen Sommer",
-   "über 500 Jahre"
+   "der Fisch schluckt sie oft zu tief",
+   "sie färben das Wasser dunkel",
+   "Forellen fressen nur Brot"
   ],
   "quellen": "Wikipedia „Bachforelle“"
  },
@@ -16,12 +16,12 @@
   "art": "edelkrebs",
   "stufe": 5,
   "nr": 2,
-  "fakt": "Ein Edelkrebs wird **15 bis 20 Jahre** alt. Jeder große Krebs ist also ein alter Bewohner.",
-  "frage": "Wie alt wird ein Edelkrebs?",
+  "fakt": "Edelkrebse reagieren empfindlich auf **Chemie, besonders Insektengifte**. Spritzmittel und ihre Reste gehören nie in die Nähe des Wassers.",
+  "frage": "Worauf reagiert der Edelkrebs besonders empfindlich?",
   "antworten": [
-   "15 bis 20 Jahre",
-   "nur drei Wochen",
-   "mehr als 300 Jahre"
+   "auf Insektengifte",
+   "auf Falllaub im Wasser",
+   "auf große Steine am Ufer"
   ],
   "quellen": "Wikipedia „Edelkrebs“",
   "erweitert": {
@@ -34,12 +34,12 @@
   "art": "edelkrebs",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Im ersten Jahr **häutet** er sich **7 bis 10 Mal**, später viel seltener. So wächst er.",
-  "frage": "Wie oft häutet er sich im ersten Jahr?",
+  "fakt": "Früher galten die **„Krebssteine“** aus dem Krebs und die Asche gerösteter Krebse als **Arznei**. Heute weiß man das zu erzählen, nachmachen muss man es nicht.",
+  "frage": "Was waren die „Krebssteine“ früher?",
   "antworten": [
-   "7 bis 10 Mal",
-   "nie im ganzen Leben",
-   "über 500 Mal"
+   "eine Arznei aus dem Krebs",
+   "Steine zum Beschweren der Reusen",
+   "Grenzsteine an Fischteichen"
   ],
   "quellen": "Wikipedia „Edelkrebs“",
   "erweitert": {
@@ -127,12 +127,12 @@
   "art": "biber",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Die flache **Kelle** ist nicht nur Ruder: Sie speichert auch **Fett** als Vorrat.",
-  "frage": "Wozu dient die Kelle neben dem Steuern?",
+  "fakt": "Biber nutzen **Wasserstraßen**, auf denen sie ihr Holz schwimmend transportieren. Solche Rinnen am Ufer verraten ein Revier.",
+  "frage": "Wozu dienen Biber-Wasserstraßen?",
   "antworten": [
-   "als Fettdepot",
-   "als Schaufel für Fische",
-   "als Ohr"
+   "um Holz schwimmend zu befördern",
+   "um Fische in Netze zu treiben",
+   "um im Winter Schlittschuh zu laufen"
   ],
   "quellen": "Wikipedia „Europäischer Biber“",
   "erweitert": {
@@ -145,12 +145,12 @@
   "art": "graureiher",
   "stufe": 5,
   "nr": 1,
-  "fakt": "Ein beringter Graureiher wurde **35 Jahre** alt. Ein Reiher am Teich kann also über viele Jahre wiederkommen.",
-  "frage": "Wie alt wurde ein beringter Reiher?",
+  "fakt": "Auf eine **Vogelscheuche** fällt er nicht lange herein: Er merkt bald, dass sie harmlos ist. An größeren Teichen helfen besser **Drähte**, die am Ufer gespannt sind.",
+  "frage": "Was hilft an größeren Teichen besser als eine Vogelscheuche?",
   "antworten": [
-   "35 Jahre",
-   "nur ein halbes Jahr",
-   "über 300 Jahre"
+   "gespannte Drähte am Ufer",
+   "laute Musik am ganzen Tag",
+   "Futter am Rand auslegen"
   ],
   "quellen": "Wikipedia „Graureiher“",
   "erweitert": {

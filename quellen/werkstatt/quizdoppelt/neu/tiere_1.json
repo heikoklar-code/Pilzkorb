@@ -326,12 +326,12 @@
   "art": "blindschleiche",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Die Blindschleiche **häutet sich 3 bis 4 Mal im Jahr**. Die alte Haut schiebt sie in Ringen nach hinten. Man kann solche Hautwülste finden.",
-  "frage": "Wie oft häutet sie sich im Jahr etwa?",
+  "fakt": "Aus Unkenntnis wird sie oft **als Schlange erschlagen**. Sag es weiter: Sie ist eine harmlose Echse und geschützt.",
+  "frage": "Warum wird sie oft erschlagen?",
   "antworten": [
-   "3 bis 4 Mal",
-   "nie in ihrem ganzen Leben",
-   "jeden einzelnen Tag neu"
+   "weil man sie für eine Schlange hält",
+   "weil sie Hühnereier aus dem Stall holt",
+   "weil ihr Biss tödlich ist"
   ],
   "quellen": "Wikipedia „Westliche Blindschleiche“"
  },
@@ -339,14 +339,14 @@
   "art": "blindschleiche",
   "stufe": 6,
   "nr": 3,
-  "fakt": "In Gefangenschaft wurde eine Blindschleiche **46 Jahre** alt. Draußen erreicht sie das wohl kaum, aber sie ist kein Eintagstier.",
-  "frage": "Wie alt wurde eine Blindschleiche in Obhut?",
+  "fakt": "Zum Wärmen legt sie sich gern **auf Wege**. Schau beim Gehen und **Radfahren** hin, viele werden überfahren.",
+  "frage": "Wo wird sie oft überfahren?",
   "antworten": [
-   "46 Jahre",
-   "nur drei Wochen",
-   "500 Jahre"
+   "auf warmen Wegen",
+   "in den Baumkronen",
+   "auf dem Grund von Teichen"
   ],
-  "quellen": "Wikipedia „Blindschleiche“"
+  "quellen": "Wikipedia „Westliche Blindschleiche“"
  },
  {
   "art": "blindschleiche",

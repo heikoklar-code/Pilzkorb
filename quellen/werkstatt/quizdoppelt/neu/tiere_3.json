@@ -3,14 +3,14 @@
   "art": "baummarder",
   "stufe": 5,
   "nr": 2,
-  "fakt": "Beim Springen schafft ein Baummarder bis zu **vier Meter**. So wechselt er **von Baum zu Baum** und bleibt oft unbemerkt über dir.",
-  "frage": "Wie weit kann ein Baummarder springen?",
+  "fakt": "Der Baummarder unterliegt dem **Jagdrecht**. Die Bundesjagdzeit geht vom **16. Oktober bis 28. Februar**, die Länder können anders regeln. Wer nicht Jäger ist, lässt ihn in Ruhe.",
+  "frage": "Wann ist nach Bundesrecht Jagdzeit?",
   "antworten": [
-   "bis zu vier Meter",
-   "nur etwa eine Handbreit",
-   "über fünfzig Meter"
+   "16. Oktober bis 28. Februar",
+   "das ganze Jahr über für jeden",
+   "nur an den Tagen im Juni"
   ],
-  "quellen": "Wikipedia „Baummarder“",
+  "quellen": "Deutscher Jagdverband „Tiersteckbrief Baummarder“",
   "erweitert": {
    "stufe": 2,
    "nr": 3,

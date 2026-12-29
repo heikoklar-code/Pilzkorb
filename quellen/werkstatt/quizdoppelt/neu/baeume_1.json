@@ -3,12 +3,12 @@
   "art": "buche",
   "stufe": 5,
   "nr": 1,
-  "fakt": "Eine Rotbuche wird oft **bis 300 Jahre** alt, einzelne noch viel älter. Eine alte Buche im Wald ist darum nichts, was man leicht ersetzt.",
-  "frage": "Wie alt wird eine Buche oft?",
+  "fakt": "Aus **Bucheckern** presste man in Notzeiten **Öl** zum Kochen und für die Lampe.",
+  "frage": "Wozu diente Bucheckernöl?",
   "antworten": [
-   "bis etwa 300 Jahre",
-   "nur zwanzig Jahre",
-   "zehntausend Jahre"
+   "zum Kochen und für Lampen",
+   "als Leim für Dachschindeln",
+   "als Farbe für weiße Wäsche"
   ],
   "quellen": "Wikipedia „Rotbuche“",
   "erweitert": {
@@ -39,14 +39,14 @@
   "art": "fichte",
   "stufe": 3,
   "nr": 3,
-  "fakt": "Eine Fichte kann **bis etwa 600 Jahre** alt werden. In Forsten wird sie aber meist viel früher geerntet.",
-  "frage": "Wie alt kann eine Fichte werden?",
+  "fakt": "Rolle eine Nadel zwischen den Fingern: Die **Fichtennadel ist vierkantig** und spitz und sitzt auf einem kleinen braunen Stielchen. Darum fühlen sich kahle Zweige rau an.",
+  "frage": "Wie fühlt sich eine Fichtennadel beim Rollen an?",
   "antworten": [
-   "bis etwa 600 Jahre",
-   "höchstens fünf Jahre",
-   "über eine Million Jahre"
+   "vierkantig und spitz",
+   "ganz flach und weich",
+   "rund wie ein Schlauch und klebrig"
   ],
-  "quellen": "Wikipedia „Gemeine Fichte“; Erntealter in Forsten allgemein bekannt ⚠"
+  "quellen": "Wikipedia „Gemeine Fichte“"
  },
  {
   "art": "kiefer",
@@ -114,12 +114,12 @@
   "art": "hainbuche",
   "stufe": 3,
   "nr": 3,
-  "fakt": "Die Hainbuche bleibt kleiner als die Rotbuche: meist **bis 25 m** hoch und rund **150 Jahre** alt.",
-  "frage": "Wie hoch wird die Hainbuche meist?",
+  "fakt": "Am frischen Holz siehst du den Unterschied zur Rotbuche: Hainbuchenholz ist **weißlich**, Rotbuchenholz **rötlich**. Darum heißt sie auch Weißbuche.",
+  "frage": "Welche Farbe hat das Holz der Hainbuche?",
   "antworten": [
-   "bis etwa 25 Meter",
-   "über 60 Meter",
-   "nur 30 Zentimeter"
+   "weißlich",
+   "dunkelrot wie Kirschen",
+   "fast schwarz"
   ],
   "quellen": "Wikipedia „Hainbuche“"
  },
@@ -127,14 +127,14 @@
   "art": "bergahorn",
   "stufe": 3,
   "nr": 3,
-  "fakt": "Ein Bergahorn wird groß: meist **bis 30, selten 35 Meter** hoch.",
-  "frage": "Wie hoch wird ein Bergahorn meist?",
+  "fakt": "Der **Feldahorn** hat viel kleinere Blätter mit **stumpfen, runden Lappen**, und seine Zweige haben manchmal **Korkleisten**.",
+  "frage": "Woran erkennst du den Feldahorn?",
   "antworten": [
-   "bis etwa 30 Meter",
-   "höchstens 2 Meter",
-   "über 100 Meter"
+   "kleine Blätter mit runden Lappen",
+   "riesige Blätter mit spitzen Zähnen",
+   "nadelförmige Blätter in Büscheln"
   ],
-  "quellen": "Wikipedia „Berg-Ahorn“",
+  "quellen": "Wikipedia „Feld-Ahorn“",
   "erweitert": {
    "stufe": 1,
    "nr": 3,
@@ -199,12 +199,12 @@
   "art": "eberesche",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Eine Eberesche wird meist nur etwa **80 Jahre** alt, selten im Gebirge bis 120.",
-  "frage": "Wie alt wird eine Eberesche meist?",
+  "fakt": "Weil die Früchte viel **Vitamin C** haben, nutzte man sie früher gegen **Skorbut**. Gegessen wurden sie gekocht oder verarbeitet, nicht roh in Mengen.",
+  "frage": "Wogegen nutzte man die Vogelbeeren?",
   "antworten": [
-   "etwa 80 Jahre",
-   "zwei Wochen",
-   "über 2000 Jahre"
+   "gegen Skorbut",
+   "gegen Knochenbrüche",
+   "gegen Sonnenbrand"
   ],
   "quellen": "Wikipedia „Vogelbeere“"
  },
@@ -225,12 +225,12 @@
   "art": "esche",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Eine Esche kann etwa **250 bis 300 Jahre** alt werden. Solche alten Bäume sind als Saatgutspender besonders wertvoll.",
-  "frage": "Wie alt kann eine Esche werden?",
+  "fakt": "Wer Eschen aussät, braucht Geduld: Die Samen ruhen etwa **zwei Winter**, bevor sie keimen.",
+  "frage": "Wie lange ruhen Eschensamen meist?",
   "antworten": [
-   "250 bis 300 Jahre",
-   "nur drei Jahre",
-   "zehntausend Jahre"
+   "etwa zwei Winter",
+   "nur eine Nacht",
+   "mindestens hundert Jahre"
   ],
   "quellen": "Wikipedia „Gemeine Esche“",
   "erweitert": {
@@ -243,12 +243,12 @@
   "art": "esche",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Die Esche zählt zu den höchsten Laubbäumen bei uns: **über 40 Meter**.",
-  "frage": "Wie hoch kann eine Esche werden?",
+  "fakt": "In der nordischen Sage ist der **Weltenbaum Yggdrasil** eine Esche. Das ist eine schöne Geschichte zum Weitererzählen.",
+  "frage": "Welcher Baum ist in der Sage der Weltenbaum?",
   "antworten": [
-   "über 40 Meter",
-   "kaum 2 Meter",
-   "höher als 500 Meter"
+   "eine Esche",
+   "eine Kiefer am Meer",
+   "ein Apfelbaum im Garten"
   ],
   "quellen": "Wikipedia „Gemeine Esche“",
   "erweitert": {
@@ -261,12 +261,12 @@
   "art": "laerche",
   "stufe": 3,
   "nr": 2,
-  "fakt": "Verletzte Wurzeln der Lärche **verharzen schnell**. Darum fault ihre Wurzel selten.",
-  "frage": "Was passiert bei Wurzelverletzungen?",
+  "fakt": "Die häufig gepflanzte **Japanische Lärche** erkennst du auch an ihren **rötlichen jungen Trieben**. Die Europäische hat keine.",
+  "frage": "Welche Triebe hat die Japanische Lärche?",
   "antworten": [
-   "sie verharzen schnell",
-   "sie fallen ab und wachsen neu als Blätter",
-   "der ganze Baum wird weiß"
+   "rötliche",
+   "leuchtend blaue mit Stacheln",
+   "gar keine, sie treibt nie aus"
   ],
   "quellen": "Wikipedia „Europäische Lärche“"
  },
@@ -274,14 +274,14 @@
   "art": "laerche",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Eine Lärche kann **bis etwa 600 Jahre** alt werden, ein in der Schweiz gefällter Baum hatte 686 Ringe.",
-  "frage": "Wie alt kann eine Lärche werden?",
+  "fakt": "Viele lichte **Lärchenwälder der Alpen** sind durch **Weidewirtschaft** entstanden: Man räumte Fichten und Zirben für das Vieh heraus.",
+  "frage": "Wie entstanden viele Lärchenwälder der Alpen?",
   "antworten": [
-   "etwa 600 Jahre",
-   "höchstens zehn",
-   "über 100 000"
+   "durch die Viehweide",
+   "durch einen großen Meeresspiegel",
+   "weil man nur Eichen pflanzte"
   ],
-  "quellen": "Wikipedia „Europäische Lärche“ (Blitzingen)",
+  "quellen": "Wikipedia „Europäische Lärche“",
   "erweitert": {
    "stufe": 5,
    "nr": 1,
@@ -292,12 +292,12 @@
   "art": "laerche",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Die höchsten Lärchen werden **über 50 Meter** hoch.",
-  "frage": "Wie hoch können Lärchen werden?",
+  "fakt": "Aus Lärchenharz gewann man **Lärchenterpentin**. Es kam früher in **Salben und Pflaster**, etwa bei Furunkeln. Mehr dazu in der Heilkunde.",
+  "frage": "Wohin kam das Lärchenterpentin früher?",
   "antworten": [
-   "über 50 Meter",
-   "nicht höher als ein Zaun",
-   "über 1000 Meter"
+   "in Salben und Pflaster",
+   "in den Brotteig als Treibmittel",
+   "in Trinkbrunnen gegen Frost"
   ],
   "quellen": "Wikipedia „Europäische Lärche“"
  },
@@ -305,12 +305,12 @@
   "art": "eibe",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Schon der Steinzeitmensch **Ötzi** hatte einen **Eibenbogen**, rund 1,80 m lang.",
-  "frage": "Welches Holz hatte Ötzis Bogen?",
+  "fakt": "Aus **Eibennadeln** gewinnt man die Vorstufe für **Paclitaxel (Taxol)**, ein Krebsmedikament. Das geht nur im Labor, nie zu Hause: Die Eibe bleibt hochgiftig.",
+  "frage": "Wofür dienen Eibennadeln in der Medizin?",
   "antworten": [
-   "Eibe",
-   "Pappel",
-   "Tannenholz aus dem Tal"
+   "für ein Krebsmedikament aus dem Labor",
+   "für einen Tee gegen Husten",
+   "für eine Salbe zum Selberkochen"
   ],
   "quellen": "Wikipedia „Europäische Eibe“"
  },
@@ -318,12 +318,12 @@
   "art": "eibe",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Die „**Fortingall-Eibe**“ in Schottland wird auf **3000 bis 5000 Jahre** geschätzt. Sie gilt als ältester Baum Europas.",
-  "frage": "Wie alt schätzt man die Fortingall-Eibe?",
+  "fakt": "Schon die **Kelten** vergifteten Pfeilspitzen mit einem Sud aus Eibennadeln. Wie gefährlich die Eibe ist, weiß man also seit Jahrtausenden.",
+  "frage": "Wofür nutzten die Kelten Eibensud?",
   "antworten": [
-   "3000 bis 5000 Jahre",
-   "höchstens 50 Jahre",
-   "eine Milliarde Jahre"
+   "um Pfeilspitzen zu vergiften",
+   "um Brot zu backen",
+   "um Kinder gesund zu machen"
   ],
   "quellen": "Wikipedia „Europäische Eibe“",
   "erweitert": {
@@ -354,12 +354,12 @@
   "art": "salweide",
   "stufe": 5,
   "nr": 1,
-  "fakt": "Die Rinde der Salweide nutzt man in der **Gerberei**.",
-  "frage": "Wofür wird die Rinde genutzt?",
+  "fakt": "**Imker** pflanzen die Salweide gern an ihre Bienenstände. Willst du Bienen im Frühling helfen, ist sie eine der besten Wahlen für eine freie Gartenecke.",
+  "frage": "Wer pflanzt die Salweide gern neben sich?",
   "antworten": [
-   "in der Gerberei",
-   "als Zuckerersatz",
-   "zur Herstellung von Glas"
+   "Imker an ihre Bienenstände",
+   "Bäcker neben ihre Backöfen",
+   "Fischer mitten in den Teich"
   ],
   "quellen": "Wikipedia „Sal-Weide“",
   "erweitert": {
@@ -372,12 +372,12 @@
   "art": "salweide",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Eine Salweide wird im Schnitt nur etwa **60 Jahre** alt. Sie ist ein Baum, der schnell kommt und wieder geht.",
-  "frage": "Wie alt wird eine Salweide im Schnitt?",
+  "fakt": "Alter Brauch: Am **Palmsonntag** (mancherorts am Gründonnerstag) holt man **Palmkätzchen-Zweige** ins Haus. Nimm nur wenig und aus dem eigenen Garten.",
+  "frage": "An welchem Tag holt man die Palmkätzchen?",
   "antworten": [
-   "etwa 60 Jahre",
-   "über 3000 Jahre",
-   "nur ein paar Tage"
+   "am Palmsonntag",
+   "am Heiligabend nach dem Essen",
+   "am ersten Tag der Sommerferien"
   ],
   "quellen": "Wikipedia „Sal-Weide“",
   "erweitert": {
@@ -426,14 +426,14 @@
   "art": "feldahorn",
   "stufe": 3,
   "nr": 2,
-  "fakt": "Der Feldahorn wird **150 bis über 300 Jahre** alt.",
-  "frage": "Wie alt kann der Feldahorn werden?",
+  "fakt": "Im Winter helfen die **Knospen**: Beim Feldahorn sind sie nur **2 bis 4 mm** klein, deutlich kleiner als bei Berg- und Spitzahorn.",
+  "frage": "Wie sind die Winterknospen des Feldahorns?",
   "antworten": [
-   "über 300 Jahre",
-   "nur ein Jahr",
-   "mehr als 5000 Jahre"
+   "viel kleiner als bei den anderen Ahornen",
+   "so groß wie eine Walnuss",
+   "er bildet im Winter gar keine"
   ],
-  "quellen": "Wikipedia „Feldahorn“",
+  "quellen": "Wikipedia „Feld-Ahorn“",
   "erweitert": {
    "stufe": 1,
    "nr": 3,
@@ -506,14 +506,14 @@
   "art": "douglasie",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Deutschlands höchster Baum ist die Douglasie **„Waldtraut“** bei Freiburg mit etwa **67 Metern**.",
-  "frage": "Wie hoch ist „Waldtraut“ etwa?",
+  "fakt": "Ihr Holz gilt als besonders gut für **Dachstühle**; große Stämme dienten auch als **Schiffsmasten**.",
+  "frage": "Wofür gilt ihr Holz als besonders gut?",
   "antworten": [
-   "etwa 67 Meter",
-   "nur 3 Meter",
-   "über 700 Meter"
+   "für Dachstühle",
+   "für essbare Rinde",
+   "für feine Seidenfäden"
   ],
-  "quellen": "Wikipedia „Gewöhnliche Douglasie“ (Stand 2023)",
+  "quellen": "Wikipedia „Gewöhnliche Douglasie“",
   "erweitert": {
    "stufe": 1,
    "nr": 1,
@@ -537,12 +537,12 @@
   "art": "robinie",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Freistehend wird die Robinie **12 bis 20**, im Wald 20 bis 30 Meter hoch.",
-  "frage": "Wie hoch wird sie freistehend?",
+  "fakt": "Aus Robinienholz machte man **Pfähle für den Weinberg**, weil es lange hält.",
+  "frage": "Wofür nutzten Winzer das Holz?",
   "antworten": [
-   "12 bis 20 Meter",
-   "höchstens 1 Meter",
-   "über 150 Meter"
+   "für Pfähle im Weinberg",
+   "als Korken für Flaschen",
+   "als Futter für die Reben"
   ],
   "quellen": "Wikipedia „Gewöhnliche Robinie“"
  },

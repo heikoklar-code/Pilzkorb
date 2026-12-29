@@ -3,12 +3,12 @@
   "art": "heidelbeere",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Ein Heidelbeerstrauch kann bis etwa **30 Jahre** alt werden. Über **Ausläufer** breitet er sich aus, und im Spätsommer färbt sich das Laub **tiefrot**.",
-  "frage": "Wie alt kann ein Heidelbeerstrauch werden?",
+  "fakt": "**Getrocknete** Heidelbeeren sind ein altes Hausmittel gegen **Durchfall**; frische in größeren Mengen wirken dagegen abführend. Mehr dazu in der Heilkunde.",
+  "frage": "Welche Heidelbeeren gelten als Mittel gegen Durchfall?",
   "antworten": [
-   "etwa 30 Jahre",
-   "höchstens einen einzigen Sommer",
-   "über tausend Jahre"
+   "die getrockneten",
+   "die unreifen grünen",
+   "große Mengen frischer Beeren"
   ],
   "quellen": "Wikipedia „Heidelbeere“",
   "erweitert": {
@@ -179,12 +179,12 @@
   "art": "holunder",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Ein Schwarzer Holunder kann etwa **100 Jahre** alt werden. Ein Strauch am Haus begleitet also mehrere Generationen.",
-  "frage": "Wie alt kann ein Schwarzer Holunder werden?",
+  "fakt": "„**Vor dem Holunder den Hut ziehen**“, sagte man früher: Er galt als Schutz für Haus und Hof, und ihn umzuhauen sollte Unglück bringen.",
+  "frage": "Was sagte man früher über den Holunder?",
   "antworten": [
-   "etwa 100 Jahre",
-   "nur ein einziges Jahr",
-   "etwa 2000 Jahre wie ein Mammutbaum"
+   "man soll den Hut vor ihm ziehen",
+   "man soll ihn jedes Jahr fällen",
+   "man soll ihn nie ansehen"
   ],
   "quellen": "Wikipedia „Schwarzer Holunder“"
  },

@@ -21,12 +21,12 @@
   "art": "gruenspecht",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Grünspechte werden **sieben bis zehn Jahre** alt. Ein alter Baum mit Höhle kann ihm so lange dienen.",
-  "frage": "Wie alt werden Grünspechte?",
+  "fakt": "Sein Rückgang hängt vor allem daran, dass **Wiesen zu Äckern** werden und Gift eingesetzt wird: Dann verschwinden die **Wiesenameisen**. Wer Wiesen erhält, hilft ihm am meisten.",
+  "frage": "Was braucht er vor allem?",
   "antworten": [
-   "sieben bis zehn Jahre",
-   "nur einen Sommer lang",
-   "über hundert Jahre"
+   "Wiesen mit Ameisen ohne Gift",
+   "kurz geschorene Kunstrasen",
+   "große Äcker ohne jedes Kraut"
   ],
   "quellen": "Wikipedia „Grünspecht“"
  },
@@ -34,14 +34,14 @@
   "art": "gimpel",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Draußen wird ein Gimpel höchstens **sechs bis acht Jahre** alt. In Gefangenschaft sind bis zu 17 möglich.",
-  "frage": "Wie alt wird ein Gimpel draußen höchstens?",
+  "fakt": "Im Herbst frisst er gern Samen und Früchte von **Esche und Weißdorn**. Eine **Weißdornhecke** im Garten lockt ihn an.",
+  "frage": "Welche Hecke lockt ihn an?",
   "antworten": [
-   "sechs bis acht Jahre",
-   "nur einen Monat",
-   "weit über hundert Jahre"
+   "eine Weißdornhecke",
+   "eine Mauer aus Beton",
+   "ein Zaun aus Draht"
   ],
-  "quellen": "Wikipedia „Gimpel (Art)“",
+  "quellen": "Wikipedia „Eurasian bullfinch“",
   "erweitert": {
    "stufe": 3,
    "nr": 1,
@@ -158,12 +158,12 @@
   "art": "goldhaehnchen",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Draußen werden Wintergoldhähnchen nur bis etwa **4 Jahre** alt. Nadelholz im Winter ist darum für sie jeden Tag entscheidend.",
-  "frage": "Wie alt kann es werden?",
+  "fakt": "Bei der Futtersuche hängt es gern **unter den Ästen** und **zuckt mit einem Flügel**. An diesem Zucken erkennst du es, auch wenn du die Kopffarbe nicht siehst.",
+  "frage": "Was fällt bei seiner Futtersuche auf?",
   "antworten": [
-   "etwa 4 Jahre",
-   "über 40 Jahre",
-   "nur wenige Stunden"
+   "es zuckt mit einem Flügel",
+   "es klopft laut wie ein Specht",
+   "es wühlt mit den Füßen im Schnee"
   ],
   "quellen": "Wikipedia „Wintergoldhähnchen“"
  },
@@ -171,12 +171,12 @@
   "art": "goldhaehnchen",
   "stufe": 7,
   "nr": 2,
-  "fakt": "In Deutschland brüten etwa **eine Million Paare** Wintergoldhähnchen. Wer Fichten erhält, erhält ihnen den Lebensraum.",
-  "frage": "Wie viele Paare brüten bei uns etwa?",
+  "fakt": "Wo der Wald stark geschädigt ist und die **Äste dünn** benadelt sind, geht es zurück: Ihm fehlen dann Schutz und Futter. Dichte, gesunde Nadelbäume helfen ihm.",
+  "frage": "Was fehlt ihm in geschädigten Wäldern?",
   "antworten": [
-   "etwa eine Million",
-   "nur zehn Paare",
-   "mehr als eine Milliarde"
+   "Schutz und Futter in den Ästen",
+   "sandige Stellen zum Baden",
+   "hohle Stämme voller Honig"
   ],
   "quellen": "Wikipedia „Wintergoldhähnchen“",
   "erweitert": {
@@ -202,12 +202,12 @@
   "art": "star",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Am Berliner Dom schlafen im Sommer bis zu **40.000 Stare** gemeinsam. Wer das sieht, erlebt ein Naturschauspiel mitten in der Stadt.",
-  "frage": "Wie viele Stare schlafen dort bis zu gemeinsam?",
+  "fakt": "Früher hielten sich viele ärmere Familien **Stare in der Stube**: Sie lernten **Melodien nachpfeifen** und sogar Wörter. Heute bleiben Wildvögel draußen.",
+  "frage": "Was lernten Stare in der Stube?",
   "antworten": [
-   "bis zu 40.000",
-   "nur zwei Paare",
-   "eine Milliarde"
+   "Melodien nachpfeifen",
+   "Mäuse im Keller fangen",
+   "Eier für die Küche legen"
   ],
   "quellen": "Wikipedia „Star (Art)“"
  }

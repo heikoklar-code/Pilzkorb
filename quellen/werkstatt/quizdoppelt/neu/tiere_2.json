@@ -3,12 +3,12 @@
   "art": "mauswiesel",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Ein Mauswiesel wird draußen **höchstens drei bis fünf Jahre** alt, viele sterben schon im ersten. Damit ein Bestand bleibt, braucht er jedes Jahr **Junge** und gute Verstecke.",
-  "frage": "Wie alt wird ein Mauswiesel draußen höchstens?",
+  "fakt": "Früher galt das Wiesel als **Unglücksbote** oder Hexentier. Das ist Aberglaube: Erzähl weiter, dass es vor allem **Mäuse** jagt.",
+  "frage": "Was stimmt über das Mauswiesel?",
   "antworten": [
-   "drei bis fünf Jahre",
-   "nur wenige Tage nach der Geburt",
-   "über hundert Jahre"
+   "es ist ein Mäusejäger",
+   "es bringt wirklich Unglück",
+   "es frisst nur Getreide"
   ],
   "quellen": "Wikipedia „Mauswiesel“"
  },
@@ -96,12 +96,12 @@
   "art": "waldeidechse",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Sie dringt **weiter nach Norden** vor als jedes andere Reptil, bis zum **70. Breitengrad** in Norwegen.",
-  "frage": "Wie weit nach Norden kommt die Waldeidechse?",
+  "fakt": "In Siedlungsnähe holen **freilaufende Katzen** viele Eidechsen. Gib ihnen **Verstecke** aus Steinen, in die keine Pfote passt.",
+  "frage": "Wer holt nahe bei Häusern viele Eidechsen?",
   "antworten": [
-   "weiter als jedes andere Reptil",
-   "nur bis zum Mittelmeer",
-   "sie lebt ausschließlich in tropischen Regenwäldern"
+   "freilaufende Katzen",
+   "Regenwürmer aus dem Beet",
+   "Honigbienen aus dem Stock"
   ],
   "quellen": "Wikipedia „Waldeidechse“",
   "erweitert": {
