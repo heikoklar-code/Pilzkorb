@@ -1,0 +1,271 @@
+[
+ {
+  "art": "kreuzotter",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Früher glaubte man, **rote oder schwarze** Kreuzottern seien besonders giftig. Das ist **Aberglaube**: Die Farbe sagt nichts darüber, und Todesfälle sind sehr selten.",
+  "frage": "Sind schwarze Kreuzottern giftiger?",
+  "antworten": [
+   "nein, das ist Aberglaube",
+   "ja, sie sind zehnmal so gefährlich",
+   "ja, aber nur nachts und bei Vollmond"
+  ],
+  "quellen": "Wikipedia „Kreuzotter“"
+ },
+ {
+  "art": "buntspecht",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Beim Buntspecht hat ein Weibchen manchmal **mehr als einen Partner**. Nicht jede Bruthöhle gehört also zu genau einem Paar.",
+  "frage": "Was kommt beim Buntspecht manchmal vor?",
+  "antworten": [
+   "ein Weibchen hat mehrere Partner",
+   "zwei Männchen legen gemeinsam Eier",
+   "ein Paar zieht im Winter nach Afrika"
+  ],
+  "quellen": "Wikipedia „Buntspecht“ (Polyandrie)"
+ },
+ {
+  "art": "rotkehlchen",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Eine alte Legende erzählt, das Rotkehlchen habe einen Dorn aus **Jesu Dornenkrone** gezogen und so seine rote Brust bekommen.",
+  "frage": "Woher soll die rote Brust der Legende nach kommen?",
+  "antworten": [
+   "von einem Blutstropfen beim Dorn",
+   "vom Fressen reifer Kirschen",
+   "vom Sonnenbrand im Sommer"
+  ],
+  "quellen": "Wikipedia „Rotkehlchen“"
+ },
+ {
+  "art": "rotkehlchen",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Im Durchschnitt lebt ein Rotkehlchen nur etwa **ein Jahr**. Eine gute Hecke mit Nest ist darum jedes Jahr neu wichtig.",
+  "frage": "Wie alt wird ein Rotkehlchen im Schnitt?",
+  "antworten": [
+   "etwa ein Jahr",
+   "zwanzig Jahre",
+   "hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Rotkehlchen“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Rotkehlchen fliegen oft gegen **Fensterscheiben**, weil sie Glas nicht sehen und Spiegelungen für Bäume oder Himmel halten. Außen helfen **Fliegengitter**, Schnurvorhänge oder milchige Klebestreifen am Fenster."
+  }
+ },
+ {
+  "art": "kuckuck",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "„**Greif in die Tasche**, wenn du den ersten Kuckuck hörst!“ Ein alter Brauch: So viel Geld, wie du dann hast, sollst du das ganze Jahr behalten.",
+  "frage": "Was soll man beim ersten Kuckucksruf tun?",
+  "antworten": [
+   "in die Tasche greifen",
+   "sofort ins Haus laufen",
+   "dreimal laut mitrufen und klatschen"
+  ],
+  "quellen": "Wikipedia „Kuckuck“"
+ },
+ {
+  "art": "kuckuck",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Alte Verse fragen den Kuckuck: „**Wie viel’ Jahre leb’ ich noch?**“ Jeder Ruf sollte ein Jahr bedeuten. Ein Spiel, keine Vorhersage.",
+  "frage": "Wofür sollte jeder Kuckucksruf stehen?",
+  "antworten": [
+   "für ein Lebensjahr",
+   "für einen Regentag",
+   "für ein Kind im nächsten Haus"
+  ],
+  "quellen": "Wikipedia „Kuckuck“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Das Weibchen legt in jedes Nest **nur ein Ei**, in wenigen **Sekunden**. Die Farbe des Kuckuckseis ist oft den Eiern des Wirts **angepasst**. Jedes Weibchen legt seine Eier meist in Nester **einer bestimmten Vogelart**."
+  }
+ },
+ {
+  "art": "eichelhaeher",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Der Häher „**badet**“ in Ameisen: Er setzt sich mit gesträubten Federn auf den Haufen. Die Ameisensäure soll **Parasiten** vertreiben.",
+  "frage": "Wozu setzt sich der Häher auf Ameisen?",
+  "antworten": [
+   "um Parasiten loszuwerden",
+   "um Eier auszubrüten",
+   "um im Winter nicht zu frieren"
+  ],
+  "quellen": "Wikipedia „Eichelhäher“"
+ },
+ {
+  "art": "zaunkoenig",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Eine alte Fabel erzählt: Der Zaunkönig versteckte sich im Gefieder des Adlers und flog am Ende **höher**. So wurde der Kleinste **König**.",
+  "frage": "Wie wurde der Zaunkönig in der Fabel König?",
+  "antworten": [
+   "er versteckte sich im Adler und flog höher",
+   "er besiegte den Adler mit dem Schnabel",
+   "er gewann ein Wettsingen mit der Nachtigall"
+  ],
+  "quellen": "Wikipedia „Zaunkönig“"
+ },
+ {
+  "art": "zaunkoenig",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Man nennt ihn auch **Schneekönig**, weil er selbst im Winter singt. Draußen lebt er im Schnitt aber nur **drei bis vier Jahre**.",
+  "frage": "Warum heißt er auch Schneekönig?",
+  "antworten": [
+   "er singt auch im Winter",
+   "er baut Nester aus Schnee",
+   "er frisst nur Eiszapfen"
+  ],
+  "quellen": "Wikipedia „Zaunkönig“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Die Brutzeit ist etwa von **April bis Juli**. Das Weibchen legt 5 bis 7 winzige Eier. Die Nester liegen gut versteckt in **Reisighaufen, Wurzeltellern, Efeu, Hecken und Holzstapeln**. Auch der **alte Holzstapel** am Haus ist ein beliebter Brutplatz: Im Frühling vorsichtig Holz holen."
+  }
+ },
+ {
+  "art": "schwarzspecht",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Ein Paar braucht ein großes Revier, in Mitteleuropa oft rund **400 Hektar**. Darum hilft ihm ein einzelnes Stück Wald wenig.",
+  "frage": "Wie groß ist sein Revier oft?",
+  "antworten": [
+   "rund 400 Hektar",
+   "so groß wie ein Blumenbeet",
+   "größer als ganz Europa"
+  ],
+  "quellen": "Wikipedia „Schwarzspecht“"
+ },
+ {
+  "art": "kleiber",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Er wird auch **„Spechtmeise“** genannt, weil er an Specht und Meise erinnert. Ein gutes Bild, um ihn Kindern zu zeigen.",
+  "frage": "An welche zwei Vögel erinnert der Kleiber?",
+  "antworten": [
+   "an Specht und Meise",
+   "an Adler und Schwan",
+   "an Kuckuck und Taube"
+  ],
+  "quellen": "Wikipedia „Kleiber (Art)“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Sein Name kommt von **„kleiben“**, das heißt kleben. Ist der Eingang einer Höhle zu groß, **mauert er ihn mit feuchtem Lehm zu**, bis nur noch ein Loch für ihn selbst bleibt, etwa **3,5 cm** weit. So kommen größere Vögel und Feinde wie Stare nicht hinein. Der Name stammt von einem alten Handwerk: Ein „**Kleiber**“ baute Lehmwände."
+  }
+ },
+ {
+  "art": "zilpzalp",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Der Zilpzalp gehört zu den **häufigsten Brutvögeln** bei uns: etwa **2,6 bis 3,6 Millionen** Paare. Lerne seinen Ruf, du hörst ihn fast überall.",
+  "frage": "Wie häufig brütet der Zilpzalp bei uns?",
+  "antworten": [
+   "millionenfach",
+   "nur ein einziges Paar",
+   "gar nicht, er zieht nur durch"
+  ],
+  "quellen": "Wikipedia „Zilpzalp“"
+ },
+ {
+  "art": "zilpzalp",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Ein Zilpzalp wiegt nur **6 bis 10 Gramm**, so viel wie ein paar Zuckerwürfel. Schon eine Katze ist für ihn eine große Gefahr.",
+  "frage": "Wie schwer ist ein Zilpzalp?",
+  "antworten": [
+   "6 bis 10 Gramm",
+   "etwa ein Kilogramm",
+   "mehr als zehn Kilogramm"
+  ],
+  "quellen": "Wikipedia „Zilpzalp“; Vergleich Zuckerwürfel und Katze eigene Einordnung ⚠",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er ist einer der **ersten Rückkehrer** im Frühling: Ab **Ende Februar und im März** kommt er zurück. Im Herbst zieht er von **Mitte August bis Oktober** weg, vor allem in den **Mittelmeerraum**. Immer mehr bleiben auch im Winter in Deutschland, vor allem im Westen. Wenn er singt, ist der Winter fast vorbei und die **Brutzeit** beginnt."
+  }
+ },
+ {
+  "art": "zilpzalp",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Der älteste bekannte Zilpzalp wurde **7 Jahre und 8 Monate** alt. Die meisten werden nicht so alt.",
+  "frage": "Wie alt war der älteste bekannte Zilpzalp?",
+  "antworten": [
+   "fast acht Jahre",
+   "nur zwei Wochen",
+   "über fünfzig Jahre"
+  ],
+  "quellen": "Wikipedia „Zilpzalp“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Das Weibchen baut ein **kugeliges Nest mit Eingang an der Seite**, **dicht über dem Boden** (10 bis 40 cm hoch) in **Brombeeren, Brennnesseln** oder hohem Gras. Oft gibt es **zwei Bruten** im Jahr. Ein Nest am Boden ist **nicht falsch gebaut**: Rück es nicht höher."
+  }
+ },
+ {
+  "art": "zilpzalp",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Unsere Zilpzalpe verbringen den Winter vor allem im **Mittelmeerraum**, manche bleiben im südlichen Mitteleuropa.",
+  "frage": "Wo verbringen viele den Winter?",
+  "antworten": [
+   "vor allem im Mittelmeerraum",
+   "vor allem am Nordpol",
+   "vor allem in Australien"
+  ],
+  "quellen": "NABU „Zilpzalp“ (Vogelporträt)"
+ },
+ {
+  "art": "singdrossel",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Die **Eier** der Singdrossel sind **himmelblau**. Liegt ein blaues Ei am Boden, lass es liegen und geh weiter.",
+  "frage": "Welche Farbe haben die Eier?",
+  "antworten": [
+   "himmelblau",
+   "knallrot mit Streifen",
+   "pechschwarz"
+  ],
+  "quellen": "Wikipedia „Singdrossel“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 2,
+   "text": "Sie trägt die Schnecke zu einem **Stein** und **schlägt das Haus darauf auf**. Einen solchen Platz mit vielen zerbrochenen Schneckenhäusern nennt man **„Drosselschmiede“**. Sie benutzt den Stein wie ein Werkzeug, immer wieder. Ein **flacher Stein** im Beet kann zur Drosselschmiede werden."
+  }
+ },
+ {
+  "art": "singdrossel",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Eine beringte Singdrossel wurde **18 Jahre** und 6 Monate alt. Die meisten erleben viel weniger.",
+  "frage": "Wie alt wurde eine beringte Singdrossel?",
+  "antworten": [
+   "über 18 Jahre",
+   "höchstens drei Wochen",
+   "mehr als hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Singdrossel“"
+ },
+ {
+  "art": "kolkrabe",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "In der nordischen Sage hat der Gott Odin zwei Raben: **Hugin und Munin**, „Gedanke“ und „Erinnerung“. So kann man von ihrem klugen Kopf erzählen.",
+  "frage": "Wessen Begleiter waren Hugin und Munin?",
+  "antworten": [
+   "Odins",
+   "Zwerg Nases",
+   "des Nikolaus"
+  ],
+  "quellen": "Wikipedia „Kolkrabe“"
+ }
+]
