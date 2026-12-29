@@ -1469,7 +1469,7 @@ const nbSt=()=>{const alt0=st.nb;if(!st.nb||st.nb.lvl!==st.lvl||alt0.wer&&!alt0.
     const M=L.filter(i=>!(alt.wer===w&&alt.i===i));neu={lvl:st.lvl,wer:w,i:rnd(M.length?M:L),fertig:false};break}
   st.nb=neu;save()}return st.nb};
 const nbOffen=()=>{try{const n=nbSt();return !!(n.wer&&!n.fertig)}catch(e){return false}};
-const NBI={'🧑‍🌾':'nb_gaertner','👩‍🌾':'nb_baeuerin','🤝':'nb_handschlag','🎒':'nb_wanderer','✉️':'nb_postbotin','🌲':'nb_foerster'};
+const NBI={'🧑‍🌾':'nb_gaertner','👩‍🌾':'nb_baeuerin','🤝':'nb_handschlag','🎒':'nb_wanderer','✉️':'nb_postbotin','🌲':'nb_foerster','🌾':'nb_mueller','📚':'nb_lehrerin'};
 const nbBild=ic=>`<div class="nbIc" aria-hidden="true">${NBI[ic]?`<img src="img/motive/${NBI[ic]}.webp" alt="">`:ic}</div>`;
 const nbZeig=(msg)=>{const n=nbSt();if(!n.wer)return;if(n.imk)return imkNb();const P=NB[n.wer],h=nbHand()[n.wer];
   if(n.frage&&n.frage.v){const F=n.frage;zeig(`<b>Es klopft. ${P.n} hat eine Frage.</b> <span class="nbH">🤝 ${Math.min(h,HANDN)} von ${HANDN}</span><br>„Wer singt da in meinem Garten?“<div class="nbG"><button class="go" type="button" data-nbs="${F.v}">🔊 Anhören</button>${F.r.map(j=>`<button class="go alt" type="button" data-nbq="${j}">${BV[F.o[j]].n}</button>`).join('')}</div>`,nbBild(P.ic),{btn:'Später'});playBird(F.v);return}
