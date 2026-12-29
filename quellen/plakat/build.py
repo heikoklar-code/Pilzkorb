@@ -117,8 +117,8 @@ def at(n, gx, gy):
 at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300)
 a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald, 12 (Bienen) auf der Wiese.</div>')
 
-node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst.', 'start')
-node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Markt', '', f'Verkaufen und einkaufen. Besserer Ruf = mehr {TA}', 'start')
+node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank und Bastelstube', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst. In der Bastelstube: <b>Filzen</b>.', 'start')
+node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Markt', '', f'Verkaufen und einkaufen, auch Weidenruten. Besserer Ruf = mehr {TA}', 'start')
 
 # ---------- 7 Stufen ----------
 a('<h2 style="left:40px;top:1162px">Dein Weg: 7 Stufen Naturkunde</h2>')
@@ -166,7 +166,7 @@ panel(1116, 430, 'Baupläne (Preis in Wissen)',
       '<p class="sm"><b>Hof, Garten:</b> Besen 30, Trockenrahmen, Korb 60, Frühbeet 75.</p>'
       '<p class="sm"><b>Vorrat:</b> Stampfer 30, Hobel 45, Kellerregal 60.</p>'
       '<p class="sm"><b>Handwerk:</b> Nesselschnur 25, Löffel 35, Mauer 55.</p>'
-      '<p class="sm"><b>Bienen:</b> 7 Pläne von 15 bis 50.</p>')
+      '<p class="sm"><b>Bienen:</b> 7 Pläne von 15 bis 50.<br><b>Filzen:</b> Seife 20, Kissen 35, Hausschuhe 55.</p>')
 panel(1564, 380, 'Selbst essen hilft',
       '<table>' + ''.join(f'<tr><td><b>{n}</b></td><td>{w}</td></tr>' for n, w in [
           ('Scharfe Augen', 'mehr Kräuter'), ('Warm ums Herz', 'mehr Funde im Winter'), ('Gestärkt', 'Punkte extra'),
