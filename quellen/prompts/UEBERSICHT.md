@@ -541,3 +541,7 @@ Von Heiko am 29.12. verlangt. Auftrag batch_6b3331de66f081908dc8d078f96b8098 (ni
 ## Serie 427 (29.12.2026): 4 Kräuterbilder neu (baerlauch_3, baerlauch_4, waldmeister_5, loewenzahn_6)
 Von Heiko am 29.12. freigegeben („Alle 5“, das fünfte ist Serie 426).
 Auftrag batch_6b333274d8f08190b8a464720026c908 (nicht noch einmal bestellen).
+
+## Serie 428 (29.12.2026): 2 Waldmeister neu (5, 7) und 35 Bilder Früchte (Heidelbeere, Himbeere, Brombeere, Walderdbeere, Haselnuss, je Stufe 1)
+Von Heiko am 29.12. freigegeben („1ja 2passt 3 ja“), rund 15 US-Cent.
+Auftrag batch_6b3335c548688190a812e54756ac0148 (nicht noch einmal bestellen).
