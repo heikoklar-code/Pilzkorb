@@ -1,0 +1,196 @@
+[
+ {
+  "art": "schopftintling",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Der zarte Pilz hat erstaunliche **Kraft**: Er pumpt Wasser durch seine Fäden in den Fruchtkörper und kann so sogar **Asphalt anheben**.",
+  "frage": "Wie kann der weiche Schopftintling Asphalt anheben?",
+  "antworten": [
+   "mit Wasserdruck, den er in sich aufbaut",
+   "mit harten Zähnen an der Oberseite des Hutes",
+   "er wartet, bis der Asphalt von selbst verschwindet"
+  ],
+  "quellen": "waldwissen.net „Der Schopftintling“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Man findet ihn auf **Wiesen, Rasen, in Parks und Gärten, an Waldwegen und Waldrändern**, gern auf **nährstoffreichem, gedüngtem Boden**. Er braucht keinen Baum als Partner. Weil er keinen Baum braucht, kann man ihn auch **züchten**: Im Handel gibt es Pilzbrut für Garten oder Rasen."
+  }
+ },
+ {
+  "art": "schopftintling",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Alte **Tintenherstellung**: Einen alten Pilz **ein bis zwei Tage** in einer Schale zerfließen lassen, etwas **Nelkenöl** dazu, damit sie hält. Dann schreibt man damit, gern mit dem Federkiel.",
+  "frage": "Was gibt man der Tintlingstinte zu, damit sie hält?",
+  "antworten": [
+   "etwas Nelkenöl",
+   "einen Löffel Zucker und frische Milch",
+   "nichts, sie hält von allein ewig"
+  ],
+  "quellen": "waldwissen.net „Der Schopftintling“"
+ },
+ {
+  "art": "riesenbovist",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Nach einem **trockenen Sommer** lohnt sich der Blick auf die Wiese trotzdem: Pilzgeflechte überdauern lange Trockenheit im Boden.",
+  "frage": "Was geschieht mit dem Geflecht in einem trockenen Sommer?",
+  "antworten": [
+   "Es kann im Boden überdauern.",
+   "Es stirbt immer sofort und vollständig ab.",
+   "Es zieht in den nächsten Garten um."
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (Trockenheit; Pilzmyzel im Allgemeinen)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Essbar ist er nur, solange er **innen reinweiß und gleichmäßig fest** ist. Wird das Innere **gelblich, olivgrün oder braun**, ist er zu alt und bleibt stehen. Riecht er schon unangenehm **nach Harn**, ist er ebenfalls zu alt, auch wenn er außen noch hell ist."
+  }
+ },
+ {
+  "art": "riesenbovist",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Vor dem Braten **ziehst du die ledrige Außenhaut ab**, dann schneidest du ihn in Scheiben.",
+  "frage": "Was machst du mit der Außenhaut des Riesenbovists?",
+  "antworten": [
+   "abziehen",
+   "dranlassen, sie ist das Zarteste am ganzen Pilz",
+   "getrennt roh essen"
+  ],
+  "quellen": "gartenjournal.net „Bovist essbar“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Essbar ist er nur, solange er **innen reinweiß und gleichmäßig fest** ist. Wird das Innere **gelblich, olivgrün oder braun**, ist er zu alt und bleibt stehen. Er gehört **am selben Tag** in die Pfanne, sonst reift er weiter und wird innen gelblich."
+  }
+ },
+ {
+  "art": "riesenbovist",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Schon im **16. Jahrhundert** nutzte man den Bovist äußerlich, um **Blutungen zu stillen**. Heute gehört **kein Pilzstaub in eine Wunde**: Er ist nicht keimfrei. Ein sauberer Verband ist die bessere Wahl.",
+  "frage": "Was tust du heute bei einer blutenden Wunde?",
+  "antworten": [
+   "einen sauberen Verband benutzen",
+   "Bovist-Staub vom Waldrand hineinstreuen",
+   "die Wunde mit Erde abreiben"
+  ],
+  "quellen": "G. Madaus, Lehrbuch der biologischen Heilmittel (henriettes-herb.com)"
+ },
+ {
+  "art": "riesenbovist",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Den **Sporenstaub** alter Boviste soll man **nicht einatmen**. Also nicht aus Spaß in die Wolke treten und Kinder nicht daran schnuppern lassen.",
+  "frage": "Was gilt für die Staubwolke eines alten Bovists?",
+  "antworten": [
+   "nicht einatmen",
+   "tief einatmen, das stärkt die Lunge",
+   "Kinder ruhig hineinpusten und daran riechen lassen"
+  ],
+  "quellen": "gartenjournal.net „Bovist-Staub giftig?“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Der giftige **Kartoffelbovist** sieht aus wie eine **Kartoffel**: gelb- bis rotbraun, **warzig oder rissig gefeldert**, mit dicker, harter Schale. Innen ist er **schon jung dunkel**, grau bis schwarzviolett. Er macht heftige Magen-Darm-Beschwerden, oft schon nach einer halben Stunde. Kartoffelboviste wurden früher sogar zum **Fälschen von Trüffeln** verwendet: Eine echte Trüffel ist innen **marmoriert**."
+  }
+ },
+ {
+  "art": "satansroehrling",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Vorsicht bei **jungen** Pilzen: Die Poren sind anfangs **gelblich** und werden erst bald rötlich. Ein junger heller Röhrling kann also noch harmlos aussehen.",
+  "frage": "Wie sehen die Poren ganz junger Satansröhrlinge aus?",
+  "antworten": [
+   "noch gelblich",
+   "immer schon tiefrot wie eine Tomate",
+   "pechschwarz"
+  ],
+  "quellen": "Wikipedia „Satans-Röhrling“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein Hut ist **hell**: weißlich, grau bis lederfarben, oft sehr groß. Unter dem Hut hat er Röhren mit **roten Poren**. Der dicke, bauchige Stiel trägt ein **rotes Netz** auf gelbem Grund. Der Steinpilz hat dagegen ein **helles Netz** und weiße bis olivgelbe Röhren: **Jeden Röhrling umdrehen.**"
+  }
+ },
+ {
+  "art": "satansroehrling",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Manche meinen: **„Angefressene Pilze sind gut.“** Schnecken, Maden und Wild fressen aber auch an Pilzen, die für Menschen gefährlich sind.",
+  "frage": "Ein Röhrling mit roten Poren ist angeknabbert. Was heißt das?",
+  "antworten": [
+   "gar nichts über seine Verträglichkeit",
+   "er ist getestet und darf bedenkenlos in die Pfanne",
+   "er ist nur roh ungenießbar"
+  ],
+  "quellen": "gesundheit.gv.at „Pilzvergiftung vorbeugen“"
+ },
+ {
+  "art": "satansroehrling",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Siehst du ihn, **zertritt ihn nicht**. Er ist selten und **Partner der Laubbäume**: Auch ein Giftpilz hat im Wald seine Aufgabe.",
+  "frage": "Du entdeckst einen Satansröhrling. Was tust du?",
+  "antworten": [
+   "heil stehen lassen",
+   "mit dem Fuß zerstampfen, damit ihn niemand sieht",
+   "ausreißen und zur Sicherheit mit nach Hause nehmen"
+  ],
+  "quellen": "quellen/wissen/satansroehrling.md Stufe 7, dort geprüft"
+ },
+ {
+  "art": "trueffel",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Trüffeln leiden unter **heißen, trockenen Sommern**: Pro Grad wärmerem Sommer sank die Ernte in Messungen in der Schweiz und Süddeutschland um etwa **ein Fünftel**.",
+  "frage": "Was setzt den Trüffeln besonders zu?",
+  "antworten": [
+   "heiße, trockene Sommer",
+   "ein kühler, feuchter Sommer mit viel Regen",
+   "dass zu wenige Menschen nach ihnen graben"
+  ],
+  "quellen": "WSL, „Heat and drought threaten the truffle harvest“"
+ },
+ {
+  "art": "hallimasch",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Hallimasch hat als Speisepilz eine **lange Tradition**, etwa in **Venetien** und in Osteuropa, wo er in großen Mengen gesammelt und verkauft wurde. Die alte Grundregel bleibt: **nie roh**, immer gut durchgaren.",
+  "frage": "Was gilt trotz aller Tradition beim Hallimasch?",
+  "antworten": [
+   "nie roh, immer gut durchgaren",
+   "junge Hüte darf man roh in den Salat geben",
+   "kurz warm machen genügt"
+  ],
+  "quellen": "Wikipedia „Hallimasche“"
+ },
+ {
+  "art": "hallimasch",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Für den Winter: erst **abbrühen**, Wasser weggießen, abkühlen und einfrieren. Später **gefroren direkt** in Pfanne oder Brühe geben und dort **fertig durchgaren**.",
+  "frage": "Wie kommt gefrorener Hallimasch in die Küche?",
+  "antworten": [
+   "direkt gefroren in Pfanne oder Brühe",
+   "erst einen Tag lang in der warmen Sonne auftauen",
+   "aufgetaut und roh auf das Brot"
+  ],
+  "quellen": "gartenjournal.net „Hallimasch einfrieren“; quellen/wissen/hallimasch.md Stufe 5 (Brühwasser weggießen)"
+ },
+ {
+  "art": "schwefelkopf",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Auch mit dem essbaren **Stockschwämmchen** wird er verwechselt: Beide wachsen **büschelig auf Holz**. Ein Büschel ist darum nie auf einmal „in Ordnung“, **jeder Pilz** wird angeschaut.",
+  "frage": "Ein ganzes Büschel am Stumpf: Wie prüfst du es?",
+  "antworten": [
+   "jeden einzelnen Pilz ansehen",
+   "einen Pilz prüfen und dann das ganze Büschel nehmen",
+   "gar nicht, was auf Holz wächst, ist gut"
+  ],
+  "quellen": "Wikipedia „Grünblättriger Schwefelkopf“ (Verwechslung mit dem Stockschwämmchen)"
+ }
+]
