@@ -155,12 +155,12 @@
   "art": "sumpfdotterblume",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Ihre Stängel sind **hohl und kahl**. Sie wird 15 bis 60 cm hoch.",
-  "frage": "Wie ist der Stängel gebaut?",
+  "fakt": "Alter Brauch: An **Walpurgis** streute man die Blüten vor die **Stalltür**, gegen Hexen. Heute lässt man sie besser in der Wiese stehen.",
+  "frage": "Wohin streute man sie an Walpurgis?",
   "antworten": [
-   "hohl und ohne Haare",
-   "hart wie Holz",
-   "dicht behaart und voller Dornen"
+   "vor die Stalltür",
+   "in die Suppe am Abend",
+   "auf den First vom Dach"
   ],
   "quellen": "Wikipedia „Sumpfdotterblume“",
   "erweitert": {

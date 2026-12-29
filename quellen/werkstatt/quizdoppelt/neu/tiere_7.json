@@ -3,12 +3,12 @@
   "art": "waldkauz",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Der Waldkauz kann alt werden: Ein beringter Vogel wurde über **18 Jahre** alt. Ein Kauz kann dir also jahrelang treu vor dem Fenster rufen.",
-  "frage": "Wie alt wurde ein beringter Kauz draußen?",
+  "fakt": "Er brütet auch in **Scheunen** und in den **Schornsteinen** alter Häuser. Bevor ein lange kalter Kamin angeheizt wird, gehört **nachgesehen**.",
+  "frage": "Was macht man vor dem Anheizen eines alten Kamins?",
   "antworten": [
-   "über 18 Jahre",
-   "knapp zwei Wochen",
-   "mehr als 500 Jahre"
+   "nachsehen, ob dort jemand brütet",
+   "kräftig mit nassem Holz räuchern",
+   "den Schornstein oben zumauern"
   ],
   "quellen": "Wikipedia „Waldkauz“",
   "erweitert": {
@@ -52,12 +52,12 @@
   "art": "rotmilan",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Ein Rotmilan kann fast **30 Jahre** alt werden. Ein geschützter Horstbaum hilft deshalb über lange Zeit.",
-  "frage": "Wie alt kann ein Rotmilan werden?",
+  "fakt": "Viele Rotmilane sterben an **Strommasten und Leitungen**, an **Straßen und Bahngleisen**. Gefahren, an die früher kaum jemand dachte.",
+  "frage": "Was wird Rotmilanen oft zum Verhängnis?",
   "antworten": [
-   "fast 30 Jahre",
-   "kaum drei Monate",
-   "hundert Jahre und mehr"
+   "Leitungen, Straßen und Bahn",
+   "zu viele reife Äpfel im Herbst",
+   "Frösche im Gartenteich"
   ],
   "quellen": "Wikipedia „Rotmilan“",
   "erweitert": {
