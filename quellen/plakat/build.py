@@ -75,7 +75,7 @@ node(40, 992, 370, 150, 'huehner_eier', f'{pin(3)} Hof', '', 'Hühner: Eier und 
 node(470, 500, 420, 150, 'kraeuterquark', f'{pin(4)} Küche und Kochbuch', 'Stufe 1', '5 Stufen, je 12 Gerichte. <b>10 öffnen die nächste.</b> Übung: schönere Teller.')
 node(470, 668, 420, 140, 'brotzeitbrett', f'{pin(5)} Gaststube', 'Stufe 1', f'3 Gäste je Monat. Gerichte bringen {TA}: 5 bis 20. Wünsche passen zum Monat.')
 node(470, 826, 420, 162, 'hk_teekanne_zu', f'{pin(6)} Kräuterapotheke', 'Stufe 2 + 10 Gerichte', 'Heilkunde in 7 Stufen: Tee, Auskochen, Hausmittel, Essige, Salben, Säfte, Bonbons. 10 öffnen die nächste.')
-node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorratskammer', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
+node(470, 1006, 420, 136, 'sauerkraut_topf', f'{pin(7)} Vorrat', '', 'Lager und Haltbarmachen: trocknen, mahlen, einwecken, Gärtopf, dörren.', 'start')
 
 # Spalte C: Nachbarn
 node(950, 500, 380, 150, 'nb_gaertner', 'Der Gärtner klopft', 'Küche offen', f'Gib ihm, was er braucht: {HS} und Saatgut. Ab 15: guter Nachbar.')
@@ -118,7 +118,7 @@ at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 18
 a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald, 12 (Bienen) auf der Wiese.</div>')
 
 node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst.', 'start')
-node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Marktstand', '', f'Verkaufen und einkaufen. Besserer Ruf = mehr {TA}', 'start')
+node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Markt', '', f'Verkaufen und einkaufen. Besserer Ruf = mehr {TA}', 'start')
 
 # ---------- 7 Stufen ----------
 a('<h2 style="left:40px;top:1162px">Dein Weg: 7 Stufen Naturkunde</h2>')
@@ -172,7 +172,7 @@ panel(1564, 380, 'Selbst essen hilft',
           ('Scharfe Augen', 'mehr Kräuter'), ('Warm ums Herz', 'mehr Funde im Winter'), ('Gestärkt', 'Punkte extra'),
           ('Ruhige Hand', 'leichter angeln'), ('Wegzehrung', '3 Monate Punkte'), ('Heller Kopf', 'Wissen im Quiz')]) + '</table><p class="sm">Immer nur ein Gericht wirkt.</p>')
 panel(1962, 398, 'Ruf, Quiz, Abzeichen',
-      '<p class="sm"><b>Ruf:</b> Waldneuling, Sammelprofi 80, Waldkenner 200, Pilzexperte 400, Meister 700, Waldlegende 1100 Punkte.</p>'
+      '<p class="sm"><b>Ruf:</b> Waldneuling bis Waldlegende, 10 Titel: Punkte (200 bis 15000) und Naturkunde-Stufe.</p>'
       '<p class="sm"><b>Quiz:</b> Wald-Quiz, Verwechslungen, Vogelstimmen. <b>Sicher im Ohr:</b> ab 5 Stimmen Gartenhelfer.</p>'
       '<p class="sm"><b>Abzeichen:</b> Fernglas, Naturschützer, Schmetterlingsfreund. <b>Übersicht:</b> 🏆 oben neben den Talern.</p>')
 

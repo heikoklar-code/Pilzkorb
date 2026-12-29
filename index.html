@@ -2121,7 +2121,7 @@ const raumDot=k=>RAUM_TABS[k].some(x=>tabOk(x)&&htDot(x));
 const raumNav=()=>navHtml(hr,{id:1});
 const raumFit=()=>{const e=$('raumB');if(!e)return;const w=$('hutC').clientWidth,h=$('hutC').clientHeight,m=Math.min(w/844,h/390);e.style.transform=`translate(-50%,-50%) scale(${h&&fastPasst(w/h)?w/844+','+h/390:m})`};
 // Gute Stube: vor dem Fenster dieselbe Jahreszeit wie im Spiel (stube.webp = Winter), von Mai bis September ist der Kamin kalt
-const raumBild=r=>{const j=r==='stube'&&['','','fruehling','fruehling','fruehling-kalt','sommer','sommer','sommer','herbst-kalt','herbst','herbst',''][mon()];return`img/raeume/${r}${j?'-'+j:''}.webp`};
+const raumBild=r=>{const j=r==='stube'&&['','','fruehling','fruehling','fruehling-kalt','sommer','sommer','sommer','herbst-kalt','herbst','herbst',''][mon()];return`img/raeume/${r}${j?'-'+j:''}.webp?v=2`};
 addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC'));
 const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);else if(hr==='gast')htab='gast';
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
@@ -3416,7 +3416,7 @@ const APP=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').m
 const OWN=/github\.io$|wissenshof\.de$/.test(location.hostname);
 if(OWN&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
 // Versionsprüfung: Merkt das Spiel, dass es eine neuere Version gibt, bietet es das Neuladen an.
-const VER='2026-12-28r70';$('verTxt').textContent='Version R'+VER.split('r')[1]+' vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);// R = Nummer des ZIP-Pakets
+const VER='2026-12-29r71';$('verTxt').textContent='Version R'+VER.split('r')[1]+' vom '+VER.slice(8,10)+'.'+VER.slice(5,7)+'.'+VER.slice(0,4);// R = Nummer des ZIP-Pakets
 const verCheck=()=>{if(!OWN)return;fetch('index.html?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const m=t.match(/const VER='([^']+)'/);
   if(!m||m[1]===VER)return;if(!$('start').classList.contains('off'))location.reload();else $('updBar').hidden=false}).catch(()=>{})};
 $('updBar').addEventListener('click',()=>{try{save()}catch(e){}location.reload()});
