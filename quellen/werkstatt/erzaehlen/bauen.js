@@ -6,7 +6,7 @@ for(const g of L){if(g.kap.length!==4||g.q.length!==3)throw g.k+' unvollständig
   for(const q of g.q){if(q.o.length!==3||q.a<0||q.a>2)throw g.k+' Frage';n++;const m=Math.max(...q.o.map(o=>o.length));if(q.o[q.a].length<m)lang++}
   console.log(g.k,g.wer,g.kap.map(c=>c.x.length).join(' '))}
 console.log('Fragen',n,'längste Antwort nicht richtig',lang);
-const neu=['koehler_1','eis_1','sauerkraut_2','hildegard_2','hildegard_3'];
+const neu=[];
 const wer={opa:'Dein Opa',oma:'Deine Oma'},p=t=>t.split(/\n\n+/).map(x=>`<p>${x}</p>`).join('');
 const sort=[...L.filter(g=>g.wer==='opa'),...L.filter(g=>g.wer==='oma')];
 const html=`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neue Geschichten zum Lesen</title>
