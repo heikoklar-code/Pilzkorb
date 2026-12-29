@@ -1,0 +1,338 @@
+[
+ {
+  "art": "samtfussruebling",
+  "stufe": 6,
+  "nr": 3,
+  "alt_frage": "Welche Farbe darf der Sporenabdruck des Samtfußrüblings haben?",
+  "frage": "Wie machst du selbst einen Sporenabdruck?",
+  "antworten": [
+   "den Hut über Nacht auf Papier legen",
+   "den Stiel in ein Glas Wasser stellen",
+   "den ganzen Pilz eine Woche lang in Essig einlegen"
+  ]
+ },
+ {
+  "art": "samtfussruebling",
+  "stufe": 3,
+  "nr": 2,
+  "alt_frage": "Wie ist der Stiel des Samtfußrüblings unten?",
+  "frage": "Wie sieht der Stiel beim Gift-Häubling aus?",
+  "antworten": [
+   "weißlich gefasert",
+   "unten dunkel und samtig",
+   "leuchtend rot mit einem dichten, groben Netz"
+  ]
+ },
+ {
+  "art": "teichmolch",
+  "stufe": 6,
+  "nr": 2,
+  "alt_frage": "Wo überwintern die meisten Teichmolche?",
+  "frage": "Warum räumst du Laubhaufen nicht gedankenlos weg?",
+  "antworten": [
+   "Darin können Molche überwintern.",
+   "Darin legen Molche ihre Eier.",
+   "Darin wächst das Futter für die Molchlarven im Teich."
+  ]
+ },
+ {
+  "art": "erdkroete",
+  "stufe": 5,
+  "nr": 3,
+  "alt_frage": "Dein Hund hat in eine Kröte gebissen. Was tust du?",
+  "frage": "Was gibt der Erdkröte im Garten ein Versteck für den Tag?",
+  "antworten": [
+   "Holz- und Reisighaufen, Laub und Steine",
+   "ein kurz gemähter Rasen",
+   "eine glatt gepflasterte Fläche ohne jede Ritze in der Sonne"
+  ]
+ },
+ {
+  "art": "reh",
+  "stufe": 5,
+  "nr": 2,
+  "alt_frage": "Du findest ein Kitz allein im Gras. Was tust du?",
+  "frage": "Wann rufst du bei einem Rehkitz den Jäger oder die Polizei?",
+  "antworten": [
+   "wenn es verletzt oder krank ist",
+   "immer, wenn es allein liegt",
+   "jedes Mal, wenn es im hohen Gras liegt und dich ansieht"
+  ]
+ },
+ {
+  "art": "pfaffenhuetchen",
+  "stufe": 5,
+  "nr": 1,
+  "alt_frage": "Jemand hat Samen gegessen und fühlt sich noch gut. Was tust du?",
+  "frage": "Welche Beschwerden können die Samen des Pfaffenhütchens auslösen?",
+  "antworten": [
+   "Koliken, Durchfall und Herzrhythmusstörungen",
+   "nur ein leichtes Jucken",
+   "einen Sonnenbrand auf der Haut, sobald man ins Freie geht"
+  ]
+ },
+ {
+  "art": "raukopf",
+  "stufe": 6,
+  "nr": 3,
+  "alt_frage": "Ist ein getrockneter Raukopf ungefährlich?",
+  "frage": "Was ist wegen des Raukopf-Gifts riskant?",
+  "antworten": [
+   "getrocknete Pilzmischungen unbekannter Herkunft",
+   "frische Kräuter vom Markt",
+   "selbst gezogene Champignons aus dem eigenen Keller, gut durchgebraten"
+  ]
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 6,
+  "nr": 2,
+  "alt_frage": "Was machte man aus den Samen der Knoblauchsrauke?",
+  "frage": "Wie sammelst du die Samen der Knoblauchsrauke richtig?",
+  "antworten": [
+   "reife Schoten nehmen und genug stehen lassen",
+   "die ganze Pflanze ausreißen",
+   "alle grünen Schoten schon im Frühling bis auf die letzte abpflücken"
+  ]
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 4,
+  "nr": 1,
+  "alt_frage": "Wie sieht die Knoblauchsrauke im ersten Jahr aus?",
+  "frage": "Was passiert mit der Knoblauchsrauke nach ihrem zweiten Jahr?",
+  "antworten": [
+   "Die Pflanze stirbt ab.",
+   "Sie wird zum Strauch.",
+   "Sie treibt viele Jahre lang aus derselben Wurzel neu aus."
+  ]
+ },
+ {
+  "art": "kreuzotter",
+  "stufe": 4,
+  "nr": 2,
+  "alt_frage": "Ein Biss tut kaum weh. Heißt das, es ist kein Gift in der Wunde?",
+  "frage": "Wie jagt die Kreuzotter?",
+  "antworten": [
+   "Sie lauert, beißt, lässt los und folgt der Beute.",
+   "Sie jagt im Rudel.",
+   "Sie verfolgt ihre Beute in schnellem Lauf über weite Strecken, bis diese ermüdet ist."
+  ]
+ },
+ {
+  "art": "feuersalamander",
+  "stufe": 5,
+  "nr": 1,
+  "alt_frage": "Du siehst im Bach einen Salamander mit Geschwüren. Was tust du?",
+  "frage": "Wie verhältst du dich in einem Wald mit Feuersalamandern?",
+  "antworten": [
+   "auf den Wegen bleiben und nicht in Quellbäche steigen",
+   "durch die Tümpel waten",
+   "jeden Salamander zum Ansehen aufheben und in den nächsten größeren Teich tragen"
+  ]
+ },
+ {
+  "art": "tannenmeise",
+  "stufe": 3,
+  "nr": 2,
+  "alt_frage": "Kleine Meise mit weißem Nackenfleck: Welche ist es?",
+  "frage": "Kann auch die Tannenmeise eine Haube zeigen?",
+  "antworten": [
+   "Ja, höchstens ein kleines Häubchen.",
+   "Nein, ihr Kopf ist kahl.",
+   "Ja, sie trägt eine lange, spitze und gemusterte Haube wie keine andere."
+  ]
+ },
+ {
+  "art": "tagpfauenauge",
+  "stufe": 6,
+  "nr": 2,
+  "alt_frage": "Woher kommt ein Tagpfauenauge im März?",
+  "frage": "Wie alt kann ein Tagpfauenauge werden?",
+  "antworten": [
+   "bis zu 11 Monate",
+   "nur wenige Tage",
+   "ganz genau drei Wochen, egal wann es geschlüpft ist"
+  ]
+ },
+ {
+  "art": "rueckenschwimmer",
+  "stufe": 5,
+  "nr": 2,
+  "alt_frage": "Wie kommt er in deinen neuen Gartenteich?",
+  "frage": "Wann findet er besonders oft neue Teiche?",
+  "antworten": [
+   "im Spätsommer und Herbst",
+   "mitten im Winter",
+   "nur in den ersten warmen Tagen des zeitigen Frühjahrs"
+  ]
+ },
+ {
+  "art": "johannisbeere",
+  "stufe": 6,
+  "nr": 1,
+  "alt_frage": "Stimmt „An Johanni sind Johannisbeeren reif“ für die schwarzen?",
+  "frage": "Woher haben die Johannisbeeren ihren Namen?",
+  "antworten": [
+   "vom Johannistag am 24. Juni",
+   "von einem Gärtner namens Hans",
+   "von einem alten Wort für die schwarze Farbe ihrer Schale"
+  ]
+ },
+ {
+  "art": "zitronenfalter",
+  "stufe": 5,
+  "nr": 3,
+  "alt_frage": "Warum lässt du im Winter Efeu und Brombeeren stehen?",
+  "frage": "Welche Blüten geben ihm im Spätsommer Kraft für den Winter?",
+  "antworten": [
+   "Disteln und Blutweiderich",
+   "Tulpen und Narzissen",
+   "Schneeglöckchen, Märzenbecher und Winterlinge"
+  ]
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 7,
+  "nr": 2,
+  "alt_frage": "Wie kam die Scheinerdbeere nach Mitteleuropa?",
+  "frage": "Was zeigt die Geschichte der Scheinerdbeere in Österreich?",
+  "antworten": [
+   "Ein Gartenflüchtling kann lange unauffällig bleiben.",
+   "Sie ist wieder verschwunden.",
+   "Eine Pflanze aus dem Garten kann sich draußen niemals auf Dauer halten."
+  ]
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 4,
+  "nr": 2,
+  "alt_frage": "Womit erobert die Scheinerdbeere vor allem ihren Standort?",
+  "frage": "Was bremst vermutlich ihre Ausbreitung in neue Gebiete?",
+  "antworten": [
+   "Ihre Samen keimen langsam.",
+   "Sie bildet keine Samen.",
+   "Ihre Ausläufer erfrieren jedes Jahr schon beim ersten leichten Frost."
+  ]
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 3,
+  "nr": 2,
+  "alt_frage": "Was tust du bei kleinen braunen Pilzen, die dem Gift-Häubling ähneln könnten?",
+  "frage": "Welcher ähnliche kleine Pilz ist ebenfalls giftig?",
+  "antworten": [
+   "der Gartenhäubling",
+   "der Samtfußrübling",
+   "der junge, feste Steinpilz aus dem Fichtenwald"
+  ]
+ },
+ {
+  "art": "gifthaeubling",
+  "stufe": 7,
+  "nr": 1,
+  "alt_frage": "Warum wird der Gift-Häubling leicht übersehen?",
+  "frage": "Welche Pilze stecken meist hinter tödlichen Pilzvergiftungen in Deutschland?",
+  "antworten": [
+   "Knollenblätterpilze",
+   "Pfifferlinge",
+   "alte, weiche und madige Steinpilze aus dem Spätherbst"
+  ]
+ },
+ {
+  "art": "regenwurm",
+  "stufe": 4,
+  "nr": 3,
+  "alt_frage": "Woran erkennst du einen geschlechtsreifen Regenwurm?",
+  "frage": "Was entsteht aus dem Gürtel des Regenwurms?",
+  "antworten": [
+   "ein Kokon mit den Jungen",
+   "ein zweiter Kopf",
+   "eine harte Schale, in der der ganze Wurm den Winter verbringt"
+  ]
+ },
+ {
+  "art": "kleinerfuchs",
+  "stufe": 5,
+  "nr": 2,
+  "alt_frage": "Wo überwintert der Kleine Fuchs gern?",
+  "frage": "Was tust du, bevor du im Winter den Schuppen ausräumst?",
+  "antworten": [
+   "nachsehen, ob dort Falter sitzen",
+   "kräftig mit dem Besen klopfen",
+   "alle Fenster abdichten und den Raum ein paar Stunden gut heizen"
+  ]
+ },
+ {
+  "art": "robinie",
+  "stufe": 6,
+  "nr": 3,
+  "alt_frage": "Ist die Robinie auf einem Trockenrasen gut für die Natur?",
+  "frage": "Wer soll Robinien auf einem Trockenrasen entfernen?",
+  "antworten": [
+   "Fachleute",
+   "jeder Spaziergänger",
+   "die Schafe, indem man sie dort ein paar Tage lang weiden lässt"
+  ]
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 5,
+  "nr": 1,
+  "alt_frage": "Worauf schaust du bei einem ganz jungen, verdächtigen Röhrling?",
+  "frage": "Was passiert, wenn du bei einem älteren Gallenröhrling auf die Poren drückst?",
+  "antworten": [
+   "Sie werden kräftiger rosa.",
+   "Sie werden tiefblau.",
+   "Sie werden sofort schneeweiß und fangen an, stark zu schäumen."
+  ]
+ },
+ {
+  "art": "feldhase",
+  "stufe": 7,
+  "nr": 2,
+  "alt_frage": "Was tust du bei auffällig kranken oder toten Hasen?",
+  "frage": "Welche Krankheit bedroht seit 2023 auch die Feldhasen?",
+  "antworten": [
+   "die Myxomatose",
+   "die Salamanderpest",
+   "die Verticillium-Welke, die aus dem Boden kommt"
+  ]
+ },
+ {
+  "art": "bergahorn",
+  "stufe": 3,
+  "nr": 3,
+  "alt_frage": "Welcher Ahorn ist für Pferde gefährlich?",
+  "frage": "Welcher andere Ahorn enthält das Pferdegift ebenfalls?",
+  "antworten": [
+   "der Eschen-Ahorn",
+   "der Feldahorn",
+   "der Spitzahorn mit den spitzen Blattlappen"
+  ]
+ },
+ {
+  "art": "marienkaefer",
+  "stufe": 3,
+  "nr": 2,
+  "alt_frage": "Woran erkennst du den Asiatischen Marienkäfer am sichersten?",
+  "frage": "Wie viele Punkte kann ein roter Asiatischer Marienkäfer haben?",
+  "antworten": [
+   "bis zu 19",
+   "immer genau 7",
+   "höchstens zwei, und zwar je einen auf jeder Seite"
+  ]
+ },
+ {
+  "art": "marienkaefer",
+  "stufe": 6,
+  "nr": 2,
+  "alt_frage": "Warum lohnt es sich, Marienkäfer zu schonen?",
+  "frage": "Woher hat der Marienkäfer seinen Namen?",
+  "antworten": [
+   "von der Gottesmutter Maria",
+   "von seinem Entdecker",
+   "von einem alten Wort für die roten Flügel im Monat März"
+  ]
+ }
+]
