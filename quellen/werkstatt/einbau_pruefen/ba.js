@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const[w,h]of[[760,340],[844,390]]){const p=await b.newPage({viewport:{width:w,height:h}}),er=[];p.on('pageerror',e=>er.push(e.message));p.on('response',r=>{if(r.status()>=400)er.push(r.url())});
+await p.goto('http://127.0.0.1:8766/index.html');await p.waitForTimeout(1500);console.log(w,er);await p.close()}await b.close()})();
