@@ -252,6 +252,6 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Bastelstube heißt jetzt Wollstube (Heikos Wahl, erst Dönz; intern bleibt bastel). Noch in keinem Paket.
 - 29.12.: Stufenbilder Etappe 1 bis 4 (140 Stück, img/motive/nk_*) mit Unterschriften in der Naturkunde eingebaut (NKA/NKT in index.html); Gruppe 5 (g5) fehlt, die Arten sind noch nicht im Spiel. Noch in keinem Paket; beim Paket Anleitung ergänzen.
 - 29.12.: 338 Ersatzfakten gegen Doppelungen eingebaut. Stufenbilder heidelbeere_7, parasol_6, raukopf_6 passen nicht mehr und sind ausgeblendet (NKWEG). Noch in keinem Paket.
-- 29.12.: Erzählungen eingebaut (8 lange, 4 kurze, Knopf „Erzählen“, Sprecher mit Bild und Name, Opa fragt beim Einlagern). 27 Kapitelbilder liegen in img/geschichten; 5 (koehler_1, eis_1, sauerkraut_2, hildegard_2+3) werden neu erzeugt. Beim Paket Anleitung anpassen ("Opa erzählt" heißt „Erzählen“). Noch in keinem Paket.
+- 29.12.: Erzählungen eingebaut (8 lange, 4 kurze, Knopf „Erzählen“, Sprecher mit Bild und Name, Opa fragt beim Einlagern). Alle 32 Kapitelbilder liegen in img/geschichten (die 5 neuen abgenommen und übernommen). Beim Paket Anleitung anpassen ("Opa erzählt" heißt „Erzählen“). Noch in keinem Paket.
 - 29.12.: 74 schwache Ersatzfakten durch nützliche ersetzt (schwach.json). Noch in keinem Paket.
 - 29.12.: 3 neue Stufenbilder (Serie 453) heidelbeere_7, parasol_6, raukopf_6 eingebaut, NKWEG leer. Noch in keinem Paket.
