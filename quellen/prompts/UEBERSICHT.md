@@ -573,3 +573,6 @@ Auftrag batch_6b337c481db08190be2b7a3eb288bf11 (nicht noch einmal bestellen).
 ## Serie 446 (29.12.2026): 35 Insektenbilder zu den Stufen (Waldameise, Honigbiene, Hirschkäfer, Tagpfauenauge, Erdhummel)
 Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
 Auftrag batch_6b33820260c48190b04fba950b14c2a6 (nicht noch einmal bestellen).
+
+## Serie 447 (29.12.2026): 32 Bilder zu den neuen Erzählungen (gs_<k>_<Kapitel>)
+Von Heiko am 29.12. freigegeben, geschätzt rund 15 US-Cent.

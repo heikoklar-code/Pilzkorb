@@ -36,7 +36,8 @@ with open(f'{ziel}/auftrag.jsonl','w',encoding='utf-8') as f:
     for name,vor,motiv in re.findall(r'^\d+\. (\w+)\.png(?: \(Vorlage: (\w+)\))?: (.+)$',text,re.M):
         if nur and name not in nur: continue
         quer=name.startswith(('hof_','wiese_','ws_'))  # Hof, Wiesenkarte, Nahansichten: Querformat mit Hintergrund
-        body=dict(model=MODELL,prompt=f"{stil}\n\nMotiv: {motiv}{extra if name.startswith('knoten') else ''}",size='1536x1024' if quer else '1024x1024',quality='medium' if quer else 'low',background='opaque' if quer else 'transparent',output_format='png')
+        szene=name.startswith('gs_')  # Bilder zu den Erzählungen: Querformat mit Hintergrund, niedrige Qualität
+        body=dict(model=MODELL,prompt=f"{stil}\n\nMotiv: {motiv}{extra if name.startswith('knoten') else ''}",size='1536x1024' if quer or szene else '1024x1024',quality='medium' if quer else 'low',background='opaque' if quer or szene else 'transparent',output_format='png')
         url='/v1/images/edits' if vor else '/v1/images/generations'; ziele.add(url)
         if vor: body['images']=[dict(image_url=vorlage(vor))]
         f.write(json.dumps(dict(custom_id=name,method='POST',url=url,body=body))+'\n')
