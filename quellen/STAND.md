@@ -254,3 +254,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: 338 Ersatzfakten gegen Doppelungen eingebaut. Stufenbilder heidelbeere_7, parasol_6, raukopf_6 passen nicht mehr und sind ausgeblendet (NKWEG). Noch in keinem Paket.
 - 29.12.: Erzählungen eingebaut (8 lange, 4 kurze, Knopf „Erzählen“, Sprecher mit Bild und Name, Opa fragt beim Einlagern). 27 Kapitelbilder liegen in img/geschichten; 5 (koehler_1, eis_1, sauerkraut_2, hildegard_2+3) werden neu erzeugt. Beim Paket Anleitung anpassen ("Opa erzählt" heißt „Erzählen“). Noch in keinem Paket.
 - 29.12.: 74 schwache Ersatzfakten durch nützliche ersetzt (schwach.json). Noch in keinem Paket.
+- 29.12.: 3 neue Stufenbilder (Serie 453) heidelbeere_7, parasol_6, raukopf_6 eingebaut, NKWEG leer. Noch in keinem Paket.
