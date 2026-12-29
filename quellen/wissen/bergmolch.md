@@ -73,11 +73,11 @@ Quellen: NABU „Der Bergmolch“ (Teich ohne Fische); Bundesnaturschutzgesetz �
 2. An Land frisst der Bergmolch **Insekten, Würmer, Asseln und Spinnen**.
    - Frage: Was frisst er an Land?
    - ✔ Insekten, Würmer und Spinnen · ✘ nur Gras und Blätter · ✘ ausschließlich Pilze
-3. Ein Bergmolch kann **über 25 Jahre** alt werden. ⚠ Draußen erreichen das wohl nur wenige.
-   - Frage: Wie alt kann er werden?
-   - ✔ über 25 Jahre · ✘ höchstens ein paar Wochen · ✘ mehrere hundert Jahre
+3. Das alte Kinderspiel „Molche im Glas“ ist verboten: Er und seine **Eier und Larven** dürfen **nicht gefangen** werden.
+   - Frage: Was darfst du mit seinen Larven tun?
+   - ✔ nichts, sie bleiben im Gewässer · ✘ im Glas auf die Fensterbank stellen · ✘ in den nächsten Dorfbrunnen umsetzen
 
-Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt a122; NABU „Der Bergmolch“. ⚠ Händewaschen ist allgemeine Vorsicht bei Amphibien; LWF Bayern „Lurch des Jahres“; LARS e.V. „Lebenserwartung heimischer Amphibien“.
+Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt a122; NABU „Der Bergmolch“. ⚠ Händewaschen ist allgemeine Vorsicht bei Amphibien; LWF Bayern „Lurch des Jahres“; LARS e.V. „Lebenserwartung heimischer Amphibien“; Wikipedia „Bergmolch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der eingeschleppte Hautpilz **Salamanderfresser** (kurz **Bsal**) befällt Molche und Salamander, in Bayern seit 2020 nachgewiesen. Tiere mit **Wunden in der Haut** nicht anfassen, **fotografieren und der Naturschutzbehörde melden**. Stiefel danach reinigen, desinfizieren und trocknen.

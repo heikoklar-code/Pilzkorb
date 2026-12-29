@@ -60,11 +60,11 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Zeiten, Glycerin
 2. ⚠ Beim Faulbaum sind **Beeren, Blätter und frische Rinde giftig**: Erbrechen und Durchfall drohen. Kinder aufklären, bei Verdacht den **Giftnotruf** anrufen.
    - Frage: Ein Kind hat Beeren vom Faulbaum gegessen. Was tust du?
    - ✔ den Giftnotruf anrufen · ✘ abwarten, Beeren sind immer gesund · ✘ zum Erbrechen Salzwasser geben
-3. Den Zitronenfalter triffst du auch **hoch in den Bergen**, je nach Wärme bis etwa **2800 Meter**.
-   - Frage: Wie hoch kann er in den Bergen vorkommen?
-   - ✔ bis etwa 2800 Meter · ✘ höchstens 20 Meter über dem Tal · ✘ über 8000 Meter
+3. Willst du ihn füttern, lass **Wiesen-Flockenblume, Disteln und Klee** blühen und setz **Schlüsselblumen** für das Frühjahr. Dort saugt er Nektar.
+   - Frage: Welche Blüten helfen dem Zitronenfalter?
+   - ✔ Flockenblume, Disteln und Klee · ✘ nur gefüllte Zierrosen ohne Nektar · ✘ Moos und Farn im Schatten
 
-Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit); Wikipedia „Zitronenfalter“.
+Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit); Wikipedia „Zitronenfalter“; naturadb.de „Zitronenfalter“ (Blütenbesuch).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der **Faulbaum**, die Futterpflanze der Raupen, heißt so, weil seine **frische Rinde faulig riecht**. Ein alter Name ist **Pulverholz**: Aus seiner Holzkohle machte man früher **Schwarzpulver**. Wer in alten Büchern über Hecken liest, erkennt den Strauch an diesen Namen. Wofür man seine Rinde früher als Arznei nutzte, erfährst du in der Heilkunde.

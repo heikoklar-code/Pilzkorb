@@ -83,9 +83,9 @@ Quellen: NABU „Vogelporträt Grünspecht“ (Gesang). ⚠ Wetterregeln sind Vo
 1. **Nester und Höhlen** sind geschützt. Bäume mit Höhlen darf man nicht einfach fällen.
    - Frage: Darf man einen Baum mit Spechthöhle einfach fällen?
    - ✔ Nein, die Höhlen sind geschützt. · ✘ Ja, immer im Mai. · ✘ Ja, wenn der Baum alt ist.
-2. Grünspechte werden **sieben bis zehn Jahre** alt. Ein alter Baum mit Höhle kann ihm so lange dienen.
-   - Frage: Wie alt werden Grünspechte?
-   - ✔ sieben bis zehn Jahre · ✘ nur einen Sommer lang · ✘ über hundert Jahre
+2. Sein Rückgang hängt vor allem daran, dass **Wiesen zu Äckern** werden und Gift eingesetzt wird: Dann verschwinden die **Wiesenameisen**. Wer Wiesen erhält, hilft ihm am meisten.
+   - Frage: Was braucht er vor allem?
+   - ✔ Wiesen mit Ameisen ohne Gift · ✘ kurz geschorene Kunstrasen · ✘ große Äcker ohne jedes Kraut
 3. Das Flugloch seiner Höhle ist etwa **5 bis 7,5 cm** weit, der Raum dahinter bis **60 cm** tief. Siehst du ein solches Loch im Obstbaum, lass den Baum **stehen**.
    - Frage: Du siehst ein etwa 6 cm weites Loch im Obstbaum. Was tust du?
    - ✔ den Baum stehen lassen · ✘ das Loch zumauern · ✘ den Baum gleich fällen

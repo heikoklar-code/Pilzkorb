@@ -67,15 +67,15 @@ Quellen: LWF Bayern, LWF Wissen 10 „Eibenfrüchte als Vogelnahrung“ (Drossel
 Quellen: BfR „Giftpflanzen im Garten: Europäische Eibe“; gesund.bund.de „Erste Hilfe bei Vergiftungen“; Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Trocknen und Kochen ändern den Gehalt nicht; verzögerte Zeichen beim Rind); Wikipedia „Europäische Eibe“ (Dosis beim Pferd); Bezirksamt Hamburg-Wandsbek „Giftpflanze des Jahres: Eibe“ (Pferdetode durch Schnittgut).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Schon der Steinzeitmensch **Ötzi** hatte einen **Eibenbogen**, rund 1,80 m lang.
-   - Frage: Welches Holz hatte Ötzis Bogen?
-   - ✔ Eibe · ✘ Pappel · ✘ Tannenholz aus dem Tal
+1. Aus **Eibennadeln** gewinnt man die Vorstufe für **Paclitaxel (Taxol)**, ein Krebsmedikament. Das geht nur im Labor, nie zu Hause: Die Eibe bleibt hochgiftig.
+   - Frage: Wofür dienen Eibennadeln in der Medizin?
+   - ✔ für ein Krebsmedikament aus dem Labor · ✘ für einen Tee gegen Husten · ✘ für eine Salbe zum Selberkochen
 2. Die alten **Bogenbauer** nutzten zwei Holzschichten in einem Stab. Das gelbliche **Splintholz** außen lässt sich gut **dehnen** und kam auf die Vorderseite. Das rotbraune **Kernholz** hält **Druck** aus und zeigte zum Schützen. So hat die Eibe den verleimten Bogen schon von Natur aus eingebaut.
    - Frage: Welche Holzschicht zeigt beim Eibenbogen vom Schützen weg?
    - ✔ der helle, dehnbare Splint · ✘ der dunkle, druckfeste Kern · ✘ die abgeschälte äußere Rinde
-3. Die „**Fortingall-Eibe**“ in Schottland wird auf **3000 bis 5000 Jahre** geschätzt. Sie gilt als ältester Baum Europas.
-   - Frage: Wie alt schätzt man die Fortingall-Eibe?
-   - ✔ 3000 bis 5000 Jahre · ✘ höchstens 50 Jahre · ✘ eine Milliarde Jahre
+3. Schon die **Kelten** vergifteten Pfeilspitzen mit einem Sud aus Eibennadeln. Wie gefährlich die Eibe ist, weiß man also seit Jahrtausenden.
+   - Frage: Wofür nutzten die Kelten Eibensud?
+   - ✔ um Pfeilspitzen zu vergiften · ✘ um Brot zu backen · ✘ um Kinder gesund zu machen
 
 Quellen: Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich); Universität Göttingen, „Wie es unter der Rinde aussieht: Eibe“ (Splint zugbelastbar, Kern druckbelastbar, Bogenbau); hausjournal.net „Eigenschaften von Eibenholz“ (Holz giftig, kein Lebensmittelkontakt, Maske); BfR „Giftpflanzen im Garten: Europäische Eibe“.
 

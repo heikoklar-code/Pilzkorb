@@ -70,9 +70,9 @@ Quellen: SDW, Faltblatt „Die Douglasie“ (Kern, Splint, Erdkontakt); Fachblat
 1. Alte Namen wie **„Douglastanne“** führen in die Irre. Die Douglasie ist **weder Tanne noch Fichte**. Wer sie für eine Tanne hält, sucht vergeblich nach **aufrechten** Zapfen.
    - Frage: Ist die „Douglastanne“ eine Tanne?
    - ✔ Nein, sie ist eine eigene Gattung. · ✘ Ja, sie ist die größte Tanne. · ✘ Ja, sie hat aufrechte Tannenzapfen.
-2. Deutschlands höchster Baum ist die Douglasie **„Waldtraut“** bei Freiburg mit etwa **67 Metern**.
-   - Frage: Wie hoch ist „Waldtraut“ etwa?
-   - ✔ etwa 67 Meter · ✘ nur 3 Meter · ✘ über 700 Meter
+2. Ihr Holz gilt als besonders gut für **Dachstühle**; große Stämme dienten auch als **Schiffsmasten**.
+   - Frage: Wofür gilt ihr Holz als besonders gut?
+   - ✔ für Dachstühle · ✘ für essbare Rinde · ✘ für feine Seidenfäden
 3. Prüfen: **„Eine fremde Baumart pflanzt man einfach wie jede andere.“** Beim Pflanzen rächt sich Pfusch: **Umgebogene oder verdrehte Wurzeln** wachsen sich nicht aus. Die Bäume vertrocknen oder kippen später leichter.
    - Frage: Was passiert mit krumm eingepflanzten Douglasienwurzeln?
    - ✔ Der Schaden bleibt und schwächt den Baum. · ✘ Sie richten sich nach einem Regen gerade. · ✘ Sie fallen ab und wachsen neu und gerade.

@@ -73,9 +73,9 @@ Quellen: NABU, Bauanleitung Waldkauzkasten; Bundschuh 16 (2013), Beobachtungen z
 2. Erklärt wird der Glaube so: Bei **Nachtwachen** an Krankenbetten brannte Licht. Es lockte Nachtfalter an und damit auch den Kauz ans Fenster.
    - Frage: Warum saß der Kauz oft am Fenster von Kranken?
    - ✔ das Licht lockte Beute an das Haus · ✘ er spürte den nahen Tod · ✘ er suchte im Haus nach Wärme
-3. Der Waldkauz kann alt werden: Ein beringter Vogel wurde über **18 Jahre** alt. Ein Kauz kann dir also jahrelang treu vor dem Fenster rufen.
-   - Frage: Wie alt wurde ein beringter Kauz draußen?
-   - ✔ über 18 Jahre · ✘ knapp zwei Wochen · ✘ mehr als 500 Jahre
+3. Er brütet auch in **Scheunen** und in den **Schornsteinen** alter Häuser. Bevor ein lange kalter Kamin angeheizt wird, gehört **nachgesehen**.
+   - Frage: Was macht man vor dem Anheizen eines alten Kamins?
+   - ✔ nachsehen, ob dort jemand brütet · ✘ kräftig mit nassem Holz räuchern · ✘ den Schornstein oben zumauern
 
 Quellen: planet-wissen, „Der Waldkauz“; ANL Bayern, „Tiere live: Tierspuren“ (Gewölle); Wikipedia „Waldkauz“.
 

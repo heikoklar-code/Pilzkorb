@@ -31,14 +31,14 @@ Quellen: LWF Bayern, LWF Wissen 77, Aas „Der Feldahorn“ (Vorkommen in krautr
 1. Der **Bergahorn** hat **viel größere** Blätter mit **gesägtem Rand** und **keinen Milchsaft**. Der Feldahorn hat **kleine** Blätter mit **runden, glatten** Lappen und Milchsaft im Stiel. Die Flügel stehen beim Bergahorn **spitzwinklig**, beim Feldahorn fast **waagerecht**.
    - Frage: Wie unterscheidest du Feldahorn und Bergahorn am Blatt?
    - ✔ Feldahorn: klein mit runden Lappen, Bergahorn: groß mit gesägtem Rand · ✘ Feldahorn: gefiedert, Bergahorn: nadelförmig · ✘ Beide Blätter sind völlig gleich.
-2. Der Feldahorn wird **150 bis über 300 Jahre** alt.
-   - Frage: Wie alt kann der Feldahorn werden?
-   - ✔ über 300 Jahre · ✘ nur ein Jahr · ✘ mehr als 5000 Jahre
+2. Im Winter helfen die **Knospen**: Beim Feldahorn sind sie nur **2 bis 4 mm** klein, deutlich kleiner als bei Berg- und Spitzahorn.
+   - Frage: Wie sind die Winterknospen des Feldahorns?
+   - ✔ viel kleiner als bei den anderen Ahornen · ✘ so groß wie eine Walnuss · ✘ er bildet im Winter gar keine
 3. Für **Pferdehalter** ist die Unterscheidung wichtig: Das gefährliche Gift **Hypoglycin A** steckt im **Bergahorn**. Im **Feldahorn** fand man es **nicht**. Wer unsicher ist, welcher Ahorn an der Weide steht, lässt ihn von Fachleuten bestimmen.
    - Frage: Welcher Ahorn an der Pferdeweide ist der gefährliche?
    - ✔ der Bergahorn · ✘ der Feldahorn · ✘ alle Ahorne gleich stark
 
-Quellen: vorhandene Datei `bergahorn.md` (Spitzahorn mit spitzen Zähnen und Milchsaft, Bergahorn ohne Milchsaft; Winkel der Fruchtflügel; Hypoglycin A im Berg- und Eschen-Ahorn, nicht im Spitz- und Feldahorn); LWF Wissen 77, Aas (Milchsaft bei Feld- und Spitzahorn wegen naher Verwandtschaft; Korkleisten nur beim Feldahorn); Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“; Wikipedia „Feldahorn“.
+Quellen: vorhandene Datei `bergahorn.md` (Spitzahorn mit spitzen Zähnen und Milchsaft, Bergahorn ohne Milchsaft; Winkel der Fruchtflügel; Hypoglycin A im Berg- und Eschen-Ahorn, nicht im Spitz- und Feldahorn); LWF Wissen 77, Aas (Milchsaft bei Feld- und Spitzahorn wegen naher Verwandtschaft; Korkleisten nur beim Feldahorn); Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“; Wikipedia „Feldahorn“; Wikipedia „Feld-Ahorn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Feldahorn verträgt **Hitze und Trockenheit** besser als viele andere Bäume. Er wächst sogar in heißen **Innenstädten**. Darum gilt er als Baum, der mit dem **Klimawandel** gut zurechtkommen kann.

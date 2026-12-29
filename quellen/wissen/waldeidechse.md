@@ -80,9 +80,9 @@ Quellen: waldwissen.net „Die Waldeidechse“ (Temperatur, Holz, trächtige Wei
 Quellen: Fachstudie zur Frosttoleranz der Waldeidechse (Lacerta vivipara), doi 10.1007/s003600100228; NABU „Die Waldeidechse im Porträt“ (Schwanz, Tauchen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sie dringt **weiter nach Norden** vor als jedes andere Reptil, bis zum **70. Breitengrad** in Norwegen.
-   - Frage: Wie weit nach Norden kommt die Waldeidechse?
-   - ✔ weiter als jedes andere Reptil · ✘ nur bis zum Mittelmeer · ✘ sie lebt ausschließlich in tropischen Regenwäldern
+1. **Gift gegen Insekten** nimmt ihr die Beute und schadet den Beständen. Am Waldrand und im Garten daneben lässt du es darum weg.
+   - Frage: Warum verzichtest du dort auf Insektengift?
+   - ✔ es nimmt ihr die Beute · ✘ es färbt ihre Schuppen blau · ✘ es lässt die Sonne schwächer scheinen
 2. Junge Waldeidechsen sind nur **3 bis 4 cm** lang und **dunkel bronzefarben**. Sie werden leicht für etwas anderes gehalten. Wer sie im Spätsommer sieht, hat den **Beweis für Nachwuchs**: diesen Fund unbedingt melden.
    - Frage: Wie sehen neugeborene Waldeidechsen aus?
    - ✔ winzig und dunkel bronzefarben · ✘ leuchtend grün und handlang · ✘ weiß mit roten Augen

@@ -67,9 +67,9 @@ Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Larvenzeit, m
 Quellen: Sächsisches Landesamt „Nützlinge: Schwebfliegen“ (Eier 1 mm, weiß, nahe Blattlauskolonien; Überwinterung als Weibchen in Ritzen, Hecken, Rinde oder als Larve oder Puppe im Laub); LfL Merkblatt „Schwebfliegen“ (Blüten, Verzicht auf Pflanzenschutzmittel); Wikipedia „Hainschwebfliege“ (Doldenblüten)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ihre Flügel schlagen **bis zu 300 Mal in der Sekunde**, so bleibt sie in der Luft stehen.
-   - Frage: Wie oft schlagen ihre Flügel pro Sekunde?
-   - ✔ bis zu 300 Mal · ✘ etwa dreimal in der Minute · ✘ gar nicht, sie gleitet nur
+1. Gehen die Läuse aus, fressen die Larven der Hainschwebfliege auch **Larven von Blattwespen**. Sie helfen dir also nicht nur gegen Läuse.
+   - Frage: Was fressen die Larven, wenn die Läuse fehlen?
+   - ✔ Larven von Blattwespen · ✘ die Wurzeln vom Gemüse · ✘ reife Erdbeeren im Beet
 2. Manche Larven leben im Wasser oder in feuchtem Schlamm und atmen durch ein **ausziehbares Rohr**: die **Rattenschwanzlarve**. Kein Grund, sie zu töten.
    - Frage: Womit atmet die Rattenschwanzlarve?
    - ✔ durch ein ausziehbares Atemrohr · ✘ mit zwei großen Lungen wie wir · ✘ durch ihre Fühler

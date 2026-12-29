@@ -70,9 +70,9 @@ Quellen: Naturschutzbund NABU „Rattengift, tödlicher Leckerbissen“; Deutsch
 1. Früher galt: **Greifvögel sind Räuber und gehören weg**. Das war ein **Fehler**. Noch heute sterben Rotmilane durch Gift.
    - Frage: Was stimmt über die alte Meinung „Greifvögel gehören weg“?
    - ✔ Sie war falsch, Greifvögel sind geschützt. · ✘ Sie gilt heute noch auf dem Land. · ✘ Sie stimmt nur für den Rotmilan.
-2. Ein Rotmilan kann fast **30 Jahre** alt werden. Ein geschützter Horstbaum hilft deshalb über lange Zeit.
-   - Frage: Wie alt kann ein Rotmilan werden?
-   - ✔ fast 30 Jahre · ✘ kaum drei Monate · ✘ hundert Jahre und mehr
+2. Viele Rotmilane sterben an **Strommasten und Leitungen**, an **Straßen und Bahngleisen**. Gefahren, an die früher kaum jemand dachte.
+   - Frage: Was wird Rotmilanen oft zum Verhängnis?
+   - ✔ Leitungen, Straßen und Bahn · ✘ zu viele reife Äpfel im Herbst · ✘ Frösche im Gartenteich
 3. Alte Regel: **„Kreist ein Milan, holt die Küken rein.“** Meist frisst er zwar Mäuse und Aas, doch Küken im Freien schützt man sicher mit einem **Netz über dem Auslauf**. ⚠
    - Frage: Wie schützt du Küken vor Greifvögeln?
    - ✔ mit einem Netz über dem Auslauf · ✘ mit Gift neben dem Stall · ✘ mit Steinwürfen nach dem Vogel

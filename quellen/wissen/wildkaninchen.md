@@ -31,9 +31,9 @@ Quellen: Wikipedia „Wildkaninchen“ (Baue in sandigem Boden, Dämmerungsaktiv
 1. Der **Feldhase** ist größer, hat **viel längere Ohren mit schwarzen Spitzen** und lange Hinterbeine. Er lebt **allein** und gräbt **keinen Bau**.
    - Frage: Wie unterscheidest du Hase und Kaninchen?
    - ✔ Der Hase hat längere Ohren mit schwarzen Spitzen. · ✘ Der Hase ist kleiner und lebt im Bau. · ✘ Das Kaninchen hat die längeren Ohren.
-2. Wildkaninchen werden **höchstens neun Jahre** alt. Die meisten sterben lange vorher.
-   - Frage: Wie alt wird ein Wildkaninchen höchstens?
-   - ✔ neun Jahre · ✘ genau einen Sommer · ✘ mehr als fünfzig Jahre
+2. Die Zucht der **Hauskaninchen** begann wohl in **französischen Klöstern**, im ersten Jahrtausend. Ihre wilden Vorfahren sind die Kaninchen.
+   - Frage: Wo begann wohl die Kaninchenzucht?
+   - ✔ in französischen Klöstern · ✘ auf den Schiffen der Wikinger · ✘ in den Bergwerken Englands
 3. Beide lässt man **liegen**. Ein einsames Jungtier ist meist **nicht verlassen**.
    - Frage: Was tust du mit einem gefundenen Junghasen?
    - ✔ liegen lassen und Abstand halten · ✘ mitnehmen und mit Milch füttern · ✘ im Wald an anderer Stelle aussetzen

@@ -73,9 +73,9 @@ Quellen: Tierschutz-Schlachtverordnung § 12 und Anlage 1; Wissenschaftlicher Di
 2. „**Mehr eingesetzte Fische, mehr Fang**“ ist zu einfach gedacht. Fische **fremder Herkunft** passen oft schlechter zum Bach und können den angepassten heimischen Stamm schwächen. Zuerst braucht es Kies, Verstecke und freie Wege.
    - Frage: Warum kann Besatz mit fremden Forellen schaden?
    - ✔ Sie können den angepassten heimischen Stamm schwächen. · ✘ Sie werden nie groß und bleiben für immer Jungfische. · ✘ Sie vertreiben alle Insekten aus dem ganzen Bach.
-3. Eine Bachforelle kann bis **18 Jahre** alt werden. Ein großer alter Fisch ist also schnell weg und lange nicht ersetzt.
-   - Frage: Wie alt kann sie werden?
-   - ✔ bis etwa 18 Jahre · ✘ nur einen Sommer · ✘ über 500 Jahre
+3. An den meisten Gewässern sind **Naturköder** verpönt: Der Fisch schluckt sie tief und lässt sich kaum **heil zurücksetzen**.
+   - Frage: Warum sind Naturköder oft verpönt?
+   - ✔ der Fisch schluckt sie oft zu tief · ✘ sie färben das Wasser dunkel · ✘ Forellen fressen nur Brot
 
 Quellen: Knorr und Küchengötter, Rezepte „Forelle blau“; Hessisches Umweltministerium, Faltblatt zur Atlantischen Forelle; Tierschutz-Schlachtverordnung § 12; Wikipedia „Bachforelle“.
 

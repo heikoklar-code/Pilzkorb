@@ -73,9 +73,9 @@ Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026: kein Erbr
 2. Früher galt er als **tödlich**, weil Versuche an Mäusen so aussahen. Beim Menschen wurde das **nicht bestätigt**: Er macht eine heftige Magen-Darm-Vergiftung. Ernst nehmen muss man sie trotzdem, besonders bei Kindern und alten Menschen.
    - Frage: Wie ernst ist eine Schwefelkopf-Vergiftung?
    - ✔ Sie ist heftig und gehört zum Arzt. · ✘ Sie ist völlig harmlos und braucht nichts. · ✘ Sie ist immer tödlich, da hilft kein Arzt.
-3. Forscher fanden in einem Auszug aus dem Pilz einen Stoff, der im Labor die **Blutgerinnung hemmte**. Eine Anwendung gibt es daraus nicht, giftig bleibt er.
-   - Frage: Was hemmte der Auszug im Labor?
-   - ✔ die Blutgerinnung · ✘ das Wachstum der Fingernägel · ✘ den Schlaf von Mäusen am Tag
+3. Merke dir den Unterschied zum essbaren **Stockschwämmchen**: Das hat einen **Ring** und einen **schuppigen Stiel** und keine grünen Töne. Im Zweifel stehen lassen.
+   - Frage: Was hat das Stockschwämmchen am Stiel?
+   - ✔ Ring und Schuppen · ✘ eine knollige weiße Scheide · ✘ nur grüne Flecken ohne Ring
 
 Quellen: BfR „Risiko Pilze“ (Name „Bitterer Schwefelkopf“, Büschel auf morschem Holz); Wikipedia „Grünblättriger Schwefelkopf“ (frühere Annahme tödlich aus Mäuseversuchen, beim Menschen nicht nachgewiesen); quellen/wissen/knollenblaetterpilz.md (mild im Geschmack).
 

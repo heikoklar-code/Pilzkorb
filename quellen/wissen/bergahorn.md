@@ -34,11 +34,11 @@ Quellen: LWF Wissen 62 „Bergahorn: Mischwald-Baumart“ (kühl-feuchte Berggeb
 2. Auch die **Flügelfrüchte** verraten die Art: Beim Bergahorn stehen die Flügel **spitzwinklig** zueinander, beim Spitzahorn **stumpfwinklig** und beim **Feldahorn** fast **waagerecht**.
    - Frage: Wie stehen die Flügel beim Feldahorn?
    - ✔ fast waagerecht zueinander · ✘ eng nebeneinander wie eine Pinzette · ✘ es gibt keine Flügel
-3. Ein Bergahorn wird groß: meist **bis 30, selten 35 Meter** hoch.
-   - Frage: Wie hoch wird ein Bergahorn meist?
-   - ✔ bis etwa 30 Meter · ✘ höchstens 2 Meter · ✘ über 100 Meter
+3. Der **Feldahorn** hat viel kleinere Blätter mit **stumpfen, runden Lappen**, und seine Zweige haben manchmal **Korkleisten**.
+   - Frage: Woran erkennst du den Feldahorn?
+   - ✔ kleine Blätter mit runden Lappen · ✘ riesige Blätter mit spitzen Zähnen · ✘ nadelförmige Blätter in Büscheln
    
-Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A); Wikipedia „Berg-Ahorn“.
+Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A); Wikipedia „Berg-Ahorn“; Wikipedia „Feld-Ahorn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Seit 2018 bricht an Ahornen häufiger die **Rußrindenkrankheit** aus. Der Pilz **Cryptostroma corticale** kann lange unbemerkt im Holz eines gesund wirkenden Baums stecken. Erst **Hitze und Trockenheit** lassen ihn losschlagen.

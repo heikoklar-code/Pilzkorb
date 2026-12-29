@@ -57,9 +57,9 @@ Quellen: LfU Bayern, Merkblatt „Signalkrebs“ und Pressemitteilung 32/2025; H
 1. Wer von einem Gewässer zum nächsten geht, **reinigt** Stiefel, Wathose, Kescher und Boot und lässt alles **vollständig trocknen**, mindestens 24 bis 48 Stunden, oder **desinfiziert** es. Filzsohlen trocknen sehr schlecht und sind darum ungünstig. ⚠ Die genauen Empfehlungen sind je nach Land etwas verschieden.
    - Frage: Was tust du mit Stiefeln und Kescher, bevor du an ein anderes Gewässer gehst?
    - ✔ reinigen und vollständig trocknen lassen oder desinfizieren · ✘ nur kurz abschütteln · ✘ nass im Auto liegen lassen
-2. Ein Edelkrebs wird **15 bis 20 Jahre** alt. Jeder große Krebs ist also ein alter Bewohner.
-   - Frage: Wie alt wird ein Edelkrebs?
-   - ✔ 15 bis 20 Jahre · ✘ nur drei Wochen · ✘ mehr als 300 Jahre
+2. Edelkrebse reagieren empfindlich auf **Chemie, besonders Insektengifte**. Spritzmittel und ihre Reste gehören nie in die Nähe des Wassers.
+   - Frage: Worauf reagiert der Edelkrebs besonders empfindlich?
+   - ✔ auf Insektengifte · ✘ auf Falllaub im Wasser · ✘ auf große Steine am Ufer
 3. Signalkrebs und Kamberkrebs stehen auf der **EU-Liste invasiver Arten**. Man darf sie **nicht aussetzen**, nicht halten und nicht lebend weitergeben. ⚠ Was mit einem gefangenen Signalkrebs geschehen soll, regeln Land und Erlaubnisschein. Oft soll er entnommen werden.
    - Frage: Was ist mit lebenden Signalkrebsen verboten?
    - ✔ sie auszusetzen oder lebend weiterzugeben · ✘ sie zu fotografieren · ✘ sie einer Fachstelle mit genauem Fundort zu melden
@@ -83,9 +83,9 @@ Quellen: LfU Bayern, Merkblatt „Signalkrebs“; Bundesamt für Lebensmittelsic
 1. **Krebssperren**, glatte Stufen, die Krebse nicht erklettern können, halten den **Signalkrebs** von den letzten Edelkrebsen weiter oben fern. Man muss abwägen, denn Fische brauchen eigentlich **durchgängige** Bäche.
    - Frage: Wozu dient eine Krebssperre im Bach?
    - ✔ Sie hält den Signalkrebs von den Edelkrebsen fern. · ✘ Sie sammelt die Edelkrebse für den Fang ein. · ✘ Sie staut Wasser, damit die Krebse wärmer leben.
-2. Im ersten Jahr **häutet** er sich **7 bis 10 Mal**, später viel seltener. So wächst er.
-   - Frage: Wie oft häutet er sich im ersten Jahr?
-   - ✔ 7 bis 10 Mal · ✘ nie im ganzen Leben · ✘ über 500 Mal
+2. Früher galten die **„Krebssteine“** aus dem Krebs und die Asche gerösteter Krebse als **Arznei**. Heute weiß man das zu erzählen, nachmachen muss man es nicht.
+   - Frage: Was waren die „Krebssteine“ früher?
+   - ✔ eine Arznei aus dem Krebs · ✘ Steine zum Beschweren der Reusen · ✘ Grenzsteine an Fischteichen
 3. Eine **Wiederansiedlung** geht nur mit **Genehmigung**, mit **gesunden** Tieren und in Gewässern **ohne amerikanische Krebse**. Außerdem braucht es genug Wärme: Erreicht das Wasser im Sommer nicht **zwei bis drei Monate etwa 16 Grad**, vermehren sich die Edelkrebse schlecht.
    - Frage: Was braucht ein Gewässer, damit sich angesiedelte Edelkrebse vermehren?
    - ✔ keine amerikanischen Krebse und genug Sommerwärme · ✘ eiskaltes Wasser und viele große Raubfische · ✘ möglichst viele Signalkrebse als Gesellschaft

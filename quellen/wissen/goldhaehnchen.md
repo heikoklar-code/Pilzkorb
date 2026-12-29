@@ -70,9 +70,9 @@ Quellen: BirdLife Österreich „Wintergoldhähnchen“; LBV „Wintergoldhähnc
 1. „So ein Winzling kann **nicht weit fliegen**“ ist ein **Irrtum**. Viele Wintergoldhähnchen aus **Skandinavien** überqueren auf dem Weg nach Süden die **Nordsee**.
    - Frage: Was schaffen viele Goldhähnchen aus Skandinavien?
    - ✔ Sie überqueren die Nordsee. · ✘ Sie fliegen nie weiter als einen Kilometer. · ✘ Sie wandern zu Fuß nach Süden.
-2. Draußen werden Wintergoldhähnchen nur bis etwa **4 Jahre** alt. Nadelholz im Winter ist darum für sie jeden Tag entscheidend.
-   - Frage: Wie alt kann es werden?
-   - ✔ etwa 4 Jahre · ✘ über 40 Jahre · ✘ nur wenige Stunden
+2. Bei der Futtersuche hängt es gern **unter den Ästen** und **zuckt mit einem Flügel**. An diesem Zucken erkennst du es, auch wenn du die Kopffarbe nicht siehst.
+   - Frage: Was fällt bei seiner Futtersuche auf?
+   - ✔ es zuckt mit einem Flügel · ✘ es klopft laut wie ein Specht · ✘ es wühlt mit den Füßen im Schnee
 3. „Am Scheitel sieht man sofort, ob es ein **Männchen** ist“ stimmt **nicht**. Das **Orange** des Männchens ist oft **verdeckt**. Jungvögel haben noch **gar keinen** gelben Scheitel.
    - Frage: Warum ist das Geschlecht draußen oft nicht sicher zu erkennen?
    - ✔ Das Orange des Männchens ist oft verdeckt. · ✘ Beide Geschlechter sind immer ohne Scheitel. · ✘ Männchen sind doppelt so groß und darum unsichtbar.
@@ -83,9 +83,9 @@ Quellen: LBV „Wintergoldhähnchen“; Wikipedia „Wintergoldhähnchen“
 1. Seine Füße sind für Nadelzweige gebaut: **dicke Schwielen** an den Sohlen und eine **lange, gebogene Hinterkralle**. Beim Sommergoldhähnchen sind die Schwielen **schwächer**.
    - Frage: Was hilft dem Wintergoldhähnchen, sich im Nadelzweig zu halten?
    - ✔ dicke Sohlenschwielen und eine lange Hinterkralle · ✘ Schwimmhäute zwischen den Zehen · ✘ Saugnäpfe an den Flügeln
-2. In Deutschland brüten etwa **eine Million Paare** Wintergoldhähnchen. Wer Fichten erhält, erhält ihnen den Lebensraum.
-   - Frage: Wie viele Paare brüten bei uns etwa?
-   - ✔ etwa eine Million · ✘ nur zehn Paare · ✘ mehr als eine Milliarde
+2. Wo der Wald stark geschädigt ist und die **Äste dünn** benadelt sind, geht es zurück: Ihm fehlen dann Schutz und Futter. Dichte, gesunde Nadelbäume helfen ihm.
+   - Frage: Was fehlt ihm in geschädigten Wäldern?
+   - ✔ Schutz und Futter in den Ästen · ✘ sandige Stellen zum Baden · ✘ hohle Stämme voller Honig
 3. Oft gibt es eine **Schachtelbrut**: Das Weibchen legt schon die **zweiten Eier**, während die ersten Jungen noch nicht flügge sind. Die ersten versorgt dann vor allem das **Männchen**.
    - Frage: Was bedeutet Schachtelbrut beim Goldhähnchen?
    - ✔ Die zweite Brut beginnt, bevor die erste flügge ist. · ✘ Die Eier liegen in einer Schachtel aus Rinde. · ✘ Zwei Arten brüten gemeinsam in einem Nest.

@@ -67,9 +67,9 @@ Quellen: Offene Naturführer „Waldmistkäfer“; NABU Schwieberdingen-Hemminge
 Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmingen; Beiträge zur Naturkunde Niedersachsens 54 (Beobachtung von 1999).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein verwandter **Pillendreher** rollt Dung zu **Kugeln**; die alten Ägypter verehrten ihn als Skarabäus.
-   - Frage: Was tut ein Pillendreher mit Dung?
-   - ✔ er rollt ihn zu Kugeln · ✘ er baut daraus Nester in Bäumen · ✘ er trägt ihn in Seen
+1. Er lebt nicht nur von Kot: Manchmal leckt er auch **Baumsäfte**. Sitzt er an einem verletzten Stamm, ist das kein Zufall.
+   - Frage: Was leckt er manchmal am Stamm?
+   - ✔ Baumsäfte · ✘ trockene Rindenstücke · ✘ alte Vogelfedern
 2. Der Mistkäfer kann **zirpen**. Hält man ihn behutsam in der Hand nahe ans **Ohr**, hört man seinen Protest. Er erzeugt ihn durch **Reiben** von Körperteilen. Danach setzt man ihn zurück.
    - Frage: Wie macht der Mistkäfer seine Zirptöne?
    - ✔ durch Reiben von Körperteilen · ✘ durch Pfeifen mit dem Mundwerkzeug · ✘ durch Schlagen auf den Boden
@@ -77,7 +77,7 @@ Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmin
    - Frage: Was klärt man vor einer Wurmkur?
    - ✔ mit einer Kotprobe, welche Tiere sie brauchen · ✘ mit dem Kalender, welcher Mond gerade ist · ✘ mit einer Waage, wie schwer der Mist ist
 
-Quellen: Offene Naturführer „Waldmistkäfer“; Kanton Zug, Merkblatt „Dungfauna“; Wikipedia „Skarabäus“.
+Quellen: Offene Naturführer „Waldmistkäfer“; Kanton Zug, Merkblatt „Dungfauna“; Wikipedia „Skarabäus“; Wikipedia „Waldmistkäfer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine große deutsche Studie zeigt: Der Waldmistkäfer stellt oft **über neun Zehntel** der Mistkäfer-Masse im Wald. Wo man die Käfer vom Kot fernhielt, ging der Abbau in kühleren Gegenden um **77 bis 91 Prozent** zurück.

@@ -67,9 +67,9 @@ Quellen: waldwissen.net „Zitterpappel: Verbreitung und Vorkommen“; LWF Bayer
 Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine Zitterpappel wird im Schnitt nur etwa **100 Jahre** alt und ist schon mit 60 ausgewachsen.
-   - Frage: Wann ist die Aspe etwa ausgewachsen?
-   - ✔ mit 60 Jahren · ✘ erst mit 500 Jahren · ✘ schon nach einer Woche
+1. Die Espe enthält **Salicylsäure-Verbindungen**. Rinde, Blätter und Triebspitzen sollen darum **Schmerz und Fieber** lindern. Darauf verlassen sollte man sich nicht.
+   - Frage: Welchen Stoffen verdankt die Espe diesen Ruf?
+   - ✔ Salicylsäure-Verbindungen · ✘ viel Zucker im Holz · ✘ dem gelben Farbstoff im Herbst
 2. Treibt die Wurzelbrut in **Wiesen oder Felder**, hilft ein alter, einfacher Weg: **regelmäßig mähen**.
    - Frage: Wie hältst du Wurzeltriebe der Zitterpappel von einer Wiese fern?
    - ✔ durch regelmäßiges Mähen · ✘ durch Gießen im Sommer · ✘ durch Mulchen mit Pappellaub
@@ -77,7 +77,7 @@ Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“;
    - Frage: Wozu kann man Zitterpappeln auf einer Kahlfläche nutzen?
    - ✔ als Schutzschirm für junge Buchen und Tannen · ✘ als Dauerzaun gegen Wildschweine · ✘ als Ersatz für Obstbäume
 
-Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription); Wikipedia „Zitterpappel“.
+Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription); Wikipedia „Zitterpappel“; Wikipedia „Espe“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im weichen Holz entstehen leicht **Specht- und Faulhöhlen**. Darin wohnen später **Siebenschläfer, Haselmaus** und Baummarder. Alte Aspen mit Höhlen lässt man stehen.

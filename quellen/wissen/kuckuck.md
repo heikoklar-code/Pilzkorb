@@ -67,12 +67,12 @@ Quellen: Naturschutzbund NABU „Vogel des Jahres 2008: Kuckuck“ (Rausschmiss,
 Quellen: Umweltbundesamt „Eichenprozessionsspinner“; Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Hausrotschwanz, Rotkehlchen, frühere Brut); NABU „Kuckuck: Artenschutz“; quellen/wissen/eiche.md.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Ein Weibchen legt im Durchschnitt **9 Eier**, höchstens bis 25, und zwar **einzeln** in fremde Nester.
-   - Frage: Wie viele Eier legt ein Weibchen im Schnitt?
-   - ✔ etwa neun · ✘ genau eins im ganzen Leben · ✘ über fünfhundert
-2. In Deutschland brüten nur noch etwa **42.000 bis 69.000** Paare. Höre genau hin und merk dir, wo du ihn noch rufen hörst.
-   - Frage: Wie viele Paare brüten etwa noch bei uns?
-   - ✔ 42.000 bis 69.000 · ✘ über zwanzig Millionen · ✘ kein einziges mehr
+1. Alter Brauch: Wer den **ersten Kuckuck** des Jahres hört, greift in die Tasche. Mit dem Geld, das man dann dabeihat, soll das Jahr gut werden.
+   - Frage: Was tat man beim ersten Kuckucksruf?
+   - ✔ in die Tasche greifen · ✘ dreimal um das Haus laufen · ✘ alle Fenster fest zumachen
+2. Alter Glaube: Die **Zahl der Rufe** verrate, wie viele Jahre man noch lebt. Das ist Aberglaube: Der Ruf gilt anderen Kuckucken.
+   - Frage: Was verrät die Zahl der Rufe wirklich?
+   - ✔ nichts über dein Lebensalter · ✘ wie alt der Kuckuck ist · ✘ wie viele Eier im Nest liegen
 3. Am Ohr erkennst du mehr als „Ku-kuck“: Ruft das Männchen **lauter und schneller**, ist oft ein **Weibchen in der Nähe**. Bei der Verfolgung hörst du auch ein **heiseres „hach hachhach“**.
    - Frage: Der Kuckuck ruft plötzlich schneller und heiser. Was ist wohl los?
    - ✔ Ein Weibchen ist in der Nähe. · ✘ Er kündigt Regen für morgen an. · ✘ Er ist verletzt und ruft um Hilfe.

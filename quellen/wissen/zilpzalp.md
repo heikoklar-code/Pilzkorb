@@ -73,9 +73,9 @@ Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; quellen/wissen/amsel.md;
 2. Ein Zilpzalp wiegt nur **6 bis 10 Gramm**, so viel wie ein paar Zuckerwürfel. Schon eine Katze ist für ihn eine große Gefahr.
    - Frage: Wie schwer ist ein Zilpzalp?
    - ✔ 6 bis 10 Gramm · ✘ etwa ein Kilogramm · ✘ mehr als zehn Kilogramm
-3. Der älteste bekannte Zilpzalp wurde **7 Jahre und 8 Monate** alt. Die meisten werden nicht so alt.
-   - Frage: Wie alt war der älteste bekannte Zilpzalp?
-   - ✔ fast acht Jahre · ✘ nur zwei Wochen · ✘ über fünfzig Jahre
+3. Im **Herbst** hörst du oft seinen Lockruf **„huid“**. So merkst du, dass er noch da ist, auch ohne sein „zilp zalp“.
+   - Frage: Wie klingt sein Lockruf im Herbst?
+   - ✔ wie „huid“ · ✘ wie ein lautes „Kuckuck“ · ✘ wie ein tiefes „Huuuh“
 
 Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; Bundesnaturschutzgesetz § 39 Absatz 5 und § 44; NABU „Jungvogel gefunden, was tun?“; Wikipedia „Zilpzalp“; Vergleich Zuckerwürfel und Katze eigene Einordnung ⚠.
 

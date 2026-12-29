@@ -73,9 +73,9 @@ Quellen: NABU „Der Admiral im Porträt“ (Nektarpflanzen, Fallobst, Efeu, Bud
 2. Gut gemeint ist oft falsch: Ein Falter in der **warmen Stube** braucht keine Wärme, sondern einen **kühlen, frostfreien Ort** wie Schuppen oder Garage. Sonst verbraucht er seine Kraft und stirbt.
    - Frage: Wohin bringst du im Winter einen Falter aus dem warmen Zimmer?
    - ✔ in einen kühlen, frostfreien Schuppen · ✘ dicht neben die Heizung · ✘ in das Gefrierfach
-3. Seine Flügel spannen **55 bis 65 Millimeter**, etwa so breit wie eine halbe Hand.
-   - Frage: Wie groß ist seine Flügelspannweite?
-   - ✔ etwa 55 bis 65 Millimeter · ✘ kaum 5 Millimeter · ✘ über einen halben Meter
+3. Seine Raupen entwickeln sich auch **im Winter**. Lass an warmen Stellen darum eine Ecke **Brennnesseln** über den Winter stehen.
+   - Frage: Warum lässt man Brennnesseln im Winter stehen?
+   - ✔ weil darauf Raupen heranwachsen · ✘ weil die Blätter dann am besten schmecken · ✘ weil sie sonst im Frühling nicht brennen
 
 Quellen: NABU „Der Admiral im Porträt“ (Überwinterung, Raupen nur an Brennnessel); idw (Überwinterung in Mitteleuropa); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; NABU „Hausgäste auf Zeit“ (kühler Raum); Wikipedia „Admiral (Schmetterling)“.
 

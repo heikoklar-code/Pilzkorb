@@ -67,9 +67,9 @@ Quellen: LWF, „Beerenstarke Vogelbeere“ (LWF Aktuell 119: 63 Vogelarten, „
 Quellen: pharmawiki.ch „Vogelbeeren“; Utopia „Sind Vogelbeeren wirklich giftig?“; LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“ (Mährische Eberesche, Vitamin C im Saft 0,96 gegenüber 0,48 g je Liter); WSL (Schweiz) „Vogelbeere“ (Holz); Wikipedia „Vogelbeere“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine Eberesche wird meist nur etwa **80 Jahre** alt, selten im Gebirge bis 120.
-   - Frage: Wie alt wird eine Eberesche meist?
-   - ✔ etwa 80 Jahre · ✘ zwei Wochen · ✘ über 2000 Jahre
+1. Weil die Früchte viel **Vitamin C** haben, nutzte man sie früher gegen **Skorbut**. Gegessen wurden sie gekocht oder verarbeitet, nicht roh in Mengen.
+   - Frage: Wogegen nutzte man die Vogelbeeren?
+   - ✔ gegen Skorbut · ✘ gegen Knochenbrüche · ✘ gegen Sonnenbrand
 2. In armen Gegenden hat man Ebereschen **geschneitelt**: Man schnitt **Zweige mit Laub** als **Futter** für das Vieh. So nutzte man den Baum, ohne ihn zu fällen.
    - Frage: Was bedeutet es, einen Baum zu „schneiteln“?
    - ✔ Zweige mit Laub als Viehfutter abschneiden · ✘ die Rinde rundherum vom Stamm schälen · ✘ den Saft durch ein Bohrloch abzapfen

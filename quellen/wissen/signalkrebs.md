@@ -28,9 +28,9 @@ Quellen: Wikipedia „Signalkrebs“; Artsteckbrief Signalkrebs des Anglerverban
 Quellen: Wikipedia „Signalkrebs“; Amt der NÖ Landesregierung „Gebietsfremde Krebsarten verdrängen heimische Flusskrebse“; Landesamt Sachsen „Flusskrebse: Biologie und Bestimmung“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Signalkrebs-**Männchen** sind mit etwa **16 cm** größer als die Weibchen (etwa 12 cm).
-   - Frage: Wer ist größer, Männchen oder Weibchen?
-   - ✔ die Männchen · ✘ die Weibchen · ✘ beide sind immer genau gleich groß
+1. Er wird **größer** als der heimische **Steinkrebs** und ist **angriffslustiger**. Sicher ist die Größe allein nicht, frag dann die Fischereifachberatung.
+   - Frage: Wie ist er im Vergleich zum Steinkrebs?
+   - ✔ größer und angriffslustiger · ✘ viel kleiner und sehr scheu · ✘ gleich groß, aber ohne Scheren
 2. Der weiße Fleck am Scherengelenk **fehlt manchmal**. Dann hilft die **Tastprobe**: Der Signalkrebs ist der einzige Flusskrebs bei uns mit ganz **glattem Panzer**. Nimm das Tier dazu nur vorsichtig von hinten am Rücken, dann erreichen es die Scheren nicht.
    - Frage: Wie erkennst du einen Signalkrebs, wenn der weiße Fleck fehlt?
    - ✔ am ganz glatten Panzer · ✘ am Geruch nach Fisch · ✘ an der Zahl seiner Beine
@@ -60,9 +60,9 @@ Quellen: Landesamt Sachsen „Krebspest“ 2022 (Erreger, Sporen, Überlebensdau
 2. Ausrüstung wird so **keimfrei**: reinigen und **2 Tage in der Sonne** trocknen, kurz **auskochen** oder ein geprüftes Desinfektionsmittel nehmen. Kurzes Abspülen reicht nicht.
    - Frage: Welche Reinigung hilft gegen Krebspest an Ausrüstung?
    - ✔ gründlich säubern und zwei Tage in der Sonne trocknen · ✘ kurz im nächsten klaren Bach abspülen · ✘ nass in einem dunklen Sack aufbewahren
-3. Der Signalkrebs ist ein **Allesfresser**: Er frisst Wasserinsekten-Larven, Schnecken und Muscheln, Pflanzen und Laub.
-   - Frage: Was frisst der Signalkrebs?
-   - ✔ fast alles, Tiere und Pflanzen · ✘ nur frisches Brot · ✘ ausschließlich Sand vom Grund
+3. Er dringt auch in **sommerkühle Oberläufe** von Bächen vor, oft die letzte Zuflucht heimischer Krebse. Darum trage **niemals** Krebse bachaufwärts.
+   - Frage: Warum sind die Oberläufe so wichtig?
+   - ✔ dort leben oft die letzten heimischen Krebse · ✘ dort gibt es gar kein Wasser im Sommer · ✘ dort frieren alle Krebse sofort ein
 
 Quellen: Landesamt Sachsen „Krebspest“ 2022 (Probenahme, Desinfektion); Tierschutz-Schlachtverordnung § 12; EU-Verordnung 1143/2014; Landesamt Sachsen „Invasive Krebse: Recht“; Wikipedia „Signalkrebs“.
 
@@ -70,9 +70,9 @@ Quellen: Landesamt Sachsen „Krebspest“ 2022 (Probenahme, Desinfektion); Tier
 1. Krebse essen hat **Tradition**, früher waren es Edelkrebse. Der Gedanke „**wegessen löst das Problem**“ ist aber ein Irrtum: Selbst mit großem Aufwand sinkt meist nur die Zahl, der Bestand bleibt.
    - Frage: Kann man Signalkrebse einfach wegfischen?
    - ✔ Meist nicht, sie werden nur etwas weniger. · ✘ Ja, eine Reuse leert den Bach in einer Nacht. · ✘ Ja, wenn man nur die kleinsten herausnimmt.
-2. Männchen werden bis zu **200 g** schwer, Weibchen etwa 80 g.
-   - Frage: Wie schwer wird ein Männchen höchstens?
-   - ✔ etwa 200 Gramm · ✘ etwa 5 Kilo · ✘ kaum ein Gramm
+2. Ab **1960** setzte man ihn in Europa aus, um den Krebsfang zu retten. Er brachte aber eine **neue, gefährliche Krebspest** mit. Gut gemeint ist nicht immer gut.
+   - Frage: Was brachte das Aussetzen mit sich?
+   - ✔ eine neue gefährliche Krebspest · ✘ sauberes Wasser in allen Bächen · ✘ mehr Edelkrebse in jedem See
 3. **Wo Krebse leben, ist das Wasser sauber**: Das gilt oft für den empfindlichen Edelkrebs. Der Signalkrebs verträgt **wärmeres, schlammiges** Wasser. Viele Signalkrebse sind also **kein** Zeichen für einen gesunden Bach.
    - Frage: Zeigen viele Signalkrebse einen gesunden Bach an?
    - ✔ Nein, er verträgt auch schlammiges, warmes Wasser. · ✘ Ja, er lebt nur in ganz reinem Quellwasser. · ✘ Ja, er filtert das Wasser und macht es klar.

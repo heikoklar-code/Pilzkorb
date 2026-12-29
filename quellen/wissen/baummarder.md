@@ -57,14 +57,14 @@ Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“
 1. Für die **Kinderstube** brauchen die Weibchen **große Baumhöhlen**. Solche dicken, alten Bäume sollte man stehen lassen.
    - Frage: Was braucht die Marderin für ihre Jungen?
    - ✔ eine große Baumhöhle in einem alten Baum · ✘ einen Erdbau auf freiem Feld · ✘ ein Schilfnest am Teich
-2. Beim Springen schafft ein Baummarder bis zu **vier Meter**. So wechselt er **von Baum zu Baum** und bleibt oft unbemerkt über dir.
-   - Frage: Wie weit kann ein Baummarder springen?
-   - ✔ bis zu vier Meter · ✘ nur etwa eine Handbreit · ✘ über fünfzig Meter
+2. Der Baummarder unterliegt dem **Jagdrecht**. Die Bundesjagdzeit geht vom **16. Oktober bis 28. Februar**, die Länder können anders regeln. Wer nicht Jäger ist, lässt ihn in Ruhe.
+   - Frage: Wann ist nach Bundesrecht Jagdzeit?
+   - ✔ 16. Oktober bis 28. Februar · ✘ das ganze Jahr über für jeden · ✘ nur an den Tagen im Juni
 3. Der **Straßenverkehr** trifft ihn stark: In Baden-Württemberg ist etwa **ein Drittel** der in der Jagdstatistik erfassten Baummarder überfahren.
    - Frage: Wie groß ist der Anteil überfahrener Tiere in der Statistik in Baden-Württemberg?
    - ✔ etwa ein Drittel · ✘ weniger als einer von hundert · ✘ fast alle
 
-Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“ (Höhlen, Ruheplätze, Verkehr). ⚠ Umgang mit Jungtieren: allgemeines Wildtierwissen; Wikipedia „Baummarder“.
+Quellen: Wildtierportal Baden-Württemberg „Wildtierbericht Baummarder 2021“ (Höhlen, Ruheplätze, Verkehr). ⚠ Umgang mit Jungtieren: allgemeines Wildtierwissen; Wikipedia „Baummarder“; Deutscher Jagdverband „Tiersteckbrief Baummarder“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der Name **„Edelmarder“** stammt vom früher sehr begehrten **Winterpelz**. Die starke Pelzjagd hat ihn mancherorts **selten** gemacht.

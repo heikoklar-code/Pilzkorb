@@ -73,9 +73,9 @@ Quellen: PH St. Gallen „Totholzhaufen“; naturadb „Zaunkönig“; NABU „V
 2. Er frisst vor allem Spinnen und Insekten, ab und zu aber auch **Beeren** und sogar **Kaulquappen**.
    - Frage: Was frisst er ab und zu auch?
    - ✔ Beeren und sogar Kaulquappen · ✘ große Fische aus dem See · ✘ nur Körner vom Futterhaus
-3. Draußen lebt ein Zaunkönig im Schnitt nur **drei bis vier Jahre**. Jede Brut zählt also.
-   - Frage: Wie alt wird ein Zaunkönig im Schnitt?
-   - ✔ drei bis vier Jahre · ✘ zwanzig bis dreißig · ✘ nur ein paar Stunden
+3. Er singt sogar **mitten im Winter**, nur leiser und seltener. Darum nannte man ihn früher auch **Schneekönig**.
+   - Frage: Wann kannst du ihn sogar singen hören?
+   - ✔ auch mitten im Winter · ✘ nur in der ersten Maiwoche · ✘ nur nachts bei Vollmond
 
 Quellen: NABU „Osterfeuer nicht unbedacht entzünden“; LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44; Brüder Grimm „Der Zaunkönig“; Wikipedia „Zaunkönig“.
 

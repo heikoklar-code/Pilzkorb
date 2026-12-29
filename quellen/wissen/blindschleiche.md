@@ -67,15 +67,15 @@ Quellen: DGHT, Broschüre „Die Blindschleiche, Reptil des Jahres 2017“ (Kör
 Quellen: DGHT, Broschüre „Die Blindschleiche“ (Gefahren: Schneckenkorn, Mähen, Katzen, Bordsteine); NABU „Blindschleiche“ (Nahrung, Kompost); Landeshauptstadt München „Mähroboter und Wildtiere“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die Blindschleiche **häutet sich 3 bis 4 Mal im Jahr**. Die alte Haut schiebt sie in Ringen nach hinten. Man kann solche Hautwülste finden.
-   - Frage: Wie oft häutet sie sich im Jahr etwa?
-   - ✔ 3 bis 4 Mal · ✘ nie in ihrem ganzen Leben · ✘ jeden einzelnen Tag neu
+1. Aus Unkenntnis wird sie oft **als Schlange erschlagen**. Sag es weiter: Sie ist eine harmlose Echse und geschützt.
+   - Frage: Warum wird sie oft erschlagen?
+   - ✔ weil man sie für eine Schlange hält · ✘ weil sie Hühnereier aus dem Stall holt · ✘ weil ihr Biss tödlich ist
 2. Ihr Name täuscht: Er kommt vom althochdeutschen „**blintoslicho**“, etwa „**glänzender Schleicher**“. Blind ist sie nicht. Wer das weiß, achtet auf die **Augenlider**, mit denen sie blinzelt.
    - Frage: Was bedeutet der alte Name der Blindschleiche wohl?
    - ✔ glänzender Schleicher · ✘ blinder Wurm · ✘ giftige Schlange
-3. In Gefangenschaft wurde eine Blindschleiche **46 Jahre** alt. Draußen erreicht sie das wohl kaum, aber sie ist kein Eintagstier.
-   - Frage: Wie alt wurde eine Blindschleiche in Obhut?
-   - ✔ 46 Jahre · ✘ nur drei Wochen · ✘ 500 Jahre
+3. Zum Wärmen legt sie sich gern **auf Wege**. Schau beim Gehen und **Radfahren** hin, viele werden überfahren.
+   - Frage: Wo wird sie oft überfahren?
+   - ✔ auf warmen Wegen · ✘ in den Baumkronen · ✘ auf dem Grund von Teichen
 
 Quellen: DGHT, Broschüre „Die Blindschleiche“ (Name, Überwinterung, Verstecke, Verfolgung aus Angst vor Schlangen); NABU „Blindschleiche“; Wikipedia „Blindschleiche“ (besonders geschützt); Wikipedia „Westliche Blindschleiche“.
 

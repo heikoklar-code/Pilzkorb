@@ -80,9 +80,9 @@ Quellen: US National Park Service „Water Strider“ (Mückenlarven); Gusenleit
 Quellen: US National Park Service „Water Strider“ (Tenside); UW-Milwaukee Field Station (Duftdrüsen); Gusenleitner 2006 (Pfützen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Wird er gestört, springt er bis zu **einem halben Meter** weit über das Wasser.
-   - Frage: Wie weit kann er springen?
-   - ✔ bis etwa einen halben Meter · ✘ nur einen Millimeter · ✘ über einen ganzen See
+1. Das Weibchen heftet über **mehrere Monate** Eier an Pflanzen knapp unter Wasser. Räume Teichpflanzen darum **nicht im Frühjahr und Sommer** aus.
+   - Frage: Wann lässt du die Teichpflanzen besser stehen?
+   - ✔ im Frühjahr und Sommer · ✘ nur mitten im tiefsten Winter · ✘ nie, sie müssen sofort raus
 2. Er wird nicht vor allem durch Wellen vorangetrieben: Seine Mittelbeine erzeugen **Wirbel unter der Oberfläche**, ähnlich wie ein **Ruder**. Das zeigte die Forschung 2003.
    - Frage: Wie treibt sich der Wasserläufer vor allem an?
    - ✔ mit Wirbeln im Wasser, wie mit Rudern · ✘ mit Luft, die er nach hinten bläst · ✘ mit einem Schwanz wie eine Kaulquappe
@@ -90,6 +90,6 @@ Quellen: US National Park Service „Water Strider“ (Tenside); UW-Milwaukee Fi
    - Frage: Wo leben die Meerwasserläufer der Gattung Halobates?
    - ✔ auf der Oberfläche der offenen Meere · ✘ in heißen Quellen der Alpen · ✘ im Sand am Grund der Flüsse
 
-Quellen: Gao und Jiang 2004, Nature 432 „Water-repellent legs of water striders“; Spektrum, Lexikon der Biologie „Wasserläufer“; Nationalpark Donau-Auen „Water Strider“.
+Quellen: Gao und Jiang 2004, Nature 432 „Water-repellent legs of water striders“; Spektrum, Lexikon der Biologie „Wasserläufer“; Nationalpark Donau-Auen „Water Strider“; Wikipedia „Gemeiner Wasserläufer“.
 
 (Recherchiert und geprüft am 24.12.2026.)

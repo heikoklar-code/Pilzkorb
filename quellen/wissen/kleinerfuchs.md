@@ -57,9 +57,9 @@ Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Der Kleine Fuchs“.
 1. Findest du im Winter einen Falter in der **warmen Stube**, bring ihn in einen **kühlen, unbeheizten Raum**. In der Wärme wacht er auf, verbraucht seine Vorräte und stirbt.
    - Frage: Was tust du mit einem Falter im warmen Zimmer im Winter?
    - ✔ in einen kühlen Raum bringen · ✘ auf die Heizung setzen · ✘ in ein Glas mit Zucker sperren
-2. Den Kleinen Fuchs findest du auch **hoch in den Bergen**, meist bis etwa **3000 Meter**.
-   - Frage: Bis in welche Höhe kommt er vor?
-   - ✔ bis etwa 3000 Meter · ✘ nur bis 50 Meter · ✘ höher als 9000 Meter
+2. Weibchen legen am liebsten an **frisch austreibende** Brennnesseln. Mähst du im Frühsommer **einen Teil** der Nesseln ab, wächst neues, gutes Futter nach.
+   - Frage: Was bringt das Mähen eines Teils der Nesseln?
+   - ✔ frischen Austrieb zur Eiablage · ✘ dass die Nesseln für immer verschwinden · ✘ Blüten im tiefsten Winter
 3. Er saugt gern an **Wasserdost, Disteln, Klee und Flockenblumen**. Solche Blüten im Garten geben ihm Nektar.
    - Frage: Welche Blüten nützen dem Kleinen Fuchs?
    - ✔ Wasserdost, Disteln und Klee · ✘ Gräser, Farne und Moose · ✘ Fichten, Kiefern und Lärchen
@@ -70,9 +70,9 @@ Quellen: NABU „Hausgäste auf Zeit“; BUND Rheinland-Pfalz und NABU „Der Kl
 1. Alte Gartenregel: „**Brennnesseln sind Unkraut und müssen weg.**“ Das ist zu kurz gedacht. Eine sonnige Nesselecke ist die Kinderstube für diesen Falter.
    - Frage: Muss man jede Brennnessel entfernen?
    - ✔ Nein, eine sonnige Ecke darf bleiben. · ✘ Ja, sie schadet allen Schmetterlingen. · ✘ Ja, ihre Haare töten die Raupen.
-2. In warmen Gegenden fliegt er in **zwei bis drei Generationen** im Jahr. Brennnesseln sind also länger als Kinderstube gefragt.
-   - Frage: Wie viele Generationen sind in warmen Gegenden möglich?
-   - ✔ zwei bis drei · ✘ genau eine in zehn Jahren · ✘ über zwanzig
+2. Die Raupen fressen fast nur an der **Großen Brennnessel**. Sie zu kennen und stehen zu lassen, ist darum wichtig.
+   - Frage: An welcher Pflanze fressen die Raupen fast nur?
+   - ✔ an der Großen Brennnessel · ✘ an jeder Sorte Gartenrosen · ✘ an Fichtennadeln im Wald
 3. „**Im Winter muss man ihn füttern**“ ist ein Irrtum. Er frisst sich schon im **Herbst** Vorräte an und kommt dann **monatelang ohne Nahrung** aus. Darum zählen späte Blüten.
    - Frage: Wovon lebt der Kleine Fuchs im Winter?
    - ✔ von Vorräten aus dem Herbst · ✘ von Honig aus Bienenstöcken · ✘ von Blättern im Keller

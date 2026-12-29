@@ -73,9 +73,9 @@ Quellen: t-online „Gelbrandkäfer im Gartenteich“; Wikipedia (englisch) „D
 2. Er wird oft „**Gesundheitspolizei**“ genannt, weil er auch **tote Tiere** frisst. Das räumt Aas aus dem Teich.
    - Frage: Warum nennt man ihn Gesundheitspolizei des Wassers?
    - ✔ Er frisst auch Aas. · ✘ Er vertreibt Menschen vom Ufer. · ✘ Er misst die Wassertemperatur.
-3. Ein Gelbrandkäfer kann etwa **fünf Jahre** alt werden. Ein Teich ist für ihn also ein Zuhause auf Jahre.
-   - Frage: Wie alt kann er werden?
-   - ✔ etwa fünf Jahre · ✘ nur einen einzigen Tag · ✘ rund hundert Jahre
+3. Seine **Larve hängt zum Atmen an der Wasseroberfläche**. So kannst du sie im Teich vom Rand aus entdecken, ohne sie zu fangen.
+   - Frage: Wo atmet die Larve?
+   - ✔ an der Wasseroberfläche · ✘ tief im Schlamm ohne Luft · ✘ nur außerhalb des Teichs im Gras
 
 Quellen: Lebenhagen 1997 (Verfolgung als Fischschädling); t-online (gesunde Fische); Planet Wissen (Aas, Flug bei Austrocknen); SWR Kindernetz „Gelbrandkäfer“.
 

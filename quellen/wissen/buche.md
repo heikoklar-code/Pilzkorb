@@ -54,9 +54,9 @@ Quellen: NABU „Bucheckern“; ZDF „Bucheckern, Eicheln, Kastanien sammeln“
 Quellen: LWF Wissen 86 „Die Rotbuche“ (Mastjahre, erste Blüte, Keimblätter); waldwissen.net „Baumartenporträt Rotbuche“ (Rindenbrand).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Eine Rotbuche wird oft **bis 300 Jahre** alt, einzelne noch viel älter. Eine alte Buche im Wald ist darum nichts, was man leicht ersetzt.
-   - Frage: Wie alt wird eine Buche oft?
-   - ✔ bis etwa 300 Jahre · ✘ nur zwanzig Jahre · ✘ zehntausend Jahre
+1. Aus **Bucheckern** presste man in Notzeiten **Öl** zum Kochen und für die Lampe.
+   - Frage: Wozu diente Bucheckernöl?
+   - ✔ zum Kochen und für Lampen · ✘ als Leim für Dachschindeln · ✘ als Farbe für weiße Wäsche
 2. Bei Buchen über etwa **100 bis 120 Jahren** bildet sich häufiger ein **Rotkern**, ein rotbraun gefärbtes Inneres. Für Möbel und Furnier bringt solches Holz deutlich **weniger Geld**.
    - Frage: Was bedeutet ein großer Rotkern für den Verkauf eines Buchenstamms?
    - ✔ Er senkt den Wert deutlich. · ✘ Er verdoppelt den Wert. · ✘ Er spielt gar keine Rolle.

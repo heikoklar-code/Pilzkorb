@@ -34,9 +34,9 @@ Quellen: Universität Bayreuth „Carpinus betulus“ (Eichen-Hainbuchen-Wald, H
 2. Trockene Blätter der Hainbuche bleiben oft **bis zum Frühjahr** an den Zweigen hängen.
    - Frage: Was tun ihre welken Blätter oft im Winter?
    - ✔ sie bleiben am Zweig hängen · ✘ sie fallen schon im Juli ab · ✘ sie werden wieder grün
-3. Die Hainbuche bleibt kleiner als die Rotbuche: meist **bis 25 m** hoch und rund **150 Jahre** alt.
-   - Frage: Wie hoch wird die Hainbuche meist?
-   - ✔ bis etwa 25 Meter · ✘ über 60 Meter · ✘ nur 30 Zentimeter
+3. Am frischen Holz siehst du den Unterschied zur Rotbuche: Hainbuchenholz ist **weißlich**, Rotbuchenholz **rötlich**. Darum heißt sie auch Weißbuche.
+   - Frage: Welche Farbe hat das Holz der Hainbuche?
+   - ✔ weißlich · ✘ dunkelrot wie Kirschen · ✘ fast schwarz
    
 Quellen: Wikipedia „Hainbuche“ (Birkengewächse); gartenjournal.net „Buche erkennen“ (Rinde der Hainbuche mit „Dehnungsstreifen“, Stamm nicht rund); Universität Göttingen „Hainbuche: Biologie und Ökologie“; NABU „Bucheckern“.
 

@@ -34,9 +34,9 @@ Quellen: Universität Göttingen „Weißtanne: Biologie“ und „Schäden und 
 2. Auch die **Rinde** hilft: Die Fichte hat eine **rotbraune**, schuppige Rinde. Die Rinde der Tanne ist **hellgrau**.
    - Frage: Welche Farbe hat die Rinde der Fichte?
    - ✔ rotbraun · ✘ hellgrau · ✘ schneeweiß
-3. Die Zapfen der Weißtanne sind walzenförmig und bis **16 cm** lang.
-   - Frage: Wie lang kann ein Tannenzapfen werden?
-   - ✔ bis etwa 16 cm · ✘ nur zwei Millimeter · ✘ über einen Meter
+3. Aus dem **Harz** der Tanne machte man früher **Wundmittel** und Einreibungen gegen Rheuma.
+   - Frage: Wofür nahm man früher Tannenharz?
+   - ✔ für Wunden und gegen Rheuma · ✘ als Zucker für den Sonntagskuchen · ✘ als Leuchtfarbe für Wegweiser
    
 Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; Waldpädagogik Sachsen „Fichte und Tanne“ (2023); SDW-Steckbrief „Tanne“ (RP Freiburg); Universität Göttingen „Weißtanne: Biologie“ (Spindel bleibt am Zweig); Wikipedia „Weiß-Tanne“.
 

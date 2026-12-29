@@ -70,9 +70,9 @@ Quellen: Tierschutz-Schlachtverordnung § 12 mit Anlage 1; DAFV, Broschüre „F
 1. Ein alter Brauch der Angelvereine: Nach Weihnachten werden **ausgediente Christbäume** mit Steinen beschwert und in Ufernähe **im Wasser versenkt**. Barsche hängen ihre Laichschnüre gern an die Zweige, und Jungfische finden Verstecke. Der Baum muss **ganz ohne Schmuck und Lametta** sein. ⚠ Nur mit Erlaubnis des Fischereiberechtigten und, wo nötig, der Behörde.
    - Frage: Wozu versenken Angelvereine alte Christbäume im See?
    - ✔ als Laichplatz und Versteck für Barsche · ✘ um den See zu schmücken · ✘ um das Wasser grün zu färben
-2. Barschfleisch ist **mager** und hat **wenig Gräten**. Darum ist er vielerorts ein geschätzter Speisefisch.
-   - Frage: Wie ist das Fleisch vom Barsch?
-   - ✔ mager und grätenarm · ✘ sehr fett und voller Gräten · ✘ ungenießbar
+2. Im **Winter** zieht sich der erwachsene Barsch in **tiefere, ruhige Stellen** zurück und bewegt sich weniger. Im Sommer findest du ihn eher an Pflanzen und Totholz.
+   - Frage: Wo steht der Barsch im Winter?
+   - ✔ in tieferen, ruhigen Stellen · ✘ dicht unter der Eisdecke am Ufer · ✘ oben im Schilf in der Sonne
 3. Ein alter Küchenhandgriff spart das mühsame Schuppen: Man zieht beim Barsch die **Haut mitsamt den Schuppen ab**, statt ihn zu schuppen. Vorher die **stacheligen Flossen** entfernen. Aus den Fleischresten an den Gräten kocht man noch eine **Fischsuppe**.
    - Frage: Wie wird man die festen Barschschuppen am einfachsten los?
    - ✔ die Haut mitsamt den Schuppen abziehen · ✘ den Fisch lange in der Sonne trocknen · ✘ die Schuppen mit heißem Fett wegbraten

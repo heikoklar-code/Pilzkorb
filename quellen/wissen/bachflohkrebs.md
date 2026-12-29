@@ -70,9 +70,9 @@ Quellen: Umweltinstitut Vorarlberg 2023 (Hitze, Niedrigwasser); Umweltbundesamt,
 1. „Krabbeltiere im Bach heißen schmutziges Wasser“ ist beim Bachflohkrebs **falsch**. Er braucht **viel Sauerstoff**.
    - Frage: Was bedeutet es eher, wenn viele Bachflohkrebse im Bach leben?
    - ✔ Das Wasser hat genug Sauerstoff. · ✘ Das Wasser ist voller Abwasser. · ✘ Der Bach trocknet bald aus.
-2. Wo es ihnen gut geht, leben **mehrere tausend** Bachflohkrebse auf **einem Quadratmeter**.
-   - Frage: Wie viele können auf einem Quadratmeter leben?
-   - ✔ mehrere tausend · ✘ höchstens zwei · ✘ keiner, sie leben immer einzeln
+2. **Spritzmittel und schlecht geklärte Abwässer** töten Flohkrebse. Reste von Farbe oder Gift gehören darum nie in Gully oder Bach.
+   - Frage: Was tötet Flohkrebse?
+   - ✔ Spritzmittel und schmutzige Abwässer · ✘ Falllaub von Erlen am Ufer · ✘ große Steine im Bachbett
 3. Flohkrebse sind **keine reinen Laubfresser**. Sie jagen auch Insektenlarven, fressen Aas und sogar **Artgenossen**. Darum setzt man Wildfänge nicht einfach zu anderen Tieren ins Aquarium.
    - Frage: Was fressen Flohkrebse außer Laub noch?
    - ✔ auch kleine Tiere, Aas und Artgenossen · ✘ ausschließlich kleine Steine · ✘ nur Blütenpollen

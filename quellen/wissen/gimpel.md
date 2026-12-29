@@ -73,11 +73,11 @@ Quellen: Wikipedia „Gimpel“ (Nistplatz, Brutzeit, Lieblingssamen); BTO „Bu
 2. Sprichwort: **„Ein dummer Gimpel.“** Geprüft stimmt das nicht: Wer eine Melodie **im Ganzen** erfasst und sogar **etwas höher** richtig nachsingt, ist nicht dumm.
    - Frage: Stimmt der Spott vom dummen Gimpel?
    - ✔ Nein, er lernt Melodien erstaunlich gut. · ✘ Ja, er kann gar nichts lernen. · ✘ Ja, er findet kein Futter.
-3. Draußen wird ein Gimpel höchstens **sechs bis acht Jahre** alt. In Gefangenschaft sind bis zu 17 möglich.
-   - Frage: Wie alt wird ein Gimpel draußen höchstens?
-   - ✔ sechs bis acht Jahre · ✘ nur einen Monat · ✘ weit über hundert Jahre
+3. Im Herbst frisst er gern Samen und Früchte von **Esche und Weißdorn**. Eine **Weißdornhecke** im Garten lockt ihn an.
+   - Frage: Welche Hecke lockt ihn an?
+   - ✔ eine Weißdornhecke · ✘ eine Mauer aus Beton · ✘ ein Zaun aus Draht
 
-Quellen: Güttinger u. a. (2002), Journal of Ornithology (Melodielernen); NABU „Vogelporträt Gimpel“ (Käfighaltung, Ruf); Wikipedia „Gimpel“ (Gesang); Bundesnaturschutzgesetz § 44; Wikipedia „Gimpel (Art)“.
+Quellen: Güttinger u. a. (2002), Journal of Ornithology (Melodielernen); NABU „Vogelporträt Gimpel“ (Käfighaltung, Ruf); Wikipedia „Gimpel“ (Gesang); Bundesnaturschutzgesetz § 44; Wikipedia „Gimpel (Art)“; Wikipedia „Eurasian bullfinch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Partner werben sanft: Das Männchen **bietet einen Halm an**, beide schnäbeln, dann **füttert** er sie. Sie bettelt dabei wie ein Jungvogel.
