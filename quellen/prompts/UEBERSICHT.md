@@ -532,3 +532,7 @@ Alle Filz-Bilder fertig: die gültigen 28 liegen in den Projektdateien bastelstu
 ## Serie 418 (28.12.2026): Naturkunde Etappe 3, ein Bild je Stufe
 35 Bilder `nk_<art>_1..7` für baerlauch, brennnessel, sauerklee, waldmeister, loewenzahn. Von Heiko am 28.12. freigegeben („2 ja“).
 Auftrag batch_6b329edac99881909dc1740a7a1aac2f (nicht noch einmal bestellen).
+
+
+## Serie 426 (29.12.2026): ein Bild Waldmeister-Buchenwald (nk_waldmeister_7, ersetzt Serie418)
+Von Heiko am 29.12. verlangt. Auftrag batch_6b3331de66f081908dc8d078f96b8098 (nicht noch einmal bestellen).
