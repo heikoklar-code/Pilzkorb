@@ -1199,7 +1199,7 @@ const sellSum=(k,dish,n)=>{if(!dish)return n*priceOf(k,0);return [...st.dishes[k
 const mg=(max,btn)=>`<span class="btns mg">${max>1?`<button class="go alt" type="button" data-mg="-1" aria-label="weniger">−</button><input class="mn" type="number" inputmode="numeric" min="1" max="${max}" value="1" aria-label="Menge"><button class="go alt" type="button" data-mg="1" aria-label="mehr">+</button><button class="go alt" type="button" data-mg="all">Alle</button>`:''}${btn}</span>`;
 const mgN=el=>{const i=el.closest('.mg')?.querySelector('.mn');return i?Math.max(1,Math.min(+i.max,Math.floor(+i.value)||1)):1};
 const mgLabel=box=>{const b=box.querySelector('[data-sum]');if(!b)return;const n=mgN(b),[t,k]=(b.dataset.sell||b.dataset.kauf).split(':');
-  const pr=b.dataset.sell?sellSum(k,t==='d',n):n*kaufPreis(k,t==='d');b.textContent=`${b.dataset.sell?'Verkaufen':'Kaufen'}: ${pr} Taler`;if(b.dataset.kauf)b.disabled=pr>(st.taler||0)};
+  const pr=b.dataset.sell?sellSum(k,t==='d',n):n*kaufPreis(k,t==='m'?t:t==='d');b.textContent=`${b.dataset.sell?'Verkaufen':'Kaufen'}: ${pr} Taler`;if(b.dataset.kauf)b.disabled=pr>(st.taler||0)};
 let kaufAuf=false;
 const demTag=k=>{const d=(st.dem||{})[k]||1;return d>=1.15?' <span class="dem up">gefragt</span>':d<=.88?' <span class="dem dn">wenig gefragt</span>':''};
 const rufHtml=()=>{const ti=tIdx(),T1=TITLES[ti],T2=TITLES[ti+1];
@@ -1223,7 +1223,8 @@ const marktHtml=()=>{const D=st.dishes||{},dk=Object.keys(D).filter(k=>D[k].leng
    +werkMarkt()
    +`<details class="kauf"${kaufAuf?' open':''}><summary>Waren kaufen</summary><p class="hint">Der Händler verlangt viel mehr, als er selbst zahlt. Selber sammeln lohnt sich immer.${bZutaten().length?' Ganz oben stehen die Zutaten für deine Rezepte.':''}</p>`
    +[...(KUECHE?Object.keys(REC).map(k=>['d',k,REC[k].n]):[]),...bZutaten().map(k=>['r',k,SP[k].n]),...kaufbar().filter(k=>!bZutaten().includes(k)).map(k=>['r',k,SP[k].n])].map(([t,k,n])=>`<div class="stage"><div><b>${n}</b><span>${t==='d'?((D[k]||[]).length+'× im Lager'):((st.vorrat[k]||0)+'× im Vorrat')}</span></div>${mg(99,`<button class="go" type="button" data-kauf="${t}:${k}" data-sum="1" ${(st.taler||0)<kaufPreis(k,t==='d')?'disabled':''}>Kaufen: ${kaufPreis(k,t==='d')} Taler</button>`)}</div>`).join('')+'</details>'
-   +`<h3 class="laden">Einkaufen</h3>`+Object.entries(SHOP).filter(([k])=>k!=='laterne'||NACHT_ON).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
+   +`<h3 class="laden">Einkaufen</h3>`
+   +`<div class="stage"><div><b>Weidenruten</b><span>Ein Bund · du hast ${matDa('weide')}</span></div>${mg(12,`<button class="go" type="button" data-kauf="m:weide" data-sum="1" ${(st.taler||0)<kaufPreis('weide','m')?'disabled':''}>Kaufen: ${kaufPreis('weide','m')} Taler</button>`)}</div>`+Object.entries(SHOP).filter(([k])=>k!=='laterne'||NACHT_ON).map(([k,x])=>`<div class="stage"><div><b>${x.n}</b><span>${x.t}</span></div>${own(k)?'<span class="done">Gekauft</span>':`<button class="go" type="button" data-buy="${k}" ${(st.taler||0)<x.c?'disabled':''}>Kaufen: ${x.c} Taler</button>`}</div>`).join('')
    +`<div class="stage"><div><b>Spende für den Naturschutz</b><span>Du hilfst, den Wald zu schützen. Danke! (+${SPENDE.p} Punkte)</span></div><button class="go" type="button" data-buy="spende" ${(st.taler||0)<SPENDE.c?'disabled':''}>Spenden: ${SPENDE.c} Taler</button></div>`};
 const tiereHtml=()=>{const opts=Object.entries(LURE).filter(([a,f])=>(st.vorrat[f]||0)>0);
   return `<p>Jede Begegnung im Wald bringt <b>1 Freundschaftspunkt</b>. Legst du Futter aus, kommt das Tier im nächsten Monat und frisst: <b>+3 Freundschaftspunkte</b>. Ab ${FR[0]} Punkten seid ihr Freunde, ab ${FR[1]} beste Freunde.</p><h3>Futter auslegen</h3>`
@@ -1361,7 +1362,7 @@ const bCan=x=>Object.entries(x.w).every(([k,c])=>bHave(k)>=c)&&(st.taler||0)>=bM
 const bCost=k=>HOFW[k]?HOFW[k].kauf:Math.max(3,priceOf(k==='pilz'?'maron':k)*2);
 // Waldzutaten aller offenen Rezepte: die gibt es auch am Markt
 const bZutaten=()=>[...new Set(['kb','hk'].filter(b=>b==='kb'?tabOk('kueche'):tabOk('kraeuter')).flatMap(b=>BUCH[b].st.slice(0,bOpen(b)+1).flatMap(S0=>S0.r.flatMap(x=>Object.keys(x.w)))).map(k=>k==='pilz'?'maron':k).filter(k=>SP[k]))];
-const kaufPreis=(k,dish)=>!dish&&bZutaten().includes(k)?bCost(k):buyPrice(k,dish);
+const kaufPreis=(k,dish)=>dish==='m'?4:!dish&&bZutaten().includes(k)?bCost(k):buyPrice(k,dish);
 const bRec=(b,k)=>[...BUCH[b].st,...['extra','baum','gift'].map(g=>BUCH[b][g]).filter(Boolean)].flatMap(x=>x.r).find(x=>x.k===k);
 const bZut=x=>[...Object.keys(x.w).map(bName),...Object.keys(x.m||{}),...x.z];
 const bDot=b=>BUCH[b].st[bOpen(b)].r.some(x=>!bSt(b)[x.k]&&bCan(x));
@@ -3255,9 +3256,9 @@ $('hutC').addEventListener('click',e=>{
   const sl=e.target.closest('[data-sell]');if(sl){const [t,k]=sl.dataset.sell.split(':');let n=mgN(sl),pr;
     if(t==='d'){const D=st.dishes[k];if(!D||!D.length)return;n=Math.min(n,D.length);pr=sellSum(k,1,n);D.sort((a,b)=>a-b).splice(D.length-n,n)}else{n=Math.min(n,st.vorrat[k]||0);if(!(n>0))return;pr=sellSum(k,0,n);st.vorrat[k]-=n}
     st.taler=(st.taler||0)+pr;save();tune([880,1100]);renderHut(`Verkauft: <b>${n}× ${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
-  const kf=e.target.closest('[data-kauf]');if(kf){const [t,k]=kf.dataset.kauf.split(':'),n=mgN(kf),pr=n*kaufPreis(k,t==='d');if((st.taler||0)<pr)return;st.taler-=pr;
-    if(t==='d'){st.dishes=st.dishes||{};for(let j=0;j<n;j++)(st.dishes[k]=st.dishes[k]||[]).push(1)}else st.vorrat[k]=(st.vorrat[k]||0)+n;
-    save();tune([660,880]);renderHut(`Gekauft: <b>${n}× ${t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
+  const kf=e.target.closest('[data-kauf]');if(kf){const [t,k]=kf.dataset.kauf.split(':'),n=mgN(kf),pr=n*kaufPreis(k,t==='m'?t:t==='d');if((st.taler||0)<pr)return;st.taler-=pr;
+    if(t==='m'){matSt()[k]=matDa(k)+n}else if(t==='d'){st.dishes=st.dishes||{};for(let j=0;j<n;j++)(st.dishes[k]=st.dishes[k]||[]).push(1)}else st.vorrat[k]=(st.vorrat[k]||0)+n;
+    save();tune([660,880]);renderHut(`Gekauft: <b>${n}× ${t==='m'?MAT[k].n:t==='d'?REC[k].n:SP[k].n}</b> für <b>${pr} Taler</b>.`);return}
   const by=e.target.closest('[data-buy]');if(by){const k=by.dataset.buy;
     if(k==='spende'){if((st.taler||0)<SPENDE.c)return;st.taler-=SPENDE.c;st.score+=SPENDE.p;save();hud();tune([660,880,1100]);renderHut(`Danke für deine Spende! Der Wald dankt es dir: <b>+${SPENDE.p} Punkte</b>.`);return}
     const x=SHOP[k];if(own(k)||(st.taler||0)<x.c)return;st.taler-=x.c;st.own=st.own||{};st.own[k]=1;save();hud();tune([660,880,1100,1320]);renderHut(`Gekauft: <b>${x.n}</b>. ${x.t}`);cele(S.lady,x.n,'Neue Ausrüstung',x.t);return}
@@ -5222,7 +5223,7 @@ const huehner=()=>{if(st.hf===st.lvl){zeig(`Die Nester sind für diesen Monat le
 // ---------- Opas Werkbank: Baupläne, Material, Bauen wie beim Kochen, Verkaufen ----------
 // Material: was man sammelt (Reisig, Schilf, Weide, Zapfen, Federn) und was man für Taler holt
 const MAT={reisig:{img:'reisigbuendel',n:'Reisig',e:'Bündel',wo:'im Wald bei den dürren Ästen'},schilf:{img:'mat_schilf',n:'Schilfrohr',e:'Bund',wo:'auf der feuchten Wiese, Oktober bis Februar'},
-  weide:{img:'weidenruten',n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar'},
+  weide:{img:'weidenruten',n:'Weidenruten',e:'Bund',wo:'auf der feuchten Wiese und an der Hecke, Oktober bis Februar, oder am Markt'},
   bretter:{img:'mat_bretter',n:'Bretter und Leisten',e:'Stück',t:4},draht:{img:'mat_draht',n:'Draht',e:'Rolle',t:2},schnur:{img:'mat_schnur',n:'Schnur',e:'Knäuel',t:2},leinen:{img:'mat_leinen',n:'Leinen',e:'Tuch',t:4},stroh:{img:'strohbuendel',n:'Stroh',e:'Bund',t:2},klinge:{img:'mat_klinge',n:'Hobelklinge vom Schmied',e:'Stück',t:6},rundholz:{img:'mat_rundholz',n:'Buchenholz',e:'Stück',t:3},fenster:{img:'mat_fenster',n:'Altes Fenster',e:'Stück',t:10}};
 const matSt=()=>st.mat=st.mat||{};
 const matDa=k=>k==='bwachs'?frisch().wachs:k==='wolle'?(matSt().wolle||0)+(stallSt().wolle||0):matSt()[k]||0;
