@@ -237,3 +237,4 @@ Zuletzt geändert: 24.12.2026
 - 28.12.: Hof-Sofortkorrektur: Futterhaus neben den Kompost (hof [540,232,52]), Tierbesuch klein am Waldrand (786,112). Nach R70, noch in keinem Paket.
 - 29.12.: Neue Raumbilder (Serie 425, Vorschlag A, eingemalte Oma) für Stube, Küche, Apotheke eingebaut, im Spiel bei 760/844/1910 geprüft. Nach R70, noch in keinem Paket.
 - 29.12.: Kürzere Ortsnamen: Stube, Vorrat, Markt (nach R70, noch in keinem Paket). Beim Paket Anleitung und Plakat anpassen.
+- 29.12.: Neue Ruf-Stufen (10 Titel, quellen/konzept/Ruf_Stufen.md) eingebaut (nach R70, noch in keinem Paket). Beim Paket in der Anleitung die Titel-Tabelle anpassen.
