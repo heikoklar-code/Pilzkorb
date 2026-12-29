@@ -1,0 +1,185 @@
+[
+ {
+  "art": "semmelstoppelpilz",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Er steht gern auf **frischen, lockeren bis lehmigen Böden** in Buchen- und Tannenwäldern. Kennst du so eine Ecke, lohnt sich dort der Blick.",
+  "frage": "Welcher Boden passt dem Semmelstoppelpilz?",
+  "antworten": [
+   "frisch, locker bis lehmig",
+   "knochentrockener Flugsand ohne jeden Baum in der Nähe",
+   "dauernd unter Wasser stehender Schlamm"
+  ],
+  "quellen": "Wikipedia „Semmel-Stoppelpilz“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er wächst in **Laub- und Nadelwäldern**. Seine wichtigsten Partner sind die **Rotbuche und die Fichte**, seltener Tanne, Eiche oder Kiefer. Er lebt mit ihnen als **Partner**: Pilz und Wurzel tauschen Stoffe, darum lässt er sich **nicht züchten**."
+  }
+ },
+ {
+  "art": "krause_glucke",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "**Förster** sehen die Glucke mit anderen Augen als Pilzsammler: In Teilen Deutschlands gilt sie auch als **Baumschädling**, weil sie Kiefern von unten her morsch macht.",
+  "frage": "Warum freut sich nicht jeder Förster über eine Glucke?",
+  "antworten": [
+   "Sie macht das Holz der Kiefer morsch.",
+   "Sie frisst die jungen Triebe in den Baumkronen ab.",
+   "Sie vertreibt mit ihrem Geruch alle Waldarbeiter."
+  ],
+  "quellen": "Wikipedia „Krause Glucke“"
+ },
+ {
+  "art": "krause_glucke",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Siehst du eine Glucke an einer Kiefer **direkt an einem Weg, Spielplatz oder Haus**, **sag dem Eigentümer oder Förster Bescheid**. Der Baum kann unten innen morsch sein, und von außen sieht man das oft nicht.",
+  "frage": "Eine Glucke wächst an einer Kiefer neben dem Spielplatz. Was tust du?",
+  "antworten": [
+   "dem Eigentümer oder Förster Bescheid sagen",
+   "den Pilz abschneiden, dann ist der Baum wieder gesund und sicher",
+   "nichts, unter Kiefern kann nie etwas passieren"
+  ],
+  "quellen": "Wikipedia „Krause Glucke“ (Braunfäule durch Wurzel- und Stammwunden)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Die **Breitblättrige Glucke** hat breitere, flachere Lappen und wächst an **Laubbäumen**. Sie ist seltener und ebenfalls essbar. Am Kiefernfuß findet man die Krause Glucke. Sie hat oft **Farbzonen** wie Streifen, ihr fehlen unter dem Mikroskop die kleinen Brücken zwischen den Pilzzellen (**Schnallen**), und sie soll **geschont** werden."
+  }
+ },
+ {
+  "art": "parasol",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Manchmal stehen Parasole in einem Kreis, einem **Hexenring**. Hast du einen gefunden, schau den **ganzen Kreis** ab, auch auf der anderen Seite.",
+  "frage": "Du findest einen Parasol, der Teil eines Hexenrings ist. Was tust du?",
+  "antworten": [
+   "den ganzen Kreis absuchen",
+   "sofort weggehen, weil Hexenringe jeden Sammler krank machen",
+   "alle anderen Pilze zertreten"
+  ],
+  "quellen": "Wikipedia „Gemeiner Riesenschirmling“ (Hexenringe)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er wächst an **Waldrändern, auf Lichtungen und Wiesen** am Wald, oft an hellen Stellen. Er braucht keinen Baum als Partner, sondern lebt von **abgestorbenen Pflanzenresten** im Boden. Er ist ein **Zersetzer**: Er baut abgestorbene Pflanzenreste ab und macht daraus wieder Boden."
+  }
+ },
+ {
+  "art": "parasol",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Zum Trocknen schneidest du Hüte in **3 bis 5 mm** dicke Streifen und trocknest sie bei **40 bis 50 °C**, bis sie **brechen** und nicht mehr biegsam sind. Abgekühlt in ein dichtes Glas, dunkel lagern.",
+  "frage": "Wann sind Parasolstreifen trocken genug?",
+  "antworten": [
+   "wenn sie brechen und nicht mehr biegsam sind",
+   "wenn sie sich noch weich und kühl anfühlen wie frisch geschnitten",
+   "wenn sie im Glas beschlagen"
+  ],
+  "quellen": "gartenjournal.net „Parasolpilze trocknen“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Der Parasol ist **roh giftig**. Man isst ihn nur **gut gegart**, mindestens 15 Minuten. Ein Klassiker ist der **panierte Hut** wie ein Schnitzel, auch er muss gut durchgebraten sein."
+  }
+ },
+ {
+  "art": "parasol",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Manche putzen Pilze gleich im Wald. Bei einem Fund, den du noch prüfen lassen willst, **lass ihn ganz**: Beim Putzen gehen **Merkmale zum Bestimmen** verloren.",
+  "frage": "Du willst deinen Pilz prüfen lassen. Was machst du im Wald?",
+  "antworten": [
+   "ihn ganz lassen und noch nicht putzen",
+   "Stiel und Knolle gleich abschneiden und wegwerfen, damit alles sauber ist",
+   "die Haut vom Hut ziehen"
+  ],
+  "quellen": "NABU „Auf geht’s in die Pilze“"
+ },
+ {
+  "art": "parasol",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Parasole wachsen oft auch an **Straßenrändern**. Die lässt du stehen: Der Hut **reichert Schwermetalle an**.",
+  "frage": "Parasole stehen am Rand einer Landstraße. Was tust du?",
+  "antworten": [
+   "stehen lassen",
+   "mitnehmen, weil Abgase die Pilze besonders würzig machen",
+   "nur waschen, dann ist alles Schädliche weg"
+  ],
+  "quellen": "quellen/wissen/parasol.md Stufe 4, dort geprüft; NABU „Auf geht’s in die Pilze“ (Straßenränder als Fundort)"
+ },
+ {
+  "art": "parasol",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Von **Schnecken oder Maden angefressene** Pilze lässt du stehen. Sie werfen noch **Sporen** ab und sorgen für Nachwuchs.",
+  "frage": "Warum lässt du angefressene Pilze im Wald stehen?",
+  "antworten": [
+   "Sie streuen noch Sporen und sorgen für Nachwuchs.",
+   "Weil angefressene Pilze über Nacht wieder heil und frisch werden.",
+   "Weil man sie nicht anfassen darf."
+  ],
+  "quellen": "NABU „Auf geht’s in die Pilze“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Die **kleinen Schirmlinge** sehen aus wie ein Mini-Parasol. Viele sind giftig, einige wie der **Fleischbräunliche Schirmling** enthalten **dasselbe tödliche Gift wie der Knollenblätterpilz**. Darum: **kleine Schirmlinge nie sammeln**. Vergiftet man sich damit, scheint es nach Erbrechen und Durchfall oft **besser** zu gehen, dann kommt der **Leberschaden**: sofort 112 oder Giftnotruf."
+  }
+ },
+ {
+  "art": "speisemorchel",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Von **getrockneten** Morcheln reichen höchstens **10 g pro Portion**. Erst **einweichen**, dann mindestens **20 Minuten** kochen.",
+  "frage": "Wie viele getrocknete Morcheln gibt es höchstens pro Portion?",
+  "antworten": [
+   "etwa 10 g",
+   "etwa 500 g, denn beim Trocknen verschwindet alles Gift",
+   "so viele wie frische, also eine ganze Schüssel voll"
+  ],
+  "quellen": "Tox Info Suisse, Merkblatt Morcheln (2026)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Hut und Stiel sind **ganz hohl** und bilden zusammen **einen einzigen Hohlraum**. Darum schneidet man jede Morchel **der Länge nach durch**. So sieht man das wichtigste Merkmal. So lässt sie sich auch säubern, denn in Waben und Hohlraum sitzen oft Sand und kleine Tiere. Halbiert kann man sie zum **Trocknen** auffädeln."
+  }
+ },
+ {
+  "art": "fruehjahrslorchel",
+  "stufe": 2,
+  "nr": 3,
+  "fakt": "Sie wächst gern um **Baumstümpfe**, auf **Rindenhaufen**, Holzabfällen und unter **Reisig**. Solche Stellen gibt es auch am Gartenrand: Im Frühling dort hinschauen, wenn Kinder spielen.",
+  "frage": "Wo solltest du im Frühling auf Lorcheln achten?",
+  "antworten": [
+   "bei Stümpfen, Rinde, Holzabfällen und Reisig",
+   "mitten in dichten Seerosenfeldern auf dem Teich",
+   "nur auf schneebedeckten Berggipfeln"
+  ],
+  "quellen": "Wikipedia „Frühjahrs-Giftlorchel“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Sie wächst von **März bis Mai**, oft **einige Wochen vor den Morcheln**. Wer im zeitigen Frühjahr „Morcheln“ findet, prüft besonders genau. Weil sie zur **Morchelzeit** wächst, ist sie für Morchelsammler die größte Gefahr: Jeden Frühjahrsfund einzeln anschauen."
+  }
+ },
+ {
+  "art": "fruehjahrslorchel",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "**Nase und Zunge warnen nicht**: Die Lorchel riecht angenehm pilzig und schmeckt auch so, obwohl sie roh sehr giftig ist. Verlass dich nur auf die Form.",
+  "frage": "Verrät der Geruch, dass die Lorchel giftig ist?",
+  "antworten": [
+   "Nein, sie riecht angenehm pilzig.",
+   "Ja, sie stinkt so stark, dass niemand sie mitnehmen würde.",
+   "Ja, sie riecht immer nach Knoblauch."
+  ],
+  "quellen": "Wikipedia „Frühjahrs-Giftlorchel“ (Geruch, Geschmack)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Ihr Hut sieht aus wie ein **Gehirn**: unregelmäßig, mit **gewundenen Lappen**, rötlich braun bis dunkelbraun, etwa 2 bis 10 cm breit. Der Stiel ist weißlich bis rötlich, runzelig und faltig. Merkspruch gegen die Speisemorchel mit ihren Waben: **„Wabe ja, Hirn nein.“**"
+  }
+ }
+]
