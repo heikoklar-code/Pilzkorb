@@ -536,3 +536,8 @@ Auftrag batch_6b329edac99881909dc1740a7a1aac2f (nicht noch einmal bestellen).
 
 ## Serie 426 (29.12.2026): ein Bild Waldmeister-Buchenwald (nk_waldmeister_7, ersetzt Serie418)
 Von Heiko am 29.12. verlangt. Auftrag batch_6b3331de66f081908dc8d078f96b8098 (nicht noch einmal bestellen).
+
+
+## Serie 427 (29.12.2026): 4 Kräuterbilder neu (baerlauch_3, baerlauch_4, waldmeister_5, loewenzahn_6)
+Von Heiko am 29.12. freigegeben („Alle 5“, das fünfte ist Serie 426).
+Auftrag batch_6b333274d8f08190b8a464720026c908 (nicht noch einmal bestellen).
