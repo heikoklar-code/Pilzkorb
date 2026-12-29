@@ -1,0 +1,369 @@
+[
+ {
+  "art": "reh",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Ein lautes **Bellen** aus dem Gebüsch ist oft kein Hund: Rehe stoßen diesen **Schrecklaut** aus, wenn sie dich bemerkt haben. Nimm dann den Hund an die Leine und geh ruhig weiter.",
+  "frage": "Was bedeutet das Bellen eines Rehs?",
+  "antworten": [
+   "es hat dich bemerkt und warnt",
+   "es bittet Menschen um Futter",
+   "es ruft den Förster um Hilfe"
+  ],
+  "quellen": "Wikipedia „Reh“ (Schrecklaut)"
+ },
+ {
+  "art": "wildschwein",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Wildschweine **suhlen** sich gern in Schlamm. Er trocknet ein und wird dann an Bäumen **abgescheuert**, samt Parasiten.",
+  "frage": "Wozu suhlen sich Wildschweine im Schlamm?",
+  "antworten": [
+   "um Parasiten loszuwerden",
+   "um Wurzeln im Wasser zu finden",
+   "um sich vor dem Jäger unsichtbar zu machen"
+  ],
+  "quellen": "Wikipedia „Wildschwein“ (Suhlen)"
+ },
+ {
+  "art": "wildschwein",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Den **Malbaum** erkennst du an abgeriebener, schlammverschmierter Rinde. Gern nehmen die Tiere **harzige** oder grobe Stämme: So liest man, wo sie leben.",
+  "frage": "Woran erkennst du einen Malbaum?",
+  "antworten": [
+   "an abgeriebener, verschlammter Rinde",
+   "an einem sauber geschnitzten Kreuz",
+   "an frischen Nestern in der Baumkrone"
+  ],
+  "quellen": "Wikipedia „Wildschwein“ (Malbäume)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Wildschweine fressen fast alles: Eicheln, Bucheckern, Wurzeln, Würmer, Mäuse. Darum kommen sie auch in **Gärten und Städte**, angelockt von offenem Kompost, Fallobst und Abfall. Gegen Besuch im Garten hilft ein stabiler, mindestens **1,50 m hoher** und etwa 40 cm eingegrabener **Zaun**."
+  }
+ },
+ {
+  "art": "fuchs",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Der alte Rat, den **Hühnerstall abends zu schließen**, stimmt: Füchse holen Hühner, Gänse und Enten vor allem, wenn sie **Junge** füttern.",
+  "frage": "Wann ist der Fuchs für Hühner besonders gefährlich?",
+  "antworten": [
+   "wenn er Junge füttert",
+   "nur an Weihnachten",
+   "nie, er frisst ausschließlich Beeren"
+  ],
+  "quellen": "Wikipedia „Rotfuchs“ (Beute)"
+ },
+ {
+  "art": "eichhoernchen",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Vergisst ein Eichhörnchen seine **Vorräte**, keimen die Samen im Frühjahr. So pflanzt es nebenbei **neue Bäume**.",
+  "frage": "Was geschieht mit vergessenen Vorräten?",
+  "antworten": [
+   "sie keimen und werden zu Bäumen",
+   "sie verwandeln sich in Pilze",
+   "andere Hörnchen bringen sie zurück ins Haus"
+  ],
+  "quellen": "Wikipedia „Eurasisches Eichhörnchen“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Ihr Nest heißt **Kobel**: eine Kugel aus Zweigen, innen weich gepolstert, hoch im Baum. Dort verbringen sie einen großen Teil des Winters. Der Kobel ist innen etwa **15 cm** weit, und ein Tier nutzt oft **mehrere** Kobel."
+  }
+ },
+ {
+  "art": "eichhoernchen",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Der buschige **Schwanz** ist beim Klettern eine **Balancierhilfe** und beim Springen ein **Steuerruder**.",
+  "frage": "Wozu dient der Schwanz beim Springen?",
+  "antworten": [
+   "als Steuerruder",
+   "als Regenschirm beim Fressen",
+   "als Grabschaufel im Waldboden"
+  ],
+  "quellen": "Wikipedia „Eurasisches Eichhörnchen“"
+ },
+ {
+  "art": "eichhoernchen",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "„**Was Tiere fressen, ist auch für uns gut**“ stimmt nicht: Eichhörnchen fressen sogar **Pilze, die für Menschen giftig** sind.",
+  "frage": "Darfst du Pilze essen, die ein Eichhörnchen frisst?",
+  "antworten": [
+   "nein, Tiere vertragen manches, was uns schadet",
+   "ja, das ist der sicherste Pilztest überhaupt",
+   "ja, wenn man sie vorher kurz wäscht"
+  ],
+  "quellen": "Wikipedia „Eurasisches Eichhörnchen“ (Nahrung)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "**Schwarze Eichhörnchen** sind **keine eigene Art**, sondern nur dunkle Eichhörnchen. In Süddeutschland sieht man sie häufiger. Schwarze Eichhörnchen sind **heimisch**, keine Fremden; ihr Fell ist oft länger und dichter."
+  }
+ },
+ {
+  "art": "igel",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Nachts verrät sich ein Igel oft durchs **Ohr**: leises **Schnaufen und Niesen**, beim Fressen **Schmatzen und Knacken**, bei Gefahr lautes **Fauchen**.",
+  "frage": "Welches Geräusch macht ein Igel bei Gefahr?",
+  "antworten": [
+   "er faucht und schnauft laut",
+   "er singt wie eine Amsel",
+   "er ruft wie ein Kuckuck"
+  ],
+  "quellen": "Wikipedia „Braunbrustigel“ (Lautäußerung)"
+ },
+ {
+  "art": "igel",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Manchmal spuckt ein Igel **schaumigen Speichel** auf seine Stacheln. Das ist kein Zeichen von Tollwut; warum er es tut, ist **nicht ganz geklärt**.",
+  "frage": "Was tut ein Igel beim „Selbstbespeicheln“?",
+  "antworten": [
+   "er verteilt Schaum auf seinen Stacheln",
+   "er löscht damit Brände im Laub",
+   "er baut daraus ein Nest"
+  ],
+  "quellen": "Wikipedia „Braunbrustigel“"
+ },
+ {
+  "art": "igel",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Das alte Bild vom Igel, der **Äpfel auf den Stacheln** heimträgt, täuscht: Früchte bleiben nur **zufällig** hängen, gesammelt werden sie so nicht.",
+  "frage": "Sammelt der Igel Obst auf seinen Stacheln?",
+  "antworten": [
+   "nein, es bleibt nur zufällig hängen",
+   "ja, er legt so seinen Wintervorrat an",
+   "ja, aber nur die roten Äpfel"
+  ],
+  "quellen": "Wikipedia „Braunbrustigel“"
+ },
+ {
+  "art": "dachs",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Ein Dachsbau wird nicht selten **gemeinsam mit dem Fuchs** bewohnt. Störst du den Bau, störst du also womöglich zwei Arten.",
+  "frage": "Wer wohnt manchmal mit dem Dachs im selben Bau?",
+  "antworten": [
+   "der Fuchs",
+   "der Kuckuck",
+   "das Reh"
+  ],
+  "quellen": "Wikipedia „Europäischer Dachs“"
+ },
+ {
+  "art": "feldhase",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Mehr als die **Hälfte** der Feldhasen wird **kein Jahr alt**. Jeder ruhige Platz mit Deckung hilft den Jungen durchzukommen.",
+  "frage": "Wie viele Hasen erleben ihr erstes Jahr nicht?",
+  "antworten": [
+   "mehr als die Hälfte",
+   "nur einer von tausend Tieren",
+   "gar keiner, alle werden sehr alt"
+  ],
+  "quellen": "Wikipedia „Feldhase“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Eine Häsin kann **drei- bis viermal im Jahr** Junge bekommen, vom **Frühjahr bis in den Herbst**. Darum liegen fast das ganze Jahr über Junghasen in Wiesen und Feldern. Die Häsin kann sogar **noch trächtig erneut befruchtet** werden."
+  }
+ },
+ {
+  "art": "feldhase",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Ein Hase sprintet auf kurzer Strecke bis **70 km/h** und springt bis **2 m** hoch. Ein Hund hetzt ihn dabei leicht in Straßen und Zäune: **Leine** nutzen.",
+  "frage": "Wie schnell kann ein Feldhase kurz laufen?",
+  "antworten": [
+   "bis etwa 70 km/h",
+   "höchstens 5 km/h",
+   "über 300 km/h"
+  ],
+  "quellen": "Wikipedia „Feldhase“"
+ },
+ {
+  "art": "kreuzotter",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Den Winter verbringt sie in **Kältestarre**, vier bis sieben Monate lang, oft **mit anderen** Kreuzottern und Reptilien im selben Versteck. Ein gestörtes Quartier trifft viele auf einmal.",
+  "frage": "Wie überwintert die Kreuzotter?",
+  "antworten": [
+   "starr, oft gemeinsam mit anderen",
+   "sie zieht wie die Vögel nach Süden",
+   "sie jagt den ganzen Winter im Schnee"
+  ],
+  "quellen": "Wikipedia „Kreuzotter“"
+ },
+ {
+  "art": "kreuzotter",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Gestört **flieht** sie unter Steine oder ins Kraut. Erst **in die Enge getrieben** zischt sie und beißt. Lass ihr also immer einen Fluchtweg.",
+  "frage": "Was tut eine gestörte Kreuzotter meist zuerst?",
+  "antworten": [
+   "sie flieht in ein Versteck",
+   "sie verfolgt den Wanderer quer durch den Wald",
+   "sie springt aus dem Stand meterweit an"
+  ],
+  "quellen": "Wikipedia „Kreuzotter“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Nach einem Biss: **Ruhe bewahren**, den Gebissenen **hinsetzen oder hinlegen**, den gebissenen Arm oder das Bein **ruhig halten**. **Ringe, Uhren und Armbänder abnehmen**, bevor es anschwillt. Dann den **Notruf 112** wählen oder einen **Giftnotruf** anrufen. Schreib **Uhrzeit** und Verlauf der Beschwerden auf. Ein **Gegengift** gibt es, der Arzt entscheidet, ob es nötig ist."
+  }
+ },
+ {
+  "art": "feuersalamander",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Im Freiland wird ein Feuersalamander **über 20 Jahre** alt. Ein einziges mitgenommenes Tier fehlt dem Bestand also sehr lange.",
+  "frage": "Wie alt kann ein Feuersalamander draußen werden?",
+  "antworten": [
+   "über 20 Jahre",
+   "nur einen Sommer lang",
+   "mehrere hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Feuersalamander“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "**Gesund oder krank?** Salamander mit **Hautwunden oder Geschwüren** oder **tote Salamander** ohne Spuren von Autos können an der **Salamanderpest** gestorben sein. Solche Funde **nicht anfassen**, auch nicht mit dem Schuh, sondern **fotografieren und melden**. Überfahrene Tiere meldet man nicht. Melde sie mit **Foto und Fundort** der Naturschutzbehörde. Im Salamanderwald bleib auf den **Wegen**, steig nicht in Bäche und führe den Hund an der **Leine**."
+  }
+ },
+ {
+  "art": "feuersalamander",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Alchemisten hielten die Fasern des Minerals **Asbest** für das Haar feuerfester Salamander. Heute weiß man: Asbest macht **krank**. Alte Asbestplatten nie selbst sägen oder brechen.",
+  "frage": "Wofür hielten Alchemisten die Asbestfasern?",
+  "antworten": [
+   "für das Haar feuerfester Salamander",
+   "für Fäden aus dem Netz der Kreuzspinne",
+   "für getrocknete Halme vom Schilfrohr"
+  ],
+  "quellen": "Spektrum der Wissenschaft „Asbest: Aufstieg und Fall eines Wunderwerkstoffs“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Aus Drüsen in der Haut kommt ein **Gift**. Für die **Haut** des Menschen ist es harmlos, aber in **Augen, Mund und Nase** brennt es stark. Darum: **nicht anfassen**. Wer ihn doch berührt hat, wäscht sich gründlich die **Hände** und reibt sich vorher **nicht die Augen**. Dass er **Brunnen** vergifte oder mit seinem **Atem** töte, ist Aberglaube."
+  }
+ },
+ {
+  "art": "erdkroete",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Eine Erdkröte wird draußen **zehn bis zwölf Jahre** alt. Wer ihr einmal einen Unterschlupf schenkt, hat oft **jahrelang** eine Mitbewohnerin.",
+  "frage": "Wie alt wird eine Erdkröte draußen etwa?",
+  "antworten": [
+   "zehn bis zwölf Jahre",
+   "nur wenige Wochen",
+   "etwa hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Erdkröte“"
+ },
+ {
+  "art": "erdkroete",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Im Mittelalter galt die Kröte als **hässlichstes Tier**, konnte den **Teufel** verkörpern, aber auch ein schützender **Hausgeist** sein. Heute wissen wir: Sie ist ein Nützling.",
+  "frage": "Als was konnte die Kröte früher gelten?",
+  "antworten": [
+   "als schützender Hausgeist",
+   "als Zugvogel, der den Frühling bringt",
+   "als Heilmittel, das man roh essen muss"
+  ],
+  "quellen": "Wikipedia „Erdkröte“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Hinter den Augen sitzen große **Ohrdrüsen**. Bei Stress geben sie ein **Schutzsekret** ab. Auf der Haut ist es für Menschen harmlos, in **Augen und Mund** reizt es aber. Wer eine Kröte getragen hat, **wäscht sich danach die Hände**. **Warzen** bekommst du davon nicht, die kommen beim Menschen von **Viren**. Die Warzen der Kröte sind **Drüsen** mit Schutzsekret."
+  }
+ },
+ {
+  "art": "ringelnatter",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Nicht mit der **Blindschleiche** verwechseln: Die ist eine Echse mit **beweglichen Lidern**, glatt glänzend, ohne die gelben Halbmonde.",
+  "frage": "Woran unterscheidest du die Blindschleiche?",
+  "antworten": [
+   "sie kann blinzeln und hat keine Halbmonde",
+   "sie hat zwei leuchtend gelbe Flecken am Kopf",
+   "sie schwimmt nur und kommt nie an Land"
+  ],
+  "quellen": "quellen/wissen/blindschleiche.md (geprüft)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Typisch sind zwei **gelbe, scharf umrandete Halbmonde am Hinterkopf**, dazu **runde Pupillen**. Der Rücken ist meist grau mit dunklen Flecken. Erwachsene Tiere sind meist **80 bis 120 cm** lang. Die **Kreuzotter** hat dagegen ein **Zickzackband** und **senkrechte** Pupillen."
+  }
+ },
+ {
+  "art": "ringelnatter",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Früher duldete man die Ringelnatter gern als **„Hausschlange“**. Diese Haltung zu bewahren heißt: ihr am Hof wieder Platz lassen.",
+  "frage": "Wie sah man die Ringelnatter früher oft?",
+  "antworten": [
+   "als harmlose Hausschlange, die man duldete",
+   "als Drachen, den man jagen musste",
+   "als Speise für Festtage"
+  ],
+  "quellen": "Wikipedia „Ringelnatter“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die Ringelnatter ist **ungiftig** und für Menschen **völlig ungefährlich**. Trotzdem **nicht anfassen**: Sie ist geschützt, und sie wehrt sich mit einer **stinkenden Flüssigkeit**. Die Rote Liste führt sie als **gefährdet**, vor allem durch trockengelegte Feuchtgebiete, ausgebaute Gewässer und den **Verkehr**."
+  }
+ },
+ {
+  "art": "blindschleiche",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "„Der Schwanz **wächst nach**“ stimmt bei ihr nicht: Ein abgeworfener Schwanz bleibt **kurz**, anders als bei Eidechsen.",
+  "frage": "Wächst der abgeworfene Schwanz nach?",
+  "antworten": [
+   "nein, er bleibt verkürzt",
+   "ja, jedes Jahr ein Stück länger",
+   "ja, sogar mit zwei Spitzen"
+  ],
+  "quellen": "Wikipedia „Blindschleiche“"
+ },
+ {
+  "art": "blindschleiche",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "In Gefangenschaft wurde eine Blindschleiche **46 Jahre** alt. Draußen erreicht sie das wohl kaum, aber sie ist kein Eintagstier.",
+  "frage": "Wie alt wurde eine Blindschleiche in Obhut?",
+  "antworten": [
+   "46 Jahre",
+   "nur drei Wochen",
+   "500 Jahre"
+  ],
+  "quellen": "Wikipedia „Blindschleiche“"
+ },
+ {
+  "art": "blindschleiche",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Fachlich gesehen ist sie ein Jäger von **Nacktschnecken**, besonders **Ackerschnecken**. Ein Grund, sie im Garten zu bewahren.",
+  "frage": "Welche Schnecken frisst sie besonders gern?",
+  "antworten": [
+   "Ackerschnecken",
+   "nur große Weinbergschnecken mit dickem Haus",
+   "Meeresschnecken"
+  ],
+  "quellen": "Wikipedia „Blindschleiche“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Den Winter verbringt sie in **frostfreien Löchern**, oft mit **5 bis 30 anderen** zusammen. Anfang **April** kommt sie heraus. Die Jungen kommen **Mitte Juli bis Ende August** zur Welt, meist **8 bis 12**. Sie durchstoßen sofort ihre dünne Eihülle. Ein Weibchen bekommt oft **nur jedes zweite Jahr** Nachwuchs, darum erholt sich ein Bestand nur **langsam**."
+  }
+ }
+]
