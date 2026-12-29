@@ -577,3 +577,7 @@ Auftrag batch_6b33820260c48190b04fba950b14c2a6 (nicht noch einmal bestellen).
 ## Serie 447 (29.12.2026): 32 Bilder zu den neuen Erzählungen (gs_<k>_<Kapitel>)
 Von Heiko am 29.12. freigegeben, geschätzt rund 15 US-Cent.
 Auftrag batch_6b3383e69a7c81909166c193ced8a28e (nicht noch einmal bestellen). Abholen: python3 quellen/bilder_api.py ORDNER --holen <Auftrag>; danach Mitte auf 4:3 schneiden, als img/geschichten/<k>_<n>.webp (480x360).
+
+## Serie 448 (29.12.2026): 5 Naturkunde-Bilder neu (Reh 4, Eichhörnchen 6, Waldameise 6, Hirschkäfer 7, Tagpfauenauge 5)
+Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
+Auftrag batch_6b338642155c819090ea26624a403355 (nicht noch einmal bestellen).
