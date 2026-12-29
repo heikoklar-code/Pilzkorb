@@ -1,0 +1,188 @@
+[
+ {
+  "art": "vogelmiere",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Auch das **Hornkraut** wächst als weißblühendes Polster. Es ist aber **rundum behaart**, und seine Blütenblätter sind **höchstens bis zur Mitte** gespalten.",
+  "frage": "Woran erkennst du das Hornkraut?",
+  "antworten": [
+   "es ist rundum behaart, nicht nur in einer Linie",
+   "es ist völlig kahl und hat rote Blüten",
+   "es hat stachelige, derbe Blätter wie eine Distel"
+  ],
+  "quellen": "BayCEER Steckbrief Cerastium fontanum",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Ein ähnliches Kraut am selben Platz ist der giftige **Acker-Gauchheil**. Darum prüft man **jeden Trieb** auf die Haarlinie, bevor er in den Korb kommt. Ohne Blüte entscheidet die **Haarlinie**: Beim Gauchheil fehlt sie."
+  }
+ },
+ {
+  "art": "vogelmiere",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Ihr Name kommt wohl daher, dass **Vögel** Kraut und Samen gern fressen. Auch **Ziervögeln und Nagetieren** kann man sie als **Frischfutter** geben, ungespritzt und in kleiner Menge.",
+  "frage": "Wem kannst du Vogelmiere als Frischfutter geben?",
+  "antworten": [
+   "Ziervögeln und Nagetieren",
+   "nur Fischen im Gartenteich",
+   "keinem Tier, sie ist hochgiftig"
+  ],
+  "quellen": "Wikipedia „Vogelmiere“ (Vogelfutter)"
+ },
+ {
+  "art": "wilde_moehre",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Die **Schafgarbe** wird leicht für eine Dolde gehalten. Sie ist aber ein **Korbblütler**: Jedes „Blütchen“ ist ein kleines Körbchen, und die Stiele gehen **nicht alle von einem Punkt** aus.",
+  "frage": "Warum ist die Schafgarbe keine Dolde?",
+  "antworten": [
+   "ihre Stiele gehen nicht alle von einem Punkt aus",
+   "sie blüht immer nur knallrot",
+   "sie wächst ausschließlich unter Wasser"
+  ],
+  "quellen": "Uni Konstanz/KIT Skript Apiaceae; gesundheit.gv.at „Schafgarbe“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Ihr Stängel ist **borstig behaart** und voll, ohne rote Flecken. Die Blätter sind fein gefiedert und riechen zerrieben **nach Möhre**. Zum sicheren Bestimmen müssen **Haare, Geruch, Hüllblätter** und das spätere Vogelnest **zusammen** passen, die Mohrenblüte kann auch **fehlen**."
+  }
+ },
+ {
+  "art": "wilde_moehre",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Wer im Garten **eigenes Möhrensaatgut** gewinnen will, muss aufpassen: Gartenmöhren **kreuzen sich** mit der Wilden Möhre, und die Nachkommen werden holzig.",
+  "frage": "Warum ist Möhrensaatgut nahe Wilden Möhren heikel?",
+  "antworten": [
+   "sie kreuzen sich miteinander",
+   "die wilden Möhren fressen die Samen auf",
+   "Samen keimen dort nur im Winter"
+  ],
+  "quellen": "diyseeds.org „Karotte“ (Saatgutgewinnung)"
+ },
+ {
+  "art": "wilde_moehre",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Mit dem Saft ihrer Nachfahrin, der **Gartenmöhre**, färbte man früher die blasse **Winterbutter** gelb.",
+  "frage": "Wozu nahm man früher Möhrensaft in der Milchkammer?",
+  "antworten": [
+   "um blasse Winterbutter gelb zu färben",
+   "um die Milch vor dem Sauerwerden für Jahre zu schützen",
+   "um Käse hart wie Holz zu machen"
+  ],
+  "quellen": "J. Twamley, Dairy (1816), zitiert bei researchingfoodhistory.blogspot.com",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Der **Gefleckte Schierling** hat einen **kahlen, hohlen** Stängel mit **rotbraunen Flecken** und riecht nach **Mäuseharn**. Er ist tödlich giftig. Sein Gift kann sogar **durch die Haut** aufgenommen werden."
+  }
+ },
+ {
+  "art": "maedesuess",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Der **Wald-Geißbart** hat auch cremeweiße Federbüschel. Er wächst an schattigen Waldrändern, seine Blätter sind **mehrfach gefiedert** und haben **keine** winzigen Zwischenblättchen.",
+  "frage": "Woran unterscheidest du den Wald-Geißbart?",
+  "antworten": [
+   "mehrfach gefiederte Blätter ohne Zwischenblättchen",
+   "runde Blätter, die wie Seerosen auf dem Wasser liegen",
+   "er blüht leuchtend blau"
+  ],
+  "quellen": "gartenjournal.net „Wald-Geißbart“; naturadb.de Aruncus dioicus"
+ },
+ {
+  "art": "maedesuess",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Die Blütenstände lassen sich auch für später **trocknen**: **locker** ausbreiten, **schattig und luftig**, dann dunkel und trocken lagern.",
+  "frage": "Wie trocknest du Mädesüßblüten?",
+  "antworten": [
+   "locker, schattig und luftig",
+   "dicht gestapelt in einer feuchten Kiste",
+   "in praller Sonne auf dem Autodach"
+  ],
+  "quellen": "utopia.de „Mädesüß“ (Ernten und trocknen); quellen/wissen/maedesuess.md"
+ },
+ {
+  "art": "maedesuess",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Mädesüß wirbt mit **Duft und Pollen**. Vor allem **Bienen** holen sich hier reichlich **Blütenstaub** als Eiweißfutter.",
+  "frage": "Was holen Bienen vor allem vom Mädesüß?",
+  "antworten": [
+   "viel Pollen",
+   "Harz für den Bau ihrer Waben",
+   "süßen Honig, den die Pflanze fertig anbietet"
+  ],
+  "quellen": "Wikipedia „Echtes Mädesüß“ (Bestäubung)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die Blätter sind **gefiedert**: Zwischen den größeren gezähnten Blättchen sitzen **ganz kleine**. Unten sind sie oft **weißfilzig**. Fachleute nennen das **unterbrochen gefiedert**: bis zu **5 Paare** größerer Blättchen und ein großes **Endblättchen**. Das Mädesüß gehört zu den **Rosengewächsen**."
+  }
+ },
+ {
+  "art": "maedesuess",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Schon in der **Eisenzeit** nutzte man Mädesüß zum **Färben von Stoffen**. Ein Kraut vom Bachufer war also auch Handwerksstoff.",
+  "frage": "Wozu nutzte man Mädesüß schon in der Eisenzeit?",
+  "antworten": [
+   "zum Färben von Stoffen",
+   "zum Schmieden von Schwertern",
+   "als Mörtel für Hausmauern"
+  ],
+  "quellen": "Wikipedia „Echtes Mädesüß“ (Färbemittel)"
+ },
+ {
+  "art": "fingerhut",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Sogar in einer **Gärtnerei** wurden Fingerhut-Jungpflanzen aus Versehen als **Borretsch** verkauft. Verlass dich beim Essen nie auf ein **Schildchen**, wenn die Pflanze noch keine Blüte hat.",
+  "frage": "Was geschah in einer Tiroler Gärtnerei?",
+  "antworten": [
+   "Fingerhut wurde als Borretsch verkauft",
+   "Borretsch wurde als Fingerhut vernichtet",
+   "Fingerhut wurde als Kartoffel gepflanzt"
+  ],
+  "quellen": "tirol.orf.at „Rückruf: Fingerhut statt Borretsch“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Der Rote Fingerhut ist **sehr giftig**. Seine Stoffe wirken auf das **Herz**. Blätter, Blüten und Samen kommen **nie** in den Mund. Gerade ohne Blüte sieht er **Borretsch**, Beinwell und Königskerze ähnlich."
+  }
+ },
+ {
+  "art": "gaensebluemchen",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Im **Mittelalter** hieß es „Consolida minor“ und galt als **Wundkraut**. Belegt ist die Wirkung nicht; mehr dazu in der Heilkunde.",
+  "frage": "Wofür galt das Gänseblümchen im Mittelalter?",
+  "antworten": [
+   "als Kraut für Wunden",
+   "als giftiges Unkraut, das man verbrennen musste",
+   "als Zauberblume gegen Gewitter"
+  ],
+  "quellen": "Wikipedia „Gänseblümchen“ (Geschichte)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Bei **Regen** und in der **Nacht** macht es sein Köpfchen **zu**. Pflücke darum, wenn es trocken ist und die Blüten offen sind. Auch bei **trübem, kaltem** Wetter bleiben die Köpfchen oft zu."
+  }
+ },
+ {
+  "art": "gaensebluemchen",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Ein alter Glaube: Wer im Frühling die **ersten drei Gänseblümchen** isst, bleibe das Jahr über ohne **Fieber und Zahnweh**. Bewiesen ist das **nicht**, ein hübsches Frühlingsritual bleibt es trotzdem.",
+  "frage": "Was sollten die ersten drei Gänseblümchen bewirken?",
+  "antworten": [
+   "ein Jahr ohne Fieber und Zahnweh",
+   "dass man eine ganze Ernte lang nie wieder Hunger hat",
+   "dass der Garten ohne Gießen blüht"
+  ],
+  "quellen": "Wikipedia „Gänseblümchen“ (Volksglaube)"
+ }
+]
