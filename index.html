@@ -1955,7 +1955,7 @@ const VF_AB=25,VF_TALER=15;
 const fuehren=()=>{if(sicherN()<VF_AB||st.vf===st.lvl)return;st.vf=st.lvl;st.taler=(st.taler||0)+VF_TALER;save();hud();tune([880,1100,1320]);renderHut()};
 const vfHtml=()=>sicherN()<VF_AB?'':`<div class="gtisch"><div class="gg" aria-hidden="true">🐦</div><div class="gi"><b>Vogelführung am Morgen</b>`+(st.vf===st.lvl?`<span>Deine Gäste haben gestaunt, wie du jede Stimme erkennst, und ${VF_TALER} Taler dagelassen. Im nächsten Monat führst du wieder.</span>`:`<span>Deine Gäste möchten mit dir in den Wald und die Vogelstimmen kennenlernen.</span><button class="go" type="button" data-vf="1">Führung machen: ${VF_TALER} Taler</button>`)+'</div></div>';
 const gastHtml=()=>{const g=gastSt(),L=gastDa(),frei=L.filter(k=>!g.d.some(d=>d&&d.k===k)),knopf=(i,k,alt)=>`<button class="go${alt?' alt':''}" type="button" data-serv="${i}:${k}">${bRec('kb',k).n}: ${gastPreis(k,g.w[i])} Taler</button>`;
-  return `<div class="lgrp gast"><p class="hint">Hier essen deine Gäste. Wer sein Wunschgericht bekommt, zahlt meist mehr. Wer etwas anderes bekommt, zahlt nur den halben Preis. Jedes Gericht kommt nur einmal auf den Tisch. Im nächsten Monat kommen neue Wünsche. Du hast <b>${st.taler||0} Taler</b>.</p>`+
+  return `<div class="lgrp gast"><p class="hint">Hier essen deine Gäste. Wer sein Wunschgericht bekommt, zahlt meist mehr. Wer etwas anderes bekommt, zahlt nur den halben Preis. Jedes Gericht kommt nur einmal auf den Tisch. In den nächsten Monat geht es erst, wenn alle gegessen haben, dann kommen neue Wünsche. Du hast <b>${st.taler||0} Taler</b>.</p>`+
   (L.length?'':'<p>Dein Lager ist noch leer. Koch zuerst etwas in der Küche.</p>')+vfHtml()+
   GAST.map(([n,ic],i)=>{const d=g.d[i],w=bRec('kb',g.w[i]),andere=frei.filter(k=>k!==g.w[i]);
     return `<div class="gtisch"><div class="gg" aria-hidden="true">${NBI[ic]?`<img src="img/motive/${NBI[ic]}.webp" alt="">`:ic}</div><div class="gi"><b>${n}</b>`+(d?`<span>Hat ${bRec('kb',d.k).n} gegessen und ${d.t} Taler dagelassen. ${d.k===g.w[i]?'Genau das Richtige!':'Danke, das war gut.'}</span>`:
@@ -2005,7 +2005,7 @@ const htDot=k=>{try{
   if(k==='bastel')return bastelDot();
   if(k==='kueche')return bDot('kb');if(k==='kraeuter')return bDot('hk');
   if(k==='haltbar')return !!(st.weck&&st.lvl>st.weck.lvl)||(st.einm||[]).some(x=>st.lvl>x.m);
-  if(k==='gast'){const g=gastSt(),L=gastDa();return g.w.some((k,i)=>!g.d[i]&&L.includes(k)&&!g.d.some(d=>d&&d.k===k))}
+  if(k==='gast'){const g=gastSt(),L=gastDa();return g.d.some(d=>!d)&&L.some(k=>!g.d.some(d=>d&&d.k===k))}
   if(k==='gesch')return erzNew();
   }catch(e){}return false};
 const lernenHtml=()=>wbBookHtml();
@@ -4974,7 +4974,10 @@ const goOrt=o=>{zu();if(o==='hof'){showHof();return}
   if(alt!==o){st.map.pos={...st.pos};st.maps[alt]=st.map;st.ort=o;st.map=st.maps[o]||null}
   if(!st.map||st.map.lvl!=null&&st.map.lvl!==st.lvl)genMap();else{useMap(mapMo());if(alt!==o)st.pos={...(st.map.pos||START)}}
   drawMap();save();say(st.ort==='wiese'?`<b>Die Kräuterwiese im ${MON[mon()]}.</b> Tipp eine Stelle an, um dort zu suchen.`:`<b>Der Wald im ${MON[mon()]}.</b> Tipp eine Fundstelle an, um dort zu suchen.`)};
-const monat=()=>{const hof=$('hofP').style.display==='block'||$('hutP').style.display==='grid';zu();nextArea();if(hof)showHof()};
+// Weiter geht es erst, wenn alle Gäste gegessen haben (nur wenn die Gaststube schon offen ist)
+const gastOffen=()=>tabOk('gast')?gastSt().d.filter(d=>!d).length:0;
+const monat=()=>{const n=gastOffen();if(n){zu();htab='gast';hr='gast';renderHut(`Erst bekommen alle Gäste etwas zu essen, dann geht es in den nächsten Monat. ${n===1?'Ein Gast wartet':n+' Gäste warten'} noch. Es darf auch etwas anderes sein als gewünscht.`);$('hutP').style.display='grid';$('hutC').scrollTop=0;beep(260,.2,'square',200);return}
+  const hof=$('hofP').style.display==='block'||$('hutP').style.display==='grid';zu();nextArea();if(hof)showHof()};
 const raumAuf=k=>{const vonHof=$('hofP').style.display!=='none';if(k==='stube'){openHut();return}zu();wqQ=null;vqQ=null;lastRes=lastRes||[];hr=k;htab=null;wbV=null;bx=null;renderHut();$('hutP').style.display='grid'};
 
 // ---------- Der Hof (Startbild) ----------
