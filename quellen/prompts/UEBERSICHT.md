@@ -592,3 +592,6 @@ Auftrag batch_6b33874a674481908830c3f15a5f422b (nicht noch einmal bestellen).
 
 ## Serie 451 (29.12.2026): 2 Raumbilder Gaststube mit fünf Gästen, neuer Versuch
 Von Heiko am 29.12. freigegeben, rund 9 US-Cent. Auftrag batch_6b338a053fb8819094e6b47200264ca4 (nicht noch einmal bestellen).
+
+## Serie 452 (29.12.2026): 5 Probebilder Gerichte zum Gast gedreht (Gaststube)
+Von Heiko am 29.12. freigegeben (danach bei gutem Ergebnis alle 300, grob 2 US-Dollar). Auftrag batch_6b3391a347bc819091c5a52f07d16776 (nicht noch einmal bestellen).
