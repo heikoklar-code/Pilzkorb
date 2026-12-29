@@ -569,3 +569,7 @@ Freigabe wie Serie 433. Auftrag batch_6b336d26b1b0819080bcaf59a66413b7 (nicht no
 ## Serie 439 (29.12.2026): 2 Tierbilder neu (Eichhörnchen 3, Wildschwein 3)
 Von Heiko am 29.12. freigegeben, rund 0,8 US-Cent.
 Auftrag batch_6b337c481db08190be2b7a3eb288bf11 (nicht noch einmal bestellen).
+
+## Serie 446 (29.12.2026): 35 Insektenbilder zu den Stufen (Waldameise, Honigbiene, Hirschkäfer, Tagpfauenauge, Erdhummel)
+Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
+Auftrag batch_6b33820260c48190b04fba950b14c2a6 (nicht noch einmal bestellen).
