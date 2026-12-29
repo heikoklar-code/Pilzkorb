@@ -2114,7 +2114,7 @@ const RAUM={
  gast:{n:'Gaststube',bild:[],s:[]},
  vorrat:{n:'Vorrat',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['haltbar','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
  kraeuter:{n:'Offizin',bild:[],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',500,274,[505,215,125,65],[604,236]]]},
- bastel:{n:'Bastelstube',bild:[['schaeferin',520,26,270]],s:[['bastel','Filzen am Tisch',600,236,[560,170,230,150],[770,186]],['bastel','Die Schäferin fragen',424,78,[455,80,130,270],[574,100]]]},
+ bastel:{n:'Dönz',bild:[['schaeferin',520,26,270]],s:[['bastel','Filzen am Tisch',600,236,[560,170,230,150],[770,186]],['bastel','Die Schäferin fragen',424,78,[455,80,130,270],[574,100]]]},
  markt:{n:'Markt',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
   s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
 const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat','haltbar'],kraeuter:['kraeuter'],bastel:['bastel'],markt:['markt']};
@@ -5412,7 +5412,7 @@ const werkZeig=()=>{const c=$('werkC');let h='';
     else if(wk.ph==='sehen')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n,blatt)}</div><div><p><b>Schau zu. Schritt ${wk.n+1} von ${p.s.length}</b></p><p class="bubble">${p.s[wk.n]}.</p><button class="go" type="button" data-w="weiter">${wk.n+1<p.s.length?'Weiter':'Jetzt selbst'}</button></div></div>`;
     else if(wk.ph==='zeug')h=kopf(p.n,'p:'+k)+`<div class="wbb"><p><b>Was legst du dir auf die Werkbank?</b> Tippe alles an, was du brauchst, und dann auf „Fertig“.</p><div class="acts bchips">${wk.opts.map((o,i)=>`<button class="go${wk.sel[i]?'':' alt'}" type="button" data-w="w:${i}" aria-pressed="${!!wk.sel[i]}">${o}</button>`).join('')}</div>${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<button class="go" type="button" data-w="pruef">Fertig</button></div>`;
     else if(wk.ph==='ord')h=kopf(p.n,'p:'+k)+`<div class="wzwei"><div class="wbild">${schrittBild(k,wk.n-1,blatt)}</div><div><p><b>In welcher Reihenfolge?</b> Tippe den jeweils nächsten Schritt an.</p>${wk.n?`<p class="hn">${wk.n} von ${p.s.length} geschafft</p>`:''}${wk.msg?`<p class="wqr">${wk.msg}</p>`:''}<div class="wqo">${wk.ord.filter(i=>i>=wk.n).map(i=>`<button class="go alt" type="button" data-w="o:${i}">${p.s[i]}</button>`).join('')}</div></div></div>`;
-    else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p class="wqr"><b>${wk.msg}</b></p><button class="go" type="button" data-w="liste">${p.g==='bastel'?'Zur Bastelstube':'Zur Werkbank'}</button></div></div>`}
+    else h=kopf(p.n,'liste')+`<div class="wzwei"><div class="wbild">${planBild(k,'wgross')}</div><div><p class="wqr"><b>${wk.msg}</b></p><button class="go" type="button" data-w="liste">${p.g==='bastel'?'Zur Dönz':'Zur Werkbank'}</button></div></div>`}
   c.innerHTML=h;hwNachZeig()};
 const werkbank=()=>{st.werk=st.werk||{};$('werkP').style.display='grid';wk=null;werkZeig();$('werkC').scrollTop=0};
 // Ausführlicher Bauplan zum Nachbauen (PDF im Ordner bauplaene/)
@@ -5722,10 +5722,10 @@ const OFFIZIN_BILD='img/raeume/offizin_alt.webp';
 const offizinZeig=()=>zeig('<span class="offz"><b>Willkommen in der Offizin!</b><br>So hieß früher der Arbeits- und Verkaufsraum der Apotheke, vom lateinischen <i>officina</i>, Werkstatt. Kaiser Friedrich II. trennte um 1240 in Sizilien die Berufe: Der Arzt verordnet, der Apotheker bereitet zu.</span>',
   OFFIZIN_BILD?`<img src="${OFFIZIN_BILD}" alt="Apotheke im Mittelalter" style="width:100%;border-radius:10px">`:S.schafgarbe||'🌿',{btn:'Eintreten'});
 
-// ---------- Bastelstube: Filzen (Blaupausen wie an der Werkbank, die Schäferin erklärt) ----------
+// ---------- Dönz: Filzen (Blaupausen wie an der Werkbank, die Schäferin erklärt) ----------
 const BASTMAT=['wolle','seife','schmierseife'];
 Object.assign(MAT,{wolle:{img:'schafwolle_roh',n:'Schafwolle',e:'Knäuel',t:4},seife:{img:'kernseife',n:'Feste Seife',e:'Stück',t:2},schmierseife:{img:'mat_schmierseife',n:'Schmierseife',e:'Glas',t:2}});
-ORT.bastel='liegt in der Bastelstube';ORT.bank='liegt in der Stube auf der Bank';ORT.ofen='stehen im Winter in der Stube am Ofen';
+ORT.bastel='liegt in der Dönz';ORT.bank='liegt in der Stube auf der Bank';ORT.ofen='stehen im Winter in der Stube am Ofen';
 const GRUND=[['fz_g1','Rohwolle waschen','Grobes herauszupfen. Die Wolle 20 bis 30 Minuten in 40 bis 45 °C warmes Wasser mit mildem Wollwaschmittel legen, nicht rühren, nicht reiben. Zwei- bis dreimal gleich warm spülen.'],
   ['fz_g2','Trocknen','Sanft ausdrücken, nicht wringen, und flach im Schatten trocknen.'],
   ['fz_g3','Kämmen','Wenig trockene Wolle auf eine Handkarde legen und mit der zweiten 4 bis 6 Mal darüberstreichen, bis die Fasern gleich liegen.'],
