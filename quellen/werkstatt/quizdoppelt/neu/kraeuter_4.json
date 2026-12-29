@@ -1,0 +1,152 @@
+[
+ {
+  "art": "scharbockskraut",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Nach Regen lagen die weißen **Brutknöllchen** manchmal in Mengen am Boden. Früher hielt man sie für vom Himmel gefallenes Korn und nannte sie **„Himmelsgerste“**. Essen darf man sie **nicht**.",
+  "frage": "Was war die „Himmelsgerste“ wirklich?",
+  "antworten": [
+   "die Brutknöllchen des Scharbockskrauts",
+   "echte Gerste, die ein Sturm verweht hatte",
+   "kleine Hagelkörner aus Eis"
+  ],
+  "quellen": "uol.de Kattmann „Scharbock“"
+ },
+ {
+  "art": "scharbockskraut",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Als **Zierpflanze** passt es unter Sträucher und in den Rasen: Es blüht früh und **verschwindet später von selbst**, man muss nichts abschneiden.",
+  "frage": "Wofür taugt Scharbockskraut im Garten?",
+  "antworten": [
+   "als früher Bodenschmuck unter Sträuchern",
+   "als Gemüse, das man den ganzen Sommer erntet",
+   "als Hecke gegen den Wind"
+  ],
+  "quellen": "Wikipedia „Scharbockskraut“ (Zierpflanze)"
+ },
+ {
+  "art": "schluesselblume",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Wer im eigenen Garten schon Schlüsselblumen hat, kann alte, dichte **Horste** nach der Blüte vorsichtig **teilen** und so vermehren. Wilde Pflanzen bleiben unberührt.",
+  "frage": "Wie vermehrst du Schlüsselblumen aus dem Garten?",
+  "antworten": [
+   "dichte Horste nach der Blüte teilen",
+   "Blätter in ein Glas Wasser auf die Fensterbank stellen",
+   "Blüten pflücken und in die Erde stecken"
+  ],
+  "quellen": "gartenjournal.net „Primeln vermehren“"
+ },
+ {
+  "art": "schluesselblume",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "In **England** würzte man mit den Blüten einen alten **Landwein**. Dafür pflückte man sie in Mengen. Heute ist das bei wilden Blumen **verboten**.",
+  "frage": "Wozu nahm man in England früher die Blüten?",
+  "antworten": [
+   "um einen alten Landwein zu würzen",
+   "um das Dach gegen Regen abzudichten",
+   "als Ersatz für Mehl beim Brotbacken"
+  ],
+  "quellen": "woodlandtrust.org.uk „Cowslip“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Sie ist **besonders geschützt**. Du darfst sie **nicht pflücken und nicht ausgraben**. Früher hat man sie gepflückt, als es noch viel mehr Wiesen mit ihr gab. Diese Regel von früher gilt heute **nicht mehr**."
+  }
+ },
+ {
+  "art": "schluesselblume",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Fertige Mittel und Tees aus Schlüsselblumen gibt es für **Husten**. Die Pflanzen dafür werden **angebaut oder eingeführt**; wie man sie anwendet, steht in der Heilkunde.",
+  "frage": "Woher stammen Schlüsselblumen für Hustenmittel?",
+  "antworten": [
+   "aus Anbau oder Einfuhr",
+   "aus jeder Wiese, wo man gerade welche findet",
+   "aus Naturschutzgebieten"
+  ],
+  "quellen": "quellen/wissen/schluesselblume.md (Stufe 6, dort geprüft)"
+ },
+ {
+  "art": "sauerampfer",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Der **Stumpfblättrige Ampfer** ist groß, bis über **1 Meter**, mit **breiten, welligen** Blättern **ohne** die zwei spitzen Pfeil-Zipfel.",
+  "frage": "Woran erkennst du den Stumpfblättrigen Ampfer?",
+  "antworten": [
+   "breite wellige Blätter ohne spitze Zipfel",
+   "winzige Nadeln wie bei der Fichte",
+   "er klettert an Zäunen hoch"
+  ],
+  "quellen": "naturadb.de Rumex obtusifolius",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Ein Blatt schmeckt **sauer**, etwas wie ein grüner Apfel. Das kommt von der **Oxalsäure**. Koste erst, wenn du die Pflanze **sicher erkannt** hast. Probiere **keine unbekannten** Pflanzen: Manche Gifte merkt man erst später."
+  }
+ },
+ {
+  "art": "sauerampfer",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Schon **Ägypter, Griechen und Römer** aßen Sauerampfer, um **fettreiche Festmahle** auszugleichen.",
+  "frage": "Wozu aßen die Römer Sauerampfer beim Festmahl?",
+  "antworten": [
+   "als Ausgleich zu fettem Essen",
+   "um danach schneller einschlafen zu können",
+   "als Salz für den Wein"
+  ],
+  "quellen": "Wikipedia „Wiesen-Sauerampfer“ (Geschichte)"
+ },
+ {
+  "art": "beinwell",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Das **Lungenkraut** blüht auch in Blau und Rosa, ist aber viel kleiner und hat meist **hell gefleckte** Blätter. Es blüht früh im Jahr.",
+  "frage": "Woran erkennst du das Lungenkraut?",
+  "antworten": [
+   "meist an hell gefleckten Blättern",
+   "an gelben Blüten in großen flachen Dolden",
+   "an kletternden Trieben mit Ranken"
+  ],
+  "quellen": "naturadb.de Pulmonaria officinalis; bionity.com „Echtes Lungenkraut“"
+ },
+ {
+  "art": "beinwell",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Lange fütterte man dem Vieh den **Futter-Beinwell**, eine Kreuzung. Wegen der Leberstoffe lässt man das heute besser.",
+  "frage": "Wofür wurde der Futter-Beinwell gezüchtet?",
+  "antworten": [
+   "als Futter für das Vieh",
+   "als Zierbaum für Parks und Alleen",
+   "als Zuckerpflanze für die Küche"
+  ],
+  "quellen": "Wikipedia „Echter Beinwell“ (Futter-Beinwell)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Beinwell enthält **Pyrrolizidinalkaloide**. Diese Stoffe können die **Leber schädigen**. Er ist deshalb **kein Gemüse** für den Teller. Ältere Blätter wurden in Teilen Österreichs früher sogar dem **Tabak** beigemischt. Das macht man nicht mehr."
+  }
+ },
+ {
+  "art": "buschwindroeschen",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Bestäubt wird es vor allem von **Fliegen und Bienen**. So bekommen frühe Insekten Futter, ehe die Bäume Schatten werfen.",
+  "frage": "Wer bestäubt das Buschwindröschen?",
+  "antworten": [
+   "vor allem Fliegen und Bienen",
+   "nur der Wind, Insekten kommen nie",
+   "Vögel, die Nektar aus dem Blatt trinken"
+  ],
+  "quellen": "waldwissen.net „Wald im Blütentaumel“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Es blüht im **März und April**, **bevor die Bäume Laub tragen**. Unter einer belaubten **Rotbuche** kommen nur etwa 1 bis 2 % des Lichts durch, darum erledigt es sein Jahr **vorher**."
+  }
+ }
+]
