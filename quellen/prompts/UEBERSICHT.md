@@ -565,3 +565,7 @@ Auftrag batch_6b336a7edcf08190943b688dbd1b7629 (nicht noch einmal bestellen).
 ## Serie 434 (29.12.2026): Tierecke Frühling, Sommer, Winter (3 Bilder, mittel, Vorlage Serie 433)
 Freigabe wie Serie 433. Auftrag batch_6b336d26b1b0819080bcaf59a66413b7 (nicht noch einmal bestellen).
 - Serie438: nb_mueller, nb_lehrerin (Gäste Gaststube), bestellt 29.12. über die API.
+
+## Serie 439 (29.12.2026): 2 Tierbilder neu (Eichhörnchen 3, Wildschwein 3)
+Von Heiko am 29.12. freigegeben, rund 0,8 US-Cent.
+Auftrag batch_6b337c481db08190be2b7a3eb288bf11 (nicht noch einmal bestellen).
