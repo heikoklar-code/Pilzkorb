@@ -1,0 +1,186 @@
+[
+ {
+  "art": "baerlauch",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Eine alte Art, Bärlauch aufzuheben, ist die **Milchsäuregärung** mit Salz, wie beim Sauerkraut oder Kimchi. So hält er **viele Monate**.",
+  "frage": "Wie kann man Bärlauch wie Sauerkraut haltbar machen?",
+  "antworten": [
+   "mit Salz milchsauer vergären",
+   "ihn in einer offenen Schale auf die Fensterbank stellen",
+   "ihn trocken in eine feuchte Plastiktüte knoten"
+  ],
+  "quellen": "Wikipedia „Bärlauch“ (Milchsäuregärung)"
+ },
+ {
+  "art": "brennnessel",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Unter der Erde bildet die Brennnessel kräftige **Ausläufer** und wird so zu großen Horsten. Sie wurzelt bis etwa **70 cm** tief. Wer sie im Beet loswerden will, muss die Wurzeln mit herausholen.",
+  "frage": "Warum kommt eine abgerissene Brennnessel oft wieder?",
+  "antworten": [
+   "weil sie unterirdische Ausläufer hat",
+   "weil ihre Brennhaare über Nacht neue Pflanzen säen",
+   "weil Regen sie aus dem Nichts wachsen lässt"
+  ],
+  "quellen": "Wikipedia „Große Brennnessel“ (Rhizom, Ausläufer, Wurzeltiefe)"
+ },
+ {
+  "art": "sauerklee",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Aus Sauerklee gewann man bis ins 19. Jahrhundert im **Schwarzwald** das **Kleesalz**, mit dem man **Flecken** entfernte. Heute kauft man das fertig, und es ist **giftig**: nur nach Anleitung.",
+  "frage": "Wofür gewann man früher Kleesalz aus Sauerklee?",
+  "antworten": [
+   "zum Entfernen von Flecken und Verfärbungen",
+   "zum Salzen der Suppe an jedem Sonntag",
+   "als Zuckerersatz für Marmelade"
+  ],
+  "quellen": "Wikipedia „Waldsauerklee“ (Sauerkleesalz)",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Bei **greller Sonne**, nachts und nach Berührung **klappt** der Sauerklee seine Blättchen ein. Kleine **Gelenke** am Blattgrund bewegen sie. So verdunstet er weniger Wasser. Zusammengefaltet heißt also **nicht welk**. Zum Ernten eignet sich darum der **Schatten** oder ein trüber Tag: Dann sind die Blättchen ausgebreitet und man erkennt die **Herzform** gut."
+  }
+ },
+ {
+  "art": "waldmeister",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Schau auch auf die Blüte: Beim Waldmeister ist sie **weiß** und hat **vier Zipfel**, die unten zu einem kleinen **Trichter** verwachsen sind.",
+  "frage": "Wie sieht die Waldmeister-Blüte aus?",
+  "antworten": [
+   "weiß, vier Zipfel, unten ein Trichter",
+   "gelb wie ein kleiner Löwenzahn mit vielen Zungen",
+   "dunkelrot mit fünf großen, runden Blättern"
+  ],
+  "quellen": "Wikipedia „Waldmeister“ (Blütenbau)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein typischer Duft nach Heu und Vanille kommt erst beim **Welken und Trocknen**. Frisch riecht er kaum. Der Duftstoff heißt **Cumarin**. Weil der Duft erst beim Welken entsteht, lässt man zum Prüfen ein Stück **kurz anwelken** und riecht dann noch einmal."
+  }
+ },
+ {
+  "art": "waldmeister",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Waldmeister ist auch eine **Raupenpflanze**: Mehrere **Spanner**-Falter legen ihre Raupen darauf groß. Lass im Bestand genug stehen.",
+  "frage": "Wer frisst außer dir am Waldmeister?",
+  "antworten": [
+   "Raupen mehrerer Spanner-Falter",
+   "nur Regenwürmer, die an den Blüten knabbern",
+   "niemand, die Pflanze ist für alle Tiere giftig"
+  ],
+  "quellen": "Wikipedia „Waldmeister“ (Spannerarten)"
+ },
+ {
+  "art": "waldmeister",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Du kannst ihn auch **trocknen**: kleine Bündel luftig und im Schatten aufhängen, dann dunkel lagern. Auch getrocknet gilt: nur **wenig** nehmen.",
+  "frage": "Wie trocknest du Waldmeister?",
+  "antworten": [
+   "in kleinen Bündeln luftig im Schatten",
+   "in der prallen Sonne auf heißem Blech bis er braun ist",
+   "nass in einem geschlossenen Glas"
+  ],
+  "quellen": "utopia.de „Waldmeister trocknen“; quellen/wissen/waldmeister.md (Mengenregel)"
+ },
+ {
+  "art": "loewenzahn",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Die Blüten **schließen sich** nachts, bei **Regen** und bei Trockenheit. So bleiben Pollen und Nektar geschützt, und du sammelst Blüten am besten an einem **sonnigen Vormittag**.",
+  "frage": "Wann sammelst du Löwenzahnblüten am besten?",
+  "antworten": [
+   "an einem sonnigen Vormittag, wenn sie offen sind",
+   "bei strömendem Regen, wenn sie besonders saftig sind",
+   "mitten in der Nacht"
+  ],
+  "quellen": "Wikipedia „Gewöhnlicher Löwenzahn“ (Blüten schließen)"
+ },
+ {
+  "art": "loewenzahn",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Alte **Wetterregel**: Stehen die Blüten am **Abend noch offen**, soll das Wetter eher **schlecht** werden. Verlass dich lieber auf den Wetterbericht.",
+  "frage": "Was sagt die alte Löwenzahn-Wetterregel?",
+  "antworten": [
+   "Abends noch offen: eher schlechtes Wetter",
+   "Abends noch offen: eine Woche lang Sonnenschein",
+   "Geschlossene Blüten bedeuten immer Schnee"
+  ],
+  "quellen": "Wikipedia „Gewöhnlicher Löwenzahn“ (Muotathaler Wetterschmöcker)"
+ },
+ {
+  "art": "loewenzahn",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "In manchen Gegenden heißt er nach den **Hasen**, weil Kaninchen und Hasen die Blätter gern fressen. Als Grünfutter gehört er nur von **sauberen, ungespritzten** Wiesen.",
+  "frage": "Von welcher Wiese holst du Löwenzahn für Kaninchen?",
+  "antworten": [
+   "von einer ungespritzten, sauberen Wiese",
+   "direkt vom Mittelstreifen einer Schnellstraße",
+   "von einem frisch gespritzten Feldrand"
+  ],
+  "quellen": "Wikipedia „Gewöhnlicher Löwenzahn“ (Name „Hasenblätter“, Futter)"
+ },
+ {
+  "art": "maigloeckchen",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Auch die giftige **Weißwurz** steht oft im selben Wald: Ihre Blätter sitzen **abwechselnd an einem Stängel**, die Glöckchen hängen darunter. Beim Maiglöckchen kommen meist **zwei Blätter** von unten.",
+  "frage": "Woran unterscheidest du Weißwurz und Maiglöckchen?",
+  "antworten": [
+   "Weißwurz hat Blätter wechselweise am Stängel",
+   "Weißwurz hat nur ein einziges rundes Blatt am Boden",
+   "Weißwurz riecht kräftig nach Knoblauch"
+  ],
+  "quellen": "quellen/wissen/baerlauch.md Stufe 7 (Weißwurz, dort geprüft)"
+ },
+ {
+  "art": "herbstzeitlose",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Auch die **Knolle** wird verwechselt: Sie sieht einer **Zwiebel** ähnlich. Was du nicht sicher als Zwiebel kennst, kommt nicht in die Küche.",
+  "frage": "Womit kann man die Knolle der Herbstzeitlose verwechseln?",
+  "antworten": [
+   "mit einer Zwiebel",
+   "mit einer Walnuss samt grüner Schale",
+   "mit einem jungen Steinpilz"
+  ],
+  "quellen": "Wikipedia „Herbstzeitlose“ (Verwechslungen)"
+ },
+ {
+  "art": "herbstzeitlose",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Ihre Samen haben ein **weißes Anhängsel**, das **Ameisen** lockt. Sie tragen die Samen fort und verbreiten die Pflanze so.",
+  "frage": "Wer hilft der Herbstzeitlose, ihre Samen zu verbreiten?",
+  "antworten": [
+   "Ameisen",
+   "nur Eichhörnchen, die sie für den Winter vergraben",
+   "Fische im nahen Bach"
+  ],
+  "quellen": "Wikipedia „Herbstzeitlose“ (Myrmekochorie)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Ihr Jahr läuft **verkehrt herum**: Im Frühling (März bis April) kommen die Blätter, und mitten darin steckt die **grüne Samenkapsel**. Ende Juni sterben die Blätter ab. Zur Blüte im Herbst liegt der **Fruchtknoten** tief unten in der **Knolle**. Was wie ein Stängel aussieht, ist die lange **Blütenröhre**. Erst im Frühling schiebt sich die Samenkapsel mit den Blättern heraus."
+  }
+ },
+ {
+  "art": "herbstzeitlose",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Schon **Dioskurides** warnte vor ihr, und doch nutzte man sie früh gegen **Gicht**. Heute gibt es den Wirkstoff nur als **Medikament vom Arzt**, niemals selbst aus der Pflanze.",
+  "frage": "Wie nutzt man den Wirkstoff der Herbstzeitlose heute?",
+  "antworten": [
+   "nur als Medikament vom Arzt",
+   "als selbst gebrühten Tee aus den Blättern",
+   "als Salat in ganz kleinen Mengen"
+  ],
+  "quellen": "Wikipedia „Herbstzeitlose“ (Geschichte)"
+ }
+]
