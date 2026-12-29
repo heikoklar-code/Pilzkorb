@@ -1,0 +1,170 @@
+[
+ {
+  "art": "esskastanie",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Auch die **Blütezeit** verrät sie: Die Esskastanie blüht erst **im Juni und Juli** mit langen Kätzchen, die Rosskastanie schon **im Mai** mit aufrechten weißen Kerzen.",
+  "frage": "Wann blüht die Esskastanie?",
+  "antworten": [
+   "erst im Juni und Juli",
+   "schon im Februar vor allen Blättern",
+   "mitten im Winter unter Schnee"
+  ],
+  "quellen": "Wikipedia „Edelkastanie“ / Rosskastanie (Blütezeit)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die Früchte stecken in einer grünen Hülle mit **sehr vielen, dichten, spitzen Stacheln**, fast wie ein Igel. Darin liegen meist **ein bis drei** glänzend braune Nüsse, die oben in einer **Spitze mit Härchen** enden. Die **Rosskastanie** dagegen hat **runde, glatte** Früchte **ohne Spitze** in einer Hülle mit wenigen dicken Stacheln."
+  }
+ },
+ {
+  "art": "esskastanie",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Alte Stämme erkennst du an der **dicken Borke mit breiten Streifen**, die oft wie eine **Spirale** um den drehwüchsigen Stamm läuft.",
+  "frage": "Was fällt an alten Esskastanien-Stämmen auf?",
+  "antworten": [
+   "Borkenstreifen, die oft spiralig verlaufen",
+   "eine völlig glatte, schneeweiße Rinde",
+   "dornige Rinde wie bei der Schlehe"
+  ],
+  "quellen": "Wikipedia „Edelkastanie“ (Borke)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Esskastanie ist ein großer Baum. Ihre Blätter sind **lang und schmal** (etwa 12 bis 20 cm) und haben am Rand **Zähne mit kleinen Stachelspitzen**. Jedes Blatt sitzt **einzeln** am Zweig. Anders als die **Rosskastanie** mit gefingerten Blättern hat sie **einzelne**, lange Blätter."
+  }
+ },
+ {
+  "art": "heckenkirsche",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Ihre Zweige nahm man früher als **helles Besenreis**: Daraus band man **Besen**.",
+  "frage": "Was band man früher aus Heckenkirschen-Zweigen?",
+  "antworten": [
+   "Besen",
+   "Körbe zum Kochen",
+   "Taue für Schiffe"
+  ],
+  "quellen": "Wikipedia „Rote Heckenkirsche“ (Besenreis)"
+ },
+ {
+  "art": "heckenkirsche",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Für Spielecken gibt es eine **bessere Wahl**: Die **Kornelkirsche** hat essbare Früchte. Heckenkirsche darf am Waldrand bleiben.",
+  "frage": "Was pflanzt man besser an Spielecken?",
+  "antworten": [
+   "die Kornelkirsche mit essbaren Früchten",
+   "die Rote Heckenkirsche mit den Doppelbeeren",
+   "den Seidelbast mit den roten Beeren"
+  ],
+  "quellen": "quellen/wissen/kornelkirsche.md und heckenkirsche.md (geprüft)"
+ },
+ {
+  "art": "seidelbast",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Seine Samen keimen erst **nach einer Kälteperiode**. So wartet der Keimling den Winter ab und startet im Frühjahr.",
+  "frage": "Was brauchen Seidelbast-Samen zum Keimen?",
+  "antworten": [
+   "eine Kälteperiode",
+   "kochendes Wasser",
+   "Dunkelheit in einem Glas"
+  ],
+  "quellen": "link.springer.com 10.1007/s12224-021-09389-5 (Kältestratifikation)"
+ },
+ {
+  "art": "faulbaum",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Der Faulbaum kann **Zwischenwirt für Kronenrost** sein, einen Pilz an Getreide und Gräsern. In Europa trifft es dabei eher **Gräser** als Hafer.",
+  "frage": "Für welchen Pilz kann der Faulbaum Zwischenwirt sein?",
+  "antworten": [
+   "für den Kronenrost",
+   "für den Grünen Knollenblätterpilz",
+   "für den Hallimasch"
+  ],
+  "quellen": "ars.usda.gov Cereal Disease Lab (alternate hosts crown rust)"
+ },
+ {
+  "art": "faulbaum",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Arzneirinde vom Faulbaum muss **ein Jahr gelagert** werden, bevor man sie nutzen darf. Frisch macht sie **Erbrechen**. Wie man damit umgeht, gehört in die Heilkunde.",
+  "frage": "Wie lange muss die Rinde als Arznei lagern?",
+  "antworten": [
+   "ein ganzes Jahr",
+   "nur eine Stunde",
+   "gar nicht, frisch ist sie am besten"
+  ],
+  "quellen": "Wikipedia „Faulbaum“ (Droge)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Seine Blätter haben einen **glatten Rand** und deutliche, leicht gebogene Seitenadern. Sie stehen **abwechselnd** am Zweig. Von der Mittelader gehen meist **7 bis 9 Paare** Seitenadern ab."
+  }
+ },
+ {
+  "art": "roter_holunder",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Früher nahm die Volksmedizin die Früchte als **Brech- und Abführmittel**. Das ist **gefährlich** und gehört nicht nachgemacht.",
+  "frage": "Wofür nutzte man die Beeren früher volkstümlich?",
+  "antworten": [
+   "als Brech- und Abführmittel",
+   "als Süßigkeit für Kinder",
+   "als Farbe für Ostereier"
+  ],
+  "quellen": "Wikipedia „Trauben-Holunder“ (Verwendung)"
+ },
+ {
+  "art": "roter_holunder",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die Früchte enthalten **viel fettes Öl** (trocken bis 35 %). Gereinigt gilt es als Speiseöl, das **macht man nicht selbst**: Die Kerne bleiben giftig.",
+  "frage": "Was steckt reichlich in den Früchten des Roten Holunders?",
+  "antworten": [
+   "fettes Öl",
+   "reiner Zucker",
+   "Mehl wie im Getreide"
+  ],
+  "quellen": "Wikipedia „Trauben-Holunder“ (Öl)",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Für Vögel ist er ein Festmahl: **47 Arten** wurden an den Früchten gezählt, besonders wichtig ist er für das **Rotkehlchen**. Die Kerne kommen heil wieder heraus und werden so **ausgesät**. Auch wenn die Vögel ihn lieben: Für Menschen sind rohe Beeren **giftig**."
+  }
+ },
+ {
+  "art": "berberitze",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Bauern merkten lange vor der Wissenschaft, dass Getreide **neben Berberitzen rostig** wurde. In Rouen (Frankreich) wurden die Sträucher schon **1660 verboten**.",
+  "frage": "Warum verbot man 1660 in Rouen Berberitzen?",
+  "antworten": [
+   "weil Getreide in ihrer Nähe Rost bekam",
+   "weil ihre Früchte die Kühe krank machten",
+   "weil ihre Dornen Kutschen aufhielten"
+  ],
+  "quellen": "ars.usda.gov „Barberry“ (Gesetz Rouen 1660)"
+ },
+ {
+  "art": "mispel",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Die Mispel ist am nächsten mit dem **Weißdorn** verwandt. Man veredelt sie darum oft **auf Weißdorn**, aber auch auf Quitte oder Birne.",
+  "frage": "Mit welchem Strauch ist die Mispel nah verwandt?",
+  "antworten": [
+   "mit dem Weißdorn",
+   "mit dem Holunder",
+   "mit der Haselnuss"
+  ],
+  "quellen": "Wikipedia „Mispel“ (Verwandtschaft, Unterlagen)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Frisch vom Baum ist sie **hart und bitter**. Erst wenn sie **weich und mürbe** ist, schmeckt sie. Beim Lagern wird sie durch das Nachreifen **mürbe und süßer**."
+  }
+ }
+]
