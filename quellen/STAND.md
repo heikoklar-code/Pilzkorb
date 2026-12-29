@@ -255,3 +255,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Erzählungen eingebaut (8 lange, 4 kurze, Knopf „Erzählen“, Sprecher mit Bild und Name, Opa fragt beim Einlagern). Alle 32 Kapitelbilder liegen in img/geschichten (die 5 neuen abgenommen und übernommen). Beim Paket Anleitung anpassen ("Opa erzählt" heißt „Erzählen“). Noch in keinem Paket.
 - 29.12.: 74 schwache Ersatzfakten durch nützliche ersetzt (schwach.json). Noch in keinem Paket.
 - 29.12.: 3 neue Stufenbilder (Serie 453) heidelbeere_7, parasol_6, raukopf_6 eingebaut, NKWEG leer. Noch in keinem Paket.
+- 29.12.: Stufenbilder Etappe 5 bis 7 (100 Stück: Reh, Wildschwein, Fuchs, Eichhörnchen, Igel, 5 Insekten, 5 Vögel) eingebaut, jetzt 240 Bilder. Ausgeblendet über NKWEG, bis Serie 455 abgenommen ist: reh_4, buntspecht_6, kuckuck_4, tagpfauenauge_5; wildschwein_6 passt nicht zu den Fakten. Noch in keinem Paket.
