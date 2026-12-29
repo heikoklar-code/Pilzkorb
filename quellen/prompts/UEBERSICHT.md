@@ -585,3 +585,7 @@ Auftrag batch_6b338642155c819090ea26624a403355 (nicht noch einmal bestellen).
 ## Serie 449 (29.12.2026): 5 Ersatzbilder zu den Erzählungen (koehler_1, eis_1, sauerkraut_2, hildegard_2, hildegard_3)
 Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
 Auftrag batch_6b33866c6b7c8190ba0e82f9ca6531e1 (nicht noch einmal bestellen).
+
+## Serie 450 (29.12.2026): 35 Vogelbilder zu den Stufen (Amsel, Kohlmeise, Buntspecht, Rotkehlchen, Kuckuck)
+Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
+Auftrag batch_6b33874a674481908830c3f15a5f422b (nicht noch einmal bestellen).
