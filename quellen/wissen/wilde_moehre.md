@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `wilde_moehre` · Stammform der Gartenmöh
 1. Die Wilde Möhre trägt eine **flache weiße Dolde**, also viele kleine Blüten wie ein Schirm. In der Mitte sitzt oft **eine einzelne dunkle Blüte**. Man nennt sie die **Mohrenblüte**.
    - Frage: Was sitzt oft mitten in der weißen Dolde der Wilden Möhre?
    - ✔ eine einzelne dunkle Blüte · ✘ eine große gelbe Blüte · ✘ eine kleine rote Beere
-2. Ihr Stängel ist **borstig behaart** und voll, ohne rote Flecken. Die Blätter sind fein gefiedert und riechen zerrieben **nach Möhre**.
+2. Ihr Stängel ist **borstig behaart** und voll, ohne rote Flecken. Die Blätter sind fein gefiedert und riechen zerrieben **nach Möhre**. Zum sicheren Bestimmen müssen **Haare, Geruch, Hüllblätter** und das spätere Vogelnest **zusammen** passen, die Mohrenblüte kann auch **fehlen**.
    - Frage: Wie sehen Stängel und Geruch der Wilden Möhre aus?
    - ✔ behaarter Stängel, Blätter riechen nach Möhre · ✘ kahler Stängel mit Flecken, Mäusegeruch · ✘ glatter hohler Stängel, Geruch nach Knoblauch
 3. Weiße Dolden sind **lebensgefährlich zu verwechseln**. Schierling und andere Doldenblütler können töten. **Anfänger essen keine** Wildpflanze mit weißer Dolde.
@@ -31,14 +31,14 @@ Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“ (zweijährig, Hochso
 1. Nach der Blüte rollt sich die Dolde **wie ein Vogelnest** zusammen. Unter der Dolde sitzen **gefiederte Hüllblätter**.
    - Frage: Was macht die Dolde nach der Blüte?
    - ✔ Sie rollt sich wie ein Vogelnest zusammen. · ✘ Sie fällt nach dem Verblühen als Ganzes vom Stängel. · ✘ Sie wird zu einer großen roten Beere.
-2. Der **Gefleckte Schierling** hat einen **kahlen, hohlen** Stängel mit **rotbraunen Flecken** und riecht nach **Mäuseharn**. Er ist tödlich giftig.
+2. Der **Gefleckte Schierling** hat einen **kahlen, hohlen** Stängel mit **rotbraunen Flecken** und riecht nach **Mäuseharn**. Er ist tödlich giftig. Sein Gift kann sogar **durch die Haut** aufgenommen werden.
    - Frage: Woran erkennst du den Schierling?
    - ✔ kahler, rot gefleckter Stängel und Mäusegeruch · ✘ behaarter Stängel und Duft nach Möhre · ✘ gelbe Blüten und vierkantiger Stängel
-3. Kein Merkmal reicht allein. **Haare, Geruch, Hüllblätter** und Vogelnest müssen **zusammen** passen. Die Mohrenblüte **fehlt manchmal**.
-   - Frage: Reicht die dunkle Mittelblüte allein zum Bestimmen?
-   - ✔ Nein, alle Merkmale müssen zusammen passen. · ✘ Ja, sie ist bei jeder Pflanze sicher da. · ✘ Ja, ohne sie ist es immer Schierling.
+3. Die **Schafgarbe** wird leicht für eine Dolde gehalten. Sie ist aber ein **Korbblütler**: Jedes „Blütchen“ ist ein kleines Körbchen, und die Stiele gehen **nicht alle von einem Punkt** aus.
+   - Frage: Warum ist die Schafgarbe keine Dolde?
+   - ✔ ihre Stiele gehen nicht alle von einem Punkt aus · ✘ sie blüht immer nur knallrot · ✘ sie wächst ausschließlich unter Wasser
 
-Quellen: NABU „Wilde Möhre“ (Vogelnest, Mohrenblüte); vorhandene Datei `schierling.md` (Schierlingsmerkmale). ⚠ Dass die Mohrenblüte manchmal fehlt, ist allgemeines Bestimmungswissen.
+Quellen: NABU „Wilde Möhre“ (Vogelnest, Mohrenblüte); vorhandene Datei `schierling.md` (Schierlingsmerkmale). ⚠ Dass die Mohrenblüte manchmal fehlt, ist allgemeines Bestimmungswissen; Uni Konstanz/KIT Skript Apiaceae; gesundheit.gv.at „Schafgarbe“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Wilde Möhre ist eine der **Stammpflanzen unserer Gartenmöhre**. Sie bewahrt Erbgut, das man für die Züchtung braucht.
@@ -57,14 +57,14 @@ Quellen: NABU „Sommerliche Blütenpracht: Wilde Möhre“; Öko-Test „Wilde 
 1. Essbar ist die weiße Wurzel nur bei **jungen, einjährigen** Pflanzen. Bei blühenden Pflanzen ist sie **holzig und scharf**.
    - Frage: Welche Wurzel der Wilden Möhre ist genießbar?
    - ✔ die der einjährigen Pflanze ohne Blüte · ✘ die der blühenden Pflanze im Hochsommer · ✘ die der trockenen Pflanze im Winter
-2. Gerade ohne Blüte fehlen wichtige Merkmale. **Verwechslungen mit Giftpflanzen** sind dann besonders leicht. Wurzeln gräbt darum nur, wer sehr sicher ist.
-   - Frage: Warum ist das Wurzelsammeln für Anfänger gefährlich?
-   - ✔ Ohne Blüte sind Giftpflanzen schwer zu unterscheiden. · ✘ Die Möhrenwurzel sticht beim Ausgraben. · ✘ Die Wurzel wird an der Luft sofort giftig.
+2. Wer im Garten **eigenes Möhrensaatgut** gewinnen will, muss aufpassen: Gartenmöhren **kreuzen sich** mit der Wilden Möhre, und die Nachkommen werden holzig.
+   - Frage: Warum ist Möhrensaatgut nahe Wilden Möhren heikel?
+   - ✔ sie kreuzen sich miteinander · ✘ die wilden Möhren fressen die Samen auf · ✘ Samen keimen dort nur im Winter
 3. Wurzeln darf man **nicht einfach ausgraben**: Dafür braucht es die Erlaubnis des Grundbesitzers. Im eigenen Garten geht es ohne Sorge.
    - Frage: Was brauchst du, um fremde Wurzeln auszugraben?
    - ✔ die Erlaubnis des Grundbesitzers · ✘ gar nichts, das ist immer erlaubt · ✘ nur eine große Schaufel
 
-Quellen: NABU „Wilde Möhre“ (einjährige Wurzeln, holzig und scharf); Bundesnaturschutzgesetz § 39 Abs. 3. ⚠ Wurzelgraben und Eigentumsrecht: allgemeine Rechtslage, im Einzelfall nachfragen.
+Quellen: NABU „Wilde Möhre“ (einjährige Wurzeln, holzig und scharf); Bundesnaturschutzgesetz § 39 Abs. 3. ⚠ Wurzelgraben und Eigentumsrecht: allgemeine Rechtslage, im Einzelfall nachfragen; diyseeds.org „Karotte“ (Saatgutgewinnung).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Regel: **Riecht es nach Möhre, ist es Möhre.** Geprüft: Der Geruch hilft, reicht aber **nicht allein**. Finger nehmen Gerüche an, und Nasen irren.
@@ -73,11 +73,11 @@ Quellen: NABU „Wilde Möhre“ (einjährige Wurzeln, holzig und scharf); Bunde
 2. Möhren mit **weißer Wurzel** gab es, bevor die **orange** Sorte etwa im 18. Jahrhundert gezüchtet wurde. Farbe ist also kein Zeichen für die Art.
    - Frage: Seit wann gibt es die bekannten orangen Möhren?
    - ✔ etwa seit dem 18. Jahrhundert · ✘ schon seit der Steinzeit · ✘ erst seit ungefähr dem Jahr 2000
-3. Kinder basteln aus hohlen Stängeln gern **Pfeifen oder Trinkhalme**. Bei Doldenpflanzen ist das lebensgefährlich: Der **Gefleckte Schierling** hat einen hohlen Stängel, und sein Gift kann **sogar durch die Haut** aufgenommen werden.
-   - Frage: Was gilt für hohle Stängel von Doldenpflanzen?
-   - ✔ nie in den Mund nehmen und nicht damit spielen · ✘ als Trinkhalm immer sicher · ✘ nur gefährlich, wenn man sie kocht
+3. Mit dem Saft ihrer Nachfahrin, der **Gartenmöhre**, färbte man früher die blasse **Winterbutter** gelb.
+   - Frage: Wozu nahm man früher Möhrensaft in der Milchkammer?
+   - ✔ um blasse Winterbutter gelb zu färben · ✘ um die Milch vor dem Sauerwerden für Jahre zu schützen · ✘ um Käse hart wie Holz zu machen
 
-Quellen: NABU „Wilde Möhre“ (orange Sorten, weiße Wurzel); AGES Österreich „Gefleckter Schierling“ (hohler Stängel, Aufnahme durch die Haut).
+Quellen: NABU „Wilde Möhre“ (orange Sorten, weiße Wurzel); AGES Österreich „Gefleckter Schierling“ (hohler Stängel, Aufnahme durch die Haut); J. Twamley, Dairy (1816), zitiert bei researchingfoodhistory.blogspot.com.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Forscher prüften die dunkle **Mohrenblüte**: Sie brachte **nicht mehr Bestäuber**. Dolden mit ihr wurden aber **seltener von einer Gallmücke befallen**. Die Mücke hält sie womöglich für eine schon besetzte Stelle.

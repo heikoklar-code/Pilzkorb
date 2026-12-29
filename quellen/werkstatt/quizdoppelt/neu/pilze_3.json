@@ -101,14 +101,14 @@
   "art": "parasol",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Parasole wachsen oft auch an **Straßenrändern**. Die lässt du stehen: Der Hut **reichert Schwermetalle an**.",
-  "frage": "Parasole stehen am Rand einer Landstraße. Was tust du?",
+  "fakt": "Sein Fleisch schmeckt **leicht nussig**. Darum ist der gebratene Hut so beliebt.",
+  "frage": "Wie schmeckt der gegarte Parasol?",
   "antworten": [
-   "stehen lassen",
-   "mitnehmen, weil Abgase die Pilze besonders würzig machen",
-   "nur waschen, dann ist alles Schädliche weg"
+   "leicht nussig",
+   "scharf wie Meerrettich",
+   "süß wie eine reife Birne"
   ],
-  "quellen": "quellen/wissen/parasol.md Stufe 4, dort geprüft; NABU „Auf geht’s in die Pilze“ (Straßenränder als Fundort)",
+  "quellen": "Wikipedia „Gemeiner Riesenschirmling“",
   "erweitert": {
    "stufe": 3,
    "nr": 3,
@@ -137,14 +137,14 @@
   "art": "speisemorchel",
   "stufe": 5,
   "nr": 3,
-  "fakt": "Von **getrockneten** Morcheln reichen höchstens **10 g pro Portion**. Erst **einweichen**, dann mindestens **20 Minuten** kochen.",
-  "frage": "Wie viele getrocknete Morcheln gibt es höchstens pro Portion?",
+  "fakt": "Zum Aufheben kann man Morchelhüte **auffädeln und in der Sonne trocknen**. Das verdichtet den Geschmack.",
+  "frage": "Wie kann man Morcheln aufheben?",
   "antworten": [
-   "etwa 10 g",
-   "etwa 500 g, denn beim Trocknen verschwindet alles Gift",
-   "so viele wie frische, also eine ganze Schüssel voll"
+   "auffädeln und in der Sonne trocknen",
+   "roh in ein feuchtes Tuch wickeln",
+   "in einer Plastiktüte auf die Heizung legen"
   ],
-  "quellen": "Tox Info Suisse, Merkblatt Morcheln (2026)",
+  "quellen": "Wikipedia „Speise-Morchel“",
   "erweitert": {
    "stufe": 1,
    "nr": 2,

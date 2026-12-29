@@ -54,7 +54,7 @@ Quellen: waldwissen.net „Befallssuche beim Borkenkäfer“; LfL Bayern Merkbla
 Quellen: LfL/LWF Merkblatt 14 „Borkenkäfer“; Wikipedia „Buchdrucker (Käfer)“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Befallene Stämme müssen **raus aus dem Wald**, bevor die Jungkäfer ausfliegen. In Rinde lagert man sie mindestens **500 Meter** vom nächsten Nadelholz entfernt.
+1. Befallene Stämme müssen **raus aus dem Wald**, bevor die Jungkäfer ausfliegen. In Rinde lagert man sie mindestens **500 Meter** vom nächsten Nadelholz entfernt. Auch frisches Fichten- und **Sturmholz** nicht liegen lassen.
    - Frage: Wohin mit frisch befallenem Holz in Rinde?
    - ✔ mindestens 500 Meter weg vom Nadelholz · ✘ als ordentlichen Stapel an den Waldrand · ✘ etwa 20 Meter weit zwischen junge Fichten
 2. **Entrinden** hilft gut, solange die Brut noch **weiß** ist (Larven und Puppen): Sie vertrocknet. Sind die Käfer schon dunkel, können sie **davonfliegen**.
@@ -67,15 +67,15 @@ Quellen: LfL/LWF Merkblatt 14 „Borkenkäfer“; Wikipedia „Buchdrucker (Käf
 Quellen: LfL/LWF Merkblatt 14; LWF Bayern „FAQs zur Borkenkäferbekämpfung“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Förstergrundsatz: **„saubere Waldwirtschaft“**. Frisches Fichtenholz und Sturmholz nicht liegen lassen. Das gilt bis heute, denn die erste Brut des Jahres nutzt gern liegendes Holz.
-   - Frage: Was bedeutet saubere Waldwirtschaft?
-   - ✔ frisches Holz und Sturmholz rasch wegschaffen · ✘ jeden Herbst den Waldboden sauber fegen · ✘ alle Stämme mit Wasser abwaschen
+1. Die **Fraßgänge** unter der Rinde sehen aus wie eine **Schrift**, darum der Name. Löst sich Rinde, kannst du sie „lesen“.
+   - Frage: Wonach sieht sein Fraßbild aus?
+   - ✔ wie eine Schrift · ✘ wie ein gemaltes Gesicht · ✘ wie ein Abdruck eines Vogelfußes
 2. „**Käferfallen** retten den Wald“ ist ein Irrtum. Lockstofffallen fangen nur etwa **5 bis 10 von 100** Käfern. Sie zeigen, wann und wie stark die Käfer fliegen.
    - Frage: Wozu dienen Lockstofffallen heute?
    - ✔ zum Beobachten des Käferflugs · ✘ zum Ausrotten aller Borkenkäfer · ✘ zum Schutz jeder einzelnen Fichte
-3. „**Im Winter ist Ruhe**“ täuscht. Viele Käfer überwintern unter der Rinde, die dann oft **abfällt** und mit den Käfern am Boden liegt. Befallene Bäume sucht man auch im **Herbst und Winter**.
-   - Frage: Warum lohnt die Käfersuche auch im Winter?
-   - ✔ Viele Käfer sitzen noch in oder unter der Rinde. · ✘ Die Käfer fliegen bei Schnee besonders weit. · ✘ Frost macht aus Larven sofort neue Käfer.
+3. In günstigen, warmen Jahren schafft er **drei Generationen**. Ein Befall kann also schnell anwachsen.
+   - Frage: Wie viele Generationen sind in warmen Jahren möglich?
+   - ✔ drei · ✘ nur eine in fünf Jahren · ✘ über fünfzig
 
 Quellen: LfL/LWF Merkblatt 14; LWF Bayern „FAQs zur Borkenkäferbekämpfung“; Wikipedia „Buchdrucker (Käfer)“.
 

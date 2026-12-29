@@ -5,7 +5,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `weissdorn` · Gilt auch für d
 1. Der Weißdorn ist ein **dorniger Strauch** oder kleiner Baum, meist 2 bis 6 m hoch. Seine Blätter sind **gelappt**, also tief eingeschnitten mit 3 bis 7 Lappen. An den Zweigen sitzen **spitze, harte Dornen**.
    - Frage: Wie sehen die Blätter des Weißdorns aus?
    - ✔ gelappt, mit 3 bis 7 tief eingeschnittenen Lappen · ✘ gefiedert wie beim Holunder · ✘ lang und schmal wie Grashalme
-2. Im Herbst trägt er **dunkelrote, kleine Früchte**, etwa 1 cm groß. Beim Eingriffeligen Weißdorn steckt in jeder Frucht **genau ein harter Kern**. Das Fruchtfleisch ist **essbar**, roh aber **trocken und mehlig**. Den harten Kern isst man nicht mit.
+2. Im Herbst trägt er **dunkelrote, kleine Früchte**, etwa 1 cm groß. Beim Eingriffeligen Weißdorn steckt in jeder Frucht **genau ein harter Kern**. Das Fruchtfleisch ist **essbar**, roh aber **trocken und mehlig**. Den harten Kern isst man nicht mit. Beim **Zweigriffeligen** Weißdorn sind es meist **zwei bis drei** Kerne.
    - Frage: Wie schmeckt eine rohe Weißdornfrucht?
    - ✔ trocken und mehlig, man isst sie ohne den harten Kern · ✘ saftig und süß wie eine Kirsche · ✘ scharf wie Pfeffer
 3. Die **Dornen** sind spitz und dringen leicht in die Haut ein. Beim Pflücken trägt man darum **feste Handschuhe** und lange Ärmel und zieht Zweige vorsichtig zu sich heran.
@@ -18,7 +18,7 @@ Quellen: Wikipedia „Eingriffeliger Weißdorn“ (Höhe 2 bis 6 m, Blätter mit
 1. Der Weißdorn wächst an **Waldrändern, in Hecken und Feldgehölzen** und in lichten Laubwäldern. Er mag Licht oder Halbschatten und am liebsten **kalkhaltigen, lehmigen** Boden. Er ist die häufigste Weißdorn-Art in Mitteleuropa.
    - Frage: Wo findest du den Weißdorn am ehesten?
    - ✔ an Waldrändern und in Hecken · ✘ tief im Moor unter Wasser · ✘ nur hoch oben im Gebirge über den Bäumen
-2. Er blüht **im Mai und Juni** mit vielen weißen Blüten, und zwar **erst, wenn die Blätter schon da sind**. Die Blüten riechen aus der Nähe etwas unangenehm, fast nach Fisch.
+2. Er blüht **im Mai und Juni** mit vielen weißen Blüten, und zwar **erst, wenn die Blätter schon da sind**. Die Blüten riechen aus der Nähe etwas unangenehm, fast nach Fisch. Die **Schlehe** blüht dagegen früher und hat **blauschwarz bereifte** Früchte.
    - Frage: Wann blüht der Weißdorn?
    - ✔ im Mai und Juni, nachdem die Blätter gekommen sind · ✘ im Februar, lange vor den Blättern · ✘ im November
 3. Die Früchte werden **ab September** reif und bleiben oft **bis in den Winter** am Strauch hängen. Dann sind sie eine wichtige Nahrung für Drosseln und andere Vögel. Wer erntet, lässt darum **reichlich hängen**.
@@ -28,17 +28,17 @@ Quellen: Wikipedia „Eingriffeliger Weißdorn“ (Höhe 2 bis 6 m, Blätter mit
 Quellen: Wikipedia „Eingriffeliger Weißdorn“ (Hecken, Waldränder, kalkreiche Böden, Blüte Mai bis Juni, Duft, Fruchtreife September, Wintersteher, Drosseln und Seidenschwänze); NABU „Welches Gehölz blüht wann im Frühling?“ (Weißdorn blüht nach dem Laubaustrieb); BUND Schleswig-Holstein, Wildsträucher „Weißdorn“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Schlehe** blüht auch weiß, aber früher, **bevor** die Blätter kommen. Ihre Früchte sind **blauschwarz bereift**. Der Weißdorn blüht erst nach dem Laubaustrieb und hat **rote** Früchte und gelappte Blätter.
-   - Frage: Welche Früchte trägt der Weißdorn, welche die Schlehe?
-   - ✔ Weißdorn rote, Schlehe blauschwarz bereifte · ✘ beide blauschwarze · ✘ Weißdorn gelbe, Schlehe weiße
-2. Der **Zweigriffelige Weißdorn** hat Blätter mit **flachen, stumpfen** Lappen und meist **zwei bis drei Kerne** in der Frucht. Beim Eingriffeligen sind die Blätter **tief eingeschnitten**, und es gibt **einen** Kern. Beide Arten nutzt man gleich. Oft wachsen auch Mischformen.
-   - Frage: Wie viele Kerne hat die Frucht des Eingriffeligen Weißdorns?
-   - ✔ einen · ✘ zwanzig kleine wie eine Himbeere · ✘ gar keinen
+1. Auch die **Berberitze** hat rote Früchte und Dornen. Ihre Beeren sind aber **länglich** und hängen in **Trauben**, ihre Dornen stehen meist **zu dritt**, und die Blätter sind **nicht gelappt**.
+   - Frage: Woran erkennst du die Berberitze?
+   - ✔ längliche Beeren in Trauben, Dornen zu dritt · ✘ runde rote Früchte und tief gelappte Blätter · ✘ sie hat gar keine Dornen
+2. Der **Feuerdorn** aus Gärten hat orange bis rote Früchte und Dornen, seine Blätter sind aber **immergrün**, klein und **nur gekerbt**, nie tief gelappt. Seine **Samen** sind giftig.
+   - Frage: Was unterscheidet den Feuerdorn vom Weißdorn?
+   - ✔ immergrüne, nur gekerbte Blätter · ✘ er hat tief gelappte Blätter und nur einen Kern · ✘ er ist völlig dornenlos
 3. **Zwergmispeln** (Cotoneaster) aus Gärten tragen auch kleine rote Früchte und verwildern manchmal. Sie haben aber **keine Dornen** und **ganzrandige**, nicht gelappte Blätter. Sie sind **schwach giftig** und machen Übelkeit und Erbrechen. Auch das giftige **Pfaffenhütchen** hat rote Früchte, aber als vierlappige Kapsel mit orangen Samen.
    - Frage: Ein Strauch hat kleine rote Früchte, aber keine Dornen und glatte, ungelappte Blätter. Was gilt?
    - ✔ Das ist kein Weißdorn, also nicht essen. · ✘ Das ist sicher ein Weißdorn. · ✘ Rote Früchte sind immer essbar.
 
-Quellen: NABU „Welches Gehölz blüht wann im Frühling?“ (Schlehe vor, Weißdorn nach dem Laubaustrieb); Wikipedia „Zweigriffeliger Weißdorn“ (stumpfe, wenig geteilte Blattlappen, zwei bis drei Steinkerne) und „Eingriffeliger Weißdorn“ (Bastarde, Mittlerer Weißdorn); Wikipedia „Zwergmispeln“ (Zweige nicht bewehrt, alle Teile schwach giftig); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Zwergmispel schwach giftig); gartenjournal.net „Ist die Zwergmispel giftig?“ (Übelkeit, Erbrechen).
+Quellen: NABU „Welches Gehölz blüht wann im Frühling?“ (Schlehe vor, Weißdorn nach dem Laubaustrieb); Wikipedia „Zweigriffeliger Weißdorn“ (stumpfe, wenig geteilte Blattlappen, zwei bis drei Steinkerne) und „Eingriffeliger Weißdorn“ (Bastarde, Mittlerer Weißdorn); Wikipedia „Zwergmispeln“ (Zweige nicht bewehrt, alle Teile schwach giftig); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Zwergmispel schwach giftig); gartenjournal.net „Ist die Zwergmispel giftig?“ (Übelkeit, Erbrechen); quellen/wissen/berberitze.md (dort geprüft); naturadb.de Pyracantha coccinea.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Am Weißdorn leben **über 150 Insektenarten**, und viele Vogelarten fressen seine Früchte. Die dichten, dornigen Zweige schützen Nester vor Katzen und Greifvögeln. Eine Hecke mit Weißdorn ist darum eine der **wertvollsten** für Tiere.

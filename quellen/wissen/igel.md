@@ -34,24 +34,24 @@ Quellen: NABU „Unterschlupf für Igel im Winter“; wetter.com „Winterschlaf
 2. Ein Igel, der **vor Ende März** schon unterwegs ist, ist oft **zu früh aufgewacht**. Er findet kaum Futter. Dann hilft kurz eine Futterstelle.
    - Frage: Ein Igel läuft Anfang März durch den Schnee. Was ist los?
    - ✔ Er ist wahrscheinlich zu früh aus dem Winterschlaf erwacht. · ✘ Er ist auf Urlaub. · ✘ Igel schlafen nie.
-3. Nicht jeder Igel am Tag braucht Hilfe. **Kräftige, flinke** Tiere lässt man laufen. Hilfe brauchen **kranke, verletzte, sehr magere** oder **taumelnde** Igel.
-   - Frage: Welcher Igel braucht deine Hilfe?
-   - ✔ ein verletzter oder sehr magerer, taumelnder Igel · ✘ ein dicker, flinker Igel · ✘ jeder Igel, den du siehst
+3. Nachts verrät sich ein Igel oft durchs **Ohr**: leises **Schnaufen und Niesen**, beim Fressen **Schmatzen und Knacken**, bei Gefahr lautes **Fauchen**.
+   - Frage: Welches Geräusch macht ein Igel bei Gefahr?
+   - ✔ er faucht und schnauft laut · ✘ er singt wie eine Amsel · ✘ er ruft wie ein Kuckuck
    
-Quellen: gartenjournal.net „Was fressen Igel?“; Utopia „Igel füttern“ (kein Obst, keine Nüsse); Utopia „Zu früh aus dem Winterschlaf erwacht“; Ökotest „Wie kann ich Igeln helfen, die zu früh aufwachen?“; Bundestierärztekammer „Igel im Herbst“.
+Quellen: gartenjournal.net „Was fressen Igel?“; Utopia „Igel füttern“ (kein Obst, keine Nüsse); Utopia „Zu früh aus dem Winterschlaf erwacht“; Ökotest „Wie kann ich Igeln helfen, die zu früh aufwachen?“; Bundestierärztekammer „Igel im Herbst“; Wikipedia „Braunbrustigel“ (Lautäußerung).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Im Winterschlaf sinkt die Körperwärme von etwa **35 °C bis auf 5 °C**, das Herz schlägt statt rund 180 nur etwa **9 Mal** in der Minute, und er atmet nur etwa **4 Mal**.
    - Frage: Was passiert mit dem Herzschlag im Winterschlaf?
    - ✔ er sinkt auf wenige Schläge je Minute · ✘ er bleibt wie im Sommer · ✘ er wird doppelt so schnell
-2. Dabei verliert er durchschnittlich **30 %** seines Gewichts. Darum braucht ein Jungigel bis November **mindestens 500 g**, ein erwachsener sollte **800 bis 1000 g** wiegen.
-   - Frage: Wie viel sollte ein Jungigel im November mindestens wiegen?
-   - ✔ etwa 500 Gramm · ✘ etwa 100 Gramm · ✘ etwa 3 Kilogramm
+2. Manchmal spuckt ein Igel **schaumigen Speichel** auf seine Stacheln. Das ist kein Zeichen von Tollwut; warum er es tut, ist **nicht ganz geklärt**.
+   - Frage: Was tut ein Igel beim „Selbstbespeicheln“?
+   - ✔ er verteilt Schaum auf seinen Stacheln · ✘ er löscht damit Brände im Laub · ✘ er baut daraus ein Nest
 3. Sein Nest ist ein kompaktes Gebilde aus Laub und Gras, **30 bis 60 cm** breit, oft unter Ästen. Die Jungen (meist 5 bis 7) verlassen es erst nach **3 bis 4 Wochen**.
    - Frage: Was braucht ein Igel für sein Winternest?
    - ✔ trockenes Laub, Gras und stützende Äste · ✘ eine Grube mit nassem Sand · ✘ ein Loch hoch im Baumstamm
 
-Quellen: Bayerische Akademie für Naturschutz (ANL), Tiere live „Igel“; Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023.
+Quellen: Bayerische Akademie für Naturschutz (ANL), Tiere live „Igel“; Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023; Wikipedia „Braunbrustigel“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Hilfe braucht ein Igel, wenn er **kälter als deine Hand** ist, **teilnahmslos** wirkt, **wackelig läuft** oder **stark mit Ungeziefer** befallen ist. Dann **Igelstation oder Tierarzt** anrufen.
@@ -67,9 +67,9 @@ Quellen: Bayerische Akademie für Naturschutz (ANL), Tiere live „Igel“; Bund
 Quellen: Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023 „Igel im Herbst“; Bund Naturschutz „Welcher Igel braucht Hilfe?“; Bundesnaturschutzgesetz § 45 Abs. 5.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Glaube, Igel mögen **Milch**, hat vielen geschadet: Sie vertragen den **Milchzucker** nicht und bekommen schweren Durchfall.
-   - Frage: Welcher alte Irrtum schadet Igeln?
-   - ✔ dass Milch ihnen guttut · ✘ dass Wasser ihnen guttut · ✘ dass sie nachts unterwegs sind
+1. Das alte Bild vom Igel, der **Äpfel auf den Stacheln** heimträgt, täuscht: Früchte bleiben nur **zufällig** hängen, gesammelt werden sie so nicht.
+   - Frage: Sammelt der Igel Obst auf seinen Stacheln?
+   - ✔ nein, es bleibt nur zufällig hängen · ✘ ja, er legt so seinen Wintervorrat an · ✘ ja, aber nur die roten Äpfel
 2. Früher holte man kleine Igel im Herbst zum **Überwintern ins Haus**. Heute gilt: **gesunde bleiben draußen**. Aufnehmen nur, wenn er krank, verletzt oder zu leicht ist.
    - Frage: Ein gesunder Igel läuft im Herbst durch den Garten. Was tust du?
    - ✔ ihn draußen lassen · ✘ ihn im Keller überwintern · ✘ ihn in einen anderen Wald fahren
@@ -77,7 +77,7 @@ Quellen: Bundestierärztekammer, Deutsches Tierärzteblatt 11/2023 „Igel im He
    - Frage: Was tust du, bevor du einen Reisighaufen verbrennst?
    - ✔ vorsichtig nachsehen und umschichten · ✘ ihn von unten anzünden · ✘ ihn kräftig mit dem Fuß zusammentreten
 
-Quellen: Volksstimme „Milch und rohes Hack sind für Igel tabu“; NABU „Igel im Garten“; NABU „Unterschlupf für Igel im Winter“; Region Hannover „Igelschutz und Mähroboter“.
+Quellen: Volksstimme „Milch und rohes Hack sind für Igel tabu“; NABU „Igel im Garten“; NABU „Unterschlupf für Igel im Winter“; Region Hannover „Igelschutz und Mähroboter“; Wikipedia „Braunbrustigel“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Forscher werteten **370 gemeldete Schnittverletzungen** bei Igeln aus: **fast die Hälfte (47 %)** endete tödlich. **Mähroboter** nie in Dämmerung oder Nacht laufen lassen, sondern etwa **10 bis 17 Uhr**.

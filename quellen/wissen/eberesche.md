@@ -34,7 +34,7 @@ Quellen: LWF Wissen 17 „Vogelbeere: Porträt“ (Fruchtreife); gartenjournal.n
 2. Auch der **Rote Holunder** (Traubenholunder) trägt rote Beeren. Sie stehen in **aufrechten, traubenförmigen** Büscheln an einem **Strauch**. Roh sind sie **giftig**, und ihre **Kerne bleiben auch gekocht giftig**. Vogelbeeren dagegen hängen in **flachen Schirmen** und sind **kleine Äpfelchen**.
    - Frage: Was gilt für die Beeren des Roten Holunders?
    - ✔ Roh giftig, die Kerne auch gekocht · ✘ Sie sind roh die süßesten Beeren im Wald. · ✘ Sie sind dasselbe wie Vogelbeeren.
-3. In Gärten steht oft die **Mährische Eberesche** (Süße Eberesche). Ihre Früchte enthalten **kaum Parasorbinsäure**. Man kann sie in Maßen **roh** essen. Bei **wilden** Vogelbeeren gilt das **nicht**.
+3. In Gärten steht oft die **Mährische Eberesche** (Süße Eberesche). Ihre Früchte enthalten **kaum Parasorbinsäure**. Man kann sie in Maßen **roh** essen. Bei **wilden** Vogelbeeren gilt das **nicht**. Die Früchte der Mährischen Eberesche enthalten sehr viel **Vitamin C**.
    - Frage: Welche Vogelbeeren kann man in Maßen roh essen?
    - ✔ die der Mährischen Eberesche · ✘ jede wilde Vogelbeere · ✘ gar keine Ebereschenart
    
@@ -57,19 +57,19 @@ Quellen: LWF, „Beerenstarke Vogelbeere“ (LWF Aktuell 119: 63 Vogelarten, „
 1. Für **Mus oder Gelee** kocht man die Beeren weich und streicht sie durch ein **feines Sieb**, damit die Kerne zurückbleiben. **Frost oder Einfrieren** mildert vorher die Bitterkeit, ersetzt das Kochen aber nicht.
    - Frage: Wie bereitet man Vogelbeeren zu Mus richtig zu?
    - ✔ weich kochen und durch ein feines Sieb streichen · ✘ roh zerdrücken und mit Zucker verrühren · ✘ nur einfrieren und gleich roh essen
-2. Die **Mährische Eberesche** ist eine süße Form ohne die starke Bitterkeit. Sie wurde Anfang des **19. Jahrhunderts** in Nordmähren entdeckt. Ihre Früchte enthalten sehr viel **Vitamin C**, etwa doppelt so viel wie die wilde Vogelbeere.
-   - Frage: Was zeichnet die Mährische Eberesche aus?
-   - ✔ mildere Früchte mit besonders viel Vitamin C · ✘ essbare Nüsse mit harter brauner Schale · ✘ Beeren, die erst nach Jahren reifen
+2. Aus den Früchten brennt man in Tirol, Salzburg und der Steiermark den **Vogelbeerschnaps**, und man kocht **Konfitüre** daraus.
+   - Frage: Was macht man in Tirol aus den Früchten?
+   - ✔ Vogelbeerschnaps · ✘ Zuckerrübensirup · ✘ Essig aus den Blättern
 3. Das Holz ist **hart, zäh und elastisch**, aber schwer zu spalten und draußen **wenig haltbar**. Es eignet sich zum **Drechseln** und als Brennholz.
    - Frage: Wofür taugt Ebereschenholz NICHT?
    - ✔ für Pfähle im Freien · ✘ für gedrechselte Schalen · ✘ als Brennholz im Ofen
 
-Quellen: pharmawiki.ch „Vogelbeeren“; Utopia „Sind Vogelbeeren wirklich giftig?“; LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“ (Mährische Eberesche, Vitamin C im Saft 0,96 gegenüber 0,48 g je Liter); WSL (Schweiz) „Vogelbeere“ (Holz).
+Quellen: pharmawiki.ch „Vogelbeeren“; Utopia „Sind Vogelbeeren wirklich giftig?“; LWF Wissen 17 „Die Vogelbeere: ein Obstbaum“ (Mährische Eberesche, Vitamin C im Saft 0,96 gegenüber 0,48 g je Liter); WSL (Schweiz) „Vogelbeere“ (Holz); Wikipedia „Vogelbeere“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Regel: **„Vogelbeeren erst nach dem Frost.“** Prüfen: Das stimmt **zum Teil**. Frost macht sie milder. **Gut bekömmlich** werden sie aber erst durch **Kochen**.
-   - Frage: Was macht Vogelbeeren wirklich gut bekömmlich?
-   - ✔ das Kochen · ✘ allein der Frost · ✘ das kalte Abwaschen
+1. Eine Eberesche wird meist nur etwa **80 Jahre** alt, selten im Gebirge bis 120.
+   - Frage: Wie alt wird eine Eberesche meist?
+   - ✔ etwa 80 Jahre · ✘ zwei Wochen · ✘ über 2000 Jahre
 2. In armen Gegenden hat man Ebereschen **geschneitelt**: Man schnitt **Zweige mit Laub** als **Futter** für das Vieh. So nutzte man den Baum, ohne ihn zu fällen.
    - Frage: Was bedeutet es, einen Baum zu „schneiteln“?
    - ✔ Zweige mit Laub als Viehfutter abschneiden · ✘ die Rinde rundherum vom Stamm schälen · ✘ den Saft durch ein Bohrloch abzapfen
@@ -77,7 +77,7 @@ Quellen: pharmawiki.ch „Vogelbeeren“; Utopia „Sind Vogelbeeren wirklich gi
    - Frage: Darf man heute Vögel mit Vogelbeeren ködern und fangen?
    - ✔ Nein, wild lebende Vögel sind geschützt. · ✘ Ja, im Herbst ist es erlaubt. · ✘ Ja, wenn man sie wieder füttert.
 
-Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“; LWF Wissen 17 „Beiträge zur Vogelbeere“ (Schneiteln, Köder zum Vogelfang); Bundesnaturschutzgesetz § 44; EU-Vogelschutzrichtlinie 2009/147/EG.
+Quellen: Apotheken Umschau „Eberesche: Vogelbeeren gekocht essbar“; LWF Wissen 17 „Beiträge zur Vogelbeere“ (Schneiteln, Köder zum Vogelfang); Bundesnaturschutzgesetz § 44; EU-Vogelschutzrichtlinie 2009/147/EG; Wikipedia „Vogelbeere“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Vogelbeersamen **keimen nicht sofort**. Man löst das Fruchtfleisch ab, weil es die Keimung hemmt, und sät im **Herbst** gleich aus. Oder man lagert die Samen **feucht und kühl** etwa **5 Monate** bis April.

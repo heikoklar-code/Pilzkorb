@@ -21,7 +21,7 @@ Quellen: NABU „Vogelporträt Wintergoldhähnchen“; BirdLife Österreich „W
 2. Es ist **das ganze Jahr** da. Im **Winter** kommen Gäste aus dem Nordosten dazu, und man sieht es auch in **Parks und Gärten**.
    - Frage: Wann kann man es auch gut im Garten sehen?
    - ✔ im Winter · ✘ nur an heißen Sommertagen · ✘ nie
-3. Das **Nest** ist ein kleiner, **hängender Napf** in dichten Nadelzweigen. Es wird meist **zweimal im Jahr** gebrütet.
+3. Das **Nest** ist ein kleiner, **hängender Napf** in dichten Nadelzweigen. Es wird meist **zweimal im Jahr** gebrütet. Das Hängenest hat **drei Schichten**: außen Moos und Flechten mit Spinnengespinst, dann lockeres Moos, innen Federn und Haare.
    - Frage: Wo hängt das Nest?
    - ✔ in dichten Nadelzweigen · ✘ in einer Erdhöhle · ✘ auf dem Hausdach
 
@@ -70,9 +70,9 @@ Quellen: BirdLife Österreich „Wintergoldhähnchen“; LBV „Wintergoldhähnc
 1. „So ein Winzling kann **nicht weit fliegen**“ ist ein **Irrtum**. Viele Wintergoldhähnchen aus **Skandinavien** überqueren auf dem Weg nach Süden die **Nordsee**.
    - Frage: Was schaffen viele Goldhähnchen aus Skandinavien?
    - ✔ Sie überqueren die Nordsee. · ✘ Sie fliegen nie weiter als einen Kilometer. · ✘ Sie wandern zu Fuß nach Süden.
-2. „Ich höre nichts, also ist **keines da**“ ist ein Trugschluss. Viele, besonders ältere Menschen hören die **sehr hohen Töne** nicht. Eine **Tonaufnahme** hilft beim Prüfen.
-   - Frage: Was hilft, wenn du sehr hohe Vogelstimmen schlecht hörst?
-   - ✔ eine Aufnahme machen und prüfen · ✘ lauter rufen · ✘ nur bei Regen suchen
+2. Draußen werden Wintergoldhähnchen nur bis etwa **4 Jahre** alt. Nadelholz im Winter ist darum für sie jeden Tag entscheidend.
+   - Frage: Wie alt kann es werden?
+   - ✔ etwa 4 Jahre · ✘ über 40 Jahre · ✘ nur wenige Stunden
 3. „Am Scheitel sieht man sofort, ob es ein **Männchen** ist“ stimmt **nicht**. Das **Orange** des Männchens ist oft **verdeckt**. Jungvögel haben noch **gar keinen** gelben Scheitel.
    - Frage: Warum ist das Geschlecht draußen oft nicht sicher zu erkennen?
    - ✔ Das Orange des Männchens ist oft verdeckt. · ✘ Beide Geschlechter sind immer ohne Scheitel. · ✘ Männchen sind doppelt so groß und darum unsichtbar.
@@ -83,9 +83,9 @@ Quellen: LBV „Wintergoldhähnchen“; Wikipedia „Wintergoldhähnchen“
 1. Seine Füße sind für Nadelzweige gebaut: **dicke Schwielen** an den Sohlen und eine **lange, gebogene Hinterkralle**. Beim Sommergoldhähnchen sind die Schwielen **schwächer**.
    - Frage: Was hilft dem Wintergoldhähnchen, sich im Nadelzweig zu halten?
    - ✔ dicke Sohlenschwielen und eine lange Hinterkralle · ✘ Schwimmhäute zwischen den Zehen · ✘ Saugnäpfe an den Flügeln
-2. Das kugelige Hängenest hat **drei Schichten**: außen Moos und Flechten, verklebt mit **Gespinsten von Spinnen und Raupen**, dann lockeres Moos, innen **Federn und Haare**. Der Bau dauert etwa **20 Tage**.
-   - Frage: Womit wird die Außenwand des Nestes zusammengehalten?
-   - ✔ mit Gespinsten von Spinnen und Raupen · ✘ mit nassem Lehm · ✘ mit Baumharz, das es im Schnabel heranträgt
+2. In Deutschland brüten etwa **eine Million Paare** Wintergoldhähnchen. Wer Fichten erhält, erhält ihnen den Lebensraum.
+   - Frage: Wie viele Paare brüten bei uns etwa?
+   - ✔ etwa eine Million · ✘ nur zehn Paare · ✘ mehr als eine Milliarde
 3. Oft gibt es eine **Schachtelbrut**: Das Weibchen legt schon die **zweiten Eier**, während die ersten Jungen noch nicht flügge sind. Die ersten versorgt dann vor allem das **Männchen**.
    - Frage: Was bedeutet Schachtelbrut beim Goldhähnchen?
    - ✔ Die zweite Brut beginnt, bevor die erste flügge ist. · ✘ Die Eier liegen in einer Schachtel aus Rinde. · ✘ Zwei Arten brüten gemeinsam in einem Nest.

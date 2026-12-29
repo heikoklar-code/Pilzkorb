@@ -8,7 +8,7 @@ Kategorie: Bäume · Bild im Spiel: `salweide` · Wichtige erste Bienennahrung i
 2. Die Blätter sind **breit-oval**, oben dunkelgrün, unten **grau und filzig**. Die Spitze ist oft **leicht gedreht**. Viele andere Weiden haben dagegen **lange, schmale** Blätter.
    - Frage: Wie sehen die Blätter der Salweide aus?
    - ✔ breit-oval, unten grau und filzig · ✘ lang und schmal wie eine Nadel · ✘ gefiedert, mit vielen kleinen Blättchen
-3. Die Kätzchen sind im Frühjahr oft die **erste Nahrung** für Bienen, Hummeln und Schmetterlinge nach dem Winter. Darum: **Kätzchen am Baum lassen** und nicht für die Vase abschneiden.
+3. Die Kätzchen sind im Frühjahr oft die **erste Nahrung** für Bienen, Hummeln und Schmetterlinge nach dem Winter. Darum: **Kätzchen am Baum lassen** und nicht für die Vase abschneiden. Für den Strauß zu Ostern nimm **nicht blühende** Zweige oder Kätzchen aus der Gärtnerei.
    - Frage: Warum lässt du die Palmkätzchen am Baum?
    - ✔ Sie sind im Frühjahr die erste Nahrung für Bienen. · ✘ Sie sind giftig beim Anfassen. · ✘ Sie verwelken sonst nie.
 
@@ -18,7 +18,7 @@ Quellen: Wikipedia „Sal-Weide“ (Kätzchen März bis April vor den Blättern,
 1. Die Salweide wächst an **Waldrändern, Wegen, Kahlschlägen**, auf Brachen und alten Steinbrüchen. Anders als die meisten Weiden braucht sie **kein nasses Ufer**. Sie ist ein **Pionierbaum** und wächst als einer der ersten auf freien Flächen.
    - Frage: Wo findest du die Salweide oft?
    - ✔ an Waldrändern, Wegen und auf Kahlschlägen · ✘ nur mitten im Bach · ✘ nur im dunklen Buchenwald
-2. Die Salweide ist **zweihäusig**: Ein Baum ist **männlich** und trägt gelbe Kätzchen mit Blütenstaub, oder er ist **weiblich** und trägt **grünliche** Kätzchen. Im **Mai und Juni** reifen an den weiblichen Bäumen die Samen mit **weißer Wolle**.
+2. Die Salweide ist **zweihäusig**: Ein Baum ist **männlich** und trägt gelbe Kätzchen mit Blütenstaub, oder er ist **weiblich** und trägt **grünliche** Kätzchen. Im **Mai und Juni** reifen an den weiblichen Bäumen die Samen mit **weißer Wolle**. Imker pflanzen gern auch **männliche** Bäume, denn nur sie geben **Pollen**.
    - Frage: Welche Salweiden tragen gelbe Kätzchen?
    - ✔ die männlichen Bäume · ✘ die weiblichen Bäume · ✘ alle Bäume erst im Herbst
 3. Weidenknospen haben meist nur **eine einzige Knospenschuppe**, die wie eine kleine **Mütze** über der Knospe sitzt. Das hilft, Weiden auch **im Winter** zu erkennen.
@@ -54,9 +54,9 @@ Quellen: vorhandene Datei `haselnuss.md` (Hasel blüht ab Januar oder Februar, K
 Quellen: LWF Bayern „Zur tierökologischen Bedeutung der Salweide“ (fast 60 Wildbienenarten, 10 nur an Weiden; 37 Falterarten; Laub verbessert den Humus); Naturschutzzentrum Erzgebirge „Steckbrief Großer Schillerfalter“ (Überwinterung der Raupe auf den Zweigen, Verpuppung Mai oder Juni).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Imker** pflanzen gern Salweiden. Bienen besuchen **männliche und weibliche** Kätzchen. **Pollen** gibt es aber nur an den **männlichen**. Wer viel Pollen für seine Bienen will, pflanzt darum auch **männliche** Bäume.
-   - Frage: Welche Salweide liefert den Bienen Pollen?
-   - ✔ die männliche · ✘ die weibliche · ✘ beide gar nicht
+1. Die Rinde der Salweide nutzt man in der **Gerberei**.
+   - Frage: Wofür wird die Rinde genutzt?
+   - ✔ in der Gerberei · ✘ als Zuckerersatz · ✘ zur Herstellung von Glas
 2. Im eigenen **Garten** schneidet man die Salweide **erst nach der Blüte**, damit die Bienen ihr Futter haben. Vorher schaut man nach **Vogelnestern**. Nester darf man nie zerstören.
    - Frage: Wann schneidest du eine Salweide im eigenen Garten?
    - ✔ nach der Blüte, und nur ohne Vogelnest · ✘ mitten in der Blüte im März · ✘ wenn gerade Vögel darin brüten
@@ -70,9 +70,9 @@ Quellen: LWF Wissen „Keine Bienen ohne Weiden, keine Weiden ohne Bienen“; Wi
 1. Ein alter Weg, das Jahr zu lesen, ist der **Naturkalender** (phänologischer Kalender). Darin zeigt die erste Blüte der Salweide, zusammen mit Hasel und Schneeglöckchen, den **Vorfrühling** an. Erst wenn die **Forsythie** blüht, beginnt der Erstfrühling. So sieht man, wie weit das Jahr in der eigenen Gegend ist, auch wenn es sich von Jahr zu Jahr verschiebt. Wofür man ihre Rinde früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Welche Jahreszeit zeigt die erste Blüte der Salweide im Naturkalender an?
    - ✔ den Vorfrühling · ✘ den Hochsommer · ✘ den Spätherbst
-2. Alter Brauch: Zum **Palmsonntag** und zu Ostern schnitt man **Palmkätzchen** für den Strauß. Prüfen: Für die Bienen ist das ein Verlust. Besser nimmt man Zweige, die **noch nicht blühen**, oder Kätzchen aus der **Gärtnerei** oder dem eigenen Garten.
-   - Frage: Woher nimmst du Kätzchen für den Osterstrauß am besten?
-   - ✔ aus der Gärtnerei oder dem eigenen Garten · ✘ möglichst viele vom wilden Baum am Waldrand · ✘ von Bäumen im Naturschutzgebiet
+2. Eine Salweide wird im Schnitt nur etwa **60 Jahre** alt. Sie ist ein Baum, der schnell kommt und wieder geht.
+   - Frage: Wie alt wird eine Salweide im Schnitt?
+   - ✔ etwa 60 Jahre · ✘ über 3000 Jahre · ✘ nur ein paar Tage
 3. Alte Regel: **„Weiden wachsen aus jedem Stecken.“** Prüfen: Bei vielen Weiden stimmt das. Bei der **Salweide** aber **gerade nicht**: Ihre Stecklinge **bewurzeln sich schlecht**. Wer Salweiden pflanzen will, kauft junge Pflanzen oder zieht sie aus **Samen**.
    - Frage: Wächst die Salweide gut aus einem gesteckten Zweig?
    - ✔ Nein, ihre Stecklinge bewurzeln sich schlecht. · ✘ Ja, besser als jede andere Weide. · ✘ Ja, aber nur im Winter auf Schnee.

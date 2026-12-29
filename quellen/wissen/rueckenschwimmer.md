@@ -44,7 +44,7 @@ Quellen: Allgemeines Bestimmungswissen zu Wasserwanzen ⚠.
 1. Er nimmt Luft von oben mit: in **zwei Rinnen am Bauch**, die von dichten Haaren besetzt sind. Die Luft gibt **Auftrieb**, darum liegt er mit dem Bauch nach oben. Kiemen hat er nicht.
    - Frage: Warum schwimmt er mit dem Bauch nach oben?
    - ✔ Der Luftvorrat am Bauch trägt ihn so. · ✘ Seine Flügel sind auf dem Rücken zu schwer. · ✘ Er will sich den Bauch in der Sonne wärmen.
-2. Er lauert unter der Oberfläche und **spürt die Wellen**, die ein hineingefallenes Insekt macht. Beutewellen zittern **schneller** (70 bis 140 Mal pro Sekunde) als die seiner eigenen Artgenossen (meist unter 40).
+2. Er lauert unter der Oberfläche und **spürt die Wellen**, die ein hineingefallenes Insekt macht. Beutewellen zittern **schneller** (70 bis 140 Mal pro Sekunde) als die seiner eigenen Artgenossen (meist unter 40). **Zittert ein dünner Halm** an der Oberfläche, kommt er oft angeschwommen; Forscher nutzten dafür einen vibrierenden Draht.
    - Frage: Woran merkt er, dass Beute auf dem Wasser zappelt?
    - ✔ an den schnellen Wellen auf der Wasserfläche · ✘ am Geschmack des Wassers ringsherum · ✘ an der Wärme, die die Beute abstrahlt
 3. Gefasste Beute sticht er mit seinem **Saugrüssel** an und spritzt **ätzenden Verdauungssaft** hinein. Dann saugt er sie aus. Darum **brennt** auch sein Stich beim Menschen.
@@ -57,9 +57,9 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood
 1. Er ist ein **Helfer gegen Stechmücken**: In Versuchen schlüpften mit Rückenschwimmern etwa **20 bis 50 Prozent weniger** Mücken. Ein Teich mit solchen Räubern ist also keine Mückenfalle.
    - Frage: Was bewirken Rückenschwimmer in einem Teich?
    - ✔ Es schlüpfen weniger Stechmücken. · ✘ Es schlüpfen viel mehr Stechmücken. · ✘ Die Mücken legen dort Honig ab.
-2. Du musst ihn **nicht einsetzen**: Er ist ein guter **Flieger** und findet neue Teiche selbst, vor allem im Spätsommer und Herbst. Lege den Teich an und **warte ab**.
-   - Frage: Wann findet er besonders oft neue Teiche?
-   - ✔ im Spätsommer und Herbst · ✘ mitten im Winter · ✘ nur in den ersten warmen Tagen des zeitigen Frühjahrs
+2. Die alten Tiere sterben **bis Mai**. Ab **Ende Juli** ist die neue Generation erwachsen.
+   - Frage: Wann ist die neue Generation erwachsen?
+   - ✔ ab etwa Ende Juli · ✘ schon mitten im Januar · ✘ erst nach über zehn Jahren
 3. Nach einem **Stich** die Stelle **kühlen** und beobachten. Bei **Atemnot**, Schwindel oder Schwellung im Gesicht sofort die **112** rufen.
    - Frage: Was tust du bei Atemnot nach einem Stich?
    - ✔ sofort die 112 rufen · ✘ die Stelle aufschneiden · ✘ bis morgen abwarten
@@ -67,17 +67,17 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood
 Quellen: Studie zu Notonecta glauca und Stechmückenlarven (PMC5898759); Wikipedia „Gemeiner Rückenschwimmer“ (Flug); allgemeine Erste-Hilfe-Regeln zu Insektenstichen ⚠
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Name **„Wasserbiene“** ist eine gute Warnung: Er ist keine Biene, aber er **sticht** wie eine, wenn man ihn greift. Zum Ansehen nimm darum ein **Glas oder Sieb**, nie die Finger.
-   - Frage: Womit fängst du ihn zum Ansehen am besten?
-   - ✔ mit einem Glas oder Sieb · ✘ mit Daumen und Zeigefinger · ✘ mit der hohlen, nassen Hand
-2. Ein einfacher **Beobachtungstrick**: Zittert ein dünner Halm an der Wasserfläche, kommt er oft **sofort angeschwommen**, weil er Beute vermutet. Forscher nutzten dafür einen vibrierenden Draht.
-   - Frage: Wie kannst du ihn zum Näherkommen bringen?
-   - ✔ mit einem zitternden Halm an der Oberfläche · ✘ mit lautem Klatschen neben dem Teich · ✘ mit einem Stein, den du ins Wasser wirfst
+1. Er ist in Mitteleuropa der **häufigste** seiner Gattung. **Saure Moortümpel** meidet er aber eher.
+   - Frage: Welches Wasser meidet er eher?
+   - ✔ saure Moortümpel · ✘ jeden normalen Gartenteich · ✘ alle stehenden Gewässer
+2. Er erbeutet nicht nur Insekten, sondern auch **Kaulquappen**.
+   - Frage: Welche größere Beute packt er auch?
+   - ✔ Kaulquappen · ✘ Frösche so groß wie er selbst im Flug · ✘ Wasserpflanzen
 3. Oft heißt es, ein Teich brauche **Fische gegen Mücken**. Das ist nicht nötig: Wo Räuber wie **Molche und Libellenlarven** leben, droht keine Mückenplage. **Goldfische und Karpfen** bringen den Teich sogar durcheinander.
    - Frage: Braucht ein Gartenteich Goldfische gegen Mücken?
    - ✔ Nein, Wasserräuber halten die Mücken klein. · ✘ Ja, ohne Goldfische gibt es nur Mücken. · ✘ Ja, denn nur Goldfische fressen Larven.
 
-Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); Studie zu Notonecta glauca (PMC5898759); NABU „Einen naturnahen Gartenteich anlegen“ (Mücken, Fische) ⚠ Volksname allgemeines Wissen
+Quellen: ANL Bayern „Tiere im Gewässer“ (Versuche mit vibrierendem Draht); Studie zu Notonecta glauca (PMC5898759); NABU „Einen naturnahen Gartenteich anlegen“ (Mücken, Fische) ⚠ Volksname allgemeines Wissen; Wikipedia „Gemeiner Rückenschwimmer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Er findet Wasser am **polarisierten Licht**: Die Wasserfläche spiegelt das Licht in einer bestimmten Schwingrichtung. **Glänzende schwarze Folie** oder dunkle Autos täuschen Wasserinsekten, sie landen dort und können **vertrocknen**.

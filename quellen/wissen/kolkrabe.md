@@ -83,9 +83,9 @@ Quellen: Planet Wissen „Wissensfrage: Woher kommt der Begriff Rabeneltern?“ 
 1. **Blei** aus Jagdmunition ist für Aasfresser gefährlich. Fressen Raben oder **Seeadler** die liegen gelassenen Innereien (den **Aufbruch**) erlegter Tiere, nehmen sie Bleisplitter auf und können daran **sterben**. **Bleifreie Munition** tötet ebenso sicher und schützt die Aasfresser.
    - Frage: Wie schützen Jäger Kolkraben und Seeadler vor Bleivergiftung?
    - ✔ mit bleifreier Munition · ✘ indem sie den Aufbruch mit Salz bestreuen · ✘ gar nicht, Blei schadet Vögeln nicht
-2. Er braucht **große, ruhige Wälder** mit alten Bäumen oder Felsen und **ab Februar Ruhe** am Horst. Dass er zurückkam, zeigt: **Schutz wirkt**.
-   - Frage: Was braucht der Kolkrabe am Horst?
-   - ✔ Ruhe ab Februar · ✘ Lärm und Licht · ✘ einen Nistkasten
+2. Beringte Kolkraben wurden draußen **21 und 23 Jahre** alt. Ein Paar kann also über viele Jahre denselben Horst nutzen.
+   - Frage: Wie alt wurden beringte Raben draußen?
+   - ✔ über 20 Jahre · ✘ höchstens zwei Monate · ✘ mehr als 200 Jahre
 3. Raben haben ein **soziales Gedächtnis**: Junge, noch unverpaarte Raben in Gruppen erkennen frühere Gefährten **nach Jahren** wieder und wissen, wer zu wem hält. Auch mit dem **Schnabel zeigen** sie einander Moos oder Steine.
    - Frage: Was können Raben in Gruppen?
    - ✔ sich an alte Gefährten erinnern · ✘ nur den eigenen Partner erkennen · ✘ gar keine Vögel unterscheiden

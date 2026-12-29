@@ -60,14 +60,14 @@
   "art": "schluesselblume",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Fertige Mittel und Tees aus Schlüsselblumen gibt es für **Husten**. Die Pflanzen dafür werden **angebaut oder eingeführt**; wie man sie anwendet, steht in der Heilkunde.",
-  "frage": "Woher stammen Schlüsselblumen für Hustenmittel?",
+  "fakt": "In der Schweiz und in Österreich **färbte man früher Ostereier** mit den Blüten im kochenden Wasser. Heute pflückt man sie dafür nicht mehr, sie ist geschützt.",
+  "frage": "Was färbte man früher mit den Blüten?",
   "antworten": [
-   "aus Anbau oder Einfuhr",
-   "aus jeder Wiese, wo man gerade welche findet",
-   "aus Naturschutzgebieten"
+   "Ostereier",
+   "Wolle für rote Uniformen",
+   "die Balken im Fachwerkhaus"
   ],
-  "quellen": "quellen/wissen/schluesselblume.md (Stufe 6, dort geprüft)"
+  "quellen": "Wikipedia „Echte Schlüsselblume“"
  },
  {
   "art": "sauerampfer",

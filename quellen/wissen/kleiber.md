@@ -41,7 +41,7 @@ Quellen: NABU „Kleiber“ (Lebensraum, ganzjährig bei uns, Winterfütterung, 
 Quellen: NABU „Gartenbaumläufer“ (dunkelbraun mit weißen Flecken, langer leicht gebogener Schnabel, klettert in Spiralen empor); Wikipedia „Kleiber (Art)“ (anders als Baumläufer und Spechte kopfüber abwärts); quellen/wissen/buntspecht.md (Stützschwanz, rote Unterschwanzfedern); NABU „Gartenvögel im Vergleich“ und „Blaumeise“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sein Name kommt von **„kleiben“**, das heißt kleben. Ist der Eingang einer Höhle zu groß, **mauert er ihn mit feuchtem Lehm zu**, bis nur noch ein Loch für ihn selbst bleibt, etwa **3,5 cm** weit. So kommen größere Vögel und Feinde wie Stare nicht hinein.
+1. Sein Name kommt von **„kleiben“**, das heißt kleben. Ist der Eingang einer Höhle zu groß, **mauert er ihn mit feuchtem Lehm zu**, bis nur noch ein Loch für ihn selbst bleibt, etwa **3,5 cm** weit. So kommen größere Vögel und Feinde wie Stare nicht hinein. Der Name stammt von einem alten Handwerk: Ein „**Kleiber**“ baute Lehmwände.
    - Frage: Warum mauert der Kleiber den Höhleneingang mit Lehm zu?
    - ✔ damit nur er selbst hineinpasst und größere Tiere draußen bleiben · ✘ damit es drinnen dunkel ist · ✘ weil er Lehm frisst
 2. Für einen Nistkasten braucht er rund **200 Gramm Lehm**. Pro Flug trägt er nur etwa **1,5 Gramm**. Er fliegt also **viele hundert Mal**. Dafür braucht er **feuchte Lehmstellen** in der Nähe, zum Beispiel Pfützen auf Waldwegen.
@@ -70,9 +70,9 @@ Quellen: NABU „Nistkästen selber bauen“ und Bauanleitung Höhlenbrüter-Nis
 1. Alte Meinung: Wer Samen wegträgt, **raubt** dem Wald etwas. Geprüft: Aus **vergessenen Verstecken** keimen neue Bäume. So pflanzt der Kleiber **Buchen, Hainbuchen und sogar Eiben** in Felsspalten und Mauerfugen.
    - Frage: Was geschieht mit vergessenen Vorräten des Kleibers?
    - ✔ Aus ihnen können neue Bäume keimen. · ✘ Sie verfaulen immer ohne Nutzen. · ✘ Sie vergiften den Waldboden.
-2. Der Name stammt von einem alten Handwerk: Ein **„Kleiber“** war früher ein Mann, der **Lehmwände** baute. Der Vogel macht es genauso: feuchten Lehm andrücken und trocknen lassen. Der Lehm wird hart wie eine kleine Mauer.
-   - Frage: Woher hat der Kleiber seinen Namen?
-   - ✔ von einem alten Handwerker, der Lehmwände baute · ✘ von einem Bäcker · ✘ von einem Fischer
+2. In Deutschland brüten rund **730.000 bis 950.000** Kleiber-Paare. Den „Kletterer kopfunter“ kannst du also fast in jedem alten Wald sehen.
+   - Frage: Wie viele Kleiber-Paare brüten etwa bei uns?
+   - ✔ 730.000 bis 950.000 · ✘ nur ein paar Dutzend · ✘ mehr als zehn Milliarden
 3. Findest du in einer **Rindenspalte** eine eingeklemmte **Haselnuss oder Eichel** mit einem Loch, war oft ein Kleiber hier. Andere Spuren: Ein **Eichhörnchen** sprengt die Haselnuss in zwei Hälften, Haselmaus und Waldmaus nagen ein **rundes Loch**.
    - Frage: Eine Nuss steckt in einer Rindenspalte und ist aufgehackt. Wer war es oft?
    - ✔ ein Kleiber · ✘ ein hungriger Fuchs · ✘ ein Reh

@@ -54,9 +54,9 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (weich behaarte, elliptische Blätte
 Quellen: Wikipedia „Rote Heckenkirsche“ (Hummeln, Samenverbreitung, Kaltkeimer); BUND Rheinland-Pfalz, Artenporträt „Kleiner Eisvogel“ (2018: Rote Heckenkirsche als Eiablagepflanze, Überwinterung im eingerollten Blatt); AGES „Kirschfruchtfliege“ (Lonicera als Wirt, in Befallsgebieten nicht pflanzen).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Typische Anzeichen sind **Übelkeit, Erbrechen, Bauchschmerzen und Durchfall**. Schuld sind vor allem **Saponine**, also seifenartige Stoffe.
-   - Frage: Welche Anzeichen passen zu einer Vergiftung mit Heckenkirschen?
-   - ✔ Übelkeit, Erbrechen, Bauchschmerzen und Durchfall · ✘ Niesen und juckende Augen · ✘ sehr weite Pupillen und ein trockener Mund
+1. Ihre Zweige nahm man früher als **helles Besenreis**: Daraus band man **Besen**.
+   - Frage: Was band man früher aus Heckenkirschen-Zweigen?
+   - ✔ Besen · ✘ Körbe zum Kochen · ✘ Taue für Schiffe
 2. Hat jemand Beeren gegessen: **Reste aus dem Mund holen**, etwas **Wasser oder Tee** zu trinken geben, **kein Erbrechen** auslösen und **keine Milch** geben. Dann den **Giftnotruf** anrufen und fragen, was zu tun ist. Bei Beschwerden geht man **zum Arzt**.
    - Frage: Ein Kind hat zwei Heckenkirschen gegessen. Was ist richtig?
    - ✔ Reste aus dem Mund holen, Wasser geben und den Giftnotruf anrufen · ✘ Salzwasser geben, damit es erbricht · ✘ ein großes Glas Milch geben und nichts weiter tun
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Rote Heckenkirsche“ (Hummeln, Samenverbreitung, Kaltkeim
    - Frage: Was ist für den Giftnotruf wichtig?
    - ✔ wie viele Beeren, wann und wer sie gegessen hat · ✘ wie das Wetter war · ✘ wie die Straße am Fundort heißt und wie weit sie vom Haus entfernt ist
 
-Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwerden ab etwa fünf Beeren); BfR „Risiko Pflanze“ (2005: bei 1 bis 3 Beeren Flüssigkeit, bei Symptomen Arztvorstellung); gartenjournal.net „Heckenkirsche giftig“ (Übelkeit, Erbrechen, Bauchschmerzen, Durchfall); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (keine Milch, kein Salzwasser); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pflanzenreste sichern). ⚠ Die Menge, ab der Beschwerden kommen, wird verschieden angegeben (etwa 5 bis 30 Beeren). Darum bei jeder Menge den Giftnotruf fragen.
+Quellen: Wikipedia „Rote Heckenkirsche“ (Saponine als Hauptursache, Beschwerden ab etwa fünf Beeren); BfR „Risiko Pflanze“ (2005: bei 1 bis 3 Beeren Flüssigkeit, bei Symptomen Arztvorstellung); gartenjournal.net „Heckenkirsche giftig“ (Übelkeit, Erbrechen, Bauchschmerzen, Durchfall); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); Apotheken Umschau „Vorsicht, giftige Pflanzen“ (keine Milch, kein Salzwasser); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pflanzenreste sichern). ⚠ Die Menge, ab der Beschwerden kommen, wird verschieden angegeben (etwa 5 bis 30 Beeren). Darum bei jeder Menge den Giftnotruf fragen; Wikipedia „Rote Heckenkirsche“ (Besenreis).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Regel sagt: **„Was bitter schmeckt, ist giftig, was süß schmeckt, ist essbar.“** Das ist ein **gefährlicher Irrtum**. Die Heckenkirsche schmeckt bitter, die sehr giftige **Tollkirsche** dagegen süßlich. Der Geschmack ist **kein Test**.
@@ -86,10 +86,10 @@ Quellen: gartenjournal.net „Heckenkirsche giftig“ und Berliner Kurier „Rat
 2. Es gibt eine **essbare Verwandte**: die **Honigbeere** oder Maibeere (Lonicera caerulea, im Handel auch „Haskap“). Ihre Beeren sind **dunkelblau** und reifen schon im **Mai**. Der Name „Heckenkirsche“ allein sagt also nicht, ob eine Art essbar ist. Gegessen wird nur, was sicher als Honigbeere gekauft wurde.
    - Frage: Welche Verwandte der Roten Heckenkirsche wird als Obst angebaut?
    - ✔ die dunkelblaue Honigbeere, die schon im Mai reift · ✘ die Rote Heckenkirsche selbst, wenn sie Frost hatte · ✘ die schwarze Tollkirsche, wenn man sie lange kocht
-3. Am Waldrand lässt man die Heckenkirsche **stehen**. Der NABU rät: **Aufklärung** hilft am besten gegen Giftunfälle. Kinder lernen die Regel: **Zwei rote Beeren an einem Stiel: nicht essen.**
-   - Frage: Was tust du mit einer Heckenkirsche, an der Kinder vorbeikommen?
-   - ✔ sie ihnen zeigen und die Merkregel erklären · ✘ sie im ganzen Wald ausreißen, damit keine bleibt · ✘ eine Beere probieren lassen, damit sie den Geschmack kennen
+3. Für Spielecken gibt es eine **bessere Wahl**: Die **Kornelkirsche** hat essbare Früchte. Heckenkirsche darf am Waldrand bleiben.
+   - Frage: Was pflanzt man besser an Spielecken?
+   - ✔ die Kornelkirsche mit essbaren Früchten · ✘ die Rote Heckenkirsche mit den Doppelbeeren · ✘ den Seidelbast mit den roten Beeren
 
-Quellen: Technische Universität München, TUMForst „Lonicera xylosteum“ (hohle, behaarte Triebe, Knospen); Verbraucherzentrale „Haskap: die neue Super-Beere?“ (Honigbeere, Reife im Mai, Warnung vor Rote Heckenkirsche); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“.
+Quellen: Technische Universität München, TUMForst „Lonicera xylosteum“ (hohle, behaarte Triebe, Knospen); Verbraucherzentrale „Haskap: die neue Super-Beere?“ (Honigbeere, Reife im Mai, Warnung vor Rote Heckenkirsche); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“; quellen/wissen/kornelkirsche.md und heckenkirsche.md (geprüft).
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

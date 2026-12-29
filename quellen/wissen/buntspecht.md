@@ -70,14 +70,14 @@ Quellen: LBV „Buntspecht-Broschüre“ (Schutz der Niststätten an Gebäuden);
 1. Lange hieß es: Der Spechtkopf hat einen **Stoßdämpfer**. Messungen mit Zeitlupe (2022) zeigen: **Nein**. Der Kopf wirkt wie ein **steifer Hammer**. Das Gehirn bleibt heil, vor allem weil es so **klein** ist.
    - Frage: Warum schadet das Hämmern dem Spechtgehirn nicht?
    - ✔ Es ist so klein, dass es die Stöße aushält. · ✘ Ein weiches Polster im Schädel fängt alles ab. · ✘ Der Specht hackt nur mit ganz wenig Kraft.
-2. Wer im Wald **zerhackte Zapfen** findet, die in einer Astgabel oder Rindenspalte klemmen, hat eine **Spechtschmiede** entdeckt. Darunter liegen oft viele leere Zapfen.
-   - Frage: Was liegt unter einer Spechtschmiede oft auf dem Boden?
-   - ✔ viele leere, zerhackte Zapfen · ✘ Haufen von Eierschalen · ✘ ungeöffnete Nüsse
+2. Beim Buntspecht hat ein Weibchen manchmal **mehr als einen Partner**. Nicht jede Bruthöhle gehört also zu genau einem Paar.
+   - Frage: Was kommt beim Buntspecht manchmal vor?
+   - ✔ ein Weibchen hat mehrere Partner · ✘ zwei Männchen legen gemeinsam Eier · ✘ ein Paar zieht im Winter nach Afrika
 3. Beim Klettern zeigen **zwei Zehen nach vorn und zwei nach hinten**. Mit diesem Kletterfuß und dem steifen Schwanz als **Stütze** hält er sich am Stamm.
    - Frage: Wie hält sich der Specht am Stamm fest?
    - ✔ mit zwei Zehen vorn, zwei hinten und dem Schwanz als Stütze · ✘ mit klebrigen Sohlen an den Füßen · ✘ allein mit dem Schnabel, der im Holz steckt
 
-Quellen: Van Wassenbergh u. a. (2022), Current Biology (Spechtköpfe sind keine Stoßdämpfer); LBV „Wer klopft denn da?“; NABU „Spechte im Vergleich“ (Kletterfuß).
+Quellen: Van Wassenbergh u. a. (2022), Current Biology (Spechtköpfe sind keine Stoßdämpfer); LBV „Wer klopft denn da?“; NABU „Spechte im Vergleich“ (Kletterfuß); Wikipedia „Buntspecht“ (Polyandrie).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Findest du **waagrechte Reihen kleiner Löcher** um einen Stamm, war oft ein Buntspecht am Werk: Er **ringelt** den Baum und trinkt den austretenden **Saft**, ab etwa Februar gern am **Ahorn**. Ein Borkenkäfer ist das nicht. Meist übersteht der Baum es gut.

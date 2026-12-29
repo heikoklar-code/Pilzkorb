@@ -47,16 +47,16 @@ Quellen: Bundesamt für Umwelt BAFU, Merkblatt „Invasive Grundeln“; Kanton T
 2. Die größte heutige Gefahr ist oft **Feinsediment**: feine Erde von Äckern, die in den Bach gespült wird. Sie **verstopft die Lücken** unter den Steinen und zehrt Sauerstoff. Dann fehlen Versteck und Laichplatz, auch wenn das Wasser klar aussieht.
    - Frage: Warum schadet eingeschwemmte Ackererde der Groppe?
    - ✔ Sie verstopft die Lücken unter den Steinen. · ✘ Sie macht das Wasser zu salzig zum Atmen. · ✘ Sie lockt Reiher an die flachen Stellen.
-3. Das **Männchen bewacht** die Eier unter dem Stein etwa **4 bis 5 Wochen** lang bis zum Schlupf. Wird der Stein in dieser Zeit umgedreht oder verschoben, ist die **ganze Brut** in Gefahr.
+3. Das **Männchen bewacht** die Eier unter dem Stein etwa **4 bis 5 Wochen** lang bis zum Schlupf. Wird der Stein in dieser Zeit umgedreht oder verschoben, ist die **ganze Brut** in Gefahr. Darum **Steine von Februar bis Mai liegen lassen**; wer einen anhebt, legt ihn genau so zurück.
    - Frage: Wie lange bewacht das Groppen-Männchen die Eier ungefähr?
    - ✔ 4 bis 5 Wochen · ✘ 4 bis 5 Minuten · ✘ 4 bis 5 Jahre
 
 Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; HLNUG Hessen, Artensteckbrief „Groppe“ 2020 (Verdriftung, Feinsediment); Steckbrief Groppe der KEA-BW (Brutpflege).
 
 ## Stufe 5 · Meister · Schützen und Helfen
-1. **Steine im Bach liegen lassen**, besonders von Februar bis Mai. Unter vielen Steinen kleben dann Eier, und das Männchen bewacht sie. Wer einen Stein zum Schauen anhebt, legt ihn **vorsichtig genau so zurück**.
-   - Frage: Was tust du, wenn du im Frühling einen Stein im Bach angehoben hast?
-   - ✔ ihn vorsichtig genau so zurücklegen · ✘ ihn möglichst weit ans trockene Ufer werfen · ✘ ihn mit nach Hause nehmen
+1. Die Groppe ist **standorttreu** und kommt oft nur **10 bis 50 Meter** weit. Verschwindet sie an einer Stelle, kommt sie von selbst nur langsam zurück.
+   - Frage: Wie weit wandert eine Groppe meist?
+   - ✔ nur etwa 10 bis 50 Meter · ✘ jedes Jahr bis ins Meer · ✘ quer über den ganzen Kontinent
 2. Statt hoher Abstürze baut man heute **raue Rampen** aus vielen Steinen, über die das Wasser flach herabfließt. Auch schwache Schwimmer wie die Groppe kommen dort hinauf. ⚠ Umbauten am Bach brauchen immer eine Genehmigung der Wasserbehörde.
    - Frage: Wie kann man einen Absturz im Bach für die Groppe passierbar machen?
    - ✔ ihn durch eine flache, raue Steinrampe ersetzen · ✘ ihn noch höher bauen · ✘ ein glattes Rohr einbauen
@@ -64,7 +64,7 @@ Quellen: NABU „Gut versteckt am steinigen Bachgrund: Die Groppe“; HLNUG Hess
    - Frage: Warum sind manche Bäche als Natura-2000-Gebiet geschützt?
    - ✔ wegen seltener Arten wie der Groppe · ✘ weil dort Gold liegt · ✘ weil dort niemand wohnt
 
-Quellen: LfU Bayern „Durchgängigkeit“; Wasserhaushaltsgesetz § 34; BfN „Natura 2000“; Landesverwaltungsamt Sachsen-Anhalt, Flyer „Natura 2000 und Fischerei“; NABU „Gut versteckt am steinigen Bachgrund“.
+Quellen: LfU Bayern „Durchgängigkeit“; Wasserhaushaltsgesetz § 34; BfN „Natura 2000“; Landesverwaltungsamt Sachsen-Anhalt, Flyer „Natura 2000 und Fischerei“; NABU „Gut versteckt am steinigen Bachgrund“; Kanton Schwyz „Groppe, Begleitart der Forelle“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher standen an vielen Bächen Mühlen mit einem **Mühlwehr**. Ein alter Name der Groppe ist **Mühlkoppe**. Die vielen alten Wehre sind heute für die Groppe ein großes Problem, weil sie die Bäche zerschneiden. Wo ein Wehr nicht mehr gebraucht wird, kann man es zurückbauen oder umgehen.

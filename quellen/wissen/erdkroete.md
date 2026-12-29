@@ -5,7 +5,7 @@ Kategorie: Tiere · Bild im Spiel: `kroete` · Nachts unterwegs, tagsüber verst
 1. Die Erdkröte hat eine **braune Haut voller Warzen**, einen breiten Kopf, **waagerechte Pupillen** und **kupfer- bis goldfarbene Augen**. Weibchen werden bis etwa 11 bis 12 cm groß, Männchen bleiben kleiner. Sie ist eine der größten Amphibien in Deutschland.
    - Frage: Woran erkennst du eine Erdkröte?
    - ✔ warzige braune Haut und kupferfarbene Augen · ✘ ganz glatte, grasgrüne Haut und leuchtend rote Augen · ✘ schwarze Haut mit gelben Flecken
-2. Hinter den Augen sitzen große **Ohrdrüsen**. Bei Stress geben sie ein **Schutzsekret** ab. Auf der Haut ist es für Menschen harmlos, in **Augen und Mund** reizt es aber. Wer eine Kröte getragen hat, **wäscht sich danach die Hände**.
+2. Hinter den Augen sitzen große **Ohrdrüsen**. Bei Stress geben sie ein **Schutzsekret** ab. Auf der Haut ist es für Menschen harmlos, in **Augen und Mund** reizt es aber. Wer eine Kröte getragen hat, **wäscht sich danach die Hände**. **Warzen** bekommst du davon nicht, die kommen beim Menschen von **Viren**. Die Warzen der Kröte sind **Drüsen** mit Schutzsekret.
    - Frage: Du hast eine Erdkröte über die Straße getragen. Was tust du danach?
    - ✔ die Hände waschen und vorher nicht die Augen reiben · ✘ nichts, Kröten sind völlig ungiftig · ✘ die Hände ablecken, damit nichts bleibt
 3. Für **Hunde und Katzen** ist das Krötengift gefährlicher. Beißt ein Hund in eine Kröte, **speichelt er stark** und reibt sich das Maul. Dann das **Maul mit viel Wasser ausspülen** und **sofort zum Tierarzt**.
@@ -60,16 +60,16 @@ Quellen: Wikipedia „Erdkröte“ (Laichtreue, Nahrung, Geschlechtsreife); Deut
 2. Ein **Ersatzteich** soll **sonnig**, ohne Folie und mit **schwankendem Wasserstand** sein. Er braucht **zwei bis drei Jahre**, bis er sich eingespielt hat. Kröten auf eigene Faust **umsiedeln** ist problematisch und oft ohne Erlaubnis.
    - Frage: Was stimmt für einen neuen Ersatzteich für Kröten?
    - ✔ er braucht einige Jahre, bis er gut funktioniert · ✘ er ist schon am ersten Tag voller Kröten · ✘ er muss ganz im Schatten und mit Folie sein
-3. Im Garten helfen **Holz- und Reisighaufen, Laub und Steine** als Tagesversteck. Auch **Hunde** vom Teich fernhalten: Krötengift wirkt ähnlich wie ein **Herzgift**. Beißt ein Hund hinein, Maul ausspülen und **zum Tierarzt**.
-   - Frage: Was gibt der Erdkröte im Garten ein Versteck für den Tag?
-   - ✔ Holz- und Reisighaufen, Laub und Steine · ✘ ein kurz gemähter Rasen · ✘ eine glatt gepflasterte Fläche ohne jede Ritze in der Sonne
+3. Eine Erdkröte wird draußen **zehn bis zwölf Jahre** alt. Wer ihr einmal einen Unterschlupf schenkt, hat oft **jahrelang** eine Mitbewohnerin.
+   - Frage: Wie alt wird eine Erdkröte draußen etwa?
+   - ✔ zehn bis zwölf Jahre · ✘ nur wenige Wochen · ✘ etwa hundert Jahre
 
 Quellen: NABU „Aktion Krötenwanderung“; NABU „Ersatz-Laichgewässer“; Wikipedia „Erdkröte“ (Bufadienolide, Wirkung wie Digitalis); ADAC „Vergiftung beim Hund“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Glaube: „**Kröten machen Warzen**.“ **Falsch**: Warzen beim Menschen kommen von **Viren**. Die Warzen der Kröte sind **Drüsen** mit Schutzsekret. Nach dem Anfassen Hände waschen und nicht die Augen reiben.
-   - Frage: Kann man sich an Kröten Warzen holen?
-   - ✔ nein, Warzen kommen von Viren · ✘ ja, bei jeder Berührung mit den bloßen Händen · ✘ ja, aber nur beim Weibchen
+1. Den Winter verbringt die Erdkröte in selbst gegrabenen **Erdhöhlen** in Winterstarre. Grab im Winter nicht in ihrem Versteck.
+   - Frage: Wo verbringt sie den Winter?
+   - ✔ in selbst gegrabenen Erdhöhlen · ✘ in den Baumwipfeln · ✘ im Nest einer Amsel
 2. Die alte Bezeichnung „**Krötenwetter**“ meint milde, regnerische Nächte. Dann wandern sie. Kommt Frost zurück, **graben sie sich ein**. Helfen darfst du ihnen nur **über die Straße**: Sie sind **besonders geschützt**, also nicht mitnehmen und nicht halten.
    - Frage: Was tust du bei „Krötenwetter“ im Frühling?
    - ✔ mit wandernden Kröten rechnen und sie nur über die Straße tragen · ✘ sie einsammeln und im Glas halten · ✘ sie in einen fremden Gartenteich setzen

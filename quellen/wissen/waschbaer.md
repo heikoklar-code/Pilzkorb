@@ -5,7 +5,7 @@ Kategorie: Tiere · Bild im Spiel: `waschbaer` · Eingewanderte Art aus Nordamer
 1. Der Waschbär hat eine **schwarze Maske quer über den Augen**, helle, runde Ohren und einen buschigen Schwanz mit **dunklen und hellen Ringen**. Das Fell ist grau bis bräunlich. Beim Laufen wirkt er etwas **buckelig**.
    - Frage: Woran erkennst du einen Waschbären?
    - ✔ an der schwarzen Augenmaske und dem geringelten Schwanz · ✘ an weißen Längsstreifen von der Nase zu den Ohren · ✘ an einem kurzen Stummelschwanz und langen Ohren
-2. Ein großer Teil der Waschbären in Deutschland trägt den **Waschbärspulwurm** im Darm. Seine Eier sind im **Kot** und bleiben dort **jahrelang** ansteckend. Verschluckt ein Mensch sie, kann das sehr selten schwere Schäden im **Gehirn** auslösen, vor allem bei **kleinen Kindern**. Darum Waschbärkot **nie mit bloßen Händen** anfassen.
+2. Ein großer Teil der Waschbären in Deutschland trägt den **Waschbärspulwurm** im Darm. Seine Eier sind im **Kot** und bleiben dort **jahrelang** ansteckend. Verschluckt ein Mensch sie, kann das sehr selten schwere Schäden im **Gehirn** auslösen, vor allem bei **kleinen Kindern**. Darum Waschbärkot **nie mit bloßen Händen** anfassen. Ansteckend sind die Eier erst nach etwa **2 bis 4 Wochen** im Boden, darum Kot **früh** wegräumen.
    - Frage: Warum fasst man Waschbärkot nie mit bloßen Händen an?
    - ✔ weil darin Eier eines gefährlichen Spulwurms sein können · ✘ weil er giftige Dornen enthält · ✘ weil er sofort Feuer fängt
 3. Waschbären sind **Wildtiere**, auch wenn sie niedlich aussehen. Nicht anfassen, nicht in die Enge treiben, und **nie füttern**. Ein gefütterter Waschbär verliert die Scheu und kommt immer wieder zu Haus und Garten.
@@ -67,9 +67,9 @@ Quellen: Wikipedia „Waschbär“ (Fortpflanzung, Tastsinn, Klettern); NABU „
 Quellen: NABU „Der Waschbär“ (Haus und Garten); Apotheken Umschau und utopia.de (Handschuhe, FFP2, Restmüll); Wikipedia (englisch) „Baylisascaris procyonis“ (Desinfektionsmittel, Hitze); LAVE Nordrhein-Westfalen, Rheinisch-Westfälischer Jäger 1/2025 „Herausforderung Waschbär“ (über 62 °C, Latrinen).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die Eier im Kot sind **nicht sofort** ansteckend, sondern erst nach etwa **2 bis 4 Wochen** im Boden, und bleiben es dann **jahrelang**. Latrinen darum **regelmäßig und früh** entfernen, nicht liegen lassen.
-   - Frage: Warum entfernst du eine Latrine möglichst früh?
-   - ✔ weil die Eier erst nach Wochen ansteckend werden und dann sehr lange bleiben · ✘ weil der Kot nach einem Tag harmlos wird · ✘ weil sonst sofort ein Wurm herauskriecht
+1. Dass der Waschbär sein Futter **aus Sauberkeit wäscht**, ist wohl ein Irrtum. Vermutlich spult er dabei nur eine angeborene Bewegung ab.
+   - Frage: Warum „wäscht“ der Waschbär sein Futter wohl?
+   - ✔ wohl als angeborene Bewegung ohne Zweck · ✘ weil er Schmutz wie ein Mensch eklig findet · ✘ um es für den Winter einzusalzen
 2. Ein einziges Spulwurmweibchen kann am Tag weit über **100.000 Eier** abgeben. Schon eine kleine Kotstelle kann also sehr stark verseucht sein. Kleine Kinder, die **Erde in den Mund** nehmen, sind besonders gefährdet.
    - Frage: Wer ist durch den Waschbärspulwurm besonders gefährdet?
    - ✔ kleine Kinder, die Erde in den Mund nehmen · ✘ Erwachsene, die abends lange draußen auf der Terrasse sitzen · ✘ Menschen, die Pilze kochen

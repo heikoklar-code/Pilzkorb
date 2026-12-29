@@ -28,7 +28,7 @@ Quellen: gartenjournal.net „Faulbaum giftig“; SDW-Steckbrief „Faulbaum“ 
 Quellen: SDW-Steckbrief „Faulbaum“; Naturschutzbund Österreich „Faulbaum“; BayCEER Universität Bayreuth „Frangula alnus“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Seine Blätter haben einen **glatten Rand** und deutliche, leicht gebogene Seitenadern. Sie stehen **abwechselnd** am Zweig.
+1. Seine Blätter haben einen **glatten Rand** und deutliche, leicht gebogene Seitenadern. Sie stehen **abwechselnd** am Zweig. Von der Mittelader gehen meist **7 bis 9 Paare** Seitenadern ab.
    - Frage: Wie ist der Blattrand beim Faulbaum?
    - ✔ glatt, ohne Zähne · ✘ scharf gesägt · ✘ voller Stacheln
 2. Die Rinde ist graubraun mit vielen **hellen Punkten**.
@@ -44,14 +44,14 @@ Quellen: SDW-Steckbrief „Faulbaum“; BayCEER „Frangula alnus“; NaturaDB �
 1. Seine Blätter sind Raupenfutter für gleich **drei Falter**: **Zitronenfalter**, **Faulbaum-Bläuling** und **Brombeer-Zipfelfalter**. Wer den Strauch stehen lässt, hilft allen dreien.
    - Frage: Welche Falter brauchen den Faulbaum für ihre Raupen?
    - ✔ Zitronenfalter, Faulbaum-Bläuling, Brombeer-Zipfelfalter · ✘ Tagpfauenauge, Admiral, Kleiner Fuchs · ✘ Totenkopfschwärmer, Ligusterschwärmer, Weinschwärmer
-2. Er blüht von Mai oft **bis in den August**. So finden Bienen, Hummeln, kleine Schlupfwespen und Käfer auch dann Nahrung, wenn andere Sträucher **längst verblüht** sind.
-   - Frage: Warum ist der Faulbaum im Hochsommer für Insekten wichtig?
-   - ✔ Er blüht noch, wenn viele Sträucher fertig sind. · ✘ Er bietet ihnen dann warme, hohle Zweige als Schlafplatz an. · ✘ Seine alten Blätter tropfen süßen Saft.
+2. Der Faulbaum kann **Zwischenwirt für Kronenrost** sein, einen Pilz an Getreide und Gräsern. In Europa trifft es dabei eher **Gräser** als Hafer.
+   - Frage: Für welchen Pilz kann der Faulbaum Zwischenwirt sein?
+   - ✔ für den Kronenrost · ✘ für den Grünen Knollenblätterpilz · ✘ für den Hallimasch
 3. Die Früchte reifen nach und nach und fallen erst zwischen **September und Dezember** ab. **Drosseln und Fasane** tragen die Samen fort, unter dem Strauch wächst zusätzlich reichlich Nachwuchs.
    - Frage: Wie verbreitet sich der Faulbaum?
    - ✔ Vögel tragen die Samen fort, viele keimen auch darunter. · ✘ Der Wind trägt die Samen an kleinen Flügeln davon. · ✘ Die Früchte platzen und schleudern die Samen weg.
 
-Quellen: Naturschutzbund Österreich „Strauch des Monats: Faulbaum“; Wikipedia „Faulbaum“.
+Quellen: Naturschutzbund Österreich „Strauch des Monats: Faulbaum“; Wikipedia „Faulbaum“; ars.usda.gov Cereal Disease Lab (alternate hosts crown rust).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Faulbaum hält mit seinen Wurzeln **feuchte Böschungen** fest. Er mag frische bis **wechselfeuchte, saure** Böden, **stehendes Wasser** dagegen nicht.
@@ -80,9 +80,9 @@ Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Mo
 Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Monats: Faulbaum“; NaturaDB „Prunus padus“ (auch Faulbaum genannt); SDW-Steckbrief „Traubenkirsche“. Beigabe: Den Namen hat er vom leicht fauligen Geruch der Rinde.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Kenner zählen die **Blattadern**: Von der Mittelader gehen meist **7 bis 9 Paare** ab, der Rand bleibt glatt.
-   - Frage: Wie viele Paare Seitenadern hat ein Faulbaumblatt meist?
-   - ✔ etwa 7 bis 9 · ✘ nur 1 bis 2 · ✘ meist über 30 Paare
+1. Arzneirinde vom Faulbaum muss **ein Jahr gelagert** werden, bevor man sie nutzen darf. Frisch macht sie **Erbrechen**. Wie man damit umgeht, gehört in die Heilkunde.
+   - Frage: Wie lange muss die Rinde als Arznei lagern?
+   - ✔ ein ganzes Jahr · ✘ nur eine Stunde · ✘ gar nicht, frisch ist sie am besten
 2. Die Raupen des **Faulbaum-Bläulings** leben oft mit **Ameisen** zusammen: Sie geben einen **zuckrigen Saft** ab, die Ameisen schützen sie dafür vor Feinden.
    - Frage: Was bekommen Ameisen von den Bläulings-Raupen?
    - ✔ zuckrigen Saft, und sie schützen die Raupen dafür · ✘ frische Blattstücke für ihren Pilzgarten · ✘ die Eier der Raupen als Futter
@@ -90,6 +90,6 @@ Quellen: Wikipedia „Faulbaum“; Naturschutzbund Österreich „Strauch des Mo
    - Frage: Wie sieht das Holz des Faulbaums im Querschnitt aus?
    - ✔ außen gelblich-weiß, innen gelbrot · ✘ außen schwarz, innen grün · ✘ durchgehend blaugrau
 
-Quellen: SDW-Steckbrief „Faulbaum“; BUND Rheinland-Pfalz „Faulbaum-Bläuling“; Wikipedia „Faulbaum“.
+Quellen: SDW-Steckbrief „Faulbaum“; BUND Rheinland-Pfalz „Faulbaum-Bläuling“; Wikipedia „Faulbaum“; Wikipedia „Faulbaum“ (Droge).
 
 (Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

@@ -15,7 +15,7 @@ Kategorie: Bäume · Bild im Spiel: `b_spitzahorn`
 Quellen: Wikipedia „Spitzahorn“; gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Er **blüht im April**, meist **noch bevor die Blätter** da sind. Die Blüten stehen als **gelbgrüne Büschel** aufrecht.
+1. Er **blüht im April**, meist **noch bevor die Blätter** da sind. Die Blüten stehen als **gelbgrüne Büschel** aufrecht. Die nektarreichen Blüten sind dann eine wichtige Nahrung für **Bienen, Hummeln und Schmetterlinge**.
    - Frage: Wann blüht der Spitzahorn?
    - ✔ im April, oft vor dem Laub · ✘ im Hochsommer · ✘ im Oktober
 2. **Im Winter** erkennt man ihn an den **weinroten Knospen**, die sich gegenüber sitzen. Die Endknospe ist am größten.
@@ -41,9 +41,9 @@ Quellen: Wikipedia „Spitzahorn“; gartenjournal.net „Bergahorn und Spitzaho
 Quellen: gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; vorhandene Dateien `bergahorn.md` und `feldahorn.md`.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er blüht im April **vor dem Laubaustrieb**. Die nektarreichen Blüten sind dann eine wichtige Nahrung für **Bienen, Hummeln und Schmetterlinge**.
-   - Frage: Warum ist der Spitzahorn im April wichtig?
-   - ✔ Er bietet Insekten früh Nektar. · ✘ Er trägt dann schon reife Samen. · ✘ Er vertreibt mit dem Duft die Blattläuse.
+1. Im Herbst färbt sich der Spitzahorn **goldgelb bis tiefrot**. So erkennst du ihn auch von weitem.
+   - Frage: Welche Herbstfarbe hat er?
+   - ✔ goldgelb bis tiefrot · ✘ hellblau · ✘ bleibt bis Weihnachten grün
 2. Jung verträgt er **Schatten** und wächst den anderen davon. Später braucht er **mehr Licht**, und die **Buche** holt ihn mit etwa 40 bis 70 Jahren ein. Dann muss man ihn **freistellen**.
    - Frage: Was braucht ein älterer Spitzahorn neben Buchen?
    - ✔ mehr Platz und Licht · ✘ mehr Schatten von oben · ✘ einen dichten Ring junger Buchen
@@ -51,7 +51,7 @@ Quellen: gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; vorhand
    - Frage: In welchem Ahorn fand man das Pferdegift nicht?
    - ✔ im Spitzahorn · ✘ im Bergahorn · ✘ im Eschen-Ahorn
 
-Quellen: Nordwestdeutsche Forstliche Versuchsanstalt (NW-FVA), Porträt „Spitzahorn“; vorhandene Datei `bergahorn.md` (Tierärztliche Hochschule Hannover, Universität Zürich).
+Quellen: Nordwestdeutsche Forstliche Versuchsanstalt (NW-FVA), Porträt „Spitzahorn“; vorhandene Datei `bergahorn.md` (Tierärztliche Hochschule Hannover, Universität Zürich); Wikipedia „Spitzahorn“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Das Holz ist **hart, zäh, elastisch** und gut spaltbar, aber **nicht wetterfest**. Man nimmt es für **Möbel, Küchengeräte, Drechselarbeiten** und Geigenrücken.

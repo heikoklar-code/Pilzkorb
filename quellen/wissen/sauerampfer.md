@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `sauerampfer`
 1. Seine Blätter sehen aus wie **Pfeilspitzen**: Unten am Blatt zeigen **zwei spitze Zipfel** nach hinten.
    - Frage: Woran erkennst du das Blatt?
    - ✔ an der Pfeilform mit zwei spitzen Zipfeln unten · ✘ an runden Blättern mit Löchern · ✘ an nadelförmigen Blättern
-2. Ein Blatt schmeckt **sauer**, etwas wie ein grüner Apfel. Das kommt von der **Oxalsäure**. Koste erst, wenn du die Pflanze **sicher erkannt** hast.
+2. Ein Blatt schmeckt **sauer**, etwas wie ein grüner Apfel. Das kommt von der **Oxalsäure**. Koste erst, wenn du die Pflanze **sicher erkannt** hast. Probiere **keine unbekannten** Pflanzen: Manche Gifte merkt man erst später.
    - Frage: Wie schmeckt Sauerampfer?
    - ✔ sauer · ✘ zuckersüß · ✘ brennend scharf wie Chili
 3. Er treibt aus einem **Kreis von Blättern** am Boden, die Blütenstängel werden bis etwa **1 Meter** hoch und sind oft **rötlich**.
@@ -34,11 +34,11 @@ Quellen: naturadb.de; ptaheute.de; gartenjournal.net „Sauerampfer essen“.
 2. Die **Winde** hat auch Pfeilblätter, aber sie **klettert** und windet sich an anderen Pflanzen hoch.
    - Frage: Woran erkennst du die Winde?
    - ✔ sie rankt und klettert · ✘ sie steht als Baum · ✘ sie schmeckt nach Zitrone
-3. Bist du unsicher, **lass das Blatt stehen**. Geschmacksproben sind bei unbekannten Pflanzen **verboten**, denn manche Gifte merkt man erst später.
-   - Frage: Was tust du, wenn du nicht sicher bist?
-   - ✔ stehen lassen und nicht kosten · ✘ ein Stück probieren · ✘ erst kochen, dann raten
+3. Der **Stumpfblättrige Ampfer** ist groß, bis über **1 Meter**, mit **breiten, welligen** Blättern **ohne** die zwei spitzen Pfeil-Zipfel.
+   - Frage: Woran erkennst du den Stumpfblättrigen Ampfer?
+   - ✔ breite wellige Blätter ohne spitze Zipfel · ✘ winzige Nadeln wie bei der Fichte · ✘ er klettert an Zäunen hoch
 
-Quellen: gartenjournal.net „Sauerampfer: Verwechslung“; quellen/wissen/aronstab.md (dort geprüft).
+Quellen: gartenjournal.net „Sauerampfer: Verwechslung“; quellen/wissen/aronstab.md (dort geprüft); naturadb.de Rumex obtusifolius.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Es gibt **männliche und weibliche Pflanzen**. Zur Blüte erkennst du sie: männliche Blüten haben **rote Ränder**, weibliche tragen **tiefrote Narben**. Samen gibt es nur an den weiblichen.
@@ -70,16 +70,16 @@ Quellen: gartenjournal.net „Sauerampfer essen“; Utopia „Oxalsäure“; ök
 1. Nach dem Winter war er früher ein begehrtes **frisches Grün** mit **Vitamin C**, als es kaum frisches Gemüse gab.
    - Frage: Warum war er früher im Frühling begehrt?
    - ✔ als frisches Grün mit Vitamin C · ✘ als Ersatz für teures Salz · ✘ weil er das Herdfeuer anfachte
-2. „**Sauer macht gesund**, also viel davon.“ Das ist ein **Irrtum**. Gerade das Saure ist die Oxalsäure, und zu viel davon belastet die **Nieren**.
-   - Frage: Stimmt „viel Sauerampfer ist besonders gesund“?
-   - ✔ Nein, zu viel belastet die Nieren. · ✘ Ja, je saurer, desto gesünder. · ✘ Ja, solange man ihn roh isst.
+2. Schon **Ägypter, Griechen und Römer** aßen Sauerampfer, um **fettreiche Festmahle** auszugleichen.
+   - Frage: Wozu aßen die Römer Sauerampfer beim Festmahl?
+   - ✔ als Ausgleich zu fettem Essen · ✘ um danach schneller einschlafen zu können · ✘ als Salz für den Wein
 3. Haltbar machst du ihn besser durch **Einfrieren** als durch Trocknen. Beim Trocknen geht viel vom Geschmack verloren.
    - Frage: Wie hält er sich am besten?
    - ✔ eingefroren · ✘ in der Sonne getrocknet · ✘ offen auf der Fensterbank
 
 Wofür man ihn früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: ptaheute.de „Sauerampfer“; gartenjournal.net „Sauerampfer essen“; ökotest „Oxalsäure“.
+Quellen: ptaheute.de „Sauerampfer“; gartenjournal.net „Sauerampfer essen“; ökotest „Oxalsäure“; Wikipedia „Wiesen-Sauerampfer“ (Geschichte).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Sein Verwandter, der **Kleine Sauerampfer**, wird nur etwa **30 Zentimeter** hoch. Er zeigt **sauren, mageren Boden ohne Kalk** an.

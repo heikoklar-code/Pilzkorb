@@ -60,11 +60,11 @@ Quellen: Spektrum „Hilfe, die Wespen kommen“ (Volk mit 2.000 bis 3.000 Arbei
 2. Ein **Adrenalin-Autoinjektor** wird fest gegen den **äußeren Oberschenkel** gedrückt, notfalls durch die Hose, und etwa **10 Sekunden** gehalten. Danach trotzdem ins **Krankenhaus**: Die Beschwerden können nach Stunden **wiederkommen**.
    - Frage: Der Notfallstift hat gewirkt und es geht wieder gut. Und jetzt?
    - ✔ trotzdem im Krankenhaus beobachten lassen · ✘ nach Hause gehen, die Gefahr ist vorbei · ✘ den Stift aufheben und später wieder benutzen
-3. **Speisen abdecken** und vor dem Trinken **ins Glas schauen**. Ein **Stich in Mund oder Rachen** ist ein Notfall. Ablenken kannst du Wespen mit **überreifen Trauben** einige Meter entfernt.
-   - Frage: Was hält Wespen sanft vom Kaffeetisch fern?
-   - ✔ ein Teller mit überreifen Trauben einige Meter entfernt · ✘ ein offenes Marmeladenglas mitten auf dem Tisch · ✘ kräftiges Wedeln mit einer Zeitung
+3. Die Deutsche Wespe nagt **verwittertes Holz** von Pfosten und Zäunen und baut daraus ihr **graues** Nest. Wer dort graue Fraßspuren sieht, weiß: Wespen sind am Bauen.
+   - Frage: Woraus baut die Deutsche Wespe ihr Nest?
+   - ✔ aus verwittertem Holz · ✘ aus lauter kleinen Kieselsteinen · ✘ aus Spinnennetzen und Sand
 
-Quellen: allergieinformationsdienst.de „Anaphylaxie: Behandlung“ (Lagerung, Autoinjektor am äußeren Oberschenkel, 10 Sekunden, Klinik); ADAC „Insektengift-Allergie“; Umweltbundesamt „Wespen und Hornissen“; NABU über Ökotest (Trauben).
+Quellen: allergieinformationsdienst.de „Anaphylaxie: Behandlung“ (Lagerung, Autoinjektor am äußeren Oberschenkel, 10 Sekunden, Klinik); ADAC „Insektengift-Allergie“; Umweltbundesamt „Wespen und Hornissen“; NABU über Ökotest (Trauben); Wikipedia „Deutsche Wespe“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Spruch lautet: **„Sieben Hornissenstiche töten ein Pferd, drei einen Menschen.“** Prüfen: Das ist ein **Irrtum**. Das Gift der Hornisse ist **nicht gefährlicher** als das von Biene oder Wespe, der Stich tut nur mehr weh. Gefährlich sind eine **Allergie** und Stiche in Mund oder Hals. Hornissen sind **besonders geschützt** und dürfen nicht getötet werden. Welche alten Hausmittel man nach einem Stich nutzte, erfährst du in der Heilkunde.

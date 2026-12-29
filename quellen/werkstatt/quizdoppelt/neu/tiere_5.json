@@ -3,12 +3,12 @@
   "art": "admiral",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Auf seiner **Wanderung** fliegt der Admiral **hoch oben** und lässt sich von schnellen Winden tragen. Man findet ihn bis **2500 Meter**.",
-  "frage": "Wie nutzt der Admiral die Reise?",
+  "fakt": "Seine Flügel spannen **55 bis 65 Millimeter**, etwa so breit wie eine halbe Hand.",
+  "frage": "Wie groß ist seine Flügelspannweite?",
   "antworten": [
-   "er lässt sich von Winden tragen",
-   "er läuft alle Strecken zu Fuß",
-   "er schwimmt durch die Flüsse nach Süden"
+   "etwa 55 bis 65 Millimeter",
+   "kaum 5 Millimeter",
+   "über einen halben Meter"
   ],
   "quellen": "Wikipedia „Admiral (Schmetterling)“",
   "erweitert": {

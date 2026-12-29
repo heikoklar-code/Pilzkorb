@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `maedesuess` · Duftet süß. Vorsicht bei
 1. Das Mädesüß wird bis etwa **1,5 m** hoch. Oben stehen **cremeweiße, buschige Blütenstände** mit sehr vielen winzigen Blüten, die **stark süß duften**.
    - Frage: Woran fällt Mädesüß schon von Weitem auf?
    - ✔ an cremeweißen, süß duftenden Blütenbüschen · ✘ an einzelnen großen blauen Glocken · ✘ an roten Beeren dicht am Stängel
-2. Die Blätter sind **gefiedert**: Zwischen den größeren gezähnten Blättchen sitzen **ganz kleine**. Unten sind sie oft **weißfilzig**.
+2. Die Blätter sind **gefiedert**: Zwischen den größeren gezähnten Blättchen sitzen **ganz kleine**. Unten sind sie oft **weißfilzig**. Fachleute nennen das **unterbrochen gefiedert**: bis zu **5 Paare** größerer Blättchen und ein großes **Endblättchen**. Das Mädesüß gehört zu den **Rosengewächsen**.
    - Frage: Was ist am Blatt des Mädesüß besonders?
    - ✔ Zwischen großen Blättchen sitzen ganz kleine. · ✘ Jedes Blatt ist rund wie eine Münze. · ✘ Die Blätter sind schmal wie Grashalme.
 3. Mädesüß enthält Stoffe, die mit **Aspirin** verwandt sind (Salicylate). Wer Aspirin **nicht verträgt**, isst und trinkt nichts davon.
@@ -34,11 +34,11 @@ Quellen: LfL Bayern „Mädesüß“ (Standorte, Blütezeit Juni bis August, Nam
 2. Weiße Blütenstände am Wasser hat auch mancher **giftige Doldenblütler**. Bei Dolden gehen viele **Stiele von einem Punkt** aus wie Schirmspeichen. Beim Mädesüß ist der Blütenstand **unregelmäßig verzweigt**.
    - Frage: Wie unterscheidest du Mädesüß von weißen Dolden?
    - ✔ Mädesüß ist unregelmäßig verzweigt, kein Schirm. · ✘ Mädesüß hat einen Schirm mit dunkler Mitte. · ✘ Mädesüß hat einen rot gefleckten Stängel.
-3. Zum sicheren Bestimmen gehören **Duft, Blatt mit kleinen Zwischenblättchen und feuchter Standort** zusammen.
-   - Frage: Was prüfst du vor dem Pflücken?
-   - ✔ Duft, Blattform und Standort zusammen · ✘ nur die weiße Farbe der Blüten · ✘ nur die Höhe der Pflanze
+3. Der **Wald-Geißbart** hat auch cremeweiße Federbüschel. Er wächst an schattigen Waldrändern, seine Blätter sind **mehrfach gefiedert** und haben **keine** winzigen Zwischenblättchen.
+   - Frage: Woran unterscheidest du den Wald-Geißbart?
+   - ✔ mehrfach gefiederte Blätter ohne Zwischenblättchen · ✘ runde Blätter, die wie Seerosen auf dem Wasser liegen · ✘ er blüht leuchtend blau
 
-Quellen: LfL Bayern „Mädesüß“; Suchergebnisse zu Filipendula vulgaris (kleiner, trockene Standorte). ⚠ Der Unterschied zur Dolde ist allgemeines Bestimmungswissen.
+Quellen: LfL Bayern „Mädesüß“; Suchergebnisse zu Filipendula vulgaris (kleiner, trockene Standorte). ⚠ Der Unterschied zur Dolde ist allgemeines Bestimmungswissen; gartenjournal.net „Wald-Geißbart“; naturadb.de Aruncus dioicus.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Das Mädesüß ernährt viele Tiere: **37 Wildbienenarten** holen dort Nektar oder Pollen, und **16 Raupenarten** fressen an der Pflanze, zum Beispiel die des **Kleinen Nachtpfauenauges** und des **Mädesüß-Perlmuttfalters**.
@@ -60,11 +60,11 @@ Quellen: naturadb.de „Filipendula ulmaria“ (Wildbienen, Raupen, Nüsschen bl
 2. Ein Teil des Geruchs entsteht **erst beim Zerreiben oder Befeuchten**: Dann wird ein **Abkömmling der Salicylsäure** frei, der in der heilen Pflanze kaum vorhanden ist. Darum beim Bestimmen ein Blatt zerreiben und riechen.
    - Frage: Wann wird der arzneiartige Duftstoff richtig frei?
    - ✔ wenn man die Pflanze zerreibt oder befeuchtet · ✘ nur wenn man die ganze Pflanze vorher tiefgefriert · ✘ nur nachts bei Vollmond
-3. Pflücke an einem **trockenen Tag** nur einzelne Blütenstände, schüttle **Insekten** vorsichtig ab und lass Teile mit **orangen Rostflecken** weg. Wie man die Blüten verarbeitet, erfährst du im **Kochbuch**.
-   - Frage: Wie erntest du Mädesüßblüten?
-   - ✔ wenige gesunde Blütenstände an einem trockenen Tag · ✘ alle Pflanzen samt Wurzel nach dem Regen · ✘ nur die Stiele mit den orangen Schwellungen
+3. Die Blütenstände lassen sich auch für später **trocknen**: **locker** ausbreiten, **schattig und luftig**, dann dunkel und trocken lagern.
+   - Frage: Wie trocknest du Mädesüßblüten?
+   - ✔ locker, schattig und luftig · ✘ dicht gestapelt in einer feuchten Kiste · ✘ in praller Sonne auf dem Autodach
 
-Quellen: LfL Bayern „Essbare Wildkräuter: Mädesüß“ (Küche, medizinischer Geschmack älterer Blätter); AGES Österreich „Mädesüß“ (Salicylsäuremethylester entsteht beim Zerreiben oder Befeuchten); Bayreuth, Artenkenntnis „Filipendula ulmaria“ (zerriebene Blätter riechen stark).
+Quellen: LfL Bayern „Essbare Wildkräuter: Mädesüß“ (Küche, medizinischer Geschmack älterer Blätter); AGES Österreich „Mädesüß“ (Salicylsäuremethylester entsteht beim Zerreiben oder Befeuchten); Bayreuth, Artenkenntnis „Filipendula ulmaria“ (zerriebene Blätter riechen stark); utopia.de „Mädesüß“ (Ernten und trocknen); quellen/wissen/maedesuess.md.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher **würzte man Met und Bier** mit den Blüten. Ein alter Name ist darum auch **Metsüße**.
@@ -80,16 +80,16 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Mädesüß“ (Küche, medizinische
 Quellen: LfL Bayern „Mädesüß“ (Met und Bier, Salicylsäure); Name Aspirin von „Spiraea“ allgemein bekannte Namensgeschichte; Wikipedia (englisch) „Meadowsweet“ (Streukraut auf Fußböden und in Kirchen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Fachleute nennen das Blatt **unterbrochen gefiedert**: bis zu **5 Paare** größerer Blättchen mit kleinen Blättchen dazwischen und einem **großen Endblättchen**. Obwohl die Blüten wie Schaum aussehen, gehört das Mädesüß zu den **Rosengewächsen**.
-   - Frage: Zu welcher Pflanzenfamilie gehört das Mädesüß?
-   - ✔ zu den Rosengewächsen · ✘ zu den Doldengewächsen · ✘ zu den Gräsern
+1. Mädesüß wirbt mit **Duft und Pollen**. Vor allem **Bienen** holen sich hier reichlich **Blütenstaub** als Eiweißfutter.
+   - Frage: Was holen Bienen vor allem vom Mädesüß?
+   - ✔ viel Pollen · ✘ Harz für den Bau ihrer Waben · ✘ süßen Honig, den die Pflanze fertig anbietet
 2. Wo Mädesüß in Mengen steht, ist der Boden **nass und nährstoffreich**: an Ufern, in Feuchtwiesen und in **Hochstaudenfluren** (Säume aus hohen Kräutern). Wird die Fläche **entwässert**, verschwindet dieser Lebensraum.
    - Frage: Was zeigt ein großer Mädesüß-Bestand an?
    - ✔ nassen, nährstoffreichen Boden · ✘ trockenen, mageren Sandboden · ✘ harten Fels dicht unter der Erde
-3. Nimm nur **wenige Blütenstände** und in Naturschutzgebieten gar nichts. Wer die Ernte weitergibt, warnt mit: **Nichts für Menschen, die Aspirin nicht vertragen.** Gäste fragt man vor dem Sirup.
-   - Frage: Was sagst du Gästen beim Mädesüßsirup?
-   - ✔ dass er bei Aspirin-Unverträglichkeit nichts für sie ist · ✘ dass er gegen jede Krankheit hilft · ✘ dass man davon beliebig viel trinken soll
+3. Schon in der **Eisenzeit** nutzte man Mädesüß zum **Färben von Stoffen**. Ein Kraut vom Bachufer war also auch Handwerksstoff.
+   - Frage: Wozu nutzte man Mädesüß schon in der Eisenzeit?
+   - ✔ zum Färben von Stoffen · ✘ zum Schmieden von Schwertern · ✘ als Mörtel für Hausmauern
 
-Quellen: Bayreuth, Artenkenntnis „Filipendula ulmaria“ (Rosaceae, Fiederpaare, Standorte, Hochstaudengesellschaften); AGES „Mädesüß“ (Vorsicht bei Salicylat-Allergie); Bundesnaturschutzgesetz § 39.
+Quellen: Bayreuth, Artenkenntnis „Filipendula ulmaria“ (Rosaceae, Fiederpaare, Standorte, Hochstaudengesellschaften); AGES „Mädesüß“ (Vorsicht bei Salicylat-Allergie); Bundesnaturschutzgesetz § 39; Wikipedia „Echtes Mädesüß“ (Bestäubung); Wikipedia „Echtes Mädesüß“ (Färbemittel).
 
 (Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

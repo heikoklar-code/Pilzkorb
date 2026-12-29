@@ -54,9 +54,9 @@ Quellen: Forstwirtschaft in Deutschland „Die Waldameise“; NABU „Das Ameise
 Quellen: waldwissen.net „Waldameisen in der Schweiz“; NABU „Das Ameisenjahr“; Spektrum „Klebrige Sanitäreinrichtung“ (Versuch der Universität Lausanne, 2003, an Formica paralugubris).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Zum Verteidigen **beißt** die Ameise und spritzt **Säure** aus dem Hinterleib auf den Angreifer. Darum **nicht mit dem Gesicht** dicht über den Hügel gehen und nie hineinstochern. Ein Biss wird abgewaschen und gekühlt. Bei großer Schwellung oder Atemnot ärztliche Hilfe, bei Atemnot **112**.
-   - Frage: Warum hältst du dein Gesicht nicht dicht über einen Ameisenhügel?
-   - ✔ Die Ameisen können dich mit Säure bespritzen. · ✘ Die Ameisen fliegen dir in die Haare. · ✘ Der Hügel gibt giftige Sporen ab.
+1. Waldameisen **verbreiten Samen**: Die vom Lerchensporn haben ein öliges Anhängsel. Sie tragen sie ins Nest, fressen das Anhängsel und bringen den Samen wieder hinaus.
+   - Frage: Wie helfen Ameisen dem Lerchensporn?
+   - ✔ sie tragen seine Samen fort · ✘ sie bestäuben ihn nachts im Flug · ✘ sie gießen ihn mit Wasser aus dem Nest
 2. Ein Hügel ist nur das **Dach**: Darunter reicht das Erdnest bis zu **zwei Meter** tief. Wer beim Holzmachen oder mit Maschinen nah heranfährt, zerstört mehr als man sieht. Ein **Pflock** als Markierung hilft.
    - Frage: Wie weit reicht das Nest der Waldameisen nach unten?
    - ✔ bis zu etwa zwei Meter in die Erde · ✘ nur so tief, wie der Hügel hoch ist · ✘ etwa zehn Zentimeter in die Laubschicht
@@ -64,7 +64,7 @@ Quellen: waldwissen.net „Waldameisen in der Schweiz“; NABU „Das Ameisenjah
    - Frage: Welcher Wald hilft den Waldameisen?
    - ✔ ein lichter Wald mit Lücken im Kronendach · ✘ ein dichter, dunkler Fichtenforst · ✘ eine frisch geräumte Kahlfläche ohne Bäume
 
-Quellen: NABU „Das Ameisenjahr“; waldwissen.net „Waldameisen in der Schweiz“ (Erdnest, Markieren, lichte Wälder); Spektrum Lexikon „Rote Waldameisen“; Utopia „Ameisenbiss“; wissen.de „Ameisen in allen Lebensräumen“ (Säure spritzen).
+Quellen: NABU „Das Ameisenjahr“; waldwissen.net „Waldameisen in der Schweiz“ (Erdnest, Markieren, lichte Wälder); Spektrum Lexikon „Rote Waldameisen“; Utopia „Ameisenbiss“; wissen.de „Ameisen in allen Lebensräumen“ (Säure spritzen); Wikipedia „Rote Waldameise“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine junge Königin der Roten Waldameise kann ein Nest **nicht immer allein** gründen. Sie dringt in ein Volk einer **anderen Ameise** ein, etwa der Grauschwarzen Sklavenameise, tötet deren Königin und lässt ihre eigene Brut von deren Arbeiterinnen aufziehen.

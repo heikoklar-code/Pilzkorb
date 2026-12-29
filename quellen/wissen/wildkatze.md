@@ -8,7 +8,7 @@ Kategorie: Tiere · Bild im Spiel: `wildkatze` · Überwiegend nachtaktiv: gehö
 2. Auf dem Rücken läuft ein dunkler **Aalstrich** (Längsstreifen). Er beginnt hinter den Schulterblättern und **hört an der Schwanzwurzel auf**. Die Nase ist **fleischfarben**.
    - Frage: Wo endet der Rückenstreifen der Wildkatze?
    - ✔ an der Schwanzwurzel · ✘ an der Schwanzspitze · ✘ schon zwischen den Ohren
-3. Findest du im Wald ein **Kätzchen**, fass es nicht an und geh weg. Die Mutter ist meist in der Nähe. Wer es mitnimmt, macht eine spätere Rückkehr in die Freiheit oft unmöglich.
+3. Findest du im Wald ein **Kätzchen**, fass es nicht an und geh weg. Die Mutter ist meist in der Nähe. Wer es mitnimmt, macht eine spätere Rückkehr in die Freiheit oft unmöglich. Auch in **Holzstapeln** können Junge liegen: Lass Stapel von März bis August möglichst liegen.
    - Frage: Was tust du bei einem einzelnen Kätzchen im Wald?
    - ✔ nicht anfassen und sich zurückziehen · ✘ mitnehmen und zu Hause aufwärmen · ✘ mit Milch füttern und daneben warten
 
@@ -60,11 +60,11 @@ Quellen: BUND Naturschutz, Steckbrief „Europäische Wildkatze“; BUND Natursc
 2. Alte **Knotengitterzäune** im Wald werden zur Falle: Katzen bleiben mit den Krallen in den Knoten hängen. Nicht mehr gebrauchte Zäune gehören abgebaut.
    - Frage: Welcher alte Zaun kann für Wildkatzen tödlich sein?
    - ✔ ein Knotengitterzaun · ✘ ein Zaun aus glatten Holzlatten · ✘ eine niedrige Trockenmauer aus Stein
-3. Wer Holz macht, lässt **Holzstapel im Wald zwischen März und August** möglichst liegen oder fährt sie vorher ab. Findet man Junge: nicht berühren und die Arbeit **bis zum nächsten Tag** ruhen lassen.
-   - Frage: Du findest beim Abfahren eines Holzstapels Kätzchen. Was nun?
-   - ✔ Arbeit einstellen und der Mutter Zeit geben · ✘ Kätzchen in eine Kiste setzen und weiterfahren · ✘ den Stapel vorsichtig zu Ende abladen
+3. Eine Wildkatze lässt sich **nicht zähmen**, auch wenn sie bei Menschen geboren ist. Ein Fundkätzchen aus dem Wald wird nie zum Stubentiger.
+   - Frage: Lässt sich eine Wildkatze zähmen?
+   - ✔ nein, auch in Obhut geboren nicht · ✘ ja, mit Milch nach wenigen Tagen · ✘ ja, wenn man sie früh in eine Wohnung bringt
 
-Quellen: BUND Naturschutz, Pressemitteilung 048/25 „Wildkatze und Hauskatze“; BUND Naturschutz, „Wildkatzenwälder von morgen“.
+Quellen: BUND Naturschutz, Pressemitteilung 048/25 „Wildkatze und Hauskatze“; BUND Naturschutz, „Wildkatzenwälder von morgen“; Wikipedia „Europäische Wildkatze“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Oft heißt es, die Hauskatze stamme von unserer Wildkatze ab. **Falsch**: Sie stammt von der **Falbkatze** aus Afrika. Die **Römer** brachten sie zu uns.

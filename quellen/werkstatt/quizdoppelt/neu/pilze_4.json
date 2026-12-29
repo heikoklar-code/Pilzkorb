@@ -184,13 +184,13 @@
   "art": "schwefelkopf",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Auch mit dem essbaren **Stockschwämmchen** wird er verwechselt: Beide wachsen **büschelig auf Holz**. Ein Büschel ist darum nie auf einmal „in Ordnung“, **jeder Pilz** wird angeschaut.",
-  "frage": "Ein ganzes Büschel am Stumpf: Wie prüfst du es?",
+  "fakt": "Forscher fanden in einem Auszug aus dem Pilz einen Stoff, der im Labor die **Blutgerinnung hemmte**. Eine Anwendung gibt es daraus nicht, giftig bleibt er.",
+  "frage": "Was hemmte der Auszug im Labor?",
   "antworten": [
-   "jeden einzelnen Pilz ansehen",
-   "einen Pilz prüfen und dann das ganze Büschel nehmen",
-   "gar nicht, was auf Holz wächst, ist gut"
+   "die Blutgerinnung",
+   "das Wachstum der Fingernägel",
+   "den Schlaf von Mäusen am Tag"
   ],
-  "quellen": "Wikipedia „Grünblättriger Schwefelkopf“ (Verwechslung mit dem Stockschwämmchen)"
+  "quellen": "Wikipedia „Grünblättriger Schwefelkopf“"
  }
 ]

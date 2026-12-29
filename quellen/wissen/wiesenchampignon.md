@@ -28,7 +28,7 @@ Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
 Quellen: Verein der Pilzfreunde Stuttgart „Wiesen-Champignon“ (2026)
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der giftige **Karbol-Champignon** riecht nach Karbol oder Tinte. Kratzt man die Stielbasis an, wird sie **sofort chromgelb**.
+1. Der giftige **Karbol-Champignon** riecht nach Karbol oder Tinte. Kratzt man die Stielbasis an, wird sie **sofort chromgelb**. Aber nicht jedes Gelb ist Gift: **Anisegerlinge** gilben auch, riechen jedoch nach Anis.
    - Frage: Woran erkennt man den giftigen Karbol-Champignon?
    - ✔ Er riecht nach Karbol, die Stielbasis wird beim Kratzen gelb. · ✘ Er riecht nach Anis und bleibt weiß. · ✘ Er hat Röhren statt Lamellen.
 2. Der tödliche **Grüne Knollenblätterpilz** hat immer **weiße Lamellen** und eine knollige Stielbasis.
@@ -70,14 +70,14 @@ Quellen: Schulzová u. a. (2002), Food Additives and Contaminants, Agaritin bei 
 1. Der Champignon aus dem Laden ist **nicht** der gezähmte Wiesenchampignon. Er ist eine **eigene Art** (Agaricus bisporus). Den Wiesenchampignon kann man nicht züchten.
    - Frage: Was ist der Zuchtchampignon?
    - ✔ eine eigene Art · ✘ ein junger Wiesenchampignon · ✘ ein Wiesenchampignon aus dem Keller
-2. „Gelb heißt giftig“ stimmt **nur zum Teil**. **Anisegerlinge** gilben auch, riechen aber nach Anis. Der giftige **Karbolchampignon** wird unten **chromgelb** und riecht nach Karbol.
-   - Frage: Woran erkennt man unter den gilbenden den Karbolchampignon?
-   - ✔ Chromgelb an der Stielbasis und Karbolgeruch · ✘ Er riecht angenehm nach Anis. · ✘ Er wird an keiner Stelle gelb.
-3. Verwechslung ist auch bei **Anisegerlingen** tödlich möglich: Weiße Knollenblätterpilze sehen ihnen ähnlich. Ihre Lamellen bleiben **weiß**.
-   - Frage: Was verrät den Knollenblätterpilz neben ähnlichen Champignons?
-   - ✔ Seine Lamellen bleiben weiß. · ✘ Er riecht immer nach Anis. · ✘ Er wächst nur auf Holz.
+2. Früher stand er auf vielen Wiesen. Heute **nimmt er ab**, vor allem weil die Standorte **überdüngt** werden.
+   - Frage: Warum wird der Wiesenchampignon seltener?
+   - ✔ weil Wiesen überdüngt werden · ✘ weil er sich nur im Winter zeigen kann · ✘ weil Kühe jeden einzelnen Pilz sofort auffressen
+3. Traditionell findet man ihn auf **Pferdekoppeln und Weiden**, gern entlang von **Trampelpfaden**, wo der Boden etwas mehr Nährstoffe bekommt.
+   - Frage: Wo lohnt sich die Suche auf einer Weide besonders?
+   - ✔ entlang der Trampelpfade · ✘ auf dem dicht gemähten Fußballfeld aus Kunstrasen · ✘ im tiefen Schatten unter Fichten
 
-Quellen: pilze.ch „Agaricus“; Wikipedia „Zucht-Champignon“; 123pilzsuche.de „Dünnfleischiger Anisegerling“
+Quellen: pilze.ch „Agaricus“; Wikipedia „Zucht-Champignon“; 123pilzsuche.de „Dünnfleischiger Anisegerling“; Wikipedia „Wiesen-Champignon“ (Rückgang); Wikipedia „Wiesen-Champignon“ (Lebensraum).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute teilen Champignons nach der **Verfärbung** ein: **Rötende** und **gilbende** Arten. Der Wiesenchampignon verfärbt sich kaum, höchstens **schwach rötlich** in der Stielspitze.

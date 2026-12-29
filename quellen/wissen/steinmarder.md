@@ -21,7 +21,7 @@ Quellen: Umweltbundesamt/Berlin „Wildtiere im Stadtgebiet – Der Steinmarder�
 2. Er ist **nachts** unterwegs und läuft dabei oft mehrere Kilometer.
    - Frage: Wann ist der Steinmarder vor allem aktiv?
    - ✔ nachts · ✘ zur Mittagszeit · ✘ nur bei Schnee am Morgen
-3. Die Paarung ist von **Ende Juni bis August**, dann kann es nachts laut werden. Die **2 bis 4 Jungen** kommen meist im **März**.
+3. Die Paarung ist von **Ende Juni bis August**, dann kann es nachts laut werden. Die **2 bis 4 Jungen** kommen meist im **März**. Nach der Paarung ruht das befruchtete Ei lange, die eigentliche Tragzeit ist kurz.
    - Frage: Wann kommen junge Steinmarder meist zur Welt?
    - ✔ im März · ✘ im September · ✘ im Dezember
 
@@ -41,9 +41,9 @@ Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“; Naturnetz Pfannenst
 Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Abdrücke, Kot, Mehl). ⚠ Vergleich mit der Katze: allgemeines Spurenwissen.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Gepaart wird von **Juni bis August**, die Jungen kommen aber erst im **März oder April**. Die eigentliche Tragzeit dauert nur rund **einen Monat**, davor ruht das befruchtete Ei (**Keimruhe**).
-   - Frage: Wie lange dauert beim Steinmarder die eigentliche Tragzeit?
-   - ✔ nur rund einen Monat · ✘ volle acht Monate · ✘ etwa zwei Jahre
+1. Der Steinmarder kann gut klettern, bleibt aber **meist am Boden** und steigt selten hoch in Bäume. Darum lohnt es, am Haus zuerst die **unteren Zugänge** zu prüfen.
+   - Frage: Wo ist der Steinmarder meistens unterwegs?
+   - ✔ am Boden · ✘ nur hoch in den Baumwipfeln · ✘ ständig schwimmend in großen Seen
 2. Ein Revier misst etwa **12 bis 210 Hektar**. Männchen haben **größere** Reviere als Weibchen, und im **Winter** sind die Reviere **kleiner** als im Sommer.
    - Frage: Wann ist das Revier eines Steinmarders eher kleiner?
    - ✔ im Winter · ✘ im Hochsommer · ✘ immer gleich groß
@@ -51,7 +51,7 @@ Quellen: „Wildtiere im Stadtgebiet – Der Steinmarder“ (Abdrücke, Kot, Meh
    - Frage: Wie viele Marderschäden an Autos gab es 2022 ungefähr bei den Versicherern?
    - ✔ über 200.000 · ✘ etwa 200 · ✘ über 20 Millionen
 
-Quellen: Wikipedia „Steinmarder“ (Keimruhe, Reviergröße, Autoschäden nach Zahlen der Versicherer 2022).
+Quellen: Wikipedia „Steinmarder“ (Keimruhe, Reviergröße, Autoschäden nach Zahlen der Versicherer 2022); Wikipedia „Steinmarder“; Folgerung für das Haus eigene Einschätzung ⚠.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Fürs Auto: **Hartplastik-Schläuche** um die Kabel, eine **Motorwäsche** gegen fremde Duftmarken und am wirksamsten eine **Elektroschutz-Anlage**.

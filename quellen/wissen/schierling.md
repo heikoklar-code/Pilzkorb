@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `schierl` · Giftpflanze: Jedes Wissen hie
 1. Der Gefleckte Schierling ist eine der **giftigsten Pflanzen** bei uns. **Alle Teile** sind tödlich giftig, besonders die unreifen Früchte. Schon eine kleine Menge kann einen Erwachsenen töten.
    - Frage: Wie giftig ist der Gefleckte Schierling?
    - ✔ Alle Teile sind tödlich giftig, schon wenig kann töten. · ✘ Nur die Wurzel ist leicht giftig. · ✘ Er ist nur für Tiere giftig.
-2. Sein Stängel ist **rund, hohl und kahl**, **bläulich bereift** (wie mit einem abwischbaren Hauch überzogen) und unten **rotbraun gefleckt**. Die Pflanze wird bis zwei Meter hoch und hat weiße Dolden.
+2. Sein Stängel ist **rund, hohl und kahl**, **bläulich bereift** (wie mit einem abwischbaren Hauch überzogen) und unten **rotbraun gefleckt**. Die Pflanze wird bis zwei Meter hoch und hat weiße Dolden. Außerdem sind seine Blätter **fein gefiedert**, beim Giersch dagegen breit und **drei mal drei**.
    - Frage: Woran erkennst du den Stängel des Gefleckten Schierlings?
    - ✔ rund, hohl, bläulich bereift und unten rotbraun gefleckt · ✘ dreikantig, grün und ohne Flecken · ✘ vierkantig und dicht behaart
 3. Zerrieben **riecht er nach Mäuseharn**, also unangenehm muffig. Wer eine weiße Dolde nicht sicher kennt, fasst sie nicht an und isst nichts davon.
@@ -21,16 +21,16 @@ Quellen: Wikipedia „Gefleckter Schierling“ (Coniin in allen Teilen, am meist
 2. Er ist **zweijährig**: Im ersten Jahr bildet er nur **fein gefiederte Blätter** nahe am Boden, die der **Petersilie** ähneln. Erst im zweiten Jahr wächst der hohe Stängel mit Blüten.
    - Frage: Wie sieht der Schierling im ersten Jahr aus?
    - ✔ nur fein gefiederte Blätter am Boden, ähnlich wie Petersilie · ✘ schon zwei Meter hoch mit Blüten · ✘ wie ein kleiner Baum mit Rinde
-3. Er blüht etwa **von Juni bis September** mit **weißen Dolden**. Danach bilden sich graugrüne Früchte mit welligen Rippen, und gerade die unreifen Früchte sind besonders giftig.
+3. Er blüht etwa **von Juni bis September** mit **weißen Dolden**. Danach bilden sich graugrüne Früchte mit welligen Rippen, und gerade die unreifen Früchte sind besonders giftig. Am meisten Gift sitzt in den **Früchten und Samen**, darum entfernt man ihn **vor der Samenreife**. Samen von Doldenblütlern wie **Kümmel** oder **Anis** holt man darum besser aus dem eigenen Garten oder dem Handel.
    - Frage: Wann blüht der Gefleckte Schierling?
    - ✔ etwa von Juni bis September · ✘ nur im Februar · ✘ nur im Dezember unter dem Schnee
 
 Quellen: Wikipedia „Gefleckter Schierling“ (zweijährig, Ruderalstellen, Feld- und Wegränder, Blüte Juni bis September, Früchte); BfR „Giftpflanzen“; familie.de „Warnung: Gefleckter Schierling“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Giersch:** Er hat einen **dreikantigen, grünen** Stiel ohne Flecken, Blätter im Muster **drei mal drei** und riecht nach **Petersilie und Möhre**. Der Schierling hat einen runden, gefleckten Stängel, fein gefiederte Blätter und riecht nach Mäusen.
-   - Frage: Was unterscheidet den Giersch vom Schierling?
-   - ✔ Giersch: dreikantiger grüner Stiel und Möhrenduft · ✘ Giersch: rot gefleckter Stängel und Mäusegeruch · ✘ Giersch und Schierling sehen genau gleich aus
+1. Noch gefährlicher ist der **Wasserschierling** an Ufern und Gräben: Sein dicker **Wurzelstock ist innen gekammert** und riecht nach **Sellerie**. Nichts davon anfassen.
+   - Frage: Wie sieht der Wurzelstock des Wasserschierlings aus?
+   - ✔ innen in Kammern geteilt · ✘ dünn und rot wie eine kleine Karotte · ✘ er hat gar keine Wurzel und schwimmt
 2. **Wilde Möhre:** Ihr Stängel ist **borstig behaart**, sie riecht nach **Möhre**, und in der Mitte der weißen Dolde sitzt oft eine **dunkle Blüte**. Vor und nach der Blüte rollt sich die Dolde **wie ein Vogelnest** zusammen. Der Schierling ist kahl und ohne dunkle Mitte.
    - Frage: Woran erkennst du die Wilde Möhre?
    - ✔ behaarter Stängel, Möhrenduft und oft eine dunkle Mittelblüte · ✘ kahler, rot gefleckter Stängel und Mäusegeruch · ✘ gelbe Blüten und rote Beeren
@@ -38,7 +38,7 @@ Quellen: Wikipedia „Gefleckter Schierling“ (zweijährig, Ruderalstellen, Fel
    - Frage: Was ist bei Kerbel und Petersilie am sichersten?
    - ✔ nur aus sicherem Anbau nehmen, nie fremde Doldenblütler · ✘ jede weiße Dolde am Weg nehmen, die nach Kräutern riecht · ✘ nur auf die Blütenfarbe achten
 
-Quellen: BfR „Giftpflanzen“ (Schierling als Doppelgänger des Wiesenkerbels); Wikipedia „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel und Petersilie, Blattstiele); NABU „Wilde Möhre“ (dunkle Mittelblüte, Vogelnest); t-online „Giersch-Doppelgänger“ und gartenjournal.net „Schierling“ (behaarter Möhrenstängel, Kerbel behaart und gerillt).
+Quellen: BfR „Giftpflanzen“ (Schierling als Doppelgänger des Wiesenkerbels); Wikipedia „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel und Petersilie, Blattstiele); NABU „Wilde Möhre“ (dunkle Mittelblüte, Vogelnest); t-online „Giersch-Doppelgänger“ und gartenjournal.net „Schierling“ (behaarter Möhrenstängel, Kerbel behaart und gerillt); diepta.de PTA 02/15; flexikon.doccheck.com (Cicuta virosa).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Das Gift **Coniin** besetzt die Stellen, an denen **Nerven den Muskeln Befehle geben**. Erst brennen Mund und Hals, dann kommen Übelkeit, Sehstörungen und eine **von unten aufsteigende Lähmung**. Der Tod kommt durch **Atemlähmung**, bei **klarem Bewusstsein**.
@@ -73,16 +73,16 @@ Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Reste entfernen, k
 2. Kinder bauten früher gern **Blasrohre und Pfeifen** aus hohlen Stängeln. Bei Doldenblütlern ist das **gefährlich**: Ein hohler Stängel kann vom Schierling stammen. Darum keine hohlen Stängel von weiß blühenden Doldenblütlern an den Mund nehmen.
    - Frage: Darf man aus jedem hohlen Stängel ein Blasrohr machen?
    - ✔ Nein, er könnte vom Schierling stammen. · ✘ Ja, alle hohlen Stängel sind ungefährlich. · ✘ Ja, wenn man nur kurz pustet.
-3. Ein alter Brauch ist, **Kümmel** oder **Anis** selbst auf der Wiese zu sammeln. Prüfen: Das ist nur sicher, wenn man die Pflanze an **allen Merkmalen** kennt. Der Schierling ist auch ein Doldenblütler mit kleinen Früchten, und gerade die **unreifen Früchte** sind besonders giftig. Samen von Doldenblütlern holt man darum aus dem **eigenen Garten** oder aus dem **Handel**. Wofür man ihn früher als Arznei nutzte und warum das heute niemand mehr tut, erfährst du in der Heilkunde.
-   - Frage: Woher nimmst du Kümmel- oder Anissamen am sichersten?
-   - ✔ aus dem eigenen Garten oder aus dem Handel · ✘ von irgendeiner weißen Dolde am Wegrand · ✘ von Pflanzen, die nach Mäusen riechen
+3. Schon die **Antike** beschrieb, dass **Wachteln** Schierlingssamen fressen. Fachleute vermuten, dass solches Fleisch **Muskelschäden** auslösen kann. Ganz geklärt ist das nicht.
+   - Frage: Was vermutet man über Wachteln und Schierlingssamen?
+   - ✔ ihr Fleisch kann dann Menschen krank machen · ✘ sie werden davon größer und besonders schmackhaft · ✘ sie bauen daraus ihre Nester im Schilf
 
-Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates); echo24 „Tödliche Verwechslungsgefahr beim Kräuter-Sammeln“ (hohle Stängel als Blasrohr); AGES (Österreichische Agentur für Gesundheit und Ernährungssicherheit) „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel, Kümmel und Anis); vorhandene Stufe 2 (unreife Früchte besonders giftig).
+Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates); echo24 „Tödliche Verwechslungsgefahr beim Kräuter-Sammeln“ (hohle Stängel als Blasrohr); AGES (Österreichische Agentur für Gesundheit und Ernährungssicherheit) „Gefleckter Schierling“ (Verwechslung mit Wiesenkerbel, Kümmel und Anis); vorhandene Stufe 2 (unreife Früchte besonders giftig); en.wikipedia „Coturnism“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Das Gift **wandelt sich** in der Pflanze: In Knospen und Blüten überwiegt eine Vorstufe (**γ-Conicein**), in reifenden Früchten **Coniin**. Die **Früchte und Samen** gehören zu den giftigsten Teilen. Darum entfernt man Schierling **vor der Samenreife**.
-   - Frage: Wann entfernt man Schierling am besten?
-   - ✔ vor der Samenreife · ✘ erst wenn alle Samen ausgefallen sind · ✘ nur im Winter nach der Samenreife
+1. Auch die **Wurzel** ist tückisch: Sie ist **spindelförmig und weißlich**, wie eine **Pastinake**. Beim Graben nach Wurzelgemüse darum immer auch Stängel und Blätter ansehen.
+   - Frage: Womit kann man die Schierlingswurzel verwechseln?
+   - ✔ mit hellem Wurzelgemüse wie Pastinake · ✘ mit einer kleinen, runden Kartoffel · ✘ mit einer Knoblauchzwiebel
 2. Der Giftgehalt **schwankt stark** mit Tageszeit, Licht und Wetter. Es gibt also **keine sichere Stunde** und keine sichere Jahreszeit, zu der die Pflanze harmlos wäre.
    - Frage: Gibt es eine Tageszeit, zu der Schierling harmlos ist?
    - ✔ Nein, der Gehalt schwankt, giftig ist er immer. · ✘ Ja, am frühen Morgen. · ✘ Ja, bei Regenwetter.
@@ -90,6 +90,6 @@ Quellen: Wikipedia „Gefleckter Schierling“ (Sokrates); echo24 „Tödliche V
    - Frage: Was kann Schierling bei trächtigen Kühen bewirken?
    - ✔ Missbildungen beim Kalb · ✘ besonders kräftige Kälber · ✘ nur eine andere Fellfarbe
 
-Quellen: Hotti und Rischer 2017, Molecules, „The killer of Socrates“ (Vorstufe und Coniin je Pflanzenteil, Schwankungen, Missbildungen bei Rindern und Schweinen); DocCheck Flexikon (Früchte mit höchstem Gehalt).
+Quellen: Hotti und Rischer 2017, Molecules, „The killer of Socrates“ (Vorstufe und Coniin je Pflanzenteil, Schwankungen, Missbildungen bei Rindern und Schweinen); DocCheck Flexikon (Früchte mit höchstem Gehalt); gartenjournal.net „Schierling Wurzel“.
 
 (Stufen 1 bis 3 wie bisher, Stufen 4 bis 7 vertieft am 24.12.2026.)

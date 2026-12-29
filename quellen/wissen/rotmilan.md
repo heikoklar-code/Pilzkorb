@@ -2,7 +2,7 @@
 Kategorie: Vögel · Bild im Spiel: `rotmilan` · Greifvogel mit Gabelschwanz. Deutschland trägt für ihn besondere Verantwortung.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Der Rotmilan hat einen **tief gegabelten Schwanz** und ein **rostrotes** Gefieder.
+1. Der Rotmilan hat einen **tief gegabelten Schwanz** und ein **rostrotes** Gefieder. Er hieß früher **„Gabelweihe“**, ist aber **keine** Weihe, sondern ein Milan.
    - Frage: Woran erkennst du den Rotmilan?
    - ✔ am gegabelten Schwanz und rostroten Gefieder · ✘ am runden Schwanz und weißen Körper · ✘ an einem schwarzen Federschopf
 2. Er ist **groß**: Spannweite etwa **150 bis 180 cm**. Er **segelt** oft lange ohne Flügelschlag.
@@ -70,14 +70,14 @@ Quellen: Naturschutzbund NABU „Rattengift, tödlicher Leckerbissen“; Deutsch
 1. Früher galt: **Greifvögel sind Räuber und gehören weg**. Das war ein **Fehler**. Noch heute sterben Rotmilane durch Gift.
    - Frage: Was stimmt über die alte Meinung „Greifvögel gehören weg“?
    - ✔ Sie war falsch, Greifvögel sind geschützt. · ✘ Sie gilt heute noch auf dem Land. · ✘ Sie stimmt nur für den Rotmilan.
-2. Der alte Name **„Gabelweihe“** hilft beim Merken: **Gabel** im Schwanz. Er führt aber in die Irre, denn der Rotmilan ist **keine Weihe**, sondern ein Milan.
-   - Frage: Was ist am Namen „Gabelweihe“ falsch?
-   - ✔ Der Rotmilan ist keine Weihe. · ✘ Sein Schwanz hat keine Gabel. · ✘ Er ist in Wahrheit eine Eule.
+2. Ein Rotmilan kann fast **30 Jahre** alt werden. Ein geschützter Horstbaum hilft deshalb über lange Zeit.
+   - Frage: Wie alt kann ein Rotmilan werden?
+   - ✔ fast 30 Jahre · ✘ kaum drei Monate · ✘ hundert Jahre und mehr
 3. Alte Regel: **„Kreist ein Milan, holt die Küken rein.“** Meist frisst er zwar Mäuse und Aas, doch Küken im Freien schützt man sicher mit einem **Netz über dem Auslauf**. ⚠
    - Frage: Wie schützt du Küken vor Greifvögeln?
    - ✔ mit einem Netz über dem Auslauf · ✘ mit Gift neben dem Stall · ✘ mit Steinwürfen nach dem Vogel
 
-Quellen: Naturschutzbund NABU Vogelporträt „Rotmilan“; NABU-Broschüre „Gegen illegale Greifvogelverfolgung“; LBV Praxistipps „Greifvögel“ (Name Gabelweihe). ⚠ Die Küken-Regel ist Volksmund und nicht einzeln belegt.
+Quellen: Naturschutzbund NABU Vogelporträt „Rotmilan“; NABU-Broschüre „Gegen illegale Greifvogelverfolgung“; LBV Praxistipps „Greifvögel“ (Name Gabelweihe). ⚠ Die Küken-Regel ist Volksmund und nicht einzeln belegt; Wikipedia „Rotmilan“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Er ist **streng geschützt**: Stören am Horst, Fangen und Töten sind verboten. Einen **toten Milan**, besonders bei Verdacht auf Gift, fasst du nicht an und meldest ihn **Polizei oder Naturschutzbehörde**.

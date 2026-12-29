@@ -2,10 +2,10 @@
 Kategorie: Früchte des Waldes · Bild im Spiel: `einbeere` · Giftpflanze: Jedes Wissen hier dient dem Schutz.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Einbeere ist eine **niedrige Pflanze ohne Holz**, nur 10 bis 30 cm hoch. Oben am einzigen Stängel stehen meist **vier Blätter im Kreuz**, wie ein grüner Stern. Darüber sitzt **eine einzige Blüte** und später **eine einzige Beere**.
+1. Die Einbeere ist eine **niedrige Pflanze ohne Holz**, nur 10 bis 30 cm hoch. Oben am einzigen Stängel stehen meist **vier Blätter im Kreuz**, wie ein grüner Stern. Darüber sitzt **eine einzige Blüte** und später **eine einzige Beere**. Merksatz für Kinder: **Eine Beere allein auf vier Blättern? Finger weg!**
    - Frage: Wie sieht die Einbeere aus?
    - ✔ ein Stängel mit meist vier Blättern im Kreuz und einer Beere obendrauf · ✘ ein kniehoher Strauch voller Beeren · ✘ ein Baum mit Beeren in Dolden
-2. Die Beere ist **blauschwarz**, glänzend und etwa 1 cm groß. Sie sieht einer Heidelbeere ähnlich, ist aber **innen trocken** und schmeckt unangenehm. **Alle Teile** der Pflanze sind giftig, am stärksten die **Beere**.
+2. Die Beere ist **blauschwarz**, glänzend und etwa 1 cm groß. Sie sieht einer Heidelbeere ähnlich, ist aber **innen trocken** und schmeckt unangenehm. **Alle Teile** der Pflanze sind giftig, am stärksten die **Beere**. Anders als die Heidelbeere ist sie **kein Strauch**, sondern ein krautiger Stängel.
    - Frage: Welcher Teil der Einbeere ist am giftigsten?
    - ✔ die blauschwarze Beere · ✘ gar keiner, sie ist essbar · ✘ nur die Wurzel im Winter
 3. Die Gifte reizen vor allem **Magen und Darm**: Übelkeit, Erbrechen, Bauchkrämpfe und Durchfall. Dazu können Kopfschmerz, Schwindel und **sehr enge Pupillen** kommen. Bei Verdacht ruft man sofort den **Giftnotruf** an.
@@ -28,9 +28,9 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (10 bis 30 cm, vier Blätter im
 Quellen: Wikipedia „Vierblättrige Einbeere“ (feuchte, nährstoffreiche, humose Böden, Grund- und Sickerwasser, Schattenpflanze, Blüte Mai bis Juni, grün, Fruchtreife Juli bis September, kriechendes Rhizom, klonale Gruppen); Deutsche Bundesstiftung Umwelt (DBU), Veranstaltung zur Blume des Jahres 2022 (Hartholz-Auenwälder, feuchte Buchenwälder, Erlen-Eschenwälder); Loki Schmidt Stiftung, Broschüre „Einbeere: Blume des Jahres 2022“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Heidelbeere** ist ein kniehoher **Strauch mit Holz** und vielen kleinen Blättern. An ihr hängen **viele Beeren**, mit einem kleinen **Krönchen** oben, innen **dunkel und saftig**. Die Einbeere ist ein **krautiger Stängel** mit **genau einer** Beere über einem Blattkreuz, innen trocken.
-   - Frage: Wie viele Beeren trägt ein Stängel der Einbeere?
-   - ✔ genau eine · ✘ viele, wie ein Heidelbeerstrauch · ✘ eine Traube mit zwanzig Beeren
+1. Ohne Beere hilft das **Blattkreuz**: Die Einbeere hat meist **vier breite** Blätter. Der **Waldmeister** hat viele **schmale** Blätter in mehreren Etagen übereinander.
+   - Frage: Woran unterscheidest du Einbeere und Waldmeister?
+   - ✔ vier breite gegen viele schmale Blätter · ✘ an der roten Blüte der Einbeere · ✘ der Waldmeister hat eine einzige große Beere
 2. Auch die **Tollkirsche** trägt einzelne schwarze Beeren. Sie ist aber eine **hüfthohe bis mannshohe** Staude mit vielen Beeren und einem grünen Stern **unter** jeder Beere. Die Einbeere ist viel kleiner, und ihre Beere sitzt **über vier großen Blättern**.
    - Frage: Was unterscheidet die Einbeere von der Tollkirsche?
    - ✔ Die Einbeere ist klein und trägt eine Beere über vier Blättern. · ✘ Die Einbeere ist mannshoch. · ✘ Die Einbeere hat Dornen.
@@ -38,7 +38,7 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (feuchte, nährstoffreiche, hum
    - Frage: Eine Pflanze hat fünf Blätter im Kreis und eine schwarze Beere in der Mitte. Was gilt?
    - ✔ Das kann auch eine Einbeere sein, also nicht essen. · ✘ Fünf Blätter heißt sicher essbar. · ✘ Das ist eine Heidelbeere.
 
-Quellen: Wikipedia „Heidelbeere“ und „Vierblättrige Einbeere“ (selten fünf oder sechs Blätter, saftlose Beere); BfR-Giftgarten „Schwarze Tollkirsche“; Nordkurier „Verwechslungsgefahr: Vorpommerns giftige Mimose“; Techniker Krankenkasse „Wildpflanzen und ihre giftigen Doppelgänger“.
+Quellen: Wikipedia „Heidelbeere“ und „Vierblättrige Einbeere“ (selten fünf oder sechs Blätter, saftlose Beere); BfR-Giftgarten „Schwarze Tollkirsche“; Nordkurier „Verwechslungsgefahr: Vorpommerns giftige Mimose“; Techniker Krankenkasse „Wildpflanzen und ihre giftigen Doppelgänger“; quellen/wissen/waldmeister.md und einbeere.md (geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Einbeere wächst vor allem in **alten, naturnahen Wäldern**, die schon sehr lange Wald sind. Sie braucht **sehr lange**, um neue Orte zu erobern. Wo sie wächst, ist der Wald oft besonders wertvoll. Darum wurde sie **Blume des Jahres 2022**.
@@ -54,9 +54,9 @@ Quellen: Wikipedia „Heidelbeere“ und „Vierblättrige Einbeere“ (selten f
 Quellen: Loki Schmidt Stiftung, Pressemitteilung „Blume des Jahres 2022“ (Schutz naturnaher, historisch alter Wälder); Utopia „Die Einbeere ist Blume des Jahres 2022“ (braucht lange, um neue Standorte zu besiedeln); Wikipedia „Vierblättrige Einbeere“ (Saponine schlecht resorbierbar, sehr giftig für Krebse, Insekten und Fische, bei Hunden Lähmungen; Verdauungsausbreitung durch Tiere); Berliner Kurier „Giftige Beeren“ (Vögel fressen auch Giftbeeren).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Typische Anzeichen sind **Übelkeit, Erbrechen, Bauchkrämpfe und Durchfall**, dazu Kopfschmerz und Schwindel. Auffällig sind **sehr enge Pupillen**. Bei der Tollkirsche ist es umgekehrt: Dort werden die Pupillen **sehr weit**.
-   - Frage: Wie sehen die Pupillen bei einer Einbeeren-Vergiftung oft aus?
-   - ✔ sehr eng · ✘ sehr weit wie bei der Tollkirsche · ✘ blau gefärbt
+1. Speichere den **Giftnotruf** im Handy: In Deutschland enden viele Nummern auf **19240**, zum Beispiel Berlin 030 19240 oder München 089 19240.
+   - Frage: Welche Endung haben viele Giftnotruf-Nummern?
+   - ✔ 19240 · ✘ 00000, die kostenlose Auskunft · ✘ 12345
 2. Bei Verdacht: Beerenreste aus dem Mund holen, **kein Erbrechen** auslösen, keine Milch geben, höchstens ein Glas Wasser oder Tee. Dann **sofort den Giftnotruf** anrufen. Bei Bewusstlosigkeit oder Atemnot gleich die **112**.
    - Frage: Was ist bei Verdacht auf eine Einbeeren-Vergiftung richtig?
    - ✔ Reste aus dem Mund holen und den Giftnotruf anrufen · ✘ Salzwasser geben, damit das Kind erbricht · ✘ nichts sagen und weiter Beeren sammeln
@@ -64,7 +64,7 @@ Quellen: Loki Schmidt Stiftung, Pressemitteilung „Blume des Jahres 2022“ (Sc
    - Frage: Was wollen Fachleute bei einer Beerenvergiftung sofort wissen?
    - ✔ Menge, Zeitpunkt, Alter und Gewicht · ✘ Wetter, Wochentag und Uhrzeit des Spaziergangs · ✘ nur den Fundort im Wald
    
-Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durchfall, Kopfschmerz, Schwindel, starke Miosis); BfR-Giftgarten „Schwarze Tollkirsche“ (weite Pupillen); Stadt Graz „Pflanzenfolder 2025“ (Reste aus dem Mund, Pflanzenmaterial aufbewahren, Menge feststellen); BfR „Giftpflanzen: Wie kann man sich schützen“ (Angaben für den Anruf); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); gesund.bund.de „Erste Hilfe bei Vergiftungen“.
+Quellen: Wikipedia „Vierblättrige Einbeere“ (Brechreiz, Magenkrämpfe, Durchfall, Kopfschmerz, Schwindel, starke Miosis); BfR-Giftgarten „Schwarze Tollkirsche“ (weite Pupillen); Stadt Graz „Pflanzenfolder 2025“ (Reste aus dem Mund, Pflanzenmaterial aufbewahren, Menge feststellen); BfR „Giftpflanzen: Wie kann man sich schützen“ (Angaben für den Anruf); apotheken.de „Beerenvergiftung“ (kein Erbrechen, höchstens ein Glas Wasser oder Tee); gesund.bund.de „Erste Hilfe bei Vergiftungen“; bfr.bund.de „Giftinformationszentren in Deutschland“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein alter Glaube sagt: **„Was giftig ist, schmeckt bitter.“** Dann würde man es sofort merken und ausspucken. Prüfen: Das ist ein **gefährlicher Irrtum**. Die giftige Tollkirsche schmeckt sogar **süßlich**. Ob eine Beere giftig ist, erkennt man nicht am Geschmack, sondern nur am **sicheren Bestimmen**.
@@ -86,10 +86,10 @@ Quellen: Wikipedia „Vierblättrige Einbeere“ (Trivialnamen Teufelsbeere, Wol
 2. Alte, feuchte Laubwälder mit Einbeeren schützt man am besten, indem man **auf den Wegen bleibt** und den Boden nicht zertrampelt. Wer im Wald arbeitet oder mitreden darf, setzt sich dafür ein, dass solche **alten Waldstücke** erhalten bleiben.
    - Frage: Wie hilfst du einem alten Laubwald mit Einbeeren?
    - ✔ auf den Wegen bleiben und den Boden schonen · ✘ quer durch den Bestand gehen und den Boden auflockern · ✘ alle Einbeeren ausreißen
-3. Beim **Heidelbeersammeln mit Kindern** zeigt man ihnen die Einbeere vorher einmal in echt. Die Regel lautet: **Eine Beere allein auf vier Blättern? Finger weg!** Und: **Beeren nur essen, wenn ein Erwachsener sie sicher kennt.**
-   - Frage: Welche Regel gibst du Kindern zur Einbeere mit?
-   - ✔ Eine Beere allein auf vier Blättern: Finger weg! · ✘ Eine einzelne Beere darf man immer probieren. · ✘ Alle blauen Beeren sind Heidelbeeren.
+3. Der kriechende **Wurzelstock** kann bis etwa **14 Jahre** alt werden. Eine Stelle bleibt also lange eine Einbeer-Stelle: Merk sie dir.
+   - Frage: Wie alt wird der Wurzelstock der Einbeere?
+   - ✔ bis etwa 14 Jahre · ✘ nur wenige Wochen · ✘ mehrere hundert Jahre
 
-Quellen: Loki Schmidt Stiftung, Broschüre „Einbeere: Blume des Jahres 2022“ (Schutz alter Wälder); Utopia „Die Einbeere ist Blume des Jahres 2022“ (braucht lange für neue Standorte); Bundesnaturschutzgesetz § 39 Absatz 1 (wild lebende Pflanzen nicht ohne vernünftigen Grund ausgraben); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“.
+Quellen: Loki Schmidt Stiftung, Broschüre „Einbeere: Blume des Jahres 2022“ (Schutz alter Wälder); Utopia „Die Einbeere ist Blume des Jahres 2022“ (braucht lange für neue Standorte); Bundesnaturschutzgesetz § 39 Absatz 1 (wild lebende Pflanzen nicht ohne vernünftigen Grund ausgraben); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“; Wikipedia „Einbeere“.
 
 (Alle Stufen geprüft am 23.12.2026.)

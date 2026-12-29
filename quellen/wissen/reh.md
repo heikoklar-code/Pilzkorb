@@ -57,14 +57,14 @@ Quellen: Wikipedia „Reh“; NABU „Das Reh im Porträt“; Schutzgemeinschaft
 1. Rehfleisch (**Wildbret**) ist mager. Frag den Jäger nach der Munition: **Bleisplitter** können bis **40 cm** um den Schusskanal stecken, Wegschneiden reicht nicht. **Kinder bis 7, Schwangere und Frauen mit Kinderwunsch** sollten mit Blei erlegtes Wild möglichst nicht essen.
    - Frage: Was fragst du beim Kauf von Rehfleisch, wenn Kinder mitessen?
    - ✔ ob bleifrei geschossen wurde · ✘ ob das Reh männlich war · ✘ ob es bei Vollmond erlegt wurde
-2. Ein **einsames Kitz** ist meist **nicht verlassen**: Die Mutter legt es ab und kommt nur zum Säugen. **Nicht anfassen**, Hund an die Leine, weggehen. Nur wenn es verletzt oder krank ist, rufst du **Jäger oder Polizei**.
-   - Frage: Wann rufst du bei einem Rehkitz den Jäger oder die Polizei?
-   - ✔ wenn es verletzt oder krank ist · ✘ immer, wenn es allein liegt · ✘ jedes Mal, wenn es im hohen Gras liegt und dich ansieht
+2. Ein lautes **Bellen** aus dem Gebüsch ist oft kein Hund: Rehe stoßen diesen **Schrecklaut** aus, wenn sie dich bemerkt haben. Nimm dann den Hund an die Leine und geh ruhig weiter.
+   - Frage: Was bedeutet das Bellen eines Rehs?
+   - ✔ es hat dich bemerkt und warnt · ✘ es bittet Menschen um Futter · ✘ es ruft den Förster um Hilfe
 3. **Kitzrettung mit Drohne** gelingt am besten **zwischen 4 und 8 Uhr**, wenn das Kitz viel wärmer ist als die Wiese. Helfer tragen es mit **Handschuhen und Grasbüscheln** in eine luftige Kiste am Rand und lassen es **gleich nach dem Mähen** wieder frei. Weglaufen würde es in den ersten zwei Wochen nicht, es **drückt sich** ins Gras.
    - Frage: Warum sucht man Kitze mit der Wärmebild-Drohne früh am Morgen?
    - ✔ Dann hebt sich die Körperwärme am deutlichsten von der Wiese ab. · ✘ Dann rufen die Kitze am lautesten. · ✘ Dann stehen sie aufrecht und winken.
 
-Quellen: Bundesinstitut für Risikobewertung (BfR), „Fragen und Antworten zum Verzehr von Wild, das mit bleihaltiger Munition geschossen wurde“; Deutsche Wildtier Stiftung, Ratgeber „Erste Wildtierhilfe“; Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie, „Drohneneinsatz zur Wildtierrettung“ (2025)
+Quellen: Bundesinstitut für Risikobewertung (BfR), „Fragen und Antworten zum Verzehr von Wild, das mit bleihaltiger Munition geschossen wurde“; Deutsche Wildtier Stiftung, Ratgeber „Erste Wildtierhilfe“; Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie, „Drohneneinsatz zur Wildtierrettung“ (2025); Wikipedia „Reh“ (Schrecklaut).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. **Am Vorabend des Mähens**, höchstens ein bis zwei Tage vorher, stellt man **Scheuchen** auf, etwa Stangen mit Knistertüten. Die Ricke soll ihr Kitz wegholen. Stehen sie länger, **gewöhnen** sich die Rehe daran. Am sichersten sucht man zusätzlich direkt vorher ab.

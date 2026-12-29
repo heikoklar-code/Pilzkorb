@@ -18,7 +18,7 @@ Quellen: NABU, Vogelporträt „Eisvogel“; Wikipedia „Eisvogel“; Bundesnat
 1. Der Eisvogel lebt an **langsam fließenden oder stehenden, klaren** Gewässern mit vielen **kleinen Fischen**: Bäche, Flüsse, Teiche und Baggerseen. Er braucht **Äste über dem Wasser** als Ansitz, nicht höher als etwa 2 bis 3 Meter. Von dort jagt er.
    - Frage: Was braucht der Eisvogel zum Jagen?
    - ✔ Äste dicht über klarem Wasser mit kleinen Fischen · ✘ hohe Baumkronen weit weg vom Wasser · ✘ trübes Wasser ohne Fische
-2. Seine **Brutröhre** gräbt er selbst, etwa **50 bis 90 cm** tief, in eine **senkrechte, unbewachsene Wand** aus Lehm oder Sand. Solche **Steilwände** entstehen an natürlichen Bächen an der Außenseite von Kurven, wo das Hochwasser das Ufer abträgt. Manchmal brütet er auch im **Wurzelteller** eines umgestürzten Baumes.
+2. Seine **Brutröhre** gräbt er selbst, etwa **50 bis 90 cm** tief, in eine **senkrechte, unbewachsene Wand** aus Lehm oder Sand. Solche **Steilwände** entstehen an natürlichen Bächen an der Außenseite von Kurven, wo das Hochwasser das Ufer abträgt. Manchmal brütet er auch im **Wurzelteller** eines umgestürzten Baumes. Die Wand muss mindestens **50 cm** hoch sein und liegt am **Prallufer**, der Außenseite der Kurve.
    - Frage: Wo gräbt der Eisvogel seine Brutröhre?
    - ✔ in eine senkrechte, unbewachsene Lehm- oder Sandwand · ✘ in einen hohlen Baum hoch über dem Wald · ✘ in den Kies mitten im Bach
 3. Die Brutzeit beginnt ab **Ende März oder April**. Meist zieht er **zwei Bruten**, manchmal drei hintereinander auf, mit je 6 bis 7 Eiern. Oft brütet das Weibchen schon das nächste Gelege, während das Männchen noch die ersten Jungen füttert.
@@ -47,11 +47,11 @@ Quellen: Wikipedia „Eisvogel“ (Geschlechter, Stoßtauchen); NABU, Vogelportr
 2. **Die meisten Eisvögel werden nicht alt**: Fachleute rechnen, dass 70 bis 80 von 100 Vögeln eines Jahrgangs sterben, vor allem durch Hunger in harten Wintern oder durch Hochwasser. Ausgeglichen wird das durch **bis zu 4 Bruten** im Jahr mit meist 6 bis 7 Eiern.
    - Frage: Wie gleicht der Eisvogel die hohen Verluste aus?
    - ✔ mit mehreren Bruten im Jahr und vielen Eiern · ✘ mit einem sehr langen Leben und nur einer Brut · ✘ mit Winterschlaf, der alle Jungvögel schützt
-3. Steilwände entstehen nur, wo ein Bach sich **frei bewegen** darf und am **Prallufer** (Außenseite der Kurve) Erde abträgt. Die Wand muss mindestens **50 cm hoch** und frei von Bewuchs sein. Befestigte Ufer liefern keine neuen Brutwände.
-   - Frage: Wo entsteht an einem natürlichen Bach am ehesten eine Brutwand?
-   - ✔ an der Außenseite einer Kurve, wo das Ufer abbricht · ✘ an der Innenseite einer Kurve, wo sich Kies ablagert · ✘ an geraden Ufern, die mit großen Steinen gesichert sind
+3. Unverdauliches wie Fischgräten würgt er nach **ein bis zwei Stunden** als **Gewölle** wieder aus. Unter seinem Sitzplatz findet man sie.
+   - Frage: Was würgt der Eisvogel wieder aus?
+   - ✔ Gräten als Gewölle · ✘ kleine Steine als Nestbau · ✘ ganze lebende Fische am Abend
 
-Quellen: Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Der Eisvogel“ (Nahrungsbedarf, Beutegröße, Ansitzhöhe, Sterblichkeit, Bruten, Abbruchkanten).
+Quellen: Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Der Eisvogel“ (Nahrungsbedarf, Beutegröße, Ansitzhöhe, Sterblichkeit, Bruten, Abbruchkanten); Wikipedia „Eisvogel“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. An einer Brutwand **nicht stehen bleiben**, nicht angeln, lagern, fotografieren oder mit dem Boot anlegen. Fachleute halten meist **etwa 100 Meter** Abstand für ausreichend. Kommen die Eltern lange nicht zur Röhre, sind Eier oder Junge in Gefahr.
@@ -83,13 +83,13 @@ Quellen: Vogelschutzwarte Hessen, Artensteckbrief „Eisvogel“ (frühere Verfo
 1. Das Blau des Eisvogels ist **kein Farbstoff**. Es ist eine **Strukturfarbe**: Der feine Bau der Federn wirft das blaue Licht zurück. Deshalb wechselt der Farbton mit Licht und Blickwinkel. Verlass dich beim Bestimmen nicht auf den genauen Blauton.
    - Frage: Woher kommt das Blau des Eisvogels?
    - ✔ vom feinen Bau der Federn, der das Licht zurückwirft · ✘ von blauem Farbstoff aus den gefressenen Fischen · ✘ von einer blauen Fettschicht aus der Bürzeldrüse
-2. Eier brüten die Eltern etwa **3 Wochen**, dann sind die Jungen noch gut 3 Wochen in der Röhre. Oft folgt gleich die nächste Brut (**Schachtelbrut**), und manche Männchen versorgen **mehrere Weibchen**. Eine Brutwand kann so **vom Frühjahr bis in den Spätsommer** besetzt sein, auch wenn gerade Junge ausgeflogen sind.
-   - Frage: Warum darf man nach dem Ausfliegen der Jungen an der Brutwand nicht gleich wieder lagern?
-   - ✔ weil oft sofort die nächste Brut folgt · ✘ weil die Jungen nachts zurück in die Eier gehen · ✘ weil die Wand dann ein Jahr lang giftig ist
+2. Bei der Balz bringt das Männchen dem Weibchen **kleine Fische als Geschenk** und verbeugt sich dabei.
+   - Frage: Was schenkt das Männchen bei der Balz?
+   - ✔ kleine Fische · ✘ bunte Blütenblätter vom Ufer · ✘ glänzende Steine aus dem Bach
 3. Eine Brutröhre gefunden? **Melde sie** der Naturschutzbehörde oder dem örtlichen NABU oder LBV, aber **stelle den Ort nicht ins Internet**. Ein Zeichen für Fütterung ist **frischer Kot**, den die Jungen zum Ausgang spritzen. Nur aus der Ferne schauen, nie hineingreifen oder leuchten.
    - Frage: Du siehst frischen Kot am Eingang einer Röhre. Was tust du?
    - ✔ Abstand halten und Fachleuten melden, ohne den Ort zu veröffentlichen · ✘ mit der Taschenlampe nachsehen, wie viele Junge darin sitzen · ✘ ein Foto mit genauem Standort für andere ins Netz stellen
 
-Quellen: LfL Bayern, Merkblatt „Der Eisvogel“ (Strukturfarbe, Brutdauer, Bruten, Männchen mit mehreren Weibchen); AVK-Nachrichten 56 (2009), Artikel zum Eisvogel (Nestlingszeit, Kot in der Röhre, Schachtelbruten); NABU, Vogelporträt „Eisvogel“.
+Quellen: LfL Bayern, Merkblatt „Der Eisvogel“ (Strukturfarbe, Brutdauer, Bruten, Männchen mit mehreren Weibchen); AVK-Nachrichten 56 (2009), Artikel zum Eisvogel (Nestlingszeit, Kot in der Röhre, Schachtelbruten); NABU, Vogelporträt „Eisvogel“; Wikipedia „Eisvogel“.
 
 (Stufen 4 bis 7 vertieft und geprüft am 24.12.2026.)

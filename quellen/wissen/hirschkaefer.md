@@ -80,9 +80,9 @@ Quellen: LWF Bayern, Merkblatt 61 (Eichenholz binnen zwei Jahren abfahren, Meile
 Quellen: LWF Bayern, Merkblatt 61 (gärender Saft); HLNUG „Die große Hirschkäfer-Pirsch“ (Reste von Vögeln); NLWKN „Vollzugshinweise Hirschkäfer“ (Köpfe als Nachweis); HLNUG „Artenschutzreihe 1: Hirschkäfer“ (Rückgang der Eichenwälder).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Der Hirschkäfer ist **besonders geschützt**. Käfer und Larven darf man **nicht fangen, töten oder mitnehmen**.
-   - Frage: Darf man Hirschkäfer-Larven mitnehmen?
-   - ✔ Nein, sie sind geschützt. · ✘ Ja, für den eigenen Garten. · ✘ Ja, wenn der Baumstumpf gefällt ist.
+1. Die Larve verpuppt sich in einer **faustgroßen Kammer** etwa **20 cm** tief im Boden. Grab alte Stümpfe also nicht aus.
+   - Frage: Wie tief liegt die Puppenkammer etwa?
+   - ✔ etwa 20 cm · ✘ über 20 Meter · ✘ direkt oben auf dem Laub
 2. Eine brauchbare **Meldung** enthält: **Anzahl, Männchen oder Weibchen, genauen Ort** und möglichst **Fotos**, besonders von Weibchen. In Hessen geht das über den „Artenfinder“.
    - Frage: Was gehört in eine gute Hirschkäfer-Meldung?
    - ✔ Anzahl, Geschlecht, genauer Ort und Foto · ✘ nur das Wort „Käfer“ und das Jahr · ✘ das gefangene Tier in einer Schachtel
@@ -90,6 +90,6 @@ Quellen: LWF Bayern, Merkblatt 61 (gärender Saft); HLNUG „Die große Hirschk�
    - Frage: Wie sichert man den Hirschkäfer auf Dauer?
    - ✔ mehrere Brutbäume in erreichbarem Abstand erhalten · ✘ einen einzigen Baum einzäunen und alle anderen fällen · ✘ Käfer jedes Jahr von weit her holen
 
-Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 44; NLWKN „Vollzugshinweise Hirschkäfer“ (Meldeangaben); HLNUG „Flyer Hirschkäfer 2025“ (artenfinder.hessen.de); LWF Bayern, Merkblatt 61 (Abstand der Brutbäume).
+Quellen: Bundesartenschutzverordnung, Anlage 1; Bundesnaturschutzgesetz § 44; NLWKN „Vollzugshinweise Hirschkäfer“ (Meldeangaben); HLNUG „Flyer Hirschkäfer 2025“ (artenfinder.hessen.de); LWF Bayern, Merkblatt 61 (Abstand der Brutbäume); Wikipedia „Hirschkäfer“.
 
 (Stufen 1 bis 3 geprüft wie bisher, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

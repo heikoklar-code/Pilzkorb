@@ -21,7 +21,7 @@ Quellen: Spektrum, Lexikon der Biologie „Gelbrandkäfer“ und „Schwimmkäfe
 2. Er muss zum **Luftholen** auftauchen: Er streckt das **Hinterende** an die Oberfläche und speichert Luft **unter den Flügeldecken**.
    - Frage: Wie atmet der Gelbrandkäfer?
    - ✔ Er holt mit dem Hinterende Luft an der Oberfläche. · ✘ Er atmet mit Kiemen und taucht nie auf. · ✘ Er saugt Luft durch die Fühler aus dem Schlamm.
-3. Neue Gewässer sucht er meist **nachts im Flug**. So taucht er auch in einem frisch angelegten Teich auf.
+3. Neue Gewässer sucht er meist **nachts im Flug**. So taucht er auch in einem frisch angelegten Teich auf. Trocknet der Tümpel aus, fliegt der Käfer weiter, **die Larven nicht**. Darum kleine Gewässer im Frühling und Sommer nicht leeren.
    - Frage: Wann wechselt der Gelbrandkäfer meist das Gewässer?
    - ✔ nachts im Flug · ✘ mittags zu Fuß · ✘ nur bei Schneefall
 
@@ -73,11 +73,11 @@ Quellen: t-online „Gelbrandkäfer im Gartenteich“; Wikipedia (englisch) „D
 2. Er wird oft „**Gesundheitspolizei**“ genannt, weil er auch **tote Tiere** frisst. Das räumt Aas aus dem Teich.
    - Frage: Warum nennt man ihn Gesundheitspolizei des Wassers?
    - ✔ Er frisst auch Aas. · ✘ Er vertreibt Menschen vom Ufer. · ✘ Er misst die Wassertemperatur.
-3. Trocknet ein Tümpel aus, ist der erwachsene Käfer nicht gefangen: Er **fliegt weiter**. Die **Larven** können das **nicht**. Darum im Frühling und Sommer kleine Gewässer **nicht leeren**.
-   - Frage: Wer ist beim Leeren eines Tümpels besonders verloren?
-   - ✔ die Larven, sie können nicht wegfliegen · ✘ die erwachsenen Käfer, sie können nicht fliegen · ✘ niemand, alle graben sich in Stein ein
+3. Ein Gelbrandkäfer kann etwa **fünf Jahre** alt werden. Ein Teich ist für ihn also ein Zuhause auf Jahre.
+   - Frage: Wie alt kann er werden?
+   - ✔ etwa fünf Jahre · ✘ nur einen einzigen Tag · ✘ rund hundert Jahre
 
-Quellen: Lebenhagen 1997 (Verfolgung als Fischschädling); t-online (gesunde Fische); Planet Wissen (Aas, Flug bei Austrocknen).
+Quellen: Lebenhagen 1997 (Verfolgung als Fischschädling); t-online (gesunde Fische); Planet Wissen (Aas, Flug bei Austrocknen); SWR Kindernetz „Gelbrandkäfer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Aus Drüsen am **Halsschild** gibt er Stoffe ab, die **Fische und Amphibien abschrecken**. Am Hinterleib sitzen Drüsen, deren Sekret seine **Oberfläche keimarm** hält.

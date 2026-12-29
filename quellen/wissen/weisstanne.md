@@ -2,10 +2,10 @@
 Kategorie: Bäume · Bild im Spiel: `b_tanne`
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Tannennadeln sind **flach und weich** und vorn leicht **eingekerbt**. Auf der Unterseite haben sie **zwei weiße Streifen**. Darum **sticht die Tanne nicht**.
+1. Tannennadeln sind **flach und weich** und vorn leicht **eingekerbt**. Auf der Unterseite haben sie **zwei weiße Streifen**. Darum **sticht die Tanne nicht**. Merksatz: „Die Fichte sticht, die Tanne nicht.“ Fichtennadeln sitzen **rund um den Zweig**.
    - Frage: Woran erkennst du eine Tannennadel?
    - ✔ flach und weich, unten zwei weiße Streifen · ✘ spitz und stechend, rund um den Zweig · ✘ immer zu zweit in einer Scheide
-2. Die Zapfen der Tanne **stehen aufrecht** wie Kerzen oben in der Krone. Sie **zerfallen am Baum**. Am Boden findet man darum fast nie einen ganzen Tannenzapfen.
+2. Die Zapfen der Tanne **stehen aufrecht** wie Kerzen oben in der Krone. Sie **zerfallen am Baum**. Am Boden findet man darum fast nie einen ganzen Tannenzapfen. Fichtenzapfen dagegen **hängen** und fallen **ganz** zu Boden.
    - Frage: Wie stehen die Zapfen der Tanne am Baum?
    - ✔ aufrecht oben in der Krone · ✘ hängend an allen Zweigen · ✘ gar nicht, die Tanne hat keine Zapfen
 3. Tannennadeln sind **ungiftig**. Die **Eibe** hat aber ähnlich weiche, flache Nadeln, **ohne weiße Streifen**, dazu **rote Früchte** und **keine Zapfen**. Die Eibe ist **hochgiftig**.
@@ -28,17 +28,17 @@ Quellen: Schutzgemeinschaft Deutscher Wald (SDW) „Faltblatt Weißtanne“ (Nad
 Quellen: Universität Göttingen „Weißtanne: Biologie“ und „Schäden und Krankheiten“ (Rinde, Pfahlwurzel, später Herzwurzeln bis etwa 1,6 m); SDW „Faltblatt Weißtanne“ (Name von der hellen Rinde, erschließt den Boden am tiefsten von allen Nadelbäumen); Deutscher Alpenverein „Die Weißtanne“; LWF Bayern „Weißtanne: Baum mit Zukunft“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Merksatz: **„Die Fichte sticht, die Tanne nicht.“** Fichtennadeln sind spitz und wachsen **rund um den Zweig**. Tannennadeln sind weich und stehen meist **flach nach zwei Seiten**.
-   - Frage: Welcher Baum sticht beim Anfassen?
-   - ✔ die Fichte · ✘ die Tanne · ✘ beide gleich stark
+1. Die Knospen der Weißtanne sind **stumpf eiförmig**, hellbraun und **ohne Harz**.
+   - Frage: Wie sehen die Knospen der Weißtanne aus?
+   - ✔ stumpf, hellbraun und ohne Harz · ✘ leuchtend rot und lang wie ein Finger · ✘ schwarz, spitz und mit langen Dornen besetzt
 2. Auch die **Rinde** hilft: Die Fichte hat eine **rotbraune**, schuppige Rinde. Die Rinde der Tanne ist **hellgrau**.
    - Frage: Welche Farbe hat die Rinde der Fichte?
    - ✔ rotbraun · ✘ hellgrau · ✘ schneeweiß
-3. Im Winter sieht man oben in der Krone der Tanne oft nur noch die nackten **Zapfenspindeln** stehen, wie kleine Stäbe. Fichtenzapfen dagegen **hängen** und fallen **ganz** zu Boden.
-   - Frage: Was bleibt vom Tannenzapfen am Baum zurück?
-   - ✔ eine nackte, aufrechte Spindel · ✘ der ganze Zapfen, der nach unten hängt · ✘ gar nichts, auch die Spindel fällt herunter
+3. Die Zapfen der Weißtanne sind walzenförmig und bis **16 cm** lang.
+   - Frage: Wie lang kann ein Tannenzapfen werden?
+   - ✔ bis etwa 16 cm · ✘ nur zwei Millimeter · ✘ über einen Meter
    
-Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; Waldpädagogik Sachsen „Fichte und Tanne“ (2023); SDW-Steckbrief „Tanne“ (RP Freiburg); Universität Göttingen „Weißtanne: Biologie“ (Spindel bleibt am Zweig).
+Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; Waldpädagogik Sachsen „Fichte und Tanne“ (2023); SDW-Steckbrief „Tanne“ (RP Freiburg); Universität Göttingen „Weißtanne: Biologie“ (Spindel bleibt am Zweig); Wikipedia „Weiß-Tanne“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Tanne kommt mit **Trockenheit besser zurecht als die Fichte**, auch dank ihrer tiefen Wurzeln, und gilt als **Hoffnungsträger im Klimawandel**. ⚠ Lange Dürre und Spätfrost schaden aber auch ihr.

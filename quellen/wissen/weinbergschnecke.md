@@ -70,9 +70,9 @@ Quellen: Umweltbundesamt „Nacktschnecken“ (Nützlinge, Schneckenkorn, Bierfa
 1. Im Mittelalter galt die Schnecke **weder als Fleisch noch als Fisch** und war darum eine beliebte **Fastenspeise**. Viele **Klöster** legten **Schneckengärten** an. So kam die Art vielleicht in manche Gegend.
    - Frage: Warum aß man Weinbergschnecken früher gern in der Fastenzeit?
    - ✔ Sie zählten weder als Fleisch noch als Fisch. · ✘ Sie wurden nur im Winter satt. · ✘ Weil sie wie Honig schmecken.
-2. Weinbergschnecken zum Essen kommen heute aus **Schneckenzuchten**. ⚠ Nur die **Naturschutzbehörde** des Bundeslandes darf eine **Ausnahme** fürs Sammeln erlauben, und auch dann nur für Tiere mit einem Haus von **mindestens 3 cm**. Ohne Erlaubnis bleibt Sammeln **verboten**.
-   - Frage: Woher kommen Weinbergschnecken, die man heute isst?
-   - ✔ aus Schneckenzuchten · ✘ aus jedem Wald, frei gesammelt · ✘ aus dem Meer
+2. Draußen kann eine Weinbergschnecke etwa **acht Jahre** alt werden. Wer eine aufsammelt, nimmt einem alten Tier viele Jahre.
+   - Frage: Wie alt wird sie draußen etwa?
+   - ✔ acht Jahre · ✘ nur eine Woche · ✘ zweihundert Jahre
 3. Ein alter Bauernrat gegen Nacktschnecken: **Laufenten** halten. Das stimmt: **Indische Laufenten** gelten als gute Schneckenfresser. Sie brauchen aber **Platz**, Wasser und Pflege und passen darum nur in **große Gärten**.
    - Frage: Welches Tier hielt man früher im Garten gegen Nacktschnecken?
    - ✔ Laufenten · ✘ Goldfische · ✘ Wellensittiche
@@ -86,9 +86,9 @@ Quellen: profil.at „Langsam, aber sicher: die Schnecke im Porträt“ und Aust
 2. Die Schnecke kann **leichte bis mittlere Schäden** an ihrem Haus selbst **flicken**. Dafür braucht sie **Kalk**. Eine Schnecke mit angeknackstem Haus ist also nicht verloren: ins schattige, feuchte Grün setzen und in Ruhe lassen.
    - Frage: Du findest eine Weinbergschnecke mit leicht angeknackstem Haus. Was tust du?
    - ✔ sie schattig und feucht ins Grün setzen, sie kann es flicken · ✘ das Haus abnehmen, damit ein neues nachwachsen kann · ✘ sie in die pralle Sonne legen, damit alles trocknet
-3. Rechtlich steht sie im **Anhang V** der europäischen FFH-Richtlinie und ist in Deutschland **besonders geschützt**. Nur die zuständige **Landesbehörde** kann das Sammeln ausnahmsweise erlauben, und nur für Häuser ab **30 mm**. In leeren Häusern nisten manche **Wildbienen**: liegen lassen.
-   - Frage: Wer darf das Sammeln von Weinbergschnecken ausnahmsweise erlauben?
-   - ✔ die zuständige Behörde des Bundeslandes · ✘ der Besitzer des jeweiligen Grundstücks · ✘ niemand, das Gesetz kennt keine Ausnahme
+3. Von 100 jungen Weinbergschnecken werden nur etwa **5 erwachsen**. Jede erwachsene ist also kostbar.
+   - Frage: Wie viele von 100 Jungschnecken werden erwachsen?
+   - ✔ nur etwa 5 · ✘ etwa 95 · ✘ alle 100 ohne Ausnahme
 
 Quellen: Wikipedia „Weinbergschnecke“ (etwa 1 von 20.000 linksgewunden, Gehäusereparatur); ANL „Tiere live“ (Schneckenkönig); Bundesartenschutzverordnung § 2 Abs. 2 (Ausnahmen ab 30 mm); Rote-Liste-Zentrum „Helix pomatia“; Wikipedia „Schneckenhausbienen“.
 

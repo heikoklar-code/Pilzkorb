@@ -8,7 +8,7 @@ Kategorie: Am Bach · Bild im Spiel: `fisch_krebs` · Kein Fisch, aber ein Bewoh
 2. Der Edelkrebs ist **selten und gefährdet**. In Niedersachsen gilt er als vom Aussterben bedroht. Nutzen darf ihn nur der **Fischereiberechtigte** unter strengen Regeln. ⚠ Beispiel Bayern: Mindestmaß 12 cm, Weibchen geschont vom 1. Oktober bis 31. Juli. In anderen Ländern ist er ganz geschont.
    - Frage: Darfst du beim Spaziergang einfach Edelkrebse aus dem Bach mitnehmen?
    - ✔ Nein, nur der Fischereiberechtigte darf ihn unter strengen Regeln nutzen. · ✘ Ja, Krebse gehören dem Finder. · ✘ Ja, wenn man nur drei nimmt.
-3. **Nie Krebse aussetzen** und nie von einem Gewässer in ein anderes bringen, auch keine aus dem Aquarium oder Gartenteich. Viele Krebse aus dem Handel stammen aus Amerika und tragen die **Krebspest**, die für den Edelkrebs tödlich ist.
+3. **Nie Krebse aussetzen** und nie von einem Gewässer in ein anderes bringen, auch keine aus dem Aquarium oder Gartenteich. Viele Krebse aus dem Handel stammen aus Amerika und tragen die **Krebspest**, die für den Edelkrebs tödlich ist. Auch **Wasser, Pflanzen** und Reste aus dem Köderfisch-Eimer bringst du nicht von einem Gewässer ins andere.
    - Frage: Was tust du mit einem Krebs aus dem Aquarium, den du nicht mehr willst?
    - ✔ auf keinen Fall in einen Bach oder See setzen · ✘ im nächsten Bach freilassen · ✘ zu den Edelkrebsen in den See setzen
 
@@ -18,7 +18,7 @@ Quellen: LfU Bayern, Merkblatt „Edelkrebs“; Landesamt für Umwelt Rheinland-
 1. Edelkrebse leben in **sauberen Bächen, Flüssen und Seen** mit vielen Verstecken: unter Steinen, zwischen Wurzeln und in **selbst gegrabenen Höhlen** im Ufer.
    - Frage: Wo versteckt sich der Edelkrebs?
    - ✔ unter Steinen, zwischen Wurzeln und in Höhlen im Ufer · ✘ in Baumkronen über dem Bach · ✘ frei auf dem Sand in der Sonne
-2. Der Edelkrebs ist **nachtaktiv**. Tagsüber bleibt er versteckt. Siehst du Krebse, die **am Tag umherlaufen, taumeln oder tot** im Wasser liegen, kann das die Krebspest sein. Dann den Fund der **Fischereifachberatung** oder dem Veterinäramt melden.
+2. Der Edelkrebs ist **nachtaktiv**. Tagsüber bleibt er versteckt. Siehst du Krebse, die **am Tag umherlaufen, taumeln oder tot** im Wasser liegen, kann das die Krebspest sein. Dann den Fund der **Fischereifachberatung** oder dem Veterinäramt melden. Sicher ist nur ein **Labortest an frischen Tieren**; die Sporen überleben im feuchten Schlamm bis zu **16 Tage**.
    - Frage: Was kann es bedeuten, wenn Krebse am hellen Tag taumelnd umherlaufen?
    - ✔ Sie könnten an der Krebspest erkrankt sein. · ✘ Sie sonnen sich nur gern. · ✘ Sie suchen einen Weg ins Meer.
 3. Die Paarung ist im **Herbst**. Das Weibchen trägt die Eier dann **unter dem Hinterleib** den ganzen Winter mit sich, bis im **Frühsommer** die Jungen schlüpfen. Darum sind die Weibchen so lange geschont.
@@ -57,14 +57,14 @@ Quellen: LfU Bayern, Merkblatt „Signalkrebs“ und Pressemitteilung 32/2025; H
 1. Wer von einem Gewässer zum nächsten geht, **reinigt** Stiefel, Wathose, Kescher und Boot und lässt alles **vollständig trocknen**, mindestens 24 bis 48 Stunden, oder **desinfiziert** es. Filzsohlen trocknen sehr schlecht und sind darum ungünstig. ⚠ Die genauen Empfehlungen sind je nach Land etwas verschieden.
    - Frage: Was tust du mit Stiefeln und Kescher, bevor du an ein anderes Gewässer gehst?
    - ✔ reinigen und vollständig trocknen lassen oder desinfizieren · ✘ nur kurz abschütteln · ✘ nass im Auto liegen lassen
-2. **Kein Wasser, keine Fische und keine Pflanzen** von einem Gewässer in ein anderes bringen. Auch Reste aus dem Köderfisch-Eimer gehören nicht in den nächsten Bach. Schon ein wenig Wasser kann die Krebspest übertragen.
-   - Frage: Warum schüttest du den Köderfisch-Eimer nicht in einen anderen Bach?
-   - ✔ Mit dem Wasser kann die Krebspest übertragen werden. · ✘ Weil das Wasser dort zu kalt ist. · ✘ Das ist kein Problem.
+2. Ein Edelkrebs wird **15 bis 20 Jahre** alt. Jeder große Krebs ist also ein alter Bewohner.
+   - Frage: Wie alt wird ein Edelkrebs?
+   - ✔ 15 bis 20 Jahre · ✘ nur drei Wochen · ✘ mehr als 300 Jahre
 3. Signalkrebs und Kamberkrebs stehen auf der **EU-Liste invasiver Arten**. Man darf sie **nicht aussetzen**, nicht halten und nicht lebend weitergeben. ⚠ Was mit einem gefangenen Signalkrebs geschehen soll, regeln Land und Erlaubnisschein. Oft soll er entnommen werden.
    - Frage: Was ist mit lebenden Signalkrebsen verboten?
    - ✔ sie auszusetzen oder lebend weiterzugeben · ✘ sie zu fotografieren · ✘ sie einer Fachstelle mit genauem Fundort zu melden
 
-Quellen: Landesamt für Landwirtschaft Sachsen, Flyer „Invasive Krebse“ (Trocknen über 48 h); KEA-BW, Merkblatt „Krebspest“ (24 h bei mindestens 25 °C); Kanton Thurgau, Merkblatt „Verhinderung der Krebspestverbreitung“ (Filzsohlen); EU-Verordnung 1143/2014 über invasive Arten; RP Gießen, Flyer „Invasive Krebse“.
+Quellen: Landesamt für Landwirtschaft Sachsen, Flyer „Invasive Krebse“ (Trocknen über 48 h); KEA-BW, Merkblatt „Krebspest“ (24 h bei mindestens 25 °C); Kanton Thurgau, Merkblatt „Verhinderung der Krebspestverbreitung“ (Filzsohlen); EU-Verordnung 1143/2014 über invasive Arten; RP Gießen, Flyer „Invasive Krebse“; Wikipedia „Edelkrebs“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. In den **1960er Jahren** setzte man in Europa gezielt **Signalkrebse** ein, weil sie „krebspestfest“ seien und den Edelkrebs ersetzen sollten. Das war ein **schwerer Irrtum**: Sie tragen die Krebspest weiter und haben viele der letzten Edelkrebs-Bestände vernichtet. Heute ist jeder Besatz mit Signalkrebsen verboten.
@@ -83,9 +83,9 @@ Quellen: LfU Bayern, Merkblatt „Signalkrebs“; Bundesamt für Lebensmittelsic
 1. **Krebssperren**, glatte Stufen, die Krebse nicht erklettern können, halten den **Signalkrebs** von den letzten Edelkrebsen weiter oben fern. Man muss abwägen, denn Fische brauchen eigentlich **durchgängige** Bäche.
    - Frage: Wozu dient eine Krebssperre im Bach?
    - ✔ Sie hält den Signalkrebs von den Edelkrebsen fern. · ✘ Sie sammelt die Edelkrebse für den Fang ein. · ✘ Sie staut Wasser, damit die Krebse wärmer leben.
-2. Zeichen für die **Krebspest**: Krebse laufen am Tag, kratzen sich oft, die **Scheren hängen schlaff**, manche liegen auf dem Rücken. Sofort die Fachstelle anrufen: Sicher ist nur ein **Labortest an ganz frischen Tieren**, möglichst höchstens 6 Stunden tot. Die Sporen überleben im Wasser oder feuchten Schlamm **bis zu 16 Tage**.
-   - Frage: Warum muss man bei Verdacht auf Krebspest schnell anrufen?
-   - ✔ Nur ganz frische Tiere lassen sich sicher im Labor prüfen. · ✘ Tote Krebse sind nach einer Stunde für Menschen giftig. · ✘ Die Krankheit heilt nur, wenn man noch am selben Tag füttert.
+2. Im ersten Jahr **häutet** er sich **7 bis 10 Mal**, später viel seltener. So wächst er.
+   - Frage: Wie oft häutet er sich im ersten Jahr?
+   - ✔ 7 bis 10 Mal · ✘ nie im ganzen Leben · ✘ über 500 Mal
 3. Eine **Wiederansiedlung** geht nur mit **Genehmigung**, mit **gesunden** Tieren und in Gewässern **ohne amerikanische Krebse**. Außerdem braucht es genug Wärme: Erreicht das Wasser im Sommer nicht **zwei bis drei Monate etwa 16 Grad**, vermehren sich die Edelkrebse schlecht.
    - Frage: Was braucht ein Gewässer, damit sich angesiedelte Edelkrebse vermehren?
    - ✔ keine amerikanischen Krebse und genug Sommerwärme · ✘ eiskaltes Wasser und viele große Raubfische · ✘ möglichst viele Signalkrebse als Gesellschaft

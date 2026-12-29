@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `lorchel` · Giftpilz: Jedes Wissen hier dien
 1. Die Frühjahrslorchel ist **giftig**. Ihr Gift heißt **Gyromitrin**. Im Körper entsteht daraus ein Stoff, der **Leber, Nieren und Nerven** schädigen kann. Sie kann tödlich sein.
    - Frage: Was kann das Gift der Frühjahrslorchel schädigen?
    - ✔ Leber, Nieren und Nerven · ✘ nur die Haut an den Händen · ✘ gar nichts, sie ist ein guter Speisepilz
-2. Ihr Hut sieht aus wie ein **Gehirn**: unregelmäßig, mit **gewundenen Lappen**, rötlich braun bis dunkelbraun, etwa 2 bis 10 cm breit. Der Stiel ist weißlich bis rötlich, runzelig und faltig.
+2. Ihr Hut sieht aus wie ein **Gehirn**: unregelmäßig, mit **gewundenen Lappen**, rötlich braun bis dunkelbraun, etwa 2 bis 10 cm breit. Der Stiel ist weißlich bis rötlich, runzelig und faltig. Merkspruch gegen die Speisemorchel mit ihren Waben: **„Wabe ja, Hirn nein.“**
    - Frage: Wie sieht der Hut der Frühjahrslorchel aus?
    - ✔ wie ein Gehirn mit gewundenen, braunen Lappen · ✘ wie eine helle Bienenwabe mit Gruben · ✘ wie ein glatter, roter Schirm mit weißen Punkten
 3. Man soll sie **weder sammeln noch kosten**. Wer im Frühling einen braunen, hirnartigen Pilz findet, lässt ihn stehen.
@@ -15,22 +15,22 @@ Kategorie: Pilze · Bild im Spiel: `lorchel` · Giftpilz: Jedes Wissen hier dien
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel, Stockmorchel“ (Merkmale, giftig); Tox Info Suisse, Merkblatt „Gyromitra-Syndrom“ (Gyromitrin, Monomethylhydrazin, Leber- und Nierenschaden, Nervensystem); DGfM-Fachausschuss Pilzverwertung und Toxikologie, „Liste der Giftpilze“ (Stand 01.05.2026); Wikipedia „Frühjahrs-Giftlorchel“ (hirnartig gewunden).
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Sie wächst von **März bis Mai**, oft **einige Wochen vor den Morcheln**. Wer im zeitigen Frühjahr „Morcheln“ findet, prüft besonders genau.
+1. Sie wächst von **März bis Mai**, oft **einige Wochen vor den Morcheln**. Wer im zeitigen Frühjahr „Morcheln“ findet, prüft besonders genau. Weil sie zur **Morchelzeit** wächst, ist sie für Morchelsammler die größte Gefahr: Jeden Frühjahrsfund einzeln anschauen.
    - Frage: Wann wächst die Frühjahrslorchel?
    - ✔ im März bis Mai, oft schon vor den Morcheln · ✘ nur im Oktober, wenn die ersten Nachtfröste kommen · ✘ nur im Hochsommer
 2. Typisch sind **sandige Kiefernwälder**, Kahlschläge, junge Schonungen und Stellen mit **Holzabfällen**. Seltener steht sie im Laubwald.
    - Frage: Wo wächst die Frühjahrslorchel besonders gern?
    - ✔ in sandigen Kiefernwäldern und auf Holzabfällen · ✘ nur auf nassen Wiesen im Gebirge · ✘ nur an alten Eichen in Parks
-3. Weil sie zur **Morchelzeit** wächst, ist sie für Morchelsammler die größte Gefahr. Jeder Frühjahrsfund wird einzeln angeschaut, nie im Ganzen in den Korb gerafft.
-   - Frage: Warum ist die Frühjahrslorchel gerade für Morchelsammler gefährlich?
-   - ✔ weil sie zur gleichen Jahreszeit wächst und ähnlich aussieht · ✘ weil sie nachts Morcheln frisst · ✘ weil sie nur in Morchelkörben wächst
+3. Sie wächst gern um **Baumstümpfe**, auf **Rindenhaufen**, Holzabfällen und unter **Reisig**. Solche Stellen gibt es auch am Gartenrand: Im Frühling dort hinschauen, wenn Kinder spielen.
+   - Frage: Wo solltest du im Frühling auf Lorcheln achten?
+   - ✔ bei Stümpfen, Rinde, Holzabfällen und Reisig · ✘ mitten in dichten Seerosenfeldern auf dem Teich · ✘ nur auf schneebedeckten Berggipfeln
 
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel“ (März bis Mai, Nadelwälder, bei Kiefern, Doppelgänger Morcheln); Wikipedia „Frühjahrs-Giftlorchel“ (einige Wochen vor den Morcheln, sandige Kiefernwälder, Kahlschläge, Schonungen, Holzabfall-Deponien).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Speisemorchel** hat einen Hut wie eine **Bienenwabe** mit Gruben und Rippen. Die Lorchel hat **gewundene Lappen wie ein Gehirn**. Merkspruch: **„Wabe ja, Hirn nein.“**
-   - Frage: Welcher Merkspruch schützt vor der Verwechslung von Morchel und Lorchel?
-   - ✔ Wabe ja, Hirn nein · ✘ Braun ja, Gelb nein · ✘ Groß ja, klein nein
+1. **Nase und Zunge warnen nicht**: Die Lorchel riecht angenehm pilzig und schmeckt auch so, obwohl sie roh sehr giftig ist. Verlass dich nur auf die Form.
+   - Frage: Verrät der Geruch, dass die Lorchel giftig ist?
+   - ✔ Nein, sie riecht angenehm pilzig. · ✘ Ja, sie stinkt so stark, dass niemand sie mitnehmen würde. · ✘ Ja, sie riecht immer nach Knoblauch.
 2. **Längs aufschneiden:** Bei der Morchel sind Hut und Stiel ein einziger, durchgehender Hohlraum. Die Lorchel hat einen **lappigen Hut** ohne diesen durchgehenden Hohlraum, ihr Stiel ist innen oft **gekammert**.
    - Frage: Was zeigt der Längsschnitt bei der Frühjahrslorchel?
    - ✔ lappigen Hut und gekammerten Stiel, keinen durchgehenden Hohlraum · ✘ einen einzigen glatten Hohlraum von oben bis unten · ✘ festes, weißes Fleisch wie beim Steinpilz
@@ -38,7 +38,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Frühjahrslorchel“ (März bis M
    - Frage: Was gilt für Zipfellorchel und Riesenlorchel?
    - ✔ nicht zum Essen sammeln · ✘ Sie sind die besten Speisepilze im Frühling. · ✘ Sie sind nur im Herbst giftig.
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (bienenwabenartig gegen hirnwindungsartig), „Zipfellorchel“ und „Riesenlorchel“ (nicht zu Speisezwecken sammeln, vom Verzehr dringend abgeraten); Wikipedia „Frühjahrs-Giftlorchel“ (Stiel später hohl und gekammert), „Speise-Morchel“ (Giftlorcheln ohne durchgängigen Hohlraum); DGfM „Liste der Giftpilze“ (Böhmische Verpel). Siehe auch `speisemorchel.md`.
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Speisemorchel“ (bienenwabenartig gegen hirnwindungsartig), „Zipfellorchel“ und „Riesenlorchel“ (nicht zu Speisezwecken sammeln, vom Verzehr dringend abgeraten); Wikipedia „Frühjahrs-Giftlorchel“ (Stiel später hohl und gekammert), „Speise-Morchel“ (Giftlorcheln ohne durchgängigen Hohlraum); DGfM „Liste der Giftpilze“ (Böhmische Verpel). Siehe auch `speisemorchel.md`; Wikipedia „Frühjahrs-Giftlorchel“ (Geruch, Geschmack).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Im Magen wird aus **Gyromitrin** der Stoff **Monomethylhydrazin**. Er diente auch als **Raketentreibstoff**, und Vergiftungen bei dieser Arbeit halfen, das Lorchelgift zu verstehen.

@@ -569,3 +569,23 @@ Freigabe wie Serie 433. Auftrag batch_6b336d26b1b0819080bcaf59a66413b7 (nicht no
 ## Serie 439 (29.12.2026): 2 Tierbilder neu (Eichhörnchen 3, Wildschwein 3)
 Von Heiko am 29.12. freigegeben, rund 0,8 US-Cent.
 Auftrag batch_6b337c481db08190be2b7a3eb288bf11 (nicht noch einmal bestellen).
+
+## Serie 446 (29.12.2026): 35 Insektenbilder zu den Stufen (Waldameise, Honigbiene, Hirschkäfer, Tagpfauenauge, Erdhummel)
+Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
+Auftrag batch_6b33820260c48190b04fba950b14c2a6 (nicht noch einmal bestellen).
+
+## Serie 447 (29.12.2026): 32 Bilder zu den neuen Erzählungen (gs_<k>_<Kapitel>)
+Von Heiko am 29.12. freigegeben, geschätzt rund 15 US-Cent.
+Auftrag batch_6b3383e69a7c81909166c193ced8a28e (nicht noch einmal bestellen). Abholen: python3 quellen/bilder_api.py ORDNER --holen <Auftrag>; danach Mitte auf 4:3 schneiden, als img/geschichten/<k>_<n>.webp (480x360).
+
+## Serie 448 (29.12.2026): 5 Naturkunde-Bilder neu (Reh 4, Eichhörnchen 6, Waldameise 6, Hirschkäfer 7, Tagpfauenauge 5)
+Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
+Auftrag batch_6b338642155c819090ea26624a403355 (nicht noch einmal bestellen).
+
+## Serie 449 (29.12.2026): 5 Ersatzbilder zu den Erzählungen (koehler_1, eis_1, sauerkraut_2, hildegard_2, hildegard_3)
+Von Heiko am 29.12. freigegeben, rund 2 US-Cent.
+Auftrag batch_6b33866c6b7c8190ba0e82f9ca6531e1 (nicht noch einmal bestellen).
+
+## Serie 450 (29.12.2026): 35 Vogelbilder zu den Stufen (Amsel, Kohlmeise, Buntspecht, Rotkehlchen, Kuckuck)
+Von Heiko am 29.12. freigegeben, rund 14 US-Cent.
+Auftrag batch_6b33874a674481908830c3f15a5f422b (nicht noch einmal bestellen).

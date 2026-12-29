@@ -28,17 +28,17 @@ Quellen: Utopia „Sieht aus wie eine Erdbeere: Was es mit Scheinerdbeeren auf s
 Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (Mitte 19. Jahrhundert, Blüte Mai bis September, Ausläufer bis 90 cm); naturadb.de „Duchesnea indica“; Goethe-Universität Frankfurt, Abschlussarbeit „Limitieren Samenproduktion, Samenkeimung und Fruchtausbreitung bei Duchesnea indica die Besiedlung neuer Standorte?“ (2018, Fruchtzeit bis zum ersten Frost).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der wichtigste Unterschied zur **Walderdbeere** ist die **Blüte**: Die Walderdbeere blüht **weiß**, die Scheinerdbeere **gelb**. Oft stehen Blüten und Früchte gleichzeitig an der Pflanze.
-   - Frage: Welche Blüte hat die echte Walderdbeere?
-   - ✔ eine weiße · ✘ eine gelbe · ✘ eine rote
-2. Die Früchte der Walderdbeere **hängen nach unten**, sind länglich, duften und schmecken süß. Die Scheinerdbeere trägt **runde Früchte, die nach oben zeigen**, umgeben von großen grünen Kelchblättern.
-   - Frage: Wohin zeigen die Früchte der Scheinerdbeere?
-   - ✔ nach oben · ✘ nach unten, wie bei der Walderdbeere · ✘ sie liegen im Wasser
+1. Vergleiche auch mit dem **Kriechenden Fingerkraut**: Es blüht gelb, hat aber **fünf** Blättchen wie Finger einer Hand, und es trägt **keine roten Früchte**.
+   - Frage: Wie viele Blättchen hat das Kriechende Fingerkraut?
+   - ✔ fünf, wie Finger einer Hand · ✘ immer nur ein großes rundes Blatt · ✘ mehr als zwanzig feine Fiederblättchen
+2. Zähl die Blüten am Stiel: Bei der Scheinerdbeere steht **jede Blüte einzeln** auf einem eigenen Stiel, bei der Walderdbeere sitzen **mehrere zusammen** an einem Stängel.
+   - Frage: Wie sitzen die Blüten der Scheinerdbeere?
+   - ✔ jede einzeln auf eigenem Stiel · ✘ viele zusammen in einem großen weißen Schirm · ✘ in einer langen Ähre wie beim Wegerich
 3. Auch das **Erdbeer-Fingerkraut** sieht der Walderdbeere ähnlich und blüht weiß, schon von **März bis Mai**. Seine Blütenblätter stehen **deutlich getrennt** voneinander. Es bildet **keine roten Früchte**. Wer sich im Frühling eine Stelle merkt, schaut im Sommer nach, ob dort wirklich Früchte wachsen.
    - Frage: Welche Pflanze blüht weiß wie die Walderdbeere, bildet aber keine roten Früchte?
    - ✔ das Erdbeer-Fingerkraut · ✘ die Brombeere · ✘ die Tollkirsche
 
-Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (Verwechslung mit Fragaria vesca, Unterscheidungsmerkmale); naturadb.de „Potentilla sterilis“ (weiß, März bis Mai); Wikipedia „Potentilla sterilis“ (getrennte Blütenblätter, keine sichtbare Frucht).
+Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (Verwechslung mit Fragaria vesca, Unterscheidungsmerkmale); naturadb.de „Potentilla sterilis“ (weiß, März bis Mai); Wikipedia „Potentilla sterilis“ (getrennte Blütenblätter, keine sichtbare Frucht); Wikipedia „Kriechendes Fingerkraut“; Wikipedia „Indische Scheinerdbeere“ / „Walderdbeere“ (Blütenstand).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Forscher fanden: Sie bildet **mehr Samen** als die Walderdbeere, und **über 90 von 100** keimen, sogar nach Frost von −18 °C. Vögel und kleine Säugetiere tragen die Samen fort.
@@ -54,9 +54,9 @@ Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt 
 Quellen: Universität Frankfurt, „Limitieren Samenproduktion, Samenkeimung und Fruchtausbreitung bei Duchesnea indica die Besiedlung neuer Standorte?“ (2018); naturadb.de „Duchesnea indica“ (potenziell invasiv, Beobachtungsliste); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“; NABU „Wenn sich Gartenflüchtlinge in Wald und Flur ausbreiten“; Land NRW „Illegales Abladen von Müll im Wald“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Sie ist **essbar, aber fade**, und größere Mengen wirken **abführend**. Zum Sammeln lohnt sie sich nicht. Wer Wildfrüchte will, sucht die **weiß blühende** Walderdbeere.
-   - Frage: Lohnt es sich, Scheinerdbeeren zu sammeln?
-   - ✔ Nein, sie schmecken fade · ✘ Ja, sie sind süßer als alle Beeren · ✘ Ja, für Vorrat in großen Mengen
+1. Weil sie ungiftig ist, kannst du die runden roten Früchte als **Schmuck** auf Desserts oder Salat legen. Geschmacklich bringen sie nichts.
+   - Frage: Wozu taugen Scheinerdbeeren in der Küche?
+   - ✔ höchstens als hübsche Dekoration · ✘ für kräftig süße Marmelade mit viel Aroma · ✘ als Ersatz für Mehl
 2. Im Garten reißt du **jeden bewurzelten Ausläufer mitsamt Wurzeln** aus und kontrollierst **mehrmals**, weil oft Reste bleiben. Außerhalb deines Gartens nur mit Erlaubnis des Besitzers.
    - Frage: Wie wirst du Scheinerdbeeren los?
    - ✔ mehrmals mit allen Wurzeln ausreißen · ✘ einmal oben abschneiden · ✘ im Herbst einfach abwarten
@@ -64,12 +64,12 @@ Quellen: Universität Frankfurt, „Limitieren Samenproduktion, Samenkeimung und
    - Frage: Was pflanzt du statt Scheinerdbeere?
    - ✔ die heimische Walderdbeere · ✘ noch mehr Scheinerdbeeren · ✘ Plastikrasen
 
-Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (nicht anpflanzen, ausreißen, wiederholen, Einverständnis); naturadb.de „Duchesnea indica“ (Ausläufer vollständig entfernen); Utopia „Scheinerdbeeren“ (essbar, fade, in Mengen abführend).
+Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (nicht anpflanzen, ausreißen, wiederholen, Einverständnis); naturadb.de „Duchesnea indica“ (Ausläufer vollständig entfernen); Utopia „Scheinerdbeeren“ (essbar, fade, in Mengen abführend); Wikipedia „Indische Scheinerdbeere“ (essbar, wenig Geschmack).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Viele glauben, die „Erdbeere“ mit **gelber Blüte** sei **giftig**. Das stimmt nicht, sie ist nur fade. Die nützliche Regel heißt: **Gelbe Blüte, keine echte Erdbeere.**
-   - Frage: Ist die „Erdbeere“ mit gelber Blüte giftig?
-   - ✔ Nein, sie ist nur keine echte Erdbeere · ✘ Ja, sie ist tödlich · ✘ Ja, aber nur abends
+1. In **Asien**, ihrer Heimat, gilt sie als **Heilpflanze**. Was dort gemacht wird, ist bei uns nicht geprüft; mehr dazu gehört in die Heilkunde.
+   - Frage: Als was gilt die Scheinerdbeere in Asien?
+   - ✔ als Heilpflanze · ✘ als heiliger Baum, den niemand anfassen darf · ✘ als wichtigstes Getreide
 2. **„Was rot ist, kann man essen“** ist ein gefährlicher Irrtum. Auch Pfaffenhütchen und **Bittersüßer Nachtschatten** sind rot und giftig. Nur essen, was man **sicher bestimmt** hat.
    - Frage: Stimmt „Was rot ist, kann man essen“?
    - ✔ Nein, viele giftige Früchte sind rot · ✘ Ja, rote Früchte sind bei uns niemals giftig · ✘ Ja, wenn sie glänzen
@@ -77,19 +77,19 @@ Quellen: Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ 
    - Frage: Ist Probieren eine gute Art zu bestimmen?
    - ✔ Nein, bei Giftpflanzen kann ein Bissen schaden · ✘ Ja, der Geschmack verrät alles · ✘ Ja, wenn man Wasser nachtrinkt
 
-Quellen: Utopia „Scheinerdbeeren“; familie.de „Diese Beeren sehen aus wie Erdbeeren, sind aber keine“; BfR „Giftpflanzen: Wie kann man sich schützen?“; DocCheck Flexikon „Bittersüßer Nachtschatten“.
+Quellen: Utopia „Scheinerdbeeren“; familie.de „Diese Beeren sehen aus wie Erdbeeren, sind aber keine“; BfR „Giftpflanzen: Wie kann man sich schützen?“; DocCheck Flexikon „Bittersüßer Nachtschatten“; news.cgtn.com „Mock strawberry: a useful medicinal herb“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute schauen auch **unter die Blüte**: Die Scheinerdbeere hat einen auffälligen Kranz **großer, deutlich gezähnter Außenkelchblätter** (eine zweite Reihe grüner Blättchen). Bei der Walderdbeere sind diese klein und unauffällig.
    - Frage: Welches Merkmal unter Blüte und Frucht verrät die Scheinerdbeere?
    - ✔ große, gezähnte Außenkelchblätter · ✘ ein schwarzer Stern aus Haaren · ✘ ein dicker Stachelkranz
-2. Sie kam **Mitte des 19. Jahrhunderts** als Zierpflanze nach Mitteleuropa und ist in Österreich seit **1918** verwildert. Ein Gartenflüchtling kann also **Jahrzehnte** unauffällig bleiben, bevor er sich breitmacht.
-   - Frage: Was zeigt die Geschichte der Scheinerdbeere in Österreich?
-   - ✔ Ein Gartenflüchtling kann lange unauffällig bleiben. · ✘ Sie ist wieder verschwunden. · ✘ Eine Pflanze aus dem Garten kann sich draußen niemals auf Dauer halten.
+2. Wenn du eine **neue Stelle** in der Natur findest, kannst du sie auf **naturgucker.de** melden. So sehen Fachleute, wo sie sich ausbreitet.
+   - Frage: Was hilft, die Ausbreitung zu beobachten?
+   - ✔ neue Fundorte melden · ✘ alle Früchte im Wald verstreuen · ✘ die Pflanze als Geschenk weitergeben
 3. Wer Ableger **verschenkt**, verbreitet sie weiter. Besser gibst du eine heimische Pflanze mit und erklärst die Unterschiede: **Blütenfarbe, Fruchtstellung und Außenkelch**. Mehrere Merkmale sind sicherer als eins.
    - Frage: Ein Nachbar möchte Ableger. Was ist klug?
    - ✔ lieber eine heimische Pflanze wie die Walderdbeere geben · ✘ möglichst viele Ableger schenken · ✘ sie heimlich im Wald auspflanzen
 
-Quellen: naturadb.de „Duchesnea indica“ (gezähnte Außenkelchblätter, Blüte, Winterhärte); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (seit Mitte des 19. Jahrhunderts als Zierpflanze, in Österreich seit 1918 verwildert); Universität Frankfurt (2018).
+Quellen: naturadb.de „Duchesnea indica“ (gezähnte Außenkelchblätter, Blüte, Winterhärte); Österreichische Bundesforste, Merkblatt „Indische Scheinerdbeere“ (seit Mitte des 19. Jahrhunderts als Zierpflanze, in Österreich seit 1918 verwildert); Universität Frankfurt (2018); naturgucker.de (Meldeportal).
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

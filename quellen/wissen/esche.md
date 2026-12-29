@@ -8,7 +8,7 @@ Kategorie: Bäume · Bild im Spiel: `b_esche` · Viele Eschen sind krank: Vorsic
 2. Die Blätter sind **gefiedert**: An einem langen Stiel sitzen meist **9 bis 15 Blättchen**. Die Blätter stehen sich am Zweig **paarweise gegenüber**. Im Herbst fallen sie oft **noch grün** ab.
    - Frage: Wie sieht ein Eschenblatt aus?
    - ✔ gefiedert mit 9 bis 15 Blättchen · ✘ gelappt wie eine Hand · ✘ rund mit gesägtem Rand
-3. Viele Eschen sind am **Eschentriebsterben** erkrankt. Dann sterben **Äste** ab und **brechen** herunter. Ist der **Stammfuß** faul, kann sogar der **ganze Baum umkippen**. Darum bei Wind nicht unter kranken Eschen aufhalten. Der Waldbesuch geschieht **auf eigene Gefahr**.
+3. Viele Eschen sind am **Eschentriebsterben** erkrankt. Dann sterben **Äste** ab und **brechen** herunter. Ist der **Stammfuß** faul, kann sogar der **ganze Baum umkippen**. Darum bei Wind nicht unter kranken Eschen aufhalten. Der Waldbesuch geschieht **auf eigene Gefahr**. Kranke Eschen zu fällen ist gefährlich: Brennholzmacher lassen sich vorher **einweisen**.
    - Frage: Warum ist Vorsicht unter kranken Eschen nötig?
    - ✔ Tote Äste brechen ab, und kranke Bäume können umkippen. · ✘ Ihre Blätter sind giftig beim Anfassen. · ✘ Kranke Eschen locken Wespen an.
 
@@ -47,7 +47,7 @@ Quellen: Wikipedia „Gemeine Esche“ (gegenständig, Knospen schwarz), „Voge
 2. Geschwächte Eschen befällt oft der **Hallimasch** am **Stammfuß**. Er zersetzt das Holz an Stock und Wurzeln. Dann kann der Baum **umkippen**, auch wenn die Krone noch grün aussieht. Dunkle, eingesunkene Stellen unten am Stamm sind ein Warnzeichen.
    - Frage: Wo prüfst du, ob eine kranke Esche umzukippen droht?
    - ✔ unten am Stammfuß · ✘ nur oben in der Krone · ✘ an der Farbe der Früchte
-3. Manche Eschen bleiben **fast gesund**. Ihre Widerstandskraft ist vermutlich teilweise **vererbbar**. Darum lässt man solche Bäume stehen und **sich aussäen**: Aus ihrem Nachwuchs können die Eschen der Zukunft werden.
+3. Manche Eschen bleiben **fast gesund**. Ihre Widerstandskraft ist vermutlich teilweise **vererbbar**. Darum lässt man solche Bäume stehen und **sich aussäen**: Aus ihrem Nachwuchs können die Eschen der Zukunft werden. Eine gesund aussehende Esche unter kranken **nicht fällen**, sondern dem **Forstamt** melden.
    - Frage: Warum sind fast gesunde Eschen so wichtig?
    - ✔ Sie können die Widerstandskraft vererben · ✘ Sie töten den Pilz im Boden ringsum ab · ✘ Sie sind für andere Bäume ansteckend
 
@@ -70,9 +70,9 @@ Quellen: LWF Wissen 34, „Das Holz der Esche: Eigenschaften und Verwendung“ (
 1. Früher wurden Eschen **geschneitelt**: Man schnitt im Sommer belaubte Zweige, trocknete sie und gab das **Laubheu** im Winter dem Vieh. ⚠ Wer das heute versucht, braucht eigene Bäume oder die Erlaubnis des Besitzers. Kranke Eschen eignen sich dafür nicht.
    - Frage: Wofür nutzte man Eschenlaub früher?
    - ✔ als Winterfutter für das Vieh · ✘ als Ersatz für Tabak in der Pfeife · ✘ als dichte Deckung für das Dach
-2. Alte Gärtnerregel: **„Kranke Äste abschneiden, dann wird der Baum gesund.“** Prüfen: Beim Eschentriebsterben **hilft das nicht**. Die Esche wird **jedes Jahr neu** über die Blätter angesteckt.
-   - Frage: Hilft es, beim Eschentriebsterben kranke Äste abzuschneiden?
-   - ✔ Nein, sie wird jedes Jahr neu angesteckt · ✘ Ja, dann bleibt der Baum für immer gesund · ✘ Ja, wenn man im Sommer alle Blätter entfernt
+2. Die Esche wirft ihre Blätter meist **noch grün** ab. Das ist also keine Krankheit.
+   - Frage: Wie fallen Eschenblätter meist ab?
+   - ✔ noch grün · ✘ zuerst tiefschwarz · ✘ erst, wenn sie silbern glänzen
 3. Eschenholz lässt sich **gedämpft** gut **biegen**, ähnlich wie Buche, am besten das breitringige. So entstehen Bögen und Krümmungen aus **einem Stück**. Der dunkle **Braunkern** mancher alter Stämme sieht anders aus, ist aber **genauso fest**.
    - Frage: Ein Eschenbrett ist innen braun gestreift. Ist es schwächer?
    - ✔ Nein, die Festigkeit ist dieselbe · ✘ Ja, es ist durch und durch morsch · ✘ Ja, es taugt nur noch zum Verbrennen
@@ -80,16 +80,16 @@ Quellen: LWF Wissen 34, „Das Holz der Esche: Eigenschaften und Verwendung“ (
 Quellen: Wikipedia „Gemeine Esche“ und „Schneiteln“; LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (Rückschnitt sinnlos, jährliche Neuinfektion); LWF Wissen 34 „Das Holz der Esche“ (Biegen nach dem Dämpfen, Braunkern ohne Einfluss auf die Festigkeit).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Eine Esche, die **gesund** aussieht, während ringsum alle krank sind, ist wertvoll. Forstleute sagen: **nicht fällen**, sie könnte widerstandsfähig sein. Wer eine solche Esche besitzt, kann das dem **Forstamt** melden.
-   - Frage: Was gilt für eine gesunde Esche zwischen vielen kranken?
-   - ✔ stehen lassen und dem Forstamt melden · ✘ zuerst fällen, bevor sie auch krank wird · ✘ alle ihre Äste vorsorglich kürzen
-2. Kranke Eschen zu fällen ist **gefährlich**: Tote Äste fallen schon bei Erschütterung herunter, und ein fauler Stammfuß bricht unerwartet. Wer Brennholz selbst macht, lässt sich vorher einweisen. Im Zweifel fällen **geschulte Profis** mit Seilwinde.
-   - Frage: Warum ist das Fällen kranker Eschen besonders riskant?
-   - ✔ Äste und Stammfuß können plötzlich brechen · ✘ Ihr Holzstaub entzündet sich an der Säge · ✘ Der Pilz springt auf den Menschen über
+1. Eine Esche kann etwa **250 bis 300 Jahre** alt werden. Solche alten Bäume sind als Saatgutspender besonders wertvoll.
+   - Frage: Wie alt kann eine Esche werden?
+   - ✔ 250 bis 300 Jahre · ✘ nur drei Jahre · ✘ zehntausend Jahre
+2. Die Esche zählt zu den höchsten Laubbäumen bei uns: **über 40 Meter**.
+   - Frage: Wie hoch kann eine Esche werden?
+   - ✔ über 40 Meter · ✘ kaum 2 Meter · ✘ höher als 500 Meter
 3. Aus dem Osten breitet sich zusätzlich der **Asiatische Eschenprachtkäfer** in Europa aus. ⚠ Wer an Eschen ungewöhnliche Fraßgänge unter der Rinde oder einen unbekannten grün schimmernden Käfer sieht, meldet das dem **Pflanzenschutzdienst** oder Forstamt.
    - Frage: Was tust du bei Verdacht auf einen fremden Eschen-Schädling?
    - ✔ dem Pflanzenschutzdienst melden · ✘ das Holz schnell weit wegfahren · ✘ bis zum nächsten Jahr abwarten
 
-Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (gesunde Eschen nicht entnehmen, Arbeitsgefahren, seilwindenunterstützte Verfahren); waldwissen.net „Sicherheitsrisiko durch Stammfußnekrosen an Eschen“; Wikipedia „Asiatischer Eschenprachtkäfer“.
+Quellen: LWF Bayern, Merkblatt 28 „Eschentriebsterben“ (gesunde Eschen nicht entnehmen, Arbeitsgefahren, seilwindenunterstützte Verfahren); waldwissen.net „Sicherheitsrisiko durch Stammfußnekrosen an Eschen“; Wikipedia „Asiatischer Eschenprachtkäfer“; Wikipedia „Gemeine Esche“.
 
 (Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

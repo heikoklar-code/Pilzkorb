@@ -8,7 +8,7 @@ Kategorie: Bäume · Bild im Spiel: `b_ahorn`
 2. Die Früchte sind **Doppelflügel**, die Kinder als „Nasen“ kennen. Beim Fallen **drehen sie sich wie ein Propeller** und fliegen so weit vom Baum weg.
    - Frage: Wie fliegen die Früchte des Ahorns?
    - ✔ Sie drehen sich wie ein Propeller. · ✘ Sie schweben an weißen Haaren. · ✘ Sie fliegen gar nicht, sie rollen.
-3. **Samen, Keimlinge und Blätter** des Bergahorns enthalten ein Gift (**Hypoglycin A**). Bei **Pferden** löst es eine oft **tödliche Muskelkrankheit** aus (die **atypische Weidemyopathie**). Gefährlich ist vor allem der **Herbst**, wenn viele Samen auf der Weide liegen, und das Frühjahr mit den Keimlingen.
+3. **Samen, Keimlinge und Blätter** des Bergahorns enthalten ein Gift (**Hypoglycin A**). Bei **Pferden** löst es eine oft **tödliche Muskelkrankheit** aus (die **atypische Weidemyopathie**). Gefährlich ist vor allem der **Herbst**, wenn viele Samen auf der Weide liegen, und das Frühjahr mit den Keimlingen. Im **Spitzahorn** und **Feldahorn** fand man es nicht, wohl aber im **Eschen-Ahorn**. Bei nasskaltem Wetter und Frost heißt es zufüttern und bei Verdacht sofort den **Tierarzt** holen.
    - Frage: Für welche Tiere sind Bergahornsamen besonders gefährlich?
    - ✔ für Pferde · ✘ für Eichhörnchen · ✘ für Regenwürmer
 
@@ -34,11 +34,11 @@ Quellen: LWF Wissen 62 „Bergahorn: Mischwald-Baumart“ (kühl-feuchte Berggeb
 2. Auch die **Flügelfrüchte** verraten die Art: Beim Bergahorn stehen die Flügel **spitzwinklig** zueinander, beim Spitzahorn **stumpfwinklig** und beim **Feldahorn** fast **waagerecht**.
    - Frage: Wie stehen die Flügel beim Feldahorn?
    - ✔ fast waagerecht zueinander · ✘ eng nebeneinander wie eine Pinzette · ✘ es gibt keine Flügel
-3. Die Unterscheidung ist für **Pferdehalter** wichtig: Gefährliches Hypoglycin A steckt im **Bergahorn** und im **Eschen-Ahorn**. Im **Spitzahorn** und **Feldahorn** fand man es dagegen nicht.
-   - Frage: Welcher andere Ahorn enthält das Pferdegift ebenfalls?
-   - ✔ der Eschen-Ahorn · ✘ der Feldahorn · ✘ der Spitzahorn mit den spitzen Blattlappen
+3. Ein Bergahorn wird groß: meist **bis 30, selten 35 Meter** hoch.
+   - Frage: Wie hoch wird ein Bergahorn meist?
+   - ✔ bis etwa 30 Meter · ✘ höchstens 2 Meter · ✘ über 100 Meter
    
-Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A).
+Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A); Wikipedia „Berg-Ahorn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Seit 2018 bricht an Ahornen häufiger die **Rußrindenkrankheit** aus. Der Pilz **Cryptostroma corticale** kann lange unbemerkt im Holz eines gesund wirkenden Baums stecken. Erst **Hitze und Trockenheit** lassen ihn losschlagen.
@@ -83,13 +83,13 @@ Quellen: LWF Wissen 62 „Der Bergahorn in Volksglauben und Geschichte“ (Saft,
 1. Ob ein Bergahorn **viel oder wenig Gift** in den Samen hat, sieht man ihm **nicht** an. Der Gehalt schwankt stark zwischen Bäumen und von Jahr zu Jahr. Auch Teerflecken oder Baumalter verraten nichts. Für Pferdehalter gilt darum **jeder Bergahorn** als Risiko.
    - Frage: Kann man ungefährliche Bergahorne für Pferdeweiden am Aussehen erkennen?
    - ✔ Nein, der Giftgehalt lässt sich nur im Labor messen. · ✘ Ja, Bäume mit Teerflecken sind sicher harmlos. · ✘ Ja, alte Bäume bilden gar kein Gift mehr.
-2. Die **Weidekrankheit** der Pferde endet oft tödlich, in schweren Ausbrüchen bei bis zu **80 %**. Besonders aufpassen heißt es bei **nasskaltem Wetter und Frost** im Herbst und Frühjahr. Dann **zufüttern**, die Weidezeit begrenzen und bei Verdacht sofort den Tierarzt holen.
-   - Frage: Wann ist besondere Vorsicht vor der Weidekrankheit nötig?
-   - ✔ bei kaltem Wetter und Frost im Herbst und Frühjahr · ✘ nur an den ganz heißen, trockenen Tagen mitten im Hochsommer · ✘ nur bei trockenem Schnee im tiefen Januar
+2. Aus Bergahorn baut man **Geigenböden und -zargen**: Sein Holz ist elastisch, fein und schön gezeichnet.
+   - Frage: Wofür nutzt man Bergahorn im Geigenbau?
+   - ✔ für Boden und Zargen der Geige · ✘ für die Saiten der Geige · ✘ für das Rosshaar am Bogen
 3. Bergahorne können rund **500 Jahre** alt werden. Auf ihrer Rinde wachsen viele **Flechten und Moose**, auf alter, rissiger Rinde andere als auf junger. Wer alte Ahorne **stehen lässt**, bewahrt damit auch diese Mitbewohner.
    - Frage: Warum sind alte Bergahorne für Flechten und Moose wichtig?
    - ✔ Ihre rissige Rinde bietet anderen Arten Platz als junge Rinde. · ✘ Ihre Rinde ist so glatt, dass nichts darauf wächst. · ✘ Sie geben Flechten nachts eigenes Licht zum Wachsen.
 
-Quellen: Studie zu Hypoglycin A in Bergahorn (PMC12508288, Schwankung zwischen Bäumen und Jahren, kein Zusammenhang mit Teerflecken oder Alter); Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Sterblichkeit bis 80 %, Kälte, Zufüttern, Weidezeit); LWF Wissen 62 „Bergahorn“ (Alter rund 500 Jahre, Trägerbaum für Flechten); waldwissen.net „Im und am Bergahorn“ (Rinde und Flechten).
+Quellen: Studie zu Hypoglycin A in Bergahorn (PMC12508288, Schwankung zwischen Bäumen und Jahren, kein Zusammenhang mit Teerflecken oder Alter); Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“ (Sterblichkeit bis 80 %, Kälte, Zufüttern, Weidezeit); LWF Wissen 62 „Bergahorn“ (Alter rund 500 Jahre, Trägerbaum für Flechten); waldwissen.net „Im und am Bergahorn“ (Rinde und Flechten); Wikipedia „Berg-Ahorn“.
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

@@ -2,7 +2,7 @@
 Kategorie: Kräuter · Bild im Spiel: `taubn`
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Weiße Taubnessel sieht der Brennnessel ähnlich, hat aber **keine Brennhaare**. Darum heißt sie „taub“: Sie **brennt nicht**.
+1. Die Weiße Taubnessel sieht der Brennnessel ähnlich, hat aber **keine Brennhaare**. Darum heißt sie „taub“: Sie **brennt nicht**. Ohne Blüten hilft der **Fingertest**: Die Brennnessel hat glasige **Brennhaare**, die Taubnessel nur weiche. Streiche vorsichtig mit dem **Handrücken** über die Blattunterseite oder trag Handschuhe.
    - Frage: Warum heißt die Taubnessel „taub“?
    - ✔ weil sie nicht brennt · ✘ weil sie nichts hört · ✘ weil sie keine Blüten hat
 2. Ihre Blätter sind **herzförmig, spitz und gezähnt** und sitzen **paarweise gegenüber** an einem **vierkantigen** Stängel. Die großen **weißen Lippenblüten** stehen in Kränzen rund um den Stängel.
@@ -28,9 +28,9 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Jutta Kotzi); gartenjournal.
 Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Hecken, Waldränder, Zäune, Stickstoff- und Frischezeiger); PTA heute „Weiße Taubnessel bei Weißfluss und Atemwegskatarrhen“ (Blüte April bis Oktober); naturadb.de „Lamium album“; Universität Bayreuth, Artenkenntnis „Lamium album“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Ohne Blüten hilft der **Fingertest**: Die Brennnessel hat glasige **Brennhaare**, die Taubnessel nur weiche Haare. Vorsichtig mit dem **Handrücken** über die Blattunterseite streichen oder Handschuhe tragen.
-   - Frage: Wie prüfst du ohne Blüten, ob es eine Taubnessel ist?
-   - ✔ vorsichtig auf Brennhaare prüfen, am besten mit Handschuh · ✘ an der Wurzel riechen · ✘ ein Blatt kauen und warten, ob es brennt
+1. Es gibt auch die **Gefleckte Taubnessel**: Sie blüht **rosa bis purpur**, und ihre Blätter haben oft einen **hellen Streifen**. Sie brennt ebenfalls nicht.
+   - Frage: Wie erkennst du die Gefleckte Taubnessel?
+   - ✔ rosa Blüten und oft ein heller Streifen im Blatt · ✘ weiße Blüten und glasige Brennhaare überall · ✘ gelbe Blüten in einer großen flachen Dolde
 2. Es gibt Verwandte: Die **Purpurrote Taubnessel** blüht rosa bis lila und ist kleiner, die **Goldnessel** blüht gelb. Beide brennen nicht. Purpurrote Taubnessel ist ebenfalls essbar.
    - Frage: Welche Farbe haben die Blüten der Goldnessel?
    - ✔ gelb · ✘ weiß · ✘ blau
@@ -38,20 +38,20 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ (Hecken, Waldränder, Zäune,
    - Frage: Zu welcher Pflanzenfamilie gehört die Taubnessel?
    - ✔ zu den Lippenblütlern, wie Minze und Salbei · ✘ zu den Brennnesselgewächsen · ✘ zu den Gräsern
 
-Quellen: gartenjournal.net „Taubnessel und Brennnessel“; NABU „Die Purpurrote Taubnessel im Porträt“; Spektrum Lexikon der Biologie „Taubnessel“ (Goldnessel); KIT Karlsruhe, Skript „Lamiaceae“ (vierkantiger Stängel, Familie).
+Quellen: gartenjournal.net „Taubnessel und Brennnessel“; NABU „Die Purpurrote Taubnessel im Porträt“; Spektrum Lexikon der Biologie „Taubnessel“ (Goldnessel); KIT Karlsruhe, Skript „Lamiaceae“ (vierkantiger Stängel, Familie); BayCEER/uibk Steckbrief Lamium maculatum.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der süße **Nektar** sitzt tief in der langen Blütenröhre. **Hummeln** mit ihrem langen Rüssel kommen gut heran.
    - Frage: Welche Insekten kommen gut an den Nektar der Weißen Taubnessel?
    - ✔ Hummeln mit langem Rüssel · ✘ nur Stubenfliegen · ✘ nur Blattläuse
-2. Weil sie so **lange** blüht, von April bis in den Herbst, finden Hummeln viele Monate lang Nahrung bei ihr.
-   - Frage: Warum ist die lange Blütezeit der Taubnessel für Hummeln wichtig?
-   - ✔ Sie finden viele Monate lang Nahrung. · ✘ Hummeln schlafen den ganzen Winter in den Blüten. · ✘ Sie ist egal, Hummeln brauchen keine Blüten.
+2. Ihre Blüte ist zweilippig: Die **Oberlippe** wölbt sich wie ein **Dach** über die Staubblätter und schützt den Blütenstaub vor Regen, die **Unterlippe** dient Hummeln als **Landeplatz**.
+   - Frage: Wozu dient die gewölbte Oberlippe der Taubnesselblüte?
+   - ✔ sie schützt den Blütenstaub vor Regen · ✘ sie fängt Insekten und hält sie über Nacht gefangen · ✘ sie sammelt Regenwasser als Vogeltränke
 3. An ihren kleinen Früchtchen hängt ein **ölhaltiges Anhängsel**. **Ameisen** tragen sie deswegen fort und verbreiten so die Pflanze.
    - Frage: Wer verbreitet die Früchtchen der Taubnessel?
    - ✔ Ameisen · ✘ Fische · ✘ nur der Wind mit Flughaaren
 
-Quellen: LfL Bayern „Wildkräuter: Taubnessel“; Wikipedia „Weiße Taubnessel“ (Hummeln, Ameisenausbreitung mit Elaiosom).
+Quellen: LfL Bayern „Wildkräuter: Taubnessel“; Wikipedia „Weiße Taubnessel“ (Hummeln, Ameisenausbreitung mit Elaiosom); Wikipedia „Weiße Taubnessel“ (Blütenbau), Botanik der Lippenblüte.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. **Junge Triebe und Blätter** isst man roh im Salat oder gedünstet **wie Spinat**, in Suppe und Auflauf. Anders als die Brennnessel muss man sie nicht erst blanchieren.

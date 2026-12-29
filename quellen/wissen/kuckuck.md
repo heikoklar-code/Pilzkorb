@@ -34,7 +34,7 @@ Quellen: NABU „Kuckuck“ (tropisches Afrika); Tagesspiegel „Die gefährlich
 2. In Europa sind **über 100 Vogelarten** als Wirte bekannt, etwa **Teichrohrsänger, Bachstelze, Hausrotschwanz, Rotkehlchen** und sogar der winzige **Zaunkönig**.
    - Frage: Welcher Vogel ist ein häufiger Wirt des Kuckucks?
    - ✔ der Teichrohrsänger · ✘ der Storch · ✘ der Adler
-3. Das Weibchen legt in jedes Nest **nur ein Ei**, in wenigen **Sekunden**. Die Farbe des Kuckuckseis ist oft den Eiern des Wirts **angepasst**.
+3. Das Weibchen legt in jedes Nest **nur ein Ei**, in wenigen **Sekunden**. Die Farbe des Kuckuckseis ist oft den Eiern des Wirts **angepasst**. Jedes Weibchen legt seine Eier meist in Nester **einer bestimmten Vogelart**.
    - Frage: Wie viele Eier legt ein Kuckuck in ein fremdes Nest?
    - ✔ nur eines · ✘ zehn · ✘ alle auf einmal
    
@@ -67,17 +67,17 @@ Quellen: Naturschutzbund NABU „Vogel des Jahres 2008: Kuckuck“ (Rausschmiss,
 Quellen: Umweltbundesamt „Eichenprozessionsspinner“; Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Hausrotschwanz, Rotkehlchen, frühere Brut); NABU „Kuckuck: Artenschutz“; quellen/wissen/eiche.md.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Der Kuckuck ruft den Frühling ein“ stimmt nur **halb**: Er kommt meist erst in der **zweiten Aprilhälfte**, wenn der Frühling längst da ist. Schon **Anfang August** ist er wieder weg, viele Alte sogar im Juli.
-   - Frage: Wann kommt der Kuckuck meist bei uns an?
-   - ✔ erst in der zweiten Aprilhälfte · ✘ schon Ende Februar mit den ersten Staren · ✘ mitten im Juni, wenn alles verblüht ist
-2. „Der Kuckuck legt sein Ei in **irgendein** Nest“ ist ein **Irrtum**. Jedes Weibchen legt Eier in **einer bestimmten Färbung**, passend zu bestimmten Wirten, und die Töchter **erben die Grundfarbe von der Mutter**.
-   - Frage: Von wem erbt ein Kuckuckskind die Grundfarbe seiner späteren Eier?
-   - ✔ von der Mutter · ✘ vom Vater allein · ✘ von den Pflegeeltern
+1. Ein Weibchen legt im Durchschnitt **9 Eier**, höchstens bis 25, und zwar **einzeln** in fremde Nester.
+   - Frage: Wie viele Eier legt ein Weibchen im Schnitt?
+   - ✔ etwa neun · ✘ genau eins im ganzen Leben · ✘ über fünfhundert
+2. In Deutschland brüten nur noch etwa **42.000 bis 69.000** Paare. Höre genau hin und merk dir, wo du ihn noch rufen hörst.
+   - Frage: Wie viele Paare brüten etwa noch bei uns?
+   - ✔ 42.000 bis 69.000 · ✘ über zwanzig Millionen · ✘ kein einziges mehr
 3. Am Ohr erkennst du mehr als „Ku-kuck“: Ruft das Männchen **lauter und schneller**, ist oft ein **Weibchen in der Nähe**. Bei der Verfolgung hörst du auch ein **heiseres „hach hachhach“**.
    - Frage: Der Kuckuck ruft plötzlich schneller und heiser. Was ist wohl los?
    - ✔ Ein Weibchen ist in der Nähe. · ✘ Er kündigt Regen für morgen an. · ✘ Er ist verletzt und ruft um Hilfe.
 
-Quellen: Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Ankunft, Abzug) und Vogelporträt „Kuckuck“ (Rufe); Ludwig-Maximilians-Universität München, Pressemitteilung „Kuckuck: Mütterliche Gene sorgen für verschiedenfarbige Eier“ (Studie in Science 2025).
+Quellen: Naturschutzbund NABU „Langstreckenzieher kämpft mit Folgen der Klimakrise“ (Ankunft, Abzug) und Vogelporträt „Kuckuck“ (Rufe); Ludwig-Maximilians-Universität München, Pressemitteilung „Kuckuck: Mütterliche Gene sorgen für verschiedenfarbige Eier“ (Studie in Science 2025); Wikipedia „Kuckuck“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Weibliche Kuckucke gibt es in **zwei Farben**: **grau** wie ein Sperber oder **rostbraun**. Beides ahmt wohl Greifvögel nach. ⚠ Forscher vermuten: Die **seltenere** Farbe wird von den Wirten schlechter erkannt.

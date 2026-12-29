@@ -73,11 +73,11 @@ Quellen: BfR „Selbst hergestellte Kräuteröle bergen gesundheitliche Risiken�
 2. Die geschlossenen **Blütenknospen** kann man wie Kapern in Essig mit Salz einlegen. So hat man Bärlauch-Geschmack bis in den Winter. Im Kühlschrank lagern.
    - Frage: Wie kann man Bärlauch-Knospen haltbar machen?
    - ✔ wie Kapern in Essig mit Salz einlegen · ✘ in der Sonne trocknen, bis sie zerfallen · ✘ gar nicht, Knospen sind giftig
-3. „Mitten im großen Bärlauch-Teppich ist alles Bärlauch“ ist ein **gefährlicher Irrtum**. Maiglöckchen wachsen oft mitten zwischen dem Bärlauch. Darum jedes Blatt einzeln ansehen und nicht mit der Hand büschelweise ausreißen.
-   - Frage: Kann mitten in einem Bärlauch-Teppich ein Maiglöckchen wachsen?
-   - ✔ Ja, darum jedes Blatt einzeln ansehen. · ✘ Nein, Bärlauch verdrängt alles andere. · ✘ Nur am Rand des Teppichs.
+3. Eine alte Art, Bärlauch aufzuheben, ist die **Milchsäuregärung** mit Salz, wie beim Sauerkraut oder Kimchi. So hält er **viele Monate**.
+   - Frage: Wie kann man Bärlauch wie Sauerkraut haltbar machen?
+   - ✔ mit Salz milchsauer vergären · ✘ ihn in einer offenen Schale auf die Fensterbank stellen · ✘ ihn trocken in eine feuchte Plastiktüte knoten
 
-Quellen: NABU „Bärlauch“; Ökotest „Bärlauch ernten“; Bergwelten „Bärlauchknospen als falsche Kapern“; BfR.
+Quellen: NABU „Bärlauch“; Ökotest „Bärlauch ernten“; Bergwelten „Bärlauchknospen als falsche Kapern“; BfR; Wikipedia „Bärlauch“ (Milchsäuregärung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bärlauch vermehrt sich vor allem durch **Samen**. Im ersten Jahr bildet der Keimling nur ein Blatt und eine winzige Zwiebel, bis zur **ersten Blüte vergehen Jahre**. Ein abgegrabener oder zertretener Bestand ist darum lange gestört: Bleib **auf den Wegen**.

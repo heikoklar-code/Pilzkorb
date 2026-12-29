@@ -5,7 +5,7 @@ Kategorie: Säugetiere · Bild im Spiel: `hoernchen`
 1. Das Eichhörnchen hat einen **langen, buschigen Schwanz** und einen **hellen bis weißen Bauch**. Das Fell reicht von **fuchsrot bis braunschwarz**.
    - Frage: Was haben alle Eichhörnchen gemeinsam, egal welche Fellfarbe?
    - ✔ den buschigen Schwanz und den hellen Bauch · ✘ ein rotes Fell · ✘ Streifen auf dem Rücken
-2. **Schwarze Eichhörnchen** sind **keine eigene Art**, sondern nur dunkle Eichhörnchen. In Süddeutschland sieht man sie häufiger.
+2. **Schwarze Eichhörnchen** sind **keine eigene Art**, sondern nur dunkle Eichhörnchen. In Süddeutschland sieht man sie häufiger. Schwarze Eichhörnchen sind **heimisch**, keine Fremden; ihr Fell ist oft länger und dichter.
    - Frage: Was ist ein schwarzes Eichhörnchen?
    - ✔ ein ganz normales Eichhörnchen mit dunklem Fell · ✘ eine giftige Art · ✘ ein Marder
 3. Ein verletztes Eichhörnchen fasst man nur mit **Handtuch oder dicken Handschuhen** an. Wilde Tiere beißen, wenn sie Angst haben.
@@ -18,7 +18,7 @@ Quellen: t-online „Rotes Eichhörnchen: Auch andere Fellfarben möglich“ (fu
 1. Eichhörnchen leben in **Wäldern, Parks und Gärten** mit vielen Bäumen. Sie sind **am Tag** unterwegs.
    - Frage: Wann siehst du Eichhörnchen?
    - ✔ am Tag · ✘ nur um Mitternacht · ✘ nie, sie leben unter der Erde
-2. Ihr Nest heißt **Kobel**: eine Kugel aus Zweigen, innen weich gepolstert, hoch im Baum. Dort verbringen sie einen großen Teil des Winters.
+2. Ihr Nest heißt **Kobel**: eine Kugel aus Zweigen, innen weich gepolstert, hoch im Baum. Dort verbringen sie einen großen Teil des Winters. Der Kobel ist innen etwa **15 cm** weit, und ein Tier nutzt oft **mehrere** Kobel.
    - Frage: Wie heißt das Nest des Eichhörnchens?
    - ✔ Kobel · ✘ Bau · ✘ Horst
 3. Eichhörnchen halten **keinen Winterschlaf**, sondern **Winterruhe**. Sie wachen täglich auf und suchen **ein bis zwei Stunden** nach Futter.
@@ -41,17 +41,17 @@ Quellen: NABU „Eichhörnchen“; Utopia „Halten Eichhörnchen Winterschlaf?�
 Quellen: derStandard „Eichkatzerl im Winterpelz“; t-online „Eichhörnchen-Steckbrief“ (Ohrpinsel bis 3,5 cm); NABU „Wer war denn das?“ (Zapfen-Fraßspuren); ANL Bayern „Tierspuren“; Österreichische Bundesforste „Fraßspurenbestimmung“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Nester, **Kobel**, sind **gepolsterte Reisigkugeln** im Baum, innen etwa **15 cm** weit. Ein Tier nutzt oft **mehrere**, die Mutter zieht ihre Jungen in einem eigenen **Wurfkobel** auf.
-   - Frage: Wie viele Kobel nutzt ein Eichhörnchen oft?
-   - ✔ mehrere, zum Schlafen und Ruhen · ✘ genau einen sein ganzes Leben · ✘ gar keinen, es schläft am Boden
-2. Es hält **keinen Winterschlaf** und frisst sich kaum Speck an. Darum lebt es von **Vorräten** und ist bei Kälte nur wenige Stunden unterwegs.
-   - Frage: Wie kommt das Eichhörnchen durch den Winter?
-   - ✔ mit vergrabenen Vorräten und kurzen Ausflügen · ✘ mit tiefem Winterschlaf bis April · ✘ mit einer dicken Fettschicht ohne Futter
+1. Vergisst ein Eichhörnchen seine **Vorräte**, keimen die Samen im Frühjahr. So pflanzt es nebenbei **neue Bäume**.
+   - Frage: Was geschieht mit vergessenen Vorräten?
+   - ✔ sie keimen und werden zu Bäumen · ✘ sie verwandeln sich in Pilze · ✘ andere Hörnchen bringen sie zurück ins Haus
+2. Der buschige **Schwanz** ist beim Klettern eine **Balancierhilfe** und beim Springen ein **Steuerruder**.
+   - Frage: Wozu dient der Schwanz beim Springen?
+   - ✔ als Steuerruder · ✘ als Regenschirm beim Fressen · ✘ als Grabschaufel im Waldboden
 3. Junge kommen nackt zur Welt, wiegen etwa **10 g** und öffnen erst mit rund **32 Tagen** die Augen. Die Mutter zieht sie **allein** auf. Vergessene Verstecke säen nebenbei **neue Bäume**.
    - Frage: Wann öffnen junge Eichhörnchen die Augen?
    - ✔ erst nach etwa einem Monat · ✘ schon bei der Geburt · ✘ nach zwei Tagen
 
-Quellen: NABU „Das Eichhörnchen im Porträt“.
+Quellen: NABU „Das Eichhörnchen im Porträt“; Wikipedia „Eurasisches Eichhörnchen“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Ein junges Eichhörnchen, das **auf dich zuläuft**, dir nachläuft oder an dir hochklettert, braucht fast sicher **Hilfe**. Ein ruhig sitzendes erst **aus der Ferne beobachten**.
@@ -73,11 +73,11 @@ Quellen: Utopia „Verletztes Eichhörnchen gefunden“; Landeshauptstadt Münch
 2. Ein **kreisrundes, glattes Loch** in der Nuss mit **schrägen oder parallelen Zahnspuren** stammt von der **Haselmaus**. **Rauer Rand** mit senkrechten Spuren deutet auf **Mäuse**.
    - Frage: Eine Nuss hat ein rundes Loch mit glattem Rand. Wer war es?
    - ✔ die Haselmaus · ✘ das Eichhörnchen · ✘ die Waldmaus
-3. „**Schwarze Eichhörnchen** sind Fremde“ ist falsch. Sie sind **heimisch**. Ihr Fell ist länger und dichter, darum sieht man sie öfter in **höheren, kühlen und feuchten Lagen**. Der **Bauch bleibt hell**.
-   - Frage: Wo sind dunkle Eichhörnchen häufiger?
-   - ✔ in höheren, kühlen Lagen · ✘ nur in Südeuropas Städten · ✘ nur dort, wo Grauhörnchen leben
+3. „**Was Tiere fressen, ist auch für uns gut**“ stimmt nicht: Eichhörnchen fressen sogar **Pilze, die für Menschen giftig** sind.
+   - Frage: Darfst du Pilze essen, die ein Eichhörnchen frisst?
+   - ✔ nein, Tiere vertragen manches, was uns schadet · ✘ ja, das ist der sicherste Pilztest überhaupt · ✘ ja, wenn man sie vorher kurz wäscht
 
-Quellen: Pro Natura „Wer hat die Nuss benagt?“; NABU „Das Eichhörnchen im Porträt“.
+Quellen: Pro Natura „Wer hat die Nuss benagt?“; NABU „Das Eichhörnchen im Porträt“; Wikipedia „Eurasisches Eichhörnchen“ (Nahrung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das **Grauhörnchen** aus Nordamerika **verdrängt** unsere Art: Es ist größer, lebt dichter und plündert Vorräte. Oft trägt es ein **Pockenvirus**, das ihm nicht schadet, unsere Eichhörnchen aber **tötet**.

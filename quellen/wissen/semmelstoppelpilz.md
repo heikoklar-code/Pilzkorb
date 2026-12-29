@@ -15,7 +15,7 @@ Kategorie: Pilze · Bild im Spiel: `semmel`
 Quellen: DGfM, Positivliste Speisepilze (2026); Wikipedia „Semmel-Stoppelpilz“ (stachelige Unterseite schließt Verwechslung mit den meisten Arten aus); Bund Naturschutz, Skriptum „Pilzwissen kompakt“ (Stachelpilze).
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Er wächst in **Laub- und Nadelwäldern**. Seine wichtigsten Partner sind die **Rotbuche und die Fichte**, seltener Tanne, Eiche oder Kiefer.
+1. Er wächst in **Laub- und Nadelwäldern**. Seine wichtigsten Partner sind die **Rotbuche und die Fichte**, seltener Tanne, Eiche oder Kiefer. Er lebt mit ihnen als **Partner**: Pilz und Wurzel tauschen Stoffe, darum lässt er sich **nicht züchten**.
    - Frage: Unter welchen Bäumen findet man den Semmelstoppelpilz am häufigsten?
    - ✔ unter Buchen und Fichten · ✘ unter Obstbäumen im Garten · ✘ auf frisch gemähten Wiesen ohne Bäume
 2. Seine Zeit reicht von **Mitte Juli bis Anfang November**. Er kommt oft noch, wenn andere Speisepilze schon selten werden.
@@ -41,9 +41,9 @@ Quellen: Wikipedia „Semmel-Stoppelpilz“ (Mitte Juli bis Anfang November, Hau
 Quellen: Wikipedia „Hydnum repandum“ (Hydnum rufescens kleiner, tiefer orange); DGfM, Positivliste Speisepilze (beide Arten essbar); mycopedia.ch „Hydnellum“ (zäh, korkig-holzig); Rote-Liste-Zentrum, Orangegelber Korkstacheling („stark gefährdet“); Wikipedia „Habichtspilz“ (Korkstachelinge mit gezontem Fleisch).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er lebt als **Partner lebender Bäume** (Pilz und Wurzel tauschen Stoffe). Seine wichtigsten Partner sind **Buche und Fichte**. Darum lässt er sich **nicht im Keller züchten**.
-   - Frage: Warum kann man Semmelstoppelpilze nicht im Keller züchten?
-   - ✔ Er braucht lebende Waldbäume als Partner. · ✘ Er braucht dafür salziges Wasser. · ✘ Er wächst nur bei Vollmond.
+1. Er steht gern auf **frischen, lockeren bis lehmigen Böden** in Buchen- und Tannenwäldern. Kennst du so eine Ecke, lohnt sich dort der Blick.
+   - Frage: Welcher Boden passt dem Semmelstoppelpilz?
+   - ✔ frisch, locker bis lehmig · ✘ knochentrockener Flugsand ohne jeden Baum in der Nähe · ✘ dauernd unter Wasser stehender Schlamm
 2. Er speichert viel **radioaktives Cäsium**. In Messungen von 2024 und 2025 lagen die Werte meist bei **200 bis 1300 Becquerel pro Kilo**, der Steinpilz bei 30 bis 210. Im Handel wären höchstens 600 erlaubt. ⚠ Die Gegend macht viel aus.
    - Frage: Wie steht der Semmelstoppelpilz beim Cäsium im Vergleich zum Steinpilz da?
    - ✔ meist deutlich höher belastet · ✘ immer völlig unbelastet · ✘ deutlich niedriger belastet als dieser

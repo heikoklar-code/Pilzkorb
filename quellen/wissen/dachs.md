@@ -47,9 +47,9 @@ Quellen: Senatsverwaltung Berlin „Der Waschbär“; Umweltverwaltung Luxemburg
 2. Dachse leben oft in **Familiengruppen** (Clans) mit einem festen Revier. Mit einer **Duftdrüse unter dem Schwanz** „**stempeln**“ sie Grenzen, Gegenstände beim Bau und sich gegenseitig. So erkennen sie, wer dazugehört.
    - Frage: Womit markiert der Dachs sein Revier?
    - ✔ mit Duft aus einer Drüse unter dem Schwanz · ✘ mit lautem Rufen auf hohen Bäumen · ✘ mit tiefen Kratzspuren an den Stämmen rund um den Bau
-3. In der **Winterruhe** frisst er kaum oder nichts und lebt vom **Fett**, das er sich im Herbst angefressen hat. Störungen im Winter kosten diese Reserve. Darum im Winter **nicht am Bau graben oder lärmen**.
-   - Frage: Warum stört man einen Dachsbau im Winter nicht?
-   - ✔ Der Dachs zehrt von seinem Fett und braucht Ruhe. · ✘ Der Dachs schläft sonst nie wieder ein. · ✘ Der Dachs bekommt dann sofort Junge.
+3. Ein Dachsbau wird nicht selten **gemeinsam mit dem Fuchs** bewohnt. Störst du den Bau, störst du also womöglich zwei Arten.
+   - Frage: Wer wohnt manchmal mit dem Dachs im selben Bau?
+   - ✔ der Fuchs · ✘ der Kuckuck · ✘ das Reh
 
 Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Arbeitsblatt „Der Dachs“ (Keimruhe, Clans, Winterruhe); Wikipedia „Europäischer Dachs“ (Paarung, Keimruhe, Duftdrüsen, Markieren).
 

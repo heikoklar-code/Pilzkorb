@@ -47,7 +47,7 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (Waben zu
 2. **Brandflächen** sind besonders ergiebig: am besten im **zweiten Jahr nach dem Brand**, vor allem in Kiefernwäldern. Meist bleibt es bei **einer Saison**.
    - Frage: Wann lohnt sich eine Brandfläche?
    - ✔ im zweiten Jahr nach dem Brand · ✘ gleich am ersten Tag nach dem Brand im Wald · ✘ erst nach 50 Jahren
-3. Der Name **Morchella elata** wird für mehrere nah verwandte Arten benutzt. In Mitteleuropa gibt es mindestens **drei eigenständige Arten**, die sich nur per **Erbgut-Vergleich** sicher trennen lassen.
+3. Der Name **Morchella elata** wird für mehrere nah verwandte Arten benutzt. In Mitteleuropa gibt es mindestens **drei eigenständige Arten**, die sich nur per **Erbgut-Vergleich** sicher trennen lassen. Der Name geht auf den schwedischen Pilzforscher **Elias Fries** zurück.
    - Frage: Was zeigt die Forschung zur Spitzmorchel?
    - ✔ Hinter dem Namen stecken mehrere Arten. · ✘ Es ist genau eine Art. · ✘ Es sind alles Giftpilze.
 
@@ -84,11 +84,11 @@ Quellen: Universität Wien, „Einführung in die Gattung Morchella“ (sickerfe
 1. Die **Böhmische Verpel**, die oft mit Morcheln verwechselt wird, hat in jedem Schlauch **nur zwei Sporen**, die **viel größer** sind als bei der Morchel. Das ist ein sicheres Merkmal für Fachleute unter dem Mikroskop.
    - Frage: Was zeigt der Blick durch das Mikroskop bei der Verpel?
    - ✔ nur zwei sehr große Sporen je Schlauch · ✘ acht winzige Sporen · ✘ gar keine Sporen
-2. Der Name „Morchella elata“ geht auf den schwedischen Pilzforscher **Elias Fries** zurück. Heutige Erbgut-Untersuchungen zeigen: Die europäischen und die nordamerikanischen schwarzen Morcheln sind **weitgehend verschieden**. ⚠ Welche Art genau Fries meinte, ist **nicht ganz geklärt**.
-   - Frage: Was ist beim Namen Morchella elata unklar?
-   - ✔ Welche Art genau gemeint war. · ✘ Gar nichts. · ✘ Ob es sich dabei überhaupt um Pilze handelt.
+2. Morcheln sind **besonders geschützt**: Sammeln nur in **geringen Mengen für den eigenen Bedarf**, **verkaufen ist verboten**.
+   - Frage: Was darfst du mit selbst gesammelten Spitzmorcheln?
+   - ✔ nur wenig für dich selbst verwenden · ✘ sie körbeweise auf dem Wochenmarkt verkaufen · ✘ so viele nehmen, wie du tragen kannst
 3. Beim Anbau legt man **Nährstoffsäcke** mit Weizen, Maiskolben und Spelzen auf die Beete. Pilzgeflecht im Boden nimmt die Nährstoffe daraus auf. In einer Studie brachten **6 Säcke je Quadratmeter** den besten Ertrag (rund 328 g je m²), und **Birnbaumsägemehl** statt Maiskolben steigerte ihn auf etwa das Doppelte.
    - Frage: Wozu legt man beim Morchel-Anbau Nährstoffsäcke aus?
    - ✔ Das Pilzgeflecht im Boden holt sich daraus Nährstoffe. · ✘ Sie halten Schnecken fern. · ✘ Sie geben der Morchel Licht.
 
-Quellen: Wikipedia (engl.) „Verpa bohemica“ (zwei Sporen je Schlauch, viel größer); Wikipedia (engl.) „Morchella elata“ (Fries, 2011er DNA-Untersuchung, Namensunsicherheit); PubMed Central, Studie zu Nährstoffsäcken beim Morchel-Anbau (Dichte, Birnbaumsägemehl). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Verpa bohemica“ (zwei Sporen je Schlauch, viel größer); Wikipedia (engl.) „Morchella elata“ (Fries, 2011er DNA-Untersuchung, Namensunsicherheit); PubMed Central, Studie zu Nährstoffsäcken beim Morchel-Anbau (Dichte, Birnbaumsägemehl). Geprüft am 24.12.2026; Wikipedia „Speise-Morchel“; quellen/wissen/speisemorchel.md Stufe 7 (dort geprüft).

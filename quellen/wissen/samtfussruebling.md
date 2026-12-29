@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `samt`
 1. Der Hut ist **honiggelb bis gelbbraun** und **klebrig** feucht.
    - Frage: Wie ist der Hut des Samtfußrüblings?
    - ✔ honiggelb und klebrig · ✘ weiß und trocken · ✘ grün mit Flocken
-2. Der Stiel ist unten **dunkelbraun und samtig** und hat **keinen Ring**.
+2. Der Stiel ist unten **dunkelbraun und samtig** und hat **keinen Ring**. Dieser Stiel ist sein **deutlichstes Merkmal**.
    - Frage: Wie sieht der Stiel unten aus?
    - ✔ dunkelbraun, samtig, ohne Ring · ✘ weiß mit Ring · ✘ rot mit Netz
 3. Der Sporenstaub ist **weiß**. Die Lamellen sind weißlich bis blassgelb.
@@ -28,17 +28,17 @@ Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina ve
 Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der tödliche **Gift-Häubling** wächst auch auf Holz. Er hat einen **Ring**, braune Lamellen und rostbraunen Sporenstaub.
+1. Der tödliche **Gift-Häubling** wächst auch auf Holz. Er hat einen **Ring**, braune Lamellen und rostbraunen Sporenstaub. Er liebt Nadelholz, kommt aber auch auf **Laubholz** und auf **vergrabenem Holz** vor und kann in milden Wochen noch auftauchen. „Im Winter gibt es keine Giftpilze“ ist also falsch. Die beste eigene Probe ist der **Sporenabdruck** über Nacht auf Papier: beim Samtfuß **weiß**, beim Gift-Häubling **rostbraun**. Er ersetzt keine Pilzberatung.
    - Frage: Was hat der Gift-Häubling, der Samtfußrübling aber nicht?
    - ✔ einen Ring und rostbraunen Sporenstaub · ✘ keinen Hut · ✘ Röhren wie ein Steinpilz
-2. Beim Gift-Häubling ist der Stiel **weißlich gefasert**, beim Samtfußrübling unten dunkel und samtig.
-   - Frage: Wie sieht der Stiel beim Gift-Häubling aus?
-   - ✔ weißlich gefasert · ✘ unten dunkel und samtig · ✘ leuchtend rot mit einem dichten, groben Netz
+2. Auch das **Stockschwämmchen** wird mit ihm verwechselt. Der Unterschied: Der Samtfuß hat unten einen **dunklen, samtigen Stiel ohne Ring**.
+   - Frage: Woran erkennst du den Samtfußrübling am Stiel?
+   - ✔ dunkel, samtig und ohne Ring · ✘ mit deutlichem Netz und dicker Knolle unten · ✘ glatt, weiß und mit breitem Ring
 3. Wachsen zwei Arten auf demselben Stumpf, **prüft man jeden einzelnen Pilz**.
    - Frage: Was tust du bei Pilzen auf einem Stumpf?
    - ✔ jeden einzeln prüfen · ✘ alle zusammen abschneiden · ✘ die kleinsten ungeprüft mitnehmen
 
-Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“; DGfM
+Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina velutipes“; DGfM; Wikipedia „Gemeiner Samtfußrübling“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der eigentliche Pilz ist ein **Geflecht im Holz**. Es kann dort **Jahrzehnte** leben. Die Büschel sind nur seine Fruchtkörper.
@@ -67,17 +67,17 @@ Quellen: Missouri Department of Conservation „Velvet Foot“; Utopia „Winter
 Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); CDC, Listerien-Ausbruch durch Enoki (2022/23); Wikipedia (engl.) „Flammulina filiformis“
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Im Winter gibt es keine Giftpilze“ ist **falsch**. Der **Gift-Häubling** enthält **dasselbe Gift** wie der Knollenblätterpilz. ⚠ Er wächst vor allem vom Sommer bis Herbst, kann aber in milden Wochen noch auftauchen.
-   - Frage: Welches Gift enthält der Gift-Häubling?
-   - ✔ dasselbe wie der Knollenblätterpilz · ✘ nur einen harmlosen Bitterstoff · ✘ gar keines
-2. „Holzpilz an **Laubholz** ist sicher“ ist **falsch**. Der Gift-Häubling liebt Nadelholz, kommt aber auch auf **Laubholz** vor. Er kann sogar auf **vergrabenem Holz** stehen und scheint dann aus der Erde zu wachsen.
-   - Frage: Kann der Gift-Häubling auf Laubholz wachsen?
-   - ✔ Ja, das kommt vor. · ✘ Nein, niemals. · ✘ Nur auf Möbelholz.
-3. Die sicherste eigene Probe ist der **Sporenabdruck**: Hut über Nacht auf Papier legen. Beim Samtfußrübling ist das Pulver **weiß**, beim Gift-Häubling **rostbraun**. Das **ersetzt keine Pilzberatung**, deckt aber Irrtümer auf.
-   - Frage: Wie machst du selbst einen Sporenabdruck?
-   - ✔ den Hut über Nacht auf Papier legen · ✘ den Stiel in ein Glas Wasser stellen · ✘ den ganzen Pilz eine Woche lang in Essig einlegen
+1. In **China** züchtete man ihn schon **um 800 bis 900**: Man rieb reife Pilze auf frische Baumstümpfe und erntete später dort.
+   - Frage: Wie säte man den Pilz früher in China aus?
+   - ✔ reife Pilze auf frische Stümpfe reiben · ✘ die Pilze in einem Topf mit Sand vergraben und gießen · ✘ Samen aus einer Apotheke in die Erde stecken
+2. Er gilt mancherorts als **Heilpilz**. Eine Heilwirkung ist aber **nicht belegt**: Iss ihn, weil er schmeckt.
+   - Frage: Was gilt für den Ruf des Samtfußrüblings als Heilpilz?
+   - ✔ nicht belegt · ✘ in jeder Klinik als Medizin verordnet · ✘ er heilt jede Erkältung über Nacht
+3. Reste vom Pilzgericht darfst du heute **aufwärmen**, wenn du sie **schnell abkühlst**, höchstens einen Tag kühlst und auf mindestens **70 °C** erhitzt.
+   - Frage: Was gilt für Reste eines Samtfuß-Gerichts?
+   - ✔ schnell kühlen, dann gut durcherhitzen · ✘ über Nacht auf dem warmen Herd stehen lassen · ✘ immer wegwerfen, weil sie giftig werden
 
-Quellen: Wikipedia (engl.) „Galerina marginata“; Missouri Department of Conservation „Velvet Foot“; Tox Info Suisse, Merkblatt „Amanita“ (2024)
+Quellen: Wikipedia (engl.) „Galerina marginata“; Missouri Department of Conservation „Velvet Foot“; Tox Info Suisse, Merkblatt „Amanita“ (2024); Wikipedia „Gemeiner Samtfußrübling“ (Geschichte); quellen/wissen/steinpilz.md Stufe 6, dort geprüft (AOK „Pilze aufwärmen“).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Unter seinem Namen verbergen sich **mehrere sehr ähnliche Arten**. Sicher trennen kann man sie nur mit dem **Mikroskop** oder über die Erbanlagen.

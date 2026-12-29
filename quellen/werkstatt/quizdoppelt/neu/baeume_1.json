@@ -1,0 +1,665 @@
+[
+ {
+  "art": "buche",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Eine Rotbuche wird oft **bis 300 Jahre** alt, einzelne noch viel älter. Eine alte Buche im Wald ist darum nichts, was man leicht ersetzt.",
+  "frage": "Wie alt wird eine Buche oft?",
+  "antworten": [
+   "bis etwa 300 Jahre",
+   "nur zwanzig Jahre",
+   "zehntausend Jahre"
+  ],
+  "quellen": "Wikipedia „Rotbuche“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Die Früchte heißen **Bucheckern**. Roh sollte man nur **wenige** essen, sonst gibt es Bauchweh. Geröstet sind sie gut bekömmlich. Für **Pferde** sind rohe Bucheckern besonders gefährlich."
+  }
+ },
+ {
+  "art": "eiche",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Früher gerbte man Leder mit **Eichenrinde** („Lohe“): Sie enthält viel Gerbstoff. Rinde vom lebenden Baum zu schälen, schadet ihm.",
+  "frage": "Wozu nutzte man Eichenrinde früher?",
+  "antworten": [
+   "zum Gerben von Leder",
+   "zum Backen von süßem Brot",
+   "als Kerzendocht"
+  ],
+  "quellen": "Wikipedia „Stieleiche“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Die Eicheln reifen im **Herbst, September und Oktober**. Nicht jedes Jahr gibt es gleich viele: In manchen Jahren tragen die Eichen sehr viel, das heißt **Mastjahr**. Die alte Regel, viele Eicheln kündigten einen **harten Winter** an, ist nicht verlässlich."
+  }
+ },
+ {
+  "art": "fichte",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Eine Fichte kann **bis etwa 600 Jahre** alt werden. In Forsten wird sie aber meist viel früher geerntet.",
+  "frage": "Wie alt kann eine Fichte werden?",
+  "antworten": [
+   "bis etwa 600 Jahre",
+   "höchstens fünf Jahre",
+   "über eine Million Jahre"
+  ],
+  "quellen": "Wikipedia „Gemeine Fichte“; Erntealter in Forsten allgemein bekannt ⚠"
+ },
+ {
+  "art": "kiefer",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Zur Blüte staubt die Kiefer so viel **gelben Pollen**, dass man von **„Schwefelregen“** sprach. Es ist kein Schwefel, nur Blütenstaub.",
+  "frage": "Was ist der „Schwefelregen“?",
+  "antworten": [
+   "Blütenstaub der Kiefer",
+   "Asche aus einem Vulkan",
+   "Staub vom Sandsturm der Wüste"
+  ],
+  "quellen": "Wikipedia „Waldkiefer“"
+ },
+ {
+  "art": "weisstanne",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Die Knospen der Weißtanne sind **stumpf eiförmig**, hellbraun und **ohne Harz**.",
+  "frage": "Wie sehen die Knospen der Weißtanne aus?",
+  "antworten": [
+   "stumpf, hellbraun und ohne Harz",
+   "leuchtend rot und lang wie ein Finger",
+   "schwarz, spitz und mit langen Dornen besetzt"
+  ],
+  "quellen": "Wikipedia „Weiß-Tanne“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Tannennadeln sind **flach und weich** und vorn leicht **eingekerbt**. Auf der Unterseite haben sie **zwei weiße Streifen**. Darum **sticht die Tanne nicht**. Merksatz: „Die Fichte sticht, die Tanne nicht.“ Fichtennadeln sitzen **rund um den Zweig**."
+  }
+ },
+ {
+  "art": "weisstanne",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Die Zapfen der Weißtanne sind walzenförmig und bis **16 cm** lang.",
+  "frage": "Wie lang kann ein Tannenzapfen werden?",
+  "antworten": [
+   "bis etwa 16 cm",
+   "nur zwei Millimeter",
+   "über einen Meter"
+  ],
+  "quellen": "Wikipedia „Weiß-Tanne“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die Zapfen der Tanne **stehen aufrecht** wie Kerzen oben in der Krone. Sie **zerfallen am Baum**. Am Boden findet man darum fast nie einen ganzen Tannenzapfen. Fichtenzapfen dagegen **hängen** und fallen **ganz** zu Boden."
+  }
+ },
+ {
+  "art": "hainbuche",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Trockene Blätter der Hainbuche bleiben oft **bis zum Frühjahr** an den Zweigen hängen.",
+  "frage": "Was tun ihre welken Blätter oft im Winter?",
+  "antworten": [
+   "sie bleiben am Zweig hängen",
+   "sie fallen schon im Juli ab",
+   "sie werden wieder grün"
+  ],
+  "quellen": "Wikipedia „Hainbuche“"
+ },
+ {
+  "art": "hainbuche",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Die Hainbuche bleibt kleiner als die Rotbuche: meist **bis 25 m** hoch und rund **150 Jahre** alt.",
+  "frage": "Wie hoch wird die Hainbuche meist?",
+  "antworten": [
+   "bis etwa 25 Meter",
+   "über 60 Meter",
+   "nur 30 Zentimeter"
+  ],
+  "quellen": "Wikipedia „Hainbuche“"
+ },
+ {
+  "art": "bergahorn",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Ein Bergahorn wird groß: meist **bis 30, selten 35 Meter** hoch.",
+  "frage": "Wie hoch wird ein Bergahorn meist?",
+  "antworten": [
+   "bis etwa 30 Meter",
+   "höchstens 2 Meter",
+   "über 100 Meter"
+  ],
+  "quellen": "Wikipedia „Berg-Ahorn“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "**Samen, Keimlinge und Blätter** des Bergahorns enthalten ein Gift (**Hypoglycin A**). Bei **Pferden** löst es eine oft **tödliche Muskelkrankheit** aus (die **atypische Weidemyopathie**). Gefährlich ist vor allem der **Herbst**, wenn viele Samen auf der Weide liegen, und das Frühjahr mit den Keimlingen. Im **Spitzahorn** und **Feldahorn** fand man es nicht, wohl aber im **Eschen-Ahorn**. Bei nasskaltem Wetter und Frost heißt es zufüttern und bei Verdacht sofort den **Tierarzt** holen."
+  }
+ },
+ {
+  "art": "bergahorn",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Aus Bergahorn baut man **Geigenböden und -zargen**: Sein Holz ist elastisch, fein und schön gezeichnet.",
+  "frage": "Wofür nutzt man Bergahorn im Geigenbau?",
+  "antworten": [
+   "für Boden und Zargen der Geige",
+   "für die Saiten der Geige",
+   "für das Rosshaar am Bogen"
+  ],
+  "quellen": "Wikipedia „Berg-Ahorn“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "**Samen, Keimlinge und Blätter** des Bergahorns enthalten ein Gift (**Hypoglycin A**). Bei **Pferden** löst es eine oft **tödliche Muskelkrankheit** aus (die **atypische Weidemyopathie**). Gefährlich ist vor allem der **Herbst**, wenn viele Samen auf der Weide liegen, und das Frühjahr mit den Keimlingen. Im **Spitzahorn** und **Feldahorn** fand man es nicht, wohl aber im **Eschen-Ahorn**. Bei nasskaltem Wetter und Frost heißt es zufüttern und bei Verdacht sofort den **Tierarzt** holen."
+  }
+ },
+ {
+  "art": "winterlinde",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Unter alten Linden hielt man früher **Gericht**. Manche dieser „Gerichtslinden“ stehen noch heute, hunderte Jahre alt.",
+  "frage": "Was tat man früher oft unter Linden?",
+  "antworten": [
+   "Gericht halten",
+   "Eisen schmieden",
+   "Salz aus dem Boden kochen"
+  ],
+  "quellen": "Wikipedia „Winterlinde“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "In Städten steht oft die **Silberlinde**. Ihre Blattunterseite ist **dicht weißfilzig**. Sie blüht als **letzte** Linde. Unter ihr findet man im Spätsommer oft erschöpfte **Hummeln**, die nicht genug Nahrung fanden. Die Hummeln unter spät blühenden Silberlinden **verhungern**, der Nektar ist nicht giftig: Spät blühende Stauden im Garten helfen."
+  }
+ },
+ {
+  "art": "eberesche",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Aus den Früchten brennt man in Tirol, Salzburg und der Steiermark den **Vogelbeerschnaps**, und man kocht **Konfitüre** daraus.",
+  "frage": "Was macht man in Tirol aus den Früchten?",
+  "antworten": [
+   "Vogelbeerschnaps",
+   "Zuckerrübensirup",
+   "Essig aus den Blättern"
+  ],
+  "quellen": "Wikipedia „Vogelbeere“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "In Gärten steht oft die **Mährische Eberesche** (Süße Eberesche). Ihre Früchte enthalten **kaum Parasorbinsäure**. Man kann sie in Maßen **roh** essen. Bei **wilden** Vogelbeeren gilt das **nicht**. Die Früchte der Mährischen Eberesche enthalten sehr viel **Vitamin C**."
+  }
+ },
+ {
+  "art": "eberesche",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Eine Eberesche wird meist nur etwa **80 Jahre** alt, selten im Gebirge bis 120.",
+  "frage": "Wie alt wird eine Eberesche meist?",
+  "antworten": [
+   "etwa 80 Jahre",
+   "zwei Wochen",
+   "über 2000 Jahre"
+  ],
+  "quellen": "Wikipedia „Vogelbeere“"
+ },
+ {
+  "art": "esche",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die Esche wirft ihre Blätter meist **noch grün** ab. Das ist also keine Krankheit.",
+  "frage": "Wie fallen Eschenblätter meist ab?",
+  "antworten": [
+   "noch grün",
+   "zuerst tiefschwarz",
+   "erst, wenn sie silbern glänzen"
+  ],
+  "quellen": "Wikipedia „Gemeine Esche“"
+ },
+ {
+  "art": "esche",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Eine Esche kann etwa **250 bis 300 Jahre** alt werden. Solche alten Bäume sind als Saatgutspender besonders wertvoll.",
+  "frage": "Wie alt kann eine Esche werden?",
+  "antworten": [
+   "250 bis 300 Jahre",
+   "nur drei Jahre",
+   "zehntausend Jahre"
+  ],
+  "quellen": "Wikipedia „Gemeine Esche“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Manche Eschen bleiben **fast gesund**. Ihre Widerstandskraft ist vermutlich teilweise **vererbbar**. Darum lässt man solche Bäume stehen und **sich aussäen**: Aus ihrem Nachwuchs können die Eschen der Zukunft werden. Eine gesund aussehende Esche unter kranken **nicht fällen**, sondern dem **Forstamt** melden."
+  }
+ },
+ {
+  "art": "esche",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Die Esche zählt zu den höchsten Laubbäumen bei uns: **über 40 Meter**.",
+  "frage": "Wie hoch kann eine Esche werden?",
+  "antworten": [
+   "über 40 Meter",
+   "kaum 2 Meter",
+   "höher als 500 Meter"
+  ],
+  "quellen": "Wikipedia „Gemeine Esche“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Viele Eschen sind am **Eschentriebsterben** erkrankt. Dann sterben **Äste** ab und **brechen** herunter. Ist der **Stammfuß** faul, kann sogar der **ganze Baum umkippen**. Darum bei Wind nicht unter kranken Eschen aufhalten. Der Waldbesuch geschieht **auf eigene Gefahr**. Kranke Eschen zu fällen ist gefährlich: Brennholzmacher lassen sich vorher **einweisen**."
+  }
+ },
+ {
+  "art": "laerche",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Verletzte Wurzeln der Lärche **verharzen schnell**. Darum fault ihre Wurzel selten.",
+  "frage": "Was passiert bei Wurzelverletzungen?",
+  "antworten": [
+   "sie verharzen schnell",
+   "sie fallen ab und wachsen neu als Blätter",
+   "der ganze Baum wird weiß"
+  ],
+  "quellen": "Wikipedia „Europäische Lärche“"
+ },
+ {
+  "art": "laerche",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Eine Lärche kann **bis etwa 600 Jahre** alt werden, ein in der Schweiz gefällter Baum hatte 686 Ringe.",
+  "frage": "Wie alt kann eine Lärche werden?",
+  "antworten": [
+   "etwa 600 Jahre",
+   "höchstens zehn",
+   "über 100 000"
+  ],
+  "quellen": "Wikipedia „Europäische Lärche“ (Blitzingen)",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 1,
+   "text": "Lärche ist das **schwerste und härteste** heimische Nadelholz. Ihr **rötliches Kernholz** hält Wind und Wetter besser aus als jedes andere heimische Nadelholz. Man kann es **ohne chemisches Holzschutzmittel** für Fassaden, Zäune, Terrassen und sogar **Kinderspielgeräte** nutzen. Seit alters deckt man damit Dächer und Wände mit **Schindeln**."
+  }
+ },
+ {
+  "art": "laerche",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die höchsten Lärchen werden **über 50 Meter** hoch.",
+  "frage": "Wie hoch können Lärchen werden?",
+  "antworten": [
+   "über 50 Meter",
+   "nicht höher als ein Zaun",
+   "über 1000 Meter"
+  ],
+  "quellen": "Wikipedia „Europäische Lärche“"
+ },
+ {
+  "art": "eibe",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Schon der Steinzeitmensch **Ötzi** hatte einen **Eibenbogen**, rund 1,80 m lang.",
+  "frage": "Welches Holz hatte Ötzis Bogen?",
+  "antworten": [
+   "Eibe",
+   "Pappel",
+   "Tannenholz aus dem Tal"
+  ],
+  "quellen": "Wikipedia „Europäische Eibe“"
+ },
+ {
+  "art": "eibe",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Die „**Fortingall-Eibe**“ in Schottland wird auf **3000 bis 5000 Jahre** geschätzt. Sie gilt als ältester Baum Europas.",
+  "frage": "Wie alt schätzt man die Fortingall-Eibe?",
+  "antworten": [
+   "3000 bis 5000 Jahre",
+   "höchstens 50 Jahre",
+   "eine Milliarde Jahre"
+  ],
+  "quellen": "Wikipedia „Europäische Eibe“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "**Alle Teile** der Eibe sind **giftig**: Nadeln, Holz, Rinde und der **Samen**. Nur der **rote, fleischige Samenmantel** ist ungiftig. Der Samen in seiner Mitte ist giftig, besonders wenn man ihn **zerkaut**. Auch das **Holz** ist giftig: Beim Sägen Staubmaske tragen, aus Eibe keine Kochlöffel oder Becher machen."
+  }
+ },
+ {
+  "art": "eibe",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Junge Eiben brauchen unter guten Bedingungen **10 bis 20 Jahre**, bis sie den Rehen entwachsen sind. So lange helfen **Zäune**.",
+  "frage": "Wie lange braucht eine junge Eibe aus dem Verbiss?",
+  "antworten": [
+   "10 bis 20 Jahre",
+   "nur einen Sommer",
+   "keine Minute"
+  ],
+  "quellen": "Wikipedia „Europäische Eibe“; Zaun als Schutz allgemein bekannt ⚠",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Schon **50 bis 100 Gramm Nadeln** können für einen Menschen **tödlich** sein. Das Gift wirkt aufs **Herz**. Es gibt **kein Gegengift**. Darum: Eibe nie in den Mund nehmen und bei Verdacht sofort den **Giftnotruf** anrufen. Die Gifte (Taxine) lassen den Puls **unregelmäßig und langsam** werden."
+  }
+ },
+ {
+  "art": "salweide",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Die Rinde der Salweide nutzt man in der **Gerberei**.",
+  "frage": "Wofür wird die Rinde genutzt?",
+  "antworten": [
+   "in der Gerberei",
+   "als Zuckerersatz",
+   "zur Herstellung von Glas"
+  ],
+  "quellen": "Wikipedia „Sal-Weide“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Die Salweide ist **zweihäusig**: Ein Baum ist **männlich** und trägt gelbe Kätzchen mit Blütenstaub, oder er ist **weiblich** und trägt **grünliche** Kätzchen. Im **Mai und Juni** reifen an den weiblichen Bäumen die Samen mit **weißer Wolle**. Imker pflanzen gern auch **männliche** Bäume, denn nur sie geben **Pollen**."
+  }
+ },
+ {
+  "art": "salweide",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Eine Salweide wird im Schnitt nur etwa **60 Jahre** alt. Sie ist ein Baum, der schnell kommt und wieder geht.",
+  "frage": "Wie alt wird eine Salweide im Schnitt?",
+  "antworten": [
+   "etwa 60 Jahre",
+   "über 3000 Jahre",
+   "nur ein paar Tage"
+  ],
+  "quellen": "Wikipedia „Sal-Weide“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Die Kätzchen sind im Frühjahr oft die **erste Nahrung** für Bienen, Hummeln und Schmetterlinge nach dem Winter. Darum: **Kätzchen am Baum lassen** und nicht für die Vase abschneiden. Für den Strauß zu Ostern nimm **nicht blühende** Zweige oder Kätzchen aus der Gärtnerei."
+  }
+ },
+ {
+  "art": "schwarzerle",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Die Erlenzäpfchen bleiben über den Winter am Baum. **Erlenzeisig und Stieglitz** holen sich daraus die Samen.",
+  "frage": "Welche Vögel finden im Winter Futter an der Erle?",
+  "antworten": [
+   "Erlenzeisig und Stieglitz",
+   "Seeadler und Uhu",
+   "Storch und Kranich"
+  ],
+  "quellen": "Wikipedia „Schwarz-Erle“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Wird eine Erle gefällt, färbt sich das frische Holz an der Luft **orangerot**. Darum heißt sie auch **Roterle**. Das ist **keine Krankheit**. Krank ist eine Erle dagegen, wenn sie **schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine lichte Krone hat. Die Krankheit (**Phytophthora**) wandert mit dem Wasser **bachabwärts**. Melde befallene Erlen dem **Forstamt** und pflanze nur **geprüfte** Erlen."
+  }
+ },
+ {
+  "art": "schwarzerle",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Die Schwarzerle wird meist **bis 30 Meter** hoch, selten 40, und lebt nur etwa **120 Jahre**.",
+  "frage": "Wie alt wird die Schwarzerle höchstens etwa?",
+  "antworten": [
+   "etwa 120 Jahre",
+   "über 1000 Jahre",
+   "fünf Jahre"
+  ],
+  "quellen": "Wikipedia „Schwarz-Erle“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Die Schwarzerle wächst dort, wo es **sehr nass** ist: an **Bächen, Flüssen und Seen**, an Quellen und im **Erlenbruchwald** auf dauernd nassem Moorboden. Dort ist sie oft die **einzige** Baumart. Im Erlenbruchwald auf Torf steht sie im Nassen: Wer ihn **entwässert**, zerstört einen seltenen Lebensraum."
+  }
+ },
+ {
+  "art": "feldahorn",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Der Feldahorn wird **150 bis über 300 Jahre** alt.",
+  "frage": "Wie alt kann der Feldahorn werden?",
+  "antworten": [
+   "über 300 Jahre",
+   "nur ein Jahr",
+   "mehr als 5000 Jahre"
+  ],
+  "quellen": "Wikipedia „Feldahorn“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Reißt man ein Blatt ab, tritt aus dem **Blattstiel** etwas **weißer Milchsaft**. Das hilft beim Bestimmen. Der Feldahorn ist **nicht als Giftbaum bekannt**. Trotzdem gilt: Teile von Bäumen nicht einfach in den Mund nehmen. Die **Korkleisten** an den Zweigen hat unter diesen nur der Feldahorn; beim Spitzahorn enden die Lappen spitz."
+  }
+ },
+ {
+  "art": "feldahorn",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Meist wird er **etwa 20 Meter** hoch. Zum Kleinbleiben eignet er sich gut für **Hecken**: Junge Zweige vertragen den Schnitt.",
+  "frage": "Wie hoch wird er meist?",
+  "antworten": [
+   "etwa 20 Meter",
+   "über 80 Meter",
+   "nur 10 Zentimeter"
+  ],
+  "quellen": "Wikipedia „Feldahorn“"
+ },
+ {
+  "art": "wildapfel",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Holzäpfel wurden schon **in der Jungsteinzeit** genutzt. Im 17. Jahrhundert gab man sie geschnitten ins **Holzapfelbier**.",
+  "frage": "Wohin kamen die Äpfel im 17. Jahrhundert?",
+  "antworten": [
+   "ins Holzapfelbier",
+   "in die Tinte der Mönche",
+   "als Dachschindeln auf die Häuser"
+  ],
+  "quellen": "Wikipedia „Holzapfel“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Wildapfel und Gartenapfel **kreuzen sich** leicht. Darum gibt es viele **Mischformen**, und nicht jeder Baum lässt sich sicher bestimmen. Selbst mit **Erbgut-Tests** gelingt das nicht immer. Viele „wilde“ Apfelbäume im Wald sind **verwilderte Gartenäpfel** oder Mischlinge. Im Wald sind **verwilderte Gartenäpfel** oft häufiger als echte; ein großer, süßer Apfel spricht **gegen** einen Wildapfel. Ob ein Baum echt wild ist, prüfen Fachleute am **Erbgut**; bei einer Untersuchung war etwa **jeder achte** ein Kulturapfel oder nahe dran."
+  }
+ },
+ {
+  "art": "wildapfel",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Seine kurzen Seitentriebe **verdornen** oft. Darum beim Pflücken **Handschuhe** und Vorsicht.",
+  "frage": "Was ist an den Kurztrieben oft?",
+  "antworten": [
+   "sie verdornen",
+   "sie tragen Honig",
+   "sie leuchten nachts"
+  ],
+  "quellen": "Wikipedia „Holzapfel“"
+ },
+ {
+  "art": "wildapfel",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Auf der **Schwäbischen Alb** gibt man ein wenig von den herben Früchten als **Würze in feine Apfelsäfte**.",
+  "frage": "Wozu nimmt man die herben Früchte dort?",
+  "antworten": [
+   "als Würze für Apfelsaft",
+   "als süßen Brotaufstrich ohne Kochen",
+   "als Farbe für die Haustüren"
+  ],
+  "quellen": "Wikipedia „Holzapfel“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Wildapfel und Gartenapfel **kreuzen sich** leicht. Darum gibt es viele **Mischformen**, und nicht jeder Baum lässt sich sicher bestimmen. Selbst mit **Erbgut-Tests** gelingt das nicht immer. Viele „wilde“ Apfelbäume im Wald sind **verwilderte Gartenäpfel** oder Mischlinge. Im Wald sind **verwilderte Gartenäpfel** oft häufiger als echte; ein großer, süßer Apfel spricht **gegen** einen Wildapfel. Ob ein Baum echt wild ist, prüfen Fachleute am **Erbgut**; bei einer Untersuchung war etwa **jeder achte** ein Kulturapfel oder nahe dran."
+  }
+ },
+ {
+  "art": "douglasie",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Deutschlands höchster Baum ist die Douglasie **„Waldtraut“** bei Freiburg mit etwa **67 Metern**.",
+  "frage": "Wie hoch ist „Waldtraut“ etwa?",
+  "antworten": [
+   "etwa 67 Meter",
+   "nur 3 Meter",
+   "über 700 Meter"
+  ],
+  "quellen": "Wikipedia „Gewöhnliche Douglasie“ (Stand 2023)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Das sicherste Merkmal sind die **Zapfen**: Sie **hängen** nach unten, und zwischen den Schuppen ragen **dreizipflige Zungen** heraus. Das sieht aus wie kleine **Mäuse**, die sich im Zapfen verstecken und nur **Hinterbeine und Schwanz** zeigen. Die Zapfen fallen **ganz** zu Boden. Merkhilfe als kleine Geschichte: Mäuse wollten die Samen stehlen, da klappte der Zapfen zu."
+  }
+ },
+ {
+  "art": "robinie",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Robinienhonig (im Handel „Akazienhonig“) **kristallisiert nur langsam**, weil er viel Fruchtzucker enthält.",
+  "frage": "Was ist am Robinienhonig besonders?",
+  "antworten": [
+   "er bleibt lange flüssig",
+   "er ist immer hart wie Stein",
+   "er schmeckt bitter nach Rinde"
+  ],
+  "quellen": "Wikipedia „Gewöhnliche Robinie“"
+ },
+ {
+  "art": "robinie",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Freistehend wird die Robinie **12 bis 20**, im Wald 20 bis 30 Meter hoch.",
+  "frage": "Wie hoch wird sie freistehend?",
+  "antworten": [
+   "12 bis 20 Meter",
+   "höchstens 1 Meter",
+   "über 150 Meter"
+  ],
+  "quellen": "Wikipedia „Gewöhnliche Robinie“"
+ },
+ {
+  "art": "stechpalme",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Auch die **Blätter** der Stechpalme sind **gering giftig**. Nichts davon gehört in den Mund.",
+  "frage": "Sind die Blätter ungefährlich?",
+  "antworten": [
+   "nein, sie sind gering giftig",
+   "ja, sie sind ein beliebter Salat",
+   "ja, wenn man sie trocknet"
+  ],
+  "quellen": "Wikipedia „Europäische Stechpalme“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Alte, hohe Äste tragen oft **glatte** Blätter **ohne Stacheln**. Unten, wo Tiere knabbern, sind sie **stachelig**. Wird die Pflanze abgebissen, treibt sie mit **besonders vielen Stachelblättern** nach."
+  }
+ },
+ {
+  "art": "spitzahorn",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Im Herbst färbt sich der Spitzahorn **goldgelb bis tiefrot**. So erkennst du ihn auch von weitem.",
+  "frage": "Welche Herbstfarbe hat er?",
+  "antworten": [
+   "goldgelb bis tiefrot",
+   "hellblau",
+   "bleibt bis Weihnachten grün"
+  ],
+  "quellen": "Wikipedia „Spitzahorn“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er **blüht im April**, meist **noch bevor die Blätter** da sind. Die Blüten stehen als **gelbgrüne Büschel** aufrecht. Die nektarreichen Blüten sind dann eine wichtige Nahrung für **Bienen, Hummeln und Schmetterlinge**."
+  }
+ },
+ {
+  "art": "rosskastanie",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Aus den Samen gewinnt man **Saponine**, Seifenstoffe für Kosmetik und Farben.",
+  "frage": "Was gewinnt man aus den Samen?",
+  "antworten": [
+   "Saponine für Kosmetik und Farben",
+   "süßes Mehl für Brot",
+   "Öl zum Braten von Fisch"
+  ],
+  "quellen": "Wikipedia „Gewöhnliche Rosskastanie“"
+ },
+ {
+  "art": "rosskastanie",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Eine Rosskastanie kann **bis 300 Jahre** alt werden. Ein junger Baum braucht also viel Geduld.",
+  "frage": "Wie alt kann sie werden?",
+  "antworten": [
+   "bis 300 Jahre",
+   "nur zehn Tage",
+   "über 100 000 Jahre"
+  ],
+  "quellen": "Wikipedia „Gewöhnliche Rosskastanie“"
+ },
+ {
+  "art": "zitterpappel",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Eine Zitterpappel wird im Schnitt nur etwa **100 Jahre** alt und ist schon mit 60 ausgewachsen.",
+  "frage": "Wann ist die Aspe etwa ausgewachsen?",
+  "antworten": [
+   "mit 60 Jahren",
+   "erst mit 500 Jahren",
+   "schon nach einer Woche"
+  ],
+  "quellen": "Wikipedia „Zitterpappel“",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 1,
+   "text": "Das Holz ist **hell, leicht und weich** und hat **kein Harz**. Darum macht man daraus gern **Saunabänke** und **Zündhölzer**. Früher machte man daraus auch **Prothesen**, **Koffer** und **Siebböden**."
+  }
+ },
+ {
+  "art": "grauerle",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Grauerlen haben **kleinere, kurzgestielte** Zäpfchen als Schwarzerlen, und ihre Knospen **kleben nicht**.",
+  "frage": "Wie sind ihre Zäpfchen im Vergleich?",
+  "antworten": [
+   "kleiner und kürzer gestielt",
+   "viel größer und lang gestielt",
+   "sie hat keine Zäpfchen, nur Nüsse"
+  ],
+  "quellen": "Wikipedia „Grau-Erle“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Blätter der Grauerle sind **spitz**, eiförmig, **doppelt gesägt** und unten **grauweiß filzig**. Bei der **Schwarzerle** sind die Blätter dagegen vorn **stumpf** oder eingekerbt."
+  }
+ },
+ {
+  "art": "grauerle",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Ihr Holz ähnelt dem der Schwarzerle: etwas **heller** und glänzender, sonst kaum anders.",
+  "frage": "Wie ist Grauerlenholz im Vergleich?",
+  "antworten": [
+   "heller und glänzender",
+   "schwarz wie Kohle",
+   "steinhart und unbrennbar"
+  ],
+  "quellen": "Wikipedia „Grau-Erle“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Kräftige, flache Wurzeln und viele **Wurzelausläufer** halten sie im **beweglichen Kies** fest. Sie breitet sich so zu ganzen Beständen aus. Deshalb befestigt man damit **rutschende Hänge**, Wildbäche und Kiesgruben."
+  }
+ }
+]

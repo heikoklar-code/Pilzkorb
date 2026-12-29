@@ -18,7 +18,7 @@ Quellen: LfL Bayern, Jutta Kotzi „Essbare Wildkräuter: Knoblauchsrauke“ (20
 1. Sie wächst im **Halbschatten** an **Waldrändern, Hecken**, Gebüschen und Mauern, auf **nährstoffreichem** Boden. Oft steht sie in großen Gruppen.
    - Frage: Wo findest du die Knoblauchsrauke?
    - ✔ im Halbschatten an Waldrändern und Hecken · ✘ in der prallen Sonne auf trockenen Sanddünen am Meer · ✘ nur im Wasser von Teichen
-2. Sie ist **zweijährig**: Im ersten Jahr bildet sie nur eine **Rosette** aus nierenförmigen Blättern. Erst im zweiten Jahr wächst ein bis **ein Meter** hoher Stängel mit Blüten.
+2. Sie ist **zweijährig**: Im ersten Jahr bildet sie nur eine **Rosette** aus nierenförmigen Blättern. Erst im zweiten Jahr wächst ein bis **ein Meter** hoher Stängel mit Blüten. Nach der Blüte und den Samen **stirbt sie ab**.
    - Frage: Wie sieht die Knoblauchsrauke im ersten Jahr aus?
    - ✔ nur eine Rosette aus nierenförmigen Blättern · ✘ schon ein Meter hoch mit Schoten · ✘ wie ein kleiner Strauch mit Dornen
 3. Sie blüht etwa von **April bis Juni**. Die **jungen Blätter im Frühjahr**, vor der Blüte, sind am zartesten und würzigsten.
@@ -34,24 +34,24 @@ Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (halbschattig bis schattig, nä
 2. Auch der **Bärlauch** riecht nach Knoblauch. Seine Blätter sind aber **lang und schmal** und kommen einzeln aus dem Boden. Die Knoblauchsrauke hat **rundliche Blätter an einem Stängel**.
    - Frage: Wie sehen die Blätter der Knoblauchsrauke im Vergleich zum Bärlauch aus?
    - ✔ rundlich, herz- bis nierenförmig, an einem Stängel · ✘ lang und schmal, einzeln aus dem Boden · ✘ nadelförmig wie bei der Fichte
-3. Am Waldrand wachsen viele Rosetten **dicht nebeneinander**. Zwischen der Knoblauchsrauke können **andere Jungpflanzen** stehen. Darum nimmt man **nie ganze Büschel**, sondern pflückt Blatt für Blatt.
-   - Frage: Wie erntest du Knoblauchsrauke richtig?
-   - ✔ Blatt für Blatt, jedes geprüft · ✘ ganze Büschel mit allem, was dazwischen wächst · ✘ mit der Sense die ganze Fläche
+3. Weiße Vierblatt-Blüten hat auch das **Wiesenschaumkraut**. Seine Blätter sind aber **gefiedert** und schmecken nach **Kresse**, nicht nach Knoblauch.
+   - Frage: Woran unterscheidest du das Wiesenschaumkraut?
+   - ✔ an gefiederten Blättern ohne Knoblauchgeruch · ✘ an runden Blättern, die stark nach Knoblauch riechen · ✘ an gelben Zungenblüten
 
-Quellen: quellen/wissen/gundermann.md (kriechend, vierkantig, blau-violette Lippenblüten, dort geprüft); t-online „Knoblauchsrauke und Gundermann: Verwechslungsgefahr“ (Wuchs, Blütenfarbe, Geruch); quellen/wissen/baerlauch.md (Blattform, dort geprüft); LfL Bayern, Kotzi „Knoblauchsrauke“.
+Quellen: quellen/wissen/gundermann.md (kriechend, vierkantig, blau-violette Lippenblüten, dort geprüft); t-online „Knoblauchsrauke und Gundermann: Verwechslungsgefahr“ (Wuchs, Blütenfarbe, Geruch); quellen/wissen/baerlauch.md (Blattform, dort geprüft); LfL Bayern, Kotzi „Knoblauchsrauke“; Wikipedia „Wiesen-Schaumkraut“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Sie lebt **zwei Jahre**: Im ersten Jahr nur **nierenförmige Blätter** am Boden, im zweiten schießt der **Blütenstängel** hoch, dann stirbt sie ab. Wer alle Pflanzen eines Jahrgangs erntet, nimmt ihr den Nachwuchs.
-   - Frage: Was passiert mit der Knoblauchsrauke nach ihrem zweiten Jahr?
-   - ✔ Die Pflanze stirbt ab. · ✘ Sie wird zum Strauch. · ✘ Sie treibt viele Jahre lang aus derselben Wurzel neu aus.
-2. Der Knoblauchduft kommt von einem **Senföl**, das erst entsteht, wenn die Zellen verletzt werden. Beim **Kochen verfliegt** der Geschmack. Darum gibt man die Blätter **roh** oder erst am Schluss dazu.
-   - Frage: Wann gibt man Knoblauchsrauke ins warme Essen?
-   - ✔ erst ganz am Schluss · ✘ gleich zu Beginn · ✘ nach dem Trocknen, lange gekocht
+1. An ihr lebt der stark gefährdete **Mehlfarbene Raukenspanner**, ein Falter. Lass darum immer ein paar Stängel stehen.
+   - Frage: Welcher seltene Falter braucht die Knoblauchsrauke?
+   - ✔ der Mehlfarbene Raukenspanner · ✘ der Totenkopfschwärmer aus Südeuropa · ✘ der Seidenspinner vom Maulbeerbaum
+2. Bei Regen werden ihre Samen **schleimig** und bleiben im **Fell von Tieren** hängen. So kommt sie weit herum.
+   - Frage: Wie reisen ihre Samen bei Regen weit?
+   - ✔ sie kleben im Fell von Tieren · ✘ sie fliegen an kleinen Fallschirmen davon · ✘ sie springen aus eigener Kraft über ganze Felder
 3. Der **Aurorafalter** legt meist nur **ein Ei** je Pflanze an die Blüte. Die Raupe frisst die **Schoten**. Wer alle Stängel mit Schoten abschneidet, nimmt ihr das Futter.
    - Frage: Welchen Teil der Knoblauchsrauke braucht die Aurorafalter-Raupe?
    - ✔ die Schoten · ✘ die Wurzel · ✘ die welken Blätter vom Vorjahr
 
-Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (zweijährig, nierenförmige Blätter, Senfölglycosid); Wikipedia „Knoblauchsrauke“ (Geschmack verfliegt beim Kochen); natur-in-nrw.de „Aurorafalter“ (Eiablage meist ein Ei je Pflanze, Raupe frisst Schoten).
+Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (zweijährig, nierenförmige Blätter, Senfölglycosid); Wikipedia „Knoblauchsrauke“ (Geschmack verfliegt beim Kochen); natur-in-nrw.de „Aurorafalter“ (Eiablage meist ein Ei je Pflanze, Raupe frisst Schoten); Wikipedia „Knoblauchsrauke“ (Raupen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die frischen Blätter würzen **Salat, Quark, Kräuterbutter, Aufstriche** und **Pesto**. Sie schmecken mild nach Knoblauch und etwas pfeffrig.
@@ -70,14 +70,14 @@ Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (Blätter, Blüten und Samen al
 1. Die Knoblauchsrauke gilt als eines der **ältesten heimischen Gewürze**. Im Mittelalter würzten vor allem **arme Leute** damit, denn sie wuchs **kostenlos** vor der Tür.
    - Frage: Warum war sie früher bei armen Leuten beliebt?
    - ✔ Sie war ein kostenloses Gewürz vor der Tür. · ✘ Sie ersetzte das teure Mehl. · ✘ Sie brannte lange im Ofen.
-2. Ihre kleinen **schwarzen Samen** dienten als billiger **Pfefferersatz** und für **Senf**. Man sammelt die Schoten, wenn sie reif werden, und lässt genug für die nächste Generation stehen.
-   - Frage: Wie sammelst du die Samen der Knoblauchsrauke richtig?
-   - ✔ reife Schoten nehmen und genug stehen lassen · ✘ die ganze Pflanze ausreißen · ✘ alle grünen Schoten schon im Frühling bis auf die letzte abpflücken
+2. Forscher fanden in **rund 6000 Jahre alten Kochgefäßen** an der Ostsee Spuren ihrer **Samen**: Schon damals würzte man damit, sogar Fleisch und Fisch.
+   - Frage: Wie lange würzt man schon mit Knoblauchsrauke?
+   - ✔ seit etwa 6000 Jahren · ✘ erst seit es Supermärkte mit Gewürzregalen gibt · ✘ seit etwa 100 Jahren
 3. Wofür man sie früher als Heilkraut nutzte, erfährst du in der **Heilkunde**. Die alte Sammlerregel für die Küche lautet: höchstens etwa **ein Drittel** der Blätter einer Pflanze nehmen.
    - Frage: Wie viel nimmt man nach der alten Sammlerregel?
    - ✔ höchstens etwa ein Drittel · ✘ die ganze Pflanze · ✘ alle Blätter, aber keine Blüten
 
-Quellen: Wikipedia „Knoblauchsrauke“ (ältestes heimisches Gewürz, Mittelalter, Samen wie Pfeffer); LfL Bayern, Kotzi „Knoblauchsrauke“ (Senf); Utopia „Knoblauchsrauke: Anwendung“ (Drittel-Regel).
+Quellen: Wikipedia „Knoblauchsrauke“ (ältestes heimisches Gewürz, Mittelalter, Samen wie Pfeffer); LfL Bayern, Kotzi „Knoblauchsrauke“ (Senf); Utopia „Knoblauchsrauke: Anwendung“ (Drittel-Regel); Saul u. a. 2013, PLoS ONE (PMC3749173).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine einzelne Pflanze kann sich **selbst bestäuben** und so auch ohne Nachbarn Samen bilden. Kräftige Pflanzen bringen **mehrere tausend** Samen. Darum reicht schon eine, um eine Stelle zu besiedeln.

@@ -47,7 +47,7 @@ Quellen: Wikipedia (englisch) „Anoplotrupes stercorosus“; Kanton Zug, Merkbl
 2. Die Larve frisst den Vorrat in ihrer Kammer und braucht rund **ein Jahr**: Sie überwintert, verpuppt sich im Frühjahr und wird im Sommer zum Käfer. Selbst Nachwuchs bekommt er erst **im Frühjahr darauf**.
    - Frage: Wie lange dauert die Entwicklung der Larve etwa?
    - ✔ ungefähr ein Jahr · ✘ ungefähr eine Woche · ✘ ungefähr zehn Jahre
-3. Die Gänge **lüften den Boden** und lassen **Wasser** besser einsickern. Der vergrabene Mist düngt genau dort, wo die Wurzeln sind.
+3. Die Gänge **lüften den Boden** und lassen **Wasser** besser einsickern. Der vergrabene Mist düngt genau dort, wo die Wurzeln sind. Für Mistkäfer ist Mist **Futter und Kinderstube**, durch sie wird er zu Dünger.
    - Frage: Was bewirken die Gänge im Boden?
    - ✔ Luft und Wasser gelangen besser hinein. · ✘ Der Boden wird steinhart und dicht. · ✘ Die Wurzeln der Bäume sterben ab.
 
@@ -67,9 +67,9 @@ Quellen: Offene Naturführer „Waldmistkäfer“; NABU Schwieberdingen-Hemminge
 Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmingen; Beiträge zur Naturkunde Niedersachsens 54 (Beobachtung von 1999).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Mist ist nur Dreck**“ stimmt nicht. Für Mistkäfer ist er **Futter und Kinderstube**, und durch sie wird er zu Dünger im Boden.
-   - Frage: Was passiert mit Kot dank der Mistkäfer?
-   - ✔ Er wird in den Boden eingearbeitet. · ✘ Er bleibt für immer oben liegen. · ✘ Er verwandelt sich in Steine.
+1. Ein verwandter **Pillendreher** rollt Dung zu **Kugeln**; die alten Ägypter verehrten ihn als Skarabäus.
+   - Frage: Was tut ein Pillendreher mit Dung?
+   - ✔ er rollt ihn zu Kugeln · ✘ er baut daraus Nester in Bäumen · ✘ er trägt ihn in Seen
 2. Der Mistkäfer kann **zirpen**. Hält man ihn behutsam in der Hand nahe ans **Ohr**, hört man seinen Protest. Er erzeugt ihn durch **Reiben** von Körperteilen. Danach setzt man ihn zurück.
    - Frage: Wie macht der Mistkäfer seine Zirptöne?
    - ✔ durch Reiben von Körperteilen · ✘ durch Pfeifen mit dem Mundwerkzeug · ✘ durch Schlagen auf den Boden
@@ -77,7 +77,7 @@ Quellen: Universität Würzburg, idw-Meldung 866056; NABU Schwieberdingen-Hemmin
    - Frage: Was klärt man vor einer Wurmkur?
    - ✔ mit einer Kotprobe, welche Tiere sie brauchen · ✘ mit dem Kalender, welcher Mond gerade ist · ✘ mit einer Waage, wie schwer der Mist ist
 
-Quellen: Offene Naturführer „Waldmistkäfer“; Kanton Zug, Merkblatt „Dungfauna“.
+Quellen: Offene Naturführer „Waldmistkäfer“; Kanton Zug, Merkblatt „Dungfauna“; Wikipedia „Skarabäus“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine große deutsche Studie zeigt: Der Waldmistkäfer stellt oft **über neun Zehntel** der Mistkäfer-Masse im Wald. Wo man die Käfer vom Kot fernhielt, ging der Abbau in kühleren Gegenden um **77 bis 91 Prozent** zurück.

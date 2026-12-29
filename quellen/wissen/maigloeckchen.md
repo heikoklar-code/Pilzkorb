@@ -31,14 +31,14 @@ Quellen: BfR-Giftgarten „Maiglöckchen“ (Blüte Mai bis Juni, rote Beeren ab
 1. Unter der Erde sind sie verschieden: **Bärlauch** wächst aus einer **kleinen länglichen Zwiebel**, das Maiglöckchen aus einer **waagerechten, dünnen Wurzel**. Im Wald gräbt man nicht nach. Das Merkmal hilft beim Umpflanzen im Garten oder beim Kauf von Pflanzen.
    - Frage: Was wächst beim Maiglöckchen unter der Erde?
    - ✔ eine waagerechte, dünne Wurzel ohne Zwiebel · ✘ eine längliche Zwiebel wie beim Bärlauch · ✘ eine dicke runde Knolle wie eine Kartoffel
-2. **Matt oder glänzend?** Bärlauch-Blätter sind unten **matt**, Maiglöckchen-Blätter unten **glänzend**. Auch das ist nur ein Merkmal von mehreren: Immer mehrere Merkmale zusammen prüfen.
-   - Frage: Wie ist die Unterseite eines Maiglöckchen-Blattes?
-   - ✔ glänzend · ✘ matt wie beim Bärlauch · ✘ dicht behaart
+2. Auch die giftige **Weißwurz** steht oft im selben Wald: Ihre Blätter sitzen **abwechselnd an einem Stängel**, die Glöckchen hängen darunter. Beim Maiglöckchen kommen meist **zwei Blätter** von unten.
+   - Frage: Woran unterscheidest du Weißwurz und Maiglöckchen?
+   - ✔ Weißwurz hat Blätter wechselweise am Stängel · ✘ Weißwurz hat nur ein einziges rundes Blatt am Boden · ✘ Weißwurz riecht kräftig nach Knoblauch
 3. Die Geruchsprobe gelingt nur **einmal sicher**, denn danach riechen die Finger selbst nach Knoblauch. Darum zwischendurch **Hände abwischen** und jedes Blatt einzeln prüfen.
    - Frage: Warum soll man beim Bärlauch-Sammeln zwischendurch die Hände abwischen?
    - ✔ damit der Knoblauchgeruch an den Fingern nicht täuscht · ✘ damit die Blätter nicht welken · ✘ weil Bärlauch die Haut verbrennt
 
-Quellen: t-online „Bärlauch oder giftige Maiglöckchen“ (Zwiebel, Blattunterseite, Hüllblatt); BfR „Geruchstest mit Tücken“; NABU „Leckerer Bärlauch hat giftige Doppelgänger“.
+Quellen: t-online „Bärlauch oder giftige Maiglöckchen“ (Zwiebel, Blattunterseite, Hüllblatt); BfR „Geruchstest mit Tücken“; NABU „Leckerer Bärlauch hat giftige Doppelgänger“; quellen/wissen/baerlauch.md Stufe 7 (Weißwurz, dort geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Im Maiglöckchen stecken **Herzglykoside** wie beim Fingerhut. Sie stören eine **Salzpumpe in den Herzzellen**. Etwa eine halbe Stunde bis drei Stunden nach dem Essen kommen Übelkeit, Erbrechen, Durchfall, **Sehstörungen**, und bei größeren Mengen gerät der **Herzschlag aus dem Takt**.

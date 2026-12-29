@@ -28,7 +28,7 @@ Quellen: NABU „Vogelporträt Gimpel“.
 Quellen: NABU „Vogelporträt Gimpel“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Sein häufigster Ruf ist ein weiches, **pfeifendes „düüh“**.
+1. Sein häufigster Ruf ist ein weiches, **pfeifendes „düüh“**. Sein **wilder Gesang** ist leise, mit pfeifenden, knarrenden und krächzenden Lauten.
    - Frage: Wie klingt sein Ruf meist?
    - ✔ weiches Pfeifen · ✘ lautes Krächzen · ✘ Trommeln am Holz
 2. Der **Buchfink** hat eine **rotbraune** Brust und **keine** schwarze Kappe.
@@ -73,11 +73,11 @@ Quellen: Wikipedia „Gimpel“ (Nistplatz, Brutzeit, Lieblingssamen); BTO „Bu
 2. Sprichwort: **„Ein dummer Gimpel.“** Geprüft stimmt das nicht: Wer eine Melodie **im Ganzen** erfasst und sogar **etwas höher** richtig nachsingt, ist nicht dumm.
    - Frage: Stimmt der Spott vom dummen Gimpel?
    - ✔ Nein, er lernt Melodien erstaunlich gut. · ✘ Ja, er kann gar nichts lernen. · ✘ Ja, er findet kein Futter.
-3. Sein **wilder Gesang** ist leise, mit pfeifenden, knarrenden und krächzenden Lauten. Verlass dich beim Suchen auf den **Ruf** „düüh“, nicht auf lautes Singen.
-   - Frage: Woran findest du den Gimpel eher?
-   - ✔ am weichen Ruf „düüh“ · ✘ an lautem Gesang vom Dach · ✘ am Trommeln auf Holz
+3. Draußen wird ein Gimpel höchstens **sechs bis acht Jahre** alt. In Gefangenschaft sind bis zu 17 möglich.
+   - Frage: Wie alt wird ein Gimpel draußen höchstens?
+   - ✔ sechs bis acht Jahre · ✘ nur einen Monat · ✘ weit über hundert Jahre
 
-Quellen: Güttinger u. a. (2002), Journal of Ornithology (Melodielernen); NABU „Vogelporträt Gimpel“ (Käfighaltung, Ruf); Wikipedia „Gimpel“ (Gesang); Bundesnaturschutzgesetz § 44
+Quellen: Güttinger u. a. (2002), Journal of Ornithology (Melodielernen); NABU „Vogelporträt Gimpel“ (Käfighaltung, Ruf); Wikipedia „Gimpel“ (Gesang); Bundesnaturschutzgesetz § 44; Wikipedia „Gimpel (Art)“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Partner werben sanft: Das Männchen **bietet einen Halm an**, beide schnäbeln, dann **füttert** er sie. Sie bettelt dabei wie ein Jungvogel.

@@ -21,7 +21,7 @@ Quellen: gartenjournal.net „Giersch-Verwechslung“ (Dreierregel, dreikantiger
 2. Die besten Blätter erntet man **von März bis Mai**, solange sie **jung, hellgrün und glänzend** sind und noch nicht ganz entfaltet. Später werden sie herb und zäh.
    - Frage: Wann sind Giersch-Blätter am zartesten?
    - ✔ im Frühling, wenn sie jung und hellgrün sind · ✘ im Hochsommer, wenn sie groß und dunkelgrün sind · ✘ im Winter unter dem Schnee
-3. Er blüht etwa **von Mai bis Juli** mit **weißen Dolden**. Mit der Blüte endet die beste Erntezeit. Schneidet man ihn ab, treibt er **neue, junge Blätter** nach, die man wieder ernten kann.
+3. Er blüht etwa **von Mai bis Juli** mit **weißen Dolden**. Mit der Blüte endet die beste Erntezeit. Schneidet man ihn ab, treibt er **neue, junge Blätter** nach, die man wieder ernten kann. Die Wurzeln, die du ausgräbst, gehören **nicht auf den Kompost**, sonst treiben sie dort wieder aus.
    - Frage: Wie bekommt man auch im Sommer junge Giersch-Blätter?
    - ✔ die Pflanzen abschneiden, dann treiben neue Blätter nach · ✘ gar nicht, Giersch wächst nur einmal · ✘ die Blüten essen statt der Blätter
 
@@ -60,11 +60,11 @@ Quellen: AGES „Gefleckter Schierling“; DocCheck Flexikon „Gefleckter Schie
 2. Junge Blätter enthalten viel **Vitamin C** und **Kalium**, deutlich mehr als viele Salate aus dem Laden. Darum war Giersch früher ein wertvolles Frühlingsgemüse nach dem langen Winter. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Was steckt reichlich in jungen Giersch-Blättern?
    - ✔ Vitamin C und Kalium · ✘ Alkohol · ✘ gar nichts, er ist nur Füllung
-3. Ernten ist **kein Bekämpfen**: Wer die Blätter erntet, regt die Pflanze sogar zum Nachwachsen an. Wer ihn loswerden will, gräbt die Wurzeln gründlich aus. Diese gehören **nicht auf den Kompost**, sonst treiben sie dort wieder aus.
-   - Frage: Wohin kommen ausgegrabene Giersch-Wurzeln?
-   - ✔ nicht auf den Kompost, sonst wachsen sie weiter · ✘ auf den Kompost, da verrotten sie sofort · ✘ zurück ins Beet als Dünger
+3. Nicht nur die jungen Blätter taugen: Auch die **Blattstiele und Blütentriebe** kann man als **Gemüse** garen, und die **weißen Blüten** schmücken den Salat, sofern du die Pflanze sicher erkannt hast.
+   - Frage: Was kann man vom Giersch außer den Blättern essen?
+   - ✔ Stiele, Blütentriebe und Blüten · ✘ nur die Wurzeln, roh direkt aus dem Beet gezogen · ✘ nichts, alles außer dem Blatt ist giftig
 
-Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, Verwendung); NABU „Giersch im Porträt“; Ernährungs Umschau 5/2013; Gelbe Seiten Ratgeber und Hornbach „Giersch bekämpfen“ (Wurzeln nicht kompostieren); Ökotest „Giersch bekämpfen“ (Ernten regt Wachstum an).
+Quellen: LfL Bayern „Wildkräuter: Giersch“ (Kotzi, ältestes Wildgemüse, Verwendung); NABU „Giersch im Porträt“; Ernährungs Umschau 5/2013; Gelbe Seiten Ratgeber und Hornbach „Giersch bekämpfen“ (Wurzeln nicht kompostieren); Ökotest „Giersch bekämpfen“ (Ernten regt Wachstum an); Wikipedia „Giersch“ (Verwendung).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Ein bekannter Gärtnerrat: Auf einer Fläche voller Giersch ein Jahr lang **Kartoffeln** anbauen. Ihr dichtes Laub nimmt ihm **Licht und Nährstoffe**. Prüfen: Das **schwächt** den Giersch, ganz weg ist er aber nur, wenn man beim Ernten auch die **Wurzelstücke** ausliest.
@@ -83,13 +83,13 @@ Quellen: Hornbach „Giersch bekämpfen“ (Essig, Salz, kochendes Wasser); Utop
 1. Der Kennerblick auf die Blüte: Giersch hat **weder Hülle noch Hüllchen**, also keine kleinen Blättchen unter der Dolde und den Döldchen. **Schierling, Hundspetersilie, Engelwurz und Kälberkropf** haben welche.
    - Frage: Was fehlt beim Giersch unter Dolde und Döldchen?
    - ✔ jede Art von Hüllblättchen · ✘ die Stiele der einzelnen Blüten · ✘ die grünen Fruchtansätze
-2. Wer Giersch weitergibt, lehrt die **ganze Prüfkette**: Blattstiel **dreikantig und nicht hohl**, Pflanze **kahl**, Blatt **drei mal drei**, Geruch nach Möhre. Fehlt **ein** Punkt, bleibt die Pflanze stehen.
-   - Frage: Ein Blattstiel ist rund und hohl. Was tust du?
-   - ✔ stehen lassen, das ist nicht sicher Giersch · ✘ mitnehmen, wenn es nach Möhre riecht · ✘ mitnehmen, wenn die Blätter gesägt sind
+2. Auch **Kaninchen und Meerschweinchen** fressen Giersch sehr gern, darum heißt er mancherorts „Kaninchenfutter“. Gib ihnen nur, was du **sicher** erkannt hast, frisch und von ungespritztem Boden.
+   - Frage: Wem schmeckt Giersch außer dir besonders?
+   - ✔ Kaninchen und Meerschweinchen · ✘ nur Katzen, die ihn statt Gras fressen · ✘ keinem Tier, er ist zu bitter
 3. Blühender Giersch ist ein **Insektenmagnet**: **31 Wildbienen-** und **85 Schwebfliegen-Arten** sind an ihm nachgewiesen. Eine Ecke darf stehen bleiben. In der freien Natur gilt nur **kleine Menge** für den Eigenbedarf.
    - Frage: Wem nützt ein blühender Giersch besonders?
    - ✔ vielen Schwebfliegen und Wildbienen · ✘ vor allem Fischen im Gartenteich · ✘ niemandem, seine Blüten sind leer
 
-Quellen: überlebenskunst.at „Liste Hülle und Hüllchen bei Doldenblütlern“; Universität Bayreuth, BayCEER „Aegopodium podagraria“ (ohne Hülle und Hüllchen, Blattstiel dreikantig und nicht hohl, kahl); LfL Bayern „Wildkräuter: Giersch“; naturadb (nach FloraWeb); Bundesnaturschutzgesetz § 39 Absatz 3.
+Quellen: überlebenskunst.at „Liste Hülle und Hüllchen bei Doldenblütlern“; Universität Bayreuth, BayCEER „Aegopodium podagraria“ (ohne Hülle und Hüllchen, Blattstiel dreikantig und nicht hohl, kahl); LfL Bayern „Wildkräuter: Giersch“; naturadb (nach FloraWeb); Bundesnaturschutzgesetz § 39 Absatz 3; Wikipedia „Giersch“ (Futter).
 
 (Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 überarbeitet und geprüft am 24.12.2026.)

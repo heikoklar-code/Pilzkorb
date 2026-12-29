@@ -96,14 +96,14 @@
   "art": "gallenroehrling",
   "stufe": 3,
   "nr": 1,
-  "fakt": "Schneidest du ihn längs durch, wird das weiße Fleisch **oben im Stiel langsam rosa**. Beim Steinpilz bleibt es weiß.",
-  "frage": "Wo wird der aufgeschnittene Gallenröhrling langsam rosa?",
+  "fakt": "Auch die **Grundfarbe des Stiels** hilft: Beim Gallenröhrling ist er **gelblich ockerbraun**, darauf liegt das dunkle Netz.",
+  "frage": "Welche Grundfarbe hat sein Stiel?",
   "antworten": [
-   "oben im Stiel",
-   "nur außen auf der Hutmitte, sobald die Sonne darauf scheint",
-   "nirgends, er wird immer grün"
+   "gelblich ockerbraun",
+   "leuchtend blau mit roten Punkten",
+   "tiefschwarz und glänzend"
   ],
-  "quellen": "Wikipedia „Gemeiner Gallenröhrling“ (Verfärbung an der Stielspitze)"
+  "quellen": "Wikipedia „Gemeiner Gallenröhrling“"
  },
  {
   "art": "gallenroehrling",

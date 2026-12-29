@@ -70,14 +70,14 @@ Quellen: LWF Wissen 84 „Beiträge zur Robinie“ (etwa 200 kg Honig je Hektar,
 1. Alter Brauch: Robinien wurden gezielt auf **Sandflächen** und nach dem Krieg auf **Trümmerbergen** gepflanzt, weil sie den Boden **festhalten** und **düngen**. Prüfen: Das funktioniert, aber die Robinie bleibt nicht dort. Von solchen Pflanzungen aus hat sie sich auf **Trockenrasen** und **Dünen** ausgebreitet. Wer heute begrünt, nimmt lieber **heimische** Pflanzen.
    - Frage: Was ist der Haken an alten Robinien-Pflanzungen auf Sandflächen?
    - ✔ Die Robinie hat sich von dort auf wertvolle Trockenrasen ausgebreitet. · ✘ Die Robinie ist dort sofort erfroren. · ✘ Der Sand ist davon giftig geworden.
-2. Alter Handgriff: Im **Weinbau** nahm man Robinienholz für die **Rebpfähle**, die jahrelang im Boden stecken. Prüfen: Das stimmt. Robinienholz hält im Freien sehr lange, auch **ohne Gift** zum Streichen. So spart man **Holzschutzmittel**.
-   - Frage: Warum ist ein Robinienpfahl im Garten eine gute Wahl?
-   - ✔ Er hält lange, auch ohne Holzschutzmittel. · ✘ Er fault schon nach einem einzigen Winter weg. · ✘ Er wächst wieder an und blüht.
-3. Alte Meinung: **„Ein Baum mehr ist immer gut für die Natur.“** Prüfen: Auf **Trockenrasen**, Sandflächen und Felsen stimmt das nicht. Dort verdrängt die Robinie **seltene Pflanzen und Insekten**. Man pflanzt sie dort nicht und lässt Fachleute bestehende Bäume entfernen.
-   - Frage: Wer soll Robinien auf einem Trockenrasen entfernen?
-   - ✔ Fachleute · ✘ jeder Spaziergänger · ✘ die Schafe, indem man sie dort ein paar Tage lang weiden lässt
+2. Robinienhonig (im Handel „Akazienhonig“) **kristallisiert nur langsam**, weil er viel Fruchtzucker enthält.
+   - Frage: Was ist am Robinienhonig besonders?
+   - ✔ er bleibt lange flüssig · ✘ er ist immer hart wie Stein · ✘ er schmeckt bitter nach Rinde
+3. Freistehend wird die Robinie **12 bis 20**, im Wald 20 bis 30 Meter hoch.
+   - Frage: Wie hoch wird sie freistehend?
+   - ✔ 12 bis 20 Meter · ✘ höchstens 1 Meter · ✘ über 150 Meter
 
-Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean Robin 1601); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“; waldwissen.net „Management der invasiven Robinie“.
+Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean Robin 1601); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“; waldwissen.net „Management der invasiven Robinie“; Wikipedia „Gewöhnliche Robinie“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Eine Robinie loszuwerden ist schwer. Fachleute **ringeln** sie: Sie schälen im Sommer einen breiten Rindenstreifen ab und lassen einen **schmalen Steg** stehen. Der Baum stirbt so langsam und treibt **weniger** aus. Erst Jahre später wird er gefällt. ⚠ Das gehört in die Hand von **Fachleuten** und nur mit Erlaubnis des Eigentümers.

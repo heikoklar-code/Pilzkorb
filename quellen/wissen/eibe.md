@@ -5,10 +5,10 @@ Kategorie: Bäume · Bild im Spiel: `eibe` · Sehr giftig: Nur der rote Samenman
 1. Die Eibe hat **weiche, flache Nadeln**. Oben sind sie **dunkelgrün und glänzend**, unten **hellgrün**, aber **ohne klare weiße Streifen**. Sie trägt **keine Zapfen**, sondern im Spätsommer **rote, becherförmige Früchte**.
    - Frage: Woran erkennst du eine Eibe?
    - ✔ weiche, flache Nadeln ohne weiße Streifen und rote Becherfrüchte · ✘ stechende Nadeln und hängende Zapfen · ✘ Nadeln in Büscheln und aufrechte Zapfen
-2. **Alle Teile** der Eibe sind **giftig**: Nadeln, Holz, Rinde und der **Samen**. Nur der **rote, fleischige Samenmantel** ist ungiftig. Der Samen in seiner Mitte ist giftig, besonders wenn man ihn **zerkaut**.
+2. **Alle Teile** der Eibe sind **giftig**: Nadeln, Holz, Rinde und der **Samen**. Nur der **rote, fleischige Samenmantel** ist ungiftig. Der Samen in seiner Mitte ist giftig, besonders wenn man ihn **zerkaut**. Auch das **Holz** ist giftig: Beim Sägen Staubmaske tragen, aus Eibe keine Kochlöffel oder Becher machen.
    - Frage: Welcher Teil der Eibe ist NICHT giftig?
    - ✔ nur der rote Samenmantel ohne den Samen · ✘ die Nadeln · ✘ der Samen in der roten Frucht
-3. Schon **50 bis 100 Gramm Nadeln** können für einen Menschen **tödlich** sein. Das Gift wirkt aufs **Herz**. Es gibt **kein Gegengift**. Darum: Eibe nie in den Mund nehmen und bei Verdacht sofort den **Giftnotruf** anrufen.
+3. Schon **50 bis 100 Gramm Nadeln** können für einen Menschen **tödlich** sein. Das Gift wirkt aufs **Herz**. Es gibt **kein Gegengift**. Darum: Eibe nie in den Mund nehmen und bei Verdacht sofort den **Giftnotruf** anrufen. Die Gifte (Taxine) lassen den Puls **unregelmäßig und langsam** werden.
    - Frage: Was tust du, wenn jemand Eibennadeln gegessen hat?
    - ✔ sofort den Giftnotruf anrufen · ✘ abwarten, ob es schlimmer wird · ✘ ein paar Beeren dazu essen, die helfen
 
@@ -67,22 +67,22 @@ Quellen: LWF Bayern, LWF Wissen 10 „Eibenfrüchte als Vogelnahrung“ (Drossel
 Quellen: BfR „Giftpflanzen im Garten: Europäische Eibe“; gesund.bund.de „Erste Hilfe bei Vergiftungen“; Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Trocknen und Kochen ändern den Gehalt nicht; verzögerte Zeichen beim Rind); Wikipedia „Europäische Eibe“ (Dosis beim Pferd); Bezirksamt Hamburg-Wandsbek „Giftpflanze des Jahres: Eibe“ (Pferdetode durch Schnittgut).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Meinung: **„Was das Reh frisst, ist auch für mein Vieh gut.“** Prüfen: Bei der Eibe ist das ein **tödlicher Irrtum**. Rehe und Hirsche vertragen das Gift, **Pferde, Rinder und Schafe** aber nicht.
-   - Frage: Rehe fressen Eiben ohne Schaden. Was folgt daraus für Pferde?
-   - ✔ Nichts, für Pferde bleibt die Eibe tödlich · ✘ Dann dürfen Pferde sie auch fressen · ✘ Pferde vertragen sie sogar noch besser
+1. Schon der Steinzeitmensch **Ötzi** hatte einen **Eibenbogen**, rund 1,80 m lang.
+   - Frage: Welches Holz hatte Ötzis Bogen?
+   - ✔ Eibe · ✘ Pappel · ✘ Tannenholz aus dem Tal
 2. Die alten **Bogenbauer** nutzten zwei Holzschichten in einem Stab. Das gelbliche **Splintholz** außen lässt sich gut **dehnen** und kam auf die Vorderseite. Das rotbraune **Kernholz** hält **Druck** aus und zeigte zum Schützen. So hat die Eibe den verleimten Bogen schon von Natur aus eingebaut.
    - Frage: Welche Holzschicht zeigt beim Eibenbogen vom Schützen weg?
    - ✔ der helle, dehnbare Splint · ✘ der dunkle, druckfeste Kern · ✘ die abgeschälte äußere Rinde
-3. Eibenholz lässt sich schön schnitzen und drechseln, aber auch das **Holz ist giftig**. Beim Sägen und Schleifen trägt man eine **Staubmaske** und saugt den Staub ab. Aus Eibe macht man keine **Kochlöffel, Brettchen oder Becher**.
-   - Frage: Was beachtest du, wenn du Eibenholz bearbeitest?
-   - ✔ Staubmaske tragen und kein Küchengerät daraus machen · ✘ Nichts, denn giftig sind nur Nadeln und Samen · ✘ Das Holz vorher einen Tag in Milch einlegen
+3. Die „**Fortingall-Eibe**“ in Schottland wird auf **3000 bis 5000 Jahre** geschätzt. Sie gilt als ältester Baum Europas.
+   - Frage: Wie alt schätzt man die Fortingall-Eibe?
+   - ✔ 3000 bis 5000 Jahre · ✘ höchstens 50 Jahre · ✘ eine Milliarde Jahre
 
 Quellen: Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich); Universität Göttingen, „Wie es unter der Rinde aussieht: Eibe“ (Splint zugbelastbar, Kern druckbelastbar, Bogenbau); hausjournal.net „Eigenschaften von Eibenholz“ (Holz giftig, kein Lebensmittelkontakt, Maske); BfR „Giftpflanzen im Garten: Europäische Eibe“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Gifte der Eibe, die **Taxine**, blockieren am **Herzmuskel** die Kanäle für **Natrium und Calcium**. Das sind die winzigen Schleusen, die den Herzschlag takten. Der Puls wird **unregelmäßig und langsam** und das Herz kann stehen bleiben. Ein **Gegengift gibt es nicht**, darum zählt jede Minute.
-   - Frage: Wie wirkt das Eibengift vor allem?
-   - ✔ Es stört den Takt des Herzens · ✘ Es löst die roten Blutkörperchen auf · ✘ Es verätzt nur die Haut und die Lippen
+1. Junge Eiben brauchen unter guten Bedingungen **10 bis 20 Jahre**, bis sie den Rehen entwachsen sind. So lange helfen **Zäune**.
+   - Frage: Wie lange braucht eine junge Eibe aus dem Verbiss?
+   - ✔ 10 bis 20 Jahre · ✘ nur einen Sommer · ✘ keine Minute
 2. Alte Eiben werden oft **falsch eingeschätzt**. Stirbt der Stamm innen ab, wachsen ringsum neue Triebe hoch und **verschmelzen** zu einem sogenannten **Scheinstamm**. Ein dicker oder hohler Stamm verrät darum das Alter nicht sicher. Selbst Fachleute geben bei sehr alten Eiben oft eine **weite Spanne** an.
    - Frage: Warum ist das Alter einer sehr alten Eibe schwer zu bestimmen?
    - ✔ Ihr Stamm kann aus verwachsenen Trieben bestehen · ✘ Eiben bilden überhaupt keine Jahrringe aus · ✘ Sie wirft jedes Jahr ihre ganze Rinde ab
@@ -90,6 +90,6 @@ Quellen: Wikipedia „Europäische Eibe“ (Reh- und Rotwild unempfindlich); Uni
    - Frage: Darfst du eine kleine wilde Eibe für deinen Garten ausgraben?
    - ✔ Nein, wild wachsende Eiben sind geschützt · ✘ Ja, solange sie kleiner als ein Meter ist · ✘ Ja, aber nur in den Wintermonaten
 
-Quellen: Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Taxine blockieren Natrium- und Calciumkanäle); waldwissen.net „Die Eibe (Taxus baccata)“ (Scheinstämme, hohes Alter); echo24.de zur Altersbestimmung einer Allgäuer Eibe per Bohrspan (Spanne 900 bis 1.300 Jahre); Rote Liste der Farn- und Blütenpflanzen 2018; Wikipedia „Europäische Eibe“ (BArtSchV).
+Quellen: Universität Zürich, Giftpflanzen-Datenbank „Taxus baccata“ (Taxine blockieren Natrium- und Calciumkanäle); waldwissen.net „Die Eibe (Taxus baccata)“ (Scheinstämme, hohes Alter); echo24.de zur Altersbestimmung einer Allgäuer Eibe per Bohrspan (Spanne 900 bis 1.300 Jahre); Rote Liste der Farn- und Blütenpflanzen 2018; Wikipedia „Europäische Eibe“ (BArtSchV); Wikipedia „Europäische Eibe“; Zaun als Schutz allgemein bekannt ⚠.
 
 (Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

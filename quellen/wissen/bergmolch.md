@@ -18,7 +18,7 @@ Quellen: NABU „Der Bergmolch“ (Größe, Färbung, Schutzstatus). ⚠ Hautemp
 1. Er lebt in **waldreichen** Gegenden, vor allem im **mittleren und südlichen** Deutschland.
    - Frage: Wo kommt er vor allem vor?
    - ✔ in Wäldern im Süden und in der Mitte · ✘ nur an der Nordsee · ✘ nur in Großstädten ohne Wasser
-2. Im **Frühjahr** ist er im **Wasser** zum Laichen, ab **Mai** wechselt er an Land.
+2. Im **Frühjahr** ist er im **Wasser** zum Laichen, ab **Mai** wechselt er an Land. Von etwa **Juni bis März** lebt er meist an Land, oft 100 bis 1000 m um das Gewässer. Wer nur den Teich schützt, schützt ihn halb.
    - Frage: Wann geht er zum Laichen ins Wasser?
    - ✔ im Frühjahr · ✘ im Winter · ✘ im Spätherbst
 3. An **Land** ist er meist **nachts** unterwegs und versteckt sich tagsüber an kühlen, feuchten Orten **nah am Gewässer**.
@@ -60,7 +60,7 @@ Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkbla
 2. Tiere **nicht aussetzen** oder umsiedeln: Er findet selbst ein passendes Gewässer.
    - Frage: Darfst du Molche in deinen Teich holen?
    - ✔ Nein, sie kommen von selbst. · ✘ Ja, so viele wie möglich. · ✘ Ja, im Eimer aus einem Waldtümpel.
-3. **Laub und Totholz** am Teich geben Verstecke und Winterplätze.
+3. **Laub und Totholz** am Teich geben Verstecke und Winterplätze. Er braucht **Totholz, Stümpfe, Steinhaufen und Mauslöcher** als Verstecke.
    - Frage: Was hilft ihm am Teich?
    - ✔ Laub und Totholz liegen lassen · ✘ alles kahl räumen · ✘ den Rand betonieren
 
@@ -70,14 +70,14 @@ Quellen: NABU „Der Bergmolch“ (Teich ohne Fische); Bundesnaturschutzgesetz �
 1. Alte Meinung: **„Molche sind kleine Drachen mit Gift.“** Für Menschen ist der Bergmolch harmlos. Wer ein Tier doch berührt hat, **wäscht die Hände** und fasst sich vorher nicht ins Gesicht.
    - Frage: Was ist von der Angst vor Molchgift zu halten?
    - ✔ Er ist harmlos, Händewaschen nach Kontakt genügt. · ✘ Sein Biss ist so gefährlich wie der einer Kreuzotter. · ✘ Schon sein Anblick im Teich zeigt giftiges Wasser an.
-2. „**Ein Molch ist ein Wassertier**“ stimmt nur zum Teil. Von etwa Juni bis März lebt er meist **an Land**, oft 100 bis 1 000 Meter rund ums Gewässer. Wer nur den Teich schützt, schützt ihn nur halb.
-   - Frage: Wo verbringt der Bergmolch den größten Teil des Jahres?
-   - ✔ an Land im Umkreis seines Gewässers · ✘ ganzjährig am Grund seines Teiches · ✘ im Sommer in großen Flüssen und Seen
-3. Ein „**aufgeräumter**“ Waldrand oder Garten galt als ordentlich. Für den Molch fehlen dann **Totholz, Baumstümpfe, Steinhaufen und Mauslöcher**, in denen er sich tagsüber und im Winter verbirgt.
-   - Frage: Was hilft dem Molch im Winter?
-   - ✔ Totholz und Steinhaufen liegen lassen · ✘ das Laub vollständig wegräumen · ✘ alle Löcher im Boden zuschütten
+2. An Land frisst der Bergmolch **Insekten, Würmer, Asseln und Spinnen**.
+   - Frage: Was frisst er an Land?
+   - ✔ Insekten, Würmer und Spinnen · ✘ nur Gras und Blätter · ✘ ausschließlich Pilze
+3. Ein Bergmolch kann **über 25 Jahre** alt werden. ⚠ Draußen erreichen das wohl nur wenige.
+   - Frage: Wie alt kann er werden?
+   - ✔ über 25 Jahre · ✘ höchstens ein paar Wochen · ✘ mehrere hundert Jahre
 
-Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt a122; NABU „Der Bergmolch“. ⚠ Händewaschen ist allgemeine Vorsicht bei Amphibien.
+Quellen: waldwissen.net „Prächtiger Unterwasserdrache“; LWF Bayern, Merkblatt a122; NABU „Der Bergmolch“. ⚠ Händewaschen ist allgemeine Vorsicht bei Amphibien; LWF Bayern „Lurch des Jahres“; LARS e.V. „Lebenserwartung heimischer Amphibien“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der eingeschleppte Hautpilz **Salamanderfresser** (kurz **Bsal**) befällt Molche und Salamander, in Bayern seit 2020 nachgewiesen. Tiere mit **Wunden in der Haut** nicht anfassen, **fotografieren und der Naturschutzbehörde melden**. Stiefel danach reinigen, desinfizieren und trocknen.

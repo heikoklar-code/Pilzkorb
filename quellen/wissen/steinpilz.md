@@ -15,7 +15,7 @@ Kategorie: Pilze · Bild im Spiel: `stein`
 Quellen: Deutsche Gesellschaft für Mykologie (DGfM); NABU „Auf geht’s in die Pilze“; BfR „Pilze: Verwechslungen können lebensgefährlich sein“.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Er wächst unter **Fichten, Buchen, Eichen und Kiefern**, denn er braucht lebende Bäume als Partner. Wo auch Fliegenpilze stehen, ist er oft nicht weit.
+1. Er wächst unter **Fichten, Buchen, Eichen und Kiefern**, denn er braucht lebende Bäume als Partner: Der Pilz bringt dem Baum Wasser und Mineralstoffe, der Baum gibt ihm **Zucker**. Darum lässt er sich nicht züchten. Wo auch Fliegenpilze stehen, ist er oft nicht weit.
    - Frage: Wo findet man Steinpilze?
    - ✔ im Wald unter Fichten, Buchen, Eichen oder Kiefern · ✘ auf Wiesen ohne Bäume · ✘ auf totem Holz
 2. Die Hauptzeit ist der **Spätsommer und Herbst**, wenn es warm und feucht ist, einige Tage nach kräftigem Regen.
@@ -41,9 +41,9 @@ Quellen: DGfM; NABU; gartenjournal.net „Pilze ernten“.
 Quellen: DGfM; DocCheck Flexikon „Sekundäre Pilzvergiftung“; Wikipedia „Gallenröhrling“, „Satans-Röhrling“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Pilz und Baum sind Partner: Der Pilz bringt dem Baum **Wasser und Mineralstoffe**, der Baum gibt ihm **Zucker**. Darum gibt es Steinpilze nur bei lebenden Bäumen und nicht aus der Zucht.
-   - Frage: Was bekommt der Steinpilz von seinem Baum?
-   - ✔ Zucker · ✘ Licht · ✘ Holz
+1. Steinpilze fruchten am meisten in Wäldern, die etwa **20 bis 40 Jahre** alt sind. Wo die Kronen dicht schließen und das Laub dick liegt, kommen weniger. Such deshalb an **lichten Stellen, Wegrändern und Waldsäumen**.
+   - Frage: Wo lohnt sich die Steinpilzsuche besonders?
+   - ✔ an lichten Stellen in nicht zu alten Wäldern · ✘ im dunkelsten, dichtesten Bestand mit dicker Laubschicht · ✘ mitten auf einem frisch gepflügten Acker
 2. Was wir pflücken, ist nur der **Fruchtkörper**. Der eigentliche Pilz ist ein Geflecht im Boden. Man dreht den Pilz vorsichtig heraus oder schneidet ihn dicht ab und **deckt die Stelle wieder zu**, damit das Geflecht nicht austrocknet.
    - Frage: Warum deckt man die Erntestelle wieder zu?
    - ✔ damit das Geflecht im Boden nicht austrocknet · ✘ damit niemand den Platz findet · ✘ damit keine Tiere hineinfallen
@@ -51,7 +51,7 @@ Quellen: DGfM; DocCheck Flexikon „Sekundäre Pilzvergiftung“; Wikipedia „G
    - Frage: Wie stark war der Steinpilz zuletzt meist mit Cäsium belastet?
    - ✔ eher niedrig · ✘ am stärksten von allen · ✘ überhaupt nie
 
-Quellen: Wikipedia „Mykorrhiza“; NABU „Tipps fürs Sammeln“; Bundesamt für Strahlenschutz, Pilzbericht BfS-78-26 (2026: Messwerte, Bodenschicht des Myzels, 250 g pro Woche).
+Quellen: Wikipedia „Mykorrhiza“; NABU „Tipps fürs Sammeln“; Bundesamt für Strahlenschutz, Pilzbericht BfS-78-26 (2026: Messwerte, Bodenschicht des Myzels, 250 g pro Woche); Wikipedia „Gemeiner Steinpilz“ (Waldalter, Kronendach, Streu).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Ein **weißer, später goldgelber Überzug** ist der **Goldschimmel**, ein Pilz, der Röhrlinge befällt. Das Fleisch wird weich und schmierig. Befallene Pilze **nicht essen**.

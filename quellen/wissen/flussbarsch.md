@@ -34,11 +34,11 @@ Quellen: Kanton Solothurn „Fischarten erkennen“; Anglerverband Niedersachsen
 2. Der **Zander** gehört zur selben Familie. Er ist **viel schlanker**, hat große, glasige Augen und **lange Fangzähne**. Für den Zander gelten meist eine Schonzeit und ein Mindestmaß, darum muss man ihn sicher vom Barsch unterscheiden. ⚠ Die Werte regelt jedes Land.
    - Frage: Woran erkennst du den Zander neben dem Barsch?
    - ✔ schlanker Körper, glasige Augen und lange Fangzähne · ✘ rote Flossen und ein runder Körper · ✘ gar keine Flossen
-3. Der Flussbarsch hat **zwei getrennte Rückenflossen**: Die vordere hat **spitze Stacheln**, die hintere ist **weich**. Das hilft beim Bestimmen und beim sicheren Anfassen.
-   - Frage: Wie sehen die Rückenflossen des Flussbarsches aus?
-   - ✔ zwei getrennte, die vordere mit spitzen Stacheln · ✘ eine einzige lange, weiche Flosse ohne jede Stacheln · ✘ gar keine Rückenflosse
+3. Angler unterscheiden je nach Lebensraum den bunten **Krautbarsch**, den helleren **Jadebarsch** im freien Wasser und den dunklen **Tiefenbarsch**. Es ist dieselbe Art.
+   - Frage: Was sind Krautbarsch und Tiefenbarsch?
+   - ✔ Färbungen derselben Art · ✘ zwei verschiedene Fischfamilien · ✘ ein Krebs und eine Schnecke
 
-Quellen: Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Anglerboard „Der Kaulbarsch“; BfN, Merkmale Donaukaulbarsch; Kanton Solothurn „Fischarten erkennen“.
+Quellen: Landratsamt Roth, Tafel „Zander, Flussbarsch, Kaulbarsch“; Anglerboard „Der Kaulbarsch“; BfN, Merkmale Donaukaulbarsch; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Flussbarsch“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Junge Barsche fressen Kleintiere. Ab etwa **12 cm** steigen sie meist auf Fisch um, auch auf **kleine Barsche**. Fehlt das Futter, bleiben viele klein: Das heißt **Verbuttung**. In solchen Beständen sind Barsche schon mit **5 bis 8 cm** geschlechtsreif.
@@ -70,14 +70,14 @@ Quellen: Tierschutz-Schlachtverordnung § 12 mit Anlage 1; DAFV, Broschüre „F
 1. Ein alter Brauch der Angelvereine: Nach Weihnachten werden **ausgediente Christbäume** mit Steinen beschwert und in Ufernähe **im Wasser versenkt**. Barsche hängen ihre Laichschnüre gern an die Zweige, und Jungfische finden Verstecke. Der Baum muss **ganz ohne Schmuck und Lametta** sein. ⚠ Nur mit Erlaubnis des Fischereiberechtigten und, wo nötig, der Behörde.
    - Frage: Wozu versenken Angelvereine alte Christbäume im See?
    - ✔ als Laichplatz und Versteck für Barsche · ✘ um den See zu schmücken · ✘ um das Wasser grün zu färben
-2. Früher sagte man: „**Rohen Fisch kann man mit Salz oder Essig sicher machen.**“ Das stimmt **nicht**. Gegen Bandwurmlarven helfen nur **gründliches Garen** oder **Tiefgefrieren**. Bei Marinaden aus rohem Barsch gab es schon Erkrankungen, zum Beispiel am Genfersee.
-   - Frage: Macht Einlegen in Essig rohen Barsch sicher vor Bandwürmern?
-   - ✔ Nein, nur Garen oder Tiefgefrieren hilft sicher. · ✘ Ja, Essig tötet alles ab. · ✘ Ja, wenn man genug Zwiebeln dazugibt.
+2. Barschfleisch ist **mager** und hat **wenig Gräten**. Darum ist er vielerorts ein geschätzter Speisefisch.
+   - Frage: Wie ist das Fleisch vom Barsch?
+   - ✔ mager und grätenarm · ✘ sehr fett und voller Gräten · ✘ ungenießbar
 3. Ein alter Küchenhandgriff spart das mühsame Schuppen: Man zieht beim Barsch die **Haut mitsamt den Schuppen ab**, statt ihn zu schuppen. Vorher die **stacheligen Flossen** entfernen. Aus den Fleischresten an den Gräten kocht man noch eine **Fischsuppe**.
    - Frage: Wie wird man die festen Barschschuppen am einfachsten los?
    - ✔ die Haut mitsamt den Schuppen abziehen · ✘ den Fisch lange in der Sonne trocknen · ✘ die Schuppen mit heißem Fett wegbraten
 
-Quellen: Stuttgarter Zeitung „Warum im Max-Eyth-See Christbäume versenkt werden“; Tips.at „Ennser Fischereiverein versenkte 100 Christbäume als Laichstätten“; CDC „About Diphyllobothrium“; Ausbruchsbericht Genfersee (PMC2876774); DAFV, Broschüre „Fisch des Jahres 2023“ (Haut abziehen, Suppe).
+Quellen: Stuttgarter Zeitung „Warum im Max-Eyth-See Christbäume versenkt werden“; Tips.at „Ennser Fischereiverein versenkte 100 Christbäume als Laichstätten“; CDC „About Diphyllobothrium“; Ausbruchsbericht Genfersee (PMC2876774); DAFV, Broschüre „Fisch des Jahres 2023“ (Haut abziehen, Suppe); Wikipedia „Flussbarsch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Weniger Barsche heißt **nicht** automatisch schlechteres Wasser. Am **Bodensee** gingen die Barschfänge von 1997 bis 2014 um etwa **60 %** zurück, nachdem weniger **Phosphor** (ein Nährstoff) ins Wasser kam. Sauberes, nährstoffarmes Wasser trägt weniger Fisch.

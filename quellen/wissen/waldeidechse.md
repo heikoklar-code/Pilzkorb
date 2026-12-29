@@ -8,7 +8,7 @@ Kategorie: Tiere · Bild im Spiel: `waldeidechse` · Unsere kleinste Eidechse. B
 2. Unter dem Hals trägt sie ein **Halsband** aus großen Schuppen. Beine und Augenlider unterscheiden sie von Molch und Blindschleiche.
    - Frage: Was ist das Halsband der Waldeidechse?
    - ✔ eine Reihe großer Schuppen am Hals · ✘ ein weißer Ring aus Federn · ✘ eine Hautfalte voller Gift
-3. Sie ist **harmlos und ohne Gift**. Man fängt sie nicht: Sie ist **besonders geschützt**.
+3. Sie ist **harmlos und ohne Gift**. Man fängt sie nicht: Sie ist **besonders geschützt**. Auch ihre **Verstecke** darfst du nicht zerstören.
    - Frage: Darfst du eine Waldeidechse fangen?
    - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, für das Terrarium immer. · ✘ Ja, wenn man sie später freilässt.
 
@@ -80,9 +80,9 @@ Quellen: waldwissen.net „Die Waldeidechse“ (Temperatur, Holz, trächtige Wei
 Quellen: Fachstudie zur Frosttoleranz der Waldeidechse (Lacerta vivipara), doi 10.1007/s003600100228; NABU „Die Waldeidechse im Porträt“ (Schwanz, Tauchen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sie ist **besonders geschützt**: nicht fangen, verletzen oder töten, Verstecke nicht zerstören. In Deutschland gilt sie noch als **nicht gefährdet**, anderswo, etwa in Österreich, steht sie schon auf der **Vorwarnstufe**.
-   - Frage: Was gilt für die häufige Waldeidechse in Deutschland?
-   - ✔ auch häufig bleibt sie besonders geschützt · ✘ weil sie häufig ist, darf man sie fangen · ✘ nur die Weibchen sind geschützt
+1. Sie dringt **weiter nach Norden** vor als jedes andere Reptil, bis zum **70. Breitengrad** in Norwegen.
+   - Frage: Wie weit nach Norden kommt die Waldeidechse?
+   - ✔ weiter als jedes andere Reptil · ✘ nur bis zum Mittelmeer · ✘ sie lebt ausschließlich in tropischen Regenwäldern
 2. Junge Waldeidechsen sind nur **3 bis 4 cm** lang und **dunkel bronzefarben**. Sie werden leicht für etwas anderes gehalten. Wer sie im Spätsommer sieht, hat den **Beweis für Nachwuchs**: diesen Fund unbedingt melden.
    - Frage: Wie sehen neugeborene Waldeidechsen aus?
    - ✔ winzig und dunkel bronzefarben · ✘ leuchtend grün und handlang · ✘ weiß mit roten Augen

@@ -54,9 +54,9 @@ Quellen: NABU „Vogelporträt Elster“; vorhandene Datei `eichelhaeher.md`
 Quellen: Wikipedia „Elster“; natur-in-nrw.de „Elster“; NABU „Rabenvögel: Vorurteile und Fakten“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein leeres Elsternnest im Winter ist kein Müll. Lass es **stehen**: Es kann im Frühjahr die Wohnung für einen **Falken oder eine Eule** werden.
-   - Frage: Was tust du mit einem leeren Elsternnest im Baum?
-   - ✔ stehen lassen als Wohnung für Falke oder Eule · ✘ herunterholen, damit nichts einzieht · ✘ mit Folie zubinden
+1. Eine Elster kann bis **16 Jahre** alt werden, draußen wird sie im Schnitt nur etwa **zweieinhalb Jahre** alt.
+   - Frage: Wie alt wird eine Elster draußen im Schnitt?
+   - ✔ etwa zweieinhalb Jahre · ✘ fünfzig Jahre · ✘ nur eine Woche
 2. Elstern räumen auch **Aas** weg, also tote Tiere. Damit sind sie Teil der **Gesundheitspolizei** draußen.
    - Frage: Welchen Nutzen haben Elstern?
    - ✔ Sie beseitigen tote Tiere. · ✘ Sie bestäuben die Obstbäume. · ✘ Sie fangen vor allem Wühlmäuse unter der Erde.
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Elster“; natur-in-nrw.de „Elster“; NABU „Rabenvög
    - Frage: Wie schützt du kleine Vögel am besten vor Nesträubern?
    - ✔ mit dichten, dornigen Sträuchern · ✘ mit einer kahlen Rasenfläche · ✘ durch Zerstören der Elsternnester
 
-Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; NABU „Vogelporträt Elster“
+Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; NABU „Vogelporträt Elster“; Wikipedia „Elster“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die „**diebische Elster**“ hält keiner Prüfung stand. Forscher boten wilden Elstern glänzende Dinge an: In **64 Versuchen** berührten sie nur **zweimal** eines und ließen es sofort fallen.

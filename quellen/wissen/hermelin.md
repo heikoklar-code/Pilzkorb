@@ -31,19 +31,19 @@ Quellen: Wikipedia „Hermelin“ (strukturreiche, wassernahe Landschaften, meid
 1. **Hermelin oder Mauswiesel?** Das Hermelin ist **größer** und hat **immer eine schwarze Schwanzspitze**. Das **Mauswiesel** ist kleiner, sein kurzer Schwanz ist **ganz braun**. Die Schwanzspitze ist das **sicherste** Merkmal.
    - Frage: Woran unterscheidest du das Hermelin sicher vom Mauswiesel?
    - ✔ an der schwarzen Schwanzspitze des Hermelins · ✘ an der Farbe des Bauches · ✘ Das Mauswiesel ist größer als das Hermelin.
-2. Im **Winter** ist es noch einfacher: Ein **weißes Wiesel** mit schwarzer Schwanzspitze ist bei uns fast immer ein **Hermelin**. Das Mauswiesel bleibt im Flachland **auch im Winter braun**, nur in den Bergen kann es weiß werden.
-   - Frage: Du siehst im Winter im Flachland ein weißes Wiesel. Was ist es fast sicher?
-   - ✔ ein Hermelin · ✘ ein Mauswiesel · ✘ ein junger Iltis
+2. Beim Jagen stellt sich das Hermelin oft auf die Hinterbeine und macht **„Männchen“**, um sich umzusehen. So kannst du es gut entdecken.
+   - Frage: Was macht das Hermelin beim Jagen oft?
+   - ✔ es stellt sich auf die Hinterbeine · ✘ es legt sich tot auf den Rücken · ✘ es klettert bis in die Spitzen der höchsten Tannen
 3. **Iltis und Marder** sind **viel größer**, etwa so lang wie eine Katze, und haben einen **langen, buschigen Schwanz**. Der Iltis ist dunkel mit hell-dunkler **Gesichtsmaske**. Ein schlankes Tier mit kurzem Schwanz und schwarzer Spitze ist ein Hermelin.
    - Frage: Ein dunkles, katzengroßes Tier mit buschigem Schwanz und Gesichtsmaske. Was ist es eher?
    - ✔ ein Iltis · ✘ ein Hermelin · ✘ ein Mauswiesel
 
-Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 (schwarze Schwanzspitze als sicherstes Merkmal; Mauswiesel wechselt die Fellfarbe hierzulande nicht); Pro Natura, Merkblatt „Hermelin“ (nur Mauswiesel in den Bergen weiß); natur-in-nrw.de „Hermelin“ (ganzjährig schwarze Schwanzspitze); Wikipedia „Iltis“ und „Steinmarder“ (Größe, Gesichtsmaske).
+Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 (schwarze Schwanzspitze als sicherstes Merkmal; Mauswiesel wechselt die Fellfarbe hierzulande nicht); Pro Natura, Merkblatt „Hermelin“ (nur Mauswiesel in den Bergen weiß); natur-in-nrw.de „Hermelin“ (ganzjährig schwarze Schwanzspitze); Wikipedia „Iltis“ und „Steinmarder“ (Größe, Gesichtsmaske); Wikipedia „Hermelin“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Weibchen werden oft schon als **Säuglinge im Nest begattet**. Danach **ruht der Keim** bis etwa März, erst dann entwickelt er sich. Die Jungen kommen im **April oder Mai** zur Welt. So ist fast jedes Weibchen trächtig, auch wenn es kaum Männchen gibt.
-   - Frage: Was ist beim Nachwuchs des Hermelins besonders?
-   - ✔ Schon Säuglinge können begattet werden, und der Keim ruht bis zum Frühjahr. · ✘ Die Männchen tragen die Jungen aus. · ✘ Es legt Eier in Steinhaufen.
+1. Ein Hermelin wird im Durchschnitt nur **ein bis zwei Jahre** alt. Ein zerstörtes Versteck trifft also schnell die ganze Familie.
+   - Frage: Wie alt wird ein Hermelin im Schnitt?
+   - ✔ ein bis zwei Jahre · ✘ fünfzehn bis zwanzig Jahre · ✘ keine drei Stunden
 2. Hermelin und Beute hängen zusammen. In **Grönland** zeigten 15 Jahre Forschung: Sind es viele **Lemminge**, gibt es bald viele Hermeline, und deren Jagddruck lässt die Lemminge **zusammenbrechen**. Bei uns ist die wichtigste Beute die **Schermaus**.
    - Frage: Was passierte in Grönland, als es viele Lemminge gab?
    - ✔ Die Hermeline vermehrten sich und drückten die Lemminge wieder herunter. · ✘ Die Lemminge stürzten sich absichtlich ins Meer. · ✘ Die Hermeline wanderten alle ab.

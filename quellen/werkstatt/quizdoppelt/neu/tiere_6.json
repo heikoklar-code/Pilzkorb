@@ -104,12 +104,12 @@
   "art": "zaunkoenig",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Auch im **Winter** singt der Zaunkönig, dann aber **leise und spärlich**.",
-  "frage": "Wie singt der Zaunkönig im Winter?",
+  "fakt": "Er frisst vor allem Spinnen und Insekten, ab und zu aber auch **Beeren** und sogar **Kaulquappen**.",
+  "frage": "Was frisst er ab und zu auch?",
   "antworten": [
-   "leise und spärlich",
-   "lauter als jeder andere Vogel",
-   "er schweigt für immer"
+   "Beeren und sogar Kaulquappen",
+   "große Fische aus dem See",
+   "nur Körner vom Futterhaus"
   ],
   "quellen": "Wikipedia „Zaunkönig“"
  },
@@ -215,14 +215,14 @@
   "art": "zilpzalp",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Unsere Zilpzalpe verbringen den Winter vor allem im **Mittelmeerraum**, manche bleiben im südlichen Mitteleuropa.",
-  "frage": "Wo verbringen viele den Winter?",
+  "fakt": "Am Nest baut das Weibchen meist **4 bis 6 Tage** und legt dann 4 bis 6 Eier hinein. In dieser Zeit lässt man das Gestrüpp in Ruhe.",
+  "frage": "Wie lange baut das Weibchen meist am Nest?",
   "antworten": [
-   "vor allem im Mittelmeerraum",
-   "vor allem am Nordpol",
-   "vor allem in Australien"
+   "4 bis 6 Tage",
+   "nur 4 bis 6 Minuten",
+   "ein ganzes Jahr lang"
   ],
-  "quellen": "NABU „Zilpzalp“ (Vogelporträt)"
+  "quellen": "Wikipedia „Zilpzalp“"
  },
  {
   "art": "singdrossel",

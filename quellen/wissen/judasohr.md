@@ -21,7 +21,7 @@ Quellen: DGfM „Pilz des Jahres 2017: Judasohr“
 2. Man findet es **das ganze Jahr**, am besten in milden, feuchten Wintermonaten.
    - Frage: Wann fällt es besonders auf?
    - ✔ in feuchten, frostfreien Wintermonaten · ✘ nur im Juli · ✘ nur bei Schnee im März
-3. Auch auf **Ahorn und Buche** kann es wachsen.
+3. Auch auf **Ahorn und Buche** kann es wachsen. Auch auf **Esche, Ulme** oder **Walnuss**, selten sogar an Nadelholz, kann es sitzen.
    - Frage: Wo kann es noch wachsen?
    - ✔ auf Ahorn und Buche · ✘ auf Steinen · ✘ auf Gras
 
@@ -67,17 +67,17 @@ Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon 
 Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026); S. Berndt, DGfM-Mitteilungen 26/2 (2017); yumda.com, Lexikon „Judasohr“; Bundesamt für Strahlenschutz, Bericht zu Radiocäsium in Wildpilzen (2026)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Mu-Err** aus dem Laden ist getrocknetes Judasohr“ stimmt **meist nicht**. In Ostasien züchtet man eine **eigene, sehr ähnliche Art**.
-   - Frage: Was steckt meist in einer Packung Mu-Err?
-   - ✔ eine verwandte asiatische Art · ✘ unser Judasohr vom Holunder · ✘ getrocknete Austernseitlinge
-2. „Das Judasohr wächst **nur am Holunder**“ ist **falsch**. Man findet es auch an Ahorn, Buche, Esche, Ulme oder Walnuss. Selten sogar an Nadelholz.
-   - Frage: Wächst das Judasohr nur am Holunder?
-   - ✔ Nein, auch an anderen Bäumen. · ✘ Ja, ausschließlich. · ✘ Nein, meist auf Wiesen.
+1. Das Judasohr ist **frostbeständig**: Im Winter kann man es sogar **unter dem Schnee** finden und ernten.
+   - Frage: Was kannst du mit Judasohren im Winter tun?
+   - ✔ sie auch bei Schnee ernten · ✘ erst im Juli wieder suchen, denn Frost zerstört sie · ✘ sie im Schnee nur anschauen, weil sie dann giftig sind
+2. In der **chinesischen Medizin** wurde es für den Blutfluss verwendet. Ob das beim Menschen wirkt, ist **nicht belegt**; mehr dazu in der **Heilkunde**.
+   - Frage: Was weiß man über die alte chinesische Anwendung?
+   - ✔ Die Wirkung ist nicht belegt. · ✘ Sie ist bei jedem Menschen sicher nachgewiesen. · ✘ Sie ersetzt alle Medikamente vom Arzt.
 3. ⚠ Ihm wird nachgesagt, er **verdünne das Blut**. Sicher ist das nicht. Wer **Blutverdünner** nimmt, klärt größere Mengen **vorher mit dem Arzt**. Wofür man ihn früher als Heilpilz nutzte, erfährst du in der Heilkunde.
    - Frage: Was tust du, wenn du Blutverdünner nimmst?
    - ✔ vorher den Arzt fragen · ✘ die Tabletten durch den Pilz ersetzen · ✘ doppelt so viel davon essen
 
-Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon „Judasohr“; S. Berndt, DGfM-Mitteilungen 26/2 (2017)
+Quellen: Wikipedia (engl.) „Auricularia auricula-judae“; yumda.com, Lexikon „Judasohr“; S. Berndt, DGfM-Mitteilungen 26/2 (2017); Wikipedia „Judasohr“ (frostbeständig).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Sein Doppelgänger ist der **Gezonte Ohrlappenpilz**: Er hat **Ringzonen**, ist **zottiger** behaart und unten dunkler.

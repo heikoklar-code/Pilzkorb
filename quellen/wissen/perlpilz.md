@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `perl` · Nur gut gegart essbar und nur für 
 1. Der Perlpilz ist ein **Wulstling**, ein Verwandter von Fliegenpilz und Knollenblätterpilz. Sein Hut ist **fleischfarben bis rötlich braun** mit **grauweißen Flocken** wie kleine Perlen. Lamellen und Stiel sind weiß, unten sitzt eine **Knolle**.
    - Frage: Zu welcher Pilzgruppe gehört der Perlpilz?
    - ✔ zu den Wulstlingen, wie Fliegenpilz und Knollenblätterpilz · ✘ zu den Röhrlingen, wie der Steinpilz · ✘ zu den Pfifferlingen
-2. Sein sicherstes Zeichen ist das **Röten**: Fleisch, Druckstellen und **Madengänge** färben sich langsam **rosa bis weinrot**. Sein alter Name ist darum „Rötender Wulstling“.
+2. Sein sicherstes Zeichen ist das **Röten**: Fleisch, Druckstellen und **Madengänge** färben sich langsam **rosa bis weinrot**. Sein alter Name ist darum „Rötender Wulstling“. Ein guter Merksatz dafür ist sein alter Name. Man prüft **Madengänge, Druckstellen und Stielbasis**, und zwar mit Geduld: Das Röten kommt langsam.
    - Frage: Was passiert mit dem Fleisch des Perlpilzes, wenn es verletzt wird?
    - ✔ Es färbt sich langsam rosa bis weinrot. · ✘ Es wird innerhalb weniger Sekunden tiefblau. · ✘ Es bleibt immer reinweiß.
 3. Er ist **roh giftig** und nur **gut gegart** essbar. Weil er dem giftigen **Pantherpilz** sehr ähnlich sieht, lassen **Anfänger beide stehen**.
@@ -54,9 +54,9 @@ Quellen: BfR „Risiko Pilze“ (Pantherpilz: kein rosa verfärbendes Fleisch, M
 Quellen: Wikipedia „Perlpilz“ (hitzeempfindliche Magen-Darm-Gifte und Hämolysine, Madengänge weinrot); Wikipedia „Pantherpilz“ (Flocken werden bei Regen abgewaschen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Perlpilze werden **nie roh** und nie nur kurz angebraten gegessen. Sie werden **mindestens 15 Minuten** durchgegart, sonst drohen Beschwerden.
-   - Frage: Wie lange gart man Perlpilze mindestens?
-   - ✔ mindestens 15 Minuten · ✘ etwa 3 Minuten · ✘ gar nicht, roh im Salat
+1. Für den Vorrat kurz **blanchieren** und **einfrieren**, haltbar etwa **3 bis 4 Monate**. Gefroren direkt in die Pfanne und dort **voll durchgaren**.
+   - Frage: Wie kommt der eingefrorene Perlpilz in die Pfanne?
+   - ✔ gefroren, ohne ihn vorher aufzutauen · ✘ erst einen Tag auf der Heizung auftauen lassen · ✘ gar nicht, man isst ihn halb gefroren
 2. Beim Putzen zieht man die **Huthaut ab** und entfernt die **Manschette**. Aber erst **nach dem Bestimmen**: Huthaut, Flocken und Manschette sind **Erkennungsmerkmale**.
    - Frage: Wann ziehst du beim Perlpilz die Huthaut ab?
    - ✔ erst wenn er sicher bestimmt ist · ✘ schon im Wald vor dem Bestimmen · ✘ gar nicht, sie muss mit in den Topf
@@ -64,20 +64,20 @@ Quellen: Wikipedia „Perlpilz“ (hitzeempfindliche Magen-Darm-Gifte und Hämol
    - Frage: Wie bringst du Perlpilze zur Pilzberatung?
    - ✔ ganz mit Stielbasis und ungeputzt · ✘ geschält und in Scheiben geschnitten · ✘ nur die Hüte ohne Haut und Stiel
 
-Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart, Huthaut und Manschette entfernen); BfR „Risiko Pilze“ (roh und zu kurz gegart unverträglich; Pilz vollständig zeigen; Pantherpilz: schon ein Pilz kann vergiften); Bundeszentrum für Ernährung „Wildpilze“.
+Quellen: Wikipedia „Perlpilz“ (nur gut durchgegart, Huthaut und Manschette entfernen); BfR „Risiko Pilze“ (roh und zu kurz gegart unverträglich; Pilz vollständig zeigen; Pantherpilz: schon ein Pilz kann vergiften); Bundeszentrum für Ernährung „Wildpilze“; test.de „Wildpilze sammeln und zubereiten“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der alte Name **„Rötender Wulstling“** ist ein guter Merksatz. Man prüft **Madengänge, Druckstellen und Stielbasis**. Das Röten kommt **langsam**, darum schaut man genau hin.
-   - Frage: Wo siehst du beim Perlpilz das Röten am besten?
-   - ✔ an Madengängen, Druckstellen und Stielbasis · ✘ nur auf den grauen Flocken ganz außen am Rand des Hutes · ✘ sofort und überall nach einer Sekunde
+1. Es gibt sogar eine **rein weiße** Form des Perlpilzes. Weiße Wulstlinge sind für Anfänger tabu, denn so sehen auch **tödliche Knollenblätterpilze** aus.
+   - Frage: Du findest einen weißen Wulstling. Was tust du?
+   - ✔ stehen lassen · ✘ mitnehmen, weiße Formen sind immer Perlpilze · ✘ roh kosten, um es herauszufinden
 2. Manche glauben: **„Ein Pilz mit Ring ist essbar.“** Ein **gefährlicher Irrtum**: Pantherpilz, Fliegenpilz und der tödliche Knollenblätterpilz haben alle einen Ring.
    - Frage: Ist ein Pilz mit Ring am Stiel immer essbar?
    - ✔ Nein, auch tödliche Wulstlinge haben einen. · ✘ Ja, Giftpilze haben niemals einen Ring. · ✘ Ja, wenn der Ring weiß ist.
-3. Weil er **häufig** ist, halten viele den Perlpilz für einen **Anfängerpilz**. Das ist er nicht: Erst wer ihn mit einem **Pilzsachverständigen** vom Pantherpilz unterscheiden gelernt hat, sammelt ihn.
-   - Frage: Ist der häufige Perlpilz ein Pilz für Anfänger?
-   - ✔ Nein, zuerst muss man den Pantherpilz sicher trennen. · ✘ Ja, häufige Pilze kann man nicht verwechseln. · ✘ Ja, wenn eine Handy-App ihn erkennt.
+3. Er schmeckt erst **süßlich**, dann **leicht kratzend**. Zum Bestimmen **kostet man ihn trotzdem nie**: Roh ist er giftig, und der Pantherpilz sieht ihm ähnlich.
+   - Frage: Darfst du den Perlpilz zur Probe roh kosten?
+   - ✔ nein, nie · ✘ ja, wenn er süßlich riecht und jung ist · ✘ ja, ein ganzer Hut ist die beste Probe
 
-Quellen: BfR „Risiko Pilze“ (Rötender Wulstling, rosa bis weinrot; Ring auch bei Giftpilzen); Wikipedia „Perlpilz“ (rötet langsam, Madengänge); heidelberg24 „Pilzexperte warnt“ (Verwechslung, Apps unsicher).
+Quellen: BfR „Risiko Pilze“ (Rötender Wulstling, rosa bis weinrot; Ring auch bei Giftpilzen); Wikipedia „Perlpilz“ (rötet langsam, Madengänge); heidelberg24 „Pilzexperte warnt“ (Verwechslung, Apps unsicher); Wikipedia „Perlpilz“ (weiße Variante).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Es gibt eine Form mit **schwefelgelbem Ring** (Varietät annulosulphurea). Sie hat oft einen **gerieften Hutrand** wie der Pantherpilz. Ein Merkmal allein entscheidet also **nie**.

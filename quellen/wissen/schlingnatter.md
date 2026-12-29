@@ -5,7 +5,7 @@ Kategorie: Tiere · Bild im Spiel: `schlingnatter` · Auch Glattnatter. Ungiftig
 1. Die Schlingnatter ist eine **schlanke, kleine** Schlange von etwa **60 bis 75 cm**. Sie ist **grau bis braun** mit dunklen Flecken.
    - Frage: Wie groß wird die Schlingnatter etwa?
    - ✔ 60 bis 75 cm · ✘ etwa 3 Meter · ✘ nur 10 cm
-2. Sie ist **ungiftig**. Trotzdem **nicht anfassen**: Sie beißt, wenn man sie packt, und ist **streng geschützt**.
+2. Sie ist **ungiftig**. Trotzdem **nicht anfassen**: Sie beißt, wenn man sie packt, und ist **streng geschützt**. Auch ihre **Verstecke** darf man nicht zerstören.
    - Frage: Was gilt für die Schlingnatter?
    - ✔ ungiftig, aber streng geschützt: nicht anfassen · ✘ tödlich giftig, sofort töten · ✘ harmlos, darum mit nach Hause nehmen
 3. Ein **dunkler Streifen** läuft vom Nasenloch über das Auge bis zum Hals. Oben am Kopf sitzt ein **dunkler Fleck wie ein Krönchen**.
@@ -80,9 +80,9 @@ Quellen: HLNUG Hessen, Artensteckbrief 2022 (Bahndämme, Trockenmauern, Katzen, 
 Quellen: Bundesamt für Naturschutz, Artensteckbrief (Verwechslung mit der Kreuzotter); Wikipedia „Schlingnatter“ (glatte Schuppen, Ortstreue, Fangverbot); Wikipedia „Kreuzotter“ und „Ringelnatter“ (⚠ gekielte Schuppen als allgemeines Bestimmungswissen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sie ist **streng geschützt** nach Naturschutzgesetz und **Anhang IV** der europäischen FFH-Richtlinie, der höchsten Schutzliste. In Deutschland gilt sie als **gefährdet**. Auch ihre **Verstecke** darf man nicht zerstören.
-   - Frage: Was bedeutet der strenge Schutz?
-   - ✔ weder Tiere fangen oder töten noch ihre Verstecke zerstören · ✘ nur das Töten im Winter ist verboten · ✘ man darf sie mit Erlaubnis der Nachbarn halten
+1. Größere Beute **umschlingt** sie eng und erwürgt sie, daher ihr Name. Ein Gift braucht sie dafür nicht.
+   - Frage: Wie überwältigt die Schlingnatter große Beute?
+   - ✔ sie umschlingt und erwürgt sie · ✘ sie lähmt sie mit einem starken Gift · ✘ sie zieht sie zum Ertränken in den Bach
 2. Fachleute legen **künstliche Verstecke** aus, etwa Bretter oder Dachpappe, am besten schon **ein Jahr vorher**. Beste Zeiten zum Suchen sind April bis Juni und September, besonders an **schwülwarmen, bedeckten** Tagen.
    - Frage: Wann findet man sie am ehesten?
    - ✔ an schwülwarmen, bedeckten Tagen · ✘ bei Frost im Januar · ✘ nur um Mitternacht

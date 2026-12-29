@@ -67,9 +67,9 @@ Quellen: LAVES Niedersachsen „Mit Hornissen leben“ und „Wespen und Horniss
 Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (Folie oder Pappe, Verhalten); LAVES „Wespen und Hornissen“ (Königin hinausleiten, Licht); NABU „Tipps zum Umgang mit Wespen und Hornissen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Drei Stiche töten einen Menschen, sieben ein Pferd**“ ist **falsch**. Das Gift ist nicht stärker als Bienen- oder Wespengift. Lebensgefährlich kann aber schon **ein Stich** bei **Allergie** sein oder im **Mund**: dann **112**.
-   - Frage: Wann ist ein einzelner Hornissenstich lebensgefährlich?
-   - ✔ bei Allergie oder im Mund · ✘ bei jedem gesunden Erwachsenen · ✘ nur bei Stichen in der Nacht
+1. Erwachsene Hornissen trinken **süße Säfte**, nur die Larven bekommen **Fleisch**. Darum siehst du sie oft an verletzter Rinde beim Baumsaft.
+   - Frage: Wovon ernähren sich erwachsene Hornissen?
+   - ✔ von süßen Säften · ✘ nur von rohem Fleisch · ✘ von Gras und trockenem Heu vom Feld
 2. Ein altes Nest muss man **nicht fürchten**: Es wird im nächsten Jahr **nicht wieder bezogen**. Man kann es im **folgenden Frühjahr** entfernen.
    - Frage: Was passiert im Frühjahr mit dem alten Hornissennest?
    - ✔ Es bleibt leer und kann entfernt werden. · ✘ Das alte Volk erwacht darin wieder. · ✘ Die Königin vom Vorjahr zieht wieder ein.
@@ -77,7 +77,7 @@ Quellen: LAVES Niedersachsen „Mit Hornissen leben“ (Folie oder Pappe, Verhal
    - Frage: Wem nützt ein verlassenes Hornissennest im Winter?
    - ✔ Florfliegen als Quartier · ✘ Mäusen als Honigvorrat · ✘ Borkenkäfern als Brutstätte
 
-Quellen: NABU „Hornissen: Nützlich und friedlich“; LAVES Niedersachsen „Mit Hornissen leben“ (kein Wiederbezug, Florfliegen); Sächsisches Landesamt „Die Hornisse“.
+Quellen: NABU „Hornissen: Nützlich und friedlich“; LAVES Niedersachsen „Mit Hornissen leben“ (kein Wiederbezug, Florfliegen); Sächsisches Landesamt „Die Hornisse“; Wikipedia „Hornisse“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Hornisse ist **besonders geschützt**: Nicht töten, fangen oder stören, das Nest nicht zerstören und **nie ausräuchern** (auch Brandgefahr). Umsiedeln darf nur, wer eine **Genehmigung** der Naturschutzbehörde hat, meist ein **Hornissenberater**.

@@ -54,7 +54,7 @@ Quellen: Umweltbundesamt „Ohrwürmer (Ohrenkneifer)“ (Zangen der Männchen a
 Quellen: University of Florida (IFAS) „European earwig“ (vier Larvenstadien, Brutpflege mit Füttern, zwei Zangenformen der Männchen); Stadt Münster, Gartentipp „Ohrwurm“ (keine Puppe); Umweltbundesamt „Ohrwürmer“
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Ein **Ohrwurmtopf** ist ein **Tontopf** mit Holzwolle, mit der Öffnung nach unten in den Baum gehängt. Er muss **Ast oder Stamm berühren**, sonst finden die Tiere nicht hinein. **Kein Plastik**, das wird zu heiß.
+1. Ein **Ohrwurmtopf** ist ein **Tontopf** mit Holzwolle, mit der Öffnung nach unten in den Baum gehängt. Er muss **Ast oder Stamm berühren**, sonst finden die Tiere nicht hinein. **Kein Plastik**, das wird zu heiß. Die Holzwolle alle **ein bis zwei Jahre** erneuern.
    - Frage: Worauf kommt es beim Aufhängen eines Ohrwurmtopfs an?
    - ✔ Er muss Ast oder Stamm berühren. · ✘ Er muss frei an einer langen Schnur baumeln. · ✘ Er muss mit der Öffnung nach oben hängen.
 2. Ohrwürmer fressen auch **Blutläuse**, die am Apfelbaum weiße Watte-Nester bilden. In einem Versuch halfen **30 Ohrwürmer pro Baum** besser als ein Spritzmittel.
@@ -73,11 +73,11 @@ Quellen: Umweltbundesamt „Ohrwürmer“ und LBV-Handreichung „Ohrwurmtopf“
 2. Findet man einen Ohrwurm in einem **angefressenen Apfel**, hält man ihn leicht für den Täter. Meist ist das ein **Irrtum**: Er ist nur **den Gängen anderer Schädlinge** gefolgt und versteckt sich dort.
    - Frage: Ein Ohrwurm sitzt in einem angefressenen Apfel. Was ist meist passiert?
    - ✔ Er ist dem Gang eines anderen Schädlings gefolgt. · ✘ Er hat den ganzen Apfel ausgehöhlt. · ✘ Er hat dort seine Eier abgelegt.
-3. Der **umgedrehte Blumentopf mit Holzwolle** ist ein alter Gärtnerkniff. Er wirkt nur, wenn man ihn pflegt: Die Füllung alle **ein bis zwei Jahre erneuern**.
-   - Frage: Wie oft erneuert man die Füllung im Ohrwurmtopf?
-   - ✔ alle ein bis zwei Jahre · ✘ jeden Tag · ✘ nie, das Holzwolle-Nest hält für immer
+3. Der Ohrwurm ist ein **Allesfresser**: auch Samen, Pflanzenteile und **abgestorbenes Material** stehen auf seinem Plan.
+   - Frage: Was für ein Esser ist der Ohrwurm?
+   - ✔ ein Allesfresser · ✘ er frisst nur Honig · ✘ er frisst gar nichts und lebt von der Luft
 
-Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen)
+Quellen: Umweltbundesamt „Ohrwürmer“ (Ins-Ohr-Kriechen ist eine Legende; im Obst meist anderen Schädlingen gefolgt); Arenenberg, Merkblatt „Nützlingsförderung“ (Holzwolle alle ein bis zwei Jahre ersetzen); Wikipedia „Gemeiner Ohrwurm“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ohrwürmer verraten sich gegenseitig ihre Verstecke: Ein **Duftstoff in ihrem Kot** lockt andere an, Männchen, Weibchen und Junge. Darum sitzen oft **viele zusammen** im selben Schlupfwinkel.

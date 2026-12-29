@@ -5,7 +5,7 @@ Kategorie: Tiere · Bild im Spiel: `salamander` · Bitte nicht anfassen: Die Hau
 1. Der Feuersalamander ist **glänzend schwarz** mit **leuchtend gelben Flecken oder Streifen**. Die bunte Farbe ist eine **Warnfarbe**: Sie zeigt Feinden, dass er giftig ist.
    - Frage: Was bedeutet die gelb-schwarze Farbe des Feuersalamanders?
    - ✔ Sie warnt Feinde, dass er giftig ist. · ✘ Sie lockt Partner aus großer Entfernung an. · ✘ Sie schützt ihn vor Sonnenbrand.
-2. Aus Drüsen in der Haut kommt ein **Gift**. Für die **Haut** des Menschen ist es harmlos, aber in **Augen, Mund und Nase** brennt es stark. Darum: **nicht anfassen**. Wer ihn doch berührt hat, wäscht sich gründlich die **Hände** und reibt sich vorher **nicht die Augen**.
+2. Aus Drüsen in der Haut kommt ein **Gift**. Für die **Haut** des Menschen ist es harmlos, aber in **Augen, Mund und Nase** brennt es stark. Darum: **nicht anfassen**. Wer ihn doch berührt hat, wäscht sich gründlich die **Hände** und reibt sich vorher **nicht die Augen**. Dass er **Brunnen** vergifte oder mit seinem **Atem** töte, ist Aberglaube.
    - Frage: Du hast einen Feuersalamander berührt. Was tust du?
    - ✔ Hände gründlich waschen und nicht die Augen reiben · ✘ die Finger ablecken · ✘ nichts, das Gift wirkt nur bei Nacht
 3. Für **Hunde** ist das Gift gefährlich. Nimmt ein Hund einen Salamander ins Maul, kann er stark **speicheln**, Krämpfe oder Atemnot bekommen. Dann **sofort zum Tierarzt**. Im Salamanderwald gehört der Hund **an die Leine**.
@@ -34,7 +34,7 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 �
 2. **Molche** leben zur Paarungszeit im Wasser und haben einen **seitlich flachen Ruderschwanz**. Der Feuersalamander lebt an Land, paart sich an Land und hat einen **runden Schwanz**.
    - Frage: Woran unterscheidest du einen erwachsenen Feuersalamander von einem Molch?
    - ✔ Der Salamander hat einen runden Schwanz, der Molch einen flachen Ruderschwanz. · ✘ Der Salamander hat Flügel. · ✘ Der Molch ist immer gelb gefleckt.
-3. **Gesund oder krank?** Salamander mit **Hautwunden oder Geschwüren** oder **tote Salamander** ohne Spuren von Autos können an der **Salamanderpest** gestorben sein. Solche Funde **nicht anfassen**, auch nicht mit dem Schuh, sondern **fotografieren und melden**. Überfahrene Tiere meldet man nicht.
+3. **Gesund oder krank?** Salamander mit **Hautwunden oder Geschwüren** oder **tote Salamander** ohne Spuren von Autos können an der **Salamanderpest** gestorben sein. Solche Funde **nicht anfassen**, auch nicht mit dem Schuh, sondern **fotografieren und melden**. Überfahrene Tiere meldet man nicht. Melde sie mit **Foto und Fundort** der Naturschutzbehörde. Im Salamanderwald bleib auf den **Wegen**, steig nicht in Bäche und führe den Hund an der **Leine**.
    - Frage: Du findest im Wald einen toten Feuersalamander mit Hautwunden. Was tust du?
    - ✔ nicht anfassen, fotografieren und der Naturschutzbehörde melden · ✘ ihn in den nächsten Bach werfen · ✘ ihn mit dem Schuh umdrehen
    
@@ -54,9 +54,9 @@ Quellen: Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58 (g
 Quellen: Wikipedia „Feuersalamander“; AGES Österreich „Chytridiomykose: Infektion mit Batrachochytrium salamandrivorans“; NABU „Salamanderpest“; Deutscher Bundestag, Drucksache 18/8338 (Amphibienhandel)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Im Salamanderwald gilt: **auf den Wegen bleiben**, nicht in Quellbäche und Tümpel steigen, den **Hund an der Leine** und aus dem Wasser halten. Kranke oder tote Tiere **nicht anfassen**, sondern mit **Foto und Fundort** der Naturschutzbehörde oder dem Artenschutzprojekt melden.
-   - Frage: Wie verhältst du dich in einem Wald mit Feuersalamandern?
-   - ✔ auf den Wegen bleiben und nicht in Quellbäche steigen · ✘ durch die Tümpel waten · ✘ jeden Salamander zum Ansehen aufheben und in den nächsten größeren Teich tragen
+1. Im Freiland wird ein Feuersalamander **über 20 Jahre** alt. Ein einziges mitgenommenes Tier fehlt dem Bestand also sehr lange.
+   - Frage: Wie alt kann ein Feuersalamander draußen werden?
+   - ✔ über 20 Jahre · ✘ nur einen Sommer lang · ✘ mehrere hundert Jahre
 2. An Stiefeln wandert der Pilz mit. Zuerst den **Schlamm abbürsten**, dann desinfizieren, zum Beispiel mit **70-prozentigem Alkohol** (mehrere Minuten), und **gut trocknen**. Fachleute nehmen **Virkon S** oder mindestens **60 °C** für 5 Minuten, und niemals direkt am Gewässer.
    - Frage: Wie machst du Gummistiefel nach einem Gang an Salamanderbächen keimfrei?
    - ✔ Schlamm abbürsten, dann mit 70-prozentigem Alkohol desinfizieren · ✘ kurz im nächsten Bach abspülen · ✘ nass in den Kofferraum stellen
@@ -64,12 +64,12 @@ Quellen: Wikipedia „Feuersalamander“; AGES Österreich „Chytridiomykose: I
    - Frage: Wozu ist ein Foto vom Rücken eines Feuersalamanders gut?
    - ✔ Man erkennt das einzelne Tier am Muster wieder. · ✘ Man liest daraus ab, ob er giftig ist. · ✘ Man kann damit die Temperatur des Bachwassers ziemlich genau messen.
 
-Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desinfektionsanleitung“ (2024); NABU „Salamanderpest“ (Hygiene); AGES Österreich „Chytridiomykose“; DGHT, Broschüre „Feuersalamander 2016“
+Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desinfektionsanleitung“ (2024); NABU „Salamanderpest“ (Hygiene); AGES Österreich „Chytridiomykose“; DGHT, Broschüre „Feuersalamander 2016“; Wikipedia „Feuersalamander“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher glaubte man, Salamander seien tödlich giftig, vergifteten **Brunnen** und töteten sogar mit dem **Atem**. **Prüfung:** Das Hautgift reizt beim Menschen vor allem **Augen und Schleimhäute**, der Atem tut nichts. Gefährlich ist es für Tiere, die ihn ins Maul nehmen. In Brunnen setzt das Weibchen eher **Larven** ab.
-   - Frage: Was ist am alten Glauben vom brunnenvergiftenden Salamander dran?
-   - ✔ Nichts Wahres: Im Brunnen setzt er eher seine Larven ab. · ✘ Er stimmt, ein Salamander macht jeden Brunnen tödlich. · ✘ Er stimmt, aber nur, wenn der Salamander singt.
+1. Alchemisten hielten **Asbest**-Fasern für das Haar feuerfester Salamander. Heute weiß man: Asbest macht **krank**. Alte Platten nie selbst sägen oder brechen.
+   - Frage: Was tust du mit alten Asbestplatten?
+   - ✔ nie selbst sägen oder brechen · ✘ mit dem Winkelschleifer kürzen · ✘ zu Feuerholz für den Ofen stapeln
 2. Der Name „Feuer“-Salamander kommt vom Glauben, er könne **im Feuer leben** oder es sogar löschen. Die Erklärung: Er versteckt sich gern in **feuchtem Holz** und kroch beim Verbrennen heraus. Darum heute noch: **Holzstapel am Waldrand ansehen**, bevor das Holz in den Ofen wandert.
    - Frage: Warum schaust du einen Holzstapel am Waldrand an, bevor du das Holz verfeuerst?
    - ✔ Weil sich Feuersalamander gern in feuchtem Holz verstecken. · ✘ Weil Salamander Holz zum Brennen bringen. · ✘ Weil Salamander das Holz schneller trocknen.
@@ -77,7 +77,7 @@ Quellen: HLNUG Hessen, „Handlungsempfehlungen Bsal für Bürger“ und „Desi
    - Frage: Wann musst du auf Waldwegen besonders auf Feuersalamander achten?
    - ✔ in milden, regnerischen Nächten · ✘ an trockenen, heißen Sommermittagen · ✘ bei starkem Frost
 
-Quellen: DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58; Bayerisches Landesamt für Umwelt „Feuersalamander“; studyflix „Feuersalamander“
+Quellen: DGHT, Broschüre „Feuersalamander 2016“; Bayerische Landesanstalt für Wald und Forstwirtschaft, Merkblatt 58; Bayerisches Landesamt für Umwelt „Feuersalamander“; studyflix „Feuersalamander“; Spektrum der Wissenschaft „Asbest: Aufstieg und Fall eines Wunderwerkstoffs“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute überwachen Bestände über die **Larven**: Sie gehen tagsüber im Frühjahr einen **100 Meter** langen Bachabschnitt **gegen die Strömung** ab, etwa **45 Minuten** lang, **dreimal** im Jahr. So werden die Zahlen von Jahr zu Jahr vergleichbar.

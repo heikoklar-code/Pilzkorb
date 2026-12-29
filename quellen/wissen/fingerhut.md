@@ -2,7 +2,7 @@
 Kategorie: Kräuter · Bild im Spiel: `fingerhut` · Giftpflanze: Jedes Wissen hier dient dem Schutz.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Der Rote Fingerhut ist **sehr giftig**. Seine Stoffe wirken auf das **Herz**. Blätter, Blüten und Samen kommen **nie** in den Mund.
+1. Der Rote Fingerhut ist **sehr giftig**. Seine Stoffe wirken auf das **Herz**. Blätter, Blüten und Samen kommen **nie** in den Mund. Gerade ohne Blüte sieht er **Borretsch**, Beinwell und Königskerze ähnlich.
    - Frage: Worauf wirkt das Gift des Fingerhuts besonders?
    - ✔ auf das Herz · ✘ nur auf die Fingernägel · ✘ nur auf die Haare
 2. Er trägt an einem langen Stängel viele **purpurrote, hängende Glocken**, innen mit **dunklen Flecken**. Sie passen wie ein Hut auf den Finger, aber man **probiert das nicht**.
@@ -34,11 +34,11 @@ Quellen: BfR „Roter Fingerhut“; Wikipedia „Roter Fingerhut“ über Sucher
 2. Auch mit der **Königskerze** ist die Rosette verwechselbar. Deren Blätter sind **dick filzig** wie Wolle. Im Zweifel bleibt **jede** Rosette stehen.
    - Frage: Was tust du bei einer unbekannten behaarten Blattrosette?
    - ✔ stehen lassen und nichts davon nehmen · ✘ ein kleines Stück zur Probe kauen · ✘ sie für den Tee trocknen
-3. Blätter **niemals nach dem Gefühl** bestimmen, wenn man sie essen will. Sicher ist der Fingerhut erst an der **Blüte**, und dann lässt man ihn sowieso stehen.
-   - Frage: Wann ist er am sichersten zu erkennen?
-   - ✔ wenn er blüht · ✘ wenn die Blätter welk sind · ✘ wenn man die Wurzel schmeckt
+3. Sogar in einer **Gärtnerei** wurden Fingerhut-Jungpflanzen aus Versehen als **Borretsch** verkauft. Verlass dich beim Essen nie auf ein **Schildchen**, wenn die Pflanze noch keine Blüte hat.
+   - Frage: Was geschah in einer Tiroler Gärtnerei?
+   - ✔ Fingerhut wurde als Borretsch verkauft · ✘ Borretsch wurde als Fingerhut vernichtet · ✘ Fingerhut wurde als Kartoffel gepflanzt
 
-Quellen: BfR Fragen und Antworten zu Giftpflanzen (Verwechslung Beinwell und Fingerhut); ⚠ Merkmalsvergleich mit Beinwell und Königskerze nach allgemeinem Bestimmungswissen.
+Quellen: BfR Fragen und Antworten zu Giftpflanzen (Verwechslung Beinwell und Fingerhut); ⚠ Merkmalsvergleich mit Beinwell und Königskerze nach allgemeinem Bestimmungswissen; tirol.orf.at „Rückruf: Fingerhut statt Borretsch“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Ein Stängel trägt **50 bis 100 Blüten**. Die dunklen, weiß umrandeten **Flecken** und die Haare innen leiten **Hummeln** und andere Bienen hinein, sie bestäuben ihn.

@@ -5,7 +5,7 @@ Kategorie: Insekten · Bild im Spiel: `admiral` · Ein Wanderfalter, der immer �
 1. Der Admiral hat **schwarzbraune Flügel** mit einem breiten **roten Band** auf Vorder- und Hinterflügel und **weißen Flecken** an den Flügelspitzen. Er wird bis zu **6,5 cm** breit.
    - Frage: Woran erkennst du den Admiral?
    - ✔ schwarzbraune Flügel mit rotem Band und weißen Flecken · ✘ gelbe Flügel ganz ohne Muster · ✘ vier große, bunte Augenflecken
-2. Seine **Raupe** lebt **einzeln** in einem **eingerollten Brennnesselblatt**, das sie mit Fäden zu einer kleinen **Tüte** zusammenzieht. So ist sie vor Vögeln versteckt.
+2. Seine **Raupe** lebt **einzeln** in einem **eingerollten Brennnesselblatt**, das sie mit Fäden zu einer kleinen **Tüte** zusammenzieht. So ist sie vor Vögeln versteckt. Sie frisst bei uns **nur Brennnesseln**.
    - Frage: Wo versteckt sich die Raupe des Admirals?
    - ✔ in einem eingerollten Brennnesselblatt · ✘ in einem Erdloch · ✘ in einem großen Gespinst mit hundert anderen
 3. Falter und Raupe sind für Menschen **völlig harmlos**. Die Unterseite der Hinterflügel ist braun **marmoriert**. Mit zugeklappten Flügeln ist er darum gut getarnt.
@@ -73,11 +73,11 @@ Quellen: NABU „Der Admiral im Porträt“ (Nektarpflanzen, Fallobst, Efeu, Bud
 2. Gut gemeint ist oft falsch: Ein Falter in der **warmen Stube** braucht keine Wärme, sondern einen **kühlen, frostfreien Ort** wie Schuppen oder Garage. Sonst verbraucht er seine Kraft und stirbt.
    - Frage: Wohin bringst du im Winter einen Falter aus dem warmen Zimmer?
    - ✔ in einen kühlen, frostfreien Schuppen · ✘ dicht neben die Heizung · ✘ in das Gefrierfach
-3. „Brennnesseln sind **nur Unkraut**“ ist ein Irrtum. Die Raupen des Admirals fressen bei uns **nichts anderes**.
-   - Frage: Warum lässt man Brennnesseln für den Admiral stehen?
-   - ✔ Seine Raupen leben bei uns nur davon. · ✘ Sie halten ihm im Winter den Frost ab. · ✘ Der Falter saugt nur an ihren Blüten.
+3. Seine Flügel spannen **55 bis 65 Millimeter**, etwa so breit wie eine halbe Hand.
+   - Frage: Wie groß ist seine Flügelspannweite?
+   - ✔ etwa 55 bis 65 Millimeter · ✘ kaum 5 Millimeter · ✘ über einen halben Meter
 
-Quellen: NABU „Der Admiral im Porträt“ (Überwinterung, Raupen nur an Brennnessel); idw (Überwinterung in Mitteleuropa); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; NABU „Hausgäste auf Zeit“ (kühler Raum).
+Quellen: NABU „Der Admiral im Porträt“ (Überwinterung, Raupen nur an Brennnessel); idw (Überwinterung in Mitteleuropa); NABU „Winterliche Entdeckungen in Keller und Dachstuhl“; NABU „Hausgäste auf Zeit“ (kühler Raum); Wikipedia „Admiral (Schmetterling)“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Forscher können am **Flügel** ablesen, wo ein Falter aufgewachsen ist. Der **Wasserstoff** darin unterscheidet sich je nach Gegend, wie ein **Herkunftsstempel** (Isotopen-Untersuchung).

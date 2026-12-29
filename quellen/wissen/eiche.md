@@ -18,7 +18,7 @@ Quellen: LWF Bayern „Trauben- oder Stieleiche – wer ist wer?“; Ökotest �
 1. Die **Stieleiche** wächst gern auf **feuchteren** Böden, zum Beispiel in Auen. Die **Traubeneiche** steht eher auf **trockeneren** Hängen.
    - Frage: Wo wächst die Stieleiche gern?
    - ✔ auf feuchteren Böden · ✘ nur im Hochgebirge auf Fels · ✘ im Wasser
-2. Die Eicheln reifen im **Herbst, September und Oktober**. Nicht jedes Jahr gibt es gleich viele: In manchen Jahren tragen die Eichen sehr viel, das heißt **Mastjahr**.
+2. Die Eicheln reifen im **Herbst, September und Oktober**. Nicht jedes Jahr gibt es gleich viele: In manchen Jahren tragen die Eichen sehr viel, das heißt **Mastjahr**. Die alte Regel, viele Eicheln kündigten einen **harten Winter** an, ist nicht verlässlich.
    - Frage: Was ist ein Mastjahr?
    - ✔ ein Jahr, in dem Bäume besonders viele Früchte tragen · ✘ ein Jahr ohne Regen · ✘ ein Jahr, in dem Bäume gefällt werden
 3. Die Raupen des Eichenprozessionsspinners sind etwa **von Mai bis Juli** gefährlich. Die Brennhaare in **alten Nestern bleiben jahrelang** wirksam, auch im Winter.
@@ -73,11 +73,11 @@ Quellen: Ökotest „Kann man Eicheln essen?“; Utopia „Eicheln zubereiten“
 2. Alte Meinung: **„Eiche hält ewig.“** Prüfen: Nur das dunkle **Kernholz** ist sehr haltbar, und vor allem **unter Wasser**. In **feuchter Erde** fault auch Eiche, in Versuchen schneller als ihr guter Ruf erwarten lässt. Pfosten hält man darum möglichst **vom Boden weg**.
    - Frage: Wo ist Eichenholz am ehesten gefährdet?
    - ✔ im ständigen Kontakt mit feuchter Erde · ✘ völlig unter Wasser ohne Luft · ✘ trocken im Dachstuhl eines Hauses
-3. Bis ins Mittelalter und länger trieb man **Schweine zur Eichelmast** in den Wald. Daher stammt das Wort **Mastjahr** für ein Jahr mit sehr vielen Früchten. ⚠ Die Bauernregel, dass viele Eicheln einen **harten Winter** ankündigen, ist nicht verlässlich.
-   - Frage: Was zeigen besonders viele Eicheln wirklich an?
-   - ✔ ein Mastjahr, nicht den kommenden Winter · ✘ dass sicher viel Schnee fallen wird · ✘ dass die Eiche bald absterben wird
+3. Früher gerbte man Leder mit **Eichenrinde** („Lohe“): Sie enthält viel Gerbstoff. Rinde vom lebenden Baum zu schälen, schadet ihm.
+   - Frage: Wozu nutzte man Eichenrinde früher?
+   - ✔ zum Gerben von Leder · ✘ zum Backen von süßem Brot · ✘ als Kerzendocht
 
-Quellen: Planet Wissen „Alte Rezeptur für die Eisengallustinte“; Spektrum Lexikon „Gallen“ und „Mast“; LWF Wissen 75 „Das Holz der Eiche“ (Kernholz unter Wasser fast unbegrenzt haltbar; Haltbarkeit bei Erdkontakt umstritten, Prüfungen von Brischke u. a. 2009); waldwissen.net „Schweinemast unter Eichen“; DWD zu Bauernregeln.
+Quellen: Planet Wissen „Alte Rezeptur für die Eisengallustinte“; Spektrum Lexikon „Gallen“ und „Mast“; LWF Wissen 75 „Das Holz der Eiche“ (Kernholz unter Wasser fast unbegrenzt haltbar; Haltbarkeit bei Erdkontakt umstritten, Prüfungen von Brischke u. a. 2009); waldwissen.net „Schweinemast unter Eichen“; DWD zu Bauernregeln; Wikipedia „Stieleiche“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Alte Eichen mit **Höhlen und totem Holz** sind **Habitatbäume**, also Wohnbäume. Darin leben Spechte, Fledermäuse und seltene Käfer. Sie sollen stehen bleiben. An Wegen klärt der Eigentümer mit Fachleuten, ob man **tote Äste** entfernt, statt den Baum zu fällen.

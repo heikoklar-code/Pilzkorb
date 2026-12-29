@@ -21,7 +21,7 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gänseblümchen“ (Jutta Kotzi); g
 2. Es blüht von den **ersten Frühlingstagen bis in den späten Herbst**. Die Blätter bleiben auch im Winter **grün**, in milden Wochen siehst du sogar dann ein Köpfchen.
    - Frage: Wann kannst du Gänseblümchen blühen sehen?
    - ✔ fast das ganze Jahr, vom Frühling bis in den Herbst und manchmal im Winter · ✘ nur eine Woche im Mai · ✘ nur im August
-3. Bei **Regen** und in der **Nacht** macht es sein Köpfchen **zu**. Pflücke darum, wenn es trocken ist und die Blüten offen sind.
+3. Bei **Regen** und in der **Nacht** macht es sein Köpfchen **zu**. Pflücke darum, wenn es trocken ist und die Blüten offen sind. Auch bei **trübem, kaltem** Wetter bleiben die Köpfchen oft zu.
    - Frage: Wann schließt das Gänseblümchen sein Köpfchen?
    - ✔ bei Regen und in der Nacht · ✘ immer mittags, wenn die Sonne am höchsten steht · ✘ nie
 
@@ -67,19 +67,19 @@ Quellen: Wikipedia „Gänseblümchen“; Botanischer Verein Bochum, Pflanzenpor
 Quellen: gesundheit.gv.at „Gänseblümchen“; LfL Bayern „Gänseblümchen“; gartenjournal.net „Gänseblümchen essen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Wiesenregel: **Gehen die Gänseblümchen am Tag zu, wird es trüb.** Sie reagieren auf Kälte und schlechtes Wetter, das gerade da ist. Eine Vorhersage ist es **nicht**.
-   - Frage: Was stimmt an dieser Wetterregel?
-   - ✔ Sie zeigen das Wetter von jetzt, nicht das von morgen. · ✘ Sie sagen den Regen eine Woche im Voraus an. · ✘ Sie schließen sich nur bei großer Hitze.
-2. **Frisches Grün auch im Winter:** Die Rosette überwintert, und die Pflanze verträgt Frost bis etwa **minus 15 Grad**. In milden Wochen findest du sogar Blüten.
-   - Frage: Warum findet man auch im Winter etwas davon?
-   - ✔ Die Blattrosette überlebt auch starken Frost. · ✘ Die Pflanze wandert tief unter die Erde. · ✘ Die Blätter werden jeden Herbst neu gesät.
+1. Im **Mittelalter** hieß es „Consolida minor“ und galt als **Wundkraut**. Belegt ist die Wirkung nicht; mehr dazu in der Heilkunde.
+   - Frage: Wofür galt das Gänseblümchen im Mittelalter?
+   - ✔ als Kraut für Wunden · ✘ als giftiges Unkraut, das man verbrennen musste · ✘ als Zauberblume gegen Gewitter
+2. Ein alter Glaube: Wer im Frühling die **ersten drei Gänseblümchen** isst, bleibe das Jahr über ohne **Fieber und Zahnweh**. Bewiesen ist das **nicht**, ein hübsches Frühlingsritual bleibt es trotzdem.
+   - Frage: Was sollten die ersten drei Gänseblümchen bewirken?
+   - ✔ ein Jahr ohne Fieber und Zahnweh · ✘ dass man eine ganze Ernte lang nie wieder Hunger hat · ✘ dass der Garten ohne Gießen blüht
 3. „Wer oft genug **mäht**, wird sie los.“ **Irrtum.** Die Blätter liegen flach am Boden, und die Pflanze kommt nach dem Schnitt wieder. Freu dich lieber über die Blüten.
    - Frage: Wird man Gänseblümchen durch häufiges Mähen los?
    - ✔ Nein, sie kommen immer wieder. · ✘ Ja, nach dem zweiten Mal Mähen. · ✘ Ja, wenn man mittags mäht.
 
 Wofür man es früher als Heilkraut nutzte, erfährst du in der Heilkunde.
 
-Quellen: Botanischer Verein Bochum, Pflanzenporträt Bellis perennis; Wikipedia „Gänseblümchen“; Wikipedia (englisch) „Bellis perennis“.
+Quellen: Botanischer Verein Bochum, Pflanzenporträt Bellis perennis; Wikipedia „Gänseblümchen“; Wikipedia (englisch) „Bellis perennis“; Wikipedia „Gänseblümchen“ (Geschichte); Wikipedia „Gänseblümchen“ (Volksglaube).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. In jedem Körbchen reift **zuerst der Pollen**, erst später ist die Narbe bereit. So kommt eher Pollen von **anderen Blüten** an. Bringer sind Fliegen, Bienen und Hummeln.

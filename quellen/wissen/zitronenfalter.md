@@ -60,11 +60,11 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Zeiten, Glycerin
 2. ⚠ Beim Faulbaum sind **Beeren, Blätter und frische Rinde giftig**: Erbrechen und Durchfall drohen. Kinder aufklären, bei Verdacht den **Giftnotruf** anrufen.
    - Frage: Ein Kind hat Beeren vom Faulbaum gegessen. Was tust du?
    - ✔ den Giftnotruf anrufen · ✘ abwarten, Beeren sind immer gesund · ✘ zum Erbrechen Salzwasser geben
-3. Im Spätsommer braucht er Nektar für den Winter, etwa von **Disteln** und **Blutweiderich**. **Efeu, Brombeeren, Grasbüschel und Laub** bleiben im Winter stehen oder liegen: Darin überwintert er.
-   - Frage: Welche Blüten geben ihm im Spätsommer Kraft für den Winter?
-   - ✔ Disteln und Blutweiderich · ✘ Tulpen und Narzissen · ✘ Schneeglöckchen, Märzenbecher und Winterlinge
+3. Den Zitronenfalter triffst du auch **hoch in den Bergen**, je nach Wärme bis etwa **2800 Meter**.
+   - Frage: Wie hoch kann er in den Bergen vorkommen?
+   - ✔ bis etwa 2800 Meter · ✘ höchstens 20 Meter über dem Tal · ✘ über 8000 Meter
 
-Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit).
+Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit); Wikipedia „Zitronenfalter“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der **Faulbaum**, die Futterpflanze der Raupen, heißt so, weil seine **frische Rinde faulig riecht**. Ein alter Name ist **Pulverholz**: Aus seiner Holzkohle machte man früher **Schwarzpulver**. Wer in alten Büchern über Hecken liest, erkennt den Strauch an diesen Namen. Wofür man seine Rinde früher als Arznei nutzte, erfährst du in der Heilkunde.
@@ -73,9 +73,9 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc �
 2. Der **erste Zitronenfalter** gilt seit alter Zeit als **Frühlingsbote**. Das stimmt nur halb: Er wacht an jedem **warmen, sonnigen Tag** auf, auch mitten im Winter, und fällt danach wieder in die Winterruhe. Er zeigt also **warmes Wetter**, nicht sicher den Frühling.
    - Frage: Was zeigt ein Zitronenfalter, der im Februar fliegt?
    - ✔ einen warmen Sonnentag, nicht unbedingt das Ende des Winters · ✘ dass kein Frost mehr kommt · ✘ dass er krank ist
-3. Ein **Falter im Winter**, der still im Efeu oder im Gras hängt, ist **nicht tot**. Er hält Winterruhe. Nicht ins warme Haus holen: Dort wacht er auf und verbraucht seine Kraft. Einfach **draußen lassen**.
-   - Frage: Du findest im Januar einen starren Zitronenfalter im Efeu. Was tust du?
-   - ✔ ihn in Ruhe draußen lassen · ✘ ihn ins warme Wohnzimmer bringen · ✘ ihn mit Zuckerwasser wecken
+3. Im **April** legt das Weibchen die Eier **einzeln oder zu zweit** an die **Knospen** von Faulbaum und Kreuzdorn. Schneide solche Sträucher dann nicht zurück.
+   - Frage: Wohin legt das Weibchen die Eier?
+   - ✔ an die Knospen von Faulbaum oder Kreuzdorn · ✘ in den Sand am Ufer eines Bachs · ✘ auf die Blätter von Kohl und Salat
 
 Quellen: naturadb.de „Rhamnus frangula“ (Name vom fauligen Geruch der frischen Rinde); Universität Bayreuth, Zertifizierung Artenkenntnis „Frangula alnus“ (Name Pulverholz, Holzkohle für Schwarzpulver); bionity Lexikon „Faulbaum“ (Holzkohle für Schwarzpulver); Wikipedia „Zitronenfalter“ (an warmen Wintertagen kurz aktiv); NABU „Frühlingsbote mit eingebautem Frostschutz“ (Überwinterung fast ungeschützt draußen, Frostschutz).
 
@@ -86,10 +86,10 @@ Quellen: naturadb.de „Rhamnus frangula“ (Name vom fauligen Geruch der frisch
 2. Der **Jahreslauf**: Schlupf im Frühsommer, ein bis zwei Wochen Flug, dann **Sommerstarre**. Im **September** tankt er an späten Blüten, dann folgt die Winterstarre. Erst **im nächsten Frühling** paart er sich, die Eier kommen **April bis Mai**.
    - Frage: Wann paart sich ein im Juli geschlüpfter Zitronenfalter?
    - ✔ erst im nächsten Frühling nach dem Überwintern · ✘ gleich nach dem Schlüpfen im Juli · ✘ während der Winterstarre im Efeu
-3. Seine Raupen leben nur an **Faulbaum und Kreuzdorn**. Wo Hecken und Waldränder **ausgeräumt** werden, verschwinden mit den Sträuchern auch die Raupen. Darum diese beiden beim Schneiden **erkennen und stehen lassen**.
-   - Frage: Wovon hängt es am stärksten ab, ob Zitronenfalter in einer Gegend leben können?
-   - ✔ ob dort Faulbaum oder Kreuzdorn wachsen · ✘ ob es dort viele Kohlfelder gibt · ✘ ob dort im Winter genügend Vogelfutter ausgehängt wird
+3. Beobachte die Balz: Lässt sich das Weibchen **auf den Boden** nieder, kommt es zur **Paarung**. Erzähl das weiter, statt die Falter zu fangen.
+   - Frage: Was tut das Weibchen vor der Paarung?
+   - ✔ es lässt sich auf den Boden nieder · ✘ es fliegt bis in die höchste Baumkrone · ✘ es taucht in einen Teich
 
-Quellen: Bayerische LWF, LWF aktuell 146 „Zitronenfalter“ (Raupe an der Mittelrippe, Gürtelpuppe, Jahreslauf, Eiablage April bis Mai); waldwissen.net (Paarungsflüge, Raupenpflanzen); NABU (heimische Sträucher).
+Quellen: Bayerische LWF, LWF aktuell 146 „Zitronenfalter“ (Raupe an der Mittelrippe, Gürtelpuppe, Jahreslauf, Eiablage April bis Mai); waldwissen.net (Paarungsflüge, Raupenpflanzen); NABU (heimische Sträucher); NABU „Zitronenfalter: Frühlingsbote mit eingebautem Frostschutz“.
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

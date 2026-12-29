@@ -67,9 +67,9 @@ Quellen: AGES „Kastanienminiermotte“; Pflanzenschutzamt Berlin, Merkblatt �
 Quellen: Utopia „Waschmittel aus Kastanien selber machen“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Wilde Kastanien kann man wie Maronen rösten**“ ist ein **gefährlicher Irrtum**. Rösten macht Rosskastanien nicht essbar.
-   - Frage: Macht Rösten die Rosskastanie essbar?
-   - ✔ Nein, sie bleibt ungenießbar. · ✘ Ja, sobald die Schale platzt. · ✘ Ja, wenn man sie kräftig salzt.
+1. Aus den Samen gewinnt man **Saponine**, Seifenstoffe für Kosmetik und Farben.
+   - Frage: Was gewinnt man aus den Samen?
+   - ✔ Saponine für Kosmetik und Farben · ✘ süßes Mehl für Brot · ✘ Öl zum Braten von Fisch
 2. Das weiche Holz lässt sich gut bearbeiten, ist aber **draußen nicht haltbar**. Früher machte man daraus **Küchentische**, kleine Hausgeräte und verdeckte Möbelteile.
    - Frage: Wofür taugt Rosskastanienholz nicht?
    - ✔ für Pfähle und Bauten im Freien · ✘ für verdeckte Teile in Möbeln · ✘ für kleine Geräte im Haushalt
@@ -77,7 +77,7 @@ Quellen: Utopia „Waschmittel aus Kastanien selber machen“.
    - Frage: Du willst Kastanien ans Wild verfüttern. Was tust du?
    - ✔ erst Förster oder Jäger fragen · ✘ einfach säckeweise auskippen · ✘ nachts am Waldrand verteilen
 
-Quellen: LWF Wissen 48 „Beiträge zur Rosskastanie“ (Holz, Wildäsung); vorhandene Datei `esskastanie.md`; bussgeldkatalog.org „Wildtiere füttern“.
+Quellen: LWF Wissen 48 „Beiträge zur Rosskastanie“ (Holz, Wildäsung); vorhandene Datei `esskastanie.md`; bussgeldkatalog.org „Wildtiere füttern“; Wikipedia „Gewöhnliche Rosskastanie“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Wild gibt es die Rosskastanie nur noch in **Bergschluchten des Balkans**, mit **weniger als 2.500** ausgewachsenen Bäumen. Bei uns ist sie häufig, in ihrer Heimat **selten**.
@@ -86,10 +86,10 @@ Quellen: LWF Wissen 48 „Beiträge zur Rosskastanie“ (Holz, Wildäsung); vorh
 2. Ein **Bakterium** (Pseudomonas) lässt Rinde absterben, oft mit **Saftfluss**. Danach ziehen rasch Holzpilze wie **Austernseitling** und **Samtfußrübling** ein. Der Baum kann **brechen**: melden!
    - Frage: Was bedeuten Austernseitlinge an einer kranken Stadtkastanie?
    - ✔ Das Holz fault, Bruchgefahr droht. · ✘ Der Baum ist besonders gesund. · ✘ Die Miniermotte wird nun vertrieben.
-3. **Meisen** und Schlupfwespen fressen oder befallen die Motte, schaffen aber nur wenig. **Laub häckseln** vor dem Kompostieren tötet über **80 %** der Puppen. Der Gartenkompost allein wird **nicht heiß genug**.
-   - Frage: Wie machst du befallenes Laub vor dem Kompostieren unschädlicher?
-   - ✔ gründlich häckseln · ✘ locker aufschütten · ✘ mit Wasser begießen
+3. Eine Rosskastanie kann **bis 300 Jahre** alt werden. Ein junger Baum braucht also viel Geduld.
+   - Frage: Wie alt kann sie werden?
+   - ✔ bis 300 Jahre · ✘ nur zehn Tage · ✘ über 100 000 Jahre
 
-Quellen: Europäischer Waldbaumatlas (JRC) „Aesculus hippocastanum“; Pflanzenschutzamt Berlin, Merkblätter „Pseudomonas an Kastanien“ und „Kastanienminiermotte“.
+Quellen: Europäischer Waldbaumatlas (JRC) „Aesculus hippocastanum“; Pflanzenschutzamt Berlin, Merkblätter „Pseudomonas an Kastanien“ und „Kastanienminiermotte“; Wikipedia „Gewöhnliche Rosskastanie“.
 
 (Stufen 1 bis 3 geprüft am 24.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026.)

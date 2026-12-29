@@ -8,7 +8,7 @@ Kategorie: Tiere · Bild im Spiel: `kreuzotter` · Giftschlange: Jedes Wissen hi
 2. Ihr **Biss ist giftig**, für gesunde Erwachsene aber **selten lebensgefährlich**. **Kinder, ältere und kranke Menschen** können schwer erkranken. Darum muss **jeder Biss ärztlich abgeklärt** werden, auch wenn es anfangs harmlos aussieht. Schwere Beschwerden können **erst Stunden später** kommen.
    - Frage: Musst du nach einem Kreuzotterbiss zum Arzt, wenn es kaum weh tut?
    - ✔ Ja, jeder Biss muss ärztlich abgeklärt werden. · ✘ Nein, solange es nicht wehtut und nicht anschwillt, ist alles gut. · ✘ Nur wenn es am nächsten Tag noch weh tut.
-3. Nach einem Biss: **Ruhe bewahren**, den Gebissenen **hinsetzen oder hinlegen**, den gebissenen Arm oder das Bein **ruhig halten**. **Ringe, Uhren und Armbänder abnehmen**, bevor es anschwillt. Dann den **Notruf 112** wählen oder einen **Giftnotruf** anrufen.
+3. Nach einem Biss: **Ruhe bewahren**, den Gebissenen **hinsetzen oder hinlegen**, den gebissenen Arm oder das Bein **ruhig halten**. **Ringe, Uhren und Armbänder abnehmen**, bevor es anschwillt. Dann den **Notruf 112** wählen oder einen **Giftnotruf** anrufen. Schreib **Uhrzeit** und Verlauf der Beschwerden auf. Ein **Gegengift** gibt es, der Arzt entscheidet, ob es nötig ist.
    - Frage: Was tust du sofort nach einem Kreuzotterbiss?
    - ✔ ruhig bleiben, das Glied ruhig halten, Ringe abnehmen und Hilfe rufen · ✘ schnell nach Hause rennen · ✘ die Bissstelle kräftig reiben
 
@@ -41,9 +41,9 @@ Quellen: Rote-Liste-Zentrum, Steckbrief „Kreuzotter“ (Verbreitungsschwerpunk
 Quellen: BUND Naturschutz, Bestimmungsschlüssel Schlangen; Bundesamt für Naturschutz, Merkblatt „Coronella austriaca“ (Schlingnatter); DGHT, Faltblatt „Schlangen“; NABU „Schlingnatter“ und „Farbenvielfalt: Eine schwarz gefärbte Kreuzotter“; Bayerisches Landesamt für Umwelt „Kreuzottern: faszinierend und gefährdet“ (Färbung nicht immer sicher).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Jungen wachsen **im Mutterleib** in dünnen Eihäuten heran und kommen im **August oder September** lebend zur Welt. In Mitteleuropa bekommt ein Weibchen meist nur **jedes zweite Jahr** Nachwuchs. Darum wiegt jedes getötete Weibchen schwer.
-   - Frage: Wie oft bekommt ein Kreuzotter-Weibchen bei uns meist Junge?
-   - ✔ nur etwa jedes zweite Jahr · ✘ jeden Monat einmal den ganzen Sommer lang · ✘ dreimal im Sommer
+1. Den Winter verbringt sie in **Kältestarre**, vier bis sieben Monate lang, oft **mit anderen** Kreuzottern und Reptilien im selben Versteck. Ein gestörtes Quartier trifft viele auf einmal.
+   - Frage: Wie überwintert die Kreuzotter?
+   - ✔ starr, oft gemeinsam mit anderen · ✘ sie zieht wie die Vögel nach Süden · ✘ sie jagt den ganzen Winter im Schnee
 2. Sie ist ein **Lauerjäger**: beißen, loslassen, warten und der geschwächten Beute **hinterherzüngeln**, vor allem Mäuse, Frösche und Eidechsen. Beim **Verteidigungsbiss** gibt sie oft nur **wenig oder gar kein Gift** ab. Trotzdem muss jeder Biss zum Arzt, denn man sieht es nicht sofort.
    - Frage: Wie jagt die Kreuzotter?
    - ✔ Sie lauert, beißt, lässt los und folgt der Beute. · ✘ Sie jagt im Rudel. · ✘ Sie verfolgt ihre Beute in schnellem Lauf über weite Strecken, bis diese ermüdet ist.
@@ -54,9 +54,9 @@ Quellen: BUND Naturschutz, Bestimmungsschlüssel Schlangen; Bundesamt für Natur
 Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; Wikipedia „Kreuzotter“; Rote-Liste-Zentrum, Steckbrief „Kreuzotter“ (2020)
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Nach einem Biss hilft es dem Arzt, wenn du die **Uhrzeit** und den Verlauf der Beschwerden **aufschreibst**. Ringe und Uhr ab, Glied ruhig halten. Bei Atemnot, Schwellung von Zunge oder Hals, Schwindel: sofort **112**. Ein **Gegengift** gibt es, der Arzt entscheidet je nach Schwere.
-   - Frage: Was hilft dem Arzt nach einem Schlangenbiss besonders?
-   - ✔ die notierte Uhrzeit und der Verlauf der Beschwerden · ✘ eine abgebundene Bissstelle · ✘ die getötete Schlange, die man in einer Tasche ins Krankenhaus mitbringt
+1. Gestört **flieht** sie unter Steine oder ins Kraut. Erst **in die Enge getrieben** zischt sie und beißt. Lass ihr also immer einen Fluchtweg.
+   - Frage: Was tut eine gestörte Kreuzotter meist zuerst?
+   - ✔ sie flieht in ein Versteck · ✘ sie verfolgt den Wanderer quer durch den Wald · ✘ sie springt aus dem Stand meterweit an
 2. Im Kreuzottergebiet: **hohe Schuhe, lange Hosen**, nicht blind in Stein- und Holzhaufen greifen. Siehst du eine, **stehen bleiben** und **langsam zurückgehen**, aus etwa **zwei Metern** kann man sie ansehen. Wird der **Hund** gebissen (meist Schnauze oder Pfote): ruhig halten, wenn möglich **tragen**, sofort zum Tierarzt.
    - Frage: Dein Hund wurde von einer Kreuzotter gebissen. Was tust du?
    - ✔ ihn ruhig halten, wenn möglich tragen und sofort zum Tierarzt · ✘ ihn rennen lassen, damit das Gift abgebaut wird · ✘ abwarten, ob die Schwellung weggeht
@@ -64,12 +64,12 @@ Quellen: DGHT, Broschüre „Kreuzotter, Reptil des Jahres 2024“; Wikipedia �
    - Frage: Wie mäht man in einem Kreuzottergebiet schonend?
    - ✔ mähen statt mulchen und mindestens 15 cm stehen lassen · ✘ so kurz wie möglich mulchen · ✘ alle Steinhaufen mit wegräumen
 
-Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“; Veterinärmedizinische Universität Wien, „Erste Hilfe bei Hunden“ (2023); ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“
+Quellen: Apotheken Umschau „Richtig reagieren, wenn eine Kreuzotter zugebissen hat“; Veterinärmedizinische Universität Wien, „Erste Hilfe bei Hunden“ (2023); ANL Bayern, Horn u. a. 2020 „Artenhilfsprogramm Kreuzotter“; Tagesspiegel „Schlangen-Retter im Einsatz für Brandenburgs Kreuzottern“; Wikipedia „Kreuzotter“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Ratschläge: Gift **aussaugen**, Wunde **einschneiden**, **abbinden**, **Schnaps** trinken. **Alles falsch**: Es hilft nicht oder schadet. Auch **locker abbinden** gehört nicht dazu. Das gebissene Bein oder den Arm **ruhig halten**, Ringe und Uhr abnehmen und bei Atemnot, Schwellung im Gesicht oder Ohnmacht die **112** rufen. Sonst berät der **Giftnotruf** rund um die Uhr, und ein Arzt schaut sich jeden Biss an.
-   - Frage: Welcher alte Rat hilft nach einem Kreuzotterbiss wirklich?
-   - ✔ keiner davon: ruhig halten und Hilfe rufen · ✘ das Gift sofort kräftig mit dem Mund aussaugen · ✘ die Wunde aufschneiden
+1. Früher glaubte man, **rote oder schwarze** Kreuzottern seien besonders giftig. Das ist **Aberglaube**: Die Farbe sagt nichts darüber, und Todesfälle sind sehr selten.
+   - Frage: Sind schwarze Kreuzottern giftiger?
+   - ✔ nein, das ist Aberglaube · ✘ ja, sie sind zehnmal so gefährlich · ✘ ja, aber nur nachts und bei Vollmond
 2. „**Höllenotter**“ und „**Kupferotter**“ hielt man früher für eigene Schlangen. Es sind **Kreuzottern** in Schwarz oder Kupferrot, **ohne sichtbares Zickzack** bei der schwarzen. Sie sind genauso giftig. In manchen Gegenden ist mehr als die Hälfte schwarz.
    - Frage: Was ist eine „Höllenotter“?
    - ✔ eine ganz schwarze Kreuzotter, bei der man das Zickzack kaum sieht · ✘ eine harmlose Blindschleiche · ✘ eine eingeschleppte Tropenschlange

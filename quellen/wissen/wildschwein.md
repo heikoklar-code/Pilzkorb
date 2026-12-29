@@ -21,7 +21,7 @@ Quellen: Berlin, Senatsverwaltung „Das Wildschwein“; Kanton Wallis „Infobl
 2. Die meisten Frischlinge kommen **von März bis Mai** zur Welt. In dieser Zeit verteidigt die Bache ihre Jungen besonders. Darum gehören **Hunde im Wald immer an die Leine**.
    - Frage: Warum ist im Frühling besondere Vorsicht bei Wildschweinen nötig?
    - ✔ Die Bachen haben Frischlinge und verteidigen sie. · ✘ Dann sind Wildschweine besonders müde. · ✘ Im Frühling gibt es keine Wildschweine.
-3. Wildschweine fressen fast alles: Eicheln, Bucheckern, Wurzeln, Würmer, Mäuse. Darum kommen sie auch in **Gärten und Städte**, angelockt von offenem Kompost, Fallobst und Abfall.
+3. Wildschweine fressen fast alles: Eicheln, Bucheckern, Wurzeln, Würmer, Mäuse. Darum kommen sie auch in **Gärten und Städte**, angelockt von offenem Kompost, Fallobst und Abfall. Gegen Besuch im Garten hilft ein stabiler, mindestens **1,50 m hoher** und etwa 40 cm eingegrabener **Zaun**.
    - Frage: Was lockt Wildschweine in Gärten?
    - ✔ offener Kompost, Fallobst und Essensreste · ✘ Blumenduft · ✘ Gartenzwerge
 
@@ -67,17 +67,17 @@ Quellen: waldwissen.net „Wildschweinproblem“.
 Quellen: LGL Bayern „Trichinellose“ und „Aujeszkysche Krankheit“; BfR „Hepatitis-E-Virus: Übertragung durch Haus- und Wildschweine vermeiden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Wildschweine greifen einfach so an“ stimmt nicht. Gefährlich wird es fast nur, wenn ein Tier **keinen Fluchtweg** hat, verletzt ist oder eine **Bache ihre Frischlinge** verteidigt. **Schnaufen und Blasen** ist eine Warnung: ruhig zurückziehen.
-   - Frage: Ein Wildschwein schnauft und bläst. Was tust du?
-   - ✔ ruhig zurückgehen und ihm Platz lassen · ✘ laut klatschend und rufend darauf zugehen · ✘ schnell daran vorbeirennen
+1. Wildschweine **suhlen** sich gern in Schlamm. Er trocknet ein und wird dann an Bäumen **abgescheuert**, samt Parasiten.
+   - Frage: Wozu suhlen sich Wildschweine im Schlamm?
+   - ✔ um Parasiten loszuwerden · ✘ um Wurzeln im Wasser zu finden · ✘ um sich vor dem Jäger unsichtbar zu machen
 2. Alte Gewohnheit: im Winter füttern, um zu helfen. **Füttern ist verboten** (in Berlin bis zu 5.000 Euro Bußgeld). Gefütterte Tiere **verlieren die Scheu**, und zusätzliches Futter lässt den Bestand wachsen.
    - Frage: Warum hilft Winterfüttern nicht?
    - ✔ die Tiere verlieren die Scheu und vermehren sich stärker · ✘ die Tiere verlernen das Laufen · ✘ die Tiere wandern dann alle in den Wald zurück
-3. Den Garten schützt ein stabiler Zaun, mindestens **1,50 m hoch** und etwa **40 cm eingegraben**, denn Wildschweine drücken Zäune **von unten** hoch. Dazu Kompost, Fallobst und Abfall unzugänglich machen.
-   - Frage: Warum gräbt man den Zaun ein?
-   - ✔ Wildschweine heben ihn sonst von unten an · ✘ damit der Wind ihn nicht umwirft · ✘ damit Rehe nicht darunter durchkriechen
+3. Den **Malbaum** erkennst du an abgeriebener, schlammverschmierter Rinde. Gern nehmen die Tiere **harzige** oder grobe Stämme: So liest man, wo sie leben.
+   - Frage: Woran erkennst du einen Malbaum?
+   - ✔ an abgeriebener, verschlammter Rinde · ✘ an einem sauber geschnitzten Kreuz · ✘ an frischen Nestern in der Baumkrone
 
-Quellen: Berlin, Senatsverwaltung „Das Wildschwein“ und „Vermeidung von Wildtieren in Kleingärten“; Wochenblatt-Reporter „Wann Begegnungen gefährlich werden“; waldwissen.net „Wildschweinproblem“.
+Quellen: Berlin, Senatsverwaltung „Das Wildschwein“ und „Vermeidung von Wildtieren in Kleingärten“; Wochenblatt-Reporter „Wann Begegnungen gefährlich werden“; waldwissen.net „Wildschweinproblem“; Wikipedia „Wildschwein“ (Suhlen); Wikipedia „Wildschwein“ (Malbäume).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die **Afrikanische Schweinepest** ist für Menschen ungefährlich, für Schweine fast immer tödlich. Das Virus bleibt in Wurst und Schinken **über ein Jahr** ansteckend. Darum **keine Essensreste** im Wald lassen.

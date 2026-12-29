@@ -67,9 +67,9 @@ Quellen: waldwissen.net „Schwarzspecht“ (über 60 Folgenutzer, Weißfäule, 
 Quellen: waldwissen.net „Schwarzspecht“ (Fällung aus Versehen, Markieren); Stadt Jena „Hinweise zum Artenschutz: Schutz von Höhlenbäumen“ (§ 44 BNatSchG); quellen/wissen/waldameise.md; Land Baden-Württemberg „Bei stürmischen Wetterlagen Wälder meiden“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Oft hört man: **„Wo der Specht seine Höhle baut, ist der Baum innen krank.“** Beim Schwarzspecht stimmt das meist: Seine Höhlen liegen fast immer in Buchen mit Fäule. Für Holz ist so ein Baum weniger wert, für die Tiere des Waldes aber **besonders wertvoll**.
-   - Frage: Was verrät eine Schwarzspechthöhle über die Buche?
-   - ✔ Sie ist innen oft schon faul, aber für Tiere sehr wertvoll. · ✘ Sie ist besonders gesund und hart. · ✘ Sie wird bald Früchte tragen.
+1. Ein Paar braucht ein großes Revier, in Mitteleuropa oft rund **400 Hektar**. Darum hilft ihm ein einzelnes Stück Wald wenig.
+   - Frage: Wie groß ist sein Revier oft?
+   - ✔ rund 400 Hektar · ✘ so groß wie ein Blumenbeet · ✘ größer als ganz Europa
 2. Spechtspuren kann man **lesen wie eine Handschrift**: Die Hackspuren des Schwarzspechts sind **länglich, oft fast rechteckig** und können **sehr tief** ins Holz gehen. Er schält auch große Stücke **Rinde** ab, um an Insekten zu kommen.
    - Frage: Woran erkennst du die Hackspuren des Schwarzspechts?
    - ✔ an länglichen, oft rechteckigen und tiefen Löchern · ✘ an winzigen Löchern in einem sauberen Ring um den Stamm · ✘ an flachen Kratzern von unten nach oben ohne jede Vertiefung

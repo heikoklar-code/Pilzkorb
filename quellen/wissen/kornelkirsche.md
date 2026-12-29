@@ -54,9 +54,9 @@ Quellen: Wikipedia „Kornelkirsche“ (Verwechslung mit Rotem Hartriegel) und �
 Quellen: Wikipedia „Kornelkirsche“ (Blüte, Hüllblätter, Nektar und Pollen, Befruchtersorte, Tiere als Fruchtfresser); Universität Potsdam, Botanischer Garten „Pflanze des Monats: Cornus mas“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Die beste Ernte sind **von selbst abgefallene**, sehr dunkle Früchte. Lege zur Erntezeit ein **Netz** unter den Strauch und sammle **täglich** ab. Hellere Früchte sind noch unreif und riechen leicht muffig.
-   - Frage: Welche Kornelkirschen sind am reifsten?
-   - ✔ die dunklen, die von selbst abgefallen sind · ✘ die hellroten, die fest am Zweig sitzen · ✘ die kleinen grünen an den obersten Ästen
+1. Statt der gelben **Forsythie** lohnt sich die **Kornelkirsche**: Sie blüht ebenso früh, nährt aber **Bienen** und trägt **essbare** Früchte.
+   - Frage: Was hat die Kornelkirsche der Forsythie voraus?
+   - ✔ sie nährt Bienen und trägt essbare Früchte · ✘ sie bleibt das ganze Jahr grün · ✘ sie braucht überhaupt keine Bestäubung
 2. In 100 g stecken **70 bis 125 mg Vitamin C**, außerdem viel Fruchtsäure und etwas **Pektin**, der Stoff, der Gelee fest werden lässt. Darum eignen sie sich für **Marmelade, Gelee und Sirup**.
    - Frage: Welcher Stoff in der Kornelkirsche hilft dem Gelee beim Festwerden?
    - ✔ das Pektin · ✘ das Vitamin C · ✘ der Farbstoff der Schale
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Kornelkirsche“ (Blüte, Hüllblätter, Nektar und Pollen
    - Frage: Wie trennst du Kornelkirschen am einfachsten vom Kern?
    - ✔ weich kochen und durch ein Sieb streichen · ✘ jeden Kern mit einer Nadel herauspulen · ✘ die Früchte einfrieren, bis die Kerne herausfallen
 
-Quellen: Wikipedia „Kornelkirsche“ (70 bis 125 mg Vitamin C je 100 g, Äpfelsäure, Pektin; Marmelade, Gelee, Sirup, Kompott); Universität Potsdam „Cornus mas“ und Landwirtschaftskammer Oberösterreich „Die Kornelkirsche oder Dirndlstrauch“ (abgefallene Früchte, Netze); heilpraxisnet „Kornelkirsche besser sieben als entsteinen“.
+Quellen: Wikipedia „Kornelkirsche“ (70 bis 125 mg Vitamin C je 100 g, Äpfelsäure, Pektin; Marmelade, Gelee, Sirup, Kompott); Universität Potsdam „Cornus mas“ und Landwirtschaftskammer Oberösterreich „Die Kornelkirsche oder Dirndlstrauch“ (abgefallene Früchte, Netze); heilpraxisnet „Kornelkirsche besser sieben als entsteinen“; t-online.de „Bienen täuschen: Forsythien“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Früher legte man **unreife Kornelkirschen wie Oliven** ein. Dieser alte Handgriff funktioniert auch heute. **Roh** isst man unreife Früchte nicht, sie sind zu herb.
@@ -86,10 +86,10 @@ Quellen: Wikipedia „Kornelkirsche“ (unreife Früchte wie Oliven eingelegt; K
 2. Sträucher werden etwa **100 Jahre** alt, in Sachsen-Anhalt gibt es einen auf etwa **250 Jahre** geschätzten. Die Samen brauchen **ein bis zwei Winter**, bis sie keimen. Ein alter wilder Strauch ist darum nicht schnell ersetzt: **nicht ausgraben**, sondern stehen lassen.
    - Frage: Warum ersetzt sich ein alter Kornelkirschenstrauch nur langsam?
    - ✔ Die Samen keimen erst nach ein bis zwei Wintern · ✘ Er wird höchstens zehn Jahre alt · ✘ Seine Samen keimen nur in heißem Wüstensand bei großer Trockenheit
-3. Ob die Kornelkirsche in Deutschland **ursprünglich wild** ist oder von den **Römern** mitgebracht wurde, ist unter Fachleuten umstritten. In **Nordrhein-Westfalen** steht sie auf der Roten Liste, wild wächst sie dort nur an wenigen Stellen wie der Eifel.
-   - Frage: Was ist über die Herkunft der Kornelkirsche bei uns bekannt?
-   - ✔ Es ist umstritten, ob sie ursprünglich wild war · ✘ Sie kam erst im 20. Jahrhundert aus Amerika · ✘ Sie wuchs sicher überall in jedem Wald
+3. In Österreich heißt sie **Dirndl**. Im **Pielachtal** lebt die Tradition seit Generationen: Marmelade, Saft und der **Dirndlbrand**. So bleibt das Wissen lebendig.
+   - Frage: Wie heißt die Kornelkirsche in Österreich?
+   - ✔ Dirndl · ✘ Zwetschke · ✘ Ribisel
 
-Quellen: Wikipedia „Kornelkirsche“ (Blätter mit 3 bis 5 Aderpaaren, unterseits behaart; Unterschied zum Roten Hartriegel; Alter; Keimung; Vermehrung; Rote Liste NRW; Wildvorkommen umstritten); Universität Frankfurt, „Cornus mas“ (heimisch oder von den Römern eingeführt); BUND Naturschutz, Faltblatt „Kornelkirsche statt Forsythie“.
+Quellen: Wikipedia „Kornelkirsche“ (Blätter mit 3 bis 5 Aderpaaren, unterseits behaart; Unterschied zum Roten Hartriegel; Alter; Keimung; Vermehrung; Rote Liste NRW; Wildvorkommen umstritten); Universität Frankfurt, „Cornus mas“ (heimisch oder von den Römern eingeführt); BUND Naturschutz, Faltblatt „Kornelkirsche statt Forsythie“; Wikipedia „Kornelkirsche“ (Pielachtal).
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

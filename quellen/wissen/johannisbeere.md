@@ -18,7 +18,7 @@ Quellen: Wikipedia „Schwarze Johannisbeere“ (1 bis 2 m, drei- bis fünflappi
 1. Wild wächst sie in **Erlenbrüchen, Auwäldern** und **feuchten Gebüschen**, also auf **nassem, nährstoffreichem** Boden an Bächen und Flüssen. Verwilderte Gartensträucher findet man auch an trockeneren Stellen.
    - Frage: Wo wächst die Schwarze Johannisbeere wild?
    - ✔ in feuchten Wäldern an Bächen und Flüssen · ✘ auf trockenen, sonnigen Felsen · ✘ nur auf Bergwiesen über 2000 m
-2. Sie blüht **im April und Mai** mit unscheinbaren, gelbgrünen Blüten in hängenden Trauben. Reif sind die Beeren meist **im Juli und August**.
+2. Sie blüht **im April und Mai** mit unscheinbaren, gelbgrünen Blüten in hängenden Trauben. Reif sind die Beeren meist **im Juli und August**. Die Regel „an **Johanni** reif“ passt nur zu frühen, meist roten Sorten.
    - Frage: Wann sind Schwarze Johannisbeeren meist reif?
    - ✔ im Juli und August · ✘ im März · ✘ erst im Dezember
 3. Wilde Beeren darf man **für den eigenen Bedarf in kleinen Mengen** pflücken (Handstrauß-Regel). Dabei **knickt man keine Zweige ab** und lässt Beeren für die Tiere übrig. ⚠ In **Naturschutzgebieten** ist Sammeln meist verboten.
@@ -67,9 +67,9 @@ Quellen: Landwirtschaftskammer Schleswig-Holstein „Johannisbeergallmilbe“; B
 Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Infoschrift „Schnitt Johannisbeere“; Wikipedia „Schwarze Johannisbeere“ (etwa 180 mg Vitamin C je 100 g) und „Zitrone“; OBI-Magazin „Johannisbeeren vermehren“; gartenjournal.net „Johannisbeeren vermehren durch Stecklinge“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Der Name kommt vom **Johannistag am 24. Juni**. Die Regel „An Johanni sind die Johannisbeeren reif“ gilt aber nur für **frühe, meist rote Sorten**. Schwarze reifen meist erst **im Juli und August**.
-   - Frage: Woher haben die Johannisbeeren ihren Namen?
-   - ✔ vom Johannistag am 24. Juni · ✘ von einem Gärtner namens Hans · ✘ von einem alten Wort für die schwarze Farbe ihrer Schale
+1. Ein alter Name ist **„Gichtbeere“**: Die Blätter nutzte man bei **Gelenkbeschwerden**. Belegt ist das nicht genug; mehr in der Heilkunde.
+   - Frage: Wobei nutzte man die Blätter früher?
+   - ✔ bei Gelenkbeschwerden · ✘ gegen Zahnweh bei Pferden · ✘ um Holz wasserdicht zu machen
 2. Die würzigen **jungen Blätter** nahm man früher frisch zum **Würzen von Suppen**. Sie tragen denselben kräftigen Duft wie der Strauch.
    - Frage: Wofür nutzt man frische Blätter der Schwarzen Johannisbeere in der Küche?
    - ✔ zum Würzen, zum Beispiel von Suppen · ✘ als Ersatz für Mehl beim Backen · ✘ als große Salatschüssel statt Kopfsalat
@@ -77,12 +77,12 @@ Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Infoschrift „Sch
    - Frage: Warum war der Anbau Schwarzer Johannisbeeren in den USA lange verboten?
    - ✔ weil sie den Kiefern schadenden Rostpilz weitergeben · ✘ weil ihre Beeren für Menschen giftig sind · ✘ weil sie alle Bienen aus den Wäldern locken
 
-Quellen: Wikipedia „Schwarze Johannisbeere“ (Vitamin C wird beim Erhitzen kaum zerstört; frische Blätter würzen Suppen; Anbau in Mitteleuropa seit etwa dem 16. Jahrhundert; Anbauverbot in den USA); aponet.de „Johannisbeeren: Da steckt Gesundheit drin“ (Name vom Johannistag); consumer.bz.it, Verbraucherzentrale Südtirol.
+Quellen: Wikipedia „Schwarze Johannisbeere“ (Vitamin C wird beim Erhitzen kaum zerstört; frische Blätter würzen Suppen; Anbau in Mitteleuropa seit etwa dem 16. Jahrhundert; Anbauverbot in den USA); aponet.de „Johannisbeeren: Da steckt Gesundheit drin“ (Name vom Johannistag); consumer.bz.it, Verbraucherzentrale Südtirol; altmeyers.org „Johannisbeere, Schwarze“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Wirklich wild** wächst sie in **Schwarzerlen-Bruchwäldern** und nassen Senken der Auwälder, oft zusammen mit **Schwarzerle, Sumpfdotterblume** und Sumpf-Segge. Steht ein Strauch trocken am Gartenrand oder Graben, ist er meist **verwildert**.
-   - Frage: Welche Begleiter sprechen für ein ursprüngliches Wildvorkommen?
-   - ✔ Schwarzerle und Sumpfdotterblume im nassen Bruchwald · ✘ Kiefer und Heidekraut auf trockenem Sand · ✘ Rosen und Lavendel am sonnigen Gartenzaun
+1. Die **Jostabeere** ist eine Kreuzung mit der **Stachelbeere**: robust, **ohne Dornen**, mit größeren, süßeren Beeren. Die ersten Kreuzungen gelangen 1922.
+   - Frage: Aus welchen Sträuchern entstand die Jostabeere?
+   - ✔ Johannisbeere und Stachelbeere · ✘ Himbeere und Brombeere · ✘ Kirsche und Pflaume
 2. ⚠ Die Wildform kann selten sein: In **Rheinland-Pfalz** steht sie als **gefährdet** auf der Roten Liste, am badischen Oberrhein dagegen nicht. Ursprüngliche und verwilderte Bestände lassen sich oft nicht trennen. Wer eine nasse Wildstelle findet, lässt sie **ungestört** und gräbt nichts aus.
    - Frage: Was gilt für die wilde Schwarze Johannisbeere in Rheinland-Pfalz?
    - ✔ Sie steht dort als gefährdet auf der Roten Liste · ✘ Sie ist dort als Schädling zum Ausreißen freigegeben · ✘ Sie kommt dort überhaupt nirgends vor
@@ -90,6 +90,6 @@ Quellen: Wikipedia „Schwarze Johannisbeere“ (Vitamin C wird beim Erhitzen ka
    - Frage: Was verrät ein welker Trieb mit dunklem Mark?
    - ✔ wahrscheinlich die Raupe des Johannisbeerglasflüglers · ✘ dass der Strauch bald besonders viel trägt · ✘ dass nur die Wurzeln zu nass stehen
 
-Quellen: C. Weingart, „Ribes nigrum“, Flora zwischen Landau und Germersheim (POLLICHIA, Stand 2024: Standorte, Begleitpflanzen, Rote Liste Rheinland-Pfalz Kategorie 3, Baden-Württemberg Oberrhein ungefährdet); Wikipedia „Schwarze Johannisbeere“ (Ursprungsgebiet nicht mehr sicher rekonstruierbar); Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Johannis- und Stachelbeeren“ (Johannisbeerglasflügler).
+Quellen: C. Weingart, „Ribes nigrum“, Flora zwischen Landau und Germersheim (POLLICHIA, Stand 2024: Standorte, Begleitpflanzen, Rote Liste Rheinland-Pfalz Kategorie 3, Baden-Württemberg Oberrhein ungefährdet); Wikipedia „Schwarze Johannisbeere“ (Ursprungsgebiet nicht mehr sicher rekonstruierbar); Bayerische Landesanstalt für Landwirtschaft, Merkblatt „Johannis- und Stachelbeeren“ (Johannisbeerglasflügler); gartenjournal.net „Jostabeere“.
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

@@ -112,12 +112,12 @@
   "art": "weinbergschnecke",
   "stufe": 7,
   "nr": 3,
-  "fakt": "Sie raspelt ihr Futter mit einer **Zunge** voller Zähnchen, rund **40.000** Stück.",
-  "frage": "Womit zerkleinert die Schnecke ihr Futter?",
+  "fakt": "Von 100 jungen Weinbergschnecken werden nur etwa **5 erwachsen**. Jede erwachsene ist also kostbar.",
+  "frage": "Wie viele von 100 Jungschnecken werden erwachsen?",
   "antworten": [
-   "mit einer Raspelzunge voller Zähnchen",
-   "mit einem harten Schnabel wie ein Vogel",
-   "mit zwei großen Zangen"
+   "nur etwa 5",
+   "etwa 95",
+   "alle 100 ohne Ausnahme"
   ],
   "quellen": "Wikipedia „Weinbergschnecke“"
  },

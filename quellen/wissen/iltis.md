@@ -2,7 +2,7 @@
 Kategorie: Tiere · Bild im Spiel: `iltis` · Vor allem nachts unterwegs: gehört zur Nachtwanderung.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Der Iltis ist ein Marder, **verkehrt herum gefärbt**: oben **heller**, am Bauch **dunkel**. Im Gesicht trägt er eine helle und dunkle **Maske**.
+1. Der Iltis ist ein Marder, **verkehrt herum gefärbt**: oben **heller**, am Bauch **dunkel**. Im Gesicht trägt er eine helle und dunkle **Maske**. Der **Steinmarder** hat dagegen einen großen weißen **Kehlfleck** und keine Maske.
    - Frage: Was ist an der Färbung des Iltisses ungewöhnlich?
    - ✔ der Bauch ist dunkler als der Rücken · ✘ der Schwanz ist heller als der ganze Körper · ✘ er ist im Sommer weiß und im Winter braun
 2. Fühlt er sich bedroht, gibt er aus Drüsen am After ein **stinkendes Sekret** ab. Darum: **Abstand** halten und ihn nie in die Enge treiben.
@@ -31,14 +31,14 @@ Quellen: waldwissen.net, „Der Iltis im Kanton Luzern“; Säugetieratlas NRW, 
 1. Das **Frettchen** gilt als **Haustierform** des Iltisses. Wenn du einen Iltis meldest, prüfe: Ist es vielleicht ein entlaufenes Frettchen? ⚠ Draußen oft schwer zu trennen.
    - Frage: Was ist ein Frettchen?
    - ✔ die Haustierform des Iltisses · ✘ ein junges, noch helles Hermelin · ✘ eine Kreuzung aus Marder und Katze
-2. Der **Steinmarder** hat einen großen **weißen Kehlfleck**. Beim Iltis fehlt er, dafür hat er die **Maske** im Gesicht.
-   - Frage: Woran trennst du Iltis und Steinmarder?
-   - ✔ der Marder hat einen weißen Kehlfleck · ✘ der Marder hat eine dunkle Augenmaske · ✘ der Marder ist immer am Bauch dunkler
+2. Der Iltis **schwimmt und taucht** gut und sucht auch im Wasser nach Nahrung, klettert aber kaum.
+   - Frage: Was kann der Iltis besonders gut?
+   - ✔ schwimmen und tauchen · ✘ klettern bis in die höchsten Äste · ✘ nächtelang ohne Pause fliegen
 3. Auch der **Waschbär** hat eine Maske. Er ist aber **viel gedrungener** und hat einen **geringelten** Schwanz. Der Iltis ist schlank, mit dunklem Schwanz ohne Ringe.
    - Frage: Wie unterscheidest du Iltis und Waschbär?
    - ✔ nur der Waschbär hat einen Ringelschwanz · ✘ nur der Iltis hat eine Gesichtsmaske · ✘ nur der Iltis hat einen dicken, runden Körper
 
-Quellen: Animal Diversity Web, „Mustela putorius furo“; Rheinisch-Westfälischer Jäger 2/2025, „Stiller Abschied vom Iltis“ (Forschungsstelle für Jagdkunde NRW); Vergleich mit den geprüften Dateien steinmarder.md und waschbaer.md.
+Quellen: Animal Diversity Web, „Mustela putorius furo“; Rheinisch-Westfälischer Jäger 2/2025, „Stiller Abschied vom Iltis“ (Forschungsstelle für Jagdkunde NRW); Vergleich mit den geprüften Dateien steinmarder.md und waschbaer.md; Wikipedia „Europäischer Iltis“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Am Wasser sind **Erdkröten und Grasfrösche** seine wichtigste Beute. Dort machen Amphibien weit über **90 Prozent** dessen aus, was er frisst.

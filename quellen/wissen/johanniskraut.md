@@ -5,10 +5,10 @@ Kategorie: Kräuter · Bild im Spiel: `johanniskraut`
 1. Hält man ein Blatt **gegen das Licht**, sieht man viele **winzige helle Punkte**, als wäre es durchlöchert. Das sind Öldrüsen. Daher kommt der Name **„perforatum“**, das heißt **„durchlöchert“**.
    - Frage: Was siehst du, wenn du ein Johanniskraut-Blatt gegen das Licht hältst?
    - ✔ viele winzige helle Punkte wie Löcher · ✘ rote Adern wie ein Netz · ✘ gar nichts, das Blatt ist undurchsichtig
-2. Der Stängel hat **zwei feine Längsleisten**, er ist also **zweikantig**, und innen nicht hohl. Die goldgelben Blüten haben **fünf Blütenblätter** mit kleinen **schwarzen Punkten** am Rand.
+2. Der Stängel hat **zwei feine Längsleisten**, er ist also **zweikantig**, und innen nicht hohl. Die goldgelben Blüten haben **fünf Blütenblätter** mit kleinen **schwarzen Punkten** am Rand. Beim verwandten **Gefleckten** Johanniskraut sind es dagegen **vier** Kanten.
    - Frage: Wie viele Blütenblätter hat eine Johanniskraut-Blüte?
    - ✔ fünf, mit schwarzen Punkten am Rand · ✘ dreizehn bis sechzehn wie eine Margerite · ✘ vier in Kreuzform
-3. Zerreibt man Knospen oder Blüten, färben sich die Finger **rot**. Das ist der Farbstoff **Hypericin**. Er macht die Haut **empfindlicher für Sonnenlicht**, und Johanniskraut kann die Wirkung **vieler Medikamente** schwächen. Darum ist es kein harmloses Kraut.
+3. Zerreibt man Knospen oder Blüten, färben sich die Finger **rot**. Das ist der Farbstoff **Hypericin**. Er macht die Haut **empfindlicher für Sonnenlicht**, und Johanniskraut kann die Wirkung **vieler Medikamente** schwächen. Darum ist es kein harmloses Kraut. Die rote Farbe nutzt man als **Rotöl**, mehr dazu in der Heilkunde.
    - Frage: Was passiert, wenn du Johanniskraut-Blüten zerreibst?
    - ✔ Die Finger färben sich rot. · ✘ Sie riechen nach Knoblauch. · ✘ Die Finger werden blau.
 
@@ -31,53 +31,53 @@ Quellen: Wikipedia „Echtes Johanniskraut“ (Standorte, Blüte Juni bis August
 1. **Jakobskreuzkraut:** Es blüht zur gleichen Zeit gelb, ist aber **sehr giftig** und schädigt die Leber. Seine Blüten haben **13 bis 16 Blütenblätter** wie eine kleine Margerite, und es wächst buschig. Johanniskraut hat **fünf** Blütenblätter und wächst aufrecht.
    - Frage: Woran unterscheidest du Johanniskraut vom giftigen Jakobskreuzkraut?
    - ✔ Johanniskraut hat fünf Blütenblätter, Jakobskreuzkraut 13 bis 16 · ✘ Jakobskreuzkraut hat helle Punkte in den Blättern · ✘ Beide haben genau gleich viele Blütenblätter
-2. Die **Durchlicht-Probe** ist das beste Merkmal: Nur das Johanniskraut hat die vielen **hellen Punkte** im Blatt und den **roten Saft** in Knospen und Blüten. Fehlen beide, ist es kein Echtes Johanniskraut.
-   - Frage: Welche zwei Merkmale zeigen dir das Echte Johanniskraut?
-   - ✔ helle Punkte im Blatt und roter Saft in den Blüten · ✘ Knoblauchduft und weiße Blüten · ✘ Dornen am Stängel und blaue Beeren
+2. Der **Gilbweiderich** blüht auch gelb, hat aber **keine hellen Punkte** im Blatt, die man gegen das Licht sieht, und liebt **feuchte** Plätze.
+   - Frage: Wo wächst der gelbe Gilbweiderich gern?
+   - ✔ an feuchten Plätzen · ✘ nur in trockenem Schotter an Bahngleisen · ✘ auf Baumrinde hoch oben im Wald
 3. Im **Heu** ist der Unterschied schwer zu sehen. Wer Tiere hält, lernt beide Pflanzen **schon auf der Wiese** zu erkennen, bevor gemäht wird.
    - Frage: Wann unterscheidet man Johanniskraut und Jakobskreuzkraut am leichtesten?
    - ✔ frisch auf der Wiese, bevor gemäht wird · ✘ im getrockneten Heu · ✘ im tiefen Winter, wenn Schnee darauf liegt
 
-Quellen: topagrar „Achtung Verwechslungsgefahr: So erkennen Sie Jakobskreuzkraut“ (fünf gegen 13 bis 16 Blütenblätter, aufrecht gegen buschig); gartenjournal.net „Johanniskraut Verwechslung“ und „Jakobskreuzkraut im Heu erkennen“; Wikipedia „Echtes Johanniskraut“ (Verwechslung mit Jakobskreuzkraut); Apotheken Umschau „So giftig ist Jakobskreuzkraut“.
+Quellen: topagrar „Achtung Verwechslungsgefahr: So erkennen Sie Jakobskreuzkraut“ (fünf gegen 13 bis 16 Blütenblätter, aufrecht gegen buschig); gartenjournal.net „Johanniskraut Verwechslung“ und „Jakobskreuzkraut im Heu erkennen“; Wikipedia „Echtes Johanniskraut“ (Verwechslung mit Jakobskreuzkraut); Apotheken Umschau „So giftig ist Jakobskreuzkraut“; naturadb.de Lysimachia vulgaris.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das **Echte** Johanniskraut hat einen Stängel mit **zwei** Leisten, der innen **markig** ist. Das **Gefleckte** Johanniskraut hat **vier** Kanten, ist meist **hohl** und hat kaum helle Punkte, höchstens in den oberen Blättern.
-   - Frage: Du findest ein Johanniskraut mit vierkantigem, hohlem Stängel. Was ist es eher?
-   - ✔ das Gefleckte Johanniskraut · ✘ das Echte Johanniskraut · ✘ das Jakobskreuzkraut
+1. Die Blüten haben **keinen Nektar**, dafür viel **Pollen**. Hummeln, Bienen und Schwebfliegen holen ihn und bestäuben dabei die Pflanze.
+   - Frage: Was bietet die Johanniskrautblüte den Insekten?
+   - ✔ viel Pollen, aber keinen Nektar · ✘ viel süßen Nektar, aber gar keinen Pollen · ✘ Öl, das die Bienen als Wachs verbauen
 2. Zweites Zeichen: Die **Kelchblätter** (die grünen Blättchen unter der Blüte) sind beim Echten **schmal und spitz**, beim Gefleckten meist **breit und stumpf**.
    - Frage: Wie sehen die Kelchblätter beim Echten Johanniskraut aus?
    - ✔ schmal und spitz · ✘ breit und stumpf · ✘ rot und fleischig
-3. Johanniskraut regt die **Leber** an, viele Medikamente **schneller abzubauen**, etwa die **Pille**, Blutverdünner oder Mittel nach einer Organverpflanzung. Mit Mitteln gegen Depressionen kann es gefährlich zusammenwirken. Außerdem macht es die Haut **lichtempfindlicher**.
-   - Frage: Warum kann Johanniskraut andere Medikamente schwächen?
-   - ✔ Die Leber baut sie dann schneller ab. · ✘ Es löst die Tabletten im Magen auf. · ✘ Es verhindert, dass man sie schlucken kann.
+3. Bleiben Insekten aus, kann sich die Blüte beim **Schließen selbst bestäuben**. So bekommt die Pflanze auch bei schlechtem Wetter Samen.
+   - Frage: Was passiert, wenn keine Insekten kommen?
+   - ✔ die Blüte kann sich beim Schließen selbst bestäuben · ✘ die Pflanze bildet dann gar keine Blüten mehr · ✘ Ameisen nehmen die Blüte mit nach Hause
 
-Quellen: Universität Bayreuth, Steckbrief „Hypericum perforatum“ (zweikantig gegen vierkantig, Kelchblätter lanzettlich); InfoFlora „Hypericum maculatum“ (vier Kanten, meist hohl, Punkte fehlend oder nur oben, Kelch stumpf); Wikipedia „Echtes Johanniskraut“ und BfArM Bescheid Johanniskraut (Wechselwirkungen, Lichtempfindlichkeit).
+Quellen: Universität Bayreuth, Steckbrief „Hypericum perforatum“ (zweikantig gegen vierkantig, Kelchblätter lanzettlich); InfoFlora „Hypericum maculatum“ (vier Kanten, meist hohl, Punkte fehlend oder nur oben, Kelch stumpf); Wikipedia „Echtes Johanniskraut“ und BfArM Bescheid Johanniskraut (Wechselwirkungen, Lichtempfindlichkeit); Wikipedia „Echtes Johanniskraut“ (Bestäubung).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Zum **Trocknen** bindet man die blühenden Spitzen zu **kleinen, lockeren Bündeln** und hängt sie **kopfüber** an einen luftigen, schattigen Ort. **Keine pralle Sonne** und nicht über 40 °C. Ganz trocken kommt das Kraut in ein **dunkles, dicht schließendes** Gefäß.
    - Frage: Wie trocknest du Johanniskraut richtig?
    - ✔ in lockeren Bündeln kopfüber an einem luftigen, schattigen Ort · ✘ in einer Plastiktüte in der prallen Sonne · ✘ frisch und feucht in einem verschlossenen Glas
-2. Wer die **Pille** oder andere Hormone zur Verhütung nimmt, nimmt **keine Johanniskraut-Mittel**, ohne vorher Arzt oder Apotheke zu fragen. Die Pille kann sonst **unsicher** werden. Auch bei **Tee** ist das nicht sicher ausgeschlossen, und der Schutz kann noch einige Wochen danach geschwächt sein.
-   - Frage: Was gilt für Johanniskraut, wenn man die Pille nimmt?
-   - ✔ vorher Arzt oder Apotheke fragen, die Pille kann unsicher werden · ✘ Tee ist immer harmlos, egal wie viel · ✘ Johanniskraut macht die Pille sicherer
+2. Ein **Tee** ist schwer zu dosieren: Im Test der **Stiftung Warentest** überzeugte **keiner** von drei Johanniskraut-Tees. Wer das Kraut gegen Beschwerden braucht, fragt in der **Apotheke**; mehr dazu in der Heilkunde.
+   - Frage: Wie schnitten Johanniskraut-Tees im Warentest ab?
+   - ✔ keiner von drei überzeugte · ✘ alle drei waren besser als jedes Arzneimittel · ✘ sie wurden wegen ihrer roten Farbe verboten
 3. Johanniskraut lässt sich leicht im **eigenen Garten** ziehen. Es braucht nur einen **sonnigen, mageren** Platz und kaum Pflege. Dann muss man es nicht wild sammeln, und **Wildbienen und Schwebfliegen** finden an den Blüten Pollen.
    - Frage: Was spricht dafür, Johanniskraut im eigenen Garten zu ziehen?
    - ✔ Man muss es nicht wild sammeln, und Wildbienen finden Pollen. · ✘ Es braucht sehr viel Dünger und muss täglich kräftig gegossen werden. · ✘ Es wächst nur im tiefen Schatten unter Fichten.
 
-Quellen: gartenjournal.net „Johanniskraut ernten“ (kleine Bündel kopfüber, luftig, keine Sonne, unter 40 °C); Landwirtschaftskammer Salzburg „Speisekammer aus dem Garten: Kräuter ernten und trocknen“ (luftdicht und lichtundurchlässig aufbewahren); naturadb.de „Hypericum perforatum“ (Pollenquelle für Wildbienen, anspruchslos im Garten); Apotheken Umschau „Faktencheck: Johanniskraut und Verhütungspille“ (Hyperforin in Arzneimitteln, Tees und Nahrungsergänzung; zusätzlich verhüten bis einige Wochen nach dem Absetzen); BfArM Bescheid Johanniskraut (hormonelle Verhütung); Verbraucherzentrale „Was Nahrungsergänzung verschweigt“.
+Quellen: gartenjournal.net „Johanniskraut ernten“ (kleine Bündel kopfüber, luftig, keine Sonne, unter 40 °C); Landwirtschaftskammer Salzburg „Speisekammer aus dem Garten: Kräuter ernten und trocknen“ (luftdicht und lichtundurchlässig aufbewahren); naturadb.de „Hypericum perforatum“ (Pollenquelle für Wildbienen, anspruchslos im Garten); Apotheken Umschau „Faktencheck: Johanniskraut und Verhütungspille“ (Hyperforin in Arzneimitteln, Tees und Nahrungsergänzung; zusätzlich verhüten bis einige Wochen nach dem Absetzen); BfArM Bescheid Johanniskraut (hormonelle Verhütung); Verbraucherzentrale „Was Nahrungsergänzung verschweigt“; apotheke-adhoc.de „Johanniskraut besser aus der Apotheke“ (Stiftung Warentest).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „**Was auf der Weide wächst, ist gutes Futter**“ stimmt hier nicht: Fressen **hellhäutige Weidetiere** viel Johanniskraut, können sich ihre hellen Hautstellen in der Sonne **entzünden**.
    - Frage: Was kann viel Johanniskraut bei hellhäutigen Weidetieren auslösen?
    - ✔ Sonnenbrand-artige Entzündungen der Haut · ✘ blaue Zungen nach dem Fressen · ✘ dichteres Winterfell im Sommer
-2. Manche reiben sich **Rotöl**, ein Öl mit Johanniskraut-Blüten, **vor dem Sonnenbad** ein, weil es so schön rot ist. Das ist **falsch**: Der rote Farbstoff macht die Haut lichtempfindlicher. Wofür man Rotöl und die Salbe daraus nahm, etwa bei rauer Haut und müden Muskeln, erfährst du in der Heilkunde.
-   - Frage: Gehört Rotöl vor dem Sonnenbad auf die Haut?
-   - ✔ nein, es macht die Haut lichtempfindlicher · ✘ ja, es schützt wie Sonnencreme · ✘ ja, es bräunt ohne jedes Risiko
+2. Mit der Pflanze hat man auch **Stoffe und Wolle gefärbt**: Sie liefert **gelbe bis grüngelbe** Töne.
+   - Frage: Wozu nahm man Johanniskrautblüten außer für Arznei?
+   - ✔ zum Färben von Wolle und Stoff · ✘ zum Härten von Eisen in der Schmiede · ✘ als Kitt für zerbrochene Krüge
 3. Die alte Regel „**um Johanni sammeln**“ hat einen Kern: Zur **Vollblüte** steckt besonders viel Wirkstoff in den Spitzen. Der Kalendertag zählt aber weniger als der **Stand der Blüte**.
    - Frage: Woran richtest du die Ernte aus?
    - ✔ an der Vollblüte der Pflanze · ✘ allein am 24. Juni, auch ohne Blüten · ✘ am ersten Frost im Herbst
 
-Quellen: Wikipedia „Echtes Johanniskraut“ (Lichtempfindlichkeit bei Weidetieren); utopia.de (Rotöl nicht vor starker Sonne); LfL Bayern „Schaugarten der Heil- und Gewürzpflanzen“ (Ernte zur Vollblüte).
+Quellen: Wikipedia „Echtes Johanniskraut“ (Lichtempfindlichkeit bei Weidetieren); utopia.de (Rotöl nicht vor starker Sonne); LfL Bayern „Schaugarten der Heil- und Gewürzpflanzen“ (Ernte zur Vollblüte); stoffwiese.at „Johanniskraut“ (Färbepflanze).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Apotheken-Ware nach dem **Europäischen Arzneibuch** darf nur vom **Echten** Johanniskraut stammen. Fachleute erkennen es an den Kanten, den Kelchblättern und den Öldrüsen, denn die Gattung hat fast **500 Arten**, und viele haben ebenfalls helle Punkte.

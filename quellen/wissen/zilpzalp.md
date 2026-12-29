@@ -15,13 +15,13 @@ Kategorie: Vögel · Bild im Spiel: `vogel_zilpzalp`
 Quellen: NABU „Zilpzalp“ (Vogelporträt: Gesang, Größe, Färbung, Überaugenstreif, Ruf „hüit“); Wikipedia „Zilpzalp“ (wippt bei der Nahrungssuche oft mit dem Schwanz abwärts).
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Er ist einer der **ersten Rückkehrer** im Frühling: Ab **Ende Februar und im März** kommt er zurück. Im Herbst zieht er von **Mitte August bis Oktober** weg, vor allem in den **Mittelmeerraum**. Immer mehr bleiben auch im Winter in Deutschland, vor allem im Westen.
+1. Er ist einer der **ersten Rückkehrer** im Frühling: Ab **Ende Februar und im März** kommt er zurück. Im Herbst zieht er von **Mitte August bis Oktober** weg, vor allem in den **Mittelmeerraum**. Immer mehr bleiben auch im Winter in Deutschland, vor allem im Westen. Wenn er singt, ist der Winter fast vorbei und die **Brutzeit** beginnt.
    - Frage: Wann kommt der Zilpzalp im Frühling zurück?
    - ✔ schon ab Ende Februar und im März · ✘ erst mitten im Juli, wenn die Jungen anderer Vögel fliegen · ✘ gar nicht, er lebt nur in Afrika
 2. Er lebt in **lichten Wäldern, Parks und wilden Gärten** mit vielen Büschen und hohem Kraut. Gern hat er feuchte Wälder mit Erlen. Einen aufgeräumten Buchenwald ohne Unterwuchs meidet er.
    - Frage: Wo lebt der Zilpzalp gern?
    - ✔ in lichten Wäldern und wilden Gärten mit Büschen und hohem Kraut · ✘ in ganz kahlen Buchenwäldern ohne Büsche · ✘ auf dem offenen Acker
-3. Das Weibchen baut ein **kugeliges Nest mit Eingang an der Seite**, **dicht über dem Boden** (10 bis 40 cm hoch) in **Brombeeren, Brennnesseln** oder hohem Gras. Oft gibt es **zwei Bruten** im Jahr.
+3. Das Weibchen baut ein **kugeliges Nest mit Eingang an der Seite**, **dicht über dem Boden** (10 bis 40 cm hoch) in **Brombeeren, Brennnesseln** oder hohem Gras. Oft gibt es **zwei Bruten** im Jahr. Ein Nest am Boden ist **nicht falsch gebaut**: Rück es nicht höher.
    - Frage: Wo baut der Zilpzalp sein Nest?
    - ✔ als Kugel dicht über dem Boden in Brombeeren oder Brennnesseln · ✘ hoch oben in einer Baumhöhle · ✘ im Schilf über dem Wasser
 
@@ -67,22 +67,22 @@ Quellen: Wikipedia „Zilpzalp“; NABU „Zilpzalp“.
 Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; quellen/wissen/amsel.md; ERGO-Ratgeber und Landeshauptstadt Hannover „Anleinpflicht während der Brut- und Setzzeit 2026“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Art, **Vögel am Ohr zu lernen**: Man merkt sich Gesänge mit Wörtern. Beim Zilpzalp ist es leicht, er **sagt seinen Namen**. So lernen auch Kinder schnell, Vögel zu bestimmen, ohne sie zu sehen. Das funktioniert auch bei Vögeln, die sich im Laub verstecken.
-   - Frage: Warum lernt man Vogelstimmen mit Merkwörtern?
-   - ✔ um Vögel auch ohne Sehen sicher zu erkennen · ✘ damit die Vögel näherkommen · ✘ um Vögel zu fangen
-2. Der Zilpzalp gilt als **Frühlingsbote**: Wenn er singt, ist der Winter fast vorbei und die Brutzeit beginnt. Das passt zur alten und heute gesetzlichen Regel: **Ab 1. März** keine Hecken und Gebüsche mehr stark schneiden oder roden.
-   - Frage: Der Zilpzalp singt wieder. Was solltest du jetzt nicht mehr tun?
-   - ✔ Hecken und Gebüsch stark zurückschneiden · ✘ Vögel beobachten · ✘ bei schönem Wetter im Garten spazieren gehen
-3. Alter Irrtum: Ein Nest **am Boden** sei „falsch gebaut“ und müsse **höher gesetzt** werden. Das stimmt **nicht**: Der Zilpzalp baut immer so. Also: **nicht anfassen**, Abstand halten und die Stelle in Ruhe lassen.
-   - Frage: Du findest ein kugeliges Vogelnest dicht am Boden. Was tust du?
-   - ✔ nicht anfassen und die Stelle in Ruhe lassen · ✘ es höher in einen Baum setzen · ✘ es mit nach Hause nehmen
+1. Der Zilpzalp gehört zu den **häufigsten Brutvögeln** bei uns: etwa **2,6 bis 3,6 Millionen** Paare. Lerne seinen Ruf, du hörst ihn fast überall.
+   - Frage: Wie häufig brütet der Zilpzalp bei uns?
+   - ✔ millionenfach · ✘ nur ein einziges Paar · ✘ gar nicht, er zieht nur durch
+2. Ein Zilpzalp wiegt nur **6 bis 10 Gramm**, so viel wie ein paar Zuckerwürfel. Schon eine Katze ist für ihn eine große Gefahr.
+   - Frage: Wie schwer ist ein Zilpzalp?
+   - ✔ 6 bis 10 Gramm · ✘ etwa ein Kilogramm · ✘ mehr als zehn Kilogramm
+3. Der älteste bekannte Zilpzalp wurde **7 Jahre und 8 Monate** alt. Die meisten werden nicht so alt.
+   - Frage: Wie alt war der älteste bekannte Zilpzalp?
+   - ✔ fast acht Jahre · ✘ nur zwei Wochen · ✘ über fünfzig Jahre
 
-Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; Bundesnaturschutzgesetz § 39 Absatz 5 und § 44; NABU „Jungvogel gefunden, was tun?“.
+Quellen: NABU „Zilpzalp“; Wikipedia „Zilpzalp“; Bundesnaturschutzgesetz § 39 Absatz 5 und § 44; NABU „Jungvogel gefunden, was tun?“; Wikipedia „Zilpzalp“; Vergleich Zuckerwürfel und Katze eigene Einordnung ⚠.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Sieht man ihn nur, hilft der Blick auf Feinheiten: Der **Zilpzalp** hat meist **dunkle Beine**. Sein Zwilling, der **Fitis**, hat **hellere Beine**, einen **deutlicheren Streifen** über dem Auge und **längere Flügelspitzen**. Am sichersten bleibt der Gesang: Der Fitis singt eine weiche, **abfallende** Strophe.
-   - Frage: Ein kleiner Laubvogel hat helle Beine und singt eine abfallende Strophe. Wer ist es?
-   - ✔ der Fitis · ✘ der Zilpzalp · ✘ der Zaunkönig
+1. Am Nest baut das Weibchen meist **4 bis 6 Tage** und legt dann 4 bis 6 Eier hinein. In dieser Zeit lässt man das Gestrüpp in Ruhe.
+   - Frage: Wie lange baut das Weibchen meist am Nest?
+   - ✔ 4 bis 6 Tage · ✘ nur 4 bis 6 Minuten · ✘ ein ganzes Jahr lang
 2. Der Zilpzalp ist noch häufig, der **Fitis** hat dagegen **etwa die Hälfte** seines Bestands verloren. Er ist ein **Weitzieher** und fliegt bis südlich der Sahara. Gründe sind Verlust von Lebensraum, Forstwirtschaft und Folgen des Klimawandels auf dem Zug. Wer beide trennen kann, hilft beim **Zählen**.
    - Frage: Warum ist es wichtig, Zilpzalp und Fitis auseinanderzuhalten?
    - ✔ weil der Fitis stark abnimmt und man ihn richtig zählen muss · ✘ weil man nur den Zilpzalp beobachten und melden darf · ✘ weil beide dieselbe Art in Sommerkleid und Winterkleid sind

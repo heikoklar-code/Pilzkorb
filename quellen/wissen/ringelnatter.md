@@ -2,10 +2,10 @@
 Kategorie: Tiere · Bild im Spiel: `ringelnatter` · Ungiftig und harmlos. Im Westen und Südwesten Deutschlands lebt die nah verwandte **Barren-Ringelnatter** (Natrix helvetica). ⚠ Seit 2017 gelten beide als eigene Arten, die Grenze in Deutschland ist noch nicht genau bekannt.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Typisch sind zwei **gelbe, scharf umrandete Halbmonde am Hinterkopf**, dazu **runde Pupillen**. Der Rücken ist meist grau mit dunklen Flecken. Erwachsene Tiere sind meist **80 bis 120 cm** lang.
+1. Typisch sind zwei **gelbe, scharf umrandete Halbmonde am Hinterkopf**, dazu **runde Pupillen**. Der Rücken ist meist grau mit dunklen Flecken. Erwachsene Tiere sind meist **80 bis 120 cm** lang. Die **Kreuzotter** hat dagegen ein **Zickzackband** und **senkrechte** Pupillen.
    - Frage: Woran erkennst du eine Ringelnatter?
    - ✔ an zwei gelben Halbmonden am Hinterkopf und runden Pupillen · ✘ an einem dunklen Zickzackband auf dem Rücken und senkrechten Schlitzpupillen · ✘ an Beinen und beweglichen Augenlidern
-2. Die Ringelnatter ist **ungiftig** und für Menschen **völlig ungefährlich**. Trotzdem **nicht anfassen**: Sie ist geschützt, und sie wehrt sich mit einer **stinkenden Flüssigkeit**.
+2. Die Ringelnatter ist **ungiftig** und für Menschen **völlig ungefährlich**. Trotzdem **nicht anfassen**: Sie ist geschützt, und sie wehrt sich mit einer **stinkenden Flüssigkeit**. Die Rote Liste führt sie als **gefährdet**, vor allem durch trockengelegte Feuchtgebiete, ausgebaute Gewässer und den **Verkehr**.
    - Frage: Ist die Ringelnatter für Menschen gefährlich?
    - ✔ Nein, sie ist ungiftig, aber man lässt sie trotzdem in Ruhe. · ✘ Ja, ihr Biss ist tödlich. · ✘ Ja, ihr Atem ist giftig.
 3. Bei Gefahr kann sie sich **tot stellen**: Sie dreht sich auf den Rücken, öffnet das Maul und lässt die Zunge heraushängen. Eine scheinbar **tote Schlange** also nie aufheben, sondern **liegen lassen und weggehen**. Dann kriecht sie bald davon.
@@ -28,9 +28,9 @@ Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Halbm
 Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Lebensraum, Winterquartiere September/Oktober bis März/April, 10 bis 30 Eier, Juli/August, Kompost- und Misthaufen, Schlupf bis Ende September); Wikipedia „Barren-Ringelnatter“ (Aktivität März bis Oktober).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Ringelnatter oder Kreuzotter?** Die Ringelnatter hat **runde Pupillen** und meist **gelbe Halbmonde** am Hinterkopf. Die giftige **Kreuzotter** hat **senkrechte Schlitzpupillen** und ein **Zickzackband** auf dem Rücken.
-   - Frage: Woran unterscheidest du die Ringelnatter von der Kreuzotter?
-   - ✔ runde Pupillen und gelbe Halbmonde statt Schlitzpupillen und Zickzackband · ✘ die Ringelnatter hat Beine · ✘ die Kreuzotter ist immer grün
+1. Nicht mit der **Blindschleiche** verwechseln: Die ist eine Echse mit **beweglichen Lidern**, glatt glänzend, ohne die gelben Halbmonde.
+   - Frage: Woran unterscheidest du die Blindschleiche?
+   - ✔ sie kann blinzeln und hat keine Halbmonde · ✘ sie hat zwei leuchtend gelbe Flecken am Kopf · ✘ sie schwimmt nur und kommt nie an Land
 2. **Vorsicht, nicht jede Ringelnatter hat Halbmonde.** Bei manchen sind sie schwach oder fehlen, und es gibt **ganz dunkle** Tiere. Auch die Kreuzotter kann ganz schwarz sein. Darum gilt: Eine Schlange, die du nicht **sicher** kennst, behandelst du wie eine Giftschlange. **Abstand halten.**
    - Frage: Du siehst eine dunkle Schlange ohne gelbe Halbmonde. Was gilt?
    - ✔ nicht sicher erkennbar, also Abstand halten · ✘ ohne Halbmonde ist sie sicher harmlos · ✘ dunkle Schlangen sind immer Ringelnattern
@@ -38,7 +38,7 @@ Quellen: NABU „Scheue Froschjägerin: Aus dem Leben der Ringelnatter“ (Leben
    - Frage: Woher hat die Barren-Ringelnatter ihren Namen?
    - ✔ von dunklen Querbalken an den Körperseiten · ✘ weil sie in Bars lebt · ✘ weil sie ihre Eier gern neben vergrabenen Goldbarren ablegt
 
-Quellen: NABU „Scheue Froschjägerin“ (Halbmonde, runde Pupillen); kreuzotter.md im Spiel (Schlitzpupillen, Zickzackband, schwarze Kreuzottern; NABU, BUND Naturschutz); Wikipedia „Barren-Ringelnatter“ (Querbalken, Halbmonde schwach oder fehlend, dunkle Tiere fast ohne Halbmonde; Kindler u. a. 2017).
+Quellen: NABU „Scheue Froschjägerin“ (Halbmonde, runde Pupillen); kreuzotter.md im Spiel (Schlitzpupillen, Zickzackband, schwarze Kreuzottern; NABU, BUND Naturschutz); Wikipedia „Barren-Ringelnatter“ (Querbalken, Halbmonde schwach oder fehlend, dunkle Tiere fast ohne Halbmonde; Kindler u. a. 2017); quellen/wissen/blindschleiche.md (geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Weibchen werden viel größer als die Männchen. In Deutschland messen Männchen im Schnitt etwa **75 cm**, Weibchen **85 cm bis weit über 1 m**. Eine sehr große Ringelnatter ist also fast sicher ein **Weibchen**.
@@ -80,9 +80,9 @@ Quellen: Wikipedia „Ringelnatter“ (Brutdauer); karch (Schweizer Fachstelle f
 Quellen: Wikipedia „Ringelnatter“ (Häutung, Abwehr, Gelegeplätze mit über 1.000 Eiern); NABU „Scheue Froschjägerin“ (Mist- und Komposthaufen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Ringelnatter ist **besonders geschützt**: nicht fangen, stören oder töten. In Deutschland führt die Rote Liste sie als **gefährdet**. Gründe sind vor allem entwässerte Feuchtgebiete, ausgebaute Gewässer, **Straßenverkehr** und Verfolgung.
-   - Frage: Was gefährdet die Ringelnatter am meisten?
-   - ✔ Verlust von Feuchtgebieten, Straßen und Verfolgung · ✘ zu viele Teiche in der Landschaft · ✘ dass sie zu wenig Eier legt
+1. Früher duldete man die Ringelnatter gern als „Hausschlange“. Mach es wie damals: Lass ihr am Hof **Platz**, etwa einen ruhigen Haufen aus Kompost und Laub.
+   - Frage: Wie hilfst du ihr am Haus?
+   - ✔ ihr ruhigen Platz am Kompost lassen · ✘ sie jeden Abend mit Milch füttern · ✘ sie in einer Kiste im Keller halten
 2. Seit **2017** forschen Fachleute mit neuem Blick: Aus einer Art wurden zwei, die **Ringelnatter** und die **Barren-Ringelnatter**. Ein Foto von **Kopf und Körperseite** mit Ort und Datum hilft, die Grenze zwischen beiden zu klären.
    - Frage: Was fotografierst du, damit Fachleute die Art erkennen können?
    - ✔ Kopf und Körperseite · ✘ nur die Schwanzspitze · ✘ nur das Wasser, in dem sie schwamm

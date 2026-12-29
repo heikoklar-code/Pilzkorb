@@ -305,14 +305,14 @@
   "art": "knoblauchsrauke",
   "stufe": 4,
   "nr": 2,
-  "fakt": "Sie ist ein **Stickstoffzeiger**: Wo sie dicht wächst, ist der Boden **nährstoffreich**.",
-  "frage": "Was verrät ein dichter Bestand Knoblauchsrauke?",
+  "fakt": "Bei Regen werden ihre Samen **schleimig** und bleiben im **Fell von Tieren** hängen. So kommt sie weit herum.",
+  "frage": "Wie reisen ihre Samen bei Regen weit?",
   "antworten": [
-   "einen nährstoffreichen Boden",
-   "einen besonders mageren, sandigen Boden",
-   "Salz im Untergrund"
+   "sie kleben im Fell von Tieren",
+   "sie fliegen an kleinen Fallschirmen davon",
+   "sie springen aus eigener Kraft über ganze Felder"
   ],
-  "quellen": "Wikipedia „Knoblauchsrauke“ (Zeigerpflanze)"
+  "quellen": "Wikipedia „Knoblauchsrauke“"
  },
  {
   "art": "knoblauchsrauke",

@@ -2,7 +2,7 @@
 Kategorie: Kräuter · Bild im Spiel: `spitzwegerich`
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Der Spitzwegerich hat **schmale, spitze Blätter**, die als **Rosette** flach am Boden sitzen. Auf jedem Blatt laufen **drei bis sieben kräftige Adern** gerade nebeneinander der Länge nach.
+1. Der Spitzwegerich hat **schmale, spitze Blätter**, die als **Rosette** flach am Boden sitzen. Auf jedem Blatt laufen **drei bis sieben kräftige Adern** gerade nebeneinander der Länge nach. Anders als bei **Gräsern** sitzen die Blätter flach als Rosette, und die Stängel tragen oben eine **Ähre** mit Staubbeutel-Kranz.
    - Frage: Wie laufen die Adern auf einem Spitzwegerich-Blatt?
    - ✔ drei bis sieben kräftige Adern gerade nebeneinander der Länge nach · ✘ wie ein feines Netz in alle Richtungen · ✘ man sieht gar keine Adern
 2. Aus der Mitte wachsen **blattlose Stängel** mit einer kleinen, dunkelbraunen **Ähre**. Wenn sie blüht, trägt sie einen Kranz aus **weißen Staubbeuteln** wie ein kleiner Heiligenschein.
@@ -34,11 +34,11 @@ Quellen: NABU „König des Wegesrands“ (Standorte); naturadb.de „Plantago l
 2. Die kräftigen Längsadern enthalten **zähe Fasern**. Darum schneidet man die Blätter für Salat **quer zu den Adern** in feine Streifen, sonst bleiben die Fasern zwischen den Zähnen hängen.
    - Frage: Wie schneidet man Spitzwegerich für den Salat?
    - ✔ quer zu den Adern in feine Streifen · ✘ der Länge nach entlang der Adern · ✘ gar nicht, im Ganzen essen
-3. Die braune Blütenähre unterscheidet ihn von **Gräsern** mit schmalen Blättern. Gräser haben keine flache Blattrosette mit kräftigen Adern und keine Ähre mit weißem Staubbeutel-Kranz.
-   - Frage: Was hat der Spitzwegerich, das Gräser nicht haben?
-   - ✔ eine flache Blattrosette und eine braune Ähre mit weißem Kranz · ✘ hohle Halme mit Knoten · ✘ gar nichts, er ist ein Gras
+3. Verwandt ist der **Mittlere Wegerich**: Er hat **breit-eiförmige, behaarte** Blätter und **rosa** wirkende Ähren. Er wächst auf mageren, kalkreichen Wiesen.
+   - Frage: Woran erkennst du den Mittleren Wegerich?
+   - ✔ an breiten, behaarten Blättern und rosa Ähren · ✘ an ganz schmalen, kahlen Grashalmen ohne jede Blüte · ✘ an gelben Blüten wie beim Löwenzahn
 
-Quellen: gesundheit.gv.at „Spitzwegerich“ (Fasern, quer schneiden); gartenjournal.net „Wegerich-Arten“ (Breitwegerich, fünf bis neun Adern); Utopia „Breitwegerich: So bestimmst und verwendest du das Heilkraut“; Universität Oldenburg „Plantago lanceolata“.
+Quellen: gesundheit.gv.at „Spitzwegerich“ (Fasern, quer schneiden); gartenjournal.net „Wegerich-Arten“ (Breitwegerich, fünf bis neun Adern); Utopia „Breitwegerich: So bestimmst und verwendest du das Heilkraut“; Universität Oldenburg „Plantago lanceolata“; naturadb.de Plantago media.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Spitzwegerich ist **Raupenfutter** für gefährdete Schmetterlinge wie den **Wegerich-Scheckenfalter** und den **Roten Scheckenfalter**. Beide gelten als stark gefährdet. Eine Wiesenecke mit Wegerich hilft solchen Faltern.
@@ -57,9 +57,9 @@ Quellen: Wikipedia „Spitzwegerich“ (Raupenarten und Gefährdung, Windblüte,
 1. Die **geschlossenen Blütenknospen** schmecken nach **Pilzen**. Man erkennt die jungen Ähren an ihrer dunkleren Farbe. Man brät sie kurz in Butter oder streut sie roh über Salat.
    - Frage: Wonach schmecken die Blütenknospen des Spitzwegerichs?
    - ✔ nach Pilzen · ✘ nach Zitrone · ✘ nach Knoblauch
-2. Die Blätter kann man **wie Spinat dünsten** oder in **Suppe und Auflauf** mitgaren. Für Salat schneidet man sie **quer** zu den zähen Adern.
-   - Frage: Wie kann man Spitzwegerich-Blätter außer roh noch essen?
-   - ✔ gedünstet wie Spinat oder in Suppe und Auflauf · ✘ nur als rohe Wurzel · ✘ gar nicht, gekocht werden sie giftig
+2. Die jungen **Blütenähren** kann man in **Honig oder Sirup einlegen** und so eine Weile aufheben.
+   - Frage: Wie kannst du junge Wegerich-Ähren aufheben?
+   - ✔ in Honig oder Sirup einlegen · ✘ in einer Plastiktüte auf der Heizung lagern · ✘ in Salzwasser stehen lassen, bis sie blühen
 3. Als **Futterkraut** verträgt er **Trockenheit** gut, denn er wurzelt tiefer als das übliche Weidelgras. Weidetiere fressen ihn gern, solange er **jung** ist und noch nicht blüht.
    - Frage: Warum säen Landwirte Spitzwegerich in ihre Wiesen ein?
    - ✔ Er verträgt Trockenheit gut und wird jung gern gefressen. · ✘ Er wächst nur bei Dauerregen. · ✘ Er hält die Tiere vom Fressen ab.

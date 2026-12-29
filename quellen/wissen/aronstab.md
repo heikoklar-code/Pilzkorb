@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `aron` · Giftpflanze: Jedes Wissen hier d
 1. Der Aronstab ist **in allen Teilen giftig**: Blätter, Knolle, Blüte und Beeren. In ihm stecken winzige, **nadelspitze Kristalle**, die Mund, Haut und Augen stark reizen.
    - Frage: Welche Teile des Aronstabs sind giftig?
    - ✔ alle Teile, von der Knolle bis zu den Beeren · ✘ nur die roten Beeren im Sommer · ✘ nur die Knolle im Boden
-2. Seine Blätter sind **pfeilförmig**, dunkelgrün und sitzen an langen Stielen. Die Adern bilden ein **feines Netz**. Manchmal tragen die Blätter dunkle Flecken, oft aber auch nicht.
+2. Seine Blätter sind **pfeilförmig**, dunkelgrün und sitzen an langen Stielen. Die Adern bilden ein **feines Netz**. Manchmal tragen die Blätter dunkle Flecken, oft aber auch nicht. Beim **Bärlauch** laufen die Adern dagegen **gerade nebeneinander** vom Stiel zur Spitze.
    - Frage: Wie sehen die Blätter des Aronstabs aus?
    - ✔ pfeilförmig mit netzartigen Adern · ✘ schmal mit geraden, nebeneinander laufenden Adern · ✘ rund und gekerbt wie eine Münze
 3. Junge Aronstab-Blätter wachsen im Frühling oft **mitten im Bärlauch** und werden mit ihm verwechselt. Sie **riechen nicht nach Knoblauch**. Im Zweifel nicht essen.
@@ -28,9 +28,9 @@ Quellen: Tox Info Suisse „Aronstab (Arum maculatum)“ (alle Teile giftig, Oxa
 Quellen: Wikipedia „Gefleckter Aronstab“ (Standort, Blütezeit April bis Mai, Hüllblatt und Kolben, rote Beeren); Tox Info Suisse „Aronstab“ (Laub- und Auwald, Hecken, scharlachrote Beeren im Spätsommer, Fälle vor allem bei Kindern).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Bärlauch:** Seine Adern laufen **gerade nebeneinander** vom Stiel zur Spitze, das Blatt ist länglich und riecht nach Knoblauch. Beim **Aronstab** verzweigen sich die Adern wie ein **Netz**, und das Blatt hat unten zwei Zipfel wie eine Pfeilspitze.
-   - Frage: Woran unterscheidest du Bärlauch und Aronstab sicher?
-   - ✔ Bärlauch hat gerade Adern, Aronstab netzartige Adern und Pfeilform · ✘ Bärlauch ist immer größer als der Aronstab · ✘ Aronstab-Blätter glänzen, Bärlauch-Blätter nie
+1. Verlass dich nicht nur auf die Pfeilform: Junge Blätter können eher **herzförmig** aussehen. Entscheidend sind das **Adernetz** und der fehlende **Knoblauchgeruch**.
+   - Frage: Woran erkennst du auch ein junges Aronstab-Blatt?
+   - ✔ am Netz der Adern und fehlendem Knoblauchduft · ✘ immer nur an den schwarzen Flecken auf jedem Blatt · ✘ an seinem deutlichen Geruch nach Knoblauch
 2. Die **dunklen Flecken** sind kein sicheres Merkmal. Viele Aronstab-Pflanzen haben **gar keine Flecken**. Wer nur nach Flecken sucht, übersieht ihn.
    - Frage: Kann ein Aronstab ganz ohne Flecken sein?
    - ✔ Ja, viele Pflanzen haben gar keine Flecken. · ✘ Nein, er ist immer gefleckt. · ✘ Nein, nur der Bärlauch ist ungefleckt.
@@ -38,7 +38,7 @@ Quellen: Wikipedia „Gefleckter Aronstab“ (Standort, Blütezeit April bis Mai
    - Frage: Mit welchem Wildgemüse wird der Aronstab noch verwechselt?
    - ✔ mit dem Sauerampfer · ✘ mit der Walderdbeere · ✘ mit dem Waldmeister
 
-Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Aronstab als Doppelgänger des Sauerampfers); Apotheken Umschau „Bärlauch: Achtung, giftige Doppelgänger“ (parallele und verzweigte Blattadern); Wikipedia „Gefleckter Aronstab“ (Flecken nur bei manchen Pflanzen).
+Quellen: BfR „Giftpflanzen: Wie kann man sich schützen“ (Aronstab als Doppelgänger des Sauerampfers); Apotheken Umschau „Bärlauch: Achtung, giftige Doppelgänger“ (parallele und verzweigte Blattadern); Wikipedia „Gefleckter Aronstab“ (Flecken nur bei manchen Pflanzen); gartenjournal.net „Aronstab und Bärlauch“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Kristalle wirken **fast sofort**: Brennen und Schwellung an Lippen, Zunge und Mund, viel Speichel. Darum essen Kinder meist nur wenig, größere Mengen machen Erbrechen und Durchfall. Auch der **Saft auf der Haut** kann Blasen bilden wie eine leichte Verbrennung.

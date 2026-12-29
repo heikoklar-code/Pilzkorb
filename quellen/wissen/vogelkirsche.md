@@ -8,7 +8,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `vkirsch` · Fruchtfleisch essb
 2. Ein sicheres Merkmal sitzt am Blatt: Oben am **Blattstiel** sitzen meist **zwei kleine rote Knubbel**. Das sind Drüsen mit Zuckersaft für Ameisen. Die Blätter sind länglich, spitz und am Rand **gesägt**.
    - Frage: Was findest du oben am Blattstiel der Vogelkirsche?
    - ✔ zwei kleine rote Drüsen · ✘ einen kurzen spitzen Dorn · ✘ eine kleine Beere
-3. Die kleinen Kirschen sind **essbar**. Der **Kern** darin enthält aber **Amygdalin**, aus dem beim Zerbeißen **Blausäure** entsteht. Ein ganz **verschluckter** Kern ist meist harmlos und wird wieder ausgeschieden. **Zerbissene Kerne** sind gefährlich, für Kinder schon in kleinerer Menge.
+3. Die kleinen Kirschen sind **essbar**. Der **Kern** darin enthält aber **Amygdalin**, aus dem beim Zerbeißen **Blausäure** entsteht. Ein ganz **verschluckter** Kern ist meist harmlos und wird wieder ausgeschieden. **Zerbissene Kerne** sind gefährlich, für Kinder schon in kleinerer Menge. Die alte Angst vor einem Baum im Bauch ist **falsch**: Ganz verschluckte Kerne gehen wieder ab, man **zerbeißt** sie nur nicht.
    - Frage: Was gilt für den Kern einer Kirsche?
    - ✔ nicht zerbeißen, ganz verschluckt ist er meist harmlos · ✘ gut zerkauen, er ist das Gesündeste · ✘ Kerne zu Mehl mahlen und backen
 
@@ -57,27 +57,27 @@ Quellen: Wikipedia „Vogelkirsche“ (Ausbreitung, Kernbeißer, Nektar, Kirschg
 1. Kirschen pflückt man **mit Stiel** und verarbeitet sie am **gleichen oder nächsten Tag**. Gepflückt wird nur **mit Erlaubnis**, denn Obstbäume gehören fast immer jemandem. Ein **gelbes Band** heißt: **Ernten für den eigenen Bedarf** erlaubt.
    - Frage: Was bedeutet ein gelbes Band an einem Kirschbaum?
    - ✔ Man darf für den eigenen Bedarf ernten. · ✘ Die Früchte am Baum sind giftig. · ✘ Der Baum wird bald gefällt.
-2. Für Mus, Saft oder Likör **entsteint** man die Kirschen vorher oder seiht sie ab, **ohne die Kerne zu zerdrücken**. Kerne **nicht mit pürieren** und nicht wochenlang mit ansetzen. Sonst kann Blausäure ins Lebensmittel gehen.
-   - Frage: Was beachtest du bei Kirschmus?
-   - ✔ vorher entsteinen und die Kerne nicht mit pürieren · ✘ die Kerne mitmixen, das gibt Geschmack · ✘ die Kerne extra fein mahlen
+2. Das **rötliche Holz** der Vogelkirsche ist ein **begehrtes Möbelholz**. Ein gefällter Baum ist also viel wert.
+   - Frage: Wofür ist Vogelkirschholz begehrt?
+   - ✔ für schöne Möbel · ✘ als Brennholz, das sonst niemand will · ✘ für Schiffsmasten auf hoher See
 3. Die sauberen Kerne kann man für ein **Kirschkernkissen** nutzen: Kerne **gründlich auskochen und abbürsten**, dann bei etwa **50 °C** im Ofen mit offener Tür einige Stunden **ganz trocknen**, sonst schimmeln sie. Das fertige Kissen wärmt man vorsichtig und **nie unbeaufsichtigt**.
    - Frage: Was ist beim Kirschkernkissen besonders wichtig?
    - ✔ die Kerne gründlich säubern und ganz trocknen · ✘ die Kerne nass einfüllen · ✘ das Kissen unbeaufsichtigt im heißen Ofen lassen
 
-Quellen: Wikipedia „Vogelkirsche“ (kurz lagerfähig, Verarbeitung); Ökotest „Wasser trinken nach dem Kirschenessen“ (Hefen, waschen); familie.de „Sind Kirschkerne giftig?“; Utopia „Kirschkernkissen selber machen“; t-online „Anleitung Kirschkernkissen“; Stuttgarter Zeitung „Obst pflücken in freier Natur“; top agrar „Gelbes Band“.
+Quellen: Wikipedia „Vogelkirsche“ (kurz lagerfähig, Verarbeitung); Ökotest „Wasser trinken nach dem Kirschenessen“ (Hefen, waschen); familie.de „Sind Kirschkerne giftig?“; Utopia „Kirschkernkissen selber machen“; t-online „Anleitung Kirschkernkissen“; Stuttgarter Zeitung „Obst pflücken in freier Natur“; top agrar „Gelbes Band“; LWF Wissen 65 „Beiträge zur Vogelkirsche“ (lfl.bayern.de).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Eine alte Warnung lautet: **„Nach Kirschen kein Wasser trinken!“** Prüfen wir das: Fachleute finden **keinen Beleg**. Vermutlich kam die Regel aus der Zeit, als **Brunnenwasser oft verschmutzt** war. Bauchweh nach vielen Kirschen kommt eher von **zu vielen Früchten** und ihrem Zucker, der im Darm gärt.
    - Frage: Stimmt die Regel „Nach Kirschen kein Wasser trinken“?
    - ✔ Nein, dafür gibt es keinen Beleg. Bauchweh kommt eher von zu vielen Kirschen. · ✘ Ja, Wasser lässt Kirschen im Magen explodieren. · ✘ Ja, aber nur bei Leitungswasser.
-2. Ein anderer Kinder-Schreck: **„Verschluckte Kerne lassen einen Baum im Bauch wachsen“** Das stimmt nicht. Ganz verschluckte Kerne gehen wieder ab. Richtig an der alten Vorsicht ist nur: Kerne **nicht zerbeißen**.
-   - Frage: Was passiert meist mit einem ganz verschluckten Kirschkern?
-   - ✔ Er geht unverdaut wieder ab. · ✘ Im Bauch wächst ein Kirschbaum. · ✘ Er löst sich in Gift auf, auch wenn er heil bleibt.
+2. Das **Kirschgummi** nahm man früher manchmal statt **Gummi arabicum**, um **Tinte** aus Galläpfeln herzustellen.
+   - Frage: Wofür nahm man früher Kirschgummi?
+   - ✔ zum Binden von Tinte · ✘ als Kaugummi für den Zahnarzt · ✘ um Fenster zu verkleben
 3. Alter Brauch mit Nutzen: Am **4. Dezember** (Barbaratag) schneidet man **Kirschzweige** mit Knospen und stellt sie ins warme Zimmer in Wasser. Bis **Weihnachten blühen** sie. Wer das ausprobiert, lernt nebenbei, dass Knospen erst nach einer Kälteperiode austreiben. Man schneidet sie nur vom eigenen Baum oder mit Erlaubnis.
    - Frage: Wann schneidet man Barbarazweige, damit sie zu Weihnachten blühen?
    - ✔ am 4. Dezember · ✘ am 24. Dezember · ✘ im Juli
 
-Quellen: Ökotest „Wasser trinken nach dem Kirschenessen: Ist das wirklich schlimm?“ (Verbraucherzentrale Bayern: keine wissenschaftliche Grundlage, früher schlechtes Trinkwasser); Medizin Transparent (Cochrane Österreich) (keine Studien oder Fallberichte); Utopia „Zu viele Kirschen machen Bauchweh“ (Fruchtzucker und Sorbit gären im Darm); familie.de „Sind Kirschkerne giftig?“ (ganze Kerne werden unverdaut ausgeschieden); Wikipedia „Vogelkirsche“ (Barbarazweig am 4. Dezember, Blüte vor Weihnachten).
+Quellen: Ökotest „Wasser trinken nach dem Kirschenessen: Ist das wirklich schlimm?“ (Verbraucherzentrale Bayern: keine wissenschaftliche Grundlage, früher schlechtes Trinkwasser); Medizin Transparent (Cochrane Österreich) (keine Studien oder Fallberichte); Utopia „Zu viele Kirschen machen Bauchweh“ (Fruchtzucker und Sorbit gären im Darm); familie.de „Sind Kirschkerne giftig?“ (ganze Kerne werden unverdaut ausgeschieden); Wikipedia „Vogelkirsche“ (Barbarazweig am 4. Dezember, Blüte vor Weihnachten); wikiwand „Gummifluss“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Förster schneiden Äste für wertvolles Holz im **Juni oder Juli** oder im **Spätwinter**: dicht am Stamm, ohne den **Astwulst** (den Ring am Astansatz) zu verletzen. Schließt sich die Wunde in **2 Jahren**, trat keine Fäule auf. Bei 4 Jahren war oft ein großer Teil befallen. Also nur **dünne Äste** schneiden.

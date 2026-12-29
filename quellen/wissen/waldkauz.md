@@ -34,7 +34,7 @@ Quellen: NABU, Vogelporträt „Waldkauz“; Stadt Pegnitz, „Waldkauz“ (2025
 2. Die **Waldohreule** hat auffällige **Federohren** und ruft dumpf und abgehackt. Der Waldkauz hat keine.
    - Frage: Woran erkennst du die Waldohreule?
    - ✔ an den auffälligen Federohren · ✘ an völlig schwarzem Gefieder · ✘ an einem langen, roten Schnabel
-3. Gewölle von **Eulen** enthalten viele **gut erhaltene Knochen**. In Gewöllen von **Greifvögeln** sind kaum welche, ihr Magensaft löst sie auf.
+3. Gewölle von **Eulen** enthalten viele **gut erhaltene Knochen**. In Gewöllen von **Greifvögeln** sind kaum welche, ihr Magensaft löst sie auf. Daraus kann man lesen, was gejagt wurde: in **warmem Wasser** einweichen, mit der Pinzette die Schädel lösen, danach **Hände waschen**.
    - Frage: Ein Gewölle steckt voller heiler Mäuseknochen. Von wem ist es eher?
    - ✔ von einer Eule · ✘ von einem Bussard · ✘ von einem Sperber
 
@@ -73,11 +73,11 @@ Quellen: NABU, Bauanleitung Waldkauzkasten; Bundschuh 16 (2013), Beobachtungen z
 2. Erklärt wird der Glaube so: Bei **Nachtwachen** an Krankenbetten brannte Licht. Es lockte Nachtfalter an und damit auch den Kauz ans Fenster.
    - Frage: Warum saß der Kauz oft am Fenster von Kranken?
    - ✔ das Licht lockte Beute an das Haus · ✘ er spürte den nahen Tod · ✘ er suchte im Haus nach Wärme
-3. Aus **Gewöllen** kann man lesen, was gejagt wurde: in **warmem Wasser** einweichen und mit der Pinzette die Schädel herauslösen. Danach Hände waschen.
-   - Frage: Wie untersuchst du ein Gewölle?
-   - ✔ in warmem Wasser einweichen und zerzupfen · ✘ im Backofen stark verbrennen · ✘ mit dem Hammer zerschlagen
+3. Der Waldkauz kann alt werden: Ein beringter Vogel wurde über **18 Jahre** alt. Ein Kauz kann dir also jahrelang treu vor dem Fenster rufen.
+   - Frage: Wie alt wurde ein beringter Kauz draußen?
+   - ✔ über 18 Jahre · ✘ knapp zwei Wochen · ✘ mehr als 500 Jahre
 
-Quellen: planet-wissen, „Der Waldkauz“; ANL Bayern, „Tiere live: Tierspuren“ (Gewölle).
+Quellen: planet-wissen, „Der Waldkauz“; ANL Bayern, „Tiere live: Tierspuren“ (Gewölle); Wikipedia „Waldkauz“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ein Gelege hat meist **2 oder 3 weiße Eier**. Das Weibchen brütet rund **4 Wochen**, nach weiteren gut **5 Wochen** fliegen die Jungen.

@@ -2,7 +2,7 @@
 Kategorie: Bäume · Bild im Spiel: `b_douglasie` · Eingeführt aus Nordamerika: weder Fichte noch Tanne, auch wenn sie oft „Douglastanne“ heißt.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Das sicherste Merkmal sind die **Zapfen**: Sie **hängen** nach unten, und zwischen den Schuppen ragen **dreizipflige Zungen** heraus. Das sieht aus wie kleine **Mäuse**, die sich im Zapfen verstecken und nur **Hinterbeine und Schwanz** zeigen. Die Zapfen fallen **ganz** zu Boden.
+1. Das sicherste Merkmal sind die **Zapfen**: Sie **hängen** nach unten, und zwischen den Schuppen ragen **dreizipflige Zungen** heraus. Das sieht aus wie kleine **Mäuse**, die sich im Zapfen verstecken und nur **Hinterbeine und Schwanz** zeigen. Die Zapfen fallen **ganz** zu Boden. Merkhilfe als kleine Geschichte: Mäuse wollten die Samen stehlen, da klappte der Zapfen zu.
    - Frage: Woran erkennst du einen Douglasienzapfen?
    - ✔ an dreizipfligen Zungen zwischen den Schuppen · ✘ an langen Stacheln wie bei einer Kastanie · ✘ an roten Beeren zwischen den Schuppen
 2. Die Nadeln sind etwa **3 cm** lang, **weich** und vorne **stumpf**. Sie stechen **nicht**, sitzen **einzeln direkt** am Zweig und haben unten **zwei weiße Streifen**. Zerreibt man sie, duften sie oft **nach Orangen oder Zitrone**.
@@ -70,14 +70,14 @@ Quellen: SDW, Faltblatt „Die Douglasie“ (Kern, Splint, Erdkontakt); Fachblat
 1. Alte Namen wie **„Douglastanne“** führen in die Irre. Die Douglasie ist **weder Tanne noch Fichte**. Wer sie für eine Tanne hält, sucht vergeblich nach **aufrechten** Zapfen.
    - Frage: Ist die „Douglastanne“ eine Tanne?
    - ✔ Nein, sie ist eine eigene Gattung. · ✘ Ja, sie ist die größte Tanne. · ✘ Ja, sie hat aufrechte Tannenzapfen.
-2. Merkhilfe aus einem **Märchen**: Mäuse wollten die Samen stehlen, da klappte der Zapfen zu. Nun schauen **Hinterbeine und Schwänzchen** heraus. Die Geschichte ist erfunden, als **Eselsbrücke** zum Bestimmen aber sehr gut.
-   - Frage: Was stellen die „Mäuseschwänzchen“ am Zapfen wirklich dar?
-   - ✔ dreizipflige Schuppen zwischen den Samenschuppen · ✘ Keimlinge, die schon am Baum wachsen · ✘ Würmer, die den Zapfen aushöhlen
+2. Deutschlands höchster Baum ist die Douglasie **„Waldtraut“** bei Freiburg mit etwa **67 Metern**.
+   - Frage: Wie hoch ist „Waldtraut“ etwa?
+   - ✔ etwa 67 Meter · ✘ nur 3 Meter · ✘ über 700 Meter
 3. Prüfen: **„Eine fremde Baumart pflanzt man einfach wie jede andere.“** Beim Pflanzen rächt sich Pfusch: **Umgebogene oder verdrehte Wurzeln** wachsen sich nicht aus. Die Bäume vertrocknen oder kippen später leichter.
    - Frage: Was passiert mit krumm eingepflanzten Douglasienwurzeln?
    - ✔ Der Schaden bleibt und schwächt den Baum. · ✘ Sie richten sich nach einem Regen gerade. · ✘ Sie fallen ab und wachsen neu und gerade.
 
-Quellen: SDW, Faltblatt „Die Douglasie“ („Das Märchen vom Douglasienzapfen“, weder Fichte noch Tanne); Wikipedia „Douglasie“ (eigene Gattung); LWF Aktuell 138 (Wurzeldeformationen heilen nicht).
+Quellen: SDW, Faltblatt „Die Douglasie“ („Das Märchen vom Douglasienzapfen“, weder Fichte noch Tanne); Wikipedia „Douglasie“ (eigene Gattung); LWF Aktuell 138 (Wurzeldeformationen heilen nicht); Wikipedia „Gewöhnliche Douglasie“ (Stand 2023).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die beste Pflanzzeit für junge Douglasien ist in Bayern nach Forschern **Mitte September bis Mitte Oktober**: Dann wachsen die Wurzeln noch weiter. Man pflanzt nur in **feuchte, warme Erde** (über 8 Grad) und setzt die Wurzeln gerade hinein.

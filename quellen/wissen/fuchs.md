@@ -73,11 +73,11 @@ Quellen: RKI-Ratgeber „Echinokokkose“; Landratsamt Böblingen „Fuchsbandwu
 2. „Viel Abschießen heißt wenige Füchse“ ist zu einfach: Wo stark gejagt wird, bekommen **80 bis 90 %** der Weibchen Junge, in englischen Städten ohne diesen Druck nur etwa 25 %. **Verluste gleichen Füchse schnell aus.** Luxemburg jagt den Fuchs seit **2015** nicht mehr.
    - Frage: Wie reagieren Füchse auf starke Bejagung?
    - ✔ mehr Weibchen bekommen Junge · ✘ sie bekommen keine Welpen mehr · ✘ sie wandern alle für immer ab
-3. Die Fuchs-**Tollwut** wurde mit ausgelegten **Impfködern** besiegt. Deutschland ist seit **2008** frei davon. Bei **Fledermäusen** kommt Tollwut noch vor: nicht anfassen.
-   - Frage: Welches Tier kann in Deutschland noch Tollwut haben?
-   - ✔ die Fledermaus · ✘ der Rotfuchs · ✘ die Hauskatze im Winter
+3. Der alte Rat, den **Hühnerstall abends zu schließen**, stimmt: Füchse holen Hühner, Gänse und Enten vor allem, wenn sie **Junge** füttern.
+   - Frage: Wann ist der Fuchs für Hühner besonders gefährlich?
+   - ✔ wenn er Junge füttert · ✘ nur an Weihnachten · ✘ nie, er frisst ausschließlich Beeren
 
-Quellen: Spektrum.de „Lauert der gefährliche Fuchsbandwurm wirklich auf Waldbeeren?“; Umweltministerium Luxemburg „Füchse in Luxemburg“; LGL Bayern „Tollwut“.
+Quellen: Spektrum.de „Lauert der gefährliche Fuchsbandwurm wirklich auf Waldbeeren?“; Umweltministerium Luxemburg „Füchse in Luxemburg“; LGL Bayern „Tollwut“; Wikipedia „Rotfuchs“ (Beute).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ein gesunder Stadtfuchs gehört nicht gefüttert: Er wird **zutraulich** und kommt sogar in Häuser. Darum gilt das auch, wenn er bettelt.

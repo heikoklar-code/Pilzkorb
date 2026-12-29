@@ -41,7 +41,7 @@ Quellen: Wikipedia „Damhirsch“ (Lebensraum, Brunft Anfang Oktober bis Mitte 
 Quellen: Wikipedia „Damhirsch“ (Spiegel mit schwarzem Rand, langer Wedel, Unterschiede zum Rothirsch).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das **Geweih** erzählt grob das Alter: Im ersten Geweihjahr trägt der Hirsch nur **Spieße**, dann kommen Enden, ab etwa dem dritten Geweih beginnt eine **kleine Schaufel** („Löffler“), später sind es **Schaufler**. ⚠ Futter und Veranlagung verschieben das.
+1. Das **Geweih** erzählt grob das Alter: Im ersten Geweihjahr trägt der Hirsch nur **Spieße**, dann kommen Enden, ab etwa dem dritten Geweih beginnt eine **kleine Schaufel** („Löffler“), später sind es **Schaufler**. ⚠ Futter und Veranlagung verschieben das. Die Zahl der Enden ist aber **kein** Lebensjahr, sie hängt auch von Futter, Gesundheit und Veranlagung ab.
    - Frage: Was trägt ein junger Damhirsch mit seinem ersten Geweih?
    - ✔ zwei unverzweigte Spieße · ✘ zwei große, breite Schaufeln · ✘ ein Geweih mit zehn Enden
 2. **Alte Hirsche werfen zuerst ab**, meist zwischen **April und Mai**. Das neue Geweih wächst sofort nach, unter einer Haut aus Bast. Ab **August** reiben („**fegen**“) die Hirsche den Bast an Sträuchern und jungen Bäumen ab.
@@ -67,9 +67,9 @@ Quellen: Wikipedia „Damhirsch“ (Geweihentwicklung, Abwurf, Fegen, Tragzeit, 
 Quellen: Wikipedia „Damhirsch“ (Gewichtsverlust, Brunftkuhlen, Sehen, Riechen, Kälber).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Glaube: „**Jedes Geweihende ist ein Lebensjahr.**“ **Falsch**: Jedes Jahr wächst ein neues Geweih, und seine Größe hängt auch von **Futter, Gesundheit und Veranlagung** ab. Alter sehr alter Hirsche verrät es schlecht.
-   - Frage: Verrät die Zahl der Geweihenden sicher das Alter?
-   - ✔ nein, das Geweih wird jedes Jahr neu und hängt am Futter · ✘ ja, jedes Ende steht für genau ein Jahr · ✘ ja, weil das Geweih nie abgeworfen wird
+1. Der **Geruch** eines Menschen fällt Damwild bis auf **400 Meter** auf. Wer beobachten will, stellt sich darum **gegen den Wind**.
+   - Frage: Wie stellst du dich zum Damwild am besten?
+   - ✔ gegen den Wind · ✘ mit dem Wind im Rücken · ✘ auf freier Fläche, wild mit den Armen winkend
 2. Wenn Damwild mit **steifen Beinen** auf der Stelle **hochfedert** („Prellsprünge“), mit hörbarem Aufschlag, ist etwas los: Es kann **Alarm** sein, bei Kälbern auch Spiel. Siehst du das, hat man dich vielleicht **bemerkt**: Dann ruhig stehen bleiben oder zurückgehen.
    - Frage: Was können hohe Sprünge auf der Stelle beim Damwild bedeuten?
    - ✔ Alarm: etwas hat das Rudel aufmerksam gemacht · ✘ Das ganze Rudel legt sich gleich zum Schlafen hin. · ✘ Die Tiere wollen Menschen angreifen.

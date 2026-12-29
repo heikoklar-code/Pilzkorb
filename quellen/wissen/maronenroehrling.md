@@ -15,7 +15,7 @@ Kategorie: Pilze · Bild im Spiel: `maron`
 Quellen: t-online „Maronenröhrling: So erkennen Sie Maronen-Pilze sicher“; Utopia „Verwechslungsgefahr beim Steinpilz“; Wikibooks „Bestimmungsbuch Pflanzen Mitteleuropas: Maronenröhrling“.
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Er wächst vor allem im **Nadelwald**, besonders unter **Fichten und Kiefern**, oft auf saurem Boden.
+1. Er wächst vor allem im **Nadelwald**, besonders unter **Fichten und Kiefern**, auch unter Buchen, oft auf saurem Boden. Er kann auch ein wenig von **totem Holz** leben, darum steht er manchmal in Gruppen auf **morschen Baumstümpfen**.
    - Frage: Wo findet man den Maronenröhrling?
    - ✔ im Nadelwald unter Fichten und Kiefern · ✘ auf Kuhweiden · ✘ an Seeufern im Wasser
 2. Die Hauptzeit ist **September bis November**. Er ist einer der häufigsten Speisepilze im Herbst.
@@ -41,9 +41,9 @@ Quellen: Wikibooks „Bestimmungsbuch: Maronenröhrling“; gartenjournal.net �
 Quellen: Utopia „Vorsicht: Steinpilze nicht mit diesen Doppelgängern verwechseln“; familie.de „Maronenröhrling: Verwechslungsgefahr“; Zeitschrift für Mykologie 63 (1997) zum Goldschimmel; Gesundheitsamt Frankfurt „Pilze“ (Schimmel und Madenbefall).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Marone lebt meist in Partnerschaft mit **Fichten, Kiefern und Buchen**. Sie kann aber auch ein wenig von **totem Holz** leben. Darum findest du sie manchmal auf **morschen Baumstümpfen**, und dann gleich mehrere.
-   - Frage: Warum wächst die Marone manchmal auf morschen Baumstümpfen?
-   - ✔ weil sie auch von totem Holz leben kann · ✘ weil auf alten Stümpfen sonst kein einziger anderer Pilz wachsen kann · ✘ weil Stümpfe Zucker ausschwitzen
+1. Wie dicht die Bäume stehen, macht viel aus: Bei **mittlerer Dichte** wachsen meist mehr Pilze als in einem sehr lichten oder sehr dichten Bestand. Steht in deinem Fichtenwald nichts, versuch einen, in dem **etwas Licht** auf den Boden fällt.
+   - Frage: In welchem Fichtenbestand suchst du zuerst?
+   - ✔ in einem, wo etwas Licht den Boden erreicht · ✘ in einer Schonung, die so dicht ist, dass man nicht durchkommt · ✘ auf einer ganz kahlen Fläche ohne Bäume
 2. In **alten Fichtenwäldern** steht sie gern **zwischen den Wurzelausläufern** der Stämme. Schau also nicht nur ins freie Moos, sondern auch dicht an die Baumfüße.
    - Frage: Wo lohnt sich in alten Fichtenwäldern ein genauer Blick?
    - ✔ zwischen den Wurzeln am Fuß der Stämme · ✘ in den Astgabeln hoch oben in den Kronen · ✘ im offenen Bachbett
@@ -51,7 +51,7 @@ Quellen: Utopia „Vorsicht: Steinpilze nicht mit diesen Doppelgängern verwechs
    - Frage: Wann lohnt sich der Gang zu den Maronen besonders?
    - ✔ ein paar Tage nach warmem Regen · ✘ mitten in einer langen, heißen Trockenzeit ohne einen Tropfen · ✘ bei strengem Frost
 
-Quellen: Wikipedia (englisch) „Bay bolete“ (Baumpartner, totes Holz, Stümpfe, Fruchtkörper nach Regen); Wikibooks „Bestimmungsbuch: Maronenröhrling“ (alte Fichtenwälder, Wurzelausläufer, ab Juni/Juli).
+Quellen: Wikipedia (englisch) „Bay bolete“ (Baumpartner, totes Holz, Stümpfe, Fruchtkörper nach Regen); Wikibooks „Bestimmungsbuch: Maronenröhrling“ (alte Fichtenwälder, Wurzelausläufer, ab Juni/Juli); WSL, Fachartikel über Mykorrhizapilze (waldwissen.net) (Baumdichte, eigene Untersuchungen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Maronen kommen in einen **luftigen Korb**, nie in eine Plastiktüte, darin verderben sie schnell. Verarbeite sie **am selben Tag**, höchstens nach 24 Stunden kühl und trocken, und gare sie **15 bis 20 Minuten**.
@@ -67,9 +67,9 @@ Quellen: Wikipedia (englisch) „Bay bolete“ (Baumpartner, totes Holz, Stümpf
 Quellen: NABU „Auf geht’s in die Pilze“ (Korb, 24 Stunden, 15 bis 20 Minuten); Ökotest „Pilze einfrieren“ (trocken putzen, vorfrieren, gefroren ins Gericht); gartenjournal.net „Braunkappen einfrieren“ (roh möglich) und „Steinpilz wird blau“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone wird blau, der tödliche **Knollenblätterpilz** dagegen nicht. Farbwechsel allein sagt nichts über Gift.
-   - Frage: Stimmt die Regel „blau werdende Pilze sind giftig“?
-   - ✔ Nein, die essbare Marone wird auch blau. · ✘ Ja, jeder blaue Pilz ist giftig. · ✘ Ja, denn ungiftige Pilze ändern nie die Farbe.
+1. Früher hieß es: **Pilzgerichte nie aufwärmen.** Damals fehlte der Kühlschrank. Heute geht es, wenn die Reste **schnell abgekühlt**, höchstens einen Tag gekühlt und dann auf mindestens **70 °C** erhitzt werden.
+   - Frage: Was gilt heute für Reste vom Maronengericht?
+   - ✔ schnell kühlen, am nächsten Tag gut durcherhitzen · ✘ auf dem Herd stehen lassen und in drei Tagen lauwarm essen · ✘ immer wegwerfen, aufgewärmte Pilze sind giftig
 2. Viele nennen die Marone **Braunkappe**. Aufgepasst beim Kauf von Pilzbrut: Unter **„Braunkappe“** wird meist der **Riesen-Träuschling** verkauft, ein Zuchtpilz mit Lamellen. Die Marone lässt sich **nicht im Garten züchten**, sie braucht ihre Bäume.
    - Frage: Was bekommst du meist, wenn du Pilzbrut „Braunkappe“ kaufst?
    - ✔ den Riesen-Träuschling mit Lamellen · ✘ Maronen, die schon im ersten Herbst aus dem Gemüsebeet wachsen · ✘ junge Steinpilze
@@ -77,7 +77,7 @@ Quellen: NABU „Auf geht’s in die Pilze“ (Korb, 24 Stunden, 15 bis 20 Minut
    - Frage: Woran merkst du, dass luftgetrocknete Maronen fertig sind?
    - ✔ Sie rascheln und brechen leicht. · ✘ Sie sind noch weich und biegsam wie frisch geschnittene Pilze. · ✘ Sie werden blau.
 
-Quellen: Wikibooks und t-online „Maronenröhrling“ (Blauwerden ist Erkennungsmerkmal); gartenjournal.net „Braunkappen züchten“ und yumda „Riesen-Träuschling“ (Name Braunkappe); Ökotest „Pilze trocknen“ (Lufttrocknung, Pulver).
+Quellen: Wikibooks und t-online „Maronenröhrling“ (Blauwerden ist Erkennungsmerkmal); gartenjournal.net „Braunkappen züchten“ und yumda „Riesen-Träuschling“ (Name Braunkappe); Ökotest „Pilze trocknen“ (Lufttrocknung, Pulver); quellen/wissen/steinpilz.md, dort geprüft (AOK „Pilze aufwärmen“, Bayerisches Landesamt für Gesundheit).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Maronen speichern besonders viel **radioaktives Cäsium** aus dem Unfall von **Tschernobyl 1986**, weil ein brauner Farbstoff in der **Huthaut** es festhält. Wer die **Huthaut abzieht**, verringert es, ganz weg ist es nicht.

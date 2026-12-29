@@ -106,14 +106,14 @@
   "art": "waldameise",
   "stufe": 5,
   "nr": 1,
-  "fakt": "Ein großes Nest frisst im Jahr rund **10 Millionen Insekten**, auch Forstschädlinge wie den **Borkenkäfer**.",
-  "frage": "Wie viele Insekten frisst ein großes Nest im Jahr?",
+  "fakt": "Waldameisen **verbreiten Samen**: Die vom Lerchensporn haben ein öliges Anhängsel. Sie tragen sie ins Nest, fressen das Anhängsel und bringen den Samen wieder hinaus.",
+  "frage": "Wie helfen Ameisen dem Lerchensporn?",
   "antworten": [
-   "rund 10 Millionen",
-   "nur ein paar Dutzend",
-   "genau einen Käfer"
+   "sie tragen seine Samen fort",
+   "sie bestäuben ihn nachts im Flug",
+   "sie gießen ihn mit Wasser aus dem Nest"
   ],
-  "quellen": "Wikipedia „Waldameisen“"
+  "quellen": "Wikipedia „Rote Waldameise“"
  },
  {
   "art": "hirschkaefer",

@@ -34,7 +34,7 @@ Quellen: gartenjournal.net „Sommerlinde und Winterlinde: Unterschied“ (Somme
 2. An einem Blütenstand der **Winterlinde** hängen meist **viele** Blüten (5 bis 11), bei der **Sommerlinde** nur **wenige** (2 bis 5).
    - Frage: Welche Linde hat mehr Blüten an einem Blütenstand?
    - ✔ die Winterlinde · ✘ die Sommerlinde · ✘ beide genau gleich viele
-3. In Städten steht oft die **Silberlinde**. Ihre Blattunterseite ist **dicht weißfilzig**. Sie blüht als **letzte** Linde. Unter ihr findet man im Spätsommer oft erschöpfte **Hummeln**, die nicht genug Nahrung fanden.
+3. In Städten steht oft die **Silberlinde**. Ihre Blattunterseite ist **dicht weißfilzig**. Sie blüht als **letzte** Linde. Unter ihr findet man im Spätsommer oft erschöpfte **Hummeln**, die nicht genug Nahrung fanden. Die Hummeln unter spät blühenden Silberlinden **verhungern**, der Nektar ist nicht giftig: Spät blühende Stauden im Garten helfen.
    - Frage: Woran erkennst du die Silberlinde?
    - ✔ an der dicht weißfilzigen Blattunterseite · ✘ an roten Blüten · ✘ an gefiederten Blättern
    
@@ -83,13 +83,13 @@ Quellen: Universität Heidelberg (Propylaeum) „Textilien aus Lindenbast“ (Ri
 1. Bast nimmt man nur von **gefällten Bäumen, abgeschnittenen Ästen** oder Stockausschlägen, mit **Erlaubnis** des Besitzers. **Nie** die Rinde eines lebenden Baumes abschälen, das ist eine offene Wunde.
    - Frage: Woher nimmst du Lindenrinde für Bast?
    - ✔ von gefällten Bäumen oder abgeschnittenen Ästen, mit Erlaubnis · ✘ vom Stamm einer lebenden Linde · ✘ von jeder Linde im Park
-2. Unter **spät blühenden** Silberlinden liegen oft tote **Hummeln**. Lange hielt man den Nektar für **giftig**. Das ist **widerlegt**: Sie **verhungern**, weil am Ende der Lindenblüte kaum noch etwas blüht. Spät blühende Kräuter und Stauden im Garten helfen.
-   - Frage: Warum sterben im Juli oft Hummeln unter Silberlinden?
-   - ✔ Sie verhungern, weil sonst kaum noch etwas blüht. · ✘ Der Nektar der Silberlinde ist giftig. · ✘ Die weißen Blätter blenden sie.
+2. Unter alten Linden hielt man früher **Gericht**. Manche dieser „Gerichtslinden“ stehen noch heute, hunderte Jahre alt.
+   - Frage: Was tat man früher oft unter Linden?
+   - ✔ Gericht halten · ✘ Eisen schmieden · ✘ Salz aus dem Boden kochen
 3. Viele sehr alte **Dorflinden** sind **Naturdenkmal**. Man darf sie **nicht beschädigen** oder ohne Genehmigung verändern. Junge Linden aus Samen brauchen Geduld: Die Nüsschen keimen oft erst im **zweiten Jahr** oder später.
    - Frage: Du säst Lindennüsschen aus und im ersten Frühling kommt nichts. Warum?
    - ✔ Sie keimen oft erst im zweiten Jahr oder später. · ✘ Lindennüsschen aus der Natur können überhaupt nie keimen. · ✘ Sie brauchen Salzwasser zum Keimen.
 
-Quellen: gartenjournal.net „Birke und Naturschutz“ (keine Rinde von lebenden Bäumen); Bundeswaldgesetz; LWF Wissen 78 „Linden als Bienenweide“ (Hummeln verhungern, Gift widerlegt) und „Verwandtschaft, Morphologie und Ökologie“ (Keimhemmung); Bundesnaturschutzgesetz § 28.
+Quellen: gartenjournal.net „Birke und Naturschutz“ (keine Rinde von lebenden Bäumen); Bundeswaldgesetz; LWF Wissen 78 „Linden als Bienenweide“ (Hummeln verhungern, Gift widerlegt) und „Verwandtschaft, Morphologie und Ökologie“ (Keimhemmung); Bundesnaturschutzgesetz § 28; Wikipedia „Winterlinde“.
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

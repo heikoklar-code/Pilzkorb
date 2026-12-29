@@ -2,7 +2,7 @@
 Kategorie: Früchte des Waldes · Bild im Spiel: `toll` · Giftpflanze: Jedes Wissen hier dient dem Schutz.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Tollkirsche ist eine **Staude**, also eine krautige Pflanze ohne Holz, etwa **hüfthoch bis mannshoch** (50 bis 150 cm). Ihre **glänzend schwarzen** Beeren sind etwa kirschgroß und sitzen **einzeln** auf einem grünen, fünfzipfeligen **Stern**.
+1. Die Tollkirsche ist eine **Staude**, also eine krautige Pflanze ohne Holz, etwa **hüfthoch bis mannshoch** (50 bis 150 cm). Ihre **glänzend schwarzen** Beeren sind etwa kirschgroß und sitzen **einzeln** auf einem grünen, fünfzipfeligen **Stern**. Der Stern sitzt **unten** an der Beere; die Heidelbeere hat dagegen **oben** ein Krönchen.
    - Frage: Woran erkennst du die Beere der Tollkirsche?
    - ✔ glänzend schwarz, einzeln, mit einem grünen Stern darunter · ✘ blau bereift, mit einem Krönchen oben · ✘ aus vielen kleinen Kügelchen zusammengesetzt
 2. **Alle Teile** der Tollkirsche sind sehr giftig, am gefährlichsten sind die Beeren. Schon **wenige Beeren** können für ein Kind lebensgefährlich sein. ⚠ Die Angaben schwanken: etwa 3 bis 5 Beeren bei Kindern, etwa 10 bis 20 bei Erwachsenen.
@@ -28,9 +28,9 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Staude, Kahlschläge, Beeren
 Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Kahlschläge, Wegränder, Blüte, Reife Juli bis Oktober); naturadb.de „Atropa belladonna“ (Waldlichtungen, Waldränder); PTAheute „Tollkirsche“ (Verwechslung durch Kinder).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Heidelbeere** ist ein kniehoher Strauch mit vielen kleinen, **blau bereiften** Beeren mit einem **Krönchen** oben. Die Tollkirsche ist eine hohe Staude, ihre Beeren sind **glänzend schwarz** und haben den grünen Stern **unten**.
-   - Frage: Wo hat die Tollkirschen-Beere ihren grünen Stern?
-   - ✔ unten am Stiel, die Heidelbeere hat oben ein Krönchen · ✘ oben, genau wie die Heidelbeere · ✘ sie hat gar keinen Stern
+1. Auch der **Schwarze Nachtschatten** hat schwarze Beeren. Er ist aber nur etwa **60 cm** hoch, ein einjähriges Kraut mit **weißen** Blüten, und seine Beeren sitzen in **kleinen Büscheln**. Auch er ist **giftig**.
+   - Frage: Woran erkennst du den Schwarzen Nachtschatten?
+   - ✔ weiße Blüten und Beeren in Büscheln · ✘ braunviolette Glocken und einzelne Beeren mit Stern · ✘ er wächst als hoher Baum
 2. Die **Brombeere** besteht aus vielen kleinen Kügelchen und wächst an **stacheligen Ranken**. Die Tollkirsche hat **keine Stacheln** und glatte, runde Einzelbeeren. Echte **Kirschen** hängen an Bäumen und haben einen harten Kern.
    - Frage: Welche Pflanze hat glatte, runde, schwarze Einzelbeeren und keine Stacheln?
    - ✔ die Tollkirsche · ✘ die stachelige Brombeere · ✘ die Himbeere
@@ -38,7 +38,7 @@ Quellen: BfR-Giftgarten „Schwarze Tollkirsche“ (Kahlschläge, Wegränder, Bl
    - Frage: Was fällt an den Blättern der Tollkirsche oft auf?
    - ✔ Ein großes und ein kleines Blatt stehen als Paar zusammen. · ✘ Sie sind tief gelappt wie Eichenblätter. · ✘ Sie sind dünn wie Nadeln.
 
-Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Universität Bayreuth, Artenkenntnis „Atropa belladonna“ (Blätter, Blattpaare); hanf-magazin „Wie sieht eine Tollkirsche aus?“ (Paarbildung der Blätter); Techniker Krankenkasse „Wildpflanzen und ihre giftigen Doppelgänger“; Utopia „Tollkirsche“ (Verwechslung mit Heidelbeere).
+Quellen: BfR-Giftgarten „Schwarze Tollkirsche“; Universität Bayreuth, Artenkenntnis „Atropa belladonna“ (Blätter, Blattpaare); hanf-magazin „Wie sieht eine Tollkirsche aus?“ (Paarbildung der Blätter); Techniker Krankenkasse „Wildpflanzen und ihre giftigen Doppelgänger“; Utopia „Tollkirsche“ (Verwechslung mit Heidelbeere); flexikon.doccheck.com „Schwarzer Nachtschatten“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Tollkirsche gehört zu den **Nachtschattengewächsen**. Ihre nahen Verwandten **Stechapfel** und **Bilsenkraut** enthalten ähnliche Gifte und machen die gleichen Anzeichen. Wer die Tollkirsche kennt, erkennt so auch deren Gefahr.

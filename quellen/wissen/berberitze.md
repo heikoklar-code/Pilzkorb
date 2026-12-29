@@ -73,11 +73,11 @@ Quellen: gartenjournal.net „Berberitze Früchte“; TU Dresden „Berberitze�
 2. Das **gelbe Holz** war trotz der kleinen Stämme begehrt: **Drechsler** und Tischler nahmen es für **Einlegearbeiten**.
    - Frage: Wofür nutzten Tischler früher das gelbe Berberitzenholz?
    - ✔ für Einlegearbeiten und Drechselstücke · ✘ für lange Dachbalken · ✘ für große Fässer
-3. Früher setzte man **Tinkturen aus der Wurzelrinde** an. **Nicht nachmachen:** Wurzel und Rinde enthalten **Berberin** in Mengen, die schaden können. Von Selbstversuchen wird abgeraten.
-   - Frage: Was hältst du vom alten Rezept mit der Wurzelrinde?
-   - ✔ nicht nachmachen, die Wurzelrinde ist giftig · ✘ unbedenklich, weil es alt und bewährt ist · ✘ sicher, wenn man die Rinde gut trocknet
+3. Bauern merkten lange vor der Wissenschaft, dass Getreide **neben Berberitzen rostig** wurde. In Rouen (Frankreich) wurden die Sträucher schon **1660 verboten**.
+   - Frage: Warum verbot man 1660 in Rouen Berberitzen?
+   - ✔ weil Getreide in ihrer Nähe Rost bekam · ✘ weil ihre Früchte die Kühe krank machten · ✘ weil ihre Dornen Kutschen aufhielten
 
-Quellen: TU Dresden „Berberitze“ (Färben, Gift der Wurzel und Rinde); Universität Hohenheim, Xylothek „Berberitze“ (Holz); austria-forum.org „Berberitze“ (Wurzelrinde, Warnung).
+Quellen: TU Dresden „Berberitze“ (Färben, Gift der Wurzel und Rinde); Universität Hohenheim, Xylothek „Berberitze“ (Holz); austria-forum.org „Berberitze“ (Wurzelrinde, Warnung); ars.usda.gov „Barberry“ (Gesetz Rouen 1660).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Berberitzen **nicht in Hecken nahe an Getreidefeldern** pflanzen. Fachleute raten: **keine Berberitzen in neuen Windschutzstreifen**.
