@@ -1,0 +1,325 @@
+[
+ {
+  "art": "giersch",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Nicht nur die jungen Blätter taugen: Auch die **Blattstiele und Blütentriebe** kann man als **Gemüse** garen, und die **weißen Blüten** schmücken den Salat, sofern du die Pflanze sicher erkannt hast.",
+  "frage": "Was kann man vom Giersch außer den Blättern essen?",
+  "antworten": [
+   "Stiele, Blütentriebe und Blüten",
+   "nur die Wurzeln, roh direkt aus dem Beet gezogen",
+   "nichts, alles außer dem Blatt ist giftig"
+  ],
+  "quellen": "Wikipedia „Giersch“ (Verwendung)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Er blüht etwa **von Mai bis Juli** mit **weißen Dolden**. Mit der Blüte endet die beste Erntezeit. Schneidet man ihn ab, treibt er **neue, junge Blätter** nach, die man wieder ernten kann. Die Wurzeln, die du ausgräbst, gehören **nicht auf den Kompost**, sonst treiben sie dort wieder aus."
+  }
+ },
+ {
+  "art": "giersch",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Auch **Kaninchen und Meerschweinchen** fressen Giersch sehr gern, darum heißt er mancherorts „Kaninchenfutter“. Gib ihnen nur, was du **sicher** erkannt hast, frisch und von ungespritztem Boden.",
+  "frage": "Wem schmeckt Giersch außer dir besonders?",
+  "antworten": [
+   "Kaninchen und Meerschweinchen",
+   "nur Katzen, die ihn statt Gras fressen",
+   "keinem Tier, er ist zu bitter"
+  ],
+  "quellen": "Wikipedia „Giersch“ (Futter)"
+ },
+ {
+  "art": "spitzwegerich",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Verwandt ist der **Mittlere Wegerich**: Er hat **breit-eiförmige, behaarte** Blätter und **rosa** wirkende Ähren. Er wächst auf mageren, kalkreichen Wiesen.",
+  "frage": "Woran erkennst du den Mittleren Wegerich?",
+  "antworten": [
+   "an breiten, behaarten Blättern und rosa Ähren",
+   "an ganz schmalen, kahlen Grashalmen ohne jede Blüte",
+   "an gelben Blüten wie beim Löwenzahn"
+  ],
+  "quellen": "naturadb.de Plantago media",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Der Spitzwegerich hat **schmale, spitze Blätter**, die als **Rosette** flach am Boden sitzen. Auf jedem Blatt laufen **drei bis sieben kräftige Adern** gerade nebeneinander der Länge nach. Anders als bei **Gräsern** sitzen die Blätter flach als Rosette, und die Stängel tragen oben eine **Ähre** mit Staubbeutel-Kranz."
+  }
+ },
+ {
+  "art": "spitzwegerich",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Die jungen **Blütenähren** kann man in **Honig oder Sirup einlegen** und so eine Weile aufheben.",
+  "frage": "Wie kannst du junge Wegerich-Ähren aufheben?",
+  "antworten": [
+   "in Honig oder Sirup einlegen",
+   "in einer Plastiktüte auf der Heizung lagern",
+   "in Salzwasser stehen lassen, bis sie blühen"
+  ],
+  "quellen": "gesundheit.gv.at „Spitzwegerich“"
+ },
+ {
+  "art": "weisse_taubnessel",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Es gibt auch die **Gefleckte Taubnessel**: Sie blüht **rosa bis purpur**, und ihre Blätter haben oft einen **hellen Streifen**. Sie brennt ebenfalls nicht.",
+  "frage": "Wie erkennst du die Gefleckte Taubnessel?",
+  "antworten": [
+   "rosa Blüten und oft ein heller Streifen im Blatt",
+   "weiße Blüten und glasige Brennhaare überall",
+   "gelbe Blüten in einer großen flachen Dolde"
+  ],
+  "quellen": "BayCEER/uibk Steckbrief Lamium maculatum",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Weiße Taubnessel sieht der Brennnessel ähnlich, hat aber **keine Brennhaare**. Darum heißt sie „taub“: Sie **brennt nicht**. Ohne Blüten hilft der **Fingertest**: Die Brennnessel hat glasige **Brennhaare**, die Taubnessel nur weiche. Streiche vorsichtig mit dem **Handrücken** über die Blattunterseite oder trag Handschuhe."
+  }
+ },
+ {
+  "art": "weisse_taubnessel",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Ihre Blüte ist zweilippig: Die **Oberlippe** wölbt sich wie ein **Dach** über die Staubblätter und schützt den Blütenstaub vor Regen, die **Unterlippe** dient Hummeln als **Landeplatz**.",
+  "frage": "Wozu dient die gewölbte Oberlippe der Taubnesselblüte?",
+  "antworten": [
+   "sie schützt den Blütenstaub vor Regen",
+   "sie fängt Insekten und hält sie über Nacht gefangen",
+   "sie sammelt Regenwasser als Vogeltränke"
+  ],
+  "quellen": "Wikipedia „Weiße Taubnessel“ (Blütenbau), Botanik der Lippenblüte"
+ },
+ {
+  "art": "aronstab",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Verlass dich nicht nur auf die Pfeilform: Junge Blätter können eher **herzförmig** aussehen. Entscheidend sind das **Adernetz** und der fehlende **Knoblauchgeruch**.",
+  "frage": "Woran erkennst du auch ein junges Aronstab-Blatt?",
+  "antworten": [
+   "am Netz der Adern und fehlendem Knoblauchduft",
+   "immer nur an den schwarzen Flecken auf jedem Blatt",
+   "an seinem deutlichen Geruch nach Knoblauch"
+  ],
+  "quellen": "gartenjournal.net „Aronstab und Bärlauch“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Seine Blätter sind **pfeilförmig**, dunkelgrün und sitzen an langen Stielen. Die Adern bilden ein **feines Netz**. Manchmal tragen die Blätter dunkle Flecken, oft aber auch nicht. Beim **Bärlauch** laufen die Adern dagegen **gerade nebeneinander** vom Stiel zur Spitze."
+  }
+ },
+ {
+  "art": "schierling",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Noch gefährlicher ist der **Wasserschierling** an Ufern und Gräben: Sein dicker **Wurzelstock ist innen gekammert** und riecht nach **Sellerie**. Nichts davon anfassen.",
+  "frage": "Wie sieht der Wurzelstock des Wasserschierlings aus?",
+  "antworten": [
+   "innen in Kammern geteilt",
+   "dünn und rot wie eine kleine Karotte",
+   "er hat gar keine Wurzel und schwimmt"
+  ],
+  "quellen": "diepta.de PTA 02/15; flexikon.doccheck.com (Cicuta virosa)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sein Stängel ist **rund, hohl und kahl**, **bläulich bereift** (wie mit einem abwischbaren Hauch überzogen) und unten **rotbraun gefleckt**. Die Pflanze wird bis zwei Meter hoch und hat weiße Dolden. Außerdem sind seine Blätter **fein gefiedert**, beim Giersch dagegen breit und **drei mal drei**."
+  }
+ },
+ {
+  "art": "schierling",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Schon die **Antike** beschrieb, dass **Wachteln** Schierlingssamen fressen. Fachleute vermuten, dass solches Fleisch **Muskelschäden** auslösen kann. Ganz geklärt ist das nicht.",
+  "frage": "Was vermutet man über Wachteln und Schierlingssamen?",
+  "antworten": [
+   "ihr Fleisch kann dann Menschen krank machen",
+   "sie werden davon größer und besonders schmackhaft",
+   "sie bauen daraus ihre Nester im Schilf"
+  ],
+  "quellen": "en.wikipedia „Coturnism“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Er blüht etwa **von Juni bis September** mit **weißen Dolden**. Danach bilden sich graugrüne Früchte mit welligen Rippen, und gerade die unreifen Früchte sind besonders giftig. Samen von Doldenblütlern wie **Kümmel** oder **Anis** holt man darum besser aus dem eigenen Garten oder dem Handel."
+  }
+ },
+ {
+  "art": "schierling",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Auch die **Wurzel** ist tückisch: Sie ist **spindelförmig und weißlich**, wie eine **Pastinake**. Beim Graben nach Wurzelgemüse darum immer auch Stängel und Blätter ansehen.",
+  "frage": "Womit kann man die Schierlingswurzel verwechseln?",
+  "antworten": [
+   "mit hellem Wurzelgemüse wie Pastinake",
+   "mit einer kleinen, runden Kartoffel",
+   "mit einer Knoblauchzwiebel"
+  ],
+  "quellen": "gartenjournal.net „Schierling Wurzel“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Er blüht etwa **von Juni bis September** mit **weißen Dolden**. Danach bilden sich graugrüne Früchte mit welligen Rippen, und gerade die unreifen Früchte sind besonders giftig. Am meisten Gift sitzt in den **Früchten und Samen**, darum entfernt man ihn **vor der Samenreife**."
+  }
+ },
+ {
+  "art": "gundermann",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Auch die **Knoblauchsrauke** hat herzförmige, gekerbte Blätter. Sie steht aber **aufrecht**, ihre Blätter sitzen **abwechselnd**, und zerrieben riecht sie nach **Knoblauch**.",
+  "frage": "Wie unterscheidest du Knoblauchsrauke und Gundermann?",
+  "antworten": [
+   "die Rauke steht aufrecht und riecht nach Knoblauch",
+   "die Rauke kriecht und hat blaue Lippenblüten",
+   "beide riechen gleich, man kann es nicht wissen"
+  ],
+  "quellen": "quellen/wissen/knoblauchsrauke.md (dort geprüft)"
+ },
+ {
+  "art": "gundermann",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Früher nahm man Gundermann in manchen Gegenden statt **Lab**, um bei der **Käseherstellung** die Milch dicklegen zu helfen. Verlässlich klappt das nicht, heute nimmt man Lab.",
+  "frage": "Wofür nutzte man Gundermann früher beim Käsen?",
+  "antworten": [
+   "als Ersatz für Lab",
+   "als grüne Farbe für die Käserinde",
+   "als Salz für die Lake"
+  ],
+  "quellen": "Wikipedia „Gundermann“ (Verwendung)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Der Gundermann ist **wintergrün**: Seine Blätter bleiben auch im Winter. Darum ist er im **zeitigen Frühling** eines der ersten frischen Kräuter, das man am Boden findet. Frühes Grün war er auch in alten Küchen, etwa als Gemüse am **Gründonnerstag**."
+  }
+ },
+ {
+  "art": "johanniskraut",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Der **Gilbweiderich** blüht auch gelb, hat aber **keine hellen Punkte** im Blatt, die man gegen das Licht sieht, und liebt **feuchte** Plätze.",
+  "frage": "Wo wächst der gelbe Gilbweiderich gern?",
+  "antworten": [
+   "an feuchten Plätzen",
+   "nur in trockenem Schotter an Bahngleisen",
+   "auf Baumrinde hoch oben im Wald"
+  ],
+  "quellen": "naturadb.de Lysimachia vulgaris"
+ },
+ {
+  "art": "johanniskraut",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Die Blüten haben **keinen Nektar**, dafür viel **Pollen**. Hummeln, Bienen und Schwebfliegen holen ihn und bestäuben dabei die Pflanze.",
+  "frage": "Was bietet die Johanniskrautblüte den Insekten?",
+  "antworten": [
+   "viel Pollen, aber keinen Nektar",
+   "viel süßen Nektar, aber gar keinen Pollen",
+   "Öl, das die Bienen als Wachs verbauen"
+  ],
+  "quellen": "Wikipedia „Echtes Johanniskraut“ (Bestäubung)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Der Stängel hat **zwei feine Längsleisten**, er ist also **zweikantig**, und innen nicht hohl. Die goldgelben Blüten haben **fünf Blütenblätter** mit kleinen **schwarzen Punkten** am Rand. Beim verwandten **Gefleckten** Johanniskraut sind es dagegen **vier** Kanten."
+  }
+ },
+ {
+  "art": "johanniskraut",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "Bleiben Insekten aus, kann sich die Blüte beim **Schließen selbst bestäuben**. So bekommt die Pflanze auch bei schlechtem Wetter Samen.",
+  "frage": "Was passiert, wenn keine Insekten kommen?",
+  "antworten": [
+   "die Blüte kann sich beim Schließen selbst bestäuben",
+   "die Pflanze bildet dann gar keine Blüten mehr",
+   "Ameisen nehmen die Blüte mit nach Hause"
+  ],
+  "quellen": "Wikipedia „Echtes Johanniskraut“ (Bestäubung)"
+ },
+ {
+  "art": "johanniskraut",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Ein **Tee** ist schwer zu dosieren: Im Test der **Stiftung Warentest** überzeugte **keiner** von drei Johanniskraut-Tees. Wer das Kraut gegen Beschwerden braucht, fragt in der **Apotheke**; mehr dazu in der Heilkunde.",
+  "frage": "Wie schnitten Johanniskraut-Tees im Warentest ab?",
+  "antworten": [
+   "keiner von drei überzeugte",
+   "alle drei waren besser als jedes Arzneimittel",
+   "sie wurden wegen ihrer roten Farbe verboten"
+  ],
+  "quellen": "apotheke-adhoc.de „Johanniskraut besser aus der Apotheke“ (Stiftung Warentest)"
+ },
+ {
+  "art": "johanniskraut",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Mit der Pflanze hat man auch **Stoffe und Wolle gefärbt**: Sie liefert **gelbe bis grüngelbe** Töne.",
+  "frage": "Wozu nahm man Johanniskrautblüten außer für Arznei?",
+  "antworten": [
+   "zum Färben von Wolle und Stoff",
+   "zum Härten von Eisen in der Schmiede",
+   "als Kitt für zerbrochene Krüge"
+  ],
+  "quellen": "stoffwiese.at „Johanniskraut“ (Färbepflanze)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Zerreibt man Knospen oder Blüten, färben sich die Finger **rot**. Das ist der Farbstoff **Hypericin**. Er macht die Haut **empfindlicher für Sonnenlicht**, und Johanniskraut kann die Wirkung **vieler Medikamente** schwächen. Darum ist es kein harmloses Kraut. Die rote Farbe nutzt man als **Rotöl**, mehr dazu in der Heilkunde."
+  }
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Weiße Vierblatt-Blüten hat auch das **Wiesenschaumkraut**. Seine Blätter sind aber **gefiedert** und schmecken nach **Kresse**, nicht nach Knoblauch.",
+  "frage": "Woran unterscheidest du das Wiesenschaumkraut?",
+  "antworten": [
+   "an gefiederten Blättern ohne Knoblauchgeruch",
+   "an runden Blättern, die stark nach Knoblauch riechen",
+   "an gelben Zungenblüten"
+  ],
+  "quellen": "Wikipedia „Wiesen-Schaumkraut“"
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "An ihr lebt der stark gefährdete **Mehlfarbene Raukenspanner**, ein Falter. Lass darum immer ein paar Stängel stehen.",
+  "frage": "Welcher seltene Falter braucht die Knoblauchsrauke?",
+  "antworten": [
+   "der Mehlfarbene Raukenspanner",
+   "der Totenkopfschwärmer aus Südeuropa",
+   "der Seidenspinner vom Maulbeerbaum"
+  ],
+  "quellen": "Wikipedia „Knoblauchsrauke“ (Raupen)"
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Sie ist ein **Stickstoffzeiger**: Wo sie dicht wächst, ist der Boden **nährstoffreich**.",
+  "frage": "Was verrät ein dichter Bestand Knoblauchsrauke?",
+  "antworten": [
+   "einen nährstoffreichen Boden",
+   "einen besonders mageren, sandigen Boden",
+   "Salz im Untergrund"
+  ],
+  "quellen": "Wikipedia „Knoblauchsrauke“ (Zeigerpflanze)"
+ },
+ {
+  "art": "knoblauchsrauke",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Forscher fanden in **rund 6000 Jahre alten Kochgefäßen** an der Ostsee Spuren ihrer **Samen**: Schon damals würzte man damit, sogar Fleisch und Fisch.",
+  "frage": "Wie lange würzt man schon mit Knoblauchsrauke?",
+  "antworten": [
+   "seit etwa 6000 Jahren",
+   "erst seit es Supermärkte mit Gewürzregalen gibt",
+   "seit etwa 100 Jahren"
+  ],
+  "quellen": "Saul u. a. 2013, PLoS ONE (PMC3749173)"
+ }
+]
