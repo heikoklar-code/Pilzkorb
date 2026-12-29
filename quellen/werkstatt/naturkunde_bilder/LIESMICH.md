@@ -56,3 +56,20 @@ Bildunterschriften:
 - sauerklee_4: Links: ausgebreitet im Schatten · Rechts: zusammengeklappt in der Sonne
 - waldmeister_3: Links: Waldmeister · Rechts: Kletten-Labkraut
 - loewenzahn_3: Links: Löwenzahn · Rechts: Ferkelkraut
+
+## Etappe 4: Früchte vom Start (abgenommen am 29.12.2026)
+Heidelbeere, Himbeere, Brombeere, Walderdbeere, Haselnuss: 35 Bilder in `etappe4/`. Zeichen hinter den Namen wie bei den Pilzen (Tollkirsche, Einbeere, Rote Heckenkirsche giftig; Rauschbeere, Scheinerdbeere nicht empfehlenswert). Heidelbeere 7 passt nach dem Ersetzen der doppelten Fakten wahrscheinlich nicht mehr.
+
+Bildunterschriften:
+- heidelbeere_1: Links: Heidelbeere · Rechts: Tollkirsche
+- heidelbeere_3: Links: Heidelbeere · Mitte: Rauschbeere · Rechts: Einbeere
+- heidelbeere_4: Auerhenne mit Küken zwischen Heidelbeeren
+- heidelbeere_6: Kochendes Wasser durch den frischen Fleck
+- himbeere_1: Die gepflückte Himbeere ist innen hohl
+- himbeere_3: Links: Himbeere · Mitte: Brombeere · Rechts: Rote Heckenkirsche
+- brombeere_3: Links: Brombeere · Mitte: Kratzbeere · Rechts: Tollkirsche
+- brombeere_4: Rote, harte Kügelchen: Brombeergallmilbe
+- brombeere_7: Oben: Neuntöter · Unten: Igel
+- walderdbeere_3: Links: Walderdbeere · Rechts: Scheinerdbeere
+- haselnuss_3: Gefressen von: links Eichhörnchen · Mitte Haselmaus · rechts Haselnussbohrer
+- haselnuss_4: Haselmaus im Winterschlaf
