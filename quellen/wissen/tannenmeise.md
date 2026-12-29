@@ -32,8 +32,8 @@ Quellen: LBV „Tannenmeise“; NABU „Vogelporträt Tannenmeise“; BirdLife �
    - Frage: Welche Meise hat den schwarzen Streifen am Bauch?
    - ✔ die Kohlmeise · ✘ die Tannenmeise · ✘ die Haubenmeise
 2. Die **Haubenmeise** hat eine **spitze, gemusterte Haube** und **keinen** weißen Nackenfleck. Die Tannenmeise zeigt höchstens ein kleines Häubchen.
-   - Frage: Kleine Meise mit weißem Nackenfleck: Welche ist es?
-   - ✔ die Tannenmeise · ✘ die Haubenmeise · ✘ die Blaumeise
+   - Frage: Kann auch die Tannenmeise eine Haube zeigen?
+   - ✔ Ja, höchstens ein kleines Häubchen. · ✘ Nein, ihr Kopf ist kahl. · ✘ Ja, sie trägt eine lange, spitze und gemusterte Haube wie keine andere.
 3. Ihr Gesang ist **heller, sanfter und schneller** als der der Kohlmeise.
    - Frage: Wie klingt ihr Gesang im Vergleich zur Kohlmeise?
    - ✔ heller, sanfter und schneller · ✘ tiefer und lauter · ✘ wie ein Klopfen

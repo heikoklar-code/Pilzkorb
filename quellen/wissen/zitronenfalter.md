@@ -61,8 +61,8 @@ Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“ (Zeiten, Glycerin
    - Frage: Ein Kind hat Beeren vom Faulbaum gegessen. Was tust du?
    - ✔ den Giftnotruf anrufen · ✘ abwarten, Beeren sind immer gesund · ✘ zum Erbrechen Salzwasser geben
 3. Im Spätsommer braucht er Nektar für den Winter, etwa von **Disteln** und **Blutweiderich**. **Efeu, Brombeeren, Grasbüschel und Laub** bleiben im Winter stehen oder liegen: Darin überwintert er.
-   - Frage: Warum lässt du im Winter Efeu und Brombeeren stehen?
-   - ✔ Darin überwintern Zitronenfalter. · ✘ Damit die Raupen die Blätter fressen können. · ✘ Weil die Falter dort ihre Eier überwintern.
+   - Frage: Welche Blüten geben ihm im Spätsommer Kraft für den Winter?
+   - ✔ Disteln und Blutweiderich · ✘ Tulpen und Narzissen · ✘ Schneeglöckchen, Märzenbecher und Winterlinge
 
 Quellen: NABU „Frühlingsbote mit eingebautem Frostschutz“; apotheke adhoc „Giftpflanzen“ und t-online „Faulbaum“ (Giftigkeit).
 

@@ -58,8 +58,8 @@ Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Der Kleine Fuchs“.
    - Frage: Was tust du mit einem Falter im warmen Zimmer im Winter?
    - ✔ in einen kühlen Raum bringen · ✘ auf die Heizung setzen · ✘ in ein Glas mit Zucker sperren
 2. Gute Winterplätze sind **Schuppen, Garage, Dachboden, Keller, Holzstapel** und Mauerfugen. Wer im Winter dort räumt, schaut vorher, ob **Falter** sitzen.
-   - Frage: Wo überwintert der Kleine Fuchs gern?
-   - ✔ in Schuppen, Dachboden und Holzstapel · ✘ frei auf gemähten Wiesen · ✘ im Wasser von Gartenteichen
+   - Frage: Was tust du, bevor du im Winter den Schuppen ausräumst?
+   - ✔ nachsehen, ob dort Falter sitzen · ✘ kräftig mit dem Besen klopfen · ✘ alle Fenster abdichten und den Raum ein paar Stunden gut heizen
 3. Er saugt gern an **Wasserdost, Disteln, Klee und Flockenblumen**. Solche Blüten im Garten geben ihm Nektar.
    - Frage: Welche Blüten nützen dem Kleinen Fuchs?
    - ✔ Wasserdost, Disteln und Klee · ✘ Gräser, Farne und Moose · ✘ Fichten, Kiefern und Lärchen

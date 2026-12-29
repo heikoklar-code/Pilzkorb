@@ -74,8 +74,8 @@ Quellen: LWF Wissen 84 „Beiträge zur Robinie“ (etwa 200 kg Honig je Hektar,
    - Frage: Warum ist ein Robinienpfahl im Garten eine gute Wahl?
    - ✔ Er hält lange, auch ohne Holzschutzmittel. · ✘ Er fault schon nach einem einzigen Winter weg. · ✘ Er wächst wieder an und blüht.
 3. Alte Meinung: **„Ein Baum mehr ist immer gut für die Natur.“** Prüfen: Auf **Trockenrasen**, Sandflächen und Felsen stimmt das nicht. Dort verdrängt die Robinie **seltene Pflanzen und Insekten**. Man pflanzt sie dort nicht und lässt Fachleute bestehende Bäume entfernen.
-   - Frage: Ist die Robinie auf einem Trockenrasen gut für die Natur?
-   - ✔ Nein, sie verdrängt dort seltene Pflanzen und Insekten. · ✘ Ja, jeder Baum ist dort ein Gewinn. · ✘ Ja, sie macht den Trockenrasen noch trockener.
+   - Frage: Wer soll Robinien auf einem Trockenrasen entfernen?
+   - ✔ Fachleute · ✘ jeder Spaziergänger · ✘ die Schafe, indem man sie dort ein paar Tage lang weiden lässt
 
 Quellen: Wikipedia „Robinie“ (Sandgebiete, Trümmerberge, Rebpfähle, Jean Robin 1601); LWF Wissen 84 „Die Robinie als invasive Problemart im Naturschutz“; waldwissen.net „Management der invasiven Robinie“.
 

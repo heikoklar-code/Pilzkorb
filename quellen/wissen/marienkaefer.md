@@ -32,8 +32,8 @@ Quellen: Umweltbundesamt „Marienkäfer“ (Überwinterung in Gruppen in Laub, 
    - Frage: Auf deinen Rosen krabbeln längliche, graue Tiere mit orangen Flecken zwischen den Blattläusen. Was ist das?
    - ✔ Marienkäfer-Larven, die Blattläuse fressen · ✘ Schädlinge, die die Rosen fressen · ✘ junge Wespen
 2. Der eingewanderte **Asiatische Marienkäfer** sieht sehr verschieden aus: orange ohne Punkte, rot mit bis zu **19 Punkten** oder schwarz mit roten Flecken. Sicherstes Zeichen: ein **heller Halsschild** mit einem schwarzen **„M“ oder „W“**.
-   - Frage: Woran erkennst du den Asiatischen Marienkäfer am sichersten?
-   - ✔ am hellen Halsschild mit schwarzem M oder W · ✘ an genau sieben Punkten · ✘ daran, dass er blau ist
+   - Frage: Wie viele Punkte kann ein roter Asiatischer Marienkäfer haben?
+   - ✔ bis zu 19 · ✘ immer genau 7 · ✘ höchstens zwei, und zwar je einen auf jeder Seite
 3. Nicht alle Marienkäfer fressen Läuse. Der **Vierundzwanzigpunkt** oder Luzerne-Marienkäfer frisst **Pflanzen** und kann vereinzelt Schäden machen. Die meisten heimischen Arten sind aber Nützlinge.
    - Frage: Sind alle Marienkäfer Blattlausfresser?
    - ✔ Nein, wenige Arten fressen Pflanzen. · ✘ Ja, ausnahmslos alle. · ✘ Nein, alle fressen ausschließlich morsches Holz.
@@ -71,8 +71,8 @@ Quellen: Umweltbundesamt „Blattläuse: Unbeliebte Gartenbesucher“ (Wasserstr
    - Frage: Zeigen die Punkte das Alter eines Marienkäfers?
    - ✔ Nein, sie zeigen die Art. · ✘ Ja, ein Punkt pro Jahr. · ✘ Ja, ein Punkt pro Monat.
 2. Der Name kommt von der **Gottesmutter Maria**, und Marienkäfer gelten als **Glücksbringer**. Der nützliche Kern des alten Glaubens: Wer ihn schont, schont einen der **besten Blattlausjäger** im Garten.
-   - Frage: Warum lohnt es sich, Marienkäfer zu schonen?
-   - ✔ Sie halten Blattläuse in Schach. · ✘ Weil sie Gold bringen. · ✘ Weil sie im Winter Schnee fressen.
+   - Frage: Woher hat der Marienkäfer seinen Namen?
+   - ✔ von der Gottesmutter Maria · ✘ von seinem Entdecker · ✘ von einem alten Wort für die roten Flügel im Monat März
 3. Viele lassen Marienkäfer im Herbst **in der warmen Wohnung**, weil sie es gut mit ihnen meinen. Dort finden sie aber **kein Futter** und sterben bald. Besser mit Glas und Papier **nach draußen** ins Laub bringen, **nicht** mit dem Staubsauger.
    - Frage: Ein Marienkäfer sitzt im Herbst am Fenster in der Wohnung. Was hilft ihm?
    - ✔ ihn vorsichtig nach draußen ins Laub bringen · ✘ ihn drinnen an der warmen Heizung lassen · ✘ ihn mit dem Staubsauger einsaugen

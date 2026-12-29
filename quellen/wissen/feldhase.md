@@ -84,8 +84,8 @@ Quellen: Deutsche Wildtier Stiftung, Pressemitteilung 30.03.2026 (Kräuter, Sinn
    - Frage: Wie zählen Fachleute die Hasen?
    - ✔ nachts mit Scheinwerfer auf festen Strecken · ✘ mittags zu Fuß in dichtem Wald · ✘ nur in Vollmondnächten, mit dem Fernglas von einem Hochsitz aus
 2. Seit **2023** bedroht auch die **Myxomatose**, eine bisher vor allem vom Kaninchen bekannte Viruskrankheit, die Feldhasen. Sie endet meist **tödlich**. Fällt dir ein krankes oder totes Tier auf, **nicht anfassen** und dem **Jäger oder Veterinäramt** melden.
-   - Frage: Was tust du bei auffällig kranken oder toten Hasen?
-   - ✔ nicht anfassen und Jäger oder Veterinäramt melden · ✘ sie mit nach Hause nehmen und pflegen · ✘ sie im Garten vergraben
+   - Frage: Welche Krankheit bedroht seit 2023 auch die Feldhasen?
+   - ✔ die Myxomatose · ✘ die Salamanderpest · ✘ die Verticillium-Welke, die aus dem Boden kommt
 3. Die **Bundesjagdzeit** ist **1. Oktober bis 15. Januar**. ⚠ Länder können abweichen. Beim Autofahren gilt: springt ein Hase auf die Straße, **Lenkrad festhalten und bremsen**, nicht ausweichen.
    - Frage: Ein Hase springt vor dein Auto. Was tust du?
    - ✔ Lenkrad festhalten und bremsen, nicht ausweichen · ✘ scharf in den Graben lenken · ✘ die Augen schließen und Gas geben

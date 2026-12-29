@@ -32,8 +32,8 @@ Quellen: Wikipedia „Gift-Häubling“ (August bis Oktober, büschelig; Nadel- 
    - Frage: Welche Farbe hat das Sporenpulver des Gift-Häublings?
    - ✔ rostbraun · ✘ weiß · ✘ blau
 2. Es gibt weitere kleine Pilze, die ihm ähneln, etwa der **Hallimasch** oder der **Gartenhäubling** (**Conocybe filaris**). Der Gartenhäubling ist **ebenfalls giftig**. Wer solche kleinen braunen Pilze nicht sicher kennt, lässt sie stehen.
-   - Frage: Was tust du bei kleinen braunen Pilzen, die dem Gift-Häubling ähneln könnten?
-   - ✔ stehen lassen · ✘ probieren · ✘ kurz kochen und abwarten
+   - Frage: Welcher ähnliche kleine Pilz ist ebenfalls giftig?
+   - ✔ der Gartenhäubling · ✘ der Samtfußrübling · ✘ der junge, feste Steinpilz aus dem Fichtenwald
 3. Der seltene **Frühlings-Stockschwamm** (**Kuehneromyces vernalis**) sieht ihm noch ähnlicher. Sicher trennt ihn nur das **Mikroskop**: Seine Sporen sind **glatt mit Keimporus**, die des Gift-Häublings **warzig und runzelig**.
    - Frage: Was trennt ihn sicher vom Frühlings-Stockschwamm?
    - ✔ das Mikroskop: warzige gegen glatte Sporen · ✘ nur der Geruch · ✘ nur die Hutfarbe
@@ -81,8 +81,8 @@ Quellen: Wikipedia (engl.) „Galerina marginata“ (Vergiftungsberichte seit 19
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bei **Pilzvergiftungen mit Todesfolge** stecken in Deutschland meist **Knollenblätterpilze**. Der Gift-Häubling gehört zu denselben Gefahren und wird wegen seines unscheinbaren Aussehens leicht übersehen.
-   - Frage: Warum wird der Gift-Häubling leicht übersehen?
-   - ✔ Er sieht aus wie viele unscheinbare braune Pilze. · ✘ Er leuchtet im Dunkeln. · ✘ Er wächst nur unter der Erde.
+   - Frage: Welche Pilze stecken meist hinter tödlichen Pilzvergiftungen in Deutschland?
+   - ✔ Knollenblätterpilze · ✘ Pfifferlinge · ✘ alte, weiche und madige Steinpilze aus dem Spätherbst
 2. Unter dem Mikroskop sind die Sporen **warzig und runzelig**, etwa **8 bis 10 mal 5 bis 6** tausendstel Millimeter groß. An den Lamellen sitzen zahlreiche **Randzellen** (Cheilozystiden). Solche Merkmale nutzen Fachleute, wenn das Aussehen nicht reicht.
    - Frage: Wozu nutzen Fachleute Sporen und Zellen unter dem Mikroskop?
    - ✔ zur sicheren Trennung ähnlicher Häublinge · ✘ zur Bestimmung des Alters · ✘ um abzuschätzen, wie viel Gift ein Pilz genau enthält

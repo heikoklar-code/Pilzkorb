@@ -45,8 +45,8 @@ Quellen: BUND Naturschutz, Bestimmungsschlüssel Schlangen; Bundesamt für Natur
    - Frage: Wie oft bekommt ein Kreuzotter-Weibchen bei uns meist Junge?
    - ✔ nur etwa jedes zweite Jahr · ✘ jeden Monat einmal den ganzen Sommer lang · ✘ dreimal im Sommer
 2. Sie ist ein **Lauerjäger**: beißen, loslassen, warten und der geschwächten Beute **hinterherzüngeln**, vor allem Mäuse, Frösche und Eidechsen. Beim **Verteidigungsbiss** gibt sie oft nur **wenig oder gar kein Gift** ab. Trotzdem muss jeder Biss zum Arzt, denn man sieht es nicht sofort.
-   - Frage: Ein Biss tut kaum weh. Heißt das, es ist kein Gift in der Wunde?
-   - ✔ Nicht sicher, darum muss jeder Biss ärztlich abgeklärt werden. · ✘ Ja, dann ist nie Gift in der Wunde. · ✘ Ja, wenn die Schlange klein war.
+   - Frage: Wie jagt die Kreuzotter?
+   - ✔ Sie lauert, beißt, lässt los und folgt der Beute. · ✘ Sie jagt im Rudel. · ✘ Sie verfolgt ihre Beute in schnellem Lauf über weite Strecken, bis diese ermüdet ist.
 3. Sie ist **stark gefährdet** und wandert zwischen Winterquartier und Sommerplatz oft bis zu **einem Kilometer**. Entwässerte Moore, zuwachsende Lichtungen und **Straßen** dazwischen nehmen ihr den Lebensraum.
    - Frage: Warum schaden Straßen der Kreuzotter besonders?
    - ✔ weil sie zwischen Winterquartier und Sommerplatz wandern muss · ✘ weil sie auf Asphalt Nester baut · ✘ weil sie Autos für Beute hält

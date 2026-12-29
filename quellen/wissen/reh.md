@@ -58,8 +58,8 @@ Quellen: Wikipedia „Reh“; NABU „Das Reh im Porträt“; Schutzgemeinschaft
    - Frage: Was fragst du beim Kauf von Rehfleisch, wenn Kinder mitessen?
    - ✔ ob bleifrei geschossen wurde · ✘ ob das Reh männlich war · ✘ ob es bei Vollmond erlegt wurde
 2. Ein **einsames Kitz** ist meist **nicht verlassen**: Die Mutter legt es ab und kommt nur zum Säugen. **Nicht anfassen**, Hund an die Leine, weggehen. Nur wenn es verletzt oder krank ist, rufst du **Jäger oder Polizei**.
-   - Frage: Du findest ein Kitz allein im Gras. Was tust du?
-   - ✔ nicht anfassen und leise weggehen · ✘ mitnehmen und mit Kuhmilch füttern · ✘ streicheln, damit es nicht friert
+   - Frage: Wann rufst du bei einem Rehkitz den Jäger oder die Polizei?
+   - ✔ wenn es verletzt oder krank ist · ✘ immer, wenn es allein liegt · ✘ jedes Mal, wenn es im hohen Gras liegt und dich ansieht
 3. **Kitzrettung mit Drohne** gelingt am besten **zwischen 4 und 8 Uhr**, wenn das Kitz viel wärmer ist als die Wiese. Helfer tragen es mit **Handschuhen und Grasbüscheln** in eine luftige Kiste am Rand und lassen es **gleich nach dem Mähen** wieder frei. Weglaufen würde es in den ersten zwei Wochen nicht, es **drückt sich** ins Gras.
    - Frage: Warum sucht man Kitze mit der Wärmebild-Drohne früh am Morgen?
    - ✔ Dann hebt sich die Körperwärme am deutlichsten von der Wiese ab. · ✘ Dann rufen die Kitze am lautesten. · ✘ Dann stehen sie aufrecht und winken.

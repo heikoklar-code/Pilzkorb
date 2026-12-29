@@ -58,8 +58,8 @@ Quellen: ANL Bayern „Tiere im Gewässer“ (Luftrinnen, Lauerjagd); Robin Wood
    - Frage: Was bewirken Rückenschwimmer in einem Teich?
    - ✔ Es schlüpfen weniger Stechmücken. · ✘ Es schlüpfen viel mehr Stechmücken. · ✘ Die Mücken legen dort Honig ab.
 2. Du musst ihn **nicht einsetzen**: Er ist ein guter **Flieger** und findet neue Teiche selbst, vor allem im Spätsommer und Herbst. Lege den Teich an und **warte ab**.
-   - Frage: Wie kommt er in deinen neuen Gartenteich?
-   - ✔ Er fliegt von selbst hin. · ✘ Man muss ihn im Laden kaufen. · ✘ Er wächst aus dem Teichschlamm.
+   - Frage: Wann findet er besonders oft neue Teiche?
+   - ✔ im Spätsommer und Herbst · ✘ mitten im Winter · ✘ nur in den ersten warmen Tagen des zeitigen Frühjahrs
 3. Nach einem **Stich** die Stelle **kühlen** und beobachten. Bei **Atemnot**, Schwindel oder Schwellung im Gesicht sofort die **112** rufen.
    - Frage: Was tust du bei Atemnot nach einem Stich?
    - ✔ sofort die 112 rufen · ✘ die Stelle aufschneiden · ✘ bis morgen abwarten

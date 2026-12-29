@@ -32,8 +32,8 @@ Quellen: 123pilzsuche.de „Samtfußrübling“; fungiversum.de „Flammulina ve
    - Frage: Was hat der Gift-Häubling, der Samtfußrübling aber nicht?
    - ✔ einen Ring und rostbraunen Sporenstaub · ✘ keinen Hut · ✘ Röhren wie ein Steinpilz
 2. Beim Gift-Häubling ist der Stiel **weißlich gefasert**, beim Samtfußrübling unten dunkel und samtig.
-   - Frage: Wie ist der Stiel des Samtfußrüblings unten?
-   - ✔ dunkel und samtig · ✘ weiß und glatt · ✘ voller Netz
+   - Frage: Wie sieht der Stiel beim Gift-Häubling aus?
+   - ✔ weißlich gefasert · ✘ unten dunkel und samtig · ✘ leuchtend rot mit einem dichten, groben Netz
 3. Wachsen zwei Arten auf demselben Stumpf, **prüft man jeden einzelnen Pilz**.
    - Frage: Was tust du bei Pilzen auf einem Stumpf?
    - ✔ jeden einzeln prüfen · ✘ alle zusammen abschneiden · ✘ die kleinsten ungeprüft mitnehmen
@@ -74,8 +74,8 @@ Quellen: BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden�
    - Frage: Kann der Gift-Häubling auf Laubholz wachsen?
    - ✔ Ja, das kommt vor. · ✘ Nein, niemals. · ✘ Nur auf Möbelholz.
 3. Die sicherste eigene Probe ist der **Sporenabdruck**: Hut über Nacht auf Papier legen. Beim Samtfußrübling ist das Pulver **weiß**, beim Gift-Häubling **rostbraun**. Das **ersetzt keine Pilzberatung**, deckt aber Irrtümer auf.
-   - Frage: Welche Farbe darf der Sporenabdruck des Samtfußrüblings haben?
-   - ✔ weiß · ✘ rostbraun · ✘ violettschwarz
+   - Frage: Wie machst du selbst einen Sporenabdruck?
+   - ✔ den Hut über Nacht auf Papier legen · ✘ den Stiel in ein Glas Wasser stellen · ✘ den ganzen Pilz eine Woche lang in Essig einlegen
 
 Quellen: Wikipedia (engl.) „Galerina marginata“; Missouri Department of Conservation „Velvet Foot“; Tox Info Suisse, Merkblatt „Amanita“ (2024)
 

@@ -74,8 +74,8 @@ Quellen: Stadt Wien, Marktamt; Giftinformationszentren der Länder; BfR „Pilze
    - Frage: Hilft Milch bei einer Raukopf-Vergiftung?
    - ✔ Nein, nur ärztliche Hilfe hilft. · ✘ Ja, Milch schützt die Nieren. · ✘ Ja, wenn man reichlich davon mit etwas Salzwasser trinkt.
 3. Man glaubt oft, **getrocknete Pilze** seien entgiftet. Das stimmt nicht: Das Raukopf-Gift bleibt auch im getrockneten Pilz. Getrocknete Pilzmischungen unbekannter Herkunft sind darum riskant.
-   - Frage: Ist ein getrockneter Raukopf ungefährlich?
-   - ✔ Nein, das Gift bleibt beim Trocknen erhalten. · ✘ Ja, Trocknen zerstört das Gift. · ✘ Ja, wenn er ein Jahr gelagert wurde.
+   - Frage: Was ist wegen des Raukopf-Gifts riskant?
+   - ✔ getrocknete Pilzmischungen unbekannter Herkunft · ✘ frische Kräuter vom Markt · ✘ selbst gezogene Champignons aus dem eigenen Keller, gut durchgebraten
 
 Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; DocCheck Flexikon „Orellanus-Syndrom“ (hitzestabil, späte Beschwerden).
 

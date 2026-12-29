@@ -48,8 +48,8 @@ Quellen: NABU „Der Regenwurm“ (Kompostwurm 4 bis 14 cm, rot mit gelblichen R
    - Frage: Wie helfen die Gänge des Tauwurms dem Boden?
    - ✔ Regen versickert besser, und Wurzeln wachsen tiefer. · ✘ Der Boden trocknet schneller aus. · ✘ Gar nicht, die Gänge schaden den Wurzeln.
 3. Jeder Regenwurm ist **Männchen und Weibchen zugleich**, braucht aber trotzdem einen Partner. Geschlechtsreife Würmer haben einen verdickten **Gürtel**. Daraus entsteht ein **zitronenförmiger Kokon**, etwa so groß wie ein Weizenkorn, in dem die Jungen heranwachsen.
-   - Frage: Woran erkennst du einen geschlechtsreifen Regenwurm?
-   - ✔ an der verdickten Stelle, dem Gürtel · ✘ an kleinen Augen am Kopf · ✘ an einer Zange am Hinterende
+   - Frage: Was entsteht aus dem Gürtel des Regenwurms?
+   - ✔ ein Kokon mit den Jungen · ✘ ein zweiter Kopf · ✘ eine harte Schale, in der der ganze Wurm den Winter verbringt
 
 Quellen: LfL Bayern, Merkblatt „Regenwürmer in bayerischen Ackerböden“ (drei Lebensformen, Röhren des Tauwurms, Versickerung); NABU „Der Regenwurm“ (Zwitter, Gürtel, Kokon); Kanton Solothurn „Regenwürmer“
 

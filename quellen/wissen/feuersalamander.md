@@ -55,8 +55,8 @@ Quellen: Wikipedia „Feuersalamander“; AGES Österreich „Chytridiomykose: I
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Im Salamanderwald gilt: **auf den Wegen bleiben**, nicht in Quellbäche und Tümpel steigen, den **Hund an der Leine** und aus dem Wasser halten. Kranke oder tote Tiere **nicht anfassen**, sondern mit **Foto und Fundort** der Naturschutzbehörde oder dem Artenschutzprojekt melden.
-   - Frage: Du siehst im Bach einen Salamander mit Geschwüren. Was tust du?
-   - ✔ nicht anfassen, fotografieren und mit Fundort melden · ✘ herausholen und im nächsten Teich aussetzen · ✘ mit nach Hause nehmen und gesund pflegen
+   - Frage: Wie verhältst du dich in einem Wald mit Feuersalamandern?
+   - ✔ auf den Wegen bleiben und nicht in Quellbäche steigen · ✘ durch die Tümpel waten · ✘ jeden Salamander zum Ansehen aufheben und in den nächsten größeren Teich tragen
 2. An Stiefeln wandert der Pilz mit. Zuerst den **Schlamm abbürsten**, dann desinfizieren, zum Beispiel mit **70-prozentigem Alkohol** (mehrere Minuten), und **gut trocknen**. Fachleute nehmen **Virkon S** oder mindestens **60 °C** für 5 Minuten, und niemals direkt am Gewässer.
    - Frage: Wie machst du Gummistiefel nach einem Gang an Salamanderbächen keimfrei?
    - ✔ Schlamm abbürsten, dann mit 70-prozentigem Alkohol desinfizieren · ✘ kurz im nächsten Bach abspülen · ✘ nass in den Kofferraum stellen

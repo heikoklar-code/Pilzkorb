@@ -243,3 +243,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Obere Leiste am Computer in einer Zeile; Korb, Pilze hier und Ton-Knopf raus (Ton in den Einstellungen), ⚙ nur als Zeichen, Besucher zweizeilig. Nach R71, noch in keinem Paket; beim Paket Anleitung anpassen (Leiste).
 - 29.12.: Kräuterapotheke heißt jetzt Offizin; beim ersten Betreten ein Erklärfenster (OFFIZIN_BILD noch leer, echtes Mittelalter-Bild fehlt). Nach R71, noch in keinem Paket.
 - 29.12.: Serie429 (Offizin-Bild, img/raeume/offizin_alt.webp) eingebaut; nach R71, noch in keinem Paket.
+- 29.12.: 28 doppelte Quizfragen ersetzt (quellen/werkstatt/quizdoppelt/); offene Fälle stehen dort. Noch in keinem Paket.

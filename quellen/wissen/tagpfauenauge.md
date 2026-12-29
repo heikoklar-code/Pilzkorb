@@ -71,8 +71,8 @@ Quellen: NABU „Hausgäste auf Zeit“; Wikipedia „Tagpfauenauge“ (feuchte 
    - Frage: Muss man die schwarzen Raupen vom Gemüsebeet fernhalten?
    - ✔ Nein, sie fressen Brennnessel. · ✘ Ja, sie fressen jeden Kohl kahl. · ✘ Ja, sie fressen vor allem Salat.
 2. „Schmetterlinge leben nur **einen Sommer**.“ Beim Tagpfauenauge falsch: Es kann **bis zu 11 Monate** alt werden. Wer es im März sieht, sieht einen Überwinterer.
-   - Frage: Woher kommt ein Tagpfauenauge im März?
-   - ✔ Es hat als Falter überwintert. · ✘ Es ist gerade aus dem Ei geschlüpft. · ✘ Es ist aus Afrika angereist.
+   - Frage: Wie alt kann ein Tagpfauenauge werden?
+   - ✔ bis zu 11 Monate · ✘ nur wenige Tage · ✘ ganz genau drei Wochen, egal wann es geschlüpft ist
 3. Die **Augen** sind kein bloßer Schmuck. Im Versuch mit Hühnern trauten sich die Vögel nach einem Falter **mit** sichtbaren Augen erst nach rund **dreieinhalb Minuten** wieder heran, ohne Augen schon nach Sekunden.
    - Frage: Was bewirken die Augenflecken bei Vögeln?
    - ✔ Sie halten die Vögel deutlich länger fern. · ✘ Sie locken die Vögel erst recht an. · ✘ Sie machen keinen messbaren Unterschied.

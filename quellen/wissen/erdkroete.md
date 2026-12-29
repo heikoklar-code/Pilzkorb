@@ -61,8 +61,8 @@ Quellen: Wikipedia „Erdkröte“ (Laichtreue, Nahrung, Geschlechtsreife); Deut
    - Frage: Was stimmt für einen neuen Ersatzteich für Kröten?
    - ✔ er braucht einige Jahre, bis er gut funktioniert · ✘ er ist schon am ersten Tag voller Kröten · ✘ er muss ganz im Schatten und mit Folie sein
 3. Im Garten helfen **Holz- und Reisighaufen, Laub und Steine** als Tagesversteck. Auch **Hunde** vom Teich fernhalten: Krötengift wirkt ähnlich wie ein **Herzgift**. Beißt ein Hund hinein, Maul ausspülen und **zum Tierarzt**.
-   - Frage: Dein Hund hat in eine Kröte gebissen. Was tust du?
-   - ✔ Maul mit Wasser ausspülen und zum Tierarzt fahren · ✘ nichts, Krötenschleim ist völlig harmlos · ✘ ihm Milch geben und bis morgen warten
+   - Frage: Was gibt der Erdkröte im Garten ein Versteck für den Tag?
+   - ✔ Holz- und Reisighaufen, Laub und Steine · ✘ ein kurz gemähter Rasen · ✘ eine glatt gepflasterte Fläche ohne jede Ritze in der Sonne
 
 Quellen: NABU „Aktion Krötenwanderung“; NABU „Ersatz-Laichgewässer“; Wikipedia „Erdkröte“ (Bufadienolide, Wirkung wie Digitalis); ADAC „Vergiftung beim Hund“.
 

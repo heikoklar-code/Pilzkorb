@@ -45,8 +45,8 @@ Quellen: Utopia „Scheinerdbeeren“; Österreichische Bundesforste, Merkblatt 
    - Frage: Wie überstehen die Samen der Scheinerdbeere Frost?
    - ✔ sehr gut, die meisten keimen trotzdem · ✘ gar nicht, Frost tötet alle Samen · ✘ nur, wenn sie im warmen Haus liegen
 2. Ihre Samen keimen **langsamer** als die der Walderdbeere: Sie beginnen erst nach etwa **21 Tagen** (Walderdbeere nach 8). Vermutlich bremst das ihre Ausbreitung in neue Gebiete. Am Ort selbst erobert sie mit **Ausläufern**.
-   - Frage: Womit erobert die Scheinerdbeere vor allem ihren Standort?
-   - ✔ mit langen Ausläufern · ✘ mit Samen, die der Wind weit trägt · ✘ gar nicht, sie bleibt immer allein
+   - Frage: Was bremst vermutlich ihre Ausbreitung in neue Gebiete?
+   - ✔ Ihre Samen keimen langsam. · ✘ Sie bildet keine Samen. · ✘ Ihre Ausläufer erfrieren jedes Jahr schon beim ersten leichten Frost.
 3. In Deutschland gilt sie als **potenziell invasiv**, also als mögliche Verdrängerin, und steht auf einer **Beobachtungsliste**. Kippt man Gartenabfälle in den Wald, verbreitet man sie. Das ist **verboten**.
    - Frage: Wohin gehören ausgerissene Scheinerdbeeren?
    - ✔ in die Biotonne oder zum Grüngutplatz · ✘ an den Waldrand zum Verrotten · ✘ in den nächsten Bach
@@ -84,8 +84,8 @@ Quellen: Utopia „Scheinerdbeeren“; familie.de „Diese Beeren sehen aus wie 
    - Frage: Welches Merkmal unter Blüte und Frucht verrät die Scheinerdbeere?
    - ✔ große, gezähnte Außenkelchblätter · ✘ ein schwarzer Stern aus Haaren · ✘ ein dicker Stachelkranz
 2. Sie kam **Mitte des 19. Jahrhunderts** als Zierpflanze nach Mitteleuropa und ist in Österreich seit **1918** verwildert. Ein Gartenflüchtling kann also **Jahrzehnte** unauffällig bleiben, bevor er sich breitmacht.
-   - Frage: Wie kam die Scheinerdbeere nach Mitteleuropa?
-   - ✔ als Zierpflanze für Gärten · ✘ mit Zugvögeln über das Meer · ✘ als Ackerpflanze für die Bäcker
+   - Frage: Was zeigt die Geschichte der Scheinerdbeere in Österreich?
+   - ✔ Ein Gartenflüchtling kann lange unauffällig bleiben. · ✘ Sie ist wieder verschwunden. · ✘ Eine Pflanze aus dem Garten kann sich draußen niemals auf Dauer halten.
 3. Wer Ableger **verschenkt**, verbreitet sie weiter. Besser gibst du eine heimische Pflanze mit und erklärst die Unterschiede: **Blütenfarbe, Fruchtstellung und Außenkelch**. Mehrere Merkmale sind sicherer als eins.
    - Frage: Ein Nachbar möchte Ableger. Was ist klug?
    - ✔ lieber eine heimische Pflanze wie die Walderdbeere geben · ✘ möglichst viele Ableger schenken · ✘ sie heimlich im Wald auspflanzen

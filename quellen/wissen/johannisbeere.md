@@ -68,8 +68,8 @@ Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Infoschrift „Sch
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der Name kommt vom **Johannistag am 24. Juni**. Die Regel „An Johanni sind die Johannisbeeren reif“ gilt aber nur für **frühe, meist rote Sorten**. Schwarze reifen meist erst **im Juli und August**.
-   - Frage: Stimmt „An Johanni sind Johannisbeeren reif“ für die schwarzen?
-   - ✔ Nein, sie reifen meist erst im Juli und August · ✘ Ja, genau am 24. Juni sind alle reif · ✘ Nein, sie reifen erst nach dem ersten Frost
+   - Frage: Woher haben die Johannisbeeren ihren Namen?
+   - ✔ vom Johannistag am 24. Juni · ✘ von einem Gärtner namens Hans · ✘ von einem alten Wort für die schwarze Farbe ihrer Schale
 2. Die würzigen **jungen Blätter** nahm man früher frisch zum **Würzen von Suppen**. Sie tragen denselben kräftigen Duft wie der Strauch.
    - Frage: Wofür nutzt man frische Blätter der Schwarzen Johannisbeere in der Küche?
    - ✔ zum Würzen, zum Beispiel von Suppen · ✘ als Ersatz für Mehl beim Backen · ✘ als große Salatschüssel statt Kopfsalat

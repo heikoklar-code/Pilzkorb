@@ -55,8 +55,8 @@ Quellen: leinetal24 „Eine kleine Verwechslung kann die komplette Steinpilzernt
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Bei **älteren** Gallenröhrlingen werden die Poren **auf Druck kräftiger rosa**. **Junge** tun das noch nicht. Bei ihnen zählt das grobe, dunkle **Netz am Stiel**.
-   - Frage: Worauf schaust du bei einem ganz jungen, verdächtigen Röhrling?
-   - ✔ auf das grobe, dunkle Netz am Stiel · ✘ auf rosa Druckstellen an den Poren · ✘ auf Maden und Schneckenfraß im Hut
+   - Frage: Was passiert, wenn du bei einem älteren Gallenröhrling auf die Poren drückst?
+   - ✔ Sie werden kräftiger rosa. · ✘ Sie werden tiefblau. · ✘ Sie werden sofort schneeweiß und fangen an, stark zu schäumen.
 2. Auch die **Hitze** verrät ihn: Sein Fleisch wird beim Erhitzen **leicht rosa**, das des Steinpilzes **bleibt weiß**.
    - Frage: Was fällt beim Braten an einem Gallenröhrling auf?
    - ✔ Sein Fleisch wird leicht rosa. · ✘ Sein Fleisch wird tiefschwarz. · ✘ Sein Fleisch wird leuchtend gelb.

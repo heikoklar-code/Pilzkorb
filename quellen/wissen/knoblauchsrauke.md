@@ -42,8 +42,8 @@ Quellen: quellen/wissen/gundermann.md (kriechend, vierkantig, blau-violette Lipp
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Sie lebt **zwei Jahre**: Im ersten Jahr nur **nierenförmige Blätter** am Boden, im zweiten schießt der **Blütenstängel** hoch, dann stirbt sie ab. Wer alle Pflanzen eines Jahrgangs erntet, nimmt ihr den Nachwuchs.
-   - Frage: Wie sieht die Knoblauchsrauke im ersten Jahr aus?
-   - ✔ nur Blätter am Boden, keine Blüten · ✘ hoher Stängel mit weißen Blüten · ✘ kahler Holzstamm mit Knospen
+   - Frage: Was passiert mit der Knoblauchsrauke nach ihrem zweiten Jahr?
+   - ✔ Die Pflanze stirbt ab. · ✘ Sie wird zum Strauch. · ✘ Sie treibt viele Jahre lang aus derselben Wurzel neu aus.
 2. Der Knoblauchduft kommt von einem **Senföl**, das erst entsteht, wenn die Zellen verletzt werden. Beim **Kochen verfliegt** der Geschmack. Darum gibt man die Blätter **roh** oder erst am Schluss dazu.
    - Frage: Wann gibt man Knoblauchsrauke ins warme Essen?
    - ✔ erst ganz am Schluss · ✘ gleich zu Beginn · ✘ nach dem Trocknen, lange gekocht
@@ -71,8 +71,8 @@ Quellen: LfL Bayern, Kotzi „Knoblauchsrauke“ (Blätter, Blüten und Samen al
    - Frage: Warum war sie früher bei armen Leuten beliebt?
    - ✔ Sie war ein kostenloses Gewürz vor der Tür. · ✘ Sie ersetzte das teure Mehl. · ✘ Sie brannte lange im Ofen.
 2. Ihre kleinen **schwarzen Samen** dienten als billiger **Pfefferersatz** und für **Senf**. Man sammelt die Schoten, wenn sie reif werden, und lässt genug für die nächste Generation stehen.
-   - Frage: Was machte man aus den Samen der Knoblauchsrauke?
-   - ✔ Pfefferersatz und Senf · ✘ Lampenöl und Seife · ✘ Mehl für helles Brot
+   - Frage: Wie sammelst du die Samen der Knoblauchsrauke richtig?
+   - ✔ reife Schoten nehmen und genug stehen lassen · ✘ die ganze Pflanze ausreißen · ✘ alle grünen Schoten schon im Frühling bis auf die letzte abpflücken
 3. Wofür man sie früher als Heilkraut nutzte, erfährst du in der **Heilkunde**. Die alte Sammlerregel für die Küche lautet: höchstens etwa **ein Drittel** der Blätter einer Pflanze nehmen.
    - Frage: Wie viel nimmt man nach der alten Sammlerregel?
    - ✔ höchstens etwa ein Drittel · ✘ die ganze Pflanze · ✘ alle Blätter, aber keine Blüten

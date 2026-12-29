@@ -55,8 +55,8 @@ Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (meist weibliche und zwitt
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Die Samen enthalten **Herzgifte** und das Gift **Evonin**. Die Anzeichen kommen oft erst nach **12 bis 18 Stunden**: Erbrechen, Koliken, Durchfall, Fieber, Schock und **Herzrhythmusstörungen**. Darum ruft man **sofort** den Giftnotruf an, auch wenn es noch gut geht.
-   - Frage: Jemand hat Samen gegessen und fühlt sich noch gut. Was tust du?
-   - ✔ sofort den Giftnotruf anrufen · ✘ abwarten, bis ein Tag vorbei ist · ✘ ihn schlafen legen und morgen nachfragen
+   - Frage: Welche Beschwerden können die Samen des Pfaffenhütchens auslösen?
+   - ✔ Koliken, Durchfall und Herzrhythmusstörungen · ✘ nur ein leichtes Jucken · ✘ einen Sonnenbrand auf der Haut, sobald man ins Freie geht
 2. Bei Verdacht: Reste aus dem Mund holen, **kein Erbrechen** auslösen, **keine Milch**, kein Salzwasser, höchstens ein Glas Wasser oder Tee. Bei Bewusstlosigkeit, Atemnot oder Kreislaufproblemen die **112**. **Aktivkohle** geben Ärzte.
    - Frage: Was ist bei Verdacht auf eine Vergiftung richtig?
    - ✔ Reste aus dem Mund holen und Hilfe rufen · ✘ Salzwasser geben, damit er erbricht · ✘ ein großes Glas Milch geben und warten

@@ -35,8 +35,8 @@ Quellen: LWF Wissen 62 „Bergahorn: Mischwald-Baumart“ (kühl-feuchte Berggeb
    - Frage: Wie stehen die Flügel beim Feldahorn?
    - ✔ fast waagerecht zueinander · ✘ eng nebeneinander wie eine Pinzette · ✘ es gibt keine Flügel
 3. Die Unterscheidung ist für **Pferdehalter** wichtig: Gefährliches Hypoglycin A steckt im **Bergahorn** und im **Eschen-Ahorn**. Im **Spitzahorn** und **Feldahorn** fand man es dagegen nicht.
-   - Frage: Welcher Ahorn ist für Pferde gefährlich?
-   - ✔ der Bergahorn · ✘ der Feldahorn · ✘ der Spitzahorn
+   - Frage: Welcher andere Ahorn enthält das Pferdegift ebenfalls?
+   - ✔ der Eschen-Ahorn · ✘ der Feldahorn · ✘ der Spitzahorn mit den spitzen Blattlappen
    
 Quellen: Universität Göttingen „Bergahorn: Biologie“ und „Spitzahorn“ (Milchsaft fehlt beim Bergahorn, Winkel der Fruchtflügel); gartenjournal.net „Bergahorn und Spitzahorn unterscheiden“; Tierärztliche Hochschule Hannover „Atypische Weidemyopathie“; Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“ (Spitz- und Feldahorn ohne nachweisbares Hypoglycin A).
 

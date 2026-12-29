@@ -71,8 +71,8 @@ Quellen: DGHT „Der Teichmolch“ (2010); NABU „Der Teichmolch“; NABU Leipz
    - Frage: Darfst du Molche in deinen Gartenteich tragen?
    - ✔ nein, er ist geschützt und kommt oft selbst · ✘ ja, wenn du sie jeden Tag fütterst · ✘ ja, aber nur die jungen Larven
 2. „**Molche sind Wassertiere**“ stimmt nur halb. Den Winter verbringen die meisten **an Land**, ab Herbst in frostfreien Verstecken. Wer dann Laubhaufen wegräumt, trifft sie.
-   - Frage: Wo überwintern die meisten Teichmolche?
-   - ✔ an Land in frostfreien Verstecken · ✘ frei schwimmend unter dem Eis · ✘ in Nestern hoch in den Bäumen
+   - Frage: Warum räumst du Laubhaufen nicht gedankenlos weg?
+   - ✔ Darin können Molche überwintern. · ✘ Darin legen Molche ihre Eier. · ✘ Darin wächst das Futter für die Molchlarven im Teich.
 3. An Land sieht er **ganz anders** aus: ohne Kamm, stumpfbraun und samtig. Viele halten ihn dann für ein **anderes Tier** oder eine Eidechse. Eidechsen haben aber **Schuppen und Krallen**, Molche nicht.
    - Frage: Woran unterscheidest du Molch und Eidechse?
    - ✔ der Molch hat keine Schuppen und Krallen · ✘ der Molch hat Schuppen und lange Krallen · ✘ die Eidechse hat eine nackte, feuchte Haut
