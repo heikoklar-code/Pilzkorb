@@ -1,0 +1,180 @@
+[
+ {
+  "art": "steinpilz",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Steinpilze fruchten am meisten in Wäldern, die etwa **20 bis 40 Jahre** alt sind. Wo die Kronen dicht schließen und das Laub dick liegt, kommen weniger. Such deshalb an **lichten Stellen, Wegrändern und Waldsäumen**.",
+  "frage": "Wo lohnt sich die Steinpilzsuche besonders?",
+  "antworten": [
+   "an lichten Stellen in nicht zu alten Wäldern",
+   "im dunkelsten, dichtesten Bestand mit dicker Laubschicht",
+   "mitten auf einem frisch gepflügten Acker"
+  ],
+  "quellen": "Wikipedia „Gemeiner Steinpilz“ (Waldalter, Kronendach, Streu)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er wächst unter **Fichten, Buchen, Eichen und Kiefern**, denn er braucht lebende Bäume als Partner: Der Pilz bringt dem Baum Wasser und Mineralstoffe, der Baum gibt ihm **Zucker**. Darum lässt er sich nicht züchten. Wo auch Fliegenpilze stehen, ist er oft nicht weit."
+  }
+ },
+ {
+  "art": "pfifferling",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Nach einem **trockenen Sommer** ist das Pilzjahr nicht verloren: Das Geflecht übersteht lange Trockenheit im Boden. Im Dürresommer 2003 gab es kaum Pilze, **Ende Oktober** wurde es doch noch ein durchschnittliches Pilzjahr.",
+  "frage": "Der Sommer war sehr trocken. Was heißt das für die Pilze?",
+  "antworten": [
+   "Das Geflecht überdauert, nach Regen kann noch etwas kommen.",
+   "Das Geflecht ist nun abgestorben, dort wächst jahrelang nichts.",
+   "Man muss die Stellen mit der Gießkanne retten."
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (waldwissen.net) (Trockenheit, Pilzjahr 2003)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Pfifferlinge wachsen im **Moos unter Fichten, Kiefern, Buchen, Eichen und Tannen**, oft auf saurem, magerem Boden. Am häufigsten ist die **Fichte** ihr Partner, danach die Rotbuche: Der Baum liefert Zucker, das Pilzgeflecht Wasser und Nährstoffe. Wo der Wald verschwindet, verschwindet auch der Pfifferling."
+  }
+ },
+ {
+  "art": "pfifferling",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Eine bewährte Art, Pfifferlinge aufzuheben, ist das **Einlegen in Essig**: erst gut durchgaren (mindestens 15 Minuten), dann mit heißem Essigsud und Gewürzen ins saubere Glas, sodass alles **bedeckt** ist. Kühl und dunkel lagern.",
+  "frage": "Wie legst du Pfifferlinge richtig in Essig ein?",
+  "antworten": [
+   "gut durchgaren und ganz mit Essigsud bedecken",
+   "roh in ein Glas stopfen und nur etwas Essig darüber träufeln",
+   "einfach ungekocht in die Sonne stellen"
+  ],
+  "quellen": "Österreichisches Landwirtschaftsministerium, „Eierschwammerl und Herrenpilz“; gartenjournal.net „Pfifferlinge haltbar machen“; BfR (15 Minuten garen)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Pfifferlinge kann man **nicht züchten** wie Champignons, weil sie lebende Waldbäume als Partner brauchen. Die Pfifferlinge im Laden sind darum **wild gesammelt**, meist in Ost- und Südosteuropa. Wie selbst gesammelte können sie **Cadmium, Quecksilber oder Cäsium** enthalten: höchstens etwa **250 g Wildpilze pro Woche**, Kinder weniger."
+  }
+ },
+ {
+  "art": "pfifferling",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Zum **Trocknen** taugen Pfifferlinge weniger als Steinpilze, besser friert man sie ein oder legt sie ein. Wer sie doch trocknet, mahlt sie am besten zu **Pilzpulver** und würzt damit Suppen und Soßen.",
+  "frage": "Was machst du am besten mit getrockneten Pfifferlingen?",
+  "antworten": [
+   "zu Pulver mahlen und als Würze nehmen",
+   "in kaltem Wasser rühren und sofort roh als Salat essen",
+   "als Zunder zum Feuermachen verwenden"
+  ],
+  "quellen": "Österreichisches Landwirtschaftsministerium, „Eierschwammerl und Herrenpilz“; gartenjournal.net „Pfifferlinge trocknen“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Der **Falsche Pfifferling** hat **dünne, echte Lamellen**, die man leicht abstreifen kann. Er ist eher **orange**, innen durchgehend orangegelb und weich, und wächst oft auf morschem Holz. Fachbücher nennen ihn meist **essbar, aber fad**, manche bekommen davon Magenbeschwerden. Er bleibt stehen, denn mit Lamellen-Pilzen verwechselt man schnell auch Gefährlicheres."
+  }
+ },
+ {
+  "art": "pfifferling",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "**Gartenabfälle und Dünger haben im Wald nichts verloren.** Pilze, die mit Bäumen zusammenleben, reagieren sehr empfindlich auf **Stickstoff** im Boden: Bei Düngungsversuchen kamen weniger Fruchtkörper, und das Geflecht zog sich zurück.",
+  "frage": "Warum kippt man keine Gartenabfälle in den Pfifferlingswald?",
+  "antworten": [
+   "Zusätzlicher Stickstoff vertreibt die Baum-Partner-Pilze.",
+   "Die Pfifferlinge würden davon so riesig, dass sie umfallen.",
+   "Weil die Bäume dann keinen Schatten mehr werfen."
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (waldwissen.net) (Stickstoff)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Der Pfifferling ist **dottergelb** und oft trichterförmig. Unter dem Hut hat er **keine Lamellen**, sondern dicke, gegabelte **Leisten**, die wie Adern weit **am Stiel herablaufen** und fest mit dem Fleisch verwachsen sind. Bei uns gibt es etwa sieben Pfifferlingsarten, auch fast weiße oder violett geschuppte: **Alle haben Leisten** und sind essbar."
+  }
+ },
+ {
+  "art": "maronenroehrling",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Unter **mittelalten, nicht zu dicht und nicht zu licht stehenden Bäumen** wachsen die meisten Pilze, die mit Wurzeln zusammenleben. Wenn in deinem Fichtenwald nichts steht, versuche einen Bestand, in dem **etwas Licht** auf den Boden fällt.",
+  "frage": "In welchem Fichtenbestand suchst du zuerst?",
+  "antworten": [
+   "in einem, wo etwas Licht den Boden erreicht",
+   "in einer Schonung, die so dicht ist, dass man nicht durchkommt",
+   "auf einer ganz kahlen Fläche ohne Bäume"
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (waldwissen.net) (Baumdichte, eigene Untersuchungen)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 1,
+   "text": "Er wächst vor allem im **Nadelwald**, besonders unter **Fichten und Kiefern**, auch unter Buchen, oft auf saurem Boden. Er kann auch ein wenig von **totem Holz** leben, darum steht er manchmal in Gruppen auf **morschen Baumstümpfen**."
+  }
+ },
+ {
+  "art": "maronenroehrling",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Früher hieß es: **Pilzgerichte nie aufwärmen.** Damals fehlte der Kühlschrank. Heute geht es, wenn die Reste **schnell abgekühlt**, höchstens einen Tag gekühlt und dann auf mindestens **70 °C** erhitzt werden.",
+  "frage": "Was gilt heute für Reste vom Maronengericht?",
+  "antworten": [
+   "schnell kühlen, am nächsten Tag gut durcherhitzen",
+   "auf dem Herd stehen lassen und in drei Tagen lauwarm essen",
+   "immer wegwerfen, aufgewärmte Pilze sind giftig"
+  ],
+  "quellen": "quellen/wissen/steinpilz.md, dort geprüft (AOK „Pilze aufwärmen“, Bayerisches Landesamt für Gesundheit)"
+ },
+ {
+  "art": "birkenpilz",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Birken werden **nicht alt**: Pilze wie der **Birkenporling** bringen viele zum Absterben. Ein guter Birkenpilz-Platz ist darum nicht für immer. Schau auch bei **jüngeren Birken** in der Nähe nach, die viel Licht bekommen.",
+  "frage": "Dein Birkenpilz-Platz hat plötzlich kranke Birken. Was tust du?",
+  "antworten": [
+   "auch bei jüngeren, lichten Birken in der Nähe suchen",
+   "weiter nur an den toten Stämmen auf neue Birkenpilze warten",
+   "den Birkenporling als Birkenpilz mitnehmen"
+  ],
+  "quellen": "Bayerische Landesanstalt für Landwirtschaft, „Pilze an Birke“"
+ },
+ {
+  "art": "birkenpilz",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Trocknen geht auch **wie früher ohne Gerät**: Pilze putzen, in Scheiben schneiden, **auf einen Faden ziehen** und an einen luftigen Ort hängen, bis sie brechen. Trocken in ein dichtes Glas.",
+  "frage": "Wie trocknest du Birkenpilze ohne Gerät?",
+  "antworten": [
+   "in Scheiben auf einem Faden an luftigem Ort",
+   "ganz und nass in einer geschlossenen Plastikdose im Keller",
+   "in einem Glas Wasser auf der Fensterbank"
+  ],
+  "quellen": "utopia.de „Birkenpilze richtig erkennen und zubereiten“"
+ },
+ {
+  "art": "birkenpilz",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "**Fraßspuren beweisen nichts.** Auch Schnecken, Maden und Wild fressen an Pilzen, die für Menschen gefährlich sind. Ebenso wenig verlässlich sind **Geruch und Geschmack**: Manche Giftpilze riechen und schmecken angenehm.",
+  "frage": "Ein Pilz riecht gut und ist angeknabbert. Was sagt das?",
+  "antworten": [
+   "nichts darüber, ob er für Menschen essbar ist",
+   "dass Tiere ihn geprüft haben und er deshalb sicher ist",
+   "dass er giftig ist, weil Tiere nur Giftiges fressen"
+  ],
+  "quellen": "gesundheit.gv.at „Pilzvergiftung vorbeugen“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 1,
+   "text": "Der bittere **Gallenröhrling** hat am Stiel ein **dunkles Netz**, keine Schuppen. Seine Röhren werden **rosa**. Ein einziger macht ein ganzes Pilzgericht ungenießbar bitter. Nicht alle Röhrlinge sind essbar: Der **Satansröhrling** ist giftig."
+  }
+ },
+ {
+  "art": "birkenpilz",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Bei **älteren** Birkenpilzen wird der Stiel oft **zäh oder holzig**. Dann kommt er weg, und nur der Hut wandert in die Pfanne.",
+  "frage": "Was tust du, wenn der Stiel eines älteren Birkenpilzes holzig ist?",
+  "antworten": [
+   "den Stiel entfernen und den festen Hut verwenden",
+   "ihn besonders lange als Hauptstück mitschmoren lassen",
+   "den ganzen Pilz roh in den Salat schneiden"
+  ],
+  "quellen": "gartenjournal.net „Gemeiner Birkenpilz“"
+ }
+]
