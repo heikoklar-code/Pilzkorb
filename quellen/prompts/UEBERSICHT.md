@@ -561,3 +561,6 @@ Auftrag batch_6b3369b76f3c8190935bf06ba57c763b (nicht noch einmal bestellen).
 ## Serie 433 (29.12.2026): Tierecke, Herbstbild (1 Bild, mittel, Vorlage img/hof/herbst.jpg)
 Von Heiko am 29.12. freigegeben („1 und 2 ja“, 4 Bilder Tierecke, höchstens 16 US-Cent).
 Auftrag batch_6b336a7edcf08190943b688dbd1b7629 (nicht noch einmal bestellen).
+
+## Serie 434 (29.12.2026): Tierecke Frühling, Sommer, Winter (3 Bilder, mittel, Vorlage Serie 433)
+Freigabe wie Serie 433. Auftrag batch_6b336d26b1b0819080bcaf59a66413b7 (nicht noch einmal bestellen).
