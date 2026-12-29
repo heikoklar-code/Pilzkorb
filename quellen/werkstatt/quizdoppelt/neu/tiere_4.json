@@ -156,14 +156,14 @@
   "art": "schwebfliege",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Ihre Flügel schlagen **bis zu 300 Mal in der Sekunde**, so bleibt sie in der Luft stehen.",
-  "frage": "Wie oft schlagen ihre Flügel pro Sekunde?",
+  "fakt": "Die Hainschwebfliege trägt auf dem Hinterleib **breite schwarze Binden** im Wechsel mit **schmalen Linien**, ein bisschen wie ein Schnurrbart.",
+  "frage": "Woran erkennst du die Hainschwebfliege?",
   "antworten": [
-   "bis zu 300 Mal",
-   "etwa dreimal in der Minute",
-   "gar nicht, sie gleitet nur"
+   "an breiten Binden und schmalen Linien",
+   "an einem einzigen großen roten Punkt",
+   "an einem ganz schwarzen Hinterleib"
   ],
-  "quellen": "Wikipedia „Schwebfliegen“"
+  "quellen": "Wikipedia „Hainschwebfliege“"
  },
  {
   "art": "schwebfliege",

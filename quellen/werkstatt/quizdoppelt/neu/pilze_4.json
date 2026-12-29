@@ -184,12 +184,12 @@
   "art": "schwefelkopf",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Forscher fanden in einem Auszug aus dem Pilz einen Stoff, der im Labor die **Blutgerinnung hemmte**. Eine Anwendung gibt es daraus nicht, giftig bleibt er.",
-  "frage": "Was hemmte der Auszug im Labor?",
+  "fakt": "Merke dir den Unterschied zum essbaren **Stockschwämmchen**: Das hat einen **Ring** und einen **schuppigen Stiel** und keine grünen Töne. Im Zweifel stehen lassen.",
+  "frage": "Was hat das Stockschwämmchen am Stiel?",
   "antworten": [
-   "die Blutgerinnung",
-   "das Wachstum der Fingernägel",
-   "den Schlaf von Mäusen am Tag"
+   "Ring und Schuppen",
+   "eine knollige weiße Scheide",
+   "nur grüne Flecken ohne Ring"
   ],
   "quellen": "Wikipedia „Grünblättriger Schwefelkopf“"
  }

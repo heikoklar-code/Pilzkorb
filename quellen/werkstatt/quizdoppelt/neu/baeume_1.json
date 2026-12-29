@@ -408,12 +408,12 @@
   "art": "schwarzerle",
   "stufe": 7,
   "nr": 2,
-  "fakt": "Die Schwarzerle wird meist **bis 30 Meter** hoch, selten 40, und lebt nur etwa **120 Jahre**.",
-  "frage": "Wie alt wird die Schwarzerle höchstens etwa?",
+  "fakt": "Ein Eipilz lässt Erlen am Ufer sterben. Er dringt über **Wunden am Stammfuß** und die Wurzeln ein. Darum dort **nichts verletzen**, etwa beim Mähen.",
+  "frage": "Worauf achtest du bei Erlen besonders?",
   "antworten": [
-   "etwa 120 Jahre",
-   "über 1000 Jahre",
-   "fünf Jahre"
+   "Stammfuß und Wurzeln nicht verletzen",
+   "jede Erle im Sommer kräftig kalken",
+   "Laub darunter jeden Tag verbrennen"
   ],
   "quellen": "Wikipedia „Schwarz-Erle“",
   "erweitert": {
@@ -586,12 +586,12 @@
   "art": "rosskastanie",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Aus den Samen gewinnt man **Saponine**, Seifenstoffe für Kosmetik und Farben.",
-  "frage": "Was gewinnt man aus den Samen?",
+  "fakt": "Die Osmanen gaben die Samen ihren **Pferden** als Futter und Medizin. Für uns Menschen sind sie **nicht** zum Essen.",
+  "frage": "Wem gaben die Osmanen die Samen?",
   "antworten": [
-   "Saponine für Kosmetik und Farben",
-   "süßes Mehl für Brot",
-   "Öl zum Braten von Fisch"
+   "ihren Pferden",
+   "den Kindern als Nachtisch",
+   "den Bäckern für Brot"
   ],
   "quellen": "Wikipedia „Gewöhnliche Rosskastanie“"
  },
@@ -599,12 +599,12 @@
   "art": "rosskastanie",
   "stufe": 7,
   "nr": 3,
-  "fakt": "Eine Rosskastanie kann **bis 300 Jahre** alt werden. Ein junger Baum braucht also viel Geduld.",
-  "frage": "Wie alt kann sie werden?",
+  "fakt": "Gib es weiter: Aus Kastanien und Zahnstochern werden **Kastanienmännchen**. Kleine Kinder lässt man dabei nicht allein, denn die Samen gehören **nicht in den Mund**.",
+  "frage": "Was sollte man beim Basteln mit kleinen Kindern tun?",
   "antworten": [
-   "bis 300 Jahre",
-   "nur zehn Tage",
-   "über 100 000 Jahre"
+   "dabeibleiben, nichts kommt in den Mund",
+   "die Samen vorher zum Kosten geben",
+   "sie allein basteln lassen und weggehen"
   ],
   "quellen": "Wikipedia „Gewöhnliche Rosskastanie“"
  },
@@ -612,14 +612,14 @@
   "art": "zitterpappel",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Eine Zitterpappel wird im Schnitt nur etwa **100 Jahre** alt und ist schon mit 60 ausgewachsen.",
-  "frage": "Wann ist die Aspe etwa ausgewachsen?",
+  "fakt": "Die Espe enthält **Salicylsäure-Verbindungen**. Rinde, Blätter und Triebspitzen nimmt man gegen **Schmerz und Fieber**. Mehr dazu in der Heilkunde.",
+  "frage": "Welchen Stoffen verdankt die Espe ihre Heilwirkung?",
   "antworten": [
-   "mit 60 Jahren",
-   "erst mit 500 Jahren",
-   "schon nach einer Woche"
+   "Salicylsäure-Verbindungen",
+   "viel Zucker im Holz",
+   "dem gelben Farbstoff im Herbst"
   ],
-  "quellen": "Wikipedia „Zitterpappel“",
+  "quellen": "Wikipedia „Espe“",
   "erweitert": {
    "stufe": 5,
    "nr": 1,

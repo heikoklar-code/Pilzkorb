@@ -91,14 +91,14 @@
   "art": "sauerampfer",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Schon **Ägypter, Griechen und Römer** aßen Sauerampfer, um **fettreiche Festmahle** auszugleichen.",
-  "frage": "Wozu aßen die Römer Sauerampfer beim Festmahl?",
+  "fakt": "Im **Mittelalter** galt er als Mittel gegen **Fieber**, und Seefahrer kannten ihn gegen **Skorbut**, die Mangelkrankheit ohne Vitamin C.",
+  "frage": "Wogegen kannten Seefahrer den Sauerampfer?",
   "antworten": [
-   "als Ausgleich zu fettem Essen",
-   "um danach schneller einschlafen zu können",
-   "als Salz für den Wein"
+   "gegen Skorbut",
+   "gegen Seekrankheit bei Sturm",
+   "gegen Sonnenbrand an Deck"
   ],
-  "quellen": "Wikipedia „Wiesen-Sauerampfer“ (Geschichte)"
+  "quellen": "Wikipedia „Wiesen-Sauerampfer“"
  },
  {
   "art": "beinwell",

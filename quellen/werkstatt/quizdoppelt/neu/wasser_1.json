@@ -52,12 +52,12 @@
   "art": "signalkrebs",
   "stufe": 3,
   "nr": 1,
-  "fakt": "Signalkrebs-**Männchen** sind mit etwa **16 cm** größer als die Weibchen (etwa 12 cm).",
-  "frage": "Wer ist größer, Männchen oder Weibchen?",
+  "fakt": "Anders als Edelkrebs und Steinkrebs ist er **gegen die Krebspest widerstandsfähig** und kann sie weitertragen, auch wenn er **gesund aussieht**.",
+  "frage": "Ist ein gesund aussehender Signalkrebs harmlos?",
   "antworten": [
-   "die Männchen",
-   "die Weibchen",
-   "beide sind immer genau gleich groß"
+   "nein, er kann die Krebspest tragen",
+   "ja, sonst würde er krank aussehen",
+   "ja, er heilt andere Krebse sogar"
   ],
   "quellen": "Wikipedia „Signalkrebs“"
  },
@@ -65,12 +65,12 @@
   "art": "signalkrebs",
   "stufe": 5,
   "nr": 3,
-  "fakt": "Der Signalkrebs ist ein **Allesfresser**: Er frisst Wasserinsekten-Larven, Schnecken und Muscheln, Pflanzen und Laub.",
-  "frage": "Was frisst der Signalkrebs?",
+  "fakt": "Er dringt auch in **sommerkühle Oberläufe** von Bächen vor, oft die letzte Zuflucht heimischer Krebse. Darum trage **niemals** Krebse bachaufwärts.",
+  "frage": "Warum sind die Oberläufe so wichtig?",
   "antworten": [
-   "fast alles, Tiere und Pflanzen",
-   "nur frisches Brot",
-   "ausschließlich Sand vom Grund"
+   "dort leben oft die letzten heimischen Krebse",
+   "dort gibt es gar kein Wasser im Sommer",
+   "dort frieren alle Krebse sofort ein"
   ],
   "quellen": "Wikipedia „Signalkrebs“",
   "erweitert": {
@@ -83,12 +83,12 @@
   "art": "signalkrebs",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Männchen werden bis zu **200 g** schwer, Weibchen etwa 80 g.",
-  "frage": "Wie schwer wird ein Männchen höchstens?",
+  "fakt": "Ab **1960** setzte man ihn in Europa aus, um den Krebsfang zu retten. Er brachte aber eine **neue, gefährliche Krebspest** mit. Gut gemeint ist nicht immer gut.",
+  "frage": "Was brachte das Aussetzen mit sich?",
   "antworten": [
-   "etwa 200 Gramm",
-   "etwa 5 Kilo",
-   "kaum ein Gramm"
+   "eine neue gefährliche Krebspest",
+   "sauberes Wasser in allen Bächen",
+   "mehr Edelkrebse in jedem See"
   ],
   "quellen": "Wikipedia „Signalkrebs“"
  },
@@ -163,14 +163,14 @@
   "art": "graureiher",
   "stufe": 6,
   "nr": 2,
-  "fakt": "In der Reiherkolonie geht es **laut und streitlustig** zu. Ein Lärm in den Baumkronen verrät oft, wo sie brüten.",
-  "frage": "Wie ist es in einer Reiherkolonie?",
+  "fakt": "Früher war die **Reiherbeize** ein Fürstenvergnügen: Man jagte Reiher mit **abgerichteten Falken**. Heute schaut man ihm lieber nur zu.",
+  "frage": "Womit jagten Fürsten früher Reiher?",
   "antworten": [
-   "laut und streitlustig",
-   "völlig still wie in der Kirche",
-   "nur ein einziger Vogel wohnt dort"
+   "mit abgerichteten Falken",
+   "mit zahmen Ottern an der Leine",
+   "mit Netzen voller Frösche"
   ],
-  "quellen": "Wikipedia „Graureiher“"
+  "quellen": "Vogelkundliche Hefte Edertal 4 (zobodat.at)"
  },
  {
   "art": "teichmolch",
@@ -189,12 +189,12 @@
   "art": "rueckenschwimmer",
   "stufe": 5,
   "nr": 2,
-  "fakt": "Die alten Tiere sterben **bis Mai**. Ab **Ende Juli** ist die neue Generation erwachsen.",
-  "frage": "Wann ist die neue Generation erwachsen?",
+  "fakt": "Er lebt sogar in **trüben, sehr nährstoffreichen** Tümpeln. Sein Vorkommen ist also **kein Zeichen** für sauberes Wasser.",
+  "frage": "Was sagt sein Vorkommen über das Wasser?",
   "antworten": [
-   "ab etwa Ende Juli",
-   "schon mitten im Januar",
-   "erst nach über zehn Jahren"
+   "nichts Sicheres, er lebt auch in trübem",
+   "dass es immer Trinkwasser ist",
+   "dass darin nichts anderes lebt"
   ],
   "quellen": "Wikipedia „Gemeiner Rückenschwimmer“"
  },

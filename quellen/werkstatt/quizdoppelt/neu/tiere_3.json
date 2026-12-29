@@ -88,12 +88,12 @@
   "art": "springfrosch",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Sein Name stimmt: Mit den langen Hinterbeinen macht er Sätze von **ein bis zwei Metern**.",
-  "frage": "Wie weit kann der Springfrosch springen?",
+  "fakt": "Eine große Gefahr ist der **Verkehr**: Auf dem Weg zum Laichtümpel muss er oft über Straßen. Fahr an Waldteichen im Frühling abends **langsam**.",
+  "frage": "Was hilft ihm im Frühling an Waldteichen?",
   "antworten": [
-   "ein bis zwei Meter",
-   "höchstens drei Zentimeter",
-   "über zwanzig Meter"
+   "abends langsam fahren",
+   "ihn weit weg in die Stadt tragen",
+   "nachts mit Fernlicht anhalten"
   ],
   "quellen": "Wikipedia „Springfrosch“",
   "erweitert": {

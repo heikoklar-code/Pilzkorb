@@ -197,12 +197,12 @@
   "art": "zilpzalp",
   "stufe": 6,
   "nr": 3,
-  "fakt": "Der älteste bekannte Zilpzalp wurde **7 Jahre und 8 Monate** alt. Die meisten werden nicht so alt.",
-  "frage": "Wie alt war der älteste bekannte Zilpzalp?",
+  "fakt": "Im **Herbst** hörst du oft seinen Lockruf **„huid“**. So merkst du, dass er noch da ist, auch ohne sein „zilp zalp“.",
+  "frage": "Wie klingt sein Lockruf im Herbst?",
   "antworten": [
-   "fast acht Jahre",
-   "nur zwei Wochen",
-   "über fünfzig Jahre"
+   "wie „huid“",
+   "wie ein lautes „Kuckuck“",
+   "wie ein tiefes „Huuuh“"
   ],
   "quellen": "Wikipedia „Zilpzalp“",
   "erweitert": {
@@ -259,12 +259,12 @@
   "art": "kolkrabe",
   "stufe": 7,
   "nr": 2,
-  "fakt": "In der nordischen Sage sitzen dem Gott **Odin** zwei Raben auf den Schultern: **Hugin und Munin**. Eine schöne Geschichte zum Weitererzählen.",
-  "frage": "Wie heißen Odins zwei Raben?",
+  "fakt": "Raben **spielen**: Sie rutschen im Schnee und hängen kopfüber im Geäst. In der Sage gehören zwei von ihnen, Hugin und Munin, dem Gott Odin.",
+  "frage": "Was tun spielende Raben?",
   "antworten": [
-   "Hugin und Munin",
-   "Max und Moritz",
-   "Hinz und Kunz"
+   "im Schnee rutschen",
+   "Nester aus Schnee für die Jungen bauen",
+   "den Winter über in Höhlen schlafen"
   ],
   "quellen": "Wikipedia „Kolkrabe“"
  }
