@@ -1,0 +1,144 @@
+[
+ {
+  "art": "admiral",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Auf seiner **Wanderung** fliegt der Admiral **hoch oben** und lässt sich von schnellen Winden tragen. Man findet ihn bis **2500 Meter**.",
+  "frage": "Wie nutzt der Admiral die Reise?",
+  "antworten": [
+   "er lässt sich von Winden tragen",
+   "er läuft alle Strecken zu Fuß",
+   "er schwimmt durch die Flüsse nach Süden"
+  ],
+  "quellen": "Wikipedia „Admiral (Schmetterling)“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Seine **Raupe** lebt **einzeln** in einem **eingerollten Brennnesselblatt**, das sie mit Fäden zu einer kleinen **Tüte** zusammenzieht. So ist sie vor Vögeln versteckt. Sie frisst bei uns **nur Brennnesseln**."
+  }
+ },
+ {
+  "art": "buchdrucker",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Den Namen hat er von den **Fraßgängen** unter der Rinde: Sie sehen aus wie **Schrift**. Wer die Rinde eines kranken Baums löst, kann „lesen“.",
+  "frage": "Wonach sieht sein Fraßbild aus?",
+  "antworten": [
+   "wie eine Schrift",
+   "wie ein gemaltes Gesicht",
+   "wie der Abdruck eines Vogelfußes"
+  ],
+  "quellen": "Wikipedia „Buchdrucker (Käfer)“",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 1,
+   "text": "Befallene Stämme müssen **raus aus dem Wald**, bevor die Jungkäfer ausfliegen. In Rinde lagert man sie mindestens **500 Meter** vom nächsten Nadelholz entfernt. Auch frisches Fichten- und **Sturmholz** nicht liegen lassen."
+  }
+ },
+ {
+  "art": "buchdrucker",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "In günstigen, warmen Jahren schafft er **drei Generationen**. Ein Befall kann also schnell anwachsen.",
+  "frage": "Wie viele Generationen sind in warmen Jahren möglich?",
+  "antworten": [
+   "drei",
+   "nur eine in fünf Jahren",
+   "über fünfzig"
+  ],
+  "quellen": "Wikipedia „Buchdrucker (Käfer)“"
+ },
+ {
+  "art": "cfalter",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Seine Puppe trägt nahe der Einschnürung **sechs metallisch glänzende Flecken**. Siehst du so einen kleinen „Schmuck“ an einem Stängel, lass ihn hängen.",
+  "frage": "Was glänzt an seiner Puppe?",
+  "antworten": [
+   "sechs metallische Flecken",
+   "zwei leuchtende Augen",
+   "ein goldener Stachel am Hinterende"
+  ],
+  "quellen": "Wikipedia „C-Falter“"
+ },
+ {
+  "art": "kleinerfuchs",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Den Kleinen Fuchs findest du auch **hoch in den Bergen**, meist bis etwa **3000 Meter**.",
+  "frage": "Bis in welche Höhe kommt er vor?",
+  "antworten": [
+   "bis etwa 3000 Meter",
+   "nur bis 50 Meter",
+   "höher als 9000 Meter"
+  ],
+  "quellen": "Wikipedia „Kleiner Fuchs“"
+ },
+ {
+  "art": "kleinerfuchs",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "In warmen Gegenden fliegt er in **zwei bis drei Generationen** im Jahr. Brennnesseln sind also länger als Kinderstube gefragt.",
+  "frage": "Wie viele Generationen sind in warmen Gegenden möglich?",
+  "antworten": [
+   "zwei bis drei",
+   "genau eine in zehn Jahren",
+   "über zwanzig"
+  ],
+  "quellen": "Wikipedia „Kleiner Fuchs“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Er **überwintert als Falter** an dunklen, trockenen Plätzen wie Keller, Schuppen oder Garage. Ein reglos hängender Falter im Winter ist meist **nicht tot**: Lass ihn, wo er ist."
+  }
+ },
+ {
+  "art": "mistkaefer",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Die alten Ägypter verehrten einen verwandten Mistkäfer, den **Skarabäus**, als Zeichen für **Sonne und Wiedergeburt**.",
+  "frage": "Wofür stand der Skarabäus bei den Ägyptern?",
+  "antworten": [
+   "für Sonne und Wiedergeburt",
+   "für Reichtum an Fischen im Nil",
+   "für Regen und Schnee im Winter"
+  ],
+  "quellen": "Wikipedia „Skarabäus“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Die Gänge **lüften den Boden** und lassen **Wasser** besser einsickern. Der vergrabene Mist düngt genau dort, wo die Wurzeln sind. Für Mistkäfer ist Mist **Futter und Kinderstube**, durch sie wird er zu Dünger."
+  }
+ },
+ {
+  "art": "heupferd",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Den Gesang der Männchen hört man **etwa 50**, höchstens 100 Meter weit. Wer ihn hört, ist also ganz nah dran.",
+  "frage": "Wie weit hört man sein Lied meist?",
+  "antworten": [
+   "etwa 50 Meter",
+   "über zehn Kilometer",
+   "nur, wenn man es in der Hand hält"
+  ],
+  "quellen": "Wikipedia „Grünes Heupferd“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Das Heupferd jagt: Es **springt** die Beute an und hält sie mit den **Vorderbeinen** fest. Es frisst vor allem **Blattläuse, Raupen und Fliegen** und knabbert nur nebenbei an Pflanzen."
+  }
+ },
+ {
+  "art": "holzbiene",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Vom **Ei bis zur fertigen Biene** dauert es rund **zehn Wochen**. So lange braucht die Kinderstube Ruhe im Holz.",
+  "frage": "Wie lange braucht die Entwicklung etwa?",
+  "antworten": [
+   "rund zehn Wochen",
+   "nur eine Nacht",
+   "zehn lange Jahre"
+  ],
+  "quellen": "Wikipedia „Blauschwarze Holzbiene“"
+ }
+]
