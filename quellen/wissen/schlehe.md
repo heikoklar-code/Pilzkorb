@@ -67,9 +67,9 @@ Quellen: Wikipedia „Schlehdorn“ (vorweiblich, Insektenbestäubung, flache Wu
 Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Amygdalin, Kerne absieben, Kinder); Verbraucherzentrale „Blausäure aus Leinsamen, Mandeln und Co.“; Wikipedia „Schlehdorn“ (Frost, Gerbstoffgehalt im Saft); gartenjournal.net „Schlehen“ (Holz hart und biegsam).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Die alte Regel **„Schlehen erst nach dem Frost pflücken“** stimmt im Kern: Kälte macht die Früchte **milder und weicher**. Heute geht es auch mit dem **Gefrierfach**. Aber Achtung: Der Frost macht die **Kerne nicht ungiftig**. Sie bleiben auch danach draußen.
-   - Frage: Macht Frost die Kerne der Schlehe ungiftig?
-   - ✔ Nein, nur das Fruchtfleisch wird milder. · ✘ Ja, nach Frost kann man die Kerne essen. · ✘ Ja, aber nur nach drei Frostnächten.
+1. In alten **Salinen** füllte man die hohen **Gradierwerke** mit **Schwarzdorn-Reisig**: Die Sole rieselte darüber, Wasser verdunstete, und das Salz wurde angereichert.
+   - Frage: Wozu dient Schwarzdorn im Gradierwerk?
+   - ✔ die Sole rieselt darüber und wird stärker · ✘ er brennt als Lampe in der Saline · ✘ er wird als Salz gemahlen und verkauft
 2. Ein Kniff aus der Vorratsküche: Schlehen wie **Oliven** einlegen. Man gibt sie mit Kräutern wie Thymian und Lorbeer in **kräftiges Salzwasser** und lässt sie **mindestens zwei Monate** ziehen. ⚠ Das Rezept stammt aus einem Magazin, nicht von einer Behörde. Auch hier gilt: Die **Kerne** isst man nicht mit und zerbeißt sie nicht.
    - Frage: Wie lange brauchen Schlehen, die man wie Oliven in Salzwasser einlegt?
    - ✔ mindestens zwei Monate · ✘ nur eine Stunde · ✘ zehn Jahre
@@ -77,7 +77,7 @@ Quellen: gartenjournal.net „Schlehe giftig“ und „Schlehen entkernen“ (Am
    - Frage: Wozu dienten Schlehenhecken auf den Knicks früher?
    - ✔ als lebender Zaun für das Vieh und als Windschutz · ✘ als Spielplatz für Kinder · ✘ als Dach für Häuser
 
-Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht Wildobst genießbar); Utopia „Gefrierfach-Trick“; gartenjournal.net „Schlehe giftig“ (Kerne bleiben giftig); Bergwelten „Schlehen: die Oliven des Nordens, einfach selbstgemacht“ (mit Thymian, Lorbeer und Meersalz in Wasser einlegen, mindestens 2 Monate ziehen lassen); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“; Landesportal Schleswig-Holstein „Knick“ (immaterielles Kulturerbe); Marius-Böger-Stiftung „Knicks“ über agroforst-info.de (Zaun, Windschutz, Holz, Dornensträucher).
+Quellen: NABU „Manche Früchte werden erst im Spätherbst reif“ (Frost macht Wildobst genießbar); Utopia „Gefrierfach-Trick“; gartenjournal.net „Schlehe giftig“ (Kerne bleiben giftig); Bergwelten „Schlehen: die Oliven des Nordens, einfach selbstgemacht“ (mit Thymian, Lorbeer und Meersalz in Wasser einlegen, mindestens 2 Monate ziehen lassen); Landwirtschaftskammer Schleswig-Holstein „Knickpflege“; Landesportal Schleswig-Holstein „Knick“ (immaterielles Kulturerbe); Marius-Böger-Stiftung „Knicks“ über agroforst-info.de (Zaun, Windschutz, Holz, Dornensträucher); wandernundmehr.at FAQ Gradierwerk (Schwarzdorn).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im **Winter** kannst du einen heimlichen Falter nachweisen: Der **Nierenfleck-Zipfelfalter** legt **weiße, flache Eier** meist einzeln an **1 bis 3 Jahre alte Triebe**, direkt am Astansatz. Auf dem dunklen Holz sieht man sie gut. Darum eine Schlehenhecke **nicht jedes Jahr komplett** schneiden.

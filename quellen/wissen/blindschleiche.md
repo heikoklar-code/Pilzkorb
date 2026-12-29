@@ -21,7 +21,7 @@ Quellen: NABU „Blindschleiche“ (Echse, bis etwa 50 cm, Farben, beißt kaum, 
 2. Sie ist vor allem **am Morgen und am Abend** unterwegs. Bei **feuchtem, mildem Wetter**, zum Beispiel **nach einem Regen**, sieht man sie auch zu anderen Tageszeiten. Dann jagt sie Schnecken und Würmer.
    - Frage: Wann siehst du eine Blindschleiche am ehesten?
    - ✔ morgens, abends und nach einem warmen Regen · ✘ nur in den heißesten, trockensten Stunden am Mittag · ✘ nur im Winter auf Schnee
-3. Den Winter verbringt sie in **frostfreien Löchern**, oft mit **5 bis 30 anderen** zusammen. Anfang **April** kommt sie heraus. Die Jungen kommen **Mitte Juli bis Ende August** zur Welt, meist **8 bis 12**. Sie durchstoßen sofort ihre dünne Eihülle.
+3. Den Winter verbringt sie in **frostfreien Löchern**, oft mit **5 bis 30 anderen** zusammen. Anfang **April** kommt sie heraus. Die Jungen kommen **Mitte Juli bis Ende August** zur Welt, meist **8 bis 12**. Sie durchstoßen sofort ihre dünne Eihülle. Ein Weibchen bekommt oft **nur jedes zweite Jahr** Nachwuchs, darum erholt sich ein Bestand nur **langsam**.
    - Frage: Wie kommen junge Blindschleichen zur Welt?
    - ✔ fast fertig, sie durchstoßen gleich nach der Geburt eine dünne Eihülle · ✘ aus harten Eiern, die monatelang im Sand liegen · ✘ als Kaulquappen im Teich
 
@@ -67,25 +67,25 @@ Quellen: DGHT, Broschüre „Die Blindschleiche, Reptil des Jahres 2017“ (Kör
 Quellen: DGHT, Broschüre „Die Blindschleiche“ (Gefahren: Schneckenkorn, Mähen, Katzen, Bordsteine); NABU „Blindschleiche“ (Nahrung, Kompost); Landeshauptstadt München „Mähroboter und Wildtiere“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Glaube: „Die Blindschleiche ist **giftig** und gehört erschlagen.“ Beides ist **falsch**: Sie hat kein Gift und ist **besonders geschützt**. Wer sie erschlägt, verstößt gegen das Naturschutzgesetz.
-   - Frage: Was ist vom alten Rat zu halten, Blindschleichen zu erschlagen?
-   - ✔ falsch: sie ist ungiftig und gesetzlich geschützt · ✘ richtig: ihr Biss ist für Kinder lebensgefährlich · ✘ richtig, aber nur bei ganz großen Tieren im Haus
+1. Die Blindschleiche **häutet sich 3 bis 4 Mal im Jahr**. Die alte Haut schiebt sie in Ringen nach hinten. Man kann solche Hautwülste finden.
+   - Frage: Wie oft häutet sie sich im Jahr etwa?
+   - ✔ 3 bis 4 Mal · ✘ nie in ihrem ganzen Leben · ✘ jeden einzelnen Tag neu
 2. Ihr Name täuscht: Er kommt vom althochdeutschen „**blintoslicho**“, etwa „**glänzender Schleicher**“. Blind ist sie nicht. Wer das weiß, achtet auf die **Augenlider**, mit denen sie blinzelt.
    - Frage: Was bedeutet der alte Name der Blindschleiche wohl?
    - ✔ glänzender Schleicher · ✘ blinder Wurm · ✘ giftige Schlange
-3. Ein alter Gärtnerrat: **Eine wilde Ecke liegen lassen.** Laub, Reisig, Steine und Totholz sind für sie Dach und Speisekammer zugleich. Den Winter verbringt sie in frostfreien Löchern, oft bis etwa **1 m tief**, gern gemeinsam mit anderen.
-   - Frage: Was bewirkt eine wilde Ecke im Garten?
-   - ✔ sie gibt Blindschleichen Versteck und Futter · ✘ sie lockt nur giftige Schlangen an · ✘ sie verhindert, dass Blindschleichen überwintern
+3. In Gefangenschaft wurde eine Blindschleiche **46 Jahre** alt. Draußen erreicht sie das wohl kaum, aber sie ist kein Eintagstier.
+   - Frage: Wie alt wurde eine Blindschleiche in Obhut?
+   - ✔ 46 Jahre · ✘ nur drei Wochen · ✘ 500 Jahre
 
-Quellen: DGHT, Broschüre „Die Blindschleiche“ (Name, Überwinterung, Verstecke, Verfolgung aus Angst vor Schlangen); NABU „Blindschleiche“; Wikipedia „Blindschleiche“ (besonders geschützt).
+Quellen: DGHT, Broschüre „Die Blindschleiche“ (Name, Überwinterung, Verstecke, Verfolgung aus Angst vor Schlangen); NABU „Blindschleiche“; Wikipedia „Blindschleiche“ (besonders geschützt); Wikipedia „Westliche Blindschleiche“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute **weisen** Blindschleichen mit **ausgelegten Matten oder Dachpappe-Stücken** nach, unter denen sich die Tiere wärmen. In einer Schweizer Flussaue stammten **265 von 267 Nachweisen** von solchen Matten, nur zwei vom bloßen Sehen. ⚠ Zum Kartieren braucht man in der Regel eine **Erlaubnis**, weil die Art geschützt ist.
    - Frage: Wie findet man Blindschleichen bei einer Zählung am besten?
    - ✔ mit ausgelegten Matten, unter denen sie sich wärmen · ✘ mit lauten Rufen, auf die sie antworten · ✘ nur durch Spaziergänge in der Mittagshitze
-2. Sie ist **lebendgebärend im Ei**: Die Jungen wachsen in dünnen Eihüllen im Mutterleib. In Mitteleuropa bekommt ein Weibchen oft **nur jedes zweite Jahr** Nachwuchs. **Verluste holt ein Bestand darum nur langsam auf.**
-   - Frage: Warum erholt sich ein Bestand nach Verlusten nur langsam?
-   - ✔ weil Weibchen oft nur jedes zweite Jahr Junge bekommen · ✘ weil jedes Weibchen nur einmal im Leben Junge hat · ✘ weil die Jungen erst im Winter geboren werden
+2. Fachlich gesehen ist sie ein Jäger von **Nacktschnecken**, besonders **Ackerschnecken**. Ein Grund, sie im Garten zu bewahren.
+   - Frage: Welche Schnecken frisst sie besonders gern?
+   - ✔ Ackerschnecken · ✘ nur große Weinbergschnecken mit dickem Haus · ✘ Meeresschnecken
 3. Was man früher „die Blindschleiche“ nannte, sind heute **mehrere nahe verwandte Arten**. In Deutschland lebt die **Westliche Blindschleiche**, weiter im Osten Europas die **Östliche**, seit 2010 als eigene Art geführt. ⚠ Die Forschung dazu geht weiter.
    - Frage: Was haben Forscher über „die“ Blindschleiche herausgefunden?
    - ✔ Es sind mehrere nahe verwandte Arten. · ✘ Es ist in Wahrheit eine Schlange. · ✘ Sie ist dasselbe Tier wie die Ringelnatter.

@@ -71,14 +71,14 @@ Quellen: Wikipedia „Flockenstieliger Hexen-Röhrling“ (roh unverträglich, g
 1. In alten Büchern heißt dieser Pilz **Boletus erythropus**. Heute gilt **Neoboletus erythropus**. Der alte Name gilt als ungültig, weil Persoon 1796 damit wohl eine **orangeporige** Art meinte. Wer alte Bücher liest, sollte beide Namen kennen.
    - Frage: Warum lohnt es, beide Namen zu kennen?
    - ✔ Alte Bücher nennen ihn Boletus erythropus. · ✘ Es sind zwei verschiedene Pilze. · ✘ Der alte Name ist ein Warnzeichen für Gift.
-2. Eine alte Regel sagt: **„Was blau anläuft, ist giftig.“** Beim Hexenröhrling stimmt das nicht: Sein Fleisch läuft **stark blau** an, und er ist gegart essbar. Das Blauen allein sagt nichts über Gift.
-   - Frage: Zeigt das Blauen beim Hexenröhrling Gift an?
-   - ✔ Nein, er blaut stark und ist gegart essbar. · ✘ Ja, jeder blauende Pilz ist giftig. · ✘ Ja, aber nur im Herbst.
+2. Eine alte Meinung: **„Was Tiere anknabbern, ist gut.“** Schnecken, Maden und Wild fressen aber auch an Pilzen, die für Menschen gefährlich sind.
+   - Frage: Ein rotporiger Röhrling ist angeknabbert. Was heißt das?
+   - ✔ Das sagt nichts über seine Verträglichkeit. · ✘ Er ist nun von Tieren geprüft und sicher essbar. · ✘ Er ist sicher der giftige Satansröhrling.
 3. In manchen Büchern steht, man solle ihn **20 Minuten** kochen. ⚠ Diese Zahl ist **nicht sicher belegt**. Einzelne Menschen reagieren selbst nach dem Garen, darum beim ersten Mal nur wenig essen.
    - Frage: Wie ist die alte 20-Minuten-Regel einzuordnen?
    - ✔ Sie steht in manchen Büchern, ist aber nicht sicher belegt. · ✘ Sie ist ein Gesetz. · ✘ Sie gilt nur für Steinpilze.
 
-Quellen: Wikipedia (engl.) „Neoboletus luridiformis“ (Boletus erythropus ungültig, Persoon 1796 wohl Suillellus queletii, 20 Minuten laut einigen Büchern, ohne Beleg); Wikipedia „Flockenstieliger Hexen-Röhrling“ (Synonyme); BfR „Risiko Pilze“ (Flockenstieliger essbar, Fleisch blaut stark; 15 Minuten). Geprüft am 24.12.2026.
+Quellen: Wikipedia (engl.) „Neoboletus luridiformis“ (Boletus erythropus ungültig, Persoon 1796 wohl Suillellus queletii, 20 Minuten laut einigen Büchern, ohne Beleg); Wikipedia „Flockenstieliger Hexen-Röhrling“ (Synonyme); BfR „Risiko Pilze“ (Flockenstieliger essbar, Fleisch blaut stark; 15 Minuten). Geprüft am 24.12.2026; gesundheit.gv.at „Pilzvergiftung vorbeugen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Unter dem Mikroskop sind die Sporen **spindelförmig** und etwa **12 bis 18 tausendstel Millimeter** lang. Sie färben sich mit Jod-Lösung nicht. Solche Werte nutzen Fachleute, um nah verwandte Hexenröhrlinge sicher zu trennen.

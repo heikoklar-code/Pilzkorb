@@ -2,10 +2,10 @@
 Kategorie: Früchte des Waldes · Bild im Spiel: `kast` · Auch Edelkastanie genannt. Nicht verwandt mit der giftigen **Rosskastanie**.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Esskastanie ist ein großer Baum. Ihre Blätter sind **lang und schmal** (etwa 12 bis 20 cm) und haben am Rand **Zähne mit kleinen Stachelspitzen**. Jedes Blatt sitzt **einzeln** am Zweig.
+1. Die Esskastanie ist ein großer Baum. Ihre Blätter sind **lang und schmal** (etwa 12 bis 20 cm) und haben am Rand **Zähne mit kleinen Stachelspitzen**. Jedes Blatt sitzt **einzeln** am Zweig. Anders als die **Rosskastanie** mit gefingerten Blättern hat sie **einzelne**, lange Blätter.
    - Frage: Wie sehen die Blätter der Esskastanie aus?
    - ✔ lang und schmal, mit stachelspitzigen Zähnen am Rand · ✘ wie eine Hand, mit fünf bis sieben Fingern an einem gemeinsamen Stiel · ✘ rund und glatt wie eine Münze
-2. Die Früchte stecken in einer grünen Hülle mit **sehr vielen, dichten, spitzen Stacheln**, fast wie ein Igel. Darin liegen meist **ein bis drei** glänzend braune Nüsse, die oben in einer **Spitze mit Härchen** enden.
+2. Die Früchte stecken in einer grünen Hülle mit **sehr vielen, dichten, spitzen Stacheln**, fast wie ein Igel. Darin liegen meist **ein bis drei** glänzend braune Nüsse, die oben in einer **Spitze mit Härchen** enden. Die **Rosskastanie** dagegen hat **runde, glatte** Früchte **ohne Spitze** in einer Hülle mit wenigen dicken Stacheln.
    - Frage: Woran erkennst du die Frucht der Esskastanie?
    - ✔ an einer Hülle voller dichter, spitzer Stacheln und Nüssen mit einer Spitze · ✘ an einer Hülle mit wenigen dicken Stacheln und runden Nüssen · ✘ an roten Beeren in Trauben
 3. Die Stacheln stechen **durch dünne Handschuhe**. Beim Sammeln trägt man darum **feste Handschuhe** und **feste Schuhe**. Mit dem Schuh kann man die Hülle aufdrücken, ohne sie anzufassen.
@@ -28,17 +28,17 @@ Quellen: Wikipedia „Edelkastanie“ (Blätter 12 bis 20 cm, gesägt mit Granne
 Quellen: Wikipedia „Edelkastanie“ (Hauptvorkommen Pfalz, Nahe, Saar, Mosel, Oberrhein; wärmebedürftig, spätfrostempfindlich; nördlich unregelmäßige Reife; Kastanienbohrer und Kastanienwickler); gartenjournal.net „Esskastanien Erntezeit“ (Ende September bis Mitte November); Stuttgarter Zeitung „Kann man Kastanien essen?“ (Löcher als Zeichen von Befall); waldwissen.net „Konservieren von Kastanien“ (Befall entsteht am Baum, unbehandelte Früchte zeigen nach etwa einer Woche Schäden).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Rosskastanie** hat **runde, glatte** Früchte **ohne Spitze** mit einem großen hellen Fleck. Ihre Hülle trägt nur **wenige, dicke Stacheln**. Die Esskastanie hat eine **Spitze** und steckt in einer Hülle mit **dichten, feinen Stacheln**.
-   - Frage: Eine Kastanie ist rund, glatt und hat keine Spitze. Was ist sie?
-   - ✔ eine Rosskastanie, nicht zum Essen · ✘ eine besonders reife und süße Esskastanie · ✘ eine Marone
-2. Auch die **Blätter** verraten den Baum: Die Rosskastanie hat **gefingerte Blätter**, fünf bis sieben Teilblätter wie eine **Hand**. Die Esskastanie hat **einzelne**, lange, gezähnte Blätter. Unter welchem Baum du sammelst, siehst du also auch im Herbst.
-   - Frage: Unter einem Baum mit handförmigen Blättern liegen Kastanien. Was gilt?
-   - ✔ Das ist eine Rosskastanie, die Früchte isst man nicht. · ✘ Das ist eine Esskastanie, sie hat immer Handblätter. · ✘ Die Blätter sagen nichts über die Früchte.
+1. Auch die **Blütezeit** verrät sie: Die Esskastanie blüht erst **im Juni und Juli** mit langen Kätzchen, die Rosskastanie schon **im Mai** mit aufrechten weißen Kerzen.
+   - Frage: Wann blüht die Esskastanie?
+   - ✔ erst im Juni und Juli · ✘ schon im Februar vor allen Blättern · ✘ mitten im Winter unter Schnee
+2. Alte Stämme erkennst du an der **dicken Borke mit breiten Streifen**, die oft wie eine **Spirale** um den drehwüchsigen Stamm läuft.
+   - Frage: Was fällt an alten Esskastanien-Stämmen auf?
+   - ✔ Borkenstreifen, die oft spiralig verlaufen · ✘ eine völlig glatte, schneeweiße Rinde · ✘ dornige Rinde wie bei der Schlehe
 3. Rosskastanien gelten als **gering giftig**. Gegessen machen sie **Übelkeit, Erbrechen und Bauchschmerzen**. Für **Hunde** sind sie gefährlich. Hat ein Kind welche gegessen: Reste aus dem Mund holen und den **Giftnotruf** anrufen.
    - Frage: Ein Kind hat Rosskastanien gegessen. Was tust du?
    - ✔ Reste aus dem Mund holen und den Giftnotruf anrufen · ✘ nichts, alle Kastanien sind essbar · ✘ noch ein paar geröstete hinterher geben
 
-Quellen: Wikipedia „Edelkastanie“ und „Gewöhnliche Rosskastanie“; Öko-Test „Maroni oder Rosskastanie: So unterscheiden Sie essbare von giftigen Kastanien“; t-online „Kastanien, Esskastanien, Maronen: Was ist der Unterschied?“ (Informationszentrale gegen Vergiftungen Bonn: gering giftig); grillfuerst.de „Maronen grillen“ (Saponine wie Aescin, Übelkeit, Erbrechen, Bauchschmerzen); Stuttgarter Zeitung „Kann man Kastanien essen?“ (für Hunde gefährlich).
+Quellen: Wikipedia „Edelkastanie“ und „Gewöhnliche Rosskastanie“; Öko-Test „Maroni oder Rosskastanie: So unterscheiden Sie essbare von giftigen Kastanien“; t-online „Kastanien, Esskastanien, Maronen: Was ist der Unterschied?“ (Informationszentrale gegen Vergiftungen Bonn: gering giftig); grillfuerst.de „Maronen grillen“ (Saponine wie Aescin, Übelkeit, Erbrechen, Bauchschmerzen); Stuttgarter Zeitung „Kann man Kastanien essen?“ (für Hunde gefährlich); Wikipedia „Edelkastanie“ / Rosskastanie (Blütezeit); Wikipedia „Edelkastanie“ (Borke).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Esskastanie ist ein **Buchengewächs**, also mit **Buche und Eiche** verwandt. Die Rosskastanie gehört zu einer ganz anderen Familie, den **Seifenbaumgewächsen**. Den ähnlichen Namen tragen sie nur wegen der ähnlichen Früchte.

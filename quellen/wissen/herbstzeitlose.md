@@ -18,7 +18,7 @@ Quellen: AGES Österreich „Bärlauch“ (drei bis vier Blätter, kein Gegengif
 1. Sie wächst auf **feuchten, wenig gedüngten Wiesen**, in Flussauen und an **Waldrändern**. Dort, wo auch Bärlauch wächst, kann sie dazwischen stehen.
    - Frage: Wo wächst die Herbstzeitlose?
    - ✔ auf feuchten Wiesen, in Auen und an Waldrändern · ✘ nur in Gewächshäusern · ✘ nur auf trockenem Sand
-2. Ihr Jahr läuft **verkehrt herum**: Im Frühling (März bis April) kommen die Blätter, und mitten darin steckt die **grüne Samenkapsel**. Ende Juni sterben die Blätter ab.
+2. Ihr Jahr läuft **verkehrt herum**: Im Frühling (März bis April) kommen die Blätter, und mitten darin steckt die **grüne Samenkapsel**. Ende Juni sterben die Blätter ab. Zur Blüte im Herbst liegt der **Fruchtknoten** tief unten in der **Knolle**. Was wie ein Stängel aussieht, ist die lange **Blütenröhre**. Erst im Frühling schiebt sich die Samenkapsel mit den Blättern heraus.
    - Frage: Was steckt im Frühling mitten im Blattbüschel der Herbstzeitlose?
    - ✔ eine grüne Samenkapsel · ✘ eine weiße Blüte wie beim Bärlauch · ✘ eine kleine Zwiebel mit Knoblauchduft
 3. Im **Spätsommer und Herbst** erscheinen die **lila Blüten ganz ohne Blätter**. Darum heißt sie „Herbstzeitlose“, und darum denkt im Frühling niemand an sie.
@@ -28,9 +28,9 @@ Quellen: AGES Österreich „Bärlauch“ (drei bis vier Blätter, kein Gegengif
 Quellen: AGES Infoblatt „Herbstzeitlose“ (Auen, Waldränder, extensive Flächen; Blätter und Kapsel im Frühjahr, Blüte ohne Blätter); Veterinärmedizinische Universität Wien „Pflanze des Monats Oktober 2022“ (Blätter sterben Ende Juni ab); Botanischer Garten der Universität Wien, Infoblatt „Colchicum“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Bärlauch** hat jedes Blatt an einem **eigenen dünnen Stiel**, die Blätter sind weich und riechen nach Knoblauch. Die Herbstzeitlose hat **keinen Stiel**, ihre Blätter umfassen sich unten wie eine Tüte und sind geruchlos.
-   - Frage: Woran erkennst du die Blätter der Herbstzeitlose?
-   - ✔ kein Stiel, fest, geruchlos, unten wie eine Tüte umeinander · ✘ jedes Blatt an einem langen Stiel · ✘ weich und mit Knoblauchduft
+1. Auch die **Knolle** wird verwechselt: Sie sieht einer **Zwiebel** ähnlich. Was du nicht sicher als Zwiebel kennst, kommt nicht in die Küche.
+   - Frage: Womit kann man die Knolle der Herbstzeitlose verwechseln?
+   - ✔ mit einer Zwiebel · ✘ mit einer Walnuss samt grüner Schale · ✘ mit einem jungen Steinpilz
 2. Die Geruchsprobe täuscht, sobald die **Finger schon nach Knoblauch riechen**. Wer dann ein geruchloses Blatt reibt, riecht trotzdem Knoblauch. Darum jedes Blatt auch **ansehen**: Stiel oder kein Stiel?
    - Frage: Warum reicht die Geruchsprobe allein nicht aus?
    - ✔ weil die Finger bald selbst nach Knoblauch riechen · ✘ weil die Herbstzeitlose stärker nach Knoblauch riecht · ✘ weil Bärlauch nur nachts riecht
@@ -38,7 +38,7 @@ Quellen: AGES Infoblatt „Herbstzeitlose“ (Auen, Waldränder, extensive Fläc
    - Frage: Wie viele Staubblätter hat die Blüte der Herbstzeitlose?
    - ✔ sechs · ✘ drei · ✘ gar keine
 
-Quellen: BfR „Verwechslungsgefahr bei Bärlauch“ und „Geruchstest mit Tücken“; SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“; NABU „Krokusse eröffnen und schließen das Gartenjahr“; gartenjournal.net „Herbstzeitlose und Krokus“.
+Quellen: BfR „Verwechslungsgefahr bei Bärlauch“ und „Geruchstest mit Tücken“; SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“; NABU „Krokusse eröffnen und schließen das Gartenjahr“; gartenjournal.net „Herbstzeitlose und Krokus“; Wikipedia „Herbstzeitlose“ (Verwechslungen).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Vergiftung beginnt **erst nach Stunden**: Brennen im Mund, Übelkeit, Erbrechen, schwerer Durchfall, später können Organe versagen. Es gibt **kein Gegengift**. Bei Verdacht sofort **Giftnotruf oder 112**, **Essensreste** mitnehmen, und **alle Mitesser** werden untersucht.
@@ -47,11 +47,11 @@ Quellen: BfR „Verwechslungsgefahr bei Bärlauch“ und „Geruchstest mit Tüc
 2. **Colchicin** ist ein **Spindelgift**: Es stört die **Zellteilung**. Darum trifft es den ganzen Körper.
    - Frage: Was stört das Gift der Herbstzeitlose?
    - ✔ die Teilung der Zellen · ✘ nur den Geschmackssinn · ✘ nur das Sehen bei Nacht
-3. Die Pflanze steht **kopf**: Zur Blüte im Herbst liegt der **Fruchtknoten** tief unten in der **Knolle**. Was wie ein Stängel aussieht, ist die lange **Röhre der Blüte**. Erst im Frühling schiebt sich die Samenkapsel mit den Blättern aus dem Boden.
-   - Frage: Wo liegt der Fruchtknoten, während die Herbstzeitlose blüht?
-   - ✔ unter der Erde bei der Knolle · ✘ oben in der Blüte · ✘ an der Spitze eines Blattes
+3. Ihre Samen haben ein **weißes Anhängsel**, das **Ameisen** lockt. Sie tragen die Samen fort und verbreiten die Pflanze so.
+   - Frage: Wer hilft der Herbstzeitlose, ihre Samen zu verbreiten?
+   - ✔ Ameisen · ✘ nur Eichhörnchen, die sie für den Winter vergraben · ✘ Fische im nahen Bach
 
-Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“ (sofort anrufen, Nachweis); AGES „Bärlauch“ (kein Gegengift); BfR „Verwechslungsgefahr bei Bärlauch“; Botanischer Garten der Universität Wien, Infoblatt „Colchicum“ (Fruchtknoten in der Knolle, Blütenröhre, Spindelgift).
+Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger“ (sofort anrufen, Nachweis); AGES „Bärlauch“ (kein Gegengift); BfR „Verwechslungsgefahr bei Bärlauch“; Botanischer Garten der Universität Wien, Infoblatt „Colchicum“ (Fruchtknoten in der Knolle, Blütenröhre, Spindelgift); Wikipedia „Herbstzeitlose“ (Myrmekochorie).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Einzelne Pflanzen **zieht oder sticht** man **Ende April bis Anfang Mai** aus, und zwar **zwei bis drei Jahre** hintereinander. Die Blüten im Herbst abzupflücken bringt wenig. ⚠ Auf geschützten Wiesen vorher die Naturschutzbehörde fragen.
@@ -67,9 +67,9 @@ Quellen: SRF / Tox Info Suisse „Der Bärlauch und seine giftigen Doppelgänger
 Quellen: ANL Bayern „ANLiegen Natur“ 44, Hoiß u. a. 2022 (Ausziehen Ende April/Anfang Mai 2 bis 3 Jahre, Herbstblüten entfernen wenig wirksam, früher Schnitt bei etwa 25 cm Blattlänge); LfL, Seither und Elsäßer 2014 (Heuschnitt Mitte Juli ohne Rückgang); AGES Infoblatt „Herbstzeitlose“; Veterinärmedizinische Universität Wien (Gift bleibt in Heu und Silage).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Das Vieh rührt sie nicht an**“ stimmt nur **auf der Weide**, wo sie bitter schmeckt. Im Heu fressen Rinder und Pferde sie mit und können daran sterben.
-   - Frage: Stimmt die Regel „Das Vieh rührt die Herbstzeitlose nicht an“?
-   - ✔ nur auf der Weide, im Heu nicht · ✘ ja, immer und überall · ✘ ja, weil sie im Heu ungiftig wird
+1. Schon **Dioskurides** warnte vor ihr, und doch nutzte man sie früh gegen **Gicht**. Heute gibt es den Wirkstoff nur als **Medikament vom Arzt**, niemals selbst aus der Pflanze.
+   - Frage: Wie nutzt man den Wirkstoff der Herbstzeitlose heute?
+   - ✔ nur als Medikament vom Arzt · ✘ als selbst gebrühten Tee aus den Blättern · ✘ als Salat in ganz kleinen Mengen
 2. **Schafe und Ziegen** gelten als **weniger empfindlich**. Das Gift kann trotzdem in ihre **Milch** übergehen. ⚠ Wie stark, ist je nach Quelle verschieden. Wer Milchtiere hält, hält Weide und Heu frei davon.
    - Frage: Eine Ziege hat Herbstzeitlose gefressen und wirkt gesund. Was musst du wissen?
    - ✔ Das Gift kann trotzdem in ihre Milch übergehen. · ✘ Dann ist ihre Milch sicher harmlos. · ✘ Ihre Milch wird davon nur etwas bitter.
@@ -77,7 +77,7 @@ Quellen: ANL Bayern „ANLiegen Natur“ 44, Hoiß u. a. 2022 (Ausziehen Ende Ap
    - Frage: Sind die lila Blüten im Herbst harmlos?
    - ✔ Nein, sie gehören zu den giftigsten Teilen. · ✘ Ja, ohne Blätter ist sie ungiftig. · ✘ Ja, nur die Blätter im Frühling sind giftig.
 
-Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Veterinärmedizinische Universität Wien, Newsletter Tierernährung 2/2023 (Gift in der Milch); ⚠ ISIP „Herbstzeitlose im Grünland“ (Schafe und Ziegen, nur über Suchergebnisse gelesen); Universität Frankfurt „Colchicum autumnale“ (höchster Gehalt in Blüten und Samen).
+Quellen: Pharmazeutische Zeitung „Gefahr im Heu“ (2007); Veterinärmedizinische Universität Wien, Newsletter Tierernährung 2/2023 (Gift in der Milch); ⚠ ISIP „Herbstzeitlose im Grünland“ (Schafe und Ziegen, nur über Suchergebnisse gelesen); Universität Frankfurt „Colchicum autumnale“ (höchster Gehalt in Blüten und Samen); Wikipedia „Herbstzeitlose“ (Geschichte).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Jedes Jahr wird die Pflanze **neu gebaut**: Die alte **Mutterknolle** ernährt Blätter und Kapsel, im Mai und Juni entsteht eine **Tochterknolle**, etwas tiefer. Die Knollen sitzen mindestens **15 bis 20 cm** tief, darum erreicht sie das Walzen kaum.

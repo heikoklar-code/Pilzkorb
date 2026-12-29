@@ -2,7 +2,7 @@
 Kategorie: Früchte des Waldes · Bild im Spiel: `pfaffenhuetchen` · Giftpflanze: Jedes Wissen hier dient dem Schutz.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Das Pfaffenhütchen ist ein **Strauch ohne Dornen und Stacheln**, meist 2 bis 4 m hoch. Im Herbst trägt es auffällige **rosarote, vierlappige Kapseln**. Wenn sie aufspringen, hängen **orange Samen** heraus.
+1. Das Pfaffenhütchen ist ein **Strauch ohne Dornen und Stacheln**, meist 2 bis 4 m hoch. Im Herbst trägt es auffällige **rosarote, vierlappige Kapseln**. Wenn sie aufspringen, hängen **orange Samen** heraus. Ganz anders als die **Hagebutte**: Deren Frucht ist glatt und ganz und sitzt an einem Strauch **mit Stacheln**.
    - Frage: Woran erkennst du das Pfaffenhütchen im Herbst?
    - ✔ rosarote, vierlappige Kapseln mit orangen Samen · ✘ blauschwarze Beeren mit Krönchen · ✘ rote Früchte mit Dornen am Zweig
 2. **Alle Teile** sind giftig, am stärksten die **Samen**. Die Gifte wirken auf **Magen und Darm**, auf **Herz und Kreislauf** und können Leber und Nieren schädigen. Vor allem **Kinder** werden von den bunten Früchten angelockt.
@@ -28,9 +28,9 @@ Quellen: NABU „Das Pfaffenhütchen im Porträt“ (Höhe drei bis vier Meter, 
 Quellen: NABU „Das Pfaffenhütchen im Porträt“ (lichte Laubwälder, Auwälder, Waldränder, Trockengebüsche, Hecken; Blüte Mai und Juni, gelblich-weiß, unscheinbar; Früchte ab August); Wikipedia „Gewöhnlicher Spindelstrauch“ (nährstoffreiche, kalkhaltige Böden, Reife September bis Oktober, rote Herbstfärbung, Samen werden im Winter von Vögeln gefressen).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Hagebutte** der Hundsrose ist eine ganze, glatte, rote Frucht an einem Strauch **mit Stacheln**. Das Pfaffenhütchen hat **keine Stacheln**, und seine Frucht ist eine **aufspringende Kapsel** mit orangen Samen darin.
-   - Frage: Was unterscheidet das Pfaffenhütchen von der Hundsrose?
-   - ✔ keine Stacheln und aufspringende Kapseln mit orangen Samen · ✘ Es hat mehr Stacheln. · ✘ Es gibt keinen Unterschied.
+1. Auch der **Gewöhnliche Schneeball** trägt rote Früchte. Sie sind aber **runde Beeren** in Büscheln, seine Blätter sind **gelappt** wie beim Ahorn. Auch er ist **giftig**.
+   - Frage: Wie erkennst du den Schneeball?
+   - ✔ runde rote Beeren und gelappte Blätter · ✘ vierlappige Kapseln mit orangen Samen · ✘ Stacheln und gefiederte Rosenblätter
 2. Auch ohne Früchte erkennt man es: Die jungen **Zweige sind grün und oft vierkantig**, manchmal mit schmalen **Korkleisten**. Die Blätter stehen **gegenüber**, sind spitz-eiförmig und **fein gesägt**.
    - Frage: Wie sehen die jungen Zweige des Pfaffenhütchens oft aus?
    - ✔ grün und vierkantig, manchmal mit Korkleisten · ✘ rund und voller Dornen · ✘ weiß und weich wie Watte
@@ -38,7 +38,7 @@ Quellen: NABU „Das Pfaffenhütchen im Porträt“ (lichte Laubwälder, Auwäld
    - Frage: Welcher Strauch hat ungeteilte, fein gesägte Blätter und rosarote Kapseln?
    - ✔ das Pfaffenhütchen · ✘ die Eberesche · ✘ der Weißdorn mit seinen Dornen
 
-Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (vierkantige Äste, Korkleisten, gegenständige, fein gesägte Blätter, Kapseln mit Arillus); Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“; Wikipedia „Hunds-Rose“, „Eberesche“ und „Eingriffeliger Weißdorn“.
+Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (vierkantige Äste, Korkleisten, gegenständige, fein gesägte Blätter, Kapseln mit Arillus); Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“; Wikipedia „Hunds-Rose“, „Eberesche“ und „Eingriffeliger Weißdorn“; Wikipedia „Gewöhnlicher Schneeball“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Vor allem **Fliegen**, daneben Ameisen und Bienen, besuchen die unscheinbaren Blüten. **Drosseln und Rotkehlchen** fressen den orangen **Samenmantel** und verbreiten die Samen. Für Menschen bleibt alles **sehr giftig**.
@@ -54,9 +54,9 @@ Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (vierkantige Äste, Korkle
 Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (meist weibliche und zwittrige Pflanzen; Ameisen und Fliegen; Drosseln, Rotkehlchen; Keimung nach 3 bis 4 Jahren; Kriechsprosse); NABU „Das Pfaffenhütchen im Porträt“ (Gespinstmotte, treibt erneut aus, Fliegen als Bestäuber); Vetmeduni Wien, Folder „Giftpflanzen“; gartenjournal.net „Pfaffenhütchen giftig“ (Haustiere).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
-1. Die Samen enthalten **Herzgifte** und das Gift **Evonin**. Die Anzeichen kommen oft erst nach **12 bis 18 Stunden**: Erbrechen, Koliken, Durchfall, Fieber, Schock und **Herzrhythmusstörungen**. Darum ruft man **sofort** den Giftnotruf an, auch wenn es noch gut geht.
-   - Frage: Welche Beschwerden können die Samen des Pfaffenhütchens auslösen?
-   - ✔ Koliken, Durchfall und Herzrhythmusstörungen · ✘ nur ein leichtes Jucken · ✘ einen Sonnenbrand auf der Haut, sobald man ins Freie geht
+1. Es gibt ein **Warziges Pfaffenhütchen**: Seine Zweige tragen **korkige Warzen**. Auch bei ihm sind alle Teile **giftig**.
+   - Frage: Woran erkennst du das Warzige Pfaffenhütchen?
+   - ✔ an den korkigen Warzen der Zweige · ✘ an essbaren blauen Beeren · ✘ an den Dornen am Stamm
 2. Bei Verdacht: Reste aus dem Mund holen, **kein Erbrechen** auslösen, **keine Milch**, kein Salzwasser, höchstens ein Glas Wasser oder Tee. Bei Bewusstlosigkeit, Atemnot oder Kreislaufproblemen die **112**. **Aktivkohle** geben Ärzte.
    - Frage: Was ist bei Verdacht auf eine Vergiftung richtig?
    - ✔ Reste aus dem Mund holen und Hilfe rufen · ✘ Salzwasser geben, damit er erbricht · ✘ ein großes Glas Milch geben und warten
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“ (meist weibliche und zwitt
    - Frage: Was ist beim Anruf besonders wichtig?
    - ✔ Zahl der Samen und Uhrzeit · ✘ Wetter und Name des Waldbesitzers · ✘ Farbe der Blätter im Herbst
 
-Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“; NABU „Das Pfaffenhütchen im Porträt“ (30 bis 40 Samen für Erwachsene lebensgefährlich, Wirkung nach etwa 12 Stunden); DocCheck Flexikon „Pfaffenhütchen“ (bis 18 Stunden, Herzglykoside, Aktivkohle im Krankenhaus); gesund.bund.de „Erste Hilfe bei Vergiftungen“; apotheken.de „Beerenvergiftung“; Apotheken Umschau „Vorsicht, giftige Pflanzen“; gartenjournal.net „Pfaffenhütchen giftig“ (Kinder empfindlicher).
+Quellen: Wikipedia „Gewöhnlicher Spindelstrauch“; NABU „Das Pfaffenhütchen im Porträt“ (30 bis 40 Samen für Erwachsene lebensgefährlich, Wirkung nach etwa 12 Stunden); DocCheck Flexikon „Pfaffenhütchen“ (bis 18 Stunden, Herzglykoside, Aktivkohle im Krankenhaus); gesund.bund.de „Erste Hilfe bei Vergiftungen“; apotheken.de „Beerenvergiftung“; Apotheken Umschau „Vorsicht, giftige Pflanzen“; gartenjournal.net „Pfaffenhütchen giftig“ (Kinder empfindlicher); naturadb.de Euonymus verrucosus.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Am Pfaffenhütchen **überwintern die Eier der Schwarzen Bohnenlaus**. Im Frühling fliegen die Läuse auf **Bohnen, Rüben und Kartoffeln**. Ausreißen muss man den Strauch nicht: **Marienkäfer** und andere Nützlinge fressen die Läuse.

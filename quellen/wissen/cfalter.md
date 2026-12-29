@@ -73,11 +73,11 @@ Quellen: BUND Rheinland-Pfalz „C-Falter“.
 2. „**Ein Schmetterling lebt nur ein paar Tage**“ ist falsch. Sommerfalter des C-Falters leben etwa **25 bis 60 Tage**, die Winterfalter viele **Monate**.
    - Frage: Wie lange kann ein überwinternder C-Falter leben?
    - ✔ viele Monate · ✘ höchstens drei Tage · ✘ mehr als zehn Jahre
-3. „**Zerfetzte Flügel, der ist verletzt**“ ist bei ihm meist ein Irrtum. Die tiefen Zacken gehören zu ihm und machen ihn zum **welken Blatt**, wenn er die Flügel schließt.
-   - Frage: Was bringen dem C-Falter die gezackten Flügel?
-   - ✔ Er sieht aus wie ein welkes Blatt. · ✘ Er kann damit Feinde verletzen. · ✘ Er sammelt damit Regenwasser.
+3. Seine Puppe trägt nahe der Einschnürung **sechs metallisch glänzende Flecken**. Siehst du so einen kleinen „Schmuck“ an einem Stängel, lass ihn hängen.
+   - Frage: Was glänzt an seiner Puppe?
+   - ✔ sechs metallische Flecken · ✘ zwei leuchtende Augen · ✘ ein goldener Stachel am Hinterende
 
-Quellen: BUND Rheinland-Pfalz „C-Falter“; Wikipedia (englisch) „Polygonia c-album“.
+Quellen: BUND Rheinland-Pfalz „C-Falter“; Wikipedia (englisch) „Polygonia c-album“; Wikipedia „C-Falter“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die **Raupe** tarnt sich in zwei Stufen: Jung ist sie **dunkel** und bleibt unter dem Blatt. Später trägt sie einen **weißen Rücken** und sieht gekrümmt aus wie **Vogelkot**.

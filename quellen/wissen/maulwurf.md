@@ -57,14 +57,14 @@ Quellen: NABU „Beim Maulwurf zu Besuch“ (Vorrat, Blut, Fell); Wikipedia „E
 1. Die **Verwühlprobe** zeigt, wer im Gang lebt: Öffne ein kurzes Stück. Eine **Wühlmaus** stopft es oft in wenigen Stunden zu. Der **Maulwurf** braucht meist Tage. Sein Gang ist **quer-oval**, der der Wühlmaus **rund bis hoch-oval**.
    - Frage: Ein geöffneter Gang ist nach wenigen Stunden zugestopft. Wer war das eher?
    - ✔ eine Wühlmaus · ✘ ein Maulwurf · ✘ ein Regenwurm
-2. Stört er sehr, darf man ihn nur **sanft vertreiben**, etwa durch regelmäßiges **Klopfen** auf eingeschlagene Holzpfähle. Fangen, ertränken oder vergasen ist verboten.
-   - Frage: Was ist als Mittel gegen den Maulwurf erlaubt?
-   - ✔ Klopfen auf Holzpfähle · ✘ Wasser in die Gänge pumpen · ✘ eine Zangenfalle stellen
+2. Ein Maulwurf kann **schwimmen**, sogar im Winter. Ein nasser Garten allein vertreibt ihn also kaum.
+   - Frage: Was kann der Maulwurf neben dem Graben?
+   - ✔ schwimmen · ✘ fliegen wie eine Fledermaus · ✘ auf Bäume springen und Nüsse knacken
 3. **Lichtschächte und Gruben abdecken**: Ohne Futter überlebt ein Maulwurf nur etwa **zehn Stunden**.
    - Frage: Wie lange hält ein Maulwurf ohne Futter durch?
    - ✔ nur etwa zehn Stunden · ✘ rund drei Wochen · ✘ den ganzen Winter
 
-Quellen: Sächsische Publikationsdatenbank, Merkblatt zu Wühlmäusen (Gangform, Verwühlprobe); NABU-Info „Maulwürfe“ (Vergrämen); NABU „Beim Maulwurf zu Besuch“ (Hunger).
+Quellen: Sächsische Publikationsdatenbank, Merkblatt zu Wühlmäusen (Gangform, Verwühlprobe); NABU-Info „Maulwürfe“ (Vergrämen); NABU „Beim Maulwurf zu Besuch“ (Hunger); Wikipedia „Europäischer Maulwurf“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Meinung: **„Viele Hügel, viele Maulwürfe.“** Oft ist es **nur einer**: Sein Gangsystem kann bis **2 Kilometer** lang sein.

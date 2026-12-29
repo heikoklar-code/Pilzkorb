@@ -21,7 +21,7 @@ Quellen: Wikipedia „Wildkaninchen“ (Gewicht, Löffel, Stammform der Hauskani
 2. Am häufigsten sieht man sie in der **Dämmerung**, morgens und abends. In Städten auch am Tag.
    - Frage: Wann siehst du Wildkaninchen am ehesten?
    - ✔ in der Morgen- und Abenddämmerung · ✘ nur genau um Mitternacht · ✘ nur im strömenden Regen
-3. In Mitteleuropa bekommen sie von **Februar bis Juli** Junge, oft **mehrere Würfe** im Jahr. Die Jungen sind **nackt und blind**.
+3. In Mitteleuropa bekommen sie von **Februar bis Juli** Junge, oft **mehrere Würfe** im Jahr. Die Jungen sind **nackt und blind**. Ganz anders als beim Hasen: Junge Kaninchen liegen **nackt im Bau**, Junghasen liegen mit Fell und offenen Augen **offen auf dem Feld**.
    - Frage: Wie sind neugeborene Kaninchen?
    - ✔ nackt und blind · ✘ mit offenen Augen und dichtem Fell · ✘ sofort schnell auf der Flucht
 
@@ -31,9 +31,9 @@ Quellen: Wikipedia „Wildkaninchen“ (Baue in sandigem Boden, Dämmerungsaktiv
 1. Der **Feldhase** ist größer, hat **viel längere Ohren mit schwarzen Spitzen** und lange Hinterbeine. Er lebt **allein** und gräbt **keinen Bau**.
    - Frage: Wie unterscheidest du Hase und Kaninchen?
    - ✔ Der Hase hat längere Ohren mit schwarzen Spitzen. · ✘ Der Hase ist kleiner und lebt im Bau. · ✘ Das Kaninchen hat die längeren Ohren.
-2. Junge **Hasen** liegen mit offenen Augen und Fell **offen auf dem Feld**. Junge **Kaninchen** liegen nackt **im Bau**.
-   - Frage: Ein kleines Fellkind mit offenen Augen liegt im Gras. Was ist es eher?
-   - ✔ ein junger Feldhase · ✘ ein neugeborenes Kaninchen · ✘ ein junges Eichhörnchen
+2. Wildkaninchen werden **höchstens neun Jahre** alt. Die meisten sterben lange vorher.
+   - Frage: Wie alt wird ein Wildkaninchen höchstens?
+   - ✔ neun Jahre · ✘ genau einen Sommer · ✘ mehr als fünfzig Jahre
 3. Beide lässt man **liegen**. Ein einsames Jungtier ist meist **nicht verlassen**.
    - Frage: Was tust du mit einem gefundenen Junghasen?
    - ✔ liegen lassen und Abstand halten · ✘ mitnehmen und mit Milch füttern · ✘ im Wald an anderer Stelle aussetzen

@@ -73,11 +73,11 @@ Quellen: NABU Bauanleitungen „Starenkasten“
 2. „Stare legen grüne Kräuter ins Nest **gegen Ungeziefer**“ ist nicht sicher belegt. In einer Untersuchung half das Grün den Jungen **nicht**. Vermutlich wirbt das Männchen damit **um ein Weibchen**.
    - Frage: Wozu dient das Grün im Starennest vermutlich?
    - ✔ zum Werben um ein Weibchen · ✘ als Futter für die Jungen · ✘ als Dach gegen Regen
-3. „Ich höre einen **Bussard**, also ist einer da“ kann täuschen. Stare **ahmen nach**: Bussard, Wachtel, Kiebitz, Hund, sogar **Rasenmäher und Klingeltöne**.
-   - Frage: Was solltest du tun, wenn ein Bussardruf aus dem Garten kommt?
-   - ✔ nachsehen, ob dort ein Star sitzt · ✘ sicher sein, dass ein Bussard brütet · ✘ den Rasenmäher abstellen und gehen
+3. Am Berliner Dom schlafen im Sommer bis zu **40.000 Stare** gemeinsam. Wer das sieht, erlebt ein Naturschauspiel mitten in der Stadt.
+   - Frage: Wie viele Stare schlafen dort bis zu gemeinsam?
+   - ✔ bis zu 40.000 · ✘ nur zwei Paare · ✘ eine Milliarde
 
-Quellen: NABU „Vogelporträt Star“; LBV „Star“; US Geological Survey, „Ectoparasitism and the role of green nesting material in the European starling“; Wikipedia „Star“
+Quellen: NABU „Vogelporträt Star“; LBV „Star“; US Geological Survey, „Ectoparasitism and the role of green nesting material in the European starling“; Wikipedia „Star“; Wikipedia „Star (Art)“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Stare finden die Himmelsrichtung nach der **Sonne**. Der Forscher **Gustav Kramer** und sein Team zeigten das um **1950** an dressierten Staren. Die Vögel rechnen dabei den **Lauf der Sonne** mit ein.

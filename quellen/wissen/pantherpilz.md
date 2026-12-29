@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `panther` · Giftpilz: Jedes Wissen hier dien
 1. Der Pantherpilz ist **stark giftig**, giftiger als der Fliegenpilz. Schon **ein einziger Pilz** kann eine schwere Vergiftung auslösen. Mehr als **100 Gramm** frischer Pilz können tödlich sein.
    - Frage: Wie gefährlich ist der Pantherpilz?
    - ✔ Schon ein einziger Pilz kann schwer vergiften. · ✘ Er macht höchstens leichtes Bauchweh. · ✘ Er ist nur für Tiere giftig.
-2. Sein Hut ist **braun** mit vielen **reinweißen Flocken**. Lamellen und Stiel sind **weiß**, der Ring am Stiel ist **glatt**, und unten sitzt eine **Knolle mit abgesetztem Rand**.
+2. Sein Hut ist **braun** mit vielen **reinweißen Flocken**. Lamellen und Stiel sind **weiß**, der Ring am Stiel ist **glatt**, und unten sitzt eine **Knolle mit abgesetztem Rand**. Seine Manschette ist **glatt**, der Hutrand oft **gerieft**. Sein Fleisch **rötet nie**, anders als beim Perlpilz. Seine Manschette sitzt **tiefer** als beim Grauen Wulstling, und die Knolle hat einen **wulstigen Rand**.
    - Frage: Wie sieht der Hut des Pantherpilzes aus?
    - ✔ braun mit reinweißen Flocken · ✘ rot mit weißen Punkten · ✘ grün ohne Flocken
 3. Sein Fleisch bleibt **weiß und rötet nie**. Ein brauner Wulstling, der nirgends rötet, kommt **nie** in den Korb.
@@ -28,17 +28,17 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Panther
 Quellen: BfR „Risiko Pilze“ (Laub- und Nadelwälder, Sandböden bevorzugt); Wikipedia „Pantherpilz“ (Mykorrhizapartner von Laub- und Nadelbäumen, Juni bis November); Wikipedia „Perlpilz“ (Verwechslungsarten); quellen/wissen/fliegenpilz.md (Anfänger lassen beide stehen, dort geprüft).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Perlpilz:** Er **rötet** an Druckstellen und Madengängen, hat eine **geriefte Manschette** und eine Knolle **ohne Rand**. Der Pantherpilz rötet nie, hat eine **glatte Manschette** und einen **gerieften Hutrand**.
-   - Frage: Welche Manschette hat der Pantherpilz?
-   - ✔ eine glatte, ungeriefte · ✘ eine fein geriefte wie der Perlpilz · ✘ eine rote
-2. Die Knolle des Pantherpilzes hat einen **scharf abgesetzten Rand**, wie ein Söckchen über dem Fuß. Dafür muss man den Pilz **ganz herausdrehen**.
-   - Frage: Warum dreht man einen unbekannten Wulstling ganz aus dem Boden?
-   - ✔ damit man die Form der Knolle am Stielende sehen kann · ✘ damit er schneller nachwächst · ✘ damit die Flocken abfallen
+1. Schau dir die **Flocken** an: Beim **Grauen Wulstling** liegen größere, **flache** Reste auf dem Hut, beim Pantherpilz sitzen kleine, reinweiße Flöckchen.
+   - Frage: Wie sehen die Hutreste beim Grauen Wulstling aus?
+   - ✔ größer und flach anliegend · ✘ winzige rote Stacheln, dicht an dicht · ✘ er hat grundsätzlich überhaupt keine
+2. Auch der **Narzissengelbe Wulstling** kann ihm ähneln. Für dich heißt das: Nicht nach der **Hutfarbe** allein gehen, braune und gelbliche Wulstlinge bleiben stehen.
+   - Frage: Welcher weitere Wulstling kann dem Pantherpilz ähneln?
+   - ✔ der Narzissengelbe Wulstling · ✘ der Pfifferling mit seinen dicken Leisten · ✘ der Flockenstielige Hexenröhrling
 3. Auch der **Fliegenpilz** ist ein naher Verwandter. Gelbliche Formen und Pilze mit **abgewaschenen Flocken** sind schwer zu erkennen. Bei Wulstlingen gilt: **im Zweifel stehen lassen.**
    - Frage: Was gilt bei Wulstlingen, wenn du unsicher bist?
    - ✔ stehen lassen · ✘ kochen, das macht sie harmlos · ✘ ein kleines Stück probieren
 
-Quellen: BfR „Risiko Pilze“ (Perlpilz: kein rosa verfärbendes Fleisch beim Pantherpilz, Manschette ungerieft; Pantherpilz: Hutrand gerieft, deutlich abgesetzte Knolle); Wikipedia „Pantherpilz“ („Bergsteigersöckchen“, Flocken bei Regen abgewaschen); quellen/wissen/knollenblaetterpilz.md (Pilz ganz herausdrehen, dort geprüft).
+Quellen: BfR „Risiko Pilze“ (Perlpilz: kein rosa verfärbendes Fleisch beim Pantherpilz, Manschette ungerieft; Pantherpilz: Hutrand gerieft, deutlich abgesetzte Knolle); Wikipedia „Pantherpilz“ („Bergsteigersöckchen“, Flocken bei Regen abgewaschen); quellen/wissen/knollenblaetterpilz.md (Pilz ganz herausdrehen, dort geprüft); Wikipedia „Pantherpilz“ (Verwechslung).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Seine zwei Hauptgifte wirken auf die **Nerven** und in entgegengesetzte Richtungen: **Ibotensäure** regt an, **Muscimol** dämpft. Darum wechseln Vergiftete zwischen **Unruhe, Halluzinationen** und tiefer Benommenheit.
@@ -80,9 +80,9 @@ Quellen: BfR „Risiko Pilze“ (Arzt oder Giftinformationszentrum, alle Mitesse
 Quellen: BfR „Risiko Pilze“ (schwankender Giftgehalt, Muscimol aus Ibotensäure, rettichartiger Geruch); Wikipedia „Pantherpilz“ (Muscimol entsteht beim Trocknen); Wikipedia „Grauer Wulstling“ (Geruch nach Rübe oder Rettich).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Gefährlich ähnlich ist der **Graue Wulstling**: Er hat eine **geriefte** Manschette und graue Töne. Der Pantherpilz hat eine **glatte, tiefer sitzende** Manschette, einen meist **gerieften Hutrand** und eine Knolle mit **wulstigem Rand**.
-   - Frage: Welche Manschette spricht für den Grauen Wulstling und gegen den Pantherpilz?
-   - ✔ eine deutlich geriefte · ✘ eine völlig glatte, tiefe · ✘ gar keine Manschette
+1. Er wächst im Wald, in den auch dein **Hund** läuft. Hat er einen Pilz gefressen, **sofort zum Tierarzt**, nicht erst auf Anzeichen warten.
+   - Frage: Dein Hund hat im Wald einen Pilz gefressen. Was tust du?
+   - ✔ sofort zum Tierarzt · ✘ abwarten, ob er in einigen Stunden krank wird · ✘ ihm Milch zu trinken geben
 2. Fachleute prüfen die Sporen mit **Jodlösung**. Die Sporen des Pantherpilzes **bleiben ungefärbt**, die von Perlpilz und Grauem Wulstling **färben sich blau** (man nennt das amyloid).
    - Frage: Wie reagieren die Sporen des Pantherpilzes auf Jodlösung?
    - ✔ Sie bleiben ungefärbt. · ✘ Sie werden tiefblau. · ✘ Sie werden leuchtend rot.
@@ -90,6 +90,6 @@ Quellen: BfR „Risiko Pilze“ (schwankender Giftgehalt, Muscimol aus Ibotensä
    - Frage: Hilft ein Sporenabdruck, Pantherpilz und Perlpilz zu unterscheiden?
    - ✔ Nein, beide haben weißes Sporenpulver. · ✘ Ja, der Pantherpilz sport schwarz. · ✘ Ja, der Perlpilz sport dunkelbraun.
 
-Quellen: Wikipedia „Grauer Wulstling“ (geriefte Manschette, Vergleich mit Pantherpilz, Sporen weiß und amyloid); Wikipedia „Pantherpilz“ (Sporen inamyloid, Knollenrand, gerieften Hutrand); Wikipedia „Perlpilz“ (Sporenpulver weiß, amyloid).
+Quellen: Wikipedia „Grauer Wulstling“ (geriefte Manschette, Vergleich mit Pantherpilz, Sporen weiß und amyloid); Wikipedia „Pantherpilz“ (Sporen inamyloid, Knollenrand, gerieften Hutrand); Wikipedia „Perlpilz“ (Sporenpulver weiß, amyloid); quellen/wissen/fliegenpilz.md Stufe 5, dort geprüft (easy-dogs „Pilzvergiftung beim Hund“).
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

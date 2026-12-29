@@ -31,7 +31,7 @@ Quellen: LWF Wissen 73, Aas (Licht- bis Halbschattbaumart, konkurrenzschwach; Vo
 1. Der größte Unterschied zum **Gartenapfel**: Beim Wildapfel sind **Blütenstiele, Kelch** und **Blattunterseite kahl**, beim Gartenapfel **dicht wollig behaart**. Dazu kommen die **kleinen, sauren** Früchte. Man prüft immer **mehrere** Merkmale zusammen.
    - Frage: Wie bestimmst du einen Wildapfel am sichersten?
    - ✔ mehrere Merkmale zusammen prüfen: Haare, Fruchtgröße, Geschmack · ✘ nur an der Farbe der Rinde · ✘ nur daran, dass er im Wald steht
-2. Wildapfel und Gartenapfel **kreuzen sich** leicht. Darum gibt es viele **Mischformen**, und nicht jeder Baum lässt sich sicher bestimmen. Selbst mit **Erbgut-Tests** gelingt das nicht immer. Viele „wilde“ Apfelbäume im Wald sind **verwilderte Gartenäpfel** oder Mischlinge.
+2. Wildapfel und Gartenapfel **kreuzen sich** leicht. Darum gibt es viele **Mischformen**, und nicht jeder Baum lässt sich sicher bestimmen. Selbst mit **Erbgut-Tests** gelingt das nicht immer. Viele „wilde“ Apfelbäume im Wald sind **verwilderte Gartenäpfel** oder Mischlinge. Im Wald sind **verwilderte Gartenäpfel** oft häufiger als echte; ein großer, süßer Apfel spricht **gegen** einen Wildapfel. Ob ein Baum echt wild ist, prüfen Fachleute am **Erbgut**; bei einer Untersuchung war etwa **jeder achte** ein Kulturapfel oder nahe dran.
    - Frage: Warum ist nicht jeder Apfelbaum im Wald ein echter Wildapfel?
    - ✔ Viele sind verwilderte Gartenäpfel oder Mischlinge. · ✘ Weil im Wald keine Äpfel wachsen können. · ✘ Weil Wildäpfel immer Birnen tragen.
 3. Die **Wildbirne** trägt kleine **Birnen** und oft echte **Dornen**. Beim Wildapfel wirken manche kurzen Zweige nur **dornig**, weil sie bei wenig Licht **spitz** auslaufen. Das sind **keine echten Dornen**. Am sichersten verrät die **Frucht**, was du vor dir hast: Apfel oder Birne.
@@ -67,15 +67,15 @@ Quellen: LWF Wissen 73, Aas (Gartenapfel aus Zentralasien, Beitrag des Wildapfel
 Quellen: LWF Wissen 73, Aas (roh kaum genießbar, gedörrt oder gekocht schmackhaft); SDW, Faltblatt „Der Wildapfel“ (frisch kaum genießbar, gedörrt oder gekocht essbar; wegen des hohen Pektingehalts als Eindickmittel für Marmelade); Bundesnaturschutzgesetz § 39 Abs. 3 (Handstrauß-Regel: geringe Mengen für den persönlichen Bedarf, nicht in Schutzgebieten) und § 40 Abs. 1 (gebietseigene Gehölze in der freien Natur); LfULG Sachsen „Der Wildapfel“ (Erhaltung über geprüftes, genetisch untersuchtes Pflanzgut). ⚠ Den Gesetzestext auf gesetze-im-internet.de konnte ich heute nicht öffnen; Wortlaut aus Behörden-Material.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Name: **„Holzapfel“**. „Holz“ hieß früher auch **Wald**. Alte Meinung: **„Jeder Apfelbaum im Wald ist ein Holzapfel.“** Prüfen: Das stimmt nicht. Oft sind verwilderte **Gartenäpfel** häufiger als echte Wildäpfel. Ein großer, süßer Apfel spricht **gegen** einen Wildapfel.
-   - Frage: Ein Apfelbaum im Wald trägt große, süße Äpfel. Ist es ein Wildapfel?
-   - ✔ Eher nicht, wahrscheinlich ein verwilderter Gartenapfel. · ✘ Ja, alle Apfelbäume im Wald sind Wildäpfel. · ✘ Ja, Wildäpfel sind immer die süßesten.
+1. Holzäpfel wurden schon **in der Jungsteinzeit** genutzt. Im 17. Jahrhundert gab man sie geschnitten ins **Holzapfelbier**.
+   - Frage: Wohin kamen die Äpfel im 17. Jahrhundert?
+   - ✔ ins Holzapfelbier · ✘ in die Tinte der Mönche · ✘ als Dachschindeln auf die Häuser
 2. Alter Handgriff: Äpfel **dörren**. Früher schnitt man Äpfel in Scheiben oder Ringe und trocknete sie langsam am Ofen. So hielten sie den **ganzen Winter**. Prüfen: Das funktioniert auch heute gut, die Scheiben müssen aber **ganz trocken** sein, sonst **schimmeln** sie. Mehr dazu im **Kochbuch**.
    - Frage: Worauf kommt es beim Dörren von Apfelscheiben an?
    - ✔ Sie müssen ganz trocken werden, sonst schimmeln sie. · ✘ Sie sollen noch feucht in eine fest verschlossene Dose. · ✘ Man dörrt sie in kaltem Wasser.
-3. Alte Regel: **„Ein Apfel ist ein Apfel.“** Prüfen: Für den Naturschutz gilt das nicht. Der Wildapfel ist eine **eigene, heimische Art** mit eigenem Erbgut. Wer ihn mit Gartenäpfeln vermischt, verliert ein Stück **Natur, das nicht zurückkommt**.
-   - Frage: Warum ist es wichtig, echte Wildäpfel zu erhalten?
-   - ✔ Sie sind eine eigene heimische Art mit eigenem Erbgut. · ✘ Weil sie größere Äpfel tragen als Gartenäpfel. · ✘ Das ist nicht wichtig, es gibt genug Apfelsorten.
+3. Seine kurzen Seitentriebe **verdornen** oft. Darum beim Pflücken **Handschuhe** und Vorsicht.
+   - Frage: Was ist an den Kurztrieben oft?
+   - ✔ sie verdornen · ✘ sie tragen Honig · ✘ sie leuchten nachts
 
 Quellen: LWF Wissen 73, Aas (in vielen Regionen verwilderte Kulturäpfel weit häufiger als echte Wildäpfel; Wildapfel-Früchte max. 4 cm, Kulturapfel über 4 cm und süß; anhaltende Introgression beeinträchtigt die genetische Identität); Wikipedia „Holzapfel“ (Name, „Holz“ für Wald); Stiftung Warentest „Dörrautomaten im Test: Gut Ding will Weile haben“ (Wasserentzug nimmt Schimmel die Lebensgrundlage; Probe im Beutel: beschlägt er, nachtrocknen; ältere Vorräte auf Schimmel prüfen). Als kleine Beigabe: Der Wildapfel war **Baum des Jahres 2013**.
 
@@ -83,13 +83,13 @@ Quellen: LWF Wissen 73, Aas (in vielen Regionen verwilderte Kulturäpfel weit h�
 1. Forscher haben in Deutschland **244 Vorkommen** mit zusammen rund **5600 Bäumen** erfasst, 8 von 10 gelten als **bedroht**. In **Bayern** sind es nur wenige Dutzend Bäume, die größten Reste an der **Lechmündung**.
    - Frage: Wie steht es um den Wildapfel in Deutschland?
    - ✔ Es gibt nur wenige, meist bedrohte Vorkommen. · ✘ Er ist der häufigste Baum in jedem Wald. · ✘ Er ist ausgestorben.
-2. Ob ein Baum **echt wild** ist, prüfen Fachleute am **Erbgut**. Bei einer Untersuchung von 783 Bäumen war etwa **jeder achte** ein Kulturapfel oder nahe dran, manche waren sogar **Wildbirnen**. Findest du einen Baum mit **kleinen, sauren** Äpfeln und **kahlen** Blättern, **melde** ihn dem **Forstamt** oder einer Naturschutzgruppe.
-   - Frage: Du findest einen möglichen echten Wildapfel. Was ist richtig?
-   - ✔ melden, damit Fachleute ihn am Erbgut prüfen können · ✘ selbst sicher bestimmen und sofort Zweige abschneiden · ✘ fällen, damit Platz für Fichten ist
+2. Auf der **Schwäbischen Alb** gibt man ein wenig von den herben Früchten als **Würze in feine Apfelsäfte**.
+   - Frage: Wozu nimmt man die herben Früchte dort?
+   - ✔ als Würze für Apfelsaft · ✘ als süßen Brotaufstrich ohne Kochen · ✘ als Farbe für die Haustüren
 3. Wildäpfel werden etwa **100 Jahre** alt und brauchen **Licht**. Förster nehmen **bedrängende Nachbarbäume** vorsichtig heraus. Zur Rettung zieht man Nachkommen geprüfter Bäume auch in **Erhaltungsplantagen**, in Bayern in Laufen und Übersee.
    - Frage: Wie hilft man seltenen Wildäpfeln?
    - ✔ Licht schaffen und Nachkommen in Erhaltungsplantagen ziehen · ✘ dicht daneben schnell wachsende Fichten pflanzen · ✘ alle Äste absägen
 
-Quellen: LWF Wissen 73 „Verbreitung, Genetik und Erhaltungsstrategien des Wildapfels in Deutschland und in Bayern“ (244 Vorkommen, 5641 Bäume, 81 Prozent bedroht, Lechmündung, Gentest an 783 Bäumen, 12 Prozent kulturnah, Verwechslung mit Wildbirne, Erhaltungsplantagen Laufen und Übersee) und Aas (etwa 100 Jahre, Lichtbedarf).
+Quellen: LWF Wissen 73 „Verbreitung, Genetik und Erhaltungsstrategien des Wildapfels in Deutschland und in Bayern“ (244 Vorkommen, 5641 Bäume, 81 Prozent bedroht, Lechmündung, Gentest an 783 Bäumen, 12 Prozent kulturnah, Verwechslung mit Wildbirne, Erhaltungsplantagen Laufen und Übersee) und Aas (etwa 100 Jahre, Lichtbedarf); Wikipedia „Holzapfel“.
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

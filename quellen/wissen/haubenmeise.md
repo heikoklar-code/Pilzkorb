@@ -31,7 +31,7 @@ Quellen: NABU „Vogelporträt Haubenmeise“; Wikipedia „Haubenmeise“ (Brut
 1. Die **Tannenmeise** lebt auch im Nadelwald, kann ein kleines Häubchen zeigen, hat aber einen **schwarzen Kopf** und einen **weißen Nackenfleck**.
    - Frage: Welche Meise hat den weißen Fleck im Nacken?
    - ✔ die Tannenmeise · ✘ die Haubenmeise · ✘ keine Meise
-2. Ihr Ruf klingt **rollend**, etwa wie „**dürr-dürr**“. Oft hört man sie, bevor man sie sieht.
+2. Ihr Ruf klingt **rollend**, etwa wie „**dürr-dürr**“. Oft hört man sie, bevor man sie sieht. Sie kommt nur **selten** ans Futterhaus; am sichersten findest du sie mit dem **Ohr**.
    - Frage: Wie ruft die Haubenmeise?
    - ✔ rollend, wie „dürr-dürr“ · ✘ wie „kuckuck“ · ✘ tief wie „uhu“
 3. Die **Haube** bleibt ein sicheres Zeichen. Kopf und Bauch sind **nicht gelb und nicht blau** wie bei Kohl- und Blaumeise.
@@ -67,17 +67,17 @@ Quellen: BirdLife Österreich „Haubenmeise“; Wikipedia „Haubenmeise“
 Quellen: BirdLife Österreich „Haubenmeise“; Wikipedia „Haubenmeise“; NABU „Vogelporträt Haubenmeise“ und Nistkasten-Hinweise
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Morsches Holz muss weg, damit der Wald **ordentlich** ist“ ist ein **Irrtum**. Gerade in morschen Stümpfen zimmert die Haubenmeise ihre Kinderstube.
-   - Frage: Was nimmt man ihr, wenn man alle morschen Stümpfe wegräumt?
-   - ✔ den Platz für ihre selbstgebaute Höhle · ✘ ihr einziges Trinkwasser · ✘ ihren Schutz vor dem Regen beim Fliegen
-2. „Meisen kommen alle ans **Futterhaus**. Sehe ich dort keine Haubenmeise, gibt es keine“ stimmt **nicht**. Sie kommt selten und scheu. Sicherer findest du sie mit dem **Ohr**.
-   - Frage: Wie prüfst du am besten, ob Haubenmeisen da sind?
-   - ✔ auf ihren rollenden Ruf im Nadelwald achten · ✘ nur am Futterhaus auf sie warten · ✘ nachts die Nistkästen öffnen
-3. „Haubenmeisen gibt es nur im **tiefen Bergwald**“ ist **falsch**. Auch in **Parks und Gärten** leben sie, wenn dort **genug Nadelbäume** stehen.
-   - Frage: Kann die Haubenmeise im Garten oder Park leben?
-   - ✔ Ja, wenn genug Nadelbäume da sind. · ✘ Nein, nur oberhalb der Baumgrenze. · ✘ Ja, aber nur ganz ohne Nadelbäume.
+1. Im Frühling und Sommer jagt sie vor allem **Spinnen und Insekten**, ab dem Spätsommer mehr **Samen** von Nadelbäumen.
+   - Frage: Was frisst sie ab dem Spätsommer zusätzlich?
+   - ✔ Samen von Nadelbäumen · ✘ Äpfel vom Obstbaum · ✘ nur Fische aus dem Bach
+2. Haubenmeisen führen eine **Dauerehe**: Ein Paar bleibt zusammen. Siehst du eine, ist die zweite oft nicht weit.
+   - Frage: Wie leben Haubenmeisen-Paare?
+   - ✔ sie bleiben dauerhaft zusammen · ✘ sie wechseln jede Woche den Partner · ✘ sie leben in Riesenschwärmen ohne Paare
+3. Ihr **Gesang** besteht aus verschiedenen **spitzen Tönen**. Lerne ihn, dann findest du sie im Nadelwald auch ohne Sicht.
+   - Frage: Wie klingt ihr Gesang?
+   - ✔ aus verschiedenen spitzen Tönen · ✘ wie ein tiefes Brummen · ✘ wie das Bellen eines Hundes
 
-Quellen: NABU „Vogelporträt Haubenmeise“; BirdLife Österreich „Haubenmeise“
+Quellen: NABU „Vogelporträt Haubenmeise“; BirdLife Österreich „Haubenmeise“; Wikipedia „Haubenmeise“; NABU „Haubenmeise“ (Vogelporträt).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das Weibchen brütet **13 bis 16 Tage** und wird dabei vom **Männchen gefüttert**. Die Jungen bleiben **18 bis 22 Tage** im Nest.

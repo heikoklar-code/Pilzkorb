@@ -67,17 +67,17 @@ Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“ (Larvenzeit, m
 Quellen: Sächsisches Landesamt „Nützlinge: Schwebfliegen“ (Eier 1 mm, weiß, nahe Blattlauskolonien; Überwinterung als Weibchen in Ritzen, Hecken, Rinde oder als Larve oder Puppe im Laub); LfL Merkblatt „Schwebfliegen“ (Blüten, Verzicht auf Pflanzenschutzmittel); Wikipedia „Hainschwebfliege“ (Doldenblüten)
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alte Regel: **„Was gelb-schwarz ist, sticht.“** Das ist **halb richtig**. Wespen und Bienen stechen, aber die vielen **Schwebfliegen** sind **harmlos**. Wer sie kennt, muss nicht nach jedem gelb-schwarzen Tier schlagen.
-   - Frage: Stimmt die alte Regel „Was gelb-schwarz ist, sticht“?
-   - ✔ Nur halb, Schwebfliegen sind gelb-schwarz und harmlos. · ✘ Ja, immer. · ✘ Nein, gelb-schwarz gestreifte Tiere können niemals jemanden stechen.
-2. Ein alter Gärtnerbrauch ist, **Dill** und andere Kräuter zwischen das **Gemüse** zu säen und auch mal **blühen** zu lassen. Das hat einen wahren Kern: Ihre flachen Blüten locken **Nützlinge** wie Schwebfliegen an, deren Larven Blattläuse fressen.
-   - Frage: Warum lohnt sich blühender Dill zwischen dem Gemüse?
-   - ✔ Er lockt Schwebfliegen an, deren Larven Blattläuse fressen. · ✘ Er macht das Gemüse größer. · ✘ Er vertreibt alle Insekten.
+1. Ihre Flügel schlagen **bis zu 300 Mal in der Sekunde**, so bleibt sie in der Luft stehen.
+   - Frage: Wie oft schlagen ihre Flügel pro Sekunde?
+   - ✔ bis zu 300 Mal · ✘ etwa dreimal in der Minute · ✘ gar nicht, sie gleitet nur
+2. Manche Larven leben im Wasser oder in feuchtem Schlamm und atmen durch ein **ausziehbares Rohr**: die **Rattenschwanzlarve**. Kein Grund, sie zu töten.
+   - Frage: Womit atmet die Rattenschwanzlarve?
+   - ✔ durch ein ausziehbares Atemrohr · ✘ mit zwei großen Lungen wie wir · ✘ durch ihre Fühler
 3. In alter Zeit glaubte man, **Bienen entstünden aus toten Rindern**. Vermutlich sah man **Mistbienen**, deren Larven in Fäulnis leben. Die Lehre: **Genau hinschauen** und die zwei Flügel zählen, bevor man urteilt.
    - Frage: Was lernt man aus dem alten Glauben, Bienen kämen aus toten Rindern?
    - ✔ Genau hinschauen: Es waren wohl Mistbienen, also Fliegen. · ✘ Dass Bienen wirklich aus Rindern kommen. · ✘ Dass Rinder Honig machen.
 
-Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“; NABU „Biene, Wespe oder Schwebfliege?“; Sächsisches Landesamt „Wichtige Blattlausantagonisten“; Wikipedia „Hainschwebfliege“ und „Mistbiene“
+Quellen: LfL Merkblatt „Schwebfliegen in der Agrarlandschaft“; NABU „Biene, Wespe oder Schwebfliege?“; Sächsisches Landesamt „Wichtige Blattlausantagonisten“; Wikipedia „Hainschwebfliege“ und „Mistbiene“; Wikipedia „Schwebfliegen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Nicht jede Schwebfliegen-Larve frisst Läuse: Manche leben in **Blumenzwiebeln** (Narzissen-Schwebfliege), in **morschem Holz**, in Jauche oder sogar in **Ameisen- und Hummelnestern**. So verschieden wie die Larven sind, so verschiedene Lebensräume braucht die Familie.

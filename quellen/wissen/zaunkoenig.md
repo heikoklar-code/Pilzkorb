@@ -21,7 +21,7 @@ Quellen: NABU „Zaunkönig“ (Vogelporträt, etwa 10 cm, unter 12 Gramm, Schw�
 2. Das **Männchen** baut gleich mehrere **kugelige Nester** aus Moos, Laub und Halmen mit einem **Eingang an der Seite**, manchmal bis zu zwölf. Das **Weibchen** wählt eines aus und polstert es mit Federn und Moos.
    - Frage: Wer sucht beim Zaunkönig das Nest aus?
    - ✔ das Weibchen, unter mehreren Nestern des Männchens · ✘ das Männchen ganz allein · ✘ der Kuckuck
-3. Die Brutzeit ist etwa von **April bis Juli**. Das Weibchen legt 5 bis 7 winzige Eier. Die Nester liegen gut versteckt in **Reisighaufen, Wurzeltellern, Efeu, Hecken und Holzstapeln**.
+3. Die Brutzeit ist etwa von **April bis Juli**. Das Weibchen legt 5 bis 7 winzige Eier. Die Nester liegen gut versteckt in **Reisighaufen, Wurzeltellern, Efeu, Hecken und Holzstapeln**. Auch der **alte Holzstapel** am Haus ist ein beliebter Brutplatz: Im Frühling vorsichtig Holz holen.
    - Frage: Wo baut der Zaunkönig gern sein Nest?
    - ✔ gut versteckt in Reisighaufen, Efeu oder Holzstapeln · ✘ offen auf dem Rasen · ✘ auf der Spitze einer hohen Fichte
 
@@ -70,14 +70,14 @@ Quellen: PH St. Gallen „Totholzhaufen“; naturadb „Zaunkönig“; NABU „V
 1. **Osterfeuer** sind ein alter Brauch. Aber in aufgeschichteten Reisighaufen brüten oft schon **Zaunkönig und Rotkehlchen**, und **Igel** schlafen darin. Darum: den Haufen **erst kurz vor dem Feuer aufschichten** oder am Tag des Feuers **vorsichtig umschichten**. Alte Haufen, die lange lagen, gar nicht anzünden.
    - Frage: Wie macht man ein Osterfeuer, ohne Tiere zu verbrennen?
    - ✔ das Holz erst kurz vorher aufschichten oder am Tag umschichten · ✘ einen alten Haufen vom Winter anzünden · ✘ ganz früh anzünden, dann sind die Tiere noch wach
-2. Früher galt: **„Im Herbst wird der Garten ordentlich aufgeräumt.“** Für den Zaunkönig ist das ein **Irrtum**. Liegen gelassenes Laub, stehen gelassene Stängel und eine **„wilde Ecke“** mit Reisig geben ihm Futter und Schutz im Winter.
-   - Frage: Ist das gründliche Aufräumen des Gartens im Herbst gut für den Zaunkönig?
-   - ✔ Nein, Laub, Stängel und Reisig helfen ihm durch den Winter. · ✘ Ja, er liebt kahle Beete. · ✘ Ja, dann findet er mehr Körner.
-3. Der alte **Holzstapel** am Haus ist ein beliebter Brutplatz. Wer im Frühling und Sommer Holz holt, nimmt es **von einer Seite** und schaut vorher, ob ein Nest darin steckt. Besetzte Nester bleiben in Ruhe, bis die Jungen ausgeflogen sind. Die Sage vom Zaunkönig, der als „König der Vögel“ im Gefieder des Adlers mitflog, erzählen die Brüder Grimm.
-   - Frage: Du holst im Mai Holz vom Stapel. Worauf achtest du?
-   - ✔ vorher nach Nestern schauen und Nester in Ruhe lassen · ✘ den ganzen Stapel schnell umwerfen · ✘ ein Nest einfach behutsam nehmen und ein Stück weiter abstellen
+2. Er frisst vor allem Spinnen und Insekten, ab und zu aber auch **Beeren** und sogar **Kaulquappen**.
+   - Frage: Was frisst er ab und zu auch?
+   - ✔ Beeren und sogar Kaulquappen · ✘ große Fische aus dem See · ✘ nur Körner vom Futterhaus
+3. Draußen lebt ein Zaunkönig im Schnitt nur **drei bis vier Jahre**. Jede Brut zählt also.
+   - Frage: Wie alt wird ein Zaunkönig im Schnitt?
+   - ✔ drei bis vier Jahre · ✘ zwanzig bis dreißig · ✘ nur ein paar Stunden
 
-Quellen: NABU „Osterfeuer nicht unbedacht entzünden“; LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44; Brüder Grimm „Der Zaunkönig“.
+Quellen: NABU „Osterfeuer nicht unbedacht entzünden“; LANUV NRW, Pressemitteilungen Osterfeuer 2022 und 2024; NABU „Vogelfreundlicher Garten“; PH St. Gallen „Totholzhaufen“; Bundesnaturschutzgesetz § 44; Brüder Grimm „Der Zaunkönig“; Wikipedia „Zaunkönig“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Ein harter Winter mit langem Frost und Schnee kann in einer Gegend **bis zu 80 Prozent** der Zaunkönige töten. Meist holen sie das in **einigen Jahren** auf, weil ein Männchen mehrere Weibchen haben kann und zwei Bruten möglich sind. **Nistkästen** als Schlafplatz im Winter hängen lassen.

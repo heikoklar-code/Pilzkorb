@@ -47,11 +47,11 @@ Quellen: NABU „Der Regenwurm“ (Kompostwurm 4 bis 14 cm, rot mit gelblichen R
 2. Die senkrechten Gänge des Tauwurms lassen **Regenwasser schnell versickern** und speichern es im Boden. **Wurzeln** wachsen in den Gängen leichter in die Tiefe. Mehr Würmer bedeuten einen fruchtbareren Boden.
    - Frage: Wie helfen die Gänge des Tauwurms dem Boden?
    - ✔ Regen versickert besser, und Wurzeln wachsen tiefer. · ✘ Der Boden trocknet schneller aus. · ✘ Gar nicht, die Gänge schaden den Wurzeln.
-3. Jeder Regenwurm ist **Männchen und Weibchen zugleich**, braucht aber trotzdem einen Partner. Geschlechtsreife Würmer haben einen verdickten **Gürtel**. Daraus entsteht ein **zitronenförmiger Kokon**, etwa so groß wie ein Weizenkorn, in dem die Jungen heranwachsen.
-   - Frage: Was entsteht aus dem Gürtel des Regenwurms?
-   - ✔ ein Kokon mit den Jungen · ✘ ein zweiter Kopf · ✘ eine harte Schale, in der der ganze Wurm den Winter verbringt
+3. Jedes Körperglied trägt **kurze Borsten**, mit denen sich der Wurm im Gang festhält. Darum lässt er sich schwer herausziehen.
+   - Frage: Womit hält sich der Wurm im Gang fest?
+   - ✔ mit kurzen Borsten · ✘ mit Saugnäpfen wie ein Krake · ✘ mit kleinen Haken aus Eisen
 
-Quellen: LfL Bayern, Merkblatt „Regenwürmer in bayerischen Ackerböden“ (drei Lebensformen, Röhren des Tauwurms, Versickerung); NABU „Der Regenwurm“ (Zwitter, Gürtel, Kokon); Kanton Solothurn „Regenwürmer“
+Quellen: LfL Bayern, Merkblatt „Regenwürmer in bayerischen Ackerböden“ (drei Lebensformen, Röhren des Tauwurms, Versickerung); NABU „Der Regenwurm“ (Zwitter, Gürtel, Kokon); Kanton Solothurn „Regenwürmer“; Wikipedia „Regenwürmer“; Folgerung zum Herausziehen allgemein bekannt ⚠.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. **Laub und Pflanzenreste** im Herbst als **Mulch** auf den Beeten lassen. Sie sind Futter und Schutz für Regenwürmer und bewahren den Boden vor starkem Frost.

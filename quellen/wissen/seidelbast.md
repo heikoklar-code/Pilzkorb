@@ -47,11 +47,11 @@ Quellen: Wikipedia „Kornelkirsche“ (goldgelbe Blüte vor dem Laub, länglich
 2. **Vögel** wie Rotkehlchen und Drosseln holen die Beeren und **verbreiten die Kerne**. Sie vertragen, was für **Menschen sehr giftig** bleibt.
    - Frage: Ein Rotkehlchen frisst Seidelbastbeeren. Was heißt das für dich?
    - ✔ nichts, für Menschen bleiben sie sehr giftig · ✘ dann sind sie auch für Menschen essbar · ✘ dann sind sie nur noch halb so giftig
-3. Alle europäischen Seidelbast-Arten sind nach der **Bundesartenschutzverordnung besonders geschützt**. Man darf sie **nicht pflücken, nicht ausgraben** und nicht beschädigen.
-   - Frage: Darfst du einen wilden Seidelbast für deinen Garten ausgraben?
-   - ✔ Nein, er ist besonders geschützt. · ✘ Ja, giftige Pflanzen darf man immer mitnehmen. · ✘ Ja, wenn man ihn nur halb ausgräbt.
+3. Seine Samen keimen erst **nach einer Kälteperiode**. So wartet der Keimling den Winter ab und startet im Frühjahr.
+   - Frage: Was brauchen Seidelbast-Samen zum Keimen?
+   - ✔ eine Kälteperiode · ✘ kochendes Wasser · ✘ Dunkelheit in einem Glas
 
-Quellen: Wikipedia „Echter Seidelbast“ (Kelch statt Krone, Blüten am Stamm über Blattnarben, Bestäuber, Verbreitung durch Vögel); Bundesartenschutzverordnung, Anlage 1 („Daphne spp.“, besonders geschützt); Bundesnaturschutzgesetz § 44 Abs. 1.
+Quellen: Wikipedia „Echter Seidelbast“ (Kelch statt Krone, Blüten am Stamm über Blattnarben, Bestäuber, Verbreitung durch Vögel); Bundesartenschutzverordnung, Anlage 1 („Daphne spp.“, besonders geschützt); Bundesnaturschutzgesetz § 44 Abs. 1; link.springer.com 10.1007/s12224-021-09389-5 (Kältestratifikation).
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Wer Teile des Seidelbasts in den Mund nimmt, spürt meist schnell ein **starkes Brennen** in Mund und Rachen. Lippen und Mund können **anschwellen**. Dann folgen **Übelkeit, Erbrechen, Bauchschmerzen und Durchfall**. Bei **Kindern** sind **Krampfanfälle** möglich.

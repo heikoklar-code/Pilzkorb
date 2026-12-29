@@ -41,7 +41,7 @@ Quellen: NABU „Vogelporträt Graureiher“.
 Quellen: NABU „Vogelporträt Graureiher“ (Flugbild gegenüber Kranich und Storch, verwandte Reiher).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Ein Graureiher braucht am Tag etwa **350 bis 500 Gramm** Nahrung. Er jagt vor allem im **flachen Wasser bis 60 cm Tiefe**. Im Herbst und Winter fängt er auch **Mäuse** auf Wiesen und Feldern.
+1. Ein Graureiher braucht am Tag etwa **350 bis 500 Gramm** Nahrung. Er jagt vor allem im **flachen Wasser bis 60 cm Tiefe**. Im Herbst und Winter fängt er auch **Mäuse** auf Wiesen und Feldern. Ein Gartenteich mit **steilen Rändern** und Verstecken schützt die Fische.
    - Frage: Bis zu welcher Wassertiefe jagt der Graureiher vor allem?
    - ✔ bis etwa 60 cm · ✘ bis etwa 3 Meter · ✘ nur bis 2 cm
 2. Die Brut dauert **25 bis 28 Tage**. Mit etwa **30 Tagen** klettern die Jungen auf Äste neben dem Nest, fliegen können sie erst mit **6 bis 8 Wochen**. Ein junger Reiher im Geäst ist also **kein Notfall**.
@@ -54,9 +54,9 @@ Quellen: NABU „Vogelporträt Graureiher“ (Flugbild gegenüber Kranich und St
 Quellen: Staatliche Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Nahrungsmenge, Wassertiefe, Brut- und Nestlingszeit, Wintersterblichkeit); LWL Westfalen, Beitrag „Der Graureiher“ (Bestandseinbrüche nach strengen Wintern).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Der Reiher watet bis etwa **60 cm** tief. Ein Gartenteich mit **steilen Rändern** und tiefem Wasser bietet ihm kaum einen Stand, und **Verstecke** wie Röhren oder dichte Wasserpflanzen schützen die Fische zusätzlich.
-   - Frage: Wie baust du einen Teich, in dem der Reiher schlecht fischen kann?
-   - ✔ mit steilen Rändern, tiefem Wasser und Verstecken · ✘ mit breiten flachen Ufern und ganz ohne Pflanzen · ✘ mit hellem Boden und einer Lampe in der Nacht
+1. Ein beringter Graureiher wurde **35 Jahre** alt. Ein Reiher am Teich kann also über viele Jahre wiederkommen.
+   - Frage: Wie alt wurde ein beringter Reiher?
+   - ✔ 35 Jahre · ✘ nur ein halbes Jahr · ✘ über 300 Jahre
 2. Ein **Netz** über dem Teich spannt man **straff und gut sichtbar**, damit sich weder Reiher noch Frösche, Igel oder Vögel **verfangen**. Regelmäßig nachsehen.
    - Frage: Worauf achtest du bei einem Teichnetz?
    - ✔ straff, gut sichtbar und regelmäßig kontrolliert · ✘ locker, fast unsichtbar und nie angefasst · ✘ mit Stacheldraht am Rand und unter Strom
@@ -64,20 +64,20 @@ Quellen: Staatliche Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (N
    - Frage: Darfst du einen Reiher töten, der Fische aus deinem Gartenteich holt?
    - ✔ Nein, dafür gelten strenge Jagdregeln. · ✘ Ja, jederzeit und mit jedem Mittel. · ✘ Ja, wenn du es abends im Stillen tust.
 
-Quellen: Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Wassertiefe); Bundesjagdgesetz § 2; Verordnung zur Ausführung des Bayerischen Jagdgesetzes § 19 Abs. 2. Teich und Netz: ⚠ allgemeine Praxis des Teichschutzes.
+Quellen: Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Wassertiefe); Bundesjagdgesetz § 2; Verordnung zur Ausführung des Bayerischen Jagdgesetzes § 19 Abs. 2. Teich und Netz: ⚠ allgemeine Praxis des Teichschutzes; Wikipedia „Graureiher“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Der alte Name **Fischreiher** zeigt die alte Feindschaft. In den 1940er und 1950er Jahren wurden Reiher geschossen und Gelege zerstört. In Westfalen gab es 1964 nur noch **218 Brutpaare**. Nach ganzjähriger Schonung ab 1975 waren es 1994 fast **1.700**.
    - Frage: Was half dem Graureiher in Westfalen, sich zu erholen?
    - ✔ die ganzjährige Schonung · ✘ das Aussetzen von Zootieren · ✘ das Füttern mit Brot
-2. „Reiher stehen nur am Wasser“ stimmt **nicht**. Er lauert oft auf **Wiesen und Äckern** auf Mäuse. Seine Kolonien liegen manchmal bis zu **30 km** von großen Gewässern entfernt.
-   - Frage: Ein Reiher steht reglos auf einer Wiese weit vom Wasser. Was tut er wohl?
-   - ✔ Er lauert auf Mäuse. · ✘ Er hat sich verirrt und ist krank. · ✘ Er brütet dort im Gras seine Eier aus.
+2. In der Reiherkolonie geht es **laut und streitlustig** zu. Ein Lärm in den Baumkronen verrät oft, wo sie brüten.
+   - Frage: Wie ist es in einer Reiherkolonie?
+   - ✔ laut und streitlustig · ✘ völlig still wie in der Kirche · ✘ nur ein einziger Vogel wohnt dort
 3. „Geschützte Art heißt: Die Zahl wächst immer weiter“ ist ein **Irrtum**. In Westfalen pendelte sie sich nach der Erholung ein, und nach den strengen Wintern 2008/09 und 2009/10 fiel sie wieder deutlich. Bestände **schwanken mit Wintern und Futter**.
    - Frage: Was zeigen die Zählungen nach der Erholung des Reihers?
    - ✔ Der Bestand schwankt und wächst nicht endlos. · ✘ Der Bestand verdoppelt sich jedes Jahr neu. · ✘ Der Bestand bleibt auf die Zahl genau gleich.
 
-Quellen: LWL Westfalen, Beitrag „Der Graureiher“ (Verfolgung, Brutpaarzahlen, Schonzeit, spätere Entwicklung); Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Mäusejagd, Entfernung der Kolonien).
+Quellen: LWL Westfalen, Beitrag „Der Graureiher“ (Verfolgung, Brutpaarzahlen, Schonzeit, spätere Entwicklung); Vogelschutzwarte Hessen, Artensteckbrief „Graureiher“ (Mäusejagd, Entfernung der Kolonien); Wikipedia „Graureiher“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Reiher hat **Puderdunen**: besondere Federn, die ständig nachwachsen und zu einem **fettigen Pulver** zerfallen. Es hilft gegen Nässe und Schmutz. So bleibt das Gefieder trotz Fischfang in gutem Zustand.

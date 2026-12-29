@@ -5,7 +5,7 @@ Kategorie: Am Bach · Bild im Spiel: `signalkrebs` · Eingewandert aus Nordameri
 1. Der Signalkrebs hat am Gelenk der Scheren einen **weißen bis türkisen Fleck**, wie ein kleines Signal. Sein Panzer fühlt sich **glatt** an, und die Unterseite der Scheren ist **rot**. Er wird bis etwa **16 cm** lang und ist braun bis oliv gefärbt.
    - Frage: Woran erkennst du einen Signalkrebs am besten?
    - ✔ am weißen bis türkisen Fleck am Scherengelenk · ✘ an seinen kurzen gelben Fühlern · ✘ an kräftig blauen Punkten entlang des ganzen Schwanzes
-2. Der Signalkrebs steht auf der **EU-Liste invasiver Arten** (Verordnung 1143/2014). Er darf **nicht ausgesetzt**, nicht gehalten, nicht gezüchtet und **nicht lebend weitergegeben** oder an einen anderen Ort gebracht werden.
+2. Der Signalkrebs steht auf der **EU-Liste invasiver Arten** (Verordnung 1143/2014). Er darf **nicht ausgesetzt**, nicht gehalten, nicht gezüchtet und **nicht lebend weitergegeben** oder an einen anderen Ort gebracht werden. Fangen darfst du sie nur mit **Erlaubnis**; getötet wird nur in **sprudelnd kochendem Wasser**.
    - Frage: Was ist mit einem lebenden Signalkrebs verboten?
    - ✔ ihn auszusetzen, zu halten oder lebend weiterzugeben · ✘ ihn im Bach zu fotografieren · ✘ ihn einer Fachstelle zu melden
 3. Krebse fangen darf nur, wer das **Fischereirecht** hat oder einen Erlaubnisschein dafür. Das gilt auch für den Signalkrebs. ⚠ Wie und womit man ihn fangen darf, regelt jedes Bundesland anders. In Sachsen und Rheinland-Pfalz zum Beispiel darf ihn nur der Fischereiberechtigte selbst fangen (Inhaber oder Pächter des Fischereirechts), in Sachsen mit Krebsreusen.
@@ -28,9 +28,9 @@ Quellen: Wikipedia „Signalkrebs“; Artsteckbrief Signalkrebs des Anglerverban
 Quellen: Wikipedia „Signalkrebs“; Amt der NÖ Landesregierung „Gebietsfremde Krebsarten verdrängen heimische Flusskrebse“; Landesamt Sachsen „Flusskrebse: Biologie und Bestimmung“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der **Edelkrebs** (Stufe 2) hat hinter der Nackenfurche seitlich einen **stumpfen Dorn**, sein Panzer ist rau. Der Signalkrebs hat dort **keine Dornen**, sein Panzer ist glatt. Beide haben **rote Scherenunterseiten**, daran allein kann man sie nicht unterscheiden.
-   - Frage: Was unterscheidet den Signalkrebs vom Edelkrebs am Panzer?
-   - ✔ Der Signalkrebs hat einen glatten Panzer ohne Dornen hinter der Nackenfurche. · ✘ Nur der Signalkrebs hat rote Scherenunterseiten. · ✘ Der Edelkrebs hat einen weißen Fleck am Scherengelenk.
+1. Signalkrebs-**Männchen** sind mit etwa **16 cm** größer als die Weibchen (etwa 12 cm).
+   - Frage: Wer ist größer, Männchen oder Weibchen?
+   - ✔ die Männchen · ✘ die Weibchen · ✘ beide sind immer genau gleich groß
 2. Der weiße Fleck am Scherengelenk **fehlt manchmal**. Dann hilft die **Tastprobe**: Der Signalkrebs ist der einzige Flusskrebs bei uns mit ganz **glattem Panzer**. Nimm das Tier dazu nur vorsichtig von hinten am Rücken, dann erreichen es die Scheren nicht.
    - Frage: Wie erkennst du einen Signalkrebs, wenn der weiße Fleck fehlt?
    - ✔ am ganz glatten Panzer · ✘ am Geruch nach Fisch · ✘ an der Zahl seiner Beine
@@ -60,19 +60,19 @@ Quellen: Landesamt Sachsen „Krebspest“ 2022 (Erreger, Sporen, Überlebensdau
 2. Ausrüstung wird so **keimfrei**: reinigen und **2 Tage in der Sonne** trocknen, kurz **auskochen** oder ein geprüftes Desinfektionsmittel nehmen. Kurzes Abspülen reicht nicht.
    - Frage: Welche Reinigung hilft gegen Krebspest an Ausrüstung?
    - ✔ gründlich säubern und zwei Tage in der Sonne trocknen · ✘ kurz im nächsten klaren Bach abspülen · ✘ nass in einem dunklen Sack aufbewahren
-3. Ein **erlaubt** gefangener Signalkrebs ist ein guter Speisekrebs. Er wird nie lebend umgesetzt und darf nur in **stark sprudelnd kochendem Wasser** getötet werden, das ihn ganz bedeckt. ⚠ Fang nur mit Fischereirecht oder Erlaubnis.
-   - Frage: Wie dürfen Krebse in Deutschland getötet werden?
-   - ✔ in stark sprudelnd kochendem Wasser · ✘ langsam in kaltem Wasser erhitzen · ✘ lebend im Gefrierfach einfrieren
+3. Der Signalkrebs ist ein **Allesfresser**: Er frisst Wasserinsekten-Larven, Schnecken und Muscheln, Pflanzen und Laub.
+   - Frage: Was frisst der Signalkrebs?
+   - ✔ fast alles, Tiere und Pflanzen · ✘ nur frisches Brot · ✘ ausschließlich Sand vom Grund
 
-Quellen: Landesamt Sachsen „Krebspest“ 2022 (Probenahme, Desinfektion); Tierschutz-Schlachtverordnung § 12; EU-Verordnung 1143/2014; Landesamt Sachsen „Invasive Krebse: Recht“
+Quellen: Landesamt Sachsen „Krebspest“ 2022 (Probenahme, Desinfektion); Tierschutz-Schlachtverordnung § 12; EU-Verordnung 1143/2014; Landesamt Sachsen „Invasive Krebse: Recht“; Wikipedia „Signalkrebs“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Krebse essen hat **Tradition**, früher waren es Edelkrebse. Der Gedanke „**wegessen löst das Problem**“ ist aber ein Irrtum: Selbst mit großem Aufwand sinkt meist nur die Zahl, der Bestand bleibt.
    - Frage: Kann man Signalkrebse einfach wegfischen?
    - ✔ Meist nicht, sie werden nur etwas weniger. · ✘ Ja, eine Reuse leert den Bach in einer Nacht. · ✘ Ja, wenn man nur die kleinsten herausnimmt.
-2. Früher brachte man Fische und Krebse gern **im Eimer** von einem Gewässer ins andere. Heute ist das beim Signalkrebs **verboten** und gefährlich: Schon das **Wasser** im Eimer kann Krebspest tragen.
-   - Frage: Warum ist das alte Umsetzen im Eimer heute gefährlich?
-   - ✔ Auch das Wasser kann Krebspest verschleppen. · ✘ Der Eimer macht die Krebse zu kalt zum Fressen. · ✘ Krebse vergessen im Eimer, wie man schwimmt.
+2. Männchen werden bis zu **200 g** schwer, Weibchen etwa 80 g.
+   - Frage: Wie schwer wird ein Männchen höchstens?
+   - ✔ etwa 200 Gramm · ✘ etwa 5 Kilo · ✘ kaum ein Gramm
 3. **Wo Krebse leben, ist das Wasser sauber**: Das gilt oft für den empfindlichen Edelkrebs. Der Signalkrebs verträgt **wärmeres, schlammiges** Wasser. Viele Signalkrebse sind also **kein** Zeichen für einen gesunden Bach.
    - Frage: Zeigen viele Signalkrebse einen gesunden Bach an?
    - ✔ Nein, er verträgt auch schlammiges, warmes Wasser. · ✘ Ja, er lebt nur in ganz reinem Quellwasser. · ✘ Ja, er filtert das Wasser und macht es klar.

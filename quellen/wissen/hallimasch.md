@@ -67,17 +67,17 @@ Quellen: waldwissen.net „Die Hallimasch-Arten“; Wikipedia „Hallimasch“ (
 Quellen: BfR „Risiko Pilze“ (abbrühen, Brühwasser entsorgen); Wikipedia „Honiggelber Hallimasch“, „Dunkler Hallimasch“ (mindestens 20 Minuten); DGfM „Pilze mit uneinheitlichem Speisewert“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Annahme lautet: **„Pilze, die auf Holz wachsen, sind harmlos.“** Das ist ein **gefährlicher Irrtum**. Auf Holz wachsen auch der giftige Schwefelkopf und der tödliche Nadelholzhäubling.
-   - Frage: Stimmt es, dass Pilze vom Holz immer harmlos sind?
-   - ✔ Nein, auch tödliche Pilze wachsen auf Holz. · ✘ Ja, Holzpilze sind alle essbar. · ✘ Ja, sofern das Holz von einer gesunden Buche stammt.
-2. Manche sagen: **„Ein Büschelpilz mit Ring am Stiel ist Hallimasch.“** Das reicht **nicht**. Auch der tödliche Nadelholzhäubling hat einen **häutigen Ring**. Erst alle Merkmale zusammen, mit Schuppen, Lamellenfarbe und weißem Sporenpulver, sind sicher.
-   - Frage: Reicht der Ring am Stiel, um Hallimasch zu erkennen?
-   - ✔ Nein, auch der tödliche Nadelholzhäubling hat einen Ring. · ✘ Ja, nur Hallimasch hat einen Ring. · ✘ Ja, wenn der Ring weiß ist.
+1. Hallimasch hat als Speisepilz eine **lange Tradition**, etwa in **Venetien** und in Osteuropa, wo er in großen Mengen gesammelt und verkauft wurde. Die alte Grundregel bleibt: **nie roh**, immer gut durchgaren.
+   - Frage: Was gilt trotz aller Tradition beim Hallimasch?
+   - ✔ nie roh, immer gut durchgaren · ✘ junge Hüte darf man roh in den Salat geben · ✘ kurz warm machen genügt
+2. Für den Winter: erst **abbrühen**, Wasser weggießen, abkühlen und einfrieren. Später **gefroren direkt** in Pfanne oder Brühe geben und dort **fertig durchgaren**.
+   - Frage: Wie kommt gefrorener Hallimasch in die Küche?
+   - ✔ direkt gefroren in Pfanne oder Brühe · ✘ erst einen Tag lang in der warmen Sonne auftauen · ✘ aufgetaut und roh auf das Brot
 3. Morsches Holz mit Hallimasch kann im Dunkeln **schwach leuchten**. Das Leuchten ist harmlos und kein Zeichen von Gift.
    - Frage: Was bedeutet es, wenn altes Holz im Dunkeln schwach leuchtet?
    - ✔ Darin wächst oft ein Pilz wie der Hallimasch, das ist harmlos. · ✘ Das Holz strahlt radioaktiv und ist sehr gefährlich. · ✘ Jemand hat dort heimlich leuchtendes Gift versteckt.
 
-Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf und Nadelholzhäubling auf Holz; Nadelholzhäubling mit häutigem, vergänglichem Ring); Wikipedia „Honiggelber Hallimasch“ (roh oder ungenügend erhitzt giftig, befallenes Holz leuchtet im Dunkeln, Biolumineszenz).
+Quellen: BfR „Risiko Pilze“ (Grünblättriger Schwefelkopf und Nadelholzhäubling auf Holz; Nadelholzhäubling mit häutigem, vergänglichem Ring); Wikipedia „Honiggelber Hallimasch“ (roh oder ungenügend erhitzt giftig, befallenes Holz leuchtet im Dunkeln, Biolumineszenz); Wikipedia „Hallimasche“; gartenjournal.net „Hallimasch einfrieren“; quellen/wissen/hallimasch.md Stufe 5 (Brühwasser weggießen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. „Den“ Hallimasch gibt es nicht: In Europa leben **sieben Arten**, sicher trennbar oft nur im Labor. Der **Honiggelbe** hat einen häutigen Ring, der **Dunkle** einen wattigen Ring und kräftige Hutschuppen. ⚠ Eine Schweizer Forstquelle rät, gerade den Honiggelben auch abgebrüht **nicht zu essen**.

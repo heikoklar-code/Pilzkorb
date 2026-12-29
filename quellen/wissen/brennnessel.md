@@ -47,11 +47,11 @@ Quellen: LfL Bayern „Wildkräuter: Taubnessel“ und „Wildkräuter: Brennnes
 2. Sie ist **Raupenfutter für viele Schmetterlinge**, etwa Tagpfauenauge, Kleiner Fuchs und Admiral. Das Tagpfauenauge mag junge Nesseln halbschattig und feucht, der Kleine Fuchs sonnig. Eine Nesselecke an zwei solchen Stellen hilft beiden.
    - Frage: Wie hilft man Tagpfauenauge und Kleinem Fuchs am besten?
    - ✔ Nesseln im Halbschatten und in der Sonne stehen lassen · ✘ alle Nesseln an einer dunklen Mauer sammeln · ✘ die Nesseln vor jedem Frühjahr mit Kalk bestreuen
-3. Die Brennnessel ist eine **Zeigerpflanze**: Wo viele stehen, ist der Boden reich an Stickstoff, oft durch Mist, Kompost oder Dünger. Auf magerem Boden fehlt sie ganz.
-   - Frage: Was zeigt ein großer Brennnessel-Bestand an?
-   - ✔ Der Boden ist reich an Stickstoff. · ✘ Der Boden ist sehr mager und ausgelaugt. · ✘ Hier gibt es Gold.
+3. Unter der Erde bildet die Brennnessel kräftige **Ausläufer** und wird so zu großen Horsten. Sie wurzelt bis etwa **70 cm** tief. Wer sie im Beet loswerden will, muss die Wurzeln mit herausholen.
+   - Frage: Warum kommt eine abgerissene Brennnessel oft wieder?
+   - ✔ weil sie unterirdische Ausläufer hat · ✘ weil ihre Brennhaare über Nacht neue Pflanzen säen · ✘ weil Regen sie aus dem Nichts wachsen lässt
 
-Quellen: Spektrum, Lexikon der Biologie „Brennessel“ (Bau der Brennhaare); Fachartikel zu Brennhaaren (PMC7918447: Ameisensäure widerlegt); NABU „Die Brennnessel im Porträt“ und Tagfalter-Porträts; Raumberg-Gumpenstein „Zeigerpflanzen im Wirtschaftsgrünland“.
+Quellen: Spektrum, Lexikon der Biologie „Brennessel“ (Bau der Brennhaare); Fachartikel zu Brennhaaren (PMC7918447: Ameisensäure widerlegt); NABU „Die Brennnessel im Porträt“ und Tagfalter-Porträts; Raumberg-Gumpenstein „Zeigerpflanzen im Wirtschaftsgrünland“; Wikipedia „Große Brennnessel“ (Rhizom, Ausläufer, Wurzeltiefe).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die Brennhaare macht man unschädlich, indem man die Blätter **kurz blanchiert**, mit dem **Nudelholz** walzt oder **fein mixt**. Dann kann man sie wie Spinat, in Suppe oder Smoothie essen.

@@ -28,4 +28,4 @@ Nicht mitgezählt: Fragen, die ein Merkmal zum Unterscheiden von einem Doppelgä
 - `neu/*.json`: alle 338 neuen Fakten fertig (Pilze 71, Kräuter und Früchte 97, Tiere/Insekten/Vögel 101, Bäume 41, Am Bach 28). Felder: art, stufe, nr, fakt, frage, antworten (erste richtig), quellen, erweitert (früherer Fakt, neuer ganzer Text; Frage dort bleibt).
 - Für den Einbau: alle `neu/*.json` in `quellen/wissen/<art>.md` übernehmen (späteren Fakt samt Frage und Quelle ersetzen, `erweitert.text` in den früheren Fakt), dann `python3 quellen/wissen/bauen.py`. Mehrere Einträge mit gleichem `erweitert` haben denselben Text.
 - Geprüft: jeder Platz aus `fundliste.txt` genau einmal, kein ersetzter Platz wird erweitert, keine widersprüchlichen Erweiterungen; 279 von 338 Fragen haben eine längere falsche Antwort.
-- Noch nichts davon ist im Spiel.
+- Am 29.12. ins Spiel übernommen (quellen/wissen und index.html), noch in keinem Paket.

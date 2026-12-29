@@ -34,7 +34,7 @@ Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“ (Blüte Mai bis Anfang Jun
 2. Die **Eibe** hat ebenfalls rote Früchte, aber **weiche Nadeln** statt stacheliger Blätter. Beide sind **giftig**.
    - Frage: Was unterscheidet Stechpalme und Eibe?
    - ✔ Stechpalme hat stachelige Blätter, die Eibe Nadeln. · ✘ Die Stechpalme hat Nadeln. · ✘ Die Eibe hat stachelige Blätter.
-3. Alte, hohe Äste tragen oft **glatte** Blätter **ohne Stacheln**. Unten, wo Tiere knabbern, sind sie **stachelig**.
+3. Alte, hohe Äste tragen oft **glatte** Blätter **ohne Stacheln**. Unten, wo Tiere knabbern, sind sie **stachelig**. Wird die Pflanze abgebissen, treibt sie mit **besonders vielen Stachelblättern** nach.
    - Frage: Haben alle Blätter Stacheln?
    - ✔ Nein, hoch oben oft glatte Blätter. · ✘ Ja, jedes Blatt gleich. · ✘ Nein, Stacheln gibt es nie.
 
@@ -44,14 +44,14 @@ Quellen: LWF Wissen 85 (zweihäusig, Blattformen); vorhandene Datei `eibe.md`.
 1. Die Beeren hängen von **August** bis in den **April oder Mai**. Vögel fressen sie meist erst im **Hoch- und Spätwinter**, wenn anderes knapp wird, und verbreiten die Samen mit ihrem Kot. **Misteldrosseln** verteidigen manchmal schon früh „ihren“ Strauch.
    - Frage: Wann fressen die Vögel die Beeren meist?
    - ✔ erst im Hoch- und Spätwinter, wenn anderes knapp ist · ✘ sofort im August, bevor sie reif sind · ✘ nie, Vögel meiden sie ganz
-2. Die Stacheln sind ein **Schutz gegen Fraß**: Unten sind die Blätter hart, wellig und spitz, **oben** oft glatt. Wird die Pflanze **abgebissen**, treibt sie mit **besonders vielen Stachelblättern** nach.
-   - Frage: Was passiert, wenn Tiere eine Stechpalme abfressen?
-   - ✔ Der neue Austrieb hat mehr Stachelblätter. · ✘ Sie bildet nur noch Nadeln. · ✘ Sie verliert für immer alle Stacheln.
+2. Auch die **Blätter** der Stechpalme sind **gering giftig**. Nichts davon gehört in den Mund.
+   - Frage: Sind die Blätter ungefährlich?
+   - ✔ nein, sie sind gering giftig · ✘ ja, sie sind ein beliebter Salat · ✘ ja, wenn man sie trocknet
 3. Helle Gänge und Flecken im Blatt stammen oft von der winzigen **Ilex-Minierfliege**. Ihre Larve lebt und überwintert **im Blatt**. **Blaumeisen** picken die Gänge auf und holen sich die Larven, in einer Untersuchung 25 bis 50 von 100.
    - Frage: Wer lebt in den Fraßgängen im Stechpalmenblatt?
    - ✔ die Larve der Ilex-Minierfliege · ✘ eine junge Kreuzspinne · ✘ der Borkenkäfer, der sonst in Fichten lebt
 
-Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“: Schmidt „Die Stechpalme aus tierischer Sicht“ (Früchte August/September bis April/Mai, Fraß im Hoch- und Spätwinter, Misteldrossel, Ilex-Minierfliege, Blaumeise) und Aas „Stechpalme: Verbreitung, Morphologie, Ökologie“ (Stacheln als Fraßschutz, Neuaustrieb nach Verbiss stachliger).
+Quellen: LWF Wissen 85 „Beiträge zur Stechpalme“: Schmidt „Die Stechpalme aus tierischer Sicht“ (Früchte August/September bis April/Mai, Fraß im Hoch- und Spätwinter, Misteldrossel, Ilex-Minierfliege, Blaumeise) und Aas „Stechpalme: Verbreitung, Morphologie, Ökologie“ (Stacheln als Fraßschutz, Neuaustrieb nach Verbiss stachliger); Wikipedia „Europäische Stechpalme“.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Hat ein **Kind** Beeren gegessen: Reste aus dem Mund holen und in **kleinen Schlucken Wasser, Tee oder Saft** geben, **keine Milch** (sie kann die Aufnahme von Giften beschleunigen). Dann den **Giftnotruf** anrufen, zum Beispiel Bonn **0228 19240**.

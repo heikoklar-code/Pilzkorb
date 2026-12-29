@@ -41,7 +41,7 @@ Quellen: NABU, „Das Grüne Heupferd“ und „Heuschrecken in Haus und Garten�
 Quellen: NABU, „Das Grüne Heupferd“; ANL Bayern, „Tiere live: Heuschrecken“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Das Heupferd jagt: Es **springt** die Beute an und hält sie mit den **Vorderbeinen** fest.
+1. Das Heupferd jagt: Es **springt** die Beute an und hält sie mit den **Vorderbeinen** fest. Es frisst vor allem **Blattläuse, Raupen und Fliegen** und knabbert nur nebenbei an Pflanzen.
    - Frage: Wie erbeutet das Heupferd andere Insekten?
    - ✔ im Sprung, mit den Vorderbeinen · ✘ mit einem klebrigen Faden · ✘ mit einem Giftstachel
 2. Heuschrecken sind **wichtiges Futter** für **Vögel, Eidechsen und Spinnen**. In wenig gedüngten Wiesen machen sie bis zu **40 %** der Tiermasse über dem Boden aus.
@@ -67,9 +67,9 @@ Quellen: NABU, „Das Grüne Heupferd“; ANL Bayern, „Tiere live: Heuschrecke
 Quellen: ANL Bayern, „Tiere live: Heuschrecken“; NABU, „Heuschrecken in Haus und Garten“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Die große grüne Heuschrecke frisst den Garten kahl“: **Irrtum**. Sie lebt vor allem von **Blattläusen, Raupen und Fliegen** und knabbert nur nebenbei an Pflanzen.
-   - Frage: Was frisst das Grüne Heupferd vor allem?
-   - ✔ Blattläuse, Raupen und Fliegen · ✘ Kohlköpfe und Salat · ✘ Holz und Wurzeln
+1. Den Gesang der Männchen hört man **etwa 50**, höchstens 100 Meter weit. Wer ihn hört, ist also ganz nah dran.
+   - Frage: Wie weit hört man sein Lied meist?
+   - ✔ etwa 50 Meter · ✘ über zehn Kilometer · ✘ nur, wenn man es in der Hand hält
 2. Der Gesang ist ein **Wärmemesser**: Bei Hitze folgen bis zu **22 Silben** je Sekunde, bei **10 Grad** nur noch **4 bis 5**.
    - Frage: Was bedeutet sehr langsames Zirpen am Abend?
    - ✔ Es ist kühl geworden. · ✘ Ein Gewitter ist schon vorbei. · ✘ Das Tier ist frisch geschlüpft.
@@ -77,7 +77,7 @@ Quellen: ANL Bayern, „Tiere live: Heuschrecken“; NABU, „Heuschrecken in Ha
    - Frage: Womit erzeugt das Heupferd seinen Gesang?
    - ✔ mit den Vorderflügeln · ✘ mit den Hinterbeinen · ✘ mit den Fühlern
 
-Quellen: NABU, „Das Grüne Heupferd“; Spektrum, „Eulbergs tönende Tierwelt: Das Heupferd“.
+Quellen: NABU, „Das Grüne Heupferd“; Spektrum, „Eulbergs tönende Tierwelt: Das Heupferd“; Wikipedia „Grünes Heupferd“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Seine **Ohren** sitzen in den **Vorderbeinen**, nahe den Knien: zwei feine Schlitze. Damit spürt es auch leise Erschütterungen.

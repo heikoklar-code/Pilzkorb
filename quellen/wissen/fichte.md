@@ -34,11 +34,11 @@ Quellen: Deutscher Alpenverein „Die Fichte“; LWF Bayern „Die Fichte: Verwa
 2. **Tannenzapfen** stehen **aufrecht** auf den Zweigen und **zerfallen am Baum**. Zurück bleibt nur eine Spindel. Darum findet man fast nie ganze Tannenzapfen am Boden.
    - Frage: Wie stehen Tannenzapfen am Baum?
    - ✔ aufrecht, sie zerfallen am Baum · ✘ hängend, sie fallen ganz herunter · ✘ gar nicht, Tannen haben keine Zapfen
-3. Die **Eibe** hat ebenfalls weiche, flache Nadeln. Wer **Maiwipfel** sammelt, prüft darum jeden Zweig: **stechende Nadeln rund um den Zweig** gleich Fichte.
-   - Frage: Woran erkennst du beim Sammeln sicher die Fichte?
-   - ✔ stechende Nadeln rund um den Zweig · ✘ an roten Beeren · ✘ an weichen, flachen Nadeln
+3. Eine Fichte kann **bis etwa 600 Jahre** alt werden. In Forsten wird sie aber meist viel früher geerntet.
+   - Frage: Wie alt kann eine Fichte werden?
+   - ✔ bis etwa 600 Jahre · ✘ höchstens fünf Jahre · ✘ über eine Million Jahre
    
-Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; obi.at „Tanne und Fichte unterscheiden“; Waldpädagogik Sachsen „Fichte und Tanne“; gartenjournal.net „Fichte essen“ (Eibe als Verwechslungsgefahr).
+Quellen: Utopia „Der Unterschied zwischen Tanne und Fichte“; obi.at „Tanne und Fichte unterscheiden“; Waldpädagogik Sachsen „Fichte und Tanne“; gartenjournal.net „Fichte essen“ (Eibe als Verwechslungsgefahr); Wikipedia „Gemeine Fichte“; Erntealter in Forsten allgemein bekannt ⚠.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Fichte wächst auf rund **21 Prozent** der deutschen Waldfläche. Seit 2012 gingen etwa **460.000 Hektar** Fichtenwald verloren, vor allem durch **Stürme, Dürrejahre ab 2018 und Borkenkäfer**. Gesunde Fichten ertränken den Käfer in **Harz**, durstige schaffen das nicht mehr.

@@ -5,7 +5,7 @@ Kategorie: Kräuter · Bild im Spiel: `waldm`
 1. Der Waldmeister hat einen **eckigen Stängel** und schmale Blätter in **sternförmigen Quirlen**, wie kleine Räder übereinander. Im Frühling trägt er **kleine weiße Blüten**.
    - Frage: Wie sitzen die Blätter des Waldmeisters am Stängel?
    - ✔ in Sternen rund um den Stängel · ✘ einzeln und groß wie beim Bärlauch · ✘ als Nadeln
-2. Sein typischer Duft nach Heu und Vanille kommt erst beim **Welken und Trocknen**. Frisch riecht er kaum. Der Duftstoff heißt **Cumarin**.
+2. Sein typischer Duft nach Heu und Vanille kommt erst beim **Welken und Trocknen**. Frisch riecht er kaum. Der Duftstoff heißt **Cumarin**. Weil der Duft erst beim Welken entsteht, lässt man zum Prüfen ein Stück **kurz anwelken** und riecht dann noch einmal.
    - Frage: Wann duftet Waldmeister am stärksten?
    - ✔ angewelkt oder getrocknet · ✘ ganz frisch im Regen · ✘ gar nicht
 3. Cumarin ist in **größeren Mengen schädlich für die Leber** und kann Kopfschmerzen, Schwindel und Erbrechen machen. Waldmeister ist ein **Gewürz in kleinen Mengen**, kein Gemüse.
@@ -34,11 +34,11 @@ Quellen: Spektrum Lexikon „Waldmeister“; dewiki „Waldmeister“ (Waldmeist
 2. Auch **Wiesen- und Wald-Labkraut** sehen ähnlich aus. Gewissheit bringt die **Reibeprobe**: Nur Waldmeister verströmt beim Zerreiben seinen typischen Duft.
    - Frage: Wie prüfst du, ob du wirklich Waldmeister hast?
    - ✔ ein Blatt zerreiben und am Duft riechen · ✘ an der Farbe der Wurzel · ✘ gar nicht nötig, alle Labkräuter darf man gleich verwenden
-3. Weil der Duft erst beim Welken entsteht, lässt man ein Stück **kurz anwelken** und riecht dann noch einmal. Ganz frisch kann auch echter Waldmeister fast geruchlos sein.
-   - Frage: Warum riecht frischer Waldmeister oft kaum?
-   - ✔ weil der Duft erst beim Welken aus einer Vorstufe entsteht · ✘ weil er dann giftig ist · ✘ weil er nur nachts riecht
+3. Schau auch auf die Blüte: Beim Waldmeister ist sie **weiß** und hat **vier Zipfel**, die unten zu einem kleinen **Trichter** verwachsen sind.
+   - Frage: Wie sieht die Waldmeister-Blüte aus?
+   - ✔ weiß, vier Zipfel, unten ein Trichter · ✘ gelb wie ein kleiner Löwenzahn mit vielen Zungen · ✘ dunkelrot mit fünf großen, runden Blättern
    
-Quellen: NABU „Waldmeister“ (Reibeprobe, Labkräuter); gartenjournal.net „Waldmeister erkennen“ (Kletten-Labkraut); AGES „Cumarin“ (Duft aus geruchloser Vorstufe).
+Quellen: NABU „Waldmeister“ (Reibeprobe, Labkräuter); gartenjournal.net „Waldmeister erkennen“ (Kletten-Labkraut); AGES „Cumarin“ (Duft aus geruchloser Vorstufe); Wikipedia „Waldmeister“ (Blütenbau).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Für Cumarin gibt es eine **erträgliche Tagesmenge**: 0,1 mg pro Kilogramm Körpergewicht. Für ein Kind mit 20 kg sind das nur 2 mg am Tag.
@@ -47,11 +47,11 @@ Quellen: NABU „Waldmeister“ (Reibeprobe, Labkräuter); gartenjournal.net „
 2. Cumarin steckt auch im **Cassia-Zimt**, den es in vielen Supermärkten gibt. Wer an einem Tag viele Zimtsterne isst und Waldmeister trinkt, zählt beides zusammen.
    - Frage: In welchem Gewürz steckt auch viel Cumarin?
    - ✔ im Cassia-Zimt · ✘ im Salz · ✘ im schwarzen Pfeffer
-3. Cumarin kann die **Leber** belasten, wenn man länger größere Mengen aufnimmt. Bei empfindlichen Menschen ging das nach dem Absetzen **wieder zurück**.
-   - Frage: Wann belastet Cumarin vor allem die Leber?
-   - ✔ wenn man länger größere Mengen aufnimmt · ✘ schon beim Riechen am Kraut · ✘ nur bei Frost
+3. Waldmeister ist auch eine **Raupenpflanze**: Mehrere **Spanner**-Falter legen ihre Raupen darauf groß. Lass im Bestand genug stehen.
+   - Frage: Wer frisst außer dir am Waldmeister?
+   - ✔ Raupen mehrerer Spanner-Falter · ✘ nur Regenwürmer, die an den Blüten knabbern · ✘ niemand, die Pflanze ist für alle Tiere giftig
 
-Quellen: BfR „Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln“; AGES Österreich „Cumarin“; Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“.
+Quellen: BfR „Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln“; AGES Österreich „Cumarin“; Stiftung Warentest „Maibowle: Entwarnung für Waldmeister“; Wikipedia „Waldmeister“ (Spannerarten).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Die österreichische Lebensmittelbehörde nennt als Richtwert **höchstens etwa 3 g frischen Waldmeister am Tag** für einen Erwachsenen mit 60 kg. Das ist nur ein kleines Sträußchen.
@@ -60,11 +60,11 @@ Quellen: BfR „Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmittel
 2. Für **Sirup** gilt: nicht mehr als **etwa 20 g frische Blätter pro Liter**. Ein Rezept mit 100 g für einen halben Liter ist **viel zu viel**.
    - Frage: Wie viel Waldmeister kommt höchstens in einen Liter Sirup?
    - ✔ etwa 20 Gramm · ✘ etwa 200 Gramm · ✘ etwa 500 Gramm
-3. Im frischen Kraut ist der Duftstoff noch **an Zucker gebunden** und geruchlos. Darum lässt man es **ein paar Stunden anwelken**: Dann wird Cumarin frei.
-   - Frage: Was passiert beim Anwelken von Waldmeister?
-   - ✔ Aus einer geruchlosen Vorstufe wird Cumarin frei. · ✘ Das Cumarin verschwindet vollständig. · ✘ Das Kraut wird zu Gemüse.
+3. Du kannst ihn auch **trocknen**: kleine Bündel luftig und im Schatten aufhängen, dann dunkel lagern. Auch getrocknet gilt: nur **wenig** nehmen.
+   - Frage: Wie trocknest du Waldmeister?
+   - ✔ in kleinen Bündeln luftig im Schatten · ✘ in der prallen Sonne auf heißem Blech bis er braun ist · ✘ nass in einem geschlossenen Glas
 
-Quellen: AGES Österreich „Cumarin“ (Richtwerte, geruchlose Vorstufe); Wikipedia „Waldmeister“.
+Quellen: AGES Österreich „Cumarin“ (Richtwerte, geruchlose Vorstufe); Wikipedia „Waldmeister“; utopia.de „Waldmeister trocknen“; quellen/wissen/waldmeister.md (Mengenregel).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die **Maibowle** mit Waldmeister ist ein alter Frühlingsbrauch. Bei normalen Mengen gibt die Stiftung Warentest **Entwarnung**.

@@ -8,7 +8,7 @@ Kategorie: Tiere · Bild im Spiel: `springfrosch` · Brauner Frosch mit sehr lan
 2. Seine **Schnauze** ist auffallend **lang und spitz**. Unten ist er **weißlich** und meist ungefleckt.
    - Frage: Welche Kopfform hat der Springfrosch?
    - ✔ eine lange, spitze Schnauze · ✘ eine breite, stumpfe Schnauze · ✘ einen runden Kopf mit Warzen
-3. Er ist **streng geschützt**: Nicht fangen, nicht verletzen, und seine Wohn- und Laichplätze nicht stören.
+3. Er ist **streng geschützt**: Nicht fangen, nicht verletzen, und seine Wohn- und Laichplätze nicht stören. Auch **Laich** holen und im Gartenteich großziehen ist verboten.
    - Frage: Was gilt für den Springfrosch?
    - ✔ er ist streng geschützt · ✘ er darf zum Angeln genutzt werden · ✘ er darf ins Aquarium genommen werden
 
@@ -67,9 +67,9 @@ Quellen: BfN, Merkblatt „Springfrosch“ (Rana dalmatina); NABU, Artenporträt
 Quellen: LfL Bayern, Merkblatt „Springfrosch“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Alter Kinderbrauch: **Laich holen** und im Gartenteich großziehen. Das ist **verboten**. Alle heimischen Amphibien samt Laich sind geschützt.
-   - Frage: Darfst du Froschlaich in deinen Teich umsetzen?
-   - ✔ nein, das ist gesetzlich verboten · ✘ ja, wenn der Teich groß genug ist · ✘ ja, aber nur einen einzigen Ballen
+1. Sein Name stimmt: Mit den langen Hinterbeinen macht er Sätze von **ein bis zwei Metern**.
+   - Frage: Wie weit kann der Springfrosch springen?
+   - ✔ ein bis zwei Meter · ✘ höchstens drei Zentimeter · ✘ über zwanzig Meter
 2. „Ein Tümpel, der **austrocknet**, taugt nichts.“ **Nicht immer**: Fällt er gelegentlich im Winter trocken, hält das **Fische** fern.
    - Frage: Wann kann Austrocknen nützen?
    - ✔ gelegentlich im Winter, gegen Fische · ✘ jedes Jahr im April zur Laichzeit · ✘ immer dann, wenn die Larven schwimmen
@@ -77,7 +77,7 @@ Quellen: LfL Bayern, Merkblatt „Springfrosch“.
    - Frage: Wo überwintert er häufig?
    - ✔ unter Laub und Steinen nahe dem Gewässer · ✘ tief im offenen Wasser großer Seen · ✘ in Nistkästen hoch an alten Bäumen
 
-Quellen: NABU, „Amphibien: Informationen“; LfL Bayern, Merkblatt „Springfrosch“.
+Quellen: NABU, „Amphibien: Informationen“; LfL Bayern, Merkblatt „Springfrosch“; Wikipedia „Springfrosch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Sein Bestand lässt sich durch **Zählen der Laichballen** erfassen: in der Fachkartierung mit **zwei Besuchen** zwischen Anfang März und Anfang April.

@@ -47,7 +47,7 @@ Quellen: LWF Aktuell 147 „Traubenholunder“ (Mark, Blüte, meist 5 Blättchen
 2. Unter ihm und nach ihm kommen **Birke, Aspe, Salweide und Vogelbeere**. In deren lichtem Schatten wachsen dann wieder **Buche und Tanne** auf.
    - Frage: Welche Bäume wachsen am Ende wieder auf?
    - ✔ Buche und Tanne · ✘ Palme und Zypresse · ✘ Apfel und Birne
-3. Für Vögel ist er ein Festmahl: **47 Arten** wurden an den Früchten gezählt, besonders wichtig ist er für das **Rotkehlchen**. Die Kerne kommen heil wieder heraus und werden so **ausgesät**.
+3. Für Vögel ist er ein Festmahl: **47 Arten** wurden an den Früchten gezählt, besonders wichtig ist er für das **Rotkehlchen**. Die Kerne kommen heil wieder heraus und werden so **ausgesät**. Auch wenn die Vögel ihn lieben: Für Menschen sind rohe Beeren **giftig**.
    - Frage: Welcher Vogel ist besonders auf den Roten Holunder angewiesen?
    - ✔ das Rotkehlchen · ✘ der Mäusebussard · ✘ die Stockente
 
@@ -67,17 +67,17 @@ Quellen: LWF Aktuell 147 „Traubenholunder“; waldwissen.net „Der Traubenhol
 Quellen: gartenjournal.net „Roter Holunder giftig“ (Kerne, Erhitzen); LWF Aktuell 147 „Traubenholunder“ (Inhaltsstoffe nach Pfeifer 2017, auch gekocht nicht genießbar); waldwissen.net „Der Traubenholunder“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Kochen macht **jeden** Holunder sicher“ ist ein **gefährlicher Irrtum**. Beim Roten Holunder bleiben die **Kerne** ein Problem.
-   - Frage: Macht Kochen jeden Holunder sicher?
-   - ✔ Nein, beim Roten bleiben die Kerne ein Problem. · ✘ Ja, jede Beere wird durch Kochen gut. · ✘ Ja, wenn man Zucker dazugibt.
-2. „Was **Vögel** fressen, vertragen auch wir“ ist **falsch**. Das Rotkehlchen lebt gut von den Beeren, Menschen bekommen davon **Erbrechen und Durchfall**.
-   - Frage: Was taugt die alte Regel „Was Vögel fressen, ist essbar“?
-   - ✔ nichts, Vögel vertragen anderes als wir · ✘ sie gilt immer bei roten Beeren · ✘ sie gilt, wenn es Singvögel sind
+1. Früher nahm die Volksmedizin die Früchte als **Brech- und Abführmittel**. Das ist **gefährlich** und gehört nicht nachgemacht.
+   - Frage: Wofür nutzte man die Beeren früher volkstümlich?
+   - ✔ als Brech- und Abführmittel · ✘ als Süßigkeit für Kinder · ✘ als Farbe für Ostereier
+2. Die Früchte enthalten **viel fettes Öl** (trocken bis 35 %). Gereinigt gilt es als Speiseöl, das **macht man nicht selbst**: Die Kerne bleiben giftig.
+   - Frage: Was steckt reichlich in den Früchten des Roten Holunders?
+   - ✔ fettes Öl · ✘ reiner Zucker · ✘ Mehl wie im Getreide
 3. Wer in alten Büchern liest: **Trauben-Holunder** und **Hirsch-Holunder** meinen den **Roten**. Ein Rezept für „Holunder“ gilt **nicht** automatisch für ihn.
    - Frage: Welcher Name meint den Roten Holunder?
    - ✔ Trauben-Holunder · ✘ Flieder-Holunder · ✘ Schwarz-Holunder
 
-Quellen: LWF Aktuell 147 „Traubenholunder“; gartenjournal.net „Roter Holunder giftig“; waldwissen.net „Der Traubenholunder“. Beigabe: Im Erzgebirge und Frankenwald heißt er „Rotkehlchenbaum“.
+Quellen: LWF Aktuell 147 „Traubenholunder“; gartenjournal.net „Roter Holunder giftig“; waldwissen.net „Der Traubenholunder“. Beigabe: Im Erzgebirge und Frankenwald heißt er „Rotkehlchenbaum“; Wikipedia „Trauben-Holunder“ (Verwendung); Wikipedia „Trauben-Holunder“ (Öl).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Auch **ohne Früchte** erkennt man ihn: Die jungen Triebe sind **rötlich-violett** und die Knospen **rund**. Beim Schwarzen Holunder sind die Triebe grün und die Knospen länglich.

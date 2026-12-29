@@ -44,14 +44,14 @@ Quellen: Umweltbundesamt „Schildzecken“ (Wanderröte als Warnzeichen); Ambos
 1. Eine Zecke braucht **drei Blutmahlzeiten**: als **Larve**, als **Nymphe** und als erwachsenes Tier. Die Nymphe ist nur etwa **1 mm** groß und wird leicht übersehen. Borrelien tragen im Schnitt etwa **10 von 100** Nymphen und **20 von 100** erwachsenen Zecken.
    - Frage: Warum ist gründliches Absuchen auch nach winzigen Punkten wichtig?
    - ✔ Auch die nur 1 mm große Nymphe kann Borrelien übertragen. · ✘ Winzige Zecken sind immer gefährlicher als große. · ✘ Die kleinen Punkte sind Eier, die auf der Haut schlüpfen.
-2. Zecken **fallen nicht von Bäumen**. Sie warten in Gras und Gebüsch bis etwa **1,5 m Höhe** und werden abgestreift. Mit einem Sinnesorgan an den **Vorderbeinen** riechen sie **Atemluft und Schweiß**.
-   - Frage: Wie kommt eine Zecke meist an den Menschen?
-   - ✔ Sie wird im Gras oder Gebüsch abgestreift. · ✘ Sie lässt sich aus hohen Bäumen fallen. · ✘ Sie fliegt kurze Strecken auf ihr Ziel zu.
+2. Bei Hund und Katze saugt ein Zeckenweibchen etwa **80 Stunden**. Such deine Tiere also **täglich** ab, bevor sie voll gesogen ist.
+   - Frage: Wie lange saugt ein Zeckenweibchen an Hund und Katze?
+   - ✔ etwa 80 Stunden · ✘ nur wenige Sekunden · ✘ ein ganzes Jahr
 3. **Borrelien** (Bakterien) werden meist erst **nach Stunden** übertragen, **FSME-Viren** dagegen schon **kurz nach dem Stich**. Schnelles Entfernen schützt also gut vor Borreliose, aber kaum vor FSME.
    - Frage: Wovor schützt schnelles Entfernen nur wenig?
    - ✔ vor FSME · ✘ vor Borreliose · ✘ vor beidem gleich gut
 
-Quellen: Robert Koch-Institut, Ratgeber Lyme-Borreliose (Anteil infizierter Nymphen und erwachsener Zecken); NABU „Wenn die Zecke zusticht“ (drei Stadien, Lauerhöhe, keine Baumzecken, Größen); NABU „Die zehn kuriosesten Fakten über Zecken“ (Haller-Organ); Bayerisches LGL „Zeckenstich“ (Übertragungszeit).
+Quellen: Robert Koch-Institut, Ratgeber Lyme-Borreliose (Anteil infizierter Nymphen und erwachsener Zecken); NABU „Wenn die Zecke zusticht“ (drei Stadien, Lauerhöhe, keine Baumzecken, Größen); NABU „Die zehn kuriosesten Fakten über Zecken“ (Haller-Organ); Bayerisches LGL „Zeckenstich“ (Übertragungszeit); Wikipedia „Gemeiner Holzbock“.
 
 ## Stufe 5 · Meister · Nutzen und Helfen
 1. Mit **spitzer Pinzette** oder **Zeckenkarte** ganz **dicht an der Haut** fassen und **gerade herausziehen**, den Körper **nicht quetschen**. Danach die Stelle desinfizieren.

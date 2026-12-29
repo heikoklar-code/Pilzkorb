@@ -8,7 +8,7 @@ Kategorie: Kräuter · Bild im Spiel: `beinwell`
 2. Die Blüten sind kleine **hängende Glöckchen**, violett, rötlich oder gelblich weiß. Sie stehen in **eingerollten Büscheln**.
    - Frage: Wie sehen die Blüten des Beinwells aus?
    - ✔ hängende Glöckchen in eingerollten Büscheln · ✘ aufrechte gelbe Sterne in flachen Dolden · ✘ große weiße Teller, einzeln an jedem Stiel
-3. Beinwell enthält **Pyrrolizidinalkaloide**. Diese Stoffe können die **Leber schädigen**. Er ist deshalb **kein Gemüse** für den Teller.
+3. Beinwell enthält **Pyrrolizidinalkaloide**. Diese Stoffe können die **Leber schädigen**. Er ist deshalb **kein Gemüse** für den Teller. Ältere Blätter wurden in Teilen Österreichs früher sogar dem **Tabak** beigemischt. Das macht man nicht mehr.
    - Frage: Warum gehört Beinwell nicht auf den Speiseplan?
    - ✔ seine Alkaloide können die Leber schädigen · ✘ seine Borsten lösen beim Essen immer hohes Fieber aus · ✘ er schmeckt erst nach dem ersten Frost
 
@@ -28,9 +28,9 @@ Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Merkmale, Blüte); gartenjourn
 Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Standorte, Blütezeit); NaturaDB „Symphytum officinale“ (langlebig, bis 20 Jahre).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der giftige **Fingerhut** hat große Glocken in einer **langen, einseitigen Traube**. Beinwell hat kleine Glöckchen in **lockeren, eingerollten Büscheln**.
-   - Frage: Wie unterscheidest du blühenden Fingerhut vom Beinwell?
-   - ✔ Fingerhut trägt große Glocken in einer einseitigen Traube · ✘ Fingerhut trägt winzige Blüten in flachen Dolden · ✘ Fingerhut blüht nur gelb mit fünf Zipfeln
+1. Das **Lungenkraut** blüht auch in Blau und Rosa, ist aber viel kleiner und hat meist **hell gefleckte** Blätter. Es blüht früh im Jahr.
+   - Frage: Woran erkennst du das Lungenkraut?
+   - ✔ meist an hell gefleckten Blättern · ✘ an gelben Blüten in großen flachen Dolden · ✘ an kletternden Trieben mit Ranken
 2. Ohne Blüten zählt der **Blattrand**: Beim Beinwell ist er **glatt**, beim Fingerhut **unregelmäßig gezackt** und die Unterseite **grau filzig**.
    - Frage: Du findest nur Blätter. Was spricht für den Fingerhut?
    - ✔ gezackter Rand und graufilzige Unterseite · ✘ völlig glatter Rand und steife Borsten · ✘ nadelförmige, glänzende Blätter in Quirlen
@@ -38,7 +38,7 @@ Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Standorte, Blütezeit); Natura
    - Frage: Welcher Verwandte bildet ebenfalls leberschädliche Alkaloide?
    - ✔ der Borretsch · ✘ der Schnittlauch · ✘ der Feldsalat
 
-Quellen: gartenjournal.net „Beinwell Verwechslung“ (Blüten und Blattrand gegenüber Fingerhut); BfR „Fragen und Antworten zu Pyrrolizidinalkaloiden“ (Borretsch).
+Quellen: gartenjournal.net „Beinwell Verwechslung“ (Blüten und Blattrand gegenüber Fingerhut); BfR „Fragen und Antworten zu Pyrrolizidinalkaloiden“ (Borretsch); naturadb.de Pulmonaria officinalis; bionity.com „Echtes Lungenkraut“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Kurzrüsselige **Erdhummeln** kommen nicht an den Nektar. Sie **beißen seitlich Löcher** in die Blüten. Andere Insekten nutzen diese Löcher mit.
@@ -67,9 +67,9 @@ Quellen: NaturaDB „Symphytum officinale“ (Nektarraub, Wildbienen, Elaiosom, 
 Quellen: nutzpflanzenvielfalt.de „Beinwell“ (Wurzeltiefe, Nährstoffe, vier Schnitte, Mulch, Kalium für Tomaten); Green City „Pflanzenjauchen“ (Mengen, Dauer, Verdünnung).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher kamen junge Blätter in **Salat und Gemüse**, und manche Ratgeber nennen noch „kleine Mengen“. Das BfR warnt: Für manche dieser Alkaloide gibt es **keine sichere Menge**.
-   - Frage: Was gilt heute für das alte Beinwellgemüse?
-   - ✔ besser verzichten, eine sichere Menge ist nicht bekannt · ✘ täglich essen, junge Blätter sind völlig frei davon · ✘ nur roh essen, dann wirken die Stoffe nicht
+1. Lange fütterte man dem Vieh den **Futter-Beinwell**, eine Kreuzung. Wegen der Leberstoffe lässt man das heute besser.
+   - Frage: Wofür wurde der Futter-Beinwell gezüchtet?
+   - ✔ als Futter für das Vieh · ✘ als Zierbaum für Parks und Alleen · ✘ als Zuckerpflanze für die Küche
 2. Schon **Plinius und Dioskurides** beschrieben den Beinwell vor fast 2000 Jahren. Die alten Namen wie **Wallwurz** erinnern an seinen Ruf als Heilpflanze. Mehr dazu steht in der **Heilkunde**.
    - Frage: Woran erinnert der alte Name Wallwurz?
    - ✔ an den alten Ruf als Heilpflanze · ✘ an sein Wachsen auf alten Burgwällen · ✘ an seine Nutzung als Brennholz
@@ -77,7 +77,7 @@ Quellen: nutzpflanzenvielfalt.de „Beinwell“ (Wurzeltiefe, Nährstoffe, vier 
    - Frage: Wie vermehrst du Beinwell am leichtesten?
    - ✔ mit abgetrennten Wurzelstücken · ✘ mit Blütenstielen in Zuckerwasser · ✘ nur mit Samen aus dem Gewächshaus
 
-Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Küchennutzung, Namen); BfR „Fragen und Antworten zu Pyrrolizidinalkaloiden“ (keine sichere Aufnahmemenge); nutzpflanzenvielfalt.de (Plinius, Dioskurides); NaturaDB (Vermehrung).
+Quellen: LfL Bayern „Wildkräuter: Beinwell“ (Küchennutzung, Namen); BfR „Fragen und Antworten zu Pyrrolizidinalkaloiden“ (keine sichere Aufnahmemenge); nutzpflanzenvielfalt.de (Plinius, Dioskurides); NaturaDB (Vermehrung); Wikipedia „Echter Beinwell“ (Futter-Beinwell).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Sorten **Bocking 4 und 14** stammen aus englischen Futterversuchen. Sie **breiten sich kaum aus** und eignen sich darum für den Garten.

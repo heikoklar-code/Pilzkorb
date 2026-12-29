@@ -31,7 +31,7 @@ Quellen: Umweltbundesamt „Eichenprozessionsspinner“ (Brennhaare ab dem 3. La
 1. **Gespinstmotten** überziehen ganze Sträucher wie mit einem weißen **Schleier**, oft Traubenkirsche, Schlehe oder Apfelbaum. Ihre Raupen sind **unbehaart** und **harmlos**. Der Eichenprozessionsspinner baut dagegen einzelne Nester an Eichen.
    - Frage: Ein ganzer Strauch ist mit einem weißen Gespinst überzogen, die Raupen sind unbehaart. Was ist das wahrscheinlich?
    - ✔ harmlose Gespinstmotten · ✘ ganz sicher Eichenprozessionsspinner · ✘ ein Spinnennetz einer Vogelspinne
-2. **Alte Nester** bleiben **jahrelang gefährlich**. Darin stecken Häutungsreste mit Brennhaaren. Also auch im Herbst und Winter ein Nest nicht berühren.
+2. **Alte Nester** bleiben **jahrelang gefährlich**. Darin stecken Häutungsreste mit Brennhaaren. Also auch im Herbst und Winter ein Nest nicht berühren. Die Nester **nicht abflammen oder abspritzen**, sonst wirbeln die Haare auf. Fachleute **saugen** sie mit Schutzanzug ab.
    - Frage: Im Winter siehst du ein leeres Raupennest an einer Eiche. Ist es noch gefährlich?
    - ✔ Ja, die Brennhaare wirken jahrelang. · ✘ Nein, im Winter ist es ganz harmlos. · ✘ Nein, nur die Falter sind gefährlich.
 3. Der erwachsene **Falter** ist ein unscheinbarer, graubrauner Nachtfalter. Er ist **selbst ungefährlich**. Die Gefahr geht von den Raupen und ihren Nestern aus.
@@ -70,14 +70,14 @@ Quellen: Bayerisches Landesamt für Gesundheit (LGL) „Prozessionsspinner“; L
 1. Alte Meinung: „Die **Vögel** räumen das schon weg.“ Das stimmt **kaum**. Nur wenige wie **Kuckuck** und **Pirol** fressen die Raupen ab und zu. **Raupenfliegen** und **Schlupfwespen** wirken stärker, meist aber erst spät.
    - Frage: Halten Vögel eine Massenvermehrung der Raupen auf?
    - ✔ Nein, sie spielen dabei kaum eine Rolle. · ✘ Ja, Meisen leeren jedes Nest in Tagen. · ✘ Ja, Spechte fressen alle Eier im Winter.
-2. **Abflammen** oder **Abspritzen** der Nester ist ein **gefährlicher Irrtum**: Dabei wirbeln die Haare auf. Fachleute **saugen** die Nester mit Schutzanzug ab. Selbst **alte Nester** bleiben jahrelang gefährlich.
-   - Frage: Wie entfernen Fachleute die Nester richtig?
-   - ✔ Sie saugen sie mit Schutzausrüstung ab. · ✘ Sie brennen sie mit dem Gasbrenner ab. · ✘ Sie spritzen sie mit dem Wasserstrahl weg.
-3. Wer **Holz macht**, prüft die Eiche vorher auf Nester und Nestreste. Die Haare wirken **jahrelang**, auch an **Brennholz**, Reisig und Laub darunter. Solches Holz nur mit Schutzkleidung anfassen.
-   - Frage: Worauf achtest du beim Holzmachen an Eichen?
-   - ✔ ob der Baum befallen war · ✘ nur auf die Farbe der Rinde · ✘ ob das Holz im Winter geschlagen wird
+2. Die Natur hat eigene Helfer: Ein großer Käfer, der **Puppenräuber**, jagt solche Raupen. Auch darum lohnt es, Käfer im Wald zu schonen.
+   - Frage: Welcher Käfer jagt die Raupen?
+   - ✔ der Puppenräuber · ✘ der Mistkäfer beim Dung · ✘ der Maikäfer auf den Buchenblättern
+3. Die Falter fliegen von **Juli bis September**, am meisten im **August**. Danach liegen die Eier schon für das nächste Frühjahr auf den Zweigen.
+   - Frage: Wann fliegen die meisten Falter?
+   - ✔ im August · ✘ mitten im Januar · ✘ nur an Ostern
 
-Quellen: LWF Merkblatt 15 (Gegenspieler, Wirkung über Jahre); Umweltbundesamt „Häufig gestellte Fragen Eichenprozessionsspinner“; BfR „Sachgerechtes Entfernen von Nestern und Brennhaaren“; Pflanzenschutzamt Berlin.
+Quellen: LWF Merkblatt 15 (Gegenspieler, Wirkung über Jahre); Umweltbundesamt „Häufig gestellte Fragen Eichenprozessionsspinner“; BfR „Sachgerechtes Entfernen von Nestern und Brennhaaren“; Pflanzenschutzamt Berlin; Wikipedia „Eichen-Prozessionsspinner“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute sagen den Befall **voraus**: Im **Winter** schneiden sie Zweige aus der Krone und zählen die **Eigelege**. Etwa ein Gelege je Zweig kündigt Kahlfraß im Frühjahr an.

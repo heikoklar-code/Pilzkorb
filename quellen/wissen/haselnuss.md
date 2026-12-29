@@ -31,7 +31,7 @@ Quellen: NABU „Winterblühende heimische Gehölze: Von Hasel bis Seidelbast“
 1. Die **weiblichen Blüten** sind winzig: Nur die **roten Narben** schauen aus den Knospen. Daraus werden die Nüsse.
    - Frage: Wie sehen die weiblichen Haselblüten aus?
    - ✔ winzige Knospen mit roten Fäden · ✘ große gelbe Kätzchen · ✘ blaue Glocken
-2. An Fraßspuren erkennst du, wer die Nuss gefressen hat: **Eichhörnchen sprengen** die Nuss in zwei Hälften. Die **Haselmaus** nagt ein **rundes Loch mit glattem Rand**. **Waldmäuse** hinterlassen einen **rauen** Lochrand mit Zahnspuren quer zum Rand.
+2. An Fraßspuren erkennst du, wer die Nuss gefressen hat: **Eichhörnchen sprengen** die Nuss in zwei Hälften. Die **Haselmaus** nagt ein **rundes Loch mit glattem Rand**. **Waldmäuse** hinterlassen einen **rauen** Lochrand mit Zahnspuren quer zum Rand. Verwechsle sie nicht: Nur ein **rundes Loch mit glattem Rand** stammt sicher von der Haselmaus.
    - Frage: Wer hat eine Nuss in zwei Hälften gesprengt?
    - ✔ das Eichhörnchen · ✘ die kleine Haselmaus · ✘ der Wind
 3. Ein **kleines, kreisrundes Loch** in einer sonst heilen Nuss stammt vom **Haselnussbohrer**, einem Rüsselkäfer. Seine Larve frisst die Nuss leer und bohrt sich dann hinaus.
@@ -41,7 +41,7 @@ Quellen: NABU „Winterblühende heimische Gehölze: Von Hasel bis Seidelbast“
 Quellen: Universität Bayreuth (rote Narben); NABU Hessen „Bestimmungsschlüssel Nüsse“ und NABU Thüringen „Nussjagd-Bestimmungshilfe“; Pro Natura „Wer hat die Nuss benagt?“; Landwirtschaftskammer Schleswig-Holstein „Haselnussbohrer“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Eine Hasel kann sich **nicht mit ihrem eigenen Pollen** befruchten. Sie braucht den Pollen eines **anderen** Haselstrauchs, den der Wind bringt. Wer Nüsse ernten will, braucht also einen **zweiten Strauch** in der Nähe.
+1. Eine Hasel kann sich **nicht mit ihrem eigenen Pollen** befruchten. Sie braucht den Pollen eines **anderen** Haselstrauchs, den der Wind bringt. Wer Nüsse ernten will, braucht also einen **zweiten Strauch** in der Nähe. Wer eine **Nusshecke** plant, mischt **verschiedene Haseln** und setzt Pollenspender an die Windseite.
    - Frage: Warum trägt eine einzeln stehende Hasel oft kaum Nüsse?
    - ✔ weil sie fremden Pollen von einem anderen Strauch braucht · ✘ weil Haseln nur jedes zehnte Jahr Nüsse bilden · ✘ weil ihr die Bienen zum Bestäuben fehlen
 2. Zwischen Blüte und Nuss liegt eine **lange Pause**: Nach der Bestäubung **ruht** die Anlage bis zum Blattaustrieb und länger, erst dann wird befruchtet. **Starker Frost, Trockenheit oder Hitze** in dieser Zeit führen zu **hohlen Nüssen**.
@@ -83,13 +83,13 @@ Quellen: NABU „Eine Beetbegrenzung selbst herstellen“ (Haselruten, Pflöcke)
 1. Haselsträucher kann man **verjüngen**: Alle **5 bis 10 Jahre** kürzt man einen alten Hauptast um etwa **zwei Drittel** ein. So wächst neues Fruchtholz, und der Strauch bleibt stehen. Starken Rückschnitt macht man nur **von Oktober bis Ende Februar**.
    - Frage: Wie verjüngst du eine alte Hasel schonend?
    - ✔ alle paar Jahre einzelne alte Äste stark einkürzen · ✘ jedes Frühjahr den ganzen Strauch bodennah absägen · ✘ im Mai alle jungen Triebe herausschneiden
-2. Wer eine **Nusshecke** plant, mischt **verschiedene Haseln** und setzt Pollenspender an die Seite, von der meist der **Wind** kommt. Auch **wilde Haseln** in der Nachbarschaft zählen als Pollenspender.
-   - Frage: Wohin pflanzt du in einer Nusshecke die Pollenspender?
-   - ✔ an die Seite, aus der meist der Wind kommt · ✘ an die windstillste Ecke hinter einer Mauer · ✘ möglichst weit weg von allen anderen Haseln
-3. Bei der **Nussjagd** schicken Menschen angenagte Nüsse ein, damit Forscher die **Haselmaus** finden. Fährtenlesen ist schwer: Von 294 eingeschickten „Haselmaus-Nüssen“ einer bayerischen Aktion stammten nur **45** wirklich von ihr. Echt ist ein **rundes Loch mit glattem Rand**.
-   - Frage: Welche Nussschale spricht wirklich für die Haselmaus?
-   - ✔ ein rundes Loch mit glattem Rand · ✘ ein rauer Lochrand mit Zahnspuren quer dazu · ✘ zwei gesprengte Hälften
+2. Die Hasel ist **ein wichtiger Pollenlieferant für Honigbienen**, und das schon sehr früh im Jahr. Ein Strauch am Stand hilft den Völkern.
+   - Frage: Was bringt die Hasel den Honigbienen?
+   - ✔ früh im Jahr viel Pollen · ✘ reichlich Nektar für den Sommerhonig · ✘ Harz zum Verkleben der Waben
+3. Eine Hasel kann **80 bis 100 Jahre** alt werden und treibt nach dem Schnitt aus dem **Wurzelstock** wieder aus. Wer eine pflanzt, sorgt auch für die Enkel.
+   - Frage: Wie alt kann eine Hasel werden?
+   - ✔ 80 bis 100 Jahre · ✘ nur etwa fünf Jahre, dann stirbt sie · ✘ über tausend Jahre
    
-Quellen: LWG Bayern, Kulturanleitung Haselnuss (Verjüngung alle 5 bis 10 Jahre, Pollenspender in Hauptwindrichtung, Wildhasel); Bundesnaturschutzgesetz § 39 Abs. 5; ANL Bayern, Bauer et al. 2025 „Haselmaus-Nussjagd“; NABU Hessen „Faltblatt Nussjagd“.
+Quellen: LWG Bayern, Kulturanleitung Haselnuss (Verjüngung alle 5 bis 10 Jahre, Pollenspender in Hauptwindrichtung, Wildhasel); Bundesnaturschutzgesetz § 39 Abs. 5; ANL Bayern, Bauer et al. 2025 „Haselmaus-Nussjagd“; NABU Hessen „Faltblatt Nussjagd“; Wikipedia „Gemeine Hasel“.
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

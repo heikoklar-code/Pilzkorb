@@ -54,7 +54,7 @@ Quellen: Wikipedia „Echte Bärentraube“ (immergrüner, niederliegender Spali
 Quellen: Wikipedia „Preiselbeere“ (Mykorrhiza, Wurzeln bis etwa 1 m, Kriechtriebe, Hummeln und Bienen, Vögel; Benzoesäure; Pilzbefall durch Exobasidium); mycopedia.ch „Exobasidium vaccinii“ (rot verfärbte Blätter); Bayerisches Landesamt für Gesundheit (LGL) „Benzoesäure“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Mit dem **Beerenkamm** („Riffeln“) streift man sie schnell ab. Danach **verlesen**: Blätter, Zweige und unreife weiße Beeren heraus. Sanft kämmen, damit die Zwergsträucher nicht ausreißen.
+1. Mit dem **Beerenkamm** („Riffeln“) streift man sie schnell ab. Danach **verlesen**: Blätter, Zweige und unreife weiße Beeren heraus. Sanft kämmen, damit die Zwergsträucher nicht ausreißen. Das Abkämmen war früher mancherorts verboten, ein **schwedisches Gutachten von 1918** hielt es aber für unschädlich, wenn man die Pflanzen nicht ausreißt.
    - Frage: Was tust du nach dem Ernten mit dem Beerenkamm?
    - ✔ die Beeren gründlich verlesen · ✘ alles samt Blättern einkochen · ✘ die Sträucher gleich mit mitnehmen
 2. **Kompott** kocht man mit Zucker, bis die Beeren platzen, und füllt es heiß in saubere Gläser. Es passt zu **Wild und Schnitzel**. Wegen des seltenen **Fuchsbandwurms** ist **Erhitzen** am sichersten, Waschen allein reicht nicht.
@@ -73,11 +73,11 @@ Quellen: Wikipedia „Preiselbeere“ (Riffelbeere, Kompott zu Wild); gartenjour
 2. Ganz **ohne Zucker** kann man Preiselbeeren **trocknen**. So halten sie **bis ins nächste Jahr**, wenn sie wirklich trocken sind und dicht verschlossen lagern.
    - Frage: Wie machte man Preiselbeeren ohne Zucker lange haltbar?
    - ✔ Man trocknete sie gründlich · ✘ Man ließ sie im Korb in der Stube · ✘ Man legte sie in Salzwasser in die Sonne
-3. Das **Abkämmen** war mancherorts verboten, doch ein **schwedisches Gutachten von 1918** hielt es für **unschädlich**, wenn man es richtig macht. Entscheidend ist, die Pflanzen nicht auszureißen.
-   - Frage: Worauf kommt es beim Beerenkamm an?
-   - ✔ die Pflanzen nicht mit herauszureißen · ✘ die Sträucher ganz tief abzuschneiden · ✘ möglichst schnell und kräftig zu ziehen
+3. In Schweden bewahrte man Preiselbeeren in **Wasser** auf: ganze Beeren in Flaschen oder Fässern, ohne Zucker. Die **Benzoesäure** hielt sie frisch, und das säuerliche Getränk half gegen **Skorbut**.
+   - Frage: Wie bewahrte man in Schweden Preiselbeeren auf?
+   - ✔ ganz in Wasser, in Flaschen oder Fässern · ✘ in Sand vergraben im warmen Zimmer · ✘ in der Sonne aufgehängt wie Wäsche
 
-Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohne Zucker haltbar; Kronsbeere; Rechen teils verboten, schwedisches Gutachten 1918); Bundesnaturschutzgesetz § 39 Absatz 3 und 4.
+Quellen: Wikipedia „Preiselbeere“ (Grágás, 12. Jahrhundert; getrocknet ohne Zucker haltbar; Kronsbeere; Rechen teils verboten, schwedisches Gutachten 1918); Bundesnaturschutzgesetz § 39 Absatz 3 und 4; en.wikipedia „Lingonberry juice“ (vattlingon).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Es gibt zwei **Unterarten**: die gewöhnliche und eine **arktische** (minus) mit winzigen Blättern, Trieben nur bis **8 cm** und kräftiger rosa Blüten. Wo beide zusammenwachsen, etwa in Norwegen, entstehen **Mischlinge**.

@@ -86,10 +86,10 @@ Quellen: Landesanstalt für Umwelt Baden-Württemberg (LUBW), Liste der geschüt
 2. Beim **Tagfalter-Monitoring** geht man von **April bis September** einmal pro Woche **dieselbe Strecke** ab, zwischen 10 und 17 Uhr, und zählt alle Falter. Jeder kann mitmachen (UFZ).
    - Frage: Warum geht man beim Zählen immer dieselbe Strecke?
    - ✔ damit die Jahre vergleichbar sind · ✘ damit die Falter sich daran gewöhnen · ✘ damit man nicht nass werden kann
-3. Zum Weitergeben merkt man sich **drei Dinge**, die nah beieinander liegen müssen: **Blüten** für den Falter, **raue Stämme** für die Eier, **Veilchen** für die Raupen. Wer einen Waldrand pflegt, achtet auf alle drei.
-   - Frage: Welche drei Dinge braucht der Kaisermantel nah beieinander?
-   - ✔ Blüten, raue Stämme und Veilchen · ✘ Teich, Schilf und Seerosen · ✘ Brennnesseln, Kompost und Sand
+3. Zu seinen liebsten Blüten gehören auch **Skabiosen**. Wer welche sät, hat im Sommer einen Grund zum Warten.
+   - Frage: Welche Blüte mag er außerdem gern?
+   - ✔ die Skabiose · ✘ die Tulpe im Blumentopf · ✘ die Sonnenblume auf dem Feld
 
-Quellen: naturadb.de (Rote Liste: ungefährdet); Naturpark Sauerland-Rothaargebirge, „Kaisermantel“ (Bestand nimmt ab); UFZ, Tagfalter-Monitoring Deutschland; NABU „Der Kaisermantel im Porträt“.
+Quellen: naturadb.de (Rote Liste: ungefährdet); Naturpark Sauerland-Rothaargebirge, „Kaisermantel“ (Bestand nimmt ab); UFZ, Tagfalter-Monitoring Deutschland; NABU „Der Kaisermantel im Porträt“; NABU „Silberstrich und Veilchenfan“.
 
 (Geprüft am 26.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

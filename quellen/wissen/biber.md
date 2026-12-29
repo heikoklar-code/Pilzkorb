@@ -47,7 +47,7 @@ Quellen: Allgemeine Bestimmungsmerkmale (Nutria, Bisam, Kellenschlag). ⚠ Nicht
 2. Biberteiche **halten Wasser in der Landschaft**. In einer Untersuchung in Kanada blieb in einem trockenen Sommer dadurch rund **60 Prozent mehr** offenes Wasser in der Fläche.
    - Frage: Wie hilft der Biber in trockenen Zeiten?
    - ✔ Er hält Wasser in der Landschaft zurück. · ✘ Er leitet das Wasser rasch in die Flüsse. · ✘ Er holt mit seinen Gängen Grundwasser hoch.
-3. Ein neuer Biberteich bringt **mehr Leben**: In einer Untersuchung **verdoppelte** sich die Zahl der Fischarten. Der Biber selbst frisst nur Pflanzen.
+3. Ein neuer Biberteich bringt **mehr Leben**: In einer Untersuchung **verdoppelte** sich die Zahl der Fischarten. Der Biber selbst frisst nur Pflanzen. Er frisst **nur Pflanzen**, im Winter vor allem Rinde weicher Hölzer wie Weiden.
    - Frage: Was geschah mit den Fischarten in einem neuen Biberteich?
    - ✔ Ihre Zahl verdoppelte sich. · ✘ Sie verschwanden alle. · ✘ Nur eine Art blieb übrig.
 
@@ -70,9 +70,9 @@ Quellen: Praxisfibel zum Biber (BOKU Wien); LWF Bayern, Merkblatt „Biber“ (a
 1. Früher jagte man ihn wegen **Pelz**, **Bibergeil** (Duftdrüsensaft, als Arznei gehandelt) und als **Fastenspeise**, weil man ihn wegen des Schuppenschwanzes zum Fisch erklärte. So war er in weiten Teilen Europas **ausgerottet**.
    - Frage: Warum durfte man den Biber früher in der Fastenzeit essen?
    - ✔ Man zählte ihn wegen des Schuppenschwanzes zu den Fischen. · ✘ Man hielt ihn wegen seiner Größe für einen Vogel. · ✘ Er galt als Pflanze, weil er nur Rinde frisst.
-2. Alte Meinung: **„Der Biber frisst Fische.“** Falsch. Er frisst **nur Pflanzen**, im Sommer Kräuter, Gräser und Triebe, im Winter vor allem **Rinde** weicher Hölzer wie Weiden.
-   - Frage: Was frisst der Biber im Winter vor allem?
-   - ✔ Rinde von weichen Hölzern wie Weiden · ✘ kleine Fische unter der Eisdecke · ✘ Frösche und Muscheln aus dem Schlamm
+2. Die flache **Kelle** ist nicht nur Ruder: Sie speichert auch **Fett** als Vorrat.
+   - Frage: Wozu dient die Kelle neben dem Steuern?
+   - ✔ als Fettdepot · ✘ als Schaufel für Fische · ✘ als Ohr
 3. Er hält **keinen Winterschlaf**. Im Herbst legt er darum oft ein **Nahrungsfloß** aus Ästen im Wasser an, das er auch bei Eis erreicht. Wer so einen Asthaufen am Bau sieht, hat ein besetztes Revier vor sich.
    - Frage: Wozu dient der Asthaufen, den der Biber im Herbst im Wasser anlegt?
    - ✔ als Futtervorrat für den Winter · ✘ als Falle für vorbeischwimmende Fische · ✘ als Brücke für die Jungen ans Ufer

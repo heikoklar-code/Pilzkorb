@@ -70,14 +70,14 @@ Quellen: proQuercus und Schweizerische Zeitschrift für Forstwesen (unterstützt
 1. Lange glaubte man, **Rabenvögel wie der Häher rotten die Singvögel aus**. Darum wurden sie früher stark verfolgt. Das ist ein **Irrtum**: Untersuchungen zeigen: Singvögel sind nur ein kleiner Teil ihrer Nahrung, und die Bestände gleichen die Verluste meist aus. Verfolgung ist darum nicht nötig.
    - Frage: Stimmt die alte Meinung, der Eichelhäher rotte die Singvögel aus?
    - ✔ Nein, das ist ein Irrtum. · ✘ Ja, er ist der Hauptgrund. · ✘ Ja, deshalb gibt es keine Meisen mehr.
-2. Alte Jäger und Waldgänger sagen: **„Wenn der Häher schimpft, ist etwas unterwegs.“** Das stimmt: Sein Warnruf verrät Fuchs, Marder, Greifvogel oder Mensch. Wer Tiere beobachten will, achtet darauf, und weiß auch: Schimpft er über einem selbst, hat er einen längst entdeckt. Ein alter Name für ihn ist **„Markwart“**, der Wächter des Waldes.
-   - Frage: Was verrät dir der schimpfende Häher beim Tierebeobachten?
-   - ✔ Dass ein Tier oder Mensch unterwegs ist, vielleicht auch du selbst. · ✘ Dass gleich ein Gewitter kommt. · ✘ Dass er Hunger auf Pilze hat.
+2. Der Häher „**badet**“ in Ameisen: Er setzt sich mit gesträubten Federn auf den Haufen. Die Ameisensäure soll **Parasiten** vertreiben.
+   - Frage: Wozu setzt sich der Häher auf Ameisen?
+   - ✔ um Parasiten loszuwerden · ✘ um Eier auszubrüten · ✘ um im Winter nicht zu frieren
 3. Die schönen **blauen Häherfedern** steckte man sich früher gern an den Hut. ⚠ Heute gilt: Federn heimischer Wildvögel darf man nach dem Bundesnaturschutzgesetz grundsätzlich **nicht sammeln**, auch gefundene nicht. Wie streng das bei einzelnen Federn verfolgt wird, ist unklar. Sicher erlaubt ist: **fotografieren und bestimmen**.
    - Frage: Du findest eine blaue Häherfeder. Was ist sicher erlaubt?
    - ✔ sie fotografieren und bestimmen · ✘ einen Sack voll sammeln und verkaufen · ✘ sie einem lebenden Häher ausrupfen
 
-Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; Bayerischer Landtag, Drucksache 17/1429; Zobodat, Corax 13 (Diskussion um Bejagung von Rabenvögeln); Rheinpfalz „Der Eichelhäher ist der Wachposten des Waldes“; waldwissen.net „Markwart, der vorlaute Eichenpflanzer“; Bundesnaturschutzgesetz § 44 (Besitzverbot besonders geschützter Arten); Utopia „Vogelfeder mitnehmen: Ist das Sammeln verboten?“; heidelberg24 „Warum das Sammeln von Wildvogelfedern verboten ist“ (kein Urteil bekannt).
+Quellen: NABU „Rabenvögel: Vorurteile und Fakten“; Bayerischer Landtag, Drucksache 17/1429; Zobodat, Corax 13 (Diskussion um Bejagung von Rabenvögeln); Rheinpfalz „Der Eichelhäher ist der Wachposten des Waldes“; waldwissen.net „Markwart, der vorlaute Eichenpflanzer“; Bundesnaturschutzgesetz § 44 (Besitzverbot besonders geschützter Arten); Utopia „Vogelfeder mitnehmen: Ist das Sammeln verboten?“; heidelberg24 „Warum das Sammeln von Wildvogelfedern verboten ist“ (kein Urteil bekannt); Wikipedia „Eichelhäher“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Häher **prüft sein Saatgut**: Er sortiert Eicheln genau durch und lässt schlechte liegen. Verstecke legt er einzeln an, oft **neben Stämmen oder Stümpfen**. Wer selbst Eicheln sät, nimmt ebenfalls nur **gesunde** ohne Löcher.

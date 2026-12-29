@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `morchel` · Frühjahrspilz mit giftigem Dopp
 1. Der Hut der Morchel sieht aus wie eine **Bienenwabe**: viele Gruben mit Rippen dazwischen. Er ist gelblich bis hellbraun oder graugelb und rundlich bis eiförmig.
    - Frage: Wie sieht der Hut einer Speisemorchel aus?
    - ✔ wie eine Bienenwabe mit Gruben und Rippen · ✘ wie ein Gehirn mit gewundenen Lappen · ✘ glatt mit Lamellen darunter
-2. Hut und Stiel sind **ganz hohl** und bilden zusammen **einen einzigen Hohlraum**. Darum schneidet man jede Morchel **der Länge nach durch**. So sieht man das wichtigste Merkmal.
+2. Hut und Stiel sind **ganz hohl** und bilden zusammen **einen einzigen Hohlraum**. Darum schneidet man jede Morchel **der Länge nach durch**. So sieht man das wichtigste Merkmal. So lässt sie sich auch säubern, denn in Waben und Hohlraum sitzen oft Sand und kleine Tiere. Halbiert kann man sie zum **Trocknen** auffädeln.
    - Frage: Was siehst du, wenn du eine echte Morchel der Länge nach aufschneidest?
    - ✔ einen einzigen Hohlraum von der Hutspitze bis in den Stiel · ✘ festes, weißes Fleisch ohne Höhle · ✘ viele kleine Kammern mit Watte darin
 3. **Morcheln nie roh essen.** Roh sind sie giftig. Auch richtig gegart können größere Mengen Beschwerden machen.
@@ -60,9 +60,9 @@ Quellen: Scienceblog.at „Das ganze Jahr ist Morchelzeit“ (Sklerotien als Nä
 2. **Schwindel, Seh- oder Gangstörungen** können noch **etwa 12 Stunden** nach dem Essen beginnen, meist nach großen Portionen. Dann den **Giftnotruf** anrufen. Das gilt auch für **gekaufte Zuchtmorcheln**.
    - Frage: Am Morgen nach dem Morchelessen ist dir schwindelig. Was tust du?
    - ✔ den Giftnotruf anrufen und die Morcheln nennen · ✘ nichts, das kann nicht mehr vom Essen kommen · ✘ noch eine kleine Portion zum Ausgleich essen
-3. In Waben und Hohlraum sitzen oft **Sand und kleine Tiere**. **Längs halbiert** lassen sie sich säubern und prüfen. Zum **Trocknen** fädelt man sie auf und hängt sie luftig auf.
-   - Frage: Warum halbiert man Morcheln der Länge nach?
-   - ✔ zum Säubern und zum Prüfen des Hohlraums · ✘ damit sie danach auch roh gegessen werden können · ✘ damit das Gift ausläuft
+3. Zum Aufheben kann man Morchelhüte **auffädeln und in der Sonne trocknen**. Das verdichtet den Geschmack.
+   - Frage: Wie kann man Morcheln aufheben?
+   - ✔ auffädeln und in der Sonne trocknen · ✘ roh in ein feuchtes Tuch wickeln · ✘ in einer Plastiktüte auf die Heizung legen
 
 Quellen: DGfM „Liste der Pilze mit uneinheitlich beurteiltem Speisewert“ (100 g, 20 Minuten); Tox Info Suisse, Merkblatt „Morcheln“ (getrocknete und tiefgefrorene gelten als roh); Santé publique France (späte Nervenbeschwerden); Studie der französischen Giftzentralen 2010 bis 2020 (auch Zuchtmorcheln); Wikipedia „Speise-Morchel“ (Trocknen).
 

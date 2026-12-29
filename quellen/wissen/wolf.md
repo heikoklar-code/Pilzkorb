@@ -34,7 +34,7 @@ Quellen: NABU „Wölfe in Deutschland – Fragen und Antworten“ (keine Wildni
 2. Manche **Hunderassen sehen dem Wolf sehr ähnlich**. Ein kurzer Blick aus der Ferne reicht darum nicht. Ein **Foto** hilft Fachleuten beim Prüfen.
    - Frage: Du bist nicht sicher, ob es ein Wolf war. Was hilft?
    - ✔ aus Abstand fotografieren und melden · ✘ näher rangehen und streicheln · ✘ allen sagen, es war sicher ein Wolf
-3. Der Wolf **„schnürt“**: Im Trab treten die Hinterpfoten in die Abdrücke der Vorderpfoten, die Spur läuft lange **gerade wie an einer Schnur**. Ein **einzelner Abdruck** ist von einem Hund kaum zu unterscheiden.
+3. Der Wolf **„schnürt“**: Im Trab treten die Hinterpfoten in die Abdrücke der Vorderpfoten, die Spur läuft lange **gerade wie an einer Schnur**. Ein **einzelner Abdruck** ist von einem Hund kaum zu unterscheiden. Zum Melden **fotografiere** die Spur mit etwas zum **Größenvergleich**; ein Wolf läuft weit geradeaus, ein Hund in Schleifen.
    - Frage: Was spricht bei einer Spur für einen Wolf?
    - ✔ eine lange, gerade Reihe im geschnürten Trab · ✘ ein einziger großer Abdruck · ✘ Abdrücke wild im Zickzack
 
@@ -57,14 +57,14 @@ Quellen: DBBW „FAQ“ (Reviergröße, Markieren); HLNUG „Wie lebt ein Wolf�
 1. Empfohlen wird ein **Elektrozaun** von mindestens **120 cm** Höhe mit **4.000 Volt**. Der unterste stromführende Draht verläuft höchstens **20 cm** über dem Boden, damit der Wolf nicht **untendurch** gräbt oder schlüpft.
    - Frage: Warum sitzt der unterste Draht so tief?
    - ✔ damit der Wolf nicht untendurch kommt · ✘ damit Schafe darauf ruhen können · ✘ damit er Regenwasser ableitet
-2. Findest du eine Spur, verfolge und **fotografiere** sie mit etwas zum **Größenvergleich**. Ein Wolf läuft oft **über weite Strecken gerade**, ein Hund in **Schleifen** und unruhig. Ein einzelner Abdruck beweist nichts.
-   - Frage: Was macht eine Wolfsspur für Fachleute aussagekräftig?
-   - ✔ ein langer, gerader Verlauf · ✘ ein einzelner besonders tiefer Abdruck · ✘ viele Schleifen rund um Bäume
+2. Das **Heulen** hält das Rudel zusammen und zeigt das Revier an. Andere Wölfe hören es bis etwa **11 km** weit. Ein Heulen allein heißt nicht, dass ein Wolf nah bei dir ist.
+   - Frage: Wie weit ist Wolfsgeheul zu hören?
+   - ✔ bis etwa 11 Kilometer · ✘ nur ein paar Schritte · ✘ rund um die ganze Erde
 3. Seit April 2026 steht der Wolf im **Bundesjagdgesetz**. Er ist trotzdem **geschützt**: Abschießen dürfen ihn nur Berechtigte nach **strengen Regeln**.
    - Frage: Was bedeutet es, dass der Wolf im Jagdrecht steht?
    - ✔ Er bleibt geschützt, Abschüsse sind streng geregelt. · ✘ Jeder darf ihn jederzeit schießen. · ✘ Er darf als Haustier gehalten werden.
 
-Quellen: NABU „Wölfe in Deutschland – Fragen und Antworten“ (Zaunmaße, Spannung); Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“ (in Kraft seit 2. April 2026); HLNUG „Wölfe erkennen“ (Spur, Kot, Handschuhe).
+Quellen: NABU „Wölfe in Deutschland – Fragen und Antworten“ (Zaunmaße, Spannung); Bundesregierung „Wolf ins Bundesjagdgesetz aufgenommen“ (in Kraft seit 2. April 2026); HLNUG „Wölfe erkennen“ (Spur, Kot, Handschuhe); Wikipedia „Wolf“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Angst: **„Der Wolf lauert Menschen auf.“** Menschen gehören nicht zu seiner Beute. Früher war oft die **Tollwut** schuld an gefährlichen Wölfen. Deutschland gilt seit **2008** als frei von dieser Tollwut.

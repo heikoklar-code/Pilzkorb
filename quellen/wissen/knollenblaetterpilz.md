@@ -21,7 +21,7 @@ Quellen: Bundesinstitut für Risikobewertung (BfR) „Pilze: Verwechslungen kön
 2. Er erscheint im **Spätsommer und Herbst**, also genau dann, wenn auch Champignons und Täublinge gesammelt werden.
    - Frage: Wann wächst der Grüne Knollenblätterpilz?
    - ✔ im Spätsommer und Herbst, zur gleichen Zeit wie viele Speisepilze · ✘ nur im Winter · ✘ nur im Frühling
-3. Weil er auch in Parks und Gärten unter Eichen wächst, behält man **kleine Kinder** im Blick, die alles in den Mund stecken. Hat ein Kind einen Pilz gegessen, ruft man sofort den **Giftnotruf** an.
+3. Weil er auch in Parks und Gärten unter Eichen wächst, behält man **kleine Kinder** im Blick, die alles in den Mund stecken. Hat ein Kind einen Pilz gegessen, ruft man sofort den **Giftnotruf** an. Und **jeder Brechdurchfall nach einem Pilzessen** muss auf Knollenblätterpilz abgeklärt werden.
    - Frage: Ein kleines Kind hat im Park einen Pilz gegessen. Was tust du?
    - ✔ sofort den Giftnotruf anrufen · ✘ abwarten, ob es Bauchweh bekommt · ✘ nichts, Parkpilze sind harmlos
 
@@ -57,14 +57,14 @@ Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Latenz, Verlauf, RNA-Polymera
 1. Merke dir die **Uhr**: Beschwerden, die erst **mehr als 4 bis 6 Stunden** nach einem Pilzessen beginnen, sind ein Alarmzeichen. Frühe Beschwerden schließen ihn nicht aus, wenn **mehrere Pilze** im Topf waren.
    - Frage: Acht Stunden nach einem Pilzessen beginnt Brechdurchfall. Was heißt das?
    - ✔ höchster Alarm, Verdacht auf eine schwere Vergiftung · ✘ harmlos, so spät kann kein Pilzgift mehr wirken · ✘ nur eine normale Verstimmung, Tee genügt
-2. Dann zählt jede Stunde: **sofort Giftnotruf, 112 oder Krankenhaus**, auch wenn es zwischendurch besser geht. **Jeder Brechdurchfall nach Pilzen** muss auf Knollenblätterpilz abgeklärt werden.
-   - Frage: Was tust du bei Brechdurchfall nach einem Pilzessen?
-   - ✔ sofort Hilfe holen und die Pilze erwähnen · ✘ einen Tag abwarten und viel schlafen · ✘ ein Mittel gegen Durchfall nehmen und warten
+2. Beim **Giftnotruf** helfen diese Angaben: **wer** gegessen hat, **welche Pilze**, **woher** sie stammen, **wie** zubereitet, **wie viel**, **wann** und **welche Beschwerden** es gibt. Niemals Erbrechen auslösen.
+   - Frage: Was willst du beim Giftnotruf sagen können?
+   - ✔ wer, was, wann, wie viel und welche Beschwerden · ✘ nur den Namen des Pilzes, alles andere ist egal · ✘ wie das Wetter beim Sammeln war
 3. **Alle, die mitgegessen haben**, müssen zum Arzt, auch ohne Beschwerden. **Pilzreste, Putzabfälle und Erbrochenes** nimmt man mit, damit Fachleute den Pilz bestimmen können.
    - Frage: Was nimmst du mit ins Krankenhaus?
    - ✔ Pilzreste, Putzabfälle und Erbrochenes · ✘ nur das Rezept und die Einkaufsliste · ✘ ein Foto der Stelle im Wald genügt immer
 
-Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Faustregel 4 bis 6 Stunden, Mischgerichte); BfR „Risiko Pilze“ (jeder Brechdurchfall nach Pilzverzehr) und „Pilze: Verwechslungen können tödlich enden“.
+Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Faustregel 4 bis 6 Stunden, Mischgerichte); BfR „Risiko Pilze“ (jeder Brechdurchfall nach Pilzverzehr) und „Pilze: Verwechslungen können tödlich enden“; gesundheit.gv.at „Vergiftung durch Pilze“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Überlebende berichten, dass der Knollenblätterpilz **mild und gut schmeckt**. Der Geschmack warnt also nicht: Tödliche Pilze schmecken weder bitter noch scharf.
@@ -73,11 +73,11 @@ Quellen: Tox Info Suisse, Merkblatt „Amanita“ (Faustregel 4 bis 6 Stunden, M
 2. Alte Hausmittel wie **Milch trinken** oder Erbrechen mit **Salzwasser** auslösen helfen nicht und können sogar schaden. Richtig ist nur: sofort ärztliche Hilfe.
    - Frage: Hilft Milch trinken bei einer Pilzvergiftung?
    - ✔ Nein, nur sofortige ärztliche Hilfe hilft. · ✘ Ja, Milch bindet das Gift. · ✘ Ja, zusammen mit Salzwasser.
-3. Manche glauben, **junge Champignons** hätten weiße Lamellen. Das stimmt nicht: Schon junge Champignons haben zartrosa Lamellen. Ein „Champignon“ mit reinweißen Lamellen ist verdächtig.
-   - Frage: Was ist mit einem „Champignon“, der reinweiße Lamellen hat?
-   - ✔ Er ist verdächtig, es könnte ein Knollenblätterpilz sein. · ✘ Er ist besonders jung und zart. · ✘ Er ist ein Zuchtchampignon.
+3. Kenner machen einen **Sporenabdruck**: Hut mit der Unterseite auf Papier, über Nacht zudecken. **Champignons** streuen **braunes** Pulver, der Knollenblätterpilz hat **farblose** Sporen, der Abdruck bleibt weiß. Das ist eine Hilfe zum Bestimmen, **keine Essprobe**.
+   - Frage: Welche Farbe hat der Sporenabdruck eines Champignons?
+   - ✔ braun · ✘ weiß wie beim Grünen Knollenblätterpilz · ✘ leuchtend grün
 
-Quellen: DGfM und Giftnotruf München (über Berliner Kurier); Ökotest „Was Sie keinesfalls tun sollten“; Utopia (Pilzsachverständiger: „immer weiße Lamellen, der Champignon nie“).
+Quellen: DGfM und Giftnotruf München (über Berliner Kurier); Ökotest „Was Sie keinesfalls tun sollten“; Utopia (Pilzsachverständiger: „immer weiße Lamellen, der Champignon nie“); Wikipedia „Grüner Knollenblätterpilz“ (farblose Sporen, Champignons braunes Sporenpulver).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Dasselbe Gift** steckt nicht nur in ihm: auch im **Frühlings-** und im **Kegelhütigen Knollenblätterpilz**, im **Nadelholz-Gifthäubling** und in vielen kleinen **Giftschirmlingen**.

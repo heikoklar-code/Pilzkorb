@@ -18,7 +18,7 @@ Quellen: BOKU Wien, Pflanzenblatt „Anemone nemorosa“ (Blüte, Hochblätter);
 1. Es wächst in **Laub- und Mischwäldern**, an Hecken und auf manchen Wiesen.
    - Frage: Wo findest du Buschwindröschen am häufigsten?
    - ✔ in Laub- und Mischwäldern · ✘ auf trockenen Sanddünen · ✘ mitten im Teich
-2. Es blüht im **März und April**, **bevor die Bäume Laub tragen**.
+2. Es blüht im **März und April**, **bevor die Bäume Laub tragen**. Unter einer belaubten **Rotbuche** kommen nur etwa 1 bis 2 % des Lichts durch, darum erledigt es sein Jahr **vorher**.
    - Frage: Wann blühen die Buschwindröschen?
    - ✔ im März und April vor dem Laubaustrieb · ✘ im Hochsommer unter vollem Blätterdach · ✘ im Oktober nach dem Laubfall
 3. Schon im **Frühsommer ist oberirdisch nichts mehr zu sehen**. Die Pflanze ruht dann im Boden.
@@ -41,9 +41,9 @@ Quellen: BOKU Wien „Anemone nemorosa“ (Lebensraum, Blütezeit); deutschland-
 Quellen: LWL „Frühblüher“ (Gelbes Windröschen); BOKU Wien (Großes Windröschen); Botanischer Garten Universität Potsdam (Giersch).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Eine belaubte **Rotbuche** lässt nur etwa **1 bis 2 %** des Lichts durch. Deshalb muss das Windröschen sein Jahr **vor dem Laubaustrieb** erledigen.
-   - Frage: Warum beeilt sich das Buschwindröschen im Frühling?
-   - ✔ später nimmt ihm das Laubdach fast alles Licht · ✘ im Sommer fressen Schnecken alle Blüten · ✘ die Bäume saugen im Mai den Boden salzig
+1. Bestäubt wird es vor allem von **Fliegen und Bienen**. So bekommen frühe Insekten Futter, ehe die Bäume Schatten werfen.
+   - Frage: Wer bestäubt das Buschwindröschen?
+   - ✔ vor allem Fliegen und Bienen · ✘ nur der Wind, Insekten kommen nie · ✘ Vögel, die Nektar aus dem Blatt trinken
 2. **Nachts und bei Regen** schließen sich die Blüten.
    - Frage: Was tun die Blüten bei Regen?
    - ✔ sie schließen sich · ✘ sie öffnen sich weit · ✘ sie fallen sofort ab
@@ -51,7 +51,7 @@ Quellen: LWL „Frühblüher“ (Gelbes Windröschen); BOKU Wien (Großes Windr�
    - Frage: Warum tragen Ameisen die Samen weg?
    - ✔ wegen des nahrhaften Anhängsels · ✘ um daraus ihr Nest zu flechten · ✘ weil die Samen wie Honig duften
 
-Quellen: Botanischer Garten Universität Potsdam (Licht); deutschland-summt.de (Blütenbewegung, Ameisen); BOKU Wien (Ameisen).
+Quellen: Botanischer Garten Universität Potsdam (Licht); deutschland-summt.de (Blütenbewegung, Ameisen); BOKU Wien (Ameisen); waldwissen.net „Wald im Blütentaumel“.
 
 ## Stufe 5 · Meister · Schutz und Erste Hilfe
 1. Hautkontakt: **gründlich mit Wasser und Seife waschen**. Bei Saft im Auge **sofort mit klarem Wasser spülen**.

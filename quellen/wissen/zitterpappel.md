@@ -54,7 +54,7 @@ Quellen: Universität Bayreuth, Artsteckbrief „Populus tremula“; LWF Wissen 
 Quellen: waldwissen.net „Zitterpappel: Verbreitung und Vorkommen“; LWF Bayern, O. Schmidt „Artenvielfalt an Aspe: vom Blatt bis zum Stamm“; LWF Bayern, M. Blaschke „Zur Pilzwelt an Pappeln“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Das Holz ist **hell, leicht und weich** und hat **kein Harz**. Darum macht man daraus gern **Saunabänke** und **Zündhölzer**.
+1. Das Holz ist **hell, leicht und weich** und hat **kein Harz**. Darum macht man daraus gern **Saunabänke** und **Zündhölzer**. Früher machte man daraus auch **Prothesen**, **Koffer** und **Siebböden**.
    - Frage: Warum eignet sich Aspenholz gut für Saunabänke?
    - ✔ Es ist harzfrei und hält Wärme gut. · ✘ Es ist das härteste heimische Holz. · ✘ Es fault auch im nassen Boden nie.
 2. Draußen hält Aspenholz **schlecht**: Bei Erdkontakt fault es rasch und Holzkäfer mögen es. Man nimmt es **drinnen** oder gut **unter Dach**.
@@ -67,9 +67,9 @@ Quellen: waldwissen.net „Zitterpappel: Verbreitung und Vorkommen“; LWF Bayer
 Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Weil Pappelholz, auch das der Aspe, so **leicht** ist, machte man früher daraus sogar **Prothesen** und **Koffer**, außerdem **Siebböden**.
-   - Frage: Was fertigte man früher aus leichtem Pappelholz?
-   - ✔ Prothesen und Koffer · ✘ Ambosse und Glocken · ✘ Mühlsteine und Pflugscharen
+1. Eine Zitterpappel wird im Schnitt nur etwa **100 Jahre** alt und ist schon mit 60 ausgewachsen.
+   - Frage: Wann ist die Aspe etwa ausgewachsen?
+   - ✔ mit 60 Jahren · ✘ erst mit 500 Jahren · ✘ schon nach einer Woche
 2. Treibt die Wurzelbrut in **Wiesen oder Felder**, hilft ein alter, einfacher Weg: **regelmäßig mähen**.
    - Frage: Wie hältst du Wurzeltriebe der Zitterpappel von einer Wiese fern?
    - ✔ durch regelmäßiges Mähen · ✘ durch Gießen im Sommer · ✘ durch Mulchen mit Pappellaub
@@ -77,7 +77,7 @@ Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“;
    - Frage: Wozu kann man Zitterpappeln auf einer Kahlfläche nutzen?
    - ✔ als Schutzschirm für junge Buchen und Tannen · ✘ als Dauerzaun gegen Wildschweine · ✘ als Ersatz für Obstbäume
 
-Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription).
+Quellen: LWF Wissen 52 „Das Holz der Pappeln: Eigenschaften und Verwendung“; LWF Bayern, Beitrag zur Zitterpappel (Geiger, Transkription); Wikipedia „Zitterpappel“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Im weichen Holz entstehen leicht **Specht- und Faulhöhlen**. Darin wohnen später **Siebenschläfer, Haselmaus** und Baummarder. Alte Aspen mit Höhlen lässt man stehen.

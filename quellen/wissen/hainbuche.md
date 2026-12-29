@@ -31,12 +31,12 @@ Quellen: Universität Bayreuth „Carpinus betulus“ (Eichen-Hainbuchen-Wald, H
 1. Die Hainbuche ist **keine echte Buche**. Sie gehört zu den **Birkengewächsen**, wie Birke und Hasel. Mit der Rotbuche teilt sie nur einen Teil des Namens.
    - Frage: Zu welcher Familie gehört die Hainbuche?
    - ✔ zu den Birkengewächsen · ✘ zu den echten Buchen · ✘ zu den Nadelbäumen
-2. **Rotbuche**: Rinde **gleichmäßig glatt** und silbergrau, Stamm rund, Blattrand nur **leicht gewellt**. **Hainbuche**: Stamm mit **Wülsten**, Blattrand **scharf doppelt gesägt**.
-   - Frage: Welcher Baum hat einen scharf doppelt gesägten Blattrand?
-   - ✔ die Hainbuche · ✘ die Rotbuche · ✘ beide
-3. Die **Rotbuche** trägt **Bucheckern** in einer stacheligen Hülle. Die **Hainbuche** trägt kleine **Nüsschen mit dreilappigem Flügel**. Wer Bucheckern sammeln will, braucht also eine Rotbuche.
-   - Frage: Unter welchem Baum findest du Bucheckern?
-   - ✔ unter der Rotbuche · ✘ unter der Hainbuche · ✘ unter beiden
+2. Trockene Blätter der Hainbuche bleiben oft **bis zum Frühjahr** an den Zweigen hängen.
+   - Frage: Was tun ihre welken Blätter oft im Winter?
+   - ✔ sie bleiben am Zweig hängen · ✘ sie fallen schon im Juli ab · ✘ sie werden wieder grün
+3. Die Hainbuche bleibt kleiner als die Rotbuche: meist **bis 25 m** hoch und rund **150 Jahre** alt.
+   - Frage: Wie hoch wird die Hainbuche meist?
+   - ✔ bis etwa 25 Meter · ✘ über 60 Meter · ✘ nur 30 Zentimeter
    
 Quellen: Wikipedia „Hainbuche“ (Birkengewächse); gartenjournal.net „Buche erkennen“ (Rinde der Hainbuche mit „Dehnungsstreifen“, Stamm nicht rund); Universität Göttingen „Hainbuche: Biologie und Ökologie“; NABU „Bucheckern“.
 

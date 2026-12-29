@@ -2,13 +2,13 @@
 Kategorie: Am Bach · Bild im Spiel: `fisch_aesche` · Stark gefährdet: Schonzeit und Mindestmaß genau beachten.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Äsche hat eine **große, hohe Rückenflosse**, die man **Fahne** nennt. Zur Laichzeit ist sie bunt gefärbt. Dazu kommen ein kleines Maul, ein silbrig-grauer Körper und eine kleine **Fettflosse**, wie bei der Forelle.
+1. Die Äsche hat eine **große, hohe Rückenflosse**, die man **Fahne** nennt. Zur Laichzeit ist sie bunt gefärbt. Dazu kommen ein kleines Maul, ein silbrig-grauer Körper und eine kleine **Fettflosse**, wie bei der Forelle. Die **Forelle** hat ein großes Maul mit Zähnen. Eine frische Äsche riecht leicht nach **Thymian**, daher ihr lateinischer Name.
    - Frage: Wie nennt man die große Rückenflosse der Äsche?
    - ✔ Fahne · ✘ Segel · ✘ Kamm
 2. Die Äsche steht in Deutschland auf der Roten Liste als **stark gefährdet**. Ihre Bestände sind in vielen Flüssen stark zurückgegangen. Wer angelt, geht mit ihr besonders schonend um.
    - Frage: Wie steht es um die Äsche in Deutschland?
    - ✔ Sie ist stark gefährdet. · ✘ Sie ist so häufig wie die Regenbogenforelle. · ✘ Sie wird jedes Jahr häufiger.
-3. Für die Äsche gelten eine lange **Schonzeit** und ein hohes **Mindestmaß**. ⚠ Beispiel Bayern: Schonzeit vom 1. Januar bis 30. April, Mindestmaß 35 cm. In Sachsen reicht die Schonzeit bis 15. Juni. Der **Erlaubnisschein** des Gewässers kann noch strengere Regeln haben, bis zum völligen Fangverbot.
+3. Für die Äsche gelten eine lange **Schonzeit** und ein hohes **Mindestmaß**. ⚠ Beispiel Bayern: Schonzeit vom 1. Januar bis 30. April, Mindestmaß 35 cm. In Sachsen reicht die Schonzeit bis 15. Juni. Der **Erlaubnisschein** des Gewässers kann noch strengere Regeln haben, bis zum völligen Fangverbot. Bevor du eine mitnimmst, prüfe **Schonzeit, Mindestmaß und Erlaubnisschein**; sonst kommt sie schonend zurück.
    - Frage: Wo steht, welche Regeln an deinem Gewässer für die Äsche gelten?
    - ✔ in der Landesverordnung und im Erlaubnisschein · ✘ nirgends, man entscheidet selbst · ✘ nur auf der Packung der Angelschnur
 
@@ -18,7 +18,7 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 1. Die Äsche lebt in **kühlen, klaren, schnell fließenden** Flüssen mit Kiesgrund, meist etwas unterhalb der Forellenregion. Dieser Abschnitt heißt nach ihr **Äschenregion**.
    - Frage: Wo lebt die Äsche?
    - ✔ in kühlen, klaren Flüssen mit Kiesgrund · ✘ in warmen, schlammigen Teichen · ✘ im Meer vor der Küste
-2. Anders als die Forelle laicht die Äsche **im Frühjahr**, etwa von März bis Mai, auf **flachen Kiesbänken** in der Strömung. Bis Mitte Juni liegen dort noch Eier und winzige Larven.
+2. Anders als die Forelle laicht die Äsche **im Frühjahr**, etwa von März bis Mai, auf **flachen Kiesbänken** in der Strömung. Bis Mitte Juni liegen dort noch Eier und winzige Larven. In dieser Zeit **nicht über Kiesbänke waten**; ⚠ im Aargau ist das von Dezember bis April verboten.
    - Frage: Wann laicht die Äsche?
    - ✔ im Frühjahr auf Kiesbänken · ✘ im Spätherbst wie die Forelle · ✘ im Hochsommer im Schlamm
 3. Die Äsche frisst vor allem **Insektenlarven** vom Grund und Insekten, die auf das Wasser fallen. Sie schwimmt meist **frei in der Strömung** und versteckt sich weniger als die Forelle.
@@ -28,9 +28,9 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
 Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief Äsche“; BfN, Natura-2000-Steckbrief Äsche.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Neben der **Bachforelle** erkennst du die Äsche an der **Fahne**, am **kleinen Maul** und an den **fehlenden roten Punkten**. Die Forelle hat ein großes Maul mit Zähnen. Eine frisch gefangene Äsche riecht leicht nach Thymian, daher ihr lateinischer Name.
-   - Frage: Was hat die Bachforelle, was der Äsche fehlt?
-   - ✔ rote Punkte und ein großes Maul · ✘ eine Fettflosse · ✘ eine große, kräftige Schwanzflosse zum Schwimmen
+1. Eine ausgewachsene Äsche wird etwa **einen halben Meter** lang und bis zu **1,5 kg** schwer.
+   - Frage: Wie lang wird eine ausgewachsene Äsche etwa?
+   - ✔ etwa einen halben Meter · ✘ nur so lang wie ein Fingernagel · ✘ so lang wie ein Ruderboot
 2. Die Äsche hat **viel größere Schuppen** als die Forelle. Bei der Forelle sind sie so klein, dass man sie kaum sieht.
    - Frage: Wie unterscheiden sich die Schuppen von Äsche und Forelle?
    - ✔ Die Äsche hat deutlich größere Schuppen. · ✘ Die Äsche hat gar keine Schuppen. · ✘ Beide haben gleich große Schuppen.
@@ -38,7 +38,7 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
    - Frage: Woran erkennt man ein Äschen-Männchen?
    - ✔ an der größeren, nach hinten ausgezogenen Fahne · ✘ an einem roten Bauch · ✘ an einem Bart am Maul
 
-Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Äsche“ (Name).
+Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen“; Wikipedia „Äsche“ (Name); NABU „Empfindlicher Kieslaicher in klaren Bächen“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Äsche gehört zu den ersten Fischen, die verschwinden, wenn sich ein Fluss verschlechtert. Darum gilt sie als **Zeigerart**: Ein Fluss, in dem sich Äschen noch **selbst vermehren**, ist meist in gutem Zustand.
@@ -54,9 +54,9 @@ Quellen: KEA-BW „Steckbrief Äsche“; Kanton Solothurn „Fischarten erkennen
 Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief Äsche“; LfL Bayern, Information zum Kormoran (a76) und Fischzustandsbericht 2024; Bayerischer Landtag, Antwort auf Schriftliche Anfrage 19/8178.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Bevor du eine Äsche mitnimmst, prüfe **drei Dinge**: Ist Schonzeit? Hat sie das Mindestmaß? Erlaubt der **Erlaubnisschein** die Entnahme überhaupt? Nur wenn alles passt, darf sie mit. Sonst kommt sie sofort und schonend zurück.
-   - Frage: Was prüfst du, bevor du eine Äsche behältst?
-   - ✔ Schonzeit, Mindestmaß und Erlaubnisschein · ✘ nur, ob sie schön glänzt · ✘ nur, ob sie in die Tasche passt
+1. Die Äsche nimmt Futter gern **von der Wasserfläche**. Darum fischen viele Angler sie mit der **künstlichen Fliege**.
+   - Frage: Womit fischen viele Angler die Äsche?
+   - ✔ mit der künstlichen Fliege · ✘ mit einem Stück Käse am Grund · ✘ mit einer großen Reuse voller Brot
 2. Fisch verdirbt schnell. Darum: **gleich betäuben, töten und ausnehmen**, dann **kühl** lagern, am besten auf Eis oder im Kühlschrank, und bald zubereiten. Ein warmer Rucksack verdirbt den Fang.
    - Frage: Wie bleibt ein gefangener Fisch frisch?
    - ✔ gleich ausnehmen und kühl lagern · ✘ im warmen Rucksack aufheben · ✘ ungeputzt bis zum Wochenende liegen lassen
@@ -64,12 +64,12 @@ Quellen: NABU „Die Äsche ist Fisch des Jahres 2011“; KEA-BW „Steckbrief �
    - Frage: In welche Richtung schuppt man einen Fisch?
    - ✔ vom Schwanz zum Kopf · ✘ vom Kopf zum Schwanz · ✘ quer über den Bauch
 
-Quellen: Anlage zu § 11 AVBayFiG und § 11 AVBayFiG (Regeln im Erlaubnisschein); BfR „Fangen Sie sich nichts ein: Verbrauchertipps im Umgang mit Fisch“; BfR-Merkblatt „Wie frisch ist der Fisch?“; Tierschutz-Schlachtverordnung § 12. ⚠ Das Schuppen ist allgemeines Küchenwissen, eine eigene Behördenquelle dazu habe ich nicht gefunden.
+Quellen: Anlage zu § 11 AVBayFiG und § 11 AVBayFiG (Regeln im Erlaubnisschein); BfR „Fangen Sie sich nichts ein: Verbrauchertipps im Umgang mit Fisch“; BfR-Merkblatt „Wie frisch ist der Fisch?“; Tierschutz-Schlachtverordnung § 12. ⚠ Das Schuppen ist allgemeines Küchenwissen, eine eigene Behördenquelle dazu habe ich nicht gefunden; Wikipedia „Europäische Äsche“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Anglerregel stimmt: **Im Frühjahr nicht über Kiesbänke waten.** Dann liegen Eier und Larven im Kies, und jeder Schritt kann sie zerdrücken. ⚠ Im Schweizer Kanton Aargau ist das Betreten der Laichplätze von Dezember bis April verboten.
-   - Frage: Warum soll man im Frühjahr nicht über Kiesbänke im Fluss waten?
-   - ✔ Dort liegen Eier und Larven im Kies. · ✘ Der Kies ist dann besonders scharfkantig. · ✘ Die Fische greifen dann die Beine an.
+1. Früher nutzte man das Fett der Äsche als **„Äschenschmalz“**.
+   - Frage: Wozu diente früher das Äschenschmalz?
+   - ✔ es war das Fett der Äsche, das man nutzte · ✘ ein Brot aus Fischmehl · ✘ ein Netz aus Sehnen
 2. Früher füllte man Flüsse oft mit Äschen aus **weit entfernten Zuchten** auf. Die Äschen jedes Flussgebiets sind aber an ihr Wasser angepasst, darum soll Besatz nur mit Fischen **aus demselben Flussgebiet** und nur durch den Fischereiberechtigten geschehen.
    - Frage: Mit welchen Äschen sollte man einen Fluss besetzen?
    - ✔ mit Äschen aus demselben Flussgebiet · ✘ mit den größten Äschen aus fernen Zuchten · ✘ mit Äschen aus möglichst vielen Ländern
@@ -77,7 +77,7 @@ Quellen: Anlage zu § 11 AVBayFiG und § 11 AVBayFiG (Regeln im Erlaubnisschein)
    - Frage: Was ist am Satz „Nur der Kormoran ist schuld“ falsch?
    - ✔ Es wirken mehrere Ursachen zusammen. · ✘ Der Kormoran frisst in Wahrheit keine Fische. · ✘ Die Äschen werden in Wahrheit immer mehr.
 
-Quellen: Kanton Aargau, Infoblatt „Laichgebiete“; Bezirksregierung Düsseldorf, Abschlussbericht „Äschengenetik NRW“ (2020); KEA-BW „Steckbrief Äsche“; LfL Bayern, Fischzustandsbericht 2024.
+Quellen: Kanton Aargau, Infoblatt „Laichgebiete“; Bezirksregierung Düsseldorf, Abschlussbericht „Äschengenetik NRW“ (2020); KEA-BW „Steckbrief Äsche“; LfL Bayern, Fischzustandsbericht 2024; Wikipedia „Europäische Äsche“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das Weibchen drückt die Eier nur **3 bis 7 cm tief** in den Kies, die Laichgrube ist als **heller Fleck** von 20 bis 30 cm zu sehen. Die Eier kleben nicht, darum brauchen sie **lockeren Kies**. An manchen Flüssen lockern Fachleute verfestigte Kiesbänke alle paar Jahre mit Maschinen auf.

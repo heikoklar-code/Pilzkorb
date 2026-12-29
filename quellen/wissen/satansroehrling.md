@@ -5,7 +5,7 @@ Kategorie: Pilze · Bild im Spiel: `satans` · Giftpilz: Jedes Wissen hier dient
 1. Der Satansröhrling ist **giftig**. Er löst schon kurz nach dem Essen **heftiges Erbrechen und Durchfall** aus. Er gehört nicht in die Küche.
    - Frage: Was macht der Satansröhrling, wenn man ihn isst?
    - ✔ heftiges Erbrechen und Durchfall · ✘ gar nichts, er ist ein guter Speisepilz · ✘ nur einen leichten Hautausschlag
-2. Sein Hut ist **hell**: weißlich, grau bis lederfarben, oft sehr groß. Unter dem Hut hat er Röhren mit **roten Poren**. Der dicke, bauchige Stiel trägt ein **rotes Netz** auf gelbem Grund.
+2. Sein Hut ist **hell**: weißlich, grau bis lederfarben, oft sehr groß. Unter dem Hut hat er Röhren mit **roten Poren**. Der dicke, bauchige Stiel trägt ein **rotes Netz** auf gelbem Grund. Der Steinpilz hat dagegen ein **helles Netz** und weiße bis olivgelbe Röhren: **Jeden Röhrling umdrehen.**
    - Frage: Welche Farben passen zum Satansröhrling?
    - ✔ heller Hut, rote Poren und ein rotes Netz am Stiel · ✘ roter Hut mit weißen Punkten und weißen Lamellen · ✘ dunkelbrauner Hut, weiße Poren, weißes Netz
 3. **Röhrlinge mit roter Unterseite** gehören nicht in den Korb des Anfängers. Man lässt sie stehen, bis jemand sie sicher bestimmt hat.
@@ -28,9 +28,9 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Poren erst gelb, d
 Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Juli bis September, Laubwälder auf kalkhaltigen Böden, bei Buchen, Eichen und Haseln); Wikipedia „Satans-Röhrling“ (Juni bis September, kalkhaltige Böden, Mykorrhiza mit Laubbäumen, im Süden Europas häufiger).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. **Von oben** sieht sein heller Hut einem **Steinpilz** ähnlich. Der Steinpilz hat aber **weiße bis olivgelbe Röhren**, ein **helles Netz** am Stiel, und sein Fleisch bleibt weiß. Darum gilt: **Jeden Röhrling umdrehen.**
-   - Frage: Was unterscheidet den Steinpilz vom Satansröhrling?
-   - ✔ Der Steinpilz hat helle Röhren und ein helles Netz, keine roten Poren. · ✘ Der Steinpilz hat rote Poren und ein rotes Netz. · ✘ Man sieht keinen Unterschied, beide sind essbar.
+1. Vorsicht bei **jungen** Pilzen: Die Poren sind anfangs **gelblich** und werden erst bald rötlich. Ein junger heller Röhrling kann also noch harmlos aussehen.
+   - Frage: Wie sehen die Poren ganz junger Satansröhrlinge aus?
+   - ✔ noch gelblich · ✘ immer schon tiefrot wie eine Tomate · ✘ pechschwarz
 2. Der **Flockenstielige Hexenröhrling** hat ebenfalls rote Poren, aber einen **dunkelbraunen Hut**, **rote Flöckchen statt Netz** am Stiel, und er wird beim Anschneiden **sofort tiefblau**. Er ist nur gut gegart essbar. Anfänger lassen auch ihn stehen.
    - Frage: Woran unterscheidest du den Flockenstieligen Hexenröhrling vom Satansröhrling?
    - ✔ dunkelbrauner Hut, Flöckchen statt Netz, sofort tiefblau · ✘ weißer Hut und rotes Netz · ✘ gelbe Lamellen statt Röhren
@@ -38,7 +38,7 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Juli bis September
    - Frage: Wer sollte rotporige Röhrlinge bestimmen?
    - ✔ ein Pilzsachverständiger · ✘ jeder, der einen Steinpilz kennt · ✘ ein Kind mit einem Bilderbuch
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Doppelgänger Marone, Steinpilz, Sommer-Eichensteinpilz, Netzstieliger Hexenröhrling), „Flockenstieliger Hexenröhrling“ (tabak- bis kastanienbraun, rote Flöckchen, keine Netzzeichnung, sofort stark blauend) und „Hexenröhrling“ (Netz am Stiel, nur gut gekocht essbar, roh giftig, Doppelgänger Schönfußröhrling, Satansröhrling, Falscher Satansröhrling); `steinpilz.md`.
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Doppelgänger Marone, Steinpilz, Sommer-Eichensteinpilz, Netzstieliger Hexenröhrling), „Flockenstieliger Hexenröhrling“ (tabak- bis kastanienbraun, rote Flöckchen, keine Netzzeichnung, sofort stark blauend) und „Hexenröhrling“ (Netz am Stiel, nur gut gekocht essbar, roh giftig, Doppelgänger Schönfußröhrling, Satansröhrling, Falscher Satansröhrling); `steinpilz.md`; Wikipedia „Satans-Röhrling“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Die Beschwerden kommen **schnell**, meist schon **1 bis 6 Stunden** nach dem Essen. Der Körper verliert dabei viel Wasser. Das ist besonders für **Kinder und ältere Menschen** gefährlich. Das Gift heißt **Bolesatin** und ist ein **Eiweißstoff**.
@@ -70,14 +70,14 @@ Quellen: BfR „Pilze: Verwechslungen können tödlich enden“ (2026, Pilzreste
 1. Eine alte Regel sagt: **„Pilze, die blau werden, sind giftig.“** Das stimmt nicht: Die essbare Marone und der Flockenstielige Hexenröhrling werden stark blau, der giftige Satansröhrling nur **leicht** (und seine Huthaut gar nicht). Die Farbe beim Anschneiden sagt nichts über Gift.
    - Frage: Ein Röhrling wird beim Anschneiden kaum blau. Ist er damit essbar?
    - ✔ Nein, das Blauwerden sagt nichts über Gift. · ✘ Ja, nur stark blaue Pilze sind giftig. · ✘ Ja, alle kaum blauen Röhrlinge sind Steinpilze.
-2. Man hört oft: **„Unter den Röhrlingen gibt es keine Giftpilze.“** Das ist ein **Irrtum**. Tödliche Röhrlingsvergiftungen sind zwar nicht bekannt, aber der Satansröhrling macht schwer krank, und rotporige Arten werden leicht mit **essbaren Hexenröhrlingen** verwechselt, die **roh giftig** sind.
-   - Frage: Stimmt es, dass alle Röhrlinge essbar sind?
-   - ✔ Nein, der Satansröhrling macht schwer krank. · ✘ Ja, alle Röhrlinge sind sicher. · ✘ Ja, wenn sie größer als eine Hand sind.
+2. Manche meinen: **„Angefressene Pilze sind gut.“** Schnecken, Maden und Wild fressen aber auch an Pilzen, die für Menschen gefährlich sind.
+   - Frage: Ein Röhrling mit roten Poren ist angeknabbert. Was heißt das?
+   - ✔ gar nichts über seine Verträglichkeit · ✘ er ist getestet und darf bedenkenlos in die Pfanne · ✘ er ist nur roh ungenießbar
 3. Ältere Satansröhrlinge riechen oft **unangenehm nach Aas**, junge kaum. Der Geruch ist also **kein sicheres Merkmal**. Auf keinen Fall **kosten**, um ihn zu prüfen.
    - Frage: Ein rotporiger Röhrling riecht nicht schlecht. Ist er damit sicher kein Satansröhrling?
    - ✔ Nein, junge Satansröhrlinge riechen oft kaum. · ✘ Ja, Satansröhrlinge stinken immer. · ✘ Ja, dann darf man ihn probieren.
 
-Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht blau, Geruch unauffällig bis aasartig) und „Flockenstieliger Hexenröhrling“ (sofort stark blauend); Wikipedia „Satans-Röhrling“ (Huthaut blaut nicht, keine tödlichen Röhrlingsvergiftungen belegt, Geruch im Alter aasartig; Hexenröhrlinge oft verwechselt); `maronenroehrling.md`.
+Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht blau, Geruch unauffällig bis aasartig) und „Flockenstieliger Hexenröhrling“ (sofort stark blauend); Wikipedia „Satans-Röhrling“ (Huthaut blaut nicht, keine tödlichen Röhrlingsvergiftungen belegt, Geruch im Alter aasartig; Hexenröhrlinge oft verwechselt); `maronenroehrling.md`; gesundheit.gv.at „Pilzvergiftung vorbeugen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Der Satansröhrling ist **gefährdet**: Die DGfM nannte ihn bei der Wahl zum **Pilz des Jahres 1999** „stark gefährdet“, in einzelnen Bundesländern sogar „vom Aussterben bedroht“. Hauptgrund ist der **Umbau von Buchenwäldern in Nadelholzforste**. **Das Sammeln spielt keine Rolle**, denn niemand isst ihn. Wer ihn findet, lässt ihn stehen und fotografiert ihn höchstens.
@@ -86,10 +86,10 @@ Quellen: Stadt Wien, Marktamt „Pilzberatung: Satanspilz“ (Fleisch leicht bla
 2. Der **Falsche Satansröhrling** (Weinroter Satansröhrling) sieht dem Satansröhrling jung sehr ähnlich. Unterscheiden kann man sie vor allem am **Geruch** (der Falsche riecht würzig angenehm nach **Liebstöckel oder Sellerie**) und am **Sporenpulver** (olivbraun, mit anderen Sporen). Der Wissenschaftler **Lenz** beschrieb den Satansröhrling schon **1831**. Seit **2014** steht er in einer eigenen Gattung (Purpur-Röhrlinge, *Rubroboletus*).
    - Frage: Woran erkennst du den Falschen Satansröhrling?
    - ✔ am würzigen Geruch nach Liebstöckel oder Sellerie · ✘ an gelben Lamellen · ✘ an einem schwarzen Hut
-3. Gib die Röhrlings-Regel weiter: **„Jeden Röhrling umdrehen. Rote Poren: stehen lassen oder vom Pilzsachverständigen prüfen lassen.“** Er ist ein **Partner der Laubbäume** auf Kalkboden und gehört zum gesunden Wald.
-   - Frage: Welche Regel gibst du Neulingen beim Röhrlingsammeln weiter?
-   - ✔ jeden Röhrling umdrehen, rote Poren stehen lassen · ✘ nur auf die Hutfarbe achten · ✘ alle großen Röhrlinge mitnehmen
+3. Siehst du ihn, **zertritt ihn nicht**. Er ist selten und **Partner der Laubbäume**: Auch ein Giftpilz hat im Wald seine Aufgabe.
+   - Frage: Du entdeckst einen Satansröhrling. Was tust du?
+   - ✔ heil stehen lassen · ✘ mit dem Fuß zerstampfen, damit ihn niemand sieht · ✘ ausreißen und zur Sicherheit mit nach Hause nehmen
 
-Quellen: DGfM „Pilz des Jahres 1999: Satansröhrling“ (Lenz 1831, stark gefährdet, Ursache Nadelholzforste, Sammeln spielt keine Rolle); Wikipedia „Satans-Röhrling“ (Gattung Rubroboletus 2014, Mykorrhiza mit Laubbäumen); 123pilzsuche.de „Falscher Satansröhrling“ (Geruch würzig nach Liebstöckel, Zichorien oder Sellerie, Sporenpulver olivbraun); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen). ⚠ Die Einstufung stammt von 1998 und wurde seitdem nicht von uns nachgeprüft. Die Einstufung der Art im Gesamt-Rotliste Deutschlands kann heute anders sein.
+Quellen: DGfM „Pilz des Jahres 1999: Satansröhrling“ (Lenz 1831, stark gefährdet, Ursache Nadelholzforste, Sammeln spielt keine Rolle); Wikipedia „Satans-Röhrling“ (Gattung Rubroboletus 2014, Mykorrhiza mit Laubbäumen); 123pilzsuche.de „Falscher Satansröhrling“ (Geruch würzig nach Liebstöckel, Zichorien oder Sellerie, Sporenpulver olivbraun); NABU „Tipps fürs Sammeln“; DGfM (Liste der Pilzsachverständigen). ⚠ Die Einstufung stammt von 1998 und wurde seitdem nicht von uns nachgeprüft. Die Einstufung der Art im Gesamt-Rotliste Deutschlands kann heute anders sein; quellen/wissen/satansroehrling.md Stufe 7, dort geprüft.
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

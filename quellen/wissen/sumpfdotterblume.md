@@ -5,10 +5,10 @@ Kategorie: Am Bach · Bild im Spiel: `sumpfdotterblume` · Schwach giftig. Gehö
 1. Die Sumpfdotterblume hat **leuchtend goldgelbe** Blüten und **große, glänzende, runde bis nierenförmige** Blätter.
    - Frage: Woran erkennst du sie?
    - ✔ goldgelbe Blüten und runde glänzende Blätter · ✘ weiße Dolden und feine Blätter · ✘ blaue Glocken und schmale Blätter
-2. Sie ist **giftig** (Protoanemonin). **Nichts davon essen**.
+2. Sie ist **giftig** (Protoanemonin). **Nichts davon essen**. Auch die Knospen nicht wie Kapern einlegen: **Essig und Salz machen sie nicht sicher**.
    - Frage: Darfst du sie essen?
    - ✔ Nein, sie ist giftig. · ✘ Ja, roh im Salat. · ✘ Ja, nur die Blätter.
-3. Der Saft kann die **Haut reizen**. Beim Anfassen **Hände waschen**.
+3. Der Saft kann die **Haut reizen**. Beim Anfassen **Hände waschen**. Frischer Saft kann sogar **Blasen** machen: An nassen Gräben **Handschuhe** tragen.
    - Frage: Was tust du nach dem Anfassen?
    - ✔ Hände waschen · ✘ Augen reiben · ✘ Finger ablecken
 
@@ -57,19 +57,19 @@ Quellen: Wikipedia englisch „Caltha palustris“ (Bälge, Regenausbreitung, Sc
 1. Gelangt etwas in den Mund: **Reste entfernen**, etwas **Wasser** trinken, **kein Erbrechen** auslösen und den **Giftnotruf** anrufen. Brennen, Übelkeit und Bauchweh sind typische Zeichen.
    - Frage: Was tust du, wenn ein Kind davon gegessen hat?
    - ✔ Mund säubern, Wasser geben, Giftnotruf anrufen · ✘ Erbrechen auslösen und dann lange abwarten · ✘ viel Salzwasser geben und ins Bett legen
-2. Der frische Saft kann auf der Haut Rötung und sogar **Blasen** machen. Beim Arbeiten an nassen Gräben **Handschuhe** tragen, bei Kontakt mit **Wasser und Seife** waschen.
-   - Frage: Wie schützt du dich beim Arbeiten zwischen den Pflanzen?
-   - ✔ mit Handschuhen und späterem Waschen · ✘ mit kurzen Ärmeln und bloßen Händen · ✘ mit etwas Saft als Schutz auf der Haut
+2. Oft blüht sie im Sommer und Herbst **ein zweites Mal**, etwas schwächer. So haben Insekten länger etwas davon.
+   - Frage: Was macht sie manchmal im Herbst?
+   - ✔ sie blüht ein zweites Mal · ✘ sie wird zum Baum · ✘ sie trägt rote Beeren
 3. Am Gartenteich hilft die **wilde Form** den Insekten mehr als **gefüllte** Zuchtsorten, bei denen der Nektar schwer erreichbar ist. Kaufe Pflanzen in der Gärtnerei und grabe **keine** aus der Natur.
    - Frage: Welche Pflanze hilft den Insekten am Teich am meisten?
    - ✔ die ungefüllte Wildform aus der Gärtnerei · ✘ eine dicht gefüllte Zuchtsorte · ✘ eine ausgegrabene Pflanze mit Plastikblüten
 
-Quellen: BfR „Risiko Pflanze: Einschätzung und Hinweise“ (Erste Hilfe); Wikipedia englisch „Caltha palustris“ (Hautblasen); naturadb „Caltha palustris“ (gefüllte Sorten)
+Quellen: BfR „Risiko Pflanze: Einschätzung und Hinweise“ (Erste Hilfe); Wikipedia englisch „Caltha palustris“ (Hautblasen); naturadb „Caltha palustris“ (gefüllte Sorten); Wikipedia „Sumpfdotterblume“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Früher legte man die **Knospen** wie **Kapern** ein. Davon ist abzuraten: Essig und Salz machen die Pflanze **nicht sicher**, sie gehört nicht auf den Teller.
-   - Frage: Was ist von den alten „Dotterblumen-Kapern“ zu halten?
-   - ✔ Finger weg, sie können vergiften. · ✘ Sie sind durch Essig völlig harmlos. · ✘ Sie sind roh besser als eingelegt.
+1. Ihre Stängel sind **hohl und kahl**. Sie wird 15 bis 60 cm hoch.
+   - Frage: Wie ist der Stängel gebaut?
+   - ✔ hohl und ohne Haare · ✘ hart wie Holz · ✘ dicht behaart und voller Dornen
 2. Ihr Gift **Protoanemonin** verliert beim **Trocknen** die Wirkung. Darum ist ein wenig davon im **Heu** kaum ein Problem, frisch auf der **Weide** kann sie dem Vieh aber schaden.
    - Frage: Wann ist die Pflanze für das Vieh gefährlicher?
    - ✔ frisch auf der Weide · ✘ trocken im Heu · ✘ gar nicht, sie ist harmlos
@@ -77,7 +77,7 @@ Quellen: BfR „Risiko Pflanze: Einschätzung und Hinweise“ (Erste Hilfe); Wik
    - Frage: Warum verlässt du dich nicht auf den Namen „Butterblume“?
    - ✔ So heißen verschiedene gelbe Pflanzen. · ✘ So heißt nur ein essbarer Salat. · ✘ So heißt jede Blume, die nach Butter riecht.
 
-Quellen: Universität Zürich, Giftpflanzendatenbank (Protoanemonin, Trocknung, Tiere); NABU „Die Blume, die die Butter färbt“
+Quellen: Universität Zürich, Giftpflanzendatenbank (Protoanemonin, Trocknung, Tiere); NABU „Die Blume, die die Butter färbt“; Wikipedia „Sumpfdotterblume“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. In einigen Bundesländern steht sie auf der **Roten Liste**. Schuld sind das **Trockenlegen** nasser Wiesen, **begradigte Bäche** und das Planieren von Wiesen für mehr Futter.

@@ -73,11 +73,11 @@ Quellen: Tierschutz-Schlachtverordnung § 12 und Anlage 1; Wissenschaftlicher Di
 2. „**Mehr eingesetzte Fische, mehr Fang**“ ist zu einfach gedacht. Fische **fremder Herkunft** passen oft schlechter zum Bach und können den angepassten heimischen Stamm schwächen. Zuerst braucht es Kies, Verstecke und freie Wege.
    - Frage: Warum kann Besatz mit fremden Forellen schaden?
    - ✔ Sie können den angepassten heimischen Stamm schwächen. · ✘ Sie werden nie groß und bleiben für immer Jungfische. · ✘ Sie vertreiben alle Insekten aus dem ganzen Bach.
-3. Früher ließ man gefangene Fische oft an Land **zappeln und ersticken**. Das ist **Tierquälerei** und heute verboten. Richtig ist: gleich nach dem Fang betäuben und töten.
-   - Frage: Was ist an der alten Gewohnheit falsch, Fische an Land ersticken zu lassen?
-   - ✔ Es ist Tierquälerei und heute verboten. · ✘ Das Fleisch wird davon innerhalb von Minuten giftig. · ✘ Es ist nur bei Fischen unter dem Mindestmaß verboten.
+3. Eine Bachforelle kann bis **18 Jahre** alt werden. Ein großer alter Fisch ist also schnell weg und lange nicht ersetzt.
+   - Frage: Wie alt kann sie werden?
+   - ✔ bis etwa 18 Jahre · ✘ nur einen Sommer · ✘ über 500 Jahre
 
-Quellen: Knorr und Küchengötter, Rezepte „Forelle blau“; Hessisches Umweltministerium, Faltblatt zur Atlantischen Forelle; Tierschutz-Schlachtverordnung § 12.
+Quellen: Knorr und Küchengötter, Rezepte „Forelle blau“; Hessisches Umweltministerium, Faltblatt zur Atlantischen Forelle; Tierschutz-Schlachtverordnung § 12; Wikipedia „Bachforelle“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Fachleute zählen den Nachwuchs an den **Laichgruben**: helle Flecken im algenbewachsenen Kies, etwa **dreieinhalbmal so lang wie das Weibchen**. Man sucht sie von November bis Januar **vom Ufer aus**, ohne hineinzutreten. Ob wirklich Junge schlüpfen, zeigt erst eine spätere Kontrolle.

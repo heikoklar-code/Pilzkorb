@@ -5,7 +5,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `mispel` · Altes Obst, heute f
 1. Die Frucht ist **braun**, etwa **2 bis 4 cm** groß und rund bis birnenförmig. Oben sitzt eine **Krone** aus **fünf vertrockneten Kelchzipfeln**.
    - Frage: Woran erkennst du die Frucht der Mispel?
    - ✔ braun mit einer Krone aus fünf Kelchzipfeln · ✘ glänzend rot mit einem einzigen Stein · ✘ orange mit silbrigen Blättern am Stiel
-2. Frisch vom Baum ist sie **hart und bitter**. Erst wenn sie **weich und mürbe** ist, schmeckt sie.
+2. Frisch vom Baum ist sie **hart und bitter**. Erst wenn sie **weich und mürbe** ist, schmeckt sie. Beim Lagern wird sie durch das Nachreifen **mürbe und süßer**.
    - Frage: Kann man eine harte Mispel gleich genießen?
    - ✔ Nein, sie ist noch hart und bitter. · ✘ Ja, sie ist am besten ganz hart. · ✘ Ja, wenn man sie kurz wäscht.
 3. Die **Kerne** nicht mitessen und nicht zerbeißen. Sie enthalten Stoffe, aus denen **Blausäure** entstehen kann.
@@ -41,9 +41,9 @@ Quellen: Bayerische Gartenakademie, Merkblatt 3155 „Mispel“; topagrar.com �
 Quellen: naturadb.de „Mespilus germanica“ (Blätter, Dornen); Bayerische Gartenakademie 3155 (Sorten, Ertragsbeginn); weissdorn.md (Zwergmispel).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Beim Lagern verändert sie sich: Das Fleisch wird **dunkler, mürber und süßer**. Dieses Nachreifen heißt **Bletting**.
-   - Frage: Was geschieht mit dem Fleisch beim Nachreifen?
-   - ✔ es wird dunkler, mürber und süßer · ✘ es wird härter und heller · ✘ es wird blau und bitter
+1. Die Mispel ist am nächsten mit dem **Weißdorn** verwandt. Man veredelt sie darum oft **auf Weißdorn**, aber auch auf Quitte oder Birne.
+   - Frage: Mit welchem Strauch ist die Mispel nah verwandt?
+   - ✔ mit dem Weißdorn · ✘ mit dem Holunder · ✘ mit der Haselnuss
 2. Sie ist **selbstfruchtbar**: Ein **einzelner Baum** bringt Früchte. Viele **Wildbienen** holen an den Blüten Nektar und Pollen.
    - Frage: Brauchst du zwei Mispelbäume für eine Ernte?
    - ✔ Nein, sie ist selbstfruchtbar. · ✘ Ja, immer männlich und weiblich. · ✘ Ja, aber nur im Abstand von zehn Metern.
@@ -51,7 +51,7 @@ Quellen: naturadb.de „Mespilus germanica“ (Blätter, Dornen); Bayerische Gar
    - Frage: Wer verbreitet die Mispelsamen?
    - ✔ Vögel und Säugetiere · ✘ der Wind allein · ✘ Regenwürmer
 
-Quellen: topagrar.com (Nachreifen); Bayerische Gartenakademie 3155 (selbstfruchtbar); naturadb.de (Wildbienen, Vögel).
+Quellen: topagrar.com (Nachreifen); Bayerische Gartenakademie 3155 (selbstfruchtbar); naturadb.de (Wildbienen, Vögel); Wikipedia „Mispel“ (Verwandtschaft, Unterlagen).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Lagere feste Früchte **kühl und luftig**, bis sie **weich** sind. ⚠ Wer sie gleich verarbeiten will, kann sie **zwei bis drei Tage einfrieren**.

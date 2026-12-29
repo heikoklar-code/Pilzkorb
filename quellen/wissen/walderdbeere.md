@@ -54,9 +54,9 @@ Quellen: Utopia „Sieht aus wie eine Erdbeere: Scheinerdbeeren“; familie.de �
 Quellen: naturadb.de „Fragaria vesca“ (Sammelnussfrucht, Ameisen, Vögel, Säugetiere, Lichtkeimer, Wildbienen, Raupen); Universität Bayreuth, Artenkenntnis „Fragaria vesca“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. **Fuchsbandwurm:** Die Erkrankung ist selten, etwa **40 bis 60 Fälle im Jahr**. Bodennahe Früchte gelten aber als etwas riskanter. **Waschen** senkt das Risiko, sicher ist nur **Erhitzen auf mindestens 60 °C**. **Einfrieren** tötet die Eier **nicht**.
-   - Frage: Was tötet Fuchsbandwurm-Eier sicher?
-   - ✔ Erhitzen auf mindestens 60 °C · ✘ mehrere Wochen Einfrieren · ✘ kurzes Abspülen mit kaltem Wasser
+1. Aus der Walderdbeere wurde die **Monatserdbeere** gezüchtet, eine Kulturform für den Garten.
+   - Frage: Welche Gartenerdbeere stammt von der Walderdbeere?
+   - ✔ die Monatserdbeere · ✘ die Scheinerdbeere aus Asien · ✘ die Stachelbeere
 2. Walderdbeeren sind sehr weich. Man pflückt sie in eine **kleine, flache Dose** und isst sie am selben Tag.
    - Frage: Worin sammelst du Walderdbeeren?
    - ✔ in einer kleinen, flachen Dose · ✘ in einer Hosentasche · ✘ in einer tiefen Plastiktüte
@@ -64,20 +64,20 @@ Quellen: naturadb.de „Fragaria vesca“ (Sammelnussfrucht, Ameisen, Vögel, S�
    - Frage: Wie säst du Walderdbeeren richtig aus?
    - ✔ Samen nur andrücken und nicht zudecken · ✘ Samen tief in die Erde stecken · ✘ Samen im Herbst in Wasser legen
    
-Quellen: Ökotest „So gefährlich ist der Fuchsbandwurm wirklich“ (RKI 40 bis 60 Fälle, 60 °C, Einfrieren tötet nicht); Spektrum „Lauert der Fuchsbandwurm wirklich auf Waldbeeren?“; gartenjournal.net „Walderdbeeren Standort“; naturadb.de „Fragaria vesca“ (Lichtkeimer, Aussaat im Frühjahr).
+Quellen: Ökotest „So gefährlich ist der Fuchsbandwurm wirklich“ (RKI 40 bis 60 Fälle, 60 °C, Einfrieren tötet nicht); Spektrum „Lauert der Fuchsbandwurm wirklich auf Waldbeeren?“; gartenjournal.net „Walderdbeeren Standort“; naturadb.de „Fragaria vesca“ (Lichtkeimer, Aussaat im Frühjahr); Wikipedia „Walderdbeere“ (Züchtung).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Oft hört man den Rat: **„Nur Beeren über Kniehöhe pflücken.“** Er passt zu den Studien, nach denen bodennahe Früchte riskanter sind. **Waschen** gehört trotzdem auch bei hohen Beeren dazu.
-   - Frage: Was gilt auch für Beeren über Kniehöhe?
-   - ✔ Man wäscht sie trotzdem. · ✘ Man muss sie nie waschen. · ✘ Sie sind giftig.
-2. Wer Erdbeeren **einkocht**, macht sie haltbar und erhitzt sie dabei. So verband die alte Vorratsküche Genuss und Sicherheit.
-   - Frage: Warum ist eingekochte Walderdbeer-Marmelade besonders sicher?
-   - ✔ weil die Beeren dabei stark erhitzt werden · ✘ weil Zucker Bandwürmer anlockt · ✘ weil sie kalt bleibt
+1. **Junge Erdbeerblätter**, fein geschnitten und getrocknet, dienten als **Ersatz für schwarzen Tee**.
+   - Frage: Wofür nahm man getrocknete Erdbeerblätter?
+   - ✔ als Ersatz für schwarzen Tee · ✘ als Füllung für Kopfkissen gegen Schnupfen · ✘ zum Polieren von Silber
+2. Schon die **Römer** kannten sie: Dichter wie **Ovid** und **Vergil** schrieben über die Walderdbeere. Im Mittelalter nutzte man das Kraut auch als Arznei; mehr in der Heilkunde.
+   - Frage: Wer schrieb schon über die Walderdbeere?
+   - ✔ römische Dichter wie Ovid und Vergil · ✘ erst Gärtner im 20. Jahrhundert · ✘ niemand, sie war bis heute unbekannt
 3. Alte Küchenregel: **Erst waschen, dann das Grün abzupfen.** Sie stimmt: Ohne Kelch saugen die Beeren Wasser auf und werden fade. Darum nur **kurz** im Wasser schwenken.
    - Frage: Wann entfernst du bei Erdbeeren den grünen Kelch?
    - ✔ erst nach dem Waschen · ✘ vor dem Waschen, damit Wasser hineinkommt · ✘ nach einer Stunde im Wasserbad
    
-Quellen: Spektrum „Lauert der Fuchsbandwurm wirklich auf Waldbeeren?“; Ökotest „Fuchsbandwurm“; Ökotest „Erdbeeren richtig waschen“.
+Quellen: Spektrum „Lauert der Fuchsbandwurm wirklich auf Waldbeeren?“; Ökotest „Fuchsbandwurm“; Ökotest „Erdbeeren richtig waschen“; Wikipedia „Walderdbeere“ (Verwendung); Wikipedia „Walderdbeere“ (Geschichte).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Es gibt mehrere wilde Erdbeeren. Bei der **Walderdbeere** ist der **vorderste Zahn** eines Blättchens **so lang** wie seine Nachbarn. Bei der **Knackelbeere** (Hügel-Erdbeere) ist er **kleiner**.

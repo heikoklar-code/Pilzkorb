@@ -5,7 +5,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `holu` · Roh giftig: Beeren nu
 1. Der Schwarze Holunder ist ein **Strauch oder kleiner Baum** mit Holz, meist 2 bis 7 m hoch. Seine Blätter sind **gefiedert**: 5 bis 7 gesägte Blättchen an einem Stiel. Im Frühsommer trägt er große, flache, **weiße Blütenschirme**, die stark duften.
    - Frage: Wie sehen die Blätter des Schwarzen Holunders aus?
    - ✔ gefiedert, mit 5 bis 7 gesägten Blättchen · ✘ wie lange, dünne Nadeln · ✘ rund und ganz glattrandig, so klein wie eine Münze
-2. Die **Beeren**, die **Blätter**, die Rinde und vor allem **unreife Beeren** enthalten **Sambunigrin**, ein schwaches Gift. Roh gegessen machen größere Mengen **Übelkeit, Erbrechen, Durchfall** und Bauchkrämpfe. Kinder trifft es schneller und stärker.
+2. Die **Beeren**, die **Blätter**, die Rinde und vor allem **unreife Beeren** enthalten **Sambunigrin**, ein schwaches Gift. Roh gegessen machen größere Mengen **Übelkeit, Erbrechen, Durchfall** und Bauchkrämpfe. Kinder trifft es schneller und stärker. **Kinder** nimm mit in die Küche und erkläre ihnen, warum das Erhitzen wichtig ist: Roh wird **nie** genascht.
    - Frage: Was passiert, wenn man viele rohe Holunderbeeren isst?
    - ✔ Man bekommt Übelkeit, Erbrechen und Durchfall. · ✘ Gar nichts, roh sind sie am gesündesten. · ✘ Man wird sofort müde und schläft ein.
 3. **Erhitzen** macht das Gift unschädlich: Die Beeren müssen **über 80 °C** heiß werden, zum Beispiel beim Kochen von Saft oder Mus. Die **Blüten** sind nur schwach belastet und werden für Sirup, Tee oder Gebäck verwendet.
@@ -80,16 +80,16 @@ Quellen: Ökotest „Holunderbeeren pflücken“ (ganze Dolden, Gabel, unreife u
 Quellen: test.de „Rezept des Monats“ (Hollerküchle als Rezept mit Tradition); Tagesspiegel „So wird der Holler noch doller“ und Bergwelten „Toller Holler“ (Stiel als Griff); REWE Lexikon „Holunderblüten“ und Apotheken Umschau „Holunder“ (im Norden „Flieder“); Landesportal Schleswig-Holstein „Traditionelle norddeutsche Küche: Suppen“ (Fliederbeersuppe); Utopia „Holunderblütensekt selber machen“ (Plastikflaschen zu drei Vierteln füllen, Glas kann platzen, kühl lagern); t-online „Warum Weinflaschen explodieren können“ (Druck durch Gärung); AGES „Holunderblüten“ und AGRICOLA-Infoblatt (Fällverbot im Volksglauben).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Den **Roten Holunder** (Traubenholunder) erkennt man auch ohne Früchte am **braunen Mark** im aufgeschnittenen Trieb, der Schwarze hat **weißes** Mark. Wichtig: Beim Roten bleiben die **Kerne** auch nach dem Kochen schädlich. ⚠ Manche Fachstellen halten ihn auch gekocht für ungenießbar.
-   - Frage: Woran unterscheidest du im Winter Schwarzen und Roten Holunder?
-   - ✔ Schwarzer hat weißes Mark, Roter hat braunes Mark. · ✘ Schwarzer hat braunes Mark, Roter hat weißes Mark. · ✘ Beim Roten sind die Zweige innen ganz ohne Mark.
+1. Ein Schwarzer Holunder kann etwa **100 Jahre** alt werden. Ein Strauch am Haus begleitet also mehrere Generationen.
+   - Frage: Wie alt kann ein Schwarzer Holunder werden?
+   - ✔ etwa 100 Jahre · ✘ nur ein einziges Jahr · ✘ etwa 2000 Jahre wie ein Mammutbaum
 2. Blüten und Beeren kommen vor allem an **kräftigen Trieben aus dem Vorjahr**. Nach der Ernte nimmt man altes Holz weg und lässt etwa **10 bis 12** junge Triebe stehen. Aus abgeschnittenen, etwa **20 cm** langen, bleistiftdicken Stücken mit zwei Knospenpaaren wachsen im Winter gesteckt neue Sträucher.
    - Frage: Welche Triebe lässt du beim Holunderschnitt für die nächste Ernte stehen?
    - ✔ kräftige junge Triebe, die ein Jahr alt sind · ✘ nur die ältesten Äste mit rissiger Rinde · ✘ keine, Holunder blüht nur am alten Stamm
-3. Die wichtigste Regel für Kinder: **Holunderbeeren nie roh vom Strauch naschen**, und vom **Attich** (Zwergholunder) die Finger lassen. Wer Holunder kocht, nimmt die Kinder mit in die Küche und zeigt, warum das Erhitzen wichtig ist.
-   - Frage: Welche Holunder-Regel gibst du Kindern mit?
-   - ✔ Beeren nie roh naschen, nur gekocht essen · ✘ Rohe Beeren sind ein gesunder Snack. · ✘ Je grüner die Beere, desto besser schmeckt sie.
+3. Früher **färbte** man mit den Beeren **Haare und Leder**. Vom Saft bleiben also leicht Flecken, die nicht mehr herausgehen.
+   - Frage: Wofür färbten Menschen früher mit Holunderbeeren?
+   - ✔ Haare und Leder · ✘ nur Glasfenster von Kirchen · ✘ Eisenwerkzeuge gegen Rost
 
-Quellen: Universität Mainz, Bestimmungsschlüssel Gehölze (weißes und braunes Mark); Bayerische Landesanstalt für Wald und Forstwirtschaft, Beitrag von Schmidt zum Traubenholunder (lwf.bayern.de, a147) (braunes Mark, auch gekocht nicht genießbar); Ökotest „Sind Holunderbeeren giftig oder essbar?“ (Kerne beim Roten Holunder aussieben); Utopia „Holunder schneiden“ (einjährige Triebe, 10 bis 12, Zeitpunkt); Utopia „Holunder vermehren“; NABU „Holunder“; infranken.de „Holunderbeeren“ (Kinder empfindlicher).
+Quellen: Universität Mainz, Bestimmungsschlüssel Gehölze (weißes und braunes Mark); Bayerische Landesanstalt für Wald und Forstwirtschaft, Beitrag von Schmidt zum Traubenholunder (lwf.bayern.de, a147) (braunes Mark, auch gekocht nicht genießbar); Ökotest „Sind Holunderbeeren giftig oder essbar?“ (Kerne beim Roten Holunder aussieben); Utopia „Holunder schneiden“ (einjährige Triebe, 10 bis 12, Zeitpunkt); Utopia „Holunder vermehren“; NABU „Holunder“; infranken.de „Holunderbeeren“ (Kinder empfindlicher); Wikipedia „Schwarzer Holunder“; Wikipedia „Schwarzer Holunder“ (Färben).
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

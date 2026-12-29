@@ -21,7 +21,7 @@ Quellen: Utopia „Hase oder Kaninchen? Das ist der Unterschied“; Naturschutzb
 2. Von **Januar bis März** sieht man oft mehrere Hasen zusammen auf den Feldern. Das ist die Paarungszeit, die **Rammelzeit**. Wenn sich zwei Hasen aufrichten und **„boxen“**, wehrt meist die **Häsin** einen aufdringlichen Rammler ab.
    - Frage: Zwei Hasen stehen im März aufrecht und boxen. Was passiert da?
    - ✔ Die Häsin wehrt einen aufdringlichen Rammler ab. · ✘ Zwei Hasen streiten um eine Möhre. · ✘ Die Hasen wärmen sich auf.
-3. Eine Häsin kann **drei- bis viermal im Jahr** Junge bekommen, vom **Frühjahr bis in den Herbst**. Darum liegen fast das ganze Jahr über Junghasen in Wiesen und Feldern.
+3. Eine Häsin kann **drei- bis viermal im Jahr** Junge bekommen, vom **Frühjahr bis in den Herbst**. Darum liegen fast das ganze Jahr über Junghasen in Wiesen und Feldern. Die Häsin kann sogar **noch trächtig erneut befruchtet** werden.
    - Frage: Wie oft im Jahr kann eine Häsin Junge bekommen?
    - ✔ drei- bis viermal, vom Frühjahr bis in den Herbst · ✘ nur einmal im Mai · ✘ nur im Winter
    
@@ -44,9 +44,9 @@ Quellen: Utopia „Hase oder Kaninchen? Das ist der Unterschied“; Naturschutzb
 1. Der Feldhase steht in Deutschland auf der **Roten Liste** als **gefährdet**. Vor allem fehlen **Wildkräuter, Hecken und Brachen**. Meist wirkt **mehr als eine Ursache** zusammen: Landwirtschaft, Fressfeinde, Verkehr, Wetter und Krankheiten.
    - Frage: Warum gibt es weniger Feldhasen?
    - ✔ vor allem weil Kräuter, Hecken und Brachen fehlen · ✘ weil sie alle in die Städte gezogen sind · ✘ weil sie nichts mehr als Möhren fressen
-2. Eine Häsin kann erneut befruchtet werden, **während sie noch trächtig ist** (Fachwort: **Superfötation**). Sie bringt **drei- bis viermal im Jahr** Junge. Trotzdem sterben viele, weil Deckung fehlt.
-   - Frage: Was kann eine Häsin, was die wenigsten Säugetiere können?
-   - ✔ noch während der Trächtigkeit erneut befruchtet werden · ✘ Eier im Gras ausbrüten · ✘ ihre Jungen in einem Beutel tragen
+2. Mehr als die **Hälfte** der Feldhasen wird **kein Jahr alt**. Jeder ruhige Platz mit Deckung hilft den Jungen durchzukommen.
+   - Frage: Wie viele Hasen erleben ihr erstes Jahr nicht?
+   - ✔ mehr als die Hälfte · ✘ nur einer von tausend Tieren · ✘ gar keiner, alle werden sehr alt
 3. Hasen fressen einen Teil ihres **eigenen weichen Kots** aus dem Blinddarm noch einmal. So holen sie **Nährstoffe und Vitamine** zum zweiten Mal heraus. Das ist **normal und gesund**.
    - Frage: Du siehst einen Hasen eigenen Kot fressen. Was bedeutet das?
    - ✔ normal: er holt so noch Nährstoffe heraus · ✘ er ist schwer krank und muss dringend zum Tierarzt · ✘ er hat im Winter nichts zu trinken
@@ -54,9 +54,9 @@ Quellen: Utopia „Hase oder Kaninchen? Das ist der Unterschied“; Naturschutzb
 Quellen: Rote-Liste-Zentrum, Steckbrief „Feldhase“; NABU „Die intensive Landwirtschaft bedroht unseren heimischen Feldhasen“; waldwissen.net „Hasenhochzeit“ (Superfötation, Würfe); Wikipedia „Feldhase“ (Blinddarmkot).
 
 ## Stufe 5 · Meister · Nutzen und Helfen
-1. Junghasen **ducken sich** bei Gefahr, statt wegzulaufen. Die Mutter kommt nur zum **Säugen**. Liegt einer allein, **nicht anfassen**. Hilfe nur, wenn er **verletzt** ist oder die Mutter **nachweislich tot** ist.
-   - Frage: Wann braucht ein Junghase wirklich Hilfe?
-   - ✔ wenn er verletzt ist oder die Mutter sicher tot ist · ✘ immer, wenn er allein im Gras liegt · ✘ immer, wenn er sich nicht bewegt
+1. Ein Hase sprintet auf kurzer Strecke bis **70 km/h** und springt bis **2 m** hoch. Ein Hund hetzt ihn dabei leicht in Straßen und Zäune: **Leine** nutzen.
+   - Frage: Wie schnell kann ein Feldhase kurz laufen?
+   - ✔ bis etwa 70 km/h · ✘ höchstens 5 km/h · ✘ über 300 km/h
 2. Im **Frühjahr und Sommer** gehören **Hunde an die Leine**. Beim Mähen hilft **von innen nach außen** und **langsam**, damit die Tiere nach außen entkommen. ⚠ Leinenpflicht ist je nach Bundesland verschieden.
    - Frage: Wie mäht man eine Wiese hasenfreundlich?
    - ✔ von innen nach außen und langsam · ✘ von außen im Kreis nach innen · ✘ so schnell wie möglich in der Dämmerung
@@ -64,7 +64,7 @@ Quellen: Rote-Liste-Zentrum, Steckbrief „Feldhase“; NABU „Die intensive La
    - Frage: Wie schützt du einen jungen Obstbaum vor Hasen?
    - ✔ mit einem Drahtgitter rund um den Stamm · ✘ mit Zucker rund um die Wurzeln · ✘ mit Schneckenkorn am Stamm
 
-Quellen: Deutsche Wildtier Stiftung „Erste Wildtier-Hilfe“ und „Mähtod“ (2023); Landeshauptstadt Hannover „Anleinpflicht“; LfL Bayern „Mäh-Knigge“; Odenwaldkreis „Pflanz- und Pflegehinweise Streuobst“ (Drahthose).
+Quellen: Deutsche Wildtier Stiftung „Erste Wildtier-Hilfe“ und „Mähtod“ (2023); Landeshauptstadt Hannover „Anleinpflicht“; LfL Bayern „Mäh-Knigge“; Odenwaldkreis „Pflanz- und Pflegehinweise Streuobst“ (Drahthose); Wikipedia „Feldhase“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. **Hasenbraten** gehört zur alten Küche. Wegen der **Hasenpest** (Tularämie) gilt: Beim **Abziehen und Ausnehmen Handschuhe**, danach Hände waschen, Fleisch **gut durchgaren**. **Einfrieren tötet den Erreger nicht.**

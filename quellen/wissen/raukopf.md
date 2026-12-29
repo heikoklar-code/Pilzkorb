@@ -67,17 +67,17 @@ Quellen: Tox Info Suisse, Merkblatt „Orellanus“ (2 bis 17 Tage); Stadt Wien,
 Quellen: Stadt Wien, Marktamt; Giftinformationszentren der Länder; BfR „Pilze: Verwechslungen können tödlich enden“ (Pilzreste aufheben); Deutsche Medizinische Wochenschrift 2007; 132(37): 1880–1882 (Fallbericht, Hälfte der dialysepflichtigen Patienten erholt sich nicht); Tox Info Suisse (Prognose, Nierentransplantation). ⚠ Die Angabe „etwa die Hälfte“ stammt aus kleinen Fallzahlen und ist nur ein ungefährer Wert.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Annahme sagt: **„Wenn nach ein paar Stunden nichts passiert ist, war der Pilz harmlos.“** Beim Raukopf ist das ein **gefährlicher Irrtum**. Er wirkt erst nach Tagen.
-   - Frage: Nach einer Pilzmahlzeit geht es dir am Abend noch gut. Ist der Pilz damit sicher harmlos gewesen?
-   - ✔ Nein, manche Gifte wirken erst nach Tagen. · ✘ Ja, Gift wirkt immer sofort. · ✘ Ja, wenn man gut geschlafen hat.
+1. Mancher meint: **„Den verwechselt doch keiner, der sieht ja nicht wie ein Speisepilz aus.“** Trotzdem passiert es: mit **Pfifferlingen** und **Hallimasch**.
+   - Frage: Mit welchen Speisepilzen wird der Raukopf trotzdem verwechselt?
+   - ✔ mit Pfifferlingen und Hallimasch · ✘ nur mit Äpfeln und Birnen aus dem Garten · ✘ mit gar keinem, das ist unmöglich
 2. Auch **Milch trinken** oder **Erbrechen auslösen** hilft hier nicht und kann schaden. Wenn die Beschwerden kommen, ist das Gift längst in den Nieren. Richtig ist nur ärztliche Hilfe.
    - Frage: Hilft Milch bei einer Raukopf-Vergiftung?
    - ✔ Nein, nur ärztliche Hilfe hilft. · ✘ Ja, Milch schützt die Nieren. · ✘ Ja, wenn man reichlich davon mit etwas Salzwasser trinkt.
-3. Man glaubt oft, **getrocknete Pilze** seien entgiftet. Das stimmt nicht: Das Raukopf-Gift bleibt auch im getrockneten Pilz. Getrocknete Pilzmischungen unbekannter Herkunft sind darum riskant.
-   - Frage: Was ist wegen des Raukopf-Gifts riskant?
-   - ✔ getrocknete Pilzmischungen unbekannter Herkunft · ✘ frische Kräuter vom Markt · ✘ selbst gezogene Champignons aus dem eigenen Keller, gut durchgebraten
+3. Angefressene Stellen sind **kein Gütesiegel**: Auch Schnecken, Maden und Wild fressen an Pilzen, die für Menschen gefährlich sind.
+   - Frage: Ein orangebrauner Pilz ist angefressen. Was weißt du jetzt?
+   - ✔ nichts darüber, ob er für Menschen harmlos ist · ✘ dass er sicher essbar ist, weil Tiere davon gekostet haben · ✘ dass er ein Pfifferling ist
 
-Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; DocCheck Flexikon „Orellanus-Syndrom“ (hitzestabil, späte Beschwerden).
+Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollten“; Pharmazeutische Zeitung „Was man bei Verdacht auf Pilzvergiftung nicht tun sollte“; DocCheck Flexikon „Orellanus-Syndrom“ (hitzestabil, späte Beschwerden); Wikipedia „Orangefuchsiger Raukopf“ (Verwechslung); gesundheit.gv.at „Pilzvergiftung vorbeugen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Dass der Raukopf giftig ist, wurde erst **in den 1950er Jahren** erkannt, nach einer **Massenvergiftung in Polen**. Davor hatte niemand den Zusammenhang gesehen, weil die Beschwerden erst nach Tagen kommen. Daraus lernt man bis heute: Auch **lange nach der Pilzmahlzeit** denkt man an Pilze und sagt es dem Arzt.
@@ -86,10 +86,10 @@ Quellen: Ökotest „Verdacht auf Pilzvergiftung: Was Sie keinesfalls tun sollte
 2. Der Raukopf mag **Wärme**: Er wächst in **warmen Laubwäldern** als Partner von **Rotbuche, Eiche, Hasel und Esskastanie**. Er ist über Europa, Asien und Nordafrika verbreitet. Die Deutsche Gesellschaft für Mykologie wählte ihn zum **Pilz des Jahres 2002**, damit Menschen ihn kennen und meiden. Er bleibt im Wald stehen, denn Giftpilze gehören zum gesunden Wald.
    - Frage: Warum wurde der Raukopf zum Pilz des Jahres gewählt?
    - ✔ damit Menschen ihn kennenlernen und meiden · ✘ weil er besonders gut schmeckt · ✘ weil er selten ist und gesammelt werden soll
-3. Wer Pfifferlinge sammelt, gibt eine Regel weiter: **„Leisten ja, Lamellen nein.“** Unsichere Funde zeigt man einem **Pilzsachverständigen**, bevor man sie isst. Handy-Apps und Fotos reichen nicht, denn viele Schleierlinge sehen sich zum Verwechseln ähnlich.
-   - Frage: Wer prüft deine Pilze sicher, bevor du sie isst?
-   - ✔ ein geprüfter Pilzsachverständiger · ✘ eine Handy-App · ✘ jemand im Internet-Forum
+3. Zum Weitergeben ein Blick auf den **Stiel**: Er ist höchstens etwa **1,5 cm dick**, rund und nach **unten etwas schmaler**, und er hat **keinen Ring**. Auch sein **Sporenpulver ist braun**.
+   - Frage: Wie ist der Stiel des Orangefuchsigen Raukopfs?
+   - ✔ schlank, nach unten etwas schmaler, ohne Ring · ✘ sehr dick und bauchig mit einem feinen, hellen Netz · ✘ hohl wie ein Strohhalm mit Ring und Scheide
 
-Quellen: Wikipedia „Orangefuchsiger Raukopf“ (polnische Wissenschaftler, 1950er Jahre, Massenvergiftung; Partner Rotbuche, Eiche, Haselnuss, Esskastanie, wärmebegünstigte Laubwälder; Europa, Asien, Nordafrika; Pilz des Jahres 2002); Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“; gartenjournal.net „Pfifferlinge giftig“; DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“.
+Quellen: Wikipedia „Orangefuchsiger Raukopf“ (polnische Wissenschaftler, 1950er Jahre, Massenvergiftung; Partner Rotbuche, Eiche, Haselnuss, Esskastanie, wärmebegünstigte Laubwälder; Europa, Asien, Nordafrika; Pilz des Jahres 2002); Spektrum Lexikon der Biologie „Schleierlingsartige Pilze“; gartenjournal.net „Pfifferlinge giftig“; DGfM (Liste der Pilzsachverständigen); Utopia „Lebensgefährlich: Experte warnt vor Pilzbestimmungs-Apps“; Wikipedia „Orangefuchsiger Raukopf“ (Stiel, Sporenpulver).
 
 (Stufen 1 bis 6 geprüft am 22.12.2026, Stufe 7 neu geschrieben am 24.12.2026.)

@@ -34,7 +34,7 @@ Quellen: NABU „Tagpfauenauge“; naturadb.de „Wie überwintern Schmetterling
 2. Junge Raupen leben **gesellig** in einem gemeinsamen **Gespinst** an der Brennnessel. Erst später verteilen sie sich und verpuppen sich an trockenen Stängeln.
    - Frage: Wie leben junge Tagpfauenaugen-Raupen?
    - ✔ in Gruppen in einem Gespinst · ✘ jede für sich allein in einer Höhle im Boden · ✘ im Wasser
-3. Bei Gefahr klappt der Falter blitzschnell die Flügel auf. Die **Augenflecken** erschrecken Vögel, als blicke sie ein großes Tier an.
+3. Bei Gefahr klappt der Falter blitzschnell die Flügel auf. Die **Augenflecken** erschrecken Vögel, als blicke sie ein großes Tier an. Im Versuch mit Hühnern trauten sich die Vögel nach dem Flügelöffnen kaum heran.
    - Frage: Wozu dienen die Augenflecken?
    - ✔ um Fressfeinde zu erschrecken · ✘ zum Sehen · ✘ zum Wärmen
    
@@ -70,12 +70,12 @@ Quellen: NABU „Hausgäste auf Zeit“; Wikipedia „Tagpfauenauge“ (feuchte 
 1. „Die schwarzen Raupen fressen bald das **Gemüse**.“ Falsch: Sie fressen **Brennnessel** und lassen Kohl und Salat in Ruhe.
    - Frage: Muss man die schwarzen Raupen vom Gemüsebeet fernhalten?
    - ✔ Nein, sie fressen Brennnessel. · ✘ Ja, sie fressen jeden Kohl kahl. · ✘ Ja, sie fressen vor allem Salat.
-2. „Schmetterlinge leben nur **einen Sommer**.“ Beim Tagpfauenauge falsch: Es kann **bis zu 11 Monate** alt werden. Wer es im März sieht, sieht einen Überwinterer.
-   - Frage: Wie alt kann ein Tagpfauenauge werden?
-   - ✔ bis zu 11 Monate · ✘ nur wenige Tage · ✘ ganz genau drei Wochen, egal wann es geschlüpft ist
-3. Die **Augen** sind kein bloßer Schmuck. Im Versuch mit Hühnern trauten sich die Vögel nach einem Falter **mit** sichtbaren Augen erst nach rund **dreieinhalb Minuten** wieder heran, ohne Augen schon nach Sekunden.
-   - Frage: Was bewirken die Augenflecken bei Vögeln?
-   - ✔ Sie halten die Vögel deutlich länger fern. · ✘ Sie locken die Vögel erst recht an. · ✘ Sie machen keinen messbaren Unterschied.
+2. Die Puppe hängt **kopfüber** (Stürzpuppe). Frisch ist sie **hellgrün**, später graugrün oder braun. Alte Puppen sehen also nicht tot aus.
+   - Frage: Welche Farbe hat eine frische Puppe?
+   - ✔ hellgrün · ✘ leuchtend rot mit Punkten · ✘ durchsichtig wie klares Glas
+3. Die Raupen **zerstreuen sich** vor dem Verpuppen und suchen dürre Stängel. Lass im Herbst darum nicht alles abräumen.
+   - Frage: Wo verpuppen sich die Raupen gern?
+   - ✔ an vertrockneten Stängeln · ✘ tief unten im Schlamm eines Teichs · ✘ in Maulwurfsgängen
 
 Quellen: Stuttgarter Zeitung „Tiere in Feld und Weinberg“ (Raupen nur an Großer Brennnessel); Wikipedia „Tagpfauenauge“ (bis 11 Monate); Olofsson u. a., Behavioral Ecology (PMC3518204).
 

@@ -41,9 +41,9 @@ Quellen: LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); Wikipedia (en
 Quellen: LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); Wikipedia (englisch), „Tuber aestivum“; bionity.com, „Gemeiner Kartoffelbovist“; Stadt Wien, Marktamt „Pilzberatung: Kartoffelbovist“ (nach riesenbovist.md).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Pilz und Baum leben in einer **Partnerschaft** an den Wurzeln. Ohne den passenden Baum gibt es keine Trüffel.
-   - Frage: Warum wachsen Trüffeln nicht ohne Baum?
-   - ✔ der Pilz lebt in Partnerschaft mit den Wurzeln · ✘ die Knolle braucht den Stamm zum Klettern · ✘ nur Laub auf dem Boden lässt sie keimen
+1. Trüffeln leiden unter **heißen, trockenen Sommern**: Pro Grad wärmerem Sommer sank die Ernte in Messungen in der Schweiz und Süddeutschland um etwa **ein Fünftel**.
+   - Frage: Was setzt den Trüffeln besonders zu?
+   - ✔ heiße, trockene Sommer · ✘ ein kühler, feuchter Sommer mit viel Regen · ✘ dass zu wenige Menschen nach ihnen graben
 2. Ihr Duft lockt Tiere wie **Wildschweine** und **Eichhörnchen** an. Sie graben die Knollen aus, fressen sie und **verbreiten die Sporen**.
    - Frage: Wozu duftet die Trüffel so stark?
    - ✔ Tiere graben sie aus und verbreiten die Sporen · ✘ damit Schnecken sie über der Erde finden · ✘ um andere Pilze vom Baum fernzuhalten
@@ -51,7 +51,7 @@ Quellen: LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); Wikipedia (en
    - Frage: Was verraten Fraßspuren an einer Trüffel oft?
    - ✔ dass die Knolle reif geworden ist · ✘ dass sie dadurch giftig wurde · ✘ dass die Knolle noch mehrere Jahre weiterwachsen muss
 
-Quellen: WSL (Schweiz), „Genetic Expo: Truffles“; LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026).
+Quellen: WSL (Schweiz), „Genetic Expo: Truffles“; LWG Bayern, Abschlussbericht „BayernTrüffel“ (2026); WSL, „Heat and drought threaten the truffle harvest“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Erlaubt ist der **Anbau**: Man pflanzt mit Trüffel **beimpfte Jungbäume**. Trüffeln aus solchen Pflanzungen darf man ernten und verkaufen.

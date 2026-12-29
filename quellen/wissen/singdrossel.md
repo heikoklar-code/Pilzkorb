@@ -44,7 +44,7 @@ Quellen: NABU „Misteldrossel“ (26 bis 29 cm, größte europäische Drossel, 
 1. Die Singdrossel frisst **Regenwürmer, Insekten und Schnecken**, im Herbst und Winter auch **Beeren**. Besonders geschickt ist sie mit **Gehäuseschnecken**, zum Beispiel Bänderschnecken.
    - Frage: Was frisst die Singdrossel besonders gern?
    - ✔ Regenwürmer, Insekten und Schnecken · ✘ vor allem harte Körner, Nüsse und Kerne · ✘ Fische
-2. Sie trägt die Schnecke zu einem **Stein** und **schlägt das Haus darauf auf**. Einen solchen Platz mit vielen zerbrochenen Schneckenhäusern nennt man **„Drosselschmiede“**. Sie benutzt den Stein wie ein Werkzeug, immer wieder.
+2. Sie trägt die Schnecke zu einem **Stein** und **schlägt das Haus darauf auf**. Einen solchen Platz mit vielen zerbrochenen Schneckenhäusern nennt man **„Drosselschmiede“**. Sie benutzt den Stein wie ein Werkzeug, immer wieder. Ein **flacher Stein** im Beet kann zur Drosselschmiede werden.
    - Frage: Was ist eine Drosselschmiede?
    - ✔ ein Stein, an dem die Drossel Schneckenhäuser aufschlägt · ✘ das Nest der Drossel · ✘ eine Werkstatt, in der Vogelkäfige gebaut werden
 3. **Schneckenkorn mit Metaldehyd** ist gefährlich: Vögel, Igel und andere Tiere können vergiftete Schnecken oder die Körner fressen und daran sterben. Die Singdrossel ist dagegen ein **natürlicher Schneckenfresser**. Wer gar kein Schneckenkorn will, sammelt Schnecken ab oder schützt die Beete mit einem Schneckenzaun.
@@ -57,19 +57,19 @@ Quellen: NABU „Singdrossel“; Spektrum „Eulbergs tönende Tierwelt“ (Bän
 1. **Dichte Hecken und Nadelgehölze** im Garten sind gute Brutplätze. **Laub und feuchte, schattige Ecken** liegen lassen, dort findet sie Würmer und Schnecken.
    - Frage: Was hilft der Singdrossel im Garten?
    - ✔ dichte Hecken und liegen gelassenes Laub · ✘ Steinflächen ohne Pflanzen · ✘ viel Schneckenkorn
-2. Ein **flacher Stein** im Beet oder am Weg kann zur Drosselschmiede werden. Findest du dort zerschlagene Schneckenhäuser, **lass den Stein liegen**. So hilft dir die Drossel weiter gegen Schnecken.
-   - Frage: Du findest am Stein im Garten viele zerbrochene Schneckenhäuser. Was ist richtig?
-   - ✔ Den Stein liegen lassen, eine Drossel nutzt ihn. · ✘ Den Stein wegwerfen, er ist schmutzig. · ✘ Schneckenkorn daneben streuen.
+2. Die **Eier** der Singdrossel sind **himmelblau**. Liegt ein blaues Ei am Boden, lass es liegen und geh weiter.
+   - Frage: Welche Farbe haben die Eier?
+   - ✔ himmelblau · ✘ knallrot mit Streifen · ✘ pechschwarz
 3. Wildvögel darf man **nicht fangen und nicht im Käfig halten**. Für die Singdrossel ist das wichtig, weil sie im Süden Europas noch stark bejagt wird. Bei uns ist sie, wie alle heimischen Singvögel, **besonders geschützt**.
    - Frage: Darf man eine Singdrossel fangen und im Käfig halten?
    - ✔ Nein, sie ist besonders geschützt. · ✘ Ja, wenn sie schön singt. · ✘ Ja, aber nur im Winter, wenn das Futter knapp ist.
 
-Quellen: NABU „Singdrossel“ (Nester in Nadelgehölzen, Jagd in Südeuropa); quellen/wissen/amsel.md; Bundesnaturschutzgesetz § 7 und § 44; EU-Vogelschutzrichtlinie 2009/147/EG.
+Quellen: NABU „Singdrossel“ (Nester in Nadelgehölzen, Jagd in Südeuropa); quellen/wissen/amsel.md; Bundesnaturschutzgesetz § 7 und § 44; EU-Vogelschutzrichtlinie 2009/147/EG; Wikipedia „Singdrossel“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Wer im Wald eine **Drosselschmiede** findet, liest eine alte Spur: Hier jagt eine Drossel regelmäßig Schnecken. Das hilft beim **Spurenlesen**. Zerbrochene Schneckenhäuser um einen Stein bedeuten fast immer Drossel, keine Maus und kein Igel.
-   - Frage: Was verrät ein Stein mit vielen zerbrochenen Schneckenhäusern darum herum?
-   - ✔ Hier schlägt eine Drossel regelmäßig Schnecken auf. · ✘ Hier hat ein Fuchs gegraben. · ✘ Hier ist ein Bach ausgetrocknet.
+1. Ihr Balzgesang ist oft nur dann gut zu hören, wenn du **direkt unter dem Baum** stehst, auf dem das Männchen singt.
+   - Frage: Wann hörst du ihren Balzgesang oft am besten?
+   - ✔ direkt unter ihrem Baum · ✘ nur aus einem Kilometer Entfernung · ✘ ausschließlich mitten in der Nacht
 2. Früher fing man **Drosseln als Speise** mit Schlingen und Netzen. Das ist heute in der EU **verboten**, ebenso das Fangen mit Leimruten. Trotzdem schießen viele Länder im Süden Europas die Singdrossel noch **legal**: keine andere europäische Singvogelart wird so oft geschossen.
    - Frage: Darf man bei uns Drosseln mit Netzen oder Schlingen fangen?
    - ✔ Nein, das ist verboten. · ✘ Ja, im Herbst ist das erlaubt. · ✘ Ja, wenn man sie danach isst.
@@ -77,7 +77,7 @@ Quellen: NABU „Singdrossel“ (Nester in Nadelgehölzen, Jagd in Südeuropa); 
    - Frage: Du siehst im Urlaub Leimruten mit gefangenen Vögeln. Was ist richtig?
    - ✔ melden und keine gefangenen Singvögel kaufen oder essen · ✘ ein paar Vögel als Andenken mit nach Hause nehmen · ✘ nichts tun, weil Leimruten in Südeuropa überall erlaubt sind
 
-Quellen: NABU „Singdrossel“ (Drosselschmiede, Jagd, Vogelschutzprojekte); EU-Vogelschutzrichtlinie 2009/147/EG Artikel 8 und Anhang IV.
+Quellen: NABU „Singdrossel“ (Drosselschmiede, Jagd, Vogelschutzprojekte); EU-Vogelschutzrichtlinie 2009/147/EG Artikel 8 und Anhang IV; Wikipedia „Singdrossel“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Singdrosseln ziehen auch **nachts**. Ein kurzes, hohes **„zip“** vom dunklen Himmel, vor allem im **Oktober**, verrät den Zug. So zählen Kenner Vögel, die sie gar nicht sehen.

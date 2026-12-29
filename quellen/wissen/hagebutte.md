@@ -5,7 +5,7 @@ Kategorie: Früchte des Waldes · Bild im Spiel: `hage`
 1. Die **Hundsrose** ist eine wilde Rose: ein Strauch mit **bogig überhängenden** Zweigen, meist 2 bis 3 m hoch, mit kräftigen, **hakig gebogenen Stacheln**. Im Frühsommer trägt sie einfache Blüten mit **fünf** weißen bis rosa Blütenblättern.
    - Frage: Woran erkennst du die Hundsrose?
    - ✔ überhängende Zweige mit hakigen Stacheln und einfachen, fünfzähligen Blüten · ✘ glatte Zweige ohne Stacheln und blaue Blüten · ✘ ein kleines Kraut mit gelben Blüten
-2. Die **Hagebutte** ist ihre Frucht: **rot bis orangerot**, länglich bis eiförmig, oben mit einem kleinen dunklen **Kelchrest**. Innen sitzen viele harte **Kerne**, umgeben von feinen **Härchen**.
+2. Die **Hagebutte** ist ihre Frucht: **rot bis orangerot**, länglich bis eiförmig, oben mit einem kleinen dunklen **Kelchrest**. Innen sitzen viele harte **Kerne**, umgeben von feinen **Härchen**. Die Hagebutten **heimischer Wildrosen** sind alle essbar.
    - Frage: Was steckt in einer Hagebutte?
    - ✔ viele harte Kerne mit feinen Härchen · ✘ ein einziger großer Stein wie bei der Kirsche · ✘ nur Saft, sonst nichts
 3. Die Härchen haben **Widerhaken**. Auf der Haut **jucken** sie, im Mund und im Darm reizen sie. Darum entfernt man **Kerne und Härchen** vor dem Essen gründlich. Wegen der Stacheln pflückt man mit **festen Handschuhen** und langen Ärmeln.
@@ -34,11 +34,11 @@ Quellen: ZHAW Wädenswil „Rosa canina“ (Blüte, Hagebutten bleiben bis Winte
 2. Der **Bittersüße Nachtschatten** ist eine **kletternde** Pflanze mit **violetten Blüten** und **scharlachroten, eiförmigen Beeren**, die in Gruppen hängen. Er wächst gern feucht und klettert auch in Hecken. Er ist **giftig**, vor allem für Kinder.
    - Frage: Welche giftige Pflanze trägt rote Beeren und klettert mit violetten Blüten in Hecken?
    - ✔ der Bittersüße Nachtschatten · ✘ die Hundsrose · ✘ die Walderdbeere
-3. Merke: Eine Hagebutte wächst **an einem Rosenstrauch mit Stacheln**, hat oben einen **Kelchrest** und innen **viele behaarte Kerne**. Die Hagebutten **heimischer Wildrosen** sind alle essbar, etwa von Hundsrose, Apfelrose und Kartoffelrose.
-   - Frage: Wann ist eine rote Frucht sicher eine Hagebutte?
-   - ✔ wenn sie am stacheligen Rosenstrauch wächst und innen behaarte Kerne hat · ✘ wenn sie rot ist, egal woran sie wächst · ✘ wenn sie in Gruppen an einer Kletterpflanze hängt
+3. Die **Weinrose** erkennst du am Blatt: Zerrieben **riecht es nach Apfel**, weil auf der Unterseite viele kleine **Duftdrüsen** sitzen.
+   - Frage: Wie riecht ein zerriebenes Blatt der Weinrose?
+   - ✔ nach Apfel · ✘ nach Knoblauch wie der Bärlauch im Wald · ✘ gar nicht, es ist völlig geruchlos
 
-Quellen: Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“ (rosaroter Samenmantel, orange Samen, Kinder); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pfaffenhütchen, Symptome nach bis zu 18 Stunden); DocCheck Flexikon „Bittersüßer Nachtschatten“; naturadb.de „Solanum dulcamara“ (kletternd, violette Blüten, scharlachrote Beeren); gartenjournal.net „Hagebutte giftig“ (heimische Hagebutten ungiftig); familie.de „Hagebutten giftig? Welche Arten kann man essen“.
+Quellen: Hamburg, Botanischer Sondergarten Wandsbek „Giftpflanze des Jahres: Pfaffenhütchen“ (rosaroter Samenmantel, orange Samen, Kinder); NABU „Aufklärung ist das beste Rezept gegen Giftunfälle“ (Pfaffenhütchen, Symptome nach bis zu 18 Stunden); DocCheck Flexikon „Bittersüßer Nachtschatten“; naturadb.de „Solanum dulcamara“ (kletternd, violette Blüten, scharlachrote Beeren); gartenjournal.net „Hagebutte giftig“ (heimische Hagebutten ungiftig); familie.de „Hagebutten giftig? Welche Arten kann man essen“; naturadb.de Rosa rubiginosa.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Hagebutten sind **Winterfutter für Vögel**: Drosseln, Finken und Zeisige fressen sie bis ins Frühjahr. Wer sammelt, lässt darum an jedem Strauch **viele Früchte hängen**.

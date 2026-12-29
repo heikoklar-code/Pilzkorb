@@ -8,7 +8,7 @@ Kategorie: Vögel · Bild im Spiel: `vogel_rotkehlchen`
 2. Es singt **fast das ganze Jahr**, auch im **Winter**. Auch die **Weibchen** singen und verteidigen im Winter ein **eigenes Revier**.
    - Frage: Warum singt das Rotkehlchen sogar im Winter?
    - ✔ um sein Winterrevier zu verteidigen · ✘ weil es friert · ✘ weil es Weihnachtslieder kennt
-3. Rotkehlchen fliegen oft gegen **Fensterscheiben**, weil sie Glas nicht sehen und Spiegelungen für Bäume oder Himmel halten.
+3. Rotkehlchen fliegen oft gegen **Fensterscheiben**, weil sie Glas nicht sehen und Spiegelungen für Bäume oder Himmel halten. Außen helfen **Fliegengitter**, Schnurvorhänge oder milchige Klebestreifen am Fenster.
    - Frage: Warum fliegen Vögel gegen Fensterscheiben?
    - ✔ Sie sehen das Glas nicht und halten Spiegelungen für Bäume. · ✘ Sie wollen ins Haus. · ✘ Sie sind blind.
    
@@ -70,19 +70,19 @@ Quellen: Utopia „Rotkehlchen füttern“ (nach NABU); NABU „Gefiederte Winte
 1. „Nachts singt es, weil die **Laternen** es wecken“: Eine Studie in einer englischen Stadt fand etwas anderes. Nachts sangen Rotkehlchen vor allem dort, wo es **tagsüber laut** war. Licht erklärte es kaum.
    - Frage: Was hing am stärksten mit nächtlichem Gesang zusammen?
    - ✔ Lärm am Tag · ✘ helle Straßenlaternen · ✘ der Vollmond
-2. Die zutraulichen Rotkehlchen im **Winter** sind oft **Gäste aus dem Norden**. Unsere eigenen ziehen zum Teil fort. Es ist also nicht unbedingt „dein“ Sommervogel.
-   - Frage: Wer besucht im Winter oft deinen Futterplatz?
-   - ✔ auch Gäste aus Nordeuropa · ✘ immer genau die Vögel vom Sommer · ✘ Vögel aus Afrika auf Besuch
+2. Schon etwa **eine Stunde vor Sonnenaufgang** singt das Rotkehlchen, vor allem in der **Dämmerung**. Wer früh aufsteht, hört es am besten.
+   - Frage: Wann beginnt das Rotkehlchen oft zu singen?
+   - ✔ etwa eine Stunde vor Sonnenaufgang · ✘ erst um die Mittagszeit · ✘ nur um Mitternacht
 3. Alte Gärtnerregel, die stimmt: **Laub unter Hecken liegen lassen**. Darin findet das Rotkehlchen Insekten und Würmer, und im dichten Grün kann es brüten.
    - Frage: Was machst du mit dem Laub unter der Hecke?
    - ✔ liegen lassen als Futterplatz · ✘ jede Woche sauber wegblasen · ✘ mit Folie und Kies ersetzen
 
-Quellen: Fuller, Warren und Gaston 2007, „Daytime noise predicts nocturnal singing in urban robins“, Biology Letters (PMC2390663); BirdLife Österreich „Rotkehlchen“; Beobachter „Saisoniers aus dem Norden“; NABU „Vogelgarten im Winter“.
+Quellen: Fuller, Warren und Gaston 2007, „Daytime noise predicts nocturnal singing in urban robins“, Biology Letters (PMC2390663); BirdLife Österreich „Rotkehlchen“; Beobachter „Saisoniers aus dem Norden“; NABU „Vogelgarten im Winter“; Wikipedia „Rotkehlchen“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Vögel sehen **Glas** nicht. Außen helfen **Fliegengitter, Schnurvorhänge, Fensterfarbe** oder **milchige Klebestreifen**, die die Scheibe sichtbar machen.
-   - Frage: Was schützt Vögel vor einer Glasscheibe?
-   - ✔ Muster oder Schnüre außen an der Scheibe · ✘ besonders gründlich geputztes Glas · ✘ eine Lampe hinter dem Fenster
+1. Im Durchschnitt lebt ein Rotkehlchen nur etwa **ein Jahr**. Eine gute Hecke mit Nest ist darum jedes Jahr neu wichtig.
+   - Frage: Wie alt wird ein Rotkehlchen im Schnitt?
+   - ✔ etwa ein Jahr · ✘ zwanzig Jahre · ✘ hundert Jahre
 2. Es „spürt“ das **Magnetfeld der Erde**. Forscher fanden im Auge einen lichtempfindlichen Eiweißstoff (**Cryptochrom 4**), der vermutlich der Kompass ist. ⚠ Nachgewiesen ist das bisher **nur im Labor**.
    - Frage: Wo vermuten Forscher den Magnetkompass des Rotkehlchens?
    - ✔ im Auge · ✘ in den Krallen · ✘ in den Schwanzfedern
@@ -90,6 +90,6 @@ Quellen: Fuller, Warren und Gaston 2007, „Daytime noise predicts nocturnal sin
    - Frage: Was störte im Versuch den Kompass?
    - ✔ Störwellen aus elektrischen Geräten · ✘ das Brummen der Hochspannungsleitung · ✘ der Funk von Handymasten
 
-Quellen: Naturschutzbund NABU „So machst du Glasscheiben vogelsicher“; Universität Oldenburg, Pressemitteilung 2021/109 (Cryptochrom 4, Studie in Nature) und „Elektrosmog stört Orientierung von Zugvögeln“.
+Quellen: Naturschutzbund NABU „So machst du Glasscheiben vogelsicher“; Universität Oldenburg, Pressemitteilung 2021/109 (Cryptochrom 4, Studie in Nature) und „Elektrosmog stört Orientierung von Zugvögeln“; Wikipedia „Rotkehlchen“.
 
 (Stufen 1 bis 3 wie bisher geprüft, Stufen 4 bis 7 neu geschrieben am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

@@ -2,7 +2,7 @@
 Kategorie: Vögel · Bild im Spiel: `tannenmeise` · Die kleinste Meise, zu Hause im Nadelwald.
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Sie hat einen **schwarzen Kopf**, **weiße Wangen** und einen **weißen Fleck im Nacken**.
+1. Sie hat einen **schwarzen Kopf**, **weiße Wangen** und einen **weißen Fleck im Nacken**. Auch die **Kohlmeise** hat einen Nackenfleck, aber **gelblichgrün**, und sie hat die gelbe Brust.
    - Frage: Woran erkennst du die Tannenmeise?
    - ✔ am weißen Nackenfleck · ✘ am roten Scheitel · ✘ am gelben Bauch
 2. Oben ist sie **bleigrau**, unten **graubeige**. Auf dem Flügel sind **zwei helle Streifen**.
@@ -67,15 +67,15 @@ Quellen: BirdLife Österreich „Tannenmeise“; Wikipedia (englisch) „Coal ti
 Quellen: Wikipedia (englisch) „Coal tit“; LBV „Tannenmeise“; NABU Nistkasten-Hinweise
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „Weißer Fleck im Nacken, also Tannenmeise“ ist **zu kurz gedacht**. Auch die **Kohlmeise** hat einen Nackenfleck, aber einen **gelblichgrünen**, und dazu die gelbe Brust.
-   - Frage: Welche Meise hat einen gelblichgrünen Nackenfleck?
-   - ✔ die Kohlmeise · ✘ die Tannenmeise · ✘ die Haubenmeise
-2. „Sie heißt Tannenmeise, also lebt sie **nur auf Tannen**“ stimmt **nicht**. Sie ist besonders an **Fichten** gebunden, vor allem an **alte** Bestände.
-   - Frage: An welchen Baum ist die Tannenmeise besonders gebunden?
-   - ✔ an die Fichte · ✘ an die Weide · ✘ an den Apfelbaum
-3. „Eine Höhlenbrüterin braucht **Baumhöhlen**“ ist nur halb wahr. Sie weicht auch auf **Fels- und Erdspalten** aus. Ein Nest in einer Böschung ist also kein verirrtes Nest.
-   - Frage: Wo kann die Tannenmeise auch brüten, wenn keine Baumhöhle da ist?
-   - ✔ in Fels- und Erdspalten · ✘ auf dem offenen Wasser · ✘ in einem Netz aus Gras am Halm
+1. Ihr Gesang klingt wie ein schnelles, leises **„wize-wize-wize“**, die Rufe dünn wie **„si-si“**.
+   - Frage: Wie klingt ihr Gesang?
+   - ✔ wie „wize-wize-wize“ · ✘ wie „kuckuck“ · ✘ wie ein tiefes „huhuuu“
+2. Die Tannenmeise ist im Westen Europas auch in **Gärten** eingezogen. Schau also auch bei dir zu Hause nach.
+   - Frage: Wo kann sie in Westeuropa auch leben?
+   - ✔ in Gärten · ✘ tief in Wasserfällen · ✘ nur auf Schiffen
+3. Nach **strengen Wintern** ohne Fichtensamen sind die Bestände oft am niedrigsten. Ein magerer Winter trifft sie also hart.
+   - Frage: Wann sind ihre Bestände oft am niedrigsten?
+   - ✔ nach strengen Wintern ohne Fichtensamen · ✘ nach jedem warmen Sommer · ✘ wenn die Äpfel reif sind
 
 Quellen: LBV „Tannenmeise“; BirdLife Österreich „Tannenmeise“; Wikipedia „Tannenmeise“
 

@@ -15,7 +15,7 @@ Kategorie: Bäume · Bild im Spiel: `b_schwarzerle` · Bild kommt mit Serie 36.
 Quellen: Wikipedia „Schwarz-Erle“ (Blätter rundlich, an der Spitze eingebuchtet, jung klebrig; Fruchtzapfen überdauern den Winter; Rinde alter Bäume dunkel und rissig; Blüte Februar bis April vor den Blättern, windbestäubt; Erlenpollen häufiges Allergen); LWF Bayern, LWF Wissen 42 „Beiträge zur Schwarzerle“ (2003).
 
 ## Stufe 2 · Lehrling · Wo und wann
-1. Die Schwarzerle wächst dort, wo es **sehr nass** ist: an **Bächen, Flüssen und Seen**, an Quellen und im **Erlenbruchwald** auf dauernd nassem Moorboden. Dort ist sie oft die **einzige** Baumart.
+1. Die Schwarzerle wächst dort, wo es **sehr nass** ist: an **Bächen, Flüssen und Seen**, an Quellen und im **Erlenbruchwald** auf dauernd nassem Moorboden. Dort ist sie oft die **einzige** Baumart. Im Erlenbruchwald auf Torf steht sie im Nassen: Wer ihn **entwässert**, zerstört einen seltenen Lebensraum.
    - Frage: Wo findest du die Schwarzerle am häufigsten?
    - ✔ an Bächen, Seen und in nassen Bruchwäldern · ✘ auf trockenen Sandhügeln · ✘ hoch oben an der Waldgrenze
 2. Ihre Wurzeln stehen oft im Wasser. Sie können **Luft vom Stamm in die Wurzeln** leiten. Darum überlebt die Erle auch in **nassem Boden ohne Sauerstoff**, wo andere Bäume ersticken würden.
@@ -34,7 +34,7 @@ Quellen: LWF Wissen 42 „Die Schwarzerle: Dendrologische Anmerkungen“ (Stando
 2. Auch die **Hasel** hat rundliche Blätter und im Spätwinter hängende Kätzchen. Ihre Blätter haben aber eine **kurze Spitze** und sind **weich behaart**, und sie trägt im Herbst **Nüsse**. Die Erle trägt **holzige Zäpfchen**, alte und neue oft gleichzeitig am Zweig.
    - Frage: Was findest du an der Erle, aber nie an der Hasel?
    - ✔ kleine, holzige Zäpfchen · ✘ hängende Kätzchen · ✘ grüne Blätter
-3. Wird eine Erle gefällt, färbt sich das frische Holz an der Luft **orangerot**. Darum heißt sie auch **Roterle**. Das ist **keine Krankheit**. Krank ist eine Erle dagegen, wenn sie **schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine lichte Krone hat.
+3. Wird eine Erle gefällt, färbt sich das frische Holz an der Luft **orangerot**. Darum heißt sie auch **Roterle**. Das ist **keine Krankheit**. Krank ist eine Erle dagegen, wenn sie **schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine lichte Krone hat. Die Krankheit (**Phytophthora**) wandert mit dem Wasser **bachabwärts**. Melde befallene Erlen dem **Forstamt** und pflanze nur **geprüfte** Erlen.
    - Frage: Das Holz einer frisch gefällten Erle wird orangerot. Was bedeutet das?
    - ✔ Das ist normal bei der Erle. · ✘ Der Baum war schwer krank. · ✘ Jemand hat Farbe darauf geschüttet.
 
@@ -80,16 +80,16 @@ Quellen: LWF Wissen 42, Grosser „Das Holz der Schwarzerle: Eigenschaften und V
 Quellen: LWF Wissen 42 „Die Schwarzerle: Pflanzengesellschaften“ (Niederwald, Auf-den-Stock-Setzen, gutes Stockausschlagvermögen) und Jürging „Bedeutung der Schwarzerle in der Wasserwirtschaft“ (an Gewässern noch heute zur Brennholzgewinnung auf den Stock gesetzt); Bundesnaturschutzgesetz § 39 Abs. 5 Satz 1 Nr. 2 (Verbot vom 1. März bis 30. September); Schutzgemeinschaft Deutscher Wald, Steckbrief „Schwarzerle“ (Regierungspräsidium Freiburg: dunkle Rinde früher zum Färben von Leder); ARTECHNE (Universität Utrecht) „Das Farbbüechlin“, Codex 431, 1550 bis 1600 (schwarze Farbe aus Erlenrinde mit Hammerschlag und Eisenfeilspänen); Wikipedia „Schwarz-Erle“ (Rinde zum Gerben; frisch geschnittenes Holz verfärbt sich durch Oxidation rot; Volksglaube Hexen und Teufel).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Schwarze Teerflecken am Stammfuß**, kleine gelbe Blätter und eine lichte Krone deuten auf die **Wurzelhalsfäule** (Phytophthora). Ihre Sporen **schwimmen im Wasser**, darum wandert die Krankheit **bachabwärts**. Melde befallene Erlen dem **Forstamt** oder dem Gewässer-Unterhalter. Der Erreger kam vermutlich mit **kranken Baumschul-Pflanzen**, darum pflanzt man nur **geprüfte** Erlen.
-   - Frage: Du siehst Teerflecken am Stammfuß von Erlen am Bach. Was ist richtig?
-   - ✔ melden, denn die Sporen wandern mit dem Wasser bachabwärts · ✘ die Flecken mit Farbe überstreichen · ✘ Zweige davon an einen anderen Bach pflanzen
-2. Der **Erlenbruchwald** steht auf Torf, das Grundwasser reicht **fast bis an die Oberfläche**, im Winter oft darüber. Keine andere Baumart wagt sich so weit ins Nasse. Dort leben Arten, die es **fast nur hier** gibt. Wer solchen Boden **entwässert**, zerstört diesen Lebensraum.
-   - Frage: Was zeichnet einen Erlenbruchwald aus?
-   - ✔ sehr nasser Torfboden mit eigenen Arten, die fast nur dort leben · ✘ trockener Sandboden mit vielen Buchen · ✘ eine Wiese, die jedes Jahr gemäht wird
+1. Die Erlenzäpfchen bleiben über den Winter am Baum. **Erlenzeisig und Stieglitz** holen sich daraus die Samen.
+   - Frage: Welche Vögel finden im Winter Futter an der Erle?
+   - ✔ Erlenzeisig und Stieglitz · ✘ Seeadler und Uhu · ✘ Storch und Kranich
+2. Die Schwarzerle wird meist **bis 30 Meter** hoch, selten 40, und lebt nur etwa **120 Jahre**.
+   - Frage: Wie alt wird die Schwarzerle höchstens etwa?
+   - ✔ etwa 120 Jahre · ✘ über 1000 Jahre · ✘ fünf Jahre
 3. Wo der **Biber** wohnt, nagt er gern Erlen um. Das ist meist kein Ende: Sie **treibt aus dem Stumpf wieder aus**, und an neuen Biberteichen siedeln bald **junge Erlen**. Biber sind **streng geschützt** und werden nicht gestört.
    - Frage: Ein Biber hat eine Erle umgenagt. Was passiert mit der Erle?
    - ✔ Sie treibt meist aus dem Stumpf wieder aus. · ✘ Sie stirbt immer ab, und die Erle verschwindet vom Bach. · ✘ Sie wächst nie wieder an diesem Bach.
 
-Quellen: LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“; LWF Wissen 42 „Die Rolle der Schwarzerle in den Pflanzengesellschaften Mitteleuropas“ (Erlenbruch auf Torf, Grundwasser nah an der Oberfläche, eigene Artenausstattung, Stockausschlag nach Biberfraß, Besiedlung neuer Biberstandorte); Bundesnaturschutzgesetz § 7 und § 44.
+Quellen: LWF Bayern, Merkblatt 6 „Phytophthora-Wurzelhalsfäule der Erlen“; LWF Wissen 42 „Die Rolle der Schwarzerle in den Pflanzengesellschaften Mitteleuropas“ (Erlenbruch auf Torf, Grundwasser nah an der Oberfläche, eigene Artenausstattung, Stockausschlag nach Biberfraß, Besiedlung neuer Biberstandorte); Bundesnaturschutzgesetz § 7 und § 44; Wikipedia „Schwarz-Erle“.
 
 (Stufen 1 bis 3 geprüft am 23.12.2026, Stufen 4 bis 7 überarbeitet am 24.12.2026. Mit ⚠ markierte Stellen bitte besonders gegenlesen.)

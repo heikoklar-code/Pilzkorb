@@ -41,7 +41,7 @@ Quellen: Wikipedia „Heidelbeere“; Bundesamt für Umwelt (Schweiz) „Auerhuh
 Quellen: familie.de „Heidelbeere oder Rauschbeere“; Altmeyers Enzyklopädie und DocCheck Flexikon „Einbeere“; Nordkurier „Verwechslungsgefahr“; Wikipedia „Amerikanische Heidelbeere“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Heidelbeere lebt mit **Wurzelpilzen** zusammen. Sie helfen ihr, auf armem, saurem Boden genug Nährstoffe zu finden. Darum wächst sie nicht in normaler, kalkhaltiger Gartenerde.
+1. Die Heidelbeere lebt mit **Wurzelpilzen** zusammen. Sie helfen ihr, auf armem, saurem Boden genug Nährstoffe zu finden. Darum wächst sie nicht in normaler, kalkhaltiger Gartenerde. Im Garten braucht sie darum **sauren, torffreien** Boden und Regenwasser. Wildsträucher gräbt man nicht aus.
    - Frage: Warum wächst die Heidelbeere nicht in normaler Gartenerde?
    - ✔ Sie braucht sauren Boden und ihre Wurzelpilze. · ✘ Gartenerde ist für sie viel zu sauer. · ✘ Sie kann nur gedeihen, wenn ihre Wurzeln ständig im Wasser stehen.
 2. Ihre **grünen Triebe** sind für Waldtiere wichtiges **Winterfutter**. Für das seltene **Auerhuhn** ist der Strauch besonders wertvoll: Er gibt Deckung, und die Küken finden darin die Insekten, von denen sie in den ersten Tagen leben.
@@ -80,9 +80,9 @@ Quellen: Robert Koch-Institut, Ratgeber „Echinokokkose“; Bayerisches Landesa
 Quellen: Bundeszentrum für Ernährung „Einkochen“; Verbraucherzentrale Hamburg „Wie geht der Fleck raus?“; Utopia „Blaubeerflecken entfernen“; gartenjournal.net „Heidelbeeren trocknen“ (40 bis 50 °C, 8 bis 12 Stunden); Stiftung Warentest „Dörrautomaten im Test“ (Holzlöffel in der Backofentür).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. **Im Garten** braucht man **sauren Boden** (pH-Wert etwa 4 bis 5), also **torffreie** Moorbeeterde, Rindenmulch und **Regenwasser**. Torf zerstört Moore. Pflanzen kauft man in der Gärtnerei, denn Wildsträucher ohne guten Grund auszugraben ist **verboten**.
-   - Frage: Wie setzt du Heidelbeeren richtig in den Garten?
-   - ✔ gekaufte Pflanzen in saure, torffreie Erde setzen · ✘ Sträucher im Wald ausgraben und in Kalkboden setzen · ✘ in normale Gartenerde setzen und viel Kalk streuen
+1. Ein Heidelbeerstrauch kann bis etwa **30 Jahre** alt werden. Über **Ausläufer** breitet er sich aus, und im Spätsommer färbt sich das Laub **tiefrot**.
+   - Frage: Wie alt kann ein Heidelbeerstrauch werden?
+   - ✔ etwa 30 Jahre · ✘ höchstens einen einzigen Sommer · ✘ über tausend Jahre
 2. Die niedrigen Sträucher brauchen im Winter eine **Schneedecke** als Schutz. In **milden Wintern** verlieren sie ihre Frosthärte, ein späterer Kälteeinbruch schädigt sie dann. In Erwärmungsversuchen gab es **weniger Blüten und Beeren**.
    - Frage: Warum kann ein milder Winter eine schlechte Beerenernte bringen?
    - ✔ Die Sträucher verlieren ihre Frosthärte und nehmen Schaden. · ✘ Die Beeren reifen dann schon mitten im Januar. · ✘ Die Wurzeln wachsen dann nach oben aus dem Boden.
@@ -90,6 +90,6 @@ Quellen: Bundeszentrum für Ernährung „Einkochen“; Verbraucherzentrale Hamb
    - Frage: Was braucht man, um gesammelte Wald-Heidelbeeren zu verkaufen?
    - ✔ die Genehmigung der Naturschutzbehörde und des Waldbesitzers · ✘ gar nichts, denn Beeren im Wald gehören allen · ✘ nur einen Korb, eine Waage und einen Marktstand
 
-Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; Ökotest „Heidelbeeren pflanzen“; Dissertation über Zwergsträucher und Winterklima, core.ac.uk/download/14921523.pdf (Schneedecke, Verlust der Frosthärte, weniger Blüten und Beeren bei Winterwärme); Bundesnaturschutzgesetz § 39 Absatz 1, 3 und 4.
+Quellen: Bayerische Landesanstalt für Weinbau und Gartenbau, Merkblatt „Kulturheidelbeeren“; Ökotest „Heidelbeeren pflanzen“; Dissertation über Zwergsträucher und Winterklima, core.ac.uk/download/14921523.pdf (Schneedecke, Verlust der Frosthärte, weniger Blüten und Beeren bei Winterwärme); Bundesnaturschutzgesetz § 39 Absatz 1, 3 und 4; Wikipedia „Heidelbeere“.
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 vertieft am 24.12.2026.)

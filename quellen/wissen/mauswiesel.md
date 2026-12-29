@@ -80,9 +80,9 @@ Quellen: Kanton Aargau, „Umwelt Aargau“ Nr. 83 und Nr. 64; Kanton Solothurn,
 Quellen: Kanton Solothurn, Factsheet „Wieselfördermaßnahmen“; Wikipedia „Mauswiesel“; Wallierhof Solothurn „Mäusebekämpfung in Obstanlagen“; bioaktuell.ch 8/2019 „Mäuse“
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Ein Kennerzeichen neben der Schwanzspitze: Beim braunen Mauswiesel im Winter verläuft die **Grenze zwischen Braun und Weiß** an der Seite **wellig**, beim Hermelin **gerade**. Gilt nicht immer, darum zuerst auf den **Schwanz** achten.
-   - Frage: Wie verläuft die Farbgrenze beim winterbraunen Mauswiesel?
-   - ✔ wellig · ✘ schnurgerade wie beim Hermelin · ✘ es gibt gar keine Grenze
+1. Ein Mauswiesel wird draußen **höchstens drei bis fünf Jahre** alt, viele sterben schon im ersten. Damit ein Bestand bleibt, braucht er jedes Jahr **Junge** und gute Verstecke.
+   - Frage: Wie alt wird ein Mauswiesel draußen höchstens?
+   - ✔ drei bis fünf Jahre · ✘ nur wenige Tage nach der Geburt · ✘ über hundert Jahre
 2. Nachweisen lässt es sich schwer, im tiefen Schnee läuft es **unter der Decke**. Fachleute nutzen **Spurentunnel** mit Farbe und Papier. Deine Meldung mit **Foto, Ort und Datum** an einen Naturschutzverband schließt Wissenslücken.
    - Frage: Warum sieht man im Winter so wenig Spuren vom Mauswiesel?
    - ✔ Bei tiefem Schnee bewegt es sich meist unter der Oberfläche. · ✘ Es hält Winterschlaf bis Mai. · ✘ Es hinterlässt nie Spuren.

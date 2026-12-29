@@ -70,14 +70,14 @@ Quellen: Universität Göttingen „Nutzung der Waldkiefer“ (Fischgrätenmuste
 1. Sehr harzreiches Kiefernholz heißt **Kienholz**. Es entsteht, wo der Baum eine Wunde mit viel Harz verschließt. Dünne Späne davon, der **Kienspan**, waren bis ins 19. Jahrhundert ein billiges **Licht**, günstiger als Kerzen, aber rußig.
    - Frage: Wofür nutzte man den Kienspan früher?
    - ✔ als Licht in der Stube · ✘ als Löffel · ✘ als Spielzeug
-2. Wer Feuer machen will, findet in alten, harzgetränkten **Kiefernstümpfen** gutes Anzündholz. Kienspan nutzt man bis heute zum **Anzünden** des Ofens.
-   - Frage: Woher holte man früher gutes Anzündholz?
-   - ✔ aus harzreichem Holz alter Kiefernstümpfe · ✘ aus frischen Birkenblättern · ✘ aus nassem Moos
+2. Zur Blüte staubt die Kiefer so viel **gelben Pollen**, dass man von **„Schwefelregen“** sprach. Es ist kein Schwefel, nur Blütenstaub.
+   - Frage: Was ist der „Schwefelregen“?
+   - ✔ Blütenstaub der Kiefer · ✘ Asche aus einem Vulkan · ✘ Staub vom Sandsturm der Wüste
 3. Alte Regel: **„Die Astkränze verraten das Alter.“** Die Kiefer bildet jedes Jahr **einen Kranz** von Seitenästen. Prüfen: Bei **jungen** Kiefern kannst du so die Jahre zählen. Bei **alten** Bäumen ist die Krone unregelmäßig, dann klappt es nicht mehr.
    - Frage: Bei welchen Kiefern kannst du das Alter an den Astkränzen abzählen?
    - ✔ bei jungen Kiefern · ✘ nur bei sehr alten Kiefern · ✘ bei keiner, Kränze sind reiner Zufall
 
-Quellen: Universität Göttingen „Nutzung der Waldkiefer“; t-online „Kienspan: Naturprodukt zum Anzünden des Kaminofens“; museum-digital Sachsen „Kienspanhalter“; LWF Wissen 57 „Beiträge zur Waldkiefer“ (jährlich ein Astquirl unter der Triebspitze, im Alter vielgestaltige Krone).
+Quellen: Universität Göttingen „Nutzung der Waldkiefer“; t-online „Kienspan: Naturprodukt zum Anzünden des Kaminofens“; museum-digital Sachsen „Kienspanhalter“; LWF Wissen 57 „Beiträge zur Waldkiefer“ (jährlich ein Astquirl unter der Triebspitze, im Alter vielgestaltige Krone); Wikipedia „Waldkiefer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Kiefer braucht für Samen **viel Geduld**: Bestäubt wird sie im Frühjahr, **befruchtet erst knapp ein Jahr später**. Der Zapfen reift dann im **Herbst des zweiten Jahres** und öffnet sich meist erst an den **ersten warmen Frühlingstagen**. Wer Samen sammelt, nimmt **reife, noch geschlossene** Zapfen im Winter.

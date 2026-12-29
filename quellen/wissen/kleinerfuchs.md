@@ -18,7 +18,7 @@ Quellen: BUND Rheinland-Pfalz, Artenporträt „Kleiner Fuchs“; NABU Insektenp
 1. Man sieht ihn oft schon an **warmen Tagen im Februar** und bis in den **Oktober**.
    - Frage: Wann kann man den Kleinen Fuchs sehen?
    - ✔ vom Spätwinter bis in den Herbst · ✘ nur in ein paar warmen Wochen mitten im Juli · ✘ nur nachts im Winter
-2. Er **überwintert als Falter** an dunklen, trockenen Plätzen wie Keller, Schuppen oder Garage.
+2. Er **überwintert als Falter** an dunklen, trockenen Plätzen wie Keller, Schuppen oder Garage. Ein reglos hängender Falter im Winter ist meist **nicht tot**: Lass ihn, wo er ist.
    - Frage: Wo verbringt er den Winter?
    - ✔ als Falter im Keller oder Schuppen · ✘ im Fluss · ✘ als Ei im Schnee
 3. Seine **Eier** legt das Weibchen in Häufchen auf die **Unterseite junger Brennnesselblätter**, meist an sonnigen Stellen.
@@ -57,27 +57,27 @@ Quellen: BUND Rheinland-Pfalz „Kleiner Fuchs“; NABU „Der Kleine Fuchs“.
 1. Findest du im Winter einen Falter in der **warmen Stube**, bring ihn in einen **kühlen, unbeheizten Raum**. In der Wärme wacht er auf, verbraucht seine Vorräte und stirbt.
    - Frage: Was tust du mit einem Falter im warmen Zimmer im Winter?
    - ✔ in einen kühlen Raum bringen · ✘ auf die Heizung setzen · ✘ in ein Glas mit Zucker sperren
-2. Gute Winterplätze sind **Schuppen, Garage, Dachboden, Keller, Holzstapel** und Mauerfugen. Wer im Winter dort räumt, schaut vorher, ob **Falter** sitzen.
-   - Frage: Was tust du, bevor du im Winter den Schuppen ausräumst?
-   - ✔ nachsehen, ob dort Falter sitzen · ✘ kräftig mit dem Besen klopfen · ✘ alle Fenster abdichten und den Raum ein paar Stunden gut heizen
+2. Den Kleinen Fuchs findest du auch **hoch in den Bergen**, meist bis etwa **3000 Meter**.
+   - Frage: Bis in welche Höhe kommt er vor?
+   - ✔ bis etwa 3000 Meter · ✘ nur bis 50 Meter · ✘ höher als 9000 Meter
 3. Er saugt gern an **Wasserdost, Disteln, Klee und Flockenblumen**. Solche Blüten im Garten geben ihm Nektar.
    - Frage: Welche Blüten nützen dem Kleinen Fuchs?
    - ✔ Wasserdost, Disteln und Klee · ✘ Gräser, Farne und Moose · ✘ Fichten, Kiefern und Lärchen
 
-Quellen: NABU „Hausgäste auf Zeit“; BUND Rheinland-Pfalz und NABU „Der Kleine Fuchs“.
+Quellen: NABU „Hausgäste auf Zeit“; BUND Rheinland-Pfalz und NABU „Der Kleine Fuchs“; Wikipedia „Kleiner Fuchs“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Alte Gartenregel: „**Brennnesseln sind Unkraut und müssen weg.**“ Das ist zu kurz gedacht. Eine sonnige Nesselecke ist die Kinderstube für diesen Falter.
    - Frage: Muss man jede Brennnessel entfernen?
    - ✔ Nein, eine sonnige Ecke darf bleiben. · ✘ Ja, sie schadet allen Schmetterlingen. · ✘ Ja, ihre Haare töten die Raupen.
-2. Ein Falter, der im Winter **reglos im Schuppen** hängt, ist meist **nicht tot**. Er ruht. Man lässt ihn, wo er ist.
-   - Frage: Was ist mit einem reglosen Falter im kalten Schuppen?
-   - ✔ Er hält Winterruhe. · ✘ Er ist sicher gestorben. · ✘ Er braucht sofort Wärme.
+2. In warmen Gegenden fliegt er in **zwei bis drei Generationen** im Jahr. Brennnesseln sind also länger als Kinderstube gefragt.
+   - Frage: Wie viele Generationen sind in warmen Gegenden möglich?
+   - ✔ zwei bis drei · ✘ genau eine in zehn Jahren · ✘ über zwanzig
 3. „**Im Winter muss man ihn füttern**“ ist ein Irrtum. Er frisst sich schon im **Herbst** Vorräte an und kommt dann **monatelang ohne Nahrung** aus. Darum zählen späte Blüten.
    - Frage: Wovon lebt der Kleine Fuchs im Winter?
    - ✔ von Vorräten aus dem Herbst · ✘ von Honig aus Bienenstöcken · ✘ von Blättern im Keller
 
-Quellen: NABU „Hausgäste auf Zeit“; Naturschutzbund Österreich „Wo Tagfalter den Winter verbringen“; BUND Rheinland-Pfalz „Kleiner Fuchs“.
+Quellen: NABU „Hausgäste auf Zeit“; Naturschutzbund Österreich „Wo Tagfalter den Winter verbringen“; BUND Rheinland-Pfalz „Kleiner Fuchs“; Wikipedia „Kleiner Fuchs“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. In England nahm er von **2003 bis 2008** stark ab. Zur selben Zeit breitete sich eine zugewanderte **Raupenfliege** (Sturmia bella) aus, deren Maden Raupen töten. Sie **könnte** beitragen, andere Ursachen sind nicht ausgeschlossen.

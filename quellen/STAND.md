@@ -251,3 +251,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Tierecke eingebaut (img/hof/tierecke_*.jpg, Schild am Zaun links im Hof; Nistkasten, Futterhaus, Insektenhotel, Meisenknödel stehen dort). Noch in keinem Paket; beim Paket Anleitung und Plakat ergänzen (paket.sh muss img/hof mitnehmen).
 - 29.12.: Bastelstube heißt jetzt Wollstube (Heikos Wahl, erst Dönz; intern bleibt bastel). Noch in keinem Paket.
 - 29.12.: Stufenbilder Etappe 1 bis 4 (140 Stück, img/motive/nk_*) mit Unterschriften in der Naturkunde eingebaut (NKA/NKT in index.html); Gruppe 5 (g5) fehlt, die Arten sind noch nicht im Spiel. Noch in keinem Paket; beim Paket Anleitung ergänzen.
+- 29.12.: 338 Ersatzfakten gegen Doppelungen eingebaut. Stufenbilder heidelbeere_7, parasol_6, raukopf_6 passen nicht mehr und sind ausgeblendet (NKWEG). Noch in keinem Paket.

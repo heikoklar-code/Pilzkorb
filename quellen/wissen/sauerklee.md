@@ -41,7 +41,7 @@ Quellen: Universität Bayreuth, Artenkenntnis; Friedrich Verlag „Spannende Ent
 Quellen: Palmengarten Frankfurt (Sauerklee ist kein echter Klee, Oxalidaceae); Utopia „Waldsauerklee“ (Verwechslung mit Buschwindröschen); Palmengarten Frankfurt (Glücksklee Oxalis tetraphylla bzw. deppei aus Mexiko); Utopia „So überlebt dein Glücksklee Silvester“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Bei **greller Sonne**, nachts und nach Berührung **klappt** der Sauerklee seine Blättchen ein. Kleine **Gelenke** am Blattgrund bewegen sie. So verdunstet er weniger Wasser. Zusammengefaltet heißt also **nicht welk**.
+1. Bei **greller Sonne**, nachts und nach Berührung **klappt** der Sauerklee seine Blättchen ein. Kleine **Gelenke** am Blattgrund bewegen sie. So verdunstet er weniger Wasser. Zusammengefaltet heißt also **nicht welk**. Zum Ernten eignet sich darum der **Schatten** oder ein trüber Tag: Dann sind die Blättchen ausgebreitet und man erkennt die **Herzform** gut.
    - Frage: Warum hängen die Blättchen in der Sonne zusammengefaltet herab?
    - ✔ Die Pflanze spart so Wasser. · ✘ Die Pflanze ist abgestorben. · ✘ Die Blätter sammeln so mehr Regen.
 2. Der Sauerklee kommt mit sehr wenig Licht aus: Ihm reicht etwa **ein Sechzehntel des Tageslichts**. Darum wächst er noch dort, wo es vielen anderen Kräutern zu dunkel ist. Im Garten gehört er in den **Schatten**.
@@ -60,11 +60,11 @@ Quellen: gartenjournal.net „Klee im Wald“ (Falten bei Sonne und nachts, Gele
 2. **Blanchiert** man die Blätter (kurz in kochendes Wasser) und gießt das Wasser weg, sinkt der Gehalt an Oxalsäure.
    - Frage: Wie kann man die Oxalsäure im Sauerklee verringern?
    - ✔ kurz blanchieren und das Wasser weggießen · ✘ in der Sonne trocknen · ✘ mit Zucker bestreuen
-3. Zum Ernten eignet sich der **Schatten** oder ein trüber Tag: Dann sind die Blättchen **ausgebreitet** und man erkennt die **Herzform** gut. Gefaltete Blätter prüft man erst auseinander.
-   - Frage: Woran prüfst du vor dem Pflücken gefalteter Blätter?
-   - ✔ Blättchen auseinanderfalten und die Herzform ansehen · ✘ nur am sauren Geruch aus der Ferne · ✘ an der Farbe des Bodens darunter
+3. Aus Sauerklee gewann man bis ins 19. Jahrhundert im **Schwarzwald** das **Kleesalz**, mit dem man **Flecken** entfernte. Heute kauft man das fertig, und es ist **giftig**: nur nach Anleitung.
+   - Frage: Wofür gewann man früher Kleesalz aus Sauerklee?
+   - ✔ zum Entfernen von Flecken und Verfärbungen · ✘ zum Salzen der Suppe an jedem Sonntag · ✘ als Zuckerersatz für Marmelade
 
-Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (Blanchieren); gartenjournal.net „Klee im Wald“ (Blattfaltung).
+Quellen: gartenjournal.net „Sauerklee essbar“; Utopia „Waldsauerklee“ (Blanchieren); gartenjournal.net „Klee im Wald“ (Blattfaltung); Wikipedia „Waldsauerklee“ (Sauerkleesalz).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Die **Oxalsäure** hat ihren Namen vom Sauerklee: Auf Latein heißt er **Oxalis**, von griechisch „oxys“ = sauer.

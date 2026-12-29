@@ -70,14 +70,14 @@ Quellen: Delattinia 38 (2012); wildbienen.info, Steckbrief; Naturschutzbund Öst
 1. „Sie frisst das Haus auf“: **Irrtum**. Die Larven fressen **kein Holz**, sondern einen **Vorrat aus Pollen**. Das Holz wird nur ausgehöhlt.
    - Frage: Wovon ernähren sich die Larven der Holzbiene?
    - ✔ von gesammeltem Pollen · ✘ von Dachbalken · ✘ von anderen Insekten
-2. „So ein großes schwarzes Tier muss **eingeschleppt** sein“: **Falsch**. Sie lebte schon früher im Südwesten Deutschlands und kommt jetzt nur weiter herum.
-   - Frage: Ist die Blauschwarze Holzbiene ein gefährlicher Neuankömmling aus Übersee?
-   - ✔ Nein, sie lebte schon früher im Südwesten. · ✘ Ja, sie kam kürzlich mit Schiffen. · ✘ Ja, sie wurde als Honiglieferant eingeführt.
+2. Vom **Ei bis zur fertigen Biene** dauert es rund **zehn Wochen**. So lange braucht die Kinderstube Ruhe im Holz.
+   - Frage: Wie lange braucht die Entwicklung etwa?
+   - ✔ rund zehn Wochen · ✘ nur eine Nacht · ✘ zehn lange Jahre
 3. Alte **Obstbäume** mit toten Ästen waren früher überall. Wer nur das **Bruchgefährdete** absägt und den Rest stehen lässt, bewahrt diesen Lebensraum.
    - Frage: Was tust du mit einem toten Ast an einem alten Obstbaum, wenn er niemanden gefährdet?
    - ✔ stehen lassen · ✘ sofort absägen und häckseln · ✘ mit Farbe versiegeln
 
-Quellen: waldwissen.net, „Violette Holzbiene“; NABU, „Die Blauschwarze Holzbiene“; Delattinia 38 (2012).
+Quellen: waldwissen.net, „Violette Holzbiene“; NABU, „Die Blauschwarze Holzbiene“; Delattinia 38 (2012); Wikipedia „Blauschwarze Holzbiene“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Das Weibchen baut **Zelle hinter Zelle**: je ein Ei und ein Pollenvorrat, getrennt durch Wände aus **Holzspänen und Speichel**. Bis zu etwa **15** Kammern.

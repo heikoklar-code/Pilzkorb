@@ -21,7 +21,7 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Jutta Kotzi, 2022: v
 2. Er **blüht von April bis Juni**. Geerntet wird **von März bis Juni**, solange die Triebe jung und zart sind.
    - Frage: Wann erntet man Gundermann?
    - ✔ von März bis Juni · ✘ nur im Dezember · ✘ nur im August nach der Ernte
-3. Der Gundermann ist **wintergrün**: Seine Blätter bleiben auch im Winter. Darum ist er im **zeitigen Frühling** eines der ersten frischen Kräuter, das man am Boden findet.
+3. Der Gundermann ist **wintergrün**: Seine Blätter bleiben auch im Winter. Darum ist er im **zeitigen Frühling** eines der ersten frischen Kräuter, das man am Boden findet. Frühes Grün war er auch in alten Küchen, etwa als Gemüse am **Gründonnerstag**.
    - Frage: Warum findet man Gundermann schon so früh im Jahr?
    - ✔ weil seine Blätter den Winter über grün bleiben · ✘ weil er nur im Frühling keimt · ✘ weil er im Haus überwintert
 
@@ -34,11 +34,11 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Standor
 2. **Kriechender Günsel:** Er trägt seine blauen Blüten in einer aufrechten **Kerze**, und der Stängel **endet mit Blüten**. Beim Gundermann sitzen die Blüten einzeln in den Blattachseln, und **bis oben hin** wachsen Blätter.
    - Frage: Wie unterscheidet sich der Günsel vom Gundermann?
    - ✔ Der Günsel hat eine Blütenkerze an der Spitze. · ✘ Der Günsel riecht nach Knoblauch. · ✘ Der Günsel hat gelbe Blüten.
-3. Die sicherste Probe ist das **Zusammenspiel**: kriechender, **vierkantiger** Stängel, gekerbte Blätter **zu zweit gegenüber** und der kräftige **würzige Duft**. Fehlt eines davon, lieber stehen lassen.
-   - Frage: Was ist beim Gundermann am sichersten?
-   - ✔ mehrere Merkmale zusammen prüfen · ✘ nur auf die Blattfarbe achten · ✘ ein ganzes Blatt kauen und eine Stunde abwarten
+3. Auch die **Knoblauchsrauke** hat herzförmige, gekerbte Blätter. Sie steht aber **aufrecht**, ihre Blätter sitzen **abwechselnd**, und zerrieben riecht sie nach **Knoblauch**.
+   - Frage: Wie unterscheidest du Knoblauchsrauke und Gundermann?
+   - ✔ die Rauke steht aufrecht und riecht nach Knoblauch · ✘ die Rauke kriecht und hat blaue Lippenblüten · ✘ beide riechen gleich, man kann es nicht wissen
 
-Quellen: gartenjournal.net „Gundermann Verwechslung“ und „Efeu oder Gundermann“ (derbe, immergrüne Efeublätter; Günsel mit kerzenförmigem Blütenstand, Stängel endet mit Blüten); LfL Bayern „Gundermann“ (Kotzi); Wikipedia „Gundermann“ (vierkantig, kreuzgegenständig).
+Quellen: gartenjournal.net „Gundermann Verwechslung“ und „Efeu oder Gundermann“ (derbe, immergrüne Efeublätter; Günsel mit kerzenförmigem Blütenstand, Stängel endet mit Blüten); LfL Bayern „Gundermann“ (Kotzi); Wikipedia „Gundermann“ (vierkantig, kreuzgegenständig); quellen/wissen/knoblauchsrauke.md (dort geprüft).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Ein dichter Teppich Gundermann kann **eine einzige Pflanze** sein. Ihre Triebe wurzeln an den Knoten und breiten sich als **Klon**, also als Kopien ihrer selbst, **mehrere Meter** weit aus. Darum wird man ihn im Beet schwer los, wenn bewurzelte Stücke liegen bleiben.
@@ -70,14 +70,14 @@ Quellen: LfL Bayern „Essbare Wildkräuter: Gundermann“ (Kotzi, 2022: Würzkr
 1. Bevor **Hopfen** üblich wurde, würzte, klärte und konservierte man **Bier** mit Gundermann. In England heißt er darum bis heute auch „alehoof“, nach dem Ale. Wofür man ihn früher als Heilpflanze nutzte, erfährst du in der Heilkunde.
    - Frage: Wozu diente Gundermann beim Bierbrauen vor dem Hopfen?
    - ✔ zum Würzen, Klären und Haltbarmachen · ✘ zum Färben der Fässer · ✘ als Ersatz für das Malz
-2. Junge Blätter gehörten zu den Kräutern, die man im Frühling, etwa am **Gründonnerstag**, als **Gemüse** kochte. Nach dem Winter war das frühes Grün, weil der Gundermann seine Blätter behält.
-   - Frage: Wann kochte man Gundermann traditionell als Gemüse?
-   - ✔ im Frühling, etwa am Gründonnerstag · ✘ zur Weinlese im Herbst · ✘ nur am Johannistag im Juni
+2. Früher nahm man Gundermann in manchen Gegenden statt **Lab**, um bei der **Käseherstellung** die Milch dicklegen zu helfen. Verlässlich klappt das nicht, heute nimmt man Lab.
+   - Frage: Wofür nutzte man Gundermann früher beim Käsen?
+   - ✔ als Ersatz für Lab · ✘ als grüne Farbe für die Käserinde · ✘ als Salz für die Lake
 3. Manche halten rote **Knubbel** auf den Blättern für Krankheit oder Beeren. Es sind **Gallen**: Eine winzige **Gallwespe** hat ein Ei ins Blatt gelegt, und das Blatt baut der Larve ein Häuschen. Solche Blätter lässt man stehen.
    - Frage: Was steckt in einem roten Knubbel auf dem Gundermann?
    - ✔ die Larve einer Gallwespe · ✘ ein Samen, der gerade an der Pflanze reift · ✘ ein Rostpilz-Speicher
 
-Quellen: Wikipedia englisch „Glechoma hederacea“ (Ale vor dem Hopfen, Name alehoof); Wikipedia „Gundermann“ (Gründonnerstag, Gallwespe); NABU „Gundermann“ (rote Pusteln durch Gallwespe).
+Quellen: Wikipedia englisch „Glechoma hederacea“ (Ale vor dem Hopfen, Name alehoof); Wikipedia „Gundermann“ (Gründonnerstag, Gallwespe); NABU „Gundermann“ (rote Pusteln durch Gallwespe); Wikipedia „Gundermann“ (Verwendung).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Beim Gundermann gibt es zwei Sorten von Pflanzen: **Zwittrige** mit Staubblättern und Stempel und **rein weibliche**. Die weiblichen Blüten sind **kleiner** und können nur mit fremdem Pollen Samen bilden.

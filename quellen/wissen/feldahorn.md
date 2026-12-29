@@ -8,7 +8,7 @@ Kategorie: Bäume · Bild im Spiel: `b_feldahorn` · Kleiner, zäher Heckenbaum,
 2. Nur der Feldahorn hat unter unseren Ahornen oft **Korkleisten**: braune, rissige Kork-Rippen an den jungen **Zweigen**. Sie sind an jungen Pflanzen und frischen Trieben am stärksten. Damit erkennst du ihn **auch im Winter**.
    - Frage: Welches Merkmal zeigt dir den Feldahorn auch im Winter?
    - ✔ Korkleisten an den jungen Zweigen · ✘ rote Beeren an den Zweigen · ✘ lange Dornen an jedem Blatt
-3. Reißt man ein Blatt ab, tritt aus dem **Blattstiel** etwas **weißer Milchsaft**. Das hilft beim Bestimmen. Der Feldahorn ist **nicht als Giftbaum bekannt**. Trotzdem gilt: Teile von Bäumen nicht einfach in den Mund nehmen.
+3. Reißt man ein Blatt ab, tritt aus dem **Blattstiel** etwas **weißer Milchsaft**. Das hilft beim Bestimmen. Der Feldahorn ist **nicht als Giftbaum bekannt**. Trotzdem gilt: Teile von Bäumen nicht einfach in den Mund nehmen. Die **Korkleisten** an den Zweigen hat unter diesen nur der Feldahorn; beim Spitzahorn enden die Lappen spitz.
    - Frage: Was tritt aus dem abgerissenen Blattstiel des Feldahorns?
    - ✔ ein wenig weißer Milchsaft · ✘ rotes, klebriges Harz · ✘ gar nichts, der Stiel ist hohl
 
@@ -31,14 +31,14 @@ Quellen: LWF Bayern, LWF Wissen 77, Aas „Der Feldahorn“ (Vorkommen in krautr
 1. Der **Bergahorn** hat **viel größere** Blätter mit **gesägtem Rand** und **keinen Milchsaft**. Der Feldahorn hat **kleine** Blätter mit **runden, glatten** Lappen und Milchsaft im Stiel. Die Flügel stehen beim Bergahorn **spitzwinklig**, beim Feldahorn fast **waagerecht**.
    - Frage: Wie unterscheidest du Feldahorn und Bergahorn am Blatt?
    - ✔ Feldahorn: klein mit runden Lappen, Bergahorn: groß mit gesägtem Rand · ✘ Feldahorn: gefiedert, Bergahorn: nadelförmig · ✘ Beide Blätter sind völlig gleich.
-2. Der **Spitzahorn** hat auch Milchsaft, aber seine Blattlappen enden in **langen, spitzen Zähnen**. Beim Feldahorn sind die Lappen **stumpf und rund**. Die Korkleisten an den Zweigen hat **nur der Feldahorn**.
-   - Frage: Was hat der Feldahorn, aber nicht der Spitzahorn?
-   - ✔ runde, stumpfe Blattlappen und oft Korkleisten · ✘ lange, spitze Zähne an den Blättern · ✘ Nadeln statt Blätter
+2. Der Feldahorn wird **150 bis über 300 Jahre** alt.
+   - Frage: Wie alt kann der Feldahorn werden?
+   - ✔ über 300 Jahre · ✘ nur ein Jahr · ✘ mehr als 5000 Jahre
 3. Für **Pferdehalter** ist die Unterscheidung wichtig: Das gefährliche Gift **Hypoglycin A** steckt im **Bergahorn**. Im **Feldahorn** fand man es **nicht**. Wer unsicher ist, welcher Ahorn an der Weide steht, lässt ihn von Fachleuten bestimmen.
    - Frage: Welcher Ahorn an der Pferdeweide ist der gefährliche?
    - ✔ der Bergahorn · ✘ der Feldahorn · ✘ alle Ahorne gleich stark
 
-Quellen: vorhandene Datei `bergahorn.md` (Spitzahorn mit spitzen Zähnen und Milchsaft, Bergahorn ohne Milchsaft; Winkel der Fruchtflügel; Hypoglycin A im Berg- und Eschen-Ahorn, nicht im Spitz- und Feldahorn); LWF Wissen 77, Aas (Milchsaft bei Feld- und Spitzahorn wegen naher Verwandtschaft; Korkleisten nur beim Feldahorn); Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“.
+Quellen: vorhandene Datei `bergahorn.md` (Spitzahorn mit spitzen Zähnen und Milchsaft, Bergahorn ohne Milchsaft; Winkel der Fruchtflügel; Hypoglycin A im Berg- und Eschen-Ahorn, nicht im Spitz- und Feldahorn); LWF Wissen 77, Aas (Milchsaft bei Feld- und Spitzahorn wegen naher Verwandtschaft; Korkleisten nur beim Feldahorn); Universität Zürich, Giftpflanzen-Datenbank „Acer pseudoplatanus“; Wikipedia „Feldahorn“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der Feldahorn verträgt **Hitze und Trockenheit** besser als viele andere Bäume. Er wächst sogar in heißen **Innenstädten**. Darum gilt er als Baum, der mit dem **Klimawandel** gut zurechtkommen kann.
@@ -70,14 +70,14 @@ Quellen: LWF Wissen 77, „Das Holz des Feldahorns: Eigenschaften und Verwendung
 1. Alter Brauch: Feldhecken **„auf den Stock setzen“**, also knapp über dem Boden abschneiden. So gab es Brennholz, und die Hecke wuchs dicht nach. Außerhalb von Gärten ist das nur vom **1. Oktober bis Ende Februar** erlaubt, am besten **abschnittsweise**, damit Tiere Deckung behalten.
    - Frage: Wann darf man eine Feldhecke auf den Stock setzen?
    - ✔ vom 1. Oktober bis Ende Februar · ✘ vom 1. April bis Ende Juni · ✘ nur in den heißen Sommerwochen
-2. Alte Meinung: **„Ahorn ist Ahorn.“** Prüfen: Das ist ein gefährlicher Irrtum. Der **Bergahorn** enthält ein Gift, das für **Pferde** tödlich sein kann. Beim Feldahorn fand man es **nicht**. An der Weide muss man beide **auseinanderhalten**.
-   - Frage: Warum ist die Meinung „Ahorn ist Ahorn“ gefährlich?
-   - ✔ Bergahorn kann Pferde vergiften, Feldahorn nicht · ✘ Alle Ahorne sind für Menschen gleich giftig · ✘ Der Feldahorn ist für Pferde der gefährlichste
+2. Meist wird er **etwa 20 Meter** hoch. Zum Kleinbleiben eignet er sich gut für **Hecken**: Junge Zweige vertragen den Schnitt.
+   - Frage: Wie hoch wird er meist?
+   - ✔ etwa 20 Meter · ✘ über 80 Meter · ✘ nur 10 Zentimeter
 3. Alte Regel: **„Eine Hecke am Feld schützt den Acker.“** Prüfen: Das stimmt. Hecken **bremsen den Wind**, halten den Boden fest und bieten **Nützlingen** Platz. Am besten **mehrreihig** mit vielen heimischen Arten, etwa Feldahorn, Hainbuche, Schlehe und Weißdorn.
    - Frage: Wie legt man eine gute neue Schutzhecke an?
    - ✔ mehrreihig mit vielen heimischen Arten · ✘ als eine Reihe aus fremden Ziersträuchern · ✘ als Zaun mit nur einer einzigen Baumart
 
-Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (wie in `salweide.md`); vorhandene Datei `bergahorn.md` (Hypoglycin A); LfL Bayern „Hecken und Biodiversität“ (2019) und „Hecken, Feldgehölze und Säume“ (2020).
+Quellen: Bundesnaturschutzgesetz § 39 Abs. 5 (wie in `salweide.md`); vorhandene Datei `bergahorn.md` (Hypoglycin A); LfL Bayern „Hecken und Biodiversität“ (2019) und „Hecken, Feldgehölze und Säume“ (2020); Wikipedia „Feldahorn“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Welkt beim Feldahorn plötzlich im Sommer ein **ganzer Kronenteil**, kann die **Verticillium-Welke** dahinterstecken. Dieser Pilz lebt im **Boden** und dringt über die **Wurzeln** ein. ⚠ Sicher bestimmt das nur ein Labor. An dieselbe Stelle pflanzt man dann besser **keinen anfälligen Baum** nach.

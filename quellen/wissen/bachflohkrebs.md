@@ -41,7 +41,7 @@ Quellen: Umweltinstitut Vorarlberg, „Blick ins Wasser: Der Bachflohkrebs“ 20
 Quellen: ANL Bayern „Gewässer entdecken“ (Wasserassel); Spektrum, Lexikon der Biologie „Flohkrebse“ (Höcker, gezackter Kiel).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Er ist ein **Zerkleinerer**: Er frisst ins Wasser gefallene Blätter, am liebsten von **Erle, Weide und Pappel**, wenn Pilze sie schon weich gemacht haben. So kommt das Laub in den Nahrungskreis zurück.
+1. Er ist ein **Zerkleinerer**: Er frisst ins Wasser gefallene Blätter, am liebsten von **Erle, Weide und Pappel**, wenn Pilze sie schon weich gemacht haben. So kommt das Laub in den Nahrungskreis zurück. Bleiben von Blättern nur **die Adern** übrig, waren wahrscheinlich Flohkrebse am Werk.
    - Frage: Welche Blätter frisst der Bachflohkrebs besonders gern?
    - ✔ angerottete Blätter von Erle, Weide und Pappel · ✘ frische Nadeln von Kiefer und Fichte · ✘ trockene, harte Eichenblätter vom Vorjahr
 2. Er ist wichtige **Nahrung** für Fische und für die **Wasseramsel**. Wo er fehlt, fehlt auch ihnen ein Stück Futter.
@@ -70,14 +70,14 @@ Quellen: Umweltinstitut Vorarlberg 2023 (Hitze, Niedrigwasser); Umweltbundesamt,
 1. „Krabbeltiere im Bach heißen schmutziges Wasser“ ist beim Bachflohkrebs **falsch**. Er braucht **viel Sauerstoff**.
    - Frage: Was bedeutet es eher, wenn viele Bachflohkrebse im Bach leben?
    - ✔ Das Wasser hat genug Sauerstoff. · ✘ Das Wasser ist voller Abwasser. · ✘ Der Bach trocknet bald aus.
-2. Ein Blick für Bachkenner: Liegen im Wasser **Blatt-Gerippe**, bei denen nur die Adern übrig sind, waren wahrscheinlich **Flohkrebse** am Werk.
-   - Frage: Worauf deuten Blatt-Gerippe im Bach hin?
-   - ✔ auf fressende Flohkrebse · ✘ auf ein starkes Gift im Wasser · ✘ auf einen Fischadler
+2. Wo es ihnen gut geht, leben **mehrere tausend** Bachflohkrebse auf **einem Quadratmeter**.
+   - Frage: Wie viele können auf einem Quadratmeter leben?
+   - ✔ mehrere tausend · ✘ höchstens zwei · ✘ keiner, sie leben immer einzeln
 3. Flohkrebse sind **keine reinen Laubfresser**. Sie jagen auch Insektenlarven, fressen Aas und sogar **Artgenossen**. Darum setzt man Wildfänge nicht einfach zu anderen Tieren ins Aquarium.
    - Frage: Was fressen Flohkrebse außer Laub noch?
    - ✔ auch kleine Tiere, Aas und Artgenossen · ✘ ausschließlich kleine Steine · ✘ nur Blütenpollen
 
-Quellen: Umweltinstitut Vorarlberg 2023 (Sauerstoff, skelettierte Blätter); Wikipedia „Gewöhnlicher Flohkrebs“; Spektrum, Lexikon der Biologie „Flohkrebse“ (Kannibalismus).
+Quellen: Umweltinstitut Vorarlberg 2023 (Sauerstoff, skelettierte Blätter); Wikipedia „Gewöhnlicher Flohkrebs“; Spektrum, Lexikon der Biologie „Flohkrebse“ (Kannibalismus); Wikipedia „Bachflohkrebs“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Bei der Gewässergüte zählt die **genaue Art**: Auf der Güteskala der Fachleute (Saprobiensystem) hat Gammarus fossarum den Wert **1,5**, Gammarus pulex **2,0**. Die erste verlangt saubereres Wasser.

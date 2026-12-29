@@ -2,7 +2,7 @@
 Kategorie: Bäume · Bild im Spiel: `b_grauerle`
 
 ## Stufe 1 · Neuling · Erkennen und Sicherheit
-1. Die Blätter der Grauerle sind **spitz**, eiförmig, **doppelt gesägt** und unten **grauweiß filzig**.
+1. Die Blätter der Grauerle sind **spitz**, eiförmig, **doppelt gesägt** und unten **grauweiß filzig**. Bei der **Schwarzerle** sind die Blätter dagegen vorn **stumpf** oder eingekerbt.
    - Frage: Wie sieht die Unterseite eines Grauerlenblattes aus?
    - ✔ grauweiß und filzig · ✘ glänzend schwarz · ✘ rot gestreift
 2. Die Rinde ist **glatt und hellgrau**. Daher kommt der Name.
@@ -28,9 +28,9 @@ Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); utop
 Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); naturadb.de „Alnus incana“.
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Die **Schwarzerle** hat vorn **stumpfe oder eingekerbte**, jung klebrige Blätter. Bei der Grauerle läuft das Blatt **spitz** zu.
-   - Frage: Ein Erlenblatt läuft spitz zu und ist unten grau. Welche Erle ist es?
-   - ✔ die Grauerle · ✘ die Schwarzerle · ✘ keine Erle, sondern eine Eibe
+1. Grauerlen haben **kleinere, kurzgestielte** Zäpfchen als Schwarzerlen, und ihre Knospen **kleben nicht**.
+   - Frage: Wie sind ihre Zäpfchen im Vergleich?
+   - ✔ kleiner und kürzer gestielt · ✘ viel größer und lang gestielt · ✘ sie hat keine Zäpfchen, nur Nüsse
 2. Die **Grünerle** ist kein Baum, sondern ein **Strauch** von meist 0,5 bis 2 Metern hoch oben im Gebirge.
    - Frage: Wie wächst die Grünerle?
    - ✔ als niedriger Strauch im Gebirge · ✘ als 40 Meter hoher Baum in der Ebene · ✘ als Kletterpflanze an Fichten
@@ -38,10 +38,10 @@ Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); natu
    - Frage: Was verträgt die Grauerle schlecht?
    - ✔ dauerhaft stehendes Wasser · ✘ ein kurzes Hochwasser · ✘ kalte Winter
 
-Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); waldwissen.net „Überlebenskünstlerin Alpenerle“; Bayerisches Amt für Waldgenetik, Herkunftsempfehlung „Grauerle“.
+Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); waldwissen.net „Überlebenskünstlerin Alpenerle“; Bayerisches Amt für Waldgenetik, Herkunftsempfehlung „Grauerle“; Wikipedia „Grau-Erle“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Kräftige, flache Wurzeln und viele **Wurzelausläufer** halten sie im **beweglichen Kies** fest. Sie breitet sich so zu ganzen Beständen aus.
+1. Kräftige, flache Wurzeln und viele **Wurzelausläufer** halten sie im **beweglichen Kies** fest. Sie breitet sich so zu ganzen Beständen aus. Deshalb befestigt man damit **rutschende Hänge**, Wildbäche und Kiesgruben.
    - Frage: Wie erobert die Grauerle Kiesbänke?
    - ✔ mit Wurzelausläufern · ✘ mit Ranken in den Baumkronen · ✘ mit Knollen, die im Wind rollen
 2. Schäden durch **Eisschollen** oder Geröll übersteht sie oft: Sie **schlägt aus dem Stumpf** neu aus.
@@ -54,9 +54,9 @@ Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); wald
 Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); waldwissen.net „Das Haselhuhn: Lebensraum und waldbauliche Förderung“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Wegen ihres dichten Wurzelwerks pflanzt man sie, um **rutschende Hänge, Wildbäche und Kiesgruben** zu befestigen.
-   - Frage: Wofür pflanzt man Grauerlen gezielt?
-   - ✔ um Hänge und Schotter zu befestigen · ✘ um nasse Moore damit dauerhaft trockenzulegen · ✘ um Salz aus dem Meer zu ziehen
+1. Ihr Holz ähnelt dem der Schwarzerle: etwas **heller** und glänzender, sonst kaum anders.
+   - Frage: Wie ist Grauerlenholz im Vergleich?
+   - ✔ heller und glänzender · ✘ schwarz wie Kohle · ✘ steinhart und unbrennbar
 2. Im **kleinen Garten** wird sie lästig: Die Ausläufer kommen auch im Rasen hoch. Sie passt besser an **große Ufer und Böschungen**.
    - Frage: Warum ist die Grauerle für kleine Gärten schlecht geeignet?
    - ✔ Sie breitet sich mit Ausläufern aus. · ✘ Sie braucht jeden Tag Salz. · ✘ Sie wird 80 Meter hoch.
@@ -64,7 +64,7 @@ Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); wald
    - Frage: Wann pflanzt man eine Grauerle am besten?
    - ✔ im Herbst, mit Gießen im ersten Jahr · ✘ mitten im Hochsommer ohne Wasser · ✘ bei gefrorenem Boden
 
-Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); utopia.de „Grau-Erle“; naturadb.de „Alnus incana“.
+Quellen: Bayerisches Landesamt für Umwelt, „Grau-Erle“ (Auenprogramm); utopia.de „Grau-Erle“; naturadb.de „Alnus incana“; Wikipedia „Grau-Erle“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Auf Almen war **Erlenlaub** geschätztes Zusatzfutter. Sein Futterwert galt als gut: **nach der Esche und vor der Birke**.

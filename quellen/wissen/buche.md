@@ -8,7 +8,7 @@ Kategorie: Bäume · Bild im Spiel: `b_buche`
 2. Die Blätter sind eiförmig, haben einen **leicht gewellten Rand** und im Frühling feine Härchen am Rand.
    - Frage: Woran erkennt man ein Buchenblatt?
    - ✔ eiförmig mit leicht gewelltem Rand · ✘ gelappt wie eine Hand · ✘ lang und schmal wie eine Nadel
-3. Die Früchte heißen **Bucheckern**. Roh sollte man nur **wenige** essen, sonst gibt es Bauchweh. Geröstet sind sie gut bekömmlich.
+3. Die Früchte heißen **Bucheckern**. Roh sollte man nur **wenige** essen, sonst gibt es Bauchweh. Geröstet sind sie gut bekömmlich. Für **Pferde** sind rohe Bucheckern besonders gefährlich.
    - Frage: Was gilt für rohe Bucheckern?
    - ✔ nur wenige essen, geröstet sind sie bekömmlich · ✘ man kann beliebig viele roh essen · ✘ sie sind tödlich giftig
 
@@ -54,9 +54,9 @@ Quellen: NABU „Bucheckern“; ZDF „Bucheckern, Eicheln, Kastanien sammeln“
 Quellen: LWF Wissen 86 „Die Rotbuche“ (Mastjahre, erste Blüte, Keimblätter); waldwissen.net „Baumartenporträt Rotbuche“ (Rindenbrand).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Rohe Bucheckern enthalten **Oxalsäure** und weitere Reizstoffe. Für **Pferde** sind sie besonders gefährlich. Auch der **Presskuchen** vom Ölpressen bleibt giftig und kommt **nie in den Pferdetrog**.
-   - Frage: Was darfst du mit dem Presskuchen aus Bucheckern nicht tun?
-   - ✔ ihn an Pferde verfüttern · ✘ ihn getrennt vom Öl aufbewahren · ✘ ihn aus der Presse herausnehmen
+1. Eine Rotbuche wird oft **bis 300 Jahre** alt, einzelne noch viel älter. Eine alte Buche im Wald ist darum nichts, was man leicht ersetzt.
+   - Frage: Wie alt wird eine Buche oft?
+   - ✔ bis etwa 300 Jahre · ✘ nur zwanzig Jahre · ✘ zehntausend Jahre
 2. Bei Buchen über etwa **100 bis 120 Jahren** bildet sich häufiger ein **Rotkern**, ein rotbraun gefärbtes Inneres. Für Möbel und Furnier bringt solches Holz deutlich **weniger Geld**.
    - Frage: Was bedeutet ein großer Rotkern für den Verkauf eines Buchenstamms?
    - ✔ Er senkt den Wert deutlich. · ✘ Er verdoppelt den Wert. · ✘ Er spielt gar keine Rolle.
@@ -64,7 +64,7 @@ Quellen: LWF Wissen 86 „Die Rotbuche“ (Mastjahre, erste Blüte, Keimblätter
    - Frage: Welche Verwendung passt zu Buchenholz?
    - ✔ Werkzeugstiele, Möbel und Räucherholz · ✘ Pfähle, die dauerhaft im Wasser stehen · ✘ biegsame Bögen für den Bogenbau
 
-Quellen: openagrar.de, Fachbeitrag zu Bucheckern als Futter (Oxalsäure, Saponine, Pferde besonders empfindlich, Gifte im Presskuchen); waldwissen.net „Buchen-Rotkern“; LWF Wissen 86 „Holz der Rotbuche“.
+Quellen: openagrar.de, Fachbeitrag zu Bucheckern als Futter (Oxalsäure, Saponine, Pferde besonders empfindlich, Gifte im Presskuchen); waldwissen.net „Buchen-Rotkern“; LWF Wissen 86 „Holz der Rotbuche“; Wikipedia „Rotbuche“.
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. Brennholz muss gut trocknen: Buche spaltet man, stapelt sie **luftig und vor Regen geschützt** und lässt sie **ein bis zwei Jahre** liegen. Ziel sind **höchstens 20 % Wassergehalt**. Feuchtes Holz qualmt und verrußt den Ofen.

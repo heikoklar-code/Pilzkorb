@@ -28,7 +28,7 @@ Quellen: BfR „Risiko Pilze: Einschätzung und Hinweise“ (3. Auflage, Birkenp
 Quellen: BfR „Risiko Pilze“ (Juni bis Oktober unter Birken in Wäldern, auf Heiden, in Sümpfen); Wikipedia „Gemeiner Birkenpilz“ (Mykorrhizapartner der Birken); quellen/wissen/fliegenpilz.md (Fliegenpilz unter Birken, dort geprüft).
 
 ## Stufe 3 · Geselle · Sicher unterscheiden
-1. Der bittere **Gallenröhrling** hat am Stiel ein **dunkles Netz**, keine Schuppen. Seine Röhren werden **rosa**. Ein einziger macht ein ganzes Pilzgericht ungenießbar bitter.
+1. Der bittere **Gallenröhrling** hat am Stiel ein **dunkles Netz**, keine Schuppen. Seine Röhren werden **rosa**. Ein einziger macht ein ganzes Pilzgericht ungenießbar bitter. Nicht alle Röhrlinge sind essbar: Der **Satansröhrling** ist giftig.
    - Frage: Woran erkennst du den Gallenröhrling am Stiel?
    - ✔ an einem dunklen Netz statt Schuppen · ✘ an schwarzen Schuppen wie beim Birkenpilz · ✘ an einem weißen Ring
 2. Es gibt mehrere Birkenpilz-Arten und die orangen **Rotkappen**. Manche verfärben sich an der **Stielbasis blau**. Die Raufußröhrlinge mit Schuppenstiel gelten als **essbar**, trotzdem bestimmt man jeden Fund genau.
@@ -41,9 +41,9 @@ Quellen: BfR „Risiko Pilze“ (Juni bis Oktober unter Birken in Wäldern, auf 
 Quellen: quellen/wissen/steinpilz.md und gallenroehrling.md (Netz, rosa Röhren, bitter, dort geprüft); Wikipedia „Gemeiner Birkenpilz“ (alle Arten der Gattung essbar, andere Birkenpilze mit blau verfärbender Stielbasis); BfR „Risiko Pilze“ (Röhren).
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Birkenpilz und Birke sind **Partner**: Das Pilzgeflecht bringt dem Baum Wasser und Mineralstoffe, die Birke gibt ihm **Zucker**. Ohne Birke gibt es keinen Birkenpilz.
-   - Frage: Warum wächst der Birkenpilz nur bei Birken?
-   - ✔ weil er mit der Birke Mineralstoffe gegen Zucker tauscht · ✘ weil er sich nur von gefallener Birkenrinde ernährt · ✘ weil seine Sporen nur im Schatten weißer Stämme keimen
+1. Birken werden **nicht alt**: Pilze wie der **Birkenporling** bringen viele zum Absterben. Ein guter Birkenpilz-Platz ist darum nicht für immer. Schau auch bei **jüngeren Birken** in der Nähe nach, die viel Licht bekommen.
+   - Frage: Dein Birkenpilz-Platz hat plötzlich kranke Birken. Was tust du?
+   - ✔ auch bei jüngeren, lichten Birken in der Nähe suchen · ✘ weiter nur an den toten Stämmen auf neue Birkenpilze warten · ✘ den Birkenporling als Birkenpilz mitnehmen
 2. Unter dem Namen Birkenpilz laufen **mehrere nah verwandte Arten**, zum Beispiel der **Moor-Birkenpilz** und der **Grobschuppige Birkenpilz**. Auch die **Birken-Rotkappe** lebt nur mit Birken.
    - Frage: Was verbirgt sich hinter dem Namen „Birkenpilz“?
    - ✔ mehrere nah verwandte Arten, die an Birken leben · ✘ eine einzige Art, die überall gleich aussieht · ✘ junge Steinpilze, die nur zufällig unter Birken stehen
@@ -51,7 +51,7 @@ Quellen: quellen/wissen/steinpilz.md und gallenroehrling.md (Netz, rosa Röhren,
    - Frage: Wovon hängt die Cäsium-Belastung eines Pilzes vor allem ab?
    - ✔ von der Art, der Bodenschicht ihres Geflechts und dem Fundort · ✘ von der Farbe seines Hutes und der Länge seines Stiels · ✘ nur davon, ob es beim Sammeln gerade geregnet hat
 
-Quellen: Wikipedia „Gemeiner Birkenpilz“, „Mykorrhiza“; Bayerische Landesanstalt für Landwirtschaft (LfL) „Pilze an Birke“; Bundesamt für Strahlenschutz, Pilzbericht 2024.
+Quellen: Wikipedia „Gemeiner Birkenpilz“, „Mykorrhiza“; Bayerische Landesanstalt für Landwirtschaft (LfL) „Pilze an Birke“; Bundesamt für Strahlenschutz, Pilzbericht 2024; Bayerische Landesanstalt für Landwirtschaft, „Pilze an Birke“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
 1. Jung ist sein Fleisch **fest**, älter wird es **weich, schwammig und wasserreich**. Nimm feste Pilze. Bei etwas älteren löst du die **weiche Röhrenschicht** vom Hut ab, das geht leicht.
@@ -67,17 +67,17 @@ Quellen: Wikipedia „Gemeiner Birkenpilz“, „Mykorrhiza“; Bayerische Lande
 Quellen: BfR „Risiko Pilze“ (mindestens 15 Minuten, Röhren vom Hut leicht lösbar); Wikipedia „Gemeiner Birkenpilz“ (jung fest, dann schwammig, beim Kochen schwarz).
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. Eine alte Regel sagt: **„Pilze, die sich verfärben, sind giftig.“** Das stimmt **nicht**. Der Birkenpilz wird beim Kochen schwarz und ist essbar. Der tödliche Knollenblätterpilz verfärbt sich gar nicht.
-   - Frage: Stimmt es, dass Pilze, die sich verfärben, giftig sind?
-   - ✔ Nein, die Farbe sagt nichts über Gift. · ✘ Ja, jede Verfärbung zeigt an, dass Gift darin ist. · ✘ Ja, aber nur beim Kochen.
-2. Ebenso falsch ist: **„Alle Röhrlinge sind essbar.“** Der Satansröhrling ist giftig, der Gallenröhrling ungenießbar bitter. Auch bei Röhrlingen bestimmt man **jede Art einzeln**.
-   - Frage: Sind alle Röhrlinge essbar?
-   - ✔ Nein, es gibt giftige und sehr bittere Röhrlinge. · ✘ Ja, Röhrlinge sind immer essbar. · ✘ Ja, wenn sie unter Birken wachsen.
-3. Manche Sammler sagen: **„Wo Fliegenpilze unter Birken stehen, sind Birkenpilze nicht weit.“** Das kann passen, denn beide leben mit der Birke. Mitgenommen wird aber nur der **Röhrling mit Schuppenstiel**.
-   - Frage: Was nimmst du mit, wenn unter einer Birke Fliegenpilze und Birkenpilze stehen?
-   - ✔ nur den Röhrling mit dem geschuppten Stiel · ✘ beide, sie sind Partner · ✘ nur den Fliegenpilz
+1. Trocknen geht auch **wie früher ohne Gerät**: Pilze putzen, in Scheiben schneiden, **auf einen Faden ziehen** und an einen luftigen Ort hängen, bis sie brechen. Trocken in ein dichtes Glas.
+   - Frage: Wie trocknest du Birkenpilze ohne Gerät?
+   - ✔ in Scheiben auf einem Faden an luftigem Ort · ✘ ganz und nass in einer geschlossenen Plastikdose im Keller · ✘ in einem Glas Wasser auf der Fensterbank
+2. **Fraßspuren beweisen nichts.** Auch Schnecken, Maden und Wild fressen an Pilzen, die für Menschen gefährlich sind. Ebenso wenig verlässlich sind **Geruch und Geschmack**: Manche Giftpilze riechen und schmecken angenehm.
+   - Frage: Ein Pilz riecht gut und ist angeknabbert. Was sagt das?
+   - ✔ nichts darüber, ob er für Menschen essbar ist · ✘ dass Tiere ihn geprüft haben und er deshalb sicher ist · ✘ dass er giftig ist, weil Tiere nur Giftiges fressen
+3. Bei **älteren** Birkenpilzen wird der Stiel oft **zäh oder holzig**. Dann kommt er weg, und nur der Hut wandert in die Pfanne.
+   - Frage: Was tust du, wenn der Stiel eines älteren Birkenpilzes holzig ist?
+   - ✔ den Stiel entfernen und den festen Hut verwenden · ✘ ihn besonders lange als Hauptstück mitschmoren lassen · ✘ den ganzen Pilz roh in den Salat schneiden
 
-Quellen: Wikipedia „Gemeiner Birkenpilz“ (beim Kochen schwarz, essbar); quellen/wissen/knollenblaetterpilz.md, satansroehrling.md und gallenroehrling.md (dort geprüft); quellen/wissen/fliegenpilz.md (Partner der Birke); BfR „Risiko Pilze“.
+Quellen: Wikipedia „Gemeiner Birkenpilz“ (beim Kochen schwarz, essbar); quellen/wissen/knollenblaetterpilz.md, satansroehrling.md und gallenroehrling.md (dort geprüft); quellen/wissen/fliegenpilz.md (Partner der Birke); BfR „Risiko Pilze“; utopia.de „Birkenpilze richtig erkennen und zubereiten“; gesundheit.gv.at „Pilzvergiftung vorbeugen“; gartenjournal.net „Gemeiner Birkenpilz“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Birkenpilz-Arten sind **schwer zu trennen**. Fachleute brauchen dafür oft das **Mikroskop**: Sie messen die Sporen und schauen sich die Zellen auf den Stielschuppen an.

@@ -31,14 +31,14 @@ Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“ (Areal Alpen; natürl
 1. Oft wird die **Japanische Lärche** gepflanzt. Ihre **Zapfenschuppen** sind am Rand **nach außen umgebogen**, so dass der Zapfen wie eine kleine **Rosette** aussieht. Junge Triebe sind **rotbraun**, oft bläulich bereift, die Nadeln **bläulich grün**. Bei der Europäischen Lärche sind die Triebe **gelbbraun** und die Zapfenschuppen gerade.
    - Frage: Woran erkennst du die Zapfen der Japanischen Lärche?
    - ✔ Die Schuppen sind nach außen umgebogen wie eine Rosette. · ✘ Sie hängen lang nach unten. · ✘ Sie zerfallen am Baum.
-2. **Fichte und Tanne** tragen ihre Nadeln **einzeln** und behalten sie im Winter. Nur die Lärche hat **weiche Nadelbüschel** und wird im Herbst gelb.
-   - Frage: Welcher Nadelbaum hat weiche Nadeln in Büscheln und wird im Herbst gelb?
-   - ✔ die Lärche · ✘ die Fichte · ✘ die Weißtanne
+2. Verletzte Wurzeln der Lärche **verharzen schnell**. Darum fault ihre Wurzel selten.
+   - Frage: Was passiert bei Wurzelverletzungen?
+   - ✔ sie verharzen schnell · ✘ sie fallen ab und wachsen neu als Blätter · ✘ der ganze Baum wird weiß
 3. Bei der **Waldkiefer** stehen immer **zwei lange Nadeln** zusammen in einer Scheide. Die Lärche hat dagegen **viele kurze, weiche** Nadeln in einem Büschel.
    - Frage: Wie viele Nadeln stehen bei der Waldkiefer zusammen?
    - ✔ zwei · ✘ zwanzig bis vierzig · ✘ eine
    
-Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“, Tabelle 2 (Unterschiede Europäische und Japanische Lärche: Triebe gelbbraun bzw. rotbraun mit bläulichem Wachsbelag, Nadeln hellgrün bzw. bläulich grün, Zapfenschuppen nicht bzw. nach außen umgebogen); Wikipedia „Japanische Lärche“, „Waldkiefer“; vorhandene Dateien `fichte.md`, `weisstanne.md`, `kiefer.md`.
+Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“, Tabelle 2 (Unterschiede Europäische und Japanische Lärche: Triebe gelbbraun bzw. rotbraun mit bläulichem Wachsbelag, Nadeln hellgrün bzw. bläulich grün, Zapfenschuppen nicht bzw. nach außen umgebogen); Wikipedia „Japanische Lärche“, „Waldkiefer“; vorhandene Dateien `fichte.md`, `weisstanne.md`, `kiefer.md`; Wikipedia „Europäische Lärche“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Unter Lärchen wächst der **Goldröhrling**. Er lebt in einer **Lebensgemeinschaft** mit ihren Wurzeln und kommt **fast nur bei Lärchen** vor. Er ist essbar, die **schleimige Huthaut** zieht man ab.
@@ -54,7 +54,7 @@ Quellen: LWF Wissen 69, Aas „Die Europäische Lärche“, Tabelle 2 (Unterschi
 Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling streng an die Lärche gebunden) und Aas „Die Europäische Lärche“ (Herzwurzeln, schneller Astersatz); Bayerische Akademie für Naturschutz (ANL) „Ökosysteme entdecken: Pilze“ (essbar, Huthaut entfernen); waldwissen.net „Der Graue Lärchenwickler“ (Zyklus im Schnitt 8,5 Jahre, 1700 bis 2000 m, Neuaustrieb ab Ende Juli, Absterben meist unter 1 %).
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Lärche ist das **schwerste und härteste** heimische Nadelholz. Ihr **rötliches Kernholz** hält Wind und Wetter besser aus als jedes andere heimische Nadelholz. Man kann es **ohne chemisches Holzschutzmittel** für Fassaden, Zäune, Terrassen und sogar **Kinderspielgeräte** nutzen.
+1. Lärche ist das **schwerste und härteste** heimische Nadelholz. Ihr **rötliches Kernholz** hält Wind und Wetter besser aus als jedes andere heimische Nadelholz. Man kann es **ohne chemisches Holzschutzmittel** für Fassaden, Zäune, Terrassen und sogar **Kinderspielgeräte** nutzen. Seit alters deckt man damit Dächer und Wände mit **Schindeln**.
    - Frage: Warum baut man Kinderspielgeräte gern aus Lärchenholz?
    - ✔ Das Kernholz hält draußen lange, auch ohne Holzschutzmittel. · ✘ Es ist das leichteste Holz. · ✘ Es riecht nach Zucker.
 2. Der helle **Splint**, die äußere Holzschicht, ist dagegen **nicht dauerhaft**. Pilze und Insekten befallen ihn schnell. Wer Lärchenholz für draußen kauft, achtet darauf, dass es **Kernholz** ist.
@@ -67,17 +67,17 @@ Quellen: LWF Wissen 69 „Pilze und Insekten an der Lärche“ (Goldröhrling st
 Quellen: waldwissen.net „Nutzung der Lärche“ (schwerstes und härtestes heimisches Nadelholz; Kernholz ohne chemischen Holzschutz; Splint anfällig); LWF Wissen 69 „Das Holz der Lärche“; proHolz Austria „Holz im Garten“; Funkenflug: Ratgeber-Angaben (t-online „Fichte: Brennholz zum Anheizen“), ⚠ nicht in einer Fachquelle eigens für Lärche gefunden.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. In den Bergen deckt man Dächer und Wände seit alters mit **Schindeln**. **Lärche** gehört dafür zu den beliebtesten Hölzern, weil ihr Kernholz Regen und Schnee lange aushält.
-   - Frage: Warum nimmt man Lärche gern für Dachschindeln?
-   - ✔ Ihr Kernholz hält Regen und Schnee lange aus. · ✘ Sie brennt besonders schlecht. · ✘ Sie wiegt fast nichts.
-2. Alte Regel: **„Lärche braucht keinen Anstrich.“** Prüfen: Für das **Kernholz** stimmt das, es hält auch unbehandelt lange. Es wird mit der Zeit aber **silbergrau**. Das ist **kein Fäulnis-Zeichen**, sondern normal bei jedem Holz draußen.
-   - Frage: Was bedeutet es, wenn unbehandeltes Lärchenholz draußen silbergrau wird?
-   - ✔ Das ist normal und kein Zeichen von Fäulnis. · ✘ Das Holz ist bereits verfault und muss rasch weg. · ✘ Das Holz wurde vergiftet.
+1. Eine Lärche kann **bis etwa 600 Jahre** alt werden, ein in der Schweiz gefällter Baum hatte 686 Ringe.
+   - Frage: Wie alt kann eine Lärche werden?
+   - ✔ etwa 600 Jahre · ✘ höchstens zehn · ✘ über 100 000
+2. Die höchsten Lärchen werden **über 50 Meter** hoch.
+   - Frage: Wie hoch können Lärchen werden?
+   - ✔ über 50 Meter · ✘ nicht höher als ein Zaun · ✘ über 1000 Meter
 3. Früher **bohrte man Lärchen an**, um ihr Harz zu gewinnen, zum Beispiel für **Lacke und Kleber**. Heute gilt: Lebende Bäume nicht anbohren oder anritzen und Harz nicht tief abkratzen. Das Harz **verschließt die Wunden** des Baumes und schützt ihn vor Pilzen und Bakterien. Wofür man Lärchenharz früher als Heilmittel nutzte, erfährst du in der Heilkunde.
    - Frage: Warum kratzt man Harz nicht tief von einer lebenden Lärche ab?
    - ✔ Das Harz verschließt die Wunde und schützt den Baum vor Pilzen. · ✘ Weil das Harz an der Luft giftig wird. · ✘ Weil der Baum sonst im Winter grün bleibt.
 
-Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln); proHolz Austria „Holz im Garten“ (Vergrauen); Wikipedia „Europäische Lärche“ (Harz durch Anbohren, Lacke und Klebmittel); Utopia „Baumharz“ (Harz verschließt Wunden, nicht tief abkratzen).
+Quellen: waldwissen.net „Nutzung der Lärche“ (Dachschindeln); proHolz Austria „Holz im Garten“ (Vergrauen); Wikipedia „Europäische Lärche“ (Harz durch Anbohren, Lacke und Klebmittel); Utopia „Baumharz“ (Harz verschließt Wunden, nicht tief abkratzen); Wikipedia „Europäische Lärche“ (Blitzingen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. **Lärchenkrebs** erkennst du an Stellen am Zweig oder Stamm, deren **Rindenwülste jedes Jahr wachsen**, so dass sie wie eine **Zielscheibe** aussehen. Darauf sitzen kleine **gelbe Becherchen**, wenige Millimeter groß. Das ist ein Pilz.

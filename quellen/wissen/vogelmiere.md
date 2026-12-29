@@ -8,7 +8,7 @@ Kategorie: Kräuter · Bild im Spiel: `vogelmiere`
 2. Die Blätter sind **frischgrün, eiförmig und zugespitzt** und stehen **zu zweit gegenüber**. Die kleinen **weißen Blüten** haben **fünf tief gespaltene** Blütenblätter. Darum sieht es aus, als wären es zehn.
    - Frage: Wie sehen die Blüten der Vogelmiere aus?
    - ✔ klein und weiß, mit fünf tief gespaltenen Blütenblättern · ✘ groß und orangerot · ✘ blau wie Vergissmeinnicht
-3. Ein ähnliches Kraut am selben Platz ist der giftige **Acker-Gauchheil**. Darum prüft man **jeden Trieb** auf die Haarlinie, bevor er in den Korb kommt.
+3. Ein ähnliches Kraut am selben Platz ist der giftige **Acker-Gauchheil**. Darum prüft man **jeden Trieb** auf die Haarlinie, bevor er in den Korb kommt. Ohne Blüte entscheidet die **Haarlinie**: Beim Gauchheil fehlt sie.
    - Frage: Was prüfst du an jedem Trieb, bevor du Vogelmiere sammelst?
    - ✔ ob die einzelne Haarlinie am Stängel da ist · ✘ ob er beim Zerreiben deutlich nach Knoblauch riecht · ✘ ob Ameisen daran laufen
 
@@ -34,11 +34,11 @@ Quellen: LfL Bayern, Kotzi „Vogelmiere“ (Gärten, Äcker, Weg- und Uferränd
 2. Blüht er, ist es leicht: Der Acker-Gauchheil hat **zinnoberrote**, selten blaue Blüten. Die Vogelmiere blüht **weiß**. Der Gauchheil ist **schwach giftig** und kann Durchfall, Übelkeit und Erbrechen machen.
    - Frage: Welche Blütenfarbe hat der Acker-Gauchheil meist?
    - ✔ zinnoberrot · ✘ reinweiß wie die Vogelmiere · ✘ leuchtend gelb
-3. Im Beet wachsen beide oft **durcheinander**. Darum rupft man **keine ganzen Büschel**, sondern schneidet Triebe einzeln ab und prüft sie. Ohne Blüte entscheidet die **Haarlinie**.
-   - Frage: Wie erntest du Vogelmiere sicher, wenn auch Gauchheil im Beet wächst?
-   - ✔ Triebe einzeln abschneiden und auf die Haarlinie prüfen · ✘ ganze Büschel ausreißen · ✘ nur nach der Farbe der Erde gehen
+3. Auch das **Hornkraut** wächst als weißblühendes Polster. Es ist aber **rundum behaart**, und seine Blütenblätter sind **höchstens bis zur Mitte** gespalten.
+   - Frage: Woran erkennst du das Hornkraut?
+   - ✔ es ist rundum behaart, nicht nur in einer Linie · ✘ es ist völlig kahl und hat rote Blüten · ✘ es hat stachelige, derbe Blätter wie eine Distel
 
-Quellen: Wikipedia „Acker-Gauchheil“ (scharf vierkantiger Stängel, Blätter gegenständig, sitzend, ganzrandig, meist zinnoberrot, selten blau, schwach giftig, Durchfall, Übelkeit, Erbrechen); t-online „Acker-Gauchheil: So bestimmen Sie die Giftpflanze richtig“ (fehlende Haarlinie, vierkantiger Stängel); LfL Bayern, Kotzi „Vogelmiere“.
+Quellen: Wikipedia „Acker-Gauchheil“ (scharf vierkantiger Stängel, Blätter gegenständig, sitzend, ganzrandig, meist zinnoberrot, selten blau, schwach giftig, Durchfall, Übelkeit, Erbrechen); t-online „Acker-Gauchheil: So bestimmen Sie die Giftpflanze richtig“ (fehlende Haarlinie, vierkantiger Stängel); LfL Bayern, Kotzi „Vogelmiere“; BayCEER Steckbrief Cerastium fontanum.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
 1. Der grüne Teppich der Vogelmiere **schützt den Boden** vor Austrocknung, Kälte und Abschwemmen. Zwischen größeren Pflanzen darf sie darum ruhig etwas stehen bleiben.
@@ -73,11 +73,11 @@ Quellen: LfL Bayern, Kotzi „Vogelmiere“ (Küche, Geschmack, Geflügelfutter)
 2. Die Blüten reagieren auf das **Wetter**: Bei Trockenheit öffnen sie sich am Vormittag, bei **feuchtem Wetter bleiben sie zu**. Wer Blüten sehen will, sucht an einem trockenen Tag.
    - Frage: Was machen die Blüten der Vogelmiere bei feuchtem Wetter?
    - ✔ Sie bleiben zusammengezogen. · ✘ Sie färben sich rot. · ✘ Sie fallen alle ab.
-3. Viele halten die Vogelmiere nur für **Unkraut**. Dabei ist sie ein **Wildgemüse**, das man in milden Wintern frisch ernten kann. Wofür man sie früher als Heilkraut nutzte, erfährst du in der Heilkunde.
-   - Frage: Wann liefert die Vogelmiere frisches Grün, wenn es mild ist?
-   - ✔ sogar im Winter · ✘ nur an wenigen Tagen im Juni · ✘ nur bei großer Sommerhitze
+3. Ihr Name kommt wohl daher, dass **Vögel** Kraut und Samen gern fressen. Auch **Ziervögeln und Nagetieren** kann man sie als **Frischfutter** geben, ungespritzt und in kleiner Menge.
+   - Frage: Wem kannst du Vogelmiere als Frischfutter geben?
+   - ✔ Ziervögeln und Nagetieren · ✘ nur Fischen im Gartenteich · ✘ keinem Tier, sie ist hochgiftig
 
-Quellen: Wikipedia „Vogelmiere“ (Zugtest, Namen, Öffnen und Schließen der Blüten, Winterwuchs); LfL Bayern, Kotzi „Vogelmiere“.
+Quellen: Wikipedia „Vogelmiere“ (Zugtest, Namen, Öffnen und Schließen der Blüten, Winterwuchs); LfL Bayern, Kotzi „Vogelmiere“; Wikipedia „Vogelmiere“ (Vogelfutter).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die **Haarlinie** ist mehr als ein Erkennungszeichen: Sie **leitet Tautropfen** am Stängel zum nächsten Blattpaar. Dort kann die Pflanze Wasser aufnehmen, der Rest läuft weiter nach unten.

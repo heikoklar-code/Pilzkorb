@@ -34,7 +34,7 @@ Quellen: Wikipedia „Krause Glucke“ (Stammgrund und Stümpfe von Nadelbäumen
 2. Das ist wichtig, denn unter den Korallen gibt es **giftige Arten**, zum Beispiel die **Bauchweh-Koralle**. Viele Korallen kann man nur mit dem Mikroskop sicher bestimmen. Darum: **Korallen nicht sammeln.**
    - Frage: Was gilt für Anfänger bei Korallenpilzen?
    - ✔ nicht sammeln, manche machen Bauchweh · ✘ alle Korallen sind essbar · ✘ sie werden durch Kochen immer harmlos
-3. Die **Breitblättrige Glucke** hat breitere, flachere Lappen und wächst an **Laubbäumen**. Sie ist seltener und ebenfalls essbar. Am Kiefernfuß findet man die Krause Glucke.
+3. Die **Breitblättrige Glucke** hat breitere, flachere Lappen und wächst an **Laubbäumen**. Sie ist seltener und ebenfalls essbar. Am Kiefernfuß findet man die Krause Glucke. Sie hat oft **Farbzonen** wie Streifen, ihr fehlen unter dem Mikroskop die kleinen Brücken zwischen den Pilzzellen (**Schnallen**), und sie soll **geschont** werden.
    - Frage: Woran erkennt man die Breitblättrige Glucke?
    - ✔ breitere Lappen und Wuchs an Laubbäumen · ✘ rote Punkte und ein Ring · ✘ Röhren unter einem Hut
 
@@ -70,9 +70,9 @@ Quellen: Wikipedia „Krause Glucke“ (Scheiben 2 bis 3 cm wässern oder kurz i
 1. Alte Sammler nehmen nur **junge, feste und helle** Glucken. Das stimmt: Ältere können **bitter** schmecken, weiche oder schimmelige bleiben stehen, und nach dem **ersten Frost** wird nicht mehr gesammelt.
    - Frage: Welche Krausen Glucken nimmst du mit?
    - ✔ junge, feste und helle · ✘ alte, weiche und dunkle · ✘ nur durchgefrorene
-2. Ein alter Rat lautet: **Abschneiden und den Grund stehen lassen**, dann kommt sie wieder. Richtig daran: Sie erscheint oft **jahrelang an derselben Stelle**. ⚠ Dass sie im selben Herbst nachwächst, ist nicht belegt.
-   - Frage: Was ist am Rat „abschneiden und den Grund stehen lassen“ belegt?
-   - ✔ Sie erscheint oft jahrelang an derselben Stelle. · ✘ Sie wächst sicher nach einer Woche wieder nach. · ✘ Der stehen gelassene Grund heilt die kranke Kiefer.
+2. **Förster** sehen die Glucke mit anderen Augen als Pilzsammler: In Teilen Deutschlands gilt sie auch als **Baumschädling**, weil sie Kiefern von unten her morsch macht.
+   - Frage: Warum freut sich nicht jeder Förster über eine Glucke?
+   - ✔ Sie macht das Holz der Kiefer morsch. · ✘ Sie frisst die jungen Triebe in den Baumkronen ab. · ✘ Sie vertreibt mit ihrem Geruch alle Waldarbeiter.
 3. Die Glucke wird oft als **Heilpilz** angepriesen. Geprüft: Sie enthält viel **Beta-Glucan** (ein Ballaststoff), doch die Wirkungen stammen fast nur aus **Versuchen an Tieren und Zellen**. Beim Menschen ist das nicht belegt.
    - Frage: Wie gut ist belegt, dass die Krause Glucke als Heilpilz wirkt?
    - ✔ kaum: fast nur Versuche an Tieren und Zellen · ✘ sehr gut: viele große Studien an Menschen · ✘ gar nicht geprüft: niemand hat sie je untersucht
@@ -83,13 +83,13 @@ Quellen: heidelberg24 „Deutschlands verrücktester Speisepilz hat Saison“ (j
 1. Fachleute prüfen auch das **Sporenpulver**, den feinen Staub aus den Vermehrungszellen: Bei der Krausen Glucke ist es **blass gelblich** (cremefarben). Die einzelnen Sporen sind glatt, oval und nur etwa **5 tausendstel Millimeter** lang.
    - Frage: Welche Farbe hat das Sporenpulver der Krausen Glucke?
    - ✔ blass gelblich bis cremefarben · ✘ schokoladenbraun bis schwarz · ✘ rosarot bis fleischfarben
-2. Die seltene **Breitblättrige Glucke** hat aufrechtere, breite Lappen, oft mit **Farbzonen** wie Streifen. Unter dem Mikroskop fehlen ihr die kleinen Brücken zwischen den Pilzzellen (**Schnallen**), die die Krause Glucke hat. Sie soll **geschont** werden.
-   - Frage: Was tust du mit einer Glucke mit breiten, gestreiften Lappen?
-   - ✔ stehen lassen, sie ist selten und schonenswert · ✘ mitnehmen, sie ist die häufigere der beiden · ✘ zertreten, denn sie ist tödlich giftig für Bäume
+2. Siehst du eine Glucke an einer Kiefer **direkt an einem Weg, Spielplatz oder Haus**, **sag dem Eigentümer oder Förster Bescheid**. Der Baum kann unten innen morsch sein, und von außen sieht man das oft nicht.
+   - Frage: Eine Glucke wächst an einer Kiefer neben dem Spielplatz. Was tust du?
+   - ✔ dem Eigentümer oder Förster Bescheid sagen · ✘ den Pilz abschneiden, dann ist der Baum wieder gesund und sicher · ✘ nichts, unter Kiefern kann nie etwas passieren
 3. Erntet man, dann mit dem Messer **dicht am Grund**, ohne Rinde und Wurzeln zu verletzen, denn frische Wunden sind Eintrittstore für Pilze. In **Naturschutzgebieten** ist Sammeln meist ganz verboten, sonst gilt: nur für den **eigenen Bedarf**.
    - Frage: Warum verletzt du beim Ernten Rinde und Wurzeln nicht?
    - ✔ weil Wunden Eintrittstore für Pilze sind · ✘ weil die Kiefer sonst keine Zapfen trägt · ✘ weil verletzte Rinde die Glucke giftig macht
 
-Quellen: Wikipedia „Krause Glucke“ (Sporen 5 bis 6 × 4 bis 4,5 µm, glatt, Sporenpulver blass gelblich); Zeitschrift „Boletus“ 19, S. 69 (zobodat: Breitblättrige Glucke, breitere aufrechtere Äste, oft gezont, ohne Schnallen, gefährdet, schonen); NABU „Auf geht’s in die Pilze“ (abschneiden, schonend ernten); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); Bundesnaturschutzgesetz § 39.
+Quellen: Wikipedia „Krause Glucke“ (Sporen 5 bis 6 × 4 bis 4,5 µm, glatt, Sporenpulver blass gelblich); Zeitschrift „Boletus“ 19, S. 69 (zobodat: Breitblättrige Glucke, breitere aufrechtere Äste, oft gezont, ohne Schnallen, gefährdet, schonen); NABU „Auf geht’s in die Pilze“ (abschneiden, schonend ernten); NABU „Tipps zum Umgang mit Blumen, Pilzen und Beeren“ (Schutzgebiete); Bundesnaturschutzgesetz § 39; Wikipedia „Krause Glucke“ (Braunfäule durch Wurzel- und Stammwunden).
 
 (Stufen 1 bis 3 geprüft am 22.12.2026, Stufen 4 bis 7 neu geschrieben am 24.12.2026.)

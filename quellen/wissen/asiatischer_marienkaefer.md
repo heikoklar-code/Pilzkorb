@@ -18,7 +18,7 @@ Quellen: NABU „Asiatischer Marienkäfer (Harmonia axyridis): Viele Punkte und 
 1. Er lebt überall, wo es **Blattläuse** gibt: in **Gärten, Parks, Wiesen**, an **Waldrändern** und in **Weinbergen**. Man sieht ihn **tagsüber** vom Frühling bis in den Herbst. In vielen Gegenden ist er heute **häufiger** als die heimischen Marienkäfer.
    - Frage: Wo findest du den Asiatischen Marienkäfer?
    - ✔ überall, wo Blattläuse sind, in Gärten, Parks und Wiesen · ✘ nur in Asien · ✘ nur tief im Wald unter Moos
-2. An milden **Herbsttagen** sammeln sich oft **tausende** an **sonnigen Hauswänden**. Sie suchen einen Platz für den Winter, gern in **Mauerritzen** oder unter dem **Dach**.
+2. An milden **Herbsttagen** sammeln sich oft **tausende** an **sonnigen Hauswänden**. Sie suchen einen Platz für den Winter, gern in **Mauerritzen** oder unter dem **Dach**. Am Haus selbst richtet er dabei **keinen Schaden** an.
    - Frage: Warum sitzen im Herbst so viele Marienkäfer an der Hauswand?
    - ✔ Sie suchen ein Winterquartier. · ✘ Sie wollen Eier ins Haus legen. · ✘ Sie fressen die Farbe von der Wand.
 3. Er stammt aus **Ostasien**. Man hat ihn als Helfer gegen Blattläuse in **Gewächshäuser** gebracht. Von dort kam er ins Freie und wird in Deutschland seit **2002** gesehen.
@@ -67,17 +67,17 @@ Quellen: Max-Planck-Gesellschaft „Asiatische Marienkäfer nutzen Bio-Waffen ge
 Quellen: AGES Österreich „Asiatischer Marienkäfer“ (Obst, Schwellenwerte aus US-Versuchen, Kontrolle vor der Lese); Goetz 2008, „Asian ladybugs: a new seasonal indoor allergen“ (PubMed, Untersuchung aus den USA); Umweltbundesamt „Marienkäfer“.
 
 ## Stufe 6 · Altmeister · Überliefertes
-1. „**Viele Marienkäfer bringen Glück**“, hieß es. Riesige Ansammlungen an sonnigen Hauswänden sind heute meist der **Asiatische**, der ein Winterquartier sucht. Am Haus richtet er **keinen Schaden** an.
-   - Frage: Schaden die vielen Käfer an der Hauswand dem Mauerwerk?
-   - ✔ Nein, sie suchen nur ein Winterquartier. · ✘ Ja, sie fressen den Putz an. · ✘ Ja, sie bohren Löcher in die Fenster.
-2. Man brachte ihn als **lebende Blattlaus-Spritze** in Gewächshäuser. Von dort kam er ins Freie und lässt sich **nicht mehr zurückholen**. Heute zählt er als eingebürgerte Art, die Heimischen schaden kann.
-   - Frage: Was zeigt sein Weg aus dem Gewächshaus?
-   - ✔ Ein ausgesetzter Helfer lässt sich kaum zurückholen. · ✘ Gewächshäuser halten jedes Insekt sicher fest. · ✘ Fremde Arten sterben im ersten Winter.
+1. „Marienkäfer fressen nur Läuse“ stimmt nicht: Die Larven des Asiatischen fressen auch **Eier, Larven und Puppen** anderer Marienkäfer.
+   - Frage: Was fressen seine Larven außer Läusen?
+   - ✔ Eier und Larven anderer Marienkäfer · ✘ nur reife Erdbeeren im Beet · ✘ Holz alter Gartenzäune
+2. Im Winterquartier **frisst und vermehrt** er sich nicht. Er sucht nur einen geschützten Platz und wartet auf das Frühjahr.
+   - Frage: Was tut er während der Überwinterung?
+   - ✔ nichts fressen und nicht vermehren · ✘ jeden Tag Blattläuse jagen · ✘ neue Eier in die Gardinen legen
 3. Ein alter Rat: Die Flecken am **Gewand** eines Marienkäfers zählen, um sein **Alter** zu wissen. Das ist **falsch**. Die Punkte ändern sich im Käferleben nicht mit den Jahren. Beim Asiatischen ist die Zeichnung von Tier zu Tier verschieden.
    - Frage: Was verraten die Punkte eines Marienkäfers nicht?
    - ✔ sein Alter · ✘ etwas über seine Art oder Form · ✘ wie sein Muster aussieht
 
-Quellen: NABU „Viele Punkte und ein Harlekin“; NABU „Viele Marienkäfer sind jetzt auf Winterquartiersuche“; Umweltbundesamt „Marienkäfer“; wissen.de „Tragen Marienkäfer pro Jahr einen Punkt?“.
+Quellen: NABU „Viele Punkte und ein Harlekin“; NABU „Viele Marienkäfer sind jetzt auf Winterquartiersuche“; Umweltbundesamt „Marienkäfer“; wissen.de „Tragen Marienkäfer pro Jahr einen Punkt?“; Wikipedia „Asiatischer Marienkäfer“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Die Zahl der **Generationen** hängt von der **Wärme** ab: in Großbritannien **zwei**, in Griechenland **vier**, in Asien bis zu **fünf** im Jahr. Wärmere Sommer können ihn also noch begünstigen.

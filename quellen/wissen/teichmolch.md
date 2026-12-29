@@ -70,14 +70,14 @@ Quellen: DGHT „Der Teichmolch“ (2010); NABU „Der Teichmolch“; NABU Leipz
 1. **Molche im Glas mit nach Hause** nehmen ist **verboten**: Er ist besonders geschützt, auch seine Eier und Larven. In einen neuen Teich wandert er oft von selbst ein.
    - Frage: Darfst du Molche in deinen Gartenteich tragen?
    - ✔ nein, er ist geschützt und kommt oft selbst · ✘ ja, wenn du sie jeden Tag fütterst · ✘ ja, aber nur die jungen Larven
-2. „**Molche sind Wassertiere**“ stimmt nur halb. Den Winter verbringen die meisten **an Land**, ab Herbst in frostfreien Verstecken. Wer dann Laubhaufen wegräumt, trifft sie.
-   - Frage: Warum räumst du Laubhaufen nicht gedankenlos weg?
-   - ✔ Darin können Molche überwintern. · ✘ Darin legen Molche ihre Eier. · ✘ Darin wächst das Futter für die Molchlarven im Teich.
+2. Im Wasser frisst der Teichmolch auch **Froschlaich, Kaulquappen** und sogar Eier und Larven **der eigenen Art**.
+   - Frage: Was frisst er im Wasser auch?
+   - ✔ Froschlaich und sogar eigene Eier · ✘ nur Seerosenblätter und Algen · ✘ ausschließlich Brotkrumen
 3. An Land sieht er **ganz anders** aus: ohne Kamm, stumpfbraun und samtig. Viele halten ihn dann für ein **anderes Tier** oder eine Eidechse. Eidechsen haben aber **Schuppen und Krallen**, Molche nicht.
    - Frage: Woran unterscheidest du Molch und Eidechse?
    - ✔ der Molch hat keine Schuppen und Krallen · ✘ der Molch hat Schuppen und lange Krallen · ✘ die Eidechse hat eine nackte, feuchte Haut
 
-Quellen: Bundesnaturschutzgesetz § 44; DGHT „Der Teichmolch“ (2010); NABU „Molche sicher unterscheiden“
+Quellen: Bundesnaturschutzgesetz § 44; DGHT „Der Teichmolch“ (2010); NABU „Molche sicher unterscheiden“; Wikipedia „Teichmolch“.
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
 1. Kenner trennen ihn vom ähnlichen **Fadenmolch** an der Kehle: Beim Fadenmolch ist sie **blass, fast durchscheinend** und meist ohne Flecken. Fadenmolch-Männchen haben außerdem einen **feinen Faden** am Schwanzende.

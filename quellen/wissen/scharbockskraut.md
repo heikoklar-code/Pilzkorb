@@ -47,16 +47,16 @@ Quellen: quellen/wissen/sumpfdotterblume.md und baerlauch.md (dort geprüft); NA
 2. Trotz vieler Insektenbesuche bildet es bei uns **kaum Samen**. Es vermehrt sich fast nur über Knöllchen. Mit **Gartenerde** oder Pflanzgut verschleppt man es darum leicht.
    - Frage: Wodurch verschleppt man es leicht?
    - ✔ mit Erde, in der Knöllchen stecken · ✘ mit Blüten in der Blumenvase · ✘ mit gepressten, trockenen Blättern in Büchern
-3. Es nutzt die **kurze Zeit mit Licht**, bevor die Bäume Laub tragen. Danach zieht es sich zurück und wartet in seinen **Speicherknollen** auf das nächste Jahr.
-   - Frage: Warum ist es so früh im Jahr dran?
-   - ✔ Vor dem Laubaustrieb fällt Licht auf den Boden. · ✘ Es braucht die Sommerhitze für seine Blüten. · ✘ Im Herbst fressen Vögel alle seine Blätter.
+3. Nach Regen lagen die weißen **Brutknöllchen** manchmal in Mengen am Boden. Früher hielt man sie für vom Himmel gefallenes Korn und nannte sie **„Himmelsgerste“**. Essen darf man sie **nicht**.
+   - Frage: Was war die „Himmelsgerste“ wirklich?
+   - ✔ die Brutknöllchen des Scharbockskrauts · ✘ echte Gerste, die ein Sturm verweht hatte · ✘ kleine Hagelkörner aus Eis
 
-Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten der Universität Potsdam, Pflanze des Monats „Ficaria verna“; Drenckhahn u. a., Arbeit zur Gattung Ficaria (Universität Würzburg).
+Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten der Universität Potsdam, Pflanze des Monats „Ficaria verna“; Drenckhahn u. a., Arbeit zur Gattung Ficaria (Universität Würzburg); uol.de Kattmann „Scharbock“.
 
 ## Stufe 5 · Meister · Nutzen und Verarbeiten
-1. Nur **junge Blätter vor der Blüte**, als kleine Zugabe in Salat oder Quark. Schmeckt ein Blatt **scharf oder bitter**: ausspucken und nichts davon sammeln.
-   - Frage: Was tust du, wenn ein Blatt scharf schmeckt?
-   - ✔ ausspucken und nichts davon sammeln · ✘ mehr davon essen, bis es mild wird · ✘ mit Zucker überdecken und essen
+1. Als **Zierpflanze** passt es unter Sträucher und in den Rasen: Es blüht früh und **verschwindet später von selbst**, man muss nichts abschneiden.
+   - Frage: Wofür taugt Scharbockskraut im Garten?
+   - ✔ als früher Bodenschmuck unter Sträuchern · ✘ als Gemüse, das man den ganzen Sommer erntet · ✘ als Hecke gegen den Wind
 2. Am giftigsten sind der **Wurzelstock** und die **Brutknöllchen**. Sie gehören nie in die Küche.
    - Frage: Welche Teile sind am giftigsten?
    - ✔ Wurzelstock und Brutknöllchen · ✘ die ganz jungen Blätter im März · ✘ die Stiele ganz oben an der Blüte
@@ -64,7 +64,7 @@ Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten der Universität Po
    - Frage: Welche Beschwerden passen zu einer Vergiftung damit?
    - ✔ Übelkeit, Erbrechen und Durchfall · ✘ Husten, Schnupfen und Heiserkeit · ✘ Kratzen im Ohr und Schluckauf
 
-Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten Potsdam „Ficaria verna“; DocCheck Flexikon „Protoanemonin“.
+Quellen: Wikipedia „Scharbockskraut“; Botanischer Garten Potsdam „Ficaria verna“; DocCheck Flexikon „Protoanemonin“; Wikipedia „Scharbockskraut“ (Zierpflanze).
 
 ## Stufe 6 · Altmeister · Überliefertes
 1. „Scharbock“ ist ein altes Wort für **Skorbut**, die Krankheit bei Mangel an **Vitamin C**. Die frühen Blätter waren nach dem Winter das **erste frische Grün**.

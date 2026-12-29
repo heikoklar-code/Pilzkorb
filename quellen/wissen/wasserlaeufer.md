@@ -41,7 +41,7 @@ Quellen: Gusenleitner, „Tier des Monats: Wasserläufer“ 2006; Spektrum, Lexi
 Quellen: Bodensee-Stiftung, Steckbrief „Wanzen“ (Rückenschwimmer); Gusenleitner 2006 (Stadien, Flügel); Spektrum, Lexikon der Biologie „Wasserläufer“.
 
 ## Stufe 4 · Wandergeselle · Zusammenhänge
-1. Die Beine tragen **wasserabweisende, fettige Härchen**. So werden sie nicht nass, und die **Spannung der Wasserhaut** trägt das Tier.
+1. Die Beine tragen **wasserabweisende, fettige Härchen**. So werden sie nicht nass, und die **Spannung der Wasserhaut** trägt das Tier. Die Härchen sind nur etwa **0,05 mm** lang und halten Luft fest; ein Bein kann rund das **15-Fache** seines Gewichts tragen.
    - Frage: Warum geht der Wasserläufer nicht unter?
    - ✔ Die Wasserhaut trägt seine wasserabweisenden Beine. · ✘ Er ist innen mit heißer Luft gefüllt. · ✘ Er hält sich an unsichtbaren Fäden fest.
 2. Zappelt ein Insekt im Wasser, spürt er die **Wellen** mit den Beinen und findet so die Beute.
@@ -80,9 +80,9 @@ Quellen: US National Park Service „Water Strider“ (Mückenlarven); Gusenleit
 Quellen: US National Park Service „Water Strider“ (Tenside); UW-Milwaukee Field Station (Duftdrüsen); Gusenleitner 2006 (Pfützen).
 
 ## Stufe 7 · Hüter des Wissens · Bewahren und Weitergeben
-1. Die Beinhärchen sind nur etwa **0,05 mm** lang, fein gerillt und halten **Luft** fest. Ein einziges Bein kann rund das **15-fache Körpergewicht** tragen.
-   - Frage: Wie viel kann ein einziges Bein eines Wasserläufers tragen?
-   - ✔ etwa das 15-fache des Körpergewichts · ✘ gerade ein Zehntel des Körpergewichts · ✘ nur genau das Gewicht des Kopfes
+1. Wird er gestört, springt er bis zu **einem halben Meter** weit über das Wasser.
+   - Frage: Wie weit kann er springen?
+   - ✔ bis etwa einen halben Meter · ✘ nur einen Millimeter · ✘ über einen ganzen See
 2. Er wird nicht vor allem durch Wellen vorangetrieben: Seine Mittelbeine erzeugen **Wirbel unter der Oberfläche**, ähnlich wie ein **Ruder**. Das zeigte die Forschung 2003.
    - Frage: Wie treibt sich der Wasserläufer vor allem an?
    - ✔ mit Wirbeln im Wasser, wie mit Rudern · ✘ mit Luft, die er nach hinten bläst · ✘ mit einem Schwanz wie eine Kaulquappe
@@ -90,6 +90,6 @@ Quellen: US National Park Service „Water Strider“ (Tenside); UW-Milwaukee Fi
    - Frage: Wo leben die Meerwasserläufer der Gattung Halobates?
    - ✔ auf der Oberfläche der offenen Meere · ✘ in heißen Quellen der Alpen · ✘ im Sand am Grund der Flüsse
 
-Quellen: Gao und Jiang 2004, Nature 432 „Water-repellent legs of water striders“; Spektrum, Lexikon der Biologie „Wasserläufer“.
+Quellen: Gao und Jiang 2004, Nature 432 „Water-repellent legs of water striders“; Spektrum, Lexikon der Biologie „Wasserläufer“; Nationalpark Donau-Auen „Water Strider“.
 
 (Recherchiert und geprüft am 24.12.2026.)
