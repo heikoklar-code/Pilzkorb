@@ -44,3 +44,15 @@ Bildunterschriften:
 - nk_krause_glucke_3: Links: Krause Glucke · Rechts: Koralle (Ziegenbart)
 - nk_krause_glucke_6: Links: junge Glucke · Rechts: alte Glucke
 - nk_parasol_3: Links: Parasol · Rechts: Garten-Safranschirmling
+
+## Etappe 3: Kräuter vom Start (abgenommen am 29.12.2026)
+Bärlauch, Brennnessel, Sauerklee, Waldmeister, Löwenzahn: 35 Bilder in `etappe3/` (`nk_<art>_<stufe>.webp`). Zeichen hinter den Namen wie bei den Pilzen (Maiglöckchen, Herbstzeitlose, Aronstab, Weißwurz, Buschwindröschen giftig). Waldmeister 5 und 7 sind nach Heikos Ja noch einmal neu gemalt.
+
+Bildunterschriften:
+- baerlauch_3: Links: Bärlauch · Mitte: Maiglöckchen · Rechts: Herbstzeitlose
+- baerlauch_7: Links: Weißwurz · Rechts: junge Tulpe
+- brennnessel_3: Links: Brennnessel · Rechts: Weiße Taubnessel
+- sauerklee_3: Links: Sauerklee · Mitte: Weißklee · Rechts: Buschwindröschen
+- sauerklee_4: Links: ausgebreitet im Schatten · Rechts: zusammengeklappt in der Sonne
+- waldmeister_3: Links: Waldmeister · Rechts: Kletten-Labkraut
+- loewenzahn_3: Links: Löwenzahn · Rechts: Ferkelkraut
