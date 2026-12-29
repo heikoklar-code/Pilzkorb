@@ -1,0 +1,240 @@
+[
+ {
+  "art": "fliegenpilz",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Pilze lassen sich **verschleppen**: Der Fliegenpilz wurde nach **Neuseeland** eingeschleppt und dringt dort heute in die heimischen Wälder vor. Bring darum **keine Erde und keine Pflanzen** von Reisen mit.",
+  "frage": "Warum bringt man keine Erde und Pflanzen aus fernen Ländern mit?",
+  "antworten": [
+   "Pilze reisen mit und können sich in fremden Wäldern ausbreiten.",
+   "Fremde Erde ist immer giftig und darf niemals angefasst werden.",
+   "Pflanzen verlieren auf der Reise alle ihre Wurzeln."
+  ],
+  "quellen": "Manaaki Whenua Landcare Research, „Fungal invaders“"
+ },
+ {
+  "art": "fliegenpilz",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Einige **sibirische Völker** haben den Fliegenpilz seit Jahrtausenden bei Ritualen von **Schamanen** benutzt. **Nachmachen ist gefährlich**: Niemand weiß, wie viel Gift in einem einzelnen Pilz steckt.",
+  "frage": "Was gilt für die alten Rauschrituale mit Fliegenpilz?",
+  "antworten": [
+   "nicht nachmachen, das ist gefährlich",
+   "heute ist das ein harmloser Spaß für jedes Fest",
+   "mit einem kleinen Stück kann nichts passieren"
+  ],
+  "quellen": "Wikipedia „Fliegenpilz“ (Schamanen sibirischer Völker)"
+ },
+ {
+  "art": "fliegenpilz",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Der Fliegenpilz ist neben Hufeisen und Kleeblatt ein beliebtes **Glückszeichen**. Erkläre Kindern: Der Glückspilz aus Marzipan oder Holz ist zum Freuen da, der **echte im Wald nur zum Anschauen**.",
+  "frage": "Was sagst du einem Kind über den Glückspilz?",
+  "antworten": [
+   "Den echten im Wald schaut man nur an.",
+   "Der echte bringt Glück, wenn man ihn probiert.",
+   "Jeder rote Pilz mit Punkten ist aus Marzipan."
+  ],
+  "quellen": "Wikipedia „Fliegenpilz“ (Glückssymbol)",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "Der essbare **Perlpilz** bleibt oft aus Unkenntnis stehen. Er **rötet** an Fraßstellen, seine Manschette ist oben **gerieft**, die Knolle geht **ohne Rand und ohne Scheide** in den Stiel über, und unter der Huthaut ist er **weiß**. Beim braunen Königsfliegenpilz ist es dort **gelblich**, und der giftige **Pantherpilz** rötet nie und hat einen **scharfen Knollenrand**. Mehr steht beim **Perlpilz**."
+  }
+ },
+ {
+  "art": "fliegenpilz",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Der Fliegenpilz mag **sauren Boden**. Steht er zahlreich da, verrät er dir also etwas über den Grund unter deinen Füßen: Dort gedeiht eher, was saure Erde liebt.",
+  "frage": "Was verrät dir eine Stelle mit vielen Fliegenpilzen?",
+  "antworten": [
+   "Der Boden ist eher sauer.",
+   "Der Boden ist besonders kalkreich und trocken wie ein Steinbruch.",
+   "Dort liegt ein Schatz im Boden."
+  ],
+  "quellen": "Wikipedia „Fliegenpilz“ (bevorzugt saure Böden)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Er wächst auch in **Parks und Gärten** unter Birken. **Kleine Kinder und Hunde** behält man im Blick: Schon wenig Gift wirkt bei ihnen stark. Wo sie spielen, entfernt man ihn und wäscht sich die Hände. Im Wald lässt man ihn **stehen und heil**."
+  }
+ },
+ {
+  "art": "knollenblaetterpilz",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Beim **Giftnotruf** helfen diese Angaben: **wer** gegessen hat, **welche Pilze**, **woher** sie stammen, **wie** zubereitet, **wie viel**, **wann** und **welche Beschwerden** es gibt. Niemals Erbrechen auslösen.",
+  "frage": "Was willst du beim Giftnotruf sagen können?",
+  "antworten": [
+   "wer, was, wann, wie viel und welche Beschwerden",
+   "nur den Namen des Pilzes, alles andere ist egal",
+   "wie das Wetter beim Sammeln war"
+  ],
+  "quellen": "gesundheit.gv.at „Vergiftung durch Pilze“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Weil er auch in Parks und Gärten unter Eichen wächst, behält man **kleine Kinder** im Blick, die alles in den Mund stecken. Hat ein Kind einen Pilz gegessen, ruft man sofort den **Giftnotruf** an. Und **jeder Brechdurchfall nach einem Pilzessen** muss auf Knollenblätterpilz abgeklärt werden."
+  }
+ },
+ {
+  "art": "knollenblaetterpilz",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Kenner machen einen **Sporenabdruck**: Hut mit der Unterseite auf Papier, über Nacht zudecken. **Champignons** streuen **braunes** Pulver, der Knollenblätterpilz hat **farblose** Sporen, der Abdruck bleibt weiß. Das ist eine Hilfe zum Bestimmen, **keine Essprobe**.",
+  "frage": "Welche Farbe hat der Sporenabdruck eines Champignons?",
+  "antworten": [
+   "braun",
+   "weiß wie beim Grünen Knollenblätterpilz",
+   "leuchtend grün"
+  ],
+  "quellen": "Wikipedia „Grüner Knollenblätterpilz“ (farblose Sporen, Champignons braunes Sporenpulver)"
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Schneidest du ihn längs durch, wird das weiße Fleisch **oben im Stiel langsam rosa**. Beim Steinpilz bleibt es weiß.",
+  "frage": "Wo wird der aufgeschnittene Gallenröhrling langsam rosa?",
+  "antworten": [
+   "oben im Stiel",
+   "nur außen auf der Hutmitte, sobald die Sonne darauf scheint",
+   "nirgends, er wird immer grün"
+  ],
+  "quellen": "Wikipedia „Gemeiner Gallenröhrling“ (Verfärbung an der Stielspitze)"
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Fühl auch den Hut: Jung ist er **fein filzig und trocken**, später fast glatt, alte Hüte können etwas schmierig sein. Am Hut allein erkennt man ihn **nicht** sicher.",
+  "frage": "Wie fühlt sich der Hut eines jungen Gallenröhrlings an?",
+  "antworten": [
+   "fein filzig und trocken",
+   "voller harter Stacheln, die beim Anfassen abbrechen",
+   "eiskalt und nass wie ein Fisch"
+  ],
+  "quellen": "Wikipedia „Gemeiner Gallenröhrling“"
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Wie andere Baumpartner-Pilze reagiert er auf das, was in den Boden kommt: Solche Pilze sind sehr empfindlich gegen **Stickstoff**, etwa aus Dünger. Bei Düngungsversuchen kamen weniger Fruchtkörper.",
+  "frage": "Was passiert mit Baum-Partner-Pilzen oft, wenn viel Stickstoff in den Boden kommt?",
+  "antworten": [
+   "Sie bringen weniger Fruchtkörper.",
+   "Sie werden alle süß und ganz besonders schmackhaft.",
+   "Sie wandern über Nacht auf die nächste Wiese."
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (waldwissen.net)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Er ist schwach giftig und extrem **bitter**, darum ungenießbar. Manche Menschen bekommen davon Magen-Darm-Beschwerden, manchmal schon nach 20 Minuten. **Ein einziger** macht eine ganze Pfanne ungenießbar, auch langes Kochen nimmt die Bitterkeit nicht. Schmeckt ein Gericht deutlich bitter, kommt es weg."
+  }
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 4,
+  "nr": 3,
+  "fakt": "**Junge und alte Bäume** haben oft **verschiedene Pilzpartner**. Ein Platz, an dem du ihn jahrelang gesehen hast, kann sich darum verändern, wenn der Wald älter wird oder neu gepflanzt ist.",
+  "frage": "Warum findet man in einem jungen Wald oft andere Pilze als in einem alten?",
+  "antworten": [
+   "Junge und alte Bäume haben oft andere Pilzpartner.",
+   "Junge Bäume werfen überhaupt keinen Schatten auf den Boden.",
+   "Pilze können nicht zählen."
+  ],
+  "quellen": "WSL, Fachartikel über Mykorrhizapilze (waldwissen.net) (Pilzfolge nach Baumalter)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Wie der Steinpilz lebt er als **Partner lebender Bäume**, vor allem von **Nadelbäumen**. Er liebt **saure, nährstoffarme, sandige Böden**, auch in Moor und Heide, und sitzt gelegentlich an **morschen Stümpfen**."
+  }
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Eine **Pilz-App** kann dir eine erste Richtung geben, aber Steinpilz und Gallenröhrling **nicht sicher** unterscheiden. Vor der Küche zählen deine Augen oder die **Pilzberatung**.",
+  "frage": "Wie verlässlich ist eine Pilz-App beim Bestimmen?",
+  "antworten": [
+   "nur eine grobe Orientierung, nicht sicher",
+   "so sicher, dass man danach alles ungeprüft essen kann",
+   "sicherer als jede Pilzberatung"
+  ],
+  "quellen": "BfR, Presseinformation „Pilze: Verwechslungen können tödlich enden“ (2026)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Er ist schwach giftig und extrem **bitter**, darum ungenießbar. Manche Menschen bekommen davon Magen-Darm-Beschwerden, manchmal schon nach 20 Minuten. **Ein einziger** macht eine ganze Pfanne ungenießbar, auch langes Kochen nimmt die Bitterkeit nicht. Schmeckt ein Gericht deutlich bitter, kommt es weg."
+  }
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "In der **Volksmedizin Litauens** wurde er in kleinen Mengen als **alkoholischer Auszug** bei Leberleiden benutzt. Ob das hilft, ist **nicht belegt**: Nicht selbst ausprobieren.",
+  "frage": "Was gilt für den alten Gallenröhrling-Auszug aus Litauen?",
+  "antworten": [
+   "Die Wirkung ist nicht belegt, man probiert ihn nicht selbst.",
+   "Er heilt nachweislich jede kranke Leber in wenigen Tagen.",
+   "Man trinkt ihn am besten täglich aus der Tasse."
+  ],
+  "quellen": "Wikipedia „Gemeiner Gallenröhrling“ (Volksmedizin)"
+ },
+ {
+  "art": "gallenroehrling",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Auch wenn er dir die Pfanne verderben kann: **Nicht zertreten.** Er hilft den Bäumen als Partner, und im Wald hat er seinen Platz.",
+  "frage": "Du findest einen Gallenröhrling. Was tust du mit ihm?",
+  "antworten": [
+   "heil stehen lassen",
+   "mit dem Stiefel zertreten, damit ihn keiner mehr findet",
+   "ausreißen und in den Bach werfen"
+  ],
+  "quellen": "Wikipedia „Gemeiner Gallenröhrling“ (Mykorrhizapartner); NABU „Wie Pilze und Bäume voneinander profitieren“"
+ },
+ {
+  "art": "raukopf",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Mancher meint: **„Den verwechselt doch keiner, der sieht ja nicht wie ein Speisepilz aus.“** Trotzdem passiert es: mit **Pfifferlingen** und **Hallimasch**.",
+  "frage": "Mit welchen Speisepilzen wird der Raukopf trotzdem verwechselt?",
+  "antworten": [
+   "mit Pfifferlingen und Hallimasch",
+   "nur mit Äpfeln und Birnen aus dem Garten",
+   "mit gar keinem, das ist unmöglich"
+  ],
+  "quellen": "Wikipedia „Orangefuchsiger Raukopf“ (Verwechslung)"
+ },
+ {
+  "art": "raukopf",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Angefressene Stellen sind **kein Gütesiegel**: Auch Schnecken, Maden und Wild fressen an Pilzen, die für Menschen gefährlich sind.",
+  "frage": "Ein orangebrauner Pilz ist angefressen. Was weißt du jetzt?",
+  "antworten": [
+   "nichts darüber, ob er für Menschen harmlos ist",
+   "dass er sicher essbar ist, weil Tiere davon gekostet haben",
+   "dass er ein Pfifferling ist"
+  ],
+  "quellen": "gesundheit.gv.at „Pilzvergiftung vorbeugen“"
+ },
+ {
+  "art": "raukopf",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Zum Weitergeben ein Blick auf den **Stiel**: Er ist höchstens etwa **1,5 cm dick**, rund und nach **unten etwas schmaler**, und er hat **keinen Ring**. Auch sein **Sporenpulver ist braun**.",
+  "frage": "Wie ist der Stiel des Orangefuchsigen Raukopfs?",
+  "antworten": [
+   "schlank, nach unten etwas schmaler, ohne Ring",
+   "sehr dick und bauchig mit einem feinen, hellen Netz",
+   "hohl wie ein Strohhalm mit Ring und Scheide"
+  ],
+  "quellen": "Wikipedia „Orangefuchsiger Raukopf“ (Stiel, Sporenpulver)"
+ }
+]
