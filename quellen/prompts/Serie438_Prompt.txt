@@ -1,0 +1,6 @@
+Erstelle 2 einzelne Bilder für mein Naturspiel „Wissenshof“: fotorealistisch, natürliche warme Farben, weiches Licht, ländliches Leben wie früher auf einem alten deutschen Bauernhof. Keine Schrift, keine Rahmen, keine Schilder, keine Markennamen.
+
+1. nb_mueller.png: Eine einzelne Figur, ganzer Körper von Kopf bis Fuß, mittig, durchsichtiger Hintergrund. Ein freundlicher kräftiger Müller um die fünfzig mit heller Leinenmütze, mehlbestäubtem Hemd und heller Schürze, Stiefel, einen kleinen Mehlsack im Arm, schaut den Betrachter an.
+2. nb_lehrerin.png: Eine einzelne Figur, ganzer Körper von Kopf bis Fuß, mittig, durchsichtiger Hintergrund. Eine freundliche Dorflehrerin um die vierzig mit hochgestecktem Haar, langem dunkelgrünem Rock, heller Bluse mit Strickjacke und festen Schuhen, ein paar Bücher im Arm, schaut den Betrachter an.
+
+Nenne die ZIP-Datei genau: Serie438_Pilzkorb.zip
