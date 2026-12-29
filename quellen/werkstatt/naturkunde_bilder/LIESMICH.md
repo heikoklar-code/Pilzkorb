@@ -73,3 +73,7 @@ Bildunterschriften:
 - walderdbeere_3: Links: Walderdbeere · Rechts: Scheinerdbeere
 - haselnuss_3: Gefressen von: links Eichhörnchen · Mitte Haselmaus · rechts Haselnussbohrer
 - haselnuss_4: Haselmaus im Winterschlaf
+
+## Etappe 6: Insekten (29.12.2026)
+32 von 35 Bildern von Heiko abgenommen, in `etappe6/` (`nk_<art>_<stufe>.webp`). Noch offen (neu bestellt, Serie 448): waldameise_6, hirschkaefer_7, tagpfauenauge_5.
+Unterschriften: in `etappe6/pdf_bauen.py` (Konstante `C`).
