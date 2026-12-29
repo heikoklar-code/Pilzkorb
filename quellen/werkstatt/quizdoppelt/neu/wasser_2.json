@@ -1,0 +1,226 @@
+[
+ {
+  "art": "aesche",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Eine ausgewachsene Äsche wird etwa **einen halben Meter** lang und bis zu **1,5 kg** schwer.",
+  "frage": "Wie lang wird eine ausgewachsene Äsche etwa?",
+  "antworten": [
+   "etwa einen halben Meter",
+   "nur so lang wie ein Fingernagel",
+   "so lang wie ein Ruderboot"
+  ],
+  "quellen": "NABU „Empfindlicher Kieslaicher in klaren Bächen“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Äsche hat eine **große, hohe Rückenflosse**, die man **Fahne** nennt. Zur Laichzeit ist sie bunt gefärbt. Dazu kommen ein kleines Maul, ein silbrig-grauer Körper und eine kleine **Fettflosse**, wie bei der Forelle. Die **Forelle** hat ein großes Maul mit Zähnen. Eine frische Äsche riecht leicht nach **Thymian**, daher ihr lateinischer Name."
+  }
+ },
+ {
+  "art": "aesche",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Die Äsche nimmt Futter gern **von der Wasserfläche**. Darum fischen viele Angler sie mit der **künstlichen Fliege**.",
+  "frage": "Womit fischen viele Angler die Äsche?",
+  "antworten": [
+   "mit der künstlichen Fliege",
+   "mit einem Stück Käse am Grund",
+   "mit einer großen Reuse voller Brot"
+  ],
+  "quellen": "Wikipedia „Europäische Äsche“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Für die Äsche gelten eine lange **Schonzeit** und ein hohes **Mindestmaß**. ⚠ Beispiel Bayern: Schonzeit vom 1. Januar bis 30. April, Mindestmaß 35 cm. In Sachsen reicht die Schonzeit bis 15. Juni. Der **Erlaubnisschein** des Gewässers kann noch strengere Regeln haben, bis zum völligen Fangverbot. Bevor du eine mitnimmst, prüfe **Schonzeit, Mindestmaß und Erlaubnisschein**; sonst kommt sie schonend zurück."
+  }
+ },
+ {
+  "art": "aesche",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Früher nutzte man das Fett der Äsche als **„Äschenschmalz“**.",
+  "frage": "Wozu diente früher das Äschenschmalz?",
+  "antworten": [
+   "es war das Fett der Äsche, das man nutzte",
+   "ein Brot aus Fischmehl",
+   "ein Netz aus Sehnen"
+  ],
+  "quellen": "Wikipedia „Europäische Äsche“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Anders als die Forelle laicht die Äsche **im Frühjahr**, etwa von März bis Mai, auf **flachen Kiesbänken** in der Strömung. Bis Mitte Juni liegen dort noch Eier und winzige Larven. In dieser Zeit **nicht über Kiesbänke waten**; ⚠ im Aargau ist das von Dezember bis April verboten."
+  }
+ },
+ {
+  "art": "groppe",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Die Groppe ist **standorttreu** und kommt oft nur **10 bis 50 Meter** weit. Verschwindet sie an einer Stelle, kommt sie von selbst nur langsam zurück.",
+  "frage": "Wie weit wandert eine Groppe meist?",
+  "antworten": [
+   "nur etwa 10 bis 50 Meter",
+   "jedes Jahr bis ins Meer",
+   "quer über den ganzen Kontinent"
+  ],
+  "quellen": "Kanton Schwyz „Groppe, Begleitart der Forelle“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 3,
+   "text": "Das **Männchen bewacht** die Eier unter dem Stein etwa **4 bis 5 Wochen** lang bis zum Schlupf. Wird der Stein in dieser Zeit umgedreht oder verschoben, ist die **ganze Brut** in Gefahr. Darum **Steine von Februar bis Mai liegen lassen**; wer einen anhebt, legt ihn genau so zurück."
+  }
+ },
+ {
+  "art": "flussbarsch",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Angler unterscheiden je nach Lebensraum den bunten **Krautbarsch**, den helleren **Jadebarsch** im freien Wasser und den dunklen **Tiefenbarsch**. Es ist dieselbe Art.",
+  "frage": "Was sind Krautbarsch und Tiefenbarsch?",
+  "antworten": [
+   "Färbungen derselben Art",
+   "zwei verschiedene Fischfamilien",
+   "ein Krebs und eine Schnecke"
+  ],
+  "quellen": "Wikipedia „Flussbarsch“"
+ },
+ {
+  "art": "flussbarsch",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Barschfleisch ist **mager** und hat **wenig Gräten**. Darum ist er vielerorts ein geschätzter Speisefisch.",
+  "frage": "Wie ist das Fleisch vom Barsch?",
+  "antworten": [
+   "mager und grätenarm",
+   "sehr fett und voller Gräten",
+   "ungenießbar"
+  ],
+  "quellen": "Wikipedia „Flussbarsch“"
+ },
+ {
+  "art": "bergmolch",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "An Land frisst der Bergmolch **Insekten, Würmer, Asseln und Spinnen**.",
+  "frage": "Was frisst er an Land?",
+  "antworten": [
+   "Insekten, Würmer und Spinnen",
+   "nur Gras und Blätter",
+   "ausschließlich Pilze"
+  ],
+  "quellen": "LWF Bayern „Lurch des Jahres“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Im **Frühjahr** ist er im **Wasser** zum Laichen, ab **Mai** wechselt er an Land. Von etwa **Juni bis März** lebt er meist an Land, oft 100 bis 1000 m um das Gewässer. Wer nur den Teich schützt, schützt ihn halb."
+  }
+ },
+ {
+  "art": "bergmolch",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Ein Bergmolch kann **über 25 Jahre** alt werden. ⚠ Draußen erreichen das wohl nur wenige.",
+  "frage": "Wie alt kann er werden?",
+  "antworten": [
+   "über 25 Jahre",
+   "höchstens ein paar Wochen",
+   "mehrere hundert Jahre"
+  ],
+  "quellen": "LARS e.V. „Lebenserwartung heimischer Amphibien“",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 3,
+   "text": "**Laub und Totholz** am Teich geben Verstecke und Winterplätze. Er braucht **Totholz, Stümpfe, Steinhaufen und Mauslöcher** als Verstecke."
+  }
+ },
+ {
+  "art": "rueckenschwimmer",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Er erbeutet nicht nur Insekten, sondern auch **Kaulquappen**.",
+  "frage": "Welche größere Beute packt er auch?",
+  "antworten": [
+   "Kaulquappen",
+   "Frösche so groß wie er selbst im Flug",
+   "Wasserpflanzen"
+  ],
+  "quellen": "Wikipedia „Gemeiner Rückenschwimmer“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 2,
+   "text": "Er lauert unter der Oberfläche und **spürt die Wellen**, die ein hineingefallenes Insekt macht. Beutewellen zittern **schneller** (70 bis 140 Mal pro Sekunde) als die seiner eigenen Artgenossen (meist unter 40). **Zittert ein dünner Halm** an der Oberfläche, kommt er oft angeschwommen; Forscher nutzten dafür einen vibrierenden Draht."
+  }
+ },
+ {
+  "art": "sumpfdotterblume",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Ihre Stängel sind **hohl und kahl**. Sie wird 15 bis 60 cm hoch.",
+  "frage": "Wie ist der Stängel gebaut?",
+  "antworten": [
+   "hohl und ohne Haare",
+   "hart wie Holz",
+   "dicht behaart und voller Dornen"
+  ],
+  "quellen": "Wikipedia „Sumpfdotterblume“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Sie ist **giftig** (Protoanemonin). **Nichts davon essen**. Auch die Knospen nicht wie Kapern einlegen: **Essig und Salz machen sie nicht sicher**."
+  }
+ },
+ {
+  "art": "bachflohkrebs",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Wo es ihnen gut geht, leben **mehrere tausend** Bachflohkrebse auf **einem Quadratmeter**.",
+  "frage": "Wie viele können auf einem Quadratmeter leben?",
+  "antworten": [
+   "mehrere tausend",
+   "höchstens zwei",
+   "keiner, sie leben immer einzeln"
+  ],
+  "quellen": "Wikipedia „Bachflohkrebs“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Er ist ein **Zerkleinerer**: Er frisst ins Wasser gefallene Blätter, am liebsten von **Erle, Weide und Pappel**, wenn Pilze sie schon weich gemacht haben. So kommt das Laub in den Nahrungskreis zurück. Bleiben von Blättern nur **die Adern** übrig, waren wahrscheinlich Flohkrebse am Werk."
+  }
+ },
+ {
+  "art": "wasserlaeufer",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Wird er gestört, springt er bis zu **einem halben Meter** weit über das Wasser.",
+  "frage": "Wie weit kann er springen?",
+  "antworten": [
+   "bis etwa einen halben Meter",
+   "nur einen Millimeter",
+   "über einen ganzen See"
+  ],
+  "quellen": "Nationalpark Donau-Auen „Water Strider“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Die Beine tragen **wasserabweisende, fettige Härchen**. So werden sie nicht nass, und die **Spannung der Wasserhaut** trägt das Tier. Die Härchen sind nur etwa **0,05 mm** lang und halten Luft fest; ein Bein kann rund das **15-Fache** seines Gewichts tragen."
+  }
+ },
+ {
+  "art": "gelbrandkaefer",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Ein Gelbrandkäfer kann etwa **fünf Jahre** alt werden. Ein Teich ist für ihn also ein Zuhause auf Jahre.",
+  "frage": "Wie alt kann er werden?",
+  "antworten": [
+   "etwa fünf Jahre",
+   "nur einen einzigen Tag",
+   "rund hundert Jahre"
+  ],
+  "quellen": "SWR Kindernetz „Gelbrandkäfer“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Neue Gewässer sucht er meist **nachts im Flug**. So taucht er auch in einem frisch angelegten Teich auf. Trocknet der Tümpel aus, fliegt der Käfer weiter, **die Larven nicht**. Darum kleine Gewässer im Frühling und Sommer nicht leeren."
+  }
+ }
+]
