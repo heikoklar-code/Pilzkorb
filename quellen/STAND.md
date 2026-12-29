@@ -249,4 +249,4 @@ Zuletzt geändert: 24.12.2026
 - 29.12.: Weidenruten auch in der Werkbank beim Bauplan kaufbar (Preis steht nur noch in MAT.t, gilt für Markt und Werkbank). Regel: Kaufbares Material hat in MAT ein t, dann erscheint der Knopf beim Bauplan von selbst. Nach R72, noch in keinem Paket.
 - 29.12.: Gaststube: 5 Gäste je Monat (Der Müller, Die Lehrerin neu, Bilder Serie438 eingebaut), anderes Gericht als gewünscht = halber Preis. Monatssperre bis alle 5 bedient sind eingebaut (Heikos Antwort: Zutaten sammeln, verkaufen, einkaufen, kochen; auch nicht gewünschte Gerichte zählen; Wald und Wiese kann man neu besuchen). Noch in keinem Paket; beim Paket Anleitung und Plakat (3 Gäste) anpassen.
 - 29.12.: Tierecke eingebaut (img/hof/tierecke_*.jpg, Schild am Zaun links im Hof; Nistkasten, Futterhaus, Insektenhotel, Meisenknödel stehen dort). Noch in keinem Paket; beim Paket Anleitung und Plakat ergänzen (paket.sh muss img/hof mitnehmen).
-- 29.12.: Bastelstube heißt jetzt Dönz (Heikos Wahl; intern bleibt bastel). Noch in keinem Paket.
+- 29.12.: Bastelstube heißt jetzt Wollstube (Heikos Wahl, erst Dönz; intern bleibt bastel). Noch in keinem Paket.

@@ -117,7 +117,7 @@ def at(n, gx, gy):
 at(1, 792, 96); at(3, 130, 318); at(4, 318, 166); at(5, 528, 150); at(6, 182, 180); at(7, 522, 220); at(8, 60, 250); at(9, 72, 98); at(10, 674, 170); at(11, 765, 300)
 a(f'<div class="cap" style="left:{hx}px;top:{hy+hh+6}px;width:{hw}px">Dein Hof: die Zahlen zeigen, wo was ist. 2 (Bach) liegt im Wald, 12 (Bienen) auf der Wiese.</div>')
 
-node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank und Dönz', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst. In der Dönz: <b>Filzen</b>.', 'start')
+node(1810, 808, 550, 158, 'sackkarre', f'{pin(10)} Werkbank und Wollstube', '', f'Baupläne kosten {WI}, dazu Material. 3× fehlerfrei gebaut = <b>Meisterstück</b>: verschenken, weitergeben, Markt im Herbst. In der Wollstube: <b>Filzen</b>.', 'start')
 node(1810, 984, 550, 158, 'geldbeutel', f'{pin(11)} Markt', '', f'Verkaufen und einkaufen, auch Weidenruten. Besserer Ruf = mehr {TA}', 'start')
 
 # ---------- 7 Stufen ----------
