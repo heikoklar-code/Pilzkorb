@@ -4,7 +4,7 @@ Jeder Platz ist ein Kasten auf dem Tischtuch: Mitte x, Unterkante y je Bild, hö
 Aufruf aus dem Lager-Ordner: python3 quellen/werkstatt/raeume/teller_platz.py BILD.png ZIELORDNER"""
 import glob,os,re,sys
 from PIL import Image,ImageChops,ImageDraw,ImageFilter
-PLATZ={'c':([366,562,752,964,1154],550),'d':([348,548,750,958,1154],492)}
+PLATZ={'c':([366,562,752,964,1154],550),'d':([348,548,750,958,1154],524)}
 X,BODEN=PLATZ[os.path.basename(sys.argv[1])[-5]]; BREIT,HOCH=140,128
 bg=Image.open(sys.argv[1]).convert('RGBA'); ziel=sys.argv[2]; os.makedirs(ziel,exist_ok=True)
 def glatt(im):
