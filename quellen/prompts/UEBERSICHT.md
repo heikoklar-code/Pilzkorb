@@ -553,3 +553,7 @@ Auftrag batch_6b336889f3e88190b64045fd1272fa5b (nicht noch einmal bestellen).
 ## Serie 431 (29.12.2026): 1 Bild neu, Walderdbeere Stufe 3 (Vergleich mit Scheinerdbeere)
 Von Heiko am 29.12. freigegeben („Erdbeere Stufe 3 neu bestellen“), rund 0,4 US-Cent.
 Auftrag batch_6b33697a64048190a3c4def1d04efbec (nicht noch einmal bestellen).
+
+## Serie 432 (29.12.2026): 35 Bilder Tiere (Reh, Wildschwein, Fuchs, Eichhörnchen, Igel, je Stufe 1)
+Von Heiko am 29.12. freigegeben („ja“), rund 14 US-Cent.
+Auftrag batch_6b3369b76f3c8190935bf06ba57c763b (nicht noch einmal bestellen).
