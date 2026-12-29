@@ -1,0 +1,224 @@
+[
+ {
+  "art": "weissdorn",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Auch die **Berberitze** hat rote Früchte und Dornen. Ihre Beeren sind aber **länglich** und hängen in **Trauben**, ihre Dornen stehen meist **zu dritt**, und die Blätter sind **nicht gelappt**.",
+  "frage": "Woran erkennst du die Berberitze?",
+  "antworten": [
+   "längliche Beeren in Trauben, Dornen zu dritt",
+   "runde rote Früchte und tief gelappte Blätter",
+   "sie hat gar keine Dornen"
+  ],
+  "quellen": "quellen/wissen/berberitze.md (dort geprüft)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Er blüht **im Mai und Juni** mit vielen weißen Blüten, und zwar **erst, wenn die Blätter schon da sind**. Die Blüten riechen aus der Nähe etwas unangenehm, fast nach Fisch. Die **Schlehe** blüht dagegen früher und hat **blauschwarz bereifte** Früchte."
+  }
+ },
+ {
+  "art": "weissdorn",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Der **Feuerdorn** aus Gärten hat orange bis rote Früchte und Dornen, seine Blätter sind aber **immergrün**, klein und **nur gekerbt**, nie tief gelappt. Seine **Samen** sind giftig.",
+  "frage": "Was unterscheidet den Feuerdorn vom Weißdorn?",
+  "antworten": [
+   "immergrüne, nur gekerbte Blätter",
+   "er hat tief gelappte Blätter und nur einen Kern",
+   "er ist völlig dornenlos"
+  ],
+  "quellen": "naturadb.de Pyracantha coccinea",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Im Herbst trägt er **dunkelrote, kleine Früchte**, etwa 1 cm groß. Beim Eingriffeligen Weißdorn steckt in jeder Frucht **genau ein harter Kern**. Das Fruchtfleisch ist **essbar**, roh aber **trocken und mehlig**. Den harten Kern isst man nicht mit. Beim **Zweigriffeligen** Weißdorn sind es meist **zwei bis drei** Kerne."
+  }
+ },
+ {
+  "art": "pfaffenhuetchen",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Auch der **Gewöhnliche Schneeball** trägt rote Früchte. Sie sind aber **runde Beeren** in Büscheln, seine Blätter sind **gelappt** wie beim Ahorn. Auch er ist **giftig**.",
+  "frage": "Wie erkennst du den Schneeball?",
+  "antworten": [
+   "runde rote Beeren und gelappte Blätter",
+   "vierlappige Kapseln mit orangen Samen",
+   "Stacheln und gefiederte Rosenblätter"
+  ],
+  "quellen": "Wikipedia „Gewöhnlicher Schneeball“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Das Pfaffenhütchen ist ein **Strauch ohne Dornen und Stacheln**, meist 2 bis 4 m hoch. Im Herbst trägt es auffällige **rosarote, vierlappige Kapseln**. Wenn sie aufspringen, hängen **orange Samen** heraus. Ganz anders als die **Hagebutte**: Deren Frucht ist glatt und ganz und sitzt an einem Strauch **mit Stacheln**."
+  }
+ },
+ {
+  "art": "pfaffenhuetchen",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Es gibt ein **Warziges Pfaffenhütchen**: Seine Zweige tragen **korkige Warzen**. Auch bei ihm sind alle Teile **giftig**.",
+  "frage": "Woran erkennst du das Warzige Pfaffenhütchen?",
+  "antworten": [
+   "an den korkigen Warzen der Zweige",
+   "an essbaren blauen Beeren",
+   "an den Dornen am Stamm"
+  ],
+  "quellen": "naturadb.de Euonymus verrucosus"
+ },
+ {
+  "art": "vogelkirsche",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Das **rötliche Holz** der Vogelkirsche ist ein **begehrtes Möbelholz**. Ein gefällter Baum ist also viel wert.",
+  "frage": "Wofür ist Vogelkirschholz begehrt?",
+  "antworten": [
+   "für schöne Möbel",
+   "als Brennholz, das sonst niemand will",
+   "für Schiffsmasten auf hoher See"
+  ],
+  "quellen": "LWF Wissen 65 „Beiträge zur Vogelkirsche“ (lfl.bayern.de)"
+ },
+ {
+  "art": "vogelkirsche",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Das **Kirschgummi** nahm man früher manchmal statt **Gummi arabicum**, um **Tinte** aus Galläpfeln herzustellen.",
+  "frage": "Wofür nahm man früher Kirschgummi?",
+  "antworten": [
+   "zum Binden von Tinte",
+   "als Kaugummi für den Zahnarzt",
+   "um Fenster zu verkleben"
+  ],
+  "quellen": "wikiwand „Gummifluss“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Die kleinen Kirschen sind **essbar**. Der **Kern** darin enthält aber **Amygdalin**, aus dem beim Zerbeißen **Blausäure** entsteht. Ein ganz **verschluckter** Kern ist meist harmlos und wird wieder ausgeschieden. **Zerbissene Kerne** sind gefährlich, für Kinder schon in kleinerer Menge. Die alte Angst vor einem Baum im Bauch ist **falsch**: Ganz verschluckte Kerne gehen wieder ab, man **zerbeißt** sie nur nicht."
+  }
+ },
+ {
+  "art": "preiselbeere",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "In Schweden bewahrte man Preiselbeeren in **Wasser** auf: ganze Beeren in Flaschen oder Fässern, ohne Zucker. Die **Benzoesäure** hielt sie frisch, und das säuerliche Getränk half gegen **Skorbut**.",
+  "frage": "Wie bewahrte man in Schweden Preiselbeeren auf?",
+  "antworten": [
+   "ganz in Wasser, in Flaschen oder Fässern",
+   "in Sand vergraben im warmen Zimmer",
+   "in der Sonne aufgehängt wie Wäsche"
+  ],
+  "quellen": "en.wikipedia „Lingonberry juice“ (vattlingon)",
+  "erweitert": {
+   "stufe": 5,
+   "nr": 1,
+   "text": "Mit dem **Beerenkamm** („Riffeln“) streift man sie schnell ab. Danach **verlesen**: Blätter, Zweige und unreife weiße Beeren heraus. Sanft kämmen, damit die Zwergsträucher nicht ausreißen. Das Abkämmen war früher mancherorts verboten, ein **schwedisches Gutachten von 1918** hielt es aber für unschädlich, wenn man die Pflanzen nicht ausreißt."
+  }
+ },
+ {
+  "art": "einbeere",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Ohne Beere hilft das **Blattkreuz**: Die Einbeere hat meist **vier breite** Blätter. Der **Waldmeister** hat viele **schmale** Blätter in mehreren Etagen übereinander.",
+  "frage": "Woran unterscheidest du Einbeere und Waldmeister?",
+  "antworten": [
+   "vier breite gegen viele schmale Blätter",
+   "an der roten Blüte der Einbeere",
+   "der Waldmeister hat eine einzige große Beere"
+  ],
+  "quellen": "quellen/wissen/waldmeister.md und einbeere.md (geprüft)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die Beere ist **blauschwarz**, glänzend und etwa 1 cm groß. Sie sieht einer Heidelbeere ähnlich, ist aber **innen trocken** und schmeckt unangenehm. **Alle Teile** der Pflanze sind giftig, am stärksten die **Beere**. Anders als die Heidelbeere ist sie **kein Strauch**, sondern ein krautiger Stängel."
+  }
+ },
+ {
+  "art": "einbeere",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Speichere den **Giftnotruf** im Handy: In Deutschland enden viele Nummern auf **19240**, zum Beispiel Berlin 030 19240 oder München 089 19240.",
+  "frage": "Welche Endung haben viele Giftnotruf-Nummern?",
+  "antworten": [
+   "19240",
+   "00000, die kostenlose Auskunft",
+   "12345"
+  ],
+  "quellen": "bfr.bund.de „Giftinformationszentren in Deutschland“"
+ },
+ {
+  "art": "einbeere",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Der kriechende **Wurzelstock** kann bis etwa **14 Jahre** alt werden. Eine Stelle bleibt also lange eine Einbeer-Stelle: Merk sie dir.",
+  "frage": "Wie alt wird der Wurzelstock der Einbeere?",
+  "antworten": [
+   "bis etwa 14 Jahre",
+   "nur wenige Wochen",
+   "mehrere hundert Jahre"
+  ],
+  "quellen": "Wikipedia „Einbeere“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Einbeere ist eine **niedrige Pflanze ohne Holz**, nur 10 bis 30 cm hoch. Oben am einzigen Stängel stehen meist **vier Blätter im Kreuz**, wie ein grüner Stern. Darüber sitzt **eine einzige Blüte** und später **eine einzige Beere**. Merksatz für Kinder: **Eine Beere allein auf vier Blättern? Finger weg!**"
+  }
+ },
+ {
+  "art": "kornelkirsche",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Statt der gelben **Forsythie** lohnt sich die **Kornelkirsche**: Sie blüht ebenso früh, nährt aber **Bienen** und trägt **essbare** Früchte.",
+  "frage": "Was hat die Kornelkirsche der Forsythie voraus?",
+  "antworten": [
+   "sie nährt Bienen und trägt essbare Früchte",
+   "sie bleibt das ganze Jahr grün",
+   "sie braucht überhaupt keine Bestäubung"
+  ],
+  "quellen": "t-online.de „Bienen täuschen: Forsythien“"
+ },
+ {
+  "art": "kornelkirsche",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "In Österreich heißt sie **Dirndl**. Im **Pielachtal** lebt die Tradition seit Generationen: Marmelade, Saft und der **Dirndlbrand**. So bleibt das Wissen lebendig.",
+  "frage": "Wie heißt die Kornelkirsche in Österreich?",
+  "antworten": [
+   "Dirndl",
+   "Zwetschke",
+   "Ribisel"
+  ],
+  "quellen": "Wikipedia „Kornelkirsche“ (Pielachtal)"
+ },
+ {
+  "art": "johannisbeere",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Ein alter Name ist **„Gichtbeere“**: Die Blätter nutzte man bei **Gelenkbeschwerden**. Belegt ist das nicht genug; mehr in der Heilkunde.",
+  "frage": "Wobei nutzte man die Blätter früher?",
+  "antworten": [
+   "bei Gelenkbeschwerden",
+   "gegen Zahnweh bei Pferden",
+   "um Holz wasserdicht zu machen"
+  ],
+  "quellen": "altmeyers.org „Johannisbeere, Schwarze“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Sie blüht **im April und Mai** mit unscheinbaren, gelbgrünen Blüten in hängenden Trauben. Reif sind die Beeren meist **im Juli und August**. Die Regel „an **Johanni** reif“ passt nur zu frühen, meist roten Sorten."
+  }
+ },
+ {
+  "art": "johannisbeere",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Die **Jostabeere** ist eine Kreuzung mit der **Stachelbeere**: robust, **ohne Dornen**, mit größeren, süßeren Beeren. Die ersten Kreuzungen gelangen 1922.",
+  "frage": "Aus welchen Sträuchern entstand die Jostabeere?",
+  "antworten": [
+   "Johannisbeere und Stachelbeere",
+   "Himbeere und Brombeere",
+   "Kirsche und Pflaume"
+  ],
+  "quellen": "gartenjournal.net „Jostabeere“"
+ }
+]
