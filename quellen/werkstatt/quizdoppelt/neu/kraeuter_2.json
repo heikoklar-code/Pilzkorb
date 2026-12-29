@@ -294,7 +294,12 @@
    "der Totenkopfschwärmer aus Südeuropa",
    "der Seidenspinner vom Maulbeerbaum"
   ],
-  "quellen": "Wikipedia „Knoblauchsrauke“ (Raupen)"
+  "quellen": "Wikipedia „Knoblauchsrauke“ (Raupen)",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 2,
+   "text": "Sie ist **zweijährig**: Im ersten Jahr bildet sie nur eine **Rosette** aus nierenförmigen Blättern. Erst im zweiten Jahr wächst ein bis **ein Meter** hoher Stängel mit Blüten. Nach der Blüte und den Samen **stirbt sie ab**."
+  }
  },
  {
   "art": "knoblauchsrauke",

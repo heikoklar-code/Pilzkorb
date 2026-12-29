@@ -1,0 +1,240 @@
+[
+ {
+  "art": "heidelbeere",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Ein Heidelbeerstrauch kann bis etwa **30 Jahre** alt werden. Über **Ausläufer** breitet er sich aus, und im Spätsommer färbt sich das Laub **tiefrot**.",
+  "frage": "Wie alt kann ein Heidelbeerstrauch werden?",
+  "antworten": [
+   "etwa 30 Jahre",
+   "höchstens einen einzigen Sommer",
+   "über tausend Jahre"
+  ],
+  "quellen": "Wikipedia „Heidelbeere“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Die Heidelbeere lebt mit **Wurzelpilzen** zusammen. Sie helfen ihr, auf armem, saurem Boden genug Nährstoffe zu finden. Darum wächst sie nicht in normaler, kalkhaltiger Gartenerde. Im Garten braucht sie darum **sauren, torffreien** Boden und Regenwasser. Wildsträucher gräbt man nicht aus."
+  }
+ },
+ {
+  "art": "walderdbeere",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Aus der Walderdbeere wurde die **Monatserdbeere** gezüchtet, eine Kulturform für den Garten.",
+  "frage": "Welche Gartenerdbeere stammt von der Walderdbeere?",
+  "antworten": [
+   "die Monatserdbeere",
+   "die Scheinerdbeere aus Asien",
+   "die Stachelbeere"
+  ],
+  "quellen": "Wikipedia „Walderdbeere“ (Züchtung)"
+ },
+ {
+  "art": "walderdbeere",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "**Junge Erdbeerblätter**, fein geschnitten und getrocknet, dienten als **Ersatz für schwarzen Tee**.",
+  "frage": "Wofür nahm man getrocknete Erdbeerblätter?",
+  "antworten": [
+   "als Ersatz für schwarzen Tee",
+   "als Füllung für Kopfkissen gegen Schnupfen",
+   "zum Polieren von Silber"
+  ],
+  "quellen": "Wikipedia „Walderdbeere“ (Verwendung)"
+ },
+ {
+  "art": "walderdbeere",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Schon die **Römer** kannten sie: Dichter wie **Ovid** und **Vergil** schrieben über die Walderdbeere. Im Mittelalter nutzte man das Kraut auch als Arznei; mehr in der Heilkunde.",
+  "frage": "Wer schrieb schon über die Walderdbeere?",
+  "antworten": [
+   "römische Dichter wie Ovid und Vergil",
+   "erst Gärtner im 20. Jahrhundert",
+   "niemand, sie war bis heute unbekannt"
+  ],
+  "quellen": "Wikipedia „Walderdbeere“ (Geschichte)"
+ },
+ {
+  "art": "haselnuss",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Die Hasel ist **ein wichtiger Pollenlieferant für Honigbienen**, und das schon sehr früh im Jahr. Ein Strauch am Stand hilft den Völkern.",
+  "frage": "Was bringt die Hasel den Honigbienen?",
+  "antworten": [
+   "früh im Jahr viel Pollen",
+   "reichlich Nektar für den Sommerhonig",
+   "Harz zum Verkleben der Waben"
+  ],
+  "quellen": "Wikipedia „Gemeine Hasel“",
+  "erweitert": {
+   "stufe": 4,
+   "nr": 1,
+   "text": "Eine Hasel kann sich **nicht mit ihrem eigenen Pollen** befruchten. Sie braucht den Pollen eines **anderen** Haselstrauchs, den der Wind bringt. Wer Nüsse ernten will, braucht also einen **zweiten Strauch** in der Nähe. Wer eine **Nusshecke** plant, mischt **verschiedene Haseln** und setzt Pollenspender an die Windseite."
+  }
+ },
+ {
+  "art": "haselnuss",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Eine Hasel kann **80 bis 100 Jahre** alt werden und treibt nach dem Schnitt aus dem **Wurzelstock** wieder aus. Wer eine pflanzt, sorgt auch für die Enkel.",
+  "frage": "Wie alt kann eine Hasel werden?",
+  "antworten": [
+   "80 bis 100 Jahre",
+   "nur etwa fünf Jahre, dann stirbt sie",
+   "über tausend Jahre"
+  ],
+  "quellen": "Wikipedia „Gemeine Hasel“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 2,
+   "text": "An Fraßspuren erkennst du, wer die Nuss gefressen hat: **Eichhörnchen sprengen** die Nuss in zwei Hälften. Die **Haselmaus** nagt ein **rundes Loch mit glattem Rand**. **Waldmäuse** hinterlassen einen **rauen** Lochrand mit Zahnspuren quer zum Rand. Verwechsle sie nicht: Nur ein **rundes Loch mit glattem Rand** stammt sicher von der Haselmaus."
+  }
+ },
+ {
+  "art": "tollkirsche",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Auch der **Schwarze Nachtschatten** hat schwarze Beeren. Er ist aber nur etwa **60 cm** hoch, ein einjähriges Kraut mit **weißen** Blüten, und seine Beeren sitzen in **kleinen Büscheln**. Auch er ist **giftig**.",
+  "frage": "Woran erkennst du den Schwarzen Nachtschatten?",
+  "antworten": [
+   "weiße Blüten und Beeren in Büscheln",
+   "braunviolette Glocken und einzelne Beeren mit Stern",
+   "er wächst als hoher Baum"
+  ],
+  "quellen": "flexikon.doccheck.com „Schwarzer Nachtschatten“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Die Tollkirsche ist eine **Staude**, also eine krautige Pflanze ohne Holz, etwa **hüfthoch bis mannshoch** (50 bis 150 cm). Ihre **glänzend schwarzen** Beeren sind etwa kirschgroß und sitzen **einzeln** auf einem grünen, fünfzipfeligen **Stern**. Der Stern sitzt **unten** an der Beere; die Heidelbeere hat dagegen **oben** ein Krönchen."
+  }
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 3,
+  "nr": 1,
+  "fakt": "Vergleiche auch mit dem **Kriechenden Fingerkraut**: Es blüht gelb, hat aber **fünf** Blättchen wie Finger einer Hand, und es trägt **keine roten Früchte**.",
+  "frage": "Wie viele Blättchen hat das Kriechende Fingerkraut?",
+  "antworten": [
+   "fünf, wie Finger einer Hand",
+   "immer nur ein großes rundes Blatt",
+   "mehr als zwanzig feine Fiederblättchen"
+  ],
+  "quellen": "Wikipedia „Kriechendes Fingerkraut“"
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Zähl die Blüten am Stiel: Bei der Scheinerdbeere steht **jede Blüte einzeln** auf einem eigenen Stiel, bei der Walderdbeere sitzen **mehrere zusammen** an einem Stängel.",
+  "frage": "Wie sitzen die Blüten der Scheinerdbeere?",
+  "antworten": [
+   "jede einzeln auf eigenem Stiel",
+   "viele zusammen in einem großen weißen Schirm",
+   "in einer langen Ähre wie beim Wegerich"
+  ],
+  "quellen": "Wikipedia „Indische Scheinerdbeere“ / „Walderdbeere“ (Blütenstand)"
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Weil sie ungiftig ist, kannst du die runden roten Früchte als **Schmuck** auf Desserts oder Salat legen. Geschmacklich bringen sie nichts.",
+  "frage": "Wozu taugen Scheinerdbeeren in der Küche?",
+  "antworten": [
+   "höchstens als hübsche Dekoration",
+   "für kräftig süße Marmelade mit viel Aroma",
+   "als Ersatz für Mehl"
+  ],
+  "quellen": "Wikipedia „Indische Scheinerdbeere“ (essbar, wenig Geschmack)"
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "In **Asien**, ihrer Heimat, gilt sie als **Heilpflanze**. Was dort gemacht wird, ist bei uns nicht geprüft; mehr dazu gehört in die Heilkunde.",
+  "frage": "Als was gilt die Scheinerdbeere in Asien?",
+  "antworten": [
+   "als Heilpflanze",
+   "als heiliger Baum, den niemand anfassen darf",
+   "als wichtigstes Getreide"
+  ],
+  "quellen": "news.cgtn.com „Mock strawberry: a useful medicinal herb“"
+ },
+ {
+  "art": "scheinerdbeere",
+  "stufe": 7,
+  "nr": 2,
+  "fakt": "Wenn du eine **neue Stelle** in der Natur findest, kannst du sie auf **naturgucker.de** melden. So sehen Fachleute, wo sie sich ausbreitet.",
+  "frage": "Was hilft, die Ausbreitung zu beobachten?",
+  "antworten": [
+   "neue Fundorte melden",
+   "alle Früchte im Wald verstreuen",
+   "die Pflanze als Geschenk weitergeben"
+  ],
+  "quellen": "naturgucker.de (Meldeportal)"
+ },
+ {
+  "art": "holunder",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Ein Schwarzer Holunder kann etwa **100 Jahre** alt werden. Ein Strauch am Haus begleitet also mehrere Generationen.",
+  "frage": "Wie alt kann ein Schwarzer Holunder werden?",
+  "antworten": [
+   "etwa 100 Jahre",
+   "nur ein einziges Jahr",
+   "etwa 2000 Jahre wie ein Mammutbaum"
+  ],
+  "quellen": "Wikipedia „Schwarzer Holunder“"
+ },
+ {
+  "art": "holunder",
+  "stufe": 7,
+  "nr": 3,
+  "fakt": "Früher **färbte** man mit den Beeren **Haare und Leder**. Vom Saft bleiben also leicht Flecken, die nicht mehr herausgehen.",
+  "frage": "Wofür färbten Menschen früher mit Holunderbeeren?",
+  "antworten": [
+   "Haare und Leder",
+   "nur Glasfenster von Kirchen",
+   "Eisenwerkzeuge gegen Rost"
+  ],
+  "quellen": "Wikipedia „Schwarzer Holunder“ (Färben)",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die **Beeren**, die **Blätter**, die Rinde und vor allem **unreife Beeren** enthalten **Sambunigrin**, ein schwaches Gift. Roh gegessen machen größere Mengen **Übelkeit, Erbrechen, Durchfall** und Bauchkrämpfe. Kinder trifft es schneller und stärker. **Kinder** nimm mit in die Küche und erkläre ihnen, warum das Erhitzen wichtig ist: Roh wird **nie** genascht."
+  }
+ },
+ {
+  "art": "hagebutte",
+  "stufe": 3,
+  "nr": 3,
+  "fakt": "Die **Weinrose** erkennst du am Blatt: Zerrieben **riecht es nach Apfel**, weil auf der Unterseite viele kleine **Duftdrüsen** sitzen.",
+  "frage": "Wie riecht ein zerriebenes Blatt der Weinrose?",
+  "antworten": [
+   "nach Apfel",
+   "nach Knoblauch wie der Bärlauch im Wald",
+   "gar nicht, es ist völlig geruchlos"
+  ],
+  "quellen": "naturadb.de Rosa rubiginosa",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 2,
+   "text": "Die **Hagebutte** ist ihre Frucht: **rot bis orangerot**, länglich bis eiförmig, oben mit einem kleinen dunklen **Kelchrest**. Innen sitzen viele harte **Kerne**, umgeben von feinen **Härchen**. Die Hagebutten **heimischer Wildrosen** sind alle essbar."
+  }
+ },
+ {
+  "art": "schlehe",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "In alten **Salinen** füllte man die hohen **Gradierwerke** mit **Schwarzdorn-Reisig**: Die Sole rieselte darüber, Wasser verdunstete, und das Salz wurde angereichert.",
+  "frage": "Wozu dient Schwarzdorn im Gradierwerk?",
+  "antworten": [
+   "die Sole rieselt darüber und wird stärker",
+   "er brennt als Lampe in der Saline",
+   "er wird als Salz gemahlen und verkauft"
+  ],
+  "quellen": "wandernundmehr.at FAQ Gradierwerk (Schwarzdorn)"
+ }
+]
