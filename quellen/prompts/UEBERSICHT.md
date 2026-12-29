@@ -549,3 +549,7 @@ Auftrag batch_6b3335c548688190a812e54756ac0148 (nicht noch einmal bestellen).
 ## Serie 430 (29.12.2026): 1 Bild neu, Himbeere Stufe 1 (leerer Fruchtzapfen)
 Von Heiko am 29.12. freigegeben („Stufe 1 neu zeichnen lassen“), rund 0,4 US-Cent.
 Auftrag batch_6b336889f3e88190b64045fd1272fa5b (nicht noch einmal bestellen).
+
+## Serie 431 (29.12.2026): 1 Bild neu, Walderdbeere Stufe 3 (Vergleich mit Scheinerdbeere)
+Von Heiko am 29.12. freigegeben („Erdbeere Stufe 3 neu bestellen“), rund 0,4 US-Cent.
+Auftrag batch_6b33697a64048190a3c4def1d04efbec (nicht noch einmal bestellen).
