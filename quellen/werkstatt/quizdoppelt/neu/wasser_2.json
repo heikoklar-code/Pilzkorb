@@ -137,14 +137,14 @@
   "art": "rueckenschwimmer",
   "stufe": 6,
   "nr": 2,
-  "fakt": "Er erbeutet nicht nur Insekten, sondern auch **Kaulquappen**.",
-  "frage": "Welche größere Beute packt er auch?",
+  "fakt": "Winzige Rückenschwimmer sind **Jungtiere**, keine andere Art: Sie häuten sich **fünfmal** und sehen den Großen immer ähnlicher.",
+  "frage": "Was sind die ganz kleinen Rückenschwimmer?",
   "antworten": [
-   "Kaulquappen",
-   "Frösche so groß wie er selbst im Flug",
-   "Wasserpflanzen"
+   "Jungtiere, die noch wachsen",
+   "eine Zwergart, die nie größer wird",
+   "Mückenlarven, die nur so aussehen"
   ],
-  "quellen": "Wikipedia „Gemeiner Rückenschwimmer“",
+  "quellen": "ROBIN WOOD „Rückenschwimmer“ (Arbeitsblatt)",
   "erweitert": {
    "stufe": 4,
    "nr": 2,
@@ -191,14 +191,14 @@
   "art": "wasserlaeufer",
   "stufe": 7,
   "nr": 1,
-  "fakt": "Wird er gestört, springt er bis zu **einem halben Meter** weit über das Wasser.",
-  "frage": "Wie weit kann er springen?",
+  "fakt": "Das Weibchen heftet über **mehrere Monate** Eier an Pflanzen knapp unter Wasser. Räume Teichpflanzen darum **nicht im Frühjahr und Sommer** aus.",
+  "frage": "Wann lässt du die Teichpflanzen besser stehen?",
   "antworten": [
-   "bis etwa einen halben Meter",
-   "nur einen Millimeter",
-   "über einen ganzen See"
+   "im Frühjahr und Sommer",
+   "nur mitten im tiefsten Winter",
+   "nie, sie müssen sofort raus"
   ],
-  "quellen": "Nationalpark Donau-Auen „Water Strider“",
+  "quellen": "Wikipedia „Gemeiner Wasserläufer“",
   "erweitert": {
    "stufe": 4,
    "nr": 1,

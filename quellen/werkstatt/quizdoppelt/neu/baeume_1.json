@@ -83,12 +83,12 @@
   "art": "weisstanne",
   "stufe": 3,
   "nr": 3,
-  "fakt": "Die Zapfen der Weißtanne sind walzenförmig und bis **16 cm** lang.",
-  "frage": "Wie lang kann ein Tannenzapfen werden?",
+  "fakt": "Aus dem **Harz** der Tanne machte man früher **Wundmittel** und Einreibungen gegen Rheuma.",
+  "frage": "Wofür nahm man früher Tannenharz?",
   "antworten": [
-   "bis etwa 16 cm",
-   "nur zwei Millimeter",
-   "über einen Meter"
+   "für Wunden und gegen Rheuma",
+   "als Zucker für den Sonntagskuchen",
+   "als Leuchtfarbe für Wegweiser"
   ],
   "quellen": "Wikipedia „Weiß-Tanne“",
   "erweitert": {
@@ -612,8 +612,8 @@
   "art": "zitterpappel",
   "stufe": 6,
   "nr": 1,
-  "fakt": "Die Espe enthält **Salicylsäure-Verbindungen**. Rinde, Blätter und Triebspitzen nimmt man gegen **Schmerz und Fieber**. Mehr dazu in der Heilkunde.",
-  "frage": "Welchen Stoffen verdankt die Espe ihre Heilwirkung?",
+  "fakt": "Die Espe enthält **Salicylsäure-Verbindungen**. Rinde, Blätter und Triebspitzen sollen darum **Schmerz und Fieber** lindern. Darauf verlassen sollte man sich nicht.",
+  "frage": "Welchen Stoffen verdankt die Espe diesen Ruf?",
   "antworten": [
    "Salicylsäure-Verbindungen",
    "viel Zucker im Holz",
