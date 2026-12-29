@@ -25,6 +25,7 @@
 /* Fenster schließen sich, wenn man daneben tippt: Zurück-Knöpfe fallen weg, links und rechts bleibt Platz zum Tippen */
 #bookClose,.rback,[data-erzu],[data-en="close"],[data-tl="close"],.go.alt[data-zgx="close"],[data-recht="zu"],[data-w="zu"],[data-ck="close"],.abox [data-a="close"]{display:none!important}
 #book,#quizP,#werkP,#erP,#erzP,#teilP,#zgP,#rechtP,#cookP,#celeP,#instP,#fundP,#pickP,#rpP{padding-left:44px;padding-right:44px}
+.offz{display:block;font-size:15px;line-height:1.35}
 </style>
 <style>
 :root{color-scheme:light;--ink:#2a1a0e;--cream:#fbf1dc;--leaf:#c8642a;--gold:#f2b632}
@@ -1386,7 +1387,7 @@ const buchHtml=b=>{const B=BUCH[b],W=bWort(b);
    +`<p class="hint">${b==='kb'?'Lies ein Rezept, besorge die Zutaten aus dem Wald und koch es dann aus dem Kopf nach.':'So hat man es früher gemacht. Geht es dir schlecht oder wird es nicht besser, gehst du zum Arzt oder in die Apotheke, so halten wir es auch.'}</p>`
    +B.st.slice(0,o+1).map((S0,i)=>({S0,i})).reverse().map(({S0,i})=>`<details class="wbk"${i===o?' open':''}><summary><b>Stufe ${i+1}: ${S0.n}</b></summary>${S0.i?S0.i.map(a=>`<p class="hint">${a}</p>`).join(''):''}<div class="wbg">${S0.r.map(x=>`<button class="wbp" type="button" data-br="${b}:${x.k}">${buImg(x)}<span>${x.n}</span><small>${bSt(b)[x.k]?'✓ '+W[2]:bCan(x)?'Zutaten da':'Zutaten fehlen'}</small></button>`).join('')}</div></details>`).join('')+(B.extra?`<details class="wbk"><summary><b>🌿 ${B.extra.n}</b></summary><div class="wbg">${B.extra.r.map(x=>`<button class="wbp" type="button" data-br="${b}:${x.k}">${buImg(x)}<span>${x.n}</span><small>${bSt(b)[x.k]?'✓ '+W[2]:'Zutaten da'}</small></button>`).join('')}</div></details>`:'')+(B.baum?`<details class="wbk"><summary><b>🌳 ${B.baum.n}</b></summary><div class="wbg">${B.baum.r.map(x=>`<button class="wbp" type="button" data-br="${b}:${x.k}">${buImg(x)}<span>${x.n}</span><small>${bSt(b)[x.k]?'✓ '+W[2]:'Zutaten da'}</small></button>`).join('')}</div></details>`:'')+(B.gift?`<details class="wbk"><summary><b>☠️ ${B.gift.n}</b></summary>${B.gift.i.map(a=>`<p class="hint">${a}</p>`).join('')}<div class="wbg">${B.gift.r.map(x=>`<button class="wbp" type="button" data-br="${b}:${x.k}">${buImg(x)}<span>${x.n}</span><small>nur lesen</small></button>`).join('')}</div></details>`:'')+(B.hg?`<details class="wbk"><summary><b>✋ Handgriffe</b></summary><div class="wbg">${B.hg.map(c=>`<button class="wbp" type="button" data-hgk="${c.schluessel}"><img class="wbi" src="img/motive/${c.bilder[c.bilder.length-1].bild}.webp" alt="" loading="lazy"><span>${c.name}</span></button>`).join('')}</div></details>`:'')+'</div>'};
 const bTop=()=>$('hutC').querySelector('.wbb,.wbl')?.scrollIntoView({block:'start'});
-// Lager (fertige Gerichte, Vorratskammer) und Regal (Salben, Tinkturen und was sich sonst hält, Kräuterapotheke)
+// Lager (fertige Gerichte, Vorratskammer) und Regal (Salben, Tinkturen und was sich sonst hält, Offizin)
 const haltbar=(b,k)=>b==='kb'||['haustee','buendel','blueten','zwiebelsirup','thymiansirup','rettich','laerchenharz'].includes(k)||!['saftgrund','sanddorn','nesselsaft','loewensaft','wegsaft','birke','krautsaft','kartoffel'].includes(k)&&BUCH.hk.st.slice(3).some(s=>s.r.some(x=>x.k===k));
 // Was schon vor dem Lager hergestellt wurde, steht einmal darin
 const lager=()=>{if(!st.lager){st.lager={};['kb','hk'].forEach(b=>Object.keys(bSt(b)).forEach(k=>{if(haltbar(b,k))st.lager[b+':'+k]=1}));save()}return st.lager};
@@ -1961,7 +1962,7 @@ const bOft=(b,k)=>(st.oft||{})[b+':'+k]||(bSt(b)[k]?1:0);
 const buLohn=(b,k,err)=>{const x=bRec(b,k);Object.entries(x.w).forEach(([w,c])=>{if(HOFW[w]){frisch()[HOFW[w].f]-=c;return}for(let n=0;n<c;n++){const q=w==='pilz'?pilzKeys().sort((a,z)=>st.vorrat[z]-st.vorrat[a])[0]:w;st.vorrat[q]--}});st.taler=(st.taler||0)-bMarkt(x);
   const o=bOpen(b),neu=!bSt(b)[k],hb=haltbar(b,k);(st.oft=st.oft||{})[b+':'+k]=bOft(b,k)+1;if(hb){const L=lager();L[b+':'+k]=(L[b+':'+k]||0)+1}bSt(b)[k]=1;st.score+=neu?5:2;if(neu)st.know+=2;save();hud();tune([523,659,784,1046]);
   const fr=frischNutzen(x)+(b==='hk'&&st.hofbau&&st.hofbau.rahmen?(st.score+=hwM('rahmen')?3:2,` Sauber getrocknet: <b>+${hwM('rahmen')?3:2} Punkte</b>.`):'')+(b==='kb'&&st.hofbau&&st.hofbau.loeffel?(st.score+=1,' Mit deinem Löffel gerührt: <b>+1 Punkt</b>.'):'');if(fr){save();hud()}
-  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${fr}${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer. Du kannst es selbst essen oder in der Gaststube servieren.':' Es steht jetzt in deinem Regal in der Kräuterapotheke.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
+  return `${err?'Gut gemacht':'Ohne einen Fehler'}, ${ANR()}! +${neu?5:2} Punkte${neu?' und +2 Wissen':''}.${fr}${hb?(b==='kb'?' Es steht jetzt in deinem Lager in der Vorratskammer. Du kannst es selbst essen oder in der Gaststube servieren.':' Es steht jetzt in deinem Regal in der Offizin.'):''}${bOpen(b)>o?` Du hast die Stufe ${o+1} geschafft, jetzt ist Stufe ${o+2} offen.`:''}`};
 const buchClick=e=>{const t=e.target;let b;
   if((b=t.closest('[data-hgk]'))){hgOpen(b.dataset.hgk);return true}
   if((b=t.closest('[data-br]'))){const [bb,k]=b.dataset.br.split(':');bx={b:bb,k,ph:'read'};renderHut();bTop();return true}
@@ -2097,7 +2098,7 @@ const geschHtml=()=>{const ti=tIdx(),n=Math.min(ti+1,GESCH.length);
 const SPR_OMA=['Nimm nur, was du heute auch verarbeitest. Der Wald ist kein Laden.','Ein voller Korb ist schön. Aber nur, wenn wir auch alles verarbeiten können.','Tritt leise auf. Was du heute schonst, findest du nächstes Jahr wieder.','Meine Mutter hat immer gesagt: Der Wald gibt gern, wenn man nicht gierig ist.','Nimm nie die ganze Stelle mit. Ein paar bleiben stehen, damit es weitergeht.'],
 SPR_OPA=['Lass immer etwas stehen, für die Tiere und für das nächste Jahr.','Wir nehmen nur, was in den Vorrat passt. Was verdirbt, hat der Wald umsonst hergegeben.','Beim Holz ist es genauso: Nur so viel schlagen, wie nachwächst. Die Förster nennen das schon seit über 300 Jahren Nachhaltigkeit.','Bei meinen Bienen lasse ich immer genug Honig im Stock. Sie brauchen ihn selbst für den Winter.','Erst schauen, dann ernten. Und immer so, dass die Natur nicht darunter leidet.'],
 sprueche=(L,k)=>L[(Math.floor(Date.now()/36e5)+k)%L.length];
-// ===== Räume in Omas Haus: Gute Stube, Küche, Vorratskammer, Kräuterapotheke, Marktstand (Bühne 844×390) =====
+// ===== Räume in Omas Haus: Gute Stube, Küche, Vorratskammer, Offizin, Marktstand (Bühne 844×390) =====
 const RAUM_VON=k=>({gast:'gast',kueche:'kueche',vorrat:'vorrat',haltbar:'vorrat',kraeuter:'kraeuter',markt:'markt'})[k]||'stube';
 const rBild=(n,x,b,h,z=2)=>`<img class="ro" src="img/motive/${n}.webp" alt="" style="left:${x-h/2}px;bottom:${b}px;width:${h}px;height:${h}px;z-index:${z}">`;
 const RAUM={
@@ -2106,7 +2107,7 @@ const RAUM={
  kueche:{n:'Küche',bild:[],s:[['kueche','Am Herd kochen',34,190,[10,140,160,210],[140,152]],['kueche','Kochbuch',318,70,[276,82,48,46],[318,90]]]},
  gast:{n:'Gaststube',bild:[],s:[]},
  vorrat:{n:'Vorrat',bild:[],s:[['vorrat','Dein Vorrat',70,146,[10,60,240,230],[150,132]],['haltbar','Haltbar machen',356,258,[250,170,270,160],[348,186]]]},
- kraeuter:{n:'Kräuterapotheke',bild:[],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',500,274,[505,215,125,65],[604,236]]]},
+ kraeuter:{n:'Offizin',bild:[],s:[['kraeuter','Kräuterschrank',30,104,[10,80,145,250],[132,118]],['kraeuter','Tees und Salben',664,102,[670,60,170,285],[796,128]],['kraeuter','Heilkunde-Buch',500,274,[505,215,125,65],[604,236]]]},
  markt:{n:'Markt',bild:[['honigglas',258,156,66,5],['einweckglas',324,154,74,5],['holundergelee',390,156,64,5],['seife_kraeuter',462,152,82,5],['eierkorb',540,152,84,5],['pilzkorb_luftig',614,152,82,5],['sackkarre',80,14,130,5],['geldbeutel',766,22,92,5]],
   s:[['markt','Meine Waren verkaufen',320,286,[200,155,430,175],[636,182]],['markt','Waren kaufen',30,236,[20,230,150,140],[112,276]],['markt','Ausrüstung kaufen',660,272,[655,270,170,90],[790,306]]]}};
 const RAUM_TABS={gast:['gast'],stube:['korb','lernen','quiz','tiere','gesch'],kueche:['kueche'],vorrat:['vorrat','haltbar'],kraeuter:['kraeuter'],markt:['markt']};
@@ -2121,14 +2122,14 @@ addEventListener('resize',raumFit);new ResizeObserver(raumFit).observe($('hutC')
 const renderHut=talk=>{spkStop();if(htab)hr=RAUM_VON(htab);else if(hr==='gast')htab='gast';
   const res=lastRes||[],sum=f=>res.filter(f).reduce((a,r)=>a+r.c,0),all=sum(()=>1),good=sum(r=>!r.cls),bad=sum(r=>r.cls==='bad'),l=leftHere();
   const opaT=htab==='vorrat'||htab==='gesch'||htab==='haltbar'&&!haltLaeuft();const tabT=htab||{stube:'korb',kueche:'kueche',vorrat:'vorrat',kraeuter:'kraeuter',markt:'markt'}[hr];
-  const txt=talk||(tabT==='haltbar'&&haltLaeuft()?'':tabT!=='korb'?{lernen:'',quiz:'',gast:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Kräuterstube. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Hier liegt alles, was wir für den Winter haben.',haltbar:'Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
+  const txt=talk||(tabT==='haltbar'&&haltLaeuft()?'':tabT!=='korb'?{lernen:'',quiz:'',gast:'',kueche:'Komm in die Küche. Ich zeige dir, wie wir aus dem, was du findest, etwas Gutes machen.',kraeuter:'Willkommen in meiner Offizin. Hier hängt noch alles von deiner Uroma.',vorrat:'Na, da bist du ja! Hier liegt alles, was wir für den Winter haben.',haltbar:'Früher hatten wir keinen Kühlschrank. Komm, ich zeig dir, wie man Pilze für den Winter haltbar macht. '+sprueche(SPR_OPA,0),markt:'',tiere:'',gesch:'Setz dich zu uns. Deine Oma und ich haben dir viel zu erzählen. Und wenn du selbst etwas weißt: Schreib es auf, damit es nicht verloren geht!'}[tabT]
     :res.length?`Ich habe ${all} ${all===1?'Fund':'Funde'} mit der Lupe geprüft. ${good} sind essbar${bad?`, ${bad} habe ich aussortiert. Gut, dass du sie mir gezeigt hast, ${ANR()}!`:`. Sehr schön gesammelt, ${ANR()}!`}${all>=8||all%3===0?' '+sprueche(SPR_OMA,all):''}`
     :`Schön, dass du da bist, ${ANR()}! Dein Korb ist gerade leer. Bring mir deine Funde, dann schaue ich sie mir mit der Lupe an.`);
   const fuss=l?`${st.ort==='wiese'?'Auf der Wiese':'Im Wald'} stecken noch ${l} ${l===1?'Pilz':'Pilze'}.`:'';
   $('hutC').style.backgroundImage=hr==='gast'?GASTBG:htab?`url(${raumBild(hr)})`:'';
   if(!htab){const R_=RAUM[hr],opaS=hr==='vorrat';
     $('hutC').innerHTML=raumNav()+`<img class="rblur" src="${raumBild(hr)}" alt=""><div class="raum" id="raumB"><img class="rbg" src="${raumBild(hr)}" alt="">${R_.bild.filter(b=>b[0]!=='henkelkorb'||res.length).map(b=>rBild(...b)).join('')}${R_.s.filter(s=>tabOk(s[0])&&(s[0]!=='korb'||res.length)).map(([k,n,x,y,[hx,hy,w,h],[dx,dy]])=>`<button class="rhot" type="button" data-htab="${k}" tabindex="-1" aria-label="${n}" style="left:${hx}px;top:${hy}px;width:${w}px;height:${h}px">${htDot(k)?`<b class="tdot" aria-label="neu" style="left:${dx-hx-6}px;top:${dy-hy-6}px;right:auto"></b>`:''}</button><button class="rs" type="button" data-htab="${k}" style="left:${x}px;top:${y}px">${n}</button>`).join('')}${hr==='stube'&&erzNew()?`<div class="rtxt">${txt&&!rzu[hr]?`<span>${txt}</span> `:''}<span>Ich habe eine neue Geschichte für dich, ${ANR()}.</span><br><button class="go" type="button" data-erz="new">📖 Geschichte hören</button></div>`:txt&&(talk||!rzu[hr])?`<div class="rtxt">${spkBtn('.rtxt')}<span>${txt}</span></div>`:''}<small class="rfuss">${fuss}</small></div>`;
-    hwStube();raumFit();return}
+    hwStube();raumFit();if(hr==='kraeuter'&&!st.offizin){st.offizin=1;save();offizinZeig()}return}
   if(htab==='wissen')htab='lernen';const body={korb:()=>korbHtml(res),lernen:lernenHtml,quiz:quizHtml,kueche:()=>buchHtml('kb'),kraeuter:()=>buchHtml('hk'),vorrat:vorratHtml,haltbar:haltHtml,markt:marktHtml,gast:gastHtml,tiere:tiereHtml,gesch:geschHtml}[htab]();
   $('hutC').innerHTML=raumNav()+`<div class="hcard"><div class="hhead">${hr==='gast'?'':`<button class="rback" type="button" data-rback="1" aria-label="Zurück in den Raum">← ${RAUM[hr].n}</button>`}<h2>${RAUM[hr].n}</h2><div class="tabs htabs">${HT.filter(([k])=>tabOk(k)&&RAUM_TABS[hr].includes(k)&&RAUM_TABS[hr].length>1).map(([k,n,ic])=>`<button class="tab" type="button" data-htab="${k}" aria-pressed="${htab===k}"><i aria-hidden="true">${ic}</i><span>${n}</span>${htab!==k&&htDot(k)?'<b class="tdot" aria-label="neu"></b>':''}</button>`).join('')}</div></div>${talk||htab==='korb'||opaT?`<div class="hutTop">${opaT?S.opa:S.lady}<div class="bubble">${spkBtn('.bubble')}${txt}</div></div>`:txt?`<p class="hint">${txt}</p>`:''}${htab==='korb'?(erzNew()?erzBtnHtml():'')+nachtBtnHtml():''}`
    +body
@@ -5171,7 +5172,7 @@ const ziele=()=>{const lv=wbSt().lv,H=nbHand(),W=[],F=[],D=[],K=erKarte;
   const buch=(bk,titel,tun,zu,wie,a,b)=>{if(zu){W.push(K(titel,'',zu,wie,a,b));return}const o=bOpen(bk),S=BUCH[bk].st,n=bDone(bk,o),ende=o>=S.length-1&&n>=BN;
     W.push(K(titel,o||n>=BN?`Stufe ${ende?o+1:o} geschafft`:'',ende?'':o<S.length-1?`Stufe ${o+2}: ${S[o+1].n}`:`Stufe ${o+1} abschließen`,`${BN} ${tun} aus Stufe ${o+1}: ${S[o].n}.`,n,BN))};
   buch('kb','🍲 Kochbuch','Gerichte kochen',tabOk('kueche')?'':'Küche und Gaststube',`Bestehe Stufe 1 der Naturkunde.`,lv,1);
-  buch('hk','🌿 Heilkunde','Anwendungen zubereiten',tabOk('kraeuter')?'':'Kräuterapotheke',`Bestehe Stufe 2 der Naturkunde und koche ${BN} Gerichte aus Stufe 1 des Kochbuchs.`,(lv>=2?1:0)+(bDone('kb',0)>=BN?1:0),2);
+  buch('hk','🌿 Heilkunde','Anwendungen zubereiten',tabOk('kraeuter')?'':'Offizin',`Bestehe Stufe 2 der Naturkunde und koche ${BN} Gerichte aus Stufe 1 des Kochbuchs.`,(lv>=2?1:0)+(bDone('kb',0)>=BN?1:0),2);
   const G=H.g>=HANDN,B=H.b>=HANDN,hand=w=>`Wenn es auf dem Hof klopft, hilf ${w} mit etwas aus deinem Lager. Jede richtige Hilfe ist ein Handschlag.`;
   F.push(K('🌱 Gärtner und Garten',G?'Eigener Garten, Besuch beim Gärtner, Streuobstwiese':'',G?'':'Dein eigener Garten',hand('dem Gärtner'),H.g,HANDN));
   if(!B)F.push(K('🐐 Bäuerin und Stall','','Butter und Stall bei der Bäuerin',hand('der Bäuerin'),H.b,HANDN));
@@ -5686,6 +5687,11 @@ const grund=t=>t.id==='hutC'?$('hutP'):ZU[t.id]?t:null;
 let unten=null;
 document.addEventListener('pointerdown',e=>{unten=e.target},true);
 document.addEventListener('click',e=>{const t=e.target,p=t===unten&&grund(t);unten=null;if(p)ZU[p.id](p)});}
+
+// Beim ersten Betreten der Offizin erklärt ein Fenster den Namen (OFFIZIN_BILD: Bild aus dem Mittelalter, falls vorhanden)
+const OFFIZIN_BILD='';
+const offizinZeig=()=>zeig('<span class="offz"><b>Willkommen in der Offizin!</b><br>So hieß früher der Arbeits- und Verkaufsraum der Apotheke, vom lateinischen <i>officina</i>, Werkstatt. Kaiser Friedrich II. trennte um 1240 in Sizilien die Berufe: Der Arzt verordnet, der Apotheker bereitet zu.</span>',
+  OFFIZIN_BILD?`<img src="${OFFIZIN_BILD}" alt="Apotheke im Mittelalter" style="width:100%;height:100%;object-fit:contain">`:S.schafgarbe||'🌿',{btn:'Eintreten'});
 }
 </script>
 </body>
