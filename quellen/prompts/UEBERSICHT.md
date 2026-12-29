@@ -557,3 +557,7 @@ Auftrag batch_6b33697a64048190a3c4def1d04efbec (nicht noch einmal bestellen).
 ## Serie 432 (29.12.2026): 35 Bilder Tiere (Reh, Wildschwein, Fuchs, Eichhörnchen, Igel, je Stufe 1)
 Von Heiko am 29.12. freigegeben („ja“), rund 14 US-Cent.
 Auftrag batch_6b3369b76f3c8190935bf06ba57c763b (nicht noch einmal bestellen).
+
+## Serie 433 (29.12.2026): Tierecke, Herbstbild (1 Bild, mittel, Vorlage img/hof/herbst.jpg)
+Von Heiko am 29.12. freigegeben („1 und 2 ja“, 4 Bilder Tierecke, höchstens 16 US-Cent).
+Auftrag batch_6b336a7edcf08190943b688dbd1b7629 (nicht noch einmal bestellen).
