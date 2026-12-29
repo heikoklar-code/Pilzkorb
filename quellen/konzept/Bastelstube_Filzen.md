@@ -1,6 +1,6 @@
 # Bastelstube: Filzen
 
-Ausarbeitung vom 28.12.2026. Noch nicht im Spiel, keine Bilder bestellt. Die Schäferin erklärt.
+Ausarbeitung vom 28.12.2026. Die Schäferin erklärt. Einbau von Heiko am 29.12. verlangt. Die 28 gültigen Bilder liegen in den Projektdateien bastelstube/bilder/fertig/.
 
 ## Grundtechnik (vor dem ersten Stück)
 
