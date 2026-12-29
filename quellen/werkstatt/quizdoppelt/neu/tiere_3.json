@@ -1,0 +1,175 @@
+[
+ {
+  "art": "baummarder",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Beim Springen schafft ein Baummarder bis zu **vier Meter**. So wechselt er **von Baum zu Baum** und bleibt oft unbemerkt über dir.",
+  "frage": "Wie weit kann ein Baummarder springen?",
+  "antworten": [
+   "bis zu vier Meter",
+   "nur etwa eine Handbreit",
+   "über fünfzig Meter"
+  ],
+  "quellen": "Wikipedia „Baummarder“",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Zum Ruhen nutzt er **Baumhöhlen**, alte **Krähen- oder Greifvogelnester** und Eichhörnchenkobel. Wer beim Waldarbeiten solche **großen Nester** stehen lässt, hilft ihm."
+  }
+ },
+ {
+  "art": "steinmarder",
+  "stufe": 4,
+  "nr": 1,
+  "fakt": "Der Steinmarder kann gut klettern, bleibt aber **meist am Boden** und steigt selten hoch in Bäume. Darum lohnt es, am Haus zuerst die **unteren Zugänge** zu prüfen.",
+  "frage": "Wo ist der Steinmarder meistens unterwegs?",
+  "antworten": [
+   "am Boden",
+   "nur hoch in den Baumwipfeln",
+   "ständig schwimmend in großen Seen"
+  ],
+  "quellen": "Wikipedia „Steinmarder“; Folgerung für das Haus eigene Einschätzung ⚠",
+  "erweitert": {
+   "stufe": 2,
+   "nr": 3,
+   "text": "Die Paarung ist von **Ende Juni bis August**, dann kann es nachts laut werden. Die **2 bis 4 Jungen** kommen meist im **März**. Nach der Paarung ruht das befruchtete Ei lange, die eigentliche Tragzeit ist kurz."
+  }
+ },
+ {
+  "art": "maulwurf",
+  "stufe": 5,
+  "nr": 2,
+  "fakt": "Ein Maulwurf kann **schwimmen**, sogar im Winter. Ein nasser Garten allein vertreibt ihn also kaum.",
+  "frage": "Was kann der Maulwurf neben dem Graben?",
+  "antworten": [
+   "schwimmen",
+   "fliegen wie eine Fledermaus",
+   "auf Bäume springen und Nüsse knacken"
+  ],
+  "quellen": "Wikipedia „Europäischer Maulwurf“"
+ },
+ {
+  "art": "wildkatze",
+  "stufe": 5,
+  "nr": 3,
+  "fakt": "Eine Wildkatze lässt sich **nicht zähmen**, auch wenn sie bei Menschen geboren ist. Ein Fundkätzchen aus dem Wald wird nie zum Stubentiger.",
+  "frage": "Lässt sich eine Wildkatze zähmen?",
+  "antworten": [
+   "nein, auch in Obhut geboren nicht",
+   "ja, mit Milch nach wenigen Tagen",
+   "ja, wenn man sie früh in eine Wohnung bringt"
+  ],
+  "quellen": "Wikipedia „Europäische Wildkatze“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Findest du im Wald ein **Kätzchen**, fass es nicht an und geh weg. Die Mutter ist meist in der Nähe. Wer es mitnimmt, macht eine spätere Rückkehr in die Freiheit oft unmöglich. Auch in **Holzstapeln** können Junge liegen: Lass Stapel von März bis August möglichst liegen."
+  }
+ },
+ {
+  "art": "iltis",
+  "stufe": 3,
+  "nr": 2,
+  "fakt": "Der Iltis **schwimmt und taucht** gut und sucht auch im Wasser nach Nahrung, klettert aber kaum.",
+  "frage": "Was kann der Iltis besonders gut?",
+  "antworten": [
+   "schwimmen und tauchen",
+   "klettern bis in die höchsten Äste",
+   "nächtelang ohne Pause fliegen"
+  ],
+  "quellen": "Wikipedia „Europäischer Iltis“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 1,
+   "text": "Der Iltis ist ein Marder, **verkehrt herum gefärbt**: oben **heller**, am Bauch **dunkel**. Im Gesicht trägt er eine helle und dunkle **Maske**. Der **Steinmarder** hat dagegen einen großen weißen **Kehlfleck** und keine Maske."
+  }
+ },
+ {
+  "art": "springfrosch",
+  "stufe": 6,
+  "nr": 1,
+  "fakt": "Sein Name stimmt: Mit den langen Hinterbeinen macht er Sätze von **ein bis zwei Metern**.",
+  "frage": "Wie weit kann der Springfrosch springen?",
+  "antworten": [
+   "ein bis zwei Meter",
+   "höchstens drei Zentimeter",
+   "über zwanzig Meter"
+  ],
+  "quellen": "Wikipedia „Springfrosch“",
+  "erweitert": {
+   "stufe": 1,
+   "nr": 3,
+   "text": "Er ist **streng geschützt**: Nicht fangen, nicht verletzen, und seine Wohn- und Laichplätze nicht stören. Auch **Laich** holen und im Gartenteich großziehen ist verboten."
+  }
+ },
+ {
+  "art": "waldameise",
+  "stufe": 5,
+  "nr": 1,
+  "fakt": "Ein großes Nest frisst im Jahr rund **10 Millionen Insekten**, auch Forstschädlinge wie den **Borkenkäfer**.",
+  "frage": "Wie viele Insekten frisst ein großes Nest im Jahr?",
+  "antworten": [
+   "rund 10 Millionen",
+   "nur ein paar Dutzend",
+   "genau einen Käfer"
+  ],
+  "quellen": "Wikipedia „Waldameisen“"
+ },
+ {
+  "art": "hirschkaefer",
+  "stufe": 7,
+  "nr": 1,
+  "fakt": "Früher hieß er **„Feuerschröter“**: Man glaubte, er trage glühende Kohlen oder ziehe den Blitz an. Wer das als Aberglauben weitererzählt, nimmt dem Käfer den Schrecken.",
+  "frage": "Was glaubte man früher vom Hirschkäfer?",
+  "antworten": [
+   "er trage Kohlen oder ziehe Blitze an",
+   "er bringe den ersten Schnee",
+   "er lege goldene Eier ins Haus"
+  ],
+  "quellen": "Wikipedia „Hirschkäfer“"
+ },
+ {
+  "art": "tagpfauenauge",
+  "stufe": 6,
+  "nr": 2,
+  "fakt": "Die Puppe hängt **kopfüber** (Stürzpuppe). Frisch ist sie **hellgrün**, später graugrün oder braun. Alte Puppen sehen also nicht tot aus.",
+  "frage": "Welche Farbe hat eine frische Puppe?",
+  "antworten": [
+   "hellgrün",
+   "leuchtend rot mit Punkten",
+   "durchsichtig wie klares Glas"
+  ],
+  "quellen": "Wikipedia „Tagpfauenauge“"
+ },
+ {
+  "art": "tagpfauenauge",
+  "stufe": 6,
+  "nr": 3,
+  "fakt": "Die Raupen **zerstreuen sich** vor dem Verpuppen und suchen dürre Stängel. Lass im Herbst darum nicht alles abräumen.",
+  "frage": "Wo verpuppen sich die Raupen gern?",
+  "antworten": [
+   "an vertrockneten Stängeln",
+   "tief unten im Schlamm eines Teichs",
+   "in Maulwurfsgängen"
+  ],
+  "quellen": "Wikipedia „Tagpfauenauge“",
+  "erweitert": {
+   "stufe": 3,
+   "nr": 3,
+   "text": "Bei Gefahr klappt der Falter blitzschnell die Flügel auf. Die **Augenflecken** erschrecken Vögel, als blicke sie ein großes Tier an. Im Versuch mit Hühnern trauten sich die Vögel nach dem Flügelöffnen kaum heran."
+  }
+ },
+ {
+  "art": "zecke",
+  "stufe": 4,
+  "nr": 2,
+  "fakt": "Bei Hund und Katze saugt ein Zeckenweibchen etwa **80 Stunden**. Such deine Tiere also **täglich** ab, bevor sie voll gesogen ist.",
+  "frage": "Wie lange saugt ein Zeckenweibchen an Hund und Katze?",
+  "antworten": [
+   "etwa 80 Stunden",
+   "nur wenige Sekunden",
+   "ein ganzes Jahr"
+  ],
+  "quellen": "Wikipedia „Gemeiner Holzbock“"
+ }
+]
